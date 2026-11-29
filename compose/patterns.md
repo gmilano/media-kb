@@ -10142,3 +10142,123 @@ reports it still seeking consistent financing:†
 † = secondary source, search-surfaced only, not verified against the primary page from this session;
 `lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`, `dpconline.org` and `nordialaw.com` all fail DNS
 under this session's egress policy. See `intel/trends.md` pass 65.
+
+## Pattern 173 — The Libras-in-the-DCP desk (Brazil, and the two planes nobody has joined)
+
+**The opportunity, stated exactly.** Brazil has required Libras accessibility for films in cinemas since
+**September 2017**, and the signed video is carried **as a track inside the Digital Cinema Package**.
+Pass 10 of this KB mapped the open DCP toolchain in detail and found **zero** sign-language awareness in
+it. Pass 66 mapped the sign-language toolchain and found **zero** DCP awareness. The two halves of a
+legally-required Brazilian deliverable are both open source, both already recorded in this KB, and have
+**never been wired together**.
+
+```
+ Brazilian cinema release (Libras duty, in force since 2017-09)
+   │
+   ├── interpreter video  ── OR ──  pose pipeline
+   │      (human, filmed)            [sign-language-processing/pose          MIT]
+   │                                 [.../segmentation                       MIT]  ← align to reel timecode
+   │                                 [.../spoken-to-signed-translation       MIT]
+   │                                 ⛔ render step: pose-to-video is CC-BY-NC-4.0
+   │                                    → film a human, or licence from Nagish
+   ▼
+ signed track (video essence + timecode)
+   │
+   ▼
+ [asdcplib  /  dcp-o-matic]  ← pass 10, already verified in repos/foundations.md
+   │   wrap as an additional track in the DCP
+   ▼
+ DCP delivered to the exhibitor, Libras duty satisfied inside the package
+```
+
+**How to wire it.**
+
+1. **Produce the track.** Default to a **filmed human interpreter** — the licence gate and the community
+   position (pass 66, `intel/market.md`) both point this way, and Brazil's duty does not ask for synthesis.
+2. **Align it.** Use [`sign-language-processing/segmentation`](https://github.com/sign-language-processing/segmentation)
+   (**MIT**, 19★) to segment the signing at sentence and sign level, which is what lets you cut the track
+   to reel boundaries and QC it against the feature's timecode rather than by eye.
+3. **Carry pose, not just pixels.** Store the `.pose` representation via
+   [`sign-language-processing/pose`](https://github.com/sign-language-processing/pose) (**MIT**, 117★)
+   alongside the video. It is small, it is the plane's interchange format, and it is what makes the asset
+   reusable for the streaming window later instead of a one-off cinema deliverable.
+4. **Anonymise where the signer did not consent to reuse.**
+   [`sign-language-processing/pose-anonymization`](https://github.com/sign-language-processing/pose-anonymization)
+   (**MIT**, 5★) strips identifying information from poses — the pose-domain answer to the performer-consent
+   problem pass 50 recorded. Signing is produced by an identifiable body; reuse is a consent question.
+5. **Wrap it.** Hand the track to the **pass 10** toolchain (`asdcplib`, `dcp-o-matic`) as an additional
+   DCP track. This is the integration work, and it is the part no one has published.
+6. **Deliver the streaming window off the same asset.** Point it at
+   [`ableplayer/ableplayer`](https://github.com/ableplayer/ableplayer) (**MIT**, 837★, verified MIT by
+   reading `LICENSE` bytes), which natively plays a sign-language track as a second synchronised video.
+   One production, two windows.
+
+**What to quote, and what not to promise.**
+
+- ✅ Quote: track production and QC, timecode alignment, DCP integration, pose archival, consent/anonymisation,
+  and the streaming-window delivery. All of it is MIT except the human filming, which is a production cost.
+- ⛔ Do **not** promise automated signing. The renderer is **CC-BY-NC-4.0**, and Brazil's requirement is
+  satisfied by a human interpreter's video. Synthesis adds licence exposure and community objection for
+  no regulatory benefit.
+- ⛔ Do **not** train on the **TUB Sign Language Corpus Collection** (1,300+ hours, 12 sign languages,
+  8 Latin American among them) to shortcut this. It is **broadcast-derived, rights-constrained and
+  research-only** — see pass 42 and pass 5.
+- ⚠️ Scope note: this pattern is grounded in the **cinema** rule, which pass 66 verified. Brazilian
+  **broadcast/streaming** instruments (ANATEL/ANCINE) were **not** retrieved and must be checked before a
+  proposal extends the duty beyond theatrical.
+
+## Pattern 174 — The interpreter-augmentation offer (how to sell this plane in EMEA without selling an avatar)
+
+**The trap.** EMEA has the hardest signing quota in the plane — Ofcom's draft Tier 1 code sets **5% BSL**
+four years after publication, no genre exempt, extended to streamers. The obvious response is an avatar.
+That response collides with: the **German National Association of the Deaf's advice against sign-language
+avatars**; the **WFD/WASLI 2018 joint statement**; the **European Union of the Deaf's** report that Deaf
+communities often reject avatars as unable to carry linguistic nuance; and the **EU Rolling Plan (RP 2026)**
+position that **automatically generated sign language is not a preferred accessibility measure while its
+quality stays below trained human interpreters**. A 2026 paper adds that sign-language interpreting is the
+**exception** to low-risk classification under the AI Act.
+
+**The offer that survives all of that** — make interpreters faster, and make compliance measurable:
+
+```
+ commissioned programme
+   │
+   ├─[1] detect + segment      [sign-language-processing/detection-train  MIT]
+   │                           [sign-language-processing/segmentation     MIT]
+   │        → where signing exists, and where it must be cut to shot boundaries
+   │
+   ├─[2] notate + draft        [sutton-signwriting/core      MIT]  [.../core-py  MIT]
+   │                           [sign-language-processing/signwriting-translation  MIT]
+   │        → a SignWriting draft an interpreter edits, not a video a viewer endures
+   │
+   ├─[3] author + review       [sutton-signwriting/signmaker       MIT]
+   │                           [sutton-signwriting/sgnw-components MIT] → into the CMS (pass 62)
+   │        → ⚠️ the Deaf-reviewer step: no open tool models it. Build it, bill it.
+   │
+   ├─[4] interpreter records the final track (human, on camera)
+   │
+   ├─[5] consent layer         [sign-language-processing/pose-anonymization MIT]
+   │
+   └─[6] deliver + measure     [ableplayer/ableplayer MIT] + a quota ledger
+                                → % of catalogue signed, against the 5% target and its date
+```
+
+**Why each piece is defensible in a bid.**
+
+1. **Steps 1–3 cut interpreter time without replacing the interpreter** — the only framing that is
+   compatible with the documented community and standardisation positions.
+2. **Step 3 is the real product.** `verticals/solutions.md` for this pass records that **no open tool
+   models the Deaf-review step**, and review is the dominant operational cost of signed content. This is
+   the gap Globant can actually fill, and it is workflow software, not ML.
+3. **Step 6 is what the client is buying.** Ofcom's draft lets a service meet the target with **interpreted
+   *or* sign-presented** content, and explicitly contemplates **a reduced target or a financial
+   contribution to a sign-presented content provider** where signing is disproportionately costly.
+   ⚠️ Price against that alternative honestly: for some catalogues, **paying a sign-presented provider is
+   the cheaper compliant path**, and a quota ledger that says so builds more trust than a build that hides it.
+4. **Licences:** every component above is **MIT**. The NonCommercial renderer is **not in this pattern** —
+   by design. That is what makes it quotable.
+
+⛔ **What not to promise:** automated signing as a compliance mechanism anywhere in EMEA; coverage figures
+derived from the draft code as though it were final (final codes were expected later in 2026 — confirm
+status before quoting); or "sign language support" sourced from the 0★ avatar repos a 2026 listicle
+recommends (see `agents/top.md`, pass 66, trap 2).

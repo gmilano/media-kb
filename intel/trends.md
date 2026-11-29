@@ -6398,3 +6398,115 @@ databases and a Bundesnetzagentur glossary entry rather than the consolidated te
 † = secondary source (trade press, vendor or practitioner page, law-firm/legal-database commentary, academic
 abstract, or documentation text reached via the search index), **not** verified against the primary source
 from this session.
+
+## Pass 66 (2026-11-29) — the sign-language & deaf-audience access plane: the stack exists, it is MIT, and it stops being permissive at the step that produces the deliverable
+
+### 1. A correction to this KB, with the half that survives
+
+`intel/trends.md` §20 has said since pass 3 that *"sign language is mandated most where the tooling is
+least — and the one project everyone cites is not open source."* Tested directly this pass:
+
+- **The "tooling is least" half is wrong.** The `sign-language-processing` organisation carries **16
+  MIT-licensed repositories** spanning pose representation, segmentation, translation, SignWriting
+  notation and evaluation — **four of them pushed within the last seven days** (2026-11-22 to 2026-11-25).
+  Sutton SignWriting adds **eight more MIT packages** for the written form. The open stack is not thin;
+  it is **obscure and tiny-starred**, which is a different problem with a different remedy.
+- **The "not open source" half is exactly right, and now has a name.**
+  [`sign/translate`](https://github.com/sign/translate) — 801★, the project everyone cites — is
+  **"Rylo Translate", © 2022 Nagish Inc.**, dual-tiered: **CC-BY-NC-SA-4.0** for individuals, non-profits
+  and educational institutions, **paid commercial licence** for for-profit entities. Read as bytes
+  2026-11-29. The warning in `compose/patterns.md` §"Do not let a LATAM proposal imply automated sign
+  language" stands, and pass 66 gives it a mechanism instead of a hunch.
+
+### 2. The licence gate sits precisely at the deliverable
+
+The strongest single finding of this pass. The pipeline is permissive right up to the artefact a client
+can broadcast, and then it is not:
+
+| Step | Repo | Licence |
+|---|---|---|
+| text → gloss → pose | `spoken-to-signed-translation` | **MIT** |
+| pose interchange | `pose` | **MIT** |
+| segmentation | `segmentation` | **MIT** |
+| notation | `signwriting`, `signwriting-translation` | **MIT** |
+| pose tokenisation | `sign-vq` | ⛔ **CC-BY-NC-4.0** © Nagish Inc. |
+| **pose → photorealistic video** | `pose-to-video` | ⛔ **CC-BY-NC-4.0** © Nagish Inc. |
+| parallel corpus | `signbank-plus` | ⛔ **CC-BY-NC-4.0** © Nagish Inc. |
+
+Four NonCommercial repos sit **inside an organisation whose other sixteen repos are MIT**. A licence check
+performed at organisation level, or taken from the GitHub API's repo badge without reading the file, passes
+this. It should fail. **One company (Nagish Inc.) owns both the leading product and the open pipeline's
+only renderer** — a concentration this KB has not seen in any other plane.
+
+### 3. The field's attention is on data; the field's licences are worst on data
+
+The most-reused artefact in the plane is [`dxli94/WLASL`](https://github.com/dxli94/WLASL): **1,294★ — and
+no LICENSE file at all** in either `main` or `master`, last push **2023-03-18**. The pattern repeats:
+`sign-language-processing/datasets` (111★) has **no licence file**; `SignAvatars` (196★), `Uni-Sign`
+(191★), `Prompt2Sign` (228★) and `OpenASL` (87★) are NONE/NOASSERTION; `facebookresearch/ssvp_slt` is
+**CC-BY-NC-4.0**. Meanwhile the MIT *infrastructure* — the `.pose` format, the notation toolchain, the
+evaluation harnesses — sits at **2–117★**. **Stars track datasets; licences are clean only where stars are
+absent.** For Globant the usable half of this plane is the unpopular half.
+
+### 4. The regulation is dated, quantified, and arriving — and it names humans
+
+Unusually for this KB, demand here is legislated rather than commercial:
+
+- **UK/Ofcom Tier 1 Accessibility Code** (consulted 2026-05-14, closed 2026-08-07): **80% subtitles,
+  10% audio description, 5% BSL**, four years after publication, **no genre exempt**, extended to
+  streamers under the Media Act. 83 linear channels already carry access duties in 2026.
+- **US/FCC**: caption display-settings compliance hit **2026-08-17**; the **2026-10-07 CVAA report to
+  Congress** flags inaccurate automated captions and AI-tool barriers; **ASL in Wireless Emergency Alerts
+  is due 2028-06-12 and specifies Certified Deaf Interpreters** — a statute that names a **human
+  credential** as the compliance mechanism.
+- **EU**: EAA in force since 2025-06-28; AI Act Art. 50 transparency from 2026-08-02.
+
+### 5. ⚠️ The trend that should change how this plane is sold: official standardisation is against automation
+
+The **EU Rolling Plan for ICT Standardisation (RP 2026)** states that **automatically generated sign
+language is not a preferred measure of accessibility while its quality remains below that of trained human
+interpreters.** A 2026 paper in *Universal Access in the Information Society*
+(doi:10.1007/s10209-026-01388-7) notes that most media accessibility services count as low-risk under the
+AI Act but **sign-language interpreting is the exception.** This is the inverse of every other plane in
+this KB: elsewhere regulation creates demand for automation, here regulation creates demand **and then
+discourages the automated answer.**
+
+### 6. The audience is organised, and it is saying no to avatars
+
+Documented positions, not sentiment: the **German National Association of the Deaf** has **advised against
+sign-language avatars** (with several other German associations following); **WFD and WASLI** issued a
+**joint statement on SL avatars in 2018**; the **European Union of the Deaf** reports Deaf communities
+**often reject AI avatars** as unable to carry the required linguistic nuance, and that interpretation
+alone does not deliver full equivalency. At **IBC2026**, G&L's CEO — a vendor *selling* AI signing —
+warned the shift risks **drawing scarce human interpreters away from legal and medical settings**.
+The commercially honest offer on this plane is interpreter augmentation, not interpreter replacement.
+
+### 7. Two new search traps, both verified
+
+- **`OpenHands` is now ambiguous by three orders of magnitude.**
+  [`AI4Bharat/OpenHands`](https://github.com/AI4Bharat/OpenHands) (Apache-2.0, 141★, **self-declared no
+  longer maintained**, last push 2023-03-15) is the *sign-language recognition* toolkit; the ~83,000★
+  `OpenHands` is the coding agent. This joins the **BSL** collision (British Sign Language vs **Business
+  Source License**) that `agents/top.md` §6024 already records. **Two acronym collisions in one plane.**
+- **A 2026 listicle got both the stars and the licences wrong.** Its four "MIT-licensed sign-language
+  avatar projects" resolve to `Tarnishsilver/SignSync` (**0★**), `fhswf/avatar-pose` (**0★, no licence** —
+  claimed MIT), `lk-dev/international-sign-language` (**0★, no licence** — claimed "Apache-2.0 proposed")
+  and one 3★ repo. **Two of four licence claims were false.** On this plane, take licences from
+  `LICENSE` bytes and counts from the API — never from prose.
+
+### Informed gaps on this plane (pass 66)
+
+- ⛔ **Japan and China: nothing retrieved.** Targeted searches for broadcast accessibility regulation and
+  sign-language AI adoption returned **no Japanese or Chinese rule, guideline or deployment**. Recorded as
+  a **measured absence in these sources, not as an absence of regulation.** Next pass must search
+  in-language (JSL / 手話 / CSL / 手语); the English-language web is the probable cause.
+- ⛔ **Brazilian broadcast-side instruments not retrieved.** The 2017 cinema Libras rule was confirmed; the
+  ANATEL/ANCINE television and streaming instruments were **not**. Target them specifically.
+- ⛔ **No open signing-workflow platform exists** (see `verticals/solutions.md`) — in particular nothing
+  models the **Deaf reviewer** step, which is the real operational cost.
+- ⛔ **No permissive renderer.** There is no MIT/Apache/BSD substitute for `pose-to-video`. Until one
+  exists, a commercial signing service renders via avatar (community objection), licenses from Nagish, or
+  films a human.
+- ⛔ **CVTA (S.4322) status unverified** — introduced April 2026; current legislative stage not confirmed
+  this pass.
+- ⛔ **India RPwD §42 taken from secondary commentary**, not the statute text. Verify before client use.

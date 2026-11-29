@@ -6774,3 +6774,84 @@ FIDO, Duplicati, Borg and public-domain BagIt.** The gate must read the tree bef
 `compose/patterns.md` Pattern 169.
 
 † = secondary source, search-surfaced only, not verified against the primary page from this session.
+
+## The sign-language access layer — the substrate a signing service actually runs on — measured 2026-11-29 (pass 66)
+
+Infrastructure side of pass 66. Every figure below was taken from the GitHub `search/repositories` API on
+**2026-11-29**, existence confirmed by `git ls-remote` (**62/62 slugs probed this pass resolved, 0 dead**),
+and every `NOASSERTION` / `NONE` badge resolved by **reading the LICENSE bytes over `raw.githubusercontent.com`**.
+That last step is not optional here: it is the step that found four CC-BY-NC repos hiding inside an
+otherwise-MIT organisation, and one MIT repo the API had mislabelled.
+
+### The notation substrate — Sutton SignWriting
+
+Signed languages have a **written form**. It is a real script with a Unicode allocation, a formal
+specification currently in Internet-Draft, and a complete MIT toolchain. It also has, in total, about as
+many GitHub stars as a weekend side project.
+
+| Repo | License | Stars | Last push | Role |
+|---|---|---|---|---|
+| [sutton-signwriting/core](https://github.com/sutton-signwriting/core) | **MIT** | 7 | 2025-11-23 | JS package for general processing of SignWriting text (node + browser). **The reference implementation.** |
+| [sutton-signwriting/core-py](https://github.com/sutton-signwriting/core-py) | **MIT** *(API said `NOASSERTION`; bytes say `MIT License, © 2025 Steve Slevinski`)* | 3 | 2026-01-10 | The Python port — the one a Python media pipeline would actually import. **Mislabelled by the API; corrected here.** |
+| [sutton-signwriting/font-ttf](https://github.com/sutton-signwriting/font-ttf) | **MIT** | 8 | 2024-12-08 | Browser package generating SVG/PNG for individual symbols and complete signs. |
+| [sutton-signwriting/font-db](https://github.com/sutton-signwriting/font-db) | **MIT** | 8 | 2024-12-07 | The node-side equivalent, for server-side rendering. |
+| [sutton-signwriting/signmaker](https://github.com/sutton-signwriting/signmaker) | **MIT** | 8 | 2026-10-26 | Create and edit signs in Formal SignWriting ASCII (FSW) or SignWriting Unicode (SWU). **The authoring tool.** |
+| [sutton-signwriting/sgnw-components](https://github.com/sutton-signwriting/sgnw-components) | **MIT** | 7 | 2026-07-04 | Web components — the drop-in path for putting SignWriting into an existing CMS or player UI. |
+| [sutton-signwriting/core-php](https://github.com/sutton-signwriting/core-php) | **MIT** | 0 | 2026-02-09 | PHP port. Relevant precisely because so much of the publishing world (pass 62) is PHP. |
+| [sutton-signwriting/formal-signwriting-internet-draft](https://github.com/sutton-signwriting/formal-signwriting-internet-draft) | CC-BY-4.0 | 0 | 2026-05-30 | Canonical sources of the **Formal SignWriting** specification. The standards anchor. |
+| [bipinkrish/signwriting-dart](https://github.com/bipinkrish/signwriting-dart) | **BSD-3-Clause** | 3 | 2026-06-19 | Dart utilities — the Flutter route, for a mobile client. |
+
+**Read the star column again.** The entire writing system of signed languages is maintained at **0–8 stars
+per package**, by a very small number of people, under MIT. Compare the plane's unlicensed ASL *dataset*
+at **1,294★**. The attention in this field sits on data collection; the infrastructure that would let a
+broadcaster actually typeset and transmit a signed language is maintained by near-nobody. For Globant this
+cuts both ways: the licence is ideal and the integration risk is **maintainer concentration**, which this
+KB already named as the dominant adoption risk on the plane (`intel/trends.md` §7).
+
+### The pipeline substrate — `sign-language-processing`
+
+| Repo | License | Stars | Last push | Role |
+|---|---|---|---|---|
+| [sign-language-processing/pose](https://github.com/sign-language-processing/pose) | **MIT** | 117 | 2026-09-19 | The `.pose` format. **The one component every proposal on this plane should standardise on.** |
+| [sign-language-processing/detection-app](https://github.com/sign-language-processing/detection-app) | **MIT** | 77 | 2022-03-07 | Sign-language *detection* web app (is someone signing?). **Four years stale** — read it as a reference design. |
+| [sign-language-processing/detection-train](https://github.com/sign-language-processing/detection-train) | **MIT** | 11 | 2026-05-10 | Training side of the detection model, and still maintained. |
+| [sign-language-processing/3d-hands-benchmark](https://github.com/sign-language-processing/3d-hands-benchmark) | **MIT** | 6 | 2026-05-10 | Benchmarks 3D hand-pose estimation — the measurement harness for the input layer. |
+| [sign-language-processing/signwriting-word-processor](https://github.com/sign-language-processing/signwriting-word-processor) | **MIT** | 3 | 2026-05-10 | "Google Docs but for SignWriting." A 3★ repo, and the only authoring surface of its kind. |
+| [sign-language-processing/sign-language-processing.github.io](https://github.com/sign-language-processing/sign-language-processing.github.io) | CC-BY-4.0 | 149 | 2026-08-11 | The field's documentation and background. **Most-starred thing the org publishes — and it is the prose, not the code.** |
+| [sign/simple-video-utils](https://github.com/sign/simple-video-utils) | **MIT** | 2 | 2026-11-25 | Opinionated video utilities written for sign-language processing. Pushed four days ago. |
+
+### Research baselines — permissive, citable, and all stale
+
+Useful for benchmarking and for telling a client what "state of the art" meant at a given date. **None of
+these is a maintained dependency.**
+
+| Repo | License | Stars | Last push | Note |
+|---|---|---|---|---|
+| [kayoyin/transformer-slt](https://github.com/kayoyin/transformer-slt) | **Apache-2.0** | 158 | 2021-02-02 | COLING 2020 / ECCV SLRTP. |
+| [neccam/nslt](https://github.com/neccam/nslt) | **Apache-2.0** | 156 | 2019-07-24 | Neural Sign Language Translation, CVPR'18 — the paper that opened the modern line. |
+| [VIPL-SLP/VAC_CSLR](https://github.com/VIPL-SLP/VAC_CSLR) | **Apache-2.0** | 147 | 2023-03-23 | ICCV 2021 continuous recognition. |
+| [verashira/TSPNet](https://github.com/verashira/TSPNet) | **MIT** | 94 | 2021-01-05 | Hierarchical temporal semantic pyramid. |
+| [imatge-upc/slt_how2sign_wicv2023](https://github.com/imatge-upc/slt_how2sign_wicv2023) | **MIT** | 50 | 2023-07-23 | CVPR WiCV 2023, instructional video. |
+| [VIPL-SLP/Awesome-Sign-Language-Processing](https://github.com/VIPL-SLP/Awesome-Sign-Language-Processing) | CC0-1.0 | 267 | 2026-09-08 | **The actively-maintained index of the field** (pushed 2026-09-08). The correct entry point for a literature scan — and CC0, so quotable without attribution friction. |
+| [sign-language-translator/sign-language-datasets](https://github.com/sign-language-translator/sign-language-datasets) | CC-BY-4.0 | 32 | 2024-09-23 | One of the very few sign datasets with a **stated, reusable** licence. Notable for that alone. |
+
+### 🪦 Archived or abandoned on this plane — recorded so they are not rediscovered as shortcuts
+
+| Repo | License | Stars | Status |
+|---|---|---|---|
+| [hthuwal/sign-language-gesture-recognition](https://github.com/hthuwal/sign-language-gesture-recognition) | MIT | 538 | **ARCHIVED** (last push 2020-09-27). High stars, zero future. |
+| [sign-language-processing/transcription](https://github.com/sign-language-processing/transcription) | NONE | 50 | **ARCHIVED** 2024-02-09. Text-to-pose generation — superseded by `signwriting-translation`. |
+| [sign-language-processing/signwriting-animation](https://github.com/sign-language-processing/signwriting-animation) | MIT | 6 | **ARCHIVED** 2026-07-07. SignWriting → skeletal animation. Archived *this year* — the animation bridge is currently unmaintained. |
+| [Tachionstrahl/SignLanguageRecognition](https://github.com/Tachionstrahl/SignLanguageRecognition) | Apache-2.0 | 138 | **ARCHIVED**. Real-time German Sign Language (DGS) with MediaPipe. |
+| [AI4Bharat/OpenHands](https://github.com/AI4Bharat/OpenHands) | Apache-2.0 | 141 | Not archived, but self-declared **"no longer actively maintained"**; last push 2023-03-15. The APAC entry point that no longer exists. |
+
+### The measured shape of this substrate
+
+- **MIT/Apache/BSD coverage is genuinely good** — 26 of the repos recorded this pass are permissive.
+- **It is permissive everywhere except the renderer.** `pose-to-video` is the only maintained path from a
+  pose to a photorealistic video, and it is **CC-BY-NC-4.0**. There is no permissive substitute in this
+  plane. A commercial signing service either renders with an **avatar** (and inherits the political
+  problem recorded in `intel/trends.md` for this pass), licenses from Nagish, or films a human.
+- **The data layer is the licence disaster.** The four largest datasets in the plane are variously
+  unlicensed, NOASSERTION, or NonCommercial. `WLASL` — 1,294★, no LICENSE file — is the single most
+  reused artefact and the single least usable one.

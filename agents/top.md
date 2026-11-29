@@ -6090,3 +6090,95 @@ cloud-archive design.
 documentation text), **not** verified against the primary page from this session. See the method note in
 `intel/trends.md` pass 65: `lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`, `dpconline.org` and
 `nordialaw.com` **all fail DNS** under this session's egress policy.
+
+## The sign-language & deaf-audience access plane — who recognises, who translates, who writes it down, and who may **ship** it — measured 2026-11-29 (pass 66)
+
+**Why this plane, and why it is a correction.** This KB has carried a standing claim since pass 3:
+`intel/trends.md` §20 — *"Sign language is mandated most where the tooling is least — and the one project
+everyone cites is not open source"* — and `compose/patterns.md` still warns *"Do not let a LATAM proposal
+imply automated sign language."* Pass 66 went to test that claim. The grep sweep that chose this plane
+found `sign language` at 12 hits (all on the **player** end — Able Player's second synchronised video),
+`SignWriting` at **0**, and no pose, notation, segmentation or translation layer anywhere in the KB.
+
+The claim turns out to be **half right, and the half that is wrong matters commercially**:
+
+- **Wrong half:** a complete, MIT-licensed, actively-maintained pipeline *does* exist. The
+  `sign-language-processing` org carries **16 MIT repos** covering pose representation → segmentation →
+  translation → SignWriting notation → evaluation, with four of them **pushed within the last seven days**.
+  The open stack is not weak. It is small, obscure, and real.
+- **Right half, now with a name and a mechanism:** the project everyone cites is
+  [`sign/translate`](https://github.com/sign/translate) — **801★, and not open source.** Its `LICENSE.md`
+  (read as bytes 2026-11-29) names it **"Rylo Translate", © 2022 Nagish Inc.**, and splits into two tiers:
+  **CC-BY-NC-SA-4.0** for individuals, non-profits and educational institutions, and a **separate paid
+  commercial licence for for-profit entities**. Globant is a for-profit entity. This is a sales
+  conversation with Nagish, not a build.
+
+**The finding that should govern every proposal on this plane.** The pipeline is MIT up to the point where
+it produces a *pose*, and **stops being permissive at the exact step that produces a shippable video**:
+
+```
+text ──MIT──> gloss ──MIT──> pose ──MIT──> [pose-to-video] ──CC-BY-NC-4.0──> video a client can broadcast
+                                            © Nagish Inc.  ◄── THE GATE
+```
+
+Four repos inside the otherwise-MIT org are **CC-BY-NC-4.0, © Nagish Inc.**: `pose-to-video` (the
+renderer), `sign-vq` (the pose quantizer), `signbank-plus` (the SignWriting parallel corpus) and
+`signwriting-illustration`. A reviewer who checks the org's licence once, or trusts the GitHub API's
+repo-level badge, will miss this. Verify **per repo**.
+
+### Tier 1 — MIT, maintained, and safe for client work
+
+| Agent / Model | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| spoken-to-signed-translation | [sign-language-processing/spoken-to-signed-translation](https://github.com/sign-language-processing/spoken-to-signed-translation) | **MIT** | 105 | 2026-11-24 | The production-shaped pipeline: **text → gloss → pose → video**. The only end-to-end spoken-to-signed path in the plane with a permissive licence. Note the last stage can be wired to a non-permissive renderer — see the gate above. |
+| pose | [sign-language-processing/pose](https://github.com/sign-language-processing/pose) | **MIT** | 117 | 2026-09-19 | The `.pose` file format plus viewing, augmentation and handling. **The interchange format of the whole plane** — every other repo here speaks it. Start integration here. |
+| segmentation | [sign-language-processing/segmentation](https://github.com/sign-language-processing/segmentation) | **MIT** | 19 | 2026-04-29 | Pose segmentation at **both sentence and sign level**. This is the step that turns continuous signing into units you can align to a timecode — i.e. the step a broadcaster needs for subtitle-style delivery. |
+| signwriting | [sign-language-processing/signwriting](https://github.com/sign-language-processing/signwriting) | **MIT** | 13 | 2026-11-25 | Utilities for SignWriting — the written notation for signed languages. Pushed **four days ago**. |
+| signwriting-translation | [sign-language-processing/signwriting-translation](https://github.com/sign-language-processing/signwriting-translation) | **MIT** | 16 | 2026-11-24 | Spoken → signed translation **via SignWriting** rather than via video. The text-first route, and the one that survives a non-commercial renderer. |
+| fluent-pose-synthesis | [sign-language-processing/fluent-pose-synthesis](https://github.com/sign-language-processing/fluent-pose-synthesis) | **MIT** | 14 | 2026-07-23 | Turns a sequence of isolated poses into a **fluent** sequence with usable inter-sign transitions. This is the difference between dictionary-stitched signing and something a Deaf viewer will tolerate. |
+| pose-anonymization | [sign-language-processing/pose-anonymization](https://github.com/sign-language-processing/pose-anonymization) | **MIT** | 5 | 2026-02-01 | Removes identifying information from sign-language poses. **Five stars, and it is the consent instrument of this plane** — signing is produced by an identifiable body, so this is the pose-domain analogue of pass 50's performer-consent problem. |
+| pose-evaluation | [sign-language-processing/pose-evaluation](https://github.com/sign-language-processing/pose-evaluation) | **MIT** | 11 | 2026-05-10 | Automatic evaluation for `.pose` files. Needed because BLEU on glosses does not tell you whether the signing is comprehensible. |
+| signwriting-evaluation | [sign-language-processing/signwriting-evaluation](https://github.com/sign-language-processing/signwriting-evaluation) | **MIT** | 5 | 2026-11-22 | Automatic evaluation for SignWriting ML outputs. Pushed one week ago. |
+| mediapipe-hand-crop-fix | [sign-language-processing/mediapipe-hand-crop-fix](https://github.com/sign-language-processing/mediapipe-hand-crop-fix) | **MIT** | 10 | 2026-06-25 | Optimises hand-area detection in MediaPipe Holistic full-body estimation. A 10★ patch that materially affects whether handshape survives capture — and handshape is phonemic in signed languages. |
+| signwriting-description | [sign-language-processing/signwriting-description](https://github.com/sign-language-processing/signwriting-description) | **MIT** | 3 | 2026-11-24 | Generates how-to-perform descriptions from SignWriting. Useful as an LLM-readable bridge into the notation. |
+| SPOTER | [maty-bohacek/spoter](https://github.com/maty-bohacek/spoter) | **Apache-2.0** | 98 | 2023-05-13 | Sign-pose-based transformer for word-level recognition. **Stale three years** — cite as a baseline, not a dependency. |
+| Sign2GPT | [ryanwongsa/Sign2GPT](https://github.com/ryanwongsa/Sign2GPT) | **Apache-2.0** | 46 | 2025-06-30 | ICLR 2024 — gloss-free translation using an LLM. The current research shape: skip the gloss layer entirely. |
+| signdata-slt | [balaboom123/signdata-slt](https://github.com/balaboom123/signdata-slt) | **MIT** | 98 | 2026-11-21 | Config-driven preprocessing for sign-language datasets with pose and video outputs. Pushed eight days ago — the most active *data-prep* repo in the plane. |
+| sign-language-translator | [sign-language-translator/sign-language-translator](https://github.com/sign-language-translator/sign-language-translator) | **Apache-2.0** | 384 | 2024-09-23 | Framework for building custom translators. **Most-starred permissive repo in the plane** — and unpushed for over two years. The star count is the trap. |
+| MediaPipe | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | **Apache-2.0** | 37,927 | 2026-11-26 | The body/hand/face landmarker everything here depends on. Already held by pass 57 for character animation — recorded here because this plane's entire input layer is one Apache-2.0 dependency. |
+
+### ⛔ Tier X — non-commercial or unlicensed. **Do not put these in a client deliverable.**
+
+| Repo | Actual licence (verified by reading bytes 2026-11-29) | Stars | Why it is disqualifying |
+|---|---|---|---|
+| [sign/translate](https://github.com/sign/translate) | **CC-BY-NC-SA-4.0 + paid commercial tier**, © Nagish Inc. — "Rylo Translate" | 801 | The flagship app of the plane. Free for individuals/non-profits/education **only**. For-profit use needs a purchased licence. |
+| [sign-language-processing/pose-to-video](https://github.com/sign-language-processing/pose-to-video) | **CC-BY-NC-4.0**, © Nagish Inc. | 19 | Renders poses as photorealistic video — **the deliverable step**. NonCommercial. |
+| [sign-language-processing/sign-vq](https://github.com/sign-language-processing/sign-vq) | **CC-BY-NC-4.0**, © Nagish Inc. | 22 | Pose vector quantizer — the tokenizer most current models assume. |
+| [sign-language-processing/signbank-plus](https://github.com/sign-language-processing/signbank-plus) | **CC-BY-NC-4.0**, © Nagish Inc. | 23 | The SignWriting parallel corpus. The data, not just the code, is NC. |
+| [sign-language-processing/signwriting-illustration](https://github.com/sign-language-processing/signwriting-illustration) | **CC-BY-NC-4.0**, © Nagish Inc. | 5 | Automatic illustration of written signs. |
+| [facebookresearch/ssvp_slt](https://github.com/facebookresearch/ssvp_slt) | **CC-BY-NC-4.0** | 45 | Meta's self-supervised video pretraining for SLT. Research-only. |
+| [dxli94/WLASL](https://github.com/dxli94/WLASL) | **NO LICENSE FILE** (checked `main` and `master`) | **1,294** | **The most-starred artefact in the entire plane has no licence at all**, and has not been pushed since 2023-03-18. Every "WLASL-trained" demo inherits that defect. |
+| [sign-language-processing/datasets](https://github.com/sign-language-processing/datasets) | **NO LICENSE FILE** | 111 | TFDS loaders for sign-language datasets. The loader is unlicensed *and* each dataset it pulls carries its own terms. |
+| [ZhengdiYu/SignAvatars](https://github.com/ZhengdiYu/SignAvatars) | NONE | 196 | ECCV 2024 3D holistic motion dataset. |
+| [ZechengLi19/Uni-Sign](https://github.com/ZechengLi19/Uni-Sign) | NONE | 191 | ICLR'25 unified sign understanding. Strong results, unusable terms. |
+| [SignLLM/Prompt2Sign](https://github.com/SignLLM/Prompt2Sign) | NOASSERTION | 228 | ICCV 2025 multilingual dataset. |
+| [chevalierNoir/OpenASL](https://github.com/chevalierNoir/OpenASL) | NOASSERTION | 87 | Large-scale ASL-English translation dataset. |
+
+### 🪤 Three traps this plane sets, all verified this pass
+
+1. **`OpenHands` means two different things, three orders of magnitude apart.**
+   [`AI4Bharat/OpenHands`](https://github.com/AI4Bharat/OpenHands) (**Apache-2.0, 141★, last push
+   2023-03-15**) is *"OpenHands: Making Sign Language Recognition Accessible"* — and its own description
+   says **"No longer actively maintained."** Searching this plane for "OpenHands" returns the ~83,000★
+   *coding agent* instead. This is the same word-boundary failure the KB already documented for
+   **BSL** (British Sign Language vs **Business Source License**, `agents/top.md` §6024). Two
+   collisions now sit in the same plane; treat bare acronyms here as unusable search keys.
+2. **A 2026 web roundup offered four "MIT-licensed sign language avatar projects." The registry
+   disagrees on both counts.** `Tarnishsilver/SignSync` is **0★**; `fhswf/avatar-pose` is **0★ with no
+   licence file** (the roundup said MIT); `lk-dev/international-sign-language` is **0★ with no licence**
+   (the roundup said "Apache-2.0 proposed"). **Two of four stated licences were wrong.** Star counts and
+   licences on this plane must come from the API and the LICENSE bytes, never from a listicle.
+3. **`libras` is a poisoned search term.** Querying it returns Facebook's **Libra cryptocurrency**
+   (3,806★), `Libra_R-CNN` object detection (370★), `android_device_xiaomi_libras` (a phone device tree)
+   and a Windows **music cataloger** — before any Brazilian Sign Language result. See the LATAM entry in
+   `intel/market.md` for what is actually there, and how little of it there is.

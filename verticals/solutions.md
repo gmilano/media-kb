@@ -3450,3 +3450,54 @@ fixed, published price point on the other side of it — and nobody has automate
 
 † = secondary source, search-surfaced only; `lto.org`, `ndsa.org`, `dpconline.org`, `ocfl.io` and
 `eur-lex.europa.eu` all fail DNS under this session's egress policy.
+
+## Sign-language access platforms — what a broadcaster can self-host, and what must be bought — added 2026-11-29 (pass 66)
+
+This plane has **no Odoo**. There is no open platform that takes a programme in and returns a signed
+version with workflow, review and delivery attached. What exists is a set of **components** (recorded in
+`repos/foundations.md` for this pass) plus three delivery surfaces. Stated plainly so no proposal implies
+a platform that does not exist.
+
+### The one platform-grade, permissive, deployable thing
+
+| Platform | License | Repo | Last push | What it does, and why it is the anchor |
+|---|---|---|---|---|
+| **Able Player** | **MIT** *(verified by reading `LICENSE` bytes 2026-11-29 — the GitHub API reports `NOASSERTION` for this repo)* | [ableplayer/ableplayer](https://github.com/ableplayer/ableplayer) | 2026-11-25 | The accessible HTML5 player, and **the only production-grade component in this KB that natively carries a sign-language track** — a second synchronised video player alongside the main one, plus audio description via a described `<source>` or a WebVTT `descriptions` track. 837★, pushed four days ago. Already recorded by pass 3 for the EAA player-UI duty; recorded again here because it is the **delivery end of the entire pass-66 pipeline**. MIT, so it embeds directly in client code. |
+
+**The architectural consequence:** Able Player expects a **signed video track**. Everything upstream in
+this plane exists to produce that file. So the integration question on any engagement is never "can we
+play signing" (solved, MIT, 837★) but "who produces the track, and under what licence" — which is where
+the `pose-to-video` NonCommercial gate decides the whole shape of the proposal.
+
+### Authoring and notation surfaces — self-hostable, tiny, MIT
+
+| Platform | License | Repo | Last push | Note |
+|---|---|---|---|---|
+| **SignMaker** | **MIT** | [sutton-signwriting/signmaker](https://github.com/sutton-signwriting/signmaker) | 2026-10-26 | Browser tool to create and edit signs in FSW/SWU. The closest thing to a **CMS field editor** for signed content. 8★. |
+| **SignWriting web components** | **MIT** | [sutton-signwriting/sgnw-components](https://github.com/sutton-signwriting/sgnw-components) | 2026-07-04 | Drop-in custom elements — the realistic route to putting signed text into an existing publishing stack (pass 62's PHP/JS world) without rebuilding it. 7★. |
+| **SignWriting word processor** | **MIT** | [sign-language-processing/signwriting-word-processor](https://github.com/sign-language-processing/signwriting-word-processor) | 2026-05-10 | "Google Docs but for SignWriting." 3★. A prototype, not a product — say so in a proposal. |
+| **Sign Puddle (local viewer)** | NONE *(no licence)* | [sutton-signwriting/signpuddle-local](https://github.com/sutton-signwriting/signpuddle-local) | 2025-06-28 | Read-only local viewer for Sign Puddle dictionary data. Sign Puddle is the field's long-standing dictionary corpus; **this viewer carries no licence**, so treat as reference only. |
+
+### ⛔ The commercial surfaces — not self-hostable, and the client may already be talking to them
+
+| Vendor / product | Status | What to know |
+|---|---|---|
+| **"Rylo Translate" / sign.mt** ([sign/translate](https://github.com/sign/translate), 801★) | **Source-available, not open source.** CC-BY-NC-SA-4.0 free tier (individuals, non-profits, education); **separate paid commercial licence** for for-profit entities. © Nagish Inc. | The most visible sign-language translation product with public source. For a Globant client engagement this is a **licence to negotiate**, and the same company owns the four CC-BY-NC repos that gate the open pipeline's render step. One counterparty controls both the product and the bottleneck. |
+| **G&L (Globalization & Localization)** | Commercial | At **IBC2026**, CEO Alexander Leschinsky presented AI-powered sign language for live and on-demand streaming — i.e. the mandate-driven commercial offer now exists in the broadcast market. Leschinsky also warned publicly that pulling this work toward AI risks **drawing scarce human interpreters away from interactive legal and medical settings**. Useful in a proposal: the vendor itself frames the constraint. |
+| **Lenovo + CESAR (Brazil)** | Commercial / R&D | Libras-to-text-and-voice translation built with the CESAR innovation centre in Recife, trained on **thousands of hours of anonymised video contributed by deaf Libras users**. Lenovo's team states the tool is intended to bridge communication gaps, **not to replace people learning Libras**. The reference deployment to cite for LATAM. |
+
+### 🔍 Verified negatives — searched for, and genuinely absent
+
+Recorded because an informed gap is information and silence is not:
+
+- **No open VLibras.** Brazil's VLibras is the state-backed Libras service most often named in LATAM
+  accessibility conversations. A GitHub `search/repositories` query for `vlibras` in name/description on
+  2026-11-29 returned **no repository of that name at all**. Whatever is deployable there is not reachable
+  as an open repo.
+- **No signing-workflow platform.** No equivalent of Superdesk (pass 11) or Moodle for commissioning,
+  reviewing, versioning and delivering signed content. Review is the real operational cost on this plane —
+  a signed track has to be checked by a Deaf reviewer — and **no open tool models that review step**.
+- **No permissive renderer.** Stated again here because it is a platform-level absence, not a library gap:
+  the only maintained pose→photorealistic-video path in the plane is NonCommercial.
+- **The notation toolchain tops out at 8★.** This is a components story with maintainer-concentration
+  risk, and should be quoted as integration work against small upstreams, never as "adopt a platform."

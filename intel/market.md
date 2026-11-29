@@ -12838,3 +12838,162 @@ licensed and free.
 † = secondary source, search-surfaced only. `lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`,
 `dpconline.org` and `nordialaw.com` **all fail DNS** under this session's egress policy, so none of the
 market or regulatory figures above could be checked against a primary page from this session.
+
+## Opportunities by region — pass 66 (2026-11-29): the sign-language & deaf-audience access plane
+
+The commercial logic of this plane is unlike any other in this KB. Demand is not created by audience size
+or by advertiser appetite — it is created **by statute, on dated compliance schedules**, and the obligation
+lands on the broadcaster or streamer whether or not the tooling is ready. That makes it a compliance
+engagement with a hard calendar, which is the easiest kind of work to scope and the easiest to get wrong
+politically, because **the affected community has publicly rejected the cheapest technical answer.**
+
+Read the four regions below together with one global constraint: the open pipeline is MIT until it renders
+(see `agents/top.md`, pass 66), and the only maintained renderer is NonCommercial.
+
+### Pass 66 (2026-11-29) — the sign-language access layer in North America
+
+**The regulatory clock, dated:**
+
+- **2026-08-17** — the FCC's **closed-caption display-settings** requirement reached its compliance date,
+  covering TVs, streaming devices and apps: caption controls must be "readily accessible." Already past.
+- **2026-10-07** — the FCC's **CVAA report to Congress** found continued progress but flagged persistent
+  gaps, naming **inaccurate automated captions** and **accessibility barriers in emerging AI-driven
+  communication tools**. The regulator has now put automated-accessibility quality on the record as a
+  defect, which is the sentence to quote when a client proposes an unreviewed AI pipeline.
+- **2026-10-08** — FCC accessibility fact sheet describes **Direct Video Calling**, letting callers
+  communicate in **ASL without an intermediary**. Signing as a first-class channel, not a relay service.
+- **2028-06-12** — compliance date for **ASL and multilingual Wireless Emergency Alerts using Certified
+  Deaf Interpreters.** ⚠️ **This is a direct cross-link to pass 45 (public-warning & emergency-alerting).**
+  That pass mapped CAP/IPAWS alerting and found no signing layer; this is the rule that will require one,
+  with an 18-month runway from today and a named human role (**Certified Deaf Interpreter**) in the
+  requirement. The alerting plane and the signing plane have to be quoted as one engagement.
+- **Pending** — the **Communications, Video, and Technology Accessibility Act (CVTA), S.4322, 119th
+  Congress**, introduced April 2026, would direct the FCC to set rules on **sign-language interpretation
+  for video programming**, extend audio-description duties to streaming and video conferencing, and give
+  the FCC authority over the accessibility of **emerging technologies including AI**. Status unconfirmed
+  this pass — treat as a bill, not a duty.
+
+**The gap that defines the NA opportunity:** FCC caption rules reach only **TV-derived** internet video.
+**Streaming originals fall under the ADA, not the FCC** — litigation risk rather than a filed compliance
+obligation, and there is **no federal audio-description or sign-language requirement for streaming today**.
+So NA work splits cleanly: *filed compliance* for broadcast and emergency alerting (hard dates above), and
+*risk reduction* for streaming originals, sold against the ADA and against the CVTA's arrival.
+
+### Pass 66 (2026-11-29) — the sign-language access layer in EMEA
+
+**The hardest numbers in the plane are here.**
+
+- **Ofcom's Tier 1 Accessibility Code** (consultation published **2026-05-14**, responses closed
+  **2026-08-07**, final codes expected later in 2026) sets statutory targets for Tier 1 video-on-demand
+  services, **four years after the code's publication**: **80% subtitling, 10% audio description, and
+  5% British Sign Language.** Ofcom's draft states **no programme type or genre would be exempt.** This is
+  the first time UK signing quotas reach streamers, under the **Media Act**.
+- The 5% BSL target can be met with **either interpreted or sign-presented content** — a material scoping
+  choice, since sign-presented programming is original production, not post-hoc interpretation.
+- Ofcom concedes signing may be **"disproportionately costly relative to audience benefit"** and says it
+  would consider **alternative arrangements** — a reduced target, or a **financial contribution to a
+  sign-presented content provider**. ⚠️ Commercially important: a client's cheapest compliant path may be
+  *to pay someone else*, not to build. Any honest proposal has to price against that option.
+- **Linear television already carries the duty:** **83 channels** are required to provide access services
+  in 2026, with the statutory sign-interpreted target at **5% from the tenth year** (Ofcom guidance,
+  published 2025-07-11).
+- **European Accessibility Act** obligations have applied since **2025-06-28**. The **EU AI Act's
+  Article 50** transparency obligations began applying **2026-08-02**.
+- ⚠️ **The official EU standardisation position is against automation on quality grounds.** The EU
+  **Rolling Plan for ICT Standardisation (RP 2026)** asks standards bodies to study accessibility
+  requirements for emerging technologies such as AI, and states that **automatically generated sign
+  language is not a preferred measure of accessibility while its quality remains below that of trained
+  human interpreters.** A 2026 peer-reviewed paper (*Universal Access in the Information Society*,
+  doi:10.1007/s10209-026-01388-7) adds that while most media accessibility services are treated as
+  low-risk under the AI Act, **sign-language interpreting is the exception.**
+- **The European Union of the Deaf** reports that the EAA **omitted** sign-language interpretation of
+  *existing* broadcast programmes and Deaf-led content, and that interpretation alone **does not provide
+  full equivalency** for many Deaf viewers.
+
+**EMEA is therefore the region with the strongest mandate and the strongest stated objection to the
+automated answer.** Sell human-in-the-loop, Deaf-led review and sign-presented production here. A pure
+avatar pitch will meet a documented regulatory and community position.
+
+### Pass 66 (2026-11-29) — the sign-language access layer in APAC
+
+- **India** — the **Rights of Persons with Disabilities Act, §42** requires accessible ICT, naming
+  **captioning and sign-language interpretation** alongside accessible electronic content and universal
+  design in common electronic products. ⚠️ Sourced from a secondary commentary this pass, **not** the Act's
+  text; verify against the statute before it reaches a client deck.
+- **The APAC entry point in open source is dead.** [`AI4Bharat/OpenHands`](https://github.com/AI4Bharat/OpenHands)
+  (Apache-2.0, 141★) was the Indian sign-language recognition toolkit and its own description now reads
+  **"no longer actively maintained"**; last push **2023-03-15**. The region's most credible permissive
+  project has stopped.
+- Regional-language supply does exist but is unlicensed or stale: Indian Sign Language repos cluster at
+  97–266★ with last pushes between 2020 and 2023, and the strongest recent models in the plane
+  ([`Uni-Sign`](https://github.com/ZechengLi19/Uni-Sign), ICLR'25, 191★) **carry no licence**.
+- ⛔ **INFORMED GAP — Japan and China.** Two targeted searches this pass (broadcast accessibility
+  regulation, and sign-language AI adoption) returned **nothing on Japanese or Chinese rules or
+  deployments** — no broadcasting accessibility guideline, no barrier-free broadcasting rule, no named
+  player. This is **a measured absence of findings in this KB's sources, not evidence that no rules
+  exist**; both countries have large deaf populations and active public broadcasters, and Japanese
+  (JSL) and Chinese (CSL) research corpora are visible in the literature. **Next pass on this plane
+  should search in-language** — the English-language web is the likely reason for the blank, and this
+  KB has repeatedly found that regulation written in a non-English language is invisible to these
+  queries. Do not read this section as "APAC has no mandate."
+
+### Pass 66 (2026-11-29) — the sign-language access layer in LATAM
+
+**LATAM remains the region that mandates signing most and is served by open source least — pass 66
+confirms the KB's long-standing claim and can now quantify it.**
+
+- **Brazil** — Libras accessibility requirements for **films shown in Brazilian cinemas** took effect in
+  **September 2017**, and the sign-language video is carried **as a track inside the film's Digital Cinema
+  Package.** ⚠️ **Direct cross-link to pass 10 (theatrical & digital-cinema plane):** that pass mapped
+  `asdcplib`, `dcp-o-matic` and the DCP toolchain and found **zero** signing awareness. The Brazilian
+  requirement is satisfied *inside the DCP*, which means the open DCP tools this KB already recorded are
+  the correct integration point — and nobody has wired the two together. **This is the single most
+  concrete, most buildable opportunity found this pass.**
+- **The open LIBRAS supply, measured:** the term `libras` is a poisoned search key (it returns Facebook's
+  **Libra cryptocurrency** at 3,806★, `Libra_R-CNN`, a Xiaomi device tree and a Windows music cataloger).
+  Filtering those out, the Brazilian Sign Language repositories that actually exist are
+  [`lucaaslb/cnn-libras`](https://github.com/lucaaslb/cnn-libras) — **100★, NO licence, last push
+  2020-05-18** — and [`ramonrdm/glossariolibras`](https://github.com/ramonrdm/glossariolibras) (UFSC
+  glossary, **8★, no licence**, 2022). **That is the whole of it.** LATAM's most-mandated signed language
+  has **no maintained, permissively-licensed repository.**
+- **Research and data are genuinely active, and that is the regional asset:** **V-Librasil** (UFPE) is a
+  labelled video dataset of **4,089 signs across three interpreters**; a 2026 **Unicamp** project is
+  building free Libras video solutions for **ENEM mathematics** questions; a 2026 journal article
+  examines lexicographic challenges for AI and Libras. The academic layer is ahead of the engineering layer.
+- **The reference commercial deployment is regional:** **Lenovo + CESAR** (Recife) built Libras→text/voice
+  translation on **thousands of hours of anonymised video contributed by deaf Libras users**, framed
+  explicitly as bridging communication rather than replacing Libras learning.
+- ⚠️ **Rights constraint on the obvious shortcut.** The **TUB Sign Language Corpus Collection (2025)**
+  aggregates **1,300+ hours across 12 sign languages**, including **parallel corpora for eight Latin
+  American sign languages** — but it is **broadcast-derived**, so it carries rights constraints and is
+  **research-only**. Cross-links to pass 42 (archive monetisation / AI training-data deals) and pass 5
+  (rights reservation): the best LATAM signing corpus is made of other people's broadcast material, and
+  a commercial engagement cannot simply train on it.
+- ⛔ **Informed gap:** two searches this pass found **no 2026 reporting** on LATAM broadcasters or
+  streamers deploying AI sign interpretation, and **no new LATAM broadcast or streaming regulation** in
+  2026 beyond the 2017 cinema rule. Brazilian broadcast-side rules (ANATEL/ANCINE instruments) were
+  **not** retrieved this pass and should be targeted specifically next time.
+
+### ⛔ The constraint that applies to all four regions equally (pass 66)
+
+**The affected community has publicly rejected the cheapest technical answer, and this is documented, not
+anecdotal.** Any avatar-based proposal, in any region, runs into:
+
+- The **German National Association of the Deaf** has **advised against the use of sign-language avatars**,
+  with several other German associations issuing similar statements — reported under the headline *"Sign
+  Language Avatars: The German Gold Rush to Undercut Flesh And Blood Interpreters."*
+- The **World Federation of the Deaf** and the **World Association of Sign Language Interpreters** issued
+  a **joint statement on the use of SL avatars in 2018.**
+- The **European Union of the Deaf** reports Deaf communities **often reject AI avatars** as unable to
+  convey the necessary linguistic nuance; a 2022 ICCHP-AAATE compendium records that avatars are "regarded
+  very critically" when they replace human interpreters.
+- The **EU Rolling Plan (RP 2026)** position above makes this a standardisation stance, not only an
+  advocacy one.
+
+**What this means for Globant, stated for proposal use:** the deliverable on this plane is **not** an
+automated signing avatar. It is (a) **pipeline and tooling that makes human interpreters faster** —
+segmentation, alignment, pose capture, notation, review workflow, delivery into an Able Player track or a
+DCP; (b) **consent and anonymisation infrastructure** (`pose-anonymization`, MIT, 5★) for corpora built
+from identifiable signers; and (c) **compliance measurement** against the dated targets above. Selling
+avatar replacement into EMEA or Brazil is selling against the organised position of the audience the
+regulation exists to serve.

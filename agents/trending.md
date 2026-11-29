@@ -9,6 +9,97 @@ updated: 2026-11-29
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-11-29 — pass 66: the sign-language & deaf-audience access plane (**the KB's own standing claim, tested: 16 MIT repos pushed this week, and one CC-BY-NC file sitting on the deliverable**)
+
+Plane chosen by word-boundaried grep of ~70 terms across all eight files **before any web call**. The
+decisive readings: `sign language` **12** — and every one of the twelve was on the *player* end (Able
+Player's second synchronised video), not on production; `SignWriting` **0**; no pose, notation,
+segmentation or translation layer anywhere in the KB. Candidate planes rejected on the same sweep because
+the grep proved them **already held**: ticketing (`ticketing` 14 + `verticals/solutions.md` §1784 states
+"Ticketing has open options already recorded in this [KB]", pass 19), media-mix modelling (`MMM` 22,
+`Meridian` 15, `PyMC` 12, `Robyn` 9 — held by pass 7), consent/privacy (`consent` **492**, `TCF` 98),
+newsletters (`newsletter` 72, `listmonk` 25), audiobooks (54), elections (63), C2PA (**274**).
+
+**This pass exists to test a claim this KB has carried since pass 3** (`intel/trends.md` §20: *"sign
+language is mandated most where the tooling is least — and the one project everyone cites is not open
+source"*). Verdict: **half wrong, half exactly right.**
+
+### The agent/model layer — and for once it is not the empty one
+
+**16 MIT repos** in [`sign-language-processing`](https://github.com/sign-language-processing), **four
+pushed within seven days** of this pass. Full table in `agents/top.md`. The spine:
+
+| Repo | Licence | ★ | Last push | Step |
+|---|---|---|---|---|
+| [spoken-to-signed-translation](https://github.com/sign-language-processing/spoken-to-signed-translation) | **MIT** | 105 | **2026-11-24** | text→gloss→pose→video, end to end |
+| [pose](https://github.com/sign-language-processing/pose) | **MIT** | 117 | 2026-09-19 | the `.pose` interchange format |
+| [segmentation](https://github.com/sign-language-processing/segmentation) | **MIT** | 19 | 2026-04-29 | sentence- and sign-level segmentation |
+| [signwriting](https://github.com/sign-language-processing/signwriting) | **MIT** | 13 | **2026-11-25** | notation utilities |
+| [signwriting-translation](https://github.com/sign-language-processing/signwriting-translation) | **MIT** | 16 | **2026-11-24** | spoken → signed *via notation* |
+| [fluent-pose-synthesis](https://github.com/sign-language-processing/fluent-pose-synthesis) | **MIT** | 14 | 2026-07-23 | inter-sign transitions |
+| [pose-anonymization](https://github.com/sign-language-processing/pose-anonymization) | **MIT** | 5 | 2026-02-01 | consent instrument of the plane |
+| [signwriting-evaluation](https://github.com/sign-language-processing/signwriting-evaluation) | **MIT** | 5 | **2026-11-22** | scoring notation output |
+
+### ⛔ And the gate, which is the real finding
+
+Four repos **inside that same otherwise-MIT org** are **CC-BY-NC-4.0, © Nagish Inc.** — found only by
+reading `LICENSE` bytes over `raw.githubusercontent.com`, because the org looks MIT at a glance:
+
+| Repo | ★ | Why it hurts |
+|---|---|---|
+| [pose-to-video](https://github.com/sign-language-processing/pose-to-video) | 19 | **the renderer** — the step that produces a broadcastable video |
+| [sign-vq](https://github.com/sign-language-processing/sign-vq) | 22 | pose quantizer most current models assume |
+| [signbank-plus](https://github.com/sign-language-processing/signbank-plus) | 23 | the SignWriting parallel corpus (the *data* is NC too) |
+| [signwriting-illustration](https://github.com/sign-language-processing/signwriting-illustration) | 5 | automatic illustration of written signs |
+
+**The pipeline is MIT until the moment it produces something a client can ship.** No permissive substitute
+for the renderer exists in this plane.
+
+### The flagship, named at last
+
+[`sign/translate`](https://github.com/sign/translate) — **801★, the most-starred thing in the plane** — is
+**"Rylo Translate", © 2022 Nagish Inc.**: **CC-BY-NC-SA-4.0** free for individuals, non-profits and
+education; **separate paid commercial licence** for for-profit entities. So the KB's old claim was right,
+and pass 66 can now add the uncomfortable structural fact: **one company owns both the leading product and
+the open pipeline's only renderer.**
+
+### Measured zeros and traps, all verified 2026-11-29
+
+- **The most-starred artefact in the plane has no licence.** [`dxli94/WLASL`](https://github.com/dxli94/WLASL)
+  — **1,294★, NO LICENSE FILE** in `main` or `master`, last push 2023-03-18. Every "WLASL-trained" demo
+  inherits that. `sign-language-processing/datasets` (111★): **also no licence file.**
+- **`OpenHands` collides by three orders of magnitude.** [`AI4Bharat/OpenHands`](https://github.com/AI4Bharat/OpenHands)
+  (Apache-2.0, 141★) is the *sign-language recognition* toolkit and says **"no longer actively
+  maintained"** (last push 2023-03-15); the ~83,000★ `OpenHands` is the coding agent. **Second acronym
+  collision in this plane** — `agents/top.md` §6024 already records **BSL** = *Business Source License*,
+  not British Sign Language.
+- **A 2026 listicle's four "MIT sign-language avatar projects" are vapour.** Registry check:
+  `Tarnishsilver/SignSync` **0★**; `fhswf/avatar-pose` **0★ and no licence** (claimed MIT);
+  `lk-dev/international-sign-language` **0★ and no licence** (claimed "Apache-2.0 proposed").
+  **Two of four licence claims false.** Licences from bytes, counts from the API — never from prose.
+- **`libras` is a poisoned search key**: returns Facebook's **Libra cryptocurrency** (3,806★),
+  `Libra_R-CNN`, a **Xiaomi device tree** and a Windows **music cataloger** before any Brazilian Sign
+  Language hit. Real LIBRAS supply, entire: [`lucaaslb/cnn-libras`](https://github.com/lucaaslb/cnn-libras)
+  **100★, no licence, 2020** and [`ramonrdm/glossariolibras`](https://github.com/ramonrdm/glossariolibras)
+  **8★, no licence**. LATAM's most-mandated signed language has **no maintained permissive repo.**
+- **The agent layer is pointed the wrong way.** Fifteen of the research repos recognise signing
+  (video → text). The regulated duty runs the **other** direction (programme → signed track). Recognition
+  is where the stars are; **production is where the statute is.**
+
+### The thing that makes this plane unique in 66 passes
+
+Every other plane here has regulation **creating** demand for automation. This one has regulation creating
+demand **and then discouraging the automated answer**: the **EU Rolling Plan (RP 2026)** states
+automatically generated sign language **is not a preferred accessibility measure** while quality stays
+below trained human interpreters; the **German National Association of the Deaf advises against
+avatars**; **WFD + WASLI** issued a joint statement in 2018; the **EUD** reports Deaf communities often
+reject avatars outright. The sellable product is **interpreter augmentation and compliance measurement**
+(patterns 173–174), not synthesis.
+
+**62/62 slugs probed this pass resolved via `git ls-remote`; 0 dead.** Every `NOASSERTION`/`NONE` badge
+was re-checked by reading the licence bytes, which is how the four NC repos and one API-mislabelled MIT
+repo (`sutton-signwriting/core-py`, actually **MIT © Steve Slevinski**) were found.
+
 ## 2026-11-29 — pass 65: the preservation-storage & custody plane (**61,270★ of archived object store, 8★ of custody proof, and a 0.4-point agent**)
 
 Plane chosen by word-boundaried grep of ~70 terms across all eight files **before any web call**: the KB had

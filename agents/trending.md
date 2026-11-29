@@ -9,6 +9,64 @@ updated: 2026-11-29
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-11-29 — pass 65: the preservation-storage & custody plane (**61,270★ of archived object store, 8★ of custody proof, and a 0.4-point agent**)
+
+Plane chosen by word-boundaried grep of ~70 terms across all eight files **before any web call**: the KB had
+the OAIS ingest end (pass 14) and the on-set offload end (pass 59) but `fixity` 0, `bit rot` 0, `OCFL` 0,
+`LTO` 0, `LTFS` 0, `tiering` 0, `rclone` 0, `SeaweedFS` 0, `siegfried` 0, `OpenFixity` 0, `CLAMS` 0,
+`NDSA` 0, `CoreTrustSeal` 0, `ISO 16363` 0.
+
+Verified 2026-11-29: existence by `git ls-remote` on every repo; **licences read as bytes**; counts and
+`archived` flags from `search/repositories`.
+
+### The three facts worth waking a practice lead for
+
+1. **`minio/minio` is `archived: true`.** 61,270★, last push **2026-04-24**, AGPL-3.0, README states the
+   community edition is source-only with no new prebuilt binaries and directs users to the vendor's
+   commercial AIStor. The default object store of media archiving is **abandoned upstream**, and the
+   console-only fork `OpenMaxIO/openmaxio-object-browser` (AGPL-3.0) does not replace the server. The
+   permissive, maintained substitute already has scale: **`seaweedfs/seaweedfs`, Apache-2.0, 36,310★,
+   pushed 2026-11-29.**
+2. **The step that proves preservation has been unmaintained for over eight years.** `WeAreAVP/fixity`
+   (the `AVPreserve/fixity` path redirects to it) is **archived, last push 2018-07-02**, AGPL-3.0, 42★, and
+   its README **names no successor**. The replacement, `openpreserve/OpenFixity`, is **Apache-2.0 with 8
+   stars and zero forks**, last push 2026-07-15, and its own README says **"Status: pre-alpha … Not yet
+   ready for use against collections you care about."** Fixity Pro's transfer to the Open Preservation
+   Foundation is the published lineage,† but the code is at eight stars.
+3. **An archive agent beat single-hop RAG by 0.4 points.** CLAMS-Agent (Brandeis doctoral dissertation,
+   Kelley Lynch) orchestrates ASR, on-screen text, visual captioning, speaker ID and entity extraction over
+   the CLAMS platform and scores **65.9% vs 65.5%** for single-hop RAG on 232 cleaned held-out free-text
+   questions.† No repository or licence located. **Sell archive AI on reusable annotations, not on accuracy
+   from orchestration.**
+
+### Movement this week
+
+| What moved | Evidence | Direction |
+|---|---|---|
+| LTO tape shipped capacity | Q1 2026 **+57% YoY**, after 2025 fell **9% to 160.3 EB**; 2024 record was **176.5 EB (+15.4%)**. Consortium credits LTO-9 adoption plus the LTO-10 ramp† | Up sharply, from a down year |
+| LTO-10 cartridge capacity | Two cartridges in the **same drive**: 30 TB native / 75 TB compressed, and **40 TB native / 100 TB at 2.5:1**, announced Nov 2025 on a thinner aramid base film; Fujifilm shipping the 40 TB since Jan 2026 and raising Odawara output **fivefold**† | Up |
+| LTO roadmap | Revised: **LTO-14 target now 365 TB native / 913 TB compressed**, down from an earlier 576 TB target, ~7 years out from Nov 2025. The programme states roadmap figures are goals† | Target cut |
+| EU cloud-switching economics | Data Act **Art. 29 "Gradual withdrawal of switching charges"**: from **12 January 2027** no switching charges, egress included, for the switching process; reduced, cost-capped charges until then† | A dated deadline, 44 days out |
+| NDSA Levels of Digital Preservation | **v2.1, March 2026** — adds an Environmental Sustainability Guide, leaf icons, updated definitions; states explicitly that **Level 4 is not the goal for every organization**; translations not yet updated† | Minor revision, useful framing |
+| OCFL specification | **No movement.** Latest release **1.1.1, dated 7 November 2024**, read from the repo's own `news/index.md` | Flat — a search snippet implied otherwise |
+| MediaConch (AV conformance) | **Last push 2021-09-29** — 5.2 years | Stalled |
+
+> **Correction recorded against a search snippet, not against a prior pass.** Search results framed OCFL
+> 1.1.1 as current news because `ocfl.io/news` *displays* it on a page that is maintained. The repository's
+> own news file dates it **2024-11-07**. A spec repo with commits today and a release from two years ago is
+> a **stable** spec, not an active one — and that changes the pitch from "track a moving standard" to "adopt
+> a frozen one", which is the easier sell.
+
+> **Method, carried forward.** `api.github.com/repos/{owner}/{repo}` **and now `github.com/{owner}/{repo}`
+> fetched by curl** both return the session-scope 403; `search/repositories` remains in scope (pass 64's
+> note holds), and **WebFetch against a github.com repo page works** where curl does not — that is how
+> stars were obtained for rows `search/repositories` did not return. Primary non-GitHub sources were
+> largely unreachable: **`lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`, `dpconline.org` and
+> `nordialaw.com` all fail DNS** under this session's egress policy, so every regulatory and market figure
+> in this pass carries `†`.
+
+† = secondary source, search-surfaced, not verified against the primary page from this session.
+
 ## 2026-11-29 — pass 64: the post-publication claim-verification plane (**the standard is healthy, openly governed, 240,000 records deep — and its consumer withdrew**)
 
 Plane located by word-boundaried grep of ~75 terms across all eight files before any web call. The KB had

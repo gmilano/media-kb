@@ -3390,3 +3390,63 @@ depend on the Apache-2.0 downloader, not vendor the GPL-2.0 application.
   code publishers — Meedan, AFP and Full Fact are.
 - **No open-source consumer of ClaimReview was located in any region.** Searched `claimreview`,
   `fact check tools api`, `MediaReview`. An informed gap, not an absence of search.
+
+## Preservation & archive-storage platforms — what to customise, and what is closed — added 2026-11-29 (pass 65)
+
+The pattern this KB looks for in a vertical platform (an Odoo, an OpenMRS, a Moodle: a real system a client
+already runs, which AI can be layered onto) **exists on this plane, but it stops at ingest.** Every open
+platform below manages *accession, description and access*. **None of them manages the storage tier beneath
+itself, and none provides custody proof over time** — which is why the commercial table that follows is not
+competition to displace but integration surface to plan around.
+
+### Open platforms you can deploy and extend
+
+| Platform | Repo | Licence (read as bytes) | Weight | What it actually gives a media archive | Boundary |
+|---|---|---|---|---|---|
+| **Archivematica** | [artefactual/archivematica](https://github.com/artefactual/archivematica) | **AGPL-3.0** (34,519 B) | 529★, pushed 2026-11-28 | OAIS-conformant SIP→AIP pipeline: format identification, normalisation, PREMIS metadata, **fixity at ingest**. The field's default. | **AGPL — operate for the client, never embed.** Fixity *at ingest* is not custody *over time*: that is the gap Pattern 166 fills. |
+| **AtoM** | [artefactual/atom](https://github.com/artefactual/atom) | **AGPL-3.0** (34,519 B) | 309★, pushed 2026-11-25 | Standards-based archival description and public access (ISAD(G), ISAAR). The access face of the above. | AGPL — same boundary. |
+| **Fedora** | [fcrepo/fcrepo](https://github.com/fcrepo/fcrepo) | **Apache-2.0** (10,836 B) | 255★, pushed 2026-11-27 | Durable repository core, **with an `fcrepo-persistence-ocfl` module** — OCFL-backed persistence under a permissive licence. | ✅ **The cleanest licence/architecture pairing in this tier.** Apache-2.0 means it can sit inside a Globant deliverable. |
+| **Invenio** | [inveniosoftware/invenio](https://github.com/inveniosoftware/invenio) | **MIT** (1,068 B) | 663★, pushed 2026-06-29 | Repository framework (the InvenioRDM lineage), modular, MIT throughout. | ✅ **The only MIT platform here** — the one that can be productised rather than hosted. New to this KB. |
+| **iRODS** | [irods/irods](https://github.com/irods/irods) | **BSD-3-Clause** (1,615 B) | 487★, pushed 2026-11-10 | Data virtualisation across heterogeneous storage under one namespace, metadata catalogue, and an **event-driven rule engine**. | ✅ The rule engine is the reason to pick it: **policy-driven tiering and scheduled fixity without writing an orchestrator.** New to this KB. |
+| **Islandora** | [Islandora/islandora](https://github.com/Islandora/islandora) | **GPL** (18,092 B) | — | Drupal-based repository front end; large cultural-heritage install base. | GPL — operate. |
+| **CLAMS appliance** | [clamsproject/clams-python](https://github.com/clamsproject/clams-python) | **Apache-2.0** (11,374 B) | 6★, pushed 2026-11-09 | The AI layer **built for AV collections**: ASR, on-screen text, scene detection and captioning as swappable apps emitting MMIF. | ✅ permissive, but **the appliance currently supports only locally mounted folders**† — plan the storage mount, not an S3 URL. |
+
+### The commercial tier — name it so nobody proposes forking it
+
+The storage-management layer a broadcast archive actually buys is **entirely proprietary**. Searches for an
+open project combining S3 intake, LTFS tape and policy tiering at petabyte scale returned **no such
+project**; the pieces exist separately (see `repos/foundations.md` pass 65) and the integration is the
+product being sold.
+
+| Product | What it does | Why it matters to a Globant engagement |
+|---|---|---|
+| **Archiware P5 Archive** | Archives objects arriving over an **S3 interface** onto LTO/LTFS, managing tapes, drives and libraries† | The reference shape of the integration. If a client runs it, the AI layer goes *beside* it, reading the catalogue. |
+| **SFS Media SF-Archive V3** | Tiers content across LTO, disk, object and public cloud on customer-defined rules, and **acts as an S3 endpoint so a MAM writes to the archive directly**† | The "MAM writes to S3, software decides the tier" pattern. Build against its S3 face. |
+| **Atempo Miria** | Petabyte-to-exabyte media archive movement using **LTFS, TAR and S3-compatible** formats† | Open *formats* under a closed mover — which is the escape hatch: the tapes stay readable. |
+| **IBM Spectrum Archive** | LTFS-based tiering of cold data from Spectrum Scale to tape† | Enterprise path for clients already on IBM storage. |
+| **Spectra Logic / Sony Optical Disc Archive** | Tape libraries; optical archive media† | Hardware tier. ODA is a *format* commitment — check end-of-life before designing around it. |
+
+**The one durable rule for this tier:** insist on an **open container format on the medium** — LTFS or TAR on
+tape, plain objects with BagIt or OCFL layout on disk. Every product above can write one. A client whose
+archive is in a vendor's proprietary container has bought a migration project they do not know about yet;
+a client whose archive is LTFS + BagIt can change vendors with `rclone` (MIT) and the LTFS reference
+implementation (BSD-3-Clause).
+
+### Repository certification — real, demanded, and with no tooling at all
+
+A three-tier trust framework exists and clients in cultural-heritage and public-media procurement are asked
+for it, yet **no open-source tooling for any tier was located**:
+
+| Tier | Scheme | Shape | Cost / cycle |
+|---|---|---|---|
+| Entry | **CoreTrustSeal** | Self-assessment with peer review | **€3,000** administrative fee; ~3-year renewal cycle† |
+| Middle | **nestor seal (DIN 31644)** | External audit, EMEA-anchored | — |
+| Top | **ISO 16363** | Full external audit by a certified body | ~4-year cycle per older sources† |
+
+A 2026 *Data Science Journal* comparative study finds the three share foundational preservation requirements
+and values while differing in implementation detail.† **The gap is the deliverable:** mapping a client's
+actual storage, manifests and fixity records onto a CoreTrustSeal self-assessment is consulting work with a
+fixed, published price point on the other side of it — and nobody has automated the evidence collection.
+
+† = secondary source, search-surfaced only; `lto.org`, `ndsa.org`, `dpconline.org`, `ocfl.io` and
+`eur-lex.europa.eu` all fail DNS under this session's egress policy.

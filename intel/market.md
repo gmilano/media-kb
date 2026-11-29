@@ -2065,6 +2065,32 @@ tooling adoption by North American broadcasters.**
   `ondyari/FaceForensics` (2,807★, custom research licence, stale since 2022-12-08) and
   `SCLBD/DeepfakeBench` (1,146★, custom CUHK-Shenzhen licence). **Neither is usable in a commercial
   deliverable.**
+### Pass 65 (2026-11-29) — the preservation-storage & custody layer in North America
+
+- **The scoping instrument is published, recent, and free: NDSA Levels of Digital Preservation v2.1 (March
+  2026).** It adds an Environmental Sustainability Guide, leaf icons on the matrix and updated definitions,
+  and it states explicitly that **Level 4 is not the goal for every organization**.† Use that sentence in
+  the room: it is the sector's own authority telling a client not to over-buy, which makes a staged
+  engagement credible instead of a downsell.
+- **The AV-archive AI stack on this plane is NA-anchored.** CLAMS is built and evaluated against the
+  **American Archive of Public Broadcasting**,† and the components are permissive — `clams-python`
+  (Apache-2.0, 6★) and `mmif` (Apache-2.0, 7★). A 2026 IASA Journal article reports processing **158 video
+  items from the AAPB's PBS Hawaiʻi collection**.† Small numbers, real institutional use: the reference
+  story a US public-media client will recognise.
+- **Carry the deflating number into the first meeting.** CLAMS-Agent (Brandeis dissertation) reached
+  **65.9% against 65.5% for single-hop RAG** on 232 held-out questions.† Quote archive AI on **reusable
+  annotations for cataloguing, search, description and review**, not on accuracy gains from orchestration.
+- **The custody build is the opportunity, and it is NDSA-shaped.** No maintained collection-aware integrity
+  monitor has existed since **2 July 2018** (`WeAreAVP/fixity`, archived); the successor is **8★ pre-alpha**.
+  A fixity service whose output maps row-by-row onto NDSA v2.1 levels is a deliverable a US library,
+  broadcaster or studio archive can put in a board paper. See `compose/patterns.md` Pattern 166.
+- **Forward-looking hook, flagged as draft.** FADGI's **TCR4CAP** draft covers provenance and authenticity
+  for AI-era content and borrows NDSA-style tiering to describe **institutional capacity**.† Draft status
+  unconfirmed — raise it as direction, never as a requirement.
+- **Licence trap specific to this region's search results:** the first-page answer for "object storage" is
+  **MinIO** — 61,270★, AGPL-3.0 and **archived since a 2026-04-24 push**. Any NA reference architecture
+  naming it is now out of date; the substitution is SeaweedFS (Apache-2.0, 36,310★).
+
 ### EMEA
 
 - **EU AI Act Article 50 is the forcing function, and the date is now confirmed.** Transparency
@@ -4329,6 +4355,35 @@ spelling), not as a security tool.
   Network has no GitHub organisation** — and `org:AfricaCheck` returns **zero repositories**. Across EMEA's
   Africa footprint, no claim-verification code publisher was located at all. The code publishers on this
   plane are Meedan, AFP and Full Fact, not the standards bodies.
+### Pass 65 (2026-11-29) — the preservation-storage & custody layer in EMEA
+
+- **This region has the plane's only hard deadline, and it is about money, not content.** EU Data Act
+  **Article 29, "Gradual withdrawal of switching charges"**: from **12 January 2027**, providers of data
+  processing services may impose **no switching charges**, including egress charges for the switching
+  process; until then only **reduced charges capped at costs directly linked to the switch**.† For a media
+  archive — the largest and least portable data a broadcaster owns — this converts "we are locked into our
+  cloud" from a complaint into a **dated project**.
+- **Sell the window, and sell the scope limits honestly.** Ongoing egress to end users remains
+  chargeable;† parallel multi-cloud traffic remains chargeable **at no more than actual technical cost**
+  (Art. 34(2));† standard service fees and early-termination penalties are **not** switching charges
+  (Art. 2).† A proposal that promises "free egress from January" will be wrong in front of the client's
+  finance team. One commentary notes a possible pending amendment and says the current Data Act applies
+  until any new text is adopted — **do not plan on the date moving.**†
+- **The build is permissive and already exists:** `rclone` (**MIT**, 61,360★, 70+ backends) plus a manifest
+  and inventory layer. MIT means it ships inside the deliverable. See Pattern 168.
+- **Sovereignty is the demand signal underneath it.** The DPP's European Media Trends 2026 names AI as the
+  dominant driver of strategic change **and** records rising digital-sovereignty interest;† an imec-SMIT
+  (VUB) May 2026 report argues value accrues to whoever controls infrastructure, data, models and rights,
+  with smaller regional players at risk.† Vendor commentary warns that cloud DAM tools often depend on AI
+  engines hosted outside Europe.† Residency is about location; **sovereignty also demands cryptographic
+  control, operational transparency and a tested exit path**† — and the exit path is exactly what Article 29
+  makes cheap.
+- **The certification engagement is EMEA-anchored.** The middle tier of the trust framework is the
+  **nestor seal (DIN 31644)**, with **CoreTrustSeal** below it (self-assessment plus peer review, **€3,000**
+  administrative fee, ~3-year renewal) and **ISO 16363** above.† **No open tooling exists for any tier** —
+  evidence assembly is the billable work. The Open Preservation Foundation, steward of OpenFixity, is itself
+  EMEA-based, which makes contribution a credible route to reference status.
+
 ### APAC
 
 - **Four separate labeling regimes landed in 2026** — the most regulated region for synthetic media,
@@ -6553,6 +6608,34 @@ no APAC media-sector ISAC equivalent to ME-ISAC was identified.
   India.** Searches covered the plane's full vocabulary. That is a gap in our knowledge, **not** evidence
   of inactivity — and for Japan, Korea and the ASEAN markets it means a Globant engagement would be
   building, not adapting.
+### Pass 65 (2026-11-29) — the preservation-storage & custody layer in APAC
+
+- **India has the region's largest funded mandate on this plane, and it is behind its own targets.** The
+  **National Film Heritage Mission** reports **1,469 titles / 4.3 lakh minutes digitised** as of a December
+  2025 government release,† against programme targets of condition assessment and preventive conservation
+  for **~150,000 reels**, digitisation of **~3,500 films** and restoration of **~2,000 landmark films**.†
+  Earlier reporting puts the restoration tender at **₹363 crore** and records **1,433 celluloid reels
+  conserved** with L'Immagine Ritrovata.† The I&B Secretary reviewed NFAI digitisation on **4 April 2026**
+  and **no figures were published with that review**.†
+- **Stated gap, not a silence: no 2026 digitisation or restoration total for NFHM was located.** The newest
+  countable figure is from December 2025. For a proposal this is useful rather than fatal — the mission is
+  **roughly 42% of its digitisation target** on the last published count, so the gap between mandate and
+  delivery is the engagement, and the missing 2026 number is the first thing to ask for in discovery.
+- **The commercial driver is residency, and it is quantified.** IDC reports about **one third of APAC
+  governments planning sovereign cloud adoption by 2026**;† Forrester expects **roughly half of APAC
+  enterprises to make in-region infrastructure and data residency a top criterion** for cloud and AI
+  platforms.† For archives this lands directly on where petabytes sit and who can compel access to them.
+- **Two informed gaps, declared explicitly so nobody reads them as coverage.** First, **no APAC-specific
+  media-archive data-localisation rule was located** — searches covered sovereign cloud, data residency,
+  broadcaster storage and localisation across Australia, India, Singapore and Japan, and returned general
+  sovereign-cloud forecasts plus one piece about **Africa**, not APAC. Second, **not one repository on this
+  entire plane was traced to an APAC origin.** Both are gaps in this KB's knowledge, **not** evidence of
+  inactivity — and both mean an APAC engagement here is **building, not adapting**.
+- **What that implies commercially:** APAC public broadcasters are reported to be exploring AI for newsroom
+  workflows, **archiving** and verification in markets such as Australia and Singapore,† so the demand is
+  described even though the open tooling is absent. The permissive stack in `repos/foundations.md` pass 65
+  is origin-neutral; the localisation work is the regional asset worth building and keeping.
+
 ### LATAM
 
 - **Mexico now has the region's first sector-specific AI law for entertainment.** Amendments to the
@@ -8790,6 +8873,37 @@ decayed tooling. The evidence is specific, not impressionistic.**
 - **Informed gap:** no consolidated 2026 LATAM media-AI adoption statistics were found, and no
   media-specific AI rules were located for **Brazil, Chile or Colombia** — searched, not found. Mexico is
   the only confirmed sector-specific instrument in the region.
+### Pass 65 (2026-11-29) — the preservation-storage & custody layer in LATAM
+
+- **Brazil has just given this plane a ten-year policy horizon.** The Ministry of Culture launched a
+  **plano decenal de preservação audiovisual** at CineOP on **2 July 2026**, with the goal of a state
+  policy by **2035** and the **Cinemateca Brasileira as anchor institution**.† A decadal plan is the rarest
+  thing in this KB: a procurement horizon longer than a political cycle.
+- **The anchor institution publishes countable throughput.** Cinemateca's first-half 2026 report records
+  **684 preservation status reports** and **4,545 technical analyses** between January and June 2026, and
+  the **Geraldo Sarno collection transferred in May 2026**.† Post-fire, roughly **3,000 surviving reels were
+  catalogued and digitised during 2023–24** under the Nitratos project,† and the **Canal 100** football
+  newsreel recovery — the largest Brazilian football archive — is slated to conclude in **2026** with a
+  touring exhibition.†
+- **The newest accession is a magnetic-media migration problem, not a film problem.** Cinemateca is
+  accessioning the archive of indigenous film-maker **Siã Huni Kui** — reported as its **first
+  institutionally accessioned indigenous collection**, over 20 years of recording in Amazonia on **VHS,
+  Hi8, MiniDV and DVD**.† Those four formats are all **obsolete carriers with failing playback hardware**,
+  which puts the work in the capture-and-custody chain of this plane rather than in the film-restoration
+  plane of pass 52. This is the most concrete, most dated and most fundable archive brief in the region.
+- **The constraint is funding stability, and it is on the record.** Coverage marking the institution's 80th
+  year reports it still seeking consistent financing and not wanting to remain hostage to political
+  cycles.† Scope in stages that each produce a standalone artefact — a fixity register, a format inventory,
+  a migration plan — rather than one multi-year programme that a budget cycle can strand.
+- **Capability is being built locally and on a date.** Cinemateca's *Imersão nas Áreas Técnicas 2026* runs
+  film-preservation activities **7–11 December 2026**, with applications closed 1 November.† A regional
+  engagement that contributes Portuguese-language documentation and training materials to the permissive
+  stack compounds, exactly as the Spanish-language word list did in pass 40.
+- **Opportunity sized honestly:** there is **no market figure for preservation storage in LATAM**, and this
+  pass did not find one in any region. What exists instead is a decadal plan, a named anchor institution
+  with published throughput, a dated obsolete-carrier collection and a training calendar. **Those are
+  better than a market estimate** — they are countable commitments.
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -12659,3 +12773,68 @@ is proprietary or absent.
 † = secondary source (trade press, law-firm roundup, vendor or practitioner blog), reached via search only
 and **not** verified against the primary source from this session. The IFPI figures are attributed to the
 Global Music Report 2026 as reported by IFPI's own release and trade summaries of it.
+
+## Market size — pass 65 addendum (2026-11-29): the preservation-storage plane, where **the only honest numbers are tape shipments and a certification fee**
+
+**No market figure for media preservation storage was located in any region.** Searched globally and per
+region across the plane's vocabulary — archive storage tiering, LTO/LTFS, fixity, object storage for
+broadcast, digital preservation. What came back was either the **general** "AI in media" aggregate (not
+attributable to this plane) or vendor marketing. **Per this KB's standing rule, that means this is a gap,
+not an opportunity with a number on it.** The figures below are the ones that *are* countable.
+
+### What is countable: shipped tape capacity
+
+| Period | Shipped LTO capacity | Change | Confidence |
+|---|---|---|---|
+| 2024 | **176.5 EB** | **+15.4%** — an all-time record† | † trade press citing the LTO Program |
+| 2025 | **160.3 EB** | **−9%** — still described as second-highest on record† | † trade press citing the LTO Program |
+| Q1 2026 | — | **+57% YoY**, credited to LTO-9 adoption plus the LTO-10 ramp† | † trade press citing the LTO Program |
+| FY2026 | **not published** | a **200–251 EB projection** exists but is a contributor's extrapolation from one quarter† | ⛔ projection, **not data** |
+
+Three caveats that must travel with these numbers: they measure **shipped capacity, not cartridges,
+installations or organisations**;† **video, images and encrypted data do not compress**,† so for a media
+archive only **native** capacity is real (LTO-10: **30 TB** and **40 TB** native cartridges in the same
+drive, *not* the 75 TB / 100 TB compressed headlines†); and the **roadmap target was cut** — LTO-14 now
+**365 TB native / 913 TB compressed**, down from 576 TB, about seven years out from the November 2025
+announcement, with the programme stating roadmap figures are goals.†
+
+### What is countable: a published price on the certification side
+
+**CoreTrustSeal charges a €3,000 administrative fee** with a renewal cycle of roughly three years;† above it
+sit the **nestor seal (DIN 31644)** and **ISO 16363**, both external audits.† **No open tooling exists for
+any of the three.** A published fee plus an absent toolchain is a better basis for a proposal than a market
+estimate: it tells you what the client already budgets and what they cannot buy.
+
+### What is countable: the open-source weight, and where it is not
+
+| Plane step | Permissive weight available | Note |
+|---|---|---|
+| Move bytes | **61,360★** (rclone, MIT) | the EU Data Act exit path |
+| Hold bytes | **36,310★** (SeaweedFS, Apache-2.0) | because MinIO's 61,270★ are **archived** |
+| Write tape | **367★** (LTFS reference impl., BSD-3-Clause) | the tape tier's only open component |
+| Identify / validate | **673★** (Siegfried, JHOVE, FIDO, MediaConch) | MediaConch stale since 2021-09-29 |
+| Package / lay out | **346★** (bagit-python CC0, ocfl-py, rocfl, ocfl-java) | OCFL spec frozen at 1.1.1 (2024-11-07) |
+| **Prove custody** | **8★** (OpenFixity, Apache-2.0, pre-alpha) | predecessor archived, last push **2018-07-02** |
+| Certify the repository | **0** | nothing located |
+
+**The ratio is the finding: roughly 98,000★ to move and hold the bytes, 8★ to prove they are still the
+bytes.** A preservation client is buying the 8★ step. Everything else is already built, permissively
+licensed and free.
+
+### Regional demand signals, where a figure exists at all
+
+- **EMEA:** no plane-level market size; instead a **dated cost event** — Data Act Art. 29 ends switching
+  charges on **12 January 2027**.† Sovereignty demand recorded qualitatively by the DPP and imec-SMIT.†
+- **APAC:** no plane-level market size; **~1/3 of governments** planning sovereign cloud by 2026 (IDC)† and
+  **~half of enterprises** making in-region residency a top cloud/AI criterion (Forrester).† India's NFHM
+  is the one funded mandate with published units: **1,469 titles digitised** against a **~3,500** target,
+  restoration tender **₹363 crore**.†
+- **LATAM:** no plane-level market size; a **ten-year** state-policy plan launched 2026-07-02 with
+  Cinemateca Brasileira as anchor, and published throughput of **684 preservation reports / 4,545 technical
+  analyses** in 1H2026.†
+- **North America:** no plane-level market size; the countable artefact is **NDSA Levels v2.1 (March
+  2026)**† and a reference deployment of **158 AAPB video items** through CLAMS.†
+
+† = secondary source, search-surfaced only. `lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`,
+`dpconline.org` and `nordialaw.com` **all fail DNS** under this session's egress policy, so none of the
+market or regulatory figures above could be checked against a primary page from this session.

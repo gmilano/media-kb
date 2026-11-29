@@ -9912,3 +9912,233 @@ published, dated, reproducible methodology from a fact-checking organisation.
 
 † = secondary source, search-surfaced, not verified against the primary page from this session; see
 `intel/trends.md` pass 64.
+
+## Preservation-storage & custody recipes — added 2026-11-29 (pass 65)
+
+Every repo named below was verified on 2026-11-29: existence by `git ls-remote`, **licence read as bytes**,
+weight and `archived` flags from `search/repositories`. The plane's shape in one line: **moving and holding
+bytes is a solved, permissively-licensed problem with ~98,000★ behind it; proving the bytes are unchanged
+has 8★ and a "pre-alpha" warning.**
+
+## Pattern 166 — The custody register: build the one step this plane has never maintained
+
+**The hole, stated as fact.** `WeAreAVP/fixity` (AGPL-3.0, 42★) is **archived with a last push of
+2018-07-02** and names no successor. `openpreserve/OpenFixity` (Apache-2.0, 8★, 0 forks, pushed 2026-07-15)
+says in its own README: **"Status: pre-alpha … Not yet ready for use against collections you care about."**
+There has been **no maintained, collection-aware integrity monitor for over eight years.**
+
+**Why the general-purpose tools do not close it.** `cshatag` (MIT, 304★), `chkbit` (MIT, 184★) and `bitrot`
+(MIT, 263★, stale since 2023-08-31) all detect corruption competently. **None of them knows what an
+accession, a collection or an AIP is**, so none can answer the only question a preservation client asks:
+*"is collection X still intact, and can you prove it for the last 18 months?"*
+
+**The build — every component permissive:**
+
+1. **Detection engine — `rfjakob/cshatag` (MIT, 304★).** Stores each file's SHA-256 in **extended
+   attributes**, so the proof travels with the file and there is no database to lose. Its rule is the right
+   one: *mtime unchanged but checksum changed* ⇒ `<corrupt>`. Run it read-only; **never pass `-fix`**, which
+   overwrites the stored hash and destroys the evidence.
+2. **Collection semantics — `LibraryOfCongress/bagit-python` (CC0 / public domain, 277★).** Bag each
+   accession; `payload-oxum` gives a cheap pre-check before any full hash pass. CC0 means no licence
+   obligation at all.
+3. **Versioned object layout — `zimeon/ocfl-py` (MIT, 25★) or `pwinckles/rocfl` (Apache-2.0 + MIT, 23★).**
+   OCFL gives you an inventory with a content-addressed history, which is what turns "we hashed it" into
+   "we can show when it changed". `rocfl` works over **local filesystem or S3**, so one tool covers both
+   tiers. The spec is **frozen at 1.1.1 (2024-11-07)** — adopt it without fear of churn.
+4. **Format identity at the boundary — `richardlehane/siegfried` (Apache-2.0, 274★, v1.11.9).** Record the
+   PRONOM identification **at ingest and again at each audit**: a format that "changes" between audits means
+   either corruption or an undocumented migration, and both are findings.
+5. **Scheduling and policy — `irods/irods` (BSD-3-Clause, 487★).** Its event-driven **rule engine** fires
+   audits on accession, on a calendar, or on a storage event, across heterogeneous back ends under one
+   namespace. This is the component that stops you writing an orchestrator.
+6. **The deliverable itself — a custody register.** Append-only, one row per (object, audit date, hash,
+   result), mapped to **NDSA Levels of Digital Preservation v2.1** rows so the client can see which level
+   each collection actually meets.† Use NDSA's own statement that **Level 4 is not the goal for every
+   organization**† to scope *down* credibly.
+
+**What makes this sellable rather than speculative:** every part is MIT / Apache-2.0 / BSD-3 / CC0, so the
+whole register ships inside a client deliverable; and the thing being built is **the only step on the plane
+with no maintained incumbent**, so there is no vendor to displace.
+
+## Pattern 167 — The MinIO exit (the migration a client does not yet know they need)
+
+**The trigger.** `minio/minio` is **`archived: true`**, 61,270★, AGPL-3.0, last push **2026-04-24**, with a
+README stating the community edition is source-only, carries no new prebuilt binaries, is no longer
+maintained, and directing users to the vendor's commercial AIStor. `OpenMaxIO/openmaxio-object-browser`
+(AGPL-3.0) forks **the console UI, not the server**, and is reported stalled.†
+
+**The decision table — hand this to the client's architect:**
+
+| Option | Licence | Weight | Operate? | Embed in a product? |
+|---|---|---|---|---|
+| **SeaweedFS** | **Apache-2.0** | 36,310★, pushed 2026-11-29 | ✅ | ✅ **yes — the recommendation** |
+| Ceph (RGW) | GPL-2.0/LGPL-2.1/LGPL-3.0 | 17,273★ | ✅ if they already run Ceph | ⛔ |
+| Garage | AGPL-3.0 | 4,944★ | ⚠️ best multi-site fit, AGPL cost | ⛔ |
+| MinIO | AGPL-3.0 | 61,270★ | ⛔ **archived** | ⛔ |
+
+**The migration, three steps:** (1) inventory with `rclone lsjson` and checksum with `rclone check` — MIT,
+61,360★, 70+ backends; (2) stand up SeaweedFS behind the same S3 endpoint name; (3) `rclone sync` with
+`--checksum`, then re-run `rclone check` and keep **both** reports as the evidence pack. The S3 API is the
+compatibility layer, so application code above it should not change — **verify that claim per client rather
+than asserting it**, because S3 feature coverage differs at the edges (object lock, versioning, lifecycle).
+
+**Where the money is:** this is a migration with a *licence* reason (AGPL out of a shipped product), a
+*maintenance* reason (archived upstream) and an *audit* reason (the check reports). Few infrastructure
+proposals get three independent justifications.
+
+## Pattern 168 — The Data Act exit path (EMEA, and the deadline is 12 January 2027)
+
+**The lever.** EU Data Act **Article 29, "Gradual withdrawal of switching charges"**: from **12 January
+2027** no switching charges — egress for the switching process included — may be imposed; until then only
+**reduced charges capped at the costs directly linked to the switch**.† The media archive is the single
+largest, least portable dataset a broadcaster owns, which makes it the asset this clause was effectively
+written for.
+
+**Build it as three artefacts, all permissive:**
+
+1. **A portability inventory** — `rclone lsjson` across every bucket and tier, producing object counts,
+   sizes, storage classes and a per-tier egress estimate. MIT, so it ships.
+2. **A rehearsed switch** — a `rclone sync` of a representative subset to the target, timed, with
+   `rclone check` output retained. This converts "we could leave" into a measured number of days.
+3. **A standing manifest** — BagIt (CC0) or OCFL (MIT) layout on the target so the archive is readable
+   without the vendor's catalogue. **This is the part that survives the next migration too.**
+
+**The four limits that must be in the proposal** (a promise of "free egress in January" will not survive
+the client's finance review): ongoing egress to end users remains chargeable;† parallel multi-cloud traffic
+remains chargeable at **no more than actual technical cost** under Art. 34(2);† standard service fees and
+early-termination penalties are **not** switching charges under Art. 2;† and one commentary notes a possible
+pending amendment while confirming the current Act — including the 12 January 2027 date — applies until any
+new text is adopted.† **Do not plan on the date moving, and do not promise it will not.**
+
+**Sell it before the date, not after.** The window where switching is *cheap but not yet free* is the window
+in which a client will pay for the rehearsal; after January the switch is free and the consulting value
+drops to the manifest work alone.
+
+## Pattern 169 — The licence gate that reads the tree, not the metadata
+
+**Why this pattern exists.** Earlier passes in this KB rightly recommended CI gates that fail a build on
+`NOASSERTION`. **On this plane that gate rejects seven usable projects, one of which is public domain.**
+
+| Repo | SPDX field says | Actually is (read as bytes) | Where |
+|---|---|---|---|
+| `ceph/ceph` | `NOASSERTION` | **GPL-2.0 / LGPL-2.1 / LGPL-3.0** | `COPYING`, 9,598 B, Debian dep5 |
+| `openzfs/zfs` | `NOASSERTION` | **CDDL-1.0** | `LICENSE`, 18,924 B |
+| `openpreserve/jhove` | `NOASSERTION` | **LGPL-2.1** | `LICENSE` — which misspells it "Lessor" |
+| `openpreserve/fido` | `NOASSERTION` | **Apache-2.0** | `LICENSE.txt`, only **616 B** — a declaration, not the text |
+| `duplicati/duplicati` | `NOASSERTION` | **MIT** + a "portions" section | `LICENSE`, 1,743 B |
+| `borgbackup/borg` | `NOASSERTION` | **BSD** | `LICENSE`, 1,551 B |
+| `LibraryOfCongress/bagit-python` | **`NONE`** | **CC0 / public domain** | README badge + `License :: Public Domain` in `pyproject.toml` |
+| `MediaArea/MediaConch` | **`NONE`** | **GPL-3.0-or-later *and* MPL-2.0** | `SourceCode/*/License.GPLv3.html` (34,294 B), `License.MPLv2.html` (18,495 B) |
+| `OCFL/spec` | **`NONE`** | **nothing found after a full clone** | — |
+
+**The gate, in the order that works:** (1) read the SPDX field; (2) if it is `NOASSERTION` or `NONE`, fetch
+licence filenames from the raw channel across `main` and `master` — nine filenames, because `COPYING`,
+`License.md` and `LICENSE-MIT` all appear here; (3) if raw 404s, **shallow-clone and search the tree**,
+because MediaConch's licences are three directories down and bagit-python's is a packaging classifier;
+(4) only after all three may the build fail. **Eight of nine rows above resolve to a real licence, and six
+are more permissive than the metadata implied.** A metadata-only gate does not protect you — it costs you
+OpenZFS, Ceph and public-domain BagIt.
+
+## Pattern 170 — Quoting the tape tier without overselling it
+
+**The one open component.** `LinearTapeFileSystem/ltfs` — **BSD-3-Clause**, 367★, pushed 2026-11-27 — is the
+reference implementation of the LTFS format and mounts a tape as a filesystem. It targets **LTFS Format
+Specification 2.4** with 2.5.1 published in its install table, and supports IBM LTO5–LTO9 and TS-series
+drives. **Everything above it — library management, tiering policy, S3-to-tape gateways — is commercial:**
+Archiware P5 Archive, SFS Media SF-Archive V3, Atempo Miria, IBM Spectrum Archive.† A search for an open
+project combining S3 intake, LTFS and policy tiering at petabyte scale **returned no such project.**
+
+**Therefore: integrate, never fork.** The Globant position in the tape tier is the **AI and catalogue layer
+beside** the vendor's mover, plus one non-negotiable architectural demand — **an open container on the
+medium** (LTFS or TAR on tape; plain objects in BagIt or OCFL layout on disk). Every product above can write
+one, and a client who has it can change vendors with `rclone` (MIT) and the LTFS reference implementation
+(BSD-3).
+
+**The capacity sentence to use, and the one to avoid.** Say: *"LTO-10 holds 30 TB or 40 TB native per
+cartridge depending on the cartridge, in the same drive."*† Do **not** say 75 TB or 100 TB — those are
+2.5:1 compressed figures, and **video, images and encrypted data do not compress**.† Note also that the
+roadmap target was **cut**: LTO-14 is now **365 TB native**, down from 576 TB, ~7 years out from November
+2025, and the programme states roadmap figures are goals.† On demand: shipped capacity fell **9% in 2025 to
+160.3 EB**, then **Q1 2026 rose 57% YoY**; the circulating **200–251 EB** figure for full-year 2026 is an
+**extrapolation from one quarter, not data.**†
+
+## Pattern 171 — The AV-archive AI layer on CLAMS, and the 0.4-point conversation
+
+**The stack, all Apache-2.0:** `clamsproject/clams-python` (6★, pushed 2026-11-09, PyPI 1.7.4 dated
+2026-09-01†) as the SDK, `clamsproject/mmif` (7★) as the interchange format — MMIF 1.2.0† — and
+`clamsproject/mmif-python` (2★) for bindings. Apps wrap ASR, on-screen-text extraction, scene detection,
+visual captioning, speaker ID and entity extraction, each swappable, each emitting MMIF. Built and evaluated
+against the **American Archive of Public Broadcasting**;† a 2026 IASA Journal article reports **158 video
+items from the AAPB PBS Hawaiʻi collection** processed through it.†
+
+**Wire it to Pattern 166, not instead of it.** Run CLAMS apps at accession, store MMIF **alongside** the
+object inside the OCFL/BagIt structure, and hash the MMIF too. The annotations then inherit the custody
+register's proof, which is what makes them admissible as catalogue data years later.
+
+**The conversation to have on day one.** CLAMS-Agent (Brandeis doctoral dissertation, Kelley Lynch,
+"Tool-Orchestrated Video Understanding for Television Broadcast Archives") orchestrates exactly these tools
+and scored **65.9% against 65.5% for single-hop RAG on 232 cleaned held-out free-text questions**.†
+**That is +0.4 points for an entire orchestration layer.** So: sell **reusable annotations** that serve
+cataloguing, search, description and review — the dissertation's own framing† — and **do not sell accuracy
+gains from agentic orchestration on archive QA**. Two further constraints to design around: **no repository
+or licence for CLAMS-Agent was located** (research to cite, not code to deploy), and the CLAMS **appliance
+ships as Docker containers over a shared local folder, supporting only locally mounted folders**† — so plan
+a mount, not an S3 URL.
+
+## Pattern 172 — The LATAM obsolete-carrier desk (a dated brief, inside a ten-year plan)
+
+**The specific opportunity.** Cinemateca Brasileira is accessioning the archive of indigenous film-maker
+**Siã Huni Kui** — reported as its first institutionally accessioned indigenous collection, 20+ years of
+recording in Amazonia on **VHS, Hi8, MiniDV and DVD**.† All four are **obsolete carriers with failing
+playback hardware**, which places this in the capture-and-custody chain of *this* plane, not the
+film-restoration plane of pass 52.
+
+**The policy cover is unusually long.** Brazil's Ministry of Culture launched a **plano decenal de
+preservação audiovisual** at CineOP on **2 July 2026**, targeting a state policy by **2035**, with
+Cinemateca as anchor institution.† The institution publishes throughput — **684 preservation status reports
+and 4,545 technical analyses in 1H2026**, with the Geraldo Sarno collection transferred in May 2026† — and
+has prior form at scale: roughly **3,000 post-fire reels catalogued and digitised in 2023–24** (Nitratos),†
+with the **Canal 100** football-newsreel recovery concluding in 2026.†
+
+**The build, staged so a budget cycle cannot strand it** — because coverage of the institution's 80th year
+reports it still seeking consistent financing:†
+
+1. **Format inventory** (weeks): `siegfried` (Apache-2.0) over whatever has already been transferred, plus a
+   physical carrier census. Deliverable: what exists, on what, and in what order it will fail.
+2. **Custody register from day one** (Pattern 166): bag each accession as it is digitised, hash into xattrs,
+   OCFL inventory. Deliverable: provable intake, standalone and useful even if the programme pauses.
+3. **Migration plan with a playback-hardware risk column** — the scarce resource for Hi8 and MiniDV is
+   working decks and the people who can align them, not disk.
+4. **Contribute Portuguese-language documentation and training material** to the permissive stack, timed
+   against Cinemateca's *Imersão nas Áreas Técnicas* (film preservation activities **7–11 December 2026**).†
+   Regional-language contribution compounds into reference status — the pass-40 Spanish word-list lesson,
+   applied to a different plane.
+
+## ⛔ What not to promise in this plane (pass 65)
+
+- **Do not propose MinIO.** 61,270★ and `archived: true` since a 2026-04-24 push. It is still the first
+  search result and still in circulating reference architectures. Proposing it is a diligence failure.
+- **Do not present OpenFixity as production-ready.** Its own README says **pre-alpha, "not yet ready for
+  use against collections you care about"**. Contribute to it, cite it as the direction of travel, or build
+  Pattern 166 — do not deploy it as the client's proof of custody.
+- **Do not quote compressed tape capacity to a media client.** 75 TB and 100 TB assume compression that
+  video, images and encrypted data do not achieve.†
+- **Do not quote 200–251 EB as 2026 tape demand.** It is an extrapolation from one quarter.†
+- **Do not promise "free egress from January 2027."** Article 29 covers **the switching process**; ongoing
+  egress to end users and parallel multi-cloud traffic remain chargeable (the latter at cost, Art. 34(2)).†
+- **Do not fail a build on `NOASSERTION` alone.** It would reject OpenZFS, Ceph, JHOVE, FIDO, Duplicati,
+  Borg and public-domain BagIt. Read the tree (Pattern 169).
+- **Do not promise agentic archive QA will beat RAG.** The one measured comparison on this plane is
+  **65.9% vs 65.5%**.†
+- **Do not claim MediaConch is current.** Last push **2021-09-29**; it is still the only preservation-grade
+  Matroska/FFV1/LPCM conformance checker, so use it — and tell the client it is 5 years stale and that
+  **MPL-2.0 is the usable arm**, not the GPL one.
+- **Do not offer a CoreTrustSeal, nestor or ISO 16363 certification as a product.** They are audits of the
+  *client's* repository; what Globant can sell is the **evidence assembly**, for which no tooling exists.†
+- **Do not state a market size for preservation storage.** None was found in any region. The countable
+  numbers are tape shipments, the **€3,000** CoreTrustSeal fee, and India's and Brazil's published unit
+  counts.
+
+† = secondary source, search-surfaced only, not verified against the primary page from this session;
+`lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`, `dpconline.org` and `nordialaw.com` all fail DNS
+under this session's egress policy. See `intel/trends.md` pass 65.

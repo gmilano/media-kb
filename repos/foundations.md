@@ -6700,3 +6700,77 @@ structured data" is building on a one-repo foundation**, while one framed as "me
 says about our subject" is building on 2,500★ of permissive prior art.
 
 † = secondary source, search-surfaced only, not verified against the primary page from this session.
+
+## The preservation-storage & custody layer — the infrastructure a media archive actually runs on — measured 2026-11-29 (pass 65)
+
+Infrastructure side of the plane opened in `agents/top.md` pass 65. Every row below: existence by
+`git ls-remote`, **licence read as bytes** (raw channel, or shallow clone where raw 404s),
+stars/forks/`pushed_at`/`archived` from `search/repositories`, all on 2026-11-29.
+
+### Tier 1 — move the bytes (the plane's largest permissive asset)
+
+| Repo | Licence (read) | Stars | State | Why it matters here |
+|---|---|---|---|---|
+| [rclone/rclone](https://github.com/rclone/rclone) | **MIT** (`COPYING`, 1,095 B; SPDX agrees) | **61,360★** | pushed 2026-11-27 | 70+ storage backends behind one interface. This is the **cloud-exit tool** — the thing that makes the EU Data Act's 12 January 2027 switching window executable rather than theoretical. MIT, so it ships inside a deliverable with no conditions. |
+| [restic/restic](https://github.com/restic/restic) | **BSD-2-Clause** (SPDX agrees) | 37,543★ | pushed 2026-11-28 | Deduplicating, encrypted, append-only-capable. **Already in this KB from pass 53** (TPN/security plane) — the same binary serves both planes, which is a reuse argument, not a new find. |
+| [duplicati/duplicati](https://github.com/duplicati/duplicati) | **MIT** (`LICENSE`, 1,743 B) — the file adds a *"portions of this software are licensed as follows"* section, so audit before embedding. SPDX says `NOASSERTION` | 15,234★ | pushed 2026-11-28 | Scheduled, versioned backup to cloud targets with a web UI. |
+| [borgbackup/borg](https://github.com/borgbackup/borg) | **BSD** (`LICENSE`, 1,551 B; copyright header precedes the grant). SPDX says `NOASSERTION` | 13,959★ | pushed 2026-11-28 | Deduplicating archiver, strong local-first story. |
+
+### Tier 2 — hold the bytes (and the plane's hardest licence fact)
+
+| Repo | Licence (read) | Stars | State | Verdict for a Globant deliverable |
+|---|---|---|---|---|
+| [minio/minio](https://github.com/minio/minio) | **AGPL-3.0** (`LICENSE`, 34,523 B) | **61,270★** | **`archived: true`; last push 2026-04-24** | ⛔ **Do not start here, and migrate off it.** The default S3-compatible object store of the media-archive world is **archived on GitHub**. Its README states the community edition is source-only with no new prebuilt binaries, that the repository is no longer maintained, and points to the vendor's commercial AIStor. AGPL *and* abandoned. |
+| [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | **Apache-2.0** (`LICENSE`, 11,337 B; SPDX agrees) | **36,310★** | pushed 2026-11-29 | ✅ **The replacement.** Permissive, actively pushed *today*, S3-compatible, designed for very large object counts. The single most important substitution in this plane. |
+| [ceph/ceph](https://github.com/ceph/ceph) | **GPL-2.0 + LGPL-2.1 + LGPL-3.0** — read from `COPYING` (9,598 B, Debian dep5 format: *"License: LGPL-2.1 or LGPL-3"*). SPDX says `NOASSERTION` | 17,273★ | pushed 2026-11-29 | ✅ to **operate** (object/block/file in one cluster, erasure coding, S3 via RGW). ⛔ to **embed**. Infrastructure the client runs, not code you ship. |
+| [openzfs/zfs](https://github.com/openzfs/zfs) | **CDDL-1.0** (`LICENSE`, 18,924 B). SPDX says `NOASSERTION` | 12,600★ | pushed 2026-11-27 | ✅ as the **filesystem under** the archive — end-to-end checksumming and scrub are the cheapest bit-rot defence that exists. CDDL is file-level copyleft and GPL-incompatible: a deployment choice, not a library choice. |
+| [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) | **AGPL-3.0** (`LICENSE`, 34,523 B; SPDX agrees) | 4,944★ | pushed 2026-11-29 | ⚠️ Technically the best fit for **multi-site, small-to-medium, failure-tolerant** archives, and actively developed — but **AGPL**, and GitHub is only a mirror of `git.deuxfleurs.fr`. Operate it or stay away; never embed. |
+| [OpenMaxIO/openmaxio-object-browser](https://github.com/OpenMaxIO/openmaxio-object-browser) | **AGPL-3.0** (`LICENSE`, 34,523 B) | — | — | ⛔ Do not mistake this for a rescue of MinIO. It forks **the console UI only**, not the server, and reporting describes it as stalled.† The server has no traction-bearing fork. |
+
+### Tier 3 — tape, the tier media actually pays for
+
+| Repo | Licence (read) | Stars | State | Notes |
+|---|---|---|---|---|
+| [LinearTapeFileSystem/ltfs](https://github.com/LinearTapeFileSystem/ltfs) | **BSD-3-Clause** (`LICENSE`, 1,520 B; SPDX agrees) | 367★ | pushed 2026-11-27 | The **reference implementation of the LTFS format** — mounts an LTFS tape as a filesystem. Targets LTFS Format Spec 2.4 with 2.5.1 published in the install table; IBM LTO5–LTO9 and TS-series drives. **The only open component in the tape tier**; everything above it (library management, tiering policy, S3-to-tape gateways) is commercial. BSD-3 means the one open piece is also the freest. |
+
+### Tier 4 — package and lay out the objects
+
+| Repo | Licence (read) | Stars | State | Notes |
+|---|---|---|---|---|
+| [LibraryOfCongress/bagit-python](https://github.com/LibraryOfCongress/bagit-python) | **CC0-1.0** / public domain — README CC0 badge plus `License :: Public Domain` in `pyproject.toml`. **No licence file at root; SPDX says `NONE`** | 277★ | pushed 2026-06-18 | BagIt packaging: SHA-256/512 manifests by default, `payload-oxum` fast validation, parallel checksumming. `NONE` here means *public domain*, the most permissive state possible — the opposite of what the field implies. |
+| [zimeon/ocfl-py](https://github.com/zimeon/ocfl-py) | **MIT** (`LICENSE.txt`, 1,070 B; SPDX agrees) | 25★ | pushed 2026-06-26 | Python OCFL: spec v1.1 with v1.0 retained. |
+| [pwinckles/rocfl](https://github.com/pwinckles/rocfl) | **Apache-2.0 *and* MIT** (dual; `LICENSE-MIT`, 1,057 B) | 23★ | pushed 2026-01-25 | Rust OCFL **CLI over local filesystem or S3** — validate, list, log, diff, cat, commit. The operational tool of the group. |
+| [OCFL/ocfl-java](https://github.com/OCFL/ocfl-java) | **MIT** (`LICENSE.txt`, 1,112 B) | 21★† | — | Java OCFL, spec 1.0 + 1.1, Java 11+; S3 via a separate `ocfl-java-aws` module. |
+| [je4/gocfl](https://github.com/je4/gocfl) | **Apache-2.0** (`LICENSE`, 11,339 B) | — | — | Go OCFL implementation. Listed for language coverage; weight not obtained this session. |
+| [OCFL/spec](https://github.com/OCFL/spec) | **no licence file located in a full clone**; SPDX says `NONE` | 70★ | pushed 2026-11-29 | The specification itself. **Correction to a search snippet:** the latest release is **1.1.1, dated 7 November 2024** — read from the repo's own `news/index.md`, *not* a 2026 release. The repo is touched often; **the spec has not moved in two years.** Storage-root and object version designations stay `v1.1` because patch versions are not reflected. |
+
+### Tier 5 — the repository platforms (already partly in this KB)
+
+| Repo | Licence (read) | Stars | State | Notes |
+|---|---|---|---|---|
+| [irods/irods](https://github.com/irods/irods) | **BSD-3-Clause** (`LICENSE`, 1,615 B; SPDX agrees) | 487★ | pushed 2026-11-10 | **New to this KB (0 prior hits).** Data virtualisation across heterogeneous storage under one namespace, a metadata catalogue, and an **event-driven rule engine** — i.e. policy-driven tiering and automated fixity scheduling without writing an orchestrator. BSD-3 and the most permissive platform in this tier. |
+| [inveniosoftware/invenio](https://github.com/inveniosoftware/invenio) | **MIT** (`LICENSE`, 1,068 B; SPDX agrees) | 663★ | pushed 2026-06-29 | **New to this KB (0 prior hits).** The only **MIT-licensed** repository framework here — the one platform in this tier that can be embedded in a product, not merely hosted. |
+| [fcrepo/fcrepo](https://github.com/fcrepo/fcrepo) | **Apache-2.0** (`LICENSE`, 10,836 B; SPDX agrees) | 255★ | pushed 2026-11-27 | Already in the KB (39 hits). Relevant *here* for one reason: it carries an `fcrepo-persistence-ocfl` module — **OCFL-backed persistence in an Apache-2.0 repository**, the cleanest licence/architecture pairing on the plane. (The README does not mention OCFL; the module does.) |
+| [artefactual/archivematica](https://github.com/artefactual/archivematica) | **AGPL-3.0** (`LICENSE`, 34,519 B; SPDX agrees) | 529★ | pushed 2026-11-28 | Already in the KB (17 hits). OAIS SIP→AIP with fixity on ingest. **AGPL: operate, never embed** — and note it covers ingest, *not* custody over time. |
+| [artefactual/atom](https://github.com/artefactual/atom) | **AGPL-3.0** (`LICENSE`, 34,519 B; SPDX agrees) | 309★ | pushed 2026-11-25 | Already in the KB (12 hits). Access/description front end to the above. Same AGPL boundary. |
+| [Islandora/islandora](https://github.com/Islandora/islandora) | **GPL** (`LICENSE`, 18,092 B) | — | — | Already in the KB (41 hits). Drupal-based repository front end; GPL, so operate. |
+
+### The one rule this plane teaches that generalises to all twelve industries
+
+**`NOASSERTION` and `NONE` are statements about a *file*, not about a *licence*.** On this plane alone, nine
+repos carry a machine-readable licence field that is wrong or empty while the real licence sits in the tree:
+
+- **`NOASSERTION` but actually licensed:** `ceph/ceph` (GPL-2.0/LGPL-2.1/LGPL-3.0 in `COPYING`),
+  `openzfs/zfs` (CDDL-1.0, 18,924 B), `openpreserve/jhove` (LGPL-2.1 — in a file that misspells "Lesser"),
+  `openpreserve/fido` (Apache-2.0, in a 616 B declaration), `duplicati/duplicati` (MIT, 1,743 B),
+  `borgbackup/borg` (BSD, 1,551 B).
+- **`NONE` but actually licensed:** `LibraryOfCongress/bagit-python` (**CC0 — public domain**),
+  `MediaArea/MediaConch` (GPL-3.0-or-later **and** MPL-2.0, in `SourceCode/*/License.*.html`).
+- **`NONE` and genuinely nothing found:** `OCFL/spec`, after a full clone.
+
+Six of those nine are **more** permissive than the metadata suggests. A CI gate that fails builds on
+`NOASSERTION` — which earlier passes in this KB rightly recommended — **would reject OpenZFS, Ceph, JHOVE,
+FIDO, Duplicati, Borg and public-domain BagIt.** The gate must read the tree before it fails the build; see
+`compose/patterns.md` Pattern 169.
+
+† = secondary source, search-surfaced only, not verified against the primary page from this session.

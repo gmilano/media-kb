@@ -10,6 +10,57 @@ updated: 2026-11-29
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-11-29 — pass 65: the preservation-storage infrastructure tier (**the most-starred repo in the tier is archived, and the custody step is 12,000× lighter than the transport step**)
+
+Infrastructure side of the preservation-storage & custody plane. Every figure verified individually on
+2026-11-29 — existence by `git ls-remote`, licence by reading bytes, counts/`archived` from
+`search/repositories`.
+
+| Step | Repo | Licence | Weight | Pushed | Verdict |
+|---|---|---|---|---|---|
+| Move | [rclone/rclone](https://github.com/rclone/rclone) | MIT | 61,360★ | 2026-11-27 | ✅ Build on it. The Data Act exit path. |
+| Hold | [minio/minio](https://github.com/minio/minio) | AGPL-3.0 | 61,270★ | 2026-04-24 | ⛔ **`archived: true`** — migrate off |
+| Hold | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | Apache-2.0 | 36,310★ | 2026-11-29 | ✅ The substitution |
+| Move | [restic/restic](https://github.com/restic/restic) | BSD-2-Clause | 37,543★ | 2026-11-28 | ✅ Already in this KB (pass 53) |
+| Hold | [ceph/ceph](https://github.com/ceph/ceph) | GPL-2.0/LGPL-2.1/LGPL-3.0 | 17,273★ | 2026-11-29 | ✅ operate / ⛔ embed |
+| Hold | [openzfs/zfs](https://github.com/openzfs/zfs) | CDDL-1.0 | 12,600★ | 2026-11-27 | ✅ the filesystem under the archive |
+| Hold | [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) | AGPL-3.0 | 4,944★ | 2026-11-29 | ⚠️ best multi-site fit, worst licence |
+| Tape | [LinearTapeFileSystem/ltfs](https://github.com/LinearTapeFileSystem/ltfs) | BSD-3-Clause | 367★ | 2026-11-27 | ✅ the tape tier's only open part |
+| Platform | [irods/irods](https://github.com/irods/irods) | BSD-3-Clause | 487★ | 2026-11-10 | ✅ rule engine = policy-driven tiering |
+| Platform | [inveniosoftware/invenio](https://github.com/inveniosoftware/invenio) | MIT | 663★ | 2026-06-29 | ✅ the only embeddable platform |
+| Package | [LibraryOfCongress/bagit-python](https://github.com/LibraryOfCongress/bagit-python) | **CC0 / public domain** | 277★ | 2026-06-18 | ✅ SPDX says `NONE`; it is public domain |
+| Lay out | [zimeon/ocfl-py](https://github.com/zimeon/ocfl-py) | MIT | 25★ | 2026-06-26 | ✅ spec frozen at 1.1.1 (2024-11-07) |
+| Lay out | [pwinckles/rocfl](https://github.com/pwinckles/rocfl) | Apache-2.0 + MIT | 23★ | 2026-01-25 | ✅ CLI over local FS or S3 |
+| **Prove** | [openpreserve/OpenFixity](https://github.com/openpreserve/OpenFixity) | Apache-2.0 | **8★** | 2026-07-15 | ⚠️ **self-declared pre-alpha** |
+| **Prove** | [WeAreAVP/fixity](https://github.com/WeAreAVP/fixity) | AGPL-3.0 | 42★ | **2018-07-02** | ⛔ **archived**, no successor named |
+| Certify | — | — | **nothing located** | — | ⛔ build or sell as process |
+
+**Transport + storage = 169,000★. Custody proof = 8★.** The tier that holds and moves bytes is one of the
+best-resourced in this entire KB; the tier that proves those bytes are unchanged is the thinnest thing this
+KB has measured since the DDEX enrichment zero of pass 63. The difference between the two planes: pass 63's
+zero was caused by a **licence** (DDEX reserves schema copyright), while this 8★ is caused by **nobody
+maintaining it** — `WeAreAVP/fixity` was AGPL-3.0 and archived, and OpenFixity is **Apache-2.0**, i.e. the
+licence problem was *solved* on the way down and the project still has eight stars. **A permissive licence
+is necessary and visibly not sufficient.**
+
+### The inversion this tier records against the rest of the KB
+
+Sixty-four passes of this KB have taught one dominant law: *the famous tool is copyleft, so find the
+permissive swap* (patterns 36, 128, 130, 147, 152 and the licence gates). **This plane inverts it.** Here the
+famous tool (MinIO, 61,270★, AGPL) is **also the dead one**, and the permissive swap (SeaweedFS,
+Apache-2.0) is **already the second-largest project in the tier**. The swap is not a downgrade you justify
+to a client — it is the upgrade. Expect this inversion wherever a vendor-owned "open core" has moved its
+value to a commercial edition; the abandoned AGPL repo is the tell.
+
+### Falsifiable prediction recorded this pass (test it in a later media pass)
+
+**By 2026-11-29 + 12 months, `openpreserve/OpenFixity` will still be under 100★ and no OSI-licensed,
+collection-aware fixity monitor will have passed 500★.** If one has, this plane's hole has closed and
+Pattern 166 becomes an integration instead of a build. If OpenFixity is *also* stale by then, the custody
+step should be quoted as bespoke in every preservation proposal, permanently.
+
+† = secondary source, search-surfaced, not verified against the primary page from this session.
+
 ## 2026-11-29 — pass 64: the claim-verification infrastructure tier (**205★ produce a verdict, 1★ publishes it to machines, 2,528★ audit the machine instead**)
 
 Infrastructure side of the post-publication claim-verification plane. Every number verified individually on

@@ -6274,3 +6274,127 @@ one repository owned by one platform.
 
 † = secondary source (trade press, vendor/practitioner blog, law-firm roundup, or documentation text reached
 via search index), **not** verified against the primary source from this session.
+
+## Pass 65 (2026-11-29) — the preservation-storage & custody plane: tape is growing again, the object layer was abandoned, and nobody is maintaining the proof
+
+### Trend 1 — Tape stopped dying, again, and AI is the stated reason
+
+Shipped LTO capacity fell **9% in 2025 to 160.3 EB** after a 2024 record of **176.5 EB (+15.4%)**, then
+**Q1 2026 rose 57% year on year**, which the consortium attributes to LTO-9 adoption plus the LTO-10 ramp.†
+Fujifilm is raising output at its Odawara plant **fivefold**, most of it LTO-10.†
+
+For media the capacity question has a trap in it. LTO-10 ships as **two cartridges that run in the same
+drive**: 30 TB native / 75 TB compressed, and **40 TB native / 100 TB at 2.5:1**.† **Video, images and
+encrypted data do not compress**,† so for an archive of finished masters only the **native** figure is real
+— quote 40 TB, never 100 TB. The roadmap was also revised *down*: **LTO-14's target is now 365 TB native
+(913 TB compressed), reduced from 576 TB**, roughly seven years out from the November 2025 announcement, and
+the programme states roadmap figures are goals that may change.†
+
+One further honesty check on the rebound: a widely-quoted projection of **200–251 EB for 2026** is a
+contributor's **extrapolation from a single quarter**, not reported data.† And LTO figures measure **shipped
+capacity**, not cartridges, installations or organisations.† The direction is defensible; the 2026 total is
+not a number anyone has.
+
+### Trend 2 — The object-storage default was abandoned mid-plane
+
+`minio/minio` — 61,270★, AGPL-3.0, the S3-compatible store that most media-archive reference architectures
+name — is **`archived: true` with a last push of 2026-04-24**. Its README says the community edition is
+source-only, carries no new prebuilt binaries, is no longer maintained, and points to the vendor's
+commercial AIStor. The only fork with visible activity, `OpenMaxIO/openmaxio-object-browser` (AGPL-3.0),
+replaces **the console UI, not the server**, and is reported stalled.†
+
+This is a different failure from the ones this KB usually records. The usual story is *the good tool is
+copyleft, so swap it*. Here the copyleft tool is **dead**, and the permissive substitute —
+**`seaweedfs/seaweedfs`, Apache-2.0, 36,310★, pushed 2026-11-29** — is already the second-largest project in
+the tier. **Where a vendor-owned "open core" moves its value into a commercial edition, expect the open repo
+to be archived rather than merely slowed; the archived flag is the tell, and the permissive alternative is
+usually already large.**
+
+### Trend 3 — The custody step has no maintainer, and a permissive licence did not save it
+
+| | Predecessor | Successor |
+|---|---|---|
+| Repo | `WeAreAVP/fixity` | `openpreserve/OpenFixity` |
+| Licence | **AGPL-3.0** (35,935 B) | **Apache-2.0** (11,358 B) |
+| Weight | 42★ | **8★**, 0 forks |
+| Last push | **2018-07-02** | 2026-07-15 |
+| State | **archived** (by owner 2022-05-11); README names no successor | **"Status: pre-alpha … Not yet ready for use against collections you care about"** |
+
+Read as a sequence this is the plane's central fact: **no maintained, collection-aware integrity monitor has
+existed since 2 July 2018**, and the licence became *more* permissive on the way down. Pass 63 found a zero
+caused by a licence (DDEX reserving schema copyright); this is a zero caused by **absent maintenance**, and
+it is the more dangerous kind, because a licence problem is visible in a diligence check and an abandonment
+is not.
+
+The general-purpose tools are fine and total **751★** — `cshatag` (MIT, 304★, pushed 2026-10-26, stores
+SHA-256 in extended attributes and flags *mtime-unchanged-but-hash-changed* as `<corrupt>`), `bitrot` (MIT,
+263★, **stale since 2023-08-31**), `chkbit` (MIT, 184★, pushed 2026-03-04). **None of them knows what a
+collection, an accession or an AIP is.** That semantic gap, not the hashing, is the work.
+
+### Trend 4 — Sovereignty moved from a talking point to a storage requirement
+
+The DPP's European Media Trends 2026 names AI as the dominant driver of strategic change in European media
+**and** records rising interest in digital sovereignty.† An imec-SMIT (VUB) report of May 2026 argues the
+question has shifted from adoption to value capture, and that value accrues to whoever controls
+infrastructure, data, models and rights — with smaller and regional players at risk of being left behind.†
+In APAC, IDC reports about **one third of governments planning sovereign cloud adoption by 2026**,† and
+Forrester expects **roughly half of APAC enterprises to make in-region infrastructure and data residency a
+top criterion** for cloud and AI platforms.†
+
+The distinction worth carrying into a design review: **residency is about where bytes sit; sovereignty also
+requires cryptographic control, operational transparency and a tested exit path.**† The archive is where
+this becomes concrete, because it is the largest, least portable, longest-lived data a media company owns.
+
+### Trend 5 — A dated regulatory lever, and it is about cost, not content
+
+Unusually for this KB, the regulation on this plane is **economic**. EU Data Act Article 29, titled
+*"Gradual withdrawal of switching charges"*: from **12 January 2027** providers of data processing services
+may impose **no switching charges**, egress for the switching process included; until then they may charge
+**only reduced amounts not exceeding costs directly linked to the switch**.†
+
+The scope is narrower than the headlines, and the narrowness is the consulting value:
+
+- **Ongoing egress stays chargeable** — serving end users is not switching.†
+- **Parallel multi-cloud traffic stays chargeable at cost** (Art. 34(2)), capped at the provider's actual
+  technical cost of transferring the data.†
+- **Standard service fees and early-termination penalties are not switching charges** (Art. 2).†
+
+One commentary notes a proposed amendment may be pending and that until any new text is adopted the current
+Data Act applies, 12 January 2027 included.† Unconfirmed — **do not build a client's plan on the deadline
+moving.** `eur-lex.europa.eu` does not resolve from this session, so every clause above is `†` from legal
+databases and a Bundesnetzagentur glossary entry rather than the consolidated text.
+
+### Trend 6 — The standards layer is stable, which is good news told badly
+
+- **OCFL: latest release 1.1.1, dated 7 November 2024**, read from the specification repository's own
+  `news/index.md`. Storage-root and object version designations remain `v1.1` because patch versions are not
+  reflected. Search results made this look like 2026 news; **the spec has not moved in two years.** Adopting
+  a frozen layout is *easier* to sell than tracking a moving one.
+- **NDSA Levels of Digital Preservation v2.1, March 2026** — adds an Environmental Sustainability Guide,
+  leaf icons on the matrix, updated definitions, and states explicitly that **Level 4 is not the goal for
+  every organization**; translations are not yet updated.†
+- **FADGI** has a *draft* (TCR4CAP) on provenance and authenticity for AI-era content that borrows NDSA's
+  tiering but describes **institutional capacity** rather than technical sophistication.† Draft status
+  unconfirmed — do not cite it to a client as a requirement.
+
+### Method note for this pass (and a correction to a search snippet, not to a prior pass)
+
+- **Reachability collapsed for primary sources.** `lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`,
+  `dpconline.org` and `nordialaw.com` **all fail DNS** under this session's egress policy. Everything
+  regulatory or market-sized in this pass is therefore `†`. What *is* primary: GitHub repository contents
+  and metadata.
+- **`github.com/{owner}/{repo}` now also 403s under curl**, with the body naming the session scope — not
+  just `api.github.com`. Pass 63's substitute (fetch the page for stars) no longer works via curl.
+  **Two things that do work:** `search/repositories` (pass 64's note, confirmed again — it returns
+  `license.spdx_id`, stars, forks, `pushed_at` and `archived`) and **WebFetch against the repo page**,
+  which returned rounded stars where the search API did not list a repo.
+- **OCFL 1.1.1 is from 2024, not 2026.** A maintained website displaying an old release made a two-year-old
+  patch look like news. The repository's own news file settled it. **When a search snippet dates a standard,
+  read the standard's repository.**
+- **False abundance, again, with a new worst case.** `BSL` returns 34 hits in this KB and **every one is the
+  Business Source License**, not British Sign Language. Word boundaries were not enough here — the term had
+  to be *read in context*. Any pass that treated a bare count as coverage has over-declared it.
+
+† = secondary source (trade press, vendor or practitioner page, law-firm/legal-database commentary, academic
+abstract, or documentation text reached via the search index), **not** verified against the primary source
+from this session.

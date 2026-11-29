@@ -6010,3 +6010,83 @@ provenance. That is worth saying to a client in those words.
 documentation text), reached via search only and **not** verified against the primary page from this
 session. See the method caveat in `intel/trends.md` — `poynter.org` and `developers.google.com` do not
 resolve from this session's network policy, so the ClaimReview phase-out is carried as `†`.
+
+## The preservation-storage & custody plane — who identifies, who packages, who holds, and who *proves it is still there* — measured 2026-11-29 (pass 65)
+
+Plane located by word-boundaried grep across all eight files **before any web call**. The KB already covered
+the **ingest** end (OAIS, pass 14: `Archivematica` 17, `BagIt` 21) and the **on-set offload** end (pass 59:
+`xxHash` 29), and the **storage-at-rest** layer between them at zero: `fixity` 0, `bit rot` 0, `OCFL` 0,
+`tiering` 0, `storage tier` 0, `erasure coding` 0, `LTO` 0, `LTFS` 0, `nearline` 0, `cold storage` 0,
+`deep archive` 0, `petabyte` 0, `SNIA` 0, `Ceph` 0, `MinIO` 0, `ZFS` 0, `rclone` 0, `SeaweedFS` 0,
+`siegfried` 0, `OpenFixity` 0, `CLAMS` 0, `CoreTrustSeal` 0, `ISO 16363` 0, `NDSA` 0.
+
+> **False-abundance check applied (the pass-63 rule).** `BSL` returns **34** hits in this KB and **not one**
+> is British Sign Language — every hit is the *Business Source License*. `tape` returns 23 and they are
+> pass-45/46 broadcast-transmission prose, not storage media. A count without word boundaries *and* without
+> reading the context is not coverage.
+
+Verified 2026-11-29: existence by `git ls-remote` for every row; **every licence read as bytes** from the raw
+channel or from a shallow clone when the raw channel 404s; stars/forks/`pushed_at`/`archived` from
+`search/repositories` (the pass-64 method note holds — `GET /repos/{owner}/{repo}` is out of session scope,
+`search/repositories` is in).
+
+| Tool | Repo | Licence (read, not inferred) | Stars | State | What it does on this plane |
+|---|---|---|---|---|---|
+| Siegfried | [richardlehane/siegfried](https://github.com/richardlehane/siegfried) | **Apache-2.0** (`LICENSE.txt`, 11,358 B; SPDX agrees) | 274★ | healthy — pushed 2026-11-23, v1.11.9 (2026-09-27)† | Signature-based format identification against PRONOM, freedesktop MIME and (beta) LoC FDD/Wikidata. YAML/CSV/JSON/DROID output, server mode, hashes archives inline. The identification step's best permissive option. |
+| JHOVE | [openpreserve/jhove](https://github.com/openpreserve/jhove) | **LGPL-2.1** — read in-tree; **the file itself misspells it** "GNU *Lessor* General Public License". SPDX says `NOASSERTION` | 204★ | pushed 2026-09-16 | Format validation and characterisation: is this file actually what it claims, and does it conform. LGPL means service-boundary deployment, not static linking into a shipped product. |
+| FIDO | [openpreserve/fido](https://github.com/openpreserve/fido) | **Apache-2.0** declared in `LICENSE.txt` — but the file is only **616 B**, i.e. a declaration, *not* the licence text. SPDX says `NOASSERTION` | 160★ | pushed 2026-11-23 | Python CLI format identification over PRONOM container signatures; recurses zip/tar. The scriptable sibling of Siegfried. |
+| MediaConch | [MediaArea/MediaConch](https://github.com/MediaArea/MediaConch) | **GPL-3.0-or-later *and* MPL-2.0** (dual) — **no licence file at the repo root**; read from `SourceCode/*/License.GPLv3.html` (34,294 B) and `License.MPLv2.html` (18,495 B) plus the README. SPDX says `NONE` | 35★ | **last push 2021-09-29 — 5.2 years stale** | The only preservation-grade AV conformance checker: Matroska, FFV1, LPCM implementation + policy checking. **MPL-2.0 is the usable door** (file-level copyleft); the GPL arm is not. |
+| cshatag | [rfjakob/cshatag](https://github.com/rfjakob/cshatag) | **MIT** (`LICENSE`, 1,077 B) | 304★ | pushed 2026-10-26 | Stores each file's SHA-256 in **extended attributes** and re-checks on a schedule. Its detection rule is the one that matters for archives: *mtime unchanged but checksum changed* ⇒ `<corrupt>`. Silent-corruption detection with no database to lose. |
+| bitrot | [ambv/bitrot](https://github.com/ambv/bitrot) | **MIT** (`LICENSE`, 1,080 B) | 263★ | **last push 2023-08-31** | Same job as cshatag with a SQLite side-store. Listed because it is the second-most-starred option and because it is **3.2 years stale** — do not propose it as current. |
+| chkbit | [laktak/chkbit](https://github.com/laktak/chkbit) | **MIT** (`LICENSE`, 1,083 B) | 184★ | pushed 2026-03-04 | Corruption detection after transfer/backup/recovery, plus duplicate detection and dedup on supported filesystems. |
+| **OpenFixity** | [openpreserve/OpenFixity](https://github.com/openpreserve/OpenFixity) | **Apache-2.0** (`LICENSE`, 11,358 B; SPDX agrees) | **8★**, 0 forks | pushed 2026-07-15. README: **"Status: pre-alpha … Not yet ready for use against collections you care about"** | The *only* collection-aware integrity monitor on this plane: scheduled scans of local disk, removable and network storage, reporting changed / added / removed / **moved** / **renamed**. Runs as desktop app, web server or Docker. This 8★ row is the plane's defining fact. |
+| Fixity (the predecessor) | [WeAreAVP/fixity](https://github.com/WeAreAVP/fixity) *(the `AVPreserve/fixity` path redirects here)* | **AGPL-3.0** (`License.md`, 35,935 B) | 42★ | **`archived: true`; last push 2018-07-02**; archived by the owner 2022-05-11; README names **no successor** | The tool that held this step for a decade. Python 2.7 / PySide. Read the two dates together: **the custody-proof step has had no maintained, collection-aware implementation since 2 July 2018.** |
+| CLAMS SDK | [clamsproject/clams-python](https://github.com/clamsproject/clams-python) | **Apache-2.0** (`LICENSE`, 11,374 B; SPDX agrees) | 6★ | pushed 2026-11-09; PyPI 1.7.4 dated 2026-09-01† | The AI layer that is actually *built for archives*: wraps ASR, on-screen-text, scene and captioning tools as interchangeable apps, MMIF in and out, Flask service wrapper, cookiecutter scaffold. Evaluated on the American Archive of Public Broadcasting.† |
+| MMIF (the interchange format) | [clamsproject/mmif](https://github.com/clamsproject/mmif) | **Apache-2.0** (`LICENSE`, 11,374 B) | 7★ | pushed 2026-05-27; spec 1.2.0† | Carries computational-analysis results between CLAMS apps. The permissive, archive-native alternative to inventing a per-client annotation schema. Python bindings: [clamsproject/mmif-python](https://github.com/clamsproject/mmif-python), Apache-2.0, 2★, pushed 2026-11-07. |
+| BitCurator | [BitCurator/bitcurator-distro](https://github.com/BitCurator/bitcurator-distro) | **GPL-3.0** (`LICENSE`, 35,147 B; SPDX agrees) | 68★ | pushed 2026-05-07 | Forensic-grade acquisition and sensitive-data triage for accessioned media. GPL-3.0 and a distro, not a library: **operate it, never embed it.** |
+
+**Twelve real rows, and the count is the finding.** Nine of twelve are permissive or have a permissive arm;
+the three that are not (JHOVE LGPL, MediaConch GPL arm, BitCurator GPL-3.0) are all *operable* behind a
+service boundary. For once in this KB the licence story on a plane is **not** the blocker.
+
+### The thing that is missing is not a licence, it is a maintainer
+
+| Step | Best open tool | Licence | Weight | Maintained? |
+|---|---|---|---|---|
+| Identify the format | Siegfried | Apache-2.0 | 274★ | yes — pushed 2026-11-23 |
+| Validate the format | JHOVE / MediaConch | LGPL-2.1 / GPL+MPL | 204★ / 35★ | JHOVE yes; **MediaConch 5.2 years stale** |
+| Package with manifests | bagit-python | CC0-1.0 | 277★ | yes — pushed 2026-06-18 |
+| Lay out versioned objects | ocfl-py / rocfl / ocfl-java | MIT / Apache+MIT / MIT | 25★ / 23★ / 21★ | yes, but spec frozen since 2024-11-07 |
+| Hold the bytes | SeaweedFS *(MinIO is archived)* | Apache-2.0 | 36,310★ | yes — pushed 2026-11-29 |
+| Move the bytes | rclone | MIT | 61,360★ | yes — pushed 2026-11-27 |
+| Write to tape | LTFS reference impl. | BSD-3-Clause | 367★ | yes — pushed 2026-11-27 |
+| **Prove the bytes are still correct** | **OpenFixity** | **Apache-2.0** | **8★** | **pre-alpha; predecessor last pushed 2018-07-02** |
+| Certify the repository | — | — | **nothing** | **no open tooling located at all** |
+
+**The gradient is not a decline, it is a cliff with an inversion in the middle.** Moving and holding bytes
+carry ~98,000★ between them. Proving those bytes are still the bytes you ingested carries **8**. That is a
+factor of roughly **12,000×** between the plane's capacity layer and its custody layer — and custody is the
+only step a preservation client is actually buying. The general-purpose integrity tools (cshatag 304★,
+bitrot 263★, chkbit 184★ = 751★ combined, all MIT) are healthy; **none of them knows what a collection is**,
+which is precisely the gap OpenFixity exists to fill and has 8 stars with which to fill it.
+
+### The AI claim on this plane, with the number that deflates it
+
+**CLAMS-Agent** (Brandeis doctoral dissertation, Kelley Lynch, "Tool-Orchestrated Video Understanding for
+Television Broadcast Archives") is a locally deployable agent over the CLAMS platform: a policy picks among
+ASR, on-screen-text, visual-captioning, speaker-ID and entity-extraction tools, then an answerer reasons over
+the evidence.† On **232 cleaned held-out free-text questions it scored 65.9% against 65.5% for single-hop
+RAG**.†
+
+**That is +0.4 points for a whole tool-orchestration layer.** Carry this number into every archive-AI
+conversation: the defensible sell is **reusable annotations** — the dissertation's own framing is that the
+annotations support cataloguing, search, description and review, not only question answering† — and *not*
+accuracy from agentic orchestration. **No repository or licence for CLAMS-Agent was located**, so it is
+research to cite, not code to deploy. The CLAMS *appliance* ships as Docker containers over a shared local
+archive folder and **currently supports only locally mounted folders**†, which is a real constraint on any
+cloud-archive design.
+
+† = secondary source (search-surfaced trade press, vendor/practitioner page, academic abstract or
+documentation text), **not** verified against the primary page from this session. See the method note in
+`intel/trends.md` pass 65: `lto.org`, `eur-lex.europa.eu`, `ndsa.org`, `ocfl.io`, `dpconline.org` and
+`nordialaw.com` **all fail DNS** under this session's egress policy.

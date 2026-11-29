@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2031,6 +2031,40 @@ reconcile with each other and are not used here**. The usable figure is **IDC's*
 directed at IP protection, piracy and service disruption. **No figure was found for open-source security
 tooling adoption by North American broadcasters.**
 
+
+### Pass 64 (2026-11-29) — the post-publication claim-verification layer in North America
+
+**This is the region where the institution itself was replaced, and the replacement is open source.**
+
+- **The demand side withdrew here first.** Google is phasing out ClaimReview support in Google Search —
+  its documentation: *"We're phasing out support for ClaimReview markup in Google Search. However, this
+  markup remains supported by the Factcheck Explorer Tool."*† Announced June 2025†; Search Console stopped
+  reporting September 2025†. **Do not sell an on-page-markup engagement in this region.**
+- **And the institution was replaced.** Meta announced in **January 2025** that it would end its
+  third-party fact-checking programme in the US and move to crowdsourced Community Notes†; the change
+  applied to American users only†.
+- **The replacement mechanism is permissive, maintained and in this region's hands.**
+  [twitter/communitynotes](https://github.com/twitter/communitynotes) — **Apache-2.0**, 1,900★ / 365f,
+  pushed **2026-11-19** — ships the documentation *and the source* of the bridging / matrix-factorization
+  ranking. **Opportunity: pattern 163** — stand up a bridging-note layer over a publisher's or platform's
+  own community, with [meedan/alegre](https://github.com/meedan/alegre) (MIT) clustering near-duplicate
+  claims so consensus can actually form.
+- **Carry the dependency risk into the proposal.** Searches for
+  `community notes bridging algorithm matrix factorization` returned **zero** repositories: **no
+  third-party reimplementation exists.** Price a fork-and-own contingency; do not assume upstream stays
+  open.
+- **Opportunity: pattern 165, the audit engagement.** With no rich result left to win, the client's
+  exposure is what assistants say about them. This tier holds **~2,528★ of permissive prior art**
+  (Loki MIT 1,167★, SAFE Apache-2.0 699★, FActScore MIT 464★) against **205★** in the production tier.
+  Largest buyer concentration on the continent, lightest sector-specific statutory regulation — Grant
+  Thornton finds regulatory uncertainty ranks *lower* for M&E than for other sectors†.
+- **Labour agreements are the binding constraint here, not an AI statute.** The negotiated WGA, SAG-AFTRA
+  and DGA contracts carry the AI protections†, and state laws address unauthorised AI voice clones†. Scope
+  verification tooling to respect those terms rather than to a federal AI rulebook that does not exist.
+- **Licence trap to steer past, repeated here because it is a US-authored search-page default:**
+  `ondyari/FaceForensics` (2,807★, custom research licence, stale since 2022-12-08) and
+  `SCLBD/DeepfakeBench` (1,146★, custom CUHK-Shenzhen licence). **Neither is usable in a commercial
+  deliverable.**
 ### EMEA
 
 - **EU AI Act Article 50 is the forcing function, and the date is now confirmed.** Transparency
@@ -4254,6 +4288,47 @@ pass** and should be read before a client deliverable quotes a specific control 
 is noted here only for the licence-filename lesson it taught (**BSD-3-Clause in `LICENCE.txt`** — British
 spelling), not as a security tool.
 
+
+### Pass 64 (2026-11-29) — the post-publication claim-verification layer in EMEA
+
+**The obligation stayed here, and so did the working tooling. This is the strongest region on the plane.**
+
+- **The obligation.** The EU Code of Practice on Disinformation was strengthened in 2022 and
+  **transitioned to a Code of Conduct under the DSA in 2025**†. Under the DSA, very large online platforms
+  must assess and mitigate systemic risks such as disinformation but **choose their own means**† — which
+  is precisely what makes a verification-tooling engagement saleable rather than prescribed. EPRS reports
+  Meta **remained subscribed** to the Code's fact-checking commitments for Facebook and Instagram in the
+  EU, *"albeit subject to evolutions in their practices"*†. **The US substitution did not cross the
+  Atlantic**, and no source confirms an EU Community Notes rollout as of this measurement.
+- **The tooling is here, it is permissive and it was pushed two days before this measurement.**
+  [AFP-Medialab/verification-plugin](https://github.com/AFP-Medialab/verification-plugin) — **MIT**
+  (c. 2024 AFP Medialab, read by bytes), 54★ / 3f, pushed **2026-11-27** — the InVID-WeVerify plugin, a
+  verification "Swiss army knife" for video and image checking. Its translation corpus
+  [InVID-Translations](https://github.com/AFP-Medialab/InVID-Translations) (MIT) was pushed **2026-11-24**:
+  **localisation activity is the liveness signal** that distinguishes this from a stalled research artefact.
+- **The region's institutions are the ones changing addressee.**
+  [FullFact/benchmark-public-release](https://github.com/FullFact/benchmark-public-release) — **Apache-2.0**,
+  pushed 2026-11-26 — is the code and data behind the UK's first **Public Interest AI Trust Benchmark**
+  (report one, **October 2026**; window 2026-07-13 → 2026-09-22; **22 questions** with editorial reference
+  answers; SQLite). **Opportunity: pattern 165** is best sold here, because a European fact-checking
+  organisation has already published the dated, reproducible methodology a client's board will ask for.
+  Full Fact also publishes `genai-utils` and `pastel`, both **Apache-2.0**.
+- **Opportunity: the regulator-facing ingest pair.** The Commission's own
+  [transparency-database](https://github.com/digital-services-act/transparency-database) is **GPL-2.0**
+  (55★, pushed 2026-11-27) while
+  [eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader)
+  is **Apache-2.0** (new to this KB this pass). Build client-side Statement-of-Reasons analytics on the
+  permissive downloader; **do not vendor the GPL-2.0 application into a client product**.
+- **Sovereignty is the EMEA framing that sells.** The DPP's *European Media Trends 2026* names AI the
+  dominant driver of change with **a growing appetite for digital sovereignty** as part of business
+  resilience†, and practitioners note that standard cloud DAM solutions rely on third-party public AI
+  engines aggregating data on extra-European servers†. **A self-hosted MIT verification desk (Meedan
+  Check, pattern 162) is a sovereignty deliverable, not just a tooling deliverable** — that is the sharpest
+  commercial angle on this plane in this region.
+- **Informed gap, not coverage:** `org:efcsn` returns HTTP 422 — **the European Fact-Checking Standards
+  Network has no GitHub organisation** — and `org:AfricaCheck` returns **zero repositories**. Across EMEA's
+  Africa footprint, no claim-verification code publisher was located at all. The code publishers on this
+  plane are Meedan, AFP and Full Fact, not the standards bodies.
 ### APAC
 
 - **Four separate labeling regimes landed in 2026** — the most regulated region for synthetic media,
@@ -6445,6 +6520,39 @@ question across the region.
 broadcasters** was located; **no Japanese or South Korean broadcaster security obligation** was found; and
 no APAC media-sector ISAC equivalent to ME-ISAC was identified.
 
+
+### Pass 64 (2026-11-29) — the post-publication claim-verification layer in APAC
+
+**The tooling here is real, active and copyleft — which changes the shape of the engagement, not its size.**
+
+- **The assets.** [tattle-made/feluda](https://github.com/tattle-made/feluda) — **GPL-3.0**, 97★ / 55f,
+  pushed **2026-10-19** — a configurable engine for **multi-lingual and multi-modal** content analysis,
+  built for Indian-language media; and [tattle-made/Uli](https://github.com/tattle-made/Uli) — **GPL-3.0**,
+  58★ / 39f, pushed **2026-11-17** — software *and datasets* for mitigating online gender-based violence in
+  India. Both genuinely maintained. `tattle-made/kosh-v2` (3★) has **no `LICENSE` file** on `main`,
+  `master` or `develop` — verified 404 this pass; **treat the archive component as unavailable.**
+- **Opportunity: pattern 164, the licence-partitioned desk.** This is the APAC-shaped engagement on this
+  plane. Run feluda as a **standalone service behind an HTTP/gRPC boundary** — separate process, no
+  linking, no vendoring — so GPL-3.0 stays inside the service while the client's product surface stays MIT
+  (`check-web` + `check-api` + `alegre`). The boundary *is* the deliverable; a team that does not know to
+  draw it will either rebuild a worse engine or ship a licence problem. Evaluate `Uli`'s **dataset** terms
+  separately from its code terms before training on it.
+- **Regulation is diverging, and disclosure is the common axis.** A September 2026 Latham & Watkins alert
+  sorts the region into binding risk-based laws (**South Korea**, **Vietnam**), targeted rules (**China**),
+  and a third grouping, noting *"a significant acceleration in the enactment of AI regulation across the
+  Asia-Pacific region over the past year"*†. A January 2026 survey of nine APAC jurisdictions identifies
+  **disclosure and labelling of generative AI** among the key regulated areas†. **Malaysia** is weighing AI
+  rules inside a copyright-law overhaul†. **Labelling obligations are the hook**: they create demand for
+  exactly the detection-and-disclosure plumbing this plane supplies.
+- **Public broadcasters are the named buyer.** An ABU perspective reports public broadcasters exploring AI
+  for newsroom work, **archiving and verification**, citing **Australia** and **Singapore**†. APAC is
+  described as second only to North America in overall generative-AI adoption pace†, and the Asia-Pacific
+  screen economy is tracked toward **$200bn**†. Pair a verification desk with the archive work these
+  broadcasters are already funding.
+- **Informed gap, stated plainly: no claim-verification repository was located anywhere in APAC outside
+  India.** Searches covered the plane's full vocabulary. That is a gap in our knowledge, **not** evidence
+  of inactivity — and for Japan, Korea and the ASEAN markets it means a Globant engagement would be
+  building, not adapting.
 ### LATAM
 
 - **Mexico now has the region's first sector-specific AI law for entertainment.** Amendments to the
@@ -8641,6 +8749,47 @@ is the region's most-starred civic-AI repo at **4,627★/654f** — and it has *
 292★) are both **ARCHIVED**, and `perfil-politico` (166★) is archived too. Serenata is the name a
 client or a careless pass will reach for first; **it is not a live foundation.** Querido Diário is.
 
+
+### Pass 64 (2026-11-29) — the post-publication claim-verification layer in LATAM
+
+**The sharpest supply/demand mismatch of the four regions: the newest obligation sitting on the most
+decayed tooling. The evidence is specific, not impressionistic.**
+
+- **The region's only ClaimReview-specific repository is unlicensed and stale.**
+  [chequeado/claim-review-plugin](https://github.com/chequeado/claim-review-plugin) (Argentina) — a
+  WordPress plugin for automated ClaimReview implementation on fact-checking sites — has **0★, no
+  `LICENSE` file on `main`, `master` *or* `trunk` (all three 404, verified this pass), last push
+  2025-01-27**. Without a grant of rights, **Globant cannot build on it**, however well-aimed it is.
+- **And the flagship automation project has been retired by its own maintainer.** Chequeado's
+  Chequeabot ecosystem now lives at
+  [chequeado/chequeabot-legacy](https://github.com/chequeado/chequeabot-legacy) — **MIT** (c. 2018
+  Chequeado, read by bytes), 15★, last push **2025-05-27**. The word *legacy* is Chequeado's own. The MIT
+  grant is real, so it is **readable prior art and a credible fork base** — but it is not a live platform.
+- **Meanwhile LATAM has the newest sector-specific obligation anywhere on this plane.** **Mexico**
+  published amendments to the **Federal Copyright Law and Federal Labour Law on 14 May 2026**, introducing
+  **the first sector-specific AI regulation in Mexico**†. Baker McKenzie's assessment of the wider region:
+  *"No Latin American country currently has a fully mature, harmonized AI regime across all sectors."*†
+  **Uruguay** signed the Council of Europe AI treaty in 2025†.
+- **Opportunity 1 — the import, not the invention.** The correct LATAM play is **not** to resurrect the
+  unlicensed plugin. It is **pattern 162 on the MIT Meedan Check stack** (205★, six services pushed
+  2026-11-27), localised — Check is already built for tipline-driven, Spanish- and Portuguese-language
+  verification work, and it is permissive. Size it as a deployment-and-localisation engagement with
+  `chequeabot-legacy` read as domain prior art.
+- **Opportunity 2 — Mexico's deadline is the one dated commercial trigger in the region.** The 14 May 2026
+  copyright/labour amendments attach a date to AI disclosure and labour-protection duties for media
+  employers†. Engagements with a date attached sell; this is the region's equivalent of EMEA's AI Act
+  framing.
+- **Opportunity 3 — the region's institutions have already asked for exactly this.** Aspen Digital's
+  January 2026 report on AI and the future of news in Latin America calls for **shared regional AI assets**
+  and **attribution and licensing frameworks**†, while arguing to *"experiment boldly, standardise
+  carefully"*†. A **shared, MIT-licensed, multi-tenant verification desk serving several newsrooms** is the
+  literal shape of that request — and the licence-hygiene failure documented above is the reason it has not
+  happened organically. Lima's *El Comercio* published a ~10-page newsroom AI guide in early 2026†;
+  Colombia's FLIP and Argentina's ADEPA have both studied adoption†; SiPreBA with the Heinrich Böll
+  Foundation published *Notes Toward Regulating Artificial Intelligence in the Media* in May 2026†.
+- **Informed gap:** no consolidated 2026 LATAM media-AI adoption statistics were found, and no
+  media-specific AI rules were located for **Brazil, Chile or Colombia** — searched, not found. Mexico is
+  the only confirmed sector-specific instrument in the region.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI

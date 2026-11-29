@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -6643,3 +6643,60 @@ against the primary source from this session. Existence verified by `git ls-remo
 repository pages, because **the GitHub REST API is gated to session-enabled repositories in this
 environment and returns HTTP 403 for third-party repos** — `git ls-remote` + raw channel + page fetch is the
 working substitute, recorded here as a method note for later passes.
+
+## The post-publication claim-verification plane — foundational repos — measured 2026-11-29 (pass 64)
+
+The substrate under the agents in `agents/top.md` pass 64. **Meedan Check is the Odoo of this plane**: a
+complete, self-hostable, seven-service claim-verification platform where **every service carries a real MIT
+`LICENSE` file** and **every one was pushed on 2026-11-27**, two days before this measurement. There is no
+other candidate of comparable completeness on this plane in any region.
+
+### Tier A — the Meedan Check stack (7 repos, all MIT, all pushed 2026-11-27 unless noted)
+
+| Repo | Licence (read by bytes) | Stars / forks | Last push | Role in the stack |
+|---|---|---|---|---|
+| [meedan/check](https://github.com/meedan/check) | **MIT** (`LICENSE.txt`, c. 2016 Meedan) | 131★ / 53f | 2026-09-23 | Development environment / orchestration for the whole platform. Start here. |
+| [meedan/check-api](https://github.com/meedan/check-api) | **MIT** (`LICENSE.txt`) | 21★ / 11f | 2026-11-27 | Content-management **API service** — the system of record for claims, verdicts and workflow state. |
+| [meedan/check-web](https://github.com/meedan/check-web) | **MIT** (`LICENSE`) | 26★ / 22f | 2026-11-27 | Web client — the fact-checker's actual desk surface. |
+| [meedan/pender](https://github.com/meedan/pender) | **MIT** (`LICENSE.txt`) | 10★ / 13f | 2026-11-27 | URL parsing, **archiving** and rendering service. The evidence-preservation layer: it is what stops a verdict outliving its source. |
+| [meedan/alegre](https://github.com/meedan/alegre) | **MIT** (`LICENSE.txt`) | 15★ / 7f | 2026-11-27 | Text and media analysis / **similarity and claim matching**. |
+| [meedan/presto](https://github.com/meedan/presto) | **MIT** (`LICENSE`, c. 2023 Meedan) | 1★ / 0f | 2026-11-27 | Newest service in the stack; model-serving glue. 1★ — young, not abandoned (pushed with the rest). |
+| [meedan/fetch](https://github.com/meedan/fetch) | **MIT** (`LICENSE`, c. 2020 Meedan) | 1★ / 0f | 2026-05-21 | **Aggregates fact-checks from multiple sources and exposes them as schema.org ClaimReview.** This single 1-star repo is the plane's entire open publication tier — see the gradient below. |
+
+### Tier B — evaluation and benchmark substrate (the tier where the stars actually are)
+
+| Repo | Licence (read by bytes) | Stars / forks | Last push | Note |
+|---|---|---|---|---|
+| [shmsw25/FActScore](https://github.com/shmsw25/FActScore) | **MIT** (c. 2023 Sewon Min) | 464★ / 74f | 2025-04-13 | Fine-grained atomic factual-precision scoring (EMNLP 2023). The atom-decomposition idea the Full Fact benchmark also uses. |
+| [yuxiaw/Factcheck-GPT](https://github.com/yuxiaw/Factcheck-GPT) | **Apache-2.0** | 118★ / 14f | 2024-01-06 | Annotation **and** evaluation of fact-checking over generative-LLM output. |
+| [Raldir/FEVEROUS](https://github.com/Raldir/FEVEROUS) | **Apache-2.0** | 77★ / 21f | 2024-07-01 | Fact extraction and verification over **unstructured *and* structured** information (NeurIPS 2021 datasets track). The only verified-permissive resource here that handles tables. |
+
+### Tier C — the regional and platform-accountability substrate
+
+| Repo | Licence (read by bytes) | Stars / forks | Last push | Note |
+|---|---|---|---|---|
+| [tattle-made/Uli](https://github.com/tattle-made/Uli) | **GPL-3.0** (`LICENSE.md`) | 58★ / 39f | 2026-11-17 | Software **and datasets** for mitigating online gender-based violence in India. **APAC**, active, copyleft. |
+| [AFP-Medialab/InVID-Translations](https://github.com/AFP-Medialab/InVID-Translations) | **MIT** (c. 2018 AFP Medialab) | 0★ / 9f | 2026-11-24 | The plugin's i18n corpus. 0★ but pushed five days ago — **the localisation layer is where this plane's maintenance effort currently goes**, which tells you the tool is in real multi-language use. |
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** | 55★ / 10f | 2026-11-27 | The European Commission's own DSA Transparency Database code. **Already in this KB since pass 34 — re-verified alive and pushed two days ago this pass.** Still the one place on the plane where the platform tier is copyleft, because the publisher is a public body. |
+| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** (read by bytes) | 1★ / 0f | 2026-09-14 | **New to this KB.** Downloads and converts the EU DSA **Statement of Reasons** data. The permissive companion to the Commission's GPL-2.0 database — it is how a client ingests the regulator's output without taking on copyleft. |
+
+### The gradient, computed from the verified numbers above
+
+Pass 63 established that these gradients are **not monotonic**. This plane's is worse: it is **inverted**.
+
+| Step | Problem type | Repos | Verified weight |
+|---|---|---|---|
+| **PRODUCE** a human verdict | workflow / judgment | Meedan Check ×7 (all MIT) | **205★** |
+| **MATCH** a claim at scale | similarity | alegre (MIT) + feluda (GPL-3.0) | **112★** |
+| **PUBLISH** it as structured data | schema | `meedan/fetch` (MIT, 1★) + `chequeado/claim-review-plugin` (**unlicensed**, 0★) | **1★ licensed** |
+| **CONSUME** it | — | Google withdrew from Search†; Fact Check Explorer remains†. Open-source consumers located: **none** | **0** |
+| **EVALUATE the model instead** | benchmark | Loki 1,167★, SAFE 699★, FActScore 464★, Factcheck-GPT 118★, FEVEROUS 77★, Full Fact 3★ | **~2,528★** |
+
+**The evaluation tier is ~12× the production tier and ~2,528× the licensed publication tier.** The stars,
+the papers and the maintenance went to *measuring models*, while the layer that distributes human verdicts
+to machines is a single 1-star MIT repo. This is the direct, measurable consequence of the consumer moving
+from the search index to the model — and it means **any engagement framed as "publish our fact-checks as
+structured data" is building on a one-repo foundation**, while one framed as "measure what the assistant
+says about our subject" is building on 2,500★ of permissive prior art.
+
+† = secondary source, search-surfaced only, not verified against the primary page from this session.

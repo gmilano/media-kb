@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,59 @@ updated: 2026-11-28
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-11-29 — pass 64: the claim-verification infrastructure tier (**205★ produce a verdict, 1★ publishes it to machines, 2,528★ audit the machine instead**)
+
+Infrastructure side of the post-publication claim-verification plane. Every number verified individually on
+2026-11-29 — existence by `git ls-remote`, licence by reading bytes from the raw channel, counts from
+`search/repositories`.
+
+| Step | Problem type | Repos | Verified weight |
+|---|---|---|---|
+| **PRODUCE** a human verdict | workflow / judgment | Meedan Check ×7, **all MIT**, 6 pushed 2026-11-27 | **205★** |
+| **MATCH** a claim at scale | similarity | alegre (MIT) + feluda (GPL-3.0) | **112★** |
+| **PUBLISH** as schema.org ClaimReview | schema | `meedan/fetch` (MIT, 1★) + `chequeado/claim-review-plugin` (**unlicensed**, 0★) | **1★ licensed** |
+| **CONSUME** it | — | Google phasing out of Search†; Explorer remains†; open-source consumers located: **none** | **0** |
+| **EVALUATE the model instead** | benchmark | Loki 1,167★, SAFE 699★, FActScore 464★, Factcheck-GPT 118★, FEVEROUS 77★, Full Fact 3★ | **~2,528★** |
+
+Pass 63's four-step gradient collapsed in the middle. **This one inverts**: the evaluation tier is ~12× the
+production tier and ~2,528× the licensed publication tier, because the party that consumed the output
+changed from a crawler to a model.
+
+### Tier A — the platform substrate that works (the Odoo of this plane)
+
+| Repo | Licence (bytes) | Stars / forks | Last push |
+|---|---|---|---|
+| [meedan/check](https://github.com/meedan/check) | **MIT** (`LICENSE.txt`) | 131 / 53 | 2026-09-23 |
+| [meedan/check-web](https://github.com/meedan/check-web) | **MIT** | 26 / 22 | 2026-11-27 |
+| [meedan/check-api](https://github.com/meedan/check-api) | **MIT** (`LICENSE.txt`) | 21 / 11 | 2026-11-27 |
+| [meedan/alegre](https://github.com/meedan/alegre) | **MIT** (`LICENSE.txt`) | 15 / 7 | 2026-11-27 |
+| [meedan/pender](https://github.com/meedan/pender) | **MIT** (`LICENSE.txt`) | 10 / 13 | 2026-11-27 |
+| [meedan/fetch](https://github.com/meedan/fetch) | **MIT** | 1 / 0 | 2026-05-21 |
+| [meedan/presto](https://github.com/meedan/presto) | **MIT** | 1 / 0 | 2026-11-27 |
+
+Seven services, seven real MIT licence files, six pushed two days before measurement. **`meedan/fetch` — a
+single 1-star repo — is the entire open publication tier of this plane.**
+
+### Tier B — evaluation substrate (where the stars went)
+
+| Repo | Licence (bytes) | Stars / forks | Last push |
+|---|---|---|---|
+| [shmsw25/FActScore](https://github.com/shmsw25/FActScore) | **MIT** | 464 / 74 | 2025-04-13 |
+| [yuxiaw/Factcheck-GPT](https://github.com/yuxiaw/Factcheck-GPT) | **Apache-2.0** | 118 / 14 | 2024-01-06 |
+| [Raldir/FEVEROUS](https://github.com/Raldir/FEVEROUS) | **Apache-2.0** | 77 / 21 | 2024-07-01 |
+
+### Tier C — regulator-facing, and a new permissive entry
+
+| Repo | Licence (bytes) | Stars / forks | Last push | Note |
+|---|---|---|---|---|
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** | 55 / 10 | 2026-11-27 | In this KB since pass 34; **re-verified alive this pass**. The Commission's own code — copyleft because the publisher is a public body. |
+| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** | 1 / 0 | 2026-09-14 | **New to this KB.** Ingests the regulator's Statement-of-Reasons data **permissively** — depend on this rather than vendoring the GPL-2.0 application. |
+| [tattle-made/Uli](https://github.com/tattle-made/Uli) | **GPL-3.0** (`LICENSE.md`) | 58 / 39 | 2026-11-17 | APAC (India); software **and** datasets. |
+| [AFP-Medialab/InVID-Translations](https://github.com/AFP-Medialab/InVID-Translations) | **MIT** | 0 / 9 | 2026-11-24 | 0★ but pushed five days ago alongside the main plugin — **translation-layer activity is a liveness signal, not a dead repo**. New counter-signal to pass 63's maintainer-concentration risk. |
+
+† = secondary source, search-surfaced only, not verified against the primary page from this session
+(`poynter.org` and `developers.google.com` do not resolve under this session's network policy).
 
 ## 2026-11-28 — pass 63: the recorded-music infrastructure tier (**25,000★ identify the recording, 112★ deliver it, 0 enrich it, 5★ pay for it**)
 

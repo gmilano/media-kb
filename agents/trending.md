@@ -1,13 +1,69 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-11-29 — pass 64: the post-publication claim-verification plane (**the standard is healthy, openly governed, 240,000 records deep — and its consumer withdrew**)
+
+Plane located by word-boundaried grep of ~75 terms across all eight files before any web call. The KB had
+**capture-time** provenance covered deeply (`C2PA` 182, `provenance` 222) and **post-publication**
+verification at near-zero: `ClaimReview` 3, `MediaReview` 0, `claim matching` 0, `Full Fact` 0, `IFCN` 0,
+`EFCSN` 0, `Community Notes` 0, `Digital Services Act` 0 spelled out, `prebunk` 0.
+
+Verified 2026-11-29: **28/28 repos alive** by `git ls-remote`; **every licence read by bytes** from the raw
+channel (five filenames × three branches); stars/forks/`pushed_at`/`archived` from `search/repositories`.
+
+> **Method correction to pass 63.** Pass 63 recorded "the GitHub REST API answers HTTP 403 for non-session
+> repos". Precisely: `GET /repos/{owner}/{repo}` returns a session-scope error, but
+> **`GET /search/repositories?q=repo:a/b+repo:c/d…` is in scope and returns `license.spdx_id`,
+> `stargazers_count`, `forks_count`, `pushed_at` *and* `archived` for a whole batch in one call.** No
+> page-scraping needed (which returns empty HTML here), and `archived` becomes visible — which is how
+> `hasaniqbal777/openfactcheck` was caught as dead this pass.
+
+**The movement this week is in the evaluation tier, and it is a change of addressee.** Full Fact (UK)
+shipped the code and data behind its first **Public Interest AI Trust Benchmark** — report one **October
+2026**, data window 2026-07-13 → 2026-09-22, 22 questions with editorial reference answers:
+
+| Agent / tool | Repo | Licence (bytes) | Stars | Forks | Last push |
+|---|---|---|---|---|---|
+| Full Fact AI Trust Benchmark | [FullFact/benchmark-public-release](https://github.com/FullFact/benchmark-public-release) | **Apache-2.0** | 3 | 0 | 2026-11-26 |
+| Verification plugin (InVID-WeVerify) | [AFP-Medialab/verification-plugin](https://github.com/AFP-Medialab/verification-plugin) | **MIT** | 54 | 3 | 2026-11-27 |
+| Community Notes | [twitter/communitynotes](https://github.com/twitter/communitynotes) | **Apache-2.0** | 1,900 | 365 | 2026-11-19 |
+| Loki | [Libr-AI/OpenFactVerification](https://github.com/Libr-AI/OpenFactVerification) | **MIT** | 1,167 | 65 | 2024-10-03 |
+| Alegre (claim matching) | [meedan/alegre](https://github.com/meedan/alegre) | **MIT** | 15 | 7 | 2026-11-27 |
+| Feluda | [tattle-made/feluda](https://github.com/tattle-made/feluda) | **GPL-3.0** | 97 | 55 | 2026-10-19 |
+| SAFE / LongFact | [google-deepmind/long-form-factuality](https://github.com/google-deepmind/long-form-factuality) | **Apache-2.0 core + MIT** `third_party/factscore/*` | 699 | 89 | 2026-06-18 |
+
+**The finding, and it is new to this KB.** Passes 5, 8 and 63 all found *an obligation on a layer with no
+open implementation*. This plane is the inverse: **the implementation is fine and the demand side left.**
+Google's own documentation — *"We're phasing out support for ClaimReview markup in Google Search. However,
+this markup remains supported by the Factcheck Explorer Tool."*† — announced June 2025†, Search Console
+reporting stopped September 2025†, against **>240,000 claims** of accumulated ClaimReview data†.
+
+**The gradient is therefore inverted, not merely non-monotonic:** PRODUCE 205★ (Meedan ×7, MIT) → MATCH
+112★ → PUBLISH **1★ licensed** → CONSUME **0** → **EVALUATE THE MODEL 2,528★**. The weight relocated to a
+terminal step that was not in the original design.
+
+**Dead or unusable, recorded so a later pass does not propose them:**
+`hasaniqbal777/openfactcheck` **ARCHIVED** 2026-02-23 (GPL-3.0, 32★) · `MichSchli/AVeriTeC` (84★) **no
+licence file** · `tattle-made/kosh-v2` (3★) **no licence file** · `ondyari/FaceForensics` (2,807★) custom
+research licence, stale since 2022-12-08 · `SCLBD/DeepfakeBench` (1,146★) custom CUHK-Shenzhen licence.
+**The two most-starred assets near this plane are both licence traps.**
+
+**Zero-result searches worth recording:** `community notes bridging algorithm matrix factorization` → **0
+repos** (no third-party reimplementation of the bridging algorithm exists; single point of dependency);
+`claim matching multilingual fact check embeddings` → **0 repos**; `org:efcsn` → HTTP 422, no such
+organisation; `org:AfricaCheck` → **0 repositories**.
+
+† = secondary source, search-surfaced only. `poynter.org` and `developers.google.com` **do not resolve from
+this session** (network policy, DNS ENOTFOUND) — the phase-out is carried as `†` and a later pass with
+those domains allowed should promote it to primary.
 
 ## 2026-11-28 — pass 63: the recorded-music supply chain (**the regulator's deadline lands in four days on the one layer with zero open implementations**)
 

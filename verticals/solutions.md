@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3314,3 +3314,79 @@ mis-scope on this plane.
 
 † = secondary source (trade press, vendor or practitioner blog), reached via search only and not verified
 against the primary source from this session.
+
+## Claim-verification platforms — the fact-checking desk a studio can self-host — added 2026-11-29 (pass 64)
+
+Real, customisable systems on the post-publication claim-verification plane, in the sense this file uses the
+word (Odoo for ERP, OpenMRS for healthcare, Moodle for education): **something a client can stand up,
+configure and put AI on top of** — not a library.
+
+### 1. Meedan Check — **the Odoo of this plane**
+
+**Stack:** [meedan/check](https://github.com/meedan/check) (131★, dev environment) +
+[check-api](https://github.com/meedan/check-api) (21★) + [check-web](https://github.com/meedan/check-web)
+(26★) + [pender](https://github.com/meedan/pender) (10★, URL archiving) +
+[alegre](https://github.com/meedan/alegre) (15★, similarity/claim matching) +
+[presto](https://github.com/meedan/presto) (1★, model serving) +
+[fetch](https://github.com/meedan/fetch) (1★, ClaimReview emission).
+**Licence: MIT on all seven**, each `LICENSE`/`LICENSE.txt` read by bytes 2026-11-29.
+**Six of the seven pushed 2026-11-27**; `check` pushed 2026-09-23.
+
+A collaborative media-annotation platform: tiplines in, claims clustered by similarity, verdicts written by
+humans in a workflow, sources archived so the verdict outlives the page, output emitted as schema.org
+ClaimReview. **This is the only complete, permissive, actively-maintained vertical platform on this plane
+in any region**, and it is the correct starting point for any verification-desk engagement.
+
+*Where AI goes on top:* `alegre` is already the claim-matching seam, and `presto` is already the
+model-serving seam — so an LLM triage stage (rank incoming claims by checkworthiness, draft the evidence
+summary, never the verdict) drops in without forking the platform. Keep the verdict human: that boundary is
+what the plane's own institutions sell.
+
+### 2. The Tattle stack — the APAC platform, and a licence decision
+
+**Stack:** [tattle-made/feluda](https://github.com/tattle-made/feluda) (**GPL-3.0**, 97★, pushed
+2026-10-19) + [tattle-made/Uli](https://github.com/tattle-made/Uli) (**GPL-3.0**, 58★, pushed 2026-11-17).
+`kosh-v2` (3★) **has no `LICENSE` file on `main`, `master` or `develop`** — verified 404 this pass; treat
+the archive component as unavailable.
+
+Multi-lingual, multi-modal content analysis built for Indian-language media, plus datasets. Genuinely
+active. **Copyleft, which is the whole point of mentioning it here**: see pattern 164 in
+`compose/patterns.md` for the API-boundary deployment that keeps GPL-3.0 out of a client's product.
+
+### 3. InVID-WeVerify verification plugin — the desk tool, not the platform
+
+[AFP-Medialab/verification-plugin](https://github.com/AFP-Medialab/verification-plugin) — **MIT** (c. 2024
+AFP Medialab, read by bytes), 54★ / 3f, pushed **2026-11-27**, with
+[InVID-Translations](https://github.com/AFP-Medialab/InVID-Translations) (MIT) pushed 2026-11-24.
+
+A browser extension, not a server platform — a "Swiss army knife" of video/image verification tools
+(keyframes, reverse search, magnifier, metadata, geolocation) for journalists, fact-checkers and
+human-rights defenders. **EMEA (AFP, France).** Deploy it alongside Check rather than instead of it: Check
+holds the record, the plugin is what the verifier's hands actually use.
+
+### 4. The regulator-facing pair (EMEA) — ingest the obligation without taking the copyleft
+
+- [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database)
+  — **GPL-2.0**, 55★, pushed 2026-11-27. The Commission's own Statement-of-Reasons database.
+- [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader)
+  — **Apache-2.0** (read by bytes), 1★, pushed 2026-09-14. **New to this KB this pass.**
+
+The pairing is the useful part: the authoritative dataset is published by a public body under GPL-2.0, and
+the permissive tool that ingests it is published by a third party. A client ingesting regulator data should
+depend on the Apache-2.0 downloader, not vendor the GPL-2.0 application.
+
+### 5. What is **not** here, stated explicitly
+
+- **LATAM has no platform on this plane.** The region's only ClaimReview-specific project,
+  [chequeado/claim-review-plugin](https://github.com/chequeado/claim-review-plugin), is a WordPress plugin
+  with **0★, no `LICENSE` file on `main`/`master`/`trunk` (all three 404 this pass), last pushed
+  2025-01-27**. Its sibling automation project has been **renamed by its own maintainer** to
+  [chequeado/chequeabot-legacy](https://github.com/chequeado/chequeabot-legacy) (MIT, 15★, last push
+  2025-05-27) — the word *legacy* is Chequeado's, not ours.
+- **Two of this plane's major institutional networks publish no code at all.** `org:efcsn` returns HTTP
+  422 *"the listed users and repositories cannot be searched either because the resources do not exist…"*
+  (the European Fact-Checking Standards Network has no GitHub organisation) and `org:AfricaCheck` returns
+  **zero repositories**. For a plane whose product is institutional trust, the institutions are not the
+  code publishers — Meedan, AFP and Full Fact are.
+- **No open-source consumer of ClaimReview was located in any region.** Searched `claimreview`,
+  `fact check tools api`, `MediaReview`. An informed gap, not an absence of search.

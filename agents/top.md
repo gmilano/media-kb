@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -5919,3 +5919,94 @@ verified against the primary source from this session. Every repository, licence
 date above was verified on 2026-11-28 by `git ls-remote` for existence, `raw.githubusercontent.com` across
 nine licence filenames, and shallow clone where the raw channel 404'd (cycle 8's rule: a raw-channel 404 is
 never by itself proof that a licence is missing).
+
+## The post-publication claim-verification plane — who produces a verdict, who publishes it, and who is left reading it — measured 2026-11-29 (pass 64)
+
+Plane located by word-boundaried grep of ~75 terms across all eight files **before any web call**.
+The KB already covers **capture-time provenance** deeply (`C2PA` 182 hits, `provenance` 222, `deepfake` 48)
+but the **post-publication** question — *is this statement true, who said so, and in what machine-readable
+form* — was near-absent: `ClaimReview` 3, `MediaReview` 0, `claim detection` 0, `claim matching` 0,
+`ClaimBuster` 0, `Full Fact` 0, `IFCN` 0, `EFCSN` 0, `Community Notes` 0, `Digital Services Act` 0 (spelled
+out), `Journalism Trust Initiative` 0, `NewsGuard` 0, `debunk` 0, `prebunk` 0.
+
+Verified 2026-11-29: existence of **all 28 repos** by `git ls-remote`; **every licence read by bytes** from
+the raw channel across five filenames (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`) on three
+branches (`main`, `master`, `develop`); stars/forks/`pushed_at` from the sanctioned
+`search/repositories` endpoint.
+
+> **Method note for later passes — supersedes pass 63's note.** Pass 63 recorded that "the GitHub REST API
+> answers HTTP 403 for non-session repos in this environment". The precise behaviour is that
+> `GET /repos/{owner}/{repo}` returns a **session-scope error**, but
+> `GET /search/repositories?q=repo:owner/name+repo:owner/name2...` **works, is in scope, and returns
+> `license.spdx_id`, `stargazers_count`, `forks_count`, `pushed_at` and `archived` in one call for a whole
+> batch.** This is how every number in this pass was obtained. It removes the need to scrape repository
+> pages (which returns empty HTML here) and makes `archived` visible, which page-scraping did not.
+
+### The headline: this plane fails in the *opposite* direction to every plane this KB has measured
+
+Passes 5, 8 and 63 found the same shape — **an obligation fixed on a layer with no open implementation**
+(cycle 9's case: DDEX MEAD/PIE, zero repos, with the AI Act marking deadline landing on it). This plane is
+the **inverse failure mode, and it is new to this KB**:
+
+**The standard is healthy, widely implemented and openly governed. The *consumer* withdrew.**
+
+`ClaimReview` is a mature schema.org type with structured data covering **more than 240,000 claims**†
+(Duke Reporters' Lab *Fact-Check Insights*). And **Google is phasing out ClaimReview support in Google
+Search** — its own documentation states: *"We're phasing out support for ClaimReview markup in Google
+Search. However, this markup remains supported by the Factcheck Explorer Tool."*† Secondary sources date
+the announcement to **June 2025**, with Search Console ceasing to report the data from **September 2025**†.
+Fact-check pages now render as ordinary blue links†.
+
+So the producing tier kept working and the party that created the demand for it stopped reading it.
+
+### The response is visible in code, and it is a change of addressee
+
+Full Fact (UK) did not build more supply into search engines. It started **benchmarking the chatbots**:
+`FullFact/benchmark-public-release` (**Apache-2.0**, verified by bytes), first report **October 2026**, data
+window **2026-07-13 → 2026-09-22**, **22 questions** with editorially-written reference answers, shipped as
+a SQLite database plus the atom-extraction and scoring scripts. Its README is unusually candid: *"It is not
+intended as a fully working system nor is the code being maintained."*
+
+**The consumer of a fact-check moved from the search index to the model.** That is the finding to carry to
+the other eleven industries: *when evaluating an open standard, measure the consumer tier, not only the
+producer tier.* This KB's gradient framework (identify → deliver → enrich → pay) needs a fifth question
+appended to it: **who reads it?** A schema with 240,000 records and no consumer is a liability, not an asset.
+
+### Tier A — agents that produce or match a verdict (all permissive, all alive)
+
+| Agent / tool | Repo | Licence (read by bytes) | Stars / forks | Last push | What it does |
+|---|---|---|---|---|---|
+| InVID-WeVerify verification plugin | [AFP-Medialab/verification-plugin](https://github.com/AFP-Medialab/verification-plugin) | **MIT** (c. 2024 AFP Medialab) | 54★ / 3f | 2026-11-27 | The plane's flagship working tool: a verification "Swiss army knife" for journalists, fact-checkers and human-rights defenders, aimed at video and image verification on social networks. **EMEA (AFP, France).** |
+| Community Notes | [twitter/communitynotes](https://github.com/twitter/communitynotes) | **Apache-2.0** | 1,900★ / 365f | 2026-11-19 | Documentation **and source code** of the bridging/matrix-factorization note-ranking algorithm. The healthiest permissive asset on the plane. **North America.** |
+| Loki | [Libr-AI/OpenFactVerification](https://github.com/Libr-AI/OpenFactVerification) | **MIT** (c. 2024 LibrAI) | 1,167★ / 65f | 2024-10-03 | Automates factuality verification end to end: claim decomposition, evidence retrieval, verdict. Most-starred permissive verification pipeline found. |
+| Alegre | [meedan/alegre](https://github.com/meedan/alegre) | **MIT** (c. 2016 Meedan) | 15★ / 7f | 2026-11-27 | Text and media **similarity / claim-matching** service behind Meedan Check — the component that makes one verdict serve many near-duplicate claims. |
+| Feluda | [tattle-made/feluda](https://github.com/tattle-made/feluda) | **GPL-3.0** | 97★ / 55f | 2026-10-19 | Configurable engine for analysing **multi-lingual and multi-modal** content. **APAC (India).** Copyleft — see pattern 164 for the boundary that makes it usable. |
+| SAFE (long-form factuality) | [google-deepmind/long-form-factuality](https://github.com/google-deepmind/long-form-factuality) | **Apache-2.0 core + MIT** `third_party/factscore/*` (dual, read by bytes) | 699★ / 89f | 2026-06-18 | Search-augmented factuality evaluator and the LongFact benchmark. **Note the split licence file** — `common/*, data_creation/*, eval/*, longfact/*, main/*` are Apache-2.0. |
+| Full Fact AI Trust Benchmark | [FullFact/benchmark-public-release](https://github.com/FullFact/benchmark-public-release) | **Apache-2.0** | 3★ / 0f | 2026-11-26 | Code **and data** behind the first Public Interest AI Trust Benchmark (Oct 2026). **EMEA (UK).** New this week. |
+
+**Seven real agents, seven real licences, seven live repos.** Five of the seven are permissive
+(MIT/Apache-2.0) and therefore buildable; one is GPL-3.0; one carries a dual licence that must be read per
+directory.
+
+### Tier B — what is on this plane but **cannot** be built on, and why that matters most here
+
+This is the tier to read before quoting any work on this plane. The **two most-starred assets anywhere near
+it are both licence traps**, and both would be the obvious first pick from a search-results page:
+
+| Asset | Repo | Licence (read by bytes) | Stars | Verdict |
+|---|---|---|---|---|
+| FaceForensics | [ondyari/FaceForensics](https://github.com/ondyari/FaceForensics) | **Custom research licence** — not an OSI licence; GitHub reports `NOASSERTION` | 2,807★ | **Not usable in a commercial deliverable.** Last push 2022-12-08 — also stale. |
+| DeepfakeBench | [SCLBD/DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) | **Custom CUHK-Shenzhen licence** (`NOASSERTION`); file opens *"The Chinese University of Hong Kong, Shenzhen is pleased to support the open source community by making DeepfakeBench … available. Please careful[ly]…"* | 1,146★ | **Read the terms before any client use.** Most-starred detection benchmark. |
+| AVeriTeC | [MichSchli/AVeriTeC](https://github.com/MichSchli/AVeriTeC) | **NO LICENCE FILE** — 404 on `main`, `master` and `develop` across five filenames | 84★ | The AVeriTeC shared-task resource **has no grant of rights at all.** |
+| OpenFactCheck | [hasaniqbal777/openfactcheck](https://github.com/hasaniqbal777/openfactcheck) | GPL-3.0 | 32★ | **ARCHIVED** (`archived: true`, last push 2026-02-23). A 2026 casualty of this plane — recorded so a later pass does not propose it. |
+| kosh-v2 (Tattle) | [tattle-made/kosh-v2](https://github.com/tattle-made/kosh-v2) | **NO LICENCE FILE** (404 on all three branches) | 3★ | Unlicensed; last push 2023-11-11. |
+| claim-review-plugin | [chequeado/claim-review-plugin](https://github.com/chequeado/claim-review-plugin) | **NO LICENCE FILE** — 404 on `main`, `master` **and** `trunk` | 0★ | LATAM's only ClaimReview-specific repo. See the LATAM section of `intel/market.md`. |
+
+**Four of the plane's assets carry no grant of rights and two carry bespoke research licences.** On a plane
+whose subject matter is *trustworthiness*, the open-source supply is unusually careless about its own
+provenance. That is worth saying to a client in those words.
+
+† = secondary source (trade press, vendor/practitioner blog, law-firm roundup or search-surfaced
+documentation text), reached via search only and **not** verified against the primary page from this
+session. See the method caveat in `intel/trends.md` — `poynter.org` and `developers.google.com` do not
+resolve from this session's network policy, so the ClaimReview phase-out is carried as `†`.

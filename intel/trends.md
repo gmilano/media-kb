@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -6187,3 +6187,90 @@ thing you ship, not of the repository you cloned.**
 
 † = secondary source (trade press, law-firm roundup, vendor or practitioner blog), reached via search only
 and **not** verified against the primary source from this session.
+
+## Pass 64 (2026-11-29) — the post-publication claim-verification plane
+
+### 1. The new failure mode: the standard survived and its consumer withdrew
+
+Every plane this KB has measured so far failed in one direction — **an obligation landing on a layer with no
+open implementation** (pass 5 and 8: declare → honour → liquidate; pass 63: DDEX MEAD/PIE, zero repos, four
+days before the AI Act marking deadline). This plane fails in the **opposite** direction and the KB had no
+entry for it.
+
+`ClaimReview` is a mature schema.org type, openly governed, with structured data on **>240,000 claims**†.
+Google's own documentation states: *"We're phasing out support for ClaimReview markup in Google Search.
+However, this markup remains supported by the Factcheck Explorer Tool."*† Announcement dated to **June
+2025**, Search Console reporting ceased **September 2025**†; fact-check pages now render as ordinary blue
+links†.
+
+**Rule to carry to the other eleven industries:** when assessing an open standard, measure the **consumer
+tier**, not only the producer tier. This KB's gradient (identify → deliver → enrich → pay) needs a fifth
+question: **who reads it?** A schema with 240,000 records and no consumer is a liability.
+
+### 2. The gradient is *inverted*, not merely non-monotonic
+
+Verified star weights this pass: **PRODUCE** a verdict 205★ (Meedan Check ×7, all MIT) → **MATCH** 112★ →
+**PUBLISH** as ClaimReview **1★ licensed** → **CONSUME** **0** → **EVALUATE THE MODEL INSTEAD ~2,528★**
+(Loki 1,167, SAFE 699, FActScore 464, Factcheck-GPT 118, FEVEROUS 77, Full Fact 3).
+
+The evaluation tier is **~12× the production tier and ~2,528× the licensed publication tier**. Pass 63
+found collapse mid-chain; here the chain's weight has **relocated to a new terminal step** that did not
+exist in the original design.
+
+### 3. The institutions' own response is a change of addressee, shipped as code
+
+Full Fact did not add supply to search engines. It built a benchmark of **the chatbots**:
+`FullFact/benchmark-public-release`, **Apache-2.0**, report one **October 2026**, data window **2026-07-13 →
+2026-09-22**, **22 questions** with editorial reference answers, SQLite + atom-extraction and scoring
+scripts. Its README states plainly: *"It is not intended as a fully working system nor is the code being
+maintained."* A fact-checking organisation now treats **the model as the thing to be audited**, not the
+search result to be annotated.
+
+### 4. On a plane about trustworthiness, the supply is careless about its own provenance
+
+Verified by reading licence bytes, not by trusting a badge: **four assets carry no grant of rights** —
+`MichSchli/AVeriTeC` (84★), `tattle-made/kosh-v2` (3★), `chequeado/claim-review-plugin` (0★), and the
+Sussex DSA research repo — and **the two most-starred assets near the plane carry bespoke research
+licences**: `ondyari/FaceForensics` (2,807★, `NOASSERTION`, stale since 2022-12-08) and
+`SCLBD/DeepfakeBench` (1,146★, custom CUHK-Shenzhen terms). Both are the obvious first pick from a search
+page and **neither is usable in a commercial deliverable**. `hasaniqbal777/openfactcheck` (GPL-3.0, 32★) is
+**archived** as of 2026-02-23.
+
+### 5. Maintenance effort on the working tool has moved to localisation
+
+`AFP-Medialab/verification-plugin` (MIT, 54★) pushed 2026-11-27; `InVID-Translations` (MIT, 0★) pushed
+2026-11-24. A 0★ translation corpus receiving pushes alongside the main repo is evidence the tool is in
+genuine multi-language operational use — the opposite signal to a 0★ repo that is simply dead. Pass 63
+noted maintainer concentration as an adoption risk; **translation-layer activity is the counter-signal
+worth recording** for every later pass.
+
+### 6. Single point of dependency on the crowd-verification algorithm
+
+`twitter/communitynotes` (Apache-2.0, 1,900★, pushed 2026-11-19) is the plane's healthiest permissive
+asset. Searches for `community notes bridging algorithm matrix factorization` and
+`claim matching multilingual fact check embeddings` returned **zero repositories**. **No third-party
+reimplementation of the bridging algorithm exists.** Anyone adopting crowd-sourced verification depends on
+one repository owned by one platform.
+
+### Informed gaps on this plane
+
+- **`poynter.org` and `developers.google.com` do not resolve from this session** (network policy, `DNS
+  ENOTFOUND`). The ClaimReview phase-out is therefore carried as `†`: Google's documentation **text** was
+  reached through the search index and corroborated by the News Literacy Project†, but **not** verified
+  against the primary page from this session. A later pass with those domains allowed should promote it.
+- **No open-source consumer of ClaimReview found in any region** — searched `claimreview`,
+  `fact check tools api`, `MediaReview`.
+- **EFCSN has no GitHub organisation** (`org:efcsn` → HTTP 422) and **Africa Check has no repositories**
+  (`org:AfricaCheck` → zero results).
+- **No APAC claim-verification repository was located outside India.** A gap in our knowledge, not evidence
+  of inactivity.
+- **No figure was found for how many fact-checking organisations still emit ClaimReview** post-phase-out.
+  The >240,000-claim figure is cumulative and predates the change†.
+- **Meta's Community Notes rollout outside the US is unconfirmed.** One source says it is *"not intended to
+  remain a U.S.-only product indefinitely"*† but **no source confirms an EU rollout** as of this
+  measurement, and EPRS reports Meta **remained subscribed** to the EU Code's fact-checking commitments†.
+- **No primary-source verification of the EU Code of Practice → Code of Conduct transition date.** Carried
+  as `†` from EPRS and law-review secondary sources.
+
+† = secondary source (trade press, vendor/practitioner blog, law-firm roundup, or documentation text reached
+via search index), **not** verified against the primary source from this session.

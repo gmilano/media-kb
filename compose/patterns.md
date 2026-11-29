@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -9785,3 +9785,130 @@ date in Patterns 158–161 was verified on **2026-11-28** — existence by `git 
 page fetch, because the **GitHub REST API returns HTTP 403 for non-session repositories in this
 environment** — and appears with its evidence in `agents/top.md`, `repos/foundations.md`,
 `repos/trending.md` or `verticals/solutions.md`.
+
+## Pattern 162 — The ClaimReview bridge that points at a model, not a crawler
+
+**Problem.** A publisher or broadcaster has an archive of human fact-checks and wants them to count. The
+reflex is on-page `ClaimReview` markup for search engines. **That reflex is now wrong**: Google is phasing
+out ClaimReview support in Google Search†, so the markup still validates and no longer earns the rich
+result. Meanwhile the consumer that *does* read claims at scale is the assistant.
+
+**Wire it.**
+1. **System of record** — [meedan/check-api](https://github.com/meedan/check-api) (MIT, 21★, pushed
+   2026-11-27). Claims, verdicts, workflow state. Do not invent a schema; it already has one.
+2. **Evidence durability** — [meedan/pender](https://github.com/meedan/pender) (MIT, 10★) archives and
+   renders every cited URL at verdict time. Without this step a two-year-old verdict cites a dead page.
+3. **Dedupe** — [meedan/alegre](https://github.com/meedan/alegre) (MIT, 15★) clusters near-duplicate
+   claims so one verdict serves a family of restatements.
+4. **Emit the standard anyway** — [meedan/fetch](https://github.com/meedan/fetch) (MIT, 1★) aggregates
+   fact-checks and exposes them **as schema.org ClaimReview**. Keep emitting it: the Factcheck Explorer
+   still consumes it† and the schema is the only agreed vocabulary that exists.
+5. **Add the consumer the standard lost** — put the same ClaimReview records behind a **retrieval/MCP
+   endpoint** and a plain JSON feed, so an assistant answering about the client's subject matter can reach
+   the client's own verdicts. This step is the pattern; steps 1–4 are the plumbing.
+
+**Why it closes.** Every component is MIT and six of the seven Meedan services were pushed 2026-11-27.
+**Size step 5 as the deliverable, not step 4** — and tell the client plainly that the on-page-markup
+engagement they probably asked for is building on a tier this KB measures at **one licensed star**.
+
+**Do not promise** a search rich result. It is being withdrawn†.
+
+---
+
+## Pattern 163 — The bridging-note layer for a client's own community
+
+**Problem.** A platform, broadcaster or large publisher wants contested claims annotated at a volume no
+staff desk can reach, without appointing itself arbiter of truth.
+
+**Wire it.**
+1. **Ranking** — [twitter/communitynotes](https://github.com/twitter/communitynotes) (**Apache-2.0**,
+   1,900★, pushed 2026-11-19). The documentation **and** the source of the bridging / matrix-factorization
+   algorithm that surfaces notes rated helpful *across* disagreeing rater groups rather than by majority.
+   This is the plane's healthiest permissive asset.
+2. **Dedupe before ranking** — [meedan/alegre](https://github.com/meedan/alegre) (MIT). Bridging
+   consensus needs rater overlap per note; if ten paraphrases of one claim each collect their own notes,
+   nothing reaches consensus. Cluster first, then rank.
+3. **Seed the rater pool from the existing desk** — Check (pattern 162) supplies the initial corpus of
+   claims worth noting, so the system does not start cold.
+4. **LLM as drafter, never as rater** — generate candidate note text and evidence links; humans rate.
+   Injecting model-generated ratings destroys the only property that makes the algorithm defensible.
+
+**Carry the risk explicitly.** Searches for `community notes bridging algorithm matrix factorization`
+returned **zero** repositories: **there is no third-party reimplementation.** This is a single point of
+dependency on one repo owned by one platform. Price a fork-and-own contingency rather than assuming the
+upstream stays open.
+
+**Regional note.** This is a **North America**-shaped pattern: it is the mechanism that replaced
+third-party fact-checking in the US†. In EMEA it is an *addition* to an obligation, not a substitute for
+it — see `intel/market.md` pass 64.
+
+---
+
+## Pattern 164 — The licence-partitioned verification desk (**the APAC-shaped engagement**)
+
+**Problem.** The best multi-lingual, multi-modal analysis engine on this plane is
+[tattle-made/feluda](https://github.com/tattle-made/feluda) — **GPL-3.0**, 97★, pushed 2026-10-19, built
+for Indian-language media. The client's product cannot ship copyleft. The usual outcome is that the team
+quietly rebuilds a worse engine.
+
+**Wire it — the boundary is the pattern.**
+1. **Run feluda as a standalone service in its own process**, reached only over HTTP/gRPC. No linking, no
+   vendoring, no imports into client code: the client's product and the GPL-3.0 engine are separate
+   programs communicating at arm's length, so the copyleft obligation stays inside the service.
+2. **Ship feluda's own source and licence** with the deployment, unmodified, and document the boundary in
+   the handover. If the client's team patches feluda, those patches are GPL-3.0 — say so in writing before
+   anyone opens the file.
+3. **Product surface stays MIT** — [check-web](https://github.com/meedan/check-web) +
+   [check-api](https://github.com/meedan/check-api) (MIT) hold the record and the UI;
+   [alegre](https://github.com/meedan/alegre) (MIT) handles matching for everything feluda is not needed
+   for. Call feluda only for the multi-modal, multi-script work it is uniquely good at.
+4. **Datasets are a separate decision** — [tattle-made/Uli](https://github.com/tattle-made/Uli)
+   (GPL-3.0, 58★, pushed 2026-11-17) ships *software and datasets*. Dataset terms and code terms travel
+   together here; evaluate the data licence on its own before training anything on it.
+
+**Explicitly excluded, with reasons** (all verified by reading licence bytes this pass, 2026-11-29):
+`tattle-made/kosh-v2` — **no `LICENSE` file** on `main`/`master`/`develop`; `ondyari/FaceForensics`
+(2,807★) — **custom research licence**, and stale since 2022-12-08; `SCLBD/DeepfakeBench` (1,146★) —
+**custom CUHK-Shenzhen licence**; `MichSchli/AVeriTeC` (84★) — **no licence file at all**;
+`hasaniqbal777/openfactcheck` — **archived** 2026-02-23. The two most-starred assets a search page will
+offer for this work are both licence traps. Lead the client past them.
+
+---
+
+## Pattern 165 — Audit what the assistant says about the client (**the tier where the prior art actually is**)
+
+**Problem.** The client's real exposure is no longer a wrong search snippet; it is an assistant stating
+something false about their subject, product or coverage area at conversational scale. There is no rich
+result left to fix†.
+
+**Wire it.**
+1. **Question set with reference answers** — copy Full Fact's shape:
+   [FullFact/benchmark-public-release](https://github.com/FullFact/benchmark-public-release) (Apache-2.0,
+   pushed 2026-11-26) ships the method behind report one (Oct 2026): **22 questions**, editorially-written
+   reference answers describing what a correct response must contain, data window **2026-07-13 →
+   2026-09-22**, results in SQLite. Read its README first — it says outright the code *"is not intended as
+   a fully working system nor is the code being maintained"*, so take the **method**, not the runtime.
+2. **Atomic decomposition** — [shmsw25/FActScore](https://github.com/shmsw25/FActScore) (**MIT**, 464★)
+   for fine-grained atomic factual precision. This is the step that turns "the answer was bad" into a
+   countable defect rate.
+3. **Search-augmented verdicts** —
+   [google-deepmind/long-form-factuality](https://github.com/google-deepmind/long-form-factuality) (699★).
+   **Read the licence per directory**: `common/*, data_creation/*, eval/*, longfact/*, main/*` are
+   **Apache-2.0**, `third_party/factscore/*` is **MIT**. One split `LICENSE` file, two grants.
+4. **End-to-end pipeline if you want one off the shelf** —
+   [Libr-AI/OpenFactVerification](https://github.com/Libr-AI/OpenFactVerification) (Loki, **MIT**, 1,167★)
+   does decomposition → retrieval → verdict. Last push 2024-10-03: usable, not actively maintained.
+   [yuxiaw/Factcheck-GPT](https://github.com/yuxiaw/Factcheck-GPT) (Apache-2.0, 118★) and
+   [Raldir/FEVEROUS](https://github.com/Raldir/FEVEROUS) (Apache-2.0, 77★ — the only verified-permissive
+   option that handles **tables** as evidence) fill in annotation and structured-evidence gaps.
+5. **Feed failures back into pattern 162** — each confirmed model error becomes a claim in Check and a
+   ClaimReview record exposed to the retrieval endpoint. **This is what closes the loop**: the audit
+   produces the corpus, the corpus corrects the consumer.
+
+**Why this is the pattern to lead with.** This tier holds **~2,528★ of permissive prior art** against
+**205★** in the production tier and **1★** in the licensed publication tier. It is the best-supported work
+on the plane, it is where the plane's own institutions moved in 2026, and it is the only step here with a
+published, dated, reproducible methodology from a fact-checking organisation.
+
+† = secondary source, search-surfaced, not verified against the primary page from this session; see
+`intel/trends.md` pass 64.

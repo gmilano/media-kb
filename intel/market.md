@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -91,6 +91,36 @@ dual-stack operation and signalling — which no vendor sizes at all.
 ## Opportunities by region
 
 ### North America
+
+#### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in North America
+
+- **The US programme is named, funded and running on open code: Aquila (ANA LLC).** It is the **US
+  implementation of the WFA Halo framework**, the second market after the UK's Origin, and its stated
+  goal is **deduplicated reach and frequency across all digital and broadcast media**. Reported to be
+  expanding past linear, CTV and online video, and partnered with **Samba TV** for streaming video.
+  The WFA org publishes **`us-pilot-event-templates`** and **`us-pilot-synthetic-data-gen`** — the US
+  programme has shipped event templates and a synthetic-data generator under Apache-2.0.
+  ⚠️ **A confirmed Aquila launch date was not located and reported dates conflict; treat timelines as
+  approximate.**
+- **Opportunity — the reporting and agentic layer, not the currency.** Aquila and Origin both expose a
+  Halo Reporting API, and the **only** agent that speaks to it is the WFA's own
+  [`agent-toolkit`](https://github.com/world-federation-of-advertisers/agent-toolkit) (Apache-2.0,
+  **0★**, 13 MCP tools, ships `SKILL.md` files explicitly written as agent-agnostic Markdown). For a US
+  advertiser or holding-company engagement this is a reference implementation to extend, and there is no
+  competing artefact. **This is the clearest unclaimed agentic surface this KB has measured in the ad
+  plane.**
+- **The buy-side agentic tier is crowded and shallow, and it is where the client's attention already is.**
+  Ten permissive MCP servers wrap Google Ads and Meta Ads campaign APIs (see `agents/top.md`), topping
+  out at **476★** for a genuinely permissive artefact. They do campaign CRUD against one platform. **The
+  thing a US advertiser cannot buy from the platform is an independent cross-platform reach number** —
+  which is precisely what Aquila exists to produce and what the open stack implements.
+- **Context, marked for quality:** Forrester finds North American M&E firms **bullish on genAI but
+  bogged down in early experimentation** — consistent with Akamai's framing that adoption is settled and
+  value conversion is not. ⚠️ Market-size shares for NA differ by firm and scope (**33.6%** Grand View
+  2024; **40.6%** Precedence 2025, generative-AI scope) and are not comparable.
+- 🔴 **What not to promise here:** the 2026 WGA/SAG-AFTRA/DGA agreements and the absence of a federal AI
+  framework mean **labour and replica consent**, not measurement, is the regulated surface in NA. Do not
+  sell Halo work as compliance work — it is a measurement and planning engagement.
 
 - **Union-compliant AI production.** The 2026 WGA, SAG-AFTRA and DGA agreements now govern AI use:
   informed consent plus compensation for digital replicas, fully AI-generated performers limited to
@@ -2092,6 +2122,42 @@ tooling adoption by North American broadcasters.**
   naming it is now out of date; the substitution is SeaweedFS (Apache-2.0, 36,310★).
 
 ### EMEA
+
+#### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in EMEA
+
+- **The UK is the reference market for the entire plane, and the numbers are unusually concrete.**
+  **Origin (ISBA)** was **the first market to implement the WFA Halo framework**. It has moved into
+  **"expanded availability"** after beta trials covering **linear TV, online video and online display**,
+  with a further pilot testing **direct mail**. It is funded as a joint-industry initiative by **69
+  stakeholders — 45 brand owners, the top six agency holding groups, and Google, Meta, Amazon and
+  TikTok** — reaching **~70% of UK adspend**. The WFA org publishes **`uk-pilot-event-templates`** and
+  **`uk-pilot-synthetic-data-gen`** under Apache-2.0.
+- **A second EMEA market built its own instead, and that distinction is commercially load-bearing.**
+  Belgium's **CIM ONE** (UBA) combines previously separate studies, panels and data sources into **one
+  hybrid system**, and is **not** described as a Halo instantiation. **Do not assume Halo in an EMEA
+  market without checking** — the two architectures imply different integration work.
+- **A regional consolidation process is live and is the natural entry point.** **CIMM and the WFA
+  launched a strategic review of European cross-media initiatives in January 2026**, with a
+  cross-industry steering committee including **Unilever, Médiamétrie, Omnicom and WPP Media**. A
+  separate study targets **European standards fragmentation**. An engagement that arrives with the open
+  stack already understood is arriving mid-process, not cold.
+- **Opportunity — auditability is the regional lead, and here the licence helps.** The whole Halo stack
+  is **Apache-2.0 and self-hostable**, and `local-market-configuration` (pushed **2026-11-26**) is the
+  published mechanism for standing up a new market. For EMEA procurement, **"the methodology and the
+  code are open and the per-market configuration is a published artefact"** is a stronger position than
+  any vendor claim. ⚠️ But the two live programmes still run a **commercial Kantar panel** with
+  **Accenture** as integrator — the open licence does not remove either.
+- **Regulatory context:** the **European Parliament adopted its position on the AI Act Omnibus
+  simplification proposal 569 to 45** (formal adoption still to confirm); industry bodies are pushing
+  **horizontal, technology-neutral rules rather than expanded sector-specific AVMSD rules**; **Article 50**
+  transparency duties are drawing organised pushback from advertising. The **DPP's European Media Trends
+  2026** names AI the dominant driver of technology strategy and reports **growing appetite for digital
+  sovereignty**; an **imec-SMIT study (May 2026)** argues value is captured by whoever controls
+  **infrastructure, data, models, interfaces and rights** — which is the argument for a client-owned,
+  self-hosted measurement layer. **MENA:** Arab media AI spending reported heading to **$520M in 2026**.
+- ⚠️ **97% of EMEA marketers** plan to use AI across some aspect of media planning, buying and
+  optimisation in 2026 — **DoubleVerify, a vendor**, with adoption described as uneven by workflow. Use
+  as direction, never as a measurement.
 
 - **EU AI Act Article 50 is the forcing function, and the date is now confirmed.** Transparency
   duties for generative content: machine-readable marking of AI-generated media and deepfake
@@ -4386,6 +4452,37 @@ spelling), not as a security tool.
 
 ### APAC
 
+#### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in APAC
+
+- **India is the third Halo market and the only one still early enough to shape.** The **Indian Society
+  of Advertisers (ISA)** is working with industry partners toward a cross-media measurement system
+  **drawing on the WFA Halo framework and using Origin (UK) and Aquila (US) as explicit reference
+  points**. It has worked the problem for roughly **three years through a dedicated sub-committee** and
+  plans to widen the stakeholder group.
+  🔴 **The asymmetry that makes this the region's opportunity: the governance exists and the code does
+  not.** The WFA org publishes US and UK pilot event templates and synthetic-data generators; **no
+  India-specific repository was located.** A studio arriving in the UK or US arrives as a reporting
+  layer on a running system; a studio arriving in India can shape the implementation itself.
+- **Opportunity — be the implementation partner, not the dashboard.** `edp-components` (Apache-2.0, the
+  **Event Data Provider** integration kit) and `local-market-configuration` (Apache-2.0, pushed
+  **2026-11-26**) are the two repos a new market actually instantiates. They are the concrete
+  deliverable surface for an ISA-adjacent engagement, and both are at **0 stars** — nobody is
+  competing on them.
+- **Regulation is diverging, and the divergence is now documented.** A **Latham & Watkins alert
+  (September 2026)** groups APAC approaches into **binding risk-based frameworks (South Korea, Vietnam)**,
+  **targeted rules (China)**, and a third category, and reports **significant acceleration in AI
+  regulation across the region over the past 12 months**. ASEAN's own media policy brief concedes
+  regional cooperation is recognised **but progress is slow** — which is the structural argument for
+  measurement fragmentation persisting.
+- **Scale context:** the APAC screen economy is reported racing toward **$200B** with a monetisation gap
+  defining the decade; **Kantar's 2026 study** puts **Google first for consumer ad equity across APAC**,
+  then Netflix, YouTube, TikTok and Instagram. A region where the platforms hold ad equity and the
+  measurement is fragmented is the textbook condition the Halo framework was designed for.
+- ⚠️ **Marked as unverified:** one broadcasting-trends piece claims APAC is now **second only to North
+  America** in generative-AI adoption pace; it is an **event-promotion source**. A survey of ~300
+  communications professionals across 12 Asian markets reads the opposite way — understanding without
+  integration into planning or decision-making. **The two do not reconcile; do not quote either as fact.**
+
 - **Four separate labeling regimes landed in 2026** — the most regulated region for synthetic media,
   and each rule is a build:
   - **South Korea — AI Basic Act**, in force 2026-01-22: advance notice of generative AI use and clear
@@ -6637,6 +6734,46 @@ no APAC media-sector ISAC equivalent to ME-ISAC was identified.
   is origin-neutral; the localisation work is the regional asset worth building and keeping.
 
 ### LATAM
+
+#### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in LATAM
+
+🔴 **THE HONEST FINDING FOR THIS REGION IS A GAP, AND STATING IT IS THE CONTRIBUTION.** A targeted
+search for a LATAM cross-media measurement programme — covering Brazil, a regional industry committee,
+and the Halo framework by name — **returned nothing relevant**. No joint-industry cross-media
+measurement initiative, no national Halo implementation, and **no LATAM pilot repository in the WFA
+org**, which publishes US and UK pilot repos. Brazil and Australia were **not mentioned in any result**.
+The CIMM/WFA European steering committee names Unilever, Médiamétrie, Omnicom and WPP Media — **none of
+them as LATAM participants**.
+
+**This is an informed gap, not silence.** The searches that produced it are named above so the next pass
+does not re-run them blind. **Falsifier, pre-registered:** a named LATAM joint-industry cross-media
+measurement programme, or any `*-pilot-*` repository for a LATAM market in the WFA org. Either would
+move this region from "no programme located" to "programme exists".
+
+- **What this means commercially, and it cuts both ways.** There is **no running national programme to
+  report on**, so the Origin/Aquila engagement shape does not exist here. But the stack is
+  **Apache-2.0 and self-hostable**, and `local-market-configuration` and `edp-components` are the
+  published mechanisms for standing a market up. **LATAM is the region where the open licence matters
+  most, because there is no incumbent programme to buy into.**
+- **The regional policy conversation is already pointed at exactly this.** Aspen Digital's **"Mind the
+  Gap" (January 2026)** recommends **shared regional AI assets** and **collaboration on attribution and
+  licensing frameworks** — building regional capacity and bargaining power. A measurement commons is a
+  direct instance of that recommendation, and it is not being built.
+- **Where the region's actual media-AI regulation is, so the engagement is framed correctly.** Mexico has
+  the region's most concrete rules: **Federal Copyright Law and Federal Labour Law amendments published
+  2026-05-14**, plus a **Federal Law on Cinema and Audiovisual published 2026-05-22 imposing obligations
+  on VOD platforms**. **Uruguay** was the first LATAM country to sign the Council of Europe's AI
+  Framework Convention. Brazil, Argentina, Chile, Colombia and Costa Rica are each advancing their own
+  frameworks, and **no LATAM country has a mature harmonised regime** — so a multinational faces
+  per-jurisdiction compliance. ⚠️ These are law-firm and secondary sources; primary texts not verified
+  this pass.
+- **The institutions that would convene a measurement commons already exist and are active on AI.**
+  **IFPIM** (which launched **CTRL+J**, convenings on media sustainability and AI regulation with a
+  Global South focus), Colombia's **FLIP**, Argentina's **ADEPA**, and **SiPreBA** with the **Heinrich
+  Böll Foundation** (report, May 2026). The **IAPA** midyear meeting flagged IP, audience relationships
+  and financial sustainability as the core risks. ⚠️ These are **journalism** bodies, not advertiser
+  bodies — the LATAM equivalent of ISBA/ANA/ISA convening measurement was **not located**, and that
+  absence is itself the structural finding.
 
 - **Mexico now has the region's first sector-specific AI law for entertainment.** Amendments to the
   Federal Copyright Law and Federal Labour Law published **2026-05-14** and **effective 2026-05-15**

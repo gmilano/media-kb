@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3501,3 +3501,40 @@ Recorded because an informed gap is information and silence is not:
   the only maintained pose→photorealistic-video path in the plane is NonCommercial.
 - **The notation toolchain tops out at 8★.** This is a components story with maintainer-concentration
   risk, and should be quoted as integration work against small upstreams, never as "adopt a platform."
+
+## The national joint-industry measurement programmes — the real running systems on the Halo stack (pass 67, 2026-11-30)
+
+This is the Odoo-equivalent question for the measurement plane: **what is already running that a studio
+can add an agentic layer to?** The answer is not a product — it is **two national joint-industry
+programmes built on the same Apache-2.0 code**, plus one hybrid framework and one governance process.
+
+| Programme | Market | Region | Built on | Status measured 2026-11-30 | What is customisable |
+|---|---|---|---|---|---|
+| **Origin** (ISBA) | United Kingdom | EMEA | WFA Halo framework + Blueprint for Cross-Media Measurement | **The first market to implement Halo.** Moved to "expanded availability" after beta covering **linear TV, online video and online display**; a further pilot tested adding **direct mail**. Funded by **69 stakeholders: 45 brand owners, the top six agency holding groups, and Google, Meta, Amazon and TikTok**. Coverage reported at **~70% of UK adspend**. | Reporting, planning and activation on top of the Halo Reporting API. The measurement methodology itself is governed by the JIC, not by a vendor. |
+| **Aquila** (ANA LLC) | United States | North America | WFA Halo framework (the **US implementation**, second market after Origin) | Aims at **deduplicated reach and frequency across all digital and broadcast media**. Reported expanding beyond linear, CTV and online video toward "any and all other media formats"; partnered with **Samba TV** for streaming video. One source projected large-client adoption roughly doubling to ~70 within a year. ⚠️ **A confirmed launch date was not located and reported dates are inconsistent — treat timelines as approximate.** | Same shape as Origin: the agentic and reporting layer is open to build on; the currency is not yours to define. |
+| **CIM ONE** (UBA) | Belgium | EMEA | CIM's own hybrid framework (**not** stated to be Halo) | In development: combines previously separate studies, panels and data sources into **one hybrid system**. | Recorded as the comparison case — a national hybrid that is *not* a Halo instantiation. Do not assume Halo where a market built its own. |
+| **ISA cross-media measurement** | India | APAC | Halo framework, with **Origin and Aquila as explicit reference points** | The Indian Society of Advertisers has worked the problem for **~3 years through a dedicated sub-committee** and is working with industry partners toward a system; plans to widen the stakeholder group. **Governance exists; no code located in the WFA org for this market.** | Earliest-stage of the three Halo markets — the point at which a studio can shape the implementation rather than report on it. |
+
+**The shared substrate under the two live programmes, and it is not open:** both Origin and Aquila are
+reported to run on a **Kantar Media consumer panel** with **Accenture providing the technology layer**,
+over **the same WFA open-source code**. So the stack is: open methodology and open code, **commercial
+panel**, **commercial systems integrator**. A proposal that implies the open licence removes the panel
+or the SI is wrong.
+
+🔴 **The repos name the markets, and only two markets have code.** The WFA org contains
+`us-pilot-event-templates`, `us-pilot-synthetic-data-gen`, `uk-pilot-event-templates` and
+`uk-pilot-synthetic-data-gen` — **the US and UK programmes have published event templates and synthetic
+data generators; no other market has.** `local-market-configuration` (pushed **2026-11-26**, four days
+before this pass) is the mechanism by which a new market instantiates the framework, and its existence
+is the clearest signal the plane is expanding market by market.
+
+### ⛔ What has no open vertical at all on this plane
+
+- **No open currency and no certified rating.** The WFA states explicitly that Halo is **not a finished
+  measurement tool** and **does not define a single standardised currency**. This KB's standing refusal
+  holds.
+- **No LATAM programme located.** See `intel/market.md` — stated there as a measured gap with the
+  searches named.
+- **No open panel.** Every live programme buys the panel. There is no open-source equivalent, and the
+  cardinality and virtual-people repos are methods for *combining* panel and census data, not
+  replacements for the panel.

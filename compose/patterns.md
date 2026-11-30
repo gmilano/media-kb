@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -977,6 +977,13 @@ recommender and measurement layers.
 3. **Meridian/Robyn instead of a rating.** Reach and frequency have **no open implementation** (`reach
    frequency curve media` returns one result and it is an unrelated ML tutorial). Do not try to rebuild
    them. Model the outcome instead — which is what advertisers are migrating to anyway.
+   🔴 **CORRECTED 2026-11-30 (pass 67): THIS IS FALSE.** Reach and frequency **do** have an open
+   implementation — `world-federation-of-advertisers/cross-media-measurement` (**Apache-2.0, 51★,
+   created 2021-03-19, pushed 2026-11-30**) plus `planning-evaluation-framework` (Apache-2.0; Goerg
+   one-point, Gamma-Poisson and M3 reach models). The error's mechanism: the query above searched the
+   **function**; the artefact is named after the **programme** (Halo / "cross-media measurement"). See
+   `intel/trends.md` pass 67 and **Pattern 175**. What remains true: there is still **no open currency
+   and no certified rating**.
 
 **Regional shaping — the same stack, a different lead in each region:**
 
@@ -10262,3 +10269,93 @@ quality stays below trained human interpreters**. A 2026 paper adds that sign-la
 derived from the draft code as though it were final (final codes were expected later in 2026 — confirm
 status before quoting); or "sign language support" sourced from the 0★ avatar repos a 2026 listicle
 recommends (see `agents/top.md`, pass 66, trap 2).
+
+---
+
+## Pattern 175 — Cross-media deduplicated reach on the open Halo stack, with the agentic layer the standard body already wrote
+
+**Who this is for.** An advertiser, holding company or broadcaster in a market running (or standing up)
+a joint-industry cross-media measurement programme: **Origin** in the UK, **Aquila** in the US, **ISA's**
+programme in India. Also the honest answer for a LATAM client, where **no programme was located** and the
+open stack is therefore the only starting point.
+
+🔴 **Read this first — it corrects Pattern 11 of this file.** Pattern 11 states that *"reach and
+frequency have no open implementation … do not try to rebuild them."* **That is false and is corrected
+in `intel/trends.md` (pass 67).** The implementation is the **WFA Halo CMM**, Apache-2.0, pushed
+**2026-11-30**. What remains true in Pattern 11 — and must still be said to clients — is that there is
+**no open currency and no certified rating**.
+
+**The stack, with every licence read from the file:**
+
+```
+                [ Panel  — COMMERCIAL (Kantar Media on both live programmes) ]
+                               |
+  [ EDP integration: world-federation-of-advertisers/edp-components  Apache-2.0 ]
+                               |
+  [ Sketches:  any-sketch  Apache-2.0 ]---+
+  [ Synthetic population: virtual-people-core-serving  Apache-2.0 ]
+  [ Consent across the MPC boundary: consent-signaling-client  Apache-2.0 ]
+                               |
+  [ CORE: cross-media-measurement  Apache-2.0  51★  pushed 2026-11-30 ]   <- secure multiparty computation
+                               |
+  [ API surface: cross-media-measurement-api  Apache-2.0  pushed 2026-11-30 ]
+                               |
+  [ AGENT: world-federation-of-advertisers/agent-toolkit  Apache-2.0  0★ ]  <- 13 MCP tools + SKILL.md
+                               |
+  [ Per-market deploy: local-market-configuration  Apache-2.0  pushed 2026-11-26 ]
+```
+
+**How to wire it, in order:**
+
+1. **Start from `agent-toolkit`, not from scratch.** It is an **MCP server** exposing the Halo Reporting
+   API as 13 tools (`list_basic_reports`, `show_venn_overlap`, `export_basic_report`), it renders React
+   dashboards in chat, and it exports to PowerPoint. It ships two skills — `halo-workflow` (which tool to
+   call for a given question, the discovery sequence, and interpretation pitfalls) and
+   `report-interpretation` (what the metrics mean, narrated for a media planner). Both are **plain
+   `SKILL.md` Markdown, explicitly agent-agnostic**, so they port to Cursor, Codex or Continue. It
+   packages as a `.mcpb` Claude Desktop Extension **and** as a Claude Code plugin via
+   `.claude-plugin/marketplace.json`. **Extending the trade federation's own reference implementation is
+   a materially stronger procurement position than a bespoke connector.**
+2. **Bind to `cross-media-measurement-api`, never to the core's internals.** The API repo is the
+   published integration surface and is pushed in lockstep with the core. Binding deeper couples you to
+   an MPC implementation that is still moving.
+3. **If the market is new, the deliverable is `local-market-configuration` + `edp-components`.** Those
+   two repos — both Apache-2.0, both at **0 stars** — are how a market is instantiated and how a
+   publisher joins as an Event Data Provider. This is the India and LATAM shape of the engagement, and
+   nobody is competing on it.
+4. **Use `planning-evaluation-framework` for the planning question, with its limit stated.** It
+   evaluates models predicting **reach at frequency as a function of per-publisher spend** (Goerg
+   one-point, Gamma-Poisson, M3) and returns **reach surfaces**. ⚠️ It is an **evaluation harness, not a
+   production planner, and has been dormant since 2023** — use it to choose and defend a model, not to
+   serve one.
+5. **Keep MMM beside it, not under it.** `google/meridian` (Apache-2.0), `facebookexperimental/Robyn`
+   (MIT) and `pymc-labs/pymc-marketing` (Apache-2.0) answer *what did the spend do*; Halo answers *how
+   many distinct people saw it*. They are complements, and this KB previously collapsed them because it
+   believed the second had no implementation.
+
+**Compose the buy-side separately, and only from the verified rows.** For campaign execution use
+`amekala/ads-mcp` (**MIT**, the only multi-platform server: Google, Meta, LinkedIn, TikTok) or
+`FGRibreau/mcp-google-ads` (**MIT**, the only one shipping write-path safety guardrails).
+⛔ **Do not use `irinabuht12-oss/google-ads-meta-ads-mcp`** despite it being the #1 search result at
+8,372★: MIT licence, **21 commits, 5 watchers, no source at top level, and a README pointing at a hosted
+endpoint** — the functionality is not in the repository.
+⛔ **Do not link `pipeboard-co/meta-ads-mcp`** (1,394★): **Business Source License 1.1**, not open source.
+⛔ **Do not link `EfrainTorres/armavita-meta-ads-mcp`**: AGPL-3.0.
+
+### ⛔ The refusal — and on this plane it is the number the buyer most wants
+
+**Do not promise a currency.** The WFA states plainly that Halo is **not a finished measurement tool**
+and **does not define a single standardised currency or measurement standard**. You can deliver
+**deduplicated cross-publisher reach and frequency on an auditable open stack**; you cannot deliver a
+number the market has agreed to trade on. That agreement is what Origin's **69 stakeholders** and
+Aquila's **ANA governance** exist to manufacture, and it is not a technical deliverable.
+
+**Three further written refusals:**
+- **No open panel.** Both live programmes buy one (Kantar Media). The sketch and virtual-people repos
+  *combine* panel and census data; they do not replace the panel.
+- **No claim that the open licence removes the integrator.** Both live programmes run **Accenture** as
+  the technology layer.
+- **No presentation of Halo as uncontested.** ⚠️ A commenter identifying as a member of the **WFA Halo
+  Technical Advisory Group** has publicly argued the construct underlying Aquila and Origin "contains
+  fundamental flaws". Single contested secondary source — disclose it rather than discover it in a
+  bake-off.

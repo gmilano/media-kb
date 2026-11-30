@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -6182,3 +6182,72 @@ repo-level badge, will miss this. Verify **per repo**.
    (3,806★), `Libra_R-CNN` object detection (370★), `android_device_xiaomi_libras` (a phone device tree)
    and a Windows **music cataloger** — before any Brazilian Sign Language result. See the LATAM entry in
    `intel/market.md` for what is actually there, and how little of it there is.
+
+## The cross-media measurement & media-planning agentic layer — measured 2026-11-30 (pass 67), and it **falsifies a standing claim in this KB**
+
+**Why this plane, and why it was missed.** A word-boundaried grep of ~120 terms across all eight files
+ran **before any web call**. The tools of this plane were *named* — `Meridian` 14, `Robyn` 10,
+`pymc-marketing` 7, `WFA` 12, `clean room` 10 — while **every mechanism scored zero**: `adstock` 0,
+`saturation curve` 0, `budget allocation` 0, `geo experiment` 0, `lift test` 0, `causal inference` 0,
+`holdout` 0, `Halo` **0**, `virtual people` **0**, `panel fusion` 0, `reach and frequency` **1**,
+`differential privacy` 0, `secure multiparty` 0. That is the signature this KB has learned to read: the
+corpus knew the vendor names and had never opened the plane.
+
+🔴 **And `compose/patterns.md` carried a false negative.** It stated, as a planning instruction, that
+*"Reach and frequency have **no open implementation**"*, citing a search for `reach frequency curve
+media` that returned one unrelated ML tutorial. **The implementation exists, it is Apache-2.0, and it
+was pushed on the day of this pass.** The correction and its mechanism are in `intel/trends.md`;
+the artefacts are below and in `repos/foundations.md`.
+
+**Verification for every row:** existence via `git ls-remote` (**22/22 resolved**), stars/forks/created
+via GitHub `search/repositories` with `repo:` qualifiers on 2026-11-30, and **licence read from the
+file with byte counts and SHA-256 prefixes** — not taken from the API field. The liveness checker was
+validated with a deliberate negative control (a non-existent path in the same org correctly returned
+DEAD) per the standing instrument rule.
+
+### Group 1 — The industry standard's own agentic layer (one artefact, and the institution wrote it)
+
+| Agent | Repo | License | Stars | Forks | Last push | What it does |
+|---|---|---|---|---|---|---|
+| **Halo agent-toolkit** | https://github.com/world-federation-of-advertisers/agent-toolkit | **Apache-2.0** (11,357 B) | 0 | 2 | 2026-06-22 | **MCP server + Claude Code plugin for the Halo cross-media measurement Reporting API.** 13 tools incl. `list_basic_reports`, `show_venn_overlap`, `export_basic_report`; renders React dashboards in chat; exports to PowerPoint. Ships `halo-workflow` and `report-interpretation` as **agent-agnostic `SKILL.md` Markdown** (explicitly "no Claude-specific syntax" — usable from Cursor, Codex, Continue). Packaged as a `.mcpb` Desktop Extension **and** a Claude Code plugin via `.claude-plugin/marketplace.json`. CI lints the skills (`scripts/lint-skills.py`) on every PR. |
+
+**Read the star count correctly.** **0★ / 2 forks** is not a quality signal here — it is the *World
+Federation of Advertisers* shipping the agent layer for the measurement standard that **Aquila (US)**
+and **Origin (UK)** both run on. It is the only artefact located anywhere that speaks to a cross-media
+measurement standard rather than to a single platform's ad account. For a media-agency or advertiser
+engagement this is the highest-leverage row in this file, and a star-ranked search would never surface it.
+
+### Group 2 — The platform-side tier: permissive, verified, and all pointed at one walled garden each
+
+Every licence below was read from the file. **All nine sit inside the revised MIT band of 1,048–1,183 B**
+established by the fleet's legal pass, with no anomalies.
+
+| Agent | Repo | License (bytes) | Stars | Forks | ★/fork | Last push | What it does |
+|---|---|---|---|---|---|---|---|
+| **meta-ads-analyzer** | https://github.com/mathiaschu/meta-ads-analyzer | **MIT** (1,068 B) | 476 | 66 | 7.2 | 2026-02-26 | Claude Code **skill + MCP server** for Meta Ads analysis — models the Breakdown Effect and Learning Phase explicitly. The most-starred genuinely-permissive artefact in this plane. |
+| **adloop** | https://github.com/kLOsk/adloop | **MIT** (1,069 B) | 304 | 76 | 4.0 | **2026-11-27** | Google Ads MCP server for Claude, ChatGPT and Cursor, plus Reddit Ads, GA4 and Tag Manager. Pushed three days before this pass. |
+| **google-ads-mcp-server** | https://github.com/gomarble-ai/google-ads-mcp-server | **MIT** (1,091 B) | 147 | 47 | 3.1 | 2026-08-05 | Google Ads performance-data analysis over MCP. |
+| **ads-mcp** | https://github.com/amekala/ads-mcp | **MIT** (1,070 B) | 108 | 24 | 4.5 | 2026-11-19 | **The only multi-platform row:** one MCP server across Google Ads, Meta Ads, LinkedIn Ads and TikTok Ads. The closest thing in the plane to a cross-platform buy-side agent. |
+| **meta-ads-mcp (mikusnuz)** | https://github.com/mikusnuz/meta-ads-mcp | **MIT** (1,065 B) | 96 | 27 | 3.6 | 2026-10-19 | Meta Marketing API v25.0 — **135 tools** for Facebook & Instagram campaign management. |
+| **google-ads-analyzer** | https://github.com/mathiaschu/google-ads-analyzer | **MIT** (1,068 B) | 76 | 19 | 4.0 | 2026-03-10 | Claude Code skill + MCP setup for Google Ads campaign analysis. Same author as the Meta analyzer. |
+| **mcp-google-ads** | https://github.com/FGRibreau/mcp-google-ads | **MIT** (1,084 B) | 73 | 39 | 1.9 | 2026-11-03 | Full Google Ads campaign management **with safety guardrails** — the only row advertising write-path guardrails. Lowest ★/fork in the plane (1.9) = the most *used* relative to starred. |
+| **meta-mcp-server** | https://github.com/oliverames/meta-mcp-server | **MIT** (1,068 B) | 73 | 19 | 3.8 | 2026-10-29 | **200+ tools** across Meta's business platform incl. Facebook Pages. |
+| **armavita-meta-ads-mcp** | https://github.com/EfrainTorres/armavita-meta-ads-mcp | **AGPL-3.0** | 79 | — | — | 2026-09-16 | Meta Marketing API v26 with token redaction. ⚠️ **AGPL-3.0 — listed for completeness; do not link into a client deliverable.** |
+
+### 🪤 The two highest-starred artefacts in this plane are both commercially unusable, and that is the finding
+
+| Repo | Stars / forks | ★/fork | What the stars are attached to | Verdict |
+|---|---|---|---|---|
+| https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp | **8,372 / 371** | **22.6** | **#1 result for BOTH `google ads mcp server` and `meta ads mcp server`.** Created 2026-04-06; **21 commits on `main`**; **5 watchers** (read from the HTML page — `search/repositories` does **not** expose a usable watcher count). No source files at top level: seven directories of configs/docs and a README pointing at the hosted endpoint `connector.get-ryze.ai`. | ⛔ **MIT ON THE WRAPPER, SaaS BEHIND IT.** LICENSE is genuine MIT at **1,056 B** — inside the MIT band, so a dependency scanner passes it. **The grant is clean and conveys nothing, because the software is remote.** README self-contradicts: "tokens stay on your machine only" alongside a hosted remote service, and tool counts of 150+/80+/20+ under a "250+" headline. |
+| https://github.com/pipeboard-co/meta-ads-mcp | **1,394 / 288** | 4.8 | Second by stars; GitHub API reports `NOASSERTION`. | ⛔ **NOT OPEN SOURCE.** The file is **Business Source License 1.1 at 3,851 B** — source-available, with a change date and an additional-use grant that must be read before any engagement. |
+
+**The measured detector, and it is cheap.** The nine verified permissive servers run **★/fork 1.9–7.2,
+median 3.9**. The vendor funnel sits at **22.6** — 5.8× the median. **In a plane whose ★/fork median is
+~4, a ratio above 20 flags a repo whose stars were not earned by use.** Corroborate with commit count
+(21) and watchers (5), both of which require the HTML page rather than the search API.
+
+**This is a new form, distinct from the fleet's existing trap catalogue.** The legal pass recorded
+*repos whose entire content is pasted text, positioned by stars*. This is not that: the content is a
+**configuration-and-documentation shell for a proprietary hosted service**, under a real permissive
+licence. The previous forms were detectable by reading the repo's prose; **this one is only detectable
+by noticing the functionality is not in the repo at all.**

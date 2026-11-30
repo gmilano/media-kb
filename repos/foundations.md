@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -6855,3 +6855,58 @@ these is a maintained dependency.**
 - **The data layer is the licence disaster.** The four largest datasets in the plane are variously
   unlicensed, NOASSERTION, or NonCommercial. `WLASL` — 1,294★, no LICENSE file — is the single most
   reused artefact and the single least usable one.
+
+## The cross-media measurement stack — the Halo CMM family, measured 2026-11-30 (pass 67)
+
+**This section exists to correct this KB.** `compose/patterns.md` instructed readers that *"reach and
+frequency have no open implementation"*. The World Federation of Advertisers has maintained an
+Apache-2.0 implementation since **2021-03-19**, and its core repository was **pushed on 2026-11-30, the
+day of this pass**. The org holds **39 repositories, 37 of them Apache-2.0**.
+
+**Licence verification — and the whitelist earns a sixth industry.** Nine of the ten repositories read
+serve Apache-2.0 at **exactly 11,357 B with SHA-256 prefix `c71d239df917`** — the digest the fleet's
+legal pass added to its whitelist, which has now cleared repos in six industries and two owner types
+(a private author, a German public body, and now an international trade federation).
+
+🔴 **The tenth repo is a measured length collision, and it is constructible.**
+`cardinality_estimation_evaluation_framework` serves `LICENSE.md` at **the same 11,357 B** with a
+**different digest (`d92a94696323`)**. The diff is exactly two compensating whitespace edits: **one
+extra leading space on line 1**, and **no trailing newline at EOF** (200 lines against 201). One byte
+added at the top, one byte removed at the bottom — **the length collides exactly.** Both texts are
+clean, integral Apache-2.0; the verdict is unchanged. **The lesson is about the instrument: a
+length-only whitelist false-matches here, and the digest is the only thing that caught it.** This
+upgrades the fleet's "length ≠ identity" rule from coincidence to *mechanism* — ordinary whitespace
+drift produces exact length collisions.
+
+| Repo | License | Stars | Forks | Created | Last push | What it is |
+|---|---|---|---|---|---|---|
+| https://github.com/world-federation-of-advertisers/cross-media-measurement | **Apache-2.0** (11,357 B / `c71d239df917`) | 51 | 23 | **2021-03-19** | **2026-11-30** | **The Halo CMM core.** A privacy-centric system for cross-publisher, cross-media ad measurement via **secure multiparty computation**. This is the artefact the KB said did not exist. Five and a half years old, pushed the day of this pass. |
+| https://github.com/world-federation-of-advertisers/cross-media-measurement-api | **Apache-2.0** (11,357 B / `c71d239df917`) | 8 | 3 | — | **2026-11-30** | External API definitions for Halo-CMM. **The integration surface** — what `agent-toolkit` and any client implementation actually bind to. |
+| https://github.com/world-federation-of-advertisers/planning-evaluation-framework | **Apache-2.0** (11,357 B / `c71d239df917`) | 3 | 2 | — | 2023-06-23 | 🔴 **The direct refutation.** Evaluates advertising **planning models that predict reach at various frequencies as a function of spend per publisher**. Named models: **Goerg's one-point, Gamma-Poisson, and M3**. Modules: `data_designs`, `models`, `data_generators`, `simulator` (returns **reach surfaces**), `analysis`. 959 commits. ⚠️ It evaluates candidate models — it is **not** a production planner, and dormant since 2023. |
+| https://github.com/world-federation-of-advertisers/cardinality_estimation_evaluation_framework | **Apache-2.0** (11,357 B / `d92a94696323`) | 24 | 9 | — | 2026-08-24 | **The most-starred repo in the family after the core.** Evaluation framework for estimating cardinalities of groups of sets — the mathematical heart of deduplicated reach. Also the length-collision case above. |
+| https://github.com/world-federation-of-advertisers/any-sketch | **Apache-2.0** (11,357 B / `c71d239df917`) | 2 | 2 | — | 2026-07-14 | The sketch primitive used to estimate unique reach without exchanging user-level data. C++; a Java sibling exists at `any-sketch-java`. |
+| https://github.com/world-federation-of-advertisers/virtual-people-core-serving | **Apache-2.0** (11,357 B / `c71d239df917`) | 3 | 2 | — | 2026-10-27 | Serving layer for the **Virtual People** modelling technique — the synthetic-population method that lets panel and census data be combined without user-level joins. Companions: `virtual-people-common` (6★, 2026-10-21), `virtual_people_examples` (6★, 2026-09-17), `virtual-people-training` (6★). |
+| https://github.com/world-federation-of-advertisers/consent-signaling-client | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 0 | — | 2026-11-03 | Consent-signalling crypto library — how participants prove consent state across the MPC boundary. |
+| https://github.com/world-federation-of-advertisers/edp-components | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 0 | — | 2026-11-07 | Components built for **EDPs (Event Data Providers)** — the publisher-side integration kit. This is the repo a broadcaster or platform would actually implement against to join a market's programme. |
+| https://github.com/world-federation-of-advertisers/local-market-configuration | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 1 | — | **2026-11-26** | 🔴 **Configuration for per-market deployments** — the mechanism by which a national programme instantiates Halo. Four days old at this pass; **the clearest evidence the plane is expanding market by market.** |
+| https://github.com/world-federation-of-advertisers/calibrated-vid | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 0 | — | 2026-10-05 | Research repo for calibrated VID (virtual ID) work. Early-stage; recorded so it is not mistaken for a deliverable. |
+
+**Two repos in the org carry no licence field:** `.github` (org landing content) and
+`terraform-gcp-wfa-kingdom` (2023-04-04, infrastructure-as-code for the Halo "Kingdom" component).
+The second matters: **the deployment topology is published without a grant.** Consistent with this
+KB's repeated finding that the gap sits in the *content or configuration*, not the engine — and with
+the fleet's correction that this is a **choice, not a law of institutional software**, since the WFA
+licensed the other 37.
+
+### ⛔ What this stack is **not**, stated plainly so the correction is not overstated
+
+The WFA states Halo **does not provide a finished cross-media measurement tool** and **does not define
+a single standardised currency or measurement standard**. So this KB's existing refusal — *no
+open-source currency, no certified rating* — **remains true and must keep being said.** The correction
+is narrow and exact: **the reach-and-frequency implementation exists; the currency still does not.**
+
+⚠️ **A named dissent, recorded as contested, not as consensus.** A commenter identifying as a member of
+the **WFA Halo Technical Advisory Group** has publicly argued that the Halo construct underlying both
+Aquila and Origin "contains fundamental flaws". That is **one contested view from a single secondary
+source**, recorded so this KB does not present Halo as unchallenged. It is not grounds to avoid the
+stack, and it is not verified.

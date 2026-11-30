@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,47 @@ updated: 2026-11-29
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-11-30 — pass 67: the Halo cross-media measurement infrastructure tier (**a 2021 repo pushed the day of this pass, and this KB had it recorded as non-existent**)
+
+Infrastructure side of the cross-media measurement & media-planning plane. Every figure from the GitHub
+`search/repositories` API on **2026-11-30**; existence by `git ls-remote` (**22/22 resolved**) with a
+deliberate negative control that correctly returned DEAD; **licences read from the file**, with byte
+counts and SHA-256 prefixes, never from the API field.
+
+**Pushed within days of this pass — the family is actively maintained**
+
+| Repo | License | Stars | Forks | Last push |
+|---|---|---|---|---|
+| https://github.com/world-federation-of-advertisers/cross-media-measurement | **Apache-2.0** (11,357 B / `c71d239df917`) | 51 | 23 | **2026-11-30** |
+| https://github.com/world-federation-of-advertisers/cross-media-measurement-api | **Apache-2.0** (11,357 B / `c71d239df917`) | 8 | 3 | **2026-11-30** |
+| https://github.com/world-federation-of-advertisers/local-market-configuration | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 1 | **2026-11-26** |
+| https://github.com/world-federation-of-advertisers/common-jvm | **Apache-2.0** | 3 | 3 | **2026-11-24** |
+| https://github.com/world-federation-of-advertisers/bazel-registry | **Apache-2.0** | 0 | 2 | **2026-11-23** |
+| https://github.com/world-federation-of-advertisers/edp-components | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 0 | 2026-11-07 |
+| https://github.com/world-federation-of-advertisers/consent-signaling-client | **Apache-2.0** (11,357 B / `c71d239df917`) | 0 | 0 | 2026-11-03 |
+| https://github.com/world-federation-of-advertisers/virtual-people-core-serving | **Apache-2.0** (11,357 B / `c71d239df917`) | 3 | 2 | 2026-10-27 |
+
+🔴 **The star distribution of this tier is the most extreme this KB has measured.** The canonical
+open implementation of cross-publisher deduplicated reach — the thing the entire advertising industry
+says it wants — is a **5½-year-old repository with 51 stars**, and its per-market configuration repo,
+its publisher-side integration kit and its agent toolkit have **0 stars each**. Compare the 8,372★ on
+a 21-commit vendor funnel in the same plane (`agents/trending.md`, this pass). **Stars in this plane
+are inversely related to institutional weight**, and any star-ranked harvest of it returns the funnel
+and misses the standard.
+
+🔴 **The fleet licence whitelist earns a sixth industry, and a length collision is measured.** Nine of
+ten licences read came back **11,357 B / `c71d239df917`** — the legal pass's whitelist entry, now
+cleared across six industries. The tenth,
+`cardinality_estimation_evaluation_framework`, serves **the same 11,357 B with digest `d92a94696323`**:
+the diff is **one extra leading space on line 1 plus a missing trailing newline at EOF** — +1 byte and
+−1 byte, so the length collides exactly. Both are clean Apache-2.0. **A length-only whitelist
+false-matches; only the digest caught it.** Compensating whitespace drift makes length collisions a
+mechanism, not a coincidence.
+
+**Also in the org, and recorded so the gap is not rediscovered as a shortcut:**
+`terraform-gcp-wfa-kingdom` (2023-04-04) publishes the **deployment topology of the Halo "Kingdom"
+component with no licence file** — the engine is licensed, the infrastructure definition is not.
 
 ## 2026-11-29 — pass 66: the sign-language access infrastructure tier (**the writing system of signed languages is maintained at 0–8 stars per package, under MIT**)
 

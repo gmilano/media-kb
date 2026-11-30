@@ -1,13 +1,55 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-11-30 — pass 67: the cross-media measurement & media-planning agentic layer (**the industry body shipped an MCP server and a Claude Code plugin, and it has 0 stars**)
+
+Plane chosen by word-boundaried grep of ~120 terms across all eight files **before any web call**. The
+decisive readings: the plane's vendors were *named* (`Meridian` 14, `Robyn` 10, `WFA` 12) while every
+mechanism read zero — `Halo` **0**, `virtual people` **0**, `adstock` 0, `budget allocation` 0,
+`geo experiment` 0, `panel fusion` 0, `reach and frequency` **1**. All figures from
+`search/repositories` on **2026-11-30**; existence by `git ls-remote` (**22/22 resolved**, negative
+control deliberately returned DEAD); licences read from the file with byte counts.
+
+**The newest artefacts on this plane**
+
+| Agent | Repo | License | Stars | Forks | Last push |
+|---|---|---|---|---|---|
+| **adloop** | https://github.com/kLOsk/adloop | **MIT** (1,069 B) | 304 | 76 | **2026-11-27** |
+| **ads-mcp** (multi-platform) | https://github.com/amekala/ads-mcp | **MIT** (1,070 B) | 108 | 24 | **2026-11-19** |
+| **mcp-google-ads** (guardrails) | https://github.com/FGRibreau/mcp-google-ads | **MIT** (1,084 B) | 73 | 39 | **2026-11-03** |
+| **meta-mcp-server** (200+ tools) | https://github.com/oliverames/meta-mcp-server | **MIT** (1,068 B) | 73 | 19 | 2026-10-29 |
+| **Halo agent-toolkit** | https://github.com/world-federation-of-advertisers/agent-toolkit | **Apache-2.0** (11,357 B) | **0** | 2 | 2026-06-22 |
+
+🔴 **The shape of this trending tier is the finding, and it is the inverse of the fleet's legal pass.**
+There, the agentic layer formed on **the state's endpoint** and organised **by jurisdiction**. Here it
+forms on **the platform's endpoint** and organises **by walled garden**: ten permissive MCP servers
+wrap Google Ads and Meta Ads campaign APIs, and **exactly one** — written by the World Federation of
+Advertisers itself, at **0★** — speaks to the cross-media measurement standard that the US and UK
+national programmes both run on. **The agentic layer forms where the billable spend is, not where the
+measurement truth is.** The walled garden has an API with a budget attached; the industry standard has
+neither.
+
+**Falsifier, pre-registered:** a permissive, maintained MCP server above 100★ that reads a *national
+joint-industry measurement programme* (Origin, Aquila, CIM ONE) rather than a single platform's ad
+account. Today the whole independent-measurement agentic tier is one repo at 0★.
+
+🪤 **And the top of the star ranking is a trap in a form this KB has not recorded before.** The **#1
+result for both `google ads mcp server` and `meta ads mcp server`** is
+`irinabuht12-oss/google-ads-meta-ads-mcp` at **8,372★ / 371 forks** — created 2026-04-06, **21 commits**,
+**5 watchers**, **no source files at top level**, README pointing at the hosted endpoint
+`connector.get-ryze.ai`, and a **genuine MIT LICENSE at 1,056 B**. **MIT on the wrapper, SaaS behind
+it:** the grant is clean, a dependency scanner passes it, and the functionality is not in the
+repository. **★/fork 22.6 against a plane median of 3.9** is the cheap detector. Second by stars,
+`pipeboard-co/meta-ads-mcp` (1,394★), is **Business Source License 1.1** at 3,851 B — not open source.
+**The two highest-starred artefacts in this plane are both commercially unusable.**
 
 ## 2026-11-29 — pass 66: the sign-language & deaf-audience access plane (**the KB's own standing claim, tested: 16 MIT repos pushed this week, and one CC-BY-NC file sitting on the deliverable**)
 

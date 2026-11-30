@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -6510,3 +6510,90 @@ The commercially honest offer on this plane is interpreter augmentation, not int
 - ⛔ **CVTA (S.4322) status unverified** — introduced April 2026; current legislative stage not confirmed
   this pass.
 - ⛔ **India RPwD §42 taken from secondary commentary**, not the statute text. Verify before client use.
+
+## The cross-media measurement correction — pass 67 (2026-11-30): **this KB told readers an artefact did not exist, and it was pushed the day we checked**
+
+### 1. The claim, the truth, and the exact mechanism of the error
+
+`compose/patterns.md` instructed readers, inside a flagship pattern:
+
+> *"Reach and frequency have **no open implementation** (`reach frequency curve media` returns one
+> result and it is an unrelated ML tutorial). Do not try to rebuild them."*
+
+**What is actually there**, measured 2026-11-30: the **World Federation of Advertisers' Halo CMM**,
+Apache-2.0, **39 repositories (37 permissive)**, core repo created **2021-03-19** and **pushed
+2026-11-30 — the day of this pass** — plus `planning-evaluation-framework`, which evaluates models that
+predict **reach at various frequencies as a function of spend per publisher**, naming **Goerg's
+one-point, Gamma-Poisson and M3** models and returning **reach surfaces**.
+
+🔴 **The mechanism, and it is the most reusable thing in this pass: the previous pass searched the
+FUNCTION, and the artefact is named after the PROGRAMME.** `reach frequency curve media` describes what
+the software *computes*. The software is called **`cross-media-measurement`**, under an org called
+**`world-federation-of-advertisers`**, branded **Halo**. No amount of function-phrased searching reaches
+it. This explains, mechanically, the fleet's long-running observation that English-prose web legs return
+nothing new for **52+ consecutive passes**: *prose queries name functions; institutionally-built
+artefacts are named after initiatives.*
+
+**The rule this KB should now follow: in any plane where the builders are institutions — regulators,
+standards bodies, trade federations, public broadcasters — query the INSTITUTION'S NAME and the
+PROGRAMME'S NAME, never the function.** The fleet's legal pass reached the same conclusion from the
+other side: all 34 of its artefacts came from specific registry heads (`peppol`, `zugferd`, `cfdi sat`),
+none from prose. Same law, and now with a mechanism attached.
+
+### 2. The second-order error: institutional retreat was generalised from one programme
+
+This KB had the WFA on file **only as the body that killed something**. It recorded, correctly, that
+**GARM was discontinued in August 2024**, days after X's antitrust suit, and that secondary sources
+report the settlement binds the WFA never to revive GARM "or anything similar". From that the corpus
+carried an implicit conclusion it never tested: that the WFA was not a source of open artefacts.
+
+**Both facts are true at once.** The WFA shut down its **brand-safety** programme and has been pushing
+its **measurement** programme continuously, including on the day of this pass. 
+
+**Detector, generalisable to all twelve industries: when an industry body abandons one initiative, go
+and measure its other repositories before concluding anything about the institution.** A trade body is
+not a single policy. `Halo` scored **0 hits** in this corpus while `GARM` and the WFA settlement were
+discussed across five files — the KB knew the institution and had looked at exactly one of its
+programmes.
+
+### 3. The agentic layer forms on the platform's endpoint — the complement to the fleet's legal finding
+
+| Where the agentic layer attached | Count measured | Star ceiling | Organising principle |
+|---|---|---|---|
+| **Platform ad APIs** (Google Ads, Meta Ads, LinkedIn, TikTok) | ~10 permissive MCP servers | 476★ permissive (8,372★ including the vendor funnel) | **By walled garden** — one server per platform, several per platform |
+| **The cross-media measurement standard** (Halo Reporting API) | **1** | **0★** | **By institution** — written by the standards body itself |
+
+The fleet's legal pass found the agentic layer forming on **the state's endpoint**, organised **by
+jurisdiction**, because that is where the statutory obligation sat. Here it forms on **the platform's
+endpoint**, organised **by walled garden**, because **that is where the billable spend sits**. The
+measurement standard — which is what advertisers say they want, and what two national programmes have
+been funded to build — has **one agent, at zero stars, written by the trade federation**.
+
+**The commercial reading:** the buy-side agentic tier is crowded, permissive and shallow (campaign
+CRUD against one platform). The **independent-measurement** agentic tier is **empty except for the
+reference implementation**, and it is the tier an advertiser cannot get from the platform whose spend
+it is trying to evaluate.
+
+### 4. Two instrument findings, both cheap and both reusable
+
+**(a) ★/fork separates earned stars from bought attention.** The nine verified permissive servers in
+this plane run **★/fork 1.9–7.2, median 3.9**. The vendor funnel runs **22.6**. Corroborating signals
+(commit count 21, watchers 5) are only available from the **HTML page** — `search/repositories` does
+not expose a usable watcher count. **A ★/fork above ~20 in a plane whose median is ~4 is a flag, and it
+costs one API field.**
+
+**(b) A licence length collision is constructible, not coincidental.** Two Apache-2.0 files in the same
+org, both **exactly 11,357 B**, different digests: one has **an extra leading space on line 1** and
+**no trailing newline at EOF**. +1 byte, −1 byte. **Length-only whitelists false-match on ordinary
+whitespace drift.** Key whitelists on digest, and the fleet's "length ≠ identity" rule now has a
+mechanism rather than an anecdote.
+
+### 5. What the industry says it is doing, with the source quality marked
+
+| Claim | Figure | Source quality |
+|---|---|---|
+| EMEA marketers planning to use AI in some part of media planning, buying and optimisation in 2026 | **97%** | ⚠️ **Vendor report (DoubleVerify)** — adoption described as uneven across individual workflows. Directionally useful, not a measurement. |
+| Time spent in GenAI apps, H1 2025 → H1 2026 | **Doubled** | ⚠️ Sensor Tower data cited in an **Akamai** (vendor) report. The only hard usage number located. |
+| AI adoption in media | "No longer the question"; the task is converting experiments to business value | ⚠️ Akamai, vendor framing — but corroborated independently by Forrester for North America (**bullish on genAI, bogged down in early experimentation**) |
+| European Parliament position on the AI Act Omnibus simplification proposal | Adopted **569 to 45** | Secondary reporting; **formal adoption status still to confirm** |
+| Share of global media orgs using AI in a production workflow | 82% (attributed to a March 2026 IAB survey) | 🔴 **Could not be verified — do not quote.** Recorded only so it is recognised and rejected if it resurfaces. |

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -6910,3 +6910,48 @@ the **WFA Halo Technical Advisory Group** has publicly argued that the Halo cons
 Aquila and Origin "contains fundamental flaws". That is **one contested view from a single secondary
 source**, recorded so this KB does not present Halo as unchallenged. It is not grounds to avoid the
 stack, and it is not verified.
+
+## The edit-bay substrate — interchange, detection, assembly and the engine you may actually link — measured 2026-12-01 (pass 68)
+
+**The shape of this layer is the opposite of every other plane in this KB, and it is the reason pass 68
+exists.** Elsewhere the pattern is: permissive pipeline substrate, copyleft vertical app, *empty* agent
+layer. Here the agent layer is the **largest and most permissive tier on the plane** (100,835★, Apache-2.0
+and MIT — see `agents/top.md`), the app layer is **100% copyleft**, and the thing that is dormant is the
+**bridge between them**. The plane is alive at both ends and dead in the middle.
+
+### Tier 1 — editorial interchange: the correct layer, Apache-2.0, and nearly unmaintained
+
+| Repo | License | Stars / forks | Last push | Role |
+|---|---|---|---|---|
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 | 2,129★ / 369f | 2026-11-27 | The editorial timeline interchange (`.otio`). ASWF describes it in its own landscape as "a modern Edit Decision List (EDL) that also includes an API". ⚠️ **`project: incubating` since 2019-07-26; latest tag v0.18.1 — pre-1.0 after 7.4 years. Not a SMPTE standard.** |
+| [OpenTimelineIO/otio-aaf-adapter](https://github.com/OpenTimelineIO/otio-aaf-adapter) | Apache-2.0 | 25★ / 21f | 2026-10-22 | OTIO ↔ **AAF** — the Avid bridge. The healthiest of the three adapters, at 25 stars. |
+| [OpenTimelineIO/otio-cmx3600-adapter](https://github.com/OpenTimelineIO/otio-cmx3600-adapter) | Apache-2.0 | 10★ / 4f | 2025-12-12 | OTIO ↔ **CMX3600 EDL** — the universal lowest common denominator. ~12 months since push. |
+| [OpenTimelineIO/otio-fcpx-xml-adapter](https://github.com/OpenTimelineIO/otio-fcpx-xml-adapter) | Apache-2.0 | 8★ / 8f | 2024-06-25 | OTIO ↔ **FCP X XML**. ⚠️ **Dormant 2.4 years.** |
+| [markreidvfx/pyaaf2](https://github.com/markreidvfx/pyaaf2) | MIT | 178★ / 47f | 2024-11-25 | Read/write AAF directly — the engine the Avid bridge rests on. ⚠️ **Dormant 2 years, and it is the only one.** |
+
+**The three adapters that reach the three professional NLEs total 43★, and two of the three are dormant.**
+This is the chokepoint of the entire plane: the standard is permissive and governed, the bridges are
+permissive and abandoned, and the agent layer that would use them was built without them.
+
+### Tier 2 — detection and automatic assembly: permissive, large, and genuinely maintained
+
+| Repo | License | Stars / forks | Last push | Role |
+|---|---|---|---|---|
+| [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | **Unlicense** (1,210 B read — public-domain dedication) | 6,242★ / 796f | 2026-11-30 | Automatic removal of silence/dead air and cut generation. **The most-adopted usable automation tool on this plane, and it is public domain** — the least-encumbered licence band in this KB. |
+| [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | BSD-3-Clause | 5,711★ / 607f | 2026-11-30 | Scene cut / transition detection. The shot-boundary primitive under any auto-assembly. |
+| [Zulko/moviepy](https://github.com/Zulko/moviepy) | MIT | 15,244★ / 2,179f | 2026-08-26 | Programmatic editing in Python. Widely taught; ~3 months since push. |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | `NOASSERTION` → **LGPL-2.1+ with GPL build options** | 68,561★ / 14,809f | 2026-11-30 | The substrate everything on this plane renders through. Licence depends on configure flags — an LGPL build is linkable, a `--enable-gpl` build is not. |
+| [Netflix/photon](https://github.com/Netflix/photon) | Apache-2.0 | 259★ / 82f | 2026-11-20 | IMF (Interoperable Master Format) implementation — where the finished cut becomes a deliverable. |
+
+### Tier 3 — the engine, and the single most consequential licence line on this plane
+
+| Repo | License | Stars / forks | Last push | Why it matters |
+|---|---|---|---|---|
+| [mltframework/mlt](https://github.com/mltframework/mlt) | **LGPL-2.1** (COPYING, 26,521 B read) | 1,889★ / 412f | 2026-11-29 | **The multimedia engine underneath both Shotcut and Kdenlive.** LGPL-2.1 means it may be **linked** by proprietary software without that software becoming copyleft. |
+
+**This is the industrialisable route into the open editor layer, and it is a licence fact, not a
+functionality one.** The *applications* built on MLT are GPL-3.0 (Shotcut 35,147 B, Kdenlive 34,670 B —
+both read) and cannot be embedded in a closed product. The *engine* they share is LGPL-2.1 and can.
+A Globant edit-automation product therefore links **MLT**, and treats Shotcut/Kdenlive as reference
+implementations and test targets — never as a codebase to fork into a deliverable. See
+`verticals/solutions.md` for the app-layer table and `compose/patterns.md` Pattern 176.

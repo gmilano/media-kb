@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -6597,3 +6597,86 @@ mechanism rather than an anecdote.
 | AI adoption in media | "No longer the question"; the task is converting experiments to business value | ⚠️ Akamai, vendor framing — but corroborated independently by Forrester for North America (**bullish on genAI, bogged down in early experimentation**) |
 | European Parliament position on the AI Act Omnibus simplification proposal | Adopted **569 to 45** | Secondary reporting; **formal adoption status still to confirm** |
 | Share of global media orgs using AI in a production workflow | 82% (attributed to a March 2026 IAB survey) | 🔴 **Could not be verified — do not quote.** Recorded only so it is recognised and rejected if it resurfaces. |
+
+## Pass 68 (2026-12-01) — the edit bay: **the first plane in this KB where the agent layer is the biggest tier, and it was built without the standard**
+
+### 1. The structural inversion
+
+Sixty-seven passes established a recurring shape for media: permissive pipeline substrate, copyleft
+vertical application, **empty or token agent layer**. The edit bay inverts it.
+
+| Tier | Combined stars | Licence character | Liveness |
+|---|---|---|---|
+| Agentic editors | **100,835★** | Apache-2.0 / MIT throughout | 5 of 6 pushed within 7 days; 2 pushed *during* this pass |
+| Open NLE apps | ~55,000★ | **100% copyleft** (GPL-3.0 / GPL) | 5 of 7 pushed within 7 days |
+| Engine | 1,889★ | **LGPL-2.1** — linkable | pushed 2026-11-29 |
+| **Editorial interchange + bridges** | **2,129★ + 43★** | Apache-2.0 | ⚠️ **2 of 3 adapters dormant 1–2.4 years** |
+| OTIO-native agentic tooling | **63★** | Apache-2.0 / MIT | mixed |
+
+The agent layer is no longer the gap. **The gap moved to the join.**
+
+### 2. The falsification, and it is of this KB's own text
+
+This KB has told readers in four separate files that `OpenTimelineIO` is "the clean handoff between an AI
+agent and a human editor in Premiere/Resolve/Avid" and "the only standards-backed way to hand 2D timing to
+editorial". Measured on 2026-12-01 against the six largest permissive agentic editors — README
+word-boundary test **and** root dependency manifest — **0 of 6 use it.** Combined, those six hold 100,835
+stars. The OTIO-native agentic layer holds **63**.
+
+Two further corrections, both from primary sources:
+
+- ⚠️ **OTIO is not standards-backed.** ASWF's own `landscape.yml` records
+  `project: incubating`, `incubating: '2019-07-26'`, `next_annual_review_date: '2027-11-10'`. Latest tag
+  **v0.18.1** — pre-1.0 after **7.4 years** in Incubating. It is ASWF-hosted, not SMPTE-ratified. A
+  secondary source giving the review date as 2026-11-11 is wrong; the primary file says 2027-11-10.
+- ⚠️ **Blender's OTIO support is not shipped.** GSoC 2026 work on VSE import/export remains **open WIP
+  PRs**. Any architecture assuming Blender reads `.otio` today is premature.
+
+**Why this matters more than a missing dependency.** The six agentic editors each define their own JSON
+timeline. An agent's cut therefore terminates in a rendered file or a private structure — it cannot enter
+the finishing, audio, grade and deliverable chain that every other plane in this KB describes. The
+automation is real and the output is a cul-de-sac.
+
+### 3. The liveness paradox: alive at both ends, dead in the middle
+
+Pushed within 7 days: hyperframes (**2026-12-01T02:44Z**), Shotcut (02:11Z), WeftCut (02:18Z), Blender
+(01:11Z), auto-editor, FFmpeg, PySceneDetect, Kdenlive, Flowblade, MartinDelophy/ai-video-editor, MLT,
+OpenShot, kinocut, OpenTimelineIO, open-edit — **15 repos.**
+
+Dormant: `otio-fcpx-xml-adapter` **2.4 years**, `pyaaf2` **2 years** (and it is the *only* AAF library),
+`olive-editor/olive` **~24 months** at 9,169★, `otio-cmx3600-adapter` ~12 months, `cinelerra-gg`
+**5 years and never licensed**.
+
+**Every repo a human or an agent touches directly is maintained. Every repo that moves an edit between
+tools is not.** The three adapters reaching the three professional NLEs total **43★**.
+
+### 4. Adoption evidence — what is citable and what is not
+
+✅ **Citable, peer-reviewed.** An ACM study of a generative-AI editing assistant deployed with
+broadcasting professionals reports productivity gains, with **directors particularly interested in
+automating the final rough-editing stages** — [10.1145/3706598.3713532](https://dl.acm.org/doi/10.1145/3706598.3713532).
+This is the only non-vendor adoption evidence located for this plane, and it points at exactly the task
+the open layer automates.
+
+⚠️ **Directional, trade press.** NewscastStudio roundtables (March 2026) describe broadcasters moving AI
+from pilots into operations — transcription, captioning, localisation, metadata — with scene selects,
+rough cuts, continuity matching and trailer/recap assembly expected to accelerate. Engineering commentary
+holds that AI rough cuts suit news packages and sports highlights but **not drama or documentary**, and
+that editorial review remains mandatory.
+
+🔴 **Not citable — do not quote these, in any deck.** Recorded so they are recognised and rejected when
+they resurface:
+
+| Figure | Claim | Why rejected |
+|---|---|---|
+| Video-editing software market | $2.54B (2026) → $3.80B (2034), 5.2% CAGR | Straits Research; **and competing figures of $3.54B (2025)→$3.75B (2026) and $714.62M** sit beside it. Scope definitions differ; no reconciliation possible. |
+| NLE market share | Premiere 35% / Final Cut 25% / Resolve 15% / Avid 10% | **Single recycled number.** Every page citing it credits ElectroIQ or SendShort; no primary dataset exists behind it. |
+| "Post-production timelines cut 67%" | — | No methodology published. |
+| "VFX budgets down 25–40% on AI-adopted projects" | — | Vendor-run estimate. |
+| "34% YoY rise in VFX artist postings" | Jan 2025 → Jan 2026 | Training-institute blog, LinkedIn-derived. |
+| India animation/VFX market | ~$2.2B by 2026 @ 17.5% CAGR **vs** ₹54B (2023) → ₹83B (2026) | **Two incompatible series** (EY/IBEF vs FICCI-EY), different definitions and currencies. Cite neither without the primary FICCI-EY report. |
+| EU AI Act high-risk dates | Aug 2026 vs Dec 2027 / Aug 2028 | **Sources conflict** post-Omnibus. The same dispute pass 67 and the healthcare KB's pass 16 recorded. |
+
+**This is the fourth plane in this KB with no primary-sourced damage or value figure.** The pattern holds:
+where the buyer is a production department rather than a regulated obligation, the quantified harm does not
+exist in a citable form — so lead with the per-unit price of editorial labour, never with a market size.

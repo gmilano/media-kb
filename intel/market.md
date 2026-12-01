@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -91,6 +91,36 @@ dual-stack operation and signalling — which no vendor sizes at all.
 ## Opportunities by region
 
 ### North America
+
+#### Pass 68 (2026-12-01) — the edit bay in North America
+
+**The regional asymmetry, stated plainly: this plane has no North-America-specific open-source community,
+vendor or rule.** The search `AI media North America 2026 adoption regulation players` returned
+AI-governance material, not edit-bay material. That is an informed gap, not coverage.
+
+What *is* NA-specific is the layer the cut feeds, and it is the strongest consent regime in any region:
+
+- **Performer likeness and voice are the binding constraint, and they attach to the output of the cut,
+  not the timeline.** California extended performer protections against unauthorised AI use; Tennessee's
+  **ELVIS Act** covers AI replication of an artist's voice; **SAG-AFTRA** contracts require consent and
+  compensation for digital replication. An automated assembly that re-times, re-voices or re-frames a
+  performance inherits these obligations the moment it is delivered.
+- **Federal AI policy is executive and contested, so do not build a compliance story on it.** The
+  instruments are **EO 14409** and **NSPM-11**; a December-2025 executive order created a DOJ task force
+  to challenge state AI laws, and a June-2026 bipartisan preemption draft has **reportedly stalled**.
+  ⚠️ Secondary sourcing; treat as direction, never as a requirement.
+- **Canada has no AI statute** — AIDA died with Bill C-27 in January 2025. The June-2026 "AI for All"
+  strategy emphasises AI literacy, **watermarking of AI-generated content** and a trusted-AI
+  certification programme. Watermarking is the item that touches a delivered cut.
+
+**The NA opportunity is the reconform and change-list service.** Measured **0** repos worldwide for
+`change list conform editorial` and `conform automation broadcast`. NA holds the densest concentration of
+episodic and streaming series work, which is precisely where a locked cut changes repeatedly and every
+downstream department must be told *what* changed. The deliverable is an auditable change list —
+and because SAG-AFTRA and the state likeness statutes make "what exactly changed in this performance"
+a legal question, **the audit trail is the product, not a by-product**. Build on
+`OpenTimelineIO` + `otio-diff` (Apache-2.0, 3★) + `otio-aaf-adapter` (Apache-2.0, 25★, the Avid bridge
+that NA episodic post actually needs).
 
 #### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in North America
 
@@ -2122,6 +2152,33 @@ tooling adoption by North American broadcasters.**
   naming it is now out of date; the substitution is SeaweedFS (Apache-2.0, 36,310★).
 
 ### EMEA
+
+#### Pass 68 (2026-12-01) — the edit bay in EMEA
+
+**No EMEA-specific edit-bay community, vendor or repository was located.** The regional search returned
+AI Act and media-governance material only. Recorded as a gap.
+
+- **The AI Act's transparency duties are the live constraint, and their dates are disputed.** Enforcement
+  began **2026-08-02**; the AI Omnibus was adopted June 2026 and in force **2026-07-27**, with one reading
+  moving stand-alone high-risk duties to **December 2027** and product-embedded ones to **August 2028**.
+  ⚠️ **Sources conflict on these dates** — the same dispute recorded in pass 67 and in the healthcare KB.
+  Do not quote a single date as settled.
+- **EMFA Article 18 guidelines were issued 2026-02-06**, and the Commission has signalled an
+  **audiovisual rules review: an evaluation report plus a review proposal by December 2026** (Commissioner
+  Virkkunen). That is this month. ⚠️ Secondary sourcing.
+- Synthetic-media obligations are spread across the **AI Act, the DSA and the EMFA** — three instruments,
+  one deliverable. The cut is where their requirements converge into a single rendered file.
+
+**The EMEA opportunity is the disclosure-carrying edit.** EMEA is the one region where an obligation
+plausibly attaches to *how* a cut was made, not only to what it shows. Nothing in the agentic layer
+records provenance of an automated edit decision — and because all six agentic editors keep their timeline
+in a private JSON, **there is no durable artefact to attach a disclosure to.** The engagement is: make the
+timeline the record. `OpenTimelineIO` carries arbitrary per-clip metadata, which is exactly where
+"this cut was proposed by a model, approved by this editor, at this timecode" belongs. This also routes
+around the plane's licence problem — it is a metadata and interchange job, requiring no fork of any
+GPL-3.0 editor. ⚠️ Note the honest limit: a review of OTIO notes it has **no standard field for audio
+levels** and patchy support outside Resolve and the VFX toolchain, so a disclosure schema must be agreed
+per-client, not assumed interoperable.
 
 #### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in EMEA
 
@@ -4452,6 +4509,38 @@ spelling), not as a security tool.
 
 ### APAC
 
+#### Pass 68 (2026-12-01) — the edit bay in APAC
+
+**This is the one region where the plane has a genuine, locatable industrial base**, and the only region
+where an edit-bay engagement has an obvious buyer.
+
+- **India is the post-production and VFX outsourcing centre**, described in trade sources as the
+  first-choice destination for Hollywood post ahead of Eastern Europe and Southeast Asia (⚠️ vendor
+  directory claim). The labour-intensive tasks named as most exposed to AI — **roto, paint, camera
+  tracking** — are the neighbouring planes (pass 55, 57), and the edit bay sits directly upstream of them.
+  🔴 **Market figures for this are not citable**: `~$2.2B by 2026 @ 17.5% CAGR` (EY/IBEF) and
+  `₹54B (2023) → ₹83B (2026)` (FICCI-EY) are **two incompatible series**. Use the industrial fact, not a number.
+- **Two Chinese-origin repositories on this plane are significant and both have licence problems**:
+  `FireRedTeam/FireRed-OpenStoryline` (Apache-2.0, **3,771★** — the second-largest agentic editor
+  anywhere, and **dormant since 2026-07-31**) and `xeronsh/KomaSlate` (**414★ / 101f, no LICENSE file in
+  `main` or `master` across 4 filenames** — adopted and legally unusable). APAC produces real artefacts on
+  this plane and under-licenses them.
+- **Regulation is in force and content-labelling-led**: South Korea's **AI Basic Act in force 2026-01-22**;
+  Vietnam's implementing decree April 2026; China's layered regime (algorithmic recommendation, deepfake,
+  generative AI) with **mandatory registration, content labelling and penalties up to ¥50M**; India's
+  **amended IT Rules effective 2026-02-20** for platforms hosting AI-generated content; Singapore's
+  AI Verify; Japan voluntary. ⚠️ Law-firm commentary expects **2026 to act as a pilot period with limited
+  enforcement**, and one source claims Asia is enforcing AI content labelling **ahead of the EU**.
+
+**The APAC opportunity is the one with a paying counterparty: the outsourced assembly bay.** A post house
+delivering to a Hollywood or OTT client is handed footage and asked for selects, string-outs and rough
+cuts at volume — the exact task the permissive layer automates (`auto-editor`, **Unlicense/public domain**,
+6,242★; `PySceneDetect`, BSD-3-Clause, 5,711★). The margin constraint is that the client finishes in
+**Avid or Premiere**, so the output must be AAF or EDL, not a rendered file. That makes
+`otio-aaf-adapter` (25★) and `pyaaf2` (MIT, 178★, **dormant 2 years**) load-bearing for Indian post —
+**and maintaining pyaaf2 is a credible, cheap, high-visibility open-source contribution** for a studio
+that wants standing in this market.
+
 #### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in APAC
 
 - **India is the third Halo market and the only one still early enough to shape.** The **Indian Society
@@ -6734,6 +6823,42 @@ no APAC media-sector ISAC equivalent to ME-ISAC was identified.
   is origin-neutral; the localisation work is the regional asset worth building and keeping.
 
 ### LATAM
+
+#### Pass 68 (2026-12-01) — the edit bay in LATAM
+
+**No LATAM-specific edit-bay repository, community or vendor was located**, and no LATAM country has a
+rule that attaches to the cut itself. Recorded as a gap rather than left silent.
+
+- **The region's AI rules are real but aimed at political and likeness harms, not production.** Peru's
+  **Law 31814** (published September 2025, regulation effective January 2026) is the region's first
+  enacted AI law; Brazil's **PL 2.338/2023** passed the Senate in December 2024 and is still moving;
+  Colombia adopted policy **CONPES 4144** (February 2025) rather than a statute; **Uruguay** was first in
+  the region to sign the Council of Europe AI treaty. ⚠️ Mexico's federal bill status is reported
+  inconsistently — one source has 2026 reforms already creating binding obligations, another has the bill
+  still in Senate discussion. **Do not state Mexico's status.**
+- **What does bite is synthetic likeness in political content**: Brazil's TSE **Resolution 23.732/2024**
+  bans synthetic content favouring or harming a candidate; Chile has a proposal targeting realistic AI
+  imitations of a person's image, body or voice; **Puerto Rico's Ley 105-2026** requires visible labels on
+  AI-made or AI-modified campaign ads. An automated promo or recap cut for a broadcaster in an election
+  period inherits these directly.
+- **The newsroom-policy layer is where LATAM is genuinely ahead, and it is a buyer signal.** Legacy
+  organisations have written their own AI rules: **Listín Diario** (Dominican Republic, January 2026) and
+  Lima's **El Comercio** both require labelling of AI-generated content and disclosure of AI use; guidance
+  is coming from Colombia's **FLIP** and Argentina's **ADEPA**, and a May-2026 report on regulating AI in
+  media came from **SiPreBA** with the Heinrich Böll Foundation. **Grupo Globo** and **Televisa** are
+  reported to be redesigning workflows around AI-assisted production. ⚠️ Trade and NGO sourcing.
+- ⚠️ Across LATAM enterprises generally, pilot-to-production rates **lag** North America and Western
+  Europe, and governance is described as emerging and often informal.
+
+**The LATAM opportunity is the high-volume news and promo assembly bay, sold against a labelling
+obligation the client has already written for itself.** Because the regional AI rules target political
+synthetic media and the newsroom policies demand disclosure of AI use, a LATAM broadcaster needs
+automated assembly that **records that it was automated** — the same metadata-on-the-timeline deliverable
+as EMEA, but driven by self-imposed editorial policy rather than statute, which makes the sale faster and
+the compliance surface smaller. Stack: `auto-editor` (public domain) + `PySceneDetect` (BSD-3-Clause) for
+the assembly, `OpenTimelineIO` for the record, MLT (**LGPL-2.1**, linkable) for render. **No GPL fork, no
+licence negotiation, no Avid dependency** — unlike APAC, LATAM news delivery does not generally require
+an AAF round-trip, which removes the plane's most fragile component from scope.
 
 #### Pass 67 (2026-11-30) — the cross-media measurement & media-planning layer in LATAM
 
@@ -13134,3 +13259,31 @@ DCP; (b) **consent and anonymisation infrastructure** (`pose-anonymization`, MIT
 from identifiable signers; and (c) **compliance measurement** against the dated targets above. Selling
 avatar replacement into EMEA or Brazil is selling against the organised position of the audience the
 regulation exists to serve.
+
+## Market size — pass 68 addendum (2026-12-01): the edit bay is sized **three incompatible ways**, its share figures are **one recycled number**, and this is a refusal
+
+The video-editing software segment is the thing a buyer of edit automation would want sized. It cannot be
+sized from anything located in this pass.
+
+| Figure | Source character | Verdict |
+|---|---|---|
+| **$2.54B (2026) → $3.80B (2034), 5.2% CAGR** | Straits Research | ⚠️ The most specific figure found, and the lowest growth rate. Unreconciled with the two below. |
+| **$3.54B (2025) → $3.75B (2026)** | SEO statistics aggregator | 🔴 ~40% above Straits for an overlapping year. |
+| **$714.62M (2025)** | SEO statistics aggregator, "video editing applications" | 🔴 A **3.5× narrower** scope. Not the same market. |
+| **Premiere 35% / Final Cut 25% / Resolve 15% / Avid 10%** | ElectroIQ / SendShort, recycled across every page quoting it | 🔴 **One number with no primary dataset behind it.** Every citing page credits the same two aggregators. Do not put this pie chart in a deck. |
+
+**The refusal.** ⚠️ The spread is a scope artefact, not a forecast disagreement: the three figures measure
+"editing software licences", "editing software plus adjacent tooling" and "editing applications" without
+saying so. **Quote none of them.** This is the **fourth plane in this KB with no primary-sourced value or
+damage figure** — consistent with the rule that where the buyer is a production department rather than a
+regulated obligation, the quantified harm does not exist in citable form.
+
+**What to quote instead, and it is a better number.** The cost of this plane is **editorial labour per
+finished minute**, which a client already knows for its own shows and will state in a discovery
+conversation. An assistant editor's time on selects, string-outs, multicam sync and relink is a line item
+in every post budget. Price against the hours the automation removes from *that* line — with the honest
+limit the peer-reviewed evidence supports: an ACM study of a generative-AI editing assistant with
+broadcasting professionals found directors interested in automating **the final rough-editing stages**
+([10.1145/3706598.3713532](https://dl.acm.org/doi/10.1145/3706598.3713532)), while engineering commentary
+holds AI rough cuts suit **news packages and sports highlights, not drama or documentary**. Sell the
+mechanisable tail of the bay, not the cut.

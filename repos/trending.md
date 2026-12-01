@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,66 @@ updated: 2026-11-30
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-01 — pass 68: the edit-bay infrastructure tier (**the apps and the agents all shipped this week; the bridge between them has been dormant for two years**)
+
+Infrastructure side of the edit bay. Every figure from GitHub `search/repositories` on **2026-12-01**;
+existence by `git ls-remote` (**25/25 resolved**, with a deliberate 3-repo negative control that
+correctly returned dead — the control matters, because a proxy that answered "OK" to everything would
+have made this entire pass fiction); licences read **by bytes** from `raw.githubusercontent.com` wherever
+the API said `NOASSERTION` or something unusual.
+
+### Pushed within 7 days of this pass — the plane is extremely live
+
+| Repo | License | Stars | Pushed | Tier |
+|---|---|---|---|---|
+| heygen-com/hyperframes | Apache-2.0 | 93,455★ | **2026-12-01T02:44Z** | agent |
+| mltframework/shotcut | GPL-3.0 | 15,843★ | **2026-12-01T02:11Z** | app |
+| blender/blender | `NOASSERTION` → GPL | 22,847★ | **2026-12-01T01:11Z** | app (VSE) |
+| WeftCut/WeftCut | MIT | 421★ | **2026-12-01T02:18Z** | agent |
+| WyattBlue/auto-editor | Unlicense | 6,242★ | 2026-11-30 | automation |
+| FFmpeg/FFmpeg | LGPL-2.1+/GPL | 68,561★ | 2026-11-30 | substrate |
+| Breakthrough/PySceneDetect | BSD-3-Clause | 5,711★ | 2026-11-30 | detection |
+| KDE/kdenlive | GPL-3.0 | 6,226★ | 2026-11-30 | app |
+| jliljebl/flowblade | GPL-3.0 | 3,112★ | 2026-11-30 | app |
+| MartinDelophy/ai-video-editor | MIT | 1,027★ | 2026-11-30 | agent |
+| mltframework/mlt | **LGPL-2.1** | 1,889★ | 2026-11-29 | **engine** |
+| OpenShot/openshot-qt | `NOASSERTION` → GPL-3.0 | 6,863★ | 2026-11-29 | app |
+| KyaniteLabs/kinocut | Apache-2.0 | 292★ | 2026-11-28 | agent |
+| AcademySoftwareFoundation/OpenTimelineIO | Apache-2.0 | 2,129★ | 2026-11-27 | **interchange** |
+| veedstudio/open-edit | Apache-2.0 | 1,869★ | 2026-11-24 | agent |
+
+### Dormant — and it is the load-bearing middle
+
+| Repo | License | Stars | Last push | Dormancy |
+|---|---|---|---|---|
+| OpenTimelineIO/otio-cmx3600-adapter | Apache-2.0 | 10★ | 2025-12-12 | ~12 months |
+| markreidvfx/pyaaf2 | MIT | 178★ | 2024-11-25 | **2 years** — sole AAF read/write library |
+| olive-editor/olive | GPL-3.0 | 9,169★ | **2024-12-05** | **~24 months** — 9,169★ of dead NLE |
+| OpenTimelineIO/otio-fcpx-xml-adapter | Apache-2.0 | 8★ | 2024-06-25 | **2.4 years** |
+| FireRedTeam/FireRed-OpenStoryline | Apache-2.0 | 3,771★ | 2026-07-31 | 4 months |
+| cinelerra-gg/cinelerra-gg | **NONE** | 18★ | 2021-12-23 | **5 years**, and never licensed |
+
+**Read the two tables together.** Everything a user touches — six NLEs and six agentic editors — was
+pushed in the last week. Everything that moves an edit *between* tools has been dormant for one to two
+and a half years. The bridge layer is 43★ across three adapters plus a 2-year-old AAF library, against
+~100,835★ of agent and ~55,000★ of app on either side of it.
+
+### Licence-gate causes observed this pass (two, one of them new to this file)
+
+- **`NOASSERTION` because the licence lives in `COPYING`, not `LICENSE`** — `OpenShot/openshot-qt`:
+  33,310 B of full GPL-3.0 text in `COPYING`. Also how `mltframework/mlt` (26,521 B, **LGPL-2.1**) and
+  `blender/blender` present. Cheap to misread as unlicensed; expensive, because MLT's LGPL is the only
+  linkable engine on the plane.
+- **`NOASSERTION` because the licence is genuinely non-free** — `mfahsold/montage-ai`: 2,214 B of
+  **PolyForm Noncommercial 1.0.0**. The API's `NOASSERTION` is *correct* here and must not be
+  "corrected" by a classifier that assumes a missing SPDX tag means permissive.
+
+**Apache-2.0 byte-length control, refined.** This KB has used 11,357 B as the canonical Apache-2.0 length.
+This pass read five genuine Apache-2.0 files at **10,733 / 10,763 / 11,342 / 11,381** B — all four shorter,
+all four verified genuine by their opening line. The variance is the optional appendix boilerplate. **Byte
+length alone is therefore not a sufficient test**; the opening line must be read. Recorded as a method
+correction.
 
 ## 2026-11-30 — pass 67: the Halo cross-media measurement infrastructure tier (**a 2021 repo pushed the day of this pass, and this KB had it recorded as non-existent**)
 

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3538,3 +3538,50 @@ is the clearest signal the plane is expanding market by market.
 - **No open panel.** Every live programme buys the panel. There is no open-source equivalent, and the
   cardinality and virtual-people repos are methods for *combining* panel and census data, not
   replacements for the panel.
+
+## The open NLE layer — what a post house can actually self-host and customise — added 2026-12-01 (pass 68)
+
+The edit bay's equivalent of "Odoo for ERP" is the **non-linear editor**, and unlike most planes in this
+KB there are five of them that are real, mature and in daily production use. **All five are copyleft.**
+Licences below were read by bytes, not taken from the API.
+
+| Platform | Repo | License | Stars / forks | Last push | Customisation verdict |
+|---|---|---|---|---|---|
+| **Shotcut** | [mltframework/shotcut](https://github.com/mltframework/shotcut) | **GPL-3.0** (35,147 B read) | 15,843★ / 1,594f | 2026-12-01 | The most-adopted open NLE. Qt, cross-platform. Fork it and your product is GPL-3.0. Use as **reference and test target**. |
+| **Kdenlive** | [KDE/kdenlive](https://github.com/KDE/kdenlive) | **GPL-3.0** (34,670 B read) | 6,226★ / 598f | 2026-11-30 | KDE-backed, the most featureful; proxy workflows, multicam. Same copyleft constraint. Strongest **institutional backing** of the five. |
+| **OpenShot** | [OpenShot/openshot-qt](https://github.com/OpenShot/openshot-qt) | `NOASSERTION` → **GPL-3.0** (`COPYING`, 33,310 B read) | 6,863★ / 865f | 2026-11-29 | Simpler, well-documented, Python-scriptable UI layer. API's `NOASSERTION` is a false negative. |
+| **Flowblade** | [jliljebl/flowblade](https://github.com/jliljebl/flowblade) | **GPL-3.0** | 3,112★ / 208f | 2026-11-30 | Linux-only, film-style trimming. Also MLT-based. |
+| **Blender (VSE)** | [blender/blender](https://github.com/blender/blender) | `NOASSERTION` → **GPL** | 22,847★ / 3,745f | 2026-12-01 | The Video Sequence Editor inside Blender. ⚠️ **OTIO import/export is still open WIP PRs** from GSoC 2026 — do not plan on it as shipped. |
+| ⛔ **Olive** | [olive-editor/olive](https://github.com/olive-editor/olive) | GPL-3.0 | 9,169★ / 623f | **2024-12-05** | **Do not start here.** 9,169★ and **~24 months dormant**. It is the one most often recommended in roundups as "the modern open NLE". |
+| ⛔ **Cinelerra-GG** | [cinelerra-gg/cinelerra-gg](https://github.com/cinelerra-gg/cinelerra-gg) | **NONE** | 18★ / 1f | **2021-12-23** | Dead 5 years and never carried a licence file. |
+
+### The recommendation, and it is the inverse of this file's usual advice
+
+On most planes this file says *start from the vertical platform and add an agentic layer on top*. **Here,
+do not fork the vertical platform.** The reason is purely licensing:
+
+- **Every open NLE application is GPL-3.0** (or plain GPL for Blender). Forking one makes the delivered
+  product copyleft — unacceptable for most Globant engagements, and unnecessary.
+- **The engine beneath Shotcut, Kdenlive and Flowblade is [mltframework/mlt](https://github.com/mltframework/mlt),
+  and it is LGPL-2.1** (COPYING, 26,521 B read). LGPL permits **linking** from proprietary code. That is
+  the one industrialisable entry point into this layer.
+- So: **link MLT, drive the NLEs, fork neither.** Automation is delivered as a service that reads and
+  writes editorial interchange (`.otio`, CMX3600 EDL, AAF) and renders through MLT or FFmpeg — not as a
+  patched editor binary.
+- ⚠️ **FFmpeg's licence is a build-time choice**, not a fixed fact: an LGPL-2.1+ build is linkable, a
+  `--enable-gpl` build is not. Pin and document the configure flags, or the compliance position is
+  undefined.
+
+### What must still be bought
+
+- **The professional NLEs themselves.** Avid Media Composer, Adobe Premiere Pro and DaVinci Resolve are
+  proprietary, and they are where finishing actually happens. No open NLE substitutes for them in a
+  broadcast or feature finishing chain, and nothing in this pass suggests otherwise.
+- ⛔ **A trap specific to this layer's search results:** the top GitHub hit for `avid media composer` is
+  [BoundaryLouseDisplay/avid-media-composer-enterprise](https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise)
+  — 429★, **0 forks**, **no licence**, description a download pitch. It is not an Avid project and not
+  software to evaluate. Any reference architecture naming it is compromised.
+- **No open conform/reconform system exists.** `conform automation broadcast` = **0** repos;
+  `change list conform editorial` = **0**; the only conform toolkit on Earth is
+  [hug0-l/conformkit](https://github.com/hug0-l/conformkit) (MIT, **1★**, alpha). This is a build, not a buy
+  — and not a fork either, because there is nothing to fork.

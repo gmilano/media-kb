@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -10359,3 +10359,130 @@ Aquila's **ANA governance** exist to manufacture, and it is not a technical deli
   Technical Advisory Group** has publicly argued the construct underlying Aquila and Origin "contains
   fundamental flaws". Single contested secondary source — disclose it rather than discover it in a
   bake-off.
+
+---
+
+## Pattern 176 — The editorial bridge: make an agent's cut openable in Avid, Premiere and Resolve (**the flagship of pass 68**)
+
+**The problem, measured.** The six largest permissive agentic video editors hold **100,835★** combined and
+**none of them** declares `OpenTimelineIO` in its README or root dependency manifest (verified both ways,
+2026-12-01). Each keeps its timeline in a private JSON. So an agent's cut terminates in a rendered file:
+it cannot enter finishing, audio, grade or deliverable. The OTIO-native agentic layer worldwide totals
+**63★**. **This pattern is the join, and the join is the billable work.**
+
+**Why it is a service and not a fork.** Every open NLE is GPL-3.0; forking one makes the deliverable
+copyleft. This pattern touches no editor source.
+
+**Wiring.**
+
+1. **Agent proposes the cut.** Use whichever of the permissive agentic editors the client already runs —
+   [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (Apache-2.0, 93,455★) or
+   [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) (Apache-2.0, 292★, guardrailed MCP
+   server) or [MartinDelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) (MIT,
+   1,027★). Treat its timeline as **input, never as the record of truth.**
+2. **Translate to the record.** Build the adapter from the agent's JSON into
+   [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO)
+   (Apache-2.0, 2,129★). This is the component that does not exist and that nobody else is writing.
+   Start from [mupozg823/timecode-agent](https://github.com/mupozg823/timecode-agent) (**MIT, 52★** — the
+   most interchange-aware agentic tool located: `otio` ×11, `EDL` ×11, `fcpxml` ×7) rather than from zero.
+3. **Emit to each finishing room** via the Apache-2.0 adapters:
+   [otio-aaf-adapter](https://github.com/OpenTimelineIO/otio-aaf-adapter) (25★) → **Avid**;
+   [otio-cmx3600-adapter](https://github.com/OpenTimelineIO/otio-cmx3600-adapter) (10★) → **universal EDL**;
+   [otio-fcpx-xml-adapter](https://github.com/OpenTimelineIO/otio-fcpx-xml-adapter) (8★) → **Final Cut**.
+   AAF reading/writing rests on [markreidvfx/pyaaf2](https://github.com/markreidvfx/pyaaf2) (MIT, 178★).
+4. **Render and preview** through [mltframework/mlt](https://github.com/mltframework/mlt) (**LGPL-2.1 —
+   linkable from proprietary code**) or an **LGPL-configured** FFmpeg build.
+5. **Verify the handoff** with [chaoz23/otio-diff](https://github.com/chaoz23/otio-diff) (Apache-2.0, 3★):
+   diff what the agent proposed against what the editor approved, as a regression test on the bridge itself.
+
+**Licence posture.** Apache-2.0 and MIT end to end, plus LGPL-2.1 by linking. **No GPL obligation, no
+noncommercial clause, no fork.**
+
+⛔ **Risks to disclose at kickoff, not discover.**
+- **Two of the three adapters are dormant** — `otio-fcpx-xml-adapter` **2.4 years**,
+  `otio-cmx3600-adapter` ~12 months — and `pyaaf2` has been dormant **2 years** and is the only AAF
+  library in existence. Scope maintenance of these into the engagement; they are 43★ of code holding up
+  the whole bridge.
+- **OTIO is pre-1.0 and ASWF-`incubating` since 2019-07-26** (latest tag v0.18.1). It is **not**
+  SMPTE-ratified. Do not sell it as a standard.
+- **OTIO has no standard field for audio levels** and support outside Resolve and the VFX toolchain is
+  patchy. Agree the metadata schema per client.
+- **Blender's OTIO support is still open WIP PRs** (GSoC 2026). Not a delivery target today.
+
+---
+
+## Pattern 177 — The reconform and change-list service (**the cleanest measured zero in 68 passes, and it needs no model**)
+
+**The measurement.** `change list conform editorial` = **0** repos worldwide. `conform automation
+broadcast` = **0**. `relink media editorial` = **0**. `EDL conform` = 5, whose head —
+[hug0-l/conformkit](https://github.com/hug0-l/conformkit) (MIT) — has **1 star** and calls itself alpha.
+The single artefact shaped like an answer is `otio-diff` at **3★**.
+
+**The problem it solves.** When a locked edit changes, every downstream department — VFX, sound, music,
+titles, localisation, QC — must be told precisely *what* changed, or it re-does work on the wrong version.
+This is the most expensive routine failure in post, and the KB's surrounding planes (55, 57, 58, 60, 63)
+all consume the output of this step while none of them covers it.
+
+**Why it is attractive commercially.** It is **deterministic**: a structural diff of two timelines, with
+no generative component and therefore no hallucination surface, no model cost and no AI-disclosure
+obligation. It is the rare automation that can be sold into a risk-averse post house.
+
+**Wiring.**
+
+1. Ingest both versions — the previous locked cut and the new one — as `.otio`, via the adapters in
+   Pattern 176 (from Avid: AAF; from anything: CMX3600 EDL).
+2. Diff with [chaoz23/otio-diff](https://github.com/chaoz23/otio-diff) (Apache-2.0): clips **added,
+   removed, retimed, moved**. Extend it — this is the gap — to emit a **per-department change list**
+   keyed by timecode and reel.
+3. Resolve shot identity across versions with
+   [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) (BSD-3-Clause, 5,711★) when
+   reel/clip names are unreliable, which in practice they are.
+4. Render per-department reference media through **MLT** (LGPL-2.1) or an LGPL FFmpeg build.
+5. **The deliverable is the audit trail.** Persist every change list as an immutable record. In North
+   America this is not housekeeping: SAG-AFTRA consent terms and the state likeness statutes
+   (California; Tennessee **ELVIS Act**) make "what exactly changed in this performance" a legal question.
+
+**Licence posture.** Apache-2.0 / BSD-3-Clause / LGPL-2.1-by-linking. Clean.
+
+⛔ Do **not** reach for `buberlo/aaf-gate` on an "AAF" search — its AAF is a policy gate, not Advanced
+Authoring Format, and it is unmaintained by its author's own README. **Film-format AAF agent tooling = 0.**
+
+---
+
+## Pattern 178 — The outsourced assembly bay (**APAC-first, and the only one on this plane with an obvious paying counterparty**)
+
+**Where it sells.** India is the post-production and VFX outsourcing centre for Hollywood and OTT work
+(⚠️ trade-directory claim; 🔴 **do not quote the market figures** — EY/IBEF `~$2.2B by 2026` and FICCI-EY
+`₹54B→₹83B` are incompatible series). A post house is handed footage and asked for **selects,
+string-outs, multicam sync and rough cuts at volume**. That is the mechanisable tail of the bay, and it is
+exactly what the permissive layer already does.
+
+**Wiring.**
+
+1. **Strip dead air and generate candidate cuts** with
+   [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) — **Unlicense, public-domain
+   dedication** (1,210 B read), 6,242★, pushed 2026-11-30. The least-encumbered licence band in this KB.
+2. **Detect shot boundaries** with [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect)
+   (BSD-3-Clause, 5,711★).
+3. **Find the shot a producer is asking for** with
+   [JeremySNR/Metachlorian](https://github.com/JeremySNR/Metachlorian) (Apache-2.0, 7★) — local B-roll and
+   shot search that already speaks `otio`/`fcpxml`/`EDL`. Small, but correctly aimed.
+4. **Script the assembly** with [Zulko/moviepy](https://github.com/Zulko/moviepy) (MIT, 15,244★) for
+   programmatic steps, rendering via MLT (LGPL-2.1) or LGPL FFmpeg.
+5. **Deliver as AAF or EDL, never as a rendered file** — the client finishes in Avid or Premiere. This is
+   the margin-critical step, and it is Pattern 176's bridge. `otio-aaf-adapter` (25★) + `pyaaf2` (MIT,
+   178★, **dormant 2 years**) are load-bearing.
+6. **Master the deliverable** with [Netflix/photon](https://github.com/Netflix/photon) (Apache-2.0, 259★)
+   where the contract calls for IMF.
+
+**The strategic note worth acting on.** `pyaaf2` is the only AAF read/write library in existence, it is
+MIT, and it has been dormant for two years while being the dependency that lets Indian post houses deliver
+to Avid. **Adopting and maintaining it is a cheap, highly visible open-source position in exactly the
+market Globant would be selling into** — and it de-risks Patterns 176 and 178 at the same time.
+
+⛔ **Regional licence traps verified this pass.** `xeronsh/KomaSlate` (414★/101f) has **no LICENSE file**
+in `main` or `master` across four filenames — adopted in the region and legally unusable.
+`FireRedTeam/FireRed-OpenStoryline` is genuinely Apache-2.0 (11,381 B read) and the second-largest agentic
+editor anywhere at 3,771★, but has been **dormant since 2026-07-31** — do not plan a delivery on it.
+`mfahsold/montage-ai` does transcript-based editing, which is this pattern's core task, under
+**PolyForm Noncommercial 1.0.0** — **commercially unusable**, and the API reports it only as `NOASSERTION`.

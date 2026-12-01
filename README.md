@@ -1,3 +1,9 @@
+---
+industry: media
+region: Global
+updated: 2026-12-01
+---
+
 # 🎬 Media & Entertainment KB
 
 > Knowledge base de la industria **Media & Entertainment** para Globant AI Studios.

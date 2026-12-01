@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -6251,3 +6251,71 @@ median 3.9**. The vendor funnel sits at **22.6** — 5.8× the median. **In a pl
 **configuration-and-documentation shell for a proprietary hosted service**, under a real permissive
 licence. The previous forms were detectable by reading the repo's prose; **this one is only detectable
 by noticing the functionality is not in the repo at all.**
+
+## The edit bay — the cut itself — measured 2026-12-01 (pass 68), and it **falsifies this KB's most-repeated architectural claim**
+
+This KB has asserted, in four files across at least five passes, that `OpenTimelineIO` is "the clean
+handoff between an AI agent and a human editor in Premiere/Resolve/Avid" and "the only standards-backed
+way to hand 2D timing to editorial". Pass 68 took the edit bay as its own plane for the first time in 68
+passes and **measured whether the agent layer actually uses it. It does not.**
+
+Method: the six largest permissively-licensed agentic video editors were checked **twice** — word-boundaried
+`\botio\b|opentimelineio` against the README, and `opentimelineio` against the root dependency manifest
+(`package.json` / `requirements.txt` / `pyproject.toml`). All six have a root manifest. **None of the six
+declares OpenTimelineIO in either place.** Every apparent "otio" hit was a substring of *motion*,
+*Remotion* or *emotion* — the same substring trap that made this KB's own pre-search census read `conform`
+as 189 when the real verb count was 9.
+
+### Tier A — the agentic edit layer that exists, is permissive, and is OTIO-blind
+
+Combined: **100,835★**. Five of six pushed within 7 days of this pass; two pushed *during* it.
+Licences read by bytes from `raw.githubusercontent.com`, not taken from the API.
+
+| Agent | Repo | License | Stars / forks | Last push | OTIO? | What it does |
+|---|---|---|---|---|---|---|
+| Hyperframes | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 (10,763 B read) | 93,455★ / 8,748f | 2026-12-01T02:44Z | ❌ none | HeyGen's open agentic video editor/generator. **+5,930★ in the 10 days** since this KB last read it at 87,525★. |
+| FireRed-OpenStoryline | [FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) | Apache-2.0 (11,381 B read) | 3,771★ / 450f | 2026-07-31 | ❌ none | Natural-language editing agent; generates transition shots via third-party AIGC services. **Dormant 4 months.** |
+| open-edit | [veedstudio/open-edit](https://github.com/veedstudio/open-edit) | Apache-2.0 (11,342 B read) | 1,869★ / 123f | 2026-11-24 | ❌ none, **but EDL ×11** | Agent-driven subtitle/motion/render pipeline. The **only** one of the six that speaks any editorial list format. |
+| ai-video-editor | [MartinDelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | MIT (1,070 B read) | 1,027★ / 139f | 2026-11-30 | ❌ none | Local-first; creators and agents edit one timeline. Timeline is its **own JSON**, not OTIO. |
+| WeftCut | [WeftCut/WeftCut](https://github.com/WeftCut/WeftCut) | MIT (1,067 B read) | 421★ / 64f | 2026-12-01T02:18Z | ❌ none | Drives a whole timeline from any MCP client. macOS/Windows/Linux. |
+| kinocut | [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) | Apache-2.0 (10,733 B read) | 292★ / 65f | 2026-11-28 | ❌ none | Guardrailed video-editing MCP server for agents (FFmpeg-backed). |
+
+### Tier B — the agentic layer that *does* speak editorial interchange: **63★ in total**
+
+This is the whole of it, worldwide, after four independent search framings. Every row's OTIO use was
+verified in the README **and/or** the dependency manifest — not inferred from the description.
+
+| Agent | Repo | License | Stars / forks | Last push | Interchange evidence |
+|---|---|---|---|---|---|
+| timecode:agent | [mupozg823/timecode-agent](https://github.com/mupozg823/timecode-agent) | MIT | 52★ / 16f | 2026-08-06 | README: `otio` ×11, `EDL` ×11, `fcpxml` ×7. **The most interchange-aware agentic tool located, and the best-licensed.** |
+| Metachlorian | [JeremySNR/Metachlorian](https://github.com/JeremySNR/Metachlorian) | Apache-2.0 | 7★ / 3f | 2026-11-04 | README: `otio` ×4, `fcpxml` ×4, `EDL` ×4. Local B-roll/shot search that exports to editorial. |
+| otio-diff | [chaoz23/otio-diff](https://github.com/chaoz23/otio-diff) | Apache-2.0 | 3★ / 1f | 2026-07-21 | `opentimelineio` in `requirements.txt` **and** `pyproject.toml`. Structural diff of two timelines — clips added/removed/retimed/moved. |
+| MCP-video-gen | [the-code-learner/MCP-video-gen](https://github.com/the-code-learner/MCP-video-gen) | Apache-2.0 | 1★ / 0f | 2026-10-24 | `opentimelineio` in `requirements.txt`. Persistent OTIO timelines over MCP. |
+| video-mcp | [MHughesDev/video-mcp](https://github.com/MHughesDev/video-mcp) | MIT | 0★ / 0f | 2026-10-18 | `opentimelineio` in `pyproject.toml`; exports `.otio`. No built-in LLM — the calling agent decides. |
+
+**The ratio is the finding: 100,835★ of agentic editing that cannot hand its cut to a professional NLE,
+against 63★ that can. ~1,600 : 1.** An agent's cut, in the layer that actually has the stars, terminates
+in a rendered file or a private JSON. It cannot be opened in Avid, Premiere or Resolve for the finishing,
+audio, grade and deliverable steps that every one of this KB's other 67 planes describes.
+
+### ⛔ Traps on this plane — verified, and none of these is a finding
+
+| Repo | What the listing suggests | What verification showed |
+|---|---|---|
+| [BoundaryLouseDisplay/avid-media-composer-enterprise](https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise) | Top hit for `avid media composer`, 429★ | **NO licence file, 429★ / 0 forks**, description is a download pitch ("Avid Media Composer Enterprise Download"). 429 stars with **zero** forks is the star-farming signature. Treat as a lure, not software. |
+| [mfahsold/montage-ai](https://github.com/mfahsold/montage-ai) | 71★, "transcript-based editing, beat-synced cuts" — exactly this plane's deliverable | API says `NOASSERTION`; the 2,214-byte LICENSE is **PolyForm Noncommercial 1.0.0**. **Commercially unusable.** The licence sits precisely on the deliverable — the same shape pass 66 found in sign-language access. |
+| [xeronsh/KomaSlate](https://github.com/xeronsh/KomaSlate) | 414★ / 101f, local-first AI storyboard workbench | **No LICENSE file** in `main` or `master` across 4 filenames. Real project, genuinely adopted, legally unusable. |
+| [buberlo/aaf-gate](https://github.com/buberlo/aaf-gate) | Sole hit for `AAF agent LLM` | **Acronym collision.** Its "AAF" is not Advanced Authoring Format — it is a policy gate / kill switch / audit shim. README also states the author "is not actively maintaining" it. So *AAF-the-film-format* agent tooling = **0**. |
+| [Intelligence08/video-editing-mcp](https://github.com/Intelligence08/video-editing-mcp) | Listed on mcp.so and Glama as a Video Editor MCP | **No licence**, last push **2025-07-04** (~17 months). The aggregator listings are live; the repo is not. |
+
+### The listicle-versus-reality reading, consistent with every prior pass that ran it
+
+A vendor blog at `hyperframes.heygen.com` publishes "The 12 Best Open-Source AI Video Editors in 2026,
+**Rated**" and ranks **HyperFrames first**. HyperFrames is HeyGen's own repository, and the blog is on
+HeyGen's own subdomain. The ranking is self-dealing on its face — which does not make the repo bad
+(93,455★, licence read and genuinely Apache-2.0), but it does mean the *ranking* carries no information.
+
+Separately, a widely-syndicated roundup described `oxr00t/ai-video-editor` at paragraph length as "Media
+Agent", with MCP integration and an edit-decision-list timeline. Verified: **MIT, 1★, 0 forks**. The repo
+that actually carries this plane's mid-tier adoption — `MartinDelophy/ai-video-editor` at 1,027★ — got one
+clause. **This is the ninth pass in which prose length in a roundup is uncorrelated with measured adoption.**

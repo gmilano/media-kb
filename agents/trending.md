@@ -1,13 +1,99 @@
 ---
 industry: media
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-01 — pass 68: the edit bay (**the agent layer is finally not empty — 100,835★ of it — and not one repo in it speaks the interchange format this KB has recommended for five passes**)
+
+Plane chosen by word-boundaried grep of ~75 terms across all eight files **before any web call**. The
+readings that picked it: `Media Composer` **0**, `FCPXML` **0**, `auto-editor` **0**, `paper edit` **0**,
+`multicam` **0**, `transcript-based editing` **0**, `silence removal` **0**, `jump cut` **0**,
+`shot selection` **0**, `reconform` **0**, `change list` **0**, `cut list` **0**, `proxy workflow` **0**,
+`video editing agent` **0**. The KB had surrounded this room for 67 passes — dailies in (pass 59),
+compositing (55), FX (58), animation (57), lighting (60), delivery (8, 32, 62) — and never once took
+**the cut itself**.
+
+Two census numbers were substring artefacts and are recorded so the next pass does not repeat them:
+`conform` read 189 (real verb count: **9** — the rest is pass 4's "conformance"), and `Descript` read 257
+(**all** of it inside "description"). `Avid` read 53, largely inside "David".
+
+### The headline, verified two ways
+
+Six largest permissive agentic video editors, **100,835★ combined**, five of six pushed within 7 days:
+
+| Repo | Licence (read by bytes) | Stars | Pushed | OTIO in README | OTIO in manifest |
+|---|---|---|---|---|---|
+| heygen-com/hyperframes | Apache-2.0 (10,763 B) | 93,455★ | 2026-12-01T02:44Z | ❌ | ❌ `package.json` |
+| FireRedTeam/FireRed-OpenStoryline | Apache-2.0 (11,381 B) | 3,771★ | 2026-07-31 | ❌ | ❌ `requirements.txt` |
+| veedstudio/open-edit | Apache-2.0 (11,342 B) | 1,869★ | 2026-11-24 | ❌ (EDL ×11) | ❌ `package.json` |
+| MartinDelophy/ai-video-editor | MIT (1,070 B) | 1,027★ | 2026-11-30 | ❌ | ❌ `package.json` |
+| WeftCut/WeftCut | MIT (1,067 B) | 421★ | 2026-12-01T02:18Z | ❌ | ❌ `package.json` |
+| KyaniteLabs/kinocut | Apache-2.0 (10,733 B) | 292★ | 2026-11-28 | ❌ | ❌ `pyproject.toml` |
+
+**0 / 6 on both tests.** Against that, the entire OTIO-native agentic layer on Earth:
+`mupozg823/timecode-agent` MIT **52★**, `JeremySNR/Metachlorian` Apache-2.0 **7★**, `chaoz23/otio-diff`
+Apache-2.0 **3★**, `the-code-learner/MCP-video-gen` Apache-2.0 **1★**, `MHughesDev/video-mcp` MIT **0★**
+— **63★ total**. Ratio **~1,600 : 1**.
+
+### The correction this forces on this KB's own text
+
+Two standing claims are now measured and both are overstated:
+
+1. **"The clean handoff between an AI agent and a human editor in Premiere/Resolve/Avid."** It is the
+   right handoff; it is **not the one the agent layer took**. The claim should read *"the handoff the
+   agent layer ought to use and demonstrably does not — which is where the integration work is."*
+2. **"The only standards-backed way to hand 2D timing to editorial."** ⚠️ **Not standards-backed.**
+   Verified against ASWF's own `landscape.yml` (primary source, not a blog): OTIO is
+   `project: incubating`, `incubating: '2019-07-26'`, `next_annual_review_date: '2027-11-10'`. Latest tag
+   is **v0.18.1** — still **pre-1.0 after 7.4 years in Incubating**. It is ASWF-*hosted*, not ratified by
+   SMPTE or any standards body. A secondary source claiming the next review is 2026-11-11 is **wrong**;
+   the primary file says 2027-11-10.
+
+### Movement this week on the agent layer
+
+- **hyperframes +5,930★ in 10 days** (87,525★ on 2026-11-21 per this KB's own prior reading → 93,455★
+  today). Pushed at 02:44Z on the morning of this pass. The fastest-moving artefact in this KB.
+- **WeftCut pushed at 02:18Z today**, 421★ — a repo this KB had never recorded.
+- **`MartinDelophy/ai-video-editor` 1,027★, pushed yesterday** — also previously unrecorded here.
+- **FireRed-OpenStoryline is the counter-example**: 3,771★ and **dormant since 2026-07-31**. The largest
+  spike-and-stall on this plane.
+
+### Measured zeros and collisions, all 2026-12-01
+
+| Query | Repos | Reading |
+|---|---|---|
+| `change list conform editorial` | **0** | The reconform problem — what changes when the edit changes — has no open artefact at all. |
+| `relink media editorial` | **0** | — |
+| `conform automation broadcast` | **0** | — |
+| `multicam agent LLM` | **0** | Multicam sync is the most mechanisable task in the bay. Nothing agentic exists. |
+| `EDL conform` | 5 | Head is `hug0-l/conformkit` — MIT, **1★**, self-described alpha. The world's only conform toolkit. |
+| `AAF agent LLM` | 1 | And it is **not the film format** (see `buberlo/aaf-gate`, an acronym collision). Real count: **0**. |
+| `paper edit` | 1,974 | 🔴 **Pure collision.** Head is `PDFMathTranslate` (38,800★, AGPL-3.0) — *academic* papers. The editorial term is unreachable by this query. |
+| `assistant editor automation` | 38 | 🔴 **Collision.** Head is `saihgupr/HomeAssistantEditor` (241★) — Home Assistant. The film role is swamped by home automation. |
+| `conform agent` | 947 | 🔴 Collision; head `jettbrains/-L-` (176★, GPL-3.0), unrelated. |
+| `edit decision list` | 49 | 🔴 Head is a YouTube agent skill (8,230★), not an EDL tool. |
+| `final cut pro xml` | 47 | 🔴 Head is `Some-Many-Books` (26,754★). |
+| `video editing MCP` | 553 | Head is hyperframes at 93,455★ — one repo dominates the whole query. |
+
+### Informed gaps — searched, and empty or unverifiable
+
+- **The reconform/change-list gap is the cleanest in this pass** and needs no AI: when a locked edit
+  changes, every downstream department must be told *what* changed. Measured **0** repos. `otio-diff`
+  (3★) is the only artefact in the shape of an answer.
+- **No region-specific agentic edit-bay finding exists.** Four regional searches were run
+  (`AI media {region} 2026 adoption regulation players`). All four returned **AI-governance material, not
+  edit-bay material**. This is written down rather than left silent: the regulation that touches the cut
+  is performer-likeness and synthetic-media labelling, which attach to the *output*, not the timeline.
+  No region showed an edit-bay-specific open-source community, vendor or rule.
+- **`AlexandreRL/claude-video-studio`** was described in search results as using MCP + OTIO + Resolve.
+  **Unverified** — no root README or manifest at `main`/`master` carried an OTIO reference. 0★; not listed
+  as a finding.
 
 ## 2026-11-30 — pass 67: the cross-media measurement & media-planning agentic layer (**the industry body shipped an MCP server and a Claude Code plugin, and it has 0 stars**)
 

@@ -6319,3 +6319,66 @@ Separately, a widely-syndicated roundup described `oxr00t/ai-video-editor` at pa
 Agent", with MCP integration and an edit-decision-list timeline. Verified: **MIT, 1★, 0 forks**. The repo
 that actually carries this plane's mid-tier adoption — `MartinDelophy/ai-video-editor` at 1,027★ — got one
 clause. **This is the ninth pass in which prose length in a roundup is uncorrelated with measured adoption.**
+
+## Artificial streaming & royalty leakage — the detection layer — measured 2026-12-01 (pass 69), and it is **the emptiest agent tier this KB has measured**
+
+Plane virgin by word-boundaried census before any web call (`sajaegi`, `chart manipulation`, `CNM`,
+`fake stream`, `royalty leakage`, `pro rata`, `user-centric`, `payola`, `click farm`, `stream farm`,
+`streaming fraud` — all **0**). Explicitly **not** virgin and not resold: the 58 `fraud` hits already in
+this KB are *ad*-fraud from passes 34 and 51.
+
+**Why there are two rows and not five.** The ≥5 bar in this KB's brief applies *when five exist*. Here
+they do not. Queries run against the GitHub `search/repositories` API, both `sort=stars` and
+`sort=updated` (the automotive pass's lesson: `sort=stars` buries the live layer): `streaming fraud
+detection music` → 4 repos, of which one is banking, one is an empty shell, one is an API profile;
+`artificial streaming detection` → the word "streaming" collides with *video* streaming and returns
+drones, thermal cameras and deepfake detectors; `ddex dsr`, `digital sales reporting DDEX` and
+`DSR sales report music parser` → **`total_count: 0`**. Two artefacts is the true count. Padding this
+table to five would mean inventing three.
+
+### Tier 1 — exists, is substantive, and **cannot be used**
+
+| Agent | Repo | Licence — byte-read | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| Two-keyed artificial-streaming detector | [Tianyi-2000/streaming-fraud-detection](https://github.com/Tianyi-2000/streaming-fraud-detection) | ⛔ **NONE — absence proved both ways** | 0★ | 2026-11-06 | Kafka; stage 1 keyed on listener, stage 2 on track; ArangoDB graph layer for rings; review queue with evidence; 408 tests |
+
+Absence proved over **2 branches × 9 filenames**, across the whole **18,529 B** README, and with
+`pyproject.toml` / `setup.py` / `package.json` / `NOTICE` all 404. The automotive KB's pass-19 lesson —
+that a missing LICENSE file can still hide a full MIT grant in the README — was applied and came back
+negative. **Nothing here may enter a client deliverable until the author grants a licence, and asking
+for one is the single cheapest action available on this plane.**
+
+Its domain detail is better than its star count implies, and it is detail you only get from someone who
+understood the payout rules: stage 2 flags a track-hour where ≥60% of stops fall **in the 30–35 s band**,
+because ~30 s is where a play becomes a billable stream, so an economically optimal bot stops at 31 s.
+Thresholds sit in `config/thresholds.json`, and every flag carries the measured value *and* the
+threshold that fired into a human review queue. See `repos/trending.md` for its Redpanda/BSL
+sub-dependency and the one-line Kafka swap that fixes it.
+
+### Tier 2 — the agentic layer that does exist, one standard to the left
+
+| Agent | Repo | Licence — byte-read | ★ | Last push | Note |
+|---|---|---|---|---|---|
+| DDEX ERN 3.8.2 MCP server (knowledge + offline XML validation) | [devochkaskustikom/ddex-ern-382-mcp](https://github.com/devochkaskustikom/ddex-ern-382-mcp) | MIT — 1,310 B / `bb22ca9c3183` | 0★ | 2026-10-07 | API label said `NOASSERTION`; the bytes say MIT |
+
+### ⛔ Tier X — do not put these in a client deliverable
+
+| Repo | ★ | API label | Byte-read reality |
+|---|---|---|---|
+| [SeldonIO/alibi-detect](https://github.com/SeldonIO/alibi-detect) | 2,555★ | `NOASSERTION` | **BSL 1.1**, 4,433 B / `2ba0eaa86c54`. Licensor Seldon Technologies Limited. Additional Use Grant: **non-profit educational institutions only**, expressly excluding inclusion in products or services offered to third parties. Change Date four years **per version**; Change License Apache-2.0 |
+| [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda) | 12,673★ | `NONE` | **BSL, and the file is not at the root** — absence proved 2×9, found at `licenses/bsl.md` on branch `dev` (3,406 B). Licensor Redpanda Data, Inc. Additional Use Grant **withholds use for a "Streaming or Queuing Service"**; Change Date four years |
+
+### 🔍 Verified negatives — searched for, genuinely absent, and each one a build
+
+Recorded as findings, not as silence:
+
+- **No agent, MCP server or library of any kind for DDEX DSR** — the sales/usage report royalties are
+  actually computed from. Three phrasings, `total_count: 0`.
+- **No open-source reconciler** between a distributor's delivered catalogue (ERN) and the usage it was
+  paid for (DSR). The MIT ERN tier exists on one side, nothing on the other.
+- **No open-source implementation of the IFPI Streaming Integrity Initiative's five commitments**
+  (launched 2026-09-14; see `intel/market.md`), including the "share fraud indicators" commitment —
+  which is the one that needs an interchange format and does not have one.
+- **No open-source artefact addressing chart manipulation** (Korea's 사재기 / *sajaegi*), despite a
+  2024 indictment and a 2025 custodial sentence. `sajaegi` and `chart manipulation` were 0 in this KB
+  before this pass and are 0 on GitHub.

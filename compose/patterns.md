@@ -10,6 +10,17 @@ updated: 2026-12-01
 > Every repo referenced here appears with its verified license and last-push date in
 > `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
 > The previous version of this file contained one empty template recipe; these replace it.
+> ⚠️ **Numbering notice (added pass 69, 2026-12-01) — read before adding a recipe.**
+> This file uses **two** numbering series: `## Pattern N` (206 headings) and `### PN` (33 headings).
+> The true maximum of the `## Pattern N` series is **178**, and this pass numbered **P179–P182** from
+> that maximum. Compute it with `grep -oE '^## Pattern [0-9]+' compose/patterns.md | grep -oE '[0-9]+' |
+> sort -n | tail -1` — a `tail -3` on the raw grep returns **file order, not numeric order**, and reading
+> it that way is how a previous fleet pass restarted a sequence mid-file.
+> **Known duplicate IDs, documented and deliberately NOT renumbered:** `## Pattern` 27, 28, 31, 32, 34
+> and 52 each appear twice, and `### P` 15, 16 and 47 each appear twice. They are left alone because
+> existing cross-references elsewhere in this KB resolve to the *earlier* occupant of those IDs;
+> renumbering would silently repoint them. Read each reference to see which block it means.
+
 
 ---
 
@@ -10486,3 +10497,140 @@ in `main` or `master` across four filenames — adopted in the region and legall
 editor anywhere at 3,771★, but has been **dormant since 2026-07-31** — do not plan a delivery on it.
 `mfahsold/montage-ai` does transcript-based editing, which is this pattern's core task, under
 **PolyForm Noncommercial 1.0.0** — **commercially unusable**, and the API reports it only as `NOASSERTION`.
+
+## Pattern 179 — The DSR reconciliation ledger: did I get paid for what I delivered? (the plane's flagship, and the open tooling for half of it does not exist)
+
+**Region:** Global; strongest in **North America** (open Copyright Office docket) and **EMEA** (criminal
+precedent). **Buyer:** label, distributor, or rights body. **Why it is unbuilt:** see `intel/trends.md` —
+the ERN half of DDEX has five open repos, the DSR half has `total_count: 0`.
+
+The question no open component can answer today: *of the recordings I delivered, which did I get paid
+for, at what rate, and what was deducted?*
+
+1. **Read the delivered side with the MIT tier.** [daddykev/ddex-suite](https://github.com/daddykev/ddex-suite)
+   (MIT, 1,073 B / `d0938c7085e6`, 72★, pushed 2026-11-27) parses ERN 3.8.1/3.8.2/4.2/4.3 into a flat
+   model, with Rust core and TS/Python bindings. Use [miqwit/dedex](https://github.com/miqwit/dedex)
+   (MIT, 1,062 B / `d5b8a6df09bd`) as a differential oracle on the same files — two independent parsers
+   disagreeing is how you find a mis-read field before a client does.
+2. **Validate before trusting.** [daddykev/ddex-workbench](https://github.com/daddykev/ddex-workbench)
+   (MIT, 1,065 B / `01efc14b4701`) is a deployable validation service, not a library — stand it up and
+   make a failed ERN validation a hard gate.
+3. **Write the DSR reader yourself. This is the billable gap.** No open parser exists in any phrasing.
+   The spec is on DDEX's **public** knowledge base and needs only the **free Implementation Licence**
+   before production (membership is optional and separate) — so the obstacle is nobody's incentive, not
+   access. Budget it as original work.
+4. **Match on the receiving side** with [nickbitzis/royalty-ledger](https://github.com/nickbitzis/royalty-ledger)
+   (MIT, 1,067 B / `08d2a7833894`) — store and society report ingestion with ISRC and fuzzy matching. 0★
+   and one author: adopt it deliberately, the way the automotive KB recommended adopting `pyaaf2`.
+5. **Resolve recording identity** where ISRCs disagree: `acoustid-server` (MIT, 1,057 B /
+   `1235c998c9f8`) with `chromaprint` **as a separate dynamically-linked service** — it ships as
+   **LGPL-2.1 as a whole** by its own declaration, whatever the API label says — and query
+   `musicbrainz-server` (GPL-2.0-or-later) over its API rather than vendoring it.
+6. **Make the output an evidence artefact, not a report.** Emit through `ddex-suite`'s **DB-C14N/1.0**
+   canonicalisation: the same request yields **byte-identical** output on the same crate version (no
+   clock, no RNG, no unordered iteration on the build path). Keep its **"never invent data"** rule —
+   absent values stay empty, and a missing required field **fails with an error naming the field**. In a
+   royalty dispute, "I can reproduce this statement byte-for-byte and it refused to guess" is the whole
+   product.
+
+⚠️ **The boundary.** This reconciles *statements against deliveries*. It does **not** detect fraud — the
+per-stream evidence never leaves the DSP. Say so in the SOW.
+
+## Pattern 180 — Artificial-streaming detection you can actually ship (adopt, re-license, and change the broker)
+
+**Region:** Global. **Buyer:** DSP, large distributor, or a rights body running its own panel.
+
+There is exactly one real open detector and it has **no licence**. The recipe is therefore as much legal
+as technical.
+
+1. **Ask for a licence first.** [Tianyi-2000/streaming-fraud-detection](https://github.com/Tianyi-2000/streaming-fraud-detection)
+   (0★, pushed 2026-11-06) has no grant — proved over 2 branches × 9 filenames, across its 18,529 B
+   README, with `pyproject.toml`/`setup.py`/`package.json`/`NOTICE` all 404. **Open an issue asking for
+   MIT.** It is the cheapest high-value action on this plane. Until it is granted, **nothing from that
+   repo may enter a deliverable** — not a file, not a snippet.
+2. **If the grant does not come, rebuild from the documented behaviour, not the code.** Its design is
+   described in prose and its thresholds live in `config/thresholds.json`. Re-implement the *rules*; do
+   not copy the implementation.
+3. **Keep its two-key insight, because it is the correct architecture.** The two fraud shapes are only
+   visible under different partition keys: **keyed by listener** → high-volume bots (>300 plays in a
+   rolling 24-hour event-time window); **keyed by track** → coordinated plays (≥200 unique listeners in
+   an event-time hour, ≤1.1 plays each, **≥60% of stops inside the 30–35 s band** — bots stopping just
+   past the ~30 s billability line). One key cannot find both.
+4. **Swap the broker.** Its `docker-compose.yml` uses **Redpanda**, whose licence is **not at the
+   repository root** (absence proved 2×9) but at `licenses/bsl.md` on branch `dev` — **BSL**, Licensor
+   Redpanda Data, Inc., Change Date four years, Additional Use Grant **withholding use for a "Streaming
+   or Queuing Service"**. Redpanda is Kafka-API-compatible: move to
+   [apache/kafka](https://github.com/apache/kafka) (Apache-2.0, 11,357 B / `58d1e17ffe51`).
+5. **Score online, not in batch.** [online-ml/river](https://github.com/online-ml/river) (BSD-3-Clause,
+   1,527 B / `75ebea03ceb0`, 6,163★, pushed 2026-11-30) updates per event, which is the shape of a play
+   stream. `pyod` (BSD-2, 10,111★) is the bigger library but is framed around a fitted dataset.
+6. **Put rings on a live graph library.** [awslabs/graphstorm](https://github.com/awslabs/graphstorm)
+   (Apache-2.0, 10,141 B / `c8858a5a7644`, 461★, pushed 2026-11-24) is the **only** maintained option:
+   `DGFraud` is dead 4½ years, `pygod` dormant two, `dgl` 16 months. Pick the 461★ repo over the 14,304★
+   one on purpose.
+7. ⛔ **Do not reach for `alibi-detect`.** 2,555★, API label `NOASSERTION`, actually **BSL 1.1** (4,433 B
+   / `2ba0eaa86c54`): non-profit educational production use only, expressly not for inclusion in products
+   or services offered to third parties.
+8. **Ship a review queue, not an enforcement action.** Every flag carries the measured value *and* the
+   threshold that fired; a human decides. The fleet's standing boundary applies: **the agent computes,
+   assembles and recommends; the accountable human issues.** Demonetising a real artist on a false
+   positive is the failure that ends the engagement.
+
+## Pattern 181 — The chart-manipulation evidence pack, scoped to the Korean charge (APAC)
+
+**Region:** APAC / Korea. **Buyer:** label, platform, or chart compiler.
+
+**The scoping decision that makes or breaks this.** Korea's 2024 indictment of 12 people over 15 songs
+charged **obstruction of business by computer interference**, not copyright infringement — and the 2025
+sentence followed that theory. So the probative artefact is **how the accounts and machines were
+provisioned**, not how many streams a track got. An engagement scoped as royalty analytics collects the
+wrong evidence.
+
+1. **Model identity reuse as a graph, because that is what it is.** The reported operation used **500+
+   virtual PCs**, purchased IP ranges, and personal data from **1,627 individuals** — so the signal is
+   *one identity attribute shared across many accounts*. Build on `graphstorm` (Apache-2.0); per-account
+   thresholds cannot see this.
+2. **Collect the provisioning attributes deliberately**: account-creation device and IP, identity-document
+   reuse, payment-instrument reuse, time-of-creation clustering. Note that the reported operation
+   **circumvented the platforms' own abnormal-streaming detection** — so detection built only on play
+   behaviour was already defeated once, on the record.
+3. **Add duplicate-recording evidence** where AI-generated catalogue is involved: `chromaprint` (separate
+   LGPL-2.1 service) + `acoustid-server` (MIT) to show that *n* uploads are one recording.
+4. **State the AI-rules gap in writing.** KOMCA reportedly **withdrew its AI rules on 2026-08-25 and
+   cancelled registrations made in the interim**, and an AI-assisted track charted in Melon's Top 100.
+   Do not promise a compliance outcome against a rule that was withdrawn; promise evidence.
+5. **Scope by country.** Japan has civil litigation and a new public-play right; India has **no legal
+   category for streaming fraud** and no IFPI signatory; nothing was located for China. One APAC product
+   does not exist.
+
+## Pattern 182 — The retained-credits recovery agent (LATAM / Brazil — the one place on this plane where the client holds all the evidence)
+
+**Region:** LATAM. **Buyer:** label, publisher, or artist collective in Brazil.
+
+**Why this is the most tractable recipe in the plane.** No streaming-fraud enforcement was located
+anywhere in LATAM. The loss here is not bot-shaped, it is **matching-shaped**: ECAD holds credits it
+cannot attribute, and it **publishes dated deadlines** against them. Definite sum, named holder, running
+clock — and the client already owns every input.
+
+1. **Pull the client's catalogue and normalise identifiers**, then match against ECAD retained credits
+   with `nickbitzis/royalty-ledger` (MIT) — ISRC plus fuzzy matching is its core, which is exactly the
+   failure mode ECAD names (missing or inconsistent registrations, conflicting ownership, gaps in
+   work/recording data).
+2. **Rank by expiry, not by value.** The claim window on retained credits is reported as **five years**,
+   after which unidentified money is redistributed within its category. A smaller credit expiring next
+   quarter outranks a larger one with four years to run.
+3. **Gate on ISRC admissibility first — it is binary and it is silent.** A recording collects **nothing**
+   from radio/TV unless ECAD can match its ISRC **and** the issuing distributor is on the **approved
+   list**. Check every ISRC in the catalogue against that list before anything else; a failure here makes
+   every downstream claim worthless and nothing in the market checks it.
+4. **Build a deadline calendar, not a dashboard.** Streaming distributions fall in **February, May,
+   August and November**, and **Article 47 (revised 2025-12-10)** caps correction of omitted or
+   inaccurate audio-streaming information at **three years from the distribution of the report being
+   corrected**. Emit an **exception report with dates attached**; a dashboard nobody opens on the week a
+   window closes has failed.
+5. **Watch Senate Bill 153/2026**, which would redirect still-unidentified credits to cultural and
+   educational organisations — i.e. it would **close this recovery window permanently**. ⚠️ Status beyond
+   filing unconfirmed. If it advances, the engagement has a deadline rather than a backlog.
+6. ⚠️ **Verify the mechanics before quoting them.** Every ECAD figure above rests on a distributor's
+   practitioner blog; ECAD's own regulation and calendar were **not reachable** from this session. Check
+   them before they reach a client deck.

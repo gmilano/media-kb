@@ -6955,3 +6955,75 @@ both read) and cannot be embedded in a closed product. The *engine* they share i
 A Globant edit-automation product therefore links **MLT**, and treats Shotcut/Kdenlive as reference
 implementations and test targets — never as a codebase to fork into a deliverable. See
 `verticals/solutions.md` for the app-layer table and `compose/patterns.md` Pattern 176.
+
+## The royalty-evidence substrate — what a fraud or leakage case is actually built on — measured 2026-12-01 (pass 69)
+
+All stars/forks/push dates first-hand from GitHub `search/repositories` on 2026-12-01; **every licence
+byte-read** with sha256 prefix. Probed with both `sort=stars` and `sort=updated`.
+
+**The shape of this substrate, and it is the inverse of the pass-68 edit bay.** There the agent layer was
+the biggest tier. Here the *generic* substrate is enormous, permissive and healthy, and the
+**domain** layer above it is a single unlicensed repo. Nothing in Tier 1 or Tier 2 below knows what a
+stream, a royalty or an ISRC is. That gap is the billable half.
+
+### Tier 1 — stream transport and online detection (the layer that must run per play event)
+
+| Repo | Licence — byte-read | ★ | Forks | Last push |
+|---|---|---|---|---|
+| [apache/kafka](https://github.com/apache/kafka) | Apache-2.0 — 11,357 B / `58d1e17ffe51` | 34,395★ | 16,530 | 2026-12-01 |
+| [yzhao062/pyod](https://github.com/yzhao062/pyod) | BSD-2-Clause — 1,312 B / `53ce608e3730` | 10,111★ | 1,523 | 2026-11-22 |
+| [online-ml/river](https://github.com/online-ml/river) | BSD-3-Clause — 1,527 B / `75ebea03ceb0` | 6,163★ | 849 | 2026-11-30 |
+| [salesforce/Merlion](https://github.com/salesforce/Merlion) | BSD-3-Clause — 1,481 B / `d9d01e877963` | 4,486★ | 357 | 2026-03-11 |
+| [arundo/adtk](https://github.com/arundo/adtk) | **MPL-2.0** — 16,724 B / `4b89d4518bd1` | 1,215★ | 164 | 2024-08-01 ⚠️ |
+
+`river` is the correct default here and not the most obvious one: play events arrive as an unbounded
+stream and the detector has to update per event, which is online learning, not batch scoring. `pyod` is
+the larger library but is framed around a fitted dataset. `adtk` is **MPL-2.0** — weak copyleft at file
+granularity, so modifications to its own files must be published while your surrounding service need not
+be; usable, but the only non-BSD/Apache item in this tier and dormant since 2024.
+
+### Tier 2 — the graph layer, which is where coordinated rings live and where the maintenance has died
+
+| Repo | Licence — byte-read | ★ | Forks | Last push | Health |
+|---|---|---|---|---|---|
+| [dmlc/dgl](https://github.com/dmlc/dgl) | Apache-2.0 — 11,356 B / `43070e2d4e53` | 14,304★ | 3,056 | 2025-07-31 | ⚠️ 16 months |
+| [pygod-team/pygod](https://github.com/pygod-team/pygod) | BSD-2-Clause — 1,319 B / `51e773bca092` | 1,501★ | 137 | 2024-11-14 | ⚠️ 2 years |
+| [safe-graph/DGFraud](https://github.com/safe-graph/DGFraud) | Apache-2.0 — 11,356 B / `43070e2d4e53` | 766★ | 167 | 2022-04-20 | 🪦 4.5 years |
+| [awslabs/graphstorm](https://github.com/awslabs/graphstorm) | Apache-2.0 — 10,141 B / `c8858a5a7644` | 461★ | 76 | 2026-11-24 | ✅ alive |
+
+**The only live graph option is the least-starred one.** A per-account threshold cannot see 900 accounts
+that each play one track exactly once; only the co-occurrence graph can. `DGFraud` is the repo whose name
+most invites adoption and it has been dead 4½ years. **Build the ring detector on `graphstorm`** (or on
+plain `river` features plus your own graph), and treat `pygod`/`DGFraud` as reference implementations to
+read, not dependencies to ship.
+
+### Tier 3 — recording identity: the substrate that lets you say "these 40,000 uploads are one recording"
+
+| Repo | Licence — byte-read | ★ | Forks | Last push |
+|---|---|---|---|---|
+| [beetbox/beets](https://github.com/beetbox/beets) | MIT — 1,079 B / `c11646f038fb` | 16,008★ | 2,220 | 2026-11-28 |
+| [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | **effectively LGPL-2.1** — 1,800 B / `489f6821aef5` | 1,439★ | 180 | 2026-10-15 |
+| [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | **GPL-2.0-or-later** (+ BSD-2 for `root/static/lib/leaflet/`) — `COPYING.md` 16,805 B / `b0bcb5fc0e50` | 1,120★ | 350 | 2026-11-30 |
+| [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | MIT — 1,057 B / `1235c998c9f8` | 93★ | 24 | 2026-12-01 |
+
+⚠️ **The licence line that decides the architecture.** `chromaprint`'s own code is MIT, but it bundles
+LGPL-2.1 FFmpeg parts and its own `LICENSE.md` says that **as a whole it should be considered LGPL-2.1**.
+So: fingerprinting goes in a **separate, dynamically linked service**, not statically into a proprietary
+binary — and `musicbrainz-server` is GPL-2.0-or-later, so you *run* it and query it, you do not vendor it.
+`acoustid-server` (MIT) and `beets` (MIT) are the two you can embed freely.
+
+### Tier 4 — the standards layer, and its asymmetry is the pass's finding
+
+| Repo | Licence — byte-read | ★ | Last push | Covers |
+|---|---|---|---|---|
+| [daddykev/ddex-suite](https://github.com/daddykev/ddex-suite) | MIT — 1,073 B / `d0938c7085e6` | 72★ | 2026-11-27 | ERN 3.8.1/3.8.2/4.2/4.3 parse + build, deterministic DB-C14N/1.0 output |
+| [miqwit/dedex](https://github.com/miqwit/dedex) | MIT — 1,062 B / `d5b8a6df09bd` | 30★ | 2026-11-02 | ERN parse |
+| [daddykev/ddex-workbench](https://github.com/daddykev/ddex-workbench) | MIT — 1,065 B / `01efc14b4701` | 20★ | 2026-11-21 | ERN validation service + API |
+| [msmenzyk/mtl-ddex-vscode-helper](https://github.com/msmenzyk/mtl-ddex-vscode-helper) | MIT — 1,072 B / `ad638e80b8f7` | 1★ | 2026-10-29 | ERN, MWDR, MLC XSD validation in-editor |
+| [nickbitzis/royalty-ledger](https://github.com/nickbitzis/royalty-ledger) | MIT — 1,067 B / `08d2a7833894` | 0★ | 2026-11-11 | **store & society report ingestion, ISRC + fuzzy matching** — the only repo found on the receiving side |
+
+**ERN: five repos, four MIT, 123★, all pushed inside eight weeks. DSR: zero.** Same standards body, same
+free Implementation Licence, same public knowledge base, same XML family. `nickbitzis/royalty-ledger`
+(MIT, 0★, pushed 2026-11-11) is the single exception and it proves the rule — it exists because a *label*
+holds its own ledger and must reconcile incoming store reports itself. The mechanism is in
+`intel/trends.md`.

@@ -3585,3 +3585,63 @@ do not fork the vertical platform.** The reason is purely licensing:
   `change list conform editorial` = **0**; the only conform toolkit on Earth is
   [hug0-l/conformkit](https://github.com/hug0-l/conformkit) (MIT, **1★**, alpha). This is a build, not a buy
   — and not a fork either, because there is nothing to fork.
+
+## The royalty-integrity layer — what can be self-hosted, and what must be bought — added 2026-12-01 (pass 69)
+
+The plane: artificial streaming, stream manipulation and royalty leakage. This is the **thinnest vertical
+tier this KB has recorded**, and the reason is structural rather than accidental — see `intel/trends.md`.
+
+### The one running, self-hostable, permissive thing
+
+| Platform | Repo | Licence — byte-read | ★ | Last push | What it is |
+|---|---|---|---|---|---|
+| DDEX Workbench | [daddykev/ddex-workbench](https://github.com/daddykev/ddex-workbench) | MIT — 1,065 B / `01efc14b4701` | 20★ | 2026-11-21 | A deployable validation **service** with web UI and API for ERN 3.8.x / 4.2 / 4.3 — not a library |
+
+### Self-hostable, but copyleft — run it, query it, do not vendor it
+
+| Platform | Repo | Licence — byte-read | ★ | Last push | Constraint |
+|---|---|---|---|---|---|
+| MusicBrainz Server | [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | **GPL-2.0-or-later** — `COPYING.md` 16,805 B / `b0bcb5fc0e50` | 1,120★ | 2026-11-30 | The recording/artist identity database. Deploy as a separate service behind an API boundary |
+| AcoustID Server | [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | MIT — 1,057 B / `1235c998c9f8` | 93★ | 2026-12-01 | Fingerprint lookup service. MIT itself — but it is fed by `chromaprint`, which ships as **LGPL-2.1 as a whole** |
+
+### The label-side ledger — real, MIT, and a 0★ seedling
+
+| Platform | Repo | Licence — byte-read | ★ | Last push | Note |
+|---|---|---|---|---|---|
+| royalty-ledger | [nickbitzis/royalty-ledger](https://github.com/nickbitzis/royalty-ledger) | MIT — 1,067 B / `08d2a7833894` | 0★ | 2026-11-11 | Label/publisher royalty accounting: store + society report ingestion, ISRC and fuzzy matching. The only open artefact on the *receiving* side of the chain |
+
+**Honest reading:** 0★ and one author. This is not a platform to deploy for a client next quarter; it is
+a correctly-aimed starting point, and the ISRC-plus-fuzzy-matching core is exactly the component a
+leakage engagement needs. Treat adopting it the way the automotive KB treated `pyaaf2`: a cheap,
+visible open-source position in the precise market you are selling into.
+
+### ⛔ The commercial tier — name it, because the client is probably already talking to them
+
+| Vendor | What it holds | Why it cannot be forked |
+|---|---|---|
+| **Beatdapp** | Stream-fraud detection at DSP scale; the vendor Spotify is reported to work with | Proprietary. No source. Its moat is **access to per-stream logs**, not its algorithm |
+| **Pex** | Content identification and attribution at upload scale | Proprietary |
+| **Music Fights Fraud Alliance** | Cross-platform fraud intelligence sharing — Spotify, Amazon Music and SoundCloud reported as members | A **membership body**, not software. There is nothing to self-host |
+
+### 🔍 Verified negatives on this vertical — searched for and genuinely absent
+
+Each is written down because an informed gap is information and silence is not:
+
+- **There is no "Odoo for royalties."** No open-source, deployable, multi-tenant royalty-accounting
+  platform was found — nothing of the OpenMRS/Moodle/Odoo class. The largest candidate found anywhere in
+  the search was a 0★ single-author ledger.
+- **No self-hostable stream-fraud detection platform.** The only detection artefact that exists
+  (`Tianyi-2000/streaming-fraud-detection`) is a pipeline with **no licence** — see `agents/top.md`.
+- **No open implementation of the DSR side** of DDEX, so no vertical can close the loop between what a
+  distributor delivered and what it was paid for.
+- **No open artefact for the IFPI Streaming Integrity Initiative's "share fraud indicators" commitment**
+  (launched 2026-09-14, 27 signatories): the commitment exists, the interchange format does not.
+
+### The recommendation
+
+Do **not** propose displacing Beatdapp or Pex. Their advantage is custody of per-stream logs that a
+third party cannot obtain, so an open reimplementation would be structurally blind. Sell instead on the
+side where the *client* holds the evidence: their own delivered catalogue, their own DSR statements,
+their own contracts and splits. That is where `royalty-ledger`, the MIT ERN tier and
+`ddex-workbench` are load-bearing, and it is where the four recipes P179–P182 in `compose/patterns.md`
+are aimed.

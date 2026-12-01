@@ -6680,3 +6680,156 @@ they resurface:
 **This is the fourth plane in this KB with no primary-sourced damage or value figure.** The pattern holds:
 where the buyer is a production department rather than a regulated obligation, the quantified harm does not
 exist in a citable form — so lead with the per-unit price of editorial labour, never with a market size.
+
+## Pass 69 (2026-12-01) — artificial streaming & royalty leakage: **a controlled experiment that refines the fleet's own standing lesson about open source and published formats**
+
+### 1. The lesson this pass inherited, and why it was not good enough
+
+The fleet's automotive KB concluded at pass 19 that *"the published format is the moat, and only a format
+invites open source"*: the EU tachograph's `.DDD` file format — a freely published annex anyone can
+implement — produced 8 permissive repos, while jurisdictions that published only a **device register** or
+a **certificate gate** produced nothing deliverable.
+
+That lesson predicts open-source tooling wherever a free, published file format exists. **On this plane it
+predicted wrongly, and the counter-example is clean enough to be an experiment.**
+
+### 2. The experiment: one body, one licence, one XML family, opposite outcomes
+
+DDEX publishes both halves of the recorded-music data chain:
+
+- **ERN** (Electronic Release Notification) — the delivery message a label or distributor sends *out* to a DSP.
+- **DSR** (Digital Sales Reporting) — the usage/sales statement a DSP sends *back*, and the artefact
+  royalties are actually computed from.
+
+Both are governed by the **same free DDEX Implementation Licence** (free Evaluation Licence to start; a
+free Implementation Licence before production; membership is a *separate*, optional, paid tier at
+Charter/Full rates). Both specs sit on the **same public knowledge base**. Both are XML in the same
+family. Every variable the automotive lesson names is held constant. Measured on 2026-12-01:
+
+| | Who must **author** the file | Open-source tooling |
+|---|---|---|
+| **ERN** | thousands of labels and distributors | **5 repos, 4 MIT, 123★, every one pushed within 8 weeks** |
+| **DSR** | a handful of DSPs | **zero** — `total_count: 0` for `ddex dsr`, `digital sales reporting DDEX`, `DSR sales report music parser` |
+
+Not a phrasing artefact. The largest DDEX library's README was byte-read (21,069 B): `ddex-suite` is
+**ERN-only**, and DSR appears nowhere in its parser or builder surface.
+
+### 3. The refinement
+
+> **A published, freely-implementable format produces open-source tooling only where many independent
+> parties are obliged to AUTHOR it. A format you merely RECEIVE produces nothing — same publisher, same
+> licence, same format family.**
+
+The mechanism is **custody of the artefact**, not publication of the spec. A `.DDD` tachograph file sits
+in the hands of every one of hundreds of thousands of operators who each need to read their own; the
+population of independent holders is large, so volunteers build parsers. A DSR statement is authored by
+three to five DSPs and arrives as a given; the recipient has no authoring obligation, and — decisively —
+**the evidence that would prove fraud never leaves the DSP at all.** Per-stream logs with listener, IP,
+device and stop-position are held only by the platform. The one party able to detect manipulation is the
+only party holding the data, and it is under no duty to publish either the data or the method.
+
+This also predicts where the exception should appear, and the prediction holds: the single open artefact
+on the receiving side, `nickbitzis/royalty-ledger` (MIT, 1,067 B / `08d2a7833894`, 0★, pushed
+2026-11-11), exists precisely because a **label** holds its own ledger and must reconcile incoming store
+and society reports itself. Where custody returns to the many, the tooling reappears — at 0★, but it
+reappears.
+
+**Consequence for Globant, and it is the commercial point:** do not sell detection *at platform scale* —
+that market (Beatdapp, Pex) is defended by data custody no third party can replicate. Sell on the side
+where the client holds the evidence: their delivered catalogue, their DSR statements, their splits and
+contracts. See P179–P182.
+
+### 4. The agent tier, measured
+
+**One repo, and it has no licence.** `Tianyi-2000/streaming-fraud-detection` (0★, pushed 2026-11-06) is
+the only artefact on GitHub that detects artificial streaming from play events. Absence of a grant proved
+over 2 branches × 9 filenames, across the whole 18,529 B README, and with `pyproject.toml`, `setup.py`,
+`package.json` and `NOTICE` all 404 — the bidirectional check the automotive pass's README-grant finding
+made mandatory, run and returned negative.
+
+It is also, on inspection, good: two keyed Kafka stages because the two fraud shapes are only visible
+under different partition keys (asserted through a live broker in `tests/test_two_key_proof.py`, not
+claimed in prose), thresholds externalised to `config/thresholds.json`, 408 tests, and a review queue
+carrying the measured value *and* the threshold that fired so a human decides. Its stage-2 rule keys on
+the detail that gives the plane away: **≥60% of stops inside the 30–35 s band**, because ~30 s is where a
+play becomes billable, so an economically optimal bot stops at 31 s.
+
+### 5. Two licence findings and two instrument defects
+
+**`NOASSERTION` resolved to two different things inside one pass** — BSL-1.1 for `SeldonIO/alibi-detect`
+(2,555★; Additional Use Grant: non-profit educational use only; Change Date four years *per version*) and
+plain MIT for `devochkaskustikom/ddex-ern-382-mcp`. Third consecutive fleet pass to conclude the label is
+not usable even as a prior.
+
+**A new licence failure shape: the self-declared effective downgrade.** `acoustid/chromaprint`'s
+`LICENSE.md` (1,800 B / `489f6821aef5`) states its own code is MIT but that, because it bundles LGPL-2.1
+FFmpeg parts, **"as a whole, Chromaprint should be therefore considered to be licensed"** under LGPL-2.1.
+The file is neither absent, abbreviated nor composite — it is a working grant that *downgrades itself*.
+Prior shapes in this fleet were all about files that were missing or unreadable; this one is legible and
+still defeats a label-based check.
+
+**Instrument defect 1 — a 9-filename probe is not an absence proof.** It reported "no licence" for
+`metabrainz/musicbrainz-server`; `COPYING.md` returns 200 and carries GPL-2.0-or-later (16,805 B /
+`b0bcb5fc0e50`) with a BSD-2 carve-out for `root/static/lib/leaflet/`. Add `COPYING.md`, `COPYING.rst`,
+`LICENSE.rst` and `licenses/` to the list. (Consistent with the automotive composite-file rule: the
+operative grant is the one at the top, attached to the copyright holder.)
+
+**Instrument defect 2 — a title-line test under-reports MIT.** `acoustid/acoustid-server` has no "MIT
+License" title line; it opens with the copyright and goes straight to "Permission is hereby granted, free
+of charge…". Match title line **OR** body clause, plus holder, plus sha256.
+
+**Control bytes.** Apache-2.0 now shows **four** distinct byte-lengths across the fleet — 10,141
+(`graphstorm`), 11,356 (**byte-identical** across `dmlc/dgl` and `safe-graph/DGFraud`, `43070e2d4e53`),
+11,357 (`apache/kafka`), and 11,358 / `cfc7749b96f6` recorded by the automotive KB across five repos in
+two industries. Six MIT files here, six distinct hashes, all inside a 17-byte span.
+
+### 6. What the industry is doing, with source quality marked
+
+⚠️ **Every legal and commercial fact in this section is SECONDARY-GRADE.** `govinfo.gov`,
+`federalregister.gov` and `copyright.gov` **all three** returned `ENOTFOUND` through this session's
+proxy — the sixth consecutive fleet pass unable to read a primary regulatory text. `github.com` and
+`raw.githubusercontent.com` resolve normally, which is why every star, fork, push date and licence byte
+above is first-hand and everything below is not.
+
+- **US Copyright Office opened a public inquiry into music streaming fraud**, Docket **2026-6**, published
+  in the Federal Register **2026-10-07** (Vol. 91, No. 193, document 2026-20537), reportedly after a
+  request from Rep. Scott Fitzgerald (WI). Initial comments were originally due 2026-11-23; the Office
+  reportedly **extended** them on 2026-11-05 to **2026-12-18**, with reply comments to **2027-01-29**.
+  Sources conflict on the extended cut-off time (5:00 p.m. vs 11:59 p.m. ET). **The window is open as of
+  this pass** — 17 days out.
+- **IFPI Streaming Integrity Initiative**, launched **2026-09-14**: five voluntary commitments for
+  distributors — verify rights and identities, vet uploads for fraud and AI risk, investigate and ban
+  offenders, **share fraud indicators**, and keep anti-fraud systems updated. Reported **27** signatories
+  including Sony, Universal, Warner, CD Baby, Ditto, FUGA, The Orchard, AWAL. **DistroKid and TuneCore
+  were reported absent** from the launch list, as was any Indian company.
+- **Deezer** reported demonetising up to **85% of streams on fully-AI tracks** flagged as fraud
+  (2026-01-29), while putting AI tracks at only **1–3% of actual listening** — the two figures are
+  compatible and are routinely conflated.
+- **Spotify** charges labels/distributors per track on "flagrant artificial streaming" (effective
+  2024-04-01). Amount **unresolved**: ~$10/track in one source, €10 monthly in another. Separately, a
+  track needs **1,000 streams in a rolling 12 months** to earn recorded royalties — a different rule, and
+  conflated constantly.
+- **The ~$2bn/year industry loss figure is NOT citable.** It appears only in blogs attributing it to
+  IFPI/Beatdapp; no primary source was reachable.
+
+### 7. Informed gaps on this plane (pass 69)
+
+- **No primary regulatory text was read.** Three gov hosts unreachable (above).
+- **CNM's France figure is OLD, not 2026.** The widely-cited "1–3% of streams are fraudulent" rests on
+  **2021** data (Spotify, Deezer, Qobuz), with Amazon Music, YouTube and Apple Music declining to supply
+  data — so the CNM itself framed it as a floor. No 2026 CNM report was located. Anyone quoting it as a
+  current figure is quoting a five-year-old floor.
+- **Michael Smith case status conflicts**: guilty plea reported 2026-03-19 (~$8m, hundreds of thousands
+  of AI tracks, billions of bot streams); one source says sentenced to 18 months, another says sentencing
+  was *scheduled* for 2026-07-29. Not resolved here.
+- **Denmark's first-instance sentence conflicts**: 18 months (MBW and others) vs 3 months (Digital Music
+  News) for the March 2024 verdict; the February 2025 appeal outcome (24 months) is consistent across
+  sources.
+- **No 2026 Korean statute or enforcement campaign on 사재기 located**, despite searching — only the 2024
+  indictment and the 2025 sentence.
+- **China: nothing found.** No fraud or royalty-integrity instrument located. Searched, empty.
+- **No streaming-fraud instrument located for Brazil, Mexico, Argentina, Colombia, India, Australia or
+  ASEAN.** India's position is explicit in a secondary source: **streaming fraud is not a category in
+  Indian law.**
+- **The MelOn claim that ~20 of the top 100 chart positions are fraudulent is single-outlet and
+  unverified.** Recorded as a claim, not a number.

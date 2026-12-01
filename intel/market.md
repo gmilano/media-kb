@@ -92,6 +92,49 @@ dual-stack operation and signalling — which no vendor sizes at all.
 
 ### North America
 
+#### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in North America: **the only region with an open government proceeding, and it closes in 17 days**
+
+⚠️ Every legal fact in this block is **secondary-grade**: `govinfo.gov`, `federalregister.gov` and
+`copyright.gov` all returned `ENOTFOUND` through this session's proxy. Dates below are as reported by
+trade press and practitioner blogs, not read from the register.
+
+**The dated fact that makes this region actionable now.** The US Copyright Office opened a notice of
+inquiry on **music streaming fraud**, Docket **2026-6**, published **2026-10-07** (Fed. Reg. Vol. 91,
+No. 193, doc. 2026-20537), reportedly prompted by a request from Rep. Scott Fitzgerald (WI). Initial
+comments were due 2026-11-23; the Office reportedly extended them on 2026-11-05 to **2026-12-18**, with
+reply comments to **2027-01-29**. Sources disagree on the extended hour (5:00 p.m. vs 11:59 p.m. ET).
+Reported to ask ten questions. **This is the only window in any region where a client can put its own
+measured evidence in front of a regulator before the rules are written**, and it shuts within a month.
+
+**Enforcement precedent.** The Michael Smith prosecution — reportedly ~$8m in royalties drawn via
+hundreds of thousands of AI-generated tracks streamed billions of times by bots — is the first US
+criminal case of its kind; a guilty plea is reported for **2026-03-19**. ⚠️ Status conflicts: one source
+reports an 18-month sentence, another that sentencing was only *scheduled* for 2026-07-29. Unresolved.
+
+**The commercial facts.** Spotify charges labels and distributors **per track** where "flagrant
+artificial streaming" is detected (effective 2024-04-01; amount unresolved — ~$10/track vs €10 monthly
+across sources), and separately requires **1,000 streams in a rolling 12 months** before a track earns
+recorded royalties. Distributors pass both through to artists. Detection at platform scale belongs to
+**Beatdapp** and **Pex** (both proprietary), and **Spotify, Amazon Music and SoundCloud** are reported
+members of the **Music Fights Fraud Alliance** — a membership body, not software.
+
+**Opportunity — North America.**
+1. **The filing pack, and it is time-boxed.** For a label, distributor or rights body: assemble a
+   measured submission to Docket 2026-6 from the client's *own* DSR statements before 2026-12-18 —
+   matched-vs-unmatched rates, deduction lines, per-track charge incidence. The evidence is already in the
+   client's possession; nobody has to be persuaded to share it. Highest-visibility, lowest-build item on
+   this plane.
+2. **DSR reconciliation, because the open tooling does not exist.** `total_count: 0` for every DSR query
+   run this pass. A US distributor cannot currently answer "which of the tracks I delivered did I get
+   paid for, and what was deducted" with any open component. Build it on the MIT ERN tier
+   (`ddex-suite`) plus `nickbitzis/royalty-ledger` — see P179.
+3. **Adopt and re-license the one real detector.** `Tianyi-2000/streaming-fraud-detection` is
+   US-authored, substantive, and has **no licence**. Ask for MIT. See P180.
+
+**What NOT to sell here:** platform-scale detection. Beatdapp's moat is custody of per-stream logs, not
+its model; an open reimplementation is structurally blind to the data that matters.
+
+
 #### Pass 68 (2026-12-01) — the edit bay in North America
 
 **The regional asymmetry, stated plainly: this plane has no North-America-specific open-source community,
@@ -2152,6 +2195,58 @@ tooling adoption by North American broadcasters.**
   naming it is now out of date; the substitution is SeaweedFS (Apache-2.0, 36,310★).
 
 ### EMEA
+
+#### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in EMEA: **the only region with a criminal conviction on the books, and the most-quoted number in the plane is five years old**
+
+⚠️ Secondary-grade throughout: three government hosts unreachable this pass (see `intel/trends.md`).
+
+**The precedent, and it is custodial.** A Danish man was convicted in **March 2024** of data fraud and
+copyright infringement for using bots to inflate play counts on **689 tracks** across Apple Music,
+Spotify and YouSee Musik — described by the Danish Rights Alliance as the first streaming-fraud case
+considered by Danish courts. On appeal in **February 2025** the Western High Court **raised the sentence
+to 24 months**, having found more extensive fraud than first proven, and reportedly confiscated
+**DKK 3.5m** and fined the company **DKK 300,000**. ⚠️ The first-instance sentence is reported as both
+18 months and 3 months across sources; the appeal outcome is consistent.
+
+**The number everyone quotes, correctly dated.** France's CNM finding that **1–3% of streams are
+fraudulent** rests on **2021** data from Spotify, Deezer and Qobuz — **not 2026**. Amazon Music, YouTube
+and Apple Music declined to supply data, and the CNM explicitly framed its figure as counting only
+fraud *the platforms already detected and stripped out*, i.e. a floor. **No 2026 CNM report was
+located.** Treat any current-sounding citation of "1–3%" as a five-year-old floor.
+
+**The platform move, and it is a French one.** **Deezer** reported demonetising up to **85% of streams
+on fully-AI tracks** flagged as fraudulent (**2026-01-29**), while separately putting AI tracks at
+**1–3% of actual listening**. Those two numbers are compatible and are constantly conflated: 85% of a
+1–3% sliver.
+
+**The industry instrument is EMEA-headquartered.** The **IFPI Streaming Integrity Initiative** launched
+**2026-09-14**: five voluntary commitments for distributors — verify rights and identities, vet uploads
+for fraud and AI risk, investigate and ban offenders, **share fraud indicators**, update anti-fraud
+systems. Reported **27** signatories (Sony, Universal, Warner, CD Baby, Ditto, FUGA, The Orchard, AWAL);
+**DistroKid and TuneCore reported absent**. It is voluntary, and it has **no reference implementation** —
+notably for the indicator-sharing commitment, which needs an interchange format that does not exist.
+
+**Regulatory backdrop:** the EU AI Act is being simplified — the European Parliament reportedly adopted
+its position on the AI Act Omnibus by **569 to 45** — and EBU held an AI Forum in Brussels on
+**2026-03-25**. Neither is fraud-specific; recorded so the plane is not confused with AI-content policy.
+
+**Opportunity — EMEA.**
+1. **Evidence-grade pipelines, because a court has already accepted this evidence.** Denmark is the one
+   jurisdiction where a streaming-fraud case has survived appeal, and the charge included **data fraud** —
+   so the artefact that matters is a tamper-evident, reproducible record. This is where `ddex-suite`'s
+   **DB-C14N/1.0 byte-identical output** and **"never invent data"** rule become a legal feature rather
+   than an engineering nicety. See P179.
+2. **Build the indicator-sharing format the IFPI commitment assumes.** 27 signatories committed to share
+   fraud indicators; there is no open schema to share them in. A permissive schema plus a reference
+   validator (the `ddex-workbench` pattern, MIT) is a small build with an unusually well-identified
+   buyer set.
+3. **The distributor-side vetting duty is now a product requirement for 27 companies** and most have no
+   tooling for it. Upload-time identity and duplicate-recording checks: `chromaprint` (as a separate
+   LGPL-2.1 service) + `acoustid-server` (MIT) + `musicbrainz-server` (GPL, queried not vendored).
+
+**Declared gap:** no EMEA instrument beyond Denmark's case and France's old study was located — nothing
+for Germany, Spain, Italy, the Nordics beyond Denmark, or the UK.
+
 
 #### Pass 68 (2026-12-01) — the edit bay in EMEA
 
@@ -4509,6 +4604,62 @@ spelling), not as a security tool.
 
 ### APAC
 
+#### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in APAC: **the region where the charge is computer interference rather than copyright, and that changes what evidence is worth collecting**
+
+⚠️ Secondary-grade throughout; no primary text reachable this pass.
+
+**Korea — 사재기 (*sajaegi*), and the legal theory is the finding.** Prosecutors indicted a former agency
+CEO and **11 others** in 2024 over the inflation of **15 songs**, reportedly using **over 500 virtual
+PCs**, bought IP addresses, and personal information illegally obtained from **1,627 individuals**. The
+charge was **obstruction of business by computer interference** — not copyright infringement. In
+**February 2025** the former CEO of trot singer Young Tak's agency was sentenced to **8 months**
+imprisonment, the court describing chart manipulation as a serious distortion of fair music
+distribution; reporting notes the operation **circumvented the platforms' own abnormal-streaming
+detection**.
+
+**Why the charge theory matters commercially.** If the offence is interference with a computer system
+rather than infringement of a work, the probative evidence is **account-provisioning and device
+evidence** — virtual machine fingerprints, IP procurement, identity reuse across accounts — and not
+stream counts or ISRC matching. An engagement scoped as "royalty analytics" collects the wrong artefact
+for a Korean case. This is a different build from the EMEA and NA ones, and it is the reason this plane
+cannot be sold as one global product.
+
+**The AI-music vacuum alongside it.** A Korea Times report (2026-09-21) describes an AI-assisted song
+reaching Melon's Top 100 with no rule covering it, and states that **KOMCA withdrew its AI rules on
+2026-08-25 and cancelled registrations made in the interim**. ⚠️ A single investigative outlet claims
+roughly **20 of MelOn's top 100** positions are fraud-driven — recorded as an unverified claim, not a
+number.
+
+**Japan — litigation, not fraud rules.** The RIAJ is reported to have filed multiple lawsuits against AI
+music generators, and a Copyright Act revision reportedly adds a **public-play payment right** for
+performers and record companies (cafés, shops, hotels, gyms), with one source saying it extends to
+deepfakes on streaming platforms. No streaming-fraud instrument located.
+
+**India — the gap is explicit, not inferred.** A secondary source states plainly that **streaming fraud
+is not a category in Indian law**, and that **no Indian distributor, label or trade body signed the IFPI
+Streaming Integrity Initiative**. For a region with this much catalogue volume, that is a stated
+absence rather than a silence.
+
+**China — searched, empty.** No fraud or royalty-integrity instrument was located. One weak source only
+notes that AI-music rules remain nascent. Recorded as a gap.
+
+**Opportunity — APAC.**
+1. **The Korean evidence pack, scoped to the actual charge.** Account-provisioning and device-reuse
+   analysis, built on a graph (`awslabs/graphstorm`, Apache-2.0 — the only live graph library on this
+   plane) rather than per-account thresholds, because identity reuse across 1,627 people is a graph fact.
+   See P181.
+2. **Duplicate-recording detection at upload for catalogue-heavy markets** (India, Indonesia): the
+   fingerprint stack (`chromaprint` as a separate LGPL service, `acoustid-server` MIT) answers "are these
+   40,000 uploads one recording" — which is the AI-flood shape Deezer is responding to, and nobody in the
+   region has tooling for it.
+3. **Scope by country, never by region.** Four jurisdictions here have four unrelated postures: a
+   criminal-interference precedent (Korea), civil litigation plus a new public-play right (Japan), an
+   explicit legal void (India), and nothing located (China).
+
+**Declared gaps:** no instrument located for Australia, ASEAN as a bloc, Taiwan or Singapore; no 2026
+Korean statute or enforcement campaign found despite direct search.
+
+
 #### Pass 68 (2026-12-01) — the edit bay in APAC
 
 **This is the one region where the plane has a genuine, locatable industrial base**, and the only region
@@ -6823,6 +6974,56 @@ no APAC media-sector ISAC equivalent to ME-ISAC was identified.
   is origin-neutral; the localisation work is the regional asset worth building and keeping.
 
 ### LATAM
+
+#### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in LATAM: **no fraud enforcement was found, and that is not the leak — the leak is money that never matches**
+
+⚠️ Secondary-grade throughout. Most of what follows comes from a distributor's practitioner blog, the
+weakest source class in this pass; treated as orientation, not as citable law.
+
+**The declared negative first.** **No streaming-fraud enforcement action, prosecution or regulatory
+instrument was located for Brazil, Mexico, Argentina, Colombia or Chile.** Searched directly. That is an
+informed gap, and it is also a finding: the region's royalty loss, as far as this pass can see, is **not
+bot-shaped**. It is **matching-shaped** — money that arrives and cannot be attributed.
+
+**Brazil's structure, which is where the recoverable money sits.** ECAD is the central collection office,
+and its mechanics are unusually specific about deadlines:
+
+- **Article 47, revised 2025-12-10**: responsibility for later submission of **omitted or inaccurate
+  audio-streaming information** sits with the platform, and the maximum receipt period is **three years
+  from the distribution of the report to be corrected**.
+- **Audio and video streaming distributions run in February, May, August and November** — four dated
+  windows a year, so a correction either lands in a window or waits a quarter.
+- **Retained credits**: where a reported use cannot be matched to a registered work, recording or rights
+  holder, ECAD **holds** the credit; the claim window is reported as **five years**, after which
+  unidentified money is redistributed within its original category. Listed causes are missing or
+  inconsistent registrations, conflicting ownership data, and gaps in work/recording data.
+- **Senate Bill 153/2026** would redirect credits still unidentified at the end of the statutory period
+  to cultural and educational organisations — i.e. **it would close the recovery window permanently**.
+  ⚠️ Status beyond filing not confirmed.
+- **Radio and TV**: a recording's share is paid only when ECAD can **match its ISRC**, and a
+  distributor-issued ISRC counts only if the distributor is on an **approved list**. A code from an
+  unapproved distributor collects nothing.
+
+**Why this is the most tractable opportunity in the plane.** Everywhere else on this plane the evidence
+is held by the platform and the client cannot reach it. Here the client holds everything that matters —
+its own registrations, its own ISRCs, its own catalogue — and the counterparty **publishes dated
+deadlines**. There is a definite sum, a named holder, and a clock.
+
+**Opportunity — LATAM.**
+1. **The retained-credits recovery agent.** Reconcile the client's catalogue against ECAD retained
+   credits, rank by expiry proximity against the five-year window, and emit an **exception report with
+   deadlines**, not a dashboard. ISRC-plus-fuzzy matching is already MIT
+   (`nickbitzis/royalty-ledger`). See P182.
+2. **The ISRC admissibility pre-check** — a one-week build with a binary answer: is every ISRC in the
+   catalogue issued by a distributor on ECAD's approved list? A failure here means a recording collects
+   **nothing** from radio/TV, silently, and no tooling checks it.
+3. **A correction-window calendar** keyed to the February/May/August/November distributions and the
+   three-year Article 47 limit, so a correction is filed in a window rather than discovered after it.
+
+**Honest caveat on sourcing:** the ECAD mechanics above rest largely on one distributor's blog. Before
+any of this is quoted to a client, the figures need checking against ECAD's own regulation and published
+calendar — which this session could not reach.
+
 
 #### Pass 68 (2026-12-01) — the edit bay in LATAM
 

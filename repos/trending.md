@@ -10,6 +10,112 @@ updated: 2026-12-01
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-01 — pass 69: the royalty-evidence infrastructure tier (**a controlled experiment: one standards body, one free licence, one XML family — and tooling exists for the half you author, zero for the half you receive**)
+
+Infrastructure and platform tier for the artificial-streaming / royalty-leakage plane. All stars, forks
+and push dates first-hand from the GitHub `search/repositories` API on **2026-12-01**; every licence
+below **byte-read** with a sha256 prefix, never taken from the API label.
+
+### The finding, stated as the experiment it is
+
+DDEX publishes both halves of the recorded-music data chain under the **same free Implementation
+Licence**, with the spec text on a **public** knowledge base and no membership required to implement
+(membership is a separate, optional, paid tier). Same body, same licence, same XML family. The two
+halves differ in exactly one respect: **who has to author the file.**
+
+| DDEX half | Who authors it | Who merely receives it | Open-source tooling found |
+|---|---|---|---|
+| **ERN** — release delivery | thousands of labels & distributors | the DSPs | **5 repos, 4 of them MIT, 123★, all pushed within 8 weeks** |
+| **DSR** — sales/usage reporting | a handful of DSPs | every label & distributor | **zero** |
+
+`total_count: 0` for `ddex dsr`, `digital sales reporting DDEX`, **and** `DSR sales report music parser`.
+Not a phrasing artefact: the largest DDEX library's own README was byte-read (21,069 B) and it is
+**ERN-only** — parser reads ERN 3.8.1 / 3.8.2 / 4.2 / 4.3, builder writes ERN 3.8.2 / 4.2 / 4.3, and
+DSR appears nowhere in it.
+
+### Tier 1 — the ERN tooling that exists, and it is permissive and alive
+
+| Repo | Licence — byte-read | ★ | Forks | Last push | Note |
+|---|---|---|---|---|---|
+| [daddykev/ddex-suite](https://github.com/daddykev/ddex-suite) | MIT — 1,073 B / `d0938c7085e6` | 72★ | — | 2026-11-27 | Rust core; napi-rs + PyO3 + wasm bindings; **DB-C14N/1.0 canonical output** |
+| [miqwit/dedex](https://github.com/miqwit/dedex) | MIT — 1,062 B / `d5b8a6df09bd` | 30★ | — | 2026-11-02 | Generic ERN parser → typed classes |
+| [daddykev/ddex-workbench](https://github.com/daddykev/ddex-workbench) | MIT — 1,065 B / `01efc14b4701` | 20★ | — | 2026-11-21 | Validation platform + API, ERN 3.8.x / 4.2 / 4.3 |
+| [msmenzyk/mtl-ddex-vscode-helper](https://github.com/msmenzyk/mtl-ddex-vscode-helper) | MIT — 1,072 B / `ad638e80b8f7` | 1★ | — | 2026-10-29 | Live XSD validation for ERN, MWDR, **MLC** |
+| [devochkaskustikom/ddex-ern-382-mcp](https://github.com/devochkaskustikom/ddex-ern-382-mcp) | MIT — 1,310 B / `bb22ca9c3183` | 0★ | — | 2026-10-07 | MCP server (API label was `NOASSERTION`) |
+
+**Two properties of `ddex-suite` are worth more than its star count to anyone building a royalty-dispute
+trail**, and both were read out of its README rather than inferred: output is canonicalised under a
+custom **DB-C14N/1.0** spec so the *same request yields byte-identical output* on the same crate version
+(the builder reads no clock, no random source, and no unordered iteration on the build path, enforced by
+clippy lints); and its guiding rule is **"never invent data"** — absent values stay empty, and a build
+missing a standard-required value **fails with an error naming the field**. Determinism plus
+refuse-to-guess is precisely the property an evidence artefact needs, and it is rare enough to be the
+reason to pick this library.
+
+### Tier 2 — the detection substrate: permissive, large, and completely generic
+
+Nothing here knows what a stream is. That is the point: the substrate is solved and free, and the
+domain layer on top of it is what is missing.
+
+| Repo | Licence — byte-read | ★ | Forks | Last push | Health |
+|---|---|---|---|---|---|
+| [apache/kafka](https://github.com/apache/kafka) | Apache-2.0 — 11,357 B / `58d1e17ffe51` | 34,395★ | 16,530 | 2026-12-01 | alive |
+| [dmlc/dgl](https://github.com/dmlc/dgl) | Apache-2.0 — 11,356 B / `43070e2d4e53` | 14,304★ | 3,056 | 2025-07-31 | ⚠️ 16 months |
+| [yzhao062/pyod](https://github.com/yzhao062/pyod) | BSD-2-Clause — 1,312 B / `53ce608e3730` | 10,111★ | 1,523 | 2026-11-22 | alive |
+| [online-ml/river](https://github.com/online-ml/river) | BSD-3-Clause — 1,527 B / `75ebea03ceb0` | 6,163★ | 849 | 2026-11-30 | alive — **online learning, the right shape for a play stream** |
+| [salesforce/Merlion](https://github.com/salesforce/Merlion) | BSD-3-Clause — 1,481 B / `d9d01e877963` | 4,486★ | 357 | 2026-03-11 | slowing |
+| [pygod-team/pygod](https://github.com/pygod-team/pygod) | BSD-2-Clause — 1,319 B / `51e773bca092` | 1,501★ | 137 | 2024-11-14 | ⚠️ dormant 2 years |
+| [arundo/adtk](https://github.com/arundo/adtk) | **MPL-2.0** — 16,724 B / `4b89d4518bd1` | 1,215★ | 164 | 2024-08-01 | ⚠️ dormant; weak-copyleft, file-level |
+| [safe-graph/DGFraud](https://github.com/safe-graph/DGFraud) | Apache-2.0 — 11,356 B / `43070e2d4e53` | 766★ | 167 | 2022-04-20 | 🪦 dead 4.5 years |
+| [awslabs/graphstorm](https://github.com/awslabs/graphstorm) | Apache-2.0 — 10,141 B / `c8858a5a7644` | 461★ | 76 | 2026-11-24 | alive — billion-scale graphs |
+
+**The coordinated-ring half of this plane is the dormant half.** Per-key counting finds high-volume
+bots; only a graph finds 900 accounts that each played one track once. And of the four graph libraries
+here, `DGFraud` has been dead 4½ years, `pygod` dormant two, `dgl` 16 months — only `graphstorm`
+(461★, Apache-2.0) is alive. Plan the ring detector on `graphstorm`, or own the maintenance.
+
+### Tier 3 — identity and catalogue: what lets you say two uploads are the same recording
+
+| Repo | Licence — byte-read | ★ | Forks | Last push | Licence reality |
+|---|---|---|---|---|---|
+| [beetbox/beets](https://github.com/beetbox/beets) | MIT — 1,079 B / `c11646f038fb` | 16,008★ | 2,220 | 2026-11-28 | clean |
+| [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | **effectively LGPL-2.1** — 1,800 B / `489f6821aef5` | 1,439★ | 180 | 2026-10-15 | ⚠️ see below |
+| [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) | **GPL-2.0-or-later** + BSD-2 carve-out — `COPYING.md` 16,805 B / `b0bcb5fc0e50` | 1,120★ | 350 | 2026-11-30 | ⚠️ copyleft server |
+| [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | MIT — 1,057 B / `1235c998c9f8` | 93★ | 24 | 2026-12-01 | clean |
+
+⚠️ **`chromaprint` is a new licence shape for this KB, and the API label hides it.** The file does not
+fail by being absent, abbreviated or composite — it is a *self-declared effective downgrade*: "Chromaprint's
+own source code is licensed under the MIT license, but we include some parts of the FFmpeg library, which
+is licensed under the LGPL 2.1 license. As a whole, Chromaprint should be therefore considered to be
+licensed" under LGPL-2.1. **What you ship is LGPL-2.1, whatever the metadata says.** Link it
+dynamically and keep it out of a static proprietary binary. Audio fingerprinting is how you prove that
+40,000 uploads are one recording, so this matters on exactly the artefact a fraud case needs.
+
+### 🔬 Control bytes — the running cross-industry series, extended
+
+- **Apache-2.0 now has four distinct byte-lengths in this fleet**: 10,141 (`graphstorm`), **11,356 —
+  byte-identical between `dmlc/dgl` and `safe-graph/DGFraud`, same `43070e2d4e53`**, 11,357
+  (`apache/kafka`), and 11,358 / `cfc7749b96f6` recorded by the automotive KB across five repos in two
+  industries. One SPDX label, four files.
+- **Six MIT files, six distinct hashes, all within 17 bytes** (1,057 / 1,062 / 1,065 / 1,067 / 1,072 /
+  1,073 / 1,079 B): they differ only in holder and year. **Neither the label nor the byte count
+  identifies a grant** — the third fleet pass to reach that conclusion independently.
+- **BSD-2 vs BSD-3 separate cleanly by size**: 1,312–1,319 B for BSD-2 (`pyod`, `pygod`), 1,481–1,527 B
+  for BSD-3 (`Merlion`, `river`).
+
+### 🛠️ Two defects in this pass's own instrument, recorded so they are not paid twice
+
+1. **A 9-filename licence probe is not an absence proof — it missed `COPYING.md`.** The probe reported
+   "NO LICENSE FILE" for `metabrainz/musicbrainz-server`; `COPYING.md` returns **200** and holds
+   GPL-2.0-or-later (16,805 B / `b0bcb5fc0e50`), with a BSD-2 carve-out named for
+   `root/static/lib/leaflet/`. **Add `COPYING.md`, `COPYING.rst`, `LICENSE.rst` and `licenses/` to the
+   name list.** Consistent with the automotive pass's composite-file rule, the operative grant is the
+   one at the top attached to the copyright holder, not the longest body in the file.
+2. **A title-line test alone under-reports MIT.** `acoustid/acoustid-server` has **no** "MIT License"
+   title line — it opens with the copyright line and goes straight into "Permission is hereby granted,
+   free of charge…". Title-line matching returned `<none>`; the **body clause** establishes it.
+   Match on title line **OR** body clause, plus holder, plus sha256.
+
 ## 2026-12-01 — pass 68: the edit-bay infrastructure tier (**the apps and the agents all shipped this week; the bridge between them has been dormant for two years**)
 
 Infrastructure side of the edit bay. Every figure from GitHub `search/repositories` on **2026-12-01**;

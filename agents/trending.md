@@ -9,6 +9,83 @@ updated: 2026-12-01
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-01 — pass 69: artificial streaming & royalty leakage (**the agent tier on this plane is one repo with no licence — and a controlled test inside a single standards family explains why it is the only one**)
+
+Plane chosen by word-boundaried grep of ~75 terms across all eight files **before any web call**.
+Virgin by census: `sajaegi` 0, `chart manipulation` 0, `CNM` 0, `fake stream` 0, `royalty leakage` 0,
+`pro rata` 0, `user-centric` 0, `payola` 0, `click farm` 0, `stream farm` 0, `1000 stream` 0,
+`streaming fraud` 0, `PyOD` 0, `pygod` 0, `graph fraud` 0.
+**Declared NOT virgin, and therefore not resold here:** `fraud` 58 hits — every one of them *ad*-fraud
+from the pass-34 and pass-51 supply-chain planes, a different artefact with a different buyer — plus
+`bot` 51, `DDEX` 159, `royalty` 180, `ISRC` 57, `Spotify` 32, `watermark` 71, `piracy` 59.
+
+### The whole agent tier, and it is one row
+
+**One row, because one is what exists.** Three independent query phrasings were run against the GitHub
+search API; this is the only artefact on the plane that detects artificial streaming from play events.
+
+| Agent / pipeline | Repo | Licence — byte-read | ★ | Last push |
+|---|---|---|---|---|
+| Two-keyed artificial-streaming detector over a play-event stream | [Tianyi-2000/streaming-fraud-detection](https://github.com/Tianyi-2000/streaming-fraud-detection) | ⛔ **NONE — absence proved** | 0★ | 2026-11-06 |
+
+**The absence is proved, not assumed** — and this KB now checks it in both directions, because pass 19
+of the fleet's automotive KB found a 94★ flagship with no LICENSE file that carried a full MIT grant in
+its README. Checked here: no LICENSE across **2 branches × 9 filenames**; no grant anywhere in the
+**18,529 B** README (`licen`, `copyright`, `permission is hereby`, `all rights reserved`,
+`without warranty` all searched); and `pyproject.toml`, `setup.py`, `package.json` and `NOTICE` all
+return **404**. There is no grant. It cannot go in a deliverable.
+
+**And it deserves to be adoptable, which is what makes this the sharpest ask on the plane.** It is not a
+notebook. Two keyed Kafka consumer stages, because the two fraud shapes are only visible under
+different partition keys — and `tests/test_two_key_proof.py` asserts that through a live broker rather
+than claiming it in prose. Stage 1 keys on `listener_id` and flags >300 plays in a rolling 24-hour
+event-time window; Stage 2 keys on `track_id` and flags a track-hour with ≥200 unique listeners,
+≤1.1 plays per listener, and ≥60% of stops **inside the 30–35 s band** — i.e. bots that stop just past
+the royalty line. Thresholds live in `config/thresholds.json`, not in code. Every flag lands in a review
+queue carrying the measured numbers *and* the threshold that fired, so a human analyst decides. 408
+tests; catalogue seeded from real MusicBrainz recording and artist IDs; a seeded generator that is
+byte-identical for a given seed. On its shipped 45,473-event stream: 8 accounts flagged (peaks 620–638
+plays/24 h), **0 of 400 normal listeners flagged**, one track-window flagged at 901 unique listeners ×
+exactly 1.00 plays with 92% of stops in the 30–35 s band, and 0 dropped / 0 duplicated / 0 key
+mismatches.
+
+⚠️ **A second trap inside it, and it is a licence trap one layer down.** Its `docker-compose.yml`
+stands the broker up on **Redpanda**, whose licence is **not at the repository root** — absence proved
+over 2 branches × 9 names — but at `licenses/bsl.md` on branch `dev` (3,406 B): **Business Source
+License**, Licensor Redpanda Data, Inc., Change Date four years, and an Additional Use Grant that
+specifically **withholds use of the work for a "Streaming or Queuing Service"**. Redpanda is
+Kafka-API-compatible, so the fix is a one-line swap to `apache/kafka` (Apache-2.0, byte-read
+**11,357 B / `58d1e17ffe51`**, pushed 2026-12-01). **Adopt the pipeline, re-license it, and change the
+broker** — that is the cheapest open-source position on this plane.
+
+### ⛔ The trap that would otherwise be picked first
+
+| Repo | ★ | API label | What the bytes actually say |
+|---|---|---|---|
+| [SeldonIO/alibi-detect](https://github.com/SeldonIO/alibi-detect) | 2,555★ | `NOASSERTION` | **Business Source License 1.1 — explicitly "not an Open Source license"** |
+
+4,433 B / `2ba0eaa86c54`. Licensor **Seldon Technologies Limited**; Licensed Work © January 2024;
+**Additional Use Grant: non-profit educational institutions only**, and expressly not for
+"incorporating or including the Licensed Work into any models, products or services sold, licensed,
+marketed, or offered for sale to third-parties"; **Change Date: four years from each version's release
+date** (so it varies per version); Change License Apache-2.0. It is the drift- and outlier-detection
+library an engineer reaches for by reflex. It cannot ship in a client deliverable.
+
+🔁 **`NOASSERTION` gave two different answers in this one pass**, which is the third consecutive fleet
+pass to record it: BSL-1.1 for `alibi-detect`, and plain **MIT** (1,310 B / `bb22ca9c3183`) for
+`devochkaskustikom/ddex-ern-382-mcp`. The automotive pass concluded the label "is not even
+inconsistently wrong in a usable direction." Confirmed again. It is not a prior.
+
+### The one agentic artefact that does exist on the adjacent metadata layer
+
+| Agent | Repo | Licence — byte-read | ★ | Last push |
+|---|---|---|---|---|
+| MCP server: DDEX ERN 3.8.2 knowledge + offline XML validation | [devochkaskustikom/ddex-ern-382-mcp](https://github.com/devochkaskustikom/ddex-ern-382-mcp) | MIT — 1,310 B / `bb22ca9c3183` | 0★ | 2026-10-07 |
+
+An MCP server over the *delivery* format. Note what it is not: there is no MCP server, and no agent of
+any kind, over the **sales/usage report** that royalties are actually computed from. That asymmetry is
+this pass's central finding and is set out in `intel/trends.md`.
+
 ## 2026-12-01 — pass 68: the edit bay (**the agent layer is finally not empty — 100,835★ of it — and not one repo in it speaks the interchange format this KB has recommended for five passes**)
 
 Plane chosen by word-boundaried grep of ~75 terms across all eight files **before any web call**. The

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2193,6 +2193,38 @@ tooling adoption by North American broadcasters.**
 - **Licence trap specific to this region's search results:** the first-page answer for "object storage" is
   **MinIO** — 61,270★, AGPL-3.0 and **archived since a 2026-04-24 push**. Any NA reference architecture
   naming it is now out of date; the substitution is SeaweedFS (Apache-2.0, 36,310★).
+
+### Pass 70 (2026-12-02) — the recommender & feed-governance layer in North America
+
+**The regulatory position, stated plainly: there is no federal recommender-transparency duty.** The live
+instruments are **state-level and about minors**, and they regulate *personalisation itself*, not
+disclosure about it.†
+
+- **New York SAFE for Kids Act.** Final Attorney-General rules published **2026-07-28**; the Act takes
+  effect **2027-01-25**; AG enforcement is authorised only **after 2027-07-24**. The scope test is
+  mechanical and therefore buildable: a platform is in scope where, over a six-month period, monthly
+  active users spent **20% or more of their time** in the platform's addictive feeds. **Content returned
+  in response to a specific search, and posts from accounts the user chose to follow, are excluded from
+  the definition.**†
+- **California SB 976** (Protecting Our Kids from Social Media Addiction Act). Verified parental consent
+  is required before a minor is shown a personalised feed, with parental controls to limit it. A federal
+  judge **declined to enjoin the personalised-feed provisions** while TikTok, Meta and YouTube pursue
+  their Ninth Circuit appeals, so **the feed provisions are enforceable now**. Enforcement is by the
+  Attorney General only — **no private right of action**. Proposed age-determination and
+  parental-consent rules issued **2026-05-14**, comments closed **2026-06-30**.†
+
+**The opportunity, and note that it is not an audit.** Because the duty is about *who gets personalised
+ranking*, the compliance artefact is a **switch plus a record**: a non-profiling ranking path, an age
+signal, parental-consent state, and an immutable evidence log keyed to the 20%-of-time scope test. The
+NY exclusions make the non-profiling path cheap to build — **a reverse-chronological feed over followed
+accounts is, by the statute's own definition, outside the regulated category.** This is recipe **P52**.
+
+**What is absent, and it is the whole opportunity:** no open-source implementation of an age-gated feed
+switch, of the 20%-of-time scope calculation, or of a consent-state evidence log was located. The
+engine tier is permissive and abundant (`x-algorithm` Apache-2.0 34,478★; `recommenders-team/recommenders`
+MIT 22,023★), so **the ranking is not the work — the evidence is.**
+
+**Declared gap:** no open tooling found for any US state feed statute. Searched and empty.
 
 ### EMEA
 
@@ -4602,6 +4634,49 @@ spelling), not as a security tool.
   evidence assembly is the billable work. The Open Preservation Foundation, steward of OpenFixity, is itself
   EMEA-based, which makes contribution a credible route to reference status.
 
+### Pass 70 (2026-12-02) — the recommender & feed-governance layer in EMEA
+
+**This is the richest region on the plane and the only one with a live, audited duty — and the open
+offer splits in two along a single variable: accreditation.**
+
+- **DSA Article 27** — providers must disclose the **main parameters** of their recommender systems
+  *and their weighting*; where weights vary, describing the weighting *method* suffices.
+  **Article 27(3)** requires **direct and easily accessible settings** where more than one recommender
+  option exists.†
+- **DSA Article 38** — VLOPs and VLOSEs must offer **at least one recommender option not based on
+  profiling** (profiling as defined in GDPR Art 4). Both Articles 27 and 38 bite **only where the
+  platform runs a profiling-based recommender in the first place**.†
+- **DSA Article 24(5)** — statements of reasons are **published**, in bulk, with the **data licensed
+  CC BY 4.0** (Commission reuse Decision 2011/833/EU) and a required DOI citation.
+- **DSA Article 40** — non-public data goes only to **vetted researchers**, vetted by a Digital Services
+  Coordinator, **to an institution and not to an individual**. Delegated act adopted **July 2025**;
+  a DSA Data Access Portal plus mediation and independent oversight; a **15-day** platform objection
+  window and a further **15 days** for the coordinator to rule (Art 40(5)–(6)). Access is confined to
+  research on **systemic risks**. The first documented request — to TikTok, via the Irish coordinator —
+  was **rejected on five of seven criteria**, one being proof of vetted-researcher status itself.†
+
+**The measured gap, reported by the auditors themselves.** An ACM analysis of the **first DSA audit
+reports from YouTube, Meta and TikTok (Q4 2024)** found auditors **could not establish whether user
+controls meaningfully influence algorithmic behaviour** — exactly the Art 27(3) / 38(1) question.†
+The duty is live, the audits are running, the obligated parties are paying, **and the measurement
+method does not exist in the open.**
+
+**Two opportunities, and the second is the defensible one:**
+
+1. **The Art 24(5) desk** (recipe **P50**): build on the **CC BY 4.0 data**, not on the Commission's
+   **GPL-2.0** application. The ingest layer already exists and is permissive
+   ([the Apache-2.0 bulk downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader),
+   1★ but on-target). Low barrier, therefore low margin — and it **cannot answer an Art 40 question**,
+   which must be written into the SOW.
+2. **The control-effectiveness harness, run first-party** (recipe **P51**): the thing the auditors could
+   not do. It is only buildable **inside** the obligated platform, because the observation is gated. This
+   is the high-value engagement on the plane and Globant's natural position: **Globant builds the
+   measurement; the platform remains the accountable party.**
+
+**Declared gap:** no open implementation of an Article 38 non-profiling option was located. Searched and
+empty. `ambanum/political-ads-scraper` (**EUPL-1.2** — the only EUPL artefact on this plane) is
+**archived** since 2022.
+
 ### APAC
 
 #### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in APAC: **the region where the charge is computer interference rather than copyright, and that changes what evidence is worth collecting**
@@ -6972,6 +7047,43 @@ no APAC media-sector ISAC equivalent to ME-ISAC was identified.
   workflows, **archiving** and verification in markets such as Australia and Singapore,† so the demand is
   described even though the open tooling is absent. The permissive stack in `repos/foundations.md` pass 65
   is origin-neutral; the localisation work is the regional asset worth building and keeping.
+
+### Pass 70 (2026-12-02) — the recommender & feed-governance layer in APAC
+
+**APAC gates this plane on corporate nationality rather than on accreditation — and produces the same
+empty open-source layer by a different mechanism. That is the strongest single result of this pass.**
+
+- **China — Algorithmic Recommendation Provisions (Order No. 9), in force since March 2022.** Providers
+  whose services carry **public-opinion attributes or social-mobilisation capacity** must **file their
+  algorithms with the CAC within 10 working days** of launch. Since **2026-11-09** generative-AI,
+  algorithm and deep-synthesis filings run through a **single system at `beian.cac.gov.cn`**. Applicants
+  must generally be **mainland-registered entities**, and all filing documents must be in **simplified
+  Chinese**. The **18th batch** of domestic deep-synthesis filings was published **2026-07-17**; one
+  analysis characterises the registry as **built for state visibility, not public accountability**.
+  Reported review times disagree sharply across sources (4–8 weeks vs 2–5+ months) and are recorded as a
+  **disagreement, not a number**.†
+- **South Korea — AI Basic Act in force 2026-01-22.** Separately, amendments to the information and
+  communications network act, promulgated January 2026 and effective six months later, require
+  **notification to the Korea Communications Commission when AI-based recommendation services are
+  offered**, and extend the act to anyone who provides or mediates information using AI.†
+- **Japan — no binding AI statute, and the government has signalled it does not intend one near-term.**
+  The concrete enforcement is under the **Information Distribution Platform Act**: regulators issued
+  **corrective recommendations to X, Google and three other major platforms (2026-07)** covering
+  transparency reports and **algorithmic feed management**. A Japanese think-tank assessment is that the
+  three 2026 platform laws **do not directly address how users engage with algorithmic
+  recommendations**. One vendor guide claiming a Japanese disclosure-and-opt-out duty is
+  **contradicted by the other sources and is recorded as unverified, not as a duty**.†
+
+**The opportunity:** Korea's KCC notification is a **filing-and-evidence** engagement, closest in shape
+to the EMEA Art 24(5) desk and well matched to a regional studio. Japan's live artefact is a
+**transparency report plus feed-management documentation** produced under regulatory pressure rather
+than statute — which is advisory work with a deadline, not a platform build.
+
+**Declared gaps, searched and empty:** no open tooling for **China's CAC algorithm filing**, none for
+**Korea's KCC recommendation notification**, and **nothing open on the audit side for Japan or Korea**.
+The reason for China is structural and worth stating: **a filing that only a mainland-registered entity
+may submit, in simplified Chinese, has no addressable open-source market at all** — the gate is
+incorporation, not accreditation, and the layer is just as empty.
 
 ### LATAM
 
@@ -9366,6 +9478,47 @@ decayed tooling. The evidence is specific, not impressionistic.**
   pass did not find one in any region. What exists instead is a decadal plan, a named anchor institution
   with published throughput, a dated obsolete-carrier collection and a training calendar. **Those are
   better than a market estimate** — they are countable commitments.
+
+### Pass 70 (2026-12-02) — the recommender & feed-governance layer in LATAM
+
+**LATAM has real, enacted duties on this plane and — uniquely among the four regions — not one line of
+open-source tooling for any of them. This is the clearest greenfield the plane offers.**
+
+- **Brazil.** The Supreme Federal Court (STF) held **Article 19 of the Marco Civil da Internet partly
+  unconstitutional**, and platforms must now operate **self-regulation measures, complaint channels and
+  annual transparency reports**. Separately, the paid-advertising ordinance requires platforms with
+  **over one million monthly users** to maintain a **public advertising repository**.†
+- **Mexico.** The decree on **safe digital environments for minors** requires platforms to **regularly
+  assess the risks arising from their recommender systems** — a recurring risk-assessment duty, which is
+  the Mexican analogue of the EU systemic-risk exercise but attached to minors. A separate AI
+  notification-and-explanation proposal exists but is **a proposal, not law**, and is recorded as such.†
+- **Argentina.** **Two bills on digital platform design** were introduced in the Chamber of Deputies in
+  early 2026. **No enacted duty.** Research into AI adoption in media is being done by **ADEPA**
+  (Argentina) and **FLIP** (Colombia), who are also tracking the regulatory discussions.†
+- **Regional.** No Latin American country has a fully harmonised AI regime across sectors; the drafting
+  pattern follows the EU model. **Uruguay** was the first in the region to sign the Council of Europe's
+  Framework Convention on AI and Human Rights (2025). Brazil, Mexico and Bolivia currently rely on
+  constitutional principles, data-protection law and digital-governance norms for algorithmic risk, with
+  **no dedicated body monitoring algorithmic fairness**.†
+
+**The opportunity, and it is the inverse of EMEA's.** In EMEA the duty is hard and the tooling partly
+exists; in LATAM the duty is **softer but enacted** and the tooling is **absent entirely**. Brazil's
+annual transparency report and public ad repository are **document-and-database deliverables with a
+recurring cadence** — exactly the kind of work a regional studio can own outright and renew. Recipe
+**P53** builds it by reusing the DSA transparency database's **schema** as a shape (its data is CC BY
+4.0, so the shape is genuinely reusable) and the **Apache-2.0** downloader as the ETL pattern, with a
+Portuguese-language report generator on top.
+
+**The scope error to avoid, stated because it is the obvious one:** do **not** sell "a DSA tool" into
+Brazil. The Brazilian duty is an **annual report plus an ad repository**, not a per-action
+statement-of-reasons feed. The schema is reusable; the obligation is not the same obligation.
+
+**Declared gaps, searched and empty:** **no open-source implementation was found for any LATAM
+instrument on this plane** — no Brazilian ad-repository tool, no transparency-report generator, no
+Mexican recommender risk-assessment tooling. `content moderation transparency report` returns **exactly
+one repository on GitHub, 0★, and unrelated**; `political ads archive` returns 7 repositories of which
+the EU-focused `ambanum/political-ads-scraper` (EUPL-1.2) is **archived** and the rest are US-focused
+and **abandoned between 2017 and 2019**.
 
 ## Globant positioning
 
@@ -13488,3 +13641,53 @@ broadcasting professionals found directors interested in automating **the final 
 ([10.1145/3706598.3713532](https://dl.acm.org/doi/10.1145/3706598.3713532)), while engineering commentary
 holds AI rough cuts suit **news packages and sports highlights, not drama or documentary**. Sell the
 mechanisable tail of the bay, not the cut.
+
+---
+
+## Pass 70 (2026-12-02) — the recommender & feed-governance plane: market map and key players
+
+### Who holds what on this plane
+
+| Actor | Position on this plane | Why it matters to an engagement |
+|---|---|---|
+| **X / xAI** | Published its own For You ranker, **Apache-2.0**, 34,478★, re-published ~every 4 weeks since Jan 2026 | The only platform to put its production ranker under a permissive licence. **A legitimate reference implementation Globant may build on** — and proof that publishing code settles nothing about accountability. |
+| **European Commission (DG CONNECT)** | Operates the DSA Transparency Database; **data CC BY 4.0**, code GPL-2.0 | The one open, unaccredited data source on the plane. Basis of recipe **P50**. |
+| **Digital Services Coordinators** (national, e.g. Coimisiún na Meán in Ireland) | Gatekeepers of **Art 40 vetted-researcher** status | **The binding constraint on the whole audit tier.** Not a competitor — an accreditation body Globant cannot substitute for. |
+| **Independent DSA auditors** (engaged by VLOPs) | Produced the first audit reports (YouTube, Meta, TikTok, Q4 2024) | **They reported they could not measure control effectiveness.** That unmet need is recipe **P51** and the highest-value work on the plane. |
+| **CAC (China)** | Algorithm filing registry; single system at `beian.cac.gov.cn` since 2026-11-09 | Gate is **incorporation**, not accreditation. Filing is only open to mainland-registered entities — **no addressable open market**. |
+| **KCC (South Korea)** | Receives notification of AI-based recommendation services (network-act amendments, 2026) | A filing-and-evidence engagement; the most tractable APAC opportunity. |
+| **Brazil STF + ad-repository ordinance** | Annual transparency reports, complaint channels, public ad repository (>1M MAU) | **Enacted duty, zero open tooling.** Recipe **P53**. |
+| **Mozilla** | Built RegretsReporter, the flagship crowdsourced recommendation audit | **No licence file, abandoned since 2023-11-28.** The clearest evidence that the audit tier's problem is not code. |
+| **Meta (as open-source publisher)** | `generative-recommenders`, Apache-2.0, 2,037★, pushed 2026-12-02 | The production tier's permissive anchor, pushed the day of this pass. |
+
+### The shape of the market, in one line
+
+**The production half of this plane is one of the most permissive tiers in the entire KB (MIT and
+Apache-2.0, 34,478★ and 22,023★ and 9,941★, pushed this week). The accountability half has no
+permissive maintained artefact at all.** The discriminator is neither licence culture nor standards
+maturity: it is whether an unaccredited third party can obtain **observations of what users were
+served**. Mechanism and evidence in `intel/trends.md`, recipes in `compose/patterns.md` **P50–P53**.
+
+### Market sizing — a refusal
+
+**This pass does not size this plane, and the refusal is deliberate.** No credible figure was located
+for "recommender transparency / feed governance" as a market segment. What exists is AI-in-media
+spending at large (an Akamai 2026 industry read; a MENA-specific **$520M for 2026**) and
+compliance-spend estimates that do not separate DSA recommender work from content-moderation and
+age-assurance work. **A number assembled from those would be an invention.** The sizeable proxy is the
+**audit engagement itself**: every VLOP and VLOSE must commission an annual independent DSA audit, and
+the first round has already reported a specific unmet measurement need — that is a countable set of
+obligated buyers with a named gap, which is better grounding for a pipeline than a market figure.
+
+### Structural note on this file (documented, not restructured)
+
+`intel/market.md` contains **two headings that exactly match `## Opportunities by region`** (the
+canonical tree at the top, and a second at approximately line 13245), plus **eight further headings of
+the form `## Opportunities by region — pass NN: …`** added by passes 57–66 as their own top-level
+sections rather than inside the canonical tree. **This pass added its four region blocks to the
+canonical tree only**, as `### Pass 70 … layer in <Region>` siblings under `### North America`,
+`### EMEA`, `### APAC` and `### LATAM`, matching the convention used by passes 30–65, and verified by
+script that for each block the nearest preceding `##` is `## Opportunities by region` and the nearest
+preceding bare region `###` is the correct region. **The pre-existing drift was not restructured**,
+because cross-references in `compose/patterns.md` resolve to the current layout. Legal KB pass 21
+recorded the same class of defect and made the same call.

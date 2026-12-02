@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,85 @@ updated: 2026-12-01
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-02 — pass 70: the feed-governance infrastructure tier (**one regulation, two data regimes, opposite outcomes — the controlled test is inside a single instrument this time**)
+
+Infrastructure and platform tier for the recommender / feed-governance plane. All stars, forks and push
+dates first-hand from the GitHub `search/repositories` API on **2026-12-02**; every licence below
+**byte-read** with a sha256 prefix, never taken from the API label.
+
+### The finding, stated as the experiment it is
+
+The DSA governs this one plane under **two different data regimes**, and the open-source outcome splits
+cleanly along them:
+
+**Regime A — Article 24(5) statements of reasons. Data is published. No accreditation.**
+Open tooling exists and is maintained.
+
+| Repo | Licence (bytes read) | ★ | Forks | Last push | Note |
+|---|---|---|---|---|---|
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **code GPL-2.0** (15,170 B `ead06c5e9b24`, filename `LICENCE.txt`) / **data CC BY 4.0** | 55 | 10 | **2026-11-29** | The European Commission's own DSA Transparency Database (DG CONNECT). Laravel app. |
+| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** (11,357 B `c71d239df917`) | 1 | 0 | 2026-09-14 | Third-party bulk downloader for the statements-of-reasons dumps. 1★ — but permissive and on-target. |
+
+**Regime B — Article 40 non-public data. Access requires *vetted researcher* status, granted by a
+Digital Services Coordinator, to an institution and not an individual.**
+Open tooling that tries to substitute for it is archived, unlicensed or copyleft — the full graveyard
+table is in `agents/trending.md` for this same pass.
+
+**Same regulation. Same regulator. Same plane. Opposite outcomes.** The only variable is whether an
+unaccredited third party can obtain the data.
+
+### The engine tier, re-measured (not re-sold)
+
+These three were tabled in **pass 7** and are listed here only with fresh point-in-time numbers,
+because they are the **control** for the finding above — the layer with no gatekeeper at all:
+
+| Repo | Licence (bytes read) | ★ | Forks | Last push |
+|---|---|---|---|---|
+| [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | **MIT** (1,212 B `c1aa80250987`) | 22,023 | 3,337 | 2026-11-30 |
+| [gorse-io/gorse](https://github.com/gorse-io/gorse) | **Apache-2.0** (11,356 B `43070e2d4e53`) | 9,941 | 932 | **2026-12-02** |
+| [RUCAIBox/RecBole](https://github.com/RUCAIBox/RecBole) | **MIT** (1,065 B `2c33dad5fede`) | 4,629 | 755 | 2026-11-23 |
+
+### New to this file
+
+| Repo | Licence | ★ | Forks | Last push | What it is |
+|---|---|---|---|---|---|
+| [uzh/ddm](https://github.com/uzh/ddm) | GPL-3.0 (35,823 B `230184f60bae`) | 29 | 5 | **2026-11-04** | Data Donation Module — Django app to run data-donation projects. The only maintained audit-side tool on the plane, and copyleft. |
+| [erwanlemerrer/awesome-audit-algorithms](https://github.com/erwanlemerrer/awesome-audit-algorithms) | CC0-1.0 | 123 | 9 | 2026-06-17 | A bibliography, **not a build**. Listed so the row is not mistaken for a component. |
+| [westlake-repl/PixelRec](https://github.com/westlake-repl/PixelRec) | MIT | 187 | 10 | 2025-03-19 | Large multimodal recommender **dataset**, not code. |
+
+### The licence trap on this plane, and it is deliverable-critical
+
+[twitter/the-algorithm](https://github.com/twitter/the-algorithm) is **AGPL-3.0** (34,523 B
+`0d96a4ff68ad`, filename **`COPYING`**) at **74,132★** — **more than twice the stars of the usable
+repo.** The Apache-2.0 re-release is `xai-org/x-algorithm` at 34,478★. An engineer searching
+"twitter algorithm" lands on the AGPL one first. **On this plane the more-starred repo is the one that
+cannot enter a proprietary deliverable.**
+
+Those AGPL bytes are **byte-identical** to `tracking-exposed/facebook`'s `LICENCE` on this same plane,
+and to `open-legal-products/mike` (legal KB) and `OCA/fleet` (automotive KB) → **four repos, three
+industries**, and in this single pass the same AGPL grant appears under **three different filenames**
+(`COPYING`, `LICENCE`, `LICENSE`).
+
+### Three Apache-2.0 byte forms, on one plane, in one pass
+
+| Bytes | sha256 (12) | Repo |
+|---|---|---|
+| 11,356 | `43070e2d4e53` | gorse-io/gorse |
+| 11,357 | `c71d239df917` | xai-org/x-algorithm **and** the EU DSA downloader |
+| 11,358 | `cfc7749b96f6` | meta-recsys/generative-recommenders (the fleet's canonical form) |
+
+Fleet total is now **seven** Apache-2.0 byte forms (adding 11,381, 11,314 and 10,293 from earlier
+passes). **Neither the label nor the size identifies a grant.**
+
+And MIT makes the same point harder in the same pass, because here **size collides while the grant text
+does not**: eight distinct MIT files were byte-read on this plane, and **two pairs share a size while
+differing in hash** — 1,070 B `238efd28336d` (RQ-VAE-Recommender) vs 1,070 B `2d1f9b2aed8e` (PixelRec),
+and 1,069 B `7446d4acfa7b` (TIGER) vs 1,069 B `4072cd67fe1c` (Awesome-LLM-for-RecSys). The remaining
+four: 1,212 B `c1aa80250987` (recommenders — a dual Microsoft + contributors copyright, which is why it
+is the outlier), 1,068 B `93cd2f02a035` (LLM4Rec), 1,065 B `2c33dad5fede` (RecBole), 1,058 B
+`f7893910a97f` (genrec). **Size is not an identifier even within one licence family on one plane:
+only the hash is.**
 
 ## 2026-12-01 — pass 69: the royalty-evidence infrastructure tier (**a controlled experiment: one standards body, one free licence, one XML family — and tooling exists for the half you author, zero for the half you receive**)
 

@@ -1,13 +1,73 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-02 — pass 70: the recommender & feed-governance plane (**the platform published its own ranker under Apache-2.0 at 34,478★ — and the accountability tier is still a graveyard, because what is gated is observation, not code**)
+
+Plane chosen by word-boundaried grep across all eight files **before any web call**.
+Virgin by census: `recommender system` 0, `cold-start` 0, `filter-bubble` 0, `Article 27` 0,
+`Article 38` 0, `Article 40` 0, `researcher access` 0, `algorithm filing` 0, `算法` 0,
+`TV-Anytime` 0, `retransmission` 0, `VTuber` 0, `news agency` 0.
+**Declared NOT virgin, and therefore not resold here:** `recommend` 272 hits — but nearly all are the
+English verb, and the real engine tier was tabulated in **pass 7** (`RecBole` 7, `Gorse` 6,
+`collaborative filtering` 2, `personalis`/`personaliz` 18). That pass-7 measurement is the **control**
+this pass needs, so it is cited, not re-sold. Also not virgin: `audit` 245 (all content/finance audit),
+`DSA` 30, `IPTC` 72, `EPG` 40, `newsroom` 270, `CMS` 121.
+Also censused and rejected as *already covered*: comics/manga/webtoon (`comic` 23, `manga` 11,
+`webtoon` 15 — the localisation tier is pass 54 and `koharu`/`comic-translate` are already tabled),
+and dubbing (`dubbing` 86).
+
+### The agent tier, and why it is the production side that is healthy
+
+All stars, forks and push dates first-hand from the GitHub `search/repositories` API on **2026-12-02**;
+every licence below **byte-read** with a sha256 prefix, never taken from the API label.
+
+| Repo | Licence (bytes read) | ★ | Forks | Last push | What it is |
+|---|---|---|---|---|---|
+| [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | **Apache-2.0** (11,357 B `c71d239df917`) | 34,478 | 5,550 | **2026-11-25** | The ranker behind X's For You feed, published by the platform itself. First release Jan 2026, re-published on a roughly 4-week cadence, and since the Aug 2026 drop it accepts external PRs. **The largest and most permissive artefact on this plane.** |
+| [meta-recsys/generative-recommenders](https://github.com/meta-recsys/generative-recommenders) | **Apache-2.0** (11,358 B `cfc7749b96f6`) | 2,037 | 434 | **2026-12-02** | Meta's HSTU generative-retrieval stack ("Actions Speak Louder than Words"). Pushed the day of this pass. |
+| [EdoardoBotta/RQ-VAE-Recommender](https://github.com/EdoardoBotta/RQ-VAE-Recommender) | **MIT** (1,070 B `238efd28336d`) | 861 | 128 | 2026-11-29 | PyTorch generative retrieval on semantic IDs. The most active independent implementation. |
+| [CHIANGEL/Awesome-LLM-for-RecSys](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) | **MIT** (1,069 B `4072cd67fe1c`) | 1,569 | 90 | 2026-10-26 | **An index, not a build** — listed so the row is not mistaken for a component. |
+| [XiaoLongtaoo/TIGER](https://github.com/XiaoLongtaoo/TIGER) | **MIT** (1,069 B `7446d4acfa7b`) | 270 | 42 | 2025-12-19 | Unofficial TIGER (generative retrieval) implementation. Oldest push in this tier. |
+| [yaochenzhu/LLM4Rec](https://github.com/yaochenzhu/LLM4Rec) | **MIT** (1,068 B `93cd2f02a035`) | 174 | 17 | 2024-08-07 | WWW'24 + LinkedIn: first stack to tightly couple an LLM with an ID-based recommender. |
+| [phonism/genrec](https://github.com/phonism/genrec) | **MIT** (1,058 B `f7893910a97f`) | 145 | 17 | 2026-11-26 | RQ-VAE semantic IDs + transformer retrieval + LLM integration, distributed training. |
+
+**Six buildable rows, one index row, labelled as such.** Every licence here is MIT or Apache-2.0 —
+this is one of the most permissive tiers in the whole KB.
+
+### The accountability tier is a graveyard, and that is the finding
+
+| Repo | Licence | ★ | Last push | State |
+|---|---|---|---|---|
+| [mozilla-extensions/regrets-reporter](https://github.com/mozilla-extensions/regrets-reporter) | **NONE** — absence proven three ways | 41 | 2023-11-28 | Live repo, 41 open issues, abandoned. Mozilla's own YouTube-recommendation audit tool. |
+| [tracking-exposed/facebook](https://github.com/tracking-exposed/facebook) | AGPL-3.0 (34,523 B `0d96a4ff68ad`, filename `LICENCE`) | 117 | 2026-10-08 | **ARCHIVED** |
+| [tracking-exposed/trex](https://github.com/tracking-exposed/trex) | AGPL-3.0 | 53 | 2023-08-15 | **ARCHIVED** |
+| [uvacw/osd2f](https://github.com/uvacw/osd2f) | AGPL-3.0 | 24 | 2024-05-20 | **ARCHIVED** — the Open Source Data Donation Framework |
+| [shadowban-eu/shadowban-eu-frontend](https://github.com/shadowban-eu/shadowban-eu-frontend) | GPL-3.0 | 115 | 2021-10-06 | **ARCHIVED** |
+| [AlgorithmicTransparencyInstitute/social-media-collector](https://github.com/AlgorithmicTransparencyInstitute/social-media-collector) | MIT | 11 | 2022-10-28 | Permissive, and dead for four years |
+| [uzh/ddm](https://github.com/uzh/ddm) | GPL-3.0 (35,823 B `230184f60bae`) | 29 | **2026-11-04** | **The only live one on this tier — and copyleft** |
+
+**Seven tools. Four archived, one unlicensed, one permissive-and-dead. The single maintained one is
+GPL-3.0.** Not one permissive, maintained artefact exists for auditing a recommender from outside.
+
+### Search traps found on this plane
+
+1. **`recommender transparency` returns 49 results on GitHub and not one real artefact** — the top hit
+   is a 29★ repo named `agreement`, last pushed 2019. The concept name is dead vocabulary.
+2. **`algorithmic audit` (753) and `algorithm audit` (825) return the identical top six** — ML-privacy
+   meters and *WiFi* auditing tools. In this industry the word "audit" collides with security tooling.
+3. **Defence, and it is the inverse of legal's e-CODEX trap:** search the **instrument** name, not the
+   concept. `dsa transparency database` returns 8 results and 2 are real and on-target. There the
+   *system* name was poisoned and the format name worked; here the *concept* name is poisoned and the
+   instrument name works.
+4. **`recsys mcp` = 4 repos, maximum 1★.** There is no MCP/agent layer for recommendation governance.
 
 ## 2026-12-01 — pass 69: artificial streaming & royalty leakage (**the agent tier on this plane is one repo with no licence — and a controlled test inside a single standards family explains why it is the only one**)
 

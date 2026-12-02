@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -6833,3 +6833,114 @@ above is first-hand and everything below is not.
   Indian law.**
 - **The MelOn claim that ~20 of the top 100 chart positions are fraudulent is single-outlet and
   unverified.** Recorded as a claim, not a number.
+
+---
+
+## Pass 70 (2026-12-02) — the recommender & feed-governance plane
+
+### 1. The platform published its own ranker, and it bought no accountability whatsoever
+
+This is the sharpest refutation in the KB of the idea that publishing the algorithm settles the
+transparency question.
+
+[xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) is the ranking stack behind X's For You
+feed, published **by the platform itself**, **Apache-2.0** (11,357 B `c71d239df917`), **34,478★**,
+5,550 forks, pushed **2026-11-25**. First released January 2026, re-published on a roughly four-week
+cadence, and accepting external pull requests since the August 2026 drop. It is **the largest and most
+permissive artefact on this entire plane**.
+
+And it answers **none** of the questions the regulation asks. DSA Article 27 requires the *main
+parameters and their weighting*; Article 27(3) requires that user-facing controls be direct and
+accessible; Article 38 requires at least one option **not based on profiling**. Every one of those is a
+claim about **what a given user was actually served**, which is a claim about **data**. The code is
+necessary to form a hypothesis and completely insufficient to evidence one.
+
+**The refinement this adds to the fleet's running thesis.** Legal pass 21 concluded that what decides
+the shape of an open market is not whether the format is published but whether **an unaccredited third
+party can transmit**. Healthcare c18 concluded that when the right to transmit is closed, the open offer
+**displaces** to the layers without a gatekeeper. This plane adds the next turn:
+
+> **Publishing the algorithm is not publishing the accountability. What is gated here is not the code
+> and not the format — it is the *observation*. And when observation is what is gated, the displacement
+> target does not merely shrink: it dies.**
+
+### 2. One regulation, two data regimes, opposite outcomes — a within-instrument control
+
+Earlier passes in this fleet built their controls across regions (automotive c19) or inside a single
+jurisdiction (legal c21: Germany's XJustiz vs beA, same duty, same regulator). This plane does better:
+the control sits **inside a single instrument**.
+
+| | **Article 24(5)** statements of reasons | **Article 40** non-public data |
+|---|---|---|
+| Who may obtain the data | **Anyone.** Published, bulk-downloadable | **Vetted researchers only**, vetted by a Digital Services Coordinator, **institution not individual** |
+| Data licence | **CC BY 4.0** (Commission Decision 2011/833/EU) + DOI citation | Not licensed; disclosed under conditions |
+| Open tooling | **Exists and is maintained**: the Commission's own repo pushed 2026-11-29, plus an **Apache-2.0** third-party bulk downloader | **Graveyard**: 4 archived, 1 unlicensed, 1 permissive-and-dead, 1 alive and GPL-3.0 |
+
+Same regulation, same regulator, same plane, same year. **The only variable is accreditation.** The
+first documented Article 40 request, to TikTok via the Irish coordinator, was **rejected on five of
+seven criteria** — one of them being proof of vetted-researcher status itself. The Article 40 delegated
+act was adopted in **July 2025** and runs a **15 + 15 day** platform-objection / coordinator-decision
+clock through a DSA Data Access Portal.†
+
+### 3. The auditors themselves reported that they could not measure the thing
+
+The strongest available evidence that this is a real gap and not a curation artefact comes from the
+audits. An ACM analysis of the **first DSA audit reports from YouTube, Meta and TikTok (published Q4
+2024)** found that auditors **struggled to establish whether user controls meaningfully influence
+algorithmic behaviour** — which is precisely the Article 27(3) and 38(1) question.†
+
+**That is the market.** The duty is live, the audits are running, the obligated parties are paying, and
+the measurement method does not exist in the open. It cannot be built from outside, because the
+observation is gated. It can be built from **inside**, first-party, by whoever instruments the platform
+— which is a buildable engagement and is recipe **P51**.
+
+### 4. The data-donation tier died rather than shrank, and the reason is not technical
+
+Seven candidate tools for auditing a recommender from outside, all located and all verified
+**2026-12-02**: `mozilla-extensions/regrets-reporter` (**no licence file at all**, 41★, 41 open issues,
+last push 2023-11-28), `tracking-exposed/facebook` (AGPL-3.0, **archived**),
+`tracking-exposed/trex` (AGPL-3.0, **archived**), `uvacw/osd2f` (AGPL-3.0, **archived**),
+`shadowban-eu/shadowban-eu-frontend` (GPL-3.0, **archived**),
+`AlgorithmicTransparencyInstitute/social-media-collector` (MIT — permissive, and untouched since
+2022-10-28), and `uzh/ddm` (GPL-3.0, **the only live one**, pushed 2026-11-04).
+
+**Not one permissive, maintained artefact.** And the mechanism is that data donation needs a **recruited
+consented panel with ethics approval** — an institution, not a repository. The code was never the
+bottleneck, so open-sourcing it never relieved anything. Contrast the production side of the very same
+plane: `meta-recsys/generative-recommenders` (Apache-2.0, 2,037★) and `gorse-io/gorse` (Apache-2.0,
+9,941★) were both **pushed on the day of this pass**.
+
+### 5. Regional divergence: three regulators chose three different gates
+
+- **EMEA** gates on **accreditation** (Art 40 vetted researcher) and publishes the rest (Art 24(5)).
+- **APAC/China** gates on **corporate nationality**: algorithm filing under the Algorithmic
+  Recommendation Provisions (Order No. 9, in force March 2022) within **10 working days** of launch,
+  through a single CAC system at `beian.cac.gov.cn` since **2026-11-09**, where applicants must be
+  **mainland-registered entities** filing in **simplified Chinese**. The registry has been characterised
+  as built for **state visibility rather than public accountability** — the 18th deep-synthesis batch
+  was published **2026-07-17**.†
+- **North America** does not gate transparency at all, because it has **no federal recommender
+  transparency duty**. Its live instruments are state-level and about **minors**, not transparency.†
+
+**A regulator that gates on nationality produces no open offer either, and for a different reason than
+the EU.** In China the gate is not accreditation but incorporation, and the effect on the open market is
+the same: zero locatable open tooling for CAC filing. **Two different gates, one identical outcome** —
+which is the strongest form the fleet's thesis has yet taken: it is **the existence of a gate**, not its
+kind, that empties the layer.
+
+### Source grade for this pass
+
+**Primary, first-hand, and reproducible:** everything from `github.com` and `raw.githubusercontent.com`
+— licences (read as **bytes** with sha256, HTTP code **and** size checked separately so a 0-byte file
+cannot read as absent), stars, forks, open issues, push dates and archived flags. **24/24 repository
+URLs resolved** via `git ls-remote`, **0 dead**. **17 repositories byte-read, carrying 18 distinct
+grants** (`transparency-database` carries two: a GPL-2.0 code grant and a CC BY 4.0 data grant); 1 absence
+(`regrets-reporter`) proven **three ways** — 9 filenames at HTTP 404, a shallow clone showing no
+licence file anywhere in the tree, and no `license` field in `package.json`.
+
+**Secondary (marked † above):** every legal, regulatory and audit date. This is forced, not chosen:
+**5 of 5 primary regulatory sources returned HTTP 000** — `eur-lex.europa.eu` (the DSA text itself),
+`beian.cac.gov.cn`, `ag.ny.gov`, `transparency.dsa.ec.europa.eu` (the Commission's own portal) and
+`dl.acm.org`. **This is the eighth consecutive pass in this fleet with zero readable primary regulatory
+text.** No regulatory date in this pass should be relied on for a client commitment without being
+re-read from the official source.

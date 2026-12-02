@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7027,3 +7027,53 @@ free Implementation Licence, same public knowledge base, same XML family. `nickb
 (MIT, 0★, pushed 2026-11-11) is the single exception and it proves the rule — it exists because a *label*
 holds its own ledger and must reconcile incoming store reports itself. The mechanism is in
 `intel/trends.md`.
+
+---
+
+## Pass 70 (2026-12-02) — the feed-governance infrastructure tier
+
+Verified **2026-12-02** (existence, stars, forks, last push, licence-file **bytes** with sha256).
+
+**The finding that shapes this block:** on this plane the permissive, maintained open source sits on the
+**production** side (rankers and generative recommenders, MIT/Apache-2.0, pushed this week) and the
+**accountability** side has no permissive maintained artefact at all. The discriminator is not the
+licence culture and not the standard — it is whether an unaccredited third party can obtain the
+**data**. The full argument is in `intel/trends.md` for this pass.
+
+### New foundational repos
+
+| Repo | Licence (bytes read) | ★ | Forks | Last push | Why it is foundational |
+|---|---|---|---|---|---|
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **code GPL-2.0** (15,170 B `ead06c5e9b24`) / **data CC BY 4.0** | 55 | 10 | **2026-11-29** | The European Commission's own (DG CONNECT) DSA Transparency Database. **The data, not the code, is the asset Globant can use** — see the split-grant note below. |
+| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** (11,357 B `c71d239df917`) | 1 | 0 | 2026-09-14 | Bulk downloader for the statements-of-reasons dumps. Only 1★, but it is **permissive, on-target and the ingest layer a client build actually needs**. |
+| [uzh/ddm](https://github.com/uzh/ddm) | GPL-3.0 (35,823 B `230184f60bae`) | 29 | 5 | **2026-11-04** | Data Donation Module (University of Zurich): a Django application for running data-donation studies. **The only maintained audit-side tool on the plane.** Copyleft — usable as a research instrument, not inside a proprietary deliverable. |
+| [westlake-repl/PixelRec](https://github.com/westlake-repl/PixelRec) | MIT (1,070 B `2d1f9b2aed8e`) | 187 | 10 | 2025-03-19 | Large-scale multimodal recommender **dataset** — a licensed evaluation corpus, which this plane otherwise lacks. |
+| [erwanlemerrer/awesome-audit-algorithms](https://github.com/erwanlemerrer/awesome-audit-algorithms) | CC0-1.0 (6,555 B `36ffd9dc085d`) | 123 | 9 | 2026-06-17 | **A bibliography, not a build.** Recorded as the entry point to the audit literature, and labelled so it is never treated as a component. |
+
+**Five new rows.** The three engine-tier repos already in this file from pass 7
+(`recommenders-team/recommenders` MIT 22,023★ pushed 2026-11-30; `gorse-io/gorse` Apache-2.0 9,941★
+pushed 2026-12-02; `RUCAIBox/RecBole` MIT 4,629★ pushed 2026-11-23) were **re-measured, not
+re-entered** — they are this pass's control group, not a new finding.
+
+### The split grant: this plane's most useful single fact
+
+`digital-services-act/transparency-database` carries **two different grants in one repository**:
+
+- **Code:** GPL-2.0, in a file named **`LICENCE.txt`** — British spelling *with* an extension.
+- **Data:** `resources/markdown/data-license.md` → **CC BY 4.0** under the Commission's reuse decision
+  (2011/833/EU), with a required DOI citation
+  (`https://doi.org/10.2906/134353607485211`, DG CONNECT, 2023).
+
+**The usual reading is inverted here.** On most planes the code is the permissive asset and the data is
+locked. Here the code is copyleft and **the data is CC BY 4.0** — so the deliverable is built on the
+*data*, with Globant's own code, and the GPL-2.0 application is left alone.
+
+### Instrument note — a twelfth licence-file failure mode: `LICENCE.txt`
+
+A nine-name probe (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `LICENSE-MIT`, `LICENSE-APACHE`,
+`COPYING`, `LICENSE.rst`, `NOTICE`) returned **HTTP 404 on every name** for this repository, while the
+GitHub API reported `GPL-2.0`. The file is `LICENCE.txt` — **British spelling plus extension**, which
+the list did not contain. The legal KB's pass 21 added `LICENSE-*` to the name list; this pass adds
+**`LICENCE.*`**. The absence was caught only because the API disagreed with the byte probe, which is the
+same cross-check that caught the zero-byte file in legal pass 21: **when the API and the byte probe
+disagree, the byte probe is the one that is wrong until proven otherwise.**

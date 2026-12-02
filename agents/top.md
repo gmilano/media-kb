@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -6382,3 +6382,44 @@ Recorded as findings, not as silence:
 - **No open-source artefact addressing chart manipulation** (Korea's 사재기 / *sajaegi*), despite a
   2024 indictment and a 2025 custodial sentence. `sajaegi` and `chart manipulation` were 0 in this KB
   before this pass and are 0 on GitHub.
+
+---
+
+## Pass 70 (2026-12-02) — the recommender & feed-governance plane
+
+Verified **2026-12-02**: existence via `git ls-remote` (24/24 resolved, 0 dead), stars/forks/push via
+GitHub `search/repositories`, licences **read as bytes** with sha256 prefixes. Star counts are
+point-in-time.
+
+### The generative / LLM recommender tier — permissive, active, and the healthiest half of the plane
+
+| Name | Repo | Licence (bytes read) | ★ | Last push | Description |
+|---|---|---|---|---|---|
+| **x-algorithm** | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | **Apache-2.0** (11,357 B `c71d239df917`) | 34,478 | **2026-11-25** | The ranking stack behind X's For You feed, published by the platform itself under a permissive licence. First release Jan 2026; re-published on a ~4-week cadence; accepts external PRs since the Aug 2026 drop. 5,550 forks, 176 open issues. |
+| **generative-recommenders** | [meta-recsys/generative-recommenders](https://github.com/meta-recsys/generative-recommenders) | **Apache-2.0** (11,358 B `cfc7749b96f6`) | 2,037 | **2026-12-02** | Meta's HSTU trillion-parameter sequential-transducer stack for generative recommendation. Pushed the day of this pass. |
+| **RQ-VAE-Recommender** | [EdoardoBotta/RQ-VAE-Recommender](https://github.com/EdoardoBotta/RQ-VAE-Recommender) | **MIT** (1,070 B `238efd28336d`) | 861 | 2026-11-29 | PyTorch generative-retrieval model using RQ-VAE semantic IDs. The most active independent implementation of the semantic-ID approach. |
+| **TIGER** | [XiaoLongtaoo/TIGER](https://github.com/XiaoLongtaoo/TIGER) | **MIT** (1,069 B `7446d4acfa7b`) | 270 | 2025-12-19 | Unofficial PyTorch implementation of "Recommender Systems with Generative Retrieval". Oldest push in this tier — a maintenance risk, stated. |
+| **LLM4Rec** | [yaochenzhu/LLM4Rec](https://github.com/yaochenzhu/LLM4Rec) | **MIT** (1,068 B `93cd2f02a035`) | 174 | 2024-08-07 | WWW'24 + LinkedIn. First recommender to tightly couple an LLM with an ID-based model. Two years stale — reference, not a base. |
+| **genrec** | [phonism/genrec](https://github.com/phonism/genrec) | **MIT** (1,058 B `f7893910a97f`) | 145 | 2026-11-26 | RQ-VAE semantic IDs, transformer retrieval and LLM integration with distributed training. The smallest fully-permissive end-to-end option. |
+
+**Six real rows, every one MIT or Apache-2.0.** One further repo,
+[CHIANGEL/Awesome-LLM-for-RecSys](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) (MIT, 1,569★,
+pushed 2026-10-26), is **an index and not a component** — recorded here in prose precisely so it is
+never compiled as a buildable row.
+
+### The agent layer on this plane does not exist, and here is the measurement
+
+`recsys mcp` returns **4 repositories, maximum 1★**, none licensed except one Apache-2.0 repo at 0★.
+`recommender transparency` returns **49 results and not one real artefact** — its top hit is a 29★ repo
+named `agreement`, last pushed 2019. There is **no MCP server and no agent framework** for
+recommendation or feed governance. The permissive material on this plane is **models and rankers**, and
+the orchestration must be Globant's own.
+
+### Declared gaps on this plane (searched, and empty)
+
+- **No open implementation of a DSA Article 38 non-profiling feed option.** Searched; nothing.
+- **No open tooling for China's CAC algorithm filing or Korea's KCC recommendation notification.**
+- **No open tool for Brazil's annual transparency report or its public ad repository.**
+  `content moderation transparency report` returns **exactly one repository, 0★, and unrelated**.
+- **No permissive, maintained tool for auditing a recommender from outside.** Seven candidates found;
+  four archived, one unlicensed, one permissive-and-dead-four-years, one alive and GPL-3.0.

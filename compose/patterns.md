@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -10634,3 +10634,157 @@ clock — and the client already owns every input.
 6. ⚠️ **Verify the mechanics before quoting them.** Every ECAD figure above rests on a distributor's
    practitioner blog; ECAD's own regulation and calendar were **not reachable** from this session. Check
    them before they reach a client deck.
+
+---
+
+# Pass 70 (2026-12-02) — the recommender & feed-governance plane
+
+> **Numbering note.** The real maximum pattern ID in this file before this pass was **P49**, obtained
+> with `grep -E '^#{2,4} ' compose/patterns.md | grep -oE '\bP[0-9]+' | grep -oE '[0-9]+' | sort -n | tail -1`.
+> A naive `^## P` anchor undercounts badly here, because headings carry sub-IDs (`### P15.1`) and
+> decorations before the ID. **This file also contains four duplicated IDs — P15, P16, P40 and P47 each
+> appear more than once** (P15 and P47 as seven sub-headings each). They were **not renumbered**:
+> cross-references elsewhere in the KB resolve to the present occupants. These recipes are **P50–P53**.
+>
+> **The frontier that governs all four:** the agent measures, assembles and recommends; **the obligated
+> platform discloses, switches and signs.** On this plane an agent that *states* a platform's main
+> parameters, or *certifies* that a control is effective, is not making a technical claim — it is making
+> a **regulatory representation on behalf of the obligated party**. That is the platform's act, under
+> Art 27/38 with the platform's own liability attached. Globant builds the instrument and the evidence.
+
+## P50 — The Article 24(5) transparency desk (EMEA): take the data, leave the code
+
+**Buyer:** a publisher, broadcaster or platform that needs to see its own and its competitors'
+content-moderation posture, or a regulator-facing analytics team.
+
+**The one thing to get right:** `digital-services-act/transparency-database` carries **two grants**. The
+**code is GPL-2.0** (`LICENCE.txt`, 15,170 B `ead06c5e9b24`); the **data is CC BY 4.0** under Commission
+Decision 2011/833/EU, with a required DOI citation. **Build on the data; do not fork the Laravel app.**
+
+**Wiring:**
+
+1. **Ingest** — [eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader)
+   (**Apache-2.0**, 11,357 B `c71d239df917`, pushed 2026-09-14). 1★, so treat it as a *pattern* to
+   vendor and maintain rather than an upstream dependency, and say so in the estimate.
+2. **Store and model** — your own schema, your own code. The CC BY 4.0 grant covers the data and the
+   schema shape; nothing obliges you to inherit GPL-2.0.
+3. **Attribution** — the DOI citation is a **contractual line item**, not a footnote: it must appear in
+   any client-facing report or dashboard that surfaces this data.
+4. **Serve** — your own dashboards.
+
+**The SOW clause, and it is the point of this recipe:** *"The deliverable is built exclusively on
+Article 24(5) public statements-of-reasons data. It is not a vetted-researcher product, it does not and
+cannot access Article 40 non-public data, and it therefore cannot answer questions about what individual
+users were served."* Without that sentence a client will assume they have bought an audit.
+
+---
+
+## P51 — The recommender control-effectiveness harness, run first-party (EMEA / Global)
+
+**This is the highest-value recipe on the plane, and the only one aimed at a gap the market has
+explicitly reported as unmet.** The first DSA audit reports (YouTube, Meta, TikTok, Q4 2024) found that
+auditors **could not establish whether user controls meaningfully influence algorithmic behaviour** —
+which is exactly what Art 27(3) and Art 38(1) require evidence about.
+
+**Why nobody has built it openly:** the measurement needs observations of what users were actually
+served. From outside, that data is gated behind **Art 40 vetted-researcher accreditation**, granted by a
+Digital Services Coordinator to an **institution**. Seven open tools tried to substitute for it; four
+are archived, one is unlicensed, one is permissive and four years dead, and the only live one is
+GPL-3.0. **The harness is buildable only from inside, as the data controller.**
+
+**Wiring:**
+
+1. **Reference ranker to instrument against** — [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)
+   (**Apache-2.0**, 34,478★). It is a real production ranker under a permissive licence, so it is a
+   legitimate substrate for building and validating the harness before it touches client code.
+2. **Offline bench** — [RUCAIBox/RecBole](https://github.com/RUCAIBox/RecBole) (**MIT**, 4,629★): 90+
+   algorithms on a unified benchmark, which is how you evidence *"setting B produces a materially
+   different distribution from setting A"* rather than asserting it.
+3. **The harness itself (Globant's own code)** — for each exposed control, hold the user cohort fixed and
+   emit: the served-item distribution under each setting, a distance measure between them, and the
+   decision trace. **The deliverable is the distance measure plus its provenance** — that is the artefact
+   the auditor could not produce.
+4. **Non-profiling path** — implement the Art 38 option as a separate ranking path, not a flag on the
+   profiling path, so that "not based on profiling" is **architecturally demonstrable** rather than a
+   claim about configuration.
+5. **Evidence store** — append-only, timestamped, keyed to the ranker version. Art 27 requires main
+   parameters *and weighting*; where weights vary, the **method** must be described, so the harness must
+   version the method, not just the weights.
+
+**Frontier, written into the contract:** Globant builds the harness and the evidence store. **The
+platform makes the Art 27 disclosure and the Art 38 provision, and signs.** Globant does not certify
+compliance.
+
+---
+
+## P52 — The minors' feed switch with evidence (North America)
+
+**The scope error this avoids:** North America has **no federal recommender-transparency duty**. Selling
+a transparency or audit product into the US market on this plane is selling against a duty that does not
+exist. The live instruments are **state-level and about minors**, and they regulate **personalisation
+itself**.
+
+**The two instruments:** New York's SAFE for Kids Act (final AG rules 2026-07-28; effective 2027-01-25;
+AG enforcement only after 2027-07-24) and California's SB 976 (personalised-feed provisions
+**enforceable now**, a federal judge having declined to enjoin them pending Ninth Circuit appeal; AG
+enforcement only, **no private right of action**).
+
+**The statutory gift that makes this cheap:** New York's definition **excludes content returned in
+response to a specific search, and posts from accounts the user chose to follow.** So a
+reverse-chronological feed over followed accounts is, by the statute's own terms, **outside the
+regulated category**. The non-profiling path is not a research problem — it is a product decision.
+
+**Wiring:**
+
+1. **Two ranking paths, not one with a flag** — the profiling path (any permissive engine:
+   `recommenders-team/recommenders` MIT 22,023★, or `gorse-io/gorse` Apache-2.0 9,941★ if the client
+   wants a service rather than a library) and a **followed-accounts reverse-chronological path**.
+2. **The switch** — bound to an age signal and parental-consent state, evaluated server-side. Never a
+   client-side toggle: the evidence has to be producible without trusting the device.
+3. **The scope meter** — NY's test is mechanical: over a six-month window, do monthly active users spend
+   **20% or more of their time** in addictive feeds? Instrument this **before** you need it; it decides
+   whether the client is in scope at all, and it is a number nobody currently measures.
+4. **The evidence log** — append-only, per-user-session: which path served, which age signal, which
+   consent state, which ranker version. This is what an AG enquiry actually asks for.
+
+**Frontier:** Globant builds the switch, the meter and the record. **The operator makes the age
+determination and holds the consent.** Age determination is a regulated judgement about a real child,
+not a classifier output — and under SB 976 the AG enforces against the operator.
+
+---
+
+## P53 — The LATAM transparency-report line, built because nothing exists (LATAM / Brazil)
+
+**Why this recipe exists:** LATAM is the only one of the four regions with **enacted duties on this plane
+and not one line of open-source tooling for any of them**. Brazil's STF decision on Art 19 of the Marco
+Civil requires **annual transparency reports** plus self-regulation measures and complaint channels, and
+the paid-advertising ordinance requires a **public ad repository** for platforms above **1M monthly
+users**. Mexico's safe-digital-environments-for-minors decree requires **recurring risk assessment of
+recommender systems**. Searched and empty: no Brazilian ad-repository tool, no transparency-report
+generator, no Mexican risk-assessment tooling.
+
+**Wiring:**
+
+1. **Reuse the schema, not the system** — the DSA transparency database's statement-of-reasons shape is
+   a mature, battle-tested model of "platform action + reason + legal ground", and because the **data is
+   CC BY 4.0** the shape is genuinely reusable. Take it as a **model**, trimmed to the Brazilian duty.
+2. **ETL pattern** — the **Apache-2.0** EU downloader as the reference implementation for bulk export and
+   periodic dumps; the Brazilian ad repository has the same shape (public, bulk, periodic).
+3. **Report generator** — Globant's own, **pt-BR first**, emitting the annual report as a document with
+   its numbers traceable to the underlying action log. The duty is *annual and recurring*, which makes
+   this an annuity rather than a one-off build.
+4. **Complaint-channel intake** — the STF decision requires channels, not just reports. Intake,
+   acknowledgement, SLA clock, disposition record. The report's numbers come **out of** this system, so
+   build it first.
+5. **Mexico variant** — the recurring recommender risk assessment is a **periodic document with
+   evidence attached**, closest in shape to P51's harness output. If the client operates in both
+   markets, build the harness once and render two documents.
+
+**The scope error to avoid, stated because it is the obvious one:** do **not** sell "a DSA tool" into
+Brazil. The Brazilian duty is an **annual report plus an ad repository**; the DSA duty is a **per-action
+statement-of-reasons feed**. The schema is reusable; **the obligation is not the same obligation**, and a
+client who discovers that mid-project is right to be angry.
+
+**Frontier:** Globant builds the intake, the log, the generator and the evidence trail. **The platform's
+own officers approve and publish the report**, which is a corporate representation to a court-imposed
+duty.

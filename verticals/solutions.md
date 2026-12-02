@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3645,3 +3645,42 @@ side where the *client* holds the evidence: their own delivered catalogue, their
 their own contracts and splits. That is where `royalty-ledger`, the MIT ERN tier and
 `ddex-workbench` are load-bearing, and it is where the four recipes P179–P182 in `compose/patterns.md`
 are aimed.
+
+---
+
+## The feed-governance platform tier — added 2026-12-02 (pass 70)
+
+Real, running systems on the recommender / feed-governance plane, with an honest split between what can
+go into a client deliverable and what cannot. Verified **2026-12-02**.
+
+| Platform | Licence (bytes read) | Repo | ★ | Forks | Last push | What you get, and the catch |
+|---|---|---|---|---|---|---|
+| **DSA Transparency Database** | **code GPL-2.0** (15,170 B `ead06c5e9b24`) / **data CC BY 4.0** | [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | 55 | 10 | **2026-11-29** | The European Commission's live statements-of-reasons database — a running production system with a public bulk-dump feed. **Take the data (CC BY 4.0 + DOI citation), not the GPL-2.0 Laravel app.** |
+| **Gorse** | **Apache-2.0** (11,356 B `43070e2d4e53`) | [gorse-io/gorse](https://github.com/gorse-io/gorse) | 9,941 | 932 | **2026-12-02** | A recommender **service** (REST/gRPC), already in this file from pass 7 and **re-measured here, not re-entered**. Still the one permissive drop-in engine on the plane. |
+| **Data Donation Module (DDM)** | GPL-3.0 (35,823 B `230184f60bae`) | [uzh/ddm](https://github.com/uzh/ddm) | 29 | 5 | **2026-11-04** | A deployable Django platform for running data-donation studies: consent flow, upload, extraction, per-project config. **The only maintained audit-side platform in existence — and GPL-3.0, so it is a research instrument, not a product component.** |
+
+### Why this tier is three rows and not ten
+
+This is the thinnest platform tier recorded in this KB, and the reason is structural rather than
+accidental. A platform on this plane needs **observations of what users were actually served**. Those
+observations are held by the platform under audit, and the only lawful routes to them are:
+
+1. **Be the platform** (first-party instrumentation) — which is the only route that scales, and is where
+   recipes **P51** and **P52** in `compose/patterns.md` are aimed.
+2. **Be a vetted researcher** under DSA Article 40 — accreditation granted by a Digital Services
+   Coordinator **to an institution, not an individual**. The first documented request was rejected on
+   **five of seven criteria**, one of them proof of vetted-researcher status itself.
+3. **Recruit a donor panel** — which is what DDM does, and a panel is an institution with ethics
+   approval and recruitment costs, **not a repository you fork**.
+
+Route 3 is why the data-donation tier died rather than merely shrank: the repository was never the hard
+part. `uvacw/osd2f` (AGPL-3.0, the Open Source Data Donation Framework) is **archived**;
+`mozilla-extensions/regrets-reporter` has **no licence file at all** and has not been touched since
+2023-11-28 with 41 issues open; `tracking-exposed/facebook` and `tracking-exposed/trex` are both
+**archived**.
+
+**Do not propose displacing the auditors or the vetted-researcher institutions.** Their advantage is
+accreditation and panels, which a fork cannot supply. Sell instead on the side where the *client* holds
+the evidence: **their own feed, their own logs, their own ranking configuration.** That is where
+`x-algorithm` (Apache-2.0), `RecBole` (MIT) and the client's own telemetry are load-bearing, and it is
+where the four recipes **P50–P53** in `compose/patterns.md` are aimed.

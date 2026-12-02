@@ -6423,3 +6423,110 @@ the orchestration must be Globant's own.
   `content moderation transparency report` returns **exactly one repository, 0★, and unrelated**.
 - **No permissive, maintained tool for auditing a recommender from outside.** Seven candidates found;
   four archived, one unlicensed, one permissive-and-dead-four-years, one alive and GPL-3.0.
+
+## Pass 71 (2026-12-02) — the automated-QC & technical-delivery-conformance plane
+
+**What this plane is, and what it is not.** This is the machine that watches the picture and the
+sound for *faults* before the file ships: black frames, freezes, dropped and duplicated frames,
+field-order and interlacing errors, silence, clipping, loudness excursions, gamut violations — and
+the one check that is a safety duty rather than a quality preference, **photosensitive-epilepsy (PSE)
+flash analysis**. It is deliberately *not* the package-format validation layer this KB already holds
+(`Netflix/photon`, `IMFTool`, `cinecert/asdcplib` are already in `repos/foundations.md`), and it is
+not the accessibility-conformance layer measured in pass 3. The census before opening it was anchored
+at both ends for acronyms and at the start for stems: `harding` **0**, `photosensitiv` **0**, `PSE`
+**0**, `dead pixel` **0**, `black frame` **0**, `baseband` **0**, `interlace` **0**, `gamut` **0**,
+`epilep` **0**, `automated qc` **1**, `quality control` **7**, `delivery spec` **2**. Virgin.
+
+### ⛔ Read this before the tables: no star counts appear in this pass, and that is a measurement limit, not an omission
+
+`api.github.com`, `github.com` HTML and `codeload.github.com` **all return HTTP 403** through this
+session's proxy; only `raw.githubusercontent.com` (HTTP 200) and git smart-HTTP (`ls-remote`, `clone`)
+are reachable. **No ★, fork or open-issue figure in this pass is therefore reported at all** — prior
+passes used ★ as a tier signal and this one cannot. What replaced it is strictly first-hand and
+arguably stronger: a `--depth 1` clone of every repo, giving **last-commit date** and **tree file
+count**, plus the **licence read as bytes with size and sha256**. Where a row has no licence, the
+absence was proven by searching the whole tree for `licen[cs]e*` and `copying*`, not just the root.
+
+### Tier 1 — permissive, and the licence was read as bytes
+
+| Agent / tool | Repo | Licence (bytes, sha256-12) | Last commit | Files | What it actually does |
+|---|---|---|---|---|---|
+| IRIS | [electronicarts/IRIS](https://github.com/electronicarts/IRIS) | **BSD-3-Clause** `LICENSE.txt` 1508 B `bf08b9f24b0e` | 2025-01-14 | 113 | EA's own photosensitivity analyser. The only institutional-grade permissive PSE tool on this plane — and it came from **gaming, not broadcast**. Dormant ~23 months. |
+| IRIS-PSE-Detection | [tokoroten/iris-pse-detection](https://github.com/tokoroten/iris-pse-detection) | **MIT** 1088 B `3271429c8b61` | 2026-01-22 | 35 | Python port of EA's IRIS. The import path that makes IRIS usable in a Python QC pipeline. |
+| flash-guard | [zz-plant/flash-guard](https://github.com/zz-plant/flash-guard) | **Unlicense** 1211 B `6b0382b16279` (manifest agrees) | 2026-11-05 | 32 | WCAG 2.3.1 flash + red-flash analysis over frame sequences, zero dependencies, plus a live governor that holds a canvas under threshold. Public domain. |
+| Kinocut / mcp-video | [kyanitelabs/mcp-video](https://github.com/kyanitelabs/mcp-video) | **Apache-2.0** 10,733 B `733474b93e5d` (two copies, identical sha) | 2026-11-24 | 2,163 | The agent bridge that is actually licensed: MCP server + CLI exposing metadata, scenes, audio and quality analysis to an agent. Needs FFmpeg on PATH. |
+| video-safety-check | [CosLynxAI/video-safety-check](https://github.com/CosLynxAI/video-safety-check) | **MIT** 1064 B `45cc2eb1d62c` | 2026-10-24 | 13 | ffmpeg CLI: WCAG 2.3.1 seizure-risk flashes incl. red measure, caption legibility, EBU R128 loudness jumps. Small but on-spec. |
+| flash-epilepsy-guard | [thomasbarkats/flash-epilepsy-guard](https://github.com/thomasbarkats/flash-epilepsy-guard) | **MIT** 1092 B `8c1300125b2d` | 2026-11-18 | 32 | Browser-side: detects intense flashes in video/GIF and covers the region with a preventive warning. Viewer-side mitigation, not a delivery gate. |
+| qc (Go) | [eko/qc](https://github.com/eko/qc) | **MIT** 1075 B `17fbca0931c1` | 2026-10-29 | 641 | Go library + CLI: black and frozen segment detection, letterbox/pillarbox, VMAF ladder optimisation. The largest permissive general QC codebase measured here. |
+| vfx-mcp | [conneroisu/vfx-mcp](https://github.com/conneroisu/vfx-mcp) | **MIT** 1067 B `2cca49075ecd` | 2025-07-21 | 169 | MCP server with metadata and thumbnail extraction. Dormant ~17 months. |
+
+### Tier 2 — real, but a licence or maturity fact constrains client work
+
+| Agent / tool | Repo | Licence fact (measured) | Last commit | Files | Why it is constrained |
+|---|---|---|---|---|---|
+| qc-video | [ddfzhh/qc-video](https://github.com/ddfzhh/qc-video) | MIT 1063 B `00cf7d475f07` | 2026-07-17 | 10 | MIT and clean, but a **10-file** agent skill, not a library. It is the only tool here that *claims* field-order/interlacing detection; read the implementation before relying on that claim. |
+| reelcheck | [ihsanaking2/reelcheck](https://github.com/ihsanaking2/reelcheck) | MIT 1079 B `cc388db3c879` | 2026-12-01 | 26 | Pushed the day before this pass. Frozen/black/empty picture, R128, contact sheets. A thin ffmpeg wrapper. |
+| reel-qc | [aayush0124/reel-qc](https://github.com/aayush0124/reel-qc) | MIT 1071 B `e9fc42fa2215` | 2026-10-01 | 12 | Short-form oriented (CI exit codes, "do the first two seconds move"). Not a broadcast delivery gate. |
+| ai-video-qc | [jackships/ai-video-qc](https://github.com/jackships/ai-video-qc) | MIT 1067 B `10e7a47d4b0b` | 2026-10-07 | 14 | One ffmpeg pass: decode errors, truncation, silence, black, freeze. **No field-order check.** |
+| broadcastqctool | [carloquicho-ops/broadcastqctool](https://github.com/carloquicho-ops/broadcastqctool) | **Apache-2.0** 11,357 B `c71d239df917` | 2026-03-06 | 6 | Permissive and genuinely Apache, but **6 files** and a shell script. Named "broadcast QC"; is not one. |
+| ffmpeg-mcp | [video-creator/ffmpeg-mcp](https://github.com/video-creator/ffmpeg-mcp) | LICENSE 1070 B `178de633bd9d`; **manifest has no `license` field** | 2026-05-20 | 11 | Licence file present, manifest silent — the two disagree by omission. |
+
+### Tier 3 — the unlicensed tier, and it is where the agent bridges live
+
+**Measured absence, proven by whole-tree search — not by a missing badge.** Each of these resolves
+live and has **no `licen[cs]e*` or `copying*` file anywhere in its tree**:
+
+| Tool | Repo | Last commit | Files | Licence evidence (all three checks) |
+|---|---|---|---|---|
+| video-qc-mcp | [walid-111/video-qc-mcp](https://github.com/walid-111/video-qc-mcp) | 2026-11-28 | 11 | 0 licence files in tree; `pyproject.toml` has **no `license` field**; README carries no SPDX word. **Unlicensed three ways.** |
+| MediaQCTool | [keithkeekw/MediaQCTool](https://github.com/keithkeekw/MediaQCTool) | 2026-07-05 | 77 | 0 licence files; no manifest licence field; no SPDX word in README. The most complete-looking desktop broadcast QC tool here (blackframe, silence, R128, bars/slate, freeze) — **and you may not use it.** |
+| yolo-ffmpeg-mcp | [stiglau/yolo-ffmpeg-mcp](https://github.com/stiglau/yolo-ffmpeg-mcp) | 2026-04-03 | 637 | 0 licence files; no manifest field; **README says "MIT"**. Prose is not a grant. |
+| flashguard | [myramay/flashguard](https://github.com/myramay/flashguard) | 2026-11-18 | 43 | 0 licence files; no manifest field; no SPDX word. |
+| FlashBan | [sysoutprntlne/FlashBan](https://github.com/sysoutprntlne/FlashBan) | 2026-11-06 | 14 | 0 licence files anywhere. |
+| flashtrace | [ashrit725-beep/flashtrace](https://github.com/ashrit725-beep/flashtrace) | 2026-10-26 | 244 | 0 licence files, but `pyproject.toml` says `license = { text = "MIT" }` ⇒ **the manifest is the only grant** (the "manifest can concede" case). Treat as MIT-by-manifest and ask for a file. |
+| strobeproof | [vishnu-1709/strobeproof](https://github.com/vishnu-1709/strobeproof) | 2026-11-22 | 107 | **See the vendored-licence finding below.** 0 licence files at root; 2 deeper; both belong to a bundled dependency. The work itself is unlicensed. |
+| autoqc | [autoqc-app/autoqc](https://github.com/autoqc-app/autoqc) | 2026-04-27 | 3 | 0 licence files, **3 files total**. This is a landing page for a SaaS, not an open-source QC tool. Do not carry it as one. |
+
+**The shape of this tier is the finding.** The two MCP servers that would wire QC into an agent —
+`video-qc-mcp` and `yolo-ffmpeg-mcp` — are **both unlicensed**, while the one Apache-2.0 agent bridge
+(`kyanitelabs/mcp-video`) is a general video-editing server that happens to expose quality analysis.
+**Nobody has published a licensed agent interface to broadcast QC specifically.** That is a build,
+not a gap to route around, and it is recipe **P54**.
+
+### The two new ways licence metadata failed on this plane — both are first-hand, and both are new to this fleet
+
+**(5th known failure mode) The licence as an HTML page.** [`bavc/qctools`](https://github.com/bavc/qctools)
+is live (2026-11-24, 404 files) and its **only** licence artefact is `License.html` — 11,258 B,
+sha256 `28fffc453c89`. There is **no `LICENSE`, no `LICENSE.txt`, no `COPYING` anywhere in the tree.**
+Read as text, that page says plainly: *"QCTools is licensed under a GPLv3 License"*, with *"Additional
+rights: QCTools GUI part and FFmpeg statistics filter are licensed under a Free BSD License"*, and it
+carries two `All Rights Reserved` copyright notices (BAVC 2013–2017; RiceCapades & MediaArea.net SARL
+2018–2020). So the work is **GPL-3.0 with a BSD-licensed subpart** — strong copyleft, and a constraint
+a client must be told about. A scanner that looks for `LICENSE`/`COPYING` filenames finds nothing and
+reports *no licence*; depending on its default that reads either as "unlicensed, do not touch" or
+"unknown, probably fine". **Both readings are wrong, and the error has opposite signs.** This is why a
+web search on this repo returns contradictory licences: the licence is prose inside an About page.
+
+**(6th known failure mode) The vendored licence.** [`vishnu-1709/strobeproof`](https://github.com/vishnu-1709/strobeproof)
+has **0** licence files at root but **2** matches in the full tree. Both are the *same file* —
+`vendor/mp4box/LICENSE` and `extension/vendor/mp4box/LICENSE`, 1534 B, sha256 `ebad0332150a`,
+*"Copyright (c) 2012. Telecom ParisTech/TSI/MM/GPAC Cyril Concolato"*. They license **a bundled
+dependency**, not strobeproof. A recursive `find . -iname 'licen*'` scores this repo **licensed, twice
+over**; it is unlicensed. ⇒ **Count licence files by LOCATION, not by existence.** The root (or the
+path named by the manifest) is the only place a grant for *this* work can live. Note the second-order
+trap: the two copies are byte-identical, so a dedupe-by-hash scan would also conclude "one licence,
+consistently applied".
+
+### Byte-level calibration — the fleet's "hash or nothing" rule now holds across three licence families
+
+Measured in this pass alone, same plane, same day:
+
+| Licence family | Distinct sizes observed | The collision that proves size is not an identifier |
+|---|---|---|
+| MIT | 1063, 1064, **1067 ×2**, 1070, 1071, 1075, 1079, 1088, 1092 B | `jackships/ai-video-qc` **1067 B** `10e7a47d4b0b` vs `conneroisu/vfx-mcp` **1067 B** `2cca49075ecd` — **same size, different sha**, because both copyright lines happen to be the same length. |
+| BSD-2-Clause | **1328 ×2** B | `MediaArea/MediaInfo` **1328 B** `a8f0db97f62d` (© 2002-2025) vs `MediaArea/MediaConch_SourceCode` **1328 B** `c2b1fbf114d3` (© 2015-2018) — **same vendor, same size, different sha**, differing only in the year range. |
+| Apache-2.0 | 10,733 / 11,343 / 11,357 B | `kyanitelabs/mcp-video` 10,733 vs `Netflix/photon` 11,343 vs `carloquicho-ops/broadcastqctool` 11,357 — **three sizes for one licence**, from appendix and copyright-line variation. |
+
+This is an independent reproduction, in a different industry and in **two licence families the original
+finding did not cover** (BSD-2 and Apache-2.0, not just MIT), of the rule that `(label, size)` does not
+identify a licence file. **Record the sha256 or record nothing.**

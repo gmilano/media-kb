@@ -3684,3 +3684,64 @@ accreditation and panels, which a fork cannot supply. Sell instead on the side w
 the evidence: **their own feed, their own logs, their own ranking configuration.** That is where
 `x-algorithm` (Apache-2.0), `RecBole` (MIT) and the client's own telemetry are load-bearing, and it is
 where the four recipes **P50–P53** in `compose/patterns.md` are aimed.
+
+## The automated-QC platform tier — added 2026-12-02 (pass 71)
+
+**The shape of this layer is unusual for this KB, and it decides the sales motion.** On most planes the
+question is "which open platform do we customise". Here there are **two separable layers with opposite
+answers**: the *conformance* layer has a genuinely self-hostable, permissive platform you can build a
+business on, and the *broadcast-delivery QC* layer is held by four commercial suites that exist
+precisely because an approved-device list stands in front of one of the checks. Propose the first.
+Integrate with, rather than replace, the second.
+
+### Self-hostable and permissive — the real platforms
+
+| Platform | Repo | Licence (bytes, sha256-12) | Deployment shape | What you customise with AI on top |
+|---|---|---|---|---|
+| **MediaConch** | [MediaArea/MediaConch_SourceCode](https://github.com/MediaArea/MediaConch_SourceCode) | **BSD-2-Clause** 1,328 B `c2b1fbf114d3`, live 2026-11-30 | CLI, GUI and **server mode**; a hosted instance exists as MediaConch Online | **This is the Odoo of this plane.** Policies are **XML documents you author and version-control**, so "does this file conform" becomes a reviewable artefact rather than a vendor setting. The AI layer that earns money is *policy authoring*: turn a written delivery spec (a PDF from a broadcaster or an archive) into a MediaConch policy, and turn failures back into plain-language remediation steps. Permissive, so the policy library is yours. |
+| **MediaInfo** | [MediaArea/MediaInfo](https://github.com/MediaArea/MediaInfo) | **BSD-2-Clause** 1,328 B `a8f0db97f62d`, live 2026-12-01 | library / CLI / GUI, embeddable | The identification layer under every report. Embed rather than rebuild. |
+| **QCTools** | [bavc/qctools](https://github.com/bavc/qctools) | **GPL-3.0 + BSD subpart**, licence only as `License.html` 11,258 B `28fffc453c89`, live 2026-11-24 | analyst desktop application | Waveform/vectorscope/signalstats review for an operator. **Copyleft — it is a tool you deploy for a client's staff, not code you link into a proprietary product.** Get legal sign-off before it touches a deliverable. |
+| **dvrescue** | [mipops/dvrescue](https://github.com/mipops/dvrescue) | 1,553 B `1f5d32d4ce23`, live 2026-11-30 | CLI + GUI, capture-time | QC at the moment of tape transfer, where a defect is still attributable to the transfer and can be re-run. Build the triage agent that decides *re-capture or accept*. |
+| **IMF tooling** | [Netflix/photon](https://github.com/Netflix/photon) · [IMFTool/IMFTool](https://github.com/IMFTool/IMFTool) | Apache-2.0 11,343 B `26be8d78f6dc` · GPL-3.0 35,147 B `8ceb4b9ee5ad` | library · desktop app | Package-level validation and CPL versioning. Photon is the permissive one and the one to embed. |
+| **AS-11 / MXF** | [bbc/bmx](https://github.com/bbc/bmx) | `COPYING` 1,555 B `2df685fb22b1` (BBC), 2025-09-29 | library + CLI tools | The open implementation of the **UK** delivery wrapper. The substrate for any EMEA pre-delivery gate. |
+
+### The commercial incumbents — name them correctly, because you will integrate with them
+
+| Product | Vendor | Position on this plane |
+|---|---|---|
+| **BATON** | Interra Systems | File-based, AI/ML-assisted QC shipping **distributor test plans** (Netflix, iTunes, DPP, CableLabs, ARD-ZDF). Implements PSE against **ITU-R BT.1702, Ofcom and NAB-J** guidance. Custom enterprise pricing. |
+| **Vidchecker / Qualify QC** (and Vantage) | Telestream | File-based QC that **auto-corrects** levels, loudness and gamut and re-encodes a compliant file. The correction step, not just detection, is what the licence buys. |
+| **Pulsar** | Venera Technologies | On-premise automated file QC across audio, video, container and metadata, including HDR, 4K, **IMF/DCP** and ABR/VOD. |
+| **ICE** | Marquise Technologies | Mastering/QC for IMF and DCP packaging workflows. |
+| **Harding FPA** | Cambridge Research Systems / Whitedot Scientific | **The PSE gate itself.** Proprietary implementation of Ofcom's guidelines. Analysed content cannot be cleared for UK TV advertising without passing a PSE test, and Clearcast handles ad clearance. |
+
+### ⛔ PEAT is not an open-source option, and recording it as one is a costly error
+
+**PEAT** (Photosensitive Epilepsy Analysis Tool, Trace R&D Center, University of Maryland) is free to
+download and is widely described as open source. Measured accurately:
+
+- it is **open source *except for a proprietary analysis engine***;
+- **that engine (PSEe) is copyright Cambridge Research Systems Ltd** — the **Harding FPA vendor**, i.e.
+  the incumbent that the open tier would have to displace;
+- and its terms **prohibit using it to assess material commercially produced for television broadcast,
+  film, home entertainment or gaming** — precisely the work an AI Studios engagement is paid for;
+- Trace states a fully open successor is planned; it has not shipped.
+
+⇒ **Do not propose PEAT to a client and do not carry it as open supply.** The genuinely permissive PSE
+artefact on this plane is [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS)
+(**BSD-3-Clause**, 1,508 B `bf08b9f24b0e`) — published by a **game** publisher, because games have no
+approved-device list — with a Python port at
+[`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection) (MIT 1,088 B
+`3271429c8b61`). Both are usable; both are dormant (2025-01-14 and 2026-01-22), so budget maintenance.
+
+### The platform that is missing, and it is the sellable one
+
+**There is no open platform that runs the EBU QC Test Items as a suite and emits a broadcaster-shaped
+report.** The test catalogue is published (EBU Tech 3363 → `qc.ebu.io`), the UK specs explicitly accept
+**any** tool that runs those tests, and the individual measurements all exist in FFmpeg and in the
+permissive scanners measured this pass. What does not exist is the assembly: test selection per
+delivery spec, tolerances, pass/fail roll-up, and a report a broadcaster's QC desk will accept. The
+specs accept **PDF** today and say **XML** will be encouraged once the EBU and DPP standardise it —
+and a **human "eyeball" QC report is still required alongside** the automated one. **So the product is
+not "replace the QC operator"; it is the evidence bundle that makes the operator fast and the delivery
+auditable.** That is recipe **P54**, and it is the strongest single build on this plane.

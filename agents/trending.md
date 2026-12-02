@@ -9,6 +9,149 @@ updated: 2026-12-02
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-02 — pass 71: the automated-QC & delivery-conformance plane (**the gated and the ungated layer sit inside one document, with the same buyer, the same country and the same file — and only one of them has open supply**)
+
+**The plane.** The machine that watches picture and sound for *faults* before the file ships — black
+frames, freezes, dropped/duplicate frames, field order, silence, clipping, loudness, gamut — plus the
+one check that is a safety duty rather than a preference: **photosensitive-epilepsy (PSE) flash
+analysis**. Virgin before this pass by anchored census (`harding` 0, `photosensitiv` 0, `PSE` 0,
+`black frame` 0, `baseband` 0, `interlace` 0, `gamut` 0, `epilep` 0).
+
+**⛔ No ★ anywhere in this pass, and it is a declared limit.** `api.github.com`, `github.com` HTML and
+`codeload` **all return HTTP 403** through this session's proxy; only `raw.githubusercontent.com` and
+git smart-HTTP work. Stars, forks and issue counts were **not measurable** and are **not reported**.
+Substituted, all first-hand: `--depth 1` clone per repo → last-commit date + tree file count; licence
+read as **bytes** with size and sha256. **35/35 repository URLs re-resolved live at publish time via
+`git ls-remote`, 0 dead, 3 negative controls correctly dead.**
+
+### New this week — what moved
+
+- **`ihsanaking2/reelcheck`** (MIT 1,079 B `cc388db3c879`, 26 files) pushed **2026-12-01**, the day
+  before this pass. Frozen/black/empty picture, EBU R128, contact sheets. An ffmpeg wrapper.
+- **`MediaArea/MediaInfo`** (BSD-2-Clause 1,328 B `a8f0db97f62d`, 911 files) pushed **2026-12-01**.
+- **`MediaArea/MediaConch_SourceCode`** (BSD-2-Clause 1,328 B `c2b1fbf114d3`, 470 files) pushed
+  **2026-11-30** — the permissive anchor of this plane, and **not** the slug most write-ups link.
+- **`mipops/dvrescue`** (1,553 B `1f5d32d4ce23`, 1,380 files) pushed **2026-11-30**; `Netflix/vmaf`
+  (BSD-2-Clause-Patent 2,833 B `a6fdb51d02b9`) pushed **2026-11-30**.
+- **`walid-111/video-qc-mcp`** pushed **2026-11-28** — 11 files, **and unlicensed three ways** (no
+  licence file anywhere in tree, no `license` field in `pyproject.toml`, no SPDX word in README).
+- **`vishnu-1709/strobeproof`** pushed **2026-11-22** — 107 files, and the source of this pass's
+  vendored-licence finding below.
+
+### ★★★ The central finding: the gate test runs inside ONE document
+
+The UK delivery specification (ITV AS-11 v6.4, August 2024; Channel 4 DPP v5.2) contains **two kinds of
+check**, and they behave in exactly opposite ways:
+
+1. **The ungated layer.** For the automated QC tests, the spec says *any device that carries out the
+   DPP AQC tests based on the **EBU QC Test Items** can be used*. The catalogue is **published** —
+   first as **EBU Tech 3363**, now maintained online at **`qc.ebu.io`** — with hundreds of test
+   definitions each carrying references, tolerances and an example, explicitly so that different tools
+   give **comparable** results. Open spec, no gatekeeper, outcome-based. **And open implementations of
+   the individual checks are everywhere** (FFmpeg `blackdetect`, `freezedetect`, `ebur128`, `idet`,
+   `signalstats`, plus eight permissive scanners measured this pass).
+2. **The gated layer.** In the *same document*: PSE *"must be tested using any file-based PSE device
+   that meets the guidance given by Ofcom"*, and **"the DPP maintains a list of devices"**. AS-11
+   container conformance requires a tool holding an **AMWA Format Conformance Testing Certificate**.
+   **Open supply in this layer, usable commercially: none.**
+
+**Same buyer, same country, same file, same week — and the only variable is whether an approved-device
+list stands in front of the check.** This is the cleanest form the fleet's structural law has taken,
+because the control is internal to one instrument rather than across two jurisdictions. It also adds a
+**third gate type** to the fleet's catalogue: pass 70 found gating by **accreditation** (DSA Art 40
+vetted researchers, EMEA) and by **incorporation/nationality** (CAC algorithm filing, China). This
+plane adds gating by **device approval and certification** — and the effect on the open market is
+identical. **It is the existence of a gate, not its kind, that empties the layer.**
+
+### ★★★ And the answer to the inherited N110 refinement is YES — the incumbent owns the free tool's engine
+
+The fleet's standing instruction is to check, before calling a tier immature, whether the entry level
+is already occupied by a tool that is **free and blessed by the incumbent**. On this plane it is, and
+the arrangement is sharper than expected:
+
+- **PEAT** (Photosensitive Epilepsy Analysis Tool, Trace R&D Center, University of Maryland) is free to
+  download and describes itself as **open-source *except for a proprietary analysis engine***.
+- **That engine — the PSEe engine — is copyright Cambridge Research Systems Ltd**, i.e. **the Harding
+  FPA vendor**: the incumbent whose proprietary implementation of Ofcom's guidelines is the de-facto
+  gate. The open part is the UI.
+- **And PEAT's terms prohibit using it to assess material commercially produced for television
+  broadcast, film, home entertainment or gaming.** The free tool is contractually barred from the
+  exact commercial use this KB exists to serve.
+- Trace states a fully open successor is planned. Not shipped.
+
+⇒ **The tier is not immature, it is foreclosed.** An open UI wrapped around the incumbent's engine,
+with a field-of-use restriction excluding the paying market, is not a starting point — it is the moat.
+Do not propose PEAT to a client, and do not record it as open-source supply.
+
+### ★★★ The leak came from the industry with no gate — and it is BSD-3-Clause
+
+[`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) — **BSD-3-Clause verbatim**,
+`LICENSE.txt` 1,508 B sha256 `bf08b9f24b0e`, three clauses with *"Neither the name of Electronic Arts"*,
+113 files — is a working photosensitivity analyser published by a **AAA game publisher**. Games face
+no approved-device list, so the artefact that broadcast's gate prevented appeared next door and is
+**importable**, with a Python port at [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection)
+(MIT 1,088 B `3271429c8b61`). **The one caveat is maintenance: IRIS's last commit is 2025-01-14,
+dormant ~23 months.** Adopting it means adopting its upkeep — which is a far better problem than a
+device list.
+
+### ★★★ Five guidelines, numerically incompatible — so "PSE-compliant" cannot be a property of a binary
+
+Per the TRACE gap analysis (ACM `10.1145/3694790`, also `PMC11872230`), five standards govern this one
+check — **UK/Ofcom, Japan NHK/JBA, ISO, ITU-R (BT.1702-3, Nov 2023) and W3C/WCAG** — and they disagree
+on the measurement itself, not merely the tolerance:
+
+- **Area:** all set the threshold at **25% of screen**, *except* WCAG, which uses **0.006 steradians of
+  any 10° subset** — i.e. a central-vision model, not a screen-fraction model.
+- **Rate:** ITU-R caps flashing above **3 flashes/s**; **Japan uses two luminance bands** — ≤**5
+  flashes/s for up to 2 s** at a 20–40 cd/m² difference, ≤**3 flashes/s** at ≥40 cd/m². Japan is the
+  only jurisdiction that structures it this way, and it is the stricter regime in substance.
+- **Extended flashing:** ISO, Ofcom and ITU-R all *mention* flashing beyond 5 s and **none of them give
+  a threshold** — an obligation with no number attached.
+- **Display drift:** thresholds are **absolute luminance differences**, so a flash sitting exactly at
+  the 20 cd/m² limit on a 200 cd/m² display is roughly **50 cd/m²** on a 500 cd/m² one. The spec ages
+  as panels brighten. ITU-R and Japan define HDR maxima (**1,000 cd/m² HLG, 10,000 cd/m² PQ**).
+
+⇒ **Architectural consequence, and it is the whole product decision:** the thresholds are
+**configuration data**, not code. A single binary cannot be globally compliant; it can only be
+compliant *against a named profile*. Build the profile matrix as a versioned data file with the
+jurisdiction, the standard, the revision and the numbers — and make the report state which profile it
+ran. That is recipe **P55**.
+
+### Licence metadata failed in two NEW ways, both measured first-hand
+
+- **(5th) The licence as an HTML page.** `bavc/qctools` is **GPL-3.0 with a BSD subpart**, and its only
+  licence artefact is `License.html` (11,258 B `28fffc453c89`). **No `LICENSE`, no `COPYING` anywhere in
+  the tree.** A filename-based scanner reports "no licence" on a copyleft work — and the error has
+  **opposite signs** depending on the scanner's default ("unlicensed, avoid" vs "unknown, probably
+  fine"). This is why public sources contradict each other on this repo's licence.
+- **(6th) The vendored licence.** `vishnu-1709/strobeproof` has **0** licence files at root and **2**
+  deeper — both the *same* bundled GPAC/mp4box file (1,534 B `ebad0332150a`, Telecom ParisTech),
+  duplicated under `vendor/` and `extension/vendor/`. They license a **dependency**. The project is
+  unlicensed, and a recursive `find -iname 'licen*'` scores it **licensed twice over**. ⇒ **Count
+  licence files by LOCATION, not existence.** Second-order trap: the copies are byte-identical, so a
+  dedupe-by-hash pass would also conclude "one licence, consistently applied".
+
+### Byte calibration now spans three licence families
+
+MIT appeared at **nine distinct sizes** in this pass, with a collision: `jackships/ai-video-qc` **1067 B**
+`10e7a47d4b0b` vs `conneroisu/vfx-mcp` **1067 B** `2cca49075ecd` — same size, different sha. BSD-2
+collided too, inside one vendor: `MediaInfo` **1328 B** `a8f0db97f62d` (© 2002-2025) vs
+`MediaConch_SourceCode` **1328 B** `c2b1fbf114d3` (© 2015-2018). Apache-2.0 appeared at **three** sizes
+(10,733 / 11,343 / 11,357 B). ⇒ Independent reproduction of the fleet's rule **in two licence families
+it had not previously covered**. **Record the sha256 or record nothing.**
+
+### Source grade
+
+**Primary and reproducible:** every repository fact — liveness, HEAD, last-commit date, tree file
+count, licence bytes/size/sha256, absence of a licence proven by whole-tree search. 35/35 slugs
+re-resolved at publish time.
+**Secondary (unverifiable from here):** every regulatory, standards and market statement — **9 of 9
+primary sources returned HTTP 000**: `qc.ebu.io`, `tech.ebu.ch` (Tech 3363), `thedpp.com`,
+`trace.umd.edu/peat`, `hardingfpa.com`, the ITU-R BT.1702-3 PDF at `itu.int`, `pmc.ncbi.nlm.nih.gov`,
+`ancine.gov.br`. **This is the ninth consecutive pass in this fleet with zero readable primary
+regulatory text.** No threshold, date or device-list claim here should reach a client commitment
+without being re-read from the official source.
+
 ## 2026-12-02 — pass 70: the recommender & feed-governance plane (**the platform published its own ranker under Apache-2.0 at 34,478★ — and the accountability tier is still a graveyard, because what is gated is observation, not code**)
 
 Plane chosen by word-boundaried grep across all eight files **before any web call**.

@@ -13691,3 +13691,154 @@ script that for each block the nearest preceding `##` is `## Opportunities by re
 preceding bare region `###` is the correct region. **The pre-existing drift was not restructured**,
 because cross-references in `compose/patterns.md` resolve to the current layout. Legal KB pass 21
 recorded the same class of defect and made the same call.
+
+## Market size — pass 71 (2026-12-02): the automated-QC segment, sized three ways with incompatible scopes
+
+**Treat as a range with the scope named, never as a number.** Three aggregator figures were located and
+they do not describe the same thing:
+
+| Figure | Year | Scope as stated | Source grade |
+|---|---|---|---|
+| **USD 210 M**, forecast **USD 670 M by 2033** | 2024 | "file-based QC market" | market-research aggregator |
+| **USD 251.8 M**, CAGR **10.7%** | 2024 | "file-based QC market" | different aggregator, same nominal scope |
+| **USD 1.74 B** | 2024 | "post-production QC automation market" | aggregator, **broader scope** |
+
+Two reports claiming the **same** scope differ by **~20%** ($210 M vs $251.8 M), and the third is
+**~7×** the first because it absorbs post-production workflow automation. **Media & entertainment is
+the largest end-user segment** of file-based QC — one report puts it above **52%** of 2024 demand,
+which is the most useful figure here because it is a share rather than a level.
+
+**The refusal:** no figure below the segment level is stated in this pass. **There is no locatable
+market sizing for PSE/flash-safety analysis specifically**, which is unsurprising given that the
+category is effectively one proprietary vendor plus a buyer-maintained device list. Any PSE "market
+size" presented to a client should be flagged as unsourced.
+
+**Key players, named correctly:** **Interra Systems** (BATON), **Telestream** (Vidchecker, Qualify QC,
+Vantage), **Venera Technologies** (Pulsar), **Tektronix**, **Marquise Technologies** (ICE) on the QC
+suite side; **Cambridge Research Systems / Whitedot Scientific** (Harding FPA) holding the PSE gate,
+with **Clearcast** handling UK ad clearance. Open-source counterparts and their measured licences are
+in `repos/foundations.md` and `verticals/solutions.md` (pass 71).
+
+## Opportunities by region — pass 71 (2026-12-02): the automated-QC & delivery-conformance plane
+
+**The regional variable on this plane is not adoption or budget — it is *who writes the specification*,
+and that changes the deliverable in each region.** EMEA publishes the test catalogue; North America's
+operative spec is a private platform contract; APAC's rule is the oldest, strictest and the only one
+that followed content onto streaming; LATAM's obligation is about accessibility tracks and is directly
+machine-checkable. All four are placed below. None of this is a LATAM-first plane, and none of it is a
+North-America-first plane.
+
+### North America
+
+**What is true.** No federal PSE duty and no public national QC catalogue. The operative specification
+is a **platform delivery test plan** — Interra BATON ships prepackaged Netflix, iTunes, DPP, CableLabs
+and ARD-ZDF plans, which is the clearest evidence available that the specs in commercial use are
+**private contracts, not published standards**. Meanwhile the platform **did** open the format layer:
+[`Netflix/photon`](https://github.com/Netflix/photon) (**Apache-2.0**, 11,343 B `26be8d78f6dc`, live
+2026-11-20) validates IMF, the package format Netflix receives. **The incumbent opens the format and
+keeps the judgement** — the same move pass 70 recorded when a platform open-sourced its ranker.
+
+**The engagement.** A **pre-submission gate against a private spec**: ingest the client's distributor
+test plan, implement the checkable subset on the permissive substrate (Photon for package validity,
+MediaConch for policy conformance, FFmpeg filters for baseband defects, `Netflix/vmaf` — BSD-2-Clause-Patent,
+2,833 B `a6fdb51d02b9` — for encode degradation), and produce the rejection-reason report *before*
+submission. The value is measured in avoided re-deliveries, and the buyer is the content owner, not the
+platform. **Sell this as margin recovery, not compliance** — there is no regulator to invoke.
+
+**The constraint to state in the first meeting.** The test plan is usually under NDA, so the policy
+library you build is the **client's**, not a reusable Globant asset. Price accordingly, and keep the
+*engine* reusable while the *policies* stay with the client.
+
+### EMEA
+
+**What is true, and it is the sharpest commercial fact on this plane.** The UK programme delivery
+specification (ITV AS-11 **v6.4, August 2024**; Channel 4 DPP **v5.2**) permits **any** device that runs
+the **DPP AQC tests based on the EBU QC Test Items** — a catalogue published as **EBU Tech 3363** and
+maintained at **`qc.ebu.io`**, with hundreds of definitions carrying references, tolerances and worked
+examples, published expressly so different tools agree. **But in the same document, PSE must be tested
+with a device from the list the DPP maintains, and AS-11 container conformance needs an AMWA Format
+Conformance Testing Certificate.** One document, one gated layer, one ungated layer.
+
+**The engagement — and it is the largest buildable hole on the plane.** Build the **assembled EBU QC
+Test Items suite with a broadcaster-shaped report**: test selection per delivery spec, tolerances,
+pass/fail roll-up, remediation guidance. The checks exist in FFmpeg and in `bbc/bmx` (`COPYING` 1,555 B
+`2df685fb22b1`) for the AS-11 wrapper; the **assembly does not exist in the open**. Two specification
+details decide the product shape: reports are accepted as **PDF** today with **XML** to be encouraged
+once the EBU and DPP standardise it, and a **human "eyeball" QC report is still required alongside the
+automated one**. ⇒ **The product is the evidence bundle, not the replacement of the QC operator.**
+
+**What to buy rather than build, and say so unprompted.** The PSE check. Do not propose to displace the
+device list, and **do not propose PEAT** — it runs Cambridge Research Systems' proprietary PSEe engine
+and its terms **prohibit assessing material commercially produced for broadcast, film, home
+entertainment or gaming**. Quote the line item for a listed device and move on. Telling a UK
+broadcaster you will "open-source the Harding test" destroys credibility in one sentence.
+
+**Second EMEA note.** `bavc/qctools` is **GPL-3.0** (licence delivered only as `License.html`, 11,258 B
+`28fffc453c89`). It is excellent for a client's own QC desk and **must not be linked into a proprietary
+deliverable** without legal sign-off.
+
+### APAC
+
+**What is true.** The region's rule is the **oldest and strictest**, and it exists because of an
+incident: after **"Pokémon Shock" (16 December 1997**, episode 38 *Dennō Senshi Porygon*; casualty
+figures vary by source, one reports 651), **NHK and the National Association of Commercial Broadcasters
+in Japan — now the JBA — issued "Guidelines for Animation and Other Video Techniques" in April 1998.**
+Japan is the only jurisdiction using **two luminance bands** (≤5 flashes/s for up to 2 s at 20–40
+cd/m²; ≤3 flashes/s at ≥40 cd/m²) and it defines HDR maxima (1,000 cd/m² HLG, 10,000 cd/m² PQ).
+Critically, **PSE testing in Japan covers anime on broadcast *and* streaming** — the duty followed the
+content to the new channel, which neither EMEA's nor NA's regimes have done.
+
+**The engagement.** A **flash-safety gate for animation that runs on both the broadcast and the
+streaming path**, implemented on `electronicarts/IRIS` (**BSD-3-Clause**, 1,508 B `bf08b9f24b0e`) or its
+MIT port `tokoroten/iris-pse-detection` (1,088 B `3271429c8b61`), configured to the **Japan two-band
+profile** rather than the ITU default. This is the one region where the PSE check is **not** behind a
+device list in the way the UK's is, so the open artefact is directly deployable — and the buyer
+(an anime studio or streaming licensor) carries real exposure.
+
+**Wider APAC adoption context.** Broadcaster AI use is real and running — Mediacorp (Singapore) on
+audience preference modelling, RTM (Malaysia) on archive tagging, TVRI (Indonesia) on upscaling vintage
+footage — while governance lags: AI-content **labelling** is the common regulatory thread (Vietnam's
+press-agency labelling decree, India's February 2026 IT-rules amendment, China's expanded labelling
+enforcement, Singapore's March 2026 AI app disclosure labels), and Australia's **ACMA** has published
+sector papers mapping AI use across television, radio and news. Those are disclosure duties, not QC
+duties — do not conflate them with this plane when scoping.
+
+**Declared gap:** **ARIB's role in PSE could not be confirmed**, and the Japanese thresholds above come
+from the TRACE gap analysis and secondary summaries, not from NHK/JBA documents. The original
+guidelines must be read before a Japanese client commitment.
+
+### LATAM
+
+**What is true, and it is the most directly buildable obligation on this plane.** Brazil's ANCINE
+legal-deposit rules (**IN 125/2015–2016**, with IN 150/2019 naming the **Cinemateca Brasileira** as the
+deposit destination) require the deposited work to contain the **mandatory accessibility services —
+legendagem descritiva, Libras and audiodescrição — and to be viewable with *and without* each of them,
+in sync.** Project completion depends on ANCINE approving the deposit. Separately, CPB registration
+specifies a concrete delivery format: **MP4/H.264, 24p or 30p, up to 1920×1080, AAC or MP3 stereo
+48–96 kHz**, with the finished copy uploaded within **30 days** through the Central de Conteúdo de
+Obras Audiovisuais.
+
+**Why this is the standout engagement.** That deposit requirement is a **QC specification in all but
+name**: presence, separability and synchronisation of three accessibility tracks, plus a format
+conformance check. And the archival target format reported for the Cinemateca's deposit manual is
+**Matroska/MKV with FFV1 and FLAC 48 kHz** (access copy in H.265) — which is **precisely the format
+family [`MediaArea/MediaConch_SourceCode`](https://github.com/MediaArea/MediaConch_SourceCode)
+(BSD-2-Clause, 1,328 B `c2b1fbf114d3`, live 2026-11-30) was built to conformance-check**, with policies
+expressed as XML you author and version-control. ⇒ **A permissive, maintained, purpose-built open
+checker already exists for a legally mandated LATAM deliverable.** That is recipe **P57**, and it is
+the shortest path from an open repository to a statutory obligation anywhere in this pass.
+
+**Two caveats that must travel with this opportunity.** (1) The **MKV/FFV1/FLAC detail comes from a
+secondary industry source** describing a Cinemateca "Manual para Depósito Legal de Obras
+Audiovisuais" dated **November 2025**; the manual itself was not readable from this environment and
+**must be obtained before scoping**. (2) **Normative currency is uncertain**: **IN 158/2021 was
+revoked by IN 173 of 31/07/2025** per a legislative tracker, so the governing instrument must be
+confirmed on ANCINE's own site before any rule is quoted to a client. `ancine.gov.br` returned
+**HTTP 000** from here.
+
+**Declared gap for the rest of the region.** No QC or delivery-specification material was located for
+**Mexico, Argentina, Colombia, Chile or Peru** on this plane. Searching in Portuguese surfaced Brazil's
+instruments where the English-language search had returned nothing, which indicates the gap for the
+Spanish-speaking markets is **at least partly a language limit of the search and not only absence of
+regulation** — the same caution the fleet recorded for APAC. A Spanish-language pass over Mexican and
+Argentine broadcast delivery norms is the obvious next step and is **not** claimed as done here.

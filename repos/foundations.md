@@ -7077,3 +7077,68 @@ the list did not contain. The legal KB's pass 21 added `LICENSE-*` to the name l
 **`LICENCE.*`**. The absence was caught only because the API disagreed with the byte probe, which is the
 same cross-check that caught the zero-byte file in legal pass 21: **when the API and the byte probe
 disagree, the byte probe is the one that is wrong until proven otherwise.**
+
+## Pass 71 (2026-12-02) — the automated-QC & delivery-conformance substrate
+
+**What a QC claim is actually built on.** Below the scanners is a substrate of four things: the
+**engine** that decodes and measures, the **conformance checkers** that compare a file to a written
+policy, the **format libraries** that know what the delivery wrapper is supposed to look like, and the
+**perceptual metric** that says whether an encode degraded. All licences below were read as bytes
+(size + sha256) from a `--depth 1` clone or from `raw.githubusercontent.com`. **No star counts appear
+in this pass** — `api.github.com`, `github.com` HTML and `codeload` are all HTTP 403 through this
+session's proxy, so ★ was not measurable and is not reported. Last-commit dates and tree file counts
+are first-hand from the clones.
+
+### The engine — everything on this plane is a wrapper around it
+
+| Repo | Licence (bytes, sha256-12) | Why it is the floor |
+|---|---|---|
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | `LICENSE.md` 4,352 B `e6dc72d5665a`; `COPYING.LGPLv2.1` 26,517 B `246041b6ecf9`; `COPYING.GPLv2` 18,092 B `8177f9751321` | **LGPL-2.1+ by default, GPL-2+ when built with GPL components.** Every QC tool measured in this pass — without exception — calls `blackdetect`, `freezedetect`, `volumedetect`, `ebur128`, `idet` or `signalstats`. The licence you ship depends on your *build flags*, not on this repo: enable a GPL component and your binary is GPL. Decide this on day one of an engagement. |
+
+### Conformance checkers — a file versus a written policy
+
+| Repo | Licence (bytes, sha256-12) | Last commit | Files | Role |
+|---|---|---|---|---|
+| [MediaArea/MediaConch_SourceCode](https://github.com/MediaArea/MediaConch_SourceCode) | **BSD-2-Clause** verbatim, `LICENSE` 1,328 B `c2b1fbf114d3` (© 2015-2018 MediaArea.net SARL) | **2026-11-30** | 470 | **The permissive anchor of this plane.** Implementation checker, policy checker, reporter and fixer for preservation-grade AV — Matroska, FFV1, LPCM. Policies are XML you author, so "conformance" becomes a file you version-control. |
+| [MediaArea/MediaConch](https://github.com/MediaArea/MediaConch) | licence artefact is `License.html` 1,130 B `e3499e08f0ef`, **no copyright line** | **2021-09-29** | 1,328 | **The trap.** This is the slug most write-ups link, it is the PREFORMA-era repo, and it has been **dormant for over five years**. Its licence artefact is a 1.1 KB HTML stub. Build against `MediaConch_SourceCode`, not this. |
+| [MediaArea/MediaInfo](https://github.com/MediaArea/MediaInfo) | **BSD-2-Clause** `LICENSE` 1,328 B `a8f0db97f62d` (© 2002-2025); also `License.html` 4,729 B `d68413f8d200` | **2026-12-01** | 911 | Technical metadata extraction — the layer every QC report's "what is this file" section comes from. Pushed the day before this pass. Permissive and genuinely maintained. |
+| [bavc/qctools](https://github.com/bavc/qctools) | **GPL-3.0, with BSD for the GUI part and the FFmpeg statistics filter** — and the *only* licence artefact in the tree is `License.html` 11,258 B `28fffc453c89` | 2026-11-24 | 404 | The analyst-facing waveform/vectorscope QC application for video preservation. Live and useful. **Copyleft: it does not go into a proprietary client deliverable without legal sign-off**, and no `LICENSE`/`COPYING` file exists to tell a scanner that. |
+
+### Delivery-format libraries — what the wrapper is supposed to look like
+
+| Repo | Licence (bytes, sha256-12) | Last commit | Files | Role |
+|---|---|---|---|---|
+| [bbc/bmx](https://github.com/bbc/bmx) | `COPYING` 1,555 B `2df685fb22b1` (© 2014, British Broadcasting Corporation) | 2025-09-29 | 1,620 | **The open implementation of the UK delivery format.** MXF reading/writing including the AS-11 shims that the DPP spec is built on. If an EMEA engagement mentions AS-11, this is the library — from the broadcaster that co-wrote the spec. Dormant ~14 months, which matters less for a format library than for a scanner. |
+| [Netflix/photon](https://github.com/Netflix/photon) | **Apache-2.0** `LICENSE` 11,343 B `26be8d78f6dc` | 2026-11-20 | 777 | IMF (Interoperable Master Format) validation. **Already in this file from an earlier pass; it is repeated here because it is the bridge**: in North America the delivery spec is a *platform's* spec, and this is the platform publishing the validator for the package format it receives. |
+| [IMFTool/IMFTool](https://github.com/IMFTool/IMFTool) | **GPL-3.0** `LICENSE` 35,147 B `8ceb4b9ee5ad` **plus** `LICENSE.txt` 1,298 B `d7a84b9f6b42` (© Sandflow Consulting LLC) | 2026-10-26 | 509 | Editing IMF CPLs and versioning an existing IMF package. **Two grants in one tree**: GPL-3.0 for the application, a separate permissive grant for the Sandflow-authored part. Read both before reuse. |
+| [cinecert/asdcplib](https://github.com/cinecert/asdcplib) | `COPYING` 3,047 B `a6308c8ab466` ("AS-DCP Lib is Copyright (c) 2003-2012, John Hurst") | 2026-11-19 | 175 | The DCP/AS-DCP substrate — MXF essence for digital cinema, and the layer a KDM or DCP conformance claim rests on. Custom BSD-style grant held by an individual, not an institution: note the bus factor. |
+
+### Perceptual metric — "did the encode degrade", which is a different question from "is the file broken"
+
+| Repo | Licence (bytes, sha256-12) | Last commit | Files | Role |
+|---|---|---|---|---|
+| [Netflix/vmaf](https://github.com/Netflix/vmaf) | **BSD-2-Clause-Patent** — `LICENSE` 2,833 B `a6fdb51d02b9`, self-declaring `SPDX short identifier: BSD-2-Clause-Patent` on line 2 | **2026-11-30** | 1,031 | The de-facto perceptual quality metric, exposed through FFmpeg as `libvmaf`. **The patent grant is the point**: it is a permissive licence *with* an express patent licence, which is a materially better posture for a client deliverable than bare BSD-2. Do not flatten it to "BSD" in a licence register. |
+
+### The signal-capture edge — and a fork proven by bytes
+
+| Repo | Licence (bytes, sha256-12) | Last commit | Files | Verdict |
+|---|---|---|---|---|
+| [mipops/dvrescue](https://github.com/mipops/dvrescue) | `LICENSE.txt` 1,553 B `1f5d32d4ce23` (© 2019-2020, Moving Image Preservation of Puget Sound) | **2026-11-30** | 1,380 | **The live upstream.** DV-tape migration with per-frame error reporting — QC at the moment of capture, where defects are still attributable to the transfer. |
+| [MediaArea/dvrescue](https://github.com/MediaArea/dvrescue) | **identical licence bytes**: 1,553 B `1f5d32d4ce23` | 2026-08-10 | **1,380 (identical count)** | **The fork, and it is ~3.6 months behind.** Byte-identical licence and identical tree size, different HEAD and different last-commit date. Build from `mipops`. |
+
+**And the slug to not reach for:** `amiaopensource/dvrescue` **does not resolve** (`git ls-remote`
+returns no ref — the same signal a non-existent repo gives, verified against two negative controls in
+the same run). dvrescue is widely discussed in preservation circles under the AMIA Open Source banner;
+the code is not at that path. **Re-resolve community-attributed slugs before publishing them.**
+
+### What is NOT here, stated so the gap is legible rather than silent
+
+- **No open implementation of the EBU QC Test Items as a suite.** The catalogue is published (see
+  `intel/trends.md` pass 71 — EBU Tech 3363, now maintained at `qc.ebu.io`) and the UK delivery specs
+  explicitly permit **any** tool that runs the tests. Individual checks exist all over FFmpeg. **The
+  assembled, reportable suite does not exist in the open.** That is the single largest buildable hole
+  on this plane.
+- **No open PSE analyser carrying an institutional broadcast warranty.** `electronicarts/IRIS`
+  (BSD-3-Clause, in `agents/top.md`) is the closest thing and it comes from games, not broadcast.
+- **No open XML QC-report schema implementation.** The UK specs accept PDF reports now and say XML
+  will be encouraged "once standardised by the EBU group and the DPP". Nothing open emits it.

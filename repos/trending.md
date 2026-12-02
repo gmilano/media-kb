@@ -10,6 +10,61 @@ updated: 2026-12-02
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-02 — pass 71: the automated-QC & delivery-conformance infrastructure tier (**the permissive anchor of this plane is live and nobody links it — the slug everyone links has been dormant for five years**)
+
+**Measurement basis, and its limit.** `api.github.com`, `github.com` HTML and `codeload` all return
+**HTTP 403** through this session's proxy; only `raw.githubusercontent.com` and git smart-HTTP are
+reachable. **No ★ or fork figure is reported in this tier.** Every row below is first-hand from a
+`--depth 1` clone (last-commit date, tree file count) plus the licence read as **bytes** with size and
+sha256. **35/35 slugs re-resolved live at publish time; 0 dead; 3 negative controls correctly dead.**
+
+### The substrate, measured
+
+| Repo | Licence (bytes, sha256-12) | Last commit | Files | Note |
+|---|---|---|---|---|
+| [MediaArea/MediaConch_SourceCode](https://github.com/MediaArea/MediaConch_SourceCode) | **BSD-2-Clause** 1,328 B `c2b1fbf114d3` | **2026-11-30** | 470 | Live, permissive, policy-driven conformance checking. **Build here.** |
+| [MediaArea/MediaConch](https://github.com/MediaArea/MediaConch) | `License.html` 1,130 B `e3499e08f0ef`, no copyright line | **2021-09-29** | 1,328 | The PREFORMA-era slug, **dormant 5+ years**, and the one most write-ups cite. |
+| [MediaArea/MediaInfo](https://github.com/MediaArea/MediaInfo) | **BSD-2-Clause** 1,328 B `a8f0db97f62d` | **2026-12-01** | 911 | Technical metadata. Pushed the day before this pass. |
+| [bavc/qctools](https://github.com/bavc/qctools) | **GPL-3.0 + BSD subpart**, delivered **only** as `License.html` 11,258 B `28fffc453c89` | 2026-11-24 | 404 | Live and strong. Copyleft — and no `LICENSE`/`COPYING` file exists to tell a scanner so. |
+| [mipops/dvrescue](https://github.com/mipops/dvrescue) | 1,553 B `1f5d32d4ce23` | **2026-11-30** | 1,380 | **Upstream.** DV migration with per-frame error reporting. |
+| [MediaArea/dvrescue](https://github.com/MediaArea/dvrescue) | **identical bytes** 1,553 B `1f5d32d4ce23` | 2026-08-10 | **1,380** | **Fork, ~3.6 months behind** — proven by identical licence bytes *and* identical tree size. |
+| [Netflix/vmaf](https://github.com/Netflix/vmaf) | **BSD-2-Clause-Patent** 2,833 B `a6fdb51d02b9` | **2026-11-30** | 1,031 | Permissive **with an express patent grant**. Do not flatten to "BSD" in a licence register. |
+| [Netflix/photon](https://github.com/Netflix/photon) | **Apache-2.0** 11,343 B `26be8d78f6dc` | 2026-11-20 | 777 | IMF validation — the platform publishing the validator for the format it receives. |
+| [IMFTool/IMFTool](https://github.com/IMFTool/IMFTool) | **GPL-3.0** 35,147 B `8ceb4b9ee5ad` **+** `LICENSE.txt` 1,298 B `d7a84b9f6b42` (Sandflow) | 2026-10-26 | 509 | **Two grants in one tree.** |
+| [cinecert/asdcplib](https://github.com/cinecert/asdcplib) | `COPYING` 3,047 B `a6308c8ab466` (John Hurst) | 2026-11-19 | 175 | DCP/AS-DCP substrate. Grant held by an individual — note the bus factor. |
+| [bbc/bmx](https://github.com/bbc/bmx) | `COPYING` 1,555 B `2df685fb22b1` (BBC) | 2025-09-29 | 1,620 | **The open implementation of AS-11/MXF**, from the broadcaster that co-wrote the UK spec. |
+| [electronicarts/IRIS](https://github.com/electronicarts/IRIS) | **BSD-3-Clause** 1,508 B `bf08b9f24b0e` | 2025-01-14 | 113 | The permissive PSE analyser — **from games, not broadcast.** Dormant ~23 months. |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | `LICENSE.md` 4,352 B `e6dc72d5665a`; LGPL-2.1 26,517 B `246041b6ecf9`; GPL-2 18,092 B `8177f9751321` | live | — | **The licence you ship depends on your build flags, not on this repo.** |
+
+### ★★★ The controlled test, and it is inside a single document this time
+
+Pass 69 ran its controlled test inside one standards family; pass 70 ran it across two jurisdictions.
+**This pass runs it inside one specification.** The UK delivery spec (ITV AS-11 v6.4, Aug 2024;
+Channel 4 DPP v5.2) permits **any** tool for the automated QC tests — because those tests are the
+**published EBU QC Test Items** (ex **EBU Tech 3363**, now maintained at **`qc.ebu.io`**: hundreds of
+definitions with references, tolerances and worked examples, published *expressly* so different tools
+agree). In the *same document*, **PSE must be checked with a device from the list the DPP maintains**,
+and AS-11 container conformance needs an **AMWA Format Conformance Testing Certificate**.
+
+Open spec + no gatekeeper ⇒ **supply exists** (FFmpeg filters plus eight permissive scanners).
+Open spec + **approved-device list** ⇒ **supply is zero**, and the free entrant (**PEAT**) runs
+**Cambridge Research Systems' proprietary PSEe engine** — the Harding vendor — under terms that
+**prohibit assessing material commercially produced for broadcast, film, home entertainment or
+gaming**. ⇒ A **third gate type** for the fleet's catalogue, after accreditation (pass 70, EMEA) and
+incorporation (pass 70, China): **certification / approved-device lists**. Same outcome.
+
+### What is missing, stated explicitly
+
+- **No open assembled EBU QC Test Items suite.** Individual checks are everywhere; the reportable
+  suite is nowhere. Largest buildable hole on this plane.
+- **No open emitter of the XML QC report** the UK specs say will be encouraged once the EBU and DPP
+  standardise it. PDF is what is accepted today — alongside a **human "eyeball" QC report**, which the
+  specs still require. **Full automation is therefore not the product; the evidence bundle is.**
+- **No licensed agent interface to broadcast QC.** Both QC-specific MCP servers measured
+  (`walid-111/video-qc-mcp`, `stiglau/yolo-ffmpeg-mcp`) are **unlicensed**; the one Apache-2.0 bridge
+  (`kyanitelabs/mcp-video`, 10,733 B `733474b93e5d`, 2,163 files, 2026-11-24) is a general video
+  server that happens to expose quality analysis.
+
 ## 2026-12-02 — pass 70: the feed-governance infrastructure tier (**one regulation, two data regimes, opposite outcomes — the controlled test is inside a single instrument this time**)
 
 Infrastructure and platform tier for the recommender / feed-governance plane. All stars, forks and push

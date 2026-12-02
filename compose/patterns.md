@@ -10788,3 +10788,237 @@ client who discovers that mid-project is right to be angry.
 **Frontier:** Globant builds the intake, the log, the generator and the evidence trail. **The platform's
 own officers approve and publish the report**, which is a corporate representation to a court-imposed
 duty.
+
+## P54 — The DPP-shaped pre-delivery gate: open where the spec is open, bought where the device list bites (EMEA / UK)
+
+**The buyer and the trigger.** A UK post house, distributor or producer delivering to ITV or Channel 4
+against **AS-11 v6.4 (Aug 2024)** / **DPP v5.2**, who is paying for re-deliveries caused by faults
+found at the broadcaster's QC desk rather than their own.
+
+**Why this build is legitimate rather than wishful.** The spec itself says *any device that carries out
+the DPP AQC tests based on the **EBU QC Test Items** can be used*. The catalogue is published (**EBU
+Tech 3363**, now `qc.ebu.io`) with tolerances and worked examples, explicitly so different tools agree.
+**The permission is written into the specification.** What does not exist in the open is the assembled
+suite plus a report a broadcaster accepts.
+
+**Wiring, concretely.**
+
+1. **Wrapper and structural layer** — [`bbc/bmx`](https://github.com/bbc/bmx) (`COPYING` 1,555 B
+   `2df685fb22b1`): parse and validate the **AS-11 MXF** wrapper, segmentation and the UK DPP metadata
+   set. This is the BBC's own implementation; use it rather than reimplementing MXF.
+2. **File identification** — [`MediaArea/MediaInfo`](https://github.com/MediaArea/MediaInfo)
+   (**BSD-2-Clause** 1,328 B `a8f0db97f62d`): populate the "what is this file" section of every report.
+3. **Policy conformance** — [`MediaArea/MediaConch_SourceCode`](https://github.com/MediaArea/MediaConch_SourceCode)
+   (**BSD-2-Clause** 1,328 B `c2b1fbf114d3`): encode the delivery spec's structural requirements as a
+   **versioned XML policy**. This is the asset: the spec becomes a diffable file, so a spec revision is
+   a pull request. **Clone `MediaConch_SourceCode`, not `MediaArea/MediaConch`** — the latter has been
+   dormant since 2021-09-29.
+4. **Baseband defects** — FFmpeg filters: `blackdetect`, `freezedetect`, `idet` (field order /
+   interlacing), `signalstats` (gamut, levels), `ebur128` (EBU R128 loudness), `volumedetect`
+   (silence/clipping). **Decide the build flags on day one:** FFmpeg is LGPL-2.1+ by default
+   (`COPYING.LGPLv2.1` 26,517 B `246041b6ecf9`) and **GPL-2+ with GPL components enabled**
+   (`COPYING.GPLv2` 18,092 B `8177f9751321`) — your shipped binary's licence follows the flags.
+5. **Encode degradation** — [`Netflix/vmaf`](https://github.com/Netflix/vmaf) (**BSD-2-Clause-Patent**
+   2,833 B `a6fdb51d02b9`) via `libvmaf`, for "did the transcode hurt" as distinct from "is the file
+   broken". Keep the **patent grant** visible in the licence register; do not record it as plain BSD.
+6. **The report** — emit **PDF today** (what the specs accept) and **XML behind a feature flag**,
+   because the specs say XML will be encouraged once the EBU and DPP standardise it. Structure the
+   internal representation so the XML schema is a serialiser swap, not a rewrite.
+7. **The operator** — the specs still require a **human "eyeball" QC report in PDF** alongside the
+   automated one. Build the review UI that pre-seeds the operator's findings from the automated run.
+   **Do not pitch QC-operator replacement; pitch operator throughput plus an auditable bundle.**
+
+**What you buy, and say it unprompted in the first meeting.** The **PSE check**. The spec requires a
+file-based PSE device meeting Ofcom guidance **from the list the DPP maintains**. Quote a line item for
+a listed device. **Do not propose PEAT** (see P60) and do not offer to open-source the Harding test.
+
+**Reusable vs client-owned.** The engine and the report generator are reusable Globant assets. The
+**policies** encode the client's delivery spec — keep them in the client's repository.
+
+## P55 — The PSE threshold matrix as data, not code (Global; the config that makes a flash detector sellable twice)
+
+**The problem this solves.** Five standards govern one check and they disagree on the **measurement
+model**, not just the tolerance: **area** is 25% of screen in Ofcom / Japan / ISO / ITU-R but **0.006
+steradians of any 10° subset** in **WCAG**; **rate** is >3 flashes/s in ITU-R but **two luminance
+bands** in Japan (≤5 flashes/s for up to 2 s at 20–40 cd/m²; ≤3 flashes/s at ≥40 cd/m²); **extended
+flashing** beyond 5 s is *mentioned* by ISO, Ofcom and ITU-R with **no threshold given**; and all
+thresholds are **absolute luminance differences**, so they drift as panels brighten (20 cd/m² on a 200
+cd/m² display ≈ 50 cd/m² on a 500 cd/m² one), with HDR maxima of **1,000 cd/m² HLG / 10,000 cd/m² PQ**
+defined only by ITU-R and Japan.
+
+**Therefore: no binary is "PSE-compliant". A run is compliant against a named profile.**
+
+**The build.**
+
+1. A **profile data file** — one record per `(jurisdiction, standard, revision)`: `ofcom`,
+   `itu-r/BT.1702-3:2023-11`, `japan/NHK-JBA:1998-04`, `iso`, `w3c/WCAG-2.3.1`. Fields: area model
+   (`screen_fraction: 0.25` **or** `steradian_subset: 0.006 @ 10deg`), rate bands (list of
+   `{luminance_delta_min, luminance_delta_max, max_flashes_per_sec, max_duration_s}`), red-flash rule,
+   extended-flash rule (**explicitly `null` where the standard gives none — do not invent a number**),
+   display max luminance, HDR transfer function.
+2. The **detector** reads the profile; it never hard-codes a threshold.
+   [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) (**BSD-3-Clause** 1,508 B
+   `bf08b9f24b0e`) or the MIT port
+   [`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection) (1,088 B
+   `3271429c8b61`) is the measurement core;
+   [`zz-plant/flash-guard`](https://github.com/zz-plant/flash-guard) (**Unlicense** 1,211 B
+   `6b0382b16279`) is the cleanest reference for the **WCAG** model specifically, including red flash.
+3. **Every report states the profile, the standard revision and the matrix version it ran against.**
+   A report that says "PSE: PASS" without naming the profile is worthless and, for a safety check,
+   arguably worse than nothing.
+4. **Ship the known-answer tests with it.** Synthesise clips at, just under and just over each band
+   boundary per profile; a profile change that does not move a boundary test is not validated.
+
+**Why it sells twice.** The matrix is the reusable asset across every region on this plane, while the
+detector is commodity. It also makes the honest disclaimer defensible: **this is a screening aid, and
+UK broadcast clearance still requires a device from the DPP list** (P54, P60).
+
+## P56 — Importing the gaming PSE analyser into broadcast, with its maintenance cost priced in (Global)
+
+**The opening.** Broadcast's PSE layer has no usable open supply because an approved-device list stands
+in front of the check. **Games have no such list, and EA published a working analyser under
+BSD-3-Clause.** The capability is therefore already permissively available — it simply has not been
+carried across the industry boundary.
+
+**The build.** Fork [`electronicarts/IRIS`](https://github.com/electronicarts/IRIS) (BSD-3-Clause,
+1,508 B `bf08b9f24b0e`, 113 files) or
+[`tokoroten/iris-pse-detection`](https://github.com/tokoroten/iris-pse-detection) (MIT 1,088 B
+`3271429c8b61`, 35 files) and add, in this order: (a) **professional input** — ingest via FFmpeg so
+MXF/IMF/ProRes work, not just game capture; (b) **the P55 profile matrix**, since IRIS targets game
+content and not the Japan two-band or WCAG steradian models; (c) **timecode-accurate reporting** so a
+finding maps to a frame an editor can open; (d) **the P54 report bundle**.
+
+**Price the dormancy honestly.** IRIS's last commit is **2025-01-14** (~23 months); the port's is
+**2026-01-22**. Neither is abandoned-with-no-licence, which is the usual failure on this plane — they
+are permissive and inert. **Budget maintenance as a line item** and say so. A maintenance cost is
+payable; a device list is not.
+
+**What this is not.** Not a replacement for UK broadcast clearance (P54), and not a basis for claiming
+"Ofcom compliant". It *is* a legitimate internal gate, a pre-clearance screen that reduces the number
+of expensive clearance failures, and the only permissive path to a PSE capability you own.
+
+## P57 — The Cinemateca legal-deposit conformance line (LATAM / Brazil)
+
+**Why this is the shortest open-repo-to-statutory-obligation path in this pass.** Brazil's ANCINE
+legal-deposit rules (**IN 125/2015–2016**; IN 150/2019 names the **Cinemateca Brasileira** as
+destination) require the deposited work to carry the **mandatory accessibility services — legendagem
+descritiva, Libras, audiodescrição — viewable with *and without* each, in sync**, and project
+completion depends on ANCINE approving the deposit. The archival target format reported for the
+Cinemateca's deposit manual is **Matroska/MKV + FFV1 + FLAC 48 kHz** (access copy H.265) — **exactly
+the format family MediaConch was built to conformance-check.**
+
+**The build.**
+
+1. [`MediaArea/MediaConch_SourceCode`](https://github.com/MediaArea/MediaConch_SourceCode)
+   (**BSD-2-Clause** 1,328 B `c2b1fbf114d3`, live 2026-11-30) as the engine; author the **deposit
+   policy as XML**: container = Matroska, video = FFV1 (with the FFV1 conformance checks it already
+   implements), audio = FLAC @ 48 kHz.
+2. **The accessibility-track checks, which is the part no policy ships with.** Verify (a) **presence**
+   of the three services; (b) **separability** — each can be disabled independently, which is what
+   "viewable with and without each" demands; (c) **synchronisation** against the programme timeline.
+   Track (c) is the real engineering: compare caption/audiodescription timing to scene and speech
+   boundaries extracted with FFmpeg plus an ASR pass, and report drift in frames.
+3. [`MediaArea/MediaInfo`](https://github.com/MediaArea/MediaInfo) (BSD-2-Clause 1,328 B
+   `a8f0db97f62d`) for the track inventory that feeds the report.
+4. A separate, much simpler policy for the **CPB registration** path: MP4/H.264, 24p or 30p, ≤1920×1080,
+   AAC or MP3 stereo 48–96 kHz, delivered within **30 days** via the Central de Conteúdo de Obras
+   Audiovisuais.
+5. **The deliverable is the policy library plus the report**, and because MediaConch is BSD-2-Clause,
+   the library is yours to reuse across every Brazilian producer with a deposit obligation.
+
+**⛔ Two blocking checks before scoping, both declared.** (1) The **MKV/FFV1/FLAC detail is secondary**
+— from an industry source describing a Cinemateca "Manual para Depósito Legal de Obras Audiovisuais"
+dated **November 2025**. **Obtain the manual.** (2) **Normative currency is unconfirmed**: **IN
+158/2021 was revoked by IN 173 of 31/07/2025** per a legislative tracker. Confirm the governing
+instrument on ANCINE's own site; `ancine.gov.br` returned **HTTP 000** from our environment. Do not
+quote a rule number to a client from this KB alone.
+
+## P58 — The private-spec pre-submission gate (North America)
+
+**The situation.** No federal PSE duty, no public national QC catalogue; the operative specification is
+the **distributor's test plan** (BATON ships Netflix, iTunes, DPP, CableLabs and ARD-ZDF plans). The
+client's exposure is **re-delivery cost and slipped release dates**, not a fine.
+
+**The build.** Ingest the client's test plan and split it into three buckets, which is the actual
+intellectual work: **(1) checkable on open substrate** — package validity via
+[`Netflix/photon`](https://github.com/Netflix/photon) (**Apache-2.0** 11,343 B `26be8d78f6dc`) for IMF,
+structural policy via MediaConch, baseband defects via FFmpeg filters, encode quality via
+`libvmaf`/`Netflix/vmaf` (**BSD-2-Clause-Patent** 2,833 B `a6fdb51d02b9`); **(2) requires a certified
+tool** — flag, quote, buy; **(3) subjective/editorial** — route to a human with pre-seeded findings.
+Emit a **rejection-reason report** mirroring the distributor's own vocabulary so a failure maps to the
+line of the test plan it violates. For IMF CPL repair, [`IMFTool/IMFTool`](https://github.com/IMFTool/IMFTool)
+exists but is **GPL-3.0** (`LICENSE` 35,147 B `8ceb4b9ee5ad`, plus a separate Sandflow grant
+`LICENSE.txt` 1,298 B `d7a84b9f6b42`) — deploy it as a tool, do not link it.
+
+**Commercial framing.** Sell **margin recovery**, measured in avoided re-deliveries per quarter. There
+is no regulator to invoke, so a compliance pitch will not land. **And note the asset split:** the test
+plan is normally under NDA, so the policies belong to the client while the engine stays reusable.
+
+## P59 — The anime flash-safety gate that covers broadcast *and* streaming (APAC / Japan)
+
+**Why Japan is the one region where the open artefact deploys directly.** The NHK/JBA "Guidelines for
+Animation and Other Video Techniques" (**April 1998**, following **Pokémon Shock, 16 December 1997**)
+are the oldest and substantively strictest regime, Japan is the **only** jurisdiction with two-band
+luminance thresholds, and **PSE testing there covers anime on broadcast *and* streaming** — the duty
+followed the content onto the new channel, which EMEA and NA have not replicated. There is no
+UK-style approved-device list standing between you and the check.
+
+**The build.** P56's imported detector (IRIS or its MIT port) running the **P55 `japan/NHK-JBA`
+profile** — ≤5 flashes/s for up to 2 s at a 20–40 cd/m² difference, ≤3 flashes/s at ≥40 cd/m², with
+HDR maxima 1,000 cd/m² HLG / 10,000 cd/m² PQ — wired into **both** publication paths: the broadcast
+master QC step *and* the streaming encode ladder, since the same title is judged on both. Place the
+gate **in the compositing/export stage**, not at final delivery: a flash violation found at delivery
+costs a re-render of a sequence, which on an animation schedule is the expensive outcome.
+
+**⛔ Verification required before a Japanese client commitment.** The thresholds above come from the
+TRACE gap analysis and secondary summaries, **not** from NHK/JBA source documents, and **ARIB's role
+could not be confirmed**. Read the original guidelines first. Casualty figures for the 1997 incident
+vary across sources and **should not be quoted** in client material.
+
+## P60 — The licence-provenance gate for any QC toolchain (Global; a 30-minute check that runs before any proposal)
+
+**Why this plane needs its own gate.** Pass 71 found licence metadata failing in **two new ways** on
+top of the four the fleet already tracked, and both failures sit on tools a QC proposal would naturally
+reach for. Run this before naming any tool in a deck.
+
+**The checks, in order.**
+
+1. **Read the licence as bytes, and record the sha256.** Never the API field, never a badge, never the
+   README. On this plane alone MIT appeared at **nine distinct sizes** with a genuine collision
+   (`jackships/ai-video-qc` 1067 B `10e7a47d4b0b` vs `conneroisu/vfx-mcp` 1067 B `2cca49075ecd`);
+   **BSD-2 collided inside one vendor** (`MediaInfo` 1328 B `a8f0db97f62d` vs `MediaConch_SourceCode`
+   1328 B `c2b1fbf114d3`, differing only in copyright years); Apache-2.0 appeared at **three** sizes
+   (10,733 / 11,343 / 11,357 B). **`(label, size)` does not identify a licence file.**
+2. **Look for a licence that is not a licence *file*.** `bavc/qctools` is **GPL-3.0 with a BSD
+   subpart** and has **no `LICENSE`/`COPYING` anywhere** — the grant is prose inside `License.html`
+   (11,258 B `28fffc453c89`). A filename scan reports "no licence" on copyleft, which fails **in both
+   directions**: discard a usable tool, or ship GPL-3.0 inside a proprietary deliverable.
+3. **Count licence files by LOCATION, not existence.** `vishnu-1709/strobeproof` has 0 at root and 2
+   deeper — both the same bundled GPAC/mp4box file (1,534 B `ebad0332150a`) under `vendor/` and
+   `extension/vendor/`. They license a **dependency**; the project is unlicensed. A recursive
+   `find -iname 'licen*'` scores it licensed twice. (And the two copies are byte-identical, so
+   dedupe-by-hash also concludes "consistent".)
+4. **Check the manifest separately — it can concede, deny or redirect.** `ashrit725-beep/flashtrace`
+   has no licence file but `pyproject.toml` says MIT (**concedes**); `stiglau/yolo-ffmpeg-mcp` has no
+   file and no field while the README says MIT (**prose is not a grant**); `video-creator/ffmpeg-mcp`
+   has a file and **no** manifest field.
+5. **Ask whether the free entrant is the incumbent's engine with a field-of-use ban.** **PEAT** is the
+   canonical case: open-source **except for a proprietary analysis engine**, the **PSEe engine is
+   copyright Cambridge Research Systems Ltd** (the Harding FPA vendor), and its terms **prohibit
+   assessing material commercially produced for television broadcast, film, home entertainment or
+   gaming.** ⇒ **Free is not open, and "open source except for X" means X is the product.** Never
+   propose it.
+6. **Re-resolve every slug with `git ls-remote` at the moment of publishing**, and keep negative
+   controls in the run. `amiaopensource/dvrescue` is widely cited in preservation circles and **does
+   not resolve**; dvrescue lives at [`mipops/dvrescue`](https://github.com/mipops/dvrescue) (live
+   2026-11-30) with [`MediaArea/dvrescue`](https://github.com/MediaArea/dvrescue) a fork **3.6 months
+   behind** — proven by identical licence bytes (1,553 B `1f5d32d4ce23`) **and** identical tree size
+   (1,380 files).
+7. **Check tree size before believing a name.** `autoqc-app/autoqc` is called AutoQC, describes a QC
+   platform, and contains **3 files**: it is a SaaS landing page. `keithkeekw/MediaQCTool` is the most
+   complete-looking open broadcast QC desktop tool found (77 files; blackframe, silence, R128,
+   bars/slate, freeze) and has **no licence anywhere** — so it cannot be used at all.
+
+**Output of the gate:** a one-page licence register per tool recording *path, size, sha256, grant,
+copyright holder, and how the grant was established*. If a row cannot be filled in, the tool does not
+enter the proposal.

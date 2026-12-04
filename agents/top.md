@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -6530,3 +6530,108 @@ Measured in this pass alone, same plane, same day:
 This is an independent reproduction, in a different industry and in **two licence families the original
 finding did not cover** (BSD-2 and Apache-2.0, not just MIT), of the rule that `(label, size)` does not
 identify a licence file. **Record the sha256 or record nothing.**
+
+## Pass 72 (2026-12-04) — the rights-status, out-of-commerce & orphan-works clearance plane
+
+**The question this plane answers:** an archive holds a film, a photo set or a print run it cannot
+license, because the rightsholder cannot be found (*orphan*) or the work is simply off the market
+(*out of commerce*). Both are **lawful to publish in the EU**, but only after a procedure that
+produces a **public register entry** and, for orphans, a documented **diligent search**. That
+procedure is the automatable surface.
+
+**Frontier with earlier passes, declared before measuring.** Pass 42 covered *archive
+monetisation* — selling rights you already control. Pass 16 covered *avails & rights
+administration* — commercial windows for titles whose rightsholder is known. Pass 11 covered
+*description & cataloguing* — metadata, not legal status. **This pass is the opposite case: the
+works you cannot clear by contract because there is no counterparty to sign one.** Anchored census
+before any web search: `out-of-commerce` **0**, `extended collective` **0**, `diligent search`
+**0**, `Europeana` **0**, `rightsstatements` **0**, `CommonsDB` **0**, `EODOPEN` **0**,
+`verifiable credential` **0**, `RFC 3161` **0**, `Liccium` **0**, `iroh` **0**. `orphan` returned 4
+hits and **all four mean "orphaned repository"**, not orphan works. `ISCC` is at 125 and ISO
+`24138` at 15 — **the identifier is already in this KB; the registry layer that consumes it was
+not.**
+
+### The tier — ten real rows, and not one of them is an agent
+
+| Project | Repo | Licence (verified) | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| **CommonsDB declaration engine** | [CommonsDB/commonsdb-declaration-engine](https://github.com/CommonsDB/commonsdb-declaration-engine) | **Apache-2.0** (11,352 B `4ace4461901a`) | 0 | 2026-08-24 | The only permissive **validating ingest** on this plane. pnpm monorepo, AWS SST deploy. Verified in the tree: `packages/functions/src/ingest.ts` (89,653 B) carries `LOCAL_SCHEMA` and `isTimestampWithin60Seconds` at line 1270. Accepts signed rights declarations keyed on ISCC. |
+| **CommonsDB registry viewer** | [CommonsDB/commonsdb-registry-viewer](https://github.com/CommonsDB/commonsdb-registry-viewer) | **MIT, minus `public/`** (1,510 B `4df4e4fb7c45`) | 0 | 2026-08-17 | Next.js/TypeScript registry explorer with vitest suite. **The API reports `NOASSERTION`; the file is MIT plus a trademark carve-out.** See the licence note below — `public/` is *not* licensed. |
+| **CommonsDB iroh service** | [CommonsDB/commonsdb-iroh-service](https://github.com/CommonsDB/commonsdb-iroh-service) | **MIT *or* Apache-2.0** (1,096 B `e4ff7922f3c7` / 11,358 B `cfc7749b96f6`) | 0 | 2026-08-20 | Rust `registryd` daemon + `storectl` CLI. Publishes the register into a partitioned content-addressed HAMT index and serves it to any third-party reader over the iroh p2p network via a read ticket — **no gateway, no cloud**. The most interesting architecture on the plane. |
+| **Commons supplier** | [Wikimedia-Sverige/commonsdb-commons-supplier](https://github.com/Wikimedia-Sverige/commonsdb-commons-supplier) | **MIT** (1,074 B `00efdc28a711`) | 1 | 2026-10-26 | Feeds Wikimedia Commons into CommonsDB as a declaring *supplier*. The reference implementation of the supplier side. |
+| **SDNNT** | [NLCR/SeznamDNNT](https://github.com/NLCR/SeznamDNNT) | **GPL-2.0** (18,092 B `8177f9751321`) | 7 | 2026-12-01 | **A national out-of-commerce works register in production** — National Library of the Czech Republic, Java/Maven `cz.inovatika.sdnnt` v1.1.3.3, Solr-backed, Dockerised, with an install tree. The only state-run OOCW implementation found in the open. **GPL-2.0 ⇒ not embeddable in a proprietary deliverable.** |
+| **Rights statements app** | [rightsstatements/rights-app](https://github.com/rightsstatements/rights-app) | **EUPL-1.1** (13,359 B `aca6223a4e13`) | 2 | 2026-12-02 | Serves the rightsstatements.org vocabulary — the 12 standard statements including the ones that *name* this plane (`InC-RUU`, rights-holder unlocatable or unidentifiable). Live this week. |
+| **Rights statements data model** | [rightsstatements/data-model](https://github.com/rightsstatements/data-model) | **CC0-1.0** (6,478 B `3cc4c1880db4`) | 14 | 2026-09-02 | The vocabulary's data model. Most-starred artefact on the plane, and CC0 — **the one piece with no reuse friction at all.** |
+| **copyrightcalc** | [nehemiaharchives/copyrightcalc](https://github.com/nehemiaharchives/copyrightcalc) | **Apache-2.0**, appendix truncated (10,173 B `a6cba85bc92e`) | 0 | 2026-05-29 | Public-domain / copyright-term year calculator for books, music and film. The only term-calculation code found. Grant intact; see the licence note. |
+| **image-simprints** | [jmsherrier/image-simprints](https://github.com/jmsherrier/image-simprints) | **Apache-2.0** (11,345 B `179fcf34dbb3`) | 0 | 2026-11-05 | Granular image codes: whether one image is inside, contains or overlaps another. The matching layer a diligent search needs to dedupe candidates. |
+| **video-simprints** | [jmsherrier/video-simprints](https://github.com/jmsherrier/video-simprints) | **Apache-2.0** (11,345 B `179fcf34dbb3`) | 1 | 2026-11-05 | Same author, video: finds which video a clip comes from, which part, and how it was altered. |
+
+**Ten real rows, and the honest count is ten — not five, not fifteen.** Five are permissive and
+usable (`commonsdb-declaration-engine`, `commonsdb-registry-viewer` minus `public/`,
+`commonsdb-iroh-service`, `commonsdb-commons-supplier`, the two `simprints` repos and
+`copyrightcalc`); one is CC0; one is EUPL-1.1 and one GPL-2.0, **both copyleft and both the only
+implementation of their function.**
+
+### ★★★ The agent tier on this plane is empty, and here is the measurement
+
+Four independent queries, each returning **zero repositories**: `agent copyright clearance LLM`
+**0**, `rights metadata agent archive LLM` **0**, `provenance declaration registry ISCC` **0**,
+`ISCC code generator` **0**. Also `diligent search copyright` **0** and `rights clearance archive`
+**0**.
+
+**This is the function the law actually mandates and it has no tooling whatsoever.** The EU orphan
+works regime requires a *documented diligent search* across named source categories per work; the
+Japanese system that opened in 2026 turns on whether a rightsholder **replied within 14 days**.
+Both are record-producing, deadline-bearing, per-item procedures — the exact shape an agent is for.
+Nobody has built one. **This is the cleanest greenfield this KB has recorded on a plane that has a
+statutory deadline attached.**
+
+### ★★★ Licence-metadata defects — four in one pass, and two are new shapes for the fleet
+
+| # | Repo | API says | Reality | Direction |
+|---|---|---|---|---|
+| 14 | `NLCR/SeznamDNNT` | `NONE` | **GPL-2.0**, canonical 18,092 B `8177f9751321` | **API understates a *restriction*.** A triage rule of "NONE ⇒ ask the owner" would have missed that redistribution is copyleft-bound. The dangerous direction. |
+| 15 | `CommonsDB/commonsdb-registry-viewer` | `NOASSERTION` | **MIT + a trademark carve-out inside the LICENSE file itself** | **New shape.** Defect 13 (enterprise) was a `NOTICE` that subtracted scope; this subtracts scope *from within LICENSE*, so a `NOTICE`-aware sweep still misses it. |
+| 16 | `CommonsDB/commonsdb-iroh-service` | `Apache-2.0` | **Dual MIT *or* Apache-2.0** (two files at the root) | **New direction: the API understates the *grant*.** Every prior defect in this KB cost the reader rights; this one hides an extra option. A single-SPDX field cannot express a disjunction. |
+| 17 | `europeana/metis-framework` | `EUPL-1.2` | **No licence file at the root of `main`, `master` or `develop`** | API asserts a licence the tree root does not carry (most likely read from Maven POM metadata). Sibling `europeana/corelib` and `api2` *do* carry `LICENSE.md`. |
+
+**The carve-out, quoted, because it changes what you may ship.** `commonsdb-registry-viewer`'s
+LICENSE is canonical MIT **plus 442 added bytes**:
+
+> This license covers the source code only. The CommonsDB name and branding, the European Union
+> emblem, and the logos of Wikimedia Sverige, the Europeana Foundation, and Liccium contained in the
+> `public/` directory remain the property of their respective owners and are not licensed under the
+> terms above.
+
+`public/` **exists in the tree** (verified). Operationally: fork the code, **delete `public/`
+branding before shipping.** It also discloses the consortium — Wikimedia Sverige + Europeana
+Foundation + Liccium, with the EU emblem.
+
+**★ Methodological correction to this KB's own rule.** Pass 71 and enterprise pass 36 concluded
+*"size does not discriminate in MIT: hash or nothing."* That is right about **identity** and wrong
+as a **screening** rule. Canonical MIT is ~1,068 B and holder-name variation moves it by tens of
+bytes; this file is **1,510 B, +442 over canonical**, a delta no copyright line can explain.
+**A size delta far beyond name length is a reliable detector of *added text*** — and it is how this
+defect was found, after enterprise 36 recorded that keyword scope-detectors gave 3 false positives
+out of 4 by matching canonical licence prose. Screen on the delta, then **read the file**; identify
+on the sha256 only.
+
+### ★★★ Byte-level: two size collisions with the *mechanism* established, not just observed
+
+Pass 71 logged collisions and attributed them to equal-length copyright lines. This pass produces
+two collisions where that explanation does **not** apply, and names the real cause:
+
+| Collision | Size | sha256 | Cause, from the diff |
+|---|---|---|---|
+| `apache/.github` vs `NLCR/komplexni-validator` | **11,357 B both** | `c71d239df917` vs `b40930bbcf80` | **Two lines differ, `[]` → `{}` in the non-normative appendix.** Brace-for-bracket is byte-for-byte equal in length. The `{}` form is the *older* Apache template — so the licence text is a **dateable** signal about when the file was copied. |
+| `europeana/portal.js` vs `europeana/corelib` | **13,676 B both** | `894b0be11878` vs `70c8cfd630b3` | **Two compensating edits.** `*Compatible Licences*` → `*Compatible* Licences` (asterisk moved, zero net bytes), **plus** one added blank line (+1 B) **cancelled by** a missing newline at EOF (−1 B). Same org, same licence, same size, different bytes. |
+
+**The second is the strongest case this KB has for `record the sha256 or record nothing`: two
+independent edits cancelled to the byte.** Neither collision involves a copyright line at all, so
+the rule now rests on three distinct mechanisms — equal-length holder names (pass 71), equal-length
+punctuation substitution, and compensating edits.
+
+**Apache-2.0 sizes now observed in this KB: 10,173 / 10,733 / 11,343 / 11,352 / 11,357 / 11,358 B —
+six distinct sizes for one licence.** The 10,173 B case (`copyrightcalc`) is **the whole appendix
+missing**: terms and conditions complete through `END OF TERMS AND CONDITIONS`, the 1,184-byte
+"How to apply" boilerplate absent. The grant is unaffected — **a benign variant, named as benign.**

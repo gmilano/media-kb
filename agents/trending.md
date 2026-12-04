@@ -1,13 +1,98 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-04 — pass 72: the rights-status & orphan-works clearance plane (**the statutory procedure has code on the register side and nothing at all on the obligated side — and the one permissive engine structurally cannot express the status this plane exists to express**)
+
+**Measured today.** Census taken *before* searching: `out-of-commerce` **0**, `extended collective`
+**0**, `diligent search` **0**, `Europeana` **0**, `rightsstatements` **0**, `CommonsDB` **0**,
+`verifiable credential` **0**, `RFC 3161` **0**, `iroh` **0**, `Liccium` **0**. `orphan` showed 4
+hits and **all four meant "orphaned repository"**. Virgin plane, confirmed by control probe.
+
+### The supply, in one line each
+
+- **`CommonsDB/commonsdb-declaration-engine`** — Apache-2.0, **0★**, 2026-08-24. The only
+  permissive validating ingest. ISCC + W3C Verifiable Credentials v2 + DIDs + RFC 3161 timestamps,
+  ES256 JWT signatures.
+- **`CommonsDB/commonsdb-iroh-service`** — **MIT *or* Apache-2.0**, 0★, 2026-08-20. Rust
+  `registryd`; serves the whole register to any reader node over iroh p2p via a read ticket.
+- **`CommonsDB/commonsdb-registry-viewer`** — **MIT minus `public/`**, 0★, 2026-08-17.
+- **`Wikimedia-Sverige/commonsdb-commons-supplier`** — MIT, 1★, 2026-10-26.
+- **`NLCR/SeznamDNNT`** — **GPL-2.0**, 7★, **2026-12-01**. A national OOCW register in production
+  (Czech National Library), Java/Solr, `cz.inovatika.sdnnt` v1.1.3.3.
+- **`rightsstatements/rights-app`** — EUPL-1.1, 2★, **2026-12-02**. The vocabulary server.
+- **`rightsstatements/data-model`** — **CC0-1.0**, 14★, 2026-09-02. Most-starred, zero friction.
+- **`nehemiaharchives/copyrightcalc`** — Apache-2.0 (appendix truncated), 0★, 2026-05-29.
+- **`jmsherrier/{image,video}-simprints`** — Apache-2.0, 0★/1★, 2026-11-05.
+
+### ★★★ The result that matters, and it is a refutation inside the plane's own best artefact
+
+`commonsdb-declaration-engine` enforces a closed enum for `rightsStatement`. Read from
+`packages/functions/src/ingest.ts` (89,653 B), not from the README: **204 distinct allowed URLs, and
+all 204 are `creativecommons.org`.** Zero `rightsstatements.org` values.
+
+**So the only permissive rights-declaration engine on this plane can declare a work's status only if
+that status is already a Creative Commons licence or a public-domain mark — which means it cannot
+express `InC-RUU` (in copyright, rights-holder unlocatable), cannot express out-of-commerce, and
+cannot express orphan.** The works that need clearance are exactly the works the engine refuses.
+
+That is not a bug to report; it is the project's scope. CommonsDB is a **commons** registry — it
+records things that are already free. **The clearance register and the commons register are
+different artefacts, and the open supply is all on the commons side.** Anyone pitching CommonsDB as
+an orphan-works solution has not read `ingest.ts`.
+
+**Two discrepancies recorded against the same file, both found by reading the tree:**
+1. The README claims **208** allowed values; the code contains **204**. Trust the code.
+2. The README states the authoritative schema lives at `https://w3id.org/commonsdb/schema/0.2.0.json`
+   **and that it is deliberately not shipped as a file** — it is inline as `LOCAL_SCHEMA` in
+   `ingest.ts`, applied by a hand-rolled `validateAgainstJsonSchema`. **The advertised schema URL and
+   the enforced schema are two different artefacts**, and only one of them is under version control.
+   ⚠️ **Whether that URL resolves could not be tested: `w3id.org` does not resolve from this
+   session's network.** Declared as untested, not as dead.
+
+**Verified-in-code, and useful operationally:** `isTimestampWithin60Seconds` (line 1270) — a
+declaration is rejected if its timestamp is more than **60 seconds** from server time. The README
+also states, in the project's own words, that **TSA verification "does NOT check timestamp
+expiration or age"** — content-only tsq/tsr hash matching. A 60-second liveness window on the
+declaration, and no age check on the trusted timestamp that is supposed to prove *when*. Both
+confirmed present in the tree.
+
+### ★★★ The agent tier: four queries, zero repositories
+
+`agent copyright clearance LLM` **0** · `rights metadata agent archive LLM` **0** ·
+`provenance declaration registry ISCC` **0** · `ISCC code generator` **0** · `diligent search
+copyright` **0** · `rights clearance archive` **0**.
+
+**The legally mandated step — a documented diligent search per work, and in Japan a 14-day
+non-response clock — has no open tooling in any language.** Emptiest agent tier on a
+deadline-bearing plane this KB has measured, and the gap is in the one function that is pure
+record-production.
+
+### Licence-metadata defects 14–17, two of them new shapes
+
+`NLCR/SeznamDNNT` API `NONE` → **GPL-2.0** (understates a *restriction* — the dangerous direction).
+`commonsdb-registry-viewer` API `NOASSERTION` → **MIT + trademark carve-out inside LICENSE itself**
+(a `NOTICE`-aware sweep misses it; **new shape**). `commonsdb-iroh-service` API `Apache-2.0` →
+**dual MIT *or* Apache-2.0** (**new direction: the API understates the *grant*** — a single SPDX
+field cannot hold a disjunction). `europeana/metis-framework` API `EUPL-1.2` → **no licence file at
+the root of main/master/develop**.
+
+### Byte-level: two collisions, mechanism named
+
+`apache/.github` vs `NLCR/komplexni-validator`, **both 11,357 B**, `c71d239df917` vs
+`b40930bbcf80` — the diff is `[]` → `{}` in the appendix, byte-equal, and `{}` is the **older**
+Apache template, making the licence text a *dateable* artefact. `europeana/portal.js` vs
+`europeana/corelib`, **both 13,676 B**, `894b0be11878` vs `70c8cfd630b3` — **two compensating
+edits**: a moved asterisk (net zero) plus an added blank line (+1 B) cancelled by a missing EOF
+newline (−1 B). **Neither collision involves a copyright line.** `record the sha256 or record
+nothing` now rests on three independent mechanisms.
 
 ## 2026-12-02 — pass 71: the automated-QC & delivery-conformance plane (**the gated and the ungated layer sit inside one document, with the same buyer, the same country and the same file — and only one of them has open supply**)
 

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,73 @@ updated: 2026-12-02
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-04 — pass 72: the rights-information infrastructure tier (**an entire continental layer, alive this week, and every repo in it is under a licence Globant's preferred set does not include**)
+
+**This KB had `Europeana` at 0 mentions before today** — the largest cultural-heritage aggregator
+in Europe and the biggest single holder of machine-readable rights statements anywhere.
+
+### Alive this week
+
+- **`europeana/metis-framework`** (29★) · **`europeana/Europeana-Cloud`** (34★) ·
+  **`europeana/portal.js`** (18★) — all pushed **2026-12-03**.
+- **`europeana/corelib`** (48★, 2026-11-02) — the **EDM** implementation; where a `rightsStatement`
+  URI actually lives in European heritage metadata.
+- **`europeana/api2`** (30★, 2026-11-17) — Search & Record API; rights statement is a first-class
+  query filter.
+- **`NLCR/komplexni-validator`** (8★, Apache-2.0, **2026-12-03**) — Czech National Library
+  digitisation-package validator. **The only permissive validator in this tier**, from the same
+  institution that runs the national out-of-commerce register.
+- **`rightsstatements/rights-app`** (2★, EUPL-1.1, **2026-12-02**) and
+  **`rightsstatements/rightsstatements.github.io`** (2★, CC0-1.0, **2026-12-02**).
+- **`NLCR/SeznamDNNT`** (7★, GPL-2.0, **2026-12-01**) — the register itself.
+
+### ★★★ Eight of eight: the licence finding
+
+Every one of the Europeana org's eight most-starred repositories is **EUPL-1.2**.
+`rightsstatements/rights-app` and `rights-deploy` are **EUPL-1.1**. **This tier contains no MIT,
+Apache or BSD code at all**, with one exception — `NLCR/komplexni-validator`, Apache-2.0.
+
+EUPL is the European Union's own licence and EU-funded heritage infrastructure defaults to it. It
+is **copyleft**, and it is the copyleft most likely to be waved through a delivery review as "some
+EU thing". The workable detail: **EUPL Article 5 carries an enumerated "Compatible Licences"
+appendix** (GPL, AGPL, LGPL, EPL, MPL, CeCILL…) permitting outbound relicensing — **to another
+copyleft, never to permissive.** MIT and Apache-2.0 are not on the list.
+
+And the detail that is almost too neat: **the one line that differs between `portal.js`'s licence
+file and `corelib`'s is the Article 5 Compatible Licences line itself** — two repos in one
+organisation disagreeing, by a moved asterisk, on the formatting of the clause that decides whether
+their code can be relicensed.
+
+### The platform layer was already covered; the rights layer on top of it is not
+
+Earlier passes censused and marked **"already covered"** the collections platforms themselves
+(`AtoM`, `ArchivesSpace`, `Islandora`, `Omeka`, `DSpace`, `CollectiveAccess`, `Fedora`). What was
+never measured is the **rights-status module** that sits on them, and the measurement is bleak:
+`zerocrates/RightsStatements` (Omeka S) **GPL-3.0, last push 2023-01-19**;
+`bondjimbond/islandora_rightsstatements` **GPL-3.0, 2024-03-13**;
+`BGSU-LITS/omeka-plugin-RightsStatements` — **the only permissive one, MIT, last push 2018-06-14,
+eight years stale.**
+
+**A healthy platform layer with a stale, copyleft rights layer on top is the opportunity**: the hard
+part (the collections platform) is done and maintained by others; the thin, abandoned, legally
+load-bearing part is the part worth owning.
+
+### ★★ Two homonym traps in one census — the fleet's fourth and fifth, and now a method rule
+
+- **`EAD`** (Encoded Archival Description, the archival finding-aid standard) returns **4,922
+  raw hits** in this KB. Word-boundary `\bEAD\b` returns **1**. `Encoded Archival` returns **0**,
+  `EAD3` **0**. The 4,922 are `head`, `read`, `lead`, `spread`, **`deadline`**.
+- **`AtoM`** (Access to Memory) returns **86** raw; `\bAtoM\b` returns **4**. The rest are `atom`,
+  `atomic`, `diatom`.
+- Bonus, found while searching: **`DNNT`** — the Czech register's own abbreviation — returns mostly
+  **DotNetNuke** repositories.
+
+Fleet series: retail 23 (`tenan` → all "multi-tenant"), enterprise 35 (`egress` → network egress),
+enterprise 36 (`GloBE` → the globe icon, 244/244), media 72 (`EAD` → "deadline"; `AtoM` → "atomic").
+**Rule, now five for five: a short uppercase standards acronym must be probed with a word boundary
+and a spelled-out control term before any count is believed.** A naive census here would have
+declared the archival-description standard saturated at 4,922 when it is at **one**.
 
 ## 2026-12-02 — pass 71: the automated-QC & delivery-conformance infrastructure tier (**the permissive anchor of this plane is live and nobody links it — the slug everyone links has been dormant for five years**)
 

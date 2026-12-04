@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -11022,3 +11022,156 @@ reach for. Run this before naming any tool in a deck.
 **Output of the gate:** a one-page licence register per tool recording *path, size, sha256, grant,
 copyright holder, and how the grant was established*. If a row cannot be filled in, the tool does not
 enter the proposal.
+
+## Pattern 183 — The diligent-search evidence agent (EMEA — the core build on this plane, and the tier is empty)
+
+**Region:** EMEA. **Buyer:** national library, broadcaster archive, museum or film institute holding
+unclearable material. **Why it is the core build:** `diligent search copyright` returns **0
+repositories**, the EU's own review of the Orphan Works Directive found the regime **"too costly"** so
+institutions do not use it, and EUIPO **does not adjudicate** — the legal judgement and therefore the
+evidence stay with the institution. Lawful right, published diagnosis, no tooling.
+
+1. **Fix the identifier first.** Mint an **ISCC** per item (ISO 24138 — already covered in this KB at
+   125 mentions) so every later artefact keys on one stable code. Dedupe near-identical candidates with
+   [`jmsherrier/image-simprints`](https://github.com/jmsherrier/image-simprints) and
+   [`jmsherrier/video-simprints`](https://github.com/jmsherrier/video-simprints) (both **Apache-2.0**,
+   11,345 B `179fcf34dbb3`) — they report whether one asset is *inside*, *contains* or *overlaps*
+   another, which is the real failure mode of a search that returns forty variants of one photograph.
+2. **Search the sources the law names, and log each one.** Query
+   [`europeana/api2`](https://github.com/europeana/api2) (EUPL-1.2) for prior aggregated records across
+   European collections, then the EUIPO Orphan Works Database and the EUIPO OOCW Portal. **The log is
+   the deliverable, not the result**: per source, the query sent, the timestamp, and the hit count
+   including zero. A diligent search that found nothing is worth exactly as much as one that found
+   something, *provided it is recorded*.
+3. **Express the outcome in a standard vocabulary, not prose.** Use the rightsstatements.org statements
+   via [`rightsstatements/data-model`](https://github.com/rightsstatements/data-model) — **CC0-1.0**
+   (6,478 B `3cc4c1880db4`), the one artefact on this plane with **no reuse friction at all**.
+   `InC-RUU` is the statement that means "in copyright, rights-holder unlocatable or unidentifiable".
+4. **Borrow the signing design, not the engine.** Copy the evidence-sealing pattern from
+   [`CommonsDB/commonsdb-declaration-engine`](https://github.com/CommonsDB/commonsdb-declaration-engine)
+   (**Apache-2.0**): ES256 JWT over the metadata plus an **RFC 3161** timestamp (tsq/tsr). **Do not try
+   to file into it** — its `rightsStatement` enum holds **204 values, all `creativecommons.org`,
+   verified in `packages/functions/src/ingest.ts`, so it cannot represent an orphan at all.** Two
+   constraints to carry over deliberately: its ingest rejects anything more than **60 seconds** from
+   server time, and it **does not check timestamp age** — so build your own age check, because the
+   reference implementation documents that it has none.
+5. **Run the six-month clock as a first-class object.** OOCW use requires publication on the EUIPO
+   portal **six months before** use. Model it as a per-work timer with the opt-out window, not a
+   spreadsheet column.
+6. **Deploy the register, and pick it on scope rather than licence.** Self-host
+   [`NLCR/SeznamDNNT`](https://github.com/NLCR/SeznamDNNT) (**GPL-2.0**, Java/Solr/Docker with an
+   `installation/` tree) — **the only open register that can actually express out-of-commerce status.**
+   See Pattern 187 before you let it touch the client's product code.
+
+**Exploit the one free lunch in the regime:** orphan status established in **one** Member State is
+**recognised EU-wide**. Price the search once and the publication per country.
+
+## Pattern 184 — The 14-day clock agent (APAC / Japan — the most directly automatable trigger on the plane)
+
+**Region:** APAC. **Buyer:** Japanese broadcaster, publisher or archive. **Why now:** the
+**"Unmanaged Works Licensing System"** opened **~1 April 2026** and turns on two machine-checkable
+facts — whether contact information is published, and **whether the owner responded within 14 days**.
+⚠️ Verify commencement with the Agency for Cultural Affairs before quoting the date.
+
+1. **Classify each work into one of the two tracks**, because the old orphan-works compulsory licence
+   **still exists alongside** the new one. The system must model both; a single-track design is wrong.
+2. **Automate the enquiry and, above all, the non-response proof.** Where contact details exist, send
+   the enquiry and **evidence the 14-day silence**: dispatch timestamp, delivery evidence, and a
+   recorded absence of reply. The asset is the *proof of silence* — RFC 3161 timestamps as in Pattern
+   183 step 4.
+3. **File to the designated review organisation** with the eligibility pack and the record of efforts
+   made; it sets the compensation.
+4. **Track the 3-year expiry and renew.** The authorisation has a **maximum 3-year term**, renewable.
+   Over a 10,000-item catalogue that is a renewal queue, not a project — and it is recurring revenue.
+5. **Identifier and vocabulary as in Pattern 183** (ISCC, simprints, rightsstatements CC0 data model).
+
+**Why this is the best APAC opening on the plane:** newest statute, **two hard clocks**, and **zero
+open-source supply from the entire region.** Nothing to displace.
+
+## Pattern 185 — The defensible-record pack (North America — there is nothing to file, so the record *is* the product)
+
+**Region:** North America. **Buyer:** US university library, museum, or studio archive.
+**The governing fact:** the US has **never enacted orphan-works legislation**; the Copyright Office's
+2015 report is still the reference and its own position is that **fair use is "a less concrete
+foundation … always subject to change."** No portal, no filing, no safe harbour. **The client holds
+risk, not procedure.**
+
+1. **Invert the EMEA deliverable.** There is no register entry to earn, so build the **evidentiary
+   record** — a reproducible, timestamped diligent-search file per work or per collection, to the EU
+   standard even though no US law requires it. The EU template is the strictest available, costs
+   nothing extra to adopt, and is the most defensible thing to hold when challenged.
+2. **Attach a fair-use assessment per collection**, versioned, with the date and the reasoning — because
+   the Office itself warns the doctrine shifts. A dated assessment that can be re-run is worth more than
+   a stronger one that cannot.
+3. **Reuse steps 1–4 of Pattern 183 unchanged** (ISCC, simprints, CC0 rights vocabulary, ES256 + RFC
+   3161 sealing). Nothing in them depends on an EU filing.
+4. **Canada is a different product in the same engagement.** The **Copyright Board s. 77**
+   unlocatable-owner licence is operational — **441 applications, licences over 12,640+ works** — so for
+   Canadian holdings build a per-work board application pipeline closer to the EMEA shape than the US
+   one. A North American client with Canadian collections needs both.
+
+**Open-source supply in this region is zero**, so there is nothing to adopt and no incumbent to
+displace; the whole build is the record-generation layer.
+
+## Pattern 186 — Publish-ready ingest (LATAM — build for the framework that does not exist yet)
+
+**Region:** LATAM. **Buyer:** national library, state broadcaster or film archive.
+**The governing fact, from the buyers themselves:** a **joint declaration of Latin American national
+libraries (ABINIA)** states most countries **lack an operative orphan-works framework**, and that this
+prevents preservation and online access to entire collections. **So do not sell a compliance build.**
+
+1. **Capture rights status at ingest, not later.** Use the **EDM** model from
+   [`europeana/corelib`](https://github.com/europeana/corelib) (EUPL-1.2 — reference the model, see
+   Pattern 187) and record a rightsstatements.org URI per item from the **CC0-1.0**
+   [`data-model`](https://github.com/rightsstatements/data-model). **The cost of retrofitting rights
+   metadata onto a completed digitisation programme is the single largest avoidable expense on this
+   plane**, and it is avoided by one field at ingest.
+2. **Build the diligent-search file to the EU standard anyway.** It supports a **CERLALC**-style CMO
+   negotiation now — CERLALC's recommendation is explicitly conditioned on a documented diligent
+   search — and transfers unchanged if a framework is enacted.
+3. **Quantify the unclearable.** Produce per-collection counts of material that cannot be cleared. The
+   national libraries have stated the problem **qualitatively and nobody has measured it**; the
+   institutions that would benefit are the ones holding the data. This is cheap, it is advocacy-grade,
+   and it is the input to any future legislative impact assessment.
+4. **Do not promise a register integration.** There is nothing to integrate with. Deliver the metadata
+   discipline, the evidence file and the measurement.
+
+**Before the next LATAM pass on this plane: read the primary texts of INDAUTOR (Mexico) and the Lei de
+Direitos Autorais (Brazil).** Neither was located in this pass; a confirmed negative from primary text
+is a finding, whereas the present silence is only missing coverage.
+
+## Pattern 187 — The licence-posture plan for this plane (read before any of the four recipes above)
+
+**Why this is a recipe and not a footnote:** on this plane **the only implementations that can express
+the legal status the client needs are copyleft**, and the permissive stack is the one that structurally
+cannot. Deciding this after the code is written is the expensive order.
+
+1. **Classify the three tiers up front.**
+   - **Free to embed:** [`rightsstatements/data-model`](https://github.com/rightsstatements/data-model)
+     **CC0-1.0**; [`CommonsDB/commonsdb-declaration-engine`](https://github.com/CommonsDB/commonsdb-declaration-engine)
+     **Apache-2.0**; [`commonsdb-iroh-service`](https://github.com/CommonsDB/commonsdb-iroh-service)
+     **MIT *or* Apache-2.0** (take the MIT option — the API reports only Apache-2.0 and understates the
+     grant); the two `simprints` repos **Apache-2.0**;
+     [`NLCR/komplexni-validator`](https://github.com/NLCR/komplexni-validator) **Apache-2.0**.
+   - **Deploy, never embed:** [`NLCR/SeznamDNNT`](https://github.com/NLCR/SeznamDNNT) **GPL-2.0** — run
+     it as a service the client operates, keep it out of the proprietary product.
+   - **Reference the model, plan the obligation:** all of **Europeana (EUPL-1.2)** and
+     `rightsstatements/rights-app` (**EUPL-1.1**). EUPL is copyleft, and it carries an **enumerated
+     Article 5 "Compatible Licences"** list (GPL, AGPL, LGPL, EPL, MPL, CeCILL…) permitting outbound
+     relicensing **to another copyleft — MIT and Apache are not on the list.**
+2. **Strip the branding from the one MIT component that carves it out.**
+   [`commonsdb-registry-viewer`](https://github.com/CommonsDB/commonsdb-registry-viewer) is MIT
+   **except** `public/`: the CommonsDB branding, the **EU emblem**, and the Wikimedia Sverige, Europeana
+   Foundation and Liccium logos are **not licensed**. `public/` exists in the tree. **Delete it in the
+   fork.** Shipping an EU emblem you have no right to use is a trademark problem, not a licence problem.
+3. **Verify every licence by reading the file, never by the API field.** Four defects on this one plane:
+   a register reported `NONE` that is **GPL-2.0**; a viewer reported `NOASSERTION` that is **MIT plus a
+   carve-out**; a service reported `Apache-2.0` that is **dual-licensed**; and
+   `europeana/metis-framework` reported `EUPL-1.2` with **no licence file at the root of main, master or
+   develop.** Record the **sha256**, not the size — on this plane two Apache-2.0 files share 11,357 B
+   with different hashes, and two Europeana EUPL files share 13,676 B with different hashes.
+4. **Screen with the size delta, identify with the hash.** The carve-out in step 2 was found because the
+   file is **1,510 B against a ~1,068 B canonical MIT** — a +442 B delta no copyright line explains.
+   Keyword scope-detectors do not work here: enterprise pass 36 recorded **three false positives out of
+   four** from matching canonical licence prose. **Delta to find it, read it to confirm it, hash to cite
+   it.**

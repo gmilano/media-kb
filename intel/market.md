@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -91,6 +91,43 @@ dual-stack operation and signalling — which no vendor sizes at all.
 ## Opportunities by region
 
 ### North America
+
+#### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in North America
+
+**The regional fact that determines the deliverable: the United States has never enacted orphan-works
+legislation.** Congress has tried repeatedly — the Shawn Bentley Orphan Works Act passed the Senate
+and died — and the US Copyright Office's **2015 report "Orphan Works and Mass Digitization"** remains
+the reference document. It recommended limiting remedies against good-faith users who had performed a
+*reasonably diligent search*, and proposed a separate **extended collective licensing** pilot for mass
+digitisation administered by CMOs. The Association of Research Libraries characterised the
+recommendation as **burdensome**. No bill has been enacted since.
+
+**So there is no register, no portal and no filing in the US.** The Copyright Office's own position is
+that **fair use is "a less concrete foundation" for using orphan works than legislation and is "always
+subject to change."** That sentence is the whole North American opportunity: US institutions carry
+**risk**, not procedure.
+
+**Consequence for an engagement, and it is the opposite of the EMEA one.** In EMEA the product is a
+register filing. In the US the product is **a defensible evidentiary record** — a reproducible,
+timestamped diligent-search file plus a fair-use risk assessment per work or per collection — because
+there is no authority to file with and no safe harbour to earn. Nothing certifies it; its only value is
+how well it holds up if challenged. That is a document-generation and provenance problem, which is
+precisely what the empty agent tier on this plane would address.
+
+**Canada is the exception, and it is the only mechanism in the region with public numbers.** The
+**Copyright Board of Canada's s. 77 unlocatable-owner licence** is operational, with **441
+applications opened and licences covering more than 12,640 works** reported. Per-work, board-issued,
+with a public record — structurally closer to the EU regime than to the US position.
+
+**Open-source supply in this region: zero.** Every repository identified on this plane is European
+(Czech National Library, Europeana, CommonsDB, Wikimedia Sverige) or from an unaffiliated individual.
+No US or Canadian repo was found for diligent search, orphan-works records or rights-status
+registration.
+
+**Declared gaps.** Mexican orphan-works provisions were not located (see LATAM). No primary Copyright
+Office source confirming the 2026 status was read — the "still no legislation" conclusion rests on the
+absence of any enacted bill in the sources reached plus one 2026-dated commentary, and should be
+re-checked before being quoted to a client.
 
 #### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in North America: **the only region with an open government proceeding, and it closes in 17 days**
 
@@ -2227,6 +2264,62 @@ MIT 22,023★), so **the ranking is not the work — the evidence is.**
 **Declared gap:** no open tooling found for any US state feed statute. Searched and empty.
 
 ### EMEA
+
+#### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
+
+**EMEA has the law, the registers and essentially all of the code on this plane.** Two instruments
+stack: the **Orphan Works Directive (2012/28/EU)**, under which EUIPO maintains the EU-wide Orphan
+Works Database, and **DSM Directive Arts. 8–11**, under which EUIPO runs the **Out-of-Commerce Works
+Portal** (live since **7 June 2021**).
+
+**The three mechanics that matter commercially:**
+1. **Cross-border recognition.** Orphan status established in one Member State is **recognised across
+   the EU**. For a multi-country archive this is the single most valuable property of the regime — the
+   diligent search is done once.
+2. **The six-month clock.** Information about an out-of-commerce work must appear on the EUIPO portal
+   **six months before use**, which is the rightsholder's opt-out window. A dated, per-work,
+   machine-trackable obligation.
+3. **EUIPO does not adjudicate.** The portal is an information exchange; it **does not decide
+   ownership or infringement**, and is **not itself an opt-out instrument**. The legal judgement stays
+   with the institution — which is exactly why the evidence file is the product.
+
+**★ The demand signal, published by the regulator rather than a vendor.** The EU's own **review of the
+Orphan Works Directive** found the regime **"too costly", with the result that many cultural heritage
+institutions were not able to use it.** A lawful right that goes unexercised on unit cost is the
+cleanest automation case on this plane. EUIPO's **2026 "Mapping of EU databases and metadata standards
+providing rights information"** report makes the complementary argument — that better rights
+information reduces the time, cost and legal uncertainty of identifying rightsholders. ⚠️ The report
+was located but **not read in full**.
+
+**The supply, all of it European.** The **Czech National Library runs a national OOCW register with
+the source open** ([`NLCR/SeznamDNNT`](https://github.com/NLCR/SeznamDNNT), **GPL-2.0**, pushed
+2026-12-01) plus an Apache-2.0 package validator
+([`NLCR/komplexni-validator`](https://github.com/NLCR/komplexni-validator), pushed 2026-12-03).
+**CommonsDB** — an EU-funded consortium of **Wikimedia Sverige, the Europeana Foundation and
+Liccium**, carrying the EU emblem — publishes a permissive register stack. **Europeana** publishes
+eight live repositories holding the EDM rights model and a rights-filtered API.
+
+**★ And the licensing fact that shapes every EMEA engagement here: this layer contains almost no
+permissive code.** All eight top Europeana repos are **EUPL-1.2**; `rightsstatements/rights-app` is
+**EUPL-1.1**; the national register is **GPL-2.0**. The only permissive pieces are CommonsDB and one
+validator. EUPL is copyleft with an **enumerated Article 5 "Compatible Licences" list** (GPL, AGPL,
+LGPL, EPL, MPL, CeCILL…) permitting outbound relicensing **to another copyleft, never to MIT or
+Apache**. Plan the deliverable's licence posture before writing code, not after.
+
+**UK — outside the EU exception, and the one place the service is being sold.** Post-Brexit UK
+institutions cannot use the EU orphan-works exception and use the domestic **IPO Orphan Works
+Licensing Scheme** instead. **Orphan Works Hub**, a commercial UK rights-clearance provider for
+cultural heritage institutions, operates in that space. Its existence is the market proof that
+**diligent search is currently bought as a service, not as software.**
+
+**Declared gaps.** ⚠️ **No primary legal text was read: `eur-lex.europa.eu` does not resolve from this
+session's network** — already recorded by retail 23 and enterprise 35/36, now the **twelfth
+consecutive fleet pass without a primary instrument.** National transposition was surveyed only for
+the Czech Republic and, from secondary sources, Spain and Germany (both reported to have specific
+orphan-works limitations covering reproduction for digitisation, making available, indexing,
+cataloguing, preservation and restoration). Malta's CHI exemption was seen in a secondary source and
+not verified. Africa and the Middle East were **not covered on this plane at all** — an unexamined
+region, not an empty one.
 
 #### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in EMEA: **the only region with a criminal conviction on the books, and the most-quoted number in the plane is five years old**
 
@@ -4679,6 +4772,47 @@ empty. `ambanum/political-ads-scraper` (**EUPL-1.2** — the only EUPL artefact 
 
 ### APAC
 
+#### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
+
+**APAC's property on this plane is unusual and commercially favourable: it has the newest law and the
+least code.** Two jurisdictions legislated in 2026; the open-source supply from the entire region is
+**zero repositories**.
+
+**Japan — the most directly automatable trigger found anywhere on this plane.** A new
+**"Unmanaged Works Licensing System"** (未管理著作物裁定制度) opened **around 1 April 2026**,
+running **alongside** the pre-existing orphan-works compulsory licence rather than replacing it — so
+a Japanese engagement must model **two tracks at once**. Its reported mechanics:
+- Eligibility covers published works where the **rightsholder's contact information is not published**,
+  **or where the owner does not respond within 14 days** of an enquiry.
+- Application goes to a **designated review organisation**, which checks eligibility and the efforts
+  made, then sets the compensation.
+- **Maximum 3-year term**, renewable after expiry.
+
+**A 14-day non-response clock and a 3-year expiry are both machine-checkable, per-work, and
+deadline-bearing** — the exact shape the (empty) agent tier on this plane would serve. ⚠️ Sources
+differ on the exact commencement date (1 April 2026 is the most-cited; others say "fiscal year 2026"):
+**verify against the Agency for Cultural Affairs before quoting a date to a client.**
+
+**Australia — new legislation, and the known weak point is named.** A **Copyright Amendment Bill 2026**
+is reported to have passed, enabling cultural heritage institutions to **publish orphan works online**,
+supporting digitisation, preservation and public access where rightsholders cannot be located.
+Commentary from the same source notes the provisions **"are not ideal"** and that **problems remain for
+institutions, especially around diligent searches** — i.e. the statute creates the permission and
+leaves the expensive step unaddressed, which is the opportunity. ⚠️ **This rests on a single
+advocacy-linked commercial source (Orphan Works Hub); no primary Australian parliamentary record was
+located. Confirm passage and commencement before relying on it.**
+
+**Supply: zero.** No APAC repository was found for orphan-works clearance, diligent search or
+rights-status registration. Unlike enterprise pass 36 — where APAC was the only region with
+obligated-side repos — here the region contributes **no code at all** while holding the **newest
+obligations**. **Newest law, zero supply, two machine-checkable clocks** is the strongest
+build-versus-buy argument on this plane.
+
+**Declared gaps, explicitly.** **India** (Copyright Act s. 31A, the compulsory licence for unpublished
+or withheld works) was **not researched in this pass**. **South Korea, China, Singapore and New
+Zealand** were **not located** on this plane. These are gaps in coverage, **not findings of absence** —
+do not read this section as evidence those jurisdictions lack a mechanism.
+
 #### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in APAC: **the region where the charge is computer interference rather than copyright, and that changes what evidence is worth collecting**
 
 ⚠️ Secondary-grade throughout; no primary text reachable this pass.
@@ -7086,6 +7220,56 @@ may submit, in simplified Chinese, has no addressable open-source market at all*
 incorporation, not accreditation, and the layer is just as empty.
 
 ### LATAM
+
+#### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
+
+**This is a plane where LATAM is genuinely behind, the obstacle is legal rather than technical, and
+the region's own national libraries are the ones saying so.** Recorded plainly rather than
+softened — and without inventing a compliance market that does not exist.
+
+**The regional finding.** A **joint declaration of Latin American national libraries and allied
+institutions (ABINIA)** states that **most countries in the region lack an operative legal framework
+for orphan works**, and that this absence **prevents the preservation of, and online access to, entire
+collections.** That is the demand statement for this plane, issued by the prospective buyers
+themselves.
+
+**What exists instead of a statute.** **CERLALC** has recommended that libraries be allowed to use and
+digitise these works under **licences from collective management organisations, conditioned on a
+documented diligent search of the rightsholder** — the ECL-style route, as a regional policy
+recommendation, **not as enacted law**. Cuba is a documented illustration of the pattern: its
+copyright law contains a **library limitation but makes no mention of orphan works at all.**
+
+**Consequence for an engagement, and it differs from all three other regions.** There is no register
+to file with (unlike EMEA), no board-issued licence (unlike Canada), and no new statute to implement
+(unlike APAC). A LATAM engagement on this plane is therefore **not a compliance build.** What is
+deliverable today:
+1. **Digitisation and preservation with rights metadata captured at ingest** — using the EDM
+   rights-statement model and the rightsstatements.org vocabulary (**CC0-1.0** for the data model: the
+   one artefact on this plane with no reuse friction whatsoever), so that collections become
+   publishable the moment a framework exists rather than needing re-processing afterwards.
+2. **A diligent-search evidence file built to the EU standard even where no law requires it** — the
+   strictest available template, which both supports a CERLALC-style CMO negotiation and transfers
+   directly if a framework is enacted.
+3. **Advocacy-grade evidence**: per-collection counts of unclearable material. The national libraries
+   have stated the problem qualitatively; nobody has quantified it, and the institutions that would
+   benefit are the ones that hold the data.
+
+**Supply: zero.** No LATAM repository was found on this plane, and **no Latin American national library
+or copyright office publishes code or a schema for it** — in direct contrast to the Czech National
+Library and Europeana in EMEA. This reproduces, in a fourth industry, the pattern that the party which
+publishes open code is the one running a repeated statutory intake; where there is no statutory intake,
+there is no code.
+
+**Declared gaps of this plane's LATAM coverage — these are gaps, not findings of absence.**
+**Brazil and Mexico were searched and nothing was located**: no orphan-works provision was found in
+either, and the Spanish-language search returned material that was largely pre-2020 and did not cover
+either country. Mexico's **Federal Law on Cinema and Audiovisual of 22 May 2026** was found in adjacent
+research and adds VOD-platform obligations, but **no orphan-works or out-of-commerce mechanism was
+identified in it.** **Argentina, Chile, Colombia, Peru and Uruguay were not located** on this plane.
+The primary texts of INDAUTOR (Mexico) and the Lei de Direitos Autorais (Brazil) were **not read**.
+**Reading those two primary statutes is the obligatory first step of the next LATAM pass on this
+plane** — a negative result from primary text would be a genuine finding, whereas the present
+silence is only missing coverage.
 
 #### Pass 69 (2026-12-01) — artificial streaming & royalty leakage in LATAM: **no fraud enforcement was found, and that is not the leak — the leak is money that never matches**
 
@@ -13842,3 +14026,36 @@ instruments where the English-language search had returned nothing, which indica
 Spanish-speaking markets is **at least partly a language limit of the search and not only absence of
 regulation** — the same caution the fleet recorded for APAC. A Spanish-language pass over Mexican and
 Argentine broadcast delivery norms is the obvious next step and is **not** claimed as done here.
+
+## Market size — pass 72 addendum (2026-12-04): rights clearance is **not sized at all**, and the nearest category disagrees **~6.3× on the same base year**
+
+**No figure exists for rights-clearance or orphan-works software.** Stated rather than filled, per this
+KB's standing rule. What the sources reached do size is three *adjacent* categories, and they disagree
+enough that quoting any one of them as "this market" would be misleading:
+
+| Category (scope as named by the source) | 2026 figure | Source |
+|---|---|---|
+| Royalty & rights management software | **USD 350.75 M** (2026), to USD 3,474.91 M by 2035 | Business Research Insights |
+| Royalty & rights management software | **~USD 2.1 B** (2026), to USD 3,474.91 M by 2035 @ 5.6% CAGR | Market Growth Reports |
+| Royalty & rights management software | **~USD 2.2 B**, to USD 3.67 B by 2035 | Future Market Report |
+| Copyright compliance software | **USD 2.094 B** (2026), up from USD 1.840 B (2025) | Data Insights Reports |
+| Digital rights management software | **USD 6.38 B** (2026) → USD 12.89 B by 2035 | (DRM report) |
+| Digital rights management software | **USD 7.84 B** (2026) → USD 14.49 B by 2030 | (DRM report) |
+
+**Three observations, and they are the usable output:**
+1. **A ~6.3× spread inside a single named category on a single base year** (USD 350.75 M vs ~USD 2.2 B
+   for "royalty & rights management software") is a **scope artefact, not a forecast disagreement** —
+   and note that two sources quoting wildly different 2026 bases converge on the *same* 2035 endpoint
+   of USD 3,474.91 M, which is a strong sign of a shared upstream estimate being re-cut.
+2. **DRM is a different business** — content protection, not clearance — and is roughly 3× the rights
+   management category. Do not let a DRM figure stand in for this plane.
+3. **None of these isolates orphan-works or out-of-commerce clearance**, which is the actual subject of
+   this pass.
+
+**Fifth confirmation in the fleet of the retail 8/10/23 rule: give a range with the scope named, and
+where no figure exists, say so.** If a client needs a number, size **their** universe instead, and the
+units are available to them: *unclearable items in the collection × jurisdictions they publish into ×
+current cost per diligent search*. The EU's own review of the Orphan Works Directive already supplies
+the qualitative half of that equation — the regime was found **"too costly"**, with many institutions
+consequently unable to use it. **The per-work cost is the number that decides this plane, and it is the
+one number the client can measure and no analyst has published.**

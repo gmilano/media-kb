@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7142,3 +7142,65 @@ the code is not at that path. **Re-resolve community-attributed slugs before pub
   (BSD-3-Clause, in `agents/top.md`) is the closest thing and it comes from games, not broadcast.
 - **No open XML QC-report schema implementation.** The UK specs accept PDF reports now and say XML
   will be encouraged "once standardised by the EBU group and the DPP". Nothing open emits it.
+
+## Pass 72 (2026-12-04) — the rights-information infrastructure tier: **Europe built this whole layer, and built all of it under its own licence**
+
+The layer under the clearance tier is *rights-information infrastructure*: the vocabularies that
+express a copyright status, the aggregators that carry it across institutions, and the validators
+that check a digitisation package before it enters a register. This KB had **zero** mentions of
+`Europeana` before this pass — Europe's largest cultural-heritage aggregator, and the single
+biggest holder of machine-readable rights statements in the world, was entirely absent.
+
+### The tier
+
+| Project | Repo | Licence (verified) | ★ | Last push | Why it is foundational |
+|---|---|---|---|---|---|
+| **Europeana corelib** | [europeana/corelib](https://github.com/europeana/corelib) | **EUPL-1.2** (13,676 B `70c8cfd630b3`) | 48 | 2026-11-02 | The **Europeana Data Model (EDM)** implementation used by every Europeana service. EDM is where a `rightsStatement` URI actually lives in European heritage metadata. If you handle EU heritage rights data, this is the schema. |
+| **Europeana Search & Record API** | [europeana/api2](https://github.com/europeana/api2) | **EUPL-1.2** (13,676 B `70c8cfd630b3`) | 30 | 2026-11-17 | The read path over ~50M+ aggregated objects, rights statement included as a first-class filter. The reference for querying heritage collections by legal status. |
+| **Metis** | [europeana/metis-framework](https://github.com/europeana/metis-framework) | API: **EUPL-1.2** — **no licence file at repo root** (defect 17) | 29 | 2026-12-03 | The data publication and aggregation pipeline: harvest → transform → validate → publish. The ingest half of the same problem every archive on this plane has. Live this week. |
+| **Europeana Cloud** | [europeana/Europeana-Cloud](https://github.com/europeana/Europeana-Cloud) | **EUPL-1.2** (API-reported; file not read) | 34 | 2026-12-03 | Storage and sharing infrastructure behind the aggregation. Live this week. |
+| **portal.js** | [europeana/portal.js](https://github.com/europeana/portal.js) | **EUPL-1.2** (13,676 B `894b0be11878`) | 18 | 2026-12-03 | europeana.eu itself (Vue/Nuxt). The reference for *presenting* a rights statement to an end user — the step most archives get wrong. |
+| **Keycloak theme** | [europeana/keycloak-theme](https://github.com/europeana/keycloak-theme) | **EUPL-1.2** (API-reported; file not read) | 72 | 2026-11-23 | **The most-starred repo in the Europeana org**, and it is an auth theme, not rights code. Recorded because it shows where attention actually goes. |
+| **Komplexní validátor** | [NLCR/komplexni-validator](https://github.com/NLCR/komplexni-validator) | **Apache-2.0** (11,357 B `b40930bbcf80`, `{}`-variant) | 8 | 2026-12-03 | Czech National Library's digitisation-package validator (METS/PREMIS-era standards per `standardy.ndk.cz`). **The only permissively licensed validator in this tier**, from the same institution that runs the OOCW register. Live this week. |
+| **rightsstatements.org site** | [rightsstatements/rightsstatements.github.io](https://github.com/rightsstatements/rightsstatements.github.io) | **CC0-1.0** (6,478 B `3cc4c1880db4`) | 2 | 2026-12-02 | The canonical publication of the 12 statements. Byte-identical licence to `data-model` — same org, same file, legitimately. |
+| **Omeka S rights module** | [zerocrates/RightsStatements](https://github.com/zerocrates/RightsStatements) | **GPL-3.0** (35,149 B `3972dc9744f6`, canonical) | 1 | 2023-01-19 | Adds rightsstatements.org URIs to Omeka S. **Three years stale** — reference, not a base. |
+| **Islandora rights badge** | [bondjimbond/islandora_rightsstatements](https://github.com/bondjimbond/islandora_rightsstatements) | **GPL-3.0** (35,045 B `656f06e50aee`, 104 B short of canonical) | 4 | 2024-03-13 | Renders a rights-statement badge for Islandora objects. Two years stale. |
+| **Omeka Classic rights plugin** | [BGSU-LITS/omeka-plugin-RightsStatements](https://github.com/BGSU-LITS/omeka-plugin-RightsStatements) | **MIT** (1,107 B `ca73f47ac6fa`) | 1 | 2018-06-14 | **The only permissive rights-statement module for any collections platform** — and it was last touched in **2018**. Eight years. |
+| **REPOX** | [europeana/REPOX](https://github.com/europeana/REPOX) | **EUPL-1.2** (API-reported; file not read) | 20 | 2022-03-26 | Data aggregation and interoperability manager. **Dormant since 2022**, superseded by Metis. Recorded so nobody adopts it by star count. |
+
+**Twelve real rows.** Eleven URLs re-resolved with `git ls-remote` at publication; `ls-remote`
+across the full 24-repo publication set for this pass returned **24 alive / 0 dead**, with a
+deliberate negative control correctly dead.
+
+### ★★★ The finding that shapes this tier: the whole European layer is EUPL, and that is policy
+
+Of the Europeana org's eight most-starred repos, **eight are EUPL-1.2**. `rightsstatements/rights-app`
+and `rights-deploy` are **EUPL-1.1**. This is not drift — EUPL is the European Union's own public
+licence, and EU-funded heritage infrastructure defaults to it.
+
+**What that costs Globant, stated plainly.** EUPL is **copyleft**: fold `corelib` into a
+proprietary deliverable and the obligation attaches. It is also the *least* familiar copyleft to
+most delivery teams, so it tends to get waved through as "some EU thing" when it is closer to GPL
+than to Apache.
+
+**What makes it workable, and it is specific.** EUPL **Article 5 carries a "Compatible Licences"
+appendix** — a named list (GPL, AGPL, LGPL, EPL, MPL, CeCILL and others) that EUPL-covered work may
+be *relicensed under* when combined with work under one of those licences. EUPL is therefore the
+one copyleft with a built-in, enumerated outbound escape hatch. It does **not** include MIT or
+Apache-2.0, so the escape is to another copyleft, never to permissive.
+
+**The detail that proves the point and is almost too neat:** the single line distinguishing
+`portal.js`'s licence file from `corelib`'s — the collision documented in `agents/top.md` — **is the
+Article 5 Compatible Licences line itself.** Two repos in one organisation disagree, by one moved
+asterisk, on the formatting of the clause that governs whether their code can be relicensed at all.
+
+### Informed gaps in this tier, stated as gaps
+
+- **`europeana/metis-framework` licence not confirmed from the tree** — no file at the root of
+  `main`, `master` or `develop`. Treat the EUPL-1.2 label as API-reported only until a POM is read.
+- **Three EUPL-1.2 byte figures not taken** (`Europeana-Cloud`, `keycloak-theme`, `REPOX`): SPDX
+  from the search API, licence files not fetched. Marked in the table rather than silently omitted.
+- **`europeana/europeana-portal-collections`** (19★, EUPL-1.2, last push 2022-04-11) was found and
+  **not** given a row: superseded by `portal.js` and dormant.
+- **No permissive, maintained rights-statement module exists for any collections platform.** The
+  only MIT one is eight years old; the two maintained-ish ones are GPL-3.0. Measured, not assumed.

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -7115,3 +7115,132 @@ field-of-use claim here should reach a client commitment without being re-read f
 source. Specific items to re-verify first: the **exact contents of the DPP device list** (we have its
 existence, not its membership), **PEAT's current licence terms verbatim**, and **ITU-R BT.1702-3's
 numeric tables**.
+
+## Pass 72 (2026-12-04) — the rights-status, out-of-commerce & orphan-works clearance plane: **the fleet's standing law about who writes the code survives a fourth body of law, and gains its sharpest counter-example**
+
+### 1. The plane, and why it is the right shape for this KB
+
+An archive holds material it cannot license because there is no findable counterparty. EU law makes
+publishing it lawful — via the **Orphan Works Directive (2012/28/EU)** for orphans and **DSM Arts.
+8–11** for out-of-commerce works — but only through a procedure that yields a **public register
+entry** and, for orphans, a **documented diligent search**. Obligation, machine-readable artefact,
+public register, deadline. The same shape this KB has mined on four prior planes.
+
+### 2. ★★★ The central result: the fleet's formulation holds, and the exception is instructive
+
+Enterprise pass 36 concluded: **"the mandatory artefact recruits the party that must *process* it,
+not the party that must *file* it."** Tax administrations wrote the Pillar Two code; the obligated
+groups did not.
+
+**This plane confirms it in a fourth body of law.** The code on this plane is written by
+**registers and libraries**, never by the archives that must file:
+
+- **National Library of the Czech Republic** — [`NLCR/SeznamDNNT`](https://github.com/NLCR/SeznamDNNT),
+  a national OOCW register in production, open-sourced, pushed **2026-12-01**; plus
+  [`NLCR/komplexni-validator`](https://github.com/NLCR/komplexni-validator) (Apache-2.0, pushed
+  **2026-12-03**).
+- **Europeana Foundation** — eight live repositories carrying the rights-statement data model and a
+  rights-filtered API.
+- **Wikimedia Sverige** — the supplier-side reference implementation.
+
+**And the counter-example that sharpens the rule.** Pillar Two's receiver (HMRC) built the thing the
+filer needed. Here, the receiver built something **adjacent but structurally insufficient**:
+CommonsDB's engine enforces 204 allowed rights statements, all Creative Commons, so it **cannot
+express orphan or out-of-commerce status at all**. The register that got built permissively is a
+*commons* register, not a *clearance* register.
+
+**Refined formulation for the fleet: the processing party builds, but it builds for its own
+intake — not for the obligated party's hardest case.** The commons registry is easy (status already
+clear, no search, no liability) and it is what exists. The clearance registry is hard and exists
+only as one national, GPL-2.0 deployment. **Where the receiver's intake is easier than the filer's
+obligation, open supply accumulates on the easy side and the gap looks like coverage.**
+**Falsifier registered:** a permissive, maintained register that accepts `InC-RUU` or an
+out-of-commerce declaration. If one appears, this refinement collapses back to enterprise 36.
+
+### 3. The sixth gate type: the gate is per-item cost, and the regulator says so
+
+The catalogue so far: accreditation (DSA art. 40), incorporation/nationality (CAC), certification /
+approved-device list (DPP/AMWA), incumbent-to-success (retail 23), third-party-controlled schema
+(enterprise 36). **This plane adds: no gate at all except unit economics.** Anyone may do a diligent
+search; nothing is certified, nothing is licensed, no list exists.
+
+What blocks adoption is that the procedure costs more per work than the work is worth — and this is
+**the EU's own finding in its review of the Orphan Works Directive**, which recorded the regime as
+**"too costly", with many institutions consequently unable to use it.** A gate made of unit cost is
+the only one of the six that **automation alone dislodges** — no licence change, no accreditation,
+no standards body. It is also the only one where the regulator has published the diagnosis.
+
+### 4. The agent tier is empty on the one step the law actually mandates
+
+`diligent search copyright` **0** · `agent copyright clearance LLM` **0** · `rights metadata agent
+archive LLM` **0** · `provenance declaration registry ISCC` **0** · `ISCC code generator` **0** ·
+`rights clearance archive` **0**.
+
+Six queries, zero repositories. **A documented per-work search across named source categories, and
+in Japan a 14-day response clock, is pure record-production under deadline** — and no open tool
+exists. Set against §3: the gate is cost-per-work, and the instrument that would lower it is the one
+thing nobody has built.
+
+### 5. Regions: two of the four have *more* legal headroom than a year ago, and NA has none
+
+Full placement is in `intel/market.md`. The one-line shape: **EMEA has the law, the registers and all
+the code; APAC acquired new law in 2026 (Japan ~1 Apr 2026, Australia's Copyright Amendment Bill
+2026) and has no code; North America has no federal orphan-works statute at all** — the US has never
+enacted one, so the deliverable there is a defensible record, not a filing — **and LATAM has, by its
+own national libraries' account, no operative framework in most countries.**
+
+### 6. Measurement: two homonym traps in one census, and the rule is now five for five
+
+`EAD` (Encoded Archival Description) → **4,922 raw hits, `\bEAD\b` = 1**, `Encoded Archival` = 0.
+The hits are `head`, `read`, `deadline`. `AtoM` (Access to Memory) → **86 raw, 4 bounded**; the rest
+are `atomic`. And `DNNT`, the Czech register's own abbreviation, returns **DotNetNuke**.
+
+Series: retail 23 (`tenan`), enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`,
+`AtoM`). **A short uppercase standards acronym must be probed with a word boundary and a spelled-out
+control term before any count is believed.** A naive census would have called the archival-description
+standard saturated at 4,922 when it is at one.
+
+### 7. Licence metadata failed four ways, and the screening instrument was corrected
+
+Defects 14–17 are tabulated in `agents/top.md`. Two are new shapes: a **scope carve-out inside the
+LICENSE file itself** (a `NOTICE`-aware sweep — retail's rule — misses it), and **an API that
+understates the *grant*** by flattening a dual MIT-or-Apache disjunction into one SPDX field. Every
+earlier defect in this KB cost the reader rights; that one hides an extra option.
+
+**Correction to this KB's own screening rule.** Passes 71 and enterprise 36 concluded *"size does
+not discriminate: hash or nothing."* True for **identity**, wrong for **screening**. The carve-out
+was found precisely because the file was **1,510 B against a ~1,068 B canonical MIT** — a +442 B
+delta no copyright line explains. **Screen on size delta to find added text; identify on sha256
+only.** This matters because enterprise 36 recorded that keyword-based scope detectors produced
+**three false positives out of four** by matching canonical licence prose.
+
+### 8. Byte-level: `hash or nothing` now rests on three mechanisms, not one
+
+**11,357 B, two shas**: `apache/.github` `c71d239df917` vs `NLCR/komplexni-validator`
+`b40930bbcf80` — diff is `[]` → `{}` in the appendix, byte-equal, and the `{}` form is the **older**
+Apache template, which makes licence text a **dateable** signal. **13,676 B, two shas**:
+`europeana/portal.js` `894b0be11878` vs `europeana/corelib` `70c8cfd630b3` — **two compensating
+edits**, a moved asterisk (net zero) plus a blank line (+1 B) cancelled by a missing EOF newline
+(−1 B). **Neither case involves a copyright line**, so pass 71's explanation does not cover either.
+
+Apache-2.0 sizes now seen in this KB: **10,173 / 10,733 / 11,343 / 11,352 / 11,357 / 11,358 B**. The
+10,173 B case is the **entire appendix absent** (grant intact) — a benign variant, named as benign.
+
+### 9. Source grade for this pass
+
+**Strong (read in the tree, reproducible):** every repo row; `ingest.ts` at 89,653 B with
+`LOCAL_SCHEMA`, `isTimestampWithin60Seconds` at line 1270, and **204** enumerated CC URLs against
+the README's claim of 208; all licence sizes and sha256s; **24/24 URLs re-resolved with `ls-remote`
+at publication, negative control dead**; the hash function itself confirmed by reproducing
+`Netflix/photon` 11,343 B `26be8d78f6dc` exactly.
+
+**Medium (single secondary source, flagged in place):** Japan's ~1 April 2026 commencement; Canada's
+441 applications / 12,640 works; Australia's Copyright Amendment Bill 2026.
+
+**Declared gaps, not findings:** **`w3id.org` does not resolve from this session's network**, so
+whether CommonsDB's advertised schema URL is live is **untested** — not dead. `curl -I` returned HTTP
+000 for *every* non-GitHub host tested including `creativecommons.org`, so no URL-liveness claim is
+made for any non-GitHub host in this pass. **No primary regulatory text was read: `eur-lex.europa.eu`
+remains unreachable from this network — the twelfth consecutive fleet pass without a primary
+instrument.** Brazilian and Mexican orphan-works law not located; the EUIPO 2026 mapping report was
+found but **not read in full**.

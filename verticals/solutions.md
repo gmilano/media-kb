@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3745,3 +3745,52 @@ specs accept **PDF** today and say **XML** will be encouraged once the EBU and D
 and a **human "eyeball" QC report is still required alongside** the automated one. **So the product is
 not "replace the QC operator"; it is the evidence bundle that makes the operator fast and the delivery
 auditable.** That is recipe **P54**, and it is the strongest single build on this plane.
+
+## The rights-clearance platform tier — added 2026-12-04 (pass 72)
+
+**What this tier is.** On this plane the "platform like Odoo" is not one system but three layers: the
+**collections platform** that holds the objects (already covered by earlier passes), the **register**
+that publishes legal status, and the **official portal** that is the statutory counterparty. The
+register layer is the one that can be self-hosted today, and it is the one nobody has written about.
+
+### Self-hostable registers — real systems, running in production
+
+| System | Operator / repo | Licence | What you get |
+|---|---|---|---|
+| **SDNNT** (Seznam děl nedostupných na trhu) | National Library of the Czech Republic — [NLCR/SeznamDNNT](https://github.com/NLCR/SeznamDNNT) | **GPL-2.0** | **A national out-of-commerce works register, in production, with the source open.** Java/Maven `cz.inovatika.sdnnt` v1.1.3.3, Solr-backed, Dockerised, with an `installation/` tree. Implements the DSM Art. 8–11 workflow including granularity of works and an extended review workflow. **Copyleft: deploy and modify freely, do not embed in a proprietary product.** |
+| **CommonsDB** (3 components) | [declaration-engine](https://github.com/CommonsDB/commonsdb-declaration-engine) **Apache-2.0** · [registry-viewer](https://github.com/CommonsDB/commonsdb-registry-viewer) **MIT minus `public/`** · [iroh-service](https://github.com/CommonsDB/commonsdb-iroh-service) **MIT *or* Apache-2.0** | **Permissive throughout** | A complete, permissively licensed register: signed-declaration ingest (ISCC + W3C VC v2 + RFC 3161), a Next.js explorer, and a Rust `registryd` that serves the whole dataset to any reader node over iroh p2p from a 2 vCPU / 4 GB VM. **The only permissive register stack on the plane — but see the scope limit below.** |
+| **Europeana / Metis** | [europeana/metis-framework](https://github.com/europeana/metis-framework), [corelib](https://github.com/europeana/corelib), [api2](https://github.com/europeana/api2) | **EUPL-1.2** | The aggregation and publication pipeline for European heritage metadata, with the **EDM** rights-statement model and a rights-filtered search API. The reference for carrying legal status across institutions at scale. |
+
+**⚠️ The scope limit that decides which register you pick, and it is not in any vendor material.**
+`commonsdb-declaration-engine` enforces a closed enum of **204 allowed `rightsStatement` values, all
+of them `creativecommons.org`** (read from `packages/functions/src/ingest.ts`, not the README, which
+claims 208). **It therefore cannot record an orphan work, an out-of-commerce work, or
+`InC-RUU`.** CommonsDB is a *commons* register — it publishes what is already free. **If the client's
+problem is clearance, the permissive stack does not fit and SDNNT's GPL-2.0 does.** This is the single
+most consequential sentence in this section.
+
+### The official portals — the statutory counterparty, per region
+
+| Portal / scheme | Jurisdiction | Status |
+|---|---|---|
+| **EUIPO Out-of-Commerce Works Portal** | EU (DSM Arts. 8–11) | Live since **7 June 2021**. Information must be published **6 months before use**, giving rightsholders the opt-out window. EUIPO **does not adjudicate ownership or infringement**. Not itself an opt-out instrument. |
+| **EUIPO Orphan Works Database** | EU (Dir. 2012/28/EU) | The EU-wide register. **Orphan status recognised in one Member State is recognised in all** — the single most valuable property of the regime for a multi-country archive. |
+| **UK Orphan Works Licensing Scheme** | UK (IPO) | Post-Brexit the UK is outside the EU exception; UK institutions use the domestic licensing scheme instead. |
+| **Unmanaged Works Licensing System** | Japan (Agency for Cultural Affairs) | **New track opened ~1 April 2026** alongside the existing orphan licence. Triggered where contact information is unpublished **or the owner does not respond within 14 days**; a designated review organisation sets compensation; **maximum 3-year term**, renewable. ⚠️ Sources differ on the exact commencement date — verify against the Agency before quoting. |
+| **Copyright Board of Canada, s.77** | Canada | Operational and the only NA mechanism with public numbers: **441 applications opened, licences covering more than 12,640 works.** |
+
+### Proprietary — what is actually being sold here
+
+| Product | Vendor | Note |
+|---|---|---|
+| **Orphan Works Hub** | Orphan Works Hub (UK) | Commercial diligent-search and rights-clearance service for cultural heritage institutions; holds Cyber Essentials certification. **The clearest evidence that the diligent-search step is a paid service, not a product you can buy as software.** |
+| **Liccium** | Liccium (CommonsDB consortium member) | Declaration app built on ISCC. **Publishes `liccium/docs` and `liccium/tos-cloud` with no licence file and no engine** — documentation and terms only. The consortium's commercial member contributes no open code. |
+
+### Why the demand exists, in the regime's own assessment
+
+The EU's own **review of the Orphan Works Directive** found it **"too costly", with the result that
+many cultural heritage institutions were not able to use it.** That is the demand signal for this
+plane stated by the regulator rather than by a vendor: the right exists, the procedure is lawful, and
+the per-work cost of exercising it is what stops adoption. **Everything on this plane is a cost-per-work
+problem, which is exactly what automation addresses** — and the agent tier that would address it is
+empty (`diligent search copyright` → **0 repositories**).

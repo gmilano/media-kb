@@ -9,6 +9,70 @@ updated: 2026-12-04
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-04 — pass 73: the media-ownership & state-advertising plane (**a duty binding 27 countries, a format in none of them — and the only complete machine-readable artefact is an unlicensed daily scrape of an "undocumented" regulator API**)
+
+**Censused in this KB *before* searching:** `media ownership` **0** · `ownership transparency` **0** ·
+`ownership register` **0** · `state advertising` **0** · `editorial independence` **0** ·
+`media pluralism` **0** · `beneficial owner` **0**. `EMFA` had **21 hits, all incidental prose**, and
+**zero** in `agents/top.md`, `agents/trending.md`, `repos/foundations.md`, `repos/trending.md` and
+`verticals/solutions.md` — named in this KB for weeks, never a plane.
+
+**New this week, and it is the best artefact on the plane:**
+
+| Repo | ★ | Licence | Pushed | Note |
+|---|---|---|---|---|
+| [`defgsus/kek-online-archive`](https://github.com/defgsus/kek-online-archive) | 5 | **NONE** | **2026-12-04** | Daily cron scrape of Germany's KEK media-ownership register. **17,946 tracked files / 17,894 JSON**, 6,978 media + 10,913 shareholder entities, `graph.dot` **5,599,963 B**. Latest commit **2026-12-04T11:20:08Z** |
+| [`hys-t3r1a/who-owns-czech-media`](https://github.com/hys-t3r1a/who-owns-czech-media) | 0 | **NONE** | 2026-11-29 | Hand-maintained Czech media-house ownership list, written during a political scandal |
+| [`openownership/data-standard`](https://github.com/openownership/data-standard) | 85 | **Apache-2.0 (schema)** / GNU FDL 1.3+ (docs) | 2026-11-10 | **BODS** — the standard this plane needs and that no media regulator has adopted |
+
+**★★★ The finding.** The KEK archive's README states it snapshots the regulator's **"undocumented
+json web API"**, and that **"All data is copyright *Kommission zur Ermittlung der Konzentration im
+Medienbereich (KEK)*."** So: the regulator *did* build an interface, published **no schema and no
+documentation**, and **reserves the data**. A complete, current, machine-readable German
+media-ownership graph exists, is free to read, is updated daily by one person — and **cannot be
+shipped by anybody.** The code gap on this plane is not the gap; **the rights gap is.**
+
+**The fleet's law gains a third term.** Enterprise 36: the mandatory artefact recruits the party that
+must *process* it, not the party that must *file* it. Media 72: the processor builds for its own
+intake, not the filer's hardest case. **Both assume a named format exists.** EMFA Art. 6(2) mandates
+up to 27 national databases and specifies **no schema**; Art. 25 asks only for publication on "an
+easily accessible section of the authority's website". **Result: neither filer nor regulator ships a
+public artefact, and the *reader* does — as a defensive scrape, unlicensed and single-maintainer.**
+**Open supply tracks the existence of a named schema, not the existence of a duty.** Controlled
+comparison inside this fleet: one OECD XSD produced **ten Apache-2.0 repos** from one tax
+administration (enterprise 36); 27 schema-less mandates produced **zero permissive repos and two
+unlicensed scrapers**.
+
+**Dormant, and it matters that the leaders are dead:** the two most-starred media-ownership tools on
+GitHub are [`datafornews/metada`](https://github.com/datafornews/metada) (44★, GPL-3.0, **last push
+2020-09-02**) and [`vict0rsch/oop`](https://github.com/vict0rsch/oop) (7★, GPL-3.0, **last push
+2018-01-16**). The only permissive media-ownership tool found,
+[`dayanadithyan/media-nexus-lka`](https://github.com/dayanadithyan/media-nexus-lka) (MIT, Sri Lanka),
+has **0 stars**. **The whole media tier is GPL, unlicensed, or zero-star.**
+
+**Licence defects #18 and #19, same organisation, opposite directions.**
+`openownership/data-standard` reports `NOASSERTION` but is a **31,729 B markdown document splitting
+by component** — schema Apache-2.0, docs GNU FDL 1.3+ (**understates the grant**).
+`openownership/lib-cove-bods` reports `NOASSERTION` but is a **990 B header-only stub** reading
+**AGPL-3.0-or-later** plus a theme/logo carve-out (**understates the restriction**). **`NOASSERTION`
+is an absence, not a direction, and can never be triaged — every instance must be opened.**
+
+**Correction this pass made to itself, recorded because it changes the method.** Ten precise queries
+returned ten zeros (`media pluralism monitor`, `EMFA media freedom act`, `media plurality register`,
+`publisher ownership disclosure`, `euromedia ownership monitor`, `Traficom media`,
+`broadcast ownership FCC 323`, `FCC ownership data`, `media registry regulator`,
+`ownership network graph journalism`) and a "zero supply" draft was written. **The plain phrases
+`media ownership` (197) and `who owns the media` (91) surfaced every real tool.** **A regulated
+plane's formal vocabulary is the worst query for finding its tools — the tools are named by readers,
+not legislators.**
+
+**Noise shape worth keeping:** `Rastaman4e/-1` (83★, a **NiceHash mining terms-of-service document**)
+is the top-starred hit for **three** unrelated plane queries. It is no term's homonym — it ranks
+because its body is a long legal document. **On compliance planes, sample hits; never count them.**
+
+**21/21 GitHub URLs re-resolved with `ls-remote` at publication, 0 dead.** **No non-GitHub host could
+be reached (HTTP 000 for all four tested), so no liveness claim is made for any of them**; KEK's API
+is evidenced only by its scraper's commit today.
 ## 2026-12-04 — pass 72: the rights-status & orphan-works clearance plane (**the statutory procedure has code on the register side and nothing at all on the obligated side — and the one permissive engine structurally cannot express the status this plane exists to express**)
 
 **Measured today.** Census taken *before* searching: `out-of-commerce` **0**, `extended collective`
@@ -4976,3 +5040,4 @@ on 2026-11-21; licenses read from the LICENSE file wherever the API said `NOASSE
 
 ---
 *Pipeline automático — se actualiza cada hora.*
+

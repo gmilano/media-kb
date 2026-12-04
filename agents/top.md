@@ -6635,3 +6635,220 @@ punctuation substitution, and compensating edits.
 six distinct sizes for one licence.** The 10,173 B case (`copyrightcalc`) is **the whole appendix
 missing**: terms and conditions complete through `END OF TERMS AND CONDITIONS`, the 1,184-byte
 "How to apply" boilerplate absent. The grant is unaffected — **a benign variant, named as benign.**
+
+## Pass 73 (2026-12-04) — the media-ownership-transparency & state-advertising-disclosure plane: **the duty exists in 27 countries, the format exists in none, and the only complete machine-readable artefact is an unlicensed daily scrape**
+
+**Census taken in this KB *before* any web search** (the method rule): `media ownership` **0** ·
+`ownership transparency` **0** · `ownership register` **0** · `state advertising` **0** ·
+`editorial independence` **0** · `media pluralism` **0** · `beneficial owner` **0**. `EMFA` returned
+**21 hits, every one incidental prose** — 13 in `intel/market.md`, 3 in `intel/trends.md`, 5 in
+`compose/patterns.md`, and **zero in `agents/top.md`, `agents/trending.md`, `repos/foundations.md`,
+`repos/trending.md` and `verticals/solutions.md`**. The European Media Freedom Act has been named in
+this KB for weeks and has never been a plane.
+
+**Frontier declared explicitly, three ways.** Pass 72 cleared rights in a *work* (who owns the
+film); this plane is ownership of the *outlet* (who owns the broadcaster) — different obligated
+party, different register, zero vocabulary overlap. Pass 70 covered DSA feed governance, which is
+how a platform *ranks* content; Art. 6 EMFA is who *owns* the publisher. And pass 7 sized audience
+measurement as a **commercial currency**; EMFA Art. 25's measurement-transparency duty is adjacent
+and is **not** reopened here. **Age assurance is saturated in this KB** (`age verification` 27,
+`age rating` 29, passes 9 and 28) and was deliberately not reopened.
+
+### The plane in one paragraph
+
+Regulation (EU) 2024/1083 (EMFA) has applied since **8 August 2025**. **Article 6(2)** obliges member
+states to entrust a national authority with building a **national media ownership database**.
+**Article 25** obliges every public authority — national *and* subnational — to publish its **state
+advertising** spend annually, with allocation criteria that are transparent, objective, proportionate
+and non-discriminatory. The **first Art. 25 publication cycle is running now, in 2026**, covering
+8 Aug – 31 Dec 2025. Obligation, deadline, public artefact: the shape this KB mines. **What is absent
+is the one thing every prior plane had — a named machine-readable format.**
+
+### ★★★ The central result: the fleet's law needs a third term, and this plane supplies it
+
+Enterprise 36 concluded **"the mandatory artefact recruits the party that must *process* it, not the
+party that must *file* it."** Media 72 refined it: **"the processing party builds, but for its own
+intake, not the filer's hardest case."** Both presuppose something neither pass had to state: **that
+a named format exists.**
+
+**Here it does not, and the outcome is different in kind.** EMFA Art. 6(2) mandates up to 27
+national databases and specifies **no common schema**. The machine-readable language ("in electronic,
+machine readable" form) appears in the **2023 Parliament compromise text** and does not survive into
+the applicable regulation in any form this pass could confirm; the only interoperability language
+located is a *suggestion* — that member states "could" use common programmes, files or IT tools.
+Art. 25(2) is weaker still: each authority publishes on "an easily accessible section of its
+website". **No schema, no central register, no identifier, no index, no feed.**
+
+**So neither the filer nor the regulator ships a public artefact — and a third party does.** Every
+piece of working code on this plane is built by the **reader**: journalists, researchers and civil
+society who want the register *out*. And because the only thing you can build against an
+unspecified, un-indexed publication duty is a **scraper**, that is what exists — unlicensed,
+single-maintainer, and legally unusable.
+
+**Formulation for the fleet: open supply tracks the existence of a named schema, not the existence
+of a duty. Where the law says "publish" without saying "publish *this*", the artefact that reaches
+the market is a defensive third-party scrape.**
+
+**The controlled comparison is inside the fleet's own record.** Pillar Two (enterprise 36): the OECD
+fixed **one** XSD and **ten Apache-2.0 repositories** appeared from a single tax administration.
+EMFA Art. 6: **27 national databases, no schema, zero permissive repositories and two unlicensed
+scrapers.** Same obligation shape, same continent, opposite outcome. **The discriminating variable is
+the schema, not the duty and not the deadline.**
+
+**Falsifier registered:** a permissive, maintained media-ownership filing or ingest tool published by
+either a national regulator or an obligated media service provider. Or, in the other direction: a
+common Art. 6 schema is published and permissive supply does **not** appear within ~12 months. Either
+outcome breaks this and returns the plane to enterprise 36's formulation.
+
+### The agent & tool tier — 10 real rows, and 10 is the number that exists
+
+Every row below was resolved with `git ls-remote` at publication time (**21/21 live, 0 dead**) and
+every licence was read from the file, not taken from the API. **Ten rows because ten real tools
+exist**; no row is padding and no header is data.
+
+| Tool | Repo | Licence (read in file) | ★ | Last push | What it actually is |
+|---|---|---|---|---|---|
+| kek-online-archive | [`defgsus/kek-online-archive`](https://github.com/defgsus/kek-online-archive) | **NO LICENCE FILE** | 5 | 2026-12-04 | Daily cron scrape of Germany's KEK register into **17,894 JSON files**; the most complete artefact on this plane and the least usable |
+| metada | [`datafornews/metada`](https://github.com/datafornews/metada) | GPL-3.0 | 44 | 2020-09-02 | Browser extension surfacing outlet ownership as you read; **most-starred tool on the plane and dormant six years** |
+| Open Ownership Project | [`vict0rsch/oop`](https://github.com/vict0rsch/oop) | GPL-3.0 | 7 | 2018-01-16 | Chrome extension mapping French outlet ownership through intermediaries; prototype, static JSON, **dormant eight years** |
+| who-owns-czech-media | [`hys-t3r1a/who-owns-czech-media`](https://github.com/hys-t3r1a/who-owns-czech-media) | **NO LICENCE FILE** | 0 | 2026-11-29 | Hand-maintained list of Czech media houses and owners, written in response to a political scandal |
+| media-nexus-lka | [`dayanadithyan/media-nexus-lka`](https://github.com/dayanadithyan/media-nexus-lka) | **MIT** | 0 | 2025-03-26 | Network analysis of Sri Lankan media ownership concentration; **the only permissive media-ownership tool found, and it has 0 stars** |
+| lib-cove-BODS | [`openownership/lib-cove-bods`](https://github.com/openownership/lib-cove-bods) | **AGPL-3.0-or-later** (API says NOASSERTION) | 1 | 2026-03-27 | The only maintained validator for ownership data on the plane; **copyleft, so not embeddable in a proprietary deliverable** |
+| BODS visualisation-tool | [`openownership/visualisation-tool`](https://github.com/openownership/visualisation-tool) | Apache-2.0 | 29 | 2026-03-29 | Rendering library for beneficial-ownership structures; **the most-starred permissive asset on the plane** |
+| bodsanalysis | [`openownership/bodsanalysis`](https://github.com/openownership/bodsanalysis) | **MIT** | 13 | 2026-03-27 | Notebooks for analysing data published to BODS |
+| bodsld | [`openownership/bodsld`](https://github.com/openownership/bodsld) | **MIT** | 4 | 2026-03-06 | Maps BODS 0.4 to RDF — the bridge to linked-data publishing |
+| indonesia-bods-mapping | [`openownership/indonesia-bods-mapping`](https://github.com/openownership/indonesia-bods-mapping) | **MIT** | 3 | 2026-05-03 | Worked example mapping a national ownership API onto BODS; **the closest thing to a template for an Art. 6 mapping** |
+
+**Read the table as two tiers, because that is the commercial fact.** Rows 1–5 are *media* ownership
+and are **GPL, unlicensed, or zero-star**. Rows 6–10 are the *generic* beneficial-ownership standard
+and are where the permissive, maintained code lives — **and not one of them is used by any media
+regulator.** The usable code is on the plane next door.
+
+### ★★★ The best artefact on the plane, verified in the tree, and it is the thesis made concrete
+
+[`defgsus/kek-online-archive`](https://github.com/defgsus/kek-online-archive) — one person, 5 stars,
+**no licence file** (confirmed with the corrected matcher `^(licen[cs]e|copying|unlicense|notice)[^/]*$`,
+which finds nothing). Measured in a blobless clone, not read off the README:
+
+| Measurement | Value |
+|---|---|
+| Tracked files | **17,946** (17,894 of them `.json`) |
+| Media entity files | **6,978** in `docs/data/media/` |
+| Shareholder entity files | **10,913** in `docs/data/shareholders/` |
+| `docs/data/graph.dot` | **5,599,963 B** — the complete shareholding graph |
+| `docs/data/shareholders.json` | **8,772,620 B** |
+| `docs/data/media.json` | **5,062,732 B** |
+| Repo size (API) | **332,562 KB** (~325 MB) |
+| Automation | `.github/workflows/clock.yml`, `cron: '0 23 * * *'`, running `update.py` |
+| Latest commit | **2026-12-04T11:20:08Z** — ~5 h before this pass |
+
+**The README's own words are the finding:** the repo "stores a daily snapshot of their **undocumented
+json web API**", and "All data is copyright *Kommission zur Ermittlung der Konzentration im
+Medienbereich (KEK)*."
+
+**Three consequences, and they are the sellable part.**
+1. **The regulator did build an interface** — `medienvielfaltsmonitor.de/api/v1/` with UUID-identified
+   media and shareholder entities. Enterprise 36's law holds that far.
+2. **It published no schema and no documentation.** So the reader must scrape *defensively and daily*,
+   because an undocumented API can change without notice. The 17,894 files are not enthusiasm, they
+   are insurance.
+3. **The code gap is not the gap. The rights gap is.** A complete, current, machine-readable German
+   media-ownership graph exists and is free to look at. **Globant cannot ship any of it**: the data is
+   copyright-reserved to KEK and the repository carries no licence. **The engagement here is a
+   licence and a schema, not a crawler.**
+
+**Honest limit on the automation claim:** the workflow declares `0 23 * * *` (23:00 UTC) and today's
+commit is at 11:20 UTC, so either a second trigger exists or the run was manual. The *daily* cadence
+is declared in the workflow and the badge; this pass verified one commit, today, on a shallow clone.
+
+**Liveness of the upstream API is evidenced indirectly and deliberately.** `curl` returned **HTTP 000
+for every non-GitHub host tested** — `medienvielfaltsmonitor.de`, `kek-online.de`,
+`media-ownership.eu`, `rsf.org` — reproducing exactly what pass 72 recorded for this network. **No
+URL-liveness claim is made for any non-GitHub host in this pass.** The evidence that KEK's API
+answered today is the scraper's own commit at 11:20 UTC, which is stronger than a `curl` from here
+would have been.
+
+### Licence-metadata defects #18 and #19 — and together they retire a habit
+
+This KB's defect series stood at 17 after pass 72. Both new ones come from **one organisation's
+estate**, and they point in **opposite directions**.
+
+| # | Repo | API says | The file actually says | Direction of the error |
+|---|---|---|---|---|
+| 18 | [`openownership/data-standard`](https://github.com/openownership/data-standard) | `NOASSERTION` / "Other" | A **31,729 B markdown document** with five headings: **schema → Apache-2.0**, **documentation → GNU FDL 1.3-or-later** (both canonical texts embedded in full) | **Understates the grant** — the schema Globant needs is plain Apache-2.0 |
+| 19 | [`openownership/lib-cove-bods`](https://github.com/openownership/lib-cove-bods) | `NOASSERTION` / "Other" | A **990 B header-only stub**: **AGPL-3.0-or-later**, no licence text — plus a carve-out, *"This license doesn't apply to the BODS theme and related assets (such as the logo)"* | **Understates the restriction** — "Other" reads as unknown; the truth is network copyleft |
+
+**#18 is a new shape.** Pass 72's defect #17 flattened a **disjunction** — MIT *or* Apache, reader's
+choice, for the whole work. #18 is a **split by component**: two different licences governing two
+different *parts* of one repository. A screener that resolves a disjunction correctly still gets this
+one wrong, because there is no single answer to resolve to.
+
+**#19 explains its own invisibility.** The file contains the AGPL *notice* and not the AGPL *text*,
+so no text-matching classifier can match it, so the API must report `NOASSERTION`. **A header-only
+licence is structurally unclassifiable, which makes it the most dangerous kind: the most restrictive
+licence on this plane is the one that looks like missing metadata.**
+
+**★ The rule, and it corrects a temptation this KB has not yet written down.** `NOASSERTION` resolved
+**in opposite directions inside a single organisation's estate, in the same week**. It is therefore
+**not a signal with a direction** — not "probably permissive", not "probably restrictive". It is an
+**absence of information**. **`NOASSERTION` can never be triaged. Every instance must be opened and
+read.** Four of this estate's twenty-five repositories carry it, and they resolve to Apache-2.0,
+AGPL-3.0-or-later, and (twice) **no licence file at `main` or `master` at all**.
+
+### Three calibrations of this KB's own instruments, all positive
+
+1. **Pass 72's corrected screening rule earns its second confirmation.** "Screen on size delta to
+   find added text; identify on sha256 only." Defect #18 was caught *by the delta*: **31,729 B against
+   a ~11,357 B canonical Apache-2.0** is +20,372 B that no copyright line explains. It was then
+   confirmed by reading the file, exactly as the rule prescribes — and **not** by keyword detection,
+   which enterprise 36 measured at three false positives out of four.
+2. **Enterprise 36's explanation of MIT sizes is confirmed again.** `bodsanalysis` carries MIT at
+   **1,070 B**, sha `2fd8ef666f4f`, copyright line *"Copyright (c) 2022 Open Ownership"* — a new
+   member of the family `{1,068 / 1,070 / 1,072}`, and its size is exactly what the length of that
+   holder name predicts. **Size still discriminates nothing for identity in MIT: hash or nothing.**
+3. **Pass 72's benign Apache variant reproduces, and this pass contributes its hash.**
+   `visualisation-tool` carries Apache-2.0 at **10,173 B**, sha **`a6cba85bc92e`** — the
+   "whole-appendix-absent, grant-intact" variant pass 72 named as benign, now with a sha attached to
+   the size for the first time.
+
+### ★ The seventh gate type: the undocumented interface over reserved data
+
+The catalogue stood at six: accreditation (DSA art. 40), incorporation/nationality (CAC),
+certification / approved-device list (DPP/AMWA), incumbent-to-success (retail 23),
+third-party-controlled schema (enterprise 36), per-item unit cost (media 72). **This plane adds a
+seventh, and it is the first one engineering cannot touch.**
+
+There is no accreditation here, no certification, no list, and — unlike media 72 — **no cost
+barrier at all**: the scrape is built, free, current and complete. The gate is that **the interface
+is undocumented and the data is copyright-reserved**. You cannot out-engineer it, because the
+engineering is already done and given away. **It is dislodged only by a licence — negotiated with the
+regulator, or granted when a regulator publishes a documented, licensed feed.** Of the seven gates,
+six are capability or cost problems. **This one is purely a rights problem, and it is the first of
+its kind in the fleet's catalogue.**
+
+### ★ A new noise shape: one repository that is a false top hit for a whole plane
+
+Pass 72 established that short uppercase acronyms need a word-boundary probe and a spelled-out
+control. This pass found a different failure. **`Rastaman4e/-1` — 83★, a NiceHash mining
+terms-of-service document — is the top-starred hit for *three unrelated queries on this plane*:**
+`media ownership database`, `media ownership monitor`, and
+`government advertising spending open data`.
+
+It is not a homonym of any term. It ranks because **its body is a long legal document**, and so it
+matches any compliance-flavoured query. The same census returned `Ghostkeeper/Kek` — a coffee-table
+media centre — for `KEK media`, and an awesome-list and a `wp-role-menu-manager` for the ownership
+queries.
+
+**Rule for every compliance plane in this fleet: a repository containing a long legal document
+becomes a universal false positive for compliance vocabulary. Sample the hits; never count them.**
+Series now: retail 23 (`tenan`), enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`,
+`AtoM`), **media 73 (`Rastaman4e/-1` as a cross-query attractor)** — and this one is the first that
+is not a word at all, but a document.
+
+**The honest correction this pass made to itself:** the first census returned
+`media pluralism monitor` **0**, `EMFA media freedom act` **0**, `media plurality register` **0**,
+`publisher ownership disclosure` **0**, and nothing relevant on four more queries — and a provisional
+reading of "zero supply" was drafted. **Broadening to the plain term `media ownership` (197 results)
+and `who owns the media` (91) surfaced all five real media-side tools.** The supply was not zero; it
+was small, badly named, and invisible to precise vocabulary. **A plane's own formal vocabulary is the
+worst query for finding its tools, because the tools are named by readers, not by legislators.**

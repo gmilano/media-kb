@@ -2263,6 +2263,55 @@ MIT 22,023★), so **the ranking is not the work — the evidence is.**
 
 **Declared gap:** no open tooling found for any US state feed statute. Searched and empty.
 
+
+### Pass 73 (2026-12-04) — the media-ownership & state-advertising layer in North America
+
+**The region with the most mature ownership-filing platform on earth, and it is currently switched
+off.** The FCC's **Forms 323 / 323-E**, filed in the **Licensing and Management System (LMS)**, are a
+decades-old structured e-filing regime for broadcast attributable-interest reporting — the only thing
+on this plane anywhere that resembles a real filing platform.
+
+**Public Notice `DA 25-671` (29 July 2025) waived the biennial filing for 18 months**, setting the
+next deadline at **1 June 2027 "or until further notice"**. The suspended window was the one due to
+open 2 October 2025. The requirement covered **commercial and non-commercial full-power television,
+Class A television, low-power television, AM and FM** licensees. **Event-driven (non-biennial) Form
+323 filings continue** on transfers of control, assignments and grants — a January 2026 non-biennial
+filing was observed in the results.
+
+⚠️ **Verification status, stated plainly:** this rests on **trade-press reporting roughly 16 months
+old**, and **`docs.fcc.gov` does not resolve from this session's network**, so the primary notice
+could not be read. **No source was found indicating early reinstatement.** **Check the FCC Media
+Bureau's public notices before quoting any date to a client.** The "Delete, Delete, Delete" docket
+means the periodic requirement could be narrowed further or restored.
+
+**★ The structural observation, and it is the second instance of a fleet-level pattern.** North
+America is now **the second consecutive regulated plane on which the United States is the jurisdiction
+that stepped back.** Enterprise 36 recorded the OECD side-by-side package exempting US-parented
+groups from most GloBE rules for fiscal years from 1 January 2026; here the FCC paused the periodic
+ownership report. **Two unrelated bodies of law, same direction.** The deliverable in both cases
+converges on the same thing: **a defensible internal record rather than a submission.** The fleet
+should test this on the next regulated plane rather than rediscover it a third time.
+
+**There is no federal media-ownership *transparency* duty of the EMFA kind** — no public ownership
+database mandate, no state-advertising disclosure obligation. US ownership reporting is a **licensing**
+instrument aimed at attribution and concentration limits, not a transparency instrument aimed at the
+public. **Do not pitch an "Art. 6 equivalent" here; there is none.**
+
+**Opportunities, in order of defensibility:**
+1. **The transaction-ready ownership record** (Pattern 190). The obligation that still bites is
+   event-driven and bites hardest mid-deal. A continuously maintained attributable-interest graph
+   turns a Form 323 into a report out of a system.
+2. **Model it in BODS** so one graph serves FCC attribution, lender diligence and any EMEA
+   subsidiary's Art. 6 filing.
+3. **Sell the pause as a risk, not a relief.** The requirement was **not** eliminated and the waiver
+   reads "or until further notice". A client who dismantles the capability now rebuilds it on the
+   FCC's timetable.
+
+**Supply:** **nil, and measured.** `broadcast ownership FCC 323` **0 repositories** ·
+`FCC ownership data` **0**. **The most structured ownership-filing system on the plane has no open
+tooling around it at all** — a notable asymmetry with EMEA, where the *least* structured regime
+(Germany's undocumented API) attracted the plane's most substantial artefact. **Structure does not
+attract open supply; accessible data does.**
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -4770,6 +4819,68 @@ method does not exist in the open.**
 empty. `ambanum/political-ads-scraper` (**EUPL-1.2** — the only EUPL artefact on this plane) is
 **archived** since 2022.
 
+
+### Pass 73 (2026-12-04) — the media-ownership & state-advertising layer in EMEA
+
+**The region that wrote the law and specified none of the format.** Regulation (EU) 2024/1083 (EMFA)
+has applied since **8 August 2025**. **Art. 6(2)** obliges member states to entrust a national
+authority with developing a **national media ownership database**. **Art. 25** obliges every public
+authority — national **and subnational** — to publish state-advertising spend annually under criteria
+that are transparent, objective, proportionate and non-discriminatory; **political parties are outside
+scope**. **The first Art. 25 publication cycle is running now, in 2026, covering 8 Aug – 31 Dec 2025.**
+
+**Compliance is uneven, and that is the market.** RSF's one-year review reports a "worrying number" of
+member states without an Art. 6 database, naming among others **Austria, Germany, Belgium, Cyprus,
+France, Denmark and Spain**. Country detail as reached:
+
+| Jurisdiction | Position | Note |
+|---|---|---|
+| **Greece** | **Law 5308/2026**, adopted **June 2026**, establishes an electronic national ownership database; providers required to disclose by **end of June 2026** | A country report records **no unified machine-readable database** linking control across sectors; a monitoring report says the criteria Art. 25 requires for *awarding* state advertising are still not set, with decisions left to spending bodies |
+| **Finland** | Providers submit to **Traficom**, which maintains and publishes the database | One of the clearer implementations located |
+| **Ireland** | **Media Regulation Bill** would put a database on a statutory basis with mandatory update notification | **Coimisiún na Meán** already funds databases **not yet tied** to the EMFA requirement |
+| **Germany** | **KEK** database exists and has a **JSON API** | RSF reports it **lacks key data, including total annual state-advertising amounts allocated to media** |
+| **France** | Database covers **only terrestrial-authorised TV and radio** | Does **not** yet include all Art. 6(2) information |
+| **Bulgaria** | Reported as **not having designated** an Art. 6(2) authority as of April 2026 | |
+| **Romania** | **No rules proposed** for the fair, transparent allocation Art. 25 requires | |
+
+**★★★ The region's defining artefact, and it is not a regulator's.** Germany's KEK runs
+`medienvielfaltsmonitor.de/api/v1/` with UUID-keyed media and shareholder entities. The only party
+systematically using it — [`defgsus/kek-online-archive`](https://github.com/defgsus/kek-online-archive),
+**one person, 5★, no licence file** — describes it in the README as an **"undocumented json web API"**
+and records that **"All data is copyright *Kommission zur Ermittlung der Konzentration im
+Medienbereich (KEK)*."** Verified in a blobless clone: **17,946 tracked files, 17,894 JSON, 6,978
+media + 10,913 shareholder entities, `graph.dot` 5,599,963 B**, cron workflow, latest commit
+**2026-12-04T11:20:08Z**.
+
+**So EMEA's position is precisely stated: the most complete machine-readable media-ownership graph in
+the world exists, is current to today, and is legally unusable by anyone.** The data is
+copyright-reserved and the repository carries no grant. **This is the seventh gate type in this KB's
+catalogue — the undocumented interface over reserved data — and it is the only one engineering cannot
+open.**
+
+**What the Art. 25 artefact actually looks like, found in the wild:** a German research centre
+published its **Art. 25(2)** disclosure as **an ordinary news item on its own website**. Across the
+EU's national and subnational authorities that is many thousands of unstructured HTML pages with **no
+schema, no central register and no index of who must publish.**
+
+**Opportunities:**
+1. **Point BODS at Art. 6** (Pattern 188). **No EU media regulator has adopted the Beneficial
+   Ownership Data Standard**, though its schema is **Apache-2.0**, maintained (pushed 2026-11-10) and
+   models exactly Art. 6(2)'s facts. Best buyers: a designated authority that has not built, or has
+   built partially — **France (terrestrial only) and Ireland (still in draft)** are named candidates.
+2. **The Art. 25 obligated-party index** (Pattern 189). No authoritative list of in-scope authorities
+   exists anywhere. **Building it is the scarce asset**, and the join to the ownership graph — *who got
+   the money and who owns them* — is the product.
+3. **Schema stewardship as a service.** Art. 6's interoperability language is a **suggestion** that
+   states "could" use common tools. Whoever supplies the common tool defines the plane.
+
+**Declared gap, and it is material:** **`eur-lex.europa.eu` remains unreachable from this network**,
+so **the EMFA text was not read in primary form** — the thirteenth consecutive fleet pass without a
+primary instrument. **Whether Art. 6(2)'s machine-readability language survived the 2023 Parliament
+compromise text into the applicable regulation is unresolved**, and the whole "no named format"
+finding rests on secondary commentary plus the measured absence of any schema in practice. It is
+consistent across every source reached, but **verify against the Official Journal before putting it in
+a client proposal.**
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -7219,6 +7330,54 @@ The reason for China is structural and worth stating: **a filing that only a mai
 may submit, in simplified Chinese, has no addressable open-source market at all** — the gate is
 incorporation, not accreditation, and the layer is just as empty.
 
+
+### Pass 73 (2026-12-04) — the media-ownership & state-advertising layer in APAC
+
+**The region with statutory registers and no code.** Two jurisdictions have real, operating ownership
+registers; neither has any open tooling, and no APAC jurisdiction has a state-advertising disclosure
+duty of the EMFA kind.
+
+| Jurisdiction | Instrument | What it requires |
+|---|---|---|
+| **Australia** | **ACMA** Register of Media Ownership and Control; **Register of Foreign Ownership of Australian Assets** | ACMA maintains the registers and advises parties on disclosure duties. **Foreign persons with interests ≥2.5% in a media company must notify ACMA**; a **≥10%** interest also registers as a foreign-ownership holding |
+| **Japan** | **MIC** (Ministry of Internal Affairs and Communications) broadcast licensing | Licence applicants **declare foreign shareholding** and must notify regulators of changes. Cross-ownership between broadcasters and newspapers is **not** generally regulated, except that one group may not hold all terrestrial TV, radio and a newspaper in an area with no other mass media |
+
+**Australia's threshold is under review, and the direction is loosening.** An ACMA report
+(March 2025) **recommended raising the notification threshold from 2.5% to 10%**. **This is a
+recommendation, not law** — do not present it as enacted. If adopted it would materially shrink the
+population of notifiable interests.
+
+**India is contested, and is recorded as contested rather than resolved.** One outlet (dated
+**12 June 2026**) reports amendments to a Media Ownership Act requiring **all media companies to
+disclose ultimate beneficial owners**, with penalties **up to Rs 50 crore**, and barring conglomerates
+from owning multiple platforms in the same city or state. A second source (**May 2026**) states India
+has **no cross-holding rules** and that the **Broadcast Services Regulation Bill** was still under
+consultation. An Esya Centre report (2023) recommends expanding disclosure to investment agreements
+and ownership changes. ⚠️ **The amendment claim could not be verified against the Gazette or a
+Ministry of Information and Broadcasting release and must not be cited as fact.** **If India matters
+to an engagement, this is the first thing to verify in primary form.**
+
+**Supply: zero, and the one permissive media-ownership tool in the world is here.**
+[`dayanadithyan/media-nexus-lka`](https://github.com/dayanadithyan/media-nexus-lka) — **MIT**, pushed
+2025-03-26, Sri Lanka — maps media-ownership concentration by network analysis. **It has 0 stars.**
+It is the **only permissively licensed media-ownership tool this pass found anywhere**, and it is a
+single-author artefact from the region with the least regulatory pressure on the plane. **The licence
+Globant prefers exists on this plane exactly once, and it is attached to the smallest thing on it.**
+
+**Opportunities:**
+1. **Australia is the cleanest commercial target on the plane globally** — a statutory register, a
+   real numeric threshold (2.5%), an active regulator, and a live review that will change who must
+   notify. **Threshold-monitoring against a continuously maintained ownership graph** is a concrete,
+   bounded engagement, and the pending 2.5% → 10% change is the reason to do it now.
+2. **Japan is a foreign-shareholding-change monitoring problem**, not a database problem: the duty is
+   to notify *changes*, which is a continuous-monitoring product rather than a filing one.
+3. **Model both in BODS** (Pattern 188) so a multinational broadcaster's Australian notification,
+   Japanese declaration and any EMEA Art. 6 filing come from one graph.
+
+**Declared gaps:** Korea, Indonesia, Singapore, Malaysia, Philippines, Taiwan and New Zealand
+**were not reached** on this plane. Their absence here is **uninvestigated, not demonstrated**. No
+APAC state-advertising disclosure duty was searched for specifically beyond the ownership instruments
+above.
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -9704,6 +9863,56 @@ one repository on GitHub, 0★, and unrelated**; `political ads archive` returns
 the EU-focused `ambanum/political-ads-scraper` (EUPL-1.2) is **archived** and the rest are US-focused
 and **abandoned between 2017 and 2019**.
 
+
+### Pass 73 (2026-12-04) — the media-ownership & state-advertising layer in LATAM
+
+**The region where the gap is legal, not technical — and this must be said precisely, because it
+inverts the usual LATAM framing in this KB.** On most planes LATAM lags on tooling while the duty
+exists. **Here there is largely no duty.** RSF's **Media Ownership Monitor**, covering **Argentina,
+Brazil, Colombia, Mexico and Peru**, records that **most companies have no legal obligation to
+disclose their ownership structures at all.** **There is no filing duty for a compliance tool to
+serve**, so the absence of tooling is the correct market response, not a shortfall.
+
+**What is documented, by country:**
+
+| Country | Position as reached | Note |
+|---|---|---|
+| **Brazil** | Concentration documented by RSF's monitor: **52 principal outlets held by 22 groups**; **nine outlets owned by Christian religious leaders** across TV, radio, print and online | A claim that foreign ownership of TV stations is capped at **20%** came from a statistics aggregator and **could not be verified against primary law — do not quote it** |
+| **Mexico** | Described as having **concentrated ownership and significant state advertising spending** | This is the one LATAM country where the **state-advertising** half of the plane is the live issue. The description comes from a conference summary, **not a regulatory finding** |
+| **Argentina** | Relies on existing structures; **no new ownership-disclosure rule located**. RSF's 2026 index places it **98th, down 11 places**, citing institutional hostility to the press and violence against journalists covering protests | A deteriorating press-freedom environment is a **reason transparency tooling is demanded by civil society, and a reason it is not demanded by the state** |
+| **Colombia, Peru** | Covered by RSF's monitor; **no ownership-disclosure duty located** | |
+
+**No new ownership-disclosure or anti-concentration regulation was found in Brazil, Mexico or
+Argentina.** That is a search result across the sources reached, not a legal opinion.
+
+**★ Why Mexico is the one real opening.** The plane has two halves — ownership disclosure and
+**state-advertising disclosure**. LATAM has essentially none of the first. But **state advertising is
+described as a significant and concentrated instrument in Mexico**, and *that* is the half of EMFA
+Art. 25 that civil society in the region has long pressed for. **A state-advertising transparency
+build (Pattern 189) is the LATAM-viable recipe; an Art. 6 ownership-database build is not, because
+the obligation does not exist.**
+
+**Who the buyer is here, and it is not a regulator.** On this plane in this region the demand comes
+from **newsrooms, investigative consortia, universities and donor-funded transparency organisations**
+— the same "reader" party that built every working artefact on the plane globally. That changes the
+commercial shape: **grant- and consortium-funded, open-source deliverables, shared across countries**,
+rather than a regulator contract. **It also means the output should be permissively licensed by
+design**, since the entire reader-built tier elsewhere is unlicensed or GPL and therefore unreusable —
+a defect a LATAM project can simply decline to repeat.
+
+**Supply: zero located for the region, with one adjacent asset.** No LATAM media-ownership repository
+was found. The nearest usable thing is
+[`openownership/indonesia-bods-mapping`](https://github.com/openownership/indonesia-bods-mapping)
+(**MIT**) — a worked mapping of a national ownership API onto BODS, from another Global South
+jurisdiction, and **a directly transferable template** should any LATAM country legislate.
+
+**Declared gaps, explicitly, so silence is not read as coverage:** **Chile, Uruguay, Paraguay,
+Ecuador, Bolivia, Venezuela and Central America were not reached** on this plane. **No primary legal
+text was read for any LATAM country.** The **State Media Monitor's "State and Public Media in Latin
+America and the Caribbean in 2026" (July 2026) was located but not read** — **required reading for
+the next media pass**, and the most likely source of the regional baseline this pass could not
+establish. `rsf.org` returned **HTTP 000** from this network, so RSF material is cited **via search
+results only, not from the source pages.**
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -14059,3 +14268,50 @@ current cost per diligent search*. The EU's own review of the Orphan Works Direc
 the qualitative half of that equation — the regime was found **"too costly"**, with many institutions
 consequently unable to use it. **The per-work cost is the number that decides this plane, and it is the
 one number the client can measure and no analyst has published.**
+
+
+## Market size — pass 73 addendum (2026-12-04): media-ownership transparency is **not sized at all**, and the nearest category is a ~1.45× spread on one base year
+
+**No figure exists for media-ownership-transparency or state-advertising-disclosure software.**
+Stated rather than filled, per this KB's standing rule. Searched: media ownership transparency
+compliance software, media ownership compliance market, EMFA compliance software, broadcast ownership
+reporting software. **Nothing isolates this segment.**
+
+What the sources reached do size is **generic RegTech**, and the scopes do not agree:
+
+| Category (scope as named by the source) | 2026 figure | Source |
+|---|---|---|
+| RegTech, total market | **~USD 20.1 B** | Future Market Insights |
+| RegTech, total market | **~USD 21.8 B** | IMARC Group |
+| RegTech, total market | **~USD 29.2 B** | Research and Markets |
+| RegTech — software share of value by component | **68.4%** of market value in 2026 | Future Market Insights |
+| RegTech — regulatory-compliance application share | **39.91%** in 2026 | Fortune Business Insights |
+| RegTech 2026–2036 CAGR | **19.2%** | Future Market Insights |
+| RegTech forecast-period CAGR | **12%** (2026–2033) | (second forecast) |
+
+**Three observations, which are the usable output:**
+1. **A ~1.45× spread on a single base year for a single named category** (USD 20.1 B to USD 29.2 B)
+   is a **scope artefact**, not forecast disagreement — and the two CAGRs quoted (19.2% vs 12%)
+   diverge far more than the base figures, so **compounding the wrong one dominates the error**.
+2. **None of these is a media figure.** RegTech sizing is driven overwhelmingly by financial-services
+   compliance. **Nothing here tells you anything about a broadcaster's or publisher's spend, and
+   presenting a RegTech number as "the media ownership compliance market" would be misleading.**
+3. **The segment may not exist as a market yet, and the evidence is the supply side.** This pass
+   measured **zero permissive media-ownership tooling worldwide**, the two most-starred tools dormant
+   since 2020 and 2018, and the only permissive one at **0 stars**. **A market with no vendors and no
+   buyers is not an unsized market; it is a market that has not formed.** That is a more honest thing
+   to tell a client than a number.
+
+**Sixth confirmation in the fleet of the retail 8/10/23 rule: give a range with the scope named, and
+where no figure exists, say so.**
+
+**If a client needs a number, size *their* universe**, and on this plane the units are unusually
+clean: **entities in scope × jurisdictions with an Art. 6 database (or an ACMA/FCC-style register) ×
+reporting cycles per year**, plus, for Art. 25, **the count of public authorities whose spend the
+client needs to track**. Every one of those is countable by the client and none is published by any
+analyst.
+
+**The one real price signal on the plane is a negative one.** Germany's complete ownership graph —
+17,894 JSON files, updated daily — is available at **zero cost** and **zero licence**. **Any pricing
+conversation that frames this plane as "we will gather the data" is competing with free. The billable
+objects are the schema, the obligated-party index, and the rights.**

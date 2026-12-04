@@ -7244,3 +7244,175 @@ made for any non-GitHub host in this pass. **No primary regulatory text was read
 remains unreachable from this network — the twelfth consecutive fleet pass without a primary
 instrument.** Brazilian and Mexican orphan-works law not located; the EUIPO 2026 mapping report was
 found but **not read in full**.
+
+## Pass 73 (2026-12-04) — the media-ownership-transparency & state-advertising plane: **the fleet's law about who writes the code meets a duty with no format, and gains its third term**
+
+### 1. The plane, and why it is the right shape for this KB
+
+Regulation (EU) 2024/1083 — the **European Media Freedom Act** — has applied since **8 August 2025**.
+**Art. 6(2)** obliges member states to entrust a national authority with developing a **national
+media ownership database**. **Art. 25** obliges every public authority, national and subnational, to
+publish its **state-advertising** spend annually under criteria that are transparent, objective,
+proportionate and non-discriminatory. The **first Art. 25 publication cycle is running now, in 2026**,
+covering **8 Aug – 31 Dec 2025**. Obligation, deadline, public artefact — the shape this KB has mined
+on five prior planes. **What is missing is the thing every one of those planes had: a named
+machine-readable format.**
+
+### 2. ★★★ The central result: a duty without a format recruits neither the filer nor the processor — it recruits the reader
+
+Enterprise 36: **"the mandatory artefact recruits the party that must *process* it, not the party
+that must *file* it."** Media 72: **"the processing party builds, but for its own intake, not the
+filer's hardest case."** Both are true, and **both silently assume a named format exists.**
+
+EMFA Art. 6(2) mandates up to **27** national databases and specifies **no common schema**. The
+machine-readable wording ("in electronic, machine readable" form) sits in the **2023 Parliament
+compromise text** and this pass could not confirm it survived into the applicable regulation; the
+only interoperability language located is permissive, not mandatory — member states *could* use
+common programmes, files or IT tools. Art. 25(2) is weaker again: publication on **"an easily
+accessible section of the authority's website"**.
+
+**The measured consequence:** zero permissive media-ownership tooling, and every working artefact on
+the plane built by **journalists, researchers and civil society** — the parties who want the register
+*out*. And because a scraper is the only thing buildable against an unspecified, un-indexed duty,
+that is what exists: **unlicensed, single-maintainer, legally unusable.**
+
+**Third term for the fleet's law: open supply tracks the existence of a named schema, not the
+existence of a duty. Where the law says "publish" without saying "publish *this*", the artefact that
+reaches the market is a defensive third-party scrape.**
+
+**The controlled comparison is internal to the fleet, which is what makes it worth keeping.**
+Enterprise 36: the OECD fixed **one** XSD and **ten Apache-2.0 repositories** came out of a single
+tax administration. Here: **27 mandated databases, no schema, zero permissive repos, two unlicensed
+scrapers.** Same continent, same obligation shape, same decade. **The schema is the discriminating
+variable — not the duty, not the deadline, not the number of jurisdictions bound.**
+
+**Falsifier:** a permissive, maintained media-ownership filing or ingest tool from a regulator or an
+obligated provider; or a published Art. 6 schema followed by **no** permissive supply within ~12
+months. Either breaks this and restores enterprise 36's formulation unamended.
+
+### 3. The seventh gate type: the undocumented interface over reserved data — the first one engineering cannot open
+
+Six gates stood: accreditation (DSA art. 40), incorporation/nationality (CAC), certification /
+approved-device list (DPP/AMWA), incumbent-to-success (retail 23), third-party-controlled schema
+(enterprise 36), per-item unit cost (media 72). **The seventh has no accreditation, no certification,
+no list, and — unlike media 72 — no cost barrier whatsoever.**
+
+Germany's KEK publishes a **JSON API**; the only party using it calls it **undocumented**; and KEK
+**reserves copyright in the data**. A complete, current German media-ownership graph is therefore
+already built, free, and daily — and **unshippable**. Six of the seven gates are capability or cost
+problems that automation, a licence change or a standards body can move. **This one is purely a
+rights problem.** It is dislodged by a negotiated licence or by a regulator choosing to publish a
+documented, licensed feed, and by nothing else.
+
+### 4. ★ `NOASSERTION` is an absence, not a direction — and one estate proved it both ways in one week
+
+Defects **#18** and **#19** (tabulated in `agents/top.md`) come from the **same organisation**:
+
+- **#18 — `openownership/data-standard`:** API `NOASSERTION`; the file is a **31,729 B markdown
+  document** splitting the licence **by component** — **schema Apache-2.0**, **documentation GNU FDL
+  1.3-or-later**. The API **understates the grant**: the part a client needs is plainly usable.
+- **#19 — `openownership/lib-cove-bods`:** API `NOASSERTION`; the file is a **990 B header-only
+  stub** reading **AGPL-3.0-or-later**, plus a carve-out excluding "the BODS theme and related
+  assets (such as the logo)". The API **understates the restriction**.
+
+**#18 is a shape pass 72 did not have.** #17 flattened a **disjunction** (MIT *or* Apache for the
+whole work); #18 is a **split by component** — two licences over two parts of one tree, with no
+single value to flatten *to*. **#19 explains its own invisibility:** it carries the AGPL *notice* and
+not the AGPL *text*, so no text-matcher can classify it. **The most restrictive licence on this plane
+is the one that looks like missing metadata.**
+
+**The rule, and it closes off a shortcut this KB had not yet forbidden:** `NOASSERTION` resolved in
+**opposite directions inside one estate in one week**. It carries no prior. **It can never be
+triaged — every instance is opened and read.** Four of this estate's 25 repositories carry it; they
+resolve to Apache-2.0, AGPL-3.0-or-later, and twice to **no licence file at `main` or `master` at
+all**.
+
+### 5. Regions: North America is the second consecutive plane where the mature jurisdiction withdrew
+
+Full placement is in `intel/market.md`. The shape in one line each:
+
+- **EMEA has the law and none of the format.** EMFA applies; RSF reports a "worrying number" of
+  member states still without an Art. 6 database a year on; Greece legislated in **June 2026**;
+  Finland and (in draft) Ireland are building; France's covers only terrestrial broadcast; Bulgaria
+  had not designated an authority as of April 2026. **The only machine-readable interface on the
+  continent is undocumented.**
+- **North America has the best platform and has switched it off.** FCC Public Notice **DA 25-671**
+  (29 July 2025) waived the **biennial** Form 323/323-E filing for **18 months** — next due
+  **1 June 2027 "or until further notice"** — while event-driven filings continue. **This is the
+  second consecutive plane on which the United States is the jurisdiction that stepped back**:
+  enterprise 36 recorded the OECD side-by-side package exempting US-parented groups from most GloBE
+  rules from 1 Jan 2026. **Two different bodies of law, same direction, and it is now a pattern the
+  fleet should test on the next regulated plane rather than re-discover.**
+- **APAC has registers and no code.** Australia's ACMA runs a statutory ownership-and-control
+  register with a **2.5%** foreign-interest notification threshold; Japan's MIC takes foreign
+  shareholding declarations. **India is contested and is reported as such, not resolved.**
+- **LATAM's gap is legal, not technical.** RSF's Media Ownership Monitor covering Argentina, Brazil,
+  Colombia, Mexico and Peru records that **most companies have no legal obligation to disclose
+  ownership structures at all.** There is no filing duty for a tool to serve.
+
+### 6. Measurement: the plane's own vocabulary was the worst way to find its tools
+
+An honest account of a correction made mid-pass. The precise census returned
+`media pluralism monitor` **0**, `EMFA media freedom act` **0**, `media plurality register` **0**,
+`publisher ownership disclosure` **0**, `euromedia ownership monitor` **0**, `Traficom media` **0**,
+`broadcast ownership FCC 323` **0**, `FCC ownership data` **0**, `media registry regulator` **0**,
+`ownership network graph journalism` **0** — **ten queries, ten zeros**, and a "zero supply" reading
+was drafted. **Broadening to the plain phrases `media ownership` (197) and `who owns the media` (91)
+surfaced all five real media-side tools, including the best artefact on the plane.**
+
+**Rule: a regulated plane's formal vocabulary is the worst query for finding its tools, because the
+tools are named by readers, not by legislators.** Search the layman's phrase before concluding
+absence.
+
+**And a new noise shape.** **`Rastaman4e/-1` — 83★, a NiceHash mining terms-of-service document — is
+the top-starred hit for three unrelated queries on this plane** (`media ownership database`,
+`media ownership monitor`, `government advertising spending open data`). It is no term's homonym; it
+ranks because **its body is a long legal document**, which matches any compliance-flavoured query.
+Series: retail 23 (`tenan`), enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`,
+`AtoM`), **media 73 (a document, not a word)**. **On compliance planes, sample hits; never count
+them.**
+
+### 7. Instrument calibrations, three, all positive
+
+**Pass 72's corrected screening rule earns a second confirmation:** defect #18 was caught by **size
+delta** — 31,729 B against ~11,357 B canonical Apache-2.0, a +20,372 B excess no copyright line
+explains — then confirmed **by reading the file**, and *not* by keyword detection, which enterprise 36
+measured at three false positives in four. **Screen on delta; identify on sha256; confirm by
+reading.** **Enterprise 36's MIT-size explanation holds:** `bodsanalysis` MIT at **1,070 B**, sha
+`2fd8ef666f4f`, *"Copyright (c) 2022 Open Ownership"* — a new member of `{1,068 / 1,070 / 1,072}`,
+sized exactly as the holder-name length predicts. **Pass 72's benign Apache variant reproduces with a
+hash attached for the first time:** `visualisation-tool`, **10,173 B**, sha **`a6cba85bc92e`** —
+appendix absent, grant intact.
+
+### 8. Source grade for this pass
+
+**Strong (read in the tree or resolved at publication):** every repository row; the KEK archive
+measured in a blobless clone — **17,946 tracked files, 17,894 JSON, 6,978 media and 10,913
+shareholder entities, `graph.dot` 5,599,963 B, `shareholders.json` 8,772,620 B, `media.json`
+5,062,732 B**, workflow `clock.yml` with `cron: '0 23 * * *'`, latest commit
+**2026-12-04T11:20:08Z**; all licence sizes and sha256s; **21/21 GitHub URLs re-resolved with
+`ls-remote` at publication, 0 dead**.
+
+**Medium (single or secondary source, flagged in place):** Greece's Law 5308/2026 and its end-of-June
+2026 disclosure date; Finland's Traficom arrangement; Bulgaria's non-designation as of April 2026;
+France's terrestrial-only scope; the RSF list of member states lacking a database; Australia's 2.5%
+threshold; Japan's MIC declarations; **FCC DA 25-671's content, which rests on trade-press reporting
+roughly 16 months old**.
+
+**Contested, and reported as contested rather than resolved:** **India.** One outlet (dated 12 June
+2026) reports Media Ownership Act amendments mandating ultimate-beneficial-owner disclosure with
+penalties up to Rs 50 crore and a bar on same-city/state multi-platform ownership; another (May 2026)
+states India has **no** cross-holding rules and that the Broadcast Services Regulation Bill was still
+in consultation. **Not cited as fact in any client-facing row.**
+
+**Declared gaps, not findings:** **no primary regulatory text was read — `docs.fcc.gov` does not
+resolve from this session's network and `eur-lex.europa.eu` remains unreachable, making this the
+thirteenth consecutive fleet pass without a primary instrument.** `curl` returned **HTTP 000 for
+every non-GitHub host tested** (`medienvielfaltsmonitor.de`, `kek-online.de`, `media-ownership.eu`,
+`rsf.org`), so **no liveness claim is made for any non-GitHub host**; KEK's API is evidenced only
+indirectly, by its scraper's commit today. Whether Art. 6(2) machine-readability survived the 2023
+compromise text into the final regulation is **unresolved**. OFBiz and Dolibarr not searched
+module-by-module. The EUIPO and Media Pluralism Monitor estates not enumerated. Brazilian, Mexican
+and Argentine ownership-disclosure law **not located in primary form**; the State Media Monitor's
+July 2026 LAC report was found but **not read in full** — **required reading for the next media
+pass.**

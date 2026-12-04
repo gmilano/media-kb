@@ -3794,3 +3794,69 @@ plane stated by the regulator rather than by a vendor: the right exists, the pro
 the per-work cost of exercising it is what stops adoption. **Everything on this plane is a cost-per-work
 problem, which is exactly what automation addresses** — and the agent tier that would address it is
 empty (`diligent search copyright` → **0 repositories**).
+
+## The media-ownership & state-advertising platform tier — added 2026-12-04 (pass 73)
+
+**The platforms on this plane are state registers, not products.** There is no commercial or open
+"media ownership compliance" platform to customise; what a client integrates with is whichever
+national register binds them. Each one is a different system with a different interface and no shared
+schema — which is the plane's central fact, restated as an integration problem.
+
+### The statutory registers — the real platform layer, by jurisdiction
+
+| Jurisdiction | Register / instrument | Status as reached this pass | Machine-readable? |
+|---|---|---|---|
+| **Germany** | **KEK** *Medienvielfaltsmonitor* (`medienvielfaltsmonitor.de/api/v1/`) | Live, with a **JSON API** — described by the only party using it as **undocumented**. RSF reports the database **lacks key data**, including total annual state-advertising amounts | **De facto yes, officially no** — UUID-keyed JSON, no published schema, data copyright KEK |
+| **Greece** | **Law 5308/2026** (adopted June 2026) | Establishes an **electronic national ownership database** for all media service providers established in Greece; disclosure required by **end of June 2026** | Not established by this pass; a country report describes **no unified machine-readable database** linking control across sectors |
+| **Finland** | **Traficom** ownership database | Providers submit; Traficom maintains and publishes | Not established |
+| **Ireland** | **Media Regulation Bill** (proposed) | Would put a database on a **statutory** basis with mandatory update notification; **Coimisiún na Meán** already funds databases **not yet tied** to the EMFA requirement | Not established |
+| **France** | Existing authority database | Covers **only terrestrial-authorised TV and radio** and does **not** yet include all Art. 6(2) information | Not established |
+| **Bulgaria** | — | Reported as **not having designated** an Art. 6(2) authority as of April 2026 | n/a |
+| **Austria, Belgium, Cyprus, Denmark, Spain** | — | Listed by RSF among member states **without** an Art. 6 database one year after applicability | n/a |
+| **Australia** | **ACMA** Register of Media Ownership and Control; Register of Foreign Ownership of Australian Assets | Operating. Foreign interests **≥2.5%** notify ACMA; **≥10%** registers as a foreign-ownership holding. An ACMA report **recommended** raising 2.5% → 10% (a recommendation, not law) | Not established |
+| **Japan** | **MIC** broadcast licensing | Licence applicants declare **foreign shareholding** and notify changes. Cross-ownership broadly unregulated, except one group holding all terrestrial TV, radio and a newspaper where no other mass media exists | Not established |
+| **United States** | **FCC Forms 323 / 323-E**, filed in **LMS** | **Biennial filing waived.** Public Notice **DA 25-671** (29 July 2025) waived it for **18 months**, new deadline **1 June 2027 "or until further notice"**. Event-driven (non-biennial) filings on transfer, assignment or grant **continue** | LMS is a structured e-filing system — **the most mature ownership-filing platform on the plane, and the one currently switched off** |
+
+**Two of these deserve naming as platform facts, not country facts.** The **FCC's LMS is the only
+mature, structured, decades-old ownership-filing platform on this plane anywhere in the world — and
+its periodic obligation is suspended.** And **KEK is the only register with a working machine-readable
+interface — and it is undocumented and its data is copyright-reserved.** The plane's two best
+platforms are each disabled in a different way: one legally, one contractually.
+
+### The adoptable standard — and nobody on this plane has adopted it
+
+**BODS** ([`openownership/data-standard`](https://github.com/openownership/data-standard), **schema
+under Apache-2.0**, 85★, pushed 2026-11-10) is a published, versioned, machine-readable standard for
+exactly the facts Art. 6(2) requires, with a validator, an RDF mapping, a visualisation library and a
+worked national-API mapping beside it.
+
+**No EU media regulator has adopted it.** That is not an inference from silence: `beneficial ownership
+media` returns **11 repositories and every one is irrelevant** (a video editor, a Facebook app, a
+healthcare business plan). **The standard and the duty exist in the same jurisdiction, in the same
+decade, and have never been connected.** Pointing one at the other is the single highest-leverage
+move available on this plane, and it is Recipe 188.
+
+### Measured: no media platform, ERP or CMS produces ownership or state-advertising disclosure
+
+Mandated vertical search run and reported honestly: **no media-focused ERP or CRM under MIT or
+Apache was found.** The general estate is the usual one and its licences are the usual blockers —
+**Odoo (AGPL-3.0 / dual-edition), ERPNext (GPL-3.0), Dolibarr, Apache OFBiz (Apache-2.0)** — and
+none of them has an ownership-disclosure or state-advertising-reporting module. This continues the
+pattern enterprise 36 recorded for Pillar Two: **the open ERP layer does not produce regulatory
+filings, on any plane this fleet has measured.** Fifth industry, same result.
+
+**Declared gap:** OFBiz and Dolibarr were **not** searched module-by-module for a government-spend
+disclosure extension. Their absence here is uninvestigated, not demonstrated.
+
+### What the obligated party actually has to produce — and why no platform helps
+
+For **Art. 25**, the artefact is the weakest-specified in this KB's experience: each public authority
+publishes its own state-advertising spend on **"an easily accessible section of its website"**,
+annually. There is no form, no schema, no central register and no index of who must publish.
+
+A real example found in the wild makes the point better than the regulation does: a German research
+centre published its **Art. 25(2)** disclosure as **an ordinary news item on its own website**. The
+artefact is an HTML page. **Across the EU's national and subnational authorities that is many
+thousands of HTML pages with no common structure and no directory — and that, precisely, is why
+there is no platform, no aggregator, and no open-source tool: there is nothing with a format to
+build against.**

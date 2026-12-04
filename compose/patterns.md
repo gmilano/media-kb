@@ -11175,3 +11175,140 @@ cannot. Deciding this after the code is written is the expensive order.
    Keyword scope-detectors do not work here: enterprise pass 36 recorded **three false positives out of
    four** from matching canonical licence prose. **Delta to find it, read it to confirm it, hash to cite
    it.**
+
+## Media-ownership & state-advertising recipes — added 2026-12-04 (pass 73)
+
+Four recipes. All of them rest on one measured fact: **the duty has no format, so the deliverable is
+a format** — not a crawler, which already exists and is free.
+
+## Pattern 188 — Point BODS at EMFA Article 6 (the schema play, and the highest-leverage move on the plane)
+
+**The gap, measured.** Art. 6(2) EMFA obliges member states to build national media ownership
+databases and names **no schema**. Meanwhile **BODS** — the Beneficial Ownership Data Standard — is
+published, versioned, maintained (pushed **2026-11-10**), **Apache-2.0 for the schema**, and models
+exactly the facts Art. 6(2) requires: entities, interests, percentages, intermediate holdings.
+**No EU media regulator has adopted it.** The standard and the duty have coexisted for over a year
+and have never been connected.
+
+**Wiring, with the real repos:**
+1. **Schema base** — [`openownership/data-standard`](https://github.com/openownership/data-standard).
+   Take the **schema only**: it is Apache-2.0. The prose documentation in the same repo is **GNU FDL
+   1.3-or-later**, so do not lift the docs into a client deliverable (licence defect #18 — the API
+   reports `NOASSERTION` for the whole repo and is wrong in the client's favour).
+2. **Extend, don't fork** — follow
+   [`openownership/bods-dev-handbook`](https://github.com/openownership/bods-dev-handbook)
+   (Apache-2.0) to add the media-specific fields Art. 6(2) needs beyond corporate ownership:
+   service type (TV / radio / press / online), licence identifier, and the editorial-responsibility
+   entity.
+3. **Copy the mapping pattern** —
+   [`openownership/indonesia-bods-mapping`](https://github.com/openownership/indonesia-bods-mapping)
+   (**MIT**) is a worked mapping from a national ownership API onto BODS. It is the closest existing
+   template for an Art. 6 mapping and it is permissively licensed.
+4. **Validate** — run [`openownership/lib-cove-bods`](https://github.com/openownership/lib-cove-bods)
+   as an **external process**. It is **AGPL-3.0-or-later** with an asset carve-out (defect #19), so
+   invoke it over a CLI boundary; **never link it into a proprietary product.**
+5. **Render** — [`openownership/visualisation-tool`](https://github.com/openownership/visualisation-tool)
+   (Apache-2.0, 10,173 B licence, sha `a6cba85bc92e`) for the ownership-chain view the regulator or
+   newsroom actually looks at.
+6. **Publish as linked data** if the client wants cross-border joins —
+   [`openownership/bodsld`](https://github.com/openownership/bodsld) (**MIT**) maps BODS 0.4 to RDF.
+
+**Who buys.** A national regulatory authority that has been designated under Art. 6(2) and has not
+yet built, or has built something incomplete — **France's covers only terrestrial-authorised TV and
+radio**, and Ireland's statutory database is still in draft. The pitch is not software; it is
+**"here is the schema, it is Apache-2.0, it already has a validator and a visualiser, and adopting it
+makes your database comparable with your neighbours'."**
+
+**Why it defends itself.** Art. 6's own interoperability language is a *suggestion* that member states
+could use common tools. **A regulator who adopts a published standard is doing the thing the
+regulation gestures at, with an asset it does not have to build or maintain.**
+
+## Pattern 189 — The Article 25 state-advertising aggregator (and the honest reason it is hard)
+
+**The artefact, as it actually exists.** Art. 25 obliges **every public authority, national and
+subnational**, to publish its state-advertising spend annually on "an easily accessible section of
+its website". The **first cycle runs in 2026**, covering 8 Aug – 31 Dec 2025. There is **no form, no
+schema, no central register, and no index of who must publish.** A German research centre's Art. 25(2)
+disclosure was found published as **an ordinary news item on its own website** — that is the artefact,
+in the wild, and it is an HTML page.
+
+**So the deliverable is a corpus and a schema, not a scraper.**
+1. **Build the obligated-party index first** — this does not exist anywhere and is the scarce asset.
+   Enumerate the authorities in scope per member state (national ministries, regulators, and the
+   subnational tier, which is the large one). **This is the billable work and it is mostly not
+   engineering.**
+2. **Define the target record** before extracting anything: authority, legal basis, period, recipient
+   media service provider, amount, currency, allocation criterion invoked. Express it in **BODS-adjacent
+   JSON** so recipients join to Pattern 188's ownership graph by the same entity identifiers — **that
+   join is the product**: who got the money *and* who owns them.
+3. **Extract with an LLM over HTML, with human adjudication**, not with per-site CSS selectors. The
+   pages have no common structure and will not acquire one; brittle selectors across thousands of
+   sites is the failure mode to avoid.
+4. **Model the cadence honestly** — annual, per authority, and every authority publishes on its own
+   clock. There is no feed to poll.
+
+**The measured market fact to lead with.** RSF reports Germany's KEK database **lacks key data,
+including the total annual state-advertising amounts allocated to media** — and a monitoring report
+records that **no fair-allocation rules have been proposed in Romania** at all. **The duty is live, the
+first cycle is now, and the data is not being assembled by anyone.** Sell the index and the join, not
+the crawl.
+
+**State the limit to the client.** This produces a **best-effort corpus with declared coverage**, never
+a complete register, because no authoritative list of obligated authorities exists. Say so in the
+proposal; a competitor promising completeness is promising something the regulation does not make
+possible.
+
+## Pattern 190 — North America: the ownership record, because the filing is switched off
+
+**The situation, and it inverts the EMEA pitch.** FCC Public Notice **DA 25-671** (29 July 2025)
+waived the **biennial** Form 323 / 323-E ownership filing for **18 months** — next due **1 June 2027
+"or until further notice"**. **Event-driven** Form 323 filings on transfer of control, assignment or
+grant **continue**, in **LMS**. ⚠️ This rests on trade-press reporting roughly 16 months old and
+**`docs.fcc.gov` does not resolve from this session's network**: **verify the current status on the
+FCC Media Bureau's public notices before quoting a date to a client.**
+
+**What to build, given that.**
+1. **A transaction-ready ownership record**, not a filing tool. The obligation that still bites is
+   event-driven, and it bites hardest exactly when a deal is in flight. Maintain the station-by-station
+   attributable-interest graph continuously so a Form 323 is a **report out of a system**, not a
+   project.
+2. **Model it in BODS** (Pattern 188) so the same graph serves FCC attribution, lender diligence and
+   any EMEA subsidiary's Art. 6 filing from one source of truth.
+3. **Carry the suspension explicitly as a risk item.** The waiver is "or until further notice", and
+   the requirement was **not** eliminated. A client who dismantles its ownership-reporting capability
+   during the pause has to rebuild it on an FCC timetable it does not control — and the "Delete,
+   Delete, Delete" proceeding means the outcome could go either way.
+
+**The pitch in one line:** *the filing is paused, the transactions are not.* **This is a record-keeping
+engagement, which is what enterprise 36 found in North America for Pillar Two as well** — second
+consecutive plane where the US deliverable is a defensible record rather than a submission.
+
+## Pattern 191 — The licence-posture plan for this plane (read before any of the three recipes above)
+
+**This plane has the worst licence profile of any this KB has measured, and the reason is structural:
+the usable code was written for a different industry, and the media-specific code was written by
+readers who never intended anyone to reuse it.**
+
+| Asset | Licence | Verdict for a proprietary deliverable |
+|---|---|---|
+| BODS **schema** | **Apache-2.0** | **Use freely.** The anchor of every recipe here |
+| `visualisation-tool`, `bods-dev-handbook` | **Apache-2.0** | **Use freely** |
+| `bodsanalysis`, `bodsld`, `indonesia-bods-mapping`, `spreadsheet-to-schema` | **MIT** | **Use freely** |
+| BODS **documentation** (same repo as the schema) | **GNU FDL 1.3+** | **Do not lift prose into client docs.** Cite it |
+| `lib-cove-bods` (the only maintained validator) | **AGPL-3.0-or-later** + asset carve-out | **Out-of-process only.** Never linked |
+| `register`, `bods-uk-psc-pipeline`, `bodspipelines`, `bods-gleif-pipeline`, `beneficial-ownership-explorer` | **AGPL-3.0** | **Reference architecture only.** Write your own pipeline layer |
+| `metada` (44★), `vict0rsch/oop` | **GPL-3.0** | Excluded — and both dormant since 2020 and 2018 |
+| `kek-online-archive`, `who-owns-czech-media`, `bodsriskdetection` | **NO LICENCE FILE** | **Look, learn, ship nothing.** No licence means no grant |
+| `bodsdata`, `cove-bods` | **No LICENSE at `main` or `master`** | Treat as unlicensed until the maintainer clarifies |
+
+**Three operational rules.**
+1. **Every pipeline that moves real register data on this plane is AGPL-3.0.** Budget for writing the
+   ingest layer; take the schema, the validator-as-a-service and the visualiser.
+2. **`NOASSERTION` is not a verdict — open the file.** This plane produced it resolving to
+   **Apache-2.0** in one repo and **AGPL-3.0-or-later** in another, **in the same organisation, in the
+   same week** (defects #18 and #19). Four of 25 repos carry it.
+3. **The KEK archive is the trap.** It is the most complete artefact on the plane — 17,894 JSON files,
+   a 5.6 MB shareholding graph, updated daily — and it is **doubly unusable**: the repository has no
+   licence, and the README states the data is **copyright KEK**. **An engineer who finds this will
+   want to use it. The answer is no, and the engagement is to obtain the licence** — which is the
+   seventh gate type in this KB's catalogue and the first that no amount of engineering opens.

@@ -7204,3 +7204,69 @@ asterisk, on the formatting of the clause that governs whether their code can be
   **not** given a row: superseded by `portal.js` and dormant.
 - **No permissive, maintained rights-statement module exists for any collections platform.** The
   only MIT one is eight years old; the two maintained-ish ones are GPL-3.0. Measured, not assumed.
+
+## Pass 73 (2026-12-04) — the ownership-data infrastructure tier: **the standard this plane needs is built, permissive and maintained — and it was built for anti-corruption, not for media**
+
+The foundational layer of the media-ownership plane is not in media. It is the **Beneficial Ownership
+Data Standard (BODS)**, built by Open Ownership for corporate-transparency and anti-corruption work.
+**Measured today: a 25-repository estate, and not one media regulator in the EU uses it.** That
+mismatch is the whole opportunity, so the tier is given rows.
+
+### The permissive core — what Globant can actually build on
+
+| Repo | Licence (read in file) | ★ | Last push | Role on this plane |
+|---|---|---|---|---|
+| [`openownership/data-standard`](https://github.com/openownership/data-standard) | **Apache-2.0 for the schema**; GNU FDL 1.3+ for the prose (one 31,729 B file; API reports `NOASSERTION`) | 85 | 2026-11-10 | **The anchor.** A published, versioned, machine-readable schema for exactly the facts Art. 6(2) EMFA requires: entities, interests, percentages, intermediaries |
+| [`openownership/visualisation-tool`](https://github.com/openownership/visualisation-tool) | Apache-2.0 (10,173 B, sha `a6cba85bc92e`) | 29 | 2026-03-29 | Renders ownership chains; the deliverable layer a regulator or newsroom actually looks at |
+| [`openownership/bodsanalysis`](https://github.com/openownership/bodsanalysis) | **MIT** (1,070 B, sha `2fd8ef666f4f`) | 13 | 2026-03-27 | Analysis notebooks — concentration and control questions over BODS data |
+| [`openownership/bodsld`](https://github.com/openownership/bodsld) | **MIT** | 4 | 2026-03-06 | BODS 0.4 → RDF; the route to linked-data and cross-border joins |
+| [`openownership/indonesia-bods-mapping`](https://github.com/openownership/indonesia-bods-mapping) | **MIT** | 3 | 2026-05-03 | **The template.** A worked mapping from a national ownership API onto BODS — the exact task an Art. 6 database needs |
+| [`openownership/bods-dev-handbook`](https://github.com/openownership/bods-dev-handbook) | Apache-2.0 | 6 | 2026-04-03 | Schema-development guidance; how to extend BODS without forking it |
+| [`openownership/spreadsheet-to-schema`](https://github.com/openownership/spreadsheet-to-schema) | **MIT** | 5 | 2021-11-25 | Spreadsheet → JSON schema. Dormant five years, but small and still the shape of the intake problem |
+
+### The copyleft and unlicensed remainder — real, and excluded from proprietary work
+
+| Repo | Licence | ★ | Last push | Why it is named but not usable |
+|---|---|---|---|---|
+| [`openownership/register`](https://github.com/openownership/register) | AGPL-3.0 | 20 | 2024-10-30 | A working **transnational** ownership register — the closest existing model for a multi-country media database; network copyleft |
+| [`openownership/lib-cove-bods`](https://github.com/openownership/lib-cove-bods) | **AGPL-3.0-or-later** + asset carve-out | 1 | 2026-03-27 | The only maintained **validator**. Reference it, run it, do not embed it |
+| [`openownership/bods-uk-psc-pipeline`](https://github.com/openownership/bods-uk-psc-pipeline) | AGPL-3.0 | 5 | 2026-04-13 | Production pipeline from a **national statutory register** into BODS — the pattern an Art. 6 feed would follow |
+| [`openownership/bodspipelines`](https://github.com/openownership/bodspipelines) | AGPL-3.0 | 3 | 2025-03-05 | Shared pipeline library behind the above |
+| [`openownership/bods-gleif-pipeline`](https://github.com/openownership/bods-gleif-pipeline) | AGPL-3.0 | 3 | 2025-02-25 | GLEIF (LEI) → BODS; the legal-entity-identifier bridge |
+| [`openownership/beneficial-ownership-explorer`](https://github.com/openownership/beneficial-ownership-explorer) | AGPL-3.0 | 3 | 2025-10-15 | Query UI over ownership APIs |
+| [`openownership/bodsriskdetection`](https://github.com/openownership/bodsriskdetection) | **NO LICENCE FILE** | 8 | 2023-10-28 | Risk-detection proof of concept over BODS; unlicensed, so reference only |
+| [`openownership/bodsdata`](https://github.com/openownership/bodsdata) | **No LICENSE at `main` or `master`** (API: `NOASSERTION`) | 16 | 2025-09-05 | Analyst tooling; licence could not be established from the default branches |
+| [`openownership/cove-bods`](https://github.com/openownership/cove-bods) | **No LICENSE at `main` or `master`** (API: `NOASSERTION`) | 5 | 2025-01-08 | Hosted front end for the validator; same unresolved state |
+
+**16 rows, all `ls-remote`-live at publication.** The split is the point: **the schema and the
+viewing layer are permissive; every pipeline that moves real register data is AGPL-3.0.** A client
+who wants an ownership ingest pipeline inside a proprietary product must write that layer; the
+standard and the visualisation they can take.
+
+### The media side of the infrastructure tier, measured
+
+**There is no media-ownership infrastructure.** Not "immature" — absent. Censused on GitHub today:
+`media pluralism monitor` **0** · `EMFA media freedom act` **0** · `media plurality register` **0** ·
+`publisher ownership disclosure` **0** · `euromedia ownership monitor` **0** · `Traficom media` **0** ·
+`broadcast ownership FCC 323` **0** · `FCC ownership data` **0** · `media registry regulator` **0** ·
+`ownership network graph journalism` **0**. **Ten queries, ten zeros.**
+
+What exists instead is **reader-built, per-country, and uninstitutional** — catalogued with licences
+in `agents/top.md`: a German daily scrape (unlicensed, 17,894 JSON files), a Czech hand-list
+(unlicensed), a French extension (GPL-3.0, dormant since 2018), a general extension (GPL-3.0,
+dormant since 2020), and one Sri Lankan MIT analysis at 0 stars. **No shared library, no schema, no
+cross-border join, nothing either a regulator or a broadcaster could file with.**
+
+**Why that is the expected result, not a surprise.** This KB's pass-8 rule says the open layer forms
+around **a public dataset worth wrapping**. Here each member state's register is a separate
+un-indexed website or an undocumented API, and the data is copyright-reserved by the regulator
+(KEK states this explicitly). **There is no single dataset to wrap, and no right to redistribute the
+pieces — so no library forms.** The pattern holds for a fifth plane in this KB.
+
+### Declared gaps in this tier, not claimed absences
+
+Apache OFBiz, Dolibarr and the Frappe/ERPNext ecosystem were **not** searched in depth for ownership
+or state-advertising modules. The EUIPO and Media Pluralism Monitor research estates were not
+enumerated repository-by-repository. `media-ownership.eu` (Euromedia Ownership Monitor) **could not
+be fetched — HTTP 000, as for every non-GitHub host in this session**, so whether it publishes
+machine-readable data is **untested, not refuted**.

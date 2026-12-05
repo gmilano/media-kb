@@ -9,6 +9,62 @@ updated: 2026-12-05
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-05 — pass 75: the journalist-safety & targeted-surveillance plane (**the plane's most-starred tool is not open source, and the restriction it carries is the first in this KB that a written procedure can discharge**)
+
+**Censused in this KB *before* searching:** `journalist safety` **0** · `safety of journalists` **0** ·
+`shield law` **0** · `chilling effect` **0** · `newsroom security` **0** · `SLAPP` **2** · `spyware`
+**2** — the last two both incidental prose. `OONI` **0**, `mvt` **0**, `stalkerware` **0**,
+`trackthenews` **0**, `spytrap` **0**. Pass 73 nominated this ground and it was still unbroken.
+
+**New this week, and "this week" is literal — four of these were pushed in the last 48 hours:**
+
+| Agent | Repo | ★ | **Licence read in file** | Pushed | Signal |
+|---|---|---|---|---|---|
+| OONI Explorer | [`ooni/explorer`](https://github.com/ooni/explorer) | 94 | **BSD-3-Clause** (1,524 B) | **2026-12-05** | The public visualiser, pushed today. Permissive |
+| OONI Probe (mobile) | [`ooni/probe-multiplatform`](https://github.com/ooni/probe-multiplatform) | 101 | GPL-3.0 *(API)* | **2026-12-05** | Kotlin Multiplatform, actively replacing `probe-android` (228★) and `probe-ios` (79★), both frozen at 2026-04-20 |
+| OONI Probe CLI | [`ooni/probe-cli`](https://github.com/ooni/probe-cli) | 302 | **GPL-3.0** (35,149 B) | **2026-12-04** | The measurement engine |
+| trackthenews | [`freedomofpress/trackthenews`](https://github.com/freedomofpress/trackthenews) | 159 | **MIT** (1,104 B) | **2026-12-04** | **The most-starred permissive tool on the plane.** Watches outlets for coverage of chosen subjects |
+| WEBCAT | [`freedomofpress/webcat`](https://github.com/freedomofpress/webcat) | 117 | **MIT** (1,112 B) | **2026-12-04** | Verifies what a site is really serving. Permissive, alive, 0 prior KB hits |
+| pressfreedomtracker.us | [`freedomofpress/pressfreedomtracker.us`](https://github.com/freedomofpress/pressfreedomtracker.us) | 31 | **AGPL-3.0** (34,581 B) | **2026-12-04** | The reference incident register, on Wagtail |
+| MVT | [`mvt-project/mvt`](https://github.com/mvt-project/mvt) | **16,296** | ⛔ **MVT License 1.1** (17,791 B) | 2026-12-01 | 1,592 forks. **Not an OSI licence** — see below |
+| spytrap-adb | [`spytrap-org/spytrap-adb`](https://github.com/spytrap-org/spytrap-adb) | 153 | **GPL-3.0** (35,142 B) | 2026-11-08 | Rust, 689 KB, adb-based stalkerware scan |
+| stalkerware-indicators | [`AssoEchap/stalkerware-indicators`](https://github.com/AssoEchap/stalkerware-indicators) | 407 | ⛔ **NO LICENCE FILE** | 2026-11-02 | **139,284 KB** of IOCs the whole detection tier depends on |
+
+**Spiked and died, recorded so momentum is not re-imagined next pass:**
+[`securityfirst/Umbrella_android`](https://github.com/securityfirst/Umbrella_android) (**301★**,
+GPL-3.0, 35,141 B) is the **highest-starred purpose-built journalist-safety app in existence** and has
+been **dead since 2024-05-27**; `Umbrella_content` (68★) since 2023-03-12; `Umbrella_ios` (18★) since
+2021-04-17. **The star count is a memorial, not a signal.**
+[`wevisdemo/anti-slapp`](https://github.com/wevisdemo/anti-slapp) (MIT, 1,062 B, **0★**, Thailand) is
+**the only repository on GitHub matching `anti-SLAPP` — one, worldwide** — and it has been dead since
+2023-08-25, in the year the European Commission opened infringement proceedings against **14 member
+states** over the Directive that makes anti-SLAPP protection mandatory.
+
+**⛔ Licence defect #21, and it is a new kind rather than a new instance.** `mvt-project/mvt` reports
+`NOASSERTION` and carries **MVT License 1.1** — MPL-2.0 in structure (its own closing line says *"an
+adaption of Mozilla Public License, v. 2.0"*, Exhibit B marks it *"Incompatible With Secondary
+Licenses"*) with one inserted clause, **§3.0 Consensual Use Restriction**: use is permitted *provided
+the Data Owner explicitly consents, free from coercion, and is fully informed of the procedure, its
+privacy implications and any data retention and disposal policy.* Commons Clause (media 74) removes
+the right to **sell**; the enterprise-36 and media-72 gates withhold **permission** or demand
+**money**. **This one asks for a written procedure** — a consent script, a retention schedule, a
+disposal log. ★★★ **It is the first restriction in the fleet's catalogue that a competent engagement
+discharges by doing its job properly, and the first that costs an SOP instead of a fee.** It travels
+with every downstream copy, so it belongs in the client's runbook, not only Globant's.
+
+**★★★ The correction I made to myself mid-pass, and it is the most useful thing here.** Four repos
+matched the plane's phrases with **0–1 stars and a push dated today**; on pass 73's and 74's noise
+rules I had written them off as generated filler. **Cloned blobless and `ls-tree`-listed, all four are
+real**: `nunocalaim/journalist-safety-monitor-ccnews` (**368 files, 324,701 KB**, dated alert JSONs
+back to 2026-08-27, bot-committed, pushed today), `clawdiard/ps-pressfreedomtracker` (6 files joining
+CPJ-killed, CPJ-imprisoned and the RSF index on a daily cron, pushed today),
+`jaystocks1982-stack/mexico-press-freedom-monitor` (84 files, **last commit by a named working
+journalist**, three days old), `4shwotts/PressFreedom-Democracy-Tracker` (91 files, CI, `BUGS.md`).
+**All four carry no licence file anywhere in the tree.** The rule: **on an accountability plane, zero
+stars plus a same-day push is the signature of a cron-maintained aggregator, not of noise.** These
+tools have no audience by construction. **Test liveness with `ls-tree | wc -l` and "is the last
+committer `github-actions[bot]`" — two cheap calls the fleet has never used as a positive test.**
+
 ## 2026-12-05 — pass 74: the political-advertising transparency plane (**the first duty this KB has measured that satisfies all four of the fleet's preconditions — and the permissive supply is still zero, because the channel is specified and not yet open**)
 
 **Censused in this KB *before* searching:** `TTPA` **0** · `political ad` **0** · `branded content` **0** ·

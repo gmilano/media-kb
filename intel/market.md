@@ -2360,6 +2360,60 @@ filing systems — not of platform products.**
 **Mexico is placed under LATAM** in this file. No state statute was read in primary form —
 `docs.fcc.gov` has not resolved from this session for fourteen consecutive fleet passes.
 
+### Pass 75 (2026-12-05) — the journalist-safety, legal-threat & targeted-surveillance layer in North America
+
+**The regional fact that determines the deliverable: the United States has no EMFA-equivalent and no
+federal shield law, and the documented threat actor is the state itself acting through ordinary
+criminal and prosecutorial process.** There is no duty to refrain for a vendor to help comply with,
+and no register a regulator obliges anyone to keep. **What exists is litigation risk and an incident
+record**, which is why the only mature artefact in the region is a *register*, not a compliance tool.
+
+**What was measured, with sources named.** The U.S. Press Freedom Tracker publishes a downloadable
+dataset of roughly **2,400 incidents** and is the reference implementation of a press-freedom incident
+register anywhere in the world — [`freedomofpress/pressfreedomtracker.us`](https://github.com/freedomofpress/pressfreedomtracker.us),
+**AGPL-3.0** (34,581 B, sha `fcf15eed3e0c`), 31★, **pushed 2026-12-04**, built on Wagtail. CPJ
+reported in October 2026 that **166 press-freedom violations** had been recorded against journalists
+since the start of 2026, including arrests, assaults and subpoenas, and that **at least 10 journalists
+had been subpoenaed** in publicly reported cases that year. The Tracker separately records that **11
+journalists were detained by ICE between 2017 and 2026, across seven states.** The most-reported 2026
+cases are the January arrests of Don Lemon and Georgia Fort by federal agents over coverage of a
+St. Paul church protest, and the February grand-jury subpoena of freelance reporter Matthew Cole for
+testimony and notes relating to his reporting on a failed 2019 SEAL mission.
+
+⚠️ **Three figures from this region are NOT citable to a client and are recorded as such.** The
+Tracker's own arrest page shows **370 arrests/detainments, 13 journalists still facing charges and
+196 journalists detained without charges**, and **the page is ambiguous between cumulative and
+annual counts** — the dates on it are internally inconsistent. Do not quote any of the three as a
+2026 figure. ⚠️ **`docs.fcc.gov` has not resolved from this session for fifteen consecutive fleet
+passes** and **no US statute or rule was read in primary form.**
+
+**📋 Declared gap, and it is a real one for this region.** A dedicated search for the **PRESS Act,
+state shield laws and state anti-SLAPP statutes returned nothing usable** — the query surfaced only
+incident reporting. **The entire US legal-protection layer is therefore unmeasured in this pass**,
+which matters because the US has **35+ state anti-SLAPP statutes of widely varying strength and a
+Uniform Public Expression Protection Act** that this KB has never catalogued. **That is the single
+highest-value North American gap on this plane and the next pass should close it.**
+
+**Supply, measured.** The region is where the permissive tooling actually lives, and it is not safety
+tooling: [`freedomofpress/trackthenews`](https://github.com/freedomofpress/trackthenews) (**MIT**,
+1,104 B, 159★, pushed **2026-12-04**), [`freedomofpress/webcat`](https://github.com/freedomofpress/webcat)
+(**MIT**, 1,112 B, 117★, pushed **2026-12-04**),
+[`berkmancenter/rendezvous-point`](https://github.com/berkmancenter/rendezvous-point) (**MIT**,
+1,067 B, 3★ — Berkman Klein Center, and the most interesting permissive primitive on the plane), and
+[`google/timesketch`](https://github.com/google/timesketch) (**Apache-2.0**, 11,358 B, 3,464★). The
+sensitive half of the same estate is AGPL-3.0 — `dangerzone` (5,866★), `pressfreedomtracker.us`,
+`securedrop-protocol` — which is the regional instance of the law in Pattern 199.
+
+**Opportunity for Globant in North America.** **Sell the defensible record, not compliance** (Pattern
+198): there is nothing to comply with. The buyer is a newsroom, a press-freedom organisation or a
+media-defence law firm, and the deliverable is a chain-of-custody case file that survives a subpoena
+fight — on Uwazi (MIT), with `trackthenews` for retaliation-sequence evidence and `webcat` for what
+was actually served. **The one engineering gap worth naming: `haxrob/mvt2timesketch` (MIT, 2★) is the
+only bridge between the plane's forensic tool and its only maintained analysis surface, and it has
+been dead since 2023-06-15.** Adopting and maintaining ~that one small repo is the cheapest piece of
+genuine goodwill available on this plane. **Do not pitch a spyware-detection product here without
+first reading Pattern 197 on MVT License 1.1 and the unlicensed indicator feed.**
+
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -4987,6 +5041,72 @@ returned 200 in the same loop. The **Middle East and Africa were not measured at
 and **no Arabic-language query was run**. Whether any member state publishes a national ad repository
 with a machine-readable interface was **not established**.
 
+### Pass 75 (2026-12-05) — the journalist-safety, legal-threat & targeted-surveillance layer in EMEA
+
+**★★★ The regional fact, and it is the cleanest controlled comparison this KB has produced: EMEA wrote
+two binding duties to refrain, missed its own deadline on one of them, and generated zero software.**
+
+**Directive (EU) 2024/1069 (anti-SLAPP).** Transposition deadline **7 May 2026**; **Denmark is not
+covered by the Directive**. At the deadline, an EAPIL working-group snapshot recorded final
+transposition acts in **Lithuania, Malta and Slovenia**, work in progress in **Austria, Belgium,
+Bulgaria, Estonia, Finland, Luxembourg, the Netherlands, Poland, Romania and Slovakia**, and
+**Croatia only started**; ARTICLE 19 said the deadline was *"being missed by nearly all Member
+States."* On **15 July 2026 the European Commission opened infringement proceedings against 14
+Member States** for failing to communicate complete transposition: **Bulgaria, Czechia, Germany,
+Ireland, Greece, Spain, Italy, Luxembourg, Hungary, the Netherlands, Austria, Portugal, Romania and
+Slovakia.**
+
+⚠️ **The sources conflict and the conflict is recorded rather than averaged.** An April 2026 source
+listed **Ireland, Lithuania, Malta, Slovenia, Sweden and partially Romania** as having adopted final
+measures — but **Ireland appears on the July infringement list** and **Sweden is absent from the May
+snapshot**. **No complete, current list of fully transposed states could be established, and none is
+asserted here.** The EAPIL working group on Anti-SLAPP Directive Transpositions and the European
+Anti-SLAPP Monitor are the places to close this; **the CASE coalition's "Democracy in the Dock"
+(2025) was located and not read.**
+
+**EMFA Art. 4 (targeted surveillance).** Applicable since **8 August 2025**. Spyware against media,
+journalists and **their families** is prohibited save narrow exceptions requiring **prior
+authorisation by a judicial or independent authority**, compliance with the Charter and a public-interest
+justification. **Each Member State must designate an independent authority to handle journalists'
+spyware complaints, which issues an opinion within three months.** ⚠️ **That opinion is an
+assessment, not a binding judgment**, and analyses in 2026 agree enforcement is the weak point: one
+notes there is *no direct enforcement mechanism specific to editorial independence*; a Frontiers
+(2026) study reports that **Italian law contains no explicit prohibition on the surveillance of
+journalists** and that the rules are *"largely absent in national implementations."* A one-year
+review (August 2026) records that **WhatsApp notified around 90 accounts targeted with Graphite**,
+including journalists, and that **Citizen Lab confirmed the targeting of Italian journalist Ciro
+Pellegrino**. **No Art. 4 enforcement action was confirmed by any source and none is claimed.**
+
+**Council of Europe Platform, 2025 annual report (published March 2026).** **300 alerts** concerning
+serious violations; **65 new detention alerts**; **Türkiye accounting for at least 24 journalists and
+media professionals detained or arrested**; protest-related alerts in at least a quarter of states,
+with the most physical attacks in **Georgia, Serbia and Türkiye**; cumulative total about **2,300
+alerts**; **fewer than one alert in three receives a government response, and only 20% of all alerts
+since 2015 have been resolved.** **100 new alerts in 2026 as of 30 April.** ⚠️ Two snapshots of the
+Platform's current detention figure disagree (**93** and **87**) — **not citable**.
+
+**Supply: zero, and this is the measurement that makes the plane.** **`anti-SLAPP` returns ONE
+repository on all of GitHub** — [`wevisdemo/anti-slapp`](https://github.com/wevisdemo/anti-slapp),
+**MIT** (1,062 B, sha `61ac30fcbf9c`), **0★**, **dead since 2023-08-25** — and **it is Thai, not
+European.** `legal threat tracker` returns 4 and `journalist protection` 5, with nothing maintained
+in either. **The region that wrote both duties, binding 26 and 27 states respectively, has produced
+no open-source compliance artefact of any kind.** The permissive, maintained supply on this plane is
+**network measurement** — the OONI estate, `spec` and `explorer` BSD-3-Clause, `probe-cli` GPL-3.0,
+three repos pushed in the last 48 hours — which measures censorship, not legal abuse. ⚠️
+`eur-lex.europa.eu` **has not resolved from this session for fifteen consecutive fleet passes; no
+primary text was read.**
+
+**Opportunity for Globant in EMEA, and it is the most time-sensitive on this plane.** The **first
+Art. 4 complaint cycle is running now**, with a three-month opinion clock per complaint and **27
+designated authorities with no common record format between them** — pass 73's exact zero-supply
+condition. **Build Pattern 196 (the incident interchange schema and mappers) here first**, modelled on
+`ooni/spec` and surfaced on Uwazi (MIT): the buyer is a press-freedom organisation, a national
+authority, or a media-defence practice, and **the artefact does not exist anywhere in the world
+today.** Pair it with Pattern 198 for the SLAPP side, where the defensible-record product is the only
+thing a vendor can sell, because **there is no filing to automate.** ⚠️ Do **not** sell "anti-SLAPP
+compliance software" to an obligee: the Directive restrains claimants and courts, not publishers, so
+the obligee is the adverse party and is not a buyer.
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -7539,6 +7659,62 @@ directive is evidenced by **Indian press reporting only**, and the Commonwealth 
 rests on **one secondary source**. **No Chinese-, Japanese- or Korean-language query was run this
 pass** — which is the exact gap healthcare 22 found to be decisive in APAC, and it is left open here
 deliberately rather than quietly.
+
+### Pass 75 (2026-12-05) — the journalist-safety, legal-threat & targeted-surveillance layer in APAC
+
+**★ The regional fact, and it is this pass's sharpest inversion: the region with no anti-SLAPP duty
+holds the world's only anti-SLAPP repository.**
+[`wevisdemo/anti-slapp`](https://github.com/wevisdemo/anti-slapp) — **MIT** (1,062 B, sha
+`61ac30fcbf9c`), **0★**, built by **WeVis, a Thai civic-tech group**, dead since 2023-08-25 — is the
+**single** GitHub repository matching `anti-SLAPP` worldwide. **EMEA legislated and built nothing;
+APAC built the one artefact and had no law requiring it.** Read with pass 73's LATAM finding (no legal
+duty, therefore correctly no tools) this is the opposite case: **a tool with no duty behind it, which
+is why it is a demo and why it died.** **Supply follows neither the duty nor the absence of one — it
+follows whether somebody could see an artefact to make.**
+
+**The regional threat vector is the criminal statute, not surveillance regulation.** RSF's **2026
+World Press Freedom Index** places **21 of the 32 Asia-Pacific countries and territories in its
+"difficult" or "very serious" categories**, and records that **the Index's legal indicator declined
+in 110 of 180 states globally — the most severe decline of any indicator this year.** Country detail
+from the same Index and associated reporting: **the Philippines (114th)**, where terrorism charges
+have been used against reporters and the case of **Frenchie Mae Cumpio** is central, with UN human
+rights experts calling for the release of two Philippine journalists convicted under anti-terror
+laws; **India (157th)**, where criminal defamation and national-security statutes drive intensifying
+judicial harassment, and where **journalists were detained covering October 2026 protests**; and
+**Pakistan (153rd)**, rated "very serious", where **Foreign Media Facilitation Guidelines issued in
+August 2026** added reporting requirements for foreign journalists working outside Islamabad, Lahore
+and Karachi, which press-freedom groups warned would obstruct newsgathering.
+
+**AI and media regulation context for the region, measured separately.** A Latham & Watkins alert
+(September 2026) finds *"a significant acceleration in the enactment of AI regulation across the
+Asia-Pacific"* over the preceding 12 months, splitting approaches into binding risk-based frameworks
+with tiered obligations (**South Korea, Vietnam**) and targeted AI regulation (**China**). The ABU
+reports public broadcasters in **Australia and Singapore** exploring AI for newsroom workflows,
+archiving and **verification**. ⚠️ **None of this is journalist-safety regulation** and it is recorded
+as adjacent context, not as a duty on this plane.
+
+**📋 Declared gaps, and they are wide.** **No APAC country was found to have an EMFA-Art.-4-equivalent
+duty, and this was not positively verified** — the absence rests on search results, not on a reading
+of any statute. **Türkiye is counted under EMEA in this file** (Council of Europe membership), which
+matters because it is the largest single source of detention alerts in the European data. Not reached
+at all: **South Korea, Japan, Indonesia, Malaysia, Taiwan, New Zealand, Thailand's own SLAPP regime
+beyond the one repo, and every Pacific island state.** ⚠️ **And the gap this pass considers most
+likely to be decisive: no non-English query was run anywhere on this plane** — **no Hindi, Urdu,
+Filipino, Chinese, Japanese, Korean or Thai search.** Healthcare 22 found exactly this to be the
+decisive gap in APAC and it is left open here deliberately rather than quietly.
+
+**Opportunity for Globant in APAC.** **The buyer is a regional press-freedom network or a donor-funded
+consortium, not a regulator**, because no APAC duty was located to sell compliance against. The
+viable product is **Pattern 198's defensible record**, with one region-specific emphasis: where the
+threat is a **criminal charge**, the evidentiary need is the **publication timeline and serving
+integrity** — `freedomofpress/trackthenews` (MIT, 159★) and `freedomofpress/webcat` (MIT, 117★), both
+pushed 2026-12-04 — because what is disputed is what was published and when. **Network-level
+corroboration matters more here than in any other region**: the OONI estate (`probe` 932★
+BSD-3-Clause; `explorer` BSD-3-Clause, pushed 2026-12-05) is the only independent evidence that an
+outlet was actually blocked, and OONI's coverage of this region is its deepest. ★ **And the cheapest
+credible entry anywhere on this plane is here: adopt `wevisdemo/anti-slapp` (MIT, abandoned) rather
+than starting a SLAPP tracker from zero** — it is permissively licensed, it is the only prior art in
+existence, and reviving it costs a fraction of what Pattern 196 costs.
 
 ### LATAM
 
@@ -10137,6 +10313,76 @@ only**. The **State Media Monitor's "State and Public Media in Latin America and
 2026" (July 2026) remains located-but-unread for a second consecutive media pass** — pass 73 named it
 required reading, this pass did not open it either, and it is **still the most likely source of the
 regional baseline neither pass could establish.**
+
+### Pass 75 (2026-12-05) — the journalist-safety, legal-threat & targeted-surveillance layer in LATAM
+
+**The regional fact, and it inverts the framing of every other region on this plane: here the duty
+exists, the institutions exist, and the threat is lethal rather than legal.** Pass 73 found LATAM's
+gap to be legal rather than technical — no disclosure obligation, therefore correctly no tools. **On
+this plane the opposite holds: LATAM has the oldest and most developed state protection mechanisms in
+the world, and what fails is execution.**
+
+**What was measured, with sources named.** **Mexico:** CPJ has documented **seven journalist killings
+in 2026, six of them within less than three months.** A **November 2026 Washington Post
+investigation** describes the federal Mechanism for the Protection of Human Rights Defenders and
+Journalists as **reactive**, with **Propuesta Cívica** attributing failures to bureaucratic delays,
+insufficient staffing and that reactive posture. The measures the Mechanism issues are concrete —
+**bodyguards, panic buttons, bulletproof vehicles** — and the reported failure modes are equally
+concrete: **one reporter's panic button does not work in communities without cell service**, and
+another says the Mechanism documented the attacks he reported but **failed to coordinate with federal
+prosecutors**. **Colombia** was the regional pioneer, establishing a mechanism in **2000** and
+reforming it significantly in **2011** to create the **National Protection Unit**; **Brazil** followed
+with a similar programme and, per an RSF review, **lacks an appropriate legislative framework** for
+it. An RSF report analysing protection programmes across five Latin American countries found that
+they **"suffer from major structural flaws preventing their proper application."**
+
+⚠️ **Source-grade warning specific to this region, and it is the weakest in this pass.** The Mexico
+material is recent (November 2026) but **rests on a narrow base — essentially one investigation and
+the outlets that republished it.** The Colombia and Brazil material is **background from 2022 or
+earlier**, and **no 2026 reporting on either country was located.** **No primary legal instrument,
+mechanism regulation or official statistic was read for any LATAM country.** ⚠️ **No
+Spanish- or Portuguese-language query was run on this plane**, which for this region is not a minor
+omission — it is likely the reason Colombia and Brazil came back empty, and it is **named as the
+first task of the next LATAM pass** rather than left as an apparent absence.
+
+**Supply: zero regional tooling, and the one adjacent artefact is African.** No LATAM-origin
+journalist-safety, incident-register or protection-mechanism tool was found. The nearest comparable
+artefact anywhere is
+[`Endalk-Chala/ethiopia-journalist-safety`](https://github.com/Endalk-Chala/ethiopia-journalist-safety)
+(**MIT**, 1,077 B, sha `e0366b2ad517`, 1★, pushed 2026-09-12) — a **year-normalised comparison of
+journalist-safety incidents for a single country**, which is **exactly the shape a Mexico, Colombia or
+Brazil deliverable would take**, is permissively licensed, and has one star. ★ **The one live LATAM
+artefact found is unlicensed and three days old:**
+[`jaystocks1982-stack/mexico-press-freedom-monitor`](https://github.com/jaystocks1982-stack/mexico-press-freedom-monitor)
+— **84 tracked files**, scrape and digest GitHub Actions workflows, created **2026-12-02**, pushed
+**2026-12-05**, **0★**, **no licence file anywhere in its tree**, and its **last commit is authored by
+a named working journalist** (Jan-Albert Hootsen, CPJ's Mexico representative). **The region's only
+tool is three days old, built by a correspondent, and conveys no rights.**
+
+**Opportunity for Globant in LATAM, and it is the most concrete of the four regions.** **The buyer is
+not a regulator and not a protection mechanism — it is a newsroom consortium, an investigative
+network, a university or a transparency organisation on donor funding**, which is the same commercial
+form pass 73 identified for this region and the same one pass 8 found when it named the newsroom as
+LATAM's hottest buyer. **Two deliverables, in priority order.**
+
+1. **A mechanism-accountability record** (Pattern 198 applied to a state programme rather than a
+   lawsuit): a dated, per-case register of what protection measure was requested, granted, delivered
+   and *actually functioned* — because the reported failures are **operational and therefore
+   measurable** (a panic button with no coverage, a measure never coordinated with prosecutors).
+   **No one is measuring this, and it is the only version of this plane anywhere in the world where
+   the obligee is a state programme that wants to look effective.**
+2. **A country-level safety index** on the `ethiopia-journalist-safety` pattern (MIT, adoptable
+   today), one per country, **shared across borders** — which is the form pass 73 prescribed for
+   LATAM and the reason it prescribed it.
+
+★★★ **And the licence instruction that pass 73 wrote for this region and that this pass can now
+justify empirically: build it PERMISSIVE BY DESIGN.** Every reader-built tool on this plane worldwide
+is **unlicensed or copyleft** — four cron aggregators with no licence file, a 407★ indicator feed with
+no licence file, the 16,296★ forensic tool under a bespoke non-OSI licence, the only anti-SLAPP repo
+dead. **A donor-funded LATAM project can simply not repeat that defect, and in doing so would own the
+only permissive artefact on the plane.** ⚠️ Not done this pass and required reading for the next:
+the State Media Monitor report *"State and Public Media in Latin America and the Caribbean in 2026"*
+(July 2026) is now **located-but-unread for a third consecutive media pass.**
 
 ## Globant positioning
 

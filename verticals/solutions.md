@@ -3917,3 +3917,58 @@ Frappe/ERPNext ecosystem were not searched module-by-module for political-ad or 
 modules** — that is an uninvestigated gap, not a demonstrated absence, and it is the third
 consecutive media pass to declare it. `Superdesk` (Sourcefabric) remains the leading open newsroom
 platform but **its licence was not read this pass and it has no political-ad compliance surface.**
+
+## The journalist-safety & incident-register platform tier — added 2026-12-05 (pass 75)
+
+**Measured result first, because it is the sixth consecutive industry with the same answer: no open
+ERP, CRM or CMS produces a journalist-safety incident record, and none has a module for one.** The
+general estate is unchanged and blocked in the usual way — Odoo (AGPL-3.0 / dual), ERPNext (GPL-3.0),
+Dolibarr, Apache OFBiz (Apache-2.0) — and a search for a media or human-rights ERP under MIT/Apache
+returned nothing usable. **Enterprise 36 measured this for Pillar Two, media 73 for ownership and
+state advertising, and it holds here.** ⚠️ **Declared gap, not a proven absence:** OFBiz and Dolibarr
+were **not** searched module-by-module, for the third pass running.
+
+**What *does* exist is a documentation-and-casework tier, and it is genuinely customisable.** These
+are real systems a studio can put AI on top of, which is what this file is for:
+
+| Platform | Repo | ★ | **Licence read in file** | Pushed | What it is, and what it would carry here |
+|---|---|---|---|---|---|
+| **Uwazi** (HURIDOCS) | [`huridocs/uwazi`](https://github.com/huridocs/uwazi) | 331 | **MIT** (1,073 B, sha `862e2a9e1636`) | **2026-12-05** | A web platform for building and sharing **document collections with entities, relationships and evidence attached** — purpose-built for human-rights casework. **MIT and pushed today: the single best permissive starting point on this plane.** A SLAPP docket or an Art. 4 complaint file is exactly its native shape |
+| **Wagtail** | [`wagtail/wagtail`](https://github.com/wagtail/wagtail) | **20,780** | BSD-3-Clause *(API)* | **2026-12-05** | The Django CMS **the U.S. Press Freedom Tracker is actually built on**. Permissive, so the surface can be reused even though the Tracker itself is AGPL |
+| **Ushahidi** | [`ushahidi/platform`](https://github.com/ushahidi/platform) | 735 | ⚠️ `NOASSERTION` *(not read — see note)* | 2026-11-27 | The original crowdsourced **incident mapping and verification** platform. Structurally the closest thing to an off-the-shelf alert register |
+| **Aleph** (OCCRP) | [`alephdata/aleph`](https://github.com/alephdata/aleph) | **2,522** | MIT *(API)* | 2026-02-20 | Entity search across documents and datasets. **Pushed nine months ago** — recorded as the slowest-moving platform in this tier |
+| **Timesketch** | [`google/timesketch`](https://github.com/google/timesketch) | **3,464** | **Apache-2.0** (11,358 B, sha `cfc7749b96f6`) | 2026-11-26 | Collaborative forensic **timeline** analysis. **Apache-2.0 and maintained** — the platform MVT output should land in, and the only permissive analysis surface in the tier |
+
+**Five platform rows, because five were verified. All five `ls-remote` alive 2026-12-05.**
+
+⚠️ **Honesty note that qualifies this whole tier.** Four of these five were **already named in this
+KB** before this pass (`uwazi` 18 prior hits, `wagtail` 14, `ushahidi` 7, `Aleph` 22 — all from pass
+20's investigative-journalism plane). **They are re-cited here with fresh measurements and a new
+purpose, not presented as discoveries.** Only `google/timesketch` is new to this KB (**0 prior
+hits**). ⚠️ `ushahidi/platform`'s `NOASSERTION` signature is left **unresolved**: pass 74 proved that
+signature resolves in opposite directions inside one organisation in one week, so it is an absence of
+information and must be opened and read per instance. That read was not performed and is logged as an
+open task rather than inferred.
+
+### ★★★ Why there is no platform to buy, and what that means commercially
+
+**The AI-on-top opportunity here is not a platform gap — it is a schema gap.** Every platform above
+can store an incident; **none of them agrees with any other on what an incident is.** The Council of
+Europe Platform, the U.S. Press Freedom Tracker, CPJ and RSF each publish a register with its own
+taxonomy, and **nothing located in this pass maps any one of them to any other.** Meanwhile **EMFA
+Art. 4 requires each member state to designate an independent authority that issues an opinion within
+three months of a journalist's spyware complaint** — a 27-way obligation with no common record format
+specified anywhere.
+
+So the shape of the engagement is: **take Uwazi (MIT) or Wagtail (BSD-3) as the surface, imitate
+`ooni/spec` (BSD-3-Clause) as the formal model for the schema, and sell the mapping layer.** The
+proof that the ingest side is already being attempted is in `agents/top.md` Tier 4 — **four separate
+cron-driven aggregators, all of them unlicensed**, built in parallel by people who cannot licence
+their output. **That duplication is the market.** Recipes in `compose/patterns.md` **P196–P199**.
+
+⛔ **And the hard commercial limit, stated up front.** `AssoEchap/stalkerware-indicators` (407★,
+139,284 KB) is the indicator feed the entire detection tier consumes and it has **no licence file at
+HEAD**. `mvt-project/mvt` (16,296★) carries **MVT License 1.1**, which is not an OSI licence. **No
+detection product can be assembled from this plane's components on permissive terms** — the MVT
+condition is satisfiable by procedure (see `agents/top.md`), but the indicator feed needs a
+**negotiated grant from AssoEchap**, and that is a conversation, not a build task.

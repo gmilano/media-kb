@@ -6911,3 +6911,165 @@ signature as a file nobody got round to labelling.**
 `alexisrb/pymex` unlicensed 2023). **No agent anywhere targets the European Repository's API**, which
 is consistent with the API documentation not having been published. Snapchat and LinkedIn ad surfaces
 and the IAB/OpenRTB estate were **not** enumerated.
+
+## Pass 75 (2026-12-05) — the journalist-safety, legal-threat & targeted-surveillance plane: **the most-starred artefact on the plane is not open source, and the restriction it carries is the first this fleet has met that is discharged by a written procedure rather than by money or permission**
+
+**All rows verified 2026-12-05.** Existence, stars, sizes and push dates via GitHub
+`search/repositories` with `repo:owner/name` concatenated; **licence by reading the file at
+`raw.githubusercontent.com/<slug>/HEAD/` over `LICENSE LICENSE.md LICENSE.txt COPYING LICENCE
+LICENSE.rst`**; liveness by `git ls-remote` at publication (**30 of 30 resolved, 0 dead**); and the
+four aggregators in Tier 4 **cloned blobless and `ls-tree`-listed** before being tabled.
+
+**Why this plane, and the boundary against three passes that already touched its neighbours.** Pass 73
+named journalist safety as the cleanest unbroken ground in this KB and it still was: `journalist
+safety` **0**, `safety of journalists` **0**, `shield law` **0**, `chilling effect` **0**, `newsroom
+security` **0**, with `SLAPP` **2** and `spyware` **2**, both incidental prose. Three boundaries are
+declared rather than assumed:
+
+- **vs pass 20** (investigative journalism & source protection) — that pass defends the
+  **source↔journalist channel** (SecureDrop, GlobaLeaks, Tails). This plane defends **the journalist
+  as a person and as a defendant**: the device in their hand, and the lawsuit filed against them.
+- **vs pass 53** (security & operational resilience) — that pass defends **the estate** that holds
+  pre-release material. Nothing here is about the perimeter.
+- **vs pass 74** (political-advertising transparency) — both are EU transparency instruments of the
+  same vintage, and they are **opposite in direction**: TTPA compels a publisher to **disclose**;
+  the anti-SLAPP Directive and EMFA Art. 4 **restrain a third party** from acting against the
+  publisher. **A duty to publish produces an artefact; a duty to refrain produces a case file.** That
+  asymmetry is the whole finding of this pass and it is developed in `intel/trends.md`.
+
+### Tier 1 — device forensics: the plane's real centre of gravity, and the licence is the story
+
+| Agent | Repo | ★ | API says | **Licence read in file** | Pushed | What it actually does |
+|---|---|---|---|---|---|---|
+| MVT | [`mvt-project/mvt`](https://github.com/mvt-project/mvt) | **16,296** | `NOASSERTION` | **MVT License 1.1** (17,791 B, sha `ac67bba0ee27`) | **2026-12-01** | Amnesty Security Lab's forensic toolkit for iOS/Android: decrypts backups, parses artefacts, matches against STIX2 indicator files. **1,592 forks.** The reference instrument for every Pegasus/Graphite case in the public record |
+| spytrap-adb | [`spytrap-org/spytrap-adb`](https://github.com/spytrap-org/spytrap-adb) | 153 | GPL-3.0 | **GPL-3.0** (35,142 B, sha `d62f065830aa`) | 2026-11-08 | Scans an Android device over adb/USB debugging for known stalkerware packages. Rust, 689 KB — the small, auditable one |
+| PhoneHackScan | [`UCYBERS/PhoneHackScan`](https://github.com/UCYBERS/PhoneHackScan) | 107 | GPL-3.0 | **GPL-3.0** (35,149 B, sha `3972dc9744f6`) | 2026-10-21 | Android and iPhone intrusion check, packaged for non-specialists |
+| MVT-GUI | [`YD1RUH/MVT-GUI`](https://github.com/YD1RUH/MVT-GUI) | 9 | Apache-2.0 | **Apache-2.0** (11,357 B, sha `c71d239df917`) | 2026-11-04 | A GUI over MVT. **Permissive wrapper, restricted core** — the wrapper's licence buys nothing, because the thing it wraps governs |
+| mvt2timesketch | [`haxrob/mvt2timesketch`](https://github.com/haxrob/mvt2timesketch) | 2 | MIT | **MIT** (1,063 B, sha `c54d903078ca`) | 2023-06-15 | Converts an MVT timeline into a Timesketch import. Dead three years, **and it is the only bridge between the plane's forensic tool and a maintained analysis platform** |
+
+### ⛔ Licence defect #21 — and it is a new *kind*, not a new instance
+
+`mvt-project/mvt` reports `NOASSERTION` and carries **"MVT License 1.1"**, which the file's own last
+line describes as **"an adaption of Mozilla Public License, v. 2.0."** It is MPL-2.0 in structure —
+same ten sections, same Exhibit A/B, and Exhibit B marks it **"Incompatible With Secondary
+Licenses"** — with one inserted clause. Read it in full, because its wording is the operative fact:
+
+> **3.0. Consensual Use Restriction.** Use of Covered Software or of a Larger Work is permitted
+> provided that the Data Owner must explicitly consent to the procedure, free from any form of
+> coercion, and must be fully informed about the nature of the procedure, its privacy implications,
+> and any data retention and disposal policy.
+
+**Why this is categorically unlike every restriction this fleet has catalogued.** Media 74's Commons
+Clause removes the right to **sell**. Enterprise 36's third-party schema control and media 72's
+cost-per-unit gate both withhold **permission** or demand **money**. This one does neither: it does
+not limit the field of use, the buyer, the price, or the volume. **It conditions the grant on how the
+operator behaves at the moment of use** — informed consent from the person whose device is examined,
+freely given, plus a stated retention-and-disposal policy.
+
+**★★★ The operational consequence, and it is unusually good news for a services firm.** This is the
+**first licence condition in the fleet's catalogue that is discharged by an SOP rather than by a
+negotiation.** Globant cannot make Commons Clause go away and cannot conjure a schema a third party
+has not published, but it **can** write a consent script, a retention schedule and a disposal log —
+that is ordinary professional-services work, it is auditable, and it is **already required** of
+anyone touching a journalist's phone under any competent duty of care. **The licence asks for the
+thing a responsible engagement would have produced anyway.** The cost is not a fee; it is that the
+condition **travels with every downstream copy** (MPL file-level copyleft, Exhibit B blocking GPL
+relicensing), so it must appear in the client's own runbook, not only in Globant's.
+
+⚠️ **Not legal advice and not a clearance.** The clause is reproduced above from the file as read on
+2026-12-05 so that counsel can rule on it; "Data Owner", "procedure" and "fully informed" are not
+defined in the quoted section and the KB does not guess at them.
+
+### Tier 2 — network-level observation: the one permissive, maintained, high-star tier on the plane
+
+| Agent | Repo | ★ | **Licence read in file** | Pushed | Role |
+|---|---|---|---|---|---|
+| OONI Probe | [`ooni/probe`](https://github.com/ooni/probe) | **932** | **BSD-3-Clause** (`LICENSE.md`, 1,524 B, sha `90ecba130d21`) | 2026-09-10 | The umbrella and issue tracker for OONI's censorship-measurement suite. 150 forks |
+| OONI spec | [`ooni/spec`](https://github.com/ooni/spec) | 206 | **BSD-3-Clause** (1,524 B, sha `92a3533d73f6`) | 2026-10-22 | **The measurement specifications** — test descriptions and data formats. This is the schema layer, and it is permissive |
+| OONI Explorer | [`ooni/explorer`](https://github.com/ooni/explorer) | 94 | **BSD-3-Clause** (`LICENSE.md`, 1,524 B, sha `90ecba130d21`) | **2026-12-05** | The public visualiser over OONI's measurement archive |
+| OONI Probe CLI | [`ooni/probe-cli`](https://github.com/ooni/probe-cli) | 302 | **GPL-3.0** (35,149 B, sha `3972dc9744f6`) | **2026-12-04** | The Go engine that actually runs the measurements on a device |
+| OONI Probe (mobile) | [`ooni/probe-multiplatform`](https://github.com/ooni/probe-multiplatform) | 101 | GPL-3.0 *(API; not byte-read)* | **2026-12-05** | Kotlin Multiplatform app, superseding `probe-android` (228★) and `probe-ios` (79★), both last pushed 2026-04-20 |
+
+**★★★ The central structural finding, and it corrects pass 73's formulation rather than confirming
+it.** Pass 73 measured the Open Ownership (BODS) estate and concluded *"the schema and visualisation
+layer are permissive; every pipeline that moves real register data is AGPL-3.0."* The OONI estate —
+**71 repositories**, a different organisation, a different plane, a different decade — splits along
+what looks like the same line: `spec`, `explorer`, `probe`, `probe-desktop` **BSD-3-Clause**;
+`probe-cli`, `probe-android`, `probe-ios`, `probe-multiplatform`, `minivpn` **GPL-3.0**.
+
+But "pipeline" is the wrong variable, and the Freedom of the Press Foundation estate (**133
+repositories**) proves it, because there the permissive half is the part *furthest downstream*:
+
+| Repo | ★ | **Licence read in file** | Pushed | What it touches |
+|---|---|---|---|---|
+| [`freedomofpress/dangerzone`](https://github.com/freedomofpress/dangerzone) | **5,866** | **AGPL-3.0** (34,523 B, sha `8486a10c4393`) | 2026-12-03 | A document a source sent you — sanitises it in a disposable container. 282 forks |
+| [`freedomofpress/securedrop-protocol`](https://github.com/freedomofpress/securedrop-protocol) | 67 | AGPL-3.0 *(API; not byte-read)* | **2026-12-05** | The submission protocol itself, specified in F\* |
+| [`freedomofpress/pressfreedomtracker.us`](https://github.com/freedomofpress/pressfreedomtracker.us) | 31 | **AGPL-3.0** (34,581 B, sha `fcf15eed3e0c`) | **2026-12-04** | The incident register — named journalists, named incidents |
+| [`freedomofpress/trackthenews`](https://github.com/freedomofpress/trackthenews) | **159** | **MIT** (1,104 B, sha `d21b5fb5ea5c`) | **2026-12-04** | Public news pages. Monitors outlets for coverage of chosen subjects and alerts |
+| [`freedomofpress/webcat`](https://github.com/freedomofpress/webcat) | 117 | **MIT** (1,112 B, sha `5d50f92b1b20`) | **2026-12-04** | Public web code integrity — verifies what a site is actually serving |
+
+**The reformulation, and it is falsifiable: on accountability estates the licence tracks the
+SENSITIVITY OF THE DATA A COMPONENT TOUCHES, not its position in a pipeline.** Specs, visualisers and
+public-web monitors ship permissive because what they handle is already public. Anything that touches
+a register extract, a device image, a source's document or a named victim ships copyleft. **Four
+independent instances across two organisations and two planes** (Open Ownership pass 73; OONI, FPF
+this pass), and it predicts the right thing in all four, whereas "pipeline vs schema" predicts
+`trackthenews` wrongly. **Falsifier to record: a permissively licensed component that ingests
+personally-identifying incident data or a device image, published by an accountability
+organisation.** `berkmancenter/rendezvous-point` below is the nearest thing to one and does not
+qualify, because it is designed specifically so that the sensitive fact never reaches the server.
+
+### Tier 3 — the thin permissive layer, and the world's entire anti-SLAPP supply
+
+| Agent | Repo | ★ | **Licence read in file** | Pushed | Note |
+|---|---|---|---|---|---|
+| Rendezvous | [`berkmancenter/rendezvous-point`](https://github.com/berkmancenter/rendezvous-point) | 3 | **MIT** (1,067 B, sha `4f5b99e9d233`) | 2026-05-04 | **A whistleblowing protocol that verifies where someone works without revealing their identity** — Berkman Klein Center, 17,697 KB. The most interesting permissive primitive on the plane and it has three stars |
+| anti-slapp | [`wevisdemo/anti-slapp`](https://github.com/wevisdemo/anti-slapp) | **0** | **MIT** (1,062 B, sha `61ac30fcbf9c`) | 2023-08-25 | A SLAPP-tracking site by **WeVis, a Thai civic-tech group**. ⛔ **This is the only repository on GitHub matching `anti-SLAPP` — total count 1, worldwide** |
+| Ethiopia journalist-safety index | [`Endalk-Chala/ethiopia-journalist-safety`](https://github.com/Endalk-Chala/ethiopia-journalist-safety) | 1 | **MIT** (1,077 B, sha `e0366b2ad517`) | 2026-09-12 | Year-normalised comparison of journalist-safety incidents in Ethiopia. **The only permissive country-level safety dataset found, and it is African — a region this KB has repeatedly declared unmeasured** |
+| Umbrella | [`securityfirst/Umbrella_android`](https://github.com/securityfirst/Umbrella_android) | **301** | **GPL-3.0** (35,141 B, sha `589ed823e9a8`) | **2024-05-27** | Digital *and physical* security guidance app for journalists and activists. **The highest-starred purpose-built journalist-safety app in existence and it has been dead for 19 months**; `Umbrella_content` (68★) dead since 2023-03-12, `Umbrella_ios` (18★) since 2021 |
+| Stalkerware indicators | [`AssoEchap/stalkerware-indicators`](https://github.com/AssoEchap/stalkerware-indicators) | **407** | ⛔ **NO LICENCE FILE AT HEAD** (6 filenames probed) | 2026-11-02 | **139,284 KB** of IOCs, Yara rules and app signatures — the indicator feed the scanners consume. 72 forks. **The plane's most-depended-on dataset carries no grant of any kind** |
+
+**The supply verdict for this tier, stated plainly: the anti-SLAPP half of the plane has no software.**
+`anti-SLAPP` returns **1 repository on all of GitHub** — MIT, zero stars, Thailand, dead since 2023 —
+in the same year the European Commission opened infringement proceedings against **14 member states**
+for failing to transpose the Directive that makes it mandatory. `legal threat tracker` returns **4**,
+`journalist protection` **5**, `safety of journalists` **5**, and a sample of each found no
+maintained tool. **Where the law restrains a third party rather than compelling a filing, open
+source does not appear — because there is no artefact to produce, only a case to defend.**
+
+### Tier 4 — ★★★ the tier I was wrong about, and the correction is this pass's best methodological output
+
+Four repositories matched the plane's phrases with **0–1 stars and a push dated today**. On the
+strength of pass 73's and 74's noise rules I had provisionally written them off as generated filler.
+**I cloned all four blobless and listed them, and all four are real.**
+
+| Repo | ★ | Created | Pushed | Tracked files | Size | What the tree shows |
+|---|---|---|---|---|---|---|
+| [`nunocalaim/journalist-safety-monitor-ccnews`](https://github.com/nunocalaim/journalist-safety-monitor-ccnews) | 1 | 2026-10-09 | **2026-12-05** | **368** | **324,701 KB** | `.github/workflows/monitor.yml`, a `PLAN.md`, and dated alert files back to `alerts/critical_alerts_2026-08-27.json`. Last commit by `github-actions[bot]`. **A running alert archive, 317 MB, two months deep** |
+| [`clawdiard/ps-pressfreedomtracker`](https://github.com/clawdiard/ps-pressfreedomtracker) | 0 | 2026-02-24 | **2026-12-05** | 6 | 576 KB | `update-data.yml` plus `data/cpj-killed.json`, `data/cpj-imprisoned.json`, `data/rsf-index.json`, `data/meta.json`, `index.html`. Last commit by `github-actions[bot]`. **Six files that join the plane's three canonical datasets daily** |
+| [`jaystocks1982-stack/mexico-press-freedom-monitor`](https://github.com/jaystocks1982-stack/mexico-press-freedom-monitor) | 0 | 2026-12-02 | **2026-12-05** | 84 | 723 KB | `scrape.yml` + `digest.yml`, Next.js. **Last commit authored by a named working journalist** — Jan-Albert Hootsen, CPJ's Mexico representative. Three days old |
+| [`4shwotts/PressFreedom-Democracy-Tracker`](https://github.com/4shwotts/PressFreedom-Democracy-Tracker) | 0 | 2026-06-25 | 2026-11-11 | 91 | 343 KB | `ci.yml`, a coverage-badge script, `BUGS.md`, pinned `.python-version`. **Someone's actual project, with tests** |
+
+⛔ **All four: no licence file anywhere in the tree** (matcher
+`^(licen[cs]e|copying|unlicense|notice)[^/]*$`, applied to the full `ls-tree`).
+
+**★★★ The rule, and it inverts the fleet's standing heuristic.** Retail 23, enterprise 35/36 and
+media 72/73/74 all taught the same lesson — *sample the hits, don't count them* — and every one of
+those findings was about **discarding** plausible-looking junk. **This is the first time the
+heuristic failed in the other direction.** On an accountability plane, **zero stars plus a push dated
+today is not a noise signature; it is the signature of a cron-maintained aggregator.** These tools
+have no audience *by construction*: they are read by their author and by one dashboard, so stars
+measure something that does not exist here. **The cheap positive test the fleet has never used:
+`git ls-tree -r --name-only HEAD | wc -l` plus "is the last committer `github-actions[bot]`?"** Two
+calls, no blobs downloaded, and it separated four real projects from the filler I assumed they were.
+**Stars are an audience metric. Liveness is a cron metric. Do not read one for the other.**
+
+### 📋 What was searched and found missing — stated as gaps, because silence would read as coverage
+
+`press freedom tracker` **10 repositories**, one real. `journalist safety` **18**, three real.
+`journalist protection` **5**, none real. `legal threat tracker` **4**, none real. `digital security
+journalists` **13**, and the only substantial result is the dead Umbrella estate. **`anti-SLAPP` 1.**
+Not enumerated and declared as such: Access Now's Digital Security Helpline tooling, the CoE
+Platform's own software (if any), UNESCO's observatory, IFEX, and **every non-English query — no
+Spanish, Portuguese, Arabic, Hindi, Turkish or Russian search was run on this plane.** Türkiye is the
+single largest source of detention alerts in the European data and **was not searched in Turkish.**

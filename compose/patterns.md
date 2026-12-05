@@ -11439,3 +11439,171 @@ creates data you can sell analysis on** (Brazil); **regulate the TRANSACTION and
 the data** (the EU); **regulate ex ante and the artefact is a gate, not a record** (India's ECI
 pre-certification, 2026-03-20). **Three regimes, three products, and only the first is a data
 business.**
+
+## Pattern 196 — The incident interchange schema and mappers (the one buildable thing on this plane, and it is EMEA-first)
+
+**The gap this closes, measured in pass 75.** Four public registers of press-freedom incidents exist
+and publish — the Council of Europe Platform (~2,300 cumulative alerts), the U.S. Press Freedom
+Tracker (downloadable dataset, ~2,400 incidents), CPJ's killed/imprisoned datasets and the RSF Index
+— and **each defines its own incident taxonomy, with no published mapping between any two of them.**
+Meanwhile **EMFA Art. 4 obliges each member state to designate an independent authority that issues
+an opinion within three months of a journalist's spyware complaint**, with **no common record format
+specified anywhere.** That is pass 73's zero-supply condition exactly: a duty to publish without a
+named schema.
+
+**The wiring, concretely.**
+
+1. **Model the schema on [`ooni/spec`](https://github.com/ooni/spec)** (**BSD-3-Clause**, 1,524 B, sha
+   `92a3533d73f6`, 206★, pushed 2026-10-22). Do not invent a format from scratch — OONI's spec repo
+   is the only published, permissive, maintained measurement schema on this plane and it already
+   solves the shape: versioned test/record descriptions, explicit data formats, separate from the
+   engine. **Copy its structure, not its content.**
+2. **Surface: [`huridocs/uwazi`](https://github.com/huridocs/uwazi)** (**MIT**, 1,073 B, sha
+   `862e2a9e1636`, 331★, pushed **2026-12-05**). Uwazi is built for human-rights casework —
+   entities, relationships, evidence attached to a record — which is natively what an Art. 4
+   complaint or a SLAPP docket is. **MIT, so client-deliverable without conditions.**
+   Fallback surface: **[`wagtail/wagtail`](https://github.com/wagtail/wagtail)** (BSD-3-Clause,
+   20,780★), which is what `pressfreedomtracker.us` is actually built on.
+3. **Read [`freedomofpress/pressfreedomtracker.us`](https://github.com/freedomofpress/pressfreedomtracker.us)
+   as the reference taxonomy** (**AGPL-3.0**, 34,581 B, sha `fcf15eed3e0c`, 31★, pushed
+   **2026-12-04**, 35,430 KB). ⛔ **Read it, do not fork it into client work** — AGPL-3.0 over a
+   network service is the one copyleft that reaches a hosted deliverable. Its *incident
+   categorisation* is the asset, and categorisations are not copyrightable the way code is.
+4. **Ingest: do not write it from zero, and do not reuse the four aggregators either.** Pass 75 found
+   `clawdiard/ps-pressfreedomtracker` joining CPJ-killed, CPJ-imprisoned and the RSF index in **six
+   files on a daily cron**, plus three more aggregators doing variants of the same job. **All four
+   carry no licence file anywhere in their trees**, so they are a **specification of the ingest
+   problem and a proof it is a weekend's work** — read them, then write your own.
+5. **Entity resolution across registers: [`alephdata/aleph`](https://github.com/alephdata/aleph)**
+   (MIT, 2,522★) — ⚠️ pushed **2026-02-20**, nine months stale, so budget for maintaining it yourself
+   or treat it as a component to replace.
+
+**Why it sells.** The duplication *is* the market: four separate unlicensed cron jobs mean four
+separate teams needed the same join and none could ship it. **The billable objects are the schema,
+the mappers and the rights** — not the data, which is already free.
+
+⚠️ **Falsifiable check for the next media pass.** If a permissive, multi-contributor incident
+interchange schema — or a member-state Art. 4 reporting format — appears within ~12 months, Pattern
+196 is already built and should be rewritten as an adoption recipe rather than a build.
+
+## Pattern 197 — The spyware-forensics engagement, and how to discharge MVT License 1.1 by procedure
+
+**This is the only recipe on the plane whose tooling is mature, and the whole difficulty is the
+licence.**
+
+**The stack, all verified 2026-12-05.**
+
+| Role | Component | ★ | **Licence read in file** | Note |
+|---|---|---|---|---|
+| Acquisition & parsing | [`mvt-project/mvt`](https://github.com/mvt-project/mvt) | **16,296** | ⛔ **MVT License 1.1** (17,791 B, sha `ac67bba0ee27`) | 1,592 forks. Amnesty Security Lab. The reference instrument |
+| Indicators | [`AssoEchap/stalkerware-indicators`](https://github.com/AssoEchap/stalkerware-indicators) | 407 | ⛔ **NO LICENCE FILE AT HEAD** | **139,284 KB**. Needs a negotiated grant — see below |
+| Fast triage (Android) | [`spytrap-org/spytrap-adb`](https://github.com/spytrap-org/spytrap-adb) | 153 | **GPL-3.0** (35,142 B) | Rust, 689 KB, adb/USB |
+| Non-specialist check | [`UCYBERS/PhoneHackScan`](https://github.com/UCYBERS/PhoneHackScan) | 107 | **GPL-3.0** (35,149 B) | Android + iPhone |
+| Operator UI | [`YD1RUH/MVT-GUI`](https://github.com/YD1RUH/MVT-GUI) | 9 | **Apache-2.0** (11,357 B) | ⚠️ Permissive wrapper, restricted core — **the wrapper's licence buys nothing** |
+| Analysis surface | [`google/timesketch`](https://github.com/google/timesketch) | **3,464** | **Apache-2.0** (11,358 B, sha `cfc7749b96f6`) | Apache-2.0 and maintained — the right place for MVT output |
+| The missing bridge | [`haxrob/mvt2timesketch`](https://github.com/haxrob/mvt2timesketch) | 2 | **MIT** (1,063 B) | ⚠️ **Dead since 2023-06-15.** The only MVT→Timesketch bridge in existence. **Budget to adopt and maintain it; it is ~the smallest high-leverage piece of work on this plane** |
+
+**★★★ Discharging §3.0, which is the actual deliverable.** MVT License 1.1 permits use **provided the
+Data Owner explicitly consents, free from any form of coercion, is fully informed of the nature of
+the procedure and its privacy implications, and there is a stated data retention and disposal
+policy.** That is not a fee and not a permission — **it is a duty of conduct, and it is the first
+restriction in this KB's catalogue that a written procedure discharges.** Ship these four artefacts
+with the engagement and the condition is met by construction:
+
+1. **A consent script** in the device owner's own language, stating what will be read from the
+   device, naming the privacy implications, and recording consent before acquisition — never after.
+2. **A coercion check**: the consent is obtained by someone with no authority over the subject.
+   A newsroom's own IT lead asking a staff reporter does not satisfy "free from any form of
+   coercion"; document who asked.
+3. **A retention schedule**: what is kept, where, for how long, and who can read it.
+4. **A disposal log**: the actual destruction record, not the policy that promises one.
+
+⚠️ **Not legal advice.** The clause is quoted verbatim in `agents/top.md`; "Data Owner", "procedure"
+and "fully informed" are undefined in it, counsel must rule, and **the condition propagates with
+every downstream copy** (MPL file-level copyleft, Exhibit B blocks GPL relicensing) — so these four
+artefacts belong in the **client's** runbook, not only Globant's.
+
+⛔ **The one blocker that procedure cannot clear.** `stalkerware-indicators` has **no licence file at
+all** and the detection tier is useless without it. **Open a negotiated grant conversation with
+AssoEchap before scoping any detection product**, exactly as pass 73 concluded for the German
+ownership graph: *the gap is not code, it is rights.*
+
+## Pattern 198 — The defensible record for a restraint-type duty (the pattern that generalises off this plane)
+
+**Use this wherever the obligation is a duty to REFRAIN rather than to produce.** Pass 75 established
+that such duties generate **no** open-source compliance market — `anti-SLAPP` returns **one**
+repository worldwide, MIT, zero stars, dead since 2023 — because compliance is evidenced by an
+absence and litigated case by case. **So there is no obligee to sell compliance to, and the buyer is
+the protected party.**
+
+**What to build, and it is deliberately unglamorous.**
+
+1. **A chain-of-custody case file**, on **Uwazi** (MIT) — each threat, letter, filing, device image
+   and forensic report as a dated record with entities and relationships, so that a pattern of
+   abusive proceedings is *provable* rather than merely felt. **The Art. 4 complaint route needs
+   exactly this**: the designated authority has three months to opine, and it opines on what it is
+   handed.
+2. **Automated coverage monitoring**, on
+   **[`freedomofpress/trackthenews`](https://github.com/freedomofpress/trackthenews)** (**MIT**,
+   1,104 B, sha `d21b5fb5ea5c`, 159★, pushed **2026-12-04**) — the most-starred permissive tool on
+   the plane. Watch for the publications and subjects that precede a legal threat; the timeline it
+   produces is evidence of retaliation sequencing.
+3. **Serving integrity**, on **[`freedomofpress/webcat`](https://github.com/freedomofpress/webcat)**
+   (**MIT**, 1,112 B, 117★, pushed **2026-12-04**) — proves what the site actually served, which is
+   the fact most often disputed in a defamation claim after a quiet edit.
+4. **Network-side corroboration**, on the OONI estate — **[`ooni/probe`](https://github.com/ooni/probe)**
+   (BSD-3-Clause, 932★) with **[`ooni/probe-cli`](https://github.com/ooni/probe-cli)** (GPL-3.0,
+   pushed 2026-12-04) and **[`ooni/explorer`](https://github.com/ooni/explorer)** (BSD-3-Clause,
+   pushed **2026-12-05**) — independent third-party measurement that the outlet was blocked, which no
+   self-reported log can establish.
+5. **Document intake that cannot be weaponised**:
+   **[`freedomofpress/dangerzone`](https://github.com/freedomofpress/dangerzone)** (**AGPL-3.0**,
+   34,523 B, 5,866★) for anything arriving from an adverse party, and
+   **[`berkmancenter/rendezvous-point`](https://github.com/berkmancenter/rendezvous-point)** (**MIT**,
+   1,067 B, 3★) where employment needs verifying without identifying the person — **the plane's most
+   interesting permissive primitive, and it has three stars.**
+
+⚠️ **Licence posture for this recipe: the sensitive components are copyleft and that is not an
+accident.** See Pattern 199. The client-facing surface (1, 2, 3) is MIT; everything touching a
+source's document or a device image (5) is AGPL and should be deployed as a **separate, unmodified
+service**, not linked into a product.
+
+**Why this is the fleet's most transferable output this pass.** Media 73 and enterprise 36 each
+concluded independently that *the deliverable converges on "a defensible record, not a filing"*.
+**This is the third arrival at that sentence, and the first plane where it is the only product
+available.** On the next restraint-type duty the fleet meets, **skip the search for compliance
+tooling and go straight here.**
+
+## Pattern 199 — The licence-posture plan for this plane (read before any of the three recipes above)
+
+**One rule governs every component choice on an accountability plane, and pass 75 established it
+across four independent instances: THE LICENCE TRACKS THE SENSITIVITY OF THE DATA A COMPONENT
+TOUCHES.**
+
+| What the component touches | Observed licence | Instances measured |
+|---|---|---|
+| A published schema | **Permissive** | `ooni/spec` BSD-3-Clause; BODS schema Apache-2.0 (pass 73) |
+| Already-public data (news pages, site integrity, a public archive) | **Permissive** | `trackthenews` MIT; `webcat` MIT; `ooni/explorer` BSD-3-Clause; BODS visualiser (pass 73) |
+| Measurements taken from a user's own device or network | **Copyleft** | `ooni/probe-cli`, `probe-multiplatform`, `probe-android`, `probe-ios` all GPL-3.0 |
+| A source's document, a device image, a named victim, a register extract | **Copyleft or unlicensed** | `dangerzone` AGPL-3.0; `pressfreedomtracker.us` AGPL-3.0; `securedrop-protocol` AGPL-3.0; **BODS ingest AGPL-3.0 (pass 73)**; `stalkerware-indicators` **no licence** |
+
+**Four consequences for a scope document, in the order a delivery lead needs them.**
+
+1. **Budget to write the ingest and the storage layer every time.** This was pass 73's advice for
+   BODS and it now generalises across organisations and planes. **You will reuse the schema and the
+   front end; you will write the part that touches the payload.**
+2. **Do not read "pipeline" as the discriminator.** `trackthenews` is a data-moving pipeline and it is
+   MIT, because its input is public. **The old formulation would have mis-scoped it.**
+3. **Treat `NOASSERTION` as an absence of information and open every instance.** Pass 74 proved it
+   resolves in opposite directions inside one organisation in one week. On this plane
+   `ushahidi/platform` (735★) still carries it and **this pass did not resolve it** — logged as an
+   open task, not guessed.
+4. **Price the rights, not the collection.** Two planes now show the same shape: the richest live
+   dataset is a **single-maintainer, bot-driven, unlicensed archive** (`kek-online-archive`, pass 73;
+   `nunocalaim/journalist-safety-monitor-ccnews`, **368 files, 324,701 KB**, this pass). **Any pitch
+   premised on "we will collect the data" competes against a free cron job.** The billable objects
+   are the schema, the mapping, the procedure (Pattern 197) and the negotiated grant.
+
+**Falsifier for the whole rule:** a permissively licensed component that ingests
+personally-identifying incident data or a device image, published by an accountability organisation.
+If one appears, Pattern 199 is wrong and should be rewritten rather than defended.

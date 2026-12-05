@@ -10,6 +10,51 @@ updated: 2026-12-05
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-05 — pass 75: the accountability-estate licence split (**four instances across two organisations overturn pass 73's formulation: the licence tracks the sensitivity of the data a component touches, not its place in the pipeline**)
+
+**This section tracks the infrastructure, and the infrastructure finding this week is a law, not a
+repo.** Pass 73 measured the Open Ownership (BODS) estate and wrote: *"the schema and visualisation
+layer are permissive; every pipeline that moves real register data is AGPL-3.0."* Two further
+estates were enumerated this pass and the rule needs restating.
+
+**OONI — 71 repositories, licences read or API-reported, all `ls-remote` alive 2026-12-05:**
+
+| Repo | ★ | Licence | Pushed | Handles |
+|---|---|---|---|---|
+| [`ooni/spec`](https://github.com/ooni/spec) | 206 | **BSD-3-Clause** (1,524 B, sha `92a3533d73f6`) | 2026-10-22 | The measurement schema — public |
+| [`ooni/explorer`](https://github.com/ooni/explorer) | 94 | **BSD-3-Clause** (1,524 B, sha `90ecba130d21`) | **2026-12-05** | The published archive — public |
+| [`ooni/probe`](https://github.com/ooni/probe) | **932** | **BSD-3-Clause** (1,524 B, sha `90ecba130d21`) | 2026-09-10 | Umbrella and docs — public |
+| [`ooni/probe-desktop`](https://github.com/ooni/probe-desktop) | 98 | BSD-3-Clause *(API)* | 2026-10-02 | Desktop shell |
+| [`ooni/probe-cli`](https://github.com/ooni/probe-cli) | 302 | **GPL-3.0** (35,149 B, sha `3972dc9744f6`) | **2026-12-04** | **Measurements taken from a user's own network** |
+| [`ooni/probe-multiplatform`](https://github.com/ooni/probe-multiplatform) | 101 | GPL-3.0 *(API)* | **2026-12-05** | Same, on a user's phone |
+
+**Freedom of the Press Foundation — 133 repositories, and it is the estate that breaks "pipeline":**
+
+| Repo | ★ | Licence | Pushed | Handles |
+|---|---|---|---|---|
+| [`freedomofpress/trackthenews`](https://github.com/freedomofpress/trackthenews) | 159 | **MIT** (1,104 B, sha `d21b5fb5ea5c`) | **2026-12-04** | Public news pages — **and it is the furthest downstream component in the estate** |
+| [`freedomofpress/webcat`](https://github.com/freedomofpress/webcat) | 117 | **MIT** (1,112 B, sha `5d50f92b1b20`) | **2026-12-04** | Public web code integrity |
+| [`freedomofpress/dangerzone`](https://github.com/freedomofpress/dangerzone) | **5,866** | **AGPL-3.0** (34,523 B, sha `8486a10c4393`) | 2026-12-03 | **A document a source sent you** |
+| [`freedomofpress/pressfreedomtracker.us`](https://github.com/freedomofpress/pressfreedomtracker.us) | 31 | **AGPL-3.0** (34,581 B, sha `fcf15eed3e0c`) | **2026-12-04** | **Named journalists, named incidents** |
+| [`freedomofpress/securedrop-protocol`](https://github.com/freedomofpress/securedrop-protocol) | 67 | AGPL-3.0 *(API)* | **2026-12-05** | **The submission channel itself** |
+
+**★★★ The reformulation, with its falsifier.** "Pipeline vs schema" predicts `trackthenews` wrongly —
+it is a data-moving pipeline and it is MIT. **What holds across all four instances is: the licence
+tracks the SENSITIVITY OF THE DATA THE COMPONENT TOUCHES.** Specs, visualisers and public-web
+monitors ship permissive because their inputs are already public; anything touching a register
+extract, a device image, a source's document or a named victim ships copyleft. **Falsifier: a
+permissively licensed component that ingests personally-identifying incident data or a device image,
+published by an accountability organisation.** `berkmancenter/rendezvous-point` (MIT, 3★) is the
+nearest candidate and does **not** qualify — it is built so the sensitive fact never reaches a server,
+which supports the rule rather than breaking it.
+
+**Commercial consequence, stated because this is the file a delivery lead reads.** On any
+accountability engagement, **budget to write the ingest and the storage layer, and expect to reuse
+only the schema and the front end.** That was pass 73's advice for BODS and it now generalises: the
+component that touches the sensitive payload will be copyleft or unlicensed **every time**, and
+`AssoEchap/stalkerware-indicators` (407★, 139,284 KB, **no licence file at HEAD**) shows the worse
+version of the same shape — the indispensable input conveying no rights at all.
+
 ## 2026-12-05 — pass 74: the political-ad observation tier (**six permissive, maintained repos pointed at archives that the regulation has just removed — the healthiest-looking tier in this KB and the one with the shortest remaining life**)
 
 **The infrastructure of this plane is not compliance tooling. It is scrapers**, and they are the

@@ -7330,3 +7330,75 @@ all were cloned or listed only — so **no claim is made that any of them still 
 Meta's post-October-2025 EU behaviour.** `eur-lex.europa.eu` and
 `political-advertising.ec.europa.eu` both returned **HTTP 000** from this session (GitHub raw returned
 200 in the same loop), so **no primary legal or technical text was read this pass.**
+
+## Pass 75 (2026-12-05) — foundations for the journalist-safety & legal-threat plane: **the substrate is already in this KB, and what is missing is not a platform but a schema**
+
+**Verified 2026-12-05** — stars/size/push via `search/repositories`, licences **read at
+`raw.githubusercontent.com`**, liveness by `git ls-remote` (**30/30 alive at publication**).
+
+**Read the honesty note first, because it changes what this section is for.** A census of this KB run
+*before* any web call found that the obvious platform candidates for an incident register are
+**already catalogued here**: `uwazi` **18** prior hits, `ushahidi` **7**, `HURIDOCS` **12**, `Aleph`
+**22**, `wagtail` **14** — all from pass 20's investigative-journalism plane. **This pass is
+therefore not entitled to present them as discoveries, and does not.** What *is* new by census is the
+framing they would have to serve: `incident register` **0**, `case management` **1**, `Timesketch`
+**0**, `OONI` **0**, `mvt` **0**, `stalkerware` **0**, `trackthenews` **0**, `webcat` **0**,
+`spytrap` **0**, `probe-cli` **0**, `securedrop-protocol` **0**. **The platforms were known; the
+plane they would be pointed at was not.**
+
+### The nine foundational repos, re-verified and placed
+
+| Repo | ★ | **Licence read in file** | Pushed | New to this KB? | Why it is foundational here |
+|---|---|---|---|---|---|
+| [`wagtail/wagtail`](https://github.com/wagtail/wagtail) | **20,780** | BSD-3-Clause *(API; not byte-read)* | **2026-12-05** | No (14 prior hits) | The Django CMS that **`pressfreedomtracker.us` is actually built on**. Permissive, enormous, and the only part of the reference incident register Globant could reuse without inheriting AGPL |
+| [`huridocs/uwazi`](https://github.com/huridocs/uwazi) | 331 | **MIT** (1,073 B, sha `862e2a9e1636`) | **2026-12-05** | No (18 prior hits) | HURIDOCS' document-collection platform, built for human-rights casework. **MIT, pushed today** — the strongest permissive candidate for a case file with entities, relationships and evidence attached |
+| [`google/timesketch`](https://github.com/google/timesketch) | **3,464** | **Apache-2.0** (11,358 B, sha `cfc7749b96f6`) | 2026-11-26 | **Yes — 0 prior hits** | Collaborative forensic timeline analysis. **The maintained analysis surface that MVT output belongs in**, and the bridge to it (`mvt2timesketch`) is a two-star repo dead since 2023 |
+| [`alephdata/aleph`](https://github.com/alephdata/aleph) | **2,522** | MIT *(API; not byte-read)* | 2026-02-20 | No (22 prior hits) | OCCRP's entity search over documents and data. **Pushed nine months ago** — the slowest-moving repo in this table, recorded because pass 20 tabled it as live |
+| [`ushahidi/platform`](https://github.com/ushahidi/platform) | 735 | `NOASSERTION` *(API; not byte-read — ⚠️ see note)* | 2026-11-27 | No (7 prior hits) | The original crowdsourced incident-mapping platform. **Its API licence signature is the one pass 74 proved cannot be triaged** |
+| [`ooni/spec`](https://github.com/ooni/spec) | 206 | **BSD-3-Clause** (1,524 B, sha `92a3533d73f6`) | 2026-10-22 | **Yes — 0 prior hits** | **The only published, permissive, maintained measurement schema on the plane.** Test descriptions and data formats for network interference — the thing the anti-SLAPP half has no equivalent of |
+| [`freedomofpress/pressfreedomtracker.us`](https://github.com/freedomofpress/pressfreedomtracker.us) | 31 | **AGPL-3.0** (34,581 B, sha `fcf15eed3e0c`) | **2026-12-04** | **Yes — 0 prior hits** | **The reference implementation of a press-freedom incident register**, 35,430 KB, categorised by incident type. AGPL, so it is a *specification to read*, not a codebase to fork into client work |
+| [`freedomofpress/dangerzone`](https://github.com/freedomofpress/dangerzone) | **5,866** | **AGPL-3.0** (34,523 B, sha `8486a10c4393`) | 2026-12-03 | Partly (6 prior hits, incidental) | Converts an untrusted document to a safe PDF in a disposable container. **The highest-starred repo in the entire Freedom of the Press estate**, 282 forks |
+| [`AssoEchap/stalkerware-indicators`](https://github.com/AssoEchap/stalkerware-indicators) | 407 | ⛔ **NO LICENCE FILE AT HEAD** | 2026-11-02 | **Yes — 0 prior hits** | **139,284 KB** of indicators that every scanner on the plane consumes. Foundational in the literal sense — remove it and the detection tier stops working — and **it conveys no rights** |
+
+**Nine rows, because nine foundational repos were verified. Eight of the nine were pushed inside the
+last six weeks; one (`alephdata/aleph`) was not, and that is stated rather than smoothed.**
+
+⚠️ **Instrument note on `ushahidi/platform`.** Its API licence is `NOASSERTION`. Pass 74 established
+that this signature **resolved in opposite directions inside a single organisation in a single week**
+and is therefore an **absence of information, never a weak signal** — so it is left unresolved here
+rather than guessed at. Reading it was out of scope for this pass's budget and is **named as an open
+instrument task**, not as a finding.
+
+### ★★★ The gap that defines the plane, and it is the mirror image of pass 74's
+
+Pass 74 found a plane where **the format was specified and the channel was not yet open**. This plane
+is the opposite: **the channel is wide open and no format exists.**
+
+- **The data is abundant and public.** The Council of Europe Platform holds roughly **2,300
+  cumulative alerts**; the U.S. Press Freedom Tracker publishes a **downloadable dataset of about
+  2,400 incidents**; CPJ and RSF both publish killed/imprisoned/index datasets, and
+  `clawdiard/ps-pressfreedomtracker` demonstrates in **six files** that joining all three on a daily
+  cron is a weekend's work.
+- **And there is no interchange schema.** Each register defines its own incident taxonomy. Nothing
+  found in this pass maps a CoE alert to a Tracker incident to a CPJ record. The **EMFA Art. 4
+  complaint route — each member state designating an independent authority that issues an opinion
+  within three months — creates a 27-way obligation with no common record format at all**, which is
+  precisely the condition pass 73 identified as producing zero permissive supply.
+- **`ooni/spec` proves the shape is achievable**, in the adjacent half of the same plane: a
+  BSD-3-Clause published schema with a maintained engine behind it and a public explorer in front.
+  **The journalist-safety half has the registers and lacks the spec.**
+
+**So the foundational deliverable here is not a platform.** It is **an incident interchange schema
+plus mappers** — Uwazi (MIT) or Wagtail (BSD-3) for the surface, OONI's spec as the formal model to
+imitate, and the four Tier-4 aggregators as the proof that the ingest side is already being written,
+badly, in parallel, by people who cannot licence their output. Wired in `compose/patterns.md`
+**P196–P199**.
+
+### 📋 Declared gaps in this section
+
+**Not searched module-by-module:** whether Uwazi or Ushahidi already ships an incident taxonomy close
+enough to reuse — both were treated as surfaces, not as schemas, and that is an assumption this pass
+did not test. **Not read:** `ooni/spec`'s actual data formats (the licence was byte-read; the
+specification was not). **Not located:** any published mapping between the CoE Platform, the U.S.
+Press Freedom Tracker and CPJ taxonomies; its absence is asserted from search results only, and
+**absence of a search result is not proof of absence.**

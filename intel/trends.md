@@ -7596,3 +7596,196 @@ deadline; **the adopted implementing regulation is dated 2026-04-09 and the repo
 flagged, not edited, because no primary text could be read); any claim that Mexico's electoral
 reform is **in force** (La Jornada reported in May 2026 that Congress did not approve it); and any
 count of EU member states that have designated a competent authority, which no source enumerated.
+
+## Pass 75 (2026-12-05) — the journalist-safety, legal-threat & targeted-surveillance plane: **a duty to publish makes a product; a duty to refrain makes a case file, and the open-source market can only see the first one**
+
+### 1. ★★★ The central trend, and it adds the missing term to a law this fleet has been building for three passes
+
+The fleet has been circling one question — *what makes a legal obligation produce open-source
+supply?* — and has answered it twice, each time too narrowly:
+
+- **enterprise 36:** *the mandatory artefact recruits the party that must **process** it, not the
+  party that must present it.*
+- **media 72:** *the processing party builds, but for **its own** admission, not for the obligee's
+  hardest case.*
+- **media 73:** *permissive supply follows the existence of a **named schema**, not the existence of a
+  duty. Where the law says "publish" without saying "publish THIS", a third-party scrape is what
+  reaches the market.*
+
+**All three presuppose that the duty produces an artefact at all.** This plane is the control case
+that shows what happens when it does not. **Directive (EU) 2024/1069 and EMFA Art. 4 are duties to
+REFRAIN** — do not bring an abusive suit; do not deploy spyware against a journalist. Nobody must
+file anything. And the measured supply is the starkest number in this KB:
+
+> **`anti-SLAPP` returns ONE repository on all of GitHub** — MIT, **zero stars**, built by a Thai
+> civic-tech group, **dead since 2023-08-25** — in the year the European Commission opened
+> infringement proceedings against **fourteen member states** for failing to transpose the Directive
+> that makes anti-SLAPP protection mandatory across 26 of them.
+
+**The third term, stated so it can be falsified: OPEN-SOURCE SUPPLY FOLLOWS A DUTY TO PRODUCE AN
+ARTEFACT. A DUTY TO REFRAIN PRODUCES NO SOFTWARE MARKET AT ALL, HOWEVER HARD IT BINDS, BECAUSE
+COMPLIANCE IS EVIDENCED BY AN ABSENCE AND LITIGATED CASE BY CASE.** The controlled comparison is
+**inside the same legal system, the same institution and the same two-year window**, which is what
+gives it force: the TTPA (pass 74) compels per-advert transparency notices and a repository, and
+produced **two** real compliance implementations within months of application; the anti-SLAPP
+Directive binds the same 26 states and produced **zero**. **Same legislature, same decade, opposite
+direction of duty, 2 against 0.**
+
+**Falsifier recorded:** a maintained, multi-contributor anti-SLAPP or Art. 4 compliance tool
+appearing within ~12 months — or, the cleaner test, **a member state publishing a structured
+case-reporting format for abusive proceedings**, after which the artefact rule should predict supply
+to appear and this trend should be rewritten.
+
+### 2. ★★ The commercial corollary, which is where the money actually is
+
+If a duty to refrain produces no artefact, then **the sellable object on this plane is not compliance
+software — it is the evidentiary record that a journalist or publisher builds for their own defence.**
+That inverts the usual direction of this KB's advice: there is **no regulated obligee to sell to**, and
+the buyer is **the protected party**. This matches, from the opposite side, the convergence that media
+73 and enterprise 36 both stumbled onto independently — *the deliverable converges on "a defensible
+record, not a filing"*. **This is the third pass to land on that sentence, and the first where it is
+the only thing on offer rather than a fallback.** The fleet should stop rediscovering it: on any plane
+whose duty is a restraint, **go straight to the defensible record.**
+
+### 3. The supply picture, measured, and the one tier that is healthy
+
+**Device forensics is where the engineering is.** `mvt-project/mvt` carries **16,296★ and 1,592
+forks** — larger than anything in the previous three media planes combined — and around it sit
+`spytrap-adb` (153★, GPL-3.0), `PhoneHackScan` (107★, GPL-3.0), `MVT-GUI` (9★, Apache-2.0) and
+`AssoEchap/stalkerware-indicators` (407★, **139,284 KB, no licence file**). **Network observation is
+the only permissive, maintained, high-star tier on the plane**: the OONI estate's `spec`, `explorer`,
+`probe` and `probe-desktop` are all BSD-3-Clause, and three of its repos were pushed in the last 48
+hours. **Journalist-safety tooling proper is a graveyard**: `securityfirst/Umbrella_android` is the
+highest-starred purpose-built app in existence at **301★** and has been dead since **2024-05-27**.
+
+**Read in one line: the plane has excellent tools for proving you were attacked, good tools for
+measuring the network, and nothing at all for defending the lawsuit.**
+
+### 4. ⛔ Licence defect #21 — the first restriction a written procedure can discharge
+
+`mvt-project/mvt` reports `NOASSERTION` and carries **MVT License 1.1** (17,791 B, sha
+`ac67bba0ee27`): MPL-2.0 in structure, self-described in its closing line as *"an adaption of Mozilla
+Public License, v. 2.0"*, Exhibit B marking it *"Incompatible With Secondary Licenses"*, plus one
+inserted **§3.0 Consensual Use Restriction** requiring the Data Owner's explicit, uncoerced, fully
+informed consent and a stated data retention-and-disposal policy.
+
+**The taxonomy of restriction now has three species, and this is the third.** Commons Clause (media
+74) removes a **right** — the right to sell. The enterprise-36 schema gate and the media-72
+cost-per-unit gate withhold **access** — permission or money. **MVT 1.1 imposes a DUTY OF CONDUCT:
+the grant is conditioned on how the operator behaves at the moment of use.** ★★★ **For a services
+firm this is the most favourable restriction in the whole catalogue**, because a consent script, a
+retention schedule and a disposal log are ordinary deliverables that a competent engagement would
+produce anyway — the condition asks for professional practice, not a cheque. **Its real cost is
+propagation**: MPL file-level copyleft means it travels with every downstream copy, so it has to land
+in the client's runbook, not just Globant's.
+
+### 5. ★ The eighth entry in the noise series, and it demolishes pass 74's acronym law
+
+Pass 74 concluded: *"a four-letter acronym coined by a 2024 regulation has no collision; a three-letter
+one coined in 2022 is unusable — and the length predicts which."* **Length does not predict it.**
+
+> **`SLAPP` returns 1,371 repositories and essentially none are real.** The top hits are
+> `ikruglov/slapper` (333★, a load-testing tool), `SlapperAutoMapper/Slapper.AutoMapper` (293★),
+> `stuyy/slappey` (209★, a Discord bot generator), `jojoe77777/Slapper` (94★, a Minecraft NPC
+> plugin) and `geerlingguy/pi-bell-slapper` (81★, a Raspberry Pi doorbell).
+
+**`SLAPP` is five letters — longer than `TTPA`, which gave 100% precision — and it is unusable,
+because it is a pronounceable English verb.** The corrected rule: **what predicts an acronym's
+precision is whether it collides with ordinary language or with a large teaching corpus, not how many
+letters it has.** `TTPA` is unpronounceable, so it is clean; `DSA` collides with *Data Structures and
+Algorithms*, the largest body of noise on the platform; `SLAPP` collides with a verb. Series: retail
+23 (`tenan`), enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`, `AtoM`), media 73
+(a long legal document matching any normative query), media 74 (`DSA`), **media 75 (`SLAPP`, a verb)**.
+**Write the hyphen: `anti-SLAPP` returns 1 result and it is the right one.**
+
+### 6. ★★★ The methodological trend, and it is a self-correction the fleet needs more than it needs the plane
+
+Four repositories matched the plane's phrases at **0–1 stars with a push dated today**, and on the
+strength of the noise series above I had provisionally classed them as generated filler. **I cloned
+all four blobless and listed them. All four are real projects**: 368 files and **324,701 KB** of dated
+alert JSONs going back to 2026-08-27 in one; six files joining CPJ-killed, CPJ-imprisoned and the RSF
+index on a daily cron in another; 84 files whose **last commit is authored by a named working
+journalist** in a third; 91 files with CI and a `BUGS.md` in the fourth.
+
+**The rule, and it is the first time the fleet's sampling heuristic has failed in the generous
+direction: on an accountability plane, zero stars plus a same-day push is the signature of a
+cron-maintained aggregator, not of noise.** These tools have **no audience by construction** — they
+are read by their author and one dashboard — so a star count measures a quantity that does not exist
+for them. **The cheap positive test, never used before by this fleet: `git ls-tree -r --name-only
+HEAD | wc -l`, plus "is the last committer `github-actions[bot]`?"** No blobs downloaded, two calls,
+and it separates a live cron from an empty shell. **Stars are an audience metric; liveness is a cron
+metric; the fleet has been reading one for the other.**
+
+⛔ **And the finding that makes the correction matter: all four carry no licence file anywhere in the
+tree.** This is the **second independent instance** of the exact pattern pass 73 found in
+`defgsus/kek-online-archive` — *the richest live dataset on the plane is a single-maintainer,
+bot-driven, unlicensed archive.* **Two planes, two continents, same shape. The gap is not code and it
+is not effort: it is rights.**
+
+### 7. ★★ The licence instrument gained two constants and lost an assumption
+
+**Positive calibrations, all first-hand this pass:**
+
+1. **AGPL-3.0 has a canonical constant: 34,523 B, sha `8486a10c4393`** (`freedomofpress/dangerzone`).
+   `pressfreedomtracker.us` is **34,581 B** = canonical **+ exactly 58 B**, and the delta is **fully
+   explained by diff**: two prepended lines, `Copyright © 2017–2026 Freedom of the Press Foundation`
+   and a blank. **A benign prepend, measured rather than assumed.**
+2. **GPL-3.0 has TWO constants and the difference is a documentation refresh, not a licence change.**
+   **35,149 B, sha `3972dc9744f6`** is the current FSF text (`https` URLs, angle-bracket
+   placeholders) and now has **two independent instances** (`ooni/probe-cli`, `UCYBERS/PhoneHackScan`
+   — **identical sha**). **35,141 B, sha `589ed823e9a8`** is the older text (`http` URLs, brace
+   placeholders). The 8-byte delta was **diffed line by line and the per-line deltas sum to exactly
+   8**: five `http:`→`https:` upgrades (+1 each), the `why-not-lgpl` path moving from `/philosophy/`
+   to `/licenses/` (−1), and the "how to apply" placeholder restyling (+6).
+   `spytrap-org/spytrap-adb` at **35,142 B** is the older text byte-identical across all 674 lines
+   **plus one trailing newline**. **Quote both: 35,141 B pre-refresh, 35,149 B current.**
+3. **Apache-2.0's canonical 11,357 B holds for a third time** (`YD1RUH/MVT-GUI`, sha
+   `c71d239df917`, exact), with `google/timesketch` at **11,358 B** — inside pass 74's ±20 B jitter.
+4. **The MIT headline-length prediction holds across seven new instances**: 1,062 / 1,063 / 1,067 /
+   1,073 / 1,077 / 1,104 / 1,112 B, and the two largest are exactly the two with the longest copyright
+   lines (`Parker Higgins, Freedom of the Press Foundation`; `Freedom of the Press Foundation and
+   WEBCAT contributors`).
+
+**⚠️ And the assumption that has to go.** Pass 73's rule — *"sieve by size delta, identify only by
+sha256"* — invites a false inference that this pass caught: **`ooni/spec` and `ooni/explorer` are both
+1,524 B, both BSD-3-Clause, and have DIFFERENT sha256** (`92a3533d73f6` vs `90ecba130d21`), because
+one says *Copyright 2012* and the other *Copyright 2019*. **A sha256 is an identity for a FILE, never
+for a LICENCE.** Equal size with unequal sha does not imply a different licence, and equal sha across
+repos (as with the two GPL-3.0 files above) is the *only* direction that proves anything. **Healthcare
+22's governing rule survives intact and is still the one to keep: the byte count narrows the candidate
+set, the sha identifies the file, and only reading the first line and the grant verbs identifies the
+licence.** MVT 1.1 at 17,791 B is why — it looks like nothing else, and only the text says what it is.
+
+### 8. Regional trend, one line each, with the full evidence in `intel/market.md`
+
+**EMEA writes the law and misses its own deadline** — 7 May 2026 passed with most states short, and
+infringement proceedings opened against 14 of them on 15 July 2026. **North America's threat is legal
+and prosecutorial rather than regulatory**, and it is the only region where the state is the
+documented actor at scale. **APAC's threat vector is the criminal statute** — terrorism and
+defamation charges — and, strikingly, **APAC holds the world's only anti-SLAPP repository.** **LATAM's
+threat is lethal and its mechanisms are real but reactive**: CPJ documented **seven journalist
+killings in Mexico in 2026, six of them inside three months**, against a protection mechanism whose
+panic buttons do not work where there is no cell coverage.
+
+### 9. Source grade for this pass — stated because it bounds every regulatory figure above
+
+**No primary legal instrument was read.** `eur-lex.europa.eu` has not resolved from this session for
+fourteen consecutive fleet passes and legal 25 settled that the cause is this network's
+configuration, so **no calls were spent re-testing it**, and none were spent on `docs.fcc.gov` either.
+**This is the fifteenth consecutive fleet pass without a primary instrument.**
+
+**Honest consequence: every regulatory and statistical figure in pass 75 is a search result with a
+named source, not a byte-read** — Directive (EU) 2024/1069 and its 7 May 2026 deadline, Denmark's
+exclusion, the 15 July 2026 infringement decision and its 14 named states, EMFA Art. 4's 8 August
+2025 application and three-month opinion window, the Council of Europe Platform's 2025 figures, the
+RSF 2026 Index, the U.S. Press Freedom Tracker and CPJ counts, and every LATAM and APAC case.
+**Every repository fact — stars, forks, sizes, push dates, licence bytes, sha256 values, file counts
+and committer identities — is first-hand**, and **all 30 distinct GitHub URLs written in this pass
+were re-resolved with `ls-remote` at publication, 0 dead.**
+
+**Deliberately not propagated:** any count of EU member states that have *fully* transposed the
+anti-SLAPP Directive — **the sources conflict and the conflict is recorded in `intel/market.md`
+rather than averaged away**; the Council of Europe Platform's current detention figure, where two
+snapshots of the same site disagree (93 and 87); the U.S. Press Freedom Tracker's per-page arrest
+counts, which are ambiguous between cumulative and annual on the page itself; and any claim that an
+EMFA Art. 4 enforcement action has occurred, which **no source confirmed.**

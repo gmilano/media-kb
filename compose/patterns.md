@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -11312,3 +11312,130 @@ readers who never intended anyone to reuse it.**
    licence, and the README states the data is **copyright KEK**. **An engineer who finds this will
    want to use it. The answer is no, and the engagement is to obtain the licence** — which is the
    seventh gate type in this KB's catalogue and the first that no amount of engineering opens.
+
+## Political-advertising transparency recipes — added 2026-12-05 (pass 74)
+
+> Numbering: this file's `## Pattern N` series continues at **192**; the parallel `### PN` series is
+> untouched (last: `P49`). Every repo named below appears with its verified licence, byte count and
+> last-push date in `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
+> ⚠️ **Read Pattern 195 before quoting any of the first three to a client.**
+
+## Pattern 192 — The TTPA record system (EMEA, and the only recipe here that can ship today)
+
+**Problem.** A party, candidate, agency or publisher must hold, for every political advertisement, the
+record TTPA requires — sponsor, controlling and paying entity, amounts, publication period, funding
+and calculation method, targeting and delivery, consent withdrawal, complaint channel — and must
+serve a transparency notice reachable from the ad itself.
+
+**Wire-up.**
+1. **Base: [`lukashanes/adclare.eu`](https://github.com/lukashanes/adclare.eu) (EUPL-1.2, 13,618 B,
+   pushed 2026-12-01).** Self-host it. It already carries the per-advert record, file attachments, QR
+   labels, notices, an audit log with a `protect_audit_logs` migration, hashed invitation tokens,
+   candidate/campaign/admin scoping and `src/app/[locale]` i18n for the member-state languages.
+2. **Model the sponsor chain in BODS —
+   [`openownership/data-standard`](https://github.com/openownership/data-standard) (Apache-2.0
+   schema).** TTPA asks for sponsor, controlling entity **and** paying entity: that is a
+   beneficial-ownership graph, not three text fields, and BODS is the only permissive schema that
+   models one. **This reuses pass 73's Pattern 188 asset for a second regulation** — the single
+   highest-leverage carry-forward in this KB.
+3. **Notice generation: borrow the shape from
+   [`Serathill/ai-transparency-notice-generator`](https://github.com/Serathill/ai-transparency-notice-generator)
+   (MIT, 1,085 B).** It targets **EU AI Act Art. 50**, not TTPA — wrong regulation, right machinery,
+   and it is the only permissive notice generator on the plane.
+4. **Do not build a submission client.** See Pattern 195.
+
+**Licence posture.** EUPL-1.2 has a **network-use trigger**: hosting the work as a service counts as
+distribution. **Self-host for the client, under the client's name — do not resell it as Globant SaaS.**
+
+## Pattern 193 — Archive conservation (the time-boxed one, and the window is already closing)
+
+**Problem.** The EU's political-ad archives are being withdrawn, not expanded. Meta ended EU
+political advertising on **2025-10-06**; Google ended it and, per one report, **deleted its EU
+Political Ads Library and roughly seven years of election-ad data**. Any client with a research,
+compliance-history, litigation or journalism interest in past EU political advertising is losing the
+evidence base now.
+
+**Wire-up.**
+1. **Collector: [`promisingcoder/MetaAdsCollector`](https://github.com/promisingcoder/MetaAdsCollector)
+   (MIT, 1,063 B, pushed 2026-12-04)** — no API key, all countries, all ad types — plus
+   [`2scraper/tiktok-ads-scraper`](https://github.com/2scraper/tiktok-ads-scraper) (MIT, 1,095 B) for
+   the surface that **has not** withdrawn.
+2. **Conservation semantics: read
+   [`ambanum/political-ads-scraper`](https://github.com/ambanum/political-ads-scraper) (EUPL-1.2,
+   13,777 B).** It is dead since 2022 and it is the **only** repo on the plane whose stated purpose
+   includes *conservation* — take its data model, not its code.
+3. **Durability pattern: copy
+   [`palewire/django-calaccess-downloads-website`](https://github.com/palewire/django-calaccess-downloads-website)
+   (MIT).** It is the working model of a statutory-archive mirror that survives, versioned and
+   queryable.
+4. **Classifier for retrospective analysis:
+   [`globeandmail/fbpac-classifier`](https://github.com/globeandmail/fbpac-classifier) (MIT,
+   1,075 B).** ⛔ **Not** the Wesleyan CREATIVE estate — see Pattern 195.
+
+**⚠️ Scope limit, stated because it decides whether this is sellable:** every repo above is MIT or
+EUPL and **none was executed this pass**, so **no claim is made that any still functions against
+Meta's post-October-2025 EU behaviour.** The first billable hour on this recipe is a feasibility
+test, not a build.
+
+## Pattern 194 — The archive-mandate build (LATAM, and it is the one with a live obligation)
+
+**Problem.** Brazil's **TSE Resolution 23.755/2026** obliges platforms to identify advertisers,
+**maintain public ad libraries**, run complaint channels, disclose AI-generated promoted content, and
+notify the TSE presidency of extraordinary electoral-integrity risks **within three days**. This is
+the inverse of the EU: **the archive is the deliverable, not a casualty.**
+
+**Wire-up.**
+1. **Library surface: `MetaAdsCollector`'s record model (MIT) read backwards.** A scraper's schema is
+   a specification of what a public ad library must expose; invert it into the serving side.
+2. **Advertiser identification: BODS again** (`openownership/data-standard`, Apache-2.0) — "identify
+   the advertiser" is the same sponsor-chain problem as TTPA Art. 11, and
+   [`openownership/indonesia-bods-mapping`](https://github.com/openownership/indonesia-bods-mapping)
+   (MIT) is the worked precedent for mapping a national API onto BODS from a Global South
+   jurisdiction.
+3. **AI-content disclosure: reuse the C2PA depth this KB already holds** (see `repos/foundations.md`)
+   rather than building a detector — **the duty is to disclose, not to detect.**
+4. **Three-day risk notification is an operations product, not a data product.** Build it as a duty
+   roster with an audit trail; `adclare.eu`'s `protect_audit_logs` migration is the pattern.
+
+**Why this is the strongest LATAM recipe in this file:** the obligation is **in force**, the artefact
+is **public**, and **the open supply in the region is two dead repos**
+(`Celestegau/PubliElectoral-Mobile-App`, GPL-3.0, 2021; `alexisrb/pymex`, unlicensed, 2023). **No
+Latin American electoral authority publishes code on this plane.**
+
+## Pattern 195 — The licence-posture plan for this plane (read before any of the three above)
+
+**Four rules, and the first two are refusals.**
+
+1. **⛔ Never build a billable product on the Wesleyan Media Project CREATIVE estate.** All 25
+   repositories carry **`Commons Clause License Condition v1.0` + MIT (1,930 B)**. The MIT grant
+   includes the right to sell; **the rider removes exactly that right and defines "Sell" to include
+   fees for hosting or consulting/support services related to the Software.** GitHub reports
+   **`NOASSERTION`**, which is the same signature as an unlabelled file. It is the richest corpus on
+   the plane (`entity_linking_2022` 1,104,210 KB; `party_classifier` 448,355 KB). **Read it, learn
+   from it, benchmark against it, bill nothing on it.**
+2. **⛔ Do not build a European Repository submission client yet.** Implementing Reg. (EU) 2026/818
+   (adopted **2026-04-09**) specifies a common data structure, standardised metadata, standardised
+   authentication and a common API; **the API documentation is not published**, the repository has
+   been in **voluntary** use since **2026-10-12**, **only onboarded users may submit**, and **no
+   official deployment date has been announced.** Build the record model so submission is a thin
+   adapter, and **sell the adapter when the date lands** — that is the time-boxed revenue, and it is
+   still ahead.
+3. **The compliance layer of this plane has no permissive option.** GPL-3.0 (`openTTPA`) or EUPL-1.2
+   (`adclare.eu`). **EUPL carries a network-use trigger, so a hosted service is the strict case.**
+   Self-host under the client's name; do not resell as Globant SaaS. Where Globant must operate the
+   service, **write the record model fresh** and keep the open platforms as reference
+   implementations only.
+4. **The permissive layer is the fragile one here — the inverse of this KB's usual advice.** MIT and
+   Apache cover the **observation** tier (147★, 123★, 74★) and that tier consumes **voluntary**
+   platform archives that are being switched off. **Mirror statutory filings, not platform
+   products.** `alexbyrnes/FCC-Political-Ads` (CC0-1.0, 6,555 B) and
+   `caciviclab/disclosure-backend-static` (**no licence file at HEAD**, 68,216 KB, pushed
+   2026-12-04) show both halves of that lesson: the statutory mirror survives, and it is often
+   unlicensed anyway.
+
+**One cross-regional rule, which is this pass's most transferable output.** Before proposing anything
+on a transparency plane, ask **what the obligation regulates**: **regulate the ARCHIVE and the duty
+creates data you can sell analysis on** (Brazil); **regulate the TRANSACTION and the duty can destroy
+the data** (the EU); **regulate ex ante and the artefact is a gate, not a record** (India's ECI
+pre-certification, 2026-03-20). **Three regimes, three products, and only the first is a data
+business.**

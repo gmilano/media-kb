@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,68 @@ updated: 2026-12-04
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-05 — pass 74: the political-ad observation tier (**six permissive, maintained repos pointed at archives that the regulation has just removed — the healthiest-looking tier in this KB and the one with the shortest remaining life**)
+
+**The infrastructure of this plane is not compliance tooling. It is scrapers**, and they are the
+mirror image of the compliance layer measured in `agents/trending.md`: **permissive, starred, alive
+this week — and aimed at voluntary archives that are being switched off.**
+
+| Repo | ★ | Licence (read in file) | Pushed | Role |
+|---|---|---|---|---|
+| [`minimaxir/facebook-ad-library-scraper`](https://github.com/minimaxir/facebook-ad-library-scraper) | 147 | **MIT** (1,065 B) | 2019-11-11 | The canonical Ad Library API client. **Most-starred artefact on the plane, and dead since 2019** |
+| [`promisingcoder/MetaAdsCollector`](https://github.com/promisingcoder/MetaAdsCollector) | 123 | **MIT** (1,063 B) | **2026-12-04** | No API key, all countries, all ad types. **The live successor** |
+| [`athm793/meta-ads-scraper`](https://github.com/athm793/meta-ads-scraper) | 74 | **Apache-2.0** (11,337 B, appendix present) | 2026-08-01 | Self-hosted research tool: deep keyword/advertiser scraping, saved-ad switching |
+| [`justinlittman/fb-ad-archive-scraper`](https://github.com/justinlittman/fb-ad-archive-scraper) | 36 | **MIT** (1,071 B) | 2018-09-08 | The original 2018 archive scraper; of historical value only |
+| [`domini-67/facebook-ads-library-scraper`](https://github.com/domini-67/facebook-ads-library-scraper) | 31 | **MIT** (1,085 B) | 2025-11-10 | Extraction tool |
+| [`alexbyrnes/FCC-Political-Ads`](https://github.com/alexbyrnes/FCC-Political-Ads) | 21 | **CC0-1.0** (6,555 B) | 2017-10-25 | **US FCC political-file data.** The only *statutory* archive on the plane with an open dataset — and abandoned since 2017 |
+| [`ambanum/political-ads-scraper`](https://github.com/ambanum/political-ads-scraper) | 11 | **EUPL-1.2** (13,777 B) | 2022-04-27 | French-government-adjacent; "exploration and conservation of political ads archives" |
+| [`2scraper/tiktok-ads-scraper`](https://github.com/2scraper/tiktok-ads-scraper) | 9 | **MIT** (1,095 B) | **2026-12-03** | TikTok Ad Library |
+| [`2scraper/facebook-ads-scraper`](https://github.com/2scraper/facebook-ads-scraper) | 9 | **MIT** (1,065 B) | **2026-12-02** | Meta Ad Library |
+| [`globeandmail/facebook-political-ads`](https://github.com/globeandmail/facebook-political-ads) | 3 | **MIT** (1,080 B) | 2023-12-15 | Newsroom-built monitoring (Globe and Mail) — **the only press-owned artefact on the plane** |
+
+**★ The structural reading, and it is the cleanest licence split this KB has measured.** Ten repos,
+one plane, one week. Sort them by **which side of the obligation they sit on**:
+
+- **Observation side** (scraping what platforms publish voluntarily): **MIT 7/10, Apache-2.0 1/10,
+  CC0 1/10, EUPL 1/10.** Permissive, starred, maintained.
+- **Compliance side** (producing what the regulation requires): **GPL-3.0 and EUPL-1.2. Zero
+  permissive. Zero stars.**
+
+**⇒ The licence boundary on this plane runs along the obligation itself.** Previous passes found the
+boundary drawn **organisationally** (healthcare c22: PACIO's tooling Apache in `paciowg`, its IGs
+unlicensed in `HL7`), **jurisdictionally** (c17), **by tier** (c19) and **per-file** (c20). **This is
+a new axis: by side of the duty.** And the mechanism is visible rather than inferred — **`adclare.eu`
+chose the EUPL, which is the European Union's own licence, for a tool that exists to satisfy a
+European Union regulation.** The licence of a compliance tool tracks **the jurisdiction of the
+obligation**, not the preference of the market it sells into.
+
+**The commercial consequence, stated plainly.** Globant's preferred set (MIT / Apache-2.0 / BSD)
+covers **the entire layer that is about to lose its data source** and **none of the layer that the
+regulation is about to make mandatory.** This is the inverse of the usual finding in this KB, where
+the permissive layer is the durable one.
+
+**Instrument correction, and it overturns a cross-industry claim this fleet was carrying.**
+Healthcare 22's instrument note (4) concluded: *"TRUNCATED VARIANTS HAVE NO CONSTANT OF THEIR OWN.
+Only the canonical is constant."* **Measured false here.** `openownership/bods-dev-handbook` serves a
+LICENSE of **10,173 B with `grep -c APPENDIX` == 0, ending at `END OF TERMS AND CONDITIONS`** — that
+is canonical Apache-2.0 **minus its 1,184 B appendix**, and **10,173 B now has three independent
+instances across two industries**: financial 22's `iuriikogan/Audit-Agent`, media 73's
+`openownership/visualisation-tool`, and this pass. **⇒ Apache-2.0 has at least two reproducible
+constants: 11,357 B canonical and 10,173 B appendix-stripped.** Separately,
+`athm793/meta-ads-scraper` serves **11,337 B with the appendix present and the grant verbs intact** —
+genuine Apache 20 B under canonical, so **the canonical itself carries whitespace jitter.**
+Healthcare's governing rule survives unchanged and is worth restating: **the byte count narrows the
+candidate set; it never identifies the licence. Read the first line and look for the grant verbs.**
+
+**Second cross-industry constant confirmed:** **CC0-1.0 = 6,555 B**, measured here on
+`alexbyrnes/FCC-Political-Ads` and **identical to healthcare 22's measurement** of
+`russjohnson09/iqies-vut-examples`. Two industries, same byte count.
+
+**Declared gaps in this tier, not claimed absences.** Snapchat's and LinkedIn's ad-library surfaces
+were **not** enumerated repository-by-repository. The **IAB / OpenRTB** estate was **not** searched for
+political-ad signalling fields. Whether any of the ten repos above still functions against Meta's
+post-October-2025 EU behaviour was **not tested** — no repo was executed, only cloned and listed.
 
 ## 2026-12-04 — pass 73: the ownership-data infrastructure tier (**the standard this plane needs is built, permissive, maintained — and it was built for anti-corruption, so no media regulator uses it**)
 

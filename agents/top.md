@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -6852,3 +6852,62 @@ reading of "zero supply" was drafted. **Broadening to the plain term `media owne
 and `who owns the media` (91) surfaced all five real media-side tools.** The supply was not zero; it
 was small, badly named, and invisible to precise vocabulary. **A plane's own formal vocabulary is the
 worst query for finding its tools, because the tools are named by readers, not by legislators.**
+
+## Pass 74 (2026-12-05) — the political-advertising transparency & ad-repository plane: **the agent tier is five repos, two of them are the whole compliance layer, and the richest corpus on the plane may not be sold**
+
+**All rows verified 2026-12-05**: existence and stars via GitHub `search/repositories` with
+`repo:owner/name` concatenated (**20 of 20 resolved**), licence by reading the LICENSE file at
+`raw.githubusercontent.com/<slug>/HEAD/` over `LICENSE LICENSE.md LICENSE.txt COPYING LICENCE`, and
+the two compliance artefacts **cloned and listed** before being tabled.
+
+### Tier 1 — the compliance layer: real, substantial, weeks old, and neither is permissive
+
+| Agent / service | Repo | ★ | Licence (bytes read) | Pushed | What it actually does |
+|---|---|---|---|---|---|
+| Adclare | [`lukashanes/adclare.eu`](https://github.com/lukashanes/adclare.eu) | 0 | **EUPL-1.2** (13,618 B) | **2026-12-01** | **127 files.** Full TTPA record workflow: per-advert controlled record, required data, files, QR labels, transparency notices, audit log. Prisma + 8 migrations incl. `protect_audit_logs` and `hash_invitation_tokens`; `src/app/[locale]` i18n; public `ad/[code]` page; DPA + subprocessor pages; Turnstile; `SECURITY.md`; `GOVERNANCE.md` with a named release model |
+| OpenTTPA | [`Goseimyr/openTTPA`](https://github.com/Goseimyr/openTTPA) | 0 | **GPL-3.0** (35,149 B) | 2026-06-03 | **102 files.** Next.js/Supabase. Collects TTPA metadata — sponsor, contact, publication period, funding, **calculation method**, connection to a political process, targeting/delivery, consent withdrawal, reporting channel — then serves a public notice at `app/t/[slug]` and a QR code at `app/api/qr/[slug]` |
+
+**Read this tier as a licence finding, not a maturity finding.** Both are genuine working services,
+not prototypes — the migration names alone (`expand_campaign_transparency_fields`,
+`add_publication_records_and_delete_guards`, `candidate_access_scope`) show the regulation's data
+model being worked through in SQL. **The problem is that the entire compliance layer of a plane
+binding 27 member states is two repositories, zero stars, and zero permissive licences.**
+
+### Tier 2 — classification and notice generation (permissive, and thin)
+
+| Agent | Repo | ★ | Licence (bytes read) | Pushed | Note |
+|---|---|---|---|---|---|
+| FBPAC classifier | [`globeandmail/fbpac-classifier`](https://github.com/globeandmail/fbpac-classifier) | 1 | **MIT** (1,075 B) | 2023-12-15 | Classifiers for the Facebook Political Ad Collector. **The only newsroom-built classifier on the plane** |
+| AI Act Art. 50 notice generator | [`Serathill/ai-transparency-notice-generator`](https://github.com/Serathill/ai-transparency-notice-generator) | 0 | **MIT** (1,085 B) | 2026-03-23 | Generates **EU AI Act Article 50** transparency notices. **Wrong regulation, right shape** — the nearest permissive notice-generation template on the plane, and a transferable one |
+| Political-ad text classifier | [`PCexec25/political-ad-classifier`](https://github.com/PCexec25/political-ad-classifier) | 0 | **NO LICENCE FILE at HEAD** | 2026-10-06 | LLM classifier for US political-ad text (goal + issue) **with a hand-labelled gold set** — the gold set is the asset, and it is unlicensed |
+
+### Tier 3 — ⛔ the richest corpus on the plane, and Globant may not sell anything built on it
+
+| Repo | ★ | API says | **Read in file** | Size | Note |
+|---|---|---|---|---|---|
+| [`Wesleyan-Media-Project/entity_linking_2022`](https://github.com/Wesleyan-Media-Project/entity_linking_2022) | 2 | `NOASSERTION` | **Commons Clause v1.0 + MIT** (1,930 B) | **1,104,210 KB** | Links candidates and other entities in Google and Facebook ads |
+| [`Wesleyan-Media-Project/party_classifier`](https://github.com/Wesleyan-Media-Project/party_classifier) | 0 | `NOASSERTION` | **Commons Clause v1.0 + MIT** (1,930 B) | **448,355 KB** | Trained party classifier for political ad content |
+
+**Licence defect #20 — the first in this KB that is deliberate and restrictive.** The CREATIVE estate
+is **25 repositories** and is the best-resourced political-ad classification corpus in existence. Its
+LICENSE opens with `Commons Clause License Condition v1.0`, then carries the MIT text. The MIT grant
+expressly includes the right to **sell**; the Commons Clause rider removes **exactly** that right and
+defines "Sell" to include **"fees for hosting or consulting/support services related to the
+Software."** It states that it overrides.
+
+**The operational rule, and it is unambiguous: Globant may read, learn from and benchmark against
+this estate, and may not bill for a product or service whose value derives substantially from it.**
+Healthcare 22 catalogued five causes of a non-canonical licence signature — harvest (gaming 37),
+refolding (legal 25), truncation (financial 22), BOM and over-completeness (healthcare 22) — and
+found four of five benign. **Commons Clause is the sixth cause, the second that changes the legal
+effect, and the only one that is intentional.** Its API signature is `NOASSERTION`: **the same
+signature as a file nobody got round to labelling.**
+
+### What was searched and found missing, stated as a gap rather than left silent
+
+`political ad transparency repository` **0 repositories.** `ad observatory transparency` **0.**
+`transparency notice generator` **1, and it is for the AI Act.** `wahlwerbung` **1, unlicensed, dead
+2022.** `publicidad electoral` **2, both dead** (`Celestegau/PubliElectoral-Mobile-App` GPL-3.0 2021,
+`alexisrb/pymex` unlicensed 2023). **No agent anywhere targets the European Repository's API**, which
+is consistent with the API documentation not having been published. Snapchat and LinkedIn ad surfaces
+and the IAB/OpenRTB estate were **not** enumerated.

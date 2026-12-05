@@ -1,13 +1,98 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-05 — pass 74: the political-advertising transparency plane (**the first duty this KB has measured that satisfies all four of the fleet's preconditions — and the permissive supply is still zero, because the channel is specified and not yet open**)
+
+**Censused in this KB *before* searching:** `TTPA` **0** · `political ad` **0** · `branded content` **0** ·
+`described video` **0** · `political advertising` **4 hits, all incidental prose** (two in a pass-25
+traffic-and-billing aside, two in a pass-34 ad-integrity aside). One of those four lines flagged the
+TTPA repository as **"an opportunity, and it is time-boxed"** — and no pass ever measured it. Named in
+this KB for a week, never a plane.
+
+**New this week, and both artefacts are weeks old:**
+
+| Repo | ★ | Licence (read in file) | Pushed | Note |
+|---|---|---|---|---|
+| [`lukashanes/adclare.eu`](https://github.com/lukashanes/adclare.eu) | 0 | **EUPL-1.2** (13,618 B) | **2026-12-01** | Self-hosted TTPA record workflow. **Cloned and listed: 127 files** — Prisma schema + 8 migrations, `src/app/[locale]` i18n, `ad/[code]` public page, audit-log protection migration, hashed invitation tokens, Turnstile, `SECURITY.md`, `GOVERNANCE.md`, DPA and subprocessor pages. **Not a prototype** |
+| [`Goseimyr/openTTPA`](https://github.com/Goseimyr/openTTPA) | 0 | **GPL-3.0** (35,149 B) | 2026-06-03 | Next.js/Supabase transparency-notice service. **Cloned and listed: 102 files** — `components/TransparencyNotice.tsx`, `app/t/[slug]` public notice, `app/api/qr/[slug]` QR endpoint, 11 migrations including `expand_campaign_transparency_fields` |
+| [`promisingcoder/MetaAdsCollector`](https://github.com/promisingcoder/MetaAdsCollector) | 123 | **MIT** (1,063 B) | **2026-12-04** | Meta Ad Library collector, no API key, all countries, all ad types. The **observation** layer, alive yesterday |
+| [`2scraper/tiktok-ads-scraper`](https://github.com/2scraper/tiktok-ads-scraper) | 9 | **MIT** (1,095 B) | **2026-12-03** | TikTok Ad Library scraper — advertisers, creatives |
+| [`2scraper/facebook-ads-scraper`](https://github.com/2scraper/facebook-ads-scraper) | 9 | **MIT** (1,065 B) | **2026-12-02** | Meta Ad Library scraper; ad text, media URLs |
+
+**★★★ The finding, and it is the sharpest test the fleet's own law has been given.** Financial 22
+registered T133 and healthcare 22 restated it as Trend 42: a dated obligation produces permissive code
+only when it also produces **(a)** a machine-readable artefact, **(b)** a counterparty obliged to ingest
+it, **(c)** a publicly failable test, and **(d)** an obliged party that is itself a software producer.
+Healthcare found (d) failing (~5,800 small hospices write no software). **On this plane all four hold,
+and (d) holds more strongly than anywhere the fleet has measured — the obliged parties are Google,
+Meta and TikTok.** Measured:
+
+- **(a)** **Commission Implementing Regulation (EU) 2026/818, adopted 2026-04-09**, sets a **common data
+  structure, standardised metadata, standardised authentication and a common API** for the repository.
+- **(b)** the **European Repository for online political advertisements**, built and operated by the
+  Commission itself — not a format handed to industry, an ingestor the regulator wrote.
+- **(c)** the repository is public, and shows sponsor, controlling entity, paying entity and amounts
+  spent per advertisement and per campaign.
+- **(d)** the obliged parties are the largest software producers on earth.
+
+**And the permissive submission supply is ZERO.** The entire compliance layer is the two repos above:
+**GPL-3.0 and EUPL-1.2, 0 stars each.** Not one permissive artefact.
+
+**⇒ FIFTH PRECONDITION, and it is a date, not a property: the channel must actually be OPEN.**
+2026/818 *specifies* a common API and **does not publish the API documentation**; the repository has
+been available **for voluntary use only since 2026-10-12**, its annex provides that **only onboarded
+users may submit**, and **the official deployment date has not been announced** — the Commission's own
+guidance states the repository obligations become relevant only from deployment. **A format that is
+specified but not yet addressable produces no code.** The obligation is not the binding constraint
+on this plane. **The date is.** That is a materially different claim from healthcare's, and it is
+falsifiable: when the deployment date is announced, permissive supply should appear within weeks. **If
+it does not, the fleet's law needs a sixth term rather than a fifth.**
+
+**★★ The second finding, and no previous pass in this KB has seen it: the obligation DESTROYED the
+dataset it was meant to create.** Meta announced on **2025-07-25** that it would end political,
+electoral and social-issue advertising in the EU, and enforced it on **2025-10-06 — four days before
+the regulation applied on 2025-10-10**. Google did the same and ended paid political promotion on
+YouTube in the EU; **one report states Google deleted its EU Political Ads Library, holding roughly
+seven years of election-ad data.** Both companies called the requirements unworkable.
+
+**So the voluntary archive was richer than the mandated one, and the mandate is why it is gone.** The
+operational consequence for the studio is immediate and it is not theoretical: **the 147★ and 123★
+MIT scraper layer in `repos/trending.md` points at a target that no longer exists inside the EU.**
+Pass 73 found a duty with no format and no supply. **This pass finds a duty with an excellent format,
+a regulator-built ingestor, software-producing obliged parties — and less data than before it
+existed.** Two passes, two opposite causes, same null result.
+
+**★ Licence defect #20, and it is the first in this KB that is deliberate and restrictive.**
+The **Wesleyan Media Project** (the CREATIVE estate) is the richest political-ad classification
+corpus in the world: **25 repositories**, `entity_linking_2022` at **1,104,210 KB** and
+`party_classifier` at **448,355 KB**. GitHub reports **`NOASSERTION`** on all of them. **Read in
+file: `Commons Clause License Condition v1.0` + MIT, 1,930 B.** The MIT grant explicitly includes
+the right to "sell"; the Commons Clause rider removes **exactly** that right, defines "Sell" to
+include **"fees for hosting or consulting/support services related to the Software"**, and states it
+overrides. **For a consultancy this is the most consequential licence read on the plane: Globant may
+use it and may not charge for anything whose value derives substantially from it.** Healthcare 22
+catalogued five causes of a non-canonical licence signature (harvest, refolding, truncation, BOM,
+over-completeness) and found four benign. **Commons Clause is the sixth cause, the second that
+changes the legal effect, and the only one that is intentional** — and its API signature,
+`NOASSERTION`, is identical to that of a merely unlabelled file.
+
+**The homonym trap of this pass, and it is the largest noise source on GitHub.** `DSA ad repository`
+→ **97 repositories and ZERO real**: `DSA` is **Data Structures and Algorithms**, and the EU's
+Digital Services Act cannot be queried by its own acronym at all. Series now: retail 23 (`tenan`),
+enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`, `AtoM`), media 73
+(`Rastaman4e/-1`), **media 74 (`DSA`)** — the first where the collision is with a *teaching* corpus.
+**And the inverse is measured in the same pass: `TTPA` returned 2 raw and 2 real — 100% precision.**
+A four-letter acronym coined by a 2024 regulation has no collision; a three-letter one coined in 2022
+is unusable. **Query the regulation's name, never its initials, unless the initials are four letters
+or more.**
 
 ## 2026-12-04 — pass 73: the media-ownership & state-advertising plane (**a duty binding 27 countries, a format in none of them — and the only complete machine-readable artefact is an unlicensed daily scrape of an "undocumented" regulator API**)
 

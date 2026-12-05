@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7270,3 +7270,63 @@ or state-advertising modules. The EUIPO and Media Pluralism Monitor research est
 enumerated repository-by-repository. `media-ownership.eu` (Euromedia Ownership Monitor) **could not
 be fetched — HTTP 000, as for every non-GitHub host in this session**, so whether it publishes
 machine-readable data is **untested, not refuted**.
+
+## Pass 74 (2026-12-05) — the political-ad observation substrate: **the permissive layer of this plane is entirely built on archives the regulation has just switched off**
+
+All rows verified 2026-12-05 (existence + stars via one concatenated `search/repositories` call,
+**20 of 20 resolved**; licence by reading the file at `HEAD`).
+
+### The substrate — what a political-ad product is actually built on today
+
+| Repo | ★ | Licence (bytes read) | Pushed | Role in the stack |
+|---|---|---|---|---|
+| [`minimaxir/facebook-ad-library-scraper`](https://github.com/minimaxir/facebook-ad-library-scraper) | 147 | **MIT** (1,065 B) | 2019-11-11 | The reference Ad Library API client. **Most-starred repo on the plane and dead for seven years** |
+| [`promisingcoder/MetaAdsCollector`](https://github.com/promisingcoder/MetaAdsCollector) | 123 | **MIT** (1,063 B) | **2026-12-04** | Ad Library collection without an API key, all countries, all ad types. **The live replacement** |
+| [`athm793/meta-ads-scraper`](https://github.com/athm793/meta-ads-scraper) | 74 | **Apache-2.0** (11,337 B, appendix present, grant verbs intact) | 2026-08-01 | Self-hosted research harness: keyword and advertiser sweeps, saved-ad switching |
+| [`alexbyrnes/FCC-Political-Ads`](https://github.com/alexbyrnes/FCC-Political-Ads) | 21 | **CC0-1.0** (6,555 B) | 2017-10-25 | **US FCC political-file data — the only statutory archive on the plane released as an open dataset.** Abandoned 2017 |
+| [`ambanum/political-ads-scraper`](https://github.com/ambanum/political-ads-scraper) | 11 | **EUPL-1.2** (13,777 B) | 2022-04-27 | Explicitly for "exploration and **conservation**" of political-ad archives — the one repo that anticipated the archives disappearing |
+| [`2scraper/facebook-ads-scraper`](https://github.com/2scraper/facebook-ads-scraper) | 9 | **MIT** (1,065 B) | **2026-12-02** | Ad text, media URLs, raw records |
+| [`2scraper/tiktok-ads-scraper`](https://github.com/2scraper/tiktok-ads-scraper) | 9 | **MIT** (1,095 B) | **2026-12-03** | TikTok Ad Library: advertisers, creatives |
+| [`openownership/data-standard`](https://github.com/openownership/data-standard) | 85 | **Apache-2.0 (schema)** / GNU FDL (docs), composite LICENSE 31,729 B | 2026-11-10 | **BODS.** Carried forward from pass 73 — the sponsor/controlling-entity/paying-entity chain TTPA Art. 11 requires is a beneficial-ownership graph, and this is the only permissive schema that models one |
+
+**That is eight repos, of which seven are permissive — the healthiest-looking licence profile of any
+tier measured in this KB. And it is the most fragile.** Every one of the seven consumes a
+**voluntary** platform archive. Meta ended EU political advertising on **2025-10-06** and Google ended
+it and, per one report, **deleted its EU Political Ads Library and roughly seven years of election-ad
+data**. **The substrate is permissive, maintained, well starred, and pointed at an empty room inside
+the EU.**
+
+### The adjacent substrate that does survive — campaign finance, not political ads
+
+| Repo | ★ | Licence (bytes read) | Pushed | Why it is here |
+|---|---|---|---|---|
+| [`caciviclab/disclosure-backend-static`](https://github.com/caciviclab/disclosure-backend-static) | 14 | **NO LICENCE FILE at HEAD** | **2026-12-04** | Powers Open Disclosure California; **68,216 KB of built campaign-finance data, alive yesterday, and unlicensed** |
+| [`palewire/django-calaccess-downloads-website`](https://github.com/palewire/django-calaccess-downloads-website) | 4 | **MIT** (read at HEAD) | 2025-08-03 | Open archive of California campaign-finance and lobbying disclosure — **the model for what a durable statutory-archive mirror looks like** |
+
+**The pattern worth carrying: where the archive is a government filing system, the mirror survives
+and is MIT; where the archive is a platform's voluntary product, the mirror is permissive and
+disposable.** Pass 73 reached the same conclusion from the opposite direction, and this plane makes
+it a rule rather than an observation: **mirror statutory filings, not platform products.**
+
+### Instrument note — a cross-industry claim this fleet was carrying is corrected here
+
+Healthcare 22 recorded: *"TRUNCATED VARIANTS HAVE NO CONSTANT OF THEIR OWN. Only the canonical is
+constant."* **Measured false.** `openownership/bods-dev-handbook` serves **10,173 B**, with
+`grep -c APPENDIX` **0**, terminating at `END OF TERMS AND CONDITIONS` — canonical Apache-2.0 minus
+its **1,184 B** appendix. **That exact byte count now has three independent instances in two
+industries**: financial 22 (`iuriikogan/Audit-Agent`), media 73 (`openownership/visualisation-tool`)
+and media 74. **⇒ Apache-2.0 has at least two reproducible constants — 11,357 B canonical, 10,173 B
+appendix-stripped.** And `athm793/meta-ads-scraper` at **11,337 B** keeps the appendix and the grant
+verbs, so **the canonical carries ±20 B whitespace jitter and is not an exact fingerprint either.**
+**CC0-1.0 = 6,555 B replicates across industries too**, measured here and in healthcare 22.
+Healthcare's governing rule stands: **the byte count narrows the candidate set and never identifies
+the licence.**
+
+### Declared gaps in this tier, not claimed absences
+
+Snapchat's and LinkedIn's ad-library surfaces were **not** enumerated repo-by-repo. The **IAB /
+OpenRTB** estate was **not** searched for political-ad signalling fields. **No repo was executed** —
+all were cloned or listed only — so **no claim is made that any of them still functions against
+Meta's post-October-2025 EU behaviour.** `eur-lex.europa.eu` and
+`political-advertising.ec.europa.eu` both returned **HTTP 000** from this session (GitHub raw returned
+200 in the same loop), so **no primary legal or technical text was read this pass.**

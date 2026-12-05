@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -7416,3 +7416,183 @@ module-by-module. The EUIPO and Media Pluralism Monitor estates not enumerated. 
 and Argentine ownership-disclosure law **not located in primary form**; the State Media Monitor's
 July 2026 LAC report was found but **not read in full** — **required reading for the next media
 pass.**
+
+## Pass 74 (2026-12-05) — the political-advertising transparency & ad-repository plane: **the fleet's law meets a duty that satisfies all four of its preconditions, and gains a fifth that is a date rather than a property**
+
+### 1. The plane, and why it is the decisive test rather than another instance
+
+Pass 73 measured a duty binding 27 member states with **no specified format** (EMFA Art. 6/25) and
+found no supply. The obvious objection to that result is that the format was the missing variable.
+**This plane removes that objection.** The EU's **Transparency and Targeting of Political Advertising
+Regulation (Reg. (EU) 2024/900, "TTPA")** applied from **2025-10-10** (Art. 3 and Art. 5(1) from
+entry into force), and **Commission Implementing Regulation (EU) 2026/818, adopted 2026-04-09**,
+supplies what pass 73's duty lacked: a **common data structure, standardised metadata, standardised
+authentication and a common API**, with a **Commission-built central ingestor**, the European
+Repository for online political advertisements.
+
+Censused in this KB before searching: `TTPA` **0**, `political ad` **0**, `political advertising`
+**4 and all incidental**. One of those four lines called the TTPA repository *"an opportunity, and it
+is time-boxed"* — **written by this KB and never measured until now.**
+
+### 2. ★★★ The central result: all four preconditions hold, and the permissive supply is still zero
+
+Financial 22 registered T133; healthcare 22 restated it as Trend 42. A dated obligation produces
+permissive code only with **(a)** a machine-readable artefact, **(b)** a counterparty obliged to
+ingest it, **(c)** a publicly failable test, and **(d)** an obliged party that is itself a software
+producer. Healthcare found **(d)** failing. **Here all four hold, and (d) holds more strongly than in
+any case the fleet has measured — the obliged parties are Google, Meta and TikTok.**
+
+Measured supply in the **submission** layer: **two repositories, zero stars, zero permissive.**
+`Goseimyr/openTTPA` (**GPL-3.0**, 35,149 B) and `lukashanes/adclare.eu` (**EUPL-1.2**, 13,618 B).
+Both are real — cloned and listed at 102 and 127 files, with the regulation's data model worked
+through in SQL migrations — and **neither implements submission to the repository.**
+
+**⇒ FIFTH PRECONDITION, and it is a date, not a property: the channel must be OPEN.** 2026/818
+*specifies* a common API and **does not publish the API documentation.** The repository has been
+available **for voluntary use only since 2026-10-12**; its annex restricts submission to **onboarded
+users**; **the official deployment date has not been announced**; and the Commission's own guidance
+states the repository obligations become relevant **only from deployment**. **A format that is
+specified but not yet addressable produces no code.**
+
+**This is a falsifiable prediction and it should be checked, not admired.** When the deployment date
+is announced, permissive supply in the submission layer should appear within weeks. **If it does not,
+the fleet's law needs a sixth term rather than a fifth, and the four-precondition version should be
+treated as insufficient rather than incomplete.**
+
+### 3. ★★ The finding with no precedent in this KB: the obligation destroyed the dataset
+
+Meta announced on **2025-07-25** that it would end political, electoral and social-issue advertising
+across the EU, and **enforced it on 2025-10-06 — four days before the regulation applied.** Google
+did the same, ended paid political promotion on YouTube in the EU, and **per one report deleted its
+EU Political Ads Library, holding roughly seven years of election-ad data.** Both called the
+requirements unworkable; Meta said the alternative was changing its ad products in ways that would
+not work for advertisers or users.
+
+**So the voluntary archive was richer than the mandated one, and the mandate is the reason it is
+gone.** Healthcare 22 found an obligation that produced **vendor revenue instead of a commons**. Pass
+73 found one that produced **nothing because it had no format**. **This one produced a net loss of
+public data.** That is a third distinct outcome and the only negative one the fleet has recorded.
+
+**The operational consequence is immediate.** The permissive tier of this plane — `147★`, `123★`,
+`74★`, all MIT or Apache, two of them pushed this week — consumes those voluntary archives. **Inside
+the EU it is pointed at an empty room.**
+
+### 4. ★ The licence boundary runs along the obligation itself — a new axis
+
+Ten repos, one plane, one week, sorted by **which side of the duty they sit on**:
+
+- **Observation** (scraping what platforms publish voluntarily): **MIT 7, Apache-2.0 1, CC0 1,
+  EUPL 1.** Permissive, starred, maintained.
+- **Compliance** (producing what the regulation requires): **GPL-3.0 1, EUPL-1.2 1. Zero permissive,
+  zero stars.**
+
+Previous passes found licence boundaries drawn **organisationally** (healthcare 22: PACIO ships
+tooling Apache-2.0 in `paciowg` and its implementation guides unlicensed in `HL7`),
+**jurisdictionally** (legal 17), **by tier** (legal 19) and **per-file** (legal 20). **This is a new
+axis, and the mechanism is visible rather than inferred: `adclare.eu` chose the EUPL — the European
+Union's own licence — for a tool that exists to satisfy a European Union regulation.** The licence of
+a compliance tool tracks **the jurisdiction of the obligation**, not the preference of the market it
+sells into.
+
+**Consequence for Globant, and it is the inverse of the usual finding in this KB:** the preferred set
+(MIT / Apache-2.0 / BSD) covers **the whole layer that is losing its data source** and **none of the
+layer the regulation is making mandatory.**
+
+### 5. ★ Licence defect #20: Commons Clause — the first deliberate, restrictive one
+
+The **Wesleyan Media Project** CREATIVE estate is **25 repositories** and the richest political-ad
+classification corpus in existence (`entity_linking_2022` at **1,104,210 KB**, `party_classifier` at
+**448,355 KB**). GitHub reports **`NOASSERTION`**. **Read in file: `Commons Clause License Condition
+v1.0` + MIT, 1,930 B.** The MIT grant expressly includes the right to **sell**; the rider removes
+exactly that right, defines "Sell" to include **"fees for hosting or consulting/support services
+related to the Software"**, and states it overrides.
+
+Healthcare 22 catalogued five causes of a non-canonical licence signature — harvest, refolding,
+truncation, BOM, over-completeness — and found four of five benign. **Commons Clause is the sixth
+cause, the second that changes the legal effect, and the only intentional one.** And its API
+signature is `NOASSERTION`: **indistinguishable from a file nobody got round to labelling.**
+**Globant may read, learn from and benchmark against this estate; it may not bill for a product whose
+value derives substantially from it.**
+
+### 6. Regions: the same instrument class produces opposite effects, and Brazil is the control
+
+**The EU regulated the transaction; Brazil regulated the archive.** TSE **Resolution 23.755/2026**
+obliges platforms to **identify advertisers, maintain public ad libraries, provide complaint channels
+and disclose AI-generated promoted content**, and to notify the TSE presidency of extraordinary
+risks to electoral integrity **within three days**. Platforms had until **2026-08-16** to file action
+plans; electoral propaganda opened **2026-08-16** and the first round was **2026-10-04**. The TSE
+reports electoral-disinformation alerts **down 86% against 2022**.
+
+**⇒ The rule, and it is the most transferable thing this pass produced: a transparency obligation
+that regulates the ARCHIVE creates data; one that regulates the TRANSACTION can destroy it.** The EU
+restricted who may sponsor and how ads may be targeted, and the archives were withdrawn. Brazil
+required the archives to exist, and they exist.
+
+**India adds a third shape — ex ante.** The ECI's **2026-03-20** directive for the Assam, Kerala,
+Puducherry, Tamil Nadu and West Bengal assembly polls requires **MCMC pre-certification of political
+advertisements on electronic *and* social media before publication**, and candidates must declare
+their authentic social-media accounts in their nomination papers. **This is the only one of the three
+regimes that produces a per-ad artefact *before* publication** — and therefore the only one where
+the compliance artefact is a gate rather than a record.
+
+### 7. Measurement: one trap that is the largest on GitHub, and its exact inverse
+
+`DSA ad repository` → **97 repositories, ZERO real.** `DSA` is **Data Structures and Algorithms**;
+**the EU's Digital Services Act cannot be queried by its own acronym.** Series: retail 23 (`tenan`),
+enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`, `AtoM`), media 73
+(`Rastaman4e/-1`), **media 74 (`DSA`)** — the first where the collision is with a *teaching* corpus,
+which is the largest body of noise on the platform.
+
+**And the inverse was measured in the same pass:** `TTPA` returned **2 raw, 2 real — 100%
+precision.** **A four-letter acronym coined by a 2024 regulation has no collision; a three-letter one
+coined in 2022 is unusable.** Pass 73's lesson stands beside it: the plane's formal vocabulary is a
+poor query, but **its acronym is either perfect or worthless, and the length predicts which.**
+
+### 8. Instrument calibrations — one of them overturns a claim this fleet was carrying
+
+1. **★ Apache-2.0 has a second constant, and healthcare 22 was wrong to deny it.** That pass
+   concluded *"truncated variants have no constant of their own."* **10,173 B**, with
+   `grep -c APPENDIX` **0**, ending at `END OF TERMS AND CONDITIONS`, is canonical minus the
+   **1,184 B** appendix, and now has **three independent instances across two industries**: financial
+   22 (`iuriikogan/Audit-Agent`), media 73 (`openownership/visualisation-tool`), media 74
+   (`openownership/bods-dev-handbook`). **Quote both: 11,357 B canonical, 10,173 B
+   appendix-stripped.**
+2. **The canonical is not exact either.** `athm793/meta-ads-scraper` = **11,337 B** with the appendix
+   present and the grant verbs intact — genuine Apache 20 B under canonical. **±20 B whitespace
+   jitter.**
+3. **CC0-1.0 = 6,555 B replicates across industries** — measured here on
+   `alexbyrnes/FCC-Political-Ads` and identically in healthcare 22.
+4. **The concatenated `repo:owner/name` substitute works and should be the default.**
+   **20 of 20 resolved in one call**, with stars, pushed dates and sizes. `gh api repos/{owner}/{repo}`
+   remains blocked for out-of-scope repos; **this pass did not spend a single call rediscovering
+   that.**
+5. **Healthcare's governing rule survives all of the above and is the one to keep: the byte count
+   narrows the candidate set and never identifies the licence. Read the first line and look for the
+   grant verbs.** Commons Clause (#5 above) is exactly why — 1,930 B looks like a long MIT.
+6. **Clone and list before tabling.** Both compliance repos had promising labels *and* survived the
+   check (102 and 127 real files). Healthcare 22's `corpus-ltc` lesson was applied and, this time,
+   returned a positive.
+
+### 9. Source grade for this pass — stated because it limits every figure above
+
+**`eur-lex.europa.eu` returned HTTP 000 and `political-advertising.ec.europa.eu` returned HTTP 000**,
+while `raw.githubusercontent.com` returned **200** in the same loop. **This is the fourteenth
+consecutive fleet pass without a primary instrument**, and legal 25 settled that the cause is the
+network configuration, so **no calls were spent re-testing.**
+
+**Honest consequence: every regulatory figure in pass 74 is a search result with a named source, not
+a byte-read** — Reg. (EU) 2024/900 and its 2025-10-10 application, Implementing Reg. (EU) 2026/818 of
+2026-04-09 and its four technical arrangements, the repository's 2026-10-12 voluntary availability
+and onboarded-user restriction, Sweden's Law (2025:1408) of 2026-01-01, Hungary's missing designated
+authority, Google's 2026-04-01 API enforcement, India's ECI directive of 2026-03-20, Australia's
+Commonwealth Electoral Act 1918 authorisation regime, Brazil's TSE Resolution 23.755/2026 and its
+86% figure, and Mexico's unapproved reform. **All repo facts, star counts, sizes, licence bytes and
+file listings are first-hand.**
+
+**Deliberately not propagated:** the **2026-04-10** date for repository provisions that this KB
+already carries in `intel/market.md` (a secondary source attributes it to an implementing-act
+deadline; **the adopted implementing regulation is dated 2026-04-09 and the repository opened
+2026-10-12**, so the existing line is **unverified and probably conflates two different things** —
+flagged, not edited, because no primary text could be read); any claim that Mexico's electoral
+reform is **in force** (La Jornada reported in May 2026 that Congress did not approve it); and any
+count of EU member states that have designated a competent authority, which no source enumerated.

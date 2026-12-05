@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2312,6 +2312,54 @@ public. **Do not pitch an "Art. 6 equivalent" here; there is none.**
 tooling around it at all** — a notable asymmetry with EMEA, where the *least* structured regime
 (Germany's undocumented API) attracted the plane's most substantial artefact. **Structure does not
 attract open supply; accessible data does.**
+### Pass 74 (2026-12-05) — the political-advertising transparency layer in North America
+
+**The regime: state law, because the federal rule was never adopted.** The FCC's 2024 proposal to
+require disclosure of AI-generated content in broadcast political ads (dockets **MB 24-211** and
+**CG 23-362**) **was not adopted**, and no federal AI political-ad disclaimer statute has passed. The
+binding federal AI rule on this plane is about **calls, not ads**: the FCC ruled in **February 2024**
+that AI-generated voices are "artificial" voices under the TCPA, so AI voice calls to mobiles need
+prior express consent. A pending Club for Growth request would carve out non-commercial political
+calls using artificial or AI-generated speech.
+
+**Where the duty actually lives.** At least **31 states** regulate AI in political advertising and
+**only about half require disclosure** — a figure this KB already carries from pass 25, now placed on
+its own plane. The structural collision also carries forward and sharpens: federal **reasonable-access**
+rules mean a station **cannot censor a federal candidate's ad**, so a state law prescribing
+disclosure wording collides with federal law on the same spot. **H.R.9922, the AI Transparency in
+Elections Act of 2026, is listed by one compliance guide and has not passed.**
+
+**Supply: the most structured archive on the plane, and it is abandoned.**
+[`alexbyrnes/FCC-Political-Ads`](https://github.com/alexbyrnes/FCC-Political-Ads) (**CC0-1.0**,
+6,555 B, 21★, 34,506 KB) is the only *statutory* political-ad archive anywhere released as an open
+dataset — and it has been dead since **2017-10-25**. The FCC political file is a legal filing
+obligation with a public interface, and **nothing current is built on it.**
+
+**The adjacent layer that is alive is campaign finance, not political ads:**
+[`caciviclab/disclosure-backend-static`](https://github.com/caciviclab/disclosure-backend-static)
+(**no licence file at HEAD**, 14★, 68,216 KB, pushed **2026-12-04**) and
+[`palewire/django-calaccess-downloads-website`](https://github.com/palewire/django-calaccess-downloads-website)
+(**MIT**, 4★). **The permissive, durable, maintained mirrors in North America are of government
+filing systems — not of platform products.**
+
+**Opportunities, in order of defensibility.**
+1. **★ Revive the FCC political-file mirror.** A CC0 dataset, a statutory source that cannot withdraw
+   it, and a seven-year gap. **This is the only place on the plane where the data supply is legally
+   guaranteed** — the opposite of the EU position below. Sell station-level and market-level
+   benchmarking over it.
+2. **The 50-state disclosure matrix as a product, not a memo.** Half of 31 states require disclosure
+   and the wording differs; the logic cannot live in the creative because of reasonable access, so it
+   must live in **booking and traffic** — which this KB already mapped at pass 25. Wire it to the
+   traffic layer, not the edit bay.
+3. **Do not sell AI-detection here.** The duty is to **disclose**, and the FCC rule that actually
+   binds is about calls. Detection is a research product; disclosure is a workflow product.
+
+**Declared gaps:** **Canada was not measured on this plane** beyond noting that
+[`globeandmail/facebook-political-ads`](https://github.com/globeandmail/facebook-political-ads)
+(MIT, 1,080 B) is a Canadian newsroom artefact; **Elections Canada's regime was not searched.**
+**Mexico is placed under LATAM** in this file. No state statute was read in primary form —
+`docs.fcc.gov` has not resolved from this session for fourteen consecutive fleet passes.
+
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -4881,6 +4929,64 @@ compromise text into the applicable regulation is unresolved**, and the whole "n
 finding rests on secondary commentary plus the measured absence of any schema in practice. It is
 consistent across every source reached, but **verify against the Official Journal before putting it in
 a client proposal.**
+### Pass 74 (2026-12-05) — the political-advertising transparency layer in EMEA
+
+**EMEA has the best-specified duty on this plane and the least data to show for it.** Regulation (EU)
+**2024/900** (TTPA) applied from **2025-10-10** (Art. 3 and Art. 5(1) from entry into force).
+**Commission Implementing Regulation (EU) 2026/818, adopted 2026-04-09**, prescribes a **common data
+structure, standardised metadata, standardised authentication and a common API** for the **European
+Repository for online political advertisements**, whose annex restricts submission to **onboarded
+users**. The repository has been available **for voluntary use since 2026-10-12**; **the official
+deployment date has not been announced**, and the Commission's guidance states the repository
+obligations become relevant only from deployment. An industry analysis notes **the API documentation
+is not yet published.**
+
+**National implementation is uneven, and the gap is named.** Early movers reported: **Sweden, Finland,
+Lithuania, Estonia**. **Sweden's Law (2025:1408) entered into force 2026-01-01**, with supervision
+split between the **Swedish Media Authority** and the data-protection authority **IMY**. **Hungary is
+the hole:** a **January 2026** freedom-of-information response from its Ministry of Justice confirmed
+**no authority has been designated to enforce the TTPA and the required sanctioning rules have not
+been adopted** — with Hungarian elections in 2026 as the test case. **No source enumerated how many
+member states have designated a competent authority**, so the count is unknown, not small.
+
+**★ The market event, and it is the most important fact on this plane.** Meta announced on
+**2025-07-25** that it would end political, electoral and social-issue advertising across the EU and
+**enforced it on 2025-10-06, four days before the regulation applied**. Google did the same, ended
+paid political promotion on YouTube in the EU, and **per one report deleted its EU Political Ads
+Library, holding roughly seven years of election-ad data**. Both called the requirements unworkable.
+**Google additionally moved to API-level enforcement on 2026-04-01**, blocking campaign-management
+calls for ad accounts with undeclared EU political campaigns. **The duty removed the dataset it
+existed to create.**
+
+**Supply: all of the plane's compliance code is here, and none of it is permissive.**
+[`lukashanes/adclare.eu`](https://github.com/lukashanes/adclare.eu) (**EUPL-1.2**, 13,618 B, 127
+files, pushed **2026-12-01**) and
+[`Goseimyr/openTTPA`](https://github.com/Goseimyr/openTTPA) (**GPL-3.0**, 35,149 B, 102 files).
+**Zero stars each, and neither implements submission** — because there is nothing addressable to
+submit to. The German practitioner guidance (BVDW) exists but is not code.
+
+**Opportunities, in order of defensibility.**
+1. **★ Build the record model now, the submission adapter later.** This is the time-boxed revenue on
+   the plane and **the window is still open**: when the deployment date is announced, whoever already
+   holds a conformant record model ships the adapter in days. Keep submission a thin seam (Pattern
+   195).
+2. **★ Sell the sponsor chain, not the ad.** TTPA wants sponsor, **controlling entity and paying
+   entity** — a beneficial-ownership graph. **BODS** (`openownership/data-standard`, Apache-2.0)
+   models exactly that, and this is now the **second** EU regulation pass 73's Pattern 188 asset
+   serves. Highest leverage per hour on the plane.
+3. **Hungary and the late member states are an integration market, not a compliance market.** Where
+   no authority is designated and no sanctions exist, the client's exposure is reputational and
+   cross-border; sell the record and the evidence, not a filing pipeline.
+4. **⛔ Do not sell EU political-ad intelligence built on platform archives.** The two largest are
+   withdrawn and one is reportedly deleted. Any proposal framed as "we will gather the EU political
+   ad data" is selling a dataset that no longer exists.
+
+**Declared gaps:** **no primary text was read** — `eur-lex.europa.eu` and
+`political-advertising.ec.europa.eu` both returned **HTTP 000** from this session while GitHub raw
+returned 200 in the same loop. The **Middle East and Africa were not measured at all** on this plane,
+and **no Arabic-language query was run**. Whether any member state publishes a national ad repository
+with a machine-readable interface was **not established**.
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -7378,6 +7484,62 @@ Globant prefers exists on this plane exactly once, and it is attached to the sma
 **were not reached** on this plane. Their absence here is **uninvestigated, not demonstrated**. No
 APAC state-advertising disclosure duty was searched for specifically beyond the ownership instruments
 above.
+### Pass 74 (2026-12-05) — the political-advertising transparency layer in APAC
+
+**APAC runs the only *ex ante* regime on this plane, and it is India's.** The Election Commission of
+India's directive of **2026-03-20**, for the **Assam, Kerala, Puducherry, Tamil Nadu and West Bengal**
+assembly polls, requires any registered party, organisation or contesting candidate to obtain
+**pre-certification from a Media Certification and Monitoring Committee (MCMC) before publishing a
+political advertisement on electronic media, including social media.** Candidates apply to
+district-level committees; recognised parties headquartered in a state or union territory apply to
+state-level MCMCs. Candidates must additionally **declare their authentic social-media accounts in
+their nomination papers.** Google's ad policy separately requires **a valid ECI pre-certificate for
+each India election ad**, plus disclosure of synthetic or altered content. One compliance guide notes
+this is applied through **per-election ECI directions rather than a standing statute**, and was
+reiterated on 2026-03-20.
+
+**⇒ This is the only one of the plane's three regime shapes where the compliance artefact is a GATE
+rather than a RECORD.** The EU and Brazil both ask what an ad *was*, after the fact. India asks for
+permission *before* — which means the artefact has a decision, an issuing authority, a reference
+number and an expiry, and it must exist **before** the media buy. **That is a workflow product with a
+hard SLA, and it is the most clearly billable shape on the whole plane.**
+
+**Australia.** The **Commonwealth Electoral Act 1918** requires certain electoral communications,
+including **paid online electoral advertising**, to carry an authorisation identifying the
+responsible person or entity with required address details — a regime in place since **March 2018**.
+⚠️ **Single secondary source; not verified against the Act or AEC guidance.**
+
+**Supply: effectively nil, and measured.** No repository anywhere implements MCMC pre-certification
+workflow. The only Australian artefact located is
+[`Jevi-Waugh/campaign-intelligence-au-ads`](https://github.com/Jevi-Waugh/campaign-intelligence-au-ads)
+(**no licence**, pushed 2026-05-22), a big-data ML analysis of Australian political Facebook ads —
+**analysis, not compliance**. `sidgaikwad07/Analysis-of-Facebook-Ad-API-using-PySpark` (**no
+licence**, 2024) covers Australian-targeted ads. **The region with the strictest ex ante duty on
+earth has no open tooling for it at all.**
+
+**Opportunities, in order of defensibility.**
+1. **★ The MCMC pre-certification workflow is the single most under-served artefact on this plane.**
+   Per-ad application, committee routing (district vs state), certificate issuance, expiry, and
+   attachment of the certificate ID to every downstream media buy and to Google's ad-account
+   declaration. **No open implementation exists; the duty recurs every election cycle; and the
+   deadline is externally imposed.** Build it as a gate service in front of the client's traffic
+   system, reusing `adclare.eu`'s audit-log pattern (Pattern 192) and nothing else from EMEA — **the
+   data model is different because the artefact is a permission, not a disclosure.**
+2. **Synthetic-content declaration is a platform-policy duty, not a statute, in India.** Google
+   requires it; the ECI directive is about certification. Sell it as part of the gate, using the
+   C2PA depth this KB already holds, and **do not sell detection.**
+3. **Australia is an authorisation-string problem**, not a database one: the deliverable is correct
+   authorisation text on every paid placement, which belongs in the ad-serving template.
+
+**Declared gaps, explicitly, so silence is not read as coverage.** **Japan and South Korea returned
+nothing relevant** on this plane and are **uninvestigated, not demonstrated** — a targeted search for
+each is required. **Indonesia, the Philippines, Thailand, Vietnam, Malaysia, Singapore, Taiwan, Hong
+Kong and New Zealand were not reached.** No primary text was read for India or Australia; the ECI
+directive is evidenced by **Indian press reporting only**, and the Commonwealth Electoral Act point
+rests on **one secondary source**. **No Chinese-, Japanese- or Korean-language query was run this
+pass** — which is the exact gap healthcare 22 found to be decisive in APAC, and it is left open here
+deliberately rather than quietly.
+
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -9913,6 +10075,69 @@ America and the Caribbean in 2026" (July 2026) was located but not read** — **
 the next media pass**, and the most likely source of the regional baseline this pass could not
 establish. `rsf.org` returned **HTTP 000** from this network, so RSF material is cited **via search
 results only, not from the source pages.**
+### Pass 74 (2026-12-05) — the political-advertising transparency layer in LATAM
+
+**★ Brazil holds the strongest instrument on this plane anywhere in the world, and it is the inverse
+of the EU's.** TSE **Resolution 23.755/2026** obliges digital platforms and social networks to
+**identify advertisers, maintain public ad libraries, provide complaint channels, and disclose
+whether promoted content was created with AI**, and to notify the TSE presidency of **extraordinary
+risks to electoral integrity within three days**. Platforms had until **2026-08-16** to submit action
+plans against disinformation and malicious AI use. The resolution also **forbids platforms from
+ranking, recommending or favouring candidates, or expressing political opinions.** Electoral
+propaganda — street and digital — opened **2026-08-16**; the first round was **2026-10-04**. The TSE
+reports electoral-disinformation alerts **down 86% against the 2022 general election**, attributing
+it to early-intervention protocols and platform cooperation.
+
+**⇒ The controlled comparison this plane produced, and it is the most transferable finding of the
+pass: the EU regulated the TRANSACTION and the archives were withdrawn; Brazil regulated the ARCHIVE
+and the archives exist.** Same instrument class, opposite data outcome. **A transparency duty that
+compels the archive creates a data business; one that restricts the transaction can destroy it.**
+
+**Mexico: proposals, not law — and this KB should not carry it as law.** The INE delivered a reform
+proposal in **January 2026** seeking a *"Fiscalización de servicios y propaganda digital"* chapter in
+the LEGIPE, so that its Technical Oversight Unit could audit digital propaganda, service contracting
+and **political-electoral segmentation**, plus coverage of influencers and crypto-asset financing.
+The proposal would also require platform operators to **maintain an office in national territory** to
+receive electoral-authority requests, and revived the idea of the **Agencia de Transformación Digital**
+blocking non-compliant platforms. President Sheinbaum's **February 2026** initiative would empower
+the INE to order **immediate suspension** of unlawful digital propaganda, ban bots in campaigns and
+set AI rules. **⚠️ La Jornada reported in May 2026 that Congress did not approve the initiative**, so
+**treat all of the above as proposal, not obligation.** In July 2026 an INE councillor said the
+Institute is still *considering promoting* legislation on AI, platforms and digital communication.
+
+**Supply: zero live artefacts, and measured.** `publicidad electoral` returns **two repositories and
+both are dead** — [`Celestegau/PubliElectoral-Mobile-App`](https://github.com/Celestegau/PubliElectoral-Mobile-App)
+(**GPL-3.0**, 2021-06-22, a mobile electoral-advertising collection app) and
+[`alexisrb/pymex`](https://github.com/alexisrb/pymex) (**no licence**, 2023-09-07). **No Latin
+American electoral authority publishes code on this plane**, and the regional open supply is student
+prototypes — the same shape healthcare 22 recorded for its own LATAM layer.
+
+**Opportunities, in order of defensibility.**
+1. **★ Build the public-ad-library serving side for Brazil (Pattern 194).** The obligation is **in
+   force**, the artefact is **public**, the open supply is **nil**, and the deliverable is a system
+   platforms and large advertisers must operate. Invert `MetaAdsCollector`'s record model (MIT) into
+   a serving schema, identify advertisers through **BODS**, and reuse
+   [`openownership/indonesia-bods-mapping`](https://github.com/openownership/indonesia-bods-mapping)
+   (**MIT**) as the worked precedent for mapping a national API onto BODS from a Global South
+   jurisdiction.
+2. **The three-day risk notification is an operations product**, not a data product: duty roster,
+   evidence capture, audit trail. `adclare.eu`'s `protect_audit_logs` migration is the pattern to
+   copy; the rest of that EMEA stack does not transfer.
+3. **Mexico is a readiness engagement, not a compliance one.** With the reform unapproved, sell the
+   **segmentation audit trail** the INE proposal asks for — it is the one requirement that is
+   expensive to retrofit and cheap to design in now — and price it as optionality, not compliance.
+4. **⛔ Do not quote the EU playbook in LATAM.** The EMEA recipe is built around a central regulator
+   repository. Brazil's duty puts the library **on the platform**, and Mexico has no duty at all yet.
+
+**Declared gaps, explicitly, so silence is not read as coverage.** **Argentina, Chile, Colombia,
+Peru, Uruguay, Paraguay, Ecuador, Bolivia, Venezuela, Central America and the Caribbean were not
+reached** on this plane. **No primary legal text was read for any LATAM country** — TSE Resolution
+23.755/2026 and the Mexican initiatives are evidenced by **press reporting and one policy analysis
+only**. The **State Media Monitor's "State and Public Media in Latin America and the Caribbean in
+2026" (July 2026) remains located-but-unread for a second consecutive media pass** — pass 73 named it
+required reading, this pass did not open it either, and it is **still the most likely source of the
+regional baseline neither pass could establish.**
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -14315,3 +14540,70 @@ analyst.
 17,894 JSON files, updated daily — is available at **zero cost** and **zero licence**. **Any pricing
 conversation that frames this plane as "we will gather the data" is competing with free. The billable
 objects are the schema, the obligated-party index, and the rights.**
+
+## Market size — pass 74 addendum (2026-12-05): political-advertising compliance is **not sized at all**, and the one hard number on the plane is a withdrawal
+
+### ⛔ The refusal first
+
+**There is no market figure for political-advertising transparency compliance tooling**, and this
+pass will not manufacture one. No aggregator figure was located for TTPA compliance software, ad-
+repository submission tooling, or electoral-advertising certification workflow — **globally or in any
+region.** The adjacent categories that *are* sized (political advertising **spend**, ad-tech
+compliance, brand-safety verification) measure something else entirely: **spend is the thing being
+disclosed, not the cost of disclosing it**, and substituting one for the other overstates the
+addressable market by an unknown and probably large factor.
+
+**This is the fourth consecutive media pass to refuse a headline number** (passes 71, 72, 73, 74),
+and the reason is the same each time: **regulatory-compliance sub-segments are too new to have been
+sized, and the analysts who size them have not yet defined the category.**
+
+### What can be stood behind instead — the countable units
+
+Every one of these is countable by the client and published by no analyst:
+
+- **Obliged sponsors × member states with a designated authority × election cycles per year.** For
+  EMEA, the second factor is **unknown** — early movers are reported as Sweden, Finland, Lithuania
+  and Estonia, and **no source enumerates the total.** Hungary is confirmed at zero.
+- **Advertisements per campaign × required record fields.** TTPA's field list is enumerable from the
+  regulation: sponsor, controlling entity, paying entity, amounts, publication period, funding,
+  calculation method, targeting/delivery, consent withdrawal, complaint channel.
+- **For India: pre-certification applications per candidate per cycle × committee tier.** This is the
+  cleanest unit on the plane because **each application is a discrete artefact with an issuing
+  authority**, and the 2026-03-20 ECI directive covers five named states.
+- **For Brazil: platforms in scope × action-plan cycles.** The 2026-08-16 filing deadline gives a
+  countable, dated population.
+
+### ★ The one hard number on this plane, and it is negative
+
+**Roughly seven years of EU election-ad data**, per one report, was **deleted** when Google ended EU
+political advertising and removed its EU Political Ads Library; Meta ended EU political, electoral
+and social-issue ads on **2025-10-06**, four days before the regulation applied on **2025-10-10**.
+
+**Read it as a price signal, because that is what it is.** The two richest datasets on the plane were
+**free** and are now **gone**. Pass 73 found Germany's complete ownership graph available at zero cost
+and concluded that any pricing conversation framed as "we will gather the data" competes with free.
+**This plane is worse than free: it competes with absent.** The billable objects are the **record
+model**, the **submission adapter timed to the repository's deployment announcement**, the
+**sponsor-chain graph**, and — in Brazil and India — **the obligation workflow itself.** None of
+those is a dataset, and that is precisely why they are billable.
+
+### 📋 Gap register — pass 74
+
+| Gap | Status |
+|---|---|
+| Market size for compliance tooling, any region | **Refused — no figure exists** |
+| EU member states with a designated TTPA authority | **Unknown; not enumerated by any source** |
+| European Repository official deployment date | **Not announced** |
+| European Repository API documentation | **Not published** (per industry analysis) |
+| The `2026-04-10` repository date already in this file | **Unverified; likely conflates the implementing-act deadline with the 2026-04-09 adoption and the 2026-10-12 opening. Flagged, not edited** |
+| Japan, South Korea on this plane | **Searched, nothing relevant returned — uninvestigated, not refuted** |
+| Indonesia, Philippines, Thailand, Vietnam, Malaysia, Singapore, Taiwan, Hong Kong, New Zealand | **Not reached** |
+| Canada (Elections Canada regime) | **Not searched** |
+| Middle East and Africa | **Not measured; no Arabic query run** |
+| Argentina, Chile, Colombia, Peru, Uruguay, Paraguay, Ecuador, Bolivia, Venezuela, Central America, Caribbean | **Not reached** |
+| Mexico's electoral reform status | **Reported unapproved (La Jornada, May 2026) — carried as proposal, not law** |
+| Primary legal text, any jurisdiction | **None read. `eur-lex.europa.eu` and `political-advertising.ec.europa.eu` both HTTP 000; GitHub raw 200 in the same loop. Fourteenth consecutive fleet pass without a primary instrument** |
+| State Media Monitor LAC report (July 2026) | **Located, unread for the second consecutive media pass — still required reading** |
+| Snapchat / LinkedIn ad-library surfaces; IAB/OpenRTB political signalling | **Not enumerated** |
+| Apache OFBiz / Dolibarr / Frappe-ERPNext electoral modules | **Not searched module-by-module; third consecutive media pass to declare it** |
+| Whether any of the ten observation repos still works against Meta's post-Oct-2025 EU behaviour | **Not tested — none executed** |

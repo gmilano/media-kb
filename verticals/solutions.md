@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3860,3 +3860,60 @@ artefact is an HTML page. **Across the EU's national and subnational authorities
 thousands of HTML pages with no common structure and no directory — and that, precisely, is why
 there is no platform, no aggregator, and no open-source tool: there is nothing with a format to
 build against.**
+
+## The political-advertising compliance platform tier — added 2026-12-05 (pass 74)
+
+**The "Odoo question" for this plane — what can a client self-host and customise? — has an answer
+this time, and it is a new failure mode for this file.** Pass 71 found the entry level occupied by a
+gated spec; pass 72 found the code all on the register side; pass 73 found the entry level held by no
+one because the duty had no format. **Here the entry level exists, is genuinely good, and is
+*younger than the obligation it serves* — the two candidate platforms were pushed in June and
+December 2026, and neither is permissively licensed.**
+
+| Platform | Repo | Licence (bytes read) | Pushed | Self-hostable? | What you get |
+|---|---|---|---|---|---|
+| **Adclare** | [`lukashanes/adclare.eu`](https://github.com/lukashanes/adclare.eu) | **EUPL-1.2** (13,618 B) | **2026-12-01** | Yes, explicitly ("open source, self-hosted") | **127 files.** Per-advert controlled record; required TTPA data; file attachments; **QR labels**; transparency notices; **audit log with a dedicated `protect_audit_logs` migration**; hashed invitation tokens; candidate/campaign/admin layers; **i18n via `src/app/[locale]`**; DPA and subprocessor pages; Turnstile; `SECURITY.md`; `GOVERNANCE.md` naming an official release model and stating forks are not official releases |
+| **OpenTTPA** | [`Goseimyr/openTTPA`](https://github.com/Goseimyr/openTTPA) | **GPL-3.0** (35,149 B) | 2026-06-03 | Yes (Next.js / Vercel / Supabase) | **102 files.** Org + campaign model; the full TTPA metadata form including **funding, calculation method, connection to a political process, targeting/delivery, consent withdrawal and reporting channel**; public transparency page at `/t/[slug]`; **QR endpoint at `/api/qr/[slug]`**; Supabase Auth with email verification and RLS migrations |
+
+### Read the licences before the features, because here they decide the engagement
+
+**Neither platform is in Globant's preferred set, and the two licences fail differently:**
+
+- **EUPL-1.2 (Adclare)** is a copyleft licence with an explicit compatibility list (GPL, AGPL, EPL,
+  MPL and others) and — uniquely among copyleft licences — **a network-use trigger**: making the work
+  available as a service counts as distribution. **For a SaaS compliance product this is the strict
+  case, not the lenient one.** Adclare's own `GOVERNANCE.md` reinforces it by declaring that forks
+  may publish builds but they are not official releases.
+- **GPL-3.0 (OpenTTPA)** has no network trigger, so **a hosted service built on it does not by itself
+  oblige source release** — but any modified *distributed* build does.
+
+**⇒ The honest recommendation, and it inverts the usual advice in this file.** For a client who wants
+a **self-hosted, self-operated** TTPA record system, **recommend Adclare and comply with the EUPL** —
+it is the better-built of the two and the licence cost is the client's, not Globant's. For a client
+who wants Globant to **run** the service, **neither is a safe base**: EUPL's network trigger reaches
+the hosted case, and building on GPL-3.0 to run a managed service invites the same argument. **The
+billable object on this plane is not the platform. It is the record model, the obliged-party index
+and the integration into the client's existing ad stack.**
+
+### The platform that the regulation actually requires, and nobody can build against yet
+
+The counterpart to these two is the **European Repository for online political advertisements**,
+built by the Commission. **Commission Implementing Regulation (EU) 2026/818, adopted 2026-04-09**,
+prescribes a **common data structure, standardised metadata, standardised authentication and a common
+API**, and its annex provides that **only onboarded users may submit**. The repository has been
+available **for voluntary use since 2026-10-12**; **the official deployment date has not been
+announced**, and the repository obligations attach only from deployment. An industry analysis notes
+that **the regulation does not yet publish the actual API documentation.**
+
+**So the plane has a mandated central platform with a specified interface that cannot be coded
+against.** That is why the two repos above implement **notices and QR codes** — the parts of TTPA
+that are addressable today — and **neither implements submission.** There is nothing to submit to.
+
+### ⛔ What does not exist on this plane, stated explicitly
+
+There is **no** Odoo-equivalent: no mature, permissive, self-hostable political-ad compliance
+platform, and **no module for one in any general platform.** **Apache OFBiz, Dolibarr and the
+Frappe/ERPNext ecosystem were not searched module-by-module for political-ad or electoral-compliance
+modules** — that is an uninvestigated gap, not a demonstrated absence, and it is the third
+consecutive media pass to declare it. `Superdesk` (Sourcefabric) remains the leading open newsroom
+platform but **its licence was not read this pass and it has no political-ad compliance surface.**

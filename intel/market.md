@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2413,6 +2413,67 @@ only bridge between the plane's forensic tool and its only maintained analysis s
 been dead since 2023-06-15.** Adopting and maintaining ~that one small repo is the cheapest piece of
 genuine goodwill available on this plane. **Do not pitch a spyware-detection product here without
 first reading Pattern 197 on MVT License 1.1 and the unlicensed indicator feed.**
+
+### Pass 76 (2026-12-06) — the journalist legal-protection layer (anti-SLAPP, UPEPA, shield laws, the PRESS Act) in North America
+
+**This is the region pass 75 declared it had failed to measure, and it is the core of this pass.** The
+regional fact that determines the deliverable: **the United States protects journalists through
+procedure, state by state, and the procedure has never been automated.**
+
+**What was measured, with sources named.** A Wyoming Legislative Service Office interim-committee memo
+dated **April 2026** states that **39 states have enacted anti-SLAPP laws**. The Reporters Committee
+for Freedom of the Press counts **17 states** with a version of the **Uniform Public Expression
+Protection Act (UPEPA)** as of **July 2026**, with **Missouri** the seventeenth — signed by Governor
+Mike Kehoe and applying to civil actions filed on or after **2026-08-28**. **South Dakota** was
+sixteenth (**March 2026**, effective **2026-07-01**); **Michigan**'s version took effect
+**2026-03-24**. Earlier adopters named across sources include Washington (first), Kentucky, Hawaii,
+Utah (fourth, signed March 2023), Minnesota (2024), Maine (effective 2025-01-01), Ohio (tenth),
+Pennsylvania (signed July 2024) and Iowa (twelfth).
+
+⚠️ **TWO COUNTS THAT DO NOT RECONCILE, AND I RECORD THE CONFLICT RATHER THAN AVERAGING IT.** The
+Institute for Free Speech counts Michigan as the **39th state with an anti-SLAPP law**, while the
+RCFP's UPEPA series puts **South Dakota at sixteen** and Missouri at seventeen. **The two series count
+different things** — all anti-SLAPP statutes versus UPEPA versions specifically — and they cannot be
+reconciled from secondary sources. ⚠️ **NO PRIMARY ENACTMENT MAP WAS READ: both `rcfp.org` and
+`uniformlaws.org` FAIL TO RESOLVE ON THIS NETWORK** (the same failure mode as `eur-lex.europa.eu`,
+which legal 25 settled is this network and not the sites). **Every figure above is a named secondary
+source. Do not assert a single authoritative state count.**
+
+**The federal layer is absent and the sources agree on that much.** A **CRS Legal Sidebar dated
+2026-08-17** states that **Congress has not passed a federal shield law** and that federal courts
+recognise only a **qualified** reporter's privilege, in some circuits. The **PRESS Act** passed the
+House without objection under suspension of the rules in 2024 and **died with the 118th Congress on
+2025-01-03**. ⚠️ **Its reintroduction status in the 119th is UNRESOLVED across sources** — one says it
+has not been reintroduced, another describes narrower 2026 legislation containing neither of its two
+major provisions. **DO NOT ASSERT A CURRENT BILL NUMBER OR STATUS.** Separately, reporting indicates
+the DOJ **withdrew subpoenas in June and July 2026** after challenges by news organisations.
+
+**The supply measurement, which is the finding.** `UPEPA` **0 repositories**. `special motion to
+dismiss` **0**. `shield law journalist` **0**. `legal threat tracker journalism` **0**. `anti-SLAPP`
+**1** worldwide, and it is Thai and dead. **Against a substrate that is MIT-licensed, maintained and
+enormous:** `jhpyle/docassemble` (1,021★, pushed 2026-12-04) and
+`SuffolkLITLab/docassemble-AssemblyLine` (75★, pushed 2026-12-05) exist to turn a court form into a
+guided application, and their ecosystem is **1,483 repositories** containing **zero** anti-SLAPP or
+defamation interviews.
+
+**Opportunity — North America.** Two, and they are not equally sellable.
+
+1. **The UPEPA special-motion interview (Pattern 200).** Seventeen states share one statutory text, so
+   it is built once and reused seventeen times — the first time the "too bespoke to automate"
+   objection is empirically false. Fully permissive stack (docassemble MIT + AssemblyLine MIT +
+   ALKiln MIT + eyecite BSD-2-Clause). **Buyer: a legal-aid clinic, law-school lab, bar foundation or
+   press-freedom organisation — never a litigation defence practice**, for the reason below.
+   ⚠️ **Validate a named maintaining sponsor before building: every precondition has been met for
+   years and nobody has built it, so treat the absence as a demand signal.**
+2. **The claimant-side threat register (Pattern 201).** Join against `courtlistener` (AGPL-3.0,
+   1,082★) rather than re-scraping; acquire with `juriscraper` (BSD-2-Clause, 671★); use the US Press
+   Freedom Tracker taxonomy (AGPL-3.0) as the incident reference. **This is the one with a buyer.**
+
+★ **THE REGIONAL RULE, AND IT IS WHY NA LOOKS EMPTY WHILE BEING HEAVILY LEGISLATED: the US duty falls
+on a lawyer who bills for the hours the artefact takes.** Automating the special motion asks the
+obligee's own adviser to bill less, so the open-source commons never receives it. **Sell to the party
+that bears the cost without earning the fee — the clinic, the NGO, the insurer, the donor.** Pattern
+203 is the test to run before naming any buyer on any plane.
 
 ### EMEA
 
@@ -5107,6 +5168,53 @@ thing a vendor can sell, because **there is no filing to automate.** ⚠️ Do *
 compliance software" to an obligee: the Directive restrains claimants and courts, not publishers, so
 the obligee is the adverse party and is not a buyer.
 
+### Pass 76 (2026-12-06) — the journalist legal-protection layer in EMEA
+
+**This pass adds one precision point to pass 75's EMEA picture rather than re-reporting it**, and the
+point resolves a conflict pass 75 correctly refused to average.
+
+**Spain approved an *anteproyecto* in April 2026** to transpose the EU anti-SLAPP Directive, including
+**early-dismissal mechanisms for manifestly unfounded claims**, with reporting that the resulting law
+would arrive in the summer. **Spain is also on the 15 July 2026 infringement list recorded by pass
+75.** ★ **BOTH ARE TRUE, AND THE APPARENT CONTRADICTION IS A CATEGORY ERROR: an *anteproyecto* is a
+draft bill approved by government, not a completed transposition.** The Commission's infringement list
+and the national-progress trackers **measure different stages of the same process**, and this KB
+should stop treating them as rival counts. ⚠️ **This does NOT yield a complete list of transposed
+states. Pass 75's instruction stands: no complete current list exists, do not assert one.**
+
+**The United Kingdom, which is outside the Directive, moved in the same year:** a **Strategic
+Litigation Against Public Participation Bill was introduced in both the House of Lords and the House
+of Commons on 16 June 2026**. ⚠️ **SOURCE DEFECT RECORDED RATHER THAN REPEATED: a law-firm guide
+attributed this UK bill to *Australia*.** I caught it because the chambers named are Lords and
+Commons. **That same guide is the single source for this pass's Australian claim below, so grade that
+claim low.**
+
+**Everything else on the EMEA half of this plane was established by pass 75 and is not re-sold here:**
+Directive (EU) 2024/1069 (deadline 7 May 2026, Denmark not covered), EMFA Art. 4 (applicable
+2025-08-08), the 15 July 2026 infringement proceedings against 14 member states, the CoE Platform
+figures, and the finding that the region **legislated two binding duties and produced zero software**.
+
+**Opportunity — EMEA.**
+
+- **The early-dismissal procedural artefact is now worth watching, because Spain's draft creates
+  one.** Pass 75 correctly found no software against a duty to *refrain*. An early-dismissal mechanism
+  is a duty that produces **a filing and a judicial decision** — the same shape as the US special
+  motion. ★ **And this pass's finding predicts the outcome: expect zero open-source supply there too,
+  because the filer is a lawyer billing by the hour.** That is a registered prediction, not a measurement.
+- **The sellable object remains the defensible evidentiary record** (Pattern 198), not a compliance
+  tool. ⚠️ **Do not pitch "anti-SLAPP compliance software" to an obligee in this region** — the
+  Directive restrains claimants and courts, so the obligee is the adverse party and is not a buyer.
+  Pass 75 wrote that warning and it is reaffirmed here.
+- **The claimant-side register (Pattern 201) is the region's better fit**, because 27 jurisdictions
+  with no common record format is exactly the condition under which a cross-jurisdiction claimant key
+  is worth more than any single national tool.
+
+⚠️ **NOT MEASURED THIS PASS AND HONESTLY DECLARED: whether any member state has published a structured
+abusive-proceedings reporting format.** That was pass 75's registered falsifier, and testing it
+requires primary legal sources — `eur-lex.europa.eu` has not resolved for sixteen consecutive fleet
+passes, and this pass added **`rcfp.org` and `uniformlaws.org` to the same blocked list**. Zero calls
+were spent re-testing eur-lex.
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -7715,6 +7823,55 @@ outlet was actually blocked, and OONI's coverage of this region is its deepest. 
 credible entry anywhere on this plane is here: adopt `wevisdemo/anti-slapp` (MIT, abandoned) rather
 than starting a SLAPP tracker from zero** — it is permissively licensed, it is the only prior art in
 existence, and reviving it costs a fraction of what Pattern 196 costs.
+
+### Pass 76 (2026-12-06) — the journalist legal-protection layer in APAC
+
+★ **Pass 75's APAC inversion holds and this pass sharpens it into something more useful than an irony.**
+Pass 75 found that the region with no anti-SLAPP duty holds the world's only anti-SLAPP repository.
+Re-measured a day later: **`wevisdemo/anti-slapp` (MIT, 1,062 B, sha `61ac30fcbf9c`, 0★, dead since
+2023-08-25, Thailand) is still the only one on GitHub.** The sharper point is *where the remedy comes
+from*.
+
+**The Philippines delivers the remedy through the judiciary, not the legislature.** The operative
+instrument is the Supreme Court's **2010 Rules of Procedure for Environmental Cases**, under which a
+court may **dismiss a SLAPP in a summary hearing** before proceeding to full trial, and a defendant in
+an environmental-rights case may raise the SLAPP defence. ⚠️ **It is bounded to environmental
+matters** — it is not a general press protection. The counterweight cited across sources is the **2020
+cyberlibel conviction of journalist Maria Ressa**.
+
+**Australia:** the **Australian Capital Territory's Protection of Public Participation Act 2008** is
+described as the only formal mechanism in the country, **limited in scope with weak enforcement**, and
+one source states that as of **24 June 2026** no comprehensive federal anti-SLAPP law is in force
+though a bill had been introduced. ⚠️ **GRADE THIS LOW AND HERE IS WHY: the single source for it is a
+law-firm guide that, in the same passage, misattributed the UK's June 2026 SLAPP Bill to Australia.**
+A source that confuses two jurisdictions is not a reliable source on either. **Verify against
+parliamentary records before using this in a client deliverable.**
+
+**India:** no anti-SLAPP statute surfaced in any source. An ICNL report on SLAPPs in the Global South
+mentions a defamation case against an Indian journalist but describes **no statutory protection**.
+**This is a declared gap, not a finding of absence** — and note that pass 75 recorded India at 157th
+on the RSF index with criminal defamation and national-security provisions in active use, so the
+exposure is high and the statutory protection is unmeasured.
+
+**Opportunity — APAC.**
+
+- ★ **The cheapest credible entry anywhere on this plane is still here, and it is unchanged from pass
+  75's recommendation: adopt `wevisdemo/anti-slapp` (MIT, abandoned) rather than starting from zero.**
+  It is permissively licensed, it is the only prior art in existence, and reviving it costs a fraction
+  of Pattern 201. **This pass adds the reason it is worth more than it looks: the only anti-SLAPP
+  repository in the world being permissive and abandoned means a reviver owns the category by default.**
+- **The court-rule remedy changes who the buyer is, and this generalises.** A statute creates an
+  obligee with a compliance budget. **A court rule creates neither** — there is no procurement line
+  item behind the Philippine mechanism. ★ **Scoping consequence: before naming a buyer, ask which
+  organ created the remedy. Legislature → an obligee and possibly a budget. Judiciary → a practice
+  change with no purchaser. Directive → 27 transpositions and no single counterparty.**
+- **The regional buyer is therefore the same as LATAM's:** press-freedom organisations, legal-defence
+  funds, universities and donor-funded transparency bodies. **Build permissive by design.**
+
+⚠️ **The AI-regulation material reachable for this region (Latham & Watkins, September 2026: binding
+risk-based frameworks in South Korea and Vietnam, targeted regulation in China; a CX Network survey of
+nine APAC countries covering generative-AI disclosure and labelling) is ADJACENT CONTEXT AND NOT A
+JOURNALIST-PROTECTION DUTY.** It is recorded here so the next pass does not mistake it for one.
 
 ### LATAM
 
@@ -10383,6 +10540,70 @@ dead. **A donor-funded LATAM project can simply not repeat that defect, and in d
 only permissive artefact on the plane.** ⚠️ Not done this pass and required reading for the next:
 the State Media Monitor report *"State and Public Media in Latin America and the Caribbean in 2026"*
 (July 2026) is now **located-but-unread for a third consecutive media pass.**
+
+### Pass 76 (2026-12-06) — the journalist legal-protection layer in LATAM
+
+★★★ **PASS 75'S HYPOTHESIS WAS CORRECT AND THIS PASS CONFIRMED IT BY DIRECT TEST. THE REGION WAS
+NEVER EMPTY; THE QUERY WAS IN THE WRONG LANGUAGE.**
+
+Pass 75 recorded: *"Colombia and Brazil came back empty for 2026 and I believe the reason is that no
+Spanish or Portuguese query was run — that is the first task of the next LATAM pass."* I ran a Spanish
+query and a Portuguese query. **LATAM returned the richest regional result of the four** — a named
+bill, two named sponsors, a filing date, a standing legal-defence programme and a quantified litigant
+pattern. **Carry this to every industry: a null LATAM result is a statement about the query language
+until Spanish *and* Portuguese have both been run.**
+
+**Colombia — a bill, and the detail that matters commercially is the funding.** **Proyecto de Ley 481
+de 2026**, known as the **"ley anti-cepo"**, was filed on **4 November 2026** by Senator **Jennifer
+Pedraza** and Representative **Gabriel Becerra**, following an earlier attempt in **2021**. It is
+framed as giving judges better criteria for identifying suits whose purpose is silencing, rather than
+restricting access to justice — and it **provides access to public defence for journalists and small
+outlets without resources.** ★ **That public-defence provision is the only procurement budget this
+plane has produced anywhere in the world.** ⚠️ **Its current status in Congress was not established —
+no source reported progress past filing. Do not describe it as law.**
+
+**Brazil — the pattern is quantified, and it is the shape of the product.** **Abraji** has run a
+**Programa de Proteção Legal para Jornalistas since 2021**, providing legal assistance to journalists
+targeted by silencing attempts. In **October 2026** it documented a single litigant's conduct: **at
+least 13 suits against journalistic publications over the past decade, four of them filed in 2026**,
+**brought in forums where the journalists do not reside**, and preceded by **standardised messages
+sent to outlets before publication** threatening legal measures, plus extrajudicial takedown
+notifications sent without any suit being filed. Named instances include journalist Demétrio
+Vecchioli and the portal Metrópoles, with extrajudicial notices to journalists at ICL Notícias and
+threats against the magazine *piauí*. ⚠️ **SOURCE GRADE: these are media reports reproducing Abraji's
+statement; I did not reach Abraji's own publication, and the subject denies the related allegations.
+Attribute to Abraji, not to a court record.** Pass 75 also recorded that Brazil **lacks an appropriate
+legislative framework** for journalist protection.
+
+**Inter-American system:** the **IACHR Special Rapporteur for Freedom of Expression** has called on
+states to adopt legislative measures against misuse of the courts for censorship and **recommends
+anti-SLAPP laws**. A FELAP/FeSP assessment states that outside the US and Canada there is generally
+nothing, **and that SLAPPs are most prevalent in Latin America and Asia** — the inverse of where the
+legislation is.
+
+**Opportunity — LATAM.** ★ **This region, not North America, is where Pattern 201 should be sold
+first, and the reason is that the work is already being done by hand by an organisation that wants it
+automated.**
+
+- **The claimant-keyed threat register (Pattern 201).** Abraji's manual count *is* the specification:
+  join suits by claimant across jurisdictions and forum-shopping becomes visible as a pattern rather
+  than a series of coincidences. `legal threat tracker journalism` → **0 repositories** worldwide.
+  Use `ushahidi/platform` (**AGPL-3.0 notice-only, 2,382 B — resolved this pass, with a disclosed
+  internal GPLv3 carve-out**) where the geography of forum-shopping is the story.
+- **The buyer is not a regulator** — it is newsroom consortia, investigative networks, journalists'
+  associations, universities and donor-funded transparency bodies, as in passes 8, 73 and 75. **And
+  Colombia's bill would add a public-defence scheme, which is the first actual budget line.**
+- ★ **BUILD IT PERMISSIVE BY DESIGN, and this pass strengthens pass 75's empirical justification for
+  that instruction.** The nearest comparable artefact to a LATAM deliverable remains **African** —
+  `Endalk-Chala/ethiopia-journalist-safety` (MIT, 1,077 B, 1★) — and the live LATAM artefact,
+  `jaystocks1982-stack/mexico-press-freedom-monitor` (**0★, NO LICENCE**, pushed **2026-12-06**,
+  committed by CPJ's Mexico representative), **still carries no licence file a day after pass 75 said
+  so.** A donor-funded project can decline to repeat that defect and would own the only permissive
+  artefact on the plane.
+
+⚠️ **PASS 75's OPEN LATAM DEBT, STILL UNPAID AND NOW IN ITS FOURTH PASS: the State Media Monitor
+report "State and Public Media in Latin America and the Caribbean in 2026" (July 2026) remains
+located-but-unread.** It should either be read next pass or formally retired as unreachable.
 
 ## Globant positioning
 

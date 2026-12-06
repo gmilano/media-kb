@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,49 @@ updated: 2026-12-05
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-06 — pass 76: the `NOASSERTION` resolution pass (**three resolved by hand, all three AGPL-3.0, and one sits one byte from a different licence family**)
+
+**This file tracks infrastructure, and this week's infrastructure finding is a licence instrument.**
+Pass 75 closed with an explicit open task: *"I did NOT resolve `ushahidi/platform`'s NOASSERTION — 735★
+— and logged it as an OPEN TASK rather than guessing. DO IT NEXT PASS."* **Done, plus two more.**
+
+| Repo | API said | Actually is | Bytes / sha | Why the API could not tell |
+|---|---|---|---|---|
+| [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) | `NOASSERTION` | **AGPL-3.0** | **35,140 B** / `8dffdd1473e6` | 617 B of prepended Free Law Project copyright + a modified "...License below, for more details" clause |
+| [ushahidi/platform](https://github.com/ushahidi/platform) | `NOASSERTION` | **AGPL-3.0 (notice only)** | **2,382 B** / `bf52494f24b2` | A Markdown *notice*, not the licence text — full text in a separate `LICENSE-AGPL`; ⚠️ **discloses an internal GPLv3 carve-out** for Data Provider modules |
+| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | `NOASSERTION` | **AGPL-3.0 + MIT carve-out** | 36,128 B / `c20f65f39ea3` | Composite "mySociety.org Software Licensing" explainer; MIT carve-out for `acts_as_xapian` ⚠️ **this KB already held this licence and this exact byte count — re-confirmed a week later, claimed as no discovery** |
+| [freelawproject/recap](https://github.com/freelawproject/recap) | — | **NO LICENCE FILE AT HEAD** | — | 19★, dormant since **2025-11-13**; the real thing, genuinely unlicensed |
+
+### ★★★ The cross-family byte near-collision
+
+**`courtlistener`'s AGPL-3.0 file is 35,140 B. Pass 75 measured the GPL-3.0 older-text constant at
+35,141 B. One byte apart, different licence families.**
+
+Pass 75 wrote the rule — *the byte count narrows, the sha identifies the file, only the grant verbs
+identify the licence* — and this is **the first instance in this KB where size alone would have caused
+a cross-family error**, not merely an ambiguity. AGPL and GPL impose materially different obligations
+on a client running a network service, so the error would have been expensive rather than cosmetic.
+
+**Constants, all re-measured first-hand this pass:**
+- **AGPL-3.0 canonical = 34,523 B, sha `8486a10c4393`** (from `dangerzone`) — **third independent
+  confirmation.** courtlistener = canonical **+ exactly 617 B**, explained by diff.
+- **BSD-2-Clause: a new family, and it is not one file.** `eyecite` **1,326 B** sha `db2c3c974a69`
+  opens *"BSD 2-Clause License"*; `juriscraper` **1,299 B** sha `f65e400a4777` opens
+  *"Copyright (c) 2009, Free Law Project"*. **Same licence, same organisation, 27 B and a different
+  header convention apart.** ⚠️ Never carry a licence sha from one of an org's repos to another.
+- **MIT headline-length prediction HOLDS over six new instances:** 1,062 / 1,073 / 1,077 / 1,085 /
+  1,092 / 1,110 B. ⚠️ `ALKiln` at 1,073 B is the same *size* as `uwazi`'s MIT file already in this KB
+  — a coincidence across unrelated repos, and the clearest possible reminder that size is not identity.
+
+### The base rate, which is the part that will get someone hurt
+
+**3 of 4 `NOASSERTION`s on this plane were ordinary copyleft wearing a header or a carve-out.** This
+KB already holds the rule that a `NOASSERTION` means *read the file* (reached in an earlier pass from
+OnionShare, SecureDrop and Alaveteli) — what is new is the **frequency**, and it is a trap:
+**because the benign case is the common case, the rare bespoke restriction (pass 75's MVT License 1.1,
+17,791 B, with an inserted duty of conduct) is the one that gets waved through.** The API signature is
+identical for both. Pattern 202 is the four-step procedure and the pricing split.
 
 ## 2026-12-05 — pass 75: the accountability-estate licence split (**four instances across two organisations overturn pass 73's formulation: the licence tracks the sensitivity of the data a component touches, not its place in the pipeline**)
 

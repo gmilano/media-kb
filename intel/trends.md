@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -7789,3 +7789,120 @@ rather than averaged away**; the Council of Europe Platform's current detention 
 snapshots of the same site disagree (93 and 87); the U.S. Press Freedom Tracker's per-page arrest
 counts, which are ambiguous between cumulative and annual on the page itself; and any claim that an
 EMFA Art. 4 enforcement action has occurred, which **no source confirmed.**
+
+## Pass 76 (2026-12-06) — the US journalist legal-protection plane: **the fleet's law meets a duty that produces an artefact and still produces no software, and gains the term that explains both outcomes**
+
+### 1. A mandatory artefact is not sufficient, and this is the clean test of it
+
+Pass 75 drew the line between a duty to **produce** and a duty to **refrain**, and predicted supply on
+the producing side. The US anti-SLAPP special motion is unambiguously on the producing side — a filed
+document, with a deadline, a discovery stay and fee-shifting — and **supply is zero**: `UPEPA` 0,
+`special motion to dismiss` 0, `anti-SLAPP` 1 worldwide (dead since 2023).
+
+The explanation is not scarcity of substrate. `jhpyle/docassemble` (MIT, 1,021★, pushed 2026-12-04)
+and `SuffolkLITLab/docassemble-AssemblyLine` (MIT, 75★, pushed 2026-12-05) exist *specifically* to
+turn a paper court form into a guided application, and their ecosystem is **1,483 repositories** with
+**zero** anti-SLAPP or defamation interviews in it.
+
+**The term that resolves it is a property of the obligee, not the duty: whether anyone is paid per
+instance to do the work by hand.** A platform's compliance cost is overhead, so it automates. A
+litigator's compliance cost is revenue, so it does not. **Open-source supply follows a duty only where
+compliance is infeasible by hand at the obligee's own volume *and* nobody bills per instance to
+perform it manually.**
+
+### 2. The eighth gate, and it now has a companion question
+
+Pass 75 closed with seven gates plus the question *"is the duty to produce an artefact, or to
+refrain?"*. **Ask a ninth, immediately after it: who performs the artefact, and are they paid per
+copy?** If the answer is a professional billing by the hour, expect zero open-source supply however
+binding the duty, and sell to a party further from the billing relationship.
+
+### 3. Supply follows repetition, and the repetition is on the claimant's side
+
+The defendant in a SLAPP sees one suit; the monitor sees the pattern. Abraji's October 2026 count of
+one litigant's conduct — **at least 13 suits over a decade, four in 2026**, forum-shopped away from
+the journalists' residences, preceded by standardised pre-publication letters — is the high-volume,
+patterned corpus on this plane, and it is held by an organisation with no hourly incentive.
+`legal threat tracker journalism` returns **0 repositories**. **The buildable artefact is the
+claimant-side register, keyed on claimant identity across jurisdictions.**
+
+### 4. Uniformity is the variable that changes the economics
+
+Seventeen states now share one statutory text. The standing objection to automating a dispositive
+motion — that it differs in every jurisdiction — **is empirically false for the first time across a
+plurality of US states.** An interview built once is reusable seventeen times. This is a change in
+conditions, not a finding of supply: the measurement still says zero.
+
+### 5. The two kinds of zero, and why a clean acronym is a trap
+
+**Noise-series entry #9, and it adds a distinction the series never drew.** `SLAPP` returns **1,372**
+repositories of pure noise (pass 75 measured 1,371; +1 in a day), because *slap* is an English verb.
+With the hyphen, `anti-SLAPP` returns exactly **1**, and it is the right one — pass 75's corrected
+rule (collision with ordinary language, not acronym length) holds.
+
+**But `UPEPA` returns 0, and that zero means something entirely different.** It is a pronounceable,
+collision-free, five-letter acronym: the query is *precise*, so its zero is a **true zero** — the
+ground really is empty. `SLAPP`'s 1,372 is an **unusable** result that could be hiding anything.
+★ **RULE: A CLEAN ACRONYM PROVES YOUR SEARCH IS PRECISE, NOT THAT THE GROUND IS EMPTY — AND A NOISY
+ONE PROVES NOTHING AT ALL. STATE WHICH KIND OF ZERO YOU HAVE BEFORE DECLARING VIRGIN GROUND.** Series:
+retail 23 (tenan), enterprise 35 (egress), enterprise 36 (GloBE), media 72 (EAD/AtoM), media 73 (a
+long legal document), media 74 (DSA), media 75 (SLAPP, a verb), media 76 (UPEPA, a true zero).
+
+### 6. An empty LATAM result is a statement about the query language
+
+★★★ **The most transferable finding of the pass, and it is a direct confirmation of pass 75's own
+hypothesis.** Pass 75 recorded: *"Colombia and Brazil came back empty for 2026 and I believe the
+reason is that no Spanish or Portuguese query was run — that is the first task of the next LATAM
+pass."* I ran them. **The region is not empty; it is the richest of the four**, with a named bill, two
+named sponsors, a filing date, a standing legal-defence programme and a documented litigant pattern.
+
+**CARRY THIS TO EVERY INDUSTRY: A NULL LATAM RESULT IS NOT EVIDENCE OF A NULL LATAM REALITY UNTIL A
+SPANISH *AND* A PORTUGUESE QUERY HAVE BOTH BEEN RUN. The fleet has almost certainly under-reported
+LATAM in planes where only English was searched.**
+
+### 7. A distinction that reconciles two sources pass 75 could not
+
+Pass 75 recorded a genuine conflict in the EMEA transposition record and refused to average it. One
+piece of it resolves cleanly now: **Spain approved an *anteproyecto* in April 2026 to transpose the
+Directive with early-dismissal mechanisms, and Spain is also on the 15 July 2026 infringement list.**
+Both are true, because an *anteproyecto* is a draft bill, not a transposition. **The infringement list
+and the national-progress trackers are not contradictory — they measure different stages, and the
+fleet should stop treating them as rival counts of the same thing.** ⚠️ This does **not** produce a
+complete list of transposed states; pass 75's instruction not to assert one still stands.
+
+### 8. Where the remedy comes from varies by region, and it is not always the legislature
+
+The Philippines delivers the anti-SLAPP remedy through the **judiciary** — the Supreme Court's 2010
+Rules of Procedure for Environmental Cases allow summary dismissal of a SLAPP, bounded to
+environmental-rights matters. The US delivers it through **state legislatures** plus a uniform-law
+commission. The EU delivers it through a **directive** requiring 27 transpositions. Colombia is
+attempting it through a **bill that also funds public defence**. ★ **Scoping consequence: ask which
+organ created the remedy before asking who the buyer is. A court-rule remedy has no obligee and no
+procurement budget; a statute-plus-public-defence remedy, like Colombia's, creates both.**
+
+### 9. No figure exists for this plane, and the reachable aggregate has a 1.18x spread in one base year
+
+**Eighth consecutive confirmation of the retail 8/10/23 rule: there is no sizing for anti-SLAPP,
+press-defence or journalist legal-protection software, and I am recording that instead of filling it.**
+
+What *is* reachable is the legal-technology aggregate, and it disagrees with itself in a single base
+year: **Mordor Intelligence US$38.67B for 2026** (from US$34.15B in 2025, ~13% CAGR to 2031); **The
+Business Research Company US$36.01B for 2026** (from US$32.98B, 9.2% CAGR); **Persistence Market
+Research US$32.8B for 2026** (to US$63.1B by 2033); **Grand View Research US$28.74B for a 2025 base**.
+**Highest over lowest 2026 figure = 1.18x**, and the definitions differ (software-only versus
+software-plus-services). The **Thomson Reuters / Georgetown 2026 State of the US Legal Market** reports
+firm **technology spending up 9.7%** and knowledge-management spending **up 10.5%**, which it describes
+as the fastest real growth the industry has likely seen; Gartner is cited forecasting legal-tech
+budgets roughly doubling by 2028.
+
+⚠️ **NONE OF THESE IS A PRESS-DEFENCE FIGURE AND NONE MAY BE PRESENTED AS ONE.** No source produced a
+litigation-defence or media-law segment breakdown.
+
+★ **The honest read, and it differs from pass 75's in a way that matters for pricing.** Pass 75 found
+a segment that **may not exist**, evidenced by absent supply. Here the segment demonstrably exists and
+is large — **it is simply not an open-source segment**, because the money flows to professionals
+billing hours rather than to software. **The price signal is negative for a new reason: pass 75's
+vendor competed against a free cron job; this pass's vendor competes against a billable hour that the
+buyer's own adviser wants to keep.** If a client asks for a size, measure *their* universe: matters
+per year x states whose anti-SLAPP statute applies x average defence cost through the special-motion
+stage — and price against the **fee-shifting recovery**, which is the only cash the statute creates.

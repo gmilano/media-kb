@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -7073,3 +7073,110 @@ Not enumerated and declared as such: Access Now's Digital Security Helpline tool
 Platform's own software (if any), UNESCO's observatory, IFEX, and **every non-English query — no
 Spanish, Portuguese, Arabic, Hindi, Turkish or Russian search was run on this plane.** Türkiye is the
 single largest source of detention alerts in the European data and **was not searched in Turkish.**
+
+## Pass 76 (2026-12-06) — the US journalist legal-protection plane (state anti-SLAPP, UPEPA, shield laws, the PRESS Act): **the substrate is MIT, maintained, and has 1,483 repositories in its ecosystem — and not one of them is the motion that 39 states made available**
+
+**Censused in this KB *before* searching, and pass 75 nominated this ground as its own biggest gap:**
+`reporter's privilege` **0** · `UPEPA` **0** · `special motion` **0** · `fee-shifting` **0** ·
+`qualified privilege` **0** · `newsgathering` **1**. The four hits for `shield law` and the single hit
+for `PRESS Act` and for `Uniform Public Expression` were all **pass 75's own declared-gap notes**, not
+coverage — verified line by line before this pass began. `anti-SLAPP` 32 and `SLAPP` 48 are likewise
+pass 75's prose about the *European* Directive. **The North American half of the plane was unbroken.**
+
+### Why this plane is a test and not a repeat
+
+Pass 75 established the fleet's law in its strongest form: *"open-source supply follows a duty to
+produce an artefact; a duty to refrain produces no software market at all."* Its evidence was the EU
+anti-SLAPP Directive — a duty to refrain — against which `anti-SLAPP` returned **one repository
+worldwide**.
+
+**The United States protects the same interest through the opposite mechanism.** A state anti-SLAPP
+statute does not ask a claimant to refrain. It hands the *defendant* a procedural artefact: a special
+motion to dismiss, with a statutory filing deadline, an automatic discovery stay, an interlocutory
+appeal and mandatory fee-shifting. **Somebody files something.** Pass 75's law therefore predicts
+supply. This pass measured whether it appears.
+
+### It does not, and the reason is not a missing substrate
+
+| Tool | Licence (read first-hand) | Stars / forks | HEAD | Role on this plane |
+|---|---|---|---|---|
+| [jhpyle/docassemble](https://github.com/jhpyle/docassemble) | **MIT** (`LICENSE.txt`, 1,085 B, sha `3bbc8701dbf9`) | 1,021★ / 324f | 2026-12-04 | Guided-interview and document-assembly expert system. **Already in this KB (6 prior hits) — re-cited with fresh measurements, not presented as a discovery.** |
+| [SuffolkLITLab/docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine) | **MIT** (`LICENSE`, 1,110 B, sha `76733a421de5`) | 75★ / 17f | 2026-12-05 | Its own description is the indictment: *"quickly go from a paper court form to a runnable, guided, step-by-step web application."* |
+| [SuffolkLITLab/docassemble-ALToolbox](https://github.com/SuffolkLITLab/docassemble-ALToolbox) | **MIT** (`LICENSE`, 1,092 B, sha `77c4d73d6f17`) | 20★ / 7f | 2026-11-30 | Utility functions and web components for interviews |
+| [SuffolkLITLab/ALKiln](https://github.com/SuffolkLITLab/ALKiln) | **MIT** (`LICENSE`, 1,073 B, sha `8fe98d65c673`) | 18★ / 4f | 2026-12-05 | End-to-end automated testing of interviews — the piece that makes a court-form app maintainable |
+| [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | **BSD-2-Clause** (`LICENSE`, 1,299 B, sha `f65e400a4777`) | 671★ / 189f | 2026-12-02 | Scraper library for US court sites; how you learn a motion was filed at all |
+| [freelawproject/eyecite](https://github.com/freelawproject/eyecite) | **BSD-2-Clause** (`LICENSE`, 1,326 B, sha `db2c3c974a69`) | 307★ / 98f | 2026-12-01 | Extracts and resolves legal citations from text — the parser a threat register needs |
+| [wevisdemo/anti-slapp](https://github.com/wevisdemo/anti-slapp) | **MIT** (`LICENSE`, 1,062 B, sha `61ac30fcbf9c`) | 0★ / 0f | **2023-08-25 — dead** | **Still the only anti-SLAPP repository on GitHub.** Thai civic tech. Re-measured a day after pass 75 and unchanged. |
+
+**Seven rows, all real, all `ls-remote`-alive at publication, every licence byte count and sha read
+from the raw file this pass.**
+
+### The measurement that decides the pass
+
+| Query | Repositories |
+|---|---|
+| `docassemble` (the ecosystem) | **1,483** |
+| `docassemble anti-SLAPP` | **0** |
+| `docassemble defamation` | **0** |
+| `UPEPA` | **0** |
+| `special motion to dismiss` | **0** |
+| `shield law journalist` | **0** |
+| `legal threat tracker journalism` | **0** |
+| `court case tracker civil society` | **0** |
+| `anti-SLAPP` | **1** (the dead Thai repo above) |
+| `SLAPP` | 1,372 — pure noise |
+
+**Thirty-nine states have an anti-SLAPP statute. Seventeen of them share one uniform text. The
+substrate for turning a court form into a guided application is MIT-licensed, has 1,021 stars, was
+pushed two days ago, and has 1,483 repositories built on it. In those 1,483 repositories there is not
+one anti-SLAPP interview and not one defamation interview.** The gap is not the substrate and not the
+duty. ⚠️ **A caveat I am keeping on the honest side of: a GitHub search measures public, indexed,
+named repositories. A proprietary motion-drafting template inside a law firm's document-management
+system would not appear, and almost certainly exists. The claim is about the *open-source commons*,
+which is what this KB is for — not about whether any software anywhere has ever drafted such a motion.**
+
+### The third term the fleet's law was missing
+
+What pass 74's TTPA ad-repository duty has and UPEPA lacks is **not the artefact**. It is two things,
+and both are properties of the *obligee*, not of the duty:
+
+1. **Compliance must be infeasible by hand at the obligee's own volume.** A platform cannot
+   hand-file thousands of political-ad records; a litigator can hand-draft one special motion.
+2. **Nobody may be paid per instance to perform it manually.** This is the term no previous pass
+   named. The special motion is drafted by a lawyer who **bills for the hours it takes**. Automating
+   it destroys its own producer's revenue. The platform has no such counter-incentive: its compliance
+   cost is pure overhead, so software is the cheapest route.
+
+★★★ **FORMULATION: OPEN-SOURCE SUPPLY FOLLOWS A DUTY ONLY WHERE COMPLIANCE IS INFEASIBLE BY HAND AT
+THE OBLIGEE'S OWN VOLUME *AND* NOBODY IS PAID PER INSTANCE TO PERFORM IT MANUALLY. WHERE A
+PROFESSIONAL BILLS PER INSTANCE, THE MANDATORY ARTEFACT IS A BILLABLE HOUR, AND THE PARTY BEST PLACED
+TO AUTOMATE IT IS THE PARTY THAT LOSES MOST BY DOING SO.** UPEPA fails both halves, which is why a
+duty that unquestionably produces a filing still produces no software.
+
+**FALSIFIER, REGISTERED:** a maintained, multi-contributor docassemble interview (or equivalent) for a
+UPEPA special motion, published by a legal-aid clinic, a law-school lab or a press-freedom
+organisation within ~12 months — or any state publishing a structured special-motion filing format,
+after which supply should appear on the ordinary schedule.
+
+### Where the volume actually sits, and therefore what to build
+
+**The repetition on this plane is on the claimant's side, not the defence's.** A defendant sees one
+suit. A monitoring organisation sees the pattern. Abraji's October 2026 work on the Willer Tomaz
+matter is the proof of shape: **at least 13 suits against journalistic publications over a decade,
+four of them in 2026**, filed in forums where the journalists do not reside, preceded by standardised
+pre-publication letters. That is a high-volume, patterned corpus held by a party with **no hourly
+incentive to keep it manual** — and `legal threat tracker journalism` returns **0 repositories**.
+
+★★ **COMMERCIAL COROLLARY: BUILD THE CLAIMANT-SIDE THREAT REGISTER, NOT THE DEFENCE FILING.** The
+register is keyed on claimant identity across jurisdictions, which is exactly the join no existing
+register performs and exactly what makes forum-shopping visible. Recipes 200 and 201 ship both halves,
+and 201 is the one with a buyer.
+
+### The one condition that has newly become true
+
+**UPEPA's uniformity defeats the "too bespoke to automate" objection for the first time.** The
+standing argument against a court-form interview for a dispositive motion is that the text differs in
+every state. Seventeen states now share one text. **An interview built once against the uniform act is
+reusable seventeen times** — the first moment in this plane's history when the economics of Pattern 200
+are arguable rather than hypothetical. This is a change in the *conditions*, not evidence that supply
+has appeared; the measurement above says it has not.

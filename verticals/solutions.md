@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -3972,3 +3972,44 @@ HEAD**. `mvt-project/mvt` (16,296★) carries **MVT License 1.1**, which is not 
 detection product can be assembled from this plane's components on permissive terms** — the MVT
 condition is satisfiable by procedure (see `agents/top.md`), but the indicator feed needs a
 **negotiated grant from AssoEchap**, and that is a conversation, not a build task.
+
+## The legal-aid, court-forms & case-record platform tier — added 2026-12-06 (pass 76)
+
+The platform question on this plane is unusual: **the customisable system exists, is MIT-licensed and
+is actively maintained — and the vertical module that the plane needs has never been written.** That
+inverts the usual finding, which is a missing platform.
+
+| Platform | Licence (read first-hand) | Stars / forks | HEAD | What it is, and what you would build on it |
+|---|---|---|---|---|
+| [jhpyle/docassemble](https://github.com/jhpyle/docassemble) | **MIT** (`LICENSE.txt`, 1,085 B, sha `3bbc8701dbf9`) | 1,021★ / 324f | 2026-12-04 | The Odoo of legal aid: a guided-interview and document-assembly expert system, widely deployed by US legal-services organisations. **Customise with an interview, exactly as you would customise an ERP with a module.** ⚠️ Already in this KB (6 prior hits) — re-cited with fresh measurements. |
+| [SuffolkLITLab/docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine) | **MIT** (`LICENSE`, 1,110 B, sha `76733a421de5`) | 75★ / 17f | 2026-12-05 | The module framework on top of it: pre-built questions, branding swap, court-form scaffolding. This is where a UPEPA interview would live. |
+| [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) | **AGPL-3.0** (`LICENSE.txt`, 35,140 B, sha `8dffdd1473e6`) — API reports `NOASSERTION` | 1,082★ / 294f | 2026-12-05 | The US docket, opinion and oral-argument corpus with an API. The system of record to join against; do not rebuild it. |
+| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | **AGPL-3.0 + documented MIT carve-out** (`LICENSE.txt`, 36,128 B, sha `c20f65f39ea3`) | 423★ / 209f | 2026-12-03 | Records-access platform deployed in many countries. ⚠️ Licence and byte count **already held in this KB**; re-confirmed, not discovered. |
+| [openlegaldata/oldp](https://github.com/openlegaldata/oldp) | **MIT** (`LICENSE`, 1,077 B, sha `7d2a9a05d1db`) | 164★ / 27f | 2026-12-04 | Open Legal Data Platform — the permissive stack for publishing and searching case law, built for Germany and the permissive counterpart to CourtListener. |
+
+**Five platforms, all real, all `ls-remote`-alive at publication.**
+
+### The ERP/CRM question, answered for the seventh consecutive industry
+
+**No open ERP, CRM or CMS produces a legal-threat record, a special-motion filing or a press-freedom
+incident, and none has a module for any of them.** Odoo (AGPL/dual), ERPNext (GPL-3.0), Dolibarr and
+Apache OFBiz (Apache-2.0) were checked at the product level as in previous passes. ⚠️ **OFBiz and
+Dolibarr are still not searched module-by-module — a fourth consecutive pass carrying that debt, and
+it should either be paid or formally retired as not worth paying.**
+
+### What is actually missing, and it is not a platform
+
+**It is one module and one schema.**
+
+- **The module:** a UPEPA special-motion interview on AssemblyLine. Seventeen states share one
+  statutory text, so it is written once. `docassemble anti-SLAPP` → **0**;
+  `docassemble defamation` → **0**, inside an ecosystem of **1,483 repositories** (Pattern 200).
+- **The schema:** a claimant-keyed legal-threat record that joins suits across jurisdictions.
+  `legal threat tracker journalism` → **0**. The US Press Freedom Tracker's taxonomy is the nearest
+  reference implementation and it is organised by *incident against a journalist*, not by *claimant
+  across journalists* — which is precisely the join that makes forum-shopping visible (Pattern 201).
+
+★ **This tier therefore reverses the standing advice. On most planes the instruction is "budget to
+write the ingest and storage layer; you will only reuse the schema and the front end" (pass 75). Here
+the platform, the storage and the front end are all reusable and permissive — and the schema is the
+thing that does not exist. Budget for the schema and the module; reuse everything else.**

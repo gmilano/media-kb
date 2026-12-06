@@ -1,13 +1,48 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-06 — pass 76: the US journalist legal-protection plane (**39 states legislated, 17 share one text, the MIT substrate has 1,483 repos in its ecosystem, and the interview has never been written**)
+
+**Censused in this KB *before* searching:** `reporter's privilege` **0** · `UPEPA` **0** ·
+`special motion` **0** · `fee-shifting` **0** · `qualified privilege` **0**. The `shield law` (4) and
+`PRESS Act` (1) hits were **pass 75's own declared-gap notes**, checked line by line — not coverage.
+Pass 75 nominated this ground as its single biggest gap and it was unbroken.
+
+**New to this KB this week — the document-assembly tier, and the striking thing is that it is healthy:**
+
+| Repo | Licence (read first-hand) | Stars / forks | HEAD | Why it is here |
+|---|---|---|---|---|
+| [SuffolkLITLab/docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine) | **MIT** (1,110 B, sha `76733a421de5`) | 75★ / 17f | **2026-12-05** | "Paper court form → runnable guided web application." Pushed yesterday. |
+| [SuffolkLITLab/ALKiln](https://github.com/SuffolkLITLab/ALKiln) | **MIT** (1,073 B, sha `8fe98d65c673`) | 18★ / 4f | **2026-12-05** | End-to-end interview testing — the component that makes a deadline-bearing form safe to maintain |
+| [SuffolkLITLab/docassemble-ALToolbox](https://github.com/SuffolkLITLab/docassemble-ALToolbox) | **MIT** (1,092 B, sha `77c4d73d6f17`) | 20★ / 7f | 2026-11-30 | Shared widgets: dates, addresses, currency |
+| [freelawproject/eyecite](https://github.com/freelawproject/eyecite) | **BSD-2-Clause** (1,326 B, sha `db2c3c974a69`) | 307★ / 98f | 2026-12-01 | Citation extraction and resolution |
+| [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | **BSD-2-Clause** (1,299 B, sha `f65e400a4777`) | 671★ / 189f | 2026-12-02 | Court-site scrapers for US jurisdictions |
+
+**Five new rows. All `ls-remote`-alive; every licence byte count and sha read from the raw file.**
+
+**The trend worth recording is an absence inside a thriving ecosystem.** This is not a graveyard like
+pass 75's journalist-safety tier (where the most-starred purpose-built app had been dead 19 months).
+Every tool above was pushed within the last week. **The tier is alive and the plane's own artefact is
+simply not in it:** `docassemble anti-SLAPP` **0**, `docassemble defamation` **0**, `UPEPA` **0**,
+`special motion to dismiss` **0** — against **1,483** repositories in the docassemble ecosystem.
+
+★ **Why, and it is the pass's central finding: the special motion is drafted by a lawyer who bills for
+the hours it takes.** Where a professional is paid per instance, the mandatory artefact is revenue, and
+the party best placed to automate it is the party that loses most by doing so. Pass 75's law ("a duty
+to produce an artefact makes a market; a duty to refrain makes none") needed this third term —
+**the duty must also fall on someone who is not paid per copy.**
+
+**Still the only anti-SLAPP repository on GitHub, re-measured a day after pass 75 and unchanged:**
+`wevisdemo/anti-slapp` — MIT, **1,062 B, sha `61ac30fcbf9c`**, 0★, dead since 2023-08-25. Thai civic
+tech, in a region with no anti-SLAPP duty, while 39 US states and 26 EU member states have one.
 
 ## 2026-12-05 — pass 75: the journalist-safety & targeted-surveillance plane (**the plane's most-starred tool is not open source, and the restriction it carries is the first in this KB that a written procedure can discharge**)
 

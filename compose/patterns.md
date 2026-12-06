@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -11607,3 +11607,171 @@ TOUCHES.**
 **Falsifier for the whole rule:** a permissively licensed component that ingests
 personally-identifying incident data or a device image, published by an accountability organisation.
 If one appears, Pattern 199 is wrong and should be rewritten rather than defended.
+
+## Pattern 200 — The UPEPA special-motion interview, built once and reusable across seventeen states
+
+**When to use it.** A legal-aid clinic, law-school lab, press-freedom organisation or bar foundation
+wants to lower the cost of the one procedural step that actually stops a SLAPP in the United States.
+**Do not sell this to a litigation defence practice** — Pattern 203 explains why they are the wrong
+buyer.
+
+**Why it is buildable now and was not before.** Seventeen states have adopted the Uniform Public
+Expression Protection Act, which means seventeen jurisdictions share one statutory skeleton:
+threshold showing, burden shift, automatic stay of discovery, expedited hearing, interlocutory appeal,
+fee-shifting. **The interview is written once against the uniform act and specialised per state at the
+edges**, instead of seventeen times from scratch.
+
+**Wiring, all permissive:**
+
+1. **Interview engine — [jhpyle/docassemble](https://github.com/jhpyle/docassemble)** (MIT,
+   `LICENSE.txt` 1,085 B, 1,021★, pushed 2026-12-04). The expert system: YAML interview logic, Python
+   for the burden-shift branches, Markdown/DOCX templates that emit the filing.
+2. **Form scaffolding — [SuffolkLITLab/docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine)**
+   (MIT, 1,110 B, 75★, pushed 2026-12-05). Pre-built question blocks for parties, service, signature
+   and court selection. Do not hand-roll these; AssemblyLine is the maintained answer.
+3. **Shared components — [SuffolkLITLab/docassemble-ALToolbox](https://github.com/SuffolkLITLab/docassemble-ALToolbox)**
+   (MIT, 1,092 B, 20★). Date arithmetic for the statutory deadline, address and currency widgets.
+4. **Regression testing — [SuffolkLITLab/ALKiln](https://github.com/SuffolkLITLab/ALKiln)** (MIT,
+   1,073 B, 18★, pushed 2026-12-05). ⚠️ **Not optional.** A filing deadline encoded wrongly is
+   malpractice-adjacent; ALKiln is how you prove each state variant still produces a correct document
+   after every edit. Budget it as a first-class component, not as QA polish.
+5. **Citation handling — [freelawproject/eyecite](https://github.com/freelawproject/eyecite)**
+   (BSD-2-Clause, 1,326 B, 307★) to validate and normalise the authorities the brief cites.
+
+**Licence posture:** docassemble MIT + AssemblyLine MIT + ALToolbox MIT + ALKiln MIT + eyecite
+BSD-2-Clause ⇒ **fully permissive; the client owns the output and may relicense it.** This is the rare
+recipe on this plane with no copyleft component at all.
+
+**Deliverable:** a state-selectable guided interview emitting a draft special motion, a proposed
+order, a certificate of service and a deadline calendar — plus the test suite that proves each state
+variant.
+
+⚠️ **Scope boundary, state it in the SOW.** This produces a *draft for attorney review*. It is not
+legal advice, and unauthorised-practice-of-law rules differ by state. The clinic or bar sponsor is the
+supervising entity; Globant is the engineering vendor. **Do not ship this as a consumer self-help
+tool without that sponsor in place.**
+
+**Honest risk:** pass 76's own finding is that nobody has built this despite every precondition being
+met for years. **Treat the absence as information about demand, not about difficulty.** Validate that
+a named sponsor will adopt and maintain it *before* building — the plane is littered with correct
+tools nobody kept alive.
+
+## Pattern 201 — The claimant-side legal-threat register (the Abraji shape), and the only product on this plane with a buyer
+
+**When to use it.** A press-freedom organisation, investigative network, journalists' union or
+donor-funded consortium needs to show that a pattern of litigation is a pattern, not a coincidence.
+**This is the recipe to lead with on this plane.**
+
+**Why this and not the motion.** The defence filing is bespoke, low-volume per builder and billed by
+the hour (Pattern 200's honest risk). The *claimant's* conduct is repetitive, cross-jurisdictional and
+visible only in aggregate — and the party that needs the aggregate is not paid per instance to compile
+it. Abraji proved the shape by hand in October 2026: **at least 13 suits by one litigant against
+journalistic publications over a decade, four of them in 2026**, filed where the journalists do not
+live, preceded by standardised pre-publication letters. `legal threat tracker journalism` returns
+**0 repositories**. Nothing exists.
+
+**Wiring:**
+
+1. **Case acquisition — [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper)**
+   (BSD-2-Clause, 1,299 B, 671★, pushed 2026-12-02) for US court sites, and
+   **[freelawproject/courtlistener](https://github.com/freelawproject/courtlistener)** (**AGPL-3.0**,
+   35,140 B — resolved this pass; the API's `NOASSERTION` is a prepended copyright header) as the
+   existing docket corpus to join against rather than re-scrape.
+2. **Citation and party extraction — [freelawproject/eyecite](https://github.com/freelawproject/eyecite)**
+   (BSD-2-Clause, 307★) to pull authorities, plus your own claimant-name normaliser. ⚠️ **The join key
+   is the hard part and it is not a library problem**: the same claimant appears as a person, a
+   company, a law firm of record and a transliteration. Budget for human adjudication — this is the
+   `ICIJ/prophecies` shape already in this KB.
+3. **Incident schema and front end — [freedomofpress/pressfreedomtracker.us](https://github.com/freedomofpress/pressfreedomtracker.us)**
+   (AGPL-3.0, 31★, pushed 2026-12-04) as the reference taxonomy for a press-freedom incident, and
+   **[ushahidi/platform](https://github.com/ushahidi/platform)** (**AGPL-3.0 notice-only**, 2,382 B —
+   resolved this pass, ⚠️ **with a disclosed internal GPLv3 carve-out**) where geographic
+   forum-shopping is the story to show.
+4. **Records layer — [mysociety/alaveteli](https://github.com/mysociety/alaveteli)** (AGPL-3.0 with a
+   documented MIT carve-out, 36,128 B) where court records must be requested rather than scraped.
+5. **Case-law publication — [openlegaldata/oldp](https://github.com/openlegaldata/oldp)** (MIT,
+   1,077 B, 164★) if the deliverable must publish decisions, not just index them.
+
+**Licence posture:** ⚠️ **copyleft-dominant, and that is a deliberate consequence of pass 75's rule
+that licence tracks data sensitivity.** The permissive components (juriscraper, eyecite, oldp) are the
+*acquisition and parsing* layer; everything that stores a named party's litigation history is AGPL.
+**Tell the client at scoping time: you will own the schema and the parsers, and you will be operating
+AGPL software for the register itself.** For a donor-funded LATAM or NA project, publish the schema
+and the normaliser permissively — pass 75's finding stands that every reader-built tool on this plane
+is unlicensed or copyleft, so a permissive schema would be the only one in existence.
+
+**Deliverable:** a claimant-keyed register with forum-shopping detection, a standardised-letter
+corpus, and an exportable evidence pack for a regulator, rapporteur or court.
+
+**Who pays:** the IACHR Special Rapporteur's recommendation that states adopt anti-SLAPP laws is the
+policy hook; Colombia's Proyecto de Ley 481 de 2026 would create a **public-defence scheme** for
+journalists and small outlets, which is a procurement budget with a named need. Brazil's Abraji has
+run a legal-protection programme since 2021 and is already doing this work manually.
+
+## Pattern 202 — Resolving a `NOASSERTION` before you quote a price
+
+**When to use it.** Every time. This pass resolved four and they split two ways with different prices.
+
+**The procedure, four steps, and step 3 is the one people skip:**
+
+1. **Locate the file.** Try `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING` on each
+   plausible default branch over `raw.githubusercontent.com`. A 404 on one path is not a missing
+   licence — this KB learned that from the opposite direction in an earlier cycle.
+2. **Measure it.** Record **bytes and sha256**. Use the byte count only to *narrow* the candidate set.
+   ⚠️ **AGPL-3.0 canonical is 34,523 B (sha `8486a10c4393`) and GPL-3.0 is 35,141 / 35,149 B. This
+   pass found an AGPL file at 35,140 B — one byte from the GPL constant. A size in the 35 KB range
+   does not identify the family.**
+3. **Read the first line and the grant verbs.** This is the only step that identifies the licence.
+   *"...under the terms of the GNU Affero General Public License"* settles it; a size never does.
+4. **Read to the end for carve-outs and inserted duties.** All three ordinary cases this pass had
+   something appended or excepted: a prepended copyright (courtlistener), an MIT carve-out for one
+   vendored library (alaveteli's `acts_as_xapian`), a GPLv3 carve-out for a module family
+   (ushahidi's Data Providers). Pass 75's MVT License 1.1 had an **inserted duty of conduct** at
+   §3.0. **A carve-out changes what you may reuse; an inserted duty changes what your client must do.**
+
+**The pricing split, with this pass's base rate:**
+
+| What the file turns out to be | Frequency on this plane | What it costs |
+|---|---|---|
+| Ordinary copyleft + header or carve-out | **3 of 4** | Ordinary copyleft operating posture; priceable at scoping |
+| Bespoke restriction (e.g. MVT License 1.1) | 1 of 4 across passes 75–76 | A written procedure your client must run and propagate downstream (Pattern 197) |
+
+★ **The base rate is the trap: because the benign case is the common case, the rare one gets waved
+through. The API signature is identical. Open every instance.**
+
+## Pattern 203 — The two-zeros test, and who *not* to sell a compliance tool to
+
+**When to use it.** Before writing "no tooling exists" in any deliverable, and before pitching
+compliance software on any plane where the duty binds a professional rather than a platform.
+
+**Half one — distinguish a true zero from an unusable one.**
+
+| Signal | What it means | Example from this pass |
+|---|---|---|
+| Clean, collision-free term returns **0** | **True zero.** The ground is empty; say so and cite the term. | `UPEPA` → 0 |
+| Term collides with ordinary language and returns **thousands** | **Unusable.** You have measured nothing. | `SLAPP` → 1,372 (a verb) |
+| Hyphenated/qualified form returns **1–5** | **Usable and probably right.** | `anti-SLAPP` → 1 |
+| Headline phrase 0 but **tool names** non-zero | **Not virgin.** Census the tool names too. | pass 75 killed two candidate planes this way |
+
+**Also census the *substrate* before claiming a gap.** This pass's finding only became interesting
+because `docassemble` returned **1,483** repositories while `docassemble anti-SLAPP` returned **0**.
+**A zero next to a large, healthy ecosystem is a demand finding. A zero next to another zero is just
+an unexplored topic.**
+
+⚠️ **And bound the claim honestly.** A repository search measures the *public open-source commons*. It
+does not see a proprietary template inside a firm's document system. Write "no open-source
+implementation exists", never "no software exists".
+
+**Half two — the billing test, before you name a buyer.**
+
+Ask: **who performs the mandatory artefact, and are they paid per copy?**
+
+- **Paid per copy (lawyer, auditor, surveyor, notary):** expect zero open-source supply however
+  binding the duty, and **do not pitch them automation** — you are proposing they bill less. Sell to
+  the party that bears the cost without the fee: the clinic, the NGO, the insurer, the public-defence
+  scheme, the donor.
+- **Compliance is overhead (a platform, a broadcaster, a filer at scale):** automation is the cheapest
+  route for them, supply usually exists already, and your value is integration, not invention.
+
+★ **This is the ninth gate, and it belongs next to pass 75's eighth ("is the duty to produce or to
+refrain?"). Together they predict both the supply and the buyer before a single search is run.**

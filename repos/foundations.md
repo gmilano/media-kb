@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7402,3 +7402,90 @@ did not test. **Not read:** `ooni/spec`'s actual data formats (the licence was b
 specification was not). **Not located:** any published mapping between the CoE Platform, the U.S.
 Press Freedom Tracker and CPJ taxonomies; its absence is asserted from search results only, and
 **absence of a search result is not proof of absence.**
+
+## Pass 76 (2026-12-06) — foundations for the US legal-protection plane: **three `NOASSERTION`s resolved by hand, all three AGPL-3.0, and one of them sits one byte from a different licence family**
+
+The record tier for this plane already exists and is substantial. What was missing was not a platform
+but **a licence answer**: four of the eight repos below report `NOASSERTION` or no licence at all, and
+pass 75 left one of them as an explicit open task.
+
+| Repo | Licence — resolved first-hand this pass | Stars / forks | HEAD | Size | Role on this plane |
+|---|---|---|---|---|---|
+| [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) | **AGPL-3.0** (`LICENSE.txt`, **35,140 B**, sha `8dffdd1473e6`) — API says `NOASSERTION` | 1,082★ / 294f | 2026-12-05 | 291,086 KB | The US docket and opinion corpus. **The counterexample that proves the law**: a high-volume structured court record *does* produce supply. |
+| [jhpyle/docassemble](https://github.com/jhpyle/docassemble) | **MIT** (`LICENSE.txt`, 1,085 B, sha `3bbc8701dbf9`) | 1,021★ / 324f | 2026-12-04 | 383,669 KB | The interview substrate. **Already in this KB (6 prior hits); re-measured, not rediscovered.** |
+| [ushahidi/platform](https://github.com/ushahidi/platform) | **AGPL-3.0, notice only** (`LICENSE.md`, **2,382 B**, sha `bf52494f24b2`; full text in a separate `LICENSE-AGPL`) — **closes pass 75's open task** | 735★ / 509f | 2026-11-27 | 48,622 KB | Incident collection and mapping. ⚠️ The notice **discloses an internal GPLv3 carve-out** for its Data Provider modules plus a 13-library third-party manifest. |
+| [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | **BSD-2-Clause** (`LICENSE`, 1,299 B, sha `f65e400a4777`) | 671★ / 189f | 2026-12-02 | 70,273 KB | Court-site scrapers — how a threat register learns a suit was filed |
+| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | **AGPL-3.0 with a documented MIT carve-out** (`LICENSE.txt`, 36,128 B, sha `c20f65f39ea3`) | 423★ / 209f | 2026-12-03 | 162,607 KB | Records-access platform. **This KB already held both the licence and the 36,128 B figure — I re-confirmed them a week later and claim no discovery.** |
+| [openlegaldata/oldp](https://github.com/openlegaldata/oldp) | **MIT** (`LICENSE`, 1,077 B, sha `7d2a9a05d1db`) | 164★ / 27f | 2026-12-04 | 103,563 KB | Open Legal Data Platform — the permissive case-law publishing stack (built for Germany) |
+| [freedomofpress/pressfreedomtracker.us](https://github.com/freedomofpress/pressfreedomtracker.us) | **AGPL-3.0** | 31★ / 8f | 2026-12-04 | 35,430 KB | The US incident register; the nearest thing to a claimant-side record that exists |
+| [freelawproject/recap](https://github.com/freelawproject/recap) | **NO LICENCE FILE AT HEAD** | 19★ / 7f | **2025-11-13 — dormant 12 months** | 10,766 KB | The browser extension that liberates paywalled federal filings |
+
+**Eight rows, all real, all `ls-remote`-alive at publication.**
+
+### ★★★ The licence finding: a cross-family byte near-collision
+
+`courtlistener`'s AGPL-3.0 file is **35,140 B**. Pass 75 established, first-hand, that the GPL-3.0
+older-text constant is **35,141 B**.
+
+**Two different licence families, one byte apart.**
+
+Pass 75 wrote the governing rule and warned it mattered: *"the byte count narrows the candidate set,
+the sha identifies the file, and only reading the first line and the grant verbs identifies the
+licence."* **This is the first measured instance in this KB where the byte count alone would have
+produced a cross-family error rather than a mere ambiguity** — not AGPL mistaken for AGPL, but AGPL
+mistaken for GPL, which is a materially different obligation for a client running a network service.
+The grant verbs settle it: courtlistener's file says *"GNU Affero General Public License"*, and the
+structure is canonical AGPL (**34,523 B, sha `8486a10c4393`, re-confirmed from `dangerzone` this pass
+for the third independent time**) **plus exactly 617 B** of prepended Free Law Project copyright and a
+modified *"...General Public License below, for more details"* clause.
+
+**QUOTE 34,523 B FOR AGPL-3.0 AND 35,141 / 35,149 B FOR GPL-3.0, AND NEVER INFER THE FAMILY FROM A
+FILE SIZE IN THE 35 KB RANGE.**
+
+### `NOASSERTION`: two causes, opposite consequences, identical API signature
+
+**This KB already holds the rule that a `NOASSERTION` is a signal to read the file and never a finding
+in itself** — an earlier pass reached it from OnionShare, SecureDrop and Alaveteli, and I am not
+re-claiming it. What this pass adds is a **priced taxonomy and a base rate**:
+
+- **(a) An ordinary copyleft licence wearing a header or a carve-out.** Three of the four here:
+  courtlistener (prepended copyright), alaveteli (composite explainer + MIT carve-out for
+  `acts_as_xapian`, under an explicit *"unless otherwise stated in particular files or directories"*),
+  ushahidi (notice-only Markdown + GPLv3 carve-out). **Risk: ordinary copyleft. Priceable.**
+- **(b) A genuinely bespoke restriction.** Pass 75's MVT License 1.1 — 17,791 B, MPL-shaped, with an
+  inserted consensual-use duty of conduct. **Risk: a conduct obligation that travels downstream.**
+
+★ **MEASURED BASE RATE ON THIS PLANE: 3 OF 4 `NOASSERTION`s WERE ORDINARY AGPL.** That is the useful
+number, and it cuts both ways: the common case is benign, which is exactly why the rare case gets
+waved through. **You cannot price the risk until you open the file, and the API signature is identical
+in both cases.** Pattern 202 is the four-step procedure.
+
+### A new constant family, and a warning about organisational licences
+
+**BSD-2-Clause, two instances inside the same organisation, different sizes and different shas:**
+`eyecite` **1,326 B** sha `db2c3c974a69`, opening *"BSD 2-Clause License"*; `juriscraper` **1,299 B**
+sha `f65e400a4777`, opening *"Copyright (c) 2009, Free Law Project"*. Same licence, same maintainer,
+**27 B and a different header convention apart**. ⚠️ **Do not treat an organisation's licence as one
+file, and do not carry a sha from one of its repos to another** — the inverse of pass 75's `ooni/spec`
+vs `ooni/explorer` finding, and the same lesson: **equal licence does not imply equal file.**
+
+**MIT headline-length prediction (pass 75) HOLDS over six new instances measured this pass:** 1,062 /
+1,073 / 1,077 / 1,085 / 1,092 / 1,110 B — all inside the 1,062–1,112 B band, and the two largest are
+again the two with the longest copyright lines. ⚠️ Note that `ALKiln` at 1,073 B is byte-identical in
+*size* to `uwazi`'s MIT file already tabled in this KB — **a size coincidence across unrelated repos,
+which is precisely why size is not identity.**
+
+### The controlled counterexample, inside one legal system and one decade
+
+The force of this pass's central claim comes from holding the jurisdiction constant and varying only
+the artefact's shape:
+
+| Artefact, all US courts, all current | Open-source supply |
+|---|---|
+| The **special motion to dismiss** (39 state statutes, 17 on one uniform text) | **0 repositories** |
+| The **docket and opinion record** (millions of items, fixed structure) | CourtListener **1,082★ / 294f**, juriscraper **671★**, eyecite **307★** — all pushed within four days |
+| The **public-records request** (templated, high volume) | Alaveteli **423★ / 209f**, and 206 repositories match the query |
+
+**Same courts. Same decade. The difference is not the law, and not whether a document must be
+produced. It is whether one party must produce the document thousands of times without being paid per
+copy.**

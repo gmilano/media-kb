@@ -10,6 +10,107 @@ updated: 2026-12-06
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-06 — pass 78: the MIT constant moves by exactly one byte, and the cause is the end-of-file newline (**pass 77 proved the fingerprint moves; this pass names the byte, and finds two more licence-defect forms doing it**)
+
+> This section is about the **infrastructure and the measurement method**, not the domain. The domain
+> tier for pass 78 is in `agents/trending.md`.
+
+### ★★★ The measurement that closes pass 77's open question
+
+Pass 77 measured five independent Apache-2.0 files, found **one normalised hash but four different
+raw byte counts**, and concluded that *"the fleet has been fingerprinting licences by a number that
+moves"* — without identifying what moved it. **This pass isolates the variable on a different
+licence family.**
+
+Nine MIT files from this plane, normalised the prescribed way (`^Permission` → EOF):
+
+| Repo | Raw bytes | Raw words | Normalised bytes | Normalised words | Normalised sha256 |
+|---|---|---|---|---|---|
+| `matijakolaric-com/django-music-publisher` | 1,077 | 169 | **1,023** | **162** | `f9c4c77baa38` |
+| `musicmetadata/edi` | 1,074 | 169 | **1,023** | **162** | `f9c4c77baa38` |
+| `musicmetadata/territories` | 1,072 | 169 | **1,023** | **162** | `f9c4c77baa38` |
+| `musicmetadata/cwr2` | 1,071 | 169 | **1,023** | **162** | `f9c4c77baa38` |
+| `buildwithtolu/cueclear` | 1,078 | 169 | **1,023** | **162** | `f9c4c77baa38` |
+| `lucylow/soundwave_cue_sheet_palooza` | 1,063 | 167 | **1,023** | **162** | `f9c4c77baa38` |
+| `weso/CWR-DataApi` | 1,109 | 176 | **1,022** | **162** | `21a2121221d2` |
+| `weso/CWR-Validator` | 1,070 | 170 | **1,022** | **162** | `21a2121221d2` |
+| `agreen757/cwr_csv_converter` | 1,078 | 171 | **1,022** | **162** | `21a2121221d2` |
+
+**Nine files. Nine different raw byte counts. Five different raw word counts. TWO normalised
+sha256 values. And all nine have EXACTLY 162 normalised words.**
+
+The two sha families were diffed against each other. **The entire difference is
+`\ No newline at end of file`** — `od -c` confirms one family ends `S O F T W A R E . \n` and the
+other ends `S O F T W A R E .`. The licence text is character-identical otherwise.
+
+⇒ ***!!! **THE RULE, NOW WITH THE CAUSE NAMED: A NORMALISED LICENCE HASH SPLITS INTO TWO FAMILIES ON
+THE PRESENCE OR ABSENCE OF ONE TRAILING NEWLINE. A FLEET THAT KEYS "IS THIS CANONICAL MIT?" ON A
+sha256 WILL MISCLASSIFY ROUGHLY A THIRD OF GENUINE MIT FILES — NOT BECAUSE THE LICENCE DIFFERS BUT
+BECAUSE AN EDITOR DID OR DID NOT ADD A FINAL `\n`. **THE WORD COUNT IS THE STABLE INVARIANT: 162 FOR
+MIT. REPORT IT, AND STRIP THE TRAILING NEWLINE BEFORE HASHING.** This is the generalisation of pass
+77's finding from Apache-2.0 to MIT, and it supersedes any earlier note in this KB that quotes a
+single canonical MIT sha as authoritative** !!!***
+
+### ★★★ Two further licence-defect forms, and the second one inverts its own signal
+
+**(1) `zappbrandigan/cwr-parser` — the LICENSE file is the Apache-2.0 *notice*, not the licence.**
+**555 bytes / 82 words** / sha `649f71fb4fe5`, against the 11,357-byte canonical Apache text — that is
+**4.9% of the licence**. It is not truncated: `od -c` shows it ends cleanly at
+`limitations under the License.` with **no trailing newline and no ellipsis**. What it contains is
+exactly the boilerplate that Apache's own appendix instructs authors to apply **to their source
+files**: the copyright line, "Licensed under the Apache License, Version 2.0", the
+`http://www.apache.org/licenses/LICENSE-2.0` URL, and the AS-IS paragraph. The GitHub API returns
+`NOASSERTION` for precisely the right reason — **this is a pointer to a licence, not a licence.**
+
+⚠️ **The consequence is real but narrow, and it is a condition rather than a blocker:** Apache-2.0
+**§4(a)** requires a redistributor to **give recipients a copy of the License**. A repository whose
+`LICENSE` is only the notice has not shipped that copy, so **anyone redistributing this code must
+vendor the full 11,357-byte text themselves.** The grant is unambiguous; the *redistribution
+housekeeping* is the author's omission and becomes the integrator's task. **Usable. Not free of
+obligation.**
+
+**(2) `recoupable/skills` — AGPL-3.0 text wrapped in a non-commercial field-of-use preamble, and
+this is the most dangerous form this KB has recorded.** 35,056 bytes / 5,596 words,
+`APPENDIX` = 0, `GNU AFFERO` = 1, `Affero` = 15. The AGPL text is present and looks canonical. **But
+the file's FIRST LINE is `This project is licensed under the AGPL-3.0 for non-commercial use.`,
+followed by a `Commercial Use` section.**
+
+⇒ ***!!! **EVERY LICENCE DEFECT THIS FLEET HAS CATALOGUED SO FAR WAS A *SUBTRACTION* — A TRUNCATION,
+A MISSING APPENDIX, A CLIPPED CLAUSE — AND THE INSTRUMENT FOR ALL OF THEM IS "CHECK WHETHER THE
+EXPECTED TEXT IS THERE". THIS ONE IS AN *ADDITION ABOVE THE TEXT*, AND IT DEFEATS THAT INSTRUMENT
+COMPLETELY: THE EXPECTED TEXT **IS** ALL THERE. A PROBE THAT GREPS `GNU AFFERO` AND CONCLUDES
+"AGPL-3.0" GETS THE **COMMERCIAL** ANSWER EXACTLY BACKWARDS — AGPL-3.0 PERMITS COMMERCIAL USE UNDER
+RECIPROCITY, WHILE THIS FILE FORBIDS IT OUTRIGHT WITHOUT A SEPARATE DEAL. **READ THE FIRST LINE
+BEFORE THE FAMILIAR HEADER. A FIELD-OF-USE RESTRICTION LIVES ABOVE THE LICENCE, WHERE NOBODY
+LOOKS.** For Globant client work this repository is **OUT** absent a commercial licence** !!!***
+
+And the benign control, for contrast: **`aporia-records/APORIA-Works-Registration` is 35,141 bytes**
+— the canonical GPL-3.0 byte count, matching the figure this fleet measured for `IARC-CSU/CanReg5` in
+healthcare c25. **Copyleft, unambiguous, correctly reported by the API.**
+
+### ⚠️ An instrument blind spot, declared rather than papered over
+
+**`kennyczadzeck/cwr-python` has NO measured licence, and that is NOT the same as having none.**
+`git ls-remote -h` resolves it **ALIVE** at `refs/heads/master` commit `a7683525a87b`. But **all
+eleven licence filename variants 404 on `HEAD`, and so do `README.md`, `README.rst`, `README.txt`,
+`setup.py`, `.gitignore` and `README` — on `HEAD` *and* on the explicit `master` branch.** The
+positive control fails, so the probe is **blind**, not negative.
+
+⇒ ***!!! **THE PRESCRIBED POSITIVE CONTROL IS `README.md` = 200. IT RETURNED **404 ON FIVE OF
+TWENTY** REPOSITORIES THIS PASS — FOUR OF THEM SIMPLY BECAUSE PYTHON PROJECTS OF THAT VINTAGE SHIP
+`README.rst` (confirmed 200 on all four). **A SINGLE-FILE POSITIVE CONTROL SILENTLY CONVERTS "I
+CANNOT SEE" INTO "IT IS NOT THERE" — WHICH IS HOW AN UNLICENSED REPO GETS WRITTEN DOWN AS A FINDING.
+USE A LADDER: `README.md`, `README.rst`, `setup.py`, `.gitignore`. AND WHEN THE WHOLE LADDER FAILS,
+REPORT "UNMEASURED", NEVER "UNLICENSED".** !!!***
+
+### ★ And one row that proves why `git ls-remote` runs at publication time
+
+**`10x-smitty/mcp-music-rights` is in the GitHub search index — description "MCP server for music
+performance rights database queries", which is squarely on-plane — and `git ls-remote --exit-code -h`
+refuses it. It is DEAD: deleted, renamed or made private since indexing.** It is not written as a row
+anywhere in this pass. **The search index is not a liveness check; a 404 is not a finding.** Three
+invented negative controls were run in the same batch and all three correctly came back DEAD.
+
 ## 2026-12-06 — pass 77: the Apache-2.0 constant, re-measured across five organisations (**one normalised hash, four raw byte counts, and two unrelated projects shipping a byte-identical file**)
 
 > This section is about the **infrastructure and the measurement method**, not the domain. The domain

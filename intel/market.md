@@ -2510,6 +2510,43 @@ publisher will fund in 2026.
 - ⚠️ **Informed gap:** no US return-rate figure was located, and no AAM-format open implementation
   exists. Both are questions for the client's circulation director, who is the buyer.
 
+### Pass 78 (2026-12-06) — the music performing-rights reporting & distribution layer in North America
+
+**The regulatory position.** The **Music Modernization Act** created the **Mechanical Licensing
+Collective (MLC)** and its blanket licence. A **2020 Federal Register interim rule** required the MLC
+to provide **bulk, machine-readable API access** to the **public musical works database** by
+**2021-12-31**, to make that database publicly searchable **in real time and free of charge**, and it
+records that **the data is not owned by the MLC or its vendor**. The **ASCAP and BMI consent decrees**
+remain the backdrop to the performance side.
+
+**The artefact, and its published price.** Bulk delivery is **DDEX BWARM** — *Bulk communication of
+Work And Recording Metadata* — **twelve tab-delimited TSV files, one per table, over SFTP**, as weekly
+snapshots covering works, parties, sound recordings, and products/releases. WIPO materials give
+**US$100 one-time setup** (including one month of weekly snapshots) plus **US$25/month**, cancellable.
+⚠️ **These figures come from an older WIPO presentation and were NOT confirmed against themlc.com.**
+
+**🔴 The structural event of 2026, and it is the finding of this pass.** **BMI announced on
+2026-05-19 an agreement to acquire Soundmouse — the cue-sheet management platform — from Orfium**, to
+build "the largest and most comprehensive cue sheet database in the global audiovisual marketplace".
+Closed **June 2026**. **David McIninch** appointed General Manager; **Todd Horvath** (BMI President
+and COO) oversees operations; funded from BMI **operating cash**, stated **not to impact royalty
+distributions**; BMI "will remain one of its biggest clients". **Sourced from BMI's own newsroom plus
+four independent trade outlets.** ⇒ **A performing-rights organisation now owns the layer that
+produces the evidence it pays against.**
+
+**Key players.** BMI (and Soundmouse), ASCAP, SESAC, AllTrack, **the MLC**, **Music Reports** (cue-sheet
+management, analytics, and automated usage reporting to PROs), **Orfium**, **ACRCloud**
+(fingerprint-based broadcast monitoring that generates cue sheets automatically), **Cue Sheet
+Solutions** and **CueTrak**.
+
+**The open layer.** `arod1213/mlc-reader` (Rust, 2026-10-27) pulls the BWARM dump into libsql/SQLite —
+**and is unlicensed**, so **the one bulk dataset a client can simply buy has no lawful open reader**.
+`matijakolaric-com/django-music-publisher` (MIT, 98★) is the only end-to-end permissive back office.
+
+**Opportunity.** The publisher/producer side: **filing quality and matching throughput**, built on the
+MIT stack, with the MLC bulk feed as the authority. ⛔ **Not a replacement for a society's system** —
+and on the cue-sheet side the incumbent is now owned by a PRO.
+
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5316,6 +5353,48 @@ the distribution company **On-The-Dot** to Novus; *City Press* closure announced
   date is announced, not confirmed. **None of these may be dated or quoted in client material without
   a primary reading.**
 
+### Pass 78 (2026-12-06) — the music performing-rights reporting & distribution layer in EMEA
+
+**🥇 The regulatory position, and it is the strongest commercial hook on this plane anywhere in the
+world.** **Directive 2014/26/EU (the CRM Directive), Article 13(1):** a collective management
+organisation must distribute and pay rightholders **as soon as possible and no later than NINE MONTHS
+from the end of the financial year** in which the revenue was collected. **Article 15** applies the
+same nine-month limit to payments **between** CMOs. Sums that cannot be paid because the rightholder
+cannot be identified or located must be **held separately in the accounts**.
+
+**The deadline may be exceeded only for objective reasons, and the Directive names them:** delays in
+**reporting by users**; delays in **identifying rights or rightholders**; and delays in **matching
+information on works with rightholders**. **Recital 29** limits this to causes **beyond the
+organisation's control**. Ireland's implementing regulations (**S.I. No. 156/2016**) add a duty to
+**give rightholders the reasons** for any overrun.
+
+⇒ ***!!! **THE STATUTE NAMES THE AI TASK AS THE LAWFUL EXCUSE FOR MISSING ITS OWN DEADLINE. NO OTHER
+PLANE IN THIS KB HAS THAT. THE PROPOSAL DOES NOT HAVE TO ESTABLISH THAT MATCHING IS THE EXPENSIVE
+PART — ARTICLE 13(1) ALREADY DOES.** AND THE BUYER FOLLOWS FROM IT: NOT THE COMPLIANCE OFFICER, BUT
+WHOEVER IS MEASURED ON THE **UNDISTRIBUTED BALANCE** HELD UNDER ART 13. ASK FOR THAT NUMBER FIRST** !!!***
+
+⚠️ **The counterweight, stated so a pitch does not fail in the room:** a CMO that can lawfully
+*attribute* a delay to matching has weaker incentive to fix it than one that cannot. The lever is the
+black-box balance and the Irish-style duty to explain, not the deadline alone.
+
+**Key players.** **PRS for Music** (UK), **GEMA** (Germany), **SACEM** (France), **SGAE** (Spain),
+**SIAE** (Italy), **BUMA/STEMRA** (Netherlands), **STIM** (Sweden), and **CISAC** as the standards body
+behind **CWR** and **CRD**. ⚠️ **AGICOA's historical 12-month distribution window is documented as
+having conflicted with the nine-month rule** — a useful precedent that the deadline bites.
+
+**The open layer, and it is European by origin.** `weso/CWR-DataApi` (MIT, 42★, **37 forks** — the
+most-forked artefact on the plane) carries `Copyright (c) 2014 WESO`, the Web Semantics research group
+at the **Universidad de Oviedo**. ⚠️ **Two of WESO's three CWR repositories have not been pushed since
+2015.** The remaining permissive layer is one individual's work (see `repos/foundations.md`).
+
+**Opportunity.** **The highest-value engagement on this plane globally**, because the clock is
+statutory and the excuse clause names the deliverable. Instrument Art 13 compliance, drive down the
+unidentified balance, and keep the human signature on anything that moves money.
+
+**Gap.** ⚠️ **No national implementing measure other than Ireland's was opened. No 2026 enforcement
+action under Art 13 was located.** `Verwertungsgesellschaft GEMA Abrechnung` → **0** repositories;
+`SGAE repertorio` → **0**. **The Nordic and German societies have no measured open-source layer at all.**
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8020,6 +8099,47 @@ stating the objective is **not** to replace the hawker network overnight.
 - ⚠️ **Informed gaps:** no national hawker headcount located for India; the Jan–Jun 2026 ABC national
   total was not located (coverage is almost entirely one trade outlet); the two Japanese ABC-derived
   title figures are unconfirmed. **Korean, Chinese and Indonesian trade sources were not searched.**
+
+### Pass 78 (2026-12-06) — the music performing-rights reporting & distribution layer in APAC
+
+**★★ The regulatory position, and it arrived through competition law rather than copyright law.** The
+**Japan Fair Trade Commission** found in **2009** that **JASRAC's** blanket collection method —
+broadcasters paying a flat **1.5% of annual broadcasting revenue** for unlimited use of
+JASRAC-managed works — constituted **private monopolisation**, because a competitor's works could
+never be chosen at the margin. The rival **e-License** sought revocation of the JFTC's disposition.
+The **Supreme Court of Japan ruled on 2015-04-28**, upholding the Tokyo High Court and **remanding to
+the JFTC**; the matter **closed in 2016** when JASRAC withdrew its petition for redress.
+
+**And the engineering consequence, which is what makes this a plane and not a news item: JASRAC
+amended its distribution rules to distribute broadcast royalties on a PER-SECOND-OF-USE basis.**
+
+⇒ ***!!! **PER-SECOND DISTRIBUTION IS THE RESIDUE OF AN ANTITRUST REMEDY, NOT A REPORTING PREFERENCE.
+IT FIXES THE RESOLUTION OF THE REQUIRED DATA AT SECOND LEVEL — WHICH MEANS FINGERPRINT DETECTION
+RECONCILED AGAINST A CUE SHEET, NOT A HAND-KEYED LOG — AND THE CLIENT CANNOT DESCOPE IT TO SAVE
+COST. THIS IS THE FIRST TIME IN THIS KB THAT A **COMPETITION AUTHORITY** CREATED AN ENGINEERING
+REQUIREMENT** !!!***
+
+**Key players.** **JASRAC** and **NexTone** (Japan), **KOMCA** (Korea), **MCSC** (China), **APRA AMCOS**
+(Australia/New Zealand), **CASH** (Hong Kong), **MÜST** (Taiwan), **IPRS** (India). JASRAC has also
+partnered with **YouTube Content ID** for identification at platform scale.
+
+**⚠️ The architectural constraint to carry into any APAC proposal**, inherited from healthcare c25's
+PMDA finding and consistent with this plane's audit character: **regulators in the region prefer
+locked algorithms over continuously-learning ones.** A detection model must be **frozen and versioned
+per reporting period** — an agent that silently re-learns cannot support a disputed per-second claim.
+
+**The open layer: none, in any local language.** `音楽著作権 JASRAC` → **0** repositories ·
+`音乐版权 著作权 分配` → **0**. ⇒ **This directly reverses healthcare c24's conclusion that the
+permissive code on under-served planes is written by Japan and China. On this plane, with a Supreme
+Court ruling and a per-second distribution rule in force, there is nothing.**
+
+**Opportunity.** Per-second usage reconciliation for Japanese broadcasters (`compose/patterns.md`
+P211) — the obligation is unambiguous, the resolution is mandated, and the open layer is empty.
+
+**Gap.** ⚠️ **No primary text was read: not the JFTC decision, not the Supreme Court judgment, not
+JASRAC's amended distribution rules.** All of it is secondary channel, and **the JASRAC material is
+from 2015–2016 — the 2026 state of the per-second rule is NOT confirmed.** Korea, Taiwan, Hong Kong,
+China and India were not measured for an open-source layer beyond the zero-result queries above.
 
 ### LATAM
 
@@ -10806,6 +10926,52 @@ A Brazilian commercial vendor advertises automatic renewal control and **deliver
   Colombian circulation-audit figure was searched for**; and **no press-specific distribution software,
   open or commercial, was found anywhere in the region** — the market is served by general-purpose
   last-mile SaaS.
+
+### Pass 78 (2026-12-06) — the music performing-rights reporting & distribution layer in LATAM
+
+**🥇 The regulatory position, and for once the statute mandates a public dataset rather than merely
+imposing a duty.** **Brazil's Lei 12.853/2013** amended Lei 9.610/98 and inserted **art. 98-B**:
+collective management associations must give **"publicidade e transparência", through their own
+websites**, to their **methods of calculation and their criteria for collection and distribution** —
+**expressly including "planilhas de utilização"** (usage spreadsheets). The same reform obliges
+associations to **seek operational efficiency, including by reducing administrative costs**, and gives
+rightholders access to their credit balances. The reform followed a Senate inquiry into ECAD and
+brought the associations under ministerial habilitation.
+
+**The operating rules, located and dated:**
+
+| Instrument | Revision | What it fixes |
+|---|---|---|
+| ECAD **Regulamento de Distribuição** | **2025-12-10** | Direct and indirect distribution; **66.67% authorial / 33.33% neighbouring**; measures against registration fraud and data falsification |
+| ECAD **Regulamento de Arrecadação** | **2026-04-17** | Cites Lei 12.853/13 as the basis of unified collection and distribution; **sanctions for supplying false or incomplete information to ECAD** |
+
+⇒ ***!!! **ALMOST EVERY LATAM FINDING IN THIS FLEET HAS THE SHAPE "THE OBLIGATION EXISTS, THE SUPPLY
+DOES NOT, AND WE INFERRED THE GAP". HEALTHCARE c25 IMPROVED ON IT ONCE WHEN CHILE'S STATE AUDITOR
+CERTIFIED A FAILURE. **THIS IS BETTER AGAIN AND IN THE OPPOSITE DIRECTION: THE STATUTE MANDATES A
+PUBLIC, MACHINE-READABLE-BY-INTENT ARTEFACT.** A LATAM ENGAGEMENT HERE STARTS WITH DATA IN HAND
+INSTEAD OF AN ACCESS NEGOTIATION — THE LARGEST COST DIFFERENCE BETWEEN A LATAM AND A NORTH AMERICAN
+START ANYWHERE IN THIS KB** !!!***
+
+**Key players.** **ECAD** and its member associations — **UBC**, **ABRAMUS**, **AMAR**, **SICAM**,
+**SBACEM**, **ASSIM** — plus **SADAIC** (Argentina), **SCD** (Chile), **SAYCO** (Colombia),
+**SACM** (Mexico), **APDAYC** (Peru).
+
+**The open layer: none.** `direitos autorais ECAD música` → **0** repositories ·
+`derechos de autor gestión colectiva música` → **0** · **`SADAIC` → 7 repositories and ALL SEVEN are
+off-plane** (a web mockup, two test pages, a CISA certification course). **Attributed row by row, not
+counted.**
+
+**Opportunity.** `compose/patterns.md` **P212**: harvest the published planilhas, encode the
+distribution criteria as executable rules, **recompute a published distribution and deliver the
+reconciliation**. For a rightholder it is an entitlement review; for an association it is the
+transparency duty discharged with evidence. ⚠️ **And the statute penalises false or incomplete
+information to ECAD — so the pipeline must abstain under low confidence rather than fill.**
+
+**Gap.** ⚠️ **The 15% administrative-retention cap attributed to the reform comes from a secondary
+legal blog and the statutory provision was NOT opened. No 2026 compliance assessment of the art. 98-B
+transparency duties was located. The ECAD regulations were located as PDFs and their revision dates
+read, but their substantive text was not fully read.** Argentina, Mexico, Colombia, Chile and Peru
+have **no measured framework** on this plane beyond the society names above.
 
 ## Globant positioning
 
@@ -15352,3 +15518,96 @@ session's network settings; one call was spent and not retried, per standing pra
 | Korean, Chinese, Indonesian, Arabic and Hindi trade sources on print distribution | **Not searched.** German was searched and returned a real regulatory finding with **0** repositories |
 | Whether any of the 12 unlicensed on-plane repositories would be relicensed on request | **Not asked. Nobody has ever asked, on any plane, in 77 passes** |
 | ⚠️ **Structural defect in this file:** `## Opportunities by region` appears **twice** — line 91 (the canonical block, 4 regions, where passes 75–77 append) and line 14399 (a historical duplicate with its own 4 regions) | **Measured, not fixed. Pass 77 appended to the line-91 block only, consistently with passes 75 and 76. Recorded so a future pass can decide deliberately rather than discover it by accident** |
+
+## Market size — pass 78 addendum (2026-12-06): performing-rights reporting is **not sized at all**, the proxies disagree **4.6×**, two located pages still display their own placeholders — and the two narrowest figures agree to **6%**, which may be agreement or may be one source copied twice
+
+### ⛔ The refusal first
+
+**Tenth-plus consecutive confirmation of the retail 8/10/23 rule.** There is **no market figure** for
+cue-sheet reporting, performing-rights reporting, or CMO distribution software. No source produced
+one, and this section records that rather than filling it.
+
+**The adjacent categories, with base years as published, and they do not agree:**
+
+| Category | Figure | Base year | Source quality |
+|---|---|---|---|
+| Music **publishing administration** software | **US$1,240 M** → US$3,290 M by 2035 (CAGR 10.2%) | 2025 | Market-research vendor |
+| Music **royalties management** solution | **US$1.31 B** | 2025 | Different market-research vendor |
+| Music **copyright management** software | **US$2.4 B** (projected) | 2026 | Market-research vendor |
+| Music **rights management** (broad) | **US$8 B** | 2025 | Market-research vendor |
+| Music **rights management** (broad, different firm) | **US$12.4 B**, CAGR 8.3% (2026–34) | 2025 | Market-research vendor |
+| Music **rights management** (broad, third firm) | US$9.03 B by 2032, CAGR 5.2% | 2032 | Market-research vendor |
+| "Music copyright" | **US$36,924.63 M** | 2026 | ⛔ **Outlier — far broader scope, and a two-decimal precision on a $36.9B figure is itself a tell** |
+| Music royalties management solution | **US$2 B** | **2022** | ⛔ **NOT CITABLE — the page's only concrete figure; its 2026 fields still read `USD XXX million`** |
+| Music royalties management solution | — | 2026 | ⛔ **NOT CITABLE — the page leaves its 2026 value blank** |
+
+**Highest over lowest within the broad category = 4.6× ($36.92B vs $8B).**
+⚠️ **None of these sizes the plane.** They size *rights management* or *copyright management* at
+large; **the reporting and distribution layer is a sub-component none of them isolates.**
+
+### ★ The one observation worth carrying, stated with its own caveat
+
+**The two narrowest proxies agree to within 6%** — US$1.24B (music publishing administration software,
+2025) and US$1.31B (music royalties management solution, 2025). That is unusually tight for this KB,
+where pass 77 recorded 3.17× and pass 32 recorded ~28×.
+
+⚠️ **But they are DIFFERENTLY-NAMED categories from different firms, so the tightness is ambiguous:
+it is either two independent measurements converging or one underlying source copied twice. This KB
+cannot tell which, and the distinction matters.** One useful scope confirmation did come out of it:
+the publishing-administration report **explicitly lists "royalty accounting and payment processing" as
+a segment and "collective management organizations" as an end-user class** — which is the first
+published confirmation this KB has that the plane is recognised as a market segment at all.
+
+### ★ What can be stood behind without a market figure
+
+The countable units for a client conversation, none of which need a market size:
+
+1. **The undistributed balance** — sums held separately under CRM Directive Art 13 because the
+   rightholder could not be identified. **This is the KPI the statute itself creates.**
+2. **Days to distribution** against the **nine-month** statutory deadline.
+3. **Match rate** on incoming usage lines, and the **abstention rate** beneath it.
+4. **Cost per registration filed**, against the reform duty in Brazil to reduce administrative cost.
+5. **Seconds of use reconciled** per broadcast, for a JASRAC-facing client.
+
+### ⚠️ Marked explicitly as NOT CITABLE in this pass
+
+Every regulatory figure and date below is a **search result with a named source, not a primary
+reading**. **This is the 23rd consecutive fleet pass without a primary regulatory text.**
+
+- **CRM Directive 2014/26/EU** Art 13(1), Art 15 and Recital 29 — the nine-month rule and its
+  objective-reason list are reported consistently across EUR-Lex-derived summaries and a WIPO Lex
+  entry, **but the Directive itself was not opened in this session.**
+- **Ireland S.I. No. 156/2016** duty to give reasons for delay.
+- **Brazil Lei 12.853/2013 / art. 98-B of Lei 9.610/98** — the `planilhas de utilização` obligation,
+  and the **15% administrative retention cap, which comes from a secondary legal blog and is
+  unverified against the statute.**
+- **ECAD's Regulamento de Distribuição (rev. 2025-12-10)** and **Regulamento de Arrecadação
+  (rev. 2026-04-17)** — located as PDFs with revision dates read; **substantive text not fully read.**
+- **All JASRAC/JFTC material**: the 2009 finding, the **1.5% of annual broadcasting revenue** rate,
+  the **2015-04-28** Supreme Court ruling, the 2016 withdrawal, and the **per-second distribution
+  rule**. Sources are 2015–2016; **the 2026 state is NOT confirmed.**
+- **The 2020 Federal Register interim rule** on the MLC public database and the 2021-12-31 bulk-API
+  deadline.
+- **The MLC bulk-access prices ($100 setup / $25 month)** — from an older WIPO presentation, **not
+  confirmed against themlc.com.**
+- **The BMI/Soundmouse acquisition** — this one is the **best-sourced item in the pass**: BMI's own
+  newsroom plus four independent trade outlets, with the May announcement, the June close, the seller
+  (Orfium) and both named executives consistent across them. **Still not a filing.**
+
+### 📋 Gap register — pass 78
+
+| Gap | Status |
+|---|---|
+| Primary regulatory text (CRM Directive, Lei 12.853, JFTC/Supreme Court, Federal Register) | **23rd consecutive pass without one.** All findings this pass are secondary channel |
+| **Does a non-Soundmouse cue sheet get equal-terms acceptance after the BMI acquisition?** | **THE #1 OPEN ACTION.** It is the falsifier for this pass's headline term, and it is answerable by one question to one society |
+| JASRAC per-second distribution rule — **current 2026 status** | **Not confirmed.** Sources are 2015–2016. The whole APAC pattern rests on it |
+| Licence for [arod1213/mlc-reader](https://github.com/arod1213/mlc-reader) | **Not asked.** The most directly useful artefact on the plane, unusable as found |
+| Licence for [label-tools/php-cwr-exporter](https://github.com/label-tools/php-cwr-exporter) and [matijakolaric-com/python-10-digit-ipi-name](https://github.com/matijakolaric-com/python-10-digit-ipi-name) | **Not asked.** The second is by the same author as the MIT layer, so it is almost certainly an oversight and the cheapest ask in the set |
+| **Whether any unlicensed on-plane repo would be relicensed on request** | ⚠️ **Still not asked — 78 passes, every plane. Pass 77 wrote "nobody has ever asked". Pass 78 has now named four specific, cheap, individually-addressable asks. PAY IT OR RETIRE IT** |
+| Library-level acceptance tests for P209–P212 | **NOT EXECUTED — `pip install` from PyPI was denied in this session.** ⚠️ **Named blocker, not a habit: the next pass should vendor the MIT sources directly (the licences permit it) or run in an environment that allows installs.** The *measurement* instrument (P213) **was** executed |
+| `kennyczadzeck/cwr-python` licence | **UNMEASURED, not absent** — alive at `master` `a7683525a87b`, but every licence variant **and every positive control** 404s |
+| ERP modules — **performing-rights plane** | ✅ **PAID AND RETIRED for this plane.** `dolibarr royalty module` 0 · `odoo royalty management` 0 · `odoo music publishing` 0 · `ofbiz royalty` 0 · `erpnext royalty` 1 **and it is a MINING royalty engine**. 📌 **Pass 77's separate *circulation*-module question is NOT paid here** |
+| Nordic / German / French CMO open-source layer | **Measured only by zero-result queries.** Not searched by country or in Nordic languages |
+| Africa; Korea, Taiwan, Hong Kong, China, India | **Not measured** on this plane. Africa is now the **fourth consecutive pass** unmeasured |
+| ⚠️ **Structural defect in this file, re-confirmed:** `## Opportunities by region` appears **twice** — line 91 (canonical, 4 regions, where passes 75–78 append) and a second historical duplicate with its own 4 regions | **Measured, not fixed.** Pass 78 appended to the line-91 block only, consistently with 75–77. ⚠️ **Pass 77 recorded the duplicate at "line 14399"; it is now at line 14601 and will keep drifting. Anchor by content and restrict to the tree range, never by line number** |
+| ⚠️ **Region-block depth is inconsistent in this file** | **Measured: 25 passes used `###`, 12 used `####`. Pass 77 used `####`, which nested its blocks INSIDE pass 76's `###` block. Pass 78 uses `###`**, matching the majority, passes 73–76, and the prompt's contract. **Recorded so a future pass chooses deliberately** |

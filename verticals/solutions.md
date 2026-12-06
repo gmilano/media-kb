@@ -4085,3 +4085,77 @@ subscription is margin on a schema. Sell the schema plus integration, priced per
 
 ⇒ **Everything numbered 1–3 is yours to write. Everything under it (matrices, solver, rostering) is
 BSD-2 / MIT / Apache-2.0 and was pushed this week. See Patterns 204–208.**
+
+## The performing-rights, cue-sheet & royalty-distribution platform tier — added 2026-12-06 (pass 78)
+
+> **Read this first: there is exactly ONE adoptable open platform on this plane, and one individual
+> owns the copyright in it.** That is a different sentence from both of the last two passes. Pass 76
+> and pass 77 each reported "the engine is a permissive commodity, the schema is the deliverable".
+> Here **the platform itself exists and is permissive** — and the risk has moved from *build* to
+> *concentration*.
+
+### What exists, by layer
+
+| Layer | Best open option | Licence | Stars | Adopt? |
+|---|---|---|---|---|
+| **Publisher back office (end to end)** | [matijakolaric-com/django-music-publisher](https://github.com/matijakolaric-com/django-music-publisher) | **MIT** (162 normalised words, verified by bytes) | **98★ / 61 forks** | ✅ **Yes — this is the one.** Works + writers + CWR output + royalty processing, actively pushed 2026-11-08 |
+| **CWR grammar / parsing & validation** | [weso/CWR-DataApi](https://github.com/weso/CWR-DataApi) | **MIT** (162 normalised words) | 42★ / **37 forks** | ✅ Yes — the most-forked thing on the plane |
+| **CWR generation** | [musicmetadata/cwr2](https://github.com/musicmetadata/cwr2) | **MIT** | 1★ | ✅ Yes — generation, not just reading |
+| **Distribution leg (CRD)** | [musicmetadata/edi](https://github.com/musicmetadata/edi) | **MIT** | 7★ | ✅ Yes, with eyes open — thin, and the only open handle on CRD |
+| **Territory / share arithmetic** | [musicmetadata/territories](https://github.com/musicmetadata/territories) | **MIT** | 10★ | ✅ Yes — load-bearing, unglamorous |
+| **US bulk works data (MLC BWARM)** | [arod1213/mlc-reader](https://github.com/arod1213/mlc-reader) | ⛔ **NONE** | 1★ | ⛔ **No — unlicensed.** The most useful artefact on the plane, and unusable as found |
+| **PHP route** | [aporia-records/APORIA-Works-Registration](https://github.com/aporia-records/APORIA-Works-Registration) | **GPL-3.0** (35,141 B canonical) | 16★ | ⚠️ Reference only — copyleft, and frozen since 2018 |
+| **Cue-sheet capture from a locked edit** | [buildwithtolu/cueclear](https://github.com/buildwithtolu/cueclear) | **MIT** | 0★ | ✅ As a **reference pipeline**, not a product |
+| **Agentic entry point** | [AENDYSTUDIO/ndp-mcp](https://github.com/AENDYSTUDIO/ndp-mcp) | **MIT** | 0★ | ⚠️ Promising shape, zero adoption, not wired to any society's intake |
+| **CMO / society back office** | **nothing** | — | — | ⛔ **Does not exist.** See below |
+
+### ⛔ What does not exist, stated plainly
+
+- **No open collecting-society back office, anywhere.** `collecting society management system` → **1**
+  repository and it is a school electronics project. `performance royalty distribution system` → 10
+  and **the top three are repositories whose entire content is a copy of the GPL text**.
+  `royalty accounting open source` → 7 and **the top three by stars (235★, 98★, 53★) are copies of the
+  Bee Movie script** — a known GitHub junk cluster. **Four queries, zero systems.**
+- **No licensed music-publishing platform besides the one above.**
+  `music publishing administration platform` → **4** repositories. Three are alive, dated 2026, and
+  **all three carry no licence file in five variants** (positive control `README.md` = 200 on all
+  three, so this is measured, not blind): [blueprintmediatech/RAYPUB](https://github.com/blueprintmediatech/RAYPUB),
+  [nigeriavevo5-gif/veylora-platform](https://github.com/nigeriavevo5-gif/veylora-platform),
+  [biggraybeatz/smgpub-enterprise-platform](https://github.com/biggraybeatz/smgpub-enterprise-platform).
+  **0★ each. Unusable, but they show the demand is being felt.**
+- **⚠️ No ERP module — and this pass PAYS the standing ERP item for its own plane rather than
+  carrying it a sixth time.** Measured directly: `dolibarr royalty module` → **0** ·
+  `odoo royalty management` → **0** · `odoo music publishing` → **0** · `ofbiz royalty` → **0** ·
+  `odoo rights management music` → **0** · `erpnext royalty` → **1**, and that one is
+  **`erpnext-mining-mineral-royalty-etp-transit-pass` — a MINING royalty engine.**
+  ⇒ ***!!! **A FOURTH HOMONYM FAMILY ON THIS PLANE, AND IT LIVES INSIDE THE ERP VOCABULARY: IN
+  ERP-LAND "ROYALTY" MEANS A MINERAL-EXTRACTION PAYMENT, NOT AN AUTHOR'S SHARE. ANY FLEET PASS THAT
+  CENSUSES ERP MODULES FOR "ROYALTY" ON A MEDIA PLANE WILL RETURN MINING SOFTWARE AND READ IT AS
+  COVERAGE** !!!*** 📌 **Scope note, so the register stays honest: this retires the ERP question for
+  the *performing-rights* plane only. The *circulation*-module question inherited from pass 77 is a
+  different query set and is NOT paid here.**
+
+### 🔴 The commercial layer — and this is why the open layer is empty
+
+The capability on this plane is not missing from the world. It is **owned**, and during 2026 it
+**consolidated into the rights bodies themselves**:
+
+| Platform | Owner | Position |
+|---|---|---|
+| **Soundmouse** | ⚠️ **BMI** — agreement announced 2026-05-19, acquired **from Orfium**, closed June 2026 | Cue-sheet generation and management. BMI states it will run it as an independent company and remain "one of its biggest clients"; **Todd Horvath** (BMI President/COO) oversees it, **David McIninch** is GM. Funded from operating cash, stated **not to affect royalty distributions** |
+| **Music Reports** | independent | Cue-sheet management, analytics, distribution, and **automated reporting of usage to PROs** |
+| **Orfium** | independent (seller of Soundmouse) | Rights-tech platform; retains the rest of its stack |
+| **ACRCloud** | independent | Fingerprint-based broadcast monitoring; **generates cue sheets for PROs automatically** rather than from manual logs |
+| **Cue Sheet Solutions / CueTrak** | independent | Supervisor-side and extended-scope cue-sheet reporting (live events, branded content) |
+
+⚠️ **Every row in this table is a named platform located through trade press and, for the BMI/Soundmouse
+deal, BMI's own newsroom. None of their licences, prices or contract terms were read. Treat as a
+market map, not as procurement data.**
+
+### The reading for an engagement
+
+**Adopt `django-music-publisher` and the two MIT libraries under it; do not attempt the society side.**
+The publisher/producer side of this plane has a permissive, maintained, end-to-end starting point —
+which is rarer in this KB than the star count suggests. The society side has **no open platform, a
+nine-month statutory clock, and an incumbent vendor layer that a PRO now owns.** The sellable position
+is **the client's own filing quality**, not a replacement for the society's system.

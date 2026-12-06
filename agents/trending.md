@@ -9,6 +9,113 @@ updated: 2026-12-06
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-06 — pass 78: music performing-rights reporting, from cue sheet to CWR to distribution (**the whole permissive layer in the world is two copyright holders, and in May 2026 a collecting society bought the vendor layer outright**)
+
+**Censused in this KB *before* searching, word-boundaried on every short token, with register
+sections masked:** `performing rights` **0** · `PRO reporting` **0** · `SESAC` **0** · `SACEM` **0** ·
+`PRS for Music` **0** · `Music Modernization` **0** · `synchronisation licen*` **0** ·
+`needle drop` **0** · `participation statement` **0** · `blanket licen*` **2** ·
+`cue-sheet` **2** · `music supervis*` **3** · `mechanical licens*` **2**.
+
+**The four non-zero neighbours were attributed line by line and every one of them is a different
+plane:** `ASCAP` 4 and `BMI` 4 appear **only** in the AI-work-*registrability* position (whether a
+partly-AI work can be registered); `GEMA` 7 appears **only** in the *GEMA v. Suno* / *GEMA v. OpenAI*
+training-rights litigation; `cue sheet` 8 enters through pass 72's clearance tool
+`buildwithtolu/cueclear` and a census row. And the clinching detail: **two of this KB's own census
+rows already declare `mechanical licens*` = 0 and call the layer "the publishing/composition money
+layer absent".** The plane was nominated by this KB's own measurements and never opened. **Virgin.**
+
+### 🥇🥇 The flagship, and it sharpens the fleet's standing rule rather than repeating it
+
+The four classic preconditions are **all** present, more cleanly than on most planes:
+
+| Precondition | Status on this plane |
+|---|---|
+| Complete obligation | EU CRM Directive 2014/26/EU Art 13(1) — distribute **within nine months** of the end of the financial year |
+| Published artefact | The **cue sheet**, and **CWR** (CISAC Common Works Registration) v2.1R7 / v2.2 |
+| Codified criterion | CWR is a fixed-width EDI grammar with a published functional spec; ISWC/IPI identify the work and the party |
+| Engineering capacity | 438 repositories under `ISWC`, 31 under `CISAC`, a maintained MIT parser with 37 forks |
+
+**And the permissive agentic layer is zero:** `cue sheet LLM` = **0** repositories,
+`music recognition broadcast monitoring` = **0**, `audio fingerprint broadcast log` = **0**.
+
+***!!! But the mechanism that forecloses the open layer here is NOT the one healthcare c25 named.
+c25 concluded that what decides openness is whether the regulator already convened a *market of
+vendors* for that exact task. On this plane something stronger happened: **the collecting society
+bought the vendor.** BMI announced on **2026-05-19** an agreement to acquire **Soundmouse** — the
+cue-sheet management platform — **from Orfium**, to build "the largest and most comprehensive cue
+sheet database in the global audiovisual marketplace". Confirmed on **BMI's own newsroom** plus four
+independent trade outlets. Closed **June 2026**; **David McIninch** named General Manager; **Todd
+Horvath** (BMI President/COO) oversees it; funded from operating cash and explicitly stated **not to
+impact royalty distributions**. BMI will "remain one of its biggest clients". ⇒ **THE REFINEMENT:
+A VENDOR MARKET LEAVES A SEAM FOR AN OPEN ENTRANT; VERTICAL INTEGRATION BY THE RIGHTS BODY CLOSES
+IT, BECAUSE THE BUYER AND THE SUPPLIER BECOME ONE LEGAL PERSON AND THE INTERFACE STOPS BEING A
+PROCUREMENT AT ALL.** !!!***
+
+🧪 **FALSIFIER WITH A SHORT FUSE:** BMI says it will run Soundmouse as an *independent* company and
+remain merely a large client. If that independence holds, third-party cue-sheet pipelines — open ones
+included — keep a published interface to sell against. **If Soundmouse's intake becomes
+BMI-preferential, the seam closes and this entry should be upgraded from "foreclosed" to "captured".
+Re-measure at the next pass: watch whether ASCAP/SESAC filings still accept Soundmouse-generated
+cue sheets on equal terms.**
+
+### ★★★ New to this KB this week — and the permissive layer has exactly **two** copyright holders
+
+Read from the **LICENSE copyright lines by bytes**, not inferred from org names:
+
+| Repo | License | ★/forks | Last push | Copyright holder, read from the file |
+|---|---|---|---|---|
+| [matijakolaric-com/django-music-publisher](https://github.com/matijakolaric-com/django-music-publisher) | MIT | 98 / 61 | 2026-11-08 | `Copyright (c) 2018-2021 Matija Kolarić` |
+| [weso/CWR-DataApi](https://github.com/weso/CWR-DataApi) | MIT | 42 / 37 | 2026-10-21 | `Copyright (c) 2014 WESO` |
+| [musicmetadata/edi](https://github.com/musicmetadata/edi) | MIT | 7 / 7 | 2021-11-17 | `Copyright (c) 2019 Matija Kolarić` |
+| [musicmetadata/territories](https://github.com/musicmetadata/territories) | MIT | 10 / 6 | 2026-11-01 | `Copyright (c) 2019 Matija Kolarić` |
+| [musicmetadata/cwr2](https://github.com/musicmetadata/cwr2) | MIT | 1 / 3 | 2019-12-21 | `Copyright (c) 2019 Music Metadata` |
+
+⇒ ***!!! **SEVEN of the ten permissive on-plane repositories carry ONE INDIVIDUAL'S copyright
+(Matija Kolarić, directly or through his `musicmetadata` org, whose own README confirms the
+grouping). The other three are ONE SPANISH UNIVERSITY RESEARCH GROUP (WESO, Universidad de Oviedo),
+and TWO OF THOSE THREE HAVE NOT BEEN PUSHED SINCE 2015.** The entire permissive Common Works
+Registration capability on Earth has a bus factor of about two. **This is a procurement fact before
+it is a technical one: it is not a community, it is two maintainers, and a client betting a royalty
+pipeline on it must plan to co-maintain.** !!!***
+
+### ★★ Three homonym families on ONE plane, and all three outrank the real asset
+
+**This is the worst acronym collision this KB has measured, and it is worse than healthcare c25's
+`SEER` case because here there are three independent families, not one:**
+
+| Query | Returns | What actually tops the ranking |
+|---|---|---|
+| `cuesheet` | CD-image tooling | `gchudov/cuetools.net` **682★**, `Zeugma440/atldotnet` 585★, `flacon/flacon` 547★ — a `.cue` file is a CD track index, nothing to do with music rights |
+| `cuesheet` | a Spark framework | `kakao/cuesheet` **84★**, Apache-2.0, Scala — "a framework for writing Spark 2.x applications" |
+| `CWR agent` | **6 hits, 0 on-plane** | **CWRU** = the Case Western Reserve bearing-fault dataset (`智能故障诊断助手(基于cwru)`), a maze/combat game, logic-program message passing, and **Craig W. Reynolds' boids** (`red3d.com/cwr/boids`) |
+| `mechanical licensing collective` | noise | the top hit at **235★** is a repo whose description is the opening of the Bee Movie script |
+
+**The real music-rights cue-sheet repositories sit at 0★.** ⇒ **CENSUS BY THE INSTRUMENT NAME
+(`Common Works Registration`, `CISAC`), NEVER BY THE ACRONYM. And `CISAC` is only *nearly* clean —
+it collides with CISA security certification.** A census sorted by popularity puts the genuine asset
+below the fold and **the error looks exactly like a result**.
+
+### ⚠️ The local-language layer is empty in EVERY region — stated as a measured gap, not as silence
+
+Prior fleet passes concluded that the permissive code on under-served planes tends to be written in
+Japan and China. **On this plane it is written nowhere.**
+
+| Query | Language | Repos | On-plane |
+|---|---|---|---|
+| `derechos de autor gestión colectiva música` | Spanish | 0 | 0 |
+| `direitos autorais ECAD música` | Portuguese | 0 | 0 |
+| `音楽著作権 JASRAC` | Japanese | 0 | 0 |
+| `音乐版权 著作权 分配` | Chinese | 0 | 0 |
+| `SGAE repertorio` | Spanish | 0 | 0 |
+| `Verwertungsgesellschaft GEMA Abrechnung` | German | 0 | 0 |
+| `SADAIC` | Spanish | 7 | **0** — a web mockup, two test pages, and a CISA certification course |
+
+⇒ ***!!! **HEALTHCARE c24 CONCLUDED "THE PERMISSIVE CODE IS WRITTEN BY JAPAN AND CHINA". c25 ALREADY
+NARROWED THAT TO "OF THE PLANE, NOT OF THE REGION". THIS PASS CLOSES IT: ON A PLANE WHERE EVERY
+REGION HAS A STATUTORY OBLIGATION AND A NAMED SOCIETY, **NOT ONE REPOSITORY EXISTS IN ANY OF SIX
+LANGUAGES.** THE LANGUAGE OF THE SEARCH WAS NEVER THE VARIABLE** !!!***
+
 ## 2026-12-06 — pass 77: the print supply chain downstream of the press (**the whole domain layer is 14 repositories, 2 are licensed, and the only one built for a real dealer is in Japanese**)
 
 **Censused in this KB *before* searching, word-boundaried on every short token:** `newsstand` **0** ·

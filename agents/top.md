@@ -7281,3 +7281,61 @@ part that does not exist and skipped the part that does. ⇒ **Budget for the do
 round, stop sequence, hold/vacation stop, substitution, returns, per-copy declaration) and wire a
 permissive solver underneath it. See `repos/foundations.md` pass 77 for the solver tier and
 Patterns 204–208.**
+
+## Pass 78 (2026-12-06) — music performing-rights reporting: cue sheet → works registration → distribution: **eighteen real repositories, ten permissive, two copyright holders between them, and not one agent wired to the nine-month statutory clock**
+
+> **Every row verified on 2026-12-06**: existence by `git ls-remote --exit-code -h` at publication
+> time (plus three invented negative controls, all correctly DEAD), stars/forks/last-push via
+> GitHub `search/repositories`, and **every licence read by bytes** with word counts reported rather
+> than booleans. Star counts are point-in-time.
+>
+> ⚠️ **One indexed candidate was discarded, not written:** `10x-smitty/mcp-music-rights` is in the
+> search index with an on-plane description but `git ls-remote` refuses it. **Dead. A 404 is not a
+> finding.**
+
+### Tier 1 — Permissive and maintained: the layer Globant can actually build on
+
+| Agent / Library | Repo | License | ★ / forks | Last push | What it does |
+|---|---|---|---|---|---|
+| django-music-publisher | [matijakolaric-com/django-music-publisher](https://github.com/matijakolaric-com/django-music-publisher) | MIT (162 normalised words, verified) | 98 / 61 | 2026-11-08 | Python/Django music-publishing back office: works and writer metadata, **CWR registration output**, licensing and royalty processing. The **only maintained end-to-end permissive implementation of this plane that exists**. `Copyright (c) 2018-2021 Matija Kolarić`. |
+| CWR-DataApi | [weso/CWR-DataApi](https://github.com/weso/CWR-DataApi) | MIT (162 normalised words, verified) | 42 / 37 | 2026-10-21 | Domain model + Pyparsing grammar for **CISAC CWR v2.1 and v2.2**. The most-forked CWR library in existence and **alive again in late 2026** after years of quiet. `Copyright (c) 2014 WESO` (Universidad de Oviedo). |
+| music-metadata — territories | [musicmetadata/territories](https://github.com/musicmetadata/territories) | MIT (162 normalised words, verified) | 10 / 6 | 2026-11-01 | TIS territory structures used throughout music metadata — the lookup every CWR territory/share calculation needs before it can be correct. |
+| music-metadata — EDI | [musicmetadata/edi](https://github.com/musicmetadata/edi) | MIT (162 normalised words, verified) | 7 / 7 | 2021-11-17 | The abstract EDI layer shared by **CWR and CRD (Common Royalty Distribution)**. This is the substrate the `cwr2`/`cwr3` libraries sit on, and the only open code in this KB that touches the *distribution* format rather than the registration one. |
+| cwr2 | [musicmetadata/cwr2](https://github.com/musicmetadata/cwr2) | MIT (162 normalised words, verified) | 1 / 3 | 2019-12-21 | Parsing, validation **and generation** of CWR 2.1 and 2.2 files. Generation is the rare half — most tooling only reads. |
+| cwr_csv_converter | [agreen757/cwr_csv_converter](https://github.com/agreen757/cwr_csv_converter) | MIT (162 normalised words, verified) | 1 / 0 | 2025-07-22 | CWR → CSV. The cheapest possible route from a fixed-width CWR file into a dataframe for reconciliation work. |
+| soundwave cue sheet | [lucylow/soundwave_cue_sheet_palooza](https://github.com/lucylow/soundwave_cue_sheet_palooza) | MIT (162 normalised words, verified) | 0 / 0 | 2026-09-16 | Mobile-first audiovisual music-rights workflow aimed at production teams — cue-sheet capture at the point the music is actually used. |
+| cueclear | [buildwithtolu/cueclear](https://github.com/buildwithtolu/cueclear) | MIT (162 normalised words, verified) | 0 / 0 | 2026-09-09 | EDL/XML of a locked edit in, **cue sheet out**. Already carried in this KB from pass 72's clearance plane; re-verified here and **re-placed**: it is the upstream feeder of this plane, not a clearance tool. |
+| ndp-mcp | [AENDYSTUDIO/ndp-mcp](https://github.com/AENDYSTUDIO/ndp-mcp) | MIT (162 normalised words, verified) | 0 / 0 | 2026-10-24 | MCP server exposing 21 music-rights tools including perceptual fingerprinting. **The closest thing to an agentic entry point on this plane, and it has no users.** |
+| rights-mcp | [yksanjo/rights-mcp](https://github.com/yksanjo/rights-mcp) | MIT (162 normalised words, verified) | 0 / 0 | 2026-06-13 | MCP server positioning itself as "the rights layer for the agent economy". Generic; not wired to any CMO's actual filing format. |
+
+### Tier 2 — Real, on-plane, but **read before you depend on it**
+
+| Agent / Library | Repo | License | ★ / forks | Last push | The caveat, stated plainly |
+|---|---|---|---|---|---|
+| cwr-parser | [zappbrandigan/cwr-parser](https://github.com/zappbrandigan/cwr-parser) | **Apache-2.0 by NOTICE only** — 555 B / 82 words | 1 / 2 | 2025-08-14 | TypeScript object-oriented CWR converter. Its `LICENSE` is the Apache **boilerplate notice**, not the 11,357-byte licence text. The grant is clear, but **Apache §4(a) means a redistributor must vendor the full text themselves**. See `repos/foundations.md`. |
+| CWR-Validator | [weso/CWR-Validator](https://github.com/weso/CWR-Validator) | MIT (162 normalised words, verified) | 16 / 7 | **2015-07-31** | HTTP service: CWR v2.1 in, JSON out. **Frozen eleven years.** Read as a reference implementation of the validation rules; do not take it as a dependency. |
+| CWR-admin | [weso/CWR-admin](https://github.com/weso/CWR-admin) | MIT (162 normalised words, verified) | 8 / 0 | **2015-08-07** | Administration service around CWR-DataApi. Frozen 2015. Same advice. |
+| cwr3 | [musicmetadata/cwr3](https://github.com/musicmetadata/cwr3) | MIT | 4 / 1 | 2019-12-21 | CWR **3.x** — the version the industry never broadly adopted. Valuable as a spec exploration; **a client filing today files 2.1 or 2.2**. |
+| music-metadata web wrapper | [musicmetadata/web-wrapper](https://github.com/musicmetadata/web-wrapper) | MIT | 4 / 4 | 2026-04-16 | Demo web wrapper over the `musicmetadata` libraries. Useful as a worked integration example, not as a product. |
+| APORIA Works Registration | [aporia-records/APORIA-Works-Registration](https://github.com/aporia-records/APORIA-Works-Registration) | **GPL-3.0** — 35,141 B, canonical | 16 / 6 | 2018-09-06 | PHP read/write/manipulate CWR v2.1R7 **and v2.2**. Functionally one of the most complete libraries here. **Copyleft: keep at arm's length from proprietary client deliverables.** |
+
+### Tier 3 — ⛔ Unusable as found, and each one is a question worth asking
+
+| Repo | License state | ★ | Last push | Why it matters anyway |
+|---|---|---|---|---|
+| [arod1213/mlc-reader](https://github.com/arod1213/mlc-reader) | **NONE** (no file in 11 variants; `README.md` = 200, control passed) | 1 | 2026-10-27 | Rust. Pulls **the MLC's BWARM TSV dump over SSH into libsql/SQLite** and queries works, parties, shares and writer/publisher relations. **This is the single most directly useful artefact on the plane and it cannot legally be used.** |
+| [label-tools/php-cwr-exporter](https://github.com/label-tools/php-cwr-exporter) | **NONE** (control passed) | 0 | **2026-10-31** | Modular PHP CWR exporter — **the newest on-plane code anywhere in the world**, five weeks old. Unlicensed. |
+| [MateuszRac/CWR](https://github.com/MateuszRac/CWR) | **NONE** (control passed) | 2 | 2019-09-09 | C# CWR tooling. The only .NET entry located. |
+| [matijakolaric-com/python-10-digit-ipi-name](https://github.com/matijakolaric-com/python-10-digit-ipi-name) | **NONE** (control passed) | 2 | 2018-10-15 | Derives the 10-digit IPI Name number from the 9 rightmost digits in CWR 2.x. A 1 KB repo that encodes a rule you would otherwise re-derive from the spec. **Same author as the MIT layer — so this one is almost certainly an oversight, which makes it the cheapest ask in the set.** |
+| [recoupable/skills](https://github.com/recoupable/skills) | ⛔ **AGPL-3.0 restricted to NON-COMMERCIAL use** — field-of-use preamble above canonical AGPL text | 10 | 2026-12-02 | "A record label in a box: music-industry skills for AI agents." The most active agentic music repo found. **OUT for client work without a commercial licence — and note that a probe grepping `GNU AFFERO` would wrongly clear it.** |
+| [kennyczadzeck/cwr-python](https://github.com/kennyczadzeck/cwr-python) | **UNMEASURED — not "none"** | 0 | 2020-11-22 | Alive at `master` `a7683525a87b`, but every licence variant **and every positive control** 404s. **The instrument is blind here; recorded as unmeasured.** |
+
+### ⛔ The homonym warning, because it will cost the next pass a day if it is not read
+
+**`cuesheet` does not mean what this plane means by it.** The top of that ranking is CD-image
+tooling — `gchudov/cuetools.net` **682★**, `Zeugma440/atldotnet` **585★**, `flacon/flacon` **547★** —
+and `kakao/cuesheet` (**84★**, Apache-2.0, Scala) is **a framework for writing Apache Spark
+applications**. `CWR` collides with **CWRU** (the Case Western Reserve bearing-fault dataset) and with
+**Craig W. Reynolds'** boids. **All six hits for `CWR agent` are off-plane.** The genuine music-rights
+repositories on this plane sit at **0★**. ⇒ **Search `Common Works Registration` or `CISAC`. Never
+the acronym, and never sorted by stars.**

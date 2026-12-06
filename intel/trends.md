@@ -8083,3 +8083,210 @@ not re-find it and believe it.**
 in the 2025–2026 outlook, put **paid print at ~490.5 million copies** against **~72.6 million paid
 digital** — **a ~6.8:1 ratio**. **The copies are still overwhelmingly physical, and the software that
 moves them is the least-built layer in this entire knowledge base.**
+
+## Pass 78 (2026-12-06) — music performing-rights reporting: **the first plane where the statute itself names the AI task as the lawful excuse for failing the duty — and the first where the obligee's own society bought the vendor. The law gains a term it has been missing since pass 75: who owns the interface**
+
+### 1. 🥇🥇 The statute concedes the bottleneck, in writing, and names it
+
+This is the finding of the pass and it has no precedent in this KB.
+
+**EU Directive 2014/26/EU (the CRM Directive), Article 13(1):** a collective management organisation
+must distribute and pay rightholders **as soon as possible and no later than NINE MONTHS from the end
+of the financial year in which the revenue was collected.** Article 15 imposes the same nine-month
+limit on payments **between** CMOs. Sums that cannot be paid because the rightholder cannot be
+identified or located must be **held separately in the accounts**.
+
+The deadline may be exceeded **only for objective reasons** — and the Directive enumerates them:
+
+1. delays in **reporting by users**;
+2. delays in **identifying rights or rightholders**;
+3. delays in **matching information on works and other subject matter with rightholders**.
+
+**Recital 29** narrows it further: only causes **beyond the organisation's control** excuse a delay.
+Ireland's implementing regulations (S.I. No. 156/2016) add a duty to **give the rightholder the
+reasons** for any overrun.
+
+⇒ ***!!! **EVERY OTHER PLANE IN THIS KB HAS REQUIRED US TO ARGUE THAT MATCHING AND IDENTIFICATION ARE
+THE EXPENSIVE PART. HERE **THE LAW ALREADY SAYS SO**, AND IT SAYS SO IN THE FORM OF AN EXCUSE: THE
+LEGISLATOR ANTICIPATED THAT WORK-TO-RIGHTHOLDER MATCHING WOULD CAUSE CMOs TO MISS A STATUTORY
+DEADLINE, AND WROTE THAT FAILURE INTO THE TEXT AS FORGIVABLE. **THAT IS A PROCUREMENT GIFT.** A
+PROPOSAL DOES NOT HAVE TO ESTABLISH THAT THE PROBLEM IS REAL, EXPENSIVE AND RECOGNISED — ARTICLE
+13(1) ESTABLISHES ALL THREE. THE PITCH IS NOT "AI WILL IMPROVE MATCHING"; IT IS **"ARTICLE 13 GIVES
+YOU NINE MONTHS AND NAMES MATCHING AS WHY YOU MISS IT. HERE IS THE CLOCK, INSTRUMENTED."** !!!***
+
+⚠️ **And the counterweight, because an excuse clause cuts both ways:** a CMO that can lawfully blame
+matching has **less** incentive to fix it than one that cannot. **The buyer is therefore not the
+compliance officer — it is whoever is measured on undistributed balances.** Ask for the *black box*
+number (sums held separately under Art 13) before pitching anything.
+
+### 2. ★★★ The law gains its fourth term, and it is about ownership of the interface
+
+The lineage, stated so the next pass can extend it rather than rediscover it:
+
+| Pass | Term added | What it predicted |
+|---|---|---|
+| 75 | Duties split into **produce** vs **refrain** | Only "produce" duties yield artefacts to automate |
+| 76 | **The obligee must not be paid per instance** to do it by hand | Per-instance billing suppresses supply |
+| 77 | **The artefact's cadence** | A once-a-year artefact never justifies a product |
+| healthcare c25 | **Whether the regulator convened a vendor market** | A convened market forecloses the *open* layer |
+| **78** | **🆕 Who owns the interface** | **Vertical integration by the rights body forecloses it completely** |
+
+Healthcare c25's rule was that the four preconditions predict *someone* writes the code, and what
+decides whether it is **open** is whether the regulator already convened a market of vendors for that
+exact task. **This plane satisfies the preconditions and has the vendor market — and then went one
+step further.**
+
+**BMI announced on 2026-05-19 an agreement to acquire Soundmouse, the cue-sheet management platform,
+from Orfium**, explicitly to build "the largest and most comprehensive cue sheet database in the
+global audiovisual marketplace". The deal closed in **June 2026**; **David McIninch** was appointed
+General Manager; **Todd Horvath**, BMI's President and COO, oversees operations; it was funded from
+BMI operating cash and BMI stated it **would not impact royalty distributions**, adding that BMI will
+remain **"one of its biggest clients"**. Sourced from **BMI's own newsroom** plus four independent
+trade outlets.
+
+⇒ ***!!! **A VENDOR MARKET STILL LEAVES A PUBLISHED INTERFACE — VENDORS MUST DOCUMENT AN INTAKE
+FORMAT TO COMPETE, AND A DOCUMENTED INTAKE IS A SEAM AN OPEN ENTRANT CAN BUILD TO. WHEN THE RIGHTS
+BODY **BUYS** THE VENDOR, THE INTERFACE BETWEEN THE ARTEFACT AND ITS CONSUMER STOPS BEING A
+PROCUREMENT AND BECOMES AN INTERNAL DESIGN DECISION. THERE IS NOTHING LEFT TO BUILD TO.** THIS IS A
+STRICTLY STRONGER FORECLOSURE MECHANISM THAN c25's AND IT EXPLAINS WHY `cue sheet LLM` RETURNS **0**
+REPOSITORIES ON A PLANE WITH A PUBLISHED FORMAT, FREE IDENTIFIERS AND A MAINTAINED MIT PARSER** !!!***
+
+🧪 **FALSIFIER, AND IT IS CHEAP TO RUN NEXT PASS:** BMI says Soundmouse stays independent and BMI
+stays merely a large client. **If third-party and open cue-sheet pipelines still enjoy equal-terms
+acceptance at ASCAP, SESAC and the European societies, the seam survives and this term is overstated.
+Measure it by asking whether a non-Soundmouse cue sheet is accepted on the same SLA.** If
+intake becomes preferential, upgrade "foreclosed" to "captured".
+
+### 3. ★★★ The substrate is complete, permissive and official — and the layer above it is still empty
+
+This is the **second independent confirmation** in the fleet that **absence of substrate is not the
+cause of an agentic gap** (healthcare c25 was the first, by the opposite route).
+
+Present on this plane: a **published EDI grammar** (CWR 2.1R7/2.2), **free global identifiers** (ISWC,
+ISRC, IPI), a **maintained MIT parser with 37 forks**, an **end-to-end MIT back office at 98★**, and
+in the US a **statutorily mandated bulk dataset** (the MLC's public works database, shipped as DDEX
+**BWARM** — twelve TSV files over SFTP).
+
+Absent: `cue sheet LLM` **0** · `music recognition broadcast monitoring` **0** ·
+`audio fingerprint broadcast log` **0** · any open implementation of any society's acceptance rules
+**0** · any open cue-sheet schema **0**.
+
+⇒ **The gap is not capability and not substrate. It is that the one party with both the data and the
+obligation now owns the tooling.**
+
+### 4. ★★ The concentration risk is the real procurement finding, and it was read from copyright lines
+
+Ten permissive on-plane repositories. **Seven carry `Matija Kolarić`** (directly or through his
+`musicmetadata` organisation). **Three carry `Copyright (c) 2014 WESO`** — the Web Semantics research
+group at the Universidad de Oviedo — **and two of those three have not been pushed since 2015.**
+
+Read from the LICENSE files **by bytes**, not inferred from organisation names.
+
+⇒ **The entire permissive Common Works Registration capability on Earth is one individual and one
+university research group. Any proposal that leans on it must budget co-maintenance, because there is
+no community to inherit it.** This is the same shape healthcare c25 found with `nexorin9` — **a single
+individual supplying the permissive artefact on a regulated plane — and it is now the second
+instance in the fleet, on a different continent and a different industry.**
+
+### 5. ★★ APAC: an antitrust remedy, not a regulator, dictated the data architecture
+
+The **JFTC** found in **2009** that JASRAC's blanket method — radio and TV stations paying a flat
+**1.5% of annual broadcasting revenue** for unlimited use of JASRAC-managed works — amounted to
+**private monopolisation**, because it left no room for a competitor's works to be chosen on the
+margin. A rival, **e-License**, litigated. The **Supreme Court ruled on 2015-04-28**, upholding the
+Tokyo High Court and remanding to the JFTC; the matter **closed in 2016** when JASRAC withdrew its
+petition.
+
+**And then the engineering consequence: JASRAC amended its distribution rules to distribute broadcast
+royalties on a PER-SECOND-OF-USE basis.**
+
+⇒ ***!!! **PER-SECOND DISTRIBUTION IS NOT A REPORTING PREFERENCE THAT A CLIENT MAY TRADE AWAY FOR
+COST — IT IS THE RESIDUE OF A COMPETITION REMEDY. AND IT SETS THE RESOLUTION OF THE DATA: SECOND-LEVEL
+USAGE DETECTION, WHICH MEANS FINGERPRINTING RECONCILED AGAINST A CUE SHEET, NOT A HAND-KEYED LOG. **ON
+THIS PLANE THE ARCHITECTURE IS DICTATED BY ANTITRUST LAW, AND THE CLIENT CANNOT DESCOPE IT.** THIS IS
+A NEW CAUSAL ROUTE FOR THE FLEET: WE HAVE SEEN REGULATORS, SUBSIDY SCHEMES AND AUDITORS CREATE
+ENGINEERING REQUIREMENTS; THIS IS THE FIRST TIME A **COMPETITION AUTHORITY** DID** !!!***
+
+### 6. 🥇 LATAM: the statute orders the usage spreadsheet to be PUBLISHED — the artefact is public by law
+
+**Brazil's Lei 12.853/2013** amended Lei 9.610/98, inserting **art. 98-B**: collective management
+associations must give **"publicidade e transparência"**, through **their own websites**, to their
+methods of calculation and their criteria for collection and distribution — **expressly including
+"planilhas de utilização"** (usage spreadsheets). The same reform imposes a duty to **seek operational
+efficiency, including by reducing administrative costs**, and gives rightholders access to their
+credit balances.
+
+The operating rules, located and dated: **ECAD's Regulamento de Distribuição, revision 2025-12-10**,
+splits distribution **66.67% authorial / 33.33% neighbouring** and carries explicit measures against
+registration fraud and data falsification; **ECAD's Regulamento de Arrecadação, revision 2026-04-17**,
+cites Lei 12.853/13 as the basis for unified collection and distribution and provides **sanctions for
+supplying false or incomplete information to ECAD**.
+
+⇒ ***!!! **ALMOST EVERY LATAM FINDING IN THIS FLEET HAS THE SHAPE "THE OBLIGATION EXISTS, THE SUPPLY
+DOES NOT, AND WE INFERRED THE GAP". HEALTHCARE c25 IMPROVED ON THAT ONCE, WHEN CHILE'S STATE AUDITOR
+CERTIFIED THE FAILURE. **THIS IS BETTER AGAIN, AND IN THE OPPOSITE DIRECTION: THE BRAZILIAN STATUTE
+DOES NOT CERTIFY A FAILURE, IT MANDATES A PUBLIC DATASET.** A LATAM ENGAGEMENT ON THIS PLANE
+THEREFORE STARTS WITH DATA IN HAND RATHER THAN WITH AN ACCESS NEGOTIATION — WHICH IS THE SINGLE
+BIGGEST COST DIFFERENCE BETWEEN A LATAM AND A NORTH AMERICAN START ANYWHERE IN THIS KB** !!!***
+
+⚠️ **NOT CITABLE AS READ:** the 15% administrative-retention cap attributed to the reform comes from a
+**secondary legal blog** and the statutory provision was **not** opened. **No 2026 compliance
+assessment of these transparency duties was located.**
+
+### 7. ★★ North America: a published per-unit price, and no market figure — the KB's recurring shape
+
+A **2020 Federal Register interim rule** required the MLC to stand up **bulk, machine-readable API
+access** to its public musical works database by **2021-12-31**, to make the database publicly
+searchable **in real time and free of charge**, and it records that **the data is not owned by the MLC
+or its vendor**. Delivery in practice is **DDEX BWARM**: twelve tab-delimited TSV files, one per
+table, over **SFTP**, as weekly snapshots. WIPO slides give **$100 one-time setup** (including one
+month of weekly snapshots) and **$25/month**, cancellable.
+
+⇒ **A per-unit price with no sized market — the same shape passes 49, 50 and 77 recorded.** And the
+open tooling for it is `arod1213/mlc-reader` (Rust, 2026-10-27), which is **unlicensed**, so **the one
+dataset a client can simply buy has no lawful open reader.**
+
+⚠️ **The $100/$25 figures come from an older WIPO presentation and were NOT confirmed against
+themlc.com. Do not quote them to a client.**
+
+### 8. ★★ The homonym problem reaches four families on one plane, and one of them hides inside ERP
+
+Measured, with the real asset's rank beside the noise:
+
+- **`cuesheet` → CD-image tooling.** `gchudov/cuetools.net` **682★**, `Zeugma440/atldotnet` 585★,
+  `flacon/flacon` 547★. A `.cue` file is a CD track index.
+- **`cuesheet` → Apache Spark.** `kakao/cuesheet` **84★**, Apache-2.0, Scala.
+- **`CWR` → CWRU and boids.** All **six** hits for `CWR agent` are off-plane: the Case Western Reserve
+  bearing-fault dataset (`智能故障诊断助手(基于cwru)`), a maze/combat game, logic-program message
+  passing, and **Craig W. Reynolds'** boids.
+- **🆕 `royalty` inside ERP → MINING.** The only `erpnext royalty` hit is
+  `erpnext-mining-mineral-royalty-etp-transit-pass`. **In ERP vocabulary a royalty is a
+  mineral-extraction payment.**
+
+**The genuine music-rights cue-sheet repositories sit at 0★.** ⇒ **Census by the instrument name
+(`Common Works Registration`, `CISAC`); never the acronym; never sorted by stars.** And `CISAC`
+itself is only nearly clean — it collides with **CISA** security certification.
+
+### 9. ⚠️ The language rule is now closed: the local-language layer is empty in every region
+
+Six languages, seven queries, **zero on-plane repositories**: `derechos de autor gestión colectiva
+música` 0 · `direitos autorais ECAD música` 0 · `音楽著作権 JASRAC` 0 · `音乐版权 著作权 分配` 0 ·
+`SGAE repertorio` 0 · `Verwertungsgesellschaft GEMA Abrechnung` 0 · `SADAIC` **7, all off-plane** (a
+web mockup, two test pages, a CISA course).
+
+⇒ **healthcare c24 concluded "the permissive code is written by Japan and China"; c25 narrowed that to
+"a property of the plane, not the region". Pass 78 closes it: on a plane where every region has a
+statutory duty and a named society, nobody writes it in any language. The language of the query was
+never the variable — the ownership of the interface is.**
+
+### 10. ⛔ No sizing for the plane, a 4.6× spread in the proxies, and two vendor pages with live placeholders
+
+**There is no market figure for cue-sheet or performing-rights reporting software.** The reachable
+proxies and their disagreement are recorded in `intel/market.md` pass 78 addendum. The one thing worth
+carrying forward: **the two narrowest proxies agree within 6%** (~$1.24B and ~$1.31B for 2025), which
+is unusually tight for this KB — **but they are differently-named categories, so the agreement may be
+two vendors copying one source rather than two measurements converging.**
+
+⚠️ **Two of the located pages are NOT CITABLE on their own evidence: one leaves its 2026 value blank
+and another still displays `USD XXX million` placeholders.** **Ninth-plus consecutive confirmation of
+the retail 8/10/23 rule.**

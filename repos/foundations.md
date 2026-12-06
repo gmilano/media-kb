@@ -7603,3 +7603,76 @@ PAY IT; carrying it a sixth time is worse than either.**
 — it is a **geospatial, daily-cadence, per-copy settlement problem**, and the open substrate for it
 (above) is **better than anything an ERP ships**. For once the answer is not "there is no module",
 it is "**do not look in the ERP: look in the routing stack, and bring your own schema**".
+
+## Pass 78 (2026-12-06) — the standards and identifier substrate under music performing rights: **the format is a published EDI grammar, the identifiers are global and free to reference, and the only thing missing is the matching layer the EU statute itself names as the excuse for failure**
+
+> All rows verified 2026-12-06 (existence at publication time, stars, last push, licence read by
+> bytes with word counts). **The finding that shapes this file:** on this plane the *substrate* is
+> unusually complete and unusually permissive — a published grammar, free global identifiers, and a
+> maintained MIT parser — and the layer above it is empty anyway. **Pass 78 is therefore the second
+> independent proof in this KB that absence of substrate is not the cause of an agentic gap.**
+
+### The standards layer — what a client's pipeline must speak
+
+| Standard | Body | What it is | Why it matters to an engagement |
+|---|---|---|---|
+| **CWR** v2.1R7 / v2.2 | CISAC | **Common Works Registration** — a fixed-width EDI record grammar for registering musical works and their shares with societies | This is the filing format. A client that cannot emit valid CWR cannot register, and cannot be paid. **v2.2 is current; v3.x exists but was never broadly adopted — build 2.1/2.2.** |
+| **CRD** | CISAC | **Common Royalty Distribution** — the counterpart format carrying distribution back to the rightholder | The return leg. `musicmetadata/edi` is the **only** open code in this KB touching it. |
+| **ISWC** | CISAC / ISO 15707 | International Standard Musical **Work** Code | Identifies the *composition*. The join key between a cue sheet and a registration. 438 repositories reference it. |
+| **ISRC** | IFPI / ISO 3901 | International Standard **Recording** Code | Identifies the *recording*. ⚠️ **ISWC ≠ ISRC and conflating them is the classic defect on this plane:** one composition has many recordings, and royalties split differently on each side. |
+| **IPI** | CISAC | Interested **Party** Information number | Identifies the writer/publisher. CWR 2.x carries 9 digits of a 10-digit number — see the IPI helper repo in `agents/top.md`. |
+| **BWARM** | DDEX | **Bulk communication of Work And Recording Metadata** — twelve tab-delimited TSV files, one per table, delivered over SFTP | **The format the US MLC's public database is actually shipped in.** This is the one bulk dataset on the plane a client can simply obtain. |
+| **Cue sheet** | no single owner | The per-programme log of which music was used, where, for how long, and in what role | The evidentiary artefact the whole plane runs on. **It has no open standard** — which is why the vendor layer was acquirable (see `intel/trends.md`). |
+
+### The permissive code substrate, ranked by what it unblocks
+
+| Repo | License | ★ / forks | Last push | Why it matters |
+|---|---|---|---|---|
+| [weso/CWR-DataApi](https://github.com/weso/CWR-DataApi) | MIT (162 normalised words) | 42 / 37 | 2026-10-21 | The reference open grammar for CWR 2.1/2.2, built on Pyparsing. **37 forks is the highest engagement on the plane** — this is where the ecosystem such as it is actually sits. |
+| [matijakolaric-com/django-music-publisher](https://github.com/matijakolaric-com/django-music-publisher) | MIT (162 normalised words) | 98 / 61 | 2026-11-08 | Not a library but a **running back office** — the plane's only end-to-end permissive system, and therefore the realistic starting point for a publisher-side engagement. |
+| [musicmetadata/edi](https://github.com/musicmetadata/edi) | MIT (162 normalised words) | 7 / 7 | 2021-11-17 | The shared EDI base for **both** CWR and CRD. Thin, but it is the only open handle on the distribution leg. |
+| [musicmetadata/territories](https://github.com/musicmetadata/territories) | MIT (162 normalised words) | 10 / 6 | 2026-11-01 | TIS territory trees. Unglamorous and load-bearing: territory expansion is where share arithmetic silently goes wrong. |
+| [musicmetadata/cwr2](https://github.com/musicmetadata/cwr2) | MIT (162 normalised words) | 1 / 3 | 2019-12-21 | CWR 2.1/2.2 **generation**, not just parsing. Generation is the half most tooling lacks. |
+| [aporia-records/APORIA-Works-Registration](https://github.com/aporia-records/APORIA-Works-Registration) | **GPL-3.0** (35,141 B, canonical) | 16 / 6 | 2018-09-06 | The most complete PHP implementation, covering v2.1R7 and v2.2. **Copyleft — reference it, do not link it into a proprietary deliverable.** |
+
+⇒ ***!!! **THE CONCENTRATION, MEASURED FROM THE COPYRIGHT LINES RATHER THAN THE ORG NAMES: of the
+ten permissive on-plane repositories, SEVEN carry `Matija Kolarić` (directly or via his
+`musicmetadata` organisation, whose own README confirms the grouping) and THREE carry
+`Copyright (c) 2014 WESO` (Universidad de Oviedo). **TWO OF THE THREE WESO REPOSITORIES HAVE NOT
+BEEN PUSHED SINCE 2015.** The entire permissive Common Works Registration capability on Earth is one
+individual and one university research group. **State this in any proposal that leans on it: the
+plan must include co-maintenance, because there is no community to fall back on.** !!!***
+
+### 🧪 The licence instrument, corrected by this pass — apply this, do not re-derive it
+
+**Nine MIT files, nine distinct raw byte counts, five distinct raw word counts, two normalised
+sha256 values, and all nine at exactly 162 normalised words.** The two hash families differ by
+**one byte, and that byte is the end-of-file newline** (`\ No newline at end of file`, confirmed by
+`od -c` and `diff`).
+
+**The procedure that follows from it:**
+1. Fetch to a file, never into a shell variable: `curl -s URL -o f; wc -c < f; wc -w < f; sha256sum f`.
+2. Normalise MIT as `^Permission` → EOF, **then strip the trailing newline**, then hash.
+3. **Report the word count. MIT = 162. Apache-2.0 ≈ 1,581 words / 11,357 B. GPL-3.0 = 35,141 B.**
+   A boolean passes a truncated file; a word count does not.
+4. Probe by **content**, not length: `without restriction` + `sublicense` + `WARRANTY` for MIT,
+   `APPENDIX` for Apache-2.0, `GNU AFFERO` for AGPL.
+5. **Read the file's FIRST LINE before trusting its header** — a field-of-use restriction sits above
+   the licence text and inverts it (see `recoupable/skills` in `agents/top.md`).
+6. Use a **positive-control ladder**, not one file: `README.md`, then `README.rst`, then `setup.py`,
+   then `.gitignore`. **`README.md` alone returned 404 on five of twenty repositories this pass**,
+   four of them merely because Python projects of that vintage ship `README.rst`. When the whole
+   ladder fails, the answer is **UNMEASURED**, never "unlicensed".
+7. `git ls-remote --exit-code -h` **at publication time**, with invented negative controls. The
+   search index lists repositories that no longer exist — one such candidate was discarded this pass.
+
+### ⚠️ What is NOT in the substrate, and must not be assumed into it
+
+- **No open cue-sheet schema.** The cue sheet is the artefact the plane runs on and it has **no
+  published open standard** — each society and each vendor defines its own intake. This absence is
+  the commercial opening *and* the integration cost.
+- **No open implementation of any society's validation rules.** CWR syntax is parseable by the MIT
+  libraries above; **whether a given society will *accept* a file is a separate, undocumented
+  layer.**
+- **No open matching/identification engine** — the exact task EU law names as the lawful excuse for
+  missing its own deadline. See `intel/trends.md`.

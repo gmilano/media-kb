@@ -11932,3 +11932,144 @@ constraint into the statement of work.
 pass.** That is a declared gap, not an absence — but it means any sizing must be built bottom-up from
 the client's own agent and vendor registers, and that register is usually the first thing nobody can
 export.
+
+## Performing-rights reporting recipes — added 2026-12-06 (pass 78, P209–P213)
+
+> Numbering computed per this file's own notice: the true maximum of the `## Pattern N` series was
+> **208**, so this pass numbers **209–213**. Verified with
+> `grep -oE '^## Pattern [0-9]+' | grep -oE '[0-9]+' | sort -n | tail -1`, **not** a `tail` on raw
+> grep output.
+>
+> ⚠️ **Execution status, declared honestly because this is the fleet's longest-standing structural
+> debt.** The **licence and liveness instrument in these recipes WAS executed end to end this pass**:
+> 20 repositories resolved with `git ls-remote` at publication time (plus 3 invented negative
+> controls), ~20 licence files fetched and fingerprinted by bytes, two MIT hash families isolated by
+> `diff`/`od -c`, and one indexed-but-dead candidate caught and discarded. **The library-level
+> acceptance tests below were NOT executed: installing `music-metadata-edi` / `CWR-API` from PyPI was
+> denied in this session's sandbox.** That is now a *named, reproducible blocker* rather than the
+> fleet's habitual "left unproven" — **the next pass should either run these in an environment that
+> permits a package install, or vendor the MIT sources directly from the repositories (which the
+> licences permit).**
+
+## Pattern 209 — The nine-month clock: instrumenting Article 13 before touching a model (the flagship of pass 78)
+
+**The pitch, and it does not require arguing that the problem is real.** EU Directive 2014/26/EU
+Art 13(1) obliges a CMO to distribute within **nine months** of the end of the financial year, and
+names **"matching information on works with rightholders"** as a lawful objective reason for overrun.
+**Sell against that clock.**
+
+**Wiring:**
+1. **Ingest the obligation, not the data first.** Build a register with one row per collection period:
+   period end, statutory deadline (period end + 9 months), amount collected, amount distributed,
+   **amount held separately under Art 13 as unidentified** — that last figure is the KPI.
+2. **Load the authoritative work data.** Where the client is US-facing, take the MLC public database
+   via **DDEX BWARM** (twelve tab-delimited TSV tables over SFTP).
+   ⛔ **Do NOT use [arod1213/mlc-reader](https://github.com/arod1213/mlc-reader) in a deliverable — it
+   is unlicensed.** Write your own loader, or ask the author (see the register in `intel/market.md`).
+3. **Parse incoming registrations with [weso/CWR-DataApi](https://github.com/weso/CWR-DataApi)** (MIT,
+   37 forks) to get works, writers, shares and territories out of CWR 2.1/2.2.
+4. **Expand territories with [musicmetadata/territories](https://github.com/musicmetadata/territories)**
+   (MIT) *before* any share arithmetic. Territory expansion is where shares silently stop summing.
+5. **Agent step, narrowly scoped:** candidate matching only — unmatched usage line ⇄ registered work.
+   Emit `(usage_id, iswc_candidate, confidence, evidence)`. **Never** emit a payment.
+6. **Human signature required.** A match that moves money is authorised by a named person, stored with
+   the decision. **This mirrors the NAACCR rule healthcare c25 established: the obligee keeps the duty;
+   the vendor never absorbs it.**
+
+**Acceptance criterion:** the black-box balance (Art 13 unidentified sums) falls period over period
+**and** the proportion of distributions made before the nine-month deadline rises. **Not executed.**
+
+## Pattern 210 — Cue sheet from a locked edit, with the society's intake as the hard boundary
+
+**Wiring:**
+1. **[buildwithtolu/cueclear](https://github.com/buildwithtolu/cueclear)** (MIT) takes the **EDL/XML of
+   a locked edit** and emits a draft cue sheet — music use, in-point, duration, role.
+2. Enrich against **ISWC** (the composition) — **not ISRC**. ⚠️ **ISWC ≠ ISRC: one composition has many
+   recordings and the two sides split differently. Conflating them is the classic defect of this plane.**
+3. Resolve parties through **IPI**; derive the 10-digit IPI Name number from CWR 2.x's 9 digits with the
+   rule encoded in
+   [matijakolaric-com/python-10-digit-ipi-name](https://github.com/matijakolaric-com/python-10-digit-ipi-name).
+   ⛔ **Unlicensed — read it as a specification of the rule and reimplement.**
+4. **Treat every extracted row as a candidate** with a confidence and an evidence pointer back to the
+   timeline, exactly as pass 72's clearance recipe requires.
+5. ⛔ **Stop at the society's intake.** There is **no open cue-sheet schema** and each society and
+   vendor defines its own. **Budget the intake adapter as a per-society integration, and read the
+   Soundmouse/BMI note in `verticals/solutions.md` before assuming the format is neutral.**
+
+**Acceptance criterion:** a cue sheet accepted on first filing, with per-row provenance. **Not executed.**
+
+## Pattern 211 — Per-second usage reconciliation for a Japanese broadcast client
+
+**Why this is not optional.** JASRAC distributes broadcast royalties **per second of use**, a rule it
+adopted after the JFTC's private-monopolisation finding and the Supreme Court's 2015-04-28 ruling.
+**The resolution of the data is set by a competition remedy; the client cannot descope it.**
+
+**Wiring:**
+1. Fingerprint the broadcast stream for detection at second resolution. **[AENDYSTUDIO/ndp-mcp](https://github.com/AENDYSTUDIO/ndp-mcp)**
+   (MIT) exposes perceptual-fingerprint tooling as MCP tools — **0★, so treat it as a starting point,
+   not a dependency.**
+2. Reconcile detections against the programme's cue sheet; **the cue sheet is the claim and the
+   fingerprint is the evidence** — disagreement is the finding, not an error.
+3. Aggregate to **seconds per work per broadcast**, carrying the detection confidence through.
+4. Report in the society's format; **keep the per-second series** as the audit trail.
+
+⚠️ **Architectural warning carried from healthcare c25's PMDA finding: APAC regulators prefer locked
+algorithms over continuously-learning ones. Freeze the detection model per reporting period and
+version it.**
+
+**Acceptance criterion:** per-second totals reproducible from stored evidence for any disputed work.
+**Not executed.**
+
+## Pattern 212 — The Brazilian opening: start from the published usage spreadsheet
+
+**Why LATAM starts cheaper here than anywhere else in this KB.** Lei 12.853/2013 (art. 98-B of
+Lei 9.610/98) requires collective management associations to publish, **on their own websites**, their
+calculation methods and collection/distribution criteria **including "planilhas de utilização"**.
+**The artefact is public by statute.**
+
+**Wiring:**
+1. **Harvest the published planilhas and the two ECAD regulations** — *Regulamento de Distribuição*
+   (rev. 2025-12-10; **66.67% authorial / 33.33% neighbouring**) and *Regulamento de Arrecadação*
+   (rev. 2026-04-17).
+2. **Encode the distribution criteria as executable rules**, then **recompute** a published
+   distribution from the published usage data.
+3. **The deliverable is the reconciliation**: where your recomputation and the published distribution
+   diverge, and why. For a rightholder client that is an entitlement review; for the association it is
+   the transparency duty discharged with evidence.
+4. Feed confirmed identifications back as **CWR** via
+   [musicmetadata/cwr2](https://github.com/musicmetadata/cwr2) (MIT).
+
+⚠️ **The statute also penalises supplying false or incomplete information to ECAD. A pipeline that
+guesses an identification creates exposure — carry confidence and abstain rather than fill.**
+
+**Acceptance criterion:** a recomputation that reconciles to the published figures within a stated
+tolerance, with every divergence attributed. **Not executed.**
+
+## Pattern 213 — The licence and liveness gate, executed this pass and reusable as-is
+
+**This is the one recipe in this pass that ran.** Use it before any repository enters a deliverable.
+
+1. **Liveness at publication time:** `git ls-remote --exit-code -h https://github.com/<slug>`, plus
+   **invented negative controls** in the same batch. ⚠️ **The search index lists repositories that no
+   longer exist** — `10x-smitty/mcp-music-rights` was indexed, on-plane, and dead.
+2. **Licence by bytes, never into a shell variable:**
+   `curl -s URL -o f; wc -c < f; wc -w < f; sha256sum f`, across **11 filename variants** including
+   British `LICENCE*`.
+3. **Positive-control LADDER, not one file:** `README.md` → `README.rst` → `setup.py` → `.gitignore`.
+   **`README.md` alone 404'd on 5 of 20 repositories this pass.** When the whole ladder fails, report
+   **UNMEASURED**, never "unlicensed".
+4. **Normalise, then strip the trailing newline, then hash.** MIT normalised `^Permission`→EOF is
+   **162 words**; the sha splits into two families on the EOF newline alone.
+   **Report the word count — it is the stable invariant.**
+5. **Probe by content:** `without restriction`+`sublicense`+`WARRANTY` (MIT), `APPENDIX` (Apache-2.0),
+   `GNU AFFERO` (AGPL). **Apache-2.0 ≈ 11,357 B / 1,581 words; GPL-3.0 = 35,141 B.**
+6. ⚠️ **Read the FIRST LINE before trusting the header.** `recoupable/skills` carries canonical AGPL
+   text under a **non-commercial field-of-use preamble** — a `GNU AFFERO` grep clears it and gets the
+   commercial answer backwards.
+7. ⚠️ **A notice is not a licence.** `zappbrandigan/cwr-parser`'s LICENSE is the Apache **boilerplate
+   notice** (555 B / 82 words). The grant is valid; **Apache §4(a) still requires you to ship the full
+   text**, so vendor it.
+
+**Acceptance criterion:** every slug in the deliverable resolves live, and every licence is recorded
+with a word count and a content probe. **EXECUTED — 20 repositories, 3 negative controls, 0 dead rows
+published.**

@@ -7180,3 +7180,104 @@ every state. Seventeen states now share one text. **An interview built once agai
 reusable seventeen times** — the first moment in this plane's history when the economics of Pattern 200
 are arguable rather than hypothetical. This is a change in the *conditions*, not evidence that supply
 has appeared; the measurement above says it has not.
+
+## Pass 77 (2026-12-06) — the print supply chain downstream of the press: circulation planning, copy allocation, delivery rounds and returns: **the engine layer is 14,504★ and permissive, the domain layer is one MIT repository in Japanese, and the audited artefact everybody is paid against has no open code at all**
+
+**Censused in this KB *before* any web call, with word boundaries on every short token:** `newsstand` **0** ·
+`print distribution` **0** · `returns management` **0** · `single-copy` **0** · `newsprint` **0** ·
+`print plant` **0** · `route optimi*` **0** · `vehicle routing` **0** · `VRP` **0** · `OSRM` **0** ·
+`VROOM` **0** · `OR-Tools` **0** · `Valhalla` **0** · `GraphHopper` **0** · `jsprit` **0** ·
+`pgRouting` **0** · `openrouteservice` **0** · `copy allocation` **0** · `delivery route` **0** ·
+`distribution route` **0** · `home delivery` **0** · `subscriber delivery` **0** · `hawker` **0** ·
+`newsagent` **0** · `wholesaler` **0** · `unsold` **0** · `press run` **0** · `draw management` **0** ·
+`demand forecast` **0** · `circulation audit` **0** · `paid circulation` **0** · `Audit Bureau` **0** ·
+`ABC audit` **0** · `IVW` **0** · `OJD` **0** · `AAM` **0**.
+
+**The four non-zero hits were all attributed by hand and all four are collisions or adjacencies, not coverage:**
+
+| Term | Hits | What they actually are | Verdict |
+|---|---|---|---|
+| `circulation` | 4 | **NeuralGCM** (a general-**circulation** climate model, pass 47), "figures in circulation" twice (patterns.md), "the source of every loss figure in circulation" (market.md) | **Pure collision. Real value 0.** |
+| `prepress` | 13 | Pass 23 / 38 — plate, page, CMYK, Scribus, `prepress automation` → 26/1★. The layer **before** the press | **Adjacent and distinct: upstream of the press, not downstream** |
+| `imposition` | 3 | `pdfcpu/pdfcpu` (Apache-2.0) page-ops rows, pass 23 | **Adjacent: page geometry, not copy geography** |
+| `Timefold` 20 / `OptaPlanner` 7 | 27 | Pass 27's soft-money optimiser and crew/scheduling rows — the **solver** catalogued as a generic constraint engine | **Adjacent and distinct: the solver is in the KB, the routing substrate and the domain are not** |
+
+⇒ **Plane virgin.** This is the first pass in 77 to look at what happens to a copy **after** it leaves the
+press: how many to print, how many to send to each outlet, in what sequence to carry them, what comes
+back unsold, and what has to be declared to be paid or audited.
+
+### The supply, measured first-hand and ranked by what you can actually ship
+
+★★★ **The headline is an asymmetry of 273×.** `vehicle routing problem` → **3,006** repositories;
+`route optimization` → **20,209**; `capacitated vehicle routing time windows` → **84**. The domain layer
+that consumes them: `newspaper delivery route` → **11**, `circulation management newspaper` → **2**.
+**The engine exists many times over; the thing that knows what a newspaper round is does not.**
+
+**Tier 1 — the only licensed, on-plane artefacts in the world (two of them, and one is adjacent):**
+
+| Repo | Licence (read first-hand, bytes + sha256) | Stars / forks | HEAD | What it is |
+|---|---|---|---|---|
+| [woulongplum/newspaper-route-manager](https://github.com/woulongplum/newspaper-route-manager) | **MIT** — root `LICENSE`, **1,067 B** raw / 1,050 B normalised, sha `5cbb5fab6b80`, `Copyright (c) 2026 wolongplum` | 0★ | **2026-10-13** | Web app **for a newspaper dealer (新聞販売店)**: delivery **sequence** (配達順路), delivery **points** (配達先) and **change history** (変更履歴). Laravel / Docker. **The only MIT repository on this plane anywhere, and it appears in no English query.** |
+| [Plasid-Campos/logivisir](https://github.com/Plasid-Campos/logivisir) | **MIT** — root `LICENSE`, **1,079 B** raw / 1,062 B normalised, sha `c249e834cded`, `Copyright (c) 2026 Alejandro Campos Salas` | 0★ | **2026-12-03** | Multi-tenant web platform to optimise an SME's **daily delivery round**. Django + DRF. **Adjacent, not press-specific — but permissive, three days old, and the nearest shippable starting point for a LATAM round.** |
+
+**Tier 2 — on-plane and real, but NOT redistributable. Twelve repositories, probed by hand:**
+
+> ⚠️ Every row below was probed with **14–15 licence-file variants on the branch `git ls-remote`
+> actually returned**, not on an assumed `main`. All twelve are `ls-remote`-alive.
+
+| Repo | Licence probe result | HEAD | Branch | What it does |
+|---|---|---|---|---|
+| [mmrtonmoybd/newspaper-office-management](https://github.com/mmrtonmoybd/newspaper-office-management) | **No licence file** (15/15 404). `composer.json` says `"license":"MIT"` — ⛔ **it is the unedited `laravel/laravel` skeleton, see below** | 2026-12-02 | `master` | Newspaper office: advertisements, cash book, **press paper / plate / ink**, circulation |
+| [ChaussonMatheo/chrono-route](https://github.com/ChaussonMatheo/chrono-route) | **No licence file** (15/15 404). Same unedited Laravel `composer.json` | 2026-01-28 | `master` | "A software for newspapers delivery" |
+| [AtharvaAmb/NewsPaper-Circulation](https://github.com/AtharvaAmb/NewsPaper-Circulation) | **No licence file**; `package.json` `license` field **absent** | 2026-07-25 | `main` | Circulation + billing for a **newspaper agency** |
+| [NFL-Nujaimin/newspaper-delivery](https://github.com/NFL-Nujaimin/newspaper-delivery) | **No licence** (15/15 404) | 2026-11-02 | `main` | Offline-first PWA for rounds: map navigation, progress, on-device state |
+| [kn-mahi/Route-Optimization-for-AIUB-Newspaper-Delivery](https://github.com/kn-mahi/Route-Optimization-for-AIUB-Newspaper-Delivery) | **No licence** (15/15 404) | 2026-10-07 | `main` | Academic comparison of hill-climbing / simulated annealing on a newspaper round |
+| [rahul4018/newspaper-management-system](https://github.com/rahul4018/newspaper-management-system) | **No licence** (15/15 404) | 2026-02-04 | `main` | PHP/MySQL internal system for a **newspaper distribution business** |
+| [ThimiraSadeesha/Newspaper-Distribution-Mobile-App](https://github.com/ThimiraSadeesha/Newspaper-Distribution-Mobile-App) | **No licence** (15/15 404) | 2023-06-13 | `main` | Distributor app: trips, real-time location |
+| [KaranRaikarK95/NEWMAG](https://github.com/KaranRaikarK95/NEWMAG) | **No licence** (15/15 404) | 2025-10-14 | **`AcademicsProjects`** — *no `main`, no `master`* | Circulation **and subscription** management for newspapers and magazines |
+| [Hudsonyam/sistema-ventas-periodico](https://github.com/Hudsonyam/sistema-ventas-periodico) | **No licence**; `package.json` `license` **absent** | 2026-09-10 | `main` | Newspaper sales for **voceadores** (LATAM street vendors): distribution control, sales |
+| [SilvioLuizGuimaraes/AppCirculacao](https://github.com/SilvioLuizGuimaraes/AppCirculacao) | **No licence** (14/14 404) | 2025-10-21 | `main` | **Brazil.** API collecting daily **distribution, movement and complaint** data for newspapers |
+| [gleveque-collab/tournees-vcp](https://github.com/gleveque-collab/tournees-vcp) | **No licence** (14/14 404) | 2025-11-18 | `main` | **France.** "Tournées de portage LG-PRESSE" — real **portage** rounds |
+| [neunapp/swndpp](https://github.com/neunapp/swndpp) | **No licence** (14/14 404) | 2017-07-06 | `master` | Peru. "distribucion de diarios y periodicos" |
+
+⇒ ★★★ **TWO LICENSED REPOSITORIES AGAINST TWELVE UNLICENSED ONES, AND THE SEVENTH CONSECUTIVE PASS
+IN WHICH THE BEST-FITTING DOMAIN ASSET IS NOT REDISTRIBUTABLE.** Passes 71–76 each ended with that
+sentence. It is now **seven in a row** across six unrelated planes, and it has stopped being an
+observation about licences: **it is a fact about who writes domain software. Plan for it.**
+
+### 🔴 The licence trap this pass found, and it would have cost a client
+
+**`laravel/laravel` — the PHP skeleton, 85,565★ — declares `"license": "MIT"` in its `composer.json`
+and ships NO LICENSE FILE. GitHub therefore reports the skeleton's own licence as `NONE`.** Verified on
+its **actual default branch `13.x`** (read from the API payload, cross-checked against
+`git ls-remote --heads`, which returns 24 branches including both a `main` and a `master` that are
+**not** the default): `13.x/LICENSE` → **404**, `13.x/LICENSE.md` → **404**. The MIT text lives in
+`laravel/framework` (`13.x/LICENSE.md`, 1,075 B, sha `7b4f9149597f`).
+
+**Three repositories on this plane are Laravel projects. All three carry
+`composer.json: {"name":"laravel/laravel","description":"The skeleton application for the Laravel
+framework.","license":"MIT"}` — byte-identical, unedited, in all three.** One of them —
+`woulongplum/newspaper-route-manager` — **also** has a root `LICENSE` naming **its own author**.
+
+⇒ 🔴 **THE DIAGNOSTIC, AND IT IS FALSIFIABLE: IN A FRAMEWORK-SKELETON PROJECT, THE MANIFEST LICENCE
+FIELD IS INHERITED SCAFFOLDING AND GRANTS NOTHING; A ROOT `LICENSE` FILE CANNOT HAVE COME FROM THE
+SKELETON — BECAUSE THE SKELETON HAS NONE — SO IT IS THE AUTHOR'S OWN ACT. CHECK WHETHER `name` IS THE
+FRAMEWORK'S OWN PACKAGE NAME; IF IT IS, THE FIELD IS FURNITURE.** This decided three repositories in
+one pass: two refused, one adopted.
+
+★ **This is the exact mirror of the fleet's `DESCRIPTION` rule** (healthcare c23: an R package's grant
+lives in `DESCRIPTION`; c24: unless the value is the `usethis` template instruction). **The rule
+generalises and now has two ecosystems behind it: a manifest tells you where to look, never what you
+may do.** Mechanisms on the fleet's list, extended: (1) MIT valid by R/CRAN convention; (2) canonical
+MIT under a non-standard filename; (3) proved absence over N variants; (4) incorporation by reference;
+(5) restrictive own-grant (academic-use only); (6) Markdown title breaking the regex; (7) 🆕
+**framework-skeleton manifest licence — a declared grant that belongs to the framework, not the code.**
+
+### What is missing, stated as the deliverable
+
+**Not an engine. A schema.** The one licensed on-plane repository in the world is a **schema plus CRUD**
+— round order, delivery points, change history — **with no solver in it at all.** Its author built the
+part that does not exist and skipped the part that does. ⇒ **Budget for the domain model (dealer,
+round, stop sequence, hold/vacation stop, substitution, returns, per-copy declaration) and wire a
+permissive solver underneath it. See `repos/foundations.md` pass 77 for the solver tier and
+Patterns 204–208.**

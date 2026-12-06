@@ -7906,3 +7906,180 @@ vendor competed against a free cron job; this pass's vendor competes against a b
 buyer's own adviser wants to keep.** If a client asks for a size, measure *their* universe: matters
 per year x states whose anti-SLAPP statute applies x average defence cost through the special-motion
 stage — and price against the **fee-shifting recovery**, which is the only cash the statute creates.
+
+## Pass 77 (2026-12-06) — the print supply chain downstream of the press: **the fleet's law meets a duty that is paid in cash, per copy, by four governments — and still produces no code. The missing term is the artefact's cadence, not the duty's force**
+
+### 1. ★★★ The law's clean failure, and the term it was missing
+
+Pass 75 split duties into **produce** and **refrain**. Pass 76 added a third term: **the obligee must
+not be paid per instance to do the work by hand.** This plane satisfies **both** and supply is still
+effectively zero — which makes it the first clean falsification the law has had, and therefore the
+most useful plane it has met.
+
+- The duty **produces an artefact**: a per-copy declaration of copies carried, filed to be paid.
+- The obligee is a **publisher or a dealer** — nobody bills by the hour to produce it; it is pure
+  overhead. Pass 76's law predicts supply.
+- **Real money rides on it.** Austria legislated **€22.5 M per year** for delivery of subscribed
+  daily and weekly papers (observation period 2026, payout 2027, pending EU notification;
+  free papers without home delivery excluded). Switzerland raised the federal contribution for daily
+  delivery of the regional and local press from **CHF 30 M to CHF 40 M per year** for seven years, with
+  the **2026 reduction at 43 Rappen per copy**. France pays a per-copy aid, instituted by **décret
+  n° 2023-132 of 24 February 2023**, calculated on **copies carried in year N-1** and **paid once a
+  year**. Belgium's German-speaking Community supports a new distribution structure with up to
+  **€170,000 a year**.
+- **And the measurement:** `aide au portage` → **0** · `portage presse declaration exemplaires` → **0**
+  · `Zustellfoerderung` → **0** · `subvention presse exemplaires` → **0** ·
+  `circulation audit newspaper format` → **0** · `AAM publisher statement` → **0** ·
+  `IVW Auflage` → **0** · `OJD diffusion presse` → **0**. **Eight precise queries, eight zeros.**
+
+★ **The term that resolves it is the artefact's CADENCE.** France pays **once a year**, on the
+previous year's copies. One declaration, per title, per year. **A duty whose artefact is annual is
+feasible by hand no matter how large the sum attached to it** — a finance clerk and a spreadsheet
+close it in a morning. The *activity* underneath is daily and enormous; the *artefact* is annual and
+tiny, **and software is recruited by the artefact, not by the activity.**
+
+🔴 **FOURTH TERM, WRITTEN TO BE USED: OPEN-SOURCE SUPPLY FOLLOWS A DUTY ONLY WHERE (a) IT PRODUCES AN
+ARTEFACT, (b) THE OBLIGEE IS NOT PAID PER INSTANCE TO PRODUCE IT, (c) IT IS INFEASIBLE BY HAND AT THE
+OBLIGEE'S VOLUME, AND 🆕 (d) THE ARTEFACT'S OWN CADENCE IS HIGH. COUNT THE ARTEFACTS PER YEAR BEFORE
+COUNTING THE MONEY.** Pass 74's political-ad repositories satisfied (d) — continuous publication.
+This plane fails it at **one per year**, with eight figures of public money attached.
+
+### 2. ★★★ The second explanation, and it is the one that scopes an engagement
+
+**Where a permissive, maintained, general-purpose substrate already fits the domain problem exactly,
+the domain layer never consolidates.** Newspaper delivery *is* a capacitated vehicle-routing problem
+with time windows; copy allocation *is* a newsvendor problem. Both are solved commodities:
+`vehicle routing problem` → **3,006** repositories; `route optimization` → **20,209**;
+`capacitated vehicle routing time windows` → **84**. Against that, the domain:
+`newspaper delivery route` → **11**; `circulation management newspaper` → **2**.
+**An asymmetry of 273× between the engine and the thing that knows what a round is.**
+
+The consequence is visible in the shape of the supply: **14 on-plane repositories, maximum 2 stars,
+nine of them pushed in 2026, nobody building on anybody.** There is no shared project to join because
+**the reusable part had already been reused** — from `or-tools`, `osrm`, `vroom`.
+
+★ **And the strongest evidence is the one licensed artefact's own design: `woulongplum/newspaper-route-manager`
+(MIT, 0★, 2026-10-13) is a schema plus CRUD over round order, delivery points and change history —
+with no solver in it at all.** The author built what is absent and skipped what is abundant.
+⇒ **Scope accordingly: the deliverable is a domain model; the optimiser is a dependency.**
+
+### 3. The four regions disagree about *which way* this plane is moving, and that is the most commercially useful thing in the pass
+
+| Region | Direction | The number that shows it |
+|---|---|---|
+| **North America** | Collapse | Only **1 of the 50 largest audited US dailies** grew print circulation in the six months to March 2026; the top 50 fell **~15%** year on year (Press Gazette, from AAM data). WSJ **391,200**, NYT **222,700** |
+| **EMEA** | Subsidised managed decline, **newly reorganised** | Per-copy public money in **FR / AT / CH / BE-DG**; a **regulator** (Arcep) setting point-of-sale remuneration; Germany's whole wholesale tier to be re-founded as a single **Presse-Grosso-Allianz from 2027** |
+| **APAC** | Collapse **of the delivery network itself**, not just of circulation | Japan: **43 dealer bankruptcies in FY2025, +43.3%, a 30-year high**; **31 in Jan–Jul 2026, +29.1%**. Home subscription **49.8%** — below half for the first time |
+| **LATAM** | Still a **street** channel, and still commercially served | The channel vocabulary is `voceadores` and `jornaleiro`; the routing layer is **commercial SaaS** (SimpliRoute, Drivin, QuadMinds, Pin it TMS, Chazki, Envíame, Logístiko, Routal) |
+
+⇒ 🔴 **DO NOT SELL THE SAME THING IN TWO REGIONS. In North America the product is an exit plan
+(consolidate rounds as volume falls). In EMEA it is a per-copy settlement and declaration record,
+because the money is paid per copy and a regulator is watching. In APAC it is dealer survival
+economics — the operator is going bankrupt faster than the newspaper is. In LATAM it is a schema and
+an integration priced per depot, competing against a per-vehicle subscription.**
+
+### 4. ⚠️ The duty that is *not* annual, and therefore the one to watch
+
+**Circulation audit is the exception to trend 1, and it is where the fleet's law would predict supply
+next.** The UK ABC's **National Newspapers Reporting Standards, Version 2, issued May 2026**
+distinguish **"sale or return"** copies (unsold copies credited back) from **"firm sale"** copies (not),
+and place the obligation on the publisher to ensure claimed deliveries **and returns** are accounted
+for. UNESCO's international statistics recommendation makes the same cut from the other side: copies
+**printed** include unsold returns, unlike circulation. **AAM rolled out new digital reporting rules in
+February 2026** and has said its data does not include all digital subscriptions. Audited statements
+carry a certification that the data report circulation **in accordance with the auditor's bylaws and
+rules**.
+
+**So there is a specified artefact, a cadence of twice a year or better, per-title granularity, an
+auditor, and advertising money that depends on the number. And the open supply is zero across six
+precise queries.** ⇒ ★ **This is pass 77's nomination for a future pass: the circulation-audit return
+is the only artefact on this plane that satisfies all four terms of the law, and it has no code.**
+⚠️ **Caveat recorded honestly: `www.abc.org.uk` does not resolve from this session, so the
+"sale or return" / "firm sale" definitions above are a search result with a named source, NOT a
+primary reading.** See the non-citable block in `intel/market.md` pass 77.
+
+### 5. The returns number nobody publishes
+
+**Unsold copies are the central cost variable of this plane and no source in this pass produced a
+return rate for any market.** The accounting rules define returns (UK ABC, UNESCO); the subsidy
+schemes pay per copy *delivered*; the audits report *qualifying sales*. **Nowhere is the gap between
+printed and sold published as a rate.** `newspaper returns unsold` → **0** repositories;
+`unsold` → **0** in this KB before the pass.
+⇒ **In a client conversation this is a question, not a claim: "what is your return rate by outlet
+class, and who currently calculates it?" Expect the answer to be a spreadsheet maintained by one
+person in circulation — and expect that person to be the actual buyer.**
+
+### 6. Distribution economics are now closing titles, and that is a reframe
+
+Two independent 2026 cases say the distribution layer has stopped being plumbing:
+- **South Africa:** Media24's planned closure of *Daily Sun* was tied to its plan to sell the
+  distribution company **On-The-Dot** to Novus — reported as the reason behind the closure. Media24
+  announced the closure of *City Press* in February 2026.
+- **Portugal:** in **April 2026** the publisher **Notícias Ilimitadas** took over delivery of *JN* and
+  *O Jogo* to subscribers itself after the distributor **Notícias Direct** stopped the service —
+  paying distributors directly to keep copies moving.
+
+⇒ ★ **The reframe: for a print title in 2026, the distribution contract is an existential dependency,
+not a cost line. A single third-party distributor's exit closes a newspaper or forces the publisher to
+become a logistics company overnight.** **That is the risk register entry that gets a circulation
+project funded, and it is worth more in a first meeting than any efficiency percentage.**
+
+### 7. India is the control case: the only growing market, and its constraint is labour, not demand
+
+India is the one region where print is not in structural retreat — the Jan–Jun 2026 ABC picture is
+**publication-specific rather than uniform** (Dainik Jagran up year-on-year and sequentially; Times of
+India Group **2,809,335** copies, **+0.19%**; TOI and HT up year-on-year but down on the prior period).
+The distribution chain is multi-tiered, and **vendors are paid a commission as a percentage of the
+cover price**.
+**And the binding constraint in 2026 is the carrier, not the reader:** an April 2026 report describes
+the doorstep network being drained as **delivery agents leave for gig work** — framed as print's
+"150-year delivery moat" eroding — with fuel, labour and urban congestion pushing distribution costs
+up. Publishers are adding quick-commerce channels while saying explicitly that the objective is **not**
+to replace the hawker network.
+⇒ 🔴 **THE PRODUCT IN INDIA IS CARRIER RETENTION, NOT ROUTE EFFICIENCY. An optimiser that cuts
+kilometres but shortens a vendor's earnings window makes the real problem worse.** Optimise the
+round for **carrier income per hour**, with service level as a constraint. ⚠️ **No national hawker
+headcount was located — declared gap, not an absence.**
+
+### 8. 🆕 Noise-series entry #10: the query term that is also the theorem
+
+`jornaleiro` (Portuguese for newsagent) → **9** repositories, and **`jornaleiro` is simultaneously the
+Portuguese name of the classic newsvendor problem**. The hits are news-reader apps, a Telegram bot, a
+free-paper redirector, a devotional calendar and an operations-research exercise
+(`ThalesPrado/20250808_ProblemaJornaleiro`). **On-plane: 0.**
+⇒ ★ **This is a third kind of bad result, worse than the other two because it looks right: the term
+collides with the canonical mathematical model of its own domain's problem.** `SLAPP` collided with an
+English verb (noise you can see); `UPEPA` was precise (a true zero); **`jornaleiro` returns
+semantically adjacent, superficially on-topic, domain-empty results.** **Pass 76's rule — state which
+kind of zero you have — now needs its companion: state which kind of *hit* you have.**
+
+### 9. The language rule, third consecutive confirmation, and its most expensive instance yet
+
+**The only MIT-licensed, on-plane repository on earth is Japanese and appears in no English query.**
+`新聞配達` → 6, `新聞販売店` → 2; `newspaper delivery route` → 11, `newspaper circulation` → 33,
+`newspaper distribution` → 71 — **and `woulongplum/newspaper-route-manager` is in none of the three
+English results.** Spanish (`reparto de diarios` 8, `distribucion de periodicos` 3), Portuguese
+(`distribuicao de jornais` 3, `entrega de jornais` 1) and French (`portage de presse` 2) each
+surfaced a repository that English did not — including France's `portage`, a term of art with **no
+English equivalent** and its own real artefact. German returned **0** on both
+`Pressegrosso` and `Zeitungszustellung`, which is informative given that Germany is reorganising its
+entire wholesale tier.
+⇒ 🔴 **CARRY IT TO EVERY INDUSTRY, UNCHANGED AND NOW THREE TIMES CONFIRMED: QUERY IN THE LANGUAGE OF
+THE OPERATOR, NOT THE LANGUAGE OF THE REPORT. AND WHERE A REGULATORY OR TRADE TERM HAS NO ENGLISH
+EQUIVALENT (`portage`, `Presse-Grosso`, `voceador`, `販売店`), THAT TERM IS THE QUERY.**
+
+### 10. No sizing exists for this plane, and the reachable proxies disagree by 3.17× in one base year
+
+**Ninth consecutive confirmation of the retail 8/10/23 rule: there is no market figure for newspaper
+circulation, distribution or round-planning software, and I am recording that instead of filling it.**
+The adjacent categories, all for base year 2026: **press-release distribution software US$385.4 M**
+versus **US$1.22 B** for the same category and year (**3.17×**); **newsroom software ~US$2.8 B**;
+**content distribution software US$22.04 B**; **general distribution software ~US$11.33 B**; and a
+"media and newspaper accounting software" page giving **US$1.465 B** whose own size fields still
+contain placeholder text — ⛔ **that last one is not citable and is recorded only so a later pass does
+not re-find it and believe it.**
+⚠️ **NONE OF THESE IS A CIRCULATION-SOFTWARE FIGURE AND NONE MAY BE PRESENTED AS ONE.**
+★ **What can be stood behind is physical scale, not software spend:** WAN-IFRA's figures, as reported
+in the 2025–2026 outlook, put **paid print at ~490.5 million copies** against **~72.6 million paid
+digital** — **a ~6.8:1 ratio**. **The copies are still overwhelmingly physical, and the software that
+moves them is the least-built layer in this entire knowledge base.**

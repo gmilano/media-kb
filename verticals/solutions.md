@@ -4013,3 +4013,75 @@ it should either be paid or formally retired as not worth paying.**
 write the ingest and storage layer; you will only reuse the schema and the front end" (pass 75). Here
 the platform, the storage and the front end are all reusable and permissive — and the schema is the
 thing that does not exist. Budget for the schema and the module; reuse everything else.**
+
+## The circulation, round-planning & returns platform tier — added 2026-12-06 (pass 77)
+
+> **Read this first: on this plane there is no platform to adopt, and that is not the usual sentence.**
+> On most planes the KB reports "no open platform exists, so build". Here **the hard half is a solved,
+> permissive, actively maintained commodity** — eight engines, all pushed within 48 hours of this pass
+> — and the missing half is a **domain schema** small enough to write in an engagement's first sprint.
+
+### What exists, by layer
+
+| Layer | Best open option | Licence | Stars | Adopt? |
+|---|---|---|---|---|
+| **Road network + distance/time matrices** | [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | **BSD-2-Clause** (1,297 B, sha `df207517bc08` raw) | 8,270★ | ✅ Yes — ship it |
+| **Alternative engine, time-aware costing** | [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT** (resolved by hand: `LICENSE.md` 44 B → `COPYING` 1,135 B) | 6,518★ | ✅ Yes — the dawn-window case |
+| **Round building (VRP solver)** | [VROOM-Project/vroom](https://github.com/VROOM-Project/vroom) | **BSD-2-Clause** | 1,935★ | ✅ Yes — multi-depot, time windows, skills |
+| **Copy allocation / newsvendor optimisation** | [google/or-tools](https://github.com/google/or-tools) | **Apache-2.0** (+ a second MIT grant in the same file — attribute it) | 14,504★ | ✅ Yes |
+| **Python-first VRP for a credible demo** | [PyVRP/PyVRP](https://github.com/PyVRP/PyVRP) | **MIT** | 744★ | ✅ Yes |
+| **Carrier/shift rostering** | [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** | 1,890★ | ✅ Yes (already in this KB from pass 27) |
+| **Desktop round planning with printable sheets** | ODL Studio (Open Door Logistics), built on [graphhopper/jsprit](https://github.com/graphhopper/jsprit) | jsprit **Apache-2.0**; ⚠️ **ODL Studio's own licence NOT verified by bytes this pass** | jsprit 1,842★ | ⚠️ Verify before quoting |
+| **Purpose-built newspaper routing engine** | [itinero/routing](https://github.com/itinero/routing) | **Apache-2.0** | 233★ | ⛔ **No — last push 2024-02-03** |
+| **The circulation domain itself** | [woulongplum/newspaper-route-manager](https://github.com/woulongplum/newspaper-route-manager) | **MIT** (author's own grant) | **0★** | ✅ As a **reference schema**, not as a platform |
+
+### ⛔ What does not exist, stated plainly
+
+- **No open circulation system.** `circulation management newspaper` → **2** repositories on GitHub,
+  both student work, neither licensed.
+- **No open returns/unsold model.** `newspaper returns unsold` → **0**. `sale or return newsagent` →
+  **0**. `draw management` → **0**. `copy allocation retail` → **0**.
+- **No open implementation of any circulation-audit artefact, anywhere.** `ABC circulation report
+  publisher` → **0** · `AAM publisher statement` → **0** · `IVW Auflage` → **0** ·
+  `OJD diffusion presse` → **0** · `circulation audit newspaper format` → **0** ·
+  `audited circulation data` → **0**. **Six precise queries, six zeros.**
+- **No open implementation of any per-copy subsidy declaration.** `aide au portage` → **0** ·
+  `portage presse declaration exemplaires` → **0** · `Zustellfoerderung` → **0** ·
+  `subvention presse exemplaires` → **0**.
+- **No ERP/CRM module.** Odoo, ERPNext, Dolibarr, Apache OFBiz checked at product level.
+  ⚠️ **OFBiz and Dolibarr still not searched module-by-module — fifth consecutive pass carrying this.**
+
+### 🔴 The commercial reading, and it reverses the advice of the last two passes
+
+Pass 76 ended: *"the platform, the storage and the front end are all reusable and permissive — and the
+schema is the thing that does not exist. Budget for the schema and the module; reuse everything else."*
+**Pass 77 is the same shape with the engine swapped in for the platform, and it is now a pattern rather
+than a coincidence: two consecutive planes where the deliverable is a data model.**
+
+★ **But there is a difference that changes the pitch.** On pass 76's plane nothing was being bought,
+because the work was billable hours. **Here the work is already being bought — as commercial SaaS.**
+The LATAM last-mile market alone surfaced **SimpliRoute (Chile), Drivin, QuadMinds, Pin it TMS,
+Chazki, Envíame, Logístiko, Routal and AntsRoute** in 2026 comparison pieces, and one of those
+comparisons notes that **automated route optimisation sits behind paid add-on modules**, which it
+frames as a barrier for smaller operators. ⇒ **The competitor is not Excel and not a billable hour:
+it is a per-vehicle, per-month subscription that prices out the exact operator who needs it most — a
+dealer running one depot and thirty rounds.** **That is the wedge: the engine is free, so the
+subscription is margin on a schema. Sell the schema plus integration, priced per depot.**
+
+### What a buildable platform looks like, concretely
+
+**Three tables and a gate, on top of a permissive engine:**
+1. **`stop`** — subscriber or outlet, geocoded, with hold/vacation windows, access notes, and a
+   substitution rule. ⇒ This is what `woulongplum/newspaper-route-manager` models (配達先) and what
+   nothing else does.
+2. **`round`** — ordered sequence, carrier, depot, start window, **and a change history**
+   (変更履歴 — the one field every other repository on the plane omits, and the one an auditor and a
+   complaint both resolve against).
+3. **`settlement`** — copies out, copies returned, per-copy rate, and the declaration the money is
+   paid against (per-copy subsidy in FR/AT/CH, commission on cover price in India, audited average
+   qualifying sale everywhere).
+4. **The gate** — nothing is declared to a regulator, an auditor or a subsidy office without a human
+   confirming it, because a per-copy claim is a financial statement.
+
+⇒ **Everything numbered 1–3 is yours to write. Everything under it (matrices, solver, rostering) is
+BSD-2 / MIT / Apache-2.0 and was pushed this week. See Patterns 204–208.**

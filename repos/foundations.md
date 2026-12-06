@@ -7489,3 +7489,117 @@ the artefact's shape:
 **Same courts. Same decade. The difference is not the law, and not whether a document must be
 produced. It is whether one party must produce the document thousands of times without being paid per
 copy.**
+
+## Pass 77 (2026-12-06) — the routing, allocation and scheduling substrate for the print supply chain: **five independent Apache-2.0 files, one normalised hash, four different raw byte counts — and the fleet has been fingerprinting licences by a number that moves**
+
+> All rows measured first-hand this pass: existence and branch via `git ls-remote --heads`, stars /
+> forks / last push / `default_branch` via `gh api search/repositories` with `repo:owner/name`, and
+> **every licence read as bytes from `raw.githubusercontent.com` with sha256 over a normalised copy.**
+> ⚠️ **Normaliser declared, because the fleet has two and they do not agree:** mine strips only a
+> plain-or-Markdown MIT/Apache title line, folds curly quotes, and collapses whitespace — **it does
+> NOT strip the copyright line.** My MIT control is therefore `rust-lang/rust` `LICENSE-MIT` = **1,068 B
+> raw → 1,064 B normalised, sha `a356642de96a`**, *not* the fleet's 1,020 B / `fe2a9817987f`. **The two
+> constants measure different things; this section uses mine throughout and says so at every number.**
+
+### Tier 1 — permissive, maintained, and every one pushed within 48 hours of this pass
+
+| Repo | Licence (verified by bytes) | Stars / forks | HEAD | Branch | Why it is in this plane |
+|---|---|---|---|---|---|
+| [google/or-tools](https://github.com/google/or-tools) | **Apache-2.0 + a second, independent MIT grant in the same file** — root `LICENSE`, 12,419 B, sha `5dc80eb1dfbf` (see the finding below) | 14,504★ / 2,583f | **2026-12-04** | `main` | The CP-SAT / routing solver. Copy allocation and round building are both textbook cases |
+| [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | **BSD-2-Clause** — `LICENSE.TXT`, 1,297 B raw / **1,293 B** norm, sha `45a06380adb0` | 8,270★ / 3,995f | **2026-12-05** | `master` | Road distance/duration matrices on OSM — the input every round optimiser needs |
+| [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper) | **Apache-2.0** — `LICENSE.txt`, **11,359 B** raw / 10,221 B norm, sha `0ffddef9e48f` | 6,845★ / 1,988f | **2026-12-04** | `master` | Routing engine with a map-matching and isochrone layer |
+| [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT, resolved by hand** — API says `NOASSERTION`; `LICENSE.md` is **44 B** and reads, in full, *"For license information see [here](COPYING)"*; `COPYING` is **1,135 B / 1,106 B norm**, sha `3f6ce295caa0`, `The MIT License (MIT)` + two copyright lines (2018 Valhalla contributors; 2015-2017 Mapillary AB, Mapzen) | 6,518★ / 1,052f | **2026-12-04** | `master` | Tiled routing with time-aware costing — the engine for a dawn delivery window |
+| [VROOM-Project/vroom](https://github.com/VROOM-Project/vroom) | **BSD-2-Clause** — `LICENSE`, 1,296 B raw / **1,292 B** norm, sha `7a84e05f5278` | 1,935★ / 460f | **2026-12-04** | `master` | Purpose-built VRP solver: multi-depot, pickup-and-delivery, skills, time windows |
+| [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** — `LICENSE.txt`, **11,358 B** raw / 10,221 B norm, sha `0ffddef9e48f` | 1,890★ / 247f | **2026-12-04** | `main` | Constraint solver. **Already in this KB from pass 27 at "11,358 B" — my measurement reproduces that byte count exactly** |
+| [graphhopper/jsprit](https://github.com/graphhopper/jsprit) | **Apache-2.0** — `LICENSE.md` (**not** `LICENSE`, which 404s), **11,356 B** raw / 10,221 B norm, sha `0ffddef9e48f` | 1,842★ / 640f | 2026-11-19 | `master` | The Java VRP toolkit ODL Studio is built on |
+| [PyVRP/PyVRP](https://github.com/PyVRP/PyVRP) | **MIT** — `LICENSE`, 1,172 B raw / **1,155 B** norm, sha `758a8e568ce8`; **three copyright lines record the code's lineage**: Thibaut Vidal (HGS-CVRP, 2020), ORTEC (HGS-DIMACS, 2022), PyVRP contributors (since 2022) | 744★ / 166f | **2026-12-04** | `main` | State-of-the-art hybrid genetic search, Python-first. The fastest path to a credible allocation demo |
+
+### Tier 2 — the engine that was *built for this exact plane*, and it is the stale one
+
+| Repo | Licence | Stars / forks | HEAD | Branch | Note |
+|---|---|---|---|---|---|
+| [itinero/routing](https://github.com/itinero/routing) | **Apache-2.0** — `LICENSE.md`, **11,359 B** raw / 10,221 B norm, sha `0ffddef9e48f` | 233★ / 72f | **2024-02-03** | **`develop`** (not `main`, not `master`) | .NET/OSM routing that **began as a newspaper-delivery logistics project** — a reported deployment optimising **~150,000 copies across ~1,800 rounds** daily. ⚠️ **Nearly three years without a push, and 46 live branches.** ⛔ The one engine written for this problem is the one you cannot build a 2026 proposal on |
+
+### Tier 3 — copyleft: usable internally, a conversation with legal before it ships
+
+| Repo | Licence | Stars / forks | HEAD | Consequence |
+|---|---|---|---|---|
+| [GIScience/openrouteservice](https://github.com/GIScience/openrouteservice) | **GPL-3.0** | 2,005★ / 495f | **2026-12-06** | Has the optimisation endpoint out of the box; GPL-3.0 makes it a service dependency, not a shipped component |
+| [pgRouting/pgrouting](https://github.com/pgRouting/pgrouting) | **GPL-2.0** | 1,448★ / 410f | **2026-12-04** | Routing inside PostgreSQL — the tempting choice, and the one that pulls GPL into the database layer |
+
+### ★★★ The licence finding: raw byte count is not a fingerprint, and this KB has been using it as one
+
+**Five Apache-2.0 files from five unrelated organisations, all normalising to the identical
+10,221 B / sha `0ffddef9e48f`, with FOUR DIFFERENT RAW SIZES:**
+
+| File | Raw bytes | Raw sha256 | Normalised |
+|---|---|---|---|
+| `graphhopper/jsprit` `LICENSE.md` | **11,356** | `a31fce7e7096` | 10,221 / `0ffddef9e48f` |
+| `apache/.github` `LICENSE` | **11,357** | `c71d239df917` | 10,221 / `0ffddef9e48f` |
+| `TimefoldAI/timefold-solver` `LICENSE.txt` | **11,358** | `cfc7749b96f6` | 10,221 / `0ffddef9e48f` |
+| `graphhopper/graphhopper` `LICENSE.txt` | **11,359** | `600cc67cc4cb` | 10,221 / `0ffddef9e48f` |
+| `itinero/routing` `LICENSE.md` | **11,359** | `600cc67cc4cb` | 10,221 / `0ffddef9e48f` |
+
+Two things fall out, and the second one is a rule change:
+
+1. ★ **`graphhopper/graphhopper` and `itinero/routing` are byte-for-byte identical files** — same raw
+   sha `600cc67cc4cb`, same 11,359 B — in two projects with no shared authorship.
+2. 🔴 **A ±3 B spread across five identical grants means the fleet's practice of recording a raw
+   Apache byte count "so the next pass can detect a relicence by size change alone"
+   (`repos/foundations.md`, pass 38) IS UNSOUND. 11,357 and 11,358 are both in this KB as if they were
+   the constant; they are trailing-whitespace accidents of two particular repositories.**
+   ⇒ **Compare Apache by a normalised hash. If you must record a raw number, record it next to the
+   normalised one and label which is which.** ✅ **And the fleet's recorded raw Apache hash
+   `c71d239df917` reproduced exactly on `apache/.github`, for the third pass running — that control
+   is good; it is the *length* that is not.**
+
+### 🆕 `google/or-tools`: one `LICENSE` file, two grants, and the API shows you one of them
+
+The root `LICENSE` is **12,419 B**. `END OF TERMS AND CONDITIONS` is at character **10,146**; the
+Apache appendix runs to character ~11,390; and then the file continues:
+
+> `MIT License` / `Copyright (c) 2019 hyb` / *…the complete MIT text, through*
+> `…OR OTHER DEALINGS IN THE SOFTWARE.`
+
+**GitHub reports `Apache-2.0` and nothing else.** The second grant is a complete, independent MIT
+licence held by a third party named only as `hyb`.
+
+⇒ 🔴 **AN EIGHTH MECHANISM, AND IT IS THE FIRST THAT FAILS *TOWARD* GENEROSITY: TWO GRANTS
+CONCATENATED INTO ONE FILE, OF WHICH THE API SURFACES THE FIRST.** The danger is not the permission —
+both are permissive — it is the **attribution**: ship or-tools and your NOTICE file owes a copyright
+line to a holder the API never told you about. ⚠️ **And note the shape of the near-miss: a probe that
+compared 12,419 B against an Apache constant of ~11,357 B would report "Apache-2.0, MODIFIED" and
+either block adoption or trigger a legal review of a text that is not modified at all.**
+
+### The BSD-2-Clause pair, one byte apart
+
+`VROOM-Project/vroom` → **1,292 B** normalised, sha `7a84e05f5278`, 193 tokens.
+`Project-OSRM/osrm-backend` → **1,293 B** normalised, sha `45a06380adb0`, 192 tokens.
+**Word-by-word diff: the copyright holder (`2015-2025, Julien Coupey` → `2017, Project OSRM
+contributors`) and the clause enumerators (`1.` / `2.` present in one, absent in the other). Nothing
+else.** ⇒ **One normalised byte apart, different hashes, same family, same permission.** A
+length-based comparator calls these two files "different"; a hash comparator calls them "different";
+only reading them says "identical grant, different holder". **Record the holder, not the size.**
+
+### ⚠️ The probe trap that nearly produced a fabricated finding
+
+`curl -sS -L -o FILE` **writes the 404 body to FILE** on a miss. A second script then read those files
+without consulting the HTTP code and diffed `"404: Not Found"` against the MIT constant, producing a
+confident, entirely false "licence differs in 184 tokens". ⇒ 🔴 **BRANCH ON `-w '%{http_code}'`, NOT
+ON FILE EXISTENCE; AND NEVER REUSE OUTPUT FILENAMES BETWEEN PROBE RUNS — the second run of this
+pass's probe silently overwrote the first run's MIT control.** Both errors were caught by re-running
+with content-addressed filenames and both controls re-measured clean. **The lesson is the fleet's
+own standing one, in a new disguise: a proof of absence is only as good as the thing you proved it
+against.**
+
+### The ERP/CRM question, answered for the eighth consecutive industry — with a twist this time
+
+**No open ERP, CRM or CMS has a circulation module.** Odoo (AGPL/dual), ERPNext (GPL-3.0), Dolibarr
+and Apache OFBiz (Apache-2.0) were checked at product level as in previous passes. ⚠️ **OFBiz and
+Dolibarr are still not searched module-by-module — the FIFTH consecutive pass to carry that debt.
+Pass 76 said it should "either be paid or formally retired". I did not pay it either. RETIRE IT OR
+PAY IT; carrying it a sixth time is worse than either.**
+★ **The twist: here the ERP question is the wrong question.** Circulation is not an ERP module shape
+— it is a **geospatial, daily-cadence, per-copy settlement problem**, and the open substrate for it
+(above) is **better than anything an ERP ships**. For once the answer is not "there is no module",
+it is "**do not look in the ERP: look in the routing stack, and bring your own schema**".

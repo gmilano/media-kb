@@ -10,6 +10,93 @@ updated: 2026-12-06
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-06 — pass 77: the Apache-2.0 constant, re-measured across five organisations (**one normalised hash, four raw byte counts, and two unrelated projects shipping a byte-identical file**)
+
+> This section is about the **infrastructure and the measurement method**, not the domain. The domain
+> tier for pass 77 is in `agents/trending.md`.
+
+### ★★★ The measurement that changes a standing practice in this KB
+
+| File | Raw bytes | Raw sha256 | Normalised bytes | Normalised sha256 |
+|---|---|---|---|---|
+| `graphhopper/jsprit` `LICENSE.md` | 11,356 | `a31fce7e7096` | **10,221** | **`0ffddef9e48f`** |
+| `apache/.github` `LICENSE` | 11,357 | **`c71d239df917`** | **10,221** | **`0ffddef9e48f`** |
+| `TimefoldAI/timefold-solver` `LICENSE.txt` | 11,358 | `cfc7749b96f6` | **10,221** | **`0ffddef9e48f`** |
+| `graphhopper/graphhopper` `LICENSE.txt` | 11,359 | `600cc67cc4cb` | **10,221** | **`0ffddef9e48f`** |
+| `itinero/routing` `LICENSE.md` | 11,359 | `600cc67cc4cb` | **10,221** | **`0ffddef9e48f`** |
+
+- ✅ **The fleet's recorded raw Apache hash `c71d239df917` reproduced exactly** on `apache/.github`
+  — third consecutive pass, and the control is sound.
+- ✅ **Timefold reproduced this KB's own recorded 11,358 B** from pass 27, to the byte.
+- ★ **`graphhopper/graphhopper` and `itinero/routing` ship the same file**, raw sha `600cc67cc4cb`,
+  with no shared authorship.
+- 🔴 **But the raw length spans 11,356–11,359 for the identical grant. The KB's practice of recording
+  a raw Apache byte count so a relicence shows up "by size change alone" cannot work: the signal is
+  smaller than the noise.** ⇒ **Compare normalised hashes; keep the raw number only as a label.**
+
+⚠️ **Declared, because the fleet now has two normalisers:** mine strips a plain-or-Markdown
+MIT/Apache **title line** only, folds curly quotes and collapses whitespace, and **keeps the copyright
+line**. MIT control `rust-lang/rust` `LICENSE-MIT` = **1,068 B raw → 1,064 B / `a356642de96a`**. The
+fleet's older constant (1,020 B / `fe2a9817987f`) strips more. **Neither is wrong; say which you used.**
+
+### 🆕 `google/or-tools` — two grants in one file, and the API publishes one
+
+Root `LICENSE`, **12,419 B**, sha `5dc80eb1dfbf`: the full Apache-2.0 text (`END OF TERMS AND
+CONDITIONS` at char 10,146) **plus the complete MIT licence of `Copyright (c) 2019 hyb`**, concatenated.
+GitHub's API: `Apache-2.0`, full stop.
+⇒ **Eighth mechanism on the fleet's list, and the first that fails toward generosity: the permission
+is fine, the NOTICE obligation is not — you owe an attribution to a holder the API never named.**
+⚠️ **A byte-comparator sees 12,419 ≠ 11,357 and reports "modified Apache", which is false and
+expensive: it blocks a clean adoption.**
+
+### 🆕 `laravel/laravel` — the most-starred unlicensed repository you will ever adopt from
+
+**85,565★, pushed 2026-11-25, default branch `13.x`** (read from the payload, then cross-checked with
+`git ls-remote --heads`, which returns 24 branches **including a `main` and a `master` that are not
+the default**). `13.x/LICENSE` → **404**. `13.x/LICENSE.md` → **404**. GitHub reports its licence as
+**`NONE`** — while its `composer.json` says `"license": "MIT"`. The MIT text is in
+`laravel/framework` `13.x/LICENSE.md`, **1,075 B, sha `7b4f9149597f`**.
+
+⇒ 🔴 **CONSEQUENCE FOR EVERY PHP REPOSITORY THE FLEET WILL EVER PROBE: `composer.json:
+{"name":"laravel/laravel", …, "license":"MIT"}` IS INHERITED FURNITURE AND GRANTS NOTHING. A ROOT
+`LICENSE` FILE, BY CONTRAST, CANNOT HAVE COME FROM THE SKELETON — THE SKELETON HAS NONE — SO IT IS THE
+AUTHOR'S OWN ACT.** Three Laravel repositories on this plane, byte-identical unedited manifests, and
+exactly one with its own `LICENSE` (`Copyright (c) 2026 wolongplum`). **Two refused, one adopted, on
+that test alone.**
+★ **This is the mirror image of the fleet's R/`DESCRIPTION` rule and it generalises: a package
+manifest tells you where to look; it never tells you what you may do.**
+
+### ⚠️ Two instrument failures from this pass, written down so they are not repeated
+
+1. **`curl -sS -L -o FILE` writes the 404 body into FILE.** A follow-up script that branched on file
+   existence instead of `%{http_code}` diffed the string `"404: Not Found"` against the MIT constant
+   and produced a confident, completely false finding. **Branch on the HTTP code.**
+2. **Never reuse probe output filenames across runs.** The second invocation of this pass's probe
+   overwrote `f0`–`f3` from the first — including the MIT control — and the stale files were still
+   on disk looking valid. **Content-address the filenames.** Both controls were then re-measured clean.
+
+### Tier re-measurement for the record (all first-hand, all this pass)
+
+| Repo | Licence | Stars / forks | HEAD | Branch |
+|---|---|---|---|---|
+| [google/or-tools](https://github.com/google/or-tools) | Apache-2.0 **+ MIT (`hyb`)** | 14,504★ / 2,583f | 2026-12-04 | `main` |
+| [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | 8,270★ / 3,995f | **2026-12-05** | `master` |
+| [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper) | Apache-2.0 | 6,845★ / 1,988f | 2026-12-04 | `master` |
+| [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT** (API: `NOASSERTION`; 44-B pointer → `COPYING`) | 6,518★ / 1,052f | 2026-12-04 | `master` |
+| [GIScience/openrouteservice](https://github.com/GIScience/openrouteservice) | **GPL-3.0** | 2,005★ / 495f | **2026-12-06** | `main` |
+| [VROOM-Project/vroom](https://github.com/VROOM-Project/vroom) | BSD-2-Clause | 1,935★ / 460f | 2026-12-04 | `master` |
+| [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | Apache-2.0 | 1,890★ / 247f | 2026-12-04 | `main` |
+| [graphhopper/jsprit](https://github.com/graphhopper/jsprit) | Apache-2.0 | 1,842★ / 640f | 2026-11-19 | `master` |
+| [pgRouting/pgrouting](https://github.com/pgRouting/pgrouting) | **GPL-2.0** | 1,448★ / 410f | 2026-12-04 | `develop` |
+| [PyVRP/PyVRP](https://github.com/PyVRP/PyVRP) | MIT (3 copyright lines: Vidal 2020, ORTEC 2022, contributors) | 744★ / 166f | 2026-12-04 | `main` |
+| [itinero/routing](https://github.com/itinero/routing) | Apache-2.0 | 233★ / 72f | **2024-02-03** ⛔ | `develop` |
+
+**Baselines to re-measure next pass:** OR-Tools 14,504★, OSRM 8,270★, GraphHopper 6,845★,
+Valhalla 6,518★, openrouteservice 2,005★, VROOM 1,935★, Timefold 1,890★, jsprit 1,842★,
+pgRouting 1,448★, PyVRP 744★, Itinero 233★ / last push 2024-02-03.
+**Falsifiable prediction: Itinero — the one engine written for newspaper delivery — will still have no
+2026 push by the next media pass.**
+
 ## 2026-12-06 — pass 76: the `NOASSERTION` resolution pass (**three resolved by hand, all three AGPL-3.0, and one sits one byte from a different licence family**)
 
 **This file tracks infrastructure, and this week's infrastructure finding is a licence instrument.**

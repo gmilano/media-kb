@@ -2475,6 +2475,41 @@ obligee's own adviser to bill less, so the open-source commons never receives it
 that bears the cost without earning the fee — the clinic, the NGO, the insurer, the donor.** Pattern
 203 is the test to run before naming any buyer on any plane.
 
+
+#### Pass 77 (2026-12-06) — the print supply chain downstream of the press (circulation, copy allocation, rounds, returns) in North America
+
+**Direction of travel: collapse, and it is measured.** Among the **50 largest audited US newspapers**,
+**only one — the Villages Daily Sun — grew average daily print circulation** in the six months to
+March 2026; the top 50 by combined print and digital fell **~15% year on year** (Press Gazette, using
+figures received from AAM). The two largest print titles: **Wall Street Journal 391,200** and
+**New York Times 222,700** for the same period.
+
+**The audit layer is moving, which matters more than the decline for anyone selling here.**
+**AAM rolled out new digital reporting rules in February 2026** and has stated that its circulation
+data **does not include all digital newspaper subscriptions**; it is updating how it collects
+publisher digital circulation data to give a more accurate picture of industry health. Audited
+statements carry a certification that the data report circulation **in accordance with AAM's bylaws
+and rules**. ⚠️ **The full 2026 rule text was not located and `www.abc.org.uk` does not resolve from
+this session — the audit-rule statements in this pass are search results with named sources, not
+primary readings.**
+
+**Supply, measured first-hand: zero.** `AAM publisher statement` → **0** repositories ·
+`circulation audit newspaper format` → **0** · `audited circulation data` → **0** ·
+`newspaper returns unsold` → **0** · `copy allocation retail` → **0**. The substrate, by contrast, is
+US-origin and permissive: `google/or-tools` **Apache-2.0, 14,504★, pushed 2026-12-04**.
+
+**Opportunity, and it is not an efficiency pitch.** In a shrinking market the decision is not "how do
+we deliver faster" but **"which rounds do we stop, in what order, without breaching the audited
+qualifying-sale number the advertising rate card depends on."** That is a constrained-withdrawal
+problem — the same optimiser, run backwards — and it is the only version of this plane that a US
+publisher will fund in 2026.
+
+- ✅ **Sell:** round consolidation and withdrawal sequencing against audited-circulation floors
+  (Pattern 204 + 205), with the AAM reporting change as the trigger event.
+- ⛔ **Do not sell:** growth-oriented route optimisation. There is no volume growth to optimise for.
+- ⚠️ **Informed gap:** no US return-rate figure was located, and no AAM-format open implementation
+  exists. Both are questions for the client's circulation director, who is the buyer.
+
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5215,6 +5250,72 @@ requires primary legal sources — `eur-lex.europa.eu` has not resolved for sixt
 passes, and this pass added **`rcfp.org` and `uniformlaws.org` to the same blocked list**. Zero calls
 were spent re-testing eur-lex.
 
+
+#### Pass 77 (2026-12-06) — the print supply chain downstream of the press in EMEA
+
+★★★ **This is the region where the plane is regulated, paid per copy, and being structurally
+re-founded — the richest of the four by a distance, and the only one with a regulator in it.**
+
+**France — a regulated distribution market with a telecoms-style regulator.** The modernised *loi
+Bichet* (law of **18 October 2019**) gave **Arcep** the regulation of press distribution, charged with
+territorial and temporal continuity, neutrality and the economic efficiency of grouped distribution.
+Live decisions in the measured period:
+- A **December 2025 decision** fixing remuneration conditions for **all categories of sales outlet**,
+  **in force 1 January 2026**, including incentives for seven-day opening.
+- **12 May 2026** — call for comments on proposals to **uprate kiosk operators' remuneration**.
+- **Avis n° 2026-0893 of 19 May 2026** on the amendment to the inter-professional agreement setting
+  **assortment rules** for CPPAP titles outside IPG (consultation opened February 2026).
+- **21 May 2026** — a **formal notice (mise en demeure) to France Messagerie** over the technical,
+  tariff and contractual conditions it proposed for 2026.
+- **End October 2026** — the monthly provisional inter-publisher **equalisation instalment set at
+  0.75% of "montants forts" sales** for November 2026 – October 2027.
+- Per-copy public aid instituted by **décret n° 2023-132 of 24 February 2023** (abrogating the old
+  portage fund), calculated on copies carried in year **N-1** and **paid once a year**.
+  ⚠️ **Two ministry pages give irreconcilable, undated amounts — "posted titles €68.2 M across ~400
+  publications" on one, "posted €59.61 M / carried €33.2 M" on another. RECORDED AS A CONFLICT, NOT
+  AVERAGED, AND NOT DATED TO 2026.** The Senate's PLF 2026 opinion states postal aid **falls 6.7%** in
+  order to favour portage while portage aid stays flat; a parliamentary amendment refers to a further
+  **€11 M** cut. **Press postal tariffs rise 7% on 1 January 2026.**
+
+**Germany — the whole wholesale tier is being re-founded.** The press-distribution antitrust exemption
+sits in **§ 30(2a) GWB**, introduced in **2013** after the Bundesgerichtshof held that central
+publisher–wholesaler negotiations breached competition law; it covers only agreements between
+publishers on one side and wholesalers on the other. A **Presse-Grosso-Allianz (PGA)** is planned to
+take over **the whole of German press distribution from 2027**. ⚠️ **Source is a trade-association
+newsletter; treat the 2027 date as announced, not confirmed.** Supply: `Pressegrosso` → **0**
+repositories, `Zeitungszustellung` → **0**.
+
+**Austria, Switzerland, Belgium — per-copy public money, legislated.** Austria: delivery of subscribed
+daily and weekly papers supported with **€22.5 M per year**, observation period **2026**, payout
+**2027**, still subject to EU notification; free papers without home delivery excluded (draft
+*Zeitungs-Zustellung-Förderungs-Gesetz*, in Rechnungshof consultation). Switzerland: the federal
+contribution to daily delivery of the **regional and local press** raised from **CHF 30 M to CHF 40 M
+per year** for a limited seven-year period, with the **2026 reduction at 43 Rappen per copy**.
+Belgium (German-speaking Community): up to **€170,000 a year** to support a new distribution
+structure, with a tax credit expiring at end-2026.
+
+**The accounting artefact is specified here too.** The UK ABC's **National Newspapers Reporting
+Standards, Version 2, issued May 2026** separate **"sale or return"** copies (unsold copies credited
+back) from **"firm sale"** copies, and oblige the publisher to account for claimed deliveries **and
+returns**. UNESCO's statistics recommendation makes the complementary cut: printed copies include
+unsold returns, unlike circulation.
+
+**And a distributor's exit now closes titles.** **Portugal, April 2026:** publisher **Notícias
+Ilimitadas** took delivery of *JN* and *O Jogo* to subscribers **in-house** after the distributor
+**Notícias Direct** stopped the service, paying distributors directly to keep copies moving.
+**South Africa:** Media24's planned closure of *Daily Sun* was reported as tied to its plan to sell
+the distribution company **On-The-Dot** to Novus; *City Press* closure announced February 2026.
+
+- ✅ **Sell (highest-value opportunity on this plane in any region):** a **per-copy settlement ledger**
+  plus an **assortment-and-remuneration engine against named Arcep decisions** (Pattern 206). There is
+  a regulator, dated decisions, cash consequences and **zero open supply**.
+- ✅ **Sell:** distributor-exit contingency — the Portuguese and South African cases are the business
+  case.
+- ⚠️ **Informed gap:** no primary regulatory text could be read from this session (`www.abc.org.uk`
+  does not resolve); the French aid amounts conflict between two official pages; the German PGA 2027
+  date is announced, not confirmed. **None of these may be dated or quoted in client material without
+  a primary reading.**
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -7872,6 +7973,53 @@ exposure is high and the statutory protection is unmeasured.
 risk-based frameworks in South Korea and Vietnam, targeted regulation in China; a CX Network survey of
 nine APAC countries covering generative-AI disclosure and labelling) is ADJACENT CONTEXT AND NOT A
 JOURNALIST-PROTECTION DUTY.** It is recorded here so the next pass does not mistake it for one.
+
+
+#### Pass 77 (2026-12-06) — the print supply chain downstream of the press in APAC
+
+★★★ **APAC is the only region where the plane's *operator* is failing faster than the plane, and it is
+the only region with a licensed open artefact on it.**
+
+**Japan — the distribution network itself is going bankrupt.** Tokyo Shoko Research reported **43
+bankruptcies of newspaper distribution dealers (新聞販売店) in FY2025, up 43.3% — a 30-year high** —
+and **31 failures in January–July 2026, up 29.1% year on year**. Home subscription fell to **49.8%** in
+a summer 2026 survey, **below 50% for the first time** (from 88.6% in 2008). The Japan Newspaper
+Publishers and Editors Association counted **~24.87 million copies (2,486.8万部) in October 2025,
+−6.6% year on year** — roughly half the 2000 level, falling for 21 consecutive years. **Asahi, Sankei
+and Mainichi ended Saturday evening editions in August 2025, partly to ease labour shortages at
+dealers**; Sankei is ending *Sankei* and *Sankei Sports* in six Tōhoku prefectures after **30 November
+2026**. ⚠️ Two secondary ABC-derived figures (Mainichi's February 2026 morning edition ~1.12 M,
+−19.7%; Yomiuri passing a 50% fall from its 2001 peak in May 2026 and below 5 million in June) **could
+not be verified against ABC's own publications — recorded as unconfirmed.**
+
+**And this is where the only MIT-licensed on-plane repository in the world lives.**
+[woulongplum/newspaper-route-manager](https://github.com/woulongplum/newspaper-route-manager) —
+**MIT** (root `LICENSE`, 1,067 B, sha `5cbb5fab6b80`, `Copyright (c) 2026 wolongplum`), 0★, pushed
+**2026-10-13**: round order, delivery points and **change history** for a 新聞販売店, Laravel/Docker.
+**It appears in `新聞配達` (6 hits) and `新聞販売店` (2) and in no English query whatsoever.**
+`報紙配送` → 2, both off-plane (a book list, a political essay).
+
+**India — the one growing market, constrained by carriers rather than readers.** The Jan–Jun 2026 ABC
+picture is **publication-specific, not uniform**: Dainik Jagran up both year-on-year and sequentially;
+**Times of India Group 2,809,335 copies, +0.19%** (from 2,803,939 in Jan–Jun 2025); TOI and HT up
+year-on-year but down against the prior period. The last clear national figure located is Jan–Jun
+2025: **average qualifying sales of daily newspapers 29,744,148 copies**, against 28,941,876 in
+Jul–Dec 2024. The chain is multi-tiered and **vendors are paid a commission as a percentage of the
+cover price**. **An April 2026 report describes the doorstep network being drained as delivery agents
+leave for gig work** — print's "150-year delivery moat" — with fuel, labour and urban congestion
+raising distribution costs (FICCI-EY referenced). Publishers are adding quick-commerce channels while
+stating the objective is **not** to replace the hawker network overnight.
+
+- ✅ **Sell in Japan:** a **dealer survival console** — round viability, carrier income, consolidation
+  proposals (Pattern 207), starting from the Japanese MIT repository as the reference schema. The buyer
+  is the dealer association or the publisher's distribution division, and the problem is solvency.
+- ✅ **Sell in India:** **carrier retention, not route efficiency** (Pattern 208) — optimise for
+  carrier income per hour with the delivery hour as a hard constraint.
+- 🔴 **Refuse in India:** a kilometre-reduction project. It shortens earning windows and accelerates
+  the attrition it was bought to fix.
+- ⚠️ **Informed gaps:** no national hawker headcount located for India; the Jan–Jun 2026 ABC national
+  total was not located (coverage is almost entirely one trade outlet); the two Japanese ABC-derived
+  title figures are unconfirmed. **Korean, Chinese and Indonesian trade sources were not searched.**
 
 ### LATAM
 
@@ -10604,6 +10752,60 @@ automated.**
 ⚠️ **PASS 75's OPEN LATAM DEBT, STILL UNPAID AND NOW IN ITS FOURTH PASS: the State Media Monitor
 report "State and Public Media in Latin America and the Caribbean in 2026" (July 2026) remains
 located-but-unread.** It should either be read next pass or formally retired as unreachable.
+
+
+#### Pass 77 (2026-12-06) — the print supply chain downstream of the press in LATAM
+
+★★★ **Pass 76 ordered that no LATAM result be called empty until a Spanish *and* a Portuguese query
+had both been run. Both were run. The region is not empty — but what it has is a commercial market,
+not an open one, and that is a different finding from the last two passes.**
+
+**The channel vocabulary is the key, and it is not translatable.** The LATAM print channel is the
+**voceador** (street vendor) and the **jornaleiro** — and querying in English finds neither:
+- `reparto de diarios` → **8** · `distribucion de periodicos` → **3** · `voceadores` → **3** ·
+  `distribuicao de jornais` → **3** · `entrega de jornais` → **1** · `jornaleiro` → **9**.
+- On-plane repositories found **only** through those queries:
+  **[Hudsonyam/sistema-ventas-periodico](https://github.com/Hudsonyam/sistema-ventas-periodico)**
+  (0★, **no licence** — 14/14 variants 404 on verified `main`, `package.json` has no `license`,
+  pushed 2026-09-10): newspaper sales management **for voceadores**, distribution and sales control;
+  **[SilvioLuizGuimaraes/AppCirculacao](https://github.com/SilvioLuizGuimaraes/AppCirculacao)**
+  (0★, **no licence**, 2025-10-21, Brazil): an API collecting daily **distribution, movement and
+  complaint** data — **the only repository anywhere on this plane that models the reader complaint**;
+  **[neunapp/swndpp](https://github.com/neunapp/swndpp)** (0★, **no licence**, 2017, Peru).
+- ⚠️ **Noise warning for the next pass: `jornaleiro` is also the Portuguese name of the newsvendor
+  problem**, so its 9 hits are news apps, a Telegram bot and an operations-research exercise.
+  **On-plane: 0.** See `intel/trends.md` pass 77, trend 8.
+- ✅ **The one permissive, current asset is adjacent rather than press-specific:**
+  **[Plasid-Campos/logivisir](https://github.com/Plasid-Campos/logivisir)** — **MIT** (`LICENSE`
+  1,079 B, sha `c249e834cded`, `Copyright (c) 2026 Alejandro Campos Salas`), 0★, pushed
+  **2026-12-03**: a multi-tenant platform to optimise an SME's daily delivery round, Django + DRF.
+  **Three days old at the time of this pass and the best starting point for a LATAM engagement.**
+
+**What makes LATAM structurally different from the other three regions: the routing layer here is
+already bought.** The 2026 Spanish-language comparisons name a dense commercial last-mile market —
+**SimpliRoute (Chile), Drivin, QuadMinds, Pin it TMS, Chazki, Envíame, Logístiko, Routal, AntsRoute** —
+and one of those comparisons observes that **automated route optimisation sits behind paid add-on
+modules**, which it frames as a barrier for smaller operators. Vendor claims in the same material
+(≈20% fewer kilometres versus manual planning; up to 90% less planning time) are **supplier figures
+and are not independently verified — do not repeat them in client material.**
+
+**Brazil, structurally.** Academic material describes two distribution channels — **assinaturas**
+(subscriptions, delivered by regional distribution companies) and **venda avulsa** (single-copy) —
+and identifies **meeting delivery deadlines as the primary determinant of perceived service quality**.
+A Brazilian commercial vendor advertises automatic renewal control and **delivery-round management
+(roteiros de entrega)** with reports for carriers or outsourced firms.
+
+- ✅ **Sell:** the schema plus integration, **priced per depot**, against a per-vehicle subscription —
+  the engine is free (OSRM BSD-2, VROOM BSD-2, OR-Tools Apache-2.0), so the incumbent's subscription
+  is margin on a data model (Pattern 204). **The buyer most under-served is precisely the one-depot,
+  thirty-round operator the paid modules price out.**
+- ✅ **Sell:** the **complaint** loop. `AppCirculacao` is the only artefact in the world that models
+  it, it is unlicensed, and a missed delivery is the churn event in a subscription business.
+- ⚠️ **Informed gaps, stated rather than left silent:** **no 2026 Brazilian print circulation figure
+  was located** (IVC data not reached); **no ANJ or IVC source was read**; **no Mexican, Argentine or
+  Colombian circulation-audit figure was searched for**; and **no press-specific distribution software,
+  open or commercial, was found anywhere in the region** — the market is served by general-purpose
+  last-mile SaaS.
 
 ## Globant positioning
 
@@ -15074,3 +15276,79 @@ those is a dataset, and that is precisely why they are billable.
 | Snapchat / LinkedIn ad-library surfaces; IAB/OpenRTB political signalling | **Not enumerated** |
 | Apache OFBiz / Dolibarr / Frappe-ERPNext electoral modules | **Not searched module-by-module; third consecutive media pass to declare it** |
 | Whether any of the ten observation repos still works against Meta's post-Oct-2025 EU behaviour | **Not tested — none executed** |
+
+## Market size — pass 77 addendum (2026-12-06): circulation and distribution software is **not sized at all**, the reachable proxies disagree **3.17× in one base year**, and the only solid number on the plane is physical
+
+### ⛔ The refusal first
+
+**Ninth consecutive confirmation of the retail 8/10/23 rule.** There is **no market figure** for
+newspaper circulation software, print-distribution software, round planning or returns management.
+No source produced one, and this section records that instead of filling it.
+
+**The adjacent categories, all for base year 2026, and they do not agree:**
+
+| Category | 2026 figure | Source quality |
+|---|---|---|
+| Press-release distribution software | **US$385.4 M** | Market-research page |
+| Press-release distribution software (same category, same year) | **US$1.22 B** | Different market-research page |
+| Newsroom software | **~US$2.8 B** | Market-research page |
+| Content distribution software | **US$22.04 B** | Market-research page |
+| Distribution software (general) | **~US$11.33 B** | Aggregator blog |
+| "Media and newspaper accounting software" | **US$1.465 B** | ⛔ **NOT CITABLE — the page's own size fields still contain placeholder text** |
+
+**Highest over lowest for the same category and year = 3.17×.** ⚠️ **None of these is a circulation
+or distribution figure and none may be presented as one.** The two closest in name
+(press-release distribution) are about **publicity wire services**, not about moving physical copies.
+
+### ★ What can be stood behind, and it is physical rather than financial
+
+**WAN-IFRA's figures, as reported in the 2025–2026 outlook: ~490.5 million paid print copies against
+~72.6 million paid digital subscriptions — a ratio of about 6.8 : 1.** Whatever has happened to
+newspaper revenue, **the copy is still overwhelmingly a physical object, and the software that moves
+it is the least-built layer in this entire knowledge base.**
+
+The countable units for a client conversation, none of which require a market figure:
+1. **Rounds** (and the subscriber density per round at which a round stops paying for itself).
+2. **Copies carried per day**, which is what four European subsidy schemes actually pay against.
+3. **Return rate per outlet class** — the central cost variable, **and no source in this pass
+   published one for any market.**
+4. **Carriers**, and their income per hour — the binding constraint in both India and Japan.
+
+### ⚠️ Marked explicitly as NOT CITABLE in this pass
+
+Every regulatory and audit figure below is a **search result with a named source, not a primary
+reading**. `www.abc.org.uk` **does not resolve from this session** and would have to be allowed in the
+session's network settings; one call was spent and not retried, per standing practice. This is the
+**22nd consecutive fleet pass without a primary regulatory text.**
+
+- The UK ABC "sale or return" / "firm sale" definitions and the May 2026 version of the National
+  Newspapers Reporting Standards.
+- AAM's February 2026 digital reporting rules (full rule text **not located**).
+- All Arcep decisions and dates (December 2025 remuneration decision, 12 May 2026 kiosk consultation,
+  Avis n° 2026-0893 of 19 May 2026, the 21 May 2026 formal notice to France Messagerie, the 0.75%
+  equalisation instalment).
+- French décret n° 2023-132 and **both** conflicting ministry aid amounts (€68.2 M across ~400
+  publications; €59.61 M posted / €33.2 M carried) — **neither dated, recorded as a conflict.**
+- The Austrian €22.5 M scheme (draft law in consultation), the Swiss CHF 30 M → 40 M / 43 Rappen
+  figures, the Belgian €170,000.
+- Germany's § 30(2a) GWB exemption and the Presse-Grosso-Allianz **2027** date (trade newsletter).
+- All Japanese figures (TSR bankruptcy counts, NSK October 2025 circulation, the 49.8% subscription
+  share) and **both** unverified ABC-derived title figures.
+- All Indian ABC figures and the April 2026 carrier-attrition reporting.
+- The WAN-IFRA 490.5 M / 72.6 M figures (reported in a secondary summary of the 2025–2026 outlook).
+- Press Gazette's US figures, which are themselves reported as received from AAM.
+
+### 📋 Gap register — pass 77
+
+| Gap | Status |
+|---|---|
+| Primary regulatory/audit text (ABC UK standards, AAM rules, Arcep decisions, ANVISA-style gazettes) | **Unreachable from this session — `www.abc.org.uk` ENOTFOUND. One call spent, not retried. 22nd consecutive pass.** |
+| A return rate (unsold / printed) for **any** market | **Not published by any source in this pass. The plane's central cost variable is undocumented.** |
+| India national hawker/vendor headcount | **Not located.** Declared gap, not an absence |
+| India Jan–Jun 2026 ABC **national total** | **Not located** — coverage is almost entirely one trade outlet |
+| Brazil 2026 print circulation (IVC), ANJ data | **Not reached.** No LATAM circulation-audit figure searched for Mexico, Argentina or Colombia |
+| ODL Studio's own licence | **NOT verified by bytes this pass** — jsprit underneath it is Apache-2.0; the application is unconfirmed |
+| Apache OFBiz / Dolibarr circulation modules, module-by-module | **Fifth consecutive media pass to declare this unpaid. PAY IT OR RETIRE IT — carrying it a sixth time is worse than either** |
+| Korean, Chinese, Indonesian, Arabic and Hindi trade sources on print distribution | **Not searched.** German was searched and returned a real regulatory finding with **0** repositories |
+| Whether any of the 12 unlicensed on-plane repositories would be relicensed on request | **Not asked. Nobody has ever asked, on any plane, in 77 passes** |
+| ⚠️ **Structural defect in this file:** `## Opportunities by region` appears **twice** — line 91 (the canonical block, 4 regions, where passes 75–77 append) and line 14399 (a historical duplicate with its own 4 regions) | **Measured, not fixed. Pass 77 appended to the line-91 block only, consistently with passes 75 and 76. Recorded so a future pass can decide deliberately rather than discover it by accident** |

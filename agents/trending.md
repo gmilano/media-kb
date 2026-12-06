@@ -9,6 +9,76 @@ updated: 2026-12-06
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-06 — pass 77: the print supply chain downstream of the press (**the whole domain layer is 14 repositories, 2 are licensed, and the only one built for a real dealer is in Japanese**)
+
+**Censused in this KB *before* searching, word-boundaried on every short token:** `newsstand` **0** ·
+`print distribution` **0** · `returns management` **0** · `single-copy` **0** · `route optimi*` **0** ·
+`vehicle routing` **0** · `copy allocation` **0** · `hawker` **0** · `newsagent` **0** ·
+`circulation audit` **0** · `IVW` **0** · `OJD` **0** · `AAM` **0**. The four non-zero neighbours
+(`circulation` 4, `prepress` 13, `imposition` 3, `Timefold`/`OptaPlanner` 27) were attributed line by
+line and are collisions or upstream layers — see `agents/top.md` pass 77 for the table. **Virgin.**
+
+**New to this KB this week — and the striking thing is how little there is:**
+
+| Repo | Licence (read first-hand) | Stars | HEAD | Why it is here |
+|---|---|---|---|---|
+| [woulongplum/newspaper-route-manager](https://github.com/woulongplum/newspaper-route-manager) | **MIT** (root `LICENSE`, 1,067 B, sha `5cbb5fab6b80`, `Copyright (c) 2026 wolongplum`) | 0★ | **2026-10-13** | Round order + delivery points + **change history** for a 新聞販売店. The only MIT repo on the plane |
+| [Plasid-Campos/logivisir](https://github.com/Plasid-Campos/logivisir) | **MIT** (1,079 B, sha `c249e834cded`) | 0★ | **2026-12-03** | Multi-tenant daily-round optimiser for an SME, Django + DRF. Adjacent, three days old |
+| [SilvioLuizGuimaraes/AppCirculacao](https://github.com/SilvioLuizGuimaraes/AppCirculacao) | **No licence** (14/14 variants 404 on verified `main`) | 0★ | 2025-10-21 | Brazil. Daily **distribution, movement and complaint** collection — the only repo anywhere that models the *complaint* |
+| [gleveque-collab/tournees-vcp](https://github.com/gleveque-collab/tournees-vcp) | **No licence** (14/14 404) | 0★ | 2025-11-18 | France. Real **portage** rounds for a named press operation |
+| [Hudsonyam/sistema-ventas-periodico](https://github.com/Hudsonyam/sistema-ventas-periodico) | **No licence**; `package.json` has no `license` | 0★ | 2026-09-10 | LATAM. Sales and distribution control **for voceadores** |
+| [mmrtonmoybd/newspaper-office-management](https://github.com/mmrtonmoybd/newspaper-office-management) | **No licence file**; `composer.json` `"license":"MIT"` is **unedited Laravel scaffolding** | 0★ | **2026-12-02** | Advertisements, cash book, **paper / plate / ink**, circulation — the fullest domain model found, and unusable |
+
+**Six new rows; 14 repositories measured in total; all `ls-remote`-alive on the branch the oracle
+returned.** Three invented negative controls (`wanifra/circulation-audit`,
+`abc-org/newspaper-returns-format`, `aam/publisher-statement-schema`) were **all correctly dead.**
+
+### ★★★ The trend: this is not a graveyard and not a thriving ecosystem — it is a pile of first drafts
+
+Pass 76 found a **healthy** tier (every docassemble tool pushed within the week) with the plane's
+artefact missing from it. Pass 75 found a **graveyard** (the most-starred tool dead 19 months). This
+plane is a third shape the KB has not recorded before: **of 14 on-plane repositories, 9 were pushed in
+2026 and 5 of those in the last 90 days — so the interest is current — and the maximum star count in
+the entire plane is 2.** Nobody is building on anybody. **Every one of them starts over.**
+
+★ **Why, and it is the finding worth carrying: the substrate is so good that the domain layer never
+has to become shared infrastructure.** `vehicle routing problem` → **3,006** repositories;
+`route optimization` → **20,209**; the eight permissive engines in `repos/foundations.md` pass 77 are
+**all pushed within 48 hours** and solve the hard half of this problem exactly. So each dealer, each
+student, each publisher wires the engine to their own three tables and stops. **There is no network
+effect to join, because the reusable part was already reused.**
+
+### 🆕 Noise-series entry #10 — and this one collides with its own domain's textbook
+
+| Query | Hits | Why it is unusable |
+|---|---|---|
+| `jornaleiro` (PT, "newsagent") | **9** | ⚠️ **`jornaleiro` is also the Portuguese name of the classic newsvendor problem.** Of the 9: a news-reader app, a Telegram news bot, a free-paper link redirector, a calendar devotional, and `ThalesPrado/20250808_ProblemaJornaleiro` — **an operations-research exercise.** On-plane: **0** |
+| `circulation` (in-KB census) | 4 | A **general-circulation** climate model and three "figures in circulation" |
+| `CAUTI`-class short acronyms | — | `IVW`, `OJD`, `AAM` all returned **0** on GitHub, which is a *true* zero (precise query), unlike… |
+| `newsagent` | **290** | Generic. Nothing on-plane in the first page |
+
+⇒ 🔴 **A NEW KIND OF COLLISION, AND IT IS THE MOST DECEPTIVE SO FAR: THE QUERY TERM IS ALSO THE NAME
+OF THE CANONICAL MATHEMATICAL MODEL OF THE SAME DOMAIN'S PROBLEM. The hits look on-topic, cite the
+right problem, and contain no domain code.** Pass 76's rule (state which kind of zero you have) needs
+a companion: **state which kind of *hit* you have — the occupation, or the theorem named after it.**
+Series: retail 23 (tenan), enterprise 35 (egress), enterprise 36 (GloBE), media 72 (EAD/AtoM),
+media 73 (a long legal document), media 74 (DSA), media 75 (SLAPP, a verb), media 76 (UPEPA, a true
+zero), **media 77 (jornaleiro, a theorem)**.
+
+### ⚠️ And the language rule paid again, for the third consecutive pass
+
+`新聞配達` → **6** hits, `新聞販売店` → **2**, and the plane's **only MIT repository is in both and in
+no English query** — not in `newspaper delivery route` (11), not in `newspaper circulation` (33), not
+in `newspaper distribution` (71). `reparto de diarios` → **8**, `distribucion de periodicos` → **3**,
+`distribuicao de jornais` → **3**, `portage de presse` → **2** — and the Spanish, Portuguese and
+French queries each returned a repository that no English query returned.
+**`Pressegrosso` → 0, `Zeitungszustellung` → 0, `報紙配送` → 0 on-plane** (its 2 hits are a book list
+and a political essay).
+⇒ **CARRY IT UNCHANGED: pass 76 proved LATAM is not empty once you ask in Spanish and Portuguese.
+Pass 77 adds that the single best asset on an entire plane can exist only in Japanese, and that French
+has its own untranslatable term of art (`portage`) with its own repository.** **Query in the language
+of the operator, not the language of the report.**
+
 ## 2026-12-06 — pass 76: the US journalist legal-protection plane (**39 states legislated, 17 share one text, the MIT substrate has 1,483 repos in its ecosystem, and the interview has never been written**)
 
 **Censused in this KB *before* searching:** `reporter's privilege` **0** · `UPEPA` **0** ·

@@ -11775,3 +11775,160 @@ Ask: **who performs the mandatory artefact, and are they paid per copy?**
 
 ★ **This is the ninth gate, and it belongs next to pass 75's eighth ("is the duty to produce or to
 refrain?"). Together they predict both the supply and the buyer before a single search is run.**
+
+## Print supply-chain recipes — added 2026-12-06 (pass 77, P204–P208)
+
+> Every repo named below carries its verified licence and last-push date in `agents/top.md`,
+> `repos/foundations.md` or `verticals/solutions.md`, pass 77. **The engines are all BSD-2 / MIT /
+> Apache-2.0 and were all pushed within 48 hours of this pass. The domain layer is yours to write —
+> that is the point of all five recipes.**
+
+## Pattern 204 — The round book: a circulation schema on a permissive solver (the flagship of pass 77)
+
+**Problem.** A publisher or dealer runs N depots and M daily rounds and plans them in a spreadsheet.
+There is no open system that knows what a round is: `circulation management newspaper` → **2**
+repositories, neither licensed.
+
+**Build.**
+1. **The schema — this is the deliverable, and it is three tables.** Model it on the only MIT
+   on-plane repository in existence, [woulongplum/newspaper-route-manager](https://github.com/woulongplum/newspaper-route-manager)
+   (**MIT**, root `LICENSE` 1,067 B / sha `5cbb5fab6b80`, 0★, 2026-10-13), which models exactly
+   **配達順路 (round order) · 配達先 (delivery points) · 変更履歴 (change history)** and deliberately
+   contains no optimiser.
+   - `stop` — subscriber or outlet, geocoded, with hold/vacation windows, access notes, substitution rule
+   - `round` — ordered sequence, carrier, depot, start window, **and an append-only change history**
+   - `settlement` — copies out, copies returned, per-copy rate, declaration state
+2. **Distance and duration matrices:** [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend)
+   (**BSD-2-Clause**, 8,270★, pushed 2026-12-05) on an OSM extract, or
+   [valhalla/valhalla](https://github.com/valhalla/valhalla) (**MIT**, 6,518★) where the dawn window
+   needs time-aware costing.
+3. **Round building:** [VROOM-Project/vroom](https://github.com/VROOM-Project/vroom)
+   (**BSD-2-Clause**, 1,935★) — multi-depot, time windows, vehicle skills, pickup-and-delivery.
+   For a Python-first prototype a reviewer can read,
+   [PyVRP/PyVRP](https://github.com/PyVRP/PyVRP) (**MIT**, 744★).
+4. **The gate.** A re-sequenced round is not published to carriers until a human in circulation
+   confirms it, and the change history records who confirmed what and when.
+
+⛔ **Do NOT start from [itinero/routing](https://github.com/itinero/routing)** even though it is
+**Apache-2.0** and was literally built for newspaper delivery (a reported ~150,000 copies across
+~1,800 rounds). **Last push 2024-02-03.** It is the right idea on a dead branch — read it for the
+domain model, not for the dependency.
+
+★ **Why this is the flagship: everything expensive is already permissive and maintained, so the whole
+engagement is the schema, the gate and the integration.** Quote it as a data-model project with a
+routing dependency, not as an optimisation project.
+
+## Pattern 205 — Copy allocation as a newsvendor problem, outlet by outlet
+
+**Problem.** Deciding how many copies each outlet receives is the single biggest controllable cost in
+print, and the returns rate is the evidence. **No source in pass 77 published a return rate for any
+market**, and `newspaper returns unsold` → **0** repositories, `draw management` → **0**,
+`copy allocation retail` → **0**.
+
+**Build.**
+1. **The model is textbook and named:** the newsvendor problem — in Portuguese, literally
+   *"o problema do jornaleiro"*. Solve the allocation with
+   [google/or-tools](https://github.com/google/or-tools) (**Apache-2.0**, 14,504★) CP-SAT under a
+   total-print-run constraint, with per-outlet demand distributions estimated from that outlet's own
+   sales-and-returns history.
+2. **Objective, stated explicitly in the contract:** minimise `unsold copies + stockout cost`, where
+   stockout cost is **not** the cover price — it is the margin plus the audited-sale value plus the
+   probability the reader does not come back. **Make the client name that number; do not assume it.**
+3. **Report in the units the auditor uses**, not the units the solver uses: copies delivered, copies
+   returned, net qualifying sale per outlet per period.
+
+⚠️ **The honest limit, and say it in the first meeting: there is no public corpus for this.** Nothing
+in this plane ships data. Either you work on the client's own sales-and-returns history or you work on
+declared synthetic data. **There is no third option, and a demo built on public data is not available
+here.**
+
+★ **The number that sells this:** not a percentage improvement — **the client's own current return
+rate, which in pass 77's experience nobody at the table will know.** Finding it is the first
+deliverable.
+
+## Pattern 206 — The per-copy settlement and subsidy declaration record (EMEA-first)
+
+**Problem.** Four European jurisdictions pay public money **per copy delivered**: France's per-copy
+aid (**décret n° 2023-132 of 24 February 2023**, calculated on copies carried in year **N-1** and paid
+**once a year**); Austria's **€22.5 M/yr** delivery support (observation period 2026, payout 2027,
+pending EU notification, free papers without home delivery excluded); Switzerland's federal
+contribution raised from **CHF 30 M to CHF 40 M/yr** for seven years, **43 Rappen per copy in 2026**;
+Belgium's German-speaking Community at up to **€170,000/yr**. Open implementations: **zero**
+(`aide au portage` → 0; `Zustellfoerderung` → 0; `subvention presse exemplaires` → 0).
+
+**Build.**
+1. **A per-copy ledger that is append-only and reconcilable**: every copy carried, keyed to a round, a
+   date, a stop and a title, with corrections recorded as new rows rather than edits.
+2. **A declaration generator** that aggregates the ledger into the jurisdiction's own unit —
+   per-copy counts for year N-1 in France, per-copy reduction in Switzerland, delivered-subscription
+   counts in Austria — **with a clause-to-field map** so that when the scheme's parameters move, the
+   mapping is re-verified rather than re-guessed.
+3. **A gate before filing.** A subsidy claim is a financial statement; a human signs it.
+
+⚠️ **Why this is a schema project and not a compliance-automation project, stated so nobody oversells
+it:** the declaration is **annual**. One artefact per title per year is hand-feasible whatever the sum
+attached (see `intel/trends.md` pass 77, trend 1). **Sell the ledger, which is daily and useful every
+day; the declaration is a report off the ledger, not the product.**
+
+★ **Where this becomes a real compliance product instead: France's distribution is a regulated
+market.** Arcep sets point-of-sale remuneration (decision of December 2025, in force **1 January
+2026**, with incentives for seven-day opening), ruled on the assortment rules for non-IPG CPPAP titles
+(**Avis n° 2026-0893, 19 May 2026**), issued a **formal notice to France Messagerie on 21 May 2026**
+over its 2026 technical, tariff and contractual conditions, and set the inter-publisher equalisation
+instalment at **0.75% of "montants forts" sales for November 2026 – October 2027**.
+**An assortment-and-remuneration engine against those decisions has a regulator, a deadline and a
+cash consequence — and is, as of this pass, unbuilt.**
+
+## Pattern 207 — The dealer survival console (APAC-first, Japan)
+
+**Problem.** In Japan the distribution network is failing faster than the newspaper: **43 dealer
+bankruptcies in FY2025 (+43.3%, a 30-year high)** and **31 in January–July 2026 (+29.1%)**; home
+subscription at **49.8%**, below half for the first time; NSK counting **~24.87 million copies** in
+October 2025, **−6.6%** year on year; Asahi, Sankei and Mainichi ending Saturday evening editions in
+August 2025 **partly to ease dealer labour shortages**; Sankei ending Sankei and Sankei Sports in six
+Tōhoku prefectures after **30 November 2026**.
+
+**Build.**
+1. **Start from the only on-plane MIT asset, and it is Japanese:**
+   [woulongplum/newspaper-route-manager](https://github.com/woulongplum/newspaper-route-manager) —
+   a dealer-facing round manager with change history, Laravel/Docker.
+2. **Add the economics the bankruptcies are about**, not the kilometres: carrier hours, carrier
+   income per hour, round viability under a declining subscriber base, and the break-even subscriber
+   density per round.
+3. **Make round consolidation a first-class operation** — merging two rounds as volume falls is the
+   actual decision a dealer faces, and the optimiser should propose it with its income consequence for
+   each carrier attached.
+
+★ **Sell this to the dealer association or the publisher's distribution division, not to the
+newsroom.** The buyer's problem is solvency, and the metric that gets signed is **rounds kept viable
+per carrier retained**, not stops per hour.
+
+## Pattern 208 — The carrier-retention optimiser (India-first, and it inverts the usual objective)
+
+**Problem.** India is the one market in this pass where print is not in structural retreat (Jan–Jun
+2026 ABC is publication-specific: Dainik Jagran up year-on-year and sequentially, Times of India Group
+**2,809,335** copies at **+0.19%**), and its binding constraint is **the carrier**: an April 2026
+report describes the doorstep network draining as delivery agents leave for gig work, with fuel,
+labour and congestion pushing distribution costs up. Vendors are paid **commission as a percentage of
+the cover price**. Publishers are adding quick-commerce channels while stating that the objective is
+**not** to replace the hawker network.
+
+**Build.**
+1. **Invert the objective function.** Optimise rounds for **carrier income per hour** with service
+   level (delivery before a stated hour) as a **hard constraint** — not kilometres with income as an
+   afterthought. Use [VROOM](https://github.com/VROOM-Project/vroom) (**BSD-2-Clause**) with per-stop
+   commission as the value term.
+2. **Model the agent's whole shift, including the gig alternative.** A round that pays less per hour
+   than the nearest delivery platform is a round that will lose its carrier; flag those rounds as
+   **at-risk** before they fail.
+3. **Pair with Pattern 205.** Allocation and retention interact: cutting a vendor's copies cuts the
+   vendor's income, which eventually cuts the round.
+
+🔴 **The failure mode to refuse explicitly: an efficiency project that reduces kilometres and
+shortens earning windows will accelerate the attrition it was bought to fix.** Write the carrier-income
+constraint into the statement of work.
+
+★ **Measured gap to close in the client's own data: no national hawker headcount was located in this
+pass.** That is a declared gap, not an absence — but it means any sizing must be built bottom-up from
+the client's own agent and vendor registers, and that register is usually the first thing nobody can
+export.

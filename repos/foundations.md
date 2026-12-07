@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7676,3 +7676,54 @@ sha256 values, and all nine at exactly 162 normalised words.** The two hash fami
   layer.**
 - **No open matching/identification engine** — the exact task EU law names as the lawful excuse for
   missing its own deadline. See `intel/trends.md`.
+
+## Pass 79 (2026-12-07) — the standards and duty substrate under production safety: **the duty is film-specific in four regions, the artefacts are named in statute, and the substrate layer is generic industrial EHS that has never heard of a call sheet**
+
+> All rows verified 2026-12-07 (liveness at publication time with negative controls, stars, last push,
+> **licence read by bytes in binary mode** with word counts). **The finding that shapes this file:**
+> on this plane the *duty* is unusually specific — it names a role, a document and a deadline in four
+> different jurisdictions — and the *substrate* is unusually generic. **Every permissive engine
+> measured here is industrial EHS; not one models a shooting day.** Pass 78 found a complete,
+> permissive substrate under an empty agentic layer. **Pass 79 finds the opposite: the duty layer is
+> rich and the substrate is foreign.**
+
+### The duty and standards layer — what a production's paperwork must speak
+
+| Instrument | Jurisdiction | What it is | Why it matters to an engagement |
+|---|---|---|---|
+| **Labor Code §§9150–9161** ("Safety in Motion Picture Productions") | California, US | Added by **SB 132** (signed 2023-07-10). Creates the **safety advisor** for productions claiming the Film & TV Tax Credit **Program 4.0**, who performs **risk assessments** and files a **final safety evaluation report** | **The enforcement lever is the tax credit, not the labour inspectorate.** Lose the paperwork, lose the credit. The deliverable is a *named document* with a *named author*. Program 4.0 runs **2025-07-01 → 2030-06-30**. |
+| **Labor Code §6425**, as amended by **AB 2321** | California, US | Signed **2026-09-30**, **effective 2027-01-01**. Extends criminal liability from willful violations causing *death or permanent impairment* to willful violations causing **serious injury**. Corporate fines to **$1.5M** (first conviction), **$2.5M/$3.5M** (repeat within 7 years). Cal/OSHA's **Bureau of Investigations** must investigate serious-injury accidents where a willful violation is cited | ⚠️ **NOT a film statute — it is general Cal/OSHA**, and it lands on productions as a side effect. An insurance-vendor page frames it as a set-safety rule; the law-firm analyses do not. **Corrected here rather than repeated.** It takes effect **24 days after this pass**. |
+| **SB 831** (Cortese) | California, US | A **motion-picture-specific** worksite safety measure focused on **firearms and ammunition**; a Senate Judiciary analysis exists | ⚠️ **Status not confirmed by this pass.** Named so the next pass can resolve it; do not cite it to a client yet. |
+| **HSWA 1974** + **HSE INDG360** | United Kingdom | The general duty, plus HSE's screen-production leaflet setting out duties of the **investor/client, production company, producer, contractors, designers, suppliers and workers** | **Where there are 5+ employees the significant findings of the risk assessment must be RECORDED.** That record is the artefact. HSE publishes separate sheets on **stunts, pyrotechnics, vehicles, firearms and temporary studios** — a ready-made taxonomy for a classifier. |
+| **ISO 45003** | International | Psychosocial risk management in occupational health and safety | 🔴 **Named in a UK parliamentary written question (HL14916, tabled 2026-02-26)** asking how government ensures consistent application across film and TV. The answer pointed to existing HSE stress guidance, **not new rules**. **A paid ISO standard — not redistributable**, which is why nobody has implemented it. |
+| **NR-1** (+ PGR, AEP) | Brazil | Psychosocial risk factors became **mandatory on 2026-05-26** (deferred by **Portaria MTE 765/2025**; base **Portaria MTE 1.419/2024**). They enter the **PGR** risk inventory beside physical, chemical, biological and ergonomic factors | **Applies to all CLT employers regardless of size, sector or tax regime — audiovisual included.** Named factors include **"jornadas exaustivas"** (exhausting shifts), overload, harassment and low autonomy. ⚠️ **NR-1 prescribes NO methodology and NO instrument** — the employer chooses. **That absence is the deliverable.** |
+| **중대재해처벌법** (Serious Accidents Punishment Act) | South Korea | Extended to workplaces with **5–49 employees from 2024-01-27**. Draft sentencing guidelines under development by the Supreme Court Sentencing Commission (**2026-04 → 2027-04** agenda): basic term **1y6m–4y**, up to **15 years** | **Courts read the duty as building and maintaining a safety management SYSTEM**, not as avoiding one accident. **Half of guilty verdicts involved subcontractor deaths**, which courts framed as **"outsourcing of risk"** — and a film crew is almost entirely subcontracted. |
+| **스튜디오 안전 작업 매뉴얼** | South Korea (KOCCA / Studio Cube) | A published **Studio Safety Work Manual** from the Korea Creative Content Agency's studio facility | A real, free, published artefact in the local language — the kind of document this KB keeps finding is absent. **Here it exists.** |
+| **작업계획서** (work plan) | South Korea | For hazardous scenes, a work plan must be **submitted to the safety manager one week before filming** and reviewed | **A named artefact with a named deadline** — the single most automatable duty measured in this pass. ⚠️ Sourced from trade reporting roughly two years old; re-confirm currency. |
+
+### The permissive code substrate, ranked by what it unblocks
+
+| Repo | License (bytes) | ★ / forks | Last push | Why it matters |
+|---|---|---|---|---|
+| [Open-Industry-System/OpenQMS](https://github.com/Open-Industry-System/OpenQMS) | **MIT** (1,066 B / 169 w) | 24 / 11 | 2026-12-06 | **FMEA + 8D/CAPA + SPC.** The corrective-action loop every one of the four regional duties implies, and the most actively maintained permissive engine on the plane. **FMEA is the method a risk assessment actually wants** and no film tool implements it. |
+| [SafetyMP/Autonomous-EHS-Management](https://github.com/SafetyMP/Autonomous-EHS-Management) | **Apache-2.0** (10,831 B / 1,578 w) | 9 / 6 | 2026-11-29 | Incidents + CAPA + audits, self-hosted. **The only Apache-2.0 system here** — the licence that lets a studio ship it inside a deliverable. Start here when the client needs to own the code. |
+| [coreaxiskkdutt/ehsbase](https://github.com/coreaxiskkdutt/ehsbase) | **MIT** (1,071 B / 168 w) | 3 / 0 | 2026-07-13 | PHP EHS base. Boring stack, which is the point: a production-services company can host it on what it already has. |
+| [arshdwani/recordable](https://github.com/arshdwani/recordable) | **MIT** (1,067 B / 169 w) | 0 / 0 | 2026-11-27 | **29 CFR 1904 recordkeeping inside Jira.** The only repo measured that is named to a specific regulation *and* lives where production coordinators already work. |
+| [Ppoloju/SIH-SIF-Precursor-Detection](https://github.com/Ppoloju/SIH-SIF-Precursor-Detection) | **MIT** (1,269 B / 196 w) — file named **`License`** | 2 / 2 | 2026-09-22 | **SIF-precursor NLP over unsafe-act reports.** This is what makes a near-miss register worth keeping: without a precursor model the register is a filing cabinet. |
+| [opengateapp/opengate](https://github.com/opengateapp/opengate) | **GPL-3.0** (35,149 B, **canonical**) | 2 / 1 | 2026-11-03 | **Screenplay → breakdown → stripboard → calendar.** The only open tool that turns a script into a *schedule*, which is where a hazard acquires a date and a crew. Copyleft: integrate at arm's length. |
+| [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | **GPL-3.0, valid** (35,809 B; `NOASSERTION` is a false alarm) | **56 / 12** | 2026-12-07 | The plane's most-starred and most-current repo: planning for directors, DPs, ADs, **script supervisors**. Copyleft. |
+| [kazim-45/openframe](https://github.com/kazim-45/openframe) | **MIT** (1,067 B / 169 w) | 6 / 2 | 2026-10-22 | **The most-starred MIT film pre-production tool** — storyboard, shot list, locations. Has **no safety concept**, and is therefore the cheapest place to add one. |
+
+### What is missing, and it is not the substrate
+
+- **No film-aware risk-assessment schema.** The hazard taxonomy exists (HSE's stunts / pyrotechnics /
+  vehicles / firearms / temporary-studio sheets), the scheduling artefact exists (stripboard), and
+  **nothing joins them.** A hazard that is not attached to a scene, a location and a date is not a
+  risk assessment; it is a list.
+- **No open implementation of the California safety advisor's final safety evaluation report.**
+  `safety advisor film` → **0 repositories.** The statute names the role, the document and the trigger.
+- **No open ISO 45003 instrument** — `ISO 45003 psychosocial` → **0 repositories** — which is the one
+  thing Brazil's NR-1 duty and the UK's parliamentary question both point at. **NR-1 prescribes no
+  instrument, so the instrument is unclaimed in the one region that legally requires the outcome.**
+- **No licence on the call sheet.** All five open call-sheet generators are unlicensed. The document
+  that reaches every crew member daily cannot be redistributed by anyone.

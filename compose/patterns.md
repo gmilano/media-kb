@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -12073,3 +12073,188 @@ tolerance, with every divergence attributed. **Not executed.**
 **Acceptance criterion:** every slug in the deliverable resolves live, and every licence is recorded
 with a word count and a content probe. **EXECUTED — 20 repositories, 3 negative controls, 0 dead rows
 published.**
+
+## Production safety & welfare recipes — added 2026-12-07 (pass 79, P214–P219)
+
+> Numbering computed per this file's own notice: the true maximum of the `## Pattern N` series was
+> **213**, so this pass numbers **214–219**. Verified with
+> `grep -oE '^## Pattern [0-9]+' | grep -oE '[0-9]+' | sort -n | tail -1`, **not** a `tail` on raw
+> grep output, and the series **1..213 was confirmed to have no gaps**. ⚠️ **This file's second
+> series, `## P<n>` (max 60), is NOT extended by this pass** — it is left intact, and its known
+> duplicate definitions (`P15`, `P16`, `P47`) are pre-existing and untouched.
+>
+> ⚠️ **Execution status, declared.** **P219 — the licence and liveness gate — WAS executed end to end
+> this pass**: 29 slugs resolved live with 3 invented negative controls, 20 licence files fetched and
+> fingerprinted **in binary**, one CRLF file caught, one false absence caught and corrected, one
+> previously-uncatalogued defect form found, and one `NOASSERTION` resolved by reversible
+> transformation. **P214–P218 were NOT executed.** ⚠️ **And this pass's excuse is weaker than pass
+> 78's:** HSE's hazard sheets and KOCCA's studio manual are **free public documents**, so P214's
+> classifier could be evaluated on public data with **no client, no personal data, no credential and
+> no package install** — the blocker that stopped pass 78. **A pass dedicated to running P214 is the
+> highest-value, lowest-cost work left on this plane.**
+
+## Pattern 214 — The film-adapter: a production's own artefacts mapped onto a generic EHS engine (the flagship of pass 79)
+
+**The pitch, and it does not require arguing that the problem is real.** Four jurisdictions require a
+named safety artefact — California's **final safety evaluation report**, the UK's **recorded
+significant findings**, Korea's **작업계획서**, Brazil's **PGR psychosocial inventory**. All four are
+written by hand today. **`film production safety` returns four repositories on all of GitHub and
+`safety advisor film` returns zero**, so there is nothing to displace.
+
+**The wiring, and the whole point is that the engine is NOT the deliverable.**
+
+1. **Engine** — [SafetyMP/Autonomous-EHS-Management](https://github.com/SafetyMP/Autonomous-EHS-Management)
+   (**Apache-2.0**, 10,831 B verified) when the client must own and redistribute the code, or
+   [Open-Industry-System/OpenQMS](https://github.com/Open-Industry-System/OpenQMS) (**MIT**, 1,066 B,
+   24★) when you want **FMEA + 8D/CAPA** as the risk method. Both are industrial and neither models a
+   shooting day.
+2. **Schedule source** — [opengateapp/opengate](https://github.com/opengateapp/opengate)
+   (**GPL-3.0**, 35,149 B canonical) for **screenplay → breakdown → stripboard**. ⚠️ **Copyleft: read
+   its exports over an interface, never fork it into the client codebase.**
+3. **The adapter you write, which is the billable artefact** — map `scene → location → shooting day →
+   crew tier` onto the engine's `hazard → assessment → control → corrective action`. **The join key
+   is the stripboard**, because that is where a hazard first acquires a date and a named crew.
+4. **Label set** — **HSE's published guidance sheets** (stunts, pyrotechnics, filming involving
+   vehicles, firearms in productions, temporary studios). **Crown-published guidance, free, and the
+   only hazard taxonomy on this plane that carries no licence cost.**
+5. **Output** — the jurisdiction's named document, with the **human as signer**.
+
+**Acceptance criterion:** for a real script breakdown, ≥90% of scenes carrying an HSE-sheet hazard are
+flagged with the correct category, measured against a hand-coded baseline, and **every flag cites the
+scene and the sheet.** ⛔ **NOT EXECUTED.** ⚠️ **Runnable on public data: HSE's sheets plus any public
+domain screenplay. No client required.**
+
+## Pattern 215 — The California safety-advisor packet, with the advisor as signer (North America)
+
+**Why it sells: the duty rides on the tax credit, not on an inspection.** **SB 132** put Labor Code
+**§§9150–9161** behind **Program 4.0** (2025-07-01 → 2030-06-30): a **safety advisor** performs risk
+assessments and files a **final safety evaluation report**. **The buyer is the line producer and the
+production accountant**, because the document is a condition of the money.
+
+**Wiring:** P214's adapter, plus [arshdwani/recordable](https://github.com/arshdwani/recordable)
+(**MIT**) for **29 CFR 1904** recordkeeping where the production already runs Jira, plus
+[Ppoloju/SIH-SIF-Precursor-Detection](https://github.com/Ppoloju/SIH-SIF-Precursor-Detection)
+(**MIT**, file at `main/License`) over the near-miss log to surface **SIF precursors** before the
+wrap report. Firearms scenes route to a permit check: armorers and property masters need a state
+permit, firearms training and federal documentation, and **live ammunition is prohibited** bar narrow
+exceptions.
+
+⛔ **Not a replacement for the advisor.** The statute requires a person and the credit depends on that
+person's report. **Sell the packet the advisor signs, and say so in the proposal.**
+
+⚠️ **Do not cite AB 2321 as a film rule.** Effective **2027-01-01**, it extends **§6425** criminal
+liability to willful violations causing **serious injury** (corporate fines to **$1.5M**, and
+**$2.5M/$3.5M** on repeats within seven years) — **general Cal/OSHA, catching productions as
+employers.** The film-specific bill is **SB 831**, **status unconfirmed.** **Acceptance criterion:**
+the packet names its statutory basis per item and marks every unconfirmed instrument as unconfirmed.
+⛔ **NOT EXECUTED.**
+
+## Pattern 216 — The UK recorded significant findings, built on the only free taxonomy on the plane (EMEA)
+
+**Why it sells: the UK duty is unconditional above five employees**, where California's rides on a
+credit and Korea's on a hazardous scene. **HSWA 1974** plus **HSE INDG360** assign duties across the
+investor/client, production company, producer, contractors, designers and suppliers, and **the
+significant findings must be RECORDED.**
+
+**The asset nobody is using:** HSE publishes the hazard taxonomy as free guidance sheets. **Use it as
+the classifier's label set** — then the classification layer carries no licence cost, unlike
+**ISO 45003**, which is a **paid ISO standard** (`ISO 45003 psychosocial` → **0 repositories**, and
+the paywall is the likeliest cause).
+
+**Wiring:** P214's adapter with HSE sheets as labels → engine → **the record**, with the producer as
+signer, plus [CoryOr/ehs-ai-document-intelligence](https://github.com/CoryOr/ehs-ai-document-intelligence)
+(**MIT**) to extract from the method statements and manuals that arrive as PDFs. Add the psychosocial
+dimension **as practice, not as text**: implement ISO 45003's control themes without shipping its
+wording.
+
+⚠️ **HSE's Fee for Intervention at £188/hour from 2026-04-01 is a consultancy-blog figure — confirm
+before putting it in a business case.** **Acceptance criterion:** the record satisfies INDG360's
+duty-holder breakdown, and each hazard cites its HSE sheet. ⛔ **NOT EXECUTED.**
+
+## Pattern 217 — Cross-tier system evidence for a Korean production (APAC)
+
+**Why it sells: Korea's courts defined the duty as a SYSTEM across subcontracting tiers, and a film
+crew is almost pure subcontracting.** The **중대재해처벌법** reached **5–49 employee** workplaces on
+**2024-01-27**; of **101 first-instance verdicts by 2026-03**, **6** drew actual prison terms, **80**
+suspended sentences and **10** acquittals, and **half of guilty verdicts involved subcontractor
+deaths** — framed as **"outsourcing of risk."**
+
+⇒ **The deliverable is therefore not training. It is evidence that one safety management system
+existed and operated across loan-outs, service companies, daily hires and vendors supplying their own
+operators — a data-integration problem across company boundaries.**
+
+**Wiring:** the engine from P214 as the single system of record; **one tenant, many employers**, which
+is the pattern [gabrielmaialva33/nr1-school](https://github.com/gabrielmaialva33/nr1-school)
+demonstrates (⛔ **unlicensed — read the pattern, do not take the code**). Automate the
+**작업계획서** for hazardous scenes, filed **one week before** the shoot (⚠️ currency unconfirmed),
+and seed the control library from KOCCA Studio Cube's **스튜디오 안전 작업 매뉴얼**.
+
+**The reference architecture already exists privately:** **Studio Dragon** runs partner-inclusive
+safety management with unannounced inspections, a **작업중지권** (work-stoppage right) and a
+three-strikes rule. **Mirror it rather than inventing one.** **Acceptance criterion:** for any
+shooting day, the system names every employing entity on the call sheet and shows that each received
+and acknowledged the day's hazard controls. ⛔ **NOT EXECUTED.**
+
+## Pattern 218 — The Brazilian PGR psychosocial inventory, where the statute names the industry's own method as the hazard (LATAM)
+
+**Why it sells, and it is the bluntest fit in this KB:** NR-1 made psychosocial risk management
+mandatory on **2026-05-26** for **all CLT employers**, and the named factors include **"jornadas
+exaustivas"** — exhausting shifts — plus overload, harassment, low autonomy and cultures of fear.
+**That is a description of an ordinary shooting schedule**, and a Brazilian production company must
+now inventory it in the **PGR** and state its controls.
+
+**The opening is the absence of a prescribed method.** **NR-1 names no methodology and no
+instrument**; the employer chooses and designates a technically competent responsible person.
+⇒ **The instrument is unclaimed in the one region that legally requires the outcome.**
+
+**Wiring:** take the **method** from [VGSouza/psico360](https://github.com/VGSouza/psico360) —
+**COPSOQ III** with a **BS 8800** matrix, the most methodologically serious artefact on the plane
+(⛔ **unlicensed: reimplement the instrument, which is published independently, and do not copy the
+repo**) — run it through the P214 engine, and emit the PGR inventory section. ⛔ **Do NOT build on
+[leandropericles/hr-nr1-mental-health-agent](https://github.com/leandropericles/hr-nr1-mental-health-agent)**:
+its MIT grant is clean but **"a metodologia FAII" is carved out of it**, and the method is the part
+you came for.
+
+⚠️ **Two things to say in the first meeting.** **STF ADPF 1316** has fines on five psychosocial items
+**suspended**, extended by 90 days on **2026-09-24** to roughly end-December 2026 (**sources
+contradict; unresolved**). ⇒ **Sell the duty, which was never suspended — not the fine, which is a bet
+on a court posture.** And **search `riscos psicossociais`, never `NR-1`**: the bare acronym returns
+**6,972 repositories, all homonyms.** **Acceptance criterion:** the generated inventory covers every
+NR-1 psychosocial factor class with at least one production-specific control, and cites the portaria.
+⛔ **NOT EXECUTED.**
+
+## Pattern 219 — The licence and liveness gate, v11: now with the carve-out, the case-variant filename, and the published normalisation function
+
+**EXECUTED THIS PASS, end to end, and it caught four distinct defects.** Run it before any repository
+reaches a client deliverable.
+
+1. **Liveness** — `git ls-remote --exit-code <url> HEAD`. **No `-h`**: `-h` with the `HEAD` refspec
+   asks for a branch named HEAD and reports every live repo dead. **Always include invented negative
+   controls** — this pass: 29/29 live, 3/3 controls dead.
+2. **Fetch the licence by bytes** — `raw.githubusercontent.com`, and **probe case variants**:
+   `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING`, **`License`**, **`License.md`**,
+   **`license`**, **`license.md`**, `MIT-LICENSE`, across `main` **and** the repo's real default
+   branch. 🔴 **`raw.githubusercontent.com` is case-sensitive: this pass manufactured a false absence
+   on `Ppoloju/SIH-SIF-Precursor-Detection`, whose file is `License`.**
+3. **Channel-control every absence** — before asserting "no licence", get a **200 on the same ref**.
+   **Try `.gitignore` first**, then `README.md`, `README.rst`, `package.json`, `setup.py`. **A
+   README-only control would have left one repo `UNMEASURED` this pass.**
+4. **Read in BINARY** — `open(p,'rb')`. Probe `len(bytes) != len(text.encode())`; if true the file has
+   `CR` bytes and **text mode silently falsifies both size and hash.** Fired on 1 of 20 files.
+5. **Normalise, and PUBLISH THE FUNCTION WITH THE HASH.** S1/S2/S3 as defined in
+   `repos/trending.md` §1. **A hash without its normalisation function is unfalsifiable, and three KBs
+   in this fleet currently quote three different "MIT constants" that are all correct.**
+6. **Compare the canonical body — then report whether ANYTHING FOLLOWS IT.** 🔴 **The carve-out form:
+   a byte-perfect grant plus a trailing sentence withdrawing the core method.** A ladder that hashes
+   only the extracted body publishes a false row.
+7. **Treat `NOASSERTION` as "read this", never as a verdict.** On this one plane it was **correct**
+   for a new reason (the carve-out; PolyForm Strict) and **wrong** for a new reason (a GPL with the
+   licence's own "How to Apply" notice prepended).
+8. **Prove any single-byte claim by a REVERSIBLE transformation** — `od -c` on `head -c`/`tail -c`,
+   or strip-and-rehash. **Never `wc -c` arithmetic: it is symmetric and cannot tell you which end of
+   the file differs.**
+
+**Acceptance criterion:** every slug in the deliverable resolves live at publication time, and every
+licence is recorded with raw bytes, a word count, a normalised hash, the normalisation definition, and
+an explicit note on trailing text. **EXECUTED — 29 repositories, 3 negative controls, 20 licence files
+read in binary, 0 dead rows published.**

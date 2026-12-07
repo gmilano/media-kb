@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -7339,3 +7339,78 @@ applications**. `CWR` collides with **CWRU** (the Case Western Reserve bearing-f
 **Craig W. Reynolds'** boids. **All six hits for `CWR agent` are off-plane.** The genuine music-rights
 repositories on this plane sit at **0★**. ⇒ **Search `Common Works Registration` or `CISAC`. Never
 the acronym, and never sorted by stars.**
+
+## Pass 79 (2026-12-07) — production health, safety & welfare on the floor: the safety advisor, the risk assessment, the work plan: **the role California legislated has ZERO repositories, `film production safety` returns FOUR on all of GitHub, and the one MIT file on the plane carves its own method out of the grant**
+
+> **Every row verified on 2026-12-07**: existence by `git ls-remote --exit-code <url> HEAD` at publication
+> time — **the prescribed form, no `-h`** — plus **three invented negative controls, all correctly DEAD**;
+> stars/forks/last-push via GitHub `search/repositories`; and **every licence read by bytes in BINARY
+> mode** (`open(p,'rb')`), with raw size, a truncated sha256, a word count and a normalised-body hash
+> reported instead of a boolean. **29/29 slugs live.**
+>
+> ⚠️ **Read the licence column before the star column on this plane.** Of 20 licence files read,
+> **one ships 21 `CR` bytes** (text-mode reading would have published 1,056 B instead of 1,077 B),
+> **one is PolyForm Strict — not open source at all**, and **one is a byte-perfect MIT grant with a
+> scope carve-out appended after it**. Details in `repos/trending.md`.
+>
+> 🔴 **The number that defines this plane: `safety advisor film` → 0 repositories.** California
+> created the role in statute (Labor Code §§9150–9161) and attached it to the tax credit. **Nobody
+> has written a line of open code for it.**
+
+### Tier 1 — Permissive, on-plane, and the realistic starting points
+
+| Agent / Tool | Repo | License (read by bytes) | ★ / forks | Last push | What it does |
+|---|---|---|---|---|---|
+| set-safe | [swapnilajagunde2005-rgb/set-safe](https://github.com/swapnilajagunde2005-rgb/set-safe) | **MIT** — 1,077 B / 167 words / `5ca2920d4f56` ⚠️ **21 `CR` bytes** | 0 / 0 | 2026-08-26 | **The only film-specific safety repository on GitHub with a licence.** "Automated Legal, Safety & Union Compliance Binder for Film/TV Productions" — Python. 0★, one author, and it is the entire film-specific permissive layer of this plane. |
+| SceneGuard | [Yaser-123/SceneGuard](https://github.com/Yaser-123/SceneGuard) | **MIT** — 1,072 B / 170 words / `146a22d174cc` | 1 / 0 | 2026-02-01 | AI-driven **production feasibility analysis for pre-production**: reads scenes and flags what will be hard or hazardous to shoot. The closest thing on the plane to an automated risk read of a script breakdown. |
+| OpenQMS | [Open-Industry-System/OpenQMS](https://github.com/Open-Industry-System/OpenQMS) | **MIT** — 1,066 B / 169 words / `39fdf7b2b93d` | 24 / 11 | 2026-12-06 | Modular quality management: **FMEA, 8D/CAPA, SPC** with AI assistance. **The most maintained permissive corrective-action engine measured in this pass** (pushed the day before publication). Industrial, not film — that is the integration cost *and* the reason it works. |
+| Autonomous-EHS-Management | [SafetyMP/Autonomous-EHS-Management](https://github.com/SafetyMP/Autonomous-EHS-Management) | **Apache-2.0** — 10,831 B / 1,578 words / `1f28d90fd142` | 9 / 6 | 2026-11-29 | Self-hosted EHS for corporate teams: **incidents, corrective actions (CAPA), audits**. The only Apache-2.0 platform on the plane and the one that can be redistributed in a client deliverable without a copyleft conversation. |
+| ehsbase | [coreaxiskkdutt/ehsbase](https://github.com/coreaxiskkdutt/ehsbase) | **MIT** — 1,071 B / 168 words / `2cb2879f4661` | 3 / 0 | 2026-07-13 | Open-source EHS management system in **PHP** — the stack most small production-service companies can actually host. Unglamorous and deployable. |
+| workplace-safety-drill-evaluator | [dungnotnull/workplace-safety-drill-evaluator-agent-skill](https://github.com/dungnotnull/workplace-safety-drill-evaluator-agent-skill) | **MIT** — 1,067 B / 168 words / `747315dfe800` ⚠️ no trailing newline | 4 / 0 | 2026-07-06 | An **OHS auditing agent skill**: evaluates safety drills against a rubric. The only *agentic* safety artefact on the plane with a permissive licence, and it is a skill, not a platform. |
+| recordable | [arshdwani/recordable](https://github.com/arshdwani/recordable) | **MIT** — 1,067 B / 169 words / `1c9efea13623` | 0 / 0 | 2026-11-27 | **OSHA 29 CFR 1904 injury-and-illness recordkeeping inside Jira Service Management.** Named to the actual US regulation. The recordkeeping half of AB 2321 exposure, in a tool productions already run. |
+| EHS-System-Audit-Scorecard | [FilipposChemEng/EHS-System-Audit-Scorecard](https://github.com/FilipposChemEng/EHS-System-Audit-Scorecard) | **MIT** — 1,075 B / 169 words / `e80ec333b7a8` | 1 / 0 | 2026-05-02 | Self-assessment scorecard against **ISO 45001** — risk, incident, compliance, documentation. Single-page HTML; read it as a checklist you can fork, not a system. |
+| ehs-ai-document-intelligence | [CoryOr/ehs-ai-document-intelligence](https://github.com/CoryOr/ehs-ai-document-intelligence) | **MIT** — 1,076 B / 169 words / `49df7233695b` | 0 / 0 | 2026-10-23 | EHS **document** intelligence (Python/FastAPI/Vue 3). The document-extraction half of the plane: safety bulletins, method statements and manuals are all PDFs. |
+| toolbox-talk-generator | [yassine2med/toolbox-talk-generator](https://github.com/yassine2med/toolbox-talk-generator) | **MIT** — 1,072 B / 169 words / `04bb6a9243d8` | 0 / 0 | 2026-11-21 | CLI: a safety topic from a JSON library → a **print-ready toolbox talk**. Maps directly onto the pre-call safety briefing. Two independent MIT implementations of this exist (see Tier 2) — a sign the task is trivial and the need is real. |
+| SIF-precursor detection | [Ppoloju/SIH-SIF-Precursor-Detection](https://github.com/Ppoloju/SIH-SIF-Precursor-Detection) | **MIT** — 1,269 B / 196 words / `42e0bedd388f` 🔴 **file is named `License`, not `LICENSE`** | 2 / 2 | 2026-09-22 | NLP engine detecting **Serious Injury & Fatality (SIF) precursors** in unsafe-act reports. The analytic layer the near-miss record exists to feed — and the one repo in this pass whose licence my own probe initially reported as absent. See `repos/trending.md`. |
+
+### Tier 2 — Real, on-plane, but **read this before you depend on it**
+
+| Agent / Tool | Repo | License (read by bytes) | ★ / forks | Last push | The caveat, stated plainly |
+|---|---|---|---|---|---|
+| hr-nr1-mental-health-agent | [leandropericles/hr-nr1-mental-health-agent](https://github.com/leandropericles/hr-nr1-mental-health-agent) | 🔴 **MIT body, byte-perfect — plus a CARVE-OUT** — 1,253 B / 195 words / `14ed3b1490bd` | 1 / 0 | 2026-04-07 | **The only AI agent for Brazilian NR-1 psychosocial-risk compliance that exists.** Its MIT grant is *unmodified* (the diff against a canonical MIT is the copyright line and nothing else), but after the licence text a Portuguese note excludes **"a metodologia FAII"** — the compliance method itself — from the grant. **You may take the code; you may not use the method.** API said `NOASSERTION` and was RIGHT. |
+| multilingual-ehs-reporting-llm | [aikitpete/multilingual-ehs-reporting-llm](https://github.com/aikitpete/multilingual-ehs-reporting-llm) | ⛔ **PolyForm Strict License 1.0.0** — 3,705 B / 575 words / `72b8cdd32a84` | 0 / 0 | 2026-11-03 | LLM incident reporting where workers report **in their own language** — exactly right for a multinational crew, and **not open source**. PolyForm Strict forbids distributing the software *and* making changes or new works. ⛔ **Unusable in any client deliverable.** Read it for the idea only. |
+| OpenShotDesigner | [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 🟢 **GPL-3.0, valid** — 35,809 B / `febe38b633f2`; API's `NOASSERTION` is a **false alarm** | **56 / 12** | 2026-12-07 | Production planning for directors, DPs, ADs and script supervisors — **the most-starred repo on this plane and pushed on the day of publication.** Its licence is the canonical GPL-3.0 body with the **16-line "How to Apply These Terms" notice prepended**, which is what the GPL itself instructs an author to do. **Proven reversible** (see `repos/trending.md`). ⚠️ Copyleft: run it **alongside**, never fork it into a client codebase. |
+| opengate | [opengateapp/opengate](https://github.com/opengateapp/opengate) | **GPL-3.0** — 35,149 B / `3972dc9744f6` (**canonical, with trailing newline**) | 2 / 1 | 2026-11-03 | Free production management: **screenplay, breakdown, stripboard, calendar**. The stripboard is where a safety hazard becomes a *scheduled* hazard, so this is the natural host for the risk assessment — **and it is copyleft.** |
+| openframe | [kazim-45/openframe](https://github.com/kazim-45/openframe) | **MIT** — 1,067 B / 169 words / `1106c2d83320` | 6 / 2 | 2026-10-22 | Pre-production suite: storyboard, shot list, characters, locations. **The most-starred MIT film pre-production tool measured**, and it has **no safety concept at all** — which is precisely the gap worth filling. |
+| auteur | [YantraLab/auteur](https://github.com/YantraLab/auteur) | **MIT** — 1,070 B / 169 words / `1d255da59200` | 2 / 0 | **2025-10-28** | Filmmaker's digital workspace. **Frozen 14 months.** Reference only. |
+| toolbox-talk-generator (2nd) | [Anthony-Kabamba/toolbox-talk-generator](https://github.com/Anthony-Kabamba/toolbox-talk-generator) | **MIT** — 1,072 B / 169 words / `bed58f64b801` | 0 / 0 | 2026-08-25 | Converts **incident data** into toolbox talks — the feedback loop the other generator lacks. Two unrelated authors, same name, same month-ish, both MIT, both 0★. |
+| OSHA 300A review | [troyyoungblood/OSHA_300A_Reporting_Evaluation](https://github.com/troyyoungblood/OSHA_300A_Reporting_Evaluation) | **MIT** — 1,071 B / 168 words / `c53a22240d76` | 1 / 0 | **2021-08-30** | Jupyter analysis of OSHA 300 log data 2016–2020. **Frozen five years**; valuable as a worked example of the recordkeeping arithmetic, not as a dependency. |
+| EHS field incident reporting | [Vanniarajan80/EHS_Field_incident_reporting](https://github.com/Vanniarajan80/EHS_Field_incident_reporting) | **MIT** — 1,070 B / 168 words / `5eb44cb5c96b` | 0 / 0 | 2026-09-02 | Field incident capture, plain HTML. No description in the repo. Thin, but MIT and trivially adaptable to a location shoot. |
+
+### ⛔ The unlicensed layer — real code, and unusable as found
+
+**Every open call-sheet implementation on GitHub lacks a licence.** The call sheet is the one document
+every crew member receives every day, and the natural carrier of the safety briefing. `production call
+sheet generator` returns **5 repositories and 5 have no licence file**, channel-controlled:
+
+| Repo | License | ★ | Last push | Why it matters anyway |
+|---|---|---|---|---|
+| [jjcxdev/callsheet](https://github.com/jjcxdev/callsheet) | ⛔ **NONE** (channel control: `main/README.md`, `main/package.json` = 200) | 1 | 2025-02-15 | Web call-sheet generator for film and TV. The cleanest of the five. |
+| [kozzlost/crewops](https://github.com/kozzlost/crewops) | ⛔ **NONE** (channel control: README + `package.json` + `index.html` = 200) | 1 | 2026-11-06 | Crew scheduling **and** budget — the hours side of the safety duty, which is where fatigue lives. |
+| [Ibuybaguette/film-callsheet](https://github.com/Ibuybaguette/film-callsheet) | ⛔ **NONE** — ⚠️ **channel control required three attempts**: README/app/requirements all 404 on `master`; **`.gitignore` = 200** proved the channel | 0 | 2026-05-04 | AI call-sheet generator → PDF + editable DOCX. **Absence is assertable only because `.gitignore` answered.** |
+
+🔴 **Instrument note, and it is reusable across the fleet: `.gitignore` is a better channel control than
+`README.md`.** This pass asserted "no licence file" only after a positive control on the same ref, and
+one repo would have been published as `UNMEASURED` on a README-only probe. **Nearly every repository
+has a `.gitignore`; plenty have no README under the name you guessed.**
+
+### What does not exist, measured rather than assumed
+
+| The thing a client will ask for | The measurement |
+|---|---|
+| An agent for the **California safety advisor** role (risk assessments + final safety evaluation report) | `safety advisor film` → **0 repositories.** The statute created the role; the open layer has not noticed. |
+| Anything implementing **ISO 45003** (psychosocial safety management) | `ISO 45003 psychosocial` → **0 repositories** — the standard the UK Parliament named in a written question and the one Brazil's NR-1 effectively demands. |
+| A film-aware **safety** tool of any kind | `film production safety` → **4 repositories on all of GitHub**, and one of the four is a **crop-health UAV** project (the homonym is "health monitoring"). `set safety film` → **2**, one of which is a **Fuji film-simulation recipe app**. |
+| **Pyrotechnics / stunt** safety tooling | `pyrotechnics safety` → **1** (a Notion-template listing). `stunt safety` → **4, all homonyms**: an AI-agent sandbox called *Stunt Double*, a motorcycle-wheelie detection dataset, and a Docker policy guard from an org named `git-stunts`. |
+| A **permit-to-work** system | `permit to work` → **494 repositories and the plane's share is ~0.** The top hits are `permit.io`'s IAM CLI, a 5G trace dataset and a mining-platform terms-of-service dump. ⚠️ **A four-word English phrase is not a search; it is a homonym generator.** |
+| Any **Japanese** safety layer for production | `安全管理 撮影` → **0.** `労働安全衛生 システム` → **0.** |

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -8290,3 +8290,197 @@ two vendors copying one source rather than two measurements converging.**
 ⚠️ **Two of the located pages are NOT CITABLE on their own evidence: one leaves its 2026 value blank
 and another still displays `USD XXX million` placeholders.** **Ninth-plus consecutive confirmation of
 the retail 8/10/23 rule.**
+
+## Pass 79 (2026-12-07) — production health, safety & welfare: **the first plane in this KB where the enforcement lever is the SUBSIDY in two regions independently, and the first where a byte-perfect permissive grant is defeated by what comes after it**
+
+### 1. 🥇🥇 Two regions, no contact, same mechanism: the safety duty is enforced through the production subsidy
+
+This is the finding of the pass, and it was not visible from either region alone.
+
+**California** created the **safety advisor** in Labor Code §§9150–9161 (via **SB 132**, signed
+2023-07-10) and attached the obligation **to the Film & TV Tax Credit Program 4.0** — the advisor
+performs risk assessments and files a **final safety evaluation report**, and the duty rides on the
+credit, which runs **2025-07-01 → 2030-06-30**.
+
+**South Korea** is arriving at the same architecture from the opposite direction. Reporting around the
+**영화진흥위원회 (KOFIC)** indicates safety management and emergency-response staffing being folded into
+the **selection criteria for production support**, with safety conditions attached to supplementary
+budget funding. ⚠️ **This specific claim is from a secondary blog citing 씨네21; I did not reach the
+original.** Treat the *mechanism* as the finding and the *detail* as unconfirmed.
+
+⇒ ***!!! **EVERY PRIOR PLANE IN THIS KB ASSUMED THE ENFORCER IS A REGULATOR WITH AN INSPECTORATE. ON
+THIS PLANE, IN TWO UNCONNECTED JURISDICTIONS, THE ENFORCER IS THE PAYING AGENCY — AND THAT CHANGES WHO
+BUYS. A LABOUR INSPECTORATE ARRIVES AFTER THE INJURY, ONCE, AND RARELY. THE FILM COMMISSION ARRIVES
+BEFORE THE MONEY, EVERY TIME, FOR EVERY PRODUCTION. THE DUTY IS THEREFORE NOT A RISK TO BE INSURED BUT
+A CONDITION PRECEDENT TO BE EVIDENCED — AND CONDITIONS PRECEDENT GET BUDGET LINES.** !!!*** ⚠️
+**Falsifier, pre-registered:** if a third jurisdiction with a large production subsidy is found to
+enforce set safety *only* through its labour inspectorate and *not* through the subsidy, the
+generalisation narrows to "common-law tax-credit regimes" and must be rewritten.
+
+### 2. 🔴🔴 A new licence-defect form, and it is the most expensive one yet: the carve-out
+
+`leandropericles/hr-nr1-mental-health-agent` is **the only AI agent for Brazilian NR-1
+psychosocial-risk compliance in existence.** Its `LICENSE` is **1,253 B / 195 words / `14ed3b1490bd`**,
+read in binary. Diffed against a canonical MIT from this same pass (`kazim-45/openframe`), the
+**entire grant is byte-identical except the copyright holder's name.** Then, after the licence text
+ends, a `---` separator and one Portuguese sentence:
+
+> *"Nota: A metodologia FAII aplicada neste projeto é de propriedade intelectual de Leandro Péricles
+> Fabrício e não está coberta pelos termos desta licença MIT."*
+
+The **methodology** — the compliance logic the repository exists to deliver — is **excluded from the
+grant**. You may take the code and may not use the method.
+
+⇒ ***!!! **THIS IS DISTINCT FROM EVERY FORM THE FLEET HAS CATALOGUED. IT IS NOT AN ABSENT LICENCE, NOT
+A 90-BYTE POINTER, NOT A MODIFIED GRANT, NOT A NOTICE-ONLY FILE, NOT SOURCE-AVAILABLE. **THE GRANT IS
+CANONICAL AND UNTOUCHED; THE DEFECT IS AFTER IT.** A LADDER THAT EXTRACTS "THE MIT BODY" AND HASHES
+ONLY THAT WOULD HAVE REPORTED A CLEAN CANONICAL MIT AND PUBLISHED A FALSE ROW. MINE CAUGHT IT ONLY
+BECAUSE IT HASHES THE WHOLE FILE AND I LOOKED AT WHY ONE HASH OF SIXTEEN DIFFERED. **INSTRUMENT RULE:
+COMPARE THE BODY, THEN REPORT WHETHER ANYTHING FOLLOWS IT.*** !!!*** 🟢 **And the API's `NOASSERTION`
+was CORRECT — for a reason the fleet had not seen: not a tampered grant, but unclassifiable trailing
+text.**
+
+### 3. ★★★ The fleet has been quoting "the MIT constant" without publishing the function that produces it
+
+Sixteen MIT-family files were read in binary this pass. Under my normalisation they give **sixteen
+distinct S1 hashes** and **fifteen identical S3 hashes** (`cf1ce20829d4`), the sixteenth being the
+carve-out file above.
+
+**My definitions, stated so the number is reproducible:** `S1` = collapse every whitespace run to a
+single space and strip; `S3` = delete every line containing "copyright", lowercase, delete everything
+outside `[a-z ]`, collapse whitespace.
+
+Healthcare's pass 26 reported its MIT bodies **identical already at S1** under hash `fe2a9817987f`,
+with an S3 anchor of `d39f4bb1c6e7` said to match the financial KB exactly. **Mine is `cf1ce20829d4`.
+Neither of us is wrong.** S1 as I define it *retains the copyright line*, which differs per holder, so
+S1 identity across different authors is impossible under my definition and routine under one that
+strips it first.
+
+⇒ ***!!! **A LICENCE-BODY FINGERPRINT IS MEANINGLESS WITHOUT THE NORMALISATION FUNCTION PUBLISHED
+BESIDE IT. THREE KBs IN THIS FLEET NOW CARRY THREE DIFFERENT "MIT CONSTANTS" AND ALL THREE CAN BE
+SIMULTANEOUSLY CORRECT. **A HASH IS A FINGERPRINT OF A FILE *AND* OF THE FUNCTION; PUBLISHING ONE
+WITHOUT THE OTHER IS THE SAME CLASS OF ERROR AS PUBLISHING A TEXT-MODE HASH OF A BINARY FILE.** I DO
+NOT CLAIM CROSS-INDUSTRY CONFIRMATION, BECAUSE MY INSTRUMENT DOES NOT PRODUCE THEIR NUMBER.** !!!***
+
+### 4. 🟢 A `NOASSERTION` that is a false alarm, caused by the author DOING WHAT THE LICENCE SAYS
+
+`koosoli/OpenShotDesigner` (**56★ / 12 forks, pushed 2026-12-07** — the most-starred and most-current
+repo on the plane) carries `NOASSERTION` in the API and **35,809 B** on disk, against the **35,149 B**
+canonical GPL-3.0 that `opengateapp/opengate` ships.
+
+**Proven, not inferred, and proven reversibly** — the discipline this KB adopted after a prior pass
+deduced a byte position from `wc -c` arithmetic and got the wrong end of the file:
+
+- `opengate` → 35,149 B, raw `3972dc9744f6`, **ends with newline**
+- `OpenShotDesigner` → 35,809 B, raw `febe38b633f2`, **no trailing newline**
+- Drop `OpenShotDesigner`'s **first 16 lines** → 35,148 B / `8b1ba204bb69`, which is **exactly
+  `opengate` minus its final newline** (`8b1ba204bb69`)
+- Re-append the newline → **`3972dc9744f6`, byte-for-byte `opengate`** ✅
+
+Those 16 lines are the GPL's own **"How to Apply These Terms to Your New Programs"** notice — program
+name, copyright line, the three standard paragraphs. ⇒ **The repo is validly GPL-3.0, and the
+classifier failed *because the author complied with the licence's own instructions*.** 🔴 **Pair this
+with §2: on one plane, `NOASSERTION` was right for a brand-new reason and wrong for a brand-new
+reason. `NOASSERTION` is a signal to READ, never to classify and never to discard.**
+
+### 5. ★★ Brazil has a hard duty, no prescribed instrument, and fines currently suspended — three facts that must be sold together
+
+**NR-1** psychosocial risk management became mandatory on **2026-05-26** (deferred by **Portaria MTE
+765/2025**; base **Portaria MTE 1.419/2024**), applies to **all CLT employers regardless of size,
+sector or tax regime**, and folds psychosocial factors into the **PGR** inventory. Among the named
+factors: **"jornadas exaustivas"** — exhausting shifts.
+
+⇒ **That phrase describes the film industry's defining working condition.** No other plane in this KB
+has had a statute name the industry's normal operating mode as a hazard to be inventoried.
+
+Two qualifications that change the pitch, and both must be said out loud:
+
+1. **NR-1 prescribes no methodology and no instrument.** The employer chooses and designates a
+   technically competent person. **The unclaimed instrument is the deliverable** — and
+   `ISO 45003 psychosocial` returns **0 repositories**, so the obvious instrument is unbuilt.
+2. ⚠️ **The penalty is paused.** **STF ADPF 1316** suspended fines tied to five psychosocial items,
+   and on **2026-09-24** extended the suspension by 90 days — to roughly the end of December 2026.
+   Consultancy sources disagree on scope and dates and **I did not reach the STF or MTE texts.**
+   **UNRESOLVED.** ⇒ **Selling this as "fines are coming" is a bet on a pending court posture. Sell it
+   as the duty it already is, because the obligation was never suspended — only the fine.**
+
+### 6. ★★ APAC: the courts defined the duty as a SYSTEM, and half the convictions are about subcontractors
+
+Korea's **중대재해처벌법** reached workplaces of **5–49 employees on 2024-01-27**, which is where small
+production companies live — and **PD저널** reported a month later that *소규모 영상제작사* were
+**'무방비'** (defenceless). Of **101 first-instance verdicts by 2026-03**: **6 actual prison terms
+(5.94%)**, **80 suspended (79.2%)**, **10 acquittals (9.9%)**. Draft sentencing guidelines are on the
+Supreme Court Sentencing Commission's **2026-04 → 2027-04** agenda, with a basic range of
+**1y6m–4y** and up to **15 years** available.
+
+Two judicial readings matter more than the sentences: courts treat the obligation as **building and
+maintaining a safety management system**, and **half of guilty verdicts involved subcontractor worker
+deaths**, which courts characterised as **"outsourcing of risk."**
+
+⇒ ***!!! **A FILM CREW IS AN ALMOST PURE SUBCONTRACTING STRUCTURE — LOAN-OUTS, SERVICE COMPANIES,
+DAILY HIRES, EQUIPMENT VENDORS WITH THEIR OWN OPERATORS. THE KOREAN COURTS' "OUTSOURCING OF RISK"
+DOCTRINE IS THEREFORE AIMED, WITHOUT NAMING IT, AT EXACTLY HOW PRODUCTIONS ARE BUILT. AND BECAUSE THE
+DUTY IS A *SYSTEM* RATHER THAN AN OUTCOME, **THE DELIVERABLE IS EVIDENCE THAT THE SYSTEM EXISTED AND
+OPERATED ACROSS EVERY TIER — WHICH IS A DATA-INTEGRATION PROBLEM, NOT A SAFETY-TRAINING PROBLEM.*** !!!***
+
+🟢 **And the region supplies the artefact the rest of the world lacks:** KOCCA's Studio Cube publishes
+a **스튜디오 안전 작업 매뉴얼**, and the existing guidance requires a **작업계획서** for hazardous scenes
+**submitted one week before filming** and reviewed by the safety manager. **A named document with a
+named deadline is the most automatable duty measured in this pass.** ⚠️ The 작업계획서 requirement
+comes from trade reporting roughly two years old — re-confirm currency before quoting it.
+
+### 7. ⚠️ A correction: AB 2321 is not a film statute, and an insurance vendor is selling it as one
+
+**AB 2321** (signed **2026-09-30**, effective **2027-01-01**) extends **Labor Code §6425** criminal
+liability from willful violations causing *death or permanent impairment* to willful violations causing
+**serious injury**, with corporate fines to **$1.5M** first conviction and **$2.5M/$3.5M** on repeats
+within seven years, and obliges Cal/OSHA's **Bureau of Investigations** to investigate serious-injury
+accidents where a willful violation is cited.
+
+An insurance-brokerage page presents this as a set-safety regime. **The law-firm analyses describe a
+general Cal/OSHA enforcement change with no motion-picture provision.** The film-specific California
+measure in play is a different bill, **SB 831** (firearms and ammunition on motion-picture worksites),
+whose status this pass did **not** confirm.
+
+⇒ **The exposure is real and it is general: productions are employers in California, so a willful
+violation plus a serious injury is now a criminal referral from 2027-01-01 — 24 days after this pass.
+But do not cite AB 2321 to a client as a film rule.** 🔴 **The pattern is worth naming: the first
+vendor to write about a statute often writes the version that sells their product, and vendor pages
+rank. This KB has now twice corrected a regulatory claim whose only source was someone selling
+mitigation for it.**
+
+### 8. ⚠️ The supply measurement, and it is the thinnest of any plane in this KB
+
+| Query | Repositories | Reality |
+|---|---|---|
+| `safety advisor film` | **0** | The role California legislated |
+| `ISO 45003 psychosocial` | **0** | The standard the UK Parliament asked about |
+| `EHS agent LLM` | **0** | The obvious product |
+| `安全管理 撮影` / `労働安全衛生 システム` | **0** / **0** | Japanese, at zero for the third consecutive plane in this fleet |
+| `pyrotechnics safety` | **1** | A Notion-template listing |
+| `set safety film` | **2** | One is a **Fuji film-simulation recipe app** |
+| `film production safety` | **4** | One is a **crop-health UAV** project |
+| `stunt safety` | **4** | **All four homonyms** — an AI-agent sandbox named *Stunt Double*, a motorcycle-wheelie dataset, a Docker guard from org `git-stunts` |
+| `production call sheet generator` | **5** | **5 of 5 unlicensed** |
+| `riscos psicossociais` | **76** | **The richest regional layer measured — in Portuguese, not English** |
+| `permit to work` | **494** | **~0 on-plane.** `permit.io` IAM CLI, a 5G trace dataset, a mining ToS dump |
+| `NR-1` (bare acronym) | **6,972** | **All homonyms:** Nordic Semiconductor `nRF`, New Relic's `nr1` CLI, battery `NRP` papers |
+
+⇒ **LATAM outproduces the English-speaking world on this plane by an order of magnitude**, which
+reverses the default assumption in this KB's other eleven planes. **The cause is identifiable: Brazil
+is the only region whose duty is both hard and recent (2026-05-26), and supply followed the deadline.**
+🔴 **And the `NR-1` result is the second instance in two consecutive passes of this KB's acronym
+lesson — pass 78 lost `CWR` to the Case Western bearing dataset and `cuesheet` to CD tooling. A
+hyphenated two-character acronym is not a search term. Search `riscos psicossociais`, never `NR-1`.**
+
+### 9. ⛔ No sizing for this plane, and this time the absence is structural rather than neglectful
+
+No published market figure for "production safety software" was located, and **this pass declines to
+assemble one from adjacent proxies.** The reason is specific rather than lazy: the spend on this plane
+is **not a software line at all.** California's safety advisor is a **person on a payroll**; the UK's
+recorded significant findings are **a producer's time**; Korea's 작업계획서 is **a safety manager's
+review**; Brazil's PGR inventory is bought from an **occupational-health consultancy**. ⇒ **The
+addressable budget exists and is large, but it currently sits in labour and consultancy lines, not in
+a software category any analyst counts.** **Tenth-plus consecutive confirmation of this KB's rule that
+a plane nobody sizes is a plane whose buyer has not yet been given a category — and the sizing gap is
+therefore a selling opportunity, not a disqualification.**

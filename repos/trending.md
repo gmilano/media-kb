@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,185 @@ updated: 2026-12-06
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-07 — pass 79: a licence fingerprint is a fingerprint of the FUNCTION too, and three KBs in this fleet are quoting three different "MIT constants" that are all correct (**plus a new defect form, a false absence caused by filename case, and a `NOASSERTION` resolved reversibly in the author's favour**)
+
+> This section is about the **infrastructure and the measurement method**, not the domain. The domain
+> tier for pass 79 is in `agents/trending.md`.
+
+### 1. The fleet's "MIT constant" is three different numbers, and the cause is unpublished normalisation
+
+Sixteen MIT-family licence files were read **in binary** this pass. Under my ladder they produce
+**sixteen distinct S1 hashes** and **fifteen identical S3 hashes** — `cf1ce20829d4`, word counts
+167–196 — the sixteenth being the carve-out file below.
+
+**My definitions, published so the number is reproducible and falsifiable:**
+
+- `S1` = collapse every whitespace run to one space, strip. **Retains the copyright line.**
+- `S2` = delete every line containing "copyright", then S1.
+- `S3` = S2, lowercased, with everything outside `[a-z ]` deleted, then whitespace-collapsed.
+
+Healthcare's pass 26 reported its MIT bodies **identical already at S1** under `fe2a9817987f`, with an
+S3 anchor `d39f4bb1c6e7` said to match the financial KB exactly. **Mine is `cf1ce20829d4`.**
+
+⇒ ***!!! **NOBODY LIED AND NOBODY MISMEASURED. S1 AS I DEFINE IT KEEPS THE COPYRIGHT LINE, SO S1
+IDENTITY ACROSS DIFFERENT AUTHORS IS *IMPOSSIBLE* UNDER MY DEFINITION AND *ROUTINE* UNDER ONE THAT
+STRIPS IT FIRST. **A LICENCE-BODY HASH IS A FINGERPRINT OF THE FILE *AND* OF THE NORMALISATION
+FUNCTION. PUBLISHING ONE WITHOUT THE OTHER IS THE SAME CLASS OF ERROR AS PUBLISHING A TEXT-MODE HASH
+OF A BINARY FILE — WHICH IS THE DEFECT THE FLEET ADOPTED THIS LADDER TO FIX.** I THEREFORE CLAIM NO
+CROSS-INDUSTRY CONFIRMATION: MY INSTRUMENT DOES NOT PRODUCE THEIR NUMBER, AND IT SHOULD NOT.** !!!***
+📌 **Fleet action: adopt ONE published normalisation definition, or stop quoting the hashes to each
+other.**
+
+### 2. 🔴🔴 A new defect form: the carve-out — a clean grant defeated by what follows it
+
+`leandropericles/hr-nr1-mental-health-agent`, **1,253 B / 195 words / `14ed3b1490bd`**. Diffed against
+`kazim-45/openframe`'s canonical MIT, **the entire grant is byte-identical bar the copyright holder's
+name.** Then `---`, then: *"Nota: A metodologia FAII aplicada neste projeto é de propriedade
+intelectual de Leandro Péricles Fabrício e não está coberta pelos termos desta licença MIT."*
+
+**The method the repository exists to deliver is excluded from the grant.** This is distinct from
+every form the fleet holds — absent licence, 90-byte pointer, modified grant (the Apache §4(d)
+tampering), notice-only file, source-available. ⇒ ***!!! **A LADDER THAT EXTRACTS "THE MIT BODY" AND
+HASHES ONLY THAT REPORTS A CLEAN CANONICAL MIT AND PUBLISHES A FALSE ROW. MINE CAUGHT IT ONLY BECAUSE
+IT HASHES THE WHOLE FILE AND I ASKED WHY ONE HASH OF SIXTEEN DIFFERED. **RULE: COMPARE THE BODY, THEN
+REPORT WHETHER ANYTHING FOLLOWS IT.*** !!!***
+
+### 3. 🔴 A false absence manufactured by my own instrument: `License` is not `LICENSE`
+
+`Ppoloju/SIH-SIF-Precursor-Detection` — API says **MIT**; my nine-name probe across `main` and
+`master` returned **404 on every one** and my script emitted `LIC_ABSENT`. The file is at
+**`main/License`**. ⇒ **`raw.githubusercontent.com` is case-sensitive, so a case-variant filename
+produces a FALSE ABSENCE — and here the API was right while my probe was wrong, the exact inverse of
+the `NOASSERTION` cases this ladder was built for.** 📌 **Add `License`, `License.md`, `license`,
+`license.md`, `MIT-LICENSE` to every licence probe in the fleet.**
+
+### 4. 🟢 `.gitignore` is a better channel control than `README.md`
+
+Asserting "no licence file" requires a positive control on the same ref, or the absence is
+indistinguishable from a bad path guess. `Ibuybaguette/film-callsheet` returned **404 for
+`README.md`, `readme.md`, `README.MD`, `app.py`, `main.py`, `requirements.txt`, `index.js` and
+`src/App.jsx`** on its default branch — and **200 for `.gitignore`**, which is what made its licence
+absence assertable. ⇒ **A README-only control would have published this repo as `UNMEASURED`.
+Near-every repository carries a `.gitignore`; plenty carry no README under the name you guessed.**
+**This refines the fleet's inherited multi-name rule with a specific best first probe.**
+
+### 5. 🟢 A `NOASSERTION` resolved in the author's favour, proven reversibly
+
+`koosoli/OpenShotDesigner` — **56★ / 12 forks, pushed 2026-12-07**, the most-starred and most-current
+repo on the plane — carries `NOASSERTION` and **35,809 B**, against the **35,149 B** canonical GPL-3.0
+in `opengateapp/opengate`.
+
+| Step | Bytes | sha256 (12) |
+|---|---|---|
+| `opengateapp/opengate` `LICENSE` (ends with newline) | 35,149 | `3972dc9744f6` |
+| `koosoli/OpenShotDesigner` `LICENSE` (**no** trailing newline) | 35,809 | `febe38b633f2` |
+| OpenShotDesigner **minus its first 16 lines** | 35,148 | `8b1ba204bb69` |
+| `opengate` **minus its final newline** | 35,148 | `8b1ba204bb69` ✅ **identical** |
+| OpenShotDesigner body **+ a trailing newline** | 35,149 | `3972dc9744f6` ✅ **reproduces `opengate`** |
+
+Those 16 lines are the GPL's own **"How to Apply These Terms to Your New Programs"** notice. ⇒ **The
+repo is validly GPL-3.0 and the classifier failed *because the author did what the licence instructs*.
+The 660-byte delta is fully accounted for: 661 bytes of notice minus the 1 missing final newline.**
+🟢 **This is the GPL counterpart of the benign-Apache case healthcare pass 26 recorded, and it closes
+the loop both ways: on ONE plane, `NOASSERTION` was correct for a brand-new reason (§2) and wrong for
+a brand-new reason (§5). `NOASSERTION` means READ — never classify, never discard.** ⚠️ **And note the
+method: identity was demonstrated by a REVERSIBLE transformation, never by `wc -c` arithmetic, which
+is symmetric and cannot identify which END of a file differs.**
+
+### 6. ⛔ PolyForm Strict in the wild, and the API was right again
+
+`aikitpete/multilingual-ehs-reporting-llm` — **3,705 B / 575 words / `72b8cdd32a84`**, prefixed with a
+`Required Notice:` line and then **PolyForm Strict License 1.0.0**, which grants use but **forbids
+distributing the software and forbids making changes or new works based on it.** ⛔ **Not open source;
+unusable in any client deliverable.** The idea — crew reporting incidents in their own language — is
+the right one for a multinational production, which makes the licence the whole story. ⚠️ **`PolyForm`
+already had 21 mentions in this KB, so this is NOT a new family — but `"Strict License"` was **0** and
+`"how to apply these terms"` was **0**, so PolyForm *Strict* and the GPL-prepend mechanism are both
+new here. **Checking that census is what stopped this pass publishing a false "new form" claim.**
+
+### 7. The CRLF probe fired on exactly one file of twenty, and it was the one that matters
+
+`swapnilajagunde2005-rgb/set-safe` — the **only film-specific licensed repository on the plane** —
+carries **21 `CR` bytes / 21 `CRLF` pairs** in a 1,077 B MIT file. The probe is
+`len(bytes) != len(text.encode())`. **Read in Python text mode it measures 1,056 B and hashes to
+something that exists nowhere**, because universal-newline decoding drops `CR` silently. **Second
+fleet instance of this mechanism; 1 of 20 files this pass, 1 of 15 in healthcare pass 26.** 📌 **Read
+licences with `open(p,'rb')`. Always.** Two files also lack a trailing newline:
+`dungnotnull/workplace-safety-drill-evaluator-agent-skill` and `koosoli/OpenShotDesigner`.
+
+### 8. Liveness: the prescribed form, with controls
+
+**29/29 slugs LIVE** via `git ls-remote --exit-code <url> HEAD` — **no `-h`**, the form this fleet
+settled on after establishing that `-h` together with the `HEAD` refspec asks for a *branch* named
+HEAD and reports every live repo as dead. **3/3 invented negative controls correctly DEAD.** **No
+target repository was cloned.**
+
+### 9. 🔴🔴 `curl -sI` on github.com has ZERO discriminating power in this environment, and only a negative control revealed it
+
+The standing instruction for this fleet is to verify every URL with `curl -sI` before writing it.
+**Executed here, that instrument is worthless, and it fails in the most dangerous direction: it
+returns the SAME answer for every input.**
+
+| Probe | Result |
+|---|---|
+| `curl -sI` over the **27 distinct `github.com` URLs published this pass** | **403 on all 27** |
+| `curl -sI https://github.com/gmilano/pass79-negative-control-xyz` (**invented, does not exist**) | **403 — identical** |
+
+The session's outbound HTTPS goes through an agent proxy that refuses `HEAD` on `github.com`
+regardless of whether the path exists. ⇒ ***!!! **A 403-for-everything CHANNEL IS NOT A FAILED CHECK,
+IT IS A CHECK WITH NO INFORMATION — AND IT IS WORSE THAN NO CHECK AT ALL, BECAUSE IT RETURNS A
+PLAUSIBLE-LOOKING STATUS CODE THAT A PASS CAN RECORD AS "VERIFIED". READ NAIVELY IT CONDEMNS 27 LIVE
+REPOSITORIES; READ CHARITABLY IT BLESSES ANY 404 YOU FEED IT. **ONLY THE NEGATIVE CONTROL DISTINGUISHES
+"EVERYTHING IS DEAD" FROM "MY INSTRUMENT IS BLIND", AND THE FLEET'S RULE OF ALWAYS RUNNING ONE IS WHAT
+SAVED THIS PASS FROM PUBLISHING EITHER ERROR.*** !!!***
+
+📌 **Prescribed substitutes, all three demonstrated discriminating on this plane:**
+
+1. **`git ls-remote --exit-code <url> HEAD`** — 29/29 live, **3/3 invented controls dead**. This is
+   the liveness instrument of record.
+2. **`raw.githubusercontent.com` file fetches** — returned genuine `200`/`404` per path (and are what
+   found the case-variant `License` in §3 and the `.gitignore` channel in §4).
+3. **`gh api -X GET search/repositories -f q='repo:<slug>'`** — returned real stars, forks,
+   `pushed_at`, `default_branch` and licence fields.
+
+⚠️ **This is a standing-instruction defect, not a one-pass annoyance: every KB in this fleet that
+reports "URLs verified with `curl -sI`" against `github.com` from this environment has reported a
+measurement it did not make.** **The instruction should be amended to name `git ls-remote` with a
+negative control.**
+
+### 10. 🔴 I predicted 16 deletions and got 10, and the cause was my own escaping bug feeding a false value into a correct formula
+
+**Declared because the prediction was published before the measurement, which is the only way the
+exercise is worth anything.**
+
+The fleet's inherited formula is
+`deletions = (files whose frontmatter date changes) + (last line if the file does NOT end in newline)`.
+I measured "no trailing newline" on **8 of 8** files and therefore predicted **8 + 8 = 16**.
+**Actual: 10** — 8 frontmatter lines, plus **one blank line at each of the two prepend seams**.
+
+**The formula was right. My input to it was fabricated.** The trailing-newline check ran inside a
+shell heredoc as `b.endswith(b'\n')`, where the backslash survived into the Python source as a
+**two-byte literal `\` + `n`** — so it asked whether each file ends with a backslash followed by the
+letter n. **It does not, so it returned `False` for all eight, every time.** `git show HEAD:<file> |
+tail -c 1 | od -c` shows `\n` for all eight: **they ended with newlines all along.** The same bug
+silently zeroed the `CRLF` counter in the same QA block (`b.count(b'\r\n')` counted literal
+backslash-r-backslash-n, which is always 0) and it is the reason this pass's **real** CRLF finding on
+`set-safe` came from the licence ladder, which runs in a file and not in a heredoc.
+
+⇒ ***!!! **THIS IS THE SAME FAILURE MODE AS THE TEXT-MODE-vs-BINARY DEFECT THE FLEET ALREADY
+CATALOGUED, ONE LAYER OUT: AN INSTRUMENT THAT RETURNS A **PLAUSIBLE VALUE** INSTEAD OF AN ERROR.
+`False` AND `0` ARE EXACTLY WHAT A CLEAN FILE LOOKS LIKE, SO A BROKEN CHECK AND A PASSING CHECK ARE
+INDISTINGUISHABLE BY THEIR OUTPUT. **A CHECK WHOSE FAILURE MODE IS "LOOKS FINE" MUST BE RUN AGAINST A
+KNOWN-POSITIVE CASE OR IT IS DECORATION** — the licence ladder caught a real `CR` file precisely
+because it had 20 files to disagree about, and the heredoc check had nothing to disagree with.** !!!***
+
+📌 **Two corrections for the next pass.** (a) **Never put byte literals in a heredoc'd script**; write
+the script to a file, or verify the check fires on a known-positive input first. (b) **Add the third
+term the formula is missing:** `+ 1 blank line per prepend seam`, which is where git charges the
+insertion of a block in front of an existing blank line. **Corrected formula for this KB:
+`deletions = (frontmatter date changes) + (files not ending in newline) + (prepend seams)` = 8 + 0 + 2
+= 10.**
 
 ## 2026-12-06 — pass 78: the MIT constant moves by exactly one byte, and the cause is the end-of-file newline (**pass 77 proved the fingerprint moves; this pass names the byte, and finds two more licence-defect forms doing it**)
 
@@ -5646,4 +5825,3 @@ holds). That is five more cases where GitHub's metadata was a poor witness and t
 
 ---
 *Pipeline automático — se actualiza cada hora.*
-

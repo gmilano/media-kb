@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2546,6 +2546,56 @@ Solutions** and **CueTrak**.
 **Opportunity.** The publisher/producer side: **filing quality and matching throughput**, built on the
 MIT stack, with the MLC bulk feed as the authority. ⛔ **Not a replacement for a society's system** —
 and on the cue-sheet side the incumbent is now owned by a PRO.
+
+### Pass 79 (2026-12-07) — the production health, safety & welfare layer in North America
+
+**The regional fact that determines the deliverable: California put the safety duty inside the tax
+credit.** **SB 132** (signed 2023-07-10) added **Labor Code §§9150–9161, "Safety in Motion Picture
+Productions"**, and productions claiming the **Film & TV Tax Credit Program 4.0** (running
+**2025-07-01 → 2030-06-30**) must hire or assign a **safety advisor** who performs **risk assessments**
+and completes a **final safety evaluation report** for California filming activity. The same statute
+requires **armorers, property masters and assistant property masters** to hold a state permit plus
+firearms training and federal documentation, and **prohibits live ammunition** on sets except in
+narrow circumstances.
+
+⇒ **The buyer is therefore not the safety department. It is the production accountant and the line
+producer**, because the document is a condition of the money. **That is a different sales
+conversation from every compliance plane in this KB: there is no argument to win about whether the
+duty is real — the credit is contingent on it.**
+
+**The 2027 exposure, stated correctly.** **AB 2321** (signed **2026-09-30**, effective
+**2027-01-01** — **24 days after this pass**) extends **Labor Code §6425** criminal liability from
+willful violations causing death or permanent impairment to willful violations causing **serious
+injury**, with corporate fines up to **$1.5M** on a first conviction and **$2.5M/$3.5M** on repeats
+within seven years, and obliges Cal/OSHA's **Bureau of Investigations** to investigate serious-injury
+accidents where a willful violation is cited (for employers with 1–4 employees, BOI reviews and
+investigates where evidence indicates a possible criminal violation). ⚠️ **AB 2321 is NOT a film
+statute.** An insurance-brokerage page presents it as a set-safety regime; the law-firm analyses
+describe a general Cal/OSHA change. **Productions are caught as employers, not as productions.** The
+film-specific California bill in play is **SB 831** (firearms and ammunition on motion-picture
+worksites) — ⚠️ **status unconfirmed by this pass; do not cite it to a client yet.**
+
+**The open-source position in this region: empty, and specifically empty.** `safety advisor film` →
+**0 repositories.** The role the statute invented, the document it requires and the trigger that
+produces it have **no open implementation anywhere**. The nearest permissive artefacts are American
+but generic: [arshdwani/recordable](https://github.com/arshdwani/recordable) (MIT, 1,067 B, 2026-11-27)
+does **29 CFR 1904** recordkeeping inside Jira, and
+[troyyoungblood/OSHA_300A_Reporting_Evaluation](https://github.com/troyyoungblood/OSHA_300A_Reporting_Evaluation)
+(MIT, frozen **2021-08-30**) is a worked example of the OSHA 300 arithmetic. The only film-specific
+licensed repository on the plane, [swapnilajagunde2005-rgb/set-safe](https://github.com/swapnilajagunde2005-rgb/set-safe)
+(MIT, 1,077 B, **0★**), is a US-shaped "Legal, Safety & Union Compliance Binder" written by one person.
+
+**The opportunity, scoped to what the statute names.** Generate the **final safety evaluation report**
+and the per-scene **risk assessments** from artefacts the production already has — the script
+breakdown, the stripboard, the call sheet — and keep the **safety advisor as the signer**. The
+hazard taxonomy can be lifted from HSE's published sheets (stunts, pyrotechnics, vehicles, firearms,
+temporary studios) because **no US equivalent is published as data**. ⛔ **Not a replacement for the
+advisor**: the statute requires a person, and the credit depends on that person's report.
+
+⚠️ **Canada and Mexico were not measured on this plane.** Canada has large provincial production
+subsidies and provincial OHS regimes — the exact combination that produced the California mechanism —
+and **that is the highest-value unmeasured question in this region.** Mexico's **NOM-035**
+(psychosocial factors at work) is the obvious analogue to Brazil's NR-1 and **was not searched**.
 
 ### EMEA
 
@@ -5395,6 +5445,57 @@ unidentified balance, and keep the human signature on anything that moves money.
 action under Art 13 was located.** `Verwertungsgesellschaft GEMA Abrechnung` → **0** repositories;
 `SGAE repertorio` → **0**. **The Nordic and German societies have no measured open-source layer at all.**
 
+### Pass 79 (2026-12-07) — the production health, safety & welfare layer in EMEA
+
+**The regional fact that determines the deliverable: the UK has the best-published hazard taxonomy in
+the world for this plane and no screen-specific statute.** The duty is the general one — the **Health
+and Safety at Work etc Act 1974** — and HSE's screen-production leaflet **INDG360** sets out the
+duties of the **investor/client, production company, producer, contractors, designers, suppliers and
+other workers**. Employers must assess risks and eliminate or control them, and **where there are five
+or more employees the significant findings must be RECORDED.**
+
+⇒ **That recorded document is the artefact, and it is the only one in this plane's four regions that
+is required of every production regardless of funding.** California's report rides on a tax credit and
+Korea's work plan on a hazardous scene; **the UK's record is unconditional above five employees.**
+
+**The underrated asset: HSE publishes the taxonomy.** Separate guidance sheets exist for **stunts,
+pyrotechnics, filming involving vehicles, firearms in productions, and buildings used as temporary
+studios or locations.** ⇒ **A published, free, authoritative hazard classification is exactly what the
+generic EHS engines lack and what a classifier needs as its label set. This KB has repeatedly found
+planes where the taxonomy had to be invented; here it is sitting on a government website.**
+
+**The psychosocial question is live and political, and the instrument does not exist.** A **written
+parliamentary question (HL14916, tabled 2026-02-26)** asked how the government will ensure existing
+health-and-safety obligations — **explicitly including psychological guidance such as ISO 45003** —
+are applied consistently across film and television companies. The answer pointed to HSE's existing
+work-related-stress guidance rather than to new rules. ⇒ **The pressure is real, the standard is
+named, and `ISO 45003 psychosocial` returns 0 repositories on GitHub.** ⚠️ **ISO 45003 is a paid ISO
+standard and is not redistributable** — which is the most likely cause of that zero, and a constraint
+on any deliverable built against it: **you may implement the practice, you may not ship the text.**
+
+⚠️ **Enforcement cost, flagged as unverified:** a consultancy blog states HSE's **Fee for Intervention
+is £188/hour from 2026-04-01**. **I did not reach HSE's own fee notice.** Useful if true — it prices
+the downside of a missing record — so **confirm before quoting.**
+
+**The EU layer was not read.** Member-state duties rest on the **Framework Directive 89/391/EEC**, and
+**this pass did not read its text** or any national implementation. **France, Germany, Italy, Spain and
+the Nordics were not measured separately**, and Germany's screen-sector accident-insurance body
+(**VBG**) returned nothing in this pass's queries — `Produktionssicherheit` and `VBG` both **0** in the
+KB census, and no German-language GitHub query was run. **Africa and the Gulf were not reached for a
+fifth consecutive pass in this fleet.**
+
+**The open-source position: nothing regional.** No EMEA-specific safety repository was located. The
+Apache-2.0 engine [SafetyMP/Autonomous-EHS-Management](https://github.com/SafetyMP/Autonomous-EHS-Management)
+(10,831 B, 9★, 2026-11-29) and the MIT [Open-Industry-System/OpenQMS](https://github.com/Open-Industry-System/OpenQMS)
+(1,066 B, 24★, 2026-12-06) are the practical substrate, both generic and neither British.
+
+**The opportunity.** **Turn HSE's published sheets into the label set, and the recorded significant
+findings into the output.** A UK production above five employees must produce that record for every
+shoot; it is currently produced by hand, in Word, by a producer or a hired safety consultant. The
+deliverable is **the record, with its evidence trail, generated from the breakdown and schedule** —
+and because the taxonomy is Crown-published guidance rather than a paid standard, **this is the one
+region where the classification layer carries no licence cost.**
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8140,6 +8241,63 @@ P211) — the obligation is unambiguous, the resolution is mandated, and the ope
 JASRAC's amended distribution rules.** All of it is secondary channel, and **the JASRAC material is
 from 2015–2016 — the 2026 state of the per-second rule is NOT confirmed.** Korea, Taiwan, Hong Kong,
 China and India were not measured for an open-source layer beyond the zero-result queries above.
+
+### Pass 79 (2026-12-07) — the production health, safety & welfare layer in APAC
+
+**The regional fact that determines the deliverable: Korea's courts have defined the duty as a SYSTEM
+spanning every subcontracting tier, and a film crew is almost pure subcontracting.** The
+**중대재해처벌법 (Serious Accidents Punishment Act)** reached workplaces with **5–49 employees on
+2024-01-27** — the band where small production companies sit — and **PD저널** reported a month later
+that *소규모 영상제작사* were **'무방비'** (defenceless). Draft sentencing guidelines are on the Supreme
+Court Sentencing Commission's **2026-04 → 2027-04** agenda: a basic range of **1y6m–4y** for a worker's
+death, up to **15 years** available.
+
+**The enforcement record, which matters more than the maximum.** Of **101 first-instance verdicts by
+2026-03**: **6 actual prison terms (5.94%)**, **80 suspended sentences (79.2%)**, **10 acquittals
+(9.9%)**. Courts read the obligation as **building and maintaining a safety management system**, and
+**half of guilty verdicts involved subcontractor worker deaths**, characterised as **"outsourcing of
+risk."**
+
+⇒ ***!!! **THE DOCTRINE IS AIMED, WITHOUT NAMING IT, AT EXACTLY HOW A FILM IS MADE — LOAN-OUTS,
+SERVICE COMPANIES, DAILY HIRES, VENDORS SUPPLYING THEIR OWN OPERATORS. AND BECAUSE THE DUTY IS A
+*SYSTEM* RATHER THAN AN OUTCOME, THE DELIVERABLE IS **EVIDENCE THAT THE SYSTEM EXISTED AND OPERATED
+ACROSS EVERY TIER**. THAT IS A DATA-INTEGRATION PROBLEM ACROSS COMPANY BOUNDARIES, WHICH IS A STUDIO'S
+HOME GROUND — NOT A SAFETY-TRAINING PROBLEM, WHICH IS NOT.** !!!***
+
+**The region supplies the published artefacts the rest of the world lacks.** The **Korea Creative
+Content Agency (KOCCA)**, through its **Studio Cube** facility, publishes a **스튜디오 안전 작업
+매뉴얼** (Studio Safety Work Manual). Existing guidance requires a **작업계획서** (work plan) for
+hazardous scenes, **submitted to the safety manager one week before filming** and reviewed, alongside
+촬영장 안전수칙 (set safety rules). **KOFIC**'s 한국영화 webzine ran a briefing under the heading
+**처벌보다 예방이 중요** ("prevention matters more than punishment"). ⚠️ **The 작업계획서 requirement
+comes from trade reporting roughly two years old — re-confirm currency before quoting it.**
+
+⚠️ **Reported but unconfirmed, and it would be the most important fact in the region if true:**
+secondary sources state that **KOFIC** has formalised a **명예산업안전감독관** (honorary industrial
+safety supervisor) scheme and that **₩65.6bn** of supplementary budget support carried
+safety-management conditions, with safety management and emergency-response staffing moving into the
+**selection criteria for production support** — citing 씨네21. **I did not reach the original
+reporting or any KOFIC notice.** ⇒ **If confirmed, Korea and California are enforcing set safety
+through the SUBSIDY by two independent routes, which is this pass's headline finding.**
+
+**Private governance is ahead of the public layer.** **Studio Dragon** runs a safety campaign covering
+its partner companies, with unannounced inspections, a **작업중지권** (work-stoppage right) and a
+three-strikes rule for safety-rule violations. ⇒ **A large Korean studio has built the tiered
+compliance system the courts describe, privately, before any regulator required the artefact — and
+that is the reference architecture for the rest of the region.**
+
+**The open-source position: zero, in two languages.** `안전관리 시스템` returns 30 repositories and the
+on-plane share is **nil** — a Pohang cathode-plant system, a lab system, an AMR digital twin, a RAG
+system for retrieving similar industrial-accident cases for **TBM** (toolbox-meeting) support. **No
+production-related result.** Japanese is at **absolute zero**: `安全管理 撮影` → **0**,
+`労働安全衛生 システム` → **0**. **Third consecutive plane in this fleet with Japanese at zero.**
+
+⚠️ **Not measured on this plane:** Japan's own screen-sector guidance (the 2023 文化庁/映適
+production-standards movement was **not** searched), Australia and New Zealand — **screen-safety codes
+and the Australian "positive duty" are an obvious analogue and were not reached** — plus India, China,
+Taiwan, Hong Kong and Singapore. **Australia is the single most valuable unmeasured jurisdiction in
+this region**, because it pairs a large production-incentive regime with strict WHS law, the same
+combination that produced the California mechanism.
 
 ### LATAM
 
@@ -10972,6 +11130,65 @@ legal blog and the statutory provision was NOT opened. No 2026 compliance assess
 transparency duties was located. The ECAD regulations were located as PDFs and their revision dates
 read, but their substantive text was not fully read.** Argentina, Mexico, Colombia, Chile and Peru
 have **no measured framework** on this plane beyond the society names above.
+
+### Pass 79 (2026-12-07) — the production health, safety & welfare layer in LATAM
+
+**The regional fact that determines the deliverable, and it reverses this KB's default: on this plane
+LATAM has both the hardest current duty and the richest open-source layer in the world.**
+
+**Brazil's NR-1** made **psychosocial risk management mandatory on 2026-05-26** — deferred to that
+date by **Portaria MTE nº 765/2025**, on the basis of **Portaria MTE nº 1.419/2024**. It applies to
+**all CLT employers regardless of size, sector or tax regime**, so audiovisual production companies
+are squarely in scope, and psychosocial factors must enter the **PGR** (Programa de Gerenciamento de
+Riscos) inventory beside physical, chemical, biological and ergonomic ones. Micro and small
+enterprises in risk grades 1–2 that are exempt from the PGR must still maintain the **AEP**.
+
+🥇 **The named risk factors include "jornadas exaustivas" — exhausting shifts — along with overload
+and excessive target pressure, moral and sexual harassment, low autonomy and unclear roles, and
+cultures of fear or intimidation.** ⇒ ***!!! **NO OTHER STATUTE IN ANY REGION OF THIS KB NAMES THE
+FILM INDUSTRY'S NORMAL OPERATING MODE AS A HAZARD THAT MUST BE INVENTORIED. THE LONG SHOOTING DAY IS
+NOT AN INCIDENTAL RISK ON A PRODUCTION; IT IS THE PRODUCTION METHOD. A BRAZILIAN PRODUCTION COMPANY
+MUST NOW WRITE IT DOWN AS A RISK AND SAY WHAT IT IS DOING ABOUT IT.** !!!***
+
+**Two qualifications that change the pitch, and both belong in the first meeting.**
+
+1. **NR-1 prescribes no methodology and no instrument.** The employer chooses the means and designates
+   a responsible person with adequate technical knowledge. ⇒ **The instrument is unclaimed in the one
+   region that legally requires the outcome** — and `ISO 45003 psychosocial` returns **0
+   repositories**, so the obvious off-the-shelf answer does not exist either.
+2. ⚠️ **The penalty is currently suspended.** **STF ADPF 1316** suspended fines tied to five
+   psychosocial items, and on **2026-09-24** extended the suspension by a further 90 days — to
+   approximately end-December 2026. **Consultancy sources disagree on scope and dates, and this pass
+   did not reach the STF or MTE texts. UNRESOLVED.** ⇒ **Do not sell "the fines are coming": that is a
+   bet on a pending court posture. Sell the duty, which was never suspended — only its fine.**
+
+**The open-source layer is the richest measured on this plane, and it is in Portuguese.**
+`riscos psicossociais` → **76 repositories**, against **4** for `film production safety` in English.
+But the licences are the problem, every one of them:
+
+| Repo | Licence (read by bytes) | ★ | Last push | What it is |
+|---|---|---|---|---|
+| [leandropericles/hr-nr1-mental-health-agent](https://github.com/leandropericles/hr-nr1-mental-health-agent) | 🔴 **MIT grant, byte-perfect — plus a carve-out excluding "a metodologia FAII"** (1,253 B) | 1 | 2026-04-07 | **The only AI agent for NR-1 psychosocial compliance in existence.** Code grantable, method withheld |
+| [VGSouza/psico360](https://github.com/VGSouza/psico360) | ⛔ **NONE** (channel control: README + `package.json` = 200) | 1 | 2026-07-18 | Psychosocial risk assessment using **COPSOQ III** with a **BS 8800** matrix — the most methodologically serious artefact on the plane |
+| [gabrielmaialva33/nr1-school](https://github.com/gabrielmaialva33/nr1-school) | ⛔ **NONE** (channel control: README + `package.json` + `index.html` = 200) | 1 | 2026-03-13 | Multi-tenant NR-1 psychosocial management demo for schools — the pattern transfers directly to production companies |
+| [thaisrego21/pgr-sistema](https://github.com/thaisrego21/pgr-sistema) | ⛔ **NONE** (channel control: `package.json` = 200) | 0 | 2026-07-16 | A full web system for drafting the **PGR** itself |
+| [rrsarq/normas-regulamentadoras-sst](https://github.com/rrsarq/normas-regulamentadoras-sst) | ⛔ **NONE** (channel control: `master/README.md` = 200) | **7** | 2026-05-24 | **A collection of the Brazilian NRs.** The highest-starred Brazilian row on the plane |
+
+⇒ ***!!! **THE DEMAND SIGNAL IS UNAMBIGUOUS AND SO IS THE BLOCKER: THE MOST-STARRED BRAZILIAN ARTEFACT
+IS THE REGULATIONS AS DATA, AND NOBODY LICENSED THEM. FIVE OF THE SIX BRAZILIAN REPOSITORIES ARE
+UNUSABLE AS FOUND — NOT BECAUSE THEY ARE BAD, BUT BECAUSE THEIR AUTHORS NEVER ADDED A FILE. THESE ARE
+THE CHEAPEST ASKS IN THIS KB: FIVE INDIVIDUAL AUTHORS, ONE QUESTION EACH.*** !!!***
+
+⚠️ **Search-instrument warning, and it is the second instance in two consecutive passes of this KB's
+acronym lesson:** the bare token **`NR-1` returns 6,972 repositories and all of them are homonyms** —
+Nordic Semiconductor's `nRF` tooling, New Relic's `nr1` CLI, battery-degradation papers. **Pass 78 lost
+`CWR` to the Case Western bearing dataset. Search `riscos psicossociais`, never the acronym.**
+
+⚠️ **The rest of the region is unmeasured, and I say so rather than fill four rows.** Mexico's
+**NOM-035** — the direct analogue of NR-1 — was **not searched**. Argentina, Chile, Colombia and Peru
+have **no measured framework** on this plane. The Spanish-language query `seguridad laboral riesgos`
+returned **6 repositories, none on-plane and none licensed** (an Ecuadorian citizen-security survey, a
+workplace-risk ML model, a training site). **Brazil is not LATAM, and this block is, for now, Brazil.**
 
 ## Globant positioning
 
@@ -15611,3 +15828,59 @@ reading**. **This is the 23rd consecutive fleet pass without a primary regulator
 | Africa; Korea, Taiwan, Hong Kong, China, India | **Not measured** on this plane. Africa is now the **fourth consecutive pass** unmeasured |
 | ⚠️ **Structural defect in this file, re-confirmed:** `## Opportunities by region` appears **twice** — line 91 (canonical, 4 regions, where passes 75–78 append) and a second historical duplicate with its own 4 regions | **Measured, not fixed.** Pass 78 appended to the line-91 block only, consistently with 75–77. ⚠️ **Pass 77 recorded the duplicate at "line 14399"; it is now at line 14601 and will keep drifting. Anchor by content and restrict to the tree range, never by line number** |
 | ⚠️ **Region-block depth is inconsistent in this file** | **Measured: 25 passes used `###`, 12 used `####`. Pass 77 used `####`, which nested its blocks INSIDE pass 76's `###` block. Pass 78 uses `###`**, matching the majority, passes 73–76, and the prompt's contract. **Recorded so a future pass chooses deliberately** |
+
+## Market size — pass 79 addendum (2026-12-07): production safety is **not sized, and for once the absence is structural** — the budget exists and sits in payroll and consultancy lines, not in any software category an analyst counts
+
+**No published figure for "production safety software" was located, and this pass declines to build
+one from adjacent proxies.** That is a departure from the last several passes, which assembled ranges
+from disagreeing vendor pages, and the reason is specific rather than lazy.
+
+**Follow the money on each of the four regional duties and it never lands on software:**
+
+| Region | The duty's artefact | Where the money actually sits today |
+|---|---|---|
+| **North America** | California's **final safety evaluation report** + risk assessments (Labor Code §§9150–9161) | **A person on the payroll** — the statute requires a *safety advisor* to be hired or assigned, and the tax credit depends on that person |
+| **EMEA** | The **recorded significant findings** of the risk assessment (HSWA 1974, 5+ employees) | **A producer's time**, or a day rate for an external safety consultant |
+| **APAC** | Korea's **작업계획서**, filed a week before a hazardous scene | **A safety manager's review** — a staffing line, now partly a condition of production support |
+| **LATAM** | Brazil's **PGR** psychosocial inventory under NR-1 | **An occupational-health consultancy invoice** — and NR-1 names no instrument, so there is no product line to buy |
+
+⇒ **The addressable budget on this plane is large and entirely real; it is simply not labelled as
+software anywhere.** A category nobody has named cannot be sized, and the analysts have not named it.
+
+🔴 **The commercial reading, which is the opposite of a disqualification.** Every other plane in this
+KB has had to argue *down* from an inflated vendor TAM. Here there is no TAM to argue with, and the
+buyer already has the money in a different column. **The sale is a reclassification, not a new
+budget**: the same spend, with evidence attached and the statutory artefact produced automatically.
+**Tenth-plus consecutive confirmation of this KB's rule that an unsized plane is a plane whose buyer
+has not been given a category — and the first where the missing category is this clearly identifiable.**
+
+⚠️ **What this pass did NOT do: it did not locate a single primary market study, because it did not
+look for one after establishing the structural argument above.** That is a deliberate scope choice,
+declared. **If a future pass wants a number, the proxies to try are EHS software, workforce-management
+for project-based labour, and occupational-health services in Brazil — all three of which will
+overstate the film slice by an unknown factor.**
+
+### 📋 Gap register — pass 79
+
+| Gap | Status |
+|---|---|
+| **Primary legal texts: NONE read, again** | ⛔ **Not one primary instrument was read this pass.** Unread: Labor Code §§9150–9161, AB 2321's enacted text, SB 831, HSE **INDG360**, Framework Directive **89/391/EEC**, **Portaria MTE 1.419/2024** and **765/2025**, NR-1's text, **STF ADPF 1316**, the **중대재해처벌법**, KOCCA's **스튜디오 안전 작업 매뉴얼**. **Fourth consecutive pass in this fleet declaring this on a different plane. It is a configuration problem, not a habit** — every claim here rests on secondary reporting |
+| **California SB 831 status** | ⚠️ **UNCONFIRMED.** Known only from a Senate Judiciary analysis reference as a motion-picture firearms/ammunition measure. **Do not cite to a client.** Resolve at leginfo.legislature.ca.gov |
+| **Brazil: STF ADPF 1316 scope and current date** | ⚠️ **UNRESOLVED — sources contradict.** Fines on five psychosocial items suspended; extension of 90 days reported on **2026-09-24**, expiring around end-December 2026. **This expires within weeks of this pass; the next pass must re-check it first** |
+| **Korea: the KOFIC subsidy-conditionality claim** | ⚠️ **UNCONFIRMED and it is this pass's headline finding.** 명예산업안전감독관 scheme, ₩65.6bn with safety conditions, safety as a production-support selection criterion — all from a secondary blog citing 씨네21. **Reach KOFIC's own notices** |
+| **Korea: 작업계획서 one-week rule currency** | ⚠️ Sourced from trade reporting ~2 years old. **Re-confirm before quoting the deadline** |
+| **UK: HSE Fee for Intervention £188/hour from 2026-04-01** | ⚠️ **Consultancy blog only.** Confirm against HSE's own fee notice |
+| **ISO 45003 itself** | ⛔ **Not read — it is a paid ISO standard.** The one instrument both the UK's parliamentary question and Brazil's NR-1 point at, and **`ISO 45003 psychosocial` → 0 repositories**, very likely *because* the text is not redistributable |
+| **Canada and Mexico** | ⛔ **Not measured.** **Canada is the highest-value gap in North America** — large provincial subsidies plus provincial OHS is the exact combination that produced the California mechanism. **Mexico's NOM-035** is the direct NR-1 analogue and was not searched |
+| **Australia / New Zealand** | ⛔ **Not measured, and the most valuable unmeasured jurisdiction in APAC** — large incentives plus strict WHS law, same combination again |
+| **Japan's screen-sector guidance** | ⛔ **Not searched.** `安全管理 撮影` and `労働安全衛生 システム` are both **0** on GitHub, but the 文化庁/映適 production-standards movement was never queried. **Third consecutive plane with Japanese at zero in code** |
+| **Germany, France, Italy, Spain, Nordics** | ⛔ **Not measured separately.** No German-language GitHub query was run; **VBG** and `Produktionssicherheit` are both **0** in the KB census but that is absence of coverage, not absence of fact |
+| **Africa and the Gulf** | ⛔ **Not reached — fifth consecutive pass in this fleet** |
+| **The five unlicensed Brazilian repos + five unlicensed call-sheet repos** | ⚠️ **TEN individually-addressable asks, the cheapest in this KB, and NOT MADE.** `rrsarq/normas-regulamentadoras-sst` (7★, the regulations as data), `VGSouza/psico360` (COPSOQ III), `thaisrego21/pgr-sistema`, `gabrielmaialva33/nr1-school`, and the five call-sheet generators. **Pass 78 named four cheap asks and did not make them either. PAY IT OR RETIRE IT** |
+| **`leandropericles` FAII carve-out** | ⚠️ **Ask the author what "a metodologia FAII" covers.** The code is MIT; the method is withheld. **Until answered, the repo is unusable for client work and that is a one-email question** |
+| **Acceptance tests for P214–P219** | ⛔ **NOT EXECUTED.** The licence-and-liveness instrument (**P219**) **was** executed end to end — 29 slugs, 3 negative controls, 20 licence files read in binary, one CRLF file caught, one false absence caught, one carve-out caught, one `NOASSERTION` resolved reversibly. **The film-adapter recipes P214–P217 were not run.** ⚠️ **Seventh-plus consecutive pass in this fleet with unexecuted acceptance tests — but note the excuse is weaker than pass 78's: HSE's hazard sheets and KOCCA's manual are free public documents, so P214's classifier could be evaluated on public data with no client, no PHI and no credential** |
+| **The fleet's colliding "MIT constant"** | ⚠️ **Named, not fixed.** Three KBs now publish three different MIT body hashes. **This pass publishes its normalisation function alongside its hash (`cf1ce20829d4`, S3 defined in `intel/trends.md` §3) and does NOT claim cross-industry confirmation.** The fleet should adopt one published definition |
+| **Items carried intact from other industries, not adopted** | Canonical Apache text to `Shashank-Sund`; HL7 `LICENSE` query (**fifth** consecutive plane); Hugging Face **weights** licence before code (**eighth** pass unexecuted); `hl7.org` network access; retail's CKP/FICP (**fourteenth** pass); OFBiz/Dolibarr module-by-module; whether `Alliance for Energy Innovation, LLC` and `Alliance for Sustainable Energy, LLC` are one entity (**tenth** pass, still not this industry). 📌 **The Linux Foundation / FINOS 2026 report reached its NINTH pass unread: pass 78 proposed retiring it. RETIRED HERE — it is another industry's item and nine passes of carrying it has cost more than reading it would** |
+| **Structural defect in this file, re-confirmed** | `## Opportunities by region` still appears **twice** — the canonical block (4 regions, where passes 75–79 append) and a historical duplicate with its own 4 regions. **Measured, not fixed.** Pass 79 appended to the canonical block only. ⚠️ **Pass 78 warned the duplicate's line number drifts; it was at 14767 before this pass. Anchor by content, never by line number** |
+| ⚠️ **Standing-instruction defect: `curl -sI` URL verification** | 🔴 **`curl -sI` on `github.com` returns 403 for EVERY path through this session's proxy, including an invented negative control.** It cannot distinguish live from dead and must not be reported as verification. **This pass verified liveness with `git ls-remote --exit-code <url> HEAD` (29/29 live, 3/3 controls dead), `raw.githubusercontent.com` fetches and `search/repositories`.** See `repos/trending.md` §9. **The fleet's instruction should be amended** |
+| **Region-block depth** | **Pass 79 used `###`**, matching the majority, passes 73–76 and pass 78. (Pass 77 used `####` and nested inside pass 76's block.) **Chosen deliberately, recorded again** |

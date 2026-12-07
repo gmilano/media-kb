@@ -1,13 +1,92 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-07 — pass 79: production health, safety & welfare, from script breakdown to the statutory report (**the role California legislated has ZERO repositories, `film production safety` returns FOUR on all of GitHub, and LATAM outproduces the English-speaking world nineteen to one**)
+
+**Censused in this KB *before* searching, word-boundaried and separator-insensitive, with register
+sections masked:** `set safety` **0** · `occupational safety` **0** · `health and safety` **0** ·
+`OSHA` **0** · `safety bulletin` **0** · `intimacy coordinator` **0** · `firearms on set` **0** ·
+`psychosocial risk` **0** · `NR-1` **0** · `working hours` **0** · `rest period` **0** ·
+`fatigue management` **0** · `Working Time Directive` **0** · `89/391` **0** · `HSE` **0** ·
+`toolbox talk` **0** · `method statement` **0** · `permit to work` **0** · `PPE` **0** ·
+`working at height` **0** · `pyrotechnics` **0** · `animal welfare` **0** · `safety culture` **0** ·
+`armourer` **0** · `RIDDOR` **0** · `VBG` **0** · `Serious Accidents Punishment` **0** ·
+`ISO 45003` **0** — **41 of 44 instruments at absolute zero.**
+
+**The three non-zeros, attributed before the plane was claimed** — because this fleet has twice
+declared a plane "already covered" on the strength of its own gap register, and once nearly skipped
+one on a vocabulary mismatch: `near miss` **3** is this KB's own metaphor for *rejected plane
+candidates*; `rigging` **15** is **3D character rigging** (`VAST-AI-Research/UniRig`), a different
+sense of the word entirely; `hazard` **16** is **emergency alerting** (CAP/IPAWS, pass 45) plus one
+remark about search results being "a safety hazard". **None is occupational safety.**
+
+⚠️ **And a rejected candidate worth recording, because the rejection was earned by attribution rather
+than by counting.** The **content-obligation plane** (local-content quotas, investment obligations,
+production-incentive claims) scored **ZERO on eleven instruments** — `local content quota`,
+`content quota`, `investment obligation`, `cultural test`, `production rebate`, `film incentive`,
+`Eurimages`, `CRTC`, `Bill C-11`, `Online Streaming Act`, `Cota de tela`. **It is nevertheless
+already covered**: `P16.2` is the AVMSD Article 13 catalogue-composition reporter, and a prior pass
+already censused `film tax credit` down to "seven repositories in total across all of GitHub".
+⇒ ***!!! **ELEVEN ZEROS DID NOT MEAN AN EMPTY PLANE. THEY MEANT I WAS SPELLING IT WRONG. A CENSUS
+PROVES A PLANE IS UNCOVERED ONLY WHEN THE NON-ZEROS ARE ATTRIBUTED *AND* THE ZEROS ARE CHECKED
+AGAINST THE KB'S OWN VOCABULARY FOR THE SAME IDEA.** !!!***
+
+### The domain tier — what exists
+
+**Eleven permissive rows published in `agents/top.md` Tier 1, and only two of them know what a film
+is.** The full film-specific licensed supply on this plane is
+[swapnilajagunde2005-rgb/set-safe](https://github.com/swapnilajagunde2005-rgb/set-safe) (MIT, 1,077 B,
+**0★**) and [Yaser-123/SceneGuard](https://github.com/Yaser-123/SceneGuard) (MIT, 1,072 B, 1★).
+Everything else adoptable is **generic industrial EHS**: `Open-Industry-System/OpenQMS` (MIT, 24★,
+FMEA + 8D/CAPA + SPC, pushed 2026-12-06), `SafetyMP/Autonomous-EHS-Management` (Apache-2.0, 9★),
+`coreaxiskkdutt/ehsbase` (MIT, 3★), `arshdwani/recordable` (MIT, 29 CFR 1904 inside Jira),
+`Ppoloju/SIH-SIF-Precursor-Detection` (MIT, SIF precursors from unsafe-act reports).
+
+| Query | Repos | What the number means |
+|---|---|---|
+| `safety advisor film` | **0** | **The role California created in statute.** No open implementation exists |
+| `ISO 45003 psychosocial` | **0** | The standard the UK Parliament named in a written question |
+| `EHS agent LLM` | **0** | The obvious product nobody has built |
+| `安全管理 撮影` / `労働安全衛生 システム` | **0** / **0** | Japanese, zero for the third consecutive plane in this fleet |
+| `film production safety` | **4** | On *all* of GitHub. One of the four is a **crop-health UAV** project |
+| `set safety film` | **2** | One is a **Fuji film-simulation recipe app** |
+| `stunt safety` | **4** | **All homonyms** — an AI-agent sandbox named *Stunt Double*, a motorcycle-wheelie dataset, a Docker guard from org `git-stunts` |
+| `production call sheet generator` | **5** | **5 of 5 have no licence file**, channel-controlled |
+| `riscos psicossociais` | **76** | **Nineteen times the English-language film result.** Brazil's duty landed 2026-05-26 and supply followed |
+
+🥇🥇 **The headline: in two unconnected jurisdictions the enforcement lever is the SUBSIDY, not the
+inspectorate.** California's **SB 132** attached the **safety advisor**, the **risk assessments** and
+the **final safety evaluation report** to the **Film & TV Tax Credit Program 4.0**. In Korea,
+reporting around **KOFIC** indicates safety management and emergency-response staffing moving into the
+**selection criteria for production support** (⚠️ secondary source citing 씨네21, **unconfirmed**).
+⇒ **A labour inspectorate arrives after the injury, once, and rarely. The film commission arrives
+before the money, every time, for every production. That turns the duty from a risk to be insured into
+a condition precedent to be evidenced — and conditions precedent get budget lines.**
+
+🔴🔴 **The licence finding is a form this fleet has never catalogued: the carve-out.**
+[leandropericles/hr-nr1-mental-health-agent](https://github.com/leandropericles/hr-nr1-mental-health-agent)
+— the **only** NR-1 psychosocial compliance agent in existence — ships a **byte-identical canonical
+MIT grant** (the diff against another MIT in this pass is the copyright holder's name and nothing
+else) and then, after the licence ends, one Portuguese sentence excluding **"a metodologia FAII"** —
+the compliance method itself — from the grant. **You may take the code; you may not use the method.**
+⇒ **Not an absent licence, not a pointer, not a modified grant, not a notice-only file, not
+source-available. The grant is clean and the defect is AFTER it.** `NOASSERTION` was right, for a
+reason the fleet had not seen.
+
+⚠️ **The correction this pass owes a client: AB 2321 is not a film statute.** Effective **2027-01-01**,
+24 days from now, it extends **Labor Code §6425** criminal liability to willful violations causing
+**serious injury** (corporate fines to **$1.5M**, **$2.5M/$3.5M** on repeats). An insurance brokerage
+presents it as a set-safety regime; the law-firm analyses describe a **general Cal/OSHA** change that
+catches productions as employers. The film-specific bill is **SB 831** (firearms/ammunition on
+motion-picture worksites) — **status unconfirmed here.**
 
 ## 2026-12-06 — pass 78: music performing-rights reporting, from cue sheet to CWR to distribution (**the whole permissive layer in the world is two copyright holders, and in May 2026 a collecting society bought the vendor layer outright**)
 
@@ -5393,4 +5472,3 @@ on 2026-11-21; licenses read from the LICENSE file wherever the API said `NOASSE
 
 ---
 *Pipeline automático — se actualiza cada hora.*
-

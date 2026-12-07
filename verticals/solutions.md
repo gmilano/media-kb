@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -4159,3 +4159,52 @@ The publisher/producer side of this plane has a permissive, maintained, end-to-e
 which is rarer in this KB than the star count suggests. The society side has **no open platform, a
 nine-month statutory clock, and an incumbent vendor layer that a PRO now owns.** The sellable position
 is **the client's own filing quality**, not a replacement for the society's system.
+
+## The production health, safety & welfare platform tier — added 2026-12-07 (pass 79)
+
+> **Read this first: there is no adoptable open platform for this plane, and the gap is not a missing
+> engine — it is a missing adapter.** Pass 78 could name one permissive end-to-end platform
+> (`django-music-publisher`) and say "adopt it". **Here the honest answer is: adopt a generic
+> industrial EHS platform and build the film layer yourself, because the film layer does not exist in
+> any licence, at any star count, in any language.**
+>
+> `film production safety` returns **four repositories on all of GitHub.** That is the whole supply.
+
+### What exists, by layer
+
+| Layer | Best open option | Licence | Stars | Adopt? |
+|---|---|---|---|---|
+| **EHS platform, redistributable** | [SafetyMP/Autonomous-EHS-Management](https://github.com/SafetyMP/Autonomous-EHS-Management) | **Apache-2.0** (10,831 B, verified by bytes) | 9★ / 6 forks | ✅ **Yes — this is the one** when the client must own and redistribute the code. Incidents, CAPA, audits; pushed 2026-11-29 |
+| **Corrective-action / risk method engine** | [Open-Industry-System/OpenQMS](https://github.com/Open-Industry-System/OpenQMS) | **MIT** (1,066 B) | **24★ / 11 forks** | ✅ Yes — **FMEA + 8D/CAPA + SPC**, the most maintained thing on the plane (2026-12-06) |
+| **Self-hostable EHS on a cheap stack** | [coreaxiskkdutt/ehsbase](https://github.com/coreaxiskkdutt/ehsbase) | **MIT** (1,071 B) | 3★ | ✅ Yes for a small production-services client — PHP, deployable anywhere |
+| **US recordkeeping (29 CFR 1904)** | [arshdwani/recordable](https://github.com/arshdwani/recordable) | **MIT** (1,067 B) | 0★ | ✅ Yes, with eyes open — tiny, but it is *in Jira*, where coordinators already live |
+| **Near-miss → SIF precursor analytics** | [Ppoloju/SIH-SIF-Precursor-Detection](https://github.com/Ppoloju/SIH-SIF-Precursor-Detection) | **MIT** (1,269 B, file named `License`) | 2★ | ✅ Yes — the only thing that makes an incident register pay for itself |
+| **Film-specific safety binder** | [swapnilajagunde2005-rgb/set-safe](https://github.com/swapnilajagunde2005-rgb/set-safe) | **MIT** (1,077 B, **21 `CR`**) | **0★** | ⚠️ **The only film-specific licensed option in the world, and it is one author at 0★.** Read it, do not stake a delivery on it |
+| **Script → schedule (where hazards get a date)** | [opengateapp/opengate](https://github.com/opengateapp/opengate) | **GPL-3.0** (35,149 B canonical) | 2★ | ⚠️ **Run alongside, never fork.** Copyleft, and the stripboard is the join key you want |
+| **Production planning, most-starred** | [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | **GPL-3.0**, valid — API `NOASSERTION` is a false alarm | **56★ / 12 forks** | ⚠️ Reference and arm's-length integration only — copyleft |
+| **MIT pre-production host for a safety module** | [kazim-45/openframe](https://github.com/kazim-45/openframe) | **MIT** (1,067 B) | 6★ | ✅ **Yes — the cheapest permissive place to put the film safety layer**, precisely because it has none |
+| **Brazilian NR-1 psychosocial agent** | [leandropericles/hr-nr1-mental-health-agent](https://github.com/leandropericles/hr-nr1-mental-health-agent) | 🔴 **MIT grant + method carve-out** | 1★ | ⛔ **No.** The code is MIT; the **"metodologia FAII"** it implements is explicitly excluded from the grant |
+| **Multilingual crew incident reporting** | [aikitpete/multilingual-ehs-reporting-llm](https://github.com/aikitpete/multilingual-ehs-reporting-llm) | ⛔ **PolyForm Strict 1.0.0** | 0★ | ⛔ **No — not open source.** No distribution, no modifications. Exactly the right idea, unusable |
+| **The call sheet** (the safety briefing's carrier) | [jjcxdev/callsheet](https://github.com/jjcxdev/callsheet) and four others | ⛔ **NONE — 5 of 5 unlicensed** | 0–1★ | ⛔ **No.** The most useful artefact on the plane and not one implementation can be redistributed |
+| **Brazilian NR corpus** | [rrsarq/normas-regulamentadoras-sst](https://github.com/rrsarq/normas-regulamentadoras-sst) | ⛔ **NONE** (channel control: `master/README.md` = 200) | **7★** | ⛔ Not as a dependency. **7★ is the highest engagement of any Brazilian row** — the demand signal is for the *regulations as data*, and nobody licensed them |
+
+### The licence shape of this layer — and it is a new shape for this KB
+
+**Six of the seven genuinely useful artefacts on this plane are blocked by a licence rather than by
+missing code.** Two copyleft (GPL-3.0 × 2), one PolyForm Strict, one MIT-with-carve-out, five
+unlicensed call-sheet generators, one unlicensed regulation corpus. **The permissive, adoptable set is
+entirely generic industrial EHS.**
+
+⇒ **The sellable position is not a platform. It is the adapter**: the mapping from a film production's
+own artefacts — script breakdown, stripboard, call sheet, shooting day — onto a generic EHS engine's
+hazard, assessment and corrective-action model. **That adapter is roughly a sprint of work, it is
+unblocked by any licence because you write it, and nothing like it exists in any region.**
+
+### The reading for an engagement
+
+**Adopt `Autonomous-EHS-Management` (Apache-2.0) or `OpenQMS` (MIT) as the engine; write the film
+adapter; keep `opengate` and `OpenShotDesigner` at arm's length for their stripboards.** Do not promise
+a client an off-the-shelf set-safety system — **there is one in the world, it is MIT, and it has zero
+stars.** The defensible claim is that Globant can produce the *named statutory artefact* — California's
+final safety evaluation report, the UK's recorded significant findings, Korea's 작업계획서, Brazil's
+PGR psychosocial inventory — from data the production is already generating.

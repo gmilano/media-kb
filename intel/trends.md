@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -8484,3 +8484,126 @@ addressable budget exists and is large, but it currently sits in labour and cons
 a software category any analyst counts.** **Tenth-plus consecutive confirmation of this KB's rule that
 a plane nobody sizes is a plane whose buyer has not yet been given a category — and the sizing gap is
 therefore a selling opportunity, not a disqualification.**
+
+## Pass 80 (2026-12-08) — advertising clearance & copy approval: **the first plane in this KB where the duty is adjudicated by a private gatekeeper instead of filed by the obligee, the first where two US states wrote the SAME rule INCOMPATIBLY, and the pass that closes the fleet's "MIT constant" question**
+
+### 1. 🥇🥇 A new structural variable: WHO ADJUDICATES, not how hard the duty is
+
+Every plane this KB has measured for 79 passes had the same shape: a duty-holder prepares an artefact
+and **files it** with a payer or a regulator. **This plane breaks that.** In the UK and France the
+advertiser submits to a **private body** — Clearcast, the ARPP — whose verdict decides whether the ad
+can air, and **neither body's authority rests on a statute**. The ARPP's mandatory avis for all TV and
+SMAd advertising rests on a **1990 convention with the CSA (now Arcom)**; the avis is formally
+**non-binding**, and it is **commercially absolute** because the *régies* will not accept a spot without
+the visa.
+
+⇒ **This retires a variable the fleet has been leaning on.** Passes 75–79 kept asking how *hard* the
+duty is (statutory? funded? fined?). Here the duty is **not statutory at all** and is **harder in
+practice than most statutes in this KB**, because refusal removes access to the inventory. **The
+predictive variable is not the duty's force; it is who holds the interface, and whether they can refuse
+distribution.**
+
+### 2. 🔴🔴 TWO US STATES, ONE CONCEPT, TWO INCOMPATIBLE RULES — and the conflict is engineerable
+
+New York and California both regulate the **"synthetic performer"** in advertising. They do not agree,
+and the disagreement is not cosmetic:
+
+| | New York **GBL § 396-b** | California **B&P § 17610** (SB 1050) |
+|---|---|---|
+| Signed / effective | 11 Dec 2025 / **9 Jun 2026** (first in the US) | 16 Sep 2026 / **1 Jan 2027** |
+| Audio advertisements | **EXCLUDED** | **INCLUDED** — synthetic voices are in scope |
+| Disclosure wording | **Not defined.** No language, placement or format prescribed; "conspicuously" undefined | **Prescribed**: "this performance features a synthetic performer" **or** "no human performer is depicted" (or substantially similar) |
+| Translation carve-out | AI used **solely** for language translation of a human performer is exempt | Not characterised in the sources I read |
+| Enforcement | Civil penalty **$1,000**, then **$5,000** per subsequent violation | Treated as a **§17500** false-advertising violation, enforceable under the **UCL** |
+
+⇒ **A US national campaign must satisfy the UNION: carry California's prescribed string (which also
+discharges New York's undefined "conspicuous"), and extend it to audio (which only California requires).**
+🟢 **That is the most directly engineerable finding of the pass:** one of the two obligations is a
+**literal string that can be unit-tested**, and the other is a **medium flag**. No research is needed —
+only a rule table and a test. **And neither statute has a single open-source implementation.**
+🔵 **A reconciliation worth holding onto:** New York's translation carve-out means **AI dubbing of a real
+human performer does not trigger NY disclosure** — which connects this plane directly to the
+localization plane (pass 14) and is the one place the two intersect.
+
+### 3. 🟢🟢 THE FLEET'S "MIT CONSTANT" QUESTION IS CLOSED — with the function, not an opinion
+
+Pass 79 recorded three KBs quoting three different MIT byte counts, all correct, cause unpublished.
+**Measured here:** four MIT licences at **1,064 / 1,064 / 1,085 / 1,108 raw bytes**, four independent
+copyright holders, **all collapse to 1,032 B and md5 `745e05f91f85…`** under: *strip lines matching
+`^\s*[Cc]opyright`, collapse whitespace runs to one space, trim, hash.* The whole variance is the
+copyright line. **And the test found a divergence a byte count would have hidden:**
+`contentauth/c2pa-rs`'s `LICENSE-MIT` normalises to **1,078 B / `e6e6befc978e…`** — different text, and
+its raw 1,082 B sits unremarkably among the others. ⇒ **Licence identity is the normalised hash. A raw
+byte count is evidence, never an identity test.**
+
+### 4. 🔴 THE EU'S DUTY HAS TWO HALVES, OPEN SOURCE BUILT BOTH, AND NOBODY JOINED THEM
+
+`discloai/sdk` (MIT) implements Article 50's **visible** disclosures and, measured over its whole tree,
+contains **zero** marking code: `c2pa` 0, `watermark` 0, `steganog` 0, `exif` 0, `xmp` 0, `iptc` 0,
+`manifest` 0, `fingerprint` 0. `contentauth/c2pa-rs` (MIT OR Apache-2.0, 455★) implements the
+**machine-readable** mark of **Art 50(2)** — and of **China's "implicit label"**. **`c2pa advertising`
+returns 0 repositories on all of GitHub.** 🟢 The author of the SDK states the omission as a position,
+not an oversight: *"machine-readable marks alone don't satisfy the visible-label duty … the audit trail
+is the product; the badge is table stakes."* ⇒ **Both halves are permissive, both live, and this KB has
+owned both for weeks without connecting them.** `Pattern 220`.
+
+### 5. 🔵 THREE DATED OBLIGATIONS LAND INSIDE A 30-DAY WINDOW AROUND THIS PASS
+
+This is the tightest cluster of live deadlines this KB has recorded, and it is **why this plane is worth
+selling this month rather than next quarter**:
+
+| Date | Instrument | Status relative to 2026-12-08 |
+|---|---|---|
+| **2 Dec 2026** | EU AI Act **Art 50(2)** machine-readable marking — grace period for systems placed on the market before 2 Aug 2026 | **EXPIRED 6 days ago.** The marking duty now applies to everything. |
+| **~29 Dec 2026** | **ASCI** synthetic-content labelling guidelines (published 29 Sep 2026, effective three months later) | **~21 days out** |
+| **1 Jan 2027** | California **SB 1050 / B&P § 17610** | **~24 days out** |
+
+⚠️ **The ASCI date is my arithmetic** from "three months from the date of publication" and is **not a
+date I read in the guidelines**. Treat it as approximate.
+
+### 6. ★★ BRAZIL DECLINED THE DUTY EVERY OTHER REGION IMPOSED — and that is the finding, not an absence
+
+CONAR's Influencer Guide (approved 11 May 2026, effective 1 Jun 2026) extends the principles of
+advertising identification, transparency and veracity to content produced or modified with AI, and
+**expressly does not create a duty to disclose that AI was used.** Every other region in this table
+moved the other way: the EU, China and India all imposed labelling; two US states legislated it.
+⇒ **Brazil is the one measured counter-case, and it is a deliberate choice by the self-regulator, not a
+gap in the law.** 🔴 **Commercial consequence: an AI-labelling product does not sell in Brazil on
+compliance grounds.** What sells there is the **misleadingness** test, which CONAR does enforce, and
+which is a harder problem than a label. 🔵 A secondary source cites **Lei 15.325/2026** as reinforcing a
+duty to signal advertising; **no other source corroborated it and I mark it NOT CITABLE.**
+
+### 7. ★★ CHINA'S DUTY IS EXECUTED BY THE PLATFORM, AND ITS ONLY IMPLEMENTATION CARRIES NO LICENCE
+
+The CAC measures require **two** labels at once — an **explicit perceivable** one and an **implicit** one
+**in the file's metadata** — and **platforms verify the metadata on upload**, classifying content as
+generated / possibly generated / suspected generated. Live-commerce measures in force since
+**1 Feb 2026** require streams using AI-generated presenters to disclose **continuously**, not once.
+Enforcement is real: in April 2026 the CAC directed action against the Jianying and Maoxiang apps and
+the Jimeng AI site over labelling, and a Beijing case fined **RMB 200,000** under the Advertising Law
+for an AI imitation of a well-known TV host making cure claims.
+🟢 **And the only implementation of this gate anywhere is `augusding/ad-review-agent` — 2.3 MB, 105
+files, `广告法` ×30, `违禁词` ×31, with a `qualification_checker` for 药品/医疗器械 — which has NO
+LICENCE FILE.** ⇒ **The most complete artefact on the plane is legally unusable and recoverable by a
+single email.** 🔴 **Sources conflict on whether the labelling measures took effect 1 Sep 2025 or
+1 Sep 2026; most say 2025. I did not resolve it and it is NOT CITABLE until the CAC text is read.**
+
+### 8. ⚠️ A CORRECTION TO MY OWN METHOD, CAUGHT BEFORE IT WAS PUBLISHED
+
+I nearly wrote that `discloai/sdk` claims 24 EU languages and ships 2. **False.** My grep searched for
+quoted locale codes in source; the locales are **24 JSON files** in `src/i18n/`, with real translations
+(`de.json`: *"Sie sprechen mit einem KI-Assistenten."*). ⇒ **Enumerate the FILES of the directory that
+would hold a capability before declaring the capability absent.** Pass 79's sibling defect was a *case*
+assumption (`License` ≠ `LICENSE`); this is a **storage-form** assumption, and it is harder to see
+because the grep succeeds and returns a plausible number.
+
+### 9. ⛔ THE SIZING, AND WHY THE HONEST ANSWER IS A PROXY
+
+**No figure exists for advertising-clearance software.** The closest defensible proxy is **marketing
+compliance software at ≈ USD 1.49 B (2026), to ≈ USD 3.55 B by 2033** (Coherent), against **USD 1.33 B
+(2025) → 4.72 B (2035)** (Spherical) — and notably its **largest functionality segment is "Marketing
+Content Review & Approval"**, which *is* this plane. Ad verification is adjacent at **≈ USD 1.75 B
+(2025) → 3.71 B (2034)**. ⚠️ **All from low-tier research firms**, and the broad compliance-software
+category they sit inside is quoted at **USD 39.3 B / 40.82 B / 68.93 B for 2026** by three firms — a
+**75% spread**, which is the measure of how little any of it should be trusted. **Use the range, never a
+point.**

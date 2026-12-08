@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2596,6 +2596,49 @@ advisor**: the statute requires a person, and the credit depends on that person'
 subsidies and provincial OHS regimes — the exact combination that produced the California mechanism —
 and **that is the highest-value unmeasured question in this region.** Mexico's **NOM-035**
 (psychosocial factors at work) is the obvious analogue to Brazil's NR-1 and **was not searched**.
+
+#### Pass 80 (2026-12-08) — advertising clearance & AI-disclosure in North America: **two states wrote the same rule incompatibly, one of them prescribes the literal string, and neither has a single open-source implementation**
+
+**The opportunity is a rule table and a unit test, not a research project.** New York's
+**GBL § 396-b** (S.8420-A/A.8887-B, signed 11 Dec 2025, effective **9 Jun 2026**) was the first US
+synthetic-performer disclosure law; California's **B&P § 17610** (SB 1050, ch. 246 Stats. 2026, signed
+16 Sep 2026) takes effect **1 Jan 2027 — ~24 days after this pass**. They conflict in two ways that
+decide an implementation:
+
+- **Audio:** New York **excludes** audio advertisements. California **includes** synthetic voices.
+- **Wording:** New York does **not** define "conspicuously" and prescribes no language, placement or
+  format. California prescribes **"this performance features a synthetic performer"** or **"no human
+  performer is depicted"** (or substantially similar).
+
+⇒ **A national campaign must carry the California string and extend it to audio.** One obligation is a
+**literal string that can be asserted in a test**; the other is a **medium flag**. New York's carve-out
+for AI used *solely* to translate a human performer is the one point where this plane touches the
+localization plane (pass 14).
+
+**Federal layer: liability, not labelling.** The FTC has **not** adopted any rule requiring disclosure
+merely because generative AI was used; it applies existing **substantiation** doctrine — objective
+claims need a reasonable basis when made — and continued enforcing it through 2026 (a **$48.6 M**
+settlement with Growth Cave over AI-automation claims). A July 2026 FTC proposed policy statement on
+applying Section 5 to AI systems, under EO 14365, was reported but **I could not confirm its contents**.
+
+**Supply: zero.** No repository implements either statute. `advertising clearance` → **3** repos, all
+0★; `ad substantiation` → **2**, and the top-ranked one has **zero git refs** despite the API reporting
+MIT and a 2026 push. The only permissive pieces that touch the region's problem are
+[discloai/sdk](https://github.com/discloai/sdk) (MIT — but EU-shaped, 24 EU locales, no US rule table)
+and [mau-vera/built-with-ai-badges](https://github.com/mau-vera/built-with-ai-badges) (CC0-1.0), useful
+precisely because **New York prescribes no format**.
+
+**Globant's opening.** Build the **union matrix** (`Pattern 222`): no gatekeeper will, because no
+gatekeeper has cross-jurisdictional authority. Pair it with the evidence layer, which is where the
+defensible, retained value sits — an advertiser facing a §17500/UCL claim needs to show *why* an asset
+carried or omitted a disclosure.
+
+⚠️ **Gaps I measured and did not close:** **network Standards & Practices** — the private gate every US
+broadcast ad actually passes — returned **nothing** across two searches, so I do not know how the US
+incumbent gate operates or who tools it; **Canada and Mexico were not searched**; and the New York and
+California texts are cited from **law-firm secondary sources only**. One source renders California's
+term as "synthetic **digital** performer" against "synthetic performer" elsewhere — **the statutory
+wording must be read before it is shipped as a string literal.**
 
 ### EMEA
 
@@ -5496,6 +5539,61 @@ deliverable is **the record, with its evidence trail, generated from the breakdo
 and because the taxonomy is Crown-published guidance rather than a paid standard, **this is the one
 region where the classification layer carries no licence cost.**
 
+#### Pass 80 (2026-12-08) — advertising clearance in EMEA: **the duty is enforced by a PRIVATE GATEKEEPER on a 1990 convention, not a statute — and in September 2026 that gatekeeper started selling the AI tool**
+
+**This is the region that defines the plane, and its architecture is the finding.** In the UK and France
+an advertisement is cleared by a **private body**, and in neither country does that body's authority
+rest on a statute:
+
+- **UK — Clearcast**, a company owned by the major broadcasters, pre-clears broadcast copy against the
+  **CAP/BCAP** codes; the **ASA** adjudicates afterwards and **is scaling AI-assisted monitoring to find
+  non-compliant ads without waiting for a complaint**.
+- **France — the ARPP** issues an *avis préalable* that is **mandatory for all TV advertising and for
+  SMAd**, resting on a **1990 convention with the CSA (now Arcom)**. Verdicts are `favorable`,
+  `à modifier` or `à ne pas diffuser`, in **24–72 h**, on `arpp.tv` with `express` and `premium` tiers.
+  The avis is formally **non-binding** — and commercially absolute, because the **régies will not accept
+  a spot without the visa**. For non-TV media the avis is **not** mandatory; the ARPP sells advice.
+
+🔴 **The commercial fact that must reach a client before any proposal: in September 2026 Clearcast
+launched `iClear`, an AI tool co-created with Northell that assesses scripts and assets against the CAP
+Code, plus `allClear`, a human review service.** The body whose approval is the product now sells the
+pre-assessment. **This is the second time in three passes that this KB has measured an institution
+integrating forward into the tooling of its own duty** — pass 78 found a collecting society *buying* the
+vendor layer; pass 80 finds a clearance body *building* it.
+
+**The statutory layer sits beside, not instead.** EU **AI Act Article 50** has applied since
+**2 Aug 2026**, and the grace period for **Art 50(2)** machine-readable marking of systems placed on the
+market before that date **expired 2 December 2026 — six days before this pass**. The Commission issued
+interpretive guidelines (20 Jul 2026) and a **Code of Practice on Transparency of AI-generated Content**;
+sources disagree on the Code's publication date, so check the Commission's own page. The ASA's AI
+guidance (27 Aug 2026) **added no new CAP rules** and restates that existing rules apply and that
+**using automated tools does not shift responsibility from the advertiser**.
+
+**Supply, and the region's real asset.** [discloai/sdk](https://github.com/discloai/sdk) (**MIT**) is the
+only permissive Article 50 implementation on earth: four disclosure renderers, **24 genuine EU locale
+files**, an append-only no-PII audit log and a DPO-ready PDF. It **does not** implement Art 50(2) —
+measured zero for `c2pa`/`watermark`/`exif`/`xmp`/`manifest` across its whole tree — which makes the join
+with `contentauth/c2pa-rs` (`Pattern 220`) the region's clearest build. The UK's only encoded artefact is
+a **hold-time formula** in an unlicensed 9.8 KB Streamlit app
+([luke2578/clearcast-disclaimer-calculator](https://github.com/luke2578/clearcast-disclaimer-calculator)):
+`hold_s = tokens × 0.2 + (3.0 if tokens ≥ 10 else 2.0)`. **No machine-readable form of the CAP, BCAP or
+ARPP rules exists.**
+
+**Russia is this region's deepest implementation**, and it is copyleft:
+[ekaterina-ya/lastminute_legal](https://github.com/ekaterina-ya/lastminute_legal) (**AGPL-3.0**, 16★, 4
+forks, pushed 2026-11-25), a Telegram bot reviewing ad creatives against Russian advertising legislation
+with Gemini 2.5 Pro and RAG. **Most-starred and most-forked piece on the entire plane — and unembeddable
+in a closed product.**
+
+**Globant's opening.** Sell the **pre-submission screen** that reduces paid resubmissions (`Pattern 221`)
+and state in writing that it is not a clearance. Sell the **Art 50(1)+(2) join**. Do **not** pitch
+"automated CAP Code clearance" against the body that decides.
+
+⚠️ **Gaps:** no primary text read (Article 50, the Code of Practice, the ARPP *règlement intérieur*, the
+CAP/BCAP codes); **Germany, Italy, Spain, the Nordics and the Gulf were not searched** in their own
+languages; and whether Clearcast requires an on-screen AI declaration in supers is **disputed between
+sources and unresolved** — its submission forms sit behind a login. **NOT CITABLE** either way.
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8298,6 +8396,59 @@ and the Australian "positive duty" are an obvious analogue and were not reached*
 Taiwan, Hong Kong and Singapore. **Australia is the single most valuable unmeasured jurisdiction in
 this region**, because it pairs a large production-incentive regime with strict WHS law, the same
 combination that produced the California mechanism.
+
+#### Pass 80 (2026-12-08) — advertising clearance in APAC: **the duty is executed by the PLATFORM at upload, India's deadline lands ~21 days after this pass, and the only implementation of the region's gate carries no licence**
+
+**China — the duty is dual, and the inspector is the platform.** The CAC's labelling measures require
+**two** labels simultaneously: an **explicit, perceivable** one and an **implicit** one written into the
+**file's metadata**, with **platforms verifying the metadata on upload** and classifying content as
+generated / possibly generated / suspected generated. A June 2026 SAMR-led opinion is reported to
+require advertising content produced with generative AI to be clearly marked. **Live-commerce measures
+in force since 1 Feb 2026** require streams using AI-generated presenters to disclose **continuously**,
+not once — which puts the label in the compositor's persistent overlay, not a pre-roll.
+
+**Enforcement is not theoretical.** In April 2026 the CAC directed local authorities to act against the
+**Jianying** and **Maoxiang** apps and the **Jimeng AI** site for failing to implement labelling; a
+Beijing case fined **RMB 200,000 (≈ USD 30,000)** under the **Advertising Law** for an AI imitation of a
+well-known television host making cure claims for fish-oil sweets.
+
+🟢 **And the region holds the deepest artefact on the plane, which is unusable as found.**
+[augusding/ad-review-agent](https://github.com/augusding/ad-review-agent) — 2.3 MB, 105 files, real
+`src/`, `广告法` ×30, `违禁词` ×31, `药品`/`医疗器械` ×3 — ships `text_violation`, `image_content`,
+`landing_page`, **`qualification`**, `platform_rule`, `consistency` and `format` checkers plus
+`AliyunGreenChecker` and `AudioChecker`. **It has NO LICENCE FILE** (confirmed by `find` over the tree,
+not by the API). ⇒ **The only implementation of the Chinese advertising gate in open source is legally
+unusable and recoverable by one email.** Its `qualification_checker` also supplied a fact my web
+research could not: the gate turns partly on whether the **advertiser holds the category
+qualification**, not only on the creative.
+
+**India — a live deadline.** ASCI published *Guidelines for Responsible Labelling of Synthetically
+Generated Content in Advertising* on **29 Sep 2026**, effective **three months from publication
+(≈ 29 Dec 2026, ~21 days after this pass — my arithmetic, not a date I read)**. The framework is
+**risk-tiered**: high-risk uses (deepfakes, fabricated endorsements) are **prohibited and a label does
+not cure them**; medium-risk (e.g. virtual influencers) require a clear, prominent label; low-risk edits
+need none. **Scope is audio, image and video — not text**, so AI-written copy generally needs no label.
+Consent is required for a person's likeness, and ASCI's CEO has stated that **an AI label may not make
+an otherwise misleading ad acceptable**. The guidelines are aligned to the **IT (Intermediary Guidelines
+and Digital Media Ethics Code) Amendment Rules, 2026**, notified 10 Feb 2026.
+🔴 **`ASCI advertising` returns 0 repositories on all of GitHub.**
+
+**Regional context.** APAC is reported to be adopting generative AI in media faster than any region
+except North America, against a genuinely divergent legal map: a Latham & Watkins alert (Sep 2026)
+groups the region into binding risk-based frameworks (**South Korea, Vietnam**), targeted rules
+(**China**) and a third, lighter approach — and notes a significant acceleration of AI regulation across
+the region in the preceding 12 months.
+
+**Globant's opening.** `Pattern 223` — the dual-label delivery pipeline, with `c2patool` writing the
+implicit label the platform reads, and the Chinese screening logic **reimplemented from
+`ad-review-agent` as a specification** (or unlocked by asking the author). India is the nearest-dated
+engagement on this plane in any region.
+
+⚠️ **Gaps:** **sources conflict on whether the CAC measures began 1 Sep 2025 or 1 Sep 2026** (most say
+2025) and **I did not resolve it — NOT CITABLE**; I found **no account of pre-examination (事前审查) of
+ads in regulated categories** in any secondary source; the ASCI PDF and the CAC text were **not opened**;
+and **Japan (JARO), South Korea and Australia (ACMA/AANA) were not searched** on this plane, in any
+language.
 
 ### LATAM
 
@@ -11189,6 +11340,55 @@ Nordic Semiconductor's `nRF` tooling, New Relic's `nr1` CLI, battery-degradation
 have **no measured framework** on this plane. The Spanish-language query `seguridad laboral riesgos`
 returned **6 repositories, none on-plane and none licensed** (an Ecuadorian citizen-security survey, a
 workplace-risk ML model, a training site). **Brazil is not LATAM, and this block is, for now, Brazil.**
+
+#### Pass 80 (2026-12-08) — advertising clearance in LATAM: **Brazil is the one region on earth that DECLINED the AI-labelling duty, and that is a measured decision rather than a gap**
+
+**The finding inverts the pitch.** CONAR's new *Guia de Marketing e Publicidade por Influenciadores
+Digitais* — approved **11 May 2026**, in force **1 Jun 2026** — extends the principles of advertising
+identification, transparency and veracity to content **produced or modified with AI**, and **expressly
+declines to create a duty to disclose that AI was used**. Every other region measured this pass moved the
+other way: the EU, China and India imposed labelling and two US states legislated it.
+
+⇒ 🔴 **An AI-labelling product has no compliance hook in Brazil.** What CONAR *does* enforce is
+**misleadingness**, and its leadership has signalled it will require transparency where AI use could
+mislead — specifically naming **synthetic voices of real people** and **avatars**. That is a harder
+problem than a label and it has **no prescribed artefact**, so `Pattern 224` drops the label gate and
+keeps the claim gate, anchoring likeness cases on **consent and the digital-replica ledger**
+(`Pattern 4`) rather than on a disclosure. The guide also confirms that the whole chain — influencer,
+advertiser, agency — remains responsible for the result.
+
+**Chile is the region's only body to put AI in its code.** **Article 34 of the CChEP** addresses
+transparency about AI use, respect for intellectual property and rigorous verification of content, and
+Chilean commentary argues self-regulation must adapt urgently rather than wait for legislation. Chile is
+also the region's technical leader through **Latam-GPT**, an open-source model trained on regional data.
+
+**The regulatory backdrop is dense but not advertising-specific.** An August 2026 study counts **716 AI
+regulatory instruments across 23 countries and territories** in the region; no Latin American country
+yet has a mature, harmonised AI regime across sectors. Peru published the regulation implementing its AI
+law (Sep 2025); Uruguay was the first in the region to sign the Council of Europe's AI framework
+convention (2025); a Chilean bill is before Congress. Digital-rights observers warn of pressure to
+preserve the status quo of self-regulation.
+
+**Supply: zero, and this time the zero is regional and absolute.** No repository on GitHub implements
+CONAR's guide, the CChEP, or any Latin American advertising code. The region's AI-in-media capacity is
+real but sits in **newsroom** practice, not in the clearance gate: **ADEPA** (Argentina) has produced a
+guide for media using AI, **FLIP** (Colombia) studies adoption, **El Comercio** (Peru) published a
+~10-page AI guide in early 2026, and a **SiPreBA / Heinrich Böll** report (May 2026) proposes regulating
+AI in media.
+
+**Globant's opening.** Sell **misleadingness and consent**, not labels, and sell the **union matrix**
+(`Pattern 222`) to regional advertisers running campaigns into the US and EU — where the duty **does**
+exist and where their Brazilian creative will not comply.
+
+⚠️ **Gaps, declared rather than passed over.** **This LATAM reading was done in Portuguese AND Spanish**
+(the Spanish pass that passes 22–25 made mandatory was run) — and it still came back thin on the gate.
+**CONARP (Argentina) returned nothing on AI in advertising**; **CONAR México returned nothing**;
+**CONAR Chile's treatment beyond Article 34 was not found**; Colombia, Peru and Uruguay were not censused
+on this plane. 🔴 **A nomenclature trap that will cost the next pass: `CONAR` is the name of the
+Brazilian, Chilean AND Mexican bodies, while Argentina's is `CONARP`. A single search for "CONAR"
+conflates four countries and will read one country's rule as the region's.** 🔵 **`Lei 15.325/2026` is
+cited by one secondary source as reinforcing a duty to signal advertising; no other source corroborated
+it — NOT CITABLE.**
 
 ## Globant positioning
 
@@ -15884,3 +16084,55 @@ overstate the film slice by an unknown factor.**
 | **Structural defect in this file, re-confirmed** | `## Opportunities by region` still appears **twice** — the canonical block (4 regions, where passes 75–79 append) and a historical duplicate with its own 4 regions. **Measured, not fixed.** Pass 79 appended to the canonical block only. ⚠️ **Pass 78 warned the duplicate's line number drifts; it was at 14767 before this pass. Anchor by content, never by line number** |
 | ⚠️ **Standing-instruction defect: `curl -sI` URL verification** | 🔴 **`curl -sI` on `github.com` returns 403 for EVERY path through this session's proxy, including an invented negative control.** It cannot distinguish live from dead and must not be reported as verification. **This pass verified liveness with `git ls-remote --exit-code <url> HEAD` (29/29 live, 3/3 controls dead), `raw.githubusercontent.com` fetches and `search/repositories`.** See `repos/trending.md` §9. **The fleet's instruction should be amended** |
 | **Region-block depth** | **Pass 79 used `###`**, matching the majority, passes 73–76 and pass 78. (Pass 77 used `####` and nested inside pass 76's block.) **Chosen deliberately, recorded again** |
+
+## Market size — pass 80 addendum (2026-12-08): advertising clearance is **not sized anywhere, and the honest answer is a named proxy with its spread shown**
+
+No published figure exists for advertising-clearance or ad-copy-approval software. Three searches
+returned general compliance-software reports and two narrower marketing-compliance reports. **Use the
+proxy, show the spread, and never quote a point.**
+
+| Category | Figure | Source tier | Why it is or is not usable here |
+|---|---|---|---|
+| **Marketing compliance software** | **≈ USD 1.49 B (2026) → 3.55 B (2033)** | Coherent Market Insights (low tier) | **Closest defensible proxy.** Its **largest functionality segment is "Marketing Content Review & Approval"** — which *is* this plane. |
+| Marketing compliance software | USD 1.33 B (2025) → 4.72 B (2035) | Spherical Insights (low tier) | Independent of the above and **broadly consistent** at the near end, which is the only reason to use either. |
+| Ad verification software | ≈ USD 1.75 B (2025) → 3.71 B (2034), 8.7% CAGR | Growth Market Reports (low tier) | **Adjacent, not this plane** — verification is post-serve measurement, not pre-air approval. |
+| Compliance software, all industries | USD **39.3 B** / **40.82 B** / **68.93 B** for 2026 | Grand View / Mordor / Business Research Insights | **A 75% spread between three firms for the same year and category.** Quoted here only as the measure of how little the tier should be trusted. |
+
+**What can be stood behind without a market figure.** The spend on this plane is **real and
+non-discretionary** — an ad that fails clearance does not air, and in France a refused avis means the
+*régies* reject the spot outright — but it currently sits in **agency hours, legal review and clearance
+submission fees**, not in a software line an analyst counts. **Clearcast's launch of `iClear` in
+September 2026 is the first evidence of that budget converting into software**, and it is the incumbent
+authority doing the converting, which is the thing to watch rather than any forecast above.
+
+### 📋 Gap register — pass 80
+
+Stated as gaps so that the next pass can see the shape of what was not done, rather than mistaking
+silence for coverage.
+
+- **No primary normative text was opened.** Article 50, the EU Code of Practice on Transparency of
+  AI-generated Content, the CAC labelling measures, the ASCI guidelines PDF, CA SB 1050 / B&P § 17610,
+  NY GBL § 396-b, the ARPP *règlement intérieur*, the CAP/BCAP codes and the CONAR guide are **all**
+  cited from law-firm and trade secondary sources. **Fifth consecutive fleet pass declaring this.** On
+  this plane it bites hardest on **dates** and on **the exact California string**, which `Pattern 222`
+  ships as a literal.
+- **Network Standards & Practices — the private gate every US broadcast ad passes — returned nothing**
+  across two searches. The US incumbent gate is **unmeasured**, which is incoherent with having measured
+  the UK and French ones, and it is the first thing to fix.
+- **Canada and Mexico were not searched at all** on this plane.
+- **CONARP (Argentina)** and **CONAR México** returned nothing on AI in advertising; **CONAR Chile**
+  beyond CChEP Art. 34 was not found.
+- **Japan (JARO), South Korea and Australia (AANA/ACMA)** were not searched, in any language.
+- **Germany, Italy, Spain, the Nordics and the Gulf** were not searched in their own languages.
+- **NOT CITABLE, explicitly:** whether Clearcast requires an on-screen AI declaration in supers
+  (sources conflict, forms behind a login); whether the CAC measures began **1 Sep 2025 or 1 Sep 2026**
+  (most say 2025, unresolved); **Lei 15.325/2026** (single source); the July 2026 FTC Section 5 policy
+  statement's contents; a reported "double disclosure" FTC rule (contradicted by better sources);
+  **New York's AI disclosure law described by one blog as a separate January-2026 statute** — this
+  appears to be a garbled reference to GBL § 396-b and should not be treated as a second law.
+- **My ASCI effective date (~29 Dec 2026) is arithmetic**, not a date read in the guidelines.
+- **`mitmelon/cineclear-ai` was not read**, only its metadata; it is listed on that basis alone.
+- **The cause of the two zero-ref repositories is unknown** and I declined to guess.
+- **Retention and ownership of a signed clearance audit trail after an engagement remains untouched** —
+  the same gap the `financial` and `healthcare` KBs have each declared open. On this plane it is
+  sharper, because the `discloai` author argues the audit trail **is** the product.

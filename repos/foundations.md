@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7727,3 +7727,57 @@ sha256 values, and all nine at exactly 162 normalised words.** The two hash fami
   instrument, so the instrument is unclaimed in the one region that legally requires the outcome.**
 - **No licence on the call sheet.** All five open call-sheet generators are unlicensed. The document
   that reaches every crew member daily cannot be redistributed by anyone.
+
+## Pass 80 (2026-12-08) — the standards and duty substrate under advertising clearance: **the artefact is named and sometimes word-for-word prescribed in statute, the substrate is a web component and a metadata manifest, and the two halves of the EU duty live in two repositories that have never been joined**
+
+> Companion to the agent tier in `agents/top.md` pass 80. This section records the **instruments** an
+> ad's paperwork must speak, and the permissive code that can speak them.
+
+### The duty and standards layer — what a cleared advertisement must satisfy
+
+**Read the architecture before the rules: on this plane the enforcement mechanism differs by region more
+than the rule does.** Four distinct architectures, measured:
+
+| Region | Instrument | Who adjudicates | Architecture — and this is the variable that matters |
+|---|---|---|---|
+| EMEA (EU) | **AI Act Article 50** — in force **2 Aug 2026**; Art 50(2) machine-readable marking grace for systems on the market before that date **expired 2 Dec 2026** | National authorities | **Statutory**, horizontal, applies to the AI system's provider/deployer regardless of medium |
+| EMEA (UK) | **CAP / BCAP Codes**; **Clearcast** pre-clearance for broadcast; **ASA** adjudication after | **Clearcast** (private company owned by broadcasters), then ASA | **Private gatekeeper.** No statute compels clearance; broadcasters refuse uncleared copy |
+| EMEA (FR) | **ARPP** *avis préalable* — **mandatory for all TV advertising and SMAd**, resting on a **1990 convention with the CSA (now Arcom)**, not on a statute | **ARPP**; verdicts are `favorable` / `à modifier` / `à ne pas diffuser`, in **24–72 h** | **Contractual.** The avis is formally non-binding; the *régies* will not accept a spot without the visa, so refusal is commercially absolute |
+| APAC (CN) | **CAC labelling measures** (explicit perceivable label **and** implicit label in file metadata; platforms verify metadata on upload); live-commerce measures from **1 Feb 2026** require AI presenters to disclose **continuously** | CAC / SAMR, with platform-level enforcement | **Statutory + platform-executed.** The duty is partly discharged by the *platform* checking metadata |
+| APAC (IN) | **ASCI** *Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising*, published **29 Sep 2026**, **effective ~29 Dec 2026** | ASCI (self-regulatory), aligned to the **IT Amendment Rules 2026** (notified 10 Feb 2026) | **Self-regulatory, risk-tiered.** High-risk (deepfakes, fabricated endorsements) **prohibited — a label does not cure them** |
+| North America (NY) | **GBL § 396-b** (S.8420-A/A.8887-B), signed **11 Dec 2025**, effective **9 Jun 2026** | AG / civil penalties $1,000 then $5,000 | **Statutory, first in the US.** **Excludes audio ads**; excludes AI used *solely* for language translation of a human performer. **Does not define "conspicuously"** |
+| North America (CA) | **B&P § 17610** (SB 1050, ch. 246 Stats. 2026), signed **16 Sep 2026**, effective **1 Jan 2027** | §17500 false advertising + UCL | **Statutory, and it prescribes the STRING**: "this performance features a synthetic performer" or "no human performer is depicted". **Includes synthetic voices** |
+| LATAM (BR) | **CONAR** Influencer Guide, approved 11 May 2026, effective **1 Jun 2026** | CONAR (self-regulatory) | **Self-regulatory, and it DECLINED the labelling duty** — it extends identification/transparency/veracity to AI content while expressly **not** creating a duty to say AI was used |
+| LATAM (CL) | **CChEP Article 34** — transparency on AI use, IP respect, rigorous content verification | CONAR Chile / ICAS | **Self-regulatory, principle-level**, no prescribed artefact |
+
+### The permissive code substrate, ranked by what it unblocks
+
+| Substrate piece | Repo | Licence (normalised where MIT) | What duty it can actually discharge |
+|---|---|---|---|
+| Visible disclosure + proof it was shown | [discloai/sdk](https://github.com/discloai/sdk) | MIT (norm. 1,032 B / `745e05f91f85`) | **Art 50(1) and 50(4)** visible notices in 24 EU languages, plus the **evidence** layer a regulator asks for. Not 50(2). |
+| Machine-readable content marking | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 (norm. 1,078 B / `e6e6befc978e`) | **Art 50(2)** marking, and **China's "implicit label" in file metadata**. 455★, 172 refs. |
+| Mark signing at delivery | [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 OR MIT | Stamps the master on egress; the point where a platform's upload check reads metadata. |
+| Mark reading by an agent | [contentauth/c2pa-mcp](https://github.com/contentauth/c2pa-mcp) | Apache-2.0 | Lets a review agent ask what a delivered file claims. |
+| Badge markup, public domain | [mau-vera/built-with-ai-badges](https://github.com/mau-vera/built-with-ai-badges) | CC0-1.0 | Carries a disclosure where no format is prescribed — i.e. **New York**, which defines no wording. |
+
+### 🔴 The join that does not exist, and it is the pass's clearest build
+
+**EU Article 50 has two halves and open source has built them in two separate repositories that have
+never referenced each other.** `discloai/sdk` renders and evidences the *visible* label and contains
+**zero** bytes of marking (`c2pa` 0, `watermark` 0, `exif` 0, `xmp` 0, `manifest` 0, `fingerprint` 0,
+measured over the whole tree). `contentauth/c2pa-rs` does the *machine-readable* mark and knows nothing
+of advertising. **`c2pa advertising` returns 0 repositories on all of GitHub.** China's measures
+require **both** forms simultaneously. ⇒ `Pattern 220`.
+
+### ⚠️ What is NOT in the substrate, and must not be assumed into it
+
+- **No machine-readable form of the CAP/BCAP codes, the ARPP rules, or the ASCI guidelines exists.**
+  `CAP Code` and `BCAP` were **0 hits in this entire KB** before this pass, and there is no repository
+  publishing either as a rule set. The UK's only artefact in code is a **hold-time formula**.
+- **No open implementation of either US statute.** California prescribes a literal string and New York
+  prescribes nothing; **both are trivially encodable and neither is encoded.**
+- **I did not open a single primary normative text this pass.** Article 50's text, the CAC measures, the
+  ASCI PDF, SB 1050, GBL § 396-b, the ARPP *règlement intérieur* and the CONAR guide are all cited here
+  **from law-firm and trade secondary sources**. This is the fifth consecutive fleet pass to declare
+  that, and on this plane it bites hardest on the dates. **Do not invoice off this table; re-read the
+  instrument.**

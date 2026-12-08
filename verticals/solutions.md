@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -4208,3 +4208,59 @@ a client an off-the-shelf set-safety system — **there is one in the world, it 
 stars.** The defensible claim is that Globant can produce the *named statutory artefact* — California's
 final safety evaluation report, the UK's recorded significant findings, Korea's 작업계획서, Brazil's
 PGR psychosocial inventory — from data the production is already generating.
+
+## The advertising clearance & copy-approval platform tier — added 2026-12-08 (pass 80)
+
+> The platform question on this plane is unusual, so read the architecture before the table: **in two
+> EMEA countries the "platform" is not software a client buys — it is a private body a client submits
+> to.** Clearcast (UK) and the ARPP (France) are the systems of record for whether an ad may air, and
+> neither sells a licence. That changes what a vertical platform even means here.
+
+### What exists, by layer
+
+| Layer | System | Who runs it | Licence / access | What it is, and what it means for a build |
+|---|---|---|---|---|
+| Broadcast pre-clearance, UK | **Clearcast** | Private company owned by the major UK broadcasters | Proprietary; submission portal behind login | The system of record for UK TV copy. **In September 2026 it launched `iClear`, an AI tool co-created with Northell that assesses scripts and assets against the CAP Code, plus `allClear`, a human review service.** |
+| Broadcast pre-clearance, France | **ARPP** (`arpp.tv`) | Professional self-regulatory body | Proprietary; `express` and `premium` submission tiers | Mandatory avis before any TV/SMAd airing. 24–72 h. Verdict `favorable` / `à modifier` / `à ne pas diffuser`. |
+| Post-hoc adjudication, UK | **ASA** | Self-regulatory, statutory backstop via Ofcom/CMA | Public rulings | Publishes adjudications; **is scaling AI-assisted monitoring to find non-compliant ads without waiting for a complaint**. |
+| AI-label compliance, EU | **`discloai`** | Independent, open core | **MIT SDK** + hosted audit backend | The only permissive platform-shaped piece. SDK renders and logs; the **audit log and DPO report are the product**. |
+| Platform ad review | **TikTok / Meta / Google ad review** | The platforms | Proprietary, policy-only | A **third gate type**: neither state nor self-regulatory body, and the only one with an open-source helper (`marcelfelixbaur/online-ad-compliance`, MIT). |
+| Category qualification, China | **CAC / SAMR + platform metadata checks** | State, executed by platforms | Statutory | Platforms verify the implicit metadata label **on upload** — the gate is enforced inside the distribution platform, not at the advertiser. |
+
+### 🥇 The finding that should change how this tier is pitched
+
+**The gatekeeper became the vendor.** Clearcast — the body whose approval is the thing being sold — now
+ships `iClear`, its own AI pre-assessment against the CAP Code (September 2026).
+
+⇒ **This is the SECOND instance of this mechanism in this KB within three passes.** Pass 78 measured a
+collecting society **buying the vendor layer outright** on the music performing-rights plane. Pass 80
+measures a clearance body **building** it. Different plane, different region, different financing — same
+structural move: **the institution that owns the duty's interface integrates forward into the tooling.**
+
+🔴 **The commercial consequence is blunt and must be said to any client before a proposal:** on this
+plane the incumbent is not a software vendor to be displaced, it is **the authority whose verdict is the
+deliverable**, and it has already taken the obvious product. **A build that competes with `iClear` on
+"will this pass the CAP Code?" is competing with the body that decides.** What is *not* taken, and
+cannot be, is everything the gatekeeper has no authority over: the **cross-jurisdictional** question
+(Clearcast has no view on §17610 or the CAC), the **evidence/retention** question, and the
+**machine-readable mark**.
+
+### The licence shape of this layer
+
+Consistent with this file's standing law — **no permissively-licensed turnkey platform exists**, and
+here the reason is sharper than usual: the mature systems are not products at all but **adjudicating
+bodies**. The open layer is a **web component and an SDK**, one tier below platform. The deepest domain
+code on the plane (`augusding/ad-review-agent`, China) **carries no licence**, and the most-starred
+(`ekaterina-ya/lastminute_legal`, Russia) is **AGPL-3.0** — engines copyleft or unlicensed, glue MIT,
+**for the fourth consecutive measurement in this KB.**
+
+### The reading for an engagement
+
+1. **Do not sell "automated clearance" in the UK or France.** The verdict belongs to Clearcast/ARPP and
+   Clearcast now sells the pre-assessment. Sell the **pre-submission screen that reduces resubmissions**,
+   which `compose/patterns.md` P221 builds, and say plainly that it is not a clearance.
+2. **Sell the cross-jurisdiction matrix**, which no gatekeeper will ever build: one creative, N gates,
+   and the **union** of their constraints (`P222`).
+3. **Sell the evidence layer.** The `discloai` author's own framing — *"the audit trail is the product;
+   the badge is table stakes"* — is the correct read, and it is the same retention/ownership gap the
+   `financial` and `healthcare` KBs have both declared open.

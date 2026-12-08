@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -7414,3 +7414,70 @@ has a `.gitignore`; plenty have no README under the name you guessed.**
 | **Pyrotechnics / stunt** safety tooling | `pyrotechnics safety` → **1** (a Notion-template listing). `stunt safety` → **4, all homonyms**: an AI-agent sandbox called *Stunt Double*, a motorcycle-wheelie detection dataset, and a Docker policy guard from an org named `git-stunts`. |
 | A **permit-to-work** system | `permit to work` → **494 repositories and the plane's share is ~0.** The top hits are `permit.io`'s IAM CLI, a 5G trace dataset and a mining-platform terms-of-service dump. ⚠️ **A four-word English phrase is not a search; it is a homonym generator.** |
 | Any **Japanese** safety layer for production | `安全管理 撮影` → **0.** `労働安全衛生 システム` → **0.** |
+
+## Pass 80 (2026-12-08) — advertising clearance & copy approval: **the first plane in this KB where the duty is discharged by a PRIVATE GATEKEEPER rather than filed by the obligee — and the gatekeeper itself became the AI vendor in September 2026**
+
+> Plane: the compliance gate an advertisement must pass **before it airs or is published** — broadcast
+> pre-clearance, AI-disclosure labelling, claim substantiation and platform ad review.
+> Verified 2026-12-08. Existence by `git ls-remote -h` ref count with two bogus controls run
+> (both 0 refs); licences by **HTTP status** on `raw.githubusercontent.com` and by **reading the file**;
+> MIT identity by the normalised hash published in `repos/trending.md` pass 80, not by raw byte count.
+> **`curl -sI` on `github.com/<slug>` returned 403 for a live repo and a 0-ref repo alike and was not used.**
+
+### Tier 1 — Permissive, on-plane, and the realistic starting points
+
+| Piece, named by the gate it serves | Repo | Licence as measured (raw → normalised) | ★ | Forks | Last push | What its code does |
+|---|---|---|---|---|---|---|
+| EU AI Act Art 50 visible disclosure + audit evidence | [discloai/sdk](https://github.com/discloai/sdk) | MIT (1,064 B → canonical 1,032 B / `745e05f91f85`) | 3 | 0 | 2026-07-24 | `renderChatbotDisclosure`, `renderAIContentLabel`, `renderDeepfakeLabel`, `renderBiometricNotice`; 24 real EU locale files; append-only no-PII audit log; DPO PDF report. **Art 50(2) marking absent by design.** |
+| The Art 50(2) / China implicit-label half | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 (`LICENSE-MIT` norm. 1,078 B / `e6e6befc978e`) | 455 | — | live, 172 refs | Content Credentials in Rust. **Already in this KB since the provenance plane; never connected to advertising.** |
+| Credential signing in a delivery pipeline | [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 OR MIT | 174 | — | live, 53 refs | CLI that signs/verifies the machine-readable mark on a master. |
+| Platform ad-review gate + EU ad law | [marcelfelixbaur/online-ad-compliance](https://github.com/marcelfelixbaur/online-ad-compliance) | MIT (1,108 B → canonical) | 0 | 0 | 2026-11-01 | Claude skill for TikTok ads that pass TikTok ad review and EU advertising law, green claims included. **The only piece on the plane addressing a platform gate.** |
+| AI-disclosure badge markup | [mau-vera/built-with-ai-badges](https://github.com/mau-vera/built-with-ai-badges) | CC0-1.0 (7,048 B) | 1 | 0 | 2026-04-30 | Embeddable "nutrition label" badges. **The only zero-obligation grant on this plane.** |
+| Paid-ads skill set including a compliance skill | [elinking-111/codex-ads-skills](https://github.com/elinking-111/codex-ads-skills) | MIT (1,085 B → canonical) | 11 | 1 | 2026-07-16 | Codex skills across strategy, audit, reporting, tracking, compliance, creative, feeds. Breadth, not gate depth. |
+
+### Tier 2 — Real, on-plane, but **read this before you depend on it**
+
+| Piece | Repo | Licence as measured | ★ | Forks | Last push | The constraint, stated plainly |
+|---|---|---|---|---|---|---|
+| Russian ad-law creative review | [ekaterina-ya/lastminute_legal](https://github.com/ekaterina-ya/lastminute_legal) | AGPL-3.0 (34,523 B) | 16 | 4 | 2026-11-25 | **Most-starred and most-forked repo on the whole plane**, and AGPL — it cannot embed in a closed product. Telegram bot, Gemini 2.5 Pro + RAG over Russian advertising legislation. Use as an internal tool or rewrite. |
+| AI-use label, grade A–E (games) | [rustroadsstudio-coder/ai-disclosure-label](https://github.com/rustroadsstudio-coder/ai-disclosure-label) | **Commons Clause v1.0 + MIT** (2,002 B) — **NOT open source** | 1 | 0 | 2026-11-30 | The Commons Clause removes the right to **Sell**, and defines Sell to include *"fees for hosting or consulting/support services"*. **That is precisely a consultancy's business model.** Its own header says `License: MIT`; the API said `NOASSERTION` and **the API was right**. |
+
+### ⛔ The unlicensed layer — real code, and unusable as found
+
+These are not stubs. The first is the deepest implementation on the plane anywhere.
+
+| Piece | Repo | Licence | ★ | Last push | Why it matters, and what is missing |
+|---|---|---|---|---|---|
+| China's gate, implemented | [augusding/ad-review-agent](https://github.com/augusding/ad-review-agent) | **NO LICENCE FILE** (confirmed by `find` over the tree, not by API) | 5 | 2026-03-30 | 2.3 MB, 105 files, real `src/`. `广告法` ×30, `违禁词` ×31, `药品`/`医疗器械` ×3. Checkers: `text_violation`, `image_content`, `landing_page`, **`qualification`**, `platform_rule`, `consistency`, `format`; plus `AliyunGreenChecker`, `AudioChecker`, `ImageChecker`. **The only implementation of the Chinese advertising gate in open source.** Recoverable by asking the author. |
+| UK on-screen supers hold time | [luke2578/clearcast-disclaimer-calculator](https://github.com/luke2578/clearcast-disclaimer-calculator) | **NO LICENCE FILE** | 0 | 2026-01-07 | 9.8 KB Streamlit app, and it encodes a rule worth having: per its own "Clearcast & BCAP guidance" note, `duration = words × 0.2 + (3.0 if words ≥ 10 else 2.0)` seconds, counting unique text words plus number-words spelled via `num2words`, with brand-name exclusions. |
+| Film/TV/ad legal clearance | [mitmelon/cineclear-ai](https://github.com/mitmelon/cineclear-ai) | **NO LICENCE FILE** | 0 | 2026-09-09 | Trademarks, music, locations and copyright against live public registries. **Metadata only — I did not read its code and do not vouch for it.** |
+
+### 🧪 The `qualification_checker` finding — the code answered a question the press could not
+
+My web research **failed** to find any account of China's **pre-examination** (事前审查) of advertising
+in regulated categories; every secondary source covered only AI labelling. **The code supplied it.**
+`augusding/ad-review-agent` ships a `qualification_checker` alongside `药品` (drugs) and `医疗器械`
+(medical devices) handling — i.e. it checks that the **advertiser holds the category qualification**
+before the creative is cleared. ⇒ **On a plane whose duty is administrative, an implementation can be a
+better primary source than the trade press.** I state this as a measured property of that repository,
+**not** as a verified reading of the Advertising Law, which I did not open.
+
+### What does not exist, measured rather than assumed
+
+Every count below is `gh api search/repositories` total, run this pass:
+
+- `ASCI advertising` → **0 repositories on all of GitHub**
+- `broadcast advertising compliance` → **0**
+- `c2pa advertising` → **0** (the join that `Pattern 220` builds)
+- `advertising clearance` → **3**, all 0★, one of them a Hello-World
+- `ad substantiation` → **2**, and the top-ranked one has **zero git refs**
+- `advertising regulation rules engine` → **3**, all three homonyms (a GPL joke repo, a BSL marketing template)
+- `clearcast` → **72 results and every one is a homonym** — audio tools, a game, personal projects. **Nothing to do with the UK clearance body.** Ordering by stars puts the homonyms first.
+- **No repository implements** New York **GBL § 396-b**, California **B&P § 17610**, the **ARPP** avis
+  préalable, the **CAP/BCAP** codes as a rule set, or **ASCI**'s synthetic-content labelling guidelines.
+
+⇒ **The three jurisdictions that prescribe the artefact most precisely have produced zero
+implementations of it, while the two that prescribe least (China, Russia) produced the only two deep
+ones.** This is the fourth consecutive fleet pass to measure that an **administrative-form** duty does
+not call open supply into being — and the first to find the supply sitting in the *least* prescriptive
+jurisdictions instead.

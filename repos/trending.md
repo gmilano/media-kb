@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,90 @@ updated: 2026-12-07
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-08 — pass 80: **pass 79's "MIT constant" question is CLOSED — I publish the normalisation function and the resulting canonical hash, proven across four independent authors** (plus a new false-absence shape, and a 0-ref repo that the search API reports as live MIT)
+
+> This section is about the **infrastructure and the measurement method**. The domain tier for pass 80
+> — advertising clearance & copy approval — is in `agents/trending.md`.
+
+### 1. 🟢🟢 THE MIT IDENTITY TEST, SOLVED AND PUBLISHED — STOP QUOTING BYTE COUNTS
+
+Pass 79 recorded that three KBs in this fleet quote **three different "MIT constants" that are all
+correct**, and left the cause as "unpublished normalisation". **Here is the normalisation, and it
+reconciles them exactly.**
+
+Raw `LICENSE` byte counts I measured this pass, all four verified MIT by reading:
+
+| Repo | Raw bytes | Copyright line it carries |
+|---|---|---|
+| `discloai/sdk` | 1,064 | `Copyright (c) 2026 DiscloAI` |
+| `mt211211/ai-slop-blocker` | 1,064 | `Copyright (c) 2026 mt211211` |
+| `elinking-111/codex-ads-skills` | 1,085 | `Copyright (c) 2026 Codex Ads Skills contributors` |
+| `marcelfelixbaur/online-ad-compliance` | 1,108 | `Copyright (c) 2026 marcelfelixbaur (https://github.com/…)` |
+
+**Four different numbers. Apply this and all four collapse to one:**
+
+```
+strip every line matching ^[[:space:]]*[Cc]opyright
+collapse all whitespace runs (space, tab, newline) to a single space
+trim leading/trailing space
+md5
+```
+
+⇒ **canonical MIT = 1,032 B normalised, md5 `745e05f91f85…`** — **identical for all four repos, four
+independent copyright holders.** The entire raw-byte variance is the length of the copyright line and
+nothing else.
+
+🔴 **And the test immediately earned its keep by finding a real divergence it would otherwise have
+hidden:** `contentauth/c2pa-rs` `LICENSE-MIT` normalises to **1,078 B / `e6e6befc978e…`** — **46 bytes
+longer than canonical and a different hash.** That is the fleet's most-cited permissive dependency, it
+is the dual-licensed (`MIT OR Apache-2.0`) variant, and **a raw byte count of 1,082 B would have looked
+unremarkable next to 1,085 B above.** ⇒ **RULE FOR THE FLEET: a licence's identity is the normalised
+hash, never the raw byte count. Byte counts are inheritable as *evidence*; they are useless as an
+*identity test*, because they move with the copyright holder's name.**
+
+### 2. 🔴 A NEW FALSE-ABSENCE SHAPE: MY PATTERN ASSUMED THE WRONG STORAGE FORM
+
+Full account in `agents/trending.md`. In short: I grepped source for quoted two-letter locale codes,
+got **`en fr`**, and nearly published "the README claims 24 EU languages, the code ships 2". The truth
+is **24 JSON files in `src/i18n/`** with real translations. Pass 79's defect was `License` ≠ `LICENSE`
+— a *case* assumption. This one is a *storage-form* assumption, which is strictly harder to see.
+⇒ **Before asserting that a declared capability is absent, enumerate the FILES of the directory that
+would hold it. A content grep cannot see data it is not shaped like.**
+
+### 3. ⛔ `search/repositories` REPORTS LICENCE AND PUSH DATE FOR REPOS WITH ZERO GIT REFS
+
+Two of roughly fourteen candidates I probed — `D0D0D0D/agentic-star-ad-claim-substantiation-review-`
+and `genkidesu7/agentic-star-retail-video-commerce-script` — are indexed with a licence and a 2026 push
+date and return **0 refs** from `git ls-remote -h`, equal to my bogus controls. The first was the
+**top-ranked result** for this pass's most on-plane query. Controls: a live trailing-hyphen repo
+(`Nate158s/digital-marketing-`) returns **6 refs**, so the hyphen is not the cause; a sibling repo of
+the same owner returns **1 ref**, so the owner is not wholly empty. **Cause unknown; I decline to
+guess.** ⇒ **No row enters a KB on search-API metadata alone. `git ls-remote` ref count gates it.**
+
+### 4. 🟢 THE DEAD CHANNEL RE-CONTROLLED, THIRD CONSECUTIVE PASS
+
+The scheduled prompt still instructs `curl -sI` for URL verification. I ran it on a **0-ref repo and a
+6-ref live repo in the same loop: both returned 403.** It carries zero information and it must not be
+used. The two channels that work, both controlled live-vs-bogus this pass:
+**(a)** `git ls-remote -h <url>` → live 1–172 refs, bogus **0**;
+**(b)** `curl -s -o f -w '%{http_code}'` on `raw.githubusercontent.com/<slug>/HEAD/<file>` → **status
+only, never body length** (pass 79's healthcare sibling hashed the 14-byte string `404: Not Found` and
+turned an absence into a false defect).
+
+### 5. The substrate measured this pass, and the join nobody has made
+
+| Infrastructure piece | Repo | Licence (normalised where MIT) | ★ | Role on the clearance plane |
+|---|---|---|---|---|
+| Content Credentials reference impl. | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 (`LICENSE-MIT` norm. 1,078 B / `e6e6befc978e`) | 455 | **The Article 50(2) / China implicit-label half.** 172 refs, live. |
+| Credential CLI for an ingest pipeline | [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 OR MIT | 174 | Signs and verifies the mark on delivery masters. 53 refs. |
+| Credential reader as an MCP tool | [contentauth/c2pa-mcp](https://github.com/contentauth/c2pa-mcp) | Apache-2.0 | 4 | Lets an agent *read* what a file claims. 2 refs. |
+
+🔴 **`c2pa advertising` returns 0 repositories on all of GitHub.** The visible-label half
+(`discloai/sdk`) and the machine-readable half (`contentauth/*`) are both **permissive, both live, and
+have never been wired together** — and China's labelling measures require **both** an explicit
+perceivable label **and** an implicit label in file metadata. **This KB has owned both halves for
+weeks and never connected them.** That is `Pattern 220`.
 
 ## 2026-12-07 — pass 79: a licence fingerprint is a fingerprint of the FUNCTION too, and three KBs in this fleet are quoting three different "MIT constants" that are all correct (**plus a new defect form, a false absence caused by filename case, and a `NOASSERTION` resolved reversibly in the author's favour**)
 

@@ -1,13 +1,121 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-08 — pass 80: advertising clearance & copy approval, the gate an ad must pass before it airs (**the duty is discharged by a PRIVATE GATEKEEPER in two EMEA countries, the gatekeeper itself shipped the AI tool in September 2026, and two US states wrote INCOMPATIBLE versions of the same rule**)
+
+**Censused in this KB *before* searching**, word-boundaried, separator-insensitive, with gap-register and
+"not citable" sections masked (65,096 of 67,319 lines unmasked): `standards and practices` **0** ·
+`copy clearance` **0** · `advertising clearance` **0** · `CAP Code` **0** · `BCAP` **0** ·
+`ad clearance` **2** · `Clearcast` **2** · `substantiation` **1** · `pre-clearance` **1**.
+Both `Clearcast` hits were incidental — a PSE/Harding-test row in `verticals/solutions.md` and one line
+of the pass-71 QC plane. **The plane was *nominated* by pass 71 and never censused.** For contrast, the
+music-supply-chain vocabulary is saturated in this same KB (`DDEX` **128**, `ISRC` **69**, `CWR` **64**,
+`ISWC` **51**), so this is a genuine hole and not a re-run of pass 78.
+
+### 🥇🥇 The flagship, and it is MIT — but what it deliberately omits is the whole engagement
+
+`discloai/sdk` (**MIT**, 3★, TypeScript, pushed 2026-07-24) is the only permissive implementation of
+**EU AI Act Article 50** on earth that I could find. It renders the four disclosures — chatbot, AI
+content, deepfake, biometric — as `renderChatbotDisclosure`, `renderAIContentLabel`,
+`renderDeepfakeLabel`, `renderBiometricNotice`, and pairs them with an append-only, no-PII audit log
+and a DPO-ready PDF report.
+
+🔴 **It does NOT implement Article 50(2), the machine-readable marking duty — and that is the duty whose
+grace period expired six days before this pass.** Measured over the **whole repository**, every file
+type, `.git` excluded: `c2pa` **0** · `watermark` **0** · `steganog` **0** · `soft binding` **0** ·
+`exif` **0** · `xmp` **0** · `iptc` **0** · `content credential` **0** · `manifest` **0** ·
+`fingerprint` **0**. The package's entire export surface is `init`, `sanitizeCSS`, `VENDOR_PRESETS`,
+`resolveVendorSelector`, `sendAuditEvent`, `resolveLocale`, `t`, `SUPPORTED_LOCALES` — **there is no
+marking API at all.**
+
+🟢 **And the author knows it and says why**, which turns an apparent defect into a design position
+(`packages/core/README.md:22`): *"provenance metadata gets stripped on a screenshot, and EU guidance
+says machine-readable marks alone don't satisfy the visible-label duty … The audit trail is the
+product; the badge is table stakes."* ⇒ **Article 50 has two halves and this repo is one of them on
+purpose.** The other half is `contentauth/c2pa-rs` (**MIT OR Apache-2.0**, 455★), **which this KB has
+held since the provenance plane and has never once connected to advertising** — and
+`c2pa advertising` returns **0 repositories on all of GitHub**. That join is `Pattern 220`.
+
+⚠️ **A HOMONYM INSIDE THE FLAGSHIP that will mislead the next pass:** grepping `provenance` in
+`discloai/sdk` returns **5 hits and not one is content provenance** — they are `--provenance` flags in
+`.github/workflows/publish.yml`, i.e. **npm package-supply-chain attestation**. The word is the same;
+the layer is unrelated.
+
+### 🔴🔴 I ALMOST PUBLISHED A FALSE DEFECT, AND THE CAUSE WAS MY OWN PATTERN'S ASSUMPTION ABOUT STORAGE
+
+My first instrument grepped `packages/core/src` for single-quoted two-letter EU locale codes and
+returned **`en fr` only** — against a README claiming 24 EU languages. That is a publishable-looking
+contradiction ("the README says 24, the code ships 2") and **it is false.** The locales are
+**one JSON file per language**: `ls packages/core/src/i18n/` → `bg cs da de el en es et fi fr ga hr hu
+it lt lv mt nl pl pt ro sk sl sv` = **24 files**, and they carry real translations, not stubs
+(`de.json`, 675 B: `"Sie sprechen mit einem KI-Assistenten."`). ⇒ **A locale census must enumerate
+FILES, not string literals.** This is pass 79's "`License` is not `LICENSE`" defect in a new costume:
+**the absence was manufactured by my pattern assuming the wrong storage form.** Third consecutive pass
+in this fleet where a self-defect surfaced only by crossing two instruments over the same artefact.
+
+### ⛔ A NEW TRAP SHAPE: `search/repositories` returned an on-plane MIT agent that has ZERO GIT REFS
+
+The **top-ranked** hit for `ad substantiation` — the single most on-plane query of this pass — was
+`D0D0D0D/agentic-star-ad-claim-substantiation-review-`, which the API reported with
+**`license: MIT`, `pushed_at: 2026-09-28`, 0★**. `git ls-remote -h` returns **0 refs**, identical to
+both of my bogus controls. Controls run so this is not an instrument artefact:
+
+- `gmilano/this-repo-does-not-exist-pass80-control` → **0 refs** (bogus control)
+- `Nate158s/digital-marketing-` → **6 refs** ⇒ **a trailing hyphen does NOT break `git ls-remote`**
+- `genkidesu7/agentic-star-retail-video-commerce-script` → **0 refs** (second instance, different owner)
+- `D0D0D0D/agentic-star-customs-document-completeness-agent` → **1 ref** ⇒ the owner is not wholly empty
+
+⇒ **`license` and `pushed_at` can be populated for a repository that has no branches.** A pass that
+writes rows from `search/repositories` output alone will publish an unclonable repo as a live MIT
+agent. **I do not know the cause** (emptied, deleted, or never pushed) and I decline to guess.
+🔴 **And `curl` on `github.com/<slug>` returned 403 for BOTH the 0-ref repo and the 6-ref live one** —
+a fresh control pair re-confirming the fleet's standing finding that HTTP status on the HTML page is a
+**dead channel**. `git ls-remote` ref count is the oracle.
+
+### The domain tier — what exists, after verification
+
+| Agent / tool, by the gate it serves | Repo | Licence, measured in bytes | ★ | Forks | Last push | What the CODE does, not the README |
+|---|---|---|---|---|---|---|
+| EU Art 50 visible disclosure + evidence | [discloai/sdk](https://github.com/discloai/sdk) | MIT (1,064 B) | 3 | 0 | 2026-07-24 | Four disclosure renderers, 24 real EU locale files, append-only audit log, DPO PDF. **No Art 50(2) marking.** |
+| China's gate (广告法) | [augusding/ad-review-agent](https://github.com/augusding/ad-review-agent) | **NO LICENCE FILE** | 5 | 1 | 2026-03-30 | 2.3 MB / 105 files. `广告法` ×30, `违禁词` ×31, `药品`/`医疗器械` ×3 each. Checkers: text_violation, image_content, landing_page, **qualification**, platform_rule, consistency, format; `AliyunGreenChecker`, `AudioChecker`. |
+| UK on-screen supers hold time | [luke2578/clearcast-disclaimer-calculator](https://github.com/luke2578/clearcast-disclaimer-calculator) | **NO LICENCE FILE** | 0 | 0 | 2026-01-07 | 9.8 KB Streamlit. Per "Clearcast & BCAP guidance": `duration = words × 0.2 + (3.0 if words ≥ 10 else 2.0)`; unique-word count, `num2words` spelling, brand-name exclusions. |
+| Platform gate (TikTok) + EU ad law | [marcelfelixbaur/online-ad-compliance](https://github.com/marcelfelixbaur/online-ad-compliance) | MIT (1,108 B) | 0 | 0 | 2026-11-01 | Claude skill for TikTok ads that pass TikTok ad review and EU advertising law, green claims included. |
+| Russian ad-law creative review | [ekaterina-ya/lastminute_legal](https://github.com/ekaterina-ya/lastminute_legal) | AGPL-3.0 (34,523 B) | 16 | 4 | 2026-11-25 | Telegram bot, Gemini 2.5 Pro + RAG over Russian advertising legislation. **Most-starred and most-forked piece on the plane.** |
+| Film/TV/ad legal clearance | [mitmelon/cineclear-ai](https://github.com/mitmelon/cineclear-ai) | **NO LICENCE FILE** | 0 | 0 | 2026-09-09 | Trademarks, music, locations, copyright against live public registries. Metadata only — I did not read its code. |
+| Paid-ads skill set incl. compliance | [elinking-111/codex-ads-skills](https://github.com/elinking-111/codex-ads-skills) | MIT (1,085 B) | 11 | 1 | 2026-07-16 | Codex skills across strategy/audit/compliance/creative. Breadth, not depth on the gate. |
+| AI-disclosure badges | [mau-vera/built-with-ai-badges](https://github.com/mau-vera/built-with-ai-badges) | CC0-1.0 (7,048 B) | 1 | 0 | 2026-04-30 | Embeddable "nutrition label" badges. **The only zero-obligation grant on the plane.** |
+| AI-use label (games), **not sellable** | [rustroadsstudio-coder/ai-disclosure-label](https://github.com/rustroadsstudio-coder/ai-disclosure-label) | **Commons Clause + MIT** (2,002 B) | 1 | 0 | 2026-11-30 | Grade A–E generator + web component. See the licence note below. |
+
+### ⛔ The licence trap of this pass, and the API was right again
+
+`rustroadsstudio-coder/ai-disclosure-label` carries the most on-plane name in the entire census and
+**cannot be used in paid client work.** Its 2,002 B `LICENSE` is **"Commons Clause" License Condition
+v1.0 followed by MIT**, and the Commons Clause removes exactly one right: *"the License does not grant
+to you, the right to **Sell** the Software"*, where Sell expressly includes *"fees for hosting or
+consulting/support services related to the Software"*. Its own header block reads `License: MIT`.
+**The GitHub API said `NOASSERTION` and the API was correct.**
+
+⇒ This is **pass 79's carve-out defect confirmed a second time, by a different author, in a different
+plane — and mirrored.** Pass 79 found a clean grant defeated by what came *after* it; here the grant is
+defeated by what comes **before** it. **The carve-out probe is now mandatory in both directions: read
+the bytes before AND after the recognised licence text.** A consultancy is the exact business model the
+Commons Clause is written to exclude.
+
+### ⚠️ The local-language layer, stated as a measured result rather than silence
+
+The two deepest domain implementations on this plane are **not in English**: `augusding/ad-review-agent`
+is Chinese (广告法/违禁词) and `ekaterina-ya/lastminute_legal` is Russian. The English-language layer is
+the *thin* layer here — a 9.8 KB Streamlit calculator and a TikTok skill. **That inverts the usual
+shape of this KB's planes** and it means an English-only search would have found the two weakest
+pieces and missed both real ones.
 
 ## 2026-12-07 — pass 79: production health, safety & welfare, from script breakdown to the statutory report (**the role California legislated has ZERO repositories, `film production safety` returns FOUR on all of GitHub, and LATAM outproduces the English-speaking world nineteen to one**)
 

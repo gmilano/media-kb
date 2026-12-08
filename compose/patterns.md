@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -12258,3 +12258,192 @@ reaches a client deliverable.
 licence is recorded with raw bytes, a word count, a normalised hash, the normalisation definition, and
 an explicit note on trailing text. **EXECUTED — 29 repositories, 3 negative controls, 20 licence files
 read in binary, 0 dead rows published.**
+
+## Pattern 220 — The two-halves Article 50 pipeline: visible disclosure joined to the machine-readable mark (the flagship of pass 80)
+
+**The gap it closes.** EU AI Act Article 50 imposes two distinct duties and open source built them in
+two repositories that have never referenced each other. `c2pa advertising` returns **0 repositories on
+all of GitHub**. China's measures require **both** forms at once.
+
+**Pieces, all verified live this pass:**
+
+| Half of the Article 50 duty it discharges | Repo | Licence as measured |
+|---|---|---|
+| Visible notices + evidence log | [discloai/sdk](https://github.com/discloai/sdk) | MIT (norm. 1,032 B / `745e05f91f85`) |
+| Machine-readable mark | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 |
+| Mark signing at egress | [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 OR MIT |
+| Mark reading by an agent | [contentauth/c2pa-mcp](https://github.com/contentauth/c2pa-mcp) | Apache-2.0 |
+
+**Wiring.**
+1. At **render** time, `discloai/sdk` `init()` mounts the right component for the surface:
+   `renderAIContentLabel` for synthetic creative, `renderDeepfakeLabel` for a likeness,
+   `renderChatbotDisclosure` for conversational placements, `renderBiometricNotice` where applicable.
+   Set `locale` from the served market; the SDK ships all **24** EU locale JSONs.
+2. At **egress** time — the step the SDK does not have — run `c2patool` over the delivery master to
+   write the C2PA manifest. **This is the Art 50(2) half**, and the half China's platforms read on upload.
+3. Emit `sendAuditEvent` on every disclosure render into the append-only, no-PII log. **Keep this;** it
+   is the artefact a regulator asks for and the one the client will own after the engagement.
+4. Expose `c2pa-mcp` to the review agent so it can answer "what does this delivered file claim?"
+   rather than re-deriving it.
+
+**What you must tell the client, in the proposal, not after.** `discloai/sdk` has **no marking API** —
+measured zero for `c2pa`/`watermark`/`exif`/`xmp`/`manifest`/`fingerprint` over its whole tree — and the
+author states this is deliberate: *"machine-readable marks alone don't satisfy the visible-label duty."*
+**Step 2 is net-new work. Do not price this as integration.**
+
+## Pattern 221 — The UK pre-submission screen, built on the only rule anyone encoded (EMEA)
+
+**Positioning first, because getting this wrong loses the deal.** Clearcast's verdict *is* UK clearance,
+and since **September 2026 Clearcast sells `iClear`**, its own AI CAP-Code pre-assessment. **Do not sell
+automated clearance.** Sell the screen that **reduces resubmissions** before a submission is paid for,
+and say in writing that it is not a clearance.
+
+**The one encoded rule on the plane**, from `luke2578/clearcast-disclaimer-calculator` (**NO LICENCE —
+reimplement from the rule, do not vendor the file**), per its own "Clearcast & BCAP guidance" note:
+
+```
+tokens  = unique text words + number-words spelled out (num2words), minus brand-name exclusions
+rt      = 3.0 if tokens >= 10 else 2.0          # reading-time constant, seconds
+hold_s  = tokens * 0.2 + rt
+```
+A 40-token legal super therefore needs **11.0 s** of on-screen hold; a 9-token one needs **3.8 s**.
+
+**Wiring.** (a) Parse the script and supers from the edit's subtitle/caption track. (b) Compute
+`hold_s` per super and compare with its measured on-screen duration — a **hard pass/fail** that needs no
+model. (c) Pass the copy to an LLM step for CAP/BCAP risk flags, and mark every one of these
+**advisory**, because **no machine-readable form of the CAP or BCAP codes exists** (`CAP Code` and
+`BCAP` were 0 hits in this KB before pass 80). (d) Output a pre-submission report, not a verdict.
+
+**Licence note.** The hold-time formula is a *rule*, not code; reimplement it. The calculator's own file
+carries no grant, so vendoring it is not available.
+
+## Pattern 222 — The cross-jurisdiction union matrix: one creative, N gates (North America, extensible)
+
+**Why this is the build no gatekeeper will ever make.** Clearcast has no view on California's §17610;
+the CAC has no view on the CAP Code. **Only the advertiser's side needs the union.**
+
+**The US leg is a rule table, not research** — and the binding constraint is the **union** of two
+incompatible statutes:
+
+| Constraint | Source | Encoding |
+|---|---|---|
+| Carry the literal string "this performance features a synthetic performer" **or** "no human performer is depicted" | **CA B&P § 17610**, effective **1 Jan 2027** | **A string equality / substring test. Unit-testable.** |
+| Extend the disclosure to **audio** placements | **CA** includes synthetic voices; **NY excludes audio** | A **medium flag** on the asset |
+| Disclose "conspicuously", wording unspecified | **NY GBL § 396-b**, effective 9 Jun 2026 | Satisfied by carrying CA's prescribed string |
+| **Exempt**: AI used *solely* to translate a human performer | **NY** | A pipeline-provenance flag — connects to the localization plane (pass 14) |
+
+**Wiring.** (1) Tag every asset with `{markets[], medium, synthetic_performer: bool, translation_only:
+bool}`. (2) Evaluate the table and emit the **union** of required disclosures — in practice, the
+California string applied to video *and* audio. (3) Assert the string with a test, not a model: this is
+the rare compliance requirement with an exact expected value. (4) Carry the disclosure with
+[mau-vera/built-with-ai-badges](https://github.com/mau-vera/built-with-ai-badges) (**CC0-1.0**, the only
+zero-obligation grant on the plane) where no format is prescribed. (5) Log each decision into the
+`discloai` audit log so the *reason* an asset carried a disclosure survives the campaign.
+
+⚠️ Penalties attach: NY **$1,000** then **$5,000** per subsequent violation; CA runs through **§17500**
+and the **UCL**. ⚠️ Both statutes are cited here from **law-firm secondary sources** — re-read the text
+before shipping the string.
+
+## Pattern 223 — China's dual-label delivery, where the platform is the inspector (APAC)
+
+**The duty.** An explicit **perceivable** label **and** an implicit label **in the file's metadata**,
+with **platforms verifying the metadata on upload**; AI presenters in live commerce must disclose
+**continuously** (measures in force 1 Feb 2026).
+
+**Wiring.** (1) `c2patool` writes the manifest — **this is the implicit label the platform reads**;
+without it the upload check is what fails, not a human reviewer. (2) Burn the perceivable label into the
+render; for live commerce it must **persist**, so it belongs in the compositor's overlay, not a
+pre-roll. (3) For creative screening, the reference implementation is
+[augusding/ad-review-agent](https://github.com/augusding/ad-review-agent) — `text_violation`,
+`image_content`, `landing_page`, **`qualification`**, `platform_rule`, `consistency`, `format` checkers.
+🔴 **It has NO LICENCE FILE. Treat it as a specification to reimplement, or email the author — it is the
+only implementation of this gate in open source and a grant is one message away.**
+(4) Keep the **`qualification`** step: regulated categories (药品, 医疗器械) turn on whether the
+*advertiser* holds the category qualification, which is a data question, not a creative one.
+
+⚠️ Sources conflict on whether the labelling measures began **1 Sep 2025** or **1 Sep 2026**; most say
+2025. Resolve against the CAC text before relying on either.
+
+## Pattern 224 — The Brazilian misleadingness screen, for the one region that declined the label (LATAM)
+
+**Why this pattern is different from 220–223.** CONAR's Influencer Guide (effective 1 Jun 2026) extends
+identification, transparency and veracity to AI-made content and **expressly creates no duty to say that
+AI was used**. ⇒ **An AI-labelling product has no compliance hook in Brazil.** What CONAR does enforce
+is **misleadingness** — a harder target with no prescribed artefact.
+
+**Wiring.** (1) Drop the label gate; keep the **claim** gate. (2) Screen for the two cases CONAR's
+leadership has signalled it will pursue: **synthetic voices of real people** and **avatars** presented so
+a consumer could be misled. (3) Where a likeness or voice is involved, the binding instrument is
+**consent and the digital-replica ledger** (`Pattern 4` in this file), not a disclosure label. (4) Keep
+the audit log anyway: in a self-regulatory forum the defence is **evidence of diligence**, and CONAR
+proceedings are adversarial.
+
+⚠️ `Lei 15.325/2026` is cited by a single secondary source as reinforcing a duty to signal advertising.
+**NOT CITABLE** until the statute is read. 🔵 **Argentina (CONARP) and Mexico were not measured this
+pass** — and note the nomenclature trap: **CONAR is Brazil's body; Argentina's is CONARP**, and Chile's
+and Mexico's are also CONAR. A search for "CONAR" conflates four countries.
+
+## Pattern 225 — The licence and liveness gate, v12: now with the carve-out in BOTH directions, the normalised MIT hash, and the zero-ref repo
+
+Supersedes the v11 gate of pass 79. Three changes, each forced by something measured this pass.
+
+**1. Liveness is a ref count, and the search API is not evidence.**
+```
+git ls-remote -h https://github.com/<slug> | wc -l     # 0 refs == do not write the row
+```
+Run a **bogus-slug control in the same loop, every time.** This pass, two repos that
+`search/repositories` reported with **`license: MIT` and a 2026 `pushed_at`** returned **0 refs** — and
+one was the top-ranked hit for the pass's most on-plane query. Controls proved it was not the trailing
+hyphen (a live trailing-hyphen repo returned 6 refs) and not the owner (a sibling returned 1 ref).
+🔴 **`curl -sI https://github.com/<slug>` returned 403 for both the dead and the live repo. It is a dead
+channel. Third consecutive pass confirming this.**
+
+**2. Licence identity is a normalised hash, never a byte count.**
+```
+curl -s -o f -w '%{http_code}' https://raw.githubusercontent.com/<slug>/HEAD/LICENSE   # STATUS, never body length
+# then, for identity:
+grep -viE '^[[:space:]]*copyright' f | tr -s ' \t\n' ' ' | sed 's/^ //; s/ $//' | md5sum
+```
+**Canonical MIT ⇒ 1,032 B normalised, md5 `745e05f91f85…`**, proven across four independent copyright
+holders whose raw sizes were 1,064 / 1,064 / 1,085 / 1,108 B. Try `LICENSE`, `LICENSE.md`,
+`LICENSE.txt`, **`License`**, `COPYING`, **`LICENSE-MIT`** — pass 79 lost a repo to filename case, and
+`contentauth/c2pa-rs` keeps its MIT at `LICENSE-MIT`. **Decide existence by HTTP status; a body can be
+the literal string `404: Not Found`.**
+
+**3. The carve-out probe now runs in BOTH directions.**
+Pass 79 found a clean grant defeated by text **after** it. Pass 80 found the mirror: 
+`rustroadsstudio-coder/ai-disclosure-label`, 2,002 B, opens with **"Commons Clause" License Condition
+v1.0** and *then* recites MIT, while its own header says `License: MIT`. The Commons Clause removes the
+right to **Sell**, defined to include *"fees for hosting or consulting/support services"* — **a
+consultancy is the excluded business model.** The API said `NOASSERTION` and was right.
+⇒ **Read the bytes before AND after the recognised licence text. If the normalised hash does not match a
+known constant, something has been added — find out what before writing "MIT".**
+
+**4. Before declaring a capability absent, enumerate FILES, not matches.**
+A grep for quoted locale codes said `discloai/sdk` shipped 2 languages; `ls src/i18n/` showed **24 JSON
+files** with real translations. **A content grep cannot see data it is not shaped like.**
+
+### ⚠️ Numbering correction (pass 80, 2026-12-08) — this file has THREE series, not two, and the integer series has NO duplicates
+
+Added here rather than by editing the header notice above, so the earlier text stays as written.
+
+The notice at the top of this file documents **two** series: `## Pattern N` and `### PN`. **There is a
+third.** `grep -cE '^## Pattern [0-9]+\.[0-9]+'` returns **29** decimal sub-patterns:
+`27.1–27.5`, `28.1–28.4`, `31.1–31.5`, `32.1–32.4`, `34.1–34.6`, `52.1–52.5`.
+
+🔴 **This silently corrupts both the max and the duplicate count, and it fooled me for one cycle.**
+`grep -oE '^## Pattern [0-9]+' | grep -oE '[0-9]+'` extracts **`27` from `## Pattern 27.1`**, so a naive
+duplicate check reports **`P27 ×6, P28 ×5, P31 ×6, P32 ×5, P34 ×7, P52 ×5` — 28 "duplicate definitions"
+that do not exist.** Anchoring the match so a decimal point cannot follow the integer:
+
+```
+grep -oE '^## Pattern [0-9]+([^0-9.]|$)' compose/patterns.md | grep -oE '[0-9]+' | sort -n | uniq -d
+```
+returns **nothing**: the integer series has **zero duplicate definitions**. Its true maximum before this
+pass was **219**, and pass 80 wrote **P220–P225** from it (collision-checked against decimal
+sub-patterns: `^## Pattern 22[0-5]\.` → 0 hits).
+
+⇒ **Use the anchored form for every max and duplicate computation in this file.** A KB in this fleet has
+already inherited a "documented duplicates" claim of exactly this shape; **before carrying one forward,
+re-measure it with the anchored regex**, because an unanchored one manufactures duplicates out of a
+sub-numbering scheme.

@@ -8394,3 +8394,139 @@ byte count catches.**
 same seam as the agent layer: there is no clock.** `bytepotato-ug/eu-dsa` at **0★** is the closest
 anyone has come, and it implements the DSA's notice-and-action procedure — **not** Regulation (EU)
 2021/784's one-hour deadline, which is a different instrument with a different trigger.
+
+## Pass 87 (2026-12-09) — the findability substrate: **the channel data is PUBLIC DOMAIN and the engine that produces it is UNLICENSED — and the fleet's Apache-2.0 byte anchor fails here twice, both times for a cause you can test in one line**
+
+> The layer under a prominence audit is unglamorous: channel lists, service lists, EPG grabs, LCN maps.
+> It turns out to be the most **licence-defective** substrate this KB has measured — and the defects are
+> all in the *engines*, never in the *data*.
+
+### The substrate, measured 2026-12-09
+
+| Repo | ★ | Licence (SPDX) | LICENSE bytes (byte-read) | Last push | Role |
+|---|---|---|---|---|---|
+| [iptv-org/iptv](https://github.com/iptv-org/iptv) | 146,262 | **Unlicense** | 1,235 B / 197 w / 24 l | 2026-12-09 | The world's largest open channel list. Public domain. |
+| [iptv-org/epg](https://github.com/iptv-org/epg) | 3,605 | **Unlicense** | 1,210 B / 197 w / 23 l | 2026-12-09 | EPG *configurations* for ~150 sources. Public domain. |
+| [iptv-org/api](https://github.com/iptv-org/api) | 887 | **Unlicense** | not read this pass | 2026-12-09 | The JSON API over both. 0 open issues. |
+| [freearhey/epg-grabber](https://github.com/freearhey/epg-grabber) | 64 | **NONE** | 🔴 **NO FILE — 16 probes** | 2026-06-14 | **The engine `iptv-org/epg` runs.** Same maintainer. All rights reserved. |
+| [XMLTV/xmltv](https://github.com/XMLTV/xmltv) | 428 | GPL-2.0 | not read this pass | 2026-10-13 | The interchange format itself, and ~90 national grabbers. Copyleft. |
+| [tvheadend/tvheadend](https://github.com/tvheadend/tvheadend) | 3,599 | GPL-3.0 | not read this pass | 2026-12-07 | DVB/IPTV backend that already models **LCN** — the oldest prominence artefact in existence. |
+| [streamlink/streamlink](https://github.com/streamlink/streamlink) | 12,036 | BSD-2-Clause | 1,350 B / 198 w / 23 l | 2026-12-08 | Pulls the stream a service list points at, to prove the entry resolves. |
+| [DVBProject/DVB-I-Reference-Client](https://github.com/DVBProject/DVB-I-Reference-Client) | 74 | MIT | 1,076 B / 170 w / 21 l | 2026-11-17 | The reference client for **service lists** — the standard way to *deliver* a regulated channel list. |
+| [DVBProject/DVB-I-Reference-CSR](https://github.com/DVBProject/DVB-I-Reference-CSR) | 14 | MIT | **1,070 B / 169 w / 21 l** | 2025-09-23 | The Central Service Registry. Its LICENSE is **canonical MIT** — used as this pass's control. |
+| [paulhiggs/dvb-i-tools](https://github.com/paulhiggs/dvb-i-tools) | 13 | BSD-2-Clause | 1,325 B / 196 w / 25 l | **2026-12-09** | The **service-list validator**. Pushed the day of this pass. The closest thing to a compliance linter that exists. |
+| [nicholas-fr/dvbi-tools-sl](https://github.com/nicholas-fr/dvbi-tools-sl) | 0 | MIT | 1,071 B / 169 w / 21 l | 2026-12-08 | **Created 2026-12-01.** Eight days old. Supply arriving before community, again. |
+| [5G-MAG/rt-dvb-i-application](https://github.com/5G-MAG/rt-dvb-i-application) | 0 | NOASSERTION | **11,956 B / 1,800 w / 235 l** | 2026-10-21 | ⚠️ **"5G-MAG Public License (v1.0)" — a bespoke instrument, not in SPDX.** See `T165`. |
+| [mitxp/HbbTV-Testsuite](https://github.com/mitxp/HbbTV-Testsuite) | 140 | **NONE** | 🔴 **NO FILE — 16 probes** | 2026-08-05 | The most-starred HbbTV test suite. All rights reserved. |
+| [HbbTV-Association/ReferenceApplication](https://github.com/HbbTV-Association/ReferenceApplication) | 90 | MIT | 1,095 B / 169 w / 21 l | 2026-03-03 | ⚠️ Licence file is spelled **`LICENCE`** — British spelling, 5th of 8 probe variants. |
+| [Dash-Industry-Forum/DASH-IF-Conformance](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance) | 75 | NOASSERTION | not read this pass | 2026-10-23 | Conformance for the delivery format the service list points at. |
+
+### 🥇🥇🥇 `T160` — THE FLEET'S APACHE-2.0 BYTE ANCHOR FAILS ON THIS PLANE, TWICE, AND BOTH CAUSES ARE COSMETIC AND ONE-LINE TESTABLE
+
+The fleet anchor (healthcare `T91`, four independent owners): Apache-2.0 canonical =
+**11,357 B / 1,581 w / 201 l**, `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`.
+*(`md5raw` = `md5sum` of raw bytes; `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`. **Algorithm named inline, per healthcare's rule.**)*
+Measured against a re-download of the anchor file itself (`pymedphys/pymedphys` LICENSE, **11,357 B, md5raw `86d3f3a95c32` — the anchor reproduced exactly, so the instrument was sound before I used it**):
+
+| File | Bytes | Words | Lines | CR count | md5raw | Verdict |
+|---|---|---|---|---|---|---|
+| `pymedphys/pymedphys` (anchor) | 11,357 | 1,581 | 201 | 0 | `86d3f3a95c32` | canonical |
+| `Chinachu/Mirakurun` | **11,558** | 1,581 | 201 | **201** | `c4082b6c254c` | canonical **+ CRLF + brace variant** |
+| `appium/appium` | **11,387** | **1,582** | 201 | 0 | `0faa95387869` | canonical **+ filled appendix + brace variant** |
+
+**Cause 1 — CRLF, and the test is arithmetic.** Mirakurun's file carries **exactly one CR per line**
+(CR = 201 = line count). `tr -d '\r'` brings it to **exactly 11,357 B — the canonical byte count, to the byte.**
+⇒ 📌 **`bytes − 11,357 == line count` ⇒ the file is canonical with CRLF endings. Strip CR, then re-hash.**
+
+**Cause 2 — the appendix.** After the CR strip Mirakurun *still* differs from the anchor at **exactly two
+lines, 181 and 189**, both inside the closing boilerplate: `brackets "{}"` instead of `brackets "[]"`, and
+`Copyright {yyyy} {name of copyright owner}` instead of `[yyyy] [name of copyright owner]`.
+Appium's word-level diff shows the same `"{}"` swap **plus** the appendix actually filled in
+(`OpenJS Foundation and other contributors, https://openjsf.org/`) — which is the whole of its +30 B / +1 word.
+
+🥇 **`T161` — THE BRACE VARIANT IS THE MAJORITY HERE, SO PUBLISH ITS HASH AS A SECOND CANONICAL.**
+Measured: anchor has `"[]"` ×1 and `"{}"` ×0; **appium and Mirakurun both have `"{}"` ×1 and `"[]"` ×0 — 2 of 3.**
+⇒ 📌 **Second canonical for the fleet: Apache-2.0, brace variant, LF endings = 11,357 B, `md5raw e3fc50a88d0a`**
+(measured on Mirakurun after `tr -d '\r'`). **Cheap test: `grep -c '"{}"' LICENSE`.**
+
+🔴 **`T162` — AND IT INVERTS healthcare `T93`'s STABILITY RANKING, WHICH SAID "LINES LEAST STABLE, BYTES MOST".**
+On these three Apache files: **lines = 201 in all three and words = 1,581/1,581/1,582 — while bytes varied by
++201 and +30 and BOTH hash columns broke.** On this plane's MIT files the opposite holds (`T163`: lines 21 vs 6).
+⇒ 📌 **THE HONEST RULE, AND IT IS STRUCTURAL, NOT EMPIRICAL: Apache-2.0's text is long, fixed and has a
+fill-in appendix ⇒ WORDS AND LINES are its invariants. MIT's text EMBEDS the copyright line and is routinely
+reflowed ⇒ MIT has NO invariant. Never carry one licence family's stability ranking onto another.**
+
+### 🥇🥇🥇 `T163` — THE MIT BYTE-DEFICIT MUST BE **SIZED**, AND THIS PLANE SUPPLIES THE SMALL-DEFICIT CONTROL healthcare `T93` LACKED
+
+`evoactivity/PlutoIPTV` (231★, GitHub says MIT): **1,050 B / 166 w / 6 l** against canonical
+`DVB-I-Reference-CSR` **1,070 B / 169 w / 21 l**. Deficit **20 B / 3 words**. Word-level diff names the three:
+the title line **`MIT License`** (2 words) and the **`(c)`** — nothing else. And the four clauses are **present**:
+
+| Clause grep | PlutoIPTV | canonical MIT |
+|---|---|---|
+| `IN NO EVENT SHALL` | 1 | 1 |
+| `WITHOUT WARRANTY OF ANY KIND` | 1 | 1 |
+| `NONINFRINGEMENT` | 1 | 1 |
+| `LIABLE` | 1 | 1 |
+
+⇒ ***!!! healthcare `T93` PROPOSED "ANY FILE TITLED MIT UNDER ~1,000 B IS MUTILATED". THIS PASS SHOWS THE
+THRESHOLD IS THE WRONG INSTRUMENT AND THE **SIZE OF THE DEFICIT** IS THE RIGHT ONE: **−20 B = a cosmetic
+header omission on an otherwise complete licence; −324 B = healthcare's deleted liability sentence.**
+AND THE DEFICIT IS NOT EVEN NECESSARY — **GREP THE FOUR CLAUSES. It is four greps, it is decisive, and it
+does not care about reflow** (PlutoIPTV is 6 lines against 21 and is substantively intact). !!!***
+⚠️ The MIT spread on this plane, all canonical-complete: **1,050 / 1,068 / 1,070 / 1,071 / 1,076 / 1,095 B**
+with six different `md5raw` values. **Six copies, six hashes, one licence. That is normal, not a defect.**
+
+### 🥇🥇🥇 `T164` — A CONTROLLED PAIR SETTLES WHICH OF THE FLEET'S TWO FINGERPRINT COLUMNS IS ROBUST
+
+Not two owners' variants — **one owner, two repositories, the same licence text**:
+
+| File | Bytes | Words | `md5raw` | `sha256ns` |
+|---|---|---|---|---|
+| `iptv-org/epg` LICENSE | 1,210 | 197 | `1d267ceb3a8d` | **`fb61beb1202e`** |
+| `iptv-org/iptv` LICENSE | 1,235 | 197 | `4cc4493565e0` | **`fb61beb1202e`** |
+
+25 bytes of whitespace apart. **`md5raw` says two different files. `sha256ns` says one text — and `sha256ns`
+is right.** ⇒ 📌 **`sha256ns` is whitespace-invariant and `md5raw` is not; same-text/different-whitespace is
+the COMMON case (it is also exactly what `T160`'s CRLF finding is), and only the `sha256ns` column survives it.
+THE FLEET SHOULD CARRY `sha256ns` AS THE IDENTITY COLUMN AND `md5raw` ONLY AS A BYTE-LEVEL CHANGE DETECTOR.**
+
+### 🥇🥇 `T165` — A **FOURTH** CAUSE OF `NOASSERTION`: A BESPOKE CONSORTIUM LICENCE THAT IS NOT IN SPDX AT ALL
+
+`5G-MAG/rt-dvb-i-application` LICENSE = **11,956 B / 1,800 w / 235 l**, titled
+**"5G-MAG Public License (v1.0) — LICENSE TERMS AND CONDITIONS"**. Close to Apache's size (11,357 B) and
+**not Apache**. Every `5G-MAG/rt-dvb-i-*` repository (all **created 2026-10-02**) carries it.
+⇒ 📌 **The `NOASSERTION` causes now number FOUR, with no common sign: (1) honest disclosure prefix on a good
+file [financial `T206`]; (2) disjunctive grant, the most permissive file downgraded [financial `T207`];
+(3) mutilated MIT, a file worse than it claims [healthcare `T93`]; (4) a bespoke consortium licence that the
+classifier has simply never seen [here]. `NOASSERTION` MEANS "READ IT", NOTHING MORE.**
+🔵 **Commercial consequence, and it is the sharpest licence fact on the plane: the NEWEST DVB-I reference
+code (5G-MAG, Oct 2026) is NOT adoptable under an SPDX-permissive policy without legal review, while the
+OLDER `DVBProject` reference client (74★, 2026-11-17) is plain MIT. On this plane, older is more permissive.**
+
+### 🥇🥇🥇 `T166` — FORGE BLINDNESS HAS A **SECOND FORM**, AND IT IS WORSE THAN healthcare `T92`'s: **BINARIES ON GITHUB, SOURCE NOWHERE**
+
+healthcare `T92` found the plane's only production product living on **Bitbucket**, invisible to a GitHub census.
+This plane's most widely deployed EPG grabber, **WebGrab+Plus**, is invisible in a different way:
+
+- `git ls-remote` on two plausible slugs (`webgrabplus/webgrabplus`, `WebGrabPlus/WebGrab-Plus`): **0 refs each.**
+  🟢 **Negative control** (`gmilano/definitely-not-a-real-repo-ctrl`): 0 refs. 🟢 **Positive control**
+  (`SilentButeo2/webgrabplus-siteinipack`): 1 ref. **⇒ the absence is MEASURED, not assumed.**
+- It is **closed-source freeware, licensed by channel count** — 20 channels unregistered, up to 1,000 on the
+  developer tier — distributed from `webgrabplus.com`; the ArchWiki records it as closed-source and the AUR
+  licence file states the source is not available and there are no plans to open it.
+- What **is** on GitHub: **binary releases** mirrored at `WGMaker/WebGrab/releases`, and a **194★ community
+  config pack** (`SilentButeo2/webgrabplus-siteinipack`, licence **NONE**, pushed 2026-12-07).
+
+⇒ ***!!! **A GITHUB CENSUS SEES 194★ OF `.ini` FILES AND CONCLUDES "THERE IS AN OPEN EPG GRABBER." THERE IS
+NOT.** healthcare `T92` asked WHICH FORGE. This pass adds the harder question: **IS WHAT IS ON THE FORGE
+SOURCE AT ALL?** Releases, mirrors, config packs and wrappers all register as repositories in a census and
+none of them is a licence you can build on. 📌 **CHECK THE REPO HAS `src`, NOT JUST STARS.** !!!***
+
+### 🔵 `T167` — AND ONE LICENCE-**CLASS** MISMATCH, ON THE MOST USEFUL PIECE OF THE WHOLE PLANE
+
+`microsoft/OmniParser` (25,679★) is **CC-BY-4.0** — a *content* licence applied to a software repository.
+It is the single component that does the plane's hardest job (screenshot → typed, located UI elements), and
+CC-BY-4.0 carries **no patent grant** and an attribution obligation that runs with the artefact.
+⇒ 📌 **For a client deliverable, swap it for `PaddleOCR` + `OpenCV` (both Apache-2.0) and accept worse tile
+detection, or get the mismatch signed off. Do not ship CC-BY-4.0 into a compliance product unexamined.**

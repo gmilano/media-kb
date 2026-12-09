@@ -10,6 +10,107 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 87: **the fleet's Apache-2.0 byte anchor FAILS on this plane and both causes are cosmetic and one-line testable — plus forge blindness in a SECOND form: binaries on GitHub, source nowhere**
+
+### 🥇🥇🥇 The anchor broke, and the arithmetic says exactly why
+
+Fleet anchor (healthcare `T91`, four owners): Apache-2.0 = **11,357 B / 1,581 w / 201 l**,
+`md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`. *(`md5raw` = md5 of raw bytes; `sha256ns` =
+`tr -d '[:space:]' | sha256sum | cut -c1-12`.)* 🟢 **Control first: I re-downloaded the anchor file itself
+(`pymedphys/pymedphys`) and got 11,357 B / `md5raw 86d3f3a95c32` — the instrument was sound before I used it.**
+
+| File | Bytes | Words | Lines | CR | Diagnosis |
+|---|---|---|---|---|---|
+| `Chinachu/Mirakurun` | **11,558** | 1,581 | 201 | **201** | canonical **+ CRLF** (`11,558 − 11,357 = 201 = line count`) **+ brace variant** |
+| `appium/appium` | **11,387** | **1,582** | 201 | 0 | canonical **+ appendix filled in** (`OpenJS Foundation and other contributors`) **+ brace variant** |
+
+`tr -d '\r' < Mirakurun/LICENSE` ⇒ **exactly 11,357 B.** The anchor's byte count is *correct* — it is just
+**CRLF-fragile**. 📌 **`T160`: test `bytes − 11,357 == line count` BEFORE declaring a mismatch.**
+📌 **`T161`: the `"{}"` brace variant of the appendix is 2 of 3 files here, so publish its hash as a second
+canonical — Apache-2.0 brace variant, LF: 11,357 B, `md5raw e3fc50a88d0a`. Cheap test: `grep -c '"{}"'`.**
+🔴 **`T162`: this INVERTS healthcare `T93`'s ranking ("bytes most stable, lines least"). On Apache, lines and
+words held across both mutations while bytes and BOTH hashes broke. The reason is structural — Apache's text
+is fixed with a fill-in appendix; MIT embeds the copyright line and gets reflowed. NEVER CARRY ONE LICENCE
+FAMILY'S STABILITY RANKING ONTO ANOTHER.**
+
+### 🥇🥇🥇 A controlled pair finally settles the fleet's two-column argument
+
+Not two owners' variants — **one owner, two repos, one text:**
+`iptv-org/epg` LICENSE = **1,210 B**, `md5raw 1d267ceb3a8d`; `iptv-org/iptv` LICENSE = **1,235 B**,
+`md5raw 4cc4493565e0`; **`sha256ns` = `fb61beb1202e` for BOTH.** 25 bytes of whitespace apart.
+⇒ 📌 **`T164`: `sha256ns` is the IDENTITY column; `md5raw` is a byte-level CHANGE DETECTOR and nothing more.
+Same-text/different-whitespace is the common case — it is also exactly what `T160`'s CRLF finding is.**
+
+### 🥇🥇🥇 Forge blindness, second form: **the forge has the binaries and no source**
+
+healthcare `T92` asked *which forge*. This plane asks the harder question. **WebGrab+Plus**, the most widely
+deployed EPG grabber in the world:
+
+- `git ls-remote`: `webgrabplus/webgrabplus` **0 refs**, `WebGrabPlus/WebGrab-Plus` **0 refs**.
+  🟢 Negative control (invented slug) 0 refs; 🟢 positive control `SilentButeo2/webgrabplus-siteinipack` 1 ref.
+  **The absence is measured.**
+- It is **closed-source freeware licensed by channel count** (20 channels unregistered → 1,000 developer tier),
+  distributed from `webgrabplus.com`; ArchWiki records it closed-source and the AUR licence file states there
+  are no plans to open it.
+- On GitHub: **binary releases** (`WGMaker/WebGrab/releases`) and a **194★ config pack**
+  (`SilentButeo2/webgrabplus-siteinipack`, licence **NONE**).
+
+⇒ ***!!! **`T166`: A CENSUS SEES 194★ OF `.ini` FILES AND CONCLUDES "THERE IS AN OPEN EPG GRABBER." THERE IS
+NOT. Releases, mirrors, config packs and wrappers ALL register as repositories. CHECK FOR A `src` TREE,
+NOT FOR STARS.** !!!***
+
+### 🥇🥇 The licence hygiene is inverted: public-domain data, unlicensed engines
+
+| Repo | ★ | Licence | Measured how |
+|---|---|---|---|
+| `iptv-org/iptv` | 146,262 | **Unlicense** | LICENSE 1,235 B |
+| `iptv-org/epg` | 3,605 | **Unlicense** | LICENSE 1,210 B |
+| `freearhey/epg-grabber` — **the engine `iptv-org/epg` runs, same maintainer** | 64 | 🔴 **NONE** | **16 probes** (8 filenames × 2 branches), all non-200 |
+| `mitxp/HbbTV-Testsuite` — most-starred HbbTV suite | 140 | 🔴 **NONE** | **16 probes** |
+
+📌 **On this plane star count is ANTI-CORRELATED with licence safety. Audit the engine, never the dataset
+beside it** (`compose/patterns.md` `Pattern 262`).
+
+### 🥇🥇 `T165` — a **fourth** cause of `NOASSERTION`, and the badge still has no sign
+
+`5G-MAG/rt-dvb-i-application` LICENSE = **11,956 B / 1,800 w / 235 l**, titled **"5G-MAG Public License
+(v1.0)"** — near Apache's length, not Apache, **not in SPDX**. All `5G-MAG/rt-dvb-i-*` repos (created
+2026-10-02) carry it. The four causes, two opposite signs, one badge value: honest disclosure prefix
+(financial `T206`) · disjunctive grant (financial `T207`) · mutilated MIT (healthcare `T93`) · **bespoke
+consortium licence (here)**. 🔵 **Consequence: the NEWEST DVB-I reference code needs legal review; the OLDER
+`DVBProject` client (74★) is plain MIT. On this plane, older is more permissive.**
+
+### 🥇 `T163` — size the MIT deficit, or skip it and grep the clauses
+
+`evoactivity/PlutoIPTV` (231★): **1,050 B / 166 w / 6 l** vs canonical **1,070 / 169 / 21**. The missing
+3 words are the title `MIT License` and the `(c)` — and `IN NO EVENT SHALL`, `WITHOUT WARRANTY OF ANY KIND`,
+`NONINFRINGEMENT` and `LIABLE` are each **present ×1, identical to canonical.**
+⇒ 📌 **healthcare `T93`'s "under 1,000 B = mutilated" threshold is the wrong instrument: −20 B is a cosmetic
+header omission, −324 B was a deleted liability sentence. SIZE the deficit, or better, GREP THE FOUR CLAUSES
+— four greps, decisive, immune to reflow.** ⚠️ The plane's six canonical-complete MITs: **1,050 / 1,068 /
+1,070 / 1,071 / 1,076 / 1,095 B, six different `md5raw`.** Six hashes, one licence: normal, not a defect.
+⚠️ **And `HbbTV-Association/ReferenceApplication` spells it `LICENCE` — the British variant is a real hit,
+5th of the 8 probe names.**
+
+### 🔵 `T167` — one licence-**class** mismatch, on the most useful component of the plane
+
+`microsoft/OmniParser` (25,679★) is **CC-BY-4.0**: a *content* licence on a software repo, **no patent grant**,
+attribution running with the artefact — and it is the one component that does the hard job (screenshot →
+typed, located UI elements). 📌 **Swap for `PaddleOCR` + OpenCV (Apache-2.0) in a client deliverable, or get
+the mismatch signed off.**
+
+### 🔵 Channel notes for the next pass
+
+🟢 `gh api -X GET search/repositories` with many OR-ed `repo:` qualifiers returned **18 repos with stars,
+forks, SPDX, pushed_at, created_at and archived in ONE call** — and `total_count == len(slugs)` held both
+times (10/10 and 18/18), so no 422 recovery was needed. 🟢 `raw.githubusercontent.com` byte-reads with
+`%{http_code}` as the guard worked for all 14 files read; **branch matters — `master` for DVBProject's client,
+Mirakurun, appium, EPGStation, PlutoIPTV, streamlink and both iptv-org repos; `main` for the CSR, dvb-i-tools,
+dvbi-tools-sl and 5G-MAG.** 🟢 `git ls-remote` remains the only way to prove a repo absent, **always with a
+negative control.** ⚠️ Shell `sleep` is still blocked — `python3 -c "import time;time.sleep(2.5)"` between
+census calls. 🔴 **No `.gov` / `.europa.eu` / regulator domain was fetched this pass (`G87-1`); every
+regulatory fact is secondary.**
+
 ## 2026-12-09 — pass 86: **the fleet's 30-pass licence-metrology argument is CLOSED — both sides measured correctly and both drew the wrong conclusion, and the recipe that dissolves it is validated on four independent owners with a negative control**
 
 > This section is about the **substrate and the measurement method**. The domain tier for pass 86

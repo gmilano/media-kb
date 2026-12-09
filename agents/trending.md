@@ -9,6 +9,55 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 87: the prominence & findability plane — **the agent tier is not thin, it is ZERO, and for once that is a MEASUREMENT: `channel prominence` returns 3 repositories on all of GitHub and none of the three is about television**
+
+**What is new this week on this plane.** Three of the plane's tools are younger than ten weeks, and one was
+pushed on the day of this pass:
+
+| Repo | ★ | Licence | created_at | pushed_at | Note |
+|---|---|---|---|---|---|
+| [paulhiggs/dvb-i-tools](https://github.com/paulhiggs/dvb-i-tools) | 13 | BSD-2-Clause | 2021-04-22 | **2026-12-09** | The service-list validator, pushed **today**. The only compliance-shaped tool on the plane. |
+| [nicholas-fr/dvbi-tools-sl](https://github.com/nicholas-fr/dvbi-tools-sl) | 0 | MIT | **2026-12-01** | 2026-12-08 | **Eight days old.** Canonical MIT, 1,071 B. |
+| [5G-MAG/rt-dvb-i-application](https://github.com/5G-MAG/rt-dvb-i-application) | 0 | NOASSERTION | **2026-10-02** | 2026-10-21 | Bespoke "5G-MAG Public License (v1.0)" — see `repos/trending.md`. |
+| [5G-MAG/rt-dvb-i-service-list-registry](https://github.com/5G-MAG/rt-dvb-i-service-list-registry) | 0 | NOASSERTION | **2026-10-02** | 2026-10-21 | Same licence. 0★/0 forks. |
+
+🔵 **Supply before community, a third time** (after healthcare `c28` and this KB's `c27`): four repositories,
+**0★ between three of them**, and the whole plane's star ceiling is **74★**. Read `created_at`, not just
+`pushed_at`.
+
+### 🔴 The agentic layer, measured — and the number is zero
+
+| Query | Total repos | Genuine on-plane |
+|---|---|---|
+| `channel prominence` | **3** | **0** — a sleep-staging network (`ST-USleepNet`), a `Digitalworld`, a `social-share-grid` |
+| `TV findability` | 1,473 | **0 in the top 8** — `MovieBox-Tui`, `castor`, `ps5-patchdl`… ("TV" matches everything, GitHub ORs the terms) |
+| `service list DVB-I` | **10** | **8 — the cleanest token this KB has measured** |
+| `DVB-I` | 147 | 6 of the top 8 |
+
+⇒ **There is no prominence agent, no prominence linter, no prominence test suite anywhere.** What exists is
+**seven generic repositories** that would have to be wired together by hand: `browser-use` (123,114★ MIT),
+`PaddleOCR` (94,074★ Apache-2.0), `tesseract` (77,841★ Apache-2.0), `OmniParser` (25,679★ **CC-BY-4.0**),
+`appium` (22,309★ Apache-2.0), `OpenAdapt` (1,918★ MIT) — and `rokudev/automated-channel-testing` (87★),
+🔴 **which is ARCHIVED.**
+
+### 🥇 The finding that matters most to a studio or a platform
+
+**The regulator looks at a rendered home screen. Every open tool on this plane reads XML.**
+Australia's framework (**commenced 2026-01-10**) tests whether five named apps are visible *without any user
+interaction*, at similar size and shape, in the same area of the UI. Ofcom's final rules (**2026-11-27**) test
+tile position on ~14–15 platforms. `paulhiggs/dvb-i-tools` validates a **service-list document** — a different
+object entirely. **Both layers are real, maintained and permissive. Neither can answer the question asked.**
+⇒ The rig that would close the gap is `compose/patterns.md` `Pattern 258`; it is assembled entirely from
+permissive parts and 🔴 **it was NOT executed this pass** (`G87-7` — no device driven, no frame captured).
+
+### 🥇 And the plane's one genuinely archived vendor
+
+`rokudev/automated-channel-testing` (87★, NOASSERTION, `archived: true`, last push 2026-10-15) is the only
+**platform-vendor** device-automation harness on the plane — from the vendor with the largest US TV-OS share
+(Roku OS: 28% of US TV-OS usage per Parks Associates, April 2026; 10.2% globally). **It is read-only.**
+⇒ 📌 **When the obligation is new and the vendor harness is archived, the measurement has to be built from
+generic parts. That is a services engagement, not a procurement.**
+
 ## 2026-12-09 — pass 86: the terrorist & violent-extremist-content removal-order plane — **the first plane in 86 passes whose middle layer is NOT empty, and the first where a census over the duty's own legal vocabulary would have published a confident false zero over a 1,089★ Apache-2.0 ecosystem running in production**
 
 **Censused in this KB *before* searching**, `grep -ric` across all 8 files: `terrorist content` **0**,

@@ -9219,3 +9219,79 @@ numeric in three regions plus a fourth that removed the court-order precondition
 (~97,900★), **middle layer strong and in production** — and what is empty is the **compliance
 envelope**: the clock, the evidence, the routing. 🥇 **First plane in 86 passes where the gap is
 not "nobody built the tool" but "everybody built the tool and nobody built the proof".**
+
+## Pass 87 (2026-12-09) — the prominence & findability plane: **the newest obligation this KB has measured, a permissive substrate with a 74★ ceiling, and a measurement layer of exactly zero — the first plane where the regulator and the code are looking at two different objects**
+
+### 1. The obligation is months old, not years old — and that is what makes it sellable
+
+Every other compliance plane in this KB rests on an instrument from 2013–2024. This one went live **this year**:
+
+| Jurisdiction | Instrument | Status measured | Who is bound |
+|---|---|---|---|
+| **Australia** | TV prominence framework (Communications Legislation Amendment (Prominence and Anti-siphoning) Act) | 🔴 **COMMENCED 2026-01-10** — ACMA administering and enforcing | **Device manufacturers** |
+| **UK** | Media Act 2024, Part 1 — PSB prominence on connected TV | 🔴 **FINAL RULES PUBLISHED 2026-11-27** (draft code Jan 2026, responses due 2026-03-25) | **Platform / UI operators** (~14–15 named) |
+| **Germany** | MStV §§ 79–87 findability; §84 public-value list | In force; consolidated text (7th amending treaty) **in force 2025-12-01**; further reform key points adopted 2025-10-22 | Media platforms, **user interfaces**, intermediaries |
+| **EU** | AVMSD **Art. 7a** | 🟡 **OPTIONAL**, "general interest" undefined; France presented its implementation to the Audiovisual Working Party **2026-03-26**, flagging set-top-box/smart-TV scope problems | Member States, at their discretion |
+| **Italy** | LCN / EPG ordering + AGCOM guidelines | In force | Platforms, via channel numbering |
+| **Canada** | CRTC **BRP 2026-95** (2026-05-21) | 🟡 **Outcomes, not rules — no immediate obligations**; tailored conditions of service consulted autumn 2026 | Online undertakings |
+| **Brazil** | PL 8.889/2017 (VOD) — 10% quota **plus prominence mandates** | 🟡 Passed the Chamber **2025-11-05**; Senate vote not confirmed | VOD platforms |
+| **United States** | — | 🔴 **NONE MEASURED** | — |
+
+⇒ 🥇 **`T170`: THE HARDNESS HIERARCHY IS `APAC (Australia) > EMEA (UK, DE) > LATAM (Brazil, pending) > NORTH AMERICA (nothing binding)`.**
+📌 **This is the THIRD independent falsification in 24 hours of the fleet prior that "North America leads on
+technical rules" — after healthcare `c28` (China most prescriptive on dose) and financial `c28`. The prior is
+dead; stop carrying it.** And note *what kind* of leader Australia is: it binds the **manufacturer**, writes the
+**app names into the regime** (ABC iview, SBS On Demand, 7plus, 9Now, 10), and specifies **visible without any
+user interaction, similar size and shape, same area of the UI** — the most *testable* obligation on the plane.
+
+### 2. The regulator looks at a rendered screen; every open tool looks at an XML document
+
+This is the structural finding of the pass. The compliance object is a **home screen**: tiles, positions,
+sizes, scroll depth. The entire open substrate — `dvb-i-tools`, the DVB-I reference client, the CSR, the HbbTV
+reference app, every EPG grabber — operates on **service lists, channel lists and EPG XML**. Both layers are
+real, maintained and (mostly) permissive. **Neither one can answer the regulator's question.**
+⇒ **`channel prominence` = 3 repositories on GitHub, 0 genuine. There is no checker. The gap is not funding
+or maturity: nobody has connected a screenshot to a legal requirement.**
+
+### 3. A permissive substrate with a 74★ ceiling, and supply arriving before community
+
+The on-plane maximum is **`DVBProject/DVB-I-Reference-Client` at 74★** (MIT). The validator is **13★**
+(BSD-2, pushed 2026-12-09). A second validator, `nicholas-fr/dvbi-tools-sl` (MIT), was **created 2026-12-01 —
+eight days before this pass — and sits at 0★**. The 5G-MAG reference family was **created 2026-10-02**, also 0★.
+⇒ 🔵 **The same pattern healthcare `c28` and media `c27` recorded: in empty planes, SUPPLY ARRIVES BEFORE
+LICENCE HYGIENE AND BEFORE COMMUNITY. Read `created_at`, not just `pushed_at`** — and here `created_at` says
+three of the plane's tools are younger than ten weeks.
+
+### 4. Licence hygiene is inverted on this plane: the data is public domain, the engines are unlicensed
+
+- `iptv-org/iptv` (146,262★) and `iptv-org/epg` (3,605★): **Unlicense** — public domain.
+- `freearhey/epg-grabber` (64★), **the engine `iptv-org/epg` runs, same maintainer**: 🔴 **no licence file,
+  measured at 16 probes** (8 filenames × 2 branches) ⇒ **all rights reserved.**
+- `mitxp/HbbTV-Testsuite` (140★), the most-starred HbbTV test suite: 🔴 **no licence file, 16 probes.**
+- **WebGrab+Plus**, the most widely deployed EPG grabber in the world: **closed-source freeware licensed by
+  channel count**, source on no forge; GitHub holds only its **binaries** and a 194★ config pack (`T166`).
+
+⇒ 📌 **On this plane, star count is anti-correlated with licence safety. Audit the ENGINE, never the DATASET
+that ships beside it** (`repos/foundations.md` `T166`, `compose/patterns.md` `Pattern 262`).
+
+### 5. Four corrections to the fleet's own licence metrology, all measured today
+
+1. **`T160`** The Apache-2.0 byte anchor (11,357 B) failed twice here — **CRLF (+201 B, exactly one CR per
+   line)** and a **filled-in appendix (+30 B)**. `bytes − 11,357 == line count` ⇒ CRLF; `tr -d '\r'` restores
+   the anchor **to the byte**.
+2. **`T161`** The `"{}"` brace variant of the appendix is **2 of 3 files here**. Second canonical published:
+   **11,357 B / `md5raw e3fc50a88d0a`** (brace variant, LF).
+3. **`T162`** healthcare `T93`'s ranking ("bytes most stable, lines least") is **inverted for Apache**
+   (lines and words held; bytes and both hashes broke) and the explanation is structural, not statistical.
+4. **`T163`/`T164`** The MIT byte threshold is the wrong instrument — **size the deficit, or better, grep the
+   four clauses**; and a **controlled same-owner pair** (1,210 B vs 1,235 B, different `md5raw`, **identical
+   `sha256ns`**) shows `sha256ns` is the identity column and `md5raw` only a change detector.
+
+### 6. What this means for an engagement
+
+The buyer is a **device manufacturer** (Australia), a **TV-OS platform** (UK), or a **broadcaster proving it was
+wronged** (everywhere). The deliverable is a **dated evidence pack per firmware release**, not software.
+The margin is in the recurrence and in defensibility before a regulator — the same shape healthcare `c28`
+found in an NHS tender and this KB found on the quota plane in pass 85, now reached a third time from a third
+direction. 🥇 **And the moat is real for once: the rule-packs (which app, which position, which jurisdiction,
+which date) exist in no repository on earth.**

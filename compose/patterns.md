@@ -13405,3 +13405,129 @@ Discord, Matrix.org and Notion** to **vocabulary** blindness.
    say which you checked.** ⚠️ **`G86-11`: for this plane I checked GitHub only.**
 7. **Assert `total_count == len(slugs)`** on every batched `repo:` query, and run the
    422 → `ls-remote` → `in:name` recovery on anything missing (`T157`).
+
+## Pattern 258 — The prominence audit rig: screenshot in, dated evidence pack out (pass 87, 2026-12-09)
+
+**The problem.** Australia's framework (commenced 2026-01-10) requires five named apps to be **visible
+without any user interaction, of similar size and shape, in the same area of the UI** as other streaming
+apps. Ofcom's regime requires designated PSB apps to be **appropriately prominent** on ~14–15 platforms.
+Both are questions about a **rendered screen**, and every open tool on the plane reads **XML**.
+
+**The rig — all components verified 2026-12-09, licences byte-read:**
+
+1. **Capture.** [`appium/appium`](https://github.com/appium/appium) (22,309★, **Apache-2.0**) drives the
+   device: Android TV / Fire TV / Google TV over ADB, tvOS over XCUITest. Fixed sequence: cold boot →
+   wait for home → full-frame screenshot → no scroll → second screenshot after one scroll. **The no-scroll
+   frame is the legally interesting one**, because "visible without user interaction" is defined on it.
+   *Roku:* [`rokudev/automated-channel-testing`](https://github.com/rokudev/automated-channel-testing) (87★)
+   is the vendor harness — 🔴 **archived, NOASSERTION**; treat it as reference, not a dependency.
+2. **Tile detection.** [`microsoft/OmniParser`](https://github.com/microsoft/OmniParser) (25,679★) turns the
+   frame into typed, located UI elements. ⚠️ **CC-BY-4.0 — a content licence, no patent grant (`T167`).**
+   **Permissive substitute:** [`PaddlePaddle/PaddleOCR`](https://github.com/PaddlePaddle/PaddleOCR) (94,074★,
+   Apache-2.0) + OpenCV template matching on app icons. Worse at layout, clean on licence. **Choose before
+   the statement of work, not after.**
+3. **Identify.** Match detected tiles to app identities. App *names* are OCR-able; app *icons* are the
+   reliable key — keep a per-jurisdiction icon set as fixtures.
+4. **Compare.** Load the jurisdiction rule-pack (`Pattern 263`) and assert: required set present, position
+   within the required band, bounding-box area within tolerance of peer tiles, scroll depth = 0.
+5. **Evidence.** Emit the screenshot, the detection overlay, the assertion table, the device/firmware/date,
+   and a hash of all of it. **This artefact is the product.**
+
+**What this is not.** It is not a judgment about "appropriate" prominence — that is Ofcom's to make. It is a
+**measurement with a date on it**, which is what nobody currently has.
+
+🔴 **UNEXECUTED.** No device was driven and no frame was captured in this pass (`G87-7`). Step 1 against a
+single Android TV emulator is the cheapest possible proof and needs no client hardware.
+
+## Pattern 259 — Publish the regulated channel order as a DVB-I service list, and validate it in CI (pass 87, 2026-12-09)
+
+If you control the channel list rather than the device, the obligation becomes a **document** problem, and
+here the tooling is genuinely good and genuinely permissive.
+
+1. Author the service list with the schema used by
+   [`DVBProject/DVB-I-Reference-Client`](https://github.com/DVBProject/DVB-I-Reference-Client) (74★, **MIT**).
+2. Register it so devices can find it:
+   [`DVBProject/DVB-I-Reference-CSR`](https://github.com/DVBProject/DVB-I-Reference-CSR) (14★, **MIT**).
+3. **Gate every change on the validator:**
+   [`paulhiggs/dvb-i-tools`](https://github.com/paulhiggs/dvb-i-tools) (13★, **BSD-2-Clause**, pushed
+   2026-12-09). Run it as a pre-merge check on the service-list XML. Second opinion, eight days old:
+   [`nicholas-fr/dvbi-tools-sl`](https://github.com/nicholas-fr/dvbi-tools-sl) (**MIT**, created 2026-12-01).
+4. Prove each entry resolves: [`streamlink/streamlink`](https://github.com/streamlink/streamlink) (12,036★,
+   **BSD-2-Clause**) against every service URL in the list. A prominent entry that 404s is worse than absence.
+
+⚠️ **Do not reach for [`5G-MAG/rt-dvb-i-*`](https://github.com/5G-MAG) (created 2026-10-02) without legal
+review: bespoke "5G-MAG Public License (v1.0)", 11,956 B, not in SPDX (`T165`).** The older DVBProject code
+is MIT — **on this plane, older is more permissive.**
+
+## Pattern 260 — The Apache-2.0 fingerprint audit, corrected: run the CRLF test and the brace test first (pass 87, 2026-12-09)
+
+Supersedes the byte-count step in healthcare `c28`'s recipe and in this KB's `Pattern 256`.
+
+```bash
+B=$(wc -c < LICENSE); L=$(wc -l < LICENSE); CR=$(tr -cd '\r' < LICENSE | wc -c)
+# 1. CRLF test — arithmetic, not a guess:
+[ $((B - 11357)) -eq "$L" ] && echo "canonical + CRLF"      # Mirakurun: 11558 - 11357 = 201 = lines
+# 2. Normalise, THEN fingerprint:
+tr -d '\r' < LICENSE > /tmp/l.lf
+md5sum /tmp/l.lf | cut -c1-12          # 86d3f3a95c32 = canonical | e3fc50a88d0a = brace variant
+tr -d '[:space:]' < LICENSE | sha256sum | cut -c1-12   # ddacef491153 = canonical text, whitespace-blind
+# 3. Brace test — explains a residual diff of exactly 2 lines (181, 189):
+grep -c '"{}"' LICENSE                 # 1 = brace variant (2 of 3 files on this plane)
+```
+
+📌 **Report `sha256ns` as the identity and `md5raw` only as a change detector (`T164`).** A same-owner pair
+(`iptv-org/epg` 1,210 B vs `iptv-org/iptv` 1,235 B) has **two `md5raw` values and one `sha256ns`** — and
+`sha256ns` is the one telling the truth.
+
+## Pattern 261 — Size the MIT deficit, or skip it and grep the four clauses (pass 87, 2026-12-09)
+
+Corrects healthcare `T93`'s "under ~1,000 B is mutilated" threshold, which would pass this plane's
+`evoactivity/PlutoIPTV` (1,050 B) as suspicious when it is substantively complete, and which depends on a
+line count that reflow destroys (6 lines vs 21).
+
+```bash
+for c in "IN NO EVENT SHALL" "WITHOUT WARRANTY OF ANY KIND" "NONINFRINGEMENT" "LIABLE"; do
+  printf '%-32s %s\n' "$c" "$(grep -c "$c" LICENSE)"
+done   # 1 1 1 1 = intact. A 0 on the first line is healthcare's mutilated MIT (liability sentence deleted).
+```
+
+📌 **Four greps, decisive, reflow-proof.** Keep the byte count only to *size* a deficit once you have one:
+**≤ ~50 B = cosmetic header or punctuation (PlutoIPTV: the title line and the `(c)`, 20 B, 3 words);
+≥ ~300 B = a deleted clause (healthcare: 324 B, the liability limitation).**
+
+## Pattern 262 — Audit the engine, not the dataset shipped beside it (pass 87, 2026-12-09)
+
+The plane's trap, and it costs nothing to avoid:
+
+| What you are tempted to adopt | What you actually depend on | Measured licence |
+|---|---|---|
+| `iptv-org/epg` (3,605★) | `freearhey/epg-grabber` (64★) — the engine it runs, same maintainer | **Unlicense** data, 🔴 **NO LICENCE** engine (16 probes) |
+| "the 194★ WebGrab+Plus repo" | WebGrab+Plus itself | 🔴 **Closed-source freeware, channel-count tiers**; GitHub has **binaries + config only** (`T166`) |
+| `mitxp/HbbTV-Testsuite` (140★) | the test suite itself | 🔴 **NO LICENCE** (16 probes) |
+
+**The check, before any adoption decision:**
+```bash
+for f in LICENSE LICENSE.md LICENSE.txt license.txt LICENCE COPYING COPYING.txt LICENSE-MIT; do
+  for br in main master; do
+    curl -s -o /tmp/b -w "%{http_code} $br/$f\n" "https://raw.githubusercontent.com/$SLUG/$br/$f"
+  done
+done   # 16 probes. %{http_code} is the guard — a 404 BODY IS NOT EMPTY (c27 Trend 89).
+```
+⚠️ **`LICENCE` (British spelling) is a real hit: `HbbTV-Association/ReferenceApplication` uses it.**
+⚠️ **And `ls` the repo for a `src` tree. Releases, mirrors, config packs and wrappers all look like
+repositories in a census; none of them is source you can build on (`T166`).**
+
+## Pattern 263 — One rig, four regimes: what changes is WHO is audited and WHAT counts as evidence (pass 87, 2026-12-09)
+
+The rule-pack `Pattern 258` loads. **No repository on earth holds this as data — writing it down is the moat.**
+
+| Regime | Bound party | The testable assertion | Evidence a regulator would accept |
+|---|---|---|---|
+| **Australia** (commenced 2026-01-10, ACMA) | **Manufacturer** of the device | Five named apps (ABC iview, SBS On Demand, 7plus, 9Now, 10) **pre-installed and visible with no user interaction**, similar size/shape, same UI area; live-TV icon present where required | Per-model, per-firmware screenshot set at first boot. ACMA reported **high compliance** in the first six months, with a few devices where apps or the live-TV icon **may be out of view** — i.e. the regulator is already measuring exactly this |
+| **UK** (Media Act 2024; final rules 2026-11-27) | **Platform / UI operator** (~14–15: Fire TV, Android/Google TV, tvOS, webOS, Roku OS, Tizen, Sky Q & Entertainment OS, Virgin Media, Freely) | Designated PSB player apps appropriately prominent; the **January 2026 draft** proposed "within the first nine tiles" ⚠️ **unverified against the final code (`G87-2`)** | Tile index per platform build + the PSB's own SoPP |
+| **Germany** (MStV §§ 79–87, §84) | Media platforms, **user interfaces**, intermediaries | Public-value offers, selected by tender and **published in a ranked order**, easy to find on the UI | Position evidence against the published ranked list ⚠️ **no 2026 list located (`G87-4`)** |
+| **Canada** (CRTC BRP 2026-95, 2026-05-21) | Online undertakings | 🟡 **Outcomes only** — availability, prominence, **transparent measurement**; no immediate obligations; the Online Streaming Act **forbids** mandating an algorithm or source code | Standardised metrics reporting. 🥇 **A regime that bans prescribing the mechanism can only be satisfied by MEASUREMENT — this is the one regime that structurally requires the thing nobody has built** |
+
+🔵 **Sell the rig once, sell the rule-pack four times.** And note the asymmetry worth naming to a client:
+**Australia audits a device at manufacture, the UK audits a UI build, Germany audits against a list, Canada
+audits a report.** The capture layer is identical in all four; only the assertion and the artefact change.

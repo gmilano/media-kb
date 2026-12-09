@@ -7981,3 +7981,54 @@ record. ⇒ **The engine is free and in production. The regulated artefact — t
 nobody has written.** That is the inverse of healthcare `c28`, where the obligation was old and
 the middle layer empty: here the middle layer is strong and the **compliance envelope** is empty.
 See `compose/patterns.md` `Pattern 254`.
+
+## Pass 87 (2026-12-09) — the prominence & findability plane: **the obligation is the NEWEST this KB has measured (Australia commenced 2026-01-10, Ofcom's final rules 2026-11-27) and the agent tier is ZERO — not thin, zero: `channel prominence` returns 3 repositories on GitHub and none of the three is about television**
+
+> **The plane.** A legal duty that a given channel or app be *findable* on a television user interface:
+> pre-installed, visible without scrolling, of comparable size, in a prescribed position or order.
+> It is machine-checkable in principle — a screenshot plus an ordered list of required apps is all the
+> evidence needed — and **no open-source checker exists.**
+>
+> **Why this plane is the inverse of pass 86.** Pass 86 found a strong middle layer and an empty
+> compliance envelope. Here the compliance envelope is the *only* thing a buyer wants, the substrate
+> is permissive and alive, and what is missing is the **measurement**: the rig that looks at a TV home
+> screen and says *yes, iview is in the top row, here is the dated proof.*
+
+### The agent tier, measured — 7 real repositories, and not one of them is a prominence agent
+
+Every row verified 2026-12-09 via `gh api -X GET search/repositories` (stars, forks, SPDX, pushed/created,
+archived flag) and, where the licence mattered, by **byte-reading the LICENSE file** from
+`raw.githubusercontent.com` with `%{http_code}` as the guard.
+
+| Repo | ★ | Forks | Licence (SPDX) | Last push | What it would do on this plane |
+|---|---|---|---|---|---|
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,114 | 13,797 | MIT | 2026-12-09 | The only large, permissive, *maintained* UI-driving agent. Drives a browser, **not** a TV — usable for the web storefronts of a platform, not for its on-device home screen. |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 94,074 | 11,788 | Apache-2.0 | 2026-12-03 | Reads the app names off a captured home-screen frame. The patent-granting alternative to OmniParser. |
+| [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | 77,841 | 10,943 | Apache-2.0 | 2026-12-09 | Same job, older, lighter, worse on stylised TV typography. |
+| [microsoft/OmniParser](https://github.com/microsoft/OmniParser) | 25,679 | 2,242 | **CC-BY-4.0** | 2026-11-25 | Parses a screenshot into *typed, located UI elements* — exactly the tile-detection step this plane needs. ⚠️ **A content licence on a software repo: no patent grant, attribution running with the artefact.** See `T167`. |
+| [appium/appium](https://github.com/appium/appium) | 22,309 | 6,301 | Apache-2.0 | 2026-12-09 | Drives the device itself (Android TV / Fire TV via ADB, tvOS). The capture end of the rig. LICENSE byte-read: **11,387 B** — see `T160`. |
+| [OpenAdaptAI/OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt) | 1,918 | 285 | MIT | 2026-12-09 | Records and replays GUI process traces. The permissive fallback for "navigate three menus deep, then capture". |
+| [rokudev/automated-channel-testing](https://github.com/rokudev/automated-channel-testing) | 87 | 48 | NOASSERTION | 2026-10-15 | 🔴 **ARCHIVED (`archived: true`).** The only *platform-vendor* device-automation harness on the plane, from the vendor with the largest US TV-OS share — and it is read-only. |
+
+🔴 **`T168` — THE AGENT TIER IS ZERO AND THE MEASUREMENT PROVES IT, IT IS NOT AN IMPRESSION.**
+`channel prominence` on GitHub returns **3 repositories in total**: `jingyingma01/ST-USleepNet` (a sleep-staging
+network, 10★), `digisarah14/Digitalworld` (6★) and `solodev/social-share-grid` (0★). **Zero genuine.**
+`TV findability` returns 1,473 — and **none of the top eight is on-plane** (`mesamirh/MovieBox-Tui`,
+`stupside/castor`, `knutwurst/ps5-patchdl`…), because GitHub ORs the terms and "TV" matches everything.
+⇒ **There is no prominence agent, no prominence linter, no prominence test suite.** Seven generic repos,
+wired together by hand, is the entire available answer — and that wiring is `compose/patterns.md`
+`Pattern 258`.
+
+🥇 **`T169` — FIFTH INDUSTRY, SAME SINGLE SURVIVING VOCABULARY RULE.** The token naming the **artefact**
+is clean; the token naming the **concept** is noise or empty. On this plane: `service list DVB-I` = **10 hits,
+8 on-plane — the cleanest token this KB has ever measured**; `DVB-I` = 147 with 6 of the top 8 on-plane;
+`HbbTV` = 195. Against `channel prominence` = 3 / 0 genuine and `TV findability` = 1,473 / 0 on-plane.
+⇒ **Search for the file format, never for the duty.**
+
+### What a client actually buys here
+
+Not a licence. **A dated evidence pack**, re-run every firmware release, that says which required apps were
+on the first screen of which device on which date — and survives a regulator asking *how do you know*.
+Australia's framework binds the **manufacturer**; the UK's binds the **platform**; Germany's privileges a
+**ranked list**; Canada's asks for **transparent measurement** and forbids mandating the algorithm.
+Four regimes, one rig, four different definitions of who is audited — `Pattern 263`.

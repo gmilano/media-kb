@@ -4545,3 +4545,43 @@ a client who buys it from a vendor is overpaying.** The engagement is the layer 
 None of the three exists in any repository measured this pass. **That is the whole opportunity, and
 it is a recurring measurement-and-defence service, not a licence sale** — the same conclusion
 this KB reached on the quota plane in pass 85, arrived at from an entirely different direction.
+
+## Pass 87 (2026-12-09) — findability platforms: **real running systems that already hold the channel order — and the one category that does not exist anywhere, which is the product**
+
+> The Odoo-equivalents for this plane are media servers and DVB backends: systems that already model a
+> channel list, a channel *number*, and an EPG. The prominence obligation is a constraint **on an ordering
+> these systems already compute**, which is why they are the right place to prototype.
+
+| Platform | ★ | Licence | Last push | Why it is the right starting point | Copyleft risk for a client build |
+|---|---|---|---|---|---|
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,319 | GPL-2.0 | 2026-12-08 | A complete, self-hostable media server with its own client UIs on **Android TV, Fire TV, Roku, webOS and Tizen** — the same five surfaces the regulators name. Prototype an ordering policy here and you can see it on the actual devices. | 🔴 GPL-2.0. Fine for an internal audit rig; **do not fork it into a client-branded product** without review. |
+| [tvheadend/tvheadend](https://github.com/tvheadend/tvheadend) | 3,599 | GPL-3.0 | 2026-12-07 | Models **LCN** (logical channel number) natively — the oldest prominence instrument there is, and still the one Italy's regime is built on. | 🔴 GPL-3.0. |
+| [Chinachu/Mirakurun](https://github.com/Chinachu/Mirakurun) | 798 | **Apache-2.0** | 2026-11-24 | Japan's ISDB tuner server. **Permissive**, and the APAC-native half of the stack. LICENSE byte-read: 11,558 B = canonical + CRLF (`T160`). | 🟢 Apache-2.0. |
+| [l3tnun/EPGStation](https://github.com/l3tnun/EPGStation) | 651 | **MIT** | 2026-12-05 | The recording/EPG front end that runs on Mirakurun. **1,068 B canonical MIT.** Together with Mirakurun this is the only fully permissive end-to-end channel+EPG stack measured on the plane. | 🟢 MIT. |
+| [DVBProject/DVB-I-Reference-Client](https://github.com/DVBProject/DVB-I-Reference-Client) | 74 | **MIT** | 2026-11-17 | The reference implementation of **DVB-I service lists** — the standardised way to *publish* a channel list, including its order, to a TV. If a regulator ever demands a machine-readable channel ordering, this is the format it will be in. | 🟢 MIT. |
+| [DVBProject/DVB-I-Reference-CSR](https://github.com/DVBProject/DVB-I-Reference-CSR) | 14 | **MIT** | 2025-09-23 | The Central Service Registry: how a device *discovers* which service lists exist. | 🟢 MIT (canonical, 1,070 B — this pass's control file). |
+| [paulhiggs/dvb-i-tools](https://github.com/paulhiggs/dvb-i-tools) | 13 | **BSD-2-Clause** | **2026-12-09** | A **validator** for service lists and content-guide queries. Pushed on the day of this pass. 🥇 **The only compliance-shaped tool on the plane, and it validates the *document*, never the *screen*.** | 🟢 BSD-2. |
+| [HbbTV-Association/ReferenceApplication](https://github.com/HbbTV-Association/ReferenceApplication) | 90 | **MIT** | 2026-03-03 | The broadcast-app surface where an EMEA "red button" prominence requirement actually lands. ⚠️ File is `LICENCE`, not `LICENSE`. | 🟢 MIT. |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 333 | GPL-3.0 | 2026-11-28 | Broadcast MAM + playout automation, EBU Core catalogue. ⚠️ **Resolves an open question: web sources could not state its licence — it is GPL-3.0, measured.** | 🔴 GPL-3.0. |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 5,209 | **AGPL-3.0** | 2026-12-05 | Video CMS with its own catalogue and featured/front-page ordering. ⚠️ **Also resolves an unknown: AGPL-3.0, measured — the network-copyleft case, the single worst licence class for a hosted client deliverable.** | 🔴🔴 AGPL-3.0. |
+| [5G-MAG/rt-dvb-i-service-list-registry](https://github.com/5G-MAG/rt-dvb-i-service-list-registry) | 0 | NOASSERTION | 2026-10-21 | The newest service-list registry implementation. ⚠️ **Bespoke "5G-MAG Public License (v1.0)" (`T165`) — not SPDX, needs legal review.** | ⚠️ Unknown class. |
+
+### 🔴 The category that does not exist — and it is the product
+
+Searched and **not found, anywhere, under any licence**:
+
+1. **A prominence auditor.** Point it at a device, get back "required app `iview` found at row 1, position 3;
+   required app `10` NOT VISIBLE without scrolling; evidence: `screenshot-2026-12-09.png`".
+   Nearest existing thing: `paulhiggs/dvb-i-tools`, which validates a **service-list XML document** — a
+   different object from the **rendered home screen** the regulator actually looks at.
+2. **A jurisdiction rule-pack.** The Australian five-app set, the UK's designated-app list and tile-position
+   test, Germany's §84 ranked public-value list, Canada's outcome metrics — as data, versioned, diffable.
+   **No repository holds any jurisdiction's required-app list in machine-readable form.**
+3. **A device-farm harness that is not archived.** The only platform-vendor harness,
+   `rokudev/automated-channel-testing`, is **archived** (`archived: true`, 87★).
+
+⇒ **The whole opportunity is here, and it is the same conclusion this KB reached on the quota plane (pass 85)
+and the dose plane in healthcare (`c28`), arrived at from a third direction: the deliverable is a recurring,
+defensible MEASUREMENT SERVICE, not a licence sale.** The substrate to build it is permissive and alive
+(MIT/BSD/Apache: DVB-I client, dvb-i-tools, Mirakurun, EPGStation, Appium, PaddleOCR). The rig is
+`compose/patterns.md` `Pattern 258`; the rule-pack is `Pattern 263`.

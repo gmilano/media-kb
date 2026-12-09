@@ -2856,6 +2856,44 @@ and already in production at **Bluesky, Discord and Matrix.org** (self-declared,
 (**34%**) than across all sectors (**44%**) — so this is not a region where the duty sells itself.
 The buyer here is a platform with **non-US exposure**, not a US-only broadcaster.
 🔴 **No US state-level measurement was attempted this pass.**
+
+#### Pass 87 (2026-12-09) — the prominence & findability layer in North America
+
+🔴 **The region with NO binding prominence duty on a television interface — and the only region whose
+regulator is forbidden from prescribing the mechanism.**
+
+- **United States: nothing measured.** No federal prominence or findability obligation on a TV UI was located.
+  The US instruments on adjacent planes are about *replicas and consent* (TAKE IT DOWN Act, NO FAKES Act) and
+  about *carriage*, not about where an app sits on a home screen.
+- **Canada: CRTC `BRP 2026-95`, 2026-05-21.** Sets **outcomes, not rules** — availability, prominence, and
+  **transparent measurement** of Canadian and Indigenous content — with **no immediate obligations**; tailored
+  conditions of service were to be consulted in **autumn 2026**. 🥇 **The decisive structural fact: the Online
+  Streaming Act BARS the CRTC from requiring a specific algorithm or source code. A regulator that cannot
+  prescribe the mechanism can only ever verify the OUTCOME — which makes Canada the one jurisdiction on earth
+  whose regime structurally requires the measurement layer that does not exist.** Commissioner Bram Abramson
+  dissented on 2026-95, arguing the framework **lacks shared metadata infrastructure** — i.e. the dissent is
+  about exactly this gap.
+
+**The platforms that would be audited (US usage, Parks Associates, April 2026):** **Roku OS ~28%** and
+**Samsung Tizen ~23%** are the largest US TV-OS shares; Roku is ~**10.2% globally**. Then Amazon Fire TV,
+Google/Android TV, LG webOS, Vizio (Walmart), Comcast/Sky Entertainment OS.
+⚠️ One February 2026 survey of streaming households reports Roku OS used by **55%** of respondents — a
+different measure (household reach, not OS share). **Do not mix the two in a deck.**
+
+**Opportunities — North America**
+
+1. 🥇 **Sell the measurement into Canada, where it is the only permitted lever.** Standardised prominence
+   metrics for Canadian and Indigenous content, reported per platform per period, built on `Pattern 258`.
+   The regime cannot ask for an algorithm; it can only ask what happened.
+2. **Sell it in the US as leverage, not compliance.** With no duty, the buyer is a **broadcaster or PSB-analogue
+   in a carriage negotiation** who wants dated evidence that its app was demoted, and a **platform** that wants
+   evidence it was not. Same rig, adversarial framing.
+3. 🥇 **The export argument is the strongest US pitch and it is not about US law at all:** a US-domiciled device
+   maker shipping to Australia **is** bound by a framework that commenced 2026-01-10 and is being enforced by
+   ACMA — and the UK regime binds its TV-OS platform. **The duty reaches North American manufacturers through
+   their export markets.**
+4. **Do not sell "AI recommendation tuning" here.** In Canada it is specifically the thing the statute puts
+   out of reach.
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -6073,6 +6111,47 @@ at `Pattern 254`. ⚠️ **Context from this pass's regional search: the AI Act 
 DIGITALEUROPE is pushing for technology-neutral horizontal rules over expanded AVMSD obligations —
 so do not sell EMEA as monotonically tightening.** 🔴 **`home-affairs.ec.europa.eu`, host of the
 30-Nov-2026 evaluation, is DNS-blocked in this environment; no primary text was read.**
+
+#### Pass 87 (2026-12-09) — the prominence & findability layer in EMEA
+
+🥇 **The best-defined buyer on this plane anywhere in the world, and the deadline has already passed:
+Ofcom published FINAL rules on 2026-11-27.**
+
+- **United Kingdom — Media Act 2024, Part 1.** Ofcom published **final rules on PSB prominence on connected
+  TVs on 2026-11-27**, after a draft code (January 2026, responses due 2026-03-25). Scope named in Ofcom's
+  December 2025 recommendations: **Amazon Fire TV, Android TV, Apple tvOS, Google TV, LG webOS, Roku OS,
+  Samsung Smart Hub (Tizen), Sky Q, Sky Entertainment OS, Virgin Media, Freely** — reported as **15**
+  platforms in one account and **14** in a later one. **BBC iPlayer is automatically designated**; Ofcom
+  designates the other PSB apps. PSBs were to publish their **first SoPPs by June 2026**. The draft proposed
+  PSB players be **"immediately visible, typically within the first nine tiles"** ⚠️ **(draft language —
+  `G87-2`)**. Platforms pushed back hard: **Roku** argued Parliament *declined* a "significant" prominence
+  standard; **ITV** wanted PSB versions ranked first where a title exists on both PSB and non-PSB apps.
+- **Germany — MStV §§ 79–87 findability, § 84 public value.** Consolidated text (7th amending treaty,
+  14./26.03.2025) **in force 2025-12-01**. The Landesmedienanstalten select public-value offers **by tender
+  and publish them in a RANKED ORDER** that must be easy to find on platform and smart-TV user interfaces.
+  Further reform key points were adopted by the Rundfunkkommission on **2025-10-22**, explicitly to promote
+  findability of journalistic content. 🥇 **Germany is the only jurisdiction measured that turns prominence
+  into an ORDERED LIST — the most machine-checkable form the duty takes anywhere.**
+  ⚠️ Whether listed offers must be *privileged over others* is reported as unsettled.
+- **EU — AVMSD Art. 7a is OPTIONAL** and leaves "general interest" undefined, so each Member State sets scope.
+  **France** presented its implementation to the Council's Audiovisual and Media Working Party on
+  **2026-03-26**, flagging scope problems with **set-top boxes and smart TVs** and inconsistent national
+  schemes; France also goes beyond the EU minimum with a **60% European catalogue share**. **Italy** runs the
+  oldest version of the duty — **LCN/EPG ordering** with AGCOM guidelines, and a debate over whether a single
+  bundled "general interest" tile or separate icons is the right model. An AVMSD revision that could harmonise
+  Art. 7a is in play; **Connect Europe asked the Commission for an EU legal act** rather than 27 schemes.
+
+**Opportunities — EMEA**
+
+1. 🥇🥇 **The UK, now.** Final rules exist, the platform list is named, the designated apps are known, and the
+   obligation is on the **platform**. Deliverable: per-platform, per-build tile-position evidence
+   (`Pattern 258`) plus the SoPP-support pack. **This is the single most specified buyer on the plane.**
+2. 🥇 **Germany's ranked list is a data product.** Encode the §84 ranking as the machine-readable rule-pack of
+   `Pattern 263` — nobody has. ⚠️ **No 2026 published list was located (`G87-4`); locating it is step one.**
+3. **Italy: the LCN work is already half-built in open source.** `tvheadend` models LCN natively (GPL-3.0 —
+   internal rig only).
+4. **Sell the 27-scheme problem itself.** Art. 7a being optional and undefined means a pan-European platform
+   faces a different test per country with no common vocabulary. A cross-jurisdiction rule-pack is the asset.
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -9198,6 +9277,46 @@ SEARCHED AND NOT FOUND — the same query that returned India's rules cleanly re
 them, which is what makes the gap meaningful rather than unexamined. China was not measured on
 this plane at all**, which is a notable omission given healthcare `c28` found China the most
 prescriptive regulator on its plane.
+
+#### Pass 87 (2026-12-09) — the prominence & findability layer in APAC
+
+🥇🥇 **The hardest instrument on this plane on earth, and it is Australian — the only regime measured
+anywhere that binds the DEVICE MANUFACTURER and writes the app names into the law.**
+
+- **Australia — TV prominence framework, COMMENCED 2026-01-10.** Applies to smart TVs, streaming sticks and
+  boxes, and certain smart projectors and monitors **manufactured and supplied on or after that date** —
+  ⚠️ including a unit from an older product line if that unit was made and supplied after commencement.
+  Requirements: **pre-install and prominently display** ABC iview, SBS On Demand, 7plus, 9Now and 10 on the
+  **home screen**; apps must be **visible without any user interaction**, of **similar size and shape** to
+  other streaming apps, and in the **same area of the user interface**; a live-TV icon where required.
+  **Manufacturers carry the design duty. ACMA administers and enforces; retailers and wholesalers are not
+  penalised for selling non-compliant devices.** In its **first six months of monitoring ACMA reported high
+  compliance**, identifying **a small number of devices where some apps or the live-TV icon may be out of
+  view**. 🥇 **The regulator is already running exactly the measurement in `Pattern 258` — the market has a
+  demonstrated buyer and a demonstrated test.**
+- **Japan — no prominence regime measured.** Japan is the outlier on AI-content rules in this KB's earlier
+  passes, and on prominence nothing was located. 🔵 **But Japan supplies the plane's only fully permissive
+  end-to-end channel stack:** `Chinachu/Mirakurun` (798★, **Apache-2.0**) + `l3tnun/EPGStation` (651★, **MIT**).
+  **The code is Japanese; the obligation is Australian.**
+- 🔴 **China, South Korea and India: NOT MEASURED on prominence** (`G87-6`). All three have binding
+  **AI-labelling** regimes recorded in this KB's earlier passes — China's labelling rules in force since
+  September 2025 with the 2026 "Qinglang" enforcement campaign, Korea's AI Basic Act in force 2026-01-22,
+  India's IT Rules amendment in force 2026-02-20 — **but a labelling duty is a different plane from a
+  findability duty, and conflating them would be an error.**
+
+**Opportunities — APAC**
+
+1. 🥇🥇 **Australia is the only engagement on this plane where the buyer is a manufacturer — and that makes it
+   the most scalable.** A manufacturer ships one UI across many markets: **one compliant home-screen design
+   plus one audit rig serves Australia today and the UK regime through the same codebase.** Sell the rig to
+   the device maker, not the broadcaster.
+2. 🥇 **"Out of view" is the measurable failure ACMA itself named.** Scroll-depth and bounding-box evidence at
+   first boot per model per firmware — exactly steps 1–5 of `Pattern 258`, and the only hard part (tile
+   detection) has a permissive substitute (`PaddleOCR` + OpenCV) for `OmniParser`'s CC-BY-4.0 (`T167`).
+3. **Build on the permissive Japanese stack.** Mirakurun (Apache-2.0) + EPGStation (MIT) is the only
+   licence-clean channel+EPG base measured; everything comparable in EMEA is GPL.
+4. 🔴 **Do not claim an APAC-wide prominence market.** One country has the instrument; the rest were not
+   measured or have none.
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -12429,6 +12548,43 @@ LLM project with media organisations among its partners, and **ADEPA** (Argentin
 🔴 **`G86-3`: Brazil's decree numbers and the 2 h / 6–24 h windows come from one law-firm summary
 and one aggregator; the STF date appears in two. Nothing was read in the Diário Oficial. Mexico,
 Argentina, Colombia and Chile were not measured on the TVEC plane itself.**
+
+#### Pass 87 (2026-12-09) — the prominence & findability layer in LATAM
+
+🟡 **One bill, one chamber passed, prominence mandates explicitly inside it — and it is already being
+attacked as a trade barrier, which is itself the sales signal.**
+
+- **Brazil — PL 8.889/2017 (VOD regulation).** The Chamber of Deputies **approved the final text on
+  2025-11-05** and forwarded it to the Senate as **PL 8.889-C/2017**. Contents measured: a **10% Brazilian-
+  content quota** on VOD catalogues (reported as phased in over seven years), a **Condecine levy** on
+  platforms **reducible by 75%** where more than half the catalogue qualifies as Brazilian, and — directly
+  on this plane — **"prominence" mandates**. 🥇 **The CCIA's December 2025 submission attacks the quota *and
+  the prominence mandates* as non-tariff trade barriers, and IIPA's 2026 Special 301 submission raises the VOD
+  taxes and regulation. When a US industry group litigates a prominence rule by name, the rule is real enough
+  to budget against.** ⚠️ **Senate status NOT confirmed** — one source says no Senate vote as of mid-2026
+  (`G87-5`). For scale: the Brazilian 10% quota sits against the EU's 30% and Australia's 10%.
+- 🔴 **Mexico — SEARCHED AND NOT FOUND.** A direct query on Mexico's 2026 telecom/audiovisual law changes
+  returned **nothing on prominence or findability**. What this KB's earlier passes do record for Mexico is
+  **performer anti-impersonation and deepfake amendments** proposed in early 2026 to the copyright, labour and
+  film/audiovisual laws, pending publication in the Official Gazette — **a different plane.**
+  🟢 **The absence is measured, not assumed: the same query returned Brazil's bill in detail.**
+- 🔴 **Argentina, Colombia, Chile and Peru: NOT CONSULTED on prominence** (`G87-6`). Argentina has no
+  dedicated AI law; data-protection reform bills are in Congress.
+
+**Opportunities — LATAM**
+
+1. 🥇 **Pre-compliance for Brazil, and it shares a pipeline with work this KB already specified.** The quota
+   duty (pass 85: *count your catalogue the way the regulator counts it*) and the prominence duty (this pass:
+   *prove where the title or app appeared*) consume the **same catalogue metadata and the same evidence
+   discipline**. One engagement, two obligations, one bill.
+2. **Sell the levy arithmetic, not the compliance alone.** A **75% Condecine reduction** above a 50%
+   Brazilian-content threshold makes catalogue composition a **finance** question; the measurement that proves
+   the threshold is the same instrument that proves the quota.
+3. **The trade-barrier fight is a timing signal, both ways.** CCIA/IIPA pressure could delay or soften the
+   bill; a client should buy **measurement capability**, which is useful under any final text, rather than a
+   rule-specific product.
+4. 🔴 **Do not present a LATAM-wide prominence market.** One country has a bill in one chamber; Mexico was
+   searched and had nothing on this plane; three more were not consulted.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -17749,3 +17905,84 @@ compute one. **Stating that is the finding; inventing a range would not be.**
 - **`G86-12` The $53,088-per-violation TAKE IT DOWN Act penalty and the 6,000-penalty-unit
   Australian maximum** are single secondary sources. **The ≥349 EU removal orders / 10 late
   removals are from February 2024 and are NOT current.**
+
+## Market size — pass 87 addendum (2026-12-09): prominence compliance is **not sized at all**, and the one adjacent number it depends on disperses **2.1×**
+
+🔴 **There is no market figure for prominence or findability compliance.** No analyst segment, no vendor
+category, no published spend. Fifth plane in this KB with that result, and here the reason is visible:
+the obligation is **eleven months old in its hardest form** (Australia, commenced 2026-01-10) and **twelve
+days old in its best-specified form** (Ofcom final rules, 2026-11-27).
+
+**What can be sized is the surface the duty attaches to — the TV operating system — and the sources disagree
+on every single share:**
+
+| Platform | Low estimate | High estimate | Dispersion |
+|---|---|---|---|
+| Android TV / Google TV | **28.6%** (Omdia) | **43.8%** | **1.53×** |
+| Samsung Tizen | 19% | 21.4% | 1.13× |
+| LG webOS | 14.8% | 19.6% | 1.32× |
+| Amazon Fire TV | **8%** | **17%** | **2.1×** |
+| Roku OS | 10.2% global | **28% of US TV-OS usage** (Parks Associates, Apr 2026) | not comparable |
+
+📌 **Use the RANKING, not the points: Android/Google TV, then Tizen, then webOS globally — with Roku strongest
+in the US.** The ranking is consistent across sources; no percentage is. ⚠️ **And do not mix measures:** a
+February 2026 survey reporting Roku OS used by **55%** of streaming households is **household reach**, not OS
+share. 🔵 **Sixth own dispersion measurement in this KB's recent passes — the pattern holds: direction is
+citable, the point value never is.**
+
+**Why the absent market figure does not matter here, for once.** The buyer is not buying a software category.
+**Australia's duty binds roughly every smart TV, stick, box and smart projector manufactured and supplied into
+the country since 2026-01-10, and the UK's binds ~14–15 named platforms.** That is a countable population of
+obligated parties with a named regulator and a published test. **Size the engagement off the device and
+platform counts, not off a market report that does not exist.**
+
+## Citability & gaps — pass 87 addendum (2026-12-09): the prominence & findability plane
+
+🟢 **Sayable to a client without reservation** — everything measured first-party this pass:
+the licence facts read byte-by-byte from `raw.githubusercontent.com` with `%{http_code}` guards (14 files);
+the two measured licence **absences** at 16 probes each (`freearhey/epg-grabber`, `mitxp/HbbTV-Testsuite`);
+the GitHub census numbers (28 repositories across two batched calls, `total_count == len(slugs)` both times);
+the CRLF and brace-variant arithmetic on Apache-2.0 (`T160`, `T161`); the clause greps on MIT (`T163`); the
+same-owner fingerprint pair (`T164`); and that **WebGrab+Plus has no source repository on GitHub**, proven by
+`git ls-remote` with a negative control (`T166`).
+
+🔴 **NOT citable as facts — read this before putting any of it in a deck:**
+
+- **`G87-1` NO PRIMARY REGULATORY TEXT WAS READ THIS PASS.** No `.gov.au`, `.ofcom.org.uk`, `.europa.eu`,
+  `.gc.ca`, `.gov.br` or German state-authority domain was fetched. Every regulatory statement above is from
+  trade press, law-firm notes, consultancy summaries or standards-body commentary. **Specifically unopened:**
+  Ofcom's final statement (2026-11-27), ACMA's guidelines PDF and its compliance update, the MStV consolidated
+  text, Council document **WK 4652/2026** (France's Art. 7a presentation), CRTC **BRP 2026-95**, and
+  **PL 8.889-C/2017**. *(healthcare `c28` `T95` measured this failure mode as DNS-level, not proxy-level, for
+  EU primary sources; I did not retry those routes this pass, per its recommendation.)*
+- **`G87-2` Ofcom's "within the first nine tiles" is DRAFT language** from the January 2026 consultation.
+  **I did not verify it survived into the final rules.** The platform count is reported as **15** in one
+  account and **14** in another. **Do not quote a tile number to a client as the rule.**
+- **`G87-3` ACMA's "high compliance in the first six months"** comes from **one trade outlet** whose URL
+  refers to a November 2026 update; not verified against ACMA's own publication.
+- **`G87-4` Germany: I found NO current text of §§ 79–87 and NO 2026 published public-value list.** The
+  ranked-list-by-tender mechanism is from a **dated** law-firm note; whether listed offers must be privileged
+  over others is reported as unsettled.
+- **`G87-5` Canada and Brazil both have source conflicts.** For Canada, one secondary source describes
+  prescriptive standardised prominence metrics while two law firms describe outcomes with **no immediate
+  obligations** — **I trusted the law firms.** For Brazil, the Senate's status is **unconfirmed**, and the
+  seven-year phase-in and the 75% Condecine reduction each rest on a single source.
+- **`G87-6` Coverage gaps, named:** **Mexico searched and not found** on this plane (meaningful, since the same
+  query returned Brazil in detail). **China, South Korea, India, Japan: not measured on prominence** — their
+  AI-labelling regimes are a different plane and must not be presented as findability duties.
+  **Argentina, Colombia, Chile, Peru: not consulted. Sub-Saharan Africa and the Middle East: NOT MEASURED —
+  and this is now a long-running blind spot across this KB's passes, not a one-pass omission.**
+- **`G87-7` 🔴 I DEPLOYED AND EXECUTED NOTHING.** `Pattern 258` — the pass's load-bearing claim that the audit
+  rig is buildable from permissive parts — is **unexecuted**: no device or emulator was driven, no frame
+  captured, `OmniParser`/`PaddleOCR` were not run, and **`paulhiggs/dvb-i-tools` was not executed against any
+  service list.** It needs no client hardware: one Android TV emulator closes it. **Cheapest open item.**
+- **`G87-8` No market figure exists** for this plane (above). The TV-OS shares disperse up to **2.1×** and come
+  from market-research aggregators and content sites; the Omdia and Parks Associates attributions are
+  **second-hand**. **No price, share or revenue for any commercial prominence-monitoring vendor was found —
+  and I did not establish that such vendors exist.**
+- **`G87-9` Forge coverage: GitHub plus one vendor website only.** Per healthcare `T92`, I checked whether the
+  plane's key software lives elsewhere and found the WebGrab+Plus case (`T166`), **but I did NOT check
+  Bitbucket, self-hosted GitLab instances (including `code.videolan.org`) or institutional forges.**
+- **`G87-10` Star and share counts are point-in-time**, measured 2026-12-09, and `archived`/`pushed_at` flags
+  can change without notice. **Re-measure, never carry forward** (`rokudev/automated-channel-testing` was
+  archived as of this pass).

@@ -4338,3 +4338,51 @@ handed, and the opposite of pass 79's plane, where the substrate was the problem
    legal team is likely to have no policy for.
 4. **Treat the delivery tier's `develop` default branches as an operational detail**: `ossrs/srs` and
    `owncast/owncast` both default to `develop`, so pinning "main" in a build script silently fails.
+
+## The participations, residuals & royalty-reporting platform tier — added 2026-12-09 (pass 82)
+
+The question this tier answers: **when a client must tell a performer, author or label what their work
+earned, what real system can it be customised on?** Every licence below was read by bytes this pass; every
+star and push date comes from one `search/repositories` batch on 2026-12-09.
+
+### The customisable platforms — real systems, verified licences
+
+| Platform | Repo | Licence (verified by bytes) | Stars / forks | Age | What it is, and what it is missing |
+|---|---|---|---|---|---|
+| **Django Music Publisher** | [`matijakolaric-com/django-music-publisher`](https://github.com/matijakolaric-com/django-music-publisher) | MIT — 1,077 B raw → 1,032 B norm | 98 / 61 | created 2018-07-22, pushed 2026-11-08 | **The Odoo of this plane.** Music metadata, **batch CWR works registration, royalty processing** and data distribution, on Django. 8 years old, 61 forks, 1 open issue. ⛔ Music publishing only — no audiovisual residuals model |
+| **The Label Office** | [`wrklst/label-office`](https://github.com/wrklst/label-office) | MIT — 1,086 B raw → 1,032 B norm | 4 / 0 | created 2026-11-18, pushed 2026-12-07 | Laravel/Inertia/React back office for independent labels: **imports distributor statements, splits income by contract**, handles Zebralution, Bandcamp and neighbouring-rights report formats. ⚠️ Three weeks old, already renamed once (`T112`), 0 forks |
+| **Stardust Distro** | [`daddykev/stardust-distro`](https://github.com/daddykev/stardust-distro) | MIT — 1,073 B raw → 1,032 B norm | 15 / 9 | pushed 2025-09-03 | npm-installable **distribution** platform — the upstream that emits the deliveries a statement later reconciles against |
+| **Stardust DSP** | [`daddykev/stardust-dsp`](https://github.com/daddykev/stardust-dsp) | MIT — 1,073 B raw → 1,032 B norm | 7 / 6 | pushed 2025-09-03 | npm-installable **DSP** — lets a studio stand up the *paying* side in a test rig, which is how you validate a reporting pipeline without a real platform's data |
+| **DDEX Workbench** | [`daddykev/ddex-workbench`](https://github.com/daddykev/ddex-workbench) | MIT — 1,065 B raw → 1,032 B norm | 20 / 4 | pushed 2026-11-21 | DDEX **validation** platform, web UI + API — the conformance gate to put in front of any statement feed |
+| **DDEX Suite** | [`daddykev/ddex-suite`](https://github.com/daddykev/ddex-suite) | MIT — 1,073 B raw → 1,032 B norm | 72 / 4 | pushed 2026-11-27 | High-performance DDEX XML **builder and parser** with native bindings, 42,076 KB — the library layer under all of the above |
+| **DDEX for Ruby** | [`sshaw/ddex`](https://github.com/sshaw/ddex) | ⛔ **NO LICENCE FILE** — 11 paths × 2 branches probed; `search/repositories` agrees (`NONE`) | 61 / 42 | created 2013-07-15, pushed 2025-12-07 | 12-year-old DDEX serializer with 42 forks. **The plane's second-most-adopted library and a client cannot legally use it.** Ask the maintainer for a licence before designing it in |
+
+### ⚠️ The concentration this table hides
+
+**Six of the seven rows belong to two accounts.** `daddykev` owns four of them (★122 across five on-plane
+MIT repositories); the rest are single-maintainer projects with 0–61 forks. There is no foundation, no
+consortium and no vendor behind any of it. ⇒ **Name the bus factor in the proposal.** The mitigation is
+cheap and real: all six licensed rows are MIT, so a fork is permitted and costs nothing but ownership.
+
+### ⛔ What does not exist in this tier, stated plainly
+
+There is **no open-source audiovisual participations-and-residuals platform.** Not a weak one — none.
+`participations residuals` returns two repositories and both are false positives (petroleum engineering; a
+student statistics project); `residuals film television`, `profit participation film`,
+`performer remuneration` and `rights management audiovisual` all return **exact zero**, against a working
+negative control. There is no OpenMRS, no Moodle and no Odoo of film residuals.
+
+⇒ **For an audiovisual engagement this tier supplies the *shape* and none of the *code*: take
+`django-music-publisher`'s contract-and-split model and `ddex-workbench`'s validation gate as the reference
+architecture, and build the residuals model. `compose/patterns.md` P231–P235 are written that way.**
+
+### The reading for an engagement
+
+1. **Music client, publishing side** → start from `django-music-publisher`. It is the only maintained,
+   permissive, multi-year system on the plane that already does CWR registration and royalty processing.
+2. **Music client, label side** → `label-office` is the right shape and three weeks old. Fork it, expect to
+   own it, and budget accordingly.
+3. **Audiovisual client** → there is nothing to customise. Price new build, and use the open stack only for
+   the validation and ingest layers.
+4. **Any client** → do not put `sshaw/ddex` in a delivery without a licence grant, however convenient its
+   42 forks make it look.

@@ -2674,6 +2674,42 @@ there would be no incumbent. **Worth watching, not worth pricing.**
 
 ⚠️ **Data caveat for this region:** the **FCC sports blackout rules** and their status were **searched and
 NOT found** in this pass; do not assert a repeal. See the NOT CITABLE list in the pass 81 addendum.
+
+### Pass 82 (2026-12-09) — the participations, residuals & rightholder-transparency layer in North America
+
+**The regional fact that determines the deliverable: there is no statute, and the hardest number on this
+plane anywhere on earth is nevertheless American.** The **2026 SAG-AFTRA TV/Theatrical Contracts** were
+negotiated **9 Feb → 2 May 2026**, approved by the National Board on **11 May**, **ratified by members on
+5 June 2026 with 91.42% in favour**, and run **1 July 2026 → 30 June 2030**. They carry:
+
+- the **success bonus**, triggered when a title is **viewed by 20% of the service's subscriber base within
+  its first 90 days**, with the studio contribution to the union fund rising **25% → 35%** of the residuals
+  owed;
+- the **High Budget SVOD foreign subscriber factor rising 90% → 95%** effective **1 July 2026**, with a
+  raised Tier-4 factor for services at **75 million or more foreign subscribers**;
+- 🔴 **a data-delivery obligation**: producers must share **verified streaming viewership data measured on
+  the same criteria used to compute the success bonus**;
+- **digital replica (ICDR)** terms: day-performer rate as the minimum, **and residuals due where an ICDR
+  creates a performance that would have qualified a natural performer for residuals**.
+
+⇒ **The buyer here is the participations department and the studio's residuals administrator, and the sale
+is arithmetic rather than compliance.** Unlike EMEA, nothing obliges a *report*; what is obliged is a
+*computation* against a four-year contract with stepping factors — plus reconciliation of a counterparty
+feed the contract entitles the guild to receive but does not make correct.
+
+**The one federal text that names this plane excludes it.** **H.R. 10582** (introduced **24 Sept 2026**)
+would create a film and television tax credit whose **"qualified compensation" expressly does not include
+participations and residuals**. ⇒ **Where California's safety duty was pulled *into* the subsidy (pass 79),
+this plane is pushed *out* of it. Do not build a subsidy-contingent sale in North America.**
+
+**And there is nothing to fork.** `residual tracking guild` and `residuals film television` both return
+**exact zero** repositories; `participations residuals` returns **2, both false positives** (petroleum
+engineering; a student statistics project). **No incumbent, open or otherwise, in open source.** Price
+`compose/patterns.md` **P232** as new build.
+
+⚠️ **Data caveat for this region:** the **WGA 2026 MBA** terms (effective 2 May 2026 → 1 May 2030, with a
+75% bonus figure) come from a **vendor-authored guide**, not the WGA's own text, and `sagaftra.org` could
+not be opened in this environment. See the NOT CITABLE list in the pass 82 addendum.
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5668,6 +5704,51 @@ system.
 only the Article 14 framework and the 21-state count. Do not quote a country list other than the UK's. The
 primary sources could not be opened at all: **`www.ofcom.org.uk` fails DNS resolution in this environment**
 (`repos/trending.md` pass 81, `T110`).
+
+### Pass 82 (2026-12-09) — the participations, residuals & rightholder-transparency layer in EMEA
+
+**The regional fact: this is the oldest binding transparency duty in the KB on this subject, and the
+measured compliance picture is a buy-out market.** **Article 19 of Directive (EU) 2019/790** has applied to
+licence and transfer agreements **as from 7 June 2022** — four and a half years. It requires the contractual
+counterpart to provide authors and performers **regular information, at least once a year**, on the
+exploitation of their works and performances, the revenues generated and the **remuneration due**; where the
+first counterpart does not hold the detail, the creator may request it and **must be told the identity of
+the sub-licensees** (art. 19(2)). Articles 18–23 form the remuneration chapter, and art. 23 governs which of
+these provisions cannot be contracted away.
+
+**The compliance evidence, and it is a market-shaping number.** **AEPO-ARTIS, "Acting Fairly?" (published
+May 2026)** surveyed **2,382 professional actors across 11 EU Member States** — described as the most
+extensive analysis of contractual practice affecting actors since the Directive became applicable:
+
+| Finding | Figure |
+|---|---|
+| Said the lump sum received did not fairly remunerate them | **~81%** |
+| Have **ever** worked under a contract providing ongoing payments (royalties/residuals) | **only 19%** |
+| Sample size / Member States | **2,382 actors / 11 States** |
+
+The organisation concludes that **lump-sum buy-outs remain the dominant practice in the audiovisual
+sector**, that **Article 18 has not achieved its objective**, and recommends an **unwaivable right to
+equitable remuneration for on-demand streaming**.
+
+⇒ 🥇 **THE ASYMMETRY THAT IS THE EMEA SALE: the information duty is owed by the counterpart even where the
+contract is a pure buy-out that generates nothing to report.** So the product most of the market needs is
+not a royalty engine — it is a generator of **defensible emptiness**: an annual statement whose normal
+output is *"buy-out; no further remuneration due; here is the exploitation record and the contractual
+basis."* **Issued at scale, annually, auditable. Nobody is selling that.** See `compose/patterns.md` **P231**.
+
+**Regulatory direction of travel.** AEPO-ARTIS is actively lobbying — it opposed the GPAI implementation
+package, filed feedback on the digital simplification omnibus, and welcomed the Voss report's political
+support for changing the copyright/AI balance while warning against ineffective action. **The unwaivable
+streaming-remuneration right is the thing to watch**: if it arrives, the EMEA deliverable flips from a
+report to a payment run.
+
+⚠️ **Data caveat for this region:** **neither primary source could be opened.**
+`eur-lex.europa.eu` and `www.aepo-artis.org` both fail DNS resolution in this environment
+(`repos/trending.md` `T117`) — the second being an **NGO**, which is new. The Article 19 wording above comes
+from secondary legal commentary and a verified-text aggregator; the survey figures from search summaries and
+an AEPO-ARTIS post. 🔴 **A "12% of actors received the Article 19 information" figure appeared in one search
+summary and a dedicated follow-up could NOT locate it in the report — it is listed NOT CITABLE in the pass 82
+addendum. Do not quote it.**
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8568,6 +8649,46 @@ gap on the sports axis, not coverage.**
 regional newsroom workflows while labelling standards and accountability frameworks were still being drafted,
 and the Korea Press Foundation documented AI browsers converting publisher traffic into answer interfaces
 with revenue consequences. **Deployment is ahead of governance here, which is the inverse of EMEA.**
+
+### Pass 82 (2026-12-09) — the participations, residuals & rightholder-transparency layer in APAC
+
+**The regional fact: India holds the strongest statutory entitlement on this plane found anywhere, and it
+names no payer.** Copyright Act 1957 **s.19(9)** (inserted by the 2012 amendment): an assignment of
+copyright in a work for the purpose of making a cinematograph film **does not affect the author's right to
+an equal share of royalties and consideration** for utilisation of the work **other than** by exhibiting the
+film in a cinema hall; **s.19(10)** applies the same to sound recordings made outside a film. These are the
+operational counterparts of the s.18 provisos. The **Bombay High Court** applied them to a royalty claim for
+film songs broadcast on radio, and a **Calcutta High Court** ruling held that the statutory protections
+under ss.18–19 **override private contractual arrangements inconsistent with the authors' royalty rights**.
+
+🔴 **The defect is the commercial opportunity.** Legal commentary notes it is **unclear who is liable to
+pay**, and s.19 **does not clarify with whom the continuing royalty is to be shared.** ⇒ **An unwaivable
+50% with no named debtor, no statement format and no deadline. This is not a compliance sale; it is a
+claim-construction sale**, and the deliverable is a defensible ledger of what would be owed by whom — with
+a **payer-unknown register** rather than a guess. See `compose/patterns.md` **P233**.
+
+**Japan moved in 2026, but not on this plane.** The Diet **passed a Copyright Act amendment on 17 June
+2026** creating a **record performance and communication right**, paying performers and record companies
+when recordings are played in **public places** such as cafés and shops. It takes effect on a date set by
+government order **within three years** of promulgation, and its **distribution rules were still unpublished
+as of late July 2026**. ⚠️ **It does not change what on-demand streaming services pay.**
+
+**South Korea's 2026 instrument is about labelling, not money.** The **AI Basic Act entered into force on
+22 January 2026** — AI transparency and content labelling, with **no author's-rights remuneration system
+for training**. Korean copyright law already provides performer remuneration for **broadcasting, digital
+audio transmission and public playback of commercial phonograms**, and the FKMP handles performer
+registration and royalties.
+
+⛔ **THE INFORMED GAP, STATED EXPLICITLY: no audiovisual transparency or periodic-reporting obligation was
+located anywhere in APAC.** The same queries that cleanly returned the Japanese amendment date, the Korean
+Act's entry into force and the Indian provisions returned **nothing** of that kind — which is what makes
+the absence meaningful rather than merely unsearched. **This region therefore has the plane's strongest
+entitlement (India) and its weakest reporting machinery (nowhere).**
+
+⚠️ **Data caveats for this region:** **China, Australia, Indonesia and Taiwan were NOT CONSULTED.**
+`indiacode.nic.in` is outside this environment's allow-list, so **no primary Indian text was read**; the
+s.19(9) wording and both judgments come from secondary legal sources. The Japanese amendment is likewise
+second-hand. See the NOT CITABLE list in the pass 82 addendum.
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -11554,6 +11675,58 @@ still in Senate discussion; **Argentina** has non-binding national guidance with
 redesigning workflows around AI-assisted production**, and newsrooms including **El Comercio (Peru)** and
 **Listín Diario (Dominican Republic)** have adopted AI policies requiring labelling and disclosure. ⚠️ **None
 of that is sports-rights law** — it is the compliance environment the club-side buyer already sits in.
+
+### Pass 82 (2026-12-09) — the participations, residuals & rightholder-transparency layer in LATAM
+
+🥇 **The regional fact, and it inverts the fleet's standing prior: on this plane LATAM leads all four
+regions on recency. Two instruments inside fourteen months, against an EU directive from 2019 and a US
+private contract.**
+
+**Mexico — the newest law in the world on this subject.** Amendments to the **Federal Copyright Law (LFDA)**
+and the **Federal Labour Law** were **published 14 May 2026**, after Senate approval on **15 April 2026**,
+and are described as **the first sector-specific AI regulation in Mexico**. They:
+
+- regulate **professional-services contracts for artists and performers** by specifying **the conditions and
+  the remuneration** for use of their **image or voice through AI systems**;
+- extend the LFDA's pre-existing **explicit consent** requirement for image and voice so that it
+  **expressly covers AI-generated results**;
+- per one analysis, **narrow** the statutory protection previously afforded under **art. 87 LFDA**, limiting
+  its scope primarily to performing artists, their image, voice and characters.
+
+⚠️ Sources disagree whether the reform took effect **14 or 15 May 2026**. A **separate April 2025 bill** on
+dubbing actors (reforming the Ley Federal de Cinematografía, the LFDA and the LFT to require explicit AI
+clauses on consent and remuneration) **must not be confused with the enacted reform**; its status is
+unconfirmed.
+
+**Argentina — the collecting-society regime was restructured, and the transparency duty came with it.**
+**Decree 138/2025** (Boletín Oficial, **27 February 2025**) ended the rule that authors and performers could
+collect **only** through state-authorised societies; with **Resolution 536/2025** it added **authorisation,
+registration and transparency** requirements. **Provision 4/2026, published 7 April 2026**, authorised
+**SAGAI** — the actors' and dancers' CMO — to carry out collective management of related rights. Performers,
+phonogram producers and artists may now be represented by an authorised society **or** conclude
+**individual agreements** with users.
+
+🥇 **SAGAI's own objection to individual management is the best sizing statement on this plane**: it would
+require negotiating with **more than 500 cable operators**, television channels and streaming platforms and
+**more than 1,000 hotels**. ⇒ **That is the counterparty count the reporting feed must serve, and it is the
+argument for automation over headcount.** The dual-mode consequence — one engine emitting both a CMO
+distribution statement and a direct-deal statement for an opted-out performer — is
+`compose/patterns.md` **P234**, and the opt-out path is the regime's novelty that legacy CMO software does
+not fit.
+
+**Brazil — two CMOs exist and the streaming layer is still a bill.** Brazil authorised **two audiovisual
+CMOs in December 2019** (one for directors, one for screenwriters). Bills **2370/2019** and **4968/2024**
+would add a **streaming-related remuneration layer subject to default collective management**. ⚠️ **Both the
+bill status and this characterisation come from the IIPA's 2026 Special 301 submission, which is
+rightsholder advocacy arguing the opposite way**: it urges Brazil to **remove** the by-default one-stop-shop
+collective management system for audiovisual works and to reform CMO efficiency, transparency and oversight.
+**Treat it as a position, not a neutral account.**
+
+⚠️ **Data caveats for this region:** `dof.gob.mx` and `boletinoficial.gob.ar` are outside this
+environment's allow-list, so **no primary LATAM text was read** — the Diario Oficial decree, Provision
+4/2026 and Decree 138/2025 all come from law-firm summaries and a WIPO study. **Chile, Colombia and Peru
+were NOT CONSULTED on this plane**, and Brazil's 2026 CMO-reform status could not be confirmed. See the
+pass 82 addendum.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -16403,3 +16576,104 @@ the four genuine licence absences at 17 path variants; the two R/CRAN false nega
 `DESCRIPTION`), the GitHub census counts, the star/fork/push metadata, the fact that
 `github.com/statsbomb/statsbombpy` is a redirect to `hudl/statsbombpy`, and that
 `Open-Streaming-Platform`'s GitHub mirror and GitLab primary are at the same commit `c80df07`.
+
+## Market size — pass 82 addendum (2026-12-09): royalty & rights management software is sized **12× apart inside a single definition**, two houses agree to **5.7%** with an identical CAGR, and the thing a studio actually buys is unsized
+
+### The figures, with their scope stated
+
+**Narrow definition — "royalty and rights management software":**
+
+| Source | 2026 figure | Forward figure | CAGR |
+|---|---|---|---|
+| Business Research Insights | **$2.23 B** | $3.67 B by 2035 | 5.6% |
+| Market Growth Reports | **$2.11 B** | $3.47 B by 2035 | 5.6% |
+| Market Research Intellect | **$0.530 B** (from $0.504 B in 2025) | — | 12% to 2035 |
+| Future Market Report | $0.351 B (2025 base; 2026 ambiguous) | $0.746 B by 2033 | 9.9% |
+| Intel Market Research | $0.450 B (2025 base) | $0.555 B by 2032 | — |
+| Dataintelo | $4.2 B (2025 base) | $9.8 B by 2034 | — |
+
+**Broader definition — "IP rights and royalty management":**
+
+| Source | 2026 figure | Forward figure | CAGR |
+|---|---|---|---|
+| Business Research Insights | **$16.35 B** | $81.95 B by 2035 | 19.6% |
+| MarkWide Research | **$12.7 B** | $33.56 B by 2035 | 11.4% |
+| Pmarket Research | ~$7.9 B | — | — |
+
+### The own measurement
+
+**Inside the narrow definition alone the spread is $0.351 B to $4.2 B — 12.0×.** Crossing into the broad
+definition takes the range to **$0.351 B – $16.35 B, ~46×**. ⇒ **Sixth consecutive own-dispersion
+measurement in this KB to exceed 2×, and this is the second-widest after pass 32's connected-TV ~28×.**
+**Use the direction, never the point.**
+
+🔵 **And the apparent agreement deserves the same suspicion pass 78 applied.** Business Research Insights
+($2.23 B → $3.67 B) and Market Growth Reports ($2.11 B → $3.47 B) sit **5.7% apart on the base year with an
+identical 5.6% CAGR and the same 2035 horizon.** Pass 81 celebrated a 2.3% agreement between two
+sports-rights houses as the tightest in this KB; **this one is nearly as tight and is much more likely to be
+one estimate reproduced twice than two independent measurements converging.** ⇒ 📌 **An identical CAGR to
+one decimal place across two houses is evidence of a shared source, not of accuracy. Report the pair, not
+the average.**
+
+### ⛔ The refusal: the number a studio actually needs does not exist
+
+None of these figures sizes **audiovisual participations-and-residuals administration**. They size *royalty
+and rights management software*, which in practice means music publishing, book publishing and patent
+licensing. The quantity a buyer on this plane would price against — the annual cost of computing,
+reporting and defending participations across a catalogue — **is not sized by any source located in this
+pass.** The honest proxies, both named rather than averaged:
+
+- **the narrow software market at $2.1–2.2 B growing ~5.6%** (two houses, probably one source), as the
+  envelope that contains this plane plus several others; and
+- **a procurement-style unit figure, which this plane does not yet have.** 🥇 **The closest thing measured
+  this pass is SAGAI's own counterparty count — 500+ operators/channels/platforms and 1,000+ hotels — which
+  is a volume, not a price, but it is first-party and it sizes the WORK.** `healthcare` pass 28 found a
+  plane's real budget in an NHS tender rather than a market report; the equivalent document here would be a
+  studio's participations-administration outsourcing contract, and **it was not located.**
+
+### Gaps and NOT CITABLE — pass 82
+
+🔴 **Not citable, explicitly. Do not inherit any of the following as fact.**
+
+- **(a) NO PRIMARY LEGAL OR SURVEY TEXT WAS READ, and the cause is measured, not asserted.** `WebFetch`
+  fails `getaddrinfo ENOTFOUND` on **`eur-lex.europa.eu`** and on **`www.aepo-artis.org`** — the latter an
+  **NGO**, which extends `healthcare` T95's DNS frontier beyond state hosts (`repos/trending.md` `T117`).
+  🟢 **Positive control: `raw.githubusercontent.com` and `api.github.com` served every licence byte and the
+  whole 12-slug census.** Everything regulatory in this pass is therefore second-hand: Article 19 and
+  arts. 18–23 of Directive 2019/790, the AEPO-ARTIS figures, SAG-AFTRA's 2026 terms, H.R. 10582, India's
+  ss.19(9)–(10) and both Indian judgments, Japan's 17 June 2026 amendment, Korea's AI Basic Act, Mexico's
+  14 May 2026 reform, Argentina's Decree 138/2025 / Resolution 536/2025 / Provision 4/2026, and Brazil's
+  bills 2370/2019 and 4968/2024.
+- **(b) 🔴 THE "12%" ARTICLE 19 FIGURE IS WITHDRAWN.** One search summary attributed to AEPO-ARTIS a finding
+  that *only 12% of actors under contracts providing recurring remuneration received the annually required
+  information*. **A dedicated follow-up search could not locate any Article 19 transparency percentage in
+  the report**, which covers arts. 18–22 and reports 81% / 19% / 2,382 / 11 States instead. **Do not quote
+  12%.** The figures that survive are those four, and they are from search summaries plus an AEPO-ARTIS
+  post, not the PDF.
+- **(c)** The **WGA 2026 MBA** details (effective 2 May 2026 → 1 May 2030; a bonus raised to 75%; streaming
+  residual bases lifted through 2029) come from a **vendor-authored guide**, not the WGA's text.
+- **(d)** Mexico: sources **disagree whether the reform took effect 14 or 15 May 2026**, and the reading
+  that **art. 87 LFDA was narrowed** is one analysis, not a consensus. The **April 2025 dubbing-actor bill's
+  status is unconfirmed.**
+- **(e)** Brazil: **the 2026 CMO-reform status could not be confirmed**, and the characterisation of bills
+  2370/2019 and 4968/2024 comes from the **IIPA's 2026 Special 301 submission — rightsholder advocacy that
+  argues against the default collective-management model it describes.**
+- **(f) ⛔ APAC transparency duty: SEARCHED AND NOT FOUND** — meaningful because the same queries returned
+  Japan's and Korea's 2026 instruments cleanly. **China, Australia, Indonesia and Taiwan NOT CONSULTED.**
+- **(g) LATAM coverage gaps: Chile, Colombia and Peru NOT CONSULTED** on this plane.
+- **(h) ⛔ SUB-SAHARAN AFRICA NOT MEASURED — seventh consecutive pass.** The Middle East was not measured on
+  this plane either.
+- **(i) I DEPLOYED AND EXECUTED NOTHING.** No statement was generated, no DDEX file validated, no repository
+  installed. `wrklst/label-office`'s claim that it imports Zebralution, Bandcamp and neighbouring-rights
+  statement formats is **from its own description and is UNVERIFIED** — and it is the hinge of P231 step 1,
+  so **the pass's most load-bearing software assumption is unexecuted.** It needs no client data: that is
+  the cheapest open item for the next pass.
+- **(j)** No share or price for the proprietary incumbents on this plane (Molten Cloud and comparable royalty
+  platforms): their functions come from **vendor marketing pages** and are flagged as such.
+
+🟢 **What can be said to a client without reservation:** the licence facts measured by bytes this pass (the
+eight canonical MITs at 1,032 B normalised, the appendix-less Apache-2.0 at 10,766 B, the 533 B
+non-commercial prefix on `recoupable/skills`, the measured absence of a licence on `sshaw/ddex`), the
+GitHub census numbers with their negative control, the owner concentration (`daddykev` ★122 across five MIT
+repos; `recoupable` 12 repos spanning four licence states), and that **`wrklst/indie-label-royalty-management`
+is not a canonical slug — the repository is `wrklst/label-office`.**

@@ -7567,3 +7567,71 @@ and it is the *only* repository on the plane whose name contains both "sports" a
 3. **Do not promise a clearance decision.** As on pass 80's advertising plane, the verdict on a listed event
    belongs to a regulator (Ofcom) or a statutory broadcaster (Prasar Bharati). Sell the **pre-submission
    eligibility screen and the evidence trail**, and say plainly that it is not the determination.
+
+---
+
+## Pass 82 (2026-12-09) — the participations, residuals & rightholder-transparency plane
+
+**Censused in this KB *before* searching** (`grep -ric` across all 8 files): `participations` **0**,
+`profit participation` **0**, `SAGAI` **0**, `music sync` **0**, `DSM Directive` **4**, `Article 19` **3**.
+Virgin ground by this KB's own instrument.
+
+### The agent tier is one repository, and reading its licence disqualifies it
+
+GitHub `search/repositories` `total_count`, measured 2026-12-09:
+
+| Query | `total_count` | Genuine on-plane | Note |
+|---|---|---|---|
+| `royalty agent AI` | 52 | 1 | top 8 by stars are Thai motion video, a sound-effects API, an investor deck, a scripture-governance repo |
+| `residuals agent` | 158 | 0 | statistical "residuals", not entertainment residuals |
+| `royalty agent` | 90 | 0 | no on-plane result in the ranked head |
+| `statement reconciliation agent` | 64 | 0 | generic finance reconciliation |
+| `music metadata agent AI` | 13 | 0 | no royalty-reporting agent located |
+| `rights clearance agent AI` | 4 | 0 | adjacent to pass 72's clearance plane, not this one |
+| `royalty reconciliation LLM` | 0 | 0 | exact zero |
+
+**The one on-plane agentic repository is `recoupable/skills`** (★10, 4 forks, created 2026-01-09, pushed
+2026-12-02, 27 open issues, 22,393 KB) — *"A record label in a box: music industry skills for AI agents."*
+GitHub badges it **`NOASSERTION`**, and **this is the case where that badge is a true red flag**:
+
+- `LICENSE` on `main` = **35,056 B / 5,596 w / 674 l**.
+- Line 1 reads, literally: `This project is licensed under the AGPL-3.0 for non-commercial use.`
+- **533 B of prefix** (a field-of-use restriction directing commercial users to
+  `support@recoupable.com` for a paid licence) sit above a **34,523 B verbatim AGPL-3.0 tail**, which begins
+  at line 14 (`GNU AFFERO GENERAL PUBLIC LICENSE`).
+
+⇒ **1.5% of the file decides whether Globant may use it at all, and the answer is no without a commercial
+agreement.** See `repos/trending.md` pass 82 `T114` for the full byte anatomy.
+
+### The agents that are usable, licence verified by bytes this pass
+
+| Agent / repo | Stars | Licence (verified) | Pushed | What it actually does |
+|---|---|---|---|---|
+| [`recoupable/recoup-catalogs-plugin`](https://github.com/recoupable/recoup-catalogs-plugin) | 2 | Apache-2.0 (10,766 B, appendix-less variant) | 2026-09-23 | Agent plugin for music catalogue deals — turns a seller-side catalogue into a deal analysis |
+| [`recoupable/Recoup-Agent-APIs`](https://github.com/recoupable/Recoup-Agent-APIs) | 5 | MIT (1,066 B raw → 1,032 B normalised) | 2025-11-24 | Public APIs for the Recoup agent — ⚠️ **`archived: true`**, do not build on it |
+| [`recoupable/open-agents`](https://github.com/recoupable/open-agents) | 1 | MIT (per `search/repositories`) | 2026-11-09 | Agent scaffolding from the same vendor; no description published |
+| [`matijakolaric-com/django-music-publisher`](https://github.com/matijakolaric-com/django-music-publisher) | 98 | MIT (1,077 B raw → 1,032 B normalised) | 2026-11-08 | Not an agent, but the only maintained permissive **royalty-processing + CWR registration** host an agent can sit on |
+
+**Three usable agentic repositories, and all three belong to one vendor (`recoupable`, 12 repositories).**
+One of the three is archived. That is the entire agentic layer of this plane.
+
+### The vendor's licence spread is itself the warning
+
+`recoupable`'s 12 repositories carry **MIT (4), Apache-2.0 (1), `NOASSERTION` (1) and no licence file at all
+(6)** — including `recoupable/app` (★12, 19 forks, **261 open issues**, 293,279 KB) and `recoupable/api`
+(★2, pushed 2026-12-04), both **unlicensed**. ⇒ **In a single-vendor open-core plane, licence must be
+checked per repository, never per organisation.** The flagship is non-commercial, the biggest codebase has
+no licence, and the permissive pieces are the small ones.
+
+### The reading for an engagement
+
+1. **There is no residuals agent to customise.** Price the audiovisual side as new build. The
+   `participations residuals` token returns **2 repositories and both are false positives** — one is
+   petroleum engineering (*"Participation Prediction of Residual Oil Saturation"*), one an undergraduate R
+   statistics project. See `repos/foundations.md` pass 82.
+2. **Do not promise a payment determination.** As on pass 80's clearance plane, the amount owed is fixed by
+   a ratified collective agreement (SAG-AFTRA), a statute (India s.19(9)) or a CMO tariff (SAGAI). Sell the
+   **statement, the evidence trail and the reconciliation**, and say plainly it is not the determination.
+3. **The music half is where the code is, and it is one person deep.** `daddykev` alone ships five MIT
+   repositories totalling ★122 on this plane (`repos/foundations.md` pass 82). Bus factor 1 is a real
+   procurement risk and should be named in the proposal, not discovered later.

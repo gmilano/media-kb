@@ -8709,3 +8709,100 @@ reference implementation.** For a newsroom or league that must exchange sports d
 interchange layer is therefore **`PySport/kloppy` (BSD-3-Clause, ★575)**, a vendor-neutral data model that is
 not a standard, rather than the standard that has no implementation. **That substitution is itself a
 sellable finding.**
+
+## Pass 82 (2026-12-09) — participations, residuals & rightholder transparency: **the first plane in this KB where the duty and the open code sit in different halves of the same industry, and the first where LATAM leads all four regions on recency**
+
+### 1. The duty/code mismatch is not a gradient this time — it is a partition
+
+Every previous plane in this KB produced a *gradient*: many substrate repos, few application repos, zero
+agentic repos. This one produces a **partition along the industry's own internal seam**. The music half of
+the royalty-reporting problem has **617 repositories** and an eleven-repo permissive substrate with
+near-perfect licence hygiene. The audiovisual half — same deliverable, same arithmetic, far harder legal
+duty — has **zero**: `residuals film television`, `profit participation film`, `performer remuneration`,
+`rights management audiovisual` and `DDEX DSR` all return exact zero, and `participations residuals` returns
+two false positives from petroleum engineering and a student statistics project.
+
+⇒ **The cause is not maturity and not money. It is that music's reporting is a MACHINE-TO-MACHINE format
+problem (DDEX, CWR) and audiovisual's is a CONTRACT-INTERPRETATION problem.** Formats attract open source;
+contract interpretation does not, because every studio's participation definition differs. **That is also
+why it is a services plane rather than a product plane.**
+
+### 2. North America has no statute and still sets the hardest number — the fourth confirmation
+
+The 2026 SAG-AFTRA TV/Theatrical Contracts were **ratified 5 June 2026 with 91.42%**, running
+**1 July 2026 → 30 June 2030**, and they contain the only *data-delivery* obligation on this plane anywhere
+on earth: producers must share **verified streaming viewership data on the same criteria used to compute the
+success bonus**, where the bonus triggers at **20% of a service's subscriber base inside 90 days** and the
+contribution rose from **25% to 35%** of residuals owed. No US statute requires any of it.
+
+⇒ **A ratified collective agreement is functioning as this plane's technical standard**, and it is more
+prescriptive than the EU's binding directive, which specifies no metric at all. 🔵 **The fleet has now
+falsified "North America leads on technical rules" in four industries — but the inverse formulation is also
+wrong: NA leads here, it just does it through private ordering.** The correct generalisation is that **the
+INSTRUMENT TYPE varies by region, not the stringency.**
+
+### 3. LATAM leads all four regions on recency, and that is three denials in three days
+
+Mexico published amendments to its **Federal Copyright Law and Federal Labour Law on 14 May 2026**
+regulating the conditions and **remuneration** for use of a performer's image or voice through AI systems.
+Argentina authorised **SAGAI** to collectively manage performers' related rights by **Provision 4/2026
+(7 April 2026)**, under a **Decree 138/2025** regime that ended the state-authorised-society monopoly and
+added transparency requirements. The EU instrument on the same subject dates from **2019** and the US
+document is a **private contract**.
+
+⇒ **On this plane the newest law in the world is Mexican and the newest institutional restructuring is
+Argentine.** Combined with `financial` pass 28 (LATAM with the most post-quantum cryptography in
+production) and `healthcare` pass 28 (two of five adoptable artefacts Brazilian), **the fleet should retire
+"LATAM trails" as a prior entirely. It has now failed in three industries inside 72 hours.**
+
+### 4. The oldest binding duty on the plane has a compliance rate that looks like non-compliance
+
+**Article 19 of Directive (EU) 2019/790 has applied to licence and transfer agreements since 7 June 2022** —
+four and a half years — and requires at least **annual** information on exploitation, revenues and
+remuneration due, with a right to learn the identity of sub-licensees. Against that,
+**AEPO-ARTIS's "Acting Fairly?" (May 2026)** surveyed **2,382 professional actors in 11 Member States** and
+found **~81%** saying their lump sum did not fairly remunerate them and **only 19%** having ever worked under
+a contract with ongoing payments at all.
+
+⇒ **The interesting asymmetry for a vendor: the information duty is owed by the counterpart even where the
+contract is a pure buy-out that generates nothing to report.** So the EMEA buyer needs a statement
+generator whose normal output is "lump sum, no further remuneration due" — **defensible emptiness**, issued
+annually, at scale. That is a far cheaper product than a royalty engine and nobody is selling it.
+
+### 5. India holds the strongest entitlement on earth and names no payer
+
+Copyright Act 1957 **s.19(9)** (inserted 2012) gives the author of a work used in a cinematograph film a
+**non-waivable right to an equal share of royalties** for all uses other than cinema-hall exhibition, and
+Indian courts have held ss.18–19 **override inconsistent contracts**. Yet commentary notes it is unclear
+**who is liable to pay** and the section does not say with whom the royalty is shared.
+
+⇒ ***The plane's most extreme duty/artefact gap: an unwaivable statutory 50% with no named debtor, no
+statement format and no deadline.*** **Commercially this is the opposite of a compliance sale — it is a
+claim-construction sale**, and the deliverable is a defensible ledger of *what would be owed by whom* rather
+than a payment run. See P233.
+
+### 6. The licence layer of this plane is clean, and that is itself the anomaly
+
+Eight of the eleven repositories carry a canonical MIT (all normalising to 1,032 B / md5 `745e05f91f85`
+across six different copyright strings), one carries an appendix-less Apache-2.0, and the two unlicensed
+ones are honestly unlicensed rather than ambiguously badged. **After 82 passes this is among the cleanest
+licence pictures the KB has measured** — and it is clean because the code is young, single-author and
+unmonetised.
+
+⚠️ **The one `NOASSERTION` is the exception that proves where the money is:** `recoupable/skills`, the only
+on-plane agentic repository, is **AGPL-3.0 for non-commercial use only** with a paid commercial licence
+behind an email address. ⇒ **The moment this plane's code touches the revenue question, the licence closes.
+Expect that to spread as the plane commercialises, and capture permissive forks now.**
+
+### 7. Measurement discipline: the vocabulary rule this KB declared a survivor is plane-dependent
+
+Pass 81 concluded that "the token naming the ARTEFACT is clean; the token naming the CONCEPT is noise" had
+survived in five industries. On this plane the artefact token **`DDEX`** is dirty (236 repos; the head is a
+Linux fileless-execution technique, two Firebird database drivers and a Discord design experiment — 2
+genuine in the top 10) and the artefact's precise name **`DDEX DSR`** is **empty**. Meanwhile the plane's
+money token `royalty accounting` is contaminated by **six copies of the Bee Movie script in its top twelve
+by stars**.
+
+⇒ **A rule measured on one plane of an industry cannot be published as a property of the industry.** Pass 81
+did that in good faith and this pass falsifies it on the next plane over. 🔵 **The only durable practice:
+census three tokens per plane, publish genuine-of-total for each, and inherit no vocabulary rule at all.**

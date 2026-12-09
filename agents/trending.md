@@ -9,6 +9,151 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 82: the participations, residuals & rightholder-transparency plane (**the duty and the code are in different halves of the same industry: audiovisual carries the obligation in all four regions and has ZERO permissive implementations, while the music half has 617 repositories**)
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `participations` **0**,
+`profit participation` **0**, `SAGAI` **0**, `music sync` **0**, `ISO 20252` **0**, `DSM Directive` **4**,
+`Article 19` **3**. Virgin ground by this KB's own instrument, on pass 82 of 82.
+
+**The agent tier is one repository and reading its licence disqualifies it.** Full census and licence bytes
+in `agents/top.md` pass 82; the byte anatomy is `repos/trending.md` `T114`. In short: `royalty agent AI`
+returns **52** repositories of which **1** is on-plane — `recoupable/skills` (★10, pushed 2026-12-02),
+*"a record label in a box: music industry skills for AI agents"* — and its `LICENSE` opens
+`This project is licensed under the AGPL-3.0 for non-commercial use.` **533 bytes of field-of-use
+restriction above 34,523 bytes of verbatim AGPL.** `royalty reconciliation LLM` returns **0** exact.
+
+**The three usable agentic repos all belong to one vendor** (`recoupable`): `recoup-catalogs-plugin`
+(Apache-2.0, ★2), `Recoup-Agent-APIs` (MIT, ★5, **archived**), `open-agents` (MIT, ★1). ⚠️ **That same
+vendor's 12 repositories carry 4 MIT, 1 Apache-2.0, 1 `NOASSERTION` and 6 with no licence file at all** —
+including its largest codebase, `recoupable/app` (293,279 KB, 261 open issues, unlicensed).
+
+### 🥇 THE OBLIGATION IS EVERYWHERE AND THE CODE IS IN THE WRONG HALF OF THE INDUSTRY
+
+This is the KB's cleanest duty/code mismatch, and both sides are measured. **The duty** binds in all four
+regions — statutorily in EMEA, APAC and LATAM, contractually but with a **ratified 91.42% majority** in
+North America (region sections in `intel/market.md`, pass 82). **The code:**
+
+| Token | Repos | Genuine |
+|---|---|---|
+| `music royalty` | 617 | many — the adjacent plane |
+| `participations residuals` | 2 | **0** (petroleum engineering; an undergraduate R statistics project) |
+| `residuals film television` | 0 | 0 |
+| `profit participation film` | 0 | 0 |
+| `performer remuneration` | 0 | 0 |
+| `rights management audiovisual` | 0 | 0 |
+| `DDEX DSR` | 0 | 0 |
+
+Negative control `zxqwv residuals plonk` → **0**, so the instrument is sound.
+
+⇒ ***!!! **THE AUDIOVISUAL SIDE OF THIS PLANE — THE SIDE WHERE AN ACTOR HAS A NON-WAIVABLE STATUTORY CLAIM
+IN INDIA, AN ANNUAL INFORMATION RIGHT IN 27 EU STATES, A NEW AI-REMUNERATION CLAUSE IN MEXICO AND A
+RATIFIED SUCCESS-BONUS FORMULA IN THE UNITED STATES — HAS NOT ONE PERMISSIVELY LICENSED IMPLEMENTATION.
+THE OPEN CODE SAT DOWN NEXT DOOR, IN MUSIC, WHERE THE TRANSPARENCY DUTY IS THE WEAKEST OF THE TWO.*** !!!***
+
+### 🥇 NORTH AMERICA HAS NO STATUTE AND NEVERTHELESS THE HARDEST, MOST RECENT, MOST ARITHMETIC DUTY
+
+The **2026 SAG-AFTRA TV/Theatrical Contracts**: negotiations **9 Feb → 2 May 2026**, National Board approved
+**11 May**, members **ratified 5 June 2026 with 91.42% in favour**, term **1 July 2026 → 30 June 2030**.
+What it does to this plane:
+
+- **High-budget SVOD foreign subscriber factor rises 90% → 95%**, effective **1 July 2026**, with the
+  Tier-4 factor raised for services at **75 million or more foreign subscribers**.
+- **The success-bonus contribution rises from 25% to 35%** of the residuals owed, triggered when a title is
+  **viewed by 20% of the service's subscriber base in its first 90 days**.
+- 🔴 **Producers must share verified streaming viewership data measured on the same criteria used to compute
+  the success bonus.** That is the first contractual data-delivery obligation on this plane anywhere.
+- **Digital replicas (ICDR):** day-performer rate as the floor, **and residuals are due when an ICDR creates
+  a performance that would have earned a natural performer residuals.**
+
+⇒ **The deliverable in North America is arithmetic against a ratified document, not compliance against a
+statute** — and the 20%/90-day/35% formula is exactly the shape software is good at and a spreadsheet is
+not. ⚠️ **H.R. 10582** (introduced **24 Sept 2026**) would create a film/TV credit whose *"qualified
+compensation" expressly excludes participations and residuals* — i.e. the one US federal text that names
+this plane **excludes it from subsidy**. 🔵 **Fourth consecutive region-set in which North America has no
+sector statute and still sets the hardest number; the fleet has now falsified "NA leads on technical rules"
+in four industries.**
+
+### 🥇 EMEA HAS THE OLDEST BINDING DUTY ON THIS PLANE AND THE MEASURED COMPLIANCE IS A BUY-OUT MARKET
+
+**Directive (EU) 2019/790, Article 19 — the transparency obligation — applies to licence and transfer
+agreements as from 7 June 2022**, i.e. it has been binding for **four and a half years**. It requires the
+contractual counterpart to give authors and performers **regular, at least annual** information on the
+exploitation of their works, the revenues generated and the remuneration due; where the first counterpart
+does not hold the detail, the creator may request it and must be told **the identity of the sub-licensees**.
+
+**AEPO-ARTIS, "Acting Fairly?" (published May 2026)** — a survey of **2,382 professional actors across 11 EU
+Member States**, described as the most extensive analysis of contractual practice since the Directive
+applied: **~81% said the lump sum they received did not fairly remunerate them**, and **only 19% have ever
+worked under a contract providing ongoing payments** such as royalties or residuals. The organisation's
+conclusion is that **buy-outs remain the dominant practice**, that **Article 18 has not achieved its
+objective**, and it recommends an unwaivable right to equitable remuneration for on-demand streaming.
+
+⇒ **The sellable product in EMEA is discharge of a four-and-a-half-year-old obligation into a market where
+the underlying contracts mostly produce nothing to report.** That is an unusual and useful asymmetry: the
+report is owed even when the remuneration is a lump sum, and **the obligation is on the counterpart, who is
+the buyer.** ⚠️ **Provenance: `www.aepo-artis.org` fails DNS resolution in this environment
+(`repos/trending.md` `T117`), so these figures are from search summaries of the report and an AEPO-ARTIS
+post, not the PDF.** 🔴 **A "12% of actors received the Article 19 information" figure surfaced in one
+search summary and a dedicated follow-up could NOT locate it in the report — see the NOT CITABLE list in
+`intel/market.md` pass 82. Do not quote it.**
+
+### 🥇 LATAM MOVED MOST RECENTLY OF ALL FOUR REGIONS — TWO INSTRUMENTS INSIDE FOURTEEN MONTHS
+
+- **Mexico.** Amendments to the **Federal Copyright Law and the Federal Labour Law published 14 May 2026**
+  (Senate approved **15 April 2026**), described as the first sector-specific AI regulation in Mexico. They
+  regulate professional-services contracts for artists and performers **by specifying the conditions and the
+  remuneration for use of their image or voice through AI systems**, and the LFDA's existing consent
+  requirement for image and voice **now expressly covers AI-generated results**. One analysis reads the
+  amendment as narrowing art. 87's scope to performing artists, their image, voice and characters.
+  ⚠️ Sources disagree whether it took effect 14 or 15 May 2026.
+- **Argentina.** **Provision 4/2026, published 7 April 2026**, authorised **SAGAI** — the actors' and
+  dancers' CMO — to carry out collective management of related rights, under **Decree 138/2025** (Boletín
+  Oficial, **27 Feb 2025**) and Resolution 536/2025, which **ended the rule that creators could collect only
+  through state-authorised societies** and added authorisation, registration and **transparency**
+  requirements. SAGAI's own argument against individual management is a sizing statement for this plane:
+  it would mean negotiating with **500+ cable operators**, channels and platforms and **1,000+ hotels**.
+- **Brazil.** Two audiovisual CMOs (directors; screenwriters) authorised **December 2019**; bills
+  **2370/2019** and **4968/2024** would add a streaming remuneration layer under default collective
+  management. ⚠️ Status unconfirmed, and the source is **IIPA's 2026 Special 301 submission**, which is
+  rightsholder advocacy arguing the opposite way — it urges Brazil to **remove** the default one-stop shop.
+
+⇒ ***!!! **THIRD FLEET DENIAL IN THREE DAYS THAT LATAM TRAILS. ON THIS PLANE IT LEADS ON RECENCY: MEXICO
+LEGISLATED PERFORMER AI REMUNERATION SEVEN MONTHS AGO AND ARGENTINA RESTRUCTURED ITS COLLECTING-SOCIETY
+REGIME EIGHT MONTHS AGO, WHILE THE EU INSTRUMENT IS FROM 2019 AND THE US DOCUMENT IS A PRIVATE
+CONTRACT.*** !!!***
+
+### ⛔ APAC: THE TRANSPARENCY DUTY WAS SEARCHED FOR AND NOT FOUND — AN INFORMED GAP
+
+- **India has the strongest statutory claim on the plane and no reporting duty attached to it.** Copyright
+  Act 1957 **s.19(9)** (inserted 2012): an assignment of copyright in a work for making a cinematograph film
+  **does not affect the author's right to an equal share of royalties** for uses *other than* exhibition in
+  a cinema hall; **s.19(10)** does the same for sound recordings. The Bombay High Court applied it to radio
+  broadcast of film songs, and a Calcutta High Court ruling held ss.18–19 **override inconsistent
+  contractual arrangements**. 🔴 **But commentary notes it is unclear WHO IS LIABLE TO PAY, and s.19 does not
+  say with whom the continuing royalty is to be shared.** ⇒ **a non-waivable entitlement with no named payer
+  and no statutory statement — the plane's most extreme duty/artefact gap.**
+- **Japan** passed a Copyright Act amendment on **17 June 2026** creating a record performance and
+  communication right paying performers and record companies for **public playback** (cafés, shops),
+  effective by Cabinet order **within three years** of promulgation, with distribution rules still
+  unpublished as of late July 2026. **It does not change what on-demand streaming pays.**
+- **South Korea's** 2026 instrument is the **AI Basic Act, in force 22 January 2026** — transparency and
+  labelling of AI content, **not** performer remuneration. Korean law already provides performer
+  remuneration for broadcasting, digital audio transmission and public playback of commercial phonograms.
+- ⛔ **No audiovisual transparency or reporting obligation was located anywhere in APAC.** The query that
+  cleanly returned the Japanese amendment date and the Korean Act's entry into force returned nothing of the
+  kind, which is what makes the absence meaningful. **China, Australia and Indonesia: NOT CONSULTED.**
+
+### The momentum read, for the next pass to test
+
+`wrklst/label-office` was **created 2026-11-18, renamed from `indie-label-royalty-management`, and pushed
+2026-12-07** — three weeks old and already renamed, which is how `repos/trending.md` `T112` got its
+instrument finding. **It is the only repository on this plane whose stated purpose is importing distributor
+statements and splitting income by contract, and it is at ★4 with 0 forks.** The pattern `healthcare`
+recorded and pass 81 confirmed holds a third time: **in an empty plane, supply arrives before community.**
+Re-run `user:wrklst` next pass and see whether ★4 moves — if it does, this plane has found its first
+incumbent.
+
+
 ## 2026-12-09 — pass 81: the sports-rights, listed-events & live-sports plane (**the first plane in 81 passes where the obligation is to GIVE THE SIGNAL AWAY, and the two independent market houses agree to within 2.3%**)
 
 **Censused in this KB *before* searching**, `grep -ric` across all 8 files: `sports rights` **6**,

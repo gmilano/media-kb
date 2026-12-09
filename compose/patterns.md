@@ -12598,3 +12598,226 @@ have passed or mis-failed. Run this before any repo enters a KB row or a client 
    commit **`c80df07`**: the mirror is faithful. ⚠️ **A GitLab negative control is not equivalent to a
    GitHub one** — an invented GitHub slug returns `refs=0`, an invented GitLab slug fails with
    `could not read Username`.
+
+## Pattern 231 — The Article 19 annual statement generator, including defensible emptiness (EMEA)
+
+**The duty.** Directive (EU) 2019/790 art. 19 has applied to licence and transfer agreements since
+**7 June 2022**: at least **annual** information to each author and performer on exploitation, revenues
+generated and remuneration due, plus the identity of sub-licensees on request. **The obligee is the
+counterpart — i.e. the producer or distributor, who is the buyer.**
+
+**The insight that makes it cheap.** AEPO-ARTIS (May 2026) measured that **only 19% of actors have ever
+worked under a contract with ongoing payments**. So for most contracts the correct annual statement says
+*"buy-out; no further remuneration due; here is the exploitation record anyway."* **Build the emptiness
+case first — it is the majority path and it is the one nobody ships.**
+
+**The wiring.**
+
+1. **Contract register** — fork `matijakolaric-com/django-music-publisher` (MIT, ★98) for its
+   agreement/split data model, which already expresses "who is owed what share of which work". Strip the
+   CWR-specific tables; keep the contract-to-share mapping.
+2. **Exploitation feed** — stand up `daddykev/stardust-dsp` (MIT) as a *test* consumption platform so the
+   pipeline can be validated end-to-end before a real distributor feed exists.
+3. **Conformance gate** — put `daddykev/ddex-workbench` (MIT, API + web UI) in front of every inbound
+   statement file, so a malformed distributor report is rejected at the boundary rather than silently
+   mis-split.
+4. **Parsing** — `daddykev/ddex-suite` (MIT, ★72) for DDEX XML in and out.
+5. **Statement renderer** — generate per-rightholder PDF/CSV with three required blocks: exploitation
+   record, revenue attributable, remuneration due (which may be zero, stated as such with its contractual
+   basis).
+6. **Sub-licensee disclosure endpoint** — art. 19(2): on request, name the sub-licensees. This is a
+   one-table feature that is almost always forgotten, and it is the one a creator's lawyer asks for.
+
+**What to say to the client.** The deliverable is an annually recurring, auditable document — a service with
+margin, not a licence sale (the shape `healthcare` pass 28 measured in an NHS tender). **Do not promise the
+remuneration determination**; that is the contract's job.
+
+⚠️ **Not a compliance opinion.** The primary text could not be opened in this environment
+(`repos/trending.md` `T117`); art. 19's scope, the national transposition and the SME exemptions in
+art. 19(3) must be confirmed by counsel per Member State.
+
+## Pattern 232 — The SAG-AFTRA 2026 success-bonus and viewership-data reconciler (North America)
+
+**The duty is contractual and unusually arithmetic.** Under the **2026 TV/Theatrical Contracts (ratified
+5 June 2026, 91.42%; term 1 July 2026 → 30 June 2030)**: the **success bonus** triggers when a title is
+**viewed by 20% of the service's subscriber base within its first 90 days of release**, the studio
+contribution to the union fund is **35% of the residuals owed** (up from 25%), the **High Budget SVOD
+foreign subscriber factor rose 90% → 95%** effective **1 July 2026** with a raised Tier-4 factor at
+**75 million or more foreign subscribers**, and **producers must share verified streaming viewership data
+measured on the same criteria used to compute the bonus.**
+
+**Why software and not a spreadsheet.** Four moving parts — subscriber base, 90-day window, viewership
+metric definition, tier factor — multiplied across a catalogue, with a **contractually mandated data feed on
+the other side** that must be reconciled rather than trusted.
+
+**The wiring.**
+
+1. **Metric definition registry** — encode the success-bonus criteria *as data*, versioned, because the
+   contract term runs four years and the factors step. Every computed figure cites the definition version
+   that produced it.
+2. **Viewership ingest** — treat the producer's verified data as an untrusted feed: schema-validate, then
+   **reconcile against an independent estimate** and raise a variance when they disagree. The contract
+   entitles the guild to the data; it does not make the data right.
+3. **Residual base computation** — per-title, per-territory, applying the 95% foreign factor and the tier
+   test as pure functions with unit tests per contract clause.
+4. **Bonus determination** — the 20%/90-day test, emitted with the inputs that produced it.
+5. **Fund contribution ledger** — 35% of residuals owed, as a separate auditable line.
+6. **Evidence pack** — for each title: inputs, definition version, computation trace, variance notes.
+
+**Why there is nothing to fork.** `residual tracking guild` and `residuals film television` both return
+**exact zero** repositories. Price this as new build; reuse only the ingest and validation layers above.
+
+⚠️ **ICDR scope.** Digital replicas are in the same agreement — day-performer rate as the floor, and
+residuals due when an ICDR creates a performance that would have earned a natural performer residuals. If
+the client uses replicas, the ledger needs a replica provenance key from day one, not bolted on later.
+
+## Pattern 233 — The s.19(9) equal-share ledger with a payer-unknown register (APAC / India)
+
+**The duty.** Copyright Act 1957 **s.19(9)** (inserted 2012): assignment of copyright in a work for making a
+cinematograph film **does not affect the author's right to an equal share of royalties** for uses other than
+exhibition in a cinema hall; **s.19(10)** applies the same to sound recordings outside films. Indian courts
+have applied it to radio broadcast of film songs and held ss.18–19 **override inconsistent contracts**.
+
+🔴 **The defect that defines the pattern: commentary notes it is unclear WHO IS LIABLE TO PAY, and the
+section does not say with whom the royalty is shared.** So a payment system cannot be built. A **claim
+ledger** can.
+
+**The wiring.**
+
+1. **Work-to-film linkage** — for each underlying work (lyric, score, screenplay) record the film it was
+   assigned into and the assignment instrument.
+2. **Use classification engine** — the statutory line is *cinema-hall exhibition* versus everything else.
+   Classify every exploitation event on exactly that axis; it is the only distinction s.19(9) draws.
+3. **Equal-share computation** — 50% of royalties for non-cinema-hall uses, computed per event.
+4. 🥇 **Payer-unknown register** — the pattern's distinctive component. Where the liable party is
+   indeterminate, record the claim with **every candidate debtor** (producer, assignee, broadcaster,
+   platform, CMO) and the reason each is a candidate. **Do not collapse it to a guess.**
+5. **Contract-override flag** — mark each contractual clause that purports to waive the share, since the
+   case law makes those unenforceable; that flag is the client's exposure report.
+
+**The sale.** This is **claim construction, not compliance**: a defensible ledger of what would be owed by
+whom, usable in negotiation or litigation. ⚠️ **No primary text was read** (`indiancode.nic.in` is outside
+this environment's allow-list); s.19(9)'s current wording and the cited judgments must be verified by
+Indian counsel before any ledger is relied on.
+
+## Pattern 234 — The CMO-grade transparency feed under Argentina's new registry regime (LATAM / Argentina)
+
+**The duty.** **Decree 138/2025** (Boletín Oficial 27 Feb 2025) ended the rule that authors and performers
+could collect **only** through state-authorised societies, and with **Resolution 536/2025** added
+authorisation, registration and **transparency** requirements; **Provision 4/2026 (published 7 April 2026)**
+authorised **SAGAI** to collectively manage actors' and dancers' related rights under that regime.
+
+**The sizing comes from SAGAI's own objection to individual management**: it would require negotiating with
+**500+ cable operators**, television channels and streaming platforms and **1,000+ hotels**. ⇒ **That is the
+counterparty count the feed must serve, and it is the argument for automation rather than headcount.**
+
+**The wiring.**
+
+1. **User registry** — the 500+/1,000+ counterparty universe as first-class data, each with its tariff
+   basis and reporting cadence.
+2. **Usage ingest per user class** — operators and platforms deliver schedules/logs; hotels deliver room
+   counts and occupancy. Different evidence, one normalised event model.
+3. **Repertoire matching** — performer-to-work-to-usage, with an explicit unmatched queue (the unmatched
+   rate *is* the transparency metric a regulator will ask for).
+4. **Distribution computation** — per the authorised tariff, with the rule version recorded.
+5. 🥇 **Dual-mode statement** — because Decree 138/2025 permits **individual** agreements alongside
+   collective management, the same engine must emit a CMO distribution statement **and** a direct-deal
+   statement for a performer who opted out. **Build the opt-out path first; it is the regime's novelty and
+   the reason legacy CMO software does not fit.**
+6. **Registry-facing transparency report** — the authorisation/registration/transparency obligations of
+   Resolution 536/2025 as a scheduled, versioned export.
+
+⚠️ **Provenance.** `boletinoficial.gob.ar` is outside this environment's allow-list; the decree, resolution
+and provision were read in secondary summaries only. Confirm tariffs and reporting formats with Argentine
+counsel and with SAGAI's own published rules.
+
+## Pattern 235 — The Mexican AI-clause remuneration schedule (LATAM / Mexico)
+
+**The duty.** Amendments to the **Federal Copyright Law (LFDA)** and the **Federal Labour Law**, **published
+14 May 2026** (Senate approved 15 April 2026), regulate professional-services contracts for artists and
+performers by specifying the **conditions and the remuneration** for use of their **image or voice through
+AI systems**, and the LFDA's pre-existing consent requirement for image and voice **now expressly covers
+AI-generated results**.
+
+**Why this is a residuals pattern and not a consent pattern.** Consent is a one-time gate; **remuneration
+for AI use is recurring and must be computed per use**. The reform puts both in the employment/services
+contract, which means the artefact is a **schedule attached to the contract and a ledger that honours it**.
+
+**The wiring.**
+
+1. **Consent-and-terms record** — per performer: scope of image/voice use, AI-system scope, the agreed
+   remuneration basis, and the contract clause that carries it. Consent that does not name AI-generated
+   results is pre-reform and must be flagged for re-papering.
+2. **AI-use event capture** — every generation or deployment that uses the image or voice, with the model
+   and the output asset recorded. **Without this the remuneration basis cannot be applied at all**, which is
+   why it comes before the money.
+3. **Remuneration computation** — apply the contracted basis per event; emit zero-value events explicitly
+   so the absence is auditable.
+4. **Periodic performer statement** — the Mexican counterpart of P231's output, issued per the contract.
+5. **Dubbing-sector variant** — a separate April 2025 bill on dubbing actors (Ley Federal de
+   Cinematografía / LFDA / LFT) would require explicit AI clauses on consent and remuneration. ⚠️ **Its
+   status is unconfirmed; do not design to it, but keep the schedule extensible so it can absorb it.**
+
+⚠️ **Two cautions.** Sources disagree whether the reform took effect **14 or 15 May 2026**, and one analysis
+reads it as **narrowing** art. 87 LFDA's scope to performing artists, their image, voice and characters.
+`dof.gob.mx` is outside this environment's allow-list, so **the Diario Oficial text was not read.** Confirm
+both points with Mexican counsel before pricing.
+
+## Pattern 236 — The licence-and-liveness gate, v14: the field-of-use prefix, the Apache appendix, and canonical-slug resolution
+
+Supersedes P230 (v13). Three defects this pass found that v13 would have missed, each a cheap check.
+
+**Step 1 — Resolve the slug to its canonical name BEFORE anything else.**
+
+```
+git ls-remote https://github.com/OWNER/NAME HEAD          # reachability (follows redirects)
+gh api -X GET search/repositories -f q='repo:OWNER/NAME'  # identity (canonical names only)
+```
+
+- Both succeed ⇒ canonical slug, proceed.
+- `ls-remote` alive **and** search `422` ⇒ 🔴 **the slug is a REDIRECT, not necessarily a new owner.**
+  Resolve with `gh api -X GET search/repositories -f q='user:OWNER'` and read the real name out of the
+  listing. **`gh api repos/{owner}/{repo}` is HTTP 403 in this session, so do not rely on it.**
+- Both fail ⇒ absent (keep a bogus slug as a negative control; it returns the *same* `422`).
+
+**Step 2 — Fetch the licence with the HTTP code as the guard**, over 11 path variants × the real default
+branch (`main`, `master` **and `develop`** — pass 81 `T105`):
+`LICENSE LICENSE.md LICENSE.txt license.txt LICENCE COPYING COPYING.txt LICENSE-MIT MIT-LICENSE MIT-LICENSE.txt LICENSE.rst`.
+A 404 body is **not** empty, so test `%{http_code}` and never the file size.
+
+**Step 3 — 🥇 READ THE FIRST 600 BYTES. This is the new step and it is the one that matters most.**
+A field-of-use restriction lives at the top of the file and nothing downstream reveals it:
+`recoupable/skills` is **533 B of "AGPL-3.0 for non-commercial use" above 34,523 B of verbatim AGPL**
+(35,056 B total). 1.5% of the file, and it disqualifies the repository for commercial delivery.
+**Grep the head for `non-commercial`, `commercial license`, `contact`, `field of use`.**
+
+**Step 4 — Normalise before comparing anything** (pass 80's function, now proven on 12 files):
+
+```
+grep -v '^[[:space:]]*[Cc]opyright' LICENSE | tr -s ' \t\n' ' ' | sed 's/^ //; s/ $//' | md5sum
+```
+
+**Canonical MIT = 1,032 B, md5 `745e05f91f85`** — holds across 6 distinct copyright strings, 4 holders and
+non-ASCII names. **Raw byte counts are evidence, never identity: one author produced three different raw
+counts by writing his own name three ways.**
+
+**Step 5 — 🥇 For Apache-2.0, run the appendix check BEFORE calling anything mutilated.**
+
+```
+grep -c APPENDIX LICENSE
+grep -n 'END OF TERMS AND CONDITIONS' LICENSE
+```
+
+The fleet anchor is **11,357 B / 1,581 w / 201 l**. A file at **10,766 B / 1,497 w / 190 l** with
+**`APPENDIX` = 0** and the terms intact is the **legitimate appendix-less variant** (deficit exactly
+591 B / 84 w / 11 l), not a defect. **A deficit above `END OF TERMS AND CONDITIONS` is the real alarm.**
+This bounds `healthcare` T93's byte-threshold falsifier, which is sound for MIT and false-accuses Apache.
+
+**Step 6 — Check the owner, not just the repo.** `gh api -X GET search/repositories -f q='user:OWNER'`.
+Five of this plane's eleven repositories belong to one account; its agentic tier is one vendor whose 12
+repositories span MIT, Apache-2.0, `NOASSERTION` and **six with no licence at all**. **Licence is a
+property of the repository; bus factor is a property of the owner; a query-by-query census shows neither.**
+
+**Step 7 — Record `created_at` alongside `pushed_at`.** `label-office` was created 2026-11-18, renamed, and
+pushed 2026-12-07 — three weeks old. In an empty plane, supply arrives before community and before licence
+hygiene.

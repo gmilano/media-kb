@@ -10,6 +10,218 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 82: **the fourth instrument-disagreement shape CORRECTS pass 81's own reading of it, and the byte-threshold falsifier gets its first false accusation** (plus a 533-byte prefix that disqualifies a repo, eight more canonical MITs, a meme contaminating the plane's money token, and the DNS frontier reaching an NGO)
+
+> This section is about the **infrastructure and the measurement method**. The domain tier for pass 82
+> — participations, residuals & rightholder-transparency reporting — is in `agents/trending.md`.
+
+### 1. 🥇🥇🥇 `T112` — THE SIGNATURE MEANS "NOT CANONICAL", NOT "OWNER CHANGED", AND PASS 81 READ IT ONE CAUSE TOO NARROW
+
+Pass 81 measured `statsbomb/statsbombpy`: **`ls-remote` resolves, `search/repositories` returns `422`**, and
+concluded the slug was stale because **StatsBomb had been acquired by Hudl** — owner misattribution. The
+rule it published was *"verify slugs against `search/repositories`, which indexes canonical names only"*.
+**The rule is right. The cause was generalised too far.**
+
+A web search this pass recommended `wrklst/indie-label-royalty-management` as an MIT royalty-accounting
+tool. Measured:
+
+| Instrument | `wrklst/indie-label-royalty-management` | Bogus control (`bogus-slug-negative-control-82/nope`) |
+|---|---|---|
+| `git ls-remote <url>` | **29 refs** | **0 refs** |
+| `search/repositories` `repo:<slug>` | **`422` Validation Failed** | **`422` Validation Failed** |
+
+**The live repo and the invented one return the identical `422`.** Resolving it:
+
+- `search/users q=wrklst` → `wrklst`, type **`Organization`**. The owner exists.
+- `search/repositories q=user:wrklst` → **`total_count` 7**, and the org **is** fully indexed.
+- The royalty tool is in that listing under a different name: **`wrklst/label-office`** (★4, MIT, created
+  **2026-11-18**, pushed **2026-12-07**, 4,011 KB) — *"The open-source back office for independent labels."*
+
+⇒ ***!!! **THE REPOSITORY WAS RENAMED WITHIN THE SAME OWNER. `ls-remote` returns 29 refs because git FOLLOWS
+THE REDIRECT (`gaming` cycle 44 measured exactly this); `search` returns `422` because it indexes canonical
+names only. So the signature establishes that THE SLUG IS A REDIRECT — it says NOTHING about whether the
+owner changed.** Pass 81's `statsbombpy` and my `label-office` are the same signature with different
+causes: an acquisition there, a plain rename here.*** !!!***
+
+📌 **THE CORRECTED RULE, FOR ALL 12 KBs:** `ls-remote` alive + `search` `422` ⇒ **non-canonical slug**. To
+get the canonical name, **list the owner with `user:<owner>`** — because 🔴 **`gh api repos/{owner}/{repo}`
+is BLOCKED HTTP 403 in this session** (*"GitHub access to this repository is not enabled for this session"*),
+so the direct redirect lookup is unavailable. ⚠️ **And note where the stale name came from: the WEB SEARCH
+gave it to me.** A blog or vendor page names the repo as it was; the forge names it as it is.
+
+### 2. 🥇🥇🥇 `T113` — THE BYTE-THRESHOLD FALSIFIER PRODUCES ITS FIRST FALSE ACCUSATION, AND THE FIX IS ONE GREP
+
+`healthcare` T93 published a cheap rule the fleet has been inheriting: **a length DEFICIT establishes
+non-identity**, so a file titled "MIT License" under ~1,000 B is mutilated. Applied to Apache-2.0 this pass,
+it accuses an innocent file.
+
+`recoupable/recoup-catalogs-plugin` `LICENSE` = **10,766 B / 1,497 w / 190 l**. The fleet's canonical
+Apache-2.0 anchor (T91, six independent owners) = **11,357 B / 1,581 w / 201 l**. Deficit: **exactly
+591 B / 84 w / 11 l**.
+
+**It is not mutilated. `grep -c APPENDIX` returns `0`.** The file keeps `END OF TERMS AND CONDITIONS`
+(line 176) and the full operative terms, and omits only the optional
+`APPENDIX: How to apply the Apache License to your work` block. That is the appendix-less Apache-2.0 that a
+very large number of projects ship.
+
+⇒ ***!!! **THE FALSIFIER IS LICENCE-SPECIFIC AND THE FLEET HAS BEEN APPLYING IT AS IF IT WERE GENERAL. MIT
+HAS NO OPTIONAL SECTION, SO A DEFICIT THERE IS ALWAYS A DEFECT. APACHE-2.0 HAS ~591 B OF OPTIONAL
+BOILERPLATE, SO A DEFICIT THERE IS USUALLY NORMAL. THE DISCRIMINATOR IS NOT A BYTE COUNT — IT IS WHETHER THE
+DEFICIT FALLS INSIDE OR OUTSIDE `END OF TERMS AND CONDITIONS`.*** !!!***
+📌 **NEW TWO-GREP GATE BEFORE EVER PUBLISHING "MUTILATED" FOR AN APACHE FILE:** `grep -c APPENDIX` and
+`grep -n 'END OF TERMS AND CONDITIONS'`. **Deficit with terms intact ⇒ appendix-less variant. Deficit above
+that line ⇒ real defect.** 🔵 This does not weaken T93; it bounds it, exactly as `T106` bounded it for
+R/CRAN. **Three bounds now: CRAN stubs, Apache appendices, and MIT's copyright line.**
+
+### 3. 🥇🥇🥇 `T114` — A NEW `NOASSERTION` CAUSE: 533 BYTES OF FIELD-OF-USE RESTRICTION ON A VERBATIM AGPL, AND THIS TIME THE BADGE UNDERSTATES THE PROBLEM
+
+`recoupable/skills` (★10, created 2026-01-09, pushed 2026-12-02) is the **only** on-plane agentic repository
+in the whole census. GitHub badges it `NOASSERTION`. Byte anatomy of `LICENSE` on `main`:
+
+| Component | Bytes | Evidence |
+|---|---|---|
+| Field-of-use prefix | **533** | lines 1–13, ending in a separator rule |
+| Verbatim AGPL-3.0 tail | **34,523** | begins line 14, `GNU AFFERO GENERAL PUBLIC LICENSE` |
+| **Total** | **35,056** | 5,596 w / 674 l, identical on `main` and `master` |
+
+Line 1, literally: `This project is licensed under the AGPL-3.0 for non-commercial use.` Lines 5–7 direct
+commercial users to `support@recoupable.com` **for a commercial license**.
+
+⇒ ***!!! **533 BYTES — 1.5% OF THE FILE — CONVERT A COPYLEFT-BUT-USABLE LICENCE INTO ONE GLOBANT CANNOT USE
+AT ALL WITHOUT BUYING A SEPARATE AGREEMENT. THE OTHER 98.5% IS WORD-FOR-WORD AGPL AND READS COMPLETELY
+NORMALLY.*** !!!***
+
+🥇 **AND IT RESOLVES A DISAGREEMENT THE FLEET HAS BEEN CARRYING.** `healthcare` T93 concluded
+"`NOASSERTION` MEANS 'READ IT', NOTHING MORE" after finding three causes with two opposite signs; `legal`
+pase 31 concluded the **clean** badge is the dangerous case because 6,652 B of §7 branding terms left it
+green. **Both hold, and this is the third configuration: `NOASSERTION` where the badge is RIGHT, the file is
+WORSE than its own first word suggests, and reading it ends in DISQUALIFICATION rather than reassurance.**
+📌 **The operational rule that covers all three: the badge has no sign and no magnitude. Read the FIRST 600
+BYTES of every licence file — that is where a field-of-use restriction lives, and it is cheaper than
+`wc -c`.** 🔵 **Compare `legal` pase 31: 109 B of prefixed copyright also tipped a verbatim AGPL to
+`NOASSERTION`. Same mechanism, 5× the bytes, and the difference is that one was cosmetic and this one is
+materially disqualifying — the classifier cannot tell them apart and neither can a byte count.**
+
+### 4. 🥇🥇 `T115` — PASS 80'S NORMALISATION HOLDS ON EIGHT MORE FILES, AND RAW BYTES DO NOT EVEN PARTITION BY AUTHOR
+
+Pass 80 published the MIT normalisation (strip `^\s*[Cc]opyright` lines, collapse whitespace runs, trim,
+md5) and proved it on four files. **Eight more this pass, raw counts 1,065 / 1,066 / 1,073 / 1,073 / 1,073 /
+1,075 / 1,077 / 1,086 B — every one normalises to 1,032 B, md5 `745e05f91f85`.** Twelve files, no exception.
+
+🔴 **The new datum is sharper than confirmation.** The eight files carry **six distinct copyright strings for
+four distinct holders**, and **one human produces three of those strings**: `daddykev` writes
+`Kevin Marques Moo` in three repos, `Kevin Moo` in a fourth, and `4track Contributors` in a fifth — raw
+counts 1,073 / 1,065 / 1,075. ⇒ ***!!! **THE RAW BYTE COUNT DOES NOT IDENTIFY A LICENCE (pass 80), AND IT
+DOES NOT IDENTIFY AN AUTHOR EITHER. IT IDENTIFIES A STRING THE AUTHOR HAPPENED TO TYPE THAT DAY.*** !!!***
+🟢 **UTF-8 robustness, measured: `Copyright (c) 2018-2021 Matija Kolarić` carries a 2-byte `ć` and still
+normalises to exactly 1,032 B.** The function is safe on non-ASCII holders — worth knowing in a fleet with
+LATAM and EMEA planes.
+
+### 5. 🥇🥇 `T116` — THE PLANE'S MONEY TOKEN IS CONTAMINATED BY A MEME, WHICH IS A CONTAMINATION CLASS THE FLEET HAS NOT SEEN
+
+`royalty accounting` returns **51** repositories. Ranked by stars, the head is:
+
+| Rank | Repo | Stars | What it is |
+|---|---|---|---|
+| 1 | `danderfer/Comp_Sci_Sem_2` | 235 | **Bee Movie script** — *"According to all known laws of aviation…"* |
+| 2 | `MarkipTheMudkip/in-class-project-2` | 98 | Bee Movie script |
+| 3 | `S4ltster/Beemovie` | 53 | Bee Movie script |
+| 4 | `landonasato/Function` | 40 | Bee Movie script |
+| 5 | `mdxedia/Awsome-Cash` | 37 | website terms of service — ⚠️ **and `size: 0`, an emptied shell with 0 git refs; see `T119`** |
+| 6 | `HimangshuCyber/Math-Quiz` | 34 | Bee Movie script |
+
+**Six of the top twelve by stars are copies of the same film script, and ZERO of the top twelve are royalty
+software.** The genuine tool on the plane (`wrklst/label-office`) sits at ★4 and never appears.
+
+⇒ 📌 **A NEW CONTAMINATION CLASS. The fleet has catalogued cross-industry homonyms (`healthcare` T97:
+automotive ECU diagnostics polluting `diagnostic reference level`) and acronym collisions. This is neither:
+it is a HIGH-STAR JOKE PAYLOAD — a long text that contains the query words incidentally and is replicated
+for amusement, so it outranks the real thing by two orders of magnitude.** A homonym can be excluded with a
+domain qualifier; a meme cannot, because it has no domain.
+
+⚠️ **And the standards acronym fails too, differently.** `DDEX` returns **236** repositories whose head is
+`arget13/DDexec` (★899, a Linux fileless-execution technique), two **Firebird ADO.NET providers** (★185,
+★127) and `Blade04208/ddex4` (★33, a Discord design experiment) — **2 genuine in the top 10**
+(`daddykev/ddex-suite` ★72, `sshaw/ddex` ★61). Meanwhile the precise artefact name **`DDEX DSR`** returns
+**0**.
+
+⇒ ***!!! **THIS FALSIFIES THE ONE VOCABULARY RULE PASS 81 DECLARED A SURVIVOR IN FIVE INDUSTRIES — "the
+token naming the ARTEFACT is clean; the one naming the CONCEPT is noise." HERE THE ARTEFACT TOKEN (`DDEX`)
+IS DIRTY BY ACRONYM COLLISION AND THE ARTEFACT'S FULL NAME (`DDEX DSR`) IS EMPTY. PASS 81 MEASURED THAT RULE
+ON ONE PLANE OF THIS INDUSTRY AND GENERALISED IT TO THE INDUSTRY; IT IS PLANE-DEPENDENT, NOT
+INDUSTRY-DEPENDENT.*** !!!*** 🔵 **The only formulation still standing after six industries: THERE IS NO LAW
+OF VOCABULARY — census three tokens per plane and publish the genuine-of-total ratio for each.**
+
+### 6. 🔴 `T117` — THE DNS FRONTIER IS CONFIRMED A THIRD TIME AND IT IS NOT A GOVERNMENT-HOST PHENOMENON
+
+`healthcare` T95 measured six primary-source hosts in four jurisdictions all failing `getaddrinfo
+ENOTFOUND`, and pass 81 `T110` confirmed it on `www.ofcom.org.uk`. Both were **state** hosts. This pass:
+
+| Host | Class | Result |
+|---|---|---|
+| `eur-lex.europa.eu` | EU institutional | **`ENOTFOUND`** |
+| `www.aepo-artis.org` | **NGO / trade body** | **`ENOTFOUND`** |
+| `raw.githubusercontent.com` | forge | 🟢 **served 9 licence files, `200`** |
+| `api.github.com` (via `gh`) | forge | 🟢 **12-slug census in one call** |
+
+⇒ 📌 **The frontier is "not on the allow-list", not "is a regulator". That matters on THIS plane more than on
+a state-law plane, because its single best piece of evidence — the AEPO-ARTIS actors survey — is published
+by an NGO, so the pass's EMEA compliance number is second-hand by force.** 🔴 **Add to the cumulative domain
+request: `aepo-artis.org`, `sagaftra.org`, `wipo.int`, `iipa.org`, `boletinoficial.gob.ar`,
+`dof.gob.mx`, `indiacode.nic.in`.** Carried forward from `healthcare` T95 and media `T110`.
+
+### 7. 🔵 `T118` — THE SUBSTRATE OF THIS PLANE IS ONE PERSON, AND THE CENSUS ONLY SHOWS IT IF YOU LIST THE OWNER
+
+Five of the plane's eleven repositories — **`ddex-suite` ★72, `ddex-workbench` ★20, `stardust-distro` ★15,
+`4track-dev` ★8, `stardust-dsp` ★7, together ★122 and all MIT** — belong to **one account, `daddykev`**, whose
+seven-repo listing contains nothing else on the plane. The agentic tier is likewise **one vendor**
+(`recoupable`, 12 repos). ⇒ **A query-by-query census reports "eleven repositories, healthy licence
+hygiene". An owner-by-owner census reports "two authors". The second is the procurement-relevant number,
+and `user:<owner>` is the only call that shows it.** 🔵 **Run `user:<owner>` on every repo you intend to
+publish as a foundation — the same call that resolved `T112`.** ⚠️ **And `recoupable`'s own spread proves the
+corollary: 4 MIT, 1 Apache-2.0, 1 `NOASSERTION` non-commercial, and 6 with NO licence file at all. Licence is
+a property of the repository, never of the organisation.**
+
+
+### 8. 🥇🥇🥇 `T119` — PASS 80 LEFT THE "INDEXED BUT ZERO REFS" CAUSE UNKNOWN AND DECLINED TO GUESS. IT IS `size: 0`, AND MY OWN QA CAUGHT IT IN A ROW I HAD ALREADY PUBLISHED
+
+Pass 80 §3 found two repositories that `search/repositories` reported with a licence and a 2026 push date
+while `git ls-remote -h` returned **0 refs, equal to its bogus controls**, ruled out the trailing hyphen and
+the owner as causes, and **explicitly declined to explain it**. Pass 81 `T111` carried the item forward with
+the nomination *"add `size` to every census projection"*.
+
+**The slug-verification pass of this pass's own QA hit a third instance**, in a row I had already written
+into `T116`: `mdxedia/Awsome-Cash`, ranked 5th by stars for `royalty accounting`.
+
+| Instrument | Result |
+|---|---|
+| `git ls-remote https://github.com/mdxedia/Awsome-Cash HEAD` | **0 refs** |
+| `git ls-remote -h <url>` | **0 refs** |
+| `git ls-remote <url>` (all refs) | **0 refs** |
+| `search/repositories` `repo:` | **indexed: ★37, `NONE`, default `master`, pushed 2017-04-06** |
+| **`size`** | 🥇 **`0`** |
+
+⇒ ***!!! **`size: 0` IS THE DISCRIMINATOR, AND IT TURNS AN UNEXPLAINED INSTRUMENT DISAGREEMENT INTO A
+ONE-FIELD TEST. THE REPOSITORY IS AN EMPTIED SHELL — NO REFS, NO CONTENT, NO BRANCHES — THAT RETAINS ITS
+STAR COUNT AND ITS LAST PUSH DATE IN THE SEARCH INDEX. IT IS NOT A METADATA FALSE POSITIVE AND IT IS NOT A
+RENAME (`T112`): IT IS A REAL RECORD OF A REPOSITORY WHOSE CONTENT IS GONE.*** !!!***
+
+📌 **THE RULE, AND IT COSTS NOTHING BECAUSE `size` IS ALREADY IN THE RESPONSE:** project `size` in every
+`search/repositories` census and **treat `size: 0` as "no code, do not publish as a finding"**. Every
+genuinely usable repository in this pass carries a non-zero size (`ddex-suite` 42,076 KB,
+`django-music-publisher` 17,296 KB, `label-office` 4,011 KB, `recoup-catalogs-plugin` 249 KB). ⇒ **Pass 81's
+nomination was right and this closes it. The fleet now has THREE distinct signatures that are easy to
+confuse and one field each separates them: rename ⇒ `ls-remote` alive + search `422`, resolve with
+`user:<owner>`; emptied shell ⇒ search alive + `ls-remote` 0 refs, identified by `size: 0`; genuine absence
+⇒ both fail, confirmed against a bogus control.**
+
+⚠️ **A methodological warning about my own instrument, recorded because it nearly cost me the finding.**
+`git ls-remote HEAD <url>` is **NOT** the same command as `git ls-remote <url> HEAD`: git reads the first
+non-option argument as the **repository**, so the former probes a repo literally named `HEAD` and returns 0
+for *everything* — **it returned 0 for a known-live positive control in this very pass.** 🔴 **Argument
+order is load-bearing: the URL comes FIRST. A reversed invocation produces a uniform, totally convincing
+false absence across every slug you test.**
+
 ## 2026-12-09 — pass 81: **the fleet's batch-census instrument SILENTLY UNDER-REPORTS, and two existence instruments now disagree on the same slug — both correctly** (plus `LICENSE.rst`, a 33% false-absence rate in the inherited recipe, eleven canonical MITs, and the R/CRAN bound on the byte-threshold falsifier)
 
 > This section is about the **infrastructure and the measurement method**. The domain tier for pass 81 is

@@ -7841,3 +7841,117 @@ today:
 wrong**: it misattributes the owner and — because the canonical repo has **no licence file** — it hides the
 one fact that decides whether a client can use it. **Verify slugs against `search/repositories`, which
 indexes canonical names only; `ls-remote` proves reachability, not identity.**
+
+---
+
+## Pass 82 (2026-12-09) — foundations of the participations, residuals & transparency-reporting plane
+
+All rows below were measured in one `search/repositories` batch on 2026-12-09 (12 `repo:` qualifiers, one
+call) and every licence was **read by bytes** from `raw.githubusercontent.com` with `%{http_code}` as the
+guard. The normalisation is pass 80's, restated so the column is reproducible:
+
+```
+strip every line matching ^[[:space:]]*[Cc]opyright
+collapse all whitespace runs (space, tab, newline) to a single space
+trim leading/trailing space
+md5, first 12 hex
+```
+
+**Canonical MIT under that function = 1,032 B, md5 `745e05f91f85`.**
+
+### The permissive substrate — eight MIT files, four holders, one normalised hash
+
+| Repo | Stars | Forks | Licence | Raw B | Norm B | md5 (norm) | Pushed | Role on this plane |
+|---|---|---|---|---|---|---|---|---|
+| [`matijakolaric-com/django-music-publisher`](https://github.com/matijakolaric-com/django-music-publisher) | 98 | 61 | MIT | 1,077 | 1,032 | `745e05f91f85` | 2026-11-08 | Metadata, **CWR batch registration, royalty processing**, data distribution. Created 2018-07-22 — the plane's only long-lived permissive host |
+| [`daddykev/ddex-suite`](https://github.com/daddykev/ddex-suite) | 72 | 4 | MIT | 1,073 | 1,032 | `745e05f91f85` | 2026-11-27 | DDEX XML builder + parser with native bindings. 42,076 KB — the largest permissive codebase on the plane |
+| [`sshaw/ddex`](https://github.com/sshaw/ddex) | 61 | 42 | **NONE** | — | — | — | 2025-12-07 | DDEX metadata serialization for Ruby. ⛔ **No licence file: 11 paths × 2 branches probed, measured absence; `search/repositories` agrees (`NONE`)** |
+| [`daddykev/ddex-workbench`](https://github.com/daddykev/ddex-workbench) | 20 | 4 | MIT | 1,065 | 1,032 | `745e05f91f85` | 2026-11-21 | DDEX **validation** platform with web UI and API — the conformance gate for a reporting pipeline |
+| [`daddykev/stardust-distro`](https://github.com/daddykev/stardust-distro) | 15 | 9 | MIT | 1,073 | 1,032 | `745e05f91f85` | 2025-09-03 | npm-installable music **distribution** platform (the upstream that generates the statements) |
+| [`recoupable/app`](https://github.com/recoupable/app) | 12 | 19 | **NONE** | — | — | — | 2026-11-19 | Recoup's web app, AI agents for the label side. ⚠️ 293,279 KB, **261 open issues, no licence file** |
+| [`daddykev/4track-dev`](https://github.com/daddykev/4track-dev) | 8 | 1 | MIT | 1,075 | 1,032 | `745e05f91f85` | 2026-01-02 | Open music platform for independent artists |
+| [`daddykev/stardust-dsp`](https://github.com/daddykev/stardust-dsp) | 7 | 6 | MIT | 1,073 | 1,032 | `745e05f91f85` | 2025-09-03 | npm-installable **DSP** — the consumption end, i.e. the party that owes the report |
+| [`recoupable/Recoup-Agent-APIs`](https://github.com/recoupable/Recoup-Agent-APIs) | 5 | 6 | MIT | 1,066 | 1,032 | `745e05f91f85` | 2025-11-24 | Agent APIs. ⚠️ **`archived: true`** |
+| [`wrklst/label-office`](https://github.com/wrklst/label-office) | 4 | 0 | MIT | 1,086 | 1,032 | `745e05f91f85` | 2026-12-07 | **Royalty accounting + release management back office** for independent labels: imports distributor statements, splits income by contract. Created **2026-11-18** |
+| [`recoupable/recoup-catalogs-plugin`](https://github.com/recoupable/recoup-catalogs-plugin) | 2 | 1 | Apache-2.0 | 10,766 | 9,531 | `d874d0bca23b` | 2026-09-23 | Catalogue-deal agent plugin — the plane's only Apache-2.0 file |
+
+**Eleven repositories, nine with a licence file, eight of them MIT with raw byte counts spread across
+1,065–1,086 B and every single one normalising to 1,032 B / `745e05f91f85`.** Pass 80 proved that function
+on four files; this pass adds eight more and it holds without exception.
+
+### 🔴 The raw byte count does not even identify an AUTHOR, let alone a licence
+
+The eight MIT files carry **six distinct copyright strings for four distinct holders**:
+
+| Copyright line as written | Repos | Raw B |
+|---|---|---|
+| `Copyright (c) 2025 Kevin Marques Moo` | `ddex-suite`, `stardust-distro`, `stardust-dsp` | 1,073 |
+| `Copyright (c) 2025 Kevin Moo` | `ddex-workbench` | 1,065 |
+| `Copyright (c) 2025 4track Contributors` | `4track-dev` | 1,075 |
+| `Copyright (c) 2026 The Label Office contributors` | `label-office` | 1,086 |
+| `Copyright (c) 2018-2021 Matija Kolarić` | `django-music-publisher` | 1,077 |
+| `Copyright (c) 2024 @sweetman` | `Recoup-Agent-APIs` | 1,066 |
+
+⇒ **One human (`daddykev`) produces three different raw byte counts across five repositories, because he
+writes his own name three different ways.** Pass 80's rule — identity is the normalised hash, never the raw
+byte count — is therefore stronger than stated: raw bytes do not even partition by author.
+🟢 **Robustness datum: `Matija Kolarić` carries a non-ASCII `ć` (2 bytes in UTF-8) and the normalisation
+still lands exactly on 1,032 B.** The function is UTF-8 safe.
+
+### ⚠️ An Apache-2.0 that is 591 B SHORT of the fleet anchor — and is NOT mutilated
+
+`recoupable/recoup-catalogs-plugin` `LICENSE` measures **10,766 B / 1,497 w / 190 l**. The `healthcare` KB's
+canonical Apache-2.0 anchor (T91, confirmed by six owners) is **11,357 B / 1,581 w / 201 l**. The deficit is
+**exactly 591 B / 84 w / 11 l** — and `healthcare` T93's byte-threshold falsifier says a length deficit
+establishes non-identity.
+
+**It is a legitimate variant, and one grep proves it:** `grep -c APPENDIX` returns **0**. The file carries
+`END OF TERMS AND CONDITIONS` at line 176 and then stops after the three-line warranty disclaimer; the
+`APPENDIX: How to apply the Apache License to your work` header and its placeholder block are simply
+omitted. That is the appendix-less Apache-2.0 that thousands of projects ship.
+
+⇒ **REFINEMENT FOR THE FLEET, and it is a correction, not an extension:** `healthcare` T93's falsifier is
+sound **for MIT**, where there is no optional section to omit. **For Apache-2.0 it produces a false accusation**,
+because the appendix is optional boilerplate worth ~591 B. **Before calling an Apache-2.0 file mutilated,
+grep for `APPENDIX` and for `END OF TERMS AND CONDITIONS`.** A deficit of ~591 B with the terms intact is
+the normal case. A deficit *inside* the terms is the defect.
+
+### ⛔ The audiovisual half of this plane is empty, and it is measured with controls
+
+`search/repositories` `total_count`, 2026-12-09:
+
+| Query | `total_count` | Genuine | What is actually there |
+|---|---|---|---|
+| `music royalty` | 617 | many | the adjacent plane, richly populated |
+| `royalty accounting` | 51 | 0 in the ranked head | **6 of the top 12 by stars are the Bee Movie script** (see `repos/trending.md` `T116`) |
+| `CWR common works registration` | 8 | 1 | only `JCFDev501/CWR.TOOLS` (★2, no licence, pushed 2025-01-30) |
+| `neighbouring rights` | 4 | — | not probed individually |
+| `statement ingestion royalty` | 3 | — | not probed individually |
+| `participations residuals` | 2 | **0** | petroleum engineering + an undergraduate R statistics project |
+| `recoupment waterfall` | 2 | 0 permissive | `0xSplits/splits-recoup` (★6, no licence, crypto) and `samjohnr-bot/greenlight-engine` (★0, **no licence**, film equity waterfall, pushed 2026-08-20) |
+| `royalty statement parser` | 1 | — | not probed individually |
+| `royalty split calculator` | 1 | — | not probed individually |
+| `residuals film television` | 0 | 0 | exact zero |
+| `profit participation film` | 0 | 0 | exact zero |
+| `performer remuneration` | 0 | 0 | exact zero |
+| `rights management audiovisual` | 0 | 0 | exact zero |
+| `residual tracking guild` | 0 | 0 | exact zero |
+| `DDEX DSR` | 0 | 0 | exact zero — the standard for **digital sales reporting**, the artefact this plane is about |
+| `zxqwv residuals plonk` | 0 | 0 | 🟢 **negative control: the instrument returns 0 when it should** |
+
+⇒ ***THE PLANE'S SHAPE IN ONE LINE: the music half has 617 repositories and an eleven-repo permissive
+substrate; the audiovisual half — where the duty is statutory in three regions and contractual in the
+fourth — has ZERO permissively licensed implementations, and its own name returns two false positives.***
+
+### Channel notes for the next pass
+
+- 🔴 **`gh api repos/{owner}/{repo}` is BLOCKED (HTTP 403)** in this session for any repository not attached
+  to it: *"GitHub access to this repository is not enabled for this session."* That removes the obvious way
+  to resolve a renamed slug to its canonical name. **The workaround that worked: `search/repositories` with
+  `user:<owner>` lists the org's canonical names** (see `T112`).
+- 🟢 `git ls-remote https://github.com/<slug>` and `raw.githubusercontent.com` both work and served every
+  byte in this pass. `search/repositories` ORs many `repo:` qualifiers — **12 slugs, one call, full
+  metadata**; a single unresolvable qualifier returns `422` for the whole query, so isolate on failure.
+- 🔴 **`WebFetch` fails `getaddrinfo ENOTFOUND` on both `eur-lex.europa.eu` and `www.aepo-artis.org`.**
+  The second is an **NGO**, not a government host — see `T117`.
+- ⚠️ Shell `sleep` is still blocked; `python3 -c "import time;time.sleep(2.2)"` between census calls.

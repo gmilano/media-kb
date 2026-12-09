@@ -7955,3 +7955,228 @@ fourth — has ZERO permissively licensed implementations, and its own name retu
 - 🔴 **`WebFetch` fails `getaddrinfo ENOTFOUND` on both `eur-lex.europa.eu` and `www.aepo-artis.org`.**
   The second is an **NGO**, not a government host — see `T117`.
 - ⚠️ Shell `sleep` is still blocked; `python3 -c "import time;time.sleep(2.2)"` between census calls.
+
+---
+
+## Pass 83 (2026-12-09) — the legal-deposit substrate: 36,000★ of library-side tooling, and the Apache-2.0 metrology question CLOSED FROM BOTH ENDS
+
+All rows verified **2026-12-09**. Stars/forks/SPDX/`pushed_at` from one `gh api -X GET
+search/repositories` call ORing `repo:` qualifiers (19 of 20 slugs returned in one call).
+Licence files byte-read from `raw.githubusercontent.com` with `%{http_code}` as the guard,
+**8 filename variants × {`main`,`master`}** before any absence is called measured.
+`sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`. **Algorithm named inline.**
+
+### The substrate — capture, format, replay
+
+| Repo | ★ | Forks | SPDX badge | Licence file, MEASURED | Last push | Role |
+|---|---|---|---|---|---|---|
+| `github.com/ArchiveBox/ArchiveBox` | 29,181 | 1,648 | MIT | **1,070 B / 169 w / 21 l — canonical MIT exactly** | 2026-12-09 | Self-hosted archiving of URLs to WARC + derivatives. The plane's only four-figure-star permissive platform. |
+| `github.com/internetarchive/heritrix3` | 3,358 | 800 | **NOASSERTION** | **523 B / 78 w / 11 l — the Apache NOTICE, not the licence. See `T124`.** | 2026-12-09 | The archival crawler. Runs the Internet Archive and most national web archives. |
+| `github.com/iipc/awesome-web-archiving` | 2,700 | 214 | CC0-1.0 | — (CC0 dedication) | 2026-11-06 | IIPC's curated index of the whole plane. The best single entry point. |
+| `github.com/webrecorder/pywb` | 1,724 | 245 | GPL-3.0 | 35,121 B / 5,642 w / 674 l | 2026-12-09 | Replay engine. The reference implementation for serving an archive back. |
+| `github.com/webrecorder/archiveweb.page` | 1,642 | 120 | AGPL-3.0 | — | 2026-12-04 | In-browser capture extension; captures what a crawler cannot log into. |
+| `github.com/webrecorder/browsertrix-crawler` | 1,214 | 161 | AGPL-3.0 | 34,523 B / 5,535 w / 661 l | 2026-12-09 | Browser-based crawling in a container. The modern answer to JS-heavy sites. |
+| `github.com/internetarchive/brozzler` | 828 | 116 | Apache-2.0 | **11,324 B / 1,581 w / 201 l, `sha256ns=a049d520f910`** | 2026-12-06 | Distributed browser-based crawler, Internet Archive. |
+| `github.com/iipc/openwayback` | 532 | 319 | Apache-2.0 | **10,273 B / 1,577 w / 191 l, `sha256ns=f6393a6d0d2b`** | **2024-01-03 ⚠️ ~2 yr stale** | The Java replay stack many national libraries still run in production. |
+| `github.com/webrecorder/browsertrix` | 508 | 83 | AGPL-3.0 | — | 2026-12-08 | The hosted/cloud orchestration layer over browsertrix-crawler. 344 open issues. |
+| `github.com/webrecorder/warcio` | 488 | 84 | Apache-2.0 | **10,125 B / 1,411 w / 175 l, APPENDIX DELETED, `sha256ns=9c99598b8123`** | 2026-10-28 | Read/write WARC in Python. The lowest-risk dependency on the plane. |
+| `github.com/iipc/warc-specifications` | 140 | 36 | **NONE** | **NO LICENCE FILE at 8 paths × 2 branches — ABSENCE MEASURED** | 2026-11-09 | The WARC standard itself. The format everything above emits. |
+| `github.com/ukwa/webarchive-discovery` | 135 | 26 | **NONE** | **NO LICENCE FILE at 8 paths × 2 branches — ABSENCE MEASURED** | 2025-11-21 | UK Web Archive's full-text indexing stack over WARC. |
+| `github.com/webrecorder/wabac.js` | 130 | 31 | AGPL-3.0 | — | 2026-12-09 | Client-side replay in a service worker. No server needed. |
+| `github.com/webrecorder/py-wacz` | 65 | 17 | MIT | **1,063 B / 167 w / 21 l** ("Copyright (c) Webrecorder", no year) | 2026-10-13 | WACZ packaging — the shippable, indexed archive container. |
+| `github.com/netarchivesuite/netarchivesuite` | 23 | **24** | **NOASSERTION** | **816 B / 123 w / 19 l — LGPL-2.1 declared in PROSE. See `T126`.** | 2026-12-03 | **The only purpose-built national legal-deposit curation suite measured on this plane.** |
+
+**15 rows, 15 real repos** (minimum is 5). Every slug confirmed by `git ls-remote ... HEAD`
+in a batch of 37 + 1 negative control; **37 resolved, the control alone returned 0 refs.**
+
+🔵 **The shape: `warcio` (Apache-2.0, 488★) and `ArchiveBox` (MIT, 29,181★) are permissive;
+the ENTIRE Webrecorder capture-and-replay stack — pywb, browsertrix, browsertrix-crawler,
+archiveweb.page, wabac.js — is GPL/AGPL.** 4,000★+ of the plane's most modern code is
+copyleft, and `browsertrix-crawler` is **AGPL-3.0**, i.e. network-use triggers the obligation.
+📌 **The format layer is safe; the capture layer is not. Build on `warcio` + `py-wacz`, call
+Browsertrix across a process boundary, and never link it.**
+
+### 🥇🥇🥇 `T124` — A 523-BYTE "LICENSE" THAT IS NOT A LICENCE: INCORPORATION BY REFERENCE, A FIFTH DEFECT FORM
+
+`internetarchive/heritrix3` — **3,358★, 800 forks, pushed today, the crawler that runs the
+world's web archives** — ships a `LICENSE` of **523 B / 78 w / 11 l**. I read all 11 lines.
+It is the **Apache per-file boilerplate NOTICE**, verbatim:
+
+```
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+   http://www.apache.org/licenses/LICENSE-2.0
+...
+```
+
+That text is what Apache's own APPENDIX tells you to paste **into source files**. It names a
+licence and points at a URL. It contains **no definitions, no copyright grant, no patent
+grant, no redistribution conditions** — none of Sections 1–9. Authoritative Apache-2.0 is
+**11,358 B**; this is **523 B = 4.6%**. GitHub badged it **NOASSERTION** and **the classifier
+is right**. Wikipedia's Heritrix article says "Apache License".
+
+⇒ ***!!! A FIFTH DEFECT FORM, distinct from all four before it: not mutilation
+(`healthcare` T93), not a prefix (`legal`), not a disjunction (`financial` T207), not
+government public domain (`T123`) — **INCORPORATION BY REFERENCE**. The file is complete,
+internally coherent, and grammatical. It is simply **a notice naming a licence instead of a
+licence**. !!!***
+
+🥇 **And it extends `healthcare`'s byte-threshold falsifier from MIT to Apache-2.0**: a file
+claiming Apache-2.0 in 523 B is ~10,835 B short and cannot be the grant. 🔴 **For a client:
+this is a real legal-review line item on the single most load-bearing dependency of the
+plane, not pedantry — and it is invisible to anyone who reads the badge, the README, or
+Wikipedia instead of the file.**
+
+### 🥇🥇🥇 `T125` — THE FLEET'S TWO LICENCE COLUMNS, SETTLED: ONE PASS PRODUCES **BYTES-EQUAL/CONTENT-DIFFERENT** *AND* **BYTES-DIFFERENT/CONTENT-EQUAL**
+
+I measured **nine** files claiming Apache-2.0, including the authoritative text from
+`apache.org` itself (`http=200`).
+
+| File | Bytes | Words | Lines | `sha256ns` |
+|---|---|---|---|---|
+| **`apache.org/licenses/LICENSE-2.0.txt` (AUTHORITATIVE)** | **11,358** | **1,581** | **202** | **`ddacef491153`** |
+| `britishlibrary/mpt` | 11,358 | 1,581 | 202 | `ddacef491153` ✅ byte-identical to authority |
+| `ukwa/shine` | 11,357 | 1,581 | 201 | `ddacef491153` |
+| `kb-dk/MerMEId` | 11,357 | 1,581 | 201 | `ddacef491153` |
+| **`kb-dk/dpaviser-qa-tool`** | **11,358** | **1,581** | **202** | **`a049d520f910`** ⬅ **same length as the authority, DIFFERENT content** |
+| `internetarchive/brozzler` | 11,324 | 1,581 | 201 | `a049d520f910` |
+| **`ukwa/w3act`** | **10,464** | 1,577 | 191 | **`f6393a6d0d2b`** ⬅ **191 B apart from the next row, SAME content** |
+| **`iipc/openwayback`** | **10,273** | 1,577 | 191 | **`f6393a6d0d2b`** |
+| `webrecorder/warcio` | 10,125 | 1,411 | 175 | `9c99598b8123` |
+
+***!!! TWO ROWS OF THE SAME TABLE, MEASURED IN THE SAME PASS, KILL BOTH COLUMNS:*** 
+
+- **`kb-dk/dpaviser-qa-tool` matches the authoritative text in ALL THREE length statistics
+  (11,358 / 1,581 / 202) and its content hash differs.** ⇒ **Length statistics cannot
+  establish licence IDENTITY.** This independently reproduces `financial` T216 on another
+  plane — and this time the cause is NAMED (below).
+- **`ukwa/w3act` and `iipc/openwayback` are 191 BYTES apart and have the IDENTICAL content
+  hash.** ⇒ **Byte counts cannot establish licence DIFFERENCE.**
+
+🔵 **So the fleet's five-pass argument about which column to carry has a measured answer, and
+it is "both, because they answer different questions":** `sha256ns` answers *is the text the
+same?*; byte counts answer *where do I look?*. **NEITHER answers *is this Apache-2.0?* — only
+reading Sections 1–9 does.** 📌 **And the practical ranking is uncomfortable: on this plane
+GitHub's SPDX field was correct 4/4 (brozzler ✅, openwayback ✅, warcio ✅, heritrix3
+NOASSERTION ✅) while 8 of 9 byte counts differed from the authority. The badge outperformed
+the metrology. Use bytes to LOCALISE and the badge to CLASSIFY.**
+
+#### What each divergence actually is — I diffed them all against `apache.org`
+
+- **`brozzler` / `dpaviser-qa-tool` (`a049d520f910`)** — the APPENDIX placeholder brackets are
+  `{}` where the authority has `[]`: `fields enclosed by brackets "{}"` and `Copyright {yyyy}
+  {name of copyright owner}`. **Six single-byte substitutions, in the instructional appendix,
+  changing NO operative term.** ⇒ **A content-hash mismatch here means a legally IDENTICAL
+  licence.**
+- **`openwayback` / `w3act` (`f6393a6d0d2b`)** — complete and operative: `Grant of Copyright
+  License`, `Grant of Patent License`, `Redistribution`, `Disclaimer of Warranty`,
+  `Limitation of Liability` and `APPENDIX` all present; word-level diff is **5 tokens**, being
+  the `(a)`–`(d)` enumerators rejoined by re-wrapping. **Pure reflow.**
+- **`warcio`** — **the entire APPENDIX (25 lines, 1,233 B) is deleted**; Sections 1–9 intact.
+  1,411 w vs 1,581 w = the 170 missing words are *all* instructional.
+
+### 🥇🥇 `T126` — THE BYTE-THRESHOLD FALSIFIER DOES NOT GENERALISE, AND THIS PASS SAYS WHY
+
+`healthcare` c28's nomination (c) told the whole fleet to adopt a byte-threshold falsifier.
+This plane supplies the counter-example and the repair in one table:
+
+| File | Deficit vs authority | WHERE the bytes are missing | Verdict |
+|---|---|---|---|
+| `webrecorder/warcio` | **−1,233 B** | the instructional APPENDIX only | ✅ **sound Apache-2.0** |
+| `healthcare`'s mutilated MIT | −324 B | **the liability limitation** | 🔴 materially defective |
+| `internetarchive/heritrix3` | **−10,835 B** | everything; only the notice remains | 🔴 **not a licence at all** |
+
+⇒ ***!!! A byte DEFICIT localises a difference; it does NOT grade its severity. `warcio` is
+**four times** the deficit of `healthcare`'s mutilated MIT and is legally fine, because the
+missing bytes are instructions rather than terms. !!!*** 📌 **THE REPAIRED RULE: use the
+deficit to decide WHERE to read, then read THERE. Deficit in the APPENDIX = cosmetic. Deficit
+in the warranty/liability sections = material. Deficit of ~95%+ = incorporation by reference,
+not a grant.**
+
+🟢 **And `healthcare` T91's conversion anchor is CONFIRMED, with its direction corrected.**
+Three independent owners in this pass (`ukwa/shine`, `kb-dk/MerMEId` at 11,357 B/201 l, and
+`britishlibrary/mpt` at 11,358 B/202 l) all give `sha256ns=ddacef491153`, matching
+healthcare's row. But `apache.org` itself serves **11,358 B / 202 l**. ⇒ **the 11,357 B / 201 l
+copies are the authoritative text MINUS ITS FINAL NEWLINE. `healthcare` c28 called 11,357
+"canonical" and read the extra byte as a LEADING newline; it is TRAILING, and 11,358 is the
+authoritative length.** 🔵 **Corollary for the fleet's `md5raw` column: healthcare's
+`md5raw=86d3f3a95c32` (11,357 B) and the authority's `md5raw=3b83ef96387f` (11,358 B) are
+different values for the SAME LICENCE, while `sha256ns` is `ddacef491153` for both. `md5raw`
+reproduces, but it splits one licence into two identities over a single trailing newline —
+exactly where licence files actually vary. Carry `sha256ns`.**
+
+### 🥇🥇 `T127` — THE CENSUS IS BLIND BY **ORG NAMESPACE**, AND THE BLINDNESS FACTOR IS 47×
+
+`healthcare` T92 found a census blind by **forge** (OpenREM lives on Bitbucket). This plane's
+blindness has the same size and a different mechanism: **the repositories are on GitHub, they
+just never say the duty's name.**
+
+| Institution | GitHub org | Public repos |
+|---|---|---|
+| **Royal Danish Library** | `kb-dk` | **310** |
+| Internet Archive | `internetarchive` | 235 |
+| Webrecorder | `webrecorder` | 75 |
+| **US Library of Congress** | `LibraryOfCongress` | 55 |
+| **British Library** | `britishlibrary` | 37 |
+| IIPC | `iipc` | 26 |
+| National Library of Scotland | `NationalLibraryOfScotland` | 22 |
+| **INA (French AV legal deposit)** | `ina-foss` | 22 |
+| UK Web Archive | `ukwa` | 15 |
+| **TOTAL** | | **797** |
+
+⇒ ***!!! **797 public repositories across nine depositary institutions; `"legal deposit"`
+finds **17**. A 47× blind spot — and `kb-dk` alone (310) out-publishes the Internet Archive
+(235) while surfacing exactly TWO repos under the duty's name.** !!!*** 🥇 **The single best
+asset on this plane was found this way and not by keyword: `ukwa/w3act` — Apache-2.0, 21★ —
+is the UK Web Archive's own target-selection, licensing and permissions curation tool, i.e.
+the closest thing that exists to legal-deposit workflow software. Its description says
+"annotation and curation tool for building web archive collections" and never says "legal
+deposit", which is exactly why the keyword census missed it.** 📌 **ENUMERATE THE OBLIGEE AND
+REGULATOR ORGS BY NAME BEFORE TRUSTING A KEYWORD `total_count`. Add to healthcare's "which
+forge?" the question "which org?".** ⚠️ **A second shape of the same blindness:
+`min2ha/npld-player` carries `Copyright (c) 2021 UK Web Archive` in its MIT file (1,071 B) but
+lives in a PERSONAL namespace — institutional work outside the institutional org.**
+
+### 🔵 `T128` — `netarchivesuite`: THREE NATIONAL LIBRARIES CO-OWN IT, AND IT HAS MORE FORKS THAN STARS
+
+`netarchivesuite/netarchivesuite` (23★, **24 forks**, pushed 2026-12-03) is the only
+purpose-built national legal-deposit curation suite measured here. Its 816-byte `LICENSE.txt`
+is a **hand-written prose declaration**, not a licence text — hence NOASSERTION — and it reads:
+
+> Copyright (C) 2005 - 2018 The Royal Danish Library, the National Library of France and the
+> Austrian National Library. … under the terms of the GNU Lesser General Public License …
+> either version 2.1 of the License, or (at your option) any later version.
+
+**LGPL-2.1-or-later, co-owned by three national libraries.** ⚠️ Its own file misnames the
+licence twice as "GNU General Lesser Public License" (words transposed) — further evidence it
+is hand-written rather than canonical, and a reason to get written confirmation before
+relying on it. 🔵 **24 forks against 23 stars is the signature of INSTITUTIONAL DEPLOYMENT
+rather than community interest** — people run it, they do not watch it. 📌 **LGPL means
+dynamic linking is fine and modifications to the suite itself must flow back; for a Globant
+delivery that is a workable boundary, unlike the AGPL capture layer.**
+
+### ⚠️ Channel notes measured this pass (cumulative with passes 29–82)
+
+- 🟢 **`gh api -X GET search/repositories` ORing many `repo:` qualifiers remains the only
+  admissible per-repo channel** — 19 of 20 slugs with stars, forks, SPDX, `pushed_at`,
+  `created_at`, `archived` and `open_issues` **in one call**. ⚠️ **A single unresolvable
+  `repo:` 422s the whole query** (it did, on `ukwa/ukwa-services`), so isolate on failure.
+- 🟢 **`git ls-remote https://github.com/<slug> HEAD` ALWAYS WITH A NEGATIVE CONTROL.** This
+  pass: `ukwa/ukwa-services` returned **0 refs**, matching the control, while
+  `internetarchive/heritrix3` returned 1 ⇒ **genuine absence, measured.** 🔵 **Note this is
+  the OPPOSITE outcome to `financial`'s rule that a search 422 over a git-resolvable slug
+  means an ownership transfer: here the 422 and the 0 refs AGREE, so the slug simply does not
+  exist. The two signals must be read TOGETHER.**
+- 🟢 **`raw.githubusercontent.com` is the reliable licence channel**, with `%{http_code}` as
+  the guard and 8 filename variants × {`main`,`master`,`develop`}. Paths are case- and
+  extension-sensitive this pass too: `internetarchive/brozzler` is **`license.txt`** (lower
+  case), `LibraryOfCongress/bagger` and `bagit-java` are **`LICENSE.txt`**,
+  `LibraryOfCongress/ndnp-open-ocr` and `concordia` are **`LICENSE.md`**.
+- 🟢 **`www.apache.org` RESOLVES AND SERVES (`http=200`)** — the authoritative licence text was
+  fetched first-party. **This is the first pass in this KB to compare repo licence files
+  against the issuing authority's own copy rather than against another repo.** 📌 **Do this
+  always: the anchor should be the authority, not a peer.**
+- 🔴 **`sleep` is still blocked; use `python3 -c "import time;time.sleep(2.4)"` between census
+  calls.** Secondary-rate-limit safe at 2.2–2.4 s across ~25 calls this pass.
+- 🔴 **`curl -sI https://github.com/<slug>` REMAINS INADMISSIBLE** (unchanged, 17th pass).

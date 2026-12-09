@@ -4386,3 +4386,50 @@ architecture, and build the residuals model. `compose/patterns.md` P231–P235 a
    the validation and ingest layers.
 4. **Any client** → do not put `sshaw/ddex` in a delivery without a licence grant, however convenient its
    42 forks make it look.
+
+---
+
+## Pass 83 (2026-12-09) — legal-deposit & archiving platforms: real running systems, and the one that is actually workflow software
+
+All rows verified **2026-12-09** (existence by `git ls-remote`, stars/SPDX/`pushed_at` by
+`gh api search/repositories`, licence by **reading the file**). These are the Odoo-equivalents
+of this plane — systems a national library, broadcaster or publisher group already runs, that
+an agentic layer can be built on top of.
+
+| Platform | Repo | ★ / forks | Licence, MEASURED | Last push | What it actually is | Can Globant build on it? |
+|---|---|---|---|---|---|---|
+| **NetarchiveSuite** | `github.com/netarchivesuite/netarchivesuite` | 23 / **24** | **LGPL-2.1-or-later**, declared in 816 B of prose; badged NOASSERTION | 2026-12-03 | The only purpose-built **national legal-deposit curation suite**. Co-owned by the Royal Danish Library, the National Library of France and the Austrian National Library. Harvest definitions, scheduling, bit-preservation, QA. | 🟡 **Yes, with care.** LGPL permits dynamic linking and keeps modifications to the suite itself open. Get the grant confirmed in writing — the licence is a hand-written statement, not canonical text. |
+| **W3ACT** | `github.com/ukwa/w3act` | 21 / — | **Apache-2.0** (10,464 B, complete and operative, reflowed; `sha256ns=f6393a6d0d2b`) | 2024-01-30 | **The closest thing to legal-deposit workflow software that exists in the open.** The UK Web Archive's target selection, licensing/permission and curation tool — it carries the NPLD crawl-permission model. | 🟢 **Yes — best single starting point on the plane.** Apache-2.0, operative sections verified. ⚠️ ~2 years since last push: budget for dependency work. |
+| **Shine** | `github.com/ukwa/shine` | 44 / — | **Apache-2.0** (11,357 B, `sha256ns=ddacef491153` — authoritative text minus trailing newline) | 2020-06-03 | SOLR-powered exploration UI over a web archive. The researcher-facing front end of the UK Web Archive. | 🟡 **As a reference design.** Permissive and clean, but 2020 — treat as a blueprint for a modern search layer, not as a dependency. |
+| **ArchiveBox** | `github.com/ArchiveBox/ArchiveBox` | 29,181 / 1,648 | **MIT, 1,070 B — canonical exactly** | 2026-12-09 | Self-hosted archiving platform: URLs in, WARC + PDF + screenshot + full text out. Docker-native. | 🟢 **Yes, unreservedly.** The plane's only large-community permissive platform, pushed today. The default choice for a client-side archive. |
+| **OpenWayback** | `github.com/iipc/openwayback` | 532 / **319** | **Apache-2.0** (10,273 B, operative sections all verified present) | **2024-01-03 ⚠️** | The Java replay stack that many national libraries still run in production. 319 forks = deployed, not admired. | 🟡 **Only to integrate with an incumbent.** ~2 years stale and superseded by `pywb`/`wabac.js`. If the client already runs it, wrap it; do not start here. |
+| **dpaviser QA tool** | `github.com/kb-dk/dpaviser-qa-tool` | 0 / — | **Apache-2.0** (11,358 B; `sha256ns=a049d520f910` — the `{}`-appendix variant, legally identical) | 2021-07-01 | Quality assurance for the **digital legal deposit of Danish newspapers**. A real deposit-QA implementation against a real national duty. | 🟡 **As a worked example.** 0★ and 2021, but it is the only open implementation of deposit-side QA found, and Apache-2.0. Read it, do not depend on it. |
+| **MPT** (minimum preservation transfer) | `github.com/britishlibrary/mpt` | 14 / — | **Apache-2.0 — 11,358 B / 1,581 w / 202 l, BYTE-IDENTICAL to `apache.org`** | 2023-07-10 | The British Library's utility for staging files and calculating/validating checksums for preservation transfer — i.e. the **ingest-integrity step of a deposit**. | 🟢 **Yes.** Small, permissive, and the only row in this KB whose licence file is byte-identical to the issuing authority's own text. |
+| **BagIt / Bagger** | `github.com/LibraryOfCongress/bagit-java`, `github.com/LibraryOfCongress/bagger` | 82 / 145 | **NOASSERTION** — `bagit-java` 3,236 B, `bagger` 40,873 B, both titled "License for BAGIT Library (BIL)"; US Government work | 2024-02-29 / 2023-01-09 | **BagIt** is the packaging-and-transfer format for handing a deposit to an institution. `bagger` is its desktop GUI. | 🟡 **Yes on the format, read the file on the code.** The format is a de-facto standard for deposit transfer. The 40,873 B composite licence file needs a lawyer's eye, not a badge. |
+| **Concordia** | `github.com/LibraryOfCongress/concordia` | 175 / — | **NOASSERTION** — 1,327 B, **US Gov public domain (17 U.S.C. §105) + CC0 worldwide** | 2026-12-08 | Crowdsourced transcription/tagging platform, running in production as *By the People*. Pushed yesterday. | 🟢 **Yes — and it is the MOST permissive row in this table.** See `T123`: the NOASSERTION badge here means public domain, not risk. |
+| **NPLD Player** | `github.com/min2ha/npld-player` | 0 / — | **MIT, 1,071 B** — `Copyright (c) 2021 UK Web Archive` | 2024-09-23 | A **locked-down browser for reading-room-only access to Non-Print Legal Deposit content** — the software embodiment of the UK 2013 Regulations' access restriction. | 🟡 **As the pattern, not the product.** 0★ and in a personal namespace, but it is the only open implementation of a *statutory access limitation* on this plane. |
+
+**11 platforms, 11 real repos, every licence read.** No row in this table is a placeholder.
+
+### The licence shape of this layer — read before choosing
+
+🟢 **Unlike every creative plane in this KB, the PLATFORM layer here is permissive and the
+CAPTURE layer is copyleft — the inverse of this file's standing finding.** The turnkey
+systems (`ArchiveBox` MIT, `w3act`/`shine`/`mpt`/`dpaviser-qa-tool`/`openwayback` Apache-2.0)
+are buildable; the modern capture engines (`browsertrix-crawler`, `archiveweb.page`,
+`browsertrix`, `wabac.js` — all **AGPL-3.0**; `pywb` GPL-3.0) are not. 📌 **So the
+architecture is forced, and it is a good architecture anyway: permissive platform + permissive
+format libraries (`warcio` Apache-2.0, `py-wacz` MIT), with the AGPL crawler invoked as a
+containerised subprocess across a process boundary. Never link it; never embed it in a
+service you license to the client.**
+
+### ⚠️ The gap this table makes visible
+
+Every platform above sits on the **library's** side of the duty. **There is no open platform
+for the party that OWES the deposit.** A publisher in Chile must push two copies within 30
+days over FTP; a broadcaster in France is captured passively by INA; a US serial publisher
+must respond to a demand notice; a UK publisher may apply for an embargo under Regulation 25.
+**Not one of those four workflows has an open implementation** — `w3act` is the nearest, and
+it models permissions from the *library's* point of view. 🔵 **That is the plane's commercial
+opening, and it is stated as a measured absence, not a hunch: see `T120` (366× ratio) in
+`agents/top.md` and the four mechanisms in `intel/market.md`.**

@@ -12821,3 +12821,180 @@ property of the repository; bus factor is a property of the owner; a query-by-qu
 **Step 7 — Record `created_at` alongside `pushed_at`.** `label-office` was created 2026-11-18, renamed, and
 pushed 2026-12-07 — three weeks old. In an empty plane, supply arrives before community and before licence
 hygiene.
+
+---
+
+## Pass 83 (2026-12-09) — legal-deposit & archiving recipes
+
+Every repo named below appears with its verified licence and last-push date in
+`agents/top.md`, `repos/foundations.md` or `verticals/solutions.md` of this same pass.
+**Licence boundary that governs all five recipes:** the format and platform layers are
+permissive (`warcio` Apache-2.0, `py-wacz` MIT, `ArchiveBox` MIT, `w3act`/`mpt`/`shine`
+Apache-2.0); the modern capture engines are **AGPL-3.0** (`browsertrix-crawler`,
+`archiveweb.page`, `wabac.js`, `browsertrix`) and `pywb` is GPL-3.0. 🔴 **Invoke the AGPL
+crawler as a containerised subprocess across a process boundary. Never link it into, and never
+sublicense it as part of, a deliverable.**
+
+## Pattern 237 — The publisher-side deposit pipeline for a PUSH jurisdiction (Chile: 2 copies, 30 days, FTP)
+
+**Who it is for.** A publisher or media group in Chile — or any ley-de-depósito-legal
+jurisdiction with a dated push obligation. **This is the recipe for the side of the counter
+that has no open software (`T120`), so most of it is integration, not invention.**
+
+1. **Trigger on publication, not on a calendar.** Hook the CMS publish event. The clock is
+   **30 days from publication**, per work, and a monthly batch job will miss works published
+   on day 29.
+2. **Capture the published artefact faithfully** with `github.com/webrecorder/browsertrix-crawler`
+   (AGPL-3.0) in its own container, one invocation per work, output WACZ. For a single URL
+   that must be defensible, use `github.com/harvard-lil/scoop` (MIT, 218★) instead — it was
+   built for evidentiary capture.
+3. **Package and verify** with `github.com/webrecorder/py-wacz` (MIT, 1,063 B licence) to
+   produce the indexed container, then compute and record checksums with
+   `github.com/britishlibrary/mpt` (Apache-2.0, **licence file byte-identical to
+   `apache.org`**) — this is the step that makes the deposit auditable later.
+4. **Wrap in BagIt** for transfer, per `github.com/LibraryOfCongress/bagit-java` (US Gov
+   public domain). BagIt is the de-facto deposit-transfer envelope and gives you a manifest
+   the receiving institution can validate independently.
+5. **Deliver over FTP to the Biblioteca Nacional servers, two copies**, and store the
+   transfer receipt with the bag. 🔴 **The receipt is the compliance artefact, not the
+   capture.** Design the schema around *proof of timely delivery*, because that is what is
+   audited.
+6. **Report.** A per-work ledger: published-at, captured-at, bagged-at, delivered-at,
+   checksum, receipt id, days-to-deposit. **This ledger is the sellable deliverable** — the
+   client does not want an archive, they want to be able to show they complied.
+
+⚠️ **Verify the current FTP endpoint, copy count and 30-day window with the Biblioteca
+Nacional directly before building. My source is a BN guidance PDF read in a search summary,
+not the statute — see `G83-1`.**
+
+## Pattern 238 — The demand-response workflow for the US (there is no standing duty until a notice arrives)
+
+**Who it is for.** A US publisher of electronic-only serials. **The US obligation does not
+exist until the Copyright Office demands a specific title** (`copyright.gov/cad`), so the
+software is a *response* system, not a *deposit* system — the opposite of Pattern 237.
+
+1. **Register the trigger, not the content.** The only event that matters is receipt of a
+   mandatory-deposit demand notice. Build intake (mailroom + email) that classifies and dates
+   it; **the deadline is printed on the notice**, and it is the only clock.
+2. **Hold a standing capture of every serial issue anyway** — `ArchiveBox` (MIT, 29,181★,
+   pushed 2026-12-09), self-hosted. You cannot retroactively capture an issue you let expire,
+   and a demand can name back issues.
+3. **On demand: extract the named issues**, verify completeness against your own issue
+   register, and deposit in the format the notice specifies.
+4. **Record that registration also discharges the duty.** Copyright registration satisfies
+   mandatory deposit; if the client already registers, the demand workflow may be a no-op —
+   **check this before selling a pipeline.** 🟢 This is the single highest-value question to
+   ask a US client on this plane, and it can remove the project.
+5. ⚠️ **Do not promise public access.** Deposited online serials are **not publicly
+   accessible** at present; access is limited and on-site. A client expecting a public archive
+   benefit from compliance has the wrong model.
+
+## Pattern 239 — Harvest-consent and embargo management for the UK (the duty is discharged by someone else)
+
+**Who it is for.** A UK publisher or broadcaster under the **Legal Deposit Libraries Act 2003**
+and the **Non-Print Works Regulations 2013** (in force 6 Apr 2013).
+
+1. **Start from the library's own model.** `github.com/ukwa/w3act` (Apache-2.0, 21★) carries
+   the UK Web Archive's target-selection, licensing and permission model. **Read its data
+   model and mirror it** — you want your records to line up with the institution's.
+2. **Maintain an embargo register.** Regulation 25 lets a rights holder apply for an embargo.
+   The deliverable is a per-domain/per-title register of what was requested, when, and the
+   outcome. There is no open tool for this; `w3act` models it from the library's side.
+3. **Know the exclusion, because it decides the whole scope.** The Act **excludes works
+   consisting solely or predominantly of film or recorded sound.** Audiovisual content is in
+   scope only where accompanying text is more than merely incidental. 🔴 **For a UK
+   broadcaster this means the broadcast output is largely OUT of non-print deposit — the
+   opposite of France (Pattern 240). Do not port a French scope to a UK client.**
+4. **Reading-room access, if the client hosts any deposit content**, follows the pattern in
+   `github.com/min2ha/npld-player` (MIT, `Copyright (c) 2021 UK Web Archive`) — a locked-down
+   browser. Use it as the pattern for a statutory access limitation; it is 0★, so do not take
+   it as a product.
+5. ⚠️ **Flag the archive's own gap:** UK Web Archive access was restored in October 2026 but
+   covers content collected **only up to October 2023**; later content is currently
+   unavailable. If a client's plan depends on reading back recent deposits, it does not work
+   today.
+
+## Pattern 240 — Compose with the depositary instead of building: France / INA
+
+**Who it is for.** A French broadcaster or AV producer. **The obligee needs almost no software
+here, which makes this the cheapest engagement on the plane and the one most often
+over-scoped.**
+
+1. **Establish the baseline: the state already has the content.** Under the Code du
+   patrimoine, **INA is the depositary for radio and television** and captures **184 TV and
+   radio channels**; **BnF** is sole depositary for French-origin websites and shares the
+   online perimeter with INA. 🟢 **Do not sell a capture pipeline into France. It exists, it
+   is statutory, and it is free to the obligee.**
+2. **Sell the exploitation layer instead**, built on the depositary's own permissive models:
+   `github.com/ina-foss/inaSpeechSegmenter` (MIT, 923★) for speech/music/speaker segmentation
+   and `github.com/ina-foss/inaFaceAnalyzer` (**complete verbatim MIT despite its NOASSERTION
+   badge — see `T122`**) for face analysis over AV corpora.
+3. **Index and query the client's own mirror** with `github.com/harvard-lil/warc-gpt` (MIT,
+   281★) for web material — **it defaults to Ollama, so the corpus never leaves the client's
+   infrastructure**, which is the deciding factor for a rightsholder archive.
+4. **Pitch it as alignment, not compliance.** The client's internal metadata and INA's
+   deposit metadata describing the same broadcast should agree. Reconciliation against the
+   depositary's catalogue is the deliverable with a buyer.
+5. ⚠️ `inaFaceAnalyzer` last pushed **2024-10-07** and `inaSpeechSegmenter` **2026-03-12**.
+   Budget dependency work; and face analysis carries EU AI Act and GDPR exposure that belongs
+   in the proposal, not in a later discovery.
+
+## Pattern 241 — Query a national-scale archive without sending it to a third party
+
+**Who it is for.** Any institution or media group holding WARC/WACZ at scale that wants
+retrieval over it, under a rule that the content cannot leave its own infrastructure.
+
+1. **Read the corpus with the permissive format library only** —
+   `github.com/webrecorder/warcio` (Apache-2.0; **operative Sections 1–9 verified present,
+   only the instructional appendix is absent — see `T126`**). This keeps the ingest path free
+   of AGPL entirely.
+2. **Index full text** following `github.com/ukwa/webarchive-discovery` (UK Web Archive's
+   SOLR indexing stack) and the UI design of `github.com/ukwa/shine` (Apache-2.0, 44★).
+   🔴 **`webarchive-discovery` has NO LICENCE FILE — measured at 8 filename variants × 2
+   branches. Read it for design, do not ship it, and ask the British Library for a grant if
+   you want the code.**
+3. **Add retrieval** with `github.com/harvard-lil/warc-gpt` (MIT, 281★), Ollama-backed so
+   nothing leaves the premises. ⚠️ **Independent evaluation reports noisy chunking,
+   hallucinations and inefficiency in the stock pipeline; treat its preprocessing and chunking
+   as the part you must replace, not as a finished product** (`G83-5`).
+4. **Serve replay client-side** with `github.com/webrecorder/wabac.js` — **AGPL-3.0, so serve
+   it as an unmodified static asset** and keep your application code out of its licence
+   boundary.
+5. **For OCR over scanned press**, use `github.com/LibraryOfCongress/ndnp-open-ocr`
+   (pushed 2026-10-24, **US Government public domain** — the most permissive status available
+   and the reason it badges NOASSERTION, `T123`).
+6. **Governance.** Adopt `github.com/LibraryOfCongress/labs-ai-framework` (CC0-1.0, 52★) as
+   the planning scaffold. 🟢 **It is a national library's own published method for AI
+   experiments on collections; using it is a credibility argument with an institutional buyer,
+   not just a template.**
+
+## Pattern 242 — The pre-engagement licence and census audit (ten minutes, and it changed four conclusions this pass)
+
+Run this **before** writing any proposal that names an open-source dependency. Each step
+caught a real error in this pass.
+
+1. **Enumerate the obligee and regulator ORGS by name, before any keyword search.** `kb-dk`
+   310 repos, `internetarchive` 235, `webrecorder` 75, `LibraryOfCongress` 55,
+   `britishlibrary` 37, `iipc` 26, `NationalLibraryOfScotland` 22, `ina-foss` 22, `ukwa` 15 =
+   **797**, against **17** findable by the duty's name. 🔴 **47× blindness (`T127`), and the
+   plane's best asset — `ukwa/w3act` — is only reachable this way.**
+2. **Ask which OTHER of the fleet's twelve industries shares your token.** `"legal deposit"`
+   returns 17 rows of which 8 are litigation **depositions** (`legal-kb`), rental deposits and
+   bottle *Pfand* (`retail-kb`). **Subtract by hand (`T121`).**
+3. **Anchor on the ISSUING AUTHORITY, not a peer repo.** `curl https://www.apache.org/licenses/LICENSE-2.0.txt`
+   returns `http=200`: **11,358 B / 1,581 w / 202 l, `sha256ns=ddacef491153`**. Diff candidate
+   files against *that*. 🟢 First pass in this KB to do it; it corrected the fleet's inherited
+   byte anchor by one newline.
+4. **Read the licence file, and read WHERE the bytes are missing.** `wc -c` plus
+   `diff` against the authority. A deficit in the APPENDIX is cosmetic (`warcio`, −1,233 B,
+   sound); a deficit in the warranty/liability sections is material; a deficit of ~95%+ means
+   **incorporation by reference, not a grant** (`heritrix3`, 523 B, `T124`).
+5. **Do not filter on the badge.** `license IN (MIT, Apache-2.0, BSD)` deletes every US
+   federal institution, because a US Government work cannot hold domestic copyright
+   (`T123`) — and it would have deleted the plane's only maintained newspaper-OCR pipeline.
+6. **Verify every slug with `git ls-remote <url> HEAD`, always with a negative control.** This
+   pass: 37 resolved, `zzz-negative-control/does-not-exist-7k2p` alone returned 0 refs, and
+   `ukwa/ukwa-services` — which a secondary source implied existed — returned 0.
+7. **Record `created_at` next to `pushed_at`.** All four `legal-deposition` contaminants were
+   **created in 2026** and are agentic: the pollution on this token is *growing*, so a census
+   repeated next year is worse, not better.

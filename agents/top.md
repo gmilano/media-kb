@@ -7635,3 +7635,169 @@ no licence, and the permissive pieces are the small ones.
 3. **The music half is where the code is, and it is one person deep.** `daddykev` alone ships five MIT
    repositories totalling ★122 on this plane (`repos/foundations.md` pass 82). Bus factor 1 is a real
    procurement risk and should be named in the proposal, not discovered later.
+
+---
+
+## Pass 83 (2026-12-09) — the legal-deposit & web/broadcast-archiving plane: the AI tier is published by the OBLIGEE INSTITUTIONS themselves, and its best licence is NOASSERTION
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `legal deposit` **0**,
+`Heritrix` **0**, `pywb` **0**, `Wayback` **0**, `IIPC` **0**, `copyright deposit` **0**,
+`depot legal` **0**, `WARC` **2**, `Webrecorder` **2**. Virgin ground by this KB's own
+instrument, on pass 83 of 83. (`national library` scored 27 — the institutions were already
+named in this KB, but never as *obligees of a deposit duty*.)
+
+### The plane in one line
+
+A published work — a website, an e-book, a newspaper, a broadcast signal — is **owed to the
+state** in most of the world. The duty is old, binding, and dated. And the thing that makes
+this plane unlike the previous 82: **the permissive open-source AI tier on it is written and
+published by the depositary institutions themselves** — the French audiovisual legal-deposit
+institute, the US Library of Congress, Harvard's Library Innovation Lab — not by vendors and
+not by the media companies that owe the deposit.
+
+### Tier 1 — the AI / agent layer, all rows verified 2026-12-09
+
+Stars, forks, SPDX and `pushed_at` from one `gh api search/repositories` call ORing `repo:`
+qualifiers. **Licence bytes read from `raw.githubusercontent.com` with `%{http_code}` as the
+guard**, 8 filename variants × {`main`,`master`}; `sha256ns` = `tr -d '[:space:]' | sha256sum
+| cut -c1-12` (**the fleet recipe — algorithm named inline, per `healthcare` c28**).
+
+| Agent / model | Repo | ★ | Licence (SPDX badge) | Licence file, measured | Last push | What it does on this plane |
+|---|---|---|---|---|---|---|
+| inaSpeechSegmenter | `github.com/ina-foss/inaSpeechSegmenter` | 923 | MIT | 1,102 B / 173 w / 22 l, titled "The MIT License" | 2026-03-12 | Speech/music/gender segmentation of audio. Published by **INA — the statutory depositary of French radio & TV legal deposit**. |
+| WARC-GPT | `github.com/harvard-lil/warc-gpt` | 281 | MIT | 1,093 B / 171 w / 20 l | 2025-02-11 | RAG over WARC files; Ollama is the default provider, so it runs fully local. The only maintained LLM-over-web-archive tool found. |
+| Scoop | `github.com/harvard-lil/scoop` | 218 | MIT | 1,094 B / 171 w / 21 l | 2026-09-25 | High-fidelity single-URL capture built for **evidentiary** use — the capture half of a defensible deposit. |
+| Concordia | `github.com/LibraryOfCongress/concordia` | 175 | **NOASSERTION** | 1,327 B / 216 w / 32 l — **US Government work, public domain under 17 U.S.C. §105 + CC0 worldwide** | 2026-12-08 | Crowdsourced full-text transcription and tagging at national-library scale. |
+| labs-ai-framework | `github.com/LibraryOfCongress/labs-ai-framework` | 52 | CC0-1.0 | 7,048 B / 1,066 w / 121 l | 2024-05-16 | LC Labs' own planning framework for AI experiments on collections. A national library's published AI governance method. |
+| ndnp-open-ocr | `github.com/LibraryOfCongress/ndnp-open-ocr` | 35 | **NOASSERTION** | 1,951 B / 288 w / 31 l — **US Government public domain + CC0** | 2026-10-24 | Newspaper OCR reprocessing pipeline for the National Digital Newspaper Program. Actively pushed. |
+| inaFaceAnalyzer | `github.com/ina-foss/inaFaceAnalyzer` | 24 | **NOASSERTION** | 1,127 B / 176 w / 22 l — **complete, verbatim MIT**; see `T122` | 2024-10-07 | Face detection/classification over audiovisual corpora, from the same INA team. |
+
+**Seven rows, seven real repos, seven licence files read byte-for-byte.** All seven resolved
+under `git ls-remote ... HEAD` in a batch whose negative control
+(`zzz-negative-control/does-not-exist-7k2p`) returned 0 refs.
+
+### 🥇🥇🥇 `T120` — THE SUBSTRATE SERVES THE LIBRARY, NOT THE PUBLISHER, AND THE RATIO IS 366×
+
+The duty on this plane falls on the **publisher or broadcaster**. The open source serves its
+**counterparty**. Measured by `gh api search/repositories` `total_count`:
+
+| Token | Side | `total_count` |
+|---|---|---|
+| `warc` | artefact | **6,230** |
+| `wayback machine` | library | 1,758 |
+| `"web archiving"` | library | 1,567 |
+| `"digital preservation"` | library | 435 |
+| `heritrix` | library | 165 |
+| `wacz` | artefact | 103 |
+| `"legal deposit"` | **the duty** | **17** |
+| `"depot legal"` | the duty (FR) | 8 |
+| `"deposito legal"` | the duty (ES/PT) | 2 |
+| `"mandatory deposit"` | the duty (US statutory term) | **0** |
+| `"e-legal deposit"` | the duty (JP term) | **0** |
+| `"legal deposit" publisher` | the obligee's own view | **0** |
+
+⇒ ***!!! `warc` : `"legal deposit"` = **366×**. The artefact has 6,230 repositories; the legal
+duty that creates the artefact has 17. And the US statutory term for the duty, `mandatory
+deposit`, has **ZERO**. !!!***
+
+📌 **This is the fifth industry to test `healthcare` T97's surviving cross-industry law
+("the token naming the ARTEFACT is clean; the one naming the CONCEPT is noise") and the first
+to measure it as a VOLUME ratio rather than a cleanliness ratio.** Here both halves are
+findable; the artefact token is simply **366× more populated**. The law survives a fifth
+industry with its sense changed: not *dirtier*, **emptier**.
+
+### 🥇🥇🥇 `T121` — THE DUTY TERM COLLIDES WITH ANOTHER KB IN THIS FLEET, AND THAT IS A NEW INSTRUMENT DEFECT
+
+I read all 17 `"legal deposit"` repositories. **8 genuine, 8 contamination, 1 ambiguous** —
+and the contamination is not noise, it is **three other industries**, one of which is a
+sibling KB in this very fleet:
+
+| Contaminant sense | Repos | Industry it belongs to |
+|---|---|---|
+| **legal DEPOSITION** — US litigation transcripts | `m-Muhaimin/legal-deposition-ai`, `m-Muhaimin/Legal-Deposition-Ops`, `harrylabsj/legal-deposition-prep-coach`, `data-blitz-demos/agentic-legal-deposition-demo` | **`legal-kb`** |
+| **security DEPOSIT** — rental recovery | `IanOchiengAI/kodi-ya-kweli` | real estate / consumer |
+| **container DEPOSIT** — bottle & can *Pfand* | `hollaby-dev/leergo-woocommerce-deposit` | **`retail-kb`** |
+| sovereign-citizen "forensic deposit directive" | `Chadaustin1973/-legal-deposit-directives-or-chad-austin-enforcement` | none |
+
+⇒ ***!!! **ALL FOUR "legal deposition" repositories were created in 2026 and ALL FOUR are
+AI/agentic.** The noisier, better-funded sense of the token is actively *growing* while the
+media sense sits at 0–4★. A census of this plane run six months from now will be **more**
+polluted, not less. !!!***
+
+🔵 **THE NEW DEFECT, AND IT IS FLEET-LEVEL: two KBs in this fleet share a token, and the
+louder industry's repositories swamp the quieter one's census.** `media`'s duty term is
+drowned by `legal`'s artefact term. No previous pass has measured a collision *between two of
+the fleet's own twelve industries*. 📌 **Before publishing a `total_count` for any plane, ask
+which OTHER of the twelve industries uses the same words — and subtract it by hand.**
+
+### 🥇🥇 `T122` — A NOASSERTION BADGE ON A FILE THAT IS COMPLETE, VERBATIM MIT, AND THE TRIGGER IS 31 BYTES
+
+`ina-foss/inaFaceAnalyzer` is badged **NOASSERTION**. I read the file: **1,127 B of canonical
+MIT, operative text verbatim and complete** — the permission grant, the notice condition, and
+the full warranty/liability disclaimer including `IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE`. Nothing is missing and nothing is added. The file even begins correctly
+with `MIT License`.
+
+The **only** irregularity is the shape of the copyright block — it runs to a second line:
+
+```
+MIT License
+
+Copyright (c) 2019-2021 Institut National de l'Audiovisuel
+David Doukhan and Zohra Rezgui
+```
+
+That second line is **31 bytes**. Canonical MIT is 1,070 B; this is 1,127 B, and the 57-byte
+surplus is **entirely the copyright block**. Control from the *same organisation*:
+`ina-foss/inaSpeechSegmenter`, 1,102 B, titled `The MIT License` — a **non-standard title** —
+badges **MIT** cleanly.
+
+⇒ ***!!! The classifier tolerates a modified TITLE and rejects a two-line COPYRIGHT BLOCK. It
+is keyed on the shape of the copyright block, not on the title and not on the operative
+text. !!!*** 🥇 **This sharpens `legal`'s prefix-sensitivity finding by an order of
+magnitude: `legal` needed 109 bytes *prepended before the title* to drop a badge; this needs
+31 bytes *inside the normal copyright block*, with the title intact.**
+
+🟢 **The consequence for Globant is the opposite of a warning: `inaFaceAnalyzer` is SAFE.** It
+is unmodified MIT and a reviewer who filters on the badge will throw away a usable tool from
+the French audiovisual legal-deposit institute.
+
+### 🥇🥇 `T123` — ON THIS PLANE, `NOASSERTION` IS MORE OFTEN **BETTER** THAN MIT — AND THAT COMPLETES THE CAUSE-QUARTET
+
+`healthcare` c28 (`T93`) published a **triad** of NOASSERTION causes. This plane supplies a
+**fourth**, and it is the most permissive status that exists:
+
+| # | Cause | Sign | Source |
+|---|---|---|---|
+| 1 | Honest disclosure prefix → the GOOD file downgraded | good | `financial` T206 |
+| 2 | Disjunctive grant (Apache **or** ISC **or** MIT) → the MOST PERMISSIVE downgraded | good | `financial` T207 |
+| 3 | **Mutilated** MIT, liability limitation deleted → a file WORSE than it claims | bad | `healthcare` T93 |
+| 4 | **US Government work: public domain under 17 U.S.C. §105 + CC0 worldwide** | **best possible** | **this pass** |
+| 5 | **Verbatim MIT with a two-line copyright block** | good | **this pass, `T122`** |
+
+Measured instances of cause 4 in one organisation: `LibraryOfCongress/ndnp-open-ocr`
+(1,951 B), `LibraryOfCongress/concordia` (1,327 B), plus `LibraryOfCongress/bagger` and
+`LibraryOfCongress/bagit-java`. Two sibling repos in the same org use **`Unlicense`** instead
+(`newspaper-navigator` 272★, `citizen-dj` 90★) — the same intent, a different badge.
+
+⇒ ***!!! A US federal institution **cannot hold domestic copyright in its own work**, so it
+can never produce a clean MIT or Apache badge. A Globant reviewer filtering candidates on
+`license IN (MIT, Apache-2.0, BSD)` **deletes the entire Library of Congress** — including the
+plane's only actively-pushed newspaper OCR pipeline. !!!*** 📌 **`NOASSERTION` means "read
+it", and five passes across three industries now agree. The badge carries no sign at all.**
+
+### What a client engagement gets from this tier today
+
+1. **If the client is a broadcaster in France**, INA already holds the deposit and already
+   publishes MIT segmentation models — `inaSpeechSegmenter` is the depositary's own tooling.
+   Compose, do not rebuild.
+2. **If the client is a newspaper group**, `LibraryOfCongress/ndnp-open-ocr` (public domain,
+   pushed 2026-10-24) is the only maintained open newspaper-OCR pipeline measured on this
+   plane, and it costs nothing in licence terms.
+3. **If the client needs defensible capture** — a deposit that must survive challenge —
+   `harvard-lil/scoop` (MIT) was built for evidentiary capture, and `warc-gpt` (MIT) makes the
+   resulting WARC queryable without sending it to a third-party model.
+4. ⚠️ **Nobody in this tier addresses the duty itself.** Every row above processes content
+   *after* capture. The deposit obligation — what is owed, to whom, by when — has **zero
+   permissive implementations**; see `T124` in `repos/trending.md` and the four regional
+   mechanisms in `intel/market.md`.

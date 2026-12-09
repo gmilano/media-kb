@@ -8806,3 +8806,148 @@ by stars**.
 ⇒ **A rule measured on one plane of an industry cannot be published as a property of the industry.** Pass 81
 did that in good faith and this pass falsifies it on the next plane over. 🔵 **The only durable practice:
 census three tokens per plane, publish genuine-of-total for each, and inherit no vocabulary rule at all.**
+
+---
+
+## Pass 83 (2026-12-09) — the legal-deposit & web/broadcast-archiving plane: **the first plane in this KB where the duty has FOUR incompatible delivery mechanisms, and all the open source serves the counterparty**
+
+### 1. The duty is old, binding, and shaped four different ways — which decides the software
+
+This KB's standing law concerns *who writes the code* when a duty exists. This plane adds a
+term the law has been missing: **the duty's DELIVERY MECHANISM**, which determines whether the
+obligee needs software at all.
+
+| Region | Instrument | Mechanism | Does the obligee need software? |
+|---|---|---|---|
+| **EMEA / UK** | Legal Deposit Libraries Act 2003 + **Legal Deposit Libraries (Non-Print Works) Regulations 2013**, in force **6 Apr 2013** | **PULL** — the library harvests; Reg. 25 lets a rights holder apply for an embargo | **Barely.** Consent/embargo management only. |
+| **EMEA / France** | Code du patrimoine (L131-2, L132-2, L132-2-1; R132-23 to R132-23-2); **1992** law for radio/TV, **DADVSI 2006** for the web | **PASSIVE CAPTURE BY THE STATE** — INA records **184 TV and radio channels**; BnF is sole depositary for French-origin sites and shares the online perimeter with INA | **No.** The state does the work. |
+| **APAC / Japan** | National Diet Library Law **Art. 25-4**; private e-books/e-magazines since **1 Jul 2013**; paid or DRM-protected online publications published **on/after 1 Jan 2023** | **PUSH, DRM-STRIPPED** — the NDL asks publishers to deposit files **without DRM** | **Yes** — a DRM-removal and submission pipeline. |
+| **LATAM / Chile** | Ley de Depósito Legal, extended to electronic works | **PUSH, DATED, PENALTY-BEARING** — **two copies within 30 days**, delivered **by FTP** to Biblioteca Nacional servers | **Yes, most of all** — a dated, auditable export pipeline. |
+| **NA / USA** | 17 U.S.C. mandatory deposit; **online-only works are EXEMPT except electronic serials DEMANDED** by the Copyright Office (`copyright.gov/cad`) | **DEMAND-TRIGGERED** — no standing duty; the obligation crystallises on a notice, deadline printed on it | **Yes** — a demand-response tracker. Nothing before the notice arrives. |
+
+⇒ ***!!! **THE SAME ARTEFACT — a published digital work — IS OWED TO THE STATE UNDER FIVE
+INCOMPATIBLE MECHANISMS, AND THE SOFTWARE A MEDIA COMPANY NEEDS IS DIFFERENT IN EVERY ONE.**
+A UK publisher needs an embargo register. A French broadcaster needs nothing. A Japanese
+publisher needs DRM stripping. A Chilean publisher needs a 30-day FTP pipeline. A US
+publisher needs a demand-response workflow. **A single "legal deposit module" cannot exist.**
+!!!***
+
+### 2. 🥇🥇🥇 The whole open-source substrate is written for the OBLIGEE'S COUNTERPARTY
+
+Measured, not asserted (`gh api search/repositories` `total_count`, 2026-12-09):
+**`warc` 6,230 · `wayback machine` 1,758 · `"web archiving"` 1,567 · `"digital preservation"`
+435 · `heritrix` 165 · `wacz` 103** — against the duty itself: **`"legal deposit"` 17 ·
+`"depot legal"` 8 · `"deposito legal"` 2 · `"mandatory deposit"` 0 · `"e-legal deposit"` 0 ·
+`"legal deposit" publisher` 0.**
+
+**366× between the artefact and the duty, and ZERO for the US statutory term.** Add the
+~36,000★ of library-side tooling (`ArchiveBox` 29,181, `heritrix3` 3,358, `awesome-web-archiving`
+2,700, the Webrecorder stack ~4,000) and the asymmetry is the plane's defining fact:
+**libraries have built a mature, well-starred, partly-permissive stack for TAKING deposits;
+nobody has built anything for GIVING them.** 🔵 **Globant's clients are publishers and
+broadcasters. They sit on the empty side.**
+
+### 3. The depositary institutions are the plane's open-source AI publishers
+
+This reverses the usual pattern, in which the regulator writes rules and vendors write code.
+Here the **obligee-side institutions ship the models**: `ina-foss/inaSpeechSegmenter` (923★,
+MIT) from **INA, the statutory depositary of French broadcast legal deposit**;
+`LibraryOfCongress/ndnp-open-ocr` (35★, public domain, pushed 2026-10-24) and `concordia`
+(175★, public domain, pushed 2026-12-08) from the **Library of Congress**;
+`LibraryOfCongress/labs-ai-framework` (52★, CC0) — a national library publishing its own
+**AI planning method**. 📌 **For an engagement this is leverage: the institution your client
+owes the deposit to has already published the tooling, permissively, and will recognise it.**
+
+### 4. 🥇🥇 The census was blind by ORG NAMESPACE, at 47×
+
+Nine depositary/archiving institutions hold **797 public GitHub repositories** (`kb-dk` **310**
+— more than `internetarchive`'s 235 — plus `internetarchive` 235, `webrecorder` 75,
+`LibraryOfCongress` 55, `britishlibrary` 37, `iipc` 26, `NationalLibraryOfScotland` 22,
+`ina-foss` 22, `ukwa` 15). The duty's own name finds **17**. ⇒ **47× blindness, and the
+mechanism is new**: unlike `healthcare` T92 (blind by **forge** — OpenREM on Bitbucket), these
+repos *are* on GitHub; they simply never use the duty's vocabulary. 🥇 **The plane's best
+asset was recovered this way and not by keyword — `ukwa/w3act`, Apache-2.0, the UK Web
+Archive's own permissions-and-curation tool, whose description never says "legal deposit".**
+📌 **Add to healthcare's "which forge?" the question "WHICH ORG?" — enumerate the obligees and
+regulators by name before trusting a `total_count`.**
+
+### 5. 🥇🥇 A token shared with a SIBLING KB in this fleet poisons the census
+
+Of the 17 `"legal deposit"` repositories, **8 are genuine and 8 are contamination from three
+other industries**: **legal DEPOSITION** (US litigation transcripts — 4 repos, *all created in
+2026, all AI/agentic*, and they belong to **`legal-kb`**), **security deposit** (rental), and
+**container deposit** (bottle *Pfand*, belonging to **`retail-kb`**). ⇒ ***!!! **This is the
+first measured collision between two of this fleet's OWN TWELVE INDUSTRIES. The louder
+industry's artefact term swamps the quieter industry's duty term — and because the deposition
+repos are all 2026-born and growing, the pollution will be WORSE next year, not better.**
+!!!*** 📌 **Before publishing any plane's `total_count`, ask which of the other eleven KBs
+uses the same words, and subtract by hand.**
+
+### 6. 🥇🥇🥇 The fleet's two licence columns are settled — by two rows of one table
+
+Nine files claiming Apache-2.0 were measured against **`apache.org`'s own text** (11,358 B /
+1,581 w / 202 l, `sha256ns=ddacef491153`) — the first time this KB has anchored on the issuing
+authority rather than a peer repo.
+
+- **`kb-dk/dpaviser-qa-tool` matches the authority in ALL THREE length statistics (11,358 /
+  1,581 / 202) and its content hash DIFFERS** ⇒ length statistics cannot establish licence
+  **identity** (independently reproducing `financial` T216 on a new plane).
+- **`ukwa/w3act` (10,464 B) and `iipc/openwayback` (10,273 B) are 191 bytes apart with the
+  IDENTICAL content hash** ⇒ byte counts cannot establish licence **difference**.
+
+⇒ **Both columns are insufficient, they answer different questions, and neither answers "is
+this Apache-2.0?".** 🔴 **The uncomfortable ranking: GitHub's SPDX badge was right 4/4 on this
+plane while 8 of 9 byte counts diverged from the authority. The badge beat the metrology.**
+🟢 **`healthcare` T91's anchor is CONFIRMED by three new independent owners — and its
+direction corrected: the authority serves 11,358 B / 202 l, so the 11,357 B / 201 l copies are
+that text minus its FINAL newline, not plus a leading one.**
+
+### 7. 🥇🥇 Five defect forms now, and the byte-threshold falsifier is repaired
+
+`internetarchive/heritrix3` — **3,358★, pushed today, the crawler behind most national web
+archives** — ships a 523 B `LICENSE` that is the **Apache per-file NOTICE**: it names the
+licence and links to it, with **no grant, no patent clause, no conditions**. A fifth defect
+form: **INCORPORATION BY REFERENCE**. Against it, `webrecorder/warcio` is **1,233 B short**
+of the authority — four times `healthcare`'s mutilated-MIT deficit — and is **legally sound**,
+because what is missing is the instructional APPENDIX. ⇒ **A byte deficit LOCALISES a
+difference; it does not GRADE it.** 📌 **Repaired rule: deficit in the appendix = cosmetic;
+deficit in the warranty/liability sections = material; deficit of ~95%+ = not a licence.**
+
+### 8. 🥇 `NOASSERTION` can mean the BEST licence available, and the cause-quartet is now a quintet
+
+A US Government work is **public domain under 17 U.S.C. §105** and cannot carry a clean SPDX
+badge: `LibraryOfCongress/ndnp-open-ocr` and `concordia` both read "As a work of the United
+States Government…" + CC0 worldwide, and both badge NOASSERTION. Separately,
+`ina-foss/inaFaceAnalyzer` badges NOASSERTION on **complete, verbatim MIT** whose only
+irregularity is a **31-byte second line in the copyright block** — while its sibling
+`inaSpeechSegmenter`, with a *non-standard title* ("The MIT License"), badges MIT cleanly. ⇒
+**The classifier is keyed on the shape of the COPYRIGHT BLOCK, not the title and not the
+operative text** — sharpening `legal`'s prefix finding from 109 bytes to 31. 🔴 **Operational
+consequence: a filter of `license IN (MIT, Apache-2.0, BSD)` DELETES THE ENTIRE LIBRARY OF
+CONGRESS from the candidate set, including the plane's only maintained newspaper-OCR
+pipeline.**
+
+### 9. The market is unsized at the useful scope, and the proxies are 7.3× apart
+
+No figure exists for legal-deposit or deposit-compliance software. The reachable proxies,
+2026 base year: **web-archiving-only — Market Research Intellect USD 1,343 M vs GII Research
+USD 871.66 M (1.54× apart)**; **archiving software generally — 360iResearch USD 7.69 B,
+Stratistics MRC USD 7.52 B, MarkWide USD 9.8 B.** ⇒ **The two scopes sit ~7.3× apart, which
+is a scope artefact and not a forecast disagreement.** 🔵 **Note: 360iResearch and Stratistics
+agree to 2.3% — the same tightness `pass 81` flagged on sports rights, in the same week. Two
+houses agreeing that closely may be agreement or may be one source counted twice; treat it as
+unresolved, not as corroboration.** 📌 **The countable numbers are better than the sized ones:
+184 channels captured by INA; 30 days and 2 copies in Chile; 1 Jan 2023 for Japan's paid/DRM
+scope; 6 Apr 2013 for the UK Regulations; 797 institutional repos; 17 findable by the duty's
+name.**
+
+### 10. 🔵 What this plane does NOT fail for
+
+`healthcare` c28 reported its plane as the first of 19 that failed neither for substrate nor
+for obligation — only for the missing middle layer. **This plane is the first in 83 that fails
+for NEITHER substrate, NOR obligation, NOR the middle layer — and still leaves the client
+unserved, because every layer that exists was built facing the wrong way.** The substrate is
+strong (~36,000★). The obligation is old, binding and dated in four regions. The middle layer
+exists (`w3act`, `netarchivesuite`, `dpaviser-qa-tool`). ⇒ ***!!! **It is all on the
+LIBRARY'S side of the counter. A new failure mode for this KB: not an absent layer, but a
+complete stack with the wrong ADDRESSEE.** !!!***

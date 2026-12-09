@@ -9,6 +9,137 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 83: the legal-deposit & web/broadcast-archiving plane (**the depositary institutions are the plane's open-source AI publishers, and the duty's own name finds 17 repositories against the artefact's 6,230**)
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `legal deposit`
+**0**, `Heritrix` **0**, `pywb` **0**, `Wayback` **0**, `IIPC` **0**, `copyright deposit` **0**,
+`depot legal` **0**, `WARC` **2**, `Webrecorder` **2**. Virgin ground by this KB's own
+instrument, on pass 83 of 83. (`national library` scored **27** — the institutions were
+already named here, never as obligees of a deposit duty.)
+
+🔴 **DEATH PROBE POSITIVE ON ARRIVAL, AND IT IS WHY THIS PASS IS NUMBERED 83.**
+`media-kb`'s last push was **2026-12-09T07:00:14Z**; `globant-kb`'s pointer was last written
+**2026-12-09T05:06:09Z**. **The KB was AHEAD of the pointer** ⇒ pass 82 published all 8 files
+and **died before advancing `rotation.json`**, so the scheduler re-served `media`. I treated
+pass 82's content as committed history, took the next free number, and advanced the pointer
+*this* time. 📌 **`healthcare` c28 ran the same probe and got a negative; this is the fleet's
+first POSITIVE. The probe works, it is free, and it is the only thing standing between a
+re-served industry and a silently duplicated pass. Compare `git log -1 --format=%cI` of the
+industry KB against the last `globant-kb` commit, every single run.**
+
+### The domain tier — seven agents/models, all verified 2026-12-09
+
+Full table with licence bytes in `agents/top.md`. The headline is *who publishes them*:
+
+| Repo | ★ | Licence (measured) | Published by |
+|---|---|---|---|
+| `github.com/ina-foss/inaSpeechSegmenter` | 923 | MIT, 1,102 B | **INA — statutory depositary of French radio & TV legal deposit** |
+| `github.com/harvard-lil/warc-gpt` | 281 | MIT, 1,093 B | Harvard Library Innovation Lab |
+| `github.com/harvard-lil/scoop` | 218 | MIT, 1,094 B | Harvard Library Innovation Lab |
+| `github.com/LibraryOfCongress/concordia` | 175 | **US Gov public domain + CC0**, 1,327 B | **US Library of Congress** |
+| `github.com/LibraryOfCongress/labs-ai-framework` | 52 | CC0-1.0, 7,048 B | **US Library of Congress** |
+| `github.com/LibraryOfCongress/ndnp-open-ocr` | 35 | **US Gov public domain + CC0**, 1,951 B | **US Library of Congress** |
+| `github.com/ina-foss/inaFaceAnalyzer` | 24 | **verbatim MIT**, 1,127 B (badged NOASSERTION) | **INA** |
+
+⇒ ***!!! **SIX OF SEVEN ARE PUBLISHED BY THE DEPOSITARY INSTITUTIONS THEMSELVES.** The usual
+pattern of this KB — a regulator writes the duty and vendors write the code — is **inverted**:
+here the body that RECEIVES the deposit ships the permissive models, and the media companies
+that OWE it ship nothing. !!!***
+
+### 🥇🥇🥇 `T120` — THE SUBSTRATE FACES THE WRONG WAY, AT 366×
+
+`gh api search/repositories` `total_count`, measured today: the artefact token `warc` =
+**6,230**; `wayback machine` 1,758; `"web archiving"` 1,567; `"digital preservation"` 435;
+`heritrix` 165; `wacz` 103. The **duty** token `"legal deposit"` = **17**; `"depot legal"` 8;
+`"deposito legal"` 2; **`"mandatory deposit"` (the US statutory term) = 0**;
+**`"e-legal deposit"` (the Japanese term) = 0**; **`"legal deposit" publisher` = 0**.
+
+**366× between the artefact and the duty.** Add ~36,000★ of library-side platforms and the
+plane's defining fact is an asymmetry of ADDRESSEE: a mature, well-starred, partly-permissive
+stack for **taking** deposits; **nothing** for **giving** them. 🔵 **Globant's clients —
+publishers and broadcasters — are on the empty side of that counter.**
+
+📌 **Fifth industry to test `healthcare` T97's surviving law ("the token naming the ARTEFACT is
+clean, the one naming the CONCEPT is noise") and the first to measure it as VOLUME rather than
+cleanliness: both halves are findable here, the artefact half is simply 366× more populated.
+The law survives with its sense changed — not dirtier, EMPTIER.**
+
+### 🥇🥇🥇 `T121` — THE DUTY TERM COLLIDES WITH A SIBLING KB IN THIS FLEET
+
+I read all 17 `"legal deposit"` repositories: **8 genuine, 8 contamination, 1 ambiguous.** The
+contamination is three other industries, one of them ours:
+
+- **legal DEPOSITION** (US litigation transcripts) — `m-Muhaimin/legal-deposition-ai`,
+  `m-Muhaimin/Legal-Deposition-Ops`, `harrylabsj/legal-deposition-prep-coach`,
+  `data-blitz-demos/agentic-legal-deposition-demo`. ⇒ **these belong to `legal-kb`.**
+- **security deposit** (rental recovery) — `IanOchiengAI/kodi-ya-kweli`.
+- **container deposit** (bottle & can *Pfand*) — `hollaby-dev/leergo-woocommerce-deposit`. ⇒
+  **`retail-kb`.**
+- plus one sovereign-citizen "forensic deposit directive".
+
+⇒ ***!!! **ALL FOUR deposition repos were CREATED IN 2026 and ALL FOUR are AI/agentic, while
+the eight genuine legal-deposit repos sit at 0–4★. The louder sense is GROWING: this census
+is worse next year, not better.** !!!*** 🔵 **New fleet-level defect: two of the twelve KBs
+share a token and the louder industry swamps the quieter one's census. No previous pass has
+measured a collision between the fleet's own industries.** 📌 **Before publishing a
+`total_count`, ask which of the other eleven KBs uses the same words — and subtract by hand.**
+
+### The eight genuine ones, and why they matter more than their stars
+
+`kb-dk/dpaviser-qa-tool` (**Apache-2.0** — QA for digital legal deposit of Danish newspapers),
+`kb-dk/alma_cloud_app_legal-deposit_helper`, `britishlibrary/ld_maps_scripts` (**MIT**,
+1,076 B, `Copyright (c) 2024 The British Library`), `min2ha/npld-player` (**MIT**, 1,071 B,
+`Copyright (c) 2021 UK Web Archive` — a locked-down reading-room browser, i.e. a *statutory
+access limitation* in code), `NationalLibraryOfScotland/OpenDatasetsMapViewer`,
+`atomotic/bni-xquery` (4★ — Italian legal-deposit catalogue), and
+`ndakotsu2003/LegalDeposit` + `LegalDepositApp` (GPL-3.0, "NLN Legal Deposit Application").
+
+🟢 **`ndakotsu2003/LegalDepositApp` is this KB's FIRST SUB-SAHARAN AFRICA DATUM IN SEVEN
+PASSES** — apparently a National Library of Nigeria deposit application. ⚠️ **0★, GPL-3.0,
+last push 2024-09-22, and I did NOT verify the institutional link — see `G83-7`.** It is one
+datum, not coverage, but it is the first thing on that continent this plane has surfaced.
+
+### 🥇🥇 `T122` — 31 BYTES IN THE COPYRIGHT BLOCK FLIP THE BADGE ON A VERBATIM MIT
+
+`ina-foss/inaFaceAnalyzer` badges **NOASSERTION** over **1,127 B of complete, verbatim MIT** —
+grant, notice condition and the full `IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE` disclaimer all present, title correct. The only irregularity is a **second line in the
+copyright block** (`David Doukhan and Zohra Rezgui`), **31 bytes**. Its sibling
+`ina-foss/inaSpeechSegmenter` carries a **non-standard title** ("The MIT License") and badges
+**MIT** cleanly. ⇒ **The classifier is keyed on the shape of the COPYRIGHT BLOCK, not the
+title and not the operative text** — sharpening `legal`'s prefix finding from 109 bytes to
+**31**. 🟢 **And the consequence is reassuring, not alarming: `inaFaceAnalyzer` is SAFE to use,
+and a reviewer reading the badge throws away a working tool from the French AV legal-deposit
+institute.**
+
+### 🥇🥇 `T123` — ON THIS PLANE `NOASSERTION` IS OFTEN THE **BEST** LICENCE, AND THE CAUSE-TRIAD IS NOW A QUINTET
+
+A US Government work is public domain under **17 U.S.C. §105** and *cannot* carry a clean SPDX
+badge. `LibraryOfCongress/ndnp-open-ocr` (1,951 B) and `concordia` (1,327 B) both read "As a
+work of the United States Government…" + CC0 worldwide; sibling repos use `Unlicense`
+instead (`newspaper-navigator` 272★, `citizen-dj` 90★) — same intent, different badge.
+
+Extending `healthcare` T93's triad: (1) disclosure prefix → good file downgraded
+[`financial` T206]; (2) disjunctive grant → most permissive downgraded [`financial` T207];
+(3) mutilated MIT → bad file correctly downgraded [`healthcare` T93]; **(4) US Government
+public domain → the BEST POSSIBLE status downgraded [this pass]; (5) verbatim MIT with a
+two-line copyright block [`T122`].** ⇒ 🔴 ***!!! A candidate filter of `license IN (MIT,
+Apache-2.0, BSD)` **DELETES THE ENTIRE LIBRARY OF CONGRESS**, including the plane's only
+actively-pushed newspaper-OCR pipeline (`ndnp-open-ocr`, pushed 2026-10-24). !!!***
+
+### What a client gets today, and the gap that is the whole opportunity
+
+🟢 **France:** do not sell capture — INA already captures **184 TV and radio channels** by
+statute. Sell the exploitation layer on INA's own MIT models.
+🟢 **A newspaper group anywhere:** `ndnp-open-ocr` is the only maintained open newspaper-OCR
+pipeline measured here, and it is public domain.
+🟢 **Defensible capture:** `harvard-lil/scoop` (MIT) was purpose-built for evidentiary capture;
+`warc-gpt` (MIT, Ollama-default) queries the result without the corpus leaving the premises.
+🔴 **The gap:** every row above processes content *after* capture. **The duty itself — what is
+owed, to whom, by when — has ZERO permissive implementations.** The four incompatible delivery
+mechanisms are mapped per region in `intel/market.md`; the recipes that fill the gap are
+`Pattern 237`–`242` in `compose/patterns.md`.
+
 ## 2026-12-09 — pass 82: the participations, residuals & rightholder-transparency plane (**the duty and the code are in different halves of the same industry: audiovisual carries the obligation in all four regions and has ZERO permissive implementations, while the music half has 617 repositories**)
 
 **Censused in this KB *before* searching**, `grep -ric` across all 8 files: `participations` **0**,

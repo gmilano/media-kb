@@ -2710,6 +2710,61 @@ engineering; a student statistics project). **No incumbent, open or otherwise, i
 ⚠️ **Data caveat for this region:** the **WGA 2026 MBA** terms (effective 2 May 2026 → 1 May 2030, with a
 75% bonus figure) come from a **vendor-authored guide**, not the WGA's own text, and `sagaftra.org` could
 not be opened in this environment. See the NOT CITABLE list in the pass 82 addendum.
+
+#### North America — legal deposit & web/broadcast archiving (pass 83, 2026-12-09) — ★★★ NORTH AMERICA IS THE ONLY REGION WHERE THE DUTY DOES NOT EXIST UNTIL IT IS DEMANDED, SO THE DELIVERABLE IS A RESPONSE SYSTEM AND NOT A DEPOSIT PIPELINE
+
+**The instrument.** Under US mandatory deposit (17 U.S.C.), **online-only works are EXEMPT —
+except electronic serials that the Copyright Office DEMANDS** (`copyright.gov/cad`). There is
+no standing obligation on a digital publisher. The duty **crystallises on receipt of a demand
+notice**, and the deadline is the one printed on that notice. A 2018 proposed rule would have
+extended the demand model to electronic-only books (expressly excluding websites, blogs and
+emails); a 2023 Federal Register notice ("Access to Electronic Works") proposed updating the
+electronic-deposit regulation. 🔴 **I did not verify whether the 2023 proposal was finalised —
+see `G83-3`.**
+
+**Why this inverts the usual North America reading.** This KB and the wider fleet have
+repeatedly found North America leading on technical prescription. Here it is the **loosest of
+the five mechanisms measured**: EMEA harvests you whether you act or not, APAC and LATAM make
+you push on a deadline, and the US does nothing until it asks. ⇒ 📌 **Third independent
+falsification in 24 hours of the fleet prior that "NA leads on technical rules" (`financial`
+c28 and `healthcare` c28 falsified it on other planes the same day). Drop the prior.**
+
+**Key players — the institutional, not the vendor, map.** The **US Copyright Office** issues
+demands; the **Library of Congress** is the collecting institution and is also, unexpectedly,
+**the plane's most prolific open-source publisher in this region**: `org:LibraryOfCongress`
+holds **55 public repositories**, including `concordia` (175★, pushed 2026-12-08),
+`ndnp-open-ocr` (35★, pushed 2026-10-24), `labs-ai-framework` (52★, CC0),
+`newspaper-navigator` (272★, Unlicense) and the **BagIt** packaging stack (`bagit-java` 82★,
+`bagger` 145★). The **Internet Archive** (`org:internetarchive`, **235 repos**) supplies the
+crawler layer (`heritrix3` 3,358★, `brozzler` 828★). **Harvard's Library Innovation Lab**
+supplies the only maintained LLM-over-archive tooling (`warc-gpt` 281★ MIT, `scoop` 218★ MIT).
+
+🔴 **The licence trap is concentrated in this region.** A US Government work is public domain
+under **17 U.S.C. §105** and therefore *cannot* carry a clean SPDX badge: `ndnp-open-ocr` and
+`concordia` both badge **NOASSERTION** while being the most permissive artefacts on the plane.
+⇒ **A procurement filter of `license IN (MIT, Apache-2.0, BSD)` deletes the entire Library of
+Congress from the candidate set, including the only actively-pushed open newspaper-OCR
+pipeline in this KB.** See `T123`.
+
+**The opportunity, stated as the thing a buyer signs.**
+1. **A demand-response workflow** — intake, classification, deadline tracking, issue
+   extraction, deposit, receipt retention. Small, unglamorous, and **nothing open implements
+   it** (`"mandatory deposit"` = **0** repositories on GitHub, measured).
+2. **The disqualifying question first:** copyright **registration** also discharges mandatory
+   deposit. 🟢 **If the client already registers, the pipeline may be unnecessary — ask before
+   proposing. This is the highest-value question on the plane in this region and it can
+   legitimately remove the project.**
+3. **Standing capture as insurance**, since a demand can name back issues that no longer
+   exist online: `ArchiveBox` (MIT, 29,181★, pushed 2026-12-09), self-hosted.
+4. **OCR and transcription at no licence cost** for newspaper and archive clients, on
+   `ndnp-open-ocr` + `concordia`, with `labs-ai-framework` (CC0) as the governance scaffold —
+   **using a national library's own published AI method is a credibility argument with an
+   institutional buyer.**
+5. ⚠️ **Do not sell public-access benefit.** Deposited online serials are **not publicly
+   accessible**; access is limited and on-site.
+
+⚠️ **Canada was NOT CONSULTED on this plane** (Library and Archives Canada's online-publication
+deposit) — `G83-6`. **Mexico is counted under LATAM in this KB.**
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5749,6 +5804,77 @@ from secondary legal commentary and a verified-text aggregator; the survey figur
 an AEPO-ARTIS post. 🔴 **A "12% of actors received the Article 19 information" figure appeared in one search
 summary and a dedicated follow-up could NOT locate it in the report — it is listed NOT CITABLE in the pass 82
 addendum. Do not quote it.**
+
+#### EMEA — legal deposit & web/broadcast archiving (pass 83, 2026-12-09) — ★★★ TWO EMEA COUNTRIES IMPOSE THE SAME DUTY ON OPPOSITE MEDIA: FRANCE DEPOSITS THE BROADCAST SIGNAL, THE UK EXPRESSLY EXCLUDES IT
+
+**The UK — a PULL duty the publisher barely touches.** The **Legal Deposit Libraries Act 2003**
+plus the **Legal Deposit Libraries (Non-Print Works) Regulations 2013** (in force **6 April
+2013**) cover works published online or offline in non-print formats — websites, blogs,
+e-journals, CD-ROMs. The duty is discharged by the deposit libraries **harvesting**;
+**Regulation 25** lets a rights holder apply for an **embargo**. 🔴 **The scope exclusion is
+the commercially decisive fact: the Act EXCLUDES works consisting solely or predominantly of
+film or recorded sound.** Audiovisual content is in scope only where accompanying text is more
+than merely incidental. ⚠️ Reported current limitation: UK Web Archive access was restored in
+**October 2026** but covers content collected **only up to October 2023**.
+
+**France — a duty the state performs for you, on exactly the media the UK excludes.** The
+**Code du patrimoine** (legislative **L131-2, L132-2, L132-2-1**; regulatory **R132-23 to
+R132-23-2**) makes **INA the depositary for radio and television** (extended to broadcast by
+the **1992** law) and **BnF** the sole depositary for French-origin websites, with the online
+perimeter **shared between BnF and INA** (web deposit dating from **DADVSI, 1 August 2006**).
+**INA currently covers 184 TV and radio channels.**
+
+⇒ ***!!! **THE SAME REGION, THE SAME DUTY, OPPOSITE MEDIA.** A broadcaster's output is the
+CORE of the French deposit and is largely OUTSIDE the UK's non-print deposit. **A scope
+designed for one is wrong for the other, and this is the first plane in this KB where the
+intra-EMEA divergence is about WHICH MEDIUM rather than which deadline.** !!!***
+
+**Other EMEA instruments measured.** **Belgium:** digital legal deposit is **set to take
+effect in 2026** once the decree is published, adding EPUBs, PDFs, **the Belgian web and
+social networks**. ⚠️ **Verify publication status before citing — `G83-2`.** **Finland:** the
+National Library's legal deposit covers online material, with a published **collection plan
+for online material 2025–2028**; its Legal Deposit Office relocates **1 June 2026**.
+**Denmark / Austria:** co-owners, with France, of `netarchivesuite` (below).
+
+**Key players — and EMEA is where the plane's deployable code lives.** `org:kb-dk` (**Royal
+Danish Library**) holds **310 public repositories — more than the Internet Archive's 235**;
+`org:britishlibrary` 37; `org:ukwa` (UK Web Archive) 15; `org:ina-foss` (INA) 22;
+`org:NationalLibraryOfScotland` 22; `org:iipc` 26. The deployable assets:
+**`ukwa/w3act`** (Apache-2.0, 21★ — the UK Web Archive's own target-selection, licensing and
+permissions curation tool, **the nearest thing on Earth to legal-deposit workflow software**),
+**`netarchivesuite/netarchivesuite`** (LGPL-2.1-or-later, 23★ / **24 forks** — the only
+purpose-built national deposit curation suite, **co-owned by the Royal Danish Library, the
+National Library of France and the Austrian National Library**), **`kb-dk/dpaviser-qa-tool`**
+(Apache-2.0 — QA for the digital legal deposit of Danish newspapers), **`britishlibrary/mpt`**
+(Apache-2.0, **licence file byte-identical to `apache.org`'s own text**), **`ukwa/shine`**
+(Apache-2.0, 44★), **`min2ha/npld-player`** (MIT — reading-room-only browser for NPLD
+content), and INA's **`inaSpeechSegmenter`** (MIT, 923★) and **`inaFaceAnalyzer`**
+(verbatim MIT behind a NOASSERTION badge, `T122`).
+
+🔵 **Regulatory context the buyer will raise anyway:** the **EU AI Act** is the dominant AI
+instrument in the region, with Parliament having voted **569–45** on its position on the AI
+Act Omnibus simplification proposal (delaying high-risk application dates), and **Article 50**
+transparency duties already moving the advertising industry. European media buyers are also
+pressing **digital sovereignty** — a DPP report finds growing appetite for it as part of
+business resilience, and vendors are marketing against DAM stacks whose AI engines aggregate
+data on extra-European servers. 🟢 **On this plane sovereignty is an advantage, not a cost:
+`warc-gpt` defaults to Ollama and `netarchivesuite`/`w3act` are self-hosted, so an
+all-on-premises deposit-and-retrieval stack is buildable from permissive parts.**
+
+**The opportunity.**
+1. **France — compose, do not build.** Do not sell capture; INA captures 184 channels by
+   statute. Sell **reconciliation of the client's metadata against the depositary's
+   catalogue**, plus exploitation on INA's own MIT models. See `Pattern 240`.
+2. **UK — an embargo and consent register**, modelled on `w3act`'s permission model from the
+   obligee's side. See `Pattern 239`.
+3. **Nordics / DACH — modernise the incumbent.** `netarchivesuite` is real, deployed (24 forks
+   against 23 stars = institutional use, not community interest) and **LGPL-2.1**, which
+   permits dynamic linking and keeps suite modifications open — a workable boundary, unlike
+   the AGPL capture layer. ⚠️ **Its licence is a hand-written prose declaration that misnames
+   the licence twice ("GNU General Lesser Public License"); get the grant confirmed in
+   writing.**
+4. **Belgium 2026 is the only dated NEW scope in the region** — EPUB, PDF, the Belgian web and
+   **social networks**. Social-network deposit has no open implementation anywhere.
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8689,6 +8815,74 @@ entitlement (India) and its weakest reporting machinery (nowhere).**
 `indiacode.nic.in` is outside this environment's allow-list, so **no primary Indian text was read**; the
 s.19(9) wording and both judgments come from secondary legal sources. The Japanese amendment is likewise
 second-hand. See the NOT CITABLE list in the pass 82 addendum.
+
+#### APAC — legal deposit & web/broadcast archiving (pass 83, 2026-12-09) — ★★★ JAPAN IS THE ONLY JURISDICTION MEASURED THAT WRITES **DRM REMOVAL** INTO THE DEPOSIT DUTY, WHICH MAKES THE PIPELINE A TECHNICAL REQUIREMENT RATHER THAN A LOGISTICAL ONE
+
+**Japan — a PUSH duty with a dated scope expansion and a technical condition.** The **National
+Diet Library Law, Article 25-4** establishes e-legal deposit for online publications. The NDL
+has collected **privately published e-books and e-magazines since 1 July 2013**, and an
+amendment extended the scope to **paid or DRM-protected online publications published on or
+after 1 January 2023**. Several categories are exempt (simple forms; editions identical to
+something already deposited). 🔴 **For DRM-protected works the NDL asks publishers to deposit
+files WITHOUT DRM.** The NDL has also published a **Vision 2026–2030** strategy. Government
+websites have been collected under the NDL's legal mandate since **2010**; private online
+publications are collected **selectively, with the publisher's permission**.
+
+⇒ ***!!! **THE DRM CONDITION IS THE PLANE'S ONLY TECHNICAL OBLIGATION ANYWHERE.** Every other
+mechanism measured (UK harvest, French state capture, Chilean FTP push, US demand response)
+asks only *that* content arrive. Japan dictates the content's *technical state*. ⇒ **the
+deliverable in Japan is a de-DRM-and-deposit pipeline, and it is the only mechanism of the
+five where the engineering, not the scheduling, is the hard part.** !!!***
+
+**Australia — PUSH, with a national service already built.** Legal deposit sits in the federal
+**Copyright Act 1968** plus state and territory legislation: publishers must send copies to
+the **National Library of Australia** and to their own state or territory library. **National
+and State Libraries Australasia** coordinates **NED (National edeposit)** for electronic
+publications. The NLA additionally **automatically archives published websites it determines
+belong in the national collection** — i.e. Australia runs **both** a push channel (NED) and a
+pull channel (web harvesting). 🔵 **The only jurisdiction measured that operates both
+mechanisms simultaneously, which means an Australian publisher can owe the same work twice
+through two different routes.**
+
+**South Korea — SEARCHED AND NOT FOUND.** The query that cleanly returned Japan's Article
+25-4, the 2013 and 2023 scope dates and Australia's NED returned **nothing** on Korean legal
+deposit. ⚠️ **That absence is a measurement of this environment, not a finding about Korea —
+see `G83-6`. India, China, Singapore, New Zealand and Taiwan were NOT CONSULTED on this
+plane.**
+
+**Key players.** No APAC institution appears in the plane's open-source layer at all. 🔴 **Of
+the 797 institutional repositories counted across nine depositary orgs, **ZERO are in
+APAC** — every one is EMEA or North America (`kb-dk` 310, `internetarchive` 235,
+`webrecorder` 75, `LibraryOfCongress` 55, `britishlibrary` 37, `iipc` 26,
+`NationalLibraryOfScotland` 22, `ina-foss` 22, `ukwa` 15). The NDL, the NLA and NSLA publish
+no code this census could find.** ⇒ **An APAC engagement starts from EMEA/NA code and a
+jurisdiction nobody has modelled — the widest gap between duty and substrate of the four
+regions.**
+
+**Regional AI context the buyer will raise.** APAC regulation is **divergent by design**: a
+September 2026 Latham & Watkins analysis sorts the region into binding risk-based frameworks
+with tiered obligations (**South Korea**, **Vietnam**) versus targeted rules (**China**), and
+a January 2026 survey covers generative-AI disclosure and labelling duties across **nine**
+APAC countries. Public broadcasters in **Australia** and **Singapore** are explicitly
+exploring AI for **newsroom workflows, archiving and verification** — 🟢 **the closest thing
+on this plane to a named APAC buyer for archive AI.** One market house projects APAC
+generative AI in media & entertainment from **USD 1.97 B (2024) to USD 20.7 B (2034)**;
+single-source, treat as directional.
+
+**The opportunity.**
+1. **Japan: the de-DRM deposit pipeline.** Dated (2023-01-01), technical, and with **zero**
+   open implementations (`"e-legal deposit"` = **0** repositories, measured). The highest-value
+   unbuilt artefact on this plane.
+2. **Australia: dual-channel reconciliation.** A publisher owing the same work via NED *and*
+   via NLA harvesting needs one register proving both routes were satisfied without double
+   counting.
+3. **Public broadcasters (ABC, Mediacorp, and NDL/NLA as institutions):** archive search and
+   verification on `warc-gpt` (MIT, Ollama-local) + `ndnp-open-ocr` (public domain) +
+   `inaSpeechSegmenter` (MIT) — **all permissive, all deployable on-premises**, which matters
+   where data-residency rules bite.
+4. ⚠️ **Scope the jurisdiction before the technology here.** With no APAC institutional code
+   and Korea/India/China unmeasured, the discovery phase in this region is real work and
+   should be priced, not absorbed.
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -11727,6 +11921,77 @@ environment's allow-list, so **no primary LATAM text was read** — the Diario O
 4/2026 and Decree 138/2025 all come from law-firm summaries and a WIPO study. **Chile, Colombia and Peru
 were NOT CONSULTED on this plane**, and Brazil's 2026 CMO-reform status could not be confirmed. See the
 pass 82 addendum.
+
+#### LATAM — legal deposit & web/broadcast archiving (pass 83, 2026-12-09) — ★★★ CHILE IMPOSES THE HARDEST MECHANISM MEASURED ON THIS PLANE — TWO COPIES IN THIRTY DAYS, DELIVERED BY FTP — WHICH MAKES LATAM THE ONLY REGION WHERE THE OBLIGEE UNAMBIGUOUSLY NEEDS SOFTWARE
+
+**Chile — PUSH, dated, and with a named transport.** The Biblioteca Nacional operates an
+**electronic legal deposit** that extends the print deposit law to digital works. Electronic
+productions intended for circulation — **media outlets, e-books, e-journals, periodicals and
+sound or audiovisual recordings** — must be deposited: **two copies of each work within thirty
+days**, and delivery **may be made by FTP to the Biblioteca Nacional's institutional
+servers**. The BN has also stated it is implementing a technological platform for online
+deposit of electronic resources.
+
+⇒ ***!!! **THIS IS THE HARDEST OF THE FIVE MECHANISMS AND THE ONLY ONE THAT NAMES ITS
+TRANSPORT.** The UK harvests you, France records you, the US waits to ask, Japan dictates the
+file's technical state — **Chile sets a per-work clock (30 days), a quantity (2 copies) and a
+protocol (FTP).** A clock plus a quantity plus a protocol is a specification, and a
+specification is software. **LATAM is therefore the region on this plane where the obligee most
+clearly needs a product**, and `Pattern 237` in `compose/patterns.md` is written for it. !!!***
+
+📌 **And it continues a run the fleet should now treat as established rather than surprising:
+`financial` c28 found LATAM leading on post-quantum cryptography in production, and
+`healthcare` c28 found two of five adoptable pieces on its plane were Brazilian. **This is the
+third consecutive fleet denial in three days that LATAM is the weak region** — here it is the
+region with the most demanding instrument.**
+
+**Brazil and Argentina — instruments exist, digital scope NOT CONFIRMED.** An ABINIA
+comparative study of legal deposit across Latin America lists **Brazilian legislation dated
+1993, 2004 and 2010**, and notes that the responsible entity varies by country — in some the
+national library, in others a copyright institution. **Argentina** appears in the same study
+against an intellectual-property law of **1933**, in a table the source itself presents
+ambiguously. 🔴 **Whether Brazil or Argentina requires deposit of DIGITAL publications, and
+how it works in practice, is NOT ESTABLISHED by anything I read — `G83-4`. Do not tell a
+Brazilian or Argentine client they have a digital deposit duty on this basis.**
+⚠️ **Mexico, Colombia, Peru and Uruguay were NOT CONSULTED on this plane.**
+
+**Key players.** 🔴 **ZERO of the 797 institutional repositories counted on this plane are
+LATAM.** No Biblioteca Nacional in the region publishes code this census could find, and
+`"deposito legal"` returns **2** repositories on GitHub — neither of them an institutional
+deposit system. ⇒ **An engagement here builds on EMEA/NA permissive code (`ArchiveBox` MIT,
+`warcio` Apache-2.0, `py-wacz` MIT, `britishlibrary/mpt` Apache-2.0,
+`LibraryOfCongress/bagit-java` public domain) against a LATAM instrument nobody has
+implemented. That is the plane's cleanest greenfield.**
+
+**Regional AI context the buyer will raise.** **Mexico moved first on sector-specific rules:
+amendments to the Federal Copyright Law and the Federal Labour Law were published on
+14 May 2026**, described as Mexico's first sector-specific AI regulation. **Uruguay** was the
+first LATAM country to sign the Council of Europe's Framework Convention on AI (2025);
+**Chile** has a bill before Congress and launched **Latam-GPT**, presented as the first
+open-source LLM trained on Latin American data. Newsroom-level AI governance is being written
+by the outlets themselves — Peru's **El Comercio** implemented a ~10-page AI guide in early
+2026; Colombia's **FLIP** and Argentina's **ADEPA** have researched adoption and ADEPA has
+published a tools-and-workflows guide; an Argentine report, *"Notes Toward Regulating
+Artificial Intelligence in the Media"* (May 2026), came from **SiPreBA** and the **Heinrich
+Böll Foundation**. An Aspen Digital report (January 2026) describes the regional posture as
+*experiment boldly, standardize wisely*, with coalitions building shared AI assets and
+licensing frameworks. 🟢 **Those coalitions are the realistic buyer for a shared deposit
+pipeline: no single LATAM publisher will fund one, and the 30-day Chilean clock applies to all
+of them identically.**
+
+**The opportunity.**
+1. **The Chilean deposit pipeline, productised** — publish-event trigger, capture, WACZ
+   packaging, checksum, BagIt envelope, FTP delivery, and **a per-work compliance ledger whose
+   rows are the proof of timely deposit**. 🟢 **The ledger is the deliverable; the archive is a
+   by-product. What the client buys is the ability to demonstrate compliance.** See
+   `Pattern 237`.
+2. **Sell it to a coalition, not a title.** One pipeline, many publishers, one instrument.
+3. **Establish Brazil and Argentina before proposing anything there** — this is a discovery
+   task with a real answer, and it is currently unknown (`G83-4`).
+4. ⚠️ **Verify Chile's current copy count, 30-day window and FTP endpoint with the Biblioteca
+   Nacional directly.** My source is BN guidance read in a search summary, not the statute
+   (`G83-1`), and **no primary LATAM legal text was opened in this environment** — the DNS
+   frontier of `healthcare` T95 is unchanged.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -16677,3 +16942,121 @@ non-commercial prefix on `recoupable/skills`, the measured absence of a licence 
 GitHub census numbers with their negative control, the owner concentration (`daddykev` ★122 across five MIT
 repos; `recoupable` 12 repos spanning four licence states), and that **`wrklst/indie-label-royalty-management`
 is not a canonical slug — the repository is `wrklst/label-office`.**
+
+---
+
+## Market size — pass 83 addendum (2026-12-09): legal-deposit compliance software is **not sized anywhere**, and the two reachable proxies sit **7.3× apart on the same base year** because they are different scopes
+
+**The refusal first.** There is **no market figure for legal-deposit or deposit-compliance
+software**, in any region, from any house I could reach. That is the honest answer and it is
+the fourth such refusal in this KB.
+
+**The reachable proxies, 2026 base year.**
+
+| Scope | House | 2026 figure | Forward |
+|---|---|---|---|
+| **Web archiving / "internet archive tool"** | Market Research Intellect | **USD 1,343 M** | USD 2,967 M by 2036, CAGR 8.3% |
+| **Web archiving / "internet archive tool"** | GII Research | **USD 871.66 M** | USD 1,216.06 M by 2032, CAGR 5.77% |
+| Archiving software (general) | 360iResearch | **USD 7.69 B** | USD 18.29 B by 2032, CAGR 15.52% |
+| Archiving software (general) | Stratistics MRC | **USD 7.52 B** | USD 22.94 B by 2034, CAGR 14.9% |
+| Archiving software (general) | MarkWide Research | **USD 9.8 B** | USD 25.89 B by 2035, CAGR 11.40% |
+| Archiving software (general) | The Insight Partners | USD 6.53 Bn (2025 base) | CAGR 15.49% 2026–2034 |
+
+**What the spreads mean, read carefully.**
+- **Within the web-archiving scope: 1.54× apart** (1,343 vs 871.66) — a genuine disagreement
+  between two houses on the same thing.
+- **Within the general-archiving scope: 1.30× apart** (9.8 vs 7.52) — tighter.
+- **BETWEEN the two scopes: ~7.3×** (7.69 B vs 1,343 M). ⇒ 📌 **That is a SCOPE ARTEFACT, not
+  a forecast disagreement, and anyone quoting "the archiving market" at USD 7–10 B to a client
+  on this plane is quoting enterprise email and records archiving, which is a different
+  business.** Quote the web-archiving scope, with its 1.54× spread shown.
+- ⚠️ **360iResearch (7.69 B) and Stratistics (7.52 B) agree to 2.3%.** `pass 81` flagged the
+  same tightness on sports rights **in the same week**. 🔵 **Two houses agreeing that closely
+  may be independent corroboration or may be one source counted twice. Treat as unresolved —
+  do NOT present it as agreement, which is the error `pass 78` already recorded on the
+  performing-rights plane.**
+
+**The countable numbers, which are better than the sized ones.** This KB's standing preference
+for counts over forecasts applies with unusual force here, because every figure below was
+measured or read directly rather than modelled:
+
+| Quantity | Value | Source quality |
+|---|---|---|
+| TV and radio channels captured by **INA** under French deposit | **184** | INA's own page |
+| Chile: copies owed per work / deadline | **2 copies / 30 days**, FTP transport | BN guidance (secondary, `G83-1`) |
+| Japan: paid & DRM-protected online publications in scope from | **2023-01-01** | NDL page |
+| UK Non-Print Works Regulations in force | **2013-04-06** | DCMS/BL guidance |
+| French web deposit established | **2006-08-01** (DADVSI) | BnF |
+| Public repositories across **9** depositary institutions | **797** | first-party `gh api` census |
+| Repositories findable by the duty's own name | **17** (8 genuine) | first-party `gh api` census |
+| Ratio, artefact token to duty token (`warc` : `"legal deposit"`) | **366×** | first-party `gh api` census |
+| Repositories for the US statutory term `"mandatory deposit"` | **0** | first-party `gh api` census |
+| APAC + LATAM share of the 797 institutional repositories | **0** | first-party `gh api` census |
+
+🟢 **The last five rows are the only numbers in this addendum I measured myself, and they are
+the ones to put in a proposal.**
+
+---
+
+## Citability & gaps — pass 83 addendum (2026-12-09): legal deposit & web/broadcast archiving
+
+### 🔴 NOT CITABLE — do not inherit any of the following as established fact
+
+- **`G83-1` Chile's 30-day / 2-copy / FTP mechanism** comes from Biblioteca Nacional guidance
+  read **in a search summary**, not from the statute and not from the BN site directly.
+  **Verify with the Biblioteca Nacional before building `Pattern 237`.** It is the load-bearing
+  assumption of the LATAM section.
+- **`G83-2` Belgium's 2026 digital legal deposit** is reported as taking effect "once the
+  decree is published". **I did not confirm whether the decree has been published.** Do not
+  tell a Belgian client the duty is live.
+- **`G83-3` The US 2023 Federal Register proposal ("Access to Electronic Works") status is
+  UNVERIFIED** — I do not know whether it was finalised. The *demand-based* exemption for
+  online-only works is well attested on `copyright.gov/cad`; the 2023 update is not.
+- **`G83-4` Brazil and Argentina: digital scope NOT ESTABLISHED.** The 1993/2004/2010
+  Brazilian dates and Argentina's 1933 IP law come from one ABINIA comparative study whose own
+  table the source describes as confusing. **Nothing here supports telling a Brazilian or
+  Argentine client they owe a digital deposit.**
+- **`G83-5` I DEPLOYED NOTHING.** No pipeline in `Pattern 237`–`242` was executed. In
+  particular `warc-gpt`'s reported weaknesses (noisy chunking, hallucination, inefficiency)
+  come from a third-party evaluation I read in summary, and **`netarchivesuite`,
+  `ukwa/w3act`, `dpaviser-qa-tool` and `npld-player` were never run.** The claim that `w3act`
+  is "the nearest thing to legal-deposit workflow software" rests on its description, its
+  licence file and its org, **not on reading its source or running it** — that is this pass's
+  cheapest open item and the first thing the next pass should close.
+- **`G83-6` NOT CONSULTED:** **Canada** (Library and Archives Canada), **South Korea**
+  (searched and not found — the absence is a property of this environment, not of Korea),
+  **India, China, Singapore, New Zealand, Taiwan**, and in LATAM **Mexico, Colombia, Peru,
+  Uruguay**.
+- **`G83-7` Sub-Saharan Africa: ONE datum, UNVERIFIED.** `ndakotsu2003/LegalDepositApp`
+  ("NLN Legal Deposit Application", GPL-3.0, 0★) **appears** to be a National Library of
+  Nigeria application. **I did not verify the institutional link.** It is this KB's first
+  sub-Saharan datum in seven passes and it is one repository, not coverage. **Middle East: NOT
+  MEASURED on this plane.**
+- **`G83-8` No primary legal text was opened.** **Every** regulatory fact in all four regional
+  sections above is secondary — the UK 2003 Act and 2013 Regulations, the Code du patrimoine
+  articles, NDL Article 25-4, the Australian Copyright Act 1968, 17 U.S.C. mandatory deposit,
+  and the Chilean deposit law. The cause is `healthcare` T95's measured **DNS** frontier, not
+  lack of effort. 🟢 **`www.apache.org`, `github.com`, `raw.githubusercontent.com` resolve and
+  serve — which is exactly why the licence metrology in this pass is first-party and the
+  regulatory citation is not.**
+- **`G83-9` Market figures:** all six houses in the addendum above are paid commercial reports
+  read in search summaries, with no methodology visible. The `184` INA channels and the dated
+  instruments come from institutional pages, also read in summary.
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment
+
+1. **The licence facts**, read byte-for-byte from `raw.githubusercontent.com` with
+   `%{http_code}` as the guard: every byte/word/line count and `sha256ns` value in
+   `repos/foundations.md` and `repos/trending.md`, including **`apache.org`'s authoritative
+   11,358 B / 1,581 w / 202 l / `ddacef491153`**, `heritrix3`'s **523-byte notice-not-a-licence**,
+   `inaFaceAnalyzer`'s **verbatim MIT behind a NOASSERTION badge**, and the **two rows that
+   settle the fleet's column argument** (`dpaviser-qa-tool` bytes-equal/content-different;
+   `w3act` vs `openwayback` bytes-different/content-equal).
+2. **The GitHub census**: all stars, forks, SPDX values, `pushed_at` and `created_at` in this
+   pass, from `gh api -X GET search/repositories`.
+3. **The vocabulary counts**: `warc` 6,230 · `"web archiving"` 1,567 · `"legal deposit"` 17 ·
+   `"mandatory deposit"` 0 · `"e-legal deposit"` 0, and the **8-genuine-of-17** read-through
+   with its three contaminating industries.
+4. **The org census**: 797 public repositories across nine institutions, `kb-dk` at **310**.
+5. **Existence**: 37 slugs resolved under `git ls-remote ... HEAD`; `ukwa/ukwa-services`
+   returned **0 refs**, matching the negative control, while the positive control resolved.

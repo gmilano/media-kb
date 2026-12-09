@@ -8161,3 +8161,134 @@ creative *imagery* rather than copy.
 ⇒ The agent layer is not merely thin. It is **thin, 2026-vintage, ≤1★ across the board, and pointed at the
 wrong jurisdictions.** The star ceiling of the entire jurisdiction-specific agent tier on this plane is
 **1★** (`garam918/AI_AdChecker`).
+
+## Pass 89 (2026-12-09) — the age-assurance plane: **the only actively-maintained, permissively-licensed, well-starred code on this plane is code that DEFEATS the duty — circumvention outstars compliance 13.4 : 1**
+
+> **Scope, stated first because it is easy to confuse with an earlier pass.** This is **age assurance** — proving
+> *the user's* age. It is **not** pass 28's age-rating / classification plane, which classifies *the content*.
+> Different duty, different duty-holder, different artefact. Pass 28 found an empty agent layer for a legal
+> reason (attribution of judgment); this plane's agent layer is **full, and pointed the other way**.
+>
+> Every row below: existence by `git ls-remote` (with a negative control), stars/forks/licence/push by
+> `gh api -X GET search/repositories` with `repo:` qualifiers (18 slugs in one call), and the licence read
+> **byte-for-byte** from `raw.githubusercontent.com` over 8 path variants with `%{http_code}` as the guard.
+> Star counts are point-in-time **2026-12-09**, not carried forward.
+
+### 🥇🥇🥇 Tier C — the circumvention tier: what the open-source community actually built here
+
+| Repo | ★ | Forks | Licence (API) | Licence (bytes, measured) | Last push | What it is |
+|---|---|---|---|---|---|---|
+| [zerodytrash/Simple-YouTube-Age-Restriction-Bypass](https://github.com/zerodytrash/Simple-YouTube-Age-Restriction-Bypass) | 2467 | 127 | MIT | MIT, 1,068 B / 168 w / 21 l, `md5raw c7e031412ff1` | 2025-04-11 | Browser extension bypassing YouTube age verification |
+| [xyzeva/k-id-age-verifier](https://github.com/xyzeva/k-id-age-verifier) | 1772 | 59 | NONE | **no file at 8 probed paths** | 2026-09-25 | Spoofs age checks on Discord, Twitch, Kick, Quora |
+| [helloyanis/age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) | 1495 | 52 | MIT (API) | **no file at 8 probed paths — unresolvable, see channel note** | 2026-12-08 | Extension bypassing age verification on some sites |
+| [HaplessIdiot/ageverificationbypass](https://github.com/HaplessIdiot/ageverificationbypass) | 95 | 6 | GPL-2.0 | not byte-read this pass | 2026-04-26 | Age-verification bypass |
+| [pukkandan/yt-dlp-YTAgeGateBypass](https://github.com/pukkandan/yt-dlp-YTAgeGateBypass) | 74 | 1 | MIT | not byte-read this pass | 2025-02-21 | yt-dlp plugin defeating YouTube's age gate |
+| [NyarchLinux/AgeVerification](https://github.com/NyarchLinux/AgeVerification) | 65 | 4 | GPL-3.0 | not byte-read this pass | 2026-08-05 | Age-verification circumvention |
+| [InvoxiPlayGames/bskyUnGeoBlock](https://github.com/InvoxiPlayGames/bskyUnGeoBlock) | 54 | 1 | NONE | not byte-read this pass | 2025-08-23 | Defeats Bluesky geo/age gating |
+| [tinysweetUwU/k-id-age-verification-bypass](https://github.com/tinysweetUwU/k-id-age-verification-bypass) | 41 | 1 | NONE | not byte-read this pass | 2026-11-28 | k-ID age-check bypass |
+| [makotocolors/X-Disable-Age-Assurance](https://github.com/makotocolors/X-Disable-Age-Assurance) | 3 | 0 | GPL-3.0 | not byte-read this pass | 2026-06-26 | Disables X's age-assurance prompt |
+| [Animus-exe/xbypass](https://github.com/Animus-exe/xbypass) | 2 | 1 | MIT | not byte-read this pass | 2026-07-08 | X age-assurance bypass |
+
+**Tier C total: 6,068 ★ across 10 repositories.** Four are MIT, and the most recently pushed of them all
+(`helloyanis`) was touched **yesterday, 2026-12-08**.
+
+### Tier A — the compliance tier: everything built to SATISFY the duty
+
+| Repo | ★ | Forks | Licence (API) | Licence (bytes, measured) | Last push | What it is |
+|---|---|---|---|---|---|---|
+| [eu-digital-identity-wallet/av-app-android-wallet-ui](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui) | 310 | 53 | EUPL-1.2 | **EUPL-1.2, 13,957 B / 2,178 w / 190 l, `md5raw 1550fdfe7f01`, `sha256ns fd5f5f818c25`** | 2026-11-07 | The EU's white-label age-verification app (Android), EUDI-Wallet architecture |
+| [eu-digital-identity-wallet/av-doc-technical-specification](https://github.com/eu-digital-identity-wallet/av-doc-technical-specification) | 99 | 8 | NOASSERTION | **CC-BY-4.0 by 227 B / 26 w / 3 l reference notice, `md5raw 3b5d79de820f`** | 2026-09-02 | The normative spec of the European Age Verification Solution |
+| [eu-digital-identity-wallet/av-app-ios-wallet-ui](https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui) | 20 | 4 | EUPL-1.2 | not byte-read this pass | 2026-10-15 | Same app, iOS |
+| [BetterAgeVerify/BetterAgeVerify](https://github.com/BetterAgeVerify/BetterAgeVerify) | 18 | 4 | NOASSERTION | **"No More Data! License v1.0", 3,120 B / 444 w / 75 l, `md5raw 7a9ae6a7c7c6`** | 2026-02-03 | Facial age estimation, "privacy-first"; licence is bespoke — read the warning below |
+| [matefs/adult-age-face-check](https://github.com/matefs/adult-age-face-check) | 6 | 0 | NONE | **no file at 8 probed paths** | 2026-05-11 | Self-hosted FastAPI 18+ face check, written for **Brazil's ECA law** |
+| [credona/age-decision-core](https://github.com/credona/age-decision-core) | 1 | 1 | Apache-2.0 | **Apache-2.0 canonical, 11,357 B / 1,581 w / 201 l, `md5raw 86d3f3a95c32`** | 2026-10-03 | Face-based age estimation with probabilistic decisions + confidence scoring |
+| [agecheck/agecheck-agegate](https://github.com/agecheck/agecheck-agegate) | 0 | 0 | Apache-2.0 | **Apache-2.0 canonical via `LICENSE.txt`, 11,357 B, `md5raw 86d3f3a95c32`** | 2026-11-30 | Browser-side age gate for the AgeCheck.me service |
+| [agecheck/agecheck-node](https://github.com/agecheck/agecheck-node) | 0 | 0 | Apache-2.0 | **Apache-2.0 canonical, 11,357 B, `md5raw 86d3f3a95c32`** | 2026-11-30 | Node SDK for AgeCheck.me |
+| [agecheck/agecheck-php](https://github.com/agecheck/agecheck-php) | 0 | 0 | Apache-2.0 | not byte-read this pass (API Apache-2.0) | 2026-11-30 | PHP SDK for AgeCheck.me |
+
+**Tier A total: 454 ★ across 9 repositories.**
+
+> ### 🥇🥇🥇 The arithmetic that defines this plane
+>
+> | | Stars | Repos | Newest push |
+> |---|---|---|---|
+> | **Tier C — defeats the duty** | **6,068** | 10 | **2026-12-08** |
+> | **Tier A — satisfies the duty** | **454** | 9 | 2026-11-30 |
+>
+> **Ratio 13.4 : 1 in favour of circumvention.** Single most-starred bypass (2,467) against the EU's own
+> reference app (310) = **8.0 : 1**; against the EU's own normative specification (99) = **24.9 : 1**.
+> Three of Tier A's nine repositories sit at **0 ★**, and all three are SDKs for **one commercial vendor's**
+> API — the "present but vendor-captured" shape this KB first recorded at pass 15, now at its extreme:
+> captured *and* unstarred.
+
+### ⚠️ Tier A's two licence traps — both measured, both disqualifying for a white-label deliverable
+
+**1. The EU ships the spec and the app under different licences, and only one of them is buildable.**
+The **specification** is CC-BY-4.0 (a 227-byte reference notice — attribute and go). The **app** is
+**EUPL-1.2**, a reciprocal/copyleft licence. ⇒ **Implement the spec; do not embed the app.** A client
+deliverable that links the EU app's code inherits EUPL reciprocity; one that implements
+`av-doc-technical-specification` inherits an attribution line. This is the single most commercially
+decisive fact on the plane and it is invisible from the GitHub badge, which reads `NOASSERTION` on the
+permissive artefact and `EUPL-1.2` on the restrictive one.
+
+**2. `BetterAgeVerify` is not MIT, although its first paragraph is MIT verbatim.**
+3,120 B against a canonical MIT's ~1,070 B = **+2,050 B of added terms**. Measured content:
+
+- §1.1 all facial images, embeddings and derived representations **MUST be deleted within 1 second**;
+- §1.2 no storage, archiving or caching beyond the processing session; §1.3 no resale of biometrics or
+  of the age predictions; §1.4 auditable explicit consent; §1.5 documented, auditable workflows;
+- §2.2 attribution of "BetterAgeVerify / luvaary" **in the user-facing interface where age verification
+  occurs**, in the docs, in source headers, and in public project descriptions;
+- §3.1 breach of §1 is **material breach and immediately terminates all rights granted**.
+
+⇒ The privacy clauses are, in substance, what GDPR and the AI Act would demand anyway — but **§2.2 puts
+the author's brand on the client's screen** and **§3.1 makes the grant revocable**. Same shape enterprise
+pass 46 found on offramp and legal pass 31 found in AGPL §7: the obligation lands on the *deliverable*,
+not the code. **Unusable white-label.** GitHub's `NOASSERTION` was **right**, and for once it is right
+about a file that is *more* restrictive than its opening sentence.
+
+### 🥇🥇 The substrate the law requires is permissive, adequate — and frozen before the law existed
+
+| Repo | ★ | Forks | Licence (bytes, measured) | Last push |
+|---|---|---|---|---|
+| [yu4u/age-gender-estimation](https://github.com/yu4u/age-gender-estimation) | 1521 | 499 | MIT, 1,070 B / 169 w / 21 l, `md5raw 4e1a5f68531a` | **2021-06-29** |
+| [shamangary/SSR-Net](https://github.com/shamangary/SSR-Net) | 602 | 146 | **Apache-2.0 canonical, 11,357 B, `md5raw 86d3f3a95c32`** | **2019-11-22** |
+| [Raschka-research-group/coral-cnn](https://github.com/Raschka-research-group/coral-cnn) | 366 | 64 | MIT, 1,074 B / 169 w / **20 l**, `md5raw 0c8b7b848d82` | **2021-05-05** |
+| [sajjjadayobi/FaceLib](https://github.com/sajjjadayobi/FaceLib) | 333 | 53 | MIT, 1,069 B / 169 w / 21 l, `md5raw 8c8164421b98` | **2024-06-12** |
+| [yu4u/age-estimation-pytorch](https://github.com/yu4u/age-estimation-pytorch) | 324 | 86 | MIT via `LICENSE.md`, 1,070 B / 169 w / 21 l, `md5raw 0ac5e6d42502` | **2024-07-25** |
+
+**3,146 ★, five repositories, 100 % permissive (4 × MIT + 1 × Apache-2.0) — and the newest commit in the
+whole tier is 2024-07-25.** Against that single date:
+
+| Duty | In force | Lag after the substrate's last commit |
+|---|---|---|
+| UK OSA children's duties ("highly effective age assurance") | July 2025 | ~12 months |
+| Australia under-16 minimum age | 2025-12-10 | ~16.5 months |
+| Texas SB 2420 (app-store age signals) | 2026-01-01 | ~17 months |
+| Brazil ECA Digital (Lei 15.211/2025) | 2026-03-17 | ~20 months |
+
+⇒ ***!!! **EVERY age-assurance duty on Earth POST-DATES THE LAST COMMIT TO EVERY PERMISSIVE AGE-ESTIMATION
+MODEL THAT COULD SATISFY IT.** The substrate is not missing and it is not copyleft — it is **frozen, and it
+froze before the obligation existed.** This is a new failure shape for this KB: 88 previous passes found
+substrate that was strong-and-current, or absent, or copyleft. Here it is permissive, well-starred, and
+abandoned 1–7 years before anyone needed it.*** !!!
+
+⚠️ **And every one of the five is face-based**, which on this plane means biometric processing — GDPR Art. 9
+and AI Act friction in exactly the region (EMEA) that publishes the reference implementation. The EU's own
+app avoids the model entirely: it proves age from a credential, not from a face.
+
+### 🔴 The gap, and it is the product: nobody has built the EVIDENCE layer
+
+**Zero repositories in this census produce an auditable age-assurance record.** Not one offers a
+per-check provenance log, a retention-policy attestation, or a regulator-facing export. Measured against
+what regulators have actually done:
+
+- the **only financial penalty on Earth** under an age-assurance law — TikTok, **A$364,000**, Australia —
+  was for **failing to give the regulator documents**, not for letting under-16s keep accounts;
+- Brazil's ANPD opens **inspection** from **January 2027**, ~7 weeks from this pass;
+- the UK standard is "**highly effective**" age assurance, which is a standard of *demonstrability*.
+
+⇒ The buyer is not buying a gate. **The buyer is buying the file it hands an inspector** — healthcare c28's
+`T99` shape, independently reproduced in a second industry: extraction + analysis + report, recurring and
+defensible, which is service margin rather than a licence. **And on this plane the open-source supply of
+that artefact is exactly zero.**

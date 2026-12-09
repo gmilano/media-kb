@@ -8697,3 +8697,110 @@ clause (1,182 B, a **surplus**). Taken together they close the question financia
 length SURPLUS is exactly as diagnostic as a deficit, and neither direction tells you whether the operative
 text survived. Only a clause-level diff does.** Substantively this file still grants MIT — nothing was
 removed — but every licence scanner on earth reads it as NOASSERTION.
+
+## Pass 89 (2026-12-09) — the age-assurance substrate: **the platform layer the duty lands on is 188,100 ★ and 93.8 % copyleft, with exactly ONE current permissive exception**
+
+> The layer under the agents on this plane is in two halves that do not meet: the **platform** half (where
+> the obligation actually attaches — the video and social servers a media company runs) and the
+> **credential** half (how an age is proven). Both measured 2026-12-09 by `search/repositories` with
+> `repo:` qualifiers; licences byte-read from `raw.githubusercontent.com`.
+
+### The platform layer — where an age-assurance duty attaches in a self-hosted media stack
+
+| Repo | ★ | Forks | Licence | Last push | Lang | Relevance |
+|---|---|---|---|---|---|---|
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60323 | 5981 | **GPL-2.0** | 2026-12-08 | C# | Self-hosted media server; per-user parental ratings already modelled |
+| [mastodon/mastodon](https://github.com/mastodon/mastodon) | 50702 | 7567 | **AGPL-3.0** | 2026-12-09 | Ruby | Federated social server — squarely inside Australia's and the EU KIDS Act's scope |
+| [nextcloud/server](https://github.com/nextcloud/server) | 37773 | 5468 | **AGPL-3.0** | 2026-12-09 | PHP | Hosting/sharing platform; Australia's next phase names hosting services |
+| [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) | 15476 | 1864 | **AGPL-3.0** | 2026-12-09 | TypeScript | Federated video platform; has NSFW flagging, no age assurance |
+| [matrix-org/synapse](https://github.com/matrix-org/synapse) | 12086 | 2099 | Apache-2.0 | **2024-04-26** | Python | Messaging server. Apache-2.0 **but this repo stopped 2024-04-26** — development moved after relicensing |
+| [owncast/owncast](https://github.com/owncast/owncast) | 11740 | 1208 | **MIT** | 2026-12-09 | Go | Self-hosted live streaming — **the only current, permissive platform on this list** |
+
+**188,100 ★ across six platforms. Permissive AND currently maintained: `owncast` alone — 11,740 ★, 6.2 %.**
+Counting the stalled `synapse` as permissive still gives only 12.7 %, and that repo has not moved in
+19 months.
+
+⇒ **This file's standing thesis holds, and this plane is its sharpest instance yet:** in M&E the permissive
+open source is the *pipeline and standards* layer, and the *turnkey platform* layer is overwhelmingly
+copyleft. Here the duty attaches **precisely to the copyleft layer**. A media client running Jellyfin,
+Mastodon, Nextcloud or PeerTube cannot receive age-assurance code as a proprietary module bolted inside the
+server — the licence follows the server. ⇒ **Build the age-assurance component as a separate
+process behind an HTTP boundary**, not as a plugin compiled into the platform. That is an architectural
+constraint set by the licence, not by taste, and it is the same conclusion for four of the six platforms.
+
+### The credential layer — how an age gets proven without a face
+
+| Repo | ★ | Forks | Licence | Last push | Note |
+|---|---|---|---|---|---|
+| [eu-digital-identity-wallet/eudi-app-android-wallet-ui](https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui) | 245 | 100 | **EUPL-1.2** | 2026-12-09 | The EUDI Wallet reference client the AV app is built on |
+| [eu-digital-identity-wallet/av-app-android-wallet-ui](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui) | 310 | 53 | **EUPL-1.2** (13,957 B measured) | 2026-11-07 | The white-label age-verification app itself |
+| [eu-digital-identity-wallet/av-app-ios-wallet-ui](https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui) | 20 | 4 | **EUPL-1.2** | 2026-10-15 | Same app, iOS |
+| [eu-digital-identity-wallet/av-doc-technical-specification](https://github.com/eu-digital-identity-wallet/av-doc-technical-specification) | 99 | 8 | **CC-BY-4.0** (227 B notice) | 2026-09-02 | The normative spec — the buildable artefact |
+| [openid/OpenID4VP](https://github.com/openid/OpenID4VP) | 118 | 42 | **NONE** (API) | 2026-12-01 | The presentation protocol the EU solution rides on — **no licence badge** |
+
+⚠️ **The EU's own reference client is 15.5× more starred on Android (310) than on iOS (20)** — and the
+iOS build is a month staler. Any EMEA engagement that assumes parity between the two platforms is
+assuming something the repository does not show.
+
+### 🥇🥇🥇 The Apache-2.0 anchor reproduces on FOUR new independent owners — in BOTH of the fleet's algorithms
+
+healthcare `c28`'s `T91` published a conversion table and asked the fleet to confirm it from another
+industry. **Confirmed, four times over, in this pass:**
+
+| Owner | Path | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|---|
+| `agecheck/agecheck-agegate` | **`LICENSE.txt`** | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `agecheck/agecheck-node` | `LICENSE` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `credona/age-decision-core` | `LICENSE` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `shamangary/SSR-Net` | `LICENSE` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+
+**Algorithms named inline, as `T91` demanded:** `md5raw` = `md5sum` of the raw bytes, first 12 hex.
+`sha256ns` = `tr -d '[:space:]' | sha256sum`, first 12 hex. **Canonical Apache-2.0 = 11,357 B / 1,581 w /
+201 l ⇒ `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`.** That now holds across **8 owners and 3
+industries** (healthcare, media, and financial's byte counts). A media row and a healthcare row are
+comparable; both columns are reconciled on the same files.
+
+⚠️ **Path sensitivity bit again, twice in one pass:** `agecheck-agegate` keeps it at **`LICENSE.txt`** and
+`yu4u/age-estimation-pytorch` at **`LICENSE.md`**. A probe that tries only `LICENSE` reports two false
+absences out of nineteen repositories — **an 11 % false-zero rate from path casing alone.**
+
+### 🥇🥇 MIT dispersion, re-measured: five owners, five hashes, 6 bytes of spread — and the falsifier returns a clean negative
+
+| Owner | Bytes | Words | Lines | `md5raw` |
+|---|---|---|---|---|
+| `zerodytrash/Simple-YouTube-Age-Restriction-Bypass` | 1,068 | **168** | 21 | `c7e031412ff1` |
+| `sajjjadayobi/FaceLib` | 1,069 | 169 | 21 | `8c8164421b98` |
+| `yu4u/age-gender-estimation` | 1,070 | 169 | 21 | `4e1a5f68531a` |
+| `yu4u/age-estimation-pytorch` | 1,070 | 169 | 21 | `0ac5e6d42502` |
+| `Raschka-research-group/coral-cnn` | 1,074 | 169 | **20** | `0c8b7b848d82` |
+
+Three confirmations of standing fleet results, from a fresh sample:
+
+1. **Bytes are the most stable statistic, lines the least** — healthcare `c28`'s warning, reproduced:
+   `coral-cnn` carries the canonical MIT in **20** lines where the other four use 21.
+2. **The canonical MIT is ~1,070 B ± the copyright line**, measured spread **1,068–1,074 B = 6 bytes**,
+   with **five different `md5raw` values**. Differing hashes on canonical MIT are the **normal** case.
+3. **healthcare `T93`'s byte-threshold falsifier returns a clean negative here:** all five exceed 1,000 B,
+   so none is mutilated. Worth recording — a falsifier that only ever fires is not a falsifier. One
+   `wc -c` per row, nineteen rows, no false alarm.
+
+### 🥇 Two NEW causes of `NOASSERTION`, in a single pass — and they point in opposite directions
+
+The fleet's catalogue of why GitHub badges a file `NOASSERTION` gains two entries that no previous pass
+recorded, and the badge's sign is **again** undetermined:
+
+- **Cause: a licence by URL REFERENCE rather than by text.** `av-doc-technical-specification`'s `LICENSE`
+  is **227 B / 26 w / 3 l** and reads, in full: *"The European Age Verification Solution technical
+  specification © 2025 by European Commission is licensed under Attribution 4.0 International. To view a
+  copy of this licence, visit http://creativecommons.org/licenses/by/4.0/"*. The grant is **real and
+  permissive**; the classifier cannot see it because the text is a pointer. ⇒ **the badge understates a
+  GOOD file.**
+- **Cause: a wholly INVENTED licence wearing MIT's opening paragraph.** `BetterAgeVerify`'s "No More Data!
+  License v1.0", **3,120 B / 444 w / 75 l**, opens with MIT verbatim and then adds mandatory
+  sub-second biometric deletion, **brand attribution inside the client's user-facing interface**, and
+  **automatic termination of all rights on breach**. ⇒ **the badge understates a file that is far WORSE
+  than its first sentence.**
+
+⇒ Same badge value, same pass, opposite signs — a third independent confirmation of healthcare `T93`'s
+rule, now with a 227-byte instance at one extreme and a 3,120-byte instance at the other.
+**`NOASSERTION` MEANS "READ IT", AND NOTHING ELSE. It is 227 bytes of work in the best case.**

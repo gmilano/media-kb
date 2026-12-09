@@ -9,6 +9,67 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 89: the age-assurance plane — **the first ADVERSARIAL agent layer in 89 passes: circumvention outstars compliance 13.4 : 1, and the permissive substrate the law requires froze 12–20 months before any of the laws existed**
+
+**What is new this week on this plane.** The most recently pushed artefact on the whole plane is
+[`helloyanis/age-verification-bypass`](https://github.com/helloyanis/age-verification-bypass) — **1,495 ★,
+touched 2026-12-08, yesterday** — and it exists to defeat the duty. Against it, the compliance side's newest
+movement is three **0 ★** vendor SDKs ([`agecheck/agecheck-agegate`](https://github.com/agecheck/agecheck-agegate),
+`-node`, `-php`, all Apache-2.0 verified at 11,357 B) pushed 2026-11-30, and the EU's own reference app
+([`av-app-android-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui), 310 ★,
+EUPL-1.2) on 2026-11-07.
+
+**The census, measured 2026-12-09.**
+
+| Tier | Stars | Repos | Newest push | Licences |
+|---|---|---|---|---|
+| **C — defeats the duty** | **6,068** | 10 | **2026-12-08** | 4 × MIT, 2 × GPL, 4 × none |
+| **A — satisfies the duty** | **454** | 9 | 2026-11-30 | 4 × Apache-2.0, 2 × EUPL-1.2, 1 × CC-BY-4.0, 1 × bespoke, 1 × none |
+| **Substrate — age estimation** | 3,146 | 5 | **2024-07-25** | 4 × MIT, 1 × Apache-2.0 |
+
+- **13.4 : 1** in favour of circumvention. Most-starred bypass (2,467) vs the EU's reference app (310) =
+  **8.0 : 1**; vs the EU's normative spec (99) = **24.9 : 1**.
+- **Three of Tier A's nine repos sit at 0 ★ and all three are SDKs for one commercial vendor** — pass 15's
+  "vendor-captured" shape at its extreme: captured *and* unstarred.
+- 🥇🥇🥇 **This KB has recorded empty agent layers (pass 5, pass 28), vendor-captured ones (pass 15) and
+  unlicensed ones (pass 69). It has never recorded an ADVERSARIAL one** — better starred, permissively
+  licensed, and the only half that is maintained.
+
+**🥇🥇 The substrate is a fossil, and that is a new failure shape for this KB.** The permissive
+age-estimation tier — [`yu4u/age-gender-estimation`](https://github.com/yu4u/age-gender-estimation) 1,521 ★
+MIT, [`shamangary/SSR-Net`](https://github.com/shamangary/SSR-Net) 602 ★ Apache-2.0,
+[`Raschka-research-group/coral-cnn`](https://github.com/Raschka-research-group/coral-cnn) 366 ★ MIT,
+[`sajjjadayobi/FaceLib`](https://github.com/sajjjadayobi/FaceLib) 333 ★ MIT,
+[`yu4u/age-estimation-pytorch`](https://github.com/yu4u/age-estimation-pytorch) 324 ★ MIT — has its **newest
+commit on 2024-07-25**, two of five untouched since 2019 and 2021. UK OSA duties arrived ~12 months later,
+Australia ~16.5, Texas ~17, Brazil ~20. ⇒ **Every age-assurance duty on Earth post-dates the last commit to
+every permissive model that could satisfy it.** Not absent, not copyleft, not immature — **abandoned before
+anyone needed it.** And all five are face-based, i.e. biometric, in the very region that publishes the
+credential-based alternative.
+
+**🔴 The absence that is the product: 0 of 19 repositories produce an auditable record.** No per-check
+provenance log, no retention attestation, no regulator-facing export, and **no age-signal receiver** for the
+North American model where the bracket arrives from the app store. Meanwhile the **only financial penalty on
+Earth** under an age-assurance law — **TikTok, A$364,000, Australia** — was for **failing to provide
+documents to the regulator**, not for under-16 accounts; Brazil's ANPD opens inspection **January 2027**; and
+the UK standard, "highly effective", is a standard of demonstrability. ⇒ **The buyer is buying the file it
+hands an inspector.** healthcare `c28`'s `T99` reproduced in a second industry, from a penalty notice instead
+of a procurement notice.
+
+**⚠️ Two licence traps that disqualify the obvious picks, both measured by bytes.** (1) The EU splits its
+licensing: the **spec is CC-BY-4.0** (a 227 B reference notice — buildable) and the **app is EUPL-1.2**
+(13,957 B — reciprocal). **Implement the spec; never link the app.** The GitHub badge reads `NOASSERTION` on
+the permissive artefact and `EUPL-1.2` on the restrictive one, so the badge is actively misleading here.
+(2) [`BetterAgeVerify`](https://github.com/BetterAgeVerify/BetterAgeVerify) (18 ★), the plane's only
+self-described privacy-first open model, ships **"No More Data! License v1.0", 3,120 B** — MIT's grant
+paragraph verbatim, then sub-second biometric deletion, **brand attribution inside the client's user-facing
+interface (§2.2)** and **automatic termination of all rights on breach (§3.1)**. Unusable white-label.
+
+**Scope note, because it is easy to confuse.** This is age **assurance** — proving *the user's* age. Pass 28
+covered age **rating** and content classification — classifying *the content*. Different duty, different
+duty-holder, different artefact; pass 28's empty agent layer had a legal cause, and this plane's full one is
+pointed the other way.
+
 ## 2026-12-09 — pass 88: the product-category ad-eligibility plane — **eleven measured zeros, and the duty's own acronym turns out to belong to Ansys: `HFSS` returns 964 repositories and every one of the top eight is an electromagnetic-field simulator**
 
 **What is new this week on this plane.** Ten of the sixteen jurisdiction-or-policy ad-compliance checkers on

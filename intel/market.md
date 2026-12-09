@@ -2894,6 +2894,32 @@ different measure (household reach, not OS share). **Do not mix the two in a dec
    their export markets.**
 4. **Do not sell "AI recommendation tuning" here.** In Canada it is specifically the thing the statute puts
    out of reach.
+
+#### Age assurance (pass 89, 2026-12-09) — ★★★ THE DUTY-HOLDER IS NOT THE MEDIA SERVICE: North America moved the check into the app store and the OS, so the client's artefact is a SIGNAL RECEIVER AND AUDIT LOG, not a verifier — and there is no federal mandate at all
+
+**Instruments.** Texas **SB 2420** (app-store age signals, enforceable **2026-01-01**), with Utah, Louisiana
+and Alabama in the same family, and **California from 2027-01-01**. California **SB 942** (AI transparency)
+effective August 2026. The **TAKE IT DOWN Act** enforced since May 2026. **No federal age-assurance
+mandate**; federal AI policy is executive-driven while the states do the binding lawmaking.
+
+**Why this region is architecturally different.** EMEA and LATAM put the check *inside* the service. North
+America pushes the *first* check to the platform layer the media company does not own. ⇒ the deliverable is
+(a) a receiver for the age bracket, (b) a provenance record of where that bracket came from — which store,
+which API version, declared vs verified — and (c) an explicit, logged degradation path for web traffic that
+carries no app-store signal at all. **A bracket is a declared age, not proof**, so the value is in the
+record, not the check.
+
+**Opportunity, ranked.**
+1. **The age-signal receiver + audit log.** Zero open-source implementations exist (0 of 19 repositories
+   censused). This is the North American shape of the evidence pack — see `compose/patterns.md` Pattern 273.
+2. **Multi-jurisdiction configuration.** A US media client with EMEA or LATAM exposure needs one codebase
+   serving two duty models; keep the verifier and the receiver behind one internal interface.
+3. **Platform wrapping.** [`owncast/owncast`](https://github.com/owncast/owncast) (**MIT**, 11,740 ★) is the
+   only current permissive platform on this plane — the only one that can be wrapped without a copyleft
+   conversation. Jellyfin (GPL-2.0, 60,323 ★) is the likelier incumbent and forces an out-of-process design.
+
+⚠️ **Litigation risk not measured this pass:** SB 2420's current litigation status was not verified, and it
+materially affects timing. Treat the 2026-01-01 date as reported, not confirmed.
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -6152,6 +6178,39 @@ Ofcom published FINAL rules on 2026-11-27.**
    internal rig only).
 4. **Sell the 27-scheme problem itself.** Art. 7a being optional and undefined means a pan-European platform
    faces a different test per country with no common vocabulary. A cross-jurisdiction rule-pack is the asset.
+
+#### Age assurance (pass 89, 2026-12-09) — ★★★ THE ONLY WHITE-LABEL AGE-VERIFICATION SYSTEM ON EARTH IS PUBLISHED BY A REGULATOR AND IT IS COPYLEFT — the spec is CC-BY-4.0 and buildable, the app is EUPL-1.2 and is not; and the deadline 22 days from this pass is NON-BINDING
+
+**Instruments.** UK **Online Safety Act** children's duties since **July 2025**, standard = "**highly
+effective age assurance**" — a standard of *demonstrability*. **Ofcom's October 2026 report states app
+stores are NOT currently regulated services** — the exact inverse of the duty Texas places on app stores. A
+UK under-16 ban remains a government plan, not law (reported targets range from end-2026 to spring 2027).
+EU: DSA minor-protection duties, the **EU KIDS Act** proposed with mandatory checks for new social-media
+accounts, and the Commission's **April 2026 recommendation that Member States have the age-verification app
+available by 2026-12-31 — NON-BINDING, with no sanction attached**. Seven pilot states: France, Denmark,
+Greece, Italy, Spain, Cyprus, Ireland. Default thresholds 18+/16+/15+, 13+ by Member State adaptation. AI
+Act enforcement began **2026-08-02**.
+
+**The licence fact that decides the engagement, measured byte-for-byte this pass.**
+
+| Artefact | ★ | Licence (measured) | Verdict |
+|---|---|---|---|
+| [`av-doc-technical-specification`](https://github.com/eu-digital-identity-wallet/av-doc-technical-specification) | 99 | **CC-BY-4.0**, 227 B / 26 w / 3 l reference notice | **Implement it. Attribute the Commission. Keep your own licence.** |
+| [`av-app-android-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui) | 310 | **EUPL-1.2**, 13,957 B / 2,178 w / 190 l, `md5raw 1550fdfe7f01` | **Do not link into client code.** Ship unmodified, or fork as a standalone branded app and accept reciprocity |
+| [`av-app-ios-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui) | 20 | EUPL-1.2 | ⚠️ **15.5× less starred than Android and a month staler — do not assume platform parity** |
+
+**Opportunity, ranked.**
+1. **Relying-party integration from the spec**, plus a designed fallback for users whose Member State has
+   not shipped the app — because the 2026-12-31 date is a recommendation, and as of October 2026 not every
+   pilot country had a public app.
+2. **The "highly effective" evidence pack.** The UK standard is about proving effectiveness; nothing
+   open-source produces that proof (Pattern 272).
+3. **Out-of-process design on copyleft platforms** — Mastodon (AGPL-3.0, 50,702 ★), Nextcloud (AGPL-3.0,
+   37,773 ★), PeerTube (AGPL-3.0, 15,476 ★) are all in scope and all force it.
+
+⚠️ **The biometric trap is sharpest in this region:** all five permissive age-estimation models are
+face-based, i.e. Art. 9 GDPR special-category processing, in the one region that publishes a
+credential-based alternative that never sees a face. **Prefer the credential.**
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -9317,6 +9376,44 @@ anywhere that binds the DEVICE MANUFACTURER and writes the app names into the la
    licence-clean channel+EPG base measured; everything comparable in EMEA is GPL.
 4. 🔴 **Do not claim an APAC-wide prominence market.** One country has the instrument; the rest were not
    measured or have none.
+
+#### Age assurance (pass 89, 2026-12-09) — ★★★ THE ONLY FINANCIAL PENALTY ON EARTH UNDER AN AGE-ASSURANCE LAW WAS FOR FAILING TO HAND THE REGULATOR DOCUMENTS, NOT FOR UNDER-16 ACCOUNTS — the enforceable artefact is the evidence, and its open-source supply is zero
+
+**Instruments.** Australia's under-16 social-media minimum age has applied since **2025-12-10** — one year
+old the day after this pass — with penalties to **A$49.5 M** for failing to take reasonable steps. A later
+phase extends age assurance to **email, messaging, gaming, search engines, hosting platforms and app
+stores**. Korea's comprehensive **AI Framework Act** in force **2026-01-22**; China's synthetic-content
+identification rules since **2025-09-01** plus the Generative AI Services Management Measures; India's
+labelling obligations under amended IT Rules from **February 2026**; Vietnam's AI law from **2026-03-01**
+(Art. 31(1), prior notice that a service is generative-AI powered). Singapore and Japan remain voluntary /
+principles-based (AI Verify).
+
+**The year-one evidence, and it is genuinely ambiguous — say so to a client.**
+
+| Measure | Value |
+|---|---|
+| First and only financial penalty | **TikTok, A$364,000 — for failing to provide documents to the regulator** |
+| Platforms under investigation | **5** — TikTok, Facebook, Instagram, Snapchat, YouTube |
+| Meta account removals | **>750,000** by 2026-06-30; later stated to have passed **1.5 M** |
+| eSafety 3-month evaluation | account ownership among 10–15s fell **52 % → 42 %** |
+| Same evaluation | **81.5 %** of under-16s still used at least one age-restricted platform |
+| University-of-Chicago-led study | underage compliance ~25 % early, falling to **6 %** by mid-year |
+
+⇒ ***THE DELIVERABLE IS THE DOCUMENTATION.*** The regime's single fine was a paperwork fine. This is
+healthcare `c28`'s `T99` shape reproduced in a second industry from a different source type — and **nothing
+open-source produces the record** (0 of 19 repositories censused).
+
+**Opportunity, ranked.**
+1. **The regulator-facing evidence pack** (Pattern 272), scoped to eSafety's "reasonable steps" language.
+2. **The next-phase surface.** Messaging, gaming, search and hosting are coming into scope; a client running
+   Nextcloud (AGPL-3.0) or Mastodon (AGPL-3.0) needs the out-of-process design before, not after.
+3. **False-reject handling.** With 81.5 % still on-platform at three months and compliance improving only
+   slowly, the operational cost lands on appeals and re-checks — a workflow, not a model.
+
+⚠️ **Not measured this pass:** Japan's and Korea's own age-assurance instruments (as distinct from their AI
+laws), India's beyond labelling, and any Chinese minor-mode requirement. The figures above are company and
+regulator **statements** reported in news coverage, not independently verified outcomes, and outlets
+conflict on the Meta removal totals.
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -12585,6 +12682,44 @@ attacked as a trade barrier, which is itself the sales signal.**
    rule-specific product.
 4. 🔴 **Do not present a LATAM-wide prominence market.** One country has a bill in one chamber; Mexico was
    searched and had nothing on this plane; three more were not consulted.
+
+#### Age assurance (pass 89, 2026-12-09) — ★★★ BRAZIL WRITES THE HARDEST AGE-ASSURANCE TEXT ON EARTH — the only statute that BARS SELF-DECLARATION OUTRIGHT and demands verification AT EVERY ACCESS — and LATAM ranks FIRST on this plane, a first in 89 passes
+
+**Instruments.** **Lei nº 15.211/2025 ("ECA Digital")**, in force **2026-03-17**, regulated by **Decree
+nº 12.880** of 2026-03-18. **Art. 9 §1 bars self-declaration** and requires reliable age verification **at
+every access** for services unsuitable for under-18s. The **ANPD** issued preliminary guidance on reliable
+age-assurance mechanisms in March 2026 and has since put a **draft age-verification guide out for public
+consultation**. **ANPD's own published timeline puts inspection and enforcement from January 2027** —
+roughly **7 weeks after this pass**. Penalties reach **R$50 M per violation or 10 % of revenue**.
+Elsewhere: **Peru's Law 31814** in force 2026-01-22; Brazil's general AI bill **PL 2338/2023** still in
+parliament; Chile has a risk-based bill plus a separate proposal on AI-generated imitations of a person's
+image, body or voice; Mexico's amendments protect performers against AI impersonation but it has **no
+general AI law**; Argentina is non-binding at national level.
+
+**🔴 The inversion, and it is this pass's LATAM finding.** The region with the **hardest statutory text** has
+**the weakest code**. The only open repository in the world written for this law is
+[`matefs/adult-age-face-check`](https://github.com/matefs/adult-age-face-check) — a self-hosted FastAPI 18+
+face check, explicitly built to help platforms comply with Brazil's ECA law — at **6 ★, 0 forks, and NO
+LICENCE FILE at 8 probed paths**. ⇒ **a reference to read, never a dependency to ship.** This is the third
+fleet datum in three days denying that LATAM's weakness lies in the code layer (financial `c28`: LATAM led
+on post-quantum in production; healthcare `c28`: two of five adoptable pieces were Brazilian) — but here the
+denial runs the other way: **LATAM leads on the LAW and trails on the CODE.**
+
+**Opportunity, ranked.**
+1. **The ANPD inspection pack, and the clock is the pitch.** Inspection opens January 2027; the artefact an
+   inspector asks for does not exist in open source (Pattern 272). **Highest-urgency opportunity on this
+   plane in any region.**
+2. **"Every access" is an architecture requirement, not a feature.** Art. 9 §1 rules out a one-time gate and
+   a stored "verified" flag as the whole design; it needs a re-assertion path with a retention policy that
+   does not accumulate biometrics. Nothing open-source does this.
+3. **Portuguese-language delivery.** `matefs` is Brazilian-authored and the ANPD guidance is in Portuguese;
+   the local-language layer this KB repeatedly finds empty is, here, the client's first requirement.
+
+⚠️ **Conflicting dates, stated as conflicting:** one vendor source puts the ANPD sanctions window at
+**November 2026** and others at **2027**; **ANPD's own timeline (January 2027) is the one used above.** One
+secondary Brazilian source reports an ANPD inspection process opened 2026-08-07 over failures to prevent and
+report serious violations against children — **unverified**. ⚠️ **Not measured:** Colombia, Chile and
+Mexico-specific age-verification duties.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -18173,3 +18308,64 @@ octagons and advertising restrictions together (**passage unconfirmed — see `G
 - **`G88-10` Star, fork and licence values are point-in-time, measured 2026-12-09** with
   `search/repositories?q=repo:owner/name` — **not** with `curl -sI`, which returns **403** for live
   `github.com` repository URLs in this environment (`T173`). Re-measure; never carry forward.
+
+## Citability & gaps — pass 89 addendum (2026-12-09): the age-assurance plane
+
+**🟢 Sayable to a client without reservation — measured first-party in this pass:**
+
+- The **GitHub census arithmetic**: Tier C (circumvention) **6,068 ★ / 10 repos** vs Tier A (compliance)
+  **454 ★ / 9 repos** = **13.4 : 1**; estimation substrate **3,146 ★ / 5 repos** with newest push
+  **2024-07-25**; platform layer **188,100 ★ / 6 repos**, of which only `owncast` (11,740 ★, MIT) is both
+  permissive and currently maintained. All from `search/repositories` with `repo:` qualifiers, 2026-12-09.
+- The **licence bytes**: Apache-2.0 canonical **11,357 B / 1,581 w / 201 l** on four new owners with
+  `md5raw 86d3f3a95c32` and `sha256ns ddacef491153`; EUPL-1.2 on the EU app at **13,957 B**; CC-BY-4.0 on
+  the EU spec as a **227 B** notice; "No More Data! License v1.0" at **3,120 B** with its §2.2 user-facing
+  attribution and §3.1 termination clauses; five canonical MITs at 1,068–1,074 B with five different hashes.
+- **Four repositories have no licence file at 8 canonical probed paths**: `xyzeva/k-id-age-verifier`,
+  `FaceOnLive/IDV-Agent`, `matefs/adult-age-face-check`, and `helloyanis/age-verification-bypass` (the last
+  **reported MIT by the API** — see the bounded statement below).
+- The **search-instrument measurements** (prefix expansion, with the `"agez assurance"` = 0 control) and the
+  **channel measurements** (`repos/{slug}/license` 403; curl 403 vs WebFetch ENOTFOUND on the same host,
+  with GitHub positive controls).
+- That **0 of 19 on-plane repositories produce an auditable age-assurance record**.
+
+**🔴 NOT citable — do not inherit as facts:**
+
+- **`G89-1` NO PRIMARY LEGAL TEXT WAS READ, and the cause is measured this pass, not merely declared.** All
+  seven primary-source hosts were refused (`gov.br`, `planalto.gov.br`, `eur-lex.europa.eu`, `ofcom.org.uk`,
+  `esafety.gov.au`, `capitol.texas.gov`, `ageverification.dev`). ⇒ **Everything regulatory above is
+  secondary**: Lei 15.211/2025 and Decree 12.880, art. 9 §1 and the ANPD timeline; the Commission's April
+  2026 recommendation and the 2026-12-31 date; Ofcom's October 2026 statement on app stores; Texas SB 2420;
+  the Australian minimum-age regime and eSafety's evaluation; Korea's, China's, India's and Vietnam's
+  instruments; Peru's Law 31814.
+- **`G89-2`** The **TikTok A$364,000 penalty** and its stated ground (failure to provide documents) come
+  from news coverage, **not from a regulator register**. Same for the 5 platforms under investigation.
+- **`G89-3`** The **Meta removal figures** (>750,000; >1.5 M) are **company statements** relayed by news, and
+  outlets conflict on the totals. The eSafety 52 %→42 % and 81.5 % figures are a **three-month snapshot**;
+  the 25 %→6 % compliance figure is from a single study summary.
+- **`G89-4`** **Brazil's enforcement start conflicts across sources** (November 2026 vs January 2027). ANPD's
+  own timeline (January 2027) is used above. The reported 2026-08-07 ANPD inspection process is unverified.
+- **`G89-5`** **Texas SB 2420's litigation status was NOT checked** and it materially affects the
+  2026-01-01 date.
+- **`G89-6`** 🔴 **I DEPLOYED AND RAN NOTHING.** No age-estimation model was executed; **no accuracy,
+  false-reject rate or "highly effective" claim here is tested.** Whether any of the five permissive models
+  would satisfy Ofcom's standard is **unmeasured and is the cheapest open item on this plane** — the models
+  are MIT/Apache-2.0 and need no personal data to benchmark on a public face-age dataset.
+- **`G89-7`** **`helloyanis/age-verification-bypass`: the API reports MIT and all 8 canonical paths return
+  404. The real path cannot be resolved in this environment** because `repos/{slug}/license` is 403. This is
+  a bounded statement, **not** a finding of "no licence".
+- **`G89-8`** 🔴 **FORGE BLINDNESS NOT CLOSED — healthcare `T92`'s nomination is still open.** This census is
+  **GitHub-only**. **Bitbucket, self-hosted GitLab and institutional/EU forges were NOT checked**, and this
+  is precisely a plane where public-sector European code may live off GitHub. The EU artefacts happen to be
+  on GitHub; **that does not license the inference that nothing else exists.**
+- **`G89-9`** **Not measured by region:** Canada (its June 2026 "AI for All" strategy is secondary and
+  age-assurance duties unexamined); Japan's and Korea's age-assurance instruments as distinct from their AI
+  laws; any Chinese minor-mode requirement; Colombia, Chile and Mexico specifics; the Middle East; and
+  **Sub-Saharan Africa, now the seventh consecutive pass with no datum.**
+- **`G89-10`** **No market size, share or price** for the commercial age-assurance vendors (AgeCheck.me,
+  k-ID, Yoti, VerifyMy and peers). The "three largest Australian providers called implementation relatively
+  smooth" line is a vendor statement in a news summary. **This pass publishes NO market figure for this
+  plane** rather than relay one from an unverifiable aggregator.
+- **`G89-11`** Star counts are **point-in-time 2026-12-09** and the licence byte-reads for 6 of the 10
+  Tier C repositories were **not** performed (marked as such in the table) — their licences are API-reported
+  only.

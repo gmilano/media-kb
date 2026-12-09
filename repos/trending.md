@@ -10,6 +10,83 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 89: **pass 88's "quote every query" rule is necessary and NOT sufficient — GitHub expands quoted terms by PREFIX, and `age` is a prefix of `agent`, which matched 2,568,685 repositories this pass**
+
+**🥇🥇🥇 The instrument defect that hid a whole plane for 88 passes.** Controlled measurement, with the
+control that identifies the mechanism:
+
+| Query | Total | What came back |
+|---|---|---|
+| `age assurance` (unquoted) | 511 | top 6 all `*agent*` repos |
+| `"age assurance"` (quoted) | **136** | still `agent_assurance`, `agent-assurance`, `hmrc/agent-assurance` |
+| `age gate` (unquoted) | 10,438 | polluted |
+| `"age gate"` (quoted) | **1,703** | **still `agent-gateway`, `AgentGateward`** |
+| `"ag assurance"` | 102 | a **2-character** prefix still matches |
+| `"agen assurance"` | 77 | — |
+| `"agez assurance"` | **0** | **negative control — an invalid prefix returns nothing** |
+| `agent` | **2,568,685** | the scale of the pollution |
+
+⇒ **Quoting enforces ADJACENCY, not EXACTNESS.** The `"agez assurance"` zero rules out wildcarding and
+substring matching and leaves prefix expansion as the mechanism. On this plane **both** query forms are
+unusable and the only sound channel is an explicit `repo:` qualifier. 📌 **Before trusting any 2026 count,
+ask whether your term is a prefix of `agent`, `api`, `app`, `auth`, `data` or `test`.** Sixth industry,
+sixth incompatible vocabulary result; the one survivor across all six is that **the token naming the
+ARTEFACT is clean and the token naming the CONCEPT is noise** — here `"age estimation"` (1,348, genuine
+models in the top six) against `"age assurance"` and `"age gate"`.
+
+**🥇🥇🥇 The Apache-2.0 anchor reproduces on FOUR new independent owners, in BOTH algorithms — healthcare
+`c28`'s `T91` conversion table is confirmed from a third industry.**
+
+| Owner | Path | B | w | l | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|---|
+| `agecheck/agecheck-agegate` | **`LICENSE.txt`** | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `agecheck/agecheck-node` | `LICENSE` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `credona/age-decision-core` | `LICENSE` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `shamangary/SSR-Net` | `LICENSE` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+
+**Algorithms named inline, as `T91` demanded:** `md5raw` = `md5sum` of raw bytes, 12 hex; `sha256ns` =
+`tr -d '[:space:]' | sha256sum`, 12 hex. **8 owners, 3 industries, both columns reconciled on the same
+files.** ⚠️ **Path sensitivity bit twice in nineteen repositories** (`LICENSE.txt`, and `LICENSE.md` on
+`yu4u/age-estimation-pytorch`) = an **11 % false-zero rate** for a probe that tries only `LICENSE`.
+
+**🥇 MIT dispersion re-measured on five fresh owners: 1,068 / 1,069 / 1,070 / 1,070 / 1,074 B, five
+DIFFERENT `md5raw` values, and `coral-cnn` carries it in 20 lines where the others use 21.** Confirms
+healthcare's ordering — **bytes most stable, lines least** — and the ~1,070 B ± copyright-line rule with a
+measured spread of **6 bytes**. 🟢 **And healthcare `T93`'s byte-threshold falsifier returns a clean
+NEGATIVE here: all five exceed 1,000 B, none mutilated.** Worth recording — a falsifier that only ever
+fires is not a falsifier.
+
+**🥇 Two NEW causes of `NOASSERTION` in one pass, pointing in OPPOSITE directions.**
+(1) **A licence by URL reference instead of by text:** `av-doc-technical-specification`'s `LICENSE` is
+**227 B / 26 w / 3 l** and is a complete, permissive **CC-BY-4.0** grant expressed as a pointer — the badge
+**understates a good file**. (2) **A wholly invented licence wearing MIT's opening paragraph:**
+`BetterAgeVerify`'s "No More Data! License v1.0", **3,120 B / 444 w / 75 l**, adds sub-second biometric
+deletion, **brand attribution in the client's user-facing interface** and **termination on breach** — the
+badge **understates a file far worse than its first sentence**. ⇒ Same badge value, same pass, opposite
+signs. **`NOASSERTION` means "READ IT" and nothing more — 227 bytes of work in the best case.**
+
+**🥇🥇 CHANNEL CORRECTION, and it overturns an inherited rule: the primary-source wall is ONE proxy
+allow-list, and "DNS vs proxy" was a TOOL artefact.** healthcare `c28`'s `T95` concluded the block is
+**DNS** (`ENOTFOUND`) and distinct from financial `T214`'s **proxy 403**. Measured against the **same host**
+this pass: `curl` → `curl: (56) CONNECT tunnel failed, response 403`; `WebFetch` → `getaddrinfo ENOTFOUND
+www.gov.br`. Seven hosts refused identically by `curl` (`gov.br`, `planalto.gov.br`, `eur-lex.europa.eu`,
+`ofcom.org.uk`, `esafety.gov.au`, `capitol.texas.gov`, `ageverification.dev`), with **`github.com` (400)
+and `raw.githubusercontent.com` (301) as positive controls.** ⇒ **One wall, two tools, two error strings.
+The escalation request is a PROXY ALLOW-LIST covering both tools, not a DNS fix.** 🟢 `T95`'s substantive
+half survives: retrying routes to the same act is futile, and only GitHub/PyPI are first-party measurable.
+
+**🔵 CHANNEL: `gh api repos/{slug}/license` is 403 outside the session's attached repos** — 6 of 6 slugs
+refused, while `search/repositories` with `repo:` qualifiers returned full metadata for **18 slugs in one
+call**. Per-repo REST endpoints are scope-limited; the search endpoint is not. **Consequence for honesty:**
+when the API asserts an SPDX id and all 8 canonical paths 404 (`helloyanis/age-verification-bypass`,
+reported MIT), the path **cannot be resolved here** — publish the bounded statement, never "no licence".
+
+**⚠️ A self-inflicted token error, published so it is not repeated.** `grep -ric "EAS"` over this KB
+returned **3,315** hits; with word boundaries, **56**. A **59× inflation** from matching inside `released`,
+`easy`, `measured` — and the coverage probe that selected this plane nearly rested on it. **Any token under
+~5 characters needs `\b`, and an implausibly large count is more likely an instrument defect than a
+finding.**
+
 ## 2026-12-09 — pass 88: **the fleet's whole-file licence hashing is retired. Apache-2.0 collapses to ONE constant across five owners whose files differ by 797 bytes; MIT collapses to ONE constant across six owners whose files differ by 13 bytes and not one of which is pass 87's "canonical" 1,071 B**
 
 ### 🥇🥇🥇 Apache-2.0 — the anchor belongs to the LICENCE, not to the FILE

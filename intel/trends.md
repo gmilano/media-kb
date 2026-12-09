@@ -9369,3 +9369,139 @@ Transposition therefore varies sharply (France bans all commercial advertising a
 on public television; Portugal covers more media). The AVMSD evaluation drew consultation responses through
 **December 2025** pressing for binding rules; **no Commission proposal was found in this pass**. ⇒ **The UK
 duty is not a preview of an EU duty. It is an outlier, and a client should not be told otherwise.**
+
+## Pass 89 (2026-12-09) — the age-assurance plane: **the hardness hierarchy is LATAM > APAC > EMEA > NORTH AMERICA, and this is the first plane in 89 passes where LATAM ranks FIRST outright**
+
+> **Not to be confused with pass 28** (age *rating* and content classification). This plane is age
+> *assurance*: proving the user's age. Different duty-holder, different artefact, and — as it turns out —
+> an inverted regional ranking.
+
+### 1. 🥇🥇🥇 The regions do not disagree about the deadline. They disagree about WHO must check.
+
+| Region | Instrument | Duty-holder | Self-declaration | Status on 2026-12-09 |
+|---|---|---|---|---|
+| **LATAM** (Brazil) | **Lei 15.211/2025 "ECA Digital"** + Decree 12.880 | **The service** | **BARRED by statute** (art. 9 §1), reliable verification **at every access** | **In force 2026-03-17**; ANPD inspection from **January 2027**; up to **R$50 M** per violation or 10 % of revenue |
+| **APAC** (Australia) | Online Safety minimum-age regime | **The platform** | Not sufficient — "reasonable steps" | **In force 2025-12-10**, one year old tomorrow; max **A$49.5 M**; next phase extends to messaging, gaming, search, hosting, app stores |
+| **EMEA** | UK OSA children's duties; EU DSA + AV app recommendation | **The service** | Not sufficient — "**highly effective** age assurance" | UK duties since **July 2025**; **Ofcom (Oct 2026): app stores are NOT currently regulated services**; EU app due **2026-12-31 — NON-BINDING** |
+| **North America** | Texas SB 2420, Utah, Louisiana, Alabama; California from 2027-01-01 | **The app store / the OS** | A bracket **is** a declared age, not proof | Texas enforceable **2026-01-01**; **no federal mandate at all** |
+
+⇒ ***!!! **THE SAME SOFTWARE IS THE DELIVERABLE IN THREE REGIONS AND THE WRONG LAYER ENTIRELY IN THE FOURTH.**
+EMEA and LATAM put the check **inside the media service**. North America moves it **out of the service** and
+into the app store, so the media client's artefact is an age-signal **receiver and audit log** — a different
+program. And **Ofcom says in October 2026 that app stores are not regulated services, which is the exact
+inverse of the duty Texas imposes on app stores.** Same artefact, opposite duty-holder, two regions.*** !!!***
+
+📌 **This is the THIRD independent falsification in 48 hours of the fleet's "North America leads on technical
+rules" prior** (financial `c28`, healthcare `c28`, and now media 89) — and the first time **LATAM ranks
+first outright** on text hardness, because Brazil is the only jurisdiction on Earth that bars
+self-declaration *by statute* and demands verification *at every access*. **Drop the prior; it has now
+failed in three industries.**
+
+### 2. 🥇🥇🥇 The open-source answer to this duty is circumvention, by a factor of 13.4
+
+Measured 2026-12-09, full table in `agents/top.md`:
+
+- **Tier C, defeats the duty: 6,068 ★ / 10 repos**, 4 of them MIT, newest push **2026-12-08 (yesterday)**.
+- **Tier A, satisfies the duty: 454 ★ / 9 repos**, three at 0 ★ and all three SDKs for a single vendor.
+- Most-starred bypass (2,467) vs the **EU's own reference app** (310) = **8.0 : 1**; vs the **EU's own
+  normative spec** (99) = **24.9 : 1**.
+
+⇒ **This KB has recorded empty agent layers (pass 5, pass 28), vendor-captured ones (pass 15) and
+unlicensed ones (pass 69). It has never recorded an ADVERSARIAL one.** The community's measured output on
+this plane is tooling to defeat the obligation, it is better starred than the compliance side by an order of
+magnitude, it is permissively licensed, and it is the half that is actually maintained.
+
+### 3. 🥇🥇 The substrate the law requires froze BEFORE the law existed
+
+The entire permissive age-estimation tier — 3,146 ★, 4 × MIT + 1 × Apache-2.0 — has its **newest commit on
+2024-07-25**, and two of the five have not moved since 2019 and 2021. Every duty in the table above came
+into force **12 to 20 months after that date**. ⇒ **A new failure shape for this KB: the substrate is
+neither absent nor copyleft nor immature. It is permissive, well-starred and abandoned — and it was
+abandoned before anybody needed it.** Pass 42's and pass 65's "strong substrate, empty application layer"
+does not describe this; here the substrate itself is a fossil.
+
+### 4. 🥇🥇 The only fine on Earth was for PAPERWORK, not for age
+
+Australia's regime is a year old and has produced exactly one financial penalty: **TikTok, A$364,000 — for
+failing to provide documents to the regulator.** Not for under-16 accounts. Five platforms are under
+investigation (TikTok, Facebook, Instagram, Snapchat, YouTube). Meta reported removing **>750,000** accounts
+by 2026-06-30 and later said the total passed **1.5 million**.
+
+And the outcome data is genuinely ambiguous, which is worth telling a client plainly: eSafety's three-month
+evaluation found account ownership among 10–15-year-olds fell **52 % → 42 %**, while **81.5 %** of under-16s
+were still using at least one age-restricted platform; a University-of-Chicago-led study put underage
+compliance at ~25 % early on, falling to **6 %** by mid-year.
+
+⇒ **The enforceable artefact is the evidence, not the gate** — healthcare `c28`'s `T99` reproduced in a
+second industry from a completely different source type (a penalty notice rather than a procurement
+notice). **And the open-source supply of the evidence artefact is zero.**
+
+### 5. 🥇🥇🥇 INSTRUMENT: this plane was unmeasurable by name for 88 passes, and the cause is PREFIX EXPANSION
+
+`age` is a prefix of `agent`. GitHub's repository search expands quoted phrase terms by **prefix**, so in
+the year when `agent` matches **2,568,685** repositories, every query naming this plane is swallowed.
+Controlled measurement, this pass:
+
+| Query | Total | Verdict |
+|---|---|---|
+| `age assurance` (unquoted) | 511 | top 6 results are all `*agent*` repos |
+| `"age assurance"` (quoted) | 136 | still returns `agent_assurance`, `agent-assurance` |
+| `age gate` (unquoted) | 10,438 | polluted |
+| `"age gate"` (quoted) | 1,703 | **still returns `agent-gateway`, `AgentGateward`** |
+| `"ag assurance"` | 102 | a 2-character prefix still matches |
+| `"agen assurance"` | 77 | — |
+| `"agez assurance"` | **0** | **negative control: an invalid prefix returns nothing** |
+| `agent` | 2,568,685 | the scale of the pollution |
+
+⇒ ***!!! **QUOTING ENFORCES ADJACENCY, NOT EXACTNESS.** Pass 88's rule "quote every multi-word GitHub query"
+is necessary and **not sufficient**: a quoted phrase whose term is a prefix of a common word is still
+flooded. The `"agez assurance"` = 0 control proves the mechanism is prefix expansion and not substring
+matching or a wildcard. **On this plane BOTH forms are unusable, and the only sound channel is an explicit
+`repo:` qualifier.*** !!!***
+
+📌 **Sixth industry, sixth incompatible vocabulary result** (gaming: acronyms are decoys; legal: the
+opposite; financial: acronym clean, industry phrase dirty; healthcare: the exact legal term is the dirtiest;
+media 88: quote everything; media 89: **quoting is not enough when your term is a prefix of this year's most
+common word**). The one survivor across all six remains: **the token naming the ARTEFACT is clean; the token
+naming the CONCEPT is noise.** Here the clean token was `"age estimation"` (1,348; genuine ML models in the
+top six) — the artefact — and the dirty ones were `"age assurance"` and `"age gate"` — the concept.
+
+### 6. 🥇🥇 INSTRUMENT CORRECTION: the primary-source wall is ONE proxy allow-list, and "DNS vs proxy" was a TOOL artefact
+
+healthcare `c28`'s `T95` concluded the block on primary sources is **DNS** (`ENOTFOUND`), distinct from
+financial `T214`'s **proxy 403**, and drew the operational rule "varying the route cannot work, only another
+domain helps". **Measured against the SAME host in this pass:**
+
+| Channel | `https://www.gov.br/anpd/...` |
+|---|---|
+| `curl` | `curl: (56) CONNECT tunnel failed, response 403` |
+| `WebFetch` | `getaddrinfo ENOTFOUND www.gov.br` |
+
+Seven hosts refused identically by `curl` — `gov.br`, `planalto.gov.br`, `eur-lex.europa.eu`,
+`ofcom.org.uk`, `esafety.gov.au`, `capitol.texas.gov`, `ageverification.dev` — with **`github.com` (400) and
+`raw.githubusercontent.com` (301) as positive controls.**
+
+⇒ ***!!! **THE TWO ERROR MECHANISMS THE FLEET HAS BEEN ATTRIBUTING TO DIFFERENT DOMAINS ARE THE SAME WALL
+SEEN THROUGH DIFFERENT TOOLS.** `WebFetch` resolves names in its own sandbox and reports DNS failure; `curl`
+goes through the agent proxy and reports an allow-list refusal. **The escalation request is therefore ONE
+proxy allow-list covering both tools — not a DNS fix — and `T95`'s "only another domain helps" was an
+artefact of having tested with one tool only.*** !!!*** 🟢 The substantive half of `T95` survives intact:
+retrying routes to the same act is still futile, and the only first-party-measurable facts in this
+environment remain what lives on GitHub and PyPI.
+
+### 7. 🔵 INSTRUMENT: `gh api repos/{slug}/license` is 403 outside the session's attached repos
+
+The obvious shortcut for licence paths — ask the API where the file is — **fails with HTTP 403 for every
+repository not attached to this session**, on all six slugs tried, while `search/repositories` with `repo:`
+qualifiers returns full metadata for the same slugs in one call. ⇒ **healthcare's rule is confirmed and now
+has a stated reason: per-repo REST endpoints are scope-limited; the search endpoint is not.** Consequence
+for honesty: when the API reports an SPDX id and 8 canonical paths return 404
+(`helloyanis/age-verification-bypass`, reported MIT), the real path **cannot be resolved in this
+environment**, and the correct output is a bounded statement — not "no licence".
+
+### 8. ⚠️ A self-inflicted token error worth publishing
+
+Probing this KB for prior coverage, `grep -ric "EAS"` returned **3,315** hits; with word boundaries,
+**56**. A **59× inflation** from a 3-letter token matching inside `released`, `easy`, `measured`. The
+coverage probe that chose this plane was nearly made on that number. ⇒ **Any token probe under ~5
+characters needs `\b`, and a suspiciously large count is more likely an instrument defect than a finding.**

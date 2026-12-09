@@ -4634,3 +4634,55 @@ own clean-room module — which is also the only piece a client will want to own
 - **Platform / marketplace (APAC):** Korea's and Singapore's duties attach to **time windows** and
   **beverage grade** respectively; Revive's daypart model or a scheduling layer is the fit, and
   `SE0831/yakkihou-checker` (MIT) is the only existing open starting point for Japanese ad-copy screening.
+
+## Pass 89 (2026-12-09) — age-assurance platforms: **the only white-label age-verification system in the world is published by a regulator, and it is copyleft**
+
+> Real, running systems to start from and add an agentic layer on top — the M&E equivalent of Odoo for ERP
+> or OpenMRS for healthcare. All verified 2026-12-09 (existence, stars, licence byte-read where needed).
+
+### Real running systems you can customise, verified 2026-12-09
+
+| Platform | Repo | ★ | Licence | What it gives you on this plane | Customisation posture |
+|---|---|---|---|---|---|
+| **EU Age Verification App** | [eu-digital-identity-wallet/av-app-android-wallet-ui](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui) | 310 | **EUPL-1.2** | A complete, government-blessed white-label age-proof app: 18+/16+/15+ thresholds, EUDI-Wallet architecture, zero-knowledge-style attribute release | **Fork and brand it — but EUPL reciprocity follows the fork.** Deploy as a distinct app, not as library code inside a client product |
+| **EU AV technical specification** | [eu-digital-identity-wallet/av-doc-technical-specification](https://github.com/eu-digital-identity-wallet/av-doc-technical-specification) | 99 | **CC-BY-4.0** | The normative spec: issuance, presentation, relying-party integration | **The buildable artefact. Implement from the spec in any licence you like, attribute the Commission.** |
+| **Jellyfin** | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60323 | GPL-2.0 | A media server with per-user **parental rating** limits and user policy already modelled — the closest existing hook for an age gate in an M&E stack | Extend over its REST API / plugin boundary; keep new code out of the GPL tree |
+| **PeerTube** | [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) | 15476 | AGPL-3.0 | Federated video with NSFW flagging and a real plugin system | Plugin API is the integration point; AGPL makes an in-tree module a disclosure event |
+| **Owncast** | [owncast/owncast](https://github.com/owncast/owncast) | 11740 | **MIT** | Self-hosted live streaming with webhooks and an admin API — **the one permissive, currently-maintained platform on this plane** | **Start here for anything proprietary.** MIT, Go, pushed 2026-12-09 |
+| **Mastodon** | [mastodon/mastodon](https://github.com/mastodon/mastodon) | 50702 | AGPL-3.0 | A federated social server inside Australia's minimum-age scope and the proposed EU KIDS Act's scope | Out-of-process service + API; do not vendor code in |
+| **AgeCheck SDKs** | [agecheck/agecheck-agegate](https://github.com/agecheck/agecheck-agegate) | 0 | **Apache-2.0** (11,357 B verified) | A working browser-side age gate and server SDKs (Node, PHP) | **Apache-2.0 and genuinely permissive — but they only speak to one commercial vendor's API.** Useful as a reference client, not as an independent system |
+
+### 🔴 The category that does not exist — and it is the product
+
+Searched and **not found**, as a measured absence rather than silence: **there is no open-source
+age-assurance EVIDENCE system.** Nothing in the census of 19 on-plane repositories provides:
+
+- a **per-check provenance record** (method used, threshold applied, confidence, timestamp, outcome) that
+  survives the check without retaining the biometric;
+- a **retention attestation** — machine-checkable proof that images were destroyed inside the window a
+  licence or a regulator requires (Brazil's ANPD, `BetterAgeVerify`'s own §1.1 one-second rule);
+- a **regulator-facing export** — the pack Ofcom, eSafety or the ANPD actually asks for;
+- an **age-signal receiver** for the North American model, where the bracket arrives from the app store
+  or OS and the media service's job is to consume, log and defend it.
+
+That last one matters commercially: **North America's duty-holder is not the media service.** Texas
+SB 2420 and its siblings push the first check to the app store and the OS, so the media company's artefact
+is a *receiver and a log*, not a verifier. **No open repository implements that receiver.**
+
+### What a vertical build looks like, concretely
+
+- **EMEA engagement:** implement `av-doc-technical-specification` (CC-BY-4.0) as a relying-party
+  integration; run the EU app unmodified as the user-side credential; put the evidence layer — which does
+  not exist yet — in your own repository. **Deadline pressure is real: the Commission's April 2026
+  recommendation asks Member States to have the app available by 2026-12-31, 22 days after this pass,
+  and it is NON-BINDING**, so the honest client message is "your users may not have the app yet; design
+  for a fallback".
+- **LATAM engagement (Brazil):** ECA Digital bars self-declaration outright and wants verification at
+  every access, with ANPD inspection from January 2027. The only open code written for this law is
+  `matefs/adult-age-face-check` — **6 ★ and no licence file at 8 probed paths**, so it is a reference to
+  read, not a dependency to ship. Build the evidence pack first; it is what the inspection asks for.
+- **APAC engagement (Australia):** the next phase extends age assurance to messaging, gaming, search and
+  hosting. If the client runs Nextcloud or Mastodon, the licence forces an out-of-process design.
+  **Budget the documentation deliverable explicitly** — the only fine levied so far was for documents.
+- **North America engagement:** build the **age-signal receiver and its audit log**; do not build a
+  verifier. Owncast (MIT) is the only platform here you can wrap without a copyleft conversation.

@@ -13737,3 +13737,147 @@ B=$(wc -c < LICENSE)
 
 📌 **The leaf that matters commercially is #4.** A noncommercial or source-available licence badged
 `NOASSERTION` is the one defect in this tree that will be discovered by a client's counsel rather than by you.
+
+## Pattern 271 — Age assurance on a copyleft media platform: out-of-process, spec-implemented, evidence-first (pass 89, 2026-12-09)
+
+**Problem.** A media client must prove users' ages, and the platform the duty attaches to is GPL-2.0 or
+AGPL-3.0 (Jellyfin 60,323 ★ GPL-2.0; Mastodon 50,702 ★ AGPL-3.0; PeerTube 15,476 ★ AGPL-3.0; Nextcloud
+37,773 ★ AGPL-3.0). An in-tree module converts the deliverable into a disclosure event.
+
+**Recipe.**
+1. **Credential, not biometrics.** Implement [`eu-digital-identity-wallet/av-doc-technical-specification`](https://github.com/eu-digital-identity-wallet/av-doc-technical-specification)
+   — **CC-BY-4.0**, 227 B reference notice, verified this pass — as a relying-party integration. Attribute
+   the Commission; keep your own licence.
+2. **Do NOT vendor the app.** [`av-app-android-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui)
+   is **EUPL-1.2** (13,957 B / 2,178 w / 190 l, `md5raw 1550fdfe7f01`). Ship it to users unmodified, or fork
+   it as a *standalone branded app* and accept reciprocity on that fork. Never link it into client code.
+3. **Cross the process boundary.** Run the age-assurance service as its own HTTP process and integrate
+   through the platform's existing API/plugin seam: Jellyfin's REST + user-policy/parental-rating model,
+   PeerTube's plugin API, Mastodon out-of-process only. Keep new source outside the copyleft tree.
+4. **Permissive fallback.** Where the platform choice is still open, [`owncast/owncast`](https://github.com/owncast/owncast)
+   (**MIT**, 11,740 ★, pushed 2026-12-09) is the only current permissive platform on this plane.
+5. **Evidence layer is yours to write** — see Pattern 272. Nothing open-source supplies it.
+
+**Why this wiring.** The licence constraint is identical for four of the six platforms measured, so the
+out-of-process design is forced by law, not preference. And the EU's split licensing means the *spec* is the
+asset and the *app* is the liability — the inverse of what the GitHub badges suggest.
+
+## Pattern 272 — The age-assurance evidence pack: build the artefact the regulator actually fines you for (pass 89, 2026-12-09)
+
+**Problem.** The only financial penalty on Earth under an age-assurance law — **TikTok, A$364,000,
+Australia** — was for **failing to provide documents to the regulator**, not for under-16 accounts. Brazil's
+ANPD opens inspection **January 2027**. The UK standard, "highly effective age assurance", is a standard of
+*demonstrability*. **Zero of the 19 repositories censused on this plane produce an auditable record.**
+
+**Recipe — the four components, none of which exist in open source today.**
+1. **Per-check provenance record.** Method (credential / estimation / app-store signal), threshold applied
+   (18+/16+/15+), confidence, timestamp, outcome, policy version — and **no biometric retained**.
+2. **Retention attestation.** Machine-checkable proof that images and embeddings were destroyed inside the
+   required window. Note that [`BetterAgeVerify`](https://github.com/BetterAgeVerify/BetterAgeVerify)'s own
+   licence §1.1 sets that window at **one second**, so "deleted on shutdown" fails its own terms.
+3. **Regulator-facing export.** One command, one pack: coverage statistics, method mix, failure modes,
+   appeals/false-reject handling, retention proof. Per jurisdiction, because the questions differ.
+4. **Appeal path.** A false reject on an age gate locks a paying adult out of the product; the record must
+   show the route back in.
+
+**Why it sells.** Recurring, defensible before an inspector, and it is service margin rather than a
+licence — healthcare `c28`'s `T99` shape, now measured in media from a penalty notice instead of a
+procurement notice. **Build it once, sell it per jurisdiction.**
+
+## Pattern 273 — The North American variant: a receiver and a log, not a verifier (pass 89, 2026-12-09)
+
+**Problem.** In North America the duty-holder is **not the media service**. Texas SB 2420 (enforceable
+2026-01-01), plus Utah, Louisiana and Alabama, and California from 2027-01-01, push the first check to the
+**app store and the OS**. There is **no federal mandate**. A team that builds a verifier here has built the
+wrong program; a team that trusts the bracket has built an undefendable one, because **a bracket is a
+declared age, not proof**.
+
+**Recipe.**
+1. **Consume the signal.** Receive the age bracket from the app-store / OS API at install or first run.
+2. **Record its provenance, not just its value** — which store, which API version, declared vs verified,
+   when, and what you did as a result. This is the defensible part.
+3. **Degrade explicitly.** Web traffic arrives with no app-store signal at all; define and log that path
+   rather than leaving it implicit.
+4. **Keep the EMEA/LATAM verifier behind the same internal interface** (Pattern 271) so one codebase serves
+   both duty models and the regional difference is configuration.
+5. **Platform note.** Wrapping `owncast` (MIT) is the only option here without a copyleft conversation.
+
+**Why.** It makes the regional divergence a config switch instead of two products — and the divergence is
+real and documented: Ofcom said in **October 2026** that app stores are **not** currently regulated
+services, the exact inverse of the duty Texas places on app stores.
+
+## Pattern 274 — Quoting is not enough: searching a plane whose name is a prefix of "agent" (pass 89, 2026-12-09)
+
+**Problem.** Pass 88 established "quote every multi-word GitHub query". **Necessary, not sufficient.**
+GitHub expands quoted phrase terms by **prefix**, and `age` is a prefix of `agent`, which matched
+**2,568,685** repositories in this pass.
+
+**Measured, with the control that proves the mechanism.**
+
+| Query | Total |
+|---|---|
+| `age assurance` | 511 |
+| `"age assurance"` | 136 (still returns `agent_assurance`, `agent-assurance`) |
+| `"age gate"` | 1,703 (**still returns `agent-gateway`**) |
+| `"ag assurance"` | 102 |
+| `"agen assurance"` | 77 |
+| `"agez assurance"` | **0 — negative control** |
+
+**Recipe.**
+1. **Run the negative control first.** Append a junk suffix to your term (`"<term>zzz"`). A non-zero result
+   means the channel is wildcarding; **zero means prefix expansion is the only inflation mechanism** and
+   your real counts are still inflated by every common word your term prefixes.
+2. **Ask whether your term is a prefix of a high-frequency token.** In 2026, check `agent`, `api`, `app`,
+   `auth`, `data`, `test` before trusting any count.
+3. **When it is, abandon free-text entirely** and enumerate candidates from another channel (web search,
+   topic pages, org listings), then verify each with an explicit `repo:` qualifier — which ORs many slugs
+   in one call and is not scope-limited.
+4. **Prefer the token that names the ARTEFACT** over the one that names the concept: `"age estimation"`
+   (1,348, genuine models in the top six) was clean where `"age assurance"` and `"age gate"` were not.
+
+## Pattern 275 — Verify a licence when the API will not tell you the path (pass 89, 2026-12-09)
+
+**Problem.** `gh api repos/{slug}/license` returns the exact path — and it **403s for every repository not
+attached to this session** (6 of 6 tried). So path discovery is unavailable and guessing is mandatory.
+In nineteen repositories this pass, **two kept the licence off the default path** (`LICENSE.txt`,
+`LICENSE.md`): an **11 % false-zero rate from casing and extension alone**.
+
+**Recipe.**
+1. Probe **8 variants** against `raw.githubusercontent.com/<slug>/HEAD/<path>`:
+   `LICENSE LICENSE.md LICENSE.txt license.txt LICENCE COPYING COPYING.txt LICENSE-MIT`.
+2. **Guard on `%{http_code}`, never on an empty body** — a 404 body is not empty.
+3. Record **bytes / words / lines** plus **both** fleet hashes, naming the algorithm inline:
+   `md5raw` = `md5sum` of raw bytes; `sha256ns` = `tr -d '[:space:]' | sha256sum`. Canonical Apache-2.0 =
+   **11,357 B / 1,581 w / 201 l ⇒ `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`** (confirmed on 4 new
+   owners this pass; 8 owners and 3 industries in total).
+4. Apply the **byte-threshold falsifier**: a file titled "MIT License" under ~1,000 B is mutilated
+   (canonical 1,068–1,074 B measured across five owners, five different hashes, lines 20 **or** 21).
+5. **When the API asserts an SPDX id and all 8 paths 404, say exactly that** — "reported X, no file at 8
+   canonical paths, path unresolvable in this environment" — and **do not publish it as "no licence"**.
+
+## Pattern 276 — Read the licence body before accepting a "privacy-first" open-source model (pass 89, 2026-12-09)
+
+**Problem.** The one repository on this plane that advertises itself as privacy-first open-source AI for
+facial age verification ships a **bespoke licence**, and GitHub badges it `NOASSERTION`.
+[`BetterAgeVerify`](https://github.com/BetterAgeVerify/BetterAgeVerify): **"No More Data! License v1.0",
+3,120 B / 444 w / 75 l** — i.e. **+2,050 B over a canonical MIT**, whose grant paragraph it reproduces
+verbatim before adding terms.
+
+**What the added bytes say, measured.** §1.1 sub-second deletion of all facial images, embeddings and
+derived representations; §1.2 no storage/archive/cache beyond the session; §1.3 no resale of biometrics or
+of age predictions; §1.4 auditable explicit consent; §1.5 documented auditable workflows; **§2.2 attribution
+of the project and author in the user-facing interface where verification occurs**, in docs, in source
+headers and in public descriptions; **§3.1 breach of §1 immediately terminates all rights granted**.
+
+**Recipe.**
+1. **Diff the byte count against the canonical first.** 3,120 vs ~1,070 is a 2.9× surplus — read before
+   adopting. (Length surplus is as diagnostic as deficit; neither tells you *what* changed.)
+2. **Grep for the two clauses that kill a white-label deliverable:** attribution in a *user-facing
+   interface*, and *termination* on breach. Both are present here.
+3. **Decide on the deliverable, not the code.** The privacy obligations are roughly what GDPR and the AI
+   Act demand anyway; **§2.2 puts someone else's brand on the client's screen and §3.1 makes the grant
+   revocable.** ⇒ Reference implementation only. Do not ship.
+4. **Substitute:** [`credona/age-decision-core`](https://github.com/credona/age-decision-core) is genuine
+   **Apache-2.0** (11,357 B verified) for face-based age estimation with confidence scoring — 1 ★, so treat
+   it as a starting point, not a dependency. Better still, **avoid the face**: the EU route proves age from a
+   credential and never processes biometrics.

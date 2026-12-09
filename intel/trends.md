@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -8607,3 +8607,105 @@ Content Review & Approval"**, which *is* this plane. Ad verification is adjacent
 category they sit inside is quoted at **USD 39.3 B / 40.82 B / 68.93 B for 2026** by three firms — a
 **75% spread**, which is the measure of how little any of it should be trusted. **Use the range, never a
 point.**
+
+## Pass 81 (2026-12-09) — the sports-rights, listed-events & live-sports-data plane: **the first plane in this KB where the legal duty is to GIVE THE SIGNAL AWAY, and the first where two independent market houses agree to within 2.3%**
+
+### 1. The obligation runs backwards from every other plane in this KB
+
+On the other 80 planes measured here, the duty is to **add** something to the content: a label, a
+disclosure, a caption, a provenance manifest, a dose report, a cue sheet. On this plane, in three of four
+regions, **the duty is to surrender the signal** — to let someone else broadcast what you paid for:
+
+| Region | Instrument | What the holder must give up |
+| --- | --- | --- |
+| EMEA (EU) | **AVMSD Article 14** — each member state may list "events of major importance for society"; other states' broadcasters must respect lists notified to the Commission. A Council of Europe note reports **21 member states have drawn up lists**. | Exclusivity. An exclusive holder cannot exclude the public from a listed event. |
+| EMEA (UK) | **Media Act 2024**, implemented by Ofcom: the **Listed Events (Coverage) Regulations 2026** were made **2026-07-08**, and a revised **Code comes into force 2027-01-01** (except for rights under contracts entered before that date). FIFA World Cup Finals = **Group A**; Six Nations matches involving home countries = **Group B**, where consent is given automatically if "secondary coverage" minimums (e.g. highlights) are met. Ofcom also **removed listed-events conditions from TV broadcast licences**. | Exclusivity (Group A) or guaranteed secondary coverage (Group B). |
+| APAC (India) | **Sports Broadcasting Signals (Mandatory Sharing with Prasar Bharati) Act, 2007**. The MIB issued a **revised list on 2026-06-11**, superseding a May 2022 order, adding **all official ODIs, T20Is and Tests played by India's men's and women's teams**, ICC Tests involving India, all Davis Cup matches featuring India, and Grand Slam singles finals. | **The live signal itself**, handed to the public broadcaster for free-to-air carriage. |
+| APAC (Australia) | **Anti-siphoning scheme** (Broadcasting Services Act, Sch. 4). A subscription provider **may not acquire** rights to a listed event unless free-to-air has not secured them 12 weeks out, or a national broadcaster holds them. | **The right to buy at all.** |
+| North America | **No listed-events regime exists.** | Nothing. |
+| LATAM | **No listed-events or anti-siphoning regime found in the region.** Brazil's instrument points the other way (§3). | Nothing — by a different route. |
+
+⇒ **The deliverable on this plane is not a compliance label. It is an eligibility determination plus a
+defensible evidence trail** — and `gh api search/repositories` returns **4 repositories** for
+`sports rights management`, with a **0★ maximum**.
+
+### 2. North America has the largest market and the least viewer-protective law — the fleet's third confirmation of this inversion in 48 hours
+
+The US has no listed-events regime. Its one sports-broadcast statute, the **Sports Broadcasting Act of
+1961**, is an **antitrust exemption that protects the seller**: it permits a league to pool and sell its
+member clubs' telecast rights jointly, with a carve-out excluding Friday-night and Saturday telecasts to
+protect college football attendance. Reform pressure exists but has produced nothing binding: the **House
+Judiciary Committee** issued an interim staff report and held a hearing (**2026-06-10**), and the **FANS
+Act**, which would have conditioned the exemption on leagues not blacking out fans, **was never enacted**.
+Whether the exemption even reaches basic cable — let alone streaming — is described in the literature as
+unsettled.
+
+Meanwhile North America is **53.9% of global sports rights value** (SportBusiness; S&P Global MI
+independently says 52%), and **the NFL and NBA alone account for 30% of global value**.
+
+⇒ 📌 **`financial` c28 and `healthcare` c28 each measured the prior "North America leads on technical
+rules" to be false on 2026-12-09. This is the third falsification, in a third industry, inside 48 hours.
+Drop the prior from the fleet.** The correct generalisation: **the US regulates the market's structure, not
+the audience's access; EMEA and APAC regulate access.**
+
+### 3. LATAM is not behind on this plane — it is pointed the other way, and that is a measured decision
+
+I found **no listed-events or anti-siphoning regime anywhere in Latin America**. Brazil's governing
+instrument inverts the direction: **Lei 14.205/2021 ("Lei do Mandante")**, built on **Lei Pelé 9.615/98
+art. 42**, assigns *direito de arena* **exclusively to the home club**, allocates **5% of the revenue to
+the players, reserves included**, and is **not retroactive** to contracts signed before it took effect. That
+is a statute about **concentrating** a broadcast right in one private party, not about prising it open for
+the public.
+
+And the market behaves accordingly: for the 2026 World Cup, **CazéTV — an influencer-founded digital
+platform — held rights to all 104 matches in Brazil**, alongside SBT with a 32-match package; the
+Brasileirão is split across **Amazon Prime Video (five seasons, 2025-2029, with the CBF)** and **YouTube
+(2025-26 to 2027-28)**, non-exclusively.
+
+⇒ **Second consecutive pass where LATAM's position is a deliberate opposite rather than an absence** — pass
+80 measured Brazil as the one jurisdiction on earth that *declined* the AI-labelling duty. 🔵 **Stop reading
+LATAM as "behind" on the regulatory axis. Read it as "pointed the other way", and price accordingly: in
+Brazil the buyer of an eligibility system is the CLUB, not the broadcaster or the regulator.**
+
+### 4. The market figure is the tightest this KB has ever measured, and the reason generalises
+
+| Source | 2026 value | Growth | NA share | Forward view |
+| --- | --- | --- | --- | --- |
+| **SportBusiness** Global Media Report 2026 | **USD 65.82 bn** (record) | ~+15% YoY | 53.9% | **falls to USD 62.2 bn in 2027** |
+| **S&P Global Market Intelligence** (broader definition) | **USD 67.34 bn** | +9.6% | 52% | plateau rather than growth |
+
+**That is a 1.02× spread — 2.3% apart.** Against `healthcare` c28's **2.75×** dispersion, this KB's own
+**3.77×** (pass 21) and **2.66×** (pass 20), and passes 77-80 where the plane was **"not sized at all"**.
+
+⇒ ***The dispersion of a market figure measures how OBSERVABLE the market is, not how good the analysts
+are.*** Sports rights are **contracted, dated, and publicly announced**; dose-monitoring software revenue
+and advertising-clearance spend are **inferred**. 📌 **New fleet rule: before quoting a range, ask whether
+the underlying transactions are published. If they are, expect agreement and quote the number. If they are
+not, quote the direction only.** ⚠️ **Both houses agree the 2026 peak is EVENT-DRIVEN — FIFA World Cup in
+North America plus the Winter Olympics — and that 2027 declines. A 2026 figure quoted into a 2027
+engagement overstates the plane by roughly 5%.**
+
+### 5. The code gradient: 438 → 4 → 0
+
+`search/repositories` `total_count`, 2026-12-09: `sports tracking data` **438**, `player tracking soccer`
+**385**, `sports highlight detection` **24**, `SportsML` **16**, `automatic sports commentary` **10**,
+`sports media rights` **10**, `listed events broadcasting` **5**, `sports rights management` **4**,
+`anti-siphoning` **3**, `blackout restrictions broadcast` **0**.
+
+**Three orders of magnitude inside one plane.** The sensor layer is saturated, the delivery layer is
+MIT-licensed at 62,000 combined stars (`verticals/solutions.md`, pass 81), and the layer the law actually
+addresses has four repositories and a 0★ ceiling. ⇒ **This is the most favourable shape a studio can be
+handed: greenfield in the middle, solid and permissive at both ends.** Contrast pass 79, where the plane
+failed for lack of substrate, and pass 80, where the determination belonged to a private gatekeeper who had
+already shipped the tool.
+
+### 6. The standards layer is where the licence hygiene fails — and it is the body's own repositories
+
+**All three IPTC sports repositories are defective as published**: `iptc/sport-schema` (★38, the
+semantic-web successor to SportsML, pushed 2026-10-01) has **no licence file** at 17 path/case variants;
+`iptc/sportsml-3` has **no licence file** on its default branch (which is **`develop`**); `iptc/sportsml-python`
+is MIT but **last pushed 2019-01-25**. ⇒ **The interchange standard for sports data has no usable open
+reference implementation.** For a newsroom or league that must exchange sports data, the practical
+interchange layer is therefore **`PySport/kloppy` (BSD-3-Clause, ★575)**, a vendor-neutral data model that is
+not a standard, rather than the standard that has no implementation. **That substitution is itself a
+sellable finding.**

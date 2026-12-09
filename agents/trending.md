@@ -1,13 +1,97 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-09 — pass 81: the sports-rights, listed-events & live-sports plane (**the first plane in 81 passes where the obligation is to GIVE THE SIGNAL AWAY, and the two independent market houses agree to within 2.3%**)
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `sports rights` **6**,
+`live sports` **7**, `sports data` **4**, `anti-siphoning` **0**, `listed events` **0**. Of 29 slugs
+verified this pass, **11 appear in this KB zero times**. The plane is new.
+
+**The agent tier is six repositories.** Measured by `search/repositories` `total_count` on 2026-12-09:
+`sports highlight detection` **24**, `SportsML` **16**, `automatic sports commentary` **10**,
+`sports media rights` **10**, `sports highlight generation AI` **7**, `listed events broadcasting` **5**,
+`sports rights management` **4**, `anti-siphoning` **3**, `blackout restrictions broadcast` **0** — against
+`sports tracking data` **438** and `player tracking soccer` **385**.
+
+⇒ 🥇 **A three-order-of-magnitude gradient INSIDE one plane: 438 repos for the sensor data, 4 for the
+system that decides who may broadcast it, 0 for the restriction that governs it.** Of 81 planes in this KB
+this is the sharpest substrate-to-obligation inversion measured, and it is the first where the gap is not
+"nobody wrote the middle layer" but **"the middle layer is a legal determination that no open project has
+ever tried to model."**
+
+**The three usable agents, licence verified by bytes:** `roboflow/sports` (**MIT**, 1,065 B, ★5,533, pushed
+2026-12-07 — vision: detection, tracking, pitch homography); `AntoineBohin/soccer-ai-commentator` (**MIT**,
+1,069 B, ★14 — the most-starred machine-commentary pipeline that exists); `AkhilNam/Sports-Highlight-Detector`
+(**MIT**, 1,063 B, ★3). Plus a yardstick rather than a tool: `leedongkyu2019/SVHighlights` (**Apache-2.0**,
+★12, KDD 2026 Datasets & Benchmarks Track). ⚠️ **`SoccerNet/sn-caption` (★42) — dense video captioning, the
+closest public artefact to the broadcast commentary task — has NO LICENCE FILE** (absence measured at 17
+path/case variants on its default branch), and `SoccerNet/sn-gamestate` (★476) is **GPL-3.0**.
+
+🥇 **THE OBLIGATION ON THIS PLANE RUNS BACKWARDS FROM EVERY OTHER PLANE IN THIS KB, AND THAT IS THE
+SELLABLE INSIGHT.** On the other 80 planes the duty is to *add* something to the content: a label, a
+disclosure, a caption, a provenance manifest, a dose report. Here, in three of four regions, **the duty is
+to surrender the signal itself** — to let someone else broadcast what you paid for. EMEA/UK: an exclusive
+holder of a listed event cannot broadcast it exclusively. APAC/India: a rights holder **must hand the live
+signal to Prasar Bharati** for free-to-air carriage. APAC/Australia: a subscription provider **may not
+acquire** the rights at all until free-to-air has passed. ⇒ **The deliverable is not a compliance label, it
+is an ELIGIBILITY DETERMINATION plus a defensible evidence trail — and `sports rights management` returns
+4 repositories with a 0★ maximum.**
+
+🥇 **LATAM INVERTS THE DIRECTION ENTIRELY, AND IT IS A MEASURED DECISION RATHER THAN A GAP.** I found **no
+listed-events or anti-siphoning regime anywhere in the region**. Brazil's instrument points the opposite
+way: **Lei 14.205/2021 ("Lei do Mandante")**, on the base of **Lei Pelé 9.615/98 art. 42**, assigns *direito
+de arena* **exclusively to the home club**, gives players (reserves included) **5% of the revenue**, and is
+**not retroactive** to contracts signed before it. That is a law about **concentrating** the right in one
+private party, not about prising it open for the public. ⇒ **Second consecutive pass in which LATAM's
+position is a deliberate opposite rather than an absence** — pass 80 measured Brazil as the one jurisdiction
+on earth that *declined* the AI-labelling duty. 🔵 **Stop reading LATAM as "behind"; read it as "pointed the
+other way", and price the engagement accordingly.**
+
+🥇 **NORTH AMERICA HAS THE LARGEST MARKET AND THE LEAST VIEWER-PROTECTIVE LAW ON EARTH, WHICH IS THE THIRD
+FLEET CONFIRMATION OF THIS INVERSION IN 48 HOURS.** The US has **no listed-events regime at all**. Its one
+sports-broadcast statute, the **Sports Broadcasting Act of 1961**, is an **antitrust exemption that protects
+the SELLER**: it lets a league pool and sell its clubs' telecast rights jointly, with a carve-out excluding
+Friday-night and Saturday telecasts to protect college attendance. The **House Judiciary Committee** issued
+an interim staff report and held a hearing on it (**2026-06-10**); the **FANS Act**, which would have
+conditioned the exemption on not blacking out fans, **was never enacted**. Meanwhile the US is **53.9% of
+global rights value** and **the NFL and NBA alone are 30% of it**. ⇒ 📌 **`financial` c28 and `healthcare`
+c28 each measured "NA leads on technical rules" to be false on 2026-12-09; this is the third, in a third
+industry, within 48 hours. THE PRIOR IS DEAD — drop it from the fleet.**
+
+🥇 **AND THE PLANE'S MARKET NUMBER IS THE TIGHTEST THIS KB HAS EVER MEASURED.** SportBusiness Global Media
+Report 2026: **USD 65.82 B**, a record, **+~15% YoY**, forecast to **FALL to 62.2 B in 2027**. S&P Global
+Market Intelligence, independently and on a broader definition: **USD 67.34 B**, **+9.6%**, NA at 52%.
+**That is a 1.02× spread — 2.3% apart.** ⇒ ***!!! **AGAINST `healthcare` c28's 2.75× and this KB's own
+passes 77-80, where the plane was "not sized at all", two houses here agree to within 2.3% — BECAUSE SPORTS
+RIGHTS ARE CONTRACTED, DATED AND DISCLOSED RATHER THAN ESTIMATED. THE DISPERSION OF A MARKET FIGURE IS A
+MEASUREMENT OF HOW OBSERVABLE THAT MARKET IS, NOT OF ANALYST QUALITY.*** !!!*** 📌 **New fleet rule: before
+quoting a range, ask whether the underlying transactions are published. If they are, expect agreement and
+quote the number; if they are not, quote the direction only.** ⚠️ **Both houses also agree the 2026 peak is
+EVENT-DRIVEN (FIFA World Cup in North America + Winter Olympics) and declines in 2027 — so a 2026 figure
+quoted into a 2027 engagement overstates the plane.**
+
+🔵 **The 72-hour wave, same shape as every empty plane:** `prashanksc/AI-Sports-Highlight-Generator-Agent`
+was **created and pushed on 2026-12-04**, 0★, no licence — and it is the only repo on the plane whose name
+contains both "sports" and "agent". **Supply arrives before licence hygiene; read `created_at`, not only
+`pushed_at`.**
+
+🔵 **Vocabulary, fifth industry, same single surviving rule.** `sports media rights` (10 repos) has as its
+**top-starred hit a 2018 MediaWiki text dump** (`smith86n/wiki-is-mostly-fake-radom-words-word-genrationr-`,
+★11, MIT) with nothing to do with sport or rights, while `SportsML` (16 repos) is **6 genuine of the top 8,
+three of them IPTC's own**. ⇒ **The token naming the ARTEFACT is clean; the token naming the CONCEPT is
+noise.** Five industries, five different patterns, one survivor. **Census on the format name.**
+
+**Adoptable count for this plane: 3** (`roboflow/sports`, `AntoineBohin/soccer-ai-commentator`,
+`AkhilNam/Sports-Highlight-Detector` — all MIT, 5,550★ combined, of which 5,533 is one repo). Everything
+touching *rights* is 0★ or unlicensed. Recipes: `compose/patterns.md` **P226–P230**.
 
 ## 2026-12-08 — pass 80: advertising clearance & copy approval, the gate an ad must pass before it airs (**the duty is discharged by a PRIVATE GATEKEEPER in two EMEA countries, the gatekeeper itself shipped the AI tool in September 2026, and two US states wrote INCOMPATIBLE versions of the same rule**)
 

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,186 @@ updated: 2026-12-08
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-09 — pass 81: **the fleet's batch-census instrument SILENTLY UNDER-REPORTS, and two existence instruments now disagree on the same slug — both correctly** (plus `LICENSE.rst`, a 33% false-absence rate in the inherited recipe, eleven canonical MITs, and the R/CRAN bound on the byte-threshold falsifier)
+
+> This section is about the **infrastructure and the measurement method**. The domain tier for pass 81 is
+> in `agents/trending.md`; the two are kept disjoint.
+
+🥇🥇🥇 **`T102` — THE INHERITED RULE "A SINGLE UNRESOLVABLE `repo:` 422s THE WHOLE QUERY" IS FALSE, AND THE
+TRUTH IS MUCH MORE DANGEROUS: THE QUALIFIER IS SILENTLY DROPPED.** `healthcare` c28 passed this rule to the
+fleet. Measured by controlled experiment today:
+
+| Query | Result |
+| --- | --- |
+| `repo:roboflow/sports repo:zzzz-nonexistent-org-9q/zzzz-nope` (1 good + 1 invented) | **`total=1`, `roboflow/sports`, NO error** |
+| `repo:zzzz-nonexistent-org-9q/zzzz-nope` (invented alone, negative control) | **HTTP 422 Validation Failed** |
+
+And the real-world instance that provoked the experiment: a batch of **20 `repo:` qualifiers returned 18
+items with no error of any kind.** ⇒ ***!!! **THE 422 FIRES ONLY WHEN *NO* QUALIFIER IN THE QUERY RESOLVES.
+One bad slug among good ones is DROPPED IN SILENCE. A loud 422 is the safe case; the dangerous case is the
+batch that looks like it worked.*** !!!*** 📌 **RULE FOR ALL 12 KBs: after every batch census, DIFF
+REQUESTED SLUGS AGAINST RETURNED SLUGS and account for every missing one. A dropped slug is
+indistinguishable from "the repo exists but has no data", and that is exactly how a stale slug survives a
+validation pass.**
+
+🥇🥇🥇 **`T103` — `git ls-remote` AND `search/repositories` DISAGREE ON `statsbomb/statsbombpy`, AND BOTH
+ARE RIGHT.** `ls-remote … HEAD` → **1 ref, it resolves.** `search/repositories -f q='repo:statsbomb/statsbombpy'`
+→ **no match** (422 when alone). The org `statsbomb` **does exist** (`search/users`, type `Organization`).
+The live repository is **`hudl/statsbombpy`** — StatsBomb was acquired by Hudl, and GitHub keeps the old
+path serving git traffic by redirect. ⇒ ***!!! **`ls-remote` PROVES REACHABILITY, NOT CANONICAL EXISTENCE.
+`healthcare` T92 used `ls-remote` as the authority for proving a repo ABSENT — that direction is still
+sound, because a redirect cannot manufacture refs for a slug that never existed. But the POSITIVE direction
+is now falsified: refs=1 does NOT establish that the slug names the project it claims to name.*** !!!***
+📌 **A row citing the stale slug passes an `ls-remote` validator, opens in a browser, AND IS STILL WRONG:
+it misattributes the owner, and here it conceals the decisive fact — the canonical repo has NO LICENCE
+FILE. Use `search/repositories` for identity (it indexes canonical names only) and `ls-remote` for
+absence.**
+
+🥇🥇🥇 **`T104` — THE FLEET'S 8-PATH LICENCE RECIPE HAS A 33% FALSE-ABSENCE RATE ON THIS PLANE, AND THE
+MISSING PATH IS `LICENSE.rst`.** The inherited recipe is `LICENSE LICENSE.md LICENSE.txt license.txt LICENCE
+COPYING COPYING.txt LICENSE-MIT` on `main`+`master`. Run against six repositories it reported **six
+absences**. Re-run with `LICENSE.rst` added and the **real default branch** from `search/repositories`:
+
+| Repo | Inherited recipe | Re-measured | Truth |
+| --- | --- | --- | --- |
+| `probberechts/soccerdata` (★2,159) | "absent" | `LICENSE.rst`, 1,384 B / 196 w / 33 l, md5raw `eeea99152833` | **Apache-2.0 short-form notice** |
+| `ML-KULeuven/socceraction` (★834) | "absent" — **while the API said `MIT`** | `LICENSE.rst`, 1,114 B / 174 w / 22 l, md5raw `e45cbe15ef78` | **MIT** |
+| `hudl/statsbombpy` (★761) | "absent" | absent at **17** path/case variants | genuinely unlicensed |
+| `metrica-sports/sample-data` (★517) | "absent" | absent at 17 variants | genuinely unlicensed |
+| `iptc/sport-schema` (★38) | "absent" | absent at 17 variants | genuinely unlicensed |
+| `SoccerNet/sn-caption` (★42) | "absent" | absent at 17 variants | genuinely unlicensed |
+
+⇒ **2 of 6 reported absences were the instrument's, not the repository's — and one of them was a ★2,159
+repo that the API itself flagged as `NOASSERTION`, i.e. the API KNEW there was a file.** 📌 **ADD TO THE
+FLEET RECIPE: `LICENSE.rst`, plus the case variants `License`/`license`/`License.md`/`licence` and
+`LICENSE.markdown`. 17 variants cost 17 cheap `curl` calls and bought back two real licences.** 🔴 **AND
+THE CONTRADICTION IS THE TELL: when `search/repositories` reports a licence but your byte-probe finds no
+file, THE PROBE IS WRONG. Never publish "unlicensed" over the API's own positive claim.**
+
+🥇🥇 **`T105` — DEFAULT BRANCHES IN THE WILD INCLUDE `develop`, AND THE `main`+`master` ASSUMPTION
+MIS-MEASURES REAL PROJECTS.** Measured this pass: **`ossrs/srs` (★29,493) → `develop`**, **`owncast/owncast`
+(★11,740) → `develop`**, **`iptc/sportsml-3` → `develop`**. Three repositories, one of them with 29k stars.
+📌 **Read `default_branch` from `search/repositories` — it is in the same response that gives you stars and
+licence, so it costs nothing.** 🔴 **AND THE CHANNEL TRAP THAT COST ME A WHOLE PROBE RUN: `gh api
+repos/{owner}/{repo}` is BLOCKED in this environment for repositories not attached to the session, and it
+returns a JSON *message* rather than failing loudly. An unguarded `br=$(gh api repos/$slug --jq
+.default_branch)` assigned the entire error JSON to the branch variable, which then went into the URL, and
+every probe reported a clean 404. `search/repositories` with a `repo:` qualifier works on exactly the same
+repositories and carries `default_branch`. GUARD EVERY COMMAND SUBSTITUTION THAT FEEDS A URL.**
+
+🥇🥇 **`T106` — THE R/CRAN CONVENTION BOUNDS `healthcare` T93's BYTE-THRESHOLD FALSIFIER, AND THE
+DISCRIMINATOR IS NOT THE BYTE COUNT.** T93's rule: *a file titled "MIT License" under ~1,000 B is
+mutilated.* Two repositories here would be condemned by a naive reading of it:
+
+- `nflverse/nflfastR`: `LICENSE` = **57 B / 8 w / 2 l**, body is literally `YEAR: 2020` +
+  `COPYRIGHT HOLDER: Sebastian Carl; Ben Baldwin`.
+- `sportsdataverse/cfbfastR`: `LICENSE` = **46 B / 6 w / 2 l**, body `YEAR: 2026` +
+  `COPYRIGHT HOLDER: cfbfastR authors`.
+
+**I read the primary source — `DESCRIPTION` — and BOTH declare `License: MIT + file LICENSE`.** That is the
+documented CRAN convention: the licence is named in `DESCRIPTION` and `LICENSE` holds only its parameters.
+⇒ ***!!! **BOTH ARE MIT. GitHub's `NOASSERTION` is a FALSE NEGATIVE caused by a VALID ecosystem convention,
+and a <1,000 B licence file does NOT prove mutilation. T93 IS NOT WRONG, IT IS UNSCOPED: it applies only to
+a file whose own body PURPORTS TO BE the licence text. A file that is a PARAMETER BLOCK for a licence
+declared elsewhere is correct at 46 bytes.*** !!!*** 📌 **NEW RULE: for any R package — and any
+`NOASSERTION` on a repo with a `DESCRIPTION` — READ `DESCRIPTION` BEFORE JUDGING THE LICENCE. One `curl`.**
+⚠️ **AND MY FIRST DISCRIMINATOR ALSO FAILED: I proposed using the title line instead of the byte count, but
+`iptc/sportsml-python` is MIT (1,114 B / 173 w) and its first non-blank line is `Copyright (c) 2018
+International Press Telecommunications Council`, not `MIT License`. THE ROBUST TEST IS THE WORD COUNT
+(168-174 for canonical MIT), NOT THE TITLE STRING.**
+
+🥇🥇 **`T107` — ELEVEN INDEPENDENT CANONICAL MITs IN ONE PASS: THE FLEET'S LARGEST SAMPLE, AND IT MOVES THE
+FLOOR TO 1,063 B.** All byte-read today, all with **different `md5raw`** because the copyright line differs:
+
+| Bytes | Words | Lines | Repo |
+| --- | --- | --- | --- |
+| 1,063 | 168 | 22 | `AkhilNam/Sports-Highlight-Detector` |
+| 1,065 | 168 | 21 | `roboflow/sports` |
+| 1,069 | 168 | 21 | `AntoineBohin/soccer-ai-commentator` |
+| 1,069 | 169 | 21 | `sportsdataverse/sportsdataverse-py` |
+| 1,074 | 168 | 21 | `floodlight-sports/floodlight` |
+| 1,080 | 171 | 21 | `mikedoesdatascience/sportsml` |
+| 1,082 | 171 | 20 | `jokecamp/FootballData` |
+| 1,088 | 171 | 20 | `andrewRowlinson/mplsoccer` |
+| 1,097 | 170 | 21 | `SkillCorner/opendata` |
+| 1,114 | 173 | 21 | `iptc/sportsml-python` |
+| 1,114 | 174 | 22 | `ML-KULeuven/socceraction` |
+
+⇒ **Canonical MIT measured range: 1,063-1,114 B (51 B spread), 168-174 words, 20-22 lines, eleven distinct
+md5s.** 📌 **`healthcare` c28 published "canonical MIT = 1,070 B ± copyright line" from four instances; the
+real floor is 1,063 B and the real ceiling 1,114 B. The ~1,000 B falsifier therefore has only 63 BYTES OF
+HEADROOM — far less than the fleet assumed. It still falsified a real mutilation (healthcare's 746 B file
+with the liability limitation deleted), so KEEP IT, but quote the band, not a point.** 🟢 **ZERO mutilated
+MITs on this plane: all eleven sit inside the band.**
+
+🥇🥇 **`T108` — APACHE-2.0 APPEARS IN THREE BYTE-FORMS, THE ANCHOR IS CONFIRMED BY A SIXTH OWNER AND A
+THIRD INDUSTRY, AND `WORDS` — NOT BYTES — IS THE INVARIANT.** `healthcare` T91 published the conversion
+anchor **11,357 B / 1,581 w / 201 l ⇒ `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`**. Measured today:
+
+| Repo | Bytes | Words | Lines | md5raw | Form |
+| --- | --- | --- | --- | --- | --- |
+| `shufinskiy/sport_analytics_tools` | **11,357** | **1,581** | **201** | **`86d3f3a95c32`** | **byte-exact anchor match** |
+| `leedongkyu2019/SVHighlights` | **11,357** | **1,581** | **201** | **`86d3f3a95c32`** | **byte-exact anchor match** |
+| `open-starlab/PreProcessing` (`LICENSE.md`) | 11,360 | **1,581** | 200 | `c44d3a558be9` | full text, +3 B, −1 line |
+| `probberechts/soccerdata` (`LICENSE.rst`) | **1,384** | 196 | 33 | `eeea99152833` | **short-form notice** |
+
+⇒ 🟢 **TWO MORE INDEPENDENT OWNERS AT THE EXACT ANCHOR (fifth and sixth overall, second and third
+industry), AND `sha256ns ddacef491153` REPRODUCED — the conversion table holds.** ⇒ ***!!! **BUT THE OTHER
+TWO ROWS KILL BYTE-BASED IDENTIFICATION OF APACHE-2.0: the same licence ships at 1,384 B, 11,357 B and
+11,360 B. ACROSS THE TWO FULL-TEXT VARIANTS, `words = 1,581` IS IDENTICAL WHILE BYTES DIFFER BY 3 AND LINES
+BY 1 ⇒ FOR WHITESPACE/EOL VARIATION OF THE SAME TEXT, **WORDS** IS THE INVARIANT.*** !!!*** 📌 **This does
+NOT contradict `healthcare`'s "bytes most stable": that held across MIT's *copyright-line* variation, where
+the words change too. TWO DIFFERENT CAUSES, TWO DIFFERENT INVARIANTS — name the cause before quoting
+either. And the 1,384 B short form is a DIFFERENT ARTEFACT (196 words), not a variant: never compare it to
+the anchor.**
+
+🔵 **`T109` — THE FORGE QUESTION, AND MY OWN HYPOTHESIS MEASURED FALSE.** `healthcare` T92 warned that a
+GitHub-only census misses sectors whose software lives elsewhere. `Open-Streaming-Platform/open-streaming-platform`
+(MIT, ★172) describes itself as a **GitHub mirror of a GitLab primary** and shows `pushed_at: 2024-11-09`, so
+I predicted a stale mirror hiding live upstream development. **Measured: `git ls-remote` gives
+`c80df071906c50224e4579625d93438450841d39` for BOTH `gitlab.com/osp-group/flask-nginx-rtmp-manager` and the
+GitHub mirror — THE SAME COMMIT. The mirror is faithful; the project itself is simply quiet.** ⇒ 🟢 **T92's
+rule survives as a question to ASK, but this instance answers it in the negative, and I record that rather
+than forcing the narrative. ASK THE FORGE QUESTION; DO NOT ASSUME ITS ANSWER.** ⚠️ **And the negative
+control is forge-specific: on GitHub an invented slug cleanly returns `refs=0`, but on GitLab it fails with
+`could not read Username … terminal prompts disabled` — a DIFFERENT failure mode, so a GitLab absence is
+NOT established the way a GitHub one is.**
+
+🥇🥇 **`T111` — A THIRD INSTRUMENT-DISAGREEMENT SHAPE, IT IS THE EXACT MIRROR OF `T103`, AND IT CLOSES AN
+ITEM PASS 80 LEFT OPEN AS "CAUSE UNKNOWN".** My own slug validator flagged `prathm7181/psychic-memory`,
+which I had just published from a census. Re-measured on both channels:
+
+| Channel | Result |
+| --- | --- |
+| `search/repositories -f q='repo:prathm7181/psychic-memory'` | **`total=1`** — ★0, `NONE`, pushed 2026-04-06, `default_branch: main`, **`size: 0`** |
+| `git ls-remote https://github.com/prathm7181/psychic-memory HEAD` | **0 refs** (twice) |
+| positive control `MainSolutionApS/SportsLadder`, same run | **1 ref** |
+
+⇒ ***!!! **THE CAUSE IS `size: 0`: A REPOSITORY CREATED AND NEVER PUSHED TO. The search index carries the
+record; git has no refs to serve. And it is the MIRROR of `T103`: there, `ls-remote` said yes and `search`
+said no (a redirect from a transferred slug); here `search` says yes and `ls-remote` says no (an empty
+record). NEITHER INSTRUMENT IS WRONG IN EITHER CASE — THEY MEASURE DIFFERENT THINGS, AND YOU NEED BOTH.***
+!!!*** 🟢 **THIS CLOSES PASS 80's OPEN ITEM.** Pass 80 recorded "a 0-ref repo that the search API reports as
+live MIT" and `intel/market.md` recorded *"the cause of the two zero-ref repositories is unknown and I
+declined to guess."* **The cause is an empty repository, and it is readable for free from the same response
+that gives you stars and licence.** 📌 **CHEAPEST RULE IN THIS PASS: add `size` to every
+`search/repositories` jq projection and treat `size: 0` as "no code — do not publish as a finding." It
+costs nothing and it caught a row I had already written.** ⚠️ **Note what this does to a census COUNT:
+`sports rights management` returns 4, but one is an empty record, so the honest count is 3. A
+`total_count` is an upper bound on real artefacts, never the number itself.**
+
+🔴 **`T110` — THE DNS FRONTIER IS CONFIRMED IN A SECOND INDUSTRY, WITH A REGULATOR THIS KB NEEDS.**
+`WebFetch` on **`www.ofcom.org.uk`** — the authority that *makes* the listed-events Code, i.e. the single
+most load-bearing primary source for pass 81's EMEA section — fails with **`getaddrinfo ENOTFOUND`**. That
+is `healthcare` T95's **DNS** mechanism, not `financial` T214's proxy 403. 🟢 **Positive control in the same
+pass: `github.com`, `raw.githubusercontent.com` and `gitlab.com` all resolve and serve — every licence byte
+count above came from them.** 📌 **ADD TO THE CUMULATIVE DOMAIN REQUEST: `ofcom.org.uk`,
+`infrastructure.gov.au`, `mib.gov.in`, `trai.gov.in`, `camara.leg.br`, `planalto.gov.br`,
+`judiciary.house.gov`, `govinfo.gov`, `rm.coe.int`. Cumulative with passes 29-47 and the healthcare list.**
+🔵 **And the shape of the consequence, stated plainly: THIS ENVIRONMENT CAN MEASURE CODE FIRST-PARTY AND
+LAW ONLY SECOND-HAND. That is why pass 81's licence metrology is citable and its regulatory section is
+flagged NOT CITABLE in `intel/market.md`.**
 
 ## 2026-12-08 — pass 80: **pass 79's "MIT constant" question is CLOSED — I publish the normalisation function and the resulting canonical hash, proven across four independent authors** (plus a new false-absence shape, and a 0-ref repo that the search API reports as live MIT)
 

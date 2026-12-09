@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -7781,3 +7781,63 @@ require **both** forms simultaneously. ⇒ `Pattern 220`.
   **from law-firm and trade secondary sources**. This is the fifth consecutive fleet pass to declare
   that, and on this plane it bites hardest on the dates. **Do not invoice off this table; re-read the
   instrument.**
+
+## Pass 81 (2026-12-09) — the data and standards substrate under sports rights: **18 verified repositories, a strong permissive core, and the standards body's own schema shipping with no licence**
+
+Every row verified on **2026-12-09**: existence by `git ls-remote … HEAD` (negative control
+`zzzz-nope-control/zzzz-nope` → **0 refs**), metadata by `gh api -X GET search/repositories`, and **licence
+by byte-reading the file** from `raw.githubusercontent.com` with `%{http_code}` as the guard, across 17
+path/case variants **on the repository's real default branch** (see `repos/trending.md`, pass 81 — the
+8-path/`main`+`master` recipe this fleet inherited produced a **33% false-absence rate** on this plane).
+`md5raw` = `md5sum` of raw bytes; `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`.
+
+### The data substrate — permissive, large, and genuinely maintained
+
+| Repo | Licence (verified) | ★ | Forks | Last push | Role on the plane |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/probberechts/soccerdata | **Apache-2.0** — 1,384 B / 196 w / 33 l at `LICENSE.rst`, md5raw `eeea99152833` (**short-form notice, not the 11,357 B full text**) | 2,159 | 333 | 2026-12-08 | Scrapes Club Elo, ESPN, FBref, Football-Data.co.uk. The most-starred *data access* library on the plane. |
+| https://github.com/openfootball/football.json | **CC0-1.0** — 6,555 B / 998 w / 116 l at `LICENSE.md` | 1,080 | 222 | 2026-12-03 | Public-domain fixtures/results JSON. **CC0 = no attribution duty**; the cleanest seed data here. |
+| https://github.com/ML-KULeuven/socceraction | **MIT** — 1,114 B / 174 w / 22 l at `LICENSE.rst`, md5raw `e45cbe15ef78` | 834 | 159 | 2026-10-18 | Converts event streams to SPADL and values player actions (VAEP). The academic reference implementation. |
+| https://github.com/jokecamp/FootballData | **MIT** — 1,082 B / 171 w / 20 l, md5raw `fa02e827811a` | 769 | 375 | **2023-12-12** | Large JSON/CSV football dataset. **Three years without a push — treat as frozen reference data, not a dependency.** |
+| https://github.com/hudl/statsbombpy | **NO LICENCE FILE** — absence measured at 17 path/case variants on `master` | 761 | — | 2026-12-07 | StatsBomb's own Python client. Actively pushed, widely taught, **and unlicensed**. See the slug warning below. |
+| https://github.com/PySport/kloppy | **BSD-3-Clause** — 1,515 B / 226 w / 29 l, md5raw `51278d22dba2` | 575 | 116 | 2026-12-06 | Vendor-independent data model for soccer tracking **and** event data. The de-facto interchange layer. |
+| https://github.com/nflverse/nflfastR | **MIT** — declared `License: MIT + file LICENSE` in `DESCRIPTION`; `LICENSE` is a 57 B / 8 w CRAN parameter stub (`YEAR: 2020`) | 560 | 74 | 2026-12-02 | NFL play-by-play in R. GitHub reports `NOASSERTION`; **that is a false negative**, see below. |
+| https://github.com/andrewRowlinson/mplsoccer | **MIT** — 1,088 B / 171 w / 20 l, md5raw `506b27107f1e` | 559 | 92 | 2026-10-27 | Pitch plotting for matplotlib. The visualisation layer. |
+| https://github.com/metrica-sports/sample-data | **NO LICENCE FILE** — absence measured at 17 variants on `master` | 517 | 117 | **2021-04-15** | Metrica tracking + event sample data. **Unlicensed and five years stale.** |
+| https://github.com/SkillCorner/opendata | **MIT** — 1,097 B / 170 w / 21 l, md5raw `a8aa968eae51` | 481 | 190 | 2026-09-14 | 10 matches of **broadcast** tracking data — i.e. derived from the TV feed, which is the signal a broadcaster already owns. |
+| https://github.com/sportsdataverse/sportsdataverse-py | **MIT** — 1,069 B / 169 w / 21 l, md5raw `678ed8e43e2a` | 137 | 22 | 2026-12-09 | Play-by-play, box scores, schedules across 100+ leagues; polars-first. Pushed the day of this measurement. |
+| https://github.com/floodlight-sports/floodlight | **MIT** — 1,074 B / 168 w / 21 l, md5raw `c550611ad341` | 135 | 25 | 2026-05-04 | Provider-agnostic parsers (Tracab, DFL, Opta, Second Spectrum, StatsBomb, Sportradar). |
+| https://github.com/sportsdataverse/cfbfastR | **MIT** — declared `License: MIT + file LICENSE` in `DESCRIPTION`; `LICENSE` is a 46 B / 6 w stub (`YEAR: 2026`) | 114 | 17 | 2026-12-08 | College football play-by-play in R. Same false-negative shape as `nflfastR`. |
+| https://github.com/shufinskiy/sport_analytics_tools | **Apache-2.0** — 11,357 B / 1,581 w / 201 l, md5raw `86d3f3a95c32`, sha256ns `ddacef491153` | 90 | 5 | 2026-06-16 | Index of sports data tools. **Byte-exact match to the fleet's canonical Apache-2.0 anchor.** |
+| https://github.com/open-starlab/PreProcessing | **Apache-2.0** — 11,360 B / 1,581 w / **200 l** at `LICENSE.md`, md5raw `c44d3a558be9` | 4 | 5 | 2026-10-29 | Pre-processing for STAR (spatio-temporal agent) data. Same 1,581 words as the anchor, **3 bytes and 1 line apart**. |
+
+### The standards substrate — and the defect in it
+
+| Repo | Licence (verified) | ★ | Last push | Note |
+| --- | --- | --- | --- | --- |
+| https://github.com/iptc/sport-schema | **NO LICENCE FILE** — absence measured at 17 variants on `main` | 38 | 2026-10-01 | IPTC's next-generation sports data model, the semantic-web successor to SportsML. **The standards body's own schema, unlicensed.** |
+| https://github.com/iptc/sportsml-python | **MIT** — 1,114 B / 173 w / 21 l, md5raw `053d0b22d668`; **its first non-blank line is `Copyright (c) 2018 International Press Telecommunications Council`, not `MIT License`** | 2 | **2019-01-25** | Reference library for SportsML/SportsJS. Seven years stale. |
+| https://github.com/iptc/sportsml-3 | **NO LICENCE FILE** on its default branch — which is **`develop`**, not `main` or `master` | 9 | 2023-06-19 | SportsML 3 development. The branch name is the instrument lesson; see `repos/trending.md`. |
+
+⇒ **The finding that shapes this file:** on this plane the permissive layer is the **measurement substrate**
+(tracking, event data, parsers — MIT/BSD/Apache/CC0, 7,000★+ in aggregate), exactly as this KB's structural
+law predicts. But the **standards layer is where the licence hygiene fails**: all three IPTC repositories are
+either unlicensed or seven years stale, and IPTC is the body whose format the newsroom tier is supposed to
+interchange on. **The interchange standard for sports data has no usable open reference implementation.**
+
+### ⚠️ A stale slug that every validator in this fleet would pass
+
+`github.com/statsbomb/statsbombpy` is the slug used across tutorials, papers and course material. Measured
+today:
+
+- `git ls-remote https://github.com/statsbomb/statsbombpy HEAD` → **1 ref. It resolves.**
+- `gh api search/repositories -f q='repo:statsbomb/statsbombpy'` → **no match** (and `422` when it is the
+  only qualifier in the query).
+- The organisation `statsbomb` **does exist** (`search/users` → `statsbomb`, type `Organization`), which is
+  exactly what makes the stale slug plausible.
+- The live repository is **`hudl/statsbombpy`** — StatsBomb having been acquired by Hudl.
+
+⇒ **A row citing the old slug passes an `ls-remote` existence check, opens in a browser, and is still
+wrong**: it misattributes the owner and — because the canonical repo has **no licence file** — it hides the
+one fact that decides whether a client can use it. **Verify slugs against `search/repositories`, which
+indexes canonical names only; `ls-remote` proves reachability, not identity.**

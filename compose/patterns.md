@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -12447,3 +12447,154 @@ sub-patterns: `^## Pattern 22[0-5]\.` → 0 hits).
 already inherited a "documented duplicates" claim of exactly this shape; **before carrying one forward,
 re-measure it with the anchored regex**, because an unanchored one manufactures duplicates out of a
 sub-numbering scheme.
+
+## Pattern 226 — The listed-events eligibility gate: one fixture, N national lists (EMEA, extensible)
+
+**Problem.** A rights holder or OTT platform with pan-European distribution must answer, per fixture and per
+territory: *is this a listed event here, in which group, and what does that force us to do?* Under AVMSD
+Art. 14 the lists are national and **mutually binding** — a broadcaster must respect lists notified by other
+member states — and a Council of Europe note puts **21 member states** with lists. No open tool models this.
+
+**Wiring.**
+
+1. **Fixture spine.** `openfootball/football.json` (**CC0-1.0**, ★1,080) for competitions, seasons and
+   fixtures. CC0 means no attribution duty, so it can seed a client-owned database outright. Enrich with
+   `probberechts/soccerdata` (**Apache-2.0**, ★2,159) for identifiers and results.
+2. **Interchange model.** Normalise to `PySport/kloppy`'s (**BSD-3-Clause**, ★575) vendor-independent data
+   model. **Do not build on `iptc/sport-schema`** — it is the formal standard but ships with no licence file
+   (measured at 17 path/case variants, `repos/foundations.md` pass 81).
+3. **The determination table — the part you build.** A per-territory rule table keyed on
+   (competition, stage, participant nationality, platform type), carrying: listed yes/no, group (UK A/B),
+   the forced remedy (full live FTA vs. secondary coverage/highlights), and the acquisition bar (Australia's
+   12-week rule). **This is the deliverable. Nothing open exists for it.**
+4. **Evidence trail.** Every determination emits an immutable record: inputs, rule version, list-notification
+   source, timestamp, and the human who signed it. As on pass 80, **the audit trail is the product**.
+5. **Secondary-coverage producer.** Where the remedy is highlights (UK Group B), `roboflow/sports` (**MIT**,
+   ★5,533) + `AntoineBohin/soccer-ai-commentator` (**MIT**) generate a candidate highlight package to the
+   minimum duration, for human sign-off (P229).
+
+**Sell it as.** A per-territory eligibility screen and evidence register. ⚠️ **Not a clearance.** The
+determination belongs to Ofcom and to member-state regulators; the UK Code's revised version comes into
+force **2027-01-01**, which makes the twelve months from now the natural engagement window.
+
+## Pattern 227 — The Prasar Bharati signal-share pipeline (APAC / India)
+
+**Problem.** India's **Sports Broadcasting Signals Act, 2007** obliges a rights holder of a notified event
+to **share the live signal with Prasar Bharati** for free-to-air carriage, and the MIB's **2026-06-11**
+revised list sharply widened the catalogue (all India men's and women's ODIs/T20Is/Tests, ICC Tests involving
+India, Davis Cup matches featuring India, Grand Slam singles finals). The Act mandates **sharing, not
+acquisition** — which is precisely why the FIFA World Cup 2026 rights went unsold in India and ended in
+litigation. A holder needs to know, per fixture, whether a share duty attaches, and to prove it discharged it.
+
+**Wiring.**
+
+1. **Notified-list rule table** keyed on (sport, competition, participant = India, match type), versioned by
+   notification date so a pre-2026-06-11 fixture is evaluated under the superseded May 2022 order.
+2. **Fixture ingest** from `openfootball/football.json` (**CC0-1.0**) for football and
+   `sportsdataverse/sportsdataverse-py` (**MIT**, ★137, pushed 2026-12-09) for the multi-league feed.
+3. **Signal path.** `bluenviron/mediamtx` (**MIT**, ★20,872) or `ossrs/srs` (**MIT**, ★29,493 — note default
+   branch **`develop`**) as the origin that forks a clean contribution feed to the statutory recipient,
+   separate from the commercial feed.
+4. **Discharge evidence.** Per fixture: duty determined, feed handed over, start/end timestamps, technical
+   conformance of the shared signal, and the counterparty acknowledgement.
+
+**Sell it as.** A statutory-obligation discharge register with the signal fork attached. ⚠️ **Scope caveat,
+measured:** TRAI has **recommended** that internet-TV apps and websites be excluded from signal sharing — a
+**recommendation, not an enacted rule**, so build the platform-type dimension as configurable and do not
+hard-code the exclusion.
+
+## Pattern 228 — The *direito de arena* home-club rights ledger (LATAM / Brazil)
+
+**Problem.** Brazil inverts the plane: **Lei 14.205/2021** assigns the broadcast right **exclusively to the
+home club**, allocates **5% of revenue to the players including reserves**, and does **not apply
+retroactively** to contracts signed before it. So the questions are: who is the mandante for this fixture,
+is the fixture governed by the new law or a grandfathered contract, and what is each player's share?
+
+**Wiring.**
+
+1. **Fixture + home-club resolution** from `openfootball/football.json` (**CC0-1.0**) — the mandante is the
+   home side, so this is a data lookup, not a judgement; flag fixtures with no defined mandante, where both
+   clubs must consent.
+2. **Contract-vintage gate.** Tag each competition-season with the governing contract's signature date and
+   route pre-Lei-14.205 fixtures to the grandfathered branch. **Getting this wrong is the expensive error.**
+3. **Squad and appearance data** via `probberechts/soccerdata` (**Apache-2.0**) /
+   `ML-KULeuven/socceraction` (**MIT**, ★834) for the participation record that drives the 5% split, reserves
+   included.
+4. **Distribution ledger.** Revenue in, 5% pool out, equal shares, per-player statement, immutable.
+5. **Unauthorised-use detection.** `roboflow/sports` (**MIT**) over social clips to flag broadcast use not
+   authorised by the mandante.
+
+**Sell it as.** A rights-and-distribution ledger for a club or league — **and note the buyer is the CLUB**,
+not the broadcaster or the regulator. That is the commercial consequence of Brazil pointing the other way.
+
+## Pattern 229 — The open highlight-and-commentary pipeline on a permissive-only stack (Global)
+
+**Problem.** Automated highlights are the one task on this plane that is already a market: WSC Sports is
+deployed with Deutsche Telekom (MagentaTV/MagentaSport), Premier Sports and Lega Serie A; AWS and FOX Sports
+have described live-moment detection for vertical social cuts; IBM and Wimbledon shipped a Key Moments
+feature for the 2026 Championships. All of it is proprietary. A studio needs a permissive stack it can hand
+to a client to own.
+
+**Wiring — every component MIT, licence verified by byte-read on 2026-12-09.**
+
+1. **Ingest.** `bluenviron/mediamtx` (**MIT**, 1 licence file, ★20,872) takes SRT/RTMP from the venue.
+2. **Vision.** `roboflow/sports` (**MIT**, 1,065 B licence, ★5,533, pushed 2026-12-07) — player/ball
+   detection, tracking, pitch homography. This is the only large, permissive, actively-maintained artefact
+   on the plane.
+3. **Event spotting.** `AkhilNam/Sports-Highlight-Detector` (**MIT**, 1,063 B) as the reference shape for
+   real-time moment detection; score it against
+   **`leedongkyu2019/SVHighlights`** (**Apache-2.0**, 11,357 B — byte-exact match to the fleet's canonical
+   Apache anchor), the KDD 2026 Datasets & Benchmarks Track benchmark. **Use it as the yardstick, not as the
+   product.**
+4. **Commentary.** `AntoineBohin/soccer-ai-commentator` (**MIT**, 1,069 B) as the end-to-end reference
+   pipeline. ⚠️ **Do NOT take `SoccerNet/sn-caption`** — it is the closest public artefact to the broadcast
+   captioning task and it has **no licence file** (17 variants probed). ⚠️ **And `SoccerNet/sn-gamestate`
+   (★476) is GPL-3.0** — fine for internal evaluation, wrong for a client deliverable.
+5. **Normalise and store** through `PySport/kloppy` (**BSD-3-Clause**) so the event stream outlives the
+   vendor.
+6. **Deliver.** `ossrs/srs` (**MIT**) or `owncast/owncast` (**MIT**) for the clip distribution path — **both
+   default to branch `develop`**, so pin accordingly.
+
+**Sell it as.** A client-owned highlight factory on permissive code, benchmarked against a published
+academic yardstick. **The honest competitive position:** the proprietary vendors are ahead on breadth
+(50+ sports) and on latency; the open stack wins on ownership, on per-territory customisation, and on the
+fact that it can be wired into P226's secondary-coverage remedy, which no vendor sells.
+
+## Pattern 230 — The licence-and-liveness gate, v13: now with `LICENSE.rst`, the `develop` default, the redirect slug, and the CRAN stub
+
+**Supersedes the v12 gate (P225).** Four defects measured on 2026-12-09, each of which the v12 gate would
+have passed or mis-failed. Run this before any repo enters a KB row or a client SBOM.
+
+1. **Resolve the default branch first, from the right channel.** `gh api -X GET search/repositories -f
+   q='repo:owner/name' --jq '.items[0].default_branch'`. ⚠️ **`gh api repos/{owner}/{repo}` is BLOCKED in
+   this environment for unattached repositories and returns a JSON *message* rather than failing**, so an
+   unguarded `$(...)` puts the error text into your URL and every probe 404s. Measured defaults that are
+   neither `main` nor `master`: `ossrs/srs`, `owncast/owncast`, `iptc/sportsml-3` → all **`develop`**.
+2. **Probe 17 licence paths, not 8.** Add **`LICENSE.rst`** and the case variants
+   (`License`, `license`, `License.md`, `licence`, `LICENSE.markdown`). On this plane the inherited 8-path
+   recipe produced a **33% false-absence rate**, including a **★2,159** repo.
+3. **Never publish "unlicensed" over the API's own positive claim.** `ML-KULeuven/socceraction` reports
+   `MIT` from `search/repositories`; if your probe finds no file, **the probe is wrong**. That contradiction
+   is the tell.
+4. **If `NOASSERTION` and a `DESCRIPTION` exists, read `DESCRIPTION`.** `nflverse/nflfastR` and
+   `sportsdataverse/cfbfastR` both declare `License: MIT + file LICENSE`, with `LICENSE` holding only
+   `YEAR:`/`COPYRIGHT HOLDER:` (57 B and 46 B). **They are MIT.** A sub-1,000 B licence file does not prove
+   mutilation — it is correct in the R/CRAN ecosystem.
+5. **Verify identity with `search/repositories`, absence with `ls-remote`.**
+   `git ls-remote github.com/statsbomb/statsbombpy` returns **1 ref** although the repo now lives at
+   `hudl/statsbombpy`; GitHub redirects git traffic for transferred paths. **`refs=1` proves reachability,
+   not identity.**
+6. **Diff requested slugs against returned slugs after every batch.** A batch of 20 `repo:` qualifiers
+   returned **18 items with no error**; the 422 fires only when *no* qualifier resolves. **A silently
+   dropped slug is indistinguishable from a repo with no data.**
+7. **Band-check, do not point-check, the licence byte counts.** Canonical MIT measured across **eleven**
+   independent owners this pass: **1,063-1,114 B, 168-174 words, 20-22 lines, eleven distinct md5s.**
+   Canonical Apache-2.0 full text: **11,357 B / 1,581 w / 201 l ⇒ md5raw `86d3f3a95c32` ⇔ sha256ns
+   `ddacef491153`**, confirmed by two more owners here — but the same licence also ships as an **11,360 B /
+   1,581 w / 200 l** variant and as a **1,384 B / 196 w short-form notice**, so **words is the invariant for
+   whitespace variation and bytes alone cannot identify Apache-2.0.**
+8. **Ask which forge the sector uses — and do not assume the answer.**
+   `Open-Streaming-Platform/open-streaming-platform` is a GitHub mirror of a GitLab primary, and both are at
+   commit **`c80df07`**: the mirror is faithful. ⚠️ **A GitLab negative control is not equivalent to a
+   GitHub one** — an invented GitHub slug returns `refs=0`, an invented GitLab slug fails with
+   `could not read Username`.

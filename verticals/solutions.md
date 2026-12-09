@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -4264,3 +4264,77 @@ code on the plane (`augusding/ad-review-agent`, China) **carries no licence**, a
 3. **Sell the evidence layer.** The `discloai` author's own framing — *"the audit trail is the product;
    the badge is table stakes"* — is the correct read, and it is the same retention/ownership gap the
    `financial` and `healthcare` KBs have both declared open.
+
+## The sports-rights, listed-events & live-sports platform tier — added 2026-12-09 (pass 81)
+
+**This tier closes a gap this file recorded and never measured.** Line 1158 of this file states *"No
+open-source sports rights-management or avails system… nothing in it is sports-aware"*, and line 1143 states
+that the live-sports broadcast layer *"which every regional broadcaster needs, is served by hobby projects."*
+Both are now measured, and **both are confirmed** — with one correction: the *delivery* layer is not hobby
+projects, it is three MIT servers with 62,000 stars between them. It is the *rights* layer that is empty.
+
+### The delivery substrate — permissive, enormous, and the surprise of this pass
+
+All verified 2026-12-09 (existence by `git ls-remote`, metadata by `search/repositories`).
+
+| Platform | Licence | ★ | Forks | Default branch | Last push | What it gives you |
+| --- | --- | --- | --- | --- | --- | --- |
+| https://github.com/ossrs/srs | **MIT** | 29,493 | 5,701 | **`develop`** | 2026-12-07 | Real-time media server: RTMP/SRT/WebRTC/HLS, clustering. Production-grade origin for a live sports feed. |
+| https://github.com/bluenviron/mediamtx | **MIT** | 20,872 | 2,512 | `main` | 2026-12-09 | Media-over-QUIC / SRT / WebRTC / RTSP / RTMP server and proxy. The most protocol-complete permissive option. |
+| https://github.com/owncast/owncast | **MIT** | 11,740 | 1,207 | **`develop`** | 2026-12-09 | Self-hosted live streaming **with chat**, turnkey. The fastest route to a working free-to-air-equivalent stream. |
+| https://github.com/DDVTECH/mistserver | **Unlicense** | 521 | 158 | `master` | 2026-12-07 | OTT-oriented streaming toolkit with web UI and API. **Unlicense = public domain dedication**; permissive, but some clients' counsel treat it as unfamiliar rather than safe. |
+| https://github.com/Open-Streaming-Platform/open-streaming-platform | **MIT** | 172 | 36 | `master` | 2024-11-09 | Multi-user streaming platform (Flask + nginx-rtmp). **A GitHub mirror; the primary is `gitlab.com/osp-group/flask-nginx-rtmp-manager`, and both are at the same commit `c80df07` — the mirror is faithful, the project is simply quiet.** |
+| https://github.com/AzuraCast/AzuraCast | **AGPL-3.0** | 4,137 | 768 | `main` | 2026-12-08 | Self-hosted radio management with scheduling and playout. **AGPL-3.0 — the network-use clause makes this the wrong base for a hosted client deliverable.** |
+
+⇒ **Correction to this file's own line 1143: the live-delivery layer is NOT hobby projects.** A regional
+broadcaster can stand up a compliant free-to-air-equivalent live path on MIT code today. **The hobby-project
+claim was right about the wrong layer.**
+
+### The rights layer — measured empty, which is the commercial finding
+
+`gh api search/repositories` on 2026-12-09: **`sports rights management` → 4 repositories, maximum 0★**
+(`MainSolutionApS/SportsLadder`, `EnricoPiccin02/Web-Application-Programming-Project`,
+`prathm7181/psychic-memory`, `Nagdibyendu/ProfNag` — a leaderboard tool, a student web-app project, a
+piracy-risk note and an unrelated personal repo). **`listed events broadcasting` → 5. `anti-siphoning` → 3.
+`blackout restrictions broadcast` → 0.**
+
+⚠️ **And one of those four is not even code.** `prathm7181/psychic-memory` is indexed live by
+`search/repositories` (`total=1`, pushed 2026-04-06) but `git ls-remote` returns **0 refs**, with positive
+controls in the same run returning 1. The tell is in the search response itself: **`size: 0`** — a
+repository created and never pushed to. ⇒ **The honest count for `sports rights management` is three
+repositories and one empty record. The plane is emptier than the census number says.**
+
+**There is no open-source sports-rights, avails, eligibility or signal-sharing platform. Not a weak one — none.**
+The proprietary tier that occupies it: **Rightsline**, **FADEL** (IP rights and royalty reporting),
+**Imagen** (rights-managed video archives and licensing portals), **KORE Software** (sponsorship/rights
+tracking inside a CRM, cited at 700+ organisations), **ONEcompact** (CRM for rights owners), and
+**ScorePlay** (reported to have raised USD 13 M to automate media-rights distribution). None publishes an
+avails or eligibility feature comparison, and all of it is closed.
+
+### The licence shape of this tier — read before choosing
+
+The pattern this KB has recorded on 20 planes repeats **with one inversion**:
+
+- **Delivery/infrastructure: permissive and strong.** MIT at 29k, 20k and 11k stars. *Unusually* strong —
+  on most planes the platform tier is the copyleft one.
+- **Measurement/data: permissive and strong.** MIT/BSD/Apache/CC0 (`repos/foundations.md`, pass 81).
+- **Standards: licence-defective.** All three IPTC sports repositories are unlicensed or seven years stale.
+- **Rights/obligation: absent.** 4 repos, 0★.
+
+⇒ **The plane is permissive at both ends and empty in the middle, and the middle is the only part the law
+cares about.** That is a greenfield build on a solid substrate — the most favourable shape a studio can be
+handed, and the opposite of pass 79's plane, where the substrate was the problem.
+
+### The reading for an engagement
+
+1. **Build the eligibility determination, not the player.** The feed is solved by `ossrs/srs` or
+   `bluenviron/mediamtx` for free. What nobody has is the system that answers *"may we broadcast this
+   fixture, in this territory, on this platform, exclusively?"* — see `compose/patterns.md` **P226-P228**.
+2. **Do not sell "automated clearance."** Exactly as on pass 80's advertising plane, the determination
+   belongs to a regulator (Ofcom) or a statutory broadcaster (Prasar Bharati). Sell the **pre-submission
+   screen plus the evidence trail**; say plainly it is not the determination.
+3. **Avoid `AzuraCast` for hosted client work** (AGPL-3.0 network clause) and raise `mistserver`'s
+   **Unlicense** with counsel early — it is permissive, but it is the one licence on this tier a client's
+   legal team is likely to have no policy for.
+4. **Treat the delivery tier's `develop` default branches as an operational detail**: `ossrs/srs` and
+   `owncast/owncast` both default to `develop`, so pinning "main" in a build script silently fails.

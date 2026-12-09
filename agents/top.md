@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -7481,3 +7481,89 @@ implementations of it, while the two that prescribe least (China, Russia) produc
 ones.** This is the fourth consecutive fleet pass to measure that an **administrative-form** duty does
 not call open supply into being — and the first to find the supply sitting in the *least* prescriptive
 jurisdictions instead.
+
+## Pass 81 (2026-12-09) — the sports-rights, listed-events & live-sports-data plane: **the first plane in this KB where the DATA substrate is strong, the DELIVERY substrate is enormous, and the layer between them — the one the obligation actually lands on — is six repositories, three of which are unlicensed**
+
+**Why this plane now.** This KB has recorded the gap itself, twice, and never measured it:
+`verticals/solutions.md` line 1158 states *"No open-source sports rights-management or avails system… nothing
+in it is sports-aware, and sports rights are the most [complex]"*, and line 1143 states that the live-sports
+broadcast layer *"which every regional broadcaster needs, is served by hobby projects."* Those were
+assertions. This pass measures them.
+
+**Censused in this KB *before* searching** (`grep -ric` across all 8 files): `sports rights` **6 hits**,
+`live sports` **7**, `sports data` **4**, `anti-siphoning` **0**, `listed events` **0**. Of the 29 repository
+slugs I went on to verify, **11 appear in this KB zero times**. So the plane is genuinely new, not a
+re-run — and it is the first of 81 passes to touch the *obligation* side of sport.
+
+### The GitHub census — the shape of the plane in one table
+
+All counts from `gh api -X GET search/repositories` on **2026-12-09**, `total_count`, one query per row.
+
+| Query token | Repos | What the token actually names |
+| --- | --- | --- |
+| `sports tracking data` | 438 | the substrate — player/ball tracking, the richest tier |
+| `player tracking soccer` | 385 | the same substrate, sport-specific |
+| `sports highlight detection` | 24 | the task a broadcaster would pay for |
+| `SportsML` | 16 | the **named artefact**: IPTC's sports interchange standard |
+| `automatic sports commentary` | 10 | machine commentary |
+| `sports commentary generation` | 10 | same plane, synonym |
+| `sports media rights` | 10 | the **commercial concept** — and the dirtiest token here |
+| `sports highlight generation AI` | 7 | the agentic framing of highlights |
+| `sports betting integrity` | 7 | the adjacent duty |
+| `listed events broadcasting` | 5 | the **regulatory artefact** — near-zero |
+| `sports rights management` | 4 | the system the obligation lands on |
+| `anti-siphoning` | 3 | Australia's instrument, by name |
+| `blackout restrictions broadcast` | **0** | a measured zero |
+
+⇒ **A three-order-of-magnitude gradient inside one plane: 438 repos for the sensor data, 4 for the system
+that decides who is allowed to broadcast it, 0 for the restriction that governs it.** The money is at the
+bottom of that gradient and the code is at the top.
+
+### Tier 1 — the agent layer, every row verified this pass
+
+Existence by `git ls-remote … HEAD` (negative control `zzzz-nope-control/zzzz-nope` → **0 refs**); stars,
+forks, push date and default branch from `search/repositories`; **licence by byte-reading the file** from
+`raw.githubusercontent.com` with `%{http_code}` as the guard. `md5raw` = `md5sum` of the raw bytes.
+
+| Repo | Licence (verified by bytes) | ★ | Forks | Last push | What it is |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/roboflow/sports | **MIT** — 1,065 B / 168 w / 21 l, md5raw `807aa6a8c4dc` | 5,533 | 692 | 2026-12-07 | Sports computer vision: player/ball detection, tracking, pitch homography. The only large, permissive, actively-pushed artefact on the plane. |
+| https://github.com/SoccerNet/sn-gamestate | **GPL-3.0** — 35,149 B / 674 l | 476 | 103 | 2026-05-02 | CVPRW'24 game-state reconstruction: end-to-end athlete tracking + identification. Copyleft — read before client work. |
+| https://github.com/AntoineBohin/soccer-ai-commentator | **MIT** — 1,069 B / 168 w / 21 l, md5raw `216104ac19dc` | 14 | — | 2025-04-28 | End-to-end pipeline that generates football commentary from video. The most-starred *commentary* agent that exists. |
+| https://github.com/leedongkyu2019/SVHighlights | **Apache-2.0** — 11,357 B / 1,581 w / 201 l, md5raw `86d3f3a95c32` | 12 | — | 2026-08-10 | KDD 2026 Datasets & Benchmarks Track: a benchmark for sports-video highlight detection. A **yardstick, not a tool**. |
+| https://github.com/AkhilNam/Sports-Highlight-Detector | **MIT** — 1,063 B / 168 w / 22 l, md5raw `c44fe07b0484` | 3 | — | 2025-04-29 | Real-time highlight detection. Smallest canonical MIT file the fleet has measured (see `repos/trending.md`). |
+| https://github.com/SoccerNet/sn-caption | **NO LICENCE FILE** — absence measured at 17 path/case variants on the default branch (`main`) | 42 | 6 | 2024-04-12 | Dense video captioning for soccer — i.e. machine commentary, the closest public artefact to the broadcast task. **Unusable in client work as published.** |
+
+**That is the whole agent tier: six repositories.** Three are permissive and real; one is a benchmark
+rather than a product; one is GPL-3.0; one has no licence at all.
+
+### What the plane's own vocabulary does to a census
+
+`sports media rights` returns 10 repositories and its **highest-starred hit (★11, MIT) is
+`smith86n/wiki-is-mostly-fake-radom-words-word-genrationr-`, a 2018 MediaWiki text dump** with nothing to
+do with sport or rights. By contrast `SportsML` returns 16 and **6 of the top 8 are genuinely SportsML,
+three of them IPTC's own repositories**.
+
+⇒ **The token naming the ARTEFACT is clean; the token naming the CONCEPT is noise.** That is the one
+vocabulary rule that has now survived in five industries (`gaming`, `legal`, `financial`, `healthcare` and
+here), while every stronger formulation has been falsified in at least one of them. **Census on the format
+name, never on the business concept.**
+
+### The 72-hour wave, and what it says
+
+`prashanksc/AI-Sports-Highlight-Generator-Agent` was **created AND pushed on 2026-12-04** (0★, no licence) —
+and it is the *only* repository on the plane whose name contains both "sports" and "agent". The pattern the
+`healthcare` KB recorded holds here: **in an empty plane, supply arrives before licence hygiene.** Read
+`created_at`, not only `pushed_at`.
+
+### The reading for an engagement
+
+1. **The highlight/commentary task is buildable on permissive code today** — `roboflow/sports` (MIT) for the
+   vision layer, `AntoineBohin/soccer-ai-commentator` (MIT) as the reference pipeline shape. See
+   `compose/patterns.md` **P229**.
+2. **The rights/eligibility task is greenfield.** Four repositories, maximum 0★. Price it as new build, not
+   integration — and note that the buyer's obligation is statutory in three of the four regions
+   (`intel/market.md`, pass 81 region sections).
+3. **Do not promise a clearance decision.** As on pass 80's advertising plane, the verdict on a listed event
+   belongs to a regulator (Ofcom) or a statutory broadcaster (Prasar Bharati). Sell the **pre-submission
+   eligibility screen and the evidence trail**, and say plainly that it is not the determination.

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -2640,6 +2640,40 @@ California texts are cited from **law-firm secondary sources only**. One source 
 term as "synthetic **digital** performer" against "synthetic performer" elsewhere — **the statutory
 wording must be read before it is shipped as a string literal.**
 
+
+#### Pass 81 (2026-12-09) — sports rights in North America: **★★★ THE BIGGEST MARKET ON THE PLANE HAS NO VIEWER-ACCESS LAW AT ALL, SO THE BUYER IS THE RIGHTS OWNER AND THE PRODUCT IS LEVERAGE, NOT COMPLIANCE**
+
+**The number, and it is unusually firm.** Global sports media rights hit **USD 65.82 bn in 2026**
+(SportBusiness Global Media Report 2026, a record, ~+15% YoY), with **North America at 53.9%** — i.e. roughly
+**USD 35.5 bn**. S&P Global Market Intelligence, independently and on a broader definition, says **USD 67.34 bn**
+globally (+9.6%) with **NA at 52%**. **Two houses, 2.3% apart** — see the pass 81 addendum at the end of this
+file for why that tightness is itself the finding. **The NFL and NBA alone are 30% of global value.**
+
+**The regulatory shape: nothing to comply with.** There is **no listed-events or anti-siphoning regime in the
+United States.** The one sports-broadcast statute, the **Sports Broadcasting Act of 1961**, is an **antitrust
+exemption protecting the seller** — it lets a league pool and jointly sell its clubs' telecast rights, with a
+carve-out excluding Friday-night and Saturday telecasts to protect college football attendance. Reform
+pressure is real and has produced nothing binding: the **House Judiciary Committee** issued an interim staff
+report and held a hearing (**2026-06-10**), and the **FANS Act** — which would have conditioned the exemption
+on leagues not blacking out fans — **was never enacted**. Whether the exemption reaches basic cable, let
+alone streaming, is described in the literature as unsettled.
+
+⇒ **The commercial consequence is the opposite of EMEA's.** In EMEA and APAC a studio sells *obligation
+discharge*. Here there is no obligation, so the sellable product is **leverage over the asset**: yield on the
+rights already bought. Concretely — automated highlight and vertical-clip factories (the one task on this
+plane with a live market: WSC Sports with Deutsche Telekom, Premier Sports and Lega Serie A; AWS with FOX
+Sports for live-moment detection; IBM and Wimbledon's Key Moments for the 2026 Championships), per-market
+personalisation, and archive activation. **`compose/patterns.md` P229 builds exactly that on an all-MIT
+stack** (`roboflow/sports` ★5,533, `bluenviron/mediamtx` ★20,872, `ossrs/srs` ★29,493), which is the
+ownership argument against the proprietary vendors.
+
+**The one place a US obligation could appear.** If the SBA reform track ever conditions the exemption on
+blackout behaviour (the FANS Act shape), the deliverable flips overnight to the eligibility-determination
+system of P226 — and **`sports rights management` currently returns 4 repositories with a 0★ maximum**, so
+there would be no incumbent. **Worth watching, not worth pricing.**
+
+⚠️ **Data caveat for this region:** the **FCC sports blackout rules** and their status were **searched and
+NOT found** in this pass; do not assert a repeal. See the NOT CITABLE list in the pass 81 addendum.
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5594,6 +5628,46 @@ CAP/BCAP codes); **Germany, Italy, Spain, the Nordics and the Gulf were not sear
 languages; and whether Clearcast requires an on-screen AI declaration in supers is **disputed between
 sources and unresolved** — its submission forms sit behind a login. **NOT CITABLE** either way.
 
+
+#### Pass 81 (2026-12-09) — sports rights in EMEA: **★★★ THE SHARPEST DATED TRIGGER ON THE PLANE IS A UK CODE THAT COMES INTO FORCE 2027-01-01, AND THE REGIME IS MUTUALLY BINDING ACROSS 21 STATES**
+
+**The instrument.** **AVMSD Article 14** lets each member state list "events of major importance for
+society" and — this is the part that creates the engagement — **obliges broadcasters in every member state
+to respect the lists notified by the others**. A Council of Europe note reports **21 member states have drawn
+up national lists**. The Commission's illustrative examples are the Olympics, the football World Cup and the
+European Championship. The Directive gives states wide discretion, and a 2020-era study found the Olympics on
+**every** notified list.
+
+**The dated trigger — UK.** Implementing the **Media Act 2024**, Ofcom **made the Listed Events (Coverage)
+Regulations 2026 on 2026-07-08**, and a **revised Code on Listed and Designated Events comes into force
+2027-01-01**, other than in relation to rights under contracts entered into before that date. Group
+structure as measured: the **FIFA World Cup Finals Tournament is Group A**; **Six Nations matches involving
+home countries are Group B**, where consent is given **automatically** if minimum "secondary coverage"
+requirements (e.g. highlights) are met. Ofcom also published a decision to **remove listed-events conditions
+from television broadcast licences**. The **Davies review** had recommended abolishing Group B entirely in
+favour of a single slate; Ofcom's implementation differs, so the two-group structure survives.
+
+⇒ **Twelve months is exactly the right engagement window**, and the Group B mechanism is the commercial
+opening: **automatic consent conditional on producing conformant secondary coverage** is a
+*machine-checkable* requirement attached to a *content-production* task. `compose/patterns.md` **P226**
+builds the determination gate and wires **P229**'s all-MIT highlight pipeline into the remedy —
+`roboflow/sports` (MIT, ★5,533) plus `AntoineBohin/soccer-ai-commentator` (MIT) generate the candidate
+highlight package to the minimum duration for human sign-off.
+
+**The forward risk worth telling a client.** The Commission is **evaluating the AVMSD with a review proposal
+in its 2026 work programme**, and its consultation explicitly asks **whether the Article 14 list rules are
+still adequate**; regulators have reported difficulty enforcing Article 14 in cross-border and digital
+settings. ⇒ **Build the per-territory rule table versioned, because the rules themselves are under review.**
+
+**Market context.** EMEA is the residual of a global **USD 65.82 bn** (SportBusiness) once North America
+takes 53.9% and APAC its share — and this KB has already recorded (line 3593) that incumbent broadcasters
+hold large shares of national sports rights in EMEA, which is precisely the buyer set for a determination
+system.
+
+⚠️ **The national lists of Germany, France, Italy and Spain were SEARCHED AND NOT RETURNED** in this pass —
+only the Article 14 framework and the 21-state count. Do not quote a country list other than the UK's. The
+primary sources could not be opened at all: **`www.ofcom.org.uk` fails DNS resolution in this environment**
+(`repos/trending.md` pass 81, `T110`).
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8450,6 +8524,50 @@ ads in regulated categories** in any secondary source; the ASCI PDF and the CAC 
 and **Japan (JARO), South Korea and Australia (ACMA/AANA) were not searched** on this plane, in any
 language.
 
+
+#### Pass 81 (2026-12-09) — sports rights in APAC: **★★★ THE TWO HARDEST OBLIGATIONS ON EARTH ARE HERE, AND INDIA'S IS THE ONLY ONE THAT COMPELS A PRIVATE PARTY TO HAND OVER THE LIVE SIGNAL ITSELF**
+
+**India — the strongest instrument on the plane.** The **Sports Broadcasting Signals (Mandatory Sharing with
+Prasar Bharati) Act, 2007** requires a broadcaster holding exclusive rights to a notified event to **share
+the live signal with Prasar Bharati** so Doordarshan and All India Radio can carry it free-to-air. The
+Ministry of Information and Broadcasting issued a **revised list on 2026-06-11**, superseding a May 2022
+order and sharply widening it: **all official ODIs, T20Is and Test matches played by India's men's and
+women's teams**, **ICC Test matches involving India**, **all Davis Cup matches featuring India**, and
+**Grand Slam singles finals**.
+
+⇒ **And the Act's limit is the commercial story.** It mandates **sharing, not acquisition**. The measured
+consequence: **FIFA World Cup 2026 broadcast rights went unsold in India**, producing a Delhi High Court
+case — a tournament played in North America, unavailable in the largest market in APAC, because the statute
+can compel a holder to share but cannot compel anyone to buy. **A rights holder therefore needs a per-fixture
+duty determination and proof of discharge; `compose/patterns.md` P227 builds it.** ⚠️ **Scope is moving:
+TRAI has *recommended* that apps and websites streaming live TV channels be **excluded** from signal sharing —
+a recommendation, not an enacted rule — so the platform-type dimension must be configurable, never
+hard-coded.**
+
+**Australia — the only regime that bars the purchase.** Under the **anti-siphoning scheme** (Broadcasting
+Services Act, Sch. 4), a subscription provider **may not acquire** rights to a listed event unless free-to-air
+has failed to secure them 12 weeks before the event, or a national broadcaster holds them. The list covers
+the Olympic Games, Australian national cricket team matches, the Australian Open, **every AFL game** and the
+NRL. ⇒ **This is the only instrument on the plane that regulates the transaction rather than the broadcast**,
+which makes the deliverable an **acquisition-eligibility clock** rather than a broadcast gate: the 12-week
+window is a date computation per fixture per platform. ⚠️ **The list was last updated in November 2024, and
+a 2023 proposals paper noted the scheme's three-year term expiring 2026-03-25; I could NOT confirm whether it
+was renewed or amended — see NOT CITABLE. Foxtel's CEO was publicly criticising the laws as late as
+February 2026, which indicates they were still in force then but is not a legal confirmation.**
+
+**The rest of the region, measured honestly.** On the *sports-rights* axis specifically I found **no
+instrument for China, Japan, South Korea, Singapore or Indonesia** — those jurisdictions appear in this
+pass's searches only on the generic AI-governance axis (China's labelling rules and its anthropomorphic-AI
+measures effective **2026-07-15**; **Korea's AI Basic Act in force 2026-01-22**; **Vietnam's Law on AI
+effective 2026-03-01**; **India's February 2026 IT Rules amendments requiring synthetic/deepfake labelling**;
+Singapore and Japan on voluntary frameworks such as AI Verify; **Australia with no mandatory AI guardrails**,
+though **ACMA has published sector papers on AI use in television, radio and news**). **That is an informed
+gap on the sports axis, not coverage.**
+
+**Adoption context for the region:** an April 2026 APAC media tracker found AI tools already embedded in
+regional newsroom workflows while labelling standards and accountability frameworks were still being drafted,
+and the Korea Press Foundation documented AI browsers converting publisher traffic into answer interfaces
+with revenue consequences. **Deployment is ahead of governance here, which is the inverse of EMEA.**
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -11390,6 +11508,52 @@ conflates four countries and will read one country's rule as the region's.** �
 cited by one secondary source as reinforcing a duty to signal advertising; no other source corroborated
 it — NOT CITABLE.**
 
+
+#### Pass 81 (2026-12-09) — sports rights in LATAM: **★★★ THERE IS NO LISTED-EVENTS REGIME IN THE REGION AND BRAZIL'S LAW POINTS THE OPPOSITE WAY — SO THE BUYER HERE IS THE CLUB, NOT THE BROADCASTER OR THE REGULATOR**
+
+**The measured absence first.** I searched for a listed-events, anti-siphoning or mandatory-signal-sharing
+regime anywhere in Latin America and **found none**. Given that the same searches returned the UK, EU,
+Indian and Australian instruments cleanly, **the absence is informative rather than a search failure** — but
+see NOT CITABLE for which countries were actually reached.
+
+**Brazil's instrument inverts the plane.** **Lei 14.205/2021 — the "Lei do Mandante"** — on the base of
+**Lei Pelé (Lei 9.615/98), art. 42**, assigns *direito de arena* **exclusively to the home club** (the
+*mandante*); where no mandante is defined, capture and transmission require **both clubs' consent**; **players,
+reserves included, receive 5% of the revenue in equal shares**; and the new rules **do not apply to
+transmission contracts signed before the law took effect**. ⇒ **That is a statute about concentrating a
+broadcast right in one private party, not about prising it open for the public.** Everywhere else on this
+plane the law takes exclusivity away from the holder; in Brazil the law hands it to one of them.
+
+⇒ 📌 **The commercial consequence, and it is the most actionable line in this section: THE BUYER IS THE CLUB.**
+In EMEA a studio sells a determination system to a broadcaster or platform; in India to a rights holder; in
+Brazil the party with a statutory right, a statutory distribution duty (the 5% pool) and no software is the
+**club** — or the league acting for its clubs. `compose/patterns.md` **P228** builds that ledger: mandante
+resolution, the **contract-vintage gate** that routes pre-Lei-14.205 fixtures to the grandfathered branch
+(**the expensive error if you get it wrong**), appearance data for the 5% split, and unauthorised-use
+detection over social clips with `roboflow/sports` (**MIT**, ★5,533).
+
+**And the market structure already rewards it.** For the 2026 World Cup, **CazéTV — an influencer-founded
+digital platform — held rights to all 104 matches in Brazil**, with SBT taking a 32-match package; the
+Brasileirão is split **non-exclusively** across **Amazon Prime Video** (five seasons, 2025-2029, with the
+CBF) and **YouTube** (2025-26 to 2027-28); Globo holds Copa do Brasil through 2026 with games sublicensed to
+Prime Video. **Non-exclusive, multi-platform, club-centric distribution is exactly the environment where a
+per-fixture rights ledger stops being optional.**
+
+**Second consecutive pass in which LATAM's position is a deliberate opposite rather than a gap.** Pass 80
+measured Brazil as the one jurisdiction on earth that **declined** the AI-labelling duty; pass 81 measures it
+as the one that **concentrates** a broadcast right the rest of the world dilutes. 🔵 **Stop reading LATAM as
+"behind" on the regulatory axis of this KB. It is pointed the other way, and the engagement follows the
+statute's beneficiary.**
+
+**Regional AI context (not sports-specific, but it frames the buyer).** One 2026 study counted **716
+AI-related regulatory instruments and proposals across 23 countries and territories**; **Peru** is furthest
+ahead (Law 31814 with its implementing decree in force); **Brazil's PL 2338/2023** remains in parliamentary
+debate; **Chile** has a risk-based bill plus a separate deepfake proposal; **Mexico's** federal AI law is
+still in Senate discussion; **Argentina** has non-binding national guidance with provinces acting alone
+(**Buenos Aires Province Decree 742/2026**). On the media axis specifically, **Grupo Globo and Televisa are
+redesigning workflows around AI-assisted production**, and newsrooms including **El Comercio (Peru)** and
+**Listín Diario (Dominican Republic)** have adopted AI policies requiring labelling and disclosure. ⚠️ **None
+of that is sports-rights law** — it is the compliance environment the club-side buyer already sits in.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -15181,7 +15345,7 @@ rather than merely a curiosity.
 them ride on DDEX metadata, and **no open tool writes DDEX MEAD**. The obligation is universal; the tooling
 is proprietary or absent.
 
-## Opportunities by region
+## Opportunities by region — the music performing-rights & DDEX metadata plane
 
 ### North America
 
@@ -16136,3 +16300,106 @@ silence for coverage.
 - **Retention and ownership of a signed clearance audit trail after an engagement remains untouched** —
   the same gap the `financial` and `healthcare` KBs have each declared open. On this plane it is
   sharper, because the `discloai` author argues the audit trail **is** the product.
+
+## Market size — pass 81 addendum (2026-12-09): sports media rights is **the first plane in this KB where two independent houses agree to within 2.3%**, and that tightness is the finding
+
+| Source | 2026 value | Growth | NA share | Forward view |
+| --- | --- | --- | --- | --- |
+| **SportBusiness** Global Media Report 2026 | **USD 65.82 bn** (record) | ~+15% YoY (2025 base reported slightly under USD 58 bn, so the rate is rounded) | **53.9%** (up from 46% in 2022) | **falls to USD 62.2 bn in 2027** |
+| **S&P Global Market Intelligence** (broader definition of rights spending) | **USD 67.34 bn** | **+9.6%** | **52%** | plateau rather than continued growth |
+
+**Spread: 1.02× — 2.3% apart.** Set that against this KB's and the fleet's own measurements: `healthcare`
+c28 recorded a **2.75×** dispersion for its plane, this KB recorded **3.77×** (pass 21) and **2.66×**
+(pass 20), and **passes 77, 78, 79 and 80 each concluded the plane was "not sized at all."**
+
+⇒ ***!!! **THE DISPERSION OF A MARKET FIGURE MEASURES HOW OBSERVABLE THE MARKET IS, NOT HOW GOOD THE
+ANALYSTS ARE.** Sports media rights are **contracted, dated and publicly announced**; dose-monitoring
+software revenue, advertising-clearance spend and circulation software are **inferred from proxies**. Same
+analyst houses, same year, two orders of magnitude difference in agreement.*** !!!*** 📌 **NEW FLEET RULE —
+cheap, and it applies to all 12 KBs: before quoting a market range, ask whether the underlying transactions
+are published. If they are, expect agreement and quote the NUMBER. If they are not, quote the DIRECTION
+only. This replaces "always quote a range" with a test for which to quote.**
+
+⚠️ **The one caveat that matters commercially:** both houses attribute the 2026 peak to **event cycles** —
+the **FIFA World Cup in North America** plus the **Winter Olympics** — and both see 2027 lower. **A 2026
+figure quoted into a 2027 engagement overstates the plane by roughly 5% on SportBusiness's own forecast
+(65.82 → 62.2).** Quote the 2027 number in any multi-year proposal.
+
+**Concentration, which decides who to call:** North America is **53.9%** of global value and **the NFL and
+NBA together are 30% of all global media rights value**. Two leagues, a third of the world's spend.
+
+### Gaps and NOT CITABLE — pass 81
+
+🔴 **(a) NO PRIMARY REGULATORY TEXT WAS READ IN THIS PASS, and the cause is measured, not asserted.**
+`WebFetch` on **`www.ofcom.org.uk`** — the authority that makes the listed-events Code, the single most
+load-bearing source for the EMEA section — fails with **`getaddrinfo ENOTFOUND`**, the DNS mechanism
+`healthcare` T95 recorded. 🟢 **Positive control in the same pass: `github.com`, `raw.githubusercontent.com`
+and `gitlab.com` resolve and serve — every licence byte count in this pass came from them.** ⇒ **Everything
+in the four region sections above is SECONDARY**: AVMSD Art. 14 and the 21-state count, the Listed Events
+(Coverage) Regulations 2026 and the 2027-01-01 Code date, the Group A/B assignments, the Media Act 2024, the
+Sports Broadcasting Act of 1961 and the 2026-06-10 House Judiciary hearing, the Sports Broadcasting Signals
+Act 2007 and the 2026-06-11 MIB list, the Australian anti-siphoning scheme, Lei 14.205/2021 and Lei Pelé
+art. 42. **Verify before any of it enters a client deliverable.**
+
+🔴 **(b) The FCC sports blackout rules were SEARCHED AND NOT FOUND.** I expected to find a 2014 repeal and
+**did not retrieve it**. Do not assert that the blackout rules were repealed, or that they survive.
+
+🔴 **(c) Australia's anti-siphoning scheme renewal is UNRESOLVED.** A 2023 proposals paper noted the
+scheme's three-year term expiring **2026-03-25**; I could not confirm renewal or amendment. The list is
+reported as last updated **November 2024**. Public criticism by Foxtel's CEO in **February 2026** indicates
+the laws were still in force then — **that is an inference from commentary, not a legal confirmation.**
+
+🔴 **(d) The national listed-event lists of Germany, France, Italy and Spain were searched and NOT
+returned.** Only the Article 14 framework and the Council of Europe's 21-state count were reached. **Quote
+no country list other than the UK's.**
+
+🔴 **(e) LATAM coverage beyond Brazil is thin and I state it plainly.** The regional absence of a
+listed-events regime is based on searches that returned the UK/EU/India/Australia instruments cleanly, but
+**Mexico, Argentina, Chile, Colombia, Peru and Uruguay were NOT individually censused on the
+sports-rights axis.** Of Brazil I did reach the governing statutes; the 2026 Brazilian search returned
+**no 2026 sports-broadcast instrument**, which is a measured negative for that year only.
+
+🔴 **(f) No APAC sports-rights instrument was found for China, Japan, South Korea, Singapore or Indonesia.**
+Those jurisdictions appear in this pass only on the generic AI-governance axis. **An informed gap on the
+sports axis, not coverage.**
+
+🔴 **(g) SUB-SAHARAN AFRICA AND THE MIDDLE EAST WERE NOT MEASURED ON THIS PLANE — seventh consecutive pass
+for Sub-Saharan Africa.** Given that sports rights are the single largest driver of pay-TV subscription in
+both regions, this is the most commercially significant standing gap in this KB.
+
+🔴 **(h) The vendor tier is described from secondary sources only.** Rightsline, FADEL, Imagen, KORE
+Software (cited at 700+ organisations), ONEcompact and ScorePlay (reported USD 13 M raise) come from
+market-map and SEO-style pages; **no vendor documentation was read and no avails/eligibility feature
+comparison exists in what I reached.** The WSC Sports, AWS/FOX and IBM/Wimbledon deployments come from trade
+coverage and vendor announcements; **the vendor accuracy and speed claims (e.g. "90%+ of key moments",
+"10× faster than manual editing") are SELF-REPORTED and were not independently verified.**
+
+🔵 **(i) STRUCTURAL DEFECT FIXED IN THIS PASS, after three passes documented it and declined to act.**
+`## Opportunities by region` appeared **exactly twice** — the canonical tree at line 91 and a second bare
+copy inside the music performing-rights / DDEX block — which makes a compiler reading this file by heading
+produce **two region trees and double-bucket every opportunity in them**. The earlier note declining to fix
+it reasoned that *"cross-references in `compose/patterns.md` resolve to the current layout"*; **measured
+today, `compose/patterns.md` contains ZERO references to `Opportunities by region`**, so that reason did not
+hold. The second heading is now
+`## Opportunities by region — the music performing-rights & DDEX metadata plane`, which **matches the
+convention already used by the eight other variant headings in this file** (passes 57-62, 66, 71). **Only the
+heading line changed; no content was touched, and the bare-heading count is now 1.** ⚠️ **I deliberately did
+NOT assert a pass number in the new heading**: the block sits between the pass-62 and pass-66 sections and its
+prose references pass 63, but I could not establish its authorship with certainty, and a wrong number is
+worse than none. **The two prose cross-references that point at `intel/market.md → Opportunities by region →
+LATAM` / `→ EMEA` (`agents/top.md` line 3167, `verticals/solutions.md` line 1910) now resolve
+unambiguously to the canonical tree, which is what they meant.**
+
+🟢 **(j) PASS 80's "CAUSE UNKNOWN" ON ZERO-REF REPOSITORIES IS CLOSED.** This file previously recorded
+*"the cause of the two zero-ref repositories is unknown and I declined to guess."* Measured this pass on
+`prathm7181/psychic-memory`: `search/repositories` reports it live (`total=1`, pushed 2026-04-06) while
+`git ls-remote` returns **0 refs**, and the search response carries **`size: 0`** — **a repository created
+and never pushed to**. See `repos/trending.md` pass 81 `T111`. **Add `size` to every census projection and
+treat `size: 0` as "no code".**
+
+🟢 **What is sayable to a client WITHOUT reservation from this pass:** the licence facts measured by byte-read
+today (eleven canonical MITs at 1,063-1,114 B; the Apache-2.0 anchor confirmed byte-exact at two new owners;
+the four genuine licence absences at 17 path variants; the two R/CRAN false negatives resolved from
+`DESCRIPTION`), the GitHub census counts, the star/fork/push metadata, the fact that
+`github.com/statsbomb/statsbombpy` is a redirect to `hudl/statsbombpy`, and that
+`Open-Streaming-Platform`'s GitHub mirror and GitLab primary are at the same commit `c80df07`.

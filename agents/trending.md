@@ -9,6 +9,59 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 92: the platform–publisher news-remuneration & mandatory-bargaining plane — **the agent layer is ONE repository at 0 stars, and the duty's own term of art is 15-for-0 against publishing houses named "Press"**
+
+**What is new on this plane this week, and it is a regulator's auditor rather than a release.** The
+movement is not in code. Within the last fortnight: France **definitively adopted** its
+neighbouring-rights enforcement law on **2026-11-19**, empowering Arcom to order disclosure of the data
+behind publisher remuneration and to **set the remuneration itself** after three months of failed
+negotiation, with reported penalties to **1% of global turnover**; and Australia's **ATO issued its
+practice guidance on the News Bargaining Incentive charge on 2026-12-01**, applying from FY **2025-26**.
+Two hard duties, eleven days apart, and **no repository moved in response to either**.
+
+**The one on-plane artefact, and it deserves its position despite 0 stars.**
+[`bruce-afruz/arpp`](https://github.com/bruce-afruz/arpp) — **MIT**, licence byte-read at **1,071 B** and
+confirmed canonical, created **2026-09-17**, pushed **2026-09-21**, **0★**. It is the only repository
+found on Earth that emits an **agent-use receipt**: a signed record binding an agent's *declared purpose*
+to an exact HTTPS resource and content revision, without carrying prompts or source content. That is
+structurally the artefact France's new law compels. Its sibling
+[`arpp-integrations`](https://github.com/bruce-afruz/arpp-integrations) (MIT, 0★) ships publisher-side
+starters for Node, PHP, .NET, Shopify, WordPress and OpenCart — **by the same author, which the README
+states openly**, so the protocol still has **zero independent implementations**. 🟢 **Its README is the
+most honest on any plane this KB has measured**: it says in plain text that it is *"not a legal
+compliance service and not an IANA-registered scheme, media type or link relation"*, and it names the
+one contribution it wants — port the verifier and reproduce `test-vectors/v0.1.json`.
+🔵 **And it is EMEA-authored (Lithuania): the first time in this KB that the sole on-plane repository
+sits in the one region whose law actually compels the data it produces.**
+
+**The agentic census, and it is a measured zero on 7 of 12 tokens.** `"news media bargaining"` **0**,
+`"news bargaining"` **0**, `"press publishers right"` **0**, `"news remuneration"` **0**,
+`"journalism compensation"` **0**, `"content usage reporting"` **0**, `"usage attestation"` **0**.
+Negative control `zzqqxx-invented-negative-control-token` **0**; positive control `"news publisher"`
+**202**, same instrument, same minute. The non-zero tokens resolve to three near-misses worth naming so
+nobody chases them: [`JWattjr/genlayer-final-offer-arbitration`](https://github.com/JWattjr/genlayer-final-offer-arbitration)
+(0★, **no licence**) implements binary **final-offer arbitration** — the exact mechanism the Australian
+Code and the Californian bill turn on — as a **blockchain settlement demo**;
+[`BenjaminStubina/ExtraExtra`](https://github.com/BenjaminStubina/ExtraExtra) (0★, no licence) is a
+reader *workaround* for Meta's Canadian news block, i.e. an artefact of the law's failure rather than its
+implementation; and `Mitsuhide777/PublisherRights` is an empty 2018 repository.
+
+**⚠️ The vocabulary trap, and it is a class the fleet has not catalogued before.** `"press publisher"` —
+the central term of the EU's Article 15 right — returns **15 repositories of which ZERO are on-plane**.
+Every one is a publishing *house* whose name contains the word "Press"
+(`maplewingpress/maplewingpress`, "publisher of MapleWing Dreams"; `thatvetguy/weevetspress-site`;
+`aabid-digimark/spectrapress.org`), a Pressbooks WordPress theme, or one of five WordPress auto-posting
+agents. This is a **proper-noun collision** — distinct from acronym occupation (pass 88's HFSS/Ansys),
+generic English (pass 39), stemming (pass 88) and prefix expansion (pass 89's `age`→`agent`). **No query
+rewrite recovers it**, because the collision is in the world, not in the tokeniser. Read the rows.
+
+**What a client can be told without reservation this week.** Money has moved under exactly one of these
+laws: Canada's collective received **C$102M from Google in January 2026** and distributed **over C$96M to
+459 eligible news businesses** in year one — and a **CRTC independent auditor found ~60% of it was paid
+before the applications were verified**, with clawbacks reported. **The regulator has documented the
+absence of the precise artefact whose open-source supply is zero.** That, not a model release, is the
+week's actionable fact on this plane.
+
 ## 2026-12-09 — pass 91: the advertising-quantity & as-run minutage plane — **the duty here is pure ARITHMETIC over a log, the agent layer is zero on 7 of 10 tokens, and a pending US bill would make the measurement software itself the legal defence**
 
 **What is new on this plane this week, and it is the deregulation.** The newest movement is not code, it is

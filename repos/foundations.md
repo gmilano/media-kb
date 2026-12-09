@@ -8949,3 +8949,128 @@ That one sentence converts the copyleft problem into a non-problem.**
 - 🟢 **`Netflix/vmaf` is NOT unlicensed**, despite its `NOASSERTION` badge: the file (2,833 B) self-declares
   **`SPDX short identifier: BSD-2-Clause-Patent`** — permissive, with an express patent grant. The
   classifier simply does not emit that id.
+
+## Pass 92 (2026-12-09) — the news-remuneration substrate: **the evidence layer is permissive, the platform layer is 100% copyleft, and this pass retires both of the fleet's line-based MIT recipes**
+
+### The substrate by layer
+
+There is no "news remuneration" stack. What exists is a three-layer evidence stack that has to be
+assembled, and the licence split runs straight across it.
+
+| Layer | Repo | Licence | Stars | Why it is load-bearing here |
+|---|---|---|---|---|
+| Raw evidence | [allinurl/goaccess](https://github.com/allinurl/goaccess) | **MIT** | 21,199 | Parses the access log directly. Compelled evidence has to come from the log, not from a JS beacon a platform can decline to fire |
+| Crawler identity | [ai-robots-txt/ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | **MIT** | 4,300 | The maintained user-agent list that lets you say "this hit was an AI crawler, that one was a human referral" |
+| Referral attribution | [umami-software/umami](https://github.com/umami-software/umami) | **MIT** | 40,690 | The permissive half of "what traffic did the platform actually send back" |
+| Referral attribution | [usefathom/fathom](https://github.com/usefathom/fathom) | **MIT** | 8,037 | Lighter alternative; pushed 2026-03-18 |
+| Aggregation | [duckdb/duckdb](https://github.com/duckdb/duckdb) | **MIT** | 43,906 | Per-article aggregation in-process, no data egress — the right shape for evidence under a disclosure order |
+| Content matching | [1e0ng/simhash](https://github.com/1e0ng/simhash) | **MIT** | 1,038 | Matches a platform's rendered snippet back to the source article. ⚠️ unmaintained since 2022-03-24 |
+| Rights + receipts | [bruce-afruz/arpp](https://github.com/bruce-afruz/arpp) | **MIT** | 0 | Signed manifests and agent-use receipts; the only on-plane protocol |
+| Platform analytics | [plausible/analytics](https://github.com/plausible/analytics) | ⛔ AGPL-3.0 | 30,064 | Complete, self-hostable — and network copyleft |
+| Platform analytics | [matomo-org/matomo](https://github.com/matomo-org/matomo) | ⛔ GPL-3.0 | 22,092 | The most complete; default branch `6.x-dev` |
+| Platform analytics | [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) | ⛔ GPL-2.0 | 2,705 | Older; licence file spelled `LICENCE` |
+| Transformation | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | Apache-2.0 (per project) | not measurable here | The usual modelling layer — **and it is invisible to this session's census instrument; see below** |
+
+🟢 **Permissive total on the evidence layer: 119,041★ across seven MIT repositories.**
+⛔ **Copyleft total on the platform layer: 54,861★ across three repositories.**
+⇒ **An engagement can build the evidence pipeline entirely MIT.** It cannot adopt a finished analytics
+*platform* permissively. Build the pipeline; do not fork Matomo.
+
+### 🥇🥇🥇 `T217` — **BOTH of the fleet's line-based MIT normalisations are wrap-dependent, and this pass replaces them with one that is not.** Pass 88's anchor is confirmed, and its recipe is retired.
+
+Pass 88 reported that MIT "collapses to `244c9ed9d8b2` across six owners once you delete the copyright
+**LINE** rather than count it". **The value is right. The recipe that produces it is unsafe.** Measured
+today over seven MIT licence files from seven independent owners:
+
+| Recipe (named inline, as the fleet requires) | Converging owners / 7 | Verdict |
+|---|---|---|
+| `grep -vi copyright` → strip whitespace → sha256, 12 hex | 3 | ⛔ **Invalid.** Deletes MIT's only *obligation* |
+| `grep -viE '^[[:space:]]*copyright'` → strip whitespace → sha256, 12 hex (**pass 88's recipe**) | 4 → `244c9ed9d8b2` | ⚠️ **Reproduces, but wrap-dependent** |
+| Same, plus title normalisation | 6 → `eaf9b7a559ea` | ⚠️ Better, still wrap-dependent |
+| **Strip ALL whitespace FIRST, drop optional title, then excise the span `Copyright…Permissionisherebygranted`** → sha256, 12 hex | **7 / 7 → `eaf9b7a559ea`, normalised length 859** | 🟢 **Wrap-independent. Adopt this** |
+
+**Why the line-based recipes fail, and it is not a rounding error.** MIT contains the word *copyright*
+**three** times, in three different clauses, and only one of them is the notice:
+
+1. `Copyright (c) <holder>` — the notice, which *should* be excised.
+2. `The above copyright notice and this permission notice shall be included in all` — **the attribution
+   obligation, the single condition MIT imposes.**
+3. `AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM…` — **the liability limitation.**
+
+An unanchored `grep -vi copyright` deletes **all three**, so what gets hashed is a licence with no
+obligation and no liability cap — and the residue begins with the dangling fragment
+`copies or substantial portions of the Software`, whose exact content depends on **where the publisher's
+text happens to wrap**. Anchoring to `^copyright` fixes clause 2 but not clause 3: in
+[`1e0ng/simhash`](https://github.com/1e0ng/simhash) the line break falls so that **`COPYRIGHT HOLDERS BE
+LIABLE…` starts a line**, so the anchored recipe deletes the entire liability limitation from a file
+whose text is otherwise **character-for-character canonical**. Proof: with whitespace removed first,
+`simhash` hashes **identically** to the other six at `eaf9b7a559ea`.
+
+⇒ ***!!! **A LINE-BASED LICENCE NORMALISATION HASHES THE PUBLISHER'S TEXT-WRAP SETTINGS, NOT THE
+LICENCE. Pass 86 concluded that `sha256ns` is a text-identity column and not a licence-identity column;
+this pass shows the line-based "normalised" columns are not even a text-identity column — they are a
+FORMATTING column. Normalise whitespace BEFORE excising anything.*** !!!***
+
+🟢 **Negative controls, both run, both pass — the anchor discriminates:**
+
+| Control file | Normalised length | Wrap-independent hash | Result |
+|---|---|---|---|
+| Canonical MIT (7 owners) | 859 | `eaf9b7a559ea` | Converges |
+| `NBrain-Studio/nbrain-dicom-dose-sr-radiation-audit` `LICENSE` (healthcare `T93`'s mutilated MIT) | **544** | `a11b25921f20` | ⛔ **No collision — correctly falsified** |
+| `apache/superset` `LICENSE.txt` (Apache-2.0) | 9,286 | `6e59e7074097` | ⛔ No collision across families |
+
+📌 **And it re-confirms healthcare `T93` from a second industry, 9 days on:** that file is still
+**746 B** and is short by **315 characters of normalised body** (859 − 544). The byte-threshold
+falsifier ("an MIT under ~1,000 B is mutilated") holds, and now there is a hash that says so
+positively rather than by inference.
+
+### 🥇🥇🥇 `T218` — **the fleet's 8-path licence probe cannot resolve a default branch in this environment, because `gh api repos/{slug}` is REFUSED — and that produced 6 false absences out of 10 in my own first run**
+
+Pass 86 warned that the probe "never resolves the default branch". It is worse here than that warning
+implies, and the cause is this environment's channel, not the recipe:
+
+- `gh api repos/{owner}/{repo}` returns **empty output for every slug tried** (10/10). Only
+  `search/repositories` is permitted. My script's `|| main` fallback therefore fired silently **every
+  time**.
+- Probing `main` produced **`NO_LICENCE_AT_8_PATHS` for 6 of 10 repositories** — including
+  `matomo-org/matomo`, `plausible/analytics` and `allinurl/goaccess`, all of which **do** carry a
+  licence file and all of which GitHub's own SPDX field had already reported.
+- The real branches: **5 are `master`** and **`matomo-org/matomo` is `6.x-dev`** — neither `main`, nor
+  `master`, nor `trunk`, nor the `5.x` that pass 86 found on opencv.
+
+🟢 **The fix, and it costs nothing:** `search/repositories` **already returns `default_branch` in the
+same payload** as stars, SPDX and dates. Take the branch from the batch you are already running.
+After the fix: **10/10 licences read, 0 false absences.**
+⇒ ***!!! **A "NO LICENCE" FINDING IS NOT PUBLISHABLE UNLESS THE PROBE PRINTS THE BRANCH IT USED.
+Six of ten is not a tail risk; it is the majority of a batch. Any KB row in the fleet reading
+"no licence at 8 probed paths" that did not name its branch should be re-measured.*** !!!***
+
+### 🥇🥇 `T219` — the census instrument's **silent omission** reproduces, and this time the omitted slug is provably alive
+
+Requested 12 slugs in one batched `repo:` query; `total_count` came back **11**, HTTP 200, **no error**.
+The missing slug was **`dbt-labs/dbt-core`**. Isolated, it returns **HTTP 422** — *"the listed users and
+repositories cannot be searched either because the resources do not exist or you do not have permission
+to view them"* — which is **false**: `git ls-remote https://github.com/dbt-labs/dbt-core HEAD` resolves
+to **`27e9c3d1747d325b4ed5a67c4b5da86bf8c72484`**.
+
+📌 This is the third independent reproduction of pass 85's silent-omission defect, and it adds the
+negative-control signature the fleet lacked: for a **non-existent** repo, `git ls-remote` does not
+error cleanly — it fails with **`could not read Username for 'https://github.com'`**, because git
+cannot distinguish missing from private. So the signature pair is:
+
+| `git ls-remote` outcome | Meaning |
+|---|---|
+| Prints a SHA | Repo exists and is readable |
+| `could not read Username` | Missing **or** private — not a proof of absence |
+
+⇒ **A 422 from search is not evidence of non-existence, and `ls-remote` success is the only positive
+existence proof this environment has.** One `per_page` count check (`returned == requested`) catches the
+omission; without it, a well-known Apache-2.0 repository would have been published as absent.
+
+### 🔵 Correction to this file's own earlier content, stated here rather than edited
+
+Nothing in `repos/foundations.md` is rewritten by this pass. But `T217` above **supersedes the MIT
+normalisation recipe described in this file's pass 88 section**: that section's *value*
+(`244c9ed9d8b2`) is confirmed on four owners today, while its *method* is now known to hash text-wrap
+position. Readers should use the wrap-independent recipe and the `eaf9b7a559ea` anchor. The pass 88
+text is left intact so the history stays auditable.

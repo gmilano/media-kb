@@ -9950,3 +9950,154 @@ match a licence on WORDS first, then confirm the variant with one targeted `grep
 has at least two, GPL-2.0 has at least two — not one canonical hash pair. A pass that flags the `{}` Apache
 file or the `59 Temple Place` GPL-2.0 file as "non-canonical" is reporting a false positive on a perfectly
 ordinary licence.**
+
+## Pass 92 (2026-12-09) — the platform–publisher news-remuneration & mandatory-bargaining plane: **the hardness hierarchy is EMEA > APAC > NORTH AMERICA > LATAM, and this is the first plane in 92 passes where the two hardest regimes demand MUTUALLY USELESS artefacts — which is itself the sufficient explanation for a zero agent layer**
+
+### 🥇🥇🥇 The structural finding: the duty is hard in two regions and they disagree about *what to measure*
+
+Every previous plane in this KB has found regions differing in **how hard** a duty is, or **when** it
+bites. This one is different: Australia and France both impose a severe, dated, enforceable duty, and
+the artefacts they require **cannot be reused for each other**.
+
+- **France** (adopted **2026-11-19**): Arcom may **order disclosure of the data** behind remuneration
+  and **set the remuneration itself** after three months of failed negotiation; reported penalties to
+  **1% of global turnover**. The duty is *per-article usage and attributable value* and nothing else.
+- **Australia** (ATO practice guidance **2026-12-01**, charge applying from FY **2025-26**): a **charge
+  on the platform's Australian digital-advertising revenue** above a reported **A$250M** threshold.
+  **Content usage is not an input** — deliberately, because the 2021 Code let platforms escape by
+  removing news.
+- **Canada** (Online News Act): eligibility turns on **newsroom hours** — *labour*, a third quantity
+  again.
+
+⇒ ***!!! **THREE HARD REGIMES, THREE DISJOINT MEASURED QUANTITIES: PLATFORM REVENUE, ARTICLE USAGE,
+JOURNALIST HOURS. There is no portable artefact, so there is nothing for open source to converge on.
+This KB has repeatedly explained empty middle layers by weak substrate or absent obligation (passes 86,
+91). This plane has a STRONG obligation and an ADEQUATE substrate and is still empty — because the
+regimes do not agree on the unit of account.*** !!!***
+
+### 🥇🥇🥇 The agent layer is a measured zero, on 7 of 12 on-duty tokens
+
+`gh api search/repositories`, 2026-12-09, every multi-word token quoted: `"news media bargaining"` **0**,
+`"news bargaining"` **0**, `"press publishers right"` **0**, `"news remuneration"` **0**,
+`"journalism compensation"` **0**, `"content usage reporting"` **0**, `"usage attestation"` **0**.
+Negative control `zzqqxx-invented-negative-control-token` **0**; positive control `"news publisher"`
+**202**. 🟢 **The zeros are measured on a working instrument in the same minute as the controls.**
+
+The five non-zero tokens yield exactly **one** genuinely on-plane repository:
+[`bruce-afruz/arpp`](https://github.com/bruce-afruz/arpp) — MIT, **0★**, created 2026-09-17, signed
+publisher rights manifests and **agent-use receipts**. The others are a blockchain final-offer
+arbitration demo, a reader workaround for Meta's Canadian news block, and an empty 2018 repo.
+
+### 🥇🥇 EMEA leads, and for the first time in this KB the reason is a COMPELLED-DISCLOSURE power
+
+France is the only jurisdiction measured on this plane that can force a platform to open its books to a
+regulator *and* set the price administratively. It is also the only one with a penalty history on the
+duty: **€500M** for breaching 2020 injunctions, **€250M** over commitments, and interim measures on
+**2026-07-08** ordering **Meta** to resume good-faith negotiation and provide publishers with financial
+data **within 15 days**. ⚠️ **And the open legal question on the plane is EMEA's too:** a Court of
+Appeal has reportedly held the press publishers' right is **not** a right to remuneration but an
+exclusive right to authorise or prohibit — commentary on Art. 15 divides sharply on this, and it
+determines whether a publisher is owed money or merely owed a negotiation.
+
+### 🥇🥇 The AI-answer-engine escalation lands on this plane, not on the opt-out plane
+
+A French press alliance has complained to the Autorité that **Google AI Overviews breach the 2022
+commitments**, and the Autorité's president is reported to have said protected content used by AI
+Overviews must be remunerated under neighbouring rights. 📌 **This is the bridge from this KB's pass 30
+(answer-engine discovery) and pass 84 (asset-level rights expression) to a PAYMENT duty**: the earlier
+passes measured the technical opt-out layer, where supply exists. The remuneration layer, where the
+money is, has zero supply.
+
+### 🥇 North America: the law works, and the regulator's own auditor found the artefact missing
+
+Canada is the only regime on Earth where money has demonstrably moved under a bargaining law: the
+Canadian Journalism Collective received **C$102M from Google in January 2026** (reported C$102.5M,
+indexed), began paying in **March 2026**, and distributed **over C$96M to 459 eligible news businesses**
+in year one. Google's exemption runs **five years from 2024-10-28**. **Meta has paid nothing and blocked
+Canadian news instead.** ⇒ **The finding that makes this sellable:** a CRTC independent auditor found
+**~60% of year-one funds were paid before applications were verified**, with clawbacks reported. **The
+regulator has documented, in writing, the absence of the exact artefact that has zero open-source
+supply.**
+
+**The United States has no federal duty and the state route has mostly failed.** California's Journalism
+Preservation Act was **shelved** in favour of a 2024 Google agreement (reported ~$125M over five years,
+state and Google combined, with funding described as shrinking); Oregon's **SB 686** failed **15–14** in
+2025 after Meta threatened to pull news as it did in Canada, with **SB 1580** refiled for the 2026 short
+session and its outcome unconfirmed; Illinois' **SB 1732** did not advance; Washington and Hawaii
+pursued **platform taxes** rather than bargaining. 📌 **Fourth consecutive region-comparison in this KB
+where North America is not the leader on technical rules** — consistent with healthcare `c28` and
+financial `c28`.
+
+### 🥇 APAC is second, and the strongest instrument in the region was weakened by a TRADE DEAL rather than by a court
+
+**Australia** is the hard case (above). **Indonesia** is the instructive one: **Perpres 32/2024**
+(Publisher Rights) is in force, but in January 2026 **KTP2JB**, the committee that oversees it, reported
+platform compliance as **"relatively low"**, with platforms **refusing to provide data** on technical
+grounds. In February 2026 the Press Council and media organisations asked for the Perpres to be
+**upgraded into primary legislation**. Then a **US trade deal** intervened: Indonesia's government
+agreed **not to require platforms to enter paid licensing or revenue-sharing arrangements with press
+companies**, while other cooperation remains possible; the Press Council's position is that the deal
+**does not remove, delay or cancel** Perpres 32/2024. ⇒ ***!!! **A NEW WEAKENING MECHANISM FOR THIS
+KB's CATALOGUE. Pass 88 recorded duties going backwards by COURT ANNULMENT (Chile), REPEAL BILL
+(Argentina) and NARROWING (Korea). This is the first by TRADE AGREEMENT — an instrument no media
+regulator is party to and no compliance roadmap models.*** !!!***
+
+### 🔵 LATAM is last, and the reason is simple non-enactment
+
+Brazil's news-bargaining obligations sit in **Article 21 of PL 2370**, a copyright-reform bill, covering
+platforms with **≥2M Brazilian users** and excluding messaging services; the provisions originated in
+the 2020 "Fake News" bill **PL 2630**. **No 2026 status update was locatable.** What Brazil *did* pass
+on **2026-12-03** was a different instrument — the Chamber of Deputies approved, **311–160 with 2
+abstentions**, a bill expanding **CADE's** powers over large platforms, now before the Senate. That is
+**competition law, not news remuneration**, and conflating the two would misinform a client.
+📌 **Note the inversion against this KB's recent passes:** passes 89 and 91 both found LATAM *leading*.
+On this plane it trails — so "LATAM leads on platform duties" is not a transferable prior either.
+
+### 🥇🥇🥇 `T217` — both of the fleet's line-based MIT normalisations hash the publisher's TEXT-WRAP settings; pass 88's anchor value is confirmed and its recipe is retired
+
+Measured over seven MIT files from seven independent owners. Pass 88's anchored recipe reproduces
+**`244c9ed9d8b2`** on 4/7 — **the value is right**. But MIT contains the word *copyright* three times
+(the notice, the **attribution obligation**, the **liability limitation**), so a line-based deletion
+removes clauses depending on where the text wraps: unanchored deletion strips the obligation from all
+seven, and the anchored form strips the **entire liability limitation** from
+[`1e0ng/simhash`](https://github.com/1e0ng/simhash), whose text is otherwise character-for-character
+canonical. 🟢 **Replacement, wrap-independent by construction — strip ALL whitespace first, drop the
+optional title, then excise the span `Copyright…Permissionisherebygranted`, sha256, 12 hex:
+`eaf9b7a559ea` at normalised length 859, converging 7/7** across byte counts 1,070–1,110 and line counts
+7–21. Negative controls hold: healthcare `T93`'s mutilated 746 B MIT → `a11b25921f20` (length **544**,
+short by 315), Apache-2.0 → `6e59e7074097`. Full derivation in `repos/foundations.md`.
+
+### 🔴 `T218`/`T219` — two instrument defects found in my own channel, and the first one is the fleet's worst so far by rate
+
+**`T218`:** `gh api repos/{owner}/{repo}` is **refused in this environment** (empty output, 10/10
+slugs); only `search/repositories` works. The fleet's 8-path licence probe therefore falls back to
+`main` **silently**, which produced **6 false `NO_LICENCE_AT_8_PATHS` findings out of 10** — Matomo's
+default branch is **`6.x-dev`**, and five others are `master`. 🟢 Fix: `search/repositories` already
+returns `default_branch` in the payload you are already fetching; after the fix, **10/10 read, 0 false
+absences**. ⇒ **No "no licence" row is publishable unless the probe prints its branch.**
+**`T219`:** pass 85's silent-omission defect reproduces a third time — a 12-slug batch returned
+`total_count: 11`, HTTP 200, no error, omitting **`dbt-labs/dbt-core`**, which 422s in isolation
+claiming it does not exist while `git ls-remote` resolves it to
+**`27e9c3d1747d325b4ed5a67c4b5da86bf8c72484`**. New negative-control signature: for a missing repo
+`ls-remote` fails with **`could not read Username`**, so absence is never proven by `ls-remote`, only
+presence.
+
+### 🥇 `T220` — a fifth contamination class: the PROPER-NOUN collision
+
+`"press publisher"` returns **15 repositories and zero are on-plane** — every hit is a publishing house
+whose name contains "Press" (`maplewingpress`, `weevetspress`, `spectrapress`), a Pressbooks theme, or a
+WordPress auto-poster. Distinct from all four classes the fleet has catalogued: acronym occupation
+(pass 88, HFSS/Ansys), generic English (pass 39), stemming to a root (pass 88), prefix expansion
+(pass 89, `age`→`agent`). ⇒ **When a duty's term of art is also a routine component of organisation
+names, no query rewrite recovers it. Read the rows.** 📌 And it extends healthcare `T97`'s only
+surviving vocabulary law — *the token naming the artefact is clean, the one naming the concept is
+noise* — to a sixth industry: here the artefact tokens (`"usage attestation"`,
+`"content usage reporting"`) are clean **and empty**, while the concept token is noisy and also empty.
+
+### 🔵 What this plane is, in one line
+
+**Obligation STRONG and dated in two regions (France 2026-11-19, Australia ATO 2026-12-01); money
+PROVEN to move in a third (C$102M, Canada, January 2026); substrate ADEQUATE and permissive (119,041★
+across seven MIT repositories); application layer EXACTLY ONE repository at 0★; evidence layer a
+measured ZERO.** The first plane in 92 passes to be empty despite having both a hard duty and a good
+substrate — because the duties disagree about what to count.

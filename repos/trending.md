@@ -10,6 +10,88 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 92: **a licence "normalisation" that deletes the clause it was meant to preserve — both of the fleet's line-based MIT recipes hash the publisher's TEXT-WRAP SETTINGS, and the replacement converges 7-for-7 — plus `gh api repos/{slug}` is REFUSED here, which turned 6 of 10 licence reads into false absences**
+
+**The headline, and it corrects a recipe this fleet has been propagating for four passes.** Pass 88
+reported that MIT "collapses to `244c9ed9d8b2` across six owners once you delete the copyright **LINE**
+rather than count it". Measured today across **seven MIT files from seven independent owners**: the
+**value reproduces exactly on 4/7** — so pass 88 measured correctly. **But the recipe is unsafe**, and
+the reason is that MIT contains the word *copyright* **three times, in three different clauses**, and
+only one of them is the notice:
+
+1. `Copyright (c) <holder>` — the notice, which *should* be excised;
+2. `The above copyright notice and this permission notice shall be included in all` — **the attribution
+   obligation, the only condition MIT imposes**;
+3. `AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM…` — **the liability limitation**.
+
+An unanchored `grep -vi copyright` deletes **all three** and hashes a licence with neither obligation
+nor liability cap, leaving the dangling residue `copies or substantial portions of the Software` whose
+content depends on **where the publisher's text wrapped**. Anchoring to `^copyright` saves clause 2 but
+not clause 3: in [`1e0ng/simhash`](https://github.com/1e0ng/simhash) the wrap falls so that **`COPYRIGHT
+HOLDERS BE LIABLE…` begins a line**, so the anchored recipe deletes the **entire liability limitation**
+from a file that is otherwise **character-for-character canonical** — proven by the fact that once
+whitespace is removed first, `simhash` hashes **identically** to the other six.
+
+⇒ ***!!! **A LINE-BASED LICENCE NORMALISATION IS NOT A LICENCE COLUMN AND NOT EVEN A TEXT COLUMN — IT IS
+A FORMATTING COLUMN. Pass 86 established that `sha256ns` measures text identity rather than licence
+identity; this goes one step further down. NORMALISE WHITESPACE BEFORE EXCISING ANYTHING.*** !!!***
+
+🟢 **The replacement, wrap-independent by construction, and the algorithm is named inline as the fleet
+requires:** strip **all** whitespace first, drop the optional title (`MIT License` / `The MIT License
+(MIT)` / none), then excise the single span `Copyright…Permissionisherebygranted`, sha256, first 12 hex.
+**Result: `eaf9b7a559ea`, normalised length 859, converging 7/7** —
+[`usefathom/fathom`](https://github.com/usefathom/fathom),
+[`ai-robots-txt/ai.robots.txt`](https://github.com/ai-robots-txt/ai.robots.txt),
+[`bruce-afruz/arpp`](https://github.com/bruce-afruz/arpp),
+[`umami-software/umami`](https://github.com/umami-software/umami),
+[`allinurl/goaccess`](https://github.com/allinurl/goaccess),
+[`1e0ng/simhash`](https://github.com/1e0ng/simhash),
+[`duckdb/duckdb`](https://github.com/duckdb/duckdb) — across **byte counts 1,070–1,110**, **line counts
+7–21**, **three different titles** and **two filenames** (`LICENSE`, `COPYING`). 🔵 **Note what this
+kills: byte count, word count and line count all vary across seven files whose licence text is
+identical. Pass 86 was right that length statistics are not licence evidence; this is the cleanest
+demonstration yet.**
+
+🟢 **Negative controls, both run, both discriminate.** Healthcare `T93`'s mutilated MIT
+(`NBrain-Studio/nbrain-dicom-dose-sr-radiation-audit`, still **746 B**) normalises to length **544** and
+hash **`a11b25921f20`** — **no collision**, and it is short by exactly **315 characters of normalised
+body**, which re-confirms `T93` from a second industry nine days later and upgrades the byte-threshold
+falsifier from an inference to a positive test. `apache/superset` Apache-2.0 → **`6e59e7074097`**, length
+9,286: no cross-family collision.
+
+**🔴 The instrument defect that matters more than the anchor, because it changes what counts as
+publishable.** `gh api repos/{owner}/{repo}` returns **empty output for every slug tried (10/10)** in
+this environment; only `search/repositories` is permitted. The fleet's 8-path licence probe resolves the
+default branch with that call, so its `|| main` fallback fired **silently on every repository** — and
+probing `main` produced **`NO_LICENCE_AT_8_PATHS` for 6 of 10**, including
+[`matomo-org/matomo`](https://github.com/matomo-org/matomo),
+[`plausible/analytics`](https://github.com/plausible/analytics) and `allinurl/goaccess`, every one of
+which carries a licence file that GitHub's own SPDX field had already reported. **The true branches: five
+`master`, and Matomo is `6.x-dev`** — not `main`, not `master`, not `trunk`, not pass 86's opencv `5.x`.
+🟢 **Fix costs nothing: `search/repositories` already returns `default_branch` in the same payload as
+stars, SPDX and dates.** After the fix: **10/10 licences read, 0 false absences.**
+⇒ **A "no licence at 8 probed paths" row is not publishable unless the probe prints the branch it used.
+Six of ten is not a tail risk — it is most of the batch.**
+
+**⚠️ And pass 85's silent omission reproduces a third time, now with the negative-control signature the
+fleet was missing.** A 12-slug batched `repo:` query returned **`total_count: 11`, HTTP 200, no error**,
+quietly dropping **`dbt-labs/dbt-core`**. Isolated, that slug returns **HTTP 422** — *"the listed users
+and repositories cannot be searched either because the resources do not exist or you do not have
+permission to view them"* — which is **false**: `git ls-remote` resolves it to
+**`27e9c3d1747d325b4ed5a67c4b5da86bf8c72484`**. The missing half of the signature, measured today: for a
+genuinely absent repo, `ls-remote` does **not** fail cleanly — it fails with **`could not read Username
+for 'https://github.com'`**, because git cannot distinguish *missing* from *private*. ⇒ **`ls-remote`
+proves presence and never absence; and one `returned == requested` assertion on every batch is the whole
+defence.** 15/15 slugs published this pass were confirmed live this way, against an unresolvable control.
+
+**The substrate shape, for the record.** Permissive evidence layer **119,041★ across seven MIT
+repositories** (`duckdb` 43,906, `umami` 40,690, `goaccess` 21,199, `fathom` 8,037,
+`ai.robots.txt` 4,300, `simhash` 1,038, `arpp` 0) against a platform layer that is **100% copyleft —
+54,861★** under AGPL-3.0, GPL-3.0 and GPL-2.0. ⇒ **The pipeline can be built entirely MIT; a finished
+analytics platform cannot be adopted permissively.** ⚠️ **The permissive tier's weak point is
+`1e0ng/simhash`: MIT, canonical licence, and unmaintained since 2022-03-24, while it carries the
+snippet-to-article matching the French duty turns on.**
+
 ## 2026-12-09 — pass 91: **both of the fleet's first-party instruments FOLLOW GitHub's rename redirects, so each returns a confident answer for a slug that no longer exists — plus GPL-2.0 turns out to have two canonical variants like Apache-2.0, and across both families the invariant is the WORD COUNT, which REVERSES healthcare `T93`'s stability ranking**
 
 **🥇🥇🥇 `T175` — the variant law, now proved across TWO licence families, and the stability ranking flips.**

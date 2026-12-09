@@ -92,6 +92,62 @@ dual-stack operation and signalling — which no vendor sizes at all.
 
 ### North America
 
+#### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in North America: **the only region where the money has provably moved, and the regulator's own auditor documented the missing artefact**
+
+**The regional fact that determines the deliverable.** Canada is the only jurisdiction on Earth where a
+platform-publisher bargaining law has demonstrably transferred money. Under the **Online News Act**, the
+**Canadian Journalism Collective (CJC)** received **C$102M from Google in January 2026** (reported as
+C$102.5M, indexed to inflation) and **began paying eligible news businesses in March 2026**; year one
+distributed **more than C$96M to 459 eligible news businesses**. Google's exemption runs **five years
+from 2024-10-28** in exchange for the annual indexed payment. **Meta has paid nothing** — it blocked
+Canadian news on its platforms instead.
+
+**The opening, and it is written down by a regulator's auditor rather than claimed by a vendor.** A
+**CRTC independent auditor** found that **approximately 60% of year-one funds were disbursed before the
+applications behind them had been verified**, with only the remaining ~40% released after the
+newsroom-hours paperwork was checked. Officials are reported to be **clawing back** money from recipients
+paid more than they were eligible for. ⇒ **The eligible unit of account is newsroom hours, and the
+verification artefact for it has zero open-source supply** (`"content usage reporting"` **0**,
+`"usage attestation"` **0**, measured this pass).
+
+**The United States has no federal duty, and the state route has mostly failed.** California's
+**Journalism Preservation Act** was **shelved** in favour of a 2024 agreement with Google (reported
+~$125M over five years combining state and Google money, via a Civic Media Program, with funding
+described as declining over time); the bill's **arbitration-based** mechanism was never enacted.
+Oregon's **SB 686** failed **15–14** in 2025 after Google and Meta pushed back and Meta threatened to
+pull news for Oregon users as it did in Canada; a short-session successor **SB 1580** was refiled for
+2026 and **its outcome is unconfirmed**. Illinois' **SB 1732**, modelled on California's, **did not
+advance**, though Illinois opened a **Local Journalism Sustainability Tax Incentive Program** in 2026.
+**Washington and Hawaii chose platform taxes rather than bargaining**, and Washington waived its
+business-and-occupation tax for news publishers.
+
+**Open-source supply in this region: zero.** The plane's only on-plane repository is EMEA-authored. No
+US or Canadian repository was found for eligibility evidence, usage reporting or arbitration support.
+
+**Opportunity — North America.**
+1. **The Canadian eligibility-verification pack, and it is the highest-confidence item on the whole
+   plane.** Build the newsroom-hours record contract, the derivation from payroll and CMS byline data
+   (`duckdb`, MIT, in-process so nothing leaves the perimeter), and the per-hour evidence column with
+   its verification date. The money is already flowing, the gap is already in a regulator's audit, and
+   the fix is a reporting artefact rather than a negotiation. See `compose/patterns.md` **P288**.
+2. **Clawback defence for recipients.** Outlets paid in the unverified 60% now face recovery. A
+   reconstructed, dated evidence file per claimed period is a defensive deliverable with a named
+   counterparty and a real deadline risk.
+3. **Do not build for the US federal level.** There is no duty. For the states, the live question is a
+   **tax** (Washington, Hawaii) or a **grant program** (Illinois), neither of which needs a bargaining
+   artefact.
+
+**What NOT to sell here:** an arbitration-support product. The arbitration mechanism exists in
+California's shelved bill and Oregon's failed one; no North American regime has an operative
+final-offer arbitration a client can be prepared for.
+
+🔴 **Citability for this block:** the CJC amounts, the 459-recipient count and the ~60%/40% audit split
+come from **news reports of the CRTC auditor's report and from Canada.ca/CRTC summaries, not from the
+audit document itself**; the two recipient counts in circulation (459 and 445, the latter as of
+2026-06-30) are probably different cut-off dates but this was **not** reconciled. The California deal's
+~$125M and its shrinking profile, and every Oregon/Illinois/Washington status, are from secondary
+trackers. **No primary legislative or regulatory text was read for this region.**
+
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in North America
 
 **The regional fact that determines the deliverable: the United States has never enacted orphan-works
@@ -2949,6 +3005,67 @@ copyleft — `discourse/discourse` (48,182★, **GPL-2.0**, the best review queu
 scale is `zulip/zulip` (26,409★, **Apache-2.0**). For a US client who needs a closed deliverable, Zulip plus
 the 0★ permissive SDKs is the entire measured option set (Pattern 279).
 ### EMEA
+
+#### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
+
+**The regional fact that determines the deliverable.** France definitively adopted a law on
+**2026-11-19** under which **Arcom may order platforms to disclose the data underlying publisher
+remuneration, and may set that remuneration itself if three months of negotiation fail**, with reported
+penalties of up to **1% of global turnover** for ignoring an order. No other jurisdiction measured on
+this plane gives a regulator both powers. ⇒ **In EMEA the product is per-article usage-and-value
+evidence**, because that is literally what the state can demand.
+
+**And France is the only regime on the plane with an enforcement record on the duty itself.** The
+Autorité de la concurrence fined Google **up to €500M** for failing to comply with its April 2020
+injunctions on neighbouring-rights negotiation, and a further **€250M** over breaches of commitments. On
+**2026-07-08** it issued **interim measures ordering Meta** to resume negotiating in good faith on
+neighbouring-rights remuneration and to **provide publishers with financial data within 15 days**.
+
+**The live escalation is AI, and it lands here first.** A French press alliance has complained to the
+Autorité that **Google AI Overviews breach the 2022 commitments**, and the Autorité's president is
+reported to have said that protected content used by AI Overviews must be remunerated under neighbouring
+rights. 📌 **This is where this KB's pass 30 (answer-engine discovery) and pass 84 (asset-level rights
+expression) become a payment duty rather than a technical opt-out.**
+
+**⚠️ The unresolved legal question is EMEA's, and it decides whether there is a product at all.** A
+Court of Appeal has reportedly held that the press publishers' right should **not** be regarded as a
+right to **remuneration**; one line of commentary (citing the Court and an Advocate General) describes
+**Article 15 DSM** as *"an exclusive right to authorise or prohibit the use of press publications, rather
+than an autonomous, unconditional entitlement to payment"*, while other commentary frames it as a right
+to demand remuneration for reuse. **If the first reading prevails, the EU-wide duty is to negotiate, not
+to pay** — and the French statute's price-setting power becomes the outlier rather than the template.
+**This is the single most important open question on the plane and it was not resolved from primary
+sources this pass.**
+
+**Open-source supply in this region: one repository, and it is the only one on the plane.**
+[`bruce-afruz/arpp`](https://github.com/bruce-afruz/arpp) (MIT, byte-verified canonical 1,071 B, **0★**,
+created 2026-09-17) is authored in **Lithuania** and emits **signed agent-use receipts** binding a
+declared purpose to an exact content revision — structurally the artefact the French law compels.
+🔵 **First time in this KB that the plane's sole repository sits in the region whose duty it fits.** It
+has **zero independent implementations**; its only sibling is by the same author.
+
+**Opportunity — EMEA.**
+1. **The Arcom data-order pack.** Raw access log via `goaccess` (MIT) → AI-crawler classification
+   against `ai-robots-txt/ai.robots.txt` (MIT) → referral attribution via `umami` (**MIT, chosen over
+   AGPL-3.0 `plausible` deliberately**, because a publisher-facing portal is exactly the network use
+   AGPL §13 reaches) → snippet-to-article matching via `simhash` (MIT, **unmaintained since
+   2022-03-24**) → aggregation and signed per-period output in `duckdb` (MIT). See **P290**.
+2. **Port the ARPP verifier** to the client's server language and reproduce `test-vectors/v0.1.json` —
+   a bounded, explicitly invited contribution that buys standing in the only on-plane protocol, in the
+   only region that compels data. See **P287**.
+3. **Sell the three-month clock.** The French mechanism triggers after three months of failed
+   negotiation. A publisher that enters month one without an evidence pipeline cannot use month four.
+   That is a dated, non-hypothetical reason to start now.
+
+**What NOT to sell here:** a pan-EU product on the assumption that Art. 15 is a payment right. Until the
+exclusive-right-versus-remuneration question settles, scope EMEA work to **France**, where the statute
+is explicit, and treat the rest of the EU as negotiation support.
+
+🔴 **Citability for this block:** the 2026-11-19 adoption, the 1%-of-turnover penalty, the 15-day Meta
+order and the AI Overviews complaint are from **secondary legal and trade commentary**; the €500M and
+€250M fines are as reported by the Autorité's own press communiqué summaries, **which were not opened**.
+**No primary text — not the French law, not the Autorité decisions, not Article 15 itself — was read
+this pass**, consistent with this KB's 30-pass primary-source wall.
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
 
@@ -6280,6 +6397,66 @@ Transparency Database — ⚠️ **a self-declared figure from an unlicensed 0�
 magnitude only.**
 ### APAC
 
+#### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
+
+**The regional fact that determines the deliverable, and it inverts the whole plane.** Australia's
+**News Bargaining Incentive** is **a charge on the platform's Australian digital-advertising revenue**,
+reported threshold **A$250M**, aimed at large search and social companies (Google, Meta and TikTok are
+the likely cohort). The **ATO set out how it will administer the charge on 2026-12-01**, and the charge
+applies from the **2025-26** financial year. Consultation on the draft ran **2026-04-28 to 2026-05-18**;
+the scheme exists precisely because the 2021 **News Media Bargaining Code** let platforms escape
+obligations by **removing news from their services**.
+
+⇒ ***!!! **AUSTRALIA DELIBERATELY DOES NOT ASK WHAT NEWS WAS USED. The taxable quantity is the
+PLATFORM's ad revenue. An engagement that builds a news-usage measurement pipeline for this regime has
+built an unbillable product — the single most likely scope error on this plane.*** !!!*** The Australian
+deliverable is a **finance-data** artefact: revenue scoping by entity and period, plus a
+**pay-the-charge-versus-sign-the-deals decision model**, since the scheme's purpose is to make
+agreements cheaper than the levy. See `compose/patterns.md` **P289**.
+
+**⚠️ Two Australian facts are unresolved and must not be quoted.** Sources this pass give the levy rate
+as both **2.25%** and **2.75%** and I could not determine which is correct; and **whether the bills have
+passed both houses is unconfirmed** — one account has the legislation tabled in August 2026 after
+slipping past the winter recess that began 2 July, another describes it as finalised in early August.
+**Read the legislation and the ATO practice statement before any number reaches a client.**
+
+**Indonesia is the instructive case, and it supplies a weakening mechanism this KB has not catalogued.**
+**Perpres 32/2024** (Publisher Rights) is in force. But in **January 2026** the oversight committee
+**KTP2JB** reported platform compliance as **"relatively low"**, with platforms **refusing to provide
+data** on technical grounds; in **February 2026** the Press Council and media organisations asked for the
+Perpres to be **elevated into primary legislation**; and an **April 2026** coordination meeting led by
+the Coordinating Ministry for Political and Security Affairs focused on finalising technical guidelines
+and strengthening the committee's oversight role. Then a **US trade deal** intervened: Indonesia's
+government agreed **not to require platforms to enter paid licensing or revenue-sharing arrangements
+with press companies**, while other forms of cooperation remain possible. The Press Council's position
+(Nezar Patria) is that the deal **does not remove, delay or cancel** Perpres 32/2024.
+
+⇒ ***!!! **A FOURTH WEAKENING MECHANISM FOR THIS KB's CATALOGUE, AND THE FIRST THAT NO MEDIA REGULATOR
+IS PARTY TO. Pass 88 recorded duties going backwards by COURT ANNULMENT (Chile), REPEAL BILL
+(Argentina) and NARROWING (Korea). This one is by TRADE AGREEMENT — an instrument that appears in no
+compliance roadmap and that a media-sector risk model cannot see coming.*** !!!***
+
+**Open-source supply in this region: zero.** No Australian or Indonesian repository was found for charge
+computation, usage reporting or publisher-rights administration.
+
+**Opportunity — APAC.**
+1. **Platform-side charge computation and the deal-versus-charge model (Australia).** A finance
+   engagement with a statutory deadline and a named authority (the ATO), not a media-measurement one.
+2. **Publisher-side data-refusal evidence (Indonesia).** KTP2JB's own finding is that platforms refuse
+   to supply data. The artefact that makes that finding enforceable — a dated record of requests made
+   and refused — is trivially buildable and does not exist.
+3. **Treat Indonesia as a watch item for the trade-deal carve-out**, not as a licensing-revenue
+   opportunity. The duty survives; the paid-licensing requirement is what the deal addressed.
+
+**What NOT to sell here:** a news-usage pipeline for Australia (above), and any Indonesian engagement
+priced on expected licensing revenue.
+
+🔴 **Citability for this block:** the ATO date, the A$250M threshold, the FY2025-26 start and the
+consultation dates are from **secondary trade and government-summary sources**; the rate is
+**contradictory across sources**; parliamentary status is **unverified**. All Indonesian facts come from
+**Indonesian-language news reports and KTP2JB press releases that were not opened**, and **no
+enforcement action was confirmed**. **No primary text was read for this region.**
+
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
 
 **APAC's property on this plane is unusual and commercially favourable: it has the newest law and the
@@ -9531,6 +9708,54 @@ eight are all student/hostel/college complaint-desk CRUD apps**, because it is I
 phrase for any complaint channel. 🔴 **South Korea: searched, nothing located on a moderation-appeal
 obligation. Japan, Indonesia and China NOT consulted on this plane.**
 ### LATAM
+
+#### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
+
+**The regional fact that determines the deliverable: there is no operative duty.** Brazil's
+news-bargaining obligations sit in **Article 21 of PL 2370**, a **copyright-reform** bill. As drafted
+they would cover digital platforms with **at least 2 million users in Brazil**, **excluding messaging
+services**. The provisions originated in the 2020 "Fake News" bill **PL 2630**, itself descended from a
+2019 Chamber of Deputies introduction. **No 2026 status update for PL 2370 was locatable this pass.**
+
+**⚠️ The trap, and it is the most likely way a client gets misinformed about this region.** Brazil **did**
+pass a major platform bill this month — on **2026-12-03** the Chamber of Deputies approved, by
+**311–160 with 2 abstentions**, a bill **expanding CADE's powers over large digital platforms**, now
+before the Senate. **That is competition law, not news remuneration.** A separate proposal for a **5% tax
+on the Brazilian revenue of the largest digital platforms** is also in circulation. **None of these is
+PL 2370 Art. 21**, and conflating them would put a non-existent news-payment duty in a client deck.
+
+**Open-source supply in this region: zero**, and unlike pass 89's and pass 91's LATAM findings there is
+no local code at all on this plane — no Brazilian, Mexican, Chilean or Argentine repository for news
+usage measurement, remuneration or collective negotiation.
+
+📌 **And the regional prior inverts.** Passes 89 and 91 both measured **LATAM leading** — Brazil's ECA
+Digital was the only statute on Earth barring self-declaration (pass 89), and LATAM carried the heaviest
+evidentiary duty on the minutage plane (pass 91). **On this plane LATAM is last, by simple
+non-enactment.** ⇒ **"LATAM leads on platform duties" is not a transferable prior**, exactly as
+healthcare `c28` and financial `c28` established that "North America leads on technical rules" is not.
+
+**Opportunity — LATAM.**
+1. **Pre-positioning only, and price it as such.** The buildable asset is the **shared evidence core**
+   from **P291** — log reading, crawler classification, per-article aggregation, all MIT — which is
+   jurisdiction-neutral and will be needed if PL 2370 Art. 21 is enacted. Do not price a Brazilian
+   compliance product against an unenacted article.
+2. **The 2M-user threshold is the scoping question to answer now.** If Art. 21 passes as drafted, the
+   covered cohort is determined by Brazilian user counts with messaging excluded. A client's
+   in-scope/out-of-scope determination is a short, cheap, dated piece of work that is valid before
+   enactment.
+3. **Watch the CADE bill in the Senate on its own merits.** It is a real, moving instrument with real
+   obligations — just not this plane's. Track it separately so the two are never merged in a client
+   briefing.
+
+**What NOT to sell here:** anything described as Brazilian news-remuneration compliance. There is no
+duty to comply with.
+
+🔴 **Citability for this block:** the PL 2370 Art. 21 scope (2M users, messaging excluded) and its PL
+2630 lineage come from a **secondary compensation-framework tracker**; the 2026-12-03 CADE vote and the
+proposed 5% platform tax come from **news reports**. **No primary legislative text was read.** **Mexico,
+Colombia, Chile, Peru and Argentina were NOT searched for news-remuneration instruments on this plane**
+— that absence is unmeasured, not a measured zero, and is the first item for the next pass on this
+plane.
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
 
@@ -18777,3 +19002,82 @@ line-count, `md5raw` and `sha256ns` in this pass; the Apache-2.0 two-variant res
   (MIT, pip-installable) over a synthetic programme-plus-break WAV and emit one per-break LKFS record. It
   needs no client, no broadcaster and no real data, and it is step 1 of Pattern 282 — the pass's most
   load-bearing unexecuted assumption.**
+
+## Market size — pass 92 addendum (2026-12-09): **this plane has no market estimate anywhere, and that is the finding — what it has instead are four HARD TRANSFER NUMBERS, which is rarer and better**
+
+**No analyst sizes "news remuneration compliance".** Searched this pass and not found: no TAM, no CAGR,
+no vendor landscape. Unlike every other plane in this KB, there is no dispersion to report because there
+is no estimate to disperse. 📌 **This KB has measured own-dispersion of 2.66x, 2.75x and 3.77x on other
+planes and concluded "use the direction, not the point". Here there is no point at all — so use the
+transfers, which are audited or statutory rather than modelled.**
+
+### The numbers on this plane that are actually hard
+
+| Figure | Value | Status |
+|---|---|---|
+| Google → Canadian Journalism Collective, year 2 | **C$102M**, received January 2026 (reported C$102.5M, indexed) | Government-reported transfer |
+| CJC year-1 distribution | **> C$96M** to **459** eligible news businesses | Government-reported; a second count of 445 as of 2026-06-30 circulates unreconciled |
+| Share paid before verification | **~60%** of year-1 funds | **CRTC independent auditor finding**, with clawbacks reported |
+| Google exemption term | **5 years from 2024-10-28** | Statutory exemption terms |
+| Autorité fines on Google, neighbouring rights | **up to €500M** (injunction breaches) and **€250M** (commitment breaches) | Regulator decisions |
+| French penalty ceiling, new law | **1% of global turnover** | Statute adopted 2026-11-19 (as reported) |
+| Australian charge threshold | **A$250M** Australian digital-advertising revenue | Reported scheme design |
+| Australian charge rate | **2.25% OR 2.75%** | 🔴 **CONTRADICTORY across sources — unresolved** |
+| California deal | **~$125M over 5 years**, state + Google, declining profile | Secondary reports |
+| Brazil PL 2370 Art. 21 coverage | **≥2M** Brazilian users, messaging excluded | Drafted, **not enacted** |
+
+🟢 **Why this table beats a market estimate for an engagement conversation.** Three of these numbers are
+a **regulator's or a revenue authority's**, not a vendor's, and one of them — the ~60% unverified
+disbursement — is an **audited failure of the exact artefact that has zero open-source supply**. That is
+a stronger basis for a proposal than any TAM, because the counterparty, the amount and the deficiency are
+all already on the public record.
+
+⚠️ **The one number nobody has:** the cost to a publisher of producing compliant evidence. No tender, no
+procurement notice and no price was found on this plane — unlike healthcare `T99`, where an NHS
+procurement notice revealed the deliverable's shape and cadence. **Finding one procurement document for
+this plane is the highest-value single item for the next pass.**
+
+## Citability & gaps — pass 92 addendum (2026-12-09): the news-remuneration & mandatory-bargaining plane
+
+🟢 **Sayable to a client without reservation — everything here I measured first-party today:**
+- The GitHub census numbers and all zeros, with the negative control at 0 and the positive control at
+  202 in the same batch.
+- Every licence fact: ten licence files byte-read from `raw.githubusercontent.com` with the HTTP code as
+  the guard, and the wrap-independent MIT body anchor **`eaf9b7a559ea` / normalised length 859**
+  converging on **7/7 independent owners**, with two negative controls that do not collide.
+- That **all 15 published slugs resolve** via `git ls-remote`, against an unresolvable negative control.
+- That `dbt-labs/dbt-core` is **alive** at `27e9c3d1747d325b4ed5a67c4b5da86bf8c72484` while GitHub's
+  search API claims it cannot be found.
+- That `gh api repos/{slug}` is **refused in this environment**, and that probing `main` blindly produced
+  **6 false licence absences out of 10**.
+
+🔴 **NOT citable — do not inherit any of the following as established fact:**
+- **`G92-1` No primary legal text was read, in any region.** Not the French law of 2026-11-19, not
+  Article 15 DSM, not the Autorité decisions, not the Australian bills or the ATO practice statement, not
+  Canada's Online News Act or the CRTC audit report, not Perpres 32/2024, not PL 2370. Every regulatory
+  statement in this pass's four regional blocks is **secondary-grade**. This is the **31st consecutive
+  pass** in this KB with that limitation and the cause is the environment's primary-source wall, not
+  effort.
+- **`G92-2` The Australian levy rate is contradictory (2.25% vs 2.75%) and the parliamentary passage
+  status is unconfirmed.** Two of the three load-bearing numbers for the region's deliverable are
+  therefore unusable as stated.
+- **`G92-3` The Canadian audit figures** (~60%/40%, the clawbacks, 459 vs 445 recipients) come from
+  **news reports of** the CRTC auditor's report; the report itself was not opened and the two recipient
+  counts were not reconciled.
+- **`G92-4` The Article 15 question is OPEN and I did not resolve it.** Whether the press publishers'
+  right is a remuneration right or only an exclusive right to authorise or prohibit is reported both
+  ways in commentary. **The EMEA opportunity's scope depends on this**, which is why that block scopes
+  EMEA work to France only.
+- **`G92-5` I deployed and ran nothing.** `arpp`'s test vectors were **not** executed, its signature
+  scheme was **not** verified, and P287 is written as that test for exactly this reason. The README was
+  read; the code was not run. This is the pass's cheapest open item.
+- **`G92-6` Indonesia's facts are entirely from unopened Indonesian-language reports and committee
+  releases**, and **no enforcement action was confirmed** under Perpres 32/2024.
+- **`G92-7` Mexico, Colombia, Chile, Peru and Argentina were NOT searched** for news-remuneration
+  instruments. That is an **unmeasured absence**, not a measured zero — the distinction matters and is
+  the first item for the next pass on this plane.
+- **`G92-8` India, Japan, Korea and Taiwan were not consulted** on this plane; the APAC block rests on
+  Australia and Indonesia only. **Sub-Saharan Africa unmeasured for a seventh consecutive pass**, and
+  the Middle East has no datum on this plane at all.
+- **`G92-9` No procurement document, tender or price** was found for this plane, so the engagement's
+  commercial shape is inferred from the artefact rather than observed in a buying document.

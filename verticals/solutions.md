@@ -4751,3 +4751,44 @@ FILES AND FEEDS with stable formats. A proprietary compliance product reads them
 links the copyleft code — which is exactly why this plane is sellable and the platform planes are not.**
 ⚠️ **The one exception to watch: `9eye` is AGPL-3.0 and ships an MCP server. If a client's agent talks to
 that MCP server over a network, AGPL §13 is the clause to read before anything is promised.**
+
+## Pass 92 (2026-12-09) — platforms for the news-remuneration plane: **there is no vertical platform for this duty, and the honest substitute is a self-hosted analytics platform plus a licence decision**
+
+### Real, customisable platforms that can carry this workload
+
+Every row is a running system a client can deploy and extend, not a library. Licences byte-read
+2026-12-09; branch named because this pass proved branch resolution is where the probe fails.
+
+| Platform | Licence (byte-read) | Branch | What it is | Fit for a remuneration engagement |
+|---|---|---|---|---|
+| [matomo-org/matomo](https://github.com/matomo-org/matomo) | ⛔ **GPL-3.0** (35,146 B) | `6.x-dev` | The most complete self-hosted web-analytics platform in open source; plugin architecture, raw-log import, per-URL reporting | **Best functional fit, worst licence fit.** Plugins are derivative works under GPL-3.0; fine for a client's internal deployment, not for a redistributed Globant product |
+| [plausible/analytics](https://github.com/plausible/analytics) | ⛔ **AGPL-3.0** (34,523 B) | `master` | Privacy-first analytics, Elixir, self-hostable | **Avoid for a hosted evidence portal.** AGPL §13 reaches users interacting over a network — exactly what a publisher-facing portal is |
+| [umami-software/umami](https://github.com/umami-software/umami) | **MIT** (1,093 B) | `master` | Privacy-first web and product analytics, Next.js + Postgres | **The permissive platform choice.** 40,690★, actively pushed 2026-12-08. Extend freely, redistribute freely |
+| [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) | ⛔ **GPL-2.0** (18,071 B, file `LICENCE`) | `master` | Long-running PHP analytics platform | Legacy option only; GPL-2.0 and a smaller community |
+| [allinurl/goaccess](https://github.com/allinurl/goaccess) | **MIT** (1,110 B, file `COPYING`) | `master` | Real-time log analyser, terminal + HTML reports | **The evidence-grade reader.** Operates on the access log itself, which is the record a regulator can actually compel |
+| [bruce-afruz/arpp](https://github.com/bruce-afruz/arpp) | **MIT** (1,071 B) | `main` | Protocol + reference implementation for signed rights manifests and agent-use receipts | Not a platform yet — a protocol with test vectors. Treat as the receipt format, not the system |
+
+### ⚠️ The media ERP/CRM question, searched this pass and answered honestly
+
+The mandated vertical search (`open source platform media ERP CRM MIT Apache`) returned **no
+media-industry ERP or CRM under a permissive licence.** What exists is general-purpose:
+
+| Candidate | Licence as reported | Status for this KB |
+|---|---|---|
+| Open Mercato | **MIT** | The only clearly-MIT option covering both ERP and CRM; general-purpose, not media-specific |
+| Dolibarr | **Apache-2.0** (as listed on GitLab) | General ERP/CRM; licence not byte-verified this pass |
+| Gauzy | ⛔ **AGPL-3.0** | ERP/CRM/HRM; copyleft |
+| Odoo | Dual-edition | Licence terms differ by edition; **not verified this pass — do not quote** |
+
+🔴 **Declared gap:** none of these four licences was byte-read this pass; they are as-reported by the
+search sources. Only the six platform rows in the first table were byte-verified. **Do not put the
+ERP/CRM licences in a client deck without re-measuring them.**
+
+### 🔵 What a client actually buys on this plane
+
+Not a platform. The three hard regimes (see `agents/top.md`) want three disjoint artefacts, and in all
+three cases the deliverable is **a recurring, auditable report defensible to a named authority** —
+the ATO in Australia, the CRTC/collective in Canada, Arcom in France. That is the same deliverable
+shape healthcare `T99` measured in an NHS tender: **extraction + analysis + report, recurring and
+defensible before an inspector, which is a service with margin rather than a licence.** The platform
+rows above are inputs to it; the margin is in the attestation, not the dashboard.

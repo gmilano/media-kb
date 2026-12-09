@@ -14108,3 +14108,164 @@ Run this before any repo enters a client proposal. Each check caught a real defe
    pointer file, and a custom header on a canonical text (`alchemy-fr/Phraseanet`, 35,414 B vs 35,141 B).
 6. **Rank by `pushed_at` × SPDX, never by stars.** On this plane stars are anti-correlated with usability
    **twice**: 165★ MIT and dead vs 26★ GPL-2.0 and alive; 82★ unlicensed vs 10★ BSD-3-Clause.
+
+## Pattern 287 — Port the ARPP verifier, because the only on-plane protocol is asking for exactly that (pass 92, 2026-12-09)
+
+**Problem.** France's law of 2026-11-19 lets Arcom compel the data behind publisher remuneration. A
+publisher that cannot produce a non-repudiable record of *what an agent retrieved, when, and under what
+declared purpose* has nothing to put in front of the regulator but its own web logs.
+
+**Why this pattern exists.** [`bruce-afruz/arpp`](https://github.com/bruce-afruz/arpp) (MIT, 1,071 B
+licence byte-verified canonical, 0★) is the only repository on Earth that produces that record, and its
+README explicitly invites exactly one bounded contribution: *"Port the verifier to Python, Go, Rust,
+Java, Ruby or Swift and reproduce `test-vectors/v0.1.json`. Passing the vectors means you
+interoperate."*
+
+**Wiring.**
+1. Clone `arpp`; read `SPEC.md` before any code, as the README instructs.
+2. Implement the verifier in the client's server language. Reproduce `test-vectors/v0.1.json` — that
+   file, not a written spec reading, is the conformance oracle.
+3. Publish the port as an **independent** implementation. Today the only other implementation
+   (`arpp-integrations`, MIT) is by the same author, which the README states plainly; the protocol
+   cannot seek neutral registry names until someone else implements it.
+4. File the interoperability report the README asks for.
+
+**Why it is cheap and defensible.** Fixed, published conformance target; MIT throughout; no client data
+involved; and it buys standing in a protocol that fits the only regime that compels data.
+🔴 **Do not sell this as compliance.** ARPP's own README says it is *"not a legal compliance service and
+not an IANA-registered scheme, media type or link relation."* Repeat that sentence to the client.
+
+## Pattern 288 — The Canadian eligibility-verification pack: build the artefact whose absence the CRTC's own auditor measured (pass 92, 2026-12-09)
+
+**The opening, and it is documented by a regulator's auditor rather than by a market report.** Under
+Canada's Online News Act, the Canadian Journalism Collective received **C$102M from Google in January
+2026** (reported as C$102.5M indexed to inflation) and began paying eligible news businesses in **March
+2026**; year one distributed **more than C$96M to 459 eligible news businesses**. A CRTC independent
+auditor found that **about 60% of year-one funds were paid out before the applications behind them were
+verified**, with only the remaining 40% released after newsroom-hours paperwork was checked — and
+officials are reported to be **clawing money back** from recipients paid more than they were eligible
+for.
+
+⇒ **The eligible unit of account is newsroom hours, and the verification artefact does not exist in open
+source.** `"content usage reporting"` and `"usage attestation"` both return **0** repositories.
+
+**Wiring.**
+1. **Define the record contract first.** One row per journalist per period: hours, role, masthead,
+   evidence pointer (payroll export, CMS byline count, roster). Express it as **JSON Schema** and make a
+   validator that **exits non-zero** — the shape pass 85 found in the best compliance repo this KB has
+   measured.
+2. **Derive, do not assert.** Join payroll/HR hours against CMS byline counts with
+   [`duckdb`](https://github.com/duckdb/duckdb) (MIT) in-process, so the claim is reproducible from
+   sources the client already owns and no data leaves the perimeter.
+3. **Make it re-runnable per period**, because the payment is annual and indexed — the clawback risk is
+   recurring, not one-off.
+4. **Ship the auditor's view**: for each claimed hour, the evidence that supports it and the date it was
+   verified. That single column is what the 60% finding says was missing.
+
+**Why it sells.** The money has already moved, the regulator has already found the gap in writing, and
+the remedy is a reporting artefact rather than a negotiation. 🔴 The audit percentages above are from
+news reports of the CRTC auditor's report, **not read from the report itself** — verify before quoting.
+
+## Pattern 289 — The Australian charge calculator, and why it must NOT measure news usage (pass 92, 2026-12-09)
+
+**The trap this pattern exists to prevent.** Every instinct on this plane says "measure how much news
+the platform used". For Australia that instinct builds the wrong product. The **News Bargaining
+Incentive** is a **charge on the platform's Australian digital-advertising revenue** — reported
+threshold **A$250M**, with the ATO's practice guidance issued **2026-12-01** and the charge applying
+from the **2025-26** financial year. It was designed this way precisely because the 2021 Code let a
+platform escape by removing news altogether. **Content usage is not an input.**
+
+**Wiring (platform-side engagement).**
+1. **Revenue scoping**: isolate Australian digital-advertising revenue by entity and period from the
+   client's own financial systems. This is a finance-data problem, not a media-measurement problem.
+2. **Offset modelling**: model the charge against qualifying commercial agreements with news
+   businesses, because the scheme's purpose is to make deals cheaper than the charge. The deliverable is
+   a **decision model**: pay the charge, or sign the deals.
+3. **Period arithmetic in `duckdb`** (MIT), versioned per ATO guidance revision, with every input traced
+   to a ledger line.
+4. **Do not build a news-usage pipeline for this regime.** It is unbillable here and it is the single
+   most likely scope error.
+
+⚠️ **Rate unresolved: sources this pass give 2.25% and 2.75%, and I could not determine which is
+correct.** The parliamentary passage status is also unconfirmed. Read the legislation and the ATO
+practice statement before any number reaches a client.
+
+## Pattern 290 — The French Arcom data-order pack: the one regime where per-article usage IS the duty (pass 92, 2026-12-09)
+
+**The duty.** France definitively adopted a law on **2026-11-19** under which **Arcom may order
+platforms to hand over the data underlying publisher remuneration, and may set the remuneration itself
+if three months of negotiation fail**, with reported penalties up to **1% of global turnover**. France
+has already fined Google **€500M** for breaching 2020 injunctions on neighbouring-rights negotiation and
+**€250M** over commitments, and on **2026-07-08** the Autorité ordered **Meta** to resume good-faith
+negotiation and supply publishers with financial data **within 15 days**. A French press alliance has
+complained that **Google AI Overviews** breach the 2022 commitments.
+
+**Wiring (publisher-side).**
+1. **Read the log, not the beacon.** [`goaccess`](https://github.com/allinurl/goaccess) (MIT, 1,110 B
+   `COPYING`) over the raw access log. A platform can decline to fire your JavaScript; it cannot avoid
+   your server log.
+2. **Classify the agent.** Join user-agents against
+   [`ai-robots-txt/ai.robots.txt`](https://github.com/ai-robots-txt/ai.robots.txt) (MIT, 4,300★,
+   canonical 1,070 B) to split AI crawlers from human referrals. Verify against the crawler operators'
+   published IP ranges — a user-agent string is a claim, not an identity.
+3. **Attribute the return traffic.** [`umami`](https://github.com/umami-software/umami) (MIT) for
+   referral-side measurement. **Choose MIT here deliberately**: `plausible` is AGPL-3.0 and a
+   publisher-facing portal is exactly the network use AGPL §13 reaches.
+4. **Match snippet to article.** [`simhash`](https://github.com/1e0ng/simhash) (MIT) for near-duplicate
+   detection between the platform's rendered extract and the source article. ⚠️ **Unmaintained since
+   2022-03-24** — vendor it and own it, or reimplement; it is ~1,000 lines of well-understood algorithm.
+5. **Aggregate and attest** in `duckdb` (MIT), emitting one signed per-article record per period;
+   `arpp` (P287) is the receipt format if the client wants non-repudiation.
+
+**The deliverable** is a dated, reproducible per-article usage-and-value file that survives being handed
+to a regulator who can compel it. **Nothing open does this today.**
+
+## Pattern 291 — The three-regime router, because one product cannot serve this plane (pass 92, 2026-12-09)
+
+**The finding this encodes.** The plane's three hard regimes require **mutually useless** artefacts:
+Australia wants the platform's ad revenue and never asks what news was used; France wants nothing but
+per-article usage; Canada wants newsroom **labour** hours. A single "news remuneration platform" is the
+wrong architecture, and building one is how an engagement loses money on this plane.
+
+**Wiring.** One ingestion core, three terminal artefacts behind a jurisdiction router:
+
+| Branch | Input the regime actually wants | Artefact | Authority it faces |
+|---|---|---|---|
+| `AU` | Platform Australian digital-ad revenue | Charge computation + deal-vs-charge decision model | ATO |
+| `FR` / `EU` | Per-article crawler and referral usage | Usage-and-value file, per period | Arcom / negotiation under Art. 15 |
+| `CA` | Newsroom hours per journalist per period | Eligibility evidence pack, re-runnable | Collective / CRTC auditor |
+| `BR` | Nothing yet — PL 2370 Art. 21 not enacted | Watch item only | None yet |
+
+**Shared core** (all MIT): `goaccess` → `ai.robots.txt` classification → `duckdb` aggregation →
+JSON-Schema record contract → non-zero-exit validator. **Only the terminal artefact is
+jurisdiction-specific.** Price the core once and the artefacts per region.
+
+🔵 **Why this is the sellable shape.** It is also the honest one: it tells a client with Australian and
+French exposure that they are buying two reports, not one dashboard — which is true, and which a vendor
+pitching a single platform cannot say.
+
+## Pattern 292 — The substrate-selection guard for this plane: six checks that would have caught every trap in this pass (pass 92, 2026-12-09)
+
+Run these before any repository on this plane enters a client deck. Each one caught a real error today.
+
+1. **Print the branch your licence probe used.** `gh api repos/{slug}` is **refused** in this
+   environment, so a `|| main` fallback fires silently. It produced **6 false "no licence" findings out
+   of 10**, including Matomo, whose default branch is **`6.x-dev`**. Take `default_branch` from the
+   `search/repositories` payload you are already fetching (`T218`).
+2. **Assert `returned == requested` on every batched `repo:` query.** A 12-slug batch returned
+   `total_count: 11`, HTTP 200, no error, silently omitting **`dbt-labs/dbt-core`** — which
+   `git ls-remote` proves alive at `27e9c3d1747d325b4ed5a67c4b5da86bf8c72484` (`T219`).
+3. **Normalise whitespace BEFORE excising anything from a licence.** Line-based `copyright` deletion
+   hashes the publisher's text-wrap settings: it silently removed MIT's **attribution obligation** under
+   one recipe and its **liability limitation** under the other. Wrap-independent MIT body anchor:
+   **`eaf9b7a559ea`, normalised length 859**, converging on **7/7 independent owners** (`T217`).
+4. **Apply the byte-threshold falsifier, then confirm positively.** An MIT under ~1,000 B is mutilated;
+   healthcare `T93`'s 746 B file normalises to length **544** and hash `a11b25921f20` — **no collision**
+   with the canonical anchor.
+5. **Read every census hit before believing a count.** `"press publisher"` returns **15 and zero are
+   genuine** — all are publishing houses named "Press", a **proper-noun collision** no query rewrite
+   fixes.
+6. **Check the licence against the delivery model, not just the SPDX string.** The two most complete
+   platforms here are AGPL-3.0 and GPL-3.0. For a hosted publisher-facing evidence portal, AGPL §13 is
+   the deciding fact, and it is the reason `umami` (MIT) is the correct platform pick over `plausible`
+   despite both being excellent.

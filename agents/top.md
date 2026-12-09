@@ -8403,3 +8403,113 @@ pushed 2026-11-11 — has **no licence file at 9 probed paths**. Anyone building
 OpenRTB schemas should know the schemas' own repository grants nothing. By contrast
 [prebid/Prebid.js](https://github.com/prebid/Prebid.js) is **Apache-2.0, 1,624★ / 2,441f**, pushed
 2026-12-09 — **the permissive, maintained anchor of the ad-tech layer**, and the right place to stand.
+
+## Pass 92 (2026-12-09) — the platform–publisher news-remuneration & mandatory-bargaining plane: **the two hardest regimes on Earth demand OPPOSITE artefacts, and that is why the agent layer is zero**
+
+**The plane.** The statutory duty on a digital platform to pay news publishers for the use of
+their journalism, and the matching duty on a publisher to *prove* what was used and what it was
+worth: Australia's News Bargaining Incentive charge, Canada's Online News Act, France's 2026
+neighbouring-rights enforcement law, the EU's Article 15 press publishers' right, Indonesia's
+Perpres 32/2024 and Brazil's PL 2370 Art. 21. This is the first pass in 92 to cover the
+*remuneration* side; passes 30 and 84 covered the technical opt-out layer (RSL, pay-per-crawl,
+`robots.txt`), which is a different plane and is not re-measured here.
+
+### 🥇🥇🥇 The structural finding: the two hardest regimes require artefacts that are **mutually useless**
+
+| Regime | What the regulator can compel | What a client must therefore measure | Content-usage measurement needed? |
+|---|---|---|---|
+| **Australia** — News Bargaining Incentive charge | A charge on platforms above **A$250M** Australian digital-advertising revenue; ATO practice statement **2026-12-01**, applying from FY **2025-26** | The platform's **own Australian ad revenue** | **No — none at all** |
+| **France** — law adopted **2026-11-19** | Arcom may **order disclosure of the data** behind remuneration and **set the remuneration itself** if 3 months of negotiation fail; penalties to **1% of global turnover** | **Per-article usage and the revenue attributable to it** | **Yes — it is the entire duty** |
+| **Canada** — Online News Act | Exemption in exchange for an indexed annual payment; eligibility by **newsroom hours** | **Newsroom-hours eligibility evidence**, auditable | No — labour inputs, not content usage |
+| **Brazil** — PL 2370 Art. 21 (not enacted) | Would cover platforms with **≥2M Brazilian users**, messaging excluded | Nothing yet | Not yet determined |
+
+⇒ **A single "news remuneration" product cannot serve Australia and France.** Australia's charge is
+arithmetic over the *platform's* accounts and deliberately never asks what news was used — it was
+designed that way precisely because the 2021 Code let platforms escape by removing news. France's law
+asks for nothing else. Canada asks for a third thing again: *labour*, not content. **Three hard regimes,
+three disjoint artefacts, no overlap.** That is a sufficient explanation for the measured zero below:
+there is no portable artefact to open-source.
+
+### The census — 2026-12-09, `gh api search/repositories`, every multi-word token quoted
+
+| Token (quoted) | Repositories | Reading |
+|---|---|---|
+| `"news media bargaining"` | **0** | The Australian Code's own name returns nothing |
+| `"news bargaining"` | **0** | Including the charge's own name |
+| `"press publishers right"` | **0** | The EU right's own name |
+| `"news remuneration"` | **0** | The duty's generic name |
+| `"journalism compensation"` | **0** | The US state-bill phrasing |
+| `"content usage reporting"` | **0** | The artefact France compels |
+| `"usage attestation"` | **0** | The evidentiary form of it |
+| `"publisher rights"` | 2 | One genuine (`arpp`), one empty 2018 repo |
+| `"neighbouring rights"` | 2 | Both music PRO-related, neither on this plane |
+| `"final offer arbitration"` | 1 | A blockchain settlement demo, not news |
+| `"online news act"` | 1 | A reader-workaround app, not compliance |
+| `"press publisher"` | 15 | **0 genuine** — see the homonym note below |
+| `zzqqxx-invented-negative-control-token` | **0** | Negative control |
+| `"news publisher"` | 202 | Positive control — the vocabulary is alive |
+
+🟢 **The zeros are MEASURED, not an artefact of a dead query:** the negative control returns 0 and the
+positive control returns 202 in the same batch, on the same instrument, in the same minute.
+
+### ⚠️ The vocabulary trap on this plane: `"press publisher"` is a homonym, and it is 15 for 0
+
+All 15 hits for the EU right's central term are publishing *houses* whose name contains the word
+"Press" — `maplewingpress/maplewingpress` ("publisher of MapleWing Dreams"),
+`thatvetguy/weevetspress-site`, `aabid-digimark/spectrapress.org` — plus Pressbooks WordPress themes
+and five WordPress auto-posting agents. **Zero of 15 concern the press publishers' right.**
+📌 This is the *fifth* distinct contamination class the fleet has measured and it is a new one:
+not an acronym collision (pass 88's HFSS/Ansys), not generic English (pass 39), not stemming
+(pass 88) and not prefix expansion (pass 89) — but a **proper-noun collision**, where the duty's term
+of art is also a routine component of organisation names. No query rewrite fixes it; only reading
+each result does.
+
+### The plane's adoptable pieces — 11 rows, every one measured 2026-12-09
+
+Stars, licence SPDX, default branch and dates from `search/repositories`; every licence below was
+additionally **byte-read** from `raw.githubusercontent.com` and hashed (see `repos/foundations.md`).
+Every slug was confirmed live with `git ls-remote`, against an unresolvable negative control.
+
+| Repo | Stars | Licence (byte-read) | Branch | Role on this plane |
+|---|---|---|---|---|
+| [bruce-afruz/arpp](https://github.com/bruce-afruz/arpp) | **0** | **MIT** (1,071 B, verified canonical) | `main` | **The only on-plane artefact on Earth.** Signed publisher rights manifests + **agent-use receipts** binding a declared purpose to an exact content revision. TypeScript, test vectors |
+| [bruce-afruz/arpp-integrations](https://github.com/bruce-afruz/arpp-integrations) | **0** | **MIT** | `main` | Publisher-side starters (Node, PHP, .NET, Shopify, WordPress, OpenCart). **Same author — not an independent implementation** |
+| [allinurl/goaccess](https://github.com/allinurl/goaccess) | **21,199** | **MIT** (1,110 B, `COPYING`) | `master` | Real-time **server-log** analyser. The only permissive tool that reads the raw access log where crawler evidence actually lives |
+| [ai-robots-txt/ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | **4,300** | **MIT** (1,070 B, canonical) | `main` | Maintained list of AI agent user-agents. The **classifier input** for separating AI crawlers from human referrals |
+| [umami-software/umami](https://github.com/umami-software/umami) | **40,690** | **MIT** (1,093 B) | `master` | Privacy-first web analytics. The permissive option for the **referral** half of the evidence |
+| [usefathom/fathom](https://github.com/usefathom/fathom) | **8,037** | **MIT** (1,070 B, canonical) | `master` | Fathom Lite. Smaller permissive analytics; last push **2026-03-18** |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | **43,906** | **MIT** (1,072 B, 7 lines) | `main` | Embedded analytical engine. Runs the per-article aggregation **inside the client's perimeter**, which matters when the data is compelled evidence |
+| [1e0ng/simhash](https://github.com/1e0ng/simhash) | **1,038** | **MIT** (1,071 B) | `master` | Near-duplicate detection — matching a platform's rendered snippet back to the publisher's article. ⚠️ **Last push 2022-03-24** |
+| [plausible/analytics](https://github.com/plausible/analytics) | **30,064** | ⛔ **AGPL-3.0** (34,523 B) | `master` | Most-starred self-hostable analytics, but AGPL — **network copyleft reaches a hosted evidence portal** |
+| [matomo-org/matomo](https://github.com/matomo-org/matomo) | **22,092** | ⛔ **GPL-3.0** (35,146 B) | **`6.x-dev`** | The most complete analytics platform on the plane, and copyleft. Note the **non-standard default branch** |
+| [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) | **2,705** | ⛔ **GPL-2.0** (18,071 B, `LICENCE`) | `master` | Older self-hosted analytics; `LICENCE` spelling, not `LICENSE` |
+
+### 🔴 Three rows that are worth more than their star count
+
+- **`bruce-afruz/arpp` at 0 stars is the single most interesting artefact this plane has.** It is the
+  only repository on Earth that produces a **receipt** — a signed, non-repudiable record that an agent
+  retrieved an exact content revision under a declared purpose. That is structurally the artefact
+  France's 2026 law compels and Australia's charge ignores. It is MIT, it ships test vectors, and its
+  README states plainly that it is **"not a legal compliance service"** and that the protocol needs
+  independent implementations before it seeks registry names. **An honest 0-star protocol is a better
+  starting point than a 4,000-star tool aimed at a different problem** — and porting the verifier to
+  Python or Go is an explicitly invited, bounded contribution (see `compose/patterns.md` P287).
+- **`arpp` is EMEA-authored (Lithuania), in the region whose law is the only one that compels data.**
+  First time in this KB that the sole on-plane repository sits in the region whose duty it fits.
+- **The two most-starred analytics platforms on the plane are both copyleft, and the permissive tier
+  is weaker.** 52,156 stars sit under AGPL-3.0/GPL-3.0/GPL-2.0 against a permissive tier whose
+  log-reading member (`goaccess`, MIT, 21,199★) does not do referral attribution and whose
+  duplicate-matcher has been unmaintained since 2022. **"Permissive" and "complete" are mutually
+  exclusive here**, which is the same shape pass 91 measured on a different plane.
+
+### What is NOT on this plane, stated so nobody re-derives it
+
+- **No agent, in any licence, for any of the four regimes.** Not for Australian charge computation,
+  not for Canadian newsroom-hours eligibility, not for French Arcom data orders, not for Art. 15
+  negotiation.
+- **No open implementation of final-offer arbitration for news.** The one repository carrying the term
+  (`JWattjr/genlayer-final-offer-arbitration`, 0★, **no licence**) implements binary final-offer
+  arbitration as a blockchain settlement demo. The mechanism matches; the domain does not.
+- **No media-specific ERP/CRM under a permissive licence**, searched this pass and not found. The
+  nearest permissive general platform is Open Mercato (MIT); Dolibarr is Apache-2.0; Gauzy is AGPL-3.0.
+  See `verticals/solutions.md`.

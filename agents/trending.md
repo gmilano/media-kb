@@ -9,6 +9,58 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 90: the content-moderation redress plane — **the most automatable duty this KB has measured has a ZERO agent layer, and the only production appeal implementation on Earth is three columns short of the duty it would satisfy**
+
+**What is new on this plane this week, and it is in LATAM.** The newest artefact on the whole plane is
+`jeffersongoncalves/laravel-rust-lgpd-takedown` — **created 2026-12-07, pushed 2026-12-08, MIT (1,108 B, all
+four clauses verified intact), 1★/0f** — a Laravel package implementing **Brazil's ECA Digital (Lei
+15.211/2025)** notice-and-takedown with **author appeal** and evidence retention, written by a Brazilian
+developer **nine months after the law entered force (2026-03-17)**. It is the only repository on this entire
+plane written for a *specific national instrument*, and it is not European. **Third consecutive day the fleet
+has found LATAM shipping code for its own regulation** (healthcare c28: two Brazilian dose-extraction tools;
+financial pass 28: LATAM leading on deployed post-quantum crypto).
+
+**The agent tier is a measured zero, and the contrast is the point.** Every query quoted:
+`moderation appeal agent LLM` → **0 exact**. `DSA compliance automation` → 2. `appeal triage LLM` → 6, none
+on-plane. `"out-of-court dispute settlement"` — the exact legal name of the DSA Art. 21 institution — →
+**0 repositories on all of GitHub.** This duty is a workflow with a typed artefact, a statutory deadline, a
+decision record and a named counterparty: far more tractable for an agent than any generative plane this KB
+has measured, and far less interesting to the community, which has built nothing.
+
+**The whole adoptable permissive set is four repos summing to 2★.** `afkzonagroup/rationale` (Apache-2.0,
+0★, the SoR submission SDK — typed builder, server-rule validation, durable queue, TS+Python),
+`bytepotato-ug/eu-dsa` (MIT, 0★, broadest scope: SoR + transparency reports + notice-and-action + appeals),
+`kraboo-labs/dsa-api` (MIT, 0★, Art. 22 Trusted Flaggers register as an API), `MrBoombastic/DSAcord` (MIT,
+1★, Discord SoRs → Postgres). **Licences read byte-for-byte, not taken from the badge.**
+
+**🥇 The finding that will outlive this pass: the one production implementation, and the two lines that break it.**
+`mastodon/mastodon` (50,702★, AGPL-3.0, pushed 2026-12-09) is the only open-source project with a deployed
+user-facing appeal flow. Verified **by reading the source**, not the README: `app/models/appeal.rb` (1,869 B)
+and `app/controllers/disputes/appeals_controller.rb` (601 B), both HTTP 200. Then:
+
+- `validates :account_warning_id, uniqueness: true` ⇒ **exactly one appeal per strike, ever** — no reopening, no second instance, no escalation.
+- `belongs_to :strike, class_name: 'AccountWarning'` ⇒ an appeal hangs off an **account sanction**. There is **no appeal object for an individual content decision.**
+
+⇒ ***!!! **DSA Art. 20(1) covers decisions on CONTENT — removal, demotion, visibility — as well as on the
+account. Mastodon models only the account half. The most widely deployed open-source appeal implementation in
+the world is structurally NARROWER than the duty, and the gap is readable in two lines of schema.*** !!!***
+Also missing, each a named requirement somewhere: no statement-of-reasons artefact, no `legal_ground`, and **no
+automated-vs-human flag — which Brazil's ECA Digital specifically obliges the platform to disclose.** The
+schema records *who approved*; it cannot represent *a machine decided*. That is Pattern 277.
+
+**The platform layer the duty lands on is 145,124★ and 81.8 % copyleft.** AGPL-3.0 = 70,275★ (mastodon,
+lemmy, synapse); GPL-2.0 = 48,182★ (discourse); **Apache-2.0 = 26,409★ and that is Zulip alone** — the only
+permissive platform at scale, and it is team chat rather than a media service, so on the *media* side of this
+plane the permissive fraction is effectively nil. And `the-draupnir-project/Draupnir` (258★), the dedicated
+Matrix moderation platform, **carries no licence file at 13 paths × 3 branches** while being pushed the same
+day — actively maintained and commercially unusable.
+
+**⚠️ Two halves, one each, incompatible licences.** The *reviewer* half (queue, triage, decision record) is
+best in **Discourse, GPL-2.0**. The *appellant* half exists only in **Mastodon, AGPL-3.0**. Nothing open
+source joins them and nothing open source emits the Art. 17 statement of reasons except a 0★ Apache-2.0 SDK
+with no UI. ⇒ **There is no platform to customise here the way an ERP engagement customises Odoo. On this
+plane the integration IS the product** — and that is a verified structural claim, not a positioning line.
+
 ## 2026-12-09 — pass 89: the age-assurance plane — **the first ADVERSARIAL agent layer in 89 passes: circumvention outstars compliance 13.4 : 1, and the permissive substrate the law requires froze 12–20 months before any of the laws existed**
 
 **What is new this week on this plane.** The most recently pushed artefact on the whole plane is

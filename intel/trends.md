@@ -9505,3 +9505,101 @@ Probing this KB for prior coverage, `grep -ric "EAS"` returned **3,315** hits; w
 **56**. A **59× inflation** from a 3-letter token matching inside `released`, `easy`, `measured`. The
 coverage probe that chose this plane was nearly made on that number. ⇒ **Any token probe under ~5
 characters needs `\b`, and a suspiciously large count is more likely an instrument defect than a finding.**
+
+## Pass 90 (2026-12-09) — the content-moderation redress plane (internal complaints, out-of-court dispute settlement, statements of reasons): **the hardness hierarchy is APAC > EMEA > LATAM > NORTH AMERICA, and APAC leads because India built the only GOVERNMENT appeal body on Earth — which is now 55,000 appeals behind**
+
+### 1. 🥇🥇🥇 The regions do not disagree about whether users get an appeal. They disagree about WHO decides it — and the three answers are a ministry, a market, and nobody
+
+This is the sharpest institutional divergence this KB has measured on any plane. Same user complaint, three incompatible machines:
+
+| Region | Who hears the appeal | Instrument | Character |
+|---|---|---|---|
+| **APAC (India)** | **The State.** A government-constituted Grievance Appellate Committee | IT Rules 2021, **Rule 3A** (inserted 2022, operative 2023) | The only **statutory government appellate body over platform moderation on Earth** |
+| **EMEA (EU)** | **A certified private market** of competing bodies | **DSA Art. 20** (internal complaints) + **Art. 21** (out-of-court dispute settlement) | Regulated market; decisions **not legally binding**, good-faith engagement required |
+| **LATAM (Brazil)** | **The platform itself**, with a duty to allow contest | **Lei 15.211/2025 (ECA Digital)**, in force **2026-03-17** | Internal-only, but with the most prescriptive *disclosure* content |
+| **North America (US)** | **No one. There is no redress duty.** | — | Appeal is a product feature, not an obligation |
+
+⇒ ***!!! **NORTH AMERICA IS LAST AND IT IS NOT CLOSE — there is no federal or state mandate that a platform hear an appeal at all. The US statutes in this neighbourhood (California AB 587 and the Texas SCOPE Act) are **disclosure and reporting** duties, and even those have been cut back in court: a 2026 Fifth Circuit opinion in the NetChoice/CCIA challenge held the SCOPE Act's monitoring-and-filtering requirement **preempted by Section 230**. The US regulates what you must *publish about* moderation, never what you must *do for the user you moderated*.*** !!!***
+
+📌 **This is the THIRD consecutive fleet pass in 24 hours to put North America last on an institutional-hardness ranking** (healthcare c28 on radiation-dose DRLs, financial pass 28 on post-quantum migration, media pass 89 on age assurance put LATAM first). **"NA leads on technical rules" is now falsified four times and should be considered dead as a fleet prior.** It is not a sampling artefact — the mechanism is consistent: the US produces disclosure duties and private litigation; the EU produces procedural duties; Asia produces state machinery.
+
+### 2. 🥇🥇🥇 India's Grievance Appellate Committee is the plane's biggest fact, and it is a scaling failure measured in public
+
+Figures from the GAC's own dashboard as reported by SFLC.in and MediaNama (**secondary — I did not open `gac.gov.in`; see the gaps note**):
+
+| Date | Appeals received (cumulative) | Disposed | Pending |
+|---|---|---|---|
+| Nov 2025 | — | — | **174** |
+| 2026-09-22 | **63,353** | 13,375 *(one report)* / 30,375 *(another)* | **49,978** |
+| 2026-10-25 | **69,267** | 15,899 | — |
+| 2026-11-02 | — | — | **54,918** |
+
+- **57,364 new appeals filed between Nov 2025 and Sep 2026 against 7,560 disposals.** The backlog went from 174 to ~50,000 in ten months — a **287-fold increase**.
+- **Average decision time now 90–100 days** against the Rule 3A(4) target of thirty. ⚠️ And the rule says the Committee shall "**endeavour**" to decide within thirty days — so the target is hortatory and the overrun breaches nothing.
+- Reporting attributes part of the surge to **bulk filings using Aadhaar credentials**.
+- ⚠️ **The two disposal figures for the same date (13,375 vs 30,375) differ by 17,000 and I cannot reconcile them from secondary sources.** Use the *direction*, not the point — the direction is unambiguous in every source.
+
+⇒ **The lesson generalises past India: a redress duty with no throughput requirement becomes a queue.** The duty was satisfied by *constituting* the body; nothing in the instrument obliges it to keep up.
+
+### 3. 🥇🥇 EMEA built a market instead, and its measured result is that platforms lose most appeals — often by not turning up
+
+Appeals Centre Europe (Ireland), certified under Art. 21, transparency report covering the year to **March 2026** (**the Centre's own report — self-reported**):
+
+- **~1,500 disputes ruled on.**
+- The Centre **disagreed with the platform's decision 59 % of the time** on average; another reading of the same report puts **over three-quarters** of original decisions overturned, counting cases where the platform never supplied the content.
+- **52 % of all decisions were "default decisions"** — the platform did not provide the content. **YouTube was named** for failing to respond; the Centre received **343 eligible disputes about YouTube content and issued 29 decisions in total**.
+- Art. 21 decisions are **not binding**; platforms must engage in good faith.
+- **Certified bodies: sources conflict — 9 (the Centre's CEO, June 2026) to 11 in 8 member states (the Commission's list as read in July 2026).** Named: Appeals Centre Europe (IE), ADROIT (MT), User Rights (DE), RTR GmbH (AT).
+- **Economics:** Art. 21(5) requires dispute settlement be **free or at nominal cost to the user**; bodies may charge platforms fees not exceeding actual cost. ACE was seeded by a **one-time grant from the Meta Oversight Board Trust** and is to run on **per-case platform fees — ~€100/case per a 2024 pre-launch estimate.** A Jan 2026 academic survey lists ACE, ADROIT, User Rights and RTR as charging users nothing "at the time of writing", some "for a limited time only".
+- The Commission held an **Art. 21 dialogue on 2026-10-20** and has an external study on five problem areas (how platforms inform users, eligibility, case-information exchange, fees, implementation of decisions) **concluded and pending publication**.
+
+⇒ ***!!! **THE TWO SYSTEMS FAIL IN OPPOSITE DIRECTIONS AND BOTH FAILURES ARE ABOUT THE PLATFORM'S COOPERATION BEING OPTIONAL. India's body has authority and no capacity — 55,000 pending. Europe's bodies have capacity and no authority — 52 % of decisions entered by default because the platform ignored the request. **A redress system is only as strong as its weakest compulsion, and neither region has compelled the platform to participate.*** !!!***
+
+### 4. 🥇🥇 LATAM is third and rising, and its instrument is the most prescriptive about WHAT THE USER MUST BE TOLD
+
+Brazil's **Lei 15.211/2025 ("ECA Digital", the Felca law)**, **in force 2026-03-17**, is child-safety-framed but carries a general moderation-procedure duty. Per compliance commentary (**secondary; I did not read the Planalto text — see gaps**), a platform must let users **contest and appeal** a removal and must disclose **the grounds** and **whether the decision was made by a human or by an automated system**.
+
+⇒ **That automated-vs-human disclosure is, as far as this pass can measure, the single most specific redress-disclosure requirement in any of the four regions** — the DSA requires the SoR to state whether automated means were used (Art. 17(3)(c)), and Brazil puts the same obligation inside a general contest right. Also: providers with **>1,000,000 minor users** must publish **semiannual** reports covering complaints and moderation actions. 🟢 **And LATAM is the only region where this pass found code written *for* the local instrument** — see trend 7.
+
+### 5. 🥇🥇 The agentic layer is zero on the most automatable duty this KB has measured
+
+`moderation appeal agent LLM` → **0 repositories, exact.** `DSA compliance automation` → 2. `appeal triage LLM` → 6, none on-plane.
+
+This is worth stating as a contrast rather than a lament: this duty is a **workflow with a typed artefact, a deadline, a decision record and a named counterparty**. Compared with every generative plane this KB has measured, it is far more tractable for an agent — and far less interesting to the open-source community, which has built **zero**. The 0★ permissive SDKs (`rationale`, `eu-dsa`, `dsa-api`) are the entire supply.
+
+### 6. 🥇🥇🥇 INSTRUMENT: the quoted-vs-unquoted RATIO is a diagnostic, and it distinguishes two failure modes that look identical
+
+Pass 88 established "quote every query". Pass 89 established that quoting is necessary but not sufficient (prefix expansion: `age` matched `agent`, 2,568,685 repos). **This pass finds the third mode and, with it, the cheap test that tells them apart.**
+
+| Token | Unquoted | Quoted | Survival | Diagnosis |
+|---|---|---|---|---|
+| `trusted flagger` (DSA Art. 22) | 361 | **9** | **2.5 %** | Generic-word noise. **Quoting fixed it.** |
+| `statement of reasons` (DSA Art. 17) | 126 | **7** | **5.6 %** | Generic-word noise. **Quoting fixed it.** |
+| `content moderation appeal` | 38 | **2** | 5.3 % | Generic-word noise. Fixed. |
+| `notice and action` | 331 | **5** | 1.5 % | Generic-word noise. Fixed. |
+| `out-of-court dispute settlement` | 1 | **0** | 0 % | The one unquoted hit was noise too. **True measured zero.** |
+| **`grievance redressal`** (India's term) | **1,313** | **1,257** | **95.7 %** | ⚠️ **Quoting did NOTHING.** |
+
+⇒ ***!!! **THE RATIO IS THE DIAGNOSIS. A LARGE DROP means your token was never a phrase — GitHub was relevance-matching separate common words across README prose, and quoting is the whole fix. A SMALL DROP means the phrase IS a real fixed term of art — just in SOMEBODY ELSE'S DOMAIN — and quoting can never fix it, because every hit is a genuine phrase match. Only a domain qualifier helps. Compute the ratio before you believe a count.*** !!!***
+
+`grievance redressal` is the pure case: 1,257 quoted hits, and the **top eight by stars are all Indian student/college/hostel complaint-management CRUD apps** (`Suraj-Bhandarkar-S/Django-Grievance-Redressal-System` 30★, `Chinmay-Ankolekar/Hostel-Grievance-Redressal` 24★, a Smart India Hackathon 2020 entry at 17★…). **Zero of the top eight concern platform content moderation.** The term is India's standard administrative phrase for *any* complaint desk, so the APAC term of art for this plane is unsearchable by name at any quoting level.
+
+🔵 **And this REFUTES the fleet's last surviving vocabulary law.** healthcare `T97`, after four industries disagreed, kept one survivor: *"the token naming the ARTEFACT is clean; the one naming the CONCEPT is noise."* Here the artefact name (`statement of reasons`) was the **dirtiest token by star count** before quoting, and the clean token names **the system** (`DSA transparency database`, 9 hits, ~8 genuine). ⇒ **There is no artefact/concept law either. The only property that predicted a clean token on this plane was containing a DOMAIN-UNIQUE PROPER NOUN — "DSA".** Five industries, five incompatible vocabularies, and now the fifth has broken the only rule that survived the first four.
+
+### 7. 🥇 LATAM supply arrived two days after this pass's own search window, and nine months after the law
+
+`jeffersongoncalves/laravel-rust-lgpd-takedown` — **MIT (1,108 B, all four clauses intact), created 2026-12-07, pushed 2026-12-08, 1★.** A Laravel package implementing Brazil's ECA Digital notice-and-takedown **with author appeal and evidence retention**, by a Brazilian developer, nine months after the law came into force.
+
+⇒ **Third consecutive day the fleet has found LATAM supplying code for its own instrument** (healthcare c28: two Brazilian dose-extraction tools; financial pass 28: LATAM leading on deployed PQC). ⚠️ **At 1★/0 forks it is a position, not an ecosystem** — but it is the only repository on this entire plane written *for a specific national instrument*, and it is not European.
+
+### 8. ⚠️ A self-inflicted instrument error worth publishing, because the wrong answer was convincing
+
+I ran the first vocabulary census **unquoted**, in direct violation of pass 88's rule recorded in this KB's own `repos/trending.md`. The result for `statement of reasons` — the DSA's single most important artefact — was 126 repositories whose **top eight by stars were all copies of the Bee Movie script** ("According to all known laws of aviation, there is no way a bee should be able to fly…", 235★, 98★, 84★…), because GitHub relevance-matched the common words *statement* and *reasons* against README prose and the meme corpus is enormous.
+
+⇒ **It was plausible enough to write up as a finding about joke-corpus pollution.** It is not a finding; it is my error, and the correct number is 7. 📌 **The guard is mechanical, not attentional: run every census quoted AND unquoted, print both, and never report the unquoted figure as a result.** The pair costs one extra API call and it is what produced trend 6, which is the pass's best instrument contribution — so the error was only useful *because* it was checked.
+
+### 9. 🔵 A fourth cause of `NOASSERTION`, and this one is a correctly-licensed file
+
+healthcare `T93` built a triad of causes for GitHub's `NOASSERTION` badge (honest disclosure prefix; disjunctive grant; mutilated MIT). **Fourth cause, measured here:** `kraboo-labs/dsa-data` splits its licence **by asset type** — "The data in this repository is licensed under Creative Commons Attribution 4.0 International… Any code in this repository (scripts, tooling) is MIT-licensed. See LICENSE-CODE for the MIT terms." I read `LICENSE-CODE`: **MIT, 1,068 B, grant and liability clauses both present.**
+
+⇒ **Both licences are valid, both are stated, the file is well-formed, and the badge still says `NOASSERTION`** — because the classifier has no way to express "CC BY for the data, MIT for the code". 📌 **`NOASSERTION` still means only "read it" (healthcare `T93`), but the quartet now spans the full quality range: one file WORSE than it claims (mutilated MIT), one BETTER (disjunctive grant), one MORE HONEST (disclosure prefix), and one simply MORE STRUCTURED than the schema. The badge has no sign and no magnitude.**

@@ -13881,3 +13881,85 @@ headers and in public descriptions; **§3.1 breach of §1 immediately terminates
    **Apache-2.0** (11,357 B verified) for face-based age estimation with confidence scoring — 1 ★, so treat
    it as a starting point, not a dependency. Better still, **avoid the face**: the EU route proves age from a
    credential and never processes biometrics.
+
+## Pattern 277 — Close the three-column gap in Mastodon's appeal schema (pass 90, 2026-12-09)
+
+**The engagement in one sentence:** the object graph for a DSA Art. 20 internal complaint already exists in AGPL-3.0 code and is three columns and one join short of the duty.
+
+**Verified starting point.** `mastodon/mastodon` (50,702★, AGPL-3.0, pushed 2026-12-09). Read first-party, not from docs: `app/models/appeal.rb` (1,869 B) and `app/controllers/disputes/appeals_controller.rb` (601 B).
+
+**What the schema has:** `appeals(id, approved_at, rejected_at, text[≤2000], account_id, account_warning_id, approved_by_account_id, rejected_by_account_id)`; states pending/approved/rejected; `validate_time_frame` → `strike.appeal_eligible?`.
+
+**What the duty needs and the schema lacks — each one a concrete diff:**
+
+1. **`content_decision_id`** (the join). `Appeal belongs_to :strike, class_name: 'AccountWarning'` — appeals hang off an **account sanction only**. Art. 20(1) also covers decisions on **content** (removal, demotion, visibility). Add a polymorphic appealable, or a second table.
+2. **Drop `validates :account_warning_id, uniqueness: true`**, or scope it. One appeal per strike forever is a product choice, not a legal one; nothing in Art. 20 forbids a second instance, and Art. 21 explicitly contemplates escalation **after** the internal route.
+3. **`legal_ground`** — the SoR must state the ground relied on (Art. 17(3)).
+4. **`decision_was_automated`** (boolean) — required by **both** Art. 17(3)(c) and **Brazil's ECA Digital**, which obliges telling the user whether a human or an automated system decided. The schema records *who approved* but cannot represent *a machine decided*.
+
+**Wire the emitter:** `afkzonagroup/rationale` (Apache-2.0, 11,358 B licence, `md5raw 3b83ef96387f`) takes the completed decision and files the statement of reasons to the Commission's database. **Test against the real server rules by running the regulator's own implementation locally:** `digital-services-act/transparency-database` (GPL-2.0 at `LICENCE.txt`), which is a Laravel app.
+
+⚠️ **Licence shape decides the deliverable.** Mastodon is **AGPL-3.0** — network copyleft. Hosting a modified instance obliges offering modified source to its users. Run this pattern when the client *is* the platform operator and can accept that. Otherwise use Pattern 279.
+
+🔴 **Unexecuted:** I did not run Mastodon, did not apply these migrations, and did not file an SoR to the Commission's test instance. The schema facts are measured from source; the migration is designed, not tested.
+
+## Pattern 278 — The India variant: the duty is throughput, not a feature (pass 90, 2026-12-09)
+
+**Do not sell an appeal form to an Indian client. Sell queue economics.**
+
+Measured context: the Grievance Appellate Committee went from **174 pending appeals (Nov 2025) to ~54,918 (2026-11-02)**, with **90–100 day** average decisions against Rule 3A(4)'s thirty-day "endeavour". **57,364 filed vs 7,560 disposed** over ten months. Part of the surge is **bulk filing via Aadhaar credentials**.
+
+**The recipe, and every component is verified in this pass:**
+
+1. **Intake deduplication first.** Bulk-filed appeals are the documented driver. Cluster on (reporter, content hash, grievance text) before anything reaches a reviewer. Substrate: the hashing layer this KB measured at 95,000★ in pass 86 — reuse it, do not rebuild.
+2. **Triage, not decision.** `appeal triage LLM` returns **6 repos and none is on-plane**, so there is nothing to fork: build the classifier, but scope it to *routing and priority*, never to the outcome — a government appellate body's decision cannot be delegated to a model.
+3. **Deadline instrumentation as the deliverable.** The thirty days is hortatory, so the client's exposure is reputational and parliamentary, not a fine. What they need is a defensible **ageing report**: cohort by filing date, median and p90 time-to-decision, backlog burn-down. That artefact — not the queue — is what gets shown to a committee.
+4. **Audit ledger.** `keel-foundation/keel-moderation` (AGPL-3.0, 34,523 B licence) is the only project naming an audit ledger beside appeals; read it as a design reference, do not absorb it.
+
+⇒ **The Pattern 277 engagement adds a capability; this one adds capacity.** Same duty, opposite deliverable, and the regional instrument decides which.
+
+## Pattern 279 — The permissive-only route, for a client who cannot take copyleft (pass 90, 2026-12-09)
+
+**Constraint:** the deliverable must ship closed. **Measured consequence: you cannot use any platform on this plane except Zulip, and you cannot use the regulator's code at all.**
+
+The permissive set, complete, with licences read byte-for-byte on 2026-12-09:
+
+| Component | Repo | Licence (measured) | ★ | Role |
+|---|---|---|---|---|
+| Platform substrate | `zulip/zulip` | Apache-2.0 | 26,409 | The **only** permissive platform at scale on this plane |
+| SoR emitter | `afkzonagroup/rationale` | Apache-2.0, 11,358 B, `md5raw 3b83ef96387f` | 0 | Art. 17 / 24(5) submission, typed + queued |
+| Broad toolkit | `bytepotato-ug/eu-dsa` | MIT, 1,056 B, four clauses intact | 0 | SoR, transparency reports, notice-and-action, appeals |
+| Art. 22 register | `kraboo-labs/dsa-api` | MIT, 1,063 B, intact | 0 | Trusted-flagger lookups |
+| Register data | `kraboo-labs/dsa-data` | **CC BY 4.0 data + MIT code** (`LICENSE-CODE`, 1,068 B) | 0 | 6-hourly JSON/CSV mirror. Attribution required: credit `dsa-api.com` with a link back. |
+
+**Honest accounting:** the four non-platform components sum to **0★ and 0 forks between them**. This route trades maturity for licence freedom, and the trade is total — you are integrating four unproven components instead of extending one proven one.
+
+**Sequencing that de-risks it:** start with `rationale` alone against the regulator's **running** database (you may *run* GPL-2.0 code without absorbing it — that is the distinction the licence turns on). An SoR that the real server accepts is the cheapest proof that the stack is on the right format, and it costs one component, not five.
+
+## Pattern 280 — Probe a licence correctly, and read the ratio before you believe a count (pass 90, 2026-12-09)
+
+Two instrument recipes this pass paid for the hard way. Both are one line.
+
+**(a) The 13-path cross product, replacing the fleet's 8-path list.** The European Commission's own repository licenses itself at **`LICENCE.txt`** — British spelling *with* extension — a combination the inherited list never forms, so it reported a false absence on the single most authoritative repo on the plane. Worse, that repo's **own README says "See LICENSE.txt", which is HTTP 404.**
+
+```bash
+for p in LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.md LICENCE.txt \
+         license license.md license.txt COPYING COPYING.txt LICENSE-MIT LICENSE-APACHE; do
+  code=$(curl -s -o b.tmp -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/$BR/$p")
+  [ "$code" = 200 ] && { wc -c < b.tmp; md5sum b.tmp; break; }
+done
+```
+
+`%{http_code}` is the guard — a 404 body is 14 bytes of text, not empty. 🔵 **If GitHub's API reports an SPDX id and your probe finds nothing, your list is short; that disagreement is a probe bug, never a licence finding.**
+
+**(b) Census every token quoted AND unquoted, and divide.**
+
+```bash
+u=$(gh api -X GET search/repositories -f q="$T"     -f per_page=1 --jq .total_count)
+q=$(gh api -X GET search/repositories -f q="\"$T\"" -f per_page=1 --jq .total_count)
+echo "$T unquoted=$u quoted=$q survival=$(python3 -c "print(f'{$q/$u:.1%}')")"
+```
+
+**Survival ≈ 2–6 %** ⇒ it was never a phrase; GitHub was relevance-matching common words across README prose, and quoting is the whole fix (`trusted flagger` 361→9; `statement of reasons` 126→7). **Survival > 90 %** ⇒ the phrase is a genuine term of art **in another domain** and quoting will never help (`grievance redressal` 1,313→1,257, where the top eight are Indian student complaint-desk CRUD apps). Only a domain qualifier helps then. 📌 **Never report the unquoted figure.** I ran this census unquoted first and the top eight hits for the DSA's core artefact were copies of the **Bee Movie script**; it was convincing, and it was wrong.
+
+**(c) Normalise the Apache-2.0 leading-newline variant instead of flagging it.** `tail -c +2 LICENSE | md5sum` turns the 11,358 B variant into the canonical `md5raw 86d3f3a95c32`. And keep the two recipes apart: **`sha256ns` (whitespace-stripped) identifies the licence TEXT; `md5raw` detects FILE drift.** Never compare one against the other's published anchor.

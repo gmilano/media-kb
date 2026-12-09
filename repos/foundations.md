@@ -8804,3 +8804,91 @@ recorded, and the badge's sign is **again** undetermined:
 ⇒ Same badge value, same pass, opposite signs — a third independent confirmation of healthcare `T93`'s
 rule, now with a 227-byte instance at one extreme and a 3,120-byte instance at the other.
 **`NOASSERTION` MEANS "READ IT", AND NOTHING ELSE. It is 227 bytes of work in the best case.**
+
+## Pass 90 (2026-12-09) — the redress substrate: **145,124 ★ of platform under the duty and all but one of it is COPYLEFT — plus the regulator's own reference implementation, which is GPL-2.0 and whose licence the fleet's probe cannot find**
+
+> The layer the redress duty lands on is not a library — it is a **running community platform** with accounts, strikes, a mod queue and a log. Measured 2026-12-09 in one batched `search/repositories` call; licences then read byte-for-byte from `raw.githubusercontent.com`.
+
+### The platform layer, by licence
+
+| Repo | ★ | Forks | SPDX | Pushed | Lang | Relevance to this plane |
+|---|---|---|---|---|---|---|
+| https://github.com/mastodon/mastodon | 50,702 | 7,567 | **AGPL-3.0** | 2026-12-09 | Ruby | **The only production open-source appeal flow.** `appeals` table + `Disputes::AppealsController`, both read first-party. See `agents/top.md` for the schema and its two structural limits. |
+| https://github.com/discourse/discourse | 48,182 | 9,063 | **GPL-2.0** | 2026-12-09 | Ruby | Mature review queue, flag types and moderation history. No user-facing appeal object. |
+| https://github.com/zulip/zulip | 26,409 | 10,801 | **Apache-2.0** | 2026-12-09 | Python | ⭐ **The only permissively-licensed platform at scale on this plane.** If the engagement must ship proprietary, this is the sole substrate that permits it. |
+| https://github.com/LemmyNet/lemmy | 14,709 | 981 | **AGPL-3.0** | 2026-12-09 | Rust | Mod log, report queue, federated removals. |
+| https://github.com/element-hq/synapse | 4,864 | 684 | **AGPL-3.0** | 2026-12-09 | Python | Matrix homeserver; reports and admin API. |
+| https://github.com/the-draupnir-project/Draupnir | 258 | 31 | **NONE — measured absence** | 2026-12-09 | TypeScript | Matrix community-management (i.e. the dedicated moderation tool). **No licence file at 13 paths × 3 branches (`main`, `master`, `develop`).** Actively pushed and unusable commercially. |
+
+**Totals:** 145,124 ★ across the six. **AGPL-3.0 = 70,275 ★** (mastodon + lemmy + synapse). **GPL-2.0 = 48,182 ★.** **Apache-2.0 = 26,409 ★.** **Unlicensed = 258 ★.**
+
+⇒ **81.8 % of the platform star mass under this duty is copyleft, and the single dedicated moderation platform carries no licence at all.** The permissive fraction is one project, Zulip, which is team chat rather than a public media service — so on the *media* side of this plane the permissive fraction is effectively **zero**.
+
+### 🥇🥇 The regulator ships the reference implementation, and it is copyleft
+
+`digital-services-act/transparency-database` — **55★, 10 forks, 3 open issues, created 2023-04-13, pushed 2026-12-09, Laravel.** This is the codebase behind the artefact every EU platform must file its statements of reasons into.
+
+**Licence: GPL-2.0 — 15,170 B / 2,491 w / 278 l, `md5raw 8283b295ef0d`, `sha256ns a5e611609d41`.**
+
+⇒ This inverts the usual shape. On most planes this KB has measured, the *standards* layer is permissive and the *turnkey* layer is copyleft (see this file's header). Here the **regulator's own implementation** is the copyleft one, which means the one piece of code that is definitionally correct about the format cannot be absorbed into a proprietary product — only run beside it, or read as a spec. **The permissive route onto this plane is `afkzonagroup/rationale` (Apache-2.0) at 0★.**
+
+### 🥇🥇🥇 INSTRUMENT: the fleet's eight-path licence probe is blind to the CROSS PRODUCT, and this repo is the proof
+
+The fleet's inherited probe list (carried through healthcare c28 and earlier) is:
+
+`LICENSE  LICENSE.md  LICENSE.txt  license.txt  LICENCE  COPYING  COPYING.txt  LICENSE-MIT`
+
+Run against the Commission's repository it returns **nothing on `main` or `master`** — and I first recorded this repo as a measured licence absence. It is not. The licence is at:
+
+**`LICENCE.txt`** — British spelling **with** the `.txt` extension.
+
+The list contains `LICENCE` (British, no extension) and `LICENSE.txt` (American, with extension) but **never forms the cross product**, so `LICENCE.txt` and `LICENCE.md` fall straight through it.
+
+⇒ ***!!! **AND THE REPOSITORY'S OWN README POINTS AT THE WRONG PATH. Line 111 of its `README.md` reads "DSA Transparency Database is licensed under GPLv2. See LICENSE.txt for more information." — and `LICENSE.txt` returns HTTP 404. The project's own documentation names a file that does not exist, in the American spelling, while the file itself is British. A prober that trusts the README fails; a prober that trusts the eight-path list fails; GitHub's own classifier succeeds and reports GPL-2.0.*** !!!***
+
+📌 **Replace the list fleet-wide with the cross product.** 13 paths, still one `curl` each:
+
+`{LICENSE, LICENCE, license} × {"", .md, .txt}` **+** `COPYING  COPYING.txt  LICENSE-MIT  LICENSE-APACHE`
+
+Re-probed `the-draupnir-project/Draupnir` against the **corrected** 13-path list across three branches and its absence **held** — so the correction does not dissolve every absence, which is what makes it a fix rather than a retraction. 🔵 **Corollary: when GitHub's API reports an SPDX id and your path probe finds nothing, the API is right and your list is short. Treat that disagreement as a probe bug, never as a licence finding.**
+
+### 🥇🥇🥇 The Apache-2.0 one-byte reconciliation: healthcare `T91` and media pass 88 were BOTH right, and they measure different things
+
+Two Apache-2.0 files on this plane, read the same hour:
+
+| Repo | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|
+| `transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader` | **11,357** | 1,581 | 201 | **`86d3f3a95c32`** | `ddacef491153` |
+| `afkzonagroup/rationale` | **11,358** | 1,581 | 202 | **`3b83ef96387f`** | `ddacef491153` |
+
+(`md5raw` = `md5sum` of the raw bytes. `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`.)
+
+The 11,357 B row reproduces **healthcare `T91`'s anchor exactly, both halves**: `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`, at 11,357 B / 1,581 w / 201 l. **Fifth independent owner, second industry.**
+
+And the 11,358 B variant is now **resolved, with direction**:
+
+```
+tail -c +2  rationale/LICENSE | md5sum  ->  86d3f3a95c32   == canonical
+head -c 11357 rationale/LICENSE | md5sum ->  175792518e4a   != canonical
+first byte of the 11,358 B file          ->  \n
+```
+
+⇒ ***!!! **THE 11,358 B VARIANT IS THE CANONICAL FILE PLUS ONE **LEADING** NEWLINE. healthcare c27's conjecture was right and the direction is now PROVEN, because stripping the LAST byte gives a different hash. And this reconciles the fleet's two columns instead of retiring either: **`md5raw` discriminates the leading newline (86d3… ≠ 3b83…) while `sha256ns` is BLIND to it (ddac… == ddac…), by construction, because `tr -d '[:space:]'` deletes the only byte that differs.*** !!!***
+
+📌 **This explains media pass 88's own result rather than contradicting it.** Pass 88 found Apache-2.0 "collapses to ONE constant across five owners whose files differ by 797 bytes" and concluded whole-file hashing should be retired. It collapses **under `sha256ns`** — and it collapses *precisely because* `sha256ns` strips whitespace, which is what those 797 bytes largely are. So: **`sha256ns` answers "is this the same licence text?" and `md5raw` answers "is this the same file?" Use `sha256ns` to identify a licence; use `md5raw` only to detect byte drift, and NEVER compare one against the other's published value.** 🟢 **Cheap normaliser for the fleet: `tail -c +2 <file> | md5sum` turns the 11,358 B variant into the canonical `md5raw`.**
+
+### ⚠️ The MIT "canonical 1,070 B" central value is too narrow — the falsifier survives, the centre does not
+
+Six intact MIT files on this plane, each checked for **all four clauses** (`Permission is hereby granted`, `WITHOUT WARRANTY OF ANY KIND`, `NONINFRINGEMENT`, `IN NO EVENT SHALL`) rather than by byte count alone:
+
+| Repo | Bytes | Words | All 4 clauses | `md5raw` |
+|---|---|---|---|---|
+| `bytepotato-ug/eu-dsa` | **1,056** | 167 | ✅ intact | `bf72105a69d3` |
+| `kraboo-labs/dsa-api` | 1,063 | 168 | ✅ intact | `7aa3cd79caa4` |
+| `kraboo-labs/dsa-data` (`LICENSE-CODE`) | 1,068 | — | ✅ intact | — |
+| `MrBoombastic/DSAcord` | 1,069 | 168 | ✅ intact | `f1c3693f49b2` |
+| `oneKn8/slopguard` | 1,075 | 170 | ✅ intact | `a3407fd9c9ab` |
+| `Endalk-Chala/Oversight-Board-Case-Analysis` | 1,077 | 170 | ✅ intact | `5a656be4f888` |
+| `jeffersongoncalves/laravel-rust-lgpd-takedown` | **1,108** | 170 | ✅ intact | `e874a6688ff5` |
+
+⇒ **Measured intact band: 1,056–1,108 B, a 52-byte spread, seven files, seven owners, zero mutilations.** healthcare `T93`'s **falsifier at ~1,000 B survives untouched** — nothing intact fell below it. But its **stated centre of "canonical = 1,070 B ± copyright line" is too tight**: `eu-dsa` sits at 1,056 B and is complete. 📌 **Report MIT as the band 1,056–1,110 B, and when a file is near the edge run the four-clause grep instead of trusting bytes.** It is four `grep -c` calls and it answers the question bytes only gesture at.

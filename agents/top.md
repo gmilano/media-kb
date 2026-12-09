@@ -8292,3 +8292,68 @@ what regulators have actually done:
 `T99` shape, independently reproduced in a second industry: extraction + analysis + report, recurring and
 defensible, which is service margin rather than a licence. **And on this plane the open-source supply of
 that artefact is exactly zero.**
+
+## Pass 90 (2026-12-09) — the content-moderation redress plane (internal complaints, out-of-court dispute settlement, statements of reasons): **the agentic tier is a MEASURED ZERO, and the one production appeal implementation on Earth is AGPL-3.0 with a schema structurally NARROWER than the duty**
+
+> **Plane definition.** Not moderation itself (pass 70 took the recommender, pass 86 the TVEC removal order, pass 88 ad-eligibility, pass 89 age assurance). This plane is what happens **after** a moderation decision: the duty to give the user a reasoned decision (DSA Art. 17 *statement of reasons*), an internal complaint channel (Art. 20), an external body that can overturn it (Art. 21), and the national analogues — India's Grievance Appellate Committee, Brazil's ECA Digital contest right, Australia's complaint-and-dispute duty.
+> **Why it is a Globant plane:** the duty is *procedural*, so it is implementable, auditable and sellable as a system rather than as a model.
+>
+> **Verification method for every row below, stated so it can be re-run.** Existence: `git ls-remote https://github.com/<slug> HEAD` (all slugs below returned a HEAD SHA). Stars/licence/dates: one batched `gh api -X GET search/repositories -f q='repo:a/b repo:c/d ...'`. Licence: the **file body read over HTTPS from `raw.githubusercontent.com` with `%{http_code}` as the guard** (a 404 body is 14 bytes of text, not empty), then `wc -c/-w/-l` and `md5sum` of the **raw bytes** — the algorithm is named inline as **`md5raw`** everywhere in this section. ⚠️ `gh api repos/{slug}/license` is **403** for repos not attached to the session, and `curl -sI https://github.com/<slug>` is inadmissible as an existence test.
+
+### Tier 1 — permissive, on-plane, and real (the whole adoptable set, and it is thin)
+
+All four verified by licence-body read on 2026-12-09. **All four are 0★–1★.** That is the finding, not a disclaimer.
+
+| Agent / SDK | Repo | Licence (verified) | ★ / forks | Created → pushed | What it actually does |
+|---|---|---|---|---|---|
+| rationale | https://github.com/afkzonagroup/rationale | Apache-2.0 — **11,358 B / 1,581 w / 202 l**, `md5raw 3b83ef96387f` | 0★ / 0f | 2026-11-08 → 2026-12-06 | SDK for submitting DSA **statements of reasons** to the Commission's Transparency Database (Art. 17, Art. 24(5)): typed builder, validation mirroring the server rules, batch submission with retries, durable queue. TypeScript + Python. **The closest thing on the plane to a drop-in compliance component.** |
+| eu-dsa | https://github.com/bytepotato-ug/eu-dsa | MIT — **1,056 B / 167 w / 21 l**, `md5raw bf72105a69d3`, all four clauses present | 0★ / 0f | 2026-03-03 → 2026-10-18 | The broadest scope of anything on the plane: SoR submission, transparency reports, notice-and-action engine **and an appeals module**. TypeScript. Breadth is self-declared; only the licence is measured here. |
+| dsa-api | https://github.com/kraboo-labs/dsa-api | MIT — **1,063 B / 168 w / 21 l**, `md5raw 7aa3cd79caa4`, intact | 0★ / 0f | 2026-05-27 → 2026-07-21 | Developer API over EU platform regulation, starting with the **Art. 22 Trusted Flaggers register**. Python. |
+| DSAcord | https://github.com/MrBoombastic/DSAcord | MIT — **1,069 B / 168 w / 21 l**, `md5raw f1c3693f49b2`, intact | 1★ / 0f | 2025-04-28 → 2025-12-29 | Pulls Discord's statements of reasons out of the DSA Transparency Database into Postgres. Go. Narrow, finished, and the oldest permissive thing here. |
+
+### Tier 2 — on-plane but not permissive, or not licensed
+
+| Project | Repo | Licence (verified) | ★ | Note |
+|---|---|---|---|---|
+| DSA Transparency Database (the **regulator's own** implementation) | https://github.com/digital-services-act/transparency-database | **GPL-2.0 — 15,170 B / 2,491 w / 278 l, `md5raw 8283b295ef0d`**, read at `LICENCE.txt` | 55★ / 10f | Laravel. Pushed **2026-12-09**, i.e. live. The authoritative implementation of the artefact every EU platform must file — and it is copyleft. See the instrument note below: its licence is **not** at any of the fleet's eight canonical paths. |
+| keel-moderation | https://github.com/keel-foundation/keel-moderation | AGPL-3.0 — 34,523 B, `md5raw eb1e647870ad` | 0★ / 0f | Signals, cases, **appeals**, audit ledger. 9 open issues, created 2026-10-31. The only project that names an audit ledger alongside appeals. |
+| dsa-data | https://github.com/kraboo-labs/dsa-data | **Dual: CC BY 4.0 (data) + MIT (code at `LICENSE-CODE`, 1,068 B, intact)** — GitHub badges this **NOASSERTION** | 0★ / 0f | Machine-readable mirror of the EU Trusted Flaggers register, JSON+CSV, refreshed every 6h. Usable as a *data* dependency; see the NOASSERTION note in `repos/trending.md`. |
+| laravel-rust-lgpd-takedown | https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown | MIT — **1,108 B / 170 w / 21 l**, `md5raw e874a6688ff5`, intact | 1★ / 0f | **LATAM.** Notice-and-takedown for Brazil's ECA Digital (Lei 15.211/2025) with **author appeal** and evidence retention. **Created 2026-12-07 — two days before this pass.** |
+| slopguard | https://github.com/oneKn8/slopguard | MIT — 1,075 B, `md5raw a3407fd9c9ab`, intact | 1★ / 0f | Reddit mod-queue triage with **verify-author appeals**. Devvit app, so it runs only inside Reddit. Adjacent, not general. |
+| Oversight-Board-Case-Analysis | https://github.com/Endalk-Chala/Oversight-Board-Case-Analysis | MIT — 1,077 B, `md5raw 5a656be4f888`, intact | 1★ / 0f | Research code over Meta Oversight Board case *selection*. Analysis of a redress body, not a redress system. |
+
+### The agentic tier is zero, and that is a measurement
+
+Counts from `gh api -X GET search/repositories`, **every query quoted** (see the vocabulary note — unquoted counts on this plane are worthless):
+
+| Query (quoted) | Repos | Genuine on-plane |
+|---|---|---|
+| `"out-of-court dispute settlement"` | **0** | 0 — the exact legal name of the Art. 21 institution returns **nothing on all of GitHub** |
+| `"content moderation appeal"` | 2 | 1 |
+| `"notice and action"` | 5 | 2 |
+| `"statement of reasons"` | 7 | 5 |
+| `"DSA transparency database"` | 9 | ~8 |
+| `"trusted flagger"` | 9 | 4 |
+| `moderation appeal agent LLM` | **0 exact** | 0 |
+| `DSA compliance automation` | 2 | 1 |
+| `appeal triage LLM` | 6 | 0 on-plane |
+
+⇒ **There is no agent layer on this plane.** Not thin — absent. The duty is the most *automatable* one this KB has measured (it is a workflow with deadlines, a typed artefact and a decision record), and nobody has built an agent for it.
+
+### 🥇 The one production implementation on Earth, and the one line of schema that breaks it
+
+`mastodon/mastodon` (50,702★, AGPL-3.0, pushed 2026-12-09) is the only open-source project with a **deployed, user-facing appeal flow**. Verified **first-party by reading the source**, not from a README:
+
+- `app/models/appeal.rb` — **1,869 B, HTTP 200**
+- `app/controllers/disputes/appeals_controller.rb` — **601 B, HTTP 200**
+
+What the schema actually holds: `approved_at`, `rejected_at`, `text` (capped at 2,000 chars), `account_id`, `account_warning_id`, `approved_by_account_id`, `rejected_by_account_id`; states pending / approved / rejected; a creation-time `validate_time_frame` calling `strike.appeal_eligible?`.
+
+Two structural facts, both load-bearing, both readable in one line each:
+
+1. **`validates :account_warning_id, uniqueness: true`** ⇒ **exactly one appeal per strike, ever.** No reopening, no second instance, no escalation path.
+2. **`belongs_to :strike, class_name: 'AccountWarning'`** ⇒ an appeal hangs off an **account sanction**. There is **no appeal object for an individual content decision.**
+
+⇒ ***!!! **DSA Art. 20(1) requires internal complaint handling against decisions on CONTENT — removal, demotion, visibility restriction — *and* on the account. Mastodon models only the account half. The most widely deployed open-source appeal implementation in the world is structurally narrower than the duty it would have to satisfy, and the gap is visible in two lines of `app/models/appeal.rb`.*** !!!***
+
+Also absent from the schema, and each one is a named legal requirement somewhere: no statement-of-reasons artefact, no field for the **legal ground** relied on, no **automated-vs-human** flag (**which Brazil's ECA Digital specifically requires the user be told**), and no SoR export. ⇒ This is the clearest "extend an existing open-source schema" engagement this KB has found: the object graph exists, is AGPL-3.0, and is three columns and one join short of the duty.

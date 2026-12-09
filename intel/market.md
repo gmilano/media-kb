@@ -2920,6 +2920,34 @@ record, not the check.
 
 ⚠️ **Litigation risk not measured this pass:** SB 2420's current litigation status was not verified, and it
 materially affects timing. Treat the 2026-01-01 date as reported, not confirmed.
+
+#### Content-moderation redress (pass 90, 2026-12-09) — ★★★ THERE IS NO REDRESS DUTY IN NORTH AMERICA AT ALL, AND THE DISCLOSURE DUTIES THAT EXIST ARE BEING CUT BACK IN COURT — THE OPPORTUNITY IS VOLUNTARY AND IT IS AN INSURANCE ARGUMENT, NOT A COMPLIANCE ONE
+
+**Measured position: last of the four regions, and not close.** No US federal or state instrument obliges a
+platform to hear an appeal against a moderation decision. The statutes in this neighbourhood regulate what a
+platform must **publish about** moderation, never what it must **do for the user it moderated**:
+
+- **California AB 587** (terms-of-service reporting). A district court upheld it and found it **not preempted by Section 230**, reasoning that it "does not provide for any potential liability stemming from a company's content moderation activities per se". X Corp. appealed; the Ninth Circuit addressed the preliminary-injunction appeal in 2024. 🔴 **I could not establish AB 587's current enforcement status or any 2026 appellate disposition — see the gaps note.**
+- **Texas SCOPE Act.** A **2026 Fifth Circuit** opinion in the NetChoice/CCIA challenge held the **monitoring-and-filtering requirement preempted by Section 230**. This is the most recent Section 230 ruling located in this pass.
+- **Section 230** remains the backdrop: it removes the liability that would otherwise create a private right to contest a removal.
+
+⇒ **Consequence for the market map: in North America an appeal flow is a PRODUCT FEATURE, not an obligation.**
+That changes the buyer and the pitch. There is no fine to avoid, so the argument is (a) **retention** — the
+creator or seller whose content was wrongly removed is the one who churns; (b) **litigation and PR exposure**
+in the absence of a documented process; and (c) **extraterritorial spillover** — a US platform with EU users
+owes DSA Art. 20/21 anyway, so the cheapest path is to build the EU-grade process once and run it globally.
+**(c) is the strongest North American sale and it is the one a US-only compliance team will not have made.**
+
+**Players.** The redress *institutions* here are private and voluntary: Meta's **Oversight Board** (whose Trust
+also seeded Europe's Appeals Centre — see EMEA) is the archetype, and `Endalk-Chala/Oversight-Board-Case-Analysis`
+(MIT, 1★) is research code over its case-*selection* patterns, not a redress system. **No US-domiciled
+open-source redress implementation was found on this plane.**
+
+**Substrate note specific to this region.** The two platforms with the relevant machinery are US-originated and
+copyleft — `discourse/discourse` (48,182★, **GPL-2.0**, the best review queue in open source) and
+`mastodon/mastodon` (50,702★, **AGPL-3.0**, the only working appeal flow). The only permissive platform at
+scale is `zulip/zulip` (26,409★, **Apache-2.0**). For a US client who needs a closed deliverable, Zulip plus
+the 0★ permissive SDKs is the entire measured option set (Pattern 279).
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -6211,6 +6239,45 @@ Act enforcement began **2026-08-02**.
 ⚠️ **The biometric trap is sharpest in this region:** all five permissive age-estimation models are
 face-based, i.e. Art. 9 GDPR special-category processing, in the one region that publishes a
 credential-based alternative that never sees a face. **Prefer the credential.**
+
+#### Content-moderation redress (pass 90, 2026-12-09) — ★★★ EMEA BUILT A CERTIFIED PRIVATE MARKET FOR APPEALS AND IT IS ALREADY REVENUE-BEARING AT ~€100/CASE — BUT 52 % OF ITS DECISIONS ARE DEFAULTS BECAUSE THE PLATFORM NEVER SENT THE CONTENT
+
+**The instrument.** **DSA Art. 20** obliges an internal complaint-handling system; **Art. 21** creates
+**certified out-of-court dispute settlement (ODS) bodies** a user can escalate to; **Art. 17** requires the
+**statement of reasons** for every decision, filed to the Commission's Transparency Database; **Art. 22**
+governs trusted flaggers. This is the only region that built an *external* layer, and it built it as a market
+rather than as a ministry.
+
+**Market size and structure, measured where possible.**
+- **Certified bodies: 9 to 11, in 8 member states.** ⚠️ **Sources conflict** — the Commission's list read in July 2026 gives 11; the Appeals Centre's CEO writing in June 2026 refers to 9 in the Network of ODS Bodies. Named bodies: **Appeals Centre Europe** (Ireland), **ADROIT** (Malta), **User Rights** (Germany), **RTR GmbH** (Austria).
+- **Economics, and this is the rare plane where the revenue model is explicit in the statute.** Art. 21(5): dispute settlement must be **free or at nominal cost to the user**; bodies may charge **platforms** fees that **may not exceed the actual cost** of the settlement. Appeals Centre Europe was seeded by a **one-time grant from the Meta Oversight Board Trust** and is to run on **per-case platform fees — ~€100 per case per a 2024 pre-launch estimate.** ⚠️ **No 2026 fee schedule was obtainable; treat €100 as an indicative pre-launch figure, not current pricing.**
+- **User fees: sources disagree** — one 2025 report says users are not charged; another describes a **refundable nominal fee**; an academic chapter mentions a **€5 deterrent fee**. A Jan 2026 survey lists ACE, ADROIT, User Rights and RTR as charging users **nothing** "at the time of writing", some "for a limited time only".
+
+**Throughput and outcomes — Appeals Centre Europe, year to March 2026 (its OWN transparency report).**
+~**1,500 disputes decided**; the Centre **disagreed with the platform 59 %** of the time on average, with
+another reading of the same report putting **over three-quarters** of original decisions overturned.
+**52 % of all decisions were "default decisions" — the platform did not supply the content.** **YouTube was
+named** for non-response: **343 eligible disputes about YouTube content, 29 decisions in total.**
+
+⇒ ***!!! **THE BINDING CONSTRAINT IS NOT CAPACITY, IT IS COMPULSION. Art. 21 decisions are NOT legally
+binding; platforms owe only good-faith engagement. A system that wins 59–75 % of its cases but enters half of
+them by default is not adjudicating — it is recording non-participation. THE COMMERCIAL READ: the EU's
+enforcement attention will land on PLATFORM COOPERATION with ODS bodies, not on the bodies themselves, and the
+sellable artefact is the platform-side machinery that RESPONDS to an ODS request on time and with the content
+attached.*** !!!*** The Commission's own direction confirms the area: it held an **Art. 21 dialogue on
+2026-10-20** with platforms and Digital Services Coordinators, and an **external study on five problem areas
+is concluded and pending publication** — how platforms inform users, which decisions are eligible, case
+information exchange, fees, and **implementation of decisions**.
+
+**The open-source layer here is the regulator's own, and it is copyleft.**
+`digital-services-act/transparency-database` (**55★, GPL-2.0 at `LICENCE.txt`, 15,170 B, pushed 2026-12-09**)
+is the live implementation of the SoR store. The permissive complements are European and tiny:
+`afkzonagroup/rationale` (Lithuania-registered owner, **Apache-2.0**, SoR submission SDK, 0★),
+`bytepotato-ug/eu-dsa` (**MIT**, broadest scope incl. appeals, 0★), `kraboo-labs/dsa-api` + `dsa-data`
+(**MIT / CC BY 4.0**, Art. 22 register as an API, 0★). **Scale datum:** a 0★ analysis repo
+(`bachphan1323/dsa-transparency-analysis`, no licence) reports **31.3 M decisions in a single day** of the
+Transparency Database — ⚠️ **a self-declared figure from an unlicensed 0★ repo, cited here for order of
+magnitude only.**
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -9414,6 +9481,55 @@ open-source produces the record** (0 of 19 repositories censused).
 laws), India's beyond labelling, and any Chinese minor-mode requirement. The figures above are company and
 regulator **statements** reported in news coverage, not independently verified outcomes, and outlets
 conflict on the Meta removal totals.
+
+#### Content-moderation redress (pass 90, 2026-12-09) — ★★★ APAC IS THE HARDEST REGION ON EARTH ON THIS PLANE BECAUSE INDIA BUILT THE ONLY GOVERNMENT APPEAL BODY OVER PLATFORM MODERATION — AND IT IS NOW ~55,000 APPEALS BEHIND, WHICH MAKES THE OPPORTUNITY QUEUE ECONOMICS, NOT AN APPEAL FORM
+
+**India — the instrument no other region has.** **IT Rules 2021, Rule 3A** (inserted 2022, operative 2023)
+constitutes **Grievance Appellate Committees**: government-appointed bodies that hear user appeals against a
+platform's grievance-officer decision. **This is the only statutory State appellate body over platform content
+moderation anywhere in the world.** Rule 3A(4) says the Committee shall "**endeavour**" to resolve an appeal
+within **thirty days** — hortatory, and that word is doing enormous work.
+
+**The numbers, and they are the plane's biggest single fact.** From the GAC's own dashboard as reported by
+SFLC.in and MediaNama (🔴 **secondary — `gac.gov.in` was not opened; see gaps**):
+
+| Date | Received (cumulative) | Disposed | Pending |
+|---|---|---|---|
+| Nov 2025 | — | — | **174** |
+| 2026-09-22 | **63,353** | 13,375 *(one report)* / 30,375 *(another)* | **49,978** |
+| 2026-10-25 | **69,267** | 15,899 | — |
+| 2026-11-02 | — | — | **54,918** |
+
+**57,364 appeals filed vs 7,560 disposed** over ten months; backlog **174 → ~50,000, a 287-fold rise**;
+**average decision now 90–100 days** against the thirty-day endeavour. Part of the surge is attributed to
+**bulk filing using Aadhaar credentials**. ⚠️ **The two disposal figures for 2026-09-22 differ by ~17,000 and
+cannot be reconciled from secondary sources — use the direction, not the point.**
+
+⇒ **The commercial consequence is a different product from the European one.** A duty with no throughput
+requirement becomes a queue; the duty was discharged by *constituting* the body. **So in India the deliverable
+is intake deduplication, triage-and-routing (never outcome), deadline instrumentation and an ageing report
+defensible before a parliamentary committee** — Pattern 278. Note the exposure is reputational and political,
+**not a fine**, because the thirty days is an endeavour.
+
+**Australia — a real complaints duty and genuine merits review, with the key piece still pending.** The
+**Online Safety Act 2021** carries a complaints system for the online content scheme. Under the **February
+2026 Basic Online Safety Expectations** guidance and the **September 2026 Codes and Standards** guidance, a
+*provider* may seek internal review or **external review by the Administrative Review Tribunal** of certain
+eSafety actions. A **2026 Federal Court** decision, **eSafety Commissioner v Baumgarten**, held that
+**informal** removal requests by the Commissioner can be subject to merits review — a meaningful constraint on
+regulator-driven takedown. ⚠️ **The user-facing duty is in the Online Safety Amendment (Digital Duty of Care)
+Bill 2026**, which would require a 'prescribed online service' to have **complaint and dispute processes
+available equally to all individuals in Australia** — 🔴 **I did NOT confirm this bill has passed; eSafety
+filed a submission to a Senate committee inquiry in Nov 2026, which implies it had not.**
+
+**The open-source layer: one Taiwanese position, and it targets the segment the vendors ignore.**
+`open-safety-tw/coastguard-framework`, `/moderation-audit-toolkit`, `/small-platform-agent-sop` — **MIT, 0★
+each, all pushed 2026-08-02 and untouched since** — explicitly aimed at **small-platform** trust & safety.
+Treat as a published position, not a maintained product. **No Indian open-source GAC-side tooling was found**,
+and the search for it is structurally hard: `"grievance redressal"` returns **1,257 repositories whose top
+eight are all student/hostel/college complaint-desk CRUD apps**, because it is India's standard administrative
+phrase for any complaint channel. 🔴 **South Korea: searched, nothing located on a moderation-appeal
+obligation. Japan, Indonesia and China NOT consulted on this plane.**
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -12720,6 +12836,56 @@ denial runs the other way: **LATAM leads on the LAW and trails on the CODE.**
 secondary Brazilian source reports an ANPD inspection process opened 2026-08-07 over failures to prevent and
 report serious violations against children — **unverified**. ⚠️ **Not measured:** Colombia, Chile and
 Mexico-specific age-verification duties.
+
+#### Content-moderation redress (pass 90, 2026-12-09) — ★★★ BRAZIL WRITES THE MOST PRESCRIPTIVE DISCLOSURE IN THE WORLD ABOUT *HOW* A DECISION WAS MADE — HUMAN OR MACHINE — AND IS THE ONLY REGION WHERE SOMEONE SHIPPED CODE FOR ITS OWN INSTRUMENT
+
+**The instrument.** **Lei 15.211/2025**, the **"ECA Digital"** (Digital Statute of the Child and Adolescent,
+the *Lei Felca*), **in force 2026-03-17**. Child-safety-framed, but it carries a general moderation-procedure
+duty that reaches well past minors' content. Per compliance commentary (🔴 **secondary — the Planalto text was
+NOT read and I could not confirm the article number; see gaps**), a provider must:
+
+- let users **contest and appeal** a removal;
+- disclose **the grounds** for the removal; and
+- disclose **whether the review was carried out by a human or by an automated system**.
+
+Plus: act **immediately** on notices about content violating minors' rights, **without a court order**, under
+penalty of **joint liability**; and, for providers with **more than 1,000,000 minor users**, publish
+**semiannual reports** covering complaints, moderation actions, data-protection compliance and risk
+management. Brazil's **ANPD** has named **eight platform types presumed in scope**. The law binds **foreign as
+well as domestic providers** whose services are available in Brazil.
+
+⇒ ***!!! **THE AUTOMATED-VS-HUMAN DISCLOSURE IS THE SHARPEST REDRESS REQUIREMENT THIS PASS MEASURED IN ANY
+REGION. The DSA requires the statement of reasons to say whether automated means were used (Art. 17(3)(c));
+Brazil puts the same obligation inside a general contest right, in a statute that binds foreign providers and
+carries joint liability. AND IT IS EXACTLY THE FIELD THE WORLD'S ONLY PRODUCTION OPEN-SOURCE APPEAL SCHEMA
+CANNOT REPRESENT: Mastodon's `appeals` table records WHO APPROVED but has no flag for A MACHINE DECIDED. The
+duty and the available implementation are misaligned at one column, and that column is a Brazilian legal
+requirement.*** !!!***
+
+**🟢 And LATAM is the only region that shipped code for its own instrument.**
+`jeffersongoncalves/laravel-rust-lgpd-takedown` — **MIT (1,108 B, four clauses verified intact), created
+2026-12-07, pushed 2026-12-08, 1★/0 forks** — a Laravel package implementing ECA Digital notice-and-takedown
+with **author appeal** and evidence retention, by a Brazilian developer, **nine months after the law took
+effect**. It is the **only repository on this entire plane written for a specific national instrument**, and it
+is not European. ⚠️ **At 1★/0f it is a position, not an ecosystem.** 📌 **Third consecutive fleet day with
+LATAM supplying code for its own regulation** (healthcare c28: two Brazilian dose-extraction tools; financial
+pass 28: LATAM leading on deployed post-quantum crypto) — **the fleet prior that LATAM is weak at the code
+layer is now denied three times in 72 hours.**
+
+**Regional regulatory context for AI in media (from the mandated regional sweep, broader than this plane).**
+No Latin American country yet has a fully harmonised AI regime. **Uruguay** was the first in the region to sign
+the **Council of Europe AI Framework Convention** (2025). **Mexico** published amendments to its Federal
+Copyright Law and Federal Labour Law on **2026-05-14**, described as its first sector-specific AI regulation,
+and a new **Federal Law on Cinema and Audiovisual** on **2026-05-22** adding obligations for **VOD platforms**.
+**Peru** published the regulation implementing its AI law in **September 2025**. On the media-governance side,
+newsroom self-regulation is running ahead of statute: **Peru's El Comercio** published a ~10-page AI guide in
+early 2026; **Argentina's ADEPA** and **Colombia's FLIP** have studied adoption while tracking the regulatory
+debate; **SiPreBA** and the **Heinrich Böll Foundation** published "Notes Toward Regulating Artificial
+Intelligence in the Media" in May 2026; **Aspen Digital's** January 2026 *Mind the Gap* report recommends
+shared regional AI assets and collaboration on attribution and licensing.
+
+🔴 **Argentina, Chile, Colombia and Mexico were NOT consulted for a moderation-appeal duty specifically** — the
+LATAM finding on this plane is Brazil-only, and the other countries are an open gap, not a measured absence.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -18369,3 +18535,30 @@ octagons and advertising restrictions together (**passage unconfirmed — see `G
 - **`G89-11`** Star counts are **point-in-time 2026-12-09** and the licence byte-reads for 6 of the 10
   Tier C repositories were **not** performed (marked as such in the table) — their licences are API-reported
   only.
+
+## Citability & gaps — pass 90 addendum (2026-12-09): the content-moderation redress plane
+
+🟢 **Sayable to a client without reservation — all first-party measured this pass:**
+
+- Every licence fact: the byte counts, word counts, line counts, `md5raw` and `sha256ns` values, and the four-clause MIT checks, all read from `raw.githubusercontent.com` with `%{http_code}` as the guard.
+- **The Commission's repo licenses itself at `LICENCE.txt` (GPL-2.0, 15,170 B) and its own README points at `LICENSE.txt`, which returns HTTP 404.** Both verified directly.
+- **The 11,358 B Apache-2.0 variant is the canonical 11,357 B file plus one LEADING newline** (`tail -c +2` → `86d3f3a95c32`; `head -c 11357` → `175792518e4a`; first byte `\n`).
+- **Mastodon's appeal schema**, including `validates :account_warning_id, uniqueness: true` and `belongs_to :strike, class_name: 'AccountWarning'` — read from `app/models/appeal.rb` (1,869 B) and `app/controllers/disputes/appeals_controller.rb` (601 B), not from documentation.
+- **`the-draupnir-project/Draupnir` has no licence file** at 13 paths × 3 branches.
+- Every GitHub census count, **quoted and unquoted**, and the stars/forks/SPDX/dates from batched `search/repositories`.
+- The existence of all slugs cited (each returned a HEAD SHA from `git ls-remote`).
+
+🔴 **NOT citable — do not inherit these as facts:**
+
+- **`G90-1` NO PRIMARY LEGAL TEXT WAS READ THIS PASS.** Every regulatory statement is secondary. Specifically unopened: the DSA itself (Arts. 17, 20, 21, 22), India's IT Rules 2021 Rule 3A, Brazil's **Lei 15.211/2025 on Planalto**, Australia's Online Safety Act 2021 and the Digital Duty of Care Bill 2026, California AB 587, the Texas SCOPE Act, and the Fifth and Ninth Circuit opinions. Article numbers come from commentary and should be checked before they appear in a client deliverable.
+- **`G90-2` The GAC figures are from secondary reporting on a government dashboard I did not open** (`gac.gov.in`). ⚠️ **Two disposal counts for the same date, 2026-09-22, differ by ~17,000 (13,375 vs 30,375) and I cannot reconcile them.** The backlog direction is consistent across every source; the point values are not.
+- **`G90-3` Appeals Centre Europe's outcome statistics are from the Centre's OWN transparency report** — self-reported, by a body with an interest in the overturn rate. The 59 % and "over three-quarters" figures are two readings of the same document, not two sources.
+- **`G90-4` The certified-ODS-body count is genuinely contested: 9 vs 11.** I did not open the Commission's list. **Do not state a number without checking it.**
+- **`G90-5` The ~€100/case platform fee is a 2024 PRE-LAUNCH estimate** and no 2026 schedule was obtainable. User-fee treatment is contradictory across three sources (nothing / refundable nominal / €5). ACE's and User Rights' own fee pages were not read.
+- **`G90-6` Brazil's appeal and automated-vs-human disclosure duties come from a compliance blog, and I could NOT confirm the article number.** This is the LATAM section's load-bearing claim and it is the weakest-sourced thing in it.
+- **`G90-7` AB 587's current enforcement status is unknown** — no 2026 result on it, nor any Ninth Circuit disposition or en banc/Supreme Court action. The Fifth Circuit SCOPE Act holding concerns a **different statute**.
+- **`G90-8` I did NOT confirm that Australia's Digital Duty of Care Bill 2026 has passed.** eSafety's November 2026 Senate-inquiry submission implies it had not. Treat the user-facing complaint duty there as **proposed**.
+- **`G90-9` 🔴 I DEPLOYED NOTHING.** Mastodon was not run, the migrations of Pattern 277 were not applied, no statement of reasons was filed to the Commission's database, and `rationale`/`eu-dsa` were not installed. **Their functional claims are README-level; only their licences and existence are measured.** The cheapest open item for the next pass is running the regulator's Laravel app locally and posting one SoR through `rationale` — it needs no client and no real user data.
+- **`G90-10` The 31.3 M decisions/day Transparency Database figure is self-declared in a 0★ unlicensed repo.** Order of magnitude only.
+- **`G90-11` South Korea: searched, nothing located.** **Japan, Indonesia, China, Canada NOT consulted** on this plane. **Argentina, Chile, Colombia, Mexico NOT consulted** for a moderation-appeal duty. **SUB-SAHARAN AFRICA NOT MEASURED — seventh consecutive pass.** **Middle East NOT measured on this plane.**
+- **`G90-12` No market-size figure exists for this plane** and I did not invent one. The only monetary datum is the per-case ODS fee. ⚠️ Unlike every other plane in this KB, there is **no analyst report sizing "content-moderation redress"**, so the fleet's usual 2.5–3.7× dispersion check could not be run.

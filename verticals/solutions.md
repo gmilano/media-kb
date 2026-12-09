@@ -4686,3 +4686,30 @@ is a *receiver and a log*, not a verifier. **No open repository implements that 
   **Budget the documentation deliverable explicitly** — the only fine levied so far was for documents.
 - **North America engagement:** build the **age-signal receiver and its audit log**; do not build a
   verifier. Owncast (MIT) is the only platform here you can wrap without a copyleft conversation.
+
+## Pass 90 (2026-12-09) — redress platforms: **the only self-hostable system on Earth with a working user-facing appeal flow is Mastodon, it is AGPL-3.0, and its data model covers half the duty**
+
+> Real running systems to start from, in the Odoo/OpenMRS sense. All rows verified 2026-12-09: existence by `git ls-remote`, stars and dates by batched `search/repositories`, licences by reading the file body, and — for the appeal flow specifically — **by reading the application source, not the README.**
+
+| Platform | Repo | Licence | ★ | Has a user-facing appeal? | What you would actually start from |
+|---|---|---|---|---|---|
+| **Mastodon** | https://github.com/mastodon/mastodon | AGPL-3.0 | 50,702 | ✅ **Yes — verified in source** | `appeals` table, `Appeal` model, `Disputes::AppealsController`, approve/reject with deciding-account recorded, creation-time eligibility window. The only one. |
+| **Discourse** | https://github.com/discourse/discourse | GPL-2.0 | 48,182 | ❌ No appeal object | The most mature **review queue** in open source: flag types, agree/disagree/ignore, moderation history, staff actions. The reviewer half of the duty, not the appellant half. |
+| **Zulip** | https://github.com/zulip/zulip | **Apache-2.0** | 26,409 | ❌ No | ⭐ The only permissive platform at this scale. Team chat, so narrower as a media product — but the only substrate here that a proprietary deliverable may absorb. |
+| **Lemmy** | https://github.com/LemmyNet/lemmy | AGPL-3.0 | 14,709 | ❌ No | Mod log + report queue, federated removal semantics. Good audit-trail primitives. |
+| **Synapse (Matrix)** | https://github.com/element-hq/synapse | AGPL-3.0 | 4,864 | ❌ No | Reports and an admin API; redress would be built above it. |
+| **Draupnir** | https://github.com/the-draupnir-project/Draupnir | **NONE — no licence file at 13 paths × 3 branches** | 258 | ❌ No | The dedicated moderation platform for Matrix, actively pushed (2026-12-09) and **commercially unusable until it carries a licence.** |
+| **DSA Transparency Database** | https://github.com/digital-services-act/transparency-database | GPL-2.0 (at `LICENCE.txt`) | 55 | n/a — it is the **receiving end** | The regulator's own Laravel implementation of the statement-of-reasons store. Run it to test your SoR output against the real server rules. |
+| **open-safety-tw toolkit** (3 repos) | `open-safety-tw/coastguard-framework`, `/moderation-audit-toolkit`, `/small-platform-agent-sop` | MIT | 0★ each | ❌ No | **APAC (Taiwan).** Explicitly aimed at *small-platform* trust & safety — the segment the DSA hits hardest and the big vendors ignore. All three pushed the same day, 2026-08-02, and untouched since; treat as a published position, not a maintained product. |
+
+### What this table means for an engagement
+
+**The duty splits cleanly into two halves and open source has exactly one of each, under incompatible licences.**
+
+- The **reviewer** half (queue, triage, decision record) is best served by **Discourse**, GPL-2.0.
+- The **appellant** half (the user contests, a human decides, the outcome is logged) exists only in **Mastodon**, AGPL-3.0.
+- Nothing open source joins them, and nothing open source emits the **Art. 17 statement of reasons** — that is `afkzonagroup/rationale` (Apache-2.0, 0★), a bare SDK with no UI.
+
+⇒ **The honest recommendation: the integration is the product.** There is no platform to customise here the way an ERP engagement customises Odoo. A redress engagement is: take a platform's existing decision log, add the three columns Mastodon's schema is missing (legal ground, automated-vs-human, content-decision join), and wire the SoR emitter. Everything in that sentence is verified above.
+
+⚠️ **Licence warning, stated plainly because it decides the engagement shape.** Both halves are copyleft, and the appellant half is **AGPL-3.0** — network copyleft. Hosting a modified Mastodon as a service obliges you to offer the modified source to its users. For a client who needs the appeal flow *and* a closed codebase, the measured options are: build on **Zulip (Apache-2.0)** and write redress from scratch, or build on **`rationale` + `eu-dsa` (Apache-2.0 / MIT)** and accept that you are starting from 0★ components. There is no third option on this plane as of 2026-12-09.

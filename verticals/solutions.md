@@ -4511,3 +4511,37 @@ as the client's own licensed deliverable, and treat Tier 3 as the thing you must
 but cannot buy your way out of.** The client cannot purchase its compliance number, cannot
 reproduce the regulator's, and must defend its own — which is a recurring measurement engagement,
 not a licence sale.
+
+## Pass 86 (2026-12-09) — trust & safety platforms: **the first time this KB can name a self-hostable, Apache-2.0, end-to-end vertical platform with named production users on the very plane a regulator audits**
+
+The M&E equivalent of Odoo-for-ERP on this plane is **ROOST**: two Apache-2.0 systems that split
+cleanly into the machine half and the human half of a removal-order pipeline. Both were byte-read
+on 2026-12-09 and both carry **canonical** Apache-2.0 (sha256ns `ddacef491153`, 11,357 B / 1,581 w / 201 l).
+
+| Tier | Platform | Repo | License | Stars | Customisable with AI on top? | Honest limit |
+|---|---|---|---|---|---|---|
+| **Tier 1 — adopt** | **Osprey** (rules engine + investigation console) | [roostorg/osprey](https://github.com/roostorg/osprey) | Apache-2.0, canonical | 518 | ✅ Yes — rules are written in its own language (**SML**) and extended with **user-defined functions**; a UDF is the natural place to call a classifier or an agent | No statutory clock. No per-order evidence record. Originated at Discord, so its primitives are chat/social events, not broadcast assets. |
+| **Tier 1 — adopt** | **Coop** (review & moderation console) | [roostorg/coop](https://github.com/roostorg/coop) | Apache-2.0, canonical | 155 | ✅ Yes — REST **and** GraphQL APIs; routing and automatic enforcement are configurable | Created 2026-02-06, so **ten months old**. Its own README calls it "undergoing active development". |
+| **Tier 2 — template** | Coop integration package | [roostorg/coop-integration-example](https://github.com/roostorg/coop-integration-example) | Apache-2.0, canonical | 4 | — | A reference package, not a product. |
+| **Tier 2 — substrate** | Hasher-Matcher-Actioner (in Meta's monorepo) | [meta/ThreatExchange](https://github.com/meta/ThreatExchange) | **BSD-3-Clause by byte-read**, badge NOASSERTION | 1,422 | ✅ Yes — HMA is designed to be driven by your own match/action policy | ⚠️ Monorepo: I read the **root** `LICENSE` only and did **not** check for per-subdirectory licences, which is the normal case for monorepos (`G86-10`). |
+| **Tier 3 — the thing you must reconcile against, and cannot buy** | The **GIFCT shared hash database** | — (not a repository) | Membership terms **not verified** | — | — | 🔴 **`G86-9`: whether a Globant-built system can obtain GIFCT membership or database access is the commercial hinge of this plane and I did not establish it.** The software is free; the *corpus* may not be reachable. |
+| **⛔ Not adoptable** | Pigeon (open-weight safety models → Coop/Osprey) | [roostorg/pigeon](https://github.com/roostorg/pigeon) | **No licence file at 8 paths** | 2 | — | The bridge between the licensed engines and the open-weight models is the **one unlicensed repo in the organisation**. |
+
+### Why this tier shape is different from every previous pass
+
+Every compliance plane this KB has measured ended with "the adoptable pieces sum to 0★ and 0
+forks". **This one does not.** Osprey + Coop + the integration example = **677★ / 138 forks of
+canonical Apache-2.0**, pushed within 24 hours of this pass, with production users named in their
+READMEs (Bluesky, Discord, Matrix.org / Notion, Kyodo, Musubi, UpScrolled — **self-declared,
+`G86-5`**).
+
+⇒ **The engagement is therefore not "build the moderation platform". That is done, it is free, and
+a client who buys it from a vendor is overpaying.** The engagement is the layer above it:
+
+1. the **per-jurisdiction statutory clock** (1 h EU / 3 h India / 24 h Australia / no order needed in Brazil / 48 h US for the *other* content class),
+2. the **evidence record** that survives a regulator asking "prove this specific order was met",
+3. the **routing** that applies the right clock to the right content class in the right country.
+
+None of the three exists in any repository measured this pass. **That is the whole opportunity, and
+it is a recurring measurement-and-defence service, not a licence sale** — the same conclusion
+this KB reached on the quota plane in pass 85, arrived at from an entirely different direction.

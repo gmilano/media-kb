@@ -8349,3 +8349,48 @@ That reproduces legal `pase 31`'s prefix/suffix asymmetry on a second licence fa
 industry, on the ASF's own flagship repo. **Media repositories vendor fonts, codecs, LUTs and
 player shells as a matter of course, so the appended-subcomponent form is the NORMAL case here.
 Slice to the licence proper before measuring, and say where you sliced.**
+
+## Pass 86 (2026-12-09) — the TVEC matching substrate: **a 95,000★ hashing layer that is genuinely permissive, one BSD licence hiding behind a NOASSERTION badge, and the only notice-and-action engine on GitHub (0★)**
+
+All rows byte-read 2026-12-09 from `raw.githubusercontent.com` on each repo's **API-resolved
+`default_branch`**. `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`.
+Reference values measured this pass: **Apache-2.0 whole-file canonical = 11,357 B / 1,581 w / 201 l
+→ `ddacef491153`** (and the 11,358 B / 202 l variant, identical text plus one newline, same hash);
+**Apache-2.0 normative body → `c3716932c584`** (`T155`); **MIT canonical shape = 21 lines, 1,056–1,094 B**
+(bytes vary with the copyright line — that is normal, not a defect).
+
+| Repo | License (byte-read) | Stars | Forks | Default branch | Last push | What it is |
+|---|---|---|---|---|---|---|
+| [meta/ThreatExchange](https://github.com/meta/ThreatExchange) | **BSD-3-Clause** — `LICENSE`, 1,522 B / 225 w / 30 l, sha256ns `d6f2217df703`. Badge says **NOASSERTION**; the bytes say a verbatim BSD-3-Clause body behind a 3-line title/scope prefix | 1,422 | 369 | `main` | **2026-12-09** | Meta's Trust & Safety monorepo: **PDQ** image hashing, **TMK+PDQF** video hashing, and **Hasher-Matcher-Actioner (HMA)**. Pairs with the GIFCT shared hash database. **The substrate of this entire plane.** |
+| [opencv/opencv](https://github.com/opencv/opencv) | Apache-2.0 — 11,358 B / 1,581 w / 202 l, sha256ns `ddacef491153` = **canonical** | 91,929 | 57,151 | **`5.x`** | 2026-12-09 | The imaging layer every perceptual hasher sits on. ⚠️ **Its default branch is `5.x` — neither `main` nor `master`.** A probe that guesses `main` gets a 404 and publishes a false absence on a 92k★ repo (`T158`). |
+| [idealo/imagededup](https://github.com/idealo/imagededup) | Apache-2.0 — `master/LICENSE`, 11,415 B / 1,589 w / 202 l, sha256ns `6c2783e6e4b6` = canonical **+ a 57-byte copyright line prefixed**. Badge **green** | 5,693 | 476 | `master` | 2025-08-15 | Near-duplicate image detection (PHash/DHash/WHash/CNN). ⚠️ **16 months without a push.** |
+| [thorn-oss/perception](https://github.com/thorn-oss/perception) | Apache-2.0 — 10,752 B / 1,494 w / 190 l, sha256ns `218aea734bd0` = canonical **minus the appendix instructions, with `http`→`https` in 2 URLs**. Badge **green** | 205 | 18 | `main` | 2026-12-07 | Perceptual-hashing toolkit and **benchmarking harness** from Thorn. The only repo here that lets you measure a hash's false-positive rate before you deploy it. |
+| [faustomorales/pdqhash-python](https://github.com/faustomorales/pdqhash-python) | MIT — 1,057 B / 167 w / **18 l**, sha256ns `c1caa6dc3295`. MIT body with the **title line removed**; badge **green** | 39 | — | `master` | 2026-11-27 | Python bindings for Meta's PDQ hash. **The shortest path from Python to the algorithm GIFCT's database is keyed on.** |
+| [fetlife/hasher_matcher_actioner_api](https://github.com/fetlife/hasher_matcher_actioner_api) | MIT — `LICENSE.txt`, 1,077 B / 171 w / 21 l, sha256ns `6c2dde5d5450` | 1 | 0 | `main` | **2026-12-08** | Ruby gem wrapping Meta's HMA API. 🥇 **The only third-party HMA integration on GitHub — and it is maintained by a platform that actually operates one.** Created 2025-05-29, pushed yesterday. |
+| [bytepotato-ug/eu-dsa](https://github.com/bytepotato-ug/eu-dsa) | MIT — 1,056 B / 167 w / 21 l, sha256ns `c4f88b70ed4f` | 0 | 0 | `main` | 2026-10-18 | 🥇 **The only notice-and-action engine on GitHub.** Statement-of-Reasons submission, transparency reports, notice-and-action, appeals, for Node.js. Created 2026-03-03, **17 open issues**. |
+| [roostorg/awesome-safety-tools](https://github.com/roostorg/awesome-safety-tools) | **CC-BY-4.0** — 18,651 B / 2,573 w / 395 l, sha256ns `88857bba7472` | 277 | 47 | `main` | 2026-12-08 | ROOST's directory of open trust-&-safety tooling. ⚠️ **CC-BY-4.0 is a content licence, not a software licence** — fine to cite, not a dependency. |
+
+**Eight rows, every one with a real URL, a real licence read from real bytes, and a real star count.**
+
+### 🥇 A new fleet anchor: CC-BY-4.0
+
+**CC-BY-4.0 canonical = 18,651 B / 2,573 w / 395 l → sha256ns `88857bba7472`**, measured on **two
+independent owners** in one pass (`roostorg/awesome-safety-tools`, `roostorg/model-community`).
+The fleet has anchors for Apache-2.0, MIT and AGPL-3.0 and has never had one for CC-BY-4.0 —
+which matters because documentation, model cards and curated directories in every one of the 12
+industries carry it, and **a content licence in a dependency table is a category error that no
+byte count catches.**
+
+### The shape of the substrate
+
+| Layer | Permissive? | Total stars | Verdict |
+|---|---|---|---|
+| Imaging / hashing primitives | ✅ Apache-2.0 + MIT throughout | ~97,900 | Strong. Build freely. |
+| Hash **exchange** (ThreatExchange / HMA) | ✅ BSD-3-Clause (byte-read) | 1,422 | Strong, but the **badge misreports it** — a licence review that trusts the badge rejects the plane's keystone. |
+| Rules & review engines (ROOST) | ✅ Apache-2.0 canonical | 1,089 | Strong **and in production** — see `agents/top.md`. |
+| Statutory-clock / evidence layer | — | **0** | ⛔ **Does not exist.** |
+
+⇒ **This plane does not fail for substrate and it does not fail for obligation. It fails at the
+same seam as the agent layer: there is no clock.** `bytepotato-ug/eu-dsa` at **0★** is the closest
+anyone has come, and it implements the DSA's notice-and-action procedure — **not** Regulation (EU)
+2021/784's one-hour deadline, which is a different instrument with a different trigger.

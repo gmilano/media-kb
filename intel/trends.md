@@ -9143,3 +9143,79 @@ xbmc 21,601★ (GPL-2.0), Sonarr 17,995★ (GPL-3.0), Radarr 14,973★ (GPL-3.0)
 source, and it forbids exactly the managed-service delivery an engagement would use.
 ⇒ **A consultancy that must compute and defend a regulated catalogue percentage cannot start from
 any of the six systems that already hold the data.**
+
+## Pass 86 (2026-12-09) — the terrorist-content removal-order plane: **the hardness hierarchy is EMEA → APAC → LATAM → North America, and North America's only federal clock runs on a content class the EU does not time at all**
+
+🔴 **Read `G86-1` before quoting any instrument in this section: no primary regulatory text was
+opened. `home-affairs.ec.europa.eu` fails with `getaddrinfo ENOTFOUND` (measured this pass).**
+
+### Trend 1 — four regions, four incompatible clocks, and they do not even cover the same content
+
+| Region | Instrument | Deadline | Trigger | In force |
+|---|---|---|---|---|
+| **EMEA** | Regulation (EU) **2021/784** | **1 hour** | removal order from a competent authority, valid in **all** Member States | **7 June 2022** |
+| **EMEA (UK)** | Online Safety Act — Ofcom illegal-content Codes | **no fixed statutory deadline** | risk-assessed duties; s.121 technology notices for terrorism/CSEA | Codes amended **12 Oct 2026**, in force **2 Nov 2026** |
+| **APAC (India)** | IT Rules 2021, as amended | **3 hours** (was 36) | court order or authorised officer | reported **20 Feb 2026** (`G86-2`) |
+| **APAC (Australia)** | Online Safety Act 2021 | **24 hours** | eSafety removal notice; Class 1A includes pro-terror material | standing; complaint window cut 48 h → 24 h |
+| **LATAM (Brazil)** | STF ruling + Decrees 12.975/2026 & 12.976/2026 | **no order required at all** for serious content incl. terrorism; **2 h** for NCII, 6–24 h other | extrajudicial notice, or the platform's own knowledge | STF concluded **17 June 2026**; 60-day duty-of-care window |
+| **North America (US)** | **TAKE IT DOWN Act** | **48 hours** | valid request from a victim | platform duties enforceable **19 May 2026** |
+
+⇒ ***!!! **THE UNITED STATES HAS NO FEDERAL TERRORIST-CONTENT REMOVAL MANDATE, AND ITS ONLY
+FEDERAL REMOVAL CLOCK — 48 HOURS, FTC-ENFORCED — RUNS ON NON-CONSENSUAL INTIMATE IMAGERY, WHICH
+THE EU REGULATION DOES NOT TIME. THE EU TIMES TERRORIST CONTENT AT ONE HOUR AND ATTACHES NO
+FEDERAL-STYLE CLOCK TO NCII. THE TWO LARGEST MARKETS ON EARTH IMPOSE HARD DEADLINES ON
+**DISJOINT CONTENT CLASSES**.*** !!!***
+📌 **So a single platform serving both needs two clocks that never overlap, and a classifier that
+routes by content class *and* jurisdiction before either clock starts. Getting the class wrong does
+not merely mis-handle an item — it starts the wrong clock, or none.** See `compose/patterns.md`
+`Pattern 254`.
+
+### Trend 2 — the fleet's "North America leads on technical rules" prior fails a fifth time in three days
+
+financial `c28`, healthcare `c28` and media `pass 85` each falsified it. **This pass falsifies it
+in the sharpest form yet: on this plane North America does not lead, does not lag, it is
+*absent* — and the region with the structurally hardest duty is LATAM**, because Brazil abolished
+the court-order precondition entirely, which no other region did. 🔵 **Second consecutive media
+pass in which LATAM is not the laggard. Drop the prior; stop writing LATAM-as-catch-up.**
+
+### Trend 3 — EMEA's one-hour rule was evaluated nine days ago, and the enforcement volume is tiny
+
+The Commission published an evaluation on **30 November 2026** concluding the rules "deliver
+concrete results" and committing to keep supporting enforcement. The only volume figures I could
+reach are from the Commission's **February 2024** report: **at least 349 removal orders
+transmitted**, with **10 cases** where one provider missed the one-hour maximum. In Germany the
+**BKA and the Bundesnetzagentur** are jointly competent.
+
+⇒ **349 orders across the Union is a small number, and that is the commercially important fact:
+the duty is not volume-driven, it is *tail-risk*-driven.** A platform does not need to scale to
+millions of orders; it needs to not miss **one**. ⚠️ **I could not obtain a 2026 breakdown
+(`G86-1`), so do not present the 349 as current.**
+
+### Trend 4 — the implementation layer exists, and the duty's own vocabulary cannot see it
+
+`terrorist content moderation` → **0**. `violent extremist classifier` → **0**. Invented negative
+control → **0** (🟢 so the zeros are measured). Yet **ROOST** ships a 1,089★ Apache-2.0
+trust-&-safety stack, pushed the day before this pass, running in production at Bluesky, Discord,
+Matrix.org and Notion. It is invisible to every on-duty token because its repos are named after
+**birds** and it calls itself "online trust and safety".
+
+⇒ 📌 **BEFORE PUBLISHING A ZERO, SEARCH THE PRACTITIONERS' NAME FOR THE WORK, NOT THE
+REGULATOR'S.** This is the vocabulary twin of healthcare `c28`'s forge blindness (`repos/trending.md`): there, a
+GitHub-only census missed a Bitbucket-hosted product; here, a duty-vocabulary census misses a
+GitHub-hosted ecosystem. **Both publish a confident false zero, and both are one query away from
+the truth.**
+
+### Trend 5 — what the regulated artefact actually is, and why no repo contains it
+
+Across every artefact measured this pass — Osprey, Coop, `meta/ThreatExchange`/HMA,
+`bytepotato-ug/eu-dsa`, `fetlife/hasher_matcher_actioner_api` — **not one models a statutory
+deadline.** There is no per-jurisdiction clock, no force-majeure pause (which Regulation 2021/784
+explicitly provides for: the hour restarts when the impediment ceases), and no per-order evidence
+record.
+
+⇒ **The plane's shape is the exact inverse of healthcare `c28`'s radiation-dose plane.** There:
+obligation old and binding, substrate strong, **middle layer empty**. Here: obligation hard and
+numeric in three regions plus a fourth that removed the court-order precondition, substrate strong
+(~97,900★), **middle layer strong and in production** — and what is empty is the **compliance
+envelope**: the clock, the evidence, the routing. 🥇 **First plane in 86 passes where the gap is
+not "nobody built the tool" but "everybody built the tool and nobody built the proof".**

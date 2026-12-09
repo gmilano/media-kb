@@ -2827,6 +2827,35 @@ submission, plus the Canadian producers' side arguing the counterfactual.
 release, law-firm note, wire report and one law-professor blog. **The pass's single hardest number
 is not first-party.**
 
+
+#### Pass 86 (2026-12-09) — the TVEC removal-order layer in North America
+
+**The measured fact: there is no federal terrorist-content removal mandate.** The only federal
+numeric removal clock is the **TAKE IT DOWN Act — 48 hours** from a valid request, with platform
+duties **enforceable since 19 May 2026**, FTC-enforced, covering NCII **and known identical
+copies**. One secondary source cites civil penalties up to **$53,088 per violation**; treat that
+figure as unverified.
+
+⇒ **The structural point, and it is this region's whole opportunity: the United States times the
+one content class the EU does not, and does not time the class the EU times at one hour.** A
+platform serving both markets needs two clocks that never overlap, on disjoint content classes,
+with a classifier that routes correctly *before* either starts.
+
+**Where the money is.** Not in "build moderation" — Osprey and Coop are free, canonical Apache-2.0,
+and already in production at **Bluesky, Discord and Matrix.org** (self-declared, `G86-5`). It is in:
+
+- the **"known identical copies"** clause, which is a **hashing** obligation in all but name: PDQ /
+  TMK+PDQF from `meta/ThreatExchange` (BSD-3-Clause by byte-read) via
+  `faustomorales/pdqhash-python` (MIT) is the direct route, and `thorn-oss/perception` is the only
+  way to produce a **defensible false-positive rate** — which matters because a false positive here
+  is a wrongful removal of lawful speech;
+- the **48-hour evidence record** keyed by request id, which no measured repository implements;
+- **multi-jurisdiction routing** for any US platform with EU, Indian, Australian or Brazilian users.
+
+⚠️ **Honest limit:** Grant Thornton reports regulatory uncertainty is a *smaller* concern in media
+(**34%**) than across all sectors (**44%**) — so this is not a region where the duty sells itself.
+The buyer here is a platform with **non-US exposure**, not a US-only broadcaster.
+🔴 **No US state-level measurement was attempted this pass.**
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -6007,6 +6036,43 @@ own `control/legal-status.yaml` records `primary_text_access: 'partial: direct E
 blocked by verification wall'` — a third party, in November 2026, hitting the same wall by a
 different mechanism.
 
+
+#### Pass 86 (2026-12-09) — the TVEC removal-order layer in EMEA
+
+**The hardest clock on Earth on this plane, and it is nine days from a fresh evaluation.**
+Regulation (EU) **2021/784** has applied since **7 June 2022**: a hosting provider must remove
+terrorist content **within one hour** of receiving a removal order, and the order is valid in **all
+Member States**. The Regulation expressly provides a **force-majeure / de-facto-impossibility**
+pause — the hour restarts when the impediment ceases. **The Commission published an evaluation on
+30 November 2026** concluding the rules deliver concrete results and committing to continued
+enforcement support.
+
+**Enforcement volume is small, and that reframes the sale.** The only figures reachable are from the
+Commission's **February 2024** report: **≥349 removal orders transmitted**, with **10 cases** of a
+provider missing the one-hour maximum. ⇒ **This duty is tail-risk, not throughput. The client does
+not need to scale to millions of orders; it needs to never miss one** — which is a
+defensibility engagement, not a capacity one. ⚠️ **No 2026 volume breakdown was obtainable
+(`G86-1`); do not present 349 as current.**
+
+**UK — a different shape entirely.** The Online Safety Act sets **no fixed statutory removal
+deadline**. Instead: risk-assessed illegal-content duties, **s.121 technology notices** empowering
+Ofcom to require **accredited technology** to detect terrorism and CSEA content, Ofcom's amended
+illegal-content Codes **issued 12 Oct 2026, in force 2 Nov 2026** — which **recommend hash-matching
+for terrorism content** — and second illegal-content risk-assessment records due to Ofcom
+**1 May – 31 Jul 2026**. ⇒ **In the UK the deliverable is the risk assessment and the accredited
+detection pipeline; in the EU it is the one-hour clock. Same platform, two different artefacts.**
+
+**National competence is split and that is billable.** In Germany the **BKA** and the
+**Bundesnetzagentur** are jointly responsible — so "who sends the order and who do you answer to"
+is a per-Member-State mapping that no open repository contains.
+
+**Opportunity.** Ofcom's recommendation of hash-matching points directly at
+`meta/ThreatExchange` + `thorn-oss/perception`; the one-hour clock and its force-majeure pause point
+at `Pattern 254`. ⚠️ **Context from this pass's regional search: the AI Act is being *simplified*
+(Parliament adopted its Omnibus position 569–45, with delayed high-risk application dates) and
+DIGITALEUROPE is pushing for technology-neutral horizontal rules over expanded AVMSD obligations —
+so do not sell EMEA as monotonically tightening.** 🔴 **`home-affairs.ec.europa.eu`, host of the
+30-Nov-2026 evaluation, is DNS-blocked in this environment; no primary text was read.**
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -9095,6 +9161,43 @@ filing. **Do not sell a quota package into Korea; it would be selling a duty tha
 rest on **one industry matrix and one lobbying submission** respectively (`G85-5`). The 73-day
 screen quota and the 20%/30% broadcast genre quotas are from secondary compilations.
 
+
+#### Pass 86 (2026-12-09) — the TVEC removal-order layer in APAC
+
+**India has the fastest reactive clock outside the EU, and it got 12× faster this year.** The IT
+Rules 2021 originally allowed **36 hours** to act on a court order or government notification;
+amendments reportedly cut that to **three hours**, with MeitY's own FAQ describing the
+36 h → 3 h reduction. One source dates it to **20 February 2026**. Adjacent windows: **2 hours**
+for NCII, and the grievance-removal category cut **72 h → 36 h**. Non-compliance costs the
+intermediary its **safe harbour under s.79(1) of the IT Act** — i.e. the penalty is not a fine, it
+is unlimited liability. ⚠️ **`G86-2`: sources disagree on whether this is a 2025 or 2026 amendment.
+Verify against MeitY's notification before any client use.**
+
+**Australia — 24 hours, and an enforcement style that matters more than the deadline.** Online
+Safety Act 2021 removal notices require **all reasonable steps within 24 hours** (or longer if
+specified); **Class 1A** material expressly includes **pro-terror** content; a reported amendment
+cut the platform's own complaint-handling window from **48 h to 24 h**. Maximum civil penalty is
+cited as **6,000 penalty units**. 🥇 **The operationally decisive datum: in 2024–25 the
+Commissioner issued only *four* formal takedown notices for adult cyber-abuse against **219
+informal requests**.** ⇒ **The real Australian workload is the informal-request channel, which
+carries no statutory clock and therefore no statutory evidence requirement — and a 2026 Federal
+Court decision (`eSafety Commissioner v Baumgarten`) held informal removal requests can be subject
+to merits review.** ⇒ **Build the evidence record for informal requests too, or you will have it
+for 4 cases and not for 219.**
+
+**Market context.** APAC is the fastest-growing region for AI in media in every report this pass
+surfaced; one estimate puts APAC generative AI in M&E at **USD 1.97 bn (2024) → 20.7 bn (2034)**.
+Latham & Watkins (Sept 2026) groups APAC AI regulation into binding risk-based frameworks (**South
+Korea**, **Vietnam**), targeted rules (**China**), and a third category; a Jan 2026 survey of nine
+APAC jurisdictions lists **generative-AI labelling** and **human oversight** among the common
+requirements. Public broadcasters in **Australia and Singapore** are reported to be applying AI to
+newsroom **verification** workflows — the nearest adjacent budget to this plane.
+
+🔴 **`G86-8`: Singapore (Online Criminal Harms Act), Japan, South Korea and New Zealand were
+SEARCHED AND NOT FOUND — the same query that returned India's rules cleanly returned nothing for
+them, which is what makes the gap meaningful rather than unexamined. China was not measured on
+this plane at all**, which is a notable omission given healthcare `c28` found China the most
+prescriptive regulator on its plane.
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -12282,6 +12385,50 @@ and `gov.br` remains on the fleet's DNS escalation list. Every Brazilian figure 
 **trade press, a newsletter, a US trade-group PDF and one Spanish-language trade report**; the
 **Senate vote status could not be located** and the **quota phase-in is contradictory** (`G85-4`).
 
+
+#### Pass 86 (2026-12-09) — the TVEC removal-order layer in LATAM
+
+🥇 **LATAM is not the laggard on this plane. Brazil imposes the structurally hardest duty in the
+world here, because it removed the trigger.** The **STF concluded on 17 June 2026**, partially
+invalidating **Art. 19 of the Marco Civil**: for serious content **including terrorism**,
+conditioning platform liability on a **prior court order is unconstitutional**. ⇒ **Platforms are
+expected to act without waiting for a judge.** Liability for general unlawful content attaches
+after **extrajudicial notice**, and a **rebuttable presumption of fault** applies to content spread
+by **bots or AI-driven amplification**. A **60-day** duty-of-care implementation window followed the
+ruling.
+
+**And Brazil has numeric clocks too, by decree.** Decrees **12.975/2026** and **12.976/2026**
+(published **21 May 2026**) set a **two-hour** removal window for **non-consensual intimate images**
+and **6–24 hours** for other gender-violence content. The MCI decree also **bars the regulator from
+holding a platform administratively liable on the basis of a single notified item** — i.e. liability
+is **systemic**, assessed over the platform's whole process.
+
+⇒ ***!!! **THE DELIVERABLE HERE IS DIFFERENT IN KIND FROM EVERY OTHER REGION. Where the EU, India
+and Australia all key the duty to a RECEIVED ORDER, Brazil keys it to the platform's own KNOWLEDGE
+and judges it SYSTEMICALLY. A per-order evidence log — the right artefact for the EU — does not
+discharge a Brazilian duty of care. Brazil needs a PROCESS record: what the platform looks for, how
+often, with what measured error rate, and what it did on its own initiative.*** !!!*** 📌 **That is
+`thorn-oss/perception`'s benchmarking harness as a compliance artefact, not a dev tool — a
+documented, repeatable false-positive rate is evidence of care.**
+
+**Second consecutive media pass in which LATAM leads rather than trails** (pass 85 found the
+region's quota bill had passed a chamber; healthcare `c28` and financial `c28` found the same
+inversion on their planes). 🔵 **Stop writing LATAM-as-catch-up; on compliance-process planes it is
+now the region with the most demanding instrument three times in 48 hours.**
+
+**Regional context measured this pass.** Peru's AI framework (**Law 31814** + implementing
+regulation) took effect **January 2026**. **Mexico** is the most active media-specific case:
+amendments to the **Federal Copyright Law and Federal Labour Law published 14 May 2026** (the first
+sector-specific AI rules), and a new **Federal Law on Cinema and Audiovisual published 22 May 2026**
+extending oversight to VOD platforms. Baker McKenzie's summary: **no Latin American country has a
+fully mature, harmonised AI regime.** Deepfakes and synthetic media are named as emerging
+**enforcement priorities** region-wide. On the open-source side, **LATAM GPT** is a regional open
+LLM project with media organisations among its partners, and **ADEPA** (Argentina) and **FLIP**
+(Colombia) have published AI adoption research and practitioner guidance for newsrooms.
+
+🔴 **`G86-3`: Brazil's decree numbers and the 2 h / 6–24 h windows come from one law-firm summary
+and one aggregator; the STF date appears in two. Nothing was read in the Diário Oficial. Mexico,
+Argentina, Colombia and Chile were not measured on the TVEC plane itself.**
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -17525,3 +17672,80 @@ compute one. **Stating that is the finding; inventing a range would not be.**
   one.
 - **`G85-10` The Observatory's 46% and 32% shares use different definitions** (Europe-wide vs
   EU27, annual exploitation vs a 1 June 2024 snapshot). **They must never be compared or averaged.**
+
+
+## Citability & gaps — pass 86 addendum (2026-12-09): the TVEC removal-order plane
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment
+
+- **Every licence fact in `agents/top.md`, `repos/foundations.md` and `verticals/solutions.md` for
+  pass 86.** Byte-read from `raw.githubusercontent.com` on each repo's **API-resolved**
+  `default_branch`, with `%{http_code}` guards and 8 path variants.
+- **Apache-2.0 whole-file canonical = 11,357 B / 1,581 w / 201 l → sha256ns `ddacef491153`**
+  (seven independent owners today), and the 11,358 B / 202 l variant — identical text plus one
+  newline, same hash.
+- 🥇 **Apache-2.0 NORMATIVE-BODY anchor = `c3716932c584`**, recipe named inline in
+  `repos/trending.md` `T155`; validated on **four** owners whose whole-file hashes take **three**
+  different values, with an **MIT negative control** (`ef7006cc67c0`) that does not collide.
+- 🥇 **CC-BY-4.0 anchor = 18,651 B / 2,573 w / 395 l → `88857bba7472`**, two independent owners.
+- **`conversationai/perspectiveapi` matches canonical Apache-2.0 on bytes, words AND lines while
+  its text hash differs**, and the cause is four byte-neutral `[`→`{` / `]`→`}` substitutions
+  inside the non-normative appendix, identified by line diff.
+- **`meta/ThreatExchange` carries a genuine BSD-3-Clause behind a NOASSERTION badge**, and its
+  clause 3 still reads "Neither the name **Facebook**" while its copyright line reads
+  "**Meta Platforms, Inc.**" — the org rename left the attribution clause naming an entity that no
+  longer bears that name.
+- **`meta-llama/PurpleLlama` is the LLAMA 3.2 COMMUNITY LICENSE AGREEMENT, not open source.**
+- **The GitHub census numbers and their negative controls**, including that
+  `facebook/ThreatExchange` → `meta/ThreatExchange` and `laiyer-ai/llm-guard` →
+  `protectai/llm-guard` are renames diagnosed 422 → `ls-remote` → `in:name`.
+- **`roostorg/pigeon` has no licence file at 8 paths**; **`opencv/opencv`'s default branch is `5.x`**
+  and `apache/kafka`'s is `trunk`.
+- **`gh api repos/{owner}/{repo}` returns HTTP 403 at the session boundary**, and
+  **`home-affairs.ec.europa.eu` fails `getaddrinfo ENOTFOUND`.**
+
+### 🔴 NOT CITABLE — do not inherit any of the following as established fact
+
+- **`G86-1` NO PRIMARY REGULATORY TEXT WAS OPENED, and the cause is measured, not asserted:**
+  `home-affairs.ec.europa.eu` → `getaddrinfo ENOTFOUND`, while `github.com`,
+  `raw.githubusercontent.com` and the GitHub API all resolved and served throughout (**positive
+  control**). Everything in `intel/trends.md` pass 86 and in the four regional sections above is
+  **secondary** — law-firm alerts, a Library of Congress summary, trade press, MeitY FAQ summaries,
+  and Wikipedia for the Australian statute. The **EU one-hour rule** is the best-attested item and
+  is still unread at source. 📌 **Escalation list, cumulative with passes 29–85, now adds
+  `home-affairs.ec.europa.eu`**: `eur-lex.europa.eu`, `data.europa.eu`, `*.ec.europa.eu`,
+  `meity.gov.in`, `esafety.gov.au`, `legislation.gov.au`, `ofcom.org.uk`, `in.gov.br`,
+  `planalto.gov.br`, `ftc.gov`, `loc.gov`.
+- **`G86-2` India's "3 hours from 20 February 2026" is reported inconsistently** — one source calls
+  it a 2025 amendment, others 2026. MeitY's FAQ PDF was **not opened**. The 36 h, 72 h → 36 h and
+  2 h figures come from the same unverified cluster.
+- **`G86-3` Brazil's Decrees 12.975/2026 and 12.976/2026, the 2 h / 6–24 h windows and the 60-day
+  implementation period** come from one law-firm summary plus one aggregator. **Not read in the
+  Diário Oficial.** The STF date (17 June 2026) appears in two sources.
+- **`G86-4` I DEPLOYED NOTHING.** Osprey's one-command Docker Compose demo and Codespaces path are
+  **advertised in its README and untested by me**, and `Pattern 254` step 1 is written as that test.
+  It needs no client and no real data: **the cheapest open item on the plane, and the pass's most
+  load-bearing unexecuted assumption.**
+- **`G86-5` Every ROOST adopter claim is a README logo list** — Bluesky, Discord, Matrix.org
+  (Osprey); Notion, Kyodo, Musubi, UpScrolled (Coop) — **self-declared by the projects and confirmed
+  with no adopter.**
+- **`G86-6` The `JohannesBuchner/imagehash` anomaly is UNEXPLAINED**: HTTP 200 with `total_count` 0
+  even under a `user:` qualifier, while `git ls-remote` returns a ref. I did not determine whether
+  it is a rename, a search-index exclusion, or something else. **Open instrument item.**
+- **`G86-7` NO MARKET SIZE was measured for trust-and-safety tooling, and no dispersion ratio was
+  computed.** Not attempted. The APAC gen-AI-in-M&E figures quoted above are single-source market
+  research and are **not** a proxy for this plane.
+- **`G86-8` Singapore (OCHA), Japan, South Korea and New Zealand: SEARCHED AND NOT FOUND.**
+  **China: NOT MEASURED on this plane.** Mexico, Argentina, Colombia and Chile: not measured on the
+  TVEC plane. **Sub-Saharan Africa and the Middle East: NOT MEASURED — eighth consecutive pass.**
+- **`G86-9` GIFCT membership and hash-database access terms were NOT verified.** Whether a
+  Globant-built system can obtain access to the shared corpus is **the commercial hinge of this
+  plane**: the software is free, the corpus may be unreachable. **Verify before any proposal.**
+- **`G86-10` `meta/ThreatExchange` is a MONOREPO and I read only the ROOT `LICENSE`.**
+  Per-subdirectory licences were not checked, which is the normal case for monorepos — and HMA,
+  PDQ and TMK are each in their own subdirectory.
+- **`G86-11` FORGE: GitHub only.** Bitbucket, self-hosted GitLab and institutional forges were not
+  checked on this plane, which is exactly the defect healthcare `c28` measured on its own.
+- **`G86-12` The $53,088-per-violation TAKE IT DOWN Act penalty and the 6,000-penalty-unit
+  Australian maximum** are single secondary sources. **The ≥349 EU removal orders / 10 late
+  removals are from February 2024 and are NOT current.**

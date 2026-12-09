@@ -7895,3 +7895,89 @@ as the TEMPLATE for a quota package; do not present it as one.** Its last commit
 `primary_text_access: 'partial: direct EUR-Lex URLs blocked by verification wall'` — an
 independent third party documenting the same EUR-Lex inaccessibility this KB has declared for
 30+ passes, by a different mechanism. See `agents/trending.md` `T136`.
+
+## Pass 86 (2026-12-09) — the terrorist & violent-extremist-content (TVEC) removal-order plane: **the first plane in 86 passes whose middle layer is NOT empty — it runs in production at Bluesky, Discord, Matrix.org and Notion, and every keyword derived from the duty missed it**
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `terrorist content` **0**,
+`TCO Regulation` **0**, `notice-and-action` **0**. Confirmed gap, not an inherited one. (By contrast
+`C2PA` **269** and `provenance` **275** — the adjacent provenance plane is saturated, so it was
+deliberately avoided.)
+
+### What the duty is
+
+A hosting provider that receives a removal order must take the content down **within one hour**
+(EU), **three hours** (India, court order or authorised officer), **24 hours** (Australia), or —
+in Brazil since June 2026 — **without waiting for a court order at all**. The regulated artefact
+is therefore not a classifier. It is a **clock with per-jurisdiction, per-content-class deadlines
+and an evidence trail proving each one was met.**
+
+### The adoptable layer — ROOST, measured 2026-12-09
+
+Licences in this table were read **byte-for-byte from `raw.githubusercontent.com` on each repo's
+**API-resolved** `default_branch`** (see `repos/trending.md` `T158` for why guessing the branch is
+a defect). `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`. Canonical Apache-2.0
+whole-file = **`ddacef491153`**; canonical body = **`c3716932c584`** (`T155`).
+
+| Agent / Engine | Repo | License (byte-read) | Stars | Forks | Last push | Created | What it does |
+|---|---|---|---|---|---|---|---|
+| Osprey | [roostorg/osprey](https://github.com/roostorg/osprey) | Apache-2.0 — `LICENSE.md`, 11,357 B / 1,581 w / 201 l, sha256ns `ddacef491153` = **canonical** | 518 | 77 | 2026-12-08 | 2025-09-11 | Safety **rules engine + investigation console** for real-time event streams. Rules in "SML" with user-defined functions; labels entities across events; emits verdicts to your own systems. Built inside **Discord**, open-sourced via ROOST. |
+| Coop | [roostorg/coop](https://github.com/roostorg/coop) | Apache-2.0 — `LICENSE`, 11,357 B / 1,581 w / 201 l, sha256ns `ddacef491153` = **canonical** | 155 | 60 | 2026-12-08 | 2026-02-06 | Review & moderation console: human-review queues, routing, automatic enforcement, analytics, REST **and** GraphQL. Self-hosted, so content never leaves your infrastructure. |
+| Guardrails | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | Apache-2.0 — 11,357 B / 1,581 w / 201 l, sha256ns `ddacef491153` = **canonical** | 7,678 | 757 | 2026-12-08 | — | Validator framework for LLM I/O. Useful as the *gate* in front of a generative pipeline, not as a TVEC matcher. |
+| LLM Guard | [protectai/llm-guard](https://github.com/protectai/llm-guard) | MIT — 1,094 B / 173 w / 21 l, sha256ns `ef7006cc67c0` | 3,228 | 480 | 2026-07-08 | — | Prompt/response scanners for LLM interactions. ⚠️ **Reached only after resolving a rename**: `laiyer-ai/llm-guard` 422s in search while git still resolves it (`T157`). |
+| Detoxify | [unitaryai/detoxify](https://github.com/unitaryai/detoxify) | Apache-2.0 — 11,357 B / 1,581 w / 201 l, sha256ns `ddacef491153` = **canonical** | 1,323 | 149 | 2026-12-03 | — | Trained toxicity models (Jigsaw challenges). Text only; no image/video hashing. |
+| Coop integration example | [roostorg/coop-integration-example](https://github.com/roostorg/coop-integration-example) | Apache-2.0 — 11,357 B / 1,581 w / 201 l, sha256ns `ddacef491153` = **canonical** | 4 | 1 | 2026-12-08 | 2026-02-28 | Reference integration package for Coop — the template to copy when wiring a platform in. |
+
+**Six rows, all real, all byte-verified. Five of the six are canonical Apache-2.0 or MIT.**
+
+### Production adopters — self-declared, and that is a limit (`G86-5`)
+
+Osprey's README lists **Bluesky, Discord and Matrix.org**; Coop's lists **Notion, Kyodo, Musubi
+and UpScrolled**. 🔴 **These are logo lists in the projects' own READMEs. I confirmed them with no
+adopter.** They are nonetheless the strongest adoption signal this KB has recorded for any
+compliance-adjacent engine: every previous plane's middle layer summed to 0★ and 0 forks.
+
+### Two rows that look adoptable and are NOT
+
+| Repo | Badge | What the bytes say | Verdict |
+|---|---|---|---|
+| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | NOASSERTION | `LICENSE` is the **LLAMA 3.2 COMMUNITY LICENSE AGREEMENT**, 7,669 B / 1,180 w / 70 l, sha256ns `469428e398e5` | ⛔ **Not open source.** At ★4,509 it is the most-starred "safety" toolkit on this plane and it is a community licence with an acceptable-use policy, not Apache/MIT/BSD. **Seventh NOASSERTION cause, and the second that is not open source at all** — pass 85 found Elastic License 2.0 as the first. |
+| [roostorg/pigeon](https://github.com/roostorg/pigeon) | NONE | **No licence file at 8 probed paths** on its resolved default branch (`main`) | ⛔ Unusable. And it is the **bridge piece** — "prototyping open-weight safety models as Coop signals and Osprey rule functions". ⚠️ **The licensed engines are joined to the open-weight models by the one unlicensed repo in the org.** |
+
+### One row that is permissive and five years stale
+
+[conversationai/perspectiveapi](https://github.com/conversationai/perspectiveapi) — Apache-2.0,
+★921, **last push 2021-03-25**. It also produced this pass's decisive licence measurement
+(`T153`). Treat as a reference, never a dependency.
+
+### The agentic layer is a measured zero, and the measurement is the point
+
+| Query | Results | Genuine | Note |
+|---|---|---|---|
+| `terrorist content moderation` | **0** | 0 | — |
+| `violent extremist classifier` | **0** | 0 | — |
+| `terrorist content removal invented-control-xyzzy` | **0** | 0 | 🟢 invented **negative control** — so the zeros above are measured, not a broken query |
+| `GIFCT` | 1 | **0** | the single hit is a 0★ NOASSERTION social platform, not a GIFCT tool |
+| `notice and action DSA` | 2 | 2 | see `repos/foundations.md` |
+| `hasher matcher actioner` | 14 | **1** | 7% precision — GitHub **ORs** the tokens, dredging `Rock_Paper_Scissors` and `nulled.to` |
+| `hasher_matcher_actioner` | **1** | **1** | 100% — the underscored repo-name form |
+
+⇒ ***!!! **EVERY TOKEN DERIVED FROM THE DUTY RETURNS ZERO, AND THE 1,089★ Apache-2.0 ECOSYSTEM
+THAT ACTUALLY IMPLEMENTS IT IS INVISIBLE TO ALL OF THEM.** ROOST names its repositories after
+**birds** — `osprey`, `coop`, `pigeon` — and describes itself as "online trust and safety", never
+as "terrorist content". A census over the obligation's own legal vocabulary publishes **"no open
+implementation exists"**, and that is **false**. *** !!!***
+📌 **This falsifies healthcare `T97`'s survivor law** ("the token naming the artefact is clean;
+the one naming the concept is noise") **in its sixth industry — because here the artefact names are
+deliberately non-descriptive.** The only tokens that work are the **practice** name and a readme
+back-reference (`threatexchange in:readme` = **190**, which is how ROOST and `pdqhash-python`
+were found at all). See `agents/trending.md` `T149`.
+
+### What is actually missing — and it is not the engine
+
+Nothing in Osprey, Coop, `meta/ThreatExchange` or `bytepotato-ug/eu-dsa` models a **statutory
+deadline**. Osprey evaluates events in real time; Coop queues them for human review; neither
+carries a per-jurisdiction clock, a force-majeure pause, or a defensible per-order evidence
+record. ⇒ **The engine is free and in production. The regulated artefact — the clock — is what
+nobody has written.** That is the inverse of healthcare `c28`, where the obligation was old and
+the middle layer empty: here the middle layer is strong and the **compliance envelope** is empty.
+See `compose/patterns.md` `Pattern 254`.

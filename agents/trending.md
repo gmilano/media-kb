@@ -9,6 +9,74 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 86: the terrorist & violent-extremist-content removal-order plane — **the first plane in 86 passes whose middle layer is NOT empty, and the first where a census over the duty's own legal vocabulary would have published a confident false zero over a 1,089★ Apache-2.0 ecosystem running in production**
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `terrorist content` **0**,
+`TCO Regulation` **0**, `notice-and-action` **0**, `caption quality` **0**. The adjacent provenance
+plane was rejected as saturated (`C2PA` **269**, `provenance` **275**).
+
+`T147` 🥇🥇🥇 **THE IMPLEMENTATION LAYER OF THIS PLANE EXISTS, IS CANONICAL Apache-2.0, AND RUNS IN
+PRODUCTION — WHICH HAS NEVER ONCE BEEN TRUE IN THIS KB.** **ROOST** (`org:roostorg`, **15 repos**)
+ships **`osprey` ★518/77f** — a safety **rules engine and investigation console** built inside
+**Discord**, rules in its own language (SML) extended by user-defined functions — and **`coop`
+★155/60f**, a review-and-moderation console with REST and GraphQL. Both byte-read today as
+**canonical Apache-2.0** (`LICENSE.md` and `LICENSE`, 11,357 B / 1,581 w / 201 l, sha256ns
+`ddacef491153`). Both **pushed 2026-12-08**. Osprey's README names **Bluesky, Discord and
+Matrix.org** in production; Coop's names **Notion, Kyodo, Musubi, UpScrolled**. ⚠️ **Self-declared
+logo lists, confirmed with no adopter (`G86-5`)** — but every previous compliance plane in this KB
+ended with "the adoptable pieces sum to 0★ and 0 forks between them", and **this one sums to
+677★ / 138 forks.**
+
+`T148` 🥇🥇🥇 **AND YET THE DUTY'S OWN VOCABULARY RETURNS ZERO, WHICH MAKES THIS THE MOST DANGEROUS
+CENSUS ON THE BOARD.** `terrorist content moderation` **0**; `violent extremist classifier` **0**;
+🟢 invented negative control **0**, so the zeros are **measured**; `GIFCT` **1** and that one hit is
+a 0★ NOASSERTION social app, not a GIFCT tool. ⇒ ***!!! **A CENSUS RUN OVER THE OBLIGATION'S LEGAL
+TERMS CONCLUDES "NO OPEN IMPLEMENTATION EXISTS" AND IS FALSE BY 1,089 STARS. ROOST NAMES ITS
+REPOSITORIES AFTER **BIRDS** — `osprey`, `coop`, `pigeon` — AND CALLS ITSELF "ONLINE TRUST AND
+SAFETY", NEVER "TERRORIST CONTENT".*** !!!*** 📌 **THE RULE: SEARCH THE PRACTITIONERS' NAME FOR THE
+WORK, NOT THE REGULATOR'S. This is the VOCABULARY twin of healthcare `c28`'s FORGE blindness —
+same failure, different axis, same confident false zero, both one query away from the truth.**
+
+`T149` 🥇🥇 **THE VOCABULARY LAW BREAKS A SIXTH TIME AND THIS TIME IT BREAKS THE SURVIVOR.**
+healthcare `T97` proposed the one law that had held across four industries: *the token naming the
+artefact is clean; the token naming the concept is noise.* **Falsified here, because the artefact
+names are deliberately non-descriptive.** Measured precisions: `hasher matcher actioner` (spaced)
+**14 results / 1 genuine = 7%** — GitHub **ORs** the tokens, dredging `Rock_Paper_Scissors`,
+`nulled.to` and `Comp_Sci_Sem_2`; `hasher_matcher_actioner` (underscored, the exact repo-name form)
+**1 / 1 = 100%**; and the only *productive* seam was **`threatexchange in:readme` = 190**, a
+**back-reference** rather than a name. ⇒ **FIVE INDUSTRIES, FIVE INCOMPATIBLE RESULTS, AND NOW NO
+SURVIVING LAW AT ALL. The one transferable operational rule left: run an INVENTED NEGATIVE CONTROL
+and a KNOWN-POSITIVE in the same batch, every time, and trust neither a zero nor a hit without them.**
+
+`T150` 🥇🥇 **THE MOST-STARRED "SAFETY" TOOLKIT ON THE PLANE IS NOT OPEN SOURCE, AND THE BADGE SAYS
+ONLY "NOASSERTION".** `meta-llama/PurpleLlama` **★4,509/810f** carries a `LICENSE` that is the
+**LLAMA 3.2 COMMUNITY LICENSE AGREEMENT** — **7,669 B / 1,180 w / 70 l, sha256ns `469428e398e5`** —
+a community licence with an acceptable-use policy, not Apache/MIT/BSD. ⇒ **SEVENTH NOASSERTION
+CAUSE, AND THE SECOND THAT IS NOT OPEN SOURCE AT ALL** after pass 85's Elastic License 2.0 at
+`sodadata/soda-core`. 🔵 **Two of the seven causes now mean "not open source", two mean "better than
+the badge says", three mean "worse". `NOASSERTION` STILL HAS NO SIGN — but it is now twice as likely
+to be a source-available licence as the fleet assumed, and a star count is the WORST possible
+proxy for adoptability: the top-starred row on this plane is the one you cannot use.**
+
+`T151` ⚠️ **THE LICENSED ENGINES ARE JOINED TO THE OPEN-WEIGHT MODELS BY THE ONE UNLICENSED REPO IN
+THE ORGANISATION.** `roostorg/pigeon` ★2 — "prototyping open-weight safety models as **Coop signals
+and Osprey rule functions**" — has **no licence file at 8 probed paths on its API-resolved default
+branch**, badge **NONE**. ⇒ **Exactly the bridge a Globant engagement would want, and the only
+piece in a 15-repo Apache-2.0 org that cannot be shipped.** 🔵 **Pass 85 and healthcare `c27` both
+found that in young planes supply arrives before licence hygiene. Refined here: in a MATURE,
+well-governed org the hygiene gap concentrates in the NEWEST and MOST EXPERIMENTAL repo — `pigeon`
+was created 2026-08-31, the second-youngest in the org. CHECK THE BRIDGE PIECE, NOT THE FLAGSHIP.**
+
+`T152` 🥇 **WHAT IS MISSING IS THE CLOCK, AND THAT IS THE SELLABLE GAP.** Not one artefact measured
+this pass — Osprey, Coop, `meta/ThreatExchange`/HMA, `bytepotato-ug/eu-dsa`,
+`fetlife/hasher_matcher_actioner_api` — models a **statutory deadline**. No per-jurisdiction clock,
+no **force-majeure pause** (which Regulation (EU) 2021/784 expressly provides for: the hour restarts
+when the impediment ceases), no per-order evidence record. Meanwhile the deadlines are **1 h** (EU),
+**3 h** (India), **24 h** (Australia), **no order required at all** (Brazil) and **48 h** (US — on a
+**different content class**). ⇒ **FIRST PLANE IN 86 PASSES WHERE THE GAP IS NOT "NOBODY BUILT THE
+TOOL" BUT "EVERYBODY BUILT THE TOOL AND NOBODY BUILT THE PROOF".** See `compose/patterns.md`
+`Pattern 254`–`Pattern 257` and `intel/trends.md` pass 86.
+
 ## 2026-12-09 — pass 85: the catalogue-composition & local-content-quota plane — the duty to **count your own catalogue and publish the fraction** (**the first plane in 85 passes where the duty moved BACKWARDS in a region inside the pass's own year, and the only repository on earth named after the directive implements the WRONG ARTICLE**)
 
 **Censused in this KB *before* searching**, `grep -ric` across all 8 files: `CanCon` **0**,

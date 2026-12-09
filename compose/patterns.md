@@ -13280,3 +13280,128 @@ moves a file that far.
 for 10 slugs sent, with no error** — the missing slug 422s only when isolated, and `git ls-remote`
 proves it alive. **Assert `len(items) == len(slugs_sent)` or you will publish a dropped row as an
 absence.**
+
+## Pattern 254 — The statutory-clock wrapper: put a deadline around an engine that already works (pass 86)
+
+**The gap this closes.** Osprey and Coop are canonical Apache-2.0, run in production, and handle
+detection, queueing, routing and enforcement. **Neither has any concept of a legal deadline.** The
+regulated artefact on the TVEC plane is not the classifier — it is the clock and its evidence trail.
+
+**Wire it, concretely:**
+
+1. **Stand up the engine.** `git clone https://github.com/roostorg/osprey` (Apache-2.0, canonical,
+   sha256ns `ddacef491153`). Its README advertises a one-command Docker Compose demo and a
+   Codespaces path. 🔴 **`G86-4`: I DEPLOYED NOTHING — this step is the pass's unexecuted
+   load-bearing assumption. It needs no client data. Run it first; if the demo does not come up,
+   everything below is unfounded.**
+2. **Add the review half.** `git clone https://github.com/roostorg/coop` (Apache-2.0, canonical).
+   Copy `roostorg/coop-integration-example` as the integration template rather than writing one.
+3. **Write the clock as an Osprey UDF, not as a service.** Osprey's rules language (SML) is
+   extended with **user-defined functions** — that is the documented extension point. One UDF,
+   `deadline_for(content_class, jurisdiction)`, returns a duration from a table you own:
+
+   | content_class | jurisdiction | deadline | trigger |
+   |---|---|---|---|
+   | terrorist content | EU | **1 h** | removal order from competent authority |
+   | any (court order) | India | **3 h** | court order / authorised officer |
+   | Class 1A incl. pro-terror | Australia | **24 h** | eSafety removal notice |
+   | serious content incl. terrorism | Brazil | **no order required** | extrajudicial notice or own knowledge |
+   | NCII | US (federal) | **48 h** | valid victim request |
+   | NCII | Brazil | **2 h** | decree |
+   | terrorist content | US (federal) | **none** | — |
+
+   🔴 **Every row is secondary-sourced (`G86-1`, `G86-2`, `G86-3`). This table is the SHAPE of the
+   artefact, not a legal opinion. Have counsel fill the values before it governs anything.**
+4. **Emit the evidence record on the order, not on the item.** The regulator's question is "prove
+   *this order* was met", so the row is keyed by **order id**, and carries: receipt timestamp,
+   jurisdiction, content class, the deadline applied, the action time, the hash of the removed
+   item, and any **force-majeure pause** — Regulation (EU) 2021/784 expressly restarts the hour
+   when the impediment ceases, so a system that cannot record a pause cannot defend a late removal
+   that was lawful.
+5. **Take the notice-and-action vocabulary from the one repo that has it.**
+   `bytepotato-ug/eu-dsa` (MIT, 1,056 B, **0★**, 17 open issues) already models Statement of
+   Reasons, appeals and transparency reporting. ⚠️ **It implements the DSA's procedure, NOT
+   Regulation 2021/784's one-hour order — a different instrument with a different trigger. Borrow
+   its record shapes; do not expect it to discharge the TCO duty.**
+
+**What Globant sells:** steps 3–5. Steps 1–2 are free and the client should not be charged for them.
+
+---
+
+## Pattern 255 — Route by content class *before* starting any clock (pass 86)
+
+The US and the EU impose hard deadlines on **disjoint content classes**: 48 h for NCII with nothing
+for terrorist content, versus 1 h for terrorist content with no equivalent federal NCII clock. ⇒
+**A misclassification does not merely mishandle an item; it starts the wrong clock or none at all,
+and that is the failure mode a regulator will find.**
+
+**Wire it:**
+
+1. **Hash first, classify second.** `meta/ThreatExchange` (**BSD-3-Clause by byte-read**, badge
+   NOASSERTION) gives **PDQ** for images and **TMK+PDQF** for video. From Python, reach PDQ via
+   `faustomorales/pdqhash-python` (MIT, 1,057 B). A hash match against a curated list is
+   *evidence*, which a model score is not.
+2. **Measure the hash before trusting it.** `thorn-oss/perception` (Apache-2.0, ★205, pushed
+   2026-12-07) is the only repo here with a **benchmarking harness** — use it to get a
+   false-positive rate you can quote, because a false positive on this plane is a wrongful removal.
+3. **Classify the residue, and keep the classifier out of the legal path.**
+   `unitaryai/detoxify` (Apache-2.0, canonical) or `protectai/llm-guard` (MIT) for text.
+   ⛔ **Do NOT reach for `meta-llama/PurpleLlama` (★4,509): its `LICENSE` is the LLAMA 3.2
+   COMMUNITY LICENSE AGREEMENT (7,669 B, sha256ns `469428e398e5`) — not open source.**
+4. **Route, then start the clock** — one Osprey rule per (class, jurisdiction) pair, calling
+   `deadline_for()` from `Pattern 254`.
+5. ⚠️ **Do not depend on `roostorg/pigeon`** to bridge open-weight models into Osprey/Coop, however
+   exactly it fits: **no licence file at 8 paths**. Re-implement the bridge, or ask ROOST to license it.
+
+---
+
+## Pattern 256 — The ten-minute licence audit, corrected by pass 86 (supersedes the recipe in `Pattern 253`)
+
+Four defects in the fleet's standing recipe, each one measured this pass:
+
+1. **Resolve `default_branch` from the API first.** Never guess `main`/`master`.
+   `opencv/opencv` → **`5.x`**, `apache/kafka` → **`trunk`**, `idealo/imagededup` → `master`.
+   I guessed `main` for `imagededup` and got 404 at all 8 paths — a **false absence on a 5,693★
+   repo whose licence is canonical Apache-2.0 plus a 57-byte prefix.**
+2. **Guard every fetch with `-w '%{http_code}'`.** A 404 body is **14 bytes of `404: Not Found`**,
+   and `wc -c` will report it as a licence.
+3. **Compare the NORMATIVE BODY, not the file.** Slice at `END OF TERMS AND CONDITIONS`, fold
+   `https://`→`http://`, delete whitespace, `sha256sum | cut -c1-12`.
+   **Apache-2.0 body = `c3716932c584`** (validated on 4 owners; MIT negative control
+   `ef7006cc67c0` does not collide). **A whole-file hash mismatch is NOT evidence of a different
+   licence** — the `[]`/`{}` appendix variant produces one with zero legal effect.
+4. **Read the badge as "read it", in both directions.** Seven NOASSERTION causes are now on
+   record and **two of them mean "not open source at all"** (Elastic 2.0, Llama Community).
+   `meta/ThreatExchange` is the opposite: **NOASSERTION over a genuine BSD-3-Clause**, and a
+   licence review that trusts the badge rejects this plane's keystone.
+
+**Keep:** the 8 path variants (`LICENSE LICENSE.md LICENSE.txt license.txt LICENCE COPYING COPYING.txt LICENSE-MIT`)
+— `roostorg/osprey` is `LICENSE.md`, `apache/superset` is `LICENSE.txt`.
+**Add:** for a **monorepo**, the root `LICENSE` is not the answer — check per-subdirectory licences
+(`G86-10`: I did not, for `meta/ThreatExchange`).
+
+---
+
+## Pattern 257 — Before publishing a zero, vary the VOCABULARY and the FORGE, and prove the zero with a negative control (pass 86)
+
+healthcare `c28` lost a plane's only production product to **forge** blindness (it was on
+Bitbucket). This pass nearly lost a **1,089★ Apache-2.0 ecosystem in production at Bluesky,
+Discord, Matrix.org and Notion** to **vocabulary** blindness.
+
+**The checklist, in cost order:**
+
+1. **Census the KB before searching** — `grep -ric` the tokens across all 8 files. Three zeros
+   (`terrorist content`, `TCO Regulation`, `notice-and-action`) is what made this plane worth a pass.
+2. **Run an invented negative control in the same batch.** `terrorist content removal
+   invented-control-xyzzy` → 0. Without it, a zero is indistinguishable from a broken query.
+3. **Search the PRACTITIONERS' name for the work, not the REGULATOR'S.** `terrorist content
+   moderation` → 0; `trust and safety` / `org:roostorg` → the whole ecosystem. ⚠️ **Project names
+   can be deliberately non-descriptive: ROOST's repos are named after birds.**
+4. **Try the back-reference seam.** `<substrate> in:readme` — `threatexchange in:readme` returned
+   **190** and is how both ROOST and `pdqhash-python` were found.
+5. **Prefer the exact artefact-name form.** `hasher_matcher_actioner` → 1/1 = **100%**;
+   `hasher matcher actioner` → 14/1 = **7%**, because GitHub **ORs** the tokens.
+6. **Then ask which forge.** GitHub, Bitbucket, self-hosted GitLab, institutional forges — **and
+   say which you checked.** ⚠️ **`G86-11`: for this plane I checked GitHub only.**
+7. **Assert `total_count == len(slugs)`** on every batched `repo:` query, and run the
+   422 → `ls-remote` → `in:name` recovery on anything missing (`T157`).

@@ -8180,3 +8180,92 @@ delivery that is a workable boundary, unlike the AGPL capture layer.**
 - 🔴 **`sleep` is still blocked; use `python3 -c "import time;time.sleep(2.4)"` between census
   calls.** Secondary-rate-limit safe at 2.2–2.4 s across ~25 calls this pass.
 - 🔴 **`curl -sI https://github.com/<slug>` REMAINS INADMISSIBLE** (unchanged, 17th pass).
+
+## Pass 84 (2026-12-09) — the asset-level rights-expression substrate: **the read path is Apache/BSD, the write path is GPL, and the standards bodies' own repos have no single licence**
+
+Foundational repos under the embedded "do not train / this is synthetic / here is the licence"
+layer. Every row verified **2026-12-09** by `gh api -X GET search/repositories` (stars, forks,
+SPDX, `created_at`, `pushed_at` in one call). Licence columns are **byte-read** from
+`raw.githubusercontent.com`, `%{http_code}` as the guard, 9 path variants × 2 branches before
+any absence is called measured. **`md5raw` = `md5sum` of raw bytes; `sha256ns` =
+`tr -d '[:space:]' | sha256sum | cut -c1-12`. Algorithms named inline, per fleet rule.**
+
+### Tier 1 — metadata read/write substrate (strong, but copyleft where it counts)
+
+| Repo | Licence (measured) | ★ | Forks | Pushed | Read/Write | Notes |
+|---|---|---|---|---|---|---|
+| [exiftool/exiftool](https://github.com/exiftool/exiftool) | GPL-3.0 | 5,376 | 510 | 2026-12-08 | **R+W** | The reference writer. Ships IPTC→XMP conversion arg files. Perl |
+| [apache/tika](https://github.com/apache/tika) | Apache-2.0 | 4,185 | 1,054 | 2026-12-09 | **R** | Metadata + text from 1,000+ file types. Java |
+| [drewnoakes/metadata-extractor](https://github.com/drewnoakes/metadata-extractor) | Apache-2.0 (11,364 B / 1,581 w / 202 l, `md5raw 66d386654df7`) | 2,850 | 509 | 2026-12-09 | **R** | Exif, IPTC, XMP, ICC from image/video/audio. Java |
+| [Exiv2/exiv2](https://github.com/Exiv2/exiv2) | **GPL-2.0 + commercial** (`LICENSE.txt` 1,117 B; `COPYING` 17,986 B / 2,968 w / 340 l) | 1,174 | 351 | 2026-11-30 | **R+W** | C++; converts between Exif/IPTC/XMP per the standards |
+| [ianare/exif-py](https://github.com/ianare/exif-py) | BSD-3-Clause | 978 | 215 | 2026-06-10 | **R** | Pure-Python Exif extraction |
+| [libexif/libexif](https://github.com/libexif/libexif) | LGPL-2.1 | 382 | 118 | 2026-12-09 | **R+W** | C; Exif only — **no IPTC/XMP** |
+| [MikeKovarik/exifr](https://github.com/MikeKovarik/exifr) | MIT | 1,258 | — | ⚠️ 2024-03-29 | **R** | Fast JS reader; stale ~21 months |
+
+⇒ ***!!! **THE DEFINING CONSTRAINT OF THIS SUBSTRATE: every permissive option is a READER.
+Both writers are copyleft. "Embed the opt-out in the asset" therefore has NO permissive
+pure-XMP implementation at all.*** !!!*** 📌 **The permissive write route is a C2PA manifest
+(Tier 2), not an XMP writer.**
+
+### Tier 2 — provenance manifests (the permissive write path)
+
+| Repo | Licence (measured) | ★ | Forks | Pushed |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** — `LICENSE-MIT` 1,083 B + `LICENSE-APACHE` 11,335 B (`md5raw 2c6bc26c663d`) | 465 | 209 | 2026-12-08 |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT OR Apache-2.0** — licence files **byte-identical to c2pa-rs** | 111 | 40 | 2026-12-09 |
+| [contentauth/c2pa-js](https://github.com/contentauth/c2pa-js) | MIT (1,083 B, `md5raw 05a9d238eb89`) | 47 | 30 | 2026-12-02 |
+
+🟢 **C2PA can carry IPTC photo metadata inside the manifest as the `stds.iptc.photo-metadata`
+assertion**, which is what makes this the bridge between Tier 1's vocabulary and Tier 2's
+signature. ⚠️ **UNVERIFIED: the current write/sign API surface of `c2pa-rs`. One third-party
+Python wrapper documents itself as read-only. Confirm before promising a write path.**
+
+### Tier 3 — rights-expression languages (where the duty becomes machine-readable)
+
+| Repo | Licence (measured) | ★ | Forks | Pushed |
+|---|---|---|---|---|
+| [w3c/odrl](https://github.com/w3c/odrl) | ⚠️ **PER-ARTEFACT ROUTER**, 436 B / 37 w / 8 l (`md5raw a3820580fa12`) | 44 | — | 2026-12-09 |
+| [w3c-cg/tdm-reservation-protocol](https://github.com/w3c-cg/tdm-reservation-protocol) | ⚠️ **PER-ARTEFACT ROUTER**, 434 B / 37 w / 10 l (`md5raw 5cbb686cba10`) | 18 | 15 | 2026-09-03 |
+| [odrl-force/ODRL-Evaluator](https://github.com/odrl-force/ODRL-Evaluator) | MIT (1,067 B / 167 w / 9 l) | 24 | 1 | 2026-10-12 |
+| [SEAMWARE/odrl-pap](https://github.com/SEAMWARE/odrl-pap) | **Apache-2.0 — CANONICAL: 11,357 B / 1,581 w / 201 l, `md5raw 86d3f3a95c32`, `sha256ns ddacef491153`** | 16 | 6 | 2026-12-04 |
+| [IPK-BIT/odrl-builder](https://github.com/IPK-BIT/odrl-builder) | MIT | 13 | — | ⚠️ 2024-12-20 |
+| [nitmws/odrl-rightsml-builder-l0](https://github.com/nitmws/odrl-rightsml-builder-l0) | MIT | 3 | 0 | 🔴 **2018-07-31** |
+| [iptc/rightsml-dev](https://github.com/iptc/rightsml-dev) | 🔴 **NONE** (no file at 9 paths × 2 branches) | 5 | 2 | 2026-07-06 |
+| [CSIRO-enviro-informatics/rightsml-profile](https://github.com/CSIRO-enviro-informatics/rightsml-profile) | CC-BY-4.0 ⚠️ *not a software licence* | 0 | — | — |
+| [International-Data-Spaces-Association/ids-specification](https://github.com/International-Data-Spaces-Association/ids-specification) | Apache-2.0 | 52 | — | ⚠️ 2025-03-13 |
+| [catenax-eV/cx-odrl-profile](https://github.com/catenax-eV/cx-odrl-profile) | CC-BY-4.0 | 10 | — | 2026-09-22 |
+
+⚠️ **`odrl` returns 243 repositories and the top of that list is DATA-SPACE / CONNECTOR work
+(IDS, Catena-X), not media.** ODRL's centre of gravity is European industrial data sharing;
+media is a minority user of its own rights language. 📌 **The two W3C rows are routers, not
+licences — resolve them per directory (§T103 in `repos/trending.md`): test suite → W3C 3-clause
+BSD; specification text → W3C Document License, which grants NO right to modify.**
+
+### Tier 4 — the standards body's own code (IPTC org: 21 public repos, censused)
+
+`newsinjson` · `sport-schema` · `newsml-g2` · `extra` · `extra-ext` · `extra-core` ·
+`sportsml-3` · `sportsjs-dev` · `python-newsmlg2` · `extra-examples` · `rightsml-dev` ·
+`pmd-chrome-extension` · `json-for-concepts-vocabularies` · `catalog` · `video-metadata-hub` ·
+`sportsml-python` · `stddevelopment-test1` · `sports-newscodes` · `dev.iptc.org` ·
+`glueup-tools` · `metawatch`
+
+| Repo | Licence | ★ | Pushed | Note |
+|---|---|---|---|---|
+| [iptc/newsinjson](https://github.com/iptc/newsinjson) | MIT | 47 | 2026-12-07 | ninjs — the org's most-starred |
+| [iptc/newsml-g2](https://github.com/iptc/newsml-g2) | NOASSERTION | 21 | 2026-11-20 | news exchange standard |
+| [iptc/pmd-chrome-extension](https://github.com/iptc/pmd-chrome-extension) | MIT | 4 | 🔴 **2020-11-25** | Photo-metadata inspector; 6 years stale |
+| [iptc/video-metadata-hub](https://github.com/iptc/video-metadata-hub) | MIT | 2 | 2026-11-25 | spec + examples |
+| [iptc/metawatch](https://github.com/iptc/metawatch) | MIT | 0 | **2026-12-07** | 🟢 **Photo Metadata Crawler v2 — the plane's one fresh, adoptable instrument** |
+
+⇒ ***!!! **THE DECISIVE ABSENCE: ACROSS 21 IPTC REPOSITORIES THERE IS **NO REPOSITORY FOR THE
+PHOTO METADATA STANDARD ITSELF** — the standard that defines the `Data Mining` property and the
+`Digital Source Type` values this entire plane turns on. It lives as PDFs and a wiki, not as
+code.*** !!!*** 📌 **That is a sufficient explanation for §2 of `agents/trending.md`: a
+vocabulary with no machine-readable code home gets no implementations. `trainedAlgorithmicMedia`
+= **0 repositories** (negative control 0, positive control 81) is the downstream consequence,
+not a coincidence.**
+
+🔴 **NOT CITABLE:** no tool here was built, installed or executed; `sha256ns`/`md5raw` values are
+reproducible facts about **licence files only** and say nothing about the code. The IPTC org
+census is `org:iptc` as the search API returned it — private or differently-owned repos are out
+of scope by construction.

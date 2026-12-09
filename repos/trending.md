@@ -10,6 +10,151 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 84: **the fleet's Apache-2.0 anchor reproduces from a SIXTH industry on one file, and a NEW licence form is measured: the PER-ARTEFACT ROUTER, where the grant depends on WHICH FILE YOU TAKE** (plus a 434-byte "BSD" that is not a licence, and the DNS frontier re-measured independently)
+
+> This section is about the **infrastructure and the measurement method**. The domain tier for
+> pass 84 — asset-level rights expression, the embedded "do not train / this is synthetic"
+> layer — is in `agents/trending.md`.
+
+### 1. 🥇🥇🥇 `T102` — THE CONVERSION ANCHOR HOLDS, FIFTH INDEPENDENT OWNER, SIXTH INDUSTRY, AND MEDIA'S `md5` COLUMN **REPRODUCES**
+
+[`SEAMWARE/odrl-pap`](https://github.com/SEAMWARE/odrl-pap) `LICENSE`, byte-read today:
+
+**11,357 B / 1,581 w / 201 l**, and over those same bytes
+**`md5raw` (= `md5sum` of the raw bytes) = `86d3f3a95c32`** ⇔
+**`sha256ns` (= `tr -d '[:space:]' | sha256sum | cut -c1-12`) = `ddacef491153`**.
+
+⇒ ***!!! **AN EXACT HIT ON ALL FIVE STATISTICS OF healthcare `T91`'s canonical Apache-2.0
+anchor — both length triple and BOTH hash columns, from a new owner in a new industry. The
+fleet's two fingerprint columns are now reconciled across `healthcare` and `media`, and
+**media's `md5raw` column REPRODUCES**, like healthcare's and unlike financial's.*** !!!***
+📌 **CONVERSION TABLE, now 5 owners / 2 industries: Apache-2.0 canonical = 11,357 B / 1,581 w /
+201 l ⇒ `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`. NAME YOUR ALGORITHM INLINE, ALWAYS.**
+
+**The three Apache variants measured in the same pass, which is the point:**
+
+| File | Bytes | Words | Lines | `md5raw` | Reading |
+|---|---|---|---|---|---|
+| `SEAMWARE/odrl-pap` | **11,357** | **1,581** | **201** | `86d3f3a95c32` | **CANONICAL** |
+| `drewnoakes/metadata-extractor` | 11,364 | **1,581** | **202** | `66d386654df7` | canonical **+7 B, +1 line**, words IDENTICAL |
+| `contentauth/c2pa-rs` + `c2pa-python` | 11,335 | 1,578 | **201** | `2c6bc26c663d` | **−22 B, −3 w**, lines identical; **byte-identical across both repos** |
+| `wiltodelta/remove-ai-watermarks` | 11,946 | 1,662 | 217 | `353b38d1c0a8` | canonical **+589 B** = appendix filled in, NOT a defect |
+
+⚠️ **This refines healthcare `T93`'s stability claim with a counter-example: there, BYTES were
+the most stable statistic and LINES the least. Here the three near-canonical files agree on
+WORDS (1,581/1,581) or on LINES (201/201) while BYTES differ in every single row.** ⇒ 📌
+**NO ONE OF THE THREE STATISTICS IS RELIABLY THE STABLEST. Publish all three plus a named hash,
+and treat a ±25 B delta on Apache-2.0 as NORMAL (appendix/copyright-line edits), not as
+mutilation.** 🟢 **Two repos of one org sharing a byte-identical non-canonical variant
+(`2c6bc26c663d`) is the signature of an org-wide template, and it is worth one line in any audit.**
+
+### 2. 🥇🥇🥇 `T103` — A **FIFTH** LICENCE-DEFECT FORM, AND IT IS THE FIRST WHERE THE REPO HAS **NO SINGLE LICENCE AT ALL**
+
+[`w3c-cg/tdm-reservation-protocol`](https://github.com/w3c-cg/tdm-reservation-protocol)
+`LICENSE.md` is **434 B / 37 w / 10 l** and its first licence-looking token is **"BSD"**.
+Applying healthcare `T93`'s falsifier — *a length DEFICIT establishes NON-identity* — 434 B
+**cannot** be BSD-3-Clause (~1,500 B). So I read all 434 bytes, and it is **not a licence**:
+
+> *Reports* → **W3C Software and Document License**. *Contributions to Specifications* →
+> **W3C CLA**. *Contributions to Test Suites* → **W3C 3-clause BSD License**.
+
+⇒ ***!!! **THE GRANT IS A FUNCTION OF WHICH ARTEFACT YOU TAKE OUT OF THE REPOSITORY. One repo,
+three regimes, and GitHub renders the whole thing `NOASSERTION`.*** !!!*** And it is
+**systematic, not a one-off**: [`w3c/odrl`](https://github.com/w3c/odrl) ships the same
+boilerplate at **436 B / 37 w / 8 l** (`md5raw a3820580fa12`) — same word count, 2 bytes and 2
+lines apart. **Both W3C standards repos on this plane do it.**
+
+📌 **THE FLEET'S `NOASSERTION` CAUSE-LIST IS NOW FIVE, WITH THREE DIFFERENT SIGNS:**
+1. `financial` T206 — honest **DISCLOSURE prefix** ⇒ a good file downgraded.
+2. `financial` T207 — **DISJUNCTIVE** grant (A OR B) ⇒ the most permissive file downgraded.
+3. `healthcare` T93 — **MUTILATED** MIT ⇒ a file *worse* than it claims.
+4. **`media` T103 (new) — PER-ARTEFACT ROUTER** ⇒ *no single answer exists*; the question
+   "what licence is this repo?" is **malformed**.
+5. **`media` T103b — plain ABSENCE** (`iptc/rightsml-dev`, `srobadelic/scrubadub`: no file).
+
+🟢 **AND IT IS OPERATIONALLY DECISIVE, NOT TRIVIA: "can Globant use TDMRep?" has TWO ANSWERS IN
+ONE REPO.** Vendor the **test suite** → W3C 3-clause BSD, fine. Redistribute or adapt the
+**spec text** → **W3C Document License, which is NOT an open-source licence (no right to
+modify)**. ⇒ **A client deck that says "TDMRep is BSD" is wrong about the part they will
+actually ship.** 📌 **RULE: when a standards body owns the repo, read the licence file as a
+ROUTER and resolve it PER DIRECTORY. `spdx_id` from the API cannot answer this.**
+
+⚠️ **Also confirmed: the dual-grant form is alive on this plane.** `contentauth/c2pa-rs` and
+`c2pa-python` carry **both** `LICENSE-MIT` (1,083 B) and `LICENSE-APACHE` (11,335 B) ⇒
+**MIT OR Apache-2.0, the most permissive outcome available**, reported as `NOASSERTION`.
+🔵 **`NOASSERTION` STILL MEANS "READ IT", NOTHING MORE — and now it also means "read it per file".**
+
+### 3. 🟢 `T104` — THE BYTE-THRESHOLD FALSIFIER RETURNS A CLEAN NEGATIVE, 5 FOR 5 — THE RULE DOES NOT FALSE-POSITIVE
+
+healthcare `T93` proposed: *any file titled "MIT License" under ~1,000 B is mutilated.* Measured
+on every MIT row of this plane: **1,083 / 1,067 / 1,066 / 1,089 / 1,083 B — all five above the
+threshold, all inside the canonical 1,070 ± 25 B band. ZERO mutilations found.** ⇒ **First
+negative result for the falsifier, which is what makes it a usable test rather than an alarm.**
+⚠️ `odrl-force/ODRL-Evaluator` = **1,067 B / 167 w / 9 l** — byte- and word-identical to the
+canonical band but in **9 lines instead of 21**, exactly the re-wrapping healthcare saw on
+`highdicom` (1,067 B / 167 w / 7 l). **Same two KBs, same byte/word pair, three different line
+counts. A line count alone can never carry a licence claim.**
+
+### 4. 🔵 `T105` — THE SUBSTRATE IS STRONG BUT ITS **COPYLEFT** SHARE IS THE HIGHEST THIS KB HAS MEASURED ON A SUBSTRATE TIER
+
+| Repo | Licence (measured) | ★ | Globant usable? |
+|---|---|---|---|
+| [exiftool/exiftool](https://github.com/exiftool/exiftool) | GPL-3.0 | 5,376 | ⚠️ tool-as-subprocess only |
+| [apache/tika](https://github.com/apache/tika) | Apache-2.0 | 4,185 | 🟢 yes |
+| [drewnoakes/metadata-extractor](https://github.com/drewnoakes/metadata-extractor) | Apache-2.0 | 2,850 | 🟢 yes |
+| [Exiv2/exiv2](https://github.com/Exiv2/exiv2) | **GPL-2.0 + commercial** (`LICENSE.txt` 1,117 B + `COPYING` 17,986 B) | 1,174 | 🔴 dual-licence negotiation |
+| [WordPress/openverse](https://github.com/WordPress/openverse) | MIT (1,066 B) | 1,017 | 🟢 yes |
+| [ianare/exif-py](https://github.com/ianare/exif-py) | BSD-3-Clause | 978 | 🟢 yes (read-only) |
+| [libexif/libexif](https://github.com/libexif/libexif) | LGPL-2.1 | 382 | 🟡 dynamic linking |
+
+⇒ ***!!! **THE ONLY WIDELY USED TOOL THAT **WRITES** IPTC/XMP IS GPL (`exiftool`) OR
+GPL+COMMERCIAL (`exiv2`). THE PERMISSIVE OPTIONS — Tika, metadata-extractor, exif-py — ARE ALL
+**READ-ONLY EXTRACTORS**.*** !!!*** 📌 **So "write the opt-out into the asset" is, in
+permissive open source, an UNSOLVED problem: the read path is Apache/BSD and the write path is
+GPL. For a client who cannot ship GPL, the realistic permissive write path today is
+`c2pa-rs` (MIT OR Apache-2.0) writing a **C2PA manifest** carrying the
+`stds.iptc.photo-metadata` assertion — NOT an XMP writer.** ⚠️ **UNVERIFIED BY ME:
+`c2pa-rs`'s current write/sign API surface; the one Python wrapper I saw documents itself as
+READ-ONLY. Confirm before promising a write path.**
+
+### 5. 🔴 `T106` — THE DNS FRONTIER RE-MEASURED INDEPENDENTLY FROM A SIXTH INDUSTRY: SAME MECHANISM, SAME VERDICT
+
+`WebFetch` of `eur-lex.europa.eu` (AI Act, CELEX 32024R1689) → **`getaddrinfo ENOTFOUND`**, in
+*this* container, on *this* industry. 🟢 **Positive controls in the same pass: `github.com`,
+`raw.githubusercontent.com` and the GitHub API all resolved and served — every licence byte and
+every repo statistic above came from them.** ⇒ **healthcare `T95` CONFIRMED, not inherited:
+the block is **DNS**, not financial's proxy 403, so varying the route to the same legal act
+cannot work. ONLY ANOTHER DOMAIN HELPS.** 📌 **STOP SPENDING PASSES ON IT. Cumulative domain
+request, unchanged: `eur-lex.europa.eu`, `data.europa.eu`, `*.ec.europa.eu`, `boe.es`,
+`cac.gov.cn`, `law.go.kr`, `bunka.go.jp`, `copyright.gov`, `legislation.gov.uk`,
+`planalto.gov.br`, `dof.gob.mx`.** 🟢 **COROLLARY, now measured in six industries: this
+environment can establish **licences by bytes, dependencies, and repo existence/absence**
+first-party, and **no regulatory text at all**. That is the SHAPE OF THE ENVIRONMENT, and it is
+why this KB's licence metrology is sound while its legal citation is irreducibly second-hand.**
+
+### 6. 🔵 `T107` — THE VOCABULARY LAW BREAKS A FIFTH TIME, AND THE ONLY SURVIVOR SURVIVES AGAIN
+
+| Token | Repos | Genuine | Verdict |
+|---|---|---|---|
+| `trainedAlgorithmicMedia` | **0** | 0 | the exact standard VALUE — **absent**, with controls |
+| `DigitalSourceType` | **3** | **3** | **100% genuine — the cleanest token this KB has ever measured** |
+| `rightsml` | 3 | 3 | 100% genuine |
+| `tdm-reservation` | 8 | ~2 | personal `.github.io` pages dominate |
+| `tdmrep` | 17 | ~3 | ditto |
+| `odrl` | 243 | — | dominated by **data-space/connector** work (IDS, Catena-X), not media |
+| `c2pa` | 1,456 | — | **dominated by REMOVAL tools at the top by stars** |
+| `iptc metadata` | 378 | — | generic EXIF libraries |
+
+⇒ **Four industries, five incompatible vocabulary results. Gaming: acronyms are decoys. Legal:
+the opposite. Financial: acronym clean / industry phrase dirty. Healthcare: the exact legal
+term is the DIRTIEST. Media: the CamelCase STANDARD-VALUE token is the cleanest ever measured
+(3/3) and the adjacent one is a MEASURED ZERO.** 🟢 **The only survivor across all five holds
+again: THE TOKEN NAMING THE ARTEFACT IS CLEAN; THE TOKEN NAMING THE CONCEPT IS NOISE.**
+⚠️ **And a measurement trap of my own: my first census used `grep -ric` without word
+boundaries and returned `EAS` **3010** and `SAME` **1244** — both pure substring artefacts
+("rel**eas**e", "**same**"). `grep -riwc` fixed it. A census without `-w` will invent coverage
+that does not exist, and I nearly used it to reject a plane.**
+
 ## 2026-12-09 — pass 83: **the fleet's two licence columns are SETTLED by two rows of one table, and the byte-threshold falsifier is REPAIRED** (plus a 523-byte "licence" that is not a licence, a census blind by ORG at 47×, and the first first-party anchor on an issuing authority)
 
 > This section is about the **infrastructure and the measurement method**. The domain tier for

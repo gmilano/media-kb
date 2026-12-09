@@ -8951,3 +8951,101 @@ strong (~36,000★). The obligation is old, binding and dated in four regions. T
 exists (`w3act`, `netarchivesuite`, `dpaviser-qa-tool`). ⇒ ***!!! **It is all on the
 LIBRARY'S side of the counter. A new failure mode for this KB: not an absent layer, but a
 complete stack with the wrong ADDRESSEE.** !!!***
+
+## Pass 84 (2026-12-09) — asset-level rights expression: **the first plane in this KB where the best-resourced open source is the COUNTER-TECHNOLOGY, and the duty is already in force on three continents**
+
+### 1. 🥇🥇🥇 The obligation is LIVE, not pending — and it is hardest where this KB least expects it
+
+| Region | Instrument | Status on 2026-12-09 | Does it mandate MACHINE-READABLE marking? |
+|---|---|---|---|
+| **APAC — China** | CAC *Measures for Labeling AI-Generated Synthetic Content* + **mandatory national standard GB 45438-2025** | 🔴 **IN FORCE 2025-09-01** | ✅ **YES — explicitly: an "implicit" label embedded in FILE HEADERS (provider name/code, content ID), plus a visible label** |
+| **APAC — Korea** | AI Framework Act **Art. 31** + Enforcement Decree **Art. 23** | 🔴 **IN FORCE 2026-01-22** | ✅ machine-readable metadata or watermark accepted; deepfakes need a **user-perceptible** label |
+| **EMEA — EU** | AI Act **Art. 50** (marking); **Art. 53(1)(c)+(d)** (GPAI copyright policy + training-data summary); DSM **Art. 4(3)** | 🔴 Art. 50 applicable **2026-08-02**; Art. 53 since 2025-08-02 | ✅ reservation must be machine-readable; **no single format prescribed** |
+| **North America** | 🔴 **NO federal mandate.** California **AB 2013** training-data disclosure | documentation duty only | ❌ **NO marking mandate at all** |
+| **LATAM** | Brazil **PL 2338/2023** (Art. 65 remuneration) | 🟡 **not law** — in Chamber of Deputies | ❌ nothing in force |
+
+⇒ ***!!! **THE HARDNESS HIERARCHY IS CHINA > KOREA > EMEA > NORTH AMERICA > LATAM, AND CHINA IS
+THE ONLY JURISDICTION ON EARTH THAT WRITES THE **METADATA FIELD LIST** INTO A MANDATORY NATIONAL
+STANDARD.*** !!!*** 📌 **This is the THIRD independent falsification in 24 hours of the fleet
+prior "North America leads on technical rules" — `financial` c28 and `healthcare` c28 measured
+the same inversion in their own industries on 2026-12-09. THREE INDUSTRIES, ONE DAY.
+DROP THE PRIOR; it is now actively misleading.** 🔵 And the mechanism repeats: NA regulates by
+**litigation**, China and Korea by **prescriptive standard**, EMEA by **binding-but-format-agnostic
+duty**, LATAM **not yet**.
+
+### 2. 🥇🥇🥇 The counter-technology outweighs the compliance technology 59×
+
+`36,945★` of mark-removal tools vs `623★` of C2PA SDKs vs **0★** for the three repositories that
+touch the IPTC AI vocabulary. The largest, `guillaumemeyer/watermarks-remover` (MIT, 30,029★,
+3,323 forks), was **created 2026-08-11 — nine days after Art. 50 became applicable**, and
+`wiltodelta/remove-ai-watermarks` (Apache-2.0, 6,679★) advertises removal of **invisible**
+watermarks in image, video **and audio**. ⚠️ Dates measured; causation NOT established; stars
+are attention, and a consumer app's stars are not comparable to an SDK's. ⇒ **Treat 59× as an
+upper bound on an asymmetry that is nonetheless real and one-directional.**
+
+### 3. 🥇🥇 The vocabulary has no code home, and that fully explains the empty tier
+
+Across **21 IPTC repositories there is no repository for the Photo Metadata Standard itself** —
+the standard defining both the `Data Mining` property (added in version **2023.1**, values drawn
+as URIs from the **PLUS Coalition** vocabulary) and `Digital Source Type`. It ships as PDFs and
+an Atlassian wiki. Downstream: **`trainedAlgorithmicMedia` = 0 repositories** (negative control
+0, positive control 81). 📌 **A standard with no machine-readable code home gets no
+implementations. Before predicting adoption of ANY vocabulary, ask where its machine-readable
+form lives — if the answer is "a PDF", expect zero.**
+
+### 4. 🥇 The read/write asymmetry is the real engineering constraint
+
+Every permissive metadata library measured is a **reader** (Tika, metadata-extractor, exif-py);
+both writers are copyleft (`exiftool` GPL-3.0, `exiv2` GPL-2.0+commercial). ⇒ **"Write the
+opt-out into the file" has no permissive pure-XMP implementation.** The permissive route is a
+**C2PA manifest** via `c2pa-rs` (MIT OR Apache-2.0) carrying `stds.iptc.photo-metadata`.
+⚠️ `c2pa-rs`'s write/sign surface is **unverified by me**.
+
+### 5. 🥇 Five licence-defect forms now, and the new one makes the question malformed
+
+`w3c-cg/tdm-reservation-protocol` and `w3c/odrl` both ship a ~435-byte file that is **not a
+licence but a PER-ARTEFACT ROUTER**: reports → W3C Software and Document License, spec
+contributions → W3C CLA, test suites → W3C 3-clause BSD. ⇒ **"What licence is this repo?" has no
+answer; the grant depends on which file you take.** Operationally: TDMRep's **test suite** is
+BSD-usable, its **spec text** is under a licence with **no right to modify**. See
+`repos/trending.md` §T103 for the full five-form taxonomy.
+
+### 6. 🔵 Two standards items that look settled and are not
+
+**(a) CC signals may be dead.** Launched June 2025; the most recent source found reports
+Creative Commons **abandoned the effort in April 2026**. 🔴 **CONFLICTING AND UNVERIFIED against
+CC's own announcements — do not tell a client CC signals is either alive or dead.** CC did
+contribute reciprocity/contribution components to the **RSL Collective** before RSL 1.0.
+**(b) TDMRep is not widely implemented** — IPTC's own materials say so, and the GitHub census
+agrees (`tdmrep` 17 repos, ~3 genuine; `tdm-reservation` 8, ~2 genuine, the rest personal
+`.github.io` pages). ⚠️ The W3C ODRL **Landscape** page was last updated **~450 days** before
+this search, so every "available implementation" list derived from it is stale by construction.
+
+### 7. 🔵 ODRL's centre of gravity is not media
+
+`odrl` returns **243** repositories, and the top of the list is European **data-space and
+connector** work (IDS specification 52★, Catena-X profile 10★), not publishing. ⇒ **Media is a
+minority user of its own rights-expression language, and the mature ODRL tooling was built for
+industrial data sharing.** 🟢 **That is an opportunity, not a defect: `odrl-pap`'s ODRL→Rego
+compilation is production-shaped and licence-clean (canonical Apache-2.0), and nothing about it
+is industry-specific.**
+
+### 8. 🥇 The market is unsized at the useful scope, and the proxies are 4.67× apart
+
+Six firms, same year (2026): Coherent **0.90 B USD** · Fact.MR **0.9 B** (services only) ·
+Mordor **1.31 B** · Business Research Co. (C2PA solutions) **2.06 B** · Fortune **2.96 B** ·
+ResearchAndMarkets (digital provenance) **4.2 B**. **Min-to-max = 4.67×**, CAGRs clustering
+**20–31%**. ⇒ **Widest dispersion this KB has measured on a plane-level number (healthcare c28
+measured 2.75×, legal-deposit pass 83 measured 7.3× on a narrower proxy). USE THE DIRECTION,
+NEVER THE POINT.** 🔴 **None of the six sizes "asset-level rights expression"; they size
+provenance/authenticity, which is a superset.**
+
+### 9. 🔵 What this plane does NOT fail for
+
+Not for substrate: Tier 1+2 sum **~16,500★** of actively maintained metadata and manifest code.
+Not for obligation: three jurisdictions in force, one with a mandatory field list and published
+enforcement cases. Not for standards: IPTC vocabulary, PLUS URIs, ODRL 2.2 W3C Recommendation
+(3.0 WG forming), C2PA assertions all exist. ⇒ ***!!! **IT FAILS BECAUSE THE DECLARATION LAYER
+IS THREE REPOSITORIES AT 0★ WHILE THE REMOVAL LAYER HAS 36,945★ — the first plane in 84 passes
+where the market's open-source energy is pointed AGAINST the obligation rather than at the gap
+in front of it.*** !!!***

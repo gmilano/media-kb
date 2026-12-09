@@ -9,6 +9,97 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 84: the asset-level rights-expression plane — the embedded "do not train / this is synthetic / here is the licence" layer (**the first plane in 84 passes where the best-resourced open source is the COUNTER-TECHNOLOGY: 36,945★ of mark-removal tools against 623★ of mark-writing SDKs, a ratio of 59×**)
+
+**Censused in this KB *before* searching**, `grep -riwc` across all 8 files: `ODRL` **0**,
+`data mining` **0**, `CC signals` **0**, `Digital Source Type` **0**, `rights expression`
+**0**, `credit line` **0**, `plus registry` **0**, `photo agency` **0**, `press agency`
+**0**, `sync licence` **0**, `Shutterstock` **0**. Against `IPTC` **92**, `C2PA` **221**,
+`watermark` **161**, `exiftool` **22**, `XMP` **15**. ⇒ **The FORMAT was named 92 times and
+its RIGHTS VOCABULARY zero times.** The site-level opt-out is already covered
+(`robots.txt` **18**, `RSL` **60**, `pay-per-crawl` **15**, `TDM` **25**), so this pass takes
+the **complement**: the declaration carried *inside the file*, not in the web root.
+
+🔴 **DEATH PROBE POSITIVE ON ARRIVAL — AND IT IS WHY THIS PASS BROKE THE LOOP BEFORE DOING ANY RESEARCH.**
+`media-kb` had content pushes at **06:00, 07:00 and 08:02** today (passes 81, 82, 83) while
+`origin/main` still carried the **05:06 healthcare pointer** reading `next:4 / media`. **Three
+consecutive hourly passes published and none advanced `rotation.json`** — pass 83 recorded the
+same probe as positive, so each of the three SAW the loop and each died in the same place.
+📌 **The fix is ordering, not effort: the pointer write costs seconds, the research burns the
+whole budget. THIS PASS WROTE AND PUSHED THE POINTER FIRST.** A lost pointer does not cost a
+file, it costs the fleet **a whole industry-hour** — here, three of them.
+
+### 1. 🥇🥇🥇 The plane's shape in one number: the removal layer outweighs the compliance layer 59×
+
+Every row verified **2026-12-09** by `gh api -X GET search/repositories` (stars, forks, SPDX,
+`created_at`, `pushed_at` in one call); licences **byte-read** from `raw.githubusercontent.com`
+with `%{http_code}` as the guard.
+
+| Repo | Licence (measured) | ★ | Forks | Created | Role on this plane |
+|---|---|---|---|---|---|
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | MIT (1,089 B) | **30,029** | 3,323 | **2026-08-11** | "strips AI watermarks from content you own" |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | Apache-2.0 (11,946 B) | **6,679** | 619 | 2026-03-25 | removes **visible AND INVISIBLE** marks, image/video/audio |
+| [mertizci/noai-watermark](https://github.com/mertizci/noai-watermark) | MIT | 237 | — | — | "noai" marking/removal utility |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** (1,083 B + 11,335 B) | 465 | 209 | 2022-05-17 | the core C2PA SDK (Rust) |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT OR Apache-2.0** | 111 | 40 | 2023-09-28 | Python binding of c2pa-rs |
+| [contentauth/c2pa-js](https://github.com/contentauth/c2pa-js) | MIT (1,083 B) | 47 | 30 | 2025-07-11 | browser-side C2PA |
+
+**Removal: 36,945★. Writing: 623★. Ratio 59.3×.** And the largest of them,
+`watermarks-remover`, was **created 2026-08-11 — nine days after the EU AI Act's Article 50
+marking duty became applicable (2026-08-02)**. ⚠️ The dates are measured; the causal link is
+NOT — do not sell it as causation. ⇒ ***!!! **ANY PROVENANCE STRATEGY THAT ASSUMES THE MARK
+SURVIVES IN THE WILD IS BETTING AGAINST THE MOST POPULAR CODE ON THE PLANE. Design for
+mark loss, measure survival, and never promise a client "tamper-evident" when you mean
+"tamper-DETECTABLE-while-present".*** !!!***
+
+### 2. 🥇🥇🥇 The whole vocabulary layer is THREE repositories — one reader, one writer, one stripper — and all three are at 0★
+
+`trainedAlgorithmicMedia`, the exact IPTC value Google recommends for AI-generated images, returns
+**0 repositories**. 🟢 **Instrument proved in the same batch: invented negative control
+`zxqwfjhtrainedglorbmedia` → 0; positive control `c2pa manifest` → 81.** So the zero is
+**measured**, not a failed query.
+
+| Repo | Licence | ★ | Created | Side of the plane |
+|---|---|---|---|---|
+| [drlarzlalaa/py-aiprovenance](https://github.com/drlarzlalaa/py-aiprovenance) | MIT | 0 | 2026-09-26 | **READ** — reports C2PA + IPTC DigitalSourceType markers |
+| [a-und-b/ComfyUI_EU_AI_Label](https://github.com/a-und-b/ComfyUI_EU_AI_Label) | NOASSERTION | 0 | 2026-07-08 | **WRITE** — ComfyUI nodes for Art. 50 labelling, visible EU icon + XMP |
+| [srobadelic/scrubadub](https://github.com/srobadelic/scrubadub) | **NONE** | 0 | 2026-11-05 | **STRIP** — macOS droplet that strips C2PA/Content Credentials |
+
+⇒ **`DigitalSourceType` = 3 repositories total and they are exactly a reader, a writer and a
+stripper.** The 59× ratio at the macro scale reappears as **1-in-3 at the micro scale.** 🔵
+The writer is the only one that names the legal article in its own description — and it is the
+one with no clean licence.
+
+### 3. 🥇🥇 The one bridge between the standard and the policy language was last pushed in 2018
+
+[`nitmws/odrl-rightsml-builder-l0`](https://github.com/nitmws/odrl-rightsml-builder-l0) — MIT,
+**3★**, 0 forks — builds ODRL policies with the IPTC RightsML profile. It is the only
+permissively licensed code joining the two halves of this plane, and its last push is
+**2018-07-31: over eight years stale.** The standard's own repo,
+[`iptc/rightsml-dev`](https://github.com/iptc/rightsml-dev) (5★), carries **NO licence file**.
+⇒ **The vocabulary and the policy language both exist, both are standardised, and the connector
+between them is one unmaintained MIT repo.** That is the gap a studio can actually fill.
+
+### 4. 🟢 The one genuinely adoptable, actively maintained piece — and IPTC runs it themselves
+
+[`iptc/metawatch`](https://github.com/iptc/metawatch) — **MIT**, 0★, **created 2026-05-08,
+pushed 2026-12-07** — is "Version 2 of IPTC's Photo Metadata Crawler, inspecting popular news
+sites from around the world." ⇒ **The standards body ships, under MIT, the instrument that
+measures whether metadata actually survives publication.** It answers §1's question empirically
+instead of rhetorically, and it is two days fresh. 📌 **This is the pass's single best
+build-on-it candidate: point it at a client's own estate and the output is a baseline nobody
+currently has.** ⚠️ 0★ and 0 forks — code without a community, like LATAM's pieces in c28.
+
+### 5. ⚠️ Gaps and what is NOT citable from this section
+
+🔴 **I deployed and executed NOTHING.** Every repo fact is API/byte metadata; no tool was run,
+no mark was written, read or stripped. The 59× ratio measures **attention (stars)**, which is
+NOT installed base, revenue or efficacy — a removal tool is a consumer app and an SDK is a
+developer dependency, so the two star counts are **not like-for-like** and the ratio is an
+**upper bound on the asymmetry**, not a usage measurement. 🔴 I did not verify that
+`watermarks-remover` defeats C2PA specifically; its description says "AI watermarks" and I
+**did not test it**. Full citability list in `intel/market.md`, pass 84 addendum.
+
 ## 2026-12-09 — pass 83: the legal-deposit & web/broadcast-archiving plane (**the depositary institutions are the plane's open-source AI publishers, and the duty's own name finds 17 repositories against the artefact's 6,230**)
 
 **Censused in this KB *before* searching**, `grep -ric` across all 8 files: `legal deposit`

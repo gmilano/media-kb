@@ -12998,3 +12998,151 @@ caught a real error in this pass.
 7. **Record `created_at` next to `pushed_at`.** All four `legal-deposition` contaminants were
    **created in 2026** and are agentic: the pollution on this token is *growing*, so a census
    repeated next year is worse, not better.
+
+## Pattern 243 — Measure metadata survival before promising anything (pass 84, 2026-12-09)
+
+**Problem.** A client wants "content provenance". Nobody knows whether their own published
+assets currently retain any metadata at all, so every later claim is unfalsifiable.
+
+**Recipe — all permissive, nothing to build first.**
+1. Clone [`iptc/metawatch`](https://github.com/iptc/metawatch) (**MIT**, pushed 2026-12-07) —
+   IPTC's own Photo Metadata Crawler v2, built to inspect news sites for metadata retention.
+   Point it at the client's own domains instead of IPTC's news-site list.
+2. For each fetched asset, extract with [`apache/tika`](https://github.com/apache/tika)
+   (Apache-2.0) or [`drewnoakes/metadata-extractor`](https://github.com/drewnoakes/metadata-extractor)
+   (Apache-2.0) — both read IPTC, XMP and ICC; neither is copyleft.
+3. Report, per CDN/CMS path: % assets retaining **any** IPTC block, % retaining
+   `Copyright Notice`, % retaining the **`Data Mining`** property, % retaining
+   `Digital Source Type`.
+4. Diff **origin asset vs published asset** to locate exactly which pipeline stage strips
+   metadata. It is almost always a resize/re-encode step.
+
+**Why it is the right first step.** It is three MIT/Apache components, needs no rights
+negotiation and no production access beyond public URLs, and it produces the one number the
+client cannot currently state. 🟢 **If retention is ~0%, the honest recommendation is to fix the
+publishing pipeline BEFORE buying any provenance product — and that finding alone pays for the
+engagement.**
+
+## Pattern 244 — The permissive write path: declare in a C2PA manifest, not in XMP (pass 84, 2026-12-09)
+
+**Problem.** The client cannot ship GPL. But the only mature **writers** of IPTC/XMP are
+`exiftool` (GPL-3.0) and `exiv2` (GPL-2.0 + commercial); every permissive library measured on
+this plane is a **reader**.
+
+**Recipe.**
+1. Write the declaration as a **C2PA manifest** with
+   [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (**MIT OR Apache-2.0**) or
+   its binding [`contentauth/c2pa-python`](https://github.com/contentauth/c2pa-python)
+   (same dual grant).
+2. Carry the IPTC fields **inside** the manifest as the `stds.iptc.photo-metadata` assertion —
+   this is the documented bridge between the IPTC vocabulary and a signed manifest.
+3. Set `Digital Source Type` to the correct value for the asset
+   (`trainedAlgorithmicMedia` for generated media; `digitalCapture`, `negativeFilm`, `print`
+   remain valid for everything else), and set the **`Data Mining`** property to a URI from the
+   **PLUS Coalition** controlled vocabulary.
+4. Verify the result with [`drlarzlalaa/py-aiprovenance`](https://github.com/drlarzlalaa/py-aiprovenance)
+   (MIT), which reads back both C2PA and IPTC `DigitalSourceType` markers.
+5. If an XMP-only path is contractually required, run `exiftool` **as an out-of-process
+   subprocess** and document the GPL-3.0 boundary — do not link it.
+
+⚠️ **Open item before you promise this:** `c2pa-rs`'s current write/sign API surface is
+**unverified in this pass**, and one third-party Python wrapper documents itself as read-only.
+**Step 1 of this pattern is therefore an executable spike, not a given.**
+
+## Pattern 245 — Turn the rights declaration into a runtime decision (pass 84, 2026-12-09)
+
+**Problem.** A declaration that nothing enforces is documentation. The client needs ingest and
+publish to actually refuse non-compliant assets.
+
+**Recipe.**
+1. Express the licence/reservation as an **ODRL 2.2** policy (W3C Recommendation). For news
+   assets use the **IPTC RightsML** profile; [`nitmws/odrl-rightsml-builder-l0`](https://github.com/nitmws/odrl-rightsml-builder-l0)
+   (MIT) shows the shape — ⚠️ **but it was last pushed 2018-07-31, so read it as a reference,
+   not a dependency.**
+2. Compile the policy to **Rego** with [`SEAMWARE/odrl-pap`](https://github.com/SEAMWARE/odrl-pap)
+   (**Apache-2.0, canonical 11,357 B**) and evaluate it in **Open Policy Agent** at the publish
+   gate.
+3. Use [`odrl-force/ODRL-Evaluator`](https://github.com/odrl-force/ODRL-Evaluator) (MIT) to emit
+   **compliance reports** per asset — the artefact an auditor or regulator actually asks for.
+4. Deny-by-default on assets whose `Data Mining` property is absent: **IPTC and PLUS both hold
+   that absence of an opt-out is NOT an opt-in**, so a pipeline that treats missing as
+   permitted encodes the opposite of the standard's own position.
+
+🟢 **Fully permissive end-to-end (Apache-2.0 + MIT) and it sits BESIDE any DAM, including
+proprietary ones — no AGPL inheritance, no fork of PhotoPrism.**
+
+## Pattern 246 — One pipeline, three live regimes: China, Korea, EU (pass 84, 2026-12-09)
+
+**Problem.** A global media client ships one asset pipeline into jurisdictions whose marking
+duties differ in kind, and two of them are already enforced.
+
+**Recipe — implement the strictest, then subtract.**
+1. **China is the binding constraint** and must be built first: the CAC labelling Measures
+   (in force **2025-09-01**) plus mandatory standard **GB 45438-2025** require **BOTH** a
+   visible label **AND** an *implicit* label embedded in **file headers** (provider name/code,
+   content ID) — and **redistributing platforms must CHECK for the implicit marker**. Build the
+   embedded writer and the **reader/verifier**, because the platform duty is a read duty.
+2. **Korea** (AI Framework Act Art. 31 + Decree Art. 23, in force **2026-01-22**) accepts
+   machine-readable metadata or watermark, **but deepfake-grade realistic synthetic media needs a
+   user-perceptible label** — reuse the China visible overlay, narrow the exception for
+   artistic works.
+3. **EU** (AI Act **Art. 50**, applicable **2026-08-02**) prescribes **no single format**;
+   the Commission points at C2PA, IPTC and ISO 22144. The China-grade manifest already satisfies
+   it. Separately, GPAI duties under **Art. 53(1)(c)/(d)** apply to the *model provider*, not the
+   publisher — **do not conflate them in a client deck**.
+4. **North America**: no marking mandate. **California AB 2013** is a **training-data
+   disclosure** duty on developers — documentation, not labelling. Ship the same pipeline and
+   claim no compliance benefit you cannot name.
+5. **LATAM**: nothing in force. Brazil's **PL 2338/2023** is still in the Chamber of Deputies.
+   **Design for it, do not bill for it.**
+
+📌 **The asymmetry worth stating out loud to a client: the strictest technical requirement on
+earth for this plane is Chinese, and the one jurisdiction with no marking duty at all is the
+United States.**
+
+## Pattern 247 — The ten-minute licence-router audit (pass 84, 2026-12-09)
+
+**Problem.** `spdx_id` from the GitHub API says `NOASSERTION` for five structurally different
+reasons, and two of this plane's key repos have **no single licence at all**.
+
+**Recipe.** For every candidate dependency:
+1. `gh api -X GET search/repositories -f q='repo:owner/name ...'` — ORs many `repo:` qualifiers
+   into one call and returns stars, forks, SPDX, `created_at`, `pushed_at`, `archived`.
+   ⚠️ **One unresolvable `repo:` 422s the whole query — isolate per slug on failure.**
+2. Byte-read the licence from `raw.githubusercontent.com` with **`%{http_code}` as the guard**
+   (404 bodies are **not** empty), trying `LICENSE LICENSE.md LICENSE.txt license.txt LICENCE
+   COPYING COPYING.txt LICENSE-MIT LICENSE-APACHE` × `main master`.
+3. Classify against the fleet table: **Apache-2.0 canonical = 11,357 B / 1,581 w / 201 l,
+   `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`**; **MIT canonical ≈ 1,070 B ± 25**.
+   A file titled "MIT License" **under ~1,000 B is mutilated**; a file under ~600 B titled
+   "BSD" is **not a licence** — read all of it.
+4. **If the file routes by artefact (the W3C pattern), resolve PER DIRECTORY and record two
+   answers.** Vendoring a test suite and redistributing a spec are different legal acts.
+
+**Measured payoff this pass:** it caught a dual MIT-OR-Apache grant reported as `NOASSERTION`
+(the best available licence, downgraded), a 434-byte router that a vendor deck would have called
+"BSD", one repo with no licence file at all, and an AGPL-3.0 platform that a "fork the DAM"
+proposal would have walked into.
+
+## Pattern 248 — Test the mark against the counter-technology, before the client does (pass 84, 2026-12-09)
+
+**Problem.** The most-starred open source on this plane **removes** these marks: 36,945★ of
+removal tooling against 623★ of writing SDKs. A provenance promise that has not been tested
+against it is a promise about a lab, not the world.
+
+**Recipe.**
+1. Produce a sample set through the Pattern 244 writer.
+2. Run the ordinary publishing gauntlet: resize, re-encode, format conversion, screenshot,
+   platform upload/download round-trip. Measure survival after **each** stage with
+   `py-aiprovenance` (MIT) or Tika.
+3. Run the explicit adversaries: [`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover)
+   (MIT, 30,029★) and [`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks)
+   (Apache-2.0, 6,679★, claims **invisible** marks in image/video/audio).
+4. Report survival as a **matrix by stage and adversary**, and write the policy conclusion from
+   it: a C2PA manifest is **tamper-DETECTABLE while present**, not **tamper-PROOF**. Where
+   survival is low, the defensible control is a **server-side registry of hashes and
+   declarations** — the asset points at a record you control, instead of carrying the only copy.
+
+🔴 **This pattern is written as an unexecuted test plan. I ran none of it this pass: no mark was
+written, read or stripped, and I did NOT verify that either removal tool defeats C2PA
+specifically. Treat step 3 as the pass's cheapest and most load-bearing open item.**

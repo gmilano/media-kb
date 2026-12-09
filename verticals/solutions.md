@@ -4433,3 +4433,36 @@ must respond to a demand notice; a UK publisher may apply for an embargo under R
 it models permissions from the *library's* point of view. 🔵 **That is the plane's commercial
 opening, and it is stated as a measured absence, not a hunch: see `T120` (366× ratio) in
 `agents/top.md` and the four mechanisms in `intel/market.md`.**
+
+## Pass 84 (2026-12-09) — asset-level rights platforms: **real systems that already hold the metadata, and which of them you can legally build on**
+
+The question for this plane is not "which DAM is best" but **which running platform already
+parses IPTC/XMP, so that an opt-out or synthetic-content declaration can be enforced at the
+point of ingest and publication**. All verified **2026-12-09**; licences byte-read.
+
+| Platform | Repo | Licence (measured) | ★ | Forks | What it is | Build-on verdict |
+|---|---|---|---|---|---|---|
+| PhotoPrism | [photoprism/photoprism](https://github.com/photoprism/photoprism) | **AGPL-3.0** (33,824 B / 5,377 w / 646 l) | 40,528 | 2,349 | AI-powered photo library with full metadata indexing | 🔴 **AGPL — network copyleft. Fine for internal, hostile for a hosted client product** |
+| Aves | [deckerst/aves](https://github.com/deckerst/aves) | **BSD-3-Clause** | 5,640 | 273 | Android gallery **and metadata explorer** (Flutter) | 🟢 **Permissive; the best mobile-side metadata inspector measured** |
+| Apache Tika | [apache/tika](https://github.com/apache/tika) | **Apache-2.0** | 4,185 | 1,054 | Metadata/text extraction for 1,000+ formats | 🟢 **The ingest-side workhorse** |
+| Damselfly | [Webreaper/Damselfly](https://github.com/Webreaper/Damselfly) | GPL-3.0 | 1,803 | 94 | Server-based photo management + indexing | 🟡 Self-hosted only |
+| Openverse | [WordPress/openverse](https://github.com/WordPress/openverse) | **MIT** (1,066 B) | 1,017 | 400 | Search engine for **openly-licensed** media; monorepo | 🟢 **The reference model for licence-aware search at scale** |
+| MetaWatch v2 | [iptc/metawatch](https://github.com/iptc/metawatch) | **MIT** | 0 | 0 | **IPTC's own** crawler measuring photo-metadata survival on news sites | 🟢 **Adopt as-is for a client baseline** |
+| ODRL PAP | [SEAMWARE/odrl-pap](https://github.com/SEAMWARE/odrl-pap) | **Apache-2.0** | 16 | 6 | Compiles ODRL policy → **Rego for Open Policy Agent** | 🟢 **The enforcement point: policy becomes a runtime decision** |
+
+### The one platform-level insight
+
+⇒ ***!!! **THE MOST CAPABLE PLATFORM ON THIS PLANE (PhotoPrism, 40,528★) IS **AGPL-3.0**, AND
+THE PERMISSIVE ONES ARE EITHER MOBILE CLIENTS (Aves), LIBRARIES (Tika) OR SEARCH FRONT-ENDS
+(Openverse). THERE IS NO PERMISSIVELY LICENSED SERVER-SIDE DAM ON THIS LIST.*** !!!*** 📌
+**Consequence for a studio: do not propose "fork a DAM". Propose a POLICY LAYER —
+`odrl-pap` + Open Policy Agent for the decision, Tika for ingest parsing, `c2pa-rs` for the
+signed declaration — that sits BESIDE whatever DAM the client already runs (including the
+proprietary ones). That composition is fully permissive and does not inherit AGPL.**
+
+⚠️ Previously covered in this KB and deliberately not repeated here: ResourceSpace, Pimcore,
+Nuxeo, Phraseanet (see earlier passes; `ResourceSpace` scores **51** in this KB's own census).
+⚠️ **The 2026 vendor landscape for ERP/CRM-style suites did NOT yield any MIT/Apache platform
+combining DAM with business suites** — searched and not found; Apache OFBiz (Apache-2.0) is ERP
+with no media-metadata layer, and AtroDAM/Phraseanet are GPL. **Stated as a measured negative
+rather than left silent.**

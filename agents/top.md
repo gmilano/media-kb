@@ -7801,3 +7801,53 @@ it", and five passes across three industries now agree. The badge carries no sig
    *after* capture. The deposit obligation — what is owed, to whom, by when — has **zero
    permissive implementations**; see `T124` in `repos/trending.md` and the four regional
    mechanisms in `intel/market.md`.
+
+## Pass 84 (2026-12-09) — the asset-level rights-expression plane: **the agent tier is three repositories at 0★ (a reader, a writer and a stripper), while the mark-REMOVAL tier holds 36,945★**
+
+The plane: how a media organisation declares, *inside the asset itself*, (a) "this may not be
+used for AI training", (b) "this was AI-generated", and (c) "here is the licence". The
+site-level layer (`robots.txt`, RSL, `pay-per-crawl`) is already covered in this KB; everything
+below is the **embedded** layer. All rows verified **2026-12-09** via
+`gh api -X GET search/repositories`; licences **byte-read** from `raw.githubusercontent.com`.
+
+### The AI/agent tier for this plane — complete, not a sample
+
+| Agent / tool | Repo | Licence (measured) | ★ | Created | What it does |
+|---|---|---|---|---|---|
+| py-aiprovenance | [drlarzlalaa/py-aiprovenance](https://github.com/drlarzlalaa/py-aiprovenance) | MIT | 0 | 2026-09-26 | **READS** C2PA + IPTC `DigitalSourceType` markers and AI-disclosure signals from images |
+| ComfyUI EU AI Label | [a-und-b/ComfyUI_EU_AI_Label](https://github.com/a-und-b/ComfyUI_EU_AI_Label) | NOASSERTION | 0 | 2026-07-08 | **WRITES** Art. 50 labels at generation time: visible EU icon overlay + XMP (IPTC) metadata |
+| Amnesia (scrubadub) | [srobadelic/scrubadub](https://github.com/srobadelic/scrubadub) | **NONE** | 0 | 2026-11-05 | **STRIPS** C2PA / Content Credentials provenance metadata (macOS droplet) |
+| ODRL Evaluator | [odrl-force/ODRL-Evaluator](https://github.com/odrl-force/ODRL-Evaluator) | MIT (1,067 B) | 24 | 2024-12-03 | Evaluates ODRL policies and emits **compliance reports** — the closest thing to a decision agent here |
+| ODRL PAP | [SEAMWARE/odrl-pap](https://github.com/SEAMWARE/odrl-pap) | Apache-2.0 (11,357 B, canonical) | 16 | 2024-03-20 | Policy Administration Point: compiles ODRL → **Rego for Open Policy Agent** |
+| RightsML builder | [nitmws/odrl-rightsml-builder-l0](https://github.com/nitmws/odrl-rightsml-builder-l0) | MIT | 3 | 2017-10-15 | Builds ODRL policies against the **IPTC RightsML** profile — ⚠️ last push **2018-07-31** |
+| MetaWatch v2 | [iptc/metawatch](https://github.com/iptc/metawatch) | MIT | 0 | **2026-05-08** | **IPTC's own** Photo Metadata Crawler: inspects news sites worldwide for metadata survival |
+| ODRL builder | [IPK-BIT/odrl-builder](https://github.com/IPK-BIT/odrl-builder) | MIT | 13 | — | Visual ODRL policy builder — ⚠️ last push 2024-12-20 |
+
+**Eight repositories, and that is the whole tier.** Their stars sum to **56**. 🔴 **The three
+repositories that touch the actual IPTC AI vocabulary sum to ZERO stars and ZERO forks between
+them.** For contrast, in the same census the **removal** tier holds **36,945★**
+(`watermarks-remover` 30,029 + `remove-ai-watermarks` 6,679 + `noai-watermark` 237) and the
+C2PA SDK tier holds **623★**.
+
+### What this means for a studio engagement
+
+1. 🟢 **There is no incumbent to displace.** On an obligation that is *already in force* in
+   China (2025-09-01), Korea (2026-01-22) and the EU (Art. 50 applicable 2026-08-02), the
+   entire open application layer is eight repos and 56 stars. **This is the emptiest
+   application tier this KB has measured against a live, penalty-backed duty.**
+2. ⚠️ **The permissive WRITE path is the bottleneck, not the read path.** Tika, metadata-extractor
+   and exif-py are Apache/BSD but **read-only**; the writers (`exiftool` GPL-3.0, `exiv2`
+   GPL-2.0+commercial) are copyleft. The permissive write route is a **C2PA manifest** via
+   `c2pa-rs` (MIT OR Apache-2.0) carrying the `stds.iptc.photo-metadata` assertion.
+3. 🔴 **Do not sell durability.** The most-starred open source on this plane removes these
+   marks, and metadata is routinely stripped by re-encoding, screenshotting and platform
+   pipelines. Sell **declaration + measurement + audit trail**, which is defensible, rather
+   than **persistence**, which is not.
+4. 🟢 **Start with measurement, because it is MIT and it already exists.** `iptc/metawatch`
+   pointed at a client's own published estate yields a metadata-survival baseline that, as far
+   as this census can tell, no one currently has.
+
+🔴 **NOT CITABLE from this section:** I executed none of these tools. Stars are **attention, not
+installed base**, and consumer-app stars are not comparable with developer-SDK stars, so 59× is
+an **upper bound on the asymmetry**. `a-und-b/ComfyUI_EU_AI_Label`'s compliance claim is its
+**own description**, unverified against Art. 50. See the pass 84 addendum in `intel/market.md`.

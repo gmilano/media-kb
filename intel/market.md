@@ -2765,6 +2765,43 @@ pipeline in this KB.** See `T123`.
 
 ⚠️ **Canada was NOT CONSULTED on this plane** (Library and Archives Canada's online-publication
 deposit) — `G83-6`. **Mexico is counted under LATAM in this KB.**
+
+#### North America — asset-level rights expression (pass 84, 2026-12-09) — ★★★ THE ONLY REGION MEASURED WITH **NO MARKING MANDATE AT ALL**, AND IT REGULATES THIS PLANE BY LITIGATION INSTEAD OF BY STANDARD
+
+**The duty.** 🔴 **There is no US federal obligation to mark AI-generated media and no federal
+TDM-reservation regime.** The closest instrument is **California AB 2013**, which requires
+developers to disclose whether training datasets include copyrighted material and whether it was
+licensed — a **documentation duty, not a copyright licence and not a labelling rule**. As of
+**2026-11-25** the consolidated federal litigation remains unresolved on the central fair-use
+questions.
+
+**What moved in 2026.**
+- **Thomson Reuters v. Ross**: the **Third Circuit held on 2026-09-29** that copying **2,243
+  Westlaw headnotes** to train a **non-generative** legal search tool was **not fair use** — the
+  leading appellate test on this plane.
+- The **DOJ filed its first-ever statement of interest** on AI training and fair use, **backing
+  OpenAI** in the consolidated New York Times litigation.
+- The **White House framework advises Congress to refrain from immediate legislative action** on
+  fair use — an explicit wait-and-see posture.
+- **Elsevier and four other publishers sued Meta (May 2026)** over alleged use of pirated books
+  and journal articles; **YouTube creators filed a class action against Apple (April 2026)**.
+- Purely AI-generated material remains **uncopyrightable** for want of human authorship.
+
+**Market weight.** ResearchAndMarkets puts **North America at >38% of 2025 digital-provenance
+revenue** — the largest regional share — which is the paradox of this region: **the biggest
+market for provenance tooling and the weakest legal requirement to use it.**
+
+**Opportunity.** 🟢 **Sell provenance here as LITIGATION-DEFENSIBILITY AND PROCUREMENT
+READINESS, not as compliance.** The buyer is General Counsel preparing to answer "where did this
+asset come from and what were we permitted to do with it", and the deliverable is the audit trail
+of Pattern 245 plus the survival matrix of Pattern 248. ⚠️ **Do not sell AB 2013 as a labelling
+obligation — it is a disclosure duty on developers, and a client who hears otherwise will later
+discover the mismatch.**
+
+🔴 **Secondary sourcing: every legal statement above comes from law-firm notes, practice guides
+and trade commentary. `copyright.gov` and the court records were NOT opened — DNS-blocked in this
+environment (see pass 84 `T106`).**
+
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5875,6 +5912,43 @@ all-on-premises deposit-and-retrieval stack is buildable from permissive parts.*
    writing.**
 4. **Belgium 2026 is the only dated NEW scope in the region** — EPUB, PDF, the Belgian web and
    **social networks**. Social-network deposit has no open implementation anywhere.
+
+#### EMEA — asset-level rights expression (pass 84, 2026-12-09) — ★★★ THE ONLY REGION WHOSE DUTY IS BINDING AND **FORMAT-AGNOSTIC** AT THE SAME TIME, WHICH IS EXACTLY WHY A GERMAN COURT HAD TO DECIDE WHAT "MACHINE-READABLE" MEANS
+
+**The duty, in two independent layers that are routinely conflated.**
+1. **On the publisher/rightsholder:** DSM **Article 4(3)** permits commercial text and data
+   mining **unless** rights are expressly reserved "in an appropriate manner" — and for content
+   made publicly available online that means **by machine-readable means**. **No single format
+   is prescribed**; robots.txt, TDMRep, ai.txt and C2PA are all cited as candidates.
+2. **On the model provider:** AI Act **Art. 53(1)(c)** requires a copyright policy with a
+   mechanism **identifying and respecting** those reservations, and **Art. 53(1)(d)** a
+   sufficiently detailed **training-content summary** — applicable to models placed on the market
+   from **2025-08-02**, with the GPAI Code of Practice as the voluntary demonstration route.
+3. **On anyone generating synthetic content:** AI Act **Art. 50** marking, **applicable
+   2026-08-02** — i.e. **already live**. The Commission encourages **C2PA, IPTC and ISO 22144**.
+
+**The 2026 development that actually bites.** A **Hamburg appellate ruling (December 2025)** held
+that **natural-language reservations are not machine-readable and are therefore void.** ⇒
+***!!! **A RIGHTS RESERVATION WRITTEN IN PROSE IN A WEBSITE'S TERMS AND CONDITIONS IS, ON THIS
+READING, WORTH NOTHING — AND THAT IS HOW MOST EUROPEAN PUBLISHERS STILL EXPRESS IT.*** !!!***
+🔴 **This ruling appears only in blog and commentary sources here; the judgment itself was NOT
+opened. Verify before relying on it — but it is the single most engagement-relevant item on the
+plane.** The Commission has also launched a **call for evidence on the operation of the DSM
+Directive**, examining whether the TDM opt-out works for generative AI, and the European
+Parliament passed a **resolution (April 2026)** calling for mandatory rules requiring rights or
+compensation for training data.
+
+**The standards layer is European-led but not media-led.** ODRL 2.2 is a **W3C Recommendation**
+and a **new W3C Working Group is forming for ODRL 3.0**; the mature ODRL tooling, however, was
+built for **European industrial data spaces** (IDS, Catena-X), not publishing.
+
+**Opportunity.** 🟢 **The highest-value, lowest-effort EMEA engagement on this plane is the
+reservation-format migration: convert a publisher's prose T&C reservation into a machine-readable
+one at BOTH levels — site (TDMRep/robots.txt) and asset (IPTC `Data Mining` property via Pattern
+244) — then prove coverage with Pattern 243.** 🟢 Second: **Art. 50 labelling for broadcasters
+and publishers using generative tools, which is in force now** and for which the only open
+implementation found is a **0★ ComfyUI node**.
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -8883,6 +8957,57 @@ single-source, treat as directional.
 4. ⚠️ **Scope the jurisdiction before the technology here.** With no APAC institutional code
    and Korea/India/China unmeasured, the discovery phase in this region is real work and
    should be priced, not absorbed.
+
+#### APAC — asset-level rights expression (pass 84, 2026-12-09) — ★★★ CHINA IS THE ONLY JURISDICTION ON EARTH THAT WRITES THE **METADATA FIELD LIST** INTO A MANDATORY NATIONAL STANDARD, AND JAPAN IS THE ONLY ONE WITH **NO OPT-OUT MECHANISM AT ALL**
+
+**China — the hardest technical regime measured on this plane, anywhere.**
+- CAC **Measures for Labeling AI-Generated Synthetic Content**, released **2025-03-14**,
+  **in force 2025-09-01**, alongside **mandatory national standard GB 45438-2025**, which
+  **specifies the metadata fields and watermark formats**.
+- **Dual duty:** an **explicit, user-visible label** AND an **implicit metadata label embedded in
+  file headers**, carrying production/provenance attributes such as **provider name or code and
+  content ID**.
+- **Platform duty is a READ duty:** platforms that redistribute content **must check for implicit
+  markers**, and where synthetic-origin metadata is present must add visible prompts.
+- **Enforcement is real:** labelling enforcement reported since **November 2025**, and on
+  **2026-09-15** the CAC published cases including a **generative-AI mini-program ordered offline
+  for missing both explicit and implicit labels**; sanctions have included summonses,
+  rectification orders, warnings and discipline of responsible personnel. Penalties cited up to
+  **RMB 15 million or 5% of annual turnover**.
+
+**Korea — second hardest, and in force this year.** AI Framework Act **Article 31** plus
+Enforcement Decree **Article 23** (Decree 36506): labelling **in force 2026-01-22**. A
+machine-readable **metadata or watermark** route is accepted, **but realistic synthetic audio,
+image or video requires a user-perceptible label**, with a narrow artistic/creative exception.
+MSIT has promised **at least a one-year grace period** and **KRW 30 million fines are suspended**
+for at least a year. Industry is already complying: **Kakao's Kanana** outputs carry a visible
+watermark; **Samsung and SK Telecom** apply perceptible watermarks to AI images. ⚠️ One law-firm
+reading holds that **embedded provenance metadata alone does NOT satisfy the rule** — a
+human-facing notice is also required. **Interpretations differ; check the official text.**
+
+**Japan — the permissive outlier, and the one that breaks the "opt-out" mental model.**
+**Article 30-4** of the Copyright Act permits use of works for information analysis, including
+**commercial** use, **with no opt-out mechanism** — so an IPTC `Data Mining` reservation has **no
+statutory effect** there. Limits are purpose-based: the exception fails where the use involves
+**"enjoyment"** of the expression, and the Agency for Cultural Affairs' **"General Understanding"
+(March 2024)** warns the proviso can still apply where training "picks off" a specific work.
+**RAG and summarisation are not automatically covered.** A **November 2026 Cabinet Office code**
+is reported to apply to **domestic and overseas** operators providing AI systems in Japan.
+⚠️ The proviso has reportedly **not yet been tested against an AI company in a decided case**.
+
+**Opportunity.** 🟢 **China is the reference implementation: build the strictest pipeline (Pattern
+246) for the Chinese duty and the EU and Korean duties fall out as subsets.** 🟢 **The
+read/verify side is the underserved half** — the Chinese platform duty is to *detect* implicit
+markers, and the entire open detection layer is one 0★ MIT repo (`py-aiprovenance`). 🔴 **For
+Japan, advise the opposite of EMEA: an asset-level reservation is not a legal control there, so
+the control must be contractual or access-based.**
+
+🔴 **Secondary sourcing throughout: `cac.gov.cn`, `law.go.kr`, `bunka.go.jp` and GB 45438-2025
+were NOT opened (DNS-blocked, pass 84 `T106`). The RMB/KRW penalty figures and the 2026-09-15
+enforcement cases come from compliance trackers, not primary publications.** ⚠️ **One low-quality
+source dated the Chinese measures to 2026-09-01 instead of 2025-09-01; the majority and the
+mandatory-standard number support 2025-09-01.**
+
 ### LATAM
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in LATAM
@@ -11992,6 +12117,52 @@ of them identically.**
    Nacional directly.** My source is BN guidance read in a search summary, not the statute
    (`G83-1`), and **no primary LATAM legal text was opened in this environment** — the DNS
    frontier of `healthcare` T95 is unchanged.
+
+#### LATAM — asset-level rights expression (pass 84, 2026-12-09) — ★★★ NOTHING IS IN FORCE ANYWHERE IN THE REGION, AND THE ONE COUNTRY WITH AN EXPRESS TDM EXCEPTION IS **ECUADOR**, NOT ANY OF THE FOUR LARGE MARKETS
+
+**Brazil — the region's centre of gravity, and still not law.** **PL 2338/2023** was approved by
+the **Senate in December 2024** and sits in the **Chamber of Deputies awaiting the rapporteur's
+report** in a special committee. Its **Article 65** would require **remuneration of rightsholders**
+whose content is used to mine, train or develop AI systems, limited to rightsholders **domiciled
+in Brazil or in reciprocating countries**. 🔴 **A March 2026 rapporteur's report proposed moving
+copyright OUT of the framework entirely, into separate legislation** — so the provision most
+relevant to this plane may not survive the bill carrying it. One estimate of a realistic in-force
+date is **2027–2029**.
+- **The courts moved first:** on **2026-11-03** a **São Paulo court granted a preliminary
+  injunction preventing Meta from collecting and using content from Brazilian news
+  organisations.** ⇒ **As in North America, the operative constraint in Brazil today is
+  litigation, not statute.**
+
+**The rest of the region, stated precisely rather than left silent.**
+- **Mexico:** **no AI-specific law.** The **Supreme Court has held AI-generated material is not
+  copyrightable** (human authorship). Most local authors consider unauthorised training use to be
+  infringement, but **no court has ruled on it**. Early-2026 amendments to the copyright, labour
+  and film laws were **pending publication in the DOF** — ⚠️ **I could not confirm whether they
+  have since been published.**
+- **Colombia:** **Bill 043 of 2025** would require consent for certain uses of works, voices and
+  likenesses and promote licensing models. **Laws 2502 of 2025 and 2573 of 2026** address
+  impersonation and deepfakes **but set no remuneration for training use**. No definitive judicial
+  test yet for output infringement.
+- **Chile:** 🔴 **SOURCES CONFLICT AND I DID NOT RESOLVE IT.** One reports Chile **rejected** a
+  proposed TDM exception in **May 2026**; another reports a reform **introducing** a TDM exception
+  still under discussion. **Do not state a Chilean position to a client on this evidence.**
+- **Ecuador:** per a Chambers survey, the **only express TDM exception in the region**.
+- **Regional:** a UNESCO-linked mapping concludes that **no country in the region has a copyright
+  exception adequately covering modern TDM/ML research methods**, and no major Latin American
+  jurisdiction provides a **comprehensive TDM exception for AI training**.
+
+**Opportunity.** 🟢 **The absence of statute is the sales argument, not an obstacle: a Brazilian or
+Mexican media group cannot rely on a machine-readable reservation having legal effect at home, so
+its leverage is CONTRACTUAL AND TECHNICAL** — declare at the asset level (Pattern 244) to preserve
+the position in the EU and in reciprocity-dependent regimes, and enforce by access control
+(Pattern 245) at home. 🟢 **The reciprocity clause in Brazil's Art. 65 makes a machine-readable
+estate a precondition for any future claim, so the work has option value even before the bill
+lands.** 🔴 **Do not bill for Brazilian compliance: there is nothing to comply with yet.**
+
+🔴 **Secondary sourcing: `planalto.gov.br`, `dof.gob.mx` and the São Paulo court record were NOT
+opened (DNS-blocked, pass 84 `T106`).** ⚠️ **MEASURED GAPS: Argentina and Peru were NOT
+consulted at all this pass. Chile is contradictory. Mexico's DOF status is unresolved.**
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -17060,3 +17231,92 @@ the ones to put in a proposal.**
 4. **The org census**: 797 public repositories across nine institutions, `kb-dk` at **310**.
 5. **Existence**: 37 slugs resolved under `git ls-remote ... HEAD`; `ukwa/ukwa-services`
    returned **0 refs**, matching the negative control, while the positive control resolved.
+
+## Market size — pass 84 addendum (2026-12-09): asset-level rights expression is **not sized anywhere**, and the six reachable proxies sit **4.67× apart**
+
+No source sizes "asset-level rights expression" or "machine-readable rights metadata". The
+reachable proxies all size **provenance/authenticity**, which is a strict superset (it includes AI
+detection, watermarking services and verification consulting). Six firms, **same year, 2026**:
+
+| Source | Scope as the firm defines it | 2026 figure (USD) | Forward |
+|---|---|---|---|
+| Coherent Market Insights | AI content provenance **verification** | **0.90 B** | 31.4% CAGR to 2033 |
+| Fact.MR | provenance & synthetic-media verification **services only** | **0.9 B** | 24.0 B by 2036 |
+| Mordor Intelligence | AI content provenance **software** | **1.31 B** | 4.67 B by 2031 (~29%) |
+| Business Research Company | **C2PA** content-provenance solutions | **2.06 B** | 25.9% CAGR |
+| Fortune Business Insights | content **authenticity** | **2.96 B** | 14.86 B by 2034 (22.3%) |
+| ResearchAndMarkets | **digital provenance** | **4.2 B** | 16.9 B by 2033 (21.9%) |
+
+⇒ **Min-to-max dispersion = 4.67× (0.90 → 4.2 B USD) in the same calendar year.** 📌 **This KB's
+own dispersion measurements now read: pass 83 **7.3×** (narrow proxy), **this pass 4.67×**,
+healthcare c28 **2.75×**, c21 **3.77×**, c20 **2.66×**. **FIVE MEASUREMENTS, NEVER BELOW 2.6×.
+THE RULE IS NOW EMPIRICAL, NOT CAUTIONARY: USE THE DIRECTION, NEVER THE POINT, AND NEVER QUOTE A
+SINGLE FIRM'S NUMBER TO A CLIENT.** The directional agreement is the usable signal: **every one
+of the six forecasts 20–31% CAGR**, and Fortune puts **cryptographic provenance as the
+fastest-growing segment at 26.7%**. 🟢 **Structural datum worth more than any total:
+ResearchAndMarkets puts North America at >38% of 2025 revenue — the region with no marking
+mandate is the largest market, which is the commercial shape of this whole plane.**
+🔴 **All six are vendor market-research summaries read second-hand; none was purchased or opened.**
+
+## Citability & gaps — pass 84 addendum (2026-12-09): asset-level rights expression
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment
+1. **Every licence statistic**: bytes/words/lines plus `md5raw` (= `md5sum` of raw bytes) and
+   `sha256ns` (= `tr -d '[:space:]' | sha256sum | cut -c1-12`) for 15 licence files, read from
+   `raw.githubusercontent.com` with `%{http_code}` as the guard.
+2. **The Apache-2.0 anchor reproduction**: `SEAMWARE/odrl-pap` = 11,357 B / 1,581 w / 201 l,
+   `md5raw 86d3f3a95c32`, `sha256ns ddacef491153` — an exact match on all five statistics to
+   healthcare `T91`.
+3. **The per-artefact router**: the full 434 bytes of `w3c-cg/tdm-reservation-protocol/LICENSE.md`
+   were read and are quoted; `w3c/odrl` measured at 436 B / 37 w / 8 l.
+4. **The GitHub census**: `trainedAlgorithmicMedia` **0** · `DigitalSourceType` **3** ·
+   `rightsml` **3** · `tdmrep` **17** · `tdm-reservation` **8** · `odrl` **243** · `c2pa` **1,456**
+   · `iptc metadata` **378** · `org:iptc` **21** — with an **invented negative control at 0** and
+   a **positive control (`c2pa manifest`) at 81** in the same batch.
+5. **Stars/forks/licence/created/pushed for 27 repositories**, each returned by
+   `gh api search/repositories` on 2026-12-09.
+6. **The star arithmetic**: removal 36,945★ vs C2PA SDKs 623★ vs the IPTC-vocabulary trio 0★.
+7. **That `eur-lex.europa.eu` does not resolve from this container**, with GitHub/raw/API as
+   positive controls.
+8. **That across 21 IPTC repositories none is the Photo Metadata Standard itself.**
+
+### 🔴 NOT CITABLE — do not inherit any of the following as established fact
+- **`G84-1` NO PRIMARY LEGAL TEXT WAS READ, AND THE CAUSE IS MEASURED (`T106`), NOT ASSERTED.**
+  All of it is secondary: AI Act Arts. 50 and 53(1)(c)/(d) and the 2026-08-02 applicability date;
+  DSM Art. 4(3); the **Hamburg appellate ruling (Dec 2025)** on natural-language reservations;
+  CAC Measures and **GB 45438-2025**; Korea's AI Framework Act Art. 31 / Decree Art. 23; Japan's
+  Art. 30-4 and the Agency for Cultural Affairs "General Understanding"; California AB 2013;
+  **Thomson Reuters v. Ross (3rd Cir., 2026-09-29)**; Brazil PL 2338/2023 Art. 65; the São Paulo
+  injunction of 2026-11-03; Colombia Bill 043/2025 and Laws 2502/2025 & 2573/2026; Mexico's
+  Supreme Court holding; Ecuador's TDM exception.
+- **`G84-2` I EXECUTED NOTHING.** No tool was installed or run; no mark was written, read or
+  stripped. **Pattern 248 is an unexecuted test plan and Pattern 244 step 1 is a spike, not a
+  given** — `c2pa-rs`'s current write/sign API surface is **unverified**, and the one wrapper seen
+  documents itself as read-only.
+- **`G84-3` THE 59× RATIO IS AN UPPER BOUND, NOT A USAGE MEASUREMENT.** Stars are attention;
+  a consumer removal app and a developer SDK do not draw stars from the same population. **I also
+  did NOT verify that either removal tool defeats C2PA specifically** — their descriptions say
+  "AI watermarks".
+- **`G84-4` THE `watermarks-remover` DATE COINCIDENCE IS A CORRELATION.** Created 2026-08-11,
+  nine days after Art. 50 applicability. **Both dates are measured; no causal claim is supported.**
+- **`G84-5` CC SIGNALS STATUS IS UNRESOLVED AND THE SOURCES CONFLICT.** The newest source says
+  Creative Commons **abandoned** it in April 2026; an earlier one calls it a prototype. **Not
+  verified against CC's own announcements. Do not tell a client it is alive OR dead.**
+- **`G84-6` CHILE IS CONTRADICTORY** (TDM exception rejected May 2026 vs. reform under discussion)
+  and **MEXICO'S early-2026 amendments may or may not be published in the DOF** — unresolved.
+  **ARGENTINA and PERU were NOT consulted at all.**
+- **`G84-7` KOREA'S METADATA-ONLY QUESTION IS CONTESTED**: one law-firm reading holds embedded
+  provenance metadata alone does not satisfy Art. 31. **Interpretations differ.**
+- **`G84-8` INDIA, AUSTRALIA, TAIWAN AND SINGAPORE WERE NOT CONSULTED** on this plane.
+  **SUB-SAHARAN AFRICA NOT MEASURED — now the seventh consecutive fleet pass with that gap.**
+  **The Middle East was not measured either.**
+- **`G84-9` NO ADOPTION DATA FOR THE IPTC `Data Mining` PROPERTY.** Third-party guides state that
+  **no AI company has publicly committed to reading it** and that IPTC's own materials call TDMRep
+  "not yet widely implemented" — **both second-hand**. `iptc/metawatch` is the instrument that
+  could settle it empirically and **I did not run it**.
+- **`G84-10` THE W3C ODRL LANDSCAPE PAGE IS ~450 DAYS STALE**, so any implementation list derived
+  from it (FORCE Evaluator, ODRL Engine, odrl-manager, ODRE) is stale by construction. **I
+  verified `ODRL-Evaluator` and `odrl-pap` directly; I did NOT locate the ODRE Python/Java
+  framework on GitHub at all** — searched, not found.
+- **`G84-11` ALL SIX MARKET FIGURES** are vendor summaries read second-hand; **none sizes this
+  plane.**

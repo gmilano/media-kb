@@ -9,6 +9,69 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 88: the product-category ad-eligibility plane — **eleven measured zeros, and the duty's own acronym turns out to belong to Ansys: `HFSS` returns 964 repositories and every one of the top eight is an electromagnetic-field simulator**
+
+**What is new this week on this plane.** Ten of the sixteen jurisdiction-or-policy ad-compliance checkers on
+GitHub were **created in 2026**, and the entire tier's star ceiling is **1★**:
+
+| Repo | ★ | Licence | created_at | pushed_at | Note |
+|---|---|---|---|---|---|
+| [Reyanda/uknpm](https://github.com/Reyanda/uknpm) | 0 | **NOASSERTION** | **2026-10-14** | 2026-10-14 | The **only** implementation of the UK Nutrient Profile Model on GitHub. Eight weeks old. Its LICENSE is 64 bytes and contains no licence (`T172`). |
+| [NPM-N/NPM-N-Calculator](https://github.com/NPM-N/NPM-N-Calculator) | 0 | NONE | **2026-09-19** | 2026-09-30 | Nigeria's national NPM. Second of two. |
+| [mahmoudabdelnaby1/ai-ad-visual-brand-safety-guard](https://github.com/mahmoudabdelnaby1/ai-ad-visual-brand-safety-guard) | 0 | **MIT** | **2026-10-31** | 2026-10-31 | Six weeks old. MENA/GCC visual rubric for AI-generated ad creative. |
+| [gbesse/jev-brandsafety](https://github.com/gbesse/jev-brandsafety) | 0 | **MIT** | **2026-09-21** | 2026-10-22 | Page-context scoring against advertiser policy; IAB Content Taxonomy 3.1. |
+| [garam918/AI_AdChecker](https://github.com/garam918/AI_AdChecker) | **1** | NONE | **2026-09-06** | 2026-09-20 | Korean ad-compliance pre-screening. **The most-starred jurisdiction-specific checker in existence is at one star.** |
+| [chrisjvargo/brand-safety-lab](https://github.com/chrisjvargo/brand-safety-lab) | 0 | NONE | **2026-10-12** | 2026-10-13 | Coursework. Tags GARM categories — GARM was discontinued 2024-08-08. |
+| [BhavinM/brand-sentinel](https://github.com/BhavinM/brand-sentinel) | 0 | **PolyForm Noncommercial 1.0.0** | **2026-09-23** | 2026-09-23 | 🔴 Reads as open source in roundups. It is not. |
+| [IABTechLab/iab-mapper](https://github.com/IABTechLab/iab-mapper) | 23 | **BSD-2-Clause** | 2025-09-09 | **2026-11-02** | Taxonomy 2.x→3.0 mapper. Copyright line names **Mixpeek**, a vendor. |
+| [prebid/Prebid.js](https://github.com/prebid/Prebid.js) | 1,624 | Apache-2.0 | 2015-07-19 | **2026-12-09** | Pushed today. The place the rule would actually be enforced. |
+| [openfoodfacts/rate-my-recipe](https://github.com/openfoodfacts/rate-my-recipe) | 12 | NONE | 2023-03-12 | **2026-12-06** | Active, unlicensed. |
+
+🔵 **Supply before community, a fourth time** (after healthcare `c28`, this KB's `c27` and pass 87): seven
+repositories created in the last 90 days, **0★ between six of them**. Read `created_at`.
+
+### 🥇 `T171` — PASS 87's EXPLANATION OF ITS OWN CONTAMINATION WAS WRONG, AND THE REAL CAUSE HAS A ONE-WORD FIX
+
+Pass 87 reported `TV findability` → 1,473 and wrote: *"TV matches everything, GitHub ORs the terms."*
+**GitHub does not OR the terms.** Measured today:
+
+| Query | total_count | What it proves |
+|---|---|---|
+| `TV` | 267,563 | |
+| `findability` | **488,796** | A rare word returns half a million repositories |
+| `TV findability` | 1,473 | **1,473 < 488,796 ⇒ INTERSECTION, not union.** Pass 87's cause is falsified |
+| `"TV findability"` (quoted) | **8** | **184× smaller than unquoted** |
+| `"findability"` (quoted, single term) | **488,796** | Quoting a SINGLE term changes nothing |
+| `zqxwvfindability` | **0** | 🟢 negative control — there is no floor |
+| `serendipity` | 1,646 | 🟢 positive control — a rare word with no common root is NOT inflated |
+| `discoverability` | 143,057 | the same defect, independently |
+
+**The real cause is visible in the results.** `findability`'s top hits are `sharkdp/fd` ("alternative to
+`find`"), `aquasecurity/trivy` ("**Find** vulnerabilities"), `gitleaks` ("**Find** secrets"). GitHub's repo
+search **stems a long derived word down to its root** — `findability` is answered as `find`,
+`discoverability` as `discover` — and a quoted single term does not stop it. `serendipity` has no common
+root, so it is not inflated; `zqxwvfindability` has none either, so it returns a true zero.
+
+📌 **`T171`: QUOTE EVERY MULTI-WORD PHRASE.** `"TV findability"` = 8 is the honest number; `TV findability`
+= 1,473 is an artefact of stemming on one of the two terms. For a single derived term there is no fix —
+substitute a word with no shorter root (`television findability` → 95) and say so.
+
+⇒ **Consequence for this pass, stated before the zeros are quoted anywhere else:** every zero this pass
+publishes was run **both** quoted and unquoted. `"HFSS advertising"` = 0 and `HFSS advertising` = 0. Eleven
+zeros, robust under both forms.
+
+### 🥇🥇 The contamination is NOT generic English this time — the acronym is OWNED
+
+`HFSS` names the UK's less-healthy-food advertising duty. On GitHub it names **Ansys HFSS, the high-frequency
+structure simulator**: 964 repositories, top eight all electromagnetics — `qiskit-metal` 444★ Apache-2.0,
+`pyEPR` 214★, `yuip/hfss-api` 123★ GPL-2.0, `hycohanz` 110★ BSD-2-Clause, plus an `ansys-aedt-mcp` server
+(69★) from 2026-05.
+
+This is a **different failure from pass 39's** ("generic English is worthless"). The token is rare and
+precise — it simply denotes another industry's product. 📌 **`T171a`: run the acronym ALONE first. A big
+count with a coherent off-topic top-8 means the token is OCCUPIED, and no query tuning on that acronym will
+ever reach your plane. Change vocabulary (`less healthy food advertising`), not punctuation.**
+
 ## 2026-12-09 — pass 87: the prominence & findability plane — **the agent tier is not thin, it is ZERO, and for once that is a MEASUREMENT: `channel prominence` returns 3 repositories on all of GitHub and none of the three is about television**
 
 **What is new this week on this plane.** Three of the plane's tools are younger than ten weeks, and one was

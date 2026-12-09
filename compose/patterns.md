@@ -13531,3 +13531,209 @@ The rule-pack `Pattern 258` loads. **No repository on earth holds this as data �
 🔵 **Sell the rig once, sell the rule-pack four times.** And note the asymmetry worth naming to a client:
 **Australia audits a device at manufacture, the UK audits a UI build, Germany audits against a list, Canada
 audits a report.** The capture layer is identical in all four; only the assertion and the artefact change.
+
+## Pattern 264 — The ad-eligibility rig: one pipeline, five regional functions, one evidence pack (pass 88, 2026-12-09)
+
+**The duty.** "May this ad, for this product, be shown to this audience, at this time?" The answer is
+arithmetic, and the arithmetic differs per jurisdiction. Build the pipeline once; swap the function.
+
+```
+                   ┌─ product identity (GTIN / SKU) ──────────────────────────────┐
+                   │                                                              │
+  creative ───────►│  1. PRODUCT SCORING                                          │
+  + advertiser     │     openfoodfacts-dart (Apache-2.0, 233*)  <-- API client,    │
+  + placement      │     NOT a vendored copy of openfoodfacts-server (AGPL-3.0)   │
+  + jurisdiction   │        └─ or beCPG (LGPL-3.0+) for the client's OWN formulations
+  + timestamp      │                                                              │
+                   │  2. ELIGIBILITY FUNCTION  (your clean-room module)           │
+                   │     UK        -> NPM 2004/05 integer score + threshold       │
+                   │     CL / AR   -> boolean: >=1 warning seal                   │
+                   │     MX        -> NOM-051 seal + child-directed test          │
+                   │     SG        -> Nutri-Grade A-D, "D" prohibited             │
+                   │     KR        -> EDNP + clock(17:00-19:00) + audience test   │
+                   │                                                              │
+                   │  3. PLACEMENT CLASSIFICATION                                 │
+                   │     IABTechLab/iab-mapper (BSD-2-Clause, 23*) Taxonomy 2.x->3.0
+                   │     gbesse/jev-brandsafety (MIT) page-context risk scoring   │
+                   │                                                              │
+                   │  4. ENFORCEMENT                                              │
+                   │     programmatic -> prebid-server (Apache-2.0, 596*): emit    │
+                   │                     bcat / cattax on the bid request          │
+                   │     direct-sold  -> revive-adserver (GPL-2.0, 1,528*): daypart │
+                   │     broadcast    -> NOTHING OPEN (see pass 25)                │
+                   └──────────────────────────────────────────────────────────────┘
+                                  ▼
+                   5. EVIDENCE PACK: (decision, inputs, function version, timestamp, operator)
+```
+
+**Why each choice.** Step 1 uses the **Apache-2.0 Dart client over the API** rather than Product Opener
+itself, because Product Opener is **AGPL-3.0** and a hosted eligibility service is a network service over
+it; the catalogue **data** is additionally **ODbL** (share-alike on a derived database). Step 2 is the only
+piece worth owning and the only piece a client will pay to own — keep it clean-room, permissive and
+versioned, because the function changes by statute (Korea's changed in February 2026). Step 4 is Apache-2.0
+at exactly the point where a request-time filter is cheap.
+
+**What you must NOT reach for.** `Reyanda/uknpm` (0★) is the only public UK NPM implementation and its
+LICENSE is 64 bytes containing **no licence** — read it for reference, do not vendor it.
+`BhavinM/brand-sentinel` is **PolyForm Noncommercial 1.0.0**, not open source. The IAB taxonomies
+(`InteractiveAdvertisingBureau/Taxonomies`, 231★) have **no licence file on any branch** — treat as
+all-rights-reserved and obtain terms before redistributing.
+
+---
+
+## Pattern 265 — Ship LATAM first: the eligibility boolean is already printed on the pack (pass 88, 2026-12-09)
+
+Chile (Ley 20.606 + Decreto 13/2015) and Argentina (Ley 27.642 + Decreto 151/2022) both gate on
+**"does this product carry at least one warning seal?"** — not on a computed score. **It is the same boolean
+in both countries.**
+
+```bash
+# One query against the plane's product substrate answers the duty for two jurisdictions.
+curl -s "https://world.openfoodfacts.org/api/v2/product/${GTIN}?fields=nutriscore_data,nutrient_levels,countries_tags"
+# -> derive seal presence from nutrient_levels thresholds, or read the pack image via robotoff
+```
+
+**Build order, by cost:** `CL + AR` (boolean, one implementation, two markets) → `MX` (boolean + a
+child-directed test) → `SG` (ordinal grade A–D) → `KR` (boolean + a clock + an audience-composition test) →
+`UK` (full NPM 2004/05 integer arithmetic **plus** an advertiser-headcount determination at the
+250-employee threshold).
+
+🔴 **And pair it with the political read.** Chile's Supreme Court annulled the advertising-message decree in
+August 2026 and Argentina's Executive filed a repeal bill in May 2026. **Deliver the rule as data, never
+hard-coded**, so that the rig survives the rule — and never tell a LATAM client the direction of travel is
+tightening on this plane.
+
+---
+
+## Pattern 266 — The Apache-2.0 identity test, FINAL FORM — hash the licence, not the file (pass 88, 2026-12-09; supersedes `T160`/`T161` from Pattern 260)
+
+The canonical Apache-2.0 file ends in an **APPENDIX whose own text instructs you to edit it**. Hashing the
+whole file can therefore never produce a constant, which is why 88 passes of whole-file anchors kept failing.
+
+```bash
+tr -d '\r' < LICENSE | sed -n '1,/END OF TERMS AND CONDITIONS/p' | tr -d '[:space:]' \
+  | sha256sum | cut -c1-12
+#  canonical Apache-2.0  =>  c3716932c584
+```
+
+**Validated on five independent owners** whose whole-file sizes span 797 bytes and whose whole-file md5s are
+all different: `pymedphys/pymedphys` (11,357 B), `Chinachu/Mirakurun` (11,558 B, CRLF),
+`appium/appium` (11,387 B, appendix filled), `openfoodfacts/openfoodfacts-dart` (11,345 B, appendix filled +
+re-indent + no EOF newline), `prebid/Prebid.js` (10,761 B, appendix instructions deleted).
+
+🟢 Controls: MIT through the same pipe → `c55e4f373d60`; an LGPL notice → `1d1b19325676`.
+🔴 Failure mode, and it fails safe: **no `END OF TERMS AND CONDITIONS` line ⇒ `sed` prints the whole file ⇒
+the constant does not match.** Check `grep -c 'END OF TERMS AND CONDITIONS'` first if you want to know *why*
+a file failed rather than just that it did.
+
+📌 Retire `T160` and `T161` as identity tests; keep `T160` (`bytes − 11,357 == line count` ⇒ CRLF) only as
+triage when you have byte counts but not the bytes.
+
+---
+
+## Pattern 267 — The MIT identity test: match the copyright line, do not count it (pass 88, 2026-12-09; corrects Pattern 261)
+
+Pass 87 published "canonical MIT = 1,071 B". Six genuine MIT files measured on this plane came in at
+**1,063 / 1,064 / 1,070 / 1,072 / 1,074 / 1,076 B** — all 21 lines, all with the warranty and liability
+clauses intact, and **not one at 1,071**. `diff` between any two returns exactly one line: **line 3**.
+
+```bash
+tr -d '\r' < LICENSE | grep -v '^Copyright' | tr -d '[:space:]' | sha256sum | cut -c1-12
+#  canonical MIT (GitHub template wording)  =>  244c9ed9d8b2     [6/6 owners]
+```
+
+⚠️ **`tail -n +2` DOES NOT WORK and the mistake looks like a finding.** The title is line 1, line 2 is
+blank, the copyright is line **3** — so dropping line 1 strips the title and yields six different hashes.
+🟢 Controls: truncated MIT → `eee0b410d0f9`; three-line fake → `c55e4f373d60`.
+📌 **MIT can have no byte anchor, ever** — its only variable region is mandatory. Keep Pattern 261's
+four-clause `grep` as the cheap pre-filter, then `T178` for identity.
+
+---
+
+## Pattern 268 — Quote every multi-word GitHub query, and run an acronym ALONE before publishing a zero (pass 88, 2026-12-09; corrects Pattern 257)
+
+GitHub's repository search **stems a long derived word to its root**, and quoting a *single* term does not
+stop it. It does **not** OR the terms — pass 87's stated cause was wrong.
+
+```bash
+# the instrument, demonstrated
+#   findability            -> 488,796   (top hits: sharkdp/fd, trivy "Find vulnerabilities", gitleaks "Find secrets")
+#   "findability"          -> 488,796   quoting ONE term changes nothing
+#   TV findability         ->   1,473   an INTERSECTION (1,473 < 488,796), not a union
+#   "TV findability"       ->       8   184x smaller. THIS is the honest number.
+#   zqxwvfindability       ->       0   negative control: there is no floor
+#   serendipity            ->   1,646   positive control: a rare word with no root is not inflated
+```
+
+**Procedure before publishing any zero:**
+1. Run the phrase **quoted** and **unquoted**. Publish both.
+2. Run a **nonsense control** (`zqxwv<term>`) — if it is not 0, your instrument is broken.
+3. Run a **rare-word control** with no shorter root (`serendipity`) — if it is inflated, stemming is biting.
+4. **If the term is an acronym, run the acronym ALONE.** `HFSS` → **964 repositories, every one of the top
+   eight an Ansys electromagnetic-field simulator.** A large count with a coherent **off-topic** top-8 means
+   the token is **occupied by another industry** — change vocabulary (`less healthy food advertising`), not
+   punctuation. No amount of query tuning on an occupied acronym will ever reach your plane.
+
+---
+
+## Pattern 269 — Verify a GitHub repo in THIS environment (pass 88, 2026-12-09; corrects the run instructions)
+
+The run instructions say *"verify every URL before writing it (`curl -sI`)"*. Measured today:
+
+| URL | `curl -sI` | Reality |
+|---|---|---|
+| `raw.githubusercontent.com/prebid/Prebid.js/master/LICENSE` | **200** | 🟢 positive control: curl and HEAD both work |
+| `github.com/prebid/Prebid.js` | **403** | 1,624★, pushed today, alive |
+| any non-allow-listed host | `000` + `curl: (56) CONNECT tunnel failed, response 403` | proxy refusal, **not** a 404 |
+
+```bash
+# DO THIS — existence, stars, forks, licence, created_at, pushed_at, archived, in one call:
+gh api -X GET "search/repositories?q=repo%3AOWNER%2FREPO"
+# AND for licence identity, fetch the bytes:
+curl -sS -w '%{http_code}\n' -o LICENSE.tmp \
+  "https://raw.githubusercontent.com/OWNER/REPO/main/LICENSE"   # then try master
+# NEVER: curl -sI https://github.com/OWNER/REPO   -> 403 for live repos
+```
+
+📌 **Followed literally, `curl -sI` would mark every repository row in all twelve KBs as dead.** And
+classify egress failures before declaring a source gone: **`ENOTFOUND` (DNS, healthcare `c28`'s EUR-Lex
+case) and `CONNECT tunnel failed, response 403` (proxy refusal, this session) look identical to a caller and
+mean different things.** `curl -v` shows the tunnel line; `getent hosts` shows the DNS half.
+
+---
+
+## Pattern 270 — The licence-defect triage tree, with four new leaves (pass 88, 2026-12-09)
+
+Run top to bottom on any repo whose badge reads `NOASSERTION` or `NONE`. Each leaf is one shell line.
+
+```bash
+B=$(wc -c < LICENSE)
+
+# 1. NO FILE AT ALL — probe, don't trust the badge.
+#    404 on LICENSE / LICENSE.md / LICENSE.txt / COPYING, on BOTH main and master.
+#    -> InteractiveAdvertisingBureau/{Taxonomies,openrtb}: 762* combined, no file anywhere. T175.
+
+# 2. POINTER  (T174, new)        : [ "$B" -le 40 ] && grep -q '^LICENSES/' LICENSE
+#    -> openfoodfacts-python: 16 bytes containing "LICENSES/MIT.txt". RESOLVE IT, then re-run this tree.
+
+# 3. EMPTY TEMPLATE (T172, new)  : [ "$B" -lt 200 ] && ! grep -qi 'permission\|warranty' LICENSE
+#    -> Reyanda/uknpm: 64 bytes = "YEAR: 2026 / COPYRIGHT HOLDER: ...". The fill-in header, no body.
+
+# 4. NOT OPEN SOURCE             : grep -qi 'noncommercial\|polyform\|elastic license\|sustainable use' LICENSE
+#    -> BhavinM/brand-sentinel: PolyForm Noncommercial 1.0.0. Reads as permissive in every roundup.
+
+# 5. COPYLEFT HIDING IN A NOTICE : [ "$B" -lt 1000 ] && grep -qi 'is free software' LICENSE
+#    -> becpg/becpg-community: a 701 B "this file is part of" notice = LGPL-3.0-or-later.
+
+# 6. IDENTITY, Apache / MIT      : Pattern 266 / Pattern 267.
+
+# 7. SURPLUS or DEFICIT (T179, new): identity failed, clause greps pass. DIFF IT — do not infer.
+#    -> openfoodfacts-python's MIT.txt is 1,182 B: the warranty sentence is DUPLICATED and the
+#       duplicate ends "EXPRESS ORG". Delete that one line -> byte-identical to canonical MIT.
+#    -> healthcare c28 found the mirror: MIT at 746 B with the liability clause DELETED.
+#    => Length moved in OPPOSITE directions for defects of opposite severity. A length statistic
+#       cannot tell you which happened. Only a clause-level diff can.
+```
+
+📌 **The leaf that matters commercially is #4.** A noncommercial or source-available licence badged
+`NOASSERTION` is the one defect in this tree that will be discovered by a client's counsel rather than by you.

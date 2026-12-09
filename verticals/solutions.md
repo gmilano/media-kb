@@ -4585,3 +4585,52 @@ and the dose plane in healthcare (`c28`), arrived at from a third direction: the
 defensible MEASUREMENT SERVICE, not a licence sale.** The substrate to build it is permissive and alive
 (MIT/BSD/Apache: DVB-I client, dvb-i-tools, Mirakurun, EPGStation, Appium, PaddleOCR). The rig is
 `compose/patterns.md` `Pattern 258`; the rule-pack is `Pattern 263`.
+
+## Pass 88 (2026-12-09) — ad-eligibility platforms: **the two ends are real, self-hostable and licensed at opposite poles — and the product in the middle does not exist in any forge, under any licence**
+
+### Real running systems you can customise, verified 2026-12-09
+
+| Platform | What it is | Licence | ★ | Self-host | Where it sits on this plane |
+|---|---|---|---|---|---|
+| **[Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server)** (Product Opener) | A 3M+ product food database with the nutrient-profile arithmetic built in, plus `robotoff` for prediction | **AGPL-3.0** (code) / **ODbL** (data) | 1,225 | ✅ | **The only open system on earth that already computes a nutrient-profile score from a nutrition panel at scale.** This is the plane's Odoo. |
+| **[beCPG](https://github.com/becpg/becpg-community)** | Open-source PLM for food, beverage and cosmetics: formulation, nutrition calculation, labelling, regulatory | **LGPL-3.0-or-later** (read from a 701 B notice; GitHub shows NOASSERTION) | 33 | ✅ (Alfresco-based) | Where a manufacturer's own formulation data lives — i.e. the authoritative input to the eligibility decision, upstream of any public catalogue. |
+| **[Prebid Server](https://github.com/prebid/prebid-server)** | Server-side header-bidding auction | **Apache-2.0** | 596 | ✅ | **The enforcement point.** A per-jurisdiction eligibility module belongs here, as a request-time filter on `bcat`/`cattax`. |
+| **[Prebid.js](https://github.com/prebid/Prebid.js)** | Client-side auction | **Apache-2.0** | 1,624 | ✅ | Enforcement for owned-and-operated inventory; also where a publisher-side block list is testable. |
+| **[Revive Adserver](https://github.com/revive-adserver/revive-adserver)** | Direct-sold ad serving, campaign & daypart scheduling | **GPL-2.0** | 1,528 | ✅ | The only open platform that natively models **dayparting** — which is exactly the shape of the UK 9pm watershed and Korea's 17:00–19:00 window. Copyleft, and a 2000s architecture. |
+| **[IAB Tech Lab Taxonomies](https://github.com/InteractiveAdvertisingBureau/Taxonomies)** | Content / Ad Product / Audience taxonomies | **NONE — no licence file on any branch** | 231 | n/a (data) | The category vocabulary. Not a platform; included because every platform above expects it and none of them can lawfully redistribute it with confidence. |
+
+### 🔴 The category that does not exist — and it is the product
+
+**There is no open-source platform, anywhere, that takes (product, creative, audience, jurisdiction, time)
+and returns a lawful/unlawful verdict with an evidence trail.** Measured, not assumed: eleven quoted queries
+returning zero (see `agents/top.md` pass 88), including `"blocked advertiser categories"` → 0 and
+`"ad product taxonomy"` → 0.
+
+What exists instead is a **three-piece hand assembly**:
+
+1. **Score the product.** Open Food Facts (AGPL) or beCPG (LGPL) for the nutrition panel → `Reyanda/uknpm`
+   (0★, no licence) for the UK NPM arithmetic, or re-implement the regional threshold yourself.
+2. **Classify the creative and the placement.** `IABTechLab/iab-mapper` (BSD-2-Clause) +
+   `gbesse/jev-brandsafety` (MIT) for context; nothing open for creative-level product-category detection.
+3. **Enforce.** Prebid Server (Apache-2.0) `bcat` on programmatic; Revive (GPL-2.0) dayparting on direct-sold;
+   nothing at all for broadcast traffic systems (see pass 25 — that plane's platforms are proprietary).
+
+🔵 **The licence geography of that assembly is the constraint, not the code.** Step 1 is **AGPL or LGPL or
+unlicensed**, step 3 is **Apache-2.0 or GPL-2.0**. A hosted eligibility service built on Open Food Facts
+code is a network service over AGPL software. The ODbL **data** is separately and additionally restrictive:
+a derived database must be shared alike. ⇒ **For client delivery, call Open Food Facts over its API or use
+the Apache-2.0 Dart client rather than vendoring Product Opener, and keep the regional arithmetic in your
+own clean-room module — which is also the only piece a client will want to own.**
+
+### What a vertical build looks like, concretely
+
+- **Publisher / broadcaster (UK, EMEA):** Prebid Server + an eligibility module + the ASA/CAP definitions as
+  rules-as-data. The 250-employee threshold in the UK regulations means the *advertiser's* headcount is an
+  input — so the module needs an advertiser register, not just a product score.
+- **Retail media network (LATAM):** the determinant is the **warning seal**, not a score — Chile and
+  Argentina gate on "does this product carry ≥1 seal", which is a **boolean already printed on the pack**
+  and already in Open Food Facts for many SKUs. Cheaper to implement than the UK NPM, and it is the same
+  boolean in both countries.
+- **Platform / marketplace (APAC):** Korea's and Singapore's duties attach to **time windows** and
+  **beverage grade** respectively; Revive's daypart model or a scheduling layer is the fit, and
+  `SE0831/yakkihou-checker` (MIT) is the only existing open starting point for Japanese ad-copy screening.

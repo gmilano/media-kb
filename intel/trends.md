@@ -9295,3 +9295,77 @@ The margin is in the recurrence and in defensibility before a regulator — the 
 found in an NHS tender and this KB found on the quota plane in pass 85, now reached a third time from a third
 direction. 🥇 **And the moat is real for once: the rule-packs (which app, which position, which jurisdiction,
 which date) exist in no repository on earth.**
+
+## Pass 88 (2026-12-09) — the product-category ad-eligibility & audience-gating plane: **the first plane in 88 passes where the duty went BACKWARDS in three regions inside the pass's own year while the fourth switched it on — and the region that changed nothing is the one that never had a rule**
+
+### The four regions, and the direction of travel in 2026
+
+| Region | Binding instrument | In force | **2026 movement** | Hardness |
+|---|---|---|---|---|
+| **EMEA** | UK: Communications Act 2003 ss. 321A(1), 368FA(1), 368Z14(1) (inserted by the Health and Care Act 2022), defined by **SI 2024/1266** — *Advertising (Less Healthy Food Definitions and Exemptions) Regulations 2024*, made 2024-12-02 | **2026-01-05** | ⬆️ **SWITCHED ON.** 9pm TV watershed (restricted 05:30–21:00, on-demand included) + **total ban on paid-for online**. Enforced by **ASA** (non-broadcast) and **Ofcom** (broadcast). Applies to advertisers with **250+ employees** | **1 — the only hard, dated, enforced duty on the plane** |
+| **LATAM** | Chile Ley 20.606 + Decreto 13/2015 (ban on ads for "ALTO EN" products directed at under-14s); Argentina **Ley 27.642** + Decreto 151/2022 (ban on advertising any product carrying ≥1 warning seal to minors, incl. digital and children's characters, plus a school-environment ban); Mexico NOM-051 + child-directed restrictions; Brazil regulates advertising and front-of-pack **separately** | 2016 / 2021 / 2020 | ⬇️⬇️ **TWO RETREATS.** **2026-08-20: Chile's Supreme Court annulled Decreto N°24 (MINSAL)**, which had imposed the new mandatory warning message in advertising, for want of reasoning — *pack seals untouched*. **2026-05: Argentina's Executive sent Congress a bill to REPEAL Ley 27.642 outright**, octagons and ad restrictions together (passage unconfirmed) | **2 — broadest written scope, and the only region whose courts and executive are actively unwinding it** |
+| **APAC** | Korea: **Special Act on the Safety Management of Children's Dietary Life** (2010) Art. 10 — TV/IPTV ban on EDNP food ads **17:00–19:00** and around children's programming. Singapore: **Nutri-Grade** — mandatory labelling + advertising prohibition for grade "D" beverages. Australia: AANA Food & Beverages Advertising Code (2021), **voluntary** | 2010 / **2022-12-30** / — | ⬇️⬇️ **TWO RETREATS.** Korea's Enforcement Decree amendment **promulgated 2025-08-05, effective six months later (≈ Feb 2026)**, **narrowing** the 17:00–19:00 ban to programmes aimed mainly at children. Singapore **deferred** its extension to high-sodium / high-saturated-fat beverages from mid-2027 to **2028** (HPB page updated 2026-10-03) | **3 — two statutes, both relaxed in 2026; the rest of the region is voluntary codes** |
+| **North America** | **Quebec**, Consumer Protection Act **ss. 248–249** — a general ban on commercial advertising directed at children **under 13**, in force since **1980**, with the Office de la protection du consommateur's published multi-factor "directed at" test. US federal: **nothing, ever.** US industry: **CFBAI** (BBB National Programs) uniform nutrition criteria, under-13, **voluntary pledge** | **1980** | **➡️ NOTHING MOVED** | **4 — and the only binding instrument is 46 years old, provincial, and does not mention food at all** |
+
+🥇 **The headline, and it inverts the assumption every pitch deck on this plane carries.** Three of four
+regions **deregulated** this plane in 2026 — a court strike-down (Chile, August), a repeal bill (Argentina,
+May), a narrowing decree (Korea, February) and a deferral (Singapore, to 2028) — while the UK, the only
+region to tighten, did so **eleven months ago**. A Globant engagement premised on "these rules will keep
+ratcheting up" (this KB's own **Trend 19**, measured on the accessibility plane) **is wrong on this plane in
+three of four regions**. Trend 19 is not general; it is a property of *accessibility* duties, whose
+beneficiaries are a protected class with standing, and not of *product-category advertising* duties, whose
+opponents are the advertisers who fund the medium.
+
+### 🥇🥇 The duty is ARITHMETIC — and that is what makes it a software opportunity and a software trap
+
+This is the only plane in 88 passes where the regulated decision is a **deterministic numeric function of
+product data**. You compute a score from a nutrition panel, compare it to a threshold, and the answer is
+lawful or unlawful. No editorial judgement.
+
+And the regions mandate **five incompatible functions over the identical input**:
+
+| Region | The function | Its type |
+|---|---|---|
+| UK | **NPM 2004/05** — points for energy, saturated fat, sugar, sodium, minus points for fruit/veg/nut, fibre, protein; protein points disallowed when A-points ≥ 11 unless F/V/N > 80% | **integer score + threshold** |
+| Chile / Argentina | "does the pack carry ≥ 1 warning seal" | **boolean, already printed on the pack** |
+| Mexico | NOM-051 seal criteria + a child-directed test | boolean + context |
+| Singapore | **Nutri-Grade** A–D letter; "D" is prohibited | **ordinal grade** |
+| Korea | EDNP criteria + a **clock** (17:00–19:00) + a programme-audience test | boolean + schedule |
+
+⇒ **One product, one nutrition panel, five verdicts** — and three of the five are *cheaper* to implement
+than the UK's, because they consume a boolean that is already on the packaging. 📌 **The LATAM build is the
+easy one and the UK build is the hard one. That is the reverse of this KB's usual ordering**, where EMEA's
+duties come with the richest substrate (passes 15, 19, 52).
+
+### 🔴 The middle layer is empty, for the 20th consecutive plane — but the CAUSE is new
+
+Pass after pass this KB has found the compliance layer missing. Here the cause is specific and nameable:
+**the function is per-jurisdiction, and no jurisdiction's function has a licensed implementation.** The UK
+NPM exists once on GitHub (`Reyanda/uknpm`, 0★, created 2026-10-14, LICENSE = 64 bytes containing no
+licence). Nigeria's exists once. **Chile's, Argentina's, Mexico's, Singapore's and Korea's do not exist at
+all.**
+
+This is not "nobody built the agent". It is: **the duty is arithmetic, arithmetic is cheap, and the reason
+nobody published it is that each implementation is worth almost nothing on its own and the twelve of them
+together are worth a product.** That is a build thesis, not a gap.
+
+### Secondary findings
+
+🔵 **The standards body is the blocker, not the regulator.** The ad-side vocabulary this duty must be
+expressed in — IAB's Content and Ad Product taxonomies (231★) and OpenRTB (531★) — has **no licence file on
+any branch**. 762★ of indispensable vocabulary that cannot be redistributed with confidence. The regulators
+publish definitions in PDFs; the industry publishes the machine-readable form with no terms. **Both ends of
+the "rules as data" pipeline are legally unusable, for opposite reasons.**
+
+🔵 **GARM is dead and the tooling has not noticed.** The Global Alliance for Responsible Media's brand-safety
+framework — the de facto category taxonomy for exactly this kind of exclusion — was **discontinued
+2024-08-08**. Two of the three GitHub repositories that implement GARM categories were created in **late
+2026**, two years after it ended.
+
+🔵 **EU level: still no binding rule, and the review is live.** AVMSD **Art. 9(2)/(4)** invites *codes of
+conduct*, not prohibitions; the Council of Europe's audiovisual observatory states plainly that HFSS
+advertising — unlike tobacco or prescription medicines — **is not subject to outright bans at EU level**.
+Transposition therefore varies sharply (France bans all commercial advertising around children's programmes
+on public television; Portugal covers more media). The AVMSD evaluation drew consultation responses through
+**December 2025** pressing for binding rules; **no Commission proposal was found in this pass**. ⇒ **The UK
+duty is not a preview of an EU duty. It is an outlier, and a client should not be told otherwise.**

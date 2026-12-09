@@ -8530,3 +8530,170 @@ It is the single component that does the plane's hardest job (screenshot → typ
 CC-BY-4.0 carries **no patent grant** and an attribution obligation that runs with the artefact.
 ⇒ 📌 **For a client deliverable, swap it for `PaddleOCR` + `OpenCV` (both Apache-2.0) and accept worse tile
 detection, or get the mismatch signed off. Do not ship CC-BY-4.0 into a compliance product unexamined.**
+
+## Pass 88 (2026-12-09) — the ad-eligibility substrate: **strong at BOTH ends and two unlicensed repositories in the middle — and the fleet's Apache-2.0 and MIT identity problems are both SOLVED here, with five and six independent owners**
+
+### The substrate, verified 2026-12-09
+
+Method note first, because it matters: **`curl -sI https://github.com/<owner>/<repo>` returns `403` from
+this session's egress proxy for repositories that certainly exist** (`prebid/Prebid.js`, 1,624★, returns
+403). Every row below was verified with `search/repositories?q=repo:owner/name` and, where a licence is
+claimed, by fetching the actual file from `raw.githubusercontent.com` (which returns 200 and is the
+positive control). See `T173`.
+
+| Repo | ★ / forks | Licence | created | pushed | Layer |
+|---|---|---|---|---|---|
+| [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1,225 / 722 | AGPL-3.0 | 2013-11-04 | 2026-12-09 | **Product data + the score engine.** Product Opener. |
+| [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver) | 1,528 / 613 | GPL-2.0 | 2013-07-16 | 2026-12-08 | Ad serving (legacy direct-sold). |
+| [prebid/Prebid.js](https://github.com/prebid/Prebid.js) | 1,624 / 2,441 | **Apache-2.0** | 2015-07-19 | 2026-12-09 | **Enforcement point (client).** |
+| [prebid/prebid-server](https://github.com/prebid/prebid-server) | 596 / 992 | **Apache-2.0** | 2017-04-17 | 2026-12-09 | **Enforcement point (server).** |
+| [InteractiveAdvertisingBureau/openrtb](https://github.com/InteractiveAdvertisingBureau/openrtb) | 531 / 218 | **NONE — no file** | 2015-01-22 | 2026-11-11 | The protocol carrying `bcat` / `cattax`. |
+| [InteractiveAdvertisingBureau/Taxonomies](https://github.com/InteractiveAdvertisingBureau/Taxonomies) | 231 / 55 | **NONE — no file** | 2023-04-12 | 2026-12-03 | Content / Ad Product / Audience taxonomies. |
+| [openfoodfacts/openfoodfacts-python](https://github.com/openfoodfacts/openfoodfacts-python) | 480 / 124 | NOASSERTION → **MIT (defective copy)** | 2016-04-28 | 2026-12-06 | Product-data client (Python). |
+| [openfoodfacts/openfoodfacts-ai](https://github.com/openfoodfacts/openfoodfacts-ai) | 279 / 74 | NONE | 2018-02-25 | 2026-12-06 | AI project tracker. |
+| [openfoodfacts/openfoodfacts-dart](https://github.com/openfoodfacts/openfoodfacts-dart) | 233 / 93 | **Apache-2.0** | 2018-09-15 | 2026-12-05 | Product-data client (Dart/Flutter). |
+| [openfoodfacts/robotoff](https://github.com/openfoodfacts/robotoff) | 119 / 106 | AGPL-3.0 | 2018-12-17 | 2026-12-06 | Prediction service over the catalogue. |
+| [food-nutrients/nutri-score](https://github.com/food-nutrients/nutri-score) | 33 / 7 | NONE | 2019-06-16 | 2023-01-04 | Score calculator, dormant. |
+| [becpg/becpg-community](https://github.com/becpg/becpg-community) | 33 / 1 | NOASSERTION → **LGPL-3.0-or-later** | 2023-08-29 | 2026-11-24 | PLM for food/beverage incl. labelling. |
+| [IABTechLab/iab-mapper](https://github.com/IABTechLab/iab-mapper) | 23 / 4 | **BSD-2-Clause** | 2025-09-09 | 2026-11-02 | Taxonomy version mapping. |
+| [openfoodfacts/rate-my-recipe](https://github.com/openfoodfacts/rate-my-recipe) | 12 / 9 | NONE | 2023-03-12 | 2026-12-06 | Score a recipe rather than a product. |
+| [vogloblinsky/nutrition-web-components](https://github.com/vogloblinsky/nutrition-web-components) | 11 / 2 | **MIT** | 2019-01-18 | 2023-01-03 | Badge rendering. |
+| [Chrome-Extensions-labs/Lines-Checker-ads.txt-app-ads.txt-sellers.json](https://github.com/Chrome-Extensions-labs/Lines-Checker-ads.txt-app-ads.txt-sellers.json) | 4 / 3 | AGPL-3.0 | 2026-01-29 | 2026-12-03 | Supply-chain file validation (adjacent). |
+| [iPullRank-dev/iab-taxonomy](https://github.com/iPullRank-dev/iab-taxonomy) | 3 / 0 | **MIT** | 2022-01-25 | 2022-01-25 | Taxonomy as JSON. |
+| [windisch-paul/OFF-GBS](https://github.com/windisch-paul/OFF-GBS) | 1 / 0 | NOASSERTION | 2024-09-25 | 2026-01-17 | Sample GBS implementation over Open Food Facts. |
+| [menicgiulia/FoodProX-FPro-Score-Generation](https://github.com/menicgiulia/FoodProX-FPro-Score-Generation) | 1 / 1 | AGPL-3.0 | 2026-05-03 | 2026-05-03 | Random-forest food-processing score over USDA data. |
+| [Reyanda/uknpm](https://github.com/Reyanda/uknpm) | **0 / 0** | **NOASSERTION (empty)** | **2026-10-14** | 2026-10-14 | **The UK duty's arithmetic.** |
+| [NPM-N/NPM-N-Calculator](https://github.com/NPM-N/NPM-N-Calculator) | **0 / 0** | **NONE** | **2026-09-19** | 2026-09-30 | Nigeria's NPM. |
+
+**21 repositories, 21/21 resolved.** Shape: **5,186★ at the two ends** (product data 2,399★ + ad
+delivery/standards 4,541★ — overlapping categories counted once each side) and **0★ in the middle**. The
+permissive half of the whole plane is `Prebid.js` + `prebid-server` + `openfoodfacts-dart` + `iab-mapper` +
+three MIT micro-repos = **2,490★**; the copyleft half is `openfoodfacts-server` + `revive-adserver` +
+`robotoff` + two AGPL tools = **2,877★**. Ratio **1.16× against permissive** — the closest to parity this
+KB has measured on any plane, and it happens because the two ends are licensed by different communities.
+
+### 🔴 The standards body ships the vocabulary with NO LICENCE FILE — confirmed by file probe, not by badge
+
+| Repo | ★ | `LICENSE` on `main` | `LICENSE` on `master` | `LICENSE.md` | `COPYING` |
+|---|---|---|---|---|---|
+| `InteractiveAdvertisingBureau/Taxonomies` | 231 | **404** | **404** | **404** | **404** |
+| `InteractiveAdvertisingBureau/openrtb` | 531 | **404** | **404** | **404** | **404** |
+
+**762★ of the exact vocabulary and protocol this duty would be expressed in, and there is no licence file to
+find.** Meanwhile the *other* GitHub org of the same standards body — `IABTechLab` — ships
+`iab-mapper` under **BSD-2-Clause**, and its copyright line reads **`Copyright (c) 2025 Mixpeek`**: a vendor
+donation, not a body publication.
+
+📌 **`T175`: one standards body, two GitHub orgs, opposite licensing practice. Check BOTH org spellings
+before concluding how a body licenses its work** — `InteractiveAdvertisingBureau` (0 permissive of 2
+measured) vs `IABTechLab` (1 permissive of 1 measured).
+
+### 🥇🥇🥇 The Apache-2.0 identity problem, SOLVED — five owners, one constant
+
+The fleet has spent 88 passes hashing the **whole** `LICENSE` file. That can never work, because the
+canonical Apache-2.0 file ends with an **APPENDIX the licence itself instructs you to edit**. Measured today:
+
+| Owner | whole file B / w / l | whole-file `md5raw` | **operative-body hash** |
+|---|---|---|---|
+| `pymedphys/pymedphys` (fleet anchor `T91`) | 11,357 / 1,581 / 201 | `86d3f3a95c32` | **`c3716932c584`** |
+| `Chinachu/Mirakurun` (CRLF) | 11,558 / 1,581 / 201 | `c4082b6c254c` | **`c3716932c584`** |
+| `appium/appium` (appendix filled in) | 11,387 / 1,582 / 201 | `0faa95387869` | **`c3716932c584`** |
+| `openfoodfacts/openfoodfacts-dart` | 11,345 / 1,578 / 200 | `14fd0076e69e` | **`c3716932c584`** |
+| `prebid/Prebid.js` (appendix instructions deleted) | 10,761 / 1,495 / 191 | `d1f9638f7c2a` | **`c3716932c584`** |
+
+**Whole-file byte spread 797 B. Whole-file md5: 5 distinct values out of 5. Operative-body hash: 1 value out
+of 5.**
+
+📌 **`T176` — THE APACHE-2.0 ANCHOR, RESTATED AS A PROPERTY OF THE LICENCE AND NOT OF THE FILE:**
+
+```bash
+tr -d '\r' < LICENSE | sed -n '1,/END OF TERMS AND CONDITIONS/p' | tr -d '[:space:]' \
+  | sha256sum | cut -c1-12
+# canonical Apache-2.0  =>  c3716932c584      (176 lines after CR removal)
+```
+
+Immune, in one step, to **CRLF**, a **missing EOF newline**, **indentation changes**, **leading blank
+lines**, the appendix being **filled in**, and the appendix being **deleted**. 🟢 Controls: an MIT file
+through the same pipe gives `c55e4f373d60`, the LGPL notice gives `1d1b19325676` — it does not false-positive.
+🔴 Known failure mode, stated honestly: a file with **no** `END OF TERMS AND CONDITIONS` line makes `sed`
+print the whole file, so the constant simply fails to match. It fails safe.
+
+**What this retires.** Pass 87's `T160` (`bytes − 11,357 == line count` ⇒ CRLF) and `T161` (the `"{}"` brace
+variant as a second canonical) were both *correct diagnoses of symptoms of hashing an editable region*. They
+are now **unnecessary**: `T176` absorbs both. Keep them only as cheap triage when you have byte counts but
+not the file. And `openfoodfacts-dart` is the case that would have defeated `T160` outright — it is
+**11,345 B, i.e. 12 BELOW the anchor**, and the deficit decomposes exactly:
+
+```
+-9 B  appendix placeholder filled: "Copyright [yyyy] [name of copyright owner]" -> "Copyright 2018-2026 OpenFoodFacts"
+-2 B  the LICENSE-2.0 URL line re-indented by two spaces
+-1 B  no trailing newline  (this, and only this, is the -1 LINE)
+----
+-12 B  and lines 1-177 are BYTE-IDENTICAL to the anchor (md5 cb260e3dd906)
+```
+
+📌 **`T177`: a one-line DEFICIT with `wc -l` = 200 is an EOF-newline artefact, not missing licence text.
+Check `tail -c 1` before you conclude anything.**
+
+### 🥇🥇 The MIT identity problem, SOLVED TOO — six owners, one constant
+
+Pass 87 published "canonical MIT = 1,071 B". Six MIT files measured today:
+
+| Repo | Bytes | Words | Lines | warranty clause | liability clause |
+|---|---|---|---|---|---|
+| `SE0831/yakkihou-checker` | 1,063 | 168 | 21 | ✅ | ✅ |
+| `adtonos/iab-cat-tax-map` | 1,064 | 168 | 21 | ✅ | ✅ |
+| `iPullRank-dev/iab-taxonomy` | 1,070 | 168 | 21 | ✅ | ✅ |
+| `gbesse/jev-brandsafety` | 1,072 | 169 | 21 | ✅ | ✅ |
+| `mahmoudabdelnaby1/ai-ad-visual-brand-safety-guard` | 1,074 | 168 | 21 | ✅ | ✅ |
+| `vogloblinsky/nutrition-web-components` | 1,076 | 169 | 21 | ✅ | ✅ |
+
+**Six genuine MIT files, six different byte counts, and NOT ONE of them is 1,071 B.** All 21 lines. `diff`
+between any two shows **exactly one differing line — line 3, the copyright line** (the title is line 1, line
+2 is blank). ⇒ **1,071 B was an instance, never a constant. MIT has no byte anchor and cannot have one,
+because its only variable region is mandatory.**
+
+📌 **`T178` — THE MIT ANCHOR:**
+
+```bash
+tr -d '\r' < LICENSE | grep -v '^Copyright' | tr -d '[:space:]' | sha256sum | cut -c1-12
+# canonical MIT (GitHub template wording)  =>  244c9ed9d8b2
+```
+
+**6/6 owners reproduce it.** 🟢 Controls: a truncated MIT gives `eee0b410d0f9`, a three-line fake gives
+`c55e4f373d60`. The test falsifies, which is what makes it a test.
+⚠️ Note the ordering trap: `tail -n +2` does **not** work — the copyright line is line **3**, not line 1,
+and dropping line 1 strips the title instead. Six owners, six hashes, and the mistake looks exactly like a
+real finding. Match the line, do not count it.
+
+### 🔴 And the one file that fails `T178` fails it for a reason worth publishing
+
+`openfoodfacts/openfoodfacts-python` — 480★, the client most people would reach for to get the nutrition
+panel this whole plane depends on — carries a **16-byte LICENSE**:
+
+```
+$ curl -s .../openfoodfacts-python/master/LICENSE | cat -A
+LICENSES/MIT.txt
+```
+
+A **path**, not a licence (REUSE/SPDX directory layout). 📌 **`T174`: the tenth cause of NOASSERTION — the
+LICENSE file is a POINTER.** Cheap test: `wc -c` ≤ 40 and the content matches `^LICENSES/`.
+
+Resolving the pointer gives `LICENSES/MIT.txt`, 1,182 B / 184 w / 23 l, and it fails `T178` with
+`2a3c762ebd9f`. The cause, from the diff:
+
+```
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS ORG   <-- duplicated, and "ORG"
+```
+
+**The warranty sentence is duplicated, and the duplicate ends in `EXPRESS ORG` — a stray `G`.** Delete that
+one spurious line and the remainder is **byte-identical to canonical MIT** (859 chars whitespace-deleted,
+both sides).
+
+📌 **`T179` — a NEW form of licence defect, and the mirror image of healthcare `c28`'s.** `c28` found MIT
+*minus* the liability clause (746 B, a **deficit**). This is MIT *plus* a garbled duplicate of the warranty
+clause (1,182 B, a **surplus**). Taken together they close the question financial `pass 28` opened: **a
+length SURPLUS is exactly as diagnostic as a deficit, and neither direction tells you whether the operative
+text survived. Only a clause-level diff does.** Substantively this file still grants MIT — nothing was
+removed — but every licence scanner on earth reads it as NOASSERTION.

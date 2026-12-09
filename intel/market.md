@@ -17986,3 +17986,190 @@ same-owner fingerprint pair (`T164`); and that **WebGrab+Plus has no source repo
 - **`G87-10` Star and share counts are point-in-time**, measured 2026-12-09, and `archived`/`pushed_at` flags
   can change without notice. **Re-measure, never carry forward** (`rokudev/automated-channel-testing` was
   archived as of this pass).
+
+## Market size — pass 88 addendum (2026-12-09): the ad-eligibility compliance segment is **not sized anywhere**, and the only honest number on the plane is a **headcount threshold**
+
+I searched for a size for this segment — product-category advertising eligibility / HFSS & alcohol & gambling
+ad compliance tooling — and **found none**, from any analyst, vendor or regulator reachable in this session.
+That is the finding. What I did reach, with its provenance stated:
+
+| Figure | Value | Source type | Usable? |
+|---|---|---|---|
+| UK duty's **scope threshold** | advertisers with **250+ employees** | the regulations themselves (via law-firm summaries; `legislation.gov.uk` unreachable — see `G88-1`) | ✅ **The one hard number on the plane.** It makes the *advertiser's headcount* an input to the eligibility decision, so any build needs an advertiser register, not just a product score |
+| APAC adspend growth 2026 | **+5.2% YoY**, slowest since the pandemic | trade press citing a media agency forecast | ⚠️ directional only |
+| Marketers planning AI in media planning/buying/optimisation 2026 | **97%** | DoubleVerify, reported 2026-11-09 | ⚠️ vendor survey; "plan to" |
+| MENA media AI spend 2026 | **USD 520M**, software **62%** of it | Deloitte Middle East via trade press | ⚠️ single source, region ≠ plane |
+| North America "AI in media content" 2025 | **USD 620M** | a market-research vendor | 🔴 unverified; the same vendor's NA **share** estimates range **34%–41%**, a **1.21× dispersion on its own number** |
+| Gen-AI app time spent | **doubled** H1 2025 → H1 2026 | Sensor Tower, cited in Akamai's *State of AI in Media 2026* | ⚠️ second-hand through a vendor report |
+
+🔴 **Do not synthesise these into a market size.** They measure four different things across four different
+scopes. 📌 **The defensible sizing route for a client on this plane is bottom-up and it is cheap: (regulated
+ad spend in the jurisdiction) × (share of it in restricted product categories) × (cost per pre-clearance
+decision today).** The last term is the only one a client cannot already produce, and the first is published
+by every market's ad bureau.
+
+🥇 **The real commercial asymmetry is an implementation-cost one, and it is measurable today.** Of the five
+regional eligibility functions (see `intel/trends.md` pass 88), **three consume a boolean that is already
+printed on the packaging** (Chile, Argentina, Mexico — "does this carry ≥1 warning seal"), one consumes an
+ordinal grade (Singapore Nutri-Grade A–D), and **one requires computing an integer score from the full
+nutrition panel** (UK NPM 2004/05). ⇒ **The LATAM deliverable is the cheapest to build and the UK one the
+dearest — the inverse of this KB's usual ordering.**
+
+## Opportunities by region — pass 88 (2026-12-09): the product-category ad-eligibility & audience-gating plane
+
+### North America
+
+**The position: no rule, and it did not change.** No US federal instrument has ever restricted HFSS
+advertising; **CFBAI** (BBB National Programs) is a voluntary pledge with uniform nutrition criteria for
+under-13 audiences. The **only binding instrument in the region is Quebec's Consumer Protection Act
+ss. 248–249**, a general prohibition on commercial advertising directed at children under 13 — **in force
+since 1980**, which makes it the **oldest duty this KB has measured in any industry**, and it does not
+mention food at all; food ads are simply caught by it.
+
+- 🥇 **The sellable artefact is the "directed at children under 13" DETERMINATION, not a nutrient score.**
+  Quebec's Office de la protection du consommateur publishes a **multi-factor test** (medium, visual
+  presentation, nature of the product, overall context) with conditional carve-outs for store displays,
+  packaging and children's-programme advertising. That is a judgement pipeline with published criteria and
+  **46 years of enforcement practice** — exactly the shape that an LLM-assisted, evidence-trail-producing
+  reviewer serves well, and **nothing open implements it**.
+- 🔵 **The CFBAI angle is a reporting product, not a blocking product.** A voluntary pledge creates an
+  *audit* need (did our buys comply with our own pledge?), not a *gate*. That is a measurement and
+  attestation build on top of ad-server logs — which is where Prebid.js (Apache-2.0, 1,624★) and the
+  `ads.txt`/`sellers.json` validators sit.
+- ⚠️ **Sell this as brand-risk and Quebec exposure, never as federal compliance.** A US client told
+  "regulation is coming" will be told the opposite by their own counsel.
+
+### EMEA
+
+**The position: the UK is the only region on earth with a hard, dated, enforced duty — and it is 11 months
+old.** SI 2024/1266 defines the restricted products; the duty bites via Communications Act 2003
+ss. 321A(1), 368FA(1) and 368Z14(1); commencement **2026-01-05** (delayed from 2025-10-01 by the
+*Communications Act 2003 (Restrictions on the Advertising of Less Healthy Food) (Effective Date) (Amendment)
+Regulations 2025* — see `G88-2`), with industry voluntarily complying from 2025-10-01. **SI 2025/1011** added
+the brand-advertising exemption from 2025-10-31. Enforced by **ASA** and **Ofcom**. **EU level: no binding
+rule** — AVMSD Art. 9(2)/(4) invites codes of conduct only.
+
+- 🥇 **Build the UK NPM 2004/05 as a clean-room, permissively licensed module. It is the single highest-value
+  artefact on this plane and it currently exists once, at 0★, with a 64-byte LICENSE containing no licence.**
+  Deterministic, testable, auditable, and the input to every other decision. Pair it with the ASA/CAP
+  definitions as rules-as-data.
+- 🥇 **The 250-employee threshold is the under-priced half of the duty.** Eligibility depends on the
+  **advertiser's headcount**, not only on the product — so the deliverable includes an advertiser register
+  and a provenance trail for that determination. No open tool models this.
+- 🔵 **Daypart + on-demand is where broadcasters are exposed.** The restriction runs 05:30–21:00 **including
+  on-demand**, which means a VOD catalogue's ad breaks inherit a clock they were never built to respect.
+  Revive Adserver (GPL-2.0) is the only open platform that natively models dayparting.
+- ⚠️ **Do not pitch the UK duty as a preview of an EU duty.** The Council of Europe's own observatory states
+  that HFSS advertising is not subject to outright bans at EU level, and the AVMSD review produced
+  consultation responses through December 2025 with **no Commission proposal found in this pass**.
+- 🔵 **Ireland and the island-of-Ireland framing is a live, separately-funded research area** (Safefood's
+  2026 report on digital food marketing), which makes it a credible entry point for a smaller engagement.
+
+### APAC
+
+**The position: two statutes, and BOTH were relaxed in 2026.** Korea's **Special Act on the Safety
+Management of Children's Dietary Life** (2010), Art. 10, restricts EDNP food advertising on TV/IPTV
+**17:00–19:00** and around children's programming — the only *clock-based* food-ad duty in the world
+outside the UK watershed — and its Enforcement Decree amendment, **promulgated 2025-08-05 and effective six
+months later**, **narrows** the ban to programmes aimed mainly at children. Singapore's **Nutri-Grade**
+labelling and grade-"D" beverage advertising prohibition has applied since **2022-12-30**, and the extension
+to high-sodium / high-saturated-fat beverages was **deferred from mid-2027 to 2028**. Australia remains on
+the **voluntary** AANA Food & Beverages Advertising Code (2021, under-15).
+
+- 🥇 **APAC is where the only existing open ad-compliance checkers actually are — four of seven, and they are
+  all permissive-or-nothing micro-repos.** `SE0831/yakkihou-checker` (**MIT**, Japan 薬機法/景品表示法),
+  `garam918/AI_AdChecker` (Korea, no licence, **1★ — the most-starred jurisdiction-specific checker on
+  Earth**), `evan-grayaj9008/cap231-checker-2026` (GPL-3.0, Hong Kong Cap. 231),
+  `abelsingapore/clearpost` (Singapore sponsored posts). **Starting points exist here and nowhere else.**
+- 🥇 **Korea's narrowing creates a scoping product, not a compliance product.** When a ban moves from "all
+  programmes 17:00–19:00" to "programmes aimed mainly at children", the regulated question becomes **"is
+  this programme aimed mainly at children?"** — an audience-composition determination over
+  ratings/telemetry data. That is a measurement build, and it did not exist before February 2026.
+- 🔵 **Singapore's 2028 deferral is a two-year runway, which is a procurement window, not a reason to wait.**
+  The grade-"D" ban is already live and the sodium/saturated-fat extension is dated.
+- ⚠️ **Informed gap: I found no Australian Food Ministers' decision on HFSS advertising in this pass.** The
+  operative instrument remains the industry code. Searches run: `HFSS food advertising children restrictions
+  South Korea Singapore Australia 2026 regulation`, `Singapore less healthy beverage advertising prohibition
+  date Australia food ministers HFSS advertising decision 2026`. Both returned Singapore and Korea material
+  and **nothing current on Australia**. Treat Australia as voluntary until a regulator page says otherwise.
+- ⚠️ **Currency conflict to watch:** a USDA FAIRS report that appears to be a 2026 document still describes
+  Korea's rule as the unnarrowed 17:00–19:00 ban. **Do not quote secondary trade reporting on Korea's scope
+  without the amended Enforcement Decree.**
+
+### LATAM
+
+**The position: the broadest written scope in the world, and the only region actively unwinding it.**
+Chile's Ley 20.606 + Decreto 13/2015 bans advertising of "ALTO EN" products directed at under-14s, with a
+daytime restriction on television and cinema; Argentina's **Ley 27.642** + Decreto 151/2022 prohibits
+advertising, promotion and sponsorship of any product carrying **≥1 warning seal** to minors — explicitly
+including **digital media, licensed characters and cartoon characters**, plus a ban in **school
+environments**; Mexico pairs NOM-051 with child-directed restrictions; Brazil regulates advertising and
+front-of-pack **separately and independently**, with the Child and Adolescent Rights framework invoked in
+litigation against child-targeted digital food marketing.
+
+**Then 2026 happened twice.** On **2026-08-20 Chile's Supreme Court annulled Decreto N°24 (MINSAL)**, the
+instrument imposing the new mandatory warning message in advertising, for want of reasoning — **pack seals
+unaffected**. In **May 2026 Argentina's Executive sent Congress a bill to repeal Ley 27.642 entirely**,
+octagons and advertising restrictions together (**passage unconfirmed — see `G88-4`**).
+
+- 🥇 **The cheapest eligibility engine on the plane is the LATAM one, and it is a boolean.** Chile and
+  Argentina gate on *"does this product carry at least one warning seal"* — a fact already printed on the
+  pack and already present in Open Food Facts for many SKUs. **No nutrient arithmetic required, and it is
+  the SAME boolean in both countries.** Build it once, sell it twice.
+- 🥇 **Argentina is the only jurisdiction in the world whose statute names influencers and licensed
+  characters in the operative text**, and whose implementing decree supplies a usable "directed at minors"
+  test (does the communication include elements of interest and appeal to minors; children appearing in a
+  family scene with adults does **not** count). That is a specified classifier with a published rule — and
+  **nothing open implements it**.
+- 🔵 **Regulatory volatility is itself the pitch here, properly framed.** With a repeal bill pending and a
+  decree struck down, the deliverable a client can commit to is **a rules-as-data layer that survives the
+  rule changing** — not a hard-coded compliance gate. The seals are stable (both the court and the repeal
+  debate leave packaging alone); the *advertising* layer is not.
+- ⚠️ **Never tell a LATAM client the direction of travel is tightening.** On this plane, in this region, in
+  this year, it is the opposite — and a court and an executive both said so in writing.
+
+## Citability & gaps — pass 88 addendum (2026-12-09): the product-category ad-eligibility plane
+
+- **`G88-1` Every primary legal source on this plane was UNREACHABLE from this session.** `legislation.gov.uk`,
+  `bcn.cl`, `law.go.kr`, `dof.gob.mx`, `legisquebec.gouv.qc.ca`, `asa.org.uk`, `gov.uk`,
+  `world.openfoodfacts.org` and `iabtechlab.com` all fail — the shell with
+  `curl: (56) CONNECT tunnel failed, response 403`, `WebFetch` with `ENOTFOUND`, and **no `getent hosts`
+  record**, while `raw.githubusercontent.com` resolves and returns 200 (🟢 positive control). **Every legal
+  statement in this pass therefore rests on secondary sources — law-firm notes, trade press, regulator
+  summaries and academic reviews — and NONE of it was read against the instrument text.** Classify before
+  concluding: healthcare `c28`'s EUR-Lex failure was DNS `ENOTFOUND`; this is proxy refusal. Different
+  mechanism, same blindness.
+- **`G88-2` The UK commencement date is reported, not verified.** SI 2024/1266 **as made** comes into force
+  **2025-10-01**. The date everyone cites — **2026-01-05** — required an amending instrument, named in one
+  law-firm note as the *Communications Act 2003 (Restrictions on the Advertising of Less Healthy Food)
+  (Effective Date) (Amendment) Regulations 2025*. **Its SI number is not confirmed**; one secondary source
+  lists `SI 2025/641` in a footnote without labelling it. 📌 **Cite 2026-01-05 as the operative date — the
+  trade and the ASA both act on it — but flag the instrument as unverified.**
+- **`G88-3` Korea's amended Enforcement Decree was not read.** Effective date computed as "six months after
+  promulgation on 2025-08-05" ⇒ ≈ February 2026, **from a trade report, not the decree**. A 2026 USDA FAIRS
+  document still describes the old scope.
+- **`G88-4` Argentina's repeal bill status is unknown.** Sources confirm the Executive sent it in May 2026;
+  **none confirms passage, committee stage or a vote.** Treat Ley 27.642 as **in force** until shown
+  otherwise, and say so to a client.
+- **`G88-5` Chile's phase-in date is contradictory.** One source states the advertising restrictions "have
+  applied since 2026-07-07"; Decreto 13/2015 is described elsewhere as a three-stage entry into force from
+  2016. **Not resolved in this pass.**
+- **`G88-6` No market size exists for this segment, from anyone.** See the addendum above. The six adjacent
+  figures measure four different things; the one vendor estimate that could be checked disperses **1.21×
+  against itself** on regional share.
+- **`G88-7` Mexico and Brazil are under-measured here.** NOM-051's advertising-hours provisions and Brazil's
+  CONANDA/ANVISA split were found only in academic summary. `"junk food" advertising` → **0** repositories;
+  no Mexican or Brazilian implementation of anything on this plane was found.
+- **`G88-8` Alcohol and gambling advertising were scoped IN and measured only shallowly.**
+  `gambling advertising` → 5 repositories, **all 0★, none compliance tooling** (an fMRI study, an affiliate
+  site, a poster classifier, a consumer-behaviour study, an SIR simulation). `alcohol` returned no on-plane
+  tooling. The HFSS half of the plane carries this pass; **the alcohol and gambling halves are an
+  acknowledged under-measurement, not an absence.**
+- **`G88-9` Forge coverage: GitHub only.** Per healthcare `T92` and pass 87's `T166`, software on this plane
+  may live elsewhere — in particular, regulator- and academic-published NPM calculators are plausibly on
+  institutional sites or in journal supplements rather than any forge. **Not checked: GitLab, Bitbucket,
+  OSF, Zenodo, journal supplementary material.** A GitHub-only census on this plane would under-count the
+  arithmetic layer specifically.
+- **`G88-10` Star, fork and licence values are point-in-time, measured 2026-12-09** with
+  `search/repositories?q=repo:owner/name` — **not** with `curl -sI`, which returns **403** for live
+  `github.com` repository URLs in this environment (`T173`). Re-measure; never carry forward.

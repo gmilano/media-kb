@@ -10,6 +10,111 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 88: **the fleet's whole-file licence hashing is retired. Apache-2.0 collapses to ONE constant across five owners whose files differ by 797 bytes; MIT collapses to ONE constant across six owners whose files differ by 13 bytes and not one of which is pass 87's "canonical" 1,071 B**
+
+### 🥇🥇🥇 Apache-2.0 — the anchor belongs to the LICENCE, not to the FILE
+
+🟢 **Control first: I re-downloaded the fleet anchor (`pymedphys/pymedphys`) and got 11,357 B / 1,581 w /
+201 l, `md5raw 86d3f3a95c32`, `sha256ns ddacef491153` — the fifth independent owner to reproduce healthcare
+`T91` exactly. The instrument was sound before I used it.**
+
+| Owner | Bytes | Words | Lines | CR | whole-file `md5raw` | **`T176` body hash** |
+|---|---|---|---|---|---|---|
+| `pymedphys/pymedphys` | 11,357 | 1,581 | 201 | 0 | `86d3f3a95c32` | **`c3716932c584`** |
+| `Chinachu/Mirakurun` | 11,558 | 1,581 | 201 | **201** | `c4082b6c254c` | **`c3716932c584`** |
+| `appium/appium` | 11,387 | **1,582** | 201 | 0 | `0faa95387869` | **`c3716932c584`** |
+| `openfoodfacts/openfoodfacts-dart` | **11,345** | 1,578 | **200** | 0 | `14fd0076e69e` | **`c3716932c584`** |
+| `prebid/Prebid.js` | **10,761** | 1,495 | **191** | 0 | `d1f9638f7c2a` | **`c3716932c584`** |
+
+**Spread 797 B. Five distinct whole-file hashes. One body hash.**
+
+```bash
+tr -d '\r' < LICENSE | sed -n '1,/END OF TERMS AND CONDITIONS/p' | tr -d '[:space:]' | sha256sum | cut -c1-12
+#  canonical Apache-2.0  =>  c3716932c584
+```
+
+**Why the whole file could never work:** the canonical Apache-2.0 file ends with an *APPENDIX whose own text
+instructs you to edit it* ("replace the fields enclosed by brackets with your own identifying information").
+Every variant the fleet has chased is an edit inside that region:
+
+- `Mirakurun` — CRLF throughout (`11,558 − 11,357 = 201 = line count`, pass 87's `T160`)
+- `appium` — appendix placeholder filled in (`+30 B`, `+1 word`)
+- `openfoodfacts-dart` — appendix filled in **−9 B**, URL line re-indented **−2 B**, **no EOF newline −1 B** = **−12 B**, and that last byte is the entire `−1` line count. Lines 1–177 are byte-identical to the anchor (`md5 cb260e3dd906`).
+- `Prebid.js` — the `APPENDIX:` heading and its 8-line instruction paragraph **deleted**, replaced by the filled-in notice (`grep -c APPENDIX` → **0**). Lines 1–177 byte-identical (`md5 cb260e3dd906`). **GitHub still badges it Apache-2.0.**
+
+📌 **`T176` supersedes `T160` and `T161` as an identity test.** Keep `T160` only as triage when you have byte
+counts but not the bytes. 📌 **`T177`: a one-line deficit with `wc -l` = 200 is a missing EOF newline —
+check `tail -c 1`, not the licence text.**
+🔴 **Fails safe, not silently:** with no `END OF TERMS AND CONDITIONS` line, `sed` prints the whole file and
+the constant simply does not match. Controls: MIT through the same pipe → `c55e4f373d60`; an LGPL notice →
+`1d1b19325676`.
+
+### 🥇🥇 MIT — pass 87's "canonical 1,071 B" is an instance, not a constant
+
+Six genuine MIT files on this plane, all 21 lines, all with the warranty and liability clauses intact:
+**1,063 / 1,064 / 1,070 / 1,072 / 1,074 / 1,076 bytes. None is 1,071.** `diff` between any two returns
+**exactly one line — line 3, the copyright line.** (Line 1 is the title, line 2 is blank.)
+
+```bash
+tr -d '\r' < LICENSE | grep -v '^Copyright' | tr -d '[:space:]' | sha256sum | cut -c1-12
+#  canonical MIT (GitHub template wording)  =>  244c9ed9d8b2     [6/6 owners]
+```
+
+⚠️ **The trap that looks like a finding:** `tail -n +2` strips the **title**, not the copyright line, and
+yields six different hashes. Match the line, do not count it.
+🟢 Controls: truncated MIT → `eee0b410d0f9`; a three-line fake → `c55e4f373d60`.
+
+📌 **MIT can have no byte anchor, ever.** Its only variable region is mandatory (the copyright holder), so
+byte identity is the wrong question. `T178` is the right one. This closes the thread legal `pass 31` opened
+from the other side — there it was the AGPL differing in three bytes (`http` vs `https`); here it is MIT
+differing in thirteen for a reason the licence requires.
+
+### 🔴 `T174` / `T179` — two new ways a licence breaks, both on the same 480★ repository
+
+`openfoodfacts/openfoodfacts-python`, the Python client to the plane's product data:
+
+1. **Its `LICENSE` is 16 bytes and contains a PATH:** `LICENSES/MIT.txt`. REUSE/SPDX directory layout.
+   GitHub's detector returns **NOASSERTION**. 📌 **`T174` — the tenth catalogued cause of NOASSERTION: the
+   LICENSE file is a POINTER.** Test: `wc -c` ≤ 40 and content matches `^LICENSES/`.
+2. **The file it points to is a CORRUPTED MIT.** 1,182 B / 184 w / 23 l, and the warranty sentence is
+   **duplicated**, with the duplicate ending `EXPRESS ORG` instead of `EXPRESS OR`:
+
+```
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS ORG
+```
+
+   Delete that one spurious line and the remainder is **byte-identical to canonical MIT** — 859 characters
+   whitespace-deleted on both sides. Nothing was removed; the grant stands.
+
+📌 **`T179`: a length SURPLUS is as diagnostic as a deficit, and the mirror of healthcare `c28`.** `c28`
+found MIT **minus** the liability clause (746 B). This is MIT **plus** a garbled duplicate of the warranty
+clause (1,182 B). Together: **no length statistic, in either direction, tells you whether the operative text
+survived. Only a clause-level diff does** — which settles the question financial `pass 28` left open.
+
+### 🔴 `T173` — THE VERIFICATION METHOD IN THE RUN INSTRUCTIONS DOES NOT WORK IN THIS ENVIRONMENT
+
+The instruction is *"verify every URL before writing it (`curl -sI`)"*. Measured:
+
+| URL | `curl -sI` | Truth |
+|---|---|---|
+| `https://raw.githubusercontent.com/prebid/Prebid.js/master/LICENSE` | **200** | 🟢 positive control — HEAD and curl both work |
+| `https://github.com/prebid/Prebid.js` | **403** | **1,624★, pushed today, unquestionably alive** |
+| `https://api.github.com` | 400 | |
+| `https://www.legislation.gov.uk/...` | `000` / `curl: (56) CONNECT tunnel failed, response 403` | outside the allow-list |
+| `https://world.openfoodfacts.org/data` | same | outside the allow-list |
+
+**`curl -sI` returns 403 for every `github.com/<owner>/<repo>` URL in this session.** Followed literally,
+the instruction would mark every repository row in all twelve KBs as dead. 📌 **`T173`: verify a GitHub repo
+with `search/repositories?q=repo:owner/name`, or with a 200 from `raw.githubusercontent.com/owner/name/BRANCH/LICENSE`.
+Never with `curl -sI https://github.com/...`.**
+
+🔵 **And a second egress signature for the fleet's records.** Healthcare `c28` measured EUR-Lex as
+**`ENOTFOUND`** (DNS). This session's non-allow-listed hosts fail as **`CONNECT tunnel failed, response
+403`** (proxy refusal) *and* produce no `getent hosts` record, while `raw.githubusercontent.com` resolves to
+`185.199.111.133`. Two different mechanisms, same user-visible result. 📌 **Classify the failure before
+concluding a source is gone: `curl -v` for the tunnel line, `getent hosts` for DNS.**
+
 ## 2026-12-09 — pass 87: **the fleet's Apache-2.0 byte anchor FAILS on this plane and both causes are cosmetic and one-line testable — plus forge blindness in a SECOND form: binaries on GitHub, source nowhere**
 
 ### 🥇🥇🥇 The anchor broke, and the arithmetic says exactly why

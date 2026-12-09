@@ -8032,3 +8032,132 @@ on the first screen of which device on which date — and survives a regulator a
 Australia's framework binds the **manufacturer**; the UK's binds the **platform**; Germany's privileges a
 **ranked list**; Canada's asks for **transparent measurement** and forbids mandating the algorithm.
 Four regimes, one rig, four different definitions of who is audited — `Pattern 263`.
+
+## Pass 88 (2026-12-09) — the product-category ad-eligibility & audience-gating plane: **the duty's own acronym belongs to a different industry (964 repositories of Ansys electromagnetics), and the arithmetic the duty actually turns on exists in exactly TWO repositories — both 0★, both younger than 90 days, and neither carries a usable licence**
+
+**The plane.** Not *whether* an ad is truthful (pass 80, clearance) and not *who* may see a political ad
+(pass 74). This plane is the question **"may this ad, for this product, be shown to this audience, at this
+time?"** — the product-category restrictions: less-healthy food and drink (HFSS), alcohol, gambling. It is the
+only plane this KB has measured where the regulated decision is a **deterministic numeric function of product
+data**: you compute a nutrient-profile score from the nutrition panel, compare it to a threshold, and the ad
+is either lawful or unlawful. No judgement, no taste — arithmetic.
+
+And the four regions mandate **four incompatible arithmetics over the same nutrition panel**: UK NPM
+2004/05, Chile/Argentina warning-seal thresholds, Mexico NOM-051, Singapore Nutri-Grade, Korea's EDNP
+criteria. One product, one nutrition panel, five verdicts.
+
+### 🔴 The agent tier, measured — and the measurement needed a new instrument first
+
+Every count below is `search/repositories` on 2026-12-09, **with the phrase quoted** (see `T171` in
+`repos/trending.md` — unquoted multi-word queries on GitHub are not what pass 87 thought they were):
+
+| Query | total_count | Genuine on-plane |
+|---|---|---|
+| `"HFSS advertising"` | **0** | 0 |
+| `HFSS advertising` (unquoted) | **0** | 0 |
+| `"blocked advertiser categories"` | **0** | 0 — *this is the OpenRTB field the duty would ride on* |
+| `openrtb bcat` | **0** | 0 |
+| `"ad product taxonomy"` | **0** | 0 — *IAB's own taxonomy name* |
+| `"junk food" advertising` | **0** | 0 |
+| `"food marketing" monitoring children` | **0** | 0 |
+| `"advertising code" compliance` | **0** | 0 |
+| `"watershed" advertising` | **0** | 0 |
+| `"pre-clearance" advertising` | **0** | 0 |
+| `food advertising children` | **0** | 0 |
+| `"nutrient profiling model"` | **4** | **2** |
+| `nutrient profiling model` (unquoted) | 18 | 2 |
+| `"advertising compliance"` | 25 | 4 |
+| `"ad compliance"` | 277 | 5 |
+| `"content taxonomy" IAB` | 10 | 8 — the cleanest token on the plane |
+
+🟢 **Negative control (pass 257 discipline): `zqxwvfindability` → 0.** The instrument does return true zeros,
+so the eleven zeros above are measurements and not a broken query.
+🟢 **Positive control: `"real time bidding"` → 931, `advertising` → 25,548.** The vocabulary is not the
+problem.
+
+### 🥇 The new contamination class: the duty's acronym is OWNED BY ANOTHER ENGINEERING DOMAIN
+
+`HFSS` alone returns **964 repositories** — and every one of the top eight is **Ansys HFSS, the
+high-frequency electromagnetic simulator**: `qiskit-community/qiskit-metal` (444★ Apache-2.0),
+`zlatko-minev/pyEPR` (214★), `yuip/hfss-api` (123★ GPL-2.0), `mradway/hycohanz` (110★ BSD-2-Clause).
+
+This is **not** pass 39's "generic English is worthless" defect. The token is rare, specific and
+unambiguous — it just denotes something else. 📌 **`T171a`: before publishing a zero on an acronym, run the
+acronym ALONE. A large count with a coherent off-topic top-8 means the token is occupied, not that the
+plane is busy — and it means no amount of query tuning on that acronym will ever reach your plane.**
+
+### Tier 1 — permissive, active, safe to build on (verified 2026-12-09)
+
+| Repo | ★ / forks | Licence | created | pushed | What it gives this plane |
+|---|---|---|---|---|---|
+| [prebid/Prebid.js](https://github.com/prebid/Prebid.js) | 1,624 / 2,441 | **Apache-2.0** | 2015-07-19 | **2026-12-09** | The enforcement point. Client-side auction where a category block can actually be applied. |
+| [prebid/prebid-server](https://github.com/prebid/prebid-server) | 596 / 992 | **Apache-2.0** | 2017-04-17 | **2026-12-09** | Server-side auction; where a per-jurisdiction eligibility rule belongs. |
+| [openfoodfacts/openfoodfacts-dart](https://github.com/openfoodfacts/openfoodfacts-dart) | 233 / 93 | **Apache-2.0** | 2018-09-15 | 2026-12-05 | The only permissive client to the plane's product-data substrate. |
+| [IABTechLab/iab-mapper](https://github.com/IABTechLab/iab-mapper) | 23 / 4 | **BSD-2-Clause** | 2025-09-09 | 2026-11-02 | Content Taxonomy 2.x → 3.0 mapping, deterministic then fuzzy. The only permissive repo under either IAB org. |
+| [vogloblinsky/nutrition-web-components](https://github.com/vogloblinsky/nutrition-web-components) | 11 / 2 | **MIT** | 2019-01-18 | 2023-01-03 | NOVA and Nutri-Score badge rendering. Stale three years, but tiny and correct. |
+| [adtonos/iab-cat-tax-map](https://github.com/adtonos/iab-cat-tax-map) | 0 / 0 | **MIT** | 2025-08-24 | 2026-09-14 | Maps between IAB taxonomy versions. 0★ but maintained this year. |
+| [iPullRank-dev/iab-taxonomy](https://github.com/iPullRank-dev/iab-taxonomy) | 3 / 0 | **MIT** | 2022-01-25 | 2022-01-25 | IAB Content Taxonomy as JSON. A data file, not code. |
+| [SE0831/yakkihou-checker](https://github.com/SE0831/yakkihou-checker) | 0 / 0 | **MIT** | 2025-10-07 | 2025-10-07 | Detects ad copy that may breach Japan's 薬機法 / 景品表示法. **The only MIT ad-compliance checker on the plane.** |
+| [gbesse/jev-brandsafety](https://github.com/gbesse/jev-brandsafety) | 0 / 0 | **MIT** | 2026-09-21 | 2026-10-22 | Page-context classification against advertiser-owned policy; maps to IAB Content Taxonomy 3.1. |
+| [mahmoudabdelnaby1/ai-ad-visual-brand-safety-guard](https://github.com/mahmoudabdelnaby1/ai-ad-visual-brand-safety-guard) | 0 / 0 | **MIT** | 2026-10-31 | 2026-10-31 | 25-point visual QA rubric for AI-generated ad creative, MENA/GCC framing. Prompts and rubric, not a model. |
+
+**Ten rows. Three of them have more than 20★, and the two that matter most (`Prebid.js`, `prebid-server`)
+are not about this duty at all — they are the place you would enforce it.**
+
+### Tier 2 — real, but the licence or the staleness constrains client work
+
+| Repo | ★ | Licence | pushed | Constraint |
+|---|---|---|---|---|
+| [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1,225 | **AGPL-3.0** | 2026-12-09 | Product Opener — the engine that computes the scores. AGPL: network copyleft, so a hosted eligibility API built on it must publish. |
+| [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver) | 1,528 | **GPL-2.0** | 2026-12-08 | The most-starred open ad server; copyleft, and not where modern programmatic eligibility is decided. |
+| [openfoodfacts/openfoodfacts-python](https://github.com/openfoodfacts/openfoodfacts-python) | 480 | **NOASSERTION** (really MIT — see below) | 2026-12-06 | Invisible to every licence scanner. See `repos/trending.md` `T174`. |
+| [openfoodfacts/openfoodfacts-ai](https://github.com/openfoodfacts/openfoodfacts-ai) | 279 | **NONE** | 2026-12-06 | A tracking repo for AI projects, no licence file. |
+| [InteractiveAdvertisingBureau/openrtb](https://github.com/InteractiveAdvertisingBureau/openrtb) | 531 | **NONE** (no file at all) | 2026-11-11 | The bidding protocol that carries `bcat`. No LICENSE on `main` or `master`. |
+| [InteractiveAdvertisingBureau/Taxonomies](https://github.com/InteractiveAdvertisingBureau/Taxonomies) | 231 | **NONE** (no file at all) | 2026-12-03 | Content / Ad Product / Audience taxonomies. The category vocabulary the duty needs. No LICENSE file. |
+| [openfoodfacts/robotoff](https://github.com/openfoodfacts/robotoff) | 119 | **AGPL-3.0** | 2026-12-06 | Real-time prediction service over Open Food Facts. |
+| [food-nutrients/nutri-score](https://github.com/food-nutrients/nutri-score) | 33 | **NONE** | 2023-01-04 | A Nutri-Score calculator, unlicensed and dormant three years. |
+| [becpg/becpg-community](https://github.com/becpg/becpg-community) | 33 | **NOASSERTION** = **LGPL-3.0-or-later** (read from the 701 B notice) | 2026-11-24 | Open-source PLM for food & beverage incl. labelling. Linkable, not forkable-proprietary. |
+| [BhavinM/brand-sentinel](https://github.com/BhavinM/brand-sentinel) | 0 | **NOASSERTION** = **PolyForm Noncommercial 1.0.0** | 2026-09-23 | 🔴 **NOT open source.** A YAML-rule guard for FTC / UK ASA / CMA ad claims that a roundup will call "MIT-ish". Unusable for client work. |
+| [garam918/AI_AdChecker](https://github.com/garam918/AI_AdChecker) | 1 | **NONE** | 2026-09-20 | Korean advertising-compliance pre-screening. |
+| [evan-grayaj9008/cap231-checker-2026](https://github.com/evan-grayaj9008/cap231-checker-2026) | 0 | **GPL-3.0** | 2026-08-23 | Hong Kong Cap. 231 (Undesirable Medical Advertisements) review aid. |
+| [abelsingapore/clearpost](https://github.com/abelsingapore/clearpost) | 0 | **NONE** | 2026-07-24 | Singapore sponsored-post disclosure checker. |
+| [achernov-boop/meta-ad-compliance-checker](https://github.com/achernov-boop/meta-ad-compliance-checker) | 0 | **NONE** | 2026-10-06 | Audits static ad images against Meta's ad policies — platform policy, not statute. |
+| [srikara202/youtube-ad-compliance-checker](https://github.com/srikara202/youtube-ad-compliance-checker) | 0 | **NONE** | 2026-11-17 | Same shape, YouTube policy. |
+| [chrisjvargo/brand-safety-lab](https://github.com/chrisjvargo/brand-safety-lab) | 0 | **NONE** | 2026-10-13 | University coursework; tags GARM categories. GARM itself was discontinued 2024-08-08. |
+
+### 🥇🥇 The middle layer: the arithmetic the duty turns on is TWO repositories
+
+| Repo | ★ | Licence | created | What it is |
+|---|---|---|---|---|
+| [Reyanda/uknpm](https://github.com/Reyanda/uknpm) | **0** | **NOASSERTION** | **2026-10-14** | **UK Nutrient Profile Model (NPM) and Healthiness Assessment Frameworks** — the only implementation on GitHub of the arithmetic the UK duty turns on. |
+| [NPM-N/NPM-N-Calculator](https://github.com/NPM-N/NPM-N-Calculator) | **0** | **NONE** | **2026-09-19** | Nutrient Profile Model for **Nigeria**. |
+
+Both **0★ / 0 forks**. Both created **inside the last 90 days**. The UK duty commenced **2026-01-05** — so
+for the first nine months in which it was binding law, the function it turns on had **no public
+implementation at all**, and the one that now exists arrived with a LICENSE file containing **no licence**:
+
+```
+$ curl -s https://raw.githubusercontent.com/Reyanda/uknpm/main/LICENSE | wc -c
+64
+$ cat -A LICENSE
+YEAR: 2026$
+COPYRIGHT HOLDER: Geoffrey Manda, Nutrition Research$
+```
+
+📌 **`T172` — a NEW cause of NOASSERTION, the ninth this KB has catalogued, and the first that is an
+ABSENCE rather than a modification: the GitHub licence-template FILL-IN HEADER committed WITHOUT THE LICENCE
+BODY.** 64 bytes, two lines, no grant, no warranty disclaimer, no permission. Not AGPL hiding, not a PDF,
+not a compile flag — **nothing at all**. Cheap test: `wc -c LICENSE` under ~200 B on a repo badged
+NOASSERTION, then `grep -ci 'permission\|warranty'` → 0.
+
+### The jurisdictional skew nobody would predict
+
+Of the seven **jurisdiction-specific** ad-compliance checkers on GitHub, **four are APAC** (Japan 薬機法,
+Korea, Hong Kong Cap. 231, Singapore), two are **platform policy** (Meta, YouTube — not law at all), one is
+**US/UK claims** and is PolyForm Noncommercial. 🔴 **Zero are for the UK HFSS duty — the only instrument on
+this plane that switched ON in 2026.** And the MENA visual-safety guard is the only one addressing
+creative *imagery* rather than copy.
+
+⇒ The agent layer is not merely thin. It is **thin, 2026-vintage, ≤1★ across the board, and pointed at the
+wrong jurisdictions.** The star ceiling of the entire jurisdiction-specific agent tier on this plane is
+**1★** (`garam918/AI_AdChecker`).

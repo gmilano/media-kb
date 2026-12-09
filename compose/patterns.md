@@ -13963,3 +13963,148 @@ echo "$T unquoted=$u quoted=$q survival=$(python3 -c "print(f'{$q/$u:.1%}')")"
 **Survival ≈ 2–6 %** ⇒ it was never a phrase; GitHub was relevance-matching common words across README prose, and quoting is the whole fix (`trusted flagger` 361→9; `statement of reasons` 126→7). **Survival > 90 %** ⇒ the phrase is a genuine term of art **in another domain** and quoting will never help (`grievance redressal` 1,313→1,257, where the top eight are Indian student complaint-desk CRUD apps). Only a domain qualifier helps then. 📌 **Never report the unquoted figure.** I ran this census unquoted first and the top eight hits for the DSA's core artefact were copies of the **Bee Movie script**; it was convincing, and it was wrong.
 
 **(c) Normalise the Apache-2.0 leading-newline variant instead of flagging it.** `tail -c +2 LICENSE | md5sum` turns the 11,358 B variant into the canonical `md5raw 86d3f3a95c32`. And keep the two recipes apart: **`sha256ns` (whitespace-stripped) identifies the licence TEXT; `md5raw` detects FILE drift.** Never compare one against the other's published anchor.
+
+## Pattern 281 — The as-run minutage auditor: the plane's flagship, and nothing open does it (pass 91, 2026-12-09)
+
+**Problem.** A broadcaster must prove that advertising stayed under a ceiling — 25% of the broadcast day in
+Brazil, 18% of channel airtime in Mexico, 20% of 06:00–18:00 and of 18:00–24:00 in the EU, 10.5/12 minutes
+per hour in US children's programming. The duty is **arithmetic over a log**, and **no open-source project
+on Earth performs it** (7 of 10 census tokens returned exact zero this pass).
+
+**Wiring, all permissive, no copyleft linked:**
+
+1. **Ingest the as-run log.** It is a file. `ElvishArtisan/rivendell` (GPL-2.0) and `9eye9/9eye` (AGPL-3.0)
+   write one; `libretime/libretime` (AGPL-3.0) writes one. **Read it, never link it** — this is what keeps
+   the product proprietary. Parse to a normalised event stream: `start_utc`, `duration_ms`, `class`
+   (programme / spot / promo / sponsorship / filler), `asset_id`.
+2. **Recover true durations** with [MediaArea/MediaInfo](https://github.com/MediaArea/MediaInfo)
+   (**BSD-2-Clause**, 2,089★) and [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) (**MIT**, 671★). The
+   log's scheduled duration and the asset's real duration differ — and the regulator counts what aired.
+3. **Reconcile against the cue stream** with
+   [Comcast/scte35-js](https://github.com/Comcast/scte35-js) (**Apache-2.0**, 52★). `CUE-OUT`/`CUE-IN`
+   pairs give you break boundaries independent of the log, so two sources must agree before you certify.
+   **Do not use `futzu/threefive`** (MIT but dead 25 months) or `futzu/SCTE-35_HLS_x9k3` (**no licence**).
+4. **Apply the rule as a configurable denominator**, not a constant. Four shapes, and they are not
+   interchangeable: per-clock-hour (US children's), per-window (EU, two windows with different bounds),
+   per-broadcast-day (Brazil 25%, Mexico 18%), per-day-with-exclusions (South Korea 20% **excluding
+   pre/post-roll and fillers**). 🔴 **The exclusion list is part of the rule. A 20% cap that excludes
+   fillers is looser than a 17% cap that does not.**
+5. **Emit the breach record with its evidence**: rule id, window bounds, numerator, denominator, the
+   contributing events, and the asset hashes. That bundle — not the pass/fail — is the deliverable.
+
+🥇 **Why this sells:** in the US the records-and-certification duty is explicit (47 CFR § 76.225 record
+keeping; annual filing, quarterly having been eliminated) and enforcement runs through **consent decrees
+with multi-year compliance plans** — a recurring, auditable obligation. In Brazil **Portaria Anatel nº 3164
+of 22 May 2026** lists the 25% limit as an inspection item. **Both buyers need a defensible report on a
+schedule, which is a service with margin, not a licence sale.**
+
+## Pattern 282 — The loudness attestation pipeline, built now for a bill that would make the software itself the defence (pass 91, 2026-12-09)
+
+**The opportunity, stated precisely.** **S. 5763** (*Commercial Advertisement Loudness Mitigation
+Modernization Act of 2026*) is reported to extend loudness rules to streaming with a **"rebuttable
+presumption"**: a service using **approved equipment and software** would be presumed compliant unless
+evidence suggests otherwise. ⇒ 📌 **First instrument in 91 passes under which RUNNING THE MEASUREMENT IS THE
+LEGAL POSITION.** ⚠️ **It is a BILL.** So is **H.R. 11061** (Jayapal, 18 Nov 2026). **California SB 576**
+already extends CALM-style caps to streaming, **effective 1 July 2026**.
+
+**Wiring — fully permissive, which matters because the artefact must be auditable by a third party:**
+
+1. **Measure** with [jiixyj/libebur128](https://github.com/jiixyj/libebur128) (**MIT**, `COPYING` 1,059 B,
+   504★) for ITU-R BS.1770 / EBU R 128 in C, or
+   [csteinmetz1/pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) (**MIT**, 1,076 B, 798★) in Python
+   for the analysis harness. Batch-scan with [ghedo/loudgain](https://github.com/ghedo/loudgain)
+   (**BSD-2-Clause**, `COPYING` 1,327 B).
+2. **Segment programme vs commercial** using the SCTE-35 cue pairs from Pattern 281 step 3, so you compute
+   **per-break** loudness against the **surrounding programme** — which is what the rule actually compares
+   ("not boosting the average volume of commercials beyond the programs they accompany", measured against
+   **ATSC A/85**).
+3. **Generate break inventory deterministically** for regression tests with
+   [Eyevinn/test-adserver](https://github.com/Eyevinn/test-adserver) (**Apache-2.0** — note the file is the
+   **572 B short-form notice**, not the 11,357 B grant; the grant applies by incorporation).
+4. **Sign and retain.** Measurement + tool version + input hashes + timestamp. Under a rebuttable-presumption
+   regime that record *is* the defence; under today's complaint-driven FCC regime it is what answers a
+   complaint in one email.
+
+🔴 **Honest sizing of today's risk:** the CALM Act is **16 years old with no publicly reported financial
+penalty against a TV station** — the FCC does not monitor, it responds to complaints, and enforcement has
+not gone beyond warnings. **Sell this as streaming-readiness and brand risk, not as present federal
+exposure.** 🥇 **The reason to build it in 2026 is the pending presumption, plus California's live date.**
+
+## Pattern 283 — Implement Brazil's published stopwatch method, because the method is the specification (pass 91, 2026-12-09)
+
+**The find.** Anatel's now-revoked **Portaria 958/2014** documented the actual timing methodology for the
+**art. 124, Lei 4.117/1962** ceiling of **25% of total programming**, with a worked example: a broadcaster
+transmitting **12 hours a day may carry 3 hours** of advertising. **Portaria nº 3164 of 22 May 2026** keeps
+the 25% daily limit as an inspection item. **Ancine Instrução Normativa 100** applies the same 25% to pay-TV
+**with additional prime-time limits**.
+
+**Why this is the best starting point on the plane:** a published, worked, government stopwatch method is a
+specification you can implement line by line and defend in front of the inspector who wrote it. Everywhere
+else on this plane you are inferring the method from the ceiling.
+
+**Wiring:** Pattern 281's steps 1–3 unchanged; replace step 4's denominator with *total daily programming as
+transmitted*, and add a second, stricter prime-time accumulator for pay-TV obligees under IN 100. Output in
+Portuguese, with the article cited per breach row. ⚠️ **`G91-6`: I did not read Portaria 3164, Portaria 958,
+IN 100 or art. 124 in the primary source** — the DNS frontier blocks `gov.br`. **Verify the numeric method
+against the Anatel text before implementing.**
+
+## Pattern 284 — The FCC children's-programming certification pack (pass 91, 2026-12-09)
+
+**The duty is the narrowest on the plane and the only one with explicit paperwork**: commercial matter in
+programming directed at children ≤12 limited to **10.5 min/hr weekends, 12 min/hr weekdays**; cable and
+satellite operators bound equally and **required to keep records verifying compliance** (47 CFR § 76.225);
+filing now **annual** (2025 documentation was due **30 January 2026**).
+
+**Wiring:** Pattern 281, with three additions —
+(a) a **programme-classification step** ("directed at children ≤12"), which is a judgement, not arithmetic —
+this is where an LLM reviewer with a published-criteria prompt and an evidence trail earns its place;
+(b) a **weekday/weekend denominator switch**, the only rule in the pass where the ceiling changes by day type;
+(c) an **annual filing bundle** with per-hour detail retained for the full record period.
+
+🥇 **Pitch it against the enforcement shape, not the fine.** The live docket is consent decrees: the FCC
+**dropped its Entravision children's-TV commercial-limit investigation and cleared 19 station renewals** by
+consent decree (reported 1 Dec 2026), after **Univision's 2025 settlement**; a 2024 **Sinclair** order
+describes an **$8,000 base forfeiture**, noting others were **fined as high as $140,000**. **A consent decree
+means a multi-year compliance plan — a recurring engagement, not a one-off remediation.**
+
+## Pattern 285 — The EU two-window accumulator, and why an hourly counter is the wrong build (pass 91, 2026-12-09)
+
+🔴 **Build this from the 2018 text, not from a compliance guide.** The AVMSD **hourly** 20% cap was
+**abolished in 2018**. The operative rule is **20% of 06:00–18:00 and 20% of 18:00–24:00**, calculated
+within each window. A commercial clearance guide **last synced March 2026 still publishes the hourly rule**.
+
+**Engineering consequence:** two accumulators with **different bounds and different denominators** (12 h and
+6 h), each resettable at its own boundary, with spots attributed by *air time* and not by *schedule slot*.
+An hourly counter will report breaches that are not breaches and miss window-level breaches that are.
+
+⚠️ **And put a review clock in the design.** Under **Article 33** the Commission owes an ex-post evaluation
+report, **with proposals for revision where appropriate, by 19 December 2026**; consultation ran **10 Feb →
+1 May 2026**; stated aims include **streamlining advertising rules**; the **European Media Board** (30 July
+2026) proposed **extending advertising obligations to VSPs and on-demand services**. 📌 **Make the rule a
+configuration row with a validity interval, never a constant — on this plane, in this region, the
+denominator is the thing most likely to change inside a project's lifetime.**
+
+## Pattern 286 — The substrate-selection guard: six checks that would have caught every licence trap in this pass (pass 91, 2026-12-09)
+
+Run this before any repo enters a client proposal. Each check caught a real defect **this pass**.
+
+1. **Resolve the slug by NAME, compare `full_name`.** `git ls-remote` **and**
+   `raw.githubusercontent.com` both **follow GitHub's rename redirects** — `mrtero22/9eye` and `9eye9/9eye`
+   return **byte-identical** licence files. **Readable at `raw` + 422 in `search/repositories` = a RENAMED
+   repo** (`T176`). Only the name resolution tells you.
+2. **Assert `len(items) == len(slugs_sent)`.** A multi-slug `repo:` query **silently drops** unsearchable
+   slugs with HTTP 200 and no error — **20% of this pass's first batch vanished without warning** (`T167`).
+3. **`wc -c` the licence file before believing its title.** MIT under ~1,000 B is mutilated (healthcare
+   `T93`); **Apache-2.0 near ~570 B is the short-form NOTICE, not the 11,357 B grant** (`Eyevinn/test-adserver`);
+   **76 B is a pointer** (`resourcespace/resourcespace`: *"see the documentation/licenses folder"*).
+4. **Match on WORD COUNT, then grep the variant.** Apache-2.0 = **1,581 w** across both brace variants;
+   GPL-2.0 = **2,968 w** across both FSF-address variants — while bytes, lines and **both hashes** move
+   (`T175`). Discriminate with `sed -n '189p' LICENSE` (`{yyyy}` vs `[yyyy]`) or `grep '59 Temple Place'`.
+   **Never match a licence on a hash.**
+5. **Treat `NOASSERTION` as "read the file", with no sign and no magnitude.** This pass it covered six
+   realities, **four of them fully permissive**: short-form Apache notice, no file at all
+   (`bavc/qctools`, 17 paths), valid-but-uncommon SPDX (`Netflix/vmaf` = **BSD-2-Clause-Patent**, permissive
+   with a patent grant), composite multi-part file (`bitfocus/companion`, *"PART 1: The MIT License"*),
+   pointer file, and a custom header on a canonical text (`alchemy-fr/Phraseanet`, 35,414 B vs 35,141 B).
+6. **Rank by `pushed_at` × SPDX, never by stars.** On this plane stars are anti-correlated with usability
+   **twice**: 165★ MIT and dead vs 26★ GPL-2.0 and alive; 82★ unlicensed vs 10★ BSD-3-Clause.

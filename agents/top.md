@@ -8357,3 +8357,49 @@ Two structural facts, both load-bearing, both readable in one line each:
 ⇒ ***!!! **DSA Art. 20(1) requires internal complaint handling against decisions on CONTENT — removal, demotion, visibility restriction — *and* on the account. Mastodon models only the account half. The most widely deployed open-source appeal implementation in the world is structurally narrower than the duty it would have to satisfy, and the gap is visible in two lines of `app/models/appeal.rb`.*** !!!***
 
 Also absent from the schema, and each one is a named legal requirement somewhere: no statement-of-reasons artefact, no field for the **legal ground** relied on, no **automated-vs-human** flag (**which Brazil's ECA Digital specifically requires the user be told**), and no SoR export. ⇒ This is the clearest "extend an existing open-source schema" engagement this KB has found: the object graph exists, is AGPL-3.0, and is three columns and one join short of the duty.
+
+## Pass 91 (2026-12-09) — the advertising-quantity & as-run minutage plane: **there is NO agent on this plane — 7 of 10 census tokens are exact zeros — and in the two cases where a usable library exists, the STAR COUNT POINTS AT THE WRONG REPO**
+
+**What I looked for, and did not find.** An agent that reads a playout as-run log, sums advertising duration
+against a regulatory denominator (per clock hour, per daylight window, per broadcast day), flags breaches
+with the evidence attached, and produces the filing. `search/repositories` `total_count`, this pass:
+`as-run log broadcast` **0**, `advertising minutage` **0**, `SCTE-35 compliance` **0**,
+`commercial loudness CALM Act` **0**, `as-run reconciliation` **0**, `ad load measurement television` **0**,
+`broadcast compliance agent LLM` **0**. Non-zero: `ad break compliance` **5**, `playout compliance report`
+**1**, `minutage` **15** (French for "timing" — presumed polluted, not inspected).
+
+⇒ **No agent row is written below, because no agent exists.** What follows is **every real piece an agent on
+this plane would be assembled from**, each verified today: existence and current slug via
+`search/repositories` (not `ls-remote` — see the trending log for why), stars and `pushed_at` from the same
+call, and **licence by byte-reading the file**, not by trusting the badge.
+
+### The plane's adoptable pieces — 11 rows, all measured 2026-12-09
+
+| Piece | Repo | Licence (as read) | ★ / forks | Last push | What it actually gives you |
+|---|---|---|---|---|---|
+| SCTE-35 parse, **maintained** | [superkabuki/threefive_is_scte35](https://github.com/superkabuki/threefive_is_scte35) | **GPL-2.0** — `LICENSE` 18,092 B / 2,968 w / 339 l | 26★ / 4f | **2026-12-09** | The live threefive lineage. Decodes SCTE-35 in MPEG-TS, HLS and DASH. **Copyleft — read it before you plan around it.** |
+| SCTE-35 parse, **permissive** | [Comcast/scte35-js](https://github.com/Comcast/scte35-js) | **Apache-2.0** — `LICENSE` 11,357 B (the `{}` brace canonical) | 52★ / 23f | 2026-05-21 | TypeScript cue parser from Comcast. **The only maintained PERMISSIVE option** — this is the one to build on. |
+| SCTE-35 parse, **the famous one** | [futzu/threefive](https://github.com/futzu/threefive) | **MIT** — `LICENSE` 1,074 B / 169 w / 19 l | 165★ / 30f | **2024-11-27** | The library every tutorial names. **Dormant 25 months.** Grant is intact; its copyright line still reads "The Python Packaging Authority" (re-verified today). Use it as a reference, not a dependency. |
+| SCTE-35 parse (Rust) | [rafaelcaricio/scte35](https://github.com/rafaelcaricio/scte35) | **MIT** | 9★ / 1f | 2026-06-26 | Full SCTE-35 parse in Rust. Tiny, permissive, alive. Good for an embedded probe. |
+| HLS cue **injection**, permissive | [superkabuki/x9k3](https://github.com/superkabuki/x9k3) | **BSD-3-Clause** — `LICENSE` 1,499 B / 224 w / 28 l, "Copyright (c) 2025, Super Kabuki" | 10★ / 0f | 2026-11-23 | ABR HLS SCTE-35 injector and segmenter. **The permissive one, and it is the 10★ fork, not the 82★ original.** |
+| HLS cue injection, **the popular one** | [futzu/SCTE-35_HLS_x9k3](https://github.com/futzu/SCTE-35_HLS_x9k3) | 🔴 **NO LICENCE FILE** — absent at 9 paths × 2 branches | 82★ / — | — | 8× the stars of the permissive fork and **legally unusable**. Listed so nobody reaches for it. |
+| Loudness measurement (C) | [jiixyj/libebur128](https://github.com/jiixyj/libebur128) | **MIT** — `COPYING` 1,059 B / 167 w / 19 l | 504★ / 94f | 2026-11-20 | EBU R 128 / ITU-R BS.1770 loudness in C. **The reference implementation for the CALM-Act axis.** |
+| Loudness measurement (Python) | [csteinmetz1/pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) | **MIT** — `LICENSE` 1,076 B / 169 w / 21 l | 798★ / 75f | 2026-01-04 | ITU-R BS.1770 loudness + normalisation in Python. The fastest route to a per-break LKFS number. |
+| Loudness CLI | [ghedo/loudgain](https://github.com/ghedo/loudgain) | **BSD-2-Clause** — `COPYING` 1,327 B / 191 w / 23 l | 20★ / — | — | ReplayGain 2.0 / EBU R 128 scanner. A fork at `Moonbase59/loudgain` carries the same copyright with 81 B added (1,408 B) and is **reachable but unsearchable** — see `T176`. |
+| Ad-serving test harness | [Eyevinn/test-adserver](https://github.com/Eyevinn/test-adserver) | **Apache-2.0** — but the file is the **572 B short-form notice**, not the 11,357 B grant | 23★ / 10f | 2026-11-02 | A VAST test ad server. Lets you generate break inventory deterministically so your minutage counter has something to count. |
+| Ad-break normalisation | [Eyevinn/ad-normalizer](https://github.com/Eyevinn/ad-normalizer) | 🔴 **NO LICENCE FILE** — absent at 9 paths × 2 branches | 2★ / 4f | 2026-11-11 | The single most on-plane tool found (created 2025-01-15) and **it carries no grant.** Ask Eyevinn — they licence everything else Apache-2.0; this looks like an omission, not a decision. |
+
+### 🔴 Two rows that matter more than their position in the table
+
+**The star count is anti-correlated with usability on this plane, twice, from the same author pair.**
+`futzu/threefive` (165★, MIT) is dead and `superkabuki/threefive_is_scte35` (26★, GPL-2.0) is alive;
+`futzu/SCTE-35_HLS_x9k3` (82★, unlicensed) is popular and `superkabuki/x9k3` (10★, BSD-3) is clean.
+📌 **Rank this plane by `pushed_at` × SPDX. A star count here is a measure of how many tutorials were
+written in 2021, nothing more.**
+
+**And the IAB's own specification repo is unlicensed.**
+[InteractiveAdvertisingBureau/openrtb](https://github.com/InteractiveAdvertisingBureau/openrtb) — **531★**,
+pushed 2026-11-11 — has **no licence file at 9 probed paths**. Anyone building ad-break tooling against
+OpenRTB schemas should know the schemas' own repository grants nothing. By contrast
+[prebid/Prebid.js](https://github.com/prebid/Prebid.js) is **Apache-2.0, 1,624★ / 2,441f**, pushed
+2026-12-09 — **the permissive, maintained anchor of the ad-tech layer**, and the right place to stand.

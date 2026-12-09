@@ -9,6 +9,76 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 91: the advertising-quantity & as-run minutage plane — **the duty here is pure ARITHMETIC over a log, the agent layer is zero on 7 of 10 tokens, and a pending US bill would make the measurement software itself the legal defence**
+
+**What is new on this plane this week, and it is the deregulation.** The newest movement is not code, it is
+the law moving **backwards in APAC inside one quarter**: India's **12-minutes-per-clock-hour** cap — the only
+hard per-hour numeric ad ceiling in any major market — was **repealed** (MIB omitted sub-rule (11) of Rule 7
+of the Cable Television Networks Rules 1994 by notification of **21 August**; TRAI's own repealing
+regulations followed **10 September**) **after the Delhi High Court dismissed the broadcasters' 2013
+petitions, i.e. after TRAI WON**. South Korea loosened in the same quarter: revised Enforcement Decree
+effective **16 October**, daily total ad volume **20% of actual broadcast time**, prime time **20%**, and
+**pre/post-programme commercials and fillers EXCLUDED from the count** (a consultancy page puts the prior cap
+at **17%**, with the mid-break minimum programme length cut **45 → 30 minutes**). ⇒ **A new repeal mechanism
+for this KB's ledger: not struck down, not sunset, not unenforced — UPHELD JUDICIALLY AND THEN ABOLISHED BY
+THE EXECUTIVE.**
+
+**The agentic census, `search/repositories` `total_count`, measured this pass.** `as-run log broadcast`
+**0**, `advertising minutage` **0**, `SCTE-35 compliance` **0**, `commercial loudness CALM Act` **0**,
+`as-run reconciliation` **0**, `ad load measurement television` **0**, `broadcast compliance agent LLM`
+**0**; non-zero only `ad break compliance` **5**, `playout compliance report` **1**, `minutage` **15**
+(French for "timing", presumed polluted). ⇒ **Seven exact zeros. Nothing open reconciles an as-run log
+against an ad-minutage rule.** 🔵 **Same shape as passes 87, 89 and 90 — but the duty here is the least
+ambiguous this KB has ever found with a zero agent layer: a sum over a log against a denominator. There is
+no judgement call to automate away, which is precisely why the absence is strange.**
+
+**🥇🥇🥇 The most sellable sentence of the pass, and it is one bill away.** **S. 5763** (*Commercial
+Advertisement Loudness Mitigation Modernization Act of 2026*) is reported to extend loudness rules to
+streaming with a **"rebuttable presumption": a service using approved equipment and software would be
+presumed compliant unless evidence suggests otherwise.** ⇒ ***!!! **FIRST INSTRUMENT IN 91 PASSES UNDER
+WHICH RUNNING THE MEASUREMENT SOFTWARE IS ITSELF THE LEGAL POSITION. Everywhere else software produces
+EVIDENCE; here it would produce the PRESUMPTION.** !!!*** ⚠️ **It is a bill, as is H.R. 11061 (Jayapal,
+18 Nov 2026), and the presumption language comes from a legislative tracker, not the bill text (`G91-10`).**
+Live today instead: **California SB 576** extends CALM-style caps to streaming **from 1 July 2026**.
+
+**🥇🥇 The star count points at the wrong repo twice, from the same author pair.** Measured today:
+
+| Function | Popular | Usable |
+|---|---|---|
+| SCTE-35 parse (Python) | `futzu/threefive` — **165★, MIT, dead since 2024-11-27** | `superkabuki/threefive_is_scte35` — **26★, GPL-2.0, pushed 2026-12-09** |
+| HLS cue injection | `futzu/SCTE-35_HLS_x9k3` — **82★, NO LICENCE at 9 paths** | `superkabuki/x9k3` — **10★, BSD-3-Clause** |
+
+⇒ **On this plane you can have MAINTAINED or PERMISSIVE, not both — and the only maintained *permissive*
+option is `Comcast/scte35-js` (Apache-2.0, 52★, 2026-05-21).** 📌 **Rank by `pushed_at` × SPDX. Stars here
+measure how many tutorials were written in 2021.** 🔴 **This falsifies one phrase in this KB's own
+`repos/foundations.md:161` ("the only maintained option") while leaving its recommendation intact — the
+correction is appended there rather than edited in, to keep the file's history.**
+
+**🥇 The plane's one real platform, and its best-known slug is a redirect.** `9eye` — media catalogue →
+layouts → scheduling → frame-accurate playlists → **ad booking** → playout export, **with an MCP server** —
+is the only open-source TV traffic system that books advertising. **AGPL-3.0** (`LICENSE` 34,523 B). Cite it
+as **`9eye9/9eye`** (2★, pushed 2026-11-26): the widely-linked `mrtero22/9eye` is a **rename redirect**, and
+both `git ls-remote` and `raw.githubusercontent.com` follow it silently — the two licence files are
+**byte-identical**. ⚠️ **AGPL §13 is the clause to read before promising a client an agent that talks to
+that MCP server over a network.**
+
+**🔵 The hardness hierarchy is LATAM > EMEA > NORTH AMERICA > APAC, and the structural finding is that the
+MEASUREMENT duty does not track the SUBSTANTIVE duty.** Brazil **25% of daily programming** with a **2026
+Anatel inspection instrument** naming it and a **published stopwatch method** (12-hour day ⇒ 3 hours of ads);
+Mexico **18% TV / 40% radio** re-enacted in the DOF of **16 July 2025** under a brand-new regulator (CRT;
+IFT dissolved 17 Oct 2025); EU **20% of 06:00–18:00 and of 18:00–24:00** with the **hourly cap abolished in
+2018** and an **Article 33 report due 19 December 2026**; US **10.5/12 min per hour in children's
+programming only** — the narrowest rule on Earth — **and the only explicit records-and-certification duty**,
+enforced by **consent decree** (Entravision probe dropped and 19 renewals cleared, reported 1 Dec 2026;
+Univision 2025; Sinclair 2024 **$8,000 base**, others **to $140,000**). ⇒ ***!!! **THE REGION WITH THE
+SMALLEST LAW CARRIES THE BIGGEST PAPERWORK. A consultancy sells measurement, not statutes — so rank planes
+by WHO MUST PROVE COMPLIANCE, not by the size of the duty.** !!!*** 📌 **And do not sell minutage compliance
+in APAC: the duty is leaving. Sell the inverse product — yield optimisation under a newly loosened ceiling
+with newly excluded categories.** 🥇 **The demand-side number explains why: Korean broadcast ad revenue fell
+**12.8% to KRW 2.0113 tn** (terrestrial **−16.9%**), a third consecutive year of contraction. Ceilings loosen
+where broadcast ad revenue is falling and the regulator owns the sector's health; they hold where the duty
+sits in consumer-protection law.**
+
 ## 2026-12-09 — pass 90: the content-moderation redress plane — **the most automatable duty this KB has measured has a ZERO agent layer, and the only production appeal implementation on Earth is three columns short of the duty it would satisfy**
 
 **What is new on this plane this week, and it is in LATAM.** The newest artefact on the whole plane is

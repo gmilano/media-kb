@@ -4713,3 +4713,41 @@ is a *receiver and a log*, not a verifier. **No open repository implements that 
 ⇒ **The honest recommendation: the integration is the product.** There is no platform to customise here the way an ERP engagement customises Odoo. A redress engagement is: take a platform's existing decision log, add the three columns Mastodon's schema is missing (legal ground, automated-vs-human, content-decision join), and wire the SoR emitter. Everything in that sentence is verified above.
 
 ⚠️ **Licence warning, stated plainly because it decides the engagement shape.** Both halves are copyleft, and the appellant half is **AGPL-3.0** — network copyleft. Hosting a modified Mastodon as a service obliges you to offer the modified source to its users. For a client who needs the appeal flow *and* a closed codebase, the measured options are: build on **Zulip (Apache-2.0)** and write redress from scratch, or build on **`rationale` + `eu-dsa` (Apache-2.0 / MIT)** and accept that you are starting from 0★ components. There is no third option on this plane as of 2026-12-09.
+
+## Pass 91 (2026-12-09) — minutage & traffic platforms: **the only open-source TV traffic system with ad booking is AGPL-3.0, it ships an MCP server, and its best-known slug is a RENAME REDIRECT**
+
+The Odoo-equivalent question for this plane is: *is there a running system that already books advertising
+into a schedule, so an agentic layer only has to measure it?* **There is exactly one, and it is new.**
+
+| Platform | Repo (current slug) | Licence (as read) | ★ | Last push | What it covers on this plane |
+|---|---|---|---|---|---|
+| **9eye** — broadcast scheduling & TV traffic | [9eye9/9eye](https://github.com/9eye9/9eye) | **AGPL-3.0** — `LICENSE` 34,523 B / 5,535 w / 661 l | 2★ | 2026-11-26 | Media catalogue → layouts → scheduling → **frame-accurate playlists** → **ad booking** → playout export, **plus an MCP server**. Sales/billing (prices, ad rates, invoices) is **roadmap, not shipped**. |
+| **Nebula** — MAM + broadcast automation | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** — `LICENSE` 35,141 B (canonical) | 333★ | 2026-11-28 | Asset management and playout automation for TV/radio/VOD, EBU Core metadata, web UI. The schedule side of the duty. |
+| **Rivendell** — radio automation | [ElvishArtisan/rivendell](https://github.com/ElvishArtisan/rivendell) | **GPL-2.0** — `COPYING` 17,992 B (`59 Temple Place` variant) | 253★ | 2026-12-04 | Radio playout **with as-run logging** — the artefact the whole plane is measured from. |
+| **LibreTime** — radio scheduling | [libretime/libretime](https://github.com/libretime/libretime) | **AGPL-3.0** | 945★ | 2026-12-08 | Scheduling + playout + logs for radio, where Mexico's **40%** and Brazil's **25%** ceilings bite. |
+| **CasparCG Server** — playout | [CasparCG/server](https://github.com/CasparCG/server) | **GPL-3.0** | 1,117★ | 2026-11-11 | Graphics/playout engine; the thing a break is played out of. |
+| **Companion** — device control | [bitfocus/companion](https://github.com/bitfocus/companion) | **composite** — `LICENSE.md` 7,059 B opening `### PART 1: The MIT License (MIT)` | 2,389★ | 2026-12-08 | Operator control surface. **Multi-part licence file — read all parts before shipping.** |
+| **Phraseanet** — DAM | [alchemy-fr/Phraseanet](https://github.com/alchemy-fr/Phraseanet) | **GPL-3.0** + 273 B custom header (35,414 B vs canonical 35,141 B) | 277★ | 2026-12-09 | Asset side, AI indexing, video chaptering. |
+| **ResourceSpace** — DAM | [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | 🔴 **`license.txt` is a 76 B POINTER**: *"Please see the documentation/licenses folder"* | 101★ | 2026-12-09 | Widely deployed DAM. **Its licence is not in its licence file.** Resolve before use. |
+
+### 🔴 The slug warning, because this one would have gone into a client deck
+
+The web result that found this platform names **`github.com/mrtero22/9eye`**. That URL **works** — `git
+ls-remote` resolves it and `raw.githubusercontent.com` serves its `LICENSE` — but the repository's current
+name is **`9eye9/9eye`**, and the two licence files are **byte-identical (34,523 B, `md5raw eb1e647870ad`)**
+because *both instruments follow GitHub's rename redirect.* 📌 **Cite `9eye9/9eye`. A redirect that works
+today is not a slug that will work in a year, and `mrtero22/9eye` 422s in `search/repositories` — which is
+the only instrument that can tell you.**
+
+### 🥇 What the platform layer means for a build
+
+⇒ ***!!! **EVERY system on this plane is COPYLEFT — AGPL-3.0, GPL-3.0, GPL-2.0, LGPL-2.1 — WITHOUT
+EXCEPTION, while every MEASUREMENT library (`libebur128`, `pyloudnorm`, `scte35-js`, `mp4ff`, `MediaInfo`,
+`Prebid.js`) is MIT, BSD or Apache-2.0. Pass 89 and pass 90 found the same shape; this is the third
+consecutive plane where it holds.** !!!***
+
+📌 **So do not fork the platform. The as-run log, the playlist export and the SCTE-35 stream are all
+FILES AND FEEDS with stable formats. A proprietary compliance product reads them from outside and never
+links the copyleft code — which is exactly why this plane is sellable and the platform planes are not.**
+⚠️ **The one exception to watch: `9eye` is AGPL-3.0 and ships an MCP server. If a client's agent talks to
+that MCP server over a network, AGPL §13 is the clause to read before anything is promised.**

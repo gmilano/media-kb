@@ -10,6 +10,102 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 91: **both of the fleet's first-party instruments FOLLOW GitHub's rename redirects, so each returns a confident answer for a slug that no longer exists — plus GPL-2.0 turns out to have two canonical variants like Apache-2.0, and across both families the invariant is the WORD COUNT, which REVERSES healthcare `T93`'s stability ranking**
+
+**🥇🥇🥇 `T175` — the variant law, now proved across TWO licence families, and the stability ranking flips.**
+Pass 90's `T161` found the Apache-2.0 `{}` brace variant and published its `md5raw`. I hit it independently
+(`Comcast/scte35-js`) and measured **both** columns plus the byte-level diff; then found the **same class of
+variant in GPL-2.0**. *(`md5raw` = md5 of raw bytes; `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`.)*
+
+| Licence | Variant discriminator | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|---|
+| Apache-2.0 (`WildChlamydia/MiVOLO`) | appendix `[yyyy]` | 11,357 | **1,581** | 201 | `86d3f3a95c32` | `ddacef491153` |
+| Apache-2.0 (`Comcast/scte35-js`) | appendix `{yyyy}` | 11,357 | **1,581** | 201 | `e3fc50a88d0a` | **`a049d520f910`** |
+| GPL-2.0 (`superkabuki/threefive_is_scte35`) | `51 Franklin Street` | 18,092 | **2,968** | 339 | `b234ee4d69f5` | `bcff007631a3` |
+| GPL-2.0 (`ElvishArtisan/rivendell`, `COPYING`) | `59 Temple Place` | 17,992 | **2,968** | 340 | `94d55d512a9b` | `1c80e5b3e333` |
+
+🟢 **Controls run: `cmp -l` says the two Apache files differ in EXACTLY 6 BYTES** — offsets 10368, 10369,
+10773, 10778, 10780, 10804, every one octal **173→133** (`{`→`[`) or **175→135** (`}`→`]`), **zero CR in
+either file.** For GPL-2.0 the whitespace-stripped sizes differ (14,621 vs 14,611), first difference at
+char 89 ⇒ **non-whitespace**, which is why `sha256ns` moves. **`T161`'s `md5raw e3fc50a88d0a` reproduces
+exactly from a different owner in a different industry; the new datum is its `sha256ns`.**
+
+⇒ ***!!! **IN BOTH FAMILIES THE INVARIANT IS THE WORD COUNT — 1,581 across both Apache brace variants,
+2,968 across both GPL-2.0 address variants — WHILE BYTES MOVED (0 and 100), LINES MOVED (0 and 1) AND BOTH
+HASHES MOVED. `T175`: WORD COUNT IS THE MOST VARIANT-STABLE STATISTIC FOR CANONICAL LICENCE TEXTS; BYTES AND
+HASHES ARE THE LEAST.** !!!*** 🔴 **This REVERSES healthcare `T93` ("bytes most stable, lines least") and
+extends pass 90's `T162` from one family to two — and the reason is now clear: `T93` measured MIT, where the
+copyright line sits INSIDE the text and gets reflowed, so words move and bytes look steady. In the
+fixed-text families the opposite holds.** 📌 **Match on WORDS, then confirm the variant with one grep:
+`sed -n '189p' LICENSE` (`{yyyy}` vs `[yyyy]`), `grep '59 Temple Place'`. NEVER match a licence on a hash.**
+⇒ 📌 **Fleet consequence, superseding the single-anchor model of healthcare `T91`: `sha256ns` identifies a
+TEXT, never a LICENCE. Carry a VARIANT SET per licence — Apache-2.0 has at least two, GPL-2.0 has at least
+two. A pass that flags the `{}` Apache file or the `59 Temple Place` GPL-2.0 file as "non-canonical" is
+publishing a false positive on an entirely ordinary licence.** 🟢 **Three MIT controls in the same pass sit
+at 1,059 / 1,074 / 1,076 B with different hashes because the copyright line changes — the NORMAL case, and
+all three clear the ~1,000 B mutilation threshold.**
+
+**🥇🥇🥇 `T166` + `T176` — the two instruments the fleet trusts most are BOTH redirect-followers, and
+together they yield a diagnostic.** `git ls-remote` returns a clean HEAD for **`superkabuki/threefive`** and
+**`superkabuki/SCTE35_threefive`** — the same commit `4e185d5` — while the repository's actual name is
+**`superkabuki/threefive_is_scte35`**; `futzu/x9k3` resolves but is really
+**`futzu/SCTE-35_HLS_x9k3`**. **Three of four "EXISTS" verdicts this pass were stale slugs.** Then the
+sharper half: **`raw.githubusercontent.com` follows renames too** —
+`mrtero22/9eye/main/LICENSE` and `9eye9/9eye/main/LICENSE` are **byte-identical, 34,523 B,
+`md5raw eb1e647870ad`**. ⇒ ***!!! **BOTH THE EXISTENCE PROBE AND THE LICENCE BYTE-READ RETURN A PERFECT,
+CONFIDENT ANSWER FOR A SLUG THAT NO LONGER EXISTS, BECAUSE BOTH ARE *FOLLOWING* THE STALENESS. And the
+consequence is exactly the defect this KB exists to prevent: a stale slug's URL STILL RESOLVES, so any
+"verify the URL" check PASSES while the row names a repo that no longer exists under that name — and in one
+case the LICENCE DIFFERS between the name the row carries and the name the code lives at (MIT vs
+GPL-2.0).** !!!*** 📌 **`T176`: readable at `raw` + 422 in `search/repositories` = a RENAMED repository, not
+a missing one. Resolve by NAME and publish the current `full_name`.** 🔵 **healthcare `T92` asked which
+forge; this is one level in — the same forge, the wrong name.**
+
+**🥇🥇 `T167` — a multi-slug `repo:` query SILENTLY DROPS unsearchable slugs, which FALSIFIES the inherited
+fleet channel rule.** The status carried forward from `healthcare` states: *"A SINGLE unresolvable `repo:`
+422s the whole query, so isolate per-slug on failure."* **Measured: a 10-slug batch containing 3 unsearchable
+slugs returned 5 items, HTTP 200, no error.** Isolated, each of those 422s with *"The listed users and
+repositories cannot be searched…"*. ⇒ ***!!! **THE SILENT-DROP MODE IS FAR MORE DANGEROUS THAN THE 422 THE
+FLEET WAS WARNED ABOUT: A 422 STOPS YOU; A SILENT DROP PUBLISHES A SHORTER TABLE AND SAYS NOTHING. 20% OF MY
+FIRST BATCH VANISHED.** !!!*** 📌 **ALWAYS assert `len(items) == len(slugs_sent)` and isolate the
+difference. Never infer absence from a batch result.** 🔵 **Unresolved fourth state (`G91-13`):
+`Moonbase59/loudgain` is reachable by `ls-remote`, readable at `raw` (`COPYING`, 1,408 B) and returns
+**neither an item nor an error** — cause not determined. Cheapest open item for the next pass.**
+
+**🥇🥇 `T168` — the `NOASSERTION` taxonomy goes from 3 causes to 9; I measured SIX new ones in one pass, and
+FOUR of them are fully permissive.** The fleet's triad was disclosure prefix (financial `T206`), disjunctive
+grant (`T207`), mutilated MIT (healthcare `T93`). Added today, each by byte-read:
+
+| New cause | Evidence | Reality |
+|---|---|---|
+| Short-form Apache **reference notice** | `Eyevinn/test-adserver` **572 B / 82 w / 13 l**; `video-dev/hls.js` **1,338 B / 28 l** | Valid Apache-2.0 **by incorporation** — the 11,357 B grant simply is not in the file |
+| **No licence file at all** | `bavc/qctools` **393★** — absent at **17 probed paths** on `main` | A badge with **nothing behind it** |
+| Valid but **uncommon SPDX id** | `Netflix/vmaf` **2,833 B**, reads `SPDX short identifier: BSD-2-Clause-Patent` | Permissive **with an express patent grant**, self-declared, still NOASSERTION |
+| **Composite** multi-part file | `bitfocus/companion` **7,059 B / 49 l**, opens `### PART 1: The MIT License (MIT)` | Several grants in one file |
+| **Pointer** file | `resourcespace/resourcespace` `license.txt` = **76 B**: *"Please see the documentation/licenses folder"* | A signpost, not a licence |
+| **Custom header** on a canonical text | `alchemy-fr/Phraseanet` **35,414 B** vs canonical GPL-3.0 **35,141 B** | GPL-3.0 + 273 B of project header |
+
+⇒ ***!!! **`NOASSERTION` IS NOT A LICENCE STATE — IT IS A STATEMENT ABOUT THE CLASSIFIER, with no sign and
+no magnitude. READ THE FILE.** !!!*** 🥇 **And it extends healthcare `T93`'s byte-threshold falsifier from
+MIT to Apache: canonical Apache-2.0 is 11,357 B, so a file titled Apache weighing ~570 B is the short-form
+NOTICE. One `wc -c` tells you which you hold.** 🟢 **Also measured: `futzu/SCTE-35_HLS_x9k3` (82★),
+`Eyevinn/ad-normalizer` (the most on-plane ad tool found) and `InteractiveAdvertisingBureau/openrtb`
+(**531★ — the IAB's own OpenRTB repo**) each have **NO licence file at 9 paths**. Three measured absences.**
+
+**🔵 The substrate split on this plane is the cleanest this KB has recorded, and it is the commercial
+argument.** **Every measurement component is permissive** — `jiixyj/libebur128` (MIT, `COPYING` 1,059 B,
+504★), `csteinmetz1/pyloudnorm` (MIT, 1,076 B, 798★), `ghedo/loudgain` (BSD-2-Clause, 1,327 B),
+`Comcast/scte35-js` (Apache-2.0, 52★), `superkabuki/x9k3` (BSD-3-Clause, 1,499 B), `Eyevinn/mp4ff` (MIT,
+671★), `MediaArea/MediaInfo` (BSD-2-Clause, 2,089★), `prebid/Prebid.js` + `prebid/prebid-server`
+(Apache-2.0), `ebu/ebu-tt-live-toolkit` (BSD-3-Clause) — **and every system that runs a channel is
+copyleft**: `9eye9/9eye` (AGPL-3.0), `libretime/libretime` (AGPL-3.0), `nebulabroadcast/nebula` (GPL-3.0,
+canonical 35,141 B), `CasparCG/server` (GPL-3.0), `ebu/pi-list` (GPL-3.0, 35,449 B = canonical + EBU
+header), `ElvishArtisan/rivendell` (GPL-2.0), `mltframework/mlt` (LGPL-2.1). ⇒ 📌 **READ THE LOG, DO NOT
+REPLACE THE SYSTEM THAT WRITES IT. The as-run log, the playlist export and the SCTE-35 stream are files and
+feeds with stable formats; a proprietary compliance product reads them from outside and never links the
+copyleft code. That one sentence turns this plane's copyleft problem into a non-problem — and it is why this
+plane is sellable where the platform planes are not.**
+
 ## 2026-12-09 — pass 90: **the fleet's 8-path licence probe is blind to the CROSS PRODUCT — the European Commission's own repository licenses itself at `LICENCE.txt` and its own README points at `LICENSE.txt`, which 404s. Plus: the Apache-2.0 one-byte reconciliation that makes healthcare's `md5raw` column and this KB's `sha256ns` column comparable for the first time.**
 
 **🥇🥇🥇 The probe defect, and it is the fleet's own list.** The inherited eight paths —

@@ -18562,3 +18562,218 @@ octagons and advertising restrictions together (**passage unconfirmed — see `G
 - **`G90-10` The 31.3 M decisions/day Transparency Database figure is self-declared in a 0★ unlicensed repo.** Order of magnitude only.
 - **`G90-11` South Korea: searched, nothing located.** **Japan, Indonesia, China, Canada NOT consulted** on this plane. **Argentina, Chile, Colombia, Mexico NOT consulted** for a moderation-appeal duty. **SUB-SAHARAN AFRICA NOT MEASURED — seventh consecutive pass.** **Middle East NOT measured on this plane.**
 - **`G90-12` No market-size figure exists for this plane** and I did not invent one. The only monetary datum is the per-case ODS fee. ⚠️ Unlike every other plane in this KB, there is **no analyst report sizing "content-moderation redress"**, so the fleet's usual 2.5–3.7× dispersion check could not be run.
+
+## Market size — pass 91 addendum (2026-12-09): advertising-minutage compliance is **not sized anywhere**, the two adjacent proxies disagree **1.9× on the GROWTH RATE** rather than on the level, and the only hard numbers on the plane are a forfeiture and a falling revenue line
+
+**The plane is unsized.** No reachable house sizes "advertising minutage compliance", "as-run reconciliation"
+or "broadcast ad-load auditing". I did not invent a figure. The reachable proxies, with their scopes shown:
+
+| Proxy | Figure | Growth | Scope problem |
+|---|---|---|---|
+| Broadcast **automation** software | **USD 3.07 B (2026)** → **6.04 B (2030)** | **18.4%** | Whole automation category; the report does list *automation of compliance and logging* and *real-time traffic optimization* among its trends, which is the closest any analyst comes to this plane |
+| Broadcast **scheduling** software | **USD 3.01 B (2026)** → **7.99 B (2032)** | **17.55%** | Scheduling, not compliance |
+| Broadcast scheduling software (second house) | **USD 1.5 B (2025)** | **9.2%** (2026–2034) | Same nominal category, **different base year** |
+| Compliance software (horizontal) | **USD 39.3 B (2026)** | 10.5% | Not media at all |
+
+🥇 **The interesting disagreement is not the level, it is the slope.** The two houses sizing the *same named
+category* report **17.55% vs 9.2% CAGR — a 1.9× gap on growth** — while their levels ($3.01 B on a 2026 base
+vs $1.5 B on a 2025 base) are not strictly comparable. 📌 **Across this KB the usual failure is a 2.5–3.7×
+dispersion on the LEVEL. Here the levels are closer than usual and the GROWTH RATES disagree more. Quote the
+direction, and quote neither CAGR as fact.** 🔴 **All four figures are market-research aggregator pages with
+undisclosed methodology** (`G91-12`).
+
+### The two numbers on this plane that are actually hard
+
+- 🥇 **A price for non-compliance, from a regulator's own order.** A 2024 FCC **Sinclair** forfeiture order
+  describes an **$8,000 base forfeiture** per violation with upward adjustment available, and notes other
+  broadcasters that reran the same programming were **fined as high as $140,000**. **This is a published
+  per-incident price, which this KB consistently finds to be a better number than a market size.** ⚠️ But
+  note the shape: the 2025–2026 resolutions (**Univision 2025**, **Entravision**, reported 1 Dec 2026) came
+  via **consent decree**, not forfeiture — so the *expected* cost is a multi-year compliance plan, whose
+  price is a services budget and is not published anywhere (`G91-11`).
+- 🥇🥇 **A demand-side number that EXPLAINS the regulatory direction, which is rarer than a market size.**
+  South Korean **broadcast advertising revenue fell 12.8% to KRW 2.0113 trillion**, with **terrestrial ad
+  sales down 16.9% to ~KRW 694.7 billion**, and the broadcasting market shrinking for a **third consecutive
+  year**. ⇒ ***!!! **THIS IS THE CAUSAL LINK BEHIND THE APAC FINDING. A REGULATOR DOES NOT RAISE AN AD
+  CEILING FROM 17% TO 20% AND EXCLUDE PRE-ROLL AND FILLERS FROM THE COUNT WHILE THE SECTOR IS GROWING. The
+  deregulation of this plane in APAC is a RESCUE MEASURE for a shrinking broadcast ad base — which means it
+  is unlikely to reverse, and equally unlikely to be imitated in regions whose broadcast ad revenue is
+  stable.** !!!*** 📌 **Use this to forecast the plane: minutage ceilings loosen where broadcast ad revenue
+  is falling and the regulator owns the sector's health. They hold where the duty sits in consumer
+  protection (Brazil, Mexico, US children's rules) rather than in industrial policy.**
+
+## Opportunities by region — pass 91 (2026-12-09): the advertising-quantity, break-placement & as-run minutage plane
+
+### North America
+
+**The position: the narrowest substantive rule on Earth and the only explicit records-and-certification
+duty.** No general US ad-load limit exists for television. What exists is (a) the children's-programming cap
+— **10.5 min/hr weekends, 12 min/hr weekdays** for programming directed at children ≤12, binding on
+broadcast licensees and **equally on cable and satellite operators, who must keep records verifying
+compliance** (47 CFR § 76.225), with filing moved from quarterly to **annual** (2025 documentation due
+**30 January 2026**) — and (b) the **CALM Act** loudness duty, implemented against **ATSC A/85**.
+
+- 🥇🥇🥇 **The single best opportunity on this plane in any region is S. 5763's rebuttable presumption.**
+  The *Commercial Advertisement Loudness Mitigation Modernization Act of 2026* would extend loudness rules to
+  streaming and is reported to presume compliance for a service using **approved equipment and software**.
+  **That converts a measurement pipeline from an evidence generator into the legal position itself.** Build
+  it now (Pattern 282) so it exists when the rule does. ⚠️ **A bill, not law** (`G91-10`).
+- 🥇 **Sell the compliance plan, not the fine.** The enforcement shape is **consent decrees with multi-year
+  compliance plans** (Entravision, reported 1 Dec 2026 — probe dropped and **19 station renewals cleared**;
+  Univision 2025). A compliance plan is a recurring, auditable, software-shaped obligation: the ideal
+  engagement.
+- 🔵 **California SB 576 extends CALM-style caps to streaming, effective 1 July 2026** — a live date in the
+  largest US media market. Sources disagree on the enforcement authority, one reporting **no named penalty
+  or agency** (`G91-9`), so pitch it as risk reduction rather than as a penalty shield.
+- ⚠️ **Do not oversell present federal exposure.** The CALM Act is 16 years old with **no publicly reported
+  financial penalty against a TV station**; the FCC **does not monitor** and acts only on complaints.
+
+### EMEA
+
+**The position: an all-programming rule, correctly stated by almost nobody, with a statutory review report
+due in ten days.** The operative AVMSD art. 23 rule is **20% of 06:00–18:00 and 20% of 18:00–24:00** — the
+**hourly cap was abolished in the 2018 revision**.
+
+- 🥇🥇 **The highest-value thing you can tell an EMEA client this month is a date.** Under **Article 33** the
+  Commission owes an ex-post evaluation report, **with proposals for revision where appropriate, by
+  19 December 2026**. The consultation ran **10 February → 1 May 2026**; stated aims include **streamlining
+  advertising rules** and levelling the field between broadcasters and digital players; one of three options
+  is **targeted adjustments covering advertising**. The **European Media Board** (30 July 2026) proposed
+  **extending advertising obligations to VSPs and on-demand services**. ⇒ **Two opposite pressures on one
+  article, resolving inside the quarter. Any multi-year minutage build signed here must treat the rule as
+  configuration with a validity interval** (Pattern 285).
+- 🥇 **There is a correction to sell on its own.** A commercial clearance guide **last synced March 2026**
+  still publishes the abolished hourly cap. **Any EMEA broadcaster whose compliance tooling implements an
+  hourly counter is measuring the wrong object** — reporting breaches that are not breaches and missing
+  window-level ones. That is a short, high-credibility diagnostic engagement.
+- 🔴 **Gap, stated as a gap: I could not reach national minutage enforcement.** AGCOM's reachable 2026 docket
+  is gambling advertising, influencers (code for ≥500,000 followers; fines to €250,000, €600,000 where
+  minors are harmed) and a RAI **service-agreement** breach — **not an advertising-time breach**. AGCOM's
+  gambling-ad fines ran **€12.39 M (2023) → €1.81 M (2024) → none (2025)**. **Ofcom's COSTA minutage
+  enforcement was not reached at all** (`G91-7`). Do not claim an EMEA enforcement trend from this pass.
+
+### APAC
+
+**The position: the region had the hardest quantitative ad rule on Earth and dismantled it inside 2026 — in
+both of its rule-bearing jurisdictions.**
+
+- 🔴 **India repealed the 12-minutes-per-clock-hour cap after the regulator WON in court.** The Delhi High
+  Court dismissed the broadcasters' 2013 petitions; the **MIB then omitted sub-rule (11) of Rule 7 of the
+  Cable Television Networks Rules, 1994** by notification of **21 August**; **TRAI** followed with the
+  *Standards of Quality of Service (Duration of Advertisements in Television Channels) (Repealing)
+  Regulations, 2026* on **10 September**. TRAI had issued **show-cause notices to major broadcasters in
+  November 2025**. ⚠️ **Sources disagree on whether the ruling preceded or followed the repeal; I assert
+  neither ordering** (`G91-2`).
+- 🔴 **South Korea loosened in the same quarter.** Revised **Enforcement Decree of the Broadcasting Act,
+  effective 16 October**: daily total ad volume **not to exceed 20% of actual broadcast time**, prime time
+  also **20%**, **pre/post-programme commercials and fillers EXCLUDED from the calculation**, mid-programme
+  breaks expanded, virtual advertising and PPL eased. A consultancy page dated August 2026 puts the prior cap
+  at **17%** with a June 2026 draft raising **17 → 20%** and cutting the minimum programme length for a
+  mid-break from **45 to 30 minutes** (`G91-3`).
+- ⇒ 📌 **The commercial consequence is blunt and worth saying plainly: DO NOT SELL MINUTAGE COMPLIANCE IN
+  APAC. The duty is leaving.** The sellable adjacent need is the opposite product — **yield and inventory
+  optimisation under a newly loosened ceiling with newly excluded categories.** A broadcaster that may now
+  carry more advertising, and exclude fillers and pre-roll from the count, needs to know how much more it can
+  sell. **Same as-run pipeline, inverted objective.**
+- 🔵 **China was checked and is off-plane in the sense measured here.** The NRTA's live 2026 activity is
+  micro-drama content regulation — 195,000 dramas removed as harmful or vulgar and 280,000 for repetitive
+  content since the start of 2026, and platforms required to drop **cash-reward viewing advertisements by
+  the end of 2026**. The historical SARFT ban on commercial breaks *inside* TV dramas appears in an undated
+  secondary report and **I could not confirm it is still in force** (`G91-14`). **Japan: searched, nothing
+  located. Taiwan, Indonesia, Australia: not consulted** (`G91-14`).
+
+### LATAM
+
+**The position: the hardest surviving substantive ceilings in the world on this plane, and the only region
+where the MEASUREMENT side moved forward in 2026.**
+
+- 🥇🥇🥇 **Brazil is the best engagement on this plane in any region, because the method is published.**
+  **Art. 124, Lei 4.117/1962** caps commercial advertising at **25% of total programming**; **Portaria
+  Anatel nº 3164 of 22 May 2026** lists that limit among its **inspection items**; and the revoked
+  **Portaria 958/2014** set out the **stopwatch methodology with a worked example — a 12-hour broadcast day
+  permits 3 hours of advertising**. **Ancine IN 100** applies the same 25% to pay-TV **with additional
+  prime-time limits**. ⇒ **A government-published, worked timing method is a specification you can implement
+  and defend in front of the inspector who wrote it. Nowhere else on this plane do you get that** (Pattern
+  283).
+- 🥇 **Mexico re-enacted its ceiling into a brand-new statute, with a brand-new regulator and no enforcement
+  history.** The **Ley en Materia de Telecomunicaciones y Radiodifusión** (DOF **16 July 2025**, abrogating
+  the 2014 LFTR) keeps **18% of total TV airtime** and **40% radio**, with public-sector advertising capped
+  at **6%** (social-use TV) and **14%** (social-use radio), and a **two-percentage-point** bonus for ≥20%
+  national production where a source for the prior law describes **five** — i.e. **ceiling retained,
+  incentive apparently cut** (`G91-4`). The **CRT** replaced the **IFT**, which was **dissolved 17 October
+  2025**. ⇒ **A re-enacted numeric ceiling plus a regulator with no precedent is the cleanest greenfield
+  measured in this pass.**
+- 🔵 **Note the structural difference from APAC, because it predicts durability.** Brazil's and Mexico's
+  ceilings sit in **consumer-protection and broadcasting-concession law**, not in industrial policy for a
+  shrinking sector. **They are not on a deregulatory path, and the 2026 movement was toward inspection.**
+- 🔴 **Argentina, Chile, Colombia and Peru were NOT consulted on this plane** (`G91-15`). Regional AI
+  regulation context only: Brazil's **PL 2338/2023** passed the Senate in Dec 2024 and **slid past the
+  October 2026 election to 2027**; **Peru has the region's first enacted AI law**; Mexico's AI bill remains
+  in Senate discussion with conflicting reports on whether 2026 amendments are already enacted (`G91-16`).
+
+## Citability & gaps — pass 91 addendum (2026-12-09): the advertising-quantity & as-run minutage plane
+
+🟢 **Citable without reservation — measured first-party in this pass:** every licence byte-count, word-count,
+line-count, `md5raw` and `sha256ns` in this pass; the Apache-2.0 two-variant result including the **6-byte
+`cmp -l` diff**; the GPL-2.0 two-variant result including the FSF address lines; the byte-identity of
+`mrtero22/9eye` and `9eye9/9eye`; every star/fork/`pushed_at` figure from `search/repositories`; the
+**measured absence** of a licence file at 9 paths for `futzu/SCTE-35_HLS_x9k3`, `Eyevinn/ad-normalizer` and
+`InteractiveAdvertisingBureau/openrtb`, and at 17 paths for `bavc/qctools`; and the agentic-layer
+`total_count` census (7 exact zeros).
+
+- **`G91-1` 🔴 NO PRIMARY REGULATORY TEXT WAS READ IN THIS PASS.** Everything regulatory below is secondary.
+  The DNS frontier documented by healthcare `T95` holds: the domain list that would fix it includes
+  `eur-lex.europa.eu`, `*.ec.europa.eu`, `fcc.gov`, `ecfr.gov`, `congress.gov`, `gov.br`, `anatel.gov.br`,
+  `ancine.gov.br`, `dof.gob.mx`, `diputados.gob.mx`, `trai.gov.in`, `mib.gov.in`, `kcc.go.kr`, `nrta.gov.cn`,
+  `ofcom.org.uk`, `agcom.it`. 🟢 **GitHub and `raw.githubusercontent.com` resolve and serve — which is why
+  the licence metrology in this pass is sound and the regulatory citation is not.**
+- **`G91-2` The India repeal ORDERING is contradictory across sources** — whether the Delhi HC dismissal came
+  before or after the MIB notification. I report both and assert neither. **The repeal itself is reported
+  consistently by four outlets; the dates (21 Aug notification, 10 Sep TRAI regulation) come from news
+  reports, not from the Gazette.**
+- **`G91-3` South Korea's prior cap (17%) and the 45→30 minute mid-break change come from a rate-card
+  consultancy page**, not from the KMCC. The **20% / 16 October** figures come from a broadcaster's report of
+  a KMCC briefing. **I could not confirm final promulgation.**
+- **`G91-4` Mexico's 2-vs-5 percentage-point national-production bonus is a CONFLICT I did not resolve.** The
+  18% / 40% / 6% / 14% figures are reported from the DOF text by a search summary; **I did not open the DOF.**
+- **`G91-5` No published AVMSD proposal was located.** The 19 December 2026 Article 33 deadline, the
+  consultation dates and the Media Board submission all come from law-firm and policy-tracker pages. **The
+  Commission's own AVMSD page was not opened.**
+- **`G91-6` Brazil is this section's load-bearing claim and its weakest sourcing.** Art. 124's 25%, Portaria
+  3164's inspection item, Portaria 958/2014's worked example and Ancine IN 100's prime-time extras all come
+  from search summaries of Anatel/Ancine/jurisprudence pages. **I did not read any of them, and I could not
+  confirm the current wording of art. 124.** The STJ decision is cited via a secondary jurisprudence portal.
+- **`G91-7` EMEA national minutage enforcement: SEARCHED AND NOT FOUND.** No advertising-time breach decision
+  was located for AGCOM, and **Ofcom was not reached at all**. The absence is meaningful only for AGCOM,
+  where the query did return a full 2026 docket on other subjects.
+- **`G91-8` The CALM Act "no public penalty" claim is as of early 2025**, from advocacy and news pages. **The
+  FCC's enforcement database was not searched.** 47 CFR § 73.682(e) and the ATSC A/85 text were **not read**.
+- **`G91-9` California SB 576's enforcement authority is contradictory across two sources** (no named agency
+  vs state officials). The **1 July 2026** date is consistent across both.
+- **`G91-10` 🔴 S. 5763 and H.R. 11061 ARE BILLS, and the "rebuttable presumption for approved equipment and
+  software" — the most commercially important sentence in this pass — comes from a legislative-tracking
+  summary, NOT from the bill text.** `congress.gov` was not reached. **Verify before quoting it to a client.**
+- **`G91-11` The Entravision consent decree's dollar value is unknown**, and the report is a single news
+  item. The Sinclair **$8,000 / $140,000** figures come from a 2024 FCC order quoted in secondary material;
+  **I did not open the order.**
+- **`G91-12` All four market figures are aggregator pages with undisclosed methodology.** The two broadcast
+  scheduling figures use **different base years**, so their 2× level gap is partly a scope artefact; the
+  **1.9× CAGR gap is the real disagreement.** No figure sizes this plane.
+- **`G91-13` 🔵 An unresolved fourth instrument state.** `Moonbase59/loudgain` is reachable via `ls-remote`
+  and readable at `raw` (`COPYING`, 1,408 B) yet returns **neither an item nor an error** from
+  `search/repositories` — unlike the three renamed slugs, which 422 when isolated. **I did not determine the
+  cause.** Cheapest open item for the next pass.
+- **`G91-14` China's drama-break ban is UNCONFIRMED** (undated secondary report). **Japan: searched, nothing
+  located. Taiwan, Indonesia, Australia, Singapore: NOT CONSULTED.**
+- **`G91-15` Argentina, Chile, Colombia, Peru: NOT CONSULTED on this plane.**
+- **`G91-16` Regional AI-regulation context is secondary and internally contradictory** on whether Mexico's
+  2026 amendments are enacted or proposed.
+- **`G91-17` 🔴 SUB-SAHARAN AFRICA NOT MEASURED — EIGHTH CONSECUTIVE PASS. MIDDLE EAST NOT MEASURED on this
+  plane.** Both regions have broadcast ad ceilings in national codes; **this KB has never looked at them.**
+- **`G91-18` 🔴 I DEPLOYED AND RAN NOTHING.** No as-run log was parsed, `libebur128`/`pyloudnorm` were not
+  executed, `scte35-js` was not run against a stream, and `9eye`'s MCP server was not started. **Every
+  functional claim about these repos is README- and metadata-level; only their licences, slugs, stars and
+  push dates are measured.** 🥇 **The cheapest high-value open item for the next pass: run `pyloudnorm`
+  (MIT, pip-installable) over a synthetic programme-plus-break WAV and emit one per-break LKFS record. It
+  needs no client, no broadcaster and no real data, and it is step 1 of Pattern 282 — the pass's most
+  load-bearing unexecuted assumption.**

@@ -9603,3 +9603,350 @@ I ran the first vocabulary census **unquoted**, in direct violation of pass 88's
 healthcare `T93` built a triad of causes for GitHub's `NOASSERTION` badge (honest disclosure prefix; disjunctive grant; mutilated MIT). **Fourth cause, measured here:** `kraboo-labs/dsa-data` splits its licence **by asset type** — "The data in this repository is licensed under Creative Commons Attribution 4.0 International… Any code in this repository (scripts, tooling) is MIT-licensed. See LICENSE-CODE for the MIT terms." I read `LICENSE-CODE`: **MIT, 1,068 B, grant and liability clauses both present.**
 
 ⇒ **Both licences are valid, both are stated, the file is well-formed, and the badge still says `NOASSERTION`** — because the classifier has no way to express "CC BY for the data, MIT for the code". 📌 **`NOASSERTION` still means only "read it" (healthcare `T93`), but the quartet now spans the full quality range: one file WORSE than it claims (mutilated MIT), one BETTER (disjunctive grant), one MORE HONEST (disclosure prefix), and one simply MORE STRUCTURED than the schema. The badge has no sign and no magnitude.**
+
+## Pass 91 (2026-12-09) — the advertising-quantity, break-placement & as-run minutage plane: **the hardness hierarchy is LATAM > EMEA > NORTH AMERICA > APAC, and this is the first plane in 91 passes where the region with the NARROWEST substantive rule carries the HEAVIEST evidentiary duty — while the region that had the hardest rule on Earth repealed it four weeks after winning in court**
+
+**Scope, and how this plane differs from pass 88.** Pass 88 measured *which product categories* may be
+advertised and *to whom* (ad eligibility, audience gating). This pass measures the orthogonal duty: **how
+much** advertising may be carried, **where** it may be placed, and **how a broadcaster proves it after the
+fact** — hourly and daily minutage caps, break-placement rules, minimum programme length between breaks,
+exclusions from the count, and the as-run record that evidences all of it. The two planes share a regulator
+and share nothing else. Freshness check before starting: `advertising minutage`, `break pattern`,
+`playout log`, `12 minutes` and `sponsorship signal` returned **0 lines each** across all eight KB files;
+`Article 23` returned **1**.
+
+### 🥇🥇🥇 The structural finding: the measurement duty does not track the substantive duty
+
+This is the point of the pass, and it is the opposite of what 90 previous passes would predict. Everywhere
+else in this KB, the region with the biggest rule also carries the biggest paperwork. Here they come apart:
+
+| Region | Substantive rule | Scope | Evidentiary duty | Direction in 2026 |
+|---|---|---|---|---|
+| **LATAM** | Brazil **25%** of daily programming (art. 124, Lei 4.117/1962); Mexico **18%** of TV airtime / **40%** radio | **All** programming | Anatel **Portaria 3164 (22 May 2026)** lists the 25% limit as an inspection item; revoked Portaria 958/2014 documented the stopwatch method | **Forward** — inspection instrument re-issued 2026 |
+| **EMEA** | **20%** of 06:00–18:00 and **20%** of 18:00–24:00 (AVMSD art. 23, as revised 2018) | **All** programming | No EU-level record-keeping article on this duty; left to national regulators | **Under review, report due in 10 days** |
+| **North America** | **10.5 min/hr** weekends, **12 min/hr** weekdays | **Children's programming only** (≤12) | **Records must be kept and certified; annual filing** (quarterly filing eliminated) | **Steady, and the only live docket** |
+| **APAC** | India **repealed**; South Korea **loosened** 17% → 20% with new exclusions | — | — | **Backwards, in both rule-bearing jurisdictions** |
+
+⇒ ***!!! **NORTH AMERICA HAS THE SMALLEST RULE AND THE ONLY EXPLICIT RECORDS-AND-CERTIFICATION DUTY ON
+EARTH ON THIS PLANE. A consultancy sells measurement, not statutes — so the commercially largest region on
+this plane is the one with the narrowest law.** !!!*** 📌 **Stop ranking planes by the size of the
+substantive rule. Rank them by who has to PROVE compliance, because that is the line item.**
+
+### 🥇🥇🥇 APAC: the hardest quantitative ad rule on Earth was repealed four weeks after the regulator won in court
+
+India's **12 minutes per clock hour** cap was the only hard per-hour numeric ad ceiling in any major market,
+and it is **gone**:
+
+- The **Delhi High Court dismissed** the broadcasters' batch of petitions (filed 2013) that had kept the cap
+  effectively stayed for a decade — i.e. **TRAI won**.
+- The **Ministry of Information and Broadcasting then omitted sub-rule (11) of Rule 7 of the Cable
+  Television Networks Rules, 1994** by notification of **21 August**, removing the cap.
+- **TRAI** followed with the *Standards of Quality of Service (Duration of Advertisements in Television
+  Channels) (Repealing) Regulations, 2026* on **10 September**, repealing its own 2012 regulations.
+- Context for how live it had been: TRAI issued **show-cause notices to major broadcasters in November
+  2025** over alleged breaches, a TRAI official stating there was no express stay on the regulation itself.
+
+⇒ ***!!! **A NEW REPEAL MECHANISM FOR THIS KB's LEDGER: NOT struck down, NOT sunset, NOT unenforced —
+**UPHELD JUDICIALLY AND THEN ABOLISHED BY THE EXECUTIVE**. Pass 88 recorded duties going backwards; none of
+them went backwards *from a win*.** !!!*** ⚠️ **Sources disagree on whether the court ruling preceded or
+followed the repeal. I report both and assert neither ordering** (`G91-2`).
+
+**And South Korea deregulated in the same quarter, in the same direction.** The KMCC briefed broadcasters
+ahead of a revised **Enforcement Decree of the Broadcasting Act effective 16 October**: the daily total ad
+volume cap is set so as **not to exceed 20% of actual broadcast time aired**, prime time also capped at
+**20%**, **commercials before and after programmes and fillers EXCLUDED from the calculation**, mid-programme
+breaks expanded, and virtual advertising and product placement eased. A rate-card consultancy dated August
+2026 puts the pre-existing cap at **17%** and describes a June 2026 draft raising **17 → 20%** and lowering
+the minimum programme length for a mid-break from **45 to 30 minutes** (`G91-3`). 🔵 **The exclusions matter
+more than the percentage: a cap of 20% that excludes pre/post-roll and fillers is looser than a cap of 17%
+that does not. Read the denominator, never the headline number.**
+
+### 🥇🥇 LATAM leads, and for the first time in this KB the reason is an INSPECTION instrument
+
+Brazil is the only jurisdiction measured in this pass where the *measurement* side moved forward in 2026:
+
+- **Art. 124 of Lei 4.117/1962** (Código Brasileiro de Telecomunicações) caps commercial advertising at
+  **25% of total programming**. A STJ decision applying it in a collective-moral-damages case over excess
+  TV advertising is cited in secondary jurisprudence (`G91-6`).
+- **Portaria Anatel nº 3164, of 22 May 2026** — an *instrução de fiscalização* — **includes the 25%
+  daily-programming limit among the items Anatel inspects.** That is a 2026 instrument naming this duty.
+- The **revoked Portaria 958/2014** set out the **timing methodology**, with a worked example: a broadcaster
+  transmitting 12 hours a day may carry **3 hours** of advertising. 🥇 **A published stopwatch method is the
+  single most valuable artefact on this plane — it is a specification you can implement and defend.**
+- **Ancine Instrução Normativa 100** applies the same **25% of daily programming** ceiling to pay-TV, **with
+  additional prime-time limits** (`G91-6`).
+
+**Mexico re-enacted its ceiling into a brand-new statute.** The **Ley en Materia de Telecomunicaciones y
+Radiodifusión** (DOF **16 July 2025**, abrogating the 2014 LFTR) keeps commercial TV at **18% of each
+channel's total airtime** and radio at **40%**; public-sector advertising is capped separately at **6%**
+(social-use TV) and **14%** (social-use radio). Broadcasters with at least **20% national production** may
+raise their ad time — and the 2025 text sets that bonus at **two percentage points**, where a source for the
+earlier law describes **five** (`G91-4`). ⚠️ **If both readings are right, Mexico RETAINED the ceiling and
+CUT the incentive.** Institutionally: the law created the **Comisión Reguladora de Telecomunicaciones
+(CRT)**, in force **17 July 2025**, with the **IFT dissolved 17 October 2025** once the CRT's commissioners
+were confirmed. 🔵 **A new regulator with a re-enacted numeric ceiling and no enforcement history yet is the
+cleanest greenfield on this plane.**
+
+### 🥇🥇 EMEA: the operative rule is NOT what most secondary sources say, and the report is due in ten days
+
+🔴 **Correction first, because it is the kind of error that reaches a client deck.** The EU **hourly** 20%
+cap **was abolished by the 2018 AVMSD revision.** The overall 20% limit is maintained but **no longer applies
+on an hourly basis**; it is calculated within **two distinct periods, 06:00–18:00 and 18:00–24:00**. A
+clearance guide **last synced March 2026** still publishes the hourly rule as current. ⇒ 📌 **`T174`: on this
+plane the commercial compliance guides are a decade stale. The window rule changes the engineering: you are
+not writing an hourly counter, you are writing two window accumulators with different denominators.**
+
+**And the direction of travel is about to be set.** Under **Article 33** the Commission owes an ex-post
+evaluation report, **accompanied where appropriate by proposals for revision, by 19 December 2026 — ten days
+from this pass.** The consultation ran **10 February → 1 May 2026**. The Commission's stated aims include
+**streamlining advertising rules** and improving the level playing field between traditional broadcasters and
+digital players; one of the three options on the table is **targeted adjustments clarifying scope,
+prominence, advertising and protection rules**. The **European Media Board** (submission dated **30 July
+2026**) proposed **extending advertising obligations to video-sharing platforms and on-demand services**.
+⇒ ⚠️ **Two opposite pressures on one article: "streamline" points at loosening it for broadcasters,
+the Media Board points at extending it to platforms that have never been inside it.** 🔵 **Whichever wins,
+the measurement object changes — and a client signing a multi-year compliance build in December 2026 should
+know that the instrument governing it may be re-proposed inside the quarter.** I did **not** find a published
+proposal (`G91-5`).
+
+**National enforcement on minutage specifically was NOT located.** AGCOM's recent docket that I could reach
+is gambling advertising, influencers and a service-agreement breach by RAI — **not an advertising-time
+breach**. AGCOM's 2026 annual report shows gambling-ad fines of **€12.39 M (2023) → €1.81 M (2024) → no new
+administrative fines (2025)**. **Ofcom's COSTA minutage enforcement was not reached at all** (`G91-7`).
+
+### 🥇🥇🥇 North America: a 16-year-old federal loudness duty with ZERO public penalties — and a pending bill that would make compliance SOFTWARE the safe harbour
+
+This plane has a second axis in the US, and it is the more interesting one. The **CALM Act** (Commercial
+Advertisement Loudness Mitigation) obliges stations not to boost the average volume of commercials above the
+programming they accompany, implemented against **ATSC A/85**.
+
+- 🔴 **Enforcement is complaint-driven and has never produced a public penalty.** The FCC **does not monitor
+  programming** for loud commercials; it acts on complaints. As of early 2025 **no public enforcement actions
+  or financial penalties** against a TV station had been reported, despite thousands of complaints a year;
+  enforcement **has not extended beyond warnings** (`G91-8`).
+- **California SB 576** extends CALM-style caps **to streaming, effective 1 July 2026** — and sources
+  disagree on who enforces it, one saying it names **no penalty or enforcement agency**, another that
+  enforcement falls to state officials (`G91-9`).
+- **Two federal modernisation bills are live**: **H.R. 11061** (Jayapal, introduced 18 Nov 2026) would have
+  the FCC set streaming rules within a year, enforceable under the Communications Act of 1934; and
+  **S. 5763** (Whitehouse), the *Commercial Advertisement Loudness Mitigation Modernization Act of 2026*.
+- 🥇🥇🥇 ***!!! **S. 5763 IS REPORTED TO CREATE A "REBUTTABLE PRESUMPTION": A STREAMING SERVICE THAT USES
+  APPROVED EQUIPMENT AND SOFTWARE WOULD BE PRESUMED COMPLIANT UNLESS EVIDENCE SUGGESTS OTHERWISE.** !!!***
+  📌 **This is the first instrument in 91 passes under which RUNNING THE MEASUREMENT SOFTWARE IS ITSELF THE
+  LEGAL DEFENCE. Everywhere else software produces evidence; here software would produce the presumption.
+  If it passes as described, the deliverable stops being a report and becomes an attested pipeline.**
+  ⚠️ **Both are BILLS. Nothing in this paragraph is law** (`G91-10`).
+
+**The children's-programming cap is the region's enforced duty, and it is enforced by consent decree.**
+**10.5 min/hr weekends, 12 min/hr weekdays**, for programming directed at children ≤12, applying to broadcast
+licensees and equally to cable and satellite operators, **who must also keep records verifying compliance**
+(47 CFR § 76.225). Filing moved from **quarterly to annual**, with 2025 documentation due **30 January 2026**.
+Live docket: the FCC **dropped its Entravision children's-TV commercial-limit investigation and cleared
+license renewals for 19 stations** via **consent decree** (reported 1 Dec 2026), following **Univision's 2025
+settlement**; a 2024 **Sinclair** forfeiture order describes a **$8,000 base forfeiture** with upward
+adjustment, noting other broadcasters that reran the programming were **fined as high as $140,000** (`G91-11`).
+🔵 **Consent decrees with multi-year compliance plans — not fines — are the enforcement shape. A compliance
+plan is a recurring, auditable, software-shaped obligation. That is the budget line.**
+
+### 🥇🥇🥇 The agentic layer is a measured zero, on 7 of 10 tokens
+
+GitHub `search/repositories` `total_count`, measured this pass:
+
+| Token | Repos |
+|---|---|
+| `as-run log broadcast` | **0** |
+| `advertising minutage` | **0** |
+| `SCTE-35 compliance` | **0** |
+| `commercial loudness CALM Act` | **0** |
+| `as-run reconciliation` | **0** |
+| `ad load measurement television` | **0** |
+| `broadcast compliance agent LLM` | **0** |
+| `ad break compliance` | 5 |
+| `playout compliance report` | 1 |
+| `minutage` | 15 (French for "timing" — assume polluted; not inspected) |
+
+⇒ **Seven exact zeros. There is no open-source project on Earth that reconciles an as-run log against an ad
+minutage rule.** 🔵 **Same shape as passes 87, 89 and 90: obligation old and numeric, substrate strong,
+application layer absent. The difference here is that the duty is ARITHMETIC — a sum over a log against a
+denominator — which is the least ambiguous thing this KB has ever found with a zero agent layer.**
+
+### 🥇🥇 The substrate exists, and it is split so that "maintained" and "permissive" are mutually exclusive
+
+Measured today, not inherited. **The same author pair produced the inversion twice:**
+
+| Function | Popular option | Permissive option |
+|---|---|---|
+| SCTE-35 parsing (Python) | `superkabuki/threefive_is_scte35` — **26★, GPL-2.0, pushed 2026-12-09** (alive) | `futzu/threefive` — **165★, MIT**, pushed **2024-11-27** (dead 25 months) |
+| HLS SCTE-35 injection | `futzu/SCTE-35_HLS_x9k3` — **82★, NO LICENCE FILE at 9 paths × 2 branches** | `superkabuki/x9k3` — **10★, BSD-3-Clause** (1,499 B, "Copyright (c) 2025, Super Kabuki") |
+
+⇒ ***!!! **`T169`: ON THIS PLANE YOU CAN HAVE MAINTAINED OR YOU CAN HAVE PERMISSIVE, NOT BOTH — AND THE
+STAR COUNT POINTS AT THE WRONG ONE IN BOTH ROWS. The 165★ library is MIT and abandoned; the live successor
+is copyleft. The 82★ injector is unlicensed; the 10★ fork is BSD-3.** !!!*** 📌 **Rank this plane's
+substrate by `pushed_at` × SPDX, never by stars.**
+
+🔴 **This KB's own `repos/foundations.md:161` says `Comcast/scte35-js` is "**The only maintained option**".
+That is now FALSIFIED: `superkabuki/threefive_is_scte35` was pushed on the day of this pass.** The
+*recommendation* survives intact — Comcast's is the only maintained **permissive** option (**Apache-2.0**,
+re-measured **52★**, pushed 2026-05-21) — but the reason must be restated, because a client who reads
+"only maintained" and then finds a library pushed today loses confidence in the whole table. Correction
+appended to `repos/foundations.md` rather than edited in place, to keep the file's history intact.
+
+### 🔴 Instrument defects found in my own channel this pass — three of them, and one falsifies an inherited fleet rule
+
+**`T166` — `git ls-remote` FOLLOWS GitHub's rename redirects, so it cannot establish that a slug is CURRENT,
+only that it is REACHABLE.** Measured: `superkabuki/threefive` and `superkabuki/SCTE35_threefive` both
+return HEAD **`4e185d5`** — the same commit — and the repo's actual current name is
+**`superkabuki/threefive_is_scte35`**. `futzu/x9k3` resolves but its real name is
+**`futzu/SCTE-35_HLS_x9k3`**. **Three of four "EXISTS" verdicts in this pass were stale slugs.**
+⇒ ***!!! **THE CONSEQUENCE IS EXACTLY THE DEFECT THIS KB EXISTS TO AVOID: a stale slug's URL STILL RESOLVES
+via redirect, so any "verify the URL" check PASSES while the row names a repository that no longer exists
+under that name — and in one of these cases the LICENCE differs between the name the row carries and the
+name the code lives at (MIT vs GPL-2.0).** !!!*** 📌 **`git ls-remote` proves reachability. To prove a slug
+is current, resolve it by NAME through `search/repositories` and compare `full_name`.** 🔵 **This is
+healthcare `T92`'s forge-blindness one level in: not another forge — the same forge, the wrong name.**
+
+**`T167` — a multi-slug `repo:` query SILENTLY DROPS unsearchable slugs; the same slug ISOLATED returns 422.
+This falsifies the inherited channel rule.** The fleet status carried forward from `healthcare` states:
+*"A SINGLE unresolvable `repo:` 422s the whole query, so isolate per-slug on failure."* Measured today: a
+**10-slug batch containing 3 unsearchable slugs returned 5 items with NO error and HTTP 200.** Isolated, each
+of those slugs returns **`Validation Failed — The listed users and repositories cannot be searched either
+because the resources do not exist or you do not have permission to view them`**. A fourth,
+`Moonbase59/loudgain`, returns **neither an item nor an error** while being reachable by `ls-remote`.
+⇒ ***!!! **THE SILENT-DROP MODE IS FAR MORE DANGEROUS THAN THE 422 THE FLEET WAS WARNED ABOUT: A 422 STOPS
+YOU; A SILENT DROP PUBLISHES A SHORTER TABLE AND TELLS YOU NOTHING. 20% OF MY FIRST BATCH VANISHED WITHOUT
+A WARNING.** !!!*** 📌 **ALWAYS assert `len(items) == len(slugs_sent)` and isolate the difference. Never
+infer absence from a batch result.**
+
+**`T168` — the `NOASSERTION` taxonomy goes from 3 causes to 9, and I measured SIX new ones in one pass.**
+The fleet's triad was: honest disclosure prefix (financial `T206`), disjunctive grant (`T207`), mutilated MIT
+(healthcare `T93`). Added today, each by byte-read:
+
+| New cause | Evidence | Reality |
+|---|---|---|
+| **Short-form Apache reference notice** | `Eyevinn/test-adserver` **572 B / 82 w / 13 l**; `video-dev/hls.js` **1,338 B / 28 l** | **Valid Apache-2.0 by incorporation** — the grant is 11,357 B and simply is not in the file |
+| **No licence file at all** | `bavc/qctools` **393★** — absent at **17 probed paths** on `main` | Badge exists with **no file behind it** |
+| **Valid but uncommon SPDX id** | `Netflix/vmaf` **2,833 B**, file reads `SPDX short identifier: BSD-2-Clause-Patent` | **Permissive, self-declared, and the classifier still said NOASSERTION** |
+| **Composite multi-part file** | `bitfocus/companion` **7,059 B / 49 l**, opens `### PART 1: The MIT License (MIT)` | Multiple grants in one file |
+| **Pointer file** | `resourcespace/resourcespace` `license.txt` = **76 B**: *"Please see the documentation/licenses folder"* | Not a licence — a signpost |
+| **Custom header prepended to a canonical text** | `alchemy-fr/Phraseanet` **35,414 B** vs canonical GPL-3.0 **35,141 B** | GPL-3.0 + 273 B of project header |
+
+⇒ ***!!! **`NOASSERTION` IS NOT A LICENCE STATE. IT IS A STATEMENT ABOUT THE CLASSIFIER — and in this pass
+it covered six different realities, FOUR OF WHICH ARE FULLY PERMISSIVE AND USABLE. The badge has no sign and
+no magnitude. READ THE FILE.** !!!*** 🥇 **And it extends healthcare `T93`'s byte-threshold falsifier from
+MIT to Apache: canonical Apache-2.0 is 11,357 B, so a file titled Apache weighing ~570 B is the short-form
+NOTICE, not the grant. One `wc -c` tells you which you are looking at.**
+
+### 🥇🥇🥇 The Apache-2.0 brace variant: pass 90's `T161` reproduced, its missing half supplied, and `T164` refined
+
+Pass 90's `T161` published the brace variant's `md5raw` and asked for it to be treated as a second canonical.
+I hit it independently — `Comcast/scte35-js` — and measured **both** columns plus the byte-level diff.
+*(`md5raw` = md5 of raw bytes; `sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`.)*
+
+| Apache-2.0 canonical | Bytes | Words | Lines | CR | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|---|
+| **`[]` variant** (`WildChlamydia/MiVOLO`) | 11,357 | 1,581 | 201 | 0 | `86d3f3a95c32` | `ddacef491153` |
+| **`{}` variant** (`Comcast/scte35-js`) | 11,357 | 1,581 | 201 | 0 | `e3fc50a88d0a` | **`a049d520f910`** |
+
+🟢 **`cmp -l` says the two files differ in EXACTLY 6 BYTES**, at offsets 10368, 10369, 10773, 10778, 10780,
+10804, every one of them octal **173→133** (`{`→`[`) or **175→135** (`}`→`]`), in the appendix boilerplate
+(`"{}"` vs `"[]"` on line 181, `Copyright {yyyy} {name of copyright owner}` vs `[yyyy] [name...]` on line
+189). **Zero CR in either file.** ⇒ **`T161`'s `md5raw e3fc50a88d0a` REPRODUCES exactly, from a different
+owner in a different industry; the new datum is `sha256ns a049d520f910`.**
+
+⇒ ***!!! **AND THIS REFINES PASS 90's `T164`. `T164` says: "`sha256ns` is the IDENTITY column; `md5raw` is a
+byte-level CHANGE DETECTOR and nothing more." That is TRUE FOR WHITESPACE-CLASS DIFFERENCES ONLY — which is
+all `T164`'s controlled pair contained (25 bytes of whitespace). The brace substitution is NON-whitespace, so
+`tr -d '[:space:]'` does not remove it and **`sha256ns` DIFFERS FOR THE IDENTICAL LEGAL TEXT.** ⇒
+**`sha256ns` is a WHITESPACE-INVARIANT identity column, NOT a LICENCE-identity column. APACHE-2.0 HAS
+EXACTLY TWO CANONICAL `sha256ns` VALUES AND THE FLEET MUST CARRY BOTH.*** !!!***
+📌 **Cheap discriminator, one line: `sed -n '189p' LICENSE` — `{yyyy}` or `[yyyy]` tells you which canonical
+you hold. `grep -c '"{}"'` works too.** 🔵 **Both are the full, unmodified Apache-2.0 grant. The variant is
+a typographic lineage, NOT a licence difference — say so to a lawyer before they ask.**
+
+### 🥇 Four-licence, dual-algorithm anchor table — the first in the fleet
+
+Every row measured by byte-read in this pass. **Byte counts are inheritable; hashes must be re-measured; the
+algorithm is named inline.**
+
+| Licence | Source measured | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|---|
+| Apache-2.0 (`[]`) | `WildChlamydia/MiVOLO` | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| Apache-2.0 (`{}`) | `Comcast/scte35-js` | 11,357 | 1,581 | 201 | `e3fc50a88d0a` | `a049d520f910` |
+| Apache-2.0 **short-form notice** | `Eyevinn/test-adserver` | **572** | 82 | 13 | `2185c5389252` | `bf3769807f41` |
+| GPL-2.0 | `superkabuki/threefive_is_scte35` | 18,092 | 2,968 | 339 | `b234ee4d69f5` | `bcff007631a3` |
+| GPL-3.0 | `nebulabroadcast/nebula` | 35,141 | 5,642 | 674 | `84dcc94da3ad` | `7836ca40e0a9` |
+| AGPL-3.0 | `mrtero22/9eye` | 34,523 | 5,535 | 661 | `eb1e647870ad` | `a3693c3e84ec` |
+| MIT (canonical) | `futzu/threefive` | 1,074 | 169 | 19 | `12a8965e31d9` | `487075f2b6d7` |
+| MIT (canonical) | `csteinmetz1/pyloudnorm` | 1,076 | 169 | 21 | `ab009a66d0f9` | `e142405062a0` |
+| MIT (canonical) | `jiixyj/libebur128` (`COPYING`) | 1,059 | 167 | 19 | `b7edcc6cb01a` | `11ac6d12ebde` |
+
+🔵 **The three MIT rows sit at 1,059 / 1,074 / 1,076 B with different hashes because the copyright line
+changes — that is the NORMAL case, re-confirming healthcare `T93`. All three clear the ~1,000 B mutilation
+threshold.** 🟢 **`futzu/threefive`'s MIT grant is intact and its copyright line still reads "The Python
+Packaging Authority" — this KB's existing note on that defect is INDEPENDENTLY RE-VERIFIED today, 1,074 B.**
+
+### 🔵 What this plane is, in one line
+
+**Obligation OLD and ARITHMETIC** (Brazil 1962, US children's rules and CALM, EU 1989→2018, Mexico re-enacted
+2025); **direction of travel SPLIT four ways in a single year** (LATAM forward, NA steady, EMEA due in 10
+days, APAC backwards from a court win); **substrate PRESENT but licence-split so that maintained and
+permissive are disjoint**; **application layer ZERO on 7 of 10 tokens**; and **the only region with a
+records-and-certification duty is the one with the narrowest rule**. 📌 **First plane in 91 passes whose
+commercial case rests on an EVIDENTIARY asymmetry rather than on the size of the duty.**
+
+### 🥇🥇🥇 `T166` extended: `raw.githubusercontent.com` follows renames TOO — so the fleet's most trusted instrument cannot see a stale slug either, and the signature of one is now known
+
+The on-plane find of the pass came from a web result naming **`github.com/mrtero22/9eye`** — an open-source
+TV traffic system with ad booking, frame-accurate playlists, playout export and an MCP server. Its licence
+read cleanly at `raw.githubusercontent.com/mrtero22/9eye/main/LICENSE`: **AGPL-3.0, 34,523 B.** But the slug
+is **unsearchable** (422 isolated, silently dropped in a batch), and resolving the name instead returns
+**`9eye9/9eye`** (2★, AGPL-3.0, created 2026-11-19). So I fetched both licence files:
+
+| URL | Bytes | `md5raw` |
+|---|---|---|
+| `mrtero22/9eye/main/LICENSE` | 34,523 | `eb1e647870ad` |
+| `9eye9/9eye/main/LICENSE` | 34,523 | `eb1e647870ad` |
+
+**Byte-identical.** ⇒ ***!!! **`raw.githubusercontent.com` FOLLOWS GITHUB's RENAME REDIRECT. BOTH of the
+fleet's first-party instruments — `git ls-remote` for existence AND the raw byte-read for licensing — RETURN
+A PERFECT, CONFIDENT ANSWER FOR A SLUG THAT NO LONGER EXISTS. Neither can detect the staleness, because both
+are *following* it.** !!!***
+
+🥇 **But the two defects together produce a DIAGNOSTIC, which is better than either warning alone:**
+📌 **`T176`: a slug that READS at `raw` but 422s in `search/repositories` is a RENAMED repository, not a
+missing one. Readable + unsearchable ⇒ resolve by name and publish the CURRENT `full_name`.** That single
+rule explains all four anomalies of this pass (`superkabuki/threefive`, `superkabuki/SCTE35_threefive`,
+`futzu/x9k3`, `mrtero22/9eye`) and separates them from `Moonbase59/loudgain`, which is reachable by
+`ls-remote`, readable at `raw` (`COPYING`, 1,408 B) and returns **neither an item nor an error** from search
+— **a fourth state I did not resolve** (`G91-13`).
+
+### 🥇🥇🥇 `T175` — GPL-2.0 ALSO has two canonical variants, the stability ranking REVERSES, and the law generalises across families
+
+The brace variant could have been an Apache quirk. It is not. Measured this pass, two GPL-2.0 files:
+
+| GPL-2.0 canonical | FSF address in the text | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+|---|---|---|---|---|---|---|
+| **new-address variant** (`superkabuki/threefive_is_scte35`) | `51 Franklin Street, Fifth Floor, Boston, MA 02110-1301` | 18,092 | **2,968** | 339 | `b234ee4d69f5` | `bcff007631a3` |
+| **old-address variant** (`ElvishArtisan/rivendell`, `COPYING`) | `59 Temple Place, Suite 330, Boston, MA 02111-1307` | 17,992 | **2,968** | 340 | `94d55d512a9b` | `1c80e5b3e333` |
+
+🟢 **Whitespace-stripped sizes differ (14,621 vs 14,611), first difference at char 89 — the difference is
+NON-whitespace, which is why `sha256ns` moves.** Both are the unmodified GPL-2.0; the FSF simply changed its
+own street address, and projects froze whichever copy they had.
+
+⇒ ***!!! **TWO INDEPENDENT FAMILIES, TWO CANONICAL VARIANTS EACH, AND IN BOTH FAMILIES THE INVARIANT IS THE
+**WORD COUNT**: Apache-2.0 = 1,581 w across both brace variants; GPL-2.0 = 2,968 w across both address
+variants — while BYTES moved (0 and 100), LINES moved (0 and 1) and BOTH HASHES moved in both families.** !!!***
+
+📌 **`T175`: WORD COUNT is the most variant-stable statistic for canonical licence texts. Bytes and hashes
+are the least.** 🔴 **This REVERSES healthcare `T93` ("bytes the most stable, lines the least") and extends
+pass 90's `T162` from one family to two — `T162` was right that Apache and MIT rank differently, and the
+reason is now clear: `T93` measured MIT, where the copyright line is INSIDE the text and gets reflowed, so
+words move and bytes look steady. In the fixed-text families the opposite holds.** 🔵 **The usable rule:
+match a licence on WORDS first, then confirm the variant with one targeted `grep` (`'"{}"'` for Apache,
+`'59 Temple Place'` for GPL-2.0). Never match on a hash and never carry one family's ranking onto another.**
+
+⇒ 📌 **AND THE FLEET-LEVEL CONSEQUENCE, which supersedes the single-anchor model healthcare `T91` introduced:
+`sha256ns` identifies a TEXT, never a LICENCE. The fleet should carry a VARIANT SET per licence — Apache-2.0
+has at least two, GPL-2.0 has at least two — not one canonical hash pair. A pass that flags the `{}` Apache
+file or the `59 Temple Place` GPL-2.0 file as "non-canonical" is reporting a false positive on a perfectly
+ordinary licence.**

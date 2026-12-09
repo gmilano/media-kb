@@ -8892,3 +8892,60 @@ Six intact MIT files on this plane, each checked for **all four clauses** (`Perm
 | `jeffersongoncalves/laravel-rust-lgpd-takedown` | **1,108** | 170 | ✅ intact | `e874a6688ff5` |
 
 ⇒ **Measured intact band: 1,056–1,108 B, a 52-byte spread, seven files, seven owners, zero mutilations.** healthcare `T93`'s **falsifier at ~1,000 B survives untouched** — nothing intact fell below it. But its **stated centre of "canonical = 1,070 B ± copyright line" is too tight**: `eu-dsa` sits at 1,056 B and is complete. 📌 **Report MIT as the band 1,056–1,110 B, and when a file is near the edge run the four-clause grep instead of trusting bytes.** It is four `grep -c` calls and it answers the question bytes only gesture at.
+
+## Pass 91 (2026-12-09) — the minutage substrate: **the measurement layer is PERMISSIVE and the system layer is 100% COPYLEFT — and one line of this very file is now falsified**
+
+### 🔴 Correction to `repos/foundations.md:161`, stated here rather than edited, to keep the file's history intact
+
+Line 161 of this file reads: *"`Comcast/scte35-js` … **The only maintained option** — start here, not at
+`threefive`."* **The claim is falsified; the recommendation is not.**
+**`superkabuki/threefive_is_scte35` was pushed on 2026-12-09 — the day of this pass — and is maintained.**
+It is, however, **GPL-2.0** (`LICENSE` byte-read: 18,092 B / 2,968 w / 339 l, the `51 Franklin Street`
+canonical variant). So the corrected sentence is:
+
+> **`Comcast/scte35-js` is the only maintained PERMISSIVE option.** The threefive lineage is alive, under a
+> new name and a new owner, and it is copyleft.
+
+📌 **Why this matters beyond one word: a client who reads "the only maintained option" and then finds a
+competing library pushed today discards the whole table. State the licence as the reason, not the
+maintenance — the licence is the part that will still be true next quarter.** Re-measured today:
+`Comcast/scte35-js` **52★ / 23f** (this file says 51), `futzu/threefive` **165★ / 30f** (this file says 164).
+
+### The substrate, by layer — the split is unusually clean
+
+| Layer | Repo | Licence (as read) | ★ | Last push | Role on this plane |
+|---|---|---|---|---|---|
+| **Loudness measurement** | [jiixyj/libebur128](https://github.com/jiixyj/libebur128) | **MIT** (`COPYING` 1,059 B) | 504 | 2026-11-20 | EBU R 128 / BS.1770 in C — the CALM-Act axis' reference engine |
+| **Loudness measurement** | [csteinmetz1/pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) | **MIT** (1,076 B) | 798 | 2026-01-04 | BS.1770 in Python |
+| **Loudness CLI** | [ghedo/loudgain](https://github.com/ghedo/loudgain) | **BSD-2-Clause** (`COPYING` 1,327 B) | 20 | — | Batch scanning |
+| **Cue signalling** | [Comcast/scte35-js](https://github.com/Comcast/scte35-js) | **Apache-2.0** (11,357 B, `{}` variant) | 52 | 2026-05-21 | Where breaks are declared |
+| **Cue signalling** | [rafaelcaricio/scte35](https://github.com/rafaelcaricio/scte35) | **MIT** | 9 | 2026-06-26 | Rust probe |
+| **Cue injection** | [superkabuki/x9k3](https://github.com/superkabuki/x9k3) | **BSD-3-Clause** (1,499 B) | 10 | 2026-11-23 | Segmenter + injector |
+| **Container / timing** | [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | **MIT** | 671 | 2026-12-09 | ISOBMFF parsing — where durations actually come from |
+| **File measurement** | [MediaArea/MediaInfo](https://github.com/MediaArea/MediaInfo) | **BSD-2-Clause** | 2,089 | 2026-12-09 | Authoritative per-asset duration |
+| **Ad-tech anchor** | [prebid/Prebid.js](https://github.com/prebid/Prebid.js) | **Apache-2.0** | 1,624 | 2026-12-09 | Ad delivery logs |
+| **Ad-tech anchor** | [prebid/prebid-server](https://github.com/prebid/prebid-server) | **Apache-2.0** | 596 | 2026-12-09 | Server-side auction logs |
+| **Subtitle timing** | [ebu/ebu-tt-live-toolkit](https://github.com/ebu/ebu-tt-live-toolkit) | **BSD-3-Clause** | 27 | 2026-12-09 | EBU-TT timing, by the EBU itself |
+| **Transport analysis** | [ebu/pi-list](https://github.com/ebu/pi-list) | **GPL-3.0** (`LICENSE.md` 35,449 B = canonical + EBU header) | 137 | 2026-12-03 | ST 2110 / transport conformance |
+| **Playout system** | [CasparCG/server](https://github.com/CasparCG/server) | **GPL-3.0** | 1,117 | 2026-11-11 | The open playout server |
+| **Playout / A-V graph** | [mltframework/mlt](https://github.com/mltframework/mlt) | **LGPL-2.1** | 1,893 | 2026-12-08 | Timeline engine under most open editors |
+| **Radio automation** | [ElvishArtisan/rivendell](https://github.com/ElvishArtisan/rivendell) | **GPL-2.0** (`COPYING` 17,992 B — the `59 Temple Place` variant) | 253 | 2026-12-04 | Radio playout with as-run logging |
+| **Radio automation** | [libretime/libretime](https://github.com/libretime/libretime) | **AGPL-3.0** | 945 | 2026-12-08 | Scheduling + playout for radio |
+| **Encode / mux** | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | NOASSERTION (LGPL-2.1/GPL dual — **not** byte-read this pass) | 69,200 | 2026-12-09 | `loudnorm`, `ebur128`, segment timing |
+
+⇒ ***!!! **THE SPLIT IS PERFECT AND IT IS THE WHOLE COMMERCIAL ARGUMENT: EVERY MEASUREMENT COMPONENT IS
+PERMISSIVE (MIT / BSD / Apache-2.0) AND EVERY SYSTEM THAT RUNS A CHANNEL IS COPYLEFT (GPL-2.0, GPL-3.0,
+LGPL-2.1, AGPL-3.0). You can build and sell a proprietary minutage-and-loudness COMPLIANCE product on a
+permissive stack. You cannot build a proprietary PLAYOUT product on this substrate — and you do not need
+to, because the as-run log is a file.** !!!*** 📌 **Read the log, do not replace the system that writes it.
+That one sentence converts the copyleft problem into a non-problem.**
+
+### Two measured absences, so nobody re-derives them
+
+- 🔴 **`InteractiveAdvertisingBureau/openrtb` (531★, pushed 2026-11-11): NO LICENCE FILE at 9 paths.** The
+  IAB's own OpenRTB repository grants nothing.
+- 🔴 **`bavc/qctools` (393★): NO LICENCE FILE at 17 probed paths on `main`**, while GitHub badges it
+  `NOASSERTION`. A badge with no file behind it. Treat the QC tool as unlicensed until BAVC says otherwise.
+- 🟢 **`Netflix/vmaf` is NOT unlicensed**, despite its `NOASSERTION` badge: the file (2,833 B) self-declares
+  **`SPDX short identifier: BSD-2-Clause-Patent`** — permissive, with an express patent grant. The
+  classifier simply does not emit that id.

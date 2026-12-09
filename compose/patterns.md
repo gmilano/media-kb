@@ -14269,3 +14269,147 @@ Run these before any repository on this plane enters a client deck. Each one cau
    platforms here are AGPL-3.0 and GPL-3.0. For a hosted publisher-facing evidence portal, AGPL §13 is
    the deciding fact, and it is the reason `umami` (MIT) is the correct platform pick over `plausible`
    despite both being excellent.
+
+## Pattern 293 — The territory crosswalk spike: the cheapest test of this pass's load-bearing assumption
+
+**Why this is P293 and not P298.** Pass 93's central claim is that *the crosswalk is the unbuilt
+deliverable*. That claim rests on a census (`"rating crosswalk"` = 9 repos, 0 on-plane) and on a data
+model read from source, **not on an attempted implementation**. This pattern is that attempt, and it needs
+no client, no catalogue and no accreditation.
+
+**Wiring, concretely.**
+1. Take the rating vocabulary of **four** regimes whose label sets this KB has now written down:
+   **Spain** (TP, 7, 12, 16, 18, X + *Especialmente recomendado para la infancia*), **India** (U, U/A 7+,
+   U/A 13+, U/A 16+, A), **Brazil** (L, 10, 12, 14, 16, 18 plus the self-classification `A`-prefixed
+   provisional forms `AL`, `A10`…), **Mexico** (AA, A, B, B15, C, D).
+2. Model each as a **typed territory taxonomy**: ordered levels, a **descriptor vocabulary**, a
+   **state** (`provisional | final`, needed only by Brazil), and **provenance** (who assigned it, from
+   what evidence, when).
+3. Now attempt the mapping and **record every place it fails**. The expected failures are the finding:
+   Mexico's `B15` and India's `U/A 16+` are not the same duty; Spain's `X` is a distribution restriction
+   rather than an age; Brazil's `A`-prefixed symbols have no counterpart anywhere.
+4. Round-trip it against [`jellyfin/jellyfin`](https://github.com/jellyfin/jellyfin)'s actual model —
+   `ParentalRatingScore(int score, int? subScore)` — and **measure the information lost**. First-party
+   verified this pass: there is **no descriptor field**, so every descriptor is lost by construction.
+
+🟢 **Deliverable:** a table of the mappings that work and the ones that cannot, which is a sellable
+artefact on its own and is the honest input to any catalogue proposal.
+🔴 **Do not skip step 4.** If the loss turns out to be tolerable for a given client's territories, the
+whole plane collapses into a lookup table and the engagement should be priced as one.
+
+## Pattern 294 — Brazil: the two-state rating lifecycle, the one requirement no platform models
+
+**The duty.** Brazilian classification is **mandatory for all platforms distributing content**, filed
+through the Ministry of Justice's **CLASSIND** system, and the 2026 refresh's self-classification symbols
+(`AL`, `A10`…) are **provisional until the Ministry confirms the official rating**.
+
+**Wiring.**
+1. Extend the catalogue record with `rating_state ∈ {self_declared, submitted, confirmed}`, the
+   **provisional symbol**, the **final symbol**, and the CLASSIND submission reference.
+2. Drive the UI symbol from `rating_state`, not from the rating value — the displayed glyph changes on
+   confirmation, which is a **rendering** requirement, not a data one, and is where this will break first.
+3. Emit an **append-only audit event** per transition. Reuse the pattern from `discloai/sdk`'s
+   no-PII append-only audit log (pass 80, **MIT**) rather than inventing one.
+4. For games, check first whether the client can obtain the Brazilian seal through the **IARC**
+   store questionnaire — **ClassInd participates in IARC**, so for a game publisher this duty may already
+   be discharged at the storefront and the engagement is scoping, not building.
+
+⚠️ **Gate on `G93-5`:** the 2026 portaria was not located and the provisional-until-confirmed rule comes
+from Ministry and paediatric-society material, not from the regulation as read. **Verify before building.**
+
+## Pattern 295 — India: five-tier catalogue classification, the one market with no accreditation gate
+
+**Why this is the first thing to sell on this plane.** Australia requires an **approved tool**; Korea's
+Board can **reclassify**; New Zealand keeps the **decision**. **India requires neither approval nor
+state submission** — the platform self-classifies into **U, U/A 7+, U/A 13+, U/A 16+, A** under the IT
+Rules 2021, must enforce **access control and parental locks at 13+ and above**, and (under the **draft**
+2026 Rules) would display ratings and content warnings **before each programme**. ⇒ **An unaccredited
+party can sell the classification itself here. That is true in no other measured market.**
+
+**Wiring.**
+1. **Descriptor extraction** on the permissive substrate only:
+   [`fcakyon/content-moderation-deep-learning`](https://github.com/fcakyon/content-moderation-deep-learning)
+   (**MIT**, 407★, text + audio + video + image) as the multimodal pass, plus
+   [`infinitered/nsfwjs`](https://github.com/infinitered/nsfwjs) (**MIT**, 9,042★) for the visual
+   channel. 🔴 **Do NOT reach for [`notAI-tech/NudeNet`](https://github.com/notAI-tech/NudeNet) (2,516★):
+   it is AGPL-3.0 and will contaminate a closed deliverable.**
+2. Map detections onto the reported descriptor themes — **violence, sex, nudity, drugs, language,
+   horror** — and then onto the five tiers via **P293**'s typed taxonomy.
+3. **Human-in-the-loop by default.** The tier assignment is the client's legal act; the pipeline produces
+   a *recommendation plus evidence*, on the New Zealand split (**P298**).
+4. Wire the **13+ access control** into the player, not the catalogue: profile-level restriction, PIN lock
+   and an age-verification prompt.
+
+⚠️ **Gate on `G93-3`:** the 2026 Rules are a **draft**, sources disagree on whether the 13+ lock is
+already in force, and the descriptor list is from a single summary. **Build against the 2021 Rules and
+treat the draft as roadmap.**
+
+## Pattern 296 — The reclassification-defence evidence pack (Korea and Australia)
+
+**The insight that makes this sellable where the label is not.** Two regimes can **take the label away**:
+Korea's KMRB may **reclassify** content a platform rated too leniently (Article 50-4), and Australia's
+Classification Board may **revoke a tool decision** and substitute its own. ⇒ **In both, the valuable
+asset is not the rating but the ability to show WHY it was assigned — and that is unaccredited,
+unregulated and nobody's product.**
+
+**Wiring.**
+1. For every classification decision, persist an **evidence bundle**: the timecoded detections that drove
+   it, the descriptor thresholds applied, the taxonomy version (**P293**), the human reviewer, and the
+   model/version hashes.
+2. Make the bundle **reproducible**: re-running the pipeline at the recorded versions must reproduce the
+   recommendation. Without this the bundle is an assertion, not evidence.
+3. Expose a **diff view** against the regulator's substituted decision when one occurs — the client's
+   appeal and its next-cycle calibration both come out of that diff.
+4. Retain per the client's own schedule and **settle ownership of the bundle in the contract**.
+   🔴 **Unresolved fleet-wide for the fourth pass running:** who owns a signed compliance audit trail after
+   an engagement ends. `financial`, `healthcare` and media pass 80 all declared it; it is sharper here
+   because the bundle is the only durable asset the engagement produces.
+
+## Pattern 297 — Spain: the seven-level common system, and the influencer case no incumbent covers
+
+**The duty.** The CNMC co-regulation code, **in force 10 September 2026** for four years, sets a **common
+seven-level age system with content descriptors** across television, on-demand **and influencers**
+(*usuarios de especial relevancia*), with CNMC handling complaints and sanctions.
+
+**Wiring.**
+1. Implement Spain as the **reference territory** in **P293** — it is the only jurisdiction measured this
+   pass with a *common* multi-level system **plus descriptors** already in force, so it is the cheapest
+   place to prove the taxonomy.
+2. Build the **influencer path separately**, because it has no title, no delivery spec and no submission:
+   ingest from the creator's publishing pipeline, classify per upload, and surface the level and
+   descriptors in the post itself. **Every accredited tool assumes a title-and-territory submission and
+   therefore cannot serve this at all.**
+3. Wire a **complaint intake** that maps a public mis-rating complaint to the decision's evidence bundle
+   (**P296**) — CNMC is to provide a public complaint form, so complaints will arrive and will name
+   specific titles.
+
+⚠️ **Gate on `G93-4`:** the signature date is contradictory across sources, the BOE was not opened, and
+the seven levels and the four-year term come from one law-firm analysis. **Confirm the level names against
+the BOE before shipping them as literals** — the same mistake pass 80 flagged on California's prescribed
+string.
+
+## Pattern 298 — The accreditation-free route: sell analysis, never the verdict
+
+**Why this pattern exists.** On this plane the obvious product is closed: Australia recognises **four**
+approved tools, **all proprietary**, **two owned by the obligees** (Netflix, Amazon), with no published
+route for an open-source tool to be approved. **Attempting to displace the accredited tier is not a
+strategy.** But **New Zealand's OFLC Assisted Classification Pilot (1 July – 30 September 2026)** states
+the vendor *"provides a recommendation and supporting analysis, never a classification"*, with the
+decision remaining with the regulator.
+
+**The shape to propose.**
+1. **Position as the analysis layer**, explicitly and in writing: recommendation + evidence, decision
+   stays with the obligee or the regulator. This is what pass 80 found when Clearcast kept the verdict and
+   built the tool, and it is the only position on this plane that needs no approval.
+2. **Three buyers, in descending order of reachability:** (a) a **studio or FAST operator** with no tool
+   of its own, which is the majority of the market since only two platforms built one; (b) a **regulator**
+   running a pilot, on the New Zealand precedent; (c) an **accredited vendor** needing coverage it lacks —
+   note Spherex is the *only* independent in the tier, so partnering is a real route.
+3. **Price the recurring deliverable, not the licence.** `healthcare` T99's NHS procurement notice showed
+   the buyer paying for *"extraction, analysis and report"* on an annual cadence; the analogue here is
+   per-title analysis plus a defensible pack, renewed as taxonomies change. **Netflix's own submission to
+   the Australian consultation warns that updating an approved tool to match changed guidelines "takes
+   time, effort and resources" — that recurring cost IS the subscription.**
+4. 🔴 **Say what you are not.** Do not describe the output as a classification, a rating or compliance.
+   `bruce-afruz/arpp` (pass 92) states in its README that it is not a legal compliance service; adopt the
+   same discipline, for the same reason.

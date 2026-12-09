@@ -4792,3 +4792,55 @@ the ATO in Australia, the CRTC/collective in Canada, Arcom in France. That is th
 shape healthcare `T99` measured in an NHS tender: **extraction + analysis + report, recurring and
 defensible before an inspector, which is a service with margin rather than a licence.** The platform
 rows above are inputs to it; the margin is in the attestation, not the dashboard.
+
+## Pass 93 (2026-12-09) — platforms for the classification plane: **the only platform tier that matters here is an ACCREDITED one, it has exactly four members worldwide, all proprietary — and the open platforms that hold the catalogue model a national rating as two integers**
+
+🔴 **Read this before proposing an open platform on this plane.** On every other plane in this KB the
+question is "which open platform can we customise". Here there is a prior question: **is the thing
+accredited?** Australia's scheme recognises **four approved classification tools** and an unapproved
+classifier cannot be used for self-classification at all. **There is no open-source member of that list
+and no published route for one to join it.**
+
+### Tier 1 — the accredited tier (proprietary, closed, and it is the only tier with legal effect)
+
+| Tool | Scope of its approval | Owner | Why it matters to a Globant engagement |
+|---|---|---|---|
+| **IARC Global Rating Tool** | mobile and online computer games | International Age Rating Coalition (the national boards jointly, incl. **ClassInd Brazil**) | A **questionnaire → multi-territory labels** engine that already does the crosswalk for games. It is the existence proof that the crosswalk is buildable, and it is **governed by the regulators themselves**. |
+| **Netflix Classification Tool** | online films and TV series | **Netflix** — an obligee | Second instance in four passes of an obligee owning its own compliance instrument. |
+| **Amazon Classification Tool** | films and TV series | **Amazon** — an obligee | Approved under the Stage 1 reforms; Amazon's own testing reported **95% agreement** with Classification Board decisions. |
+| **Spherex Classification Tool** | films and TV series, updated to cover theatrical, home entertainment and streaming | Spherex (independent vendor) | **The only independent vendor in the accredited tier** — and therefore the only commercial precedent for a non-obligee winning approval. Markets age ratings and advisories for **200+ countries and territories** (company claim). A customer case study reports **classification time halved and cost down 50%**. |
+
+🔵 **The independent vendor is the one to study, not the platforms.** Spherex is also the vendor behind
+**New Zealand's OFLC Assisted Classification Pilot (1 July – 30 September 2026)**, in which the vendor
+supplies analysis and *"never a classification"* and the OFLC keeps the decision. ⇒ **That is the shape of
+a legitimate services business on this plane: accredited or regulator-contracted ANALYSIS, with the
+verdict left where the statute put it.**
+
+### Tier 2 — the open platforms that actually hold the catalogue (customisable, but blind to the duty)
+
+| Platform | Licence | ★ | What it gives you | What it cannot do |
+|---|---|---|---|---|
+| [`jellyfin/jellyfin`](https://github.com/jellyfin/jellyfin) | **GPL-2.0** | 60,328★ | A complete media server with a real `ParentalRating` entity, per-user access policy and rating-based library filtering — the reference data model for a catalogue | 🔴 **First-party verified today: `ParentalRatingScore(int score, int? subScore)` — a rating is TWO INTEGERS and there is NO content-descriptor field.** It cannot represent "16, for violence and drug references" at all |
+| [`xbmc/xbmc`](https://github.com/xbmc/xbmc) (Kodi) | **GPL-2.0** | 21,603★ | The client-side counterpart; the Kijkwijzer-consuming add-on (`plugin.video.vrt.nu`) proves national descriptors can be carried to a UI | Same single-scalar model; descriptors arrive as artwork, not as data |
+| [`mediacms-io/mediacms`](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 5,208★ | A full video CMS with upload, review and publish states — the natural place to put a classification gate before publication | 🔴 **AGPL-3.0: unembeddable in a closed client product** |
+| [`owncast/owncast`](https://github.com/owncast/owncast) | **MIT** | 11,741★ | **The only permissive platform at scale in this tier**; self-hosted live video | Live, single-channel, no catalogue or rating model to extend |
+| [`libretro/libretro-database`](https://github.com/libretro/libretro-database) | **CC-BY-SA-4.0** | 1,505★ | Redistributable game metadata including rating fields | 🔴 **Share-alike attaches to the DATA** — a derived ratings table inherits it |
+
+⚠️ **The licence shape of this tier is the constraint to state in any proposal.** The two platforms with a
+real rating model are **GPL-2.0**; the CMS is **AGPL-3.0**; the only **MIT** platform at scale has no
+catalogue. **For a closed deliverable, the honest option set is Owncast plus net-new code, or GPL/AGPL
+platforms deployed as a service the client operates — not linked into a proprietary product.**
+
+### Tier 3 — the state systems you integrate with, not platforms you install
+
+| System | Region | What it is | Integration reality |
+|---|---|---|---|
+| **CLASSIND** electronic petition system | LATAM (Brazil) | The Ministry of Justice's own submission system; **classification is mandatory for all sites and platforms distributing content**, with rules split between prior analysis and self-classification | The 2026 Classind refresh introduced **self-classification symbols prefixed `A`** (`AL`, `A10`…) that are **provisional until the Ministry confirms the official rating** — so the catalogue must carry a *two-state* rating, which no open platform models |
+| **IARC** questionnaire | Global | Store-level questionnaire producing many national labels at once | Already wired into Google Play, Nintendo and Microsoft stores; **Brazil's ClassInd participates**, so the Brazilian seal can be produced by the store questionnaire |
+| **CNMC co-regulation code** | EMEA (Spain) | A **common 7-level age system with content descriptors** — *Especialmente recomendado para la infancia*, **TP, 7, 12, 16, 18, X** — in force **10 September 2026** for four years | Applies to television, on-demand services **and influencers** (*usuarios de especial relevancia*); CNMC handles complaints and sanctions, and a public complaint form is to be provided |
+| **KMRB** OTT self-rating | APAC (Korea) | Statutory self-rating under **Article 50-4**, in force since **June 2023**, with the Board empowered to **reclassify** content a platform rated too leniently | The reclassification power makes **defensible evidence per decision** the real deliverable, not the label |
+
+🟢 **The composition that follows from this tier, in one line:** the duty is discharged by an **accredited
+tool or a state system**, the catalogue lives in a **GPL platform with a two-integer rating model**, and
+the gap between them — a typed per-territory taxonomy with descriptors, provenance and a provisional/final
+state — is **net-new, unaccredited, and nobody's property**. That is `compose/patterns.md` **P293–P298**.

@@ -10101,3 +10101,115 @@ PROVEN to move in a third (C$102M, Canada, January 2026); substrate ADEQUATE and
 across seven MIT repositories); application layer EXACTLY ONE repository at 0★; evidence layer a
 measured ZERO.** The first plane in 92 passes to be empty despite having both a hard duty and a good
 substrate — because the duties disagree about what to count.
+
+## Pass 93 (2026-12-09) — the content-classification, age-rating & descriptor plane: **the hardness hierarchy is APAC > LATAM > EMEA > NORTH AMERICA, and this is the first plane in 93 passes where the regulator certifies the SOFTWARE rather than the artefact — so the empty agent layer is caused by ACCREDITATION, not by absent effort**
+
+### 1. The regulator accredits the tool, and that is a new kind of barrier
+
+Australia's Stage 1 reforms (commenced **14 March 2024**) let industry self-classify films and computer
+games **only through an approved classification tool**, approved by ministerial instrument. The approved
+list is **four**: the **IARC Global Rating Tool**, the **Netflix Classification Tool**, the **Amazon
+Classification Tool** and the **Spherex Classification Tool**. The Classification Board may **revoke a
+tool decision** and substitute its own. ⇒ **On 92 prior planes, an empty open-source layer meant nobody
+had built the thing. Here the layer is empty because an unaccredited classifier has no legal effect, and
+there is no published route for a community project to be approved.** 📌 **Before concluding "nobody built
+it", ask whether the thing is even ALLOWED to be built by an outsider.**
+
+### 2. Two of the four accredited tools belong to the companies being regulated
+
+**Netflix** and **Amazon** each own an approved tool. Amazon's own testing reported **95% agreement** with
+Classification Board decisions. ⇒ **Third instance in sixteen passes of this KB's forward-integration
+mechanism: pass 78 a collecting society BUYING the vendor layer, pass 80 a clearance body BUILDING it
+(`iClear`), pass 93 the OBLIGEES OWNING the accredited instrument.** 🔵 **The one independent vendor in
+the tier, Spherex, is therefore the only commercial precedent for a non-obligee winning approval — and it
+is the entity to study, not the platforms.**
+
+### 3. New Zealand separated the ANALYSIS from the VERDICT, in writing
+
+The OFLC's **Assisted Classification Pilot ran 1 July – 30 September 2026**: a submitter may elect to have
+a commercial AI vendor perform the content analysis, and the pilot states the vendor *"provides a
+recommendation and supporting analysis, never a classification"*, with the decision remaining with the
+regulator. ⇒ **The sellable unit is evidence, not judgement.** **Same split pass 80 measured when
+Clearcast kept the verdict and built the tool — and it is what makes this plane sellable despite the
+accreditation gate.**
+
+### 4. The hardness hierarchy, and North America is not merely weakest — it is DEREGULATING
+
+**APAC is hardest.** Australia has statutory classification plus tool approval; **India's IT Rules 2021**
+make **five-tier self-classification (U, U/A 7+, U/A 13+, U/A 16+, A) mandatory** for OTT with access
+control above 13+, the **draft IT (Digital Code) Rules 2026** would extend age ratings to **all digital
+content**, and **BIS issued IS 19690:2026** on age rating and content descriptors; **Korea's Article 50-4
+OTT self-rating** has run since **June 2023** with the Board empowered to **reclassify** a too-lenient
+rating. **LATAM is second**: Brazil's classification is **mandatory for all platforms distributing
+content**, administered through the state **CLASSIND** system. **EMEA is third** — mandatory in substance
+under **AVMSD Art 6a** but with **no EU harmonisation at all**. **North America is last, and has no
+statutory classification scheme**: the US system is **voluntary CARA**, Canada's is provincial, and
+**Ontario's Film Content Information Act 2020 ABOLISHED mandatory theatrical classification**, pushing the
+duty onto exhibitors to display their own information. ⇒ 📌 **FOURTH CONSECUTIVE FLEET FALSIFICATION OF
+"NORTH AMERICA LEADS ON TECHNICAL RULES" IN TEN DAYS** (`legal` pase 31, `financial` c28, `healthcare`
+c28, now here). **Retire the prior; it has failed in four industries.**
+
+### 5. EMEA's defect is not weakness, it is 27 incompatible taxonomies — and the EU is only now ASKING
+
+Art 6a requires descriptors but leaves the system to each Member State, and the Commission's **2026 AVMSD
+evaluation consultation** asks whether there should be **an EU-wide industry-led content rating and
+labelling system or a European repository of content rating indicators, age labels and content
+descriptors**. **It is a consultation, not a measure.** Meanwhile **Spain acted alone**: a CNMC
+co-regulation code, **in force 10 September 2026** for four years, establishes a **common 7-level system**
+(*Especialmente recomendado para la infancia*, **TP, 7, 12, 16, 18, X**) with content descriptors across
+television, on-demand **and influencers** (*usuarios de especial relevancia*), with CNMC handling
+complaints and sanctions. ⇒ **The EU's own consultation question is the exact artefact that has zero
+open-source supply. A regulator has written down the gap.**
+
+### 6. Spain extended age classification to INFLUENCERS, which no catalogue model anticipates
+
+The CNMC code binds *usuarios de especial relevancia* alongside broadcasters and VOD. ⇒ **A rating
+taxonomy is now owed on content that has no distributor, no delivery spec and no classification
+submission — and every tool in the accredited tier is built around a title-and-territory submission.**
+🔵 **This is the first time in this KB that a classification duty has attached to creator content, and it
+is the one part of the plane where no incumbent has a product.**
+
+### 7. Brazil requires a TWO-STATE rating and no open platform can represent it
+
+The 2026 **Classind** refresh introduced self-classification symbols **prefixed `A`** (`AL`, `A10`…), and
+the Ministry's material states these are **provisional until the official classification is confirmed**.
+⇒ **A Brazilian catalogue entry has a rating that is legally provisional, then final.** **No open-source
+catalogue models a rating lifecycle at all** — Jellyfin's is a bare integer pair. ⚠️ **I did not locate
+the 2026 portaria or its effective date; see the gap register.**
+
+### 8. The reference catalogue implementation on Earth cannot represent a descriptor
+
+**First-party verified today** by fetching the file (HTTP 200, 823 B):
+`jellyfin/jellyfin` (**60,328★, GPL-2.0**) models a rating as
+`ParentalRatingScore(int score, int? subScore)` — **two integers, no descriptor dimension.** A Brazilian
+`A14`, a German `FSK 16` and an Indian `U/A 16+` collapse onto one integer, and the descriptors Spain and
+India now require to be **displayed** are not representable. ⇒ **`"rating crosswalk"` = 9 repositories,
+zero on-plane. The crosswalk is the deliverable and it is unbuilt.**
+
+### 9. The only live code on the plane is Brazilian, and the named-system code is dormant
+
+The two repos implementing a named national system — `pforret/pf_kijkwijzer` (Kijkwijzer) and
+`Fustra/bbfcapi` (BBFC), both EMEA — were last pushed **2023-10-18** and **2021-03-04**. The only two
+repositories pushed within 24 hours of this pass are **both Brazilian**. ⇒ **The one country that
+administers the duty through a mandatory state system is the only one with living open-source code around
+it.** 🔵 **Third independent denial in ten days that LATAM's weakness is in the code layer** (`financial`
+c28 post-quantum, `healthcare` c28 dose extraction, now this).
+
+### 10. Engine copyleft, glue permissive — fifth consecutive confirmation
+
+`infinitered/nsfwjs` **MIT** 9,042★ against `notAI-tech/NudeNet` **AGPL-3.0** 2,516★; the only repo
+implementing a national system end to end (`bbfcapi`) is **AGPL-3.0**; the full video CMS
+(`mediacms-io/mediacms`, 5,208★) is **AGPL-3.0**; the two platforms with a real rating model are
+**GPL-2.0**; and the redistributable ratings data (`libretro-database`) is **CC-BY-SA-4.0**, so
+share-alike attaches to **the data**. ⇒ **For a closed deliverable the honest option set is `owncast`
+(MIT, 11,741★, but no catalogue) plus net-new code.**
+
+### 11. The category has no market, and two reports from one firm prove it
+
+No market estimate exists for content classification as a category. The nearest proxies disagree by
+**~8×** for 2026: **Fact.MR USD 1.5 B**, **Markwide USD 11.8 B** (content moderation), **Dataintelo USD
+12.4 B (2025 base)**, **Mordor USD 6.14 B**. ⚠️ **And the sharpest evidence that these categories are not
+real: Mordor publishes "age verification" at USD 6.14 B and "age assurance platform" at USD 6.11 B for the
+same year — two supposedly distinct markets 0.5% apart, from the same firm.** ⇒ **Use the direction, never
+a point, and prefer the regulator's own numbers: four approved tools, seven Spanish levels, five Indian
+tiers.**

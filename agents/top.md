@@ -8513,3 +8513,117 @@ Every slug was confirmed live with `git ls-remote`, against an unresolvable nega
 - **No media-specific ERP/CRM under a permissive licence**, searched this pass and not found. The
   nearest permissive general platform is Open Mercato (MIT); Dolibarr is Apache-2.0; Gauzy is AGPL-3.0.
   See `verticals/solutions.md`.
+
+## Pass 93 (2026-12-09) — the content-classification, age-rating & descriptor plane: **the first plane in 93 passes where the REGULATOR CERTIFIES THE SOFTWARE, not the artefact — so an open-source classifier cannot be adopted by being good, it has to be ACCREDITED, and all four accredited tools on Earth are proprietary**
+
+**What this plane is.** Before an audiovisual work may be distributed in most of the world it must carry
+an **age classification** and, increasingly, **content descriptors** (violence, sex, language, drugs,
+horror). The duty attaches to the *distributor* and the deliverable is a per-territory label plus its
+evidence. A catalogue entering 30 markets owes **30 incompatible labels for one title**.
+
+🔴 **THE STRUCTURAL FINDING, AND IT IS NEW TO THIS KB.** In the 92 planes before this one the regulator
+specified an **artefact** (a filing, a report, a register entry) and left the tooling to the market.
+**Australia specifies the TOOL.** Under the Stage 1 reforms (commenced **14 March 2024**) industry may
+self-classify films and computer games, but only through an **approved classification tool**, approved by
+ministerial instrument. The approved list is **four tools**: the **IARC Global Rating Tool** (mobile and
+online games), the **Netflix Classification Tool**, the **Spherex Classification Tool** and the **Amazon
+Classification Tool** (films and TV series). **Every one is proprietary, and two are owned by the
+obligees themselves.** The Classification Board retains power to **revoke a tool decision** and
+substitute its own.
+⇒ ***!!! **THIS IS A MARKET-ENTRY BARRIER OF A KIND THE FLEET HAS NOT PREVIOUSLY RECORDED. On every
+other plane in this KB, "nobody built it" is a sufficient explanation for an empty agent layer. Here it
+is NOT sufficient and it is NOT the cause: a classifier that is not accredited is worth nothing in the
+one jurisdiction that would pay for it, no matter how accurate it is. ACCREDITATION, NOT CAPABILITY, IS
+THE GATE.*** !!!***
+🔵 **And New Zealand went one step further in the direction that matters commercially.** The OFLC ran an
+**Assisted Classification Pilot from 1 July to 30 September 2026** in which a submitter may elect to have
+a **commercial AI vendor perform the content analysis**, while the pilot page states the vendor
+*"provides a recommendation and supporting analysis, never a classification"* and **the decision stays
+with the regulator**. ⇒ **The sellable unit on this plane is ANALYSIS AND EVIDENCE, not the verdict** —
+the same split pass 80 found when Clearcast kept the verdict and built the tool.
+
+### The agent & classifier tier, as measured this pass
+
+🔴 **The agentic layer is a MEASURED ZERO.** `"age rating" agent in:name,description` returns **25
+repositories and not one is on this plane** — all 25 are *agent rating* (rating AI agents), a word-split
+homonym. Negative control `zzqnotarealtokenxyz` = **0**; positive control `"ffmpeg"` = **56,125** in the
+same batch, so the zero is measured, not an instrument failure.
+
+**What does exist is five on-plane repositories, and they sum to 39 stars.** Every row below was
+resolved by `gh api -X GET search/repositories` with OR-ed `repo:` qualifiers (**12 requested, 12
+returned** — no silent omission this pass) and re-confirmed alive with `git ls-remote -h` against two
+bogus controls at 0 refs. Licences are **byte-read from `raw.githubusercontent.com` at the repository's
+real `default_branch`**, never inferred from the badge.
+
+| What it actually does on this plane | Repo | Licence as byte-verified | ★ / forks | Liveness |
+|---|---|---|---|---|
+| Looks up the **Kijkwijzer / Cinecheck** rating for a film — the only repo on Earth named after a national rating system that implements it | [`pforret/pf_kijkwijzer`](https://github.com/pforret/pf_kijkwijzer) | **MIT**, `LICENSE.md`, 1,088 B, normalised core identical to canonical | 2★ / 0f | 1 ref, last push **2023-10-18** — dormant |
+| **BBFC** web API and Python library — queries the UK classifier's own site for a title's certificate | [`Fustra/bbfcapi`](https://github.com/Fustra/bbfcapi) | **AGPL-3.0** (34,523 B, `a3693c3e84ec`) — **unembeddable in a closed deliverable** | 2★ / 1f | 1 ref, last push **2021-03-04** — dormant |
+| Generates a **video-game age rating** from questionnaire input (the IARC pattern, reimplemented) | [`Aleksander-Sapieha/Video-Game-Age-Rating-Generator`](https://github.com/Aleksander-Sapieha/Video-Game-Age-Rating-Generator) | **MIT**, 1,075 B, canonical | 1★ / 0f | 1 ref, push **2025-02-23** |
+| Brazilian EPG scraper that carries **`classificação indicativa`** through to a unified guide — the only live code in the census touching Brazil's mandatory system | [`marcoshimselfxd/EPG-Scrapper-BR`](https://github.com/marcoshimselfxd/EPG-Scrapper-BR) | 🔴 **NO LICENCE FILE at 10 probed paths** — not adoptable | 21★ / 2f | 1 ref, pushed **2026-12-09** (today) |
+| Android TV guide surfaced only by the Portuguese-language `classificação indicativa` query; **listed on metadata only — I did not read its code** and its GitHub description is empty | [`LucasR0cha/JOTV-Android`](https://github.com/LucasR0cha/JOTV-Android) | **Apache-2.0**, 11,357 B / 1,581 w / 201 l, `sha256ns ddacef491153` | 13★ / 0f | 1 ref, pushed **2026-12-08** |
+
+⚠️ **Read the two dormancy dates together with the two 2026 dates.** The two repos that implement a
+*named national system* (Kijkwijzer, BBFC) were last touched in **2023 and 2021**; the two live ones are
+**Brazilian** and both were pushed in the last 24 hours. **The only country whose classification duty has
+living open-source code around it is the one that administers the duty through a state system.**
+
+### The substrate tier — strong, well-starred, and it answers a DIFFERENT question
+
+| What it supplies toward a classification | Repo | Licence as byte-verified | ★ |
+|---|---|---|---|
+| Client-side NSFW detection in TensorFlow.js — the most-starred usable piece on the plane | [`infinitered/nsfwjs`](https://github.com/infinitered/nsfwjs) | **MIT**, 1,075 B, normalised core `fe1862cf94ea` | 9,042★ |
+| Multimodal content moderation across **text, audio, video and image** — the closest thing to a descriptor extractor | [`fcakyon/content-moderation-deep-learning`](https://github.com/fcakyon/content-moderation-deep-learning) | **MIT**, 1,062 B, normalised core identical to nsfwjs | 407★ |
+| Nudity detection, the reference model many pipelines wrap | [`notAI-tech/NudeNet`](https://github.com/notAI-tech/NudeNet) | 🔴 **AGPL-3.0** (34,523 B) — and its `default_branch` is **`v3`**, not `main` | 2,516★ |
+| Game metadata including rating fields, as a redistributable database | [`libretro/libretro-database`](https://github.com/libretro/libretro-database) | **CC-BY-SA-4.0** (20,137 B) — **share-alike on the DATA** | 1,505★ |
+| Consumes **Kijkwijzer** icons in a production EPG — proof the Dutch descriptors are machine-readable downstream | [`add-ons/plugin.video.vrt.nu`](https://github.com/add-ons/plugin.video.vrt.nu) | **GPL-3.0** (35,141 B) | 127★ |
+
+⚠️ **The substrate answers "is there nudity in frame 40,120", and the duty asks "is this title 12 or 16
+in the Netherlands".** Those are not the same question and the gap between them is the engagement. Nothing
+in the substrate tier knows a single national threshold.
+
+🔴 **ENGINE COPYLEFT, GLUE PERMISSIVE — FIFTH CONSECUTIVE CONFIRMATION IN THIS KB.** The two deepest
+detectors split exactly that way: `nsfwjs` **MIT** at 9,042★ and `NudeNet` **AGPL-3.0** at 2,516★, and
+the only repo implementing a *national* system end-to-end (`bbfcapi`) is **AGPL-3.0** as well. **Three of
+the plane's most useful pieces cannot enter a closed client deliverable.**
+
+### The licence defect of this pass: an MIT derivative whose restriction PROPAGATES THROUGH A SERVICE
+
+[`theMK2k/Media-Hoarder`](https://github.com/theMK2k/Media-Hoarder) (**301★**, media frontend that stores
+and filters on age ratings) reports **`NOASSERTION`**, and the badge is **right for the third consecutive
+fleet pass**. Its `LICENSE.md` is **2,296 B**, titled `Copyright 2020 Jörg Sonntag`, and is the
+**Hippocratic License** — an *Ethical Source* licence **derived from MIT** with two clauses MIT does not
+have:
+
+- a **No Harm** clause forbidding use in systems that "actively and knowingly endanger, harm, or
+  otherwise threaten the physical, mental, economic, or general well-being of other individuals or
+  groups, in violation of the United Nations Universal Declaration of Human Rights"; and
+- 🔴 a **Services** clause: *"If the Software is used to provide a service to others, the licensee shall,
+  as a condition of use, require those others not to use the service in any way that violates the No Harm
+  clause above."*
+
+⇒ ***!!! **THIS IS THE THIRD STRUCTURAL FORM OF THE CARVE-OUT FAMILY AND THE FIRST THAT REACHES PAST THE
+DELIVERABLE INTO THE CLIENT'S OWN CONTRACTS. Pass 80's Commons Clause removed the right to SELL;
+`enterprise` pase 46 found a restriction incorporated BY REFERENCE from another file; this one obliges
+the consultancy to IMPOSE A TERM ON ITS CLIENT as a condition of its own use. A delivery team cannot
+satisfy it in code — it is a contract clause wearing a licence's clothes.*** !!!***
+🔵 **2,296 B is a new band to remember, and it sits near pass 80's 2,002 B Commons Clause file: anything
+titled like a copyright line and weighing ~2 KB is an MIT derivative with something added. Read it.**
+
+### What the plane is missing, stated as the opportunity
+
+🟢 **The one artefact nobody owns and nobody has accredited is the CROSSWALK.** `"rating crosswalk"`
+returns **9 repositories, zero on-plane**. And the reference implementation of a media catalogue on
+Earth — [`jellyfin/jellyfin`](https://github.com/jellyfin/jellyfin), **60,328★, GPL-2.0** — models a
+national rating, **first-party verified by reading its source today**, as:
+
+```csharp
+// MediaBrowser.Model/Entities/ParentalRatingScore.cs  (HTTP 200, 823 B)
+public ParentalRatingScore(int score, int? subScore)
+```
+
+**Two integers, and NO DESCRIPTOR DIMENSION AT ALL.** A Brazilian `A14`, a German `FSK 16` and an Indian
+`U/A 16+` collapse onto the same integer while the descriptors that actually differ between them — and
+that Spain and India now require to be *displayed* — are not representable. ⇒ **The gap is not a model.
+It is a typed, per-territory taxonomy with descriptors and provenance, and it is unbuilt in open source.**
+See `compose/patterns.md` **P293–P298** and `intel/market.md` for the region placement.

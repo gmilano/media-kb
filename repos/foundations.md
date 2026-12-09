@@ -9074,3 +9074,124 @@ normalisation recipe described in this file's pass 88 section**: that section's 
 (`244c9ed9d8b2`) is confirmed on four owners today, while its *method* is now known to hash text-wrap
 position. Readers should use the wrap-independent recipe and the `eaf9b7a559ea` anchor. The pass 88
 text is left intact so the history stays auditable.
+
+## Pass 93 (2026-12-09) — foundations for the classification & age-rating plane: **I reconciled pass 88's and pass 92's rival MIT constants on ONE FILE — they are the SAME algorithm differing in ONE OPTIONAL STEP, and four readings of one English sentence give four different hashes of an identical licence**
+
+### 🥇🥇🥇 `T93-1` — THE FLEET'S TWO MIT CONSTANTS ARE RECONCILED, AND NEITHER PASS WAS WRONG
+
+Pass 88 published MIT's normalised fingerprint as **`244c9ed9d8b2`**. Pass 92 declared that recipe
+"retired" as "a formatting column" and published **`eaf9b7a559ea`, normalised length 859** in its place.
+**Both values are correct, they are the same algorithm, and the only difference is whether the optional
+title line is dropped.** Measured today on a **single file** —
+[`infinitered/nsfwjs`](https://github.com/infinitered/nsfwjs) `LICENSE`, 1,075 B / 170 w / 21 l:
+
+| Variant of the one described recipe | Normalised length | sha256, first 12 hex | Which pass published it |
+|---|---|---|---|
+| Excise span **inclusive** of `Permissionisherebygranted`, **keep** title | 844 | `fe1862cf94ea` | **neither — this is what the prose literally says** |
+| Excise span **inclusive**, **drop** title | 834 | `46a7a54626e2` | neither |
+| Excise span **half-open** (stop *before* `Permission…`), **drop** title | **859** | **`eaf9b7a559ea`** | **pass 92, reproduced EXACTLY** |
+| Excise span **half-open**, **keep** title | 869 | **`244c9ed9d8b2`** | **pass 88, reproduced EXACTLY** |
+
+⇒ ***!!! **ONE FILE, ONE SENTENCE OF PROSE, FOUR LEGITIMATE READINGS, FOUR INCOMPARABLE FINGERPRINTS OF A
+LICENCE THAT NEVER CHANGED. The ambiguity is a single question the prose cannot answer: when a recipe says
+"excise the span `Copyright…Permission is hereby granted`", IS THE NAMED ENDPOINT INSIDE THE SPAN OR
+OUTSIDE IT? Pass 92 meant outside; pass 88 meant outside AND kept the title. Pass 92's claim that pass 88
+"hashes text-wrap settings" is therefore WRONG ABOUT ITS SIBLING — both are wrap-independent, because both
+strip whitespace first. What pass 92 actually retired was the LINE-BASED recipes of passes before it,
+which is a real and valuable result; it simply mis-attributed pass 88's value to them.*** !!!***
+
+🟢 **THE RULE THAT FOLLOWS, AND IT IS CHEAP AND MECHANICAL.** 📌 **A licence fingerprint MUST be published
+with its NORMALISED LENGTH, because the length disambiguates the recipe where prose cannot** — 844 / 834 /
+859 / 869 are four distinct integers, so any reader can tell in one measurement which variant produced a
+published hash. **Pass 92 did publish its length, and that single integer is the only reason this
+reconciliation was possible at all.** 🔵 **Better still: publish the recipe as executable code. A
+12-hex digest with no length and no code is an unfalsifiable claim.**
+
+**The canonical anchors as re-measured by me today, so the next pass can compare without re-deriving:**
+
+| Family | Canonical bytes / words / lines | `sha256ns` (all-whitespace-deleted, full file) | Owners confirmed today |
+|---|---|---|---|
+| **MIT**, title `MIT License` | 1,075 / 170 / 21 (and 1,062 / 168 / 21) | core `fe1862cf94ea` at len 844 under the literal-prose variant | 3 independent (`nsfwjs`, `fcakyon/content-moderation-deep-learning`, `Aleksander-Sapieha/Video-Game-Age-Rating-Generator`) |
+| **MIT**, title `The MIT License (MIT)` | 1,088 / 170 / 21 | core `41f1cb6001f4` at len **852** | `pforret/pf_kijkwijzer` |
+| **Apache-2.0** | **11,357 / 1,581 / 201** | **`ddacef491153`** | `LucasR0cha/JOTV-Android` — **FIFTH independent owner, and the FIRST in `media`** |
+| **AGPL-3.0** | 34,523 / 5,535 / 661 | `a3693c3e84ec` | 3 independent (`NudeNet`, `bbfcapi`, `ivegonetoplaid/matinee`) |
+| **GPL-3.0** | 35,141 / 5,642 / 674 | `7836ca40e0a9` | `add-ons/plugin.video.vrt.nu` |
+| **CC-BY-SA-4.0** | 20,137 / 2,769 / 427 | `961ec749baad` | `libretro/libretro-database` |
+
+🟢 **`T93-2` — THE APACHE ANCHOR NOW HAS FIVE OWNERS ACROSS TWO INDUSTRIES AND THE CONVERSION TABLE
+HOLDS.** `LucasR0cha/JOTV-Android` measures **11,357 B / 1,581 w / 201 l** with `sha256ns` =
+**`ddacef491153`**, matching healthcare `T91`'s anchor exactly. **healthcare `T91` established the
+conversion `md5raw 86d3f3a95c32 ⇔ sha256ns ddacef491153` over those same bytes; this is the first `media`
+row that can be compared against a `healthcare` row.** 🔵 **Note the asymmetry worth inheriting: the
+LENGTH statistics of MIT vary across owners (1,062–1,088 B) while Apache-2.0's do not vary at all across
+five owners in two industries — because MIT embeds the holder's name in the licence and Apache-2.0 does
+not.** That, and not any property of the hash, is why MIT needs normalisation and Apache-2.0 does not.
+
+🔴 **`T93-3` — THE `NOASSERTION` BADGE WAS RIGHT AGAIN, AND THE CAUSE IS A NEW ONE: A RESTRICTION THAT
+PROPAGATES THROUGH A SERVICE INTO THE CLIENT'S CONTRACTS.** `theMK2k/Media-Hoarder`'s 2,296 B
+`LICENSE.md` is the **Hippocratic License** (Ethical Source, MIT-derived) whose **Services** clause
+obliges a licensee providing a service to **require its own customers** not to breach the No Harm clause.
+Full text and the commercial consequence are in `agents/top.md` **Pass 93**. ⇒ **Third consecutive pass in
+which `NOASSERTION` is a correct classification and the file is worse than its badge-free peers; the badge
+still has no sign, exactly as healthcare `T93` concluded.**
+
+### 🔴 `T93-4` — A CONTAMINATION CLASS THE FLEET HAS NOT RECORDED: THE TOKEN IS AN IDENTIFIER IN SOURCE CODE
+
+| Token | Repos | On-plane | What is actually there |
+|---|---|---|---|
+| `"classind"` | **235** | **0** | **`class_ind` is a LOOP VARIABLE in PyTorch video-classification code** — `kenshohara/3D-ResNets-PyTorch` (4,036★ MIT), `okankop/Efficient-3DCNNs` (821★). Brazil's national rating system shares its name with a Python identifier. |
+| `"IARC"` | **621** | **0** | **FOUR distinct organisations**: the *International Age Rating Coalition* (this plane's only global instrument), the **International Agency for Research on Cancer** (`IARCbioinfo/IARC-nf`, `IARC-CSU/CanReg5` — cancer-registry software `healthcare` would cite), the **International Aerial Robotics Competition** (`MissouriMRR/IARC-2020`), and an **Israeli amateur-radio club** (`iarc-il/HolyCluster`). |
+| `"MPAA rating"` | **1,348** | **0** | **SAMPLE-DATASET contamination**: the top hits are a Go SQL builder (`go-jet/jet`, 3,845★) and an R plotting package (`IndrajeetPatil/ggstatsplot`, 2,210★), because `mpaa_rating` is a **column in the Sakila and `ggplot2::movies` demo databases**. |
+| `"PEGI"` | **576** | **0** | Pan European Game Information — **the continent's own rating body returns not one repository about itself**; all hits are the Indonesian/Malay word *pegi*, `peginator`, "peg insertion" robotics and `PegidaSprache`. |
+| `"BBFC"` | **572** | ~2 | 4-character substring matching (`docker-selenium`, `sanity-io/client`). |
+
+⇒ 📌 **`classind` and `MPAA rating` are a genuinely new class and they are WORSE than a proper-noun
+collision (pass 92's "press publisher"), because a proper noun at least denotes an organisation. These
+tokens denote NOTHING — one is a variable name, the other a column in a tutorial fixture — so there is no
+disambiguating qualifier to add. The only remedy is to abandon the token.** 🟢 **The clean tokens on this
+plane are the ones naming a NATIONAL SYSTEM in its own language**: `"kijkwijzer"` = **40 repos** and the
+on-plane rate is the highest of the census; `"classificacao indicativa"` surfaced the only two live repos.
+**This is the fifth industry in a row where the vocabulary law comes out differently, which continues to
+confirm healthcare `T97`: there is no law of vocabulary — but the one survivor holds again here, since the
+token naming an ARTEFACT or a NAMED SYSTEM is clean and the token naming the CONCEPT is noise.**
+
+🧪 **`T93-5` — A HYPOTHESIS OF MY OWN THAT MY OWN CONTROL REFUSED TO CONFIRM, RECORDED BECAUSE IT WOULD
+HAVE BEEN A GOOD FINDING AND IT IS NOT TRUE.** `BBFC` is composed entirely of hexadecimal characters
+(`b`,`b`,`f`,`c`), so I hypothesised that its 572 hits were **commit SHAs and lockfile digests** — a
+cute, publishable mechanism. **Control: `"dcfa"`, also pure hex and meaningless, returned 431 repos** —
+the same order of magnitude — **and its top hits are `DCFApixels/DragonECS`, `mk-minchul/dcface` and
+`luigicalligaris/dcfake77`, i.e. the token matching INSIDE LONGER WORDS, not inside digests.** ⇒ **The
+hex-digest mechanism is NOT established; the measured cause is ordinary 4-character substring matching,
+which would affect any short token. I am publishing the refutation rather than the hypothesis.** 📌 **The
+practice that caught it is the one the fleet should keep: run the control BEFORE you believe your own
+mechanism, not after.**
+
+🟢 **`T93-6` — AND A SECOND NEGATIVE RESULT, THIS ONE EXONERATING THE INSTRUMENT.** A 12-slug OR-ed
+`repo:` batch returned **`total_count 12`** — no omission — while a 7-slug batch returned **6**. Passes 85
+and 92 both reported *silent* omissions in exactly this call, so I probed the missing slug with
+`git ls-remote` before claiming a third reproduction: **`tonton-pixel/json-translator` returns 0 refs,
+equal to my bogus controls ⇒ the repository does not exist and my own slug was wrong.** ⚠️ **The
+search API was CORRECT and the defect was mine. One `git ls-remote` separated an instrument defect from an
+operator defect, and the fleet should stop reporting omissions without it.**
+
+### Channel notes measured this pass (confirmations and one refinement)
+
+- 🔴 **`gh api repos/{owner}/{repo}` — pass 92's blocker CONFIRMED.** Take `default_branch` from the
+  `search/repositories` payload you are already fetching. **It mattered twice today:**
+  `notAI-tech/NudeNet` is **`v3`** and `Radarr/Radarr` is **`develop`** — probing `main` would have
+  produced two false licence absences, exactly pass 92's 6-of-10 defect.
+- 🟢 **The 10-path licence probe with `%{http_code}` as the sole guard** (never body length) produced
+  **11 licence files and exactly one measured absence** (`marcoshimselfxd/EPG-Scrapper-BR`, 10 paths).
+  Paths used: `LICENSE LICENSE.md LICENSE.txt license.txt LICENCE LICENCE.txt COPYING COPYING.txt
+  LICENSE-MIT LICENSE-APACHE`. **Two of eleven were NOT at `LICENSE`** (`Media-Hoarder` and
+  `pf_kijkwijzer` are both `LICENSE.md`), so the cross product pass 90 warned about is still live.
+- ⚠️ **`curl -sI https://github.com/<slug>` remains INADMISSIBLE — fourth consecutive pass.** The
+  scheduled prompt still prescribes it. Liveness came from `git ls-remote -h` (**14 live at 1–32 refs, 2
+  bogus controls at 0**).
+- 🟢 **A raw-path probe can also verify CODE, not just licences, and it is the cheapest first-party
+  evidence on this plane.** Jellyfin's `MediaBrowser.Model/Entities/ParentalRatingScore.cs` came back
+  **HTTP 200, 823 B**, which is how the `(int score, int? subScore)` finding in `agents/top.md` was
+  established without cloning 60,328★ of C#. ⚠️ **But the same probe FAILED on the rating DATA: nine
+  guessed paths for per-country rating tables all returned 404, so I record "tables not located at 9
+  probed paths" as an UNMEASURED item, not as an absence.**
+- ⚠️ **Shell `sleep` is still blocked**; `python3 -c "import time;time.sleep(3)"` between census calls.

@@ -9,6 +9,75 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 93: the content-classification, age-rating & descriptor plane — **the first plane in 93 passes where the REGULATOR ACCREDITS THE SOFTWARE: four approved tools exist on Earth, all proprietary, two owned by the obligees themselves, and the agentic layer is a measured ZERO**
+
+**What is new on this plane this week, and it is an accreditation rather than a release.** The movement is
+institutional, not in code. Within the last six months: **Spain's** CNMC co-regulation code took effect
+**10 September 2026**, creating a **common 7-level age system with content descriptors** (*Especialmente
+recomendado para la infancia*, TP, 7, 12, 16, 18, X) that binds television, on-demand services **and
+influencers**; **Australia** closed a consultation in **May 2026** proposing "self-classification by
+default", with Netflix's own submission supporting it while warning that **updating an approved tool to
+match changed guidelines "takes time, effort and resources"**; **New Zealand's OFLC** ran an **Assisted
+Classification Pilot from 1 July to 30 September 2026** in which a commercial AI vendor supplies the
+analysis and the regulator keeps the decision; **Korea's** KMRB named **TVING and Disney+** its
+"Outstanding OTT Self-Rating Operators" on **11 March 2026** and its chair has said **AI-based
+classification is the next major shift**; and **India's** BIS issued **IS 19690:2026**, a national
+standard for **age rating and content descriptors** for digital games.
+
+🔴 **The finding that reframes what an empty agent layer means.** `"age rating" agent in:name,description`
+returns **25 repositories and zero on this plane** — all 25 are *agent rating*, a word-split homonym.
+Negative control `zzqnotarealtokenxyz` **= 0** and positive control `"ffmpeg"` **= 56,125** in the same
+batch, so the zero is measured. **But "nobody built it" is NOT the explanation here, and this is the first
+plane in 93 passes where it is not.** Australia's scheme permits self-classification **only through an
+approved classification tool**, approved by ministerial instrument, and the approved list is **four tools**:
+the **IARC Global Rating Tool**, the **Netflix Classification Tool**, the **Amazon Classification Tool**
+and the **Spherex Classification Tool**. ⇒ ***!!! **ACCREDITATION, NOT CAPABILITY, IS THE GATE. An
+open-source classifier of any accuracy is worth nothing for self-classification in the one jurisdiction
+that most clearly pays for it, because approval is per-jurisdiction, discretionary, and has no published
+route for a community project. This KB has recorded empty layers caused by weak duties, absent substrate
+and unportable artefacts; it has never before recorded one caused by a LICENSING REGIME FOR THE TOOL
+ITSELF.*** !!!***
+
+🔵 **And it is the third instance in sixteen passes of the mechanism this KB named at pass 78.** Pass 78
+measured a collecting society **buying** the vendor layer; pass 80 measured a clearance body **building**
+it (`iClear`); pass 93 measures the **obligees owning the accredited instrument** — two of the four
+approved tools belong to **Netflix** and **Amazon**, the very companies whose catalogues they classify.
+**The institution that holds the duty's interface keeps integrating forward into the tooling, and on this
+plane it has already taken two of the four seats.**
+
+🟢 **What remains open, and it is the commercially interesting half.** New Zealand's pilot page states the
+vendor *"provides a recommendation and supporting analysis, never a classification"*. ⇒ **ANALYSIS AND
+EVIDENCE are sellable without accreditation; the VERDICT is not.** The same split pass 80 found when
+Clearcast kept the verdict and built the tool — **and it is the one framing that makes this plane
+sellable at all.**
+
+**The five on-plane repositories, and they sum to 39 stars.** Full table with byte-verified licences in
+`agents/top.md` **Pass 93**. [`pforret/pf_kijkwijzer`](https://github.com/pforret/pf_kijkwijzer) (**MIT**,
+2★) looks up the Dutch **Kijkwijzer/Cinecheck** rating; [`Fustra/bbfcapi`](https://github.com/Fustra/bbfcapi)
+(**AGPL-3.0**, 2★) queries the **BBFC**;
+[`Aleksander-Sapieha/Video-Game-Age-Rating-Generator`](https://github.com/Aleksander-Sapieha/Video-Game-Age-Rating-Generator)
+(**MIT**, 1★) reimplements the questionnaire pattern;
+[`marcoshimselfxd/EPG-Scrapper-BR`](https://github.com/marcoshimselfxd/EPG-Scrapper-BR) (21★, **no licence
+file at 10 probed paths**) carries Brazilian `classificação indicativa`; and
+[`LucasR0cha/JOTV-Android`](https://github.com/LucasR0cha/JOTV-Android) (**Apache-2.0**, 13★) — **listed on
+metadata only, its code unread and its GitHub description empty.**
+
+⚠️ **THE REGIONAL ASYMMETRY IN THE CODE, AND IT INVERTS THIS KB'S USUAL LATAM RESULT FOR THE THIRD TIME IN
+TEN DAYS.** The two repos implementing a **named national system** (Kijkwijzer, BBFC — both EMEA) were last
+pushed in **2023 and 2021** and are dormant. **The only two live repositories in the entire census are
+Brazilian, and both were pushed within 24 hours of this pass** (2026-12-09 and 2026-12-08). ⇒ **The one
+country whose classification duty is administered by the state through a mandatory electronic system is
+the only one with living open-source code around it.** 🔵 **`financial` c28 found LATAM leading on
+post-quantum deployment and `healthcare` c28 found two of five adoptable pieces Brazilian; this is the
+third independent denial in ten days that LATAM's weakness lies in the code layer.**
+
+🔴 **The gap, stated as the deliverable.** `"rating crosswalk"` = **9 repositories, zero on-plane**, and
+the world's reference catalogue implementation — **Jellyfin, 60,328★** — models a national rating, **as
+read from its source today**, as `ParentalRatingScore(int score, int? subScore)`: **two integers with no
+descriptor dimension at all.** A Brazilian `A14`, a German `FSK 16` and an Indian `U/A 16+` collapse onto
+one integer, while the descriptors Spain and India now require to be *displayed* cannot be represented.
+**That typed per-territory taxonomy is net-new, unaccredited, and nobody's property.**
+
 ## 2026-12-09 — pass 92: the platform–publisher news-remuneration & mandatory-bargaining plane — **the agent layer is ONE repository at 0 stars, and the duty's own term of art is 15-for-0 against publishing houses named "Press"**
 
 **What is new on this plane this week, and it is a regulator's auditor rather than a release.** The

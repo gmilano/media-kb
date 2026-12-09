@@ -3004,6 +3004,40 @@ copyleft — `discourse/discourse` (48,182★, **GPL-2.0**, the best review queu
 `mastodon/mastodon` (50,702★, **AGPL-3.0**, the only working appeal flow). The only permissive platform at
 scale is `zulip/zulip` (26,409★, **Apache-2.0**). For a US client who needs a closed deliverable, Zulip plus
 the 0★ permissive SDKs is the entire measured option set (Pattern 279).
+
+#### Pass 93 (2026-12-09) — ★★★ the content-classification plane: **NORTH AMERICA HAS NO STATUTORY CLASSIFICATION DUTY AT ALL AND IS ACTIVELY DEREGULATING — YET IT OWNS HALF THE WORLD'S ACCREDITED TOOLS, WHICH IS EXACTLY WHY THE REGIONAL OPPORTUNITY IS COMPLIANCE ABROAD**
+
+**The duty, measured.** The US system is **voluntary**: the MPA rating system has been administered by
+**CARA** since 1968, participation is optional and ratings are **not legally required**. Canada's
+classification is **provincial**, and **Ontario moved the other way** — the **Film Content Information
+Act, 2020** *abolished* the requirement that cinema films be formally classified, placing responsibility
+on exhibitors to provide and display their own rating information. Manitoba's board states plainly that
+the MPA system is voluntary and that **distributors are not obliged to submit films or to accept the
+rating if they do**. ⚠️ **Sources disagree on the number of Canadian boards (MPA-Canada says four;
+Wikipedia articles say three and six), so no count is citable from this pass.**
+
+🔴 **The inversion that defines this region on this plane.** North America imposes the **weakest**
+classification duty on Earth and simultaneously **owns two of the four accredited classification tools
+anywhere** — the **Netflix Classification Tool** and the **Amazon Classification Tool**, both approved
+under Australia's scheme. ⇒ ***!!! **THE NORTH AMERICAN BUYER'S PROBLEM IS NOT ITS OWN REGULATOR. IT IS
+THAT A US-HEADQUARTERED CATALOGUE CARRIES EVERY OTHER REGION'S DUTY — AUSTRALIA'S TOOL APPROVAL, INDIA'S
+FIVE TIERS, BRAZIL'S PROVISIONAL-THEN-FINAL STATE, SPAIN'S SEVEN LEVELS WITH DESCRIPTORS — AND HAS NO
+DOMESTIC REGIME TO REUSE AS A BASELINE.*** !!!*** **That is the opposite of the usual shape in this KB,
+where a domestic duty is the wedge into a global rollout.**
+
+**Opportunity, in order of defensibility.** **(1)** The **crosswalk and evidence layer** for globally
+distributed catalogues: one title → N territory labels **with descriptors and provenance**, which
+`"rating crosswalk"` shows has **zero open-source implementations** and which the world's reference
+catalogue model cannot even represent (Jellyfin: `ParentalRatingScore(int score, int? subScore)`).
+**(2)** **Accreditation-adjacent services** — the two platform-owned tools exist because their owners
+built them; a studio or FAST operator without a tool of its own is the natural buyer of the analysis
+layer, modelled on **New Zealand's recommendation-not-classification split**. **(3)** Descriptor
+extraction on the permissive substrate — `infinitered/nsfwjs` (**MIT**, 9,042★) and
+`fcakyon/content-moderation-deep-learning` (**MIT**, 407★) are the only well-starred pieces a closed US
+deliverable may embed; `notAI-tech/NudeNet` (2,516★) is **AGPL-3.0** and must stay out.
+
+🔵 **What NOT to sell here:** a compliance product framed on US obligation. There is none, and Ontario
+shows the direction of travel is away from one. **Frame it as market access.**
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -6395,6 +6429,49 @@ is the live implementation of the SoR store. The permissive complements are Euro
 (`bachphan1323/dsa-transparency-analysis`, no licence) reports **31.3 M decisions in a single day** of the
 Transparency Database — ⚠️ **a self-declared figure from an unlicensed 0★ repo, cited here for order of
 magnitude only.**
+
+#### Pass 93 (2026-12-09) — ★★★ the content-classification plane: **EMEA'S DEFECT IS NOT WEAK LAW, IT IS 27 INCOMPATIBLE TAXONOMIES — AND THE COMMISSION'S OWN 2026 CONSULTATION ASKS FOR PRECISELY THE ARTEFACT THAT HAS ZERO OPEN-SOURCE SUPPLY**
+
+**The duty, measured.** **AVMSD Article 6a** obliges providers to restrict minors' access to harmful
+content, with the strictest controls on the most harmful, and the Directive **encourages co-regulation on
+content descriptors** — but it leaves the *system* to each Member State. The result is a per-country
+taxonomy: **Kijkwijzer/NICAM** (NL), **FSK** (DE), the French signalétique, the **BBFC** (UK), and
+national pictogram sets commonly running *all audiences / 10 / 12 / 16 / 18*.
+
+🟢 **The newest instrument in the region, and it is the most concrete on the plane.** **Spain's CNMC
+co-regulation code** was **published in the BOE on 9 September 2026 and took effect 10 September 2026**,
+for **four years, extendable by up to four more by unanimous agreement**. It establishes a **common
+seven-level age system with content descriptors** — *Especialmente recomendado para la infancia*, **TP,
+7, 12, 16, 18, X** — applicable to **television, on-demand services AND influencers** (*usuarios de
+especial relevancia*). **CNMC processes complaints and applies the sanctioning regime**, and a public
+complaint form for mis-ratings is to be made available. ⚠️ **Sources conflict on the signature date (CNMC's
+press note of 11 June describes the start of signing; another source says signing occurred 11 June) — the
+BOE date and entry into force are the citable facts, and I did not open the BOE.**
+
+🔴 **The EU-level fact that is the sales argument.** The Commission's **2026 AVMSD evaluation
+consultation** asks whether there should be **"an EU-wide industry-led content rating and labelling
+system or a European repository of content rating indicators, age labels and content descriptors"**.
+Respondents split: one calls for **more standardised content rating and labelling across the Union**,
+while the European doctors' body pushes instead for **harmonised and mandatory EU-wide age verification**.
+**The Belgian French Community notified a draft arguing current symbols are insufficient because they rely
+solely on age pictograms.** ⇒ ***!!! **A REGULATOR HAS WRITTEN THE GAP DOWN AS A CONSULTATION QUESTION,
+AND THE ANSWER — A MACHINE-READABLE REPOSITORY OF AGE LABELS AND DESCRIPTORS WITH A CROSSWALK — HAS ZERO
+OPEN-SOURCE IMPLEMENTATIONS. THIS IS THE CLEANEST "THE BUYER HAS DESCRIBED THE PRODUCT" SIGNAL ON THE
+PLANE.*** !!!*** ⚠️ **It is a consultation, NOT an adopted measure. Do not sell it as a deadline.**
+
+🔵 **The influencer extension is the part no incumbent covers.** Every tool in the accredited tier is
+built around a **title-and-territory submission**. Spain now owes a classification on content that has no
+distributor, no delivery spec and no submission process. **First time in 93 passes that a classification
+duty has attached to creator content.**
+
+**Opportunity.** **(1)** The **per-territory taxonomy service** with descriptors, built to answer the
+Commission's own consultation question — and sellable today to any VOD operator spanning more than two
+Member States. **(2)** **Spain-first delivery**, because it is the only jurisdiction with a *common*
+seven-level system plus descriptors already in force, and therefore the cheapest place to prove the model.
+**(3)** The **influencer classification** workflow, with no incumbent. ⚠️ **The region's code is dormant:
+the only two repos implementing a named EMEA system — `pforret/pf_kijkwijzer` (**MIT**, 2★) and
+`Fustra/bbfcapi` (**AGPL-3.0**, 2★) — were last pushed in **2023** and **2021**, and the AGPL one cannot
+enter a closed deliverable.**
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -9707,6 +9784,53 @@ and the search for it is structurally hard: `"grievance redressal"` returns **1,
 eight are all student/hostel/college complaint-desk CRUD apps**, because it is India's standard administrative
 phrase for any complaint channel. 🔴 **South Korea: searched, nothing located on a moderation-appeal
 obligation. Japan, Indonesia and China NOT consulted on this plane.**
+
+#### Pass 93 (2026-12-09) — ★★★ the content-classification plane: **APAC IS THE HARDEST REGION ON EARTH HERE AND THE ONLY ONE THAT ACCREDITS THE SOFTWARE ITSELF — FOUR APPROVED TOOLS, ALL PROPRIETARY, AND NO PUBLISHED ROUTE FOR AN OPEN-SOURCE ONE**
+
+**Australia — the regulator certifies the tool, not the artefact.** Under the **Stage 1 reforms
+(commenced 14 March 2024)** industry may self-classify films and computer games, but **only through an
+approved classification tool** approved by ministerial instrument. The approved list is **four**: the
+**IARC Global Rating Tool** (mobile/online games), the **Netflix Classification Tool**, the **Spherex
+Classification Tool** and the **Amazon Classification Tool** (films and TV series). The **Classification
+Board may revoke a tool decision** and substitute its own. A **May 2026 consultation** proposes
+modernising and harmonising the guidelines including **enhanced industry self-classification** and
+**"self-classification by default"**; **Netflix's submission supports it** while warning that updating an
+approved tool to match changed guidelines **"takes time, effort and resources"** and that the reforms
+introduce **"significant operational burden for self-classifying entities"**. ⚠️ **The consultation's
+outcome was NOT found — treat Stage 2 as proposed, not in force.**
+
+**India — mandatory five-tier self-classification, and a draft that would widen it to everything.** The
+**IT Rules 2021** require OTT platforms to self-classify every title into **U, U/A 7+, U/A 13+, U/A 16+,
+A**, with **access control and parental locks for 13+ and above**. The **draft IT (Digital Code) Rules,
+2026** would make age ratings **mandatory for all digital content, not just OTT**, require ratings and
+content warnings to be **displayed before each programme**, and require verified access for adult
+material; reported descriptor themes are **violence, sex, nudity, drugs, language and horror**.
+Enforcement is real: **25 OTT apps banned in July 2025 and 5 more in February 2026**. Separately, **BIS
+issued IS 19690:2026**, a national standard on **age rating and content descriptors** for digital games.
+⚠️ **The draft's final status and effective date were NOT confirmed; sources even disagree on whether the
+13+ lock is in force or proposed. Verify against MeitY's gazette before quoting.**
+
+**Korea — self-rating with a regulator who can overturn it.** The **KMRB OTT self-rating system under
+Article 50-4** has been in effect since **June 2023**, and the Board **may reclassify** content a platform
+rated too leniently. On **11 March 2026** it named **TVING and Disney+** its *Outstanding OTT Self-Rating
+Operators* for 2025, and its chair has stated **AI-based classification is the next major shift**. For
+games, **GRAC** since **January 2026** rates **19+ titles as well as below**, and digital-only games may
+take an **IARC** rating unless rated 19.
+
+🟢 **New Zealand is the template for selling here without accreditation.** The **OFLC Assisted
+Classification Pilot (1 July – 30 September 2026)** let a submitter elect a commercial AI vendor to
+perform the content analysis, with the vendor explicitly providing **"a recommendation and supporting
+analysis, never a classification"** and **the decision staying with the regulator**.
+
+**Opportunity.** **(1)** **Evidence and defensibility per decision**, which Korea's reclassification power
+and Australia's revocation power both make valuable independently of who holds the label. **(2)** The
+**analysis layer under a regulator contract or an accredited partner**, on the New Zealand model — the
+only route that does not require approval. **(3)** **India at catalogue scale**: five tiers across a
+catalogue, with pre-programme display and descriptor themes, is a straightforward high-volume
+classification-and-display engineering job with **no accreditation gate at all** — ⇒ **India is the one
+APAC market where an unaccredited party can sell the classification itself.** ⚠️ **Japan (Eirin), China's
+NRTA and Taiwan were searched and returned NOTHING usable — one query came back as pure film-metadata
+noise. Declared as unmeasured, not as absence.**
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -13111,6 +13235,57 @@ shared regional AI assets and collaboration on attribution and licensing.
 
 🔴 **Argentina, Chile, Colombia and Mexico were NOT consulted for a moderation-appeal duty specifically** — the
 LATAM finding on this plane is Brazil-only, and the other countries are an open gap, not a measured absence.
+
+#### Pass 93 (2026-12-09) — ★★★ the content-classification plane: **BRAZIL IS THE ONLY COUNTRY ON EARTH WHOSE MANDATORY RATING IS LEGALLY PROVISIONAL BEFORE IT IS FINAL, NO OPEN CATALOGUE MODELS A RATING LIFECYCLE — AND LATAM HOLDS THE PLANE'S ONLY LIVE CODE**
+
+**Brazil — mandatory, state-administered, and two-state.** Classification (*classificação indicativa*) is
+administered by the **Ministério da Justiça** through the electronic **CLASSIND** petition system, and the
+Ministry's own material states classification is **obligatory for all sites and platforms that distribute
+content**, with rules split between **prior analysis** and **self-classification**. The **2026 Classind
+refresh** introduced self-classification symbols **prefixed with `A`** (`AL` for *livre*, `A10` for 10
+years), and these are **provisional until the official classification is confirmed by the Ministry**.
+Brazil's **ClassInd participates in IARC**, so for games the store questionnaire can emit the Brazilian
+seal directly. ⚠️ **I did NOT locate the 2026 portaria or its effective date, and one source references an
+"ECA Digital" statute without detail. The two-state requirement comes from Ministry and paediatric-society
+material, not from the regulation as read.**
+
+🔴 **The engineering consequence, and it is specific and unbuilt.** A Brazilian catalogue entry must carry
+a rating that is **legally provisional, then final**, with the symbol changing on confirmation. ⇒ **No
+open-source catalogue models a rating LIFECYCLE at all** — the reference implementation (`jellyfin`,
+60,328★) stores `ParentalRatingScore(int score, int? subScore)`, **two integers with no state, no
+provenance and no descriptor dimension**. **Brazil alone falsifies the data model the open-source world
+actually ships.**
+
+**Mexico — a dated statute whose regulations do not exist yet.** The new **Ley de Cine y el Audiovisual**
+(enacted **May 2026**) classifies works **AA, A, B, B15, C, D**, with **B15 and C restrictive and D
+adults-only**; a 2026 practice guide states platforms **must display these ratings under secondary
+regulations — and those regulations have not been published**. The older **IFT 2018 broadcast guidelines**
+already use the same labels, and **RTC** continues to issue ratings in practice (a 2026 report describes
+filmmakers protesting a B rating on a children's film). ⇒ 🟢 **A duty with a label set and no implementing
+rules is the cheapest possible engagement to scope early: the taxonomy is already fixed by statute, so the
+mapping work is safe to do now and only the display and filing obligations are pending.**
+
+⚠️ **Argentina, Chile, Colombia and Peru: NOT consulted on this plane.** Argentina's **INCAA** returned
+nothing in the one query that reached it. **That is an unmeasured absence, not a measured zero.**
+🔴 **And inherit pass 80's nomenclature trap, which bites here too: `CONAR` names the Brazilian, Chilean
+AND Mexican self-regulatory bodies while Argentina's is `CONARP`** — a single search conflates four
+countries.
+
+🟢 **THE REGIONAL INVERSION, AND IT IS THE THIRD IN TEN DAYS.** The plane's only **live** open-source code
+is Brazilian: [`marcoshimselfxd/EPG-Scrapper-BR`](https://github.com/marcoshimselfxd/EPG-Scrapper-BR)
+(21★, pushed **2026-12-09**, 🔴 **no licence file at 10 probed paths**) and
+[`LucasR0cha/JOTV-Android`](https://github.com/LucasR0cha/JOTV-Android) (**Apache-2.0**, 13★, pushed
+**2026-12-08**, *metadata only — code unread*). The EMEA repos naming national systems are dormant since
+**2023** and **2021**. ⇒ **The one country that administers the duty through a mandatory state system is
+the only one with living code around it.** 🔵 **`financial` c28 (post-quantum in Brazilian banks) and
+`healthcare` c28 (two of five adoptable pieces Brazilian) found the same inversion; this is the third
+independent denial in ten days that LATAM's weakness lies in the code layer.**
+
+**Opportunity.** **(1)** The **two-state rating lifecycle** for Brazil — provisional symbol, Ministry
+confirmation, final symbol, with the audit trail — which no platform and no accredited tool models.
+**(2)** **Mexico taxonomy-first**, scoped now while the regulations are pending. **(3)** **IARC-routed
+game classification** for publishers who can get the Brazilian seal from the store questionnaire and do
+not know it.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -19081,3 +19256,86 @@ this plane is the highest-value single item for the next pass.**
   the Middle East has no datum on this plane at all.
 - **`G92-9` No procurement document, tender or price** was found for this plane, so the engagement's
   commercial shape is inferred from the artefact rather than observed in a buying document.
+
+## Market size — pass 93 addendum (2026-12-09): **there is no market for content classification, and the sharpest proof is two reports from ONE firm describing two "different" markets 0.5% apart**
+
+**No figure exists for content classification or age rating as a category.** Searched this pass and not
+found. The nearest proxies disagree by roughly **8×** for the same year:
+
+| Figure | Source | Category actually measured |
+|---|---|---|
+| **USD 1.5 B (2026)** → 20.0 B (2036) | Fact.MR | age verification **and online-safety compliance services** |
+| **USD 6.14 B (2026)**, 16.84% CAGR to 2031 | Mordor Intelligence | **age verification** |
+| **USD 6.11 B (2026)** | Mordor Intelligence | **age assurance platform** |
+| **USD 11.8 B (2026)** | Markwide Research | content moderation solutions |
+| **USD 12.4 B (2025 base)** → 32.6 B (2034) | Dataintelo | age verification system |
+
+⇒ ***!!! **THE DECISIVE DATUM IS NOT THE SPREAD, IT IS THE PAIR: THE SAME FIRM PUBLISHES "AGE
+VERIFICATION" AT USD 6.14 B AND "AGE ASSURANCE PLATFORM" AT USD 6.11 B FOR THE SAME YEAR — TWO SUPPOSEDLY
+DISTINCT MARKETS **0.5% APART**. THAT IS NOT TWO MEASUREMENTS; IT IS ONE NUMBER WEARING TWO CATEGORY
+NAMES, AND IT IS THE CLEANEST EVIDENCE THIS KB HAS THAT THESE CATEGORIES ARE EDITORIAL RATHER THAN
+MEASURED.*** !!!*** ⚠️ **All five are low-tier research firms. None measures classification.**
+🔵 **Note also that every proxy measures AGE ASSURANCE — verifying the USER — while this plane classifies
+the CONTENT. They are different duties with different buyers, and pass 89 already covered the former.**
+
+🟢 **What to put in a proposal instead, because these are the regulators' own countable facts:** **four**
+approved classification tools in Australia (two owned by obligees), **seven** levels in Spain's CNMC code
+(in force 10 Sep 2026, four-year term), **five** mandatory tiers in India's IT Rules 2021, **25 + 5** OTT
+apps banned (Jul 2025, Feb 2026), **95%** agreement between the Amazon tool and Board decisions,
+**200+** territories claimed by Spherex, **~50%** classification time and cost reduction in a named
+Spherex customer case study, and a **three-month** New Zealand regulator pilot (1 Jul – 30 Sep 2026).
+⚠️ **The 95% and the ~50% are the vendor's and Amazon's own numbers.**
+
+⚠️ **The number nobody has, again:** the cost to a distributor of classifying a catalogue per territory.
+**No tender, procurement notice or price was found.** Finding one remains the highest-value single item
+for the next pass on this plane — the same gap pass 92 declared, and `healthcare` T99 is still the only
+pass in the fleet to have closed it.
+
+## Citability & gaps — pass 93 addendum (2026-12-09): the content-classification, age-rating & descriptor plane
+
+🔴 **NOT CITABLE WITHOUT CHECKING — do not inherit these as facts.**
+
+- **`G93-1` NO PRIMARY NORMATIVE TEXT WAS OPENED. Sixth consecutive fleet pass declaring this.** Every
+  regulatory statement in this pass is from secondary sources: Australia's approved-tool list and Stage 1
+  commencement date, India's IT Rules 2021 tiers and the draft 2026 Rules, Korea's Article 50-4, Spain's
+  BOE publication and entry into force, Brazil's Classind obligations and provisional symbols, Mexico's
+  Ley de Cine, Ontario's Film Content Information Act 2020, AVMSD Art 6a. 🔵 **`healthcare` T95 proved the
+  cause is a DNS block on primary-source domains, not lack of effort — alternate routes to the same act
+  cannot work, only another domain can.**
+- **`G93-2` Australia's Stage 2 outcome is UNKNOWN.** The May 2026 consultation's result was not found.
+  **"Self-classification by default" is a PROPOSAL.**
+- **`G93-3` India's draft IT (Digital Code) Rules 2026 are a DRAFT** with no confirmed effective date, and
+  sources contradict each other on whether the 13+ parental-lock duty is already in force. **The descriptor
+  theme list (violence, sex, nudity, drugs, language, horror) is from one summary and sources differ.**
+- **`G93-4` Spain's signature date is contradictory** (CNMC's 11 June note describes signing beginning;
+  another source asserts signing on 11 June). **The BOE was not opened.** The **four-year term and the
+  seven levels come from one law-firm analysis.**
+- **`G93-5` Brazil's 2026 portaria was NOT located** and its effective date is unknown. The
+  **provisional-until-confirmed rule** comes from Ministry and paediatric-society material, not from the
+  regulation as read. **A referenced "ECA Digital" statute was not examined.**
+- **`G93-6` Mexico's secondary regulations were unpublished as of a practice guide roughly 139 days old**
+  — **re-check before relying on it.**
+- **`G93-7` APAC beyond Australia, India and Korea is UNMEASURED.** Japan (Eirin), China (NRTA) and Taiwan
+  were searched and the query **returned pure film-metadata noise**, which is an instrument failure rather
+  than a measured zero. **Singapore (IMDA) and Indonesia not searched.**
+- **`G93-8` LATAM beyond Brazil and Mexico is UNMEASURED** — Argentina (INCAA), Chile, Colombia and Peru.
+  **Sub-Saharan Africa unmeasured for an eighth consecutive pass; the Middle East has no datum on this
+  plane at all.**
+- **`G93-9` Canada's board count is NOT citable** — MPA-Canada says four, Wikipedia articles say three and
+  six. The Saskatchewan reform report rests on a **2023 forum post**.
+- **`G93-10` Spherex's "200+ territories", "accepted by regulators worldwide" and "only commercial
+  provider of local age ratings globally" are COMPANY CLAIMS**, as are the ~50% time and cost reductions
+  (a customer case study) and the 95% agreement figure (Amazon's own testing). **No regulator-published
+  confirmation of the full territory list was found.**
+- **`G93-11` `LucasR0cha/JOTV-Android` is listed on METADATA ONLY.** Its code was not read and its GitHub
+  description is empty; it entered the census through the Portuguese-language query.
+- **`G93-12` Jellyfin's per-country rating TABLES were not located** at nine probed paths. The
+  `ParentalRatingScore(int score, int? subScore)` model **was** read first-party (HTTP 200, 823 B), but
+  **"Jellyfin ships no national rating tables" is NOT a claim this pass makes.**
+- **`G93-13` No code was executed and nothing was deployed.** The crosswalk gap is argued from a census and
+  a data model, not from an attempted implementation. **P293 is written as the cheapest test of it.**
+
+🟢 **Sayable to a client without reservation:** the licence facts measured by bytes this pass; the
+GitHub census counts with their controls; the `gh api repos/{slug}` refusal and the `default_branch`
+values; Jellyfin's rating model as read from source; and the reconciliation of passes 88 and 92's MIT
+constants, which is reproducible from the four lengths published in `repos/foundations.md`.

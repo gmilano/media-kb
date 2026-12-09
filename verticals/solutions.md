@@ -4466,3 +4466,48 @@ Nuxeo, Phraseanet (see earlier passes; `ResourceSpace` scores **51** in this KB'
 combining DAM with business suites** — searched and not found; Apache OFBiz (Apache-2.0) is ERP
 with no media-metadata layer, and AtroDAM/Phraseanet are GPL. **Stated as a measured negative
 rather than left silent.**
+
+## Pass 85 (2026-12-09) — catalogue & quota platforms: **real running systems that already hold the field the law counts, and the licence that decides whether you may deliver on them**
+
+The "Odoo for ERP" equivalent on this plane is not a compliance product — **no compliance product
+exists, open or otherwise, that this pass could find**. What exists is a mature catalogue-modelling
+tier you can deploy today, plus the data services the regulator itself depends on.
+
+### Tier 1 — deployable catalogue platforms (hold `production country` per title)
+
+| Platform | Repo / home | Licence | ★ | Deployable today? | What it gives you on this plane | Delivery constraint |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Jellyfin** | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | **GPL-2.0** | 60,315 | ✅ yes, mature | The most complete open library model: per-title production locations, editions, collections, and a user-facing catalogue to demonstrate *prominence* against | 🔴 Copyleft. Fine to **deploy and operate**; a modified distribution must be released |
+| **Kodi** | [xbmc/xbmc](https://github.com/xbmc/xbmc) | **GPL-2.0** | 21,601 | ✅ yes, mature | Scraper framework + library schema — the reference for how nationality is actually populated | 🔴 Copyleft |
+| **MediaCMS** | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 5,209 | ✅ yes | **The only one that models a SERVICE's own catalogue** rather than a private collection — the right starting shape for a VOD provider | 🔴 **AGPL: network use triggers the source obligation.** The most restrictive option here |
+| **Radarr / Sonarr** | [Radarr/Radarr](https://github.com/Radarr/Radarr) · [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) | **GPL-3.0** | 14,973 / 17,995 | ✅ yes, mature | Film- and series-level catalogue **with acquisition state** — the closest open model to an avails-aware catalogue | 🔴 Copyleft |
+| **Tvheadend** | [tvheadend/tvheadend](https://github.com/tvheadend/tvheadend) | **GPL-3.0** | 3,599 | ✅ yes | Channel + EPG model: the **linear-service** side of the same duty (broadcast quotas, not just VOD) | 🔴 Copyleft |
+
+### Tier 2 — permissive pieces you may ship inside a client deliverable
+
+| Component | Repo | Licence (byte-verified) | ★ | Use it for | Honest limit |
+| --- | --- | --- | --- | --- | --- |
+| **Frictionless** | [frictionlessdata/frictionless-py](https://github.com/frictionlessdata/frictionless-py) | **MIT** — 1,097 B | 862 | Declaring the catalogue extract as a typed Data Package and failing the build when a required field (e.g. `production_country`) is missing | Generic; knows nothing about audiovisual law |
+| **iptv-org/epg** | [iptv-org/epg](https://github.com/iptv-org/epg) | **Unlicense** | 3,605 | Linear schedule acquisition for the broadcast-quota side | **No nationality field** |
+| **Excludarr** | [haijeploeg/excludarr](https://github.com/haijeploeg/excludarr) | **MIT** — 1,075 B | 230 | A working reference for diffing your catalogue against a provider catalogue | Driven by third-party data |
+| **AVMSD evidence scaffold** | [Double-FW/…-AVMSD-](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-) | **MIT** — 1,066 B | 1 | **The package TEMPLATE**: dated legal status, typed duty routes, record schemas, a validator as the gate, `AGENTS.md` bounding agent authority | 🔴 Implements **Article 7**, not Article 13 |
+
+🔴 **Do NOT build the assertion layer on [sodadata/soda-core](https://github.com/sodadata/soda-core)**
+(2,469★). Its `main/LICENSE` is **Elastic License 2.0** (3,804 B, verified 2026-12-09) behind a
+`NOASSERTION` badge, and ELv2 forbids providing the software to third parties as a managed
+service — which is what a quota-reporting engagement is.
+
+### Tier 3 — the data services the duty is actually audited against (neither open nor replaceable)
+
+| Service | Operator | Openness | What it holds | Why it matters |
+| --- | --- | --- | --- | --- |
+| **LUMIERE VOD** | European Audiovisual Observatory (Council of Europe) | 🟡 Public, **Excel download, no API found**; page states it is **"managed on a best-effort basis"** | 68,000+ European films, 30,000+ European TV season titles, 1,200–1,300 VOD catalogues across 31 countries | **The reference directory for the European-works denominator** |
+| **VOD Dashboard** | European Audiovisual Observatory | 🟡 Excel download | Aggregate catalogue shares: **46%** European works of films + TV season titles on VOD (2024 data) vs **32%** for **EU27** works at 1 June 2024 — **two definitions, not comparable** | The published numbers a client's own figure will be read against |
+| **JustWatch** | JustWatch (private) | 🔴 Commercial | Live catalogue composition per service per country | 🔴 **The 2025 Observatory report's catalogue charts are sourced from JustWatch** — the regulator's own measurement rides a private spine, and the only open code on this plane is client code for it |
+| **Tela Brasil** | Brazilian public sector | 🟢 Free to view | 500+ free Brazilian films; launched **30 May 2026** | A state-built *supply-side* answer to a quota rather than a reporting duty — the only one of its kind measured on this plane |
+
+⇒ 🥇 **The platform conclusion for an engagement: deploy Tier 1 to hold the catalogue, ship Tier 2
+as the client's own licensed deliverable, and treat Tier 3 as the thing you must reconcile against
+but cannot buy your way out of.** The client cannot purchase its compliance number, cannot
+reproduce the regulator's, and must defend its own — which is a recurring measurement engagement,
+not a licence sale.

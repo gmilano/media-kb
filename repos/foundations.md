@@ -8269,3 +8269,83 @@ not a coincidence.**
 reproducible facts about **licence files only** and say nothing about the code. The IPTC org
 census is `org:iptc` as the search API returned it — private or differently-owned repos are out
 of scope by construction.
+
+## Pass 85 (2026-12-09) — the catalogue-composition substrate: **the field the quota needs lives in 123,692★ of software and ALL OF IT IS COPYLEFT — a 24.5× ratio against the permissive half**
+
+The quota computation needs one field per title: **production country / origin**. Six open-source
+systems already model it. Every one of them is copyleft. Measured 2026-12-09 via
+`gh api search/repositories`; existence confirmed per-slug with `git ls-remote … HEAD` against an
+invented negative control at **0 refs**.
+
+### The catalogue-modelling layer — holds the data, cannot be built on
+
+| Repo | ★ | Forks | Licence | Last push | What it contributes to this plane |
+| --- | --- | --- | --- | --- | --- |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,315 | 5,980 | **GPL-2.0** | 2026-12-08 | The most complete open library model in existence: per-title production locations, genres, editions, user-facing catalogue surfaces |
+| [xbmc/xbmc](https://github.com/xbmc/xbmc) | 21,601 | 6,728 | **GPL-2.0** | 2026-12-09 | Scraper framework + library schema; the de-facto reference for how a title's metadata is populated |
+| [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) | 17,995 | 2,121 | **GPL-3.0** | 2026-12-07 | Series-level catalogue with acquisition state — the closest model to an "avails-aware" catalogue |
+| [Radarr/Radarr](https://github.com/Radarr/Radarr) | 14,973 | 1,283 | **GPL-3.0** | 2026-12-07 | Film-level equivalent of Sonarr |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 5,209 | 990 | **AGPL-3.0** | 2026-12-05 | Publishing-side catalogue: the one that models a *service's own* catalogue rather than a collection |
+| [tvheadend/tvheadend](https://github.com/tvheadend/tvheadend) | 3,599 | 1,009 | **GPL-3.0** | 2026-12-07 | Channel and EPG model — the linear-service side of the same duty |
+| **Subtotal** | **123,692** | **18,111** | **100% copyleft** | all within 4 days | — |
+
+### The permissive layer — can be built on, does not model the catalogue
+
+| Repo | ★ | Forks | Licence (byte-verified) | Last push | Honest limit |
+| --- | --- | --- | --- | --- | --- |
+| [iptv-org/epg](https://github.com/iptv-org/epg) | 3,605 | 567 | **Unlicense** — 1,210 B / 197 w / 23 l | 2026-12-09 | Schedules only. **No nationality field at all** |
+| [frictionlessdata/frictionless-py](https://github.com/frictionlessdata/frictionless-py) | 862 | 211 | **MIT** — 1,097 B / 172 w / 21 l | 2026-11-24 | Generic table contracts and validation; domain-agnostic by design |
+| [dawoudt/JustWatchAPI](https://github.com/dawoudt/JustWatchAPI) | 344 | 50 | **MIT** — 1,072 B / 169 w / 21 l | 2024-05-21 | **ARCHIVED.** Third-party catalogue access, not your own catalogue |
+| [haijeploeg/excludarr](https://github.com/haijeploeg/excludarr) | 230 | 18 | **MIT** — 1,075 B / 171 w / 21 l | 2026-12-07 | Reconciliation against providers, driven by third-party data |
+| **Subtotal** | **5,041** | **846** | permissive | one archived | — |
+
+**Ratio: 24.5×.** ⇒ 🥇 **The engineering constraint, in one sentence: the software that already
+models a catalogue title-by-title with a production country is entirely copyleft, so a
+consultancy that must compute and defend a regulated catalogue percentage for a client cannot
+start from any of it. The permissive half can fetch a catalogue and validate a table — it cannot
+model one.** 🔵 This **sharpens this file's standing finding** (permissive = pipeline and
+standards layer; copyleft = turnkey platform) by naming the exact field that falls on the wrong
+side: `production country`.
+
+### 🔴 The engine you would reach for is NOT open source
+
+[sodadata/soda-core](https://github.com/sodadata/soda-core) — **2,469★ / 306 forks, pushed
+2026-12-08** — is the obvious engine for asserting *"this catalogue clears 30%"*. GitHub's API
+reports **`NOASSERTION`**. Byte-read of `main/LICENSE` (HTTP 200): **3,804 B / 620 w / 90 l**,
+`md5raw 489265d485e5`, `sha256ns 58cbeabeb969`, **first line `Elastic License 2.0`**.
+**ELv2 forbids providing the software to third parties as a managed service — exactly what a
+quota-reporting engagement is.** ⇒ **Sixth cause in the fleet's `NOASSERTION` taxonomy, and the
+first that is not open source at all.** Use `frictionless-py` (MIT) or Apache-2.0 alternatives
+instead. ⚠️ Measured on `main` on 2026-12-09 only; older releases were not checked.
+
+### 🥇🥇🥇 Metrology: the fleet's two fingerprint columns are NOT interchangeable
+
+Algorithms named inline: **`md5raw` = `md5sum` over raw bytes**; **`sha256ns` =
+`tr -d '[:space:]' | sha256sum | cut -c1-12`**.
+
+| File / slice | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+| --- | --- | --- | --- | --- | --- |
+| Fleet canonical Apache-2.0 (pymedphys, SEAMWARE/odrl-pap) | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `apache/superset` `master/LICENSE.txt`, whole file | 11,585 | 1,652 | 216 | `bafddf79be4e` | `6e59e7074097` |
+| …**its first 201 lines** (the licence proper) | **10,850** | **1,581** | **201** | `8f7bb094c723` | **`ddacef491153`** |
+| …its first 11,357 bytes | 11,357 | 1,629 | 212 | `13e979aea179` | `8909e3006384` |
+
+**Row 3: identical words, identical lines, `sha256ns` identical to the fleet canonical, `md5raw`
+different, and the byte count 507 B (4.5%) lower.** ⇒ **Two Apache-2.0 files whose licence text is
+character-for-character identical and whose byte counts differ by 507, because the whitespace
+differs.** `sha256ns` survives reformatting; `md5raw` and the byte count do not.
+
+📌 **Standing rule, replacing healthcare `T91`'s "conversion table": `sha256ns` is the
+licence-TEXT identity column; `md5raw` and bytes describe the FILE in hand and are not evidence
+of licence difference.** This is why financial's md5 column reproduces under nothing: different
+owners reindent the same licence. 🟢 **And healthcare `T93`'s byte-threshold falsifier survives
+with a tolerance — whitespace alone moves a file ~4.5%, while `T93`'s catch was a 30% deficit,
+six times outside the noise floor.**
+
+⚠️ **Media-specific caveat, and it is the sharpest one.** `apache/superset`'s file carries
+**+228 B / +15 l appended after** the Apache text — a `SUBCOMPONENTS` block incorporating **SIL
+OFL-1.1** for the Inter and Fira Code fonts — and **GitHub still badges it `Apache-2.0`, green.**
+That reproduces legal `pase 31`'s prefix/suffix asymmetry on a second licence family, in a second
+industry, on the ASF's own flagship repo. **Media repositories vendor fonts, codecs, LUTs and
+player shells as a matter of course, so the appended-subcomponent form is the NORMAL case here.
+Slice to the licence proper before measuring, and say where you sliced.**

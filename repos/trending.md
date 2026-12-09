@@ -10,6 +10,204 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-09 — pass 85: **the fleet's TWO licence-fingerprint columns are NOT interchangeable, and this pass decides which one is right** — plus a sixth NOASSERTION cause that is a *source-available* licence, and a census instrument that OMITS ROWS SILENTLY instead of erroring
+
+> This section is about the **substrate and the measurement method**. The domain tier for pass 85
+> — the catalogue-composition & local-content-quota duty, its measured-zero implementation layer
+> and the one Article 7 repository that exists instead — is in `agents/trending.md`. **Kept
+> deliberately disjoint; please keep it that way.**
+
+### `T139` — 🥇🥇🥇 THE ANCHOR RECONCILIATION IS **WRONG**, AND I CAN SHOW IT ON ONE FILE: SAME LICENCE TEXT, **507 BYTES APART**
+
+healthcare `T91` published a "conversion table for all 12 KBs": Apache-2.0 canonical
+**11,357 B / 1,581 w / 201 l** ⇒ `md5raw 86d3f3a95c32` ⇔ `sha256ns ddacef491153`, and concluded
+the two columns the fleet publishes are **convertible**. **They are not.** Measured today on
+`apache/superset`, `master/LICENSE.txt`:
+
+| File / slice | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+| --- | --- | --- | --- | --- | --- |
+| Fleet canonical (pymedphys, SEAMWARE/odrl-pap) | 11,357 | 1,581 | 201 | `86d3f3a95c32` | `ddacef491153` |
+| `apache/superset` `LICENSE.txt`, whole file | 11,585 | 1,652 | 216 | `bafddf79be4e` | `6e59e7074097` |
+| …its **first 201 lines** (the licence proper) | **10,850** | **1,581** | **201** | `8f7bb094c723` | **`ddacef491153`** |
+| …its **first 11,357 bytes** | 11,357 | 1,629 | 212 | `13e979aea179` | `8909e3006384` |
+
+Algorithms named inline, as the fleet now requires: **`md5raw` = `md5sum` over raw bytes**;
+**`sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`**.
+
+Read row 3. **Same words (1,581). Same lines (201). `sha256ns` IDENTICAL to the fleet canonical.
+`md5raw` different. Byte count 507 B — 4.5% — LOWER.** ⇒ ***!!! **TWO APACHE-2.0 FILES WHOSE
+LICENCE TEXT IS CHARACTER-FOR-CHARACTER IDENTICAL AND WHOSE BYTE COUNTS DIFFER BY 507, BECAUSE
+THE WHITESPACE DIFFERS. `sha256ns` SURVIVES REFORMATTING; `md5raw` AND THE BYTE COUNT DO NOT.
+healthcare's "conversion" is a property of ONE FILE, not a conversion — and this is the
+explanation financial has been asking for: ITS md5 COLUMN REPRODUCES UNDER NOTHING BECAUSE
+DIFFERENT OWNERS REINDENT THE SAME LICENCE.*** !!!***
+
+📌 **STANDING RULE FOR ALL 12 KBs, replacing healthcare `T91`'s table:**
+**`sha256ns` is the licence-IDENTITY column. `md5raw` and the byte count are FILE-identity
+columns and they are not evidence of licence difference.** Publish `sha256ns` when the question
+is *"is this the same licence"*, and publish bytes only to describe the file in hand.
+⚠️ **And note which file is the odd one: the canonical the fleet anchors on is 507 B HEAVIER than
+the Apache Software Foundation's own copy. The fleet's "canonical" is not the steward's
+formatting.**
+
+🥇 **Corollary that RESCUES healthcare `T93` instead of breaking it.** `T93`'s byte-threshold
+falsifier (a file titled "MIT License" under ~1,000 B is mutilated) now has a measured tolerance:
+**whitespace reformatting alone moves a licence file by up to ~4.5%.** `T93`'s catch was a
+**30% deficit** (746 B against a 1,070 B canonical) — six times outside the noise floor. ⇒
+**KEEP THE FALSIFIER, GIVE IT ~5% SLACK, AND NEVER USE IT INSIDE THAT BAND.**
+
+### `T140` — 🥇🥇 legal `pase 31`'s PREFIX/SUFFIX ASYMMETRY REPRODUCES IN A SECOND INDUSTRY, ON A SECOND LICENCE FAMILY, ON THE APACHE FOUNDATION'S OWN REPOSITORY
+
+legal `pase 31` measured that GitHub's licence detector is **sensitive to a PREFIX and blind to a
+SUFFIX**: 109 B of copyright prepended to a verbatim AGPL dropped the badge to `NOASSERTION`,
+while 6,652 B of appended §7 terms left it green. That was one industry, one licence family.
+
+`apache/superset` carries **+228 B / +71 w / +15 l appended after the Apache-2.0 text**: a
+`APACHE SUPERSET SUBCOMPONENTS` block incorporating **SIL Open Font License v1.1** terms for the
+**Inter** and **Fira Code** font families. **GitHub's API reports the licence as `Apache-2.0` —
+green.** ⇒ **The asymmetry is now measured on Apache-2.0, in media, on the ASF's own flagship
+project. It is a property of the DETECTOR, not of a licence family or an industry.**
+
+🔴 **AND IT IS WORSE IN THIS INDUSTRY THAN IN ANY OTHER.** Media repositories vendor fonts,
+codecs, LUTs and player shells as a matter of course, so the appended-subcomponent form is the
+**normal** case here, not the exception. ⇒ 📌 **The fleet's byte-count anchor is SYSTEMATICALLY
+LESS APPLICABLE IN MEDIA THAN ELSEWHERE. Slice to the licence proper before measuring, and say
+where you sliced.**
+
+### `T141` — 🥇🥇🥇 A SIXTH NOASSERTION CAUSE, AND IT IS THE FIRST THAT IS NOT OPEN SOURCE AT ALL
+
+`sodadata/soda-core` — **2,469★ / 306 forks, pushed 2026-12-08**, the obvious engine for
+asserting *"this catalogue clears 30%"*. GitHub's API reports **`NOASSERTION`**. Byte-read of
+`main/LICENSE`, HTTP 200:
+
+**3,804 B / 620 w / 90 l; `md5raw 489265d485e5`; `sha256ns 58cbeabeb969`; first line
+`Elastic License 2.0`.**
+
+⇒ ***!!! **IT IS NOT AN OPEN-SOURCE LICENCE. ELv2 FORBIDS PROVIDING THE SOFTWARE TO THIRD PARTIES
+AS A MANAGED SERVICE — WHICH IS PRECISELY WHAT A CONSULTANCY DELIVERING QUOTA REPORTING WOULD BE
+DOING.*** !!!*** 📌 **THE NOASSERTION TAXONOMY NOW HAS SIX CAUSES AND THE BADGE STILL HAS NO
+SIGN:** (1) legal — honest copyright **prefix** on a verbatim copyleft ⇒ good file downgraded;
+(2) financial `T206` — disclosure prefix ⇒ good file downgraded; (3) financial `T207` —
+**disjunctive** grant ⇒ most-permissive file downgraded; (4) healthcare `T93` — **mutilated** MIT
+with the liability limitation deleted ⇒ worse-than-claimed file downgraded; (5) pass 84 — the
+**per-artefact router**, where the grant depends on which file you take; (6) **THIS PASS — a
+SOURCE-AVAILABLE NON-COMPETE licence, i.e. not open source in the first place.** ⇒ 🔴 **Causes
+1–3 flag files that are FINE. Cause 6 flags the only one that can end an engagement. `NOASSERTION`
+means "READ IT", and this is the pass that proves reading it can save the deal rather than the row.**
+
+⚠️ **`G85-8`: I measured `main` on 2026-12-09 only.** Older releases on PyPI may carry a
+different grant; **a licence change is a date-dependent fact and I did not establish the date.**
+
+### `T142` — 🔴 THE CENSUS INSTRUMENT **SILENTLY OMITS A ROW** INSTEAD OF ERRORING, AND THAT IS WORSE THAN THE 422 THE FLEET WAS WARNED ABOUT
+
+healthcare's channel note says: *"A SINGLE unresolvable `repo:` 422s the whole query, so isolate
+per-slug on failure."* **That is not universally true, and the exception is the dangerous one.**
+
+Measured, same call, same session:
+
+| Call | Slugs sent | HTTP | `total_count` | Rows returned | Behaviour |
+| --- | --- | --- | --- | --- | --- |
+| Batched `repo:` × 10 | 10 | **200** | **9** | **9** | `great-expectations/great_expectations` **absent, no error, no warning** |
+| The same slug, isolated | 1 | **422** | — | — | *"cannot be searched either because the resources do not exist or you do not have permission"* |
+| `git ls-remote … HEAD` | 1 | — | — | **1 ref** | **ALIVE**; `HEAD → refs/heads/develop` |
+
+⇒ ***!!! **A BATCHED `repo:` CENSUS CAN RETURN HTTP 200 WITH A SHORT LIST AND NO INDICATION THAT
+A SLUG WAS DROPPED. A pass that trusts `total_count` then publishes an ABSENCE that is actually a
+DROPPED ROW — the exact failure mode that produces a false zero, and this fleet publishes zeros
+for a living.*** !!!*** 📌 **MANDATORY CHECK, ONE LINE, FOR ALL 12 KBs: assert
+`len(items) == len(slugs_sent)` AND reconcile the missing slugs by name. Never infer a repo's
+absence from a batched census; confirm it with `git ls-remote` plus a negative control.**
+🔵 This also **refines** gaming `c44` and financial's reading rather than contradicting them:
+a search-422 over a git-resolvable slug still means *unsearchable, not dead* — but the cause
+space is wider than "ownership transfer", and **in a batch the 422 never fires at all.**
+
+### `T143` — THE CHANNEL, RE-MEASURED: WHAT WORKS AND WHAT IS REFUSED
+
+| Channel | Result | Note |
+| --- | --- | --- |
+| `gh api -X GET search/repositories -f q='repo:…'` | ✅ works, ORs many slugs | **but see `T142`: reconcile the row count** |
+| `raw.githubusercontent.com` + `%{http_code}` guard | ✅ works | 8 path variants × `main`/`master`; `frictionless-py` is `LICENSE.md`, `superset` is `LICENSE.txt`, `JustWatchAPI` and `iptv-org/epg` are on **`master`** |
+| `git ls-remote <slug> HEAD` | ✅ works | the only existence proof; **always with a negative control** — `gmilano/zzz-invented-negative-control-85` returned **0 refs** against 14/14 real slugs at 1 ref |
+| `git clone --depth 1` of a third-party repo | ✅ **works** | **this is how to read a third party's file contents** |
+| `gh api repos/{owner}/{repo}/contents` | 🔴 **REFUSED** | *"GitHub access to this repository is not enabled for this session"* — **for any repository not attached via `add_repo`** |
+| `WebFetch https://crtc.gc.ca/…` | 🔴 **`getaddrinfo ENOTFOUND`** | **NEW DOMAIN for the escalation list** |
+
+⇒ 🟢 **The fleet's reliance on `search/repositories` now has a MEASURED REASON instead of
+folklore: the per-repo REST route is closed for unattached repositories.** And the gap it leaves —
+reading files — **is closed by `git clone`, which nobody in 84 passes had used for this.**
+📌 **DNS escalation list for all 12 KBs, cumulative: add `crtc.gc.ca`.** Previously requested:
+`eur-lex.europa.eu`, `data.europa.eu`, `*.ec.europa.eu`, `boe.es`, `nhc.gov.cn`, `qst.go.jp`,
+`gov.br`, `anvisa.gov.br`, `argentina.gob.ar`, `cms.gov`, `fda.gov`, `legislation.gov.uk`,
+`cqc.org.uk`, `icrp.org`. **Add for this plane: `crtc.gc.ca`, `ofcom.org.uk`, `obs.coe.int`,
+`acma.gov.au`, `ancine.gov.br`, `senado.leg.br`, `agcom.it`.**
+
+### `T144` — 🥇🥇 THE SUBSTRATE THAT ALREADY HOLDS THE DATA IS **123,692★ AND ENTIRELY COPYLEFT**; THE PERMISSIVE LAYER IS 5,041★ AND IT IS DATA ACCESS, NOT CATALOGUE MODELLING
+
+Every system below already stores, per title, the field the quota computation needs — production
+country / origin. Measured 2026-12-09:
+
+| Repo | ★ | Forks | Licence | Last push | Holds the catalogue model? |
+| --- | --- | --- | --- | --- | --- |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,315 | 5,980 | **GPL-2.0** | 2026-12-08 | ✅ full library model, per-title production locations |
+| [xbmc/xbmc](https://github.com/xbmc/xbmc) | 21,601 | 6,728 | **GPL-2.0** | 2026-12-09 | ✅ scraper + library schema |
+| [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) | 17,995 | 2,121 | **GPL-3.0** | 2026-12-07 | ✅ series catalogue + acquisition state |
+| [Radarr/Radarr](https://github.com/Radarr/Radarr) | 14,973 | 1,283 | **GPL-3.0** | 2026-12-07 | ✅ film catalogue + acquisition state |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 5,209 | 990 | **AGPL-3.0** | 2026-12-05 | ✅ publishing-side catalogue |
+| [tvheadend/tvheadend](https://github.com/tvheadend/tvheadend) | 3,599 | 1,009 | **GPL-3.0** | 2026-12-07 | ✅ channel/EPG model |
+| **Copyleft subtotal** | **123,692** | **18,111** | — | all pushed ≤4 days | — |
+| [iptv-org/epg](https://github.com/iptv-org/epg) | 3,605 | 567 | **Unlicense** | 2026-12-09 | ⚠️ schedule only, no nationality |
+| [frictionlessdata/frictionless-py](https://github.com/frictionlessdata/frictionless-py) | 862 | 211 | **MIT** (1,097 B, verified) | 2026-11-24 | ❌ generic table contracts |
+| [dawoudt/JustWatchAPI](https://github.com/dawoudt/JustWatchAPI) | 344 | 50 | **MIT** (1,072 B, verified) | 2024-05-21 **ARCHIVED** | ⚠️ catalogue *access*, third-party |
+| [haijeploeg/excludarr](https://github.com/haijeploeg/excludarr) | 230 | 18 | **MIT** (1,075 B, verified) | 2026-12-07 | ⚠️ catalogue *reconciliation* |
+| **Permissive subtotal** | **5,041** | **846** | — | one archived | — |
+
+**Ratio 24.5×.** ⇒ ***!!! **THE ENGINEERING CONSTRAINT OF THIS PLANE, AND IT IS SELLABLE AS A
+SENTENCE: the six systems that already model a catalogue title-by-title with a production country
+are ALL COPYLEFT, so a consultancy that must compute and defend a regulated catalogue percentage
+for a client CANNOT START FROM ANY OF THEM. The permissive half of the plane can fetch the
+catalogue and validate a table — it cannot model the catalogue.*** !!!*** 🔵 **This SHARPENS this
+file's standing finding (permissive = pipeline/standards, copyleft = turnkey platform) by naming
+the exact field that falls on the wrong side of the line: `production country`.**
+
+### `T145` — 🥇🥇 THE REGULATOR'S OWN 30% NUMBER IS COMPUTED ON **PRIVATE DATA**, AND THE ONLY OPEN CODE ON THE PLANE IS A CLIENT FOR THAT SAME PRIVATE SOURCE
+
+The **European Audiovisual Observatory** (Council of Europe) runs **LUMIERE VOD**: **68,000+
+European films and 30,000+ European TV season titles across 1,200–1,300 VOD catalogues in 31
+countries**, and its own page states it is **"managed on a best-effort basis"**. Its **VOD
+Dashboard downloads as Excel; no API was found.** And the **2025 report's catalogue charts are
+sourced from JustWatch** — a private company.
+
+Published shares, which must not be compared to each other: **46%** European works of all films
+and TV season titles exploited on VOD (Europe-wide, 2024 data) vs **32%** for **EU27** works
+measured on **1 June 2024**. **Two definitions, two numbers, one plane.**
+
+⇒ ***!!! **THE BINDING 30% FLOOR IS AUDITED AGAINST A PROPRIETARY CATALOGUE SPINE, DISTRIBUTED AS
+A SPREADSHEET, MAINTAINED ON A BEST-EFFORT BASIS — AND THE ENTIRE OPEN-SOURCE CONTRIBUTION TO
+THIS PLANE IS CLIENT CODE FOR THAT SAME PRIVATE SOURCE, WHOSE MOST-STARRED MEMBER HAS BEEN
+ARCHIVED SINCE 2024-05-21. The open world built the regulator's INPUT and never its OUTPUT.*** !!!***
+📌 **For an engagement this is the whole opening: the client cannot buy the number, cannot
+reproduce the regulator's number, and must defend its own. That is a measurement engagement with
+an annual cadence, which is `T99`'s shape, not a licence sale.**
+
+### `T146` — THE MIT CANONICAL BAND, FIVE OWNERS MEASURED IN ONE PASS, AND A NEW FLOOR
+
+| Repo | Bytes | Words | Lines | `md5raw` | `sha256ns` |
+| --- | --- | --- | --- | --- | --- |
+| `Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-` | **1,066** | 169 | 21 | `0088d3ac0f3a` | `ef972c65c0b3` |
+| `dawoudt/JustWatchAPI` | 1,072 | 169 | 21 | `aba227e68473` | `86958448a7eb` |
+| `haijeploeg/excludarr` | 1,075 | 171 | 21 | `d3103d7af798` | `3afbc8a87ba9` |
+| `frictionlessdata/frictionless-py` | 1,097 | 172 | 21 | `8f115c751e68` | `59093886255e` |
+| `iptv-org/epg` (**Unlicense**, not MIT) | 1,210 | 197 | 23 | `1d267ceb3a8d` | `fb61beb1202e` |
+
+**All four MITs: 1,066–1,097 B, 169–172 w, and all exactly 21 lines.** ⇒ **`Double-FW` at 1,066 B
+is the LIGHTEST canonical MIT the fleet has measured — below the previous 1,070 floor — so
+`T93`'s ~1,000 B threshold keeps only a 66 B margin.** ⚠️ **Note the five `sha256ns` values are
+all DIFFERENT although all four MITs are canonical: the copyright line differs, and `sha256ns`
+is identity of TEXT INCLUDING that line. `T139` does not make `sha256ns` a licence-FAMILY
+classifier — it makes it a TEXT-identity column that survives reformatting. Do not overclaim it.**
+🟢 **And lines were stable here (21/21/21/21) where healthcare saw 7 vs 21 — so lines remain the
+least reliable of the three statistics even when they happen to agree.**
+
 ## 2026-12-09 — pass 84: **the fleet's Apache-2.0 anchor reproduces from a SIXTH industry on one file, and a NEW licence form is measured: the PER-ARTEFACT ROUTER, where the grant depends on WHICH FILE YOU TAKE** (plus a 434-byte "BSD" that is not a licence, and the DNS frontier re-measured independently)
 
 > This section is about the **infrastructure and the measurement method**. The domain tier for

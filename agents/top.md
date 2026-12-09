@@ -7851,3 +7851,47 @@ C2PA SDK tier holds **623★**.
 installed base**, and consumer-app stars are not comparable with developer-SDK stars, so 59× is
 an **upper bound on the asymmetry**. `a-und-b/ComfyUI_EU_AI_Label`'s compliance claim is its
 **own description**, unverified against Art. 50. See the pass 84 addendum in `intel/market.md`.
+
+## Pass 85 (2026-12-09) — the catalogue-composition & local-content-quota plane: **the agent tier is THREE repositories, the only one named after the directive implements the WRONG ARTICLE, and the most-starred one was archived 19 months ago**
+
+**The duty:** compute the share of local/European works in a catalogue, clear a statutory floor,
+make the qualifying titles prominent, and report the quotient — annually, per national catalogue.
+**The implementation count for that duty, measured today, is zero.** Six on-duty tokens returned
+**0** from `gh api search/repositories` (`content quota catalogue`, `cancon canadian content`,
+`ancine cota conteudo brasileiro`, `media prominence regulation`, `EIDR entertainment identifier`,
+`tmdb catalog country origin`) with an **invented negative control at 0** and a **positive control
+(`justwatch`) at 484**. Full instrumentation in `agents/trending.md` `T134`.
+
+### The three real rows — written as three rows, because three is what exists
+
+| Agent / tool | Repo | Licence (verified by byte-read) | ★ | Forks | Created | Last push | What it does |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AVMSD delivery & evidence repository | [Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-) | **MIT** — 1,066 B / 169 w / 21 l, `sha256ns ef972c65c0b3` | 1 | 0 | 2026-11-01 | 2026-11-24 | Agent-operated **Article 7 (accessibility)** compliance scaffold: typed requirement routes (`A7-1`, `A7-2P`…), WF01–WF12 workflows, records under JSON Schema, a 324-LOC validator that exits nonzero, and a HuggingFace corpus export with sha256 provenance |
+| Excludarr | [haijeploeg/excludarr](https://github.com/haijeploeg/excludarr) | **MIT** — 1,075 B / 171 w / 21 l, `sha256ns 3afbc8a87ba9` | 230 | 18 | 2020-11-29 | 2026-12-07 | Reconciles a local library against configured streaming providers' catalogues (via JustWatch) and adds or excludes titles accordingly — **the closest thing on the plane to a catalogue-difference engine** |
+| JustWatch API client | [dawoudt/JustWatchAPI](https://github.com/dawoudt/JustWatchAPI) | **MIT** — 1,072 B / 169 w / 21 l, `sha256ns 86958448a7eb` | 344 | 50 | 2016-11-03 | 2024-05-21 | Python client for JustWatch catalogue data. 🔴 **ARCHIVED — read-only since 2024-05-21**, and still the most-starred artefact on this plane |
+
+🔴 **There is no fourth row.** `AVMSD` as a search token returns **7** repositories, of which
+**four are `avmsdb`** — an unrelated 0★ student "AVMS DB" coursework project
+(`poojakori14`, `Bhavana771`, `geetanaidu`, `collegekbn072`) — so the directive's own acronym is
+**57% homonym**. Padding this table would mean inventing agents that do not exist.
+
+### Why the one on-plane repository matters anyway
+
+`Double-FW` is the **first artefact in 85 passes that already has the shape this KB's compose
+patterns keep prescribing**: a dated legal-status file, a source register, typed duty routes with
+`evidence_required` and `national_dependency` per clause, executable record contracts, mutation
+test cases with expected rejection codes, and an `AGENTS.md` that bounds what the agent may
+decide. It is also **unusually honest** — *"Adoption state: draft for competent human review"*,
+*"The example's people, country, obligations and observations are fictional"*, and a
+`validation/README.md` that demands a held-out evaluation set, blind agent evaluation **including
+abstention and unauthorised actions**, and named human approval before any pilot.
+
+⚠️ **But its workstream is Article 7, not Article 13.** Its own coverage limit reads *"EU routing
+only; no universal access quota, quality threshold or individual-provider approval"*. ⇒ **Use it
+as the TEMPLATE for a quota package; do not present it as one.** Its last commit merges a
+`codex/` branch, so the plane's only artefact is itself agent-authored.
+
+🟢 **Cross-reference:** it also records, in `control/legal-status.yaml`,
+`primary_text_access: 'partial: direct EUR-Lex URLs blocked by verification wall'` — an
+independent third party documenting the same EUR-Lex inaccessibility this KB has declared for
+30+ passes, by a different mechanism. See `agents/trending.md` `T136`.

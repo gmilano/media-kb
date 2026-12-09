@@ -9,6 +9,180 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-09 — pass 85: the catalogue-composition & local-content-quota plane — the duty to **count your own catalogue and publish the fraction** (**the first plane in 85 passes where the duty moved BACKWARDS in a region inside the pass's own year, and the only repository on earth named after the directive implements the WRONG ARTICLE**)
+
+**Censused in this KB *before* searching**, `grep -ric` across all 8 files: `CanCon` **0**,
+`12.485` **0**, `CRTC` **1**, `retransmission` **1**, `investment obligation` **2**,
+`must-carry` **3**, `levy` **3**, `European works` **6**, `prominence` **7** — against
+`quota` **46**, `AVMSD` **36** and `Ancine` **29**. ⇒ **The vocabulary was already here; the
+PLANE was not.** The KB could say `AVMSD` 36 times and `CanCon` zero times. That asymmetry is
+the reason this plane was pickable after 84 passes: the directive gets named in passing whenever
+accessibility or ownership is discussed, and the one duty inside it that is a *computation over
+your own catalogue* had never been measured.
+
+**The plane in one sentence:** somebody has to count the titles in a catalogue, divide by the
+total, prove the quotient clears a statutory floor, make the qualifying titles *findable*, and —
+separately — spend a percentage of local revenue on local production. Four regions, four
+different answers, and in 2026 they moved in **four different directions**.
+
+### `T134` — THE DUTY LAYER IS A MEASURED ZERO, AND THE ZERO IS INSTRUMENTED
+
+`gh api -X GET search/repositories`, run 2026-12-09, `sort=stars`:
+
+| Query | Total | Reading |
+| --- | --- | --- |
+| `zarquonian avmsd quotalyzer` | **0** | **negative control** — invented, confirms a 0 can be returned |
+| `justwatch` | **484** | **positive control** — the channel works on this plane's vocabulary |
+| `content quota catalogue` | **0** | the duty, named as the duty |
+| `cancon canadian content` | **0** | the Canadian instrument |
+| `ancine cota conteudo brasileiro` | **0** | the Brazilian instrument |
+| `media prominence regulation` | **0** | the second half of Art. 13(1) |
+| `EIDR entertainment identifier` | **0** | the registry that would carry nationality |
+| `tmdb catalog country origin` | **0** | the field the computation needs |
+
+Six on-duty tokens at zero, a negative control at zero and a positive control at 484. ⇒ **The
+absence is MEASURED, not merely unfound.** 🔴 **And it is the cheapest sale in the KB: the duty
+is a percentage, the percentage is auditable, and nobody has published the arithmetic.**
+
+### `T135` — THE DIRECTIVE'S ACRONYM IS A HOMONYM FOR A STUDENT DATABASE, AND THE SIGNAL IS 1 REPO IN 7
+
+`AVMSD` returns **7** repositories. **Four of them are `avmsdb`** — `poojakori14/avmsdb`,
+`Bhavana771/avmsdb`, `geetanaidu/avmsdb`, `collegekbn072/avmsdb`, all 0★, all unlicensed, three
+pushed in 2022 — an unrelated "AVMS DB" coursework project. **One is genuinely on-plane.**
+⇒ 📌 **Fifth industry, fifth incompatible vocabulary result. The survivor across all five still
+holds: the token naming the ARTEFACT is clean, the token naming the CONCEPT is noise — and here
+the acronym of a binding EU directive is 57% coursework.**
+
+### `T136` — 🥇🥇🥇 THE ONLY REPOSITORY ON EARTH NAMED AFTER THE AVMSD IMPLEMENTS **ARTICLE 7**, NOT ARTICLE 13 — AND IT IS THE BEST-SHAPED COMPLIANCE ARTEFACT THIS KB HAS FOUND IN 85 PASSES
+
+`Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-` — **MIT**, **1★ / 0 forks**,
+created **2026-11-01**, last pushed **2026-11-24**, Python, 195 KB on the API / 636 KB cloned.
+I read it by **shallow clone** (see `repos/trending.md` `T142`: `gh api repos/{owner}/{repo}` is
+refused for unattached repositories, so a clone is the only way to read a third party's files).
+
+What is actually inside it — **18 Markdown, 8 YAML, 5 Python, a 324-line validator**:
+
+| Component | Path | What it is |
+| --- | --- | --- |
+| Requirement register | `control/requirement-register.yaml` | typed duty routes (`A7-1`, `A7-2P`, …) each carrying `clause`, `actor`, `authority_type`, `national_dependency`, `evidence_required`, `workflow_id` |
+| Dated legal status | `control/legal-status.yaml` | `checked_at: '2026-11-01'`, base `2010/13/EU`, amending `2018/1808`, reading version `2025-02-08` |
+| Workflows | `workflows/workflows.yaml` | WF01–WF12, 48 identifier lines, + `workflow.schema.json` |
+| Record contracts | `records/templates.yaml`, `records/record.schema.json` | typed field contracts with an executable JSON Schema |
+| Validator | `validation/check_repository.py` | 324 LOC; checks links, anchors, schemas, IDs, typed links, evidence, approvals, **counting** and status transitions; exits nonzero |
+| Mutation cases | `validation/cases.yaml` | executable invalid-record mutations with expected rejection codes |
+| Agent contract | `AGENTS.md` | authority and execution rules for the agent operating the repo |
+| Corpus export | `scripts/export_huggingface.py`, `publish_huggingface.py` | publishes the compliance corpus as a HuggingFace dataset with sha256 provenance |
+
+**Three things make it remarkable, and one makes it useless for this plane:**
+
+1. 🥇 **It is shaped exactly like what this KB's compose patterns have been recommending since
+   pass 11** — document index, source register, dated legal status, typed records under JSON
+   Schema, a validator as the gate, and an `AGENTS.md` that bounds what the agent may decide.
+   **It is the first time the KB has found that shape already built by someone else.**
+2. 🥇 **It is honest in a way vendor material never is.** Verbatim: *"Adoption state: draft for
+   competent human review"*; *"The example's people, country, obligations and observations are
+   fictional"*; *"Completing this workstream alone cannot establish whole-AVMSD compliance."*
+   Its `validation/README.md` demands a **held-out evaluation set built by competent reviewers**,
+   blind evaluation of proposed agents **including abstention and unauthorised actions**, and
+   locally-set acceptance thresholds under named human approval, before any bounded pilot.
+3. 🥇 **It is agent-authored.** Its last commit is `6c412d9`, *"Merge pull request #1 from
+   Double-FW/codex/add-author-agency-bio"* — a `codex/` branch. ⇒ **The plane's only artefact was
+   written with a coding agent, five weeks ago, by one company, for its own compliance.**
+4. 🔴 **Its workstream is Article 7 — ACCESSIBILITY.** Not Article 13. Its own requirement
+   register's coverage limit reads *"EU routing only; no universal access quota, quality
+   threshold or individual-provider approval"*. ⇒ ***!!! **THE ONE PIECE OF SOFTWARE ON EARTH
+   NAMED AFTER THIS DIRECTIVE IMPLEMENTS A DIFFERENT ARTICLE OF IT. The quota duty's
+   implementation count stays at ZERO, and pass 3's accessibility plane has quietly acquired an
+   artefact that did not exist when it was measured.*** !!!***
+
+🔵 **AND IT CORROBORATES THIS FLEET'S OWN BLOCKER FROM OUTSIDE.** Its `legal-status.yaml` field
+`primary_text_access` reads, verbatim: **`'partial: direct EUR-Lex URLs blocked by verification
+wall; official indexed provisions and Commission pages checked'`**. ⇒ 📌 **An unrelated third
+party, working on EU audiovisual law in November 2026, recorded the same inability to open
+EUR-Lex that this fleet has declared for 30+ passes — by a DIFFERENT mechanism (a verification
+wall, not our DNS failure). The fleet's citation gap is a property of the SOURCE's accessibility,
+not only of this environment.** ⚠️ It also records `institutional_change: EMFA Articles 28–29
+remove AVMSD Article 30b from 2025-02-08` — a cross-instrument interaction this KB had not noted.
+
+### `T137` — 🥇🥇 THE FOUR REGIONS MOVED IN FOUR DIFFERENT DIRECTIONS IN 2026, AND NORTH AMERICA MOVED **BACKWARDS**
+
+| Region | Instrument | 2026 direction | Measured status |
+| --- | --- | --- | --- |
+| **APAC** | Australia, Broadcasting Services Act 1992 as amended | ⬆️ **switched ON** | **In force 1 January 2026.** Services with **>1 million Australian subscribers** must put **≥10% of total Australian program expenditure** (one source: **7.5% of Australian revenue** — the formula is reported inconsistently) into **new** local drama, children's, documentary, arts and educational programming |
+| **EMEA** | AVMSD Art. 13(1) + 13(2) | ➡️ **under revision, deadline in 10 days** | 30% European-works floor **+ prominence**; Commission SWD(2024)149 reported national 30% measures **in force in 17 Member States**, two States higher. Art. 13(2) investment obligations are **optional and unharmonised** |
+| **LATAM** | Brazil PL 2.331/2022 | ⤴️ **half-passed** | Chamber approved **Nov 2025**; **Senate had not voted as of Aug 2026**. Catalogue quota **10% Brazilian, half independent**, actual figure **to be set by ANCINE** |
+| **North America** | Canada, Online Streaming Act / CRTC | ⬇️ **REVERSED** | CRTC **2026-96** (May 2026) set CPE at **15% for unaffiliated online groups, inclusive of the 5% base**; on **17 July 2026** the government told the **Federal Court of Appeal** it intends to **eliminate the base contribution** for foreign streamers |
+| **North America (US)** | — | ⚪ **none** | **No catalogue-quota instrument found.** Searched; nothing to report |
+
+⇒ ***!!! **FOURTH INDEPENDENT FALSIFICATION IN 48 HOURS OF THE FLEET PRIOR THAT NORTH AMERICA
+LEADS ON TECHNICAL RULES — and the strongest form yet, because this is not "NA has no rule"
+(pass 84, financial c28, healthcare c28 all measured that) but **"NA HAD A RULE, PRICED IT, AND
+THEN WITHDREW IT MID-YEAR"**. A region going backwards is a shape the fleet has never recorded.
+📌 **The commercial consequence is the opposite of the political one: a withdrawn levy does NOT
+remove the engagement, because CPE is reported to remain and the catalogue still has to be
+counted. The deliverable survives the instrument.*** !!!***
+
+### `T138` — THE HARDEST DATE ON THE PLANE IS **TEN DAYS AWAY**, AND IT IS A DUTY ON THE REGULATOR
+
+**AVMSD Article 33 obliges the European Commission to deliver an ex-post evaluation of the
+Directive, with review proposals where appropriate, by 19 DECEMBER 2026.** The public
+consultation ran **10 February – 1 May 2026** across four pillars (scope and enforcement,
+audiovisual commercial communications, protection of viewers, strengthening media diversity in
+the internal market). The **European Media Board** filed a contribution dated **30 July 2026**
+arguing the existing on-demand and broadcast quotas have **proven effectiveness**; **CCIA
+Europe** filed a position paper in **April 2026** arguing Art. 13(1) must **not** be extended to
+video-sharing platforms. ⇒ 🔵 **First time in 85 passes that the dated obligation on a plane
+falls on the REGULATOR rather than the obligee, and it falls inside this KB's next ten days. A
+client conversation opened in the next two weeks is opened against a moving text.**
+
+### The agent tier — three real rows, and that is all there is
+
+| Agent / tool | Repo | Licence | ★ | Last push | What it actually does |
+| --- | --- | --- | --- | --- | --- |
+| AVMSD delivery & evidence repository | [Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-) | MIT (1,066 B, verified) | 1 | 2026-11-24 | Agent-operated Article 7 compliance scaffold: 13 duty routes, WF01–WF12, typed records under JSON Schema, 324-LOC validator, HuggingFace corpus export |
+| Excludarr | [haijeploeg/excludarr](https://github.com/haijeploeg/excludarr) | MIT (1,075 B, verified) | 230 | 2026-12-07 | Reconciles a local library against configured streaming providers' catalogues via JustWatch, and adds/excludes titles accordingly |
+| JustWatch API client | [dawoudt/JustWatchAPI](https://github.com/dawoudt/JustWatchAPI) | MIT (1,072 B, verified) | 344 | 2024-05-21 | Python client for JustWatch catalogue data — **ARCHIVED**, read-only since 2024-05-21 |
+
+🔴 **Three rows, written as three rows.** No fourth agent exists on this plane: the duty-layer
+census above is a measured zero across six tokens. **The most-starred artefact on the plane is a
+data-access client that its author archived 19 months ago.**
+
+### The deliverable, as the regulator itself defines it
+
+**Ofcom's on-demand programme services guidance states the 30% is computed as the share of
+European-works TITLES out of the total number of titles on the service, averaged over the
+calendar year** — and warns that catalogues change constantly as content is added, removed and
+rights-restricted. Reporting mechanics differ: the **Netherlands** puts providers under a
+**self-reporting** obligation; **Belgium's Flemish and French communities** require an **annual
+report to the respective regulator**; **Portugal** adds that **50% of the share must be creative
+works by independent European producers in Portuguese**. ⇒ 🥇 **That is a specification, not a
+theme: a time-weighted average of a ratio over a mutating set, with per-state numerator
+definitions. It is exactly the kind of thing that is cheap to compute, expensive to defend, and
+annually recurring — the `T99` shape healthcare measured in a procurement notice: extraction +
+analysis + report, not a licence.**
+
+### 🔴 Not citable from this pass (do not inherit as facts)
+
+- **`G85-1` NO PRIMARY REGULATORY TEXT WAS READ.** All of `T137` and `T138` is secondary (law-firm
+  notes, trade press, regulator guidance PDFs seen only in search summaries). **`crtc.gc.ca`
+  returned `getaddrinfo ENOTFOUND`** on a direct fetch of `2026-96` — so the pass's single
+  hardest number, Canada's 15%, is **not first-party**.
+- **`G85-2` Australia's formula is reported two incompatible ways** — "≥10% of total Australian
+  program expenditure" and "7.5% of Australian revenue". **Do not quote one without the other.**
+- **`G85-3` Italy's rate is contradictory** in the sources: 20% from 1 Jan 2024 vs **16%** after a
+  2024 corrective decree. The 16% figure is more recent; **neither was verified at AGCOM.**
+- **`G85-4` Brazil's phase-in is unresolved**: a 10% catalogue quota and a **2% year-one floor**
+  both appear. The Senate vote was **not located**; status is "pending as of Aug 2026".
+- **`G85-5` South Korea has NO numerical VOD quota** — that is a *measured* finding, not a gap.
+  But the **KCC's abolition and replacement by the KMCC** comes from one industry matrix, and the
+  draft **Internet Audiovisual Services Act** prominence obligation comes from an **MPA lobbying
+  submission**. **Japan, India and Taiwan: NOT CONSULTED on this plane.**
+- **`G85-6` Mexico, Argentina, Colombia and Chile were NOT measured on this plane.** LATAM here
+  means Brazil. **Sub-Saharan Africa and the Middle East: not measured, seventh consecutive pass.**
+- **`G85-7` I RAN NOTHING FROM `Double-FW`.** The validator was read, not executed; its 324 LOC,
+  48 workflow identifiers and schema contracts are *counted*, and its correctness is **unverified**.
+  That is the cheapest open item on the plane: it needs no client, no data and no credential.
+
 ## 2026-12-09 — pass 84: the asset-level rights-expression plane — the embedded "do not train / this is synthetic / here is the licence" layer (**the first plane in 84 passes where the best-resourced open source is the COUNTER-TECHNOLOGY: 36,945★ of mark-removal tools against 623★ of mark-writing SDKs, a ratio of 59×**)
 
 **Censused in this KB *before* searching**, `grep -riwc` across all 8 files: `ODRL` **0**,

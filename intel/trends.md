@@ -9049,3 +9049,97 @@ enforcement cases. Not for standards: IPTC vocabulary, PLUS URIs, ODRL 2.2 W3C R
 IS THREE REPOSITORIES AT 0★ WHILE THE REMOVAL LAYER HAS 36,945★ — the first plane in 84 passes
 where the market's open-source energy is pointed AGAINST the obligation rather than at the gap
 in front of it.*** !!!***
+
+## Pass 85 (2026-12-09) — the catalogue-composition & local-content-quota plane: **the first plane in this KB where a region's duty moved BACKWARDS inside the pass's own year, and the first whose hardest date is a duty on the REGULATOR**
+
+**What this plane is:** the obligation to count the titles in your own catalogue, prove the local
+or European share clears a statutory floor, make those titles prominent, and — separately — spend
+a percentage of local revenue on local production.
+
+### Trend 1 — the four regions moved in four different directions in 2026, and North America moved backwards
+
+| Region | 2026 direction | What happened |
+| --- | --- | --- |
+| **APAC** | ⬆️ **switched ON** | **Australia's obligation took effect 1 January 2026** — the newest in-force instrument on the plane, eleven months old. Services with **>1 M Australian subscribers** must put **≥10% of total Australian program expenditure** (reported elsewhere as **7.5% of Australian revenue** — the formula is inconsistent across sources) into **new** local drama, children's, documentary, arts and educational programming, via amendments to the Broadcasting Services Act 1992 |
+| **EMEA** | ➡️ **under revision, deadline in 10 days** | AVMSD Art. 13(1): a **30% European-works floor plus prominence**, with national measures **in force in 17 Member States** per Commission SWD(2024)149 and two States going higher. Art. 13(2) investment obligations remain **optional and expressly unharmonised** |
+| **LATAM** | ⤴️ **half-passed** | Brazil's **PL 2.331/2022** was approved by the **Chamber in Nov 2025**; the **Senate had not voted as of Aug 2026**. A **10% Brazilian catalogue quota, half independent**, with the operative figure left to **ANCINE** |
+| **North America** | ⬇️ **REVERSED** | CRTC **2026-96** (May 2026) set CPE at **15% for unaffiliated online groups, inclusive of the 5% base**; on **17 July 2026** the government told the **Federal Court of Appeal** it intends to **eliminate the base contribution** for foreign streamers, with CPE said to remain. **The United States has no catalogue-quota instrument at all** |
+
+⇒ **Fourth independent falsification in 48 hours of the fleet prior that North America leads on
+technical rules — and the strongest form yet.** The earlier three measured *"NA has no rule"*.
+This measures **"NA had a rule, priced it, and withdrew it mid-year."** A region going backwards
+is a shape the fleet has not previously recorded.
+🥇 **The commercial reading is the opposite of the political one: a withdrawn levy does not remove
+the engagement, because the expenditure requirement is reported to remain and the catalogue still
+has to be counted. The deliverable survives the instrument.**
+
+### Trend 2 — the hardest date on the plane falls on the regulator, and it is ten days away
+
+**AVMSD Article 33 obliges the European Commission to deliver an ex-post evaluation of the
+Directive, with review proposals where appropriate, by 19 December 2026.** The public consultation
+ran **10 February – 1 May 2026** over four pillars (scope and enforcement, audiovisual commercial
+communications, protection of viewers, strengthening media diversity in the internal market). The
+**European Media Board** filed on **30 July 2026** that the existing quotas have **proven
+effectiveness**; **CCIA Europe** filed in **April 2026** that Art. 13(1) must not be extended to
+video-sharing platforms. ⇒ **First time in 85 passes that the dated obligation on a plane binds
+the REGULATOR rather than the obligee. Any client conversation opened in the next fortnight is
+opened against a moving text — which is a reason to sell measurement capability rather than a
+fixed rule set.**
+
+### Trend 3 — the duty is a computation, and the computation has a published specification
+
+**Ofcom's on-demand guidance states the 30% is the share of European-works TITLES over the total
+number of titles on the service, averaged over the calendar year**, and warns that catalogues
+mutate continuously as titles are added, removed and rights-restricted. Reporting differs by
+state: the **Netherlands** imposes **self-reporting**; **Belgium's Flemish and French communities**
+require an **annual report** to their respective regulators; **Portugal** requires **50% of the
+share to be independent European works in Portuguese**. National investment rates diverge sharply:
+**France 20% of French revenue (25% where a film is offered within 12 months of theatrical
+release), above a €5 M revenue and 0.5% audience-share threshold, with a 2025 amendment directing
+≥20% of that investment to animation, creative documentary or live performance and, above €50 M
+French net turnover, 75% of that tranche to unreleased works**; **Italy 20% lowered to 16%** by a
+2024 corrective decree; **Spain 5%**, with 70% independent and 40% regional-language sub-quotas.
+
+⇒ **This is a specification, not a theme: a time-weighted average of a ratio over a mutating set,
+with per-state numerator definitions and per-state sub-quotas.** Cheap to compute, expensive to
+defend, annually recurring.
+
+### Trend 4 — the regulator's own number rides a private data spine, and open source built the input rather than the output
+
+The **European Audiovisual Observatory's LUMIERE VOD** holds 68,000+ European films and 30,000+
+European TV season titles from 1,200–1,300 catalogues in 31 countries, is **"managed on a
+best-effort basis"**, downloads as **Excel with no API found** — and the **2025 report's catalogue
+charts are sourced from JustWatch**, a private company. Meanwhile the entire open-source
+contribution to this plane is **client code for that same private source**, whose most-starred
+member (`dawoudt/JustWatchAPI`, 344★) has been **archived since 2024-05-21**.
+⇒ **The binding 30% floor is audited against a proprietary spreadsheet. The client cannot buy the
+number and cannot reproduce the regulator's — it must defend its own.**
+
+### Trend 5 — the implementation layer is a measured zero, and the one adjacent artefact implements the wrong article
+
+Six on-duty search tokens returned **0**, with an invented negative control at **0** and a
+positive control at **484**. The only genuinely on-plane repository,
+`Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-` (**MIT**, **1★**, created 2026-11-01),
+implements **Article 7 — accessibility — not Article 13**. It is nonetheless the best-shaped
+compliance artefact this KB has found: dated legal status, typed duty routes carrying
+`evidence_required` and `national_dependency` per clause, record contracts under JSON Schema, a
+324-LOC validator that exits nonzero, mutation cases with expected rejection codes, and an
+`AGENTS.md` bounding agent authority — and its last commit merges a `codex/` branch, so **the
+plane's only artefact is itself agent-authored.**
+🟢 Its `control/legal-status.yaml` independently records
+`primary_text_access: 'partial: direct EUR-Lex URLs blocked by verification wall'` — **a third
+party documenting the same EUR-Lex inaccessibility this fleet has declared for 30+ passes, by a
+different mechanism.** It also notes `institutional_change: EMFA Articles 28–29 remove AVMSD
+Article 30b from 2025-02-08`, a cross-instrument interaction this KB had not recorded.
+
+### Trend 6 — the field the law counts sits on the wrong side of the licence line
+
+123,692★ of software already models `production country` per title — **jellyfin 60,315★ (GPL-2.0),
+xbmc 21,601★ (GPL-2.0), Sonarr 17,995★ (GPL-3.0), Radarr 14,973★ (GPL-3.0), mediacms 5,209★
+(AGPL-3.0), tvheadend 3,599★ (GPL-3.0)** — and **all of it is copyleft**. The permissive half is
+**5,041★** and it is data access and generic table validation, not catalogue modelling. **Ratio
+24.5×.** And the engine a team would reach for to assert the threshold,
+**`sodadata/soda-core` (2,469★), is Elastic License 2.0 behind a `NOASSERTION` badge** — not open
+source, and it forbids exactly the managed-service delivery an engagement would use.
+⇒ **A consultancy that must compute and defend a regulated catalogue percentage cannot start from
+any of the six systems that already hold the data.**

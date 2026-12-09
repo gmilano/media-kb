@@ -2802,6 +2802,31 @@ discover the mismatch.**
 and trade commentary. `copyright.gov` and the court records were NOT opened — DNS-blocked in this
 environment (see pass 84 `T106`).**
 
+### Pass 85 (2026-12-09) — the catalogue-composition & local-content-quota layer in North America
+
+**The only region measured in 85 passes whose duty moved BACKWARDS inside the year.**
+
+| Fact | Measured status |
+| --- | --- |
+| Canada, the instrument | **CRTC Broadcasting Regulatory Policy 2026-96** (May 2026) set the Canadian programming expenditure requirement for **unaffiliated online groups at 15%, inclusive of the 5% base** set in 2024. Wire coverage framed it as tripling the 5% figure |
+| Canada, the reversal | On **17 July 2026** the government told the **Federal Court of Appeal** it intends to **eliminate the base contribution requirement for foreign streamers**, replacing it with government funding. CPE requirements are reported to remain; commentary describes a full Online Streaming Act reset. The minister is quoted that the level "won't be zero" |
+| Canada, what is unresolved | **No source confirms the ministerial direction has been issued**, or what replaces the 5% base. Commentary conflicts on whether the base was fully eliminated or partly kept |
+| United States | **No catalogue-quota instrument found.** Searched on this plane; nothing to report. The US obligation set measured in earlier passes is disclosure and labelling (e.g. California SB 942 from 2 Aug 2026), not catalogue composition |
+| Open-source implementations | **Zero.** `cancon canadian content` returns **0** repositories against an invented negative control at 0 and a positive control at 484 |
+
+**Opportunity.** 🥇 **The reversal does not remove the engagement — it changes who it is sold to.**
+A withdrawn levy still leaves a reported expenditure requirement and a catalogue that must be
+counted, and a reset proceeding means every participant needs its own defensible number to file
+with. **Sell measurement capability, not a compliance rule set, because the rule set is in motion.**
+⚠️ **And sell it to the filer, not the regulator:** with the base contribution in litigation,
+the party that benefits from a reproducible catalogue figure is the streamer preparing a
+submission, plus the Canadian producers' side arguing the counterfactual.
+
+🔴 **Citability for this region: `crtc.gc.ca` returned `getaddrinfo ENOTFOUND` on a direct fetch of
+`2026-96`.** The 15% figure, the 5% base and the July filing are **secondary** — regulator press
+release, law-firm note, wire report and one law-professor blog. **The pass's single hardest number
+is not first-party.**
+
 ### EMEA
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in EMEA
@@ -5949,6 +5974,39 @@ one at BOTH levels — site (TDMRep/robots.txt) and asset (IPTC `Data Mining` pr
 and publishers using generative tools, which is in force now** and for which the only open
 implementation found is a **0★ ComfyUI node**.
 
+### Pass 85 (2026-12-09) — the catalogue-composition & local-content-quota layer in EMEA
+
+**The oldest and only binding instrument on the plane — and its review deadline is ten days away.**
+
+| Fact | Measured status |
+| --- | --- |
+| The floor | **AVMSD Article 13(1): ≥30% European works in on-demand catalogues, plus prominence for those works.** Commission SWD(2024)149 reported national measures securing the 30% share **in force in 17 Member States**, with **two Member States setting higher quotas** |
+| The computation | **Ofcom's on-demand guidance: the share of European-works TITLES over the total number of titles on the service, averaged over the calendar year** — and catalogues mutate continuously as titles are added, removed and rights-restricted |
+| Reporting routes differ by state | **Netherlands: provider self-reporting.** **Belgium (Flemish and French communities): annual report to the respective regulator.** **Portugal: 50% of the share must be creative works by independent European producers in Portuguese** |
+| Investment obligations — Art. 13(2), **optional and expressly unharmonised** | **France: 20% of French revenue in European and French-language works, 25% where a film is offered within 12 months of theatrical release**, above a **€5 M revenue and 0.5% audience-share** threshold; a **2025 amendment (effective 1 January)** directs **≥20% of that investment** to animation, creative documentary or live-performance recordings, and for services above **€50 M French net turnover, 75% of that tranche to unreleased works** — the genre sub-quota is **under challenge before France's top administrative court**. **Italy: 20% lowered to 16%** by a 2024 corrective decree (sources conflict with a 20%-from-2024 figure), under the Tusma decree, enforced by AGCOM. **Spain: 5% of revenue**, with a **70% independent** and **40% regional-language** sub-quota |
+| The review, and the date | **Article 33 obliges the Commission to deliver an ex-post evaluation, with review proposals where appropriate, by 19 DECEMBER 2026 — ten days from this pass.** Public consultation ran **10 February – 1 May 2026** across four pillars: scope and enforcement, audiovisual commercial communications, protection of viewers, strengthening media diversity in the internal market |
+| Who is pushing which way | **European Media Board (30 July 2026): the existing on-demand and broadcast quotas have proven effectiveness.** **CCIA Europe (April 2026): Art. 13(1) should NOT be extended to video-sharing platforms** |
+| The measurement spine | **European Audiovisual Observatory LUMIERE VOD** — 68,000+ European films, 30,000+ European TV season titles, 1,200–1,300 catalogues, 31 countries, **"managed on a best-effort basis"**, **Excel download, no API found**; the 2025 report's catalogue charts are **sourced from JustWatch**, a private company. Published shares: **46%** European works of films + TV season titles on VOD (2024 data) vs **32%** for **EU27** works at 1 June 2024 — **two definitions, not comparable** |
+| Open-source implementations | **Zero for Article 13.** `AVMSD` returns 7 repositories of which **four are an unrelated `avmsdb` student project**; the one genuine repository implements **Article 7 (accessibility)** |
+
+**Opportunity.** 🥇🥇 **This is the strongest engagement on the plane and the reason is structural:
+the duty is binding in 17 States, the numerator is defined differently in each, the denominator
+mutates daily, and the authoritative published figure is a best-effort spreadsheet built on
+private data.** A provider cannot buy its number and cannot reproduce the regulator's. **Sell the
+reconciliation (Pattern 251) and the annual recurring calculation (Pattern 249).**
+⚠️ **Time it against 19 December 2026:** a package sold as "AVMSD Art. 13 compliance" risks being
+sold against a text that is about to be reopened. **A package sold as "defensible catalogue
+measurement, re-pointable at whatever Art. 13 becomes" survives the review.**
+
+🔴 **Citability: no primary text was read.** `eur-lex.europa.eu` remains DNS-blocked in this
+environment, and **`ofcom.org.uk` and `obs.coe.int` were not opened either** — Ofcom's calculation
+rule, the 17-Member-State count, all four national investment rates and the Article 33 date come
+from **law-firm notes, trade press, consultation summaries and regulator PDFs seen only in search
+summaries.** 🟢 **Independent corroboration of the access problem:** the `Double-FW` repository's
+own `control/legal-status.yaml` records `primary_text_access: 'partial: direct EUR-Lex URLs
+blocked by verification wall'` — a third party, in November 2026, hitting the same wall by a
+different mechanism.
+
 ### APAC
 
 #### Pass 72 (2026-12-04) — the rights-status & orphan-works clearance layer in APAC
@@ -9007,6 +9065,35 @@ were NOT opened (DNS-blocked, pass 84 `T106`). The RMB/KRW penalty figures and t
 enforcement cases come from compliance trackers, not primary publications.** ⚠️ **One low-quality
 source dated the Chinese measures to 2026-09-01 instead of 2025-09-01; the majority and the
 mandatory-standard number support 2025-09-01.**
+
+### Pass 85 (2026-12-09) — the catalogue-composition & local-content-quota layer in APAC
+
+**The newest in-force instrument on the plane anywhere in the world is Australian, and it is eleven months old.**
+
+| Fact | Measured status |
+| --- | --- |
+| **Australia — IN FORCE 1 JANUARY 2026** | Services with **more than 1 million Australian subscribers** must direct a share of local spending into **new** Australian content in **drama, children's, documentary, arts and educational** categories, via amendments to the **Broadcasting Services Act 1992** introduced in early November 2025 |
+| Australia — the formula, reported two ways | **"at least 10% of their total Australian program expenditure"** and **"7.5% of their Australian revenue."** ⚠️ **Sources differ; do not quote one without the other** |
+| Australia — the politics | **Screen Producers Australia pushed for 20%**; arts groups wanted higher. **Save Our Arts warns local titles may struggle for visibility even when commissioned** — i.e. the *prominence* half is the weak half. The **MPA warned USTR** the quotas could conflict with the Australia–US free trade agreement; the government dismissed the concern. Australia's media regulator has published sector papers mapping AI use across television, radio and news |
+| **South Korea — a MEASURED ABSENCE** | **No numerical VOD catalogue quota.** Policy runs on **incentives instead: 3–10% tax credit on local production costs for OTT content.** This is the finding, not a gap: the query that returned Australia's instrument cleanly returned no Korean catalogue quota |
+| South Korea — what is pending and what changed | The **draft Internet Audiovisual Services Act** would add **local-content prominence obligations with penalties** (source: **MPA submission — a lobbying document**). **The KCC has been abolished and replaced by the Korea Media and Communications Commission (KMCC)**, and **OTT content is not classified as "broadcasting"** under current law, so it sits outside the broadcast content rules |
+| South Korea — the rules that do exist | **Broadcast quotas for domestic channels**, genre-specific — **20% films, 30% animation** per an industry matrix citing the US–Korea FTA. **Cinema screen quota: 73 days a year** (a fifth of screening days) |
+| **Japan, India, Taiwan** | **NOT CONSULTED on this plane.** Stated as a gap rather than left silent |
+| Open-source implementations | **Zero.** No region-specific repository was found; the plane-wide duty-layer census is a measured zero |
+
+**Opportunity.** 🥇 **Australia is the cleanest first engagement on the plane in the world right
+now**, for three measurable reasons: the obligation is **in force** (not consulted, not proposed),
+the obligee set is **small and identifiable** (>1 M Australian subscribers), and the **weak half is
+the half nobody has tooling for** — prominence, which Save Our Arts flags as the live risk and
+which `media prominence regulation` returns **0** repositories for.
+🔵 **Korea is the opposite sale: there is no quota to report, so the product is readiness** — an
+incentive-optimisation and prominence-readiness exercise against a draft Act, not a compliance
+filing. **Do not sell a quota package into Korea; it would be selling a duty that does not exist.**
+
+🔴 **Citability: no primary text was read.** `acma.gov.au` was not opened. Australia's formula is
+**internally contradictory across sources** (`G85-2`); Korea's regulator change and the draft Act
+rest on **one industry matrix and one lobbying submission** respectively (`G85-5`). The 73-day
+screen quota and the 20%/30% broadcast genre quotas are from secondary compilations.
 
 ### LATAM
 
@@ -12162,6 +12249,38 @@ lands.** 🔴 **Do not bill for Brazilian compliance: there is nothing to comply
 🔴 **Secondary sourcing: `planalto.gov.br`, `dof.gob.mx` and the São Paulo court record were NOT
 opened (DNS-blocked, pass 84 `T106`).** ⚠️ **MEASURED GAPS: Argentina and Peru were NOT
 consulted at all this pass. Chile is contradictory. Mexico's DOF status is unresolved.**
+
+### Pass 85 (2026-12-09) — the catalogue-composition & local-content-quota layer in LATAM
+
+**The region with the most advanced bill and no law — and the only state on the plane anywhere that answered a quota by BUILDING SUPPLY instead of imposing reporting.**
+
+| Fact | Measured status |
+| --- | --- |
+| **Brazil — the bill** | **PL 2.331/2022.** The **Chamber of Deputies approved a streaming bill in November 2025**, with **ANCINE** as regulator. **As of August 2026 the Senate had not voted.** A Congressional communication council (CCS) **endorsed a tiered tax structure on 3 August 2026** |
+| Brazil — the catalogue quota | **10% Brazilian content in the catalogue, half of it independent productions**, with the operative figure **to be set by ANCINE** and reported as potentially scaling with company size. ⚠️ **A separate summary gives a 2% year-one floor, so the phase-in schedule is unresolved** |
+| Brazil — the levy | **CONDECINE extended to streaming**: Chamber version **0.5%–4% for VOD**, **0.1%–0.8% for user-generated-content services**; the CCS recommendation caps at **4% VOD / 0.8% UGC**; the Senate's 2024 version had a **3% cap**, so rates may still change. **Up to 60% deductible** where spent on approved Brazilian content or training |
+| Brazil — the window | A **nine-week (63-day) theatrical window** before streaming release |
+| Brazil — the supply-side answer | **Tela Brasil, a public streaming platform, launched 30 May 2026 with 500+ free Brazilian films.** 🥇 **The only instance on this plane, in any region, of a state responding to a local-content gap by PUBLISHING CONTENT rather than by requiring a report** |
+| Trade friction | **US industry groups have objected to the Brazilian rules as trade barriers** (CCIA paper, Dec 2025) |
+| **Mexico, Argentina, Colombia, Chile** | **NOT MEASURED on this plane.** On this pass, LATAM means Brazil. Stated as a gap rather than left silent |
+| Open-source implementations | **Zero.** `ancine cota conteudo brasileiro` returns **0** repositories against an invented negative control at 0 and a positive control at 484 |
+
+**Opportunity.** 🥇 **The timing is the asset: the quota exists on paper, the number does not exist
+yet, and ANCINE will have to define it.** A provider that can already produce a defensible
+Brazilian-share figure — per title, per day, with the independent-production split separated out,
+because the bill splits it — is ready on the day the figure is set, and can **model the levy
+bands (0.5–4%) against its own catalogue before the rate is fixed.**
+🔵 **Second, smaller sale, and it is unique to this region:** Tela Brasil is a catalogue that any
+obligee could in principle count toward supply. **A catalogue-reconciliation engagement here has a
+public-sector counterparty as well as a private one.**
+⚠️ **Do not sell a compliance filing into Brazil today — there is no duty to file.** The sellable
+work is *readiness plus levy modelling*, and that distinction is the difference between a credible
+pitch and one a client's counsel will reject in the first meeting.
+
+🔴 **Citability: no primary text was read.** `senado.leg.br` and `ancine.gov.br` were not opened,
+and `gov.br` remains on the fleet's DNS escalation list. Every Brazilian figure here is from
+**trade press, a newsletter, a US trade-group PDF and one Spanish-language trade report**; the
+**Senate vote status could not be located** and the **quota phase-in is contradictory** (`G85-4`).
 
 ## Globant positioning
 
@@ -17320,3 +17439,89 @@ mandate is the largest market, which is the commercial shape of this whole plane
   framework on GitHub at all** — searched, not found.
 - **`G84-11` ALL SIX MARKET FIGURES** are vendor summaries read second-hand; **none sizes this
   plane.**
+
+## Market size — pass 85 addendum (2026-12-09): the catalogue-quota segment is **not sized anywhere**, and the better figure is the duty's **price per obligee**
+
+**There is no market-size figure for quota compliance, reporting or catalogue measurement.** No
+analyst house sizes it, because it is not a product category — it is a line in a legal and
+affairs budget. Rather than force a proxy, this pass records what is actually observable, and the
+most useful number on the plane is **not a market size at all**.
+
+### The observable figure: what the duty costs ONE obligee in ONE country
+
+| Obligee | Jurisdiction | Period | Reported amount | Why it is the better number |
+| --- | --- | --- | --- | --- |
+| Amazon Prime Video | France | 2026 | **€90 M in local production**, reported as **more than double** the previous obligation, with a **July deadline** attached to forcing an agreement | 🥇 **A dated, per-company, per-country price of the obligation.** It prices the *investment* half of Art. 13(2) directly, where a market-size report would price a software category that does not exist |
+
+⇒ 📌 **Use the per-obligee price, not a segment size.** When a client asks "what is this worth",
+the answer that lands is *"your French investment obligation alone is in the tens of millions per
+year, and you currently cannot reproduce the number you report against it"* — not a CAGR.
+
+### The reachable proxies, and their honest distance from this plane
+
+| Proxy | Figure | Distance from this plane |
+| --- | --- | --- |
+| AI in media market | **USD 51.08 bn by 2030** (one report) | 🔴 **Far.** Prices AI tooling in media generally; the quota duty is not AI-specific and mostly is not AI work |
+| M&A in media & entertainment | **>USD 80 bn** of new activity forecast (AlixPartners, 2026 predictions) | 🔴 **Far**, but directionally relevant: catalogue composition is diligence material in every cross-border transaction |
+| National investment rates, as a share of local revenue | **France 20–25%**, **Italy 16% (from 20%)**, **Spain 5%**, **Australia 10% of local program spend / 7.5% of local revenue**, **Canada 15% CPE incl. 5% base (base now being withdrawn)**, **Brazil 0.5–4% levy (proposed)** | 🟢 **Closest thing to a sizing instrument on this plane**: the duty is denominated as a percentage of the obligee's own local revenue, so **every client can size its own exposure exactly, from its own P&L, without buying a report** |
+
+🥇 **That last row is the finding.** ⇒ **This is the first plane in 85 passes that does not need a
+market-size figure at all: the obligation is self-denominating.** A client's exposure is its local
+revenue times a published percentage, and the engagement is priced against the *defensibility* of
+the number it files, not against a segment forecast.
+
+⚠️ **Own-figure discipline, as the fleet requires:** the two proxy figures above come from **single
+sources and are not corroborated**, so **no dispersion ratio is computed this pass** — unlike
+passes 84, 83 and healthcare c28, there are not enough independent houses measuring this plane to
+compute one. **Stating that is the finding; inventing a range would not be.**
+
+## Citability & gaps — pass 85 addendum (2026-12-09): the catalogue-composition & local-content-quota plane
+
+🟢 **Sayable to a client WITHOUT reservation** (all first-party, measured in this environment on
+2026-12-09):
+
+- The **GitHub census numbers**: six on-duty tokens at **0**, invented negative control at **0**,
+  positive control `justwatch` at **484**; `AVMSD` = **7** of which **four are the `avmsdb`
+  homonym**.
+- The **licence facts measured by byte-read** with `%{http_code}` as the guard: `soda-core` =
+  **Elastic License 2.0, 3,804 B**; the four canonical MITs at **1,066 / 1,072 / 1,075 / 1,097 B**,
+  169–172 w, 21 l each; `iptv-org/epg` = **Unlicense, 1,210 B**; `apache/superset/LICENSE.txt` =
+  **11,585 B** whole, **10,850 B / 1,581 w / 201 l** for its licence proper with
+  **`sha256ns ddacef491153`**.
+- The **star, fork and last-push figures** for all ten substrate repositories, and the **24.5×**
+  copyleft-to-permissive ratio computed from them.
+- **Existence**: 14/14 cited slugs at **1 ref** under `git ls-remote`, invented control at **0 refs**.
+- The **contents of the `Double-FW` repository**, read from a shallow clone: 18 Markdown, 8 YAML,
+  5 Python, a **324-LOC** validator, **48** workflow identifier lines, and the verbatim
+  `primary_text_access` and `institutional_change` fields of its `control/legal-status.yaml`.
+- That **`crtc.gc.ca` does not resolve** from this environment.
+
+🔴 **NOT citable — do not inherit as facts:**
+
+- **`G85-1` NO PRIMARY REGULATORY TEXT WAS READ, ANYWHERE, THIS PASS.** Every regulatory statement
+  in the four regional sections is secondary. `crtc.gc.ca` returned **`getaddrinfo ENOTFOUND`**;
+  `eur-lex.europa.eu`, `ofcom.org.uk`, `obs.coe.int`, `acma.gov.au`, `ancine.gov.br`,
+  `senado.leg.br` and `agcom.it` were **not opened**. The **CRTC 15% figure is the pass's hardest
+  number and it is not first-party.**
+- **`G85-2` Australia's formula is reported two incompatible ways** — "≥10% of total Australian
+  program expenditure" vs "7.5% of Australian revenue". **Never quote one alone.**
+- **`G85-3` Italy's rate is contradictory**: 20% from 1 Jan 2024 vs **16%** after a 2024 corrective
+  decree. Neither verified at AGCOM.
+- **`G85-4` Brazil's phase-in is unresolved** (10% vs a 2% year-one floor) and the **Senate vote
+  status could not be located**; "pending as of Aug 2026" is the ceiling of what is known.
+- **`G85-5` Korea's regulator change (KCC → KMCC)** rests on **one industry matrix**, and the draft
+  **Internet Audiovisual Services Act** prominence obligation on an **MPA lobbying submission**.
+  **Japan, India and Taiwan: NOT CONSULTED.**
+- **`G85-6` Mexico, Argentina, Colombia and Chile were NOT measured on this plane.** **Sub-Saharan
+  Africa and the Middle East: not measured — seventh consecutive pass.**
+- **`G85-7` I RAN NOTHING FROM `Double-FW`.** Its validator was read and counted, never executed;
+  its correctness is **unverified**. It is the cheapest open item on the plane — no client, no
+  data, no credential needed.
+- **`G85-8` `soda-core`'s licence was measured on `main` on 2026-12-09 only.** Older releases may
+  carry a different grant; **a relicensing date was not established**, and that date would matter
+  to anyone already depending on it.
+- **`G85-9` The €90 M French figure and both market proxies are single-sourced trade press.** No
+  dispersion ratio was computed because there are not enough independent measurements to compute
+  one.
+- **`G85-10` The Observatory's 46% and 32% shares use different definitions** (Europe-wide vs
+  EU27, annual exploitation vs a 1 June 2024 snapshot). **They must never be compared or averaged.**

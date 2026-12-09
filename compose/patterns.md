@@ -13146,3 +13146,137 @@ against it is a promise about a lab, not the world.
 🔴 **This pattern is written as an unexecuted test plan. I ran none of it this pass: no mark was
 written, read or stripped, and I did NOT verify that either removal tool defeats C2PA
 specifically. Treat step 3 as the pass's cheapest and most load-bearing open item.**
+
+## Pattern 249 — Compute the quota the way the regulator computes it (pass 85, 2026-12-09)
+
+**Problem.** A client with a VOD catalogue in an EU Member State must hold ≥30% European works and
+be able to show it. No open-source tool computes this (`agents/trending.md` `T134`: six on-duty
+tokens at 0, negative control 0, positive control 484).
+
+**Specification, from Ofcom's on-demand guidance:** the share of European-works **titles** over the
+**total number of titles** on the service, **averaged over the calendar year**. So the output is a
+time-weighted average of a ratio over a mutating set — not a point-in-time count.
+
+**Wiring.**
+1. **Catalogue snapshot, daily.** Deploy [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms)
+   (AGPL-3.0, 5,209★) if the client needs a service-side catalogue model, or read the client's own
+   CMS. Snapshot `title_id`, `production_country`, `independent_producer`, `original_language`,
+   `available_from`, `available_to` — one row per title per day present.
+2. **Declare the contract in [frictionlessdata/frictionless-py](https://github.com/frictionlessdata/frictionless-py)**
+   (**MIT**, 1,097 B verified, 862★). Make `production_country` a required field with a closed
+   ISO-3166 vocabulary. **Fail the build when it is missing** — a null nationality is the single
+   failure mode that silently deflates the numerator.
+3. **Numerator rule, per jurisdiction, as data not code.** A `jurisdiction.yaml` holding: the floor
+   (30% EU baseline; two Member States higher), sub-quotas (**Portugal: 50% of the share must be
+   independent European works in Portuguese**), and the reporting route (**Netherlands:
+   self-report; Belgium FR/NL communities: annual report to the regulator**).
+4. **Average over the year**, not over the snapshot. Emit `share_by_day`, then the
+   calendar-year mean, then the distance to the floor in titles — *"you are 41 titles short"* is
+   actionable; *"you are at 28.6%"* is not.
+5. **Assert the floor.** 🔴 **Do NOT use `sodadata/soda-core`** — Elastic License 2.0 behind a
+   `NOASSERTION` badge (`repos/foundations.md`, pass 85), which forbids managed-service delivery.
+   Assert in `frictionless-py` or plain Apache-2.0/MIT test code you own.
+
+**Deliverable.** A dated, reproducible annual figure with the per-day series behind it. That is the
+`T99` shape: extraction + analysis + report, recurring and defensible before a regulator.
+
+## Pattern 250 — Steal the shape of the only good compliance repo on the plane (pass 85, 2026-12-09)
+
+**Problem.** Every KB pass recommends "typed records, dated legal status, a validator as the gate".
+Pass 85 finally found someone who built it:
+[Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-)
+(**MIT**, 1,066 B verified, 1★, created 2026-11-01). It implements **Article 7 (accessibility)**,
+**not** the quota — so take the architecture, not the content.
+
+**What to copy, file for file.**
+| Their file | Your equivalent | Why it earns its place |
+| --- | --- | --- |
+| `control/legal-status.yaml` with `checked_at`, `reading_version`, `later_consolidation` | `control/legal-status.yaml` for Art. 13 + the national decree | **Makes staleness visible.** With the Art. 33 review due 19 Dec 2026 and Canada reversing mid-year, an undated legal reading is a liability |
+| `control/requirement-register.yaml` with `clause`, `actor`, `evidence_required`, `national_dependency` per route | One route per obligation: 13(1) share, 13(1) prominence, 13(2) investment, national sub-quota | Separates *"the Directive says"* from *"your Member State says"* — the distinction every quota engagement actually turns on |
+| `records/record.schema.json` + `templates.yaml` | Typed catalogue-snapshot and calculation records | Schema validation is the cheap gate; `frictionless-py` (MIT) plays this role in Pattern 249 |
+| `validation/check_repository.py` (324 LOC, exits nonzero) | Your validator, including **counting** checks | Their checker validates counting explicitly — the quota *is* a count |
+| `validation/cases.yaml` — invalid records with expected rejection codes | Mutation tests on your own records | Proves the gate rejects, rather than asserting that it would |
+| `AGENTS.md` bounding agent authority | Same | The agent may compute and draft; **only a named human approves a regulatory filing** |
+
+🔴 **Copy their honesty too.** Their README says *"Adoption state: draft for competent human
+review"* and *"The example's people, country, obligations and observations are fictional"*. A quota
+package that does not say what it has **not** established is not sellable twice.
+
+## Pattern 251 — Reconcile against the regulator's own spine before the client is surprised by it (pass 85, 2026-12-09)
+
+**Problem.** The client's number and the published number will differ, and the client will be asked
+why. The **European Audiovisual Observatory** publishes **46%** European works of films and TV
+season titles on VOD (2024 data) and **32%** for **EU27** works at 1 June 2024 — **two definitions
+that must not be compared** — from **LUMIERE VOD** (68,000+ European films, 30,000+ European TV
+season titles, 1,200–1,300 catalogues, 31 countries, **"managed on a best-effort basis"**,
+**Excel, no API found**), whose 2025 catalogue charts are **sourced from JustWatch**.
+
+**Wiring.**
+1. Pull the Observatory **VOD Dashboard Excel** as the external reference. Treat it as a dated
+   artefact, not a feed — there is no API to depend on.
+2. Model the third-party view with [haijeploeg/excludarr](https://github.com/haijeploeg/excludarr)
+   (**MIT**, 1,075 B verified, 230★, pushed 2026-12-07) as the working reference for
+   catalogue-vs-provider diffing. ⚠️ Do **not** build on
+   [dawoudt/JustWatchAPI](https://github.com/dawoudt/JustWatchAPI) (**MIT**, 344★): **archived,
+   read-only since 2024-05-21** — the most-starred artefact on the plane is unmaintained.
+3. Produce a **three-column reconciliation**: client's own count, Observatory published share,
+   third-party catalogue view — each with its definition and its as-of date attached.
+4. Write the divergences down as divergences. **"Our 31.2% uses titles available ≥1 day in the
+   year; the Observatory's 32% is a single-day EU27 snapshot at 1 June"** is a defence. A single
+   number is not.
+
+## Pattern 252 — Pick the licence side before you pick the stack (pass 85, 2026-12-09)
+
+**Problem.** The software that already models the field the law counts is **123,692★ and entirely
+copyleft**; the permissive half is **5,041★** and models nothing. **24.5×.** Teams discover this
+after the architecture is chosen.
+
+**The decision, in one table.**
+| If the engagement is… | Then… | Because |
+| --- | --- | --- |
+| Operate a catalogue for the client, on their infrastructure | ✅ **Deploy** [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) (GPL-2.0, 60,315★) or [Radarr](https://github.com/Radarr/Radarr)/[Sonarr](https://github.com/Sonarr/Sonarr) (GPL-3.0) | Deployment and operation are not distribution. Copyleft is fine here |
+| Ship a modified platform as a client deliverable | 🔴 **Not from Tier 1** | GPL-2.0/3.0 forces release of the modifications |
+| Ship a networked service to the client's users | 🔴 **Never from [mediacms](https://github.com/mediacms-io/mediacms)** (AGPL-3.0) | **Network use triggers the source obligation** — the strictest option on the plane |
+| Ship the calculation and reporting layer as your own licensed product | ✅ **[frictionless-py](https://github.com/frictionlessdata/frictionless-py)** (MIT) + your own code | The only permissive path, and it is the part with margin |
+| Assert thresholds using a managed service | 🔴 **Not [soda-core](https://github.com/sodadata/soda-core)** | **Elastic License 2.0** (3,804 B, verified) behind a `NOASSERTION` badge: forbids providing the software to third parties as a managed service |
+
+🥇 **The sellable sentence:** *"We operate the catalogue on open copyleft infrastructure and we ship
+you the measurement, which is ours to license."*
+
+## Pattern 253 — The ten-minute licence audit, corrected for how media repos are actually built (pass 85, 2026-12-09)
+
+**Problem.** The fleet's licence metrology has been anchoring on **byte counts**, and pass 85
+measured why that fails hardest in media.
+
+**The two corrections, both measured this pass.**
+1. **Use `sha256ns`, not `md5raw`, to answer *"is this the same licence"*.**
+   `md5raw` = `md5sum` over raw bytes; **`sha256ns` = `tr -d '[:space:]' | sha256sum | cut -c1-12`**.
+   On `apache/superset`, the **first 201 lines** of `LICENSE.txt` give **1,581 words, 201 lines,
+   `sha256ns ddacef491153` — the fleet canonical exactly — at 10,850 B against the canonical
+   11,357 B.** Same text, **507 bytes (4.5%) apart, whitespace only.** ⇒ `sha256ns` survives
+   reformatting; `md5raw` and the byte count do not.
+2. **Slice to the licence proper first, and say where you sliced.** `superset`'s file carries
+   **+228 B / +15 lines appended** — a `SUBCOMPONENTS` block incorporating **SIL OFL-1.1** for the
+   Inter and Fira Code fonts — and **GitHub still badges it `Apache-2.0`, green**. **Media repos
+   vendor fonts, codecs, LUTs and player shells as a matter of course, so this is the normal case
+   in this industry, not the exception.**
+
+**The audit, per row of any table you are about to publish.**
+```bash
+# 1. existence, with a negative control in the same batch
+git ls-remote https://github.com/OWNER/REPO HEAD          # 1 ref = alive
+# 2. the licence file, with the HTTP code as the guard (a 404 body is NOT empty)
+curl -s -o L -w '%{http_code}\n' https://raw.githubusercontent.com/OWNER/REPO/main/LICENSE
+#    8 path variants x main|master: LICENSE LICENSE.md LICENSE.txt license.txt LICENCE COPYING COPYING.txt LICENSE-MIT
+# 3. both columns, named inline, on the SLICE that is the licence
+wc -c -w -l < L ; md5sum L | cut -c1-12 ; tr -d '[:space:]' < L | sha256sum | cut -c1-12
+```
+**Thresholds that hold after this pass:** a file titled "MIT License" under **~1,000 B** is
+mutilated (healthcare `T93`) — canonical MIT measured here across four owners is
+**1,066–1,097 B / 169–172 w / 21 l**, and **1,066 B (`Double-FW`) is a new floor, leaving only a
+66 B margin.** Allow **~5% slack** on any byte threshold, because whitespace reformatting alone
+moves a file that far.
+🔴 **And reconcile your census rows:** a batched `repo:` query returned **HTTP 200, `total_count` 9
+for 10 slugs sent, with no error** — the missing slug 422s only when isolated, and `git ls-remote`
+proves it alive. **Assert `len(items) == len(slugs_sent)` or you will publish a dropped row as an
+absence.**

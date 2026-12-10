@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -10213,3 +10213,210 @@ real: Mordor publishes "age verification" at USD 6.14 B and "age assurance platf
 same year — two supposedly distinct markets 0.5% apart, from the same firm.** ⇒ **Use the direction, never
 a point, and prefer the regulator's own numbers: four approved tools, seven Spanish levels, five Indian
 tiers.**
+
+## Pass 94 (2026-12-10) — the access-services plane (subtitling, closed captioning, audio description, spoken subtitles, accessibility reporting): **the hardness hierarchy is APAC > NORTH AMERICA > EMEA > LATAM, and this is the first plane in 94 passes where the region with the HARDEST duty has fined nobody while the region with the SOFTEST quotas is the only one that has collected money**
+
+> Scope note, because this plane borders one already done: **pass 66 covered sign language and the deaf
+> audience as an audience**. This pass covers **the quota and the quality score** — the two numbers a
+> regulator reads — across subtitling, captioning, audio description, spoken subtitles and the
+> accessibility report. Where the two planes touch, pass 66 is the audience view and this one is the
+> compliance arithmetic.
+
+### 1. The duty has split into two numbers, and open source supplies neither
+
+Every instrument on this plane now asks for **a fraction** (what share of the catalogue carries the
+service) and, newly, **a score** (whether it is good enough to count). The fraction is specified in
+statute; the score is specified by the regulator. Measured on GitHub the same day:
+
+| What the duty asks for | The token that would implement it | Repositories |
+|---|---|---|
+| The fraction, subtitling | `"subtitling quota"` | **0** |
+| The fraction, audio description | `"audio description quota"` | **0** |
+| The score, caption accuracy | `"caption accuracy" measurement` | **0** |
+| The score, by the industry's own metric | `"NER model" caption accuracy` | **0** |
+| The score, by the ASR community's metric | `"word error rate" subtitle` | **0** |
+| Anything calling itself compliance on this plane | `"captioning compliance"` | **1** |
+
+⇒ ***The artefact is over-supplied and the arithmetic is absent.*** `subtitle editor` returns **783**
+repositories led by an **MIT, 15,273★** tool pushed on the day of this pass; `"live captioning"` returns
+**979**. **Negative controls returned 0 twice** (`"zzqxwvtrk-nonexistent"`, `"qwzzkv-bogus-token-94"`).
+
+### 2. APAC is hardest, and it is hardest for two unrelated reasons in two countries
+
+**Korea sets the highest percentage on Earth and monitors it in real time.** The Broadcast Media
+Communications Commission has **designated 25 corporations covering 89 broadcasters for 2027–2028** as
+obliged providers of accessible programming, under a **notice revised and in force since July 2026**,
+having changed the designation method away from the previous sales/airtime/unit-cost formula, and states
+it will **check compliance through real-time monitoring**. The quota levels in circulation — **general
+programming 100 % closed caption / 10 % audio description / 5 % sign language**, satellite **70 / 7 / 4**,
+IPTV and programme providers **70 / 5 / 3** — come from a **2024** industry matrix. ⚠️ **`G94-1`: those
+percentages are SECONDARY and two years old; the Broadcasting Act text could not be read from this
+session.** The sign-language quota dates from **2011**, and the **KCC and the Korea Audience Media
+Foundation issued Korea's first practical sign-language interpretation guidelines in August 2026**.
+
+**India created the only REPORTING duty on the plane.** The Ministry of Information and Broadcasting's
+accessibility guidelines for OTT publishers are dated **6 February 2026**. Platforms must carry **at least
+one feature for hearing impairment and one for visual impairment** — closed captions, open captions,
+**Indian Sign Language** interpretation, or audio description. **Within 36 months all newly published
+content must carry them**, after which publishers must file an **"Accessibility Conformance Report"**
+followed by **quarterly progress reports**, with a **monitoring committee** constituted. **Live and
+deferred-live content, audio-only content and short-form content including advertisements are exempt.**
+
+🔵 **This is the single most actionable pairing on the plane:** India made a **machine-readable conformance
+report** a regulatory artefact, and the **US General Services Administration already built and published
+the format** — `GSA/openacr`, **129★**, **US-Government public domain plus a worldwide CC0 1.0 waiver**.
+⇒ **A duty invented in APAC in February 2026 has its schema sitting in the North American public domain,
+and the two have never been connected.** See `compose/patterns.md` **P301**.
+
+**Australia is the region's floor and shows where the plane's oldest instrument sits.** Captioning is a
+**licence condition under the Broadcasting Services Act 1992**; free-to-air and subscription licensees
+**report compliance within 90 days of the end of the financial year** and the ACMA **publishes** those
+reports; form **CAP05** collects the captioned share of the primary channel **06:00–24:00**,
+technical-failure hours, exemptions and the reasons for any shortfall. The most recent cycle's reports were
+**received by 29 September 2025** with assessment due **28 March 2026**. **Audio description is not
+quota-regulated**: it exists on **ABC and SBS** as a service, not as an obligation. ⚠️ **`G94-2`: no 2026
+ACMA audio-description requirement was located, and `www.acma.gov.au` is unreachable from this session.**
+
+### 3. North America holds the hardest single technical requirement on Earth — and it is Canadian
+
+**The CRTC's `BRP 2026-98` is the most demanding number on this plane.** Online undertakings must make
+closed captioning available on **all new original content, live and pre-recorded, within one year — by
+25 May 2027** — and then caption **80 % of their programme catalogues within 4 years and 100 % within
+5 years**. For new pre-recorded originals the standard is **100 % accuracy for dialogue, speaker
+identification and non-speech elements**. **Live and third-party programming has no fixed accuracy rate
+yet**; quality will be followed through reporting and complaints, and a **later proceeding** will decide
+whether access and customisation features are mandated. Separately, **`BRP 2025-344`** requires **described
+video on all new scripted pre-recorded original programmes** for online and on-demand services, with
+**implementation strategies due 17 September 2026**, while incumbent broadcasters already carrying a
+described-video obligation must provide it **19:00–23:00 from 1 September 2026**.
+
+**The United States has the quality standard and the narrowest scope.** **47 CFR § 79.1** states the
+four-part standard — **accurate, synchronous, complete, appropriately placed** — and caption **display
+settings had to be readily accessible on covered devices and MVPDs by 17 August 2026**. Audio description
+runs on a market ladder: **DMAs 111–120 from 1 January 2026**, **121–130 from 1 January 2027**, ten more
+each year, at **87.5 hours per calendar quarter** per covered network of which **50 hours must be prime
+time or children's programming**, with **live and near-live programming exempt**. 🔴 **And there is no
+streaming duty at all: the Communications, Video, and Technology Accessibility Act of 2026 (`S.4322`,
+119th Congress) would extend captioning and audio description to all online video, and it is a BILL.**
+⚠️ **`G94-3`: sources disagree on which networks the 87.5-hour quota binds (top-4 broadcast + top-5 cable
+versus all covered networks) and a Cornell note records § 79.1(i)(4) and (m)(6) as "delayed indefinitely"
+without saying what they cover.**
+
+⇒ **The region therefore contains both the hardest obligation on the plane and the largest unregulated
+streaming market on the plane, separated by a border.** A product sold for Canada is a compliance product;
+the same product sold in the US is a quality product with no statute behind it.
+
+### 4. EMEA has the lowest quotas, no finished code for streaming — and the only money anyone has paid
+
+**Spain is the enforcement event of this plane.** The **CNMC fined Movistar Plus+ €209,250** over
+accessibility on **M+ LaLiga TV**, reported as having carried subtitles for **one month in eighteen**, with
+the sanction **confirmed by the Sala de Supervisión Regulatoria on 20 July 2026**. In its **13 May 2026**
+report on 2025 the CNMC recorded **more than 27,000 hours audio-described and more than 22,000 hours with
+sign language** — above the legal minimums — with **free-to-air meeting its subtitling, audio-description
+and sign-language targets**, **pay services advancing unevenly**, and **subtitling above 30 % of catalogue
+in most cases**. ⚠️ **`G94-4`: the attribution of "30 % of pay-channel programming subtitled plus at least
+5 hours a week of audio description" to LGCA art. 103.1 comes from a SINGLE PRESS SOURCE; the BOE
+consolidated text could not be read from this session.**
+
+**The EAA regulates the pipe, not the proportion.** Directive **2019/882** has applied since **28 June
+2025** and requires that access services — SDH, audio description, **spoken subtitles** — be **fully
+transmitted with adequate quality, synchronised with sound and video, and under the user's control**. 🔴
+**It sets no quota.** Quotas live in national transpositions of the AVMSD, which is why this region's
+numbers differ per Member State and why the **European Federation of Hard of Hearing People published a
+report in November 2026 calling for binding, progressive subtitling targets across all audiovisual media
+services ahead of the AVMSD revision**, following a **joint call in May 2026**. ⚠️ **Advocacy, not a
+Commission proposal.**
+
+**The UK's streaming code is written and unpublished.** Ofcom's **Tier 1 Accessibility Code** under the
+Media Act was consulted on **14 May 2026**, closed **7 August 2026 at 17:00**, and was still **pending
+statement** as of late September with a stated target of **Q3 2026/27 — October to December 2026**. Draft
+levels: **80 % subtitling / 10 % audio description / 5 % signing four years after the quotas start**, with
+**first-anniversary interim quotas of 20 % / 2.5 % / 1–1.5 % signing**, and — the sentence that matters
+most for software — **"poor quality access features will not count towards quotas."** On broadcast,
+**83 channels are required to provide access services in 2026**, against ten-year statutory targets of
+**80 % subtitling, 10 % audio description and 5 % signing**, rising to **90 % subtitling for Channel 3
+services and Channel 4**; **BBC iPlayer remains under the Broadcasting Code with its own 90 % subtitling
+target**. ⚠️ **`G94-5`: sources differ on the Year-1 signing interim (1 % vs 1.5 %) and on whether the
+500,000-UK-user scope test is in the code or the Act. Do not quote the interim to a client as a single
+number.**
+
+🔴 **The inversion, and it is the plane's sharpest regional fact: EMEA sets the LOWEST percentages
+(30 % pay-TV subtitling in Spain against Korea's 100 % and Canada's eventual 100 %) and is the ONLY region
+that has actually taken money off a broadcaster for failing them.** ⇒ **A quota is worth what its
+enforcement is worth, and a pitch built on the size of the percentage is pointed at the wrong region.**
+
+### 5. LATAM has the oldest law on the plane and no located percentages
+
+**Argentina legislated this in 2009** — Ley **26.522** requires closed captions, sign language and audio
+description on open broadcast television and on informative, educational, cultural and
+general-interest national programming, and comparative work describes the aim as **full coverage of
+programming**. **Colombia** is older still: **Ley 335 de 1996** requires subtitles, and **CRC Resolución
+7276 de 2023** requires sign-language interpreters, closed captions and subtitles in **news programming on
+national open channels**. **Mexico**: a Library-of-Congress-of-Chile review found the implementing
+regulation **had not been issued**, and the live 2026 instrument is a **bill** — the *Ley de Comunicación
+Accesible* presented in **October 2026**, obliging the executive, legislative and judicial branches, 60
+municipalities and autonomous bodies to provide **real-time accessible tools** — which is **public-sector
+communication, not a broadcast quota**. **Brazil** attaches the duty to **public money**: ANCINE's
+**IN 116/2014** requires descriptive subtitling, audio description and a **Libras window** on audiovisual
+projects financed with the public funds it administers, restated in **Notícia Regulatória 5-E/2026**;
+**IN 128/2016** and **IN 165/2022** (which replaced IN 126/2018) govern assistive technology in cinemas
+under the **LBI, Lei 13.146/2015**; and a **public consultation on games is open until 18 December 2026**.
+
+⚠️ **`G94-6`: no current national percentage for Mexico, Argentina or Colombia was located, and ENACOM,
+CRC and the Mexican regulator are all unreachable from this session. Recorded as UNMEASURED, not as
+absence.** 🔵 **And the regional code layer is as thin as the law is old: `"janela de libras"` — Brazil's
+own statutory term — returns **6 repositories, all at 0 stars**, one of which is a site generated by a
+no-code tool; `"legendagem descritiva"` returns **1**.**
+
+### 6. The vocabulary law comes out differently again, and this time the clean token is the FORMAT
+
+| Token | Repos | What the number actually measures |
+|---|---|---|
+| `"described video"` | **36** | 🔴 **ZERO on-plane.** This is the **CRTC's statutory term** and GitHub reads it as the gerund "describing videos": the hits are video-captioning ML papers, an AI video editor at 324★, an ATProto game-data standard |
+| `"audio description"` | **431** | Mixed; a large share is **blind-accessibility mods for video games**, not media delivery |
+| `"IMSC"` | **541** | **~4 of the top 10 on-plane.** The rest: `i-MSCP` server control panel (221★), `imscript` image processing (122★), `imscore` reward functions (121★), **`openIMSCoreAndServices` — IMS telephony core** (24★), a clustering paper, a screen-annotation tool |
+| `"TTML"` | **531** | On-plane but **ranked wrong**: the top hit is a **lyrics visualiser at 2,277★**, and 3 of the top 7 are **Apple-Music-style word-synced lyric tools** (`amll-ttml-db` CC0 522★, `amll-ttml-tool` GPL-3.0 420★) |
+| `"WebVTT"` | **964** | **The cleanest token on the plane** — the top 12 are subtitle libraries and converters almost without exception |
+| `"Hörfilm"` (Germany) | **0** | Germany's own word for audio-described film: **exact zero** |
+| `"subtitulado para sordos"` (Spain) | **0** | **Exact zero**, in the one country that has fined a broadcaster over this |
+| `"audiodescription" French` | **0** | **Exact zero** |
+| `"Untertitel" Barrierefreiheit` | **1** | One repository |
+
+⇒ 📌 **A new contamination class, and it is the complement of pass 93's.** Pass 93 found tokens that denote
+*nothing* (`class_ind` a loop variable, `mpaa_rating` a tutorial column). **`described video` denotes
+something precise in Canadian regulation and something entirely different in English grammar — it is a
+VERB PHRASE collision, and no qualifier rescues it because the ML literature's phrasing is identical.**
+🔵 **And the surviving rule from `healthcare` `T97` holds once more, with a twist: the clean token here is
+neither the concept nor the national system but the FILE FORMAT — `WebVTT` is the cleanest token on the
+plane because a format name has no civilian meaning.** 🔴 **Four of the nine tokens above are ≤4
+characters or a national word, and three of those return 0: without running them, this plane reads as
+"regulated in EMEA, quiet in code", which is the exact opposite of the truth.**
+
+### 7. Engine copyleft, glue permissive — and this plane is the FIRST EXCEPTION in six passes
+
+Five consecutive passes recorded the same shape: the engine that actually runs is copyleft, the glue is
+permissive. **This plane breaks it.** The turnkey authoring tool is **MIT and 15,273★**; the format
+libraries are **MIT, BSD-2 and Apache-2.0**; the conformance-report schema is **public domain**. The
+copyleft on this plane sits in the *desktop alternatives* — `gaupol` GPL-3.0 (279★), `LiveCaptions`
+GPL-3.0 (1,817★), `TeroSubtitler` MPL-2.0 (476★) — and in the **only extended-audio-description
+generator**, `open-vtt`, which is **AGPL-3.0**. ⇒ **The one capability a closed deliverable cannot borrow
+here is extended AD, and that is precisely the capability that distinguishes a premium service.**
+
+### 8. The agent layer exists, and that is the news
+
+For the first time since pass 88 the agentic tier on a regulated plane is **not zero**: **5 / 10 / 12**
+repositories for `"automatic audio description"`, `"AI audio description"` and `"audio description
+generation"`, almost all MIT or Apache-2.0, with **`microsoft/ai-audio-descriptions` at 57★** and
+**`Jyxarthur/shot-by-shot` at 28★ carrying an ICCV 2025 paper**. ⚠️ **But the ceiling is 57 stars against
+15,273 for the editor and 2,485 for the top live-captioning project** — the generator tier is **two orders
+of magnitude smaller than the tier it would feed**, and six of the repositories listed in `agents/top.md`
+are hackathon, dissertation or single-author projects. 🔵 **The correct reading is not "solved" and not
+"empty": it is PRE-COMMERCIAL. The models can write a description; nothing yet proves one is good enough
+to count, which is the same missing meter as in section 1.**
+
+### 9. The category has no market figure, and the one hard number is a fine
+
+No market estimate for access-services compliance was located. The only hard financial figures on the
+plane are **€209,250** (Spain's CNMC against Movistar Plus+) and the hour-denominated US quota
+(**87.5 hours per quarter**, **50 of them prime or children's**). ⇒ **Price the recurring deliverable
+against the fine and the hours, not against a market forecast.** Detail in `intel/market.md`.

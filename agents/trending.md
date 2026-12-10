@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 📈 Trending Media AI Agents — append-only log
@@ -9,6 +9,92 @@ updated: 2026-12-09
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+
+## 2026-12-10 — pass 94: the access-services plane (subtitling, captioning, audio description, spoken subtitles) — **the first plane in 94 passes where the AGENT TIER IS NOT ZERO and the measured zero has moved to the MEASUREMENT: four regulators now say a bad subtitle does not count, and nothing in open source can score one**
+
+**What is new on this plane this week, and for once it is code as well as law.** The agentic tier that was
+an exact zero on the last four planes is **live, permissive and current here**: `"automatic audio
+description"` = **5** repositories, `"AI audio description"` = **10**, `"audio description generation"` =
+**12**, with **`microsoft/ai-audio-descriptions` at 57★** (pushed 2026-09-07),
+**`Jyxarthur/shot-by-shot` at 28★ carrying ICCV 2025 paper code under Apache-2.0** (2026-05-16), and
+**`audioses/omni-describer` pushed on the day of this pass**. ⚠️ **And the ceiling of that whole tier is
+57 stars, against 15,273 for `SubtitleEdit/subtitleedit` — MIT, also pushed on the day of this pass — and
+2,485 for the top live-captioning project. The generator tier is two orders of magnitude smaller than the
+tier it feeds, and most of it is hackathon, dissertation or single-author work. Pre-commercial, not solved
+and not empty.**
+
+**The obligation, and it changed shape in 2026 in a way that is specifically a software problem.** Every
+instrument on this plane used to ask one question — *what fraction of the catalogue carries the service?*
+Four regulators now ask a second: *is it good enough to count?*
+
+- **UK.** Ofcom's **Tier 1 Accessibility Code** was consulted on **14 May 2026**, closed **7 August 2026
+  at 17:00**, and was still **pending statement** with a target of **October–December 2026**. Draft levels:
+  **80 % subtitling / 10 % audio description / 5 % signing at year four**, interim **20 % / 2.5 % /
+  1–1.5 %** at the first anniversary — and the operative sentence for anyone building here, **"poor quality
+  access features will not count towards quotas."** On broadcast, **83 channels** are listed as required to
+  provide access services in 2026 against ten-year targets of **80 / 10 / 5**, rising to **90 % subtitling
+  for Channel 3 services and Channel 4**.
+- **Canada.** `BRP 2026-98` requires captioning on **all new original content by 25 May 2027**, catalogues
+  at **80 % within four years and 100 % within five**, and — the hardest technical sentence on the plane —
+  **100 % accuracy for dialogue, speaker identification and non-speech elements** on new pre-recorded
+  originals, with **no fixed rate yet for live or third-party** programming. `BRP 2025-344` adds **described
+  video on all new scripted pre-recorded originals**, with **implementation strategies due 17 September
+  2026** and **described video 19:00–23:00 from 1 September 2026** for incumbents already carrying the duty.
+- **Korea.** The Broadcast Media Communications Commission has **designated 25 corporations covering 89
+  broadcasters for 2027–2028** under a notice **revised and in force since July 2026**, and says it will
+  **check compliance through real-time monitoring**. Circulating quota levels — **100 % captioning / 10 %
+  AD / 5 % signing** for general programming — are from a **2024** industry matrix, not from the Act.
+- **India.** MIB guidelines dated **6 February 2026**: at least one hearing feature and one visual feature
+  per title, **all newly published content within 36 months**, then an **Accessibility Conformance Report**
+  and **quarterly progress reports** to a monitoring committee, with **live, audio-only and short-form
+  content including advertisements exempt**. 🥇 **The only reporting duty on the plane, and the only one
+  whose artefact is a document rather than a track.**
+- **United States.** **47 CFR § 79.1** supplies the adjectives — *accurate, synchronous, complete,
+  appropriately placed* — plus **87.5 hours of audio description per calendar quarter** (**50 of them prime
+  or children's**) on a market ladder that reached **DMAs 111–120 on 1 January 2026** and reaches
+  **121–130 on 1 January 2027**, and a **17 August 2026** deadline for caption display settings to be
+  readily accessible. 🔴 **For streaming there is nothing: the Communications, Video, and Technology
+  Accessibility Act of 2026 is `S.4322` and it is a bill.**
+- **EU.** The **European Accessibility Act (2019/882)** has applied since **28 June 2025** and regulates
+  **the pipe, not the proportion**: access services must be **fully transmitted with adequate quality,
+  synchronised with sound and video, and under the user's control**. **No quota.** The **EFHOH** published
+  a report in **November 2026** calling for **binding, progressive subtitling targets** ahead of the AVMSD
+  revision, after a **joint call in May 2026** — advocacy, not a proposal.
+
+🔴 **AND THE ONLY MONEY ANYONE HAS PAID ON THIS PLANE WAS PAID IN THE REGION WITH THE LOWEST QUOTAS.**
+Spain's **CNMC fined Movistar Plus+ €209,250** over accessibility on **M+ LaLiga TV** — reported as having
+carried subtitles for **one month in eighteen** — with the sanction **confirmed by the Sala de Supervisión
+Regulatoria on 20 July 2026**. In the same region's **13 May 2026** report the CNMC recorded **more than
+27,000 hours audio-described and more than 22,000 hours with sign language** in 2025, **above the legal
+minimums**, with free-to-air compliant, **pay services uneven**, and **subtitling above 30 % of catalogue
+in most cases**. ⇒ **Korea writes 100 % and monitors in real time; Canada writes 100 % accuracy; Spain
+writes 30 % and collects. A pitch built on the size of the percentage is aimed at the wrong region.**
+
+**The product census, and it is the sharpest thing in this entry.**
+
+| What a regulator reads | Token | Repositories | On-plane |
+|---|---|---|---|
+| The fraction, subtitling | `"subtitling quota"` | **0** | — |
+| The fraction, audio description | `"audio description quota"` | **0** | — |
+| The quality score | `"caption accuracy" measurement` | **0** | — |
+| The quality score, industry metric | `"NER model" caption accuracy` | **0** | — |
+| The quality score, ASR metric | `"word error rate" subtitle` | **0** | — |
+| Anything self-described as compliance | `"captioning compliance"` | **1** | **1** |
+| The artefact instead | `subtitle editor` | **783** | led by **MIT, 15,273★, pushed today** |
+| The artefact instead | `"live captioning"` | **979** | led by **smart glasses**, not broadcast |
+
+⇒ ***The one compliance repository on Earth for this plane, `aarav1656/cuepass` (MIT, 0★, pushed
+2026-09-23), measures a BUYER's style guide and not a regulator's quota — and its README reports that
+Netflix publishes two different adult reading-speed limits, 20 cps and 17 cps, on two current partner
+pages. 🔴 REPO-REPORTED AND UNVERIFIED BY ME: that host is blocked in this session.*** **The regional
+asymmetry that follows is total: five jurisdictions compute an access-services fraction every quarter, and
+the open-source supply of that arithmetic is zero in all five.**
+
+🔵 **Regional vocabulary, measured, because it decides whether anyone can even find this work:**
+`"Hörfilm"` (Germany) **0**, `"subtitulado para sordos"` (Spain) **0**, `"audiodescription" French` **0**,
+`"Untertitel" Barrierefreiheit` **1**, `"janela de libras"` (Brazil, statutory) **6 and all at 0 stars**,
+`"legendagem descritiva"` **1**. 🔴 **And `"described video"` — the CRTC's own statutory term — returns
+36 repositories of which ZERO are on-plane, because English reads it as "describing videos".**
 ## 2026-12-09 — pass 93: the content-classification, age-rating & descriptor plane — **the first plane in 93 passes where the REGULATOR ACCREDITS THE SOFTWARE: four approved tools exist on Earth, all proprietary, two owned by the obligees themselves, and the agentic layer is a measured ZERO**
 
 **What is new on this plane this week, and it is an accreditation rather than a release.** The movement is

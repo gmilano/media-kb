@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -4844,3 +4844,52 @@ platforms deployed as a service the client operates — not linked into a propri
 tool or a state system**, the catalogue lives in a **GPL platform with a two-integer rating model**, and
 the gap between them — a typed per-territory taxonomy with descriptors, provenance and a provisional/final
 state — is **net-new, unaccredited, and nobody's property**. That is `compose/patterns.md` **P293–P298**.
+
+## Pass 94 (2026-12-10) — platforms for the access-services plane: **the duty lands on the PLAYER, every player that matters is open source, and four of the five biggest wear a licence badge that is simply wrong**
+
+**Why this tier is different from every other plane in this file.** On the classification, redress,
+remuneration and age-assurance planes, the duty landed on a *platform* and the open platforms were
+copyleft. Here the European Accessibility Act's operative words — access services must be **"fully
+transmitted with adequate quality for accurate display, synchronised with sound and video"**, and **"users
+must be able to control them"** — describe **playback**, not cataloguing. ⇒ **The system under the duty is
+the player, and the player tier is overwhelmingly permissive once the badges are read rather than trusted.**
+
+### The tier the EAA actually regulates
+
+| Platform | Region of duty it serves | License (as READ this pass) | Stars | Last push | Why it is the system under the duty |
+|---|---|---|---|---|---|
+| [videojs/video.js](https://github.com/videojs/video.js) | Global | **Apache-2.0** (short-form notice, 870 B; badge says `NOASSERTION`) | 40,304 | 2026-12-10 | The most-deployed open web player; its text-track and caption-settings UI *is* the "user must be able to control them" requirement |
+| [video-dev/hls.js](https://github.com/video-dev/hls.js) | Global | **Apache-2.0** (short-form notice, 1,338 B; badge says `NOASSERTION`) | 17,088 | 2026-12-10 | HLS playback including segmented WebVTT — where "synchronised with sound and video" is won or lost |
+| [shaka-project/shaka-player](https://github.com/shaka-project/shaka-player) | Global | **Apache-2.0** (badge correct) | 8,295 | 2026-12-09 | The reference DASH/HLS player with **native IMSC/TTML rendering** — the only one in this table that renders the broadcast subtitle standard itself |
+| [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) | Global | **BSD-3-Clause** in the DASH-IF's own wording (1,785 B; badge `NOASSERTION`; ⚠️ default branch **`development`**) | 5,557 | 2026-12-09 | The DASH reference player, and the one a European broadcaster's engineers will already be running |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | Global | **GPL-2.0** 🔴 copyleft | 60,344 | 2026-12-09 | The catalogue side: the most-starred self-hostable media system, and the place a quota would have to be *computed* |
+| [xbmc/xbmc](https://github.com/xbmc/xbmc) (Kodi) | Global | **GPL-2.0** 🔴 copyleft | 21,605 | 2026-12-10 | The living-room client, including subtitle add-on ecosystems |
+
+🔵 **The composition this tier dictates, in one line:** a closed deliverable can sit **inside** the
+permissive player tier (Apache-2.0, BSD-3) and must sit **beside** the copyleft catalogue tier (GPL-2.0).
+That is the opposite of the arrangement every other regulated plane in this file forced.
+
+### The authoring and conformance tier — real running systems to start from
+
+| System | Region | License | Stars | What it is, and what it is missing |
+|---|---|---|---|---|
+| [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | Global | **MIT** | 15,273 | The access-services equivalent of Odoo on this plane: a turnkey, permissive, actively-developed authoring system. ⚠️ **It authors files; it does not measure a catalogue** |
+| [TypesettingTools/Aegisub](https://github.com/TypesettingTools/Aegisub) | Global | **BSD-3 + MIT + BSDL + MPL-1.1 in ONE file** | 2,086 | Professional timing and typesetting. 🔴 **Cannot be vendored wholesale — MPL-1.1 rides along in `universalchardet/`** |
+| [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | Global | **MPL-2.0** | 476 | Cross-platform editor; file-level copyleft, so usable **alongside** closed code |
+| [GSA/openacr](https://github.com/GSA/openacr) + [openacr-editor](https://github.com/GSA/openacr-editor) | **North America (built) → APAC (now required)** | **US-Government public domain + CC0 1.0** | 129 + 27 | 🥇 **A machine-readable Accessibility Conformance Report and an editor for it.** India's MIB made an ACR a mandatory filing in **February 2026**; this is the only open schema for one, and it is in the worldwide public domain |
+| [Mentra-Community/MentraOS](https://github.com/Mentra-Community/MentraOS) | Global | **Apache-2.0** | 2,485 | Smart-glasses OS with live captions — the most-starred permissive live-captioning system, and **not a broadcast product**: it is where the star count on this plane misleads |
+| [abb128/LiveCaptions](https://github.com/abb128/LiveCaptions) | Global | **GPL-3.0** 🔴 | 1,817 | Desktop live captioning. ⚠️ **Last push 2025-02-27 — the only large fossil in this tier** |
+
+### What does NOT exist in this tier, stated as an absence with its probe
+
+🔴 **There is no platform anywhere that computes an access-services quota over a catalogue.** Probes:
+`"subtitling quota"` **0**, `"audio description quota"` **0**, `"access services" subtitling` **1** (and
+that one is an API-profile stub, not a system), `"captioning compliance"` **1** (`aarav1656/cuepass`, MIT,
+0★, which measures a *buyer's* style guide and not a regulator's quota). ⇒ **Every obligated broadcaster
+and streamer in five jurisdictions computes this number today, and not one of them does it with open
+source. That absence is the product, and it is the subject of `compose/patterns.md` P299.**
+
+🟢 **The honest substitute to propose this quarter**, in the shape this file has used since pass 92: **a
+permissive player (Apache-2.0 / BSD-3) + a permissive authoring tool (MIT) + the public-domain ACR schema
++ a quota-and-quality meter written net-new.** Three of the four exist and are free; the fourth is the
+engagement.

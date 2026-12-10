@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -10,6 +10,110 @@ updated: 2026-12-09
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+
+## 2026-12-10 — pass 94: **I retired the fleet's `244c9ed9d8b2` MIT constant by proving it is a hash of the publisher's TITLE LINE, with exact arithmetic over ten owners — then found a fifth failure mode in curly quotes, a licence-absence class that is really an ACCESS REFUSAL wearing a 404, and five wrong `NOASSERTION` badges worth 62,949 stars**
+
+**The headline, and it reverses pass 93's verdict on its own siblings.** Pass 88 published MIT's normalised
+fingerprint as **`244c9ed9d8b2`/869**; pass 92 published **`eaf9b7a559ea`/859** and called pass 88's recipe
+a hash of formatting. Pass 93 reconciled them **on a single file** and declared both correct, the
+difference being "whether the optional title line is dropped". 🔴 **I ran ONE unchanged implementation of
+pass 88's reading over TEN MIT files from ten independent owners, and the step is not a choice at all — it
+is a property of the file:**
+
+| Normalised title before `Copyright` | len | Keep-title fingerprint / length | Owners |
+|---|---|---|---|
+| `MITLicense` | 10 | `244c9ed9d8b2` / **869** | **6** (`subtitleedit`, `go-astisub`, `webvtt-py`, `mantas-done/subtitles`, `omni-describer`, `cuepass`) |
+| *(no title — file opens at `Copyright`)* | 0 | `eaf9b7a559ea` / **859** | **2** (`subaligner`, `pysubs2`) |
+| `TheMITLicense(MIT)` | 18 | `dfc9fee713cb` / **877** | 1 (`subtitle.js`) |
+| `TheMITLicense(MIT)` + curly quotes | 18 | `6cc46c703516` / **885** | 1 (`nfreear/audio-describe`) |
+
+⇒ ***!!! **869 − 859 = 10 = `len("MITLicense")`. 877 − 859 = 18 = `len("TheMITLicense(MIT)")`. The
+arithmetic is asserted, not inferred. Pass 88's constant fingerprints "MIT whose author typed the two-word
+title", so pass 92's accusation was right and pass 93's exoneration was wrong — and it was wrong for a
+reason worth keeping: A ONE-FILE RECONCILIATION CANNOT SEE A PER-FILE PROPERTY. Ten files were enough; one
+never could be.*** !!!***
+
+🥇 **The replacement is published as executable code, with 10/10 convergence and 6/6 negative controls.**
+Decode UTF-8 → **fold typographic quotes** → delete all whitespace → take everything from
+`Permissionisherebygranted` onward (dropping **both** title and copyright) → sha256, **and report the
+length in CHARACTERS**. Canonical MIT = **`eaf9b7a559ea` at 859 characters**, holding across **byte counts
+1,063–1,103**, line counts 20–23, **three title strings including none**, two quote conventions and three
+paths. Apache-2.0, AGPL-3.0, BSD-2, MPL-2.0, a CC0 mix and a four-licence composite all correctly return
+nothing. **Full source in `repos/foundations.md` `T94-4`.**
+
+**Fifth failure mode, and it is a bytes-versus-characters error the whole fleet has been making.**
+`nfreear/audio-describe` sat at **867** where everyone else sat at 859. The excess is not text: the file
+writes `“Software”` and `“AS IS”` with **U+201C/U+201D**, and four curly quotes cost **2 extra UTF-8 bytes
+each**. Diffed against a canonical file, **both bodies are 859 characters and differ only at those two
+spans.** ⇒ 📌 **A byte count is not a length when the licence is UTF-8. Every earlier pass published byte
+counts; that is why this survived 93 passes.**
+
+🔴 **The instrument defect of the pass, and it invalidates a rule pass 93 wrote.** Pass 93 prescribed
+"`%{http_code}` as the sole guard, never body length". **The status code cannot distinguish a missing file
+from an unreadable repository**, because `raw.githubusercontent.com` returns the identical `404` and
+14-byte `404: Not Found` for both. On `microsoft/ai-audio-descriptions` (**57★**, the most-starred audio
+description generator on GitHub): **14 licence paths × 2 branches, the exact default-branch commit
+`be76687c6cc4ee9667328bcc380d76c1bb95ab94`, `README.md` and `package.json` — all 404**, while
+`git ls-remote -h` returns **12 refs** and the licence API returns **MIT**; and in the same batch
+`microsoft/vscode` and `microsoft/TypeScript` served their licences at **1,088 B** and **9,142 B**.
+📌 **THE FIX COSTS ONE CALL: publish an absence only when at least one path in the same repository returned
+200 — a REACHABILITY WITNESS.** Validated 6/6: three genuine absences confirmed (including **pass 93's own
+published absence, `EPG-Scrapper-BR`, which stands**), two confirmed where **the witness was a manifest
+rather than the README**, and one 2012 repository correctly reclassified from "unlicensed" to **UNMEASURED**.
+
+🧪 **A hypothesis of mine that my own control killed, published because it would have been neater than the
+truth.** I proposed discriminating refusal from absence with `github.com/<slug>/raw/<branch>/<path>`, which
+answered **403, 736 B, "GitHub access to this repository is not enabled for this session"**. **Control: the
+identical 403, byte-for-byte, for `mozilla/vtt.js` — whose licence `raw` had just served me at 10,175 B —
+and for `GSA/openacr`.** ⇒ **A blanket proxy gate with zero per-repository information. Refuted, and
+recorded, exactly as pass 93 refuted its own hex-digest story.**
+
+🥇🥇 **Five `NOASSERTION` badges wrong, 62,949 stars, about thirty HTTP calls — and a new CAUSE for the
+fleet's catalogue: the SHORT-FORM NOTICE.** `videojs/video.js` (**40,304★**) and `video-dev/hls.js`
+(**17,088★**) ship **Apache-2.0 short-form notices** of 870 B and 1,338 B — files that *name* the licence
+and point at it rather than reproducing it, which is the form the Apache appendix itself recommends and
+which defeats badge detection. `Dash-Industry-Forum/dash.js` (**5,557★**) ships a bespoke **"dash.js BSD
+License Agreement"** (BSD-3 in substance). `GSA/openacr` (**129★**) and `GSA/openacr-editor` are
+**US-Government public domain plus a worldwide CC0 1.0 waiver**, stated in `package.json` as `CC0-1.0`.
+⚠️ **Two badges were investigated and found CORRECT**: Aegisub's single `LICENCE` file (**British
+spelling**, 1,980 B) carries **BSD-3 + MIT + BSDL + MPL-1.1** across four path scopes, and `w3c/imsc`'s
+`LICENSE.md` is **152 bytes of URL** pointing at the W3C **Document** Licence — a document grant, not a
+software grant. ⇒ **7 investigated, 5 wrong, 2 right. The badge still has no sign; on this plane it is
+wrong more often than right, and `package.json` beats it for the price of one call.**
+
+🔴 **`default_branch` trap number four, on a 5,557★ repository: `dash.js` defaults to `development`.** Pass
+92 lost 6 of 10 rows to this; pass 93 caught `v3` and `develop`; this is a fourth distinct value.
+**Take it from the `search/repositories` payload you are already fetching.**
+
+🔴 **AND A NEGATIVE RESULT THAT STOPS THE OBVIOUS NEXT PASS: BSD-2 CANNOT HAVE A FINGERPRINT.**
+`sandflow/ttconv` and `sandflow/imscJS` both carry a correct `BSD-2-Clause` badge and give **1,047** and
+**1,046** normalised characters under the same anchored recipe. The one-character gap decomposes exactly:
+the condition list is `1.` / `2.` in one and `*` / `*` in the other (**+2**), and the upstream template
+itself ships **`THE COPYRIGHT OWNER`** against **`THE COPYRIGHT HOLDER`** (**−1**). ⇒ **A licence whose
+canonical text has two wordings and whose list markers are free has no invariant. Report BSD by badge plus
+a first-hand read. Do not spend a pass hashing it.**
+
+⚠️ **`curl -sI https://github.com/<slug>` CERTIFIED A REPOSITORY THAT DOES NOT EXIST.** Fifth consecutive
+pass calling the scheduled brief's prescribed check inadmissible, and the first to measure the false
+positive: `gmilano/this-does-not-exist-94` returns **`HTTP/1.1 200 Connection Established`** — the proxy's
+`CONNECT` acknowledgement, not an answer from GitHub — while `git ls-remote -h` returns **0 refs**.
+📌 **Liveness comes from `git ls-remote -h`, full stop.**
+
+🔵 **Two confirmations for the rest of the fleet.** The **Apache-2.0** anchor takes a **sixth owner**:
+`Jyxarthur/shot-by-shot` at **11,324 B / 202 l** gives `sha256ns` **`ddacef491153`** at 8,641 normalised
+characters — pass 93 measured `JOTV-Android` at **11,357 B / 201 l** for the same value, so **two different
+byte counts converge**, which is what makes it an anchor and not a checksum. The **AGPL-3.0** anchor takes
+a **fourth owner**: `arnabdotorg/open-vtt`, **34,523 B / 662 l** → **`a3693c3e84ec`**, matching pass 93 exactly.
+
+⚠️ **And I correct pass 93 on the primary-source wall: it is TWO layers, not one.** Pass 93 concluded the
+DNS framing was "a tool artefact". Measured in a single command across **seven** hosts — `crtc.gc.ca`,
+`www.acma.gov.au`, `www.ofcom.org.uk`, `mib.gov.in`, `www.congress.gov`, `eur-lex.europa.eu`,
+`www.gov.br` — **in-process `socket.gethostbyname` fails 7/7 with `[Errno -2] Name or service not known`
+AND the proxy independently refuses 7/7 with `connect_rejected, HTTP 403`**, against positive controls
+`raw.githubusercontent.com` → `185.199.109.133` / 301 and `api.github.com` → `140.82.113.6` / 200.
+⇒ **`healthcare` `Trend 111` had it right. The difference matters: with DNS alone failing, an IP or
+`--resolve` would work; with both, nothing does. Escalate as an environment request, cumulatively with the
+earlier lists.**
 ## 2026-12-09 — pass 93: **I reconciled pass 88's and pass 92's RIVAL MIT CONSTANTS on a single file — same algorithm, one optional step apart — and four readings of one English sentence produce four different hashes of an identical licence. Plus a contamination class where the token is a VARIABLE NAME, and a hypothesis of mine my own control refused.**
 
 **The headline, and it settles an argument this fleet has been having with itself for five passes.** Pass

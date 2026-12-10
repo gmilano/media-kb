@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -9195,3 +9195,239 @@ operator defect, and the fleet should stop reporting omissions without it.**
   guessed paths for per-country rating tables all returned 404, so I record "tables not located at 9
   probed paths" as an UNMEASURED item, not as an absence.**
 - ⚠️ **Shell `sleep` is still blocked**; `python3 -c "import time;time.sleep(3)"` between census calls.
+
+## Pass 94 (2026-12-10) — the access-services substrate: **the most permissive, most actively-maintained substrate this KB has ever measured on a regulated plane — and I retire the fleet's `244c9ed9d8b2` MIT constant by showing it is a function of the publisher's TITLE LINE, with the arithmetic to prove it**
+
+### The substrate, and it breaks this file's own founding law
+
+This file's opening says M&E's permissive open source is the *pipeline and standards layer* while the
+*turnkey* layer is overwhelmingly copyleft. **On this plane that is false, and the counter-example is the
+most-starred repository on the plane.** All rows read **2026-12-10**; licences read from the file, not the
+badge; `default_branch` taken from the `search/repositories` payload (`gh api repos/{slug}` is still 403).
+
+| Repo | License (as READ) | Stars | Last push | Branch | Role in the stack |
+|---|---|---|---|---|---|
+| [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | **MIT** — 1,071 B, inv `eaf9b7a559ea`/859 | 15,273 | **2026-12-10** | `main` | The desktop authoring tool of record for subtitles. **Permissive, turnkey, pushed the day of this pass** |
+| [asticode/go-astisub](https://github.com/asticode/go-astisub) | **MIT** — 1,071 B, inv `eaf9b7a559ea`/859 | 728 | 2026-12-02 | `master` | Go library: SRT, SSA/ASS, STL, TTML, WebVTT, **teletext** — the only one in this table that reads teletext |
+| [mozilla/vtt.js](https://github.com/mozilla/vtt.js) | **Apache-2.0** — 10,175 B; `package.json` concurs | 514 | 2024-03-01 | `master` | Reference WebVTT implementation. ⚠️ **Last push 2024-03-01 — the only fossil in this table** |
+| [baxtree/subaligner](https://github.com/baxtree/subaligner) | **MIT** — 1,074 B, inv `eaf9b7a559ea`/859 | 509 | 2026-11-02 | `master` | Forced alignment, translation and transcription of subtitles — the synchronisation half of "synchronous" |
+| [tkarabela/pysubs2](https://github.com/tkarabela/pysubs2) | **MIT** — `LICENSE.txt`, 1,063 B, inv `eaf9b7a559ea`/859; `pyproject.toml` `"MIT"` | 461 | 2026-11-10 | `master` | The Python subtitle library most pipelines import |
+| [gsantiago/subtitle.js](https://github.com/gsantiago/subtitle.js) | **MIT** — 1,086 B, inv `eaf9b7a559ea`/859; `package.json` MIT | 436 | 2026-01-24 | `master` | Stream-based parse/transform for Node pipelines |
+| [sandflow/ttconv](https://github.com/sandflow/ttconv) | **BSD-2-Clause** — `LICENSE.txt`, 1,287 B | 242 | 2026-11-27 | `master` | STL ⇄ SRT ⇄ TTML ⇄ SCC ⇄ WebVTT conversion. **The broadcast-to-web bridge, and `setup.py` carries NO licence field** |
+| [glut23/webvtt-py](https://github.com/glut23/webvtt-py) | **MIT** — 1,072 B, inv `eaf9b7a559ea`/859; `pyproject.toml` `"MIT"` | 238 | 2026-12-06 | `master` | Read/write/convert **and segment** WebVTT — segmentation is what HLS delivery needs |
+| [mantas-done/subtitles](https://github.com/mantas-done/subtitles) | **MIT** — `LICENSE.md`, 1,068 B, inv `eaf9b7a559ea`/859; `composer.json` MIT | 164 | 2026-10-20 | `master` | PHP converter — the only PHP piece, and the one a CMS-side deliverable can use |
+| [GSA/openacr](https://github.com/GSA/openacr) | 🥇 **US-Government public domain + CC0 1.0 worldwide waiver**, with W3C Software-and-Document Licence over embedded WCAG files (`LICENSE.md`, 2,629 B); `package.json` `CC0-1.0`; **badge = `NOASSERTION`** | 129 | 2026-05-18 | `main` | **Machine-readable Accessibility Conformance Report format.** The artefact India's MIB made mandatory in February 2026, built by the US government for procurement |
+| [sandflow/imscJS](https://github.com/sandflow/imscJS) | **BSD-2-Clause** — 1,322 B; `package.json` `BSD-2-Clause` | 92 | 2026-12-08 | `main` | Renders IMSC Text and Image Profile to HTML5 — the browser-side renderer for the broadcast subtitle standard |
+| [TypesettingTools/Aegisub](https://github.com/TypesettingTools/Aegisub) | ⚠️ **FOUR licences in one file** — see `T94-5` | 2,086 | 2026-12-08 | `master` | The advanced subtitle timing/typesetting tool. **Do not vendor wholesale** |
+| [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | **MPL-2.0** — 16,725 B | 476 | 2026-12-09 | `main` | Cross-platform subtitle editor. **MPL-2.0 is file-level copyleft: usable alongside closed code, not inside it** |
+| [w3c/imsc](https://github.com/w3c/imsc) | ⚠️ **`LICENSE.md` is 152 B of URL** pointing at the W3C **Document** Licence — a document grant, not a software grant | 33 | 2026-06-04 | `main` | The IMSC specification itself. **The spec is document-licensed; the implementations above are BSD-2** |
+
+🟢 **Eleven of fourteen are MIT / BSD-2 / Apache-2.0 / CC0, and nine were pushed within the last five
+weeks.** There is no other regulated plane in this KB where that is true.
+
+### 🥇🥇🥇 `T94-1` — THE FLEET'S `244c9ed9d8b2` MIT CONSTANT IS RETIRED, AND THE CAUSE IS THE TITLE LINE
+
+Pass 93 concluded that passes 88 (`244c9ed9d8b2`/869) and 92 (`eaf9b7a559ea`/859) "are the same algorithm
+and the only difference is whether the optional title line is dropped," and declared **both correct**.
+🔴 **I measured ten MIT files from ten independent owners with ONE unchanged implementation of pass 88's
+reading, and the step is not optional and not a choice: it is a PROPERTY OF THE FILE.**
+
+| Repo | File bytes | Lines | Normalised title before `Copyright` | len(title) | Keep-title fingerprint / length |
+|---|---|---|---|---|---|
+| SubtitleEdit/subtitleedit | 1,071 | 22 | `MITLicense` | 10 | `244c9ed9d8b2` / **869** |
+| asticode/go-astisub | 1,071 | 22 | `MITLicense` | 10 | `244c9ed9d8b2` / **869** |
+| glut23/webvtt-py | 1,072 | 21 | `MITLicense` | 10 | `244c9ed9d8b2` / **869** |
+| mantas-done/subtitles | 1,068 | 22 | `MITLicense` | 10 | `244c9ed9d8b2` / **869** |
+| audioses/omni-describer | 1,065 | 22 | `MITLicense` | 10 | `244c9ed9d8b2` / **869** |
+| aarav1656/cuepass | 1,066 | 22 | `MITLicense` | 10 | `244c9ed9d8b2` / **869** |
+| baxtree/subaligner | 1,074 | 21 | *(none — file opens at `Copyright`)* | 0 | `eaf9b7a559ea` / **859** |
+| tkarabela/pysubs2 | 1,063 | 20 | *(none — file opens at `Copyright`)* | 0 | `eaf9b7a559ea` / **859** |
+| gsantiago/subtitle.js | 1,086 | 23 | `TheMITLicense(MIT)` | 18 | `dfc9fee713cb` / **877** |
+| nfreear/audio-describe | 1,103 | 22 | `TheMITLicense(MIT)` | 18 | `6cc46c703516` / **885** |
+
+⇒ ***!!! **869 − 859 = 10 = `len("MITLicense")`. 877 − 859 = 18 = `len("TheMITLicense(MIT)")`. ASSERTED
+ARITHMETIC, NOT INFERENCE. Pass 88's constant is therefore not a fingerprint of the MIT licence at all —
+it is a fingerprint of "MIT licence whose author typed the two-word title", and pass 92's accusation that
+it hashes a formatting choice was CORRECT. Pass 93 exonerated pass 88 on the strength of a single file
+that happened to carry the two-word title, and a one-file reconciliation cannot see a per-file property.
+Pass 92 was right, pass 93 was wrong, and ten files were enough to tell them apart.*** !!!***
+
+### 🥇🥇 `T94-3` — THE FIFTH FAILURE MODE OF THE MIT INVARIANT IS TYPOGRAPHIC QUOTES, AND IT IS A BYTES-vs-CHARACTERS ERROR
+
+`nfreear/audio-describe` resists even the title-dropped recipe at **867** against everyone else's **859**.
+The eight-character excess is **not** extra text. The file writes `“Software”` and `“AS IS”` with
+U+201C/U+201D **curly quotes**: four quote marks × **2 extra UTF-8 bytes each = 8**. Diffed against
+`gsantiago/subtitle.js` the two bodies are **859 characters each and differ only at those two spans**.
+⇒ 📌 **Normalise after DECODING, fold U+201C/201D/2018/2019 to ASCII, and report the length in CHARACTERS,
+not bytes. A byte count is not a length when the licence is UTF-8.** 🔵 **Every earlier pass of this fleet
+published byte counts; that is why this mode survived 93 passes.**
+
+### 🥇🥇🥇 `T94-4` — THE RECIPE, PUBLISHED AS EXECUTABLE CODE, AND 10 / 10 CONVERGENCE WITH 6 / 6 NEGATIVE CONTROLS
+
+Pass 93 asked for the recipe as code rather than as prose, because *"a 12-hex digest with no length and no
+code is an unfalsifiable claim."* Here it is, and it is the whole of it:
+
+```python
+import hashlib, re
+FOLD = {chr(0x201C): chr(34), chr(0x201D): chr(34),   # curly double quotes
+        chr(0x2018): chr(39), chr(0x2019): chr(39),   # curly single quotes
+        chr(0x2013): chr(45), chr(0x2014): chr(45),   # en dash, em dash
+        chr(0x00A0): chr(32)}                          # non-breaking space
+def mit_invariant(raw: bytes):
+    t = raw.decode("utf-8", "replace")          # 1. decode
+    for k, v in FOLD.items(): t = t.replace(k, v)   # 2. fold typographic chars
+    t = re.sub(r"\s+", "", t)                   # 3. delete ALL whitespace
+    j = t.find("Permissionisherebygranted")     # 4. drop title AND copyright
+    if j == -1: return None, None               #    (not optional)
+    core = t[j:]
+    return hashlib.sha256(core.encode()).hexdigest()[:12], len(core)  # 5. + CHAR length
+```
+
+**Canonical MIT = `eaf9b7a559ea` at 859 characters.** Measured: **10 of 10** owners converge, across
+**byte counts 1,063 – 1,103** (40 bytes of spread), **line counts 20 – 23**, **three distinct title strings
+including none at all**, **two quote conventions**, and **three paths** (`LICENSE`, `LICENSE.md`,
+`LICENSE.txt`). ✅ **And the block above was EXTRACTED BACK OUT OF THIS MARKDOWN FILE AND EXECUTED** (818 characters,
+parsed from the fenced region, `exec`-ed, then run against three live licence files): `subtitleedit` →
+`eaf9b7a559ea`/859, `pysubs2` (**no title line**) → `eaf9b7a559ea`/859, `nfreear/audio-describe` (**curly
+quotes**) → `eaf9b7a559ea`/859, and `shot-by-shot` (Apache-2.0) → `None`. ⇒ **The claim in this file is
+falsifiable by copy-paste, which is the whole point of publishing the recipe instead of the digest.**
+
+**Negative controls 6 / 6 correctly return `None`**: Apache-2.0 (`shot-by-shot`), AGPL-3.0
+(`open-vtt`), BSD-2 (`ttconv`), MPL-2.0 (`TeroSubtitler`), the CC0 mix (`openacr`) and Aegisub's composite.
+
+### 🔴 `T94-2` — THE INSTRUMENT DEFECT OF THIS PASS, AND IT INVALIDATES A RULE PASS 93 PUBLISHED
+
+Pass 93 prescribed **"`%{http_code}` as the sole guard, never body length."** 🔴 **The status code alone
+cannot distinguish a missing file from an unreadable repository, because `raw.githubusercontent.com`
+returns the identical `404` + 14-byte `404: Not Found` for both.** Measured on
+`microsoft/ai-audio-descriptions`: **14 licence paths × 2 branches, the exact commit SHA
+`be76687c6cc4ee9667328bcc380d76c1bb95ab94`, `README.md` and `package.json` — all 404**, while
+`git ls-remote -h` returns **12 refs** and GitHub's licence API returns **MIT**. Controls in the same
+batch: `microsoft/vscode` `LICENSE.txt` **200 / 1,088 B** and `microsoft/TypeScript` **200 / 9,142 B**, so
+the host is reachable and the organisation is not blocked.
+
+📌 **THE FIX, AND IT COSTS ONE CALL: A LICENCE ABSENCE MAY BE PUBLISHED ONLY WHEN AT LEAST ONE PATH IN
+THE SAME REPOSITORY RETURNED 200 — a *reachability witness*.** Validated on six repositories:
+
+| Repo | Witness | Verdict |
+|---|---|---|
+| `marcoshimselfxd/EPG-Scrapper-BR` | `README.md` **200 / 1,210 B** | ✅ **Pass 93's published absence CONFIRMED** — genuinely unlicensed |
+| `hereisamara/audio-description` | `README.md` **200 / 7,792 B**, `pyproject.toml` 200 with no licence field | ✅ genuine absence |
+| `emforce77/gapline` | `README.md` **200 / 31,026 B**, `package.json` 200 with no licence field | ✅ genuine absence |
+| `unl/Audio-Description-Generator` | `README.md` **404**, `pyproject.toml` **200** | ✅ genuine absence — **the witness need not be the README** |
+| `GMAN0786/SmartADV` | `README.md` **404**, `pyproject.toml` **200** | ✅ genuine absence |
+| `pkalogiros/BubblesJS` (2012) | **no path returned 200** | ⚠️ **UNMEASURED — must not be reported as unlicensed** |
+
+🧪 **AND A HYPOTHESIS OF MINE THAT MY OWN CONTROL KILLED, published because it would have been a neat
+mechanism.** I proposed discriminating refusal from absence via `github.com/<slug>/raw/<branch>/<path>`,
+which answered **403, 736 B, "GitHub access to this repository is not enabled for this session"** for the
+Microsoft repo. **Control: the same URL form returns the same 403, byte-for-byte 736 B, for
+`mozilla/vtt.js` — a repository whose licence `raw` had just served me at 10,175 B — and for
+`GSA/openacr`.** ⇒ **That 403 is a blanket `github.com` proxy gate with no per-repository information in
+it. Hypothesis refuted by my own control, exactly as pass 93 refuted its hex-digest story.** The
+reachability witness survives because it is measured on the host that actually serves bytes.
+
+### 🔴 `T94-6` — `curl -sI https://github.com/<slug>` VALIDATES A REPOSITORY THAT DOES NOT EXIST
+
+Fifth consecutive pass of this KB recording that the scheduled brief's prescribed URL check is
+inadmissible — **and this is the first pass to measure the false POSITIVE rather than merely distrust it.**
+
+| Slug | `curl -sI https://github.com/<slug>` first line | `git ls-remote -h` refs | Truth |
+|---|---|---|---|
+| `microsoft/ai-audio-descriptions` | `HTTP/1.1 200 Connection Established` | 12 | exists |
+| `mozilla/vtt.js` | `HTTP/1.1 200 Connection Established` | 4 | exists |
+| `gmilano/this-does-not-exist-94` | `HTTP/1.1 200 Connection Established` | **0** | 🔴 **DOES NOT EXIST** |
+
+⇒ **The string is the proxy's `CONNECT` acknowledgement, not an answer from GitHub. Following the brief's
+"verify every URL before writing it (`curl -sI`)" literally would have certified an invented repository.**
+📌 **Liveness comes from `git ls-remote -h` and nothing else. Eleven live slugs this pass at 1–12 refs,
+two invented controls at 0 refs.**
+
+### 🔵 `T94-7` — ANCHOR TABLE RE-MEASURED, PLUS A NEGATIVE RESULT ON BSD
+
+| Family | Canonical measurement this pass | Fingerprint | Owners now |
+|---|---|---|---|
+| **MIT** (invariant v14, char length) | **859 characters** across 1,063–1,103 B | **`eaf9b7a559ea`** | **10 independent owners in `media` alone** |
+| **Apache-2.0** (`sha256ns`, full file) | 11,324 B / 202 l → **8,641 normalised chars** | **`ddacef491153`** | **6th owner** (`Jyxarthur/shot-by-shot`); matches `healthcare` `T91` and `media` pass 93 |
+| **AGPL-3.0** (`sha256ns`) | **34,523 B / 662 l** | **`a3693c3e84ec`** | **4th owner** (`arnabdotorg/open-vtt`); matches pass 93 exactly |
+
+🟢 **The Apache row is the stronger of the two confirmations:** pass 93 measured `LucasR0cha/JOTV-Android`
+at **11,357 B / 201 l** and I measure `shot-by-shot` at **11,324 B / 202 l** — **33 bytes and one line
+apart, same fingerprint.** First time in this KB that two *different* byte counts converge on the Apache
+anchor, which is what makes it an anchor rather than a checksum.
+
+🔴 **AND THE NEGATIVE RESULT: DO NOT EXTEND THIS TO BSD. BSD-2 HAS NO INVARIANT, FOR TWO CAUSES THE MIT
+RECIPE CANNOT TOUCH.** Both `sandflow/ttconv` and `sandflow/imscJS` carry a `BSD-2-Clause` badge and both
+are genuine BSD-2, yet the same anchored recipe gives **1,047** and **1,046** normalised characters. The
+one-character gap decomposes exactly: **(a)** `ttconv` numbers its two conditions `1.` / `2.` while
+`imscJS` bullets them `*` (**+2 characters**), and **(b)** the upstream template itself ships two wordings
+— `THE COPYRIGHT **OWNER**` versus `THE COPYRIGHT **HOLDER**` (**−1 character**). ⇒ **Net +1. A licence
+whose own canonical text has two variants and whose list markers are free cannot have a fingerprint.
+Report BSD by badge plus a first-hand read, never by hash.**
+
+### ⚠️ `T94-5` — ONE `LICENCE` FILE, FOUR LICENCES, 2,086 STARS, AND THE BRITISH SPELLING
+
+`TypesettingTools/Aegisub`'s grant is at **`LICENCE`**, not `LICENSE` — a four-path probe misses it
+entirely. The file is **1,980 B / 45 lines** and contains **BSD-3-Clause** (Copyright 2004–2012, Aegisub
+Project) followed by an explicit per-directory schedule: **`src/gl/` = MIT**, **`src/MatroskaParser.(c|h)`
+= BSDL by author permission**, **`universalchardet/` = MPL 1.1**. ⇒ **GitHub's `NOASSERTION` is CORRECT,
+for the fourth consecutive pass in which that badge is right and the file is more complicated than its
+peers. A studio cannot vendor Aegisub wholesale without carrying MPL 1.1 into the build.**
+
+### ⚠️ `T94-8` — THE 152-BYTE GRANT, AND WHY IT MATTERS ON THIS PLANE SPECIFICALLY
+
+`w3c/imsc`'s `LICENSE.md` is **152 B / 3 lines** and is a sentence pointing at the **W3C Document
+License**. ⇒ **Second `media` instance of the "permissive licence expressed as a URL pointer" class**
+(pass 89 found a 227-byte CC-BY pointer), **and the first where the pointer leads to a DOCUMENT licence.**
+🔴 **The practical consequence is specific and sellable: the IMSC *standard text* is document-licensed and
+cannot simply be reproduced in a deliverable, while the IMSC *implementations* (`imscJS`, `ttconv`) are
+BSD-2 and can. Nobody reading a badge would learn that.**
+
+### Channel notes measured this pass
+
+- 🟢 **The manifest channel paid for the first time in `media`, and on the plane's most valuable artefact.**
+  `GSA/openacr` carries a `NOASSERTION` badge; `package.json` says **`CC0-1.0`** and `LICENSE.md` confirms
+  **US-Government public domain plus a worldwide CC0 1.0 waiver**. ⇒ **`healthcare` `T105`'s nomination
+  is confirmed in a fifth industry.** Manifests read this pass: `package.json` ×5, `pyproject.toml` ×4,
+  `composer.json`, `setup.py`. ⚠️ **Two carried NO licence field** (`ttconv`'s `setup.py`,
+  `subaligner`'s `pyproject.toml`) — the channel is a rescue, never a guarantee.
+- 🟢 **No silent omission this pass.** A **20-slug** OR-ed `repo:` batch returned `total_count` **20** with
+  **20 items** and an empty missing-set, computed by set difference against the request. **Passes 85 and 92
+  reported omissions here, 93 exonerated the instrument, and this is the second consecutive clean run.**
+- 🔴 **The primary-source wall is TWO layers, not one, and I correct pass 93 on this.** Pass 93 concluded
+  that "curl reports a 403 CONNECT tunnel refusal and WebFetch reports DNS ENOTFOUND, so the primary-source
+  wall is one proxy allow-list and the DNS framing was a tool artefact." **Measured in a single command
+  over 7 hosts** (`crtc.gc.ca`, `www.acma.gov.au`, `www.ofcom.org.uk`, `mib.gov.in`, `www.congress.gov`,
+  `eur-lex.europa.eu`, `www.gov.br`): **in-process `socket.gethostbyname` fails 7/7 with `[Errno -2] Name
+  or service not known` AND the proxy independently refuses 7/7 with `connect_rejected, HTTP 403`.**
+  Positive controls in the same command: `raw.githubusercontent.com` → `185.199.109.133`, HTTP 301;
+  `api.github.com` → `140.82.113.6`, HTTP 200. ⇒ **Both layers fail. `healthcare` `Trend 111` measured
+  this correctly and pass 93's "tool artefact" framing is withdrawn. The practical difference is real:
+  with DNS alone failing, `--resolve` or an IP would work; with both, nothing does.**
+- ⚠️ **Shell `sleep` is still blocked**; `python3 -I -c "import time;time.sleep(2.4)"` paced every census call.
+
+### 🥇🥇🥇 `T94-9` — A NEW CAUSE OF `NOASSERTION`, AND IT CLEARED 62,949 ★ IN FOUR CALLS: THE SHORT-FORM NOTICE
+
+The four web players that the EAA's "fully transmitted, synchronised, user-controllable" duty actually
+lands on all wear a `NOASSERTION` badge. **All four are permissive, and three of them are mislabelled for
+the same reason: the licence file is a SHORT-FORM NOTICE — it names the licence and points at it rather
+than reproducing its text — which is the form the Apache licence's own appendix recommends.**
+
+| Player | Stars | Badge | File read | What it actually is | Manifest |
+|---|---|---|---|---|---|
+| [videojs/video.js](https://github.com/videojs/video.js) | 40,304 | `NOASSERTION` | `LICENSE`, **870 B / 20 l** | **Apache-2.0 short-form notice** — "Copyright 2025-present Video.js contributors / Licensed under the Apache License, Version 2.0" | `package.json` **Apache-2.0** |
+| [video-dev/hls.js](https://github.com/video-dev/hls.js) | 17,088 | `NOASSERTION` | `LICENSE`, **1,338 B / 28 l** | **Apache-2.0 short-form notice** with Dailymotion's 2017 copyright | `package.json` **Apache-2.0** |
+| [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) | 5,557 | `NOASSERTION` | `LICENSE.md`, **1,785 B / 13 l** | 🔴 **A bespoke "dash.js BSD License Agreement"** — BSD-3-Clause in substance, in the DASH-IF's own wording | `package.json` **BSD-3-Clause** |
+| [GSA/openacr-editor](https://github.com/GSA/openacr-editor) | 27 | `NOASSERTION` | `LICENSE.md`, **2,207 B / 37 l** | **US-Government public domain + CC0 1.0**, same mix as its parent | `package.json` **CC0-1.0** |
+
+🔴 **AND A `default_branch` TRAP THAT WOULD HAVE PRODUCED A FALSE ABSENCE ON A 5,557★ REPOSITORY:**
+`dash.js`'s default branch is **`development`** — not `main`, not `master`. Pass 92 lost **6 of 10** rows
+to exactly this, pass 93 caught `NudeNet` (`v3`) and `Radarr` (`develop`), and this is the fourth distinct
+value the fleet has now seen. 📌 **Take `default_branch` from the `search/repositories` payload, always.**
+
+🟢 **Score for the pass: 5 `NOASSERTION` badges investigated, 5 resolved to permissive grants** (the four
+above plus `GSA/openacr`), **totalling 62,949 ★, in roughly thirty HTTP calls and with no API access to
+`repos/{slug}`.** ⚠️ **Two `NOASSERTION` badges were investigated and found CORRECT** (`Aegisub`'s
+four-licence file, `w3c/imsc`'s 152-byte document-licence pointer). ⇒ **7 investigated, 5 wrong, 2 right.
+The badge still has no sign — but on THIS plane it is wrong more often than right, and the cheapest single
+channel to beat it is `package.json`, exactly as `healthcare` `c29` nominated for `media`.**

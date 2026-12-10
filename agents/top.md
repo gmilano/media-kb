@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -8627,3 +8627,78 @@ public ParentalRatingScore(int score, int? subScore)
 that Spain and India now require to be *displayed* — are not representable. ⇒ **The gap is not a model.
 It is a typed, per-territory taxonomy with descriptors and provenance, and it is unbuilt in open source.**
 See `compose/patterns.md` **P293–P298** and `intel/market.md` for the region placement.
+
+## Pass 94 (2026-12-10) — the access-services plane (subtitling, closed captioning, audio description, spoken subtitles): **the first plane in 94 passes where the artefact layer is ABUNDANT, PERMISSIVE AND PUSHED TODAY — and the measured zero has moved from the MAKER to the METER**
+
+**The one-line shape, and it is new.** Every plane from 86 to 93 ended with an empty or near-empty tier
+where the *product* should be. This plane is the inverse: the thing the duty asks you to **make** is
+over-supplied under MIT and BSD, with a 15,273★ editor pushed **on the day of this pass**; the thing the
+duty actually **turns on** — a number saying what fraction of a catalogue carries the service, and a score
+saying whether it is good enough to count — has **zero** open-source implementations. 🔴 **Four regulators
+now condition the quota on quality** (Ofcom: *"poor quality access features will not count towards
+quotas"*; CRTC: **100 % accuracy** for dialogue, speaker identification and non-speech elements on new
+pre-recorded originals; FCC § 79.1: *accurate, synchronous, complete, appropriately placed*; KCC/BMC:
+**real-time monitoring**) — and `"caption accuracy" measurement`, `"word error rate" subtitle` and
+`"NER model" caption accuracy` each return **0 repositories**. ⇒ **The gap is the meter, not the maker.**
+
+### Tier 1 — the generator tier: permissive, current, and two orders of magnitude too small
+
+**This tier did not exist in a usable form when this KB started.** It is the first *agentic* tier in five
+passes that is not a measured zero — `"automatic audio description"` = **5**, `"AI audio description"` =
+**10**, `"audio description generation"` = **12** — but its **star ceiling is 57**, against 15,273 for the
+editor tier. Rows verified **2026-12-10** by `search/repositories` (stars, last push, `default_branch`)
+and by reading the licence file over `raw.githubusercontent.com`.
+
+| Agent / Model | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| ai-audio-descriptions (Microsoft) | [microsoft/ai-audio-descriptions](https://github.com/microsoft/ai-audio-descriptions) | MIT **per GitHub's licence API — file NOT readable from this session, see ⚠️ below** | 57 | 2026-09-07 | Microsoft's reference pipeline for generating audio description from video; the most-starred AD generator on GitHub |
+| Shot-by-Shot | [Jyxarthur/shot-by-shot](https://github.com/Jyxarthur/shot-by-shot) | Apache-2.0 (**read: 11,324 B, `sha256ns` `ddacef491153` at 8,641 normalised chars**) | 28 | 2026-05-16 | ICCV 2025 paper code: film-grammar-aware, **training-free** AD generation — the only peer-reviewed permissive AD generator |
+| Omni Describer | [audioses/omni-describer](https://github.com/audioses/omni-describer) | MIT (**verbatim, inv `eaf9b7a559ea`/859**) | 5 | 2026-12-10 | AI audio description for video, images and PDFs; pushed on the day of this pass |
+| open-vtt | [arnabdotorg/open-vtt](https://github.com/arnabdotorg/open-vtt) | **AGPL-3.0** (34,523 B, `a3693c3e84ec`) 🔴 keep out of closed deliverables | 3 | 2026-10-16 | **Extended** audio description generation — the only open implementation of the *extended* variant, and it is copyleft |
+| audio-describe | [nfreear/audio-describe](https://github.com/nfreear/audio-describe) | MIT (**verbatim after quote-folding — see `repos/foundations.md` `T94-3`**) | 1 | 2026-09-27 | Browser-based text-to-speech for **extended** audio description of video — a player-side, not a render-side, approach |
+| ad-pipeline-mvp | [qeoplkm/ad-pipeline-mvp](https://github.com/qeoplkm/ad-pipeline-mvp) | MIT | 0 | 2026-12-05 | LLM narration **fitted into dialogue gaps** plus TTS — the only repo that names the hard part (gap-fitting) in its description |
+| reframedeval | [igorsterner/reframedeval](https://github.com/igorsterner/reframedeval) | MIT | 1 | 2026-09-25 | **Evaluation** code for realistic AD generation — the nearest thing on GitHub to an AD quality metric, and it is an academic eval harness, not a compliance meter |
+
+⚠️ **`microsoft/ai-audio-descriptions` is recorded as UNMEASURED, not as MIT-verified and not as unlicensed.**
+GitHub's licence API returns `{"key":"mit","spdx_id":"MIT"}` and `git ls-remote -h` returns **12 refs**, so
+the repository is live and GitHub's own licensee pass found a licence file in its tree. But
+`raw.githubusercontent.com` returns **HTTP 404 with a 14-byte `404: Not Found` body** for **14 licence
+paths × 2 branches**, for the exact default-branch commit **`be76687c6cc4ee9667328bcc380d76c1bb95ab94`**,
+and for **`README.md` and `package.json` as well**. A repository whose README is also 404 is not a
+repository missing a licence file — it is a repository this session cannot read. 📌 **The rule this
+produced is in `repos/foundations.md` `T94-2`: never publish a licence absence unless at least one path in
+the same repository returned 200.**
+
+### Tier 2 — the subtitle-agent tier, and why its census number is a lie
+
+| Token | Repos | On-plane | What is actually there |
+|---|---|---|---|
+| `"caption agent"` | **92** | ~0 | The largest number in the agentic census and the emptiest: the hits are agent frameworks that *caption* images, plus marketing-copy agents |
+| `"subtitle agent"` | **37** | few | Mostly translation bots and media-server helpers; no repo measures a catalogue |
+| `"audio description" MCP` | **4** | 1–2 | The MCP layer on this plane is **four repositories**, against hundreds for ad-tech planes |
+| `"accessibility agent" video` | **1** | 1 | One repository on Earth |
+| `"sign language" broadcast interpretation` | **0** | 0 | **Exact zero** — the duty Korea has had since 2011 and Spain extended in 2026 has no named code |
+| `"audio introduction" accessibility` | **0** | 0 | **Exact zero** — the access service that EBU and RNIB both document has no repository at all |
+
+### Tier 3 — the compliance tier: ONE repository on Earth, and it measures the BUYER's spec, not the regulator's
+
+`"captioning compliance"` returns **exactly one** repository, and `"subtitling quota"` and
+`"audio description quota"` each return **zero**.
+
+| Repo | License | Stars | Last push | What it does, and why it matters more than its star count |
+|---|---|---|---|---|
+| [aarav1656/cuepass](https://github.com/aarav1656/cuepass) | MIT (**verbatim, 1,066 B, inv `eaf9b7a559ea`/859**) | 0 | 2026-09-23 | Checks an SRT against **a platform's published caption rules**, retimes what retiming can fix, re-measures, and emits the cues that still need a human. It keeps no internal rule copy — each run reads the style-guide page and **keeps the sentence each limit came from** |
+
+🟢 **Read that design decision again, because it is the one transferable idea on this plane:** the rules are
+**fetched and cited**, not compiled in. That is exactly the architecture `healthcare` `P103` argued for a
+jurisdiction clock — *rules as configuration, with provenance* — arrived at independently by a 0★ author
+for a commercial delivery spec. ⚠️ **And the repo's own README reports the reason why: Netflix publishes
+two different adult reading-speed limits on two current partner pages — `20 cps` (article `217350977`) and
+`17 cps` (article `219375728`). 🔴 THIS IS REPO-REPORTED AND I COULD NOT VERIFY IT: `partnerhelp.netflixstudios.com`
+is blocked in this session at both the DNS and the proxy layer.** It is recorded here as a claim with a
+named source, not as a measured fact.
+
+🔵 **What a studio should take from Tier 3 in one line:** the only caption-compliance meter in open source
+measures **what a buyer will reject**, and nothing in open source measures **what a regulator will count.**
+Those are different numbers against different texts, and the second one is now worth money in four regions.
+See `compose/patterns.md` **P299–P304**.

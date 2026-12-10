@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -14413,3 +14413,165 @@ decision remaining with the regulator.
 4. 🔴 **Say what you are not.** Do not describe the output as a classification, a rating or compliance.
    `bruce-afruz/arpp` (pass 92) states in its README that it is not a legal compliance service; adopt the
    same discipline, for the same reason.
+
+## Pass 94 (2026-12-10) — recipes for the access-services plane (P299–P304)
+
+> Numbering computed from this file's `## Pattern N` series, whose maximum before this pass was **298**
+> (`grep -oE '^## Pattern [0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n | tail -1`). The
+> separate `### PN` series is untouched.
+
+## Pattern 299 — The access-services meter: the product this plane is missing (Global)
+
+**The gap in one sentence.** Five regulators now require a *fraction* of a catalogue and a *quality score*;
+`"subtitling quota"`, `"audio description quota"`, `"caption accuracy" measurement` and `"NER model"
+caption accuracy` each return **0 repositories**. Build the meter.
+
+**Wiring, with every piece named and licence-verified in this pass:**
+
+1. **Ingest the catalogue.** `jellyfin/jellyfin` (**GPL-2.0**, 60,344★) is the reference catalogue model —
+   🔴 **read it, do not link it**; the meter must stay outside the copyleft boundary. Talk to it over its
+   HTTP API, or ingest the operator's own catalogue export.
+2. **Parse every text track.** `sandflow/ttconv` (**BSD-2**, 242★) for STL/SCC/TTML/SRT/WebVTT conversion,
+   `glut23/webvtt-py` (**MIT**, 238★) for WebVTT including **segmentation**, `tkarabela/pysubs2`
+   (**MIT**, 461★) for the Python object model, `asticode/go-astisub` (**MIT**, 728★) if the plant still
+   emits **teletext**. All four verified MIT/BSD this pass by reading the file.
+3. **Compute the fraction, per service and per jurisdiction.** This is the net-new code and it is small:
+   titles-with-service ÷ titles-in-scope, where *in scope* is a jurisdiction parameter (Australia counts
+   the **primary channel 06:00–24:00**; Ofcom counts a **catalogue share**; the CRTC counts **new original
+   content** separately from **catalogue**). ⇒ **The denominator is the hard part and it is per-regime.**
+4. **Compute the quality score.** `baxtree/subaligner` (**MIT**, 509★) gives forced alignment, so
+   synchronisation error is measurable directly. For accuracy, implement the **NER** model (Numbers,
+   Edits, Recognition) — **there is no open implementation, which is why this is the defensible part** —
+   and keep the raw edit list, not just the score.
+5. **Cite the rule, never embed it.** Copy `aarav1656/cuepass`'s (**MIT**, 0★) one good idea: fetch the
+   governing page each run and **keep the sentence each limit came from**. This is what makes the output
+   auditable instead of assertable.
+6. **Emit the filing.** `GSA/openacr` (**US-Government public domain + CC0 1.0**, 129★) as the output
+   schema — see **P301**.
+
+🔵 **Why this is sellable and not speculative:** Ofcom has written that **"poor quality access features will
+not count towards quotas"** and the CRTC has written **100 % accuracy** for dialogue, speaker
+identification and non-speech elements. **Both sentences make the meter, not the subtitle, the deliverable.**
+
+## Pattern 300 — The access-services parameter table, because the rules are CONFIGURATION and not CODE (Global)
+
+**The fifth convergence on this shape in this fleet** (gaming c44/c45, legal 32, financial 29,
+healthcare `P103`) and the first for `media`. Ship the clock as a table, with a `source_quality` column so
+that the cells nobody could verify stay visible. **These are the parameters, as gathered this pass:**
+
+| Jurisdiction | Subtitling | Audio description | Signing | Scope / window | Quality rule | Reporting | `source_quality` |
+|---|---|---|---|---|---|---|---|
+| **UK — broadcast** | **80 %** (**90 %** Channel 3 services and Channel 4; BBC iPlayer 90 %) | **10 %** | **5 %** | **83 channels** listed as required in 2026 | Ofcom guidelines on quality and peak-time scheduling | Ofcom lists and monitors | secondary, regulator document cited |
+| **UK — Tier 1 VOD** | **80 %** at year 4; **20 %** at year 1 | **10 %** at year 4; **2.5 %** at year 1 | **5 %** at year 4; **1–1.5 %** at year 1 | "Tier 1" VOD; a 500,000-UK-user test is reported | 🔴 **"Poor quality access features will not count towards quotas"** | per the code, once published | **DRAFT — consultation closed 2026-08-07, statement still pending** |
+| **Canada — online** | **all new original content by 2027-05-25**; catalogue **80 % in 4 yrs, 100 % in 5 yrs** | **all new scripted pre-recorded originals** (`BRP 2025-344`) | not quantified in what was located | registered online undertakings, EN + FR | 🔴 **100 % accuracy** for dialogue, speaker ID and non-speech elements on new pre-recorded originals; **no fixed rate yet for live/third-party** | implementation strategies due **2026-09-17**; reporting + complaints | secondary, decision numbers cited |
+| **Canada — broadcast** | existing obligations continue | **described video 19:00–23:00 from 2026-09-01** | not located | incumbent broadcasters already subject to DV | as above | CRTC conditions of service | secondary |
+| **United States** | quality standard, **no percentage** | **87.5 h per calendar quarter**, of which **50 h prime time or children's** | none | AD market ladder: **DMA 111–120 from 2026-01-01**, **121–130 from 2027-01-01** | **47 CFR § 79.1**: accurate, synchronous, complete, appropriately placed | FCC complaints; caption display settings due **2026-08-17** | secondary; ⚠️ which networks the 87.5 h binds is disputed |
+| **United States — streaming** | **none** | **none** | **none** | — | — | — | 🔴 **`S.4322` (119th Congress) is a BILL** |
+| **Spain** | **30 %** of pay-channel programming (attributed to LGCA art. 103.1) | **≥ 5 hours per week** (same attribution) | progressive incorporation | free-to-air and pay; VOD catalogues | CNMC annual accessibility report | CNMC accessibility plans + annual report | ⚠️ **the 30 % / 5 h figures are from ONE PRESS SOURCE** |
+| **EU (EAA 2019/882)** | **no quota** | **no quota** | **no quota** | applies since **2025-06-28** | 🟢 **fully transmitted, adequate quality, synchronised with sound and video, user-controllable** | national enforcement (e.g. Arcom in France) | secondary, directive number cited |
+| **Korea** | **100 %** general programming; **70 %** satellite; **70 %** IPTV/PPs | **10 % / 7 % / 5 %** | **5 % / 4 % / 3 %** | **89 broadcasters** designated for **2027–2028** | 🔴 **real-time monitoring** announced | BMC designation + monitoring | ⚠️ **percentages from a 2024 industry matrix, not the Act** |
+| **India — OTT** | **at least one** hearing-impairment feature (CC, open captions or ISL) | **at least one** visual-impairment feature (AD) | ISL counts as the hearing feature | **all newly published content within 36 months** of 2026-02-06; live/deferred-live, audio-only and short-form incl. ads **exempt** | not quantified | 🥇 **Accessibility Conformance Report after 36 months, then QUARTERLY progress reports**; monitoring committee | secondary, guidelines dated and cited |
+| **Australia** | captioning as a **licence condition** under the BSA 1992 | **not quota-regulated** (ABC and SBS provide it as a service) | not located | **primary channel 06:00–24:00** (form CAP05) | technical-failure hours and shortfall reasons reported | **within 90 days of financial-year end**, ACMA publishes | secondary; ⚠️ `acma.gov.au` unreachable |
+| **Brazil** | descriptive subtitling required on **publicly financed** projects (ANCINE IN 116/2014) | required on the same projects | **Libras window** required on the same projects | public funds administered by ANCINE; cinemas under IN 128/2016 and IN 165/2022 | not quantified | ANCINE project delivery | secondary; games consultation open to **2026-12-18** |
+| **Argentina** | required (Ley 26.522, 2009) | required | required | open TV + informative/educational/cultural/general-interest national programming | not quantified | not located | ⚠️ **no percentage located** |
+| **Colombia** | subtitles (Ley 335/1996); CC + ISL in **news** on national open channels (CRC Res. 7276/2023) | not located | ISL in news | national open channels | not quantified | not located | ⚠️ **no percentage located** |
+| **Mexico** | implementing regulation **reported as not issued** | — | an **October 2026 BILL** covers public-sector real-time accessibility | — | — | — | 🔴 **no operative broadcast quota located** |
+
+🔴 **Read the `source_quality` column before quoting any cell. Not one primary legal text was read in this
+pass: `crtc.gc.ca`, `www.acma.gov.au`, `www.ofcom.org.uk`, `mib.gov.in`, `www.congress.gov`,
+`eur-lex.europa.eu` and `www.gov.br` all fail at BOTH the DNS and the proxy layer from this session.**
+
+## Pattern 301 — The ACR bridge: a duty invented in APAC, with its schema already in the North American public domain (APAC, North America)
+
+**The find of this pass.** India's MIB requires an **Accessibility Conformance Report** from OTT publishers
+after the 36-month window that began **6 February 2026**, followed by **quarterly progress reports**. The
+only open, machine-readable ACR format in existence is **`GSA/openacr`** — built by the **US General
+Services Administration** for federal procurement, **129★**, licensed **US-Government public domain plus a
+worldwide CC0 1.0 waiver**, with **`GSA/openacr-editor`** (27★, same licence) as its authoring UI.
+
+**Wiring:**
+1. Take the **openacr** YAML schema as the canonical report object. **CC0 means no attribution obligation
+   and no copyleft** — it can be embedded in a closed product outright.
+2. Extend it with the **two fields India's duty needs and US procurement does not**: a *per-title* record
+   (the Indian duty is about published content, not a product) and a *quarter* key for the progress series.
+3. Populate it from **P299**'s meter, so the report is generated from measurements rather than typed.
+4. ⚠️ **Check the embedded WCAG data files before shipping.** `openacr`'s own `LICENSE.md` carves them out
+   under the **W3C Software and Document Notice and Licence**; the project's code is CC0, the W3C data is not.
+
+🔵 **Why this beats a bespoke format:** when a regulator asks for "a conformance report", arriving with the
+schema the US government already publishes is a credibility argument that a bespoke spreadsheet cannot make.
+⚠️ **And the honest caveat to say out loud: the MIB has not named openacr, and nothing suggests it will.**
+
+## Pattern 302 — Canada first, because 100 % accuracy is a testable sentence (North America)
+
+**Why Canada is the beachhead.** `BRP 2026-98` is the only instrument on this plane that states a quality
+number rather than a quality adjective: **100 % accuracy for dialogue, speaker identification and
+non-speech elements** on new pre-recorded originals, with **all new original content captioned by
+2027-05-25** and catalogues at **80 % in four years and 100 % in five**. A number that precise is a test
+suite.
+
+**Wiring:** transcribe the mix independently (any permissive ASR), align with
+**`baxtree/subaligner`** (**MIT**, 509★), diff the delivered text track against the independent
+transcript as **three separate channels** — dialogue, speaker labels, non-speech events — because the
+decision names three, and a single WER figure cannot show which one failed. Render the failing cue on its
+frame for the evidence pack, the way `cuepass` does. Keep **per-cue** results: the regulator's unit is the
+programme, but the fix is per cue.
+
+⚠️ **Scope discipline:** the same decision sets **no fixed accuracy rate for live and third-party
+programming**, so do not sell a live product against this clause. 🔵 **And the adjacent sale is the
+described-video strategy document that `BRP 2025-344` made due on 2026-09-17 — a deliverable with a date
+on it, which is the cheapest possible first engagement.**
+
+## Pattern 303 — Assembling an audio-description pipeline out of what actually exists (Global)
+
+**The tier is real for the first time, and it is pre-commercial.** Assemble, do not buy:
+
+1. **Shot segmentation and description.** `Jyxarthur/shot-by-shot` (**Apache-2.0**, 28★, ICCV 2025) is the
+   only peer-reviewed permissive generator and it is **film-grammar-aware and training-free** — the right
+   starting point precisely because it needs no training data you do not have.
+2. **Gap fitting, which is the actual hard part.** `qeoplkm/ad-pipeline-mvp` (**MIT**, 0★) is the only repo
+   that names it: narration must fit **between dialogue**. Budget this as the main engineering risk, not
+   the description quality.
+3. **Delivery form — and a licence fork in the road.** Standard AD mixes into an audio track. **Extended**
+   AD pauses the video, and the only open implementation of extended AD is `arnabdotorg/open-vtt`
+   (**AGPL-3.0**, 3★) 🔴 **which cannot enter a closed deliverable.** The permissive alternative is
+   **player-side**: `nfreear/audio-describe` (**MIT**, 1★) drives browser text-to-speech for extended AD.
+   ⇒ **Extended AD is available to you either as copyleft on the server or as MIT in the player. Choose
+   the player.**
+4. **Reference and comparison.** `microsoft/ai-audio-descriptions` (**57★**) is the most-starred piece on
+   the tier. ⚠️ **Its licence is UNMEASURED from this session — GitHub's API says MIT, and
+   `raw.githubusercontent.com` returns 404 for 14 licence paths, two branches, the exact default-branch
+   commit, `README.md` and `package.json` alike. Resolve the licence before any code from it is read.**
+5. **Evaluation.** `igorsterner/reframedeval` (**MIT**, 1★) is the nearest open AD evaluation harness.
+   It is an academic eval, not a compliance score — pair it with **P299** step 4.
+
+🔴 **What not to promise:** nothing in this stack establishes that generated AD *counts* under any quota.
+Ofcom's "poor quality will not count" sentence applies to AD exactly as to subtitles, and no regulator has
+accredited a generator. **Sell the pipeline as production tooling with a human in the loop, and sell the
+meter separately.**
+
+## Pattern 304 — The substrate-selection guard for this plane: eight checks, each of which caught something real this pass (Global)
+
+Run these before any repository enters a deliverable. **Every one of the eight fired at least once in
+pass 94**, which is why they are a pattern and not a checklist.
+
+1. **Reachability witness.** Never record a licence absence unless **at least one path in the same
+   repository returned 200**. `raw.githubusercontent.com` answers a missing file and an unreadable
+   repository with the identical `404` and 14-byte body. *(Caught `microsoft/ai-audio-descriptions`,
+   57★; exonerated three further repos; confirmed pass 93's one published absence.)*
+2. **`default_branch` from the search payload.** *(Caught `Dash-Industry-Forum/dash.js` at 5,557★, whose
+   default branch is `development`.)*
+3. **The manifest channel.** `package.json`, `pyproject.toml`, `composer.json`, `setup.py`, `Cargo.toml`,
+   `pom.xml`, `DESCRIPTION`. *(Resolved 5 `NOASSERTION` badges totalling 62,949★. Two manifests carried no
+   licence field, so it is a rescue and not a guarantee.)*
+4. **Expect a short-form notice.** A licence file that **names** the licence instead of reproducing it is
+   the Apache appendix's own recommended form and it defeats badge detection. *(video.js, hls.js, dash.js.)*
+5. **Probe the British spelling.** *(`TypesettingTools/Aegisub`, 2,086★, ships its grant at `LICENCE`.)*
+6. **Read the whole licence file, not its first clause.** *(Aegisub's single file carries **four** licences,
+   one of which is MPL-1.1 and rides into your build.)*
+7. **Measure length in CHARACTERS after folding typographic quotes.** *(A byte count made a
+   character-for-character canonical MIT file look 8 bytes off.)*
+8. **Never census a ≤4-character token or a verb phrase without a control.** *(`IMSC` returns 541 with
+   ~60 % contamination at the top; `TTML` ranks a 2,277★ lyrics visualiser first; **`described video` — the
+   CRTC's own statutory term — returns 36 repositories and ZERO on-plane**, because English reads it as a
+   gerund.)*

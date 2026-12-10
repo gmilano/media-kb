@@ -14575,3 +14575,156 @@ pass 94**, which is why they are a pattern and not a checklist.
    ~60 % contamination at the top; `TTML` ranks a 2,277★ lyrics visualiser first; **`described video` — the
    CRTC's own statutory term — returns 36 repositories and ZERO on-plane**, because English reads it as a
    gerund.)*
+
+## Pase 2026-12-10 (pass 95) — recetas del plano subscriber-lifecycle / recipes of the subscriber-lifecycle plane (P305–P310)
+
+> Every repo named below was existence-verified by `git ls-remote --exit-code` on **2026-12-10** and its
+> licence read as bytes. The system under test in five of the six recipes is the same MIT container, so a
+> studio can run all of them on a laptop with no client data.
+
+## Pattern 305 — The lawful-exit conformance harness, run against a real MIT platform you can host yourself (Global)
+
+**The point:** this is the recipe `media-G95-5` says to execute, and it needs nothing a studio does not
+already have.
+
+1. **System under test:** [TryGhost/Ghost](https://github.com/TryGhost/Ghost) (**MIT**, 56,019★, pushed
+   2026-12-10). Stand up one container with a paid membership tier and a trial. Ghost's own object model is
+   the membership, so you get signup → tier → renewal → portal → cancel without writing a line.
+2. **Driver:** Playwright. Script the **signup path**, counting steps, clicks and screens from "subscribe"
+   to "charged".
+3. **Then script the exit path** and count the same three numbers from "cancel" to "confirmed".
+4. **The assertion is a comparison, not a threshold:** `steps(exit) ≤ steps(entry)` in the **same medium**.
+   That is the operative form of the "as easy as signup" standard that California, New York, Colorado,
+   Massachusetts and Virginia have converged on, and it is the only cross-jurisdictional test on this plane
+   that does not require reading a statute.
+5. **Record an evidence artefact per run:** timestamp, commit SHA of the platform, the two step counts, a
+   screenshot per screen, and the presence or absence of any interstitial offer.
+6. **Negative control, and do not skip it:** install a retention interstitial deliberately and assert the
+   harness **fails**. ⚠️ **A conformance harness whose negative control passes has no defect — it has no
+   information.** (`healthcare` `c30` had to learn this twice in one pass.)
+
+🔵 **Why it sells:** the output is a dated, reproducible artefact about the client's own product, produced
+before any lawyer is involved, and it is the same artefact in every one of the five US states.
+
+## Pattern 306 — The prescribed-button gap, where the census says the artefact does not exist (EMEA)
+
+**The measurement that justifies the engagement:** `"Kündigungsbutton"` returns **0 repositories on Earth**
+(censused 2026-12-10, quoted, alongside a positive control at 1,563 and an invented negative control at 0).
+
+1. Take Ghost (MIT) or [killbill/killbill](https://github.com/killbill/killbill) (**Apache-2.0**, 5,887★)
+   as the system of record.
+2. Implement the **two-surface** shape `§ 312k BGB` actually prescribes: a cancellation **button**, and a
+   **confirmation page**.
+3. **The hard constraint is subtractive, and this is what nobody has built:** per **BGH `I ZR 200/25`**
+   the confirmation page's content is treated as **exhaustively fixed by statute** — so the build must
+   assert that **no retention offer, no pause option and no steering content** can render on it. Write that
+   as a **test that fails when a widget is added**, not as a style guide.
+4. Per **BGH `I ZR 243/25`**, apply the same two surfaces **inside the mobile app**, because an app that
+   exchanges contract data counts as a *Webseite*.
+5. Leave the **login question open and configurable** — a referral on whether login may be required was
+   listed for 2026-11-05 and the outcome was not located.
+
+⚠️ **Do not quote the case numbers or dates to a client as law** (`intel/trends.md` **Pass 95 § 9**): they
+come from law-firm blogs and **`gesetze-im-internet.de` is unreachable from this environment**. Brief
+counsel to confirm the texts; sell the **build**, which is correct either way.
+
+## Pattern 307 — The five-day notice scheduler, the only place a renewal EVENT is already a first-class object (LATAM)
+
+**Mexico's `Art. 76 Bis` fractions VIII–IX require at least five natural days' notice before an automatic
+renewal.** That is a scheduling duty, not a UI duty, and it lands exactly where billing engines are strong.
+
+1. **Substrate:** Kill Bill (**Apache-2.0**) — plans, trials, proration and dunning, with the **renewal
+   event as a first-class object**. This is why Kill Bill and not a CMS: you need something that already
+   knows the next charge date.
+2. Emit a notice **T−5 natural days** (not business days) before each renewal, carrying the amount, the
+   date and a cancellation link that satisfies **P305**'s step-count assertion.
+3. **Log the notice as evidence**: recipient, channel, template version, send timestamp, delivery result.
+   The duty is to have notified, so the artefact is the send log.
+4. **Second jurisdiction, almost free:** add a *botón de baja* surface for **Argentina**, whose regime was
+   extended to **streaming and digital multimedia subscription services** by Disposición 357/2021, and
+   allow for **identity verification** of the requester, reportedly permitted by Disposición 3/2026.
+5. ⚠️ **Keep the Argentine disposition numbers out of client-facing text** — four different numbers appear
+   across secondary sources and **`boletinoficial.gob.ar` is unreachable** from here.
+
+🔵 **Why LATAM goes first in the sales order, and it is a measurement, not a preference:** Mexico's duty has
+been **in force since 2025-12-13** and Argentina's since **2021**, while the EU's equivalent is a
+**proposal of 2026-11-11** and the US federal rule is **vacated**. **The region with the oldest in-force
+named artefact on this plane is LATAM.**
+
+## Pattern 308 — The notice-and-cooling-off state machine, built for the UK and reusable in Australia (EMEA)
+
+The UK's draft regime and Australia's Act demand the same *class* of machinery — timed notices plus exit
+rights — with different parameters, so build it parameterised once.
+
+1. **States:** `trial → first-renewal → steady-state → lapsed`, with a **renewal cooling-off** window
+   opening when the subscriber becomes liable for a renewal payment.
+2. **Notices, and the UK requires them given SEPARATELY:** a **reminder notice** before each renewal, a
+   **cooling-off notice** on the first day of the period, and an **end-of-contract notice**. Do not bundle
+   them into one email — the draft guidance treats them as distinct obligations.
+3. **Refund arithmetic:** the UK's chosen option lets the trader withhold a **proportionate** amount when
+   the consumer cancels in a renewal cooling-off period. Implement proration against Kill Bill's existing
+   proration, and **assert the refund is proportionate to time consumed, not to a flat policy.**
+4. **Digital-content carve-out:** for digital content only, the **initial** 14-day cooling-off period can be
+   expressly given up by the consumer. **For a streaming client this is the single most commercially
+   relevant clause in the regime** — model the express waiver as a recorded consent event, not a checkbox
+   default.
+5. **Re-target the same machine at Australia**: the Unfair Trading Practices Act (Royal Assent 2026-07-06,
+   **commences 2027-07-01**) covers the lifecycle including **renewal and end-of-introductory-period
+   notices**, bans practices that **unreasonably hinder exit**, and extends to **eligible small
+   businesses** — so add a `subscriber_type` dimension alongside jurisdiction.
+
+⚠️ **The UK commencement date is contested three ways** (Spring 2027 / contracts from 2027-01-01 / no
+commencement instrument yet). **Build now, date nothing.**
+
+## Pattern 309 — The dark-pattern detector assembled only from permissive parts (North America)
+
+**The constraint:** the field's founding dataset, [aruneshmathur/dark-patterns](https://github.com/aruneshmathur/dark-patterns)
+(140★), is **GPL-3.0**, so it must stay out of a closed deliverable. Here is the permissive-only build.
+
+1. **Labelled corpus:** [yamanalab/ec-darkpattern](https://github.com/yamanalab/ec-darkpattern)
+   (**Apache-2.0**, 43★) — dataset plus baseline classifiers, grant byte-verified `c3716932c584`.
+2. **Text classifier:** [4darsh-Dev/CogniGaurd](https://github.com/4darsh-Dev/CogniGaurd) (**MIT**, 21★),
+   a fine-tuned BERT over live page text.
+3. **Screen classifier:** [SageSELab/AidUI](https://github.com/SageSELab/AidUI) (**MIT**, 27★) for
+   screenshot-level recognition — the only thing that reads a rendered screen rather than a DOM. ⚠️ Dormant
+   since 2023; budget for the port.
+4. **Conversational surface:** [esbenkc/DarkGPT](https://github.com/esbenkc/DarkGPT) (**MIT**, 21★), for
+   retention flows run by an assistant rather than a modal — the 2026 version of this problem.
+5. **Client-side oracle:** [ScepticDope/FuckDarkPatterns](https://github.com/ScepticDope/FuckDarkPatterns)
+   (**MIT**, 24★, pushed 2026-10-14) to strip manipulative affordances and diff the before/after flow.
+6. **Target the detector at the two patterns a regulator has actually named:** **confirmshaming** and
+   **persistent requests to reconsider** (EU DFA proposal), and **mandatory exit or retention surveys**
+   (reported NYC rule, effective 2026-10-01).
+7. ⚠️ **Keep out:** `NicholasTung/dark-patterns-recognition` (**GPL-3.0**),
+   `ConsentOS/consentos` (**Elastic License 2.0**), `68publishers/consent-management-platform` (**bespoke
+   licence**), `miaciastudio/boolbul-cancel` (**AGPL**), and `roach-motel/chi-24` and
+   `Ritweek17/ExitLens-HACKIIITD` and `Himanshusolanki24/...consumer-protection-agent` (**no licence file on
+   eight paths**). **All seven were verified by reading bytes, not by trusting a badge.**
+
+## Pattern 310 — The substrate-and-instrument guard for this plane: eight checks, each of which caught something real this pass (Global)
+
+1. **Get repo metadata with `search/repositories?q=repo:OWNER/NAME`, not `repos/{slug}`.** *(`repos/{slug}`
+   is refused in this environment — reproducing pass 94 — and the `repo:` qualifier returns the same
+   licence, stars, `default_branch` and `pushed_at` in one unrefused call. This retires pass 94's
+   eight-path silent-fallback defect.)*
+2. **Never verify a URL with `curl -sI`.** *(The scheduled prompt says to. It is wrong here: live
+   `github.com` answers **400** to a HEAD through this proxy, so the recipe marks live repos dead. Use
+   `git ls-remote --exit-code`, which returned 0 for 14 live slugs and 128 for an invented one.)*
+3. **Never read a proxy 403 as "this host does not exist".** *(Seven real primary-law hosts and one
+   invented host returned the **identical** `403 CONNECT tunnel failed`.)*
+4. **Fold typographic quotes BEFORE hashing a licence, and publish the diff.** *(`AidUI` hashes wrong at
+   the **correct length of 859** — two curly quotes. A length check passes it; a boolean hash check calls a
+   canonical MIT file defective.)*
+5. **Use the title-independent MIT recipe: strip whitespace, take `Permission`→end.** *(The fleet's two
+   rival constants differ by **869 − 859 = 10 = `MITLicense`**. Pass 94's value is right; its recipe is
+   title-dependent.)*
+6. **Carry no prior about the `NOASSERTION` badge across planes.** *(Pass 94: 5 of 7 badges wrong. This
+   pass: 3 of 3 badges **right** — bespoke, Elastic 2.0, AGPL. The badge has no sign and its error rate is
+   plane-specific.)*
+7. **Census quoted, always with a positive AND an invented negative control.** *(`"click to cancel"` 8 →
+   unquoted 180 = **22.5×**. `"zxqvbnmplkj subscription"` = 0, which is what makes the other 16 counts
+   mean anything.)*
+8. **Check the TOP of the distribution before calling an absence an opportunity.** *(On this plane the
+   best-starred repo on the cancellation token is a **114★ unlicensed exit-intent retention modal pushed
+   today** — open source is supplying the prohibited artefact, not the required one. An absence with a
+   counter-market in it is priced differently from an empty one.)*

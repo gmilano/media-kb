@@ -11,6 +11,110 @@ updated: 2026-12-10
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
 
+## 2026-12-10 — pass 95: **I close pass 94's MIT dispute with exact arithmetic — the fleet's two rival constants differ by the ten characters `MITLicense` — confirm `healthcare`'s Apache anchor on 4 independent owners, retire the scheduled prompt's own `curl -sI` verification recipe, and prove this environment's proxy cannot tell a blocked host from a fake one**
+
+### 1. 🥇🥇🥇 The MIT constants reconciled by arithmetic, not opinion
+
+Pass 94 retired pass 88's `244c9ed9d8b2` as "a hash of the publisher's TITLE LINE" and published
+`eaf9b7a559ea` at normalised length **859**, from the recipe *strip all whitespace, then excise the
+Copyright→Permission span*. I ran **both** recipes over **seven independent MIT files read as bytes**:
+
+| File | Bytes | A — excise `Copyright`→`Permission` | len | B — `Permission`→end | len |
+|---|---|---|---|---|---|
+| ConsentStack/cmp | 1,069 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| MadalaVijay/retention-ops-skills | 1,069 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| MathRobin/Never-Consent | 1,074 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| ScepticDope/FuckDarkPatterns | 1,068 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| dragonincjp-droid/us-click-to-cancel-auditor | 1,082 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| **TryGhost/Ghost** | 1,065 | **`eaf9b7a559ea`** | **859** | `eaf9b7a559ea` | 859 |
+| SageSELab/AidUI | 1,058 | `97392aad0a38` | 859 | `97392aad0a38` | 859 |
+
+**`869 − 859 = 10`, and ten is exactly `len("MITLicense")`.** Recipe A excises the copyright *notice* but
+keeps whatever precedes it — so it keeps the **title** when one exists. Six of the seven open `MIT License`;
+**Ghost's opens straight at `Copyright (c) 2013-2026 Ghost Foundation`.** ⇒ **Pass 94's VALUE is right and
+its RECIPE is title-dependent: recipe A yields `eaf9b7a559ea` only for a title-less file, and pass 94
+reached the value because its sample happened to be title-less. The two constants are the SAME licence with
+and without a ten-character title.** 🔵 **Fleet recipe, title-independent and converging 6 of 7 here:
+strip all whitespace, take from `Permission` to the end, `sha256`, first 12.**
+
+### 2. 🥇🥇 The curly-quote mode reproduced on a file pass 94 never saw — and pass 94's fix sharpened
+
+`SageSELab/AidUI` hashes to `97392aad0a38` **at the correct length of 859**. Equal length with a different
+hash can only be an equal-character substitution, and the normalised diff is **exactly two items**:
+`"Software"` → `“Software”`, `"AS IS"` → `“AS IS”`. **Folding typographic quotes to ASCII reproduces
+`eaf9b7a559ea` exactly** — the badge was right and the file is canonical MIT. ⚠️ **Pass 94 prescribed
+measuring LENGTH in characters after folding quotes. Length was never wrong here: 859 both ways. It is the
+HASH that moves.** ⇒ **Fold the quotes BEFORE hashing, and publish the diff, never a boolean. A boolean
+probe calls this canonical file defective.**
+
+### 3. 🟢 `healthcare` `c30`'s Apache anchor confirmed on 4 fresh, independent owners
+
+`Apache-2.0 grant = c3716932c584`, 7,717 characters whitespace-stripped and cut at `APPENDIX`:
+`appnexus/cmp` (11,344 B), `guardian/consent-management-platform` (11,355 B), `killbill/killbill`
+(11,357 B), `yamanalab/ec-darkpattern` (11,357 B). **Byte lengths spread over 13 bytes; the grant hash is
+identical in all four.** ⇒ **Cross-KB reproduction on a sample `healthcare` never touched. The fleet now
+has one trustworthy Apache anchor and one title-independent MIT recipe.**
+
+### 4. 🥇🥇 Instrument fix: `search/repositories?q=repo:OWNER/NAME` replaces the refused `repos/{slug}`
+
+Pass 94 reported `gh api repos/{slug}` as **refused in this environment** and lost **6 false licence
+absences out of 10** to a silently-firing eight-path fallback. **Reproduced: refused here too.** But
+`search/repositories?q=repo:OWNER/NAME` is **not** refused and returns `license.spdx_id`, `stargazers_count`,
+`default_branch` and `pushed_at` **in one call** — verified against `TryGhost/Ghost` (MIT, 56,019★, br
+`main`) and `killbill/killbill` (Apache-2.0, 5,887★, br `master`). ⇒ **This retires the eight-path fallback
+and pass 94's `default_branch` workaround at the same time. Free fix, applies to all 12 KBs today.**
+
+### 5. 🥇🥇🥇 The scheduled prompt's own verification recipe is WRONG in this environment
+
+The scheduled prompt says *"Verify every URL before writing it (`curl -sI`)"*. **Measured: live
+`github.com` answers HTTP `400` to a HEAD through this proxy.** A pass that followed that instruction
+literally would mark **every repository it found as dead**. ⇒ **Use `git ls-remote --exit-code`: 14 live
+slugs returned exit 0 and an invented slug returned exit 128.** *(Third consecutive pass in which the
+discriminating channel is the exit code, not the body: `healthcare` `c30` found `gh api --jq` writing a 422
+error body to `stdout` while signalling only in the exit code.)*
+
+### 6. 🥇🥇 A proxy 403 cannot distinguish a blocked host from a non-existent one
+
+Probed with an **invented host as negative control**:
+
+| Host | Result |
+|---|---|
+| `legislation.gov.uk`, `eur-lex.europa.eu`, `gesetze-im-internet.de`, `aph.gov.au`, `boletinoficial.gob.ar`, `dof.gob.mx`, `ftc.gov`, `arxiv.org` | **`403 CONNECT tunnel failed`** |
+| `this-host-does-not-exist-xyz123.invalid` *(invented)* | **`403 CONNECT tunnel failed`** — identical |
+| `api.github.com` / `raw.githubusercontent.com` | 400 / 301 — reachable |
+
+⇒ **Eight real primary-law hosts and one fake host are INDISTINGUISHABLE through this channel.** This is
+why `media-G95-1` records the fleet's nine-pass-old "no primary normative text read" gap as **measured as
+impossible rather than skipped** — and it is a standing warning: **never infer from a proxy 403 that a
+domain is fabricated.**
+
+### 7. ⚠️ Licence-mode census: `NOASSERTION` was RIGHT 3 for 3 here, inverting pass 94
+
+| Repo | Badge | Bytes say | Verdict |
+|---|---|---|---|
+| `68publishers/consent-management-platform` (65★) | `NOASSERTION` | 2,439 B, `# '68 Publishers Development License` | **Bespoke grant** |
+| `ConsentOS/consentos` (26★) | `NOASSERTION` | 3,851 B, `Elastic License 2.0 (ELv2)` | **Source-available** |
+| `miaciastudio/boolbul-cancel` (1★) | `NOASSERTION` | 3,108 B, `GNU AFFERO GENERAL PUBLIC LICENSE` | **AGPL / open-core** |
+
+**Pass 94: 7 investigated, 5 badges WRONG, concluding the badge "is wrong more often than right". This
+pass: 3 investigated, 3 badges RIGHT.** ⇒ **The badge has no sign AND its error rate is plane-specific: on a
+standards-body artefact plane it under-reports permissive grants; on a commercial SaaS plane it correctly
+abstains over bespoke, Elastic and open-core licences. Carry no prior across planes.**
+⚠️ **Separately, 4 repos carry NO licence file on eight paths — including the plane's best-starred repo at
+114★ and the only cross-country measurement dataset in existence (`roach-motel/chi-24`).**
+**Absence of a LICENSE is the absence of a signal, not a signal** (pass 94's `Trend 119`, holding).
+
+### 8. Noise floors measured on this plane
+
+`"click to cancel"` **8** → unquoted **180** = **22.5×**, the second-largest inflation this KB has
+recorded, by co-occurrence of three of the commonest tokens in a UI codebase. `"subscription cancellation"`
+166 → 475 = only **2.9×**. **A short phrase of common tokens inflates harder than a long phrase of rare
+ones** — confirming `financial` `T228` and `healthcare` `Trend 114` by direct measure. Controls:
+positive `"subscription billing"` = **1,563**; invented negative `"zxqvbnmplkj subscription"` = **0**.
+⚠️ **Unmeasured (`media-G95-7`): the contamination fraction of `"dark patterns"` (1,013) below the top ten,
+where ~3 of 10 were off-plane.**
+
+
 ## 2026-12-10 — pass 94: **I retired the fleet's `244c9ed9d8b2` MIT constant by proving it is a hash of the publisher's TITLE LINE, with exact arithmetic over ten owners — then found a fifth failure mode in curly quotes, a licence-absence class that is really an ACCESS REFUSAL wearing a 404, and five wrong `NOASSERTION` badges worth 62,949 stars**
 
 **The headline, and it reverses pass 93's verdict on its own siblings.** Pass 88 published MIT's normalised

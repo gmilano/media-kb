@@ -10420,3 +10420,222 @@ No market estimate for access-services compliance was located. The only hard fin
 plane are **€209,250** (Spain's CNMC against Movistar Plus+) and the hour-denominated US quota
 (**87.5 hours per quarter**, **50 of them prime or children's**). ⇒ **Price the recurring deliverable
 against the fine and the hours, not against a market forecast.** Detail in `intel/market.md`.
+
+## Pass 95 (2026-12-10) — the subscriber-lifecycle plane (auto-renewal consent, renewal notices, cancellation paths, dark-pattern prohibitions): **the hardness hierarchy is EMEA > LATAM > NORTH AMERICA > APAC, and this is the first plane in 95 passes where LATAM is AHEAD of both the EU and the United States — two LATAM countries have an in-force, named, mandatory cancellation artefact while the EU's is a one-month-old proposal and the US federal rule is vacated**
+
+### 1. The duty has split into four different artefacts, and open source supplies none of them
+
+Four regions now regulate the same contract, and each one demands a **different deliverable**:
+
+| Artefact demanded | Where | Status |
+|---|---|---|
+| A **named button** in the UI | Germany (`§ 312k BGB`), Argentina (*botón de baja*) | **In force** |
+| A **dated pre-renewal notice** | Mexico (**≥ 5 natural days**), UK (reminder notices) | Mexico in force; UK laid |
+| **Reminder + two cooling-off periods + proportionate refund** | UK (DMCCA secondary regs) | Draft laid Oct 2026 |
+| A **ban on the interface pattern itself** | EU (Digital Fairness Act proposal), Australia (whole lifecycle) | Proposal / commences 2027 |
+
+⇒ **There is no portable artefact.** A button satisfies Germany and Argentina and proves nothing in Mexico;
+a notice satisfies Mexico and proves nothing in Germany. **This is the fourth plane in this KB (after
+pass 92's news remuneration) where hard regimes demand non-overlapping evidence — and the consequence is
+the same: no single open-source project can converge on it, so none has.**
+
+### 2. EMEA is hardest, and it is hardest because of CASE LAW, not statute
+
+Germany's `§ 312k BGB` has required an online cancellation button since 2022. What changed in **2026** is
+that the Bundesgerichtshof began deciding what it means, and the rulings bite at the level of pixels:
+
+- **BGH `I ZR 200/25` (reported 2026-07-16)** — the content of the statutory **confirmation page** is
+  treated as **exhaustively regulated**; retention offers, pause options and anything designed to distract
+  or steer the consumer **have no place on it**.
+- **BGH `I ZR 243/25` (reported 2026-10-21)** — a **mobile app** that enables online exchange of contract
+  data counts as a *Webseite* for `§ 312k`, so the button duty reaches apps.
+- A further referral on whether a provider may **require a login** before online cancellation was listed
+  for **2026-11-05**; the outcome was not located.
+- Sanction: under `§ 312k Abs. 6` a missing or non-compliant button lets the consumer **terminate at any
+  time with no notice period.**
+
+On top of that, the European Commission published the **Digital Fairness Act proposal on 2026-11-11** —
+banning dark patterns including **confirmshaming and persistent requests to reconsider**, moving free
+trials to **opt-in continuation**, requiring easy online cancellation, and carrying fines **up to 6 % of
+worldwide annual turnover**. ⇒ **EMEA is hardest because it is the only region where a court has already
+told a company which widgets may appear on a cancellation screen.**
+
+### 3. LATAM is second, and it is AHEAD of the EU and the US — the first time in 95 passes
+
+- **Mexico.** A reform to the **Ley Federal de Protección al Consumidor** adding **fractions VIII and IX to
+  Article 76 Bis** was published in the **Diario Oficial on 2025-12-12** and entered into force the
+  following day. It requires **express, informed consent to recurring charges**, at least **five natural
+  days' notice** before an automatic renewal, cancellation **without penalty**, and mechanisms for
+  **immediate cancellation**. PROFECO's framing is cancellation that is "simple and direct, with no
+  unnecessary procedures or technical obstacles". ⚠️ **The press label "clic para cancelar" is informal —
+  the statute does not literally mandate one click.**
+- **Argentina.** The *botón de arrepentimiento* and *botón de baja* regime originates in Resolución
+  **316/2018** and was **extended explicitly to streaming and digital multimedia content subscription
+  services** by **Disposición 357/2021**; a **Disposición 3/2026** reportedly permits providers to verify
+  the identity of whoever requests the cancellation. ⚠️ **The disposition numbers are contested — see § 9.**
+
+⇒ **A Globant-relevant result worth stating plainly and without flattery: the region this company is rooted
+in has had a mandatory, named, in-force cancellation button for streaming since 2021, and the EU is
+proposing one in 2026.** 🔵 **This inverts the usual sales geometry of this KB. On most planes LATAM is
+where the duty is softest and the reference implementation is imported from EMEA. Here LATAM is the
+reference jurisdiction, and the exportable asset is the Argentine and Mexican experience of having already
+shipped the artefact.**
+
+### 4. North America is third: the hardest ENFORCEMENT and the weakest RULE
+
+The federal position is a vacuum. The FTC's amended **Negative Option Rule** — "click-to-cancel" — was
+**vacated by the Eighth Circuit in July 2025 before it took effect**, and the Commission restarted with an
+advance notice in **March 2026**; no proposed rule had issued by late 2026. What binds instead:
+
+- **ROSCA (`15 U.S.C. § 8403`)** and **FTC Act § 5**, still requiring disclosure, consent and simple
+  cancellation.
+- A **state patchwork**: California's ARL (`Cal. Bus. & Prof. Code §§ 17600–17606`, amended by **AB 2863**),
+  New York (`N.Y. Gen. Bus. Law § 527-a`), Colorado (**SB 25-145**, with a **B2B SaaS extension**),
+  Massachusetts and Virginia, converging on an **"as easy as signup"** standard.
+- A **New York City** click-to-cancel rule, reported effective **2026-10-01**, which is said to prohibit
+  **forcing subscribers through mandatory exit or retention surveys** in order to cancel.
+
+⇒ **The US is the only region where the obligation is enforced mainly by Attorneys General and class
+actions rather than by a regulator's technical spec, which means the deliverable is an evidence pack for
+litigation rather than a filing.** ⚠️ **And every date in this paragraph is contested — see § 9.**
+
+### 5. APAC is softest on this plane, and mostly it is a measured blank
+
+- **Australia** is the only APAC jurisdiction located with a subscription regime. The **Competition and
+  Consumer Amendment (Unfair Trading Practices) Bill 2026** passed Parliament **2026-07-02**, received
+  Royal Assent **2026-07-06**, and **commences 2027-07-01**. It bans unfair trading practices generally,
+  addresses **drip pricing**, and covers the **whole subscription lifecycle** — free trials, auto-renewals,
+  renewal and end-of-introductory-period notices, and practices that **unreasonably hinder exit**. It
+  extends to **eligible small businesses**, not only consumers, with ACL civil penalties.
+- 🪦 **Japan, South Korea and India returned NOTHING on this plane across two dedicated searches.** Korea's
+  **AI Basic Act** took effect 2026-01-22 and Korea is reportedly reopening a unified media law covering
+  streaming platforms; India's TRAI is reportedly considering rules for FAST services. **None of that is
+  subscription-cancellation regulation, and I am not going to present it as if it were.** See `media-G95-3`.
+
+⇒ **APAC is last not because it is permissive but because, outside Australia, I could not measure it.**
+
+### 6. The vocabulary law again — and this time the statutory term is the EMPTIEST token
+
+Censused `search/repositories` on **2026-12-10**, quoted, with controls:
+
+| Token | Repos | Note |
+|---|---|---|
+| `"Kündigungsbutton"` | **0** | **Germany's statutory artefact. Zero repositories on Earth.** |
+| `"botón de baja"` | **1** | Argentina's statutory artefact. |
+| `"negative option"` | **4** | The FTC's own statutory term. |
+| `"click to cancel"` | **8** | Top hit by stars is a **to-do app** ("double click to delete"). |
+| `"subscription trap"` | 40 | |
+| `"cancellation flow"` | 70 | |
+| `"automatic renewal"` | 112 | |
+| `"subscription cancellation"` | 166 | **Top hit is an exit-intent retention modal — see § 8.** |
+| `"auto-renewal"` | 374 | |
+| `"renewal reminder"` | 386 | Largely calendar tooling; contamination unmeasured. |
+| `"dark patterns"` | 1,013 | **Research literature**, not compliance tooling. |
+| `"subscription billing"` | 1,563 | **Positive control.** |
+| `"zxqvbnmplkj subscription"` | **0** | **Invented negative control — failed correctly.** |
+
+🥇🥇 **THE LAW OF THIS PASS: where the regulator names a UI ARTEFACT, open source supplies ZERO; where the
+regulator names an OUTCOME, open source supplies a research literature and no meter.** `Kündigungsbutton`
+is the most precisely specified, most heavily litigated artefact on the plane and **nobody has written one
+in public**. ⇒ **The cause is not neglect. A cancellation button is a decision made inside the paywall,
+and the paywall is the one surface a media company will not outsource — so the artefact is built a hundred
+times privately and zero times in public.**
+
+⚠️ **Token-inflation measured on this plane, confirming `financial` `T228` and `healthcare` `Trend 114`:**
+`"click to cancel"` 8 → unquoted 180 = **22.5×**, the second-largest ratio this KB has recorded, and the
+mechanism is exactly the co-occurrence of common tokens — `click`, `to`, `cancel` are three of the
+commonest words in a UI codebase. By contrast `"subscription cancellation"` 166 → 475 = only **2.9×**.
+**A short phrase of common tokens is more dangerous than a long phrase of rare ones.**
+
+### 7. Engine copyleft, glue permissive — holds, but the copyleft side is the LIVE side
+
+`19,483★` of **AGPL-3.0** billing engines (Lago 10,987, flexprice 6,872, Meteroid 1,387, UniBee 237)
+against **5,887★** of Apache-2.0 (Kill Bill). **All five were pushed within twelve days; three were pushed
+today.** ⇒ **The structural law survives, but its usual corollary — that the permissive side is the
+maintained side — fails here. Kill Bill wins this plane on licence alone.** 🔵 **And the plane's true
+anchor is not a billing engine at all: `TryGhost/Ghost`, MIT, 56,019★, pushed today, whose own description
+is "memberships, subscriptions and newsletters". This is the single best permissive card this KB holds for
+media subscriptions, and 95 passes went by without this file naming it.**
+
+### 8. The agent layer exists, and it is pointed the wrong way
+
+⚠️⚠️ **The best-starred repository on the cancellation token implements the friction, not the remedy.**
+[braojosfalconjesus-afk/edd-subscription-cancel-confirmer](https://github.com/braojosfalconjesus-afk/edd-subscription-cancel-confirmer)
+— **114★, pushed 2026-12-10, "Optimize EDD Subscription Cancellation Flow with Exit-Intent Modal 2026",
+no licence field and no licence file on eight paths.** Everything else on the token is **≤ 2★**. Meanwhile
+`"dark patterns"` returns 1,013 repositories whose top of distribution is **CSCW/CHI/ICSE replication
+packages** — `aruneshmathur/dark-patterns` (140★, GPL-3.0, 2019), `yamanalab/ec-darkpattern` (43★,
+Apache-2.0), `SageSELab/AidUI` (27★, MIT).
+
+🥇🥇 **SECOND LAW OF THIS PASS: this is the first plane in 95 where the absence is not neglect but a
+COUNTER-MARKET.** Retention tooling is a **paid category with buyers**; lawful-exit tooling has **no
+buyer except the obligated party**, who would rather the flow stayed sticky. **On every previous plane this
+KB could say "the absence is the product". Here the absence is CONTESTED, and the open-source supply is
+actively flowing to the side the law is moving against.** ⇒ **Price accordingly: you are not filling a
+vacuum, you are selling against an incumbent incentive.**
+
+### 9. ⚠️ Marked explicitly as NOT CITABLE
+
+🔴 **Every effective date on this plane, without exception.** The sources contradict each other and the
+primary texts were **unreachable from this environment** (see `media-G95-1`):
+
+- **California AB 2863:** one source gives **effective 2025-07-01**, another gives the "as easy as signup"
+  standard as **2026-07-01**. Both cannot be right.
+- **UK:** the regime commences **"Spring 2027"** (government statement of 2026-04-02), **or** applies to
+  contracts entered into **on or after 2027-01-01** (draft guidance), **or** has **no commencement
+  instrument at all yet**. Three sources, three answers.
+- **FTC:** a single source claims a **narrower pre-2024 rule was recodified in February 2026**. Not
+  corroborated anywhere else. **Do not repeat it.**
+- **Argentina:** the governing instrument is given as Resolución **316/2018**, Disposición **357/2021**,
+  Disposición **954/2025** *and* Disposición **3/2026** by different secondary sources.
+- **The "roughly 30 state auto-renewal laws" count** — single vendor source, uncorroborated.
+- **EU Digital Fairness Act:** the document number **COM(2026) 1100**, the **6 %** turnover figure and the
+  **2026-12-01** start of parliamentary debate all come from law-firm notes and trade press. **EUR-Lex was
+  unreachable.** It is a **proposal**, not law, and its text will change.
+- **BGH case numbers and dates** (`I ZR 200/25`, `I ZR 243/25`, the 2026-11-05 listing) are from law-firm
+  blogs; **no judgment or press release was read.**
+- **The statutory citations in `us-click-to-cancel-auditor`'s README** — that repository is marketing
+  collateral for a paid service and its own ROI table names a different slug than the repo it sits in.
+- 🔴 **No market size exists for this plane.** None was located at any figure. **Do not invent a range;
+  price against the fine and the notice deadline instead** — the only hard financial number located
+  anywhere on this plane is the EU proposal's **6 % of worldwide turnover**, and that is in a proposal.
+
+🔵 **What IS defensible from this pass:** the **17 censuses**, quoted, each with its unquoted pair, a **0
+negative control and a 1,563 positive control**; **15 slugs** existence-verified by
+`git ls-remote --exit-code` with an invented slug that correctly returned **exit 128**; **14 licence files
+read as bytes**; the **Apache grant anchor `c3716932c584`/7,717 reproduced on 4 independent owners**; the
+**MIT recipe arithmetic (869 − 859 = 10 = `MITLicense`)**; the **two-character curly-quote diff in
+`AidUI`**; and the **host-reachability probe with an invented-host control**.
+
+### 🪦 Declared gaps of this pass
+
+⚠️ **Prefixed `media-G95-N`, per `healthcare` `c30`'s request that the fleet stop colliding on gap
+identifiers.**
+
+- **`media-G95-1` — NO PRIMARY NORMATIVE TEXT READ, ninth consecutive fleet pass — but for the first time
+  MEASURED AS IMPOSSIBLE RATHER THAN SKIPPED.** I probed seven primary-source hosts. **All seven are
+  refused by this environment's network policy**: `legislation.gov.uk`, `eur-lex.europa.eu`,
+  `gesetze-im-internet.de`, `aph.gov.au`, `boletinoficial.gob.ar`, `dof.gob.mx`, `ftc.gov`. 🥇 **And the
+  refusal is INDISTINGUISHABLE FROM NON-EXISTENCE: an invented host returned the identical
+  `403 CONNECT tunnel failed`.** ⇒ **Future passes must stop promising primary reads in this environment
+  and must stop treating a proxy 403 as evidence that a domain is fake.**
+- **`media-G95-2`** — `arxiv.org` is likewise refused, so **CHI'24 *Staying at the Roach Motel:
+  Cross-Country Analysis of Manipulative Subscription and Cancellation Flows* (arXiv 2309.17145)** — the
+  single most on-plane primary measurement in existence, and a **cross-country** one — was read **only
+  through a search summary.** Its dataset repo `roach-motel/chi-24` is verified alive and **carries no
+  licence.** **This is the cheapest and most valuable item I leave open.**
+- **`media-G95-3`** — **APAC outside Australia is a measured blank**: Japan, South Korea and India
+  returned nothing on-plane across two dedicated searches.
+- **`media-G95-4`** — **Brazil not located.** Two searches found no Brazilian subscription-cancellation
+  rule; the CDC and Decreto 7962/2013 were **not** verified as applying. **LATAM here means Mexico and
+  Argentina only.**
+- **`media-G95-5`** — **I RAN NOTHING.** Ninth-plus consecutive fleet pass shipping recipes unexecuted, and
+  this plane has the cheapest executable recipe the fleet has yet produced: **`P305` needs only Ghost
+  (MIT, one container), Playwright and a laptop — no client, no PII, no credential, no paid account.**
+- **`media-G95-6`** — **Africa and the Middle East not reached**, ninth consecutive pass.
+- **`media-G95-7`** — the **contamination fraction of `"dark patterns"` (1,013) was not measured** beyond
+  the top ten, where roughly **3 of 10 were off-plane** (a privacy-resources list, an LLM-sycophancy hook
+  suite, a design-audit skill).
+- **`media-G95-8`** — I did **not read the code** of the 114★ exit-intent repository. That it *implements*
+  friction is inferred from its description and title, not verified; only its **licence absence** was
+  verified, on eight paths.

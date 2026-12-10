@@ -8702,3 +8702,76 @@ named source, not as a measured fact.
 measures **what a buyer will reject**, and nothing in open source measures **what a regulator will count.**
 Those are different numbers against different texts, and the second one is now worth money in four regions.
 See `compose/patterns.md` **P299–P304**.
+
+## Pass 95 (2026-12-10) — the subscriber-lifecycle plane (auto-renewal consent, renewal notices, cancellation paths, dark-pattern prohibitions): **the first plane in 95 passes where open source supplies the PROHIBITED artefact instead of the required one — the best-starred repository on the cancellation token is an exit-intent retention modal, unlicensed, pushed today**
+
+**The plane.** Every streaming service, every publisher paywall and every membership newsletter is a
+negative-option contract: it renews unless the subscriber acts. In 2025–2026 four regions put named,
+testable duties on that renewal and on the exit path — a button in Germany and Argentina, a dated notice
+in Mexico, reminder notices and two cooling-off periods in the UK, a whole-lifecycle regime in Australia,
+and a proposed EU ban on the interface patterns themselves. This file asks the KB's usual question of that
+duty: **what can a studio start from?**
+
+### Tier 1 — Permissive, on-plane, and the honest answer is "the meter does not exist"
+
+⚠️ **Read this before the table.** There is **no agent on this plane** in the sense this file normally
+means: nothing takes a statute and returns a pass/fail on a cancellation path. What exists is a **research
+layer** that classifies manipulative interfaces, and it was built for e-commerce and for papers, not for
+compliance. The rows below are the substrate for a meter that nobody has written.
+
+| Agent / tool | Repo | License | ★ | Last push | What it actually does |
+|---|---|---|---|---|---|
+| AidUI | [SageSELab/AidUI](https://github.com/SageSELab/AidUI) | **MIT** (byte-verified; see note) | 27 | 2023-02-16 | ICSE'23 replication package: automated **recognition of dark patterns in UI screenshots**. The closest thing on Earth to a detector that reads a screen rather than a DOM. Research-grade, unmaintained since 2023. |
+| ec-darkpattern | [yamanalab/ec-darkpattern](https://github.com/yamanalab/ec-darkpattern) | **Apache-2.0** (grant byte-verified) | 43 | 2025-03-16 | IEEE BigData 2022 **dataset + baseline classifiers** for dark patterns in e-commerce text. The only permissive labelled corpus located. |
+| CogniGaurd | [4darsh-Dev/CogniGaurd](https://github.com/4darsh-Dev/CogniGaurd) | **MIT** | 21 | 2024-08-12 | Browser extension, **fine-tuned BERT** classifier for dark-pattern text on live pages. Permissive and embeddable; note the author's own spelling of the slug. |
+| DarkGPT | [esbenkc/DarkGPT](https://github.com/esbenkc/DarkGPT) | **MIT** | 21 | 2024-06-15 | Dark patterns in **chatbot** design. On-plane for the 2026 question of retention flows run by an assistant rather than a modal. |
+| FuckDarkPatterns | [ScepticDope/FuckDarkPatterns](https://github.com/ScepticDope/FuckDarkPatterns) | **MIT** | 24 | 2026-10-14 | Opinionated client-side undoing of manipulative interface decisions. **Pushed this quarter** — one of only two permissive on-plane repos that are alive in 2026. |
+| retention-ops-skills | [MadalaVijay/retention-ops-skills](https://github.com/MadalaVijay/retention-ops-skills) | **MIT** | 1 | 2026-10-19 | Agent skills for the **operational** side of retention: failed payments, renewal timing, winback, cancellation. The agentic layer of this plane in its entirety, at one star. |
+| us-click-to-cancel-auditor | [dragonincjp-droid/us-click-to-cancel-auditor](https://github.com/dragonincjp-droid/us-click-to-cancel-auditor) | **MIT** | 0 | 2026-11-25 | The **only repository on Earth that audits these statutes by name** (CA ARL/AB 2863, NY GBL § 527-a, NYC rule, CO SB 25-145, ROSCA). ⚠️ **Read the caveat below before citing it.** |
+
+🔵 **The `AidUI` licence note, because it is the instrument lesson of this pass.** GitHub badges it MIT; its
+LICENSE file opens `Copyright <2023> <SageSELab>` with no title line, is 1,058 B, and **fails a
+hash-based MIT check at the correct length of 859 characters**. Reading the bytes, the file differs from
+canonical MIT in **exactly two places**: `"Software"` → `“Software”` and `"AS IS"` → `“AS IS”`. Folding
+typographic quotes to ASCII reproduces the canonical invariant `eaf9b7a559ea` **exactly**. ⇒ **The badge
+was right, the licence is canonical MIT, and the defect was typographic. A length check passes this file
+and a hash check fails it — so a licence probe that reports a boolean reports a lie here.**
+
+### Tier 2 — On-plane, alive, and NOT usable as-is
+
+| Tool | Repo | License | ★ | Last push | Why it is Tier 2 |
+|---|---|---|---|---|---|
+| dark-patterns (11K-site crawl) | [aruneshmathur/dark-patterns](https://github.com/aruneshmathur/dark-patterns) | **GPL-3.0** | 140 | 2019-08-06 | The CSCW 2019 crawl of 11K shopping sites — the field's founding dataset. **Copyleft**, so it stays out of a closed deliverable. |
+| dark-patterns-recognition | [NicholasTung/dark-patterns-recognition](https://github.com/NicholasTung/dark-patterns-recognition) | **GPL-3.0** | 30 | 2022-01-25 | Chrome extension, dark-pattern text recognition. Copyleft, dormant since 2022. |
+| consumer-protection agent | [Himanshusolanki24/autonomous-dark-pattern-detection-and-consumer-protection-agent](https://github.com/Himanshusolanki24/autonomous-dark-pattern-detection-and-consumer-protection-agent) | **NO LICENCE FILE** | 1 | 2026-12-03 | Agentic detection of confirmshaming, roach motels and forced continuity — **the right idea, pushed last week, and legally unusable: no licence on eight paths.** |
+| ExitLens | [Ritweek17/ExitLens-HACKIIITD](https://github.com/Ritweek17/ExitLens-HACKIIITD) | **NO LICENCE FILE** | 1 | 2026-10-25 | Audits **cancellation friction**, evidence-linked and CCPA-mapped. A hackathon build with precisely the right output shape and no grant. |
+| boolbul-cancel | [miaciastudio/boolbul-cancel](https://github.com/miaciastudio/boolbul-cancel) | **AGPL** (badge `NOASSERTION`; file read) | 1 | 2026-12-05 | Self-described **open-core** in-app cancellation flow. The only thing resembling a compliant cancellation *product*, and its licence is the one a media client cannot take. |
+
+### Tier 3 — The finding that should change the pitch
+
+⚠️⚠️ **The best-starred repository on the cancellation token implements the friction, not the remedy.**
+A census of `"subscription cancellation"` returns **166 repositories**, and the top of that distribution by
+stars is
+[braojosfalconjesus-afk/edd-subscription-cancel-confirmer](https://github.com/braojosfalconjesus-afk/edd-subscription-cancel-confirmer)
+— **114★, pushed 2026-12-10 (today), described as "Optimize EDD Subscription Cancellation Flow with
+Exit-Intent Modal 2026", and carrying NO licence field and NO licence file on eight paths.** Everything
+else on that token is **≤ 2★**. ⇒ **On this plane open source supplies the artefact the EU proposal would
+ban and Germany's courts have already restricted, at 114 stars, and supplies the artefact four regions
+require at zero. This is the first plane in 95 passes where the absence is not neglect but a COUNTER-MARKET:
+retention tooling is a paid category, lawful-exit tooling is not.**
+
+⚠️ **The caveat on the only statute-aware auditor, because discovery is not verification.** The
+`us-click-to-cancel-auditor` README is legally specific and internally coherent — it names
+`Cal. Bus. & Prof. Code §§ 17600–17606`, `N.Y. Gen. Bus. Law § 527-a`, the **NYC rule effective
+2026-10-01**, `CO SB 25-145` with a **B2B extension effective 2026-02-16**, and `15 U.S.C. § 8403` — but it
+is **marketing collateral for a paid Apify actor with pay-per-event pricing**, it emits a
+`coldOutreachHook` for lead generation, and **its own ROI table cites a different slug
+(`healthy_addax/us-click-to-cancel-auditor`) than the repository it sits in.** The repo exists
+(`git ls-remote` exit 0) and its MIT file is canonical. **Use it as a checklist of statute names to verify
+elsewhere; do not use it as a compliance authority, and do not quote its effective dates** — see
+`intel/trends.md` **Pass 95 § 9** for the date contradictions.
+
+🔵 **What a studio should take from this file in one line:** the agent layer for subscriber lifecycle is
+**seven permissive repos, three of them dormant research, none of them a meter**, sitting under a duty that
+is in force in Mexico and Argentina today and dated in four more regions — while the only well-starred
+code on the token is the thing the law is coming for. See `compose/patterns.md` **P305–P310**.

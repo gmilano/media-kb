@@ -10,6 +10,75 @@ updated: 2026-12-10
 > which projects actually sustained momentum and which spiked and died.
 
 
+## 2026-12-10 — pass 95: the subscriber-lifecycle plane (auto-renewal, renewal notices, cancellation paths, dark-pattern bans) — **the first plane in 95 passes where open source supplies the PROHIBITED artefact and not the required one: the best-starred repo on the cancellation token is a 114★ unlicensed exit-intent retention modal, pushed today, while Germany's statutory cancellation button has ZERO repositories on Earth**
+
+**The plane.** Every streaming subscription and every paywall is a negative-option contract. Four regions
+now regulate its renewal and its exit — and they demand **four non-overlapping artefacts**: a named
+**button** (Germany `§ 312k BGB`, Argentina *botón de baja*), a dated **notice** (Mexico, ≥ **5 natural
+days**), **reminders plus two cooling-off periods** (UK draft regs), and an outright **ban on the interface
+pattern** (EU Digital Fairness Act proposal of **2026-11-11**, fines to **6 % of worldwide turnover**;
+Australia's Act, Royal Assent **2026-07-06**, commences **2027-07-01**).
+
+**The agent layer, measured.** Seven permissive on-plane repos exist and **not one is a meter**:
+`SageSELab/AidUI` (MIT, 27★, dormant 2023), `yamanalab/ec-darkpattern` (Apache-2.0, 43★),
+`4darsh-Dev/CogniGaurd` (MIT, 21★), `esbenkc/DarkGPT` (MIT, 21★),
+`ScepticDope/FuckDarkPatterns` (MIT, 24★, alive), `MadalaVijay/retention-ops-skills` (MIT, **1★** — the
+entire agentic layer of this plane), and `dragonincjp-droid/us-click-to-cancel-auditor` (MIT, **0★**).
+Nothing takes a statute and returns a pass/fail on an exit path.
+
+🥇🥇 **THE OBLIGATION ASYMMETRY, AND IT IS THE FINDING OF THIS PASS. Where the regulator names a UI
+ARTEFACT, open source supplies ZERO; where it names an OUTCOME, open source supplies a research literature
+and no meter.** `"Kündigungsbutton"` = **0 repos**; `"botón de baja"` = **1**; `"negative option"` (the
+FTC's own term) = **4**; `"click to cancel"` = **8**, whose top hit by stars is a **to-do app**. Against
+that: `"dark patterns"` = **1,013**, almost all CSCW/CHI/ICSE replication packages. ⇒ **The cause is not
+neglect: a cancellation button is a decision made inside the paywall, and the paywall is the one surface a
+media company will not outsource — so it is built a hundred times privately and zero times in public.**
+
+🥇🥇 **AND THE SECOND LAW, WHICH BREAKS THIS KB'S HOUSE ASSUMPTION. For 94 passes this file could say "the
+absence is the product". On this plane the absence is CONTESTED.**
+`braojosfalconjesus-afk/edd-subscription-cancel-confirmer` — **114★, pushed 2026-12-10, "Optimize EDD
+Subscription Cancellation Flow with Exit-Intent Modal 2026", NO licence field and NO licence file on eight
+paths** — is the best-starred repo on the cancellation token, and everything else on it is **≤ 2★**.
+⇒ **Retention tooling is a paid category with buyers; lawful-exit tooling has no buyer except the obligated
+party, who would rather the flow stayed sticky. You are not filling a vacuum — you are selling against an
+incumbent incentive, and the open-source supply is flowing to the side the law is moving against.**
+
+**The regional asymmetry, and it inverts this KB's usual geometry.** Hardness this pass:
+**EMEA > LATAM > NORTH AMERICA > APAC.**
+- **EMEA hardest because of CASE LAW, not statute:** the BGH spent 2026 deciding what `§ 312k` means and it
+  bites at pixel level — `I ZR 200/25` treats the confirmation page's content as **exhaustively fixed by
+  statute** (no retention offers, no pause options, no steering), and `I ZR 243/25` extends the button duty
+  **into mobile apps**. Sanction: termination at any time with no notice period.
+- 🔵 **LATAM is SECOND AND AHEAD OF BOTH THE EU AND THE US — the first time in 95 passes.** Mexico's
+  `Art. 76 Bis` VIII–IX has been **in force since 2025-12-13**; Argentina's *botón de baja* was extended to
+  **streaming** in **2021**. The EU's equivalent is a one-month-old **proposal** and the US federal rule is
+  **vacated**. **Stated as a measurement, not as flattery: the region with the oldest in-force named
+  artefact on this plane is LATAM, and the exportable asset is the experience of having already shipped
+  it.**
+- **North America third:** FTC Negative Option Rule **vacated July 2025**, re-noticed March 2026, nothing
+  proposed since; what binds is ROSCA, FTC Act § 5 and a state patchwork (CA ARL/AB 2863, NY GBL § 527-a,
+  CO SB 25-145 with a B2B extension, MA, VA) converging on **"as easy as signup"**, plus a reported **NYC**
+  rule effective **2026-10-01** said to ban **mandatory exit surveys**. The deliverable here is a
+  litigation evidence pack, not a filing.
+- 🪦 **APAC softest, and mostly a measured blank:** Australia only. **Japan, Korea and India returned
+  NOTHING on-plane across two dedicated searches** (`media-G95-3`).
+
+⚠️ **DISCOVER IS NOT VERIFY — and `healthcare` `c30` warned that `media` is where this would hurt. It did,
+in a new way.** The only repository on Earth that audits these statutes by name
+(`dragonincjp-droid/us-click-to-cancel-auditor`, MIT, 0★) **exists** — `git ls-remote` exit 0, canonical
+MIT bytes — and its README is legally specific and coherent. **But it is marketing collateral for a paid
+Apify actor with pay-per-event pricing, it emits a `coldOutreachHook` for lead generation, and its own ROI
+table cites a DIFFERENT SLUG (`healthy_addax/...`) than the repository it sits in.** ⇒ **The 2026 failure
+mode is not the invented repo pass 94 caught; it is the REAL repo whose authority is manufactured. Verify
+existence AND verify what the thing is FOR.**
+
+🔴 **Not citable from this pass: every effective date.** CA AB 2863 is given as both **2025-07-01** and
+**2026-07-01**; the UK regime as **Spring 2027**, **contracts from 2027-01-01**, *and* **no commencement
+instrument yet**; Argentina's instrument as **316/2018 / 357/2021 / 954/2025 / 3/2026**. **No market size
+for this plane exists at any figure** — price against the notice deadline and the 6 % fine ceiling instead.
+Full list in `intel/trends.md` **Pass 95 § 9**, gaps in `### 🪦 Declared gaps of this pass`.
+
+
 ## 2026-12-10 — pass 94: the access-services plane (subtitling, captioning, audio description, spoken subtitles) — **the first plane in 94 passes where the AGENT TIER IS NOT ZERO and the measured zero has moved to the MEASUREMENT: four regulators now say a bad subtitle does not count, and nothing in open source can score one**
 
 **What is new on this plane this week, and for once it is code as well as law.** The agentic tier that was

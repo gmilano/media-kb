@@ -3080,6 +3080,50 @@ it, and the buyer's budget line is different in each case.** ⚠️ **And do not
 scope: sources disagree on whether it binds the top-4 broadcast plus top-5 cable networks or all covered
 networks, and a Cornell note records § 79.1(i)(4) and (m)(6) as "delayed indefinitely" without saying what
 they cover.**
+
+#### Pass 95 (2026-12-10) — the subscriber-lifecycle layer in North America: **the hardest enforcement on Earth sitting on top of the weakest rule — the federal rule is vacated, and what binds is fifty states, one city and the plaintiffs' bar**
+
+**The regional fact that determines the deliverable.** The FTC's amended **Negative Option Rule**
+("click-to-cancel") was **vacated by the Eighth Circuit in July 2025 before it ever took effect**; the
+Commission restarted with an advance notice of proposed rulemaking in **March 2026** and had issued no
+proposed rule by late 2026. **There is therefore no federal technical specification to build against.**
+What binds instead is **ROSCA (`15 U.S.C. § 8403`)** and **FTC Act § 5**, plus a state patchwork that has
+converged on one testable sentence: cancellation must be **as easy as signup**, in the **same medium**.
+California's ARL (`Cal. Bus. & Prof. Code §§ 17600–17606`, amended by **AB 2863**) adds **separate express
+affirmative consent** to the renewal terms with consent records retained, and pre-billing and free-trial
+conversion disclosures; **New York** (`N.Y. Gen. Bus. Law § 527-a`), **Colorado** (**SB 25-145**, uniquely
+**extended to B2B SaaS**), **Massachusetts** and **Virginia** run parallel. A **New York City**
+click-to-cancel rule, reported effective **2026-10-01**, is said to go further than any state by
+prohibiting **mandatory exit or retention surveys** as a condition of cancelling.
+
+**Why this region is where the counter-market is visible.** The best-starred repository on the whole plane
+is a **US-market retention tool**: `braojosfalconjesus-afk/edd-subscription-cancel-confirmer`, **114★,
+pushed 2026-12-10, an exit-intent cancellation modal, with no licence file on eight paths.** The only
+repository that audits the US statutes by name, `dragonincjp-droid/us-click-to-cancel-auditor` (**MIT**,
+**0★**), is marketing collateral for a paid Apify actor. ⇒ **In the one region with the most enforcement,
+open source supplies the friction at 114 stars and the meter at zero.**
+
+##### Opportunities — subscriber lifecycle · North America
+
+**(1)** 🥇 **The step-count evidence pack, and it is one artefact for five states.** `steps(exit) ≤
+steps(entry)`, same medium, measured by a scripted harness and recorded with timestamps and screenshots —
+see `compose/patterns.md` **P305**. **Because there is no federal spec, a comparative measurement is
+strictly better than a checklist**: it is the operative form of "as easy as signup" in CA, NY, CO, MA and
+VA simultaneously, and it is the artefact a plaintiff's expert would produce. **(2)** 🥇 **The exit-survey
+assertion for New York City** — "no mandatory retention questionnaire on the cancellation path" is a single
+boolean a test can own, and the reported effective date has already passed. **(3)** **The consent-record
+build for California**: separate express affirmative consent to auto-renewal terms, stored as an immutable
+event with retention — this is a data-architecture engagement, not a UI one. **(4)** **Colorado's B2B
+extension** is the only place on Earth where these duties reach **commercial** contracts, which makes it
+the natural wedge into a client's enterprise and affiliate deals rather than its consumer app.
+
+🔵 **What NOT to sell here:** **a federal compliance product.** There is no federal rule, the FTC's
+rulemaking is unfinished, and a deliverable framed on it will be obsolete or wrong. **Frame the engagement
+as litigation-and-AG readiness**, because in this region the adjudicator is a court or a state Attorney
+General, not a regulator with a spec. ⚠️ **And do not put an effective date in a client deliverable:** CA
+AB 2863 is reported as effective **2025-07-01** by one source and **2026-07-01** by another, a single
+uncorroborated source claims the FTC **recodified a narrower rule in February 2026**, and
+**`ftc.gov` was unreachable from this environment** so no primary text was read.
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -6569,6 +6613,58 @@ desktop accessibility mods**.
 `"Untertitel" Barrierefreiheit` **1**. Nobody is publishing accessibility code under the words European
 broadcasters actually use — so a census in English will overstate this region's code, and a census in the
 local language will understate it to zero.**
+
+#### Pass 95 (2026-12-10) — the subscriber-lifecycle layer in EMEA: **the only region on Earth where a court has already ruled on which widgets may appear on a cancellation screen — and the statutory artefact it ruled about has ZERO repositories in public**
+
+**The regional fact that determines the deliverable.** Germany's **`§ 312k BGB`** has required an online
+cancellation **button** plus a **confirmation page** since 2022. What changed in **2026** is that the
+Bundesgerichtshof began saying what that means, and the holdings are subtractive and pixel-level:
+**`I ZR 200/25`** (reported 2026-07-16) treats the confirmation page's content as **exhaustively regulated
+by statute**, so **retention offers, pause options and any content designed to distract or steer the
+consumer have no place on it**; **`I ZR 243/25`** (reported 2026-10-21) holds that a **mobile app** which
+enables online exchange of contract data is a *Webseite* for `§ 312k`, pulling the duty into apps; and a
+referral on whether a provider may **require a login** before cancelling was listed for **2026-11-05**,
+outcome not located. The sanction is severe and self-executing: under `§ 312k Abs. 6` a missing or
+non-compliant button lets the consumer **terminate at any time with no notice period**.
+
+Above Germany sits the **Digital Fairness Act proposal, published 2026-11-11** — banning dark patterns
+including **confirmshaming** and **persistent requests to reconsider a choice**, moving **free trials to
+opt-in continuation** (the consumer is not bound unless they received a reminder and expressly agreed
+before the trial ends), requiring easy online cancellation, and carrying fines **up to 6 % of worldwide
+annual turnover** with direct Commission investigative powers in major cross-border cases. Beside it, the
+**UK's** draft **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026** were
+laid in **October 2026**, adding **reminder notices before each renewal**, an **initial** and a **renewal**
+**14-day cooling-off period**, a **proportionate refund** on renewal-period cancellation, and — the clause
+that matters most to a streaming client — an **express waiver of the initial cooling-off period available
+for digital content only**.
+
+**And the artefact does not exist in public.** A quoted census on 2026-12-10 returns
+**`"Kündigungsbutton"` = 0 repositories on Earth**, against a positive control of 1,563 and an invented
+negative control of 0. **The most precisely specified and most heavily litigated UI artefact on this plane
+has never been written in the open.**
+
+##### Opportunities — subscriber lifecycle · EMEA
+
+**(1)** 🥇🥇 **Build the prescribed button and its confirmation page as a tested, subtractive component**
+(`compose/patterns.md` **P306**) on **Ghost (MIT)** or **Kill Bill (Apache-2.0)**. The differentiator is
+that the BGH's constraint is **negative** — the test must **fail when a widget is added** — and no product
+in the category models that. **The census proves no competitor is shipping it.** **(2)** 🥇 **The
+app-surface extension:** `I ZR 243/25` means every German media app needs the same two surfaces, which is a
+second engagement on the same component. **(3)** 🥇 **The UK notice-and-cooling-off state machine**
+(**P308**) — reminder, cooling-off and end-of-contract notices given **separately**, plus proportionate
+refund arithmetic. **(4)** **The digital-content waiver as recorded consent**, not a default checkbox:
+for a streaming client this single clause decides whether a 14-day refund window exists at all, and it is
+the highest-value hour of advice on this plane. **(5)** **DFA readiness as a design review, not a
+compliance product** — confirmshaming and reconsideration prompts are already named, so auditing them now
+costs nothing and survives whatever the final text says.
+
+🔵 **What NOT to sell here:** **a dated compliance programme.** The UK commencement is given three ways
+(**Spring 2027**, **contracts entered into on or after 2027-01-01**, and **no commencement instrument
+appointed yet**), and the DFA is a **proposal** that Parliament began debating around 2026-12-01 and will
+amend. **Sell the build, which is correct under all versions; date nothing.** ⚠️ **And brief counsel to
+confirm every citation in this section from the primary texts: `eur-lex.europa.eu`,
+`gesetze-im-internet.de` and `legislation.gov.uk` were all unreachable from this environment, so the BGH
+case numbers, the DFA document number and the 6 % ceiling are from law-firm notes and trade press only.**
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -9980,6 +10076,50 @@ dateable, repeatable engagement.
 things — a percentage monitored live in Korea, a document filed quarterly in India — and no single product
 satisfies both.** ⚠️ **Japan was not measured on this plane: searches for MIC subtitling targets returned
 nothing usable, so Japan is recorded as UNMEASURED rather than as absent.**
+
+#### Pass 95 (2026-12-10) — the subscriber-lifecycle layer in APAC: **one jurisdiction legislated the most complete lifecycle regime on Earth and gave the market an eighteen-month runway — and the other three largest markets are a MEASURED BLANK, which I am recording as a blank rather than as coverage**
+
+**The regional fact that determines the deliverable.** **Australia** is the only APAC jurisdiction on this
+plane that could be measured. The **Competition and Consumer Amendment (Unfair Trading Practices) Bill
+2026** passed Parliament on **2026-07-02**, received **Royal Assent on 2026-07-06**, and **commences
+2027-07-01**. It is, on the material located, **the most complete subscription regime legislated anywhere**:
+a general prohibition on unfair trading practices, **drip-pricing** disclosure rules, and coverage of the
+**entire eligible-contract lifecycle** — free trials, auto-renewals, **renewal notices**, **end-of-
+introductory-period notices**, and a prohibition on practices that **unreasonably hinder a subscriber
+exiting**. Two features make it commercially distinctive: the subscription protections extend beyond
+consumers to **eligible small businesses**, and the penalties sit in the existing ACL civil-penalty regime,
+reported **up to A$100 million**.
+
+🪦 **And here is the blank, stated explicitly because silence would look like coverage.** **Japan, South
+Korea and India returned NOTHING on this plane across two dedicated searches.** What those searches did
+return is adjacent and must not be passed off as subscription regulation: Korea's **AI Basic Act** took
+effect **2026-01-22** and Korea is reportedly reopening a **unified media law** covering streaming
+platforms; India's **TRAI** is reportedly considering rules for **FAST** services and leaning on the
+**DPDP Act** rather than new AI statutes; China's short-drama sector is reported to use AI in over 95 % of
+Q1 2026 releases. **None of that is an auto-renewal, notice or cancellation duty.** Recorded as
+**`media-G95-3`**. ⇒ **APAC ranks last on this plane's hardness hierarchy not because it is permissive but
+because, outside Australia, I could not measure it.**
+
+##### Opportunities — subscriber lifecycle · APAC
+
+**(1)** 🥇🥇 **The eighteen-month runway is the opportunity, and it is rare.** Australia's duty is
+**legislated, dated and not yet in force** — the one configuration in which a studio can sell *readiness*
+with a statute to point at and no enforcement risk yet. **Nothing else on this plane in any region offers
+that**: EMEA's is litigated, LATAM's is in force, North America's is contested. **(2)** 🥇 **Re-target the
+UK state machine rather than building new** (`compose/patterns.md` **P308**): Australia needs the same
+timed-notice machinery, so add a `subscriber_type` dimension for **eligible small businesses** and a
+`jurisdiction` parameter. The second region costs a fraction of the first. **(3)** **Drip-pricing
+disclosure** is a separate, cheap, testable assertion on the signup path — the same harness that counts
+exit steps (**P305**) can assert that the first displayed price equals the charged price. **(4)** **For
+Japan, Korea and India: sell discovery, not compliance.** The honest offer is a jurisdictional scan, priced
+as research, because this pass could not establish that a duty exists.
+
+🔵 **What NOT to sell here:** **a pan-APAC subscription compliance product.** On the evidence located,
+**one** APAC jurisdiction has a subscription regime and it does not bind for another eighteen months.
+⚠️ **And do not infer a duty from the presence of AI or media regulation** — Korea's AI Basic Act and
+India's FAST consultations are real and are **not** about cancelling a subscription. **`aph.gov.au` was
+unreachable from this environment**, so the Australian dates come from law-firm notes and a Treasury media
+release, not from the Act.
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -13482,6 +13622,60 @@ with a named resolution behind it.
 ⚠️ **What NOT to do here:** do not transplant the EMEA or Canadian meter and present its percentages as
 LATAM obligations. **The duties are real, the texts are old, and the numbers are genuinely not published —
 inventing a denominator would be the single easiest way to mislead a client on this plane.**
+
+#### Pass 95 (2026-12-10) — the subscriber-lifecycle layer in LATAM: **the first plane in 95 passes where LATAM is AHEAD of both the EU and the United States — Mexico's duty has been in force for a year and Argentina has required a named cancellation button for streaming since 2021, while the EU's equivalent is a one-month-old proposal and the US federal rule is vacated**
+
+**The regional fact that determines the deliverable, and it reverses this file's usual geometry.** On most
+planes in this KB, LATAM is where the rule is softest and the reference implementation is imported from
+EMEA. **Here LATAM is the reference jurisdiction.**
+
+- **Mexico.** A reform to the **Ley Federal de Protección al Consumidor** inserting **fractions VIII and IX
+  into Article 76 Bis** was published in the **Diario Oficial de la Federación on 2025-12-12** and entered
+  into force the **following day**. It requires **express, informed consent** to recurring charges; where a
+  contract provides for **automatic renewal**, notice of at least **five natural days** beforehand and
+  cancellation **without penalty**; and **mechanisms for immediate cancellation**, so far as those do not
+  conflict with the rules governing the service itself. PROFECO's own framing is cancellation that is
+  **"simple and direct, with no unnecessary procedures or technical obstacles"**, and it notes pointedly
+  that **deleting an app does not stop the charges**. ⚠️ **The press label "clic para cancelar" is
+  informal: the statute does not literally mandate a single click**, and the Senate cited the FTC rule as a
+  model for a reform that outlived it.
+- **Argentina.** The *botón de arrepentimiento* and *botón de baja* regime originates in Resolución
+  **316/2018**, and was **extended expressly to streaming and digital multimedia content subscription
+  services** — alongside pre-paid savings, insurance and timeshare — by **Disposición 357/2021**. A
+  **Disposición 3/2026** reportedly permits providers to **verify the identity** of whoever requests the
+  cancellation or exercises the withdrawal right, which is the first refinement in the regime's lifetime
+  and a direct answer to the abuse objection a client will raise.
+- 🪦 **Brazil was NOT located.** Two searches found **no** Brazilian subscription-cancellation rule; the
+  **CDC** and **Decreto 7962/2013** were **not** verified as applying to this duty. **LATAM in this section
+  means Mexico and Argentina only** (`media-G95-4`), which is a real omission given Brazil is the
+  third-largest FAST market in the world.
+
+**And the artefact is almost absent from open source even here.** `"botón de baja"` returns **1
+repository** worldwide (quoted census, 2026-12-10). **Argentina has mandated a named button for streaming
+for five years and open source contains one repository that uses its name.**
+
+##### Opportunities — subscriber lifecycle · LATAM
+
+**(1)** 🥇🥇 **The five-day notice scheduler, which is the only duty on this entire plane that is a DATE
+rather than a widget** (`compose/patterns.md` **P307**). Build it on **Kill Bill (Apache-2.0)**, where the
+renewal event is already a first-class object: emit at **T−5 natural days** — not business days — log the
+send as evidence, and attach a cancellation link that satisfies the step-count test. **This is in force
+today, so it is remediation revenue, not readiness revenue.** **(2)** 🥇🥇 **Export the Argentine
+experience.** Argentina has operated a mandated named cancellation button for streaming since 2021.
+**That is five years of operational knowledge about a thing the EU is only now proposing and Germany is
+litigating** — and it is a genuinely LATAM-origin asset that sells into EMEA, which is the opposite of this
+KB's usual direction of trade. **(3)** 🥇 **The identity-verification pattern** reportedly allowed by
+Disposición 3/2026: the balance between "cancellation must be easy" and "the requester must be the
+subscriber" is unsolved everywhere, and Argentina is the only jurisdiction that has written an answer.
+Build it once, reuse it in Germany where the BGH is being asked the same question about requiring a login.
+**(4)** **Brazil as a scoped discovery**, priced as research, not as compliance — see the gap above.
+
+🔵 **What NOT to sell here:** **a deliverable that cites instrument numbers.** Secondary sources give
+Argentina's governing instrument as **316/2018**, **357/2021**, **954/2025** *and* **3/2026**, and
+**`boletinoficial.gob.ar` and `dof.gob.mx` were both unreachable from this environment**, so **no primary
+text was read**. Cite the **duty** — a button, and five days' notice — and have local counsel attach the
+numbers. ⚠️ **And do not generalise Mexico and Argentina to the region:** on the evidence of this pass,
+**two** LATAM countries have an in-force duty and Brazil is unmeasured.
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -19613,3 +19807,85 @@ independent owners with six negative controls**, and the arithmetic that retires
 **Apache-2.0 anchor `ddacef491153` confirmed on a sixth owner at a different byte count**; the
 **reachability-witness defect** and the **`curl -sI` false positive on an invented repository**; and
 `SubtitleEdit/subtitleedit` being **MIT, 15,273★ and pushed on the day of this pass**.
+
+## Market size — pass 95 addendum (2026-12-10): **this plane has NO market estimate anywhere on Earth, and the only hard financial numbers are a fine ceiling, a notice deadline and a penalty cap**
+
+**No market sizing for subscription-compliance tooling was located at any figure, from any source.** This
+is not a range that disperses, as the access-services plane's did — it is an absence. The hard numbers that
+exist on this plane are all **regulatory**, not commercial:
+
+| Number | What it is | Region |
+|---|---|---|
+| **6 % of worldwide annual turnover** | Maximum fine under the EU **Digital Fairness Act proposal** | EMEA |
+| **5 natural days** | Minimum pre-renewal notice, Mexico `Art. 76 Bis` fr. IX — **in force** | LATAM |
+| **14 days × 2** | Initial and renewal cooling-off periods, UK draft regulations | EMEA |
+| **A$100 million** | Reported ACL civil-penalty ceiling, Australia's Unfair Trading Practices Act | APAC |
+| **Termination at any time, no notice period** | Self-executing sanction, Germany `§ 312k Abs. 6` | EMEA |
+
+⇒ **Price the recurring deliverable against the notice deadline and the fine ceiling, never against a
+market forecast.** 🔵 **And note which of these is the strongest commercial lever: Germany's is not a fine
+at all — a defective button converts every subscription into one terminable at will, which is a revenue
+risk a CFO understands immediately and an order of magnitude easier to sell than a probability-weighted
+penalty.** ⚠️ **The 6 % and A$100M figures are from law-firm notes and trade press; no primary text was
+read (see the citability addendum below).**
+
+## Regional-insert pointer — pass 95 (2026-12-10): where this pass placed its subscriber-lifecycle opportunities
+
+### Opportunities by region — pointer
+
+This pass placed **one block inside each of the four regional sections** of `## Opportunities by region`
+above, each headed `#### Pass 95 (2026-12-10)` and carrying an
+`##### Opportunities — subscriber lifecycle · <REGION>` subsection:
+
+- **North America** — the step-count evidence pack for five states, the NYC exit-survey assertion, the
+  California consent record, and Colorado's unique B2B reach. *No federal spec exists; sell litigation and
+  AG readiness.*
+- **EMEA** — the prescribed button and its **subtractive** confirmation-page test, the app-surface
+  extension, the UK notice-and-cooling-off state machine, and the digital-content waiver. *Hardest region;
+  the only one where a court has ruled on widgets.*
+- **APAC** — Australia's **eighteen-month runway**, the cheapest second region for the UK state machine,
+  and drip-pricing assertions. *Japan, Korea and India are a declared blank.*
+- **LATAM** — the five-day notice scheduler (**in force, so remediation not readiness**), the export of
+  five years of Argentine operating experience into EMEA, and the identity-verification pattern. *Brazil
+  unmeasured.*
+
+🔵 **Hardness hierarchy for this plane: EMEA > LATAM > NORTH AMERICA > APAC.** **The ordering itself is
+the pass's most sellable sentence: LATAM outranks both the EU and the United States here, on the measured
+ground that its duty is in force and theirs is not.**
+
+## Citability & gaps — pass 95 addendum (2026-12-10): the subscriber-lifecycle plane
+
+🔴 **NOT CITABLE — every effective date on this plane, without exception.** CA **AB 2863** is reported
+effective **2025-07-01** and **2026-07-01** by different sources; the **UK** regime commences **Spring
+2027** *or* applies to contracts from **2027-01-01** *or* has **no commencement instrument yet**; a single
+uncorroborated source claims the **FTC recodified a narrower rule in February 2026**; Argentina's
+instrument is numbered **316/2018 / 357/2021 / 954/2025 / 3/2026** across four sources; the **EU DFA**
+document number **COM(2026) 1100**, its **6 %** ceiling and the **2026-12-01** debate date are from
+law-firm notes and trade press; the **BGH** case numbers `I ZR 200/25` and `I ZR 243/25` and the
+**2026-11-05** listing are from law-firm blogs with **no judgment or press release read**; the
+**"roughly 30 state auto-renewal laws"** count rests on one vendor source. 🔴 **And no market size exists
+for this plane at any figure — do not invent a range.**
+
+⚠️ **`media-G95-1` — the reason all of the above is uncitable, and it is now MEASURED rather than
+confessed.** Eight primary-source hosts were probed and **all eight are refused by this environment's
+network policy**: `legislation.gov.uk`, `eur-lex.europa.eu`, `gesetze-im-internet.de`, `aph.gov.au`,
+`boletinoficial.gob.ar`, `dof.gob.mx`, `ftc.gov`, `arxiv.org`. 🥇 **An invented host returned the
+IDENTICAL `403 CONNECT tunnel failed`, so this channel cannot distinguish a blocked host from a fake one.**
+⇒ **This is the ninth consecutive fleet pass with no primary normative text read, and the first to
+establish that it is not achievable here. Future passes should stop promising primary reads in this
+environment — and must never read a proxy 403 as evidence that a domain is fabricated.**
+
+⚠️ **`media-G95-2`** — the single most on-plane primary measurement that exists, the CHI'24 study
+*Staying at the Roach Motel: Cross-Country Analysis of Manipulative Subscription and Cancellation Flows*
+(**arXiv 2309.17145**) — a **cross-country** study, exactly matching this file's regional structure — was
+read **only through a search summary** because `arxiv.org` is refused. Its dataset repository
+`roach-motel/chi-24` is **verified alive and carries no licence file on eight paths**, so it could not be
+redistributed in a deliverable even if read. **This is the cheapest and highest-value item left open.**
+
+🔵 **What IS defensible in this addendum:** the **17 quoted censuses** with their unquoted pairs, a **0
+invented negative control** and a **1,563 positive control**; **15 slugs** existence-verified by
+`git ls-remote --exit-code` with an invented slug correctly returning **exit 128**; **14 licence files read
+as bytes**; the **Apache-2.0 grant anchor `c3716932c584`/7,717 reproduced across 4 independent owners**;
+the **MIT recipe arithmetic `869 − 859 = 10 = len("MITLicense")`**; and the **two-character curly-quote
+diff** that explains `SageSELab/AidUI`. **Every repository, star count, licence and push date in this
+pass's sections is point-in-time 2026-12-10 and was read, not inferred.**

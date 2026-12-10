@@ -4893,3 +4893,52 @@ source. That absence is the product, and it is the subject of `compose/patterns.
 permissive player (Apache-2.0 / BSD-3) + a permissive authoring tool (MIT) + the public-domain ACR schema
 + a quota-and-quality meter written net-new.** Three of the four exist and are free; the fourth is the
 engagement.
+
+## Pass 95 (2026-12-10) — platforms for the subscriber-lifecycle plane: **for once the vertical platform EXISTS, is MIT, is pushed daily and already owns the whole lifecycle — the gap is not the platform, it is that no platform models a JURISDICTION**
+
+**The shape of this layer, in one sentence.** Unlike almost every regulated plane this KB has worked, a
+studio does not have to invent the system under test: a publisher's subscriber lifecycle is a solved,
+permissively-licensed, actively-developed product category. **What no product in the category models is
+*which country's rules the exit path must satisfy*.**
+
+| Platform | Repo | License | ★ | Last push | What it gives you on this plane |
+|---|---|---|---|---|---|
+| **Ghost** | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | **MIT** | **56,019** | **2026-12-10** | 🥇 **The Odoo of this plane.** A complete publishing platform whose core object *is* the membership: tiers, trials, Stripe-backed recurring charges, member portal, self-service cancellation. **MIT**, so a studio can fork it, instrument it and ship the result closed. **This is the system under test for every recipe in `compose/patterns.md` P305–P310.** |
+| **Kill Bill** | [killbill/killbill](https://github.com/killbill/killbill) | **Apache-2.0** | 5,887 | 2026-12-10 | The billing substrate when the client already has a front end: plans, trials, proration, dunning. **The renewal event — the thing a notice duty attaches to — is a first-class object here**, which is exactly what you need to emit a dated reminder. |
+| **Lago** | [getlago/lago](https://github.com/getlago/lago) | **AGPL-3.0** | 10,987 | 2026-12-10 | The most-starred open billing engine, and **off the table for a closed deliverable**. Worth naming to the client precisely so they do not discover the licence after the pilot. |
+| **flexprice** | [flexprice/flexprice](https://github.com/flexprice/flexprice) | **AGPL-3.0** | 6,872 | 2026-12-10 | Same category, same licence problem. |
+| **Meteroid** | [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) | **AGPL-3.0** | 1,387 | 2026-12-10 | Markets itself as "actually open-source" rather than open-core — **and is still AGPL, which is the licence, not the marketing.** |
+| **UniBee** | [UniBee-Billing/unibee](https://github.com/UniBee-Billing/unibee) | **AGPL-3.0** | 237 | 2026-11-29 | Subscription management, AGPL. |
+| **Odoo (Subscriptions)** | [odoo/odoo](https://github.com/odoo/odoo) | ⚠️ badge `NOASSERTION`, open-core (LGPL community / proprietary Enterprise) | 56,427 | 2026-12-10 | The ERP comparison this file exists to make. Recurring billing and subscription lifecycle inside a broader ERP; **the split-edition licence is the thing to check before promising a deliverable.** |
+| **boolbul-cancel** | [miaciastudio/boolbul-cancel](https://github.com/miaciastudio/boolbul-cancel) | **AGPL** (badge `NOASSERTION`; file read) | 1 | 2026-12-05 | The only thing in the world shaped like a *cancellation-flow product*. Self-described open-core, AGPL, one star. **Its existence is the proof the category is forming; its licence is why it cannot be the answer.** |
+
+### The consent/preference tier, which is where a media company's own code already lives
+
+| Platform | Repo | License | ★ | Last push | Note |
+|---|---|---|---|---|---|
+| Guardian CMP | [guardian/consent-management-platform](https://github.com/guardian/consent-management-platform) | **Apache-2.0** | 30 | 2026-12-06 | 🔵 **A newspaper maintaining its own permissive consent platform in public.** The precedent to cite when a broadcaster asks whether anyone in media actually open-sources this layer. |
+| AppNexus CMP | [appnexus/cmp](https://github.com/appnexus/cmp) | **Apache-2.0** | 83 | 2022-12-09 | Reference implementation; dormant. |
+| 68publishers CMP | [68publishers/consent-management-platform](https://github.com/68publishers/consent-management-platform) | ⚠️ **bespoke "'68 Publishers Development License"** | 65 | 2026-11-19 | Alive and well-built, and **the licence is one nobody has reviewed.** Keep out of a client stack until counsel reads 2,439 bytes. |
+| ConsentOS | [ConsentOS/consentos](https://github.com/ConsentOS/consentos) | ⚠️ **Elastic License 2.0** | 26 | 2026-10-24 | Self-hosted, "privacy-first", **source-available not open source.** |
+
+### ⚠️ The gap, stated precisely
+
+**Ghost, Kill Bill and the four AGPL engines together give you: a plan, a renewal date, a charge, a portal
+and a cancel endpoint. Not one of them gives you:**
+
+1. **A jurisdiction field on the subscriber** that selects which exit rules apply.
+2. **A renewal-notice scheduler with a statutory lead time** — Mexico requires at least **five natural
+   days** before an automatic renewal; the UK draft regime requires reminder notices before each renewal,
+   given **separately** from cooling-off and end-of-contract notices.
+3. **A cancellation path that can be proven** — no event log shaped as evidence that the exit took the same
+   medium, the same number of steps, and offered no retention interstitial.
+4. **Any model of a prescribed button.** Germany's `§ 312k BGB` requires a cancellation button and a
+   confirmation page whose content the BGH has now treated as **exhaustively fixed by statute**; Argentina
+   requires a *botón de baja*. **A census of `"Kündigungsbutton"` returns ZERO repositories on Earth, and
+   `"botón de baja"` returns ONE.**
+
+🟢 **The honest substitute to propose this quarter**, in the shape this file has used since pass 92:
+**Ghost (MIT) or Kill Bill (Apache-2.0) as the system of record + a jurisdiction table written net-new + a
+notice scheduler written net-new + a cancellation-path conformance harness written net-new.** **One of the
+four exists, is free, and is pushed daily. The other three are the engagement** — and unlike most planes in
+this KB, the client can see the first one running on their own content before signing anything.

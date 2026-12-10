@@ -9431,3 +9431,101 @@ above plus `GSA/openacr`), **totalling 62,949 ★, in roughly thirty HTTP calls 
 four-licence file, `w3c/imsc`'s 152-byte document-licence pointer). ⇒ **7 investigated, 5 wrong, 2 right.
 The badge still has no sign — but on THIS plane it is wrong more often than right, and the cheapest single
 channel to beat it is `package.json`, exactly as `healthcare` `c29` nominated for `media`.**
+
+## Pass 95 (2026-12-10) — the subscriber-lifecycle substrate: **the charging layer is huge, alive and splits cleanly — one MIT publishing platform at 56,019★ and one Apache billing engine carry the whole permissive side, against 19,483★ of AGPL billing engines — and I close pass 94's MIT dispute with exact arithmetic: the two rival fleet constants differ by the ten characters `MITLicense`**
+
+> All rows verified **2026-12-10**: existence by `git ls-remote --exit-code` (with an invented-slug negative
+> control that correctly returned exit 128), metadata by GitHub `search/repositories`, and **licence by
+> reading the LICENSE file over `raw.githubusercontent.com` for every row** — never from the badge alone.
+
+### The substrate, by layer
+
+| Repo | License | ★ | Last push | Layer and why it matters here |
+|---|---|---|---|---|
+| [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | **MIT** (byte-verified, canonical) | **56,019** | **2026-12-10** | 🥇 **The anchor of this plane and the best permissive card this KB holds for media subscriptions.** Its own description is "memberships, subscriptions and newsletters". A real publisher-side subscriber lifecycle — signup, plan, renewal, cancel — under MIT, pushed today. |
+| [killbill/killbill](https://github.com/killbill/killbill) | **Apache-2.0** (grant byte-verified) | 5,887 | 2026-12-10 | The permissive **billing** anchor: plans, trials, proration, dunning, invoicing. Pushed today. Where the renewal event actually lives. |
+| [killbill/killbill-admin-ui](https://github.com/killbill/killbill-admin-ui) | **MIT** | 70 | 2026-12-10 | Admin UI engine for Kill Bill — the operator-side surface a cancellation audit has to drive. |
+| [guardian/consent-management-platform](https://github.com/guardian/consent-management-platform) | **Apache-2.0** (grant byte-verified) | 30 | **2026-12-06** | 🔵 **A national newspaper's own consent platform, permissive and alive.** The nearest thing on this plane to a media company publishing its own consent/preference substrate. |
+| [appnexus/cmp](https://github.com/appnexus/cmp) | **Apache-2.0** (grant byte-verified) | 83 | 2022-12-09 | Consent Management Platform reference implementation. Dormant, but the permissive reference shape for recorded consent. |
+| [MathRobin/Never-Consent](https://github.com/MathRobin/Never-Consent) | **MIT** (byte-verified) | 257 | 2021-11-30 | The adversary's tool, and therefore the test oracle: it defeats consent widgets. Useful as a **negative control** against your own flow. |
+| [ConsentStack/cmp](https://github.com/ConsentStack/cmp) | **MIT** (byte-verified) | 25 | 2018-09-05 | Developer-focused consent management. Dormant since 2018; cited for licence shape, not for use. |
+| [roach-motel/chi-24](https://github.com/roach-motel/chi-24) | ⚠️ **NO LICENCE FILE** | 1 | 2024-10-16 | Data for the CHI'24 paper *Staying at the Roach Motel: Cross-Country Analysis of Manipulative Subscription and Cancellation Flows* — **the single most on-plane measurement that exists, and it cannot be redistributed in a client deliverable.** |
+
+### The licence shape of the charging layer — and it is the inverse of what this KB usually finds
+
+| Engine | License | ★ | Last push |
+|---|---|---|---|
+| [getlago/lago](https://github.com/getlago/lago) | **AGPL-3.0** | 10,987 | 2026-12-10 |
+| [flexprice/flexprice](https://github.com/flexprice/flexprice) | **AGPL-3.0** | 6,872 | 2026-12-10 |
+| [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) | **AGPL-3.0** | 1,387 | 2026-12-10 |
+| [UniBee-Billing/unibee](https://github.com/UniBee-Billing/unibee) | **AGPL-3.0** | 237 | 2026-11-29 |
+
+⇒ **19,483★ of AGPL-3.0 against 5,887★ of Apache-2.0 in the same category, all five pushed within twelve
+days.** The usual structural law of this KB — *engine copyleft, glue permissive* — **holds here, but with a
+twist that matters commercially: the copyleft side is not the dormant side.** All four AGPL engines are
+alive and three were pushed today. **Kill Bill is not winning on activity; it is winning on licence.**
+
+### 🧪 The metrology: I close pass 94's MIT dispute with arithmetic, not opinion
+
+Pass 94 retired pass 88's constant `244c9ed9d8b2` as "a hash of the publisher's TITLE LINE" and published
+a replacement, `eaf9b7a559ea` at normalised length **859**, from the recipe *strip all whitespace first,
+then excise the Copyright-to-Permission span*. **I ran both recipes over seven independent MIT files read
+as bytes this pass. The result settles it, and it is not quite what pass 94 wrote.**
+
+| File | Bytes | Recipe A — *excise `Copyright`→`Permission`* | len | Recipe B — *`Permission`→end* | len |
+|---|---|---|---|---|---|
+| ConsentStack/cmp | 1,069 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| MadalaVijay/retention-ops-skills | 1,069 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| MathRobin/Never-Consent | 1,074 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| ScepticDope/FuckDarkPatterns | 1,068 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| dragonincjp-droid/us-click-to-cancel-auditor | 1,082 | `244c9ed9d8b2` | 869 | `eaf9b7a559ea` | 859 |
+| **TryGhost/Ghost** | 1,065 | **`eaf9b7a559ea`** | **859** | `eaf9b7a559ea` | 859 |
+| SageSELab/AidUI | 1,058 | `97392aad0a38` | 859 | `97392aad0a38` | 859 |
+
+🥇🥇🥇 **The law, with the arithmetic.** `869 − 859 = 10`, and **ten is exactly the length of the string
+`MITLicense`.** Recipe A excises the copyright *notice* but leaves whatever precedes it, so it keeps the
+title when a title exists. Six of these seven files begin `MIT License`; **Ghost's does not** — it opens
+straight at `Copyright (c) 2013-2026 Ghost Foundation`. ⇒ **Pass 94's VALUE is right and pass 94's RECIPE
+is title-dependent: recipe A returns `eaf9b7a559ea` only for a title-less file, and pass 94 reached the
+value because its sample happened to be title-less. `244c9ed9d8b2` and `eaf9b7a559ea` are the SAME licence
+with and without a ten-character title.** 🔵 **Use recipe B — strip all whitespace, take from `Permission`
+to the end. It is the only one of the two that is title-independent, and it converges 6 of 7 here.**
+
+🔵 **And the seventh file is the lesson about booleans.** `SageSELab/AidUI` hashes to `97392aad0a38`
+**at the correct length of 859** — equal length, different hash, which can only mean a substitution of
+equal character count. Diffing the normalised bodies gives **exactly two differences**: `"Software"` →
+`“Software”` and `"AS IS"` → `“AS IS”`. **Folding typographic quotes to ASCII reproduces `eaf9b7a559ea`
+exactly.** ⇒ **This is an independent reproduction of pass 94's curly-quote failure mode on a file pass 94
+never saw, and it sharpens pass 94's own fix: pass 94 prescribed measuring LENGTH after folding quotes, but
+length was never wrong here — 859 both ways. It is the HASH that moves. Fold the quotes before hashing,
+and publish the diff, never a boolean.**
+
+🟢 **The Apache anchor reproduces 4 of 4 on files it has never seen.** `healthcare` `c30` published
+`Apache-2.0 grant = c3716932c584`, 7,717 characters whitespace-stripped and cut at `APPENDIX`. Against
+`appnexus/cmp` (11,344 B), `guardian/consent-management-platform` (11,355 B), `killbill/killbill`
+(11,357 B) and `yamanalab/ec-darkpattern` (11,357 B) — **four independent owners, byte lengths spread over
+13 bytes — the grant hash is `c3716932c584` at length 7,717 in all four.** ⇒ **Cross-KB confirmation on a
+fresh sample. The fleet now has one Apache anchor it can trust and one title-independent MIT recipe.**
+
+### ⚠️ Three badge investigations, and this plane inverts pass 94's result
+
+| Repo | Badge | What the bytes say | Verdict |
+|---|---|---|---|
+| [68publishers/consent-management-platform](https://github.com/68publishers/consent-management-platform) | `NOASSERTION` | `LICENSE.md`, 2,439 B, opens `# '68 Publishers Development License` | **Bespoke licence. Not a standard grant. Badge correct to abstain.** |
+| [ConsentOS/consentos](https://github.com/ConsentOS/consentos) | `NOASSERTION` | `LICENSE`, 3,851 B, opens `Elastic License 2.0 (ELv2)` | **Source-available, not open source. Badge correct to abstain.** |
+| [miaciastudio/boolbul-cancel](https://github.com/miaciastudio/boolbul-cancel) | `NOASSERTION` | `LICENSE`, 3,108 B, opens `GNU AFFERO GENERAL PUBLIC LICENSE` | **AGPL. Badge correct to abstain; the project calls itself "open-core".** |
+
+🥇 **Pass 94 investigated 7 `NOASSERTION` badges on the access-services plane and found 5 of them WRONG,
+concluding the badge "is wrong more often than right". On this plane I investigated 3 and the badge was
+RIGHT 3 for 3** — each one abstaining over a genuinely non-standard grant. ⇒ **The badge has no sign, and
+the sign is not even stable across planes: on an artefact plane built by standards bodies it under-reports
+permissive grants, and on a commercial SaaS plane it correctly flags bespoke, Elastic and open-core
+licences. Read the file; never carry another pass's prior about the badge into a new plane.**
+
+🟢 **Score for the pass: 14 licence files read by bytes, 15 slugs existence-verified with a negative
+control that failed correctly, 4/4 Apache grants anchored, 7/7 MIT files resolved after quote folding, 3/3
+`NOASSERTION` badges confirmed correct, and 2 repositories at 114★ and 1★ found to carry no licence at all
+on eight paths.** ⚠️ **And one instrument fix worth more than all of it: `repos/{slug}` is refused in this
+environment, exactly as pass 94 reported — but `search/repositories?q=repo:OWNER/NAME` returns the same
+licence, stars, `default_branch` and `pushed_at` in one call and is NOT refused.** See
+`repos/trending.md` for the full instrument note.

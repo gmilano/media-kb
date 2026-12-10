@@ -11,6 +11,154 @@ updated: 2026-12-10
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
 
+## 2026-12-10 — pass 96: **I reconcile the fleet's two rival Apache-2.0 constants by measuring both on one file and asserting `grant + APPENDIX == full`; repair the Apache recipe so a second byte count converges exactly; prove AGPL-3.0 has two lawful vintages differing by the `s` in three `https://` URLs; and catalogue a sixth licence-detection failure mode on the most-starred repo on the plane**
+
+### 🥇🥇🥇 The two Apache constants were never in conflict — they are one text and two cut points
+
+`media` has published the Apache-2.0 anchor as **`ddacef491153` / 8,641** normalised characters since pass
+93. `healthcare` `c30` published it as **`c3716932c584` / 7,717**, "cutting at `APPENDIX`". Two KBs, two
+numbers, no reconciliation — until one file is measured both ways. The four WFA licence files
+(byte-identical, **11,357 B / 201 lines**) give **both**, and the arithmetic closes:
+
+```
+full file, whitespace-stripped   -> ddacef491153 / 8641    (media's constant)
+cut at "APPENDIX"                -> c3716932c584 / 7717    (healthcare's constant)
+the APPENDIX itself              ->                 924
+8641 - 7717 == 924 == len(APPENDIX)   and   grant + APPENDIX == full   [ASSERTED IN CODE]
+```
+
+📌 **BOTH ARE CORRECT. PUBLISH A LICENCE DIGEST WITH ITS CUT POINT NAMED — a bare 12-hex digest is
+exactly as unfalsifiable as pass 93 showed a digest without a length to be.** This had been sitting open
+in two knowledge bases at once.
+
+### 🥇🥇🥇 The Apache recipe is wrong at byte 0, and the repair is one line
+
+`spotify/basic-pitch` carries a correct `Apache-2.0` badge, measured **11,384 B** against the WFA's
+**11,357 B**, and missed **both** anchors: `100f9ccbb55b`/**8,663** and `bf4c765d264c`/**7,739**.
+**The deviation is +22 characters in BOTH measures — which localises it strictly before `APPENDIX`.**
+Diffed, the cause is two prepended lines: `Copyright 2022 Spotify AB` and a blank.
+🟢 **ASSERTED: `norm("Copyright 2022 Spotify AB")` == 22 characters, and 8,663−8,641 == 7,739−7,717 == 22.**
+
+**Anchor at the string `ApacheLicense` instead of byte 0 and `spotify/basic-pitch` returns
+`ddacef491153`/8,641 and `c3716932c584`/7,717 — identical to the WFA's different byte count.**
+⇒ **Five owners, two byte counts, both constants, one recipe.** 🔵 **And the mechanism is LAWFUL: Apache's
+own appendix invites the licensor to attach its notice, so an unanchored hash reports the licence being
+used as written as a defect.** ⚠️ **Every Apache measurement any KB took from byte 0 is sound only for
+files with no prepended notice — the minority among corporate publishers.**
+
+### 🥇🥇 AGPL-3.0 has two lawful vintages, three characters apart, and they are URL schemes
+
+`plausible/analytics` reproduced pass 94's AGPL anchor exactly (`a3693c3e84ec`/28,156). `rybbit-io/rybbit`
+— same licence, **33,813 B / 660 lines** vs plausible's **34,523 B / 661** — gave `510e20da7765`/**28,153**.
+`SequenceMatcher` localises all three missing characters to single `s` deletions at normalised offsets
+**100**, **27,484**, **28,129**, and the contexts name them: `<https://fsf.org/>` and two
+`<https://www.gnu.org/licenses/>` — **written `http://` in the older FSF template.**
+🟢 **ASSERTED: folding `https://`→`http://` makes the two files byte-identical; both become
+`510e20da7765`/28,153, tested as `fa == fb` → `True`.**
+
+📌 **THIS REFINES PASS 94'S "BSD CANNOT HAVE A FINGERPRINT" RATHER THAN CONTRADICTING IT, AND THE
+DISTINCTION IS THE REUSABLE PART. Fold formatting; never fold wording.** BSD-2 has no invariant because
+its canonical text has two *substantive* wordings (`THE COPYRIGHT OWNER` vs `THE COPYRIGHT HOLDER`) — no
+normalisation reconciles a difference in nouns. AGPL's variation is a *URL scheme*, so folding closes it
+completely. **If variants differ in a URL, a list marker or a quote glyph → normalise and you get an
+invariant. If they differ in a noun → you have a family, and you must report by badge plus a first-hand read.**
+
+### 🥇🥇🥇 Sixth failure mode: the SCOPE CARVE-OUT — and here the badge and the invariant are BOTH right
+
+`PostHog/posthog`, **41,478★, the most-starred repo on this plane**, is badged **`NOASSERTION`**. Its
+`LICENSE` is **1,563 B / 25 lines** and the MIT invariant returns **`eaf9b7a559ea` / 859 — canonical MIT,
+verbatim, to the character.** The extra 470 bytes are a preamble carving out scope: the **`ee/` directory**
+falls under `ee/LICENSE`, third-party components under their own licences, and only *"content outside of
+the above"* is MIT Expat.
+
+**Pass 94's `T94-9` catalogued the short-form notice — a file that NAMES the licence and points elsewhere.
+This is its exact complement: a file that REPRODUCES the licence in full and then NARROWS WHAT IT APPLIES
+TO. They defeat detection from opposite directions.**
+
+🔴 **And the deeper correction, which matters more than the catalogue entry: on this plane the badge was
+not wrong.** `NOASSERTION` is the **right** answer to *"under what licence is this repository released?"*;
+`eaf9b7a559ea` is the **right** answer to *"is this file canonical MIT text?"* 📌 **THE INVARIANT
+CERTIFIES A TEXT; THE BADGE ANSWERS FOR A REPOSITORY. A pass that treats them as rival measurements of one
+quantity will "correct" a badge that was right.** Pass 94 found the badge wrong more often than right on
+its plane; **here it was right every time, and the thing needing a read was the licence file's own prose.**
+🟢 **Operationally: PostHog's MIT core may be built on, `ee/` may not, and the carve-out must be reproduced
+in the deliverable's notice file. A boolean probe returns "MIT" and loses the only sentence that matters.**
+
+### 🥇🥇 The invariant's VALUE is diagnostic, not only its match — it saved a 1,447★ dependency from being miscited
+
+`acoustid/chromaprint`, the most deployed open ACR primitive and the obvious sensor for any
+fingerprint-based meter, is badged `NOASSERTION`. The invariant returned **`ff703aa6c229` / 1,009 — not
+859, and not `None` either.** That middle outcome is the whole signal: the MIT grant phrase is present, so
+the file is MIT-*containing*, but **150 characters longer**, so it is not a bare MIT file. The read:
+
+> *"...we include some parts of the FFmpeg library, which is licensed under the LGPL 2.1 license.
+> **As a whole, Chromaprint should be therefore considered to be licensed under the LGPL 2.1 license.**"*
+
+📌 **PUBLISH THE LENGTH ALWAYS. A length that is neither canonical nor `None` is the most informative
+output this instrument produces, and a boolean throws away the one case that changes a plan.**
+(`chromaprint` is 859-with-a-suffix and `PostHog` is 859-with-a-preamble — the same instrument fact from
+two sides.)
+
+### 🔴🔴 The channel defect of this pass: `git ls-remote --exit-code` is destroyed by a pipe, and its failure code is 128
+
+Pass 94 retired the brief's `curl -sI` step (it certified an invented repo via the proxy's `CONNECT` 200)
+and prescribed `git ls-remote --exit-code`. **Correct, and incomplete in two ways that both fired in my own
+first sweep.** On `gmilano/this-does-not-exist-95-negctl`:
+
+| Invocation | rc | Verdict |
+|---|---|---|
+| `--exit-code -h <absent> >/dev/null 2>&1` | **128** | ✅ fails correctly |
+| `--exit-code -h <absent> 2>/dev/null \| wc -l`, then `$?` | **0** | 🔴 **reports LIVE** |
+| `--exit-code -h <live> >/dev/null 2>&1` | 0 | ✅ |
+
+**(a)** `$?` after a pipeline is the *last* command's status, so `| wc -l` discards the flag carrying the
+answer — **the same error class pass 94 caught in `gh api --jq`, now in the tool pass 94 prescribed as the
+fix.** **(b)** The code is **128** (`fatal: repository not found`), not the documented **2** (*no matching
+refs*), so a test written `rc == 2` passes an absent repository as live — 🔵 **and pass 95 already
+published that exit-128 observation, so I confirm it rather than claim it. THE NEW DEFECT HERE IS THE PIPE.** 📌 **TEST `rc != 0`, UNPIPED,
+WITH A NEGATIVE CONTROL.** Published sweep: **24 LIVE / 1 DEAD(128)**. 🔵 **I only caught it because my
+first sweep returned rc=0 for all 25 including the control — a sweep whose control passes has no bug, it
+has no information.**
+
+### 🔴 Reachability witness: half of this pass's licence 404s were WRONG PATHS, not absences
+
+| Repo | Licence paths | Witness | Verdict |
+|---|---|---|---|
+| `AddictedCS/soundfingerprinting` (1,047★, badge **MIT**) | `LICENSE`/`.md`/`.txt`, `COPYING`, `package.json` — **all 404** on `develop` | `README.md` **200 / 11,960 B** | ✅ **genuine absence of licence TEXT ⇒ "badge-only MIT". Write neither "MIT verified" nor "unlicensed".** |
+| `rybbit-io/rybbit` (13,464★) | `LICENSE` **404** | **`LICENSE.md` 200 / 33,813 B** | ✅ **not an absence — the witness CORRECTED A WRONG PATH.** Hashed: AGPL-3.0 `510e20da7765`/28,153 |
+
+📌 **A sweep that stops at `LICENSE` 404 would have published a 13,464★ repository as unlicensed with its
+licence one filename away.** `healthcare` `c30`'s nomination (a) paid in full.
+
+### 🔴 `default_branch` traps five and six — one of them unguessable
+
+**`matomo-org/matomo` → `6.x-dev`** (22,098★, a version-dev default branch) and **`develop` on three
+more** (`AddictedCS/soundfingerprinting`, `nebulabroadcast/nebula`, `superdesk/superdesk`). A
+`master`-assumed licence fetch 404s on all four. 📌 **Take `default_branch` from the
+`search/repositories` payload you already fetch — now the single most-repeated defect in this KB's
+history (passes 92, 93, 94, 96).** 🔵 **Instrument note, re-confirmed on all 24 slugs: `repos/{slug}` is
+REFUSED in this environment, but `search/repositories?q=repo:OWNER/NAME` returns licence, stars, language,
+`default_branch` and `pushed_at` in one unrefused call.**
+
+### 🥇 The MIT invariant takes five more owners and its measured range nearly doubles
+
+Pass 94: ten owners, bytes **1,063–1,103**, lines **20–23**. Added here, all → **`eaf9b7a559ea` / 859**:
+`umami` (1,093 B / 20 l), **`dejavu` (1,070 B / 8 l)**, `audioseal` (1,088 B / 21 l), `audfprint`
+(1,112 B / 21 l), **`posthog` (1,563 B / 25 l)**. ⇒ **15 owners; ranges now bytes 1,063–1,563 and lines
+8–25.** 🟢 **Whitespace-insensitivity and preamble-insensitivity are now measured properties of the
+recipe, not hopes about it.** I re-used `T94-4`'s published code unmodified rather than re-deriving it.
+
+### 🔴 Noise floors: this plane's own abbreviations are the worst this KB has recorded
+
+**`BARB` → 129,958** (the UK's joint industry committee — and an ordinary English noun), **`TAM` →
+126,405** (India's second measurement firm — and *total addressable market*), **`GRP` → 85,038**,
+**`ACR` → 30,771**. **Four core industry abbreviations, four six-figure censuses, no qualifier that
+rescues any of them.** Quoted-phrase inflation by contrast is mild — `audience measurement` **94** →
+`"audience measurement"` **40** (**2.35×**); `cross media measurement` **9** →
+`"cross-media measurement"` **4** (**2.25×**) — **and the mildness is the diagnostic: these phrases do not
+collide with a non-media domain, which is exactly why `healthcare`'s `"peer to peer review"` hit 63.6×.**
+🟢 **Negative controls: `"zqxj audience measurement invariant"` 0, `"peoplemeter quota verifier 9471"` 0.**
+
 ## 2026-12-10 — pass 95: **I close pass 94's MIT dispute with exact arithmetic — the fleet's two rival constants differ by the ten characters `MITLicense` — confirm `healthcare`'s Apache anchor on 4 independent owners, retire the scheduled prompt's own `curl -sI` verification recipe, and prove this environment's proxy cannot tell a blocked host from a fake one**
 
 ### 1. 🥇🥇🥇 The MIT constants reconciled by arithmetic, not opinion

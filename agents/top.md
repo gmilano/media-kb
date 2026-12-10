@@ -8775,3 +8775,80 @@ elsewhere; do not use it as a compliance authority, and do not quote its effecti
 **seven permissive repos, three of them dormant research, none of them a meter**, sitting under a duty that
 is in force in Mexico and Argentina today and dated in four more regions — while the only well-starred
 code on the token is the thing the law is coming for. See `compose/patterns.md` **P305–P310**.
+
+## Pass 96 (2026-12-10) — the audience-measurement & cross-media-currency plane (ratings, panels, server-side census, the EMFA Art. 24 audit, MRC accreditation): **the first plane in 96 passes where the obligee's own trade body has already published the meter under Apache-2.0 — and it has 51 stars against the 40,716 of a web analytics tool that measures nothing a regulator asked about**
+
+**The plane.** Every broadcaster, streamer and publisher is paid against a *currency*: a number produced by
+a measurement system that the buyer and the seller both agree to be bound by. In 2024–2026 that number
+stopped being purely contractual and became **regulated** — EMFA Article 24 (Regulation (EU) 2024/1083)
+puts named principles on audience measurement systems and an **annual independent audit** on proprietary
+ones; Italy's AGCOM has implementing guidelines and a fine of up to **1% of annual turnover**; India's
+Ministry of Information & Broadcasting rewrote its rating policy and then **switched the national
+television currency off**. This file asks the usual question of that duty, and this time the answer
+inverts pass 94's.
+
+🥇🥇🥇 **THE HEADLINE, AND IT IS THE EXACT COMPLEMENT OF PASS 94.** On the access-services plane the
+artefact layer was abundant and permissive and **the meter was the missing product** (`P299`). Here **the
+meter exists, it is Apache-2.0, it is published by the World Federation of Advertisers itself — the buyers'
+own trade body — and it was pushed on the day of this pass.** The gap is not supply. **The gap is
+attention: 51 stars.**
+
+### Tier 1 — Permissive, on-plane, and the meter is REAL
+
+| Agent / tool | Repo | License | ★ | Last push | What it actually does |
+|---|---|---|---|---|---|
+| Halo cross-media measurement | [world-federation-of-advertisers/cross-media-measurement](https://github.com/world-federation-of-advertisers/cross-media-measurement) | **Apache-2.0** (byte-verified, anchored) | 51 | **2026-12-10** | The WFA/Halo **privacy-preserving cross-media reach & frequency system**: a multi-party-computation duchy architecture that computes deduplicated reach across publishers **without any party seeing another's user-level data**. Kotlin, 535 refs. **This is the regulated currency, as running code.** |
+| Halo measurement API | [world-federation-of-advertisers/cross-media-measurement-api](https://github.com/world-federation-of-advertisers/cross-media-measurement-api) | **Apache-2.0** (byte-verified) | 8 | **2026-12-10** | The public gRPC/protobuf **contract** of the above — `Requisition`, `Measurement`, `ReportingSet`. The schema an auditor would read. |
+| Virtual People core serving | [world-federation-of-advertisers/virtual-people-core-serving](https://github.com/world-federation-of-advertisers/virtual-people-core-serving) | **Apache-2.0** (byte-verified) | 3 | 2026-10-27 | The **panel-to-population projection** layer: assigns events to synthetic "virtual people" so census-scale server logs can be reported as persons rather than devices. C++. **This is the layer EMFA calls "methodology".** |
+| Virtual People training | [world-federation-of-advertisers/virtual-people-training](https://github.com/world-federation-of-advertisers/virtual-people-training) | **Apache-2.0** | 6 | 2025-12-30 | Model-training side of the same projection. Dormant one year — flag it in any plan. |
+| any-sketch | [world-federation-of-advertisers/any-sketch](https://github.com/world-federation-of-advertisers/any-sketch) | **Apache-2.0** (byte-verified) | 2 | 2026-07-14 | The **cardinality sketches** (Liquid Legions) that make privacy-preserving deduplicated reach computable at all. C++. |
+| any-sketch-java | [world-federation-of-advertisers/any-sketch-java](https://github.com/world-federation-of-advertisers/any-sketch-java) | **Apache-2.0** | 2 | 2026-12-07 | JVM binding of the sketch library, for publishers on a JVM stack. |
+| consent signaling client | [world-federation-of-advertisers/consent-signaling-client](https://github.com/world-federation-of-advertisers/consent-signaling-client) | **Apache-2.0** (byte-verified) | 0 | **2026-12-10** | Carries **consent and data-provenance signals** between duchies. Zero stars, pushed today. |
+| Umami | [umami-software/umami](https://github.com/umami-software/umami) | **MIT** (`eaf9b7a559ea`/859 verified) | 40,716 | 2026-12-10 | Self-hosted, cookieless **census-side web analytics**. ⚠️ **The only permissive analytics platform at scale on this plane** — and it is a site-traffic tool, not an audience-measurement system. See the licence-mode finding below. |
+| AudioSeal | [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) | **MIT** (`eaf9b7a559ea`/859 verified) | 815 | **2026-12-10** | **Localised audio watermarking** — detects a watermark to the sample. The sensor a watermark-based panel meter needs, permissively licensed and alive. |
+| Dejavu | [worldveil/dejavu](https://github.com/worldveil/dejavu) | **MIT** (`eaf9b7a559ea`/859 verified) | 6,793 | 2024-04-22 | Audio **fingerprinting** / ACR. The best-starred permissive fingerprinter; **dormant since April 2024** — fork, do not depend. |
+| audfprint | [dpwe/audfprint](https://github.com/dpwe/audfprint) | **MIT** (`eaf9b7a559ea`/859 verified) | 626 | 2019-09-24 | Dan Ellis's landmark-based audio fingerprinter. **Reference-grade and dormant since 2019.** Cite it as a method, not a dependency. |
+| basic-pitch | [spotify/basic-pitch](https://github.com/spotify/basic-pitch) | **Apache-2.0** (anchored, byte-verified) | 6,207 | 2025-11-13 | Spotify's audio-to-MIDI transcription. Off-centre for ratings, **on-centre for content identification** of music-heavy inventory. ⚠️ Its licence file carries a prepended copyright line — see `T96-2`. |
+
+### Tier 2 — On-plane, at scale, and NOT usable in a closed deliverable
+
+| Tool | Repo | License | ★ | Last push | Why it is Tier 2 |
+|---|---|---|---|---|---|
+| PostHog | [PostHog/posthog](https://github.com/PostHog/posthog) | **MIT core + `ee/` carve-out** (see `T96-1`) | 41,478 | 2026-12-10 | Product analytics at the top of the plane's star table. ⚠️ **Its LICENSE is canonical MIT text wrapped in a preamble that excludes the `ee/` directory.** A studio may build on the MIT core; it must exclude `ee/` and say so in writing. Badge reads `NOASSERTION` — and the badge is *right about the repository*. |
+| Plausible | [plausible/analytics](https://github.com/plausible/analytics) | **AGPL-3.0** (`a3693c3e84ec`/28,156 verified) | 30,066 | 2026-12-10 | Privacy-first analytics, Community Edition self-hostable. **AGPL: network copyleft.** Out of a closed client deliverable. |
+| Matomo | [matomo-org/matomo](https://github.com/matomo-org/matomo) | **GPL-3.0** | 22,098 | 2026-12-10 | The incumbent self-hosted analytics platform, 333 refs. Copyleft. ⚠️ **Default branch is `6.x-dev`** — see `T96-8`. |
+| Rybbit | [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | **AGPL-3.0** (`510e20da7765`/28,153 verified — the *other* lawful AGPL vintage, see `T96-4`) | 13,464 | 2026-12-04 | Newer self-hosted analytics, rising fast. AGPL. |
+| OpenPanel | [openpanel-dev/openpanel](https://github.com/openpanel-dev/openpanel) | **AGPL-3.0** | 7,371 | 2026-12-09 | Product + web analytics in one. AGPL. |
+| Chromaprint | [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | ⚠️ **LGPL-2.1 as a whole** (first-hand read — see `T96-6`) | 1,447 | 2026-10-15 | The AcoustID fingerprint library, the most widely deployed open ACR primitive. **Its own LICENSE file says "As a whole, Chromaprint should be therefore considered to be licensed under the LGPL 2.1 license"** because it bundles FFmpeg code. **Do not plan on this as MIT.** |
+| Olaf | [JorenSix/Olaf](https://github.com/JorenSix/Olaf) | **AGPL-3.0** | 430 | 2026-10-16 | Acoustic fingerprinting for embedded/low-resource meters — exactly the right shape for a panel device, wrong licence for a product. |
+| Panako | [JorenSix/Panako](https://github.com/JorenSix/Panako) | **AGPL-3.0** | 281 | 2026-09-17 | Time-scale-robust fingerprinting; survives pitch/tempo modification, which broadcast actually does. AGPL. |
+| SoundFingerprinting | [AddictedCS/soundfingerprinting](https://github.com/AddictedCS/soundfingerprinting) | ⚠️ **BADGE-ONLY MIT — no licence file** (see `T96-9`) | 1,047 | 2026-11-29 | Mature .NET audio fingerprinting, alive. **Reachability witness confirms the repository is readable and that no licence file exists on `develop`.** Must not be written as "MIT verified". ⚠️ Default branch `develop`. |
+
+### 🔴 The licence-mode finding of this plane, and it is the one a studio lead must read
+
+**Sort this plane by stars and sort it by licence and you get two different industries.**
+
+| Layer | Best-starred repo | ★ | Licence | Usable in a closed deliverable? |
+|---|---|---|---|---|
+| **The regulated currency** (what EMFA Art. 24 governs) | `cross-media-measurement` | **51** | **Apache-2.0** | ✅ **yes** |
+| Census-side analytics | `PostHog/posthog` | 41,478 | MIT core, `ee/` excluded | ⚠️ partly |
+| Census-side analytics | `umami-software/umami` | 40,716 | **MIT** | ✅ yes |
+| Census-side analytics | `plausible/analytics` | 30,066 | AGPL-3.0 | ❌ no |
+| Census-side analytics | `matomo-org/matomo` | 22,098 | GPL-3.0 | ❌ no |
+| The vertical platform | `mediacms-io/mediacms` | 5,209 | AGPL-3.0 | ❌ no |
+| The ACR sensor | `worldveil/dejavu` | 6,793 | MIT **but dormant since 2024** | ⚠️ fork |
+
+⇒ **THE PERMISSIVE CODE ON THIS PLANE IS THE CODE NOBODY STARS, AND THE STARRED CODE IS COPYLEFT.** The
+inversion is not an accident: the analytics tools were built to be *adopted by site owners*, who do not
+redistribute, so network copyleft costs their authors nothing; the measurement system was built to be
+*adopted by competitors who must trust it*, which forces a permissive grant. 📌 **Licence mode is a
+function of who the intended adopter is. On a plane where the adopters are rivals bound to a shared
+number, expect Apache-2.0 and expect low stars — and do not read the low stars as immaturity.**
+
+### 🪦 What this file does NOT contain, stated so it cannot be mistaken for coverage
+
+**There is no agent that audits a measurement system against EMFA Article 24.** Measured, quoted, same
+instrument, two negative controls at zero: **`"MRC accreditation"` → 0 repositories**,
+**`"audience measurement" audit` → 0**, **`"television audience measurement"` → 0** (and that last string
+is the *statutory wording of BARC India's own mandate*). The annual independent audit of a proprietary
+measurement system is a binding duty in EU law with **zero open-source implementations on Earth.**

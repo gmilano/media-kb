@@ -4942,3 +4942,49 @@ and a cancel endpoint. Not one of them gives you:**
 notice scheduler written net-new + a cancellation-path conformance harness written net-new.** **One of the
 four exists, is free, and is pushed daily. The other three are the engagement** — and unlike most planes in
 this KB, the client can see the first one running on their own content before signing anything.
+
+## Pass 96 (2026-12-10) — vertical platforms under the measurement plane: **every customisable platform on this plane is copyleft, and I checked rather than assuming**
+
+**What this file is for.** The KB's rule is that AI sits on top of a real system that a client already
+runs — Odoo for ERP, OpenMRS for health records, Moodle for learning. On the audience-measurement plane the
+question is: *what platform holds the content and the delivery logs that a measurement system reads?*
+
+### The platforms, licences read first-hand
+
+| Platform | Repo | License | ★ | Default branch | Last push | What it is, and the AI layer that fits on it |
+|---|---|---|---|---|---|---|
+| **MediaCMS** | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 5,209 | `main` | 2026-12-09 | Self-hosted video/media portal — the closest open analogue of a streaming service. Holds the catalogue, the player and the **view events**: the census-side input a measurement system needs. AI layer: enrichment, auto-tagging, and the **delivery-log exporter** that feeds a Halo requisition. |
+| **Nebula** | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** | 333 | ⚠️ `develop` | 2026-11-28 | Open broadcast automation + MAM for TV/radio/VOD: scheduling, playout, asset management. Holds the **as-run log** — the seller's side of every ratings dispute. AI layer: as-run↔schedule reconciliation, which is the arithmetic a currency audit actually performs. |
+| **Superdesk** | [superdesk/superdesk](https://github.com/superdesk/superdesk) | **AGPL-3.0** | 761 | ⚠️ `develop` | 2026-12-10 | Newsroom platform (headless CMS + editorial workflow), from Sourcefabric. Holds publication metadata and timestamps. AI layer: attribution of audience to desk/section, the publisher-side reporting unit. |
+| **Umami** | [umami-software/umami](https://github.com/umami-software/umami) | **MIT** (`eaf9b7a559ea`/859) | 40,716 | `master` | 2026-12-10 | Not a vertical platform but the **only permissively licensed census collector at scale**. In practice this is the one piece of this table a studio can embed in a closed deliverable. |
+| **Matomo** | [matomo-org/matomo](https://github.com/matomo-org/matomo) | **GPL-3.0** | 22,098 | ⚠️ **`6.x-dev`** | 2026-12-10 | The incumbent self-hosted analytics platform, with the plugin architecture most clients already know. Copyleft; deployable as a system the client runs, not as code a studio ships. |
+
+### 🔴 The finding, and it is a licence finding rather than a capability finding
+
+**Three of the three customisable vertical platforms on this plane are copyleft** — `mediacms-io/mediacms`
+AGPL-3.0, `superdesk/superdesk` AGPL-3.0, `nebulabroadcast/nebula` GPL-3.0. **There is no Odoo here**:
+no permissively licensed, customisable media platform turned up on this plane at any star level.
+
+📌 **The consequence is a delivery-model consequence, and it is worth saying plainly to a client.** On this
+plane a studio has two lawful shapes and they are not interchangeable:
+
+1. **Deploy-and-configure.** The client runs MediaCMS / Superdesk / Nebula themselves; the studio
+   configures, operates and extends it as **separate** Apache-2.0 or MIT services that talk to it over
+   HTTP. Copyleft obligations attach to the platform the client runs, not to the studio's own code.
+2. **Build-and-ship.** The studio ships code. Then the platform layer is **off the table entirely**, and
+   the usable substrate is exactly the permissive set from `agents/top.md`: the **WFA Halo stack
+   (Apache-2.0)**, **Umami (MIT)**, and the **MIT sensor tier** (`audioseal`, `dejavu`, `audfprint`).
+
+⚠️ **Do not let a proposal straddle these two.** AGPL's network clause reaches a service the client's
+users reach over a network, which is the normal deployment shape for every platform in the table above.
+
+### 🪦 What I searched for and did not find, stated explicitly
+
+I searched for a permissively licensed vertical platform on this plane under the brief's own vertical
+query shape (`open source platform media broadcast MIT Apache MAM playout newsroom CMS self-hosted 2026`)
+and found **none**. Candidates checked and rejected on licence: MediaCMS (AGPL-3.0), Superdesk (AGPL-3.0),
+Nebula (GPL-3.0). Candidates checked and **not resolvable in this environment**: `ebu/pyebucore` and
+`Icecast/icecast-server` both returned **`ERR rc=1`** from `search/repositories?q=repo:` — **unmeasured,
+and recorded here as unmeasured rather than dropped silently.** The commercial newsroom/playout systems
+that dominate this market (Avid MediaCentral, CGI OpenMedia) are **not open source** and are out of scope
+for this file by its own definition.

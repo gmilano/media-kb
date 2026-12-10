@@ -10,6 +10,83 @@ updated: 2026-12-10
 > which projects actually sustained momentum and which spiked and died.
 
 
+## 2026-12-10 — pass 96: the audience-measurement & cross-media-currency plane — **the exact inversion of pass 94: the meter is not missing, it is Apache-2.0, published by the buyers' own trade body, pushed today, and sitting at 51 stars against the 40,716 of a tool no regulator has asked anything of**
+
+**The obligation.** EMFA **Article 24** (Regulation (EU) 2024/1083) is the first EU-level rule on audience
+measurement: seven named principles (transparency, impartiality, inclusiveness, proportionality,
+non-discrimination, comparability, verifiability), methodology disclosure for proprietary systems, an
+**annual independent audit**, and a media service provider's right to **non-aggregated data about its own
+content**. 🔴 **`"audience measurement" audit` → 0 repositories. `"MRC accreditation"` → 0.
+`"television audience measurement"` → 0.** A binding audit duty in EU law with no open implementation.
+
+🥇🥇🥇 **THE FINDING, AND IT REVERSES PASS 94.** On the access-services plane the artefact layer was
+abundant and permissive and **the meter was the missing product** (`P299`). Here **the meter exists**: the
+**WFA Halo** stack — `cross-media-measurement` (**Apache-2.0, 51★, 535 refs, pushed 2026-12-10**), its
+protobuf API contract, the Liquid Legions sketches (`any-sketch`), the panel→population projection
+(`virtual-people-core-serving`) and a consent-signalling client — **seven repositories, all Apache-2.0,
+all live, published by the World Federation of Advertisers itself.** ⇒ **The gap on this plane is not
+supply. It is attention.**
+
+🔵 **AND THE STAR TABLE IS THE LESSON.** `PostHog` 41,478★, `Umami` 40,716★, `Plausible` 30,066★,
+`Matomo` 22,098★ — website analytics, measuring nothing a regulator named — against the regulated
+currency at **51**. 📌 **On a regulated plane, star count measures developer adoption, not fitness for
+the duty. Do not read 51 stars as immaturity: read it as the obligee's trade body having shipped and
+nobody having noticed.**
+
+🥇🥇 **THE REGIONAL ASYMMETRY, AND IT IS THE SHARPEST THIS KB HAS MEASURED: APAC > EMEA > NORTH AMERICA > LATAM.**
+- **APAC is hardest, and India is why.** The MIB notified the **Television Rating Policy, 2026**
+  (**2026-03-27**): **80,000 metered households**, establishment surveys every **three years** instead of
+  annually, **technology-neutral measurement including connected TVs and OTT channels**, strengthened
+  governance and auditing. **And then the ministry directed BARC to STOP PUBLISHING RATINGS ACROSS ALL
+  GENRES pending licence renewal** — reportedly still suspended with no restart date as of
+  **mid-November 2026**, with the policy under legal challenge. ⇒ 🔴 **The world's most populous
+  television market has a modern written measurement duty and NO CURRENCY AT ALL.** That is `P313`.
+- **EMEA has the binding duty and a one-country enforcement surface.** Per Cullen International's
+  November 2026 benchmark, **only Italy** has explicitly empowered its regulator for audience measurement
+  of both media and digital services; **AGCOM** may fine up to **1% of annual turnover**; **Resolution
+  87/26/CONS** assigns digital platform measurement to the JIC **Audicom**, sets **minimum requirements
+  for a server-to-server system including independent audit**, and trades a single mandated SDK for
+  **technological neutrality conditional on provable comparability**. **Spain's draft bill lapsed when
+  parliament was dissolved in October 2026.** Everywhere else regulators may only *encourage codes of
+  conduct*. **AGCOM also chairs the EU Media Board working group on Art. 24** — so the one state that can
+  enforce is also the one writing the playbook.
+- **North America has no statute.** The **MRC** accredits privately (~110 products); its **interim AI
+  guidance landed 2026-07-08 with nine principles**, and the first **AI measurement standards are a Q1
+  2027 draft**. ⇒ **Twelve months behind EMEA's binding rules — which makes studio-built audit tooling a
+  differentiator there rather than a compliance cost.**
+- **LATAM is UNMEASURED, and I say so rather than implying coverage.** `Kantar IBOPE Media` is described
+  as **the currency for the Brazilian market**; IBOPE measures across **Mexico, Colombia, Venezuela,
+  Ecuador, Peru, Chile and Argentina**. 🔴 **I searched Brazil, Mexico and Colombia explicitly and found
+  NO audience-measurement regulation.** The search returned adjacent regimes (iGaming, age verification,
+  biometrics) and nothing on measurement. **That is an informed gap (`G96-5`), not an absence.**
+
+🔴 **THE PRODUCT CENSUS, AND IT IS A LICENCE STORY BEFORE IT IS A CAPABILITY STORY.** Sort this plane by
+stars and by licence and you get two different industries: **the permissive code is the code nobody stars
+and the starred code is copyleft.** Every analytics platform at scale is AGPL/GPL (`Plausible`, `Matomo`,
+`Rybbit`, `OpenPanel`) or carved out (`PostHog`: canonical MIT text with the **`ee/` directory excluded**),
+with **`Umami` MIT the single permissive exception at scale**; **all three vertical platforms are
+copyleft** (`mediacms` AGPL-3.0, `superdesk` AGPL-3.0, `nebula` GPL-3.0) and **no permissive alternative
+exists at any star level**; and the measurement system itself is **Apache-2.0**. 🔵 **The mechanism, which
+generalises: analytics tools are adopted by site owners who never redistribute, so network copyleft costs
+their authors nothing — a currency must be adopted by RIVALS WHO HAVE TO TRUST IT, which forces a
+permissive grant. Infer licence mode from who has to adopt the thing; it predicted every row here.**
+
+⚠️ **The sensor tier is permissive, mature and half-abandoned.** `dejavu` MIT **6,793★ but last pushed
+2024-04-22**; `audfprint` MIT **626★, 2019**; `audioseal` MIT **815★, pushed today**;
+`soundfingerprinting` **badge-only MIT with no licence file, alive**; and the most deployed primitive,
+`chromaprint` (1,447★), is **LGPL-2.1 as a whole by its own maintainers' written determination**. ⇒
+**There is no maintained, permissive, general-purpose ACR library on this plane.** Fundable, and
+`audioseal` shows the lane is open. That triage is `P314`.
+
+⚠️ **NOT CITABLE:** every regulatory sentence here is **secondary** — `agcom.it`, `mib.gov.in`,
+`barcindia.co.in` and `mediaratingcouncil.org` are all unreachable from this environment, so **no primary
+legal text was read for the ninth consecutive pass** (`G96-1`). India's suspension chronology is disputed
+(`G96-2`); AGCOM's 1% fine and the Audicom assignment are secondary and two sources disagree on how far
+87/26/CONS goes (`G96-7`); the Nielsen/DoubleVerify report is single-sourced and low-authority (`G96-3`);
+the "Fifty5Blue" rebrand is single-sourced (`G96-6`). 🟢 **Defensible without reservation: the census with
+two invented negative controls at 0, the three exact zeros, and 24 live addresses with one control
+correctly dead.**
+
 ## 2026-12-10 — pass 95: the subscriber-lifecycle plane (auto-renewal, renewal notices, cancellation paths, dark-pattern bans) — **the first plane in 95 passes where open source supplies the PROHIBITED artefact and not the required one: the best-starred repo on the cancellation token is a 114★ unlicensed exit-intent retention modal, pushed today, while Germany's statutory cancellation button has ZERO repositories on Earth**
 
 **The plane.** Every streaming subscription and every paywall is a negative-option contract. Four regions

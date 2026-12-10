@@ -14728,3 +14728,182 @@ commencement instrument yet). **Build now, date nothing.**
    best-starred repo on the cancellation token is a **114★ unlicensed exit-intent retention modal pushed
    today** — open source is supplying the prohibited artefact, not the required one. An absence with a
    counter-market in it is priced differently from an empty one.)*
+
+## Pass 96 (2026-12-10) — recipes of the audience-measurement & cross-media-currency plane (P311–P317)
+
+**What makes this plane's recipes different from the last two passes'.** On the access-services plane
+(pass 94) and the subscriber-lifecycle plane (pass 95) the recipes had to *build the meter from parts*,
+because no meter existed. Here **the meter is published, permissive and maintained** — so these recipes
+are about *wiring, proving and auditing* something real, and the first one is runnable today on a laptop.
+
+## Pattern 311 — The Article 24 audit harness: prove a measurement system against the EU's own seven principles (EMEA)
+
+**The duty.** EMFA Art. 24 obliges a proprietary audience-measurement system to submit to an **annual
+independent audit** and to disclose methodology; it names seven principles (transparency, impartiality,
+inclusiveness, proportionality, non-discrimination, comparability, verifiability). **`"audience
+measurement" audit` returns 0 repositories.** Nobody has written this.
+
+**The parts, all verified this pass.**
+- [`world-federation-of-advertisers/cross-media-measurement-api`](https://github.com/world-federation-of-advertisers/cross-media-measurement-api) — **Apache-2.0**, 8★ — the protobuf/gRPC contract: `Requisition`, `Measurement`, `ReportingSet`. **This is the machine-readable surface an auditor can assert against.**
+- [`world-federation-of-advertisers/cross-media-measurement`](https://github.com/world-federation-of-advertisers/cross-media-measurement) — **Apache-2.0**, 51★, pushed 2026-12-10 — a reference system that *implements* the contract, so the harness has something to run against.
+- [`world-federation-of-advertisers/virtual-people-core-serving`](https://github.com/world-federation-of-advertisers/virtual-people-core-serving) — **Apache-2.0** — the panel→population projection. **This is the component the regulation means by "methodology".**
+
+**The wiring.**
+1. Transcode the seven Art. 24 principles into **assertions over the API objects**, one file per
+   principle. Three are mechanical and should be built first: **verifiability** (every published figure
+   resolves to a `Measurement` with a recorded methodology version), **comparability** (two
+   `ReportingSet`s over the same window and universe produce figures with a declared, bounded difference),
+   and **non-aggregated access** (Art. 24 entitles a media service provider to its *own* content's
+   non-aggregated data — assert the API can emit exactly that slice and no more).
+2. Run the suite against the reference duchy deployment with **synthetic events generated from the repo's
+   own test fixtures** — no client data, no panel, no PII.
+3. Emit a **dated conformance report per principle**, with the methodology version pinned.
+
+🥇 **Why this is the pass's most actionable item, and why it is also `G96-8`'s rebuke to me:** it needs two
+Apache-2.0 repositories, synthetic fixtures and a laptop. **I did not run it. Nothing stopped me but the
+clock**, and that is the tenth consecutive fleet pass shipping a recipe unrun.
+
+## Pattern 312 — The Italian compliance pack: the one jurisdiction on Earth where this is enforceable (EMEA)
+
+**Why Italy and only Italy.** Per Cullen International's November 2026 benchmark, Italy is the **only**
+member state that has empowered its regulator for audience measurement of both media and digital services;
+**AGCOM** may fine a provider up to **1% of annual turnover**; **Resolution 87/26/CONS** assigns digital
+platform measurement to the JIC **Audicom**, requires **verifiable methodological rules**, sets **minimum
+requirements for a server-to-server system including independent auditing**, and moves toward
+**technological neutrality** rather than a single mandated SDK.
+
+**The recipe.** Take `P311`'s harness and add the two things Italy adds beyond EMFA's baseline:
+- **A server-to-server conformance profile.** Technological neutrality is conditional: an alternative
+  system is permitted *if* it demonstrates transparency, comparability and third-party audit. Build the
+  demonstration as the product — a profile document plus the passing assertion suite that backs it.
+- **An Audicom reconciliation report.** Platform-side figures against JIC-side figures over the same
+  window, with the delta decomposed and attributed. `nebulabroadcast/nebula` (**GPL-3.0**, deploy-only)
+  holds the **as-run log** that the seller's side of such a reconciliation is built from.
+
+🔵 **Commercial note: the 1%-of-turnover exposure is what funds this engagement, and AGCOM chairing the EU
+Media Board working group on Art. 24 is what makes the Italian pack reusable across EMEA later.**
+⚠️ **Both facts are secondary (`G96-7`) — carry them as hypotheses into a client conversation, not as
+counsel's advice.**
+
+## Pattern 313 — The missing-currency contingency, built for a market that has none (APAC)
+
+**The situation, which is real and extreme.** India notified the **Television Rating Policy, 2026**
+(2026-03-27: 80,000 metered households, triennial establishment surveys, technology-neutral measurement
+including CTV and OTT channels) and the MIB then directed **BARC to stop publishing ratings across all
+genres** pending licence renewal. Reporting indicates **no restart date as of mid-November 2026**. ⇒
+**Buyers and sellers in the world's most populous TV market are trading without a currency.**
+
+**The recipe — an interim, auditable, self-hosted currency.**
+1. **Census first, because it is the only data that still exists.** `umami-software/umami` (**MIT**,
+   40,716★) on the broadcaster's own digital properties and CTV app telemetry. **MIT means this ships
+   inside a deliverable**; it is the only platform in this KB's analytics table that does.
+2. **Projection, so census becomes persons.** `virtual-people-core-serving` (**Apache-2.0**) — the
+   policy's own language is *technology-neutral measurement*, and a documented projection is the way a
+   census-based figure becomes defensible as a person-level one.
+3. **Dedupe across publishers without pooling data.** `cross-media-measurement` + `any-sketch`
+   (**Apache-2.0**) — the MPC path means rival broadcasters can compute joint reach **without any of them
+   seeing another's logs**, which is the only arrangement that gets signed in a market where the neutral
+   body is suspended.
+4. **Pin the methodology version to every published number**, so the figures can be reconciled backwards
+   once BARC resumes. This is the step that makes the interim currency an asset rather than an
+   embarrassment on restart day.
+
+⚠️ **`G96-2`: the suspension chronology is disputed and the policy faces legal challenge. Open any
+engagement by verifying current status with primary MIB/BARC notices — `mib.gov.in` and `barcindia.co.in`
+are both unreachable from this environment (`G96-1`).**
+
+## Pattern 314 — The ACR sensor tier, assembled only from parts a studio may actually ship (Global)
+
+**The constraint that shapes this recipe.** The maintained fingerprinting libraries are copyleft
+(`JorenSix/Olaf` AGPL-3.0, `JorenSix/Panako` AGPL-3.0) and the most deployed one is **LGPL-2.1 as a whole
+by its own maintainers' determination** (`acoustid/chromaprint`, `T96-6`). The permissive ones are either
+dormant or narrow. **A shippable sensor tier therefore has exactly these parts:**
+
+| Need | Part | Licence | Caveat to write into the plan |
+|---|---|---|---|
+| Watermark detection (sample-accurate) | [`facebookresearch/audioseal`](https://github.com/facebookresearch/audioseal) | **MIT** verified | Alive (pushed 2026-12-10), narrow: watermarks, not blind ACR |
+| Blind fingerprint matching | [`worldveil/dejavu`](https://github.com/worldveil/dejavu) | **MIT** verified | **Dormant since 2024-04-22 — FORK IT, do not depend on upstream** |
+| Landmark method reference | [`dpwe/audfprint`](https://github.com/dpwe/audfprint) | **MIT** verified | **2019. Cite as method, port the algorithm, do not vendor** |
+| Music-inventory identification | [`spotify/basic-pitch`](https://github.com/spotify/basic-pitch) | **Apache-2.0** verified | Transcription, not identification — use for music-heavy inventory only |
+| .NET shops | [`AddictedCS/soundfingerprinting`](https://github.com/AddictedCS/soundfingerprinting) | ⚠️ **badge-only MIT, no licence file** (`T96-9`) | **Get a written grant from the author before shipping.** Default branch `develop` |
+
+📌 **The pattern is the licence triage, not the code.** Two of the five rows are dormant and one has no
+licence text; a plan that lists "open source ACR" without this table is a plan that discovers in week six
+that its sensor is LGPL. 🔴 **And the honest gap: there is no maintained, permissive, general-purpose ACR
+library on this plane.** That is fundable work, and `audioseal`'s existence shows the permissive lane is
+open.
+
+## Pattern 315 — Deploy-and-configure vs build-and-ship: the delivery-shape decision this plane forces (Global)
+
+**Every customisable vertical platform on this plane is copyleft** — `mediacms-io/mediacms` AGPL-3.0,
+`superdesk/superdesk` AGPL-3.0, `nebulabroadcast/nebula` GPL-3.0 — and **no permissive alternative exists
+at any star level** (searched and declared in `verticals/solutions.md`). AGPL's network clause reaches a
+service that the client's users reach over a network, which is the normal deployment shape for all three.
+
+**The two lawful shapes, and they are not interchangeable:**
+
+1. **Deploy-and-configure.** Client runs the platform; studio configures it and builds **separate**
+   MIT/Apache-2.0 services that talk to it over HTTP. Copyleft attaches to what the client runs.
+   *Everything in the table above is available.*
+2. **Build-and-ship.** Studio ships code. **The platform layer is off the table entirely**, and the
+   substrate is exactly: **WFA Halo (Apache-2.0)** + **Umami (MIT)** + **the MIT sensor tier** +
+   **PostHog's MIT core with `ee/` excluded and the carve-out reproduced in the notice file** (`T96-1`).
+
+⚠️ **The failure mode this pattern exists to prevent is a proposal that straddles the two** — a fixed-price
+"platform plus AI layer" that quietly ships AGPL code to the client as part of the studio's deliverable.
+📌 **Decide the shape in the proposal, name it in the SOW, and attach the licence table.**
+
+## Pattern 316 — Read the plane before you count it: the census protocol for an abbreviation-heavy industry (Global)
+
+**This plane produced the worst contamination this KB has recorded**, and the cause is that its core
+vocabulary is three and four characters long.
+
+| Token | Repos | What it means on the plane | What GitHub thinks it means |
+|---|---|---|---|
+| `BARB` | **129,958** | The UK's joint industry committee | an ordinary English noun |
+| `TAM` | **126,405** | India's second measurement firm | *total addressable market*, and a given name |
+| `GRP` | **85,038** | Gross rating point | *group*, and a dozen other expansions |
+| `ACR` | **30,771** | Automatic content recognition | an initialism for everything |
+
+**The protocol, which is now four passes deep and earned every clause:**
+1. **Quote every multi-word phrase.** Measured inflation on this plane: `audience measurement` **94** →
+   `"audience measurement"` **40** (**2.35×**); `cross media measurement` **9** →
+   `"cross-media measurement"` **4** (**2.25×**). Far below `healthcare`'s 63.6× record — **because these
+   tokens do not collide with a non-media domain, which is itself the diagnostic.**
+2. **Never census a ≤4-character token.** No qualifier rescues the four above.
+3. **Carry two invented negative controls in every sweep.** Mine:
+   `"zqxj audience measurement invariant"` → 0, `"peoplemeter quota verifier 9471"` → 0.
+4. **Prefer the long statutory phrase and publish the zero when you get one.**
+   `"television audience measurement"` → **0**, `"MRC accreditation"` → **0**,
+   `"audience measurement" audit` → **0**. **Three zeros are the most valuable rows in this pass.**
+5. **Census in the local language too** (pass 94's EMEA lesson) — and note that on this plane the
+   institutions are *named entities* (`Audicom`, `Médiamétrie`, `Video Research`), which contaminate
+   differently from common nouns and were **not** separately measured here (`G96-4`).
+
+## Pattern 317 — The instrument guard for this plane: six checks, every one of which caught something real today (Global)
+
+Not a client deliverable — the pre-flight that keeps a published row from being wrong. **Each line below
+fired at least once in this pass.**
+
+1. **`git ls-remote --exit-code -h <url> >/dev/null 2>&1`, UNPIPED, and test `rc != 0`.** Piping to
+   `wc -l` returns **rc=0 for an absent repository**, and the real failure code is **128**, not the
+   documented 2 (`T96-7`). *Caught: my own first sweep reported 25/25 live including the control.*
+2. **Keep a negative control in every sweep.** *Published: 24 LIVE / 1 DEAD(128).* A sweep whose control
+   passes has no information.
+3. **Take `default_branch` from the `search/repositories` payload.** *Caught: `matomo-org/matomo` →
+   `6.x-dev`; `develop` on three others (`T96-8`). A `master`-assumed licence fetch 404s on all four.*
+4. **Anchor the Apache invariant at `ApacheLicense`, never byte 0.** *Caught: `spotify/basic-pitch`'s
+   prepended copyright line, exactly +22 normalised characters, which moved BOTH published anchors
+   (`T96-2`).*
+5. **Publish the invariant's LENGTH, not a boolean.** *Caught: `chromaprint` at 1,009 ≠ 859 ≠ `None`,
+   which forced the read that found its LGPL-2.1 determination (`T96-6`); and `PostHog` at 859 **with** a
+   carve-out preamble (`T96-1`). A boolean reports "MIT" for both and is wrong about both.*
+6. **A licence 404 requires a reachability witness before you publish an absence.** *Caught:
+   `rybbit-io/rybbit` — `LICENSE` 404 but **`LICENSE.md` 200 / 33,813 B**. Half of this pass's 404s were
+   wrong paths, not absences (`T96-9`).*
+
+🔵 **And the fleet-level one, because two KBs were carrying it separately: publish a licence digest with
+its CUT POINT named.** The Apache constants `ddacef491153`/8,641 (`media`) and `c3716932c584`/7,717
+(`healthcare`) are **the same text measured full and cut at `APPENDIX`**, asserted in code as
+`grant + APPENDIX == full`, 924 characters apart (`T96-3`). **A bare digest is as unfalsifiable as a
+digest without a length.**

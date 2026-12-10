@@ -10639,3 +10639,175 @@ identifiers.**
 - **`media-G95-8`** — I did **not read the code** of the 114★ exit-intent repository. That it *implements*
   friction is inferred from its description and title, not verified; only its **licence absence** was
   verified, on eight paths.
+
+## Pass 96 (2026-12-10) — trends on the audience-measurement & cross-media-currency plane
+
+### Trend 301 — ★★★ The currency became a regulated artefact, and the EU's version has an audit with no code behind it
+
+EMFA — **Regulation (EU) 2024/1083, Article 24** — is the first EU-level rule on audience measurement. It
+requires measurement systems and their methodology to comply with **transparency, impartiality,
+inclusiveness, proportionality, non-discrimination, comparability and verifiability**; requires providers
+of **proprietary** systems to disclose methodology to media service providers, advertisers and authorised
+third parties; requires them to submit to **annual independent audits**; and entitles a media service
+provider to **non-aggregated data about its own content** on request. 🔴 **`"audience measurement" audit`
+returns ZERO repositories and `"MRC accreditation"` returns ZERO.** A binding transparency-and-audit duty
+in EU law, with no open implementation anywhere. ⇒ This is the plane's `P311`.
+
+### Trend 302 — ★★★ Implementation is one member state deep, and the EMEA story is a near-total enforcement vacuum
+
+Per Cullen International's November 2026 benchmark, **only Italy has explicitly empowered its media
+regulator to adopt and enforce audience-measurement rules covering both media and digital services**.
+AGCOM can fine a measurement provider up to **1% of annual turnover**. **Spain's draft bill lapsed when
+parliament was dissolved in October 2026.** Elsewhere, national measures go no further than empowering the
+regulator to *encourage codes of conduct*. **AGCOM also chairs the Media Board working group on Article 24
+implementation**, so the one state with enforcement powers is also the one drafting the EU's playbook.
+⇒ **EMEA is a jurisdiction where the duty is binding and the enforcement surface is one country.**
+
+### Trend 303 — ★★★ Italy's AGCOM Resolution 87/26/CONS: technological neutrality instead of a single SDK, with audit as the price
+
+AGCOM's **Resolution 87/26/CONS** (adopted 2026) sets guidelines for digital audience measurement. Per
+Italian trade analysis it **moves away from a single mandated tracking technology (the "single SDK" model)
+toward technological neutrality** — on the condition that platforms using alternative systems guarantee
+**transparency, comparability and independent third-party audit**. Measurement of digital platform content
+is assigned to the joint industry committee **Audicom**, which must use verifiable methodological rules,
+and the resolution sets **minimum requirements for a server-to-server measurement system including
+independent auditing**. 🔵 **The regulatory trade is explicit and it is the plane's business model: you may
+choose your meter if you can prove it. Proof is the deliverable.**
+
+### Trend 304 — ★★★ APAC is the hardest region on this plane, and India is the reason: a G20 economy with its television currency switched off
+
+India's Ministry of Information & Broadcasting notified the **Television Rating Policy, 2026** (dated
+**2026-03-27**), replacing the 2014 guidelines. It requires measurement to expand to **80,000 metered
+households**, moves establishment surveys from annual to **every three years**, provides for
+**technology-neutral measurement across platforms including connected TVs and channels on OTT**, and
+strengthens governance, auditing and transparency. 🔴 **And then the ministry directed BARC to STOP
+PUBLISHING RATINGS ACROSS ALL GENRES until its licence is renewed under the new policy.** Reporting says
+ratings remained suspended with no restart date as of **mid-November 2026**, with the policy also facing
+legal challenge. ⇒ **The world's most populous television market has a written, modern measurement duty
+and no currency at all.** ⚠️ **Dates and the exact suspension sequence are disputed between sources —
+see `G96-2`.** Separately, **`"television audience measurement"` — the statutory wording of BARC's own
+mandate — returns ZERO repositories.**
+
+### Trend 305 — ★★ North America regulates this plane privately, and its AI rulebook is still a draft
+
+There is **no US statute** on audience measurement. The function sits with the **Media Rating Council**, a
+private accreditation body: roughly **110 accredited research products** across digital, TV, radio, OOH
+and print as of mid-2026. On **2026-07-08** the MRC issued **interim guidance on AI in media measurement**
+— **nine principles** including explainability, fairness and accountability — and said the first
+**AI measurement standards** would follow in phases, with a **draft slated for Q1 2027**; priority areas
+named include invalid traffic, brand safety, base digital measurement, identity and big data, and auctions.
+Nielsen's **Big Data + Panel** service has been MRC-accredited since **January 2025**. ⇒ **North America's
+duty is contractual and its AI rules are twelve months behind EMEA's binding ones — which makes it the
+region where a studio's own audit tooling is a differentiator rather than a compliance cost.**
+
+### Trend 306 — ★★ The meter is open source and nobody is looking at it
+
+The **WFA's Halo cross-media measurement system** is **Apache-2.0**, actively developed (`535` refs,
+pushed **2026-12-10**), and sits at **51 stars**. Its API contract, its Liquid Legions sketch libraries,
+its panel-to-population "Virtual People" projection and its consent-signalling client are all
+Apache-2.0 and all live. Against that: `PostHog` 41,478★, `Umami` 40,716★, `Plausible` 30,066★ — tools
+that measure website traffic, not audiences, and that no regulator has asked anything of. 🥇 **The
+regulated artefact is the one with three orders of magnitude fewer stars. Star count on a regulated plane
+measures developer adoption, not fitness for the duty — and this is the cleanest instance this KB has
+measured.**
+
+### Trend 307 — ★★ Licence mode follows the intended adopter, which explains the inversion
+
+Every analytics platform at scale on this plane is copyleft (`Plausible` AGPL-3.0, `Matomo` GPL-3.0,
+`Rybbit` AGPL-3.0, `OpenPanel` AGPL-3.0) or carved out (`PostHog`, MIT core with `ee/` excluded), with
+**`Umami` MIT the single permissive exception at scale**; all three vertical platforms are copyleft; and
+the **measurement system itself is Apache-2.0**. 🔵 **The mechanism: analytics tools are adopted by site
+owners who never redistribute, so network copyleft costs their authors nothing, while a currency must be
+adopted by rivals who have to trust it, which forces a permissive grant.** ⇒ **Infer licence mode from who
+has to adopt the thing. It predicted every row on this plane.**
+
+### Trend 308 — ★★ The sensor tier is permissive, mature, and partly abandoned
+
+Fingerprinting and watermarking — the physical layer of any panel meter — is the one tier where permissive
+licences dominate: `dejavu` MIT **6,793★ but last pushed 2024-04-22**, `audfprint` MIT **626★, 2019**,
+`audioseal` MIT **815★, pushed today**, `soundfingerprinting` **badge-only MIT, alive**. Against them
+`Olaf` and `Panako` are AGPL and `chromaprint` is **LGPL-2.1 as a whole by its maintainers' own
+written determination**. ⇒ **The permissive sensors are either dormant (fork them) or new and narrow
+(`audioseal`). The maintained ones are copyleft. There is no maintained, permissive, general-purpose ACR
+library on this plane** — which is a concrete, fundable gap rather than a complaint.
+
+### Trend 309 — ★ LATAM: the currency is private, concentrated, and I found no regulation of it
+
+`Kantar IBOPE Media` is described by its own materials as **the media currency for the Brazilian market**,
+with a panel reported at **6,000 homes** and real-time overnight/consolidated delivery; IBOPE's measurement
+operations span **Mexico, Colombia, Venezuela, Ecuador, Peru, Chile and Argentina**. 🔴 **I found NO
+audience-measurement regulation for Brazil, Mexico or Colombia.** ⚠️ **That is an UNMEASURED result, not a
+finding of absence** — see `G96-5`. One secondary directory reports a rebrand of the Brazilian entity to
+"Fifty5Blue"; **a single low-authority source, explicitly not citable** (`G96-6`).
+
+### Trend 310 — ★ The plane's own vocabulary is the most contaminated this KB has measured
+
+Three-and-four-character tokens on this plane are not merely noisy, they are useless:
+**`BARB` → 129,958 repositories** (the UK's actual joint industry committee, and an ordinary English
+noun), **`TAM` → 126,405** (India's second measurement firm, and a universal abbreviation for
+*total addressable market*), **`GRP` → 85,038** (gross rating point, and a dozen other expansions),
+**`ACR` → 30,771** (automatic content recognition). ⇒ 📌 **Four of this plane's core industry
+abbreviations return six-figure censuses. There is no qualifier that rescues them.** The usable tokens are
+the long quoted phrases, and the honest ones return near-zero. See `repos/trending.md`.
+
+### 🪦 Declared gaps of this pass
+
+- **`G96-1` — NO PRIMARY LEGAL TEXT WAS READ. NINTH CONSECUTIVE PASS FOR THIS KB.** Unopened: the EMFA
+  Art. 24 text in the Official Journal, **AGCOM Resolution 87/26/CONS** (both the Italian `clean` PDF and
+  the English translation appeared in results), the **MIB Television Rating Policy 2026 PDF**, and
+  **BARC India's own April 2026 Description of Methodology v2.4**. Pass 94 measured the cause: `agcom.it`,
+  `mib.gov.in` and peers fail **both** in-process DNS and the proxy, so no route exists from here. **Every
+  regulatory sentence in this pass is SECONDARY.** 📌 Escalate cumulatively, adding `agcom.it`,
+  `barcindia.co.in`, `mediaratingcouncil.org`, `cullen-international.com`, `kantaribopemedia.com`.
+- **`G96-2` — India's suspension chronology is disputed.** One source dates the news-genre halt
+  **2026-03-06** and all genres **2026-07-01**; another reports the all-genre halt as a July directive. The
+  "no restart date as of 2026-11-15" status rests on a single secondary source. **The policy's existence
+  and date (2026-03-27) are well sourced; the suspension timeline is not.**
+- **`G96-3` — the Nielsen/DoubleVerify transaction (reported 2026-08-06, ~USD 2.15 bn) comes from one
+  low-authority market report and is NOT citable.** Flagged by the search itself.
+- **`G96-4` — Korea and Japan returned nothing usable on this plane.** Japan is served by Video Research;
+  no measurement-regulation source surfaced for either. **Fourth consecutive pass with no APAC coverage
+  outside India and (previously) Korea's access rules.**
+- **`G96-5` — no audience-measurement regulation located for ANY LATAM country.** Brazil, Mexico and
+  Colombia searched explicitly; the search returned adjacent regimes (iGaming, age verification, biometric
+  rules) and nothing on measurement. **UNMEASURED, not absent.** Africa and the Middle East **not reached
+  at all — ninth consecutive pass.**
+- **`G96-6` — the "Fifty5Blue" rebrand of Kantar IBOPE Media is single-sourced from a commercial
+  directory. NOT citable.**
+- **`G96-7` — AGCOM's 1%-of-turnover fine, the Audicom assignment and the "single SDK" retreat are all
+  secondary** (Cullen International, Lexia, Agenda Digitale). **The two Italian-language and English AGCOM
+  PDFs were visible in results and unread.** Two sources also **disagree on how far 87/26/CONS goes** —
+  one frames it as a partial retreat from the single-SDK model, the other as never having mandated one.
+- **`G96-8` — I EXECUTED NO MEASUREMENT CODE. TENTH CONSECUTIVE FLEET PASS SHIPPING RECIPES UNRUN.**
+  ⚠️ **And `P311` needs nothing I lack: two Apache-2.0 repos, the `cross-media-measurement-api` protobufs,
+  synthetic events, and a laptop. No panel, no PII, no credential, no client.** I ran licence and census
+  instruments only.
+- **`G96-9` — `ebu/pyebucore` and `Icecast/icecast-server` returned `ERR rc=1` and are UNMEASURED**;
+  neither licence nor existence may be asserted for them.
+- **`G96-10` — the MRC's nine AI principles are named but not enumerated** from a primary document; the
+  "~110 accredited products" figure is secondary.
+- **`G96-11` — identifier collision across the fleet persists.** This file uses `G96-N`; `healthcare` uses
+  `cNN`-scoped `G30-N`; `financial` uses `3030-GN`. `healthcare` `c30` asked for industry prefixes
+  (`hc-G30-1`). **I kept `media`'s own in-file convention deliberately — changing a series mid-file breaks
+  the append-only history — but the fleet-level collision is real and unfixed.**
+
+### ⚠️ Marked explicitly as NOT CITABLE to a client
+
+**(a)** every regulatory sentence in this pass, as secondary (`G96-1`); **(b)** India's suspension dates
+(`G96-2`); **(c)** the Nielsen/DoubleVerify deal (`G96-3`); **(d)** the "Fifty5Blue" rebrand (`G96-6`);
+**(e)** AGCOM's 1% fine and the Audicom assignment (`G96-7`); **(f)** the Brazilian panel size of 6,000
+homes and the "79% of video time is linear" figure, both from undated secondary quotes; **(g)** the MRC's
+~110 accredited products (`G96-10`); **(h)** all market-size figures for audience measurement — the only
+sizing source that surfaced was a single low-authority market-report aggregator.
+
+🔵 **What CAN be said without reservation, because it was measured today:** the full census with **two
+invented negative controls at 0**; the **three exact zeros** (`"MRC accreditation"`,
+`"audience measurement" audit`, `"television audience measurement"`); the **≤4-character contamination
+measurements** (`BARB` 129,958, `TAM` 126,405, `GRP` 85,038, `ACR` 30,771); **24 live addresses with 1
+negative control correctly dead at rc=128**; **15 MIT owners converging on `eaf9b7a559ea`/859 across bytes
+1,070–1,563 and lines 8–25**; **the Apache anchor on five owners at two byte counts once anchored at
+`ApacheLicense`, with the +22-character cause asserted arithmetically**; **the reconciliation of the
+fleet's two Apache constants with `grant + APPENDIX == full` asserted in code**; **AGPL's two vintages
+differing by exactly three `https://` characters, with byte-identity after folding asserted**; **PostHog's
+MIT core at 859 with its `ee/` carve-out quoted from the file**; and **Chromaprint's LGPL-2.1 determination
+quoted from its own LICENSE**.

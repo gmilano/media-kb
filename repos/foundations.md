@@ -9946,3 +9946,64 @@ not publish the number.**
   that `financial` documented in `T235` is not merely a convenience here, **it is the only route**, and a
   pass that reaches for `repos/{slug}` will lose its metadata step entirely. Up to ~40 slugs can be
   batched into one `repo: repo: …` query, which is also how to keep inside the search rate limit.
+
+## Pass 98 (2026-12-11) — foundations under the media-ownership transparency plane: **an eighth place a licence hides, three licences recovered from channels a LICENSE-path probe cannot see, and the structural law holding on a corpus with no broadcast plant in it**
+
+Every row below was measured today: `default_branch` resolved from metadata **before** path probing
+(`Trend 334`), licence bytes read over `raw.githubusercontent.com`, and the handle confirmed with
+`git ls-remote --exit-code` (**25/25 live, one invented control correctly dead**).
+
+### The substrate — permissive tier (vendorable)
+
+| Repo | Stars | Licence (read from bytes) | Branch | Pushed | Role |
+|---|---|---|---|---|---|
+| `github.com/opensanctions/opensanctions` | **899★** | **MIT** — raw 1,208 B, grant **1,020 B / `fe2a9817987f`** | `main` | 2026 | Open database of sanctions, PEPs and persons of interest. The highest-starred thing on this plane and the reason not to build a screening list. |
+| `github.com/opensanctions/yente` | 194★ | **MIT** — raw 1,092 B, grant 1,020 B | `main` | 2026 | Entity search + bulk matching API over those collections. |
+| `github.com/opensanctions/followthemoney` | 130★ | **MIT** — raw 1,148 B, grant 1,020 B | `main` | 2026 | **The typed ownership-graph model.** Start here; do not design your own entity schema. |
+| `github.com/opensanctions/zavod` | 10★ | **MIT** — raw 1,065 B, grant 1,020 B | `main` | 2026 | Crawler/ETL framework for the above. 🥇 **The file whose 7-byte anomaly exposed a defective fleet constant — see `Trend 323`.** |
+| `github.com/opensanctions/offshore-graph` | 34★ | **MIT** — raw 1,074 B, grant 1,020 B | `main` | 2026 | Loads OpenSanctions into Neo4j / Linkurious — the ownership-chain traversal layer. |
+| `github.com/opensanctions/api-examples` | 8★ | **MIT** — raw 1,074 B, grant 1,020 B | `main` | 2026 | Request examples against `api.opensanctions.org`. |
+| `github.com/openownership/visualisation-tool` | 29★ | **Apache-2.0** — 10,173 B, **an exact collapsed PREFIX of apache.org's text, short by 1,092 B ending at the APPENDIX** (`Trend 329`) | `main` | 2026 | Visualisation library for **beneficial-ownership structures**. The only ready-made ownership-chain renderer found. |
+| `github.com/openownership/bodsanalysis` | 13★ | **MIT** — raw 1,070 B, grant 1,020 B | `main` | 2026 | Notebooks/code for analysing data published to BODS. |
+| `github.com/openownership/bodsdata` | 16★ | 🥇 **MIT — recovered from `setup.py` (`license="MIT"`); the API says `NOASSERTION` and a LICENSE-only probe discards it** | `main` | 2025 | Analysis tooling over BODS data. **MIT-adoptable, and it would have been thrown away.** |
+| `github.com/mysociety/bluetail` | 14★ | **MIT** — raw 1,066 B, grant 1,020 B | **`master`** | — | Alpha combining **beneficial ownership with contracting data** — the closest existing precedent for joining ownership to another dataset. |
+| `github.com/stchris/ftm-random` | 7★ | **MIT** — raw 1,063 B, grant 1,020 B | `main` | 2026 | Generates random FollowTheMoney entities. **Unglamorous and genuinely useful: test fixtures for an ownership pipeline.** |
+| `github.com/alephdata/aleph` | **2,526★** | **MIT** — `LICENSE.txt`, raw 1,143 B, grant 1,020 B | **`develop`** | 2026-02 | Search and browse documents and data; **find the people and companies you look for**. ⚠️ **Default branch is `develop`, not `main`.** |
+| `github.com/OpenRefine/OpenRefine` | **12,176★** | **BSD-3-Clause** — 1,519 B, grant **1,423 B / `70435d703f5e`** | **`master`** | 2026-12-11 | Messy-data power tool. The realistic reconciliation surface for outlet→entity name matching. |
+| `github.com/openownership/data-standard` | 87★ | 🥇 **Apache-2.0 (schema) + GFDL-1.3 (docs)** — one 31,729 B / 239-line file, API says `NOASSERTION` | `main` | 2026-11-10 | **The BODS specification itself — the vocabulary your deliverable must emit, and it is Apache-2.0.** The finding of the pass (`Trend 322`). |
+
+### The platform tier — copyleft, deploy at arm's length
+
+| Repo | Stars | Licence (read from bytes) | Branch | Consequence |
+|---|---|---|---|---|
+| `github.com/ckan/ckan` | **5,175★** | 🥇 **AGPL-3.0 — declared in a 2,504 B SHORT-FORM grant notice in `LICENSE.txt`, which the API will not classify (`NOASSERTION`). An EIGHTH licence hiding place.** | `master` | 2026-12-11 | The obvious host for a public ownership register. **AGPL — a separate service, never linked into client code.** |
+| `github.com/openownership/register` | 21★ | **AGPL-3.0** — 34,523 B / collapsed 33,690 / `2cd0fb7883a3` | **`master`** | A demonstration **transnational** beneficial-ownership register (UK, Denmark, Slovakia). The reference implementation of the thing EMFA Art. 6 asks for. Last pushed 2024-10-30. |
+| `github.com/openaleph/ftm-lakehouse` | 10★ | **AGPL-3.0** — **byte-identical to the above: 34,523 B / `2cd0fb7883a3`** | `main` | Storage/archive standard for FollowTheMoney data. |
+| `github.com/OpenDataServices/cove` | 47★ | 🥇 **AGPL-3.0+ — recovered from `setup.py` classifiers (`GNU Affero General Public License v3 or later`); API says `NOASSERTION`** | **`live`** | **Convert, Validate and Explore** data following open standards — i.e. **the BODS validator.** ⚠️ **Branch is `live`. A probe assuming `main` returns 404 on every path.** |
+| `github.com/dataresearchcenter/juditha` | 16★ | **GPL-3.0** — 35,149 B | `main` | Canonical-name lookup service. |
+
+### Proven absences (not inferences)
+
+| Repo | Probe result | Witness (GET, not HEAD) |
+|---|---|---|
+| `github.com/opensanctions/bods-ftm` | 15 paths, **all 404 on `main`** | `README.md` **200 / 233 B** |
+| `github.com/defgsus/kek-online-archive` | 15 paths, **all 404 on `master`** | `README.md` **200 / 2,135 B** |
+| `github.com/fred1433/media-ownership-bench` | 15 paths, **all 404 on `master`** | — |
+
+⚠️ **`curl -sI` on `raw.githubusercontent.com` returns `200` with `size_download: 0` by construction.
+My first witness pair read "200 / 0 B" and would have been published as evidence of empty files.
+Measure a witness with a GET and `wc -c`.**
+
+### The licence shape of this layer — the number to quote
+
+| Tier | Permissive | Copyleft | Verdict |
+|---|---|---|---|
+| **Pipeline** (libraries, extractors, models, agents) | **12** | **1** | overwhelmingly permissive |
+| **Platform** (deployable systems) | **2** | **4** | majority copyleft |
+
+📌 **The structural law holds — and I had predicted it would break** (`98-P2`), on the reasoning that
+this corpus is civic-tech and anti-corruption tooling with no broadcast plant anywhere in it.
+**It did not break, so the law is domain-independent, which is a stronger statement than pass 97's
+7/7 could make on its own** (`Trend 324`). **Vendor the pipeline; deploy the platform at arm's
+length.** ⚠️ **Five of these repositories are NOT on `main`** (`develop`, `live`, `master` ×3) — a
+clone or probe that assumes `main` gets nothing from any of them.

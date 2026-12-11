@@ -15091,3 +15091,140 @@ clock discipline and an auditable chain of custody. 🔵 **And `MCMC` is unsearc
 network allowlist at HTTP 403** (`G97-1`), so every legal constant above is secondary; **(b)** no recipe
 here was executed end to end. **`P318` needs nothing unavailable** — two MIT repos, one BSD-2 repo, a
 public radio stream and a laptop — and it remains unrun (`G97-8`).
+
+## Pattern 324 — The ownership-chain resolver, assembled rather than built (Global)
+
+**The point:** this plane's hard problem — who ultimately controls this outlet — is solved, MIT, and
+maintained by people outside media. Composing it is a week; building it is a year.
+
+**Wire it up:**
+1. **Model first.** Adopt `github.com/opensanctions/followthemoney` (MIT, grant 1,020 B) as the entity
+   schema. Companies, people, and the ownership edges between them are already typed. **Do not design
+   your own graph model** — every downstream tool here speaks this one.
+2. **Ingest.** Pull BODS-published data with `github.com/openownership/bodsdata` (**MIT via
+   `setup.py`** — the API says `NOASSERTION`; see `Trend 327`), and map BODS→FtM. The mapping
+   `github.com/opensanctions/bods-ftm` exists but is **unlicensed and stale (2022)** — **read it,
+   re-implement it**; the target schema is Apache-2.0 so the mapping is yours to write.
+3. **Validate at the door.** Run every inbound file through **CoVE**
+   (`github.com/OpenDataServices/cove`, **AGPL-3.0+, branch `live`**) as a conformance gate. Deploy
+   it as a service; do not link it.
+4. **Resolve names.** `outlet name → legal entity` is the dirty step. **OpenRefine**
+   (BSD-3-Clause) for bulk human-in-the-loop reconciliation, `github.com/dataresearchcenter/juditha`
+   (**GPL-3.0 — RPC boundary only**) for canonical-name lookup at request time.
+5. **Match and screen.** Call `github.com/opensanctions/yente` (MIT, 194★) for entity matching and
+   PEP/sanctions overlap. **Never ask an LLM whether two company names are the same entity** — that
+   is what this service is for, and it is auditable.
+6. **Traverse.** Load into Neo4j with `github.com/opensanctions/offshore-graph` (MIT) to walk control
+   chains; render with `github.com/openownership/visualisation-tool` (**Apache-2.0**).
+7. **Agent on top.** `github.com/data-desk-eco/sift` (MIT, 7★) already queries Aleph/OpenAleph with
+   **local** LLMs — the right privacy posture for unpublished ownership data.
+
+⚠️ **Licence line:** steps 1, 2, 4(OpenRefine), 5, 6, 7 are vendorable. Steps 3 and 4(juditha) are
+copyleft and must sit behind a process boundary. **Fixtures:** `github.com/stchris/ftm-random` (MIT)
+generates random FtM entities — use it for pipeline tests instead of client data.
+
+## Pattern 325 — The EMFA Article 6 disclosure record, emitted in a vocabulary that is actually free (EMEA)
+
+**The point:** `Trend 322` established that the schema a deliverable must emit here is **Apache-2.0**.
+That changes the build: you can ship the vocabulary *inside* the product, which CPT/MedDRA/ISRC
+planes never allowed.
+
+**Wire it up:**
+1. Take the **BODS schema** from `github.com/openownership/data-standard` — **Apache-2.0, lines 3–18
+   of its 31,729 B LICENSE**. ✅ **Vendor it into the product.** ⚠️ **Do NOT paste its documentation:
+   that part is GFDL-1.3** (lines 20–30).
+2. Model the Art. 6 disclosure fields on top: legal name, registered address, ownership structure,
+   beneficial owners, and — the part BODS does not cover — **state-advertising revenue**, which RSF
+   flags as the field Germany's long-standing **KEK** database omits.
+3. Validate with **CoVE** (AGPL, service) before emitting, so the record is conformant at the point
+   of filing rather than at the point of rejection.
+4. Emit **per-state**, not once: Finland files to **Traficom**; Ireland runs two databases with
+   Dublin City University; Greece ran an end-of-June-2026 deadline. **The record is one schema with
+   27 delivery targets** — build the schema once, the adapters per state.
+5. Keep a **filing ledger**: what was filed, when, to whom, and the diff since the last filing.
+   Nothing on GitHub does this (`"ownership report tracking"` = **0**).
+
+📌 **Why it sells:** the duty has applied to providers since **2025-08-08**, RSF reports **most
+member states flouting it**, and Liberties found existing databases *"non-existent, irregularly
+updated, or incomplete"*. **The buyer is both sides — the obliged provider and the designated
+authority.** ⚠️ All dates secondary (`G98-2`); no primary text was readable from this environment.
+
+## Pattern 326 — The OPIF reconciliation layer, because the US dataset is paused until 2027 (North America)
+
+**The point:** do not build a dashboard over FCC data. Build the thing that tells a client **how
+stale it is**.
+
+**Wire it up:**
+1. Treat the **last filed** Form 323 / 323-E state as a **snapshot with a date**, not as current
+   truth — the biennial filing is **waived for 18 months to 2027-06-01** (`Trend 326`, `G98-1`), so
+   by then the authoritative record can be ~4 years old.
+2. Pull **assignment and transfer** activity and corporate-registry changes as the *live* channel,
+   and resolve both sides to **FollowTheMoney** entities (Pattern 324).
+3. **Diff them.** The deliverable is a per-licensee record: *filed owner* vs *best current evidence*,
+   with a confidence and a citation. **That diff is the product**; it did not exist before the waiver
+   and will not survive the waiver's end, which is exactly why it is sellable now.
+4. Overlay the **§73.3555** rule set to flag where a *current* structure would breach a cap that the
+   *filed* structure did not.
+5. Expose it as **CKAN** datasets (AGPL, separate service) so the client's own analysts can query it.
+
+⚠️ **`"Form 323"` = 0 repositories in all of GitHub**, and the waiver itself is
+**single-secondary-source** (`G98-1`): quote the shape of the gap, not the date, until
+`docs.fcc.gov` is reachable.
+
+## Pattern 327 — The concentration-threshold check, the one thing nobody has written (APAC-first)
+
+**The point:** every region has numeric caps and **no software evaluates them.** Build the evaluator
+once, parameterise per jurisdiction — the arithmetic is the same everywhere; only the constants move.
+
+**Wire it up:**
+1. **One rule engine, a table of constants.** Seed it with what is actually in force and dated:
+   **South Korea 30%** of a terrestrial licensee or news PP (Broadcast Act) — *the only hard,
+   numeric, unchallenged, in-force number this pass found*; **India's draft 20%** equity
+   cross-ownership for TV/DTH/HITS plus **51% Indian ownership** for private radio (**DRAFT**,
+   comments to 2026-10-02); **Australia's "unacceptable three-way control"** test (not a percentage —
+   model it as a predicate, not a threshold); **Japan**, largely unregulated with a reported
+   **Feb-2026** easing (**unconfirmed**).
+2. Feed it the resolved ownership chain from Pattern 324 — **a cap applies to ultimate control, so a
+   threshold check without chain traversal is wrong by construction.**
+3. Emit a **decision with its inputs**: the percentage computed, the path through the chain, the
+   constant applied, the source of the constant, and its confidence.
+4. **Block, do not merely report**, on a pre-transaction gate; report on a monitoring run.
+
+⚠️ **Do not ship Korea's 30% or India's 20% as verified law** — both are secondary, and India's is a
+draft that **already changed once** (the revised draft reportedly moved broadcaster–MSO and IPTV
+links *outside* the cap). `G98-3` records a source claiming sweeping June-2026 Indian amendments that
+**contradicts** better sources: **not citable.** 📌 **Build the engine, let the client's counsel own
+the constants table.** That split is also how you sell it into four regions without four legal
+opinions.
+
+## Pattern 328 — The licence-provenance gate for this plane's own dependency set (Global)
+
+**The point:** this pass found **three licences invisible to the GitHub API** and **two stable-but-
+wrong constants**. A procurement gate built on API metadata would have made five wrong calls here.
+
+**Wire it up — five checks, every one of which caught something real today:**
+1. **Resolve `default_branch` from metadata BEFORE probing paths.** Use
+   `gh api -X GET search/repositories -f q='repo:owner/name'` — the `repos/` endpoint is refused for
+   unattached repositories (`Trend 334`). **Five of this pass's repos are not on `main`**
+   (`develop`, `live`, `master` ×3); assuming `main` yields 404 and a false "no licence" on all five.
+2. **Probe the manifest channel, not just `LICENSE*`.** `DESCRIPTION`, `package.json`,
+   `pyproject.toml`, `setup.py`, `Cargo.toml`, `pom.xml`, `composer.json`, `debian/copyright`.
+   **Caught `bodsdata` (MIT) and `cove` (AGPL-3.0+), both `NOASSERTION` to the API.**
+3. **Normalise before hashing, and publish the rule with the hash.** Strip **only** the attribution
+   line `^Copyright (c) <year>` and the title line, then collapse whitespace → MIT = **1,020 B /
+   `fe2a9817987f`**, **11/11 owners**. ⚠️ **Dropping every line containing "copyright" deletes the
+   words `in all` from the grant and yields a STABLE-but-wrong 941 B / `fb2128a2a0bb` (`Trend 323`).**
+4. **Classify on the first declarative sentence of each labelled section; use length only as a
+   tie-break.** A name inside another licence's text is not a grant — **GFDL-1.3 §11 names CC-BY-SA**
+   (`Trend 328`). Lengths: **AGPL-3.0 34,523 B**, **GPL-3.0 35,149 B** (GPL is the *longer* file),
+   **Apache-2.0 11,358 B** raw from apache.org, final byte `\n`.
+5. **Compare Apache files by PREFIX, not equality** — in-the-wild copies are **truncated at the
+   APPENDIX** (`Trend 329`), so a length mismatch says nothing about the grant.
+6. **Prove absence with a GET-measured reachability witness**, never with `curl -sI` (which returns
+   `200 / 0 B` by construction) and never from 404s on one branch.
+
+🔴 **And the gate's output rule, which inverts the usual one: `NOASSERTION` is NOT a risk signal.**
+On this plane the three repositories the API refuses to classify (`opencheck` MIT+annex, `ckan`
+short-form AGPL, `data-standard` Apache+GFDL) are **the three most legally careful ones**
+(`Trend 335`). **A rule that auto-rejects unclassified licences rejects the best-documented
+dependencies and keeps the careless ones.**

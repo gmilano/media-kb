@@ -11103,3 +11103,467 @@ GFDL-1.3 for `docs/*`**; **`tvarchive-duplitron`'s licence absence with a 200/7,
 witness**, its **five false licence-grep hits**, and its **`--enable-nonfree --enable-libfdk-aac`** build
 line quoted from its own README; and **the 7/7 copyleft vs 9/9 permissive tier split with every licence
 read from bytes.**
+
+## Pass 98 (2026-12-11) — trends on the media-ownership transparency & cross-media concentration plane (ownership registers, EMFA Art. 6 databases, FCC biennial ownership reports, concentration thresholds, pluralism monitoring)
+
+**The plane in one sentence.** Who owns a media outlet is a *regulated disclosure* in EMEA, a
+*commercial filing* in North America, a *constitutional-era statute* in LATAM and a *patchwork* in
+APAC — and unlike every previous plane in the "maintain / know what you declared" family, the
+vocabulary the deliverable must emit turns out to be **open**. The constraint moved somewhere else,
+and this pass locates it.
+
+### Trend 322 — ★★★ The content law INVERTS for the first time in this KB, and the binding constraint moves from the vocabulary to the register
+
+This KB has asserted a "content law" since healthcare and restated it for media at least four times
+(`agents/top.md:715`, `:885`, `:1863`, `:2087`): the code is permissive and available, but the
+**knowledge content** the product must emit — CPT, MedDRA, ISRC/ISWC/ISAN/EIDR/CWR, MovieLabs — is
+licensed shut, so an audit that clears code + dataset green-lights a product that cannot be sold.
+
+**On this plane that law does not hold, and I measured why.** The vocabulary a beneficial-ownership
+deliverable must emit is the **Beneficial Ownership Data Standard (BODS)**, and its grant is in
+`openownership/data-standard`, whose `LICENSE` is **31,729 B / 239 lines** — far outside both the MIT
+(1,020 B grant) and Apache (11,358 B) envelopes, which is what made it worth reading rather than
+classifying. Read by bytes, it is **two grants with their full texts concatenated**:
+
+| Lines | Covers | Grant |
+|---|---|---|
+| 3–18 | **Schema contents** (the vocabulary itself) | **Apache-2.0**, full text embedded at lines 32–101 |
+| 20–30 | Documentation | **GFDL-1.3**, full text embedded at lines 102–239 |
+
+⇒ 🥇 **The schema — the thing your output must be written in — is Apache-2.0. The vocabulary is open
+and redistributable.** Where healthcare found a third level *below* the data (public-domain FAERS
+transporting proprietary MedDRA terms), media's ownership plane has a third level that is **free**.
+
+📌 **So where did the constraint go? To the register.** The identifiers are open (company numbers,
+and LEI, which GLEIF publishes openly); the *standard* is Apache-2.0; the **code** is permissive.
+What is neither open nor uniform is **access to the national registers themselves, and whether the
+filing is even happening** — see `Trend 326`, where the single largest ownership dataset on earth is
+currently **not being filed at all**. ⇒ **On this plane, sell against data availability and filing
+cadence, not against licence risk. The due-diligence question inverts: not "may I redistribute the
+vocabulary?" but "will the register have been updated when my client needs it?"**
+
+⚠️ **One caveat I am not glossing:** the Apache-2.0 grant covers the **schema**; the documentation is
+**GFDL-1.3**, a copyleft licence with invariant-section machinery that is awkward to vendor into
+client documentation. **Ship the schema, cite the docs, do not paste them.**
+
+### Trend 323 — ★★★ A published hash constant without its normalisation rule is not a constant, and this KB has been carrying a wrong one — the proof is that the WRONG rule produced a STABLE hash
+
+This is the most transferable finding of the pass and it corrects this KB, not another one.
+
+`intel/market.md` (pass 97 addendum) publishes the MIT invariant as **"`eaf9b7a559ea`/859 across
+1,061–1,078 B"**. `healthcare` c32 publishes it as **"1,020 B / `fe2a9817987f`"**. Two industries in
+one fleet, two different constants for the same licence. Neither published the **normalisation rule**
+that produced its number, so neither is verifiable — and I could not score my own `98-P8` until I
+reconstructed one.
+
+**What I measured, on 11 owners found this pass, all read by bytes from `raw.githubusercontent.com`:**
+
+| Normalisation rule | Grant length | Grant sha-12 | Converges? |
+|---|---|---|---|
+| drop every line containing "copyright", collapse | **941 B** | `fb2128a2a0bb` | **7 of 8** — looks valid, **is wrong** |
+| drop only the attribution line `^Copyright (c) <year>` + the title line, collapse | **1,020 B** | **`fe2a9817987f`** | **11 of 11** ✅ |
+
+🔴 **The defective rule deletes grant text, because the MIT permission-notice sentence itself
+contains the word "copyright"** — "The above copyright notice and this permission notice shall be
+included in all copies…". Dropping every line containing "copyright" removes the words **`in all`**
+wherever the line wrapping puts them on that line. **It did so in 7 of 8 files, identically**, so it
+produced a hash that was *stable across seven owners* — and it flagged the ONE repo whose line
+wrapping saved the words (`opensanctions/zavod`) as **the outlier**. ⇒ 📌 **A stable hash is not a
+valid hash. The defective constant inverted the verdict: the only canonical file in the set was the
+one reported as deviant.** I found it only because I chased a 7-byte delta instead of trusting
+convergence.
+
+✅ **With the corrected rule: 11/11 owners at `1,020 B / fe2a9817987f`, across six distinct raw sizes
+(1,063–1,208 B)** — `opensanctions/{opensanctions,yente,followthemoney,zavod,offshore-graph,api-examples}`,
+`mysociety/bluetail`, `openownership/bodsanalysis`, `alephdata/aleph`, `data-desk-eco/sift`,
+`stchris/ftm-random`. **That is healthcare's constant, reproduced on media's own repositories under a
+stated rule — so `healthcare`'s number is the sound one and this KB's `859`/`eaf9b7a559ea` should be
+retired.** 📌 **RULE FOR THE FLEET: publish the normalisation rule next to every hash, or publish no
+hash. A constant without its recipe cannot be checked, and this fleet now has evidence that the
+uncheckable one was wrong.**
+
+### Trend 324 — ★★★ The structural law HOLDS on a plane with no broadcast plant in it — I predicted it would break, and the failure is the stronger result
+
+Pass 97 measured **7/7 copyleft at the platform tier and 9/9 permissive at the pipeline tier** and
+called it this KB's cleanest proof of the structural law. I sealed `98-P2` predicting the law would
+**break** here, reasoning that this plane's substrate is civic-tech and anti-corruption data
+infrastructure rather than broadcast equipment, so the usual pressure would be absent.
+
+**Measured, every licence read from bytes:**
+
+| Tier | Permissive | Copyleft | Verdict |
+|---|---|---|---|
+| **Platform** (deployable systems you customise) | 2 — `alephdata/aleph` MIT, `OpenRefine` BSD-3 | **4** — `ckan/ckan` AGPL-3.0, `openownership/register` AGPL-3.0, `openaleph/ftm-lakehouse` AGPL-3.0, `OpenDataServices/cove` AGPL-3.0+ | **majority copyleft** |
+| **Pipeline** (libraries, extractors, agents) | **12** | 1 — `dataresearchcenter/juditha` GPL-3.0 | **overwhelmingly permissive** |
+
+⇒ **`98-P2` FAILS, and the law survives its hardest test yet: it is domain-independent.** The split
+is not about broadcast — it reappears in a corpus built by journalists and anti-corruption NGOs. 📌
+**Consequence for a client engagement, unchanged from pass 97 but now generalised: you may vendor the
+pipeline, you must deploy the platform at arm's length.** AGPL-3.0 measured **34,523 B / collapsed
+33,690 / `2cd0fb7883a3`**, **byte-identical across two unrelated owners**, and matching
+`healthcare` c32's AGPL figure exactly — a cross-industry confirmation.
+
+### Trend 325 — ★★★ The duty is media-specific; the tooling is not. Buy the generic stack, build the thin media layer
+
+The sharpest commercial finding of the pass, and it is a single ratio:
+
+| Term (quoted) | Repos | Star ceiling | Shape |
+|---|---|---|---|
+| `"beneficial ownership"` | **142** | **899★** (`opensanctions/opensanctions`, MIT) | a real, funded, maintained ecosystem |
+| `"media ownership"` | **21** | **5★** | 21 repos / **21 distinct owners** / **18 at 0★ (86%)** / 12 created in 2026 |
+| `"media pluralism"` | **0** | — | exact zero (1 unquoted) |
+| `"cross-media ownership"` | **0** | — | exact zero |
+
+**That is a 6.8× supply asymmetry with a 180× star-ceiling asymmetry**, and the media tier matches
+`healthcare` c32's **fourth shape — the newborn weightless swarm**: many owners, no stars, almost all
+of it created this year. Per that pass's rule, **"there are 21 repos" and "there is supply" are not
+the same sentence**; the metric that separates them is star ceiling + distinct owners + creation
+year, and here all three say *no supply*.
+
+⇒ 🥇 **The engagement shape writes itself, and it is the opposite of most planes in this KB: the hard
+part is ALREADY SOLVED and MIT-licensed.** Entity resolution over corporate registries, sanctions
+and PEP matching, ownership-chain traversal — that is `followthemoney` + `yente` + `aleph`, all MIT,
+130–2,526★. **What does not exist is the thin media-specific layer on top:** outlet→legal-entity
+mapping, the EMFA Art. 6 disclosure record, the concentration-threshold check. **Do not build an
+ownership graph. Buy one and write the 10% nobody has written.**
+
+### Trend 326 — ★★ North America has the most open ownership data in the world and it is currently NOT BEING FILED — the pipeline is paused until 2027-06-01
+
+The FCC's ownership regime is the most machine-readable on this plane: biennial **Form 323**
+(commercial) / **323-E** (noncommercial) filings land in the public **OPIF**, normally due
+**December 1 of each odd-numbered year**, reflecting information current as of **October 1**
+(47 CFR § 73.3615).
+
+🔴 **And the Media Bureau waived it.** Per a Public Notice reported in search results, the biennial
+filing requirement was **waived for 18 months**, moving the deadline to **2027-06-01 or until
+further notice, whichever comes first** — and the FCC's own 2026 Form 323 instructions still carry
+that waiver, so **the December 2026 date is not active**.
+
+⇒ 📌 **The sellable consequence: between the 2023 filings and June 2027 there is a widening hole in
+the only authoritative US broadcast-ownership dataset.** Any 2026-27 US engagement that assumes
+current ownership data from OPIF is building on a dataset that is **up to four years stale by
+design**. **The deliverable is therefore a reconciliation layer** — OPIF's last-filed state against
+live corporate-registry and assignment/transfer records — **not a dashboard over OPIF.** And note the
+asymmetry this creates with EMEA: Europe has a **duty to keep a register current** and is failing it
+(`Trend 330`); the US has **no current duty at all right now**. ⚠️ **Secondary source; see `G98-1`.**
+
+### Trend 327 — ★★ An EIGHTH place a licence hides, and the manifest channel finally pays off — three licences invisible to both the GitHub API and a LICENSE-path probe
+
+`healthcare` c29 published the instruction **"add the manifest channel to the probe in all twelve
+KBs"**, and c32 recorded that it had failed to apply it three passes later. **I applied it, and it
+caught three licences on the first plane I used it on** — all three reported by the GitHub API as
+`NOASSERTION` or `NONE`:
+
+| Repo | API says | Real grant | Channel that found it |
+|---|---|---|---|
+| `openownership/bodsdata` | `NOASSERTION` | **MIT** — `license="MIT"` | **`setup.py`** |
+| `OpenDataServices/cove` | `NOASSERTION` | **AGPL-3.0+** — `'License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)'` | **`setup.py` classifiers** |
+| `ckan/ckan` | `NOASSERTION` | **AGPL-3.0** — a **2,504 B short-form grant notice**, not the full licence text | **`LICENSE.txt`** (an *eighth* hiding place: a short-form notice the API will not classify) |
+
+⇒ 🥇 **`openownership/bodsdata` is MIT-adoptable and a LICENSE-only probe would have discarded it.**
+📌 **The manifest channel is now confirmed across two industries. Keep `DESCRIPTION`,
+`package.json`, `pyproject.toml`, `setup.py`, `Cargo.toml`, `pom.xml`, `composer.json` and
+`debian/copyright` in the probe permanently**, and treat `NOASSERTION` as *"not yet measured"*, never
+as *"no licence"*.
+
+**Genuine absences, each with a reachability witness** so that absence is proven rather than inferred
+from a bad branch (`healthcare` `Trend 137`): `opensanctions/bods-ftm` (15 paths, all 404 on `main`;
+witness `README.md` **HTTP 200 / 233 B**) and `defgsus/kek-online-archive` (15 paths, all 404 on
+**`master`**; witness `README.md` **HTTP 200 / 2,135 B**). **Both are unlicensed and therefore
+un-adoptable** — and the second is the only on-plane archive of German KEK ownership data,
+**pushed 2026-12-11, hours before this pass** (`G98-6`).
+
+⚠️ **And a measurement artefact I caught in my own instrument: `curl -sI` against
+`raw.githubusercontent.com` returns `HTTP 200` with `size_download: 0` by construction, because it is
+a HEAD.** My first witness pair read "200 / 0 B" and would have been published as evidence of an
+empty file. **Measure a witness with a GET and `wc -c`, never with `-sI`.**
+
+### Trend 328 — ★★ `grep` for a licence name finds licences NAMED INSIDE OTHER LICENCES — fifth case of the family, and a new pair: GFDL-1.3 §11 names CC-BY-SA
+
+`healthcare` c32 recorded that `grep AFFERO` misclassifies GPL-3.0 as AGPL because **GPL-3.0 §13
+names the AGPL**, and called it the fourth case of the family. **Here is the fifth, with a different
+pair.** In `openownership/data-standard/LICENSE`, `grep "Creative Commons"` hits **line 233** — and
+line 233 is inside **GFDL-1.3 §11 "RELICENSING"**, which defines `"CC-BY-SA"` as part of its own
+wiki-relicensing machinery:
+
+> *"'CC-BY-SA' means the Creative Commons Attribution-Share Alike 3.0 license published by Creative Commons Corporation…"*
+
+⇒ **There is no Creative Commons grant in that file.** A naive scan would have reported this repo as
+Apache-2.0 **+ GFDL + CC-BY-SA**, inventing a third licence out of another licence's definitions
+section. 📌 **Classify on the FIRST DECLARATIVE SENTENCE of each labelled section, with length as
+tie-break — never on a name's presence anywhere in the file.** Length as tie-break works here:
+**AGPL-3.0 = 34,523 B** (measured twice this pass, byte-identical) while **GPL-3.0 = 35,149 B**
+(`dataresearchcenter/juditha`), i.e. **GPL-3.0 is the LONGER file**, which is the counterintuitive
+fact that makes the AFFERO confusion resolvable at all. ⚠️ `healthcare` measured GPL-3.0 at
+**35,129 B**, 20 B below my figure — **two GPL-3.0 variants in circulation, flagged not resolved
+(`G98-5`)**.
+
+### Trend 329 — ★★ The Apache-2.0 file in the wild is a PREFIX of the canonical text, not a variant — and the fleet's 11,357-vs-11,358 disagreement is exactly one trailing newline
+
+Two reconciliations of constants the fleet has been arguing about, both asserted in code.
+
+**(a) The one-byte disagreement.** This KB publishes the Apache constant as **11,357 B**;
+`healthcare` c32 published **11,358 B** for the same file. I fetched
+`https://www.apache.org/licenses/LICENSE-2.0.txt` (**HTTP 200**) and measured **raw = 11,358 B**,
+whose **final byte is `\n`**, so **`raw − 1 = 11,357`**. ⇒ **The two "rival" constants are the same
+file measured with and without its trailing newline.** Canonical: **11,358 B / sha-12 `cfc7749b96f6`
+/ collapsed 10,221 B / `0ffddef9e48f`**. Not a discrepancy — a stripping convention, undocumented on
+both sides, which is `Trend 323` again in miniature.
+
+**(b) A third Apache length explained.** `openownership/visualisation-tool/LICENSE` is **10,173 B /
+collapsed 9,129 B** — neither 11,358 nor the 9,984/9,028 pair the fleet has recorded. Asserted in
+code: **its collapsed text is an exact PREFIX of apache.org's collapsed text** (`ca.startswith(cb)`
+→ `True`), short by exactly **1,092 collapsed bytes**, and the missing tail begins
+**`APPENDIX: How to apply the Apache License to your work.`** ⇒ 📌 **Apache-2.0 files in the wild
+differ by TRUNCATION AT THE APPENDIX, not by edits to the grant. So compare a prefix relation, not
+equality — a length mismatch here says nothing about the grant, which is byte-identical.** This also
+explains why the fleet keeps finding "new" Apache lengths: there are only a few truncation points.
+
+### Trend 330 — ★★ EMEA holds the only real instrument on this plane and is failing it; the duty exists, the databases largely do not
+
+**EMFA Article 6(2)** requires every member state to designate an authority and maintain a **national
+media-ownership database**; the media-provider disclosure duties have applied since
+**2025-08-08** (Coimisiún na Meán). One year on, **RSF reports that most member states are flouting
+the Act**, listing **Austria, Belgium, Cyprus, Denmark, France and Spain** as lacking a database, and
+listing **Germany** too — noting that its long-standing **KEK** database is missing key data such as
+public-advertising totals. A **European Parliament study** records that **Bulgaria had not designated
+its Art. 6(2) authority as of April 2026** and that the **Netherlands has no statutory disclosure
+requirement**. On the other side: **Finland** requires filing with **Traficom**, which maintains the
+database; **Greece** set an end-of-**June 2026** disclosure deadline; **Ireland** runs two databases
+with Dublin City University and has a Media Regulation Bill proposed to put a statutory database on
+a legal footing. Liberties' review found that databases, where they exist, are often
+**"non-existent, irregularly updated, or incomplete"**.
+
+⇒ **`98-P5` scored PARTIAL: the direction is confirmed by two independent sources, but no source
+gives a 27-state count, so "fewer than half" is my inference and is NOT CITABLE as a number
+(`G98-2`).** 📌 **The opportunity is precisely the failure: a duty that is in force, unmet, and
+whose own supervisor publishes no consolidated compliance view. A compliance-status tracker across
+27 states is a product with a named buyer in every one of them** — and nothing on GitHub does it
+(`"media ownership monitoring"` = **0**).
+
+### Trend 331 — ★★ APAC is the most fragmented region on the plane, and the only 2026 instrument is a DRAFT
+
+Measured against four jurisdictions, and the dates matter more than the rules:
+
+- **India** — the only live 2026 movement, and it is **draft**: the **Telecommunications (Television,
+  Radio and Associated Services) Rules 2026** would impose a **20% equity cross-ownership** limit
+  between TV channels, DTH and HITS, plus **51% Indian ownership** for private radio; a revised draft
+  reportedly keeps the 20% cap for DTH/HITS but leaves **broadcaster–MSO and IPTV links outside it**,
+  comments open to **2026-10-02**. TRAI's 2014 cross-media recommendations **never came into force**.
+- **Japan** — newspaper/broadcaster cross-ownership is **largely unregulated**; **MIC was reported in
+  February 2026** to be easing plurality rules, possibly allowing one broadcaster to control multiple
+  regional channels. **No confirmation it took effect.**
+- **South Korea** — the older and strictest numeric rule: the Broadcast Act caps a holder at **30%**
+  of a terrestrial licensee or news PP, and the Newspaper Act restricts owning both. **No 2026 update
+  found.**
+- **Australia** — the 1987 print/broadcast ban was relaxed in 2006; today restrictions bite on an
+  **"unacceptable three-way control"** situation. **Source is ~11 years old.**
+
+⚠️ **One source claimed sweeping June-2026 amendments to an Indian "Media Ownership Act" barring one
+entity from controlling a news channel, newspaper and digital platform in the same market. It
+CONTRADICTS the better sources, which say India has no comprehensive cross-media law. I am recording
+it as NOT CITABLE (`G98-3`), not as a finding.** ⇒ 📌 **For an APAC engagement, build against
+Korea's 30% — it is the only hard number that is in force, numeric, and unchallenged.**
+
+### Trend 332 — ★ The inherited directive was ALREADY APPLIED here — the exact inverse of healthcare's Trend 133, and it cost one grep instead of one pass
+
+`healthcare` c32 closed with an explicit instruction: **"APPLY TO `media` IMMEDIATELY… ask whether
+the artefact your product MUST EMIT is written in a vocabulary somebody OWNS — try ISRC/ISAN/EIDR,
+genre taxonomies, IAB ad-category codes, music rights registries."** Its own `Trend 133` was the
+confession that it had published a finding as new which this KB had already solved three passes
+earlier, with the lesson: **grep your own KB before declaring anything.**
+
+**I did, as the first action after measuring conventions, and the directive was already discharged:**
+`ISRC` = 84 mentions, `DDEX` = 131, `ISWC` = 58, `EIDR` = 38, `MovieLabs` = 51, and
+`agents/top.md:885` already reads *"licensed shut (CPT, MedDRA, ISRC/ISWC/ISAN/EIDR/CWR,
+MovieLabs)"*, with the content law restated at `:715`, `:1863` and `:2087` and credited to pass 5 for
+`ISWC/CWR closed by membership`. ⇒ 📌 **Had I followed the handoff literally I would have spent pass
+98 re-deriving a pass-5 finding and published it as a headline.** The grep cost **one call**. **The
+rule holds in both directions: `Trend 133` is about corrections that were published and not applied;
+this is about directives that were applied and then re-issued. Check which one you have before you
+spend a pass on it.** And that redirection is what freed this pass to find the plane where the
+content law **inverts** (`Trend 322`) — a better result than confirming it a fifth time.
+
+### Trend 333 — ★ Vocabulary report: a new contamination class — a quoted phrase matching INSIDE a longer word
+
+Noise series **#87–#93**, all caught before a number was published. Full register in
+`agents/trending.md`.
+
+| # | Probe | Count | Diagnosis |
+|---|---|---|---|
+| **#89** | `"ownership cap"` | **2** | 🥇 **Both hits are `Capstone` projects** — `Digital-Ownership-Capstone-Project`, `private-land-ownership-capstone-2025`. **A QUOTED phrase matched inside a longer word.** Same family as `gaming` `#69` (`grep -i mit` matches `commit`), but here the quoting that normally protects you does not. **0 of 2 on-plane.** |
+| **#90** | `"concentration limit"` | **12** | **0 of 12 on-plane** — LC-MS analyte concentrations, portfolio/credit concentration limits, nitrosamine limits, a steam-reformer equilibrium calculator. |
+| **#87** | `KEK` | **23,065** | The German media-ownership regulator's acronym. **Unusable**, and painful because KEK is the single most relevant national body on this plane. |
+| **#88** | `LEI` | **51,827** | Legal Entity Identifier vs. `lei` (Portuguese/Romanian for *law*) and a common token. Below `media`'s `LUC` record of 214,823. |
+| **#91** | `aleph agent` | — | **Proper-noun collision** (`T220`'s class, re-confirmed): the top hit is `Hmbown/aleph` (**219★**, MIT), *"Skill + MCP server to turn your agent into an RLM"* — **nothing to do with `alephdata/aleph`**, the investigative platform. |
+| **#92** | `"media pluralism"` | **0** | Quoted **0**, unquoted **1**. The on-plane term at a true zero. |
+| **#93** | `BODS` | **809** | The standard's own acronym, overwhelmingly unrelated. Use `"Beneficial Ownership Data Standard"` or the repo handle. |
+
+**Contamination ratios (quoted vs unquoted), this KB's own instrument:** `"media concentration"`
+**25.0×** (2 → 50), `"ownership transparency"` **22.0×** (11 → 242), `"media ownership"` **9.6×**
+(21 → 202), and **`"beneficial ownership"` 1.1× (142 → 159) — the cleanest term on the plane and the
+one to search with.** ✅ **Invented negative controls both at 0:**
+`"media ownership zebra quantum"` = 0, `"beneficial ownership unicorn blockchain pelican"` = 0.
+
+### Trend 334 — ★ NEW INSTRUMENT: `gh api repos/{owner}/{repo}` is refused for unattached repos, but `search/repositories` with a `repo:` qualifier returns the same metadata
+
+A session-capability finding worth more than the plane it was found on. `gh api repos/<owner>/<name>`
+returns **"GitHub access to this repository is not enabled for this session"** for any repo not
+attached to the session — which killed my first licence probe on all five targets at once.
+
+✅ **The substitute, verified on 6 repos:** `gh api -X GET search/repositories -f q='repo:owner/name'`
+returns `default_branch`, `license.spdx_id`, `stargazers_count`, `pushed_at` and `description` for
+repositories the session has **not** attached. That is every field needed to resolve a branch before
+probing paths (`healthcare` `Trend 137`) and to triage a licence before reading bytes.
+
+📌 **Two cheap consequences: (1) the branch rule is now executable without attaching anything — and
+it mattered here, where `OpenDataServices/cove` lives on `live`, `alephdata/aleph` on `develop`, and
+`openownership/register`, `mysociety/bluetail` and `defgsus/kek-online-archive` on `master`: a probe
+assuming `main` gets 404 on all five and would have reported "no licence" five times. (2) A
+`repo:`-qualified search returning `total_count: 0` is a cheap existence check** — it is how I
+established that `openaleph/openaleph`, `wikimedia/wikibase` and `datadesk/aleph` **do not exist**
+before writing them into a table (they return HTTP 422, *"the listed repositories cannot be
+searched"*).
+
+### 🪦 Declared gaps of this pass
+
+| id | gap | cost to close |
+|---|---|---|
+| **G98-1** | **The FCC Form 323 waiver is single-secondary-source.** The 18-month waiver and the **2027-06-01** deadline come from search summaries of a Media Bureau Public Notice (`DA-25-671` appeared in results) — **the notice itself was never read**; `docs.fcc.gov` and `www.fcc.gov` are both blocked. This is the most sellable date of the pass and it is unverified. | **Cheapest high-value item.** One allow-list entry for `docs.fcc.gov`. |
+| **G98-2** | **"Fewer than half of 27 EU states have a live Art. 6 database" is MY INFERENCE.** RSF names ~7 laggards and the EP study names 2 more; **no source gives a 27-state count.** Do not quote a fraction. | A state-by-state pass over 27 regulators, or one Commission compliance report if one exists. |
+| **G98-3** | **The claimed June-2026 Indian "Media Ownership Act" amendments CONTRADICT better sources.** Single source, and it conflicts with the draft-rules picture. | One official MIB/MeitY notification. |
+| **G98-4** | **No LATAM 2026 instrument found at all.** Searches returned only Brazil's 2011 Pay-TV Law 12.485, Argentina's 2009 Law 26.522 and background on Mexico's anti-monopoly provisions. **Whether any changed in 2026 is unknown, not known-negative.** | Targeted per-country gazette search; see the LATAM block in `intel/market.md`. |
+| **G98-5** | **Two GPL-3.0 lengths in the fleet:** 35,149 B here vs `healthcare`'s 35,129 B — a 20-byte delta, undiagnosed. Likely the same trailing-newline/indentation class as `Trend 329`, but **not measured**. | One byte-level diff; ~2 calls. |
+| **G98-6** | **`defgsus/kek-online-archive` has NO licence** (15 paths, 404 on `master`, witness 200/2,135 B) and was **pushed 2026-12-11**. It is the only on-plane archive of German KEK media-ownership data. | One issue/email to the author; unblocks the only EMEA ownership dataset in the corpus. |
+| **G98-7** | **Zero enforcement actions found** for failure to file under EMFA Art. 6 or for a false Form 323. **Same pattern as `healthcare` `G32-7` and `financial` `3032-G2` — the fleet has now failed to find enforcement on three consecutive planes**, which starts to look like a finding about enforcement rather than about searching. | Deliberate docket search per regulator. |
+| **G98-8** | **Middle East and Africa: no instrument, no tooling, no data.** Nth consecutive pass. | — |
+| **G98-9** | ✅ **CLOSED WITHIN THIS PASS** — `StephenAbbott/opencheck` was probed and became `Trend 335`. Recorded here because the gap register should show what closed, not only what remains. | closed (2 calls) |
+
+### ⚠️ Marked explicitly as NOT CITABLE to a client
+
+**(a)** Every legal date, article, threshold and figure in this pass, as **secondary** — **no primary
+legal text was read, for the eleventh consecutive pass** (see **🔧 Hygiene of this pass**). **(b)** The FCC **18-month
+waiver** and the **2027-06-01** deadline (`G98-1`). **(c)** Any **count or fraction** of EU member
+states with a live Art. 6 database (`G98-2`). **(d)** The June-2026 Indian "Media Ownership Act"
+amendments (`G98-3`). **(e)** Japan's **February 2026** MIC easing — reported, **not confirmed in
+force**. **(f)** Australia's cross-media position, from an ~11-year-old source. **(g)** South
+Korea's **30%** caps — in force per a dated-unknown source, **no 2026 confirmation**. **(h)** Any
+**market size for this plane** — none was sought and, as far as this pass can tell, none exists.
+**(i)** The claim that **no LATAM country changed its ownership rules in 2026** — that is `G98-4`, an
+**unsearched negative**, not a negative result.
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment today
+
+The **MIT grant invariant at 1,020 B / `fe2a9817987f`, 11/11 owners across six raw sizes
+(1,063–1,208 B)**, together with the **proof that the defective normalisation yields a stable but
+wrong 941 B / `fb2128a2a0bb` on 7 of 8**; **AGPL-3.0 at 34,523 B / `2cd0fb7883a3`, byte-identical
+across two unrelated owners**; **GPL-3.0 at 35,149 B**; **apache.org at raw 11,358 B /
+`cfc7749b96f6`, final byte `\n`, reconciling the fleet's 11,357-vs-11,358 split**; the **assertion in
+code that `openownership/visualisation-tool`'s Apache text is an exact collapsed PREFIX of
+apache.org's, short by 1,092 B ending at the APPENDIX**; the **two-grant decomposition of
+`openownership/data-standard`'s 31,729 B / 239-line LICENSE into Apache-2.0 (schema, lines 3–18) and
+GFDL-1.3 (documentation, lines 20–30)**, and that its `Creative Commons` hit is **GFDL §11
+boilerplate at line 233, not a grant**; **three licences recovered from the manifest/short-form
+channel** (`bodsdata` MIT, `cove` AGPL-3.0+, `ckan` AGPL-3.0 in a 2,504 B notice); **two proven
+licence absences with GET-measured reachability witnesses** (`bods-ftm` 233 B, `kek-online-archive`
+2,135 B); the **full census with two invented controls at zero** (`"media pluralism"` 0,
+`"cross-media ownership"` 0, `"Form 323"` 0, `"ownership report tracking"` 0,
+`"media ownership monitoring"` 0, `"ownership change tracking"` 0, `"media ownership"` 21,
+`"beneficial ownership"` 142); the **21-repo / 21-owner / 5★-ceiling / 86%-zero-star shape** of the
+media-ownership tier; the **contamination ratios** (25.0× / 22.0× / 9.6× / **1.1×**) and the
+**`"ownership cap"` → `Capstone` in-word match**; **25 of 25 repo handles live under
+`git ls-remote --exit-code` with one invented control correctly dead**; and the **`repo:`-qualified
+search substitute for the blocked `repos/` endpoint, verified on 6 repositories**.
+
+### 🔧 Hygiene of this pass
+
+**Host allow-list, re-measured (and it did NOT move this pass — the first time in four).** All **8**
+primary sources for this plane returned **HTTP 000** with the proxy reporting
+`connect_rejected, HTTP 403 — this session's network settings don't allow this host`:
+`rsf.org`, `www.europarl.europa.eu`, `www.cnam.ie`, `docs.fcc.gov`, `www.fcc.gov`,
+`www.kek-online.de`, `eur-lex.europa.eu`, `www.law.cornell.edu`. **`WebFetch` on `rsf.org` returned
+`getaddrinfo ENOTFOUND`** — ⇒ **both channels, same verdict: it is the allow-list, not DNS and not
+the sites.** This **confirms pass 97's diagnosis unchanged**, which is new information in itself:
+passes 95–97 each recorded a *tightening*, and **this pass records stability**. 🟢 **Open and they
+carried the entire pass: `raw.githubusercontent.com`** (every licence byte, ~30 files, from
+repositories never attached to this session) **and `www.apache.org`** (200, 11,358 B).
+
+**Conventions measured in code before writing, not inherited from `healthcare`:** English (not
+Spanish); `## Pass 98 (YYYY-MM-DD) — …` in the six EOF files and `## YYYY-MM-DD — pass 98: …` in the
+two prepending trending logs; findings as `### Trend NNN — ★…` continuing from **321**; recipes as
+`## Pattern NNN` continuing from **323**; gaps as **`G98-n`**; and **four regions, with no
+`### Global / cross-region` block** — verified by `grep -nE '^### (North America|EMEA|APAC|LATAM)$'`
+returning exactly four. Insertion offsets re-proved with the percentage test: **97–99%** in the six
+EOF files, **0.05%** in the two trending logs.
+
+### Trend 335 — ★★★ The two-level licence structure healthcare found in pharmacovigilance reappears here, written by a different author in his own LICENSE file — and GitHub PUNISHES him for the honesty
+
+`healthcare` c32's headline rested on `neksa/openfda-faers`, whose author wrote an annex into his
+own `LICENSE` stating that the grant covers the source code and **cannot extend** to the data or the
+terminologies it carries. **I found the same structure independently, on this plane, from an
+unrelated author** — and it was the last repo I probed, which is the only reason it is here.
+
+`StephenAbbott/opencheck` (**28★**, `pushed 2026-12-11`, **branch `main`**) — customer due-diligence
+checks powered by the **Legal Entity Identifier and open corporate data**, squarely on-plane. The
+GitHub API reports **`NOASSERTION`**. Read by bytes, its `LICENSE` is **1,262 B**: a complete,
+canonical MIT licence **plus a 185-byte annex the author appended himself**:
+
+> *"Note: this MIT licence applies to OpenCheck's OWN source code only. Data retrieved from
+> third-party open data sources is licensed under each source's own terms — see `ATTRIBUTIONS.md`."*
+
+Three things follow, and the third is the one to carry to other industries.
+
+**(1) The structure is confirmed across two industries and two unrelated authors.** Level 1 code =
+MIT. Level 2 data = each upstream source's own terms. ⇒ **"the repo is MIT" never licences the
+output.** 🥇 **But note the substantive difference from healthcare, and it is the whole point of
+`Trend 322`: there, level 3 — the MedDRA terms inside public-domain data — was proprietary and
+killed redistribution. Here level 3 is the BODS schema, which is Apache-2.0. The STRUCTURE is
+identical; the VERDICT inverts.** So the lesson generalises as a *question to ask*, not as a *finding
+to expect*: **ask what licence the emitted artefact's vocabulary carries — the answer is sometimes
+"free", and on this plane it is.**
+
+**(2) It explains the `NOASSERTION`, and the measurement.** Its grant normalises to **1,205 B /
+`51716a2d5ebb`**, not the 11/11 invariant of `1,020 B / fe2a9817987f` — **the delta is exactly the
+annex.** An automated classifier sees a non-canonical file and declines to name a licence; the
+corrected normalisation of `Trend 323` does not rescue it either, because the extra bytes are real
+grant-adjacent text rather than an attribution line. ⇒ 📌 **A `NOASSERTION` with a near-MIT length
+is the signature of MIT-plus-annex. Measure the delta and read it — the annex is usually the most
+legally important sentence in the repository.**
+
+**(3) 🔴 The perverse incentive, which is the sellable observation: the author who documents his data
+boundary LOSES his licence badge, while an author who ships bare MIT over the same data keeps it.**
+GitHub's classifier rewards silence. **Three of the four most legally careful repositories on this
+plane are the ones the API refuses to classify** (`opencheck` MIT+annex, `ckan` short-form AGPL
+notice, `data-standard` Apache-2.0+GFDL-1.3). ⇒ **Never treat `NOASSERTION` as a risk signal in
+vendor triage. On this plane it correlates with MORE legal care, not less** — and a procurement rule
+that auto-rejects unclassified licences would have rejected the three best-documented dependencies
+and kept the careless ones.
+
+**✅ Auditable hygiene of this pass.** `git diff -- . | grep -c '^-[^-]'` = **0 deletions**,
+**1,163 added lines** across the 8 KB files + 1 new path (`compose/predictions_pass98.md`).
+⚠️ **`grep -c` EXITS 1 ON ZERO and will kill a chained command — wrap it as `{ …; || true; }`**;
+the inherited warning is correct and it still costs an aborted audit if ignored. Frontmatter +
+closed region vocabulary + `updated: 2026-12-11` conformant **9/9**; EOF newline **9/9**;
+**1,537 tables, 9,706 data rows, mean 6.3, and TABLES-WITH-NO-DATA-ROW = 0.**
+
+⚠️ **The placeholder scan, and a refinement of a warning four industries have now repeated.** My
+pattern flagged **18** added lines. **6 are legitimate table HEADERS** — the pattern matches headers
+by construction, which is what `gaming`, `legal`, `financial` and `healthcare` all warned about.
+**The other 12 are a case those passes did not name: legitimate DATA rows whose cell is an em-dash
+`—` meaning "not applicable"** (e.g. `| "media pluralism" | 0 | — | exact zero |`,
+`| **G98-8** | … | — |`). ⇒ 📌 **Extend the inherited rule: the raw pattern count is inflated by
+BOTH headers and honest N/A cells. TRUST `TABLES_WITH_NO_DATA_ROW`, which is a structural test and
+was 0.** A scan whose every hit is legitimate is not evidence of cleanliness — it is evidence the
+scan is the wrong instrument.
+
+**Repo handles:** extracted from **this pass's diff only** with a regex over `github.com/` and
+`raw.githubusercontent.com/`, then probed — **25/25 returned rc=0 under `git ls-remote --exit-code`**,
+with one invented control (`gmilano/this-repo-does-not-exist-control-98`) correctly **dead**.
+⚠️ **Five of the 25 are NOT on `main`** (`develop`, `live`, `master` ×3) — a clone or probe assuming
+`main` gets nothing from any of them.
+
+⚠️ **And the `rotation.json` warning, which I broke and am therefore restating with force: my VERY
+FIRST call of this pass `cat`-ed the whole file.** `last_status` was ~20 KB and twenty-three passes
+have now warned about it. **Read it with `python3 -I -c` FIELD BY FIELD, and make that your first
+action, before anything else.** `rotation-archive.json` is >3.5 MB: `json.load`, touch only your own
+key, **never print it**.

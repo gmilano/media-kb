@@ -8942,3 +8942,52 @@ pushed inside the last three weeks.** "Who spoke, for how long, on which channel
   **214,823 repositories**, the worst contamination figure this KB has ever recorded — see
   `repos/foundations.md` `T97-6`).
 - **No agent enforces an electoral silence window.** Searched; nothing.
+
+## Pass 98 (2026-12-11) — the media-ownership transparency & cross-media concentration plane: **the agentic layer on the media side is a 21-owner, 5★-ceiling swarm, while the generic beneficial-ownership stack next door is MIT and reaches 899★. Compose the second, do not rebuild it.**
+
+**How to read this table.** I separate **agent** (an LLM-driven loop) from **the API an agent calls**
+and from **a bench**, because conflating them is how this KB ends up claiming an agentic layer
+exists where only a library does. Every licence below was **read from bytes** over
+`raw.githubusercontent.com`; every `default_branch` was resolved from metadata **before** probing
+paths (`Trend 334`); every handle returned **rc=0** under `git ls-remote --exit-code`.
+
+### Tier 1 — permissive, maintained, safe to build on
+
+| Agent / tool | Repo | Stars | Licence (read from bytes) | Branch | Shape | What it does on this plane |
+|---|---|---|---|---|---|---|
+| **sift** | `github.com/data-desk-eco/sift` | 7★ | **MIT** (grant 1,020 B / `fe2a9817987f`) | `main` | **agent** | Investigative research agent that queries **Aleph/OpenAleph** instances using **local** LLMs. The closest thing on GitHub to an ownership-research agent, and it is tiny. Local inference matters: ownership work touches unpublished corporate data. |
+| **due-diligence-agents** | `github.com/zoharbabin/due-diligence-agents` | 146★ | **Apache-2.0** | `main` | **multi-agent** | Multi-agent due-diligence: specialised agents (legal, finance) raise flags, the system connects and **cites** them. `pushed 2026-12-11`. Adjacent rather than on-plane, but it is the only maintained agentic due-diligence harness found with real traction. |
+| **yente** | `github.com/opensanctions/yente` | 194★ | **MIT** (grant 1,020 B / `fe2a9817987f`) | `main` | **API an agent calls** | Entity search and **bulk matching** over OpenSanctions collections. This is the tool your agent should call instead of prompting an LLM to guess whether two company names are the same entity. |
+| **followthemoney** | `github.com/opensanctions/followthemoney` | 130★ | **MIT** (grant 1,020 B / `fe2a9817987f`) | `main` | **data model** | The schema and processing tools for investigative entity graphs (companies, people, ownership edges). Used by OpenSanctions, OpenAleph and others — **the typed layer an ownership agent needs and the reason you do not design your own graph model.** |
+| **opencheck** | `github.com/StephenAbbott/opencheck` | 28★ | **MIT + a 185-B author annex** (grant 1,205 B / `51716a2d5ebb`; API says `NOASSERTION`) | `main` | **tool** | Customer due-diligence checks powered by the **Legal Entity Identifier** and open corporate data. ⚠️ **Its annex is the most important sentence on this plane — see `Trend 335`:** the MIT grant covers *its own source only*, and retrieved data carries each source's terms. `pushed 2026-12-11`. |
+| **juditha** | `github.com/dataresearchcenter/juditha` | 16★ | **GPL-3.0** (35,149 B) | `main` | **service** | Fast lookup/extraction of **canonical names**, in-process or over RPC. Useful for normalising outlet and entity names. ⚠️ **GPL-3.0 — a service boundary, not a vendored library.** |
+
+### Tier 2 — real, on-plane, but the licence or the weight constrains client work
+
+| Agent / tool | Repo | Stars | Licence (read from bytes) | Branch | Why it is constrained |
+|---|---|---|---|---|---|
+| **media-ownership-bench** | `github.com/fred1433/media-ownership-bench` | 0★ | **NONE** — 15 paths probed, all 404 on `master` | `master` | The only **on-plane agentic artefact** found: *"Who owns this US media outlet? A measured bench: native search vs a bounded workflow vs the same…"* — a benchmark of exactly the task this plane needs. **Unlicensed, so un-adoptable**; read it for the evaluation design, do not vendor it. |
+| **kek-online-archive** | `github.com/defgsus/kek-online-archive` | 5★ | **NONE** — 15 paths probed, all 404 on `master`; reachability witness `README.md` **200 / 2,135 B** | `master` | An archive of **German media ownership** data (KEK — the national concentration commission). **`pushed 2026-12-11`, hours before this pass.** The single most on-plane *dataset* in the corpus and it has **no licence** (`G98-6`). One email to the author unblocks the only EMEA ownership dataset here. |
+| **bods-ftm** | `github.com/opensanctions/bods-ftm` | 9★ | **NONE** — 15 paths, all 404 on `main`; witness `README.md` **200 / 233 B** | `main` | Imports **BODS** data into FollowTheMoney — precisely the bridge between the standard and the graph. **Unlicensed and last pushed 2022-12-05.** Re-implement the mapping; it is small and the schema is Apache-2.0. |
+
+### What the numbers say, and the one instruction to carry into an engagement
+
+**Census, first-party, today, with two invented controls at zero:**
+
+| Probe (quoted) | Repos | Note |
+|---|---|---|
+| `"beneficial ownership"` | **142** | ceiling **899★**; contamination **1.1×** — the cleanest term on the plane |
+| `"media ownership"` | **21** | **21 distinct owners, 5★ ceiling, 18 at 0★ (86%), 12 created in 2026** |
+| `"beneficial ownership" agent` | **8** | the only non-zero agentic probe — **it killed `98-P1`** |
+| `"media ownership" agent` / `"ownership transparency" agent` / `"media ownership" MCP` | **0 / 0 / 0** | |
+| `"media pluralism"` / `"cross-media ownership"` | **0 / 0** | exact zeros |
+| `"Form 323"` / `"ownership report tracking"` / `"media ownership monitoring"` | **0 / 0 / 0** | the unmeasurability clause, **7 for 7 across industries** |
+
+📌 **THE INSTRUCTION: on this plane the hard part is already built, MIT-licensed, and maintained by
+people who are not in the media business.** Entity resolution, sanctions/PEP matching and
+ownership-chain traversal are `followthemoney` + `yente` + `alephdata/aleph` (MIT, 130–2,526★). The
+media-specific layer — outlet→legal-entity mapping, the EMFA Art. 6 disclosure record, the
+concentration-threshold check — **is the part that does not exist, and it is the smaller part.**
+**Scope an engagement as integration plus a thin domain layer, never as a platform build.**
+⚠️ **And do not read `NOASSERTION` as a risk flag here: the three most legally careful repositories
+on this plane are exactly the three the API refuses to classify (`Trend 335`).**

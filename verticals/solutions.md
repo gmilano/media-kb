@@ -5054,3 +5054,39 @@ there is no open-source module for one inside any existing broadcast platform.**
 that serve this market in practice — and the university consortia Mexico's INE contracts under
 `INE/CG350/2026` — are **not open source**, and what the universities use is **not published at all**,
 which is a procurement gap rather than a software gap (`G97-5`).
+
+## Pass 98 (2026-12-11) — vertical platforms under the media-ownership transparency plane: **there IS a reference implementation of the thing the law asks for, it is AGPL-3.0, and it has not been touched in two years**
+
+The pattern on this plane is unusual for this KB. Normally the vertical platform does not exist and
+the recommendation is to assemble one. Here **the exact system EMFA Article 6 describes — a
+transnational beneficial-ownership register — has been built, published and demonstrated.** The
+problem is its licence and its pulse, not its absence.
+
+| Platform | Repo | Stars | Licence (read from bytes) | Branch | Pushed | Customisable as… |
+|---|---|---|---|---|---|---|
+| **OpenOwnership Register** | `github.com/openownership/register` | 21★ | **AGPL-3.0** (34,523 B / `2cd0fb7883a3`) | **`master`** | **2024-10-30** | 🥇 **The reference implementation of a national/transnational ownership register** — a demonstration register over UK, Denmark and Slovakia data. **This is what an Art. 6(2) authority is being asked to stand up.** ⚠️ **Two years stale and AGPL: fork it as a service, do not vendor it, and budget for the staleness.** |
+| **Aleph** | `github.com/alephdata/aleph` | **2,526★** | **MIT** (grant 1,020 B / `fe2a9817987f`) | **`develop`** | 2026-02-20 | **The investigative data platform.** Ingests documents + structured data, cross-references entities, serves search over the lot. **The most permissive heavy platform on the plane — the one to customise for a client-facing ownership workbench.** |
+| **CKAN** | `github.com/ckan/ckan` | **5,175★** | **AGPL-3.0**, declared in a **2,504 B short-form notice** (`Trend 327`) | `master` | **2026-12-11** | The open-data portal layer: publish the register as a dataset catalogue with an API, harvesting and versioning. Actively developed (pushed today). **AGPL — separate deployment.** |
+| **CoVE** | `github.com/OpenDataServices/cove` | 47★ | **AGPL-3.0+**, recovered from `setup.py` classifiers | **`live`** | 2026-09-02 | **Convert / Validate / Explore for open standards — i.e. the BODS conformance checker.** The validation gate in front of any register you build. ⚠️ Branch `live`. |
+| **OpenRefine** | `github.com/OpenRefine/OpenRefine` | **12,176★** | **BSD-3-Clause** (grant 1,423 B / `70435d703f5e`) | `master` | **2026-12-11** | The reconciliation workbench for the dirty half of this job: **outlet name → legal entity**. Permissive, huge, maintained. |
+| **OpenAleph lakehouse** | `github.com/openaleph/ftm-lakehouse` | 10★ | **AGPL-3.0** (byte-identical to `register`) | `main` | 2026 | Archive/storage standard for FollowTheMoney data at volume. |
+
+### What does NOT exist, stated plainly
+
+- **No media-specific ownership platform.** `"media ownership"` = **21 repos, 21 owners, 5★ ceiling,
+  86% at zero stars**; `"media pluralism"` = **0**; `"cross-media ownership"` = **0**;
+  `"media ownership monitoring"` = **0**. There is no Odoo-equivalent for this plane and nothing is
+  close to becoming one.
+- **No concentration-threshold engine.** Nothing computes whether a transaction breaches a cap.
+  `"ownership cap"` returned 2 repos and **both are university `Capstone` projects** (`Trend 333`);
+  `"concentration limit"` returned 12 and **0 were on-plane**.
+- **No EMFA compliance tracker.** The duty binds 27 member states, is **in force since 2025-08-08**
+  for providers, is **widely unmet**, and **no software anywhere tracks who has complied.**
+
+📌 **THE RECOMMENDATION.** Stand up **Aleph (MIT)** as the workbench and **CKAN (AGPL, separate
+service)** as the publication surface; use **CoVE** as the BODS validation gate and **OpenRefine** for
+outlet→entity reconciliation; take **`openownership/register`** as the *design* for the register and
+expect to rewrite rather than upgrade it. **Then build the two things nobody has: the
+outlet→legal-entity mapping and the threshold check.** That is the whole product, and the licence
+line runs exactly where `Trend 324` puts it — **permissive pipeline inside the client, copyleft
+platforms beside it.**

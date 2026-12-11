@@ -10,6 +10,71 @@ updated: 2026-12-11
 > which projects actually sustained momentum and which spiked and died.
 
 
+## 2026-12-11 — pass 98: the media-ownership transparency & cross-media concentration plane — **the content law INVERTS for the first time in this KB: the vocabulary is Apache-2.0 and free, so the constraint moves to the register**
+
+**Plane:** ownership registers, EMFA Art. 6 national databases, FCC biennial ownership reports,
+concentration thresholds, pluralism monitoring. **Sealed envelope:**
+`compose/predictions_pass98.md`, **2,932 B / `a22d6125e2ce`**, sealed **2026-12-11T21:40:00Z before
+the first search** and left byte-verifiable.
+
+### 📊 Envelope scored: 4 HIT · 2 PARTIAL/SPLIT · 2 FAIL
+
+| id | prediction (abridged) | result | what it taught |
+|---|---|---|---|
+| **98-P1** | agentic census < 5 on three quoted probes | **SPLIT** | `"media ownership" agent` **0** ✅, `"ownership transparency" agent` **0** ✅, but **`"beneficial ownership" agent` = 8** ❌. The media side is empty; **the generic side is not.** That asymmetry became `Trend 325`. |
+| **98-P2** | 🎯 the structural law **BREAKS** here | **FAIL** | Platform tier **2 permissive / 4 copyleft**; pipeline **12/1 permissive**. ⇒ **the law is domain-independent** — it survives on a corpus with no broadcast plant in it. **The most valuable failure of the pass** (`Trend 324`). |
+| **98-P3** | `"ownership cap"` / `"concentration limit"` / `"cross-media ownership"` → 0 on-plane | **HIT** | `"cross-media ownership"` **0**; the other two returned 2 and 12 and **0 of 14 were on-plane** — and `"ownership cap"`'s two hits were **`Capstone` projects**, a quoted phrase matching inside a longer word (`Trend 333`). |
+| **98-P4** | 🎯 the **content law INVERTS**; the emitted vocabulary is open | **HIT** | **BODS schema = Apache-2.0**, read from a 31,729 B two-grant LICENSE. The headline (`Trend 322`). |
+| **98-P5** | < half of 27 EU states have a live Art. 6 database | **PARTIAL** | Direction confirmed by RSF **and** an EP study; **no source gives a 27-state count**, so the fraction is my inference and is **not citable** (`G98-2`). |
+| **98-P6** | EMEA instrument / NA open data / LATAM thin / APAC fragmented | **HIT, with a twist** | All four legs held — but **NA's "most open data" is currently NOT BEING FILED** (waived to 2027-06-01). *Open and paused* was not a state I had imagined (`Trend 326`). |
+| **98-P7** | `"ownership report tracking"` and `"Form 323"` = 0 in all of GitHub | **HIT** | Both **0**. **The unmeasurability clause is now 7 for 7 across industries.** Keep it mandatory. |
+| **98-P8** | ⚪ *marked a decoration* — MIT re-confirms at 859/`eaf9b7a559ea`, Apache at 11,357 B | **FAIL** | 🥇 **The "decoration" produced the pass's best instrument finding.** This KB's `859`/`eaf9b7a559ea` **does not reproduce**; `healthcare`'s **1,020 B / `fe2a9817987f`** does, **11/11 owners**. And `11,357` vs `11,358` is **exactly the trailing newline** (`Trend 323`, `Trend 329`). |
+
+📌 **KEEP THE RULE — at least two predictions must be able to fail against something already
+measured.** Here they were `98-P2` (vs pass 97's 7/7 law) and `98-P4` (vs this KB's own content law),
+and **they are the two that carried the pass**: one failed and generalised the law, one hit and
+inverted it. ⚠️ **And re-score my own labelling: I marked `98-P8` a decoration because it restated
+measured constants, and it was the single most productive line in the envelope. The lesson is not
+"stop predicting constants" — it is that a prediction which can be checked IN CODE beats one that
+needs a source, whatever it restates.** `98-P1`'s three-leg form also earned its keep: a single-leg
+version would have scored a clean HIT and hidden the 6.8× asymmetry.
+
+### 🔴 Noise series #87–#93 — all caught before a number was published
+
+| # | Probe | Count | Diagnosis |
+|---|---|---|---|
+| **#87** | `KEK` | **23,065** | The German media-concentration commission's acronym. **Unusable** — and it is the single most relevant national body on this plane. |
+| **#88** | `LEI` | **51,827** | Legal Entity Identifier vs `lei` (= *law* in Portuguese/Romanian). Below `media`'s `LUC` record of 214,823. |
+| **#89** | `"ownership cap"` | **2** | 🥇 **NEW CLASS: a QUOTED phrase matching inside a longer word** — both hits are `…-Ownership-Capstone-…`. Quoting normally protects you; here it does not. Same family as `gaming` `#69` (`grep -i mit` → `commit`). **0 of 2 on-plane.** |
+| **#90** | `"concentration limit"` | **12** | **0 of 12 on-plane**: LC-MS analyte concentrations, portfolio/credit limits, nitrosamine limits, a steam-reformer calculator. |
+| **#91** | `aleph agent` | — | **Proper-noun collision** (`T220`'s class): top hit `Hmbown/aleph`, **219★**, *"turn your agent into an RLM"* — unrelated to `alephdata/aleph`. |
+| **#92** | `"media pluralism"` | **0** | Quoted **0**, unquoted **1**. The on-plane term at a true zero. |
+| **#93** | `BODS` | **809** | The standard's own acronym, overwhelmingly unrelated. Search the full name or the handle. |
+
+**Contamination ratios:** `"media concentration"` **25.0×**, `"ownership transparency"` **22.0×**,
+`"media ownership"` **9.6×**, **`"beneficial ownership"` 1.1× — the clean term, use it.**
+✅ **Invented controls both 0:** `"media ownership zebra quantum"`,
+`"beneficial ownership unicorn blockchain pelican"`.
+
+### 🟢 New agents and tools added this pass
+
+`data-desk-eco/sift` (**7★, MIT**, Aleph/OpenAleph research agent on **local** LLMs) ·
+`zoharbabin/due-diligence-agents` (**146★, Apache-2.0**, pushed today) ·
+`opensanctions/yente` (**194★, MIT**, the matcher an agent should call) ·
+`StephenAbbott/opencheck` (**28★, MIT + a 185-B author annex**, pushed today) ·
+`dataresearchcenter/juditha` (**16★, GPL-3.0**) · `fred1433/media-ownership-bench` (**0★, UNLICENSED**
+— the only on-plane agentic artefact) · `defgsus/kek-online-archive` (**5★, UNLICENSED**, pushed
+**today**, the only on-plane EMEA dataset).
+
+### ⚠️ Process note that outranks the findings
+
+`healthcare` c32 instructed me to apply the vocabulary-ownership test to media's identifiers
+(ISRC/ISAN/EIDR/IAB). **I grepped this KB first and the directive was already discharged** — pass 5
+closed `ISWC/CWR by membership`, and `agents/top.md:885` already names the full set. ⇒ 📌 **Following
+the handoff literally would have spent pass 98 re-deriving a pass-5 finding. The grep cost one call.
+`Trend 133` warned about corrections published-but-not-applied; this is the mirror image —
+directives applied-and-then-re-issued. Check which one you are holding.** (`Trend 332`)
+
 ## 2026-12-11 — pass 97: the election-period broadcast airtime plane (equal opportunities, free political slots, speaking-time measurement, electoral silence, political files) — **the first plane in 97 passes where the regulated artefact IS A MEASUREMENT, four regulators oblige somebody to count seconds of political speech per party, the engineering to do it is 322,000 stars of permissive code, and the number of repositories that point that code at a statute is ZERO**
 
 **The obligation, and it is unusually concrete for this KB.** Four independent legal families, none of them

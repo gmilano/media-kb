@@ -3203,6 +3203,43 @@ obligation** (`G97-6`, single practitioner source, not citable as stated). Every
 is **extending** its obligation — France to creator channels on 2026-11-04, India to internet and social
 platforms on 2026-03-20. **Only North America's perimeter is static while the spend migrates out of it.**
 ⚠️ **Canada was not measured in this pass (`G97-3`); "North America" here means the United States.**
+#### Pass 98 (2026-12-11) — the media-ownership transparency plane: **the most machine-readable ownership dataset on earth, and it is currently NOT BEING FILED — the biennial requirement is waived to 2027-06-01**
+
+**What the duty is.** The United States has **no ownership-transparency duty in the European sense**
+— no national media-ownership database, no pluralism monitor. It has a **licensing-and-filing**
+regime. Commercial licensees file **FCC Form 323** and noncommercial licensees **Form 323-E**,
+normally **biennially, due December 1 of each odd-numbered year**, reporting information **current as
+of October 1** of that year (**47 CFR § 73.3615**). Filings land in the public **Online Public
+Inspection File (OPIF)**. The ownership limits themselves sit in **47 CFR § 73.3555** and are
+reviewed **quadrennially** under §202(h) — **except the national television ownership cap, which the
+2004 amendment excluded from that review cycle** (it also changed the cadence from biennial to
+quadrennial).
+
+🔴🔴 **The finding, and it reframes any US engagement on this plane: the Media Bureau WAIVED the
+biennial filing for 18 months, moving the deadline to 2027-06-01 "or until further notice, whichever
+comes first", and the FCC's own 2026 Form 323 instructions still carry the waiver.** ⇒ **The
+December 2026 date is not active, and between the last filings and mid-2027 the authoritative US
+broadcast-ownership record can be up to four years stale by design.**
+
+**The opportunity, therefore, is a reconciliation layer and not a dashboard.** The deliverable is a
+per-licensee diff: *last-filed owner* vs *best current evidence* from assignment/transfer activity
+and corporate registries, each side resolved to **FollowTheMoney** entities, with a confidence and a
+citation — then **§73.3555** overlaid to flag structures that would breach a cap today but did not
+when filed. See **Pattern 326**. **The window is the waiver**: this product exists because of it and
+loses most of its value when filing resumes, which argues for selling it in 2027, not 2028.
+
+**Tooling reality.** `"Form 323"` returns **0 repositories in all of GitHub**;
+`"ownership report tracking"` **0**; `"media ownership monitoring"` **0**. The US-specific agentic
+artefact that does exist is `github.com/fred1433/media-ownership-bench` (**0★**) — *"Who owns this US
+media outlet? A measured bench…"* — and it is **unlicensed**, so read its evaluation design and do
+not vendor it.
+
+⚠️ **Every date and figure here is SECONDARY.** `docs.fcc.gov`, `www.fcc.gov` and
+`www.law.cornell.edu` are all refused by this session's network settings (**HTTP 403 at the proxy**),
+so **neither the Public Notice nor § 73.3615 was read**. The waiver is the most sellable date of this
+pass and it rests on a single secondary summary — **`G98-1`, and the cheapest high-value gap in the
+register.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -6841,6 +6878,46 @@ searched explicitly and **the search returned nothing on German broadcasting rul
 Europe's oldest party-broadcast allocation regimes. **This is a measurement failure, not an absence, and
 EMEA above rests on France, Spain and the UK only.** ⚠️ **Africa and the Middle East were not reached at
 all, for the tenth consecutive pass.**
+#### Pass 98 (2026-12-11) — the media-ownership transparency plane: **the only real instrument on this plane is here, it is in force, and it is being widely ignored — the opportunity IS the non-compliance**
+
+**What the duty is.** **EMFA Article 6** is the strongest media-ownership transparency instrument in
+the world. Art. 6(1) obliges media service providers to disclose ownership information; **Art. 6(2)
+obliges every member state to designate an authority and maintain a national media-ownership
+database.** The **provider-side disclosure duties have applied since 2025-08-08** (per Coimisiún na
+Meán's guidance to industry).
+
+🔴 **One year on, compliance is the exception.** RSF's review reports that **most EU member states are
+flouting the Act**, listing **Austria, Belgium, Cyprus, Denmark, France and Spain** as lacking a
+database — and listing **Germany** as well, noting that its long-established **KEK** database
+**omits key data such as public-advertising totals** (so Germany's status is ambiguous even within
+that source). A **European Parliament study** records that **Bulgaria had not designated its
+Art. 6(2) authority as of April 2026** and that the **Netherlands has no statutory disclosure
+requirement at all**. Liberties' review found that the databases which do exist are often
+**"non-existent, irregularly updated, or incomplete."**
+
+**Where it does work:** **Finland** requires providers to file ownership information with
+**Traficom**, which maintains the database; **Greece** set an end-of-**June 2026** disclosure
+deadline; **Ireland** already runs two databases with **Dublin City University** and has a Media
+Regulation Bill proposed to put a statutory database on a legal footing.
+
+**Opportunities.** **(a)** A **27-state compliance tracker** — the duty binds everyone, is unmet, and
+**no software anywhere tracks who has complied** (`"media ownership monitoring"` = **0**,
+`"media pluralism"` = **0**). The buyer exists on both sides: the obliged provider and the designated
+authority. **(b)** The **Art. 6 disclosure record as a product** — one BODS-based schema with 27
+delivery adapters and a filing ledger (**Pattern 325**), and note from `Trend 322` that **the BODS
+schema is Apache-2.0**, so the vocabulary can be shipped inside the product. **(c)** The reference
+implementation already exists — `github.com/openownership/register` (**AGPL-3.0**, a demonstration
+*transnational* register over UK/Denmark/Slovakia data) — but it was **last pushed 2024-10-30**, so
+treat it as a design, not a dependency. **(d)** The one on-plane EMEA dataset in the corpus is
+`github.com/defgsus/kek-online-archive` (**5★**, an archive of German KEK ownership data, **pushed
+2026-12-11**) and it carries **no licence** — one email closes `G98-6`.
+
+⚠️ **`98-P5` scored PARTIAL and the reason matters: I predicted "fewer than half of 27 states have a
+live database" and the DIRECTION is confirmed by two independent sources, but NO source gives a
+27-state count.** The fraction is my inference. **Do not quote a number** (`G98-2`). `rsf.org`,
+`www.europarl.europa.eu`, `www.cnam.ie` and `eur-lex.europa.eu` are all refused by this session's
+network settings, so **no primary text and no regulator page was read.**
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -10394,6 +10471,49 @@ results did not cover it and §126 of the RP Act was not reached. **The pre-cert
 §39A allocations are well sourced; the silence window is not.** ⚠️ **No APAC jurisdiction outside India,
 the Philippines and Indonesia was measured** — Japan, Korea, Australia and China are **unmeasured on this
 plane, not clear.**
+#### Pass 98 (2026-12-11) — the media-ownership transparency plane: **the most fragmented region on the plane; the only 2026 movement is a DRAFT, and the only hard in-force number is Korea's 30%**
+
+**What the duty is — four jurisdictions, and the dates matter more than the rules.**
+
+- **India** — the only live 2026 movement, and it is **draft, not law**. The **Telecommunications
+  (Television, Radio and Associated Services) Rules 2026** would impose a **20% equity
+  cross-ownership** restriction between television channels, **DTH** and **HITS** services, plus a
+  **51% Indian ownership** requirement for private radio. A revised draft reportedly **keeps the 20%
+  cap for DTH and HITS but leaves broadcaster–MSO and IPTV links OUTSIDE it**, with comments open to
+  **2026-10-02**. Separately, **TRAI's 2014 cross-media recommendations never came into force.**
+- **South Korea** — the only hard, numeric, in-force, unchallenged rule found: the **Broadcast Act**
+  caps a holder at **30%** of the stock of a terrestrial broadcasting licensee or a news programme
+  provider, and the **Newspaper Act** restricts owning both newspapers and broadcasters. **No 2026
+  update found.**
+- **Japan** — newspaper/broadcaster cross-ownership is **largely unregulated**, subject to a residual
+  rule against one group owning all terrestrial TV, radio and newspapers in an area where no other
+  mass media exist. **MIC was reported in February 2026** to be easing plurality rules, possibly
+  allowing one broadcaster to control multiple channels in a region. **No confirmation it took
+  effect.**
+- **Australia** — the 1987 print/broadcast cross-ownership ban was relaxed in **2006**; restrictions
+  now bite where a transaction triggers an **"unacceptable three-way control"** situation — a
+  **predicate, not a percentage**, which changes how it must be modelled.
+
+**Opportunities.** **(a)** The **concentration-threshold engine** (**Pattern 327**): one rule engine,
+a per-jurisdiction constants table, fed by a resolved ownership chain — because **a cap applies to
+ultimate control, so a threshold check without chain traversal is wrong by construction.** Seed it
+with Korea's 30% and model Australia's test as a predicate. **(b)** **Draft-tracking as a service**:
+India's draft already changed once, in the direction of *narrowing* the cap's perimeter. A client
+with Indian broadcast exposure needs the diff between draft revisions, and **`"ownership change
+tracking"` = 0 repositories.** **(c)** APAC's broader adoption context is real but off-plane: a
+Latham & Watkins alert (September 2026) describes **significant acceleration in AI regulation across
+APAC** sorting into binding risk-based frameworks (South Korea, Vietnam) versus targeted rules
+(China) — relevant to how an ownership-analysis *agent* will be governed, not to the ownership duty
+itself.
+
+⚠️ **NOT CITABLE.** One source claimed sweeping **June-2026 amendments to an Indian "Media Ownership
+Act"** barring one entity from controlling a news channel, newspaper and digital news platform in the
+same market. **It contradicts the better sources, which say India has no comprehensive cross-media
+law** — recorded as `G98-3`, not as a finding. Japan's February-2026 easing is **reported, not
+confirmed in force**; Korea's caps carry **no 2026 confirmation**; the Australian source is roughly
+**eleven years old**. **No regulator page (MIB, MeitY, MIC, KCC, ACMA) was reachable from this
+environment.**
+
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -14054,6 +14174,54 @@ current cycle is **unmeasured, not absent**. **Colombia, Peru and Uruguay were n
 ⚠️ **`G97-5`: what Mexico's contracted universities actually use is not published** — no code, schema or
 methodology repository was located. **That is procurement opacity, and it is the highest-value thing the
 next `media` pass could close.**
+#### Pass 98 (2026-12-11) — the media-ownership transparency plane: **the region with the most concentrated media ownership on earth and the least tooling against it — and this pass could not establish a single 2026 instrument**
+
+**What the duty is — and the honest answer is that I could not date it.** Searches returned only
+pre-2026 frameworks: **Brazil's 2011 Pay TV Law (Law 12.485)**, which carries provisions against
+cross-ownership concentration between media and telecommunications companies; **Argentina's Law
+26.522 (2009)**, framed as regulating media concentration and promoting diversity, **whose current
+status I could not confirm**; and **Mexico**, where anti-monopoly provisions in media are described
+but no cap was found — against a backdrop of **Televisa's** holdings across broadcast, subscription
+TV, publishing and radio, characterised in sources as a de facto regional monopoly. A Brazilian
+source reports that **Bill 7/2023, described as favouring media concentration, was sanctioned in
+January 2024**. On the structural picture, **RSF is cited for the finding that ten conglomerates
+owned by ten families share the Brazilian market**, and **UNESCO has urged countries to rely on
+independent regulatory bodies to protect against media concentration.**
+
+🔴 **`G98-4` — AND THIS IS THE IMPORTANT LINE: no 2026 LATAM instrument was found, and that is an
+UNSEARCHED NEGATIVE, not a negative result.** The searches run were regional and in English; no
+country gazette was opened and no regulator page was reachable. **Do not read this section as "LATAM
+did not legislate in 2026."** Read it as: **this pass does not know**, and the cost of knowing is a
+targeted per-country gazette search. ⚠️ **An informed gap is information; silence would have looked
+exactly like coverage.**
+
+**What IS established, and it is the strongest commercial asymmetry of the pass.** LATAM has the
+**most concentrated** media ownership of the four regions and **the thinnest tooling against it**:
+`"media ownership"` is a **21-repo / 21-owner / 5★-ceiling** swarm globally with **nothing
+LATAM-specific in it**, `"media pluralism"` = **0**, and `"cross-media ownership"` = **0**.
+**The concentration is documented by NGOs and academics; the software is absent.**
+
+**Opportunities.** **(a)** The **ownership-chain resolver of Pattern 324 applied to family
+conglomerates** — the structure that matters here is a family holding across broadcast, print and
+telecoms, which is exactly a control-chain traversal problem and exactly what `followthemoney` +
+`offshore-graph` (both **MIT**) already model. **(b)** A **concentration map as a public good**,
+publishable through CKAN (AGPL, separate service), built on the open LEI/registry data that
+`StephenAbbott/opencheck` (**MIT + annex**) already wires together — the kind of artefact RSF and
+UNESCO cite but do not maintain as software. **(c)** The adjacent LATAM AI-governance layer is
+genuinely active and is where a media client's procurement question will actually land: **Mexico**
+published amendments to the **Federal Copyright Law (LFDA)** and **Federal Labour Law (LFT)**
+introducing its **first sector-specific AI regulation**; **Peru** published the regulation of **Law
+No. 31814** on **2025-09-09**; **Uruguay** became the first Latin American country to sign the
+**Council of Europe Framework Convention on AI**; and **no Latin American country has a fully mature,
+harmonised AI regime** per a law-firm review. Newsroom governance is moving fastest of all — **El
+Comercio (Peru)** implemented a nearly 10-page AI guide in early 2026, and **SiPreBA / FOPEA-adjacent
+bodies, Colombia's FLIP and Argentina's ADEPA** are publishing adoption research and workflow
+guidance.
+
+⚠️ **All of the above is SECONDARY** (trade press, NGO and law-firm sources). **Brazil's per-source
+claims, Argentina's law status, and Mexico's caps are each single-source**, and **`www.gov.br`-class
+regulator hosts were not reachable.** Treat every date here as unverified.
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -20508,3 +20676,128 @@ a fourth industry and the tenth sighting**; **the AGPL-3.0 22-byte delta decompo
 licence absence with a 200 / 7,901 B reachability witness**, its **five false licence-grep hits**, and its
 **`--enable-nonfree --enable-libfdk-aac`** build line quoted from its own README; and **the 7/7 copyleft
 platform tier against the 9/9 permissive pipeline tier, every licence read from bytes.**
+
+
+## Market size — pass 98 addendum (2026-12-11): **this plane has no market estimate, I did not look for one, and that is deliberate**
+
+**No market figure for media-ownership-transparency software was sought and, as far as this pass can
+tell, none exists.** The segment is not sized by any of the research houses this KB has used, and the
+reason is structural: the buyers are **27 national regulators, an unknown number of obliged media
+providers, and NGOs** — a procurement pattern that market-research vendors do not model. 📌 **Do not
+let a client conversation anchor on a market number here; anchor it on the duty and the gap.** The
+quantities that ARE measured, first-party and today, are repository counts and licence bytes, and
+they are in `repos/trending.md` and `intel/trends.md`.
+
+The adjacent, **sized** context — AI in media generally — is where the money is counted, and this
+KB's existing addenda already carry it. For this pass's own purposes the only relevant sized claim
+found was **MENA media AI spending at ~$520 M in 2026** (Deloitte via Khaleej Times, **secondary**).
+
+## Regional-insert pointer — pass 98
+
+Pass 98 inserted **one `#### Pass 98` block at the end of each of the four canonical regions**, under
+the single bare `## Opportunities by region` heading, plus these EOF sections.
+
+**Anchors measured BEFORE insertion** (`grep -nE '^### (North America|EMEA|APAC|LATAM)[[:space:]]*$'`,
+**the FIRST FOUR matches**, and `wc -l`): **NA 93, EMEA 3206, APAC 6844, LATAM 10397,
+`## Globant positioning` 14057, EOF 20510.** ✅ **These matched pass 97's published pointer exactly**,
+and the file **was newline-terminated** this time (pass 97 recorded that it was not, and fixed it).
+Pass 97's five-point pointer was used as published, each expected next-line asserted before writing,
+inserts applied **bottom-up**, and **all four blocks verified afterwards by walking up from each new
+header to its own region header: 4/4.**
+
+📌 **AFTER THIS PASS, MEASURED NOT PREDICTED (re-derived from the written file, not from
+arithmetic): NA 93, EMEA 3243, APAC 6921, LATAM 10517, `## Globant positioning` 14225,
+EOF 20797.** All four pass-98 blocks were then walked back up to their own region header: **4/4**.
+
+📌 **PASS 99'S FIVE INSERT POINTS, LABELLED — AND THERE ARE FIVE, NOT FOUR.** ⚠️ **The four-number
+form OMITS the EMEA insert point (`APAC_hdr − 1`): four of the five are derivable from consecutive
+headers and one is not. A pass that trusts a four-number pointer silently drops a region or lands it
+in APAC.** Insert **bottom-up**, in exactly this order:
+
+| Order | Block | Insert AFTER line | Assert the NEXT line is |
+|---|---|---|---|
+| 1 | `## …` EOF sections | **20797** (EOF) | — (append) |
+| 2 | LATAM regional block | **14224** | `## Globant positioning` |
+| 3 | APAC regional block | **10516** | `### LATAM` |
+| 4 | **EMEA regional block** | **6920** | `### APAC` |
+| 5 | North America regional block | **3242** | `### EMEA` |
+
+**Current headers for re-derivation: NA 93, EMEA 3243, APAC 6921, LATAM 10517,
+`## Globant positioning` 14225, EOF 20797.** Each regional insert point is
+`(next header) − 1`.
+
+⚠️ **ALL ANCHOR NUMBERS ARE `wc -l` LINE COUNTS, 1-INDEXED.** Python's `read().split(chr(10))`
+returns ONE MORE element than `wc -l` on a newline-terminated file (a phantom empty final element).
+**An off-by-one at the EOF anchor appends after a blank line that does not exist; at a REGIONAL anchor
+it puts your block in the WRONG REGION.** And `wc -l` counts **newlines**, not lines, so **an
+unterminated final line is not counted at all** — check `raw.endswith(b'\n')` before trusting the
+EOF anchor. **Re-measure rather than trusting any published number: assert the expected header at
+every point, insert bottom-up, and verify by walking up from each new header.**
+
+## Citability & gaps — pass 98 addendum
+
+🔴🔴 **The single most important line in this addendum: NO PRIMARY LEGAL TEXT WAS READ, for the
+eleventh consecutive pass — and pass 97's diagnosis is CONFIRMED UNCHANGED, which is itself the
+news.** Measured with `curl` through the agent proxy, **8 of 8 primary sources for this plane returned
+HTTP 000 with the proxy reporting `connect_rejected, HTTP 403 — this session's network settings don't
+allow this host`**: **`rsf.org`, `www.europarl.europa.eu`, `www.cnam.ie`, `docs.fcc.gov`,
+`www.fcc.gov`, `www.kek-online.de`, `eur-lex.europa.eu`, `www.law.cornell.edu`.** `WebFetch` on
+`rsf.org` returned **`getaddrinfo ENOTFOUND`** ⇒ **both channels, one verdict: the allow-list, not
+DNS and not the sites.** ⚠️ **Passes 95, 96 and 97 each recorded a further TIGHTENING; pass 98 records
+STABILITY. The list is a value with an expiry date, so keep re-measuring — but stop spending budget
+on retries within a pass.**
+
+🟢 **Open and they carried the entire pass: `raw.githubusercontent.com`** (~30 licence, manifest and
+README files read by bytes **from repositories never attached to this session**) **and
+`www.apache.org`** (200, 11,358 B).
+
+**Unopened and visible in results:** the FCC Media Bureau Public Notice behind the Form 323 waiver
+(**`DA-25-671`** appeared in results) and the **2026 Form 323 instructions**; **47 CFR § 73.3615** and
+**§ 73.3555**; RSF's *"One year on, most EU member states flouting the European Media Freedom Act"*;
+the **European Parliament EMFA implementation study**; **Coimisiún na Meán's** provider-reporting
+guidance; the **Liberties Media Freedom Report**; India's **draft Telecommunications (Television,
+Radio and Associated Services) Rules 2026**; and Germany's **KEK** database itself.
+
+### 🔴 NOT CITABLE — do not inherit any of the following as established fact
+
+**(a)** Every legal date, article, threshold and figure in this pass, as **secondary**. **(b)** The
+FCC **18-month waiver** and the **2027-06-01** deadline — the most sellable date of the pass,
+**single secondary summary** (`G98-1`). **(c)** Any **count or fraction** of EU member states with a
+live Art. 6 database; **"fewer than half" is my inference and no source counts** (`G98-2`).
+**(d)** The claimed **June-2026 Indian "Media Ownership Act"** amendments, which **contradict** the
+better sources (`G98-3`). **(e)** Japan's **February-2026** MIC easing — reported, **not confirmed in
+force**. **(f)** **South Korea's 30%** caps — no 2026 confirmation. **(g)** Australia's cross-media
+position, from an **~11-year-old** source. **(h)** Brazil's, Argentina's and Mexico's ownership rules
+and the **Bill 7/2023** sanction, each **single-source and pre-2026**. **(i)** The claim that **no
+LATAM country changed its ownership rules in 2026** — that is `G98-4`, an **unsearched negative**.
+**(j)** **Any market size for this plane** — none was sought and, as far as this pass can tell, none
+exists. **(k)** The **MENA ~$520 M** 2026 media-AI spending figure (secondary, and off-plane).
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment today
+
+The **MIT grant invariant at 1,020 B / `fe2a9817987f`, 11/11 owners across six raw sizes
+(1,063–1,208 B)**, and the **proof that the defective normalisation yields a STABLE but wrong
+941 B / `fb2128a2a0bb` on 7 of 8 while misreporting the only canonical file as the outlier**;
+**AGPL-3.0 at 34,523 B / `2cd0fb7883a3` byte-identical across two unrelated owners**; **GPL-3.0 at
+35,149 B**; **BSD-3-Clause grant at 1,423 B / `70435d703f5e`**; **apache.org at raw 11,358 B /
+`cfc7749b96f6` with final byte `\n`, reconciling this KB's 11,357 against healthcare's 11,358 as one
+trailing newline**; the **code-asserted PREFIX relation** between `openownership/visualisation-tool`'s
+Apache text and apache.org's, short by **1,092 B** ending at the `APPENDIX`; the **two-grant
+decomposition** of `openownership/data-standard`'s **31,729 B / 239-line** LICENSE into **Apache-2.0
+(schema, lines 3–18)** and **GFDL-1.3 (docs, lines 20–30)**, and that its `Creative Commons` hit is
+**GFDL §11 boilerplate at line 233, not a grant**; **five licences the GitHub API could not see**
+(`bodsdata` MIT via `setup.py`, `cove` AGPL-3.0+ via classifiers, `ckan` AGPL-3.0 in a 2,504 B
+short-form notice, `data-standard` Apache+GFDL, `opencheck` **MIT + a 185-B author annex** quoted
+verbatim); **three proven licence absences with GET-measured reachability witnesses**
+(`bods-ftm` 233 B, `kek-online-archive` 2,135 B, `media-ownership-bench`); the **full census with two
+invented controls at zero** — `"media ownership"` **21**, `"beneficial ownership"` **142**,
+`"media pluralism"` **0**, `"cross-media ownership"` **0**, `"Form 323"` **0**,
+`"ownership report tracking"` **0**, `"media ownership monitoring"` **0**,
+`"ownership change tracking"` **0**, `"beneficial ownership" agent` **8**,
+`"media ownership" agent` **0**; the **21-repo / 21-owner / 5★-ceiling / 86%-zero-star / 12-of-21-
+created-2026 shape** of the media-ownership tier; the **contamination ratios** 25.0× / 22.0× / 9.6× /
+**1.1×** and the **`"ownership cap"` → `Ownership-Capstone` in-word match**; the **tier count behind
+the structural law** (pipeline **12 permissive / 1 copyleft**, platform **2 / 4**); **25 of 25 repo
+handles live under `git ls-remote --exit-code` with one invented control correctly dead**; and the
+**`repo:`-qualified search substitute for the blocked `repos/` endpoint, verified on 6 repositories
+and doubling as an existence check that caught three non-existent handles before they were written.**

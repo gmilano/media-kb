@@ -11,6 +11,93 @@ updated: 2026-12-11
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
 
+## 2026-12-11 — pass 98: **a published hash constant without its normalisation rule is not a constant — this KB's MIT invariant does not reproduce, healthcare's does (11/11), and the WRONG rule produced a STABLE hash**
+
+The instrument half of pass 98. Everything below was read from bytes over
+`raw.githubusercontent.com` today; nothing was inferred from GitHub's licence metadata, which was
+**wrong or absent on 5 of the repositories measured**.
+
+### 🥇 The headline: stability is not validity
+
+| Normalisation rule | MIT grant | sha-12 | Converges |
+|---|---|---|---|
+| drop every line containing `copyright`, collapse whitespace | **941 B** | `fb2128a2a0bb` | **7 of 8** — *looks* like an invariant |
+| drop **only** `^Copyright (c) <year>` + the title line, collapse | **1,020 B** | **`fe2a9817987f`** | **11 of 11** ✅ |
+
+🔴 **The first rule deletes grant text**, because the MIT permission notice *itself* contains the word
+"copyright": *"The above copyright notice and this permission notice shall be included **in all**
+copies…"*. Wherever the line wrapping puts `in all` on that line, the rule removes it — **which it
+did identically in 7 of 8 files**, producing a hash that was *stable across seven owners* while being
+computed over a mutilated grant. **And it inverted the verdict: the one file whose wrapping saved the
+words (`opensanctions/zavod`) was reported as THE OUTLIER.** I found it only by chasing a 7-byte
+delta instead of trusting convergence.
+
+✅ **Corrected: 11/11 owners at 1,020 B / `fe2a9817987f` across six distinct raw sizes (1,063–1,208 B)**
+— `opensanctions/{opensanctions,yente,followthemoney,zavod,offshore-graph,api-examples}`,
+`mysociety/bluetail`, `openownership/bodsanalysis`, `alephdata/aleph`, `data-desk-eco/sift`,
+`stchris/ftm-random`. **That is `healthcare`'s constant, reproduced on media's own repositories under
+a stated rule.** ⇒ 📌 **Retire this KB's `859`/`eaf9b7a559ea`. And publish the rule next to every
+hash, or publish no hash.**
+
+### Constants measured or reconciled today
+
+| Licence | Raw | Collapsed | sha-12 | Note |
+|---|---|---|---|---|
+| **MIT grant** | 1,063–1,208 | — | **`fe2a9817987f`** @ **1,020 B** | **11/11 owners**, 6 raw sizes |
+| **Apache-2.0** (apache.org) | **11,358 B** | 10,221 B | `cfc7749b96f6` | **final byte is `\n` ⇒ `raw−1 = 11,357`.** This KB published 11,357, `healthcare` 11,358 — **the "rival constants" are one trailing newline** |
+| **Apache-2.0** (`openownership/visualisation-tool`) | 10,173 B | 9,129 B | — | **an exact collapsed PREFIX of apache.org's text**, short by **1,092 B**, missing tail begins `APPENDIX: How to apply…` ⇒ **compare by prefix, not equality** |
+| **AGPL-3.0** | **34,523 B** | 33,690 B | **`2cd0fb7883a3`** | **byte-identical across two unrelated owners** (`openownership/register`, `openaleph/ftm-lakehouse`); matches `healthcare` c32 exactly |
+| **GPL-3.0** | **35,149 B** | 34,283 B | `972a178adada` | `dataresearchcenter/juditha`. ⚠️ `healthcare` measured **35,129 B** — a **20-byte** delta, undiagnosed (`G98-5`). **GPL-3.0 is LONGER than AGPL-3.0**, which is what makes the AFFERO confusion resolvable |
+| **BSD-3-Clause** | 1,519 B | — | grant **1,423 B / `70435d703f5e`** | `OpenRefine/OpenRefine` — new constant for this KB |
+
+### Licences the GitHub API could not see — 5 of ~30 probed
+
+| Repo | API | Real grant | Channel |
+|---|---|---|---|
+| `openownership/bodsdata` | `NOASSERTION` | **MIT** | **`setup.py`** → `license="MIT"` |
+| `OpenDataServices/cove` | `NOASSERTION` | **AGPL-3.0+** | **`setup.py` classifiers** |
+| `ckan/ckan` | `NOASSERTION` | **AGPL-3.0** | **a 2,504 B short-form notice in `LICENSE.txt`** — an **eighth** hiding place |
+| `openownership/data-standard` | `NOASSERTION` | **Apache-2.0 (schema) + GFDL-1.3 (docs)** | one 31,729 B / 239-line file, two grants concatenated |
+| `StephenAbbott/opencheck` | `NOASSERTION` | **MIT + a 185-B author annex** | the annex is why it is unclassifiable — and it is the most important sentence on the plane |
+
+🔴 **The inversion to carry to every industry: `NOASSERTION` correlates with MORE legal care, not
+less.** The three most carefully licensed repositories here are exactly the three the API refuses to
+classify. **A procurement gate that auto-rejects unclassified licences rejects the best-documented
+dependencies and keeps the careless ones.**
+
+### Traps hit and recorded
+
+- **`gh api repos/{owner}/{repo}` is refused for unattached repositories** — it killed the first
+  probe on all five targets at once. ✅ **Substitute, verified on 6 repos:**
+  `gh api -X GET search/repositories -f q='repo:owner/name'` returns `default_branch`,
+  `license.spdx_id`, `stargazers_count`, `pushed_at`. **It also doubles as an existence check** —
+  `openaleph/openaleph`, `wikimedia/wikibase` and `datadesk/aleph` return **HTTP 422** and **do not
+  exist**, caught before they were written into a table.
+- **Five of this pass's repos are not on `main`:** `alephdata/aleph` → **`develop`**,
+  `OpenDataServices/cove` → **`live`**, and `openownership/register`, `mysociety/bluetail`,
+  `defgsus/kek-online-archive` → **`master`**. Assuming `main` gives 404 on every path and a false
+  "no licence" five times.
+- **`curl -sI` on `raw.githubusercontent.com` returns `200` with `size_download: 0` by construction.**
+  My first reachability witnesses read "200 / 0 B" and would have been published as evidence of empty
+  files. Re-measured with GET: `bods-ftm/README.md` **233 B**, `kek-online-archive/README.md`
+  **2,135 B**. **Both repos' licence absence is now proven, not inferred.**
+- **`grep` for a licence name finds licences NAMED INSIDE OTHER LICENCES — fifth case, new pair:**
+  `data-standard`'s `Creative Commons` hit is **GFDL-1.3 §11 relicensing boilerplate at line 233**,
+  not a grant. A naive scan would have invented a CC licence.
+
+### Verification ledger
+
+**25 of 25** repo handles extracted from this pass's own diff returned **rc=0** under
+`git ls-remote --exit-code`; **one invented control** (`gmilano/this-repo-does-not-exist-control-98`)
+correctly **dead**. **Host allow-list re-measured: 8 of 8 primary regulator sources refused**
+(`rsf.org`, `www.europarl.europa.eu`, `www.cnam.ie`, `docs.fcc.gov`, `www.fcc.gov`,
+`www.kek-online.de`, `eur-lex.europa.eu`, `www.law.cornell.edu`) with the proxy reporting
+`connect_rejected, HTTP 403`, and `WebFetch` on `rsf.org` returning `getaddrinfo ENOTFOUND` ⇒ **both
+channels, one verdict: the allow-list.** **This confirms pass 97's diagnosis UNCHANGED — the first
+pass in four where it did not tighten**, which is itself the news. 🟢 Open and carrying the pass:
+**`raw.githubusercontent.com`** (~30 licence files from repositories never attached) and
+**`www.apache.org`**.
+
 ## 2026-12-11 — pass 97: **the structural law gets its cleanest proof in 97 passes — 7/7 copyleft at the platform tier against 9/9 permissive at the pipeline tier, zero exceptions on either side — plus a SEVENTH licence-hiding place (`debian/copyright`, on a 253★ system broadcasters actually run, and it is GPL-2.0-ONLY), the AGPL 22-byte delta decomposed arithmetically, and the fleet's canonical Apache file confirmed in a FOURTH industry**
 
 ### 🥇🥇🥇 The law holds with no exceptions, and this is the first plane where both sides are complete

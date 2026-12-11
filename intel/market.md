@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -3162,6 +3162,47 @@ unverified (`G96-3`). ⚠️ **`mediaratingcouncil.org` was unreachable from thi
 principles are named from secondary reporting and were not enumerated from the primary document**
 (`G96-10`).
 
+
+#### Pass 97 (2026-12-11) — the election-period broadcast airtime plane: **the WEAKEST region on this plane, because the US duty is commercial rather than editorial — there is no airtime allocation at all, the product is rebate arithmetic, and the entitled-party perimeter is in active litigation**
+
+**What the duty is.** The United States has **no airtime allocation duty**: no franja, no `pauta`, no
+§39A-style entitlement, no speaking-time return. It has a **pricing and record-keeping** duty.
+**§315(a)** of the Communications Act requires that a station giving one legally qualified candidate access
+offer **equal opportunities** to the others for the same office. **§315(b)(1)** requires the **lowest unit
+charge** for the same class and amount of time in a **45-day (before a primary) / 60-day (before a general)**
+window. Every candidate transaction goes into the station's **political file** in the FCC's **Online Public
+Inspection File (OPIF)**, and stations must **review their advertising records throughout the election
+period to determine whether candidates are owed rebates or credits**.
+
+**⚠️ The live dispute, and it changes a deliverable's shape.** On **2026-03-30** the FCC **Media Bureau**
+issued guidance extending LUC entitlement to candidates' **authorized committees**, including certain
+**party coordinated expenditures and joint fundraising committees** — although **§73.1942 of the FCC's
+rules contains no reference to an "authorized committee"**. Candidates challenged it; a **reconsideration
+order followed on 2026-08-13**; the matter sits at the **Fourth Circuit (No. 26-1785)**, with the guidance
+**remaining in place** meanwhile. 📌 **Build the entitled-entity rule as runtime configuration, never as a
+hard-coded predicate.** The set of entities entitled to the statutory rate may change inside a single
+campaign cycle, and a studio that compiled it in will be re-releasing under time pressure.
+
+**The opportunity, and it is narrow but it is the only one with an API.**
+
+| Opportunity | What it is | Substrate that exists today | Why now |
+|---|---|---|---|
+| **LUC rebate engine** (`P319`) | Per-class, per-daypart minimum over the station's own rate card, recomputed as new candidate sales land, with the credit/rebate determination the statute requires | **Nothing** — zero open implementations; `LUC` is unsearchable at **214,823 repositories** | The duty to *review records and determine rebates* is explicit, periodic and currently done in spreadsheets |
+| **Political-file pipeline** | OPIF ingestion → structured transactions → anomaly flags | `dwillis/fcc_publicfile_tracker` **7★ MIT, pushed 2026-12-08**; `sh-patterson/fcc-opif-extractor` **0★ MIT, 2026-12-01**; `r0shi/adfall` **0★ MIT, 2026-12-10** | Three MIT artefacts appeared in six weeks — the gap is being noticed, and none of them is a product yet |
+| **Opposition/market intelligence** | Join OPIF filings with platform ad libraries | `tmoody1973/badgerbrief` **1★ MIT** demonstrates the join and the **hosted-browser workaround** for Akamai-protected FCC files | The plumbing problem is solved and documented; the analysis layer is not |
+
+⚠️ **Two inherited engineering constraints, both documented by the repos above rather than guessed:**
+(a) **FCC political files are Akamai-protected against plain HTTP clients** — budget a hosted browser;
+(b) **a large share of filings are image-only PDFs requiring OCR** — budget OCR as a first-class
+component, which is what the abandoned AGPL pipeline `alexbyrnes/FCC-Political-Ads_The-Code` (15★, dead
+2017, Tesseract 3.03) spent its whole existence on.
+
+🔴 **The strategic caveat that belongs in any North American pitch: this duty is shrinking as a share of
+political spend.** Secondary sourcing indicates **streaming platforms carry no equal-time and no LUC
+obligation** (`G97-6`, single practitioner source, not citable as stated). Every other region on this plane
+is **extending** its obligation — France to creator channels on 2026-11-04, India to internet and social
+platforms on 2026-03-20. **Only North America's perimeter is static while the spend migrates out of it.**
+⚠️ **Canada was not measured in this pass (`G97-3`); "North America" here means the United States.**
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -6748,6 +6789,58 @@ never having mandated one. **Both AGCOM PDFs (Italian `clean` and English) appea
 NOT read: `agcom.it` is unreachable from this environment** (`G96-1`). Treat all of it as hypotheses for a
 client conversation, not as counsel's advice.
 
+
+#### Pass 97 (2026-12-11) — the election-period broadcast airtime plane: **the only regulator on Earth that has published this duty as ARITHMETIC, with a fortnightly cadence, a named exclusion window and an enforcement precedent that prices the breach — and an obligation that is leaving broadcast for creator channels**
+
+**France is the engagement.** Three Arcom acts inside 2026 turn a pluralism principle into an implementable
+specification:
+
+| Date | Act | Engineering consequence |
+|---|---|---|
+| **2026-06-10** | **Mise en demeure of Radio France** for breach of pluralism | Ground: **~60 % of the speaking time granted to Rassemblement National representatives on France Inter was broadcast between 00:00 and 05:59**. ⇒ The regulator has **priced** daypart-shifted compliance. |
+| **2026-07-22** | Délibération | Returns transmitted **twice a month**. ⇒ A fortnightly deliverable. |
+| **2026-10-01** | Counting rule | Airtime between **00:00 and 05:59 may no longer be counted at all**. ⇒ A single predicate over local timestamps. |
+| **2026-11-04** | Recommendation for the **2027 presidential** (18 Apr / 2 May) | Extends *équité*, then *égalité*, to **creator channels qualifying as on-demand audiovisual media services**. ⇒ The obligation is leaving broadcast. |
+
+📌 **This is the clearest build brief this KB has taken from a European regulator in 97 passes**, because
+the buyer's regulator has already written the acceptance criteria: who must report, how often, what counts
+and what does not. The 2026 municipales even fixed the measurement windows explicitly — cumulated
+**2026-02-02 → 2026-03-13** and **2026-03-16 → 2026-03-20**.
+
+**Spain is the second engagement, and it is a different product: disputed arithmetic.** The **JEC**
+polices RTVE's coverage plan for the **29 November 2026** general election, which allocates **interview
+minutes in proportion to 2023 seats — longest 30 minutes (PP), shortest 4** — plus three major debates and
+**compensatory interviews on *La Hora de La 1*** for parties left out of them. 🔵 **And the entitlements are
+litigated, which is the product insight:** Podemos appealed to the JEC for a debate place, holding
+**7 minutes on TVE and 7 on RNE against the ~0.66 minutes strict proportionality would give it**, while
+**Frente Amplio and Podemos fought before the JEC over which of them inherits Sumar's 2023 seats** for
+airtime purposes — the JEC awarded Frente Amplio the first round. ⇒ 📌 **An entitlement ledger for EMEA
+must model DISPUTED, COMPENSATORY and SUCCESSOR entitlements, not merely proportional ones.** That is a
+materially harder data model than Brazil's 90/10 split, and it is the differentiator.
+
+**The UK is a watch item, not an engagement — the rules are mid-rewrite.** Ofcom's **Section Six** requires
+due impartiality *strictly maintained* in constituency and electoral-area reports, and **rule 6.7 bars
+candidates from presenting any programme during the election period**. Enforcement is live: the Ofcom
+**Election Committee** issued a due-impartiality decision on **2026-06-12** on the **Makerfield
+by-election**. But the **Tier 1 Standards Code** consultation (published **2026-05-14**, closed
+**2026-08-07**) proposes rules that *"broadly mirror"* Section Six while **removing concepts Ofcom
+considers do not translate**. ⚠️ **A UK deliverable built on today's Section Six wording carries a known
+expiry risk. Sell France and Spain now; sell the UK after the Tier 1 outcome.**
+
+**Opportunities, ranked.**
+
+| Rank | Opportunity | Where | Substrate |
+|---|---|---|---|
+| 1 | **Speaking-time meter with daypart exclusion and fortnightly returns** (`P318`) | France | `pyannote-audio` MIT 10,891★ + `whisperX` BSD-2 26,666★ + `faster-whisper` MIT 27,425★ — all permissive, all alive |
+| 2 | **Entitlement ledger modelling disputed and successor claims** (`P321`) | Spain | Nothing exists; this is the data model, not the ML |
+| 3 | **Creator-channel speaking-time capture** | France, from 2027 | Same stack, different ingest; the 2026-11-04 recommendation is the trigger |
+| 4 | Section Six conformance tooling | UK | ⚠️ defer until the Tier 1 Code lands |
+
+🔴 **`G97-2`: Germany is entirely unmeasured on this plane.** *Sendezeiten* and *Wahlwerbespots* were
+searched explicitly and **the search returned nothing on German broadcasting rules at all** — for one of
+Europe's oldest party-broadcast allocation regimes. **This is a measurement failure, not an absence, and
+EMEA above rests on France, Spain and the UK only.** ⚠️ **Africa and the Middle East were not reached at
+all, for the tenth consecutive pass.**
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -10244,6 +10337,63 @@ Methodology v2.4 both appeared in results and were NOT read** (`G96-1`). **Verif
 primary notices before any engagement.** 🪦 **`G96-4`: Korea and Japan returned nothing usable — UNMEASURED,
 not absent.**
 
+
+#### Pass 97 (2026-12-11) — the election-period broadcast airtime plane: **the only region where the duty is PRE-PUBLICATION — nothing may air without a committee's prior clearance — and the only one where the entitlement was industrialised into digital vouchers this year**
+
+**India is the region, and it runs two duties at once.**
+
+**(1) The entitlement.** **§39A of the Representation of the People Act, 1951** gives every recognised
+national and state party **45 minutes of base free time on Doordarshan *and* 45 on All India Radio**,
+distributed uniformly across each state's regional networks, with **additional time by past Assembly
+performance**, **scheduling decided by draw of lots** before party representatives and CEO officials,
+recordings to **Prasar Bharati** technical standards, and a window from publication of the contesting-
+candidate list to **two days before the poll**. Public broadcasters also organise **up to two panel
+discussions or debates**, one nominee per eligible party.
+🥇 **New in 2026: the entitlement became a digital instrument.** For the **Assam / Kerala / Puducherry /
+Tamil Nadu / West Bengal** assembly elections (polls announced **2026-03-15**), the ECI issued
+entitlements as **digital vouchers through an IT platform** (March 2026) — the same 45-minute base scheme
+used for Bihar in October 2025. ⇒ 📌 **An entitlement that is now a redeemable token in a government
+platform is an integration target, not a policy document.**
+
+**(2) The gate, and it is unique on this plane.** By orders of **2026-03-20** (electronic and digital media
+— television, radio, AV displays in public places, e-papers, bulk SMS and voice, internet-based and social
+platforms) and **2026-04-06** (print, biting on **polling day and the day before**), **no political
+advertisement may be released without prior clearance from the relevant MCMC**: District MCMC for
+candidates and individuals, **State MCMC for recognised parties headquartered in that State/UT**,
+applications filed **at least two days before** the intended date, appeals to a **State Appellate Committee
+chaired by the Chief Electoral Officer**. Candidates must also declare **authentic social-media accounts in
+their nomination affidavits**, and parties file **internet-campaign spending statements within 75 days**.
+
+⇒ 🥇 **Everywhere else on this plane an agent REPORTS after transmission. Here it must HOLD a release.**
+That makes APAC the only region whose product is a **gate inside a trafficking workflow** (`P322`) — a
+state machine this KB already costed on the advertising-clearance plane (pass 80). **Reuse it; the
+artefacts differ, the state machine does not.**
+
+**Elsewhere in APAC the duty is a CEILING, not an entitlement** — which inverts the build:
+
+| Jurisdiction | Instrument | The cap |
+|---|---|---|
+| **Philippines** | **RA 9006** + COMELEC resolutions; COMELEC holds supervisory control over media use and may suspend or cancel a political advertisement | **120 min TV / 180 min radio** per national candidate; **60 / 90** local *(2025 midterm figures; no 2026 change found)* |
+| **Indonesia** | KPU regulations (PKPU 13/2024 lineage) | **10 spots of ≤30 s per TV station per day**; **10 of ≤60 s** on radio, per candidate *(2023/2024 framework; persistence into 2026 is inference — next general election 2029)* |
+
+📌 **A ceiling and an entitlement need opposite products.** An entitlement needs a **draw-down ledger** that
+proves the party received what it was owed; a ceiling needs an **overspend detector** that proves the
+candidate did not exceed what it was allowed — and the second is the *broadcaster's* liability, which
+changes who signs the contract.
+
+**Opportunities.**
+
+| Opportunity | Where | Note |
+|---|---|---|
+| **MCMC pre-certification packet builder + two-day clock + hold state** (`P322`) | India | The only pre-publication gate on the plane; sell to broadcasters and agencies, not to the ECI |
+| **§39A voucher reconciliation** | India | Prove the 45 min + performance uplift was actually delivered across DD and AIR regional networks |
+| **Per-candidate airtime ceiling monitor** | Philippines, Indonesia | Broadcaster-side liability; needs as-run reconciliation, not speech measurement |
+
+⚠️ **`G97-7`: India's 48-hour electoral silence period was searched for directly and NOT confirmed** — the
+results did not cover it and §126 of the RP Act was not reached. **The pre-certification orders and the
+§39A allocations are well sourced; the silence window is not.** ⚠️ **No APAC jurisdiction outside India,
+the Philippines and Indonesia was measured** — Japan, Korea, Australia and China are **unmeasured on this
+plane, not clear.**
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -13837,6 +13987,73 @@ is linear"** figure, both undated secondary quotes; **(c)** any claim that LATAM
 audience-measurement regulation — **I did not establish that, I failed to find any** (`G96-5`).
 🪦 **Africa and the Middle East were not reached at all — ninth consecutive pass.**
 
+
+#### Pass 97 (2026-12-11) — the election-period broadcast airtime plane: **the LEADING region, and for the first time it leads on SCALE rather than severity — Mexico does not regulate airtime, it ADMINISTERS 48 minutes a day and then pays universities to measure 503 programmes every fortnight, with zero repositories of tooling**
+
+🥇🥇 **This is the most concrete commercial opening this KB has found on any plane this week, and it is in
+LATAM.** The distinction that makes it so is new for this file: **Mexico is not the strictest regulator on
+this plane, it is the largest operator.**
+
+**Mexico — the INE as administrator, not referee.**
+- **Sole authority** over **48 minutes per day** on every radio station and television channel covering an
+  election (**LGIPE art. 160**, Constitution art. 41 Base III); `pautas` that a concessionaire **may not
+  alter and may not demand payment for**; a **three-minutes-per-hour** fallback for stations broadcasting
+  fewer hours than scheduled.
+- **State airtime is the ONLY lawful channel for electoral messages on radio and TV** — paid political
+  spots do not exist in the Mexican market. ⇒ **There is no LUC-style pricing product here at all; the
+  entire surface is allocation and verification.**
+- 🥇🥇 **And the INE measures, on a published cadence, with a named catalogue size.** By
+  **`INE/CG350/2026`** — published in the **DOF on 2026-07-28** under **LGIPE art. 185** — a news-monitoring
+  programme covers **73 programmes in precampaign** (**59 news, 10 entertainment/magazine, 4 debate**) and
+  **503 in campaign** (April–May 2027), **executed by contracted higher-education institutions**, with
+  results **published every 15 days**. The quarterly allocation of airtime to electoral authorities is
+  itself published in the DOF (e.g. **2026-05-22** for Q3 2026).
+
+⇒ 🥇 **A recurring, budgeted, legally mandated broadcast-monitoring operation at 503-programme scale,
+with a fortnightly publication duty — and `tiempos de radio y television INE` returns ZERO repositories,
+`electoral propaganda monitoring` ZERO, `propaganda eleitoral gratuita` ZERO.** That is `P320`.
+⚠️ **Sell it to the university consortium or to the broadcaster, not to the INE**: the instrument is
+procured through the higher-education *convocatoria*, which is a different sales motion with a different
+calendar.
+
+**Brazil — the arithmetic is published and the obligation is absolute.** **TSE Resolução 23.776 of
+2026-08-25** governed the 2026 general election (first round **4 October**, second **25 October**):
+- **70 minutes reserved daily**, Monday to Sunday, inserts broadcast **05:00–00:00**, over **35 days**.
+- Division: **90 % proportional to Chamber of Deputies representation, 10 % equally.** First-round insert
+  counts: **PT coalition 433, PL 339, PSD 159, Avante 47**. Second round in network **9–23 October**, with
+  **12m30s each**.
+- **A single pool ("grupo único") generates the radio block programmes, while each broadcaster generates
+  its own TV inserts.**
+- 🔴 **The propaganda "não poderá deixar de ser transmitida"** — and if a party fails to deliver its
+  *mapa de mídia*, **the station may transmit any previously delivered insert not blocked by court order.**
+  ⇒ **The broadcaster carries the liability for continuity, which makes the as-run reconciliation a
+  broadcaster-side product, not a party-side one.**
+
+**Chile — the cleanest constants on the plane.** Free-reception channels must give **30 minutes a day**
+free to electoral propaganda for a presidential or parliamentary election, and **40 minutes when the two
+are concurrent**, split between the two races (**Ley 18.700**, administered by the **CNTV**). The 2025
+franja ran **28 consecutive days, 17 October – 13 November**, in **two 20-minute blocks**, with
+**2m30s per presidential candidate**, time divided equally for the presidential race and proportionally by
+pact for the parliamentary one, **TVN acting as *canal cabeza de cadena*** and all other free-reception
+channels obliged to carry it. **Parties, not the channel, are responsible for the content they broadcast.**
+
+**Opportunities by rank.**
+
+| Rank | Opportunity | Where | Why it is first |
+|---|---|---|---|
+| 1 | **The 503-programme monitoring instrument** (`P320`) — capture, transcribe, attribute, report on a 15-day cadence | Mexico | Statute, buyer, cadence, catalogue size and budget line all already exist; tooling is zero repositories |
+| 2 | **`Pauta`-vs-as-run reconciliation** — the concessionaire's own proof it transmitted what the INE ordered, unaltered | Mexico | The broadcaster's defence; a different buyer for the same pipeline |
+| 3 | **Continuity-liability reconciliation** for the 70-minute reservation and the 90/10 split | Brazil | The duty is absolute and the liability is the station's |
+| 4 | **Franja compliance pack** — 30/40-minute daily reservation, two-block schedule, equal presidential split | Chile | Smallest market, cleanest constants, best pilot |
+
+📌 **Seventh consecutive pass in which LATAM does not come last, and the structural reason is worth saying
+to a client: where the state ALLOCATES airtime rather than merely restricting it, the compliance surface
+becomes arithmetic — and arithmetic is what a studio can build and sell.**
+⚠️ **`G97-4`: Argentina returned nothing for 2026** (its legislative elections were October 2025) — the
+current cycle is **unmeasured, not absent**. **Colombia, Peru and Uruguay were not searched on this plane.**
+⚠️ **`G97-5`: what Mexico's contracted universities actually use is not published** — no code, schema or
+methodology repository was located. **That is procurement opacity, and it is the highest-value thing the
+next `media` pass could close.**
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -20157,3 +20374,137 @@ full` asserted in code (924 characters); **AGPL's two lawful vintages differing 
 with its `ee/` carve-out quoted from the file**; and **Chromaprint's LGPL-2.1 determination quoted from
 its own LICENSE**. **Every repository, star count, licence, default branch and push date in this pass is
 point-in-time 2026-12-10 and was read, not inferred.**
+
+## Market size — pass 97 addendum (2026-12-11): **this plane has no market estimate anywhere, I did not look for one, and the honest numbers are the STATUTORY CONSTANTS — which is better than a vendor range because they are enforceable**
+
+**No sizing was sought and none is offered.** Audience-measurement sizing exists (pass 96); *electoral
+airtime compliance* is not a category any analyst covers, and inventing a cut of the measurement market
+would be exactly the vendor-derived guesswork this file was rebuilt to remove. **What this plane has
+instead is a set of hard, legally fixed quantities** — and for a proposal these are worth more than a TAM,
+because each one is a number a client is already obliged to produce.
+
+| Quantity | Jurisdiction | Instrument |
+|---|---|---|
+| **48 minutes per day** of state airtime, every station covering an election | Mexico | LGIPE art. 160 |
+| **3 minutes per hour** fallback for short broadcast days | Mexico | INE criteria |
+| **503 programmes** monitored in campaign, **73** in precampaign, published **every 15 days** | Mexico | `INE/CG350/2026`, DOF 2026-07-28, LGIPE art. 185 |
+| **70 minutes per day** of inserts, **05:00–00:00**, over **35 days**, split **90 % / 10 %** | Brazil | TSE Res. 23.776/2026 |
+| **12m30s each** in the second round | Brazil | TSE Res. 23.776/2026 |
+| **30 min/day**, or **40** when elections are concurrent; **28 days**, two **20-minute** blocks; **2m30s** per presidential candidate | Chile | Ley 18.700 via CNTV |
+| **45 minutes** base per recognised party, **per broadcaster** (DD and AIR separately) | India | RP Act 1951 §39A |
+| **120 / 180 min** national, **60 / 90** local, per station | Philippines | RA 9006 |
+| **10 spots ≤30 s** TV/day, **10 ≤60 s** radio/day | Indonesia | KPU framework |
+| **45 / 60 days** lowest-unit-charge window | United States | Communications Act §315(b)(1) |
+| **00:00–05:59 excluded** from speaking-time counts, from **2026-10-01**; returns **twice monthly** | France | Arcom, délibération 2026-07-22 |
+| **30 min → 4 min** interview span by 2023 seat share | Spain | RTVE plan under JEC supervision |
+
+⚠️ **Every figure above is SECONDARY** (`G97-1`) — no regulator's primary text was readable from this
+environment. 📌 **The commercially useful observation is not a market size at all: it is that eleven of
+these twelve quantities must be RECONCILED AGAINST AS-RUN EVIDENCE by somebody, every cycle, and in the
+one case where that reconciliation is already procured and budgeted (Mexico's 503-programme monitoring) the
+open-source tooling is zero repositories.**
+
+## Regional-insert pointer — pass 97
+
+Pass 97 inserted **one `#### Pass 97` block at the end of each of the four canonical regions**, under the
+single bare `## Opportunities by region` heading (line 91). ⚠️ **This heading is deliberately named so it
+cannot be mistaken for a second `## Opportunities by region`.**
+
+**Anchors measured before insertion** (`^### (North America|EMEA|APAC|LATAM)\s*$`, **the FIRST FOUR
+matches** — later per-pass blocks also match that pattern): **NA 93, EMEA 3165, APAC 6751, LATAM 10247,
+`## Globant positioning` 13840, EOF 20158.** Pass 96's five-point pointer was used as published, each
+expected next-line asserted before writing, and **all four blocks verified to have landed inside their own
+region afterwards. 4/4.**
+
+📌 **AFTER THIS PASS, MEASURED NOT PREDICTED: NA 93, EMEA 3206, APAC 6844, LATAM 10397,
+`## Globant positioning` 14057, EOF 20510.**
+
+📌 **PASS 98'S FIVE INSERT POINTS, LABELLED — AND THERE ARE FIVE, NOT FOUR.** ⚠️ **The four-number form
+that circulated before pass 96 OMITTED the EMEA insert point (`APAC_hdr − 1`), because four of the five
+happen to be derivable from consecutive headers and one is not. A pass that trusts a four-number pointer
+silently drops a region or lands it in APAC.** Insert **bottom-up**, in exactly this order:
+
+| Order | Block | Insert AFTER line | Assert the NEXT line is |
+|---|---|---|---|
+| 1 | `## …` EOF sections | **20510** (EOF) | — (append) |
+| 2 | LATAM regional block | **14056** | `## Globant positioning` |
+| 3 | APAC regional block | **10396** | `### LATAM` |
+| 4 | **EMEA regional block** | **6843** | `### APAC` |
+| 5 | North America regional block | **3205** | `### EMEA` |
+
+**Current headers for re-derivation: NA 93, EMEA 3206, APAC 6844, LATAM 10397, `## Globant positioning`
+14057, EOF 20510.** Each insert point is `(next header) − 1`. ⚠️ **ALL SIX NUMBERS ARE `wc -l` LINE
+COUNTS, 1-INDEXED.** Python's `read().split(chr(10))` returns ONE MORE element than `wc -l` on a
+newline-terminated file (a phantom empty final element). **An off-by-one at the EOF anchor appends your
+block after a blank line that does not exist; at a REGIONAL anchor it puts your block in the WRONG
+REGION.** Re-measure with `wc -l` and `grep -n`, never with a bare `len(split())`. ⚠️ **Re-measure rather
+than trusting these numbers: assert the expected header at every point, insert bottom-up, and verify by
+walking up from each new header that it landed inside its own region.**
+
+🔴🔴 **AND PASS 97 HIT THE OTHER HALF OF THAT TRAP, WHICH THE INHERITED POINTER GOT WRONG AND WHICH COST
+THIS PASS A FAILED INSERT: THIS FILE DID NOT END WITH A NEWLINE.** `wc -l` counts **newlines**, not lines,
+so an unterminated final line is **not counted at all**. Pass 96 published "EOF 20158" from `wc -l` while
+the file really had **20,159 lines**, the last one unterminated. ⇒ **Appending "after line 20158" inserts
+the new sections BEFORE the final paragraph and splits it.** The assertion `after == len(lines)` caught it
+and nothing was written. 📌 **THE RULE, AND IT IS TWO LINES OF CODE:**
+
+```python
+raw = open(p, encoding='utf-8').read()
+lines = raw.split('\n')[:-1] if raw.endswith('\n') else raw.split('\n')   # 1:1 with REAL lines
+EOF = len(lines)        # == wc -l  ONLY when the file ends with a newline
+```
+
+✅ **Pass 97 normalised the file: `intel/market.md` now ends with a newline, so `wc -l` and the true line
+count agree again (20,510 both ways) and the pointer above is safe to use as published.** ⚠️ **Check the
+invariant anyway — one unterminated write by any pass re-opens it, and the symptom is a mangled final
+paragraph rather than an error.**
+
+## Citability & gaps — pass 97 addendum
+
+🔴🔴 **The single most important line in this addendum, and it is an UPGRADE on pass 96's version of the
+same finding: NO PRIMARY LEGAL TEXT WAS READ, for the tenth consecutive pass — and the cause is now
+diagnosed exactly, and it is NOT DNS.** Pass 96 recorded `getaddrinfo ENOTFOUND` and inferred that no route
+existed. Measured this pass with `curl` through the agent proxy, **six hosts returned HTTP 000 with the
+proxy itself reporting `connect_rejected, HTTP 403 — this session's network settings don't allow this
+host`**: **`docs.fcc.gov`, `www.govinfo.gov`, `www.arcom.fr`, `ine.mx`, `www.tse.jus.br`,
+`www.ofcom.org.uk`**. ⇒ 📌 **The cause is the session's ALLOWLIST, not name resolution and not the sites
+being down. No retry, no alternate client and no amount of patience will read a regulator's PDF from this
+environment; the fix is a network-settings change. The fleet should stop spending calls rediscovering
+this, and `media` should stop reporting it as a DNS failure.**
+
+**Unopened and visible in results:** Arcom's recommendation of **2026-11-04** and the Radio France *mise en
+demeure* of **2026-06-10**; **`INE/CG350/2026`** and its catalogue annex; **TSE Resolução 23.776/2026**;
+the Ofcom **Election Committee decision of 2026-06-12** and the **Tier 1 Standards Code** consultation;
+the **JEC** acuerdos and RTVE's `Plan de Cobertura` PDF; FCC **DA-26-982A2** / **DA-26-1056A2** and the
+Fourth Circuit opinion in **No. 26-1785**.
+
+### 🔴 NOT CITABLE — do not inherit any of the following as established fact
+
+**(a)** every legal date, article and figure in this pass, as **secondary**; **(b)** the **"~60 %"** in the
+Radio France *mise en demeure* — reported as *"près de 60 %"* by secondary legal commentary, not read from
+Arcom's decision; **(c)** Spain's **30-minute / 4-minute** interview span and the **~0.66-minute** strict-
+proportionality figure, both from press reporting of RTVE's plan rather than the plan; **(d)** Brazil's
+per-party insert counts (**433 / 339 / 159 / 47**), from trade press; **(e)** Mexico's **48 minutes per
+day** and **three minutes per hour** — both appear in INE documents the search returned **without a
+confirmed date**; **(f)** the **Philippine and Indonesian ceilings**, which are **2025** and
+**2024/2023** vintage with **no 2026 confirmation** — Indonesia's persistence into 2026 is **my inference,
+not a source's statement**; **(g)** the claim that **streaming carries no equal-time or LUC duty**, from a
+single practitioner guide the search itself flagged as less authoritative; **(h)** India's **48-hour
+silence period**, searched for and **not confirmed**; **(i)** **any market size for this plane** — none was
+sought and, as far as this pass can tell, none exists.
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment today
+
+The **nine-fold on-plane census zero with two invented negative controls also at zero**; the **169×
+`political file` quoted/unquoted ratio** (338 → 2), a **new fleet record**, and the **1.00× ratios for
+`airtime` (2,388) and `OPIF` (195)**; **`LUC` at 214,823 repositories**, a new fleet record for
+abbreviation contamination, and the **`MCMC` (7,899) collision with Markov chain Monte Carlo**; **30 live
+addresses verified with `git ls-remote --exit-code` and one invented control correctly dead at rc=128**;
+**8 new MIT owners converging on `eaf9b7a559ea`/859 across 1,061–1,078 B — taking the invariant to 23
+owners with a new 1,061 B floor**; **three Apache-2.0 files byte-identical at 11,357 B / `c71d239df917`,
+a fourth industry and the tenth sighting**; **the AGPL-3.0 22-byte delta decomposed as +20 indentation,
++3 `https://`, −1 trailing newline and asserted in code**; **Rivendell's grant quoted from
+`debian/copyright` as GPL-2 with no "or later" plus GFDL-1.3 for `docs/*`**; **`tvarchive-duplitron`'s
+licence absence with a 200 / 7,901 B reachability witness**, its **five false licence-grep hits**, and its
+**`--enable-nonfree --enable-libfdk-aac`** build line quoted from its own README; and **the 7/7 copyleft
+platform tier against the 9/9 permissive pipeline tier, every licence read from bytes.**

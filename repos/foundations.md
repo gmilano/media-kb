@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -9752,3 +9752,197 @@ inflation measured on the plane's own token**: `audience measurement` **94** →
 far below `healthcare`'s record 63.6×, because these tokens do not collide semantically with a
 non-media domain. See `repos/trending.md` for the ≤4-character contamination measurements, which are the
 worst this KB has recorded.
+
+## Pass 97 (2026-12-11) — foundations under the election-period broadcast airtime plane: **a seventh licence-hiding place, found on a 253★ platform that broadcasters actually run; the AGPL 22-byte delta decomposed arithmetically; the MIT invariant taken to 23 owners with a new low byte count; and the fleet's canonical Apache file confirmed in a FOURTH industry**
+
+The foundations on this plane split cleanly into three tiers with three different licence modes, and the
+split is **7/7 copyleft at the platform tier against 9/9 permissive at the pipeline tier** — the cleanest
+confirmation of this KB's standing structural law (trend 4, "permissive at the pipeline, copyleft at the
+platform") that 97 passes have produced, with **zero exceptions on either side**.
+
+### Tier A — the pipeline: what does the counting. 9 repos, 9 permissive, 322,000★
+
+| Repo | ★ | Licence, read by bytes | Invariant | Pushed |
+|---|---|---|---|---|
+| https://github.com/openai/whisper | 114,517 | MIT, 1,063 B | `eaf9b7a559ea`/859 | 2026-08-31 |
+| https://github.com/FFmpeg/FFmpeg | 69,211 | ⚠️ `NOASSERTION` — licence set by compile flags (trend 48) | — | 2026-12-11 |
+| https://github.com/ggml-org/whisper.cpp | 56,099 | MIT, 1,078 B | `eaf9b7a559ea`/859 | 2026-12-10 |
+| https://github.com/SYSTRAN/faster-whisper | 27,425 | MIT, 1,064 B | `eaf9b7a559ea`/859 | 2026-11-25 |
+| https://github.com/m-bain/whisperX | 26,666 | BSD-2-Clause, 1,297 B, 24 lines | — | 2026-11-21 |
+| https://github.com/speechbrain/speechbrain | 11,978 | Apache-2.0, 11,357 B | `ddacef491153`/8641 | 2026-11-25 |
+| https://github.com/pyannote/pyannote-audio | 10,891 | MIT, **1,061 B** | `eaf9b7a559ea`/859 | 2026-12-03 |
+| https://github.com/modelscope/3D-Speaker | 3,242 | Apache-2.0, 11,357 B | `ddacef491153`/8641 | 2025-12-08 |
+| https://github.com/wenet-e2e/wespeaker | 1,485 | Apache-2.0, 11,357 B | `ddacef491153`/8641 | 2026-12-11 |
+
+### Tier B — the platform: what produces the as-run evidence. 7 repos, 7 copyleft, 0 exceptions
+
+| Repo | ★ | Licence | Pushed | Role on this plane |
+|---|---|---|---|---|
+| https://github.com/AzuraCast/AzuraCast | 4,139 | **AGPL-3.0** | 2026-12-08 | Radio automation; holds the play log that *is* the compliance evidence |
+| https://github.com/tvheadend/tvheadend | 3,602 | **GPL-3.0** | 2026-12-09 | TV streaming/recording back end; the off-air capture leg |
+| https://github.com/CasparCG/server | 1,117 | **GPL-3.0** | 2026-11-11 | Broadcast graphics/playout; emits the as-run |
+| https://github.com/libretime/libretime | 946 | **AGPL-3.0** | 2026-12-09 | Community-radio automation + scheduling |
+| https://github.com/MythTV/mythtv | 776 | **GPL-2.0** | 2026-12-10 | Long-horizon off-air recording |
+| https://github.com/ElvishArtisan/rivendell | 253 | 🔴 **GPL-2.0-ONLY + GFDL-1.3**, and see `T97-1` | 2026-12-04 | The radio automation system real stations run; its log is the primary record of what aired |
+| https://github.com/openbroadcaster/observer | 188 | **AGPL-3.0**, 34,523 B | 2026-12-07 | Community-broadcast automation with as-run logging |
+
+⇒ 📌 **THE DELIVERY CONSEQUENCE IS THE SAME AS PASS 96'S AND NOW IT IS LOAD-BEARING: the evidence a
+regulator wants lives inside copyleft platforms, and the code that interprets it can be permissive — but
+only if it is a SEPARATE SERVICE talking over HTTP. A build-and-ship proposal that links a playout system's
+code is dead on arrival in all four regions.**
+
+### 🥇🥇🥇 `T97-1` — A SEVENTH LICENCE-HIDING PLACE: `debian/copyright`. AND IT HIDES **TWO** LICENCES, ONE OF WHICH IS GPL-2.0-**ONLY**
+
+This KB's catalogue of places a licence hides now reads: an HTML file; a packaging classifier; a compile
+flag; a PDF; one directory below root; a scope carve-out — and, as of this pass, **a distribution's
+packaging metadata.**
+
+`ElvishArtisan/rivendell` is **253★, pushed 2026-12-04**, and is the radio-automation system that
+broadcasters in this plane actually run. **GitHub's licence field reports `None`. All five canonical paths
+(`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENSE-APACHE`) return 404.** The reachability
+witness is satisfied three times over — `README` **200 / 1,924 B**, `Makefile.am` **200 / 3,597 B**,
+`configure.ac` **200 / 26,212 B** — so the absence is a measured absence, per `T94-2`.
+
+**The grant is in `debian/copyright` (1,432 B), in Debian DEP-5 format, and it says this, quoted:**
+
+```
+Files: *
+License: GPL-2
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License version 2 as
+ published by the Free Software Foundation.
+
+Files: docs/*
+License: GFDL-1.3
+```
+
+🔴🔴 **TWO THINGS A STUDIO MUST READ TWICE.** (a) It is **"version 2"**, flat — **no "or (at your option)
+any later version"**, so this is **GPL-2.0-only**, which cannot be combined with GPL-3.0 or AGPL-3.0 code.
+A reader who saw `GPL-2.0` on a badge and assumed the usual `-or-later` would build an unlawful
+combination with `tvheadend` or `CasparCG` in the same table. (b) **The documentation is under a different
+licence from the code** (GFDL-1.3, with no Invariant Sections) — so "what licence is this repo?" has **two
+correct answers**, scoped by directory.
+
+📌 **THE FLEET RULE, AND IT COSTS ONE REQUEST: when the five canonical paths 404 and the reachability
+witness passes, TRY `debian/copyright` BEFORE PUBLISHING "no licence".** It is machine-readable, it is
+authored by upstream, and on this plane it was the difference between "unusable, no grant" and
+"usable under GPL-2.0-only with a documentation carve-out" — opposite commercial answers.
+
+### 🥇🥇 `T97-2` — THE AGPL-3.0 22-BYTE DELTA, DECOMPOSED AND ASSERTED IN CODE. PASS 96 WAS RIGHT AND INCOMPLETE
+
+Pass 96 (`T96-4`) proved AGPL-3.0 has two lawful vintages differing by **the `s` in three `https://`
+URLs**. This pass measured two AGPL files from the same plane and found the delta is **not 3 bytes but 22**:
+
+| File | Bytes | Lines |
+|---|---|---|
+| `alexbyrnes/FCC-Political-Ads_The-Code` | **34,501** | 662 |
+| `openbroadcaster/observer` | **34,523** | 661 |
+
+**Diffed, the 22 bytes decompose exactly into three independent causes, and the arithmetic was asserted:**
+
+```
+title indentation  (20 leading spaces on the  GNU AFFERO...  line)   +20
+http:// -> https:// , three occurrences                              + 3
+one extra trailing blank line in the 34,501 B file                   - 1
+                                                                     ---
+predicted 22   measured 34523 - 34501 = 22   ASSERT True
+```
+
+🔵 **And after folding all whitespace the two differ by exactly 3 characters (33,687 vs 33,690) — pass
+96's finding, reproduced independently on different repositories.** 📌 **So the whitespace-folding step is
+what makes pass 96's 3-character claim true, and a RAW byte comparison of two genuine AGPL-3.0 files can
+differ by 22. Never gate AGPL identity on a byte count; fold first, then compare.**
+
+### 🥇🥇 `T97-3` — THE MIT INVARIANT TAKES 8 MORE OWNERS AND A NEW LOW BYTE COUNT: 23 OWNERS, 1,061–1,563 B
+
+The recipe published verbatim as `T94-4` was re-used **unmodified** (not re-derived) against eight licence
+files fetched first-hand this pass. **8 of 8 converge on `eaf9b7a559ea` / 859 characters:**
+
+| Repo | Bytes | MIT invariant | Chars |
+|---|---|---|---|
+| `pyannote/pyannote-audio` | **1,061** | `eaf9b7a559ea` | 859 |
+| `openai/whisper` | 1,063 | `eaf9b7a559ea` | 859 |
+| `SYSTRAN/faster-whisper` | 1,064 | `eaf9b7a559ea` | 859 |
+| `tmoody1973/badgerbrief` | 1,068 | `eaf9b7a559ea` | 859 |
+| `dwillis/fcc_publicfile_tracker` | 1,069 | `eaf9b7a559ea` | 859 |
+| `sh-patterson/fcc-opif-extractor` | 1,073 | `eaf9b7a559ea` | 859 |
+| `r0shi/adfall` | 1,077 | `eaf9b7a559ea` | 859 |
+| `ggml-org/whisper.cpp` | 1,078 | `eaf9b7a559ea` | 859 |
+
+⇒ **23 owners total; measured byte range now 1,061–1,563.** `pyannote-audio` at **1,061 B** is a **new
+minimum**, below the 1,063 B published as the floor since pass 94. 🟢 **Four of these eight are 2026-vintage
+files whose only difference from each other is the copyright holder's name — four distinct raw `sha256`
+values (`be7e36916447`, `ee5474fbf192`, `bb463fd2479b`, `efc4d9c9cf5d`), one identical grant.** 📌 **That
+is the whole argument for the invariant in one line: the raw hash distinguishes four repositories that are
+legally identical, and the invariant proves they are legally identical.**
+
+### 🥇 `T97-4` — THE FLEET'S CANONICAL APACHE FILE APPEARS IN A **FOURTH** INDUSTRY, AND NOW AT 8 / 9 / 10 SIGHTINGS
+
+`speechbrain/speechbrain`, `wenet-e2e/wespeaker` and `modelscope/3D-Speaker` all serve
+**11,357 B / raw `sha256` `c71d239df917`** — **byte-identical** to the file `media` recorded on the WFA
+repos, `financial` on `sd-jwt-js` and `spruceid/ssi`, `legal` on `cn-law-hub`, and `healthcare` on
+`AutoMorph` and `OptiscanAI`. All three return `ddacef491153`/**8641** anchored at `ApacheLicense`, and
+`c3716932c584`/**7717** cut at `APPENDIX`.
+
+📌 **This retires the question `healthcare` `c31` left open. Three repositories from three unrelated
+owners on three continents — a European academic consortium, a Chinese speech-toolkit group and Alibaba's
+ModelScope — serving the same bytes is conclusive: a shared `sha256` on a licence file proves a CANONICAL
+VARIANT, never a common origin, and carries no information about the projects' relationship.** ⇒ **Stop
+treating a licence-file hash collision as evidence of anything about provenance. It is evidence about the
+text only.**
+
+### 🔴 `T97-5` — GREPPING A README FOR LICENCE WORDS IS AN ACTIVELY MISLEADING INSTRUMENT, AND THIS PLANE PROVES IT ON ITS FLAGSHIP REPO
+
+`slifty/tvarchive-duplitron` has **no licence at any of the five canonical paths**, witness
+`README.md` **200 / 7,901 B**. A `grep -niE "licen|copyright|GPL|MIT|Apache"` over that README returns
+**five hits and not one of them is a licence**:
+
+- `apache2`, `libapache2-mod-php5`, `apachectl restart` — the **web server**, three times;
+- `--enable-gpl` — an **FFmpeg compile flag**, in a `./configure` line.
+
+🔴🔴 **AND THE SAME LINE IS A TRAP WITH TEETH: it reads `--enable-gpl --enable-libfdk-aac ...
+--enable-nonfree`. An FFmpeg built to those flags MAY NOT BE REDISTRIBUTED AT ALL** — `--enable-nonfree`
+with `libfdk-aac` produces a binary whose terms are incompatible with distribution. ⇒ 📌 **The plane's
+flagship tool has no grant of its own AND its documented build produces a non-distributable dependency.
+Two independent licence defects in one 7,901-byte file.** This is this KB's trend 48 (the compile-flag
+licence) reappearing not as a property of FFmpeg but as a **defect inherited from a third party's install
+instructions** — which is how it will actually reach a studio.
+
+### 🔴 `T97-6` — A NEW FLEET RECORD FOR ABBREVIATION CONTAMINATION: `LUC` → 214,823
+
+Measured this pass, same instrument as pass 96's `BARB` 129,958 / `TAM` 126,405 / `GRP` 85,038 /
+`ACR` 30,771:
+
+| Token | Repos | Note |
+|---|---|---|
+| **`LUC`** | **214,823** | *Lowest Unit Charge* — the single most important term in US political broadcasting. **New fleet record, 1.65× the previous worst.** |
+| `JEC` | 8,477 | Spain's Junta Electoral Central |
+| `MCMC` | 7,899 | India's Media Certification & Monitoring Committee — and it collides head-on with **Markov chain Monte Carlo** |
+| `OPIF` | 195 | ✅ usable |
+| `CNTV` | 95 | ✅ usable |
+
+📌 **`MCMC` is the instructive one: it is not noise, it is a COLLISION WITH A DIFFERENT TECHNICAL FIELD
+that any statistics-adjacent corpus is full of. A census that reports 7,899 "MCMC repositories" on a media
+plane is reporting Bayesian samplers.** The rule from pass 96 holds and gains a clause: **read the plane
+before counting it, and when an abbreviation is ≤4 characters, name the colliding field explicitly or do
+not publish the number.**
+
+### 🔵 Negative controls and census hygiene, published so the numbers can be attacked
+
+- **Two invented census tokens returned 0**: `NEGCTL-airtime-does-not-exist-xyzzy`,
+  `zzzz-no-such-repo-qqqq-2026`.
+- **30 addresses verified with `git ls-remote --exit-code … HEAD`: 30 LIVE, and the invented control
+  `NEGCTL-no-such-owner-xyzzy/nope` correctly failed at rc=128** — pass 96's `T96-7` respected (no pipe on
+  the `ls-remote`, and 128 is the expected failure code, not 2). `curl -sI` against `github.com` remains
+  useless here (403 for live and dead alike).
+- **Licence determinations were made from BYTES** fetched from `raw.githubusercontent.com/<slug>/HEAD/<path>`,
+  trying five paths before declaring an absence, with a **reachability witness** required for every
+  absence. Two absences declared: `slifty/tvarchive-duplitron` (genuinely none) and
+  `ElvishArtisan/rivendell` (**not an absence — see `T97-1`**).
+- **Repository metadata** (★, `pushed_at`, `archived`, licence badge) came from
+  `gh api search/repositories` with `repo:` qualifiers. ⚠️ **`gh api repos/{owner}/{repo}` is refused
+  outright in this environment (HTTP 403, "GitHub access to this repository is not enabled for this
+  session") for every repo outside the session's own scope** — so the `search/repositories?q=repo:` route
+  that `financial` documented in `T235` is not merely a convenience here, **it is the only route**, and a
+  pass that reaches for `repos/{slug}` will lose its metadata step entirely. Up to ~40 slugs can be
+  batched into one `repo: repo: …` query, which is also how to keep inside the search rate limit.

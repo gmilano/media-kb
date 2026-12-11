@@ -1,13 +1,94 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+
+## 2026-12-11 — pass 97: the election-period broadcast airtime plane (equal opportunities, free political slots, speaking-time measurement, electoral silence, political files) — **the first plane in 97 passes where the regulated artefact IS A MEASUREMENT, four regulators oblige somebody to count seconds of political speech per party, the engineering to do it is 322,000 stars of permissive code, and the number of repositories that point that code at a statute is ZERO**
+
+**The obligation, and it is unusually concrete for this KB.** Four independent legal families, none of them
+derived from the others, all demanding the same arithmetic — *seconds of airtime, attributed to a political
+actor, inside a defined window*:
+
+| Region | Instrument | The number the law actually names |
+|---|---|---|
+| North America | **Communications Act §315(a)/(b)(1)**, 47 CFR §73.1942, OPIF political file | **45 days** before a primary / **60 days** before a general = the lowest-unit-charge window |
+| EMEA | **Loi du 30 septembre 1986** as applied by **Arcom**; Ofcom Broadcasting Code **Section Six**; Spain's **LOREG** as applied by the **JEC** | **00:00–05:59 excluded** from speaking-time counts from **2026-10-01**; RTVE interviews **30 min → 4 min** by 2023 seat share |
+| APAC | **Representation of the People Act 1951, §39A**; ECI MCMC pre-certification orders of **2026-03-20** (electronic/digital) and **2026-04-06** (print) | **45 minutes** base per recognised party, **per broadcaster** |
+| LATAM | **LGIPE arts. 160, 185**; INE `INE/CG350/2026`; **TSE Res. 23.776/2026**; Chile **Ley 18.700** via CNTV | **48 min/day** (Mexico) · **70 min/day**, 90 %/10 % (Brazil) · **30 or 40 min/day** (Chile) |
+
+🥇🥇🥇 **THE FINDING OF THE PASS: THE DUTY IS A MEASUREMENT AND THE MEASUREMENT LAYER IS EMPTY.** Eight
+on-plane census queries returned **zero repositories each** — `political airtime monitoring`,
+`broadcast monitoring political`, `electoral propaganda monitoring`, `propaganda eleitoral gratuita`,
+`tiempos de radio y television INE`, `pluralisme politique audiovisuel`,
+`radio monitoring speech recognition`, `media monitoring television news` — with **two invented negative
+controls also at zero**. Meanwhile the capability sits in plain sight: **`pyannote/pyannote-audio` 10,891★
+MIT**, **`m-bain/whisperX` 26,666★ BSD-2**, **`openai/whisper` 114,517★ MIT**,
+**`ggml-org/whisper.cpp` 56,099★ MIT pushed yesterday**. 📌 **"Who spoke, for how long, on which channel,
+in which daypart" is a solved problem with a permissive licence. Nobody has connected it to a statute.**
+
+🥇🥇 **AND FRANCE TURNED THE DUTY INTO A DATED ARITHMETIC SPEC THIS QUARTER, WHICH IS THE MOST SELLABLE
+FACT IN THIS FILE.** Three Arcom acts inside 2026, each of which is a line of code:
+- **2026-06-10 — Arcom *mise en demeure* of Radio France** for a pluralism breach, the stated ground being
+  that **close to 60 % of the speaking time granted to Rassemblement National representatives on France
+  Inter was broadcast between 00:00 and 05:59.** ⇒ The regulator has now **priced** daypart-shifted
+  compliance.
+- **2026-07-22 délibération** — services must transmit their speaking-time returns **twice a month**.
+- **2026-10-01 — the counting rule changes**: airtime broadcast **between midnight and 05:59 may no longer
+  be counted** toward speaking-time balance at all.
+⇒ 📌 **A compliance artefact that must be produced fortnightly, under a rule that invalidates a whole
+daypart, is a product specification with a delivery cadence attached. This is the clearest build brief
+this KB has extracted from a European regulator in 97 passes.** And the **2026-11-04 Arcom
+recommendation** for the 2027 presidential election extends *équité* then *égalité* to **creator channels
+that qualify as on-demand audiovisual media services** — the obligation is leaving broadcast.
+
+🔴🔴 **THE TRAGEDY OF THE PLANE, AND IT IS A LICENCE TRAGEDY.** The one piece of software ever built to
+answer *which political spot aired on which station at which second* is
+**`slifty/tvarchive-duplitron`** — the audio-fingerprint matching engine behind the Internet Archive's
+**Political TV Ad Archive**. **29★, the highest on the plane, last pushed 2016-11-28, and it carries NO
+LICENCE OF ANY KIND**: all five canonical paths return 404 with a **reachability witness at
+`README.md` 200 / 7,901 B**, so the absence is measured, not assumed. ⇒ **The most on-plane artefact in
+existence is legally unusable, and has been for a decade.** 🔵 **Worse, its README is a licence-grep
+booby trap** (`T97-5`): grepping it for licence words hits `apache2` the web server and `--enable-gpl` the
+FFmpeg compile flag. **And that same install line carries `--enable-nonfree` alongside
+`--enable-libfdk-aac`, which produces an FFmpeg binary that may not be redistributed at all** — so even
+the build instructions of the plane's flagship tool lead a studio into a non-distributable deliverable.
+
+🟢 **WHAT IS ACTUALLY MOVING, THIS WEEK.** The permissive on-plane tier is tiny but it is **alive, and
+three of its five artefacts were touched within the last six weeks**:
+`dwillis/fcc_publicfile_tracker` **7★ MIT pushed 2026-12-08** (watches ~880 stations' OPIF RSS feeds),
+`sh-patterson/fcc-opif-extractor` **0★ MIT pushed 2026-12-01**, `r0shi/adfall` **0★ MIT pushed
+2026-12-10 — the day before this pass**, `tmoody1973/badgerbrief` **1★ MIT 2026-10-18**. 📌 **Four
+MIT artefacts at 7/1/0/0 stars is not a market. It is three or four people independently discovering the
+same gap in the same quarter — which is the earliest useful signal this log exists to record.**
+⚠️ **And every one of them reads a FILING rather than a BROADCAST.** The duty is about what went out over
+the air; the entire permissive tool layer is about what the station wrote down afterwards.
+
+📊 **THE VOCABULARY MEASUREMENT, AND IT PRODUCED THIS KB'S WORST RATIO.** `political file` →
+**338 unquoted / 2 quoted = 169×**, beating the fleet's previous record (`healthcare`'s 63.6×) — and it is
+the plane's **own artefact name**, because "political" and "file" are each ubiquitous apart. By contrast
+`airtime` is **2,388 → 2,388 = 1.00×** and `OPIF` is **195 → 195 = 1.00×**: perfectly placed tokens.
+📌 **The discovery key on this plane is the ARTEFACT ACRONYM (`OPIF`), never the duty's name.** And the
+≤4-character trap is worse here than anywhere: **`LUC` → 214,823 repositories**, against `BARB`'s 129,958
+from pass 96 — **a new fleet record for abbreviation contamination.**
+
+🥇 **THE HARDNESS HIERARCHY: LATAM > EMEA > APAC > NORTH AMERICA — and LATAM leads on SCALE, not on
+severity, which is a distinction this KB has not had to draw before.** Mexico's INE does not regulate
+airtime, it *administers* it: sole authority over **48 minutes a day** on every station covering an
+election, `pautas` that a concessionaire **may not alter and may not charge for**, a **three-minutes-per-
+hour** fallback for stations broadcasting short days, and — by `INE/CG350/2026`, published in the DOF on
+**2026-07-28** under **LGIPE art. 185** — a news-monitoring programme covering **73 programmes in
+precampaign and 503 in campaign**, executed by **universities under contract** and published **every 15
+days**. ⇒ 🥇🥇 **THAT IS A RECURRING, BUDGETED, LEGALLY MANDATED BROADCAST-MONITORING OPERATION AT
+503-PROGRAMME SCALE, AND ITS TOOLING IS ZERO REPOSITORIES.** It is the single most concrete commercial
+opening this KB has found on any plane this week (`P320`). **Seventh consecutive pass in which LATAM does
+not come last.**
 
 
 ## 2026-12-10 — pass 96: the audience-measurement & cross-media-currency plane — **the exact inversion of pass 94: the meter is not missing, it is Apache-2.0, published by the buyers' own trade body, pushed today, and sitting at 51 stars against the 40,716 of a tool no regulator has asked anything of**

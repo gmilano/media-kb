@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -4988,3 +4988,69 @@ Nebula (GPL-3.0). Candidates checked and **not resolvable in this environment**:
 and recorded here as unmeasured rather than dropped silently.** The commercial newsroom/playout systems
 that dominate this market (Avid MediaCentral, CGI OpenMedia) are **not open source** and are out of scope
 for this file by its own definition.
+
+## Pass 97 (2026-12-11) — vertical platforms under the election-airtime plane: **the platform tier is 7/7 copyleft with zero exceptions, one of the seven hides a GPL-2.0-ONLY grant in its Debian packaging, and NOT ONE of the seven models an electoral airtime quota — the thing all four regulators actually mandate**
+
+The customisable systems on this plane are **broadcast automation and playout platforms**, because they are
+what holds the *as-run log* — the primary record of what actually went out over the air, which is the
+evidence every one of the four regional duties is ultimately about. All licences below were read from
+bytes this pass, not taken from a badge.
+
+### The platforms, licences read first-hand
+
+| Platform | Repo | ★ | Licence | Pushed | What it gives an airtime engagement |
+|---|---|---|---|---|---|
+| **AzuraCast** | https://github.com/AzuraCast/AzuraCast | 4,139 | **AGPL-3.0** | 2026-12-08 | Full radio automation + station management; play history API is the as-run feed |
+| **Tvheadend** | https://github.com/tvheadend/tvheadend | 3,602 | **GPL-3.0** | 2026-12-09 | DVB/IPTV capture back end — the off-air monitoring leg, which is how you observe a station you do not own |
+| **CasparCG Server** | https://github.com/CasparCG/server | 1,117 | **GPL-3.0** | 2026-11-11 | Broadcast graphics and playout; emits playout logs |
+| **LibreTime** | https://github.com/libretime/libretime | 946 | **AGPL-3.0** | 2026-12-09 | Community-radio scheduling and automation; the Airtime lineage |
+| **MythTV** | https://github.com/MythTV/mythtv | 776 | **GPL-2.0** | 2026-12-10 | Long-horizon scheduled off-air recording across many channels |
+| **Rivendell** | https://github.com/ElvishArtisan/rivendell | 253 | 🔴 **GPL-2.0-ONLY** (code) + **GFDL-1.3** (docs), both declared only in `debian/copyright` | 2026-12-04 | The radio automation system real stations run; its log is the primary record of what aired |
+| **OpenBroadcaster** | https://github.com/openbroadcaster/observer | 188 | **AGPL-3.0** (34,523 B) | 2026-12-07 | Community-broadcast automation with as-run logging, built for public-access obligations |
+
+⇒ 🔴 **SEVEN PLATFORMS, SEVEN COPYLEFT LICENCES, NO EXCEPTION.** This is the first plane in 97 passes where
+the platform tier contains **not one** permissive option at **any** star level. Pass 96 found the same
+shape and had to reach for MediaCMS/Superdesk/Nebula; here the set is larger, more active (six of seven
+pushed inside the last month) and **uniformly** copyleft.
+
+### 🔴 The Rivendell trap, because it is the one that will actually bite
+
+GitHub reports **no licence** for Rivendell and all five canonical paths 404. The grant lives in
+**`debian/copyright`** and reads **"version 2 as published by the Free Software Foundation"** with **no
+"or any later version"**. ⚠️ **GPL-2.0-only is incompatible with GPL-3.0 and AGPL-3.0**, which is five of
+the other six rows in the table above. 📌 **So a proposal that "integrates Rivendell and Tvheadend" is not
+merely copyleft-encumbered, it may be unlawful as a combined work. Keep them in separate processes talking
+over a documented interface, and say so in the SOW.**
+
+### ⚠️ The gap, stated precisely — and it is the same gap in all four regions
+
+**Not one of the seven platforms has any concept of a political actor, a party, a candidate, an entitlement
+or a quota.** They model *programmes*, *carts*, *playlists* and *log entries*. What the four regulators
+mandate is an **entitlement ledger**:
+
+| Region | The ledger the law requires | Does any platform above model it? |
+|---|---|---|
+| North America | Per-candidate rate and time record in the **OPIF political file**, with LUC rebate arithmetic | ❌ no |
+| EMEA | **Speaking time per political actor per daypart**, excluding 00:00–05:59 since 2026-10-01, reported fortnightly to Arcom | ❌ no |
+| APAC | **45 min base per recognised party per broadcaster** (India §39A), allocated by draw of lots | ❌ no |
+| LATAM | **48 min/day** of `pautas` (Mexico) · **70 min/day** split 90/10 by Chamber seats (Brazil) · **30–40 min/day** franja (Chile) | ❌ no |
+
+📌 **THE DELIVERY SHAPE, AND IT IS PASS 96'S DISTINCTION APPLIED: this is a DEPLOY-AND-CONFIGURE plane for
+the platform and a BUILD-AND-SHIP plane for the ledger.** The client runs the copyleft automation system
+themselves; the studio builds the entitlement ledger and the measurement service as **separate** MIT /
+Apache-2.0 processes that read the platform's log over HTTP. Copyleft attaches to what the client deploys,
+not to what the studio ships. ⚠️ **A single-binary deliverable that links any of the seven is off the
+table, and AGPL's network clause reaches the normal deployment shape of four of them.**
+
+### 🪦 What I searched for and did not find, stated explicitly
+
+Searched with this plane's own vocabulary and found **nothing** at any star level:
+`broadcast automation playout as-run log` → **0 repositories**;
+`electoral propaganda monitoring` → **0**; `political airtime monitoring` → **0**;
+`tiempos de radio y television INE` → **0**; `propaganda eleitoral gratuita` → **0**;
+`franja electoral` → **1 repository on GitHub in total**; `pauta electoral` → **1 unquoted, 0 quoted**.
+Two invented negative controls returned **0**. ⇒ **There is no open-source electoral-airtime platform, and
+there is no open-source module for one inside any existing broadcast platform.** The commercial systems
+that serve this market in practice — and the university consortia Mexico's INE contracts under
+`INE/CG350/2026` — are **not open source**, and what the universities use is **not published at all**,
+which is a procurement gap rather than a software gap (`G97-5`).

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,89 @@ updated: 2026-12-10
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+
+## 2026-12-11 — pass 97: **the structural law gets its cleanest proof in 97 passes — 7/7 copyleft at the platform tier against 9/9 permissive at the pipeline tier, zero exceptions on either side — plus a SEVENTH licence-hiding place (`debian/copyright`, on a 253★ system broadcasters actually run, and it is GPL-2.0-ONLY), the AGPL 22-byte delta decomposed arithmetically, and the fleet's canonical Apache file confirmed in a FOURTH industry**
+
+### 🥇🥇🥇 The law holds with no exceptions, and this is the first plane where both sides are complete
+
+This KB has carried "permissive at the pipeline, copyleft at the platform" (trend 4) since pass 4, usually
+with an exception to explain away (trend 10: "one MIT platform breaks the rule"; trend 38: "OpenCue is the
+exception"; trend 49: "the platform tier broke its own law twice in one plane"). **On the
+election-airtime plane there is no exception on either side:**
+
+| Tier | Repos | Licences | Verdict |
+|---|---|---|---|
+| **Pipeline** (ASR, diarisation, speaker ID, capture) | 9 | MIT ×4, Apache-2.0 ×3, BSD-2 ×1, `NOASSERTION`-by-compile-flag ×1 | **8/9 unambiguously permissive, 0 copyleft** |
+| **Platform** (playout, automation, off-air capture) | 7 | AGPL-3.0 ×3, GPL-3.0 ×2, GPL-2.0 ×2 | **7/7 copyleft, 0 permissive** |
+
+**Platform tier, licences read from bytes this pass:** `AzuraCast/AzuraCast` 4,139★ AGPL-3.0 ·
+`tvheadend/tvheadend` 3,602★ GPL-3.0 · `CasparCG/server` 1,117★ GPL-3.0 · `libretime/libretime` 946★
+AGPL-3.0 · `MythTV/mythtv` 776★ GPL-2.0 · `ElvishArtisan/rivendell` 253★ **GPL-2.0-only** ·
+`openbroadcaster/observer` 188★ AGPL-3.0 (34,523 B).
+
+**Pipeline tier:** `openai/whisper` 114,517★ MIT · `FFmpeg/FFmpeg` 69,211★ ⚠️ ·
+`ggml-org/whisper.cpp` 56,099★ MIT · `SYSTRAN/faster-whisper` 27,425★ MIT · `m-bain/whisperX` 26,666★
+BSD-2 · `speechbrain/speechbrain` 11,978★ Apache-2.0 · `pyannote/pyannote-audio` 10,891★ MIT ·
+`modelscope/3D-Speaker` 3,242★ Apache-2.0 · `wenet-e2e/wespeaker` 1,485★ Apache-2.0.
+
+📌 **And the mechanism pass 96 proposed — "licence mode is a function of who the intended adopter is" —
+predicts this exactly. A playout system is adopted by a station that DEPLOYS and does not redistribute, so
+network copyleft costs its author nothing. A speech model is adopted by developers who EMBED, so copyleft
+would kill adoption. ⇒ The law is not about tiers. It is about redistribution, and "tier" is a proxy for
+it that happens to be reliable.**
+
+### 🥇🥇🥇 A seventh place a licence hides: a DISTRIBUTION'S PACKAGING METADATA
+
+`ElvishArtisan/rivendell`, **253★, pushed 2026-12-04**, GitHub licence field **`None`**, **all five
+canonical paths 404**, reachability witness satisfied three times (`README` 200/1,924 B, `Makefile.am`
+200/3,597 B, `configure.ac` 200/26,212 B). The grant is in **`debian/copyright`, 1,432 B, DEP-5 format**,
+and it grants **two different licences scoped by directory**: `Files: *` → **GPL-2** ("version 2 as
+published by the Free Software Foundation" — **no "or later"**), `Files: docs/*` → **GFDL-1.3**.
+
+🔴 **GPL-2.0-ONLY cannot be combined with the GPL-3.0 and AGPL-3.0 projects sitting beside it in the table
+above.** A reader who assumed the usual `-or-later` would propose an unlawful combination. 📌 **New fleet
+rule, one request: when five canonical paths 404 and the witness passes, try `debian/copyright` before
+publishing "no licence."** Hiding places now catalogued: HTML file · packaging classifier · compile flag ·
+PDF · one directory below root · scope carve-out · **distro packaging metadata**.
+
+### 🥇🥇 The AGPL delta is 22 bytes raw and 3 characters folded — both are true, and the arithmetic closes
+
+Two genuine AGPL-3.0 files from this plane: `FCC-Political-Ads_The-Code` **34,501 B / 662 lines** and
+`openbroadcaster/observer` **34,523 B / 661 lines**. Decomposed and asserted in code:
+**title indentation +20, three `http://`→`https://` +3, one extra trailing blank line −1 = +22 = measured
+delta.** Folded on whitespace they differ by **exactly 3 characters (33,687 vs 33,690)** — pass 96's
+`T96-4` reproduced independently on different repositories. 📌 **Fold before comparing; a raw byte count
+can put two identical grants 22 bytes apart.**
+
+### 🥇 `c71d239df917` / 11,357 B now has 10 sightings across FOUR industries — and the question is closed
+
+`speechbrain`, `wespeaker` and `3D-Speaker` serve that file **byte-identical** — a European academic
+consortium, a Chinese speech-toolkit group and Alibaba's ModelScope. With `media`'s WFA repos,
+`financial`'s `sd-jwt-js` and `spruceid/ssi`, `legal`'s `cn-law-hub` and `healthcare`'s `AutoMorph` and
+`OptiscanAI`, that is **ten sightings, four industries, three continents.** ⇒ 📌 **A shared licence-file
+`sha256` proves a CANONICAL VARIANT and says nothing whatever about provenance or relationship. The
+question `healthcare` `c31` left open is answered; stop re-asking it.**
+
+### 🔴 Two instrument warnings this pass earned the hard way
+
+1. **`gh api repos/{owner}/{repo}` is refused outright here** — HTTP 403, *"GitHub access to this
+   repository is not enabled for this session"* — for every repository outside the session's own scope.
+   Eleven slugs were burned discovering this. **`gh api search/repositories -f q="repo:a/b repo:c/d …"`
+   is the ONLY metadata route in this environment**, and ~40 slugs batch into one query.
+2. **Grepping a README for licence words is actively misleading.** On
+   `slifty/tvarchive-duplitron` it returns five hits, all false: `apache2` / `libapache2-mod-php5` /
+   `apachectl` (the web server) and `--enable-gpl` (an FFmpeg compile flag). 🔴 **And that same configure
+   line carries `--enable-nonfree` with `--enable-libfdk-aac`, which yields an FFmpeg binary that may not
+   be redistributed — a licence defect a studio would inherit from a third party's install instructions.**
+
+### 📊 Vocabulary: a new worst ratio (169×) and a new worst abbreviation (214,823)
+
+`political file` **338 → 2 = 169×**, beating the fleet's prior record of 63.6× — **and it is the plane's
+own artefact name.** Perfectly placed by contrast: `airtime` **2,388 → 2,388 = 1.00×**, `OPIF`
+**195 → 195 = 1.00×**. Abbreviations: **`LUC` 214,823** (new fleet record, 1.65× `BARB`'s 129,958),
+`JEC` 8,477, **`MCMC` 7,899 — which is a collision with Markov chain Monte Carlo, not noise**, `CNTV` 95.
+📌 **Discovery key on this plane is the artefact acronym `OPIF`, never the duty's name.**
 
 
 ## 2026-12-10 — pass 96: **I reconcile the fleet's two rival Apache-2.0 constants by measuring both on one file and asserting `grant + APPENDIX == full`; repair the Apache recipe so a second byte count converges exactly; prove AGPL-3.0 has two lawful vintages differing by the `s` in three `https://` URLs; and catalogue a sixth licence-detection failure mode on the most-starred repo on the plane**

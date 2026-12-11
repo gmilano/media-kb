@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -8852,3 +8852,93 @@ instrument, two negative controls at zero: **`"MRC accreditation"` → 0 reposit
 **`"audience measurement" audit` → 0**, **`"television audience measurement"` → 0** (and that last string
 is the *statutory wording of BARC India's own mandate*). The annual independent audit of a proprietary
 measurement system is a binding duty in EU law with **zero open-source implementations on Earth.**
+
+## Pass 97 (2026-12-11) — the election-period broadcast airtime plane (equal opportunities, free political broadcast slots, airtime measurement, electoral silence, political files): **the first plane in 97 passes where the DUTY IS ITSELF A MEASUREMENT — four regulators oblige somebody to count seconds of speech per party — and the open-source layer that would do the counting is exactly zero repositories**
+
+**The duty, in one sentence per region.** **North America:** §315(a) of the Communications Act obliges a
+station that gives one legally qualified candidate access to offer *equal opportunities* to the others, and
+§315(b)(1) obliges it to charge the *lowest unit charge* in a **45-day (primary) / 60-day (general)**
+window, with every transaction filed in the station's **political file**. **EMEA:** France's **Arcom**
+obliges television and radio services to **measure and report** political speaking time, and from
+**2026-10-01** airtime broadcast between **00:00 and 05:59 may no longer be counted**; Spain's **JEC**
+polices an RTVE coverage plan that allocates interview minutes **in proportion to 2023 seats** (longest 30
+minutes, shortest 4). **APAC:** India's **§39A, Representation of the People Act 1951** gives every
+recognised party **45 minutes base** on Doordarshan *and* on All India Radio, allocated by **draw of lots**,
+while no political ad may air at all without **MCMC pre-certification**. **LATAM:** Mexico's **INE** is the
+sole administrator of **48 minutes per day** across every station covering an election, and Brazil's
+**TSE** obliges a **70-minute daily** reservation split **90 % by Chamber seats / 10 % equally**.
+
+🔴🔴 **AND THE AGENT LAYER IS A MEASURED ZERO, WITH TWO NEGATIVE CONTROLS.** Same instrument, same
+session: `political airtime monitoring` → **0 repositories**. `broadcast monitoring political` → **0**.
+`electoral propaganda monitoring` → **0**. `propaganda eleitoral gratuita` → **0**.
+`tiempos de radio y television INE` → **0**. `pluralisme politique audiovisuel` → **0**.
+`radio monitoring speech recognition` → **0**. `media monitoring television news` → **0**.
+Negative controls: `NEGCTL-airtime-does-not-exist-xyzzy` → **0**, `zzzz-no-such-repo-qqqq-2026` → **0**.
+⇒ **Eight on-plane zeros and two controls at zero. The duty to count political speech on air has no
+open-source implementation anywhere on Earth.**
+
+### Tier 1 — On-plane, permissive, alive — and every one of them reads a FILING, not a BROADCAST
+
+| Agent / tool | Repo | ★ | Licence (read by bytes) | Pushed | What it actually does |
+|---|---|---|---|---|---|
+| FCC political-file tracker | https://github.com/dwillis/fcc_publicfile_tracker | 7 | **MIT** (1,069 B, `be7e36916447`) | **2026-12-08** | Watches the per-station RSS feeds of ~880 urban-format radio stations in the FCC's OPIF and sorts new filings into political-ad vs political-matter categories; output is a searchable static table. The only live, maintained, permissive on-plane tool in existence. |
+| OPIF extractor | https://github.com/sh-patterson/fcc-opif-extractor | 0 | **MIT** (1,073 B, `ee5474fbf192`) | **2026-12-01** | Pulls documents out of the FCC Online Public Inspection File programmatically. Ten days old at time of writing. |
+| Political-file → structured rows | https://github.com/r0shi/adfall | 0 | **MIT** (1,077 B, `bb463fd2479b`) | **2026-12-10** | Newest artefact on the plane — pushed the day before this pass. Unproven, but it is MIT and it is aimed at the right object. |
+| Multi-source political-ad brief | https://github.com/tmoody1973/badgerbrief | 1 | **MIT** (1,068 B, `efc4d9c9cf5d`) | 2026-10-18 | Joins FCC political files with Meta Ad Library and Google political-ad data for one state. Uses a **hosted browser** because the FCC's political files are Akamai-protected against plain HTTP clients — a deployment constraint worth inheriting rather than rediscovering. |
+| PIF parser | https://github.com/gabrielflorit/pif-parser | 1 | **MIT** | 2016-06-24 | Historic; parses public-inspection-file documents. Dormant a decade, listed because it is permissive and because it shows how old this problem is. |
+
+⇒ 📌 **Read the right-hand column again: all five read PAPERWORK.** Not one of them observes a
+transmission. **The duty in all four regions is about what went out over the air; the entire permissive
+tool layer is about what a station wrote down afterwards.** That gap is this pass's product thesis
+(`P318`, `P319`).
+
+### Tier 2 — On-plane, and NOT usable as-is
+
+| Repo | ★ | Licence (read by bytes) | Pushed | Why it is not usable |
+|---|---|---|---|---|
+| https://github.com/slifty/tvarchive-duplitron | **29** | 🔴 **NO LICENCE AT ALL** — 5 canonical paths 404, reachability witness `README.md` **200 / 7,901 B** | **2016-11-28** | **The star of this plane and the tragedy of it.** The audio-fingerprint matching engine behind the Internet Archive's Political TV Ad Archive — the only software ever built to detect *which political spot aired on which station at which second*. It is the single most on-plane artefact in existence, it is the highest-starred, and **it carries no grant of any kind**, so it cannot lawfully be reused. Dead ten years. |
+| https://github.com/alexbyrnes/FCC-Political-Ads_The-Code | 15 | **AGPL-3.0** (34,501 B) | 2017-10-26 | Highest-starred *licensed* on-plane tool; OCR pipeline over FCC political-ad PDFs (Tesseract + Ghostscript + PostgreSQL, pinned to Tesseract 3.03). Network copyleft, abandoned 2017. |
+| https://github.com/alexbyrnes/FCC-Political-Ads | 21 | **CC0-1.0** | 2017-10-25 | The *data* companion to the above — and note the licence split: the author put the **code under AGPL-3.0 and the data under CC0**. Same owner, same week, two opposite licence modes, chosen per artefact type. |
+| https://github.com/Data4Democracy/political-ads | 3 | 🔴 **none** | 2017-03-31 | Pipeline for FCC public-file ad spending; explicitly notes a significant share of filings are **image-only PDFs needing OCR**. No licence ⇒ unusable. |
+| https://github.com/ambanum/political-ads-scraper | 11 | **EUPL-1.2** | 2022-04-27 | **Archived.** A French-government-adjacent scraper under the EU Public Licence — the only EUPL artefact this KB has met on any advertising plane. |
+| https://github.com/Wesleyan-Media-Project/google_ads_archive | 3 | ⚠️ `NOASSERTION` | 2025-01-29 | Academic; licence undetermined by badge, not resolved here. |
+| https://github.com/Goseimyr/openTTPA | 0 | **GPL-3.0** | 2026-06-03 | Aimed at the EU political-advertising regulation rather than at airtime, and copyleft. Listed because it is the only 2026-vintage European artefact in the family. |
+
+### 🔴 The licence-mode finding of this plane, and it is the inverse of pass 96's
+
+Pass 96 found the regulated artefact **permissive and unstarred** (WFA's Apache-2.0 meter at 51★). Here the
+pattern breaks in a new way: **the permissive tools exist and are trivially small (7★, 1★, 0★, 0★), the
+one substantial purpose-built engine is UNLICENSED, and the highest-starred licensed artefact is AGPL and
+nine years dead.** ⇒ 📌 **This is not a plane where a studio picks a repo. It is a plane where a studio is
+the first builder.** The honest pitch is greenfield with a permissive substrate underneath it, not
+integration of an existing tool.
+
+### The substrate that makes the gap closable — and it is enormous, permissive and alive
+
+| Layer | Repo | ★ | Licence (read by bytes, invariant asserted) | Pushed |
+|---|---|---|---|---|
+| ASR reference | https://github.com/openai/whisper | **114,517** | **MIT** 1,063 B → `eaf9b7a559ea`/859 | 2026-08-31 |
+| ASR, CPU/edge | https://github.com/ggml-org/whisper.cpp | **56,099** | **MIT** 1,078 B → `eaf9b7a559ea`/859 | 2026-12-10 |
+| ASR, batch throughput | https://github.com/SYSTRAN/faster-whisper | **27,425** | **MIT** 1,064 B → `eaf9b7a559ea`/859 | 2026-11-25 |
+| ASR + word timestamps + diarisation glue | https://github.com/m-bain/whisperX | **26,666** | **BSD-2-Clause** 1,297 B | 2026-11-21 |
+| Speaker diarisation / "who spoke when" | https://github.com/pyannote/pyannote-audio | **10,891** | **MIT** 1,061 B → `eaf9b7a559ea`/859 | 2026-12-03 |
+| Speech toolkit | https://github.com/speechbrain/speechbrain | **11,978** | **Apache-2.0** 11,357 B → `ddacef491153`/8641 | 2026-11-25 |
+| Speaker embedding / verification | https://github.com/wenet-e2e/wespeaker | 1,485 | **Apache-2.0** 11,357 B → `ddacef491153`/8641 | **2026-12-11** |
+| Speaker + language ID | https://github.com/modelscope/3D-Speaker | 3,242 | **Apache-2.0** 11,357 B → `ddacef491153`/8641 | 2025-12-08 |
+| Capture / demux / normalise | https://github.com/FFmpeg/FFmpeg | **69,211** | ⚠️ `NOASSERTION` — **licence is a function of the compile flags**, see this KB's trend 48 | 2026-12-11 |
+
+⇒ 🟢 **Nine substrate repos, 322,000 stars between them, eight of them unambiguously permissive, seven
+pushed inside the last three weeks.** "Who spoke, for how long, on which channel, in which daypart" is
+**solved engineering** — `pyannote-audio` plus `whisperX` plus a clock is the whole of Arcom's arithmetic.
+📌 **THE MISSING THING IS NOT CAPABILITY. IT IS THAT NOBODY HAS POINTED THIS STACK AT A STATUTE.**
+
+### 🪦 What this file does NOT contain, stated so it cannot be mistaken for coverage
+
+- **No agent measures political speaking time against a regulator's definition.** Eight zeros above.
+- **No agent produces a political file, a `pauta`, a `mapa de mídia` or a `franja` schedule.**
+  `franja electoral` → **1 repository on GitHub, total**. `pauta electoral` → **1 unquoted, 0 quoted**.
+- **No agent checks a lowest-unit-charge calculation.** The duty is arithmetic over a rate card and the
+  station's own logs; there is no open implementation, and the abbreviation is unsearchable (`LUC` →
+  **214,823 repositories**, the worst contamination figure this KB has ever recorded — see
+  `repos/foundations.md` `T97-6`).
+- **No agent enforces an electoral silence window.** Searched; nothing.

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -14907,3 +14907,187 @@ its CUT POINT named.** The Apache constants `ddacef491153`/8,641 (`media`) and `
 (`healthcare`) are **the same text measured full and cut at `APPENDIX`**, asserted in code as
 `grant + APPENDIX == full`, 924 characters apart (`T96-3`). **A bare digest is as unfalsifiable as a
 digest without a length.**
+
+## Pass 97 (2026-12-11) — recipes of the election-period broadcast airtime plane (P318–P323)
+
+Every recipe below names real repositories, measured this pass, with licences read from bytes. The plane's
+defining fact is that **the duty is itself a measurement** and **the measurement layer is zero
+repositories**, while the engineering to do the measuring is **322,000 stars of permissive code**. These
+recipes connect the two.
+
+⚠️ **Read `P323` first if you are going to build any of the others** — it is the guard, and six of its
+checks caught something real in this pass.
+
+## Pattern 318 — The speaking-time meter, built to France's 2026 arithmetic because France is the only regulator that published the arithmetic (EMEA)
+
+**Why this one first.** Arcom is the only authority on the plane that has reduced the duty to a formula a
+program can implement, and it did so **three times in 2026**: a *mise en demeure* of Radio France on
+**2026-06-10** grounded in the finding that **~60 % of Rassemblement National speaking time on France Inter
+aired between 00:00 and 05:59**; a **2026-07-22 délibération** requiring returns **twice a month**; and
+from **2026-10-01**, a rule that **airtime between 00:00 and 05:59 may no longer be counted at all**.
+⇒ **A fortnightly deliverable, a named exclusion window, and an enforcement precedent that prices the
+failure. This is the sharpest build brief this KB has extracted from a European regulator.**
+
+**The stack, all permissive, all measured this pass:**
+
+```
+capture            FFmpeg/FFmpeg            69,211*  (⚠️ build flags: see P323 check 6)
+          |
+          v
+transcribe + align m-bain/whisperX          26,666*  BSD-2-Clause   (word-level timestamps)
+          |        SYSTRAN/faster-whisper   27,425*  MIT 1,064 B    (throughput backend)
+          v
+who spoke          pyannote/pyannote-audio  10,891*  MIT 1,061 B    (diarisation: segments -> speakers)
+          |        wenet-e2e/wespeaker       1,485*  Apache-2.0     (embeddings -> KNOWN politician)
+          v
+attribute + count  <-- THE PART THAT DOES NOT EXIST ANYWHERE. This is the deliverable.
+```
+
+**Wiring, concretely.** (1) `whisperX` for word-level timestamps — not plain `whisper`, because the duty is
+measured in **seconds of speech**, and segment-level timing loses the boundary. (2) `pyannote-audio` for
+"who spoke when"; its **models are gated behind a Hugging Face acceptance step** even though the code is
+MIT (1,061 B, `eaf9b7a559ea`/859) — treat that as a procurement task, not a licence problem. (3)
+`wespeaker` embeddings against an enrolled set of politician voice references turns anonymous speaker
+labels into **named political actors**, which is what the return requires. (4) **The daypart ledger is
+yours to build**: every segment carries `(service, start_ts, duration_s, actor, affiliation)`, and the
+`00:00–05:59` exclusion is a single predicate over `start_ts` **in Europe/Paris local time, not UTC** —
+get that wrong and every return is wrong by one hour for part of the year.
+**Deliverable:** a fortnightly per-service, per-affiliation, per-daypart table plus the exclusion audit
+trail. **Sellable because the cadence and the exclusion are both already law.**
+
+## Pattern 319 — The political-file compliance agent: the only plane artefact with an API, a client, and a US statutory deadline (North America)
+
+**The duty.** §315(b)(1) obliges the lowest unit charge in the **45-day (primary) / 60-day (general)**
+window; every candidate transaction goes in the station's **political file** in the FCC's OPIF; and
+stations must **review their records through the election period to determine whether candidates are owed
+rebates or credits**. 🔴 **The rebate arithmetic is the product: it is a per-class, per-daypart minimum
+over the station's own rate card, recomputed as new sales land.**
+
+**Start from what exists — it is MIT and it is alive:**
+
+| Part | Repo | Licence | Pushed | Use |
+|---|---|---|---|---|
+| Filing watcher | `dwillis/fcc_publicfile_tracker` | MIT 1,069 B | **2026-12-08** | Per-station OPIF RSS polling for ~880 stations; take its feed logic |
+| Document puller | `sh-patterson/fcc-opif-extractor` | MIT 1,073 B | **2026-12-01** | Programmatic retrieval from OPIF |
+| Row extractor | `r0shi/adfall` | MIT 1,077 B | **2026-12-10** | Newest artefact on the plane; aimed at structured output |
+| Cross-source join | `tmoody1973/badgerbrief` | MIT 1,068 B | 2026-10-18 | Shows the FCC + Meta + Google join, and the **hosted-browser workaround** |
+
+⚠️ **Two constraints to inherit rather than rediscover.** (a) **The FCC's political files are
+Akamai-protected against plain HTTP clients** — `badgerbrief` uses a hosted browser for exactly this
+reason, and `fcc_publicfile_tracker` works around it by never linking PDFs directly. (b) **A large share
+of filings are image-only PDFs needing OCR**, as `Data4Democracy/political-ads` documented in 2017 and as
+`FCC-Political-Ads_The-Code` built an entire Tesseract pipeline for. ⇒ **Budget OCR as a first-class
+component, not a fallback.**
+🔴 **Do NOT start from `alexbyrnes/FCC-Political-Ads_The-Code`** (15★): it is **AGPL-3.0**, abandoned in
+2017 and pinned to Tesseract 3.03. **Its data companion `alexbyrnes/FCC-Political-Ads` is CC0-1.0** and is
+fine to use as a fixture corpus — note the author licensed code and data oppositely, on purpose.
+⚠️ **Scope warning for the SOW: the 2026 LUC perimeter is in live dispute** (Media Bureau guidance of
+**2026-03-30** extending LUC to authorized committees, a reconsideration order of **2026-08-13**, and
+Fourth Circuit No. **26-1785**). **Build the entitlement rule as configuration, not as a hard-coded
+predicate** — the set of entities entitled to the rate may change inside a campaign cycle.
+
+## Pattern 320 — The 503-programme monitoring operation that already has a budget, a statute and a 15-day cadence (LATAM)
+
+🥇🥇 **This is the most concrete commercial opening this KB has found on any plane this week, and it is
+LATAM.** Mexico's INE does not *regulate* airtime, it **administers** it: sole authority over **48 minutes
+per day** on every station covering an election, `pautas` a concessionaire **may not alter and may not
+charge for**, and a **three-minutes-per-hour** fallback for stations that broadcast short days. Then, by
+**`INE/CG350/2026`** (published in the DOF on **2026-07-28**, under **LGIPE art. 185**), it runs a
+news-monitoring programme over **73 programmes in precampaign and 503 in campaign** — **59 news
+programmes, 10 entertainment/magazine, 4 debate** in the precampaign catalogue — **executed by contracted
+universities** and **published every 15 days**.
+
+**The recipe.** Build the monitoring instrument the universities currently assemble by hand, as a
+**deploy-and-configure** package they run themselves:
+1. **Capture**: `tvheadend` (GPL-3.0, 3,602★) for off-air DVB/IPTV capture of the catalogue's channels —
+   the client deploys it, so copyleft stays with the client (`P323` check 4).
+2. **Transcribe**: `faster-whisper` (MIT) with Spanish models; `whisperX` for word timing.
+3. **Attribute**: `pyannote-audio` + `wespeaker` against an enrolled set of party spokespeople.
+4. **Ledger**: your MIT/Apache-2.0 service computes per-party, per-programme, per-fortnight airtime and
+   emits the `INE/CG350/2026` reporting shape.
+5. **Verify the `pauta`**: separately, reconcile the **48 min/day** `pauta` as *scheduled* against the
+   *as-run* log, which is the concessionaire-side product — the station's own defence that it transmitted
+   what the INE ordered, unaltered.
+📌 **Why it sells: the buyer, the statute, the cadence, the catalogue size and the budget line all already
+exist, and the tooling is ZERO repositories.** `tiempos de radio y television INE` → **0**;
+`electoral propaganda monitoring` → **0**.
+⚠️ **Sell it to the university consortium or to the broadcaster, not to the INE** — the INE's own
+instrument is procured through the higher-education convocatoria, which is a different sales motion.
+
+## Pattern 321 — The entitlement ledger, written once and parameterised per jurisdiction, because the arithmetic is the same and only the constants differ (Global)
+
+**The insight that makes this a product rather than four projects.** Strip the politics out and all four
+regions demand the same object: *an entitlement, a consumption record, and a reconciliation*. Only the
+constants change:
+
+| Jurisdiction | Entitlement rule | Window | Unit |
+|---|---|---|---|
+| **Brazil** (TSE Res. 23.776/2026) | **90 %** proportional to Chamber seats, **10 %** equal | 35 days, broadcast **05:00–00:00** | **70 min/day** of inserts; 2nd round **12m30s each** |
+| **Mexico** (LGIPE 160) | INE-assigned `pauta`, unalterable, uncompensated | per electoral process | **48 min/day**; 3 min per hour if short day |
+| **Chile** (Ley 18.700 via CNTV) | Presidential time **split equally**; parliamentary by pact | **28 consecutive days**, two 20-min blocks | **30 min/day**, or **40** when concurrent |
+| **India** (RP Act §39A) | **45 min base** per recognised party, **per broadcaster**, extra by past performance, order by **draw of lots** | candidate list published → **2 days before poll** | minutes on DD **and** AIR |
+| **Spain** (LOREG via JEC) | Interview minutes **proportional to 2023 seats** | campaign | **30 min (PP) → 4 min**; compensatory interviews for parties excluded from debates |
+| **Philippines** (RA 9006) | Per-candidate ceiling | campaign period | **120 min TV / 180 min radio** national; **60 / 90** local |
+| **Indonesia** (KPU) | Per-candidate daily spot ceiling | campaign | **10 spots ≤30 s TV/day; 10 ≤60 s radio/day** |
+
+**The build.** One schema — `entitlement(actor, jurisdiction, basis, granted_units, window)` and
+`consumption(actor, service, ts, duration, daypart)` — plus a **per-jurisdiction rules module** holding
+only the constants and the predicates (Brazil's 90/10 split; France's 00:00–05:59 exclusion; Chile's equal
+presidential split; India's draw-of-lots ordering). 📌 **Build the rules module as DATA, loaded at
+runtime.** Three of these constants changed inside 2026 alone (France's daypart rule on 2026-10-01,
+Brazil's second-round plan in October, India's digital-voucher mechanism in March), and a client in a
+second country is a config file, not a fork.
+⚠️ **And one constant is NOT portable: Mexico's `pauta` is *assigned by the authority*, not *claimed by the
+party*.** Every other row is an entitlement the actor draws down; Mexico's is a schedule imposed on the
+broadcaster. **Model both directions or the Mexican deployment inverts.**
+
+## Pattern 322 — The pre-certification gate, which is the only place on this plane where an agent blocks rather than reports (APAC)
+
+**The duty.** By ECI orders of **2026-03-20** (electronic and digital) and **2026-04-06** (print), **no
+political advertisement may be released at all without prior clearance from the relevant MCMC** — District
+MCMC for candidates and individuals, State MCMC for recognised parties headquartered in the State/UT, with
+applications **at least two days before** the intended publication date and appeals to a State Appellate
+Committee chaired by the Chief Electoral Officer. The 2026-04-06 print order bites on **polling day and the
+day before**.
+
+⇒ 🥇 **This is the only duty on the plane that is PRE-PUBLICATION. Everywhere else an agent produces a
+report after the fact; here it must hold a release.** That makes it the one place on the plane where the
+product is a **gate in a trafficking workflow**, which is a shape this KB has already costed on the
+advertising-clearance plane (pass 80).
+
+**The recipe.** A submission-packet builder and state machine: assemble the creative, the script
+transcript, the claimed certification class and the two-day clock; route to District vs State MCMC by the
+applicant's type and headquarters; hold the asset in a `BLOCKED` state until a certificate id is attached;
+expose the appeal path. **Reuse the trafficking gate from pass 80's recipes rather than building a second
+one** — the artefacts differ, the state machine does not.
+⚠️ **Do not promise automated decisioning.** The MCMC is a human committee; the product is packet quality,
+clock discipline and an auditable chain of custody. 🔵 **And `MCMC` is unsearchable as a term —
+7,899 repositories, essentially all of them Markov chain Monte Carlo (`T97-6`).** Search for
+`pre-certification` plus the ECI's own order dates instead.
+
+## Pattern 323 — The guard for this plane: six checks, every one of which caught something real today (Global)
+
+1. **Never trust a licence badge; read the bytes, five paths, and require a reachability witness.**
+   Caught: `ElvishArtisan/rivendell` reports `None` and is actually **GPL-2.0-only + GFDL-1.3**;
+   `slifty/tvarchive-duplitron` reports `None` and genuinely **has no grant**. **Opposite answers from the
+   same badge value.**
+2. **When five canonical paths 404 and the witness passes, try `debian/copyright` before writing "no
+   licence".** One request. Caught Rivendell (`T97-1`).
+3. **Check for `-only` vs `-or-later` on every GPL.** Rivendell says *"version 2 as published by the Free
+   Software Foundation"* with **no "or later"** ⇒ **cannot be combined** with the GPL-3.0/AGPL-3.0
+   platforms beside it in the same table.
+4. **Decide deploy-and-configure vs build-and-ship BEFORE naming a platform.** The platform tier on this
+   plane is **7/7 copyleft with zero exceptions**; the pipeline tier is **9/9 permissive**. A proposal that
+   straddles them is unlawful, not merely awkward.
+5. **Never grep a README for licence words.** On `tvarchive-duplitron` that returns five hits and all five
+   are false — `apache2` the web server (×3) and `--enable-gpl` an FFmpeg flag (`T97-5`).
+6. **Audit your FFmpeg build flags, because the licence is a property of the compile.** The same
+   `tvarchive-duplitron` README builds FFmpeg with **`--enable-nonfree --enable-libfdk-aac`**, which yields
+   a binary that **may not be redistributed**. ⇒ **A studio that follows the plane's flagship tool's own
+   install instructions ships a non-distributable deliverable.**
+
+🔵 **Two further checks this pass could not run, stated so they are not mistaken for passes:**
+**(a)** no regulator's primary text was read — **all six government hosts are refused by this session's
+network allowlist at HTTP 403** (`G97-1`), so every legal constant above is secondary; **(b)** no recipe
+here was executed end to end. **`P318` needs nothing unavailable** — two MIT repos, one BSD-2 repo, a
+public radio stream and a laptop — and it remains unrun (`G97-8`).

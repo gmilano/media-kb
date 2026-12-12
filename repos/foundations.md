@@ -10095,3 +10095,63 @@ redistribute.** ⚠️ **And the `media` rule the inherited brief insisted on �
 the half the client KEEPS" — bites twice here: `c2pa-org/public-testfiles` is **CC-BY-SA-4.0**, so a
 derived conformance corpus you hand a client is ShareAlike; and Directus's **Competing Use**
 prohibition constrains what you may productise, not merely what you may copy.
+
+## Pass 100 (2026-12-12) — foundations for the right-of-reply & rectification plane: **there is no foundational repo FOR this duty, so the foundation is the five-stage pipeline you assemble around it — and the most-starred tool for stage one is DEAD with its code deleted**
+
+**The honest shape first.** `"right of reply"` returns **6** repositories in all of GitHub and **one**
+is on-plane. There is no framework, no reference implementation, no schema and no test corpus for
+this duty anywhere. ⇒ **This section therefore lists what the plane must be BUILT FROM, each row
+verified in this environment today, rather than inventing on-plane foundations that do not exist.**
+
+### The five stages, and the real repo for each
+
+| stage | why the duty needs it | repo | ★ | licence | default branch |
+|---|---|---|---|---|---|
+| **1. Detect** | You cannot answer an article you never saw. Also catches **silent edits** — an article changed without a correction is the breach. | [`dgtlmoon/changedetection.io`](https://github.com/dgtlmoon/changedetection.io) | 36,361 | **Apache-2.0** | `master` |
+| **2. Extract** | The claim, the byline, the publication timestamp — the clock starts at publication. | [`adbar/trafilatura`](https://github.com/adbar/trafilatura) | 7,330 | **Apache-2.0** | `master` |
+| **2b. Extract (alt)** | Article body extraction, battle-tested. | [`mozilla/readability`](https://github.com/mozilla/readability) | 11,579 | **Apache-2.0** | `main` |
+| **3. Preserve** | 🥇 **The evidentiary core.** The subject must prove *what was published*. If the publisher edits first, an unarchived claim is unprovable. | [`bellingcat/auto-archiver`](https://github.com/bellingcat/auto-archiver) | 1,166 | **MIT** | `main` |
+| **4. Draft + gate** | Compose the reply; **never auto-send**. | [`tariqtkhawaja/rightofreply`](https://github.com/tariqtkhawaja/rightofreply) | **0** | **MIT** | `main` |
+| **5. Hold the clock** | A statutory deadline is a durable state machine, not a cron job. | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | 46,235 | **MIT** | `main` |
+| **5b. Orchestrate** | Scheduled, retryable, auditable stage transitions. | [`apache/airflow`](https://github.com/apache/airflow) | 47,909 | **Apache-2.0** | `main` |
+| **6. Publish** | The correction must land **in a fixed position with comparable prominence** — only the CMS can do that. | [`TryGhost/Ghost`](https://github.com/TryGhost/Ghost) | 56,025 | **MIT** | `main` |
+
+**8 rows, 8/8 live, 8/8 permissive (MIT or Apache-2.0).** 🔴 **Every stage of this plane has a
+permissive foundation. The plane is empty anyway.** That is the whole argument of `Trend 346`.
+
+### 🔴🔴 The trap: the most-starred tool for stage one is a corpse, and a trending source recommended it
+
+**[`NanmiCoder/MediaCrawler`](https://github.com/NanmiCoder/MediaCrawler) — 72,025★**, surfaced by a
+trend roundup during this pass's own searches. Measured today:
+
+- `git ls-remote` ⇒ **ALIVE** (the repo object exists)
+- **`default_branch` = `deprecated`** — not `main`, not `master`, the literal word
+- description: *"该项目已永久停止维护，所有历史代码已彻底删除"* — **permanently discontinued, all
+  historical code completely deleted**
+
+⇒ 🥇 **A 72,025★ repository with its code deleted passes every cheap liveness check this fleet
+runs — `ls-remote` ALIVE, a huge star count, a recent `pushed_at` (2026-12-08), an indexed row.**
+📌 **New control, costs nothing because the payload is already fetched: READ `default_branch`. A
+default branch named `deprecated`, `archive`, `eol` or `attic` is a death certificate.** ⚠️ **And
+`stargazers_count` is a HISTORICAL popularity measure, not a liveness signal — 72k stars describe a
+repo that no longer contains code.**
+
+### ⚠️ Default branch is not `main` on 3 of 8 rows
+
+`changedetection.io`, `trafilatura` → **`master`**; `superdesk/superdesk` → **`develop`**. This is the
+fourth consecutive pass across two industries confirming it: **any clone, raw fetch or licence probe
+that hardcodes `main` silently fails on roughly a third of real repositories.** `healthcare`
+`Titular 4` measured the same thing and it keeps reproducing. **Take `default_branch` from the
+`search/repositories` payload you already have — it is free.**
+
+### 🔴 What this plane does NOT have, stated explicitly so the gap is not mistaken for coverage
+
+- **No schema.** No JSON-LD type, no IPTC field, no XML element anywhere expresses "this is a reply to
+  that article". `schema.org` has `ClaimReview` for fact-checks and `CorrectionComment` for
+  corrections, but **nothing for a subject's reply**, and I found **zero** repositories emitting any
+  of it on-plane.
+- **No test corpus.** Nothing comparable to `c2pa-org/public-testfiles` (pass 99).
+- **No regulator reference implementation** — not from the Commission, not from Korea's PAC, not from
+  Spain's government, not from Brazil or Mexico. **Checked by query; none found.**
+- **No CMS module.** Ghost, WordPress core, Drupal core and Wagtail have **no** corrections/erratum
+  workflow. Drupal's Content Moderation is pre-publication editorial review — a different thing.

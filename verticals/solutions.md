@@ -5140,3 +5140,68 @@ every one of the seven is missing the identical feature.** The duty layer you bu
 you keep selling it. **That is `nuxeo` (Apache-2.0) for a product, `superdesk` (AGPL, at arm's
 length) for a newsroom engagement, and `Ghost` (MIT) for a publisher front end.** ⚠️ **Not
 `directus`, if the deliverable is anything you intend to productise.**
+
+## Pass 100 (2026-12-12) — platforms for the right-of-reply & rectification plane: **no CMS on Earth ships a corrections workflow, and Spain's pending bill is about to make that a product gap with a legal deadline attached**
+
+### The measured platform gap
+
+| platform | ★ | licence | default branch | corrections / right-of-reply workflow? |
+|---|---|---|---|---|
+| [`TryGhost/Ghost`](https://github.com/TryGhost/Ghost) | 56,025 | **MIT** | `main` | 🔴 **None.** Best licence on this list; fewest extension points. |
+| [`WordPress/WordPress`](https://github.com/WordPress/WordPress) | — | GPL-2.0 | `master` | 🔴 **None in core.** Would have to come from a plugin; **none found by query.** |
+| [`wagtail/wagtail`](https://github.com/wagtail/wagtail) | 20,734 | **BSD-3-Clause** | `main` | 🔴 **None.** Permissive and Django-native ⇒ **the cheapest place to BUILD one.** |
+| [`superdesk/superdesk`](https://github.com/superdesk/superdesk) | 761 | **AGPL-3.0** | **`develop`** | 🔴 None. End-to-end newsroom production; ⚠️ **AGPL — arm's length only.** |
+| [`strapi/strapi`](https://github.com/strapi/strapi) | 73,624 | **NOASSERTION** | **`develop`** | 🔴 None. ⚠️ Licence not a plain OSI grant — re-read before productising. |
+| [`directus/directus`](https://github.com/directus/directus) | 39,006 | **NOASSERTION** | `main` | 🔴 None. ⚠️ Pass 99 recorded its **Competing Use** prohibition. |
+| [`plone/Plone`](https://github.com/plone/Plone) | 277 | NOASSERTION | **`master`** | 🔴 None. |
+| [`mediacms-io/mediacms`](https://github.com/mediacms-io/mediacms) | 5,208 | AGPL-3.0 | `main` | 🔴 None. Video/media, relevant for AVMSD Art. 28's **broadcast** scope. |
+
+**8 rows, 8/8 live. The corrections column is zero across every one of them.** ⇒ 📌 **This is the
+clearest unoccupied product niche this KB has found in 100 passes: a duty binding in the EU since
+1989, with a dedicated federal statute in two LATAM countries and a standing tribunal in Korea, and
+not one of the eight major open publishing platforms implements it.**
+
+### 🥇🥇🥇 Why that gap acquires a price in 2026: Spain wrote the first machine-implementable spec on this plane
+
+⚠️ **All of the following is SECONDARY** (government press release, legal press, law-firm notes).
+**No BOE, BOCG or Congreso page was read in primary** (`G100-1`).
+
+Spain's **Proyecto de Ley Orgánica Reguladora del Derecho de Rectificación** — approved by the
+Consejo de Ministros **2026-01-13**, published in the **BOCG 2026-01-30**, amendment window to
+**2026-02-18**, replacing **LO 2/1984** — is the first instrument anywhere on this plane that
+specifies something a developer can build:
+
+1. **A free, visible intake channel** that digital media must provide to receive requests. ⇒ *an
+   endpoint and a form.*
+2. 🥇 **A bidirectional link pair:** publish the rectification **at a new URL with prominence
+   ("relevancia semejante") comparable to the original**, AND place **next to the original item a
+   clarifying notice linking to the rectifying text.** ⇒ *a persistent two-way reference between two
+   content objects — exactly what a CMS data model either has or does not.*
+3. **Clocks:** request window **7 → 10 days** for traditional media, **20 days** for digital media
+   and **influencer accounts**.
+4. **Scope extension:** influencers are brought in, and **AI-generated images are addressed** — which
+   wires this plane directly into pass 99's labelling plane.
+
+⇒ 🥇🥇 **Point 2 is the artefact `Trend 148` says is missing everywhere else. It is not a
+machine-readable manifest like C2PA, but it is a CONCRETE, TESTABLE CONTENT-MODEL REQUIREMENT, and no
+CMS on the list above satisfies it today.** 📌 **This is a PROSPECTIVE TEST the next `media` pass can
+score: if Spain's bill passes with a commencement date, `Trend 148` predicts open-source supply
+should appear on this plane for the first time. If the tier stays at one repo after commencement, the
+law needs the stronger form — "machine-readable" rather than merely "specified".** ⚠️ **Status as of
+this pass: a PROYECTO, not law. I could not confirm its December 2026 parliamentary state. Do not
+sell it as in force.**
+
+⚠️ **Source conflict, declared (`G100-2`):** one secondary source reports the request window as
+**7 days** and a December **17th** approval; the Spanish-language sources consistently report
+**10 days / 20 days digital** and a **2026-01-13** approval. **I use the latter and flag the
+conflict rather than averaging it.**
+
+### What to actually deploy
+
+**`wagtail` (BSD-3-Clause) is the recommendation**, and it is a licence-driven call: it is the only
+permissive, Django-native platform on the list, so the bidirectional-link content model and the
+intake endpoint can be built as first-class page types and **shipped to the client as their own
+code**. **`Ghost` (MIT)** is the better licence but the worse extension surface. **`superdesk`
+(AGPL-3.0, branch `develop`)** is the right newsroom engine and must stay at arm's length.
+⚠️ **Not `strapi` or `directus` for anything you intend to productise** — both are `NOASSERTION` and
+Directus carries a Competing Use prohibition (pass 99).

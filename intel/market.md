@@ -3285,6 +3285,59 @@ sellable urgency.
 superseded 2026-01-01 date**, which is itself a warning about this plane's source quality. No
 federal instrument was located; the absence is measured, not inferred.
 
+#### Pass 100 (2026-12-12) — the right-of-reply & rectification plane in North America: **the only region on Earth where this duty is CONSTITUTIONALLY FORBIDDEN — a unanimous Supreme Court struck it down in 1974 and the holding still governs, so the sellable artefact is the one the concurrence deliberately left standing**
+
+**What the duty is — and why it cannot exist here.** ⚠️ **SECONDARY sources only** (`G100-1`).
+**`Miami Herald Publishing Co. v. Tornillo`, 418 U.S. 241 (1974)** struck down Florida's
+right-of-reply statute as a violation of the First Amendment, **unanimously**. Florida's law let a
+candidate criticised by a newspaper demand free space for a verbatim reply. The Court held the law
+*"unduly intrudes into the discretion of newspaper editors in determining content"*, and — the line
+that ends the plane in this region — **"press responsibility is not mandated by the Constitution
+and … cannot be legislated."**
+
+⇒ 🔴 **There is no enforceable right of reply against the press anywhere in the United States, and
+none is coming. This is not a legislative gap that a deadline will close; it is a constitutional
+prohibition.** 📌 **Do not scope a US engagement as right-of-reply compliance. There is no duty to
+comply with.**
+
+**Why this region is structurally different — and where the money actually is.** The Tornillo
+concurrence **expressly reserved** the question of **retraction statutes**, stating it implied no
+view on their constitutionality. That reservation is the entire North American opportunity:
+
+- **Retraction / correction-demand statutes are a different legal animal** and were not disturbed.
+  They typically operate as a **condition or mitigation in defamation** — a claimant must demand a
+  correction, and a timely correction limits damages. The duty is therefore **contractual and
+  economic rather than regulatory**: the publisher corrects to cap exposure, not because a regulator
+  orders it.
+- **Broadcast was historically treated differently** from print, but the FCC's personal-attack and
+  political-editorial rules are **no longer operative**, so there is no broadcast remnant to build
+  against either. ⚠️ **I did not verify the FCC repeal in primary — treat it as secondary
+  (`G100-5`).**
+
+⇒ 🥇 **The inversion worth selling: in EMEA, LATAM and APAC the buyer of this capability is the
+publisher's COMPLIANCE function. In North America the buyer is LITIGATION RISK MANAGEMENT, and the
+deliverable is evidence — who demanded what, when, and what we published in response, provable
+later.** That is `bellingcat/auto-archiver` plus an immutable log, not an intake portal.
+
+**Opportunities by region — North America.**
+
+1. 🥇 **Retraction-demand evidence pipeline (the only honest pitch here).** Detect the article,
+   preserve exactly what was published before the publisher can silently edit it, log the demand and
+   the response with timestamps. **`dgtlmoon/changedetection.io` (Apache-2.0, 36,361★) +
+   `bellingcat/auto-archiver` (MIT, 1,166★)**, both permissive, both live. Sold to counsel as damages
+   mitigation, not to compliance as a regulatory build.
+2. 🥇 **Silent-edit detection as a standalone product.** A US publisher has no duty to carry a reply
+   but has a strong interest in knowing when its own archive changed without a correction notice.
+   **This is the one capability on this plane that sells into the US with no regulatory hook at all.**
+3. ⚠️ **The multinational trap, and it is the most expensive error available in this region.** A US
+   media group with EU broadcast reach or Spanish-language digital properties is **inside AVMSD
+   Art. 28 and inside Spain's pending rectification bill** regardless of Tornillo. **A US-headquartered
+   build that assumes the First Amendment position is global will fail an EMEA engagement outright.**
+4. 🔴 **Do NOT pitch:** a right-of-reply intake portal, statutory deadline tracking, or
+   regulator-facing reporting. **None of those duties exist in this region.**
+
+**A US client's exposure on this plane is entirely extraterritorial, and that is the finding.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7012,6 +7065,73 @@ law-firm notes plus Commission *summaries*, with **no primary reading of the gui
 Code itself** (`G99-1`). The **2026-12-02** expiry is the most actionable claim in this pass and it
 is the one most in need of primary verification before it goes in front of a client.
 
+#### Pass 100 (2026-12-12) — the right-of-reply & rectification plane in EMEA: **the duty has been EU-wide law since 1989 and the Directive EXPRESSLY DELEGATES THE MECHANISM — 37 years, 27 transpositions, zero specification, one repository. This is the cleanest proof of healthcare's Trend 148 anywhere in this KB, and Spain is about to run the experiment forward**
+
+**What the duty is.** ⚠️ **SECONDARY sources only** (`G100-1`). **AVMSD Art. 28** (Directive
+2010/13/EU as amended, carried forward from **Directive 89/552/EEC**, 1989):
+
+- **Who holds it:** *any natural or legal person, regardless of nationality*, whose legitimate
+  interests — **in particular reputation and good name** — are damaged by **an assertion of incorrect
+  facts in a television programme**.
+- **Who owes it:** **all broadcasters under the jurisdiction of a Member State.**
+- **Cross-border:** a sufficient time span must be allowed and the right must be exercisable by
+  persons **resident or established in other Member States**.
+- **Anti-frustration:** exercise must not be hindered by **unreasonable terms or conditions**.
+- **Review:** disputes must be **subject to judicial review**.
+- 🥇🥇🥇 **The clause that explains the entire plane:** *"Member States shall adopt the measures
+  needed to establish the right of reply or the equivalent remedies and **shall determine the
+  procedure to be followed for the exercise thereof.**"*
+
+⇒ 🥇🥇🥇 **The EU mandated the DUTY and expressly delegated the MECHANISM to 27 national
+legislatures. The result after 37 years is one open-source repository on Earth.** 📌 **Contrast pass
+99 in this same region: AI Act Art. 50 specified a machine-readable mark, gave a date, and the
+permissive tier populated within months. Same region, same industry, same measuring session — the
+only variable is whether the artefact was specified.** ⚠️ **This falsified my own sealed prediction
+`100-P6`, which assumed "no spec" implied "no instrument". The instrument is what proves the law.**
+
+**Why this region is structurally different.** EMEA is the only region where the duty is
+**simultaneously maximally broad and maximally unspecified** — and where a member state is now
+**writing the specification the Directive declined to write.**
+
+🥇 **Spain, and it is the most actionable thing on this plane.** The **Proyecto de Ley Orgánica
+Reguladora del Derecho de Rectificación**: Consejo de Ministros **2026-01-13**, BOCG **2026-01-30**,
+amendments to **2026-02-18**, replacing **LO 2/1984**. It specifies, for the first time anywhere:
+
+- **a free, visible intake channel** digital media must provide;
+- 🥇 **a bidirectional link pair** — the rectification at a **new URL with comparable prominence
+  ("relevancia semejante")**, plus **a clarifying notice beside the original linking to it**;
+- **clocks: 7 → 10 days** (traditional media), **20 days** (digital media and **influencer**
+  accounts);
+- **scope: influencers, and AI-generated images** — wiring this plane into pass 99's.
+
+⚠️ **It is a PROYECTO, not law; I could not confirm its December 2026 state (`G100-3`). And sources
+conflict on the window (7 vs 10 days) and the approval date (Dec 17 vs 2026-01-13) — I use the
+Spanish-language reporting and flag the conflict (`G100-2`).**
+
+**Germany** (`Gegendarstellung`, state press laws) and **France** (`droit de réponse`) hold the
+duty nationally. **Measured: `Gegendarstellung` = 2 repositories, and ONE of those is a UX repo using
+the word in its ordinary German sense; `"droit de réponse"` = 1, a single campaign's contribution
+channel. Neither is tooling.**
+
+**Opportunities by region — EMEA.**
+
+1. 🥇🥇 **The Spain build, and it is a CONTENT-MODEL engagement, not a compliance one.** The
+   bidirectional link pair is a data-model requirement: two content objects with a persistent
+   two-way reference and a prominence rule. **No open CMS implements it** (`verticals/solutions.md`).
+   **`wagtail` (BSD-3-Clause, 20,734★) is the recommended base** — permissive, Django-native, so the
+   page types ship to the client as their own code.
+2. 🥇 **The Art. 28 broadcast gap, sellable TODAY and in force for 37 years.** Any client holding a
+   member-state broadcast licence already owes this and almost certainly discharges it by email and
+   a spreadsheet. **The pitch is not new compliance — it is replacing an undocumented manual process
+   with an auditable one**, with judicial review as the stated risk.
+3. **Cross-border intake is a named statutory requirement**, not a nice-to-have: Art. 28 obliges
+   access for residents of other member states ⇒ **multilingual intake and a documented time span.**
+4. 🔴 **Do not sell a single EU-wide product.** The Directive delegates procedure, so there are 27
+   procedures. **Build the intake, clock and publication engine once; configure the procedure per
+   state.** That is the only shape that survives the delegation clause.
+5. ⚠️ **MEA is a declared blank** (`G100-8`): no instrument, no tooling, no platform measured. **Not
+   coverage — an acknowledged gap**, carried over from pass 99's `G99-9`.
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -10661,6 +10781,72 @@ of **`GB 45438-2025`** itself (`G99-8`) — and that standard is the actual buil
 **obtain the text before committing to a payload format.** Korea's article number is cited as **31**
 by most sources and **36** by one (`G99-4`). The China enforcement examples are
 **not independently confirmed**.
+
+#### Pass 100 (2026-12-12) — the right-of-reply & rectification plane in APAC: **the only region on Earth with a STANDING TRIBUNAL for this duty, published remedy statistics going back to 1981 — and a regulator that is now MISSING ITS OWN STATUTORY DEADLINE BY 86%, which is the most sellable number this plane has produced in any region**
+
+**What the duty is.** ⚠️ **SECONDARY sources only** (`G100-1`); **no PAC page, National Assembly
+record or ACMA document was read in primary.**
+
+**Korea is the whole of this region's story, and it is institutionally unique.** Under the **Press
+Arbitration Act**, the **Press Arbitration Commission (PAC)** adjudicates claims for **정정보도
+(correction)** and **반론보도 (reply)**. No other jurisdiction measured in this pass has a dedicated
+standing body for this duty — in EMEA it goes to court, in LATAM to court, in North America it does
+not exist.
+
+**And because there is a tribunal, there are numbers — the only published performance data on this
+plane anywhere on Earth:**
+
+| measure | value |
+|---|---|
+| Conciliation cases handled (2023) | **4,085** |
+| Damage remedy rate (2023) | **74.1%** |
+| Average remedy rate since founding | **74.6%** |
+| Remedy rate in 1981 | **39.0%** |
+| 🔴 **Statutory period for a media dispute** | **14 days** |
+| 🔴 **Actual average, 2025** | **26.1 days** |
+| Actual average, 2022 | 14.8 days |
+
+⇒ 🥇🥇🥇 **The adjudicating body's own data shows it taking 26.1 days against a statutory 14 — an
+86% overrun, and a near-doubling from 14.8 days in three years.** 📌 **This is a documented SLA
+breach by the regulator itself, published in its own statistics. It is the single most concrete
+commercial hook on this plane in any region, because it converts a compliance topic into a
+throughput problem with a number attached.**
+
+**Legislative movement, November 2026.** A National Assembly subcommittee **passed four
+media-related bills on 2026-11-26**, including amendments to the **Press Arbitration Act** that would
+**consolidate the current correction-seeking deadlines into a single one-year period from the date of
+publication.** ⚠️ **Subcommittee passage is not enactment; I could not confirm final status
+(`G100-6`).**
+
+⇒ 📌 **Note what that amendment does to the clock spread: a single one-year window would move Korea
+from the middle of the distribution to the far end — 365 days against Mexico's 5 business days, a
+73× spread across in-force and pending instruments on the same duty.**
+
+**Why this region is structurally different.** APAC has **no region-wide instrument** — no AVMSD
+equivalent, no ACHR equivalent. What it has instead is **the deepest single-country institutional
+build-out and a 45-year statistical record.** ⚠️ **The rest of the region is thin on this specific
+duty: Australia's ACMA published an *AI in media* report in **2026-04** whose policy content I could
+not read (table of contents only, `G100-7`), and I found no dedicated right-of-reply instrument for
+Japan, India or the ASEAN states. Stated as a gap, not as absence.**
+
+**Opportunities by region — APAC.**
+
+1. 🥇🥇 **The Korea throughput engagement, and it is the cleanest pitch in this file.** The tribunal
+   is 86% over its statutory clock and worsening. **Sell case-triage and evidence-packaging that
+   shortens the publisher's side of the cycle** — classification of incoming claims, automatic
+   retrieval of the complained-of item and its publication timestamp, and a pre-assembled response
+   pack. **`tariqtkhawaja/rightofreply` (MIT) is the only on-plane starting point; the drafting stage
+   is exactly what it implements.**
+2. 🥇 **The one-year window is an archive-retrieval requirement, not a workflow one.** If the pending
+   amendment passes, a claim may arrive **up to 365 days after publication** ⇒ **the publisher must
+   be able to reproduce what was published a year ago, byte-exact.** That is a preservation build
+   (`bellingcat/auto-archiver`, MIT), and almost nobody has it.
+3. ⚠️ **Korean-language intake is not optional and the vocabulary does not transliterate.** The
+   statutory terms are **정정보도** and **반론보도**; an English-token census misses this region
+   entirely. **Measured: zero of the repositories found in this pass handle Korean.**
+4. 🔴 **Do not generalise Korea to APAC.** There is no regional instrument. **An APAC engagement is a
+   Korea engagement plus declared gaps**, and saying so is more valuable to a studio than implying
+   coverage.
 
 ### LATAM
 
@@ -14427,6 +14613,67 @@ AI regime** is the safest regional characterisation available. Mexico: an expert
 announced **September 2026** and **several bills are before Congress with none advanced** — recorded
 as movement, not duty. **No instrument was located for Chile, Colombia, Peru or Argentina on this
 plane**, and that is a measured blank rather than coverage.
+
+#### Pass 100 (2026-12-12) — the right-of-reply & rectification plane in LATAM: **the region LEADS THE WORLD on this duty — a binding human-rights treaty plus dedicated federal statutes in Brazil and Mexico — and has ZERO repositories in its own legal language. `"derecho de réplica"` = 0. `"direito de resposta"` = 0. This is the widest law-to-code gap measured in 100 passes**
+
+**What the duty is.** ⚠️ **SECONDARY sources only** (`G100-1`); **no Planalto, DOF, Cámara de
+Diputados or Senado page was read in primary.**
+
+LATAM is the **only region where this duty is treaty-backed**: the **American Convention on Human
+Rights, Art. 14** requires states party to provide **a right of reply or a right of correction**.
+On top of that, two countries have **dedicated federal statutes** — not a clause inside a press law,
+an entire statute for this one right:
+
+- 🥇 **Brazil — `Lei 13.188/2015` (direito de resposta).** Art. 3: a **60-day** window from each
+  publication, transmission or broadcast. Art. 5: if the outlet does not publish within **7 days** of
+  receiving the request, the offended party may go to court. ⚠️ **Doctrinal dispute, declared:
+  sources disagree whether the 60 days is *decadencial* or *prescricional*.**
+- 🥇 **Mexico — `Ley Reglamentaria del Artículo 6º, párrafo primero, de la CPEUM, en materia del
+  Derecho de Réplica`** (DOF **2015-11-04**; a consolidated text records a last reform at **DOF
+  2025-11-14**). The obligated party has **3 business days** to rule on admissibility. ⚠️ **The
+  requester's window is source-conflicted: the DOF 2015 text gives 5 business days, other versions
+  give 15 (`G100-2`). I publish both and resolve neither.**
+
+**Why this region is structurally different — the measurement that defines the pass.**
+
+| query (quoted) | repositories in all of GitHub |
+|---|---|
+| `"derecho de réplica"` | 🔴 **0** |
+| `"derecho de replica"` (unaccented) | 🔴 **0** |
+| `"direito de resposta"` | 🔴 **0** |
+| bare token `replica` | **80,866** |
+
+⇒ 🥇🥇🥇 **The strongest legal regime on Earth for this duty has produced exactly zero code in
+Portuguese or Spanish.** 📌 **And the bottom row is why nobody will stumble into this plane: the
+Spanish legal term for the right is, unaccented, the English word for a DATABASE COPY. Two words and
+an accent separate 0 from 80,866 — a five-order-of-magnitude contamination gap** (`Trend 351`).
+
+⇒ 🥇 **This also inverts `healthcare`'s LATAM finding exactly. In `healthcare`, Brazil DELIVERED THE
+ARTEFACT WITHOUT THE LAW (Meu SUS Digital running ahead of PL 5875/2013). Here Brazil has THE LAW
+AND NO ARTEFACT — an eleven-year-old federal statute with a 7-day publication clock and not one line
+of open code.** 📌 **Same country, opposite failure, two consecutive passes in two industries. The
+pattern is not "LATAM ships without law" — it is that law and code are uncoupled in both directions,
+which is the real content of `Trend 148`.**
+
+**Opportunities by region — LATAM.**
+
+1. 🥇🥇 **The 7-day clock is the product, and it is in force today.** Brazil's Art. 5 gives a
+   publisher **seven days** to publish the response or face court. **A Brazilian media group's entire
+   exposure turns on a seven-day SLA that is, as far as this census can tell, managed by hand
+   everywhere.** Build the intake + clock + publication engine; the clock is a durable state machine
+   (`langchain-ai/langgraph`, MIT).
+2. 🥇 **Mexico's 3-business-day admissibility ruling is a CLASSIFICATION problem, which is the one
+   stage AI genuinely owns here.** The obligated party must decide *procedencia* in three business
+   days. **That is a triage classifier over the request plus the complained-of item — exactly the
+   classifier stage of `tariqtkhawaja/rightofreply` (MIT).**
+3. 🥇 **Spanish- and Portuguese-language intake is a greenfield, measured at zero.** Not thin —
+   **zero**. Any competent build is the first.
+4. ⚠️ **Do not reuse an EMEA build unchanged.** Spain's pending bill and Brazil's statute demand
+   different artefacts: Spain specifies a **bidirectional link pair and comparable prominence**;
+   Brazil specifies a **clock and a judicial consequence** and leaves placement to case law. **Same
+   language, different deliverable.**
+5. ⚠️ **Treaty backing is not a spec.** ACHR Art. 14 binds states, not CMSes. **It raises the
+   probability a duty exists in a given country; it tells you nothing about the artefact.**
 
 ## Globant positioning
 
@@ -21082,3 +21329,80 @@ build specification for the implicit label · **`G99-10`** read beyond the top 3
 with no regulator in primary — do not re-probe them blindly; budget one primary fetch and spend it on
 the 2026-12-02 expiry, which is the most actionable claim here** · **`G99-9`** 🔴 **MEA: no platform,
 no tooling, no regulation measured — a declared blank, not coverage.**
+
+## Market size — pass 100 addendum (2026-12-12): **this plane has no market estimate, I did not look for one, and the refusal is the finding — what it has instead is a REGULATOR'S OWN PERFORMANCE DATA, which is the best number type this KB has ever had on a plane**
+
+Consistent with passes 97–99: **no vendor sizing was sought.** There is no "right-of-reply
+compliance market" to size, and a fabricated range would be the least defensible line in this file.
+What this plane has instead is better, because it is published by the body that enforces the duty:
+
+| number | value | why it is enforceable rather than indicative |
+|---|---|---|
+| 🥇 **Korea PAC statutory period** | **14 days** | Statute. |
+| 🥇🥇 **Korea PAC actual average, 2025** | **26.1 days** | **An 86% overrun on its own statutory clock**, from the tribunal's own data. |
+| Korea PAC, 2022 average | 14.8 days | Near-compliant three years earlier ⇒ **the overrun is recent and worsening.** |
+| Korea PAC cases, 2023 | **4,085** | Actual annual claim volume — **the only demand figure on this plane on Earth.** |
+| Korea PAC remedy rate, 2023 | **74.1%** | 45-year series (39.0% in 1981; 74.6% average). |
+| Brazil publication clock | **7 days** | `Lei 13.188/2015` art. 5; court follows. |
+| Brazil request window | **60 days** | Art. 3 ⚠️ *decadencial* vs *prescricional* disputed. |
+| Mexico admissibility ruling | **3 business days** | Dedicated federal statute. |
+| Spain request window (pending) | **10 / 20 days** | Proyecto, **not law** (`G100-3`). |
+| 🔴 **Clock spread, in-force** | **12×** | Mexico 5 business days → Brazil 60 days. |
+| 🔴 **Clock spread, incl. pending** | **73×** | → Korea's proposed 365-day consolidation. |
+
+⇒ 📌 **One duty, five jurisdictions, a 73× spread in the single parameter every implementation turns
+on. That is why there is no product: the clock is the whole design and nobody agrees on it.**
+
+## Regional-insert pointer — pass 100 (2026-12-12): where this pass placed its right-of-reply opportunities
+
+All four regional blocks were inserted **at the end of their own region**, inside the single
+full-line `^## Opportunities by region$` anchor (**asserted unique — verified exactly 1 occurrence,
+while the loose substring matches 30+ times in this file, so a substring anchor would have corrupted
+it**), placed **bottom-up** so earlier offsets stayed valid, then **verified in code** by walking
+from each inserted heading up to its region heading: **4/4 correct, region census 1/1/1/1.**
+
+| region | block | the one-line finding |
+|---|---|---|
+| **North America** | `#### Pass 100 … in North America` | 🔴 **Constitutionally FORBIDDEN** — `Tornillo` (1974), unanimous. The duty cannot exist; the opening is the **retraction** statute the concurrence reserved. |
+| **EMEA** | `#### Pass 100 … in EMEA` | 🥇🥇🥇 **EU-wide since 1989 and the Directive EXPRESSLY DELEGATES THE MECHANISM.** 37 years, 27 transpositions, one repo. Spain is writing the first spec. |
+| **APAC** | `#### Pass 100 … in APAC` | 🥇🥇 **The only standing tribunal on Earth for this duty — now 86% over its own 14-day statutory clock (26.1 days).** |
+| **LATAM** | `#### Pass 100 … in LATAM` | 🥇 **Leads the world on law** (ACHR Art. 14 + two dedicated federal statutes) and has **0 repositories in Spanish or Portuguese.** |
+
+## Citability & gaps — pass 100 addendum (2026-12-12): the right-of-reply & rectification plane
+
+**🟢 Citable without reservation — measured first-party in this environment on 2026-12-12:** all
+**24** `search/repositories` counts, including the unmeasurability clause at **0/0/0** (now **9 for 9
+across industries**) and **4 invented controls at 0**, with the positive control `wordpress` at
+**474,628**; the fork arithmetic **1,514 + 3,792 = 5,306** exactly; the stale-slug 422 result
+(`All-Hands-AI/OpenHands` 422 vs `OpenHands/OpenHands` = 1 at **95,435★**); the phantom index row
+`Paponkumar/privacy` (indexed with 2★, **no refs**, raw **404**, owner exists); **23/23** published
+handles live under `git ls-remote --exit-code` with **2/2** invented controls correctly dead;
+`NanmiCoder/MediaCrawler`'s **`default_branch` = `deprecated`** at **72,025★**; the on-plane repo's
+**60 files / 8,190 LOC / 34-of-60 duty-mention control** and its `LICENSE` at **1,070 B /
+`4c315f853e89`**; and the **v18 MIT convergence — `ff77843f5056` @ 859 across 5 files and 4
+independent owners**, with `lodash` correctly refusing, Apache-2.0 (11,752 B) correctly returning
+`None`, and the quote-variant divergence at offset **113** (`'Software'` vs `"Software"`).
+
+**⚠️ Not citable:** **every regulatory date, clock, article number and holding on this plane is
+SECONDARY** (`G100-1`) — no Commission, BOE/BOCG, Planalto, DOF, PAC, National Assembly, ACMA or
+US court page was read in primary; Spain's request window and approval date (**7 vs 10 days**,
+**Dec 17 vs 2026-01-13**, `G100-2`) and its current parliamentary status (`G100-3`); Mexico's
+requester window (**5 vs 15 business days**, `G100-2`); Brazil's 60-day characterisation
+(*decadencial* vs *prescricional*); Korea's amendment status (subcommittee only, `G100-6`); the FCC
+personal-attack repeal (`G100-5`); ACMA's policy content (`G100-7`); and any market size for this
+plane, which was not sought.
+
+**🪦 Open gaps, cheapest first:** **`G100-4`** 🔴 **`frappe/health` 422s under its CURRENT slug — the
+rename explanation is incomplete; one more rename-chain probe would close it** · **`G100-3`** check
+Spain's BOCG/Congreso record for the Proyecto's status — **one fetch, and it is the most actionable
+claim in this file** · **`G100-2`** resolve the two source conflicts (Spain's window, Mexico's
+window) against consolidated primary texts · **`G100-9`** 🔴 **no repository EXECUTED — eleventh
+consecutive pass.** `healthcare` `financial 3034-G2` measured that executing cloned code is refused
+by the safety classifier; **`git clone` + reading IS permitted and produced this pass's template
+control (34/60). Ask for the permission; do not plan as though it is held.** · **`G100-6`** Korea's
+Press Arbitration Act amendment status · **`G100-7`** read ACMA's 2026-04 *AI in media* report
+body · **`G100-10`** census this plane in **Korean** (`정정보도`, `반론보도`) and **German/French**
+beyond the single-token probes — **an English-token census provably misses APAC entirely** ·
+**`G100-1`** 🔴 **seventh consecutive pass with no regulator in primary — do not re-probe them
+blindly; budget one fetch and spend it on `G100-3`** · **`G100-8`** 🔴 **MEA: no instrument, no
+tooling, no platform measured — a declared blank, not coverage** (inherits `G99-9`).

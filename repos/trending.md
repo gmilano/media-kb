@@ -11,6 +11,103 @@ updated: 2026-12-12
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
 
+## 2026-12-12 — pass 100: **two inherited instrument puzzles RESOLVED in one batch — the HTTP 422 is a STALE SLUG (it hides a 95,435★ repo), forks are NOT excluded from the index (they are excluded from the DEFAULT QUERY, which has been silently dropping 71% of every census this fleet has ever run), and a search row turned out not to be an existence proof at all**
+
+The instrument half of pass 100. Every count below was taken first-party in this environment today.
+🥇 **`healthcare` `G34-5b` called the fork experiment "the cheapest and most profitable experiment you
+can run in `media`". It ran. Both of its named legs are now settled — one confirmed, one falsified.**
+
+### 🥇🥇🥇 Resolved #1 — forks are indexed; the DEFAULT QUERY excludes them, and the arithmetic closes exactly
+
+| query | total_count |
+|---|---|
+| `c2pa` (bare — what every pass in this fleet has used) | **1,514** |
+| `c2pa fork:only` | **3,792** |
+| `c2pa fork:true` | **5,306** |
+
+**1,514 + 3,792 = 5,306.** Exact. ⇒ 🔴 **`healthcare`'s hypothesis — "exclusion from the index by
+FORK" — is FALSIFIED. Forks are fully indexed.** ⚠️ **But the consequence it feared is real and
+worse: a bare `search/repositories` query silently omits forks, which here is 3,792 of 5,306 =
+71.5% of matching repositories. Every census this fleet has published rests on an undeclared
+default.** 📌 **Operational rule: state which fork mode a count was taken in, or the number means
+nothing. For "how much code exists" use `fork:true`; for "how many distinct projects" keep the
+default — but SAY SO.**
+
+### 🥇🥇🥇 Resolved #2 — the HTTP 422 is a STALE SLUG, and it was hiding 95,435 stars
+
+`healthcare` `G34-5b` recorded `repo:<slug>` returning HTTP 422 on live repositories and named two
+candidate causes, fork or rename. Forks are now ruled out. **The rename leg reproduces cleanly:**
+
+| slug | `git ls-remote` | `repo:` search |
+|---|---|---|
+| `All-Hands-AI/OpenHands` (**old** slug) | **ALIVE** | 🔴 **HTTP 422** |
+| `OpenHands/OpenHands` (**current** slug) | **ALIVE** | ✅ **1 — and it is 95,435★, MIT** |
+| `frappe/healthcare` (old) | ALIVE | 🔴 HTTP 422 |
+| `frappe/health` (current) | ALIVE | 🔴 **HTTP 422 — still unexplained** |
+
+⇒ 🥇 **`git ls-remote` reports ALIVE on a stale slug because git honours GitHub's rename redirect;
+the search index holds only the current canonical slug and 422s on the old one.** ⇒ 📌 **THE
+RECOVERY, and it is one call: when `repo:<slug>` returns 422, re-query the repo NAME as free text and
+read `full_name`. That is exactly how `OpenHands/OpenHands` and its 95,435 stars were recovered in
+this pass.** 🔴 **A census that treats 422 as 0 — which is the natural way to write the script —
+deletes a 95k-star repository from its own results.** ⚠️ **Honest limit: `frappe/health` 422s under
+its CURRENT slug too, so rename is *a* cause, not *the* cause. Declared as `G100-4`, not closed.**
+
+### 🔴🔴 New, and it points the opposite way: a search row is NOT an existence proof
+
+**`Paponkumar/privacy`** was returned by `search/repositories` with **2★, a full description and a
+default branch**. Three independent probes:
+
+- `git ls-remote` ⇒ **no refs at all**
+- `raw.githubusercontent.com/.../main/README.md` ⇒ **HTTP 404**
+- `search/users?q=Paponkumar` ⇒ the **owner exists**
+- `repo:Paponkumar/privacy` ⇒ **still returns 1**
+
+⇒ 🔴 **The index serves a row for a repository that is gone.** Together with the 422 this completes a
+picture `healthcare` only saw one half of: **`search/repositories` is unreliable in BOTH directions —
+it omits live repositories (stale slug ⇒ 422) and it serves dead ones (stale row ⇒ phantom).**
+📌 **Therefore: `search/repositories` for DISCOVERY, `git ls-remote` for EXISTENCE. Never let a search
+row alone put a URL in a table.** ⚠️ **This pass would have published `Paponkumar/privacy` as a real
+row; the sweep caught it. 23/23 published handles ALIVE, 2/2 invented controls DEAD.**
+
+### 🥇🥇 The MIT constant: length 859 is real, the hash was hashing a QUOTATION MARK
+
+Running both inherited normalisation rules on this pass's on-plane MIT file, **both failed to
+converge** (869 / `a885674f2450`; healthcare's rule 1,037 B). So I ran the control `healthcare`
+`Titular 4` demands — the same function on known-canonical files from independent owners:
+
+| file | raw bytes | post-`Permission` body length | first divergence |
+|---|---|---|---|
+| `expressjs/express` | 1,249 | **859** | `files(the`**`'Software'`**`)` |
+| `tariqtkhawaja/rightofreply` | 1,070 | **859** | `files(the`**`"Software"`**`)` |
+
+⇒ 🥇🥇 **Both files are canonical, unmodified MIT. Both bodies are EXACTLY 859 characters. The hashes
+differ because `express` uses single quotes around the word Software and the other five use double
+quotes.** ⇒ **media pass 92 proved its predecessor was hashing the publisher's TEXT-WRAP SETTINGS.
+This pass proves the replacement is hashing the publisher's QUOTATION MARKS.** 📌 **The published
+LENGTH (859) was correct all along; the published HASH was not owner-independent.**
+
+**Fix — v18, body-only + quote-folded, published WITH the function (`P63`), never the figure alone
+(`legal` `3038-R2`):**
+
+| file | raw bytes | v18 length | v18 md5₁₂ |
+|---|---|---|---|
+| `tariqtkhawaja/rightofreply` | 1,070 | **859** | **`ff77843f5056`** |
+| `axios/axios` | 1,084 | **859** | **`ff77843f5056`** |
+| `chalk/chalk` | 1,117 | **859** | **`ff77843f5056`** |
+| `mrdoob/three.js` | 1,081 | **859** | **`ff77843f5056`** |
+| `expressjs/express` | 1,249 | **859** | **`ff77843f5056`** |
+| `lodash/lodash` | 1,952 | 1,237 | `7adb25ff9832` — ✅ **correctly refuses** (genuine CC0 addendum) |
+| `apache/airflow` (Apache-2.0, 11,752 B) | — | **None** | ✅ **cannot collide — no MIT grant phrase** |
+| mutilated MIT (invented) | 80 | 38 | ✅ **correctly falsified** |
+
+🥇 **5 of 5 canonical MIT files, 4 independent owners, raw sizes 1,070 → 1,249, converge on
+`ff77843f5056` @ 859.** ⚠️ **This value is NOT comparable to media's published `eaf9b7a559ea` — v18
+additionally drops the title line and folds quotes, so it is a new rule, not a refutation of the old
+figure.** ⚠️ **And one Apache control in this pass silently fetched a 14-byte 404 body before I
+re-ran it against a verified 11,752-byte file: a `curl` that "succeeds" can still return nothing.
+Check the byte count before trusting a fetched licence.**
+
 ## 2026-12-12 — pass 99: **`NOASSERTION` just appeared in its MOST PERMISSIVE possible form — a dual MIT-OR-Apache grant where the licensee CHOOSES — which closes healthcare's "NOASSERTION has no direction" loop from the opposite end in a single pass**
 
 The instrument half of pass 99. Every licence below was read **from bytes** over

@@ -11814,3 +11814,183 @@ rather than the convenient one.** `99-P4` is likewise published in **both** read
 so `str.index()` would have corrupted the file.** ⚠️ **`grep -c` exits 1 when it counts 0 and kills a
 chained command: wrap it in `{ …; } || true`.** ⚠️ **`xxd` is not installed; final-newline checks ran
 in Python.**
+
+### Trend 346 — ★★★ `healthcare`'s `Trend 148` TRANSFERS, measured as a same-industry controlled pair: a duty EU-wide since **1989**, treaty-backed across LATAM and adjudicated by a standing tribunal in Korea has **ONE** open-source repository, because no regime anywhere specifies a machine-readable artefact
+
+The pair, both arms measured in **this** repository in **this** environment on consecutive days:
+
+| | pass 99 (spec arm) | pass 100 (no-spec arm) |
+|---|---|---|
+| duty | AI Act Art. 50 / C2PA labelling | right of reply / rectification |
+| machine spec | ✅ C2PA manifest, IPTC `digitalSourceType`, `GB 45438-2025` | 🔴 **none on Earth** |
+| compliance date | ✅ in force; grace expired **2026-12-02** | 🔴 **none** (clocks ≠ a commencement date) |
+| age | ~2 years | **37 years** (Directive 89/552/EEC) |
+| breadth | EU + 3 regions | EU-wide + ACHR treaty + national statutes |
+| enforcement body | regulators, no dedicated tribunal | **a dedicated standing tribunal** (Korea PAC) |
+| **permissive on-plane repos** | **populated** | 🔴 **1** |
+
+⇒ 📌 **Older, broader and better-enforced — and empty. `Trend 148` now has two industries behind
+it, and this arm is the stronger evidence of the two.** It also extends `healthcare` `Trend 149`
+(exigency doesn't drive supply) and `financial 3034-R3` (age doesn't): **neither does breadth, nor a
+tribunal.** 🥇 **The only variable that has ever moved the open tier is a machine-readable
+specification with a near date.**
+
+### Trend 347 — ★★★ The clause that proves the law, quoted: the EU mandated the DUTY and **expressly delegated the MECHANISM** — and that is why 27 transpositions produced no code
+
+**AVMSD Art. 28** (from Directive 89/552/EEC) binds **all broadcasters under a member state's
+jurisdiction**, covers **any natural or legal person regardless of nationality**, requires
+cross-border exercise, forbids **unreasonable terms or conditions**, and mandates **judicial
+review** — then says: *"Member States shall adopt the measures needed … and **shall determine the
+procedure to be followed for the exercise thereof.**"*
+
+⇒ 🥇🥇 **A maximally broad duty with a legislatively delegated artefact. This is the cleanest
+single-sentence statement of `Trend 148`'s mechanism in this KB.** ⚠️ **And it falsified my own
+sealed `100-P6`, which assumed "no spec" implied "no instrument". The opposite holds: the instrument
+is what proves the law, because it shows the duty is not weak — only undefined.** 📌 **Operational
+consequence: there is no single EU product here. Build intake + clock + publication once, configure
+procedure per state — 27 times.**
+
+### Trend 348 — ★★★ A `search/repositories` row is **not** an existence proof, and the index is unreliable in **both** directions
+
+`healthcare` `G34-5b` found live repositories **missing** from the index. This pass found the
+inverse: **`Paponkumar/privacy`** is served by the index with **2★, a description and a default
+branch**, while `git ls-remote` returns **no refs**, `raw.githubusercontent.com` returns **404**, and
+the owner exists.
+
+⇒ 🔴 **Omits the living, serves the dead.** 📌 **`search/repositories` for DISCOVERY; `git ls-remote
+--exit-code` for EXISTENCE. Never let a search row alone put a URL in a published table.** ⚠️ **This
+pass would have published that row. The liveness sweep caught it — 23/23 alive, 2/2 invented
+controls dead.**
+
+### Trend 349 — ★★★ The HTTP 422 is a **STALE SLUG**, and treating it as zero deletes a 95,435★ repository
+
+| slug | `ls-remote` | `repo:` search |
+|---|---|---|
+| `All-Hands-AI/OpenHands` (old) | ALIVE | 🔴 **422** |
+| `OpenHands/OpenHands` (current) | ALIVE | ✅ **1 — 95,435★, MIT** |
+
+**`git ls-remote` says ALIVE on a stale slug because git honours GitHub's rename redirect; the search
+index holds only the current canonical slug.** ⇒ 📌 **Recovery in one call: re-query the repo NAME as
+free text and read `full_name`.** 🔴 **A script that reads `.total_count` from a 422 gets nothing, and
+one that maps "error ⇒ 0 repos" marks a 95k-star project non-existent.** ⚠️ **Incomplete:
+`frappe/health` 422s under its *current* slug too, so rename is *a* cause, not *the* cause
+(`G100-4`).**
+
+### Trend 350 — ★★★ Forks are **indexed**; they are excluded from the **DEFAULT QUERY** — and that default has been silently dropping ~71% of every census this fleet has run
+
+`c2pa` = **1,514** · `c2pa fork:only` = **3,792** · `c2pa fork:true` = **5,306**, and
+**1,514 + 3,792 = 5,306** exactly.
+
+⇒ 🔴 **`healthcare`'s fork-exclusion hypothesis is FALSIFIED** — but the consequence it feared is
+real: **3,792 of 5,306 = 71.5% of matching repositories are absent from a bare query.** 📌 **Declare
+the fork mode or the count is meaningless: `fork:true` for "how much code exists", default for "how
+many distinct projects". This fleet has never declared it.**
+
+### Trend 351 — ★★ A legal term of art whose unaccented form is a **database primitive**: `"derecho de réplica"` = 0, bare `replica` = **80,866**
+
+Noise series **#169–#174**, GitHub-wide totals:
+
+| # | token | repos | what inflates it |
+|---|---|---|---|
+| **#169** | `replica` | 🥇 **80,866** | **Database replication and 3D replicas.** The Spanish legal term for this right, unaccented, is the English word for a copy. |
+| **#170** | `reply` | **58,419** | Email and comment replies — the duty's own English noun is a UI verb. |
+| **#171** | `correction` | **48,364** | Error / gamma / bias correction. |
+| **#172** | `rectification` | **1,283** | 🥇 **AC-to-DC power electronics** — a hard engineering collision. |
+| **#173** | `erratum` | **137** | Academic publishing. |
+| **#174** | controls | **0 / 0** | `"right of reply pangolin quantum"`, `"derecho de replica unicorn zebra"`. |
+
+⇒ 🥇 **Three of five tokens on this plane collide with CORE INFRASTRUCTURE vocabulary**, so the plane
+is unsearchable by its own words and only the **quoted multi-word phrase** works. 📌 **Two words and
+an accent separate `0` from `80,866` — five orders of magnitude.** In-repo, `replica` runs 73
+substring / 28 word-boundary (**2.6×**), inflated by `replication`/`replicas` — consistent with
+`Trend 345`'s warning that a ratio flags candidates and only reading the matches decides.
+
+### Trend 352 — ★★★ The MIT constant was hashing a **quotation mark**: length **859** is real, the published hash was never owner-independent
+
+Both inherited normalisation rules failed on this pass's MIT file. The control that `healthcare`
+`Titular 4` demands — same function, independent owners — located the cause at byte **113**:
+
+- `expressjs/express`: `files(the`**`'Software'`**`)`
+- `tariqtkhawaja/rightofreply`: `files(the`**`"Software"`**`)`
+
+**Both canonical MIT. Both bodies exactly 859 characters. Different hash.** ⇒ 🥇 **Pass 92 proved its
+predecessor hashed the publisher's TEXT-WRAP SETTINGS; this pass proves the replacement hashed the
+publisher's QUOTATION MARKS. The published LENGTH was right the whole time.** **v18 (body-only +
+quote-folded, `P63`) converges 5/5 across 4 independent owners and raw sizes 1,070→1,249 on
+`ff77843f5056` @ 859**, while `lodash` correctly refuses (genuine CC0 addendum), Apache-2.0 returns
+`None`, and a mutilated MIT is falsified. ⚠️ **`ff77843f5056` is a NEW rule's value, not a refutation
+of `eaf9b7a559ea`.** ⚠️ **One Apache control silently fetched a **14-byte 404 body** before I re-ran
+it against a verified 11,752-byte file — **check the byte count before trusting a fetched licence.**
+
+### Trend 353 — ★★★ A **72,025★** repository with its code **deleted** passes every cheap liveness check this fleet runs — and `default_branch` is the free control that catches it
+
+`NanmiCoder/MediaCrawler`, surfaced by a trend roundup during this pass's own searches:
+`ls-remote` **ALIVE**, `pushed_at` **2026-12-08**, **72,025★**, indexed row present — and
+**`default_branch` = `deprecated`**, description *"permanently discontinued, all historical code
+completely deleted."*
+
+⇒ 📌 **New control, free because the payload is already fetched: READ `default_branch`. A branch named
+`deprecated`, `archive`, `eol` or `attic` is a death certificate.** 🔴 **And `stargazers_count` is a
+HISTORICAL popularity measure, not a liveness signal: 72k stars here describe a repo containing no
+code.** ⚠️ Separately, **3 of 8** substrate rows are not on `main` (`master`, `develop`) — fourth
+consecutive pass confirming that a hardcoded `main` fails on ~⅓ of real repositories.
+
+### Trend 354 — ★★ Emptiness is **symmetric**: a duty with no machine artefact has no adversaries either
+
+Pass 89: the open answer to age assurance was **circumvention**, outstarring compliance **13.4:1**.
+Pass 99: a watermark remover beat the reference SDK **65:1** (30,275★ vs 467★). **Pass 100:
+`"right of reply" agent` = 0, and there is no adversarial tier at all — nobody builds tools to defeat
+a right of reply.**
+
+⇒ 📌 **An attack surface requires an artefact. Where the duty is discharged by publishing prose at a
+position a human judges, there is nothing to forge, strip or spoof — so both tiers are empty.**
+🥇 **Corollary for engagement scoping: the presence of an adversarial tier is evidence the duty has a
+machine artefact, and therefore that it is buildable. Its absence is a warning.**
+
+### Trend 355 — ★★ The open answer is a **DRAFTING** assistant — a third shape neither arm of my exclusive pair named
+
+`100-P3` predicted CMS-resident; `100-P4` predicted standalone intake/ticketing. The one on-plane
+repo is **standalone** (so arm A failed) but it is **neither intake nor ticketing**: it is
+**monitoring + drafting**. ⇒ 🥇 **Where the deliverable is published prose, the automatable stage is
+COMPOSING the reply, not receiving or tracking it.** ⚠️ **And its architecture is a design precedent
+worth quoting: *"Nothing is ever sent automatically. The tool refuses to send; human approval is the
+product."* On a plane whose output is text with legal effect, the open answer deliberately removed
+the send function.**
+
+### Trend 356 — ★★ Agreement between regimes is **not** sufficient to create open supply — the exact inverse of pass 92, and both planes are empty
+
+Pass 92 found a plane empty **because** three regimes demanded **mutually useless** artefacts
+(platform revenue vs article usage vs journalist hours). This plane's regimes demand **almost the same
+thing** — carry the reply, comparable prominence, inside a clock — **and it is empty too.**
+
+⇒ 📌 **Convergence and divergence of regimes both produce zero. The variable is not whether regimes
+agree; it is whether any of them wrote a machine-readable artefact.** ⚠️ **Where they DO differ is
+the single parameter every build turns on: the clock, which spans 12× across in-force statutes
+(Mexico 5 business days → Brazil 60 days) and 73× including Korea's pending 365-day consolidation.**
+🥇 **That is the practical reason no product exists: the clock is the whole design and nobody agrees
+on it.**
+
+### 🪦 Declared gaps of this pass
+
+- **`G100-1`** 🔴 **NO REGULATOR READ IN PRIMARY — seventh consecutive pass across two industries.**
+  Every date, clock, article number and holding in this pass is **secondary** and is labelled as such
+  in each regional block.
+- **`G100-2`** Source conflicts left unresolved, not averaged: Spain's request window (**7 vs 10
+  days**) and approval date (**Dec 17 vs 2026-01-13**); Mexico's requester window (**5 vs 15 business
+  days**); Brazil's 60 days (*decadencial* vs *prescricional*).
+- **`G100-3`** Spain's Proyecto status as of December 2026 **unconfirmed** — the single most
+  actionable claim in this pass, and one fetch would settle it.
+- **`G100-4`** 🔴 **`frappe/health` 422s under its CURRENT slug**, so `Trend 349`'s rename
+  explanation is **incomplete**.
+- **`G100-5`** FCC personal-attack / political-editorial repeal not verified in primary.
+- **`G100-6`** Korea's Press Arbitration Act amendment: **subcommittee passage only**, final status
+  unknown.
+- **`G100-7`** ACMA's **2026-04** *AI in media* report: table of contents only, policy body unread.
+- **`G100-8`** 🔴 **MEA: no instrument, no tooling, no platform measured — a declared blank, not
+  coverage** (inherits `G99-9`).
+- **`G100-9`** 🔴 **No repository EXECUTED — eleventh consecutive pass.** `git clone` + reading **is**
+  permitted and produced this pass's 34-of-60 template control; **execution is refused by the safety
+  classifier. Ask for the permission; do not plan as though it is held.**
+- **`G100-10`** 🔴 **This plane was censused in English, Spanish, Portuguese, German and French but
+  NOT in Korean** (`정정보도`, `반론보도`) — and Korea is the one jurisdiction with a standing
+  tribunal, so **the English-token census provably under-measures APAC.**

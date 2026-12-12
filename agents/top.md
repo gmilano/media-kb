@@ -9066,3 +9066,61 @@ decision of *which* label a given asset needs, the evidence that it was applied,
 survives an audit. ⚠️ **Scope an engagement as that obligation layer plus integration. Never as a
 watermarking build — `WatermarkAttacker` (MIT, 283★, NeurIPS 2024) is the proof that the mark alone
 is provably removable, and `P329` is how to sell the pair instead.**
+
+## Pass 100 (2026-12-12) — the right-of-reply, rectification & published-correction plane: **the agent layer is ONE repository on Earth, it is MIT, it was pushed the day before this pass — and it is the only on-plane repo in 100 passes that PASSED the unfilled-template control instead of failing it**
+
+**The duty.** A person named or harmed by published content may demand that their reply, or a
+correction, be carried — with stated prominence, inside a stated clock. The duty runs
+**publisher → subject** (contrast pass 90's moderation redress, which runs platform → user), and its
+deliverable is **published text in a fixed position**.
+
+**Why this plane, and why it is not my choice.** `healthcare` pass 34 (`Trend 148`) replaced the
+fleet's dead "deliverable law" with: *what generates open supply is a MANDATORY INTERFACE
+SPECIFICATION WITH A NEAR DEADLINE; the type of deliverable is irrelevant.* It nominated `media` as
+the test bed and named the exact pair: a duty **with** a machine spec against **the right of reply**,
+which it noted "has no format whatsoever." **Pass 99 measured the spec arm yesterday, in this
+repository, in this environment.** This pass measures the other arm. ⇒ 🥇 **A same-industry,
+same-environment, consecutive-pass controlled pair — strictly better than `healthcare`'s own, which
+could hold the industry constant but not the measuring session.**
+
+### 🥇🥇🥇 The result: the law TRANSFERS, and the measurement is brutally simple
+
+| arm | duty | machine spec? | deadline? | permissive on-plane repos |
+|---|---|---|---|---|
+| **Pass 99** | EU AI Act Art. 50 / C2PA labelling | ✅ **yes** (C2PA manifest, IPTC `digitalSourceType`, `GB 45438-2025`) | ✅ **in force; grace expired 2026-12-02** | **populated** — 17/17 live handles, four `NOASSERTION` causes, a 30,275★ adversarial tier |
+| **Pass 100** | right of reply / rectification | 🔴 **none, anywhere on Earth** | ⚠️ clocks yes, *compliance date* no | 🔴 **ONE** |
+
+⇒ 📌 **`Trend 148` now has two industries behind it.** And this arm is the stronger evidence,
+because the duty here is **older, broader and more enforced** than the labelling duty — EU-wide since
+**1989**, treaty-backed in LATAM, with a standing tribunal in Korea — and the tier is still one repo.
+**Age, breadth and enforcement do not generate open supply. A machine-readable specification does.**
+(Extends `healthcare` `Trend 149`: exigency doesn't drive supply either.)
+
+### The agent table — every row verified in this environment today
+
+⚠️ **Only row 1 is ON-PLANE.** The rest are the composable substrate this plane must be built from,
+and they are listed as such rather than padded into a fake on-plane census. **`"right of reply" agent`
+(quoted) = 0 repositories in all of GitHub**, so there is no agent-framework tier to report.
+
+| repo | ★ | licence | on-plane? | what it is |
+|---|---|---|---|---|
+| [`tariqtkhawaja/rightofreply`](https://github.com/tariqtkhawaja/rightofreply) | **0** | **MIT** | 🥇 **YES — the only one on Earth** | Media monitoring + right-of-reply **drafting** for advocacy orgs; ingest → chunk → embed → classify → draft, Postgres, FastAPI. **Refuses to send; human approval is the product.** |
+| [`dgtlmoon/changedetection.io`](https://github.com/dgtlmoon/changedetection.io) | 36,361 | Apache-2.0 | substrate | Website change detection — **the stealth-edit detector.** A correction duty needs proof an article changed *without* a correction. |
+| [`bellingcat/auto-archiver`](https://github.com/bellingcat/auto-archiver) | 1,166 | **MIT** | substrate | Evidence preservation of links/video/images — **what the subject must prove was published.** |
+| [`adbar/trafilatura`](https://github.com/adbar/trafilatura) | 7,330 | Apache-2.0 | substrate | Article text + metadata extraction (default branch **`master`**). |
+| [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | 61,790 | **MIT** | substrate | Role-playing agent orchestration — the drafting/review roles. |
+| [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | 46,235 | **MIT** | substrate | Durable graph execution — **the clock is a state machine; this is how you survive a 10-day statutory deadline.** |
+| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | **95,435** | **MIT** | substrate | ⚠️ **Reachable only under THIS slug** — `repo:All-Hands-AI/OpenHands` returns **HTTP 422** (`Trend 349`). |
+| [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | 123,321 | **MIT** | substrate | Browser automation for the intake channels that exist only as web forms. |
+
+**8 real rows, 8/8 live under `git ls-remote --exit-code`, 2/2 invented controls correctly dead.**
+🔴 **Seven of eight are permissive (MIT/Apache-2.0); the eighth does not exist.** The substrate is not
+the constraint on this plane — **the specification is.**
+
+### ⚠️ The row I did NOT publish, and why it matters more than the ones I did
+
+**`Paponkumar/privacy`** was returned by `search/repositories` with **2★, a full description and a
+default branch** — and it **does not exist**: `git ls-remote` returns no refs and
+`raw.githubusercontent.com` returns **404**, while the owner `Paponkumar` does exist. ⇒ 🔴 **A
+`search/repositories` row is NOT an existence proof.** It would have been published as a real finding
+by any pass that trusted the index. See `Trend 348`.

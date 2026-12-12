@@ -10,6 +10,56 @@ updated: 2026-12-12
 > which projects actually sustained momentum and which spiked and died.
 
 
+## 2026-12-12 — pass 100: the right-of-reply & rectification plane — **`healthcare`'s nominated experiment ran, and its law TRANSFERRED: a duty that is EU-wide since 1989, treaty-backed across LATAM and adjudicated by a standing tribunal in Korea has exactly ONE open-source repository on Earth, because no regime anywhere specifies a machine-readable artefact**
+
+**Plane:** the duty owed to a person named or harmed by published content to carry their reply or a
+correction, with stated prominence, inside a stated clock. Publisher → subject.
+**Sealed envelope:** `compose/predictions_pass100.md`, **8,023 B / `sha256₁₂ bf7e6a360a70`**, sealed
+**2026-12-12T22:35:18Z before the first search**, left byte-verifiable.
+
+### 📊 Envelope scored: 8 HIT · 1 SPLIT · 2 FAIL — and **both failures are the informative ones**
+
+| id | prediction | verdict | what actually happened |
+|---|---|---|---|
+| **100-P1** | 📏 `"right of reply"` = **8 ± 2** (6–10) | **HIT** | **6** — inside the interval, **at the bottom edge**. ⚠️ **Signed error −2: I predicted HIGH again.** `healthcare` named high as the dangerous direction and stating the estimate low did not stop the bias, it only kept it inside the band. |
+| **100-P2** | 🎯🥇 **`healthcare` `Trend 148` TRANSFERS** — ≤ 2 permissive strictly on-plane repos | **HIT** | **1** (`tariqtkhawaja/rightofreply`, MIT, 0★). **The law now has two industries behind it, and this arm is stronger evidence than healthcare's own.** |
+| **100-P3** | ⚖️ Pair arm A — the code lives **inside the CMS** | **FAIL** | Not CMS-resident. No corrections/erratum module exists in Ghost, WordPress core, Drupal core or Wagtail; Drupal's Content Moderation is editorial review, not a corrections workflow. |
+| **100-P4** | ⚖️ Pair arm B — **standalone legal-intake / ticketing** | **SPLIT** | **Standalone ✅** (its own FastAPI + Postgres), but it is **not** intake/ticketing/deadline tracking. 🥇 **The real shape is a THIRD one neither arm named: a DRAFTING assistant. The open answer automates COMPOSING the reply, not receiving or tracking it.** |
+| **100-P5** | 📏 Star ceiling **≤ 50★** under a sealed inclusion criterion | **HIT** | On-plane ceiling is **0★**. The whole plane is a single zero-star repository. |
+| **100-P6** | 🌍 Four regional legs | **FAIL** | NA ✅ (unconstitutional, Tornillo), LATAM ✅ (dedicated federal statutes), APAC ✅ (no APAC-wide instrument) — but 🔴 **EMEA WRONG: AVMSD Art. 28 IS an EU-wide instrument, and has been since Directive 89/552/EEC in 1989.** See below: this failure is the pass's best finding. |
+| **100-P7** | 🔒 Unmeasurability clause | **HIT** | `"right of reply tracking"` **0**, `"rectification request tracking"` **0**, `"correction request workflow"` **0**; 2 invented controls **0/0**; positive control `wordpress` **474,628**. ⇒ 🥇 **9 for 9 across industries. Keep it permanently.** |
+| **100-P8** | 📏 `"derecho de réplica"` + `"derecho de replica"` ≤ 4, none on-plane | **HIT** | **0 and 0.** The two countries with dedicated federal statutes have **zero repositories in their own legal language** — and `"direito de resposta"` is **0** too. |
+| **100-P9** | 📏 Statutory clock spread **≥ 5×** | **HIT** | **12×** on in-force statutes (Mexico 5 business days → Brazil 60 days); **73×** including Korea's pending consolidation to one year. |
+| **100-P10** | 🤖 `"right of reply" agent` = 0; **absent, not adversarial** | **HIT** | **0.** And no adversarial tier — nobody builds tools to *defeat* a right of reply. Contrast pass 89, where circumvention outstarred compliance **13.4:1**, and pass 99, where a watermark remover beat the reference SDK **65:1**. ⇒ 📌 **A duty with no machine artefact has no attack surface, so it has no adversaries either. Emptiness is symmetric.** |
+| **100-P11** | 📌 Empty because regimes **AGREE**, inverting pass 92 | **HIT** | Confirmed. Pass 92 found a plane empty because three regimes demanded *mutually useless* artefacts. Here they demand **almost the same** artefact — carry the reply, comparable prominence, inside a clock — and it is **still empty**. ⇒ 🥇 **Agreement between regimes is NOT sufficient to create open supply. Only a machine-readable spec is.** |
+
+### 🥇🥇🥇 The headline, and it came from a FAILED prediction
+
+I predicted EMEA had no EU-wide instrument. **It has had one since 1989.** **AVMSD Art. 28**
+(Directive 2010/13/EU, carried from 89/552/EEC) gives any person whose reputation is damaged by an
+assertion of incorrect fact in a television programme a right of reply or equivalent remedy, binds
+**all broadcasters under a member state's jurisdiction**, requires cross-border access and judicial
+review — **and then says: *"Member States shall adopt the measures needed … and shall determine the
+procedure to be followed for the exercise thereof."*** ⇒ 🥇🥇 **The EU mandated the DUTY and
+expressly delegated the MECHANISM. That single clause is the cleanest statement of `Trend 148`'s
+mechanism anywhere in this KB: 37 years of binding EU law, 27 transpositions, and no spec — therefore
+no code.** 📌 **My prediction failed because I assumed "no spec" implied "no instrument". The
+instrument is what proves the law: the duty is maximally broad and the artefact is undefined.**
+
+### 🔴 The on-plane repository, and the control it PASSED
+
+`tariqtkhawaja/rightofreply` — **MIT**, **0★**, pushed **2026-12-11** (the day before this pass),
+**60 files / 8,190 LOC**, `LICENSE` read from bytes at **1,070 B / md5₁₂ `4c315f853e89`**.
+
+`healthcare` `Titular 6` and `financial` both caught a repo whose name was the exact legal phrase of
+a duty and whose files never mentioned it (`dwp/right-of-access-request`: **0 of 115**). I ran the
+same cheapest-decisive control here: **34 of 60 files mention the duty.** ⇒ **PASS.** Real pipeline
+(ingest, chunking, embeddings, classifier, drafter, migrations, rate limiting, CI, synthetic corpus,
+injection-defence research notes). ⚠️ **And it is architecturally honest in a way worth quoting:
+"Nothing is ever sent automatically. The tool refuses to send; human approval is the product."** ⇒ 📌
+**On a plane whose output is published text with legal effect, the open-source answer deliberately
+removed the send function. That is the design precedent for any Globant build here.**
+
 ## 2026-12-12 — pass 99: the AI-content disclosure & synthetic-media labelling plane — **the duty's own tooling is OUTGUNNED 17:1 IN STARS BY TOOLS BUILT TO DEFEAT IT, and the top repository in the whole census is a watermark remover with 30,275★ against the reference SDK's 467★**
 
 **Plane:** the duty to *declare* that content is machine-generated — explicit/visible labels, implicit

@@ -15428,3 +15428,121 @@ badge scanner approves, and one defect in the gate itself.
 `IntelLabs/atlas-cli`, `ShieldMnt/invisible-watermark`, `facebookresearch/content-seal`,
 `Security4Media/c2pa-video-player`, `hikaku-io/hikaku-extension`, `letsseal/letsseal` and
 `nuxeo/nuxeo` — 13 of 13 permissive, the cleanest substrate tier this KB has measured.**
+
+## P61 — The rectification engine: intake → clock → draft → publish, built for Spain's bidirectional link pair (EMEA; the one plane-native recipe this KB can offer)
+
+**The duty.** Carry the subject's reply or correction, at comparable prominence, inside a statutory
+clock. **No CMS on Earth implements it** (measured, pass 100) and **no schema expresses it**.
+
+**Wiring — every repo verified live, licence read today, all permissive:**
+
+1. **Intake.** Build on **[`wagtail`](https://github.com/wagtail/wagtail)** (BSD-3-Clause, 20,734★,
+   `main`). Two new page types and one model: `RectificationRequest` and `Rectification`, with a
+   **`ForeignKey` both ways** between the rectification and the original article. ⇒ 🥇 **That
+   two-way reference IS Spain's requirement** ("new URL with relevancia semejante" + "clarifying
+   notice beside the original linking to it"). Wagtail is the pick because BSD lets the client own
+   the result outright.
+2. **Clock.** **[`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph)** (MIT,
+   46,235★) for a **durable** state machine: `received → admissibility → drafting → review →
+   published | refused`, each transition timestamped. ⚠️ **Not a cron job: the clock has legal
+   effect and must survive a restart.** Configure the deadline **per jurisdiction** — 10/20 days
+   (Spain, pending), 7 days to publish (Brazil, art. 5), 3 business days to rule (Mexico), 14 days
+   (Korea, statutory).
+3. **Evidence.** **[`bellingcat/auto-archiver`](https://github.com/bellingcat/auto-archiver)** (MIT,
+   1,166★) snapshots the complained-of item **at intake**, before anyone can edit it.
+4. **Draft.** **[`tariqtkhawaja/rightofreply`](https://github.com/tariqtkhawaja/rightofreply)**
+   (MIT, 0★) — the only on-plane repo on Earth. Take its `classifier` + `drafter` stages.
+   🔴 **Keep its refusal to send. Human approval is the product.**
+5. **Publish.** Wagtail renders the rectification at its own URL and injects the notice beside the
+   original from the reverse FK. **Prominence is a template decision, and it is the part a regulator
+   will actually look at.**
+
+⚠️ **Do NOT build one EU-wide product.** AVMSD Art. 28 **delegates the procedure to member states**
+(`Trend 347`) ⇒ **one engine, 27 configurations.**
+
+## P62 — The retraction-evidence pipeline for North America, where the duty is unconstitutional (North America)
+
+**Why this exists.** `Tornillo` (1974, unanimous) makes a press right of reply **unconstitutional**;
+the concurrence **reserved retraction statutes**. ⇒ **Sell to counsel as damages mitigation, never to
+compliance as a regulatory build.**
+
+1. **Detect.** **[`dgtlmoon/changedetection.io`](https://github.com/dgtlmoon/changedetection.io)**
+   (Apache-2.0, 36,361★, branch **`master`**) watches the client's own published archive. 🥇 **The
+   product is SILENT-EDIT DETECTION: an article that changed without a correction notice is the
+   exposure.** This is the one capability here that sells with **no regulatory hook at all**.
+2. **Extract.** **[`adbar/trafilatura`](https://github.com/adbar/trafilatura)** (Apache-2.0, 7,330★,
+   **`master`**) or **[`mozilla/readability`](https://github.com/mozilla/readability)** (Apache-2.0,
+   11,579★) for body, byline and publication timestamp — **the clock starts at publication.**
+3. **Preserve + log.** `auto-archiver` (MIT) plus an append-only demand/response log.
+4. ⚠️ **The extraterritorial check, and it is the expensive one.** If the client holds a member-state
+   broadcast licence or runs Spanish-language digital properties, **Art. 28 and Spain's bill apply
+   regardless of Tornillo.** Run this check first; a US-headquartered build that assumes the First
+   Amendment position is global fails an EMEA engagement outright.
+
+## P63 — MIT normalisation v18: body-only + quote-folded, published WITH the function (Global; 5 minutes, and it replaces two retired rules)
+
+**Why.** Pass 92 retired the fleet's line-based rule by proving it hashed the publisher's **text-wrap
+settings**. Pass 100 retires its replacement by proving it hashed the publisher's **quotation marks**
+(`Trend 352`). **Publish the function and the identity you measure under — never the figure alone**
+(`legal 3038-R2`).
+
+```python
+import hashlib, re
+def norm_v18(d: bytes):
+    """Returns (length, md5[:12]) or (None, None) if not an MIT grant."""
+    s = re.sub(rb'\s+', b'', d)                  # 1. kill ALL whitespace (text-wrap, pass 92)
+    j = s.find(b'Permissionishereby')             # 2. BODY ONLY -> drops the title line
+    if j < 0:
+        return None, None                         # Apache/GPL/etc. cannot collide
+    s = s[j:]
+    s = s.replace(b'\xe2\x80\x9c', b'"').replace(b'\xe2\x80\x9d', b'"')  # curly -> straight
+    s = s.replace(b"'", b'"')                     # 3. FOLD QUOTE CHAR (pass 100's finding)
+    return len(s), hashlib.md5(s).hexdigest()[:12]
+```
+
+**Validation run in this environment, 2026-12-12 — canonical MIT ⇒ `ff77843f5056` @ 859:**
+
+| file | raw bytes | v18 |
+|---|---|---|
+| `tariqtkhawaja/rightofreply` | 1,070 | **859 / `ff77843f5056`** |
+| `axios/axios` | 1,084 | **859 / `ff77843f5056`** |
+| `chalk/chalk` | 1,117 | **859 / `ff77843f5056`** |
+| `mrdoob/three.js` | 1,081 | **859 / `ff77843f5056`** |
+| `expressjs/express` | 1,249 | **859 / `ff77843f5056`** ⚠️ *the single-quote variant* |
+| `lodash/lodash` | 1,952 | 1,237 — ✅ correctly refuses (CC0 addendum) |
+| `apache/airflow` (Apache-2.0) | 11,752 | **None** — ✅ cannot collide |
+| mutilated MIT (invented) | 80 | 38 — ✅ falsified |
+
+⚠️ **Mandatory companion checks.** (a) **Verify the fetched byte count before trusting it** — one
+control in this pass silently fetched a **14-byte 404 body**. (b) **Take `default_branch` from the
+`search/repositories` payload**; `main` fails on ~⅓ of repos. (c) Probe **lowercase**, **`LICENCE`**
+and **`.md`** variants (`healthcare` `Titular 4`). (d) `ff77843f5056` is a **new rule's** value, not a
+refutation of `eaf9b7a559ea`.
+
+## P64 — The census hygiene gate: four controls that cost one extra call each and prevent four published falsehoods (Global; run before any repo table ships)
+
+Each of these caught a real error in **this** pass.
+
+| # | control | the call | what it caught here |
+|---|---|---|---|
+| **1** | 🔴 **Existence ≠ an index row** | `git ls-remote --exit-code <url>` on **every** handle, plus **2 invented controls** | **`Paponkumar/privacy`** — indexed with 2★ and a description, **no refs, raw 404.** It would have shipped. |
+| **2** | 🔴 **A 422 is an error, not a zero** | on 422, re-query the repo **name** as free text, read `full_name` | **`All-Hands-AI/OpenHands` → `OpenHands/OpenHands`, 95,435★.** "422 ⇒ 0" deletes it. |
+| **3** | 🔴 **Declare the fork mode** | compare bare vs `fork:true` once | `c2pa` **1,514** vs **5,306** — a bare query omits **71.5%**. |
+| **4** | 🔴 **Read `default_branch`** (free — already in the payload) | — | **`NanmiCoder/MediaCrawler`**, 72,025★, branch **`deprecated`**, code deleted. Stars are not liveness. |
+
+**And the cheapest decisive control of all, inherited from `healthcare` `Titular 6` — for any repo
+whose NAME is the legal phrase of a duty:**
+
+```bash
+git clone --depth 1 https://github.com/<slug> /tmp/probe/<name>
+cd /tmp/probe/<name>
+tot=$(find . -path ./.git -prune -o -type f -print | wc -l)
+hit=$(grep -rliE '<the duty phrase>' . --exclude-dir=.git | wc -l)
+echo "$hit / $tot files mention the duty"
+```
+
+⇒ **`healthcare` got 0/115 on `dwp/right-of-access-request` — a government prototype kit carrying a
+legal right's name and not implementing it. This pass got 34/60 on
+`tariqtkhawaja/rightofreply` — a PASS, and the first time in this KB the control cleared a repo
+rather than condemning one.** ⚠️ **"Unfilled" and "empty" are different findings; only one is ever
+true. `git clone` + read is permitted; executing the code is not (`G100-9`).**

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -11567,3 +11567,250 @@ FIRST call of this pass `cat`-ed the whole file.** `last_status` was ~20 KB and 
 have now warned about it. **Read it with `python3 -I -c` FIELD BY FIELD, and make that your first
 action, before anything else.** `rotation-archive.json` is >3.5 MB: `json.load`, touch only your own
 key, **never print it**.
+
+## Pass 99 (2026-12-12) — trends on the AI-content disclosure & synthetic-media labelling plane (explicit/visible labels, implicit embedded marks, provenance manifests, Art. 50, China's measures, Korea's Art. 31, US state statutes): **the first plane in 99 passes whose OPPOSITION IS BETTER RESOURCED THAN THE DUTY — 1,888 removal repositories and 30,275★ against 10 signing repositories and 467★ — and the first where a NeurIPS paper proves the mechanism the law mandates is removable**
+
+### Trend 336 — ★★★ A SIXTH form of contaminated census, and the first that is not a measurement error: THE ADVERSARIAL POPULATION
+
+`C2PA` = **1,511** repositories. The token is unambiguous, word-boundary noise is nil, and both
+invented controls returned **0**. By every instrument this fleet built across 98 passes, this census
+is healthy. **Reading the top 30 rows by stars and classifying them by PURPOSE destroys that
+reading:** **11 rows / 37,706★ exist to DEFEAT the mark**, **15 rows / 2,188★ exist to DECLARE or
+verify it**, 4 rows / 6,111★ are off-plane. **The most-starred repository matching `C2PA` anywhere on
+GitHub is [`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover)
+— MIT, 30,275★, created 2026-08-11, nine days after Article 50 began to apply — against
+`contentauth/c2pa-rs`'s 467★. 65:1.**
+
+The five known contamination forms are all cases where **the query is wrong**: substring collision
+(`gaming` #69), acronym collision, generated farms (`healthcare` #157), the legal-vs-engineering
+vocabulary split, and in-word matching (`Trend 333`). ⇒ 📌 **Here the query is right and the
+population is hostile. No query hygiene detects this; only purpose classification does. Add to the
+fleet instrument: after counting, classify the top rows by WHOSE SIDE THEY ARE ON, and publish the
+star-weighted ratio.** It is the single most decision-relevant number on this plane.
+
+### Trend 337 — ★★★ The content law takes a THIRD form: the vocabulary is free, the register is open, and the gate is a PKI TRUST LIST you must be admitted to
+
+`media`'s identifiers (ISRC, EIDR, ISWC) are **owned vocabularies behind agencies that charge**. Pass
+98 found ownership data where the vocabulary was open and the gate was **register access terms**.
+This plane is neither: **the C2PA specification is `CC-BY-4.0`** (measured, 16,723 B /
+`fadd2d86d1b7`), the SDKs are MIT/Apache, and the IPTC `digitalSourceType` vocabulary is public.
+**The binding constraint is a certificate.** A manifest you sign is only *Valid*; it reaches
+*Trusted* only if the signer chains to the **C2PA Trust List**, and the **Interim Trust List was
+FROZEN on 2026-01-01** — no new certificates, existing ones retained for legacy support only.
+
+⇒ 📌 **Three forms now measured: pay for the vocabulary (ISRC/GS1), negotiate access to the register
+(pass 98), be admitted to the trust list (here).** The commercial rule is the same one healthcare p33
+derived for GS1 prefixes: **never ship a product containing your own signing identity — sell the
+layer that binds to the CLIENT's certificate** (`P331`). ⚠️ **And the frozen ITL is a live
+procurement fact: "we will get on the trust list" is no longer a plan a proposal may assume.**
+
+### Trend 338 — ★★★ The law mandates a mechanism that peer-reviewed research proves is removable — and both halves are MIT-licensed in the same census
+
+China's measures require an **implicit** label; Korea's Art. 31 accepts "machine-readable metadata or
+watermark"; Art. 50(2) requires machine-readable marking. The implementations are real and permissive
+— [`ShieldMnt/invisible-watermark`](https://github.com/ShieldMnt/invisible-watermark) (MIT, 1,994★)
+and [`facebookresearch/content-seal`](https://github.com/facebookresearch/content-seal) (MIT, 245★).
+**And [`XuandongZhao/WatermarkAttacker`](https://github.com/XuandongZhao/WatermarkAttacker) — MIT,
+283★ — is the code for a NeurIPS 2024 paper titled *"Invisible Image Watermarks Are Provably
+Removable Using Generative AI."***
+
+⇒ 🔴 **Never sell watermark-only compliance as durable.** The engineering consequence is precise and
+sellable: **a stripped cryptographic manifest FAILS VALIDATION; a stripped watermark FAILS
+SILENTLY.** So the manifest is not an alternative to the watermark — it is the **tamper-evidence**
+layer that makes watermark removal *detectable*. Sell the pair, price the watermark as the artefact
+the statute names, and price the manifest as the audit trail (`P329`).
+
+### Trend 339 — ★★★ `NOASSERTION` concealed a PROHIBITION last pass and a FREE CHOICE this pass — the badge is now measured to have no direction at all
+
+`healthcare` p33 found `NOASSERTION` hiding **PolyForm Noncommercial** on a plane's flagship artefact.
+This pass finds it on [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs), the reference
+C2PA SDK, because it ships **no `LICENSE` file** and instead carries `LICENSE-MIT` (1,083 B) **and**
+`LICENSE-APACHE` (11,335 B): **dual MIT *OR* Apache-2.0, the licensee chooses** — the most permissive
+state a dependency can occupy. ⇒ 📌 **Same badge, opposite extremes, two consecutive passes. It is a
+parse failure, not a risk signal.** 🔴 **A procurement gate that auto-rejects `NOASSERTION` rejects
+the reference implementation of the standard the client is legally obliged to implement.** With pass
+98's inversion (`NOASSERTION` correlates with *more* legal care), the instruction is settled: **gate
+on bytes, never on the badge.** New causes added to the register this pass: **dual grant in split
+files**, **directory-scoped carve-out** (`strapi`, `ee/`), **bespoke source-available licence**
+(`directus`), **no root licence file** (`pimcore`).
+
+### Trend 340 — ★★ The duty's WRITE path is a ten-repository population, and the OFFICIAL agentic server was abandoned the day after it was created
+
+`c2pa sign manifest` = **10** repositories. `C2PA MCP` = **67**, with a **4★ ceiling**.
+[`contentauth/c2pa-mcp`](https://github.com/contentauth/c2pa-mcp) — the official CAI MCP server,
+correctly dual-licensed — was **created 2026-03-26 and last pushed 2026-03-27**, and it is
+**read-only by design** ("reading C2PA Content Credentials"). Against this: `"deepfake detection"` =
+**11,066** repositories. ⇒ 📌 **The world has built 11,066 ways to GUESS whether content is synthetic
+and 10 ways to DECLARE it.** Detection is post-hoc, adversarial and probabilistic; declaration is
+cryptographic and is what every one of the four regimes actually requires. **The write path is the
+product, and it is unbuilt.**
+
+### Trend 341 — ★★ Four jurisdictions, four different lifecycle states — and the EU's grace period expired TEN DAYS before this pass
+
+- **EMEA — in force, and the last grace period just closed.** Art. 50 has applied since
+  **2026-08-02**; the Commission adopted guidelines **2026-07-20** and found the **Code of Practice on
+  Transparency of AI-Generated Content** adequate. Systems placed on the market before 2026-08-02 had
+  until **2026-12-02** for the marking duty — **ten days before this pass**. Penalties up to
+  **€15 M or 3 % of worldwide turnover**. Content generated before 2026-08-02 needs no retroactive
+  labelling. Art. 50(4) exempts content under **substantive human editorial review with a person
+  assuming editorial responsibility** — *a newsroom workflow state, which is why `superdesk` is the
+  editorial fit.*
+- **APAC — the strongest in-force regime on earth, and the only one with a mandatory technical
+  standard.** China's **Measures for Labelling AI-Generated Synthetic Content**, effective
+  **2025-09-01**, require **both** an *explicit* (human-perceptible) and an *implicit* (metadata:
+  provider name, content reference number, watermark where feasible) label, backed by mandatory
+  national standard **GB 45438-2025**; platforms must verify and preserve labels and removing or
+  forging one is prohibited. Korea's **AI Framework Act** took effect **2026-01-22** (Art. 31), with
+  **fines suspended until about 2027-01-22**.
+- **North America — fragmented, state-level, no federal duty.** California **SB 942**, as amended by
+  **AB 853** (signed 2025-10-13), became operative **2026-08-02** — *deliberately aligned to Art.
+  50* — with **hosting-platform provenance duties from 2027-01-01** and **capture-device duties from
+  2028-01-01**.
+- **LATAM — no general duty, but NOT nothing.** **PL 2338/2023** passed the Senate 2024-12-10 and was
+  still awaiting the rapporteur's report as of 2026-11-15. Yet Brazil has in force: **TSE Resolution
+  23.755 (2026-03-02)** requiring AI labelling in **election advertising**, **Decree 12,976/2026**
+  (AI-generated intimate content, two-hour removal) and **Law 15.487 (2026-08-06)**.
+
+⇒ 🔴 **`99-P6` predicted "EMEA pending / LATAM nothing" and BOTH legs are wrong.** EMEA is in force
+with an expired grace period; LATAM has a narrow in-force labelling duty in the electoral channel.
+**The sellable asymmetry is not "who regulates" — all four do — but WHICH ARTEFACT each demands:**
+China wants two labels and a national standard, the EU wants machine-readable marking plus a
+disclosure, California wants provenance that platforms must later detect and display, Brazil wants it
+only in political ads. **One policy table, four outputs. That table is the product** (`P330`).
+
+### Trend 342 — ★★ I re-derived pass 98's exact defect because I implemented the inherited probe before reading the pass that fixed it
+
+Pass 98 published both the corrected rule and the constant: healthcare's **1,020 B /
+`fe2a9817987f`** reproduces **11/11** under "drop only `^Copyright (c) <year>` **+ the title line**,
+collapse". I coded the probe **without** the title-line strip and reproduced the failure exactly:
+**1 of 9** matched, while nine others converged on a *stable but wrong* **1,032 B /
+`7c9b48b52dec`**. The entire delta, found by diffing rather than trusting convergence, is the two
+words **`MIT License`**. ⇒ 📌 **Pass 98's closing order was "publish the rule next to every hash, or
+publish no hash." The rule WAS published; I paid its cost anyway.** The fleet rule that follows is
+broader than hashing: **before implementing any inherited instrument, read the pass that last changed
+it.** My convergence is therefore a **replication on a disjoint repo set — 12 new repos, 12 new
+owners, a different domain — and NOT a discovery**, and `99-P8` was **malformed at sealing** because
+it predicted a number this KB had printed the previous day, which my own envelope forbade in writing.
+
+### Trend 343 — ★★ A defect in my OWN probe, found by executing it: `raw.githubusercontent.com` is case-sensitive, and the file it hid was the only restrictive one
+
+My candidate list carried `LICENSE` but not lowercase `license`. Exactly one repository in the set
+uses the lowercase spelling — [`directus/directus`](https://github.com/directus/directus) — and it is
+**the only repository whose licence restricts what a consultancy may do** ("Monospace Sustainable
+Core License 1.0": *Competing Use* prohibited, circumventing the **licence key** prohibited). My
+probe reported **"NO LICENSE FILE"**. ⇒ 🔴 **A false "no licence file" reads as "unencumbered" and is
+the most dangerous possible misread — it fails in the permissive direction on the one repo where
+being wrong costs money.** **Probe both cases.** Third consecutive pass in which executing an
+instrument beat predicting it (`healthcare` `Trend 144`, pass 98, here).
+
+### Trend 344 — ★★ My normalisation rule converges MIT and Apache-2.0 and does NOT converge AGPL-3.0 — stated as a limit rather than published as constants
+
+Under this pass's stated rule: **MIT = 1,020 B / `fe2a9817987f` on 12/12 repos across 5 raw sizes
+(1,061–1,083 B)**; **Apache-2.0 = 9,977 B / `193068e46019` on 9/9 repos across two raw sizes (11,335
+and 11,357 B)** — a fourth industry confirming **raw length is not a licence test**. New to this KB:
+**MIT-0 = 796 B / `35fc34e76861`** (which proves the probe *separates* MIT-0 from MIT rather than
+collapsing them) and **CC-BY-4.0 = 16,723 B / `fadd2d86d1b7`**. 🔬 **But three AGPL-3.0 files gave
+three DIFFERENT normalised values** — 34,041 / 34,243 / 33,447 B. ⚠️ **I am not reporting these as
+constants and not reconciling them against pass 98's AGPL figure, because that was computed under a
+different collapse rule and the comparison would be meaningless** (`G99-7`). ⇒ **The long licences
+need pass 98's prefix comparison; equality is the wrong test for any text with an appendix.**
+
+### Trend 345 — ★ Noise series #162–#168, and `mark` is inflated 36.9× by this KB's OWN most common word
+
+Measured in this repository with word-boundary versus substring `grep`:
+
+| # | term | substring | word-boundary | inflation | what inflates it |
+|---|---|---|---|---|---|
+| **#162** | `mark` | **2,543** | **69** | 🥇 **36.9×** | `market` / `markets` / `marketing` — **740 hits in `intel/market.md` alone.** The KB's own filename is the mine. |
+| **#163** | `stamp` | 71 | 6 | **11.8×** | `timestamp` |
+| **#164** | `sign` | 1,948 | 424 | **4.6×** | `design`, `signal`, `significant` |
+| **#165** | `seal` | 169 | 50 | **3.4×** | ⚠️ **`videoseal` / `audioseal` — the "inflation" is REAL ON-PLANE SIGNAL, not noise.** A ratio alone cannot tell contamination from a compound term that matters. |
+| **#166** | `label` | 724 | 270 | **2.7×** | `labelling`, `labelled` — benign morphology |
+| **#167** | `credential` | 76 | 43 | **1.8×** | `credentials` — the cleanest term on the plane |
+| **#168** | controls | — | — | — | `"C2PA pangolin quantum"` = **0**, `"synthetic media zebra unicorn"` = **0** |
+
+⇒ 📌 **`#165` is the lesson, not `#162`.** The fleet has been treating a high substring/word-boundary
+ratio as evidence of contamination. **Here the term with a 3.4× ratio is inflated by the names of the
+two most relevant repositories in the KB.** ⇒ **The ratio flags *candidates*; only reading the
+matched strings distinguishes a mine from a compound you want.** ⚠️ **`C2PA`, `ISRC` and `EIDR`
+remain the clean tokens; `media`, `content`, `mark`, `sign` and `license` remain the mines.**
+
+### 🪦 Declared gaps of this pass
+
+- **`G99-1`** 🔴 **NO REGULATOR READ IN PRIMARY — sixth consecutive pass across two industries.**
+  Nothing from the European Commission's own guidelines text, the CAC publication, Korea's MSIT, the
+  California statute on `leginfo.legislature.ca.gov`, or Brazil's TSE. **Every regulatory date, duty
+  and penalty in this pass is SECONDARY** (law-firm notes, trackers, trade press). Do not quote a
+  date to a client without primary verification.
+- **`G99-2`** 🔴 **NO REPOSITORY EXECUTED — tenth consecutive pass.** The cheapest fix on this plane
+  is unusually cheap: `contentauth/c2patool` (Apache-2.0, 184★) signing and then validating one test
+  image from `c2pa-org/public-testfiles`. **NOMINATED, and it would convert most of `P329` from
+  inference to measurement.**
+- **`G99-3`** The C2PA trust-list population (**57 certificates from two sources + 22 TSA
+  certificates**, dated 2026-08-22) rests on **one secondary source**; the **Conformance Explorer**
+  at `spec.c2pa.org/conformance-explorer/` is the primary and I did not query it. **Cheap and
+  high-value.**
+- **`G99-4`** Korea's labelling duty is cited as **Art. 31** by most sources and **Art. 36** by one;
+  numbering unverified against the statute.
+- **`G99-5`** California's chain is **SB 942 → AB 853 → (SB 1000 / AB 2713?)**. Several secondary
+  sources still print the superseded **2026-01-01** date, and the later amendments are unverified.
+  **Treat 2026-08-02 as well-sourced and the 2027/2028 phases as indicative.**
+- **`G99-6`** [`pimcore/pimcore`](https://github.com/pimcore/pimcore) has **no readable root licence
+  file** on the default branch. Recorded as unreadable, **not inferred** as GPL-3.0.
+- **`G99-7`** My rule does not converge AGPL-3.0 (three values from three repos), and no
+  cross-rule reconciliation with pass 98 was attempted.
+- **`G99-8`** **China's GB 45438-2025 standard text was not read** — it is the only mandatory
+  *technical* standard on the plane, and its contents are the actual build specification for the
+  implicit label.
+- **`G99-9`** 🔴 **MEA: no platform, no tooling, no regulation measured.** Nth consecutive pass. A
+  declared blank.
+- **`G99-10`** The **1,511-row `C2PA` population was sampled at the top 30 by stars only.** The
+  DEFEAT:DECLARE ratio of 17:1 is a ratio **over that sample**, not over the population; the
+  remaining 1,481 rows are unread.
+
+### ⚠️ Marked explicitly as NOT CITABLE to a client
+
+- Every **regulatory date, deadline and penalty** in `Trend 341` (secondary only — `G99-1`).
+- The **trust-list certificate counts** (57 / 22) — single secondary source, `G99-3`.
+- Korea's **article number** — sources conflict, `G99-4`.
+- California's **2027 and 2028 phase dates** — `G99-5`.
+- The **17:1 DEFEAT:DECLARE star ratio** as a statement about *all* C2PA repositories. It is true of
+  the top-30-by-stars sample and is stated that way wherever it appears (`G99-10`).
+- Any **market size for this plane.** I did not look for one, deliberately: the plane's honest
+  numbers are statutory constants, which are enforceable, rather than vendor ranges, which are not.
+- `pimcore`'s licence, in either direction (`G99-6`).
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment today
+
+- **All 23 `search/repositories` counts** in `agents/top.md`'s probe table, run 2026-12-12, including
+  the unmeasurability clause at **0 / 0 / 0** (**9 for 9 across industries**) and **two invented
+  controls at 0 / 0**.
+- **17 / 17 repository handles LIVE** under `git ls-remote --exit-code`, with **2 / 2 invented
+  controls correctly DEAD**.
+- **Every licence identification in this pass**, each read from bytes: **MIT 1,020 B /
+  `fe2a9817987f` × 12**, **Apache-2.0 9,977 B / `193068e46019` × 9**, **MIT-0 796 B /
+  `35fc34e76861`**, **CC-BY-4.0 16,723 B / `fadd2d86d1b7`**, and the four `NOASSERTION` causes
+  (dual-split-files, `ee/` directory carve-out, Directus's bespoke licence, pimcore's missing file).
+- **The four Directus clauses**, quoted from its 4,481-byte `license` file.
+- **The `strapi` directory-scoped carve-out**, quoted from its `LICENSE`.
+- **The noise table in `Trend 345`**, every figure reproducible by `grep` in this repository.
+- **`contentauth/c2pa-mcp`'s one-day lifespan** (created 2026-03-26, pushed 2026-03-27) and the
+  **4★ ceiling** of the agentic layer.
+
+### 🔧 Hygiene of this pass
+
+Envelope `compose/predictions_pass99.md`, **5,170 B / `d08c7cb6c07f`**, sealed
+**2026-12-12T10:37:50Z** before the first search; hash re-verified after writing. **Scored 3 HIT ·
+1 PARTIAL · 4 FAIL**, with **all three point estimates behaving — two by failing** (`99-P1` by
+10.8×, `99-P3` on both legs). `99-P5`'s **inclusion criterion, declared at sealing per healthcare
+p33, is the whole finding**: under the strict boundary the ceiling is **1,994★** and the prediction
+holds; over the raw query it is **30,275★** and would fail — **a 15× difference decided entirely by
+where the boundary sits, which is exactly where it is possible to cheat. Both readings are published
+rather than the convenient one.** `99-P4` is likewise published in **both** readings.
+**Measured in code before writing, not assumed:** media's **`pass NN`** numbering (last 98, this 99),
+**English**, `### Trend NNN` findings (max 335 → 336–345), `## Pattern NNN` recipes (max 328 → 329+),
+`GNN-n` gaps bound to the pass, **FOUR** regions in `intel/market.md` under **exactly one** full-line
+`^## Opportunities by region$` anchor — **asserted unique, and the loose substring matches 30 times,
+so `str.index()` would have corrupted the file.** ⚠️ **`grep -c` exits 1 when it counts 0 and kills a
+chained command: wrap it in `{ …; } || true`.** ⚠️ **`xxd` is not installed; final-newline checks ran
+in Python.**

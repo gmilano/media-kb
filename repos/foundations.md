@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -10007,3 +10007,91 @@ this corpus is civic-tech and anti-corruption tooling with no broadcast plant an
 7/7 could make on its own** (`Trend 324`). **Vendor the pipeline; deploy the platform at arm's
 length.** ⚠️ **Five of these repositories are NOT on `main`** (`develop`, `live`, `master` ×3) — a
 clone or probe that assumes `main` gets nothing from any of them.
+
+## Pass 99 (2026-12-12) — foundations under the AI-content disclosure & labelling plane: **the whole substrate is permissive and the platform tier is EMPTY OF THE DUTY — every deployable content platform measured can store a credential and not one of them can decide which label the law requires**
+
+Licences read **from bytes** over `raw.githubusercontent.com`, 2026-12-12, under the normalisation
+rule stated in `repos/trending.md` this pass. `git ls-remote --exit-code`: **17/17 live, 2/2 invented
+controls dead.**
+
+### The substrate — permissive tier (vendorable)
+
+| repo | role on the plane | licence (from bytes) | ★ | default branch push |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **the reference C2PA SDK** (Rust) | ⚠️ badge `NOASSERTION` → **MIT OR Apache-2.0**, dual split files (1,083 B / 11,335 B) | 467 | 2026-12-11 |
+| [contentauth/c2patool](https://github.com/contentauth/c2patool) | **CLI: sign, inspect, validate manifests** — the cheapest executable entry point | **Apache-2.0** 9,977 B *(+ MIT, dual)* | 184 | 2026-12-11 |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | Python bindings to the Rust SDK | **MIT OR Apache-2.0**, dual | 112 | 2026-12-11 |
+| [contentauth/c2pa-js](https://github.com/contentauth/c2pa-js) | browser/Node verification and display | **MIT** 1,020 B | 48 | 2026-12-09 |
+| [ShieldMnt/invisible-watermark](https://github.com/ShieldMnt/invisible-watermark) | **blind image watermarking** — the *implicit label* China and Korea require | **MIT** 1,020 B | **1,994** | — |
+| [facebookresearch/content-seal](https://github.com/facebookresearch/content-seal) | **multimodal invisible watermarking** (audio, image, video) — Meta's successor to `videoseal`/`audioseal`, both already in this file | **MIT** 1,020 B | 245 | — |
+| [IntelLabs/atlas-cli](https://github.com/IntelLabs/atlas-cli) | create / manage / **verify** C2PA manifests | **Apache-2.0** 9,977 B | 24 | 2026-12-01 |
+| [aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws](https://github.com/aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws) | deployable reference architecture for signing at scale | **MIT-0** — **796 B / `35fc34e76861`**, new constant for this KB | 18 | 2026-12-06 |
+| [digimarc-corp/c2pa-content-credentials-extension](https://github.com/digimarc-corp/c2pa-content-credentials-extension) | browser extension reading Content Credentials | **MIT** 1,020 B | 29 | 2026-06-16 |
+
+### The normative tier — the vocabulary is FREE, which is the plane's defining economic fact
+
+| repo | what it is | licence | ★ |
+|---|---|---|---|
+| [c2pa-org/specifications](https://github.com/c2pa-org/specifications) | **the C2PA specification itself** (v2.5, Oct 2026) | **CC-BY-4.0** — **16,723 B / `fadd2d86d1b7`**, new constant for this KB | 217 |
+| [c2pa-org/conformance-public](https://github.com/c2pa-org/conformance-public) | the conformance programme in the open | **CC-BY-4.0** | 55 |
+| [c2pa-org/softbinding-algorithm-list](https://github.com/c2pa-org/softbinding-algorithm-list) | registered soft-binding (watermark) algorithms | **CC-BY-4.0** | 38 |
+| [c2pa-org/public-testfiles](https://github.com/c2pa-org/public-testfiles) | conformance test assets | ⚠️ **CC-BY-SA-4.0** — **ShareAlike: derivatives of the test corpus inherit it** | 38 |
+
+🥇 **This is the third form of the content law, and it is NEW.** `media`'s identifiers (ISRC, EIDR,
+ISWC) are **owned vocabularies behind registration agencies that charge**; pass 98 found ownership
+data where the vocabulary was open and the gate was **register access**. Here the vocabulary is
+**CC-BY-4.0 and free to redistribute**, and the gate is neither: **it is a PKI trust list.** A
+manifest you sign is only *Valid*; it is *Trusted* only if your certificate chains to the **C2PA
+Trust List** — and the **Interim Trust List was FROZEN on 2026-01-01** (no new certificates, existing
+ones kept for legacy). ⇒ 📌 **The spec costs nothing, the SDK costs nothing, and the signing identity
+is a membership you must be admitted to.** Sell the layer that connects to **the client's own
+certificate**, exactly as healthcare p33 concluded for GS1 prefixes — never a product that ships
+yours (`P331`).
+
+### The platform tier — **not empty, but empty of the duty**
+
+| platform | what it is | licence (from bytes) | ★ | can it discharge the labelling duty? |
+|---|---|---|---|---|
+| [superdesk/superdesk](https://github.com/superdesk/superdesk) | end-to-end newsroom production & publishing | **AGPL-3.0** 33,447 B | 761 | **No.** Deploy at arm's length. |
+| [nuxeo/nuxeo](https://github.com/nuxeo/nuxeo) | content-management platform for business apps | **Apache-2.0** 9,977 B | 709 | **No** — but it is the only *permissive* platform here, so it is the one to extend. |
+| [alchemy-fr/Phraseanet](https://github.com/alchemy-fr/Phraseanet) | DAM | ⚠️ badge `NOASSERTION` → **AGPL-3.0** 34,243 B | 277 | **No.** |
+| [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | publishing / membership platform | **MIT** 1,020 B | 56,021 | **No.** |
+| [directus/directus](https://github.com/directus/directus) | headless CMS over any database | 🔴 badge `NOASSERTION` → **"Monospace Sustainable Core License 1.0"**, 4,481 B, **prohibits Competing Use + forbids circumventing the licence key** | 39,005 | **No**, and see the licence before proposing it. |
+| [strapi/strapi](https://github.com/strapi/strapi) | headless CMS | ⚠️ badge `NOASSERTION` → **MIT Expat EXCEPT anything under `ee/`**, which is Enterprise-licensed | 73,618 | **No.** Directory-scoped grant. |
+| [pimcore/pimcore](https://github.com/pimcore/pimcore) | PIM / MDM / DAM / DXP | 🔴 **no root licence file on the default branch** — unreadable (`G99-6`) | 3,897 | **No**, and unquotable until the licence is located. |
+
+🔴 **`99-P4` scored PARTIAL on this table and BOTH readings are published, because the convenient one
+is the misleading one.** *Reading A (the plane):* the platform tier is **empty** — zero deployable
+systems implement the labelling obligation, so there is nothing to fork and the duty layer is
+greenfield. *Reading B (media generally):* the platform tier is **large and old** — seven real
+platforms, 174,000★ between them — so an engagement **integrates** rather than builds. **Both are
+true and they imply the same proposal: extend a platform you did not write with a duty layer nobody
+has written.** `nuxeo` (Apache-2.0) is the only permissive candidate; everything else is copyleft,
+source-available, or unreadable.
+
+### Proven absences (not inferences)
+
+- **`c2pa sign manifest` = 10 repositories** (`Trend 340`)**.** The *write* path — the one a compliance deliverable
+  needs — is a ten-repo population against 1,888 removal tools.
+- **`digitalSourceType` = 6 repositories.** The IPTC property the Commission's own guidance points at
+  for declaring how content was made exists in **six** repositories on GitHub.
+- **No jurisdiction-to-label mapping exists in any licence or any language.** Searched
+  `"AI disclosure tracking"`, `"labelling obligation tracking"`, `"synthetic content tracking"` —
+  **0 / 0 / 0**, with invented controls also 0/0.
+- **No LATAM-origin repository on this plane**, consistent with every prior pass in this KB and with
+  `healthcare` p33's LATAM census of zero.
+- **`pimcore/pimcore` has no readable root licence** — recorded as a gap, not inferred as GPL.
+
+### The licence shape of this layer — the number to quote
+
+**Pipeline/substrate tier: 13 of 13 permissive** (MIT, MIT-0, Apache-2.0, or dual MIT-OR-Apache) —
+**100 %**, the cleanest tier this KB has measured. **Normative tier: 4 of 4 Creative Commons**, one of
+them **ShareAlike**. **Platform tier: 1 permissive, 3 copyleft, 2 source-available/carve-out,
+1 unreadable.**
+
+⇒ 📌 **Pass 97's structural law (pipeline permissive, platform copyleft) HOLDS, and more sharply than
+anywhere yet: the half you vendor is 100 % permissive and the half you deploy is 0 % safe to
+redistribute.** ⚠️ **And the `media` rule the inherited brief insisted on — "ask which licence covers
+the half the client KEEPS" — bites twice here: `c2pa-org/public-testfiles` is **CC-BY-SA-4.0**, so a
+derived conformance corpus you hand a client is ShareAlike; and Directus's **Competing Use**
+prohibition constrains what you may productise, not merely what you may copy.

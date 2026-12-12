@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -5090,3 +5090,53 @@ expect to rewrite rather than upgrade it. **Then build the two things nobody has
 outlet→legal-entity mapping and the threshold check.** That is the whole product, and the licence
 line runs exactly where `Trend 324` puts it — **permissive pipeline inside the client, copyleft
 platforms beside it.**
+
+## Pass 99 (2026-12-12) — vertical platforms under the AI-content disclosure plane: **seven real, customisable platforms and 174,000★ between them, and NOT ONE can answer "which label does this asset need in this country" — the customisation target is unambiguous and it is the same one in all seven**
+
+Everything below is a **real, deployable, customisable system** verified live this pass
+(`git ls-remote --exit-code`), with its licence **read from bytes**, not from the GitHub badge — which
+was wrong or absent on **four of the seven**.
+
+### The platforms that can carry a credential
+
+| platform | vertical role | licence (from bytes) | ★ | AI-on-top customisation |
+|---|---|---|---|---|
+| [**nuxeo/nuxeo**](https://github.com/nuxeo/nuxeo) | content-management platform for business applications | **Apache-2.0** — 9,977 B / `193068e46019` | 709 | 🥇 **The recommendation.** The only **permissive** platform in the set, so a duty layer built on it is vendorable and resellable. Extend the document model with a per-asset disclosure record. |
+| [**superdesk/superdesk**](https://github.com/superdesk/superdesk) | end-to-end **newsroom** creation, curation, production and publishing | **AGPL-3.0** — 33,447 B / `9beab70a2fed` | 761 | The best *editorial* fit on the plane — Art. 50(4)'s "substantive human editorial review" exemption is literally a newsroom workflow state. ⚠️ **Network copyleft: deploy at arm's length, keep the duty layer a separate service.** |
+| [**alchemy-fr/Phraseanet**](https://github.com/alchemy-fr/Phraseanet) | digital asset management (PHP) | ⚠️ badge `NOASSERTION` → **AGPL-3.0**, 34,243 B / `f4204b616461` | 277 | Asset-level provenance fields; same copyleft caveat. |
+| [**TryGhost/Ghost**](https://github.com/TryGhost/Ghost) | independent publishing, memberships, newsletters | **MIT** — 1,020 B / `fe2a9817987f` | 56,021 | Permissive and simple. Right for a publisher-side **visible-label** deliverable; no asset pipeline. |
+| [**pimcore/pimcore**](https://github.com/pimcore/pimcore) | PIM / MDM / DAM / DXP / commerce | 🔴 **no root licence file on the default branch — UNREADABLE** | 3,897 | ⚠️ **Do not put this in a proposal until the grant is located (`G99-6`).** Technically the richest asset model in the set; legally unquotable today. |
+| [**directus/directus**](https://github.com/directus/directus) | headless CMS over an existing database | 🔴 badge `NOASSERTION` → **"Monospace Sustainable Core License, Version 1.0"**, 4,481 B | 39,005 | **Permitted** for a client's own internal system; **prohibited** for anything that is a *Competing Use*, and **you may not circumvent the licence key**. Read the four quoted clauses in `repos/trending.md` before proposing it. |
+| [**strapi/strapi**](https://github.com/strapi/strapi) | headless CMS | ⚠️ badge `NOASSERTION` → **MIT Expat, EXCEPT everything under an `ee/` directory** (Enterprise) | 73,618 | Fine on the Community Edition. 🔴 **The carve-out is by DIRECTORY PATH, so "is Strapi MIT?" has no single answer — it depends which files you ship.** |
+
+### The purpose-built tools that are NOT platforms but are the pieces you bolt on
+
+| tool | licence | ★ | why it belongs in a vertical build |
+|---|---|---|---|
+| [contentauth/c2patool](https://github.com/contentauth/c2patool) | **Apache-2.0** (+MIT, dual) | 184 | The sign/inspect/validate CLI. Shell out to it from any of the seven platforms above. |
+| [IntelLabs/atlas-cli](https://github.com/IntelLabs/atlas-cli) | **Apache-2.0** | 24 | Manifest lifecycle management, scriptable. |
+| [Security4Media/c2pa-video-player](https://github.com/Security4Media/c2pa-video-player) | **Apache-2.0** | 7 | Drop-in **viewer-facing** trust display for video — the "explicit label" surface. |
+| [ShieldMnt/invisible-watermark](https://github.com/ShieldMnt/invisible-watermark) | **MIT** | 1,994 | The implicit/embedded label. |
+| [facebookresearch/content-seal](https://github.com/facebookresearch/content-seal) | **MIT** | 245 | Implicit label across audio, image and video in one framework. |
+
+### 🪦 What does NOT exist, stated plainly so it cannot be mistaken for coverage
+
+- 🔴 **No vertical platform — open source or otherwise — implements the labelling duty.** Searched
+  the DAM/CMS/newsroom space directly; the three "self-hosted DAM" repositories that surfaced by name
+  (`sebastienrousseau/cloudcdn.pro` 6★, `oskarc/AssetHub` 3★, `scervera/d-cubby` 0★) are **too small
+  to propose** and none mentions provenance. **The gap is the jurisdiction→label decision and the
+  audit record, in all seven platforms equally.**
+- 🔴 **No "AI labelling" vertical product exists as open source.** `"AI label" compliance` = **20**
+  repositories, `GB 45438` (China's **mandatory national standard**) = **16**, and
+  `digitalSourceType` = **6**. There is nothing to fork.
+- 🔴 **No LATAM-origin platform or tool on this plane.** Nth consecutive pass; recorded as a measured
+  absence, not as an inference.
+- ⚠️ **No MEA platform, regulation or tooling measured at all** (`G99-9`) — this is a declared blank,
+  not coverage.
+
+📌 **THE VERTICAL INSTRUCTION: pick the platform by its LICENCE, not by its feature list, because
+every one of the seven is missing the identical feature.** The duty layer you build is the same
+~400 lines of policy table and evidence log whichever you choose — so choose the one whose grant lets
+you keep selling it. **That is `nuxeo` (Apache-2.0) for a product, `superdesk` (AGPL, at arm's
+length) for a newsroom engagement, and `Ghost` (MIT) for a publisher front end.** ⚠️ **Not
+`directus`, if the deliverable is anything you intend to productise.**

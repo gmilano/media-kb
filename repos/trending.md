@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -10,6 +10,96 @@ updated: 2026-12-11
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+
+## 2026-12-12 — pass 99: **`NOASSERTION` just appeared in its MOST PERMISSIVE possible form — a dual MIT-OR-Apache grant where the licensee CHOOSES — which closes healthcare's "NOASSERTION has no direction" loop from the opposite end in a single pass**
+
+The instrument half of pass 99. Every licence below was read **from bytes** over
+`raw.githubusercontent.com` today. GitHub's licence metadata was **wrong or absent on 6 of the
+~30 repositories probed**.
+
+### 🥇🥇 The headline: the badge that hid a prohibition last pass is hiding a FREE CHOICE this pass
+
+`healthcare` pass 33 found `NOASSERTION` concealing **PolyForm Noncommercial** — a prohibition on the
+plane's single most important artefact. This pass finds the same badge on
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs), the reference C2PA SDK, and the cause
+is the **opposite extreme**:
+
+- **no `LICENSE` file at all**
+- `LICENSE-MIT` — **1,083 B raw**, classifies MIT, normalises to **1,020 B / `fe2a9817987f`**
+- `LICENSE-APACHE` — **11,335 B raw**, classifies Apache-2.0, normalises to **9,977 B / `193068e46019`**
+
+**Dual-licensed MIT *OR* Apache-2.0, the Rust-ecosystem convention: the licensee picks.** That is the
+most permissive state a dependency can be in — strictly better for a client than either licence alone,
+because it lets the client choose the patent grant or the brevity as their counsel prefers.
+
+⇒ 📌 **`NOASSERTION` is now measured, in two consecutive passes, concealing the WORST case
+(a non-commercial prohibition) and the BEST case (a free choice of two permissive grants).** It is a
+**parse failure, not a risk signal, and it has no direction whatsoever.** 🔴 **A procurement gate that
+auto-rejects `NOASSERTION` rejects the reference implementation of the standard the client is legally
+obliged to implement.** Combined with pass 98's inversion (`NOASSERTION` correlates with *more* legal
+care), the fleet instruction is now unambiguous: **never gate on the badge; gate on the bytes.**
+
+### New causes of `NOASSERTION` added to the register this pass
+
+| cause | exemplar | what the bytes say | why the API fails |
+|---|---|---|---|
+| **Dual grant in split files** | `contentauth/{c2pa-rs,c2patool,c2pa-python,c2pa-mcp}` | `LICENSE-MIT` **+** `LICENSE-APACHE`, no `LICENSE` | no single file to classify; the OR is structural |
+| **Directory-scoped carve-out** | [`strapi/strapi`](https://github.com/strapi/strapi) | MIT Expat **except** anything under an `ee/` directory, which is Enterprise-licensed | one file, two grants, split **by path** |
+| **Bespoke source-available licence** | [`directus/directus`](https://github.com/directus/directus) | **"Monospace Sustainable Core License 1.0"**, 4,481 B | not an SPDX identifier at all |
+| **No root licence file on the default branch** | [`pimcore/pimcore`](https://github.com/pimcore/pimcore) | nothing at `LICENSE`, `license`, `LICENSE.md`, `COPYING` | nothing to read (`G99-6`) |
+
+🔴 **And a defect in MY OWN probe, found by executing it rather than predicting it:
+`raw.githubusercontent.com` is CASE-SENSITIVE.** My candidate list carried `LICENSE` but not
+`license`, so Directus came back "NO LICENSE FILE" — and Directus is precisely the one whose licence
+*restricts what a consultancy may do*. ⇒ **Probe both cases. A false "no licence" reads as
+"unencumbered" and it is the most dangerous possible misread.**
+
+### 🔴 The one vertical on this list that constrains client work, in its own words
+
+[`directus/directus`](https://github.com/directus/directus) — 39,005★, **"Monospace Sustainable Core
+License, Version 1.0"**, 4,481 B, read by bytes:
+
+- *"A Permitted Purpose is any purpose other than a **Competing Use**"*
+- *"A **Competing Use** means making the Software available to any party … that competes with the…"*
+- *"You **must not** move, change, disable or circumvent the **license key** functionality"*
+- non-commercial education and non-commercial research are carved out as permitted
+
+⇒ **Building a client's own internal system on Directus is a Permitted Purpose. Building a
+productised offering that competes with Directus is not — and the licence-key clause means you may
+not engineer around the gate.** This is the `media` cultural norm the inherited brief warned about,
+landing exactly where predicted, on the highest-starred vertical in the set.
+
+### Constants under THIS pass's stated rule — and the rule is stated, per pass 98's standing order
+
+**Rule used below:** drop lines matching `^\s*(©|\(c\)|copyright)`, **drop a standalone licence-title
+line**, strip leading `#` markers, drop a `Required Notice` line, collapse all whitespace to single
+spaces, trim. *(This is pass 98's corrected rule, re-implemented; see `Trend 342` and the confession in
+`agents/trending.md` for the cost of not reading it first.)*
+
+| licence | raw sizes seen | normalised | sha-12 | converges |
+|---|---|---|---|---|
+| **MIT** | 1,061 · 1,065 · 1,066 · 1,071 · 1,083 | **1,020 B** | **`fe2a9817987f`** | ✅ **12 / 12 repos, 12 owners, 5 raw sizes** — replicates pass 98 and healthcare p33 |
+| **Apache-2.0** | **11,335** · **11,357** | **9,977 B** | **`193068e46019`** | ✅ **9 / 9 repos** across two raw sizes |
+| **MIT-0** | 946 B | **796 B** | **`35fc34e76861`** | 1 repo — **new to this KB**, and it proves the probe separates MIT-0 from MIT instead of collapsing them |
+| **CC-BY-4.0** | 18,650 B | **16,723 B** | **`fadd2d86d1b7`** | 1 repo (`c2pa-org/specifications`) — **new to this KB** |
+
+🔬 **An honest limit of my own rule, stated rather than hidden: it converges MIT and Apache-2.0 and
+does NOT converge AGPL-3.0** (`Trend 344`)**.** Three AGPL files gave **three different** normalised values —
+`numbersprotocol/pyc2pa` **34,041 B / `d5936fd47ff4`**, `alchemy-fr/Phraseanet` **34,243 B /
+`f4204b616461`**, `superdesk/superdesk` **33,447 B / `9beab70a2fed`** — from raw 35,147 / ~35.3k /
+~34.5k. ⚠️ **I am NOT reporting these as rival constants and NOT reconciling them against pass 98's
+AGPL figure (33,690 B / `2cd0fb7883a3`), because that figure was computed under a different collapse
+rule and the comparison would be meaningless.** `G99-7`. ⇒ **The long licences need a prefix
+comparison, exactly as pass 98 concluded for Apache's missing appendix — equality is the wrong test.**
+
+### Repos verified live this pass
+
+**17 / 17 handles LIVE under `git ls-remote --exit-code`, with 2 / 2 invented controls correctly
+DEAD** (`this-org-does-not-exist-991/invented-control-repo`,
+`contentauth/no-such-repo-control-991`). ⚠️ **`financial` `T256` still holds: `curl -sI
+https://github.com/<slug>` does NOT discriminate — `ls-remote` does.** `gh api users/{login}` and
+`gh api repos/{owner}/{repo}` remain **403** for unattached repos, so `search/repositories` is still
+the only metadata channel and every census here is **"the population visible to search"**.
 
 ## 2026-12-11 — pass 98: **a published hash constant without its normalisation rule is not a constant — this KB's MIT invariant does not reproduce, healthcare's does (11/11), and the WRONG rule produced a STABLE hash**
 

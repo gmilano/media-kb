@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -3239,6 +3239,51 @@ not vendor it.
 so **neither the Public Notice nor § 73.3615 was read**. The waiver is the most sellable date of this
 pass and it rests on a single secondary summary — **`G98-1`, and the cheapest high-value gap in the
 register.**
+
+#### Pass 99 (2026-12-12) — the AI-content disclosure & labelling plane in North America: **no federal labelling duty exists, one state wrote the rule and then DELIBERATELY RE-DATED IT TO MATCH BRUSSELS — and the only duty on this plane that creates a platform-side engineering obligation lands 2027-01-01**
+
+**What the duty is.** There is **no US federal AI-content labelling duty.** The plane is
+state-level, and California is the whole of it in practice:
+
+- **SB 942 (California AI Transparency Act)**, as enacted in 2024, set an operative date of
+  **2026-01-01**. **AB 853**, signed **2025-10-13**, moved the chapter-wide operative date to
+  **2026-08-02** — **the same day Article 50 began to apply, and sources state the alignment was
+  deliberate.** ⇒ 🥇 **A US state re-dated its own statute to the EU's calendar. For a multinational
+  client this is the single most useful fact on the plane: the EU and California deadlines are the
+  SAME DATE, so one programme serves both.**
+- **From 2027-01-01**, AB 853 adds a duty on **generative-AI hosting platforms and large online
+  platforms to DETECT provenance data in content they distribute and DISPLAY it to users.**
+- **From 2028-01-01**, **capture-device manufacturers** (cameras, phones) must enable provenance
+  disclosure by default.
+- ⚠️ Later amendments (**SB 1000**, **AB 2713**) are reported but unverified against primary text
+  (`G99-5`).
+
+**Why this region is structurally different.** The 2027 duty is **read-side, not write-side** — it
+obliges a platform to *detect and display* someone else's provenance data. **Every other regime on
+this plane obliges the producer to mark.** That inverts the build: the deliverable is a
+**verification-and-display pipeline at ingest**, not a signing pipeline at export.
+
+**Opportunities by region — North America.**
+**(a)** 🥇 **The platform detect-and-display pipeline (`P329` read path), scoped to 2027-01-01.**
+This is the only dated, platform-side obligation on the plane and it has off-the-shelf parts:
+[`contentauth/c2pa-js`](https://github.com/contentauth/c2pa-js) (MIT, 48★) for browser verification,
+[`Security4Media/c2pa-video-player`](https://github.com/Security4Media/c2pa-video-player)
+(Apache-2.0, 7★) for video trust display, and
+[`IntelLabs/atlas-cli`](https://github.com/IntelLabs/atlas-cli) (Apache-2.0, 24★) server-side.
+**A client with a UGC surface has thirteen months and no reference implementation.**
+**(b)** **The dual-deadline programme.** Because California and the EU share **2026-08-02**, sell one
+compliance programme with two reporting outputs rather than two projects (`P330`).
+**(c)** **Capture-device provenance (2028-01-01)** is a hardware-adjacent brief that almost nobody is
+scoping yet; the C2PA spec already covers capture assertions.
+**(d)** ⚠️ **What NOT to sell here: urgency on the write side.** The marking duty for providers is
+already operative, so this is **remediation and evidence**, not a race to a deadline — the same
+distinction `healthcare` p33 drew for GUDID, where the oldest mandate on earth had the least
+sellable urgency.
+
+⚠️ **NOT CITABLE.** Every date above is **secondary** — law-firm notes and trackers, no reading of
+`leginfo.legislature.ca.gov` (`G99-1`, `G99-5`). Several secondary sources **still print the
+superseded 2026-01-01 date**, which is itself a warning about this plane's source quality. No
+federal instrument was located; the absence is measured, not inferred.
 
 ### EMEA
 
@@ -6918,6 +6963,55 @@ live database" and the DIRECTION is confirmed by two independent sources, but NO
 `www.europarl.europa.eu`, `www.cnam.ie` and `eur-lex.europa.eu` are all refused by this session's
 network settings, so **no primary text and no regulator page was read.**
 
+#### Pass 99 (2026-12-12) — the AI-content disclosure & labelling plane in EMEA: **the duty is IN FORCE and its final grace period expired on 2026-12-02 — TEN DAYS before this pass — which makes this the most immediately sellable deadline this KB has ever recorded in the present tense**
+
+**What the duty is.** **Article 50 of the EU AI Act has applied since 2026-08-02.**
+
+- **Art. 50(2) — providers.** Output of generative systems (synthetic audio, image, video, text) must
+  be **marked in a machine-readable format and detectable as artificially generated or manipulated.**
+- **Art. 50(4) — deployers.** Must **disclose** deepfakes and AI-generated text on matters of public
+  interest — **unless** the content underwent **substantive human editorial review with a person
+  assuming editorial responsibility.** ⇒ 📌 **That exemption is a newsroom workflow state with a
+  named human attached, which is why it is buildable (`P333`).**
+- 🔴 **The grace period is over.** Systems placed on the market **before 2026-08-02** had until
+  **2026-12-02** to meet the marking and detection obligation. **That date fell ten days before this
+  pass.** Any legacy generative system still unmarked is **now non-compliant**, not in transition.
+- **Penalties: up to €15 million or 3 % of worldwide annual turnover, whichever is higher.**
+- **Compliance route.** The Commission adopted **final guidelines on Art. 50 on 2026-07-20** and
+  found the voluntary **Code of Practice on Transparency of AI-Generated Content** *adequate*; it
+  includes labelling icons. Providers who skip the Code must demonstrate **equivalent** compliance.
+- **No retroactivity:** content generated before 2026-08-02 need not be labelled.
+
+**Opportunities by region — EMEA.**
+**(a)** 🥇 **The expired-grace remediation audit, and it is sellable this week.** The population is
+precisely defined — *generative systems placed on the EU market before 2026-08-02* — and the duty on
+them became unconditional on **2026-12-02**. **Deliverable: an inventory of pre-cutoff systems, a
+marking gap assessment, and the remediation plan.** Nothing in this needs new research; it needs the
+policy table (`P330`) and the signing pipeline (`P329`).
+**(b)** **The Code-of-Practice conformance route versus the "equivalent means" route.** A client that
+declines the Code must *prove* equivalence — an evidence-generation problem, which is the one thing
+this plane has no tooling for anywhere (`"labelling obligation tracking"` = **0 repositories**).
+**(c)** **The Art. 50(4) editorial-responsibility ledger on a newsroom platform** —
+[`superdesk/superdesk`](https://github.com/superdesk/superdesk) (AGPL-3.0, 761★) at arm's length, or
+[`nuxeo/nuxeo`](https://github.com/nuxeo/nuxeo) (Apache-2.0, 709★) if the result must be
+productised (`P333`).
+**(d)** **Pair it with California**, which shares the **2026-08-02** date by design — one programme,
+two outputs.
+
+**Where the European market actually is, for context rather than duty.** The Commission's **Apply AI
+Strategy** (October 2025) targets sectoral adoption and its own outlook calls uptake **uneven across
+audiovisual and media**; a **May 2026 imec-SMIT (VUB)** mapping finds European media most active at
+the **application layer** (archive search, newsroom productivity, audience products) and warns that
+**smaller and regional players risk being left behind**; **DPP's European Media Trends 2026** names AI
+the dominant driver and reports **a quarter of European media companies shifting toward in-house
+build**. ⇒ **A regional/mid-size broadcaster is the ideal buyer here: obliged by Art. 50, short of
+in-house capacity, and explicitly flagged as at risk of falling behind.**
+
+⚠️ **NOT CITABLE.** The dates, the penalty figures and the Code's adequacy are **secondary** —
+law-firm notes plus Commission *summaries*, with **no primary reading of the guidelines text or the
+Code itself** (`G99-1`). The **2026-12-02** expiry is the most actionable claim in this pass and it
+is the one most in need of primary verification before it goes in front of a client.
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -10513,6 +10607,60 @@ law** — recorded as `G98-3`, not as a finding. Japan's February-2026 easing is
 confirmed in force**; Korea's caps carry **no 2026 confirmation**; the Australian source is roughly
 **eleven years old**. **No regulator page (MIB, MeitY, MIC, KCC, ACMA) was reachable from this
 environment.**
+
+#### Pass 99 (2026-12-12) — the AI-content disclosure & labelling plane in APAC: **the strongest in-force labelling regime on earth, the ONLY one with a mandatory national TECHNICAL standard — and ZERO reference implementations, which is the largest product gap on this plane**
+
+**What the duty is.** APAC does not merely regulate this plane; it specifies it.
+
+- **China — Measures for Labelling AI-Generated Synthetic Content, effective 2025-09-01.** Issued by
+  the **CAC** with MIIT, the Ministry of Public Security and the NRTA. They require **two** labels:
+  - an **explicit** label — human-perceptible, e.g. an "AI-Generated" notice at the start, end or
+    another appropriate position;
+  - an **implicit** label — machine-readable metadata carrying **the provider name, a content
+    reference number, and a watermark where feasible**.
+  Scope covers **text, images, audio, video and virtual scenes**. **Platforms must verify and
+  preserve labels; users must declare AI-generated material; removing or forging a label is
+  prohibited.** 🥇 **Backed by mandatory national standard `GB 45438-2025` — the only binding
+  technical specification on this entire plane.** Enforcement is reported as running since **November
+  2025**.
+- **South Korea — AI Framework Act, in force 2026-01-22.** **Art. 31** obliges an operator providing
+  generative AI to indicate AI-generated output, by **human-perceptible label or machine-readable
+  metadata/watermark**, with a **stricter rule for synthetic media indistinguishable from reality**
+  and a possible exception for **artistic works** where labelling would undermine the experience.
+  **Method varies by channel:** in-service a UI or logo may suffice; content *leaving* the service
+  needs a visible/audible mark or metadata. **Ordinary users uploading to social networks are NOT
+  under the obligation.** ⚠️ **Fines are suspended until approximately 2027-01-22**, and an
+  amendment extending duties to users creating deepfakes is **in drafting**.
+
+**Why this is the biggest opportunity on the plane.** 🔴 **The most prescriptive regime on earth has
+the thinnest code layer:** `GB 45438` returns **16** repositories on GitHub, `c2pa sign manifest`
+returns **10**, and **no APAC-origin implementation of the dual-label requirement was found at all.**
+**A mandatory technical standard with no reference implementation is a specification waiting for a
+vendor.**
+
+**Opportunities by region — APAC.**
+**(a)** 🥇 **The China dual-label gate (`P332`).** An emitter producing **both** labels, plus the
+part clients will actually pay for: **a preservation test matrix proving the implicit label survives
+the platform's own transcode pipeline** — which is where embedded marks die. Add the
+**content-reference-number registry**, which must be stable and resolvable.
+**(b)** **The platform-side verify-and-preserve gate.** China obliges *platforms* to check and
+preserve labels. That is an ingest-gate product, and it shares its parts with California's
+2027 detect-and-display duty — **one pipeline, two jurisdictions.**
+**(c)** **Korea's channel-dependent method** is a clean policy-table row (`P330`): the required
+artefact changes depending on whether content stays in-service or leaves it. **And the fine
+suspension to ~2027-01-22 is a selling window, not a reprieve** — the duty is in force now, so
+evidence built during the suspension is what protects the client after it.
+**(d)** ⚠️ **Build on permissive parts only.** The embedding primitives are
+[`ShieldMnt/invisible-watermark`](https://github.com/ShieldMnt/invisible-watermark) (MIT, 1,994★) and
+[`facebookresearch/content-seal`](https://github.com/facebookresearch/content-seal) (MIT, 245★).
+🔴 **Do not propose watermark-only compliance** — `XuandongZhao/WatermarkAttacker` (MIT, 283★,
+NeurIPS 2024) proves it removable; pair it with the manifest (`P329`).
+
+⚠️ **NOT CITABLE.** All of the above is **secondary**: no CAC publication, no MSIT page, no reading
+of **`GB 45438-2025`** itself (`G99-8`) — and that standard is the actual build specification, so
+**obtain the text before committing to a payload format.** Korea's article number is cited as **31**
+by most sources and **36** by one (`G99-4`). The China enforcement examples are
+**not independently confirmed**.
 
 ### LATAM
 
@@ -14221,6 +14369,64 @@ guidance.
 ⚠️ **All of the above is SECONDARY** (trade press, NGO and law-firm sources). **Brazil's per-source
 claims, Argentina's law status, and Mexico's caps are each single-source**, and **`www.gov.br`-class
 regulator hosts were not reachable.** Treat every date here as unverified.
+
+#### Pass 99 (2026-12-12) — the AI-content disclosure & labelling plane in LATAM: **there is NO general labelling duty, the framework bill has been stalled for two years — and yet Brazil has THREE in-force instruments, one of which carries a TWO-HOUR removal clock. The error to avoid is selling the general duty; the opportunity is the narrow one that is already law.**
+
+**What the duty is — and is not.**
+
+- 🔴 **No general AI-content labelling duty is in force anywhere in LATAM.** **PL 2338/2023** passed
+  the **Senate on 2024-12-10** and went to the Chamber on **2025-03-17**; a legislative record checked
+  **2026-11-15** still showed it *awaiting the rapporteur's report*. The rapporteur said the vote
+  follows the October elections; earlier expectations of a first-half-2026 vote were **missed**. The
+  government's companion **PL 6237/2025** was attached to it on **2026-03-19**. **If the Chamber
+  amends it, it returns to the Senate.** The bill *would* include labelling of AI-generated or
+  modified content — **it is not enacted.**
+- ✅ **But Brazil has narrow duties that ARE in force:**
+  - **TSE Resolution 23.755 (2026-03-02)** — updated AI rules for the **2026 elections**; labelling
+    applies to **election advertising**. **This is the only in-force AI-labelling duty measured in
+    the region.**
+  - **Decree 12,976/2026** — bans AI-generated or altered **intimate content** and requires
+    **removal within two hours of notice.** 🥇 **A two-hour clock is an operational SLA, not a policy
+    position — it is the hardest engineering requirement in the region.**
+  - **Law 15.487 (2026-08-06)** — criminalises AI-simulated child sexual abuse material.
+
+**The error this pass is explicitly guarding against.** 🔴 **Do NOT sell a general AI-labelling
+compliance programme into Brazil.** The general duty does not exist yet. This is the exact mistake
+the fleet has now made three times — `financial` pass 33 aiming a reserves dossier at Brazil,
+`legal` pass 37 aiming an Annex III dossier at a private firm, and `healthcare` p33 aiming a SIUD
+submission pipeline at a country whose transmission duty starts years after its marking duty.
+⇒ 📌 **In Brazil today the plane's sellable artefacts are an ELECTORAL-CHANNEL labeller and a
+TWO-HOUR TAKEDOWN pipeline. Not a general labelling platform.**
+
+**Opportunities by region — LATAM.**
+**(a)** 🥇 **The two-hour notice-to-removal pipeline (Decree 12,976/2026).** A two-hour SLA forces
+real engineering: intake, triage, hash-matching against the reported asset, removal propagation
+across CDN and caches, and an **evidence log proving the clock was met**. **The clock is the product**
+— and note that `healthcare` p33's rule applies: an SLA is enforceable, a vendor market estimate is
+not.
+**(b)** **The electoral-channel labeller (TSE Res. 23.755).** Narrow, dated, and real. It is the only
+in-force labelling duty in the region, so it is the only one a compliance proposal can honestly cite.
+**(c)** **Readiness, sold as readiness and not as compliance.** Newsroom adoption is running ahead of
+governance: Reuters Institute work cited by LatAm Journalism Review finds AI used mainly for
+**transcription, editing and product development**, with **formal internal policies adopted far less
+often than the tools**; **Listín Diario** (Dominican Republic) issued journalist AI guidelines in
+**January 2026** and Lima's **El Comercio** published an AI guide in early 2026; an **IAPA meeting in
+April 2026** named the gap between everyday use and absent institutional frameworks the main friction
+point. ⇒ **The honest LATAM engagement is an AI-use policy plus an evidence trail that will satisfy
+PL 2338 when it lands — sold as preparation, with the bill's non-enactment stated in writing.**
+**(d)** **Regional actors to work with rather than around:** **ADEPA** (Argentina, has published an AI
+tools-and-workflow guide), **FLIP** (Colombia), **SiPreBA + Heinrich Böll** (Argentina, a May 2026
+report on regulating AI in media), and **IFPIM's CTRL+J** convenings.
+
+🔴 **Measured absence: ZERO LATAM-origin repositories on this plane**, consistent with every prior
+pass in this KB and with `healthcare` p33's identical finding. **The region has duties and no code.**
+
+⚠️ **NOT CITABLE.** All instruments above are **secondary** — no ANPD, TSE or Planalto page was read
+(`G99-1`). Baker McKenzie's summary that **no Latin American country has a fully mature, harmonized
+AI regime** is the safest regional characterisation available. Mexico: an expert-committee plan was
+announced **September 2026** and **several bills are before Congress with none advanced** — recorded
+as movement, not duty. **No instrument was located for Chile, Colombia, Peru or Argentina on this
+plane**, and that is a measured blank rather than coverage.
 
 ## Globant positioning
 
@@ -20801,3 +21007,78 @@ the structural law** (pipeline **12 permissive / 1 copyleft**, platform **2 / 4*
 handles live under `git ls-remote --exit-code` with one invented control correctly dead**; and the
 **`repo:`-qualified search substitute for the blocked `repos/` endpoint, verified on 6 repositories
 and doubling as an existence check that caught three non-existent handles before they were written.**
+
+## Market size — pass 99 addendum (2026-12-12): **this plane has no market estimate, I did not look for one, and the refusal is the finding — its honest numbers are STATUTORY CONSTANTS and one SLA, all of which are enforceable in a way a vendor range is not**
+
+**No market figure is published here.** Searching for one would have returned the same vendor spread
+this file already records 40 times over for adjacent segments, at the same quality. Instead, the hard
+numbers on this plane are the ones a regulator or a statute fixes:
+
+| constant | value | jurisdiction | what it prices |
+|---|---|---|---|
+| **Art. 50 penalty ceiling** | **€15,000,000 or 3 % of worldwide annual turnover**, whichever is higher | EU | the cost of not marking |
+| **Art. 50 application date** | **2026-08-02** | EU | when the duty started |
+| **Art. 50 legacy grace expiry** | **2026-12-02** | EU | 🔴 **ten days before this pass** |
+| **California operative date** | **2026-08-02** (SB 942 as amended by AB 853) | US-CA | **the same date as the EU, by design** |
+| **California platform duty** | **2027-01-01** | US-CA | detect-and-display provenance |
+| **California device duty** | **2028-01-01** | US-CA | capture-device provenance by default |
+| **China effective date** | **2025-09-01** + mandatory standard **GB 45438-2025** | CN | the only binding *technical* spec |
+| **Korea effective date** | **2026-01-22**, fines suspended to ≈**2027-01-22** | KR | the selling window |
+| **Brazil removal clock** | **2 hours from notice** (Decree 12,976/2026) | BR | 🥇 **an operational SLA, the hardest number in LATAM** |
+| **C2PA Interim Trust List** | **FROZEN 2026-01-01** | Global | the signing-identity gate |
+
+⇒ 📌 **Quote the penalty ceiling and the dates, never a TAM.** ⚠️ **Every figure in this table is
+SECONDARY (`G99-1`).** The adjacent market numbers that *are* sized live in this file's pass 28
+addendum (age assurance, sized nine ways) and pass 93 (content classification, where two reports from
+one firm described two "different" markets 0.5 % apart) — **both are warnings, not sources.**
+
+**The one market-shaped number this pass did measure, and it is a star count, not a dollar.** The
+tooling that **defeats** this plane's duty carries **37,706★ across 11 repositories** in the top 30
+of the `C2PA` census, against **2,188★ across 15** for the tooling that discharges it — **17:1**, with
+a single removal tool at **30,275★** against the reference SDK's **467★** (**65:1**). ⚠️ **Stated as a
+ratio over the top-30-by-stars sample, not over the 1,511-row population (`G99-10`).**
+
+## Regional-insert pointer — pass 99 (2026-12-12): where this pass placed its AI-disclosure opportunities
+
+All four regional blocks were appended **at the end of their own region**, inside the single
+full-line `^## Opportunities by region$` anchor (asserted unique — **the loose substring matches 30
+times in this file, so an `str.index()` anchor would have corrupted it**), inserted **bottom-up** so
+earlier offsets stayed valid, and then each was **verified in code** by walking from the inserted
+heading up to its region heading: **4/4 correct, region census 1/1/1/1.**
+
+| region | block | the one-line finding |
+|---|---|---|
+| **North America** | `#### Pass 99 … in North America` | No federal duty; **California re-dated SB 942 to 2026-08-02 to match Brussels**, and its **2027-01-01** platform duty is **read-side**, inverting the build. |
+| **EMEA** | `#### Pass 99 … in EMEA` | 🥇 **In force, and the legacy grace expired 2026-12-02 — ten days before this pass.** The most immediately sellable deadline in this KB. |
+| **APAC** | `#### Pass 99 … in APAC` | The most prescriptive regime on earth (**two labels + `GB 45438-2025`**) and **zero reference implementations** — the plane's largest product gap. |
+| **LATAM** | `#### Pass 99 … in LATAM` | No general duty (**PL 2338 stalled two years**), but **three in-force Brazilian instruments**, one with a **two-hour removal clock**. |
+
+## Citability & gaps — pass 99 addendum (2026-12-12): the AI-content disclosure & labelling plane
+
+**🟢 Citable without reservation — measured first-party in this environment on 2026-12-12:** all
+**23** `search/repositories` counts (including the unmeasurability clause at **0/0/0**, now **9 for 9
+across industries**, and **two invented controls at 0/0**); **17/17** repository handles live under
+`git ls-remote --exit-code` with **2/2** invented controls correctly dead; every licence
+identification, each read from bytes (**MIT 1,020 B / `fe2a9817987f` ×12**, **Apache-2.0 9,977 B /
+`193068e46019` ×9**, **MIT-0 796 B / `35fc34e76861`**, **CC-BY-4.0 16,723 B / `fadd2d86d1b7`**); the
+four `NOASSERTION` causes; the quoted Directus and Strapi clauses; the noise table of `Trend 345`;
+and `contentauth/c2pa-mcp`'s one-day lifespan.
+
+**⚠️ Not citable:** every regulatory date, duty and penalty on this plane (**secondary only**,
+`G99-1` — no Commission text, CAC publication, MSIT page, California primary text or Brazilian
+instrument was read); the trust-list certificate counts **57 + 22** (one secondary source, `G99-3`);
+Korea's article number (**31 vs 36**, `G99-4`); California's **2027/2028** phases and the
+**SB 1000 / AB 2713** amendments (`G99-5`); the **17:1** ratio as a claim about all 1,511 repos
+(`G99-10`); `pimcore`'s licence in either direction (`G99-6`); and any market size for this plane.
+
+**🪦 Open gaps, cheapest first:** **`G99-3`** query the **C2PA Conformance Explorer** — one fetch,
+replaces a secondary certificate count · **`G99-2`** 🔴 **execute one repository — tenth consecutive
+pass without it**; `contentauth/c2patool` signing then validating a file from
+`c2pa-org/public-testfiles` would convert much of `P329` from inference to measurement ·
+**`G99-6`** locate `pimcore`'s licence · **`G99-8`** obtain **`GB 45438-2025`** — it is the actual
+build specification for the implicit label · **`G99-10`** read beyond the top 30 of the 1,511-row
+`C2PA` census · **`G99-4`**, **`G99-5`** primary-verify Korea's article and California's chain ·
+**`G99-7`** AGPL non-convergence under this pass's rule · **`G99-1`** 🔴 **sixth consecutive pass
+with no regulator in primary — do not re-probe them blindly; budget one primary fetch and spend it on
+the 2026-12-02 expiry, which is the most actionable claim here** · **`G99-9`** 🔴 **MEA: no platform,
+no tooling, no regulation measured — a declared blank, not coverage.**

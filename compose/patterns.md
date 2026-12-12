@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -15228,3 +15228,203 @@ On this plane the three repositories the API refuses to classify (`opencheck` MI
 short-form AGPL, `data-standard` Apache+GFDL) are **the three most legally careful ones**
 (`Trend 335`). **A rule that auto-rejects unclassified licences rejects the best-documented
 dependencies and keeps the careless ones.**
+
+## Pass 99 (2026-12-12) — recipes of the AI-content disclosure & synthetic-media labelling plane (P329–P334)
+
+Every repository named below was verified live this pass with `git ls-remote --exit-code` and every
+licence was **read from bytes**. ⚠️ **Read `P334` first if you are going to build any of the others** —
+it is the licence gate, and on this plane it caught four things a badge scanner approves.
+
+🔴 **The plane's one-line brief:** the standard, the SDKs and the embedding primitives are **all
+built, permissive and maintained**; the thing a client is legally obliged to produce — *which label
+does this asset need, in this country, and what proves we applied it* — **exists in zero
+repositories**. Every recipe here connects free substrate to that missing layer.
+
+## Pattern 329 — The tamper-evident pair: never sell the watermark alone, because a NeurIPS paper proves it is removable (Global)
+
+**Why this one first.** China and Korea name a *watermark or machine-readable metadata*; Art. 50(2)
+names *machine-readable marking*. So the statutes point at the **soft binding** — and
+[`XuandongZhao/WatermarkAttacker`](https://github.com/XuandongZhao/WatermarkAttacker) (MIT, 283★) is
+the NeurIPS 2024 code (`Trend 338`) proving invisible image watermarks are **provably removable** with generative
+AI. **The watermark is the artefact the law names; it is not the artefact that survives an
+adversary.** The engineering answer is to ship both layers and to be explicit about which one does
+which job.
+
+```
+asset in
+   |
+   +--> implicit label   ShieldMnt/invisible-watermark   MIT 1,020 B   1,994*   (image)
+   |                     facebookresearch/content-seal   MIT 1,020 B     245*   (audio+image+video)
+   |                        ^ satisfies the STATUTORY WORDING
+   |
+   +--> hard binding     contentauth/c2patool            Apache-2.0      184*
+   |                     contentauth/c2pa-rs             MIT OR Apache-2.0  467*
+   |                        ^ cryptographic manifest: REMOVAL BECOMES DETECTABLE
+   v
+verify on read        contentauth/c2pa-js            MIT      48*  (browser)
+                      Security4Media/c2pa-video-player Apache-2.0 7*  (video, renders trust state)
+                      IntelLabs/atlas-cli            Apache-2.0  24*  (manifest lifecycle)
+```
+
+**Wiring, concretely.** (1) Embed the soft binding **first**, because the C2PA manifest can reference
+the watermark as a soft-binding assertion — see
+[`c2pa-org/softbinding-algorithm-list`](https://github.com/c2pa-org/softbinding-algorithm-list)
+(CC-BY-4.0) for the registered algorithms. (2) Sign the manifest with `c2patool` using **the client's
+certificate** (`P331`). (3) On the read path, `c2pa-js` or `c2pa-video-player` resolves one of three
+states, and **the state names are the deliverable's vocabulary**: no manifest, *Valid* (intact but
+signer not on the trust list), *Trusted* (signer on the C2PA Trust List). (4) **The sellable
+sentence:** *"a stripped manifest fails validation loudly; a stripped watermark fails silently — so
+the manifest is your evidence that the watermark was removed."*
+**Deliverable:** a signing service, a verification widget, and a tamper report. **Do not promise the
+watermark is robust.** `G99-2`: nothing here has been executed yet, and `c2patool` against one file
+from `c2pa-org/public-testfiles` is the cheapest possible validation.
+
+## Pattern 330 — The jurisdiction→label policy table, which is the actual product because nobody has written it (Global; four outputs from one table)
+
+**The gap, measured.** `"AI disclosure tracking"`, `"labelling obligation tracking"` and
+`"synthetic content tracking"` return **0 / 0 / 0** repositories. `digitalSourceType` — the IPTC
+property the Commission's guidance points at — returns **6**. **There is nothing to fork.**
+
+**Build it as data, not code** (the lesson `P355`-family recipes keep re-learning): one row per
+`(jurisdiction, asset_class, distribution_channel)`, emitting a required-label set.
+
+```
+policy.yaml  (hand-maintained, legally reviewed, versioned)
+   |
+   |  EU        -> machine-readable mark  + deployer disclosure
+   |               EXEMPT if substantive human editorial review (Art. 50(4))  -> see P333
+   |  CN        -> EXPLICIT label (visible/audible) AND IMPLICIT label
+   |               implicit payload: provider name + content reference number [+ watermark]
+   |               mandatory technical standard: GB 45438-2025                -> see P332
+   |  KR        -> in-service: UI/logo may suffice
+   |               leaving the service: visible/audible OR metadata/watermark
+   |  US-CA     -> provenance data that platforms must DETECT and DISPLAY from 2027-01-01
+   |  BR        -> election advertising only (TSE Res. 23.755)
+   v
+label_plan(asset) -> {explicit: bool, implicit: bool, manifest: bool, disclosure_text: str}
+   |
+   v
+enforcement: contentauth/c2patool (sign)  +  invisible-watermark / content-seal (embed)
+   |
+   v
+evidence log  <-- THE AUDIT ARTEFACT. Also does not exist anywhere.
+```
+
+**Why a table and not code.** The four regimes disagree on *which artefact*, not on *whether*. A
+table is reviewable by counsel, diffable when a regulator moves, and testable; branching code is
+none of those. ⚠️ **Every date and duty in `policy.yaml` must carry a primary-source citation —
+this pass read NONE of these regulators in primary (`G99-1`), so ship the table with its sources
+empty rather than with this KB's secondary dates baked in as fact.**
+**Deliverable:** the policy table, a `label_plan()` resolver, and the evidence log. **Sellable in all
+four regions from one artefact, which is why this is the engagement and the rest is integration.**
+
+## Pattern 331 — Bind to the CLIENT's signing identity, because the trust list froze on 2026-01-01 (Global; the procurement trap)
+
+**The constraint.** A manifest is *Trusted* only if its certificate chains to the **C2PA Trust
+List**, and the **Interim Trust List was frozen 2026-01-01** (`Trend 337`) — no new certificates added, existing
+ones retained for legacy support only. Admission now runs through the **C2PA Conformance Program**
+(soft-launched 2025-06-04; the live lists are browsable in the **Conformance Explorer**).
+
+**The rule, identical to healthcare p33's GS1 conclusion.** 🔴 **Never ship a product that contains
+your own signing certificate.** Build the **issuer as a port**:
+
+```
+interface SigningIdentity { cert_chain, key_ref, tsa_url }
+      |
+      +-- dev/test   -> self-signed  -> validates as "Valid", never "Trusted"  (correct for a pilot)
+      +-- production -> THE CLIENT'S cert, chaining to the C2PA Trust List
+      +-- timestamps -> a TSA from the companion TSA Trust List
+```
+
+**Why it matters commercially.** If your deliverable signs with your identity, every asset the client
+publishes is attested by **you**, and you own the liability and the renewal. If it signs with theirs,
+you sold a capability. ⚠️ **"We will get on the trust list" is no longer a plan a proposal may
+assume** — the interim route is closed, and the conformance route is a programme with gates.
+**Deliverable:** a signing abstraction, a self-signed pilot that honestly reports *Valid* not
+*Trusted*, and a procurement note on the conformance path. `G99-3`: the certificate population
+(**57 + 22 TSA**, dated 2026-08-22) is one secondary source — **query the Conformance Explorer before
+quoting it.**
+
+## Pattern 332 — The China dual-label gate, the only regime with a MANDATORY TECHNICAL STANDARD (APAC / China)
+
+**Why China is the hardest build and the best-specified one.** The Measures (effective
+**2025-09-01**) require **two** labels, not one: an **explicit** label a human can perceive (e.g. an
+"AI-Generated" notice at the start, end, or another appropriate position) **and** an **implicit**
+label in metadata carrying **the provider name, a content reference number, and a watermark where
+feasible**. Platforms must **verify and preserve** labels; **removing or forging a label is
+prohibited** — which makes the removal tools in `Trend 336` unlawful to use there, not merely
+unhelpful.
+
+```
+generate -> explicit label   render overlay/audio tag; position per asset class
+         -> implicit label   provider_name + content_reference_number [+ watermark]
+                             embed: ShieldMnt/invisible-watermark (MIT) or
+                                    facebookresearch/content-seal (MIT, multimodal)
+         -> manifest         contentauth/c2patool  (carries the same two fields as assertions)
+         v
+platform ingest gate  -> VERIFY both labels present, PRESERVE on transcode
+                         (transcode is where the implicit label dies: test it)
+```
+
+**The engineering trap worth charging for:** the **content reference number** must be stable and
+resolvable, and the implicit label must **survive the platform's own transcode pipeline**. That is a
+test matrix, not a feature. ⚠️ **`GB 45438-2025` is the actual build specification and I did NOT
+read it (`G99-8`)** — it is a mandatory national standard, so **obtain the text before committing to
+a payload format.** `GB 45438` returns **16** repositories on GitHub, so there is no reference
+implementation to copy.
+**Deliverable:** a dual-label emitter, a preservation test suite across transcodes, and the
+reference-number registry.
+
+## Pattern 333 — The Art. 50(4) editorial-review exemption, built as a newsroom workflow state (EMEA)
+
+**The cleanest sellable exemption on the plane.** Art. 50(4) requires a deployer to disclose
+artificially generated or manipulated content **unless it has undergone substantive human editorial
+review with a person assuming editorial responsibility.** ⇒ 📌 **That is not a technical control. It
+is a workflow state with a named human attached — which is exactly what a newsroom system already
+models.**
+
+```
+superdesk/superdesk   AGPL-3.0 33,447 B   761*   end-to-end newsroom platform
+   |   (⚠️ network copyleft: run it at arm's length, keep the duty layer a SEPARATE service)
+   |
+   +-- item state machine  ->  add: ai_involvement {none|assisted|generated}
+   |                           add: editorial_responsibility {user_id, timestamp, scope}
+   |
+   +-- publish gate        ->  if ai_involvement != none
+   |                             and editorial_responsibility is NULL
+   |                           then REQUIRE disclosure  (block or auto-label)
+   v
+evidence: an immutable per-item record of WHO took responsibility and WHEN
+```
+
+**Why this is the right shape.** The exemption is claimed *by* the publisher, so the deliverable is
+**the evidence that the review happened**, not the label. **An auditor asks who signed off; the
+system must answer with a name and a timestamp.**
+⚠️ **Licence discipline: `superdesk` is AGPL-3.0, so the duty layer is a separate service over its
+API — do not fork it into the client's codebase.** For a permissive base use
+[`nuxeo/nuxeo`](https://github.com/nuxeo/nuxeo) (Apache-2.0, 709★); for a publisher front end
+[`TryGhost/Ghost`](https://github.com/TryGhost/Ghost) (MIT, 56,021★). ⚠️ **Not `directus/directus`
+if the result is to be productised** — see `P334`.
+**Deliverable:** the state-machine extension, the publish gate, the responsibility ledger.
+
+## Pattern 334 — The licence-provenance gate for this plane's own dependency set (Global; a 30-minute check that runs before any proposal)
+
+**Run this before naming a dependency in a document.** On this plane it caught **four** things that a
+badge scanner approves, and one defect in the gate itself.
+
+| # | check | what it caught this pass |
+|---|---|---|
+| 1 | **Never gate on the GitHub badge** (`Trend 339`)**.** | `contentauth/c2pa-rs` reads `NOASSERTION` and is **MIT OR Apache-2.0 — the most permissive state possible.** A gate that auto-rejects `NOASSERTION` rejects the reference implementation of the standard the client must implement. |
+| 2 | **Probe BOTH letter cases** of the licence path (`Trend 343`). | `directus/directus` keeps its licence at lowercase `license`. My probe said "NO LICENSE FILE" — **a false negative that reads as "unencumbered" on the one repo that restricts consultancies.** |
+| 3 | **Look for MULTIPLE licence files, not one.** | The `contentauth/*` family ships `LICENSE-MIT` **and** `LICENSE-APACHE` with no `LICENSE`. One-file probes report nothing. |
+| 4 | **Grep the licence body for PATH and TYPE carve-outs.** | `strapi/strapi` is MIT Expat **except anything under `ee/`**. "Is Strapi MIT?" has no single answer — it depends which files you ship. (Same shape as healthcare p33's `qms-baseline`, split by file type.) |
+| 5 | **Grep for `noncommercial`, `PolyForm`, `CC BY-NC`, `Competing Use`, `license key`.** | `directus` prohibits **Competing Use** and forbids circumventing the **licence key**. |
+| 6 | **Classify, THEN hash — and strip `Copyright` AND the title line before both.** | Omitting the title strip produced a **stable but wrong** MIT constant (1,032 B / `7c9b48b52dec`) on 9 of 9 repos. The correct constant is **1,020 B / `fe2a9817987f`**. Stability is not validity. |
+| 7 | **Ask which licence covers the half the CLIENT KEEPS.** | `c2pa-org/public-testfiles` is **CC-BY-SA-4.0** — a derived conformance corpus handed to a client is **ShareAlike**. |
+| 8 | **Record "unreadable" as a gap; never infer.** | `pimcore/pimcore` has no root licence file (`G99-6`). It is not "probably GPL". |
+| 9 | **Verify the handle with `git ls-remote --exit-code`, not `curl -sI`.** | 17/17 live, **2/2 invented controls correctly dead**. `curl -sI` does not discriminate (`financial` `T256`). |
+
+📌 **The clean set to build on, after the gate: `contentauth/{c2pa-rs,c2patool,c2pa-python,c2pa-js}`,
+`IntelLabs/atlas-cli`, `ShieldMnt/invisible-watermark`, `facebookresearch/content-seal`,
+`Security4Media/c2pa-video-player`, `hikaku-io/hikaku-extension`, `letsseal/letsseal` and
+`nuxeo/nuxeo` — 13 of 13 permissive, the cleanest substrate tier this KB has measured.**

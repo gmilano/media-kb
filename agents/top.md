@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -8991,3 +8991,78 @@ concentration-threshold check — **is the part that does not exist, and it is t
 **Scope an engagement as integration plus a thin domain layer, never as a platform build.**
 ⚠️ **And do not read `NOASSERTION` as a risk flag here: the three most legally careful repositories
 on this plane are exactly the three the API refuses to classify (`Trend 335`).**
+
+## Pass 99 (2026-12-12) — the AI-content disclosure & synthetic-media labelling plane: **the agentic layer tops out at 4★ and the OFFICIAL MCP server was abandoned the day after it was created — while the tools built to DEFEAT the duty reach 30,275★. Compose the declaration path; nobody has built the write side.**
+
+All stars, licences and dates below were measured **2026-12-12** via `search/repositories` (the only
+metadata channel still open) and every licence was **read from bytes**, not taken from the badge.
+**17/17 handles verified LIVE with `git ls-remote --exit-code`; 2/2 invented controls correctly DEAD.**
+
+### Tier 1 — permissive, maintained, safe to build on
+
+| agent / tool | repo | licence (from bytes) | ★ | what it does on this plane |
+|---|---|---|---|---|
+| **hikaku extension** | [hikaku-io/hikaku-extension](https://github.com/hikaku-io/hikaku-extension) | **Apache-2.0** 9,977 B | 403 | Browser extension flagging AI-generated image/video **on-device**. The only consumer-side disclosure surface in the census. |
+| **letsseal** | [letsseal/letsseal](https://github.com/letsseal/letsseal) | **Apache-2.0** 9,977 B | 380 | Open standard + tooling for proving a file is unaltered and sealed. Push 2026-12-07. |
+| **ATLAS CLI** | [IntelLabs/atlas-cli](https://github.com/IntelLabs/atlas-cli) | **Apache-2.0** 9,977 B | 24 | **Creates, manages and verifies C2PA manifests** from the command line — Intel Labs. The closest thing to a write path. |
+| **c2pa video player** | [Security4Media/c2pa-video-player](https://github.com/Security4Media/c2pa-video-player) | **Apache-2.0** 9,977 B | 7 | React + Video.js player that **validates video Content Credentials** and renders trust state. Push 2026-12-10. |
+| **c2pa-mcp (official)** | [contentauth/c2pa-mcp](https://github.com/contentauth/c2pa-mcp) | **MIT OR Apache-2.0** (dual, split files) | 4 | **The official CAI MCP server.** Reads Content Credentials via the Rust SDK. ⚠️ **Created 2026-03-26, last pushed 2026-03-27 — one day.** |
+| **c2pa knowledge graph** | [encypherai/c2pa-knowledge-graph](https://github.com/encypherai/c2pa-knowledge-graph) | **Apache-2.0** 9,977 B | 3 | Versioned RDF/OWL graphs generated from the C2PA spec, served to agents over MCP. |
+| **mtl-c2pa-mcp** | [msmenzyk/mtl-c2pa-mcp](https://github.com/msmenzyk/mtl-c2pa-mcp) | **MIT** 1,020 B | 3 | Independent C2PA MCP server. |
+| **c2pa-mcp (3rd party)** | [harelrech/c2pa-mcp](https://github.com/harelrech/c2pa-mcp) | **Apache-2.0** | 2 | A second independent C2PA MCP server. |
+| **chronoverify-mcp** | [beeswaxpat/chronoverify-mcp](https://github.com/beeswaxpat/chronoverify-mcp) | **MIT** | 2 | Verification-oriented MCP server. |
+
+### Tier 2 — real and on-plane, but the licence constrains a client deliverable
+
+| agent / tool | repo | licence (from bytes) | ★ | the constraint |
+|---|---|---|---|---|
+| **aicheck** | [MatrixA/aicheck](https://github.com/MatrixA/aicheck) | ⚠️ **AGPL-3.0**, and only a **691 B short-form notice** | 247 | Detects AI-generated image/video/audio offline from metadata **and invisible watermarks**, no API keys. Strong fit, **network-copyleft**: if it is reachable as a service the obligation reaches the client's users. Deploy at arm's length or not at all. |
+| **pyc2pa** | [numbersprotocol/pyc2pa](https://github.com/numbersprotocol/pyc2pa) | ⚠️ **GPL-3.0** | 45 | Python C2PA. **Last push 2022-06-22 — unmaintained for four and a half years.** Read it, do not ship it. |
+
+### 🔴 The licence-mode finding of this plane: the badge on the reference SDK is `NOASSERTION`, and the cause is the BEST possible one
+
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (467★) carries **no `LICENSE` file**
+and instead ships `LICENSE-MIT` (1,083 B) **and** `LICENSE-APACHE` (11,335 B): **dual-licensed MIT *OR*
+Apache-2.0, the licensee's choice.** GitHub reports the same `NOASSERTION` it reported for
+healthcare p33's **PolyForm Noncommercial** — a licence that *forbids commercial use*.
+⇒ 📌 **Two consecutive passes have now measured that badge concealing the worst case and the best
+case. Gate on bytes, never on the badge** — a gate that auto-rejects `NOASSERTION` here rejects the
+reference implementation of the very standard the client must implement.
+
+### 🔴 The census that reframes the engagement: the duty's opposition is better resourced than the duty
+
+| layer | query | repos | star ceiling |
+|---|---|---|---|
+| **DEFEAT the mark** | `"watermark remover"` | **1,888** | **30,275★** ([`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover), MIT, created **2026-08-11** — 9 days after Art. 50 began to apply) |
+| **DECLARE / sign** | `c2pa sign manifest` | **10** | 467★ (`contentauth/c2pa-rs`) |
+| **DETECT post-hoc** | `"deepfake detection"` | **11,066** | 1,865★ |
+| **the agentic layer** | `C2PA MCP` | **67** | **4★** |
+
+⇒ **1,888 removal repos against 10 signing repos. 11,066 detectors against a 4★ agentic layer.**
+
+### Probe table — every query run 2026-12-12, word-boundary or quoted as shown
+
+| query | repos | note |
+|---|---|---|
+| `C2PA` | **1,511** | ⚠️ lexically clean, **semantically adversarial** — see the top-30 purpose classification in `agents/trending.md` |
+| `"synthetic media"` | **489** | |
+| `"invisible watermark"` | **355** | the mechanism China and Korea actually require |
+| `"content credentials"` | **225** | ⚠️ **top row by stars is a watermark REMOVER** |
+| `"content provenance"` | **147** | |
+| `"Article 50" AI Act` | **118** | the duty's own name |
+| `"AI generated content" label` | **26** | |
+| `"AI label" compliance` / `GB 45438` | **20 / 16** | China's mandatory national standard: **16 repos** |
+| `c2pa sign manifest` | **10** | **the write path, and this is its entire population** |
+| `digitalSourceType` | **6** | the IPTC vocabulary the EU guidance points at — **six repositories** |
+| `"content credentials" agent` / `"synthetic media" agent` | **8 / 18** | ⚠️ **killed `99-P3`**, which predicted < 5 for both |
+| `"AI disclosure tracking"` / `"labelling obligation tracking"` / `"synthetic content tracking"` | **0 / 0 / 0** | the unmeasurability clause, **9 for 9 across industries** |
+| `"C2PA pangolin quantum"` / `"synthetic media zebra unicorn"` | **0 / 0** | invented negative controls, both correctly empty |
+
+📌 **THE INSTRUCTION: the standard, the SDKs and the embedding primitives are all built, permissive
+and maintained — and the thing a client is legally obliged to produce is NOT.** `c2pa-rs`,
+`c2patool`, `atlas-cli`, `invisible-watermark` and `content-seal` give you signing, embedding and
+verification for free. **What does not exist anywhere is the obligation layer**: the per-jurisdiction
+decision of *which* label a given asset needs, the evidence that it was applied, and the record that
+survives an audit. ⚠️ **Scope an engagement as that obligation layer plus integration. Never as a
+watermarking build — `WatermarkAttacker` (MIT, 283★, NeurIPS 2024) is the proof that the mark alone
+is provably removable, and `P329` is how to sell the pair instead.**

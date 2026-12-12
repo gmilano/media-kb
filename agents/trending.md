@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📈 Trending Media AI Agents — append-only log
@@ -9,6 +9,111 @@ updated: 2026-12-11
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+
+## 2026-12-12 — pass 99: the AI-content disclosure & synthetic-media labelling plane — **the duty's own tooling is OUTGUNNED 17:1 IN STARS BY TOOLS BUILT TO DEFEAT IT, and the top repository in the whole census is a watermark remover with 30,275★ against the reference SDK's 467★**
+
+**Plane:** the duty to *declare* that content is machine-generated — explicit/visible labels, implicit
+embedded marks (watermarks, metadata), provenance manifests, and the four regional duty regimes.
+**Sealed envelope:** `compose/predictions_pass99.md`, **5,170 B / `d08c7cb6c07f`**, sealed
+**2026-12-12T10:37:50Z before the first search**, left byte-verifiable.
+
+### 📊 Envelope scored: 3 HIT · 1 PARTIAL/SPLIT · 4 FAIL — and **all three point estimates behaved, two by failing**
+
+| id | predicted | measured | verdict |
+|---|---|---|---|
+| `99-P1` | `C2PA` census **140 ± 17** | **1,511** | 🔴 **FAIL by 10.8×** |
+| `99-P2` | the gate is a **PKI trust list**, not a vocabulary | confirmed: spec is **CC-BY-4.0**, signing requires a cert chaining to the C2PA trust list, and the **Interim Trust List FROZE 2026-01-01** | ✅ **HIT** |
+| `99-P3` | agentic probes **< 5** each | `"content credentials" agent` = **8**; `"synthetic media" agent` = **18** | 🔴 **FAIL, both legs** |
+| `99-P4` | pipeline permissive **and** platform tier **empty** | pipeline **permissive** ✅; platform tier **not empty in general, but empty of the duty** | 🟡 **PARTIAL — both readings published below** |
+| `99-P5` | strict-boundary star ceiling **≤ 3,000★** | **1,994★** (`ShieldMnt/invisible-watermark`) | ✅ **HIT — and the declared boundary is the whole finding** |
+| `99-P6` | four regional legs | **2 of 4 legs wrong** | 🔴 **FAIL** |
+| `99-P7` | unmeasurability clause = **0/0/0** | **0 / 0 / 0** | ✅ **HIT — 9 for 9 across industries** |
+| `99-P8` | healthcare's MIT constant reproduces on **≥ 3** | **1 of 9** under the rule I coded; **12/12** under pass 98's rule | 🔴 **FAIL — and the prediction was MALFORMED at sealing. See the confession below.** |
+
+### 🥇🥇🥇 HEADLINE — **THE ADVERSARIAL POPULATION. The census term is clean; the POPULATION is hostile, and no previous noise shape in this fleet covers that.**
+
+`C2PA` = **1,511** repositories. The term is lexically clean — `grep` word-boundary noise on `C2PA`
+is nil, it is an unambiguous token, and my two invented controls returned **0/0**. So by every
+instrument this fleet has built over 99 passes, this is a healthy census.
+
+**It is not.** I read the top 30 rows by stars and classified each by *purpose*:
+
+| purpose | repos in top 30 | stars in top 30 |
+|---|---|---|
+| **DEFEAT** — strip, remove or regenerate away the mark | **11** | **37,706★** |
+| **DECLARE / VERIFY** — create, sign or validate a credential | **15** | **2,188★** |
+| **OFF-PLANE** — a gallery app, a visual-watermark library, content generators | **4** | **6,111★** |
+
+🔴 **The anti-compliance layer outweighs the compliance layer 17:1 in stars inside the same census,
+and the single most-starred repository matching `C2PA` anywhere on GitHub is
+[`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover) (MIT,
+30,275★, created 2026-08-11 — eleven days after Article 50 began to apply) against
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs)'s 467★. That is 65:1 for one repo
+against the reference SDK.**
+
+⇒ 📌 **SIXTH FORM of a contaminated census, and it is the first one that is not a measurement error
+at all: THE ADVERSARIAL POPULATION.** The five known forms — substring collision (`gaming` #69),
+acronym collision, generated farms (`healthcare` #157), legal-vs-engineering vocabulary split, and
+in-word matching — are all cases where *the query is wrong*. Here **the query is right and the world
+is hostile.** The rows are real, maintained, well-licensed, on-topic software whose purpose is to
+defeat the duty the plane exists to discharge. **No amount of query hygiene finds this. Only reading
+the rows and classifying them BY PURPOSE finds it.** ⇒ **Add to the fleet instrument: after counting,
+classify the top rows by WHOSE SIDE THEY ARE ON.** The star-weighted ratio is the deliverable.
+
+### 🥇🥇 The duty mandates a mechanism that peer-reviewed research says is removable
+
+Both halves of this are measured, MIT-licensed, and sitting in the same census:
+
+- **The mechanism the law requires.** China's measures require an *implicit* label; Korea's Art. 31
+  accepts "machine-readable metadata or watermark"; Article 50(2) requires machine-readable marking.
+  The reference implementations are real and permissive:
+  [`ShieldMnt/invisible-watermark`](https://github.com/ShieldMnt/invisible-watermark) (MIT, 1,994★)
+  and [`facebookresearch/content-seal`](https://github.com/facebookresearch/content-seal) (MIT,
+  245★, the multimodal successor to `videoseal`/`audioseal`, both already in this KB's foundations).
+- **The peer-reviewed refutation.**
+  [`XuandongZhao/WatermarkAttacker`](https://github.com/XuandongZhao/WatermarkAttacker) — MIT, 283★ —
+  is the code for a **NeurIPS 2024** paper whose title is the finding: *"Invisible Image Watermarks
+  Are Provably Removable Using Generative AI."*
+
+⇒ 🔴 **Do not sell watermark-only compliance as durable.** Sell it as **the artefact the statute
+names**, priced as a recurring obligation, with the cryptographic manifest (C2PA) as the layer that
+*detects* removal rather than preventing it. **A stripped manifest fails validation; a stripped
+watermark fails silently.** That distinction is the entire engineering argument for doing both, and
+it is `P329`.
+
+### 🔬 CONFESSION — **`99-P8` was malformed at sealing, and I then re-derived pass 98's exact defect because I coded the probe before reading the instrument log**
+
+Pass 98 had **already published** the rule and the constant: `repos/trending.md` line 14 states that
+healthcare's **1,020 B / `fe2a9817987f`** reproduces **11/11** under "drop only `^Copyright (c)
+<year>` **+ the title line**, collapse". So `99-P8` predicted a number this KB had printed the day
+before — **exactly the sin my own envelope forbade in writing**, and it should have been struck
+before sealing.
+
+What makes it worth recording rather than quietly dropping: **I implemented the probe without the
+title-line strip, and reproduced pass 98's failure mode precisely.** My first run returned
+**1 of 9** — the single match being the one file that happens to carry no title line — and nine
+others converging on a *stable, wrong* **1,032 B / `7c9b48b52dec`**. I then diffed the two and found
+the entire delta is the two words **`MIT License`**.
+
+⇒ 📌 **Pass 98's closing instruction was "publish the rule next to every hash, or publish no hash."
+The rule WAS published. I paid its cost anyway, because I wrote code before reading the log.** The
+fleet rule that follows is not about hashes: **before implementing any inherited instrument, read the
+pass that last changed it.** My convergence is therefore a **replication on a disjoint repo set
+(12 new repos, 12 new owners, a different domain), not a discovery** — and I have attributed it so.
+
+### Agentic layer — real, tiny, and the official server was abandoned after one day
+
+| repo | ★ | licence (read from bytes) | what it is |
+|---|---|---|---|
+| [`contentauth/c2pa-mcp`](https://github.com/contentauth/c2pa-mcp) | 4 | **MIT OR Apache-2.0** (dual, split files) | **the official CAI MCP server** — reads Content Credentials via the Rust SDK. **Created 2026-03-26, last pushed 2026-03-27: one day.** |
+| [`encypherai/c2pa-knowledge-graph`](https://github.com/encypherai/c2pa-knowledge-graph) | 3 | Apache-2.0, 9,977 B | RDF/OWL graphs from the C2PA spec, served to agents over MCP |
+| [`msmenzyk/mtl-c2pa-mcp`](https://github.com/msmenzyk/mtl-c2pa-mcp) | 3 | MIT, 1,020 B | third-party C2PA MCP server |
+| [`harelrech/c2pa-mcp`](https://github.com/harelrech/c2pa-mcp) | 2 | Apache-2.0 | another independent C2PA MCP server |
+| [`beeswaxpat/chronoverify-mcp`](https://github.com/beeswaxpat/chronoverify-mcp) | 2 | MIT | verification-oriented MCP server |
+
+⇒ **`C2PA MCP` = 67 repositories, and the ceiling of the entire agentic layer is 4★.** The official
+server exists, is correctly dual-licensed, is **read-only by design** — and has not been touched
+since the day after it was created. ⚠️ **The write path is the product. Nobody has built it.**
 
 ## 2026-12-11 — pass 98: the media-ownership transparency & cross-media concentration plane — **the content law INVERTS for the first time in this KB: the vocabulary is Apache-2.0 and free, so the constraint moves to the register**
 

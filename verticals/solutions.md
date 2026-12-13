@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -5205,3 +5205,45 @@ code**. **`Ghost` (MIT)** is the better licence but the worse extension surface.
 (AGPL-3.0, branch `develop`)** is the right newsroom engine and must stay at arm's length.
 ⚠️ **Not `strapi` or `directus` for anything you intend to productise** — both are `NOASSERTION` and
 Directus carries a Competing Use prohibition (pass 99).
+
+## Pass 101 (2026-12-13) — the enforcement layer: real platforms where a territory rule is actually applied, and what each one's licence lets you sell
+
+On this plane the "vertical platform" is **the thing that serves or refuses the stream**. All rows
+verified 2026-12-13 (existence, stars, push, `default_branch`, licence badge; licence **bytes** read
+where the sweep covered it).
+
+### The edge — where the territory decision is enforced at request time
+
+| platform | ★ | licence | last push | default branch | fit for a portability build |
+|---|---|---|---|---|---|
+| [`envoyproxy/envoy`](https://github.com/envoyproxy/envoy) | **29,373** | **Apache-2.0** | 2026-12-13 | `main` | 🥇 **Best permissive fit.** Native geo filtering + external-authz, so the residence decision can be an out-of-process call you own and log. |
+| [`traefik/traefik`](https://github.com/traefik/traefik) | **66,032** | **MIT** | 2026-12-12 | `master` | 🥇 **Most permissive of all.** Plugin middleware for country rules; easiest to ship as a client-owned component. |
+| [`apache/trafficserver`](https://github.com/apache/trafficserver) | **2,004** | **Apache-2.0** | 2026-12-12 | `master` | Caching proxy with plugin hooks — the choice when the client already runs a CDN-grade cache. |
+| [`haproxy/haproxy`](https://github.com/haproxy/haproxy) | **7,062** | **NOASSERTION** (GPL-2.0 + LGPL exception — **read it**) | 2026-12-11 | `master` | Mature ACL/map-file geo routing. ⚠️ **Badge is NOASSERTION: do not assume.** |
+| [`varnishcache/varnish-cache`](https://github.com/varnishcache/varnish-cache) | **4,034** | **NOASSERTION** (BSD-2-Clause in practice — **read it**) | 2026-02-16 | `master` | VCL is the most expressive policy language here. ⚠️ **Push is 2026-02-16 — 10 months.** |
+| [`leev/ngx_http_geoip2_module`](https://github.com/leev/ngx_http_geoip2_module) | **1,145** | **BSD-2-Clause** | 🔴 **2024-04-02** | `master` | 🔴 **The canonical nginx answer, and it is a 2.7-year-old fossil.** If the client is on nginx, this is the risk line in the estimate. |
+
+### The service — platforms that would carry the obligation if a client ran one
+
+| platform | ★ | licence | last push | why it matters here |
+|---|---|---|---|---|
+| [`jellyfin/jellyfin`](https://github.com/jellyfin/jellyfin) | **60,457** | **GPL-2.0** | 2026-12-11 | The reference self-hosted media server. **Copyleft ⇒ fine to operate, constrained to productise.** |
+| [`owncast/owncast`](https://github.com/owncast/owncast) | **11,751** | **MIT** | 2026-12-10 | 🥇 **The permissive one.** A live streaming server you can fork and sell. |
+| [`Chocobozzz/PeerTube`](https://github.com/Chocobozzz/PeerTube) | **15,473** | **AGPL-3.0** | 2026-12-11 | Federated video. **AGPL ⇒ network copyleft; the managed-service model is the problem, not the code.** |
+
+### The compliance artefact layer — RFC 8805, and it is the only place the obligee's own data lives
+
+| repo | ★ | licence | last push | role |
+|---|---|---|---|---|
+| [`massimocandela/geofeed-finder`](https://github.com/massimocandela/geofeed-finder) | **111** | **BSD-3-Clause** (1,523) | 2026-10-27 | 🥇 **Ceiling of the whole on-plane tier.** Discovers geofeeds linked from RPSL. |
+| [`massimocandela/geofeed-validator`](https://github.com/massimocandela/geofeed-validator) | **9** | **BSD-3-Clause** (1,523) | 2026-10-27 | Validates an RFC 8805 file. |
+| [`maxmind/mm-geofeed-verifier`](https://github.com/maxmind/mm-geofeed-verifier) | **17** | **Apache-2.0** (11,358) | 2026-12-07 | 🥇 **Verifies a geofeed AND diffs it against an MMDB** — the reconciliation step. Published by the commodity vendor. |
+| [`ipanalytics/GeoFeed-Harvester`](https://github.com/ipanalytics/GeoFeed-Harvester) | **5** | **MIT** (1,087 → **859**) | **2026-12-12** | Harvests geofeeds from RIR data. **Pushed the day before this pass.** |
+| [`anexia-it/geofeed-validator`](https://github.com/anexia-it/geofeed-validator) | **6** | **AGPL-3.0** (34,520) | 2026-03-18 | Second validator. **AGPL — do not embed in a hosted product.** |
+| [`tmobile/tmus-geofeed`](https://github.com/tmobile/tmus-geofeed) | **36** | **Apache-2.0** (11,357) | 2026-07-15 | 🥇 **A carrier publishing its own geofeed under a PERMISSIVE licence** — the reusable worked example. |
+| [`Verizon/verizon-geofeed`](https://github.com/Verizon/verizon-geofeed) | **12** | **NOASSERTION** (2,354) | 2026-11-24 | Second carrier. Licence needs a read. |
+| [`Netflix/nflx-geofeed`](https://github.com/Netflix/nflx-geofeed) | **27** | 🔴 **NONE at 9 paths** | 2026-10-16 | 🔴 **The only STREAMING provider on the plane, and it is unlicensed.** Cite it as evidence of practice; **do not copy it.** |
+
+⇒ 📌 **The buildable stack is `traefik` or `envoy` (MIT / Apache-2.0) + `maxmind/mmdbwriter` for a
+territory map + `mm-geofeed-verifier` for reconciliation. Every piece of that is permissive. The
+only unlicensed thing on the plane is the one artefact a media company published.**

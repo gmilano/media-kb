@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -10155,3 +10155,48 @@ that hardcodes `main` silently fails on roughly a third of real repositories.** 
   Spain's government, not from Brazil or Mexico. **Checked by query; none found.**
 - **No CMS module.** Ghost, WordPress core, Drupal core and Wagtail have **no** corrections/erratum
   workflow. Drupal's Content Moderation is pre-publication editorial review — a different thing.
+
+## Pass 101 (2026-12-13) — the geo-decision substrate: `R35-1`'s arm C, where **all** the mass is
+
+**Why this is in `foundations.md` and not in `agents/top.md`:** the regulated decision on this plane
+(*which country is this subscriber in?*) is **not built, it is bought** — and the open layer under it
+is a database-reader layer, which is exactly what a foundations file is for. **Arm C's star mass
+exceeds arms A + B by ≈ 300×** (`intel/trends.md` `Trend 358`).
+
+**All rows verified 2026-12-13:** existence by `git ls-remote --exit-code`, stars / push /
+`default_branch` from `search/repositories` (batched `repo:` — `gh api repos/{slug}` is **refused**
+in this environment), licence read from bytes over 9 paths.
+
+### The permissive substrate — safe to build on
+
+| repo | ★ | licence (bytes read) | last push | what it gives you |
+|---|---|---|---|---|
+| [`maxmind/MaxMind-DB`](https://github.com/maxmind/MaxMind-DB) | **358** | **Apache-2.0** (11,360) | 2026-12-09 | 🥇 **The MMDB file format spec + test fixtures.** The format every row below reads. |
+| [`oschwald/geoip2-golang`](https://github.com/oschwald/geoip2-golang) | **2,351** | **ISC** (772) | 2026-12-12 | Go MMDB reader. **ISC = permissive**, and the most-starred permissive reader on the plane. |
+| [`maxmind/GeoIP2-php`](https://github.com/maxmind/GeoIP2-php) | **2,496** | **Apache-2.0** (11,358) | 2026-12-07 | PHP reader + webservice client. |
+| [`maxmind/GeoIP2-python`](https://github.com/maxmind/GeoIP2-python) | **1,224** | **Apache-2.0** (11,360) | 2026-12-07 | Python reader + webservice client. |
+| [`maxmind/mmdbwriter`](https://github.com/maxmind/mmdbwriter) | **177** | **Apache-2.0** | 2026-12-07 | 🥇 **WRITE your own MMDB** — the piece that makes a custom territory map possible. |
+| [`maxmind/mmdbinspect`](https://github.com/maxmind/mmdbinspect) | **223** | **Apache-2.0** | 2026-12-07 | CLI to dump what an MMDB actually says about an IP. **The audit tool.** |
+| [`ip2location/ip2location-go`](https://github.com/ip2location/ip2location-go) | **564** | **MIT** (1,077 → **859 / `ff77843f5056`**) | 2026-07-22 | Second independent vendor's reader. ⚠️ **Licence lives at `LICENSE.TXT` — uppercase extension.** |
+| [`stevebauman/location`](https://github.com/stevebauman/location) | **1,316** | **MIT** (1,069 → **859**) | 2026-12-11 | Laravel-idiomatic multi-driver IP→location wrapper. |
+| [`zu1k/nali`](https://github.com/zu1k/nali) | **4,109** | **MIT** (1,086 → **859**) | 2026-11-01 | Offline IP geo + CDN-provider lookup CLI. |
+| [`mpolden/echoip`](https://github.com/mpolden/echoip) | **4,369** | **BSD-3-Clause** (1,526) | 2026-09-05 | Self-hostable IP lookup service — **the "what do WE think your country is" endpoint.** |
+| [`alecthw/mmdb_china_ip_list`](https://github.com/alecthw/mmdb_china_ip_list) | **1,131** | **MIT** (1,064 → **859**) | 2026-12-11 | 🥇 **A worked example of GENERATING an MMDB**, which is the template for a territory map. |
+
+### ⚠️ Large, free, and NOT usable — read this before anyone imports them
+
+| repo | ★ | licence | why it is a trap |
+|---|---|---|---|
+| [`sapics/ip-location-db`](https://github.com/sapics/ip-location-db) | **2,283** | 🔴 **NONE at 9 paths** | The broadest aggregate (ASN, GeoFeed, Whois, db-ip lite, GeoLite2) — **and no licence means all rights reserved.** |
+| [`P3TERX/GeoLite.mmdb`](https://github.com/P3TERX/GeoLite.mmdb) | **5,475** | 🔴 **NONE at 9 paths** | A redistribution of MaxMind GeoLite2. **Two problems: no licence of its own, and GeoLite2's own terms.** |
+| [`Loyalsoldier/geoip`](https://github.com/Loyalsoldier/geoip) | **6,806** | **CC-BY-SA-4.0** (20,137) | **Share-alike on DATA.** Derivatives of the dataset inherit it. |
+| [`Hackl0us/GeoIP2-CN`](https://github.com/Hackl0us/GeoIP2-CN) | **7,483** | **GPL-3.0** (35,149) | Copyleft. |
+| [`Loyalsoldier/v2ray-rules-dat`](https://github.com/Loyalsoldier/v2ray-rules-dat) | **21,217** | **GPL-3.0** (35,149) | 🥇 **The single most-starred row on the whole plane — and it is routing rules for V2Ray/Xray, i.e. the CIRCUMVENTION stack.** Copyleft, and built for the opposite purpose. |
+| [`geoip-lite/node-geoip`](https://github.com/geoip-lite/node-geoip) | **2,423** | **NOASSERTION** (2,256) | Needs a human read before use. |
+| [`leev/ngx_http_geoip2_module`](https://github.com/leev/ngx_http_geoip2_module) | **1,145** | **BSD-2-Clause** | 🔴 **Last push 2024-04-02 — the canonical nginx geo-enforcement module is 2.7 years stale**, a pass-89-shaped fossil at the exact layer the duty is enforced. |
+
+⇒ 🥇 **The licence shape of this plane, stated plainly: the permissive substrate is the VENDORS' OWN
+READERS (MaxMind and IP2Location, Apache-2.0 / MIT / ISC), and the copyleft-or-unlicensed layer is
+the FREE DATA.** 📌 **So you may freely build the code and must pay for, or carefully license, the
+answer. That inverts this file's standing finding for M&E** (permissive pipeline, copyleft platform):
+**here the permissive layer is the vendor's, and the data is the constraint.**

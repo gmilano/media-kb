@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -9124,3 +9124,74 @@ default branch** — and it **does not exist**: `git ls-remote` returns no refs 
 `raw.githubusercontent.com` returns **404**, while the owner `Paponkumar` does exist. ⇒ 🔴 **A
 `search/repositories` row is NOT an existence proof.** It would have been published as a real finding
 by any pass that trusted the index. See `Trend 348`.
+
+## Pass 101 (2026-12-13) — the content-portability, territorial-licensing & subscriber-residence-verification plane: the agent tier is **exactly one repository**, and it serves the STANDARD rather than the MANDATE
+
+**The duty.** Reg. (EU) 2017/1128 obliges an online content service to let a paying subscriber use it
+while temporarily in another Member State, and **Art. 5 specifies how residence may be verified** —
+a closed list of 11 means, **not more than two**, with a combination grammar and a **binary-only**
+return type for the IP check. See `intel/trends.md` `Trend 357`.
+
+### The agent tier — one repo on Earth, and it was found by accident
+
+| repo | ★ | licence | last push | what it is |
+|---|---|---|---|---|
+| [`fastah/ip-geofeed-skills`](https://github.com/fastah/ip-geofeed-skills) | **7** | **Apache-2.0** (11,358 B) | 2026-10-23 | 🥇 **The only on-plane AI-agent artefact.** *"Authoring IP Geofeeds with RFC 8805 using AI code agents — a tool for Network Operators."* |
+
+⇒ 🔴 **This falsified my sealed `101-P10`** (*no AI agent on Earth targets this duty*). 🥇 **And the
+direction of the failure is the finding: the one agent on the plane generates the artefact of the
+UN-MANDATED standard, not of the mandate.** Even the agent layer lands in `R35-1`'s arm B.
+⚠️ **It was not found by any `agent` query** — `"geo-blocking" agent` = **3**,
+`"content portability" agent` = **0**, `geoip agent` = **41**. It surfaced in the `geofeed` top-10.
+📌 **Fifth plane on which the duty's own name plus `agent` fails to find the duty's own agent.**
+
+### Census probe table — all counts run 2026-12-13, `search/repositories`, **fork mode declared**
+
+| probe | query | total | note |
+|---|---|---|---|
+| **Arm A — mandate** | `"cross-border portability"` | 🔴 **0** | **the Regulation's own official short title, zero repositories on Earth** |
+| | `"content portability"` | **6** | top row `Haugesunds-lose-Skruer/.github`, **0★**, a Norwegian club's profile |
+| | `"2017/1128"` | **2** | 🔴 **both are FIRST Tech Challenge robotics apps from 2017** |
+| | `"geoblocking regulation"` | **0** | |
+| | `"geo-restriction"` | 146 | **0 / 10 top rows are compliance** |
+| | `geo-blocking` | 433 | **0 / 10 top rows are compliance** |
+| **Arm B — standard** | `geofeed` (default) | **810** | ✅ **10 / 10 top rows on-plane** |
+| | `geofeed fork:true` | **1,157** | |
+| | `geofeed fork:only` | **347** | **810 + 347 = 1,157 exactly** ⇒ additivity confirmed on a 2nd token |
+| | `"RFC 8805"` | **43** | modal row is an operator's own geofeed at 0–1★ |
+| | `"geolocation feed"` | 10 | |
+| | `geofeed validator` | 7 | |
+| | `geofeed finder` | 3 | |
+| **Arm C — commodity** | `geoip` | **5,753** | |
+| | `maxmind` (default) | **1,676** | sealed estimate was 400 ⇒ **+4.2× high** |
+| | `maxmind fork:true` | **7,337** | ⇒ fork share **77.2 %** |
+| | `geoip2` | 697 | |
+| | `ip2location` | 610 | |
+| | `geolite` | 413 | |
+| | `maxminddb` | 125 | |
+| **Adversarial** | `vpn` | 🥇 **99,733** | |
+| | `smartdns` | 474 | head `pymumu/smartdns` **11,521★** GPL-3.0 |
+| | `"proxy detection"` | 243 | |
+| | `unblock streaming` | 54 | |
+| | `netflix unblock` / `geo unblock netflix` | 8 / 2 | |
+| **🔒 Unmeasurability clause** | `"member state of residence"` | 🔴 **0** | |
+| | `"subscriber residence verification"` | 🔴 **0** | |
+| | `"content portability regulation"` | 🔴 **0** | |
+| **Negative controls (invented)** | `"geo-blocking pangolin quantum"` | **0** | ✅ |
+| | `"subscriber residence zebra unicorn"` | **0** | ✅ |
+| **Positive control** | `geoip database` | **572** | ✅ **> 100** |
+| **`R35-2` test** | `portability` | **61,186** | 🔴 **0 / 10 top rows on-plane** |
+
+⇒ ✅ **`101-P7` HIT — the unmeasurability clause is now 10 for 10 across industries**, with both
+invented controls at 0 and the positive control at 572 in the same batch.
+
+### Liveness & licence sweep — 2026-12-13
+
+**30 / 30 real handles ALIVE** under `git ls-remote --exit-code`; **2 / 2 invented controls DEAD.**
+Licences read **from bytes** over 9 paths with a `> 200` byte-count guard (pass 100's 14-byte 404
+trap fired 8/8 and was correctly rejected every time). ⚠️ **One false absence, caused by the probe
+and not by the repo: see `intel/trends.md` `Trend 364` — the extension's CASE matters.**
+
+**6 / 6 MIT files converge on `P63`'s `ff77843f5056` @ 859** across raw sizes 1,064 → 1,087 and six
+owners none of which pass 100 measured ⇒ **11 / 11 over two passes.** 🔴 **6 of 30 repos carry no
+licence at 9 paths, including `Netflix/nflx-geofeed` — the most on-plane artefact on the plane.**

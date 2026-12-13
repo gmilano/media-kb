@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -11994,3 +11994,413 @@ on it.**
 - **`G100-10`** 🔴 **This plane was censused in English, Spanish, Portuguese, German and French but
   NOT in Korean** (`정정보도`, `반론보도`) — and Korea is the one jurisdiction with a standing
   tribunal, so **the English-token census provably under-measures APAC.**
+
+### Trend 357 — ★★★ `healthcare`'s `Trend 148` is **FALSIFIED**: the most machine-specified duty in 101 passes — a closed 11-term vocabulary, a cardinality cap, a combination grammar and a **statutory return type** — has **ZERO** open-source implementations
+
+`Trend 148` (healthcare pass 34, confirmed by media pass 100) states: *"the only variable that has
+ever moved the open tier is a machine-readable specification with a near date."* This pass measured
+the plane where that specification is **maximal**, and the tier is **empty**.
+
+**Reg. (EU) 2017/1128 Art. 5 does not describe a duty — it declares a function signature:**
+
+| spec element | what the statute writes | KB precedent |
+|---|---|---|
+| **closed input vocabulary** | **11 enumerated means**, points **(a)–(k)** | 🥇 **first closed vocabulary in a statute in 101 passes** |
+| **cardinality cap** | **"not more than two of the following means"** | 🥇 **first numeric cap on an artefact's inputs** |
+| **combination grammar** | (i)–(k) **only in combination with** one of (a)–(h) — *unless* the postal address under (i) sits in a publicly available official register | 🥇 **first typed composition rule** |
+| **temporal exception** | **(k) (IP check) may be the SOLE means only on RE-verification** under reasonable doubt | — |
+| 🥇🥇 **return type** | **"Data resulting from the use of the means of verification under point (k) shall be collected in BINARY FORMAT ONLY."** | 🥇🥇 **first statute in this KB to specify the DATA TYPE of a compliance output — one bit** |
+| purpose limitation | used **solely** to verify the Member State of residence | — |
+| retention limit | **not stored longer than necessary** to complete the verification | — |
+
+**And the measured supply, same session:**
+
+| probe | result |
+|---|---|
+| `"cross-border portability"` — **the Regulation's own official short title** | 🔴 **0 repositories in all of GitHub** |
+| `"content portability"` | **6** — top row by stars is `Haugesunds-lose-Skruer/.github` at **0★**, a Norwegian regional club's profile README |
+| `"2017/1128"` — the Regulation cited by number | **2** — and **both are FIRST Tech Challenge robotics apps from 2017** |
+| strictly-on-plane permissive repos implementing the duty | 🔴 **0** |
+
+⇒ 🥇🥇 **A maximally machine-readable spec, in force since 2018-04-01, enforceable EU-wide, with
+zero code. `Trend 148` is false as stated: a machine-readable specification is NOT sufficient.**
+⚠️ **Stated fairly: `Trend 148` says "with a near date", and 2018-04-01 is 8.7 years old. But the
+duty is in force and enforceable today, which is the condition that matters to a buyer** — and the
+honest reading is that the spec axis has been **over-weighted** by two industries. 📌 **`Trend 148`
+survives only in the weak form: a machine-readable spec is NECESSARY, not sufficient.**
+
+### Trend 358 — ★★★ `healthcare`'s `R35-1` CONFIRMED in a second industry — and this pass supplies the **MECHANISM** it was missing: the mass sits in the arm that **SELLS** the decision
+
+`R35-1` (healthcare pass 35, **one measurement, one industry** — the exact weakness that killed
+`3039-R1`) says: *the mandate decides WHERE code appears, not HOW MUCH; the mass is in NEITHER arm.*
+Measured here as **three arms, one census, one session, 2026-12-13:**
+
+| arm | what it is | repos | top-row stars | star mass (top rows) |
+|---|---|---|---|---|
+| **A — MANDATE** | the EU portability duty / statutory residence verification | **6 + 2** | **0★** | 🔴 **0** |
+| **B — STANDARD** (vendor-neutral, **un-mandated**) | **RFC 8805 geofeeds** — `"RFC 8805"` **43**, `geofeed` **810** | **810** | **111★** | **~265** |
+| 🥇 **C — COMMODITY** (nobody mandated *or* standardised it) | GeoIP databases + bindings: `geoip` **5,753**, `maxmind` **1,676**, `geoip2` **697**, `ip2location` **610**, `geolite` **413** | **5,753** | **21,217★** | 🥇 **> 80,000** |
+
+⇒ 🥇🥇 **C ÷ (A+B) ≈ 300×**, against the sealed prediction of **≥ 10×** (`101-P2` **HIT by 30×**).
+**`R35-1` now has two industries and two domains behind it.**
+
+🥇 **And the mechanism, which healthcare could not see from one plane: the regulated decision ships
+as a CHEAP COMMERCIAL DATA PRODUCT. You do not build "which country is this IP in" — you buy it.**
+⇒ **`R101-1`: where the regulated decision is available as a commodity dataset, open-source
+compliance supply is ~0 regardless of how precisely the mandate specifies it.** That is **why** the
+mass is in neither arm: **it is in the arm that sells the answer.** 📌 **Commercial consequence: on
+a commodity-decision plane the engagement is never "build the decision" — it is "buy the decision,
+build the EVIDENCE that you asked it correctly." The evidence is what no vendor sells.**
+
+### Trend 359 — ★★★ One byte, four regions, **four mutually incompatible retention duties** — a third distinct cause of emptiness, and the sharpest of the three
+
+Passes 92 and 100 found two causes of an empty plane. This is the third, and it is neither.
+
+| pass | regimes demand | and the plane is |
+|---|---|---|
+| **92** | **mutually useless** artefacts (platform revenue vs article usage vs journalist hours) | empty |
+| **100** | **almost exactly the same** artefact | empty |
+| 🥇 **101** | **the SAME artefact with OPPOSITE RETENTION RULES** | empty |
+
+The artefact is one answer — *which country is this subscriber in?* — and the four regions disagree
+about **what you may do with it**:
+
+| region | legal treatment of the same byte | engineering consequence |
+|---|---|---|
+| **EMEA** | 🥇 **a single BIT that must be DISCARDED** (Art. 5: binary format only, purpose-limited, retention-limited) | you may not keep it |
+| **North America** | **PERSONAL INFORMATION** under CCPA/CPRA (IP address is an enumerated identifier), with **no portability mandate at all** | it is a liability to minimise |
+| **LATAM** | 🥇 **an AUDIT RECORD you must be able to produce** — Brazil's VOD bill (Senate, **2026-12-09**) attaches **ANCINE accreditation, a 10 % Brazilian-content quota and a progressive 0–3 % CONDECINE levy** to serving users *in Brazil* | you must keep it |
+| **APAC** | 🥇 **a consumer right to DEFEAT** — Australia's Productivity Commission recommended clarifying that circumventing geo-blocks is **not** infringement | the user may lawfully lie to it |
+
+⇒ 🥇🥇 **EMEA says delete it, LATAM says retain it for audit, North America says it is regulated
+personal data, APAC has considered protecting the user's right to falsify it. There is no portable
+product because there is no portable RETENTION POLICY.** 📌 **The deliverable is therefore a
+per-jurisdiction retention policy over one shared decision call — not a geo-engine.** ⚠️ **This
+also refines `Trend 356`: regime agreement and disagreement are not the only axes. Regimes can agree
+perfectly on the ARTEFACT and still produce zero by disagreeing on its LIFECYCLE.**
+
+### Trend 360 — ★★★ The adversarial:compliance ratio is **UNDEFINED** for the first time — the denominator is zero, and the duty's own two tokens return **0 of 20** compliance rows
+
+| pass | plane | adversarial : compliance |
+|---|---|---|
+| 89 | age assurance | **13.4 : 1** |
+| 99 | synthetic-media labelling | **65 : 1** (and 17:1 on the top-30 sample) |
+| 🥇 **101** | **content portability** | 🔴 **∞ — the compliance tier is EMPTY** |
+
+**Measured:** `vpn` = **99,733** repositories · `smartdns` = **474** (head `pymumu/smartdns`,
+**11,521★**, GPL-3.0) · compliance tier = **0**.
+
+🥇 **And the census over the duty's own words is worse than thin — it is inverted.** The top 10 by
+stars for **both** on-duty tokens contain **zero** compliance repositories:
+
+| token | top-10 composition | compliance rows |
+|---|---|---|
+| `"geo-restriction"` (**146**) | eligibility patchers (**714★ MIT**), proxy routers (**314★ MIT**), censorship checkers, VPN promos, `samuelngs/smartdns` — *"Bypassing Geo-restrictions on Disney+ & Netflix"* | 🔴 **0 / 10** |
+| `geo-blocking` (**433**) | WAFs (**926★**, **906★**), an X-account locator (399★), a reverse proxy, VPN product pages, firewall blocklists | 🔴 **0 / 10** |
+
+⇒ 📌 **On this plane the duty's own vocabulary belongs to the people defeating it and to the security
+industry blocking by country for unrelated reasons. A buyer who searches these two terms will
+conclude the opposite of the truth.** 🥇 **Corollary that strengthens `Trend 354`: the presence of an
+adversarial tier does NOT imply the duty is buildable — it only implies there is something to
+defeat. Pass 354's corollary must be weakened to: an adversarial tier proves an ARTEFACT exists, not
+that a MARKET for complying with it does.**
+
+### Trend 361 — ★★★ `R35-2` CONFIRMED in a third industry, and the 18× miss it explains is a **new failure mode**: the estimate was wrong because the SUPPLY was real, not because the token was dirty
+
+`healthcare` `R35-2`: *a programme is censable if it coined a WORD, not if it took a common noun.*
+
+| token | total | top-10 on-plane | verdict |
+|---|---|---|---|
+| **`geofeed`** (coined) | **810** | 🥇 **10 / 10** | ✅ **censable — perfectly clean** |
+| **`portability`** (common noun) | **61,186** | 🔴 **0 / 10** (`copyparty` 47,617★, `reactive-resume`, `xgboost`, `taichi`, `dapr`, `mxnet`, `knex`, `yq`, `burn`, `shadowsocks-c`) | ✅ **not censable — 75× inflated** |
+
+⇒ **`R35-2` holds, third industry, both legs** (`101-P12` **HIT**). 📌 **Two tokens for the same
+plane differ by 75× in total and by 10/10 vs 0/10 in precision.**
+
+🥇 **But the interesting result is my own sealed miss.** `101-P1` predicted `geofeed` = **45
+(40–50)** and got **810** — **+18.0× high, signed error +765.** Every prior high miss in this fleet
+was **contamination**. This one is not: **the top 10 is 10/10 on-plane, so the 810 is REAL SUPPLY.**
+The cause: **RFC 8805 is published as DATA, and every network operator publishes its own geofeed as
+its own repository** — `tmobile/tmus-geofeed`, `Netflix/nflx-geofeed`, `Verizon/verizon-geofeed`,
+`CoxEngineering/cxa-geofeed`, `AS213151/rfc8805-geofeed`, `AS200306/rfc8805-geofeed`, and a long
+tail at **0–1★**. ⇒ 🥇 **`R101-2`: a high miss has TWO causes and they need opposite responses —
+a dirty token (discard the count) or an underestimated population (discard the ESTIMATE). The
+one-call control that separates them is reading the top 10, which is `R35-2`'s own probe.**
+📌 **So `R35-2` is not only a censability test; it is the DIAGNOSTIC for every numeric miss.**
+
+### Trend 362 — ★★ A standard whose adoption artefact **is the repository** — a tier shape this KB has not recorded in 101 passes
+
+Arm B is not a tooling tier. **43 `"RFC 8805"` repositories, and the modal row is a network
+operator committing its own geofeed CSV**: `as142412-nexworks/geofeed` (**1★**),
+`CoxEngineering/cxa-geofeed` (**1★**), `chargeditsolutionsllc/rfc8805-geofeed` (**0★**),
+`host4nerdllc/geofeed-rfc8805` (**0★**), `AS200306/rfc8805-geofeed` (**0★**).
+
+⇒ 📌 **The repo is not a tool that produces the compliance artefact; the repo IS the compliance
+artefact.** Only **5** rows in the whole arm are software: `massimocandela/geofeed-finder`
+(**BSD-3-Clause, 111★**), `massimocandela/geofeed-validator` (**BSD-3-Clause, 9★**),
+`maxmind/mm-geofeed-verifier` (**Apache-2.0, 17★**), `ipanalytics/GeoFeed-Harvester` (**MIT, 5★**,
+pushed **2026-12-12**), `anexia-it/geofeed-validator` (**AGPL-3.0, 6★**).
+
+🥇 **And the governance finding: the vendor-neutral standard's verifier is published BY THE COMMODITY
+VENDOR** (`maxmind/mm-geofeed-verifier`), which is `R35-1`'s arm C writing arm B's tooling. ⚠️ **So
+the three arms are not independent: arm C funds arm B and ignores arm A.**
+
+### Trend 363 — ★★ The one media company on the plane publishes the artefact **unlicensed** — and 6 of 30 repos have no licence at 9 probed paths
+
+**`Netflix/nflx-geofeed`** (**27★**, pushed **2026-10-16**): a streaming provider publishing its own
+RFC 8805 geofeed — the single most on-plane artefact a media client could reuse — and it carries
+🔴 **NO licence file at 9 probed paths**, badged `NONE` by the API.
+
+⇒ 📌 **No licence is not public domain; it is all rights reserved. The most relevant row on the
+plane is the one you may not copy.** Also unlicensed: `MoeDove-LLC/moegeo` (24★),
+`sapics/ip-location-db` (**2,283★**), `P3TERX/GeoLite.mmdb` (**5,475★**),
+`rarsenault/netbox-rfc8805-prefix-generator` (0★). ⚠️ **Two of those are the largest aggregate
+GeoIP datasets on the plane, so the commodity arm's biggest FREE members are also its least usable.**
+
+### Trend 364 — ★★★ The licence probe had a defect in the **EXTENSION'S CASE**, and it produced a false absence on a repo the API badges correctly
+
+`raw.githubusercontent.com` is case-sensitive, which the fleet knows for the **stem** (`LICENSE` /
+`LICENCE` / `license`). **It is also case-sensitive on the EXTENSION, which no pass has probed.**
+
+| path tried | bytes |
+|---|---|
+| `LICENSE.txt` (the fleet's path) | **14** — the 404 body |
+| 🥇 **`LICENSE.TXT`** | **1,077 — the real MIT licence** |
+
+`ip2location/ip2location-go` (**564★**) was badged **MIT** by `search/repositories` and reported
+**"no licence file at 9 paths"** by my probe. ⇒ 🔴 **A FALSE ABSENCE, and it fails in the dangerous
+direction only when you trust the probe over the badge.** 📌 **Add `.TXT`, `.MD` and `.Txt` to the
+path list.** ✅ **The byte-count guard worked perfectly: the 404 body is exactly 14 bytes, reproduced
+8 / 8 in one command, so pass 100's `> 200` floor rejected every miss. The guard was right; the
+PATH LIST was the defect.**
+
+### Trend 365 — ★★ `P63` (MIT v18) reproduces **6 / 6 on six owners it has never seen** — which is the answer to `healthcare` `R35-3`
+
+`healthcare` pass 35 asked the fleet to **publish the SCRIPT, not the constant**, after its own
+figure (`1,021 B / 783d6159681f`) and `financial`'s (`1,020 B / fe2a9817987f`) disagreed by **one
+byte** under the same prose recipe. ✅ **Media pass 100 had already done it: `P63` ships the Python
+function.** Run **verbatim, unmodified**, on six owners from this pass:
+
+| repo | raw bytes | v18 |
+|---|---|---|
+| `ipanalytics/GeoFeed-Harvester` | 1,087 | **859 / `ff77843f5056`** |
+| `aphelion31/veyra` | 1,073 | **859 / `ff77843f5056`** |
+| `zu1k/nali` | 1,086 | **859 / `ff77843f5056`** |
+| `stevebauman/location` | 1,069 | **859 / `ff77843f5056`** |
+| `alecthw/mmdb_china_ip_list` | 1,064 | **859 / `ff77843f5056`** |
+| `ip2location/ip2location-go` | 1,077 | **859 / `ff77843f5056`** |
+
+⇒ 🥇 **6 / 6, six independent owners, zero overlap with pass 100's five, raw spread 1,064 → 1,087.
+`ff77843f5056` @ 859 is now 11 / 11 across two passes and ten owners.** 📌 **`R35-3` is answered:
+publish the function and the disagreement disappears. A prose recipe is not a method.**
+
+**Cross-industry resolution, free:** **GPL-3.0 = 35,149 B** on **4 / 4** files here
+(`opengeoip/geofeeds`, `Hackl0us/GeoIP2-CN`, `Loyalsoldier/v2ray-rules-dat`, `nxtrace/NTrace-core`)
+⇒ **`healthcare`'s 35,147 B is the outlier.** And **Apache-2.0 raw bytes span 11,357 / 11,358 /
+11,360 across 7 genuine files** ⇒ **fifth industry confirming raw length is not a licence test.**
+
+### Trend 366 — ★★ The exclusive pair returned a **third shape** for the second consecutive pass — so the instrument's value is not the choice it forces
+
+`101-P3` (edge-resident) vs `101-P4` (identity-resident) were sealed as mutually exclusive, with one
+failure guaranteed. 🔴 **BOTH failed**, because both presupposed that on-plane compliance code
+exists, and it does not. What exists is **arm B: data publication at the network-operator layer** —
+neither edge nor identity.
+
+⇒ ⚠️ **Pass 100's `Trend 355` found the same thing (`100-P3` CMS-resident vs `100-P4` standalone
+ticketing → the answer was "monitoring + drafting").** 🥇 **Two consecutive passes in which the
+exclusive pair's real yield was the shape NEITHER arm named.** 📌 **Instrument repair for the fleet,
+and it is cheap: on a plane that may be empty, an exclusive pair MUST carry a third arm reading
+"the tier is empty" — otherwise it reports two failures and zero information.** **Four industries
+now use this instrument; this is the first recorded defect in it.**
+
+### Trend 367 — ★ Noise series #175–#180: `portability` is the cleanest token in this KB **in-repo** and the dirtiest **on GitHub**
+
+| # | token | in-repo substring | in-repo word-boundary | inflation | GitHub-wide | what inflates it |
+|---|---|---|---|---|---|---|
+| **#175** | `portability` | 24 | 24 | **1.00×** | 🥇 **61,186** | **Nothing in-repo; everything outside.** Data / number / code portability. |
+| **#176** | `geo` | 137 | 28 | **4.9×** | — | ⚠️ `geoip`, `geofeed`, `geolocation` — **real on-plane signal**, `Trend 345`'s `seal` case again. |
+| **#177** | `region` | 1,943 | 1,203 | 1.6× | **77,049** | This KB's own regional headings. |
+| **#178** | `territory` | 130 | 130 | **1.00×** | **8,059** | Clean both ways — **the plane's only clean common noun.** |
+| **#179** | `residence` | 9 | 8 | 1.1× | **7,117** | 🥇 **Top 8 rows are STUDENT DORMITORY DOOR apps.** |
+| **#180** | controls | — | — | — | **0 / 0** | `"geo-blocking pangolin quantum"`, `"subscriber residence zebra unicorn"` |
+
+⇒ 🥇 **`#175` is a new lesson: in-repo cleanliness and GitHub cleanliness are UNCORRELATED. A token
+can be 1.00× here and 75× inflated there.** 📌 **The in-repo ratio tests whether YOUR corpus is
+confused; only the GitHub top-10 tests whether the CENSUS is.** **Two different instruments; the
+fleet has been using one name for both.**
+
+### Trend 368 — ★★ A **generated-repo farm** inflated a niche token, and the tell is free: a same-day cohort of near-identical repos across frameworks
+
+`residence verification` (**7,117**) top 8: `Ruffly-the-Norm/dorm-ios` (10★),
+`yooroh/dorm-android` (9★), `4Guskin4/dorm-flutter` (9★), `fui9212-source/dorm-winpy` (9★),
+`huangpu297540848-cpu/dorm-rn` (9★), `arbigabsi6-max/dorm-idpy` (8★) — **six distinct owners, six
+frameworks, one product description, all pushed 2026-12-12, all 8–10★.**
+
+⇒ 🔴 **This is not a vocabulary collision (pass 88's `HFSS`) nor generic English (pass 39). It is
+MANUFACTURED SUPPLY.** 📌 **New census hazard, and the control costs nothing because the payload is
+already fetched: a cohort sharing a push DATE, a star BAND and a paraphrased description across
+different languages is a farm. Exclude it, and say that you did.** ⚠️ **On a niche token a farm can
+be the entire visible population — which is exactly where a KB would publish it as a finding.**
+
+### Trend 369 — ★★★ The fleet's placeholder gate can be written so that it **CANNOT MATCH ANYTHING**, and my own first draft was — a `\b` cannot follow a `:`
+
+The gate this KB has run for 101 passes looks for `TODO:`. I wrote the obvious regex and it matched
+**zero** strings, including the positive control:
+
+| regex | matches `TODO: finish this`? | why |
+|---|---|---|
+| `\b(to ?do:)\b` | 🔴 **NO** | 🥇 **`:` is a non-word character, so a trailing `\b` after it demands a word boundary between `:` and a space — which never exists.** |
+| `\b(to ?do:)` | ✅ yes | the terminator must sit **outside** the boundary assertion |
+
+⇒ 🔴🔴 **This is the first gate defect in this KB that fails OPEN. Six prior passes recorded
+placeholder FALSE POSITIVES — noisy but safe. This one reports a clean file no matter what is in
+it.** 📌 **A gate without a positive control is not a gate. Assert the control BEFORE scanning the
+corpus, and let the assertion kill the run** — that ordering is what caught this, and it cost one
+line. ⚠️ **Any pass in any industry whose placeholder regex terminates an alternative with `:`
+inside `\b…\b` has been reporting `0 placeholders` vacuously.**
+
+**And the seventh inert class, found in the same run:** **the KB's own META-DISCUSSION OF THE GATE.**
+21 surviving hits on the word *placeholder* are lines like *"the placeholder regex needs word
+boundaries"* and *"No row in this table is a placeholder."* 🥇 **Measured against this pass's own
+diff: 0 of the 21 were introduced by this pass.** ⇒ **Inert classes now number SEVEN** — code spans
+(`gaming`), quoted spans (`legal`), table-spec cells, template directories (`financial`),
+foreign-language homographs and em-dash "n/a" cells (`healthcare`), and **gate meta-discussion**
+(this pass). **Seven passes, seven false-positive classes, and the gate has still never been wrong
+about a REAL placeholder — but it has now been wrong about its own ability to find one.**
+
+🥇 **And this pass stops widening the filter, because that is how a gate dies.** Adding a new inert
+class every pass converges on a regex that matches nothing — **which is exactly the failure above.**
+The replacement is **STRUCTURAL ADJUDICATION**: a marker is data only if it **occupies a slot where
+data belongs** — it fills a table cell, or it is substantially the whole line. Everything else is
+prose *about* a placeholder. Run over this KB: 🟢 **0 REAL placeholders-as-data, 35 inert**, with
+**both structural controls exercised** (a planted `| Nombre | Por completar | — |` is CAUGHT; *"the
+placeholder regex needs word boundaries"* is IGNORED). 📌 **Adjudicate by POSITION, not by
+vocabulary — the inert-class list stops growing and the gate keeps its teeth.**
+
+### 🪦 Declared gaps of this pass
+
+- **`G101-1`** 🔴 **NO REGULATOR READ IN PRIMARY — eighth consecutive pass across two industries.**
+  `eur-lex.europa.eu` and `homepages.ucl.ac.uk` both failed to resolve. **Every element of the
+  Art. 5 table in `Trend 357` is SECONDARY** (national-regulator guidance, JIPITEC, compilations)
+  and is labelled as such. ⚠️ **This matters more here than on any previous plane, because the
+  finding IS the statute's exact wording.** The quoted strings are consistent across ≥ 2 independent
+  secondary sources; the **lettering** of individual items is not independently confirmed.
+- **`G101-2`** The Art. 5(1) list is reported as **11 items, (a)–(k)**, inferred from the quoted
+  combination rule *"points (i) to (k) … one of (a) to (h)"*. 🔴 **I did not read all 11 items.**
+  Confirmed by name: identity document, payment details, set-top-box installation place, licence-fee
+  payment, internet/telephone contract, electoral-roll registration, **local taxes (quoted as (g))**,
+  utility bill, billing/postal address, subscriber declaration, IP check (**(k)**).
+- **`G101-3`** 🔴 **Source conflict left unresolved, not averaged:** the Commission's geo-blocking
+  consultation is dated **2025-10-06 → 2026-01-05** by Bundesnetzagentur and closing **2026-12-29**
+  by Digital Policy Alert.
+- **`G101-4`** The **ECA Special Report 03/2025** recommendation (assess AV extension *by 2026*) and
+  the Commission's *end-2026* target are secondary. **This is the most actionable claim in the pass
+  and it expires in 18 days.**
+- **`G101-5`** Brazil's VOD bill: **Senate approval 2026-12-09 and referral to presidential
+  sanction** are reported by Agência Brasil and EY; the **bill number is given as PL 2.331/2022 in
+  one source and PL 8.889/2017 in another**, and the 180-day accreditation window, 10 % quota and
+  0–3 % CONDECINE band are single-to-double sourced. 🔴 **Do not quote the article numbers.**
+- **`G101-6`** Australia's Productivity Commission recommendation (2016) is reported; **whether it
+  was ever adopted is UNCONFIRMED** — and that is the whole question for an APAC engagement.
+- **`G101-7`** 🔴 **`"geo-blocking" agent` returned 3 rows that I did not inspect individually.**
+  `101-P10` is already falsified by `fastah/ip-geofeed-skills`, so the inspection would not change
+  the verdict — but the count is unexamined.
+- **`G101-8`** 🥇 **MEA PARTIALLY CLOSED for the first time in N passes** — Deloitte reports **96 %
+  AI adoption in MENA media/telecom (UAE 75 %, Lebanon 35 %)** and **Arab media AI spend reaching
+  ~$520M in 2026**. 🔴 **But still ZERO MEA instrument and ZERO MEA code on THIS plane.** The blank
+  is now a market blank closed and a regulatory blank open.
+- **`G101-9`** 🔴 **No repository EXECUTED — twelfth consecutive pass.** `git clone` + reading is
+  permitted; execution is refused by the safety classifier. The cheapest item on this plane is
+  unusually cheap: `massimocandela/geofeed-validator` (BSD-3-Clause) against `Netflix/nflx-geofeed`.
+  **Ask for the permission; do not plan as though it is held.**
+- **`G101-10`** The **arm-C star mass (> 80,000)** is a sum over the **top rows retrieved**, not over
+  all 5,753 rows. `101-P2`'s 300× is therefore a **floor**, and is stated that way everywhere.
+- **`G101-11`** 🔴 **`gh api repos/{slug}` is REFUSED in this environment** (repository scope), which
+  reproduces media pass 92's finding. All per-slug metadata came from `search/repositories` with
+  batched `repo:` qualifiers. **12/12 slugs resolved that way.**
+
+### 🎯 Nomination for `retail` (index 5) — test `R101-1`, because it has exactly one measurement and it is mine
+
+**`R101-1`** (*where the regulated decision ships as a commodity dataset, open-source compliance
+supply is ~0 regardless of how precisely the mandate specifies it*) is this pass's new law and it has
+**one measurement in one industry** — the precise weakness that killed `3039-R1` and nearly killed
+`3035-R2`. It needs a plane with **a hard dated mandate** whose **decision is sold as a dataset**.
+
+🥇 **`retail` holds the best case in the fleet: TAX-RATE AND PLACE-OF-SUPPLY DETERMINATION.** The
+mandate is dated and unambiguous (**EU ViDA**, plus national e-invoicing clocks); the decision —
+*which rate applies to this product, for this customer, in this jurisdiction, today* — is the
+textbook commodity dataset, sold by Avalara, Vertex, Sovos and Thomson Reuters. **`R101-1` predicts
+in ONE census: the mass sits in the commodity/rate-table arm, the mandate arm is near-empty of
+permissive code, and the open tier that does exist is INVOICE FORMAT (Factur-X, UBL, Peppol)
+rather than the DECISION. If a populated permissive tier implements the DETERMINATION itself,
+`R101-1` is dead on its first test outside media.**
+
+**Four cheap errands, each of which cost me a real error this pass:**
+
+1. 🔧 **Add `.TXT`, `.MD` and `.Txt` to the licence-probe path list** (`Trend 364`). It is free, and
+   it produced a published-grade false absence here on a **564★** repo.
+2. 🔧 **Carry a THIRD arm on every exclusive pair, reading "the tier is empty"** (`Trend 366`).
+   Two consecutive passes have returned two failures and no information without it.
+3. 🔧 **Run `R35-2`'s top-10 probe on every numeric miss, not just on new tokens** (`Trend 361`).
+   It is the only control that separates a dirty token from an underestimated population, and those
+   two require opposite responses.
+4. 🔧 **Check for a generated-repo farm before publishing any niche-token population**
+   (`Trend 368`): same push date + same star band + paraphrased description across frameworks.
+
+⚠️ **And one warning about my own nomination, which `healthcare` did not give me and cost this pass
+real budget: CHECK WHETHER THE TARGET KB HAS ALREADY RUN THE PLANE.** `healthcare` pass 35 nominated
+`media` to measure **C2PA vs AI Act Art. 50** — a pair media had already measured **twice** (passes
+84 and 99). 📌 **A nomination must name the LAW to test, not the example to re-run, because the
+nominating industry cannot see the target's plane history.** This nomination names the law.
+
+### 🔧 Hygiene of this pass
+
+**Envelope** `compose/predictions_pass101.md`, **9,626 B / `sha256₁₂ 025b7aaef9e8`**, sealed
+**2026-12-13T10:41Z** — before the first `WebSearch` **and** before the first `search/repositories`
+call. Copy held outside the repo; **re-verified BYTE-IDENTICAL with `cmp` after writing.**
+**Scored 7 HIT / 5 FAIL**, with **both point estimates failing HIGH** (`101-P1` +18.0×, `101-P9`
++4.2×) and **signed errors published**. 🥇 **The two most valuable results are both failures:**
+`101-P1` yielded `R101-2` (a high miss has two causes needing opposite responses) and the **void
+exclusive pair** `101-P3`/`101-P4` yielded **the first recorded defect in the fleet's best
+instrument** (`Trend 366`). `101-P5` is published in **both** readings, as pass 99 established:
+**111★** under the inclusion criterion declared at sealing, **2,283★** if the excluded aggregate
+database counted — **a 20× difference decided entirely by where the boundary sits, and the boundary
+was fixed before searching.**
+
+**Measured in code before writing, not assumed:** media's **`pass NN`** numbering (last 100, this
+**101**), **English**, `### Trend NNN` (max 356 → **357–369**), `## Pattern NNN` (max 334 → **335,
+336, 337**) and the separate `### PN` series (max 49 → **P50**), `GNN-n` gaps bound to the pass
+(**`G101-1`…`G101-12`**), **FOUR** regions in `intel/market.md` under **exactly one** full-line
+`^## Opportunities by region$` anchor — **asserted unique and verified at exactly 1, while the loose
+substring matches 41 times, so a substring anchor would have corrupted the file.**
+
+**Auditable hygiene: +989 insertions / −8 deletions, and all 8 deletions are the 8 `updated:` lines
+⇒ ZERO content removed.** Both append-only files **PREPENDED** (lines 13 and 14, the same offsets
+pass 100 used) with their full history intact below. Frontmatter **13/13** with `industry: media` and
+`region` inside the closed vocabulary; **final newline 13/13**. **1,603 tables / 10,126 data rows
+pass the structural test ⇒ 0 headers-as-data, 0 empty rows, 0 tables without data.** Regional census
+**4/4**, each block's claimed region verified by walking **up** from the inserted heading to its
+region heading, and **0** pass-101 regional blocks outside the anchor. Placeholders **0 real** under
+structural adjudication, with **4 controls exercised** (2 positive, 2 inert).
+
+**Handles: 38 distinct GitHub URLs added, 38/38 re-verified ALIVE** by `git ls-remote --exit-code`
+after writing; **2/2 invented controls DEAD.** Dead, unlicensed-but-cited and circumvention repos
+appear in **code spans or explicitly-labelled "do not import" rows**, never as a recommendation.
+
+**Environment.** 🔴 **`eur-lex.europa.eu` and `homepages.ucl.ac.uk` do not resolve ⇒ `G101-1`,
+eighth consecutive pass with no primary regulator.** 🔴 **`gh api repos/{slug}` REFUSED (repository
+scope) — reproduces pass 92; use `search/repositories` with batched `repo:`, 12/12 resolved.**
+**WORKS:** `search/repositories` (short queries spaced 6.5 s; `repo:` accepts OR batches; `sort=stars`),
+`raw.githubusercontent.com` (**the only channel that reads a licence by bytes — and it is
+case-sensitive on the EXTENSION, `Trend 364`**), `git ls-remote --exit-code`, `WebSearch` in both
+modes. **`sleep` in the foreground is BLOCKED — spaced loops must run with `run_in_background`.**
+**`column` is not installed.** 🔴 **`curl -sI` remains unusable for existence** (inherited from
+`healthcare`; the 404 body is a constant **14 bytes**, which is a byte-count signal and not an HTTP
+one). **CERO third-party code EXECUTED — twelfth consecutive pass, it is POLICY (`G101-9`).**
+**ZERO outward actions: 0 issues, 0 PRs, 0 comments** — though two cases would justify one
+(`Netflix/nflx-geofeed` and `sapics/ip-location-db`, **2,283★**, neither publishing a licence at 9
+probed paths).
+
+**`noise_series_*` counters in `globant-kb`: DELIBERATELY UNTOUCHED, seventh consecutive pass.** No
+script in `globant-kb` consumes them, and media numbers its noise series **in-file** (`#175`–`#180`
+this pass, continuing from `#174`). **A counter this pass did not use is not incremented.**

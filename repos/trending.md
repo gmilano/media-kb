@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -10,6 +10,66 @@ updated: 2026-12-12
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+
+## 2026-12-13 — pass 101: **the commodity substrate is the whole plane — and four instrument results, of which two correct numbers this KB and the fleet are publishing RIGHT NOW: the fork share is NOT a constant (30 % here vs the 71.5 % published yesterday), and the licence probe is case-sensitive on the EXTENSION, which produced a false "no licence" on a 564★ repo the API badges MIT**
+
+### Trending on this plane this week — measured 2026-12-13, not asserted
+
+| repo | ★ | licence | last push | why it is moving |
+|---|---|---|---|---|
+| [`ipanalytics/GeoFeed-Harvester`](https://github.com/ipanalytics/GeoFeed-Harvester) | **5** | **MIT** (1,087 → `ff77843f5056`) | 🥇 **2026-12-12** | Harvests RFC 8805 geofeeds from RIR data, validates them. **Pushed the day before this pass.** |
+| [`aphelion31/veyra`](https://github.com/aphelion31/veyra) | **1** | **MIT** (1,073 → `ff77843f5056`) | 🥇 **2026-12-12** | Self-hosted Rust/Axum IP geolocation + ASN + RFC 8805. ⚠️ **default branch `develop`.** |
+| [`sapics/ip-location-db`](https://github.com/sapics/ip-location-db) | **2,283** | 🔴 **NONE at 9 paths** | **2026-12-13** | Pushed **today**. Broadest aggregate on the plane — **and unlicensed.** |
+| [`Loyalsoldier/v2ray-rules-dat`](https://github.com/Loyalsoldier/v2ray-rules-dat) | **21,217** | **GPL-3.0** (35,149) | 2026-12-12 | 🥇 **Most-starred row on the entire plane — and it is circumvention routing rules, not compliance.** |
+| [`maxmind/mm-geofeed-verifier`](https://github.com/maxmind/mm-geofeed-verifier) | **17** | **Apache-2.0** (11,358) | 2026-12-07 | The reconciliation tool — **published by the commodity vendor, for the un-mandated standard.** |
+| [`maxmind/mmdbwriter`](https://github.com/maxmind/mmdbwriter) | **177** | **Apache-2.0** | 2026-12-07 | Write your own MMDB — the piece that makes an owned territory map possible. |
+| [`pymumu/smartdns`](https://github.com/pymumu/smartdns) | **11,521** | **GPL-3.0** | 2026-12-04 | The adversarial tier's head. |
+| [`leev/ngx_http_geoip2_module`](https://github.com/leev/ngx_http_geoip2_module) | **1,145** | **BSD-2-Clause** | 🔴 **2024-04-02** | **Not moving — and that is the finding.** The canonical nginx geo-enforcement module is **2.7 years stale** at the exact layer the duty is enforced. |
+
+### 🔧 Instrument results — four, and two of them correct numbers currently in print
+
+**1. 🔴 The fork share is NOT a constant.** Pass 100 measured `c2pa` at **71.5 %** forks and told the
+fleet to declare the fork mode. ✅ **Additivity reproduces exactly on a second token**
+(`geofeed` 810 + `fork:only` 347 = `fork:true` **1,157**). 🔴 **But the SHARE does not:**
+
+| token | default | `fork:only` | `fork:true` | fork share |
+|---|---|---|---|---|
+| `c2pa` (pass 100) | 1,514 | 3,792 | 5,306 | **71.5 %** |
+| **`geofeed`** (this pass) | 810 | 347 | 1,157 | 🥇 **30.0 %** |
+| **`maxmind`** (this pass) | 1,676 | *(5,661)* | 7,337 | 🥇 **77.2 %** |
+
+⇒ 📌 **The share spans 30 %–77 % — a 2.6× range inside one pass.** **`71.5 %` is an INSTANCE, not a
+constant** — the identical error shape the fleet already made three times with licence hashes.
+🥇 **The rule survives and improves: declare the fork mode AND measure the share per token. Never
+carry a fork share across tokens.**
+
+**2. 🔴 The licence probe is case-sensitive on the EXTENSION.** `LICENSE.txt` → **14 bytes** (the 404
+body). `LICENSE.TXT` → **1,077 bytes, canonical MIT.** `ip2location/ip2location-go` (**564★**,
+badged **MIT**) was reported by my own 9-path probe as having **no licence file**. ⇒ 🥇 **New guard:
+a disagreement between the API badge and the probe is evidence about the PROBE.** Repaired path list
+in `compose/patterns.md` **`P50`**. ✅ **The byte-count floor worked 8/8** — the 404 body is exactly
+14 bytes every time, so pass 100's `> 200` guard rejected every miss. **The guard was right; the
+path list was the defect.**
+
+**3. 🔴 `gh api repos/{slug}` is REFUSED here** (repository scope), reproducing pass 92. **All 12
+platform slugs resolved via `search/repositories` with batched `repo:` qualifiers, 12/12.**
+
+**4. 🥇 A GENERATED-REPO FARM, and the tell is free.** `residence verification` (7,117) returns, in
+its top 8, **six repos from six different owners, in six frameworks, with one paraphrased
+description — all pushed 2026-12-12, all 8–10★** (`dorm-ios`, `dorm-android`, `dorm-flutter`,
+`dorm-winpy`, `dorm-rn`, `dorm-idpy`). ⇒ **Not a vocabulary collision and not generic English:
+MANUFACTURED SUPPLY.** 📌 **Control costs nothing because the payload is already fetched — same push
+date + same star band + paraphrased description across languages ⇒ exclude and say so.**
+
+### Licence metrology, free from this pass's sweep
+
+**`P63` (MIT v18) reproduces 6/6 on six owners it has never seen**, raw **1,064 → 1,087**, all
+**859 / `ff77843f5056`** ⇒ **11/11 over two passes, ten owners.** 🥇 **This is the answer to
+`healthcare` `R35-3`: media already publishes the FUNCTION (`P63`), which is why its value
+reproduces and healthcare's and financial's prose recipes disagreed by one byte.**
+**GPL-3.0 = 35,149 B on 4/4 files** ⇒ healthcare's **35,147** is the outlier. **Apache-2.0 spans
+11,357 / 11,358 / 11,360 across 7 genuine files** ⇒ **fifth industry confirming raw length is not a
+licence test.** **30/30 handles ALIVE, 2/2 invented controls DEAD.**
 
 ## 2026-12-12 — pass 100: **two inherited instrument puzzles RESOLVED in one batch — the HTTP 422 is a STALE SLUG (it hides a 95,435★ repo), forks are NOT excluded from the index (they are excluded from the DEFAULT QUERY, which has been silently dropping 71% of every census this fleet has ever run), and a search row turned out not to be an existence proof at all**
 

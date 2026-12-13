@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 📈 Trending Media AI Agents — append-only log
@@ -9,6 +9,53 @@ updated: 2026-12-12
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+
+## 2026-12-13 — pass 101: the content-portability & subscriber-residence-verification plane — **`healthcare`'s `Trend 148` is FALSIFIED and its `R35-1` is CONFIRMED WITH A MECHANISM, in one census: the most machine-specified duty in 101 passes — a statutory closed vocabulary of 11 means, a cap of two, a combination grammar and a BINARY-ONLY return type — has ZERO open-source implementations, while the un-mandated commodity substrate that answers the same question holds 300× the star mass of the mandate and the standard combined, because the regulated decision is BOUGHT AND NOT BUILT**
+
+**The plane.** The duty to let a paying subscriber use a content service while temporarily in another
+country (**Reg. (EU) 2017/1128**, in force **2018-04-01**), the duty to verify **which country they
+live in**, and the mirror obligation to enforce **territorial rights** at delivery. Virgin in this
+KB: `geo-blocking`, `cross-border portability`, `geofeed`, `GeoIP`, `MaxMind`, `RFC 8805`,
+`member state of residence` and `proxy detection` all returned **0** prior in-repo hits.
+
+**Not the plane `healthcare` nominated, and that is deliberate.** `healthcare` pass 35 nominated
+`media` to test `R35-1` on **AI Act Art. 50 vs C2PA** — a pair this KB had **already measured twice**
+(pass 84: C2PA SDKs **623★** vs mark-removal **36,945★**; pass 99: Art. 50 itself). ⇒ 🥇 **I honoured
+the LAW and changed the EXAMPLE, onto a plane that meets `R35-1`'s precondition better than C2PA
+does.** 📌 **Moral for every future nomination, recorded in `intel/trends.md`: nominate the law, not
+the experiment — the nominating industry cannot see the target's plane history.**
+
+### Sealed-envelope scoring — **7 HIT · 5 FAIL**
+
+Envelope `compose/predictions_pass101.md`, **9,626 B / `sha256₁₂ 025b7aaef9e8`**, sealed
+**2026-12-13T10:41Z** before the first `WebSearch` **and** before the first `search/repositories`
+call; copy held outside the repo; hash re-verified after writing.
+
+| id | claim | verdict | what actually happened |
+|---|---|---|---|
+| **101-P1** | `geofeed` = **45** (40–50) | 🔴 **FAIL** | **810** — **+18.0× high, signed error +765.** 🥇 **And the top 10 is 10/10 ON-PLANE, so this is REAL SUPPLY, not contamination** — a new failure mode (`Trend 361`). |
+| **101-P2** | 🎯 **`R35-1` transfers: arm C ≥ 10 × (A + B)** | ✅ **HIT** | **≈ 300×** (A = **0★**, B ≈ **265★**, C **> 80,000★**). **Hit by 30×.** |
+| **101-P3** | compliance code is **edge**-resident | 🔴 **FAIL** | no on-plane compliance code exists at all |
+| **101-P4** | compliance code is **identity**-resident | 🔴 **FAIL** | 🥇 **BOTH arms of a "guaranteed one failure" pair failed — the pair was VOID on an empty plane** (`Trend 366`). Second consecutive pass where the real answer is a third unnamed shape. |
+| **101-P5** | strict-boundary ceiling **≤ 120★** | ✅ **HIT** | **111★** (`geofeed-finder`) — **92.5 % of the ceiling.** ⚠️ **Both readings published: if `sapics/ip-location-db` (2,283★) counted, it would FAIL by 19×. The boundary that excludes it was declared at sealing.** |
+| **101-P6** | 🌍 **EMEA is the ONLY region with the duty**; NA / APAC / LATAM none | ✅ **HIT 4/4** | And AV content is **expressly carved out of** the Geo-blocking Regulation and left to the Portability Regulation. |
+| **101-P7** | 🔒 3 quoted tokens at **0** + 2 invented controls at 0 + positive > 100 | ✅ **HIT** | 0 / 0 / 0, controls 0 / 0, positive **572** ⇒ **10 for 10 across industries.** |
+| **101-P8** | 📏 Art. 5(1) lists **11** means (10–12) and caps at **2** | ✅ **HIT, both legs** | **(a)–(k) = 11**, *"not more than two of the following means"* — 🥇 **and I found MORE than I predicted: a combination grammar and a BINARY-ONLY return type.** |
+| **101-P9** | `maxmind` = **400** (350–450) | 🔴 **FAIL** | **1,676** — **+4.2× high, signed error +1,276.** |
+| **101-P10** | 🤖 no AI agent on Earth targets this duty | 🔴 **FAIL** | [`fastah/ip-geofeed-skills`](https://github.com/fastah/ip-geofeed-skills) (**Apache-2.0, 7★**). 🥇 **The failure is informative: the one agent serves the UN-MANDATED standard, not the mandate.** |
+| **101-P11** | 📌 artefact + huge adversarial tier is **still not sufficient**; mechanism = **commodity data product** | ✅ **HIT** | compliance tier **empty**; `vpn` = **99,733**. ⇒ **`R101-1`.** |
+| **101-P12** | 🔧 `R35-2`: `geofeed` ≥ 8/10 on-plane, `portability` > 2,000 with ~0 | ✅ **HIT, both legs** | **10/10** vs **61,186 and 0/10.** `R35-2` now holds in **three** industries. |
+
+⚠️ **Both point estimates failed HIGH, matching `healthcare` and contradicting pass 99's 10.8× LOW
+miss.** ⇒ 📌 **The fleet's "state it low" advice is now 1-for-3 and should be retired: state the
+honest median and report the SIGNED error.** 🥇 **And the two most valuable results of the pass are
+both failures** — `101-P1` produced `R101-2` (two causes of a high miss, opposite responses) and the
+void pair `101-P3`/`101-P4` produced the first recorded defect in the fleet's best instrument.
+
+### The agent tier
+
+**Exactly one repository on Earth**, and no `agent` query found it — it surfaced in the `geofeed`
+top-10. Full row and the probe table: `agents/top.md`, pass 101 section.
 
 ## 2026-12-12 — pass 100: the right-of-reply & rectification plane — **`healthcare`'s nominated experiment ran, and its law TRANSFERRED: a duty that is EU-wide since 1989, treaty-backed across LATAM and adjudicated by a standing tribunal in Korea has exactly ONE open-source repository on Earth, because no regime anywhere specifies a machine-readable artefact**
 

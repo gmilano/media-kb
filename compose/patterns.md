@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -15546,3 +15546,99 @@ legal right's name and not implementing it. This pass got 34/60 on
 `tariqtkhawaja/rightofreply` — a PASS, and the first time in this KB the control cleared a repo
 rather than condemning one.** ⚠️ **"Unfilled" and "empty" are different findings; only one is ever
 true. `git clone` + read is permitted; executing the code is not (`G100-9`).**
+
+## Pattern 335 — The Art. 5 residence verifier as a **typed constraint solver**, not a geo lookup (EMEA; ~3 days, and it is the only build on this plane that the statute actually describes)
+
+**Why this shape.** Art. 5 is not a lookup. It is a closed vocabulary of **11 means (a)–(k)**, a cap
+of **two**, a combination grammar (**(i)–(k)** only with one of **(a)–(h)**, unless the postal
+address under (i) is in a publicly available official register), a temporal exception (**(k)** alone
+only on **re**-verification under reasonable doubt), a **binary-only** return type for (k), plus
+purpose limitation and retention limits. ⇒ **Model it as a constraint problem, because it is one.**
+
+**Wire-up, all permissive:**
+
+1. **Vocabulary as data, not code.** An 11-row table `means(a..k)` with columns
+   `requires_partner BOOLEAN`, `partner_set`, `sole_means_allowed_on_reverification BOOLEAN`,
+   `output_type`. 🥇 **Putting the grammar in a table is what makes the 27-member-state variation
+   configurable instead of forked.**
+2. **Selector.** Pick ≤ 2 means, reject any selection violating the grammar, and **log the
+   selection, not the data**.
+3. **The (k) implementation.** [`oschwald/geoip2-golang`](https://github.com/oschwald/geoip2-golang)
+   (**ISC, 2,351★**) or [`maxmind/GeoIP2-python`](https://github.com/maxmind/GeoIP2-python)
+   (**Apache-2.0, 1,224★**) reading an MMDB — then 🥇 **collapse the result to ONE BIT
+   (`in_member_state: true/false`) before it leaves the function**, because the statute says binary
+   format only. **Do not return a country, a city or coordinates.**
+4. **Territory map you own.** [`maxmind/mmdbwriter`](https://github.com/maxmind/mmdbwriter)
+   (**Apache-2.0**) + [`alecthw/mmdb_china_ip_list`](https://github.com/alecthw/mmdb_china_ip_list)
+   (**MIT**) as the worked generation example.
+5. **Audit.** [`maxmind/mmdbinspect`](https://github.com/maxmind/mmdbinspect) (**Apache-2.0**) to
+   answer *"what did the database say about this IP on that date"* — the question a regulator asks.
+6. **Enforcement.** [`traefik/traefik`](https://github.com/traefik/traefik) (**MIT**) or
+   [`envoyproxy/envoy`](https://github.com/envoyproxy/envoy) (**Apache-2.0**) calling step 3 via
+   external authorization, so the decision is one owned service with one log.
+
+⚠️ **Do NOT reach for `leev/ngx_http_geoip2_module`** unless the client is already on nginx: **last
+push 2024-04-02.** ⚠️ **Do NOT import `sapics/ip-location-db` or `P3TERX/GeoLite.mmdb`** — both
+**unlicensed at 9 probed paths**, and both large enough to look safe.
+
+## Pattern 336 — The four-region retention router: one decision call, four incompatible lifecycles (Global; ~2 days on top of Pattern 335, and it is the whole product)
+
+🥇 **This is the pattern `Trend 359` implies, and it is the reason no vendor sells this.** The
+decision is identical in all four regions; **what you may do with the result is not.**
+
+| region | policy the router must enforce | implementation |
+|---|---|---|
+| **EMEA** | **binary only, purpose-limited, delete when verification completes** | return 1 bit; TTL on the record; no country field persisted |
+| **North America** | IP is **personal information** (CCPA/CPRA enumerated identifier); **no mandate to collect** | treat as PI: minimise, disclose, honour deletion; **city-level only** — avoid the precise-geolocation tier |
+| **LATAM** | 🥇 **an AUDIT RECORD** — Brazil's VOD regime attaches accreditation, a content quota and a 0–3 % levy to serving users in Brazil | **retain**, with the per-request territory determination reproducible |
+| **APAC** | the user may be lawfully trying to defeat it | **do not** treat a mismatch as fraud by default; keep the appeal path |
+
+**Build it as:** `decide(ip, account) -> bit` (Pattern 335) + `persist(bit, region_policy)` where
+`region_policy` is **configuration**, never a branch in the decision function. 📌 **Keeping the
+decision pure and the retention configurable is what makes one codebase lawful in four regions.**
+⚠️ **The most expensive mistake on this plane is a single global retention default** — it is
+simultaneously over-retention in EMEA and under-retention in LATAM.
+
+## Pattern 337 — Publish your own geofeed, and make it the evidence (Global; half a day, and it is the cheapest credible deliverable here)
+
+**Why.** `Trend 362`: on this plane **the repository IS the compliance artefact**. T-Mobile, Verizon
+and Netflix each publish one. **A client can do the same in an afternoon and own a dated, public,
+machine-checkable statement of its own territory map.**
+
+1. Generate RFC 8805 CSV from the client's own prefix inventory —
+   [`rarsenault/netbox-rfc8805-prefix-generator`](https://github.com/rarsenault/netbox-rfc8805-prefix-generator)
+   shows the NetBox route (⚠️ **0★ and no licence at 9 paths — read it, do not import it**).
+2. Validate: [`massimocandela/geofeed-validator`](https://github.com/massimocandela/geofeed-validator)
+   (**BSD-3-Clause**).
+3. **Reconcile against what the commodity vendors actually believe:**
+   [`maxmind/mm-geofeed-verifier`](https://github.com/maxmind/mm-geofeed-verifier) (**Apache-2.0**)
+   diffs the feed against an MMDB. 🥇 **This diff is the deliverable** — it is the list of IP ranges
+   where the client's own view and the vendor's view of territory disagree, which is precisely where
+   a portability complaint or a rights breach will originate.
+4. Publish; discover with
+   [`massimocandela/geofeed-finder`](https://github.com/massimocandela/geofeed-finder) (**BSD-3-Clause**).
+5. Harvest the ecosystem for context:
+   [`ipanalytics/GeoFeed-Harvester`](https://github.com/ipanalytics/GeoFeed-Harvester) (**MIT**).
+
+📌 **Copy `tmobile/tmus-geofeed` (Apache-2.0) as the template — NOT `Netflix/nflx-geofeed`, which
+has no licence at 9 probed paths.**
+
+## P50 — The licence-probe path list, repaired: vary the EXTENSION's case too (Global; 1 minute, and it fixes a published-grade false absence)
+
+**The defect** (`Trend 364`): the fleet varies the **stem** (`LICENSE` / `LICENCE` / `license`) and
+never the **extension's case**. `ip2location/ip2location-go` (**564★**, badged **MIT**) reported
+*"no licence file"* across 9 paths because its file is **`LICENSE.TXT`**.
+
+```python
+PATHS = ["LICENSE", "LICENSE.txt", "LICENSE.TXT", "LICENSE.md", "LICENSE.MD",
+         "LICENCE", "LICENCE.txt", "LICENCE.TXT", "COPYING", "COPYING.txt",
+         "license", "license.txt", "LICENSE-APACHE", "LICENSE-MIT", "MIT-LICENSE"]
+# Mandatory guards, each of which caught a real error:
+#  (1) default_branch from the search payload   -> 'main' fails on ~1/3 of repos
+#  (2) len(body) > 200                          -> the 404 body is exactly 14 bytes (8/8 this pass)
+#  (3) if the API badges a licence and the probe finds none, the PROBE is wrong -> widen paths
+```
+
+🥇 **Guard (3) is the new one and it is the important one: a disagreement between the badge and the
+probe is evidence about the PROBE, not about the repository.** 📌 **A false "no licence" reads as
+"unencumbered" and is the most dangerous possible misread.**

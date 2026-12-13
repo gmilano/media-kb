@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -3337,6 +3337,39 @@ later.** That is `bellingcat/auto-archiver` plus an immutable log, not an intake
    regulator-facing reporting. **None of those duties exist in this region.**
 
 **A US client's exposure on this plane is entirely extraterritorial, and that is the finding.**
+
+#### Pass 101 (2026-12-13) — the content-portability & residence-verification layer in North America: **no mandate exists, and the same byte the EU ORDERS you to collect is regulated here as PERSONAL INFORMATION**
+
+**The regional fact that determines the deliverable.** 🔴 **There is no content-portability duty in
+North America.** No US or Canadian instrument obliges a service to carry a subscriber's access
+across a border, and none limits how residence may be verified. ⇒ **The US buyer's exposure is not
+compliance — it is (a) breach of a territorial licence and (b) privacy law.**
+
+**And the privacy leg is the inversion worth selling.** Under **CCPA/CPRA** an **IP address is an
+enumerated identifier** and the location derived from it is **geolocation data**; **precise
+geolocation** (reported threshold: a radius of **1,850 feet / 563 m**) is **sensitive personal
+information**, while **city-level IP approximation generally is not**. The updated CCPA regulations
+took effect **2026-01-01**, enforced by the **California AG** and the **CPPA**.
+
+⇒ 🥇🥇 **So the identical function has opposite legal valence across the Atlantic: EMEA MANDATES the
+IP check and caps its output to one bit; North America does not mandate it at all and treats the
+result as regulated personal data.** 📌 **Engineering consequence, and it is the same answer in both
+places for different reasons: COLLAPSE THE ANSWER TO A BOOLEAN AT THE EDGE OF THE FUNCTION.** In
+EMEA because Art. 5 says binary only; in North America because a boolean is neither precise
+geolocation nor retained PI. 🥇 **One design satisfies a mandate in one region and minimises a
+liability in the other — that is the cheapest cross-region argument on this plane.**
+
+**Where the code is.** The commodity substrate is overwhelmingly North American and permissive:
+`maxmind/*` readers (**Apache-2.0**), `oschwald/geoip2-golang` (**ISC, 2,351★**),
+`mpolden/echoip` (**BSD-3-Clause, 4,369★**). 🥇 **And the two carriers that publish their own RFC 8805
+geofeeds are American — `tmobile/tmus-geofeed` (Apache-2.0, 36★) and `Verizon/verizon-geofeed`
+(12★)** — so the reusable worked examples of the artefact are here even though the duty is not.
+🔴 **`Netflix/nflx-geofeed` (27★) is the only streaming provider on the plane and has NO licence file
+at 9 probed paths: cite it as evidence of industry practice, never copy it.**
+
+⚠️ **Enforcement reality, labelled as weakly sourced (`G101-1`):** consequences for VPN-based
+circumvention are reported as **account-level, not legal**, and no prosecution is reported. **So the
+US conversation is a rights-holder conversation, not a regulator conversation.**
 
 ### EMEA
 
@@ -7132,6 +7165,48 @@ channel. Neither is tooling.**
 5. ⚠️ **MEA is a declared blank** (`G100-8`): no instrument, no tooling, no platform measured. **Not
    coverage — an acknowledged gap**, carried over from pass 99's `G99-9`.
 
+#### Pass 101 (2026-12-13) — the content-portability & residence-verification layer in EMEA: **the only region on Earth with the duty, the most machine-specified statute in 101 passes — and a Commission decision due within 18 days of this pass**
+
+**The duty, and why it is unique.** **Reg. (EU) 2017/1128** (in force **2018-04-01**) obliges a paid
+online content service to let a subscriber use it while **temporarily present** in another Member
+State. 🥇 **Art. 5 is the most precisely specified compliance artefact this KB has measured in 101
+passes** — a closed list of **11 means (a)–(k)**, **"not more than two"**, a combination grammar
+(**(i)–(k)** only with one of **(a)–(h)**, unless the postal address under (i) sits in a publicly
+available official register), **(k)** (the IP check) permitted **alone only on re-verification under
+reasonable doubt**, and 🥇🥇 **"data resulting from … point (k) shall be collected in BINARY FORMAT
+ONLY"** — a statute specifying the **data type** of its own output. Plus purpose limitation and a
+retention limit. **See `compose/patterns.md` Pattern 335.** ⚠️ **All of it secondary (`G101-1`,
+`G101-2`): `eur-lex.europa.eu` does not resolve in this environment.**
+
+🔴 **And it has ZERO open-source implementations.** `"cross-border portability"` — the Regulation's
+own official short title — returns **0 repositories in all of GitHub**; `"2017/1128"` returns **2,
+both FIRST Tech Challenge robotics apps from 2017**. ⇒ **This is the falsification of `healthcare`
+`Trend 148` (`intel/trends.md` `Trend 357`): maximal spec, zero supply.**
+
+### 🥇 The dated decision — the most actionable claim in this pass, and it expires this month
+
+| item | status |
+|---|---|
+| **Geo-blocking Reg. (EU) 2018/302** | **Audiovisual content is EXPRESSLY CARVED OUT** and left to the Portability Regulation. |
+| **ECA Special Report 03/2025** | Recommends the Commission **assess, by 2026**, whether to extend the Regulation's scope to **audiovisual content**. |
+| 🔴 **Commission target** | **End of 2026 — i.e. within 18 days of this pass.** |
+| **Commission answer to a parliamentary question, June 2026** | Will **launch a study**; signals a possible **gradual approach** targeting specific types and distribution models. |
+| **Earlier consultation** | **> 500 responses, mainly about extending to audiovisual.** |
+| **Industry position** | The **European VOD Coalition** urges maintaining the copyright carve-out, arguing removal would damage the ability to acquire region-specific rights. |
+| **AVMSD** | Call-for-evidence results due **2026**, may feed later amendments. |
+
+⚠️ **`G101-3`: the consultation window is dated 2025-10-06 → 2026-01-05 by Bundesnetzagentur and
+closing 2026-12-29 by Digital Policy Alert. Both are published; neither is averaged.**
+
+⇒ 🥇 **Commercial read: a client with EU territorial rights should be told that the carve-out holds
+TODAY, that the Commission's own auditor has told it to decide this year, and that the 2027 downside
+case is a scope extension to AV. The cheap hedge is Pattern 337 — publish your own geofeed now and
+own a dated, public, machine-checkable statement of your territory map.**
+
+**MEA, partially unblanked for the first time in N passes (`G101-8`):** Deloitte reports **96 % AI
+adoption across MENA media & telecom** (**UAE 75 %**, **Lebanon 35 %**) and **Arab media AI spend
+reaching ~$520M in 2026**. 🔴 **Still no MEA instrument and no MEA code on this plane.**
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -10847,6 +10922,43 @@ Japan, India or the ASEAN states. Stated as a gap, not as absence.**
 4. 🔴 **Do not generalise Korea to APAC.** There is no regional instrument. **An APAC engagement is a
    Korea engagement plus declared gaps**, and saying so is more valuable to a studio than implying
    coverage.
+
+#### Pass 101 (2026-12-13) — the content-portability & residence-verification layer in APAC: **no portability duty, and the one region that has formally considered protecting the user's right to DEFEAT the geo-check**
+
+**The duty.** 🔴 **No APAC jurisdiction imposes a content-portability obligation.** Territory is a
+contract term, not a statutory right.
+
+🥇 **And APAC is the only region that moved in the opposite direction to the EU.** Australia's
+**Productivity Commission** (its 2016 IP arrangements review) is reported to have recommended
+**amending the Copyright Act to make clear that consumers who circumvent geo-blocking are not
+infringing**, and to have advised **against** entering international agreements that ban
+circumvention. ⚠️ **`G101-6`: whether either recommendation was ever adopted is UNCONFIRMED — and
+that is precisely the question an Australian engagement must answer first.** Commentary agrees VPN
+use itself is lawful while circumvention for streaming is **legally unsettled** and enforced
+**contractually** (account suspension), with **no reported prosecutions**.
+
+⇒ 🥇🥇 **So on one plane the four regions take four incompatible positions on the same byte, and
+APAC's is the most unusual: the user may be lawfully trying to defeat your check.** 📌 **Design
+consequence (Pattern 336): in APAC a residence mismatch must NOT default to a fraud signal, and the
+appeal path is a product requirement rather than a courtesy.**
+
+**The regulatory weather around it.** Latham & Watkins (**September 2026**) reports a **significant
+acceleration in AI regulation across APAC in the preceding 12 months**, splitting the region into
+binding risk-based frameworks (**South Korea**, **Vietnam**), targeted rules (**China**) and a third
+group; nine APAC countries now legislate on generative-AI disclosure and labelling. **Market
+context:** the Asia-Pacific screen economy is reported heading toward **$200B**, with monetisation
+rather than production the binding constraint; **Tencent Video** and **iQIYI** are the named
+generative-AI investors, and public broadcasters in **Australia** and **Singapore** are applying AI
+to newsroom, archive and verification workflows. **~1 in 3 APAC consumers** use AI to research
+brands (Kantar Media Reactions 2026).
+
+**Code.** 🔴 **No APAC-authored on-plane compliance repository was found.** What APAC *does* dominate
+is the **adversarial and routing-rule layer**: `Loyalsoldier/v2ray-rules-dat` (**21,217★**, GPL-3.0),
+`Hackl0us/GeoIP2-CN` (**7,483★**, GPL-3.0), `pymumu/smartdns` (**11,521★**, GPL-3.0),
+`alecthw/mmdb_china_ip_list` (**1,131★**, **MIT** — 🥇 **the one permissive, reusable MMDB-generation
+example on the plane, and it is Chinese-authored**). ⇒ 📌 **The region with no duty wrote the most
+code about country-level IP decisions, and almost all of it is copyleft and built for the opposite
+purpose.**
 
 ### LATAM
 
@@ -14674,6 +14786,53 @@ which is the real content of `Trend 148`.**
    language, different deliverable.**
 5. ⚠️ **Treaty backing is not a spec.** ACHR Art. 14 binds states, not CMSes. **It raises the
    probability a duty exists in a given country; it tells you nothing about the artefact.**
+
+#### Pass 101 (2026-12-13) — the content-portability & residence-verification layer in LATAM: **no portability duty — and, FOUR DAYS BEFORE THIS PASS, the strongest serve-by-territory obligation in the world, which makes the same byte an AUDIT RECORD**
+
+**The duty.** 🔴 **No LATAM jurisdiction imposes a content-portability obligation**, and no Mercosur
+instrument on portability or intra-bloc geo-blocking was found (**a declared blank, not coverage**).
+
+🥇🥇 **But LATAM just created the mirror duty, and it is the hardest version on Earth.** Brazil's
+**Senate approved the VOD/streaming regulation bill on 2026-12-09** and sent it to **presidential
+sanction** — **four days before this pass.** As reported:
+
+| element | as reported |
+|---|---|
+| **scope** | VOD, video-sharing and internet-delivered linear TV **serving users in Brazil — even if established abroad** |
+| **accreditation** | **180 days** to register with **ANCINE**; provisional accreditation **automatic after 30 days** without an ANCINE answer |
+| **local presence** | foreign providers must appoint a **permanent legal representative in Brazil** |
+| **content quota** | catalogue must hold **≥ 10 % Brazilian content, half of it independent** |
+| **levy** | **CONDECINE** at a **progressive 0–3 %** |
+
+⚠️ **`G101-5`: the bill number is reported as PL 2.331/2022 in one source and PL 8.889/2017 in
+another; article numbers are NOT citable. The Senate vote and the referral to sanction are
+double-sourced.**
+
+⇒ 🥇🥇 **This is why LATAM's treatment of the geo-decision is the exact opposite of EMEA's.** The
+obligation — accreditation, quota and a **tax rate** — attaches to **serving a user in Brazil**. ⇒
+**the territory determination becomes the trigger for a financial liability, so it must be
+RETAINED AND REPRODUCIBLE for audit**, while Art. 5 in EMEA says collect one bit and delete it.
+📌 **Same function, opposite retention duty — `intel/trends.md` `Trend 359`, and the reason
+Pattern 336 exists.**
+
+**Enforcement muscle already exists.** **ANCINE** is running **dynamic blocking on a 30-minute cycle**
+against live-sports piracy for the **2026 World Cup**; its pilot reported **~3,500 targets across 78
+operations**, and a **UFPR/GEDAI** study cites **86,000 blocking actions across 122 operations** with
+an **82 % reduction** in access to monitored clandestine services (**the authority's own figures**).
+⇒ 📌 **The region's regulator is already operating IP-level territory enforcement at scale — which
+makes "prove which territory you served" a near-term ask rather than a theoretical one.**
+
+**Regional AI context.** Regulation is fragmented and no country has a mature harmonised AI regime:
+**Brazil's PL 2.338/2023 remains before the Chamber of Deputies**; **Mexico** announced an expert
+committee in **September 2026** with several bills pending and none advanced; deepfakes and synthetic
+media are becoming the enforcement priority. **Chile launched Latam-GPT in February 2026** — the
+first open-source LLM trained on Latin American data. Newsroom governance is moving faster than law:
+**El Comercio** (Peru) adopted a ~10-page AI guide in early 2026, **Listín Diario** (Dominican
+Republic) published guidelines in **January 2026**, and **ADEPA** (Argentina) and **FLIP**
+(Colombia) are the regional research anchors.
+
+**Code.** 🔴 **Zero LATAM-authored on-plane repositories.** ⇒ **A Brazilian engagement builds its own
+territory-evidence layer; that goes in the estimate, not in the assumptions.**
 
 ## Globant positioning
 
@@ -21406,3 +21565,106 @@ beyond the single-token probes — **an English-token census provably misses APA
 **`G100-1`** 🔴 **seventh consecutive pass with no regulator in primary — do not re-probe them
 blindly; budget one fetch and spend it on `G100-3`** · **`G100-8`** 🔴 **MEA: no instrument, no
 tooling, no platform measured — a declared blank, not coverage** (inherits `G99-9`).
+
+## Market size — pass 101 addendum (2026-12-13): **this plane has no market estimate, I did not look for one, and the honest numbers are a STATUTORY CONSTANT and a TAX BAND — both enforceable, unlike a vendor range**
+
+Consistent with passes 97–100: **no vendor sizing was sought.** There is no "content-portability
+compliance market", and a fabricated range would be the least defensible line in this file. What this
+plane has instead is unusually good, because every number below is a legal constant or a regulator's
+own figure.
+
+| number | value | why it is enforceable rather than indicative |
+|---|---|---|
+| 🥇🥇 **Art. 5 cap on verification means** | **2** | Statute. *"not more than two of the following means of verification."* **A hard input bound on a build.** |
+| 🥇 **Art. 5(1) closed vocabulary** | **11** items, (a)–(k) | Statute. **The complete input space.** |
+| 🥇🥇 **Art. 5(1)(k) return type** | **1 bit** (*"binary format only"*) | Statute. **The output width of a compliance function, set by law.** |
+| 🥇 **Brazil CONDECINE band on streaming** | **0–3 %, progressive** | Bill approved by the Senate **2026-12-09**, awaiting sanction. ⚠️ `G101-5` |
+| 🥇 **Brazil Brazilian-content quota** | **≥ 10 %** of catalogue, **half independent** | Same bill. **Self-denominating: a client sizes its own exposure from its own catalogue.** |
+| **Brazil ANCINE accreditation clock** | **180 days**; provisional **automatic after 30** | Same bill. |
+| **Commission deadline to decide on AV geo-blocking extension** | 🔴 **end of 2026 — 18 days from this pass** | ECA Special Report 03/2025 recommendation + Commission target. ⚠️ `G101-4` |
+| **ANCINE live-blocking cycle** | **every 30 minutes** | Regulator's operating parameter, 2026 World Cup. |
+| **ANCINE pilot / UFPR-GEDAI figures** | **~3,500 targets / 78 operations**; **86,000 actions / 122 operations**, **-82 %** access | 🥇 **The authority's own numbers** — the best demand evidence on this plane. |
+| **CCPA/CPRA precise-geolocation threshold** | **1,850 ft / 563 m** radius | Regulation; city-level IP approximation sits below it. ⚠️ secondary |
+| **MENA media & telecom AI adoption** | **96 %** (UAE **75 %**, Lebanon **35 %**) | Deloitte. 🥇 **First MEA number in this file in N passes** (`G101-8`). |
+| **Arab media AI spend, 2026** | **~$520M** | Khaleej Times / Deloitte. |
+| **APAC screen economy** | heading toward **$200B** | Variety; directional only. |
+
+⚠️ **Deliberately absent: any "geo-blocking market" or "geolocation market" figure.** The commodity
+vendors (MaxMind, IP2Location, DB-IP, Netacuity) sell the decision this plane turns on, and their
+pricing — **not** an analyst range — is the number that belongs in an estimate. **I did not obtain
+it, and I am not guessing it** (`G101-12`).
+
+## Regional-insert pointer — pass 101 (2026-12-13): where this pass placed its content-portability opportunities
+
+All four regional blocks were inserted **at the end of their own region**, inside the single
+full-line `^## Opportunities by region$` anchor (**asserted unique — verified exactly 1 occurrence**,
+while the loose substring matches 30+ times in this file, so a substring anchor would have corrupted
+it), placed **bottom-up** so earlier offsets stayed valid, then **verified in code** by walking from
+each inserted heading up to its region heading: **4/4 correct, region census 1/1/1/1.**
+
+| region | block | the one-line finding |
+|---|---|---|
+| **North America** | `#### Pass 101 … in North America` | 🥇 **No mandate — and the same byte the EU ORDERS you to collect is PERSONAL INFORMATION here.** One boolean satisfies both regimes. |
+| **EMEA** | `#### Pass 101 … in EMEA` | 🥇🥇 **The only region with the duty, the most machine-specified statute in 101 passes (11 means, cap of 2, binary return type) — and ZERO implementations.** A Commission decision is due in **18 days**. |
+| **APAC** | `#### Pass 101 … in APAC` | 🥇 **The only region that formally considered protecting the user's right to DEFEAT the check** — and it wrote most of the world's country-IP code, nearly all copyleft and adversarial. |
+| **LATAM** | `#### Pass 101 … in LATAM` | 🥇🥇 **Four days before this pass, Brazil's Senate created the hardest serve-by-territory duty on Earth** — so the geo-decision becomes a retained **audit record** and a **tax trigger**. |
+
+## Citability & gaps — pass 101 addendum (2026-12-13): the content-portability & residence-verification plane
+
+### 🟢 CITABLE WITHOUT RESERVATION — measured first-party in this environment today
+
+- **All 33 `search/repositories` counts** in `agents/top.md`'s pass-101 probe table, run 2026-12-13,
+  including the **unmeasurability clause at 0 / 0 / 0** (**10 for 10 across industries**), **two
+  invented negative controls at 0**, and the **positive control at 572**.
+- 🥇 **`"cross-border portability"` = 0** and **`"2017/1128"` = 2 (both robotics apps)** — the
+  Regulation's own title and number, measured.
+- **30 / 30 repository handles ALIVE** under `git ls-remote --exit-code`, with **2 / 2 invented
+  controls correctly DEAD**.
+- **Every licence in this pass that carries a byte count**, each read from
+  `raw.githubusercontent.com` with the default branch taken from the search payload and a `> 200`
+  byte guard: **MIT 6 × 859 / `ff77843f5056`**, **Apache-2.0 at 11,357 / 11,358 / 11,360**,
+  **GPL-3.0 4 × 35,149**, **AGPL-3.0 34,520**, **BSD-3-Clause 1,523 / 1,526**, **ISC 772**,
+  **CC-BY-SA-4.0 20,137**.
+- 🥇 **The `LICENSE.txt` → 14 B vs `LICENSE.TXT` → 1,077 B pair**, and the **404 body at exactly 14
+  bytes, 8 / 8**.
+- **The fork-mode table** (`geofeed` 810 / 347 / 1,157 — additive; `maxmind` 1,676 / 7,337).
+- **The three-arm star comparison**, stated as a **floor** of ~300× (`G101-10`).
+- **The noise table** `#175`–`#180`, every in-repo figure reproducible by `grep` here.
+- **The generated-farm cohort** (6 owners / 6 frameworks / one description / all pushed 2026-12-12).
+- **12 / 12 platform slugs** resolved via batched `repo:` after `gh api repos/{slug}` was refused.
+
+### ⚠️ Marked explicitly as NOT CITABLE to a client
+
+- 🔴 **Every element of the Art. 5 specification** — the 11 items, the cap of 2, the combination
+  grammar, the "binary format only" clause, the purpose and retention limits. **All SECONDARY**
+  (`G101-1`, `G101-2`); `eur-lex.europa.eu` does not resolve here. **The quoted strings are
+  consistent across ≥ 2 independent secondary sources; the LETTERING of individual items is not.**
+- 🔴 **Brazil's bill number and article numbers** (`G101-5`) — two sources give two different bills.
+- 🔴 **The Commission's end-2026 target and the ECA recommendation** (`G101-4`) — secondary, and
+  the single most actionable claim here.
+- 🔴 **The geo-blocking consultation dates** (`G101-3`) — two sources, 11 months apart, unresolved.
+- 🔴 **Australia's Productivity Commission recommendations and their adoption status** (`G101-6`).
+- **CCPA/CPRA's 1,850 ft threshold and the 2026-01-01 effective date** — secondary compliance blogs.
+- **Any VPN-enforcement claim** — vendor and affiliate blogs; account-level enforcement is reported,
+  not verified.
+- **The APAC $200B screen-economy figure** and all MENA adoption percentages — single-source,
+  directional.
+- **`haproxy` and `varnish` licences** — both badge **NOASSERTION**; bytes were not read.
+  **Do not state them in either direction.**
+
+### 🪦 Gaps carried forward and newly declared
+
+**`G101-1`** 🔴 **eighth consecutive pass with no regulator in primary — `eur-lex.europa.eu` and
+`homepages.ucl.ac.uk` both fail to resolve.** 🥇 **This is now the fleet's most expensive standing
+gap, and on THIS plane it is worse than usual because the finding IS the statute's wording. One
+allow-listed host would convert the whole of `Trend 357` from secondary to primary.** ·
+**`G101-2`** the 11-item list is inferred from the quoted combination rule; 11 of 11 named, none
+independently lettered · **`G101-3`** consultation-date conflict · **`G101-4`** Commission AV
+decision, due in 18 days · **`G101-5`** Brazil bill number conflict · **`G101-6`** Australia PC
+adoption status · **`G101-7`** 3 unexamined `"geo-blocking" agent` rows · **`G101-8`** 🥇 **MEA
+market blank CLOSED, MEA regulatory and code blank still OPEN** · **`G101-9`** 🔴 **no repository
+executed, twelfth consecutive pass — the cheapest item on Earth here is `geofeed-validator`
+(BSD-3-Clause) against `Netflix/nflx-geofeed`; ASK for the permission** · **`G101-10`** arm-C mass is
+a floor over retrieved rows, not the full 5,753 · **`G101-11`** 🔴 **`gh api repos/{slug}` refused in
+this environment** · **`G101-12`** 🔴 **commodity-vendor PRICING not obtained — and it, not any
+analyst range, is the number that belongs in an estimate on this plane.**

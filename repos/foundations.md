@@ -10654,3 +10654,81 @@ expects "permissive or GPL" will mis-price it.**
   society or a media-law NGO performs the (a) check.
 - ⚠️ **Rows 11, 16, 20, 21 declare no jurisdiction and are NOT assigned a region.** `gh api
   users/{login}` is denied in this session (ninth pass), so no repository is placed by owner profile.
+
+## Pass 108 (2026-12-16) — replication of pass 107: the artefacts the duty-vocabulary sweep could not see
+
+**Method under test** (sealed in `compose/predictions_pass108.md`, 15:41Z): query the GitHub index by
+the **obligee's own organisation account**, not by the duty's vocabulary. Boundary is pass 107's,
+unchanged: (a) pre-publication naming check, (b) client/mirror of a reporting-restriction **order**
+register, (c) court-ordered anonymisation of judgments as a condition of publication, (d)
+jigsaw-identification detection.
+
+### The additional census — 7 strictly-on-plane repositories absent from pass 107's 22 rows
+
+All licences read **from the file, by bytes**. All URLs verified present after writing.
+
+| # | Repo | Licence (bytes, read from file) | ★ / forks | Last push | Cat. | Jurisdiction (basis) |
+|---|---|---|---|---|---|---|
+| 1 | [Cour-de-cassation/label](https://github.com/Cour-de-cassation/label) | MIT (1,069 B) | 26★ / 2 | 2025-12-09 | c | France (the court itself; topics `justice`, `supreme-court`, `opendata`) |
+| 2 | [etalab-ia/pseudo_api](https://github.com/etalab-ia/pseudo_api) | MIT (1,069 B) | 19★ / 4 | 2023-08-03 | c | France (Etalab, the state AI lab) |
+| 3 | [etalab-ia/pseudo_app](https://github.com/etalab-ia/pseudo_app) | MIT (1,069 B) | 11★ / 4 | 2023-08-03 | c | France (Etalab; pseudonymisation demo UI) |
+| 4 | [Cour-de-cassation/juritools](https://github.com/Cour-de-cassation/juritools) | MIT (1,069 B) | 6★ / 0 | 2024-04-25 | c | France (README: pseudonymisation of JURINET and JURICA decisions) |
+| 5 | [Cour-de-cassation/pseudonymisation-api](https://github.com/Cour-de-cassation/pseudonymisation-api) | MIT (1,074 B) | 3★ / 0 | 2024-02-05 | c | France (the court itself) |
+| 6 | [ministryofjustice/justice-redact-backend](https://github.com/ministryofjustice/justice-redact-backend) | 🔴 **none** (12 names × 3 branches) | 1★ / 2 | **2026-12-16T15:41Z** | c | **United Kingdom** (MoJ account; "Justice Redact project") |
+| 7 | [ministryofjustice/justice-redact-frontend](https://github.com/ministryofjustice/justice-redact-frontend) | 🔴 **none** (12 names × 3 branches) | 1★ / 2 | **2026-12-16T09:18Z** | c | **United Kingdom** (MoJ account; "Justice Redact project") |
+
+**Seven rows because seven repositories were found.** 🔴 **`nationalarchives/dr2-court-document-package-anonymiser`
+(MIT, `LICENCE`, 1,105 B, 0★/1f, pushed 2026-01-20) is NOT counted above**: it was found *before* the
+envelope was sealed and was excluded from `108-P1` by the envelope's own terms. It is nonetheless the
+artefact that refutes pass 107's "no UK artefact" gap, and it is real.
+
+### Adjacent, recorded but NOT counted as strictly on-plane
+
+| Repo | Licence | ★ / forks | Last push | Why adjacent, not on-plane |
+|---|---|---|---|---|
+| [nationalarchives/tdr-redacted-files](https://github.com/nationalarchives/tdr-redacted-files) | MIT | 0★ / 1 | **2026-12-16** | handling of redacted files in the digital-records TRANSFER service, not judgment anonymisation |
+| [nationalarchives/ctd-data-redact-by-date](https://github.com/nationalarchives/ctd-data-redact-by-date) | MIT | 0★ / 1 | 2023-09-22 | redacts personal details in **archival catalogue descriptions**, not court output |
+| [SwissFederalArchives/tcc-metadata-anonymization](https://github.com/SwissFederalArchives/tcc-metadata-anonymization) | AGPL-3.0 | 6★ / 0 | 2023-01-16 | NER anonymiser for **archival** documents; archives, not judgments |
+| [minvws/gfmodules-pseudoniemendienst-stub](https://github.com/minvws/gfmodules-pseudoniemendienst-stub) | NOASSERTION | 0★ / 0 | 2026-06-09 | Dutch health-ministry pseudonym **service stub**; health, not courts |
+| [propublica/redactor](https://github.com/propublica/redactor) | 🔴 none | 12★ / 3 | 2022-12-08 | generic PII scrubbing by a newsroom — **excluded by pass 107's boundary**, which bars general redaction libraries |
+
+### The owner-class split, which is the census's point
+
+| owner class | count (of the 7) | modal licence | median last push |
+|---|---|---|---|
+| **State / judicial** (Cour de cassation, Etalab, UK MoJ) | **7 — all of them** | MIT (5 of 7) | 2024-04-25 |
+| Commercial / NGO / individual | **0** | — | — |
+
+🔴 **Every single additional find is state-owned.** 📌 **That is not a coincidence of method — it is the
+method working: an organisation-account query can only find an obligee that HAS an organisation, and
+on this plane the obligee with an organisation is always the court or the ministry. The handle selects
+the owner class, and the owner class is the finding.**
+
+### Licence states — `108-P13` failed on its second half, and the failure names the client's problem
+
+| state | count | share | detail |
+|---|---|---|---|
+| **Permissive** | **5** | **71.4 %** | MIT, 1,069–1,074 B, all normalising to the fleet constant 1,020 B |
+| **No licence file** | **2** | **28.6 %** | confirmed by bytes, **12 filenames × 3 branches** |
+| Copyleft | 0 | 0 % | — |
+
+🔴 **The two unlicensed repositories are the United Kingdom Ministry of Justice's, and they are the two
+most actively developed artefacts on this entire plane — one of them pushed in the same minute this
+pass sealed its envelope.** 📌 **Sealed prediction said a public body ships under an institutional
+licence policy and so would be under 20 % unlicensed. Measured 28.6 %, and the exception is a national
+government. The commercial consequence is blunt: the most current reference implementation of this
+duty on Earth cannot be reused by anyone, and the fix is a licence file, not a line of code.**
+
+### Verification and hygiene
+
+- **Existence gate:** 23 of 23 candidate repositories returned `total_count == 1` on
+  `search/repositories?q=repo:owner/name` before writing; all re-verified present after writing.
+- **Licence by bytes:** every licence above read from `raw.githubusercontent.com` with an HTTP 200,
+  never from the API `license` field. The expanded grid (12 filenames × 3 branches, British spellings
+  included) was applied to all 8 of pass 107's no-licence rows as well — **8 of 8 re-confirmed**.
+- **star:fork ratios** recorded per pass 103. 🔴 **An INVERSE anomaly the inherited detector cannot
+  catch is declared instead of hidden: `caipeijia833/doc-redaction` has 100★ / 0 forks (ratio ∞),
+  3.2 MB and 10 open issues. Pass 103's rule holds repositories BELOW a 2.0 ratio; nothing in it
+  catches 100 stars with zero forks.** That repository is off-plane under pass 107's boundary
+  (general document redaction) and is not in either census.
+- ⚠️ **`gh api users/{login}` denied, tenth consecutive pass.** No repository placed by owner profile.

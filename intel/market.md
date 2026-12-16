@@ -3659,6 +3659,55 @@ market-research aggregators of low credibility.** 📌 **The relevant point for 
 statutory regulation" is true in the US and FALSE in Canada, and a single North American pitch that
 assumes the US position will be wrong in Toronto.**
 
+### Pass 108 (2026-12-16) — replication: North America's split survives, and its artefact gap HARDENS
+
+🔴 **Pass 107 declared "no Canadian artefact" and `108-P12` predicted that gap would fall. It did
+not.** Swept by organisation account — the method that broke the UK gap in the same pass —
+`justicecanada` (**11 repos**), `canada-ca` (**68**) and `StatCan` (**176**) return **zero** on-plane
+artefacts for `anonymi`, `pseudonym`, `redact` or `publication-ban`. `canlii` and `lexum`, the
+bodies that actually publish Canadian case law, hold **one public repository each**.
+
+📌 **Two independent query classes now agree that Canada ships no code for this duty, which upgrades
+it from "not found" to a measured absence — and makes it the sharpest contrast in this knowledge
+base: Canada has the HARDEST statutory regime in North America and the EMPTIEST toolchain.**
+
+**The regime itself tightened this year, which widens the gap rather than closing it:**
+
+- **Youth Criminal Justice Act s. 110** — identity protection for young persons is automatic and
+  mandatory, covering young victims and witnesses as well as accused, with publication an offence
+  carrying up to two years.
+- 🔴 **Amendments in force 15 June 2026** let police publish a youth's identifying information without
+  a court order in urgent cases where the youth poses an imminent danger — **but require a court order
+  to continue publishing beyond 24 hours.** ⚠️ **That 24-hour cliff is an operational trigger with no
+  tooling anywhere: a newsroom that republishes on hour 25 is in breach, and nothing in any census
+  tracks the clock.**
+- **Criminal Code ss. 486.4 / 486.5** — discretionary publication bans on information identifying
+  victims and witnesses; a further tranche of victims'-rights reform became law in **July 2026** and
+  the Department of Justice's own guidance is flagged as under revision for it.
+
+**The United States remains the inverse and the inversion is now confirmed across two unrelated
+planes.** Pass 106 found Canada binding on poll disclosure and the US silent; pass 107 found the same
+split on court reporting; this pass re-tested and found it again. 📌 **Three measurements, one
+direction: the NA split is a structural property of the region.** The US position rests on there being
+no enforceable prior restraint on publishing lawfully obtained court information, so the duty is an
+editorial norm rather than a statute — and consistently, **no US state or judicial body ships an
+on-plane artefact either.**
+
+🔴 **The one US newsroom artefact found is `propublica/redactor` (12★, NO LICENCE FILE, last push
+2022-12-08) — generic PII scrubbing, excluded by the plane's boundary, unlicensed, and dormant for
+four years.**
+
+**What this means for a North American engagement**
+
+1. **Canada is a compliance sale with no starting point.** Hardest regime, zero public code, and a new
+   24-hour republication clock. The deliverable is the clock and the case-state table, not a model.
+2. **The US is a credibility sale, as pass 107 said — and replication adds that there is no US code to
+   point at either**, so a US pitch cannot borrow a domestic reference implementation.
+3. ⚠️ **Do not propose the UK or French stack to a Canadian client as a drop-in.** The French
+   components are MIT and excellent and they encode *French* judicial entity types; the restriction
+   logic in Canada is statutory and different.
+4. 🔴 **A single North American pitch will be wrong in one of the two countries.** Price them apart.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7761,6 +7810,57 @@ reports 96 % AI adoption in media and telecoms ranging from 75 % in the UAE to 3
 regional media AI spending put at ~$520 m for 2026 — none of which was verified against primary
 sources and none of which bears on this plane.**
 
+### Pass 108 (2026-12-16) — replication: EMEA holds ALL the supply, and the UK gap pass 107 declared was false
+
+🔴 **The correction that defines this pass: pass 107 declared "No UK artefact at all" on the
+jurisdiction with the densest codified restriction layer. There are at least five, all from UK public
+bodies, and four of them were pushed on the day of this pass.**
+
+| artefact | owner | licence | last push |
+|---|---|---|---|
+| `nationalarchives/dr2-court-document-package-anonymiser` | **The National Archives** — publisher of every judgment of England and Wales | **MIT** (`LICENCE`, 1,105 B) | 2026-01-20 |
+| `ministryofjustice/justice-redact-backend` | **UK Ministry of Justice** | 🔴 **none** | **2026-12-16T15:41Z** |
+| `ministryofjustice/justice-redact-frontend` | **UK Ministry of Justice** | 🔴 **none** | 2026-12-16T09:18Z |
+| `nationalarchives/tdr-redacted-files` | The National Archives | **MIT** | **2026-12-16** |
+| `nationalarchives/tna-judgments-parser` + 3 more Find Case Law components | The National Archives | **MIT** | **2026-12-16** (all) |
+
+📌 **They were invisible to pass 107 because every query it used named the RULE (`"Contempt of Court
+Act"`, `"anonymity order"`) and none named the PARTY. The obligee's account is the fourth rung of the
+handle ladder — see `agents/trending.md`, pass 108, Headline 1.**
+
+**France remains the deepest permissive stack on Earth for this duty, and pass 107 under-counted it
+too** — it censused `Cour-de-cassation/moteurNER` and `etalab-ia/pseudonymisation_decisions_ce`, both
+unlicensed, while **five MIT sibling repositories inside the same two accounts went unrecorded**:
+`juritools` (6★), `pseudonymisation-api` (3★), `label` (26★), `pseudo_api` (19★), `pseudo_app` (11★).
+🔴 **The repositories it found are the unlicensed ones; the ones it missed are the usable ones.**
+
+**The regulatory direction is toward treating pseudonymisation as never-final:**
+
+- **CJEU, EDPS v SRB (C-413/23 P)** — pseudonymised data is not personal data *in all cases and for
+  every person*; the test is relative to the recipient. ⚠️ Decided under Regulation (EU) 2018/1725
+  (EU institutions), and commentary disputes how far it reaches into the GDPR proper.
+- 🔴 **Conseil d'État, 13 February 2026** — upheld CNIL sanctions on the footing that the
+  pseudonymised data **was** personal data, because re-identification risk was not insignificant.
+- **Germany** — an incompletely anonymised decision published in the free *openjur* database produced
+  litigation, i.e. the (d) residual-identifier failure has already been tested in court in EMEA.
+- **UK practice** — The National Archives' own publishing policy expects redaction and anonymisation to
+  be applied **by the court before transmission**, and a 2024 analysis of 2023 civil High Court
+  judgments found most anonymised cases had **no matching published anonymisation order**. ⚠️ Figure
+  is from secondary analysis of 2023 data, not re-measured here.
+
+**What this means for an EMEA engagement**
+
+1. **France is where you start a build.** Engine, API and human-review UI are all state-built and MIT.
+   🔴 **Except search: `judilibre-search` is the court's most-starred repo (31★) and has no licence
+   file.**
+2. **The UK is where you start a conversation.** The live reference implementation (`justice-redact`,
+   pushed today) is **unlicensed** — readable, not reusable. 📌 **The cheapest advice in the whole
+   engagement is that a UK public body should add a licence file to its most current work.**
+3. **The direction of travel favours the (d) audit.** If pseudonymisation is never final, residual
+   identification is a recurring obligation — and the world holds one tool for it, at 0★, from LATAM.
+4. ⚠️ **Verify every instrument above against the Official Journal or consolidated statute before
+   contract.** These are law-firm notes and official portals, not gazette texts read in full.
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -11862,6 +11962,64 @@ and Singapore are reported to be exploring AI for newsroom workflows and verific
 was verified and none of it bears on the restriction duty.** 🔴 **Declared gaps: Japan, Korea, China
 and Australia were NOT searched for a restriction regime on this plane. Four of APAC's largest media
 markets are therefore unplaced, and that is a budget limit of this pass, not a finding of absence.**
+
+### Pass 108 (2026-12-16) — replication: APAC's duty is the most criminal and its supply gap is now measured twice
+
+🔴 **This pass added NO APAC artefact, and the reason is itself the finding.** The method that broke
+the UK gap — querying the obligee's organisation account — **requires the obligee to operate a GitHub
+organisation.** No judicial or court-administration account was found for India, Japan, Singapore,
+Korea, Australia, Taiwan or any other APAC jurisdiction probed. ⚠️ **Absence of an ACCOUNT is not
+absence of an ARTEFACT: this is the same gap-by-query-class defect one level up, declared rather than
+published as coverage.**
+
+**What stands from pass 107, re-verified against sources this pass:** India holds the most criminal
+regime measured anywhere on this plane.
+
+- **POCSO s. 23** bars disclosure of a child's name, address, photograph, family details and school,
+  and anything else that could reveal identity. **Juvenile Justice Act s. 74** bars media disclosure of
+  a child's identity. **BNS s. 72** (former IPC 228A) penalises disclosure of an adult sexual-offence
+  victim's identity with up to **two years' imprisonment** and a fine.
+- ***Nipun Saxena v. Union of India* (2018)** extended the bar to **all** media including social media,
+  and critically to **indirect identification** — identity must not be *discernible* from published
+  material — and barred uploading FIRs in rape and POCSO cases online.
+- 🔴 **Enforcement is live in 2026**, not theoretical: a Supreme Court proceeding against a YouTuber
+  over a video disclosing a child's identity in a POCSO case, and a **Madras High Court order of 29 May
+  2026** penalising counsel for naming a victim in filings. ⚠️ Dates taken from Indian legal press;
+  some result pages carried inconsistent header dates and were not reconciled against the originals.
+
+📌 **India has, in doctrine, exactly the duty that category (a) and category (d) tooling would serve —
+indirect identification, applied to social media, under criminal penalty — and the open-source supply
+is three POCSO judgment-analysis repositories, two of them from NGOs, one unlicensed, none of which
+performs the check.**
+
+**The on-plane APAC artefacts that DO exist, verified present this pass:**
+
+| Repo | Licence (bytes) | ★ / forks | Last push | What it is |
+|---|---|---|---|---|
+| [lawchat-oss/taiwan-legal-deid](https://github.com/lawchat-oss/taiwan-legal-deid) | **MIT** | 6★ / 2 | 2026-10-08 | de-identification of Taiwanese legal documents; reversible pseudonyms, ONNX, CPU-only |
+| [OpenNyAI/legal_docs_redaction](https://github.com/OpenNyAI/legal_docs_redaction) | **MIT** | 9★ / 4 | 2023-09-14 | scanned Indian court documents → text → first-level masking, **explicitly requiring human review** |
+| [HAQ-Centre-for-Child-Rights/judgement_analysis](https://github.com/HAQ-Centre-for-Child-Rights/judgement_analysis) | AGPL-3.0 (34,523 B) | 2★ / 0 | 2020-02-26 | POCSO judgment analysis, by an Indian child-rights NGO |
+| [CivicDataLab/POCSO_case_law_analysis](https://github.com/CivicDataLab/POCSO_case_law_analysis) | **MIT** (1,069 B) | 1★ / 1 | 2020-08-04 | POCSO case-law analysis |
+| [Lirunyi-123/legal-document-desensitizer](https://github.com/Lirunyi-123/legal-document-desensitizer) | 🔴 **none** | 13★ / 1 | **2026-12-14** | 20+ Chinese legal entity types (ID GB11643, credit code GB32100, case numbers, lawyer licence numbers), AES-encrypted reversible mapping, **quantified red-team evaluation** |
+
+🔴 **The most technically serious APAC artefact on the plane — the only one in either census that
+publishes a quantified red-team evaluation of its own masking — carries NO LICENCE FILE.** 📌 **Same
+pattern as the UK Ministry of Justice, opposite hemisphere: the most rigorous and most current work on
+this plane is systematically the least reusable.**
+
+**What this means for an APAC engagement**
+
+1. **India is the highest-stakes jurisdiction and the thinnest toolchain.** Criminal penalty, indirect
+   identification expressly covered, 2026 enforcement against individual publishers — and no artefact
+   that performs the check.
+2. **Taiwan is the one place with a usable, current, permissive local-language component**
+   (`taiwan-legal-deid`, MIT, reversible, CPU-only — deployable in an air-gapped newsroom).
+3. 🔴 **Do not propose the Chinese desensitizer.** It is the best-engineered thing here and it is
+   unlicensed; use it as a specification of entity types, not as a dependency.
+4. ⚠️ **Japan, Korea, Singapore and Australia remain unplaced on this plane for a second pass.** No
+   judicial GitHub organisation, no on-plane artefact found, and no comparative measurement of
+   contempt breadth was made. **Pass 107's claim that APAC holds the "broadest contempt power" was
+   withdrawn to a hypothesis by pass 107 itself and is NOT reinstated here.**
 
 ### LATAM
 
@@ -16074,6 +16232,63 @@ AI-related copyright, labour and audiovisual amendments were approved by both ch
 and reported pending DOF publication. None of this was verified against official gazettes and none of
 it is restriction-specific.** 🔴 **No LATAM country was found to publish reporting-restriction orders
 as data, consistent with the global finding that no jurisdiction does.**
+
+### Pass 108 (2026-12-16) — replication: LATAM states the doctrine the rest of the world lacks a tool for
+
+🔴 **The finding that survives replication and should be read first: the jigsaw-identification
+doctrine — that concealing a name and a face is insufficient when other published details still
+identify a person — is stated by a LATAM apex court, and the world holds exactly ONE tool for it,
+which is also LATAM, at zero stars.**
+
+**Brazil.** The **Estatuto da Criança e do Adolescente** bars identification of minors in infraction
+proceedings automatically, without any judge's order — the most automatic regime of the four regions,
+as pass 107 sealed and this pass re-verified.
+
+- **STJ:** the press may not identify a minor accused of an infraction, and 🔴 **concealing names and
+  faces was held NOT sufficient where the publication still permitted indirect identification through
+  photographs and the mothers' names** — the court adding expressly that the restriction causes no
+  injury to press freedom.
+- 🔴 **The enforcement gap is measured, not hypothesised:** sites published data on young people facing
+  infraction proceedings in São Paulo, and the Defensoria's own account is that pages were taken down
+  on request but *it is not possible to find every proceeding that should be under seal.* 📌 **That is
+  a demand statement for category (d) tooling from a public defender's office, in its own words.**
+- **ECA Digital** took effect in 2026 with age-verification duties for content unsuitable for minors;
+  ⚠️ commentary notes genuine interpretive confusion about who the obligations bind, so it should not
+  be cited as settled.
+
+**Colombia.** [TadeoBA/colombian-court-pii-audit](https://github.com/TadeoBA/colombian-court-pii-audit)
+— **MIT (1,134 B, normalises to the fleet constant 1,020 B), 0★ / 1 fork, pushed 2026-12-11** — audits
+identifying data left behind in **already-anonymised Constitutional Court rulings**, with rule-based
+detection. 🔴 **It is the only category (d) artefact on Earth in either census, under either query
+class.** Colombia's own Resolución 1644 line — that AI supports rather than replaces the decision —
+sits consistently with it being an audit rather than a decider.
+
+**Brazil, tooling.** [hsigstad/diarios](https://github.com/hsigstad/diarios) — **MIT, 1★, pushed
+2026-12-06** — toolkit for Brazilian court and administrative data including CNJ case-number parsing.
+Not an anonymiser; the ingestion layer anything else would sit on.
+
+🔴 **No LATAM judicial or state artefact was added by this pass**, because the organisation-account
+method requires the obligee to run a GitHub organisation and no LATAM judicial account was found. ⚠️
+**Declared as an instrumental limit, not as absence: `poderjudicial` and every other handle probed does
+not exist, which says nothing about whether a Brazilian or Mexican court ships code under a name this
+pass did not guess. Pass 109 should sweep country government org registries rather than guessed
+handles.**
+
+**What this means for a LATAM engagement**
+
+1. 🔴 **LATAM is where the (d) problem is legally defined and where its only tool lives.** A studio can
+   walk into a Brazilian or Colombian engagement with the apex-court doctrine *and* the sole existing
+   implementation, and neither is available to a competitor pitching from a star ranking — the tool has
+   zero stars and will never appear in one.
+2. **The buyer may be public, not editorial.** The measured enforcement gap was stated by a public
+   defender's office about its own inability to find sealed proceedings. **That is a government
+   deliverable, and it is category (d), and it exists nowhere.**
+3. **Automatic beats discretionary for productisation.** Because Brazil's bar needs no court order, the
+   restriction state does not require the per-case human table that step 3 of `P108-1` needs in the
+   UK or Canada — 📌 **making LATAM the one region where a pre-publication naming check could be
+   substantially automated, which is the exact inverse of where the tooling actually is.**
+4. ⚠️ **Statute and resolution numbers here come from legal press and official portals, not from
+   gazette texts read in full. Verify before contract.**
 
 ## Globant positioning
 
@@ -23242,3 +23457,86 @@ recorded as UNVERIFIED comparators, not as absences.** **Japan, Korea, China and
 searched on this plane at all.** 🔴 **And `gh api users/{login}` remains denied for a ninth pass, so
 four of the 22 repositories declare no jurisdiction and are assigned no region — a cost of the
 attribution rule, paid in the open.**
+
+## Pass 108 (2026-12-16) — cross-region: what a replication pass changes about how to read this whole file
+
+**This is the first pass in 108 to re-measure its predecessor rather than census a new plane.** The
+result divides cleanly, and the division is the most portable thing in this knowledge base.
+
+### Everything pass 107 MEASURED reproduced. The one thing it DECLARED was wrong.
+
+| class of claim | reproduced? |
+|---|---|
+| Star counts, fork counts, licence bytes, acronym totals, regional precision splits, licence-state shares | ✅ **exactly, 6 of 6 checks**, including `"exit poll"` at 286 and `anonymisation` at 698→699 overnight |
+| Its four declared **gaps** | 🔴 **one of four was false** — and it was false for the most expensive jurisdiction on the plane |
+
+📌 **`R108-2`, generalised past this plane: a census's POSITIVES are robust and its ABSENCES are
+properties of the query class that measured them. Pass 107 got every number right and one gap wrong,
+because a number is found by any handle that reaches it and an absence is only ever absence *under the
+handle used*.** 🔴 **Operational consequence for anyone reading these knowledge bases, including a
+studio pricing an engagement: treat "we found X" as evidence and "there is no X" as a hypothesis with
+a measurement attached — and ask which handle measured it.** ⚠️ **Standing errand created for pass
+109: every pass that declares a gap must state the QUERY CLASS used to declare it — rule-naming,
+party-naming or artefact-naming.**
+
+### The four-rung handle ladder, complete
+
+| rung | handle | this plane's evidence |
+|---|---|---|
+| 1 | **owned brand** | nothing is owned on this plane |
+| 2 | **institution name** | no institution owns the duty — obligee is every publisher, author is every court |
+| 3 | **statute citation** | works, but only as an **acronym**: `POCSO` 102, `YCJA` 23, `LOPIVI` 11; full statute names return **0 across the board**. Top-10 on-plane precision: **30 %** at best |
+| 4 | 🥇 **obligee's own account** | `user:etalab-ia pseudonym` → **4 of 4 on-plane (100 %)**; `user:Cour-de-cassation pseudonym` → **1 of 1**. **Found 7 artefacts two censuses had missed, 5 of them inside accounts pass 107 already held** |
+
+🔴 **The fourth rung is reached by abandoning the duty's vocabulary entirely, and it has a precondition
+that is itself regionally biased: the obligee must operate a GitHub organisation. That precondition
+held in the UK and France and failed in every LATAM and APAC jurisdiction probed** ⇒ 📌 **the method
+that corrects one regional blind spot introduces another, and this is declared, not hidden. Pass 109
+should sweep country-level government organisation registries, not guessed handles — 20 of the 51
+accounts probed this pass did not exist.**
+
+### Regions — the distribution of the three things an engagement needs
+
+Neither pass found a region holding code, duty and data together. **Replication sharpens the split:**
+
+| region | the DUTY | the CODE | the DOCTRINE that needs tooling |
+|---|---|---|---|
+| **North America** | 🥇 **hardest statute** (Canada: YCJA s. 110, CC ss. 486.4/486.5, new 24-hour republication clock from 15 June 2026) | 🔴 **zero, confirmed under two query classes** | — |
+| **EMEA** | 🥇 densest and most codified | 🥇 **all of it** — France's MIT stack, the UK's live-but-unlicensed `justice-redact`, Norway's benchmark | pseudonymisation treated as never-final (CJEU *EDPS v SRB*; Conseil d'État 13-Feb-2026) |
+| **APAC** | 🥇 **most criminal** (POCSO s. 23, JJ Act s. 74, BNS s. 72 — up to 2 years; indirect identification expressly covered since *Nipun Saxena* 2018) | ⚠️ thin and mostly unlicensed; the best-engineered artefact has **no licence file** | — |
+| **LATAM** | 🥇 **most automatic** (Brazil's ECA binds with no court order) | ⚠️ one artefact — **and it is the world's only category (d) tool** | 🥇 **jigsaw identification, stated by Brazil's STJ** |
+
+📌 **Fourth consecutive confirmation of the fleet's regional law, and the clearest yet: a region is not
+thin, it is thin ON AN AXIS. Here the duty is hardest in North America, the code is entirely in EMEA,
+the criminal exposure is in APAC and the doctrine that needs tooling is in LATAM. An engagement on
+this plane is NECESSARILY multiregional — which is precisely why a global studio can price it and a
+local vendor cannot.**
+
+### The three facts to put in front of a client in the first meeting
+
+1. **The components are free, permissive and built by courts; the composition does not exist.**
+   Category (a) — "may this newsroom name this person today?" — is **zero artefacts worldwide under two
+   independent query classes.** That is the firmest absence this knowledge base holds.
+2. 🔴 **The most current implementation of this duty on Earth cannot be reused.** `justice-redact`, UK
+   Ministry of Justice, pushed **2026-12-16T15:41Z**, **no licence file** — as is the best-engineered
+   artefact on the plane, `legal-document-desensitizer`, pushed 2026-12-14. **The cheapest advice in
+   the engagement is a licence file.**
+3. **Rank this plane by recency, never by stars.** The star champion has been archived since
+   2020-12-09; three of the four most recently pushed artefacts are state-owned and were committed to
+   on the day of this pass. 📌 **`R108-9`: stars measure reusability, recency measures obligation.**
+
+### Declared limits of this pass
+
+- 🔴 **No new subject plane was censused.** This pass bought a correction and a method; it did not buy
+  coverage.
+- 🔴 **No APAC or LATAM artefact was added**, for the instrumental reason stated above.
+- ⚠️ **51 organisation accounts probed, 20 non-existent.** Not exhaustive, and non-existence of a
+  guessed handle is not evidence about a jurisdiction.
+- ⚠️ **`gh api users/{login}` denied, tenth consecutive pass** — nothing placed by owner profile.
+- ⚠️ **All statute, resolution and case references come from official portals and legal press, not
+  from gazette or law-report texts read in full.** Canada's own fact sheets are flagged by their
+  publisher as under revision. Verify before contract.
+- 🔴 **Zero third-party code executed (31st consecutive pass, it is POLICY). Zero outward actions: no
+  issue, no pull request, no comment, no contact** — and this pass had two concrete reasons to contact
+  someone (the UK Ministry of Justice and the author of the Chinese desensitizer both ship unlicensed
+  work their users need licensed). **Nobody is watching live, so it is declared and not done.**

@@ -9,6 +9,183 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 108: **THE FIRST REPLICATION PASS IN 108 — a declared gap was false, and the handle that found it names the PARTY, not the RULE**
+
+**What this pass is.** 🔴 **It censuses no new subject.** It re-measures pass 107's published numbers
+and tests **one method pass 107 did not use**: querying the GitHub index by the **obligee's own
+organisation account** instead of by the duty's vocabulary. Sealed in
+`compose/predictions_pass108.md` at **15:41Z**, with pre-envelope knowledge declared in the envelope
+itself rather than hidden — this pass did not begin as a replication, and the protocol is worth more
+than a clean story.
+
+**Why replicate.** Pass 107 scored itself **7 failures against 6 holds** and wrote that four of the
+seven were failures of *this KB's own instruments*. It then declared four regional gaps — **"No UK
+artefact at all"** foremost — measured entirely with duty-vocabulary phrase queries, **the exact
+query class the same pass had just proved under-returns by ~98 %**. 📌 **A declared gap is the most
+expensive thing this KB publishes: it tells a studio not to look. No pass in 107 had ever re-measured
+its predecessor.**
+
+### 📋 Scorecard of the sealed envelope, published entire: **7 holds · 6 FAILURES**
+
+| id | verdict | measurement |
+|---|---|---|
+| **108-P1** | ✅ **HOLD** | **7 additional strictly-on-plane artefacts** found by organisation sweep that pass 107's 22-row census does not contain, against a sealed floor of 5 — and the pre-envelope find was excluded from the count as declared |
+| **108-P2** | ✅ **HOLD — the headline** | `user:etalab-ia pseudonym` → **4 of 4 on-plane (100 %)**; `user:Cour-de-cassation pseudonym` → **1 of 1**; against the best statute-citation query `POCSO` at **3 of 10 (30 %)**, measured by pass 107 |
+| **108-P3** | 🔴 **FAIL — and it is a CATEGORY ERROR I made at sealing** | `user:nationalarchives` = **595** against sealed 62 (56–68). Signed error **+533 (+860 %)**. 📌 Pass 107's estimator rule governs whether a *phrase* is plausible as an artefact's name; **an organisation's repo count is not a phrase and the rule says nothing about it. I applied a phrase rule to a non-phrase** |
+| **108-P4** | ✅ **HOLD, by 4★** | Ceiling on additional finds sealed at **≤ 30★**; highest measured **26★** (`Cour-de-cassation/label`) |
+| **108-P5** | 🔴 **FAIL by design** | The declared exclusive pair resolves to arm B |
+| **108-P6** | ✅ **HOLD** | In the second organisation the suppression component is **not** the least-starred: `Cour-de-cassation/moteurNER` is **20★, 3rd of 12** in its own account |
+| **108-P7** | 🔴 **FAIL — and the inherited discipline is VINDICATED** | All **8 of 8** of pass 107's "no licence file" rows re-confirmed unlicensed across **12 filenames × 3 branches**. I predicted the KB's own instrument was orthographically defective. It was not |
+| **108-P8** | ✅ **HOLD** | No additional find exceeds 84★ (max 26★); the top two remain `ELS-RD/anonymisation` (89★, a transform) and `text-anonymization-benchmark` (84★, its benchmark) |
+| **108-P9** | ✅ **HOLD** | Most recently pushed strictly-on-plane artefact: **`ministryofjustice/justice-redact-backend`, 2026-12-16T15:41:24Z, a STATE body**; most-starred: a commercial publisher. **3 of the 4 most-recent are state-owned** |
+| **108-P10** | 🔴 **FAIL** | `"case law"` = **1,291** against sealed 1,850 (1,670–2,030). Signed error **−559 (−30.2 %)** — the estimator missed even on its own favourable case |
+| **108-P11** | ✅ **HOLD — exactly, and it was sealed to be fragile** | `"publication ban"` = **exactly 1**, the sealed point value, falsifiable by a single new repository |
+| **108-P12** | 🔴 **FAIL** | Sealed: exactly one more gap falls, and it is Canada. Measured: **ZERO of the remaining three fell.** `justicecanada` (11 repos), `canada-ca` (68), `StatCan` (176) → **no on-plane artefact** |
+| **108-P13** | 🔴 **FAIL on its second half** | Modal licence of additional finds **is** permissive (MIT 5 of 7) ✅, but the **state-owned no-licence share is 2 of 7 = 28.6 %** against a sealed ceiling of 20 % ❌ — and the two unlicensed ones are **the UK Ministry of Justice's** |
+
+### 🥇🥇🥇 HEADLINE 1 — A DECLARED GAP WAS FALSE, AND THE REASON IS THAT EVERY HANDLE ON THE LADDER NAMED THE RULE
+
+Pass 107 declared: *"**No UK artefact at all**, on the jurisdiction with the densest codified
+restriction layer."* It supported that with `"Contempt of Court Act"` **0**, `"reporting
+restrictions"` **1**, `"anonymity order"` **0**, `jigsaw identification` **3**.
+
+**Every one of those queries names the RULE.** Querying the **obligee's account** instead:
+
+| organisation | what it is | on-plane artefacts pass 107 did not have |
+|---|---|---|
+| `nationalarchives` | **the UK's official publisher of court judgments** (Find Case Law) | `dr2-court-document-package-anonymiser` **MIT**, `tdr-redacted-files` **MIT**, `ctd-data-redact-by-date` **MIT** |
+| `ministryofjustice` | the UK department that runs the courts | `justice-redact-backend`, `justice-redact-frontend` — **pushed TODAY**, both **unlicensed** |
+| `Cour-de-cassation` | the French supreme court — **pass 107 censused this very account** | `pseudonymisation-api` **MIT (1,074 B)**, `juritools` **MIT (1,069 B)**, `label` **MIT, 26★** |
+| `etalab-ia` | the French state's AI lab — **also already censused** | `pseudo_api` **MIT, 19★**, `pseudo_app` **MIT, 11★** |
+
+🔴 **The two most damning rows are the last two: pass 107 found `Cour-de-cassation/moteurNER` and
+`etalab-ia/pseudonymisation_decisions_ce`, and therefore had both accounts in its hands — and still
+missed five sibling repositories inside them, three of which are MIT where the ones it found are
+unlicensed.** 📌 **`R108-2`, the fourth rung: where a duty is dispersed across every publisher but its
+SUPPLY is institutional, the productive handle is the SUPPLIER'S ACCOUNT, not the rule's name. Four
+rungs — owned brand ▸ institution ▸ statute citation ▸ obligee account — and the fourth is reached by
+abandoning the duty's vocabulary entirely.** ⚠️ **Standing errand created for pass 109: every pass
+that declares a gap must state the QUERY CLASS used to declare it — rule-naming, party-naming or
+artefact-naming — because a gap is only as wide as the handle that measured it.**
+
+### 🥇🥇 HEADLINE 2 — THE SELF-BOUND REGULATOR SUPPLIES. PASS 107 READ THE WRONG DIAL, NOT THE WRONG QUESTION
+
+`107-P2` predicted the largest permissive on-plane artefact would belong to a court, and was scored
+**FAIL** on stars — correctly: `ELS-RD/anonymisation` (89★, Lefebvre Sarrut, a commercial legal
+publisher) still tops the plane. **But rank the same census by LAST PUSH and the answer inverts:**
+
+| rank by last push | artefact | owner class |
+|---|---|---|
+| 1 | `ministryofjustice/justice-redact-backend` — **2026-12-16T15:41:24Z** | **UK state** |
+| 2 | `nationalarchives/tdr-redacted-files` — 2026-12-16T13:24:29Z | **UK state** |
+| 3 | `Ovkubiky/ua-court-pseudonymizer` — 2026-12-16T11:37:09Z | individual |
+| 4 | `ministryofjustice/justice-redact-frontend` — 2026-12-16T09:18:33Z | **UK state** |
+
+📌 **`R108-9`: stars measure REUSABILITY; recency measures OBLIGATION. A self-bound regulator ships no
+reusable product and never stops shipping, because its duty does not end.** The plane's star champion
+has been **archived since 2020-12-09**; its recency champion was committed to **in the same minute
+this pass sealed its envelope**. 🔴 **A studio that ranks this plane by stars will propose rebuilding
+a six-year-dead French research model and will not know that the UK government shipped twice today.**
+
+### 🥇🥇 HEADLINE 3 — I PREDICTED THIS KB'S LICENCE DISCIPLINE WAS BROKEN. IT IS NOT. THE FAILURE IS MINE AND IT IS THE MOST USEFUL ONE HERE
+
+`108-P7` reasoned from a real observation — the UK artefact's licence file is spelled **`LICENCE`**,
+the British way, and a US-centric filename list would miss it — to the prediction that **at least one**
+of pass 107's eight "no licence" rows was wrong. **Re-tested all eight across 12 filenames × 3
+branches: 8 of 8 confirmed unlicensed.** 📌 **The mechanism is real and its effect size on pass 107's
+data is ZERO. A plausible mechanism is not a finding, and "my predecessor's instrument is probably
+broken" is the most comfortable prediction a replication pass can make — which is exactly why it had
+to be sealed before testing and published after failing.** 🔴 **Two passes running, the KB's
+licence-by-BYTES discipline has survived a direct attack. Treat it as load-bearing.**
+
+### 🥇 HEADLINE 4 — THE PRESS-BODY GAP STANDS, AND NOW WE KNOW WHAT NEWSROOMS *DO* BUILD INSTEAD
+
+Pass 107: *"No artefact from any press body… no open repository from a press council, an editors'
+society or a media-law NGO performs the (a) check."* **The organisation sweep confirms it and
+characterises it.** Newsrooms publish plenty of redaction code — it just serves a different purpose:
+
+| newsroom | repos in account | its "redact" repositories | what they actually do |
+|---|---|---|---|
+| `guardian` | **1,949** | `redact-pdf` (7★, 2026-11-13), `cv-redactor-desktop` (3★), `redact-pdf-cli` (0★) | 🔴 **name-blind RECRUITMENT — all three are HR tooling** |
+| `propublica` | 72 | `redactor` (12★, no licence) | generic PII scrubbing of documents it publishes |
+| `nytimes` · `AssociatedPress` · `bbc` · `dpa-newslab` | 95 · 28 · 592 · 19 | **none** | — |
+
+🔴 **The Guardian is one of the most prolific code-publishing newsrooms on Earth, is headquartered in
+the jurisdiction with the densest reporting-restriction regime, and its three redaction repositories
+are all about hiring.** 📌 **The obligee builds redaction for everything except the duty that can
+imprison its editor. `107-P11`'s finding — the press has no tooling and the court has all of it —
+survives replication and sharpens: it is not that newsrooms cannot build this, it is that they build
+adjacent things and not this one.**
+
+### 🥇 HEADLINE 5 — THE ESTIMATOR HAS EXACTLY ONE WORKING REGIME ACROSS THREE PASSES, AND IT IS PREDICTING ZERO
+
+Nine sealed point estimates now exist across passes 106–108:
+
+| pass | estimate | sealed | measured | signed error |
+|---|---|---|---|---|
+| 106 | three estimates | — | — | **all three missed HIGH** (+160 %, +217 %, +900 %) |
+| 107 | `"contempt of court"` | 129 | **2** | **−127 (−98.4 %)** |
+| 107 | `"reporting restrictions"` | 44 | **1** | **−43 (−97.7 %)** |
+| 107 | bare `anonymisation` | 900 | 698 | −202 (−22.4 %) |
+| **108** | `user:nationalarchives` | 62 | **595** | **+533 (+860 %)** |
+| **108** | `"case law"` | 1,850 | **1,291** | **−559 (−30.2 %)** |
+| **108** | `"publication ban"` | **1** | **1** | **0 — HOLD** |
+
+📌 **Eight of nine missed, in both directions, by up to an order of magnitude. The only estimate ever
+to land exactly is the one that predicted a phrase would be NEAR ZERO.** 🔴 **The honest conclusion
+after three passes of grammar theories: this KB cannot estimate the volume of a populated query and
+CAN identify an empty one. Stop sealing intervals on populated phrases — they have never once worked
+— and keep sealing near-zero claims, which is the regime where the instrument is sound.**
+⚠️ **Replication note: `anonymisation` read 698 for pass 107 and **699** for this pass, and
+`"exit poll"` reproduced at **exactly 286**. The index is stable to ~0.1 % overnight, so none of the
+misses above is drift.**
+
+### 🔬 Replication of pass 107's non-estimate measurements — what reproduced
+
+| pass 107 claim | this pass | verdict |
+|---|---|---|
+| `ELS-RD/anonymisation` 89★, Apache-2.0 11,348 B | 89★/13f, Apache-2.0 **11,348 B** | ✅ exact |
+| `text-anonymization-benchmark` 84★, MIT 1,089 B | 84★/11f, MIT **1,089 B** | ✅ exact |
+| `POCSO` 102 / `YCJA` 23 / `LOPIVI` 11 | **102 / 23 / 11** | ✅ exact |
+| `107-P14`: POCSO 3/10 on-plane, YCJA 0/10 | **3/10 and 0/10**, same repositories | ✅ exact |
+| no-licence share of the wider census 36.4 % (n=22) | **41.1 % (n=124**, 9 queries × 2 sorts) | ✅ consistent at larger n |
+| MIT byte-constant 1,020 B | **6 of 6 at 1,020 B**, digest `fe2a9817987f`, raw 1,069–1,134 B | ✅ **seventh industry** |
+
+🔴 **Nothing in pass 107's measured data failed to reproduce. Its only refuted claim is a GAP — i.e.
+a negative, which is the one kind of claim its instrument could not establish.** 📌 **The lesson
+generalises past this KB: a measurement pass's positives are robust and its absences are artefacts of
+its query class, so absences are the only thing worth re-measuring.**
+
+### 📌 On the MIT byte-constant, and a correction to how it has been reported
+
+The constant was re-implemented **from the published prose specification** and run on this plane's MIT
+files: **6 of 6 → 1,020 B, digest `fe2a9817987f`**, from a raw range of 1,069–1,134 B
+(`Cour-de-cassation/pseudonymisation-api` 1,074 · `etalab-ia/pseudo_api` 1,069 ·
+`nationalarchives/dr2-court-document-package-anonymiser` **1,105, file named `LICENCE`** ·
+`NorskRegnesentral/text-anonymization-benchmark` 1,089 · `TadeoBA/colombian-court-pii-audit` 1,134 ·
+`davidmelash/uk_legal_faker` 1,072). 🔴 **This digest matches the one media-kb's own earlier pass
+derived from the same prose (`fe2a9817987f`) and NOT healthcare's committed code (`b854c0b41057`).
+Two independent readings of the prose agree with each other and disagree with the code** ⇒ 📌 **the
+specification is UNAMBIGUOUS and healthcare's implementation does something the specification does not
+describe. Prior passes recorded this as "a detail is missing from the spec"; the direction is the
+opposite — the extra step is in the CODE. Whoever reconciles them should treat the prose as canonical
+and diff the code against it.**
+
+### Gaps and limits of THIS pass, declared
+
+- 🔴 **Organisation sweep is not exhaustive: 51 accounts probed, of which 20 do not exist.** No
+  judicial account was found for Portugal, the Netherlands, Germany, Austria, Norway, Sweden or any
+  LATAM or APAC jurisdiction — **absence of an ACCOUNT is not absence of an artefact**, and this is
+  now the same gap-by-query-class defect one level up. Pass 109 should sweep by **country-level
+  government org lists**, not by guessed handles.
+- ⚠️ **`gh api users/{login}` remains denied** (tenth consecutive pass), so no repository is placed by
+  owner profile; every jurisdiction above comes from the account name, the README or the description.
+- ⚠️ **`Cour-de-cassation/label` is a POINTER**: its description says the code was split into
+  `label-back` and `label-front`. It is counted once, at its 26★, and the successors were not censused.
+- 🔴 **No LATAM or APAC artefact was added by this pass.** The method that worked is the method that
+  requires the obligee to have a GitHub organisation, and that is itself regionally skewed — **a new,
+  and declared, instrumental bias at the fourth rung.**
+
 ## 2026-12-16 — pass 107: the court-reporting-restriction plane — **ONE LAW EXPLAINS FIVE POINT-ESTIMATE MISSES ACROSS TWO PASSES IN OPPOSITE DIRECTIONS; the ninth arm shape is the DOWNSTREAM REPUBLISHER; and the thing a newsroom actually needs does not exist at all**
 
 **The plane.** The duty on a media publisher **not** to publish what a statute or a court order has

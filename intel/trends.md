@@ -13108,3 +13108,85 @@ anyone PUBLISHES it. Where a false negative is a criminal contempt or the re-ide
 complainant, the agent gets built privately and never open-sourced.** 🔴 **Which is also the
 commercial reading: the absence of open agents here is not an absence of demand. It is evidence that
 the demand is being met behind closed doors, at prices nobody discloses.**
+
+## Pass 108 (2026-12-16) — what replication changed about this plane's trend reading
+
+### 🔴 Finding 1 — "nothing is being built here" was an artefact of the query, and the real trend is the opposite
+
+Pass 107's trend reading rested on a census whose live artefacts all had 0–4 stars and whose
+most-starred asset was archived in 2020. **Re-measured by organisation account, the plane has an
+active state-sector build cycle that the duty-vocabulary sweep could not see:**
+
+| artefact | owner | last push |
+|---|---|---|
+| `ministryofjustice/justice-redact-backend` | **UK Ministry of Justice** | **2026-12-16T15:41Z** |
+| `nationalarchives/tdr-redacted-files` | **UK National Archives** | **2026-12-16T13:24Z** |
+| `ministryofjustice/justice-redact-frontend` | **UK Ministry of Justice** | **2026-12-16T09:18Z** |
+| `nationalarchives/tna-judgments-parser`, `ds-caselaw-public-ui`, `ds-caselaw-data-enrichment-service`, `ds-find-caselaw-docs` | **UK National Archives** | **2026-12-16** (all four) |
+
+📌 **Seven pushes to this plane's infrastructure in a single day, all from two UK public bodies, on the
+jurisdiction pass 107 declared empty. The trend is not dormancy — it is that the activity is
+INSTITUTIONAL and therefore invisible to popularity metrics and to rule-naming queries alike.**
+
+### 🔴 Finding 2 — the regulatory direction of travel is toward MORE automatic suppression, in every region
+
+Measured this pass against primary and near-primary sources, by region:
+
+- **North America.** Canada amended its publication-ban provisions with effect from **15 June 2026**,
+  letting police publish a youth's identifying information without a court order in urgent cases while
+  requiring an order to continue beyond 24 hours; a further set of victims'-rights reforms became law
+  in **July 2026** and the Department of Justice's own s. 486.4 guidance is marked as under revision
+  for them. 🔴 **The US direction is unchanged and opposite: no enforceable prior restraint on
+  publishing lawfully obtained court information.**
+- **EMEA.** The CJEU's **EDPS v SRB (C-413/23 P)** established a *relative*, recipient-perspective test
+  for when pseudonymised data is personal data — and the French **Conseil d'État on 13 February 2026**
+  upheld CNIL sanctions on the footing that pseudonymised data WAS personal data because
+  re-identification risk was not insignificant. ⚠️ **Read together these push toward treating
+  court pseudonymisation as never-final, which is an argument for the (d) residual-identifier audit
+  that barely exists.**
+- **APAC.** India's framework is the most criminal: POCSO s. 23, Juvenile Justice Act s. 74, and BNS
+  s. 72 / former IPC 228A carrying up to two years. *Nipun Saxena v. Union of India* (2018) extended it
+  to all media including social media and to **indirect identification**. 2026 enforcement is active —
+  a Supreme Court proceeding against a YouTuber over a child's identity, and a Madras High Court order
+  in May 2026 penalising counsel for naming a victim in filings.
+- **LATAM.** Brazil's STJ has held that concealing name and face is **insufficient** where photographs
+  and a mother's name still permit identification. 🔴 **That is the jigsaw-identification doctrine,
+  stated by a LATAM apex court, and the world holds exactly one tool for it.**
+
+⚠️ **Dates and provision numbers above come from official portals and legal commentary, not from
+gazette texts read in full; the Canadian fact sheets are explicitly flagged by their own publisher as
+under revision. Verify against consolidated statute before putting any of it in a contract.**
+
+### 🔴 Finding 3 — the instrument trend: this KB's absences are its least reliable output
+
+Nine point estimates across passes 106–108 have missed in both directions by up to an order of
+magnitude, and the only one ever to land exactly is the one predicting a phrase would be **near zero**.
+Meanwhile **every positive measurement of pass 107 reproduced exactly** this pass — stars, licence
+bytes, acronym totals, even the 3/10-versus-0/10 regional precision split.
+
+📌 **The trend worth recording is methodological and it transfers beyond this KB: a census's POSITIVES
+are robust and its ABSENCES are properties of its query class. Pass 107 got every number right and the
+one gap wrong. A studio reading these knowledge bases should treat "we found X" as evidence and "there
+is no X" as a hypothesis with a measurement attached — and should ask which handle was used.**
+
+### 🔴 Finding 4 — the fleet MIT byte-constant replicates in a SEVENTH industry, and relocates its own defect
+
+Re-implemented from the published prose specification and run on this plane's MIT files: **6 of 6 at
+1,020 B**, digest `fe2a9817987f`, from a raw range of **1,069–1,134 B**. ⚠️ **The digest matches the
+one media-kb's earlier pass derived from the same prose and not healthcare's committed code
+(`b854c0b41057`).** 📌 **Two independent readings of the prose agree with each other and disagree with
+the code ⇒ the specification is unambiguous and the undocumented step is in the CODE, which is the
+opposite of what prior passes recorded. Treat the prose as canonical.**
+
+### 🔴 Finding 5 — the licence trend on this plane runs AGAINST the owner class you would expect
+
+| owner class | repos | no-licence share |
+|---|---|---|
+| Wider census (mixed owners, n=124, 9 queries × 2 sorts) | 124 | **41.1 %** |
+| **State / judicial additional finds** | 7 | **28.6 %** |
+| — of which the unlicensed ones | 2 | **both are the UK Ministry of Justice's** |
+
+📌 **A public body licenses better than the field average and still leaves its newest, most active work
+unusable. The most current implementation of this duty anywhere on Earth is a UK government service
+pushed today with no licence file. For a studio that is the single cheapest piece of advice in the
+engagement: it is not a code problem and not a policy problem, it is a missing file.**

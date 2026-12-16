@@ -9728,3 +9728,62 @@ query after writing, a licence read **from the file's bytes** rather than the AP
 date, and a region attributed from README text or organisation identity with the basis named in the
 row. **There are ten rows because ten artefacts were found. There is no eleventh row and no example
 row.**
+
+## Pass 108 (2026-12-16) — the agent layer, re-measured: `107-P10` survives a second query class
+
+`107-P10` sealed that **zero substantive permissive open-source agentic repositories are strictly
+on-plane**, and held it across eight duty-vocabulary queries. **This replication pass re-tested the
+same claim with the query class that broke pass 107's gap claims — the obligee's organisation
+account — on the reasoning that if an agentic layer existed anywhere, it would be inside the accounts
+that ship the rest of the pipeline.**
+
+### Result: the claim holds, and now across two independent query classes
+
+| organisation | repos in account | agentic / LLM artefacts strictly on-plane |
+|---|---|---|
+| `nationalarchives` | **595** | **0** |
+| `ministryofjustice` | **931** | **0** |
+| `Cour-de-cassation` | 29 | **0** |
+| `etalab-ia` | 73 | **0** |
+| `guardian` | 1,949 | **0** |
+| `bbc` | 592 | **0** |
+| `nytimes` · `ProPublica` · `AssociatedPress` · `StatCan` · `canada-ca` | 95 · 72 · 28 · 176 · 68 | **0** |
+
+**Over 4,600 repositories across ten organisations that each have a direct institutional stake in this
+duty, and not one agentic artefact that performs it.** 📌 **`107-P10`'s sealed explanation was
+TOLERABLE ERROR COST: where a false negative is a criminal contempt or the re-identification of a
+child complainant, nobody publishes an open autonomous checker, however high the volume. Two query
+classes now agree, and the second one looked inside the accounts of the parties best placed to build
+it. Volume summons the agent; liability decides whether it is published.**
+
+### What the state DOES ship instead of an agent — and the shape is consistent
+
+Every state artefact found on this plane is a **component with a human in the loop**, never an
+autonomous decider. The clearest evidence is that the French supreme court's **most-starred
+on-plane repository is its human-review annotation tool** (`Cour-de-cassation/label`, MIT, 26★) —
+more starred than the engine's API, the library, or anything else it ships for this duty.
+
+| what exists | what does not |
+|---|---|
+| NER engines, pseudonymisation APIs, annotation/review UIs, residual-identifier audits | autonomous pre-publication naming agents; agentic restriction-order monitors; LLM contempt-risk checkers |
+
+🔴 **The one artefact class that would most obviously be an agent — "read today's court list, read
+the active orders, and tell the desk which names are unpublishable" — does not exist in any licence,
+any jurisdiction, any star count, under either query class.** 📌 **For a studio this is the plane's
+whole commercial story: the components are free and permissive, the composition is absent, and the
+absence is explained by liability rather than by difficulty.**
+
+### Agent-relevant components a studio would actually compose, re-verified this pass
+
+| Component | Repo | Licence (bytes) | ★ / forks | Last push | Why an agent would call it |
+|---|---|---|---|---|---|
+| **juritools** | [Cour-de-cassation/juritools](https://github.com/Cour-de-cassation/juritools) | **MIT** (1,069 B) | 6★ / 0 | 2024-04-25 | the French supreme court's own pseudonymisation library — the reference implementation of the duty, not a reimplementation |
+| **pseudo_api** | [etalab-ia/pseudo_api](https://github.com/etalab-ia/pseudo_api) | **MIT** (1,069 B) | 19★ / 4 | 2023-08-03 | a state-built pseudonymisation API with a demo front end beside it; the fastest path to a working service |
+| **label** | [Cour-de-cassation/label](https://github.com/Cour-de-cassation/label) | **MIT** (1,069 B) | 26★ / 2 | 2025-12-09 | the human-review step this plane legally requires; ⚠️ superseded by `label-back` / `label-front` |
+| **TAB** | [NorskRegnesentral/text-anonymization-benchmark](https://github.com/NorskRegnesentral/text-anonymization-benchmark) | **MIT** (1,089 B) | 84★ / 11 | 2026-01-19 | the only benchmark that scores RECALL on what was missed — the metric this duty is judged on |
+| **dr2 anonymiser** | [nationalarchives/dr2-court-document-package-anonymiser](https://github.com/nationalarchives/dr2-court-document-package-anonymiser) | **MIT** (`LICENCE`, 1,105 B) | 0★ / 1 | 2026-01-20 | the UK judgment-publisher's own suppression step; 0★ and real |
+| **colombian-court-pii-audit** | [TadeoBA/colombian-court-pii-audit](https://github.com/TadeoBA/colombian-court-pii-audit) | **MIT** (1,134 B) | 0★ / 1 | **2026-12-11** | the world's only residual-identifier audit — the (d) check, as a post-hoc grader |
+
+**Six rows because six components were verified present, licence read by bytes, this pass. There is no
+seventh row and no example row.** 🔴 **Not one of them is an agent. They are the parts an agent would
+need, and the KB's position after two query classes is that the agent does not exist.**

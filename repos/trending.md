@@ -10,6 +10,61 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 108: **the `sort=updated` census pays a SEVENTH time, and this pass found the population it still misses — the obligee's own account**
+
+**The inherited errand** (from `healthcare` `c45`, run here an eighth time) is to census by
+`sort=updated` as well as `sort=stars`. **Run over 9 queries × 2 sorts, 124 deduped repositories, it
+paid again and in a new way: the two sorts return populations that barely intersect.**
+
+| sort | what it returned on this plane | representative head |
+|---|---|---|
+| `sort=stars` | the artefacts that **mattered** — mostly dormant | `ELS-RD/anonymisation` 89★ Apache-2.0, **archived, last push 2020-12-09** |
+| `sort=updated` | the artefacts being **built now** — a different duty entirely | local-first pre-LLM redactors: `ragbase-shield` (Apache-2.0), `docupriv` (AGPL-3.0), `yunmo-redactor`, `ContextSafe`, all pushed within 14 days |
+
+📌 **The recency sort surfaced a NEIGHBOURING plane, not this one: scrubbing a client document before
+pasting it into a cloud LLM is professional confidentiality, not a court reporting restriction. The
+errand's value this pass was to show the two sorts answer different questions — stars asks what was
+built, updated asks what is being built — and on this plane they disagree about the subject.**
+
+### 🔴 But neither sort found the live state-sector population. The organisation account did.
+
+| artefact | owner | last push | in a star census? | in an updated census? |
+|---|---|---|---|---|
+| `ministryofjustice/justice-redact-backend` | UK MoJ | **2026-12-16T15:41Z** | no — 1★ | no — doesn't match the plane's vocabulary |
+| `nationalarchives/tdr-redacted-files` | TNA | **2026-12-16T13:24Z** | no — 0★ | no |
+| `nationalarchives/tna-judgments-parser` | TNA | **2026-12-16** | no — 15★ but off-vocabulary | no |
+| `Cour-de-cassation/juritools` | French supreme court | 2024-04-25 | no — 6★ | no |
+
+🔴 **Seven pushes in one day from two UK public bodies, on a plane the previous pass declared empty for
+that jurisdiction — and NEITHER sort would ever have surfaced them, because a sort orders the
+candidate set and these repositories were never IN the candidate set.** 📌 **A sort is not a handle.
+Pass 107's errand fixed the ORDERING and this pass's method fixed the MEMBERSHIP, and membership is
+the bigger defect: no amount of re-sorting reaches a repository whose description never uses the
+duty's words.**
+
+### Infrastructure and platform repos added to the KB this pass
+
+| Repo | Licence (bytes, by file) | ★ / forks | Last push | Layer |
+|---|---|---|---|---|
+| [nationalarchives/tna-judgments-parser](https://github.com/nationalarchives/tna-judgments-parser) | **MIT** | 15★ / 10 | **2026-12-16** | judgment ingestion/parsing for Find Case Law |
+| [nationalarchives/ds-caselaw-data-enrichment-service](https://github.com/nationalarchives/ds-caselaw-data-enrichment-service) | **MIT** | 26★ / 2 | **2026-12-16** | citation annotation |
+| [nationalarchives/ds-caselaw-public-ui](https://github.com/nationalarchives/ds-caselaw-public-ui) | **MIT** | 18★ / 9 | **2026-12-16** | public frontend |
+| [nationalarchives/ds-find-caselaw-docs](https://github.com/nationalarchives/ds-find-caselaw-docs) | **MIT** | 16★ / 7 | **2026-12-16** | service documentation |
+| [Cour-de-cassation/judilibre-search](https://github.com/Cour-de-cassation/judilibre-search) | 🔴 **none** | 31★ / 4 | 2026-12-09 | the JUDILIBRE public search API — **the court's most-starred repo and unusable** |
+| [etalab-ia/pseudo_api](https://github.com/etalab-ia/pseudo_api) | **MIT** (1,069 B) | 19★ / 4 | 2023-08-03 | state pseudonymisation API |
+
+**Six rows because six were verified present with licence read by bytes. No example row, no header row
+as data.**
+
+### ⚠️ Anomaly the inherited synthetic detector cannot catch, declared rather than dropped
+
+Pass 103's rule holds any repository **below** a 2.0 star:fork ratio out of the data until inspected.
+🔴 **`caipeijia833/doc-redaction` has 100★ and ZERO forks — ratio ∞, 3.2 MB, 10 open issues, Apache-2.0,
+created 2026-08-14.** It is the head of the wider census by stars and is **off-plane** under pass 107's
+boundary (general document redaction, explicitly excluded), so it enters neither census as data.
+📌 **But the detector as specified is one-sided: 100 stars with no forks is as odd as 10 stars with 50
+forks, and nothing in the inherited rule looks at it. Recorded for pass 109 to decide deliberately.**
+
 ## 2026-12-16 — pass 107: **the `sort=updated` census pays for the SIXTH time, and this plane shows WHY: the three most-starred assets are all dormant or archived, and every live 2026 artefact has 0–4 stars**
 
 **Inherited errand, run a sixth time** (`healthcare` `c45`: census by `sort=updated` as well as

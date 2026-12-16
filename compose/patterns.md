@@ -16401,3 +16401,69 @@ this recipe prices at four completely different numbers in four regions, and the
 zero. Do not sell it there, and do not quote a global figure.** ⚠️ **ECA § 2's surviving scope after
 ADIn 869-2, and the exact current penalties under s. 486.6, were not verified against primary sources
 this pass and must be before contract.**
+
+## Pass 108 (2026-12-16) — P108-1: the pre-publication naming check, assembled entirely from state code
+
+**The gap this closes.** Category (a) — *"may this newsroom name this person today?"* — has now been
+measured at **zero artefacts worldwide under two independent query classes** (pass 107's
+duty-vocabulary sweep, this pass's organisation sweep). It is the firmest absence in this knowledge
+base, and it is the thing a newsroom actually needs. **Everything below already exists, is permissive,
+and is verified present with licence bytes read this pass. Only the composition is missing.**
+
+### The parts, and why each one
+
+| Role | Repo | Licence (bytes) | ★ | Why this one and not a reimplementation |
+|---|---|---|---|---|
+| Entity detection in judicial text | [Cour-de-cassation/juritools](https://github.com/Cour-de-cassation/juritools) | **MIT** (1,069 B) | 6★ | the French supreme court's own library for JURINET/JURICA — the reference implementation of the duty, maintained by its obligee |
+| Service wrapper | [etalab-ia/pseudo_api](https://github.com/etalab-ia/pseudo_api) | **MIT** (1,069 B) | 19★ | a state-built API around the same task, with `pseudo_app` (MIT, 11★) as a working front end to crib from |
+| Human review — **legally required, not optional** | [Cour-de-cassation/label](https://github.com/Cour-de-cassation/label) | **MIT** (1,069 B) | 26★ | the court's own annotation/review UI; ⚠️ now split into `label-back` / `label-front`, so target those |
+| Residual-identifier audit (the (d) check) | [TadeoBA/colombian-court-pii-audit](https://github.com/TadeoBA/colombian-court-pii-audit) | **MIT** (1,134 B) | 0★ | the world's only jigsaw/residual audit; rule-based, small, readable |
+| Scoring harness | [NorskRegnesentral/text-anonymization-benchmark](https://github.com/NorskRegnesentral/text-anonymization-benchmark) | **MIT** (1,089 B) | 84★ | the only benchmark that scores **recall on what was missed**, which is the metric this duty is actually judged on |
+| Suppression reference | [nationalarchives/dr2-court-document-package-anonymiser](https://github.com/nationalarchives/dr2-court-document-package-anonymiser) | **MIT** (`LICENCE`, 1,105 B) | 0★ | how the UK's official judgment publisher does it today |
+
+### How to wire it
+
+1. **Ingest the story draft and the case reference.** Not the judgment — the *draft*. This is the
+   inversion that makes (a) different from (c): every existing artefact anonymises the COURT's output
+   after the fact; this one checks the PUBLISHER's output before it exists.
+2. **Run `juritools` (or `pseudo_api` as a service) over the draft** to extract person, place, school,
+   employer and relationship mentions. **Do not ask it whether they may be named** — it does not know
+   and cannot know; it produces candidates.
+3. **Join the candidates against the case's restriction state.** 🔴 **This is the step that cannot be
+   automated anywhere on Earth today, because category (b) is empty: no jurisdiction publishes its
+   reporting-restriction orders as data.** In a real engagement this is a human-maintained table per
+   active case, and saying so in the first meeting is the difference between a credible proposal and a
+   discovered failure in month three.
+4. **Run the (d) audit across the outlet's OWN back catalogue**, not just the draft — adapt
+   `colombian-court-pii-audit`'s residual-identifier rules. Jigsaw identification is a property of the
+   *set* of published items, so a draft that is clean alone can still identify a complainant when read
+   beside last week's story. Brazil's STJ has held exactly this: name and face concealed was
+   insufficient where photographs and a mother's name remained.
+5. **Put `label` in front of a human for every positive.** Not as a courtesy — the error cost here is a
+   criminal contempt or the identification of a child complainant, and `107-P10`'s finding is that
+   liability, not difficulty, is why no autonomous version of this exists.
+6. **Score with TAB on recall at a fixed precision floor, and publish the recall number.** An
+   absence-judged system that reports precision is reporting the wrong thing.
+
+### What to tell the client, and what not to
+
+| Say | Do not say |
+|---|---|
+| "The components are free, permissive and built by courts; the composition does not exist and that is the work." | "There's an open-source tool for this." **There is not — two query classes, zero artefacts.** |
+| "Step 3 is human-maintained because no jurisdiction publishes restriction orders as data." | "We'll pull the restriction register." **There is no register, in any country measured.** |
+| "France is the one jurisdiction where engine + API + review UI are all state-built and MIT." | "Use the French stack as-is." `judilibre-search`, the court's most-starred repo at 31★, **has no licence file** — the search layer must be supplied. |
+| "The UK's live reference implementation is `justice-redact`, pushed today." | "…so we can build on it." 🔴 **Both `justice-redact` repos have NO LICENCE FILE. It is readable, not reusable.** |
+
+### Why this is a *studio* deliverable and not a product
+
+🔴 **The restriction state in step 3 is jurisdiction-specific, the review step in step 5 is
+editorially specific, and the back-catalogue audit in step 4 requires the client's own archive.** None
+of those three can ship as a product, and all three are where the duty actually binds. 📌 **That is
+the structural reason this plane has 29 censused repositories and no platform: the parts generalise
+and the composition does not. A studio sells the composition.**
+
+⚠️ **Jurisdictional limits of this recipe, declared: it is drawn from French, UK, Norwegian and
+Colombian artefacts. No APAC or LATAM state artefact was added by this pass, and the method that found
+these requires the obligee to operate a GitHub organisation — itself a regionally skewed
+precondition. For an India, Brazil or Japan engagement, steps 2 and 4 need local-language entity
+models that this census did not find.**

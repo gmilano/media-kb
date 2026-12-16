@@ -5556,3 +5556,68 @@ that non-parties requesting copies are bound by its terms, it gives three witnes
 allegations identifying the claimant**. **That last clause is a machine-readable state transition on a
 legal object, and no register anywhere records it.** ⇒ **the (b) category of this plane's census is
 empty because the data source it would mirror does not exist.**
+
+## Pass 108 (2026-12-16) — the self-bound regulator's stack is the platform, and it is MIT
+
+Pass 107 looked for a platform on this plane and found none, concluding that category (b) is empty
+because the data source it would mirror does not exist. **That remains true for (b). What the
+organisation sweep adds is that a full, live, permissively licensed PLATFORM does exist for category
+(c) — it simply never appears under the duty's vocabulary, because its owner describes it as a
+publishing service rather than as a compliance tool.**
+
+### The UK Find Case Law stack — the only end-to-end, maintained, permissive platform on this plane
+
+Owner: **The National Archives**, the body that publishes every judgment of the courts of England and
+Wales. Every component MIT; most pushed **2026-12-16**.
+
+| Component | Repo | Licence | ★ / forks | Last push | Role in the pipeline |
+|---|---|---|---|---|---|
+| Judgment parser | [nationalarchives/tna-judgments-parser](https://github.com/nationalarchives/tna-judgments-parser) | MIT | 15★ / 10 | **2026-12-16** | converts and parses incoming court judgments |
+| Citation enrichment | [nationalarchives/ds-caselaw-data-enrichment-service](https://github.com/nationalarchives/ds-caselaw-data-enrichment-service) | MIT | 26★ / 2 | **2026-12-16** | annotates judgment citations |
+| Public frontend | [nationalarchives/ds-caselaw-public-ui](https://github.com/nationalarchives/ds-caselaw-public-ui) | MIT | 18★ / 9 | **2026-12-16** | the public Find Case Law site |
+| Service documentation | [nationalarchives/ds-find-caselaw-docs](https://github.com/nationalarchives/ds-find-caselaw-docs) | MIT | 16★ / 7 | **2026-12-16** | high-level service docs |
+| **Anonymisation** | [nationalarchives/dr2-court-document-package-anonymiser](https://github.com/nationalarchives/dr2-court-document-package-anonymiser) | MIT (`LICENCE`, 1,105 B) | **0★** / 1 | 2026-01-20 | **the suppression step** |
+
+🔴 **Note the star distribution inside one organisation, under one licence, with one funder: the
+components that PRODUCE output carry 15–26★ and the component that REMOVES content carries 0★.** That
+is the controlled version of pass 107's `107-P12` claim — same owner, same licence, same recency,
+differing only in function. 📌 **A suppression component cannot be demonstrated, so it cannot be
+starred. Anyone sizing this plane by popularity will conclude the anonymiser does not exist, which is
+precisely the error pass 107 made.**
+
+⚠️ **`108-P5`/`108-P6` tested whether that starvation replicates and it does NOT**: at the
+`Cour-de-cassation` account, `moteurNER` — the pseudonymisation engine — is **20★, third of twelve**
+repositories. 📌 **Refinement: the suppression component starves for stars only where anonymisation is
+not the institution's flagship public commitment. France's judgment open-data programme IS famous for
+its pseudonymisation, so the stars follow the POLICY'S renown rather than the code's reuse. Two
+state publishers, opposite star patterns, same function — stars measure fame, not function.**
+
+### The French judicial pseudonymisation stack — the deepest permissive component set anywhere
+
+| Component | Repo | Licence | ★ | Role |
+|---|---|---|---|---|
+| Pseudonymisation library | [Cour-de-cassation/juritools](https://github.com/Cour-de-cassation/juritools) | MIT (1,069 B) | 6★ | pseudonymises JURINET and JURICA decisions |
+| Pseudonymisation API | [Cour-de-cassation/pseudonymisation-api](https://github.com/Cour-de-cassation/pseudonymisation-api) | MIT (1,074 B) | 3★ | service wrapper |
+| Human-review annotation tool | [Cour-de-cassation/label](https://github.com/Cour-de-cassation/label) | MIT (1,069 B) | 26★ | the review UI — ⚠️ now split into `label-back` / `label-front` |
+| Search / consultation API | [Cour-de-cassation/judilibre-search](https://github.com/Cour-de-cassation/judilibre-search) | 🔴 none | 31★ | the JUDILIBRE public API |
+| State AI-lab API | [etalab-ia/pseudo_api](https://github.com/etalab-ia/pseudo_api) | MIT (1,069 B) | 19★ | Etalab's pseudonymisation API |
+| State AI-lab demo UI | [etalab-ia/pseudo_app](https://github.com/etalab-ia/pseudo_app) | MIT (1,069 B) | 11★ | Etalab's demo front end |
+
+📌 **This is the one jurisdiction on Earth where a studio can assemble engine + API + human-review UI
+from permissively licensed state code and owe nobody a licence fee.** 🔴 **The gap in it is
+`judilibre-search` (31★, the most-starred repo in the court's account) which carries NO licence file —
+so the SEARCH layer, and only the search layer, is unusable. An integrator must supply its own.**
+
+### What is still genuinely absent, restated after replication
+
+- **Category (a)** — "may this newsroom name this person today?" — **still zero artefacts worldwide**,
+  across both pass 107's duty-vocabulary sweep and this pass's organisation sweep. **Two independent
+  query classes, same answer. This is the firmest absence in the KB.**
+- **Category (b)** — a register of reporting-restriction orders to mirror — **still zero, and still
+  because the source does not exist.** No jurisdiction publishes its restriction orders as data.
+- **Category (d)** — jigsaw-identification detection across published items — **one artefact
+  worldwide** ([TadeoBA/colombian-court-pii-audit](https://github.com/TadeoBA/colombian-court-pii-audit),
+  MIT, 1,134 B, 0★, 2026-12-11), which audits residual identifiers in already-anonymised Colombian
+  Constitutional Court rulings. 🔴 **The doctrine is live in LATAM case law — Brazil's STJ has held
+  that concealing name and face is insufficient where photographs and a mother's name still permit
+  identification — and the world's only tool for it is a zero-star repository by an individual.**

@@ -1,13 +1,226 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+
+## 2026-12-16 — pass 102: the net-neutrality, zero-rating, traffic-management & IP-interconnection plane — **the open supply on this plane is built by the REGULATORS THEMSELVES and the EU wrote "open source" into its own tool specification, which gives `R101-1` the counter-case it needed; but the pass's real yield is three numeric predictions that ALL failed HIGH off ONE instrument defect and ONE category error, `healthcare`'s `R35-2` falsified in BOTH arms of a single controlled pair, and the end of a 10-industry unmeasurability streak**
+
+**The plane.** An access network's treatment of a media stream in transit: the duty not to block,
+throttle or paid-prioritise; the ban on (or tolerance of) **zero-rating** a video service against a
+data cap; and the fight over **who pays whom at the interconnect**. Chosen **by scanner, not by
+plausibility** — see `compose/predictions_pass102.md`, where the choice procedure is itself a sealed
+result, because the scanner **killed my first choice** (the text-and-data-mining plane: `text and
+data mining` **0** hits in this KB looked virgin until the neighbourhood probe returned `TDMRep`
+**22**, `crawler` **107**, `robots.txt` **30**). 📌 **`G102-1`: the HEAD TOKEN of a plane is a worse
+virginity test than its NEIGHBOURHOOD, because a censused plane is written up in the vocabulary of
+its ARTEFACTS, not of its DUTY.**
+
+### Scorecard of the sealed envelope — published entire: 4 hits, 1 declared-by-design failure, 1 partial, 6 real failures
+
+🔴 **The six failures are worth more than the four hits, because five of them correct instruments the
+fleet is using right now and one of them ends a streak this KB has been quoting for ten industries.**
+
+| id | sealed | measured | verdict |
+|---|---|---|---|
+| `102-P1` | `"net neutrality"` = **100** (88–112) | **180** | ❌ **FAIL HIGH, signed error +80 (+80 %)** |
+| `102-P2` | ≥ 5 permissive, maintained, on-plane repos exist | **10** | ✅ **HIT** — `R101-1`'s precondition discriminates |
+| `102-P3` | open supply is **regulator/academy**-origin | RTR (Austrian NRA), Fondazione Ugo Bordoni (for AGCOM), Northeastern Univ., M-Lab, RIPE NCC | ✅ **HIT** |
+| `102-P4` | open supply is **carrier/vendor**-origin | the permissive maintained mass is institutional | ❌ **FAIL — by design; the exclusive pair worked, exactly one fell** |
+| `102-P5` | on-plane star ceiling **≤ 2,000★** | highest strictly-on-plane = **732★** (`LibreQoE/LibreQoS`) | ✅ **HIT** |
+| `102-P6` | four regional legs | **3 of 4** — see the EMEA correction below | ⚠️ **PARTIAL FAIL** |
+| `102-P7` | three quoted strings each **0** | **0 · 0 · 1** | ❌ **FAIL by the letter — the 10-industry streak ENDS** |
+| `102-P8` | `zero-rating` bare = **16** (14–18) | bare **233**; quoted `"zero rating"` **16** | ❌ **FAIL HIGH 14.6×** — but see the instrument finding; the estimate was exact for the phrase |
+| `102-P9` | `bufferbloat` bare = **80** (70–90) | **406** | ❌ **FAIL HIGH, +326 (+408 %)** |
+| `102-P10` | **0** on-plane AI-agent repos | 0 on-plane; the one hit is an agent-BASED MODEL | ✅ **HIT** |
+| `102-P11` | `R35-2`: coined censable / common noun not | **falsified in BOTH arms at once** | ❌ **DOUBLE FAIL — the law inverts** |
+| `102-P12` | largest on-plane artefact is a **dataset** | largest is a **tool** (`LibreQoS`, 732★) | ❌ **FAIL by the letter** |
+
+### 🥇🥇🥇 HEADLINE 1 — THE EUROPEAN REGULATOR WROTE "OPEN SOURCE" INTO ITS OWN MEASUREMENT SPECIFICATION, AND THE RESULTING APACHE-2.0 REPO HAS 79 STARS
+
+Pass 101 sealed `R101-1`: *where the regulated decision ships as a cheap commercial dataset the
+obligee BUYS, open compliance supply is ~0 however precisely the mandate specifies it.* This plane is
+its **counter-case by construction**: nobody sells "is this ISP throttling Netflix?" as a database,
+because the answer is about the obligee's own conduct. ⇒ **`102-P2` predicted supply would therefore
+NOT be ~0, and it is not: 10 permissive, maintained, on-plane repositories.** `R101-1` survives **by
+being correctly scoped**, which is the only way a law of this kind can survive.
+
+**And the mechanism is documentable in the regulator's own words.** BEREC's reference measurement
+tool specification **BoR (17) 179** states that the web page code **should be open source like the
+rest of the tool**. The lineage is then traceable in code:
+
+- **`rtr-nettest/open-rmbt`** — **Apache-2.0, 79★, 19 forks, pushed 2026-08-17** — the multi-threaded
+  bandwidth test behind **RTR-Netztest**, the tool of the **Austrian national regulatory authority**.
+- **`rtr-nettest/open-rmbt-android`** — **Apache-2.0, 40★, pushed 2026-12-05**, the most recently
+  maintained artefact on the entire plane, developed by Specure GmbH **on the regulator's app**.
+- `rtr-nettest/rmbt-server` (**Apache-2.0**, 20★) and `rtr-nettest/rmbtws` (**Apache-2.0**, 14★)
+  complete a deployable server + web-client stack.
+- Specure's **Open Nettest** states it grew out of RTR-Netztest and that its design took BEREC's
+  recommendations into account; the vendor claims **fifteen countries** run on this codebase. 🔴
+  **That count is a VENDOR claim and is NOT independently verified — do not quote it to a client.**
+
+📌 **New law `R102-1`, and it is stated in the WEAKER form the evidence actually supports:** *where a
+mandate gives a MEASUREMENT MECHANISM legal effect, the open-source supply appears on the
+REGULATOR's side of the table, and the arm it creates is neither COMPLIANCE nor ADVERSARIAL but
+**EVIDENCE**.* **A third arm shape, distinct from pass 101's three.**
+
+🔴 **`102-P6`'s EMEA leg FAILS on one word and the correction matters more than the leg.** I sealed
+that EMEA *"obliges the regulator to certify a measurement mechanism."* **It does not.** BEREC's
+Guidelines say in terms: *"The Regulation does not require Member States or an NRA to establish or
+certify a monitoring mechanism. The Regulation does not define how the certification must be done."*
+Certification is **OPTIONAL and merely encouraged** (BEREC para. 161: a mechanism an NRA provides
+*should be considered* certified). ⇒ 📌 **`R102-1` therefore holds on a LEGAL EFFECT, not a LEGAL
+DUTY: Art. 4(4) of Reg. (EU) 2015/2120 makes a certified measurement into evidence of
+non-conformity that triggers the consumer's contractual remedies, and an ENABLEMENT was enough to
+produce the code. That is a strictly stronger and more surprising claim than the one I sealed, and
+I only have it because the leg failed.**
+
+### 🥇🥇🥇 HEADLINE 2 — THREE POINT ESTIMATES, ALL FAILING HIGH, AND THE DIAGNOSIS IS ONE INSTRUMENT DEFECT PLUS ONE CATEGORY ERROR THE WHOLE FLEET IS MAKING
+
+`102-P1` **+80 %**, `102-P8` **+1,356 %**, `102-P9` **+408 %**. Three for three, all HIGH, after
+`healthcare` failed HIGH twice and media `99-P1` failed LOW by 10.8×. The fleet's advice ("state it
+low" / "state it high") is noise. **The cause is not calibration. It is two separable defects.**
+
+🔴 **(a) THE HYPHEN IS IGNORED, AND A HYPHENATED BARE PROBE SILENTLY BECOMES AN `AND` OF COMMON
+WORDS.** Measured as a four-arm control:
+
+| query | total |
+|---|---|
+| `zero-rating` (bare, as sealed) | **233** |
+| `zero rating` (bare, two tokens) | **246** |
+| `"zero-rating"` (quoted) | **20** |
+| `"zero rating"` (quoted) | **16** |
+| `zerorating` (concatenated) | **2** |
+
+**`zero-rating` ≈ `zero rating` ⇒ the hyphen does nothing; the query was an `AND` of two of the
+commonest words in software.** 📌 **And my sealed estimate of 16 is the EXACT value of the quoted
+phrase.** ⇒ **`102-P8` FAILS BY THE LETTER — and the letter is the rule — but the error is in the
+PROBE, not in the estimate. The prediction said "bare", so it fails at 14.6×; had it said "quoted"
+it would have been perfect.** 🔴 **Any hyphenated bare count printed by this fleet is inflated by an
+unknown factor and must be re-measured quoted.**
+
+🔴 **(b) THE CATEGORY ERROR, and it is the more valuable half.** I estimated the size of the
+**ON-PLANE POPULATION** and then compared it against a count of the **TOKEN POPULATION**. Those are
+different objects and the ratio between them is the token's cultural purity. 📌 **New law `R102-2`:
+a bare-token count is an estimate of the TOKEN, never of the PLANE. A numeric prediction MUST
+declare which of the two it is estimating, or it cannot be scored.** ⇒ **This retroactively explains
+the fleet's entire run of numeric failures across three industries, in both directions, without
+appealing to calibration at all.**
+
+### 🥇🥇🥇 HEADLINE 3 — `healthcare`'s `R35-2` IS FALSIFIED IN BOTH ARMS OF ONE CONTROLLED PAIR, AND THE REPLACEMENT VARIABLE IS NOT COINAGE
+
+`R35-2` holds that a programme is censable if it **coined a word** and is not if it took a **common
+noun**. This plane supplies the cleanest possible test, and **both arms fall in opposite directions
+simultaneously**:
+
+- **ARM A — `bufferbloat`, a coinage (Gettys, 2010). Predicted ≥ 8 of 10 on-plane; measured ≈ 1–2.**
+  The token is **100 % PURE** — every one of the top ten genuinely concerns bufferbloat — but the top
+  ten is a UniFi NMS (1,473★), the bufferbloat.net website source (72★), three LAN/terminal speed
+  testers, two router-management apps and an nftables DSCP classifier. **Pure, and off-plane.**
+- **ARM B — `neutrality`, a common noun. Predicted ≤ 1 of 10 on-plane; measured 7 of 10.**
+  `fightforthefuture/battleforthenet-widget` (723★), `j2kao/fcc_nn_research` (208★),
+  `panxzz/NN-blackout` (170★), `AKVorrat/Netzbremse.de` (40★),
+  `sunlightlabs/fcc-net-neutrality-comments` (39★), `fightforthefuture/stoptheslowlane` (37★),
+  `fightforthefuture/countdown-widget` (23★). **Impure as a word, and on-plane.**
+
+📌 **The governing variable is the token's DOMINANT CULTURAL REFERENT, not its coinage.**
+*"Neutrality"* is a common noun whose dominant referent **is this plane**. *"Bufferbloat"* is a
+coinage whose dominant referent is a **network pathology adjacent to** the plane. ⇒ 📌 **`R35-2`
+conflates two properties this pass separates: COINAGE buys TOKEN PURITY; it does not buy PLANE
+MEMBERSHIP. The plane is a LEGAL object; the coinage names a TECHNICAL one, and nothing guarantees
+they are the same object.**
+
+🔴 **I held local pre-evidence for half of arm B and it pointed the wrong way.** Before asking
+GitHub I had measured that inside this KB `neutrality` is **9/9 "technological neutrality"**, a
+different concept — and I sealed that as proof the token was dirty. **On GitHub the same token is
+7/10 clean.** 📌 **`G102-2`: a token's purity inside a corpus does NOT transfer to its purity in a
+code index; the two corpora have different dominant referents, and using one to predict the other is
+the same category error as `R102-2`.**
+
+### 🥇🥇 HEADLINE 4 — THE UNMEASURABILITY STREAK ENDS AT TEN INDUSTRIES, AND IT ENDS ON A HOMONYM FROM ANOTHER DISCIPLINE
+
+`102-P7` sealed three quoted strings at 0, with declared controls. Measured:
+`"significant discrepancy in performance"` **0** · `"certified measurement mechanism"` **0** ·
+`"traffic management measure"` **1**. **Controls behaved**: two invented negatives at **0** and
+`speedtest` at **10,869** (> 100). **The instrument is sound and the clause FAILS BY THE LETTER.**
+
+🔴 **The single hit is `oraj64920-cyber/Spot-Speed-Study-for-efficient-traffic-management.`
+(0★, no licence) — a spot-speed study of the Suryabinayak–Dhulikhel ROAD in Nepal, by video camera.**
+⇒ **The phrase is a ROAD-traffic term. The network-neutrality duty still has zero implementations;
+what the streak actually hit is a homonym from civil engineering.** 📌 **The clause should never
+again be run on a phrase whose head noun is shared with another discipline — and `traffic`,
+`agent`, `neutrality` and `rating` are all such nouns on this one plane.**
+
+### 🥇🥇 HEADLINE 5 — THE ADVOCACY ARM: A FOURTH ARM SHAPE, AND STAR MASS TRACKS THE POLITICAL MOMENT WHILE MAINTENANCE TRACKS THE INSTITUTION
+
+`102-P3`/`102-P4` asked whether supply is regulator-origin or carrier-origin. **Neither category
+covers the most-starred permissive artefacts on the plane**, and the omission is the finding:
+
+| artefact | ★ | licence | last push | state |
+|---|---|---|---|---|
+| `fightforthefuture/battleforthenet-widget` | 723 | BSD-2-Clause | 2019-02-04 | 🔴 **ARCHIVED** |
+| `j2kao/fcc_nn_research` | 208 | MIT | 2018-06-05 | dormant 8 years |
+| `panxzz/NN-blackout` | 170 | MIT | 2017-11-22 | dormant 9 years |
+| `sunlightlabs/fcc-net-neutrality-comments` | 39 | MIT | 2020-01-22 | 🔴 **ARCHIVED** |
+| `rtr-nettest/open-rmbt-android` | 40 | Apache-2.0 | **2026-12-05** | **alive** |
+
+📌 **The four highest-starred permissive artefacts on this plane are campaign widgets and
+comment-corpus research from the 2017 US political fight, and every one of them is dead. The living
+code has 40 stars and belongs to the Austrian telecoms regulator.** ⇒ **`R102-3`: on a plane whose
+duty is politically contested, STAR MASS measures the peak of the political moment and MAINTENANCE
+measures the institution behind the code. Ranking this plane by stars ranks it by a fight that ended
+in 2019.** 🔴 **This is the strongest argument this KB has produced for the `sort=updated` census,
+and it arrived in the same pass in which that census returned nothing (see `repos/trending.md`).**
+
+### 🥇 HEADLINE 6 — THREE LICENCE-METADATA CORRECTIONS, FIFTH CONSECUTIVE INDUSTRY, AND ONE OF THEM IS NOT OPEN SOURCE AT ALL
+
+Verified **by bytes** on `raw.githubusercontent.com`, not by the API's badge:
+
+- **`NEU-SNS/wehe-android` and `NEU-SNS/wehe-ios`: API says `NOASSERTION`, the bytes say
+  Apache-2.0** — `LICENSE.txt` on **`master`**, **9,710 B**, opening *"Copyright 2018 Northeastern
+  University / Licensed under the Apache License"*. **The only app on Earth built to detect ISP
+  traffic differentiation is permissively licensed and the index does not say so.**
+- **`tohojo/flent` (511★): API says `NOASSERTION`, the bytes say GPL-3.0** — 35,391 B, i.e. the
+  canonical GPLv3 **plus a prepended "for the avoidance of doubt" note**. 📌 **The badge fails
+  because the author ADDED text, not because he omitted a licence.**
+- 🔴 **`Ozark-Connect/NetworkOptimizer` (1,473★, the top `bufferbloat` result by stars): API says
+  `NOASSERTION`, and the bytes say *"License text copyright (c) 2020 MariaDB Corporation Ab"* —
+  the **Business Source License**, 3,337 B. NOT OPEN SOURCE.** ⇒ **The most-starred repository
+  anyone would reach for on this plane is source-available with a competing-use restriction, and
+  nothing in the index says so.** (Also `aaivu/EmoTa`: a bespoke *"Academic-Commercial License
+  (EACL) v1.0"*, 2,308 B — the prose-licence state again.)
+
+### 🥇 HEADLINE 7 — THE WORD `agent` HAS A THIRD REFERENT, AND IT COLLIDES WITH THIS KB'S OWN CORE VOCABULARY
+
+`102-P10` is a **HIT**: there is no AI-agent repository on this plane. `throttling detection agent
+llm` **0** and `net neutrality LLM copilot` **0**. But `"net neutrality" agent` returns **1**, and it
+is **`kkoning/NeutralityGame` (0★, no licence, last push 2017)** — *"an agent-based model of the
+telecommunications sector"*. **An economics simulation, not an AI agent.** Likewise `"traffic
+management" agent llm` returns 2, both **road**-traffic controllers. 📌 **`G102-3`: in this KB
+`agent` means LLM agent; in economics it means agent-based model; in networking it means SNMP agent.
+Every `… agent` probe this fleet runs is contaminated by at least two other disciplines, and the
+agent-layer null result is only trustworthy BECAUSE each hit was opened and adjudicated.**
+
+### What is actually trending on this plane this week — measured 2026-12-16, not asserted
+
+- **`rtr-nettest/open-rmbt-android` pushed 2026-12-05** and **`LibreQoE/LibreQoS` pushed 2026-12-12**
+  are the only two on-plane artefacts touched in the last fortnight. **The regulator and the ISP
+  tooling are the live ends; the advocacy end is archived.**
+- **`m-lab/ndt-server` pushed 2026-12-12** (Apache-2.0, 139★) — the measurement substrate is alive.
+- 🔴 **Italy's regulator-side code is DEAD:** `fondazionebordoni/misurainternet-speedtest` (**1★**,
+  GPL-3.0) and `-ui` (**0★**) were last pushed in **February–March 2019**. The foundation that runs
+  MisuraInternet for **AGCOM** published its code and then stopped. **Same duty as Austria, opposite
+  outcome — which is why `R102-1` is about legal EFFECT plus an institution that sustains it, and
+  not about the mandate alone.**
+
+**Noise series `#181`–`#186` numbered in-file this pass, continuing from `#180`.**
+**`noise_series_*` counters in `globant-kb`: DELIBERATELY UNTOUCHED, eighth consecutive pass.**
 
 
 ## 2026-12-13 — pass 101: the content-portability & subscriber-residence-verification plane — **`healthcare`'s `Trend 148` is FALSIFIED and its `R35-1` is CONFIRMED WITH A MECHANISM, in one census: the most machine-specified duty in 101 passes — a statutory closed vocabulary of 11 means, a cap of two, a combination grammar and a BINARY-ONLY return type — has ZERO open-source implementations, while the un-mandated commodity substrate that answers the same question holds 300× the star mass of the mandate and the standard combined, because the regulated decision is BOUGHT AND NOT BUILT**

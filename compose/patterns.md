@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -15642,3 +15642,161 @@ PATHS = ["LICENSE", "LICENSE.txt", "LICENSE.TXT", "LICENSE.md", "LICENSE.MD",
 🥇 **Guard (3) is the new one and it is the important one: a disagreement between the badge and the
 probe is evidence about the PROBE, not about the repository.** 📌 **A false "no licence" reads as
 "unencumbered" and is the most dangerous possible misread.**
+
+---
+
+## Pass 102 (2026-12-16) — compose patterns for the net-neutrality, zero-rating & IP-interconnection plane
+
+Three recipes, each naming the exact repositories, the licence boundary, and the part that does not
+exist yet. **Every repo named below was verified present via `repo:owner/name` and its licence read
+by bytes, not by the API badge.**
+
+### `P65` — The Art. 4(4) evidence pack: turn a measurement stream into a complaint a European regulator will accept
+
+**The gap this fills.** The measurement is solved; the **pleading** is not. Art. 4(4) of
+**Reg. (EU) 2015/2120** makes a certified measurement into evidence of non-conformity where the
+discrepancy is *"significant, continuous or regularly recurring"* — **a longitudinal, statistical
+test that no open artefact performs.**
+
+**Wiring.**
+
+1. **Probe** — `rtr-nettest/open-rmbt-android` (**Apache-2.0**, 40★, pushed 2026-12-05) on the
+   subscriber's handset, or `m-lab/murakami` (**Apache-2.0**, 56★) as an unattended containerised
+   probe on the line. *Use RTR where the client needs a tool an EU regulator already treats as
+   certified; use M-Lab where the client needs the longitudinal dataset.*
+2. **Server** — `rtr-nettest/rmbt-server` (**Apache-2.0**, 20★) for a self-hosted RMBT endpoint, or
+   `m-lab/ndt-server` (**Apache-2.0**, 139★, pushed 2026-12-12) for ndt7 with Prometheus already
+   wired.
+3. **Browser fallback** — `rtr-nettest/rmbtws` (**Apache-2.0**, 14★) where an app install is not
+   acceptable.
+4. 🔴 **The determination layer — BUILD, does not exist.** The three statutory adjectives are a
+   statistical specification: *significant* (effect size against the contracted speed in the
+   contract, not against a marketing figure), *continuous* (run length), *regularly recurring*
+   (periodicity). **Write it as a declared, versioned test with the thresholds as configuration,
+   because each NRA will argue them.**
+5. 🔴 **The procedural layer — BUILD, does not exist.** The member state's own complaint form and
+   evidence format. **This is where an LLM earns its place on this plane and the only place it does:
+   assembling a narrative over measurements, not detecting anything.**
+
+**Licence boundary.** Steps 1–3 are **Apache-2.0 throughout** ⇒ shippable inside a client product
+with attribution. **Nothing in this recipe is copyleft.** 📌 **That is unusual enough on this plane to
+be the reason to choose the RTR/M-Lab spine over anything else.**
+
+### `P66` — The traffic-share threshold pack: one number, four markets
+
+**The gap this fills.** The EU's draft **DNA Art. 191–193** regime (as amended by the Kobosko
+Parliament draft) turns on whether a provider carries **≥ 2 % of peak EU traffic**; Korea's
+network-usage-fee dispute turns on the same quantity with the sign reversed. **No open artefact
+computes a provider's traffic share.**
+
+**Wiring.**
+
+1. **Path and reachability fabric** — `RIPE-NCC/ripe-atlas-tools` (**GPL-3.0**, 219★) +
+   `RIPE-NCC/ripe-atlas-cousteau` (**GPL-3.0**, 68★) for programmatic measurement scheduling, with
+   `RIPE-NCC/ripe-atlas-software-probe` (**GPL-3.0**, 369★) where the client can host probes.
+2. **Throughput ground truth** — the `m-lab` Apache-2.0 layer from `P65`.
+3. 🔴 **The share denominator — BUILD, and declare its weakness loudly.** "Peak EU traffic" has no
+   open, neutral measurement. **Any share figure is an estimate over a contested denominator, and a
+   studio that does not say so in the first paragraph of the deliverable is selling a liability.**
+4. **Output: one evidence pack, four stories** — EMEA *"we are below the threshold"*; Korea *"here is
+   the cost causation"*; North America *"here is the exhibit"* (no regulator to file with since the
+   **2025-01-02** Sixth Circuit vacatur); LATAM *"here is the first instrument for a 2010 statute"*.
+
+🔴 **Licence boundary, and it is the opposite of `P65`.** The RIPE layer is **GPL-3.0** ⇒ **deploy it
+beside the product, do not link it into one.** Mixing `P65`'s Apache spine with `P66`'s GPL fabric in
+a single distributed binary is the error this pattern exists to prevent.
+
+### `P67` — Porting the Austrian stack to a LATAM regulator
+
+**The gap this fills.** **Chile (Law 20.453, 2010) and Brazil (Marco Civil art. 9, 2014) hold the
+world's two oldest net-neutrality duties and neither regulator has published an instrument.** Subtel
+ruled zero-rating unlawful in **2014** and the practice continues.
+
+**Wiring.** `open-rmbt` + `rmbt-server` + `open-rmbt-android` + `rmbtws` — **four Apache-2.0
+repositories, all maintained within the last five months, nothing EU-specific in them.** Localise the
+contracted-speed comparison to the national contract form; keep the probe methodology unchanged so
+the BEREC lineage remains quotable as precedent.
+
+🔴 **The honest warning that belongs in the proposal.** Chile already has a ruling it does not
+enforce. **An instrument without an enforcement workflow reproduces 2014.** ⇒ **Scope the enforcement
+path — who receives the measurement, under what deadline, with what sanction under art. 24 I — or
+decline the instrument-only version of this engagement.**
+
+### `P68` — The probe-hygiene function, published as CODE rather than as a constant
+
+Per the fleet's standing practice (publish the **function**, not the number), this pass's two
+instrument defects are published as a runnable guard rather than as prose. **It encodes `Trend 372`
+(the hyphen is ignored) and `R102-2` (a bare count estimates the token, not the plane).**
+
+```python
+#!/usr/bin/env python3 -I
+"""probe_hygiene.py - refuse to report a GitHub repo count that cannot be interpreted.
+
+Pass 102 (media). Encodes: Trend 372 (GitHub ignores hyphens, so a multi-word bare
+query is an implicit AND) and R102-2 (a bare-token count estimates the TOKEN, never
+the PLANE). Emits the shape of the measurement; it does NOT make network calls, so
+the caller supplies counts from `gh api -X GET search/repositories`.
+"""
+
+def classify_probe(query: str) -> dict:
+    """Return the interpretation a count for `query` is entitled to."""
+    q = query.strip()
+    quoted = len(q) >= 2 and q[0] == '"' and q[-1] == '"'
+    inner = q[1:-1] if quoted else q
+    # GitHub tokenises on hyphens and whitespace alike.
+    terms = [t for t in inner.replace("-", " ").split() if t]
+    multiword = len(terms) > 1
+    return {
+        "query": q,
+        "quoted": quoted,
+        "effective_terms": terms,
+        # The defect: an unquoted multi-word (or hyphenated) query is an AND, not a phrase.
+        "is_implicit_AND": multiword and not quoted,
+        "estimates": "TOKEN" if not quoted else "PHRASE",
+        # A count is never an estimate of the plane without adjudication.
+        "requires_adjudication_for_plane_claim": True,
+    }
+
+
+def assert_reportable(query: str, total: int, adjudicated_on_plane=None) -> str:
+    """Raise unless `total` can be honestly reported. Returns the permitted sentence."""
+    c = classify_probe(query)
+    if c["is_implicit_AND"]:
+        raise ValueError(
+            f"REFUSED: {query!r} is an implicit AND over {c['effective_terms']}; "
+            f"quote it before reporting {total}. (Trend 372)"
+        )
+    if adjudicated_on_plane is None:
+        return f"{query}: {total} repositories match the {c['estimates'].lower()} (NOT a plane count)."
+    return (
+        f"{query}: {total} match the {c['estimates'].lower()}; "
+        f"{adjudicated_on_plane} of the adjudicated top-N are on-plane."
+    )
+
+
+if __name__ == "__main__":
+    # Controls from pass 102, asserted before the function is trusted.
+    assert classify_probe("zero-rating")["is_implicit_AND"] is True      # the 233 defect
+    assert classify_probe('"zero rating"')["is_implicit_AND"] is False   # the exact 16
+    assert classify_probe("bufferbloat")["is_implicit_AND"] is False     # single token, 406 stands
+    assert classify_probe('"net neutrality"')["estimates"] == "PHRASE"
+    try:
+        assert_reportable("zero-rating", 233)
+        raise AssertionError("gate failed OPEN - it must refuse the hyphenated bare probe")
+    except ValueError:
+        pass
+    print(assert_reportable("bufferbloat", 406, adjudicated_on_plane=2))
+    print(assert_reportable('"zero rating"', 16))
+    print("probe_hygiene: 5 controls exercised, gate refuses as designed.")
+```
+
+🥇 **Note what the `__main__` block does: it asserts that the gate REFUSES before it trusts the
+gate.** Pass 101 found the worst defect in this KB's history — a placeholder regex that could not
+match anything and therefore **failed OPEN**, reporting every file clean. 📌 **A gate that is only
+tested on inputs it should pass is indistinguishable from a gate that is broken. Every guard this
+fleet writes from here must exercise at least one input it is required to REJECT, and
+`probe_hygiene.py` does so on the exact query that produced this pass's 14.6× miss.**
+
+🔴 **`CERO` third-party code executed: 26th consecutive pass, and it is POLICY, not circumstance.**
+`git clone` and reading are permitted; running someone else's code is not. The function above is this
+pass's own and its controls were exercised before publication.

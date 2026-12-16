@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -10200,3 +10200,54 @@ READERS (MaxMind and IP2Location, Apache-2.0 / MIT / ISC), and the copyleft-or-u
 the FREE DATA.** 📌 **So you may freely build the code and must pay for, or carefully license, the
 answer. That inverts this file's standing finding for M&E** (permissive pipeline, copyleft platform):
 **here the permissive layer is the vendor's, and the data is the constraint.**
+
+---
+
+## Pass 102 (2026-12-16) — foundations of the net-neutrality, zero-rating & traffic-management plane: **ten permissive, maintained, on-plane repositories, and the licence-permissive core of the plane belongs to a national regulator and a university**
+
+**`102-P2` asked whether open supply exists where pass 101's `R101-1` precondition is ABSENT — where
+the regulated answer cannot be BOUGHT. It does: 10 permissive + maintained + on-plane, against the
+sealed floor of 5.** The foundations below are the ones a studio can actually build on; the
+copyleft and adjacent layers are in `repos/trending.md`.
+
+### The permissive, maintained core — every row verified by `repo:owner/name` and licence read by bytes
+
+| repo | ★ / forks | licence | last push | what it is |
+|---|---|---|---|---|
+| https://github.com/m-lab/ndt-server | 139 / 49 | Apache-2.0 | 2026-12-12 | ndt5 + ndt7 **measurement server** with Prometheus integration — the reference server for the largest open network-measurement platform on Earth |
+| https://github.com/m-lab/mlab-speedtest | 90 / 75 | Apache-2.0 | 2026-11-26 | the `speed.measurementlab.net` front end — a **deployable consumer-facing test UI** |
+| https://github.com/rtr-nettest/open-rmbt | 79 / 19 | Apache-2.0 | 2026-08-17 | multi-threaded bandwidth test behind **RTR-Netztest, the Austrian regulator's own tool**; the codebase BEREC's reference specification descends from |
+| https://github.com/m-lab/ndt7-client-go | 56 / 30 | Apache-2.0 | 2026-09-22 | reference **ndt7 client in Go** — the embeddable measurement client |
+| https://github.com/m-lab/murakami | 56 / 34 | Apache-2.0 | 2026-03-17 | runs automated measurement tests **in a Docker container** — the unattended-probe packaging |
+| https://github.com/rtr-nettest/open-rmbt-android | 40 / 18 | Apache-2.0 | **2026-12-05** | the **Android app of the Austrian NRA**, developed by Specure on the regulator's original — the most recently maintained artefact on the plane |
+| https://github.com/rtr-nettest/rmbt-server | 20 / 14 | Apache-2.0 | 2026-11-04 | the RMBT **test server** — pairs with `open-rmbt` to give a self-hosted stack |
+| https://github.com/NEU-SNS/wehe-android | 15 / 4 | **Apache-2.0** *(by bytes: `LICENSE.txt` on `master`, 9,710 B, "Copyright 2018 Northeastern University"; the API badges `NOASSERTION`)* | 2026-08-08 | 🥇 **Wehe — the only app on Earth built to detect ISP traffic DIFFERENTIATION** by replaying recorded application traffic and comparing against a control |
+| https://github.com/rtr-nettest/rmbtws | 14 / 11 | Apache-2.0 | 2026-10-01 | the **WebSocket client** for RMBT — browser-side measurement without an app install |
+| https://github.com/NEU-SNS/wehe-ios | 12 / 1 | **Apache-2.0** *(by bytes, same 9,710 B file)* | 2021-01-18 | the iOS half of Wehe; 🔴 **dormant since January 2021 — the Android half is current, the iOS half is not** |
+
+### 🔴 What the ownership column says, and it is the finding
+
+**Of those ten, five belong to the Austrian national regulatory authority, three to Measurement Lab
+and two to Northeastern University. ZERO belong to an ISP, a CDN, a streaming service or a vendor.**
+⇒ This is `102-P3` confirmed and `102-P4` falsified, and it inverts this file's standing M&E pattern
+twice over: **on this plane the permissive layer is the REGULATOR's and the ACADEMY's, and the
+commercial parties — who are the ones with the packets — published nothing at all.**
+
+📌 **The practical consequence for a studio: every permissive foundation here was built to CATCH the
+obligee. If the client IS the obligee (an ISP, or a streamer defending a throttling allegation), the
+best available open code is the code written to prosecute them — which is usable, Apache-2.0, and
+politically loaded. Say so at the outset rather than mid-engagement.**
+
+### The data substrate, which is the part most engagements will actually consume
+
+- **Measurement Lab's open dataset** — the NDT corpus, published openly and queryable, is the
+  longest-running open record of consumer internet performance and is what makes `ndt-server`
+  valuable. 🔴 **This KB has NOT measured its size, row count or query cost this pass; it is named as
+  a substrate, not quantified.** Do not put a figure on it in a proposal without measuring first.
+- **`FangfanLi/weheAnalysisPublicRepo`** (11★, 🔴 **no licence file at six names across two
+  branches**) — the analysis scripts for Wehe data. **The method is published and the code is
+  unlicensed**, which is the standing trap: readable, not incorporable.
+- 🔴 **Regulator-published national data is the LATAM substrate and the only LATAM footprint**:
+  Anatel's and SUBTEL's open datasets, consumed by third-party dashboards
+  (`DaniloSFValim/rankingprovedoresrj`, **CC-BY-4.0**, 1★, a fixed-broadband market panel for Rio de
+  Janeiro state). **The region publishes data and writes no code — see `intel/market.md`.**

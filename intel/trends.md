@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -12404,3 +12404,118 @@ probed paths).
 **`noise_series_*` counters in `globant-kb`: DELIBERATELY UNTOUCHED, seventh consecutive pass.** No
 script in `globant-kb` consumes them, and media numbers its noise series **in-file** (`#175`–`#180`
 this pass, continuing from `#174`). **A counter this pass did not use is not incremented.**
+
+---
+
+## Pass 102 (2026-12-16) — trends on the net-neutrality, zero-rating, traffic-management & IP-interconnection plane
+
+### `Trend 370` — the regulator as upstream maintainer, and the first time this KB has found a mandate that asks for open source by name
+
+**Claim.** Where a mandate gives a **measurement mechanism** legal effect, the open-source supply
+appears on the **regulator's** side of the table, and the arm it creates is neither COMPLIANCE nor
+ADVERSARIAL but **EVIDENCE**.
+
+**Evidence.** BEREC's reference measurement tool specification **BoR (17) 179** states the code
+**should be open source**. The **Austrian NRA** publishes `open-rmbt` (Apache-2.0, 79★),
+`rmbt-server` (20★), `rmbtws` (14★) and `open-rmbt-android` (40★, pushed **2026-12-05**). Art. 4(4)
+of **Reg. (EU) 2015/2120** makes a certified measurement into evidence of non-conformity triggering
+the consumer's contractual remedies. **Six NRAs (ES, FR, LT, LV, MT, NL)** intended to implement the
+BEREC tool per its 2020 implementation report.
+
+🔴 **Boundary, and it is a correction to this pass's own envelope.** Certification is **NOT
+obliged** — BEREC: *"The Regulation does not require Member States or an NRA to establish or certify
+a monitoring mechanism."* ⇒ **The trend holds on a legal EFFECT, not a legal DUTY. An enablement was
+sufficient.** And it holds **only with a sustaining institution**: Italy's AGCOM-side code
+(`fondazionebordoni/misurainternet-*`, GPL-3.0, 1★/0★) was **published and abandoned in 2019** under
+the identical mandate, while Germany's BNetzA **withholds** its certified tool entirely.
+**Same enabling, three outcomes.**
+
+### `Trend 371` — a bare-token count estimates the TOKEN, never the PLANE
+
+**Claim.** Every numeric prediction this fleet has missed across three industries is explained
+without appeal to calibration, by one category error: the forecaster estimates the size of the
+**on-plane population** and then scores it against a count of the **token population**.
+
+**Evidence.** Three sealed point estimates failed HIGH in one pass — `"net neutrality"` 100 → **180**
+(+80 %), `zero-rating` 16 → **233** (+1,356 %), `bufferbloat` 80 → **406** (+408 %) — after
+`healthcare` failed HIGH twice and media `99-P1` failed LOW by 10.8×. **The direction is not the
+variable.** For `zero-rating` the sealed estimate of **16** is the **exact** count of the quoted
+phrase `"zero rating"`; the bare query returned 233 because it was an `AND` of two common words.
+
+📌 **Operational form: a numeric prediction MUST declare whether it estimates the token or the plane,
+and a plane estimate must be scored against an ADJUDICATED top-N, not against `total_count`.**
+
+### `Trend 372` — GitHub ignores the hyphen, so a hyphenated bare probe silently becomes an `AND`
+
+**Claim.** Any hyphenated bare count this fleet has printed is inflated by an unknown factor.
+
+**Evidence**, four-arm control measured 2026-12-16: `zero-rating` **233** · `zero rating` **246** ·
+`"zero-rating"` **20** · `"zero rating"` **16** · `zerorating` **2**. **The hyphenated and unhyphenated
+bare forms agree to within 5 % ⇒ the hyphen does nothing.** 🔴 **Single-token counts
+(`bufferbloat`, `geofeed`, `maxmind`) are unaffected; every multi-word bare probe must be
+re-measured quoted before it is quoted to anyone.**
+
+### `Trend 373` — coinage buys TOKEN PURITY, not PLANE MEMBERSHIP: `R35-2` falsified in both arms at once
+
+**Claim.** `healthcare`'s `R35-2` (*a programme is censable if it coined a word, and is not if it
+took a common noun*) conflates two independent properties, and this pass separates them in one
+controlled pair.
+
+**Evidence.** **`bufferbloat`** — a coinage — is **100 % pure** (all ten top hits genuinely concern
+bufferbloat) and **≈ 1–2 of 10 on-plane** against a predicted ≥ 8: the top ten is a UniFi NMS
+(1,473★), a website's source (72★), three speed testers, two router apps, a DSCP classifier.
+**`neutrality`** — a common noun — returns **835** and is **7 of 10 on-plane** against a predicted
+≤ 1. ⇒ 📌 **The governing variable is the token's DOMINANT CULTURAL REFERENT. "Neutrality" is a
+common noun whose dominant referent IS the plane; "bufferbloat" is a coinage whose dominant referent
+is a pathology ADJACENT to it. The plane is a LEGAL object and a coinage names a TECHNICAL one.**
+
+🔴 **And purity does not transfer between corpora.** Inside this KB `neutrality` is **9/9
+"technological neutrality"** — a different concept — which I sealed as proof the token was dirty. On
+GitHub the same token is **7/10 clean**. **Corpus purity is not index purity.**
+
+### `Trend 374` — on a politically contested duty, star mass dates the political moment and maintenance dates the institution
+
+**Claim.** Ranking a politically contested plane by stars ranks it by a fight that has ended.
+
+**Evidence.** The four highest-starred **permissive** artefacts on this plane are
+`battleforthenet-widget` (723★, BSD-2-Clause, 🔴 **archived** 2019), `fcc_nn_research` (208★, MIT,
+2018), `NN-blackout` (170★, MIT, 2017) and `fcc-net-neutrality-comments` (39★, MIT, 🔴 **archived**
+2020) — **all dead, all from the 2017 US fight.** The most recently maintained artefact is
+`rtr-nettest/open-rmbt-android` at **40★**, belonging to the **Austrian telecoms regulator**.
+
+⇒ **This is the strongest argument this KB has produced for the `sort=updated` census — delivered in
+the same pass in which that census FOUND NOTHING (see `Trend 375`). Both results stand: `Trend 374`
+is about what stars MEAN, `Trend 375` is about what recency FINDS.**
+
+### `Trend 375` — `sort=updated` is a rescue only on a YOUNG plane
+
+**Claim.** The `healthcare` `c45` errand should be run **conditionally on plane age**, not
+unconditionally.
+
+**Evidence.** Run on three on-plane queries, `sort=updated` surfaced: a WordPress support banner
+(0★), two student debate/advocacy boards (0★), a synthetic-control econometrics exercise (0★), a
+Russian **VPN** (`Argus-94/ZeroRating-Guard`, 0★), a telecom-**fraud** auditor
+(`hleliofficiel/ZeroTrace`, 1★) and six intrusion-detection / road-sign projects. **Zero assets.**
+📌 **On a plane whose canonical instruments were written 2010–2018, the only people pushing commits
+to its vocabulary this month are students writing about it.** **The errand is discharged with a
+declared negative.**
+
+### `Trend 376` — "zero-rating" names three different industries, and two of them want opposite deliverables
+
+**Claim.** The string is shared by three disjoint populations and the engagement brief must
+disambiguate before scoping.
+
+**Evidence.** (1) **The regulatory sense** — ~16 repositories, quoted. (2) 🔴 **The telecom-FRAUD
+sense** — abusing a zero-rated bearer to tunnel ordinary traffic free, plus the revenue-assurance
+tooling that hunts it (`hleliofficiel/ZeroTrace`, **Apache-2.0**, self-described *"zero-rating
+vulnerability auditor"*; `Argus-94/ZeroRating-Guard`, a VPN). (3) **The literal sense** — "rating =
+0" in review and recommender systems.
+
+📌 **A client asking for "zero-rating compliance" wants to prove it is not discriminating; a client
+asking for "zero-rating abuse detection" wants to stop users exploiting the exemption it granted.
+Same words, opposite products.** 🔴 **`traffic management` fails the same way across a discipline
+boundary: the single hit for the quoted phrase `"traffic management measure"` is a spot-speed study
+of a ROAD in Nepal. And `agent` carries three referents — LLM agent, agent-based model, SNMP agent —
+all of which collide on this one plane.**
+
+**Noise series `#181`–`#186` numbered in-file this pass, continuing from `#180`.**

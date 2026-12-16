@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -5247,3 +5247,83 @@ where the sweep covered it).
 ⇒ 📌 **The buildable stack is `traefik` or `envoy` (MIT / Apache-2.0) + `maxmind/mmdbwriter` for a
 territory map + `mm-geofeed-verifier` for reconciliation. Every piece of that is permissive. The
 only unlicensed thing on the plane is the one artefact a media company published.**
+
+---
+
+## Pass 102 (2026-12-16) — platforms on the net-neutrality & traffic-management plane: **the deployable system here is a national regulator's measurement stack, and it is the Odoo of this plane**
+
+This file's test is "a real system you can stand up and customise with AI on top". On this plane
+exactly **two** such systems exist, both complete, both permissive, and **both built by public
+institutions**. A third is closed and wrapped by the community; a fourth is published and abandoned.
+
+### 1. 🥇 The RTR / Open-Nettest stack — **a complete, self-hostable, Apache-2.0 regulatory measurement platform**
+
+The Austrian regulator (**RTR**) published its own certified Art. 4(4) measurement tool as open
+source, and the pieces compose into a full product:
+
+| layer | repo | licence | ★ | last push |
+|---|---|---|---|---|
+| test engine | https://github.com/rtr-nettest/open-rmbt | Apache-2.0 | 79 | 2026-08-17 |
+| test server | https://github.com/rtr-nettest/rmbt-server | Apache-2.0 | 20 | 2026-11-04 |
+| mobile client | https://github.com/rtr-nettest/open-rmbt-android | Apache-2.0 | 40 | **2026-12-05** |
+| browser client | https://github.com/rtr-nettest/rmbtws | Apache-2.0 | 14 | 2026-10-01 |
+
+**Why it is the Odoo of this plane:** it is the only stack where **engine + server + mobile + web**
+are all present, all permissive, all maintained inside the last five months, and **already accepted
+by a regulator as evidence**. BEREC's reference tool specification **BoR (17) 179** states the code
+**should be open source**, and Specure's Open Nettest — which grew out of this same codebase — claims
+deployment in **fifteen countries** (🔴 **vendor claim, NOT independently verified**).
+📌 **Customisation surface for a studio: the measurement is solved and the EVIDENCE PRODUCT is not.
+Everything above the probe — the complainant's file, the regulator's procedural form, the
+longitudinal "significant, continuous or regularly recurring" determination — is greenfield.**
+
+### 2. The Measurement Lab stack — **Apache-2.0, and the one with the data behind it**
+
+| layer | repo | licence | ★ |
+|---|---|---|---|
+| server | https://github.com/m-lab/ndt-server | Apache-2.0 | 139 |
+| consumer UI | https://github.com/m-lab/mlab-speedtest | Apache-2.0 | 90 |
+| Go client | https://github.com/m-lab/ndt7-client-go | Apache-2.0 | 56 |
+| containerised probe | https://github.com/m-lab/murakami | Apache-2.0 | 56 |
+
+**Choose M-Lab over RTR when the engagement needs the DATASET and the longitudinal series; choose RTR
+when it needs a tool a European regulator will already accept as certified.** They are not
+competitors — M-Lab is the research substrate, RTR is the regulatory instrument.
+
+### 3. 🔴 Breitbandmessung (Germany) — the closed platform with a community wrapper
+
+The **Bundesnetzagentur** treats Breitbandmessung as its certified Art. 4(4) monitoring mechanism and
+**does not publish the code**. What exists openly is third-party automation around the official
+binary: `fabianbees/breitbandmessung-docker` (**GPL-3.0, 84★, pushed 2026-11-06**) automates the
+official "Messkampagne", plus `NCHagelstein/BreitbandmessungToMQTT` and two forks of
+`shiaky/breitbandmessung` (🔴 **no licence**). 📌 **The wrapper has MORE stars than Austria's actual
+regulator code. Where an institution withholds, the community builds scaffolding around the
+withholding — and that scaffolding is GPL, unlicensed, and legally fragile to ship to a client.**
+
+### 4. 🔴 MisuraInternet (Italy) — published, then abandoned
+
+`fondazionebordoni/misurainternet-speedtest` (**GPL-3.0, 1★**) and `-ui` (**GPL-3.0, 0★**) —
+**Fondazione Ugo Bordoni**, which operates MisuraInternet for **AGCOM**. **Last pushed February and
+March 2019.** ⇒ **Same duty as Austria, same instinct to publish, opposite outcome.** 📌 **This is
+why `R102-1` is stated as "legal effect PLUS an institution that sustains it": the enabling produced
+code in both countries and only one of them is alive seven years later.**
+
+### 5. ISP-side and adjacent platforms
+
+- **`LibreQoE/LibreQoS`** — **GPL-2.0** *(verified by bytes, 18,092 B)*, **732★**, pushed
+  **2026-12-12**. Self-hosted traffic-management and network-operations platform **for ISPs**, using
+  CAKE and `fq_codel`. 🔴 **Adjudication declared: this is the regulated CONDUCT, not an audit of it.
+  GPL-2.0 makes it a deployment, not a component of a proprietary product.**
+- **`RIPE-NCC/ripe-atlas-software-probe`** (GPL-3.0, 369★) + **`ripe-atlas-tools`** (GPL-3.0, 219★) —
+  the measurement fabric for the **interconnection** half of the plane: who reaches whom, by what
+  path, with what latency. **The right instrument for a peering or transit dispute; the wrong one
+  for a consumer speed complaint.**
+- **`tohojo/flent`** (**GPL-3.0 by bytes**, 511★) and **`heistp/irtt`** (GPL-2.0, 240★) — latency
+  under load. 🔴 **Adjacent, not on-plane: they test a path, not a hypothesis of discrimination.**
+
+### What does NOT exist, declared as a blank
+
+🔴 **There is no open platform for: an Art. 4(4) complaint workflow; traffic-management policy
+conformance review against the BEREC Guidelines; zero-rating tariff auditing in any of the four
+jurisdictions that regulate it; or IP-interconnection dispute preparation. Four named gaps, measured,
+with zero repositories between them.**

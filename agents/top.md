@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -9195,3 +9195,57 @@ and not by the repo: see `intel/trends.md` `Trend 364` — the extension's CASE 
 **6 / 6 MIT files converge on `P63`'s `ff77843f5056` @ 859** across raw sizes 1,064 → 1,087 and six
 owners none of which pass 100 measured ⇒ **11 / 11 over two passes.** 🔴 **6 of 30 repos carry no
 licence at 9 paths, including `Netflix/nflx-geofeed` — the most on-plane artefact on the plane.**
+
+---
+
+## Pass 102 (2026-12-16) — the agent layer of the net-neutrality, zero-rating & IP-interconnection plane: **a declared NULL, adjudicated hit by hit, plus the discovery that the token `agent` carries three referents that collide on this one plane**
+
+**`102-P10` predicted zero on-plane AI-agent repositories and it is a HIT.** This section publishes
+the measurement rather than a table of agents, because **there are no on-plane agents to tabulate and
+this KB does not pad.** Every hit below was opened and adjudicated; none is filler and none is a
+header row.
+
+### The agent-layer census — 4 queries, every hit adjudicated
+
+| query (`search/repositories`) | total | top hit | adjudication |
+|---|---|---|---|
+| `"net neutrality" agent` | **1** | `kkoning/NeutralityGame` — 0★, no licence, last push 2017-12-03 | 🔴 **OFF-PLANE as an agent.** It is *"an agent-based model of the telecommunications sector"* — an **economics simulation**, not an AI agent |
+| `"traffic management" agent llm` | **2** | `ebrahim-boop/BananaAI-Emergency-Traffic-Management` (0★); `Venky0426/Autonomus-traffic-control` (0★) | 🔴 **OFF-PLANE.** Both are **ROAD**-traffic controllers for emergency vehicles |
+| `throttling detection agent llm` | **0** | — | declared empty |
+| `net neutrality LLM copilot` | **0** | — | declared empty |
+
+⇒ **0 on-plane AI-agent repositories on Earth. The agentic answer to this duty is ABSENT**, and the
+absence is not for want of a mandate: the duty is law in the EU since 2018, in Chile since 2010, in
+Brazil since 2014 and in India since 2016.
+
+### 📌 `G102-3` — the word `agent` has three referents and this plane collides with all three
+
+| sense | field | collides here via |
+|---|---|---|
+| **LLM agent** | this KB's core vocabulary | the sense we always mean |
+| **agent-based model** | economics / complex systems | `NeutralityGame`, the *only* `"net neutrality" agent` hit |
+| **SNMP / monitoring agent** | network operations | the probe software on every box this plane measures |
+
+🔴 **Every `… agent` probe this fleet runs is contaminated by at least two other disciplines. The
+null result above is trustworthy ONLY because each of the three hits was opened and read.** A count
+alone would have reported "3 agent repositories exist on the net-neutrality plane", which is false in
+all three cases. 📌 **Pair this with `G102-0` (a hyphenated or acronymic probe needs its own negative
+control) and with `R102-2` (a bare-token count estimates the TOKEN, not the PLANE): the three guards
+are the same guard, stated at three different layers — COUNTING IS NOT CENSUSING.**
+
+### Where an agent could actually sit on this plane — stated as a gap, not as a product
+
+The duty is instrumented by **probes and statutes**, not by language models, and the three places an
+agent would add value are all **evidence-assembly**, not detection:
+
+1. **The Art. 4(4) complaint file.** Turning a stream of `rtr-nettest`/`m-lab` measurements into the
+   evidentiary narrative a national regulator will accept — *significant, continuous or regularly
+   recurring* discrepancy against the contracted speed, in the member state's own procedural form.
+   **No open artefact does this.** The measurement is solved; the **pleading** is not.
+2. **Traffic-management policy review.** Reading an ISP's published traffic-management terms against
+   the BEREC Guidelines and flagging the categories that are not "reasonable". **No open artefact.**
+3. **Interconnection-dispute preparation** under the proposed **DNA Arts. 191–193** conciliation
+   procedure. **No open artefact, and the procedure does not exist yet.**
+
+🔴 **Stated as an opportunity and NOT as a finding: none of the three is a repository anyone has
+built, and this KB does not convert an absence into a roadmap item without saying so.**

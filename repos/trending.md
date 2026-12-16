@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,87 @@ updated: 2026-12-13
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+
+## 2026-12-16 — pass 102: **the `sort=updated` errand inherited from `healthcare` `c45` is EXECUTED and its answer is NEGATIVE — recency sorting rescued nothing on a plane whose instruments are fifteen years old, and it surfaced a Russian VPN, a telecom-fraud auditor and six pieces of student coursework instead**
+
+### The inherited errand, run and reported against itself
+
+`healthcare` `c45` left the fleet a standing instruction: **census by `sort=updated`, not only by
+`sort=stars`**, because on its plane the single best asset had **0★** and never appeared by stars.
+**Run here on three on-plane queries, the errand returns nothing of value** — and that is a result
+about the errand, not about this plane.
+
+| query, `sort=updated` | top rows returned |
+|---|---|
+| `"net neutrality"` | `WPPlugins/net-neutrality` (0★, no licence, a WordPress support banner) · `Niko-Or/ITC-Network-Neutrality-Debate-Proyect-Board` (0★) · `PGS534/Synthetic-control-net-neutrality-effects` (0★) · `lejio/INST466-Advocacy-Project` (0★) |
+| `"zero rating"` | 🔴 `Argus-94/ZeroRating-Guard` (0★, no licence) — **described as "Продвинутый Vpn", i.e. an advanced VPN** · `hleliofficiel/ZeroTrace` (1★, Apache-2.0) — *"AI-powered zero-rating vulnerability auditor"* · `KavishkaJaysinghe/telecom-zero-rating-lab` (0★) · `ksj626/Zeroshot-Rating-Regressor` (0★) |
+| `traffic differentiation detection` | six intrusion-detection and road-sign projects (`CIC-IDS-2017`, `Traffic_sign_detection`, …), **0 on-plane** |
+
+📌 **`R102-4`: `sort=updated` is a RESCUE only where a plane is YOUNG. On a plane whose canonical
+instruments were written between 2010 and 2018, recency sorting surfaces coursework, because the only
+people pushing commits to a fifteen-year-old vocabulary this month are students doing assignments
+about it.** ⇒ **The errand is discharged with a declared negative, and the fleet should now run
+`sort=updated` CONDITIONALLY on the plane's age, not unconditionally.** 🔴 **The same pass produced
+the strongest-ever argument FOR the errand (`R102-3`: star mass on this plane dates from a political
+fight that ended in 2019) and the clearest demonstration that it does not WORK here. Both are
+published; neither cancels the other, because they are claims about different failure modes —
+`R102-3` is about what stars MEAN, `R102-4` is about what recency FINDS.**
+
+### 🔴 `zero-rating` has a THIRD referent, and it is a fraud term
+
+The regulatory sense of zero-rating (exempting a service from a data cap) is only one of three
+populations sharing the string:
+
+1. **The regulatory sense** — EU/Chile/India tariff rules. ~16 repositories, quoted.
+2. 🔴 **The TELECOM-FRAUD sense** — abusing a zero-rated bearer to tunnel ordinary traffic for free,
+   and the revenue-assurance tooling that hunts it. `hleliofficiel/ZeroTrace` (**Apache-2.0**) bills
+   itself as a *"zero-rating vulnerability auditor"*; `Argus-94/ZeroRating-Guard` is a **VPN**.
+3. **The literal sense** — "rating = 0" in recommender, review and scoring systems.
+
+📌 **A client asking for "zero-rating compliance tooling" and a client asking for "zero-rating
+abuse detection" want OPPOSITE things from the same words: one wants to prove it is not
+discriminating, the other wants to stop users exploiting the exemption it granted. Establish which
+before quoting.**
+
+### The infrastructure census, by institution rather than by stars
+
+| repo | ★ / forks | licence | last push | who maintains it |
+|---|---|---|---|---|
+| https://github.com/LibreQoE/LibreQoS | 732 / 90 | GPL-2.0 *(verified by bytes, 18,092 B)* | 2026-12-12 | ISP-side community/company |
+| https://github.com/tohojo/flent | 511 / 84 | **GPL-3.0 by bytes** (API: `NOASSERTION`) | 2026-10-20 | bufferbloat research community |
+| https://github.com/RIPE-NCC/ripe-atlas-software-probe | 369 / 74 | GPL-3.0 | 2026-08-12 | **RIPE NCC** (regional internet registry) |
+| https://github.com/heistp/irtt | 240 / 29 | GPL-2.0 | 2026-08-01 | independent (isochronous round-trip tester) |
+| https://github.com/RIPE-NCC/ripe-atlas-tools | 219 / 55 | GPL-3.0 | 2026-10-22 | **RIPE NCC** |
+| https://github.com/m-lab/ndt-server | 139 / 49 | Apache-2.0 | 2026-12-12 | **Measurement Lab** consortium |
+| https://github.com/m-lab/mlab-speedtest | 90 / 75 | Apache-2.0 | 2026-11-26 | **Measurement Lab** |
+| https://github.com/fabianbees/breitbandmessung-docker | 84 / 16 | GPL-3.0 | 2026-11-06 | 🔴 **third party wrapping a CLOSED regulator tool** |
+| https://github.com/rtr-nettest/open-rmbt | 79 / 19 | Apache-2.0 | 2026-08-17 | **RTR — Austrian NRA** |
+| https://github.com/RIPE-NCC/ripe-atlas-cousteau | 68 / 28 | GPL-3.0 | 2026-10-22 | **RIPE NCC** |
+| https://github.com/jeverley/dscpclassify | 64 / 10 | GPL-2.0 | 2026-04-08 | independent (nftables DSCP marking) |
+| https://github.com/m-lab/ndt7-client-go | 56 / 30 | Apache-2.0 | 2026-09-22 | **Measurement Lab** |
+| https://github.com/m-lab/murakami | 56 / 34 | Apache-2.0 | 2026-03-17 | **Measurement Lab** |
+| https://github.com/rtr-nettest/open-rmbt-android | 40 / 18 | Apache-2.0 | **2026-12-05** | **RTR — Austrian NRA** / Specure |
+| https://github.com/rtr-nettest/rmbt-server | 20 / 14 | Apache-2.0 | 2026-11-04 | **RTR — Austrian NRA** |
+| https://github.com/NEU-SNS/wehe-android | 15 / 4 | **Apache-2.0 by bytes** (API: `NOASSERTION`) | 2026-08-08 | **Northeastern University** |
+| https://github.com/rtr-nettest/rmbtws | 14 / 11 | Apache-2.0 | 2026-10-01 | **RTR — Austrian NRA** |
+| https://github.com/NEU-SNS/wehe-ios | 12 / 1 | **Apache-2.0 by bytes** (API: `NOASSERTION`) | 2021-01-18 | **Northeastern University** |
+| https://github.com/FangfanLi/weheAnalysisPublicRepo | 11 / 2 | 🔴 none | 2019-07-27 | **Northeastern University** (analysis scripts) |
+| https://github.com/fondazionebordoni/misurainternet-speedtest | 1 / 1 | GPL-3.0 | 🔴 2019-02-26 | **Fondazione Ugo Bordoni** (for **AGCOM**, Italy) |
+| https://github.com/fondazionebordoni/misurainternet-ui | 0 / 0 | GPL-3.0 | 🔴 2019-03-20 | **Fondazione Ugo Bordoni** (for **AGCOM**, Italy) |
+
+**All 21 rows re-verified present via `repo:owner/name` after writing. 🔴 Adjudication declared:
+`flent`, `irtt` and `dscpclassify` are listed as ADJACENT, not strictly on-plane under the sealed
+inclusion criterion (they measure latency-under-load and mark DSCP; they do not test a
+differential-treatment hypothesis). They are here because a studio will need them, not because they
+satisfy the boundary — and the same boundary is what excluded eight of `bufferbloat`'s top ten.**
+
+🔴 **Germany is the instructive negative.** The Bundesnetzagentur treats **Breitbandmessung** as its
+certified Art. 4(4) mechanism — and **ships it closed**. The open artefacts around it are
+**third-party automation wrappers** (`fabianbees/breitbandmessung-docker`, GPL-3.0, 84★ — more stars
+than Austria's actual regulator code). 📌 **Three EMEA postures to one duty: Austria publishes and
+maintains, Italy publishes and abandons, Germany withholds and the community wraps. The mandate was
+identical in all three.**
 
 
 ## 2026-12-13 — pass 101: **the commodity substrate is the whole plane — and four instrument results, of which two correct numbers this KB and the fleet are publishing RIGHT NOW: the fork share is NOT a constant (30 % here vs the 71.5 % published yesterday), and the licence probe is case-sensitive on the EXTENSION, which produced a false "no licence" on a 564★ repo the API badges MIT**

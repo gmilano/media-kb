@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -3370,6 +3370,42 @@ at 9 probed paths: cite it as evidence of industry practice, never copy it.**
 ⚠️ **Enforcement reality, labelled as weakly sourced (`G101-1`):** consequences for VPN-based
 circumvention are reported as **account-level, not legal**, and no prosecution is reported. **So the
 US conversation is a rights-holder conversation, not a regulator conversation.**
+
+#### Pass 102 (2026-12-16) — the net-neutrality, zero-rating & IP-interconnection plane in North America
+
+🔴 **The only region on Earth where this duty was created, repealed, re-created and then JUDICIALLY
+VACATED. The federal duty is NULL and the enforceable layer is a state patchwork.**
+
+- **The vacatur, dated.** On **2025-01-02** the **Sixth Circuit** set aside the FCC's 2024
+  *Safeguarding and Securing the Open Internet* Order, holding that broadband internet access service
+  is an **"information service"** and mobile BIAS a **"private mobile service"** — leaving the FCC
+  without authority to impose the rules. The court **declined** to reach the major-questions
+  doctrine. 📌 **The decision turns on `Loper Bright`'s elimination of Chevron deference: the court
+  held it wrote on a blank slate as to older Chevron-based precedent.** ⇒ **For a client, this is not
+  a telecom story but an administrative-law story, and it generalises to every FCC and FTC media rule
+  built on agency interpretation.**
+- **What survives.** **California SB 822** (the California Internet Consumer Protection and Net
+  Neutrality Act of 2018) still prohibits blocking, throttling and paid prioritisation; the Ninth
+  Circuit held in 2022 that the FCC's lighter-touch classification gave it no power to pre-empt it.
+  🔴 **Commentary notes state enforcement reaches only conduct affecting those states and falters on
+  interstate questions — so the patchwork is real but its edges are untested.**
+- **Where the open code is, and is not.** North America holds the plane's **research substrate** —
+  **Measurement Lab** (`m-lab/ndt-server`, Apache-2.0, 139★; `murakami`, Apache-2.0, 56★) and
+  **Northeastern University's Wehe** (`NEU-SNS/wehe-android`, **Apache-2.0 by bytes**, 15★) — and
+  the plane's **entire advocacy tier**, all of it dead: `battleforthenet-widget` (723★, BSD-2-Clause,
+  🔴 **archived**), `fcc_nn_research` (208★, MIT, last push 2018), `NN-blackout` (170★, MIT, 2017),
+  `fcc-net-neutrality-comments` (39★, MIT, 🔴 **archived**).
+  📌 **The US produced the star mass and the method; it no longer produces the maintenance.**
+- 🔴 **Canada: ABSENT from this plane's code and from this pass's legal census. Declared as a gap,
+  not as absence of duty** — Canada has a long-standing CRTC internet-traffic-management framework
+  that this pass did not reach.
+
+**Opportunity, stated against the vacatur and not against a mandate:** the US buyer's exposure here
+is **contractual and reputational, not regulatory** — a streamer or ISP arguing about throttling in
+2026 is arguing in court or in public, not before the FCC. ⇒ **Sell EVIDENCE, not compliance:
+longitudinal differential-treatment measurement built on `wehe-android` + `ndt-server`, packaged as
+an exhibit rather than as a filing. The Apache-2.0 licence on both makes that commercially clean,
+and it is the one deliverable on this plane that a null federal duty makes MORE valuable, not less.**
 
 ### EMEA
 
@@ -7207,6 +7243,58 @@ own a dated, public, machine-checkable statement of your territory map.**
 adoption across MENA media & telecom** (**UAE 75 %**, **Lebanon 35 %**) and **Arab media AI spend
 reaching ~$520M in 2026**. 🔴 **Still no MEA instrument and no MEA code on this plane.**
 
+#### Pass 102 (2026-12-16) — the net-neutrality, zero-rating & IP-interconnection plane in EMEA
+
+🥇 **The region that wrote "open source" into a regulatory tool specification — and the only region
+where this plane's open code is alive. But my sealed claim that it OBLIGES certification is WRONG,
+and the correction strengthens the finding.**
+
+- 🔴 **Correction to `102-P6`, published against my own envelope.** I sealed that EMEA *"obliges the
+  regulator to certify a measurement mechanism."* **BEREC's Guidelines say the opposite in terms:**
+  *"The Regulation does not require Member States or an NRA to establish or certify a monitoring
+  mechanism. The Regulation does not define how the certification must be done."* Certification is
+  **optional and encouraged** — BEREC para. **161** says a mechanism an NRA *provides* **should be
+  considered** certified. ⇒ 📌 **What produced the code was a LEGAL EFFECT, not a LEGAL DUTY:
+  Art. 4(4) of Reg. (EU) 2015/2120 makes a certified measurement into evidence of non-conformity
+  that triggers the consumer's contractual remedies. An ENABLEMENT was sufficient. That is a stronger
+  claim than the one I sealed and I only hold it because the leg failed.**
+- **The specification that asked for open source.** BEREC's reference measurement tool specification
+  **BoR (17) 179** (2017) states the web-page code **should be open source like the rest of the
+  tool**; the **2017 Regulatory Assessment Methodology BoR (17) 178** and its **2022 update
+  BoR (22) 72** standardise the speed-measurement methodology. BEREC's 2020 implementation report
+  records **six NRAs (ES, FR, LT, LV, MT, NL)** intending to implement the BEREC tool, and Denmark's
+  own tool awaiting assessment for Art. 4(4) use.
+- **Three postures to one identical mandate — the sharpest regional sub-finding of the pass.**
+  **Austria publishes and maintains** (`rtr-nettest/*`, four repos, all **Apache-2.0**, newest push
+  **2026-12-05**). **Italy publishes and abandons** (`fondazionebordoni/misurainternet-*`, GPL-3.0,
+  **1★ and 0★**, last pushed **2019**). **Germany withholds and the community wraps**
+  (Breitbandmessung closed; `fabianbees/breitbandmessung-docker`, GPL-3.0, **84★** — more stars than
+  Austria's regulator code). 📌 **Same duty, same enabling, three outcomes ⇒ the mandate is not the
+  variable; the sustaining institution is.**
+- **Zero-rating is dead here and that is settled.** EU law and CJEU case law ended the practice —
+  which makes EMEA the one region where a streamer's bundled-data deal is not a commercial question
+  but an illegal one. 🔴 **My sealed claim that EMEA is the ONLY region where a court or regulator
+  killed zero-rating is ALSO WRONG: Chile's Subtel ruled zero-rated social apps unlawful in 2014.**
+- 🔴 **LIVE AND MOVING — the Digital Networks Act, and a MEDIA body is on the front line.** The
+  Commission's draft **Arts. 191–193** create an "ecosystem cooperation" mechanism and a **voluntary
+  conciliation procedure for IP-interconnection disputes**. On **2026-06-09**, **37 organisations
+  including BEUC, EDRi and the Motion Picture Association** asked the co-legislators to **delete
+  Arts. 191–193** and keep the Open Internet Regulation standalone. Rapporteur **Kobosko's**
+  Parliament draft goes further: a **"significant traffic provider"** category for firms carrying
+  **≥ 2 % of peak EU traffic**, obliged to negotiate with network operators, with a **BINDING** NRA
+  decision if talks fail. The Internet Society published a "Parliament must correct course" appeal in
+  **November 2026**. ⚠️ **Sources here are advocacy groups and telecom-policy commentators; BEREC's
+  own repeated assessments find the IP-interconnection market competitive with no market failure, and
+  some legal commentary disputes the "hidden fair share" reading entirely. Treat the framing as
+  partisan and check the legislative tracker before quoting a status.**
+
+**Opportunity:** 🥇 **This is the engagement to take.** The **≥ 2 % of peak EU traffic** threshold is
+a *measurement* obligation hiding inside a *commercial* dispute — and no open artefact computes it.
+**Build the traffic-share evidence pack on `RIPE-NCC/ripe-atlas-tools` (GPL-3.0) plus the RTR
+Apache-2.0 stack, for a streamer that needs to prove it is BELOW the threshold** — and note the
+licence split matters: the RTR layer is Apache-2.0 and shippable, the RIPE layer is GPL-3.0 and is a
+deployment, not a component.
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -10959,6 +11047,49 @@ is the **adversarial and routing-rule layer**: `Loyalsoldier/v2ray-rules-dat` (*
 example on the plane, and it is Chinese-authored**). ⇒ 📌 **The region with no duty wrote the most
 code about country-level IP decisions, and almost all of it is copyleft and built for the opposite
 purpose.**
+
+#### Pass 102 (2026-12-16) — the net-neutrality, zero-rating & IP-interconnection plane in APAC
+
+🥇 **The only region holding BOTH extremes of this plane at once: the world's strictest ban on
+differential pricing, and the world's most serious push in the exact opposite direction.**
+**`102-P6`'s APAC leg is a HIT.**
+
+- **India — the strictest prohibition on Earth, dated.** TRAI's **Prohibition of Discriminatory
+  Tariffs for Data Services Regulations**, issued **2016-02-08**: *"No service provider shall offer
+  or charge discriminatory tariffs for data services on the basis of content."* It ended **Free
+  Basics** and **Wikipedia Zero** alike — commentators note the ban *"falls equally on Wikipedia Zero
+  and other lesser-known offerings"*, i.e. it is **content-neutral in both directions**, catching the
+  philanthropic case as well as the commercial one. **Anti-evasion clause** reaches any arrangement
+  *"which has the effect of discriminatory tariffs"*. **Penalties: Rs 50,000 per day up to
+  Rs 50 lakh.** Exemption for emergency services, with notice to TRAI within **7 working days**.
+  🔴 **This pass did NOT establish whether the 2016 regulation has since been amended; its current
+  text must be checked before any client commitment.**
+- **Korea — the opposite vector, and the one that touches streaming directly.** A **2021** district
+  court held **Netflix owes SK Broadband** for network usage, without specifying method or form;
+  SKB later ended the litigation, with Netflix describing a deal letting Korean broadband providers
+  **bundle Netflix products while sharing revenue** toward network cost. ⚠️ **Status of a
+  sending-party-pays STATUTE is genuinely unresolved in this pass and the sources conflict:** one
+  2026 journal article says the Assembly promulgated a *"Netflix Law"* reaching providers with
+  **≥ 1 million users or ≥ 1 % of total traffic**; another describes **seven bills** under a
+  *"Network Free Ride Prevention Act"* as still **pending**; and the same journal notes **the term
+  "network usage fee" does not appear in statute at all**. 🔴 **Published as a contradiction, NOT
+  averaged, and NOT quotable to a client without primary-source confirmation.**
+- 🔴 **No APAC open code on this plane.** The regional measurement and compliance tiers are **empty**
+  of APAC-authored, permissive, maintained repositories. **Declared as a measured gap.** Japan,
+  Australia, Singapore and the ASEAN states were **not reached** on the legal side either — this
+  pass's APAC legal census is **India + Korea only**, and that is a two-country sample, not a region.
+- **AI-regulation context for the same buyers** (adjacent, from this pass's regional sweep): Korea's
+  **AI Basic Act in force 2026-01-22** with an MSIT grace period of at least a year (penalties
+  unlikely before ~January 2027); India's **IT Act rules effective 2026-02-20** placing obligations on
+  intermediaries hosting AI-generated content, with a dedicated AI bill signalled in July 2026;
+  Vietnam's law effective **2026-03-01**. **AI-content labelling is now the region's common feature.**
+
+**Opportunity, and it is the inverse of everywhere else:** in Korea the client is the **payer**, not
+the regulator's target. ⇒ **The deliverable is traffic-share and cost-causation accounting — proving
+how much traffic a service actually sends and what it costs to carry — which is the same measurement
+product as EMEA's `≥ 2 %` threshold, sold to the opposite side of the table.** 📌 **One engineering
+artefact, two commercial stories, two continents: build it once on the Apache-2.0 RTR/M-Lab layer and
+sell the EMEA threshold defence and the Korean fee negotiation from the same codebase.**
 
 ### LATAM
 
@@ -14833,6 +14964,56 @@ Republic) published guidelines in **January 2026**, and **ADEPA** (Argentina) an
 
 **Code.** 🔴 **Zero LATAM-authored on-plane repositories.** ⇒ **A Brazilian engagement builds its own
 territory-evidence layer; that goes in the estimate, not in the assumptions.**
+
+#### Pass 102 (2026-12-16) — the net-neutrality, zero-rating & IP-interconnection plane in LATAM
+
+🥇🥇 **LATAM LEGISLATED THIS DUTY BEFORE ANYONE ELSE ON EARTH AND WROTE NONE OF THE CODE. First in
+law by eight years, last in instrumentation. `102-P6`'s LATAM leg is a HIT in both halves.**
+
+- **Chile holds the world's first net-neutrality law, and its own regulator says so.** **Law
+  20.453**, promulgated **2010-08-18** and published **2010-08-26**, amended the General
+  Telecommunications Law by adding **articles 24 H, 24 I and 24 J** (user rights and ISP
+  obligations). **Subtel's own press release calls Chile "the first country in the world to guarantee
+  the net neutrality principle"**, and gave itself **90 days** to issue the regulations. Under
+  **art. 24 I** the Ministry of Transport and Telecommunications, through **Subtel**, may sanction
+  infringements. ⚠️ **Dates differ across sources because they refer to different stages** —
+  congressional approval **2010-06-13**, promulgation **08-18**, publication **08-26**. **That is a
+  reporting difference, not a conflict; cite the stage you mean.**
+- 🔴 **And the enforcement record is the cautionary half.** **Subtel ruled in 2014 that zero-rated
+  social-media apps violate net neutrality** — yet an academic review in the *Revista Chilena de
+  Derecho y Tecnología* records that **zero-rating is still practised by mobile operators as part of
+  their subscription offers**, and the consumer group **Cívico accused Subtel of failing to supervise
+  effective implementation** (which Subtel disputes). 📌 **Fifteen years of statute, a ruling against
+  the practice, and the practice continues. For a client this is the plane's clearest lesson: a
+  first-mover statute without a measurement instrument does not change conduct — which is exactly the
+  gap Austria closed with Apache-2.0 code and Chile did not.**
+- **Brazil — Marco Civil da Internet (2014), art. 9**, the second statutory duty in the world, now
+  moving again: sources report **decrees 12.975/2026 and 12.976/2026** updating the Marco Civil with
+  AI-governance and digital-protection provisions — described as the **first explicit AI updates to
+  the law since 2014** — with the **ANPD** consulting on penalty parameters to **2026-11-30**, and
+  **art. 19** held *partially and progressively unconstitutional* on a thesis refined in June 2026.
+  The general AI bill **PL 2338/2023** passed the Senate in December 2024 and its Chamber vote is
+  reported to slip past the October 2026 elections. 🔴 **These are secondary digests; decree numbers
+  and dates must be checked against the Diário Oficial before contract use.**
+- 🔴 **The region's ENTIRE open footprint on this plane is third-party analysis of
+  regulator-published DATA — zero regulator-authored code.** `DaniloSFValim/rankingprovedoresrj`
+  (**CC-BY-4.0**, 1★, a fixed-broadband market panel for Rio de Janeiro state built on Anatel open
+  data); `Crvillegas/subtel_uso_internet_2024` (**no licence**, 0★, a dashboard on Subtel's published
+  internet-use data); `dcna-dev/simet-collect` (**no licence**, 0★, a Selenium scraper that pulls
+  results out of **NIC.br's SIMET**). **NIC.br operates SIMET, a real national measurement platform —
+  and its only GitHub trace is somebody scraping it from the outside.**
+  📌 **The attribution route here is the DATA SOURCE, not the author: these repositories are placed in
+  LATAM because they consume Anatel, Subtel and NIC.br data, which names a jurisdiction. A README's
+  language would not.**
+
+**Opportunity, and it is the most defensible one on the plane:** **Chile and Brazil have the oldest
+duties in the world and no instrument to enforce them.** ⇒ **Port the Austrian stack. `open-rmbt` +
+`rmbt-server` + `open-rmbt-android` are Apache-2.0, currently maintained, and were accepted as
+evidence by a European regulator — nothing in them is EU-specific.** 📌 **The sale is not "build a
+speed test"; it is "give a fifteen-year-old statute its first evidentiary instrument", and the
+precedent that a national regulator already relies on this exact codebase is the strongest reference
+a LATAM telecom-regulator engagement can carry.** 🔴 **Pair it with the honest warning: Chile already
+has a ruling it does not enforce, so an instrument without an enforcement workflow repeats 2014.**
 
 ## Globant positioning
 
@@ -21668,3 +21849,70 @@ executed, twelfth consecutive pass — the cheapest item on Earth here is `geofe
 a floor over retrieved rows, not the full 5,753 · **`G101-11`** 🔴 **`gh api repos/{slug}` refused in
 this environment** · **`G101-12`** 🔴 **commodity-vendor PRICING not obtained — and it, not any
 analyst range, is the number that belongs in an estimate on this plane.**
+
+---
+
+## Opportunities by region — pass 102 (2026-12-16): the net-neutrality, zero-rating, traffic-management & IP-interconnection plane
+
+**Read the four regional blocks above for the detail. This cross-cutting block states what no single
+region shows.**
+
+### 🥇 The regional finding is a RELAY, and it is the fourth distinct shape of regional emptiness this KB has measured
+
+Pass 92 found mutually-useless artefacts; pass 100 found near-identical ones; pass 101 found all four
+regions wanting the same byte under opposite retention duties. **This plane shows a fourth shape: the
+three things an engagement needs are not merely split across regions — they are split across
+regions IN TIME ORDER, and each region holds the stage the next one skipped.**
+
+| region | what it holds | what it lacks |
+|---|---|---|
+| **LATAM** | 🥇 **the world's FIRST duty** (Chile 2010, Brazil 2014) | **any instrument** — 0 regulator-authored repos; an unenforced 2014 ruling against zero-rating |
+| **EMEA** | 🥇 **the INSTRUMENT** — Apache-2.0 regulator code, a BEREC spec that asks for open source | a settled commercial question; Arts. 191–193 reopen it |
+| **North America** | 🥇 **the METHOD and the DATA** (M-Lab, Wehe, the FCC comment corpus) | **the duty itself** — federally vacated 2025-01-02 |
+| **APAC** | 🥇 **the MONEY QUESTION** (India's ban; Korea's reverse-charge fight) | **any code at all**, and a legal census of only two countries |
+
+📌 **So the sequence is: LATAM legislated, EMEA instrumented, North America measured, APAC monetised —
+and no region did two of the four.** ⇒ **A net-neutrality engagement is NECESSARILY multi-regional,
+and that is precisely why a global studio can quote it and a local vendor cannot. This is the seventh
+confirmation of the fleet's regional law, in its sharpest form yet: a region is not thin, it is thin
+IN A STAGE.**
+
+### 🔴 The single most sellable artefact on this plane is the same artefact in all four regions
+
+**One measurement product, four commercial stories:**
+
+1. **EMEA** — prove a streamer carries **< 2 % of peak EU traffic** and stays outside the DNA's
+   "significant traffic provider" category.
+2. **APAC (Korea)** — compute the traffic share and cost causation a **network-usage-fee**
+   negotiation turns on. *Same number, opposite side of the table.*
+3. **North America** — package longitudinal differential-treatment measurement as **litigation
+   evidence**, since there is no regulator left to file with.
+4. **LATAM** — give Chile's and Brazil's fifteen-year-old statutes their **first evidentiary
+   instrument**, by porting a stack a European regulator already relies on.
+
+**Build once on `rtr-nettest/*` + `m-lab/*` (all Apache-2.0, all maintained). 📌 The licence boundary
+is the whole commercial design: the Apache-2.0 regulator/academy layer is shippable inside a client
+product; `RIPE-NCC/*` (GPL-3.0), `LibreQoS` (GPL-2.0) and `flent` (GPL-3.0 by bytes) are deployments
+beside it, not components within it.**
+
+### 🔴 Evidence monoculture, FOURTH consecutive industry — and this time it is worse
+
+Only **EMEA** and **North America** rest on instruments from the duty's own institutions (BEREC's
+published specification and methodology; the FCC's own docket corpus). **APAC's two legs rest on a
+contradiction between two 2026 journal articles that this pass publishes UNRESOLVED. LATAM's legal
+dates come from Subtel's own press release and Spanish/English Wikipedia, and its Brazilian decree
+numbers from secondary digests.** ⇒ **Two regions are evidenced from primary regulatory sources and
+two from commentary, for the fourth industry running.**
+
+### Named blanks, declared rather than left silent
+
+- 🔴 **Canada: absent.** A CRTC internet-traffic-management framework exists and **was not reached**.
+- 🔴 **APAC beyond India and Korea: not consulted** — Japan, Australia, Singapore, ASEAN.
+- 🔴 **Africa and the Middle East: not reached at all on this plane** — the "MEA" half of EMEA is,
+  once again, an unexamined blank, and this is the second consecutive pass to record that.
+- 🔴 **Mexico, Argentina, Colombia: no net-neutrality census run** — LATAM here means Chile and
+  Brazil.
+- 🔴 **No ISP, CDN, transit provider or streaming service anywhere on Earth published on-plane open
+  code.** The parties that hold the packets published **nothing**, in any region — which is the
+  cleanest statement of `102-P4`'s failure and the reason the only available open tooling is the
+  tooling built to catch them.

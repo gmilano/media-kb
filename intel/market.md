@@ -3869,6 +3869,45 @@ the hardware; the open plane emits **no broadcast caption encoding whatsoever** 
 `steno EBU-TT`, `stenography TTML`, `steno SRT caption output` — **all 0**). 📌 **For a North American
 engagement the deliverable is the encoder-facing adapter plus `P112-2`'s caption-quality grader: the
 two artefacts the FCC's own quality standard is judged on and that no open repository provides.**
+
+#### Pass 113 (2026-12-16) — the social-media publishing & scheduling layer in North America: **the region owns the reference implementation and NONE of the platform access**
+
+**Code attributable to the region: one artefact, and it is the component rather than the product.**
+`langchain-ai/social-media-agent` (**MIT, 1,066 B → 1,020 B normalised, 3,095★, 557 forks, pushed
+2026-12-15**) — sourcing, curation and scheduling with a **human-in-the-loop approval gate**, published by
+LangChain, a US company. 📌 **It is the plane's cleanest regulated-client component and it is permissive.**
+
+🔴 **And the region owns something more consequential than code: every platform the plane publishes TO.**
+X, Meta (Facebook/Instagram/Threads), LinkedIn, YouTube and Reddit are all North American, and the access
+terms set here are the plane's global cost floor. From this pass's sweep: **X moved new developers to
+metered pay-per-use during 2026** (sources disagree at **$0.01–$0.015 per post**, agreeing on **$0.20 for
+a post containing a URL**); **Meta** charges no usage fee but gates publishing behind **App Review +
+Business Verification**, with Instagram publishing limited to professional accounts at **100 API posts per
+account per rolling 24 h**; **LinkedIn**'s Community Management development tier is capped at **500 calls
+per app / 100 per member per day**, broader access requiring **Marketing Developer Platform partnership**,
+reported at **3–6 months** to approve; **TikTok** requires a developer audit; **YouTube** meters uploads by
+daily quota. ⚠️ **All of these figures come from vendor blogs and API trackers that disagree with one
+another, NOT from primary platform pricing pages — contrast before contracting.** 🔴 **LinkedIn's
+reported ~$699/month is deliberately not carried forward: LinkedIn publishes no official price and the
+figure appears only in secondary sources.**
+
+⇒ 📌 **`R113-6`, stated regionally: North America exports the BOUNDARY. A studio in any region builds
+against metering written in Menlo Park and Sunnyvale, cannot negotiate it, and must price it as a
+client-borne pass-through.** 🔴 **This is the asymmetry that matters for Globant: the region with one
+MIT repository on this plane nevertheless sets the unit economics of every engagement on it, everywhere.**
+
+**Regulation bearing on the plane, as obligations on the PUBLISHER.** US regulation of AI in media
+remains sector-specific and contract-led — the WGA, SAG-AFTRA and DGA four-year agreements carry the
+operative AI terms, with federal and state action concentrated on unauthorised voice cloning. **For a
+scheduled-publishing deliverable the live obligations are disclosure and endorsement rules on the content
+being posted, not the posting software.** 🔴 **Canada: ABSENT from the code census again, and declared as
+a gap rather than passed over.**
+
+🔴 **Gap query class, declared per `113-P9`:** the region was probed on product, rule, party-API and
+native-script rungs (**12/14**, **8/8**, **9/11** zero respectively on the KB-virginity scan, then
+censused by `sort=stars` **and** `sort=updated`). **The result is a measured one artefact, not an
+unsearched region.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8201,6 +8240,46 @@ locally hosted, locally operated caption chain is exactly what a quarter of Euro
 they now want to own, and the plane's engine is GPL-2.0 — which for an in-house deployment is a
 feature, not a blocker.** The sellable work is deployment, operator training, and **re-implementing
 `LS.DIT`'s respeaking architecture under a real licence**, which cannot be forked and must be rebuilt.
+
+#### Pass 113 (2026-12-16) — the social-media publishing & scheduling layer in EMEA: **one repo attributable by a STATED MARKET, and it is a Postiz downstream**
+
+**Code attributable to the region: one artefact, and the attribution path is its stated market.**
+`Postra-app/Postra-app` (**AGPL-3.0, 2★, pushed 2026-12-16**) — *"social media scheduling for agencies and
+small teams **in the UK**. Built on Postiz (AGPL-3.0)."* 📌 **Attribution is by a STATED SERVED MARKET
+declared in the repository itself, which under this KB's standing rule is admissible where a language or a
+ccTLD is not.** 🔴 **Explicitly NOT attributed on that rule: `trypostit/trypost` (1,693★, AGPL-3.0) whose
+only regional signal is an `.it` homepage. A ccTLD is a purchase, not a declaration — it is recorded here
+as an unresolved candidate rather than counted as EMEA.**
+
+🔴 **The region's substantive contribution on this plane is REGULATORY, and 2026 moved it.** **EU AI Act
+Article 50 transparency obligations apply from 2 August 2026** and reach deepfakes and generative
+systems — i.e. **the content a scheduler publishes, not the scheduler** — which for this plane is the
+whole point: the obligation attaches to the post, and the queue is where a post can actually be labelled,
+logged and held. The **AI Act Omnibus simplification** passed the European Parliament **569–45**, and
+the sweep's EMEA sources describe pressure for technology-neutral horizontal rules rather than extending
+sector-specific AVMSD provisions. ⚠️ **Parts of the sweep describe proposals at varying stages of
+adoption; contrast against the Official Journal before putting any date in a contract.**
+
+**Adoption and the sovereignty turn, which is a commercial opening rather than a theme.** The DPP's
+*European Media Trends 2026* names AI the dominant driver of strategic change and finds **a quarter of
+European media companies have changed strategy to build more in-house or take greater integration
+responsibility**; Eurostat places information-and-communication ahead of other sectors on adoption while
+the European Media Industry Outlook finds uptake uneven; an **imec-SMIT** study (May 2026) argues adoption
+does not confer control, and that value accrues to whoever holds infrastructure, data, models, interfaces
+and rights. A broadcaster-facing analysis warns that cloud media-asset tooling commonly depends on
+third-party AI engines running on servers **outside Europe**. **DoubleVerify reports 97 % of marketers
+plan to use AI across media planning, buying and optimisation in 2026, with adoption far behind
+intention.** ⇒ 📌 **A self-hosted, EU-resident publishing queue on an MIT base is a direct answer to a
+stated European procurement preference, and it is one of the few places on this plane where the AGPL
+incumbency is a selling point AGAINST the incumbent rather than a constraint.**
+
+**MENA, recorded as adjacent and not folded into EMEA's code count:** Arab media AI spend projected at
+**$520 m in 2026**, with adoption spread from **75 % (UAE) to 35 % (Lebanon)**.
+
+🔴 **Gap, measured not assumed:** no EMEA-attributable artefact appears in the top ten by ★. The region
+was probed on the same four rungs as every other, plus Spanish and Portuguese handles that returned
+LATAM-only results. **One stated-market artefact is the measured finding.**
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -12572,6 +12651,50 @@ government caption feed are in the same place — and where the licence problem 
 Korean cluster is largely unlicensed. The first deliverable in a Korean or Japanese engagement is
 licence remediation on artefacts the client may already be using, and the second is the
 language-specific theory build that `R112-8` makes unavoidable.**
+
+#### Pass 113 (2026-12-16) — the social-media publishing & scheduling layer in APAC: **the region wins the plane outright, and English-language research cannot see that it does**
+
+🥇🥇🥇 **THE HEADLINE OF THE WHOLE PASS SITS IN THIS REGION.** `ZJU-REAL/Easel` — **5,432★, 890 forks,
+Apache-2.0 (11,357 B, canonical), pushed 2026-12-07, created 2026-08-28, Python** — is the plane's
+**second-most-starred artefact and its largest permissive one by a factor of 1.35 over Mixpost**.
+Affiliation is **documented in the repository itself**: Zhejiang University and Peking University logos in
+the README header. It implements the full loop — **trend discovery → content creation → multi-platform
+publish → performance learning** — across **Xiaohongshu, Douyin, Zhihu and Bilibili**.
+🔴 **It does not appear in ANY of this pass's three English-language census queries. It was found only by
+`社交媒体 发布`.** Second APAC artefact, same route: `kebenxiaoming/matrix` (**Apache-2.0, 1,002★, 202
+forks**), distributing short video to Douyin, Kuaishou, 视频号 and Xiaohongshu — ⚠️ **by driving a browser,
+because those platforms expose no third-party publishing API, and with a 0-byte README.**
+Third: `tomo-x7/schedulesky` (🇯🇵 Bluesky scheduling, **no licence file**, 3★).
+
+⇒ 📌 **`R113-10`, and it SUPERSEDES `R112-8`'s second limb (⚠️ `n=1` each): native-script probing is
+productive wherever a REGION HAS ITS OWN PLATFORM SET — not, as `R112-8` had it, only where the artefact
+is language-specific by construction. Easel is not Chinese-language-specific; it is
+Xiaohongshu/Douyin/Zhihu/Bilibili-specific, and those platforms have no Western equivalent, so no
+English-language project targets them and no English query reaches them.** 🔴 **The operational rule, and
+it is the most transferable thing in this pass: on any plane whose END PLATFORM differs by market —
+commerce, payments, messaging, short video, ride-hailing — an English-only census is not thin, it is
+WRONG. This region held 100 % of the plane's large permissive code and a four-query English sweep
+returned none of it.**
+
+**Regulation — the most fragmented of the four regions, and the fragmentation is the finding.** Latham &
+Watkins (September 2026) sorts the region into **binding risk-based frameworks (South Korea, Vietnam)**
+versus **targeted rules (China)**, with **South Korea's AI Framework Act** the reference instrument;
+nine-country surveys centre on **high-impact systems and LABELLING OF GENERATIVE CONTENT**, which is the
+obligation that lands directly on a publishing queue; **ASEAN's own April 2026 policy brief reports
+regional cooperation on media regulation progressing slowly.** 📌 **Generative-content labelling is a
+PER-POST obligation, and the queue is the only place in the stack where it can be applied, recorded and
+audited — so in this region the labelling layer is not a feature of the deliverable, it is the
+deliverable.** ⚠️ **Framework names and dates come from law-firm client alerts and trackers, not from
+primary gazettes; verify before contracting.**
+
+**Adoption and players.** Asia Tech x Singapore places APAC generative-AI adoption **second only to North
+America**, with AI embedding into broadcast production; **Tencent Video and iQIYI** are named as content
+investors; the **ABU** (March 2026) reports Australian and Singaporean public broadcasters exploring AI for
+newsrooms, archiving and verification; Kantar's *Media Reactions 2026* finds roughly **one in three APAC
+consumers** using AI to research brands; **APAC adspend growth is forecast at 5.2 % for 2026, the slowest
+since the pandemic**. 📌 **Slowing adspend plus the fastest adoption makes owned, scheduled channels the
+rational investment, and this plane is exactly that investment.**
+
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -17049,6 +17172,54 @@ region's only public-domain caption data comes from a supreme court, and its acc
 Portuguese tooling to meet it. The engagement is a language build on a public-domain seed — and
 Globant's Spanish- and Portuguese-language depth is the specific reason this is cheaper for a regional
 studio than for anyone working from English.**
+
+#### Pass 113 (2026-12-16) — the social-media publishing & scheduling layer in LATAM: **searched in two languages, and what came back was not code but a PATTERN**
+
+🔴 **The region was probed properly, and the probe is reported before the result.** Four
+Spanish/Portuguese handles — `agendamento de posts redes sociais`, `programar publicaciones redes
+sociales`, `gestor de redes sociales open source`, `agendador redes sociais` — plus a **declared negative
+control** (`zzzagendadorinexistente` → **0 ✅**). Totals: **4 / 3 / 1 / 4**.
+
+**What the region has in code: essentially nothing, and that is a measurement.** Every returned repository
+sits at **0 or 1★**, the large majority with **no licence file**. The two that carry any structure are
+`anotherargyuser/Redstor` (**MIT**, pushed 2026-12-16) — *"Gestor de redes sociales open source con OAuth
+y **APIs oficiales**"*, notable mainly for advertising official-API use as a feature — and
+`maikyhot/maikyhot.github.io`, the public legal documentation of a Brazilian product *"integrado ao
+**Postiz**"*. 📌 **The region's relationship to this plane is as a DOWNSTREAM of AGPL products built
+elsewhere, and the artefact it contributes is the compliance paperwork around one.**
+
+🥇🥇 **BUT THE PORTUGUESE PROBE INDEPENDENTLY REPRODUCED THIS PASS'S STRUCTURAL FINDING, AND THAT IS WORTH
+MORE THAN A REPO.** Three of the four Portuguese results are **image-host side repositories** —
+*"Imagens publicas para posts de redes sociais … (hospedagem temporaria para agendamento)"*, *"Artes
+aprovadas do Quintrion, publicadas para entrega ao agendador de redes sociais"*, *"Artes das redes sociais
+… (imagens públicas para o agendador de posts)"*. **The same class the English `sort=updated` census
+found at 88–205 repositories, arrived at through a different language on a different handle set.**
+⇒ 📌 **`R113-6b` is therefore NOT an artefact of one query in one language: the behaviour is
+cross-regional and independently replicated in this pass. Because every platform publishing API demands a
+publicly fetchable media URL and no open scheduler ships hosting, operators everywhere improvise a CDN out
+of a code host.** 🔴 **Published as a class, with counts and description patterns only. No handle and no
+owner is enumerated — these are identifiable small businesses and individuals, and this pass contacts and
+names none of them.**
+
+**Regulation — risk-based regimes arriving, and one of them is the most specific on the plane.**
+**Peru**'s regulation of **Law No. 31814 took effect in January 2026**, risk-based with prohibited
+practices and human-oversight duties. **Mexico**'s AI-related amendments to its **copyright, labour and
+film laws** were approved by both chambers in **April 2026** and, per the sweep, **await publication in the
+DOF**. Regional analyses agree **no Latin American country yet has a harmonised cross-sector AI regime**,
+and brand-facing guidance centres on **content labelling** — the per-post obligation this plane is
+positioned to satisfy. ⚠️ **Resolution numbers, dates and gazette status come from law-firm blogs and
+trackers, NOT from official gazettes. They are published because they are actionable and marked because
+they must be contrasted.**
+
+**Players and infrastructure.** **LatAm-GPT**, led by Chile's **CENIA** with 30+ institutions across eight
+countries, is the regional model effort; **Aspen Digital**'s January 2026 *Mind the Gap* report finds
+organisations with AI leadership and cross-functional working groups adopt faster and more safely;
+Colombia's **FLIP** and Argentina's **ADEPA** have both researched media AI adoption, ADEPA publishing a
+practitioner guide; **IFPIM**'s CTRL+J convenings carry South-South learning.
+📌 **The regional asset is INSTITUTIONAL — guidance, convening and a shared model — while the software is
+imported. For a studio that inverts the usual pitch: the gap here is not strategy, it is the permissive
+build, and `P113-1` on an MIT base is the thing LATAM does not currently have.**
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -24534,3 +24705,60 @@ by probing in Spanish and Portuguese (`R112-8b`).** **Canada remains a declared 
 unsearched one** — and it is now declared on the weaker, pre-correction class, so it is marked here as
 **provisionally empty, pending a French-language probe that this pass did NOT run.** 📌 **An informed
 gap is information; this one is published with the exact limit of its own evidence.**
+
+## Pass 113 (2026-12-16) — cross-region reading of the social-media publishing & scheduling plane
+
+🔴 **THE REGIONAL SPLIT ON THIS PLANE IS THE SHARPEST THIS KB HAS MEASURED, AND IT RUNS ALONG PLATFORM
+OWNERSHIP RATHER THAN CAPABILITY.**
+
+| Region | Code | Platform access | Rule | Verdict |
+|---|---|---|---|---|
+| **North America** | 1 artefact (MIT component) | 🔴 **owns every Western platform and sets the metering** | contract-led (WGA/SAG-AFTRA/DGA); disclosure rules on content | **exports the boundary** |
+| **EMEA** | 1 artefact, by **stated market** (AGPL, Postiz downstream) | none | 🔴 **AI Act Art. 50 from 2 Aug 2026 — per-post transparency** | **writes the obligation** |
+| **APAC** | 🥇 **the plane's two largest permissive artefacts (Apache-2.0)** | 🔴 **owns its OWN disjoint platform set** | labelling duties; Korea's AI Framework Act; fragmented | **wins the plane** |
+| **LATAM** | ~none; downstream of AGPL products | none | risk-based regimes arriving; labelling-centred | **imports the software, exports the paperwork** |
+
+📌 **SEVENTH CONFIRMATION OF THE FLEET'S REGIONAL LAW, AND THE CLEANEST INSTANCE YET: no region holds code
++ access + rule.** North America holds the access and one MIT component; EMEA holds the obligation and one
+small downstream; APAC holds the permissive code and a platform set nobody else can reach; LATAM holds the
+institutional layer. 🔴 **An engagement on this plane is therefore NECESSARILY multi-regional — the
+licence decision is made in APAC, the cost model in North America, and the compliance design in EMEA. That
+is the structural reason a global studio can price this work and a local vendor cannot.**
+
+🥇🥇🥇 **THE METHOD FINDING THAT TRAVELS BEYOND THIS PLANE.** A four-query English sweep returned **none**
+of the plane's large permissive code. `ZJU-REAL/Easel` (5,432★, Apache-2.0, Zhejiang + Peking University)
+and `kebenxiaoming/matrix` (1,002★, Apache-2.0) were reachable **only** through `社交媒体 发布`.
+⇒ **`R113-10` (⚠️ `n=1`) supersedes `R112-8`'s second limb: native-script productivity tracks whether the
+REGION HAS ITS OWN PLATFORM SET, not whether the artefact is language-specific.** 🔴 **Apply it as a
+standing rule on every plane whose end platform differs by market — commerce, payments, messaging, short
+video, ride-hailing. On those planes an English-only census does not understate coverage, it inverts the
+answer: here it would have reported "no large permissive base exists" when the largest one on the plane is
+Apache-2.0 and university-backed.**
+
+🔴 **THE CROSS-REGIONAL BEHAVIOUR, REPLICATED IN TWO LANGUAGES IN ONE PASS.** The image-host side-repo
+class — **88 / 205 / 28** repositories on three English handles and **2** on a Portuguese one, **19 of the
+20 most recent at 0★ with no licence file** — appeared independently in the English `sort=updated` census
+and in the Portuguese regional probe. ⇒ **`R113-6b`: because every platform publishing API requires a
+publicly fetchable media URL and no open scheduler ships hosting, operators in every region improvise a
+CDN out of a code host, publishing pre-publication brand creative to an unlicensed public host.**
+📌 **For Globant this is simultaneously the plane's clearest risk finding, its easiest first deliverable
+(`P113-4`: private object storage + signed expiring URLs), and a free market-share instrument
+(`P113-6`) — because the repositories name the scheduler they feed.** 🔴 **Published as a class with
+counts and description patterns only; no handle, owner or individual is named, and no contact was made.**
+
+🔴 **MONOCULTIVO DE EVIDENCIA, FOURTH INDUSTRY RUNNING, AND WORSE HERE THAN IN HEALTHCARE.** Only EMEA's
+and North America's instruments trace to a regulator or an official text; **every APAC and LATAM
+regulatory fact in this pass comes from law-firm client alerts, vendor blogs and trackers**, and **every
+platform API price comes from vendor blogs that disagree with each other** — $0.01 vs $0.015 per post,
+and a LinkedIn monthly figure that LinkedIn does not publish and this pass therefore refuses to carry
+forward. 📌 **On this plane the commercially decisive numbers — what a post costs and how long access takes
+to approve — are the LEAST well-sourced numbers in the pass. That is recorded as the pass's main evidential
+weakness, not buried in a caveat.**
+
+🔴 **Transversal gap, declared whole: NO platform operator, standards body or industry association
+publishes an open artefact on this plane.** The census returned no permissive, maintained repository from
+X, Meta, LinkedIn, TikTok, Google/YouTube, the IAB, or any publisher association — only `typefully`'s MIT
+agent-skills and `publora`'s MIT API docs, both **vendor marketing surfaces for proprietary services**,
+and `alexkess/publer-mcp-server`, an MIT client of a closed API. 📌 **The plane's entire open layer is
+built by independents and one university lab, against APIs owned by companies that contribute nothing
+open to it.**

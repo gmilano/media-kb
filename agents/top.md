@@ -10101,3 +10101,128 @@ counts 8: the two denominators are different sets, and neither is padded.** ⚠�
 fleet's published `b854c0b41057`, while the LENGTH agrees exactly — the two normaliser
 implementations differ in quote/whitespace handling and agree on the constant. The constant
 replicates; the digest is implementation-specific and should not be quoted across passes.**
+
+---
+
+## Pass 113 (2026-12-16) — the social-media publishing & scheduling plane: **the plane that was supposed to refute `R112-2` and instead refuted `R112-1` by replicating its number with the mechanism removed**
+
+**Plane.** Self-hosted software that **queues, schedules and publishes an organisation's own content to
+remote platform APIs it does not own** (X, Meta/Instagram/Threads, LinkedIn, TikTok, YouTube, Mastodon,
+Bluesky, and in APAC a disjoint set: Xiaohongshu, Douyin, Zhihu, Bilibili, Kuaishou, 视频号). The
+publishing layer — not listening, not analytics. **Predictions sealed in
+`compose/predictions_pass113.md` at 20:36Z, before any census call.** **31 artefacts published; 31/31
+re-verified present after writing.**
+
+🔴 **Why this plane: pass 112 ordered it.** `R112-1` and `R112-2` were both coined at **`n=1`** on the
+stenographic plane, whose integration boundary is a **local GPL process**. `R112-2` asserts that
+**clients of a REMOTE API do not inherit copyleft**. This plane is the clean test — every artefact on it
+is by construction a client of remote APIs it cannot vendor, fork or embed — and the law predicts the
+**opposite sign** here.
+
+### The top ten by ★, strictly on-plane
+
+| Agent / product | Repo | Licence (BYTES) | ★ | Forks | Pushed |
+|---|---|---|---|---|---|
+| Postiz | `github.com/gitroomhq/postiz-app` | **AGPL-3.0**, 34,478 B | 43,907 | 8,513 | 2026-12-16 |
+| Easel | `github.com/ZJU-REAL/Easel` | **Apache-2.0**, 11,357 B | 5,432 | 890 | 2026-12-07 |
+| Mixpost | `github.com/inovector/mixpost` | **MIT**, 1,120 B → 1,020 B | 4,029 | 619 | 2026-12-16 |
+| Social Media Agent | `github.com/langchain-ai/social-media-agent` | **MIT**, 1,066 B → 1,020 B | 3,095 | 557 | 2026-12-15 |
+| BrightBean Studio | `github.com/brightbeanxyz/brightbean-studio` | **AGPL-3.0**, 34,523 B | 2,726 | 613 | 2026-12-16 |
+| TryPost | `github.com/trypostit/trypost` | **AGPL-3.0**, 34,020 B | 1,693 | 367 | 2026-12-16 |
+| postiz-cheap | `github.com/SamurAIGPT/postiz-cheap` | **MIT**, 1,082 B → 1,020 B | 1,465 | 258 | 2026-12-14 |
+| matrix | `github.com/kebenxiaoming/matrix` | **Apache-2.0**, 11,357 B | 1,002 | 202 | 2026-11-26 |
+| Postiz Agent | `github.com/gitroomhq/postiz-agent` | 🔴 **API `NOASSERTION`; bytes = AGPL NOTICE STUB, 728 B** | 621 | 138 | 2026-12-16 |
+| Shoutify | `github.com/TechSquidTV/Shoutify` | **Apache-2.0**, 11,340 B | 415 | 71 | 2023-01-28 |
+
+🥇🥇🥇 **`R112-1` IS REFUTED BY REPLICATION — THE NUMBER SURVIVED AND THE MECHANISM DID NOT.** `R112-1`
+(⚠️ **`n=1`**) held that ★ mass concentrates in the engine **because** a plane is an ecosystem of plugins
+around ONE engine; star **height** measures demand, star **concentration** measures **architecture**.
+This plane has **no engine**: its artefacts are **competing end products**, each an independent client of
+the same remote APIs, with no plugin relationship between them. **`113-P1` predicted concentration would
+therefore fall below 50 %. It is 43,907 / 64,385 = 68.2 %** — against the stenographic plane's **74.0 %**.
+📌 **`R112-1`'s stated mechanism predicts a large difference between these two planes and the measured
+difference is 5.8 points. A law whose proposed cause can be removed entirely while its effect persists
+is not explaining the effect.** ⇒ 🔴 **What concentration actually measures is neither demand nor plugin
+architecture: it is the ordinary heavy tail of open-source attention, and this KB has twice mistaken a
+power law for a finding about the plane it happened to measure it on.**
+
+🥇🥇🥇 **`R112-2` IS REFUTED ON ITS OWN CHOSEN GROUND, AND THE CONFOUND WAS NAMED BEFORE MEASURING.**
+The boundary here is remote, so `R112-2` predicts permissive dominance. **Measured: permissive ★-mass
+share = 15,438 / 64,385 = 24.0 %; copyleft = 76.0 %, of which Postiz alone is 68.2 %.** `113-P2` sealed
+the opposite prediction **and the mechanism for it**: 📌 **`R113-2` (⚠️ `n=1`, labelled as such): on this
+plane the self-hosted product competes with its OWN paid cloud, so the licence is a SaaS-DEFENCE
+instrument, not an inheritance. Licence modality is set by BUSINESS MODEL where the artefact is an END
+PRODUCT, and by integration boundary only where the artefact is a COMPONENT.** The AGPL cluster is
+exactly the open-core cohort — Postiz, BrightBean, TryPost, Postmill, SocialReins, PostSider, PostHive,
+PostFalcon, Beacon, staqly, sendcast — **every one of which ships a hosted paid tier.**
+
+⚖️ **The count/mass split, and the reason it is not redundant with the above.** By **count** of the top
+ten, permissive **wins 6–4** (Apache-2.0 ×3, MIT ×3, against AGPL-3.0 ×4). By **★ mass**, copyleft wins
+**76.0 %**. `113-P3` HOLDS. 🔴 **But the honest part is that this verdict FLIPPED mid-pass**: before the
+native-script probe added `Easel` and `matrix`, the same top ten read **5 permissive v 5 copyleft by
+class and AGPL-3.0 count-modal by SPDX id**, i.e. `113-P3` was FAILING. 📌 **A single missed query
+inverted a prediction's verdict. The count-modal licence of a ten-row table is not a robust statistic,
+and this KB should stop treating a 6–4 split as a finding at all.**
+
+🔴 **The one artefact a studio should actually start from is APACHE, APAC, AND WAS INVISIBLE TO EVERY
+ENGLISH QUERY.** `ZJU-REAL/Easel` — **5,432★, 890 forks, Apache-2.0 (11,357 B, canonical), pushed
+2026-12-07**, affiliation **documented in the repo itself** (Zhejiang University and Peking University
+logos in the README header). It is the plane's **second-most-starred artefact** and its **largest
+permissive one by a factor of 1.35 over Mixpost**. **It does not appear in any of the three
+English-language census queries.** It was found only by `社交媒体 发布`.
+
+🔴 **415★ ON SOFTWARE ITS OWN README SAYS DOES NOT WORK.** `TechSquidTV/Shoutify` (Apache-2.0, last push
+**2023-01-28**) states under **`## Status`**: *"🚧 In Development 🚧 … This app is **not yet functional**
+but is being actively developed."* It has been unpushed for ~35 months. 📌 **On this plane ★ measures
+INTENT TO HAVE THE THING, not the existence of the thing — and 415 people starred a wish. Any census
+that ranks this plane by ★ without opening the README is ranking demand, not supply.**
+
+🔴 **Excluded from the census by the rule sealed BEFORE measurement, and the exclusion cost a top-10
+slot.** `wanghaisheng/easy-uploader` (**387★, MIT**) would have ranked 9th. Its README instructs the
+operator to **export a logged-in session cookie with a browser add-on** in order to upload to YouTube,
+explicitly because the official Data API route is constrained. That is working around a platform's API
+on a platform that **offers** a publishing API ⇒ excluded under this pass's sealed restraint, and
+recorded here rather than dropped silently. Also excluded: a **123★** keyword-scraped reply-automation
+tool, and a **95★ / 0-fork** crypto-spam repo whose star:fork ratio is **∞** (pass 103's synthetic
+detector, first unambiguous catch in this KB).
+
+⚠️ **`kebenxiaoming/matrix` is censused WITH A FLAG, not excluded, and the line is stated.** It publishes
+to Douyin, Kuaishou, 视频号 and Xiaohongshu by **driving a browser**, not by calling an API — because
+those platforms **offer no third-party publishing API at all**. The distinction drawn from
+`easy-uploader`: *working around an API that exists* is excluded; *automating a UI where no API exists*
+is censused and flagged, because a studio must settle it as a compliance question, not a technical one.
+🔴 **Its README is 0 bytes: a studio adopting it gets 1,002★ of code and no documentation whatsoever.**
+
+### The rest of the census
+
+| Agent / product | Repo | Licence | ★ | Pushed | Note |
+|---|---|---|---|---|---|
+| Postmill | `github.com/postmill-ai/postmill-app` | AGPL-3.0, 34,480 B | 374 | 2026-12-16 | 🔴 licence appendix is **Postiz's own file with the name swapped** |
+| cogsend | `github.com/cogsend/cogsend` | MIT, 1,067 → 1,020 B | 319 | 2026-12-14 | Cloudflare-native |
+| Media-Manager | `github.com/Visualistic-Studios/Media-Manager` | GPL-3.0 | 210 | 2023-08-02 | stalled; Twitter at "0% completion" |
+| socialclaw | `github.com/ndesv21/socialclaw` | MIT, 1,067 → 1,020 B | 115 | 2026-10-12 | CLI + agent skill |
+| social-media-kit | `github.com/terrytangyuan/social-media-kit` | MIT, 1,066 → 1,020 B | 108 | 2026-01-15 | formatting + posting |
+| yominpost | `github.com/mrlong0129/yominpost` | MIT | 96 | 2026-10-05 | one input → platform-native outputs |
+| agent-skills | `github.com/typefully/agent-skills` | MIT | 71 | 2026-10-27 | vendor-published agent skills |
+| OPoster | `github.com/OrienteerBAP/OPoster` | Apache-2.0 | 63 | 2023-06-25 | stalled |
+| publora-api-docs | `github.com/publora/publora-api-docs` | MIT | 55 | 2026-12-16 | docs-as-product, 10 platforms |
+| SocialReins | `github.com/socialreins/socialreins` | AGPL-3.0 | 50 | 2026-12-16 | open-core |
+| crossposter | `github.com/apoorvdarshan/crossposter` | MIT, 1,071 → 1,020 B | 40 | 2026-08-25 | compose-once |
+| PostSider | `github.com/lumizone/postsider` | AGPL-3.0 | 39 | 2026-12-10 | 30+ platforms, SDK + MCP |
+| posthive | `github.com/AstaBlackClove/posthive` | AGPL-3.0 | 32 | 2026-12-16 | built-in MCP |
+| postfalcon | `github.com/postfalcon/postfalcon` | AGPL-3.0 | 27 | 2026-12-16 | Mastodon/Bluesky/IG/TikTok |
+| publer-mcp-server | `github.com/alexkess/publer-mcp-server` | MIT | 22 | 2026-08-10 | MCP over a **proprietary** API |
+| postflow | `github.com/antoniolg/postflow` | 🔴 **NO LICENCE FILE** | 19 | 2026-12-07 | UI + HTTP + MCP + CLI |
+| beacon | `github.com/waiyanwh/beacon` | AGPL-3.0 | 16 | 2026-12-14 | YouTube/FB/TikTok + MCP |
+| social0-oss | `github.com/indiefleet/social0-oss` | AGPL-3.0 | 12 | 2026-12-16 | 9 networks in parallel |
+| kookagram | `github.com/loftwah/kookagram` | BSD-3-Clause | 6 | 2023-02-25 | stalled; only BSD on the plane |
+| Postra | `github.com/Postra-app/Postra-app` | AGPL-3.0 | 2 | 2026-12-16 | 🇬🇧 **"UK"** stated in description; **built on Postiz** |
+| schedulesky | `github.com/tomo-x7/schedulesky` | 🔴 **NO LICENCE FILE** | 3 | 2025-07-09 | 🇯🇵 Bluesky scheduling, native-script only |
+
+🔴 **THE AGENTIC TURN IS NOT A THEME HERE, IT IS THE PLANE'S DOMINANT PRODUCT SHAPE.** Of the artefacts
+pushed in the last 90 days, **MCP server or agent-skill surfaces appear in at least nine** (`postiz-agent`,
+`posthive`, `postsider`, `beacon`, `postflow`, `staqly`, `socialclaw`, `typefully/agent-skills`,
+`publer-mcp-server`), and Postiz's own description now reads *"agentic social media scheduling tool"*.
+📌 **The scheduler is being rebuilt as a TOOL FOR A WRITER THAT IS NOT HUMAN. The queue, not the
+composer, is becoming the product — which is good news for a studio, because the queue is the part a
+studio can actually build.**

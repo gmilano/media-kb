@@ -16954,3 +16954,125 @@ but **licensing is per-layer, not per-repository**:
 5. **Check for per-LAYER splits on hardware** (`Stenokey`).
 6. **Grade your evidence and say so**: 6 of this plane's 13 unlicensed artefacts are byte-confirmed;
    **7 rest on the API's `NONE` field and are published as the weaker grade.**
+
+---
+
+## Pass 113 (2026-12-16) — recipes for the social-media publishing & scheduling plane
+
+Named repos, named licences, named wiring. **Every repo below was verified present through the `repo:`
+existence gate after this text was written.**
+
+### `P113-1` — Permissive owned-channel publisher a studio can ship proprietary (the default engagement)
+
+**Problem.** Client wants a branded, self-hosted, multi-platform publishing queue with approval
+workflow. The plane's market leader is AGPL-3.0 and cannot carry a proprietary deliverable.
+
+```
+[ Composer / UI ]  inovector/mixpost (MIT, 4,029★)            ← fork + white-label, no copyleft reach
+        │
+[ Approval gate ]  langchain-ai/social-media-agent (MIT, 3,095★)
+        │          ← take ONLY the human-in-the-loop graph; it is the regulated-client component
+[ Queue + audit ]  studio-built (the part worth charging for)
+        │
+[ Media store  ]   signed, expiring object-storage URLs  ← BUILD THIS FIRST (see P113-4)
+        │
+[ Platforms    ]   client-owned developer apps  ← CLIENT holds them, studio configures them
+```
+
+**Why this shape.** Mixpost Lite is **MIT (1,120 B → 1,020 B normalised)**, so a fork can be rebranded and
+licensed to the client. `social-media-agent` is **MIT** and contributes the one component regulated
+clients insist on: a human approval step before anything publishes. 🔴 **Read `gitroomhq/postiz-app`
+(AGPL-3.0) as the connector MAP — its platform-by-platform surface is the best documentation of the
+boundary that exists — and do not copy from it.** 🔴 **Confirm which networks sit in Mixpost's paid tiers
+before quoting connector coverage.**
+
+### `P113-2` — APAC engagement: the base that English-language research will not find
+
+```
+[ Agent loop ]  ZJU-REAL/Easel (Apache-2.0, 5,432★, 890f)
+                trend discovery → creation → publish → performance learning
+                platforms: Xiaohongshu, Douyin, Zhihu, Bilibili
+        + ⚠️ kebenxiaoming/matrix (Apache-2.0, 1,002★) ONLY if the compliance
+          question on UI-automation publishing is settled in writing first
+```
+
+**Why.** **Apache-2.0, 890 forks, pushed 2026-12-07, Zhejiang + Peking University affiliation documented
+in the README.** It is the plane's largest permissive artefact and its second-largest overall. 📌 **For a
+non-APAC engagement, Easel is still the right READ: its performance-learning loop closes the
+publish→measure→adjust cycle that no Western artefact on this plane closes.** 🔴 **matrix drives a
+browser because those platforms expose no third-party publishing API; its README is 0 bytes. Treat
+adoption as a legal decision with an engineering consequence, never the reverse.**
+
+### `P113-3` — The agentic queue (where the plane is actually heading)
+
+```
+[ Writer    ]  any model / agent runtime
+      │  MCP
+[ Tooling   ]  lumizone/postsider (AGPL-3.0) · AstaBlackClove/posthive (AGPL-3.0)
+               waiyanwh/beacon (AGPL-3.0) · gitroomhq/postiz-agent (AGPL-3.0 notice-only, 728 B)
+               ndesv21/socialclaw (MIT) · typefully/agent-skills (MIT)
+      │
+[ Governance]  studio-built: rate budget, per-platform cost ceiling, approval, audit log
+```
+
+🔴 **Licence routing matters more here than anywhere else on the plane.** The MCP-exposing schedulers are
+**almost all AGPL**; the two permissive agent surfaces are `socialclaw` (**MIT**) and
+`typefully/agent-skills` (**MIT**, but it drives a **proprietary** service, as does
+`alexkess/publer-mcp-server`). ⇒ **If the deliverable must be proprietary, build the MCP surface onto the
+MIT base from `P113-1` rather than adopting an AGPL one.**
+
+### `P113-4` — The bucket: the plane's missing component, and the first thing to build
+
+**The finding this recipe exists for.** Every platform publishing API demands a **publicly fetchable
+media URL**; **no open artefact on this plane ships media hosting**; so operators are improvising CDNs
+out of public GitHub repositories — **88 / 205 / 28** repositories on three English handles and **2** on
+a Portuguese one, of which **19 of the 20 most recently pushed are 0★ with no licence file**, carrying
+descriptions like *"Approved images … Finished cards only"* and *"served to Buffer by raw URL"*.
+
+```
+[ Creative approval ]→[ object storage, PRIVATE ]→[ signed URL, short TTL ]→[ scheduler ]→[ platform ]
+                                                   └─ expires after the post is fetched
+```
+
+📌 **Sell this as risk reduction, not as plumbing.** The default operator behaviour puts
+**pre-publication brand creative on a public, unlicensed host** — an embargoed campaign readable by
+anyone before it runs. **Signed expiring URLs over private object storage removes the leak and costs a
+day.** 🔴 **This pass names no such repository and no owner: the class is published with counts and
+description patterns only, because the owners are identifiable small businesses, a church and named
+individuals.**
+
+### `P113-5` — Platform-cost model, as an SOW artefact rather than a surprise
+
+```
+per_channel_monthly_cost =
+    Σ posts × platform_unit_price            # X: metered; $0.20 if the post carries a URL
+  + review_lead_time_cost                    # Meta App Review + Business Verification
+  + partnership_lead_time                    # LinkedIn MDP: reported 3–6 months
+  + audit_cost                               # TikTok developer audit
+  + quota_headroom                           # YouTube daily upload quota; IG 100 posts/24h/account
+```
+
+🔴 **Build this table in week one and put it in the SOW as a client-borne pass-through, itemised per
+platform.** A client channel posting 50 URL-bearing posts a day on X carries a platform bill before any
+studio code runs, and **no amount of open source reduces it** — `R113-6`. ⚠️ **The unit prices above come
+from vendor blogs and API trackers that disagree with each other ($0.01 vs $0.015 per post), not from
+primary platform pricing pages. Re-read the platforms' own pricing before signing anything.**
+🔴 **LinkedIn's reported ~$699/month figure is NOT used here: LinkedIn publishes no official price and
+the number appears only in secondary sources.**
+
+### `P113-6` — Competitive-intelligence recipe (free, public, and nobody is running it)
+
+**What.** The throwaway image-host repositories **name the scheduler they feed** in their descriptions —
+Buffer and Metricool recur in English, Postiz on the Portuguese handle. Each one is a public, timestamped
+signal that an identifiable operator uses an identifiable tool.
+
+```
+query the handle set → read DESCRIPTIONS only → extract tool name + push cadence
+                     → aggregate to TOOL-LEVEL counts over time
+```
+
+📌 **Aggregated to the tool level this is a free, continuously-updated proxy for scheduler market share
+and switching, which no vendor publishes and no analyst sells.** 🔴 **Hard constraint, and it is the
+point of the recipe rather than a caveat on it: aggregate ONLY. Do not enumerate, contact, or build a
+list of the operators — they are small businesses and private individuals who have misunderstood what a
+public repository is. This pass took no action toward any of them and neither should any engagement.**

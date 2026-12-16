@@ -13540,3 +13540,76 @@ memory and caught only by the post-write URL re-verification**. 📌 **Four of t
 shipped as clean, confident, publishable findings. The least-audited place in this KB is still not the data — it is the
 MEASURING INSTRUMENT.** 🔴 **Standing consequence adopted here: every inherited law this KB cites must carry its
 `n`. `R112-1` and `R112-2` are published as `n=1` in their own text.**
+
+---
+
+## Pass 113 (2026-12-16) — trends on the social-media publishing & scheduling plane
+
+**Every inherited law cited below carries its `n`** — pass 112's errand, applied in the running text and
+not only in the envelope.
+
+**1. The agentic rewrite of the queue is the plane's live event.** Of the artefacts pushed in the last
+90 days, **at least nine** expose an **MCP server or agent-skill** surface (`postiz-agent`, `posthive`,
+`postsider`, `beacon`, `postflow`, `staqly`, `socialclaw`, `typefully/agent-skills`,
+`publer-mcp-server`), and the plane's largest product now describes itself as an *"agentic social media
+scheduling tool"*. `trypostit/trypost` states the target as *"AI agents and the teams behind them"*.
+📌 **The composer is being conceded to a model and the QUEUE is becoming the product. That is the
+commercially useful read: approval, scheduling, audit and rate-governance are what remains, and they are
+exactly what a studio can build and a model cannot.**
+
+**2. Open-core AGPL is the plane's licence norm, and it is a business decision, not an inheritance.**
+Permissive ★-mass share is **24.0 %** against copyleft's **76.0 %** on a plane whose integration boundary
+is entirely remote — refuting **`R112-2`** (⚠️ **`n=1`**) on the ground it predicted it would win.
+Eleven of the plane's self-hosted products carry AGPL **and** sell a hosted tier. ⇒ **`R113-2`
+(⚠️ `n=1`): licence is set by BUSINESS MODEL for end products, by integration boundary only for
+components.**
+
+**3. Star concentration is not a finding about architecture.** `R112-1` (⚠️ **`n=1`**) attributed
+74.0 % concentration to plugin-around-one-engine architecture. This plane has no engine and reads
+**68.2 %**. 📌 **The cause was removed and the effect stayed. What both passes measured was an ordinary
+heavy tail.** 🔴 **Two KB "laws" have now been refuted in two consecutive passes, and the register is
+growing faster than the evidence behind it — see the errand to pass 114.**
+
+**4. The 2023 platform-API repricing is visible in the census as a death cohort — as CORRELATION, and
+the authors do not say so.** The three stalled on-plane artefacts are
+**Shoutify (2023-01-28), OPoster (2023-06-25), Media-Manager (2023-08-02)** — all three Twitter-centred,
+all three dead within 2023, the year third-party Twitter/X API access was withdrawn and repriced.
+🔴 **`113-P12` predicted ≥ 2 deaths with an EVIDENT platform-linked cause and is scored FAILED: not one
+README, notice or archive flag states a platform reason.** 📌 **The clustering is published as a
+correlation with the mechanism UNSTATED by the authors, and explicitly not as a cause. The temptation to
+promote a clean 3-for-3 temporal pattern into a causal claim is exactly what this KB keeps catching
+itself doing, and the clean pattern is why the restraint has to be written down.**
+
+**5. Platform access, not software, is the plane's scarce asset.** Confirmed from Postiz's own
+self-hosted-vs-cloud table: the cloud tier's differentiator is **pre-approved platform apps**, and the
+self-hoster *"creates their own developer apps … and goes through review"*. With X metered per post,
+Meta gated behind App Review and Business Verification, and LinkedIn's broader tier reported at **3–6
+months** to approve, ⇒ 📌 **`R113-6`: where the integration boundary is remote AND metered, the open
+artefact ships the CODE but never the ACCESS — so the deliverable's cost floor and its time-to-launch are
+both set by a third party the studio cannot negotiate with.**
+
+**6. The industry's own 2026 framing has moved from adoption to value, and this plane is where that bites
+for publishers.** Akamai's *State of AI in Media 2026* frames the challenge as converting experimentation
+into business value; TVBEurope's panel calls 2026 *"the era of agentic AI"* while **Adobe's research
+warns the industry is overestimating consumer readiness for agentic experiences**; Deloitte reports gen
+AI lowering content-creation barriers; L.E.K. cites Netflix disclosing **~300 titles that touched
+generative AI workflows in H1 2026**. Against that, the Reuters Institute's 2026 predictions and Nieman
+Lab expect publishers to be squeezed further by AI-mediated discovery, and AlphaSense notes AI Overviews
+citing publishers while sending fewer clicks. 📌 **An owned, scheduled, multi-platform channel is the
+distribution a publisher still controls, which is why this unglamorous plane is strategically load-bearing
+precisely as search referral decays.** ⚠️ **One sweep source asserted "82 % of global media organisations
+use AI in at least one production workflow" citing a March 2026 IAB survey; it could not be verified
+against IAB and is recorded here as UNVERIFIED rather than quoted as a figure.**
+
+**7. Native-script productivity does not track language-specificity — it tracks PLATFORM-SET DISJOINTNESS.**
+`R112-8` (⚠️ **`n=1`**) held that native-script handles are productive where the artefact is
+language-specific by construction and **near zero where it is a client of a foreign service**. A
+scheduler is the purest case of the second limb, and `113-P10` predicted zero. **It found the plane's
+second-largest artefact** (`ZJU-REAL/Easel`, 5,432★, Apache-2.0) plus `kebenxiaoming/matrix` (1,002★),
+neither reachable by any English query. ⇒ 📌 **`R113-10` (⚠️ `n=1`, and it SUPERSEDES `R112-8`'s second
+limb): a native-script probe is productive wherever the REGION HAS ITS OWN PLATFORM SET. Easel is not
+language-specific — it is Xiaohongshu-, Douyin-, Zhihu- and Bilibili-specific, and those platforms have
+no Western equivalent, so no English-language project targets them and no English query reaches them.**
+🔴 **Operational consequence, and it is the single most reusable thing in this pass: run the
+native-script probe on EVERY plane where the end platform differs by market — commerce, payments,
+messaging, short video, ride-hailing. On those planes an English-only census is not thin, it is WRONG.**

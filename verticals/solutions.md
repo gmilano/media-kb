@@ -5794,3 +5794,49 @@ that talks to the hardware working captioners already own — and it has **no li
 filenames × 2 branches**, with a fork:star ratio of **1.00**. 📌 **The most useful artefact and the
 least shippable artefact are the same artefact. That is the engagement's central fact, and it is a
 LEGAL finding, not a technical one.**
+
+---
+
+## Pass 113 (2026-12-16) — publishing & scheduling platforms a studio can actually customise
+
+The plane's real systems, read as **deployable platforms** rather than as repositories — the Odoo /
+OpenMRS / Moodle question applied to owned-channel publishing.
+
+| Platform | Repo | Licence | Customisation verdict for a client deliverable |
+|---|---|---|---|
+| **Postiz** | `gitroomhq/postiz-app` | **AGPL-3.0** | The market leader and the **one a studio most often cannot ship**. AGPL reaches over network use, so a client-branded hosted deployment triggers source provision. Viable as **client-owned self-hosting the studio configures**; not viable as studio-licensed product. |
+| **Mixpost (Lite)** | `inovector/mixpost` | **MIT** | 🟢 **The default permissive base.** Laravel/PHP, self-hosted, Facebook Pages + X + Mastodon + Bluesky in Lite. Fork, white-label and ship. Paid editions add the rest of the networks — **check which tier a needed connector sits in before quoting.** |
+| **Easel** | `ZJU-REAL/Easel` | **Apache-2.0** | 🟢 **The best permissive base on the plane and the right one for any APAC engagement** — Xiaohongshu, Douyin, Zhihu, Bilibili. Python, 890 forks, university-affiliated. For a Western engagement, its **trend-discovery and performance-learning loop** is the reusable part. |
+| **BrightBean Studio** | `brightbeanxyz/brightbean-studio` | AGPL-3.0 | 10+ platforms, open-core. Same AGPL constraint as Postiz. |
+| **TryPost** | `trypostit/trypost` | AGPL-3.0 | Explicitly built **for AI agents and the teams behind them** — the clearest statement of where the plane is going. |
+| **Social Media Agent** | `langchain-ai/social-media-agent` | **MIT** | 🟢 Not a platform — a **LangGraph reference implementation with a human approval gate.** The approval gate is the component regulated and brand-sensitive clients actually require, and it is MIT. |
+| **matrix** | `kebenxiaoming/matrix` | **Apache-2.0** | ⚠️ UI automation, no README. The only route to Douyin/Kuaishou/视频号/Xiaohongshu — and a **compliance decision**, not a technical one. |
+
+🔴 **THE PLATFORM QUESTION ON THIS PLANE IS NOT WHICH CODE — IT IS WHO HOLDS THE DEVELOPER APPS.**
+Postiz's own README publishes the self-hosted-vs-cloud comparison, and the row that matters reads:
+cloud gets **"Pre-approved apps for every channel, ready to use"**, self-hosted gets **"You create your
+own developer apps on each platform and go through [review]"**; analytics self-hosted *"requires your own
+app credentials with analytics scopes"*; and *"Postiz does not collect, store, or proxy API keys or
+access tokens from users."* 📌 **The paid tier is not selling software — the software is AGPL and free.
+It is selling ACCESS: pre-approved platform apps, which is the one asset open source structurally cannot
+ship.** ⇒ **`R113-6` confirmed from the vendor's own comparison table.**
+
+**What that means for a quote, concretely.** From this pass's sweep (⚠️ **vendor blogs and trackers, not
+primary platform documentation — contrast against the platforms' own pricing pages before contracting**):
+**X** moved new developers to **metered pay-per-use** during 2026 (reported per-post prices disagree at
+$0.01–$0.015, with **$0.20 for a post containing a URL** agreed across sources); **Meta** charges no
+usage fee but gates publishing behind **App Review + Business Verification**, limits Instagram publishing
+to professional accounts at **100 API posts per account per rolling 24 h**; **LinkedIn**'s Community
+Management API development tier is capped at **500 calls per app / 100 per member per day**, with broader
+access requiring **Marketing Developer Platform partnership** (reported at **3–6 months** to approve);
+**TikTok** requires a developer audit and **YouTube** meters uploads by daily quota. 🔴 **A URL-bearing
+post on X at $0.20 means a 50-post-a-day client channel carries a platform bill before a line of the
+studio's code runs — and the studio cannot negotiate it. Put it in the SOW as a client-borne pass-through
+cost, named per platform, or it will be discovered in month two.**
+
+🔴 **The missing vertical component, stated plainly.** Every platform publishing API requires a
+**publicly fetchable media URL**, and **not one open artefact on this plane ships media hosting**.
+The gap is being filled by operators with throwaway public repositories (see `repos/foundations.md`),
+which puts **pre-publication brand creative on a public host with no licence**. 📌 **In a client
+engagement, object storage with signed, expiring URLs is not an optional nicety on this plane — it is the
+first thing to build, because the alternative that operators reach for by default is an embargo leak.**

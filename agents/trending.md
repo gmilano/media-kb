@@ -9,6 +9,92 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 113: **two of this KB's own laws refuted in one pass, one of them by replicating its number with the mechanism deleted**
+
+**What this pass is.** The plane pass 112 **ordered**: a plane whose **integration boundary is REMOTE**,
+so that `R112-1` and `R112-2` — both coined at **`n=1`** on a local-GPL-process plane — could be tested
+where they predict the opposite sign. The plane is the **social-media publishing & scheduling plane**:
+self-hosted software that queues and publishes an organisation's own content to platform APIs it does not
+control. Chosen **by scanner** (rule rung **8/8 zero**, product rung **12/14 zero**; `buffer`=23 was
+**100 % `bufferbloat`**). Predictions sealed in `compose/predictions_pass113.md` at **20:36Z**.
+**31 artefacts censused; 31/31 re-verified present after writing.**
+
+**Scorecard: 7 hold, 4 fail, 1 resolved as designed.** 🔴 **The four failures are worth more than the
+seven holds, because three of them break instruments and laws this KB built.**
+
+| # | Claim | Verdict |
+|---|---|---|
+| `113-P1` | concentration falls below 50 % where there is no engine | ❌ **FAILS — 68.2 %** |
+| `113-P2` | permissive ★-mass **below** 50 % despite remote boundary ⇒ `R112-2` refuted | ✅ **holds — 24.0 %** |
+| `113-P3` | count-modal and mass-modal licence disagree | ✅ holds (6–4 by count; 76.0 % copyleft by mass) ⚠️ **verdict flipped mid-pass** |
+| `113-P4` | ≥ 4 of top 10 carry a licence barring a proprietary deliverable | ✅ holds — **exactly 4** |
+| `113-P5` | ≥ 1 licence metadata/bytes disagreement, modal mode `NOASSERTION` | ✅ holds |
+| `113-P6` | operator must supply their own platform credentials | ✅ **holds — from the vendor's own comparison table** |
+| `113-P7` / `113-P8` | exclusive pair on the most-starred artefact's type | ✅ / ❌ **exactly one failed, as declared** |
+| `113-P9` | ≥ 50 % of on-plane repos carry no declared affiliation | ✅ holds (~87 %) |
+| `113-P10` | native-script probes return nothing new | ❌ **FAILS — and the miss is the plane's #2 artefact** |
+| `113-P11` | zero on-plane artefacts ship a primary dataset | ✅ holds |
+| `113-P12` | ≥ 2 stalled artefacts with an **evident** platform-linked cause | ❌ **FAILS — correlation is clean, cause is unstated** |
+
+🥇🥇🥇 **`R112-1` REFUTED BY REPLICATION.** It held that ★ mass concentrates **because** a plane is
+plugins around one engine. This plane has **no engine** — competing end products, no plugin relation —
+and concentration is **68.2 %** against the stenographic plane's **74.0 %**. 📌 **The proposed cause was
+removed entirely and the effect moved 5.8 points. That is an ordinary heavy tail, and this KB has twice
+mistaken a power law for a finding about the plane it happened to measure.**
+
+🥇🥇🥇 **`R112-2` REFUTED ON ITS CHOSEN GROUND, WITH THE CONFOUND NAMED BEFORE MEASURING.** Remote
+boundary ⇒ it predicted permissive dominance. Measured: **permissive 24.0 %, copyleft 76.0 %.**
+⇒ **`R113-2` (⚠️ `n=1`): licence is a SaaS-DEFENCE instrument where the artefact is an END PRODUCT
+competing with its own paid cloud, and set by integration boundary only where the artefact is a
+COMPONENT.** Eleven AGPL self-hosted products on this plane, every one with a hosted tier.
+
+🥇🥇🥇 **THE BEST PERMISSIVE ASSET ON THE PLANE IS APAC AND NO ENGLISH QUERY REACHES IT.**
+`ZJU-REAL/Easel` — **5,432★, 890 forks, Apache-2.0 (11,357 B canonical), pushed 2026-12-07**, Zhejiang
+and Peking University logos **in the README header**. Second-largest artefact on the plane, largest
+permissive one. Found **only** by `社交媒体 发布`. ⇒ 📌 **`R113-10` SUPERSEDES `R112-8`'s second limb:
+native-script probes are productive wherever the REGION HAS ITS OWN PLATFORM SET, not where the artefact
+is language-specific. Easel is not Chinese-language-specific — it is Xiaohongshu/Douyin/Zhihu/Bilibili-
+specific, and those have no Western equivalent.** 🔴 **Run the native-script probe on every plane whose
+end platform differs by market. There, an English-only census is not thin — it is wrong.**
+
+🥇🥇 **A THIRD LICENCE STATE, AND THE WORST ONE TO INHERIT.** `gitroomhq/postiz-agent` (621★): API says
+**`NOASSERTION`**, bytes are the **AGPL notice stub — 728 B of a ~34,000 B licence**, containing the
+grant and none of the terms, including the sentence *"You should have received a copy … along with this
+program,"* which here is an admission that you did not. 📌 **File-presence censuses call it licensed,
+text-matching classifiers call it unlicensed, both are wrong: the copyleft is real and the terms are
+absent — on the one repo an automated SBOM scan will wave through.**
+
+🥇🥇 **415★ ON SOFTWARE ITS OWN README SAYS DOES NOT WORK.** `TechSquidTV/Shoutify` (Apache-2.0,
+unpushed since **2023-01-28**) states *"not yet functional"* under `## Status`. 📌 **★ on this plane
+measures INTENT TO HAVE THE THING. A census that ranks by ★ without opening the README ranks demand, not
+supply.**
+
+🔴 **THE SEALED EXCLUSION RULE COST A TOP-TEN SLOT, WHICH IS WHY IT WAS SEALED FIRST.**
+`wanghaisheng/easy-uploader` (**387★, MIT**) would have ranked 9th; its README instructs exporting a
+logged-in **session cookie** to upload to YouTube around the Data API. Excluded, and recorded rather than
+dropped. Also excluded: a 123★ keyword-scraped reply-automation tool and a **95★ / 0-fork** crypto-spam
+repo — pass 103's star:fork synthetic detector's first unambiguous catch. ⚠️ `kebenxiaoming/matrix`
+(1,002★, Apache-2.0) is **flagged, not excluded**: it automates a UI where **no** third-party publishing
+API exists, which is a different act from working around one that does. **Line stated, not assumed.**
+
+🔴 **`113-P12` FAILED AND THE FAILURE IS THE LESSON.** All three stalled on-plane artefacts — Shoutify
+(2023-01), OPoster (2023-06), Media-Manager (2023-08) — are Twitter-centred and died in the year X's API
+was withdrawn and repriced. **Not one states a platform reason.** 📌 **Published as correlation with the
+mechanism unstated, explicitly not as cause. A 3-for-3 temporal pattern is exactly the kind of clean
+story this KB keeps promoting into a causal claim, and the restraint only works if it is written down
+when the pattern is clean.**
+
+🔴 **THE GIVEN-GATE EARNED ITS PLACE ON FIRST USE.** Pass 112 was wrecked by a GIVEN handle misremembered
+(`openstenoproject/plover`). This pass gated its memory handles **before sealing**:
+`inovector/mixpost` ✅ and `gitroomhq/postiz-app` ✅ exist; **`mixpost/mixpost` and `gitroomhq/gitroom`
+do not (422)** — **a 50 % error rate in exactly the class of claim pass 112 called "safe from" error.**
+
+**MIT byte-constant: 1,020 B on 8 of 8**, raw range 1,066–1,120 B — **sixth industry**. ⚠️ **But the
+DIGEST does not travel:** reimplemented from the published spec it yields `fe2a9817987f`, not the fleet's
+`b854c0b41057`. 📌 **The length is reproducible from the written spec; the digest is a property of one
+implementation and must not be quoted as a fleet constant.**
+
+
 ## 2026-12-16 — pass 112: **six measuring instruments failed in six different directions, and four of them had already produced publishable-looking false findings**
 
 **What this pass is.** A **new plane** chosen by scanner under pass 111's errand: the **realtime

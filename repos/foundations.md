@@ -11169,3 +11169,111 @@ CLEARANCE project or a BUILD project, and it cannot be inferred from the industr
 - 🔴 **No ASR/steno hybrid in the census.** Respeaking is represented by **one unlicensed
   application** (`LS.DIT`) and one Korean dictation tool (`modakbul-gongbang/sokki`, MIT). The
   workflow the industry is actually moving to has **almost no open code**.
+
+---
+
+## Pass 113 (2026-12-16) — social-media publishing & scheduling: foundations, and a licence file that is a FINGERPRINT
+
+**Licence read by BYTES, never by the API field** (pass 104's standing discipline). **Plane census: 31
+artefacts verified present through the `repo:` existence gate after writing, 31/31.**
+
+### The licence-byte table
+
+| Repo | API field | BYTES | Size | Verdict |
+|---|---|---|---|---|
+| `gitroomhq/postiz-app` | AGPL-3.0 | GNU AFFERO GPL v3 | 34,478 B | agrees; appendix **filled in** ("Postiz — Social media schedule tool", © 2025 Nevo David) |
+| `brightbeanxyz/brightbean-studio` | AGPL-3.0 | GNU AFFERO GPL v3 | **34,523 B** | agrees; **pristine canonical** — appendix placeholders left unfilled |
+| `trypostit/trypost` | AGPL-3.0 | GNU AFFERO GPL v3 | 34,020 B | agrees; canonical text **reflowed** (leading whitespace stripped) — 854 diff lines, **zero term changes** |
+| `postmill-ai/postmill-app` | AGPL-3.0 | GNU AFFERO GPL v3 | 34,480 B | 🔴 agrees, **but differs from `postiz-app` by exactly 2 lines** |
+| `gitroomhq/postiz-agent` | 🔴 **NOASSERTION** | 🔴 **AGPL-3.0 NOTICE ONLY** | **728 B** | 🔴 **third state — see below** |
+| `ZJU-REAL/Easel` | Apache-2.0 | Apache License 2.0 | 11,357 B | agrees, canonical |
+| `kebenxiaoming/matrix` | Apache-2.0 | Apache License 2.0 | 11,357 B | agrees, canonical — **byte-identical to Easel's** |
+| `TechSquidTV/Shoutify` | Apache-2.0 | Apache License 2.0 | 11,340 B | agrees |
+| `inovector/mixpost` | MIT | MIT | 1,120 → **1,020** B | agrees |
+| `langchain-ai/social-media-agent` | MIT | MIT | 1,066 → **1,020** B | agrees |
+| `SamurAIGPT/postiz-cheap` | MIT | MIT | 1,082 → **1,020** B | agrees |
+| `cogsend/cogsend` | MIT | MIT | 1,067 → **1,020** B | agrees |
+| `ndesv21/socialclaw` | MIT | MIT | 1,067 → **1,020** B | agrees |
+| `terrytangyuan/social-media-kit` | MIT | MIT | 1,066 → **1,020** B | agrees |
+| `apoorvdarshan/crossposter` | MIT | MIT | 1,071 → **1,020** B | agrees |
+| `antoniolg/postflow` | NONE | — | — | **no licence file**, confirmed `main` × 5 filenames |
+
+🥇🥇🥇 **A THIRD LICENCE STATE, AND IT IS NOT HEALTHCARE'S.** `healthcare` `c44` found a licence
+**declared only in prose with non-OSI riders**. This is a different animal: **`gitroomhq/postiz-agent`
+ships a 728-byte file that names the AGPL and grants under it, but contains NONE of its ~34,000 bytes of
+terms.** It is the *"how to apply these terms"* boilerplate — copyright line, the grant paragraph, the
+warranty disclaimer, and the sentence *"You should have received a copy of the GNU Affero General Public
+License along with this program"* — **which is, in this file, an admission that you did not.** ⇒
+📌 **A FILE-PRESENCE census reads this as licensed; a TEXT-MATCHING classifier (GitHub's) reads it as
+`NOASSERTION`, i.e. unlicensed; and both are wrong, because the grant is operative and the obligations
+are incorporated by reference. The copyleft is REAL and the terms are ABSENT.** 🔴 **For a studio this
+is the worst of the three states to inherit: the strongest obligation on the plane, attached to the one
+repo whose metadata says "no licence detected" — i.e. precisely the repo an automated SBOM scan will
+wave through.**
+
+🥇🥇 **THE LICENCE FILE AS A PROVENANCE FINGERPRINT — a measurement this KB has not made before.**
+`postmill-ai/postmill-app`'s AGPL differs from `gitroomhq/postiz-app`'s by **exactly two lines**, and
+they are in the *"how to apply"* appendix: `Postiz - Social media schedule tool` → `Postmill - Social
+media schedule tool`. **Postmill is not a GitHub fork (`fork=false`, created 2026-07-17)** and its
+description claims an independent product with "an integrated Creative Suite". 📌 **The appendix of a
+licence is free text almost nobody edits, so when two projects' appendices match except for a
+search-and-replaced product name, the licence file has recorded a lineage the repository metadata
+does not.** 🔴 **Stated with its limit: this is evidence of TEXT reuse in one file. It is NOT evidence
+about the code, and no claim about the code is made here.** The same gate shows the openly-declared
+downstreams too — `Postra-app/Postra-app` ("Built on Postiz (AGPL-3.0)") and `crunchtools/postiz` — so
+the lineage is real and mostly honest; Postmill is the case where only the bytes say so.
+
+🔴 **AND THE OPPOSITE ERROR, DECLINED.** `SamurAIGPT/postiz-cheap` (**1,465★, MIT**) calls itself a
+*"Free, open-source Postiz alternative"* — an MIT repo positioned against an AGPL product, which is the
+shape of a relicensing problem. **It is not one, on the evidence available: `fork=false` and
+`created=2023-05-19`, which PREDATES the Postiz project.** 📌 **The repo was renamed into this plane, not
+forked into it. Published as a non-finding, because the interesting thing is that the obvious inference
+was available, cheap, and wrong.**
+
+### The fleet MIT byte-constant — sixth industry, and the DIGEST does not travel
+
+**1,020 B on 8 of 8** MIT files on this plane, from a raw range of **1,066–1,120 B**. 🔴 **Denominator
+declared and not inflated: this plane has 8 recoverable MIT files, it is scored 8/8, and no 10 is
+simulated.** ⚠️ **But the digest disagrees with the fleet's.** The normaliser **is not committed in this
+KB**, so it was **reimplemented from the spec published in `healthcare` `compose/patterns.md:5281`**
+(NFKC; fold U+2018/19/1C/1D; strip title in both spellings; copyright anchored at
+`^copyright\s*(\(c\)|©)?\s*\d{4}`; **word-level** cut). It yields **1,020 B / `fe2a9817987f`** where the
+fleet's committed code yields **1,020 B / `b854c0b41057`**. 📌 **The LENGTH constant is reproducible from
+the written spec by independent code; the DIGEST is not. A digest is therefore a property of one
+implementation and must never be quoted as a fleet constant unless the same binary produced it — and
+`healthcare` has been quoting it as one.** ⇒ 🔴 **Errand for whichever pass next touches this: either
+commit the normaliser into every KB that cites its hash, or stop citing the hash.**
+
+### Foundational repos — what a studio would actually build on
+
+| Repo | Licence | ★ | Why it is foundational |
+|---|---|---|---|
+| [`ZJU-REAL/Easel`](https://github.com/ZJU-REAL/Easel) | **Apache-2.0** | 5,432 | **The only large, permissive, actively-maintained, institutionally-affiliated artefact on the plane.** Trend discovery → content creation → multi-platform publish → performance learning, as one agent loop. |
+| [`inovector/mixpost`](https://github.com/inovector/mixpost) | **MIT** | 4,029 | The permissive **self-hostable product** baseline (Lite edition). Laravel; an engagement can fork it without copyleft reach. |
+| [`langchain-ai/social-media-agent`](https://github.com/langchain-ai/social-media-agent) | **MIT** | 3,095 | The **human-in-the-loop** reference: sourcing → curation → scheduling with an approval gate. The approval gate is the part regulated clients need. |
+| [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | **AGPL-3.0** | 43,907 | The plane's centre of gravity and its **integration map** — read it for the platform-by-platform connector surface even where the licence bars shipping it. |
+| [`kebenxiaoming/matrix`](https://github.com/kebenxiaoming/matrix) | **Apache-2.0** | 1,002 | ⚠️ UI-automation, README 0 B. Permissive, and the only artefact targeting the Chinese short-video platform set. |
+| [`TechSquidTV/Shoutify`](https://github.com/TechSquidTV/Shoutify) | **Apache-2.0** | 415 | 🔴 **Listed as a WARNING, not a starting point: its README says it is not functional, and it has been unpushed since 2023-01-28.** |
+
+🔴 **The permissive shortlist is three repos long and two of the three are APAC.** Easel (Zhejiang +
+Peking), matrix (Chinese platform set), Mixpost and `social-media-agent` being the non-APAC pair. **A
+studio that needs to ship proprietary work on this plane has, in practice, two viable Western bases and
+one excellent Eastern one it will not find in English.**
+
+### The class that `sort=stars` cannot see — 13th run of `healthcare` `c45`'s errand, and its best return yet
+
+Censusing by **`sort=updated`** surfaced an artefact class with **zero** representation in any
+star-ranked result: **public repositories whose entire purpose is to host the IMAGES for scheduled
+social posts.** Counts on the handle set: **88 / 205 / 28** repositories (`images for scheduled social
+media posts` / `public media for scheduled posts` / `temporary media hosting scheduled posts`), plus
+**2** on the Portuguese handle. **Of the 20 most-recently-pushed, 19 are 0★ with NO LICENCE FILE, and all
+20 were pushed within 7 days.**
+
+Their descriptions state the mechanism plainly and name the tool being fed — **Buffer** and **Metricool**
+recur, **Postiz** appears on the Portuguese handle — with phrasings like *"served to Buffer by raw URL"*,
+*"fetched once by Metricool"*, *"Files are removed after … imports them"*, *"Approved images … Finished
+cards only"*. 📌 **`R113-6b` (⚠️ `n=1`): because every platform publishing API requires a PUBLICLY
+FETCHABLE media URL, and no open scheduler can ship hosting, operators improvise a CDN out of a CODE
+HOST. The plane's missing component is not software — it is a bucket.** 🔴 **Published as a CLASS with
+counts and description patterns only. Individual handles are deliberately NOT enumerated: they belong to
+identifiable small businesses, a church and named individuals, and this pass names no private party.**

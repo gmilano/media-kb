@@ -10,6 +10,57 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 113: **the class `sort=stars` cannot see, and a licence file that recorded a lineage the metadata denies**
+
+**Plane:** the social-media publishing & scheduling plane (sealed before measurement in
+`compose/predictions_pass113.md`). Full census and licence-byte table in `repos/foundations.md`.
+
+| Repo | Licence (API) | Licence (BYTES) | ★ | Pushed | State |
+|---|---|---|---|---|---|
+| `gitroomhq/postiz-app` | AGPL-3.0 | **AGPL-3.0**, 34,478 B | 43,907 | 2026-12-16 | Alive — f:s **0.19**, 8,513 forks |
+| `ZJU-REAL/Easel` | Apache-2.0 | **Apache-2.0**, 11,357 B | 5,432 | 2026-12-07 | 🥇 Alive — f:s **0.16**; **native-script-only find** |
+| `inovector/mixpost` | MIT | **MIT**, 1,120 → 1,020 B | 4,029 | 2026-12-16 | Alive — the permissive product baseline |
+| `langchain-ai/social-media-agent` | MIT | **MIT**, 1,066 → 1,020 B | 3,095 | 2026-12-15 | Alive — human-in-the-loop reference |
+| `brightbeanxyz/brightbean-studio` | AGPL-3.0 | **AGPL-3.0**, 34,523 B | 2,726 | 2026-12-16 | Alive — pristine canonical licence text |
+| `trypostit/trypost` | AGPL-3.0 | **AGPL-3.0**, 34,020 B | 1,693 | 2026-12-16 | Alive — canonical **reflowed**, 0 term changes |
+| `SamurAIGPT/postiz-cheap` | MIT | **MIT**, 1,082 → 1,020 B | 1,465 | 2026-12-14 | Alive — created **2023-05-19**, predates Postiz |
+| `kebenxiaoming/matrix` | Apache-2.0 | **Apache-2.0**, 11,357 B | 1,002 | 2026-11-26 | ⚠️ UI automation; **README 0 B** |
+| `gitroomhq/postiz-agent` | 🔴 **NOASSERTION** | 🔴 **AGPL notice stub, 728 B** | 621 | 2026-12-16 | Alive — third licence state |
+| `postmill-ai/postmill-app` | AGPL-3.0 | **AGPL-3.0**, 34,480 B | 374 | 2026-12-16 | 🔴 licence = Postiz's, name swapped |
+| `TechSquidTV/Shoutify` | Apache-2.0 | **Apache-2.0**, 11,340 B | 415 | **2023-01-28** | 🔴 **README: "not yet functional"** |
+| `antoniolg/postflow` | NONE | **NO LICENCE FILE** | 19 | 2026-12-07 | confirmed `main` × 5 filenames |
+
+🥇🥇🥇 **THE LICENCE FILE AS A PROVENANCE FINGERPRINT — new measurement in this KB.**
+`postmill-ai/postmill-app`'s AGPL differs from `gitroomhq/postiz-app`'s by **exactly two lines**, both in
+the *"how to apply"* appendix: `Postiz - Social media schedule tool` → `Postmill - Social media schedule
+tool`. **Postmill is `fork=false`, created 2026-07-17, and advertises an independent product.**
+📌 **A licence appendix is free text almost nobody edits; when two match except for a search-and-replaced
+product name, the licence has recorded a lineage the metadata does not.** 🔴 **Stated with its limit:
+evidence of TEXT reuse in one file, NOT evidence about the code, and no claim about the code is made.**
+
+🔴 **And the symmetric error, declined.** `SamurAIGPT/postiz-cheap` is **MIT** and markets itself as a
+*"Postiz alternative"* — the shape of a relicensing problem. **It is not one on the available evidence:
+`fork=false`, `created=2023-05-19`, which predates Postiz.** **Published as a non-finding, because the
+wrong inference was obvious, cheap and available.**
+
+🥇🥇🥇 **13TH RUN OF `healthcare` `c45`'s `sort=updated` ERRAND, AND ITS BEST RETURN.** Censusing by
+recency surfaced an artefact class with **zero** representation in any star-ranked result: **public repos
+whose only purpose is hosting the IMAGES for scheduled social posts.** **88 / 205 / 28** on three English
+handles, **2** on a Portuguese one; **19 of the 20 most recently pushed are 0★, NO LICENCE, all pushed
+within 7 days.** Descriptions name the tool being fed — **Buffer**, **Metricool**, and **Postiz** on the
+Portuguese handle — with phrasings like *"served to Buffer by raw URL"* and *"Approved images … Finished
+cards only"*. ⇒ 📌 **`R113-6b` (⚠️ `n=1`): every platform publishing API requires a publicly fetchable
+media URL and no open scheduler ships hosting, so operators improvise a CDN out of a CODE HOST. The
+plane's missing component is not software — it is a bucket.** 🔴 **Published as a CLASS with counts and
+description patterns only; individual handles deliberately NOT enumerated, because they belong to
+identifiable small businesses, a church and named individuals, and this pass names no private party.**
+
+🔴 **Star:fork hygiene (pass 103's detector), first unambiguous catch.** A **95★ / 0-fork** repo
+(`coregold-usdt-vcc-…`) carrying social-scheduling keywords in a crypto-billing pitch: **f:s = 0.00**
+against a plane median of ~0.17. **Excluded as synthetic.** Negative control for the detector: the plane's
+genuine artefacts run f:s 0.16–0.24 at the top and never 0 above 3★.
+
+
 ## 2026-12-16 — pass 112: **the licence classifier was wrong about four repos, and the fix changed a prediction's verdict**
 
 **Plane:** the realtime stenographic / respeaking caption-production plane (sealed before measurement

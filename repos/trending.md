@@ -10,6 +10,57 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 112: **the licence classifier was wrong about four repos, and the fix changed a prediction's verdict**
+
+**Plane:** the realtime stenographic / respeaking caption-production plane (sealed before measurement
+in `compose/predictions_pass112.md`). Full census and licence-byte table in `repos/foundations.md`.
+
+| Repo | Licence (API) | Licence (BYTES) | ★ | Pushed | State |
+|---|---|---|---|---|---|
+| `opensteno/plover` | GPL-2.0 | **GPL-2.0**, 17,984 B | 2,611 | 2026-12-10 | Alive — f:s **0.12**, 316 forks |
+| `Anodynous/stenogotchi` | AGPL-3.0 | **AGPL-3.0**, 34,523 B | 189 | 2022-08-06 | Stale 4 y |
+| `panathea/art_of_chording` | ⚠️ `NOASSERTION` | **Creative Commons**, 20,844 B | 128 | 2025-11-26 | Slowing |
+| `didoesdigital/typey-type` | AGPL-3.0 | **AGPL-3.0**, 34,523 B | 113 | 2026-04-26 | Alive |
+| `nimble0/dotterel` | GPL-2.0 | **GPL-2.0**, 18,092 B | 108 | 2026-11-02 | Alive |
+| `didoesdigital/steno-dictionaries` | GPL-2.0 | **GPL-2.0**, 18,092 B | 100 | 2026-03-24 | Alive |
+| `crides/steno` | MIT | **MIT**, 1,063 B → **1,020 B** | 75 | 2024-07-25 | Slowing |
+| `CemraJC/stenotoppers` | GPL-3.0 | 🔴 **GPL-3.0**, 35,141 B — *first run misread this as AGPL* | 74 | 2024-02-08 | Stale |
+| `petercpark/The_Uni` | ⚠️ `NOASSERTION` | **Creative Commons**, 211 B | 73 | 2024-11-16 | Slowing |
+| `mike-ady/Stenokey` | ⚠️ `NOASSERTION` | 🔴 **BESPOKE PROSE SPLIT**, 219 B — firmware and schematic on different terms | 59 | 2020-02-25 | Stale 6 y |
+| `molly/SOFT-HRUF` | ⚠️ `NOASSERTION` | 🔴 **Hardware (OHL-class)**, 13,940 B — **first in this KB** | 36 | 2018-06-28 | Stale 8 y |
+| `Kaoffie/steno_font` | OFL-1.1 | **OFL-1.1**, 4,443 B | 36 | 2021-12-23 | Stale |
+| `rime/rime-stenotype` | GPL-3.0 | 🔴 **GPL-3.0**, 35,147 B — *first run misread this as AGPL* | 7 | **2026-12-16** | Alive — pushed today |
+| `opensteno/plover-stenograph` | **NONE** | 🔴 **NO LICENCE FILE** (6 × 2) | 3 | 2026-12-06 | Alive — f:s **1.00** |
+| `bilo1967/LS.DIT` | **NONE** | 🔴 **NO LICENCE FILE**, ships third-party attributions only | 0 | 2026-12-07 | Alive |
+| `humus/stenorepo` | GPL-2.0 | **GPL-2.0**, 18,092 B | 2 | 2017-04-18 | 🔴 Only Spanish dictionary set — stale 9 y |
+
+🥇🥇🥇 **THE INSTRUMENT, NOT THE DATA, WAS THE DEFECTIVE PART — FOURTH CONSECUTIVE PASS.** The first
+licence classifier tested for `"gnu affero"` anywhere in the body. **GPL-3.0 §13 is titled *"Use with
+the GNU Affero General Public License"***, so **every GPL-3.0 file on this plane classified as
+AGPL-3.0**. Four artefacts were affected. 🔴 **The consequence was not cosmetic: it would have
+published four false `mis-named licence` disagreements and FLIPPED `112-P9`'s second clause from hit
+to fail.** 📌 **Classify a licence on its TITLE LINE. A full licence text names other licences, and a
+substring search over the body cannot tell a grant from a cross-reference.**
+
+🥇🥇 **BYTE LENGTHS ARE A LICENCE FINGERPRINT AND THEY SETTLED IT.** GPL-3.0 clusters at
+**35,141 / 35,147 / 35,149 B**; AGPL-3.0 at **34,523 B** (two files, identical digest); GPL-2.0 at
+**17,984 / 18,047 / 18,092 B** (three files sharing one digest). 📌 **Where the title line is
+ambiguous, the byte count is not. The 626-byte gap between GPL-3.0 and AGPL-3.0 is diagnostic.**
+
+🥇 **A LICENCE STATE NEW TO THIS KB: HARDWARE.** `molly/SOFT-HRUF` carries an **OHL-class hardware
+licence** (13,940 B) that no prior media plane produced, and `mike-ady/Stenokey` carries **219 bytes
+of bespoke prose splitting firmware from electrical schematic**. 📌 **On a hardware-heavy plane the
+unit of licensing is the LAYER, not the repository — and neither the API field nor a filename census
+can see a split stated in two lines of prose.**
+
+🔴 **MIT byte-constant: 8 of 8 at exactly 1,020 B** (raw 1,063–1,095 B), identical digest across all
+eight. **Denominator declared: the plane has 8 clean MIT files and 8 are scored.** ⚠️ **My digest
+`fe2a9817987f` ≠ the fleet's published `b854c0b41057` while the LENGTH agrees — the normalisers differ
+in quote/whitespace handling. The constant replicates; the digest does not travel between passes and
+should stop being quoted as if it did.**
+
+🔴 **Append-only note:** pass 111's section and all earlier history are preserved below, unmodified.
+
 ## 2026-12-16 — pass 111: **the BRANCH was the instrument all along, and a false "unlicensed" got published and caught**
 
 **Plane:** the fanwork archive plane (sealed before measurement in `compose/predictions_pass111.md`).

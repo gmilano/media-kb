@@ -13449,3 +13449,94 @@ per-work, author-held, machine-readable reservation that a generator can be audi
   The four unlicensed repositories and the one with no licence text have maintainers who could be
   told; **that is a real outward action requiring a person's approval, nobody is watching live, so it
   is declared and NOT taken — 14th consecutive pass in this fleet.**
+
+---
+
+## Pass 112 (2026-12-16) — trends on the realtime caption-production plane
+
+### The industry trend that frames the plane
+
+The mandated sweep (global + four regions, run **before** the envelope was sealed and declared GIVEN
+there) returns one consistent 2026 reading: **the media industry has stopped asking whether to adopt
+AI and started asking what it returns.** Akamai's *State of AI in Media 2026* frames the challenge as
+turning widespread experimentation into business value; TV Tech calls 2026 the year of **scaling**
+AI through the media enterprise; TVBEurope's contributors describe agentic AI as **beginning**, with
+false starts expected; Adobe's trends work finds the industry **over-estimating** consumer readiness
+for fully agentic experiences. Deloitte reports gen-AI lowering content-creation barriers across the
+sector.
+
+🔴 **Against that backdrop, this plane is the counter-example, and it is the useful one.** Live
+captioning is the one media workflow where **the human operator is not a legacy cost to be optimised
+away but the compliance artefact itself** — regulators judge caption *quality*, and certified human
+output is the benchmark ASR is measured against. 📌 **A plane where the human is the system is exactly
+where "scaling AI" advice stops applying, and that is why it was worth censusing: the engagement
+question is augmentation, not replacement, and the client's obligation is to the ACCURACY, not to the
+automation.**
+
+### Trend 383 — the live edge of this plane is at zero stars
+
+**15 of 46 artefacts sit at 0–1★ and several were pushed within days of this pass**, including
+`rime/rime-stenotype` **pushed 2026-12-16, the day of this census**. A star-thresholded census reports
+this plane as dormant. It is not dormant; it is **small and current**. 📌 **Twelfth confirmation of
+`healthcare` `c45`'s errand: census by `sort=updated`, not only by `sort=stars`. On a plane whose
+total mass is 4,150★ and whose hub holds 62.9 % of it, a star threshold of even 2 erases the entire
+working edge.**
+
+### Trend 384 — the plane's growth is in LANGUAGES, not in features
+
+The artefacts pushed most recently are overwhelmingly **new language theories and dictionaries**, not
+new capabilities: Japanese (`Plover_Mejiro`, 2026-12-04), Chinese (`rime-stenotype`, 2026-12-16),
+Korean (`ko-autospace` 2026-12-10, `sokki` 2026-08-07, `Semo-e_keyboard` 2026-12-04), Portuguese
+(`stenust`, 2026-12-05), and new English theories (`lyk-steno-theory` 2026-12-15, `cxuno/steno`
+2026-12-02). 📌 **`R112-8` has a temporal form: because a steno theory maps chords to ONE language's
+phonology and cannot be ported, the plane's only available growth direction is ANOTHER LANGUAGE. This
+is a plane that expands sideways across markets rather than upwards in capability** — which is
+precisely the shape a global studio is positioned to serve and a single-market vendor is not.
+
+### Trend 385 — the accessibility obligation is hardening while the open tooling is not
+
+Across all four regions the 2026 instruments move the same way — **toward enforceable caption
+obligations and toward AI-transparency duties that attach to synthetic output**:
+
+- **EMEA:** the European Accessibility Act regime and Ofcom's access-services quotas set the duty; the
+  **EU AI Act Article 50 transparency obligations apply from 2 August 2026**, and the European
+  Parliament adopted its position on the AI Act Omnibus simplification package by **569 to 45**.
+- **North America:** FCC caption-quality rules and ADA obligations are long-standing; 2026 state
+  activity targets **synthetic performers and AI disclosure** (New York's **S8420A** requires
+  disclosure where generative AI creates a synthetic performer in an advertisement), while the push
+  for a single federal framework continues against state-by-state regulation.
+- **APAC:** Latham & Watkins' September 2026 survey finds a **significant acceleration** in AI
+  regulation across the region, sorting it into binding risk-based frameworks, targeted rules and a
+  third class; labelling of generative output is a recurring theme.
+- **LATAM:** regulation is **fragmented, with no fully harmonised national regime**; **Peru's Law
+  No. 31814 regulation took effect in January 2026**, and **Mexico's AI-related amendments to its
+  copyright, labour and film laws passed both chambers in April 2026 and await publication in the
+  DOF**.
+
+🔴 **The gap this produces is the pass's engagement thesis.** The duty is on **caption quality and
+disclosure**; the open tooling on this plane produces **a text stream with no quality metric, no
+broadcast encoding and no disclosure signal**. 📌 **Nothing in the census measures accuracy rate or
+latency — the two numbers every one of these regimes is enforced on. The compliance artefact a client
+needs is the one thing no artefact emits.**
+
+⚠️ **Sourcing grade, declared: the regional instruments above come from law-firm digests, trade press
+and policy trackers, NOT from primary gazettes, except where an EU institutional vote is cited.
+They are published because they are actionable and flagged because they are secondary.**
+🔴 **Evidence monoculture, FIFTH consecutive industry: only EMEA and NA rest on instruments from the
+regulator, court or legislature itself.**
+
+### Trend 386 — six instruments failed in one pass, and four would have published
+
+This is recorded as a trend because it is now the KB's most reproducible finding. Pass 110 found its
+census instrument defective; pass 111 found two of its five virginity rungs defective; **pass 112
+found the law pass 111 derived to be generalised from n = 1, plus FIVE further defects in its own
+measuring apparatus** — a word-bounded matcher that erases inflected multiword handles
+(`live caption`: 0 vs 9, **100 % loss**), a licence classifier that read GPL-3.0 as AGPL because
+**GPL-3.0 §13 names the Affero licence**, and a verification grep whose 140-character context window
+**returned zero on a string that is present**, an inherited gap-query class that covers native
+SCRIPT but no Latin-script foreign LANGUAGE (and so reported LATAM as empty when it holds six
+artefacts), and finally **a wrong repository handle in the sealed envelope's own GIVEN, written from
+memory and caught only by the post-write URL re-verification**. 📌 **Four of the six would have
+shipped as clean, confident, publishable findings. The least-audited place in this KB is still not the data — it is the
+MEASURING INSTRUMENT.** 🔴 **Standing consequence adopted here: every inherited law this KB cites must carry its
+`n`. `R112-1` and `R112-2` are published as `n=1` in their own text.**

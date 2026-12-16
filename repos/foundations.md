@@ -11065,3 +11065,107 @@ carry the API field only and are marked as such. Corpus provenance was establish
 and packaging manifests, **not** by auditing any data. **No third-party code was executed (34th
 consecutive pass — it is policy).** Affiliation was checked on the top of the census and the
 native-script set, **not enumerated over every result**.
+
+---
+
+## Pass 112 (2026-12-16) — foundations of the realtime stenographic / respeaking caption-production plane
+
+**46 strictly on-plane artefacts, all re-verified present through the `repo:` existence gate after
+writing. Licences read from the LICENSE BYTES across 6 filenames × 2 branches.** Census run **both**
+by `sort=stars` and by `sort=updated` (`healthcare` `c45`'s errand, **twelfth** execution).
+
+### The foundational tier — what a studio would actually build on
+
+| Repo | Licence (API) | **Licence (BYTES)** | ★ | f:s | Pushed | Role on the plane |
+|---|---|---|---|---|---|---|
+| `github.com/opensteno/plover` | GPL-2.0 | **GPL-2.0**, 17,984 B | 2,611 | 0.12 | 2026-12-10 | The engine everything else plugs into |
+| `github.com/Anodynous/stenogotchi` | AGPL-3.0 | **AGPL-3.0**, 34,523 B | 189 | 0.06 | 2022-08-06 | Headless appliance pattern: Pi + BT HID |
+| `github.com/panathea/art_of_chording` | ⚠️ `NOASSERTION` | **Creative Commons**, 20,844 B | 128 | 0.17 | 2025-11-26 | The free theory textbook — the plane's onboarding path |
+| `github.com/didoesdigital/typey-type` | AGPL-3.0 | **AGPL-3.0**, 34,523 B | 113 | 0.18 | 2026-04-26 | Operator training with progress telemetry |
+| `github.com/nimble0/dotterel` | GPL-2.0 | **GPL-2.0**, 18,092 B | 108 | 0.07 | 2026-11-02 | The only mobile engine on the plane |
+| `github.com/didoesdigital/steno-dictionaries` | GPL-2.0 | **GPL-2.0**, 18,092 B | 100 | 0.21 | 2026-03-24 | 🥇 A licensed, redistributable dictionary corpus |
+| `github.com/crides/steno` | MIT | **MIT**, 1,063 B → **1,020 B** | 75 | 0.12 | 2024-07-25 | 🥇 The only permissive artefact in the top ten |
+| `github.com/fourshade/spectra_lexer` | GPL-2.0 | **GPL-2.0**, 18,092 B | 38 | 0.13 | 2023-04-22 | Explains a chord→word mapping; the audit surface |
+| `github.com/aerickt/plover-lapwing-aio` | MIT | **MIT**, 1,063 B → **1,020 B** | 20 | 0.35 | 2026-12-06 | Reproducible theory install — the deployment unit |
+| `github.com/chambln/plover-phenrsteno` | GPL-2.0 | **GPL-2.0**, 18,092 B | 12 | 0.17 | 2022-04-07 | Non-rhotic theory written **for British captioners** |
+| `github.com/opensteno/plover-stenograph` | **NONE** | 🔴 **NO LICENCE FILE** | 3 | 1.00 | 2026-12-06 | The commercial-hardware bridge |
+| `github.com/bilo1967/LS.DIT` | **NONE** | 🔴 **NO LICENCE FILE** | 0 | 0.00 | 2026-12-07 | The plane's only respeaking application |
+| `github.com/balshetzer/ploverstream` | GPL-2.0 | **GPL-2.0**, 18,047 B | 0 | 0.00 | 2015-08-04 | The only caption-delivery server; 33-byte README |
+
+**Pass 103's star:fork synthetic detector, run on all 46: no synthetic signature.** The highest
+ratios are `opensteno/plover-stenograph` **1.00** (3★/3f) and `sammdot/plover-stenotype-extended`
+**0.56** (9★/5f) — both plugins, where forking IS the contribution path. The hub reads **0.12**, which
+is a healthy consumer:contributor shape. **No artefact shows the high-★/low-fork pattern the detector
+exists to catch.**
+
+### 🔴 The licence census, stated as a distribution and not as a mode
+
+Across all 46 artefacts, licence read **from bytes**:
+
+| State (from BYTES) | Count | Share | ★ mass | ★ share |
+|---|---|---|---|---|
+| GPL-2.0 | 8 | 17.4 % | 2,870 | **69.2 %** |
+| GPL-3.0 | 9 | 19.6 % | 253 | 6.1 % |
+| AGPL-3.0 | 2 | 4.3 % | 302 | 7.3 % |
+| **Copyleft subtotal** | **19** | **41.3 %** | **3,425** | **82.5 %** |
+| MIT | 7 | 15.2 % | 194 | 4.7 % |
+| Creative Commons (CC0 / CC-BY-SA) | 4 | 8.7 % | 209 | 5.0 % |
+| OFL-1.1 | 1 | 2.2 % | 36 | 0.9 % |
+| **Permissive + open-content subtotal** | **12** | **26.1 %** | **439** | **10.6 %** |
+| 🔴 **No licence file at all** | **13** | **28.3 %** | **191** | **4.6 %** |
+| 🔴 Bespoke prose split | 1 | 2.2 % | 59 | 1.4 % |
+| 🔴 Hardware (OHL-class) | 1 | 2.2 % | 36 | 0.9 % |
+
+📌 **The headline a studio needs is the ★-MASS column, not the count column: 82.5 % of this plane's
+traction is copyleft and 10.6 % is permissive-or-open-content. A count-only census reads 26.1 %
+permissive and OVER-STATES reusable traction by a factor of 2.5.** 🔴 **And 28.3 % of artefacts carry
+no licence file — the second-highest unlicensed share this KB has measured, behind `healthcare`
+`c44`'s 81.3 %.**
+
+⚠️ **Verification disclosure, because the row above is the one a proposal would quote.** Of the 13
+"no licence file" artefacts, **6 were confirmed by bytes** across 6 filenames × 2 branches
+(`brentn/StenoTray`, `ttempe/YASK`, `sammdot/plover-stenotype-extended`, `panathea/plover_portuguese`,
+`opensteno/plover-stenograph`, `bilo1967/LS.DIT`); the remaining **7 rest on the API's `NONE` field
+and are NOT byte-confirmed** (`kburchfiel/rope`, `Jade-GG/plover_phrasing`,
+`Go-Jinhan/plover-korean-dictionary`, `Ahho0927/ko-autospace`, `0100cho/munche-minutes`,
+`Levi02114/LiveConfTranslation`, `Pyonzilla/stenodex`). **They are listed as unlicensed on weaker
+evidence than the other six, and this pass declines to merge the two grades of evidence into one
+number without saying so.** 🔴 **Pass 112's own licence-classifier failure is the reason this
+disclosure exists.**
+
+### What `sort=updated` found that `sort=stars` cannot — twelfth confirmation
+
+Fifteen artefacts at **0–1★**, invisible to a star-ordered census, several pushed within days:
+`noahlyk/lyk-steno-theory` (GPL-3.0, 2026-12-15), `Ahho0927/ko-autospace` (no licence, 2026-12-10,
+Korean spacing), `opensteno/plover-stenograph` (2026-12-06), `rime/rime-stenotype` (GPL-3.0, pushed
+**2026-12-16 — today**), `bilo1967/LS.DIT` (2026-12-07), `Gabriel-c0Nsp/stenust` (MIT, 2026-12-05),
+`0100cho/munche-minutes` (2026-11-27), `CRAZECRAZE/lapwing-lab` (GPL-3.0, 2026-10-30),
+`gfixler/plover-fixler-spelling` (GPL-2.0, 2026-10-21), `Pyonzilla/stenodex` (2026-11-02),
+`thebillington/steno-start-open-dict` (CC, 2026-11-01), `RYUKIUN/ESP32-StenoKeyboard` (GPL-2.0,
+2026-11-17), `tncargil/Nates-Steno-Dictionaries` (2026-12-02), `RandTrawick/Steno` (2026-12-10),
+`cxuno/steno` (GPL-3.0, 2026-12-02). 📌 **The plane's live edge is almost entirely at 0★. A
+star-thresholded census would report this plane as dormant; it pushed code today.**
+
+### 🥇 The dataset finding — and it is the opposite of pass 111's, in the same industry
+
+**`112-P13` hit.** This plane ships **licensed, redistributable primary data**:
+`didoesdigital/steno-dictionaries` (**GPL-2.0**, 18,092 B verified), `paulfioravanti/steno-dictionaries`
+(**GPL-3.0**), `thebillington/steno-start-open-dict` (**Creative Commons**, 472 B),
+`danielgzv/TaquigrafiasSCJN.Out_of_context` (**CC0-1.0**, 7,048 B), `opensteno/awesome-plover`
+(**CC0-1.0**), `Sinseiki/Semo-e_keyboard` (**CC-BY-SA-4.0**, 20,137 B).
+
+📌 **`R112-13`: corpus licensability is a property of WHO AUTHORED THE CORPUS, not of the domain.**
+Pass 111 found the fanwork corpus unlicensable because its rightholders are hundreds of thousands of
+individuals. **One plane over, in the same industry, the core asset is a dictionary the project wrote
+itself — clearable by one decision.** 🔴 **This single fact decides whether an engagement here is a
+CLEARANCE project or a BUILD project, and it cannot be inferred from the industry.**
+
+### Negative findings, published as findings
+
+- 🔴 **No standards body has an open artefact.** Searched for open repositories from the bodies that
+  set caption obligations and certify operators; **none returned a maintained permissive repository.**
+- 🔴 **No broadcast caption encoder on the plane** — `steno CEA-708`, `steno EBU-TT`,
+  `stenography TTML`, `steno SRT caption output` all return **0**.
+- 🔴 **No ASR/steno hybrid in the census.** Respeaking is represented by **one unlicensed
+  application** (`LS.DIT`) and one Korean dictation tool (`modakbul-gongbang/sokki`, MIT). The
+  workflow the industry is actually moving to has **almost no open code**.

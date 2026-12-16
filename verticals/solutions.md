@@ -5745,3 +5745,52 @@ product handles. **No open tag-wrangling tool** separable from `otwarchive` was 
 (`kaerstyne/ao3-wrangling-scripts`, GPL-3.0, 16★, last pushed 2021, is a userscript collection, not a
 system). **No open moderation platform** for this content class was found, which matters because
 Brazil's Decree 12,880/2026 and China's labelling regime both bear on exactly this surface.
+
+---
+
+## Pass 112 (2026-12-16) — platforms of the realtime caption-production layer
+
+**The question this plane answers for a studio:** when a client must caption live output —
+a broadcast, a parliamentary session, a court, a lecture, a stadium — **what can be deployed and
+customised, rather than written?**
+
+### The deployable platforms, licence read from bytes
+
+| Platform | Repo | Licence (BYTES) | What it actually is | Customisation surface |
+|---|---|---|---|---|
+| **Plover** | `github.com/opensteno/plover` | **GPL-2.0**, 17,984 B | The plane's Odoo: an engine with a real plugin API, 316 forks, pushed 2026-12-10 | Python plugin entry points; dictionary formats; machine protocols |
+| **Dotterel** | `github.com/nimble0/dotterel` | **GPL-2.0**, 18,092 B | Android IME — the only mobile deployment target on the plane | Theory/dictionary swap; Android IME surface |
+| **Stenogotchi** | `github.com/Anodynous/stenogotchi` | **AGPL-3.0**, 34,523 B | Appliance pattern: Raspberry Pi presenting as a Bluetooth keyboard | Device profile; output target |
+| **Typey Type** | `github.com/didoesdigital/typey-type` | **AGPL-3.0**, 34,523 B | Operator training platform with progress data | Drill sets; the dictionary it trains against |
+| **LS.DIT** | `github.com/bilo1967/LS.DIT` | 🔴 **NO LICENCE FILE** | Remote live subtitling + respeaking, interpreter↔room, **DIT – Università di Bologna** | 🔴 **None safely — no grant exists** |
+| **ploverstream** | `github.com/balshetzer/ploverstream` | **GPL-2.0**, 18,047 B | The only caption-delivery server; **33-byte README** | Undocumented; read the source |
+| **Semo-e** | `github.com/Sinseiki/Semo-e_keyboard` | **CC-BY-SA-4.0**, 20,137 B | Korean steno layout, documented in Korean | Layout and combination rules |
+
+🔴 **The platform comparison a client will ask for, answered honestly: there is no Odoo here.**
+`Plover` is the only artefact on the plane with the three properties a platform needs — a plugin API,
+a contributor base (316 forks) and current maintenance (pushed 2026-12-10). **Everything else is
+either a dictionary, a keyboard, a textbook, or a single-author tool.** 📌 **The plane has ONE
+platform and forty-five accessories.**
+
+### 🔴 What is NOT here, and it is the half the engagement needs
+
+| Missing layer | Status | Consequence for a deliverable |
+|---|---|---|
+| Broadcast caption encoding (CEA-608/708, EBU-TT-D, TTML, SCTE) | **ZERO artefacts** — four searches, all 0 | The last mile to air is **custom work, every time** |
+| Caption-quality measurement (accuracy rate, latency, NER model) | **No artefact found** | The metric regulators judge by **cannot be measured with open code** |
+| ASR + human hybrid (respeaking with correction) | **One unlicensed app** (`LS.DIT`) | The workflow the industry is moving to has **almost no open code** |
+| Operator certification / credential tracking | **No artefact found** | Staffing and compliance records stay in spreadsheets |
+| Vendor output protocols | **Input bridged** (`plover-stenograph`), **output absent** | The operator **owns the writer and rents the encoder** |
+
+📌 **`R112-12` restated as a platform fact: this plane reverse-engineers the vendor's INPUT protocol —
+`opensteno/plover-stenograph` drives Stentura Protégé, Fusion, Élan Mira, Cybra, Diamanté, Wave and
+Luminex writers over USB and Wi-Fi — and emits NOTHING toward the vendor's output format. A studio
+integrating live captions into a broadcast chain is not customising a platform; it is building the
+bridge that nobody has built.**
+
+🔴 **And the bridge that does exist carries NO LICENCE FILE.** `opensteno/plover-stenograph` is the
+single most strategically useful artefact on the plane for an engagement — it is the only open code
+that talks to the hardware working captioners already own — and it has **no licence file on 6
+filenames × 2 branches**, with a fork:star ratio of **1.00**. 📌 **The most useful artefact and the
+least shippable artefact are the same artefact. That is the engagement's central fact, and it is a
+LEGAL finding, not a technical one.**

@@ -9,6 +9,152 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 112: **six measuring instruments failed in six different directions, and four of them had already produced publishable-looking false findings**
+
+**What this pass is.** A **new plane** chosen by scanner under pass 111's errand: the **realtime
+stenographic / respeaking caption-production plane** — software by which a **human operator** produces
+a live caption stream. The load-bearing product rung (`Plover`, `stenotype`, `Stenoboard`,
+`plover-plugins`, `StenoKeyboard`) read **5/5 zero** before the census. Predictions sealed in
+`compose/predictions_pass112.md` at 19:39Z. **46 strictly on-plane artefacts censused; 46/46
+re-verified present.**
+
+### 🥇🥇🥇 `R111-0` WAS GENERALISED FROM n = 1, AND THIS PASS REFUTES IT WITH TWO POSITIVE CONTROLS
+
+Pass 111 measured a **92.9 % (13/14)** false-virgin rate on the rule and party rungs of one censused
+plane and concluded those rungs are structurally rotten. Measured here on **two further planes known
+to be censused**, word-bounded over 23 files / 100,819 lines:
+
+| censused plane | censused by | rule+party handles at **0** | false-virgin rate |
+|---|---|---|---|
+| fanwork archive | pass 111 | **0 / 9** | **0.0 %** |
+| manga localisation | pass 110 | **3 / 10** | **30.0 %** |
+| house of worship | an early pass | 13 / 14 (pass 111's figure) | 92.9 % |
+| **pooled** | — | **16 / 33** | **48.5 %** |
+
+📌 **`R112-0`: the false-virgin rate measures the REGISTER OF THE PASS THAT CENSUSED THE PLANE, not the
+rung class.** Passes 110–111 wrote their domain nouns into the KB (`scanlation` 13, `fanwork` 18,
+`webtoon` 46) so their planes are detectable on rule rungs; the early pass that censused worship wrote
+only product names. ⇒ **A rule/party zero is evidence about WHEN a plane was censused. Pass 111's "two
+rotten rungs" is a property of this KB's own history, and it is CURING with time.** 🔴 **What survives:
+PRODUCT rungs detected a censused plane in 3 of 3 cases** (0/5 and 1/5 zero on the two controls).
+
+### 🥇🥇🥇 AND THEN THREE MORE INSTRUMENTS BROKE — EACH IN A DIFFERENT DIRECTION
+
+🔴 **(a) The word-bounded matcher MANUFACTURES false virgins on multiword handles whose last word
+inflects.** `live caption` reads **0 word-bounded** and **9 by substring** — **100 % of occurrences
+lost** — because every occurrence is `live captioning` (×5) or `live captions` (×4). 📌 **`R112-0b`:
+word-bounding, adopted in pass 110 to REMOVE contamination, introduces the opposite error on multiword
+handles. Probe a multiword handle on its STEM, not word-bounded whole.**
+
+🔴 **(b) The licence classifier read GPL-3.0 as AGPL — because GPL-3.0 §13 CROSS-REFERENCES the Affero
+licence by name.** Four artefacts (`CemraJC/stenotoppers`, `caru/Stenoboard`, `JEEBIS27/Plover_Mejiro`,
+`rime/rime-stenotype`) were classified AGPL on the first run and are **GPL-3.0 by title line and byte
+length (35,141 / 35,147 / 35,149 B)**. ⇒ 🔴 **Had it shipped, it would have published four false
+"mis-named licence" disagreements AND flipped `112-P9`'s second clause from hit to fail. The
+instrument would have manufactured a finding that looked exactly like a real one.** Fix: classify on
+the **title line**, never on a substring search of the body.
+
+🔴 **(c) A verification step nearly DELETED a true finding.** Checking `bilo1967/LS.DIT`'s affiliation
+with `grep -oE '.{70}universit.{70}'` returned **0 hits** — not because the string is absent but
+because it sits too near a line end for a 140-character context window. A plain grep finds README
+line 89: **"Autore e copyright: Gabriele Carioli. Compagnia: DIT - Università di Bologna."**
+📌 **`R112-0c`: a verification instrument can produce a FALSE NEGATIVE and thereby erase a true
+finding. Three of this pass's four instrument failures would have published cleanly.**
+
+### 🥇🥇 THE FIFTH FAILURE IS IN THE INHERITED GAP-QUERY CLASS, AND IT INVENTED A WHOLE EMPTY REGION
+
+Pass 111's gap-query class requires rule, party, product-name **and native-script** handles. **Native
+SCRIPT covers CJK and misses every Latin-script foreign language.** Searching this plane in English
+and CJK produced "LATAM: one Portuguese theory, no jurisdiction, no region" — **a clean, confident,
+FALSE gap.** Probing in the target market's own language found:
+
+| Artefact | Repo | Licence (BYTES) | ★ | Why it is attributable |
+|---|---|---|---|---|
+| Taquigrafías SCJN | `github.com/danielgzv/TaquigrafiasSCJN.Out_of_context` | **CC0-1.0**, 7,048 B | 1 | 🔴 Names **Mexico's Suprema Corte de Justicia de la Nación** — a court stenography word list |
+| Teoria da Estenotipia | `github.com/patriciaverso/teoria_estenotipia` | **NO LICENCE FILE** | 0 | Derives from a named Brazilian firm, **Steno do Brasil** |
+| Estenotipia Brasileira | `github.com/joaomonteandrade/Estenotipia-Brasileira-para-Iniciantes` | **NO LICENCE FILE** | 0 | **"estenotipia brasileira"** names a national system |
+| Stenust | `github.com/Gabriel-c0Nsp/stenust` | **MIT**, 1,076 B → **1,020 B** | 0 | Portuguese-language Rust TUI, pushed 2026-12-05 |
+| stenorepo | `github.com/humus/stenorepo` | **GPL-2.0**, 18,092 B | 2 | The **only** Spanish Plover dictionary repo — **stale since 2017-04-18** |
+
+📌 **`R112-8b`: a gap query must run in the TARGET MARKET'S LANGUAGE, not merely its SCRIPT. `plover
+spanish steno` returns 0; `plover español` returns the only Spanish dictionary set in existence.**
+🔴 **An English-only probe on this plane does not under-report LATAM — it reports LATAM as empty.**
+
+### 🥇🥇 NATIVE SCRIPT IS LOAD-BEARING HERE, AND `111-P8` INVERTS EXACTLY AS PREDICTED
+
+Nine artefacts are findable **only** by a native-script handle (`速記`, `속기`): `JEEBIS27/Plover_Mejiro`
+(27★, **GPL-3.0**, メジロ式速記, Japanese), `sammdot/plover-maajik` (11★, **MIT**, 孖翼粵語速記法,
+Cantonese), `rime/rime-stenotype` (7★, **GPL-3.0**, pushed **2026-12-16**, Chinese),
+`modakbul-gongbang/sokki` (7★, **MIT**, Korean), `Sinseiki/Semo-e_keyboard` (8★, **CC-BY-SA-4.0**),
+`Go-Jinhan/plover-korean-dictionary`, `Ahho0927/ko-autospace`, `Levi02114/LiveConfTranslation`,
+`0100cho/munche-minutes`. 📌 **`R112-8`: native-script productivity is high exactly where the artefact
+is LANGUAGE-SPECIFIC BY CONSTRUCTION — a steno theory maps chords to ONE language's phonology and
+cannot be ported — and near zero where the artefact is a client of one foreign service (pass 111).**
+
+### 🥇 THE PLANE BRIDGES THE VENDOR'S INPUT AND IGNORES THE VENDOR'S OUTPUT
+
+`steno CEA-708` **0** · `steno EBU-TT` **0** · `stenography TTML` **0** · `steno SRT caption output`
+**0**. **No strictly on-plane artefact emits any broadcast caption encoding**, and the two delivery
+artefacts confirm it: `balshetzer/ploverstream` is a "Captioning server" with a **33-byte README** and
+no documented wire format; `bilo1967/LS.DIT` mentions no caption standard in 12,121 B of README.
+**Yet `opensteno/plover-stenograph` reverse-engineers commercial Stenograph writers** — Stentura
+Protégé, Fusion, Élan Mira, Cybra, Diamanté, Wave, Luminex — **over USB and Wi-Fi.** 📌 **`R112-12`:
+the plane reverse-engineers the vendor's INPUT protocol and ignores the vendor's OUTPUT format
+entirely, because the operator OWNS the writer and RENTS the encoder. The integration is the
+deliverable.**
+
+### Controls, stated with their matcher
+
+**Negative controls, `random.Random(112)` over pass 107's grammar** (`(C V)×3 + C`): `vumosep`,
+`kutaruk`, `tolijeh`, `tuporib`, `dakirab` — **5/5 at zero**, raw and word-bounded. **The grammar
+reproduces for a sixth seed.** **Positive controls, word-bounded (substring in brackets):** `MIT`
+**6,473** (8,206 ⇒ **21.1 % contamination, replicating pass 111's 21.0 % and pass 110's 21.1 %**),
+`licence` **6,075** (6.1 %), `accessibility` **272** (2.5 %), `caption` **124** (**55.9 %**),
+`captioning` **91** (0.0 %), `subtitle` **87** (46.6 %), `region` **1,411** (38.4 %).
+🔴 **The plane's one non-zero pre-census reading, classified per pass 107's errand:** `CART` = 1 at
+`compose/patterns.md:9185` — *"leave the DIT cart before the offload is verified"* — a **digital
+imaging technician's trolley on a film set**, not *Communication Access Realtime Translation*.
+📌 **A new contamination class: HOMOGRAPH-ACROSS-DOMAINS, where the colliding sense is from the SAME
+industry.**
+
+### Envelope scorecard — published whole
+
+**10 hits · 3 genuine failures · 1 failure guaranteed by design.** `112-P1` ★-concentration **74.0 %**
+(hit) · `112-P2` copyleft-modal by count **and** by mass, permissive mass **2.1 %** (hit) ·
+`112-P5` fragile control **0** (hit) · `112-P6` leader is an engine (hit) / `112-P7` **fails by
+design** · `112-P8` native script productive (hit) · `112-P9` **5 disagreements, 5/5 of mode
+`NOASSERTION`-vs-real, zero mis-named** (hit) · `112-P10` **9 of top 10 unshippable** vs ≥ 6 (hit) ·
+`112-P11` unattributed **93.5 %** institution-only, **69.6 %** counting language (hit under both
+readings) · `112-P12` zero broadcast encodings (hit) · `112-P13` licensed redistributable dictionary
+corpora exist (hit).
+
+🔴 **THE THREE FAILURES ARE WORTH MORE THAN THE TEN HITS, AND TWO OF THEM FAIL THE SAME WAY.**
+**`112-P3` predicted 95 (85–105) for `stenography` and the true total is 1,151 — signed error
++1,056, +1,112 %.** **`112-P4` predicted 420 (380–460) for `steno` and the true total is 2,906 —
+signed error +2,486, +592 %.** 📌 **Both point estimates failed by UNDER-estimating, in the same
+direction, by an order of magnitude — while the deliberately fragile quoted-phrase control (`112-P5`)
+HIT at 0. The estimator is not badly calibrated at random: it systematically under-predicts totals
+for handles that are COMMON TECHNICAL WORDS, and it is accurate only where it predicts emptiness.**
+🔴 **`112-P3`'s second clause failed too, and failed BY THE LETTER: misspellings of *steganography*
+are 7 of the first 30 = 23.3 % against a sealed floor of 25 %. Counting all off-plane contamination
+(including one brand-name collision, `bramses/stenography-obsidian`) gives 8/30 = 26.7 %, which would
+have passed — so the claim fails on the class it named and would have held on the class it meant.**
+📌 **A new contamination class, measured: MISSPELLING-NEIGHBOUR — `stenography` ⇄ `steganography`, a
+distinct mechanism from the handle and substring classes.**
+
+### 🔴 THE SIXTH FAILURE IS THE AUTHOR'S OWN MEMORY, AND IT IS IN THE SEALED ENVELOPE
+
+The envelope's GIVEN names the hub repository **`openstenoproject/plover`**. **That handle does not
+exist; the repository is `opensteno/plover`.** It was caught by this pass's own post-write URL
+re-verification (pass 109's errand) and is recorded as a **post-seal correction** in
+`compose/predictions_pass112.md` — **the sealed text is left standing, not edited.**
+📌 **The pass whose headline is "the measuring instrument is the defective part" misnamed, from
+memory, the one repository it had declared as known-in-advance. Pass 111 warned that a claim about a
+plane having ≥ 1 artefact "would be a prediction about my own memory"; this is that warning coming
+true in the safest-looking place in the document.** 🔴 **Consequence for pass 113: a GIVEN declared
+from memory must carry its own `repo:` existence check AT SEALING TIME. One call would have caught
+this before the envelope closed.**
+
 ## 2026-12-16 — pass 111: **the consent signal is in version control, and three inherited laws all survived an attempt to break them**
 
 **What this pass is.** A **new plane** chosen by scanner: the **fanwork archive plane** — software that

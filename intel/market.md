@@ -3838,6 +3838,37 @@ Naver, which places the **commercial** centre of gravity for UGC fiction partly 
 pass found **no Canadian-affiliated on-plane repository**. Searched on rule, party-full, party-acronym,
 product-name and native-script handles. **Measured, not assumed, and still empty.**
 
+
+#### Pass 112 (2026-12-16) — the realtime caption-production layer in North America: **the region holds the obligation, the certification regime and the hardware vendor — and NOT ONE repo-declared line of code**
+
+**Instruments.** FCC caption-quality rules and ADA obligations are the long-standing duty, and court
+and legislative proceedings carry CART requirements independent of broadcast rules. 2026 activity
+targets synthetic output rather than captions directly: **New York's S8420A** requires disclosure
+where generative AI creates a synthetic performer in an advertising context; **Colorado replaced its
+2024 AI Act in May 2026** with a regime focused on automated decision-making; **New York's RAISE Act**
+and **California's Transparency in Frontier AI Act** govern frontier developers. A **federal
+executive order** presses for a single national framework against state-by-state regulation.
+🔴 **Canada: the Artificial Intelligence and Data Act was not enacted and activity has slowed. This is
+a DECLARED EMPTY RESULT, not an unsearched one.**
+
+**Where the commercial weight is.** The dominant steno hardware vendor is a North American company,
+and **`opensteno/plover-stenograph` exists precisely to drive its writers** — Stentura Protégé,
+Fusion, Élan Mira, Cybra, Diamanté, Wave, Luminex — over USB and Wi-Fi. **The region therefore sets
+the plane's de-facto hardware standard.**
+
+🔴 **And the code gap is total, measured on every rung.** `opensteno/plover` — the hub holding
+**62.9 % of the plane's entire ★ mass** — is owned by an organisation handle (`opensteno`) whose
+repository **declares no affiliation and no region in 6,078 B of README**. Under this KB's standing
+rule it is assigned **no region**, and `gh api users/{login}` remains denied, so the owner profile
+cannot be used. 📌 **The most important artefact on the plane is almost certainly North American and
+is NOT COUNTED AS SUCH, because this KB attributes on repo-declared evidence only. The cost of that
+rule is visible here and is paid in the open.**
+
+**Opportunity — and it is the integration, not the engine.** The region sets the obligation and owns
+the hardware; the open plane emits **no broadcast caption encoding whatsoever** (`steno CEA-708`,
+`steno EBU-TT`, `stenography TTML`, `steno SRT caption output` — **all 0**). 📌 **For a North American
+engagement the deliverable is the encoder-facing adapter plus `P112-2`'s caption-quality grader: the
+two artefacts the FCC's own quality standard is judged on and that no open repository provides.**
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8128,6 +8159,48 @@ set.** ⇒ **For a studio this is the best-qualified EMEA engagement on this pla
 specific, the standard is contested (so advice has value), the registry is coming, and there is no
 local open-source incumbent to compete with.**
 
+
+#### Pass 112 (2026-12-16) — the realtime caption-production layer in EMEA: **the only region with code attributable by INSTITUTION, and it is a university department with no licence file**
+
+**EMEA holds 2 of the 3 artefacts this pass assigns a region at all**, and both are attributable on
+evidence stated inside the repository:
+
+| Artefact | Repo | Licence (BYTES) | ★ | Attribution evidence |
+|---|---|---|---|---|
+| LS.DIT | `github.com/bilo1967/LS.DIT` | 🔴 **NO LICENCE FILE** | 0 | README line 89: **"Autore e copyright: Gabriele Carioli. Compagnia: DIT – Università di Bologna."** |
+| Phenrsteno | `github.com/chambln/plover-phenrsteno` | **GPL-2.0**, 18,092 B | 12 | README: *"Non-rhotic phonemic steno theory… for **British captioners**"* |
+
+🥇 **`LS.DIT` is the census's ONLY respeaking application** — remote live subtitling, interpreter↔room
+in both directions, local recognition, 12,121 B of Italian documentation, pushed **2026-12-07** — and
+it **ships `licenses/KROKO-ATTRIBUTION.txt` for its third-party recogniser while stating no licence of
+its own.** 📌 **The most advanced artefact on the plane's most important growth workflow belongs to a
+university translation-and-interpreting department and cannot be built on.**
+
+🔴 **This finding was nearly ERASED by this pass's own verification step.** A context-window grep
+(`.{70}universit.{70}`) returned **0 hits** because the string sits too near a line end; a plain grep
+found it immediately. **A false negative in a verification instrument would have deleted EMEA's only
+institutional attribution and published the region as code-empty.** (`R112-0c`.)
+
+🥇 **Phenrsteno is attributed by PHONOLOGY, which is an attribution route new to this KB.** A
+*non-rhotic* theory is built for non-rhotic speech, and the README names **British captioners** as the
+market. 📌 **A phonological property plus a named professional market is stronger regional evidence
+than a README's language, because it states WHO THE ARTEFACT IS FOR rather than who wrote it.**
+
+**Instruments.** The European Accessibility Act regime and Ofcom's access-services quotas set the
+captioning duty. **EU AI Act Article 50 transparency obligations apply from 2 August 2026**, and the
+**European Parliament adopted its position on the AI Act Omnibus simplification package by 569 to
+45**. The DPP's *European Media Trends 2026* finds **a quarter of European media companies changing
+strategy toward in-house development or greater integration responsibility**, with broadcasters wary
+of cloud media tooling dependent on third-party AI engines hosted outside Europe; an **imec-SMIT
+(VUB)** study of May 2026 argues value accrues to whoever controls infrastructure, data, models,
+interfaces and rights. In MENA, Deloitte reports **Arab media AI spending reaching ~$520 M in 2026**,
+with adoption ranging **75 % in the UAE to 35 % in Lebanon**.
+
+**Opportunity.** 📌 **EMEA is the one region where the sovereignty argument and the plane coincide: a
+locally hosted, locally operated caption chain is exactly what a quarter of European broadcasters say
+they now want to own, and the plane's engine is GPL-2.0 — which for an in-house deployment is a
+feature, not a blocker.** The sellable work is deployment, operator training, and **re-implementing
+`LS.DIT`'s respeaking architecture under a real licence**, which cannot be forked and must be rebuilt.
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -12457,6 +12530,48 @@ China needs per-work provenance and labelling it can defend, and platform-level 
 author-opt-outs show the market already expects it. **This KB can name the obligation and the market;
 it cannot name a single APAC-attributable repository to build on, and says so.**
 
+
+#### Pass 112 (2026-12-16) — the realtime caption-production layer in APAC: **the densest code cluster on the plane, and the only artefact in the census wired to a government caption feed**
+
+🥇🥇 **APAC holds the plane's single strongest attribution and it is to a PARLIAMENT.**
+`github.com/0100cho/munche-minutes` (🔴 no licence file, pushed 2026-11-27) is a live viewer for the
+**National Assembly of Korea's Culture, Sports and Tourism Committee**, reading the **Assembly's own
+AI caption WebSocket feed** and importing official minutes from **record.assembly.go.kr** and video
+captions from **w3.assembly.go.kr**. 📌 **Government domains named in the README are the strongest
+attribution evidence this KB accepts — stronger than language, stronger than owner handle — because a
+state domain names a JURISDICTION and not merely a market.**
+
+🥇 **And the region carries the plane's native-script cluster, which no Latin handle can see:**
+
+| Artefact | Repo | Licence (BYTES) | ★ | Pushed |
+|---|---|---|---|---|
+| メジロ式速記 (Mejiro, Japanese) | `github.com/JEEBIS27/Plover_Mejiro` | **GPL-3.0**, 35,149 B | 27 | 2026-12-04 |
+| 孖翼粵語速記法 (MaaJik, Cantonese) | `github.com/sammdot/plover-maajik` | 🥇 **MIT**, 1,095 B → **1,020 B** | 11 | 2022-09-29 |
+| 打字速記法 (RIME, Chinese) | `github.com/rime/rime-stenotype` | **GPL-3.0**, 35,147 B | 7 | **2026-12-16** |
+| 세모이 자판 (Semo-e, Korean) | `github.com/Sinseiki/Semo-e_keyboard` | **CC-BY-SA-4.0**, 20,137 B | 8 | 2026-12-04 |
+| 속기 (Sokki, Korean) | `github.com/modakbul-gongbang/sokki` | 🥇 **MIT**, 1,067 B → **1,020 B** | 7 | 2026-08-07 |
+| 속기 Korean dictionary | `github.com/Go-Jinhan/plover-korean-dictionary` | 🔴 no file | 1 | 2026-05-27 |
+| Korean auto-spacing plugin | `github.com/Ahho0927/ko-autospace` | 🔴 no file | 0 | 2026-12-10 |
+| 실시간 속기 → translation | `github.com/Levi02114/LiveConfTranslation` | 🔴 no file | 0 | 2026-11-24 |
+
+📌 **Nine artefacts are findable ONLY by a native-script handle (`速記`, `속기`). An English-only
+census reports APAC as empty on this plane.** 🔴 **Korea alone carries five, including the one wired to
+its own legislature — and all five Korean artefacts bar `sokki` and `Semo-e_keyboard` carry NO LICENCE
+FILE.**
+
+**Instruments.** Latham & Watkins' September 2026 survey finds **a significant acceleration in AI
+regulation across APAC over the preceding twelve months**, sorting the region into binding risk-based
+frameworks (South Korea, Vietnam cited), targeted rules (China), and a third class; **labelling of
+generative output** recurs across nine jurisdictions. Public broadcasters in Australia and Singapore
+are reported exploring AI for newsroom workflows, archiving and verification. APOS 2026 convenes
+global streamers, Indian conglomerates, Chinese platforms and AI/microdrama entrants, with AI the
+through-line of the programme; Tencent Video and iQIYI are named as generative-AI investors.
+
+**Opportunity.** 📌 **APAC is the only region where the plane's code, its growth edge and a live
+government caption feed are in the same place — and where the licence problem is at its worst: the
+Korean cluster is largely unlicensed. The first deliverable in a Korean or Japanese engagement is
+licence remediation on artefacts the client may already be using, and the second is the
+language-specific theory build that `R112-8` makes unavoidable.**
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -16880,6 +16995,60 @@ decree is already in force, and the EU-model convergence means the schema built 
 the European registry.** 🔴 **Honest counterweight: the region's commercial decision-makers for this
 plane sit in Seoul and Toronto, not in São Paulo. The buyer may be local; the product owner is not.**
 
+
+#### Pass 112 (2026-12-16) — the realtime caption-production layer in LATAM: **this pass published a confident, clean, FALSE regional gap and then caught it — the region has six artefacts and an English probe cannot see one of them**
+
+🥇🥇🥇 **THE HEADLINE IS A CORRECTION OF THIS PASS'S OWN METHOD.** Searching the plane on every handle
+class pass 111's gap-query rule requires — rule, party, product-name **and native script** — the only
+LATAM-plausible artefact was `panathea/plover_portuguese`, whose README names no jurisdiction, so
+under this KB's standing rule it receives **no region**. That would have published as *"LATAM: one
+Portuguese theory, no jurisdiction, zero attributable code"* — **confident, rule-compliant, and
+wrong.** Probing in the **target market's own language** found six:
+
+| Artefact | Repo | Licence (BYTES) | ★ | Pushed | Attribution evidence |
+|---|---|---|---|---|---|
+| Taquigrafías SCJN | `github.com/danielgzv/TaquigrafiasSCJN.Out_of_context` | **CC0-1.0**, 7,048 B | 1 | 2023-03-09 | 🥇 Names **Mexico's Suprema Corte de Justicia de la Nación** — court stenography word list |
+| Teoria da Estenotipia | `github.com/patriciaverso/teoria_estenotipia` | 🔴 **no licence file** | 0 | 2026-06-06 | Derives from a named Brazilian firm, **Steno do Brasil** |
+| Estenotipia Brasileira | `github.com/joaomonteandrade/Estenotipia-Brasileira-para-Iniciantes` | 🔴 **no licence file** | 0 | 2026-04-02 | **"estenotipia brasileira"** names a national system |
+| Stenust | `github.com/Gabriel-c0Nsp/stenust` | 🥇 **MIT**, 1,076 B → **1,020 B** | 0 | **2026-12-05** | Portuguese-language Rust TUI |
+| stenorepo | `github.com/humus/stenorepo` | **GPL-2.0**, 18,092 B | 2 | 2017-04-18 | 🔴 The **only** Spanish Plover dictionary set in existence |
+| TaquigrafiaPro | `github.com/deagleon/TaquigrafiaPro` | 🔴 **no licence file** | 0 | 2026-09-14 | Portuguese transcription app |
+
+📌 **`R112-8b`: a gap query must run in the TARGET MARKET'S LANGUAGE, not merely its SCRIPT.** Pass
+111's gap-query class names *native-script* handles, which covers CJK and **misses every Latin-script
+foreign language**. **`plover spanish steno` returns 0. `plover español` returns the only Spanish
+dictionary set that exists.** 🔴 **An English-plus-CJK probe does not under-report LATAM on this
+plane — it reports LATAM as EMPTY. This is the most consequential instrument failure of the pass,
+because the other three produced wrong numbers and this one produced a wrong REGION.**
+
+🥇 **The Mexican artefact is the plane's second-strongest institutional attribution** after Korea's
+Assembly viewer: a word list drawn from the **Supreme Court's own stenographic record**, released
+**CC0-1.0** (7,048 B verified). 📌 **Court stenography — not broadcast — is where LATAM's open caption
+assets actually sit, and it is released into the public domain. That is the opposite of the plane's
+global licence profile and the only CC0 primary data in the census.**
+
+🔴 **And the real gap, now measured rather than assumed: the Spanish-language tooling is ONE repository
+and it is nine years stale** (`humus/stenorepo`, last push **2017-04-18**). **Spanish is the largest
+language market in LATAM and the plane serves it with a single abandoned dictionary set.** 📌 **For a
+Spanish-language engagement there is no starting point to customise — the theory and dictionary are
+net-new work, and that is the honest scoping answer.**
+
+**Instruments.** Regulation is **fragmented, with no fully harmonised national AI regime** in the
+region. **Peru's regulation of Law No. 31814 took effect in January 2026**, promoting AI while
+reducing risk across health, education, justice and citizen security. **Mexico's AI-related amendments
+to its copyright, labour and film laws passed both chambers in April 2026 and await publication in the
+DOF.** Deepfakes, synthetic media and identity fraud are described as becoming enforcement priorities.
+Regional capability is being pooled rather than bought: **Latam-GPT, led by Chile's CENIA with support
+from 30+ institutions across eight countries**, brings together public institutions, universities,
+archives and media organisations. **Colombia's FLIP and Argentina's ADEPA** research AI adoption in
+media while tracking regulatory debate, and ADEPA has published tool and workflow guidance.
+
+**Opportunity.** 📌 **LATAM's asset is the court and legislative record, not the broadcast chain: the
+region's only public-domain caption data comes from a supreme court, and its accessibility duty
+(Brazil's captioning obligations among them) applies to broadcasters with no open Spanish or
+Portuguese tooling to meet it. The engagement is a language build on a public-domain seed — and
+Globant's Spanish- and Portuguese-language depth is the specific reason this is cheaper for a regional
+studio than for anyone working from English.**
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -24307,3 +24476,61 @@ because they are actionable and flagged because they are secondary.
 🔴 **Gap query class, as declared at sealing:** every "no code in region X" above was measured on
 **rule, party-full, party-acronym, product-name and native-script handles**. **Canada is a declared
 empty result, not an unsearched one.** Nothing above is published as coverage where it is silence.
+
+---
+
+## Pass 112 (2026-12-16) — cross-region reading of the realtime caption-production plane
+
+🔴 **NO REGION HOLDS MORE THAN ONE OF THIS PLANE'S FOUR AXES, AND THE HUB BELONGS TO NONE OF THEM.**
+
+| Axis | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **Obligation** (caption duty + AI disclosure) | 🥇 FCC quality rules, ADA, court CART, NY S8420A | 🥇 EAA, Ofcom quotas, **Art. 50 from 2 Aug 2026** | Accelerating, labelling-focused | Fragmented; Peru in force Jan 2026, Mexico pending DOF |
+| **Code** (repo-declared) | 🔴 **ZERO** | 2 artefacts (1 institutional) | 🥇 **9 artefacts**, 1 wired to a parliament | 6 artefacts, found only in Spanish/Portuguese |
+| **Primary data** | 🔴 none | 🔴 none | Assembly caption feed (not redistributable) | 🥇 **CC0 Supreme Court word list** |
+| **Hardware standard** | 🥇 The vendor whose writers `plover-stenograph` drives | 🔴 none | 🔴 none | 🔴 none |
+
+📌 **SEVENTH confirmation of the fleet's regional law, and the sharpest form yet: a region is not thin,
+it is thin ON AN AXIS. Here the four axes sit in four different continents and NO region holds two.**
+🔴 **A live-captioning engagement is therefore NECESSARILY multi-regional — the obligation is drafted
+in one region, the code is written in another, the only free data comes from a third, and the hardware
+standard from a fourth. That is the structural reason a global studio can quote this plane and a
+single-market vendor cannot.**
+
+🔴 **The unattributed majority, stated with its denominator and both readings.** Of 46 artefacts,
+**3 are assigned a region on institutional evidence (6.5 %), leaving 93.5 % unattributed**; counting
+language-of-theory as evidence, **14 carry some regional signal (30.4 %), leaving 69.6 %
+unattributed**. 📌 **Both readings clear `112-P11`'s 50 % threshold, so the prediction holds either
+way — but the two numbers are 24 points apart and this KB publishes both rather than choosing the
+flattering one.** ⚠️ **`gh api users/{login}` remains DENIED (ninth consecutive pass), so no artefact
+is placed by its owner's profile.**
+
+🥇 **A standing-rule tension this pass records rather than resolves.** This KB's inherited rule is that
+**a term of law names a jurisdiction and a language does not** (`healthcare`, Brazil's *ILPI*). On this
+plane that rule is strained, because **the artefact's FUNCTION is language-specific**: a steno theory
+maps chords to one language's phonology, so a Cantonese theory is not merely *written* in Cantonese,
+it is *only usable* by Cantonese captioners. 📌 **Proposed refinement, offered with its limits: where
+an artefact's function is language-bound, language is strong evidence of MARKET and still weak
+evidence of JURISDICTION. This pass assigns region on institution only, and publishes the
+language-based count beside it so a reader can apply whichever rule the engagement needs.**
+
+🔴 **The hole that spans every region: nobody measures caption quality.** All four regimes above are
+enforced on **accuracy and latency**, and **no artefact in the 46 emits either metric** — nor any
+broadcast caption encoding (`steno CEA-708`, `steno EBU-TT`, `stenography TTML`,
+`steno SRT caption output`: **0, 0, 0, 0**). 📌 **The single component every regulated client on every
+continent needs is the one component the open plane does not have, and because it reads the caption
+stream without linking the GPL engine, it is also the one component a studio can own outright
+(`P112-2`).**
+
+⚠️ **Sourcing grade, declared: APAC's and LATAM's instrument names, numbers and dates come from
+law-firm digests, trade press and policy trackers, NOT from primary gazettes; EMEA's parliamentary
+vote and NA's statutes are the only items resting on institutional sources. Published because
+actionable, flagged because secondary.** 🔴 **Evidence monoculture, FIFTH consecutive industry.**
+
+🔴 **Gap query class, as declared at sealing — and the declaration failed its own test.** Every "no
+code in region X" above was measured on rule, party, product-name **and native-script** handles, as
+pass 111 requires. **That class was INSUFFICIENT: it produced a false empty for LATAM, corrected only
+by probing in Spanish and Portuguese (`R112-8b`).** **Canada remains a declared empty result, not an
+unsearched one** — and it is now declared on the weaker, pre-correction class, so it is marked here as
+**provisionally empty, pending a French-language probe that this pass did NOT run.** 📌 **An informed
+gap is information; this one is published with the exact limit of its own evidence.**

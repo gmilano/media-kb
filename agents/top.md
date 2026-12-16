@@ -10010,3 +10010,94 @@ publishes **no endpoint, rate, or evasion detail**; records an artefact's extrac
 property of the artefact without reproducing how it works; and **recommends no deliverable built on
 this corpus.** The engagement finding is that the corpus is **not licensable** — that is a finding, not
 an obstacle to route around.
+
+---
+
+## Pass 112 (2026-12-16) — the realtime stenographic / respeaking caption-production layer
+
+**Plane:** the software by which a **human operator produces a live caption stream in real time** —
+steno translation engines, the chord dictionaries they translate through, the plugin layer,
+purpose-built steno hardware and its firmware, and respeaking tooling. **Caption PRODUCTION, not
+caption DISPLAY.** Predictions sealed in `compose/predictions_pass112.md` at 19:39Z, before
+measurement. Plane chosen **by scanner** on the product rung (`Plover`, `stenotype`, `Stenoboard`,
+`plover-plugins`, `StenoKeyboard` — **5/5 at zero** before the census).
+
+🔴 **Why this plane is a real gap and not an arbitrary pick.** The surrounding accessibility domain is
+heavily censused — `accessibility` **272**, `caption` **124**, `captioning` **91**, `subtitle` **87**,
+`audio description` **81**, `signwriting` **116**, `sign language` **50**, `ableplayer` **40** (all
+word-bounded) — while **every handle naming the human who produces a live caption read zero.**
+📌 **This KB censused captioning as an OUTPUT and never once censused its PRODUCTION. The two
+accessibility layers it did census are the two that have ML models; the one it skipped is the one
+where a HUMAN OPERATOR is the system.**
+
+**46 strictly on-plane artefacts censused, 46/46 re-verified present through the `repo:` existence
+gate after writing.** Licences below are read **from the LICENSE BYTES**, not from the API field.
+
+### The engines, dictionaries and delivery artefacts — top of the plane by ★
+
+| Agent / artefact | Repo | Licence (BYTES) | ★ | Pushed | What it is |
+|---|---|---|---|---|---|
+| Plover | `github.com/opensteno/plover` | **GPL-2.0**, 17,984 B | 2,611 | 2026-12-10 | The plane's hub: open stenotype engine, chord→text translation, plugin host |
+| Stenogotchi | `github.com/Anodynous/stenogotchi` | **AGPL-3.0**, 34,523 B | 189 | 2022-08-06 | Standalone Pi device: Plover + Bluetooth HID keyboard emulation |
+| Typey Type | `github.com/didoesdigital/typey-type` | **AGPL-3.0**, 34,523 B | 113 | 2026-04-26 | Drill trainer built for stenographers, not general typists |
+| Dotterel | `github.com/nimble0/dotterel` | **GPL-2.0**, 18,092 B | 108 | 2026-11-02 | The plane's only Android engine — steno as a mobile IME |
+| Di's steno dictionaries | `github.com/didoesdigital/steno-dictionaries` | **GPL-2.0**, 18,092 B | 100 | 2026-03-24 | The licensed dictionary corpus Typey Type drills against |
+| Spectra Lexer | `github.com/fourshade/spectra_lexer` | **GPL-2.0**, 18,092 B | 38 | 2023-04-22 | Stroke/rule analyser — explains WHY a chord maps to a word |
+| Lapwing all-in-one | `github.com/aerickt/plover-lapwing-aio` | **MIT**, 1,063 B → **1,020 B** normalised | 20 | 2026-12-06 | One-step installer for a whole theory's dictionaries + plugins |
+| Plover Stenograph | `github.com/opensteno/plover-stenograph` | **NO LICENCE FILE** (6 names × 2 branches) | 3 | 2026-12-06 | 🔴 The vendor bridge: drives commercial Stenograph writers over USB/Wi-Fi |
+| ploverstream | `github.com/balshetzer/ploverstream` | **GPL-2.0**, 18,047 B | 0 | 2015-08-04 | "Captioning server" — 33-byte README, no documented wire format |
+| LS.DIT | `github.com/bilo1967/LS.DIT` | **NO LICENCE FILE** | 0 | 2026-12-07 | 🔴 The census's ONLY respeaking application — remote live subtitling |
+
+🥇🥇🥇 **THE STAR MASS IS ARCHITECTURE, NOT DEMAND.** `opensteno/plover` holds **2,611★ of the top
+ten's 3,530 = 74.0 %**, and **2,611 of the whole plane's 4,150★ = 62.9 %**. 📌 **`R112-1`: where a
+plane is an ecosystem of plugins around ONE engine, ★ mass concentrates in the engine regardless of
+market size. Star HEIGHT measures demand; star CONCENTRATION measures architecture.** ⚠️ **`n=1` —
+this law is measured on one plane and is labelled as such.**
+
+🥇🥇🥇 **THE LICENCE READ A STUDIO ACTUALLY NEEDS: 9 OF THE TOP 10 CANNOT CARRY A PROPRIETARY
+DELIVERABLE.** Of the top ten by ★ — GPL-2.0 ×3, AGPL-3.0 ×2, GPL-3.0 ×1, Creative Commons ×2, one
+**bespoke prose licence**, and **exactly one MIT** (`crides/steno`, hardware). **Permissive ★-mass
+share: 75 / 3,530 = 2.1 %.** 📌 **`R112-2`: licence modality is set by the INTEGRATION BOUNDARY.
+Plugins to a LOCAL GPL process inherit copyleft by convention; clients of a REMOTE API (pass 111's
+fanwork plane) do not.** ⚠️ **`n=1`.**
+
+🔴 **The one MIT artefact in the top ten is a KEYBOARD, not software.** `crides/steno` (75★, MIT,
+1,063 B → 1,020 B normalised) is embedded firmware plus PCB designs. **The permissive licence sits in
+the hardware tier, and the hardware tier is the one tier a studio does not need.**
+
+### 🔴 The hardware tier, and a licence state new to this KB
+
+The plane is hardware-heavy — 11 of 46 artefacts are keyboards, PCBs or firmware — and hardware brings
+licences no prior media plane produced:
+
+| Artefact | Repo | API says | **BYTES say** | ★ |
+|---|---|---|---|---|
+| SOFT/HRUF | `github.com/molly/SOFT-HRUF` | `NOASSERTION` | **Hardware (OHL-class) licence, 13,940 B** — first in this KB | 36 |
+| Stenokey | `github.com/mike-ady/Stenokey` | `NOASSERTION` | 🔴 **BESPOKE PROSE SPLIT, 219 B**: *"except for the firmware and electrical schematic, …"* | 59 |
+| The Uni | `github.com/petercpark/The_Uni` | `NOASSERTION` | **Creative Commons, 211 B** | 73 |
+| steno_font | `github.com/Kaoffie/steno_font` | OFL-1.1 | **OFL-1.1, 4,443 B** (agrees) | 36 |
+| Semo-e keyboard | `github.com/Sinseiki/Semo-e_keyboard` | CC-BY-SA-4.0 | **Creative Commons, 20,137 B** (agrees) | 8 |
+
+📌 **`R112-9`: a hardware-heavy plane does not have a "licence modality" in the software sense at all.
+`Stenokey` licenses its firmware and its schematic under DIFFERENT terms in 219 bytes of prose, and
+neither the API field nor a filename census can see the split. The unit of licensing is the LAYER, not
+the repository.**
+
+🔴 **Five artefacts carry NO licence file on 6 filenames × 2 branches** — `opensteno/plover-stenograph`
+(the vendor bridge), `bilo1967/LS.DIT` (the only respeaking app), `brentn/StenoTray`, `ttempe/YASK`,
+`panathea/plover_portuguese`. **`LS.DIT` ships `licenses/KROKO-ATTRIBUTION.txt` for its third-party
+model while stating no licence of its own** ⇒ 📌 **the inverse of healthcare `c44`'s finding: there,
+absence of a file hid real conditions; here, presence of an attributions folder hides the absence of a
+grant.**
+
+**Fleet MIT byte-constant, re-derived on this plane: 8 of 8 clean MIT files normalise to exactly
+1,020 B** with an identical digest, from a raw range of **1,063–1,095 B** (`crides/steno`,
+`nekoewen/peridot-steno`, `aerickt/plover-lapwing-aio`, `sammdot/plover-maajik`,
+`flamenco108/plover_polish_slowik`, `modakbul-gongbang/sokki`, `jarmitage/Stenophone`,
+`Gabriel-c0Nsp/stenust`). 🔴 **Denominator declared and not inflated: 8 clean MIT files were found and 8 are
+scored — 7 inside the 46-artefact census plus `Gabriel-c0Nsp/stenust` from the Spanish/Portuguese
+extension below. This is why `repos/foundations.md` counts 7 MIT in its distribution and this note
+counts 8: the two denominators are different sets, and neither is padded.** ⚠️ **Disclosure: my digest is `fe2a9817987f`, not the
+fleet's published `b854c0b41057`, while the LENGTH agrees exactly — the two normaliser
+implementations differ in quote/whitespace handling and agree on the constant. The constant
+replicates; the digest is implementation-specific and should not be quoted across passes.**

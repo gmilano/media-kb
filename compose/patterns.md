@@ -16841,3 +16841,116 @@ the result is "do not."**
 author, pseudonym, work, fandom or account**, publish **no endpoint, rate or evasion detail**, and
 **recommend no deliverable built on this corpus**. Where an artefact's behaviour touches a host's
 stated terms, that is recorded as a property of the artefact and not reproduced as a method.
+
+---
+
+## Pass 112 (2026-12-16) — compose patterns for the realtime caption-production plane
+
+**Read the licence column before the capability column.** On this plane **82.5 % of ★-mass is
+copyleft**, **28.3 % of artefacts carry no licence file**, and **9 of the top 10 cannot carry a
+proprietary deliverable**. Every pattern below states what it can and cannot be shipped as.
+
+### `P112-1` — Live caption production for a regulated broadcast or assembly (the plane's core ask)
+
+**Wire:** `opensteno/plover` (**GPL-2.0**) as the translation engine · a theory pack installed
+reproducibly with `aerickt/plover-lapwing-aio` (**MIT**, 1,020 B normalised) · dictionaries from
+`didoesdigital/steno-dictionaries` (**GPL-2.0**) · operator training on
+`didoesdigital/typey-type` (**AGPL-3.0**) · hardware input via `opensteno/plover-stenograph`
+(🔴 **NO LICENCE FILE**) for writers the client's captioners already own, or
+`crides/steno` / `nekoewen/peridot-steno` (**MIT**) where hardware is being specified new ·
+delivery through `balshetzer/ploverstream` (**GPL-2.0**, undocumented wire format).
+
+🔴 **Shippable as:** a deployment and integration engagement — install, configure, train, operate.
+🔴 **NOT shippable as:** a product. Plover is GPL-2.0 and the chain runs in one process, so a
+proprietary module inside it is not viable. **Quote the hardware-bridge licence as week-one legal
+work, not as a risk line:** `plover-stenograph` is the only open code that speaks to the client's
+existing writers and it has **no grant at all**.
+
+📌 **The missing link is the deliverable.** Nothing in the chain emits **CEA-608, CEA-708, EBU-TT-D,
+TTML or SCTE** (four searches, all **0**). **The encoder-facing adapter is net-new custom code in
+every engagement**, and it is the piece the client cannot buy open. **Scope it explicitly; do not let
+it hide inside "integration".**
+
+### `P112-2` — The caption-quality instrument nobody has built (the highest-value gap)
+
+**The duty across all four regions is on caption QUALITY and on disclosure. No artefact on this plane
+measures either.** Build, as a clean-room component with no copyleft contact:
+
+1. A **caption-accuracy grader** on the regulator's own terms — accuracy rate and latency, computed
+   against a reference transcript, with error weighting (a dropped negation is not a dropped article).
+2. A **latency probe** from utterance to on-screen text, measured across the real chain.
+3. A **disclosure emitter** that records, per session, whether output was human-produced,
+   ASR-produced, or respoken-with-correction.
+
+**Why it is clean:** it reads the caption STREAM and never links the engine. **It can therefore be
+MIT or proprietary, while everything it measures is GPL.** 📌 **This is the one component on the whole
+plane that a studio can own outright, and it is the one every regulated client needs.** ⚠️ **Build it
+as a measurement instrument and nothing more — this pass takes no position that an automated grade
+can substitute for a certified human captioner in a legally mandated setting, and the component must
+not be sold as if it could.**
+
+### `P112-3` — Multi-market rollout, which on this plane means multi-LANGUAGE
+
+A steno theory maps chords to **one language's phonology** and cannot be ported (`R112-8`), so a
+multi-market engagement is a **per-language build**, and the starting points differ sharply by market:
+
+| Market | Start from | Licence (BYTES) | State |
+|---|---|---|---|
+| UK / non-rhotic English | `github.com/chambln/plover-phenrsteno` | **GPL-2.0**, 18,092 B | Written **for British captioners**; stale since 2022 |
+| Japan | `github.com/JEEBIS27/Plover_Mejiro` | **GPL-3.0**, 35,149 B | Alive, pushed 2026-12-04, 26,862 B of docs |
+| China | `github.com/rime/rime-stenotype` | **GPL-3.0**, 35,147 B | Alive, pushed **2026-12-16** |
+| Cantonese | `github.com/sammdot/plover-maajik` | **MIT**, 1,095 B → **1,020 B** | 🥇 Permissive; stale since 2022 |
+| Korea | `github.com/Sinseiki/Semo-e_keyboard` + `github.com/Go-Jinhan/plover-korean-dictionary` | **CC-BY-SA-4.0**, 20,137 B / 🔴 no file | Layout documented; dictionary unlicensed |
+| Poland | `github.com/flamenco108/plover_polish_slowik` | **MIT**, 1,074 B → **1,020 B** | 🥇 Permissive |
+| Brazil | `github.com/Gabriel-c0Nsp/stenust` | **MIT**, 1,076 B → **1,020 B** | 🥇 Permissive, pushed 2026-12-05 |
+| Portugal / Brazil (theory) | `github.com/panathea/plover_portuguese` | 🔴 **NO LICENCE FILE** | Stale 2024; **no jurisdiction declared** |
+| Spanish-speaking markets | `github.com/humus/stenorepo` | **GPL-2.0**, 18,092 B | 🔴 **The only one in existence — stale since 2017-04-18** |
+
+📌 **The permissive artefacts on this plane are concentrated in the NON-ENGLISH theories** — Cantonese,
+Polish and Brazilian Portuguese are MIT while the English hub and its dictionaries are GPL. 🔴 **A
+Spanish-language engagement starts from a single nine-year-stale repository; that is the widest
+language gap on the plane and it serves the largest LATAM market.**
+
+### `P112-4` — Respeaking, and the honest answer about it
+
+**Respeaking — an operator re-speaking audio into a trained recogniser — is where the industry is
+heading and where this plane is emptiest.** The entire open census is:
+`bilo1967/LS.DIT` (🔴 **NO LICENCE FILE**, pushed 2026-12-07, **DIT – Università di Bologna**,
+interpreter↔room in both directions, local recognition) and `modakbul-gongbang/sokki`
+(**MIT**, 1,067 B → **1,020 B**, Korean/English/code-mixed, local-first macOS).
+
+🔴 **Recommendation, stated plainly: do not build a respeaking product on `LS.DIT`.** It is the most
+complete respeaking artefact in the census and it grants nothing — it ships
+`licenses/KROKO-ATTRIBUTION.txt` for its third-party recogniser while stating **no licence of its
+own**. 📌 **Presence of an attributions folder is not presence of a grant** — the inverse of
+`healthcare` `c44`, where absence of a file hid real conditions. **The viable path is
+`modakbul-gongbang/sokki`'s architecture (local-first, MIT) re-implemented for the target language,
+with `P112-2`'s grader attached from day one.**
+
+### `P112-5` — Hardware specification, where the licensing is per-LAYER
+
+Where a client is equipping operators new, the hardware tier is the plane's only permissive tier —
+but **licensing is per-layer, not per-repository**:
+
+- `crides/steno` (**MIT**, firmware **and** PCB) and `nekoewen/peridot-steno` (**MIT**, QMK-powered) —
+  🥇 **the two clean specifications.**
+- `molly/SOFT-HRUF` — **OHL-class hardware licence, 13,940 B**, API said `NOASSERTION`.
+- 🔴 `mike-ady/Stenokey` — **219 bytes of bespoke prose** licensing **firmware and electrical schematic
+  on different terms**. 📌 **Neither the API field nor a filename census can see a split stated in two
+  lines. On a hardware plane, read the file — then read it again for carve-outs.**
+
+### The licence pre-flight for every pattern above
+
+1. **Never trust the API field** — 5 of the artefacts byte-checked this pass disagree with it, and
+   **5 of 5 disagreements are `NOASSERTION`-vs-real**, not mis-named.
+2. **Classify on the TITLE LINE, never on a body substring.** 🔴 **This pass's own classifier read
+   GPL-3.0 as AGPL because GPL-3.0 §13 is titled *"Use with the GNU Affero General Public License"* —
+   four artefacts affected, and it would have flipped a sealed prediction's verdict.**
+3. **Use byte length as the fingerprint when the title is ambiguous:** GPL-3.0 **35,141–35,149 B** ·
+   AGPL-3.0 **34,523 B** · GPL-2.0 **17,984–18,092 B** · MIT **1,063–1,095 B → 1,020 B normalised**.
+   **The 626-byte gap between GPL-3.0 and AGPL-3.0 is diagnostic.**
+4. **When there is no file, read the README** (`healthcare` `c44`) — **and when there IS an
+   attributions folder, still look for the grant** (this pass, `LS.DIT`).
+5. **Check for per-LAYER splits on hardware** (`Stenokey`).
+6. **Grade your evidence and say so**: 6 of this plane's 13 unlicensed artefacts are byte-confirmed;
+   **7 rest on the API's `NONE` field and are published as the weaker grade.**

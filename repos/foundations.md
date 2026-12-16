@@ -10933,3 +10933,135 @@ deliverable and the weights are the liability:
 that removes the rest is not the software licence — it is the corpus.** 🔴 **Honest limitation: this
 pass verified corpus provenance by reading READMEs and licence files, not by auditing weights. An
 artefact that says nothing about its corpus has not been cleared; it has been unexamined.**
+
+
+---
+
+# Pass 111 (2026-12-16) — fanwork archive foundations: the best-licensed plane this KB has measured, and TWO instrument failures that nearly hid it
+
+## The strict top 10 by stars, every licence read from BYTES
+
+🔴 **Inclusion criterion, sealed before measurement:** purpose is to **host, index, export, mirror or
+govern consent over a corpus of fan-authored prose**. Excluded as *adjacent*: client-side augmentation
+and localisation (`jsmnbom/ao3-enhancements` MIT 134★, `V-Lipset/ao3-chinese` GPL-3.0 442★), **CSS site
+skins** (see Finding 4), general web-fiction downloaders aimed at self-published originals
+(`Flameish/Novel-Grabber` MIT 626★), and authoring aids. **The licence conclusions below are stable
+under that call** — recomputed with the adjacent artefacts included, the count-modal licence is still
+copyleft.
+
+| Repo | Licence (API) | Licence (BYTES) | ★ | forks | Pushed | What it is |
+|---|---|---|---|---|---|---|
+| [otwcode/otwarchive](https://github.com/otwcode/otwarchive) | GPL-2.0 | **GPL-2.0**, `LICENSE`, 18,046 B, `master` | **2,490** | 917 | 2026-12-16 | The archive platform itself — Rails, run by the Organization for Transformative Works. **fork:star 0.37**, deployment- and contribution-heavy. |
+| [JimmXinu/FanFicFare](https://github.com/JimmXinu/FanFicFare) | ⚠️ `NOASSERTION` | **COMPOSITE**, `LICENSE`, 46,701 B — see Finding 1 | 1,152 | 230 | 2026-11-10 | The plane's universal exporter: works → EPUB across many sites, plus a Calibre plugin. |
+| [nianeyna/ao3downloader](https://github.com/nianeyna/ao3downloader) | GPL-3.0 | **GPL-3.0**, 35,149 B, `main` | 504 | 38 | 2026-12-14 | Bulk download of works from the archive. |
+| [wendytg/ao3_api](https://github.com/wendytg/ao3_api) | MIT | **MIT**, 1,104 B raw → **1,020 B** normalised | 299 | 91 | 2025-01-27 | Unofficial Python API for the archive — the dependency most other artefacts import. |
+| [radiolarian/AO3Scraper](https://github.com/radiolarian/AO3Scraper) | **NONE** | **NO LICENCE FILE** — 14 filenames × `master` (default branch confirmed) | 217 | 63 | 2023-12-16 | Python scraper for work content and metadata. 🔴 **The one artefact in the top 10 a studio cannot ship.** |
+| [Tetrakern/fictioneer](https://github.com/Tetrakern/fictioneer) | GPL-3.0 | **GPL-3.0**, 35,149 B, `main` | 197 | 42 | 2026-12-12 | A web-fiction **theme for WordPress** — the realistic self-hosting route for a publisher-run community. |
+| [waylaidwanderer/FicSave](https://github.com/waylaidwanderer/FicSave) | GPL-3.0 | **GPL-3.0**, `LICENSE.md`, 34,916 B, branch **`ficsave-2.0`** — see Finding 2 | 196 | 44 | 2023-04-14 | Open online fanfiction downloader. Stale since 2023. |
+| [IntrovertedMage/AO3Downloader.koplugin](https://github.com/IntrovertedMage/AO3Downloader.koplugin) | MIT | **MIT**, `LICENSE`, 1,072 B, `main` | 144 | 5 | 2026-12-02 | KOReader plugin — downloads straight onto an e-reader. |
+| [FicHub/fichub.net](https://github.com/FicHub/fichub.net) | AGPL-3.0 | **AGPL-3.0**, 34,523 B, `master` | 106 | 11 | 2026-03-08 | Hosted ebook-generation front end. **AGPL: network use triggers the obligation.** |
+| [tbvns/CO3](https://github.com/tbvns/CO3) | GPL-3.0 | **GPL-3.0**, 35,149 B, `main` | 106 | 16 | 2026-12-13 | FOSS mobile client for the archive. |
+
+**Licence modality of the strict top 10, both statistics stated because this pass predicted they would
+disagree and they did not:** copyleft **6/10** by count (GPL-2.0 ×1, GPL-3.0 ×4, AGPL-3.0 ×1),
+permissive **2/10**, composite 1, none 1. **Permissive ★-mass share: 443 / 5,411 = 8.2 %** (29.5 % if
+`FanFicFare`'s Apache core is counted as permissive). 📌 **`R110-2` TRANSFERS to a second
+fan-descended plane and is strengthened, at the cost of this pass's `111-P2`.** Count-modal and
+mass-modal **agreed**, so this pass's proposed `R111-2` ("they can disagree") is **NOT demonstrated**
+and is withdrawn rather than reported as a near-miss.
+
+### 🥇🥇🥇 Finding 1 — a FIFTH licence state for this fleet: the PER-SUBTREE SPLIT, declared in prose at the head of one concatenated file
+
+`JimmXinu/FanFicFare` — the plane's #2 artefact by stars and the dependency under several others —
+has a GitHub API `license` field of **`NOASSERTION`** and a 46,701-byte `LICENSE` whose **first four
+lines are the operative term**:
+
+> *The code in fanficfare and webservice are under the Apache License.*
+> *The code in calibre-plugin, because it derives from other GPLv3 code, is also GPLv3.*
+> *GPLv3 follows the Apache License.*
+
+Byte evidence: the file contains **6 occurrences of "Apache License", 11 of "GNU General Public
+License", 1 of "GNU Lesser"** — both full texts concatenated, in the order the header announces.
+
+📌 **`R111-1`: the licence of this repository is a function of WHICH DIRECTORY YOU TAKE.** A census of
+licence **names** reads `NOASSERTION` and flags it as unlicensed. A census of licence **bytes** that
+asks *"which licence text is in this file?"* finds both and cannot choose. **Only the prose header
+decides, and it decides per subtree.** ⇒ **A studio may vendor `fanficfare/` and `webservice/` under
+Apache-2.0 and must not vendor `calibre-plugin/` on the same terms.** 🔴 **Fleet licence taxonomy now
+has five states:** (i) file present and single · (ii) **no file** · (iii) `healthcare` `c44`: **no
+file, terms in README prose, with non-OSI riders** · (iv) pass 110: **file present, MIT-named, edited
+to carry a commercial rider** (detected by the byte constant) · (v) **this pass: file present,
+multiple full texts, scope assigned per directory by a prose header.**
+
+### 🥇🥇 Finding 2 — THE BRANCH IS THE INSTRUMENT, NOT THE FILENAME. This pass published a FALSE "unlicensed" and caught it
+
+Pass 104's licence-by-bytes discipline grew a **filename** grid: this pass ran **14 filenames × 2
+branches (`main`, `master`)** and reported `waylaidwanderer/FicSave` (196★) as having **no licence
+file**. Auditing the assumption via `search/repositories` → `default_branch` showed FicSave's default
+branch is **`ficsave-2.0`** — neither `main` nor `master`. On that branch, `LICENSE.md` is present:
+**34,916 B of GPL-3.0.**
+
+📌 **`R111-2b`: every "no licence file" this fleet has ever published on a `main`/`master` grid is
+unproven for any repository with a non-standard default branch.** The filename axis was expanded
+across six passes while the **branch axis stayed at two values and was never audited.** 🔴 **Corrected
+procedure, and it costs one extra API call per repository: resolve `default_branch` FIRST, then run the
+filename grid against it.** Re-running it here converted one "unlicensed" artefact into a GPL-3.0 one
+and **changed this pass's headline licence count** (see `111-P10`'s failure).
+
+### 🥇🥇 Finding 3 — a SIXTH licence state, found by the same audit: DECLARED IN PACKAGING METADATA, NO LICENCE TEXT SHIPPED
+
+[JockeTF/fimfarchive](https://github.com/JockeTF/fimfarchive) (29★, pushed 2026-12-16) — GitHub API
+says **GPL-3.0**. **Twenty filename/path variants across its confirmed default branch `master` return
+404.** The licence is declared in **`pyproject.toml`: `license = "GPL-3.0-or-later"`** — one line, and
+**no licence text anywhere in the repository.**
+
+📌 **The grant exists (a declaration is a grant) but the TERMS are not distributed** — and GPL-3.0's
+own §4 obliges a conveyor to give recipients the licence text. **A studio that vendors this inherits
+an obligation to ship a document upstream never shipped.** 🔴 **And this is a licence-metadata
+disagreement pointing in the direction opposite to `NOASSERTION`: the API asserts a licence where no
+file exists, because GitHub read the packaging manifest.** A byte census that looks only for licence
+*files* records this as unlicensed and is wrong.
+
+### Finding 4 — the fleet MIT byte-constant replicates on a 15-file denominator, and the normaliser's OWN raw column was wrong
+
+Re-implemented from the prose specification committed to this KB (NFKC · fold U+2018/19/1C/1D · strip
+the title in both spellings · strip an anchored `^copyright\s*(\(c\)|©)?\s*\d{4}` line · word-level
+cut) and run on this plane's MIT files:
+
+**15 of 15 converge on 1,020 B, hash `fe2a9817987f`, from a true raw range of 1,055–1,104 B.**
+🔴 **Denominator declared and NOT inflated: the plane yielded 15 MIT files, 15 were scored, no 20 was
+simulated.** **Zero riders found** — unlike pass 110, where the 1,020 B constant caught a commercial
+rider hiding in an MIT-named file.
+
+🥇 **The instrument failure is the interesting half.** The first run read licence files in **Python
+text mode**, which silently converts `\r\n` → `\n`. `Themis3000/AO3-search-scraper` reported
+**1,068 B** against a true **1,089 B** — exactly **21 bytes**, one per CRLF line — and
+`wendytg/ao3_api` reported 1,084 against a true 1,104. **2 of 15 files on this plane use CRLF.**
+📌 **The normalised constant is IMMUNE (whitespace is collapsed), so the headline survived; the RAW
+RANGE this KB publishes beside it did not.** 🔴 **Every raw licence-byte range in this KB's history
+computed in text mode is understated by one byte per CRLF line for CRLF files.** Fix: read licence
+files as **bytes**, decode explicitly. **Third consecutive pass in which this KB's defective part was
+its measuring instrument rather than its data.**
+
+### Finding 5 — the rest of the census, including the artefacts stars will never surface
+
+| Repo | Licence (bytes) | ★ | Pushed | Note |
+|---|---|---|---|---|
+| [JockeTF/fimfarchive](https://github.com/JockeTF/fimfarchive) | **GPL-3.0 declared in `pyproject.toml`, no text** | 29 | 2026-12-16 | Releases an entire site's stories **plus metadata** as one ZIP, quarterly, over BitTorrent; its own README names **"data mining"** as a use. See `intel/trends.md`. |
+| [Zeks/flipper](https://github.com/Zeks/flipper) | GPL-3.0, 35,147 B | 32 | 2024-08-01 | Search / recommendation engine **and metainformation server** — the only index-side server in the census. |
+| [nsapa/fanfictionnet_ff_proxy](https://github.com/nsapa/fanfictionnet_ff_proxy) | **CeCILL-2.1**, 22,961 B, **text in French** | 26 | 2026-11-16 | Experimental fetch proxy driven by FanFicFare. 🥇 **The licence is the region** — see `intel/market.md`. |
+| [Txuritan/ao3fti](https://github.com/Txuritan/ao3fti) | **NO LICENCE FILE** (20 variants, default branch `main`) | 9 | 2022-07-29 | Full-text indexing and search. The capability the archive itself does not offer; unusable as shipped. |
+| [haetae-bit/fanfic-atproto](https://github.com/haetae-bit/fanfic-atproto) | **NO LICENCE FILE** (default branch `main`) | 13 | 2025-10-19 | Decentralised fanworks on AT Protocol — **the only architectural alternative to the monopoly archive in the entire census.** |
+| [Hyperion360/kiption](https://github.com/Hyperion360/kiption) | MIT (API) | 1 | 2026-12-15 | Self-hosted fiction archive, explicitly a maintainable clone of eFiction/Fictioneer-class systems. Found **only** by `sort=updated`. |
+| [Guest-0033/aot-site](https://github.com/Guest-0033/aot-site) | **NONE** | 0 | 2026-12-16 | Unofficial fan archive terminal and reading site. 🥇 **Found ONLY by the native-script handle `同人小说`** — see `agents/trending.md`. |
+
+📌 **The `sort=updated` errand pays an ELEVENTH time** (`healthcare` `c45`'s standing debt): `kiption`,
+`aot-site`, `De-Koi` and `fimfarchive`'s same-day push are invisible to `sort=stars`. **The plane's
+only non-monopoly architecture (`fanfic-atproto`, 13★) and its only self-hosting clone (`kiption`, 1★)
+would both be missed by any star-ranked scan.**
+
+🔴 **Honest limitations of this census.** Licence bytes were read for **22 repositories**; the rest
+carry the API field only and are marked as such. Corpus provenance was established by reading READMEs
+and packaging manifests, **not** by auditing any data. **No third-party code was executed (34th
+consecutive pass — it is policy).** Affiliation was checked on the top of the census and the
+native-script set, **not enumerated over every result**.

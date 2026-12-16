@@ -13330,3 +13330,122 @@ GitHub index and in this KB's own grep.
 - **Market and adoption figures in this section come from trade press, vendor pages and secondary
   trackers.** Where two sources disagree, both numbers appear. Nothing here has been confirmed against
   a primary legal text or a company filing.
+
+
+---
+
+# Pass 111 (2026-12-16) — the fanwork archive plane: consent is in version control, and the stars are measuring affection
+
+## Trend 1 — 🥇🥇🥇 The machine-readable training reservation EXISTS, it is COMMITTED TO A GIT REPOSITORY, and it is the clearest artefact of its kind this KB has found
+
+Pass 110 predicted — and found — that on the comics-localisation plane **zero** artefacts emit any
+credit or provenance artefact. This pass predicted the inverse here and it holds.
+`otwcode/otwarchive` ships **two** robots files, deployed per environment:
+`public/robots.public.txt` (872 B) and `public/robots.private.txt` (129 B, `Disallow: /` for
+everything). The public one contains, verbatim, named-agent reservations:
+
+```
+User-agent: CCBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+```
+
+📌 **`R111-12`: the consent layer appears in code only where the CORPUS HOLDER is an institution that
+has published a policy.** The manga plane had no such body and emitted nothing. This plane has a
+501(c)(3) whose stated position is that scraping for **commercial generative-AI training** is
+prohibited, and the technical expression of that position is **in the repository, reviewable, diffable
+and deployed** — not in a PDF.
+
+🔴 **Three limits, and the third is the one that decides an engagement.**
+1. `robots.txt` binds only crawlers that choose to read it.
+2. It cannot recall copies already taken — the operator says so itself.
+3. 🥇 **The reservation is made by the PLATFORM. The rightholders are the AUTHORS.** EU DSM Article 4
+   requires the *rightholder* to reserve "in an appropriate manner"; a platform's `robots.txt` and ToS
+   are not obviously the authors' reservation. **On a corpus of hundreds of thousands of individual
+   authors, the platform's file may be the only reservation that exists, and whether it counts is
+   unsettled** — the OLG Hamburg (LAION) ruling set criteria read as requiring reservations to be
+   machine-readable *and actionable*, while a Danish court in October 2025 accepted a prohibition in a
+   public HTML policy. ⚠️ **Both readings are published here; they are not averaged.**
+
+## Trend 2 — 🥇🥇 The second-largest star cluster on this plane is CSS for somebody else's website
+
+Ranked by stars, the plane's head is not tooling. Among the top 15 for the party-acronym handle,
+**five artefacts are site skins and themes** — `memorizingthedigitsofpi/medieval-times-AO3-skin`
+(328★), `Ao3SiteSkins/Original-skins` (245★), `Wolfbatcat/ao3-rose-pine` (191★), `ZerafinaCSS/neos`
+(117★), `memorizingthedigitsofpi/Glowy-Dark-Mode-site-skin` (109★) — **990★ of pure presentation
+layer**, none of which hosts, indexes or exports anything.
+
+📌 **`R111-S`: on a monopoly-host plane, stars measure READER AFFECTION FOR THE SERVICE, not
+engineering substance in the repository.** A studio scanning this plane by stars surfaces themes and
+concludes the plane is cosmetic. **Rank by what the artefact DOES, then by stars — never the reverse.**
+🔴 **This partially rescues the mechanism behind this pass's failed `111-P1` while the prediction itself
+stays failed:** reader demand did reach the repositories, but it arrived as *decoration*, and the one
+artefact it crowned (2,490★) is the host's own source tree.
+
+## Trend 3 — 🥇🥇 CJK tokenisation is a THIRD contamination mechanism, and it is the strongest yet measured by this fleet
+
+Pass 110 established two: on the GitHub index, contamination comes from a term being **adoptable as an
+owner handle**; on a local grep, from an acronym being **a substring of ordinary words**. A third now
+joins them, and it is specific to scripts without word boundaries.
+
+| handle | `search/repositories` total | on-plane artefacts in top 15 by ★ | reading |
+|---|---|---|---|
+| `同人` (doujin / fan-made) | **13,594** | **0 of 15** | **~100 % contamination at the head** — the index matches the two characters inside 同事, 同时, 同步, 共同, 中日文人名… The top result is an 85,084★ NLP word-list. |
+| `同人小说` (fan fiction, 4 chars) | **306** | genuinely on-plane | clean |
+| `동인` (Korean) | **8** | — | clean but near-empty |
+
+📌 **`R111-C`: in a script with no word boundaries there is no "word-bounded" matcher to fall back on.
+Decontamination is achieved by LENGTHENING THE HANDLE, not by changing the matcher.** `同人` is
+unusable; `同人小说` works. 🔴 **Pass 110's new errand ("state which matcher you used") is necessary and
+insufficient: for CJK, the matcher is not the variable — the handle length is.**
+
+**And the acronym rung replicates pass 110's law on the Latin side.** `ao3` returns **2,581** against
+**243** for `"archive of our own"` and **13** for `otwarchive` — the acronym is ~10× the full name.
+Head contamination measured over the top 15 by stars: **2 of 15 by count (13.3 %), 905★ of 6,231★ by
+mass (14.5 %)** — real, but far below the 40.7 % mass contamination `healthcare` measured for
+`swallow`. 🔴 **Which means the estimator's 932 % miss on `ao3` was NOT caused by contamination.** It
+was caused by the plane having far more small artefacts than predicted. **Two different failure modes
+that both look like "the count was too high"; only measuring the head tells them apart.**
+
+## Trend 4 — The corpus that is published as a torrent and names "data mining" as its purpose
+
+[JockeTF/fimfarchive](https://github.com/JockeTF/fimfarchive) releases **all stories on one
+fan-fiction site as a single ZIP, with tags, ratings and descriptions, quarterly, over BitTorrent**,
+and its README states the archive "could be used for backup, offline reading, or **data mining**." It
+declares itself **not an official project** of the site it archives. Its code licence is **declared in
+`pyproject.toml` with no licence text shipped**; **no licence is stated for the works themselves.**
+
+📌 **This is the clearest statement in the census of the plane's real economics: the corpus is the
+asset, the corpus is the liability, and the rightholders are hundreds of thousands of individuals.**
+⇒ `111-P13` holds: **no on-plane artefact ships a licensed corpus**, and at least one distributes an
+unlicensed one while naming mining as a use. 🔴 **This KB records the artefact's behaviour and does
+not reproduce its distribution channel, release cadence detail or access method.**
+
+## Trend 5 — The generation layer and the archive layer are disjoint, and that gap is the only clean deliverable
+
+Nine generation-side artefacts (`agents/top.md`, this pass); **none reads, honours or emits a consent
+signal.** One archive-side artefact ships a reservation in version control. **No artefact bridges
+them.** A publisher who wants to run a UGC fiction community in 2027 needs exactly that bridge — a
+per-work, author-held, machine-readable reservation that a generator can be audited against — and
+**it does not exist in open source on this plane.**
+
+## Honest limitations of this trends section
+
+- **The consent-layer finding is a single-artefact finding.** One platform ships one pair of robots
+  files. **It is not a plane-wide norm**, and this pass does not claim the pattern generalises.
+- **Policy instruments in `intel/market.md` were gathered by web search before the envelope was
+  sealed** and are declared GIVEN, never scored as predictions.
+- **Litigation, decree and resolution numbers come from law-firm digests, trade press and policy
+  trackers, not from primary gazettes or dockets.** Where two sources disagree, both are published.
+  **Verify against the primary text before putting any of it in a contract.**
+- **Star and fork counts are a single snapshot of 2026-12-16** and will drift.
+- **No third-party code was executed. No action was taken toward any outside party** — no issue, no
+  pull request, no comment, no contact with any archive, platform, rights body or repository owner.
+  The four unlicensed repositories and the one with no licence text have maintainers who could be
+  told; **that is a real outward action requiring a person's approval, nobody is watching live, so it
+  is declared and NOT taken — 14th consecutive pass in this fleet.**

@@ -9950,3 +9950,63 @@ artefact on this plane ships a licensed training corpus.** For a commercial deli
 subset is therefore much smaller than the census: **`MomoTranslator` (MIT, pure OpenCV, no weights)**,
 **`koharu` / `MangaTranslator` / `manga-cleaner` / `LemonMTL` (Apache-2.0)** — and for each of those
 the weights must still be traced before shipping.
+
+
+---
+
+# Pass 111 (2026-12-16) — the fanwork archive plane: the AI layer and the archive layer DO NOT MEET
+
+**Plane** (sealed in `compose/predictions_pass111.md` before measurement): software that **hosts,
+indexes, exports, mirrors or governs consent over a corpus of fan-authored prose**. Chosen by scanner;
+nine handles across all five sub-rungs read **0** (word-bounded, case-insensitive) before the census.
+
+🔴 **Matcher declared, per pass 110's standing errand.** Every KB-side count in this section is
+**word-bounded, case-insensitive** over 22 files / 99,748 lines. Every GitHub-side count is
+`gh api -X GET search/repositories`, whose matcher is **GitHub's own index** and is *not* word-bounded —
+a distinction this pass measured the price of (see `111-P4` below).
+
+## The agent census — 9 artefacts, and the headline is what they are NOT wired to
+
+| Agent | Repo | Licence | ★ | Pushed | What it does |
+|---|---|---|---|---|---|
+| qijing-ai-guide | [jesse-engineer/qijing-ai-guide](https://github.com/jesse-engineer/qijing-ai-guide) | **NONE** (no file) | 182 | 2026-09-21 | 奇境 — Chinese fanfiction (同人小说) AI writing guides, templates and worked examples. Prose and prompts, not code. |
+| Fanfic-background-assistant | [Elowwwen/Fanfic-background-assistant](https://github.com/Elowwwen/Fanfic-background-assistant) | **MIT** (1,020 B normalised — not re-fetched this pass; API field) | 146 | 2026-09-19 | A background-research *Skill* for fanfic writers: sources and setting management, explicitly **declining to take over the plot**. |
+| shakeink-desktop | [mySingleLive/shakeink-desktop](https://github.com/mySingleLive/shakeink-desktop) | **GPL-3.0** | 98 | 2026-12-16 | Open desktop AI writing workbench for long-form fiction: characters, world, plot, foreshadowing and prose in one workspace. |
+| fanfiction-nlp | [michaelmilleryoder/fanfiction-nlp](https://github.com/michaelmilleryoder/fanfiction-nlp) | **GPL-3.0** (`LICENSE.txt`, 35,147 B) | 37 | 2026-02-02 | Character-centric NLP pipeline over fanfiction: coreference, quote attribution, assertion extraction. **The only artefact on this plane with a declared institutional affiliation** (Carnegie Mellon, stated in the repo description). |
+| awesome-story-skills | [UnderleveledBuilder/awesome-story-skills](https://github.com/UnderleveledBuilder/awesome-story-skills) | **CC0-1.0** | 27 | 2026-12-14 | Curated, installable AI story-writing skills and frameworks across novels, web fiction, scripts and 同人, organised by narrative method rather than by paper. |
+| fanfic-roleplay-design | [unknowlei/fanfic-roleplay-design](https://github.com/unknowlei/fanfic-roleplay-design) | **NONE** (no file) | 21 | 2026-10-06 | SillyTavern roleplay-design skill: restoration vs character mode, world-book fusion, MVU adaptation. |
+| narratives | [rsanjabi/narratives](https://github.com/rsanjabi/narratives) | **MIT** (1,065 B raw → **1,020 B** normalised) | 16 | 2022-12-08 | An implicit recommender over AO3 fanworks — a *reader-side* model built from behaviour, not a generator. |
+| De-Koi | [The-Koi-Pond/De-Koi](https://github.com/The-Koi-Pond/De-Koi) | **AGPL-3.0** | 7 | 2026-12-16 | Local-first AI chat, roleplay and fanfic app for desktop, Raspberry Pi or self-hosted server. **Local-first is the plane's only privacy answer and it is AGPL.** |
+| AI-Doujin-Blind-Test | [MikazukiMisaki2/AI-Doujin-Blind-Test](https://github.com/MikazukiMisaki2/AI-Doujin-Blind-Test) | **NONE** (no file) | 0 | 2026-12-10 | A **double-blind** writing evaluation of six AI models on fantasy 同人小说: published rules, 24 chapters of entries, four judges' blind scoring sheets and a post-hoc guess-the-model review. |
+
+🥇🥇🥇 **THE FINDING IS THE MISSING EDGE, NOT THE NODES. Nine generation-side artefacts, and NOT ONE of
+them reads, honours or emits a training-consent signal — on a plane whose corpus holder publishes one
+in version control.** The archive side ships `CCBot`/`GPTBot`/`ChatGPT-User` reservations
+(`repos/foundations.md`, this pass). The agent side ships prompt libraries and workbenches. **No
+artefact connects them.** 📌 **`R111-A`: on a plane where the corpus is governed and the generators are
+hobby software, the integration gap IS the deliverable. A studio does not need to build a better
+fanfic generator; it needs to build the thing that lets a generator prove which corpus it did not
+read.** 🔴 **And the gap is not an oversight to fix for the community — see the restraint note below.**
+
+**Two honest qualifications on this table.**
+
+1. 🔴 **Four of nine carry NO licence file** (`qijing-ai-guide`, `fanfic-roleplay-design`,
+   `AI-Doujin-Blind-Test`, and `Rachakonda-Ravi/narrative-atlas` which is excluded from the table for
+   being 0★ and one day old). **The agent layer is the worst-licensed layer of this plane** — against a
+   repository layer that is, remarkably, the *best*-licensed this KB has measured (9 of the strict top
+   10 carry an OSI licence confirmed by bytes).
+2. 🔴 **`AI-Doujin-Blind-Test` is the one worth reading despite 0★.** It pre-registers its rules,
+   fabricates its own judging panel, publishes the sheets, and reviews its own blind guesses — the same
+   shape as `healthcare` `c44`'s `iddsi-open`, which published that it did not work. **It has no
+   licence, so it is citable and not incorporable.** 📌 Second consecutive fleet pass in which the most
+   methodologically serious artefact on a plane has ~0★ — **a star floor is a death filter, now for the
+   third pass running.**
+
+🔴 **Plane-specific restraint, stated here because this table is where a reader would go looking for a
+build.** This plane's corpus is written by identifiable private individuals, much of it pseudonymous,
+and its governing body **expressly prohibits scraping for commercial generative-AI training**. This
+pass censuses software only; **names no author, pseudonym, individual work, fandom or account**;
+publishes **no endpoint, rate, or evasion detail**; records an artefact's extraction behaviour as a
+property of the artefact without reproducing how it works; and **recommends no deliverable built on
+this corpus.** The engagement finding is that the corpus is **not licensable** — that is a finding, not
+an obstacle to route around.

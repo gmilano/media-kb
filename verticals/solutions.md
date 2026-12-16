@@ -5700,3 +5700,48 @@ copyleft concentration measured on this plane sits in the TOOLS, not in the PLAT
   healthcare) was found for comics. The licensing, territory and royalty administration that a manga
   publisher actually runs on is **entirely proprietary**, and this pass found no open counterpart.
   **Searched on rule, party and product handles; declared as a genuine absence.**
+
+
+---
+
+# Pass 111 (2026-12-16) — fanwork archives: the one real platform, and the monopoly that is the market structure
+
+**The Odoo-equivalent question for this plane has an unusual answer: the platform exists, it is
+excellent, it is GPL-2.0, and essentially nobody self-hosts it.**
+
+| Platform | Repo | Licence | ★ | What it is | Customisation surface |
+|---|---|---|---|---|---|
+| **OTW-Archive** | [otwcode/otwarchive](https://github.com/otwcode/otwarchive) | **GPL-2.0** (18,046 B) | 2,490 | The full archive platform: works, chapters, series, collections, pseuds, **a human-curated tag hierarchy**, challenge/exchange machinery, and a **per-environment `robots.txt` carrying AI-crawler reservations**. Rails. | Large and real — 917 forks, active CI, deploy workflows in-tree. 🔴 **GPL-2.0: a derived service must publish its source.** |
+| **Fictioneer** | [Tetrakern/fictioneer](https://github.com/Tetrakern/fictioneer) | **GPL-3.0** (35,149 B) | 197 | A web-fiction **theme for WordPress** — chapters, series, reading progress, content warnings. The realistic route for a publisher who already runs WordPress. | High. Inherits the whole WordPress ecosystem. GPL-3.0, consistent with WordPress itself. |
+| **kiption** | [Hyperion360/kiption](https://github.com/Hyperion360/kiption) | MIT (API field) | 1 | Self-hosted fiction archive, declared as a modern maintainable clone of the eFiction/Fictioneer/Wattpad class. | Unknown — **one day old at census**. Listed because it is the only permissive self-hosting candidate, not because it is ready. |
+| **not-ao3** | [ssskay/not-ao3](https://github.com/ssskay/not-ao3) | GPL-2.0 (API field) | 0 | Turns PDFs, EPUBs, articles and Markdown into a **static site laid out like the archive**. | A publishing skin, not a platform. Useful as a reading-experience reference. |
+
+🥇🥇 **THE MARKET STRUCTURE IS THE FINDING, AND IT IS THE OPPOSITE OF EVERY OTHER PLANE IN THIS KB.**
+Elsewhere this KB reports fragmented supply and no platform. Here there is **one platform, one
+corpus, one nonprofit operator, and a tooling ecosystem that exists entirely to get works OUT of it**:
+of the strict top 10, **one hosts and seven export**. 📌 **`R111-V`: where a single nonprofit operates
+the only corpus, the open-source ecosystem around it is an EXIT ecosystem. The commercial opportunity
+is not to compete with the host — it is to serve the parties who need the corpus's SHAPE (tagging,
+moderation, consent) without needing its CONTENT.**
+
+**What this means for an engagement — and the honest version is a refusal plus a redirect.**
+
+- ✅ **Buildable and clean:** the *tag-hierarchy and reader-experience pattern* is the transferable
+  asset. A publisher or platform wanting a UGC fiction community can take `otwarchive`'s **information
+  architecture** (a curated, synonym-folded tag graph with wranglers — a two-decade-refined solution to
+  a problem every UGC platform has) and implement it on their own stack. **The architecture is a
+  design, and designs are not copyleft.**
+- ✅ **Buildable and clean:** a **consent and reservation layer** for a client's own UGC corpus, modelled
+  on what the archive ships in-tree (see `compose/patterns.md`, Pattern 111.1).
+- ⛔ **Not buildable:** anything whose input is **this** corpus. Hundreds of thousands of individual
+  pseudonymous rightholders, an operator that expressly prohibits scraping for commercial generative-AI
+  training, and **no licence on any of it**. There is no clearance budget that buys this. 🔴 **This
+  pass does not publish a workaround and does not treat the prohibition as a technical obstacle.**
+
+🔴 **Genuine absences, searched and declared.** **No open rights-administration or
+author-remuneration platform** for UGC fiction exists — the royalty, contest and adaptation-option
+machinery that Wattpad and WEBTOON run on is **entirely proprietary**; searched on rule, party and
+product handles. **No open tag-wrangling tool** separable from `otwarchive` was found
+(`kaerstyne/ao3-wrangling-scripts`, GPL-3.0, 16★, last pushed 2021, is a userscript collection, not a
+system). **No open moderation platform** for this content class was found, which matters because
+Brazil's Decree 12,880/2026 and China's labelling regime both bear on exactly this surface.

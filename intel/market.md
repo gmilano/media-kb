@@ -3792,6 +3792,52 @@ usually Manga109-s or nothing stated. **The clean subset is `MomoTranslator` (MI
 weights at all) and the Apache-2.0 group (`koharu`, `MangaTranslator`, `manga-cleaner`, `LemonMTL`)
 with their checkpoints traced.** Quote the legal triage as week one, not as a risk line.
 
+#### Pass 111 (2026-12-16) — the fanwork archive layer in North America: **the region holds the corpus, the institution, the policy, the code AND the litigation — and this is the first plane in this KB where ONE region holds every axis**
+
+**The corpus holder is a North American non-profit, and its consent policy is a file in a git
+repository.** `otwcode/otwarchive` (GPL-2.0, 2,490★, 917 forks, pushed 2026-12-16) is the archive
+platform, run by the **Organization for Transformative Works**, a US 501(c)(3) — **affiliation declared
+in the repository description**, so the region is earned under this KB's standing rule, not guessed.
+It ships `public/robots.public.txt` (872 B) carrying named-agent reservations against **`CCBot`,
+`GPTBot` and `ChatGPT-User`**, plus a `robots.private.txt` that disallows everything — deployed per
+environment, reviewable in version control. The operator's published position restricts scraping for
+**spam, commercial promotion, commercial generative-AI training, and apps that paywall the content**,
+and it states it asked Common Crawl to stop collecting in **December 2022**. ⚠️ **The operator's own
+caveat is published with it: none of these measures recalls copies already taken.**
+
+**The academic tooling is also here, and it is the only affiliated artefact on the plane.**
+`michaelmilleryoder/fanfiction-nlp` (GPL-3.0, `LICENSE.txt` 35,147 B, 37★) — a character-centric NLP
+pipeline (coreference, quote attribution, assertion extraction) whose repo description names **Carnegie
+Mellon University**. 📌 **1 of ~25 on-plane repositories carries an institutional affiliation; it is
+North American; and `R110-11` therefore transfers — see the cross-cutting section at the end of this
+file for the affiliation arithmetic.**
+
+**The legal weather, which is what a client will actually ask about.** ⚠️ **All of the following is
+from law-firm digests, trade press and an advocacy organisation's own filing page — NOT from dockets.
+Verify before it goes in a contract.** *Bartz* v Anthropic and *Kadrey* v Meta both found that training
+on **lawfully acquired** works can be fair use, **while claims about the acquisition — pirated copies,
+torrent seeding — survived**; in *Kadrey* the acquisition question was not even moved on. *Thomson
+Reuters v Ross* went the other way on a research tool and is **on appeal before the Third Circuit**.
+The Authors Guild and co-plaintiffs **moved for summary judgment against OpenAI and Microsoft in
+September 2026**, arguing downloading from shadow libraries was not fair use as a matter of law. On the
+labour side, the WGA, SAG-AFTRA and DGA agreements carry AI terms, and Chambers notes emerging
+protection against unauthorised voice cloning.
+
+🔴 **Why this matters more here than on any other plane in this KB.** The cases that went the
+defendants' way turned on **lawful acquisition**, and that is exactly the axis on which this corpus is
+worst: the operator has **published a machine-readable objection**, the works carry **no licence**, and
+the rightholders are **hundreds of thousands of individually identifiable pseudonymous authors**.
+📌 **The North American deliverable is therefore NOT a model and NOT a corpus. It is the consent
+layer** (`compose/patterns.md`, Pattern 111.1) — per-author, per-work, versioned, revocable,
+exportable — sold to a US publisher or platform running its own UGC fiction community. **The platform
+half of that is free and proven in this region's own repository; the author half does not exist in open
+source anywhere.**
+
+🔴 **Declared gap: Canada.** Wattpad is Toronto-founded and now sits inside WEBTOON Entertainment under
+Naver, which places the **commercial** centre of gravity for UGC fiction partly in Canada — and this
+pass found **no Canadian-affiliated on-plane repository**. Searched on rule, party-full, party-acronym,
+product-name and native-script handles. **Measured, not assumed, and still empty.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8036,6 +8082,51 @@ no artefact that produces one. In EMEA that is not a nice-to-have, it is the thi
 pipeline shippable at all.** Build it on the permissive half — `koharu` (Apache-2.0) under a Komga
 (MIT) library — because the copyleft head of this plane would otherwise force publication of the
 client's whole service.
+
+#### Pass 111 (2026-12-16) — the fanwork archive layer in EMEA: **one artefact, and its REGION IS ITS LICENCE — plus the only regulator on Earth building a reservation registry**
+
+🥇🥇🥇 **A NEW ATTRIBUTION VECTOR FOR THIS FLEET: the licence named the jurisdiction.**
+`nsapa/fanfictionnet_ff_proxy` (26★, pushed 2026-11-16) declares no affiliation, no country and no
+institution. Its licence is **CeCILL-2.1** and the licence file is **22,961 bytes of French**, opening
+*"CONTRAT DE LICENCE DE LOGICIEL LIBRE CeCILL"*. CeCILL is the licence drafted by **CEA, CNRS and
+INRIA** and **governed by French law**. 📌 **`R111-E`: a licence that specifies a governing law names a
+JURISDICTION, and a jurisdiction is a region — the same strength of signal as `healthcare` `c45`'s
+`ILPI` finding (a regulatory term of art), and strictly stronger than the language of a README.** 🔴
+**Declared weaker than an affiliation statement and published as such: a French-law licence tells us
+where the author chose to be governed, not where the author is.** It is the **only** EMEA-attributable
+artefact on this plane.
+
+**The instruments, by contrast, are the most developed anywhere — and EMEA is the only region
+building the thing this plane actually needs.**
+
+- **EU DSM Article 4** permits text and data mining on lawfully accessed content **unless the
+  rightholder has expressly reserved the right in an appropriate manner**, and for online content the
+  reservation must be **machine-readable**. The AI Act's recital 105 carries this into GPAI: where
+  rights are reserved, model providers must obtain authorisation.
+- 🥇 **The machine-readability standard is now LITIGATED AND SPLIT.** The **OLG Hamburg** appellate
+  ruling in the LAION matter is the first substantive treatment and set explicit criteria, read by
+  commentators as requiring a reservation to be machine-readable **and actionable**. A **Danish court
+  in October 2025** took the other view, holding that a prohibition in a publicly accessible **HTML
+  policy** could qualify. ⚠️ **Both are published here; they are not averaged, and the deliverable
+  should satisfy the stricter one.**
+- 🥇🥇 **The European Commission published a FEASIBILITY STUDY on 13 July 2026 for an EU-LEVEL REGISTRY
+  OF TDM OPT-OUTS.** 📌 **This is the single most actionable instrument on this plane in any region.**
+  A client holding per-work, author-held reservations **in a documented, exportable schema** is a
+  week's work from a registry that may arrive; everyone else is a year. **Design the export format
+  first** (Pattern 111.1, rule 4).
+- **AI Act Article 50** transparency obligations apply from **2 August 2026**, and the European
+  Parliament **voted 569–45** to adopt its position on the AI Act Omnibus simplification proposal.
+  ⚠️ **Sources describing the Omnibus may describe the proposal rather than the adopted text —
+  contrast against the Official Journal before relying on dates.**
+
+🔴 **The gap, and it is the whole EMEA story.** The region has the **most sophisticated reservation
+law on Earth, a court fight over what counts as a valid reservation, and a regulator studying a
+registry — and it has ONE on-plane repository, attributable only because its licence is written in
+French.** 📌 **`R111-E2`: the region that writes the rule is not the region that writes the code, and
+here the mismatch is at its widest in this KB — a 1-artefact code base under the densest instrument
+set.** ⇒ **For a studio this is the best-qualified EMEA engagement on this plane: the obligation is
+specific, the standard is contested (so advice has value), the registry is coming, and there is no
+local open-source incumbent to compete with.**
 
 ### APAC
 
@@ -12310,6 +12401,61 @@ what the machine did and which person approved it.** `BallonsTranslator` (GPL-3.
 reference for the *shape* of that workflow; the record-keeping layer does not exist anywhere and is
 the billable part. 🔴 **Build it beside the copyleft head, not inside it: `koharu` (Apache-2.0) is the
 only multi-thousand-★ engine that will not oblige the client to publish their service.**
+
+#### Pass 111 (2026-12-16) — the fanwork archive layer in APAC: **the commercial deployment, the sharpest regulation, real code — and NONE of it attributable under this KB's own rule**
+
+**APAC owns the commercial form of this plane.** Wattpad sits under **WEBTOON Entertainment**
+(Naver/LY). Reported 2026 moves: WEBTOON **consolidating its regional user-generated services into a
+single global CANVAS platform from spring 2026**; an **AI auto-translation programme launched in May**
+for eligible English-language CANVAS creators; an **AI "Character Chat"** service among its stated 2026
+priorities; and in **July 2026** an AI story chat letting readers insert themselves into selected
+titles, first on *Ctrl+Alt+Resign*. ⚠️ **Earnings-call transcripts and trade press, not filings.**
+
+**China is where the AI-and-UGC-fiction question is being settled in practice, by platforms as much as
+by regulators.** National **AI content-labelling rules took effect 1 September 2025**, requiring
+explicit and implicit labels for AI-generated text, image, audio and video. Enforcement tightened
+through 2026: in **February 2026** the regulator ordered removal of **more than 13,000 accounts and
+543,000 pieces of content** for labelling failures, and in **May 2026** launched a nationwide campaign
+to standardise short-video labels. ⚠️ **No evidence in these sources that the campaigns reach web
+novels directly.** Platform-level action is more specific and more interesting: **Tomato Novel caps how
+many words an account may publish per day and rejected over 104,000 "low-quality" submissions in June
+alone**; **Jinjiang told authors in 2025 to limit AI use to research and proofreading and asked readers
+to report suspected machine-written work**; and after **2024** protests over a requirement to hand work
+over for AI training, Tomato Novel **offered an opt-out**. 📌 **That opt-out is the same mechanism EMEA
+is litigating and North America is reserving via `robots.txt` — arrived at through author revolt rather
+than statute.** Research framing: free-to-read platforms tolerate AI writing more than subscription
+platforms, which need quality to sustain payment.
+
+**Elsewhere in the region:** Latham & Watkins (September 2026) reports a **significant acceleration in
+enacted AI regulation across APAC**, grouping approaches into binding risk-based frameworks with tiered
+obligations (**South Korea, Vietnam**) and targeted regulation (**China**). Public broadcasters in
+**Australia and Singapore** are reported exploring AI for newsroom workflows, archiving and
+verification.
+
+🥇🥇 **And the code is real but UNATTRIBUTABLE — `R110-11` transfers, and this pass publishes the size
+of the bill.** The plane's APAC-facing artefacts are substantial: `V-Lipset/ao3-chinese` (**GPL-3.0**,
+**442★, 147 forks**, pushed 2026-12-14) is a Chinese localisation plugin for the archive — **the
+second-most-starred artefact on the plane outside the host itself**; `jesse-engineer/qijing-ai-guide`
+(**no licence**, 182★) and `Elowwwen/Fanfic-background-assistant` (MIT, 146★) are Chinese-language
+AI writing aids; `Guest-0033/aot-site` is an unofficial fan archive and reading site;
+`MikazukiMisaki2/AI-Doujin-Blind-Test` is the plane's most rigorous evaluation artefact. 🔴 **NOT ONE
+of them declares an affiliation, and `gh api users/{login}` remains denied to this session (ninth
+consecutive pass), so NONE is assigned a region.** 📌 **Language is not a jurisdiction — `healthcare`
+`c45`'s rule holds, and a Chinese-language README is weaker evidence than EMEA's French-law licence.**
+
+🥇 **The native-script finding, and it cost this pass a prediction.** `Guest-0033/aot-site` is on-plane
+and findable **only** through `同人小说` — invisible to every Latin handle. `111-P8` predicted zero such
+artefacts and **FAILED**. 🔴 **But the handle itself is a trap: `同人` returns 13,594 results with
+ZERO on-plane artefacts in the top 15 by stars (the leader is an 85,084★ word-list), because an index
+with no word boundaries matches those two characters inside 同事, 同时, 同步 and 共同.** `同人小说`
+(four characters) returns **306** and is clean. 📌 **`R111-C`: in CJK, decontamination is achieved by
+LENGTHENING THE HANDLE, not by changing the matcher — pass 110's "state your matcher" errand is
+necessary but insufficient here.**
+
+⇒ **The APAC engagement is the labelling-and-disclosure one**: a UGC fiction platform operating into
+China needs per-work provenance and labelling it can defend, and platform-level AI caps and
+author-opt-outs show the market already expects it. **This KB can name the obligation and the market;
+it cannot name a single APAC-attributable repository to build on, and says so.**
 
 ### LATAM
 
@@ -16684,6 +16830,55 @@ engine, Komga MIT for the library, Weblate for terminology across long-running s
 publisher or platform that currently licenses only its top titles.** There is no local open-source
 incumbent to compete with — **the region's one artefact is a 0★ weekend project under MIT, which a
 studio may freely build on and should credit.**
+
+#### Pass 111 (2026-12-16) — the fanwork archive layer in LATAM: **the region with the most directly applicable decree on this plane and, by this KB's own rule, ZERO attributable code**
+
+**Brazil has the instrument that bears most precisely on what a fanwork archive actually is.**
+⚠️ **Decree and bill numbers below come from a single law-firm digest and policy trackers, not from the
+Diário Oficial — contrast against the primary text before any contract.** **Decree 12,880/2026**
+reportedly imposes **transparency, risk-assessment and safeguard duties on conversational generative-AI
+services accessible to minors**. 📌 **That is this plane, precisely.** A UGC fiction community is a
+young audience, and the plane's own generation layer is **conversational by construction** — the
+census includes local-first AI chat and roleplay apps (`The-Koi-Pond/De-Koi`, AGPL-3.0) and
+character-roleplay skills (`unknowlei/fanfic-roleplay-design`, **no licence**). **A Brazilian
+deployment of any of them is in scope on day one.** The general framework, **Bill 2,338/2023**, remains
+before the Chamber of Deputies. Elsewhere: **Mexico** has several bills and none advanced, **Chile**
+has a pending bill and is described as a regional leader, and the IBA's reading is that LATAM is
+**following the EU model** — which matters here, because the EU model is the one with the
+**machine-readable reservation** at its centre. Commentators add that **deepfakes and synthetic media
+are becoming enforcement priorities** region-wide.
+
+**Newsroom-side governance is real and ahead of the statutes** — and it is the template a platform
+client will recognise: Argentina's **ADEPA** guide for media using AI; **FLIP** and ADEPA research on
+adoption in Colombia and Argentina; **SiPreBA** and the Heinrich Böll Foundation's *"Notes Toward
+Regulating Artificial Intelligence in the Media"* (May 2026); Dominican daily **Listín Diario**
+announcing AI guidelines to readers in January 2026; Lima's **El Comercio** adopting a ~10-page AI
+guide in early 2026; and the IAPA mid-year reading that the friction is **the gap between everyday use
+and the absence of institutional frameworks**.
+
+🔴 **The market signal, flagged rather than relied upon.** One statistics aggregator reports **Latin
+America as the fastest-growing region for web-novel platforms, with Brazilian monthly actives up
+779 %** — ⚠️ **that page states its forecasts are AI-generated. It is published here as a signal to
+verify against WEBTOON's own filings, not as a number to quote to a client.** No 2026 regional
+breakdown of Wattpad or WEBTOON readership in Brazil or LATAM was found, and no detail on Portuguese or
+Spanish localisation of CANVAS or its AI features. **Searched; not found; declared.**
+
+🔴 **The attribution result, and it is a ZERO this pass refuses to soften.** The census surfaced
+exactly one Portuguese-language on-plane artefact — `alghostzx/Chronicler-Engine` (MIT, 0★, pushed
+2026-12-16), whose README states in Portuguese that the repository contains **only AI-generated code
+and that its author does not know the technologies used**. 📌 **Under this KB's standing rule, a
+Portuguese README is a LANGUAGE, not a JURISDICTION — unlike `healthcare` `c45`'s `ILPI`, a Brazilian
+regulatory term, or this pass's CeCILL finding, a French governing law. No regulatory term, no
+institution, no jurisdiction ⇒ NO REGION ASSIGNED.** ⇒ **LATAM holds the sharpest decree on this plane
+and, measured on rule, party-full, party-acronym, product-name and native-script handles, holds no
+attributable code at all.**
+
+📌 **Which makes this the cleanest greenfield of the four regions.** A Brazilian or Mexican platform
+needs exactly Pattern 111.1 — per-author consent records, age-aware disclosure, and an auditable record
+of which generator touched which work — **there is no local open-source incumbent, the applicable
+decree is already in force, and the EU-model convergence means the schema built for Brazil exports to
+the European registry.** 🔴 **Honest counterweight: the region's commercial decision-makers for this
+plane sit in Seoul and Toronto, not in São Paulo. The buyer may be local; the product owner is not.**
 
 ## Globant positioning
 
@@ -24053,3 +24248,62 @@ one region, the obligation is in another, and nobody who holds only one of them 
   configured repositories"), so no artefact is placed by its owner's profile.** The region that
   plainly leads this plane is the region this KB can least often prove — and that bill is published
   rather than paid silently by guessing.
+
+
+---
+
+## Opportunities by region — pass 111 (2026-12-16): the fanwork archive plane, and **the first plane in this KB where ONE region holds every axis**
+
+**Where the four axes sit.** This KB has published six consecutive confirmations of the fleet's
+regional law — *a region is not thin, it is thin IN AN AXIS* — and on `healthcare`'s disfagia plane the
+three axes sat on three continents, making the engagement necessarily multiregional. **This plane
+breaks that pattern in the opposite direction.**
+
+| axis | NA | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **corpus holder** | ✅ the monopoly archive, a US 501(c)(3) | — | ✅ the commercial platforms (WEBTOON/CANVAS, China Literature) | — |
+| **consent mechanism in code** | ✅ `robots.txt` with named-agent reservations, **in version control** | — | ✅ an author-won training **opt-out**, after 2024 protest | — |
+| **rule** | ⚖️ contested fair use, piracy-acquisition claims surviving | ✅ **DSM Art. 4 + a litigated machine-readability standard + a registry feasibility study (13 Jul 2026)** | ✅ **labelling regime in force, enforced at scale** | ✅ **Decree 12,880/2026 — conversational genAI reachable by minors** |
+| **attributable code** | ✅ **2 artefacts** (the host; a CMU pipeline) | ✅ **1 artefact — attributable only by its FRENCH-LAW LICENCE** | 🔴 **0 — substantial code, none declaring affiliation** | 🔴 **0 — one Portuguese README, which is a language, not a jurisdiction** |
+
+📌 **`R111-R`: North America holds all four axes on this plane — corpus, consent-in-code, a live
+rule and attributable code. It is the first time in this KB that one region has reunited them.** And
+the mechanism is not regional strength but **ownership concentration**: one nonprofit holds the corpus,
+so the corpus, the policy, the code and the lawsuits are all at the same address. 🔴 **The corollary is
+the uncomfortable one: on this plane a global studio's structural advantage is SMALLER than on
+`healthcare`'s, because a North American firm can serve the whole plane from one jurisdiction. The
+multiregional premium is earned by DEPLOYMENT (an EU registry export, a Brazilian minors' duty, a
+Chinese labelling duty), not by the asset base.**
+
+### The affiliation arithmetic, published because `111-P11` predicted it and it held
+
+Of ~25 on-plane repositories, **2 carry a repo-declared institutional affiliation** (`otwcode/otwarchive`
+— the OTW, named in the description; `michaelmilleryoder/fanfiction-nlp` — Carnegie Mellon, named in the
+description) and **1 is attributable by licence jurisdiction** (`nsapa/fanfictionnet_ff_proxy`,
+CeCILL-2.1, French law). **≈ 88 % carry no declared affiliation and are assigned no region.**
+⇒ **`R110-11` TRANSFERS to a second fan-supplied plane: on fan-supplied planes the affiliation rule
+systematically under-reports the region that leads commercially.** 🔴 **The rule stays — a region must
+be earned, not guessed — and the bill is paid in public: the plane's second-most-starred independent
+artefact (`V-Lipset/ao3-chinese`, GPL-3.0, 442★, 147 forks) is plainly APAC-facing and gets no region.**
+🔴 **`gh api users/{login}` remains DENIED to this session (ninth consecutive pass: "sessions are bound
+to their configured repositories"), so no artefact is placed by owner profile.**
+
+### 🔴 The cross-cutting finding, and it is the one to put in a proposal
+
+**Every region's instrument asks the same question — *did the rightholder reserve?* — and on this plane
+the rightholder is never the party that can answer.** The platform reserves (NA, in version control).
+The platform offers an opt-out (APAC, after protest). The law requires the **rightholder** to reserve
+(EMEA, and LATAM converging on the EU model). **The authors — hundreds of thousands of pseudonymous
+individuals — hold the rights and have no mechanism at all.** 📌 **That missing mechanism is the
+deliverable, it is the same deliverable in all four regions, and it is the only thing on this plane a
+studio can build, own and resell without touching anyone's fiction.** (`compose/patterns.md`,
+Pattern 111.1.)
+
+🔴 **Evidence monoculture, declared for the fourth consecutive industry: only EMEA and NA rest on
+instruments from the regulator or court itself.** APAC's and LATAM's decree numbers, dates and
+enforcement figures come from law-firm digests, trade press and policy trackers. They are published
+because they are actionable and flagged because they are secondary.
+
+🔴 **Gap query class, as declared at sealing:** every "no code in region X" above was measured on
+**rule, party-full, party-acronym, product-name and native-script handles**. **Canada is a declared
+empty result, not an unsearched one.** Nothing above is published as coverage where it is silence.

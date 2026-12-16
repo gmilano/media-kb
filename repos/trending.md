@@ -10,6 +10,67 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 111: **the BRANCH was the instrument all along, and a false "unlicensed" got published and caught**
+
+**Plane:** the fanwork archive plane (sealed before measurement in `compose/predictions_pass111.md`).
+Full census and licence-byte table in `repos/foundations.md`.
+
+| Repo | Licence (API) | Licence (BYTES) | ★ | Pushed | State |
+|---|---|---|---|---|---|
+| `otwcode/otwarchive` | GPL-2.0 | **GPL-2.0**, 18,046 B | 2,490 | 2026-12-16 | Alive — fork:star **0.37**, 917 forks |
+| `JimmXinu/FanFicFare` | ⚠️ `NOASSERTION` | **COMPOSITE** — Apache-2.0 for two subtrees, **GPLv3 for `calibre-plugin/`**, 46,701 B | 1,152 | 2026-11-10 | Alive |
+| `nianeyna/ao3downloader` | GPL-3.0 | **GPL-3.0**, 35,149 B | 504 | 2026-12-14 | Alive |
+| `wendytg/ao3_api` | MIT | **MIT**, 1,104 B → **1,020 B** normalised | 299 | 2025-01-27 | Slowing |
+| `radiolarian/AO3Scraper` | **NONE** | **NO LICENCE FILE**, 14 names × confirmed default branch | 217 | 2023-12-16 | 🔴 Unshippable |
+| `Tetrakern/fictioneer` | GPL-3.0 | **GPL-3.0**, 35,149 B | 197 | 2026-12-12 | Alive |
+| `waylaidwanderer/FicSave` | GPL-3.0 | **GPL-3.0**, `LICENSE.md` 34,916 B, branch **`ficsave-2.0`** | 196 | 2023-04-14 | Stale |
+| `JockeTF/fimfarchive` | GPL-3.0 | **declared in `pyproject.toml`, NO licence text anywhere** | 29 | 2026-12-16 | Alive |
+| `nsapa/fanfictionnet_ff_proxy` | CECILL-2.1 | **CeCILL-2.1, text in FRENCH**, 22,961 B | 26 | 2026-11-16 | Alive |
+| `haetae-bit/fanfic-atproto` | **NONE** | **NO LICENCE FILE** | 13 | 2025-10-19 | The only decentralised architecture in the census |
+
+### 🥇🥇🥇 The instrument failure: six passes expanded the FILENAME axis and nobody ever audited the BRANCH axis
+
+This pass published `waylaidwanderer/FicSave` (196★) as having **no licence file** after a **14
+filename × 2 branch** grid. Auditing the assumption — `search/repositories` → `default_branch` — showed
+its default branch is **`ficsave-2.0`**, neither `main` nor `master`. `LICENSE.md` is right there:
+**34,916 B of GPL-3.0.**
+
+📌 **`R111-2b`: every "no licence file" this fleet has published on a `main`/`master` grid is unproven
+for any repository with a non-standard default branch.** 🔴 **Corrected procedure, one extra API call
+per repo: resolve `default_branch` FIRST, then run the filename grid against it.** Re-running it
+converted an "unlicensed" artefact into a GPL-3.0 one and **flipped this pass's headline licence count**
+— `111-P10` predicted ≥ 4 of the top 10 unusable and the true answer, after the fix, is **1**.
+
+### 🥇🥇 Two NEW licence states, bringing the fleet taxonomy to six
+
+- **Per-subtree split declared in prose:** `FanFicFare`'s single 46,701 B `LICENSE` opens by assigning
+  **Apache-2.0 to `fanficfare/` and `webservice/`** and **GPLv3 to `calibre-plugin/`**, then
+  concatenates both full texts (6 × "Apache License", 11 × "GNU General Public License", 1 × "GNU
+  Lesser" by byte count). **A name census says unlicensed; a byte census finds both texts and cannot
+  choose; only the prose header decides — per directory.**
+- **Declared in packaging metadata with no text shipped:** `fimfarchive` has **no licence file under 20
+  name/path variants** on its confirmed default branch, and `pyproject.toml` says
+  `license = "GPL-3.0-or-later"`. **GitHub read the manifest.** The grant exists; the terms are not
+  distributed — which GPL-3.0 §4 itself obliges a conveyor to do.
+
+### The MIT byte-constant replicates — and the normaliser's own raw column was wrong
+
+**15 of 15 MIT files converge on 1,020 B / `fe2a9817987f`**, true raw range **1,055–1,104 B**, **zero
+riders**. 🔴 **Denominator declared and NOT inflated: 15 files existed, 15 were scored.** The first run
+read them in **Python text mode**, which eats `\r`: `Themis3000/AO3-search-scraper` reported 1,068 B
+against a true **1,089 B** — exactly **21 bytes, one per CRLF line** — and `wendytg/ao3_api` 1,084
+against **1,104**. **2 of 15 files are CRLF.** 📌 **The normalised constant is immune (whitespace is
+collapsed); the RAW RANGE printed beside it in this KB's history is not.** **Third consecutive pass
+whose defective part was the measuring instrument, not the data.**
+
+### `sort=updated` pays an ELEVENTH time
+
+Invisible to `sort=stars`, found only by recency: `Hyperion360/kiption` (1★, **the only permissive
+self-hosting archive clone**), `Guest-0033/aot-site` (0★, found **only** via `同人小说`),
+`The-Koi-Pond/De-Koi` (AGPL-3.0, local-first), and `fimfarchive`'s same-day push. 🔴 **The plane's only
+non-monopoly architecture (`fanfic-atproto`, 13★) and its only self-hosting clone (1★) would both be
+missed by any star-ranked scan — and its most methodologically serious artefact has 0★.**
+
 ## 2026-12-16 — pass 110: **the `sort=updated` errand pays a TENTH time, and this time it found the only LATAM artefact on the plane**
 
 `healthcare` `c45`'s errand — census by `sort=updated` as well as `sort=stars` — run for the tenth

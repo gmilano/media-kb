@@ -16727,3 +16727,117 @@ is a licence that looks standard and is not.**
 **What to hand the client in week one:** a table of every candidate repository with four columns —
 *API field*, *bytes*, *normalised size*, *corpus* — and a one-line verdict. On this plane that table
 reduces 55 artefacts to roughly five that a commercial deliverable can be built on.
+
+
+---
+
+# Pass 111 (2026-12-16) — fanwork archive patterns: build the consent layer, not the corpus
+
+## Pattern 111.1 — The author-held reservation layer for a client's own UGC corpus
+
+**Why.** A publisher, platform or broadcaster running user-generated fiction, fan art or community
+writing in 2027 faces three instruments at once: **EU DSM Article 4** (a reservation must come from the
+*rightholder*, machine-readably), **the EU AI Act Article 50** transparency duty, and **Brazil's Decree
+12,880/2026** (transparency, risk assessment and safeguards for conversational generative AI reachable
+by minors — and UGC fiction communities skew young). The archive plane proves the platform-level half
+exists and the author-level half does not.
+
+**The gap, measured:** `otwcode/otwarchive` ships a platform reservation in-tree. **Zero artefacts in
+the 9-strong generation census read, honour or emit any consent signal.** Nothing in the census records
+a reservation *per author* or *per work*.
+
+**The wiring — every component named, licence stated, and the copyleft boundary drawn:**
+
+```
+author signs up ──► consent record (per author, per work, versioned, revocable)
+                      │   ← THIS IS THE BILLABLE PART. No open artefact implements it.
+                      ▼
+            ┌─ platform surface ──────────────────────────────────────────┐
+            │  Fictioneer  (GPL-3.0, 197★) on WordPress                    │  ← publisher already runs WP
+            │     or OTW-Archive (GPL-2.0, 2,490★) if a full archive        │
+            └─────────────────────────────────────────────────────────────┘
+                      │
+                      ├─► robots surface, per environment
+                      │     model: otwarchive public/robots.public.txt (872 B, in-tree)
+                      │     — named-agent Disallow for CCBot / GPTBot / ChatGPT-User
+                      │     — public vs private variants, deployed by environment
+                      │
+                      ├─► per-work assertion  ──► C2PA manifest  (this KB censuses C2PA at 524 hits /
+                      │                            12 files — reuse that stack, do not re-pick it)
+                      │
+                      └─► machine-readable reservation at the work level
+                            — the EU feasibility study of 13 July 2026 contemplates a UNION-WIDE
+                              TDM OPT-OUT REGISTRY. Design the record so it can be EXPORTED to one.
+```
+
+**Four rules this pattern exists to enforce.**
+
+1. 🔴 **The reservation must be the AUTHOR's, not the platform's.** This is the whole legal point.
+   A ToS clause and a site-wide `robots.txt` are the platform reserving; Article 4 asks the
+   rightholder. On UGC the rightholder is the uploader. **Build the record per author and per work,
+   versioned and revocable, or the deliverable does not answer the question it was bought to answer.**
+2. ⚠️ **Do not promise that `robots.txt` is sufficient.** OLG Hamburg (LAION) set criteria read as
+   requiring machine-readable **and actionable**; a Danish court in October 2025 accepted an HTML
+   policy. **Both readings go in the proposal. The deliverable should satisfy the stricter one.**
+3. 🔴 **Mind the copyleft boundary.** `otwarchive` is **GPL-2.0** and `Fictioneer` is **GPL-3.0**; a
+   client service derived from either must publish its source. **Keep the consent service as a separate
+   process with a documented interface** — then it is the client's, and the platform stays upstream.
+   `FanFicFare`'s Apache-2.0 subtrees are the only permissive import on this plane, and **only the
+   `fanficfare/` and `webservice/` directories** (its `calibre-plugin/` is GPLv3 — one repository, two
+   licences, see `repos/foundations.md` Finding 1).
+4. ✅ **Ship the export format before the UI.** If the EU registry arrives, the client who already holds
+   per-work reservations in a documented schema is a week's work from compliance and everyone else is
+   a year.
+
+**What this is worth.** The platform half is free and proven. The author half does not exist in open
+source anywhere this KB has looked, is required by at least three live instruments on three
+continents, and is **the one thing on this plane a studio can build, own and resell** without touching
+a single line of anyone's fiction.
+
+## Pattern 111.2 — The tag-hierarchy transplant: take the DESIGN, not the code
+
+**Why.** Every UGC platform eventually needs a folksonomy that does not collapse. `otwarchive`
+implements a two-decade-refined answer — a curated tag graph with canonical tags, synonyms,
+meta/sub-tag relationships and a **human wrangling workflow** — and it is the most transferable asset
+on this plane. **It is also GPL-2.0, so the code is a trap for a proprietary deliverable and the
+architecture is not.**
+
+**The recipe:**
+
+1. **Read the schema, not the repo.** Canonical tag · synonym (merged into canonical) · meta-tag
+   (broader) · sub-tag (narrower) · filterable vs unfilterable. **Designs are not copyleft.**
+2. **Re-implement on the client's stack.** The structure is a directed graph with a canonicalisation
+   pass; any relational store does it.
+3. **Budget the humans.** The architecture's load-bearing element is the **wrangler** — the person who
+   folds a new tag into the canonical graph. 🔴 **No open tool for this exists as a separable system:**
+   the only artefact found is `kaerstyne/ao3-wrangling-scripts` (GPL-3.0, 16★, **last pushed 2021**),
+   a userscript collection. **A wrangling console is a genuine greenfield deliverable.**
+4. **This is where AI belongs on this plane, and it is the only place.** Suggesting a canonical
+   parent for a new tag is a ranking problem over the client's **own** graph — **no third-party corpus,
+   no consent question, no training on anybody's fiction.** Contrast every generation-side artefact in
+   `agents/top.md`, none of which can make that claim.
+
+## Pattern 111.3 — The refusal, written out, because it is the most valuable thing on this plane
+
+**When a client asks for "a model trained on fan fiction" — or any deliverable whose input is this
+corpus — the answer is no, and here is the version that keeps the engagement.**
+
+| What they want | What the census says | What to sell instead |
+|---|---|---|
+| Train on the big archive's corpus | Operator **expressly prohibits** scraping for commercial generative-AI training; **no licence on any work**; rightholders are **hundreds of thousands of pseudonymous individuals**; the platform ships a named-agent reservation **in version control**, which is evidence of an expressed objection, not a formality | **Pattern 111.1** — the consent layer, for the client's own corpus |
+| "Just use the public bulk archive" | One exists (`fimfarchive`), its README names data mining as a use, it declares itself unofficial, **no licence is stated for the works**, and its own code ships **no licence text** | **Nothing.** Say the corpus is not licensable. That is the finding |
+| Scrape it ourselves | The best-known scraper (217★, 63 forks) has **no licence file under 14 filenames on its confirmed default branch** — the tool itself is unshippable before the corpus question is even reached | A **licensed-corpus strategy**: the client's own UGC, with reservations held per author |
+| "Fair use covers training" | Unsettled and split. *Bartz* v Anthropic and *Kadrey* v Meta found training on **lawfully acquired** works can be fair use while piracy-acquisition claims survived; *Thomson Reuters v Ross* went the other way and is on appeal; the Authors Guild moved for summary judgment against OpenAI/Microsoft in September 2026. ⚠️ **Law-firm digests, not dockets** | A deliverable that does not depend on how those cases land |
+
+🔴 **Why the refusal is commercially correct, not merely cautious.** The acquisition question is
+exactly where the surviving claims live in the two cases that went the defendants' way. A corpus whose
+operator has published a reservation, whose works carry no licence, and whose authors are individually
+identifiable is **the worst possible acquisition record**. 📌 **A studio that writes this down in week
+one is worth more than one that builds the scraper in week one — and the plane's own best artefact
+(`AI-Doujin-Blind-Test`, 0★) models the behaviour: pre-register, measure, publish the result even when
+the result is "do not."**
+
+🔴 **Restraint, restated at the point of use.** These patterns name tools and designs. They name **no
+author, pseudonym, work, fandom or account**, publish **no endpoint, rate or evasion detail**, and
+**recommend no deliverable built on this corpus**. Where an artefact's behaviour touches a host's
+stated terms, that is recorded as a property of the artefact and not reproduced as a method.

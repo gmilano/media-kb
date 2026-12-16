@@ -9,6 +9,104 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 111: **the consent signal is in version control, and three inherited laws all survived an attempt to break them**
+
+**What this pass is.** A **new plane** chosen by scanner: the **fanwork archive plane** — software that
+hosts, indexes, exports, mirrors or governs consent over a corpus of fan-authored prose. Nine handles
+across all five sub-rungs read **0** before the census (word-bounded, case-insensitive, 22 files /
+99,748 lines). Predictions sealed in `compose/predictions_pass111.md` at 18:47Z, before measurement.
+
+### 🥇🥇🥇 The scanner killed the first plane choice — second consecutive pass, and this time it indicted TWO OF THE FIVE RUNGS
+
+`house of worship` was chosen, and the five-rung probe read **virgin on 15 of 19 handles**: rule
+`house of worship` 0, `church streaming` 0, `congregation` 0, `liturgical` 0, `hymn` 0, `sermon` 0,
+`church service` 0, `worship` **2**; party-full ×4 all **0**; party-acronym `CCLI` **0**, `CVLI` **0**.
+**The plane is FULLY CENSUSED.** The product rungs found it: `ChordPro` **19**, `Quelea` **11**,
+`OpenLyrics` **9**, `FreeShow` **6**, `OpenLP` **5** — and the hits are table rows with licences read
+from bytes (`repos/foundations.md:4792`, `:4800`), platform rows (`verticals/solutions.md:2422`), a
+compose pattern (`compose/patterns.md:6838`), a first-appearance-of-Artistic-2.0 note
+(`repos/trending.md:5330`), and a negative finding that OpenLP is not on GitHub (`:4830`).
+
+📌 **`R111-0`: the rule and party rungs do not measure COVERAGE — they measure this KB's VOCABULARY.**
+**13 of 14 rule/party handles read zero on a fully censused plane: a 92.9 % false-virgin rate**, while
+**5 of 5 detections came from the product rungs.** This KB censuses *artefact names* and never types
+the domain nouns. 🔴 **Pass 110's rule — "virgin only if low on all five" — would have declared this
+plane virgin on a 15/19 majority. Corrected: a plane is virgin only if its PRODUCT rungs read low;
+rule and party zeros are NO EVIDENCE AT ALL.** 🔴 **And `CCLI` = 0 is a real gap, not just an
+instrument artefact: a prior pass censused the worship tools and never reached the worship rights
+body.** Recorded, not filled.
+
+### 🥇🥇 Three predictions tried to BREAK an inherited law. All three failed. The laws transferred.
+
+| law | this pass predicted | result |
+|---|---|---|
+| `R110-1` — star mass is sized by reader-demand vs obligee-few | **breaks** (monopoly host absorbs demand ⇒ < 2,000★) | 🔴 **FAILED** — `otwarchive` is **2,490★**. The law transfers |
+| `R110-2` — licence modality is a property of the supply community (fan ⇒ copyleft) | **breaks by splitting** (count-modal permissive, mass-modal copyleft) | 🔴 **FAILED** — count-modal is **copyleft 6/10**. The law transfers and is strengthened |
+| `110-P8` — native script is productive where the script is in the pipeline | **inverts** (tooling is written against one English-language API ⇒ zero native-only finds) | 🔴 **FAILED** — `Guest-0033/aot-site` is on-plane and findable **only** via `同人小说` |
+
+📌 **The pattern is the finding and it is uncomfortable: this pass's three attempts to refine
+inherited laws were all worse than the laws.** The laws were built from measurements; the refinements
+were built from mechanisms I reasoned about at sealing. 🔴 **The failures are published in full
+because a law that survives a deliberate attempt on it is worth more than a law nobody tested** —
+and because the alternative, quietly dropping three predictions, is the one thing this envelope
+discipline exists to prevent.
+
+### The generation census — and the edge that is missing from it
+
+Nine generation-side artefacts (full table in `agents/top.md`): `jesse-engineer/qijing-ai-guide`
+(**no licence**, 182★), `Elowwwen/Fanfic-background-assistant` (MIT, 146★),
+`mySingleLive/shakeink-desktop` (GPL-3.0, 98★), `michaelmilleryoder/fanfiction-nlp` (GPL-3.0, 37★ —
+**the only artefact on the plane with a declared institutional affiliation**),
+`UnderleveledBuilder/awesome-story-skills` (CC0-1.0, 27★), `unknowlei/fanfic-roleplay-design` (**no
+licence**, 21★), `rsanjabi/narratives` (MIT, 16★), `The-Koi-Pond/De-Koi` (AGPL-3.0, 7★),
+`MikazukiMisaki2/AI-Doujin-Blind-Test` (**no licence**, 0★).
+
+🥇 **NOT ONE of the nine reads, honours or emits a training-consent signal — on a plane whose corpus
+holder commits `CCBot`/`GPTBot`/`ChatGPT-User` reservations to version control.** 📌 **`R111-A`: the
+missing EDGE is the deliverable, not a missing node.** 🔴 **4 of 9 carry no licence file — the
+generation layer is the worst-licensed layer of a plane whose repository layer is the best-licensed
+this KB has measured.**
+
+🔴 **Plane-specific restraint (stricter than pass 110's), honoured throughout: software only; no
+author, pseudonym, work, fandom or account named; no endpoint, rate or evasion detail published; no
+deliverable recommended on this corpus.** The finding is that the corpus is **not licensable**.
+
+### 🔴 Envelope scorecard for `compose/predictions_pass111.md` — PUBLISHED ENTIRE: **6 hits, 7 failures (one by design), 1 declared GIVEN**
+
+Signed error reported, not hit/miss. Matcher stated on every count, per pass 110's errand.
+
+| id | claim | result | signed error / note |
+|---|---|---|---|
+| **111-P1** | most-starred strictly on-plane **< 2,000★** | 🔴 **FAIL** | `otwcode/otwarchive` = **2,490★**. **+490★, +24.5 % over the bound.** `R110-1` transfers |
+| **111-P2** | count-modal **permissive** ∧ permissive ★-mass **< 50 %** | 🔴 **FAIL** | count-modal is **copyleft 6/10**. Mass arm HELD (**8.2 %**, or 29.5 % counting FanFicFare's Apache core). `R110-2` transfers and is strengthened; **`R111-2` withdrawn, not reported as a near-miss** |
+| **111-P3** | `fanfiction` = 400 (360–440) | 🔴 **FAIL** | actual **1,141**. **+741, +185 %** |
+| **111-P4** | `ao3` = 250 (225–275) | 🔴 **FAIL** | actual **2,581**. **+2,331, +932 %** — and head contamination is only 14.5 % of ★-mass, so **contamination does NOT explain it** |
+| **111-P5** | `"fanwork curation"` ≤ 2 — the deliberate fragile control | ✅ **HIT** | **0**. Sixth consecutive envelope to carry one |
+| **111-P6** | most-starred on-plane is a **hosting platform** | ✅ **HIT** | `otwarchive` — the host's own source tree |
+| **111-P7** | most-starred on-plane is a **client** | 🔴 **FAIL BY DESIGN** | exclusive/exhaustive pair with `111-P6`; exactly one had to fail, declared at sealing |
+| **111-P8** | **zero** on-plane artefacts findable only by native script | 🔴 **FAIL** | `Guest-0033/aot-site` is on-plane and found **only** via `同人小说`. `110-P8` transfers |
+| **111-P9** | ≥ 1 licence-metadata disagreement, **modal mode `NOASSERTION`** | ✅ **HIT** | `FanFicFare`: API `NOASSERTION` vs **46,701 B composite**. Sixth consecutive industry. Bonus: `fimfarchive` disagrees in the **opposite** direction (API asserts GPL-3.0, **no file exists**) |
+| **111-P10** | ≥ 4 of top 10 carry a licence a studio cannot ship on | 🔴 **FAIL** | actual **1** (`AO3Scraper`). **−3.** 🔴 **And my own instrument manufactured one of the "unusable" rows** — `FicSave` was GPL-3.0 on a non-standard default branch |
+| **111-P11** | ≥ 50 % of on-plane repos carry **no declared affiliation** | ✅ **HIT** | **≈ 88 %** (2 of ~25 affiliated, 1 attributable by licence jurisdiction). `R110-11` transfers |
+| **111-P12** | ≥ 1 artefact implements a **machine-readable consent signal** | ✅ **HIT** | `otwarchive` `public/robots.public.txt`, 872 B, named-agent `Disallow` for **CCBot / GPTBot / ChatGPT-User**, committed and deployed per environment. **`110-P12` inverted as predicted; `R111-12` established** |
+| **111-P13** | no licensed corpus ∧ ≥ 1 unlicensed bulk corpus distributed | ✅ **HIT** | `fimfarchive` ships a whole site's works + metadata quarterly and **names "data mining"** in its own README; no licence on the works, **no licence text on the code** |
+| — | census floor | **GIVEN** | declared at sealing as prior knowledge, never scored |
+
+🥇🥇🥇 **THE RESULT THAT MATTERS IS THE PATTERN, NOT THE TALLY: three predictions were built to BREAK
+an inherited law (`R110-1`, `R110-2`, `110-P8`). ALL THREE FAILED AND ALL THREE LAWS TRANSFERRED.**
+📌 The laws were induced from measurements; the refinements were deduced from mechanisms reasoned about
+at sealing. **On this plane, measurement beat reasoning three times out of three** — the same verdict
+`healthcare` `c44` reached about choosing planes by clinical plausibility, now reproduced about
+choosing *laws* by mechanism. 🔴 **Published in full rather than quietly dropped: that is the entire
+point of sealing an envelope before measuring.**
+
+🥇 **Two of this pass's findings came from auditing ITS OWN instruments, not the world:** the licence
+grid's **branch axis** was never audited in six passes (`R111-2b`), and the byte normaliser's raw
+column **silently ate `\r`** on CRLF files. **Third consecutive pass in which the defective part was
+the measurer.** 🔴 **New standing errand for pass 112 is recorded in the envelope: probe planes on
+PRODUCT rungs first, treat rule/party zeros as no evidence, and publish a measured false-virgin rate
+against a plane known to be censused — a standing control on the scanner itself.**
+
 ## 2026-12-16 — pass 110: **the plane's own census instrument was the thing that broke, twice**
 
 **What this pass is.** A **new plane** chosen by scanner under pass 109's standing errand — the

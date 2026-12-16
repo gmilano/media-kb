@@ -5621,3 +5621,34 @@ so the SEARCH layer, and only the search layer, is unusable. An integrator must 
   Constitutional Court rulings. 🔴 **The doctrine is live in LATAM case law — Brazil's STJ has held
   that concealing name and face is insufficient where photographs and a mother's name still permit
   identification — and the world's only tool for it is a zero-star repository by an individual.**
+
+
+## Pass 109 (2026-12-16) — disclosure platforms: what exists, what is a stub, and the layer no one ships
+
+**The customisable systems a studio could put AI on top of, on the paid-promotion disclosure plane:**
+
+| system | licence | what it actually is | can a studio build on it? |
+|---|---|---|---|
+| [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock) + its server API | **GPL-3.0** (35,147 B) | the plane's only real **platform**: a crowd-sourced segment database, a submission/voting pipeline, a reputation system against bad submitters, and clients on browser, TV, mpv and Android | ⚠️ **Readable, not incorporable into a proprietary deliverable.** GPL-3.0 is copyleft per WORK. Use it as the **specification of a segment schema and a vote-weighting design**, and as a data source under its API terms — not as a dependency you ship |
+| [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock) | 🔴 **NO LICENCE FILE** | the same platform rebuilt for Bilibili, 6,702★, independently maintained | 🔴 **No.** 6,702★ and no grant of any kind. **Second-largest asset on the plane and legally unusable** |
+| [std-microblock/SponsorSkipperNet](https://github.com/std-microblock/SponsorSkipperNet) | **MIT** (1,087 B) | **local audio-only detection across streaming platforms** — 191 MB, no crowd database required | 🥇 **Yes, and it is the best permissive asset on the plane.** 204★, pushed 2026-12-14 |
+| [El28231/ad-disclosure-check](https://github.com/El28231/ad-disclosure-check) | **MIT** (1,078 B) | the only artefact anywhere that **scores disclosure clarity** rather than locating an ad | ⚠️ **Yes, but it is 14 KB and 0★.** It is a seed, not a system. **Its existence proves the idea is thinkable and its size proves nobody has built it** |
+| Platform-native paid-partnership labels (X, Instagram, TikTok, YouTube) | **proprietary** | the labels the duty is discharged through in practice | 🔴 **No open interface.** Four on-plane artefacts exist only to *read or hide* these labels from the rendered page (`x-paid-partnership-hider`, `x-paid-partnership-blocker`, `insta-sponsor-fetch`, `launch-xray`) — **the label is scraped because it is not served** |
+
+🔴 **The missing layer, stated plainly because it is the engagement: there is no open system anywhere that
+takes a published item, decides whether a material connection exists, decides whether the applied label
+discharges the duty in a named jurisdiction, and writes an auditable record of that determination.**
+Every regime in `intel/market.md` for this pass turns on exactly that determination. **The census has
+26 artefacts and none of them records a decision.**
+
+📌 **And the plane's own vocabulary explains the hole.** The supply is named for **segments**
+(`sponsor-skip`, `SponsorBlock`, `恰饭`) because it was built by viewers who wanted the ad gone. The
+duty is named for **identifiability** (`advertisement`, `commercial collaboration`, `#publi`,
+`广告`) because it was written by regulators who wanted the ad *marked*. **The same object, two
+vocabularies, and the tooling sits entirely on the viewer's side of it.**
+
+⚠️ **Comparison to the platforms this KB holds for other planes, so the thinness is calibrated, not
+asserted:** the FOI plane has `alaveteli` (AGPL-3.0, 423★, 162 MB) and `froide` (MIT, 413★) — **real
+multi-tenant systems with deployments in many countries**. The disclosure plane's largest *permissive*
+asset is 204★ and 191 MB of model weights. 📌 **It is not that this plane has no code. It is that this
+plane has no PLATFORM under a licence a studio can ship.**

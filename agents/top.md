@@ -9787,3 +9787,67 @@ absence is explained by liability rather than by difficulty.**
 **Six rows because six components were verified present, licence read by bytes, this pass. There is no
 seventh row and no example row.** 🔴 **Not one of them is an agent. They are the parts an agent would
 need, and the KB's position after two query classes is that the agent does not exist.**
+
+
+## Pass 109 (2026-12-16) — the sponsored-content / native-advertising **disclosure** plane: the audience built the disclosure layer the industry would not
+
+**Plane boundary, declared before the table:** an artefact is *strictly on-plane* only if its PURPOSE is
+detecting, applying, auditing or enforcing a **paid-promotion disclosure** — that a commercial message be
+identifiable as commercial. General ad-blocking, general brand-safety, PII redaction and ad-fraud work
+are OFF-plane and are not counted, however adjacent.
+
+🥇 **The finding that reorganises the plane: the largest paid-promotion disclosure system on Earth is
+crowd-sourced by the AUDIENCE.** Neither the regulator, nor the regulated, nor a watchdog built it.
+`ajayyy/SponsorBlock` holds **14,365★** — **15.0× the most-starred repository of the Interactive
+Advertising Bureau** (`InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework`, 955★) —
+and the industry body's closest adjacent asset is `AdBlockDetection` (229★), **code to detect the
+audience defending itself.** 📌 **On this plane the obligee ships a PDF and the audience ships a
+database.**
+
+🔴 **`sponsorblock` reads 0 across 109 passes of this KB.** `yt-dlp` has been censused since the early
+cycles and carries SponsorBlock integration; the disclosure layer itself was never censused. **Six
+duty-vocabulary handles missed a 14,365★ artefact. One product handle found it.**
+
+| artefact | repo | licence (by BYTES) | ★ / forks | pushed | what it is |
+|---|---|---|---|---|---|
+| **SponsorBlock** | [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock) | **GPL-3.0** (`master/LICENSE`, 35,147 B) | 14,365 / 498 | 2026-12-09 | the crowd-sourced sponsor-segment database and browser extension. **The reference artefact of the plane** |
+| **iSponsorBlockTV** | [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) | **GPL-3.0** (`main/LICENSE.md`, 35,148 B) | 7,437 / 352 | 2026-12-07 | SponsorBlock for every YouTube-for-TV client — the duty carried onto the living-room device |
+| **BilibiliSponsorBlock** | [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock) | 🔴 **NO LICENCE FILE** (12 filenames × 2 branches, `master` confirmed default) | 6,702 / 271 | 2026-12-05 | the Bilibili port. **The second-largest artefact on the plane is unlicensed** |
+| **mpv_sponsorblock** | [po5/mpv_sponsorblock](https://github.com/po5/mpv_sponsorblock) | **GPL-3.0** | 642 / 31 | 2024-05-01 | mpv player script. Dormant but still the desktop-player reference |
+| **castblock** | [erdnaxeli/castblock](https://github.com/erdnaxeli/castblock) | **MIT** (`main/LICENSE`, 1,107 B raw) | 216 / 28 | 2023-12-19 | skips sponsor segments on Chromecast. **The MIT byte outlier of this pass — terms intact, see `repos/foundations.md`** |
+| **SponsorSkipperNet** | [std-microblock/SponsorSkipperNet](https://github.com/std-microblock/SponsorSkipperNet) | **MIT** (`main/LICENSE`, 1,087 B) | 204 / 10 | 2026-12-14 | **local, audio-only sponsor detection for all streaming platforms — the model-based alternative to crowd-sourcing**, 191 MB |
+| **youtube-sponsor-detection** | [trungdq88/youtube-sponsor-detection](https://github.com/trungdq88/youtube-sponsor-detection) | 🔴 **NO LICENCE FILE** (confirmed on `main`) | 119 / 16 | 2026-09-18 | live audio + transcript sponsor detection |
+| **BiliSponsorSkip** | [makabaka11/BiliSponsorSkip](https://github.com/makabaka11/BiliSponsorSkip) | **GPL-3.0** | 69 / 11 | 2026-12-07 | Android LSPosed module for the Bilibili client |
+| **adwhore.net** | [qrluke/adwhore.net](https://github.com/qrluke/adwhore.net) | 🔴 **NO LICENCE FILE** | 32 / 3 | 2022-07-06 | collaborative sponsor-segment adblocker. Author declares it being rewritten; dormant 4 years |
+| **BiliSponsorBlock** (Xposed) | [BitStandByYou/BiliSponsorBlock](https://github.com/BitStandByYou/BiliSponsorBlock) | **MIT** (`master/LICENSE`, 1,096 B) | 30 / 0 | 2026-12-05 | Xposed module for Bilibili sponsor skipping |
+| **lsposed-bili-sponsorblock** | [ch6vip/lsposed-bili-sponsorblock](https://github.com/ch6vip/lsposed-bili-sponsorblock) | **GPL-3.0** | 25 / 4 | 2026-10-23 | LSPosed module using the BilibiliSponsorBlock database |
+| **sponsorblock-odysee** | [stefanmm/sponsorblock-odysee](https://github.com/stefanmm/sponsorblock-odysee) | 🔴 **API says MIT; NO LICENCE FILE EXISTS** (18 filenames × `main`) — see the metadata correction below | 16 / 3 | 2023-12-11 | carries SponsorBlock segments onto Odysee |
+| **sponsorml-ytcaptions** | [veselink1/sponsorml-ytcaptions](https://github.com/veselink1/sponsorml-ytcaptions) | 🔴 **NO LICENCE FILE** | 11 / 0 | 2022-08-07 | caption-based sponsored-content classifier. **The oldest ML attempt on the plane** |
+| **BilibiliSponsorBlock-Danmaku** | [qbming/BilibiliSponsorBlock-Danmaku](https://github.com/qbming/BilibiliSponsorBlock-Danmaku) | **GPL-3.0** | 9 / 0 | 2026-12-05 | danmaku-channel variant of the Bilibili skipper |
+| **SponsorSkipperX** | [TwTwilight/SponsorSkipperX](https://github.com/TwTwilight/SponsorSkipperX) | **MIT** (`main/LICENSE`, 1,067 B) | 7 / 0 | 2026-12-14 | **local pure-audio AI** sponsor skipping for Bilibili (LSPosed), 141 MB |
+| **jellyfin-sponsorblock** | [felixfoertsch/jellyfin-sponsorblock](https://github.com/felixfoertsch/jellyfin-sponsorblock) | 🔴 **NO LICENCE FILE** | 6 / 2 | 2026-11-20 | Jellyfin plugin consuming SponsorBlock data |
+| **yt-sponsoredby-segmentation** | [Werdert45/yt-sponsoredby-segmentation](https://github.com/Werdert45/yt-sponsoredby-segmentation) | 🔴 **NO LICENCE FILE** | 4 / 0 | 2026-11-07 | **sentence-T5 embeddings + BiLSTM** sponsor-read detection from transcript alone |
+| **BSB-Subtitle-Sponsor-Detector** | [wrinkle1146/BSB-Subtitle-Sponsor-Detector](https://github.com/wrinkle1146/BSB-Subtitle-Sponsor-Detector) | **MIT** (`main/LICENSE`, 1,082 B) | 0 / 0 | 2026-12-14 | **in-browser WebGPU** detection, fine-tuned mmBERT-base + ONNX, Bilibili subtitles |
+| **sponsor-skip** | [KelianSchulz/sponsor-skip](https://github.com/KelianSchulz/sponsor-skip) | **MIT** (`main/LICENSE`, 1,070 B) | 0 / 0 | 2026-12-15 | transcript-detected sponsor skipping, no crowd database |
+| **bilibili-evolved-sponsor-skip** | [zhnsanso/bilibili-evolved-sponsor-skip](https://github.com/zhnsanso/bilibili-evolved-sponsor-skip) | **MIT** (`main/LICENSE`, 1,065 B) | 0 / 0 | 2026-12-07 | Bilibili-Evolved component; **declares itself a clean-room MIT reimplementation** |
+| **yt-sponsor-detect** | [feuerdev/yt-sponsor-detect](https://github.com/feuerdev/yt-sponsor-detect) | **GPL-3.0** | 0 / 0 | 2026-12-05 | Chrome extension detecting sponsored segments |
+| **ad-disclosure-check** | [El28231/ad-disclosure-check](https://github.com/El28231/ad-disclosure-check) | **MIT** (`main/LICENSE`, 1,078 B) | 0 / 0 | 2026-08-25 | 🔴 **the ONLY artefact found anywhere that scores DISCLOSURE CLARITY as such** — a GenLayer contract. **14 KB. It is a stub, and it is the whole compliance side of the plane** |
+| **PreFlight-AI** | [siddhanttilekar/PreFlight-AI](https://github.com/siddhanttilekar/PreFlight-AI) | 🔴 **NO LICENCE FILE** | 1 / 0 | 2026-07-25 | pre-publish QA for creators; checks sponsor links and `#ad` disclosure. **The only creator-side pre-flight check found** |
+| **Advertisement-Disclosure-Analysis** | [OvaisQureshi/Advertisement-Disclosure-Analysis](https://github.com/OvaisQureshi/Advertisement-Disclosure-Analysis) | 🔴 **NO LICENCE FILE** | 0 / 0 | 2026-04-30 | study of disclosure practice across major platforms. **The only cross-platform disclosure audit found** |
+| **x-paid-partnership-hider** | [yenjk123/x-paid-partnership-hider](https://github.com/yenjk123/x-paid-partnership-hider) | 🔴 **NO LICENCE FILE** | 1 / 0 | 2026-07-07 | hides X posts carrying the visible "Paid partnership" label |
+| **x-paid-partnership-blocker** | [BrianVia/x-paid-partnership-blocker](https://github.com/BrianVia/x-paid-partnership-blocker) | 🔴 **NO LICENCE FILE** | 0 / 0 | 2026-10-13 | CSS-only variant of the same. **2 KB** |
+
+**26 rows because 26 artefacts were verified present by `repo:` existence gate and their licences read by
+bytes this pass. There is no 27th row and no example row.**
+
+🔴 **THE SHAPE OF THE SUPPLY, and it is the thing to tell a client first: 24 of 26 artefacts act on
+VIDEO SEGMENTS inside two platforms (YouTube and Bilibili), and only 2 act on the DISCLOSURE ITSELF**
+(`ad-disclosure-check`, 14 KB, and `PreFlight-AI`, 60 KB, neither licensed-and-maintained both).
+📌 **The world has built an excellent machine for finding WHERE the ad is, and essentially nothing for
+deciding whether the LABEL discharged the duty. Those are different problems and the second one is the
+regulated one.**
+
+🔴 **`109-P13` HELD: not one of the 26 implements the chain end-to-end (ingest ▸ material-connection
+decision ▸ label-sufficiency decision ▸ auditable record), and not one emits an auditable disclosure
+decision record.** Every regime in the regional census — FTC, DFA Art. 11, CONAR 2026, ASCI, SAMR —
+turns on a determination that nothing in this census records.

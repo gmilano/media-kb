@@ -10732,3 +10732,110 @@ duty on Earth cannot be reused by anyone, and the fix is a licence file, not a l
   catches 100 stars with zero forks.** That repository is off-plane under pass 107's boundary
   (general document redaction) and is not in either census.
 - ⚠️ **`gh api users/{login}` denied, tenth consecutive pass.** No repository placed by owner profile.
+
+
+## Pass 109 (2026-12-16) — the disclosure plane's foundations, and a FLEET-LEVEL correction to this KB's own MIT constant
+
+### 🥇 The instrument headline: this KB's canonical-MIT constant is TITLE-SENSITIVE, and its sibling KB's is not
+
+`compose/patterns.md` Pattern 225 publishes **canonical MIT ⇒ 1,032 B normalised, md5 `745e05f91f85…`**
+and the normaliser that produces it (strip `^copyright` lines, fold whitespace, trim, md5). Run on this
+plane's **8 MIT files**, from a raw range of **1,065–1,107 B**:
+
+| normaliser | result | reproduces |
+|---|---|---|
+| **this KB's, as committed** (Pattern 225) | **1,032 B / 164 words / `745e05f91f85`** | **7 of 8** |
+| **+ title-strip in both spellings** (the `healthcare` `c44` rule) | **1,020 B / 162 words / `b854c0b41057`** | 🥇 **8 of 8** |
+
+**The single outlier is [`erdnaxeli/castblock`](https://github.com/erdnaxeli/castblock), and the cause is
+read, not guessed:** its file opens `The MIT License (MIT)` where the canonical copies open `MIT License`.
+**That is +2 words and +10 B of TITLE. The grant, the conditions and the warranty disclaimer are
+byte-identical after whitespace folding** — diffed line by line, nothing is added and nothing removed, so
+Pattern 225 rule 3 ("if the hash does not match, find out what has been added") is discharged with the
+answer *nothing*.
+
+📌 **`R109-A` — two sibling KBs in one fleet have been publishing two different "canonical MIT" constants
+for many passes, and the entire difference is a four-word header.** `media` reports **1,032 B /
+`745e05f91f85`**; `healthcare` reports **1,020 B / `b854c0b41057`**. 🥇 **The healthcare normaliser is
+strictly better because it is TITLE-INVARIANT, and it is confirmed here in a SECOND industry at 8/8.**
+⇒ **Recommendation, with its evidence attached: the fleet converges on title-stripping, and every
+`1,032 B / 745e05f91f85` row already printed in this KB is the SAME licence as a `1,020 B /
+b854c0b41057` row, offset by exactly +12 B / +2 words.** 🔴 **Published as a correction to this KB's own
+instrument, not as a finding about the world.**
+
+**Positive control on the other licence family, from the published specification** (`Apache-2.0 ≈ 11,357 B`,
+`GPL-3.0 = 35,141 B`): the two largest artefacts read **35,147 B** and **35,148 B** — **+6 and +7 B over
+the published GPL-3.0 constant, which is the filled-in `<year> <name>` line.** The constant is confirmed,
+not contradicted.
+
+### 📜 Licence census of the plane — and the number that decides the engagement
+
+| licence state | artefacts | share | ★ mass | ★ share |
+|---|---|---|---|---|
+| 🔴 **No licence file** | **10** | **38.5 %** | 6,876 | 23.0 % |
+| **MIT** | 9 | 34.6 % | 473 | 🔴 **1.6 %** |
+| **GPL-3.0** | 7 | 26.9 % | 22,547 | **75.4 %** |
+| **Permissive total (MIT/Apache/BSD)** | **9** | **34.6 %** | **473** | 🔴 **1.6 %** |
+| **total** | **26** | 100 % | **29,896** | 100 % |
+
+🔴 **THE SINGLE MOST IMPORTANT NUMBER THIS PASS PRODUCED: MIT is the modal licence among *licensed*
+artefacts (9 against 7) and holds 1.6 % of the star mass.** Every artefact above 216★ is **GPL-3.0 or
+unlicensed**. 📌 **For a studio that builds on MIT/Apache, the usable supply on this plane is the bottom
+of the table: nine repositories whose combined traction is 473★, five of them at 0★. The top of the
+plane is readable and not incorporable — and this is the first plane in this KB where copyleft holds
+three quarters of the mass rather than a minority.**
+
+📌 **`109-P9` is scored FAIL on its letter and the reason is this KB's own doctrine.** It predicted
+"modal licence PERMISSIVE" and "no-licence share below 41.1 %". The second arm **holds** (38.5 % against
+pass 108's 41.1 %). The first arm **fails**, because **no-licence (10) is the largest single bucket** —
+and this KB established in `healthcare` `c44` that *absence of a licence file is a licence STATE, not a
+gap in the data*. **Scored by my own published taxonomy, the mode is NO LICENCE. A prediction cannot
+quietly exclude a state the KB spent passes establishing.**
+
+### 🔴 Metadata correction, and it runs the OPPOSITE way to every prior one in this KB
+
+Four passes of this KB have corrected the GitHub licence field for **under-**reporting: `NOASSERTION`
+where the bytes said MIT, MPL-2.0 or Apache-2.0. **This pass records the mirror case, which is worse:**
+
+> [`stefanmm/sponsorblock-odysee`](https://github.com/stefanmm/sponsorblock-odysee) — **the API reports
+> `license.spdx_id = MIT`. No licence file exists.** Searched **18 filename variants** (`LICENSE`,
+> `LICENCE`, `License`, `license`, `.md`, `.txt`, `COPYING`, `LICENSE-MIT`) across `main` (confirmed
+> default branch) and `master`. **Every one 404.**
+
+📌 **`R109-B`: metadata can over-report as well as under-report, and over-reporting is the dangerous
+direction.** An under-reported licence costs a studio an artefact it could have used. **An
+over-reported one puts an unlicensed dependency into a client deliverable under a field that says MIT.**
+⇒ **The licence-by-BYTES discipline (pass 104) was built to catch `NOASSERTION`; it catches this too,
+and this is the case that justifies it.**
+
+### Inherited errands, executed
+
+- **`sort=updated` as well as `sort=stars`** (`healthcare` `c45`, run a **ninth** time) — 🥇 **and this
+  is the pass where it pays most.** The star sort returns the crowd-sourced database and its ports; the
+  recency sort returns a **different technical generation**: local, model-based detection that needs no
+  crowd at all — `SponsorSkipperNet` (MIT, 204★, 191 MB), `SponsorSkipperX` (MIT, pure-audio AI),
+  `BSB-Subtitle-Sponsor-Detector` (MIT, WebGPU + mmBERT-base + ONNX), `sponsor-skip` (MIT, transcripts),
+  `yt-sponsoredby-segmentation` (sentence-T5 + BiLSTM). **Ten on-plane repositories were pushed on
+  2026-12-16, the day of this pass.** 📌 **The two sorts do not disagree about the subject here, as they
+  did on pass 108's plane — they disagree about the METHOD, and the recency sort holds the method a
+  studio would actually build.**
+- **star:fork ratios** (pass 103) recorded in the census table. 🔴 **Three on-plane artefacts at 0 forks
+  with non-zero stars** (`BitStandByYou/BiliSponsorBlock` 30★/0, `veselink1/sponsorml-ytcaptions` 11★/0,
+  `qbming/BilibiliSponsorBlock-Danmaku` 9★/0). **Pass 103's detector holds ratios BELOW 2.0 and catches
+  none of them — the inverse anomaly pass 108 declared is replicated here three times.**
+- **Negative controls** (pass 102 `G102-0`) — minted with `random.Random(109)`, **5 of 5 at 0**, published
+  in `compose/predictions_pass109.md`.
+- **Classify every probe under 5** (pass 107) — executed on seven rule-handle probes before sealing.
+- 🔴 **Pass 108's URL hygiene, re-verified: all 26 repositories pass 108 published EXIST (26/26).**
+  Checked because pass 108 published a repository whose `pushed_at` equalled its own sealing time to the
+  second — the shape a fabrication would have. **It is real.** ⇒ **New standing errand: each pass
+  existence-gates its predecessor's published URLs. It cost one command.**
+- ⚠️ **`gh api users/{login}` denied, ELEVENTH consecutive pass.** No artefact placed by owner profile.
+
+### A verifiable drift in this KB's own recorded numbers
+
+`repos/foundations.md:35` and `repos/trending.md:8705` record `yt-dlp/yt-dlp` at **209,447★
+(2026-11-21)**. Measured today: **216,004★** — **+6,557★ in 25 days**, ~262★/day. 📌 **Recorded because
+this KB has twice corrected its own under-recording of this repository (an earlier cycle had it at
+~96k): the star field of a top-200 repository drifts faster than a monthly refresh, and any pass quoting
+it should quote its measurement date.**

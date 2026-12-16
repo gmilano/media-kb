@@ -9,6 +9,88 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 109: **the AUDIENCE built the disclosure layer, and a declared-exhaustive pair had BOTH arms fail**
+
+**What this pass is.** A **new plane**, chosen by SCANNER rather than by plausibility: the
+**sponsored-content / native-advertising disclosure** duty — that paid promotion be identifiable as paid.
+Sealed in `compose/predictions_pass109.md` at **16:37Z**, with pre-envelope knowledge declared in the
+envelope rather than hidden, as pass 108 established.
+
+🥇 **Headline of the pass: the largest paid-promotion disclosure system on Earth was built by the
+AUDIENCE.** `ajayyy/SponsorBlock` holds **14,365★** against the Interactive Advertising Bureau's
+most-starred repository at **955★** — a **15.0×** gap — while the industry body's nearest adjacent asset
+is `AdBlockDetection` (229★), code to detect the audience defending itself. 🔴 **And `sponsorblock` reads
+**0** across 109 passes of this media KB: six duty-vocabulary handles missed a 14,365★ artefact, and one
+product handle found it.**
+
+### 📋 Scorecard of the sealed envelope, published entire: **4 holds · 9 FAILURES**
+
+| id | verdict | measurement |
+|---|---|---|
+| **109-P1** | ✅ **HOLD** | **26 strictly on-plane artefacts** against a sealed floor of 5, all 26 existence-gated and licence-read by bytes |
+| **109-P2** | ✅ **HOLD — the headline instrument claim** | Over **14** additional candidate planes whose rule-handle probe reads **< 5**, **8 were already censused** when re-probed by party/product handle = **57.1 %** against a sealed floor of 40 %. The two pre-envelope cases were excluded as declared |
+| **109-P3** | 🔴 **FAIL** | `"native advertising"` = **55** against sealed 26 (23–29). Signed error **+29 (+112 %)** |
+| **109-P4** | 🔴 **FAIL — catastrophically, and it is the pass's best failure** | Ceiling sealed at **≤ 120★**; actual **14,365★**. Signed error **+14,245★ (+11,871 %)**. 📌 I loosened the ceiling from pass 108's 30★ to 120★ *and declared the reasoning* — commercial plane, ad-tech-adjacent star counts. **The reasoning was right and the magnitude was off by two orders, because I modelled the OBLIGEE's sector and the artefact came from the AUDIENCE's** |
+| **109-P5** | 🔴 **FAIL** | Most-starred on-plane artefact is **not** a researcher's or watchdog's audit tool |
+| **109-P6** | 🔴 **FAIL** | Most-starred on-plane artefact is **not** compliance-side either |
+| **109-P7** | 🔴 **FAIL on the letter, mechanism CONFIRMED** | I predicted a **Portuguese/Spanish** handle would find on-plane artefacts English missed. Portuguese and Spanish found **ZERO** on-plane (results were ad agencies, ROI regressions, a Raspberry Pi retro-TV). 🥇 **Chinese `恰饭` found FIVE that every English handle missed.** The right mechanism, the wrong language |
+| **109-P8** | ✅ **HOLD — and `108-P2`'s law BREAKS as predicted** | Best real obligee org (`user:InteractiveAdvertisingBureau`, 75 repos) = **0 of 10 on-plane (0 %)** against the 30 % bar. 🔴 **`user:CONAR` and `user:asa-org-uk` DO NOT EXIST; `user:ftc` is not the FTC** (z3-docker, molecular biology) **and `user:iab` is not the IAB** (2 empty repos) |
+| **109-P9** | 🔴 **FAIL on the letter, by my own taxonomy** | No-licence share **38.5 %** — below the sealed 41.1 % bar ✅. But **no-licence (10) is the largest single bucket** against MIT (9) and GPL-3.0 (7), and this KB established that absence of a licence file **is a state**. Scored by my own doctrine, the mode is NO LICENCE |
+| **109-P10** | 🔴 **FAIL** | `advertorial` = **361** against sealed 47 (42–52). Signed error **+314 (+668 %)** |
+| **109-P11** | 🔴 **FAIL by one** | `"material connection"` = **4** against sealed ≤ 3. Signed error **+1**. 🔴 **Sealed as the deliberate fragile control and it broke exactly as designed — the fourth consecutive envelope in which the legal-term-of-art class defeats the estimator** |
+| **109-P12** | ✅ **HOLD** | **LATAM holds the most granular instrument on Earth** (CONAR 2026's three-way taxonomy) **and ZERO on-plane code**, measured on rule + party + native-language handles |
+| **109-P13** | ✅ **HOLD** | **0 of 26** implement the duty end-to-end; **0 of 26** emit an auditable disclosure decision record |
+
+### 🥇 The failure worth more than the four holds: **a declared mutually-exclusive-AND-exhaustive pair where BOTH arms failed**
+
+`109-P5` and `109-P6` were sealed as exhaustive: the most-starred on-plane artefact is either
+**adversarial** (a researcher or watchdog catching undisclosed promotion) or **compliance-side** (helping
+a publisher or brand apply the label). **SponsorBlock is neither.** It is **audience-side** — built by
+viewers, for viewers, to remove the promotion rather than to police or to label it.
+
+📌 **`R109-5`: a disclosure duty has FOUR parties, not three. Regulator, obligee, watchdog — and the
+AUDIENCE, who has the strongest incentive of the four and no legal standing at all.** My pair partitioned
+the *enforcement relation* and silently assumed the builder would be a party to it. 🔴 **The pair was
+exclusive but NOT exhaustive, and I declared it exhaustive at sealing. That is an error in the
+PREDICTION INSTRUMENT, not in the reading of the world — the fourth consecutive pass in this KB where
+the least-audited thing was the measuring device.**
+
+⚠️ **Honest note on the guarantee:** the fleet rule asks for a pair that *guarantees one declared
+failure by design*. It delivered two. **A pair can only guarantee a failure if its partition is truly
+exhaustive, and the partition is the part that cannot be checked at sealing time.**
+
+### 🔤 Where the census was actually found, by handle class
+
+| handle class | example | strictly on-plane returns |
+|---|---|---|
+| rule-naming | `"sponsored content detection"`, `"influencer disclosure"`, `"ad disclosure"`, `"paid partnership"`, `"native advertising"`, `advertorial` | **4** — and the largest was 11★ |
+| product-naming | `sponsorblock`, `"sponsor segment"` | 🥇 **21**, including all five artefacts above 200★ |
+| native-language | `恰饭` (Chinese: a creator's sponsored segment) | **5**, of which 3 appear under no English handle |
+| party-naming (obligee account) | `user:InteractiveAdvertisingBureau`, `user:ftc`, `user:iab`, `user:CONAR` | **0** — and three of the four accounts are not the body at all |
+
+📌 **`R109-2`, the pass's standing law: the handle ladder governs the KB'S OWN LOCAL GREP, not only the
+GitHub index.** Before searching anything, a scan of 68 candidate planes found `freedom of information`
+at **5 hits** (looks virgin; the plane is censused ~30× under `FOIA`, `alaveteli`, `froide`, `MuckRock`)
+and `film classification` at **0** (the plane is censused under `ClassInd` 29, `PEGI` 28, `IARC` 28,
+`BBFC` 26). **A pass that picks its next subject with the duty's vocabulary will re-census a finished
+plane and publish it as new.**
+
+🔴 **And the fix introduced a second defect, which is the part worth keeping.** Of ~45 party/product
+tokens used in the `109-P2` sweep, **five were orthographically contaminated and had to be discarded on
+evidence**: `AtoM` ⊂ **matomo** (a product homonym — the sharpest form), `PIRA` ⊂ **piracy**, `LUT` ⊂
+**solution/resolution**, `ACES` ⊂ **surfaces/workspaces**, `DISCUS` ⊂ **discussed**. **Counted naively
+they would have pushed `109-P2` from 8/14 to 11/14 (78.6 %) by calling three virgin planes censused.**
+📌 **A party handle must pass the same orthographic hygiene as a rule handle. Fixing the instrument is
+not the same as trusting the fix.**
+
+🔴 **Planes confirmed GENUINELY virgin by this sweep, with their query classes declared** (low on rule
+AND party AND product handles): **`clickbait`, `press embargo`, `alcohol advertising`, `newsprint`,
+`tobacco advertising`, `media literacy`.** **Planes revealed as ALREADY CENSUSED despite a sub-5 rule
+reading:** `deaccession` (via `Archivematica` 23), `analogue switchover` (`ATSC 3.0` 77, `DVB-T` 19),
+`children's advertising` (`COPPA` 9), `TDM opt-out` (`robots.txt` 60, `opt-out` 42), `collective
+bargaining` (`SAG-AFTRA` 44, `WGA` 21), `stock photography` (`IPTC` 197), `wire services` (`AFP` 31,
+`Reuters` 24), `colour grading` (`OpenColorIO` 34).
+
 ## 2026-12-16 — pass 108: **THE FIRST REPLICATION PASS IN 108 — a declared gap was false, and the handle that found it names the PARTY, not the RULE**
 
 **What this pass is.** 🔴 **It censuses no new subject.** It re-measures pass 107's published numbers

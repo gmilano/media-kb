@@ -16467,3 +16467,88 @@ Colombian artefacts. No APAC or LATAM state artefact was added by this pass, and
 these requires the obligee to operate a GitHub organisation — itself a regionally skewed
 precondition. For an India, Brazil or Japan engagement, steps 2 and 4 need local-language entity
 models that this census did not find.**
+
+
+## Pattern 240 — The disclosure determination record: the layer the world has not built
+
+**The gap this fills, measured this pass:** 26 strictly on-plane artefacts exist; **24 of them locate ad
+segments inside YouTube or Bilibili, and 0 of them record a disclosure DETERMINATION.** Meanwhile DFA
+Art. 11, CONAR 2026, ASCI and the SAMR livestream measures all turn on a determination, and three of the
+four make the **brand** liable for it. **This recipe is the missing layer, built only from artefacts
+verified present and licence-read by bytes in `agents/top.md` for pass 109.**
+
+⚠️ **Licence constraint, stated FIRST because it eliminates the obvious design:** the plane's two biggest
+assets are **GPL-3.0** (`SponsorBlock`, 14,365★) and **unlicensed** (`BilibiliSponsorBlock`, 6,702★).
+**Neither can be shipped inside a proprietary client deliverable.** The permissive supply is 9
+repositories holding **1.6 % of the plane's star mass**. 📌 **So the recipe below is built on the MIT
+layer and treats the GPL layer as a SPECIFICATION and an optional external data source, never a
+dependency.**
+
+```
+[1 Ingest]    client's published items + creator collaboration register
+                 │
+[2 Locate]    std-microblock/SponsorSkipperNet (MIT, 204★, audio-only, 191 MB)
+              └─ or wrinkle1146/BSB-Subtitle-Sponsor-Detector (MIT, WebGPU + mmBERT-base + ONNX)
+              └─ or KelianSchulz/sponsor-skip (MIT, transcript-only — cheapest)
+                 │  ⇒ WHERE in the item the commercial message is
+[3 Connect]   client's own contract/gift/barter register  ──►  material-connection decision
+                 │  ⚠️ NOT in any open artefact. This is the client's data and the studio's schema.
+[4 Judge]     El28231/ad-disclosure-check (MIT, 14 KB) as the SEED of a label-sufficiency scorer,
+              graded against the jurisdiction's own label list and timing bands
+                 │
+[5 Record]    append-only determination record  ⇐ THE DELIVERABLE
+                 │
+[6 Audit]     OvaisQureshi/Advertisement-Disclosure-Analysis (no licence — read as METHOD, not code)
+```
+
+**Step by step, with the licence of every component named:**
+
+1. **Ingest.** The client's own published items and its creator-collaboration register. No open artefact.
+2. **Locate the commercial message.** [`std-microblock/SponsorSkipperNet`](https://github.com/std-microblock/SponsorSkipperNet)
+   (**MIT**, `main/LICENSE` 1,087 B, 204★, pushed 2026-12-14) does local audio-only detection across
+   platforms — **no crowd database, no outbound call, which is what makes it usable on a client's
+   unreleased inventory.** For text/subtitle items, [`wrinkle1146/BSB-Subtitle-Sponsor-Detector`](https://github.com/wrinkle1146/BSB-Subtitle-Sponsor-Detector)
+   (**MIT**, 1,082 B) runs in-browser on WebGPU with a fine-tuned mmBERT-base exported to ONNX;
+   [`KelianSchulz/sponsor-skip`](https://github.com/KelianSchulz/sponsor-skip) (**MIT**, 1,070 B) is the
+   cheapest transcript-only option. ⚠️ **All three were surfaced by `sort=updated` and NONE by
+   `sort=stars` — the star sort returns the crowd designs instead.**
+3. **Decide the material connection.** 🔴 **This step has no open artefact anywhere and that is the
+   finding, not an omission in the recipe.** It is a join between the located message and the client's
+   register of contracts, gifts, trips, barter and unsolicited parcels. **Model it on the widest
+   definition in force, which is India's ASCI list**, because a system built to the narrowest definition
+   has to be rebuilt per jurisdiction.
+4. **Judge label sufficiency per jurisdiction.** [`El28231/ad-disclosure-check`](https://github.com/El28231/ad-disclosure-check)
+   (**MIT**, 1,078 B, 0★, **14 KB**) is the only artefact found anywhere that scores *disclosure clarity*
+   rather than locating an ad. ⚠️ **Treat it as a seed, not a system.** The jurisdiction table it needs:
+   **EU** — *advertisement* / *commercial collaboration*, label required even for gifts and invitations
+   (DFA Art. 11, **proposal**); **Brazil** — `#publi` / `#publicidade` **visible without tapping
+   "more"**, platform-native "parceria paga" as a *supplement* not a substitute, plus the separate
+   *mensagem ativada* wording; **India** — ASCI's accepted label set, with timing bands ≥ 3 s / ⅓ / whole
+   brand section; **China** — 广告 labelling extending to clips, highlights and recaps.
+5. 🥇 **Write the determination record. This is the deliverable and the reason the engagement exists.**
+   One append-only row per published item: `item_id`, `located_segments[]`, `detector + version`,
+   `material_connection: {verdict, basis, register_ref}`, `label_found`, `jurisdiction`,
+   `sufficiency_verdict`, `decided_at`, `decided_by (human|model)`, `reviewer`. 📌 **CONAR 2026 holds
+   advertiser, agency and influencer jointly liable and says missing contract clauses do not excuse the
+   advertiser; DFA Art. 11 makes the trader ensure compliance contractually or by other appropriate
+   means. In both, the evidence that a determination was MADE is the defence. Nothing in the 26-artefact
+   census produces it.**
+6. **Audit the result, post-hoc.** [`OvaisQureshi/Advertisement-Disclosure-Analysis`](https://github.com/OvaisQureshi/Advertisement-Disclosure-Analysis)
+   (🔴 **no licence file**) is the only cross-platform disclosure audit found. **Read it as a method and
+   reimplement; do not depend on it.**
+
+**Optional, and only with counsel:** `SponsorBlock`'s public segment data can corroborate step 2 on
+already-published items. ⚠️ **GPL-3.0 on the client code and unresolved provenance and fairness
+questions on audience-submitted data (see `intel/trends.md`, pass 109). Do not design the pipeline to
+require it.**
+
+⚠️ **Jurisdictional limits of this recipe, declared:** the label tables are drawn from the EU proposal,
+Brazil's CONAR guide, India's ASCI guidance and China's SAMR measures **as reported by law firms,
+regulators' portals and compliance press — not from gazette texts read in full.** The DFA is a
+**proposal**. **Australia (AANA) was not searched and is not covered.** Verify every label string and
+timing band against the primary instrument before it reaches a contract or a product rule.
+
+🔴 **Supply-shape warning for pricing: 24 of 26 artefacts on this plane target TWO platforms (YouTube,
+Bilibili). For a client whose exposure is Instagram, TikTok or X, steps 2 and 4 have NO open starting
+point at all** — the four X/Instagram artefacts found exist only to *scrape or hide* a platform-rendered
+label, because **the label is not served through any open interface.**

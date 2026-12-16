@@ -3706,6 +3706,53 @@ four years.**
 3. ⚠️ **Do not propose the UK or French stack to a Canadian client as a drop-in.** The French
    components are MIT and excellent and they encode *French* judicial entity types; the restriction
    logic in Canada is statutory and different.
+
+### Pass 109 (2026-12-16) — the sponsored-content disclosure layer in North America: the oldest rulebook, and no code behind it
+
+**The instrument.** The United States has the **longest-standing** disclosure regime on the plane and the
+**least recent movement**: the FTC's *Native Advertising: A Guide for Businesses* (**2015**) and the
+**Endorsement Guides, updated 2023**. Reported acceptable labels are *Ad*, *Advertisement*, *Paid
+Advertisement*, *Sponsored Advertising Content*; vaguer wording (*Promoted*, *Presented by*) is reported
+as falling short, and disclosure is expected **before** the consumer engages — a later reveal does not
+cure a deceptive format.
+
+🔴 **Declared gap, with its query class: no 2026 FTC action on this plane was confirmed.** One
+affiliate-marketing blog claims the FTC "quietly issued supplemental enforcement guidance in Q1 2026".
+**It could not be corroborated against any FTC source and is recorded as UNVERIFIED and probably wrong.**
+⚠️ **A secondary source claims New York enacted a synthetic-performer disclosure law, reported as the
+first state rule of its kind. Also unverified.**
+
+**The code.** 🔴 **Not one of the 26 strictly on-plane artefacts was placed in North America**, and the
+query class is declared: searched on **rule handles** (`"native advertising"`, `advertorial`,
+`"sponsored content detection"`, `"ad disclosure"`, `"influencer disclosure"`, `"paid partnership"`,
+`"material connection"`), on **party handles** (`user:ftc`, `user:iab`,
+`user:InteractiveAdvertisingBureau`), and on **product handles** (`sponsorblock`, `"sponsor segment"`).
+⚠️ **Artefacts whose authors may be North American exist, but `gh api users/{login}` is denied for an
+eleventh consecutive pass and no repository is placed by owner profile. This is "unplaced", not
+"absent".**
+
+🥇 **The North American finding is an ASYMMETRY, and it is the most quotable number of the pass.** The
+**Interactive Advertising Bureau** — the US-headquartered body whose members are the obligees — operates
+`user:InteractiveAdvertisingBureau` with **75 repositories**. Its top ten by stars:
+GDPR-Transparency-and-Consent-Framework (955★), openrtb (531★), Taxonomies (234★), VAST_Samples (232★),
+**AdBlockDetection (229★)**, adstxtcrawler (202★), openrtb2.x (194★), iabtcf-es (155★), AdCOM (142★),
+VAST (131★). 🔴 **ZERO of the ten concern paid-promotion disclosure. The industry body ships consent
+frameworks, bidding protocols, taxonomies — and code to detect ad-blockers.** Against this,
+`ajayyy/SponsorBlock` holds **14,365★**: **15.0× the IAB's most-starred repository.**
+
+**What this means for a North American engagement**
+
+1. 🥇 **This is a BUILD sale, not an integration sale.** The world's oldest disclosure rulebook has no
+   reference implementation behind it, domestic or otherwise. There is nothing to point at and nothing
+   to fork — which also means no incumbent.
+2. **Lead with the determination record, not with detection.** US exposure is enforcement-and-credibility
+   shaped; what a US client needs on the day a letter arrives is evidence that a determination was made
+   per post. See `compose/patterns.md` Pattern 240, step 5.
+3. ⚠️ **Do not quote the "Q1 2026 FTC guidance" to a client.** It is a single compliance blog and could
+   not be corroborated. Cite the 2015 Native Advertising guide and the 2023 Endorsement Guides, which are
+   real and sufficient.
+4. 🔴 **Canada was not searched on this plane. Declared, not inferred** — the eleventh pass in which
+   Canada goes unexamined or unplaced in this KB.
 4. 🔴 **A single North American pitch will be wrong in one of the two countries.** Price them apart.
 
 ### EMEA
@@ -7859,6 +7906,54 @@ unlicensed, while **five MIT sibling repositories inside the same two accounts w
 3. **The direction of travel favours the (d) audit.** If pseudonymisation is never final, residual
    identification is a recurring obligation — and the world holds one tool for it, at 0★, from LATAM.
 4. ⚠️ **Verify every instrument above against the Official Journal or consolidated statute before
+
+### Pass 109 (2026-12-16) — the sponsored-content disclosure layer in EMEA: a dated proposal that moves liability onto the brand
+
+🥇 **The dated instrument, and it is the most consequential on the plane: the EU DIGITAL FAIRNESS ACT,
+`COM(2026) 1100 final`, published 11 November 2026.** ⚠️ **It is a COMMISSION PROPOSAL, not adopted law,
+and must be described to a client as such.**
+
+- **Article 11 — influencer marketing.** Paid promotion must carry a label such as **"advertisement"** or
+  **"commercial collaboration"**, and the duty applies **even where the influencer received only gifts or
+  invitations**. It also bars promotion of products whose advertising is already prohibited.
+  🥇 **And the structural change: traders using influencer marketing services must ensure the influencer
+  complies — contractually, or where no contract exists, "through appropriate other means".**
+  📌 **That sentence moves the duty from the creator to the BRAND AND AGENCY, which is what makes this a
+  systems engagement rather than a creator-education one.**
+- **Article 10 — dark patterns.** A general prohibition on interfaces that deceive or manipulate, plus a
+  list of practices banned in all circumstances which the Commission may extend.
+- **EU AI Act Article 50** transparency obligations are reported to apply from **2 August 2026**, which
+  reaches AI-generated and AI-presented commercial content.
+- The **UK** regime (CAP Code and the ASA, with the CMA behind it) is long-standing and is this KB's
+  reference for a self-regulatory code with a statutory backstop.
+
+**The code.** 🔴 **No EMEA artefact was placed on this plane, and the query class is declared:** rule
+handles in English and the EU's own register (`"surreptitious advertising"` = **0** on GitHub,
+`Schleichwerbung` = **0**), party handles (`user:asa-org-uk` — 🔴 **the account DOES NOT EXIST**;
+`user:iab` is not the IAB), and product handles. ⚠️ **Two MIT artefacts in the census carry
+German-language or European author signals (`KelianSchulz/sponsor-skip`, `feuerdev/yt-sponsor-detect`,
+`erdnaxeli/castblock`). Per this KB's standing rule a NAME DOES NOT PLACE A REPOSITORY, and
+`gh api users/{login}` is denied for an eleventh pass. They are recorded as UNPLACED, not as EMEA.**
+
+📌 **The orthographic finding that matters for EMEA specifically: `"surreptitious advertising"` — the
+AVMSD's own term for this duty — returns ZERO repositories on GitHub.** The register in which Europe
+writes the rule is a register in which nobody names software. ⇒ **An EMEA census run on the regulator's
+vocabulary returns an empty set and would have declared the plane dead.**
+
+**What this means for an EMEA engagement**
+
+1. 🥇 **There is a DATED window and it is the pitch.** The DFA was published 11 Nov 2026 and is a
+   proposal; brands and agencies have the trilogue period to build the contractual-assurance and
+   per-post evidence machinery Article 11 will require. **Selling that machinery after adoption is
+   selling remediation; selling it now is selling readiness.**
+2. **Price the gift-and-invitation widening explicitly.** Art. 11 catching hospitality means the client's
+   *register* — not its detector — is the hard part, and that register does not exist at most media
+   companies. Pattern 240 step 3.
+3. ⚠️ **Never present the DFA as law.** Several law-firm notes in circulation still describe it as
+   "expected 11 November 2026", which now predates publication. **Cite `COM(2026) 1100 final` and verify
+   article numbering against the Commission PDF before contract.**
+4. 🔴 **EMEA contributes no code to this plane, and the AVMSD-register probe returning 0 is the reason a
+   studio should not expect a European reference implementation to appear.**
    contract.** These are law-firm notes and official portals, not gazette texts read in full.
 
 ### APAC
@@ -12019,6 +12114,66 @@ this plane is systematically the least reusable.**
 4. ⚠️ **Japan, Korea, Singapore and Australia remain unplaced on this plane for a second pass.** No
    judicial GitHub organisation, no on-plane artefact found, and no comparative measurement of
    contempt breadth was made. **Pass 107's claim that APAC holds the "broadest contempt power" was
+
+### Pass 109 (2026-12-16) — the sponsored-content disclosure layer in APAC: the region owns the CODE, and it was found in Chinese
+
+🥇 **APAC wins this plane on supply, decisively, and this KB would have missed it entirely in English.**
+**8 of the 26 strictly on-plane artefacts (30.8 %) target Bilibili**, a PRC-regulated platform, and
+**five of them appear under NO English handle**. They were found with **`恰饭`** (*qiàfàn*, literally
+"eat rice" — the Chinese creator-vernacular for a sponsored segment).
+
+| artefact | licence | ★ | what it is |
+|---|---|---|---|
+| [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock) | 🔴 **NO LICENCE FILE** | **6,702** | the Bilibili crowd-sourced segment platform — **the plane's 2nd-largest artefact worldwide** |
+| [makabaka11/BiliSponsorSkip](https://github.com/makabaka11/BiliSponsorSkip) | GPL-3.0 | 69 | Android LSPosed module |
+| [BitStandByYou/BiliSponsorBlock](https://github.com/BitStandByYou/BiliSponsorBlock) | **MIT** (1,096 B) | 30 | Xposed module |
+| [ch6vip/lsposed-bili-sponsorblock](https://github.com/ch6vip/lsposed-bili-sponsorblock) | GPL-3.0 | 25 | LSPosed module on the same database |
+| [qbming/BilibiliSponsorBlock-Danmaku](https://github.com/qbming/BilibiliSponsorBlock-Danmaku) | GPL-3.0 | 9 | danmaku-channel variant |
+| [TwTwilight/SponsorSkipperX](https://github.com/TwTwilight/SponsorSkipperX) | **MIT** (1,067 B) | 7 | **local pure-audio AI**, 141 MB |
+| [wrinkle1146/BSB-Subtitle-Sponsor-Detector](https://github.com/wrinkle1146/BSB-Subtitle-Sponsor-Detector) | **MIT** (1,082 B) | 0 | **in-browser WebGPU, fine-tuned mmBERT-base + ONNX** |
+| [zhnsanso/bilibili-evolved-sponsor-skip](https://github.com/zhnsanso/bilibili-evolved-sponsor-skip) | **MIT** (1,065 B) | 0 | declares itself a **clean-room MIT** reimplementation |
+
+📌 **Attribution route, declared because it is NEW in this KB and weaker than a legal-term route:** these
+are placed by the **TARGET PLATFORM'S JURISDICTION**, documented in each repository's own
+Chinese-language README and in the platform it is built against. **A Bilibili sponsor-skipper has no
+market outside the PRC platform ecosystem, so its MARKET is placed even where its AUTHOR is not.**
+🔴 **This is explicitly weaker than the `ILPI` legal-term route from `healthcare` `c44` (a statutory term
+names a jurisdiction) and stronger than README language (a language names nothing). It is published with
+that ranking attached, not as an equal.**
+
+**The instruments.**
+- **China** — the *Advertising Law* requires advertising to be identifiable; the **Internet Advertising
+  Measures (in force May 2023)** extend this online, requiring reviews and experience-sharing posts that
+  carry a purchase link to be labelled **广告**. The **Livestream E-commerce measures, in force
+  1 February 2026**, make streamers and companies publishing commercial content assume advertiser,
+  publisher or spokesperson obligations, and 🥇 **extend those duties to clips, highlights and recaps
+  posted after the stream.** AI / digital-human hosts are reported to require an AI label where the
+  content is commercial.
+- **India** — **ASCI influencer guidelines** apply regardless of audience size and to **any material
+  connection** including free product, discounts, trips, media barter and **unsolicited parcels**;
+  accepted labels and **timing bands** (≥ 3 s on a ≤ 15 s video; ⅓ of a 15 s–2 min video; the whole brand
+  section above 2 min); platform tools supplement rather than replace the creator's own disclosure;
+  virtual influencers must disclose they are not real; finance advice requires a SEBI registration
+  number. **CCPA penalties reported at ₹10 lakh, rising to ₹50 lakh for a repeat breach.** ⚠️ **A
+  separate ASCI synthetic-content labelling guideline dated 29 September 2026, effective three months
+  after publication, is reported but UNVERIFIED against ASCI's own text.**
+- 🔴 **Australia (AANA) WAS NOT SEARCHED. Declared as not-searched, not as absent** — a budget limit of
+  this pass. Japan, Korea and Singapore likewise unexamined on this plane.
+
+**What this means for an APAC engagement**
+
+1. 🥇 **This is the only region where an integration sale is possible**, because it is the only region
+   with on-plane code. **Start from the three MIT Bilibili detectors**, not from the 6,702★ platform —
+   which has no licence file at all.
+2. 🔴 **The region's largest asset is legally unusable.** `hanydd/BilibiliSponsorBlock` is 6,702★ with no
+   grant of any kind. **For a China engagement that is the first conversation, and it is a missing file,
+   not a technical problem.**
+3. **India is the widest definition in force and therefore the right one to model to.** A system built to
+   ASCI's material-connection list and timing bands downgrades cleanly to every other regime; one built
+   to the EU's or the FTC's does not upgrade to India's.
+4. ⚠️ **Run the census in the vernacular or do not run it.** `恰饭` found five artefacts that six English
+   duty handles missed. **For a Japan, Korea or Indonesia engagement, budget a native-language sweep
+   before concluding anything about supply.**
    withdrawn to a hypothesis by pass 107 itself and is NOT reinstated here.**
 
 ### LATAM
@@ -16287,6 +16442,71 @@ handles.**
    restriction state does not require the per-case human table that step 3 of `P108-1` needs in the
    UK or Canada — 📌 **making LATAM the one region where a pre-publication naming check could be
    substantially automated, which is the exact inverse of where the tooling actually is.**
+
+### Pass 109 (2026-12-16) — the sponsored-content disclosure layer in LATAM: the world's most granular rule, and not one line of code
+
+🥇 **`109-P12` HELD, and it inverts this KB's standing regional pattern. Brazil holds the most
+sophisticated disclosure instrument on Earth and LATAM holds ZERO on-plane code.**
+
+**The instrument — CONAR's *Guia de Publicidade por Influenciadores*, 2026 edition**, which replaced the
+2020 edition (⚠️ **sources disagree on the date: publication reported in May 2026, application reported
+from 1 June 2026 — the discrepancy is published, NOT averaged**):
+
+- **The trigger changed.** The test is now **reciprocal commitment** (*compromisso recíproco*) between
+  influencer and advertiser: a relationship of reciprocity suffices, **with or without a formal
+  contract**. 🥇 **And the 2026 edition DROPPED the requirement that the brand exercise editorial
+  control** — which had been the standard escape hatch.
+- 🥇 **Three categories where every other regime on Earth has two:** **publicidade**, **mensagem
+  ativada**, and **conteúdo orgânico**. *Mensagem ativada* is new and covers posts about products
+  received with **no advertiser involvement**: the guide requires disclosing **the relationship that
+  caused the post** ("I received this from brand X") **without necessarily requiring `#publi`.**
+  📌 **This is the only instrument found anywhere that grades the DEGREE of commercial relation rather
+  than switching on a binary. Every other regime asks "is it an ad?"; Brazil asks "what is the relation,
+  and say that."**
+- **Identification.** Platform-native tools ("parceria paga") are recommended **as a supplement, not a
+  substitute**; `#publi` / `#publicidade` must be **visible without tapping "more"** (*em primeiro
+  plano*); tagging the brand's profile alone is **not** sufficient.
+- **Affiliates** are expressly covered. **AI:** the CBAP and the guide apply **regardless of the
+  technology used**, and advertiser, agency and influencer are **jointly liable** for AI-generated or
+  AI-edited content.
+- **Children:** the guide cites the **ECA Digital (Lei 15.211/2025)** and **Decreto 12.880/2026**,
+  requiring clear and immediate identification and barring techniques that exploit childhood credulity.
+- **Nature:** advertising-market **self-regulation**, applied by CONAR's Ethics Council.
+- ⚠️ **One source cites a "Lei 15.325/2026" as a statutory reinforcement of the identification duty.
+  NOT VERIFIED and not relied on.**
+
+**The code.** 🔴 **Zero LATAM artefacts, and the query class is declared in full, because this is the
+gap that costs most if wrong:** rule handles in English; **party handles** — 🔴 **`user:CONAR` DOES NOT
+EXIST on GitHub**; and **native-language artefact handles** — `publicidade` (732 repos),
+`publicidad` (3,293), `"publicidade velada"` (**0**), `"publicidad encubierta"` (**0**),
+`publi influenciador` (**0**). **The Portuguese and Spanish results were classified and are OFF-PLANE
+without exception**: advertising-agency landing pages, marketing-ROI regressions, a database coursework
+project, and a Raspberry Pi retro-TV. **This is a measured absence on three handle classes, not an
+unexamined one.**
+
+🔴 **And `109-P7` FAILED here, which is worth more than the hold.** I sealed the prediction that a
+**Portuguese or Spanish** handle would surface on-plane artefacts that English missed — reasoning from
+Brazil's regulatory leadership. **It surfaced none. Chinese `恰饭` surfaced five.** 📌 **The
+native-language register that pays is the one where the PLATFORM is domestic, not the one where the
+REGULATION is most advanced. I predicted the right mechanism and named the wrong language, for exactly
+the reason the mechanism exists: code follows platforms, not statutes.**
+
+**What this means for a LATAM engagement**
+
+1. 🥇 **Brazil is the hardest regime to satisfy and the easiest to sell into, because the gap between
+   its rule and its tooling is the widest on Earth.** The *mensagem ativada* category alone requires a
+   system that can express a **graded** relation; no open artefact anywhere has a field for it.
+2. **The three-way taxonomy is a schema requirement, and it should drive the build everywhere.** A
+   determination record (Pattern 240 step 5) whose `material_connection.verdict` is a boolean **cannot
+   represent Brazil at all.** 📌 **Design the field as a GRADED enum from the start — Brazil forces the
+   more correct design, and it downgrades cleanly to binary regimes.**
+3. **Joint liability makes the advertiser the buyer.** CONAR holds advertiser, agency and influencer
+   jointly liable and says absent contract clauses do not excuse the advertiser. **The purchaser of this
+   system in Brazil is the brand or the agency, not the creator.**
+4. ⚠️ **Every CONAR, ECA Digital and decree reference here comes from law-firm notes and compliance
+   press, not from CONAR's published guide or the Diário Oficial read in full.** Dates conflict between
+   sources. **Verify before contract.**
+
 4. ⚠️ **Statute and resolution numbers here come from legal press and official portals, not from
    gazette texts read in full. Verify before contract.**
 
@@ -23540,3 +23760,65 @@ local vendor cannot.**
   issue, no pull request, no comment, no contact** — and this pass had two concrete reasons to contact
   someone (the UK Ministry of Justice and the author of the Chinese desensitizer both ship unlicensed
   work their users need licensed). **Nobody is watching live, so it is declared and not done.**
+
+
+## Pass 109 (2026-12-16) — cross-region: the four-party finding, and what it costs to measure a plane in one language
+
+🥇 **The structural finding of this pass, and it generalises beyond media: a disclosure duty has FOUR
+parties, not three.** This KB's instruments — and my own sealed `109-P5`/`109-P6` pair, declared
+*mutually exclusive AND exhaustive* — assumed the builder of disclosure tooling would be the
+**regulator**, the **obligee**, or a **watchdog**. **Both arms failed.** The largest artefact on the
+plane was built by the **AUDIENCE**: the party with the strongest incentive and **no legal standing at
+all**. 📌 **`R109-5`: when a duty's beneficiary is a mass public, the public may out-build every party
+with standing. Look for the tooling where the incentive is, not where the obligation is.**
+
+### The regional reparto, and no region holds two of the three axes
+
+| axis | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **instrument** | oldest (FTC 2015 / Endorsement Guides 2023), least recent movement | 🥇 **most consequential and DATED** — DFA `COM(2026) 1100 final`, 11 Nov 2026, ⚠️ **proposal** | widest in practice (China SAMR 1 Feb 2026 reaching clips/recaps; India ASCI's material-connection list) | 🥇 **most GRANULAR on Earth** — CONAR 2026's three-way taxonomy |
+| **code** | 🔴 **none placed** | 🔴 **none placed** | 🥇 **8 of 26 (30.8 %)**, Bilibili-targeted | 🔴 **none, measured on three handle classes** |
+| **liability on the brand** | enforcement-shaped | 🥇 **DFA Art. 11 contractual assurance duty** | India CCPA reaches the brand | 🥇 **CONAR joint liability, explicit** |
+
+🔴 **Only ONE region holds code, and the region that holds the best RULE holds none.** 📌 **Seventh
+consecutive confirmation of the fleet's regional law, in its sharpest form yet: a region is not thin, it
+is thin ON AN AXIS. Here instrument sophistication and code supply are not merely independent — they are
+INVERSELY distributed. Brazil leads the world in doctrine and supplies nothing; China supplies a third
+of the plane's artefacts under a rule written for purchase-link labelling, not for creator segments.**
+
+### 🔴 The cost of monolingual measurement, quantified
+
+| handle class | strictly on-plane artefacts returned |
+|---|---|
+| six English rule handles | **4** (largest 11★) |
+| two English product handles | **21** (all five artefacts above 200★) |
+| one Chinese vernacular handle (`恰饭`) | **5**, of which **3 under no English handle** |
+| four obligee-organisation handles | **0** — and 3 of the 4 accounts are not the body at all |
+
+📌 **A census of this plane run only on English duty vocabulary returns 4 artefacts and a 11★ ceiling.
+The true plane has 26 artefacts and a 14,365★ ceiling.** 🔴 **That is a 98.5 % under-return on star
+mass — the same order as pass 107's phrase-query defect, reproduced on a different plane by a different
+mechanism. Pass 107 under-returned because phrases are not artefact names. This pass would have
+under-returned because the duty's name and the artefact's name are in different LANGUAGES and different
+REGISTERS.**
+
+### Honest limits of this pass
+
+- ⚠️ **Every regulatory instrument above comes from law-firm notes, regulator portals and compliance
+  press. No gazette, Official Journal or guideline text was read in full.** The **DFA is a proposal**.
+  CONAR dates conflict between sources. The "Q1 2026 FTC guidance", the New York synthetic-performer
+  law, the 29 Sep 2026 ASCI synthetic-content guideline and "Lei 15.325/2026" are **UNVERIFIED and
+  flagged at every mention**.
+- 🔴 **Not searched, declared as such: Australia (AANA), Japan, Korea, Singapore, Canada.** Five markets
+  unexamined on this plane; that is a budget limit, **not** a finding of absence.
+- 🔴 **`gh api users/{login}` denied, ELEVENTH consecutive pass.** No artefact placed by owner profile;
+  the APAC cluster is placed by **target-platform jurisdiction**, a route declared NEW and declared
+  WEAKER than the legal-term route it is modelled on.
+- 🔴 **MONOCULTURE OF EVIDENCE, 4th industry running: only NA and EMEA rest on instruments published by
+  the regulator or standards body itself.** APAC and LATAM rest on secondary trackers.
+- 🔴 **Zero third-party code executed (32nd consecutive pass, it is POLICY). Zero outward actions: no
+  issue, no pull request, no comment, no contact** — and this pass had a concrete reason to contact
+  someone: **`hanydd/BilibiliSponsorBlock` is 6,702★ with no licence file**, and its users need it
+  licensed. **Nobody is watching live, so it is declared and not done.**
+- 🔴 **No individual creator is named and no self-regulator complaint ruling against a private person is
+  reproduced**, per the restraint declared in `compose/predictions_pass109.md`.

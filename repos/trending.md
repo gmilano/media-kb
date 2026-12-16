@@ -10,6 +10,54 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 109: **the `sort=updated` errand pays a NINTH time, and this time the two sorts disagree about the METHOD**
+
+**The inherited errand** (from `healthcare` `c45`) is to census by `sort=updated` as well as
+`sort=stars`. On pass 108's plane the two sorts disagreed about the **subject**. 🥇 **Here they disagree
+about the TECHNICAL GENERATION, and the recency sort holds the one a studio would build.**
+
+| sort | what it returned on this plane | representative head |
+|---|---|---|
+| `sort=stars` | the **crowd-sourced database** and its ports — the thing that won | `ajayyy/SponsorBlock` 14,365★ GPL-3.0, pushed 2026-12-09 |
+| `sort=updated` | **local, model-based detection that needs no crowd at all** | `std-microblock/SponsorSkipperNet` (MIT, 204★, 191 MB, audio-only), `wrinkle1146/BSB-Subtitle-Sponsor-Detector` (MIT, WebGPU + mmBERT-base + ONNX), `TwTwilight/SponsorSkipperX` (MIT, pure-audio AI), `KelianSchulz/sponsor-skip` (MIT, transcripts), `Werdert45/yt-sponsoredby-segmentation` (sentence-T5 + BiLSTM) |
+
+🔴 **Ten strictly on-plane repositories were pushed on 2026-12-16, the day of this pass.** The plane is
+not dormant; its *most-starred* layer is a decade-old crowd design and its *active* layer is
+model-based and almost entirely **MIT**.
+
+📌 **The commercially decisive consequence, because it inverts the licence picture:** the crowd-sourced
+top of the plane is **GPL-3.0 or unlicensed** (75.4 % and 23.0 % of the star mass). **The model-based
+layer the recency sort surfaced is MIT — and MIT holds 1.6 % of the star mass.** ⇒ **A studio cannot
+ship the thing that won, and can ship the thing that is being built. The star sort alone would have
+produced exactly the wrong recommendation, and that is the ninth and strongest payment this errand has
+made.**
+
+### 🔴 The licence states, by bytes, on the expanded filename × branch grid
+
+| licence state | artefacts | ★ mass | ★ share |
+|---|---|---|---|
+| **No licence file** | 10 | 6,876 | 23.0 % |
+| MIT | 9 | 473 | **1.6 %** |
+| GPL-3.0 | 7 | 22,547 | **75.4 %** |
+
+**Metadata correction running the OPPOSITE way to every prior one in this KB:**
+[`stefanmm/sponsorblock-odysee`](https://github.com/stefanmm/sponsorblock-odysee) — **API says `MIT`;
+no licence file exists** across 18 filename variants on its confirmed default branch `main` and on
+`master`. 📌 **Four prior passes corrected the licence field for UNDER-reporting (`NOASSERTION` over real
+MIT/MPL/Apache). Over-reporting is the dangerous direction: it puts an unlicensed dependency into a
+deliverable under a field that reads MIT.**
+
+**Fleet MIT byte-constant, re-run from the committed prose spec:** **7 of 8** at this KB's published
+**1,032 B / `745e05f91f85`**; 🥇 **8 of 8** at **1,020 B / 162 words / `b854c0b41057`** once the title
+line is stripped in both spellings — **which is the `healthcare` constant, now confirmed in a second
+industry.** The sole outlier, `erdnaxeli/castblock`, differs by exactly the header `The MIT License
+(MIT)` vs `MIT License`: **+2 words, +10 B, terms byte-identical after folding.** ⇒ **See
+`repos/foundations.md` for the recommendation that the fleet converge on the title-invariant
+normaliser.**
+
+⚠️ **`yt-dlp/yt-dlp` drift, recorded with its date:** this KB holds **209,447★ (2026-11-21)**; measured
+today **216,004★** — **+6,557★ in 25 days**. **Quote the date with the number.**
+
 ## 2026-12-16 — pass 108: **the `sort=updated` census pays a SEVENTH time, and this pass found the population it still misses — the obligee's own account**
 
 **The inherited errand** (from `healthcare` `c45`, run here an eighth time) is to census by

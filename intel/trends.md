@@ -13190,3 +13190,57 @@ opposite of what prior passes recorded. Treat the prose as canonical.**
 unusable. The most current implementation of this duty anywhere on Earth is a UK government service
 pushed today with no licence file. For a studio that is the single cheapest piece of advice in the
 engagement: it is not a code problem and not a policy problem, it is a missing file.**
+
+
+## Pass 109 (2026-12-16) — the disclosure trend: the duty is widening faster than any tooling for it
+
+**The direction of travel on the paid-promotion disclosure plane, across all four regions, is the same
+and it is not toward more labels. It is toward a WIDER DEFINITION OF WHAT COUNTS AS PAID.**
+
+| regime | the old trigger | the 2026 trigger | what widened |
+|---|---|---|---|
+| **EU** — Digital Fairness Act, COM(2026) 1100 final, **11 Nov 2026** (⚠️ **proposal, not adopted law**) | paid placement | Art. 11 requires a label such as *"advertisement"* or *"commercial collaboration"* **even where the influencer received only gifts or invitations**, and makes the **brand/agency contractually responsible** for the influencer's compliance | **consideration** — from money to hospitality; and **liability** — from creator to client |
+| **Brazil** — CONAR Guia 2026 (replaced the 2020 edition) | brand editorial control | the test is **reciprocal commitment**; the **editorial-control requirement was DROPPED**; a third category, **"mensagem ativada"**, covers posts about products received with no brand involvement and requires disclosing *the relationship* ("I received this from X") even where `#publi` is not required | **the relation itself**, graded rather than binary |
+| **China** — Internet Advertising Measures (2023) + **Livestream E-commerce measures, in force 1 Feb 2026** | the live broadcast | obligations extend to **clips, highlights and recaps posted later**; AI/digital-human hosts must be labelled where the content is commercial | **the artefact's afterlife** |
+| **India** — ASCI influencer guidelines + CCPA | cash-paid posts | **any material connection** including free product, discounts, trips, barter and **unsolicited parcels**; video timing bands (≥ 3 s on ≤ 15 s; ⅓ of a 15 s–2 min video; the whole brand section above 2 min); virtual influencers must disclose they are not real | **consideration** and **duration** |
+
+🥇 **The trend that matters commercially: every one of these widenings moves the duty from a LABEL
+question to a DETERMINATION question** — *was there a material connection, and did what we published
+discharge it?* 🔴 **And the census in `agents/top.md` found 26 artefacts on this plane of which ZERO
+record such a determination.** 📌 **The regulatory trend and the tooling supply are moving in different
+directions, and the gap between them is the engagement.**
+
+### The second trend: the obligee is being made liable for someone else's post
+
+DFA Art. 11 requires traders using influencer services to ensure compliance **contractually, or where no
+contract exists by other appropriate means**. CONAR 2026 holds advertiser, agency and influencer
+**jointly liable**, including for **AI-generated or AI-edited** content, and states that the absence of
+specific contract clauses **does not excuse** the advertiser. India's CCPA reaches the brand.
+
+📌 **This converts disclosure from a creator's etiquette problem into a BRAND'S AUDIT problem — which is
+a systems problem, which is a studio's problem.** A media company running hundreds of creator
+collaborations a quarter now needs per-post evidence that a determination was made. **Nothing open does
+this. The nearest artefact on Earth is 14 KB and has zero stars**
+([`El28231/ad-disclosure-check`](https://github.com/El28231/ad-disclosure-check), MIT).
+
+### The third trend, and it is the uncomfortable one: enforcement runs on the audience's data
+
+The plane's only large-scale, continuously-updated record of **where paid promotion actually occurs** is
+`SponsorBlock`'s crowd database (**14,365★**, GPL-3.0) and its Bilibili sibling (**6,702★**, no licence).
+Neither was built for compliance; both are better at locating sponsorship than any regulator's instrument.
+
+⚠️ **Declared without resolving it: using an audience-built, GPL-3.0 or unlicensed database as
+compliance evidence raises a licence question, a data-provenance question and a fairness question that
+this pass does not answer.** 🔴 **It is recorded because a client will propose it within ten minutes of
+seeing the star count, and the answer needs to be ready.**
+
+### ⚠️ Background from the mandated industry sweep — NOT plane-specific and NOT primary-sourced
+
+Akamai's *State of AI in Media 2026* frames the sector's problem as converting experimentation into
+business value; TV Tech and TVBEurope describe 2026 as the year of scaling and of agentic AI, with
+expected false starts; L.E.K. reports Netflix disclosing that ~300 titles touched generative-AI
+workflows in H1 2026; Reuters Institute and Nieman Lab flag AI-mediated discovery eroding search
+referrals and deepfakes eroding trust; DoubleVerify reports 97 % of marketers planning AI in media
+planning/buying for 2026; the DPP's *European Media Trends 2026* finds a quarter of European media
+companies shifting toward in-house build. **None of this was verified against primary sources and none
+of it bears specifically on the disclosure duty.**

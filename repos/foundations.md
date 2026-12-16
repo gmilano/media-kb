@@ -11277,3 +11277,70 @@ FETCHABLE media URL, and no open scheduler can ship hosting, operators improvise
 HOST. The plane's missing component is not software — it is a bucket.** 🔴 **Published as a CLASS with
 counts and description patterns only. Individual handles are deliberately NOT enumerated: they belong to
 identifiable small businesses, a church and named individuals, and this pass names no private party.**
+
+---
+
+## Pass 114 (2026-12-16) — foundations of the on-camera script-delivery plane
+
+These are the **non-ASR** prompters: the ones a studio would fork for the display, mirroring, remote
+control and script-handling layer. The voice-following artefacts are in `agents/top.md`.
+
+| Repo | Licence (BYTES) | ★ | Forks | Last push | Stack / why it is foundational |
+|---|---|---|---|---|---|
+| https://github.com/f/textream | MIT (1,073 B raw → 1,020 B norm.) | 4,554 | 341 | 2026-11-30 | macOS + iOS native. **The plane's ★ leader by a factor of 3.2 over #2** |
+| https://github.com/saif0200/notchprompt | MIT (1,061 B → 1,020 B) | 1,404 | 112 | 2026-03-25 | Hides the prompter in the MacBook notch — the eyeline trick, as software |
+| https://github.com/Cuperino/QPrompt-Teleprompter | GPL-3.0 (35,142 B, `COPYING`) | 631 | 65 | 2026-12-12 | **Qt/QML, genuinely cross-platform, with a hosted translation workflow** (`l10n.cuperino.com`). The most complete free prompter and the only one with a real localisation pipeline |
+| https://github.com/ImaginarySense/Imaginary-Teleprompter | GPL-3.0 (35,141 B) | 298 | 64 | 2026-10-23 | Web + Electron; **the only Organization-owned repo in the strict top 10** |
+| https://github.com/LumoRez07/Flow | GPL-3.0 (35,149 B) | 171 | 6 | 2026-08-26 | Tauri, Windows, always-on-top. Ships bundled English + downloadable Turkish, Arabic, German, French, Spanish, Portuguese, Finnish **UI** |
+| https://github.com/soxofaan/scrollocue | MIT (1,072 B → 1,020 B) | 134 | 28 | 2024-05-08 | jQuery plugin — **the only artefact designed to be EMBEDDED in someone else's page** rather than run as an app. Stalled, and still the right starting point for a web integration |
+| https://github.com/Nokse22/teleprompter | GPL-3.0 (35,149 B) | 80 | — | 2026-06-24 | GTK4/libadwaita, GNOME-native; packaged for Flathub-style distribution |
+| https://github.com/lumetrium/obsidian-teleprompter | GPL-3.0 (35,148 B) | 73 | — | 2026-07-06 | **Prompter as a plugin inside an existing script CMS.** The only artefact that treats "where the script lives" as a solved problem |
+| https://github.com/managedcode/PrompterOne | MIT (1,069 B → 1,020 B) | 45 | 9 | 2026-05-09 | **.NET 10 + Blazor** — the only artefact on a Microsoft stack, which matters for an enterprise newsroom already on .NET |
+| https://github.com/lelanddutcher/open-prompter | MIT (1,071 B → 1,020 B) | 34 | 6 | 2026-12-15 | Swift, actively pushed; *"the pro, open-source teleprompter for creators"* |
+
+**Ten real rows, every URL `repo:`-gated after writing.**
+
+### 🥇 What `sort=updated` sees that `sort=stars` cannot — fourteenth run of `healthcare` `c45`'s errand
+
+Censusing the same plane by **`sort=updated`** instead of `sort=stars` returns a completely different
+population. Of the **20 most recently pushed** teleprompter repositories (all pushed **2026-12-16**, the
+day of this pass):
+
+| measurement | value |
+|---|---|
+| repositories at **0 forks** | **20 / 20 = 100 %** |
+| repositories at **0 ★** | **18 / 20 = 90 %** |
+| repositories with **no licence file** (API `NONE`) | **11 / 20 = 55 %** |
+| repositories whose description names **voice following** | **9 / 20** |
+
+🔴 **And the tail is where every non-anglophone artefact lives.** The ★-ranked head is almost entirely
+English; the same-day tail is Italian (`macignato89-ai/teleprompter`, *"Teleprompter per cellulare"*;
+`itrv2245/synergy-tool-lectern-releases`, *"teleprompter per musicisti"*), Portuguese
+(`agrosyntese/teleprompter`, *"acompanha a voz, funciona sem internet"*; `viesdesign/gravador`), and
+**Uzbek** (`Soliyevich/teleprompter`, *"Suflyor — bepul teleprompter: matnni o'qib turib…"*). 📌 **A
+stars-only census of this plane would have reported it as an anglophone plane. It is not; it is a
+multilingual plane whose non-English half has not accumulated stars yet.** ⚠️ **Uzbek was not in this
+pass's declared native-script probe set and was found only by `sort=updated` — an unprobed language
+surfaced by a different sort order, which is the clearest single argument for running both.**
+
+### ⚠️ Pass 103's star:fork synthetic detector, run as the errand requires — and it reads COHORT, not fraud
+
+| repo | ★ | forks | ★:fork | created |
+|---|---|---|---|---|
+| `LumoRez07/Flow` | 171 | 6 | **28.5** | 2026-03-12 |
+| `jpomykala/NotchPrompter` | 728 | 46 | 15.8 | 2025-12-06 |
+| `f/textream` | 4,554 | 341 | 13.4 | 2026-02-08 |
+| `saif0200/notchprompt` | 1,404 | 112 | 12.5 | 2026-02-16 |
+| `Cuperino/QPrompt-Teleprompter` | 631 | 65 | 9.7 | 2020-10-24 |
+| `danielgross/teleprompter` | 336 | 38 | 8.8 | 2022-12-19 |
+| `olerast67/voice-teleprompter-android` | 177 | 33 | 5.4 | 2026-09-25 |
+| `soxofaan/scrollocue` | 134 | 28 | 4.8 | 2013-10-09 |
+| `ImaginarySense/Imaginary-Teleprompter` | 298 | 64 | 4.7 | 2015-10-12 |
+| `manifestinteractive/teleprompter` | 386 | 123 | **3.1** | 2013-08-26 |
+
+🔴 **The ratio sorts almost perfectly by creation date, not by plausibility.** Repos created **2013–2015
+average 4.2**; repos created **2025–2026 average 15.6** — a **3.7× difference** that tracks the era, not
+the artefact. 📌 **Pass 103's detector is measuring a decade-long collapse in forking behaviour relative
+to starring, and on a plane whose head was all created in 2026 it will flag the entire head. Published as
+an OBSERVATION with its plane named — no `R` number — and with the practical consequence stated: on this
+plane the detector has NO discriminating power and `Flow` is flagged, NOT excluded.**

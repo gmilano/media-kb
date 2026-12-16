@@ -5840,3 +5840,49 @@ The gap is being filled by operators with throwaway public repositories (see `re
 which puts **pre-publication brand creative on a public host with no licence**. 📌 **In a client
 engagement, object storage with signed, expiring URLs is not an optional nicety on this plane — it is the
 first thing to build, because the alternative that operators reach for by default is an embargo leak.**
+
+---
+
+## Pass 114 (2026-12-16) — customisable platforms on the script-delivery plane
+
+The Odoo/OpenMRS question for this plane is: **which artefact is a platform a studio can build a client
+deliverable on top of, rather than an app a client would merely use?** Four qualify, and they qualify for
+different reasons.
+
+| Platform | Repo | Licence (BYTES) | Why it is a PLATFORM and not just an app | Customisation surface |
+|---|---|---|---|---|
+| **QPrompt** | https://github.com/Cuperino/QPrompt-Teleprompter | GPL-3.0 (35,142 B) | The only free prompter with a **hosted translation workflow** and a maintained cross-platform build (Linux/Windows/macOS/Android) | Qt/QML — skinnable UI, scriptable scroll engine. 🔴 **GPL-3.0: a proprietary client fork cannot be shipped closed** |
+| **PrompterOne** | https://github.com/managedcode/PrompterOne | **MIT** (1,069 B → 1,020 B) | **.NET 10 + Blazor**, browser-first, and explicitly a *"rehearsal and live presentation studio"* — it already models sessions, not just text | C#/Blazor components; drops into an existing ASP.NET estate. **The permissive platform pick for an enterprise newsroom** |
+| **Imaginary Teleprompter** | https://github.com/ImaginarySense/Imaginary-Teleprompter | GPL-3.0 (35,141 B) | Web core + separate Electron shell (`Imaginary-Teleprompter-Electron`), i.e. **the architecture is already split** for embedding | HTML/JS prompter core reusable inside another web app; GPL-3.0 constrains redistribution |
+| **scrollocue** | https://github.com/soxofaan/scrollocue | **MIT** (1,072 B → 1,020 B) | A **jQuery plugin**: the only artefact built to be embedded in a page the studio already owns | ~260 B README, tiny surface, trivially portable. Stalled since 2024-05 — **fork it, do not depend on it** |
+
+### 📌 The platform gap this plane actually has, and it is not a prompter
+
+**Nothing here manages the SCRIPT.** Every artefact above opens a file or a text box. The script's real
+home in a newsroom is the rundown, and this KB has already censused that layer — **Superdesk**
+(`repos/foundations.md`, newsroom CMS) and the EPG/rundown artefacts of earlier passes. 🔴 **Not one
+prompter on this plane reads a rundown, a newsroom CMS or an NRCS feed.** The single artefact that
+treats script storage as solved does it by **living inside someone else's editor**:
+`lumetrium/obsidian-teleprompter` (GPL-3.0) is a prompter plugin for Obsidian.
+
+⇒ **The sellable integration is the one nobody has built: rundown → prompter.** An engagement that wires
+`PrompterOne` (MIT, .NET) to an existing newsroom CMS over its own API delivers the piece every studio
+and broadcaster re-improvises by copy-paste, and it can be shipped under a permissive licence. 📌 **This
+is the plane's clearest build opportunity precisely BECAUSE the display problem is already solved ten
+times over and the plumbing is solved zero times.**
+
+### ♿ Accessibility — measured, and the result is worse than "thin"
+
+Among the strict on-plane **top 10**, **ZERO** document right-to-left text layout or vertical CJK
+(縦書き) rendering **for the prompted script**. ⚠️ **Two artefacts would be miscounted as supporting it by
+any keyword-matching census, and the distinction is the whole point:**
+
+- `olerast67/voice-teleprompter-android` lists **Hebrew and Arabic** — as **offline ASR speech packs**,
+  i.e. languages it can *listen to*, not scripts it can *lay out*.
+- `LumoRez07/Flow` lists **Turkish and Arabic** — as **UI translations**, i.e. the chrome around the
+  script, not the script.
+
+📌 **Localising the chrome is not localising the content. A prompter that cannot render an RTL or
+vertical script is unusable for the broadcast it was localised for, and on this plane that is 10 out of
+10.** 🔴 **For a studio this is the plane's largest unserved requirement and it is a genuine
+differentiator: Arabic-language and Japanese broadcast prompting has no open implementation at all.**

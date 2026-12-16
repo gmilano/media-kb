@@ -3908,6 +3908,32 @@ native-script rungs (**12/14**, **8/8**, **9/11** zero respectively on the KB-vi
 censused by `sort=stars` **and** `sort=updated`). **The result is a measured one artefact, not an
 unsearched region.**
 
+
+### Pass 114 (2026-12-16) — the on-camera script-delivery layer in North America
+
+**Demand side is strong and the open supply is nearly absent, which is the whole opportunity.** Akamai's
+*State of AI in Media 2026* frames the regional question as no longer *whether* to adopt but how to turn
+experimentation into value, and Forrester describes North American media and entertainment firms as
+bullish on generative AI yet **stuck in early experimentation**. Grant Thornton's 2026 media and
+entertainment AI survey notes the sector operates under **lighter statutory regulation** than banking or
+insurance — so on this plane the binding constraints are **contractual, not regulatory**: the WGA,
+SAG-AFTRA and DGA agreements carry the AI protections, and Chambers' *Media & Entertainment 2026* records
+emerging protection against **unauthorised AI voice cloning**. ⚠️ **Estimates of North America's share of
+the AI-in-media market range from ~33.6 % to ~40.6 % across Grand View and Precedence at different scopes
+and years; the spread is published and NOT averaged.**
+
+**Code in region: effectively none that declares itself.** 🔴 **ZERO of the strict on-plane top 10 carry a
+jurisdiction-bearing declaration**, and the one Organization-owned repo
+(`ImaginarySense/Imaginary-Teleprompter`, GPL-3.0, 298★) states no country. `gh api users/{login}` remains
+denied to this session, so **no artefact is placed by owner profile** — the standing rule is paid here in
+full rather than bent.
+
+**Opportunity.** The union-contract layer makes **provenance of the spoken script** a live question:
+who wrote the words on the glass, and was any of it machine-generated? **No prompter on this plane records
+that.** A prompter that stamps each segment with its authorship and surfaces it in the as-run log is a
+small build with a direct contractual rationale — and it pairs with this KB's existing C2PA census
+(`c2pa` **582** occurrences) rather than needing new infrastructure.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8279,6 +8305,37 @@ incumbency is a selling point AGAINST the incumbent rather than a constraint.**
 🔴 **Gap, measured not assumed:** no EMEA-attributable artefact appears in the top ten by ★. The region
 was probed on the same four rungs as every other, plus Spanish and Portuguese handles that returned
 LATAM-only results. **One stated-market artefact is the measured finding.**
+
+
+### Pass 114 (2026-12-16) — the on-camera script-delivery layer in EMEA
+
+**The only region where the plane's best-engineered artefact sits, and the only one with a transparency
+rule that touches it.** `Cuperino/QPrompt-Teleprompter` (GPL-3.0, 35,142 B, 631★, pushed 2026-12-12) is the
+most complete free prompter found and **the only one with a real localisation pipeline**
+(`l10n.cuperino.com`); `LumoRez07/Flow` (GPL-3.0, 171★) ships Turkish, Arabic, German, French, Spanish,
+Portuguese and Finnish **UI** translations. The French-language probe `prompteur` returns **118**
+repositories — a real population, **all at ~1★**.
+
+**Regulation, and the sweep found it mid-change.** EU AI Act **Article 50 transparency** is the limb that
+reaches synthetic speech and machine-written copy. ⚠️ **The Act is being simplified: the European
+Parliament adopted its position on the AI Act Omnibus by 569 to 45 — a POSITION, not a final text, and it
+is reported as such here; contrast against the Official Journal before putting a date in a contract.**
+Alongside it the **AVMSD evaluation** is open, with DIGITALEUROPE arguing for technology-neutral horizontal
+rules. The **DPP's European Media Trends 2026** reports a quarter of European media companies shifting
+strategy toward **in-house build**, which it attributes to AI-assisted coding — 📌 **directly relevant to a
+studio: the buyer on this plane is increasingly building, so the sellable unit is capability transfer, not
+a finished app.** An **imec-SMIT (VUB)** study warns adoption alone does not bring control, value accruing
+to whoever controls infrastructure, data, models, interfaces and rights.
+
+**MENA, and the numbers come from one consultancy.** ⚠️ Deloitte puts media and telecoms AI adoption in
+MENA at **96 %**, with a spread from **75 % (UAE) to 35 % (Lebanon)**, and a Khaleej Times report of the
+same study puts Arab media AI spending at **USD 520 million in 2026** — **single-source figures, flagged.**
+
+🔴 **Gap, declared precisely.** The **German** probe this pass ran (`teleprompter Spickzettel`) was a **BAD
+PROBE** — *Spickzettel* means cheat sheet, and German uses *Teleprompter* unchanged. **German-language
+supply is therefore published as NOT SEARCHED, not as a gap.** Hebrew and Arabic appear in the census only
+as ASR speech packs and UI strings; **no EMEA artefact renders RTL script**, which is the region's own
+largest unmet need.
 
 ### APAC
 
@@ -12694,6 +12751,41 @@ newsrooms, archiving and verification; Kantar's *Media Reactions 2026* finds rou
 consumers** using AI to research brands; **APAC adspend growth is forecast at 5.2 % for 2026, the slowest
 since the pandemic**. 📌 **Slowing adspend plus the fastest adoption makes owned, scheduled channels the
 rational investment, and this plane is exactly that investment.**
+
+
+### Pass 114 (2026-12-16) — the on-camera script-delivery layer in APAC
+
+**APAC supplies the most artefacts and the least visibility — every one of them sits at 0★.** The
+native-script probes returned a real population that the English census could not see:
+
+| language | probe | total | artefacts found |
+|---|---|---|---|
+| Japanese | `テレプロンプター` | **6** | `tokawa-ms/openteleprompter` (**MIT**, browser-only), `HR0101/ScriptTracker` (**MIT**, macOS, hybrid ASR), `mr-vr-jp/ar-teleprompter` (**AR-glasses** prompter), `s00048ri/lyriflow` (lyrics prompter) |
+| Korean | `프롬프터` | **32** | `shryu00-del/malttara`, `bonhoeffertheology/Yspeech`, `thisishoon/django-script-slide` — **found ONLY by native script** |
+| Chinese | `提词器` | 1,658 | **top 8 are 0/8 on-plane** — the handle is buried in long keyword-dump repositories |
+| Uzbek | *(unprobed — surfaced by `sort=updated`)* | — | `Soliyevich/teleprompter` — *"Suflyor — bepul teleprompter"* |
+| Indonesian | `teleprompter bahasa` | 2 | `izzibull-wq/Pidato-Pro` (*pidato* = speech) |
+
+🔴 **`mr-vr-jp/ar-teleprompter` is the single most forward artefact on the whole plane** — a prompter for AR
+glasses, which removes the physical beam-splitter the entire category is built around — **and it has 0★ and
+no licence file.**
+
+**Regulation is diverging, fast.** Latham & Watkins' 2026 survey describes three approaches: binding
+risk-based frameworks with tiered obligations (**South Korea**, **Vietnam**), targeted regulation (**China**,
+including **content labelling**), and lighter-touch guidance elsewhere; it records a significant
+acceleration over the preceding twelve months. ⚠️ **South Korea is reported as having a comprehensive
+risk-based AI law and China as operating targeted synthetic-content labelling — both from secondary legal
+commentary, not from primary gazettes, and flagged accordingly.** The **ABU** reports public broadcasters
+in Australia and Singapore using AI for newsroom workflow, archiving and verification. Kantar's *Media
+Reactions 2026* ranks Google first for ad equity across APAC, then Netflix, YouTube, TikTok, Instagram.
+⚠️ A market projection of **USD 1.97 bn (2024) → 20.7 bn (2034), CAGR 26.15 %** is quoted from a single
+market-research vendor and should not be re-quoted without its source.
+
+**Opportunity, and it is the plane's clearest technical one.** **Vertical Japanese (縦書き) and the
+word-boundary problem.** Voice following advances on a **word cursor**, and Japanese, Chinese and Thai do
+not delimit words with spaces — so the plane's 2026 default **does not work** in the region supplying the
+most artefacts. 📌 **A character-level scroll cursor plus vertical layout is a contained, well-specified
+build that no repository on this plane has attempted.**
 
 ### LATAM
 
@@ -17219,6 +17311,47 @@ practitioner guide; **IFPIM**'s CTRL+J convenings carry South-South learning.
 📌 **The regional asset is INSTITUTIONAL — guidance, convening and a shared model — while the software is
 imported. For a studio that inverts the usual pitch: the gap here is not strategy, it is the permissive
 build, and `P113-1` on an MIT base is the thing LATAM does not currently have.**
+
+
+### Pass 114 (2026-12-16) — the on-camera script-delivery layer in LATAM
+
+**LATAM holds the highest-★ non-English artefact on the plane and an unusually dense Portuguese cluster.**
+
+| artefact | licence (bytes) | ★ | push | note |
+|---|---|---|---|---|
+| `jleiva831/mirada` | **MIT** (→1,020 B norm.) | **65** | 2026-12-11 | Linux, Python, voice-following — *"tu guion bajo la cámara, avanza mientras hablas"*. **Highest-★ Spanish-language artefact on the plane** |
+| `rodolfostanic/teleponto` | **GPL-3.0** | 1 | 2026-12-16 | Android pt-BR; declared **fork of Suflyor**, lineage and inherited licence both stated in the README |
+| `techwordbr/suflyor-ptbr` | **GPL-3.0** | 2 | 2026-11-02 | Kotlin; *"versão modificada independente… baseada no Suflyor de olerast67"*; installs beside the original |
+| `sparks-gamesstudio/teleprompter-br` | **MIT** (→1,020 B norm.) | 1 | 2026-11-02 | Windows, follows Portuguese **word by word**, 100 % offline; declares **no** ancestor |
+| `agrosyntese/teleprompter` | none | 0 | 2026-12-16 | *"acompanha a voz, funciona sem internet"* — found only by `sort=updated` |
+| `viesdesign/gravador` | none | 0 | 2026-12-16 | *"Gravador com teleprompter"* — recorder plus prompter |
+
+📌 **Attribution note, published as a judgement and not a measurement.** These are placed by a
+**self-declared locale tag** in the repository name or release tag (`-ptbr`, `-br`, `v0.7-ptbr.2`), a
+**third attribution tier** this pass had to introduce: stronger than the language of the prose, weaker than
+a term of law. 🔴 **No LATAM artefact carries a company, university or jurisdictional declaration.**
+
+**Regulation — active, and media-specific rules remain scarce.** **Brazil** has the most movement: **Law
+15,211/2025**, the Digital Child and Adolescent Statute, **in force since March 2026**, with **Decree
+12,880/2026** imposing transparency and risk-assessment duties on generative AI services reachable by
+minors. **Mexico's** president announced an expert committee to set AI limits in September 2026 while
+several bills sit unadvanced in Congress. **Uruguay** was the first Latin American state to sign the
+Council of Europe Framework Convention on AI (2025). Baker McKenzie records **deepfakes and synthetic media
+as a rising enforcement priority**. ⚠️ **Statute numbers and dates here come from law-firm trackers and
+journalism-sector reporting, NOT from primary gazettes — actionable, and flagged.**
+
+**And the newsroom layer is ahead of the statute, which is the regional specificity.** Per LatAm Journalism
+Review and the Reuters Institute, newsroom AI use concentrates on **transcription and editing** while formal
+policy lags; **Listín Diario** (Dominican Republic) issued journalist AI guidelines in January 2026 and
+**El Comercio** (Peru) published a ~10-page guide. **ADEPA** (Argentina) publishes an AI tools and workflow
+guide, **FLIP** (Colombia) monitors the regulatory debate, and **SiPreBA** with the Heinrich Böll Foundation
+published *"Notes Toward Regulating Artificial Intelligence in the Media"* in May 2026.
+
+**Opportunity.** 🔴 **Spanish and Portuguese voice-following already works here and is MIT-licensed
+(`mirada`, `teleprompter-br`) — this is the one region where the plane's 2026 default is both present and
+permissively licensed.** The missing piece is not the recogniser but the **product around it**: none of
+these is packaged, signed, or distributable to a broadcaster. **Packaging and operator training is the
+sellable work, and it starts from code that already exists in the right language.**
 
 ## Globant positioning
 
@@ -24762,3 +24895,62 @@ agent-skills and `publora`'s MIT API docs, both **vendor marketing surfaces for 
 and `alexkess/publer-mcp-server`, an MIT client of a closed API. 📌 **The plane's entire open layer is
 built by independents and one university lab, against APIs owned by companies that contribute nothing
 open to it.**
+
+---
+
+## Pass 114 (2026-12-16) — cross-regional reading of the script-delivery plane
+
+**The regional split on this plane is the inverse of every plane this KB has measured, and that is the
+finding.** On the fanwork, stenographic and publishing planes the pattern was *code in one region, rule in
+another, data in a third*. Here:
+
+| axis | where it sits |
+|---|---|
+| **★ mass** | North America / anglophone — but **by no declared affiliation whatsoever** |
+| **best engineering** | EMEA (`QPrompt`, GPL-3.0, the only localisation pipeline) |
+| **most artefacts** | APAC — **all at 0★**, including the only AR-glasses prompter |
+| **best permissive fit for the 2026 default** | **LATAM** (`mirada`, `teleprompter-br`, both MIT, both voice-following in Spanish/Portuguese) |
+| **the binding rule** | North America, and it is **contractual** (WGA/SAG-AFTRA/DGA), not statutory |
+
+🔴 **No region is thin on this plane; the HEAD is thin.** The ★-ranked top 10 is anglophone, permissively
+licensed in part, and carries **zero** jurisdiction-bearing declarations — while the artefacts that solve
+the region-specific problems (vertical Japanese, RTL Arabic, Portuguese word-level following, AR eyeline)
+all sit at 0–65★ and are invisible to a stars census. 📌 **Seventh confirmation of the fleet's regional
+law, in its sharpest form yet: a region is not thin, it is thin ON AN AXIS — and on this plane the axis
+that is thin everywhere is VISIBILITY, not supply.**
+
+### What this means for an engagement, stated plainly
+
+1. **The display problem is solved ten times over.** Nobody should be paid to build a scrolling text view.
+2. **The plumbing is solved zero times.** `P114-1` (rundown → prompter) is the build.
+3. **The typography is solved zero times outside Latin script.** `P114-3` is the differentiator, and it is
+   the one a global studio can do that a local vendor cannot, because it needs Japanese *and* Arabic *and*
+   broadcast workflow in the same team.
+4. **Licence triage before any fork.** Two of the top ten misreport their licence through the API, one of
+   them at 728★ and proprietary.
+
+### 🔴 Restraint executed as sealed — recorded, not silently dropped
+
+The sealed envelope committed this pass to census on-camera script-delivery software only and to **exclude
+any artefact whose stated purpose is covert assistance to one party in an interview, examination or
+assessment**. The clause fired on first use, and the excluded cluster is **more visible in native script
+than in English**:
+
+- `JWM0203/MeetingCopilot` (Apache-2.0, **450★**) — *"real-time stealth meeting/interview copilot"*.
+  **It would have ranked 4th on the plane; the exclusion is recorded rather than dropped.**
+- `xsander-karp0vich/podskazych` (MIT) — *"Суфлёр для собеседований: слушает созвон и подсказывает
+  ответы"* — a prompter for **job interviews** that listens to the call and supplies answers.
+- `madebyhidden/sufler` (AGPL-3.0) and `ProfiKate/Transcribex` — live call and negotiation assistants.
+- `taikikanzaki16/GhostPrompt` (AGPL-3.0) — a prompter explicitly built to be **invisible to screen
+  recording and screen sharing**. 🔴 **No detection-evasion detail from it is reproduced here, as sealed.**
+
+📌 **The census decision that matters: a prompter shows a speaker THEIR OWN words to an audience that knows
+they are being addressed. These tools show one party words the OTHER party is not told about. The
+technical overlap is near-total and the ethical distinction is complete — which is exactly why the line had
+to be drawn in the sealed envelope and not after seeing the ★ counts.**
+
+🔴 **No third-party code executed — 37th consecutive pass, it is POLICY. No action toward any outside
+party: 0 issues, 0 pull requests, 0 comments, 0 contacts.** The owners of the 11-of-20 unlicensed
+same-day repositories, and of the AR prompter shipping with no licence file, have someone worth notifying —
+**a real outward action that needs a person's approval, and nobody is watching live, so it is declared and
+NOT taken. Fifteenth consecutive pass in this fleet.**

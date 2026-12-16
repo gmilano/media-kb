@@ -17076,3 +17076,95 @@ and switching, which no vendor publishes and no analyst sells.** 🔴 **Hard con
 point of the recipe rather than a caveat on it: aggregate ONLY. Do not enumerate, contact, or build a
 list of the operators — they are small businesses and private individuals who have misunderstood what a
 public repository is. This pass took no action toward any of them and neither should any engagement.**
+
+---
+
+## Pass 114 (2026-12-16) — compose patterns for the script-delivery plane
+
+Every pattern below names the specific repositories, their **byte-verified** licences, and the wiring.
+🔴 **No third-party code was executed to produce any of them — 37th consecutive pass, it is policy.**
+
+### `P114-1` — Rundown → prompter: the integration nobody has built
+
+**Problem.** Ten good prompters exist; **none reads a newsroom rundown.** Scripts reach the prompter by
+copy-paste, which is where the live errors come from.
+
+**Recipe.**
+1. **Script source** — an existing newsroom CMS (this KB's `Superdesk` census) or any NRCS exposing
+   stories over HTTP. No new system.
+2. **Prompter core** — `managedcode/PrompterOne` (**MIT**, 1,069 B → 1,020 B norm., .NET 10 + Blazor).
+   Chosen over the GPL alternatives **because the deliverable can stay proprietary**.
+3. **Bridge** — a small service mapping `rundown item → prompter segment`, keyed on story slug, carrying
+   running order and estimated read time. Re-order in the CMS ⇒ re-order on the glass.
+4. **Pacing** — attach a voice-follow engine per `P114-2` so the running order advances itself.
+
+**Why it composes.** PrompterOne already models a *session* rather than a text blob, which is the only
+reason this is a bridge and not a rewrite. ⚠️ **Licence check done: MIT on the prompter, and the CMS side
+is the client's own system — no copyleft is crossed.**
+
+### `P114-2` — Offline voice-following, with the copyleft boundary drawn on purpose
+
+**Problem.** Voice following is the plane's 2026 default, and **the best implementation is GPL-3.0**.
+
+**Recipe.**
+1. **Reference behaviour** — `olerast67/voice-teleprompter-android` (**GPL-3.0**, 35,149 B): read it for
+   the *interaction design* — offline speech packs per language, re-sync on mis-read, word-level cursor.
+2. **Permissive base to actually ship** — `jlecomte/voice-activated-teleprompter` (**MIT**) or
+   `jleiva831/mirada` (**MIT**, Python/Linux, 65★) or `jacostag/kprompter` (**MIT**, Rust/Wayland).
+3. **ASR** — on-device, supplied by the host OS or a bundled model; **this is the part that stopped
+   costing money in 2026** and the reason the pattern exists.
+4. **Boundary rule.** 🔴 **Do NOT vendor Suflyor's code into a proprietary deliverable.** Its GPL-3.0
+   travels with any fork — `teleponto` and `suflyor-ptbr` both inherited it and both say so in their
+   READMEs (`114-O3`). **Study it, reimplement the behaviour, ship the MIT base.**
+
+### `P114-3` — The RTL / vertical-CJK prompter, which does not exist
+
+**Problem.** **0 of the strict top 10 render RTL or vertical CJK script.** Arabic-language and Japanese
+broadcast prompting has **no** open implementation. Two artefacts list Arabic/Hebrew only as **ASR speech
+packs** or **UI translations** — chrome, not content.
+
+**Recipe.**
+1. **Base** — `soxofaan/scrollocue` (**MIT**, 1,072 B → 1,020 B) *forked, not depended on*: it is a jQuery
+   plugin, stalled since 2024-05, and it is the only artefact designed to be embedded rather than run.
+2. **Text layer** — CSS `writing-mode: vertical-rl` for Japanese, `direction: rtl` with proper bidi
+   isolation for Arabic/Hebrew, and a **character-level** scroll cursor: a word-level cursor is wrong for
+   scripts that do not delimit words with spaces.
+3. **Validation** — against this KB's existing type and text-rendering census (`intel/market.md`,
+   pass 38 type layer), which already holds the shaping-engine findings this needs.
+4. **Why a studio wins here** — the display problem is solved ten times over in Latin script and **zero
+   times** outside it, so the differentiator is not the prompter, it is the typography.
+
+### `P114-4` — Licence triage before anything is forked, because two of the top ten lie by metadata
+
+A 15-minute gate that this pass's own census justifies:
+
+| step | command shape | what it catches |
+|---|---|---|
+| 1. existence | `gh api -X GET search/repositories -f q="repo:OWNER/NAME"` → `total_count` | dead handles; **3 of 3** reconstructed-from-memory handles were false this pass |
+| 2. licence BYTES | `curl -fsS raw.githubusercontent.com/OWNER/NAME/{main,master}/{LICENSE,LICENSE.md,LICENSE.txt,COPYING,LICENCE}` | `jpomykala/NotchPrompter` — API `NOASSERTION`, bytes a **proprietary** grant, **728★** |
+| 3. read the first 3 lines | `head -3 LICENSE` | `jlecomte/…` — stock MIT body with **"All Rights Reserved"** on the copyright line, which the byte-constant cannot see |
+| 4. dual-licence check | grep the file for a second licence name | `manifestinteractive/teleprompter` — **MIT *and* GPL**, licensee chooses |
+| 5. lineage | grep README for `fork`/`based on`/`baseado` | copyleft inherited by declaration (`114-O3`) |
+
+🔴 **Steps 2 and 3 are not interchangeable.** Step 2 proves the body is stock; only step 3 sees a rider
+bolted to the header. **This pass found one of each, on the same plane, in the same hour.**
+
+### `P114-5` — Probe hygiene: the operator-level negative control
+
+🔴 **This pass's six regional probes were NON-PROBES and it nearly published their output as regional
+gaps.** Queries of the form `teleprompter <lang> OR <lang> OR <lang>` each returned **TOTAL = 4,914 and a
+byte-identical top row set** — the bare term's own result.
+
+**The control that catches it, and it is one line:**
+
+```
+A  <nonsense>        -> expect 0      # term-level control (pass 102's G102-0)
+A OR <nonsense>      -> expect ~A     # OPERATOR-level control: if this equals A, your OR is inert
+```
+
+Measured here: `teleprompter zzzznonsensetoken` = **0**; `teleprompter OR zzzznonsensetoken` = **4,914** =
+bare `teleprompter`. ⇒ 📌 **`G102-0` has been applied to TERMS for twelve passes and never once to
+OPERATORS. A nonsense term proves the matcher discriminates; it says nothing about whether your boolean
+did anything. Run both, every pass.** **Correct form: one term per query** —
+`teleprompter portugues` = 8, `teleprompter guion` = 14, `prompteur` = 118, `teleprompter hindi` = 3,
+`teleprompter bahasa` = 2.

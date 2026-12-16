@@ -10226,3 +10226,76 @@ pushed in the last 90 days, **MCP server or agent-skill surfaces appear in at le
 📌 **The scheduler is being rebuilt as a TOOL FOR A WRITER THAT IS NOT HUMAN. The queue, not the
 composer, is becoming the product — which is good news for a studio, because the queue is the part a
 studio can actually build.**
+
+---
+
+## Pass 114 (2026-12-16) — the on-camera script-delivery (teleprompter) plane: where the agent IS the scroll bar
+
+**Plane:** software that shows a performer their own script while they are being recorded — scrolling
+prompter apps, mirroring and speed control, and the layer this pass actually came to measure: prompters
+that **advance on the speaker's own voice**. Plane selected from **pass 112's published list of
+scanner-virgin planes**, not chosen by plausibility.
+
+🔴 **The agentic layer on this plane is not a chatbot bolted on — it is the scroll itself.** A prompter's
+one hard problem is *when to advance*, and 2026 answered it with on-device ASR: the script scrolls
+because the reader has reached the word, not because a timer said so. **Every artefact in the table
+below is a voice-following prompter**, and that is why they are in `agents/top.md` rather than
+`repos/foundations.md` — the non-ASR prompters are in foundations.
+
+| Agent | Repo | Licence (BYTES) | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| **Suflyor** | https://github.com/olerast67/voice-teleprompter-android | GPL-3.0 (35,149 B) | 177 | 2026-12-15 | Android voice-following prompter; **downloadable offline speech packs** for English, German, French, Italian, Dutch, Swedish, Hebrew, Korean, Chinese, Arabic. The plane's reference implementation and, as below, its licence ancestor |
+| **mirada** | https://github.com/jleiva831/mirada | MIT (1,020 B norm.) | 65 | 2026-12-11 | Linux prompter, Python — *"tu guion bajo la cámara, avanza mientras hablas"*. Highest-★ Spanish-language artefact on the plane |
+| **VoicePrompter** | https://github.com/kosuvorov/VoicePrompter | GPL-3.0 (35,189 B) | 108 | 2026-12-12 | Browser voice prompter, HTML; 39 forks — the highest fork count of any mid-tier artefact here |
+| **voice-activated-teleprompter** | https://github.com/jlecomte/voice-activated-teleprompter | MIT (1,020 B norm.) | 86 | 2026-09-11 | Web, voice-activated; README claims it is the one that *"actually works"* |
+| **ScriptTracker** | https://github.com/HR0101/ScriptTracker | MIT (1,020 B norm.) | 0 | 2026-12-14 | Native macOS prompter with **real-time hybrid ASR** (Apple Speech + cloud). Found only by the Japanese-script probe |
+| **kprompter** | https://github.com/jacostag/kprompter | MIT (1,020 B norm.) | 0 | 2026-12-16 | Rust, **native Wayland**, built for KDE Plasma 6 — the only Wayland-native artefact found |
+| **Teleponto** | https://github.com/rodolfostanic/teleponto | GPL-3.0 | 1 | 2026-12-16 | Android pt-BR, declared *fork* of Suflyor; README states the lineage and the licence it inherited |
+| **Suflyor PT-BR** | https://github.com/techwordbr/suflyor-ptbr | GPL-3.0 | 2 | 2026-11-02 | Kotlin; *"versão modificada independente… baseada no Suflyor de olerast67"*, installs alongside the original |
+| **teleprompter-br** | https://github.com/sparks-gamesstudio/teleprompter-br | MIT (1,020 B norm.) | 1 | 2026-11-02 | Windows, follows Portuguese speech **word by word**, 100 % offline; declares **no** ancestor |
+| **openteleprompter** | https://github.com/tokawa-ms/openteleprompter | MIT (1,020 B norm.) | 0 | 2026-11-22 | *ブラウザーだけで動く スタンドアロン Web テレプロンプター* — standalone, browser-only, no install |
+
+**Ten real rows. No header row, no example row, no placeholder.** Every URL re-verified through the
+`repo:` existence gate after writing.
+
+### 📌 `114-O3` — OBSERVATION, plane named, and deliberately NOT given an `R` number
+
+**On this plane licence modality follows DERIVATION LINEAGE, and the repositories say so themselves.**
+The three GPL-3.0 Android artefacts are a documented family: `rodolfostanic/teleponto` states it is a
+*fork* of `olerast67/voice-teleprompter-android` **and names the GPL-3.0 it inherited**;
+`techwordbr/suflyor-ptbr` states it is a modified version *baseada no Suflyor de olerast67*. The
+MIT artefacts — `teleprompter-br`, `mirada`, `kprompter`, `ScriptTracker`, `openteleprompter` — **declare
+no ancestor at all** and are independent re-implementations of the same idea.
+
+🔴 **This is a THIRD candidate mechanism, and it beats both incumbents on this plane.** `R112-2` (⚠️ `n=1`,
+and **refuted** by pass 113) said the **integration boundary** sets licence modality — here the boundary
+is *null*, so it predicts nothing. Pass 113's replacement mechanism said **business model** sets it —
+but not one artefact here has a paid cloud to defend, so that predicts nothing either. What actually
+happened is simpler: **copyleft travelled with the code and permissive did not, because copyleft is the
+only one of the two that compels the next author.** 📌 **Per pass 113's standing errand this is published
+as an OBSERVATION at `n=1` with its plane named, NOT as `R114-x`. One plane is a description, not a law.**
+
+⚠️ **Scope limit stated with it:** this is a reading of **10 artefacts on one plane**, and the lineage
+evidence is the authors' own README prose, which is a claim about provenance and not a diff.
+
+### Licence facts a studio has to act on, read from BYTES and not from metadata
+
+- **`jpomykala/NotchPrompter` (728★) is NOT open source.** GitHub's API reports `NOASSERTION`; the 796-byte
+  `LICENSE` is a **custom proprietary grant** opening *"PERMITTED USES: - You may download, view, and run
+  the…"*. 🔴 **At 728★ it is the third-most-starred artefact on the plane and it cannot be forked into a
+  deliverable.** A census that trusts the API's `NOASSERTION` as "unknown, probably fine" ships this into
+  a client estimate.
+- **`manifestinteractive/teleprompter` (386★) is DUAL MIT **and** GPL**, stated in its 1,830-byte LICENSE
+  (*"available under both the MIT and GPL license"*), reported by the API as `NOASSERTION`. **The
+  licensee chooses**, so for a proprietary deliverable it is usable as MIT.
+- **MIT byte-constant, sixth industry, denominator declared and not inflated: 9 MIT licence files were
+  recovered on this plane and 9/9 normalise to 1,020 B** (raw range 1,061–1,104 B, spread 43 B).
+  ⚠️ **Digest `fe2a9817987f`, matching pass 113's own run and NOT the fleet's `b854c0b41057` — exactly as
+  pass 113 warned when it recorded that the digest is implementation-specific and the LENGTH is the
+  constant.** The caution now has `n=2`.
+- 🔴 **AND THE CONSTANT HAS A BLIND SPOT THIS PASS FOUND BY ACCIDENT.**
+  `jlecomte/voice-activated-teleprompter` is the 1,104-byte outlier because its copyright line reads
+  *"Copyright (c) 2024 - Present, Julien Lecomte - **All Rights Reserved**"*. The normaliser strips the
+  whole copyright line, so the rider vanishes and the file scores a clean 1,020 B. 📌 **A rider placed ON
+  the copyright line is invisible to the fleet's MIT constant. The instrument proves the BODY is stock
+  MIT; it cannot see a reservation bolted to the header. Read the first three lines by eye.**

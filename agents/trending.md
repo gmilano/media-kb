@@ -9,6 +9,75 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 114: **the pass that audited the law register and found its own probes broken five times**
+
+**What this pass is.** The plane is the **on-camera script-delivery (teleprompter) plane**, and it was
+**not chosen** — it was taken off **pass 112's published shelf of scanner-virgin planes**, where it had sat
+recorded as *"measured, available and unworked"* since pass 112 read it **6/6 zero** on the product rung.
+📌 **First pass in this KB to spend a predecessor's recorded negative reading. A virginity reading nobody
+ever spends is inventory, not measurement.** The plane's only trace in 102,901 lines was **pass 112's own
+note saying it was absent** — the probe found the probe.
+
+**The agentic finding, and it is the whole plane.** A prompter's one hard problem is *when to advance*, and
+2026 answered it with **on-device ASR**. **Nine of the twenty most recently pushed** teleprompter repos
+describe **voice following**, now **offline**: `olerast67/voice-teleprompter-android` (GPL-3.0, 177★) ships
+per-language speech packs; `sparks-gamesstudio/teleprompter-br` (MIT) follows Portuguese **word by word**
+fully offline; `jacostag/kprompter` (MIT) does it natively on Wayland in Rust. 🔴 **The generalisable claim:
+the plane did not get a product, it got a new DEFAULT — speech recognition stopped being a metered cloud
+service and became a bundled asset, and an entire "operator required" category became self-driving.**
+
+**Scorecard: 9 hold · 1 FAIL · 1 exclusive pair resolved, with its design flaw declared.**
+
+| # | Prediction | Verdict |
+|---|---|---|
+| `114-P1` | ≥1 licence metadata/bytes disagreement, modal mode `NOASSERTION` | ✅ holds — **2 found**, both `NOASSERTION`-vs-real |
+| `114-P2` | **fewer than 10 of 67 laws ever re-measured** | ❌ **FAILS — 18 / 67 = 26.9 %** |
+| `114-P3` | the ★-concentration leader is no engine and has no plugin API | ✅ holds — `textream`, 8,878 B README, **0** plugin tokens; concentration **51.6 %** |
+| `114-P4` | ≥1 on-plane artefact findable ONLY by native script | ✅ holds — **3**, all Korean |
+| `114-P5` | **zero** top-10 artefacts need operator-supplied API credentials | ✅ holds — `R113-6`'s antecedent is **absent**, so the law is untestable here and stays at `n=1` |
+| `114-P6` | ≥2 stalled artefacts, **none** with a platform-API cause | ✅ holds — **5** stalled, no platform exists to blame |
+| `114-P7` | zero on-plane artefacts ship a primary dataset | ✅ holds |
+| `114-P8` | ≥50 % of `prompter in:name` top 30 are LLM prompt tooling | ✅ holds — **22 / 30 = 73.3 %** |
+| `114-P9` | ≥50 % of on-plane repos carry no jurisdiction-bearing declaration | ✅ holds — **10 / 10 of the strict top ten carry none** |
+| `114-P10` | ≤1 of the top 10 documents RTL or vertical CJK | ✅ holds — **0 / 10** |
+| `114-P11` / `114-P12` | exclusive pair: count-modal licence class permissive / copyleft | ✅ / ❌ — permissive **5–4**, ⚠️ **and the pair was NOT exhaustive** |
+
+🔴 **`114-P2` FAILED AND THE FAILURE IS THE POINT.** Pass 113 charged that this KB's law register *"is
+growing faster than its evidence"*. Measured: **67 laws**, **41 of them (61.2 %) coined in passes 110–113**,
+coinage accelerating **2.6 → 10.25 per pass (3.9×)**. But re-measurement is **18/67 = 26.9 %**, nearly twice
+what this pass predicted. 📌 **The charge that survives is not the growth rate but the BACKLOG: 48 of 67
+laws have no recorded verdict anywhere, and only 9 of 67 carry the `n` label pass 112 made a standing
+errand three passes ago — that errand is 13.4 % executed.** ⇒ **This pass coins ZERO `R` numbers** and
+publishes its findings as `114-O1`/`114-O2`/`114-O3`, observations with their plane named.
+
+⚠️ **The exclusive pair's design flaw, declared rather than hidden.** `114-P11`/`114-P12` were sealed as
+*mutually exclusive and exhaustive*. They are not: the strict top ten is **MIT 4 · GPL-3.0 4 · proprietary
+1 · dual MIT-or-GPL 1**, i.e. **4–4 — a TIE neither arm covered.** It resolves to permissive 5–4 only under
+the rule *a dual MIT-or-GPL grant lets the licensee choose, so it counts permissive* — **a rule this pass
+had to state AFTER measuring.** 📌 **A verdict decided by an undeclared rule is the failure mode this KB
+hunts in its own instruments; it is recorded here against this pass.**
+
+🔴 **FIVE BROKEN PROBES, ALL THIS PASS'S OWN, ALL CAUGHT BEFORE PUBLICATION — except one caught after.**
+(1) **Six regional queries were NON-PROBES**: `teleprompter <lang> OR <lang> OR <lang>` each returned
+**TOTAL = 4,914**, the bare term's own result, with byte-identical top rows. Control:
+`teleprompter zzzznonsense` = **0** but `teleprompter OR zzzznonsense` = **4,914** ⇒ **the `OR` was inert.**
+📌 **`G102-0` has been applied to TERMS for twelve passes and never to OPERATORS.** (2) **`cenc` = 6,730, of
+which 6,214 are the word `licence`** — a DRM probe returning this KB's favourite noun at 92.3 %. (3) **The
+KB contaminates its own scanner**: probing `airtime` returned `negctl-airtime-does-not-exist-xyzzy` **= 3**,
+an earlier pass's negative control, now read back as signal. (4) **This pass's own envelope contaminated
+`114-P2` on first run** by matching its own definition of the predicate. (5) **The fleet MIT byte-constant
+is blind to riders on the copyright line** — `jlecomte/voice-activated-teleprompter` carries *"All Rights
+Reserved"* there and still normalises to a clean 1,020 B. **The constant proves the BODY is stock MIT; only
+reading the first three lines sees the reservation.**
+
+**Restraint, executed as sealed and recorded not dropped:** `JWM0203/MeetingCopilot` (Apache-2.0, **450★**,
+*"stealth meeting/interview copilot"*) **excluded — it would have ranked 4th**; so were
+`xsander-karp0vich/podskazych` (a prompter for job interviews that supplies answers), `madebyhidden/sufler`,
+`ProfiKate/Transcribex`, and `taikikanzaki16/GhostPrompt` (built to be invisible to screen sharing — **no
+evasion detail reproduced**). 🔴 **The covert cluster is denser in Russian and Korean than in English, which
+an English-only census would have missed entirely.** **No third-party code executed — 37th consecutive pass.
+No outward action: 0 issues, 0 PRs, 0 comments, 0 contacts.**
+
 ## 2026-12-16 — pass 113: **two of this KB's own laws refuted in one pass, one of them by replicating its number with the mechanism deleted**
 
 **What this pass is.** The plane pass 112 **ordered**: a plane whose **integration boundary is REMOTE**,

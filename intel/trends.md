@@ -13613,3 +13613,80 @@ no Western equivalent, so no English-language project targets them and no Englis
 🔴 **Operational consequence, and it is the single most reusable thing in this pass: run the
 native-script probe on EVERY plane where the end platform differs by market — commerce, payments,
 messaging, short video, ride-hailing. On those planes an English-only census is not thin, it is WRONG.**
+
+---
+
+## Pass 114 (2026-12-16) — the script-delivery plane, and an audit of this KB's own law register
+
+### 1. 🥇 The technology shift: on-device ASR turned the prompter into an agent, and it happened in 2026
+
+A teleprompter's one hard problem is *when to advance*. For sixty years the answer was a foot pedal and
+an operator. In 2026 the answer became **the reader's own voice**: nine of the twenty most recently
+pushed teleprompter repositories describe **voice following**, and the technique is now **offline** —
+`olerast67/voice-teleprompter-android` ships **downloadable speech packs** per language,
+`sparks-gamesstudio/teleprompter-br` claims **100 % offline, word by word**, and
+`jacostag/kprompter` does it natively on Wayland in Rust.
+
+📌 **This is the generalisable point for a studio: the plane did not get a new product, it got a new
+DEFAULT. Speech recognition stopped being a cloud service with a per-minute price and became a bundled
+asset, and the moment it did, a whole category of "operator required" tooling became self-driving.**
+🔴 **The same substitution is available on every plane in this KB where a human currently paces a
+machine** — respeaking (pass 112), dailies review, live subtitling QC, rundown timing. The prompter is
+simply where it landed first, because the failure cost of a mis-advance is a retake rather than a
+lawsuit.
+
+### 2. 🥇 The register audit pass 113 ordered — and the prediction about it FAILED
+
+Pass 113 named this KB's defect: *"the law register is growing faster than its evidence."* Measured over
+25 files / 102,901 lines:
+
+| measurement | value |
+|---|---|
+| distinct `R`-numbered laws | **67** |
+| coined in passes 110–113 alone | **41 / 67 = 61.2 %** |
+| coinage rate, passes 101–109 → 110–113 | **2.6 → 10.25 per pass (3.9×)** |
+| laws ever appearing beside an explicit `n=` marker | **9 / 67 = 13.4 %** |
+| **laws with a recorded hold/fail verdict outside their own coining envelope** | **18 / 67 = 26.9 %** |
+| **laws with NO recorded verdict anywhere** | **48 / 67 = 71.6 %** |
+
+🔴 **`114-P2` predicted fewer than 10 laws had ever been re-measured. The answer is 18, so the prediction
+FAILS, and it fails in the direction that flatters the KB** — re-measurement is nearly twice what this
+pass expected. **The charge that stands is the other one: 48 of 67 laws have never had a verdict recorded
+against them anywhere, and only 9 carry the `n` label pass 112 made a standing errand three passes ago.
+That errand is 13.4 % executed.**
+
+📌 **The register's real defect is therefore NOT the coinage rate but the absence of a RETIREMENT rule.**
+Freezing intake — which this pass does, coining **zero** `R` numbers — stops the backlog growing and does
+nothing about the 48. **A citation to `R1xx-y` in this KB is, at better-than-even odds, a citation to a
+single-plane description that no later pass ever tested.**
+
+⚠️ **Instrument caveat published with the numbers, not after them.** "Verdict recorded outside the coining
+envelope" is a **proxy**, and envelope practice only begins at pass 98, so the three `R35-*` laws are
+penalised by the instrument rather than by the evidence. **A second, independent predicate** — cited in
+at most one sealed envelope — **also returns 48**. 🔴 **The identical count is a COINCIDENCE and is
+published as one: the two sets differ by 5 members in each direction (Jaccard 0.811). Two weak predicates
+agreeing on a number is not corroboration, and this KB has twice mistaken that for confirmation.**
+
+### 3. 🥇 Semantic capture: the industry's own word now returns somebody else's technology
+
+Searching GitHub for `prompter in:name` and ranking by ★, **22 of the top 30 are LLM prompt-engineering
+artefacts** — `sd-webui-regional-prompter`, `GPT-Prompter`, `grim-prompter`, `ComfyUI-Prompter-fofrAI`,
+`prompterator`, `BooruPrompter` and so on. **Only 4 of 30 are on-camera prompters.** The remaining 4 are
+unrelated developer tooling (a Go CLI prompt helper, Shiny tooltips, an SSH picker).
+
+⇒ 📌 **`114-O2`, OBSERVATION, plane named, no `R` number: a pre-existing industry term can be captured by a
+newer technology's vocabulary so completely that the industry's own handle stops addressing its own
+field.** 🔴 **Operational consequence, and it is immediate: for any plane whose vocabulary overlaps
+generative AI — "prompt", "agent", "model", "pipeline", "studio", "director", "composer", "generation" —
+a handle search is no longer a census instrument without an explicit disambiguator.** This KB has 67
+laws and not one of them covers the case where the *language* drifts out from under the probe.
+
+### 4. The regional reading, and the rule it forced this KB to extend
+
+**Language is not jurisdiction** — this fleet's standing rule, set where a Brazilian regulatory term
+(`ILPI`) named a jurisdiction and a Portuguese README did not. This plane supplies the next case down:
+`techwordbr/suflyor-ptbr`, `sparks-gamesstudio/teleprompter-br` and `rodolfostanic/teleponto` carry a
+**self-declared locale tag in the repository name or release tag** (`-ptbr`, `-br`, `v0.7-ptbr.2`), which
+is **stronger than the language of the prose and weaker than a term of law**. 📌 **Recorded as a THIRD
+attribution tier and flagged as a judgement call, not a measurement — this pass used it to place three
+artefacts and says so, rather than letting a tier appear silently in a region column.**

@@ -10,6 +10,50 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 114: **the population `sort=stars` cannot see is, on this plane, the entire non-English half**
+
+**Plane:** on-camera script-delivery (teleprompter), taken off **pass 112's shelf of recorded-virgin,
+unworked planes**.
+
+**Foundations published this pass** (the non-ASR core; voice-following artefacts are in
+`agents/trending.md`): `f/textream` **MIT** 4,554★ · `saif0200/notchprompt` **MIT** 1,404★ ·
+`Cuperino/QPrompt-Teleprompter` **GPL-3.0** 631★ · `ImaginarySense/Imaginary-Teleprompter` **GPL-3.0** 298★ ·
+`LumoRez07/Flow` **GPL-3.0** 171★ · `soxofaan/scrollocue` **MIT** 134★ · `Nokse22/teleprompter` **GPL-3.0**
+80★ · `lumetrium/obsidian-teleprompter` **GPL-3.0** 73★ · `managedcode/PrompterOne` **MIT** 45★ ·
+`lelanddutcher/open-prompter` **MIT** 34★. **All ten licences read from BYTES, all ten URLs `repo:`-gated
+after writing.**
+
+🥇 **Fourteenth run of `healthcare` `c45`'s `sort=updated` errand, and its biggest payout yet.** Of the
+**20 most recently pushed** teleprompter repositories, **all pushed on the day of this pass**:
+**20/20 at 0 forks · 18/20 at 0★ · 11/20 with no licence file · 9/20 describing voice following.** 🔴 **And
+the tail is where every non-anglophone artefact lives** — Italian (`macignato89-ai/teleprompter`,
+`itrv2245/synergy-tool-lectern-releases` *"per musicisti"*), Portuguese (`agrosyntese/teleprompter`,
+`viesdesign/gravador`) and **Uzbek** (`Soliyevich/teleprompter`, *"Suflyor — bepul teleprompter"*).
+📌 **Uzbek was NOT in this pass's declared native-script probe set and was found only by the second sort
+order. A stars-only census would have published this as an anglophone plane. It is not one.**
+
+⚠️ **Pass 103's star:fork synthetic detector, run as required — and it reads COHORT, not fraud.** Repos
+created **2013–2015 average ★:fork 4.2**; repos created **2025–2026 average 15.6** — **3.7×**, tracking the
+era rather than the artefact. On a plane whose entire head was created in 2026 the detector flags the head.
+**`LumoRez07/Flow` (171★ / 6 forks = 28.5) is FLAGGED, NOT EXCLUDED**, and the detector is recorded as
+having **no discriminating power on this plane**.
+
+🔴 **Licence facts from bytes that the API denies.** `jpomykala/NotchPrompter` (**728★**) reports
+`NOASSERTION` and its 796-byte LICENSE is a **custom proprietary grant** (*"PERMITTED USES: - You may
+download, view, and run…"*) — **the third-most-starred artefact on the plane cannot be forked into a
+deliverable.** `manifestinteractive/teleprompter` (386★) reports `NOASSERTION` and is **dual MIT *and* GPL**
+by its own 1,830-byte file. **MIT byte-constant: 9 MIT files recovered on this plane, 9/9 normalise to
+1,020 B** (raw 1,061–1,104 B) — **sixth industry, denominator declared and not inflated**; digest
+`fe2a9817987f` matches pass 113's own run, **not** the fleet's `b854c0b41057`, exactly as pass 113 warned.
+
+📌 **`114-O3` — licence follows DERIVATION LINEAGE on this plane, and the repos say so themselves.**
+`rodolfostanic/teleponto` and `techwordbr/suflyor-ptbr` both declare descent from
+`olerast67/voice-teleprompter-android` **and both carry its GPL-3.0**; every MIT artefact declares **no
+ancestor**. 🔴 **Neither `R112-2`'s integration boundary (null here) nor pass 113's business-model
+mechanism (no artefact has a paid cloud) explains it. Copyleft travelled with the code because copyleft is
+the only one of the two that compels the next author.** **Published as an OBSERVATION at `n=1` with its
+plane named — no `R` number coined, per pass 113's standing errand.**
+
 ## 2026-12-16 — pass 113: **the class `sort=stars` cannot see, and a licence file that recorded a lineage the metadata denies**
 
 **Plane:** the social-media publishing & scheduling plane (sealed before measurement in

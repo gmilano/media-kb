@@ -11,6 +11,71 @@ updated: 2026-12-16
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
 
+## 2026-12-16 — pass 104: **the trend aggregators were graded against the index, and 1 of 5 of their repositories DOES NOT EXIST while another's stars were wrong by 41%**
+
+### The experiment nobody asked for, which is why it is worth running
+
+The mandated trending search returns **trend-tracker pages, Telegram channel scrapes and SEO
+listicles** — never GitHub itself. This KB has treated that as noise for 104 passes. **This pass
+treated it as a MEASURABLE INSTRUMENT instead**: take every repository those secondary sources named,
+and check each one against `search/repositories`.
+
+| Named by the aggregator | Claimed | Verified | Verdict |
+|---|---|---|---|
+| **OpenMontage** | *"about 63K stars"*, agentic video production | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — **88,861★**, 12,147 forks, **AGPL-3.0**, pushed 2026-12-16 | ✅ exists · 🔴 **stars understated by 41%** · 🔴 **AGPL, and the aggregator did not say so** |
+| **OpenShorts** | local-first short-video pipeline | [mutonby/openshorts](https://github.com/mutonby/openshorts) — **10,614★**, 2,262 forks, **MIT**, 2026-12-15 | ✅ **exists and is the largest genuinely permissive generative-media asset verified this pass** |
+| **flycut-caption** | TypeScript subtitle tool | [x007xyz/flycut-caption](https://github.com/x007xyz/flycut-caption) — **1,787★**, **MIT** (API said `NOASSERTION`; 1,758 B read) | ✅ exists · licence corrected from the bytes |
+| **Streamo** | *"Streaming Video Instruction Tuning"* | [maifoundations/Streamo](https://github.com/maifoundations/Streamo) — **96★**, 2 forks, **Apache-2.0**, 2026-11-12 | ✅ exists · 🔴 **but `Streamo in:name` sorted by stars puts an adult-stream downloader (582★) and an emoji library (250★) ABOVE it** |
+| **open-director** | *"an open-source AI video studio, one sentence to final video"* | `open-director in:name` → `APIs-guru/openapi-directory`, an Azure Active-Directory sample, `OpenDirectoryDownloader` | 🔴 **DOES NOT EXIST. A 404 is not a finding and it is not written up as one.** |
+
+📌 **Grade: 4 of 5 verified, 1 fabricated or misnamed, 1 star count off by 41%, and 0 of 5 licences
+stated — including an AGPL-3.0 repository presented as a build-on-it recommendation.** ⇒ **The
+reusable rule: a trend aggregator is usable as a NAME GENERATOR and never as a FACT SOURCE. Every
+name it yields costs one `repo:owner/name` existence call, which is cheap; every name it yields and
+you do not check costs a KB entity that may be fictional.** 🔴 **This KB has written aggregator
+output into tables before. That is the defect this measurement exists to stop.**
+
+### The inherited `sort=updated` errand, run a THIRD time — POSITIVE again, and the flip REPLICATES
+
+`healthcare` `c45` asked the fleet to census by `sort=updated`, not only `sort=stars`. **Pass 102
+declared it NEGATIVE; pass 103 flipped it POSITIVE.** Run here on a plane whose advocate tier is
+maintenance-critical by construction (a stale filter list is a broken one):
+
+| Found only by recency | ★ | Licence | Pushed | Why stars would never show it |
+|---|---|---|---|---|
+| [joseasenjo/tracker-watch](https://github.com/joseasenjo/tracker-watch) | **0** | PolyForm-NC / CC BY 4.0 / **MIT at tag** | 2026-12-16 | 🥇 **"Passive, reproducible measurement of third-party tracking on NEWS WEBSITES" — the only media-specific instrument on the entire plane** |
+| [Trysac/u289-tracker-audit](https://github.com/Trysac/u289-tracker-audit) | **0** | **MIT** (1,069 B) | 2026-12-02 | The only shippable in-application tracker detector found |
+| `mosi1910/web-tracking-privacy-analyzer` | 0 | 🔴 NONE | 2026-12-16 | HTTP-traffic analysis of third-party trackers and cookies |
+| `DJW1080/Transparency-Engine` | 0 | 🔴 NONE | 2026-12-16 | Firefox extension inspecting web requests and canvas activity |
+| `vvarl0cks/nysm` | 0 | 🔴 NONE | 2026-12-16 | MV3 extension exposing hidden third-party requests |
+
+✅ **POSITIVE for the second consecutive pass — the errand's answer now REPLICATES rather than
+alternating.** 🔴 **But the refinement matters more than the verdict: of five on-plane repositories
+surfaced by recency, FIVE have 0★ and THREE have no licence at all. Recency buys DISCOVERY, not
+DEPLOYABILITY.** ⇒ **Run both sorts; expect `sort=stars` to return what you may USE and
+`sort=updated` to return what EXISTS, and never substitute one for the other.**
+📌 **The two that are usable were both found this way, so the errand has now paid for itself twice —
+but only because every hit was licence-checked afterwards. An unchecked recency census is a list of
+things you cannot ship.**
+
+### 🔴 The platform layer, re-verified, and the licence split holds a second time
+
+| Repo | Licence (verified) | ★ | Note |
+|---|---|---|---|
+| [wagtail/wagtail](https://github.com/wagtail/wagtail) | ✅ **BSD-3-Clause** | 20,754 | The only permissive publisher platform in the set |
+| [matomo-org/matomo](https://github.com/matomo-org/matomo) | **GPL-3.0** | 22,100 | Deploy, do not embed |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 🔴 **AGPL-3.0** | 5,213 | Network copyleft reaches a hosted service |
+| [coralproject/talk](https://github.com/coralproject/talk) | ✅ **Apache-2.0** — API said `NOASSERTION`; 552 B | 2,012 | 📌 **A metadata-only census discards a 2,012★ Apache asset** |
+| [superdesk/superdesk](https://github.com/superdesk/superdesk) | 🔴 **AGPL-3.0** | 760 | The only editorial-production system; the only one with no licence escape |
+| [brave/adblock-rust](https://github.com/brave/adblock-rust) | **MPL-2.0** | 3,018 | 🔴 Copyleft **per file** — a proprietary module beside it is fine, a modified file is not |
+
+📌 **Second independent confirmation of this file's standing law, on a plane that has nothing to do
+with codecs: the GENERIC layer is permissive (Wagtail, Coral, Owncast, Oryx) and the
+MEDIA-SPECIFIC layer is copyleft (Superdesk, MediaCMS, Matomo). The closer a platform sits to the
+industry's actual workflow, the more likely its licence forbids building a product on it.**
+**Budget for the AGPL conversation in discovery, not in legal review.**
+
+
 ## 2026-12-16 — pass 103: **the inherited `sort=updated` errand is run a SECOND time and its answer FLIPS to POSITIVE — and it flips under the exact condition pre-registered for it before the search began**
 
 ### The errand, and why this is a real experiment rather than a repeat

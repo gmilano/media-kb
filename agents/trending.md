@@ -10,6 +10,259 @@ updated: 2026-12-16
 > which projects actually sustained momentum and which spiked and died.
 
 
+## 2026-12-16 — pass 104: the video-viewing-records privacy plane — **the plane is unmeasurable by BOTH of its names, for OPPOSITE reasons; a fifth arm shape (ADVOCATE-DOMINANT); and pass 103's own estimation law is REFUTED 0-for-3**
+
+**The plane.** Disclosure of an identified person's video-viewing records to a third party: the US
+**VPPA**, the third-party tags on the playback page, and consent-gating of playback telemetry.
+Sealed in `compose/predictions_pass104.md` at **2026-12-16T10:38:24Z**, before the first `WebSearch`
+and before the first `search/repositories` call.
+
+### 🔴 SCORE, PUBLISHED ENTIRE: **4 hits · 7 genuine failures · 1 failure by design.** The failures are worth more than the hits and three of them kill INHERITED instruments
+
+| id | result | measured |
+|---|---|---|
+| **104-P1** | 🔴 **FAIL** | `"Video Privacy Protection Act"` = **0**, predicted **9** (8–11). Signed error **−9**, i.e. **−100% of estimate** |
+| **104-P2** | ✅ **HIT** | Advocate tier ≈ **101,000★**; publisher-side compliance tier ≈ **0★**. `R104-2` sealed |
+| **104-P3** | ✅ **HIT** | Top strictly-on-plane repo is **OpenWPM**, a measurement framework — detection, not enforcement |
+| **104-P4** | ⚖️ **FAIL BY DESIGN** | The declared exclusive pair; exactly one had to fail and this is it |
+| **104-P5** | ✅ **HIT, narrowly** | Ceiling ≤ **1,500★**; highest strictly-on-plane = OpenWPM at **1,432★** = **95.5% of the declared ceiling** |
+| **104-P6** | ✅ **HIT, four legs of four** | And **under-called**: predicted ≥ 100 US class actions, actual **> 4,800** — low by **~48×** |
+| **104-P7** | 🔴 **FAIL** | `"video viewing records"` = **3**, predicted **0**. Second clause held: `"viewing history"` = **1,325** |
+| **104-P8** | 🔴 **FAIL** | `"tracking pixel"` = **481**, predicted **260** (228–292). Signed error **+221**, **+85%** |
+| **104-P9** | 🔴 **FAIL** | `"consent mode"` = **621**, predicted **150** (131–169). Signed error **+471**, **+314%** |
+| **104-P10** | 🔴 **FAIL** | First clause held (zero compliance-side agent repos). Second clause failed: **no substantive agentic detection repo located** — the query returned 0★ off-plane forensics and an Android "AI companion" |
+| **104-P11** | 🔴 **FAIL** | Required ≥ 2 of 3 quoted phrases in interval; **0 of 3** landed. Bare-token half held: `pixel` = **217,062** |
+| **104-P12** | 🔴 **FAIL** | Largest strictly-on-plane artefact is a **program** (OpenWPM), not a list — **because my own boundary excludes filter lists.** Stated plainly: **it would have HELD without the boundary I wrote**, since uAssets/EasyList dominate the plane broadly construed |
+
+### 🥇🥇🥇 HEADLINE 1 — THE PLANE HAS TWO NAMES AND BOTH ARE UNMEASURABLE, BY OPPOSITE MECHANISMS. A FOURTH CONTAMINATION MECHANISM, NEW TO THIS KB
+
+**`"Video Privacy Protection Act"` returns 0.** A statute with **more than 4,800 class actions filed
+since February 2022** and a **9–0 Supreme Court decision seven days before this pass** has **not one
+repository naming it**. **`vppa` returns 70 — and its top ten is 10/10 OFF-PLANE:**
+`vppapisamples`, `sdk-vppagent`, `cmd-forwarder-vppagent`, `vppagenthelper`, `VPPageControl`,
+`VPPassword`, `VPParametricsSolver`, `GoodWeESA-HA-VPPAutomations`. **Every one is `VPP` — Vector
+Packet Processing, the FD.io networking project — plus whatever letter came next.**
+
+📌 **`G104-1`, a FOURTH contamination mechanism: ACRONYM-COLLISION-BY-EXTENSION.** A shorter, far
+more popular acronym swallows a longer one whenever the next character continues a word. This is
+**not** substring-of-common-word (mechanism 1, measured locally this pass), **not**
+adoptable-as-a-name (mechanism 2, healthcare `c44`'s `Swallowing/AHI`), and **not** domain homonym
+(mechanism 3, `pixel` as picture element; pass 102's civil-engineering homonym).
+🔴 **Four mechanisms have been filed under one word, "contamination", for 44 passes. They have
+different predicates and need different guards, and no single probe detects all four.**
+
+⇒ 📌 **The combined result is new: this is the first plane in 104 passes where the statutory PHRASE
+and the ACRONYM are both unmeasurable — the phrase because nobody writes it, the acronym because
+somebody else owns it.** Pass 103's rule was *quoted phrase estimable, bare token not*. Here the
+**bare token has 70 hits and the quoted phrase has 0**, which is the ordering reversed.
+**Engineers name the OBJECT in code and need never name the DUTY at all.**
+
+### 🥇🥇🥇 HEADLINE 2 — `R103-3` IS REFUTED, 0-FOR-3, AND THE ERRORS DO NOT EVEN SHARE A SIGN
+
+Pass 103 sealed `R103-3`: *"a bare token is not estimable at all while a quoted phrase is estimable
+to the unit,"* on the strength of `"ticket scalping"` = 24 predicted exactly. **Tested here on three
+quoted phrases, it fails all three**: **−100%**, **+85%**, **+314%**. 🔴 **The errors are not a
+consistent bias that could be calibrated away — one estimate was too high by everything it had and
+two were too low by multiples.**
+
+📌 **The refinement that survives.** Pass 103's single success was a **narrow two-word phrase naming
+a specific illegal act**. The three failures here are a **long formal statutory title** (0 — nobody
+writes it), and **two short industry phrases** (`"tracking pixel"`, `"consent mode"`) that are
+**product vocabulary used far outside the plane**. ⇒ **Estimability does not track quoting at all.
+It tracks whether the phrase has exactly one community that says it.** `"ticket scalping"` has one.
+`"consent mode"` belongs to Google Analytics, every CMP vendor and the whole web. **Quoting controls
+the MATCH; it does not control the POPULATION — and the population is what you are estimating.**
+🔴 **My own `104-P11` predicted this law would hold asymmetrically. It did not hold at all, and the
+half I got right (the bare token is unbounded) is the half pass 103 had already established.**
+
+### 🥇🥇 HEADLINE 3 — `R104-2`, A FIFTH ARM SHAPE: WHERE THE OBLIGEE AND THE ADVERSARY ARE THE SAME ENTITY, THE OPEN SUPPLY IS ON THE BENEFICIARY'S SIDE
+
+`R103-2` predicted supply on the **adversary's** side where the duty is a decision procedure on a
+seller facing an economically-motivated individual attacker. **It does not transfer, because this
+plane has no third-party adversary: the publisher places the tag, so the obligee IS the adversary,
+and the beneficiary is the viewer.**
+
+Measured: **publisher-side compliance supply** — `"VPPA" compliance` **1** · `"VPPA" audit` **1** ·
+`"consent gate" video player` **0** · `"privacy by design" video streaming` **0** ·
+`"pixel governance"` **1**; the only shippable in-application detector found is
+`Trysac/u289-tracker-audit`, **MIT, 0★**. Against **viewer-side supply of roughly 101,000★** (uBlock
+Origin 70,290 · uAssets 6,203 · Consent-O-Matic 4,371 · Privacy Badger 3,913 · Brave 3,867 ·
+EasyList 3,252 · Energized 2,842 · notracking 2,300 · lightswitch05 1,526 · OpenWPM 1,432 · …).
+
+📌 **`R104-2`: where the obligee and the adversary are the same entity, open supply appears on the
+BENEFICIARY's side, because the beneficiary is the only party with both the motive and the standing
+to observe the violation from outside.** A fifth arm shape — distinct from compliance, from pass
+101's adversarial-as-artefact, pass 102's EVIDENCE arm, and pass 103's ADVERSARIAL-DOMINANT.
+🔴 **Honest caveat on the ratio: the denominator is ~0★, so "≥ 50:1" was satisfied trivially and the
+precise multiple is meaningless. The claim that survives is the SIGN of the asymmetry, not its
+magnitude.** ⚠️ **And `gpc-web-crawler` (MIT, 14★) is deliberately NOT counted on the compliance
+side — it measures compliance but a privacy research lab wrote it, which puts it on the advocate
+side of the table. Classifying it the other way would have flattered this prediction.**
+
+### 🥇🥇 HEADLINE 4 — THE INHERITED star:fork DETECTOR FAILS 5-FOR-5 HERE, AND THE REASON IS THAT IT WAS VALIDATED ON PROGRAMS AND APPLIED TO DATA
+
+Pass 103 handed over a gate with **zero overlap** (organic 3.68–11.43 vs synthetic 0.00–1.43).
+Applied to every row this pass published, it flagged **five**: `duckduckgo/tracker-blocklists`
+(**1.82**), `iabtcf-es` (**1.52**), `w3c/dnt` (**0.81**), and two repositories with 0★ and 0 forks.
+**All five were inspected. None is synthetic. Zero true positives.**
+
+📌 **Mechanism: a curated DATA repository is forked to be CONTRIBUTED TO or CONSUMED, while a
+program is forked to be MODIFIED — so a healthy list carries forks a healthy program never would.**
+⇒ **The ratio measures "forked more than starred", which has at least three causes: synthetic
+inflation (pass 103), curated data (here), and abandonment (`w3c/dnt`, archived since 2021-09-01 —
+where the flag was genuinely useful, just not for the reason it was built).**
+🔴 **Read as pass 103 WORDED it — an inspection trigger — it worked exactly as intended. Read as a
+filter, it would have deleted DuckDuckGo's blocklists and the IAB's official TCF suite.** The
+distinction is not pedantry; it is the difference between the gate helping and the gate censoring.
+
+### 🥇🥇 HEADLINE 5 — MY OWN LOCAL SCANNER HAD THE SAME DEFECT, AND IN A SCANNER IT POINTS THE OTHER WAY
+
+Sealed before the plane's data was touched (full 16-row table in the envelope): `grep -rio` is a
+**substring** match, so `APPI` → **203 raw / 1 anchored (99.5% contamination**, overwhelmingly
+`mapping`), `BIC` → **52 raw / 0 anchored (100%** — every hit inside `Arabic`, `cubic`), `ACR` →
+**1,170 / 43 (96.3%)**. Clean at the same length: `OP3` and `GPC`, both **0.0%**. **So the governing
+variable is not token length but whether the letter sequence is an infix of a common word.**
+
+📌 **And the direction inverts the KB's standing threat model. Contamination INFLATES counts. In a
+data census an inflated count admits junk — the failure this KB has guarded for 103 passes. In a
+VIRGINITY SCANNER an inflated count declares a plane OCCUPIED, so the defect DISCARDS VIRGIN PLANES
+and never admits censused ones.** Corollary: **every `0` this scanner has ever returned is safe,
+conservatively so.**
+🔴 **For this pass the defect was real, large and INERT: I re-checked every plane I rejected and each
+was also rejected on an uncontaminated token. No plane was rescued. A 16-row measurement with zero
+effect on the decision it was made for, reported as such rather than dressed up as a rescue.**
+
+### 🥇 HEADLINE 6 — A FIFTH AND A SIXTH LICENCE STATE, AND THE SIXTH IS WORTH MONEY
+
+**Fifth — the licence delegated OFF-REPOSITORY by URL.** `easylist/easylist` (3,252★): no licence
+file, API `NONE`, and the README's `## Licence` section contains one instruction — *"Visit
+easylist.to/pages/licence.html."* 🔴 **The terms of the filter list most of the web's blocking is
+built on are not in the artefact.** ⚠️ **`easylist.to` is outside this session's allowed network
+domains, so no licence is asserted — and the inability to read it IS the finding: a licence stored
+outside the repository is one the consumer may be unable to obtain at all.**
+
+**Sixth — split licensing by ARTEFACT TYPE inside one repository, anchored to a GIT TAG.**
+`joseasenjo/tracker-watch` (API: `NOASSERTION`; 6,936 B): source **PolyForm Noncommercial 1.0.0**
+from 2026-10-15, data **CC BY 4.0**, vendored lists under their own terms, name and logo unlicensed,
+an end-user permission naming *"a media outlet"* explicitly — and 🥇 **MIT, expressly not withdrawn,
+for everything up to the tag `last-mit-2026-10-14`.** 📌 **`git checkout last-mit-2026-10-14` yields
+a lawfully MIT-licensed news-site tracking measurement tool, permanently. One API word,
+`NOASSERTION`, conceals it. Generalisable: when the API says NOASSERTION, read the bytes AND the
+tags — a relicensing almost always leaves a usable tag behind and nobody looks for it.** Written up
+as `compose/patterns.md` **Pattern 340**.
+
+🔴 **And the procurement headline: the two richest datasets on the plane are NON-COMMERCIAL.**
+`duckduckgo/tracker-radar` (1,756★, **CC BY-NC-SA 4.0**, 251 B) and `duckduckgo/tracker-blocklists`
+(260★, same, 250 B) — both reported `NOASSERTION` by the API. **The best artefact here is the one a
+client deliverable may not contain.** Corrections in the other direction, also from the bytes:
+`cavi-au/Consent-O-Matic` **MIT** (1,186 B, 4,371★), `coralproject/talk` **Apache-2.0** (552 B,
+2,012★), `x007xyz/flycut-caption` **MIT** (1,758 B, 1,787★), `openwpm/OpenWPM` **GPL-3.0**
+(36,674 B). **Fifth consecutive industry in which the metadata is not the licence.**
+
+### 🥇 HEADLINE 7 — THE PLANE-CHOICE PROCEDURE KILLED MY FIRST CHOICE FOR THE FOURTH CONSECUTIVE FLEET PASS
+
+First choice was **accessible publishing** (EPUB a11y, the EAA, Marrakesh, DAISY Ace, Readium).
+The scanner: `EPUB` **126**, `EAA` **54 anchored**, `DAISY` **39**, `Readium` **22**, `epubcheck`
+**18**, and `compose/patterns.md:2541` already holds **`### P37 — Marrakesh accessible-format
+production for authorized entities (LATAM)`**. **Dead on arrival.** 📌 **Four consecutive passes in
+which plausibility-based choice was wrong and the scanner was right. It is no longer a lesson; it is
+the procedure, and the only remaining question is why anyone still starts with plausibility.**
+
+### 🌍 Regions — all four regulate ONE variable and differ in WHO ENFORCES, which is a new regional shape
+
+Pass 103 found four **incompatible rules**. **Here the rules largely agree and the ENFORCERS do
+not**: **NA** a private right of action at **$2,500/person** enforced by **plaintiff classes**
+(_Salazar v. Paramount Global_, **9–0, 2026-12-09**, "consumer" = subscriber to **any** good or
+service; **>4,800 cases since Feb 2022**); **EMEA** **no video-specific statute in any member
+state**, enforced by **DPA fine** (CNIL **Fnac Darty €7M**, SAN-2026-015, 2026-10-22; **Criteo €40M
+with the "publishers handled consent" defence REJECTED** — the single most useful holding on the
+plane; EDPB **Fining Guidelines 04/2026**; 🔴 **ePrivacy Regulation still not adopted**, so LCEN,
+TDDDG and LSSI-CE govern and a single pan-EU consent configuration **does not exist**); **APAC wins
+on substance** with **Japan the only jurisdiction on Earth binding the RECEIVING party** (**APPI
+Art. 31** linkage **plus** **Telecommunications Business Act Art. 27-12** on the **transmission
+itself, personal data or not**) and **Korea the heaviest ceiling on Earth** (**up to 10% of TOTAL
+revenue** from 2026-09-11 — **more than double the GDPR's 4%** — and the **PIPC's July 2026 TikTok
+fine of KRW 10.3bn** over **TikTok Pixel and Events SDK**, deployed by ~**71,000** Korean companies,
+for **consent bundling**: *"Users were never given a real choice"*); **LATAM NOT empty, and the
+anti-bias correction is what found it** — Brazil's **ANPD cookie guide** with its
+**legitimate-interest-only-if-not-combined** condition, over the LGPD, ANPD now permanent
+(**Law 15.352/2026**, reported) — 🔴 **and it is the only NON-BINDING instrument of the four, which
+is the honest result between "empty" and "equal".**
+
+🔴 **Declared gaps: Canada absent again** (PIPEDA and Quebec Law 25 reach this; **no action
+located**) · **Mexico and Colombia searched, nothing returned, nothing asserted** · **no PIPC action
+against a streaming provider** · **no Korean guidance on cookies under the 2026 amendments** ·
+**China, India, Australia not reached.**
+⚠️ **Three source conflicts published, not averaged:** a vendor guide still says _Salazar_ was argued
+**14 Oct 2026 and undecided** against a **9 Dec 2026** 9–0 decision everywhere else (**stale, and on
+this plane six weeks inverts the holding**); Japan's APPI amendment **passed 10 July / promulgated 17
+July 2026** vs **not yet in force**; EU adequacy for Brazil **adopted 26 Jan 2026** vs **no adequacy
+as of May 2026**. 🔴 **Excluded for single-sourcing: a `$250M` Paramount figure, and aggregator
+cookie totals of €325M (Google) and €150M (Shein).**
+
+### Debt executed, not predicted
+
+**(1) `healthcare` `c45`'s `sort=updated` errand, third run — POSITIVE again**, and it produced this
+pass's best find: **`joseasenjo/tracker-watch`, the only media-specific instrument on the plane,
+0★, invisible by stars.** 🔴 **Refinement: recency buys DISCOVERY, not DEPLOYABILITY — 4 of 4
+on-plane repos surfaced by `sort=updated` are 0★ and either unlicensed or non-commercial.**
+**(2) Pass 103's star:fork gate** — applied to every row; verdict in Headline 4.
+**(3) `G102-0`** — every probe carried a declared negative control: **local 5/5 at 0** (`wibblethorn`,
+`marzipan subsidy`, `qqzzvv104`, `glimbash lending`, `vorpal deposit`) against `license` 4,490 and
+`Apache` 4,330; **remote 3/3 at 0** (`zarnoglibber pixel`, `frimbulating telemetry`,
+`quibnathor vppa`) against `tracker` 2,528,865. 🔴 **Per `G103-0` the local and remote sets were
+minted SEPARATELY, and publishing them here BURNS all eight. Pass 105 must mint its own.**
+
+### Pre-registered debt for pass 105
+
+1. 🔴 **Four contamination mechanisms now exist with four different predicates and no unified guard.
+   Build one probe that reports which mechanism a token is exposed to BEFORE it is used as evidence**
+   — this pass found mechanism 4 only because a result looked absurd, which is not a method.
+2. **Estimability is a property of how many communities say a phrase, not of quoting.** Test it:
+   seal one phrase with a single community and one with many, same length, same grammar.
+3. 🔴 **`104-P12` failed on my own boundary.** A sealed inclusion boundary that changes the answer to
+   a sealed structural claim is a **conflict of interest between two predictions in one envelope.**
+   Pass 105 must either seal the boundary in a prediction that does not depend on it, or score the
+   structural claim **twice** — once inside the boundary and once outside — and publish both.
+4. **Plane candidates with virginity already measured this pass** (re-grep before trusting, this
+   fleet has paid that bill twice): `private copying` **0** · `reprography` **0** · `blank media`
+   **0** · `child performer` **1** · `Coogan` **0** · `stealth marketing` **0** · `advertorial` **0** ·
+   `paid review` **0** · `material connection` **0**. 🔴 **`BIC` measured 52 raw / 0 anchored — the
+   publishing-standards-body token is VIRGIN and a raw probe would have declared it occupied. That is
+   the first concrete plane the corrected scanner rescues, and it is rescued for pass 105, not
+   claimed for this one.**
+
+### 🔴 HYGIENE — and for the THIRD CONSECUTIVE PASS the defective instrument was the AUDITOR
+
+**Audited: 1,004 insertions / 0 DELETIONS** across 8 files + 1 new sealed envelope. Frontmatter
+**16/16**; `region:` closed vocabulary **16/16 `Global`**; `^## Opportunities by region$` exactly
+**1**, with **4/4** regional subsections inside it; append-only preserved in both trending logs
+(pass 104 above, 103 and 102 untouched below). **38/38 published repository URLs re-verified present
+after writing.**
+
+🔴 **The table auditor fired 12 HEADER-AS-DATA findings and all 12 were ITS OWN false positives.**
+It skipped the separator row but counted the **header** row as data, so every genuine
+`| Layer | Component | Licence |` in `compose/patterns.md` — and the score table 9 lines above this
+one — was flagged. **The auditor was corrected (a row immediately followed by a separator row is a
+header), not the content.** Corrected result over the whole KB: **10,427 data rows · 1,645 header
+rows · 1,645 separators · header:separator parity EXACT · 0 empty rows · 0 headers-as-data.**
+
+📌 **Pass 103 reported the identical class of error in the identical instrument and corrected it;
+the correction did not survive into a reusable probe, so pass 104 rebuilt the auditor and reproduced
+the bug before fixing it again. That is the real lesson and it is not about tables: a
+CORRECTION PUBLISHED AS PROSE IS NOT A CORRECTION. Three passes have now each separately discovered
+that this KB's least-audited object is its measurer, and each wrote it down instead of committing
+the fixed probe. The parity check `header rows == separator rows` is the one-line invariant that
+catches it, and it is stated here so pass 105 can commit it as code rather than rediscover it.**
+
+🔴 **Standing policy, honoured: NO THIRD-PARTY CODE EXECUTED (27th consecutive pass, it is POLICY).
+No scanner was run against any live site, no tracker-evasion technique is recorded, and the plane was
+censused by count, star mass, licence bytes and maintenance status only. ZERO outward actions: 0
+issues, 0 PRs, 0 comments, 0 contacts — `tracker-watch`'s author offers commercial licences by email
+and that is a real action needing a person's approval, so it is DECLARED and NOT TAKEN, for the
+fourteenth consecutive pass in this fleet.**
+
+
 ## 2026-12-16 — pass 103: the ticket-resale, bot-exclusion & all-in price-disclosure plane — **the first plane in 103 passes whose open-source supply belongs to the ADVERSARY, at 878 : 1; the star-sorted top of this plane is WRONG in two independent ways, one of them a nine-repository synthetic cluster created four days before this pass; and a controlled CJK test shows GitHub does not treat a two-character Chinese query as a phrase at all**
 
 **The plane.** The duty on a seller of live-event tickets: who may resell and at what price, keeping

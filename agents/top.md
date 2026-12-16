@@ -9324,3 +9324,124 @@ discharge.
 itself as an *agent*, while the adversarial tier self-describes as 抢票 (*grab-ticket*) software
 throughout. **The agentic vocabulary on this plane belongs to the attacker — the first plane in this
 KB where that is true.**
+
+---
+
+## Pass 104 (2026-12-16) — the video-viewing-records privacy plane: **every tool with adoption is on the viewer's side of the table**
+
+> **Plane:** disclosure of an identified person's video-viewing records to a third party — the US
+> **VPPA**, the third-party tags on the playback page, and consent-gating of playback telemetry.
+> Sealed in `compose/predictions_pass104.md` at **2026-12-16T10:38:24Z**, before the first search.
+> **Every row verified this pass** via `search/repositories` (`repo:owner/name` as an existence
+> gate), with **licence bytes read from `raw.githubusercontent.com`** wherever the API returned
+> `NOASSERTION` or `NONE`. ⭐ and fork counts are point-in-time.
+> **`s:f`** is the star:fork ratio — pass 103's synthetic-repository detector. Its gate (`< 2.0` ⇒
+> hold out of the data until inspected) is applied to every row; **see the gate's failure below.**
+
+### Tier A — strictly on-plane under the sealed inclusion boundary
+
+The boundary declared at sealing: **primary purpose is (a) detecting/inventorying third-party
+tags on pages that serve video, (b) consent-gating playback telemetry before egress, or (c)
+auditing disclosure of video-viewing records.** General analytics, general CMPs, general ad
+blockers and player SDKs are **excluded** — and that exclusion is doing real work, as Tier B shows.
+
+| Tool | Repo | Licence (verified) | ⭐ | Forks | s:f | Last push | What it does |
+|---|---|---|---|---|---|---|---|
+| OpenWPM | [openwpm/OpenWPM](https://github.com/openwpm/OpenWPM) | **GPL-3.0** — API said `NOASSERTION`; 36,674 B reading `OpenWPM: Copyright © 2021 Steven Englehardt / Licensed GPL v3` | 1,432 | 337 | 4.25 | 2026-10-13 | The web-privacy **measurement** framework. Instruments Firefox at scale to record what every third party receives. The reference instrument for this plane and **the highest-starred strictly on-plane repo on Earth**. |
+| Exodus | [Exodus-Privacy/exodus](https://github.com/Exodus-Privacy/exodus) | **AGPL-3.0** | 833 | 78 | 10.68 | 2026-12-15 | Platform that **audits the trackers embedded in Android applications** — the mobile half of the same duty, which is where most streaming viewing actually happens. |
+| Blacklight collector | [the-markup/blacklight-collector](https://github.com/the-markup/blacklight-collector) | **GPL-3.0** (35,148 B, full GPLv3 text) | 246 | 46 | 5.35 | 2026-09-03 | The engine behind The Markup's Blacklight: visits a page and reports its trackers, session recorders and **third-party cookies**. The closest existing thing to a publisher-facing audit. |
+| Privacy Pioneer | [privacy-tech-lab/privacy-pioneer](https://github.com/privacy-tech-lab/privacy-pioneer) | 🔴 **CC BY-NC-SA 4.0** — API said `NOASSERTION`; 725 B. **NON-COMMERCIAL: not usable in a client deliverable** | 37 | 4 | 9.25 | 2026-12-16 | Browser extension that analyses the traffic of visited sites and tells the user what personal data left. Actively pushed. |
+| GPC Web Crawler | [privacy-tech-lab/gpc-web-crawler](https://github.com/privacy-tech-lab/gpc-web-crawler) | **MIT** | 14 | 5 | 2.80 | 2026-12-15 | Crawls sites to test **whether they honour the Global Privacy Control signal**. The only repo found that measures *compliance* rather than *exposure*. |
+| Tracker Watch | [joseasenjo/tracker-watch](https://github.com/joseasenjo/tracker-watch) | 🔴 **PolyForm Noncommercial 1.0.0** for the code, **CC BY 4.0** for the published data, **MIT for everything up to tag `last-mit-2026-10-14`** — API said `NOASSERTION`; 6,936 B. **See the licence headline.** | 0 | 0 | n/a | 2026-12-16 | **Passive, reproducible measurement of third-party tracking on NEWS WEBSITES.** The only media-specific instrument on the plane. Found only by `sort=updated`; invisible by stars. |
+| tracker-audit | [Trysac/u289-tracker-audit](https://github.com/Trysac/u289-tracker-audit) | **MIT** (1,069 B) | 0 | 0 | n/a | 2026-12-02 | TypeScript library auditing HTML for third-party **script, pixel, iframe and inline-snippet** trackers. README names the exact problem: scripts *"added by tag managers"* that *"load before any consent"*. **No runtime dependencies, Node 20+, CI configured.** |
+| WTDetect | [icespite/WTDetect](https://github.com/icespite/WTDetect) | **MIT** | 2 | 0 | n/a | 2024-08-08 | Third-party website-tracking detection framework for **Android** applications. **2 years stale** — recorded for completeness, not recommended. |
+| consent-vs-implicit-tracking | [Yellowpeach0228/consent-vs-implicit-tracking](https://github.com/Yellowpeach0228/consent-vs-implicit-tracking) | 🔴 **NONE** — no licence file. **Not usable.** | 0 | 0 | n/a | 2026-04-08 | Research pipeline comparing third-party script behaviour on consent-based vs implicit-tracking sites: Tranco input, banner classification, instrumented Accept/Reject/Baseline visits. Methodologically the best-specified artefact here and **legally unusable**. |
+
+**Nine rows. Nine real repositories. No padding, and the count is stated because three of them have
+zero stars** — on this plane a zero-star repository is often the only one that is both permissive
+and on-plane.
+
+### Tier B — the adjacent tier the boundary EXCLUDES, recorded because it is where all the mass is
+
+These are **not** on-plane under the sealed boundary (general blockers and filter lists, not scoped
+to video and not measurement instruments). They are recorded because **the whole point of this pass
+is the ratio between this table and the one above it.**
+
+| Tool | Repo | Licence (verified) | ⭐ | Forks | s:f | Note |
+|---|---|---|---|---|---|---|
+| uBlock Origin | [gorhill/uBlock](https://github.com/gorhill/uBlock) | **GPL-3.0** | 70,290 | 4,491 | 15.65 | The single largest artefact anywhere near this plane. |
+| uAssets | [uBlockOrigin/uAssets](https://github.com/uBlockOrigin/uAssets) | **GPL-3.0** | 6,203 | 1,069 | 5.80 | The filter lists uBlock consumes. |
+| Consent-O-Matic | [cavi-au/Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | **MIT** — API said `NOASSERTION`; **1,186 B of genuine MIT**. A metadata-only census discards a 4,371★ permissive asset. | 4,371 | 228 | 19.17 | Automatically answers cookie popups per the user's preferences. |
+| Privacy Badger | [EFForg/privacybadger](https://github.com/EFForg/privacybadger) | **GPL-3.0** — API said `NOASSERTION`; 39,432 B opening `Privacy Badger Copyright © 2015 Electronic Frontier Foundation` | 3,913 | 439 | 8.91 | EFF's heuristic tracker blocker. |
+| Brave core | [brave/brave-core](https://github.com/brave/brave-core) | **MPL-2.0** | 3,867 | 1,633 | 2.37 | 🔴 MPL is copyleft **per file**, which decides whether a proprietary module above it is viable. |
+| EasyList | [easylist/easylist](https://github.com/easylist/easylist) | 🔴 **NO LICENCE FILE AND NO LICENCE TEXT IN THE REPOSITORY** — see the licence headline | 3,252 | 940 | 3.46 | The filter list most of the web's blocking is built on. |
+| Energized Protection | [EnergizedProtection/block](https://github.com/EnergizedProtection/block) | **MIT** | 2,842 | 213 | 13.34 | Large MIT host-level blocklist, pushed 2026-12-16. |
+| notracking hosts | [notracking/hosts-blocklists](https://github.com/notracking/hosts-blocklists) | 🔴 **NO LICENCE FILE** | 2,300 | 140 | 16.43 | **Stale since 2023-06-26.** |
+| lightswitch05 hosts | [lightswitch05/hosts](https://github.com/lightswitch05/hosts) | **Apache-2.0** | 1,526 | 78 | 19.56 | 🔴 **Stale since 2023-11-17** — the only large permissive list here, and it is three years cold. |
+| DuckDuckGo tracker blocklists | [duckduckgo/tracker-blocklists](https://github.com/duckduckgo/tracker-blocklists) | 🔴 **CC BY-NC-SA 4.0** — API said `NOASSERTION`; 250 B. **NON-COMMERCIAL** | 260 | 143 | **1.82** | ⚠️ **Trips pass 103's gate. See below — it is a FALSE POSITIVE.** |
+| NextDNS blocklists | [nextdns/blocklists](https://github.com/nextdns/blocklists) | 🔴 **NO LICENCE FILE** | 157 | 48 | 3.27 | Definitions behind a commercial resolver. |
+
+### 🔴 The inherited star:fork detector FAILED here, and it failed for a structural reason
+
+Pass 103 validated the star:fork detector with **zero overlap** between organic (3.68–11.43) and
+synthetic (0.00–1.43) repositories, and handed the fleet a gate: **hold anything below 2.0 out of
+the data until inspected.** Applied to **this table**, the gate flagged **three** rows —
+`duckduckgo/tracker-blocklists` (1.82), and the two zero-star/zero-fork repos whose ratio is
+undefined. **All three were inspected. All three are genuine.** Across the **whole plane** it flagged
+**five** (see `repos/foundations.md` for the other two) and **all five are genuine**, so it found
+**zero** synthetic repositories here. 📌 **The gate's false-positive rate on this plane is 5 of 5
+flagged, against zero overlap on pass 103's plane** — and the mechanism is visible:
+**a curated DATA repository is forked in order to be CONTRIBUTED TO or CONSUMED, while a program is
+forked in order to be MODIFIED, so a healthy list carries forks a healthy program never would.**
+⇒ **The detector was validated on a plane of programs and applied to a plane of data. It is sound as
+an INSPECTION TRIGGER — which is exactly how pass 103 worded it — and it is not sound as a verdict.
+Read as written, it worked; read as a filter, it would have deleted DuckDuckGo's blocklists.**
+
+### 🔴 Licence headline — a FIFTH and a SIXTH licence state, both new to this KB
+
+healthcare `c44` recorded three licence states (file present / file absent / **declared only in
+README prose**). Pass 103 added a fourth (**AGPL plus section 7 Additional Terms**). This plane adds
+two more, and both are in the top ten by stars:
+
+**FIFTH — the licence is delegated OFF-REPOSITORY by URL.** `easylist/easylist` (3,252★) has **no
+licence file**, the API returns `NONE`, and its README's `## Licence` section contains exactly one
+instruction: *"Visit easylist.to/pages/licence.html."* 🔴 **The licence of the filter list that most
+of the web's ad blocking is built on is not in the artefact at all. It lives on a website that can
+change without a commit, and a consumer who vendors the list gets no copy of its terms.**
+⚠️ **This session could not read that page — `easylist.to` is outside its allowed network domains,
+so no licence is asserted here.** 📌 **And the inability to read it is the finding, not an excuse: a
+licence stored outside the repository is a licence the consumer may simply be unable to obtain.**
+
+**SIXTH — split licensing BY ARTEFACT TYPE inside one repository, anchored to a git tag.**
+`joseasenjo/tracker-watch` reports `NOASSERTION` and its 6,936 B licence says all of the following
+at once: the **source** is **PolyForm Noncommercial 1.0.0** from **15 October 2026** (commercial
+licences by email); the **published data** is **CC BY 4.0**; the **vendored filter lists** keep their
+own licences; the **name and logo** are not licensed at all; an **additional permission** lets any
+organisation, *"including a media outlet,"* freely *use* the published builds, site and data but not
+copy, modify, redistribute, host or build a service on them; and 🥇 **the MIT grant on every version
+up to the commit tagged `last-mit-2026-10-14` is expressly NOT withdrawn.**
+📌 **That tag is the single most actionable line in this pass. `git checkout last-mit-2026-10-14`
+yields an MIT-licensed tracker-measurement tool for news sites, lawfully, forever — and the GitHub
+API's one-word `NOASSERTION` conceals it completely.**
+📌 **And note which half is free: the DATA is permissive and the SOFTWARE is not. An advocate author
+monetises the tool and frees the measurements, because the advocacy is served by the numbers
+spreading. That is the licence signature of the ADVOCATE-DOMINANT arm, and it is the reverse of
+every vendor on this plane.**
+
+### Generative-media repos verified this pass (off-plane, but the aggregators were measurably wrong)
+
+Recorded here because the verification result is itself data — see `repos/trending.md` for the
+reliability measurement.
+
+| Tool | Repo | Licence | ⭐ | Forks | s:f | Last push | Note |
+|---|---|---|---|---|---|---|---|
+| OpenMontage | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** | 88,861 | 12,147 | 7.31 | 2026-12-16 | Video creation and editing with AI agents. **AGPL: not a base for client-delivered software.** A secondary source put this at *"about 63K"* — **off by 41%.** |
+| OpenShorts | [mutonby/openshorts](https://github.com/mutonby/openshorts) | **MIT** | 10,614 | 2,262 | 4.69 | 2026-12-15 | Turns long video into vertical 9:16 clips. **The largest genuinely permissive generative-media asset verified this pass.** |
+| FlyCut Caption | [x007xyz/flycut-caption](https://github.com/x007xyz/flycut-caption) | **MIT** — API said `NOASSERTION`; 1,758 B | 1,787 | 237 | 7.54 | 2026-12-08 | React subtitle-editing component with AI speech recognition. |
+| OpenShorts plugin | [mutonby/openshorts-plugin](https://github.com/mutonby/openshorts-plugin) | **MIT** | 142 | 17 | 8.35 | 2026-10-19 | The same pipeline exposed as a Claude plugin — an agent-callable clipping tool. |
+| Streamo | [maifoundations/Streamo](https://github.com/maifoundations/Streamo) | **Apache-2.0** | 96 | 2 | 48.00 | 2026-11-12 | Streaming video **instruction tuning** — permissive work on the live-video-understanding frontier. |
+
+🔴 **`open-director`, reported by an aggregator as "an open-source AI video studio", DOES NOT EXIST.**
+`open-director in:name` sorted by stars returns `APIs-guru/openapi-directory`, an Azure
+Active-Directory sample and `OpenDirectoryDownloader`. **A 404 is not a finding and it is not
+written up as one.**

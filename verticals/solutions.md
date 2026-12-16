@@ -5367,3 +5367,49 @@ precondition pass 101's `R101-1` names for an open supply of ~0. **The open-sour
 attack and the commercial world supplies the defence, and the statute lands on the party that must
 buy the defence.** That asymmetry is the single most quotable sentence available for a ticketing
 engagement, and it is measured in `agents/top.md` at **878 : 1**.
+
+---
+
+## Pass 104 (2026-12-16) — the publisher stack this duty actually lands on
+
+> The video-viewing-records duty does not land on a "privacy platform". It lands on **the CMS, the
+> player, the commenting system and the analytics install a publisher already runs**. These are the
+> systems a Globant engagement will find in place, so their licences decide what can be modified.
+> All rows verified this pass; licence bytes read where the API returned `NOASSERTION`.
+
+| Platform | Repo | Licence (verified) | ⭐ | Forks | s:f | Last push | Role on this plane |
+|---|---|---|---|---|---|---|---|
+| **Wagtail** | [wagtail/wagtail](https://github.com/wagtail/wagtail) | ✅ **BSD-3-Clause** | 20,754 | 4,765 | 4.36 | 2026-12-15 | Django CMS. 🥇 **The ONLY permissively-licensed platform in this table, and therefore the only one a client's proprietary consent logic can be built directly into.** If a publisher stack is being chosen rather than inherited, this is the choice that keeps the egress gate in-process. |
+| **Matomo** | [matomo-org/matomo](https://github.com/matomo-org/matomo) | **GPL-3.0** | 22,100 | 2,951 | 7.49 | 2026-12-16 | Self-hosted analytics. **The standard answer to "stop sending viewing data to a third party"** — self-hosting removes the *disclosure to a third party* that the VPPA, the APPI and the ANPD guidance all turn on. 🔴 GPL-3.0: deploy it, do not embed it. |
+| **MediaCMS** | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 🔴 **AGPL-3.0** | 5,213 | 992 | 5.25 | 2026-12-15 | Full video and media CMS. **AGPL reaches across the network**, so a hosted service built on it inherits the obligation — the single most consequential licence fact for a SaaS-shaped engagement. |
+| **Coral** | [coralproject/talk](https://github.com/coralproject/talk) | ✅ **Apache-2.0** — API said `NOASSERTION`; **552 B** reading `Copyright 2025 Vox Media, Inc / Licensed under the Apache License, Version 2.0` | 2,012 | 374 | 5.38 | 2026-12-15 | Vox Media's commenting platform. 📌 **A metadata-only census would have discarded a 2,012★ Apache-2.0 publisher asset.** Commenting is an identified-user surface sitting on the same page as the video, so it is inside the duty's blast radius. |
+| **Superdesk** | [superdesk/superdesk](https://github.com/superdesk/superdesk) | 🔴 **AGPL-3.0** | 760 | 235 | 3.23 | 2026-12-16 | End-to-end news creation, production and curation — the only system here built around **editorial production** rather than pages. Attractive to independent and non-profit outlets precisely because there is no enterprise licence cost; **the cost is the AGPL instead.** |
+| **Owncast** | [owncast/owncast](https://github.com/owncast/owncast) | ✅ **MIT** | 11,760 | — | — | — | Self-hosted live streaming. Already recorded in this file; **re-verified at 11,760★ MIT this pass** because on this plane "self-hosted" is a compliance posture, not just a cost posture. |
+| **Oryx (SRS Stack)** | [ossrs/oryx](https://github.com/ossrs/oryx) | ✅ **MIT** | 905 | — | — | — | All-in-one live streaming and WebRTC. Re-verified at 905★ MIT. Same argument as Owncast. |
+
+### 🔴 The licence shape of the publisher stack, stated plainly
+
+**Permissive: Wagtail (BSD-3), Coral (Apache-2.0), Owncast (MIT), Oryx (MIT).
+Copyleft: Matomo (GPL-3.0), MediaCMS (AGPL-3.0), Superdesk (AGPL-3.0).**
+
+📌 **The split is not random and it is useful: the permissive half is the GENERIC layer (a CMS, a
+comment widget, a stream server) and the copyleft half is the MEDIA-SPECIFIC layer (an editorial
+production system, a video CMS, an analytics suite).** This is the same law `repos/foundations.md`
+records for M&E generally — *the pipeline and standards layer is permissive, the turnkey platform
+layer is copyleft* — and this pass confirms it a second time on a completely different plane.
+⇒ **The reusable consequence: the closer a platform is to the industry's actual workflow, the more
+likely its licence forbids building a product on it. Budget for the AGPL conversation in the
+discovery phase, not in legal review.**
+
+### The self-hosting argument, which is this plane's real vertical play
+
+🥇 **Every regime censused this pass turns on a disclosure to a THIRD PARTY.** The VPPA prohibits
+*disclosure*; APPI Article 31 governs *provision to a recipient*; the Telecommunications Business
+Act governs *external transmission*; the ANPD's legitimate-interest route collapses the moment data
+is *combined with other tracking*. 📌 **Self-hosting the analytics does not mitigate the risk — it
+removes the element of the offence.** Matomo (GPL-3.0, deployed not embedded) or Umami (MIT, already
+in `agents/top.md` at 40,690★) on the publisher's own infrastructure converts a four-jurisdiction
+compliance problem into an infrastructure problem, **and the infrastructure problem is one a studio
+can quote with confidence while the compliance problem is one no vendor can honestly fix.**
+🔴 **It is not free: the publisher loses the vendor's benchmarking cohort and its ad-tech
+integrations, and someone must now run the thing. Say both halves.**

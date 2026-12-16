@@ -12664,3 +12664,87 @@ nine as this plane's leading assets, above every genuine compliance repository o
 (support tickets) · `#188` `抢票` (CJK unigram split) · `#189` `scalper` (GPU/console restock) ·
 `#190` `12306` (railway, not live events) · `#191` `"fair ticketing"` (spin-latch primitives in
 systems code) · `#192` `resale` (general e-commerce resale).
+
+---
+
+## Pass 104 (2026-12-16) — the industry's flagship 2026 capability is the exact mechanism whose liability just expanded
+
+### 1. 🥇 The collision, and it is seven days old
+
+Two things happened in 2026 that the industry is discussing in separate rooms.
+
+**Room one — the capability.** The 2026 M&E outlooks converge on **AI-native content packaging**:
+EY describes platforms *automatically generating multiple versions of promos, previews and layouts
+based on user context*, and one TV forecast expects *smarter, automated, highly personalised TV
+experiences built for scale*. Deloitte notes gen-AI lowering the barrier to creation across the
+industry. Concrete adoption numbers from the same cycle: **Netflix disclosed roughly 300 titles that
+touched generative-AI workflows in the first half of 2026 alone**, and **Google invested $75M in A24
+in June 2026** to co-develop AI filmmaking tools. ⚠️ **Both figures are reported in secondary
+consulting commentary and are not verified against primary filings.**
+
+**Room two — the liability.** On **9 December 2026** the **US Supreme Court decided _Salazar v.
+Paramount Global_ 9–0**, holding that subscribing to **any** good or service from a video tape
+service provider makes a person a **"consumer"** under the **Video Privacy Protection Act**.
+
+📌 **These are the same thing.** *"Layouts based on user context"* is a per-viewer inference built
+from viewing behaviour, and the moment any of that behaviour reaches a third-party tag it is the
+disclosure the VPPA governs — now with a class definition that includes **the newsletter subscriber
+who never watched anything**. **The industry has spent 2026 building a personalisation capability
+whose data flow a 1988 statute has just been read to cover more broadly than at any point in its
+history.** 🔴 **No 2026 M&E outlook consulted mentions the VPPA.**
+
+### 2. The expectation gap is measured, and it points the same way
+
+Adobe's 2026 survey of **~3,000 executives and practitioners and ~4,000 consumers** found that
+**38% of M&E organisations** believe consumers are ready for fully agentic experiences against
+**21% of consumers** — a **17-point gap**, with media companies on the optimistic side. Fewer than a
+third have agentic AI embedded organisation-wide. 📌 **Read beside _Salazar_ and the Korean TikTok
+decision, the gap is not a marketing problem. Both of this year's enforcement headlines turn on a
+user who was given no real choice — the PIPC's own words were "Users were never given a real
+choice." The 17 points are the distance between what the industry thinks it has consent for and
+what its audience thinks it gave.**
+
+### 3. The supply asymmetry, quantified — and it is a new arm shape
+
+Measured this pass with `search/repositories`, the compliance side of this duty is empty:
+`"VPPA" compliance` **1** · `"VPPA" audit` **1** · `"consent gate" video player` **0** ·
+`"privacy by design" video streaming` **0** · `"pixel governance"` **1**. Against that, the
+viewer-side tier runs to roughly **101,000★** (uBlock Origin 70,290, uAssets 6,203, Consent-O-Matic
+4,371, Privacy Badger 3,913, Brave 3,867, EasyList 3,252, Energized 2,842, notracking 2,300,
+lightswitch05 1,526, OpenWPM 1,432, and the rest).
+
+📌 **`R104-2`, a fifth arm shape for this fleet: where the obligee and the adversary are THE SAME
+ENTITY, open supply appears on the BENEFICIARY's side.** Nobody writes a tool to help a publisher
+*stop* disclosing, because the publisher is the one choosing to disclose; the people who write tools
+here are the ones being disclosed about. Distinct from pass 102's **regulator/evidence** arm and pass
+103's **adversary-dominant** arm. ⇒ **Commercially: on this plane a studio is not competing with
+open source, it is competing with nothing. The flip side is that there is no community to borrow
+from either, and the one dataset that would help is non-commercial.**
+
+### 4. 🔴 What a six-week-old vendor guide gets wrong on this plane
+
+One compliance-vendor guide consulted this pass still states the Supreme Court **heard argument on
+14 October 2026 and has not ruled**. Every other source reports the **9 December** decision.
+📌 **The guide was accurate when written. On a plane moving this fast, a secondary source six weeks
+old does not merely lag — it inverts the holding, and a client reading it concludes the opposite of
+the law.** The operational rule for the studio: **on regulatory planes, cite the docket, the gazette
+or the regulator; never the guide.** The same caution applies to the figures this pass excluded —
+a single-sourced `$250M` Paramount exposure, and aggregator cookie-fine totals (**€325M Google**,
+**€150M Shein**) that no second source corroborated.
+
+### 5. Enforcement moved in 2026 and the ceiling moved with it
+
+| Date | Who | What | Why it matters here |
+|---|---|---|---|
+| 2026-02-12 | Korea, National Assembly | PIPA amendments passed; in force **2026-09-11** | **Up to 10% of TOTAL revenue** — **more than double the GDPR's 4%**, now the highest ceiling on Earth |
+| 2026-07 | Korea, PIPC | **TikTok, KRW 10.3bn (~US$7M)** | Behavioural data on ~**9.45M** users via **TikTok Pixel and Events SDK**, deployed by ~**71,000** Korean companies |
+| 2026-09-21 | EDPB | **Fining Guidelines 04/2026** | Harmonised **five-step** fine methodology across national DPAs |
+| 2026-10-22 | France, CNIL | **Fnac Darty €7M (SAN-2026-015)** | An app tracker **kept running after refusal** — the egress failure itself |
+| 2026-12-09 | US Supreme Court | **_Salazar v. Paramount Global_, 9–0** | **"Consumer"** now reaches any subscriber to any good or service |
+| 2026 | California AG | **Disney $2.75M** | Opt-outs not honoured across streaming services and devices (CCPA, not VPPA) |
+
+🔴 **Declared gaps, so that silence is not read as coverage: Canada** (PIPEDA and Quebec Law 25
+plainly reach this conduct; **no enforcement action located**) · **Mexico and Colombia** (searched,
+**nothing returned**, nothing asserted) · **no PIPC action against a streaming provider
+specifically** · **no Korean guidance on how the 2026 amendments treat cookies** · **China, India and
+Australia not reached this pass.**

@@ -10314,3 +10314,64 @@ duty itself.** Queries run: `"ticket resale"`, `"ticket scalping"`, `anti-scalpi
 `"all-in pricing"`, `"drip pricing"`, `抢票`, `"抢票"`, `大麦 抢票`, `实名制 购票`, `매크로 티켓`. **No
 foundational library exists anywhere for fee disclosure, for resale-price-cap enforcement, or for
 purchase-limit attestation** — the three things the 2026 statutes actually require.
+
+---
+
+## Pass 104 (2026-12-16) — the video-viewing-records privacy plane: the standards and data layer
+
+> **The finding that shapes this section, and it is a procurement finding before it is a technical
+> one:** on this plane the **data is the foundation** — a tracker census, not a codec — and **the two
+> richest datasets are both NON-COMMERCIAL**. Everything a client would most want to build on is the
+> thing it is least allowed to build on.
+> All rows verified this pass; licence bytes read wherever the API returned `NOASSERTION` or `NONE`.
+
+### The data layer — and read the licence column before the star column
+
+| Repo | Licence (verified) | ⭐ | Forks | s:f | Last push | What it is |
+|---|---|---|---|---|---|---|
+| [duckduckgo/tracker-radar](https://github.com/duckduckgo/tracker-radar) | 🔴 **CC BY-NC-SA 4.0** — API said `NOASSERTION`; **251 B** reading `Copyright 2020 Duck Duck Go, Inc. Licensed under the CC BY-NC-SA 4.0 license` | 1,756 | 279 | 6.29 | 2026-12-07 | **The richest open dataset of top third-party web domains with behavioural metadata** — who tracks, on what share of sites, by what technique. **The single most valuable artefact on this plane, and NON-COMMERCIAL.** |
+| [duckduckgo/tracker-blocklists](https://github.com/duckduckgo/tracker-blocklists) | 🔴 **CC BY-NC-SA 4.0** (250 B) | 260 | 143 | **1.82** | 2026-12-04 | The blocklists derived from Tracker Radar. **Same restriction, same owner.** |
+| [easylist/easylist](https://github.com/easylist/easylist) | 🔴 **No licence file; README delegates to an external URL** | 3,252 | 940 | 3.46 | 2026-12-16 | The filter subscription (EasyList, **EasyPrivacy**, EasyList Cookie, Fanboy's lists) most blocking is built on. Its README confirms it covers **"Pre/mid/end video ads"** and **"Consent messages"**, so it is squarely media-relevant — and its terms are not in the repository. |
+| [uBlockOrigin/uAssets](https://github.com/uBlockOrigin/uAssets) | **GPL-3.0** | 6,203 | 1,069 | 5.80 | 2026-12-16 | Filter lists for uBlock Origin and uBO Lite. Copyleft, but **present and readable**, which is more than the list above manages. |
+
+### The specification and engine layer
+
+| Repo | Licence (verified) | ⭐ | Forks | s:f | Last push | What it is |
+|---|---|---|---|---|---|---|
+| [brave/adblock-rust](https://github.com/brave/adblock-rust) | **MPL-2.0** | 3,018 | 279 | 10.82 | 2026-12-16 | Brave's Rust filter engine — the **matcher** you would embed to evaluate a request against a list. 🔴 **MPL is copyleft PER FILE**: a proprietary module beside it is viable, a modified file is not. That distinction is the whole architectural decision. |
+| [InteractiveAdvertisingBureau/iabtcf-es](https://github.com/InteractiveAdvertisingBureau/iabtcf-es) | **Apache-2.0** | 155 | 102 | **1.52** | 2026-11-03 | The **official** IAB tool suite for the Transparency & Consent Framework — encode and decode the TC string. ⚠️ **Trips pass 103's gate at 1.52 and is plainly genuine.** The only **permissively-licensed, officially-maintained** consent primitive located on this plane. |
+| [InteractiveAdvertisingBureau/Global-Privacy-Platform](https://github.com/InteractiveAdvertisingBureau/Global-Privacy-Platform) | 🔴 **NONE** — no licence file | 129 | 53 | 2.43 | 2026-11-04 | The GPP specification — the successor meant to carry US state signals alongside TCF. **A specification a client must implement, published without licence terms.** |
+| [mozilla/standards-positions](https://github.com/mozilla/standards-positions) | **MPL-2.0** | 764 | 89 | 8.58 | 2026-12-16 | Where a browser engine states publicly whether it will implement a web standard. **Use it as a forecasting instrument**: it is the cheapest early signal that a privacy API will or will not exist in two years. |
+| [w3c/dnt](https://github.com/w3c/dnt) | 🔴 **NOASSERTION**, archive | 13 | 16 | **0.81** | 2021-09-01 | **Archive of the Do Not Track deliverables.** 🔴 **Recorded as a warning, not a dependency: this is what a voluntary, unenforced header looks like five years after everyone stopped sending it.** Dead since 2021-09-01. |
+
+**Nine rows across the two tables. Nine real repositories.** 🔴 **One intended row was dropped
+because it could not be verified:** `privacycg/gpc-spec` returned a `422` from
+`search/repositories` (does not exist or is not reachable by this session), so **the Global Privacy
+Control specification is NOT given a URL here**, although `privacy-tech-lab/gpc-web-crawler` (MIT,
+in `agents/top.md`) measures compliance with that signal and **is** verified.
+
+### 🔴 The star:fork gate, plane-wide verdict
+
+Combining both files: the gate flagged **five** repositories on this plane —
+`duckduckgo/tracker-blocklists` (1.82), `iabtcf-es` (1.52), `w3c/dnt` (0.81), and two with zero
+stars and zero forks. **All five were inspected. None is synthetic.** 📌 **Zero true positives, five
+false positives, against zero overlap on pass 103's plane.** The flag on `w3c/dnt` was nonetheless
+*useful* — not as a synthetic signal but as a **staleness** signal, since an archived spec accretes
+forks and stops accreting stars. ⇒ **The ratio measures "forked more than starred", and that has at
+least three causes: synthetic inflation (pass 103), curated data (here), and abandonment (`w3c/dnt`).
+Pass 103 read one cause off one plane. It is an inspection trigger with three meanings, not a
+detector with one.**
+
+### What this means for an engagement
+
+1. **You cannot ship DuckDuckGo's data.** Tracker Radar is the best thing here and **CC BY-NC-SA 4.0
+   forbids the commercial use a client deliverable is.** Plan either a licence conversation with
+   DuckDuckGo or an **own-census** built with OpenWPM — which is **GPL-3.0**, so it runs as a
+   separate measurement service, never as a linked library inside a proprietary product.
+2. **The only clean permissive primitives on the whole plane are small:** `iabtcf-es` (Apache-2.0,
+   155★), `gpc-web-crawler` (MIT, 14★) and `u289-tracker-audit` (MIT, 0★). 📌 **That is the entire
+   permissive foundation. Three repositories, 169 stars between them, against ~101,000 stars of
+   copyleft and non-commercial supply above them.**
+3. 🔴 **Two specifications a client is obliged to implement — IAB GPP and, as far as this session
+   could verify, GPC — ship with no licence file at all.** Implementing an unlicensed specification
+   is routine and nobody flags it; **say it out loud at the outset rather than mid-engagement.**

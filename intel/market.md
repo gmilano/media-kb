@@ -3465,6 +3465,54 @@ written for the wrong decade.**
 
 🔴 **Canada: absent from every source consulted. Declared gap, not coverage.**
 
+### Pass 104 (2026-12-16) — the video-viewing-records privacy layer in North America
+
+🥇 **The newest hard fact in this entire KB is seven days old.** On **9 December 2026** the
+**US Supreme Court decided _Salazar v. Paramount Global_ 9–0**, holding that a person is a
+**"consumer"** under the **Video Privacy Protection Act** if they rent, purchase or **subscribe to
+_any_ good or service** from a video tape service provider — **not only to video**. The Court
+expressly did **not** reach standing or the statute's other elements, so those defences survive.
+📌 **Consequence a client must hear in the first meeting: a newsletter subscriber who never
+watched anything is now inside the class.** Every media business that mixes video with
+non-video products — which is every media business — just had its potential class size
+redefined upward by an instrument it cannot negotiate with.
+
+**Volume, and it is the enforcement mechanism.** **More than 4,800 VPPA cases were filed between
+February 2022 and 17 June 2026.** 2026 itself saw a **decline** in filings, which commentators read
+as plaintiffs **waiting for _Salazar_** rather than as the wave receding. Named media defendants
+include **Hearst TV, Inc.** Pixel-tracking is the dominant theory: the **Meta Pixel** and
+third-party analytics on pages that serve video.
+
+**Adjacent regulator action, which is a different lever.** The **California Attorney General**
+fined **Disney $2.75M** for failing to apply consumer **opt-out** requests across its streaming
+services and devices — a **CCPA** action, not a VPPA one. A separate private class action settled
+at **$2.72M** over a Meta Pixel sending video-viewing activity and identifiers to Facebook.
+
+⚠️ **SOURCE CONFLICT, PUBLISHED NOT AVERAGED.** One compliance-vendor guide states the Court
+**heard argument on 14 October 2026 and has not ruled**; every other source consulted reports a
+**9 December 2026** decision. The guide is **stale, not wrong at the time** — and that is the
+hazard worth naming: **on this plane a vendor guide six weeks old inverts the holding.** Cite the
+docket, not the guide. 🔴 **A `$250M` exposure figure against Paramount appears in exactly
+one source and is NOT relied on here.**
+
+🔴 **Canada: absent from every source consulted, for the second consecutive pass on a privacy-
+adjacent plane. Declared gap, not coverage.** PIPEDA and Quebec's Law 25 plainly reach this conduct;
+**no Canadian enforcement action on video-viewing disclosure was located**, and nothing is asserted.
+
+**Opportunities, North America.**
+
+1. **The per-jurisdiction egress gate.** Not a cookie banner. A **server-side allow/deny decision on
+   each playback-telemetry call**, keyed to the viewer's jurisdiction and consent state, with the
+   decision **logged as evidence**. Buyer: any publisher with video plus a subscription product.
+   The post-_Salazar_ class definition is the budget.
+2. **The retrospective pixel inventory.** What tags fired, on which video pages, for how long, and
+   what they received — reconstructed historically. **Litigation needs the past tense**, and no
+   open tool reconstructs it. This is the deliverable a defence counsel actually asks for.
+3. **The consent-provenance record.** _Salazar_ left the statute's other elements live, and
+   "informed written consent" is the one a publisher can actually win on. Buyer: legal, not
+   marketing — which changes who signs the statement of work.
+
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7412,6 +7460,56 @@ applies from the **2025-26** financial year. Consultation on the draft ran **202
 the scheme exists precisely because the 2021 **News Media Bargaining Code** let platforms escape
 obligations by **removing news from their services**.
 
+### Pass 104 (2026-12-16) — the video-viewing-records privacy layer in EMEA
+
+🥇 **The sealed prediction held, and the shape it reveals is the finding: NOT ONE EU MEMBER
+STATE HAS A VIDEO-VIEWING-RECORD STATUTE.** The identical conduct that generates 4,800 US lawsuits
+is reached in Europe **only** through **general GDPR and national ePrivacy consent law**, enforced
+by **administrative fine** rather than by private action. 📌 **For a Globant engagement this
+inverts the whole risk model: in North America the counterparty is a plaintiff class and the
+deliverable is evidence; in EMEA the counterparty is a regulator and the deliverable is a lawful
+configuration.** Same code, different artefact.
+
+**The single most useful holding on this plane, and it is EMEA's.** **Criteo was fined €40M** for
+dropping tracking cookies without valid consent, and **its defence that it relied on publishers to
+collect consent was rejected.** 📌 **That holding kills the commonest architecture in media
+ad-tech — "the publisher owns consent, we just receive the call" — and it is the single sentence
+that opens a conversation with any ad-tech vendor or broadcaster in Europe.**
+
+**2026 enforcement, publisher-side.**
+
+| Authority | Action | Amount | Date | Why it is on this plane |
+|---|---|---|---|---|
+| CNIL (FR) | Fnac Darty, **SAN-2026-015** | **€7M** | 2026-10-22 | An **app tracker kept running after the user refused** — refusal not honoured at the egress, which is exactly the playback-telemetry failure |
+| CNIL (FR) | **Recommendation on session replay** | — | 2026 | **Session replay requires prior consent and must be named on the banner's first layer** — session replay is routinely loaded on video pages by a tag manager |
+| Dutch DPA | 200+ websites | formal warnings | 2026 | Cookie-banner sweep; **monitoring increased since April** |
+| Dutch DPA | Kruidvat | **€600K** | 2026 | **Pre-ticked consent boxes** |
+| CNIL (FR) | Criteo | **€40M** | (earlier) | Publisher-delegation defence **rejected** |
+
+**Rule-of-the-road changes.** The **EDPB adopted Fining Guidelines 04/2026 on 21 September 2026**,
+harmonising a **five-step fining methodology** across national DPAs — so cookie-consent penalties
+become more predictable and more comparable between member states. 🔴 **The ePrivacy
+Regulation is STILL not adopted**, so **national** instruments govern: **France LCEN**, **Germany
+TDDDG** (ex-TTDSG), **Spain LSSI-CE**. A pan-EU "one consent configuration" is therefore
+**not available**, and anyone selling one is selling a defect.
+
+⚠️ **NOT RELIED ON.** Aggregator trackers in these results also carry **€325M (Google)** and
+**€150M (Shein)** cookie figures, and large Uber and Meta figures. **They were not corroborated
+across sources and are excluded.** Most EMEA sources on this plane are **compliance-vendor blogs**;
+the CNIL, Autoriteit Persoonsgegevens and EDPB publish primary texts and **those are what a contract
+should cite**.
+
+**Opportunities, EMEA.**
+
+1. **The Criteo-proof receiver.** An ad-tech or measurement component that **verifies consent at the
+   point of receipt** rather than trusting the caller. The fine already exists; the architecture
+   that answers it does not ship anywhere open.
+2. **Session-replay governance on video pages.** CNIL has named the tool class explicitly. Buyer:
+   any European broadcaster or publisher running a replay vendor it has not inventoried.
+3. **The per-member-state consent matrix** as a maintained artefact, not a document — because LCEN,
+   TDDDG and LSSI-CE do not agree and the ePrivacy Regulation is not coming to fix it this year.
+
+
 ⇒ ***!!! **AUSTRALIA DELIBERATELY DOES NOT ASK WHAT NEWS WAS USED. The taxable quantity is the
 PLATFORM's ad revenue. An engagement that builds a news-usage measurement pipeline for this regime has
 built an unbillable product — the single most likely scope error on this plane.*** !!!*** The Australian
@@ -11243,6 +11341,65 @@ attribution above rests on repository language and platform target, not on decla
 3. **Korea is the enforcement-workflow opportunity.** A statute aimed at macros plus a zero-star
    citizen-reporting helper is the signature of **reporting capacity, not detection capacity**: the
    build is triage and evidence packaging for regulators, not another detector.
+
+### Pass 104 (2026-12-16) — the video-viewing-records privacy layer in APAC
+
+🥇🥇 **APAC WINS THIS PLANE ON BOTH AXES — THE ONLY STATUTE ON EARTH THAT BINDS THE
+RECEIVING PARTY, AND THE ONLY REGULATOR THAT HAS ACTUALLY FINED A VIDEO PLATFORM OVER A PIXEL.**
+
+**Japan runs the duty on TWO INDEPENDENT TRACKS, which no other region does.**
+
+| Track | Instrument | What it binds |
+|---|---|---|
+| Personal-data linkage | **APPI Article 31(1)** — *personally related information* (個人関連情報) | Where the provider **expects the recipient to link** cookie-type data to a person, the provider **may not provide it without confirming the individual consented** |
+| The transmission itself | **Telecommunications Business Act Article 27-12** — the **external transmission rule** | The **act of sending** information from a user's terminal to a third party, **regardless of whether it is personal data** |
+
+📌 **This is the structural point of the whole pass. Everywhere else the duty attaches to
+*personal data*; Japan attaches a second duty to the *transmission event*. A pixel that fires is
+regulated in Japan even when the data it carries would not be personal anywhere else.** A cookie ID
+that identifies nobody is generally **not** personal information under the APPI — it becomes so
+**on linkage**, e.g. after login. **So the APPI reaches the moment of login and the TBA reaches the
+moment of the request, and a compliant player must satisfy both.**
+
+⚠️ **SOURCE CONFLICT, PUBLISHED NOT AVERAGED.** One source states an APPI amendment bill
+**passed the Diet on 10 July 2026 and was promulgated on 17 July 2026**; another states it is **not
+yet in force**. Some vendor blogs further claim the amendment makes cookie identifiers explicitly
+"contactable data" — **that claim is uncorroborated by the legally-focused sources and is not
+relied on.** Verify against the **Personal Information Protection Commission** text before any
+contract language.
+
+**Korea holds the heaviest instrument on Earth, and it has already used it on this exact fact
+pattern.** In **July 2026 the PIPC fined TikTok KRW 10.3 billion (~US$7M)** for collecting
+**third-party behavioural data from about 9.45 million Korean users** for targeted advertising
+without clear notice — linking it to **device identifiers and accounts** to infer interests. **The
+named instruments are the TikTok Pixel and Events SDK, deployed by roughly 71,000 companies in
+Korea.** The finding was **consent bundling**: using the app required accepting personalised-ad
+tracking. The regulator's own words: *"Users were never given a real choice."*
+
+**And the ceiling moved.** PIPA amendments **passed the National Assembly on 12 February 2026** and
+the amended Act and Enforcement Decree **take effect 11 September 2026**, authorising administrative
+fines of **up to 10% of total revenue** in high-severity cases. 📌 **10% of TOTAL revenue is
+more than double the GDPR's 4% ceiling — Korea is now the most expensive jurisdiction on Earth to
+get this wrong.** Context from the same year: **KT KRW 53.979bn**, **Daekyo KRW 3.255bn**, and a
+record **Coupang KRW 624.681bn** breach fine.
+
+🔴 **Declared gaps.** **No PIPC action against a streaming provider specifically** was
+located, and **no Korean guidance on how the 2026 amendments treat cookies or behavioural
+advertising** was located. The TikTok decision is the nearest analogue and is treated as such, not
+as a streaming precedent. **China, India, Australia and the rest of APAC: not reached this pass.**
+
+**Opportunities, APAC.**
+
+1. **The two-track player for Japan.** A playback stack that gates on the **TBA transmission** test
+   *and* the **APPI linkage** test as separate decisions. **Nothing open implements either.** This is
+   the single most differentiated build on the plane, and it is unsellable by a local vendor that
+   only knows one track.
+2. **Consent-bundling remediation for Korea.** The TikTok holding says the user must be able to
+   refuse personalised tracking **and keep using the product**. That is a product-architecture
+   change, not a banner change — and at a 10%-of-revenue ceiling the business case writes itself.
+3. **Pixel-inventory for the ~71,000 Korean deployers** of one vendor SDK. The PIPC has already
+   established the theory; every one of those deployers now has the same unanswered question.
+
 
 ### LATAM
 
@@ -15215,6 +15372,57 @@ instruments on Earth and it is four months old.**
    penalties and there is not one line of open-source code in the region addressing any of it.** The
    regulatory layer is ahead of the engineering layer by a wide margin, which is the condition under
    which a studio sells a build rather than an integration.
+
+### Pass 104 (2026-12-16) — the video-viewing-records privacy layer in LATAM
+
+🥇 **THE ANTI-LATAM BIAS CORRECTION WAS APPLIED AND IT PAID.** The handoff reclassified this
+fleet's repeated under-calling of LATAM's statutory layer from *miss* to **BIAS** after four
+consecutive industries. This pass therefore **pre-registered that LATAM would NOT be empty** — and
+it is not. **But the correction must not overshoot, and the honest result is more interesting than
+either extreme: LATAM holds a real instrument and it is the only NON-BINDING one of the four
+regions.**
+
+**Brazil.** The **ANPD cookie guide** covers cookies and similar tracking technologies and sets out
+how LGPD principles, legal bases and consent conditions apply online. 🔴 **It dates from 2022
+and it is non-binding guidance, not a regulation.** The binding force comes from the LGPD itself,
+which reaches this disclosure **without any video-specific law** — exactly as predicted.
+
+📌 **The one line in it that is a BUILD rather than a policy.** The guidance treats
+**audience measurement as a possible legitimate-interest basis — but only where the data is not
+combined with other tracking and not used to form behavioural profiles.** Consent is favoured for
+advertising and profiling; legitimate interest is **hard to sustain** for third-party advertising,
+cross-site tracking, preference prediction or behavioural profiles. **That is a technical boundary,
+not a legal opinion: it asks for a measurement mode that can be SHOWN not to combine.** No open
+analytics stack can demonstrate non-combination today; it is asserted in a privacy policy. **A
+provable non-combination mode is a product, and Brazil is where it is required first.**
+
+**Institutional change.** The **ANPD became a permanent regulatory agency**, reported as **Law
+15.352 of 25 February 2026**. ⚠️ **SOURCE CONFLICT, PUBLISHED NOT AVERAGED:** one source reports
+the **EU adopted an adequacy decision for Brazil on 26 January 2026** with a matching ANPD decision;
+another states **ANPD had issued no adequacy decisions as of May 2026**. **These cannot both be
+right. Check the Official Gazette and the EU decision before putting either in a contract.** A
+practitioner claim that enforcement has pushed Brazil toward **two-tier banners with equal-prominence
+accept and reject** is recorded as a practitioner claim and **not verified against ANPD text**.
+
+🔴 **Declared gaps, and they are wide.** **Mexico (INAI and its successor authority) and
+Colombia (SIC): the search returned nothing on tracking rules for either, and nothing is asserted.**
+**No streaming-specific enforcement anywhere in LATAM was located.** Argentina, Chile and Peru: not
+reached this pass. 📌 **This is a thinner evidence base than the other three regions and it
+is labelled as such — the correction for past under-calling is to LOOK, not to inflate what looking
+returned.**
+
+**Opportunities, LATAM.**
+
+1. **The provable non-combination measurement mode.** Build audience measurement that can
+   **evidence** that it does not combine with other tracking and does not profile — because that is
+   the precise condition on which the ANPD's legitimate-interest route depends. Sells in Brazil on
+   compliance and everywhere else on cost, since it removes the consent dependency entirely.
+2. **The LGPD-first player configuration** as the regional default, with the NA evidence pack and the
+   EMEA consent matrix layered on for multinationals.
+3. 🔴 **The honest one: a mapping study.** For Mexico and Colombia this KB cannot presently
+   say what the rule is. **A two-week jurisdictional mapping is a legitimate first deliverable, and
+   saying so is better than selling a build on a rule nobody has read.**
+
 
 
 ## Globant positioning
@@ -22158,3 +22366,38 @@ and `gh api users/{login}` remains denied to this session (ninth consecutive pas
 adversarial tier is placed in APAC by PLATFORM TARGET (Damai, bilibili, Maoyan, Tmall) and repository
 language, not by author**. That is a weaker attribution than `healthcare` `c44`'s regulatory-term rule
 and it is labelled as such rather than presented as equivalent.
+
+
+## Pass 104 (2026-12-16) — cross-regional: one variable, four regions, and **four incompatible ENFORCERS rather than four incompatible rules**
+
+Pass 103 found four regions legislating **four mutually incompatible treatments** of one variable.
+🥇 **This plane produces a different and sharper shape: all four regions regulate the SAME
+variable — disclosure of what an identified person watched — and they agree substantively far more
+than pass 103's regions did. What differs is WHO ENFORCES, and that difference changes the
+deliverable more than any difference in the rule would.**
+
+| Region | Instrument type | Enforcer | Ceiling / exposure | What the client must be able to produce |
+|---|---|---|---|---|
+| **North America** | **Video-specific statute with a private right of action** (VPPA) + state consumer law | **Plaintiff classes**, and secondarily State AGs | **$2,500 per person**, statutory — class size is the multiplier | **Evidence of the past**: what fired, when, to whom |
+| **EMEA** | **General** data-protection and national ePrivacy law; **no video-specific statute in any member state** | **Administrative regulators** (CNIL, AP, EDPB methodology) | Fines; **EDPB 04/2026** five-step method | **A lawful configuration**, per member state |
+| **APAC** | **Two independent statutory tracks** (JP: APPI 31 linkage + TBA 27-12 transmission); KR: PIPA | **Administrative regulators** (PPC, PIPC) with the heaviest ceiling | **KR up to 10% of TOTAL revenue** from 2026-09-11 | **Two separate gating decisions**, plus unbundled consent |
+| **LATAM** | **Non-binding guidance** over a general statute (ANPD guide 2022 over LGPD) | ANPD, newly **permanent** (Law 15.352/2026, reported) | Least specified of the four | **Proof of non-combination** for the legitimate-interest route |
+
+📌 **Three consequences that only a global studio can act on.**
+
+1. **The four deliverables are not the same artefact and cannot be sequenced from one.** NA wants a
+   **historical evidence pack**, EMEA a **per-state lawful configuration**, APAC **two gates**, LATAM
+   a **non-combination proof**. A client told "we will make you compliant" is being mis-sold; a
+   client told "these are four different builds sharing one gate" is being told the truth.
+2. **The enforcement ceiling and the statutory specificity run in OPPOSITE directions.** The region
+   with the **most specific** instrument (NA, a statute naming video) has **no regulator-set
+   ceiling**; the region with the **least specific** (APAC/Korea, a general privacy act) has the
+   **highest ceiling on Earth**. 📌 **Specificity of the rule is therefore a terrible proxy
+   for size of the risk — and it is the proxy most compliance vendors sell on.**
+3. 🥇 **The one primitive all four need, which exists in open source NOWHERE ON EARTH:** a
+   **per-jurisdiction egress gate on playback telemetry that emits a verifiable decision record**.
+   Across every query run this pass, the compliance side of this plane returned **1 repository** for
+   `"VPPA" compliance`, **1** for `"VPPA" audit`, **0** for `"consent gate" video player` and **0**
+   for `"privacy by design" video streaming`. **Every single tool with real adoption is on the
+   viewer's side of the table, not the publisher's.** That asymmetry is the commercial finding of
+   this pass, and it is recorded as `R104-2` in `agents/trending.md`.

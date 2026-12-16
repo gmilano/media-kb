@@ -15918,3 +15918,157 @@ def control_is_valid_locally(token, kb_text):
 🔴 **Why `(3)` is in the gate and not in a footnote: the control `zzqqxx` returned 3 this pass, and
 all three hits were earlier passes publishing it as a control that had returned 0.** The KB's own
 transparency poisoned its own instrument, and only asserting controls *before* scanning caught it.
+
+---
+
+## Pattern 338 — The per-jurisdiction playback-telemetry egress gate
+
+**Numbering note:** computed as instructed from this file's true maximum —
+`grep -oE '^## Pattern [0-9]+' | grep -oE '[0-9]+' | sort -n | tail -1` returned **337**, so this
+pass numbers **338–341**.
+
+**Problem.** A publisher's video pages load third-party tags that transmit viewing behaviour. Four
+jurisdictions govern that transmission and **none of them agrees with the others about who
+enforces**, so a single consent banner cannot satisfy them. The duty is at the **egress**, not at
+the banner.
+
+**Why nothing open does this.** Measured this pass: `"consent gate" video player` → **0**,
+`"privacy by design" video streaming` → **0**, `"VPPA" compliance` → **1**. This is a build.
+
+**Recipe.**
+
+1. **Decision point, in-process.** Host the publisher on **[wagtail/wagtail](https://github.com/wagtail/wagtail)**
+   (**BSD-3-Clause**, 20,754★) — the only permissively-licensed platform in `verticals/solutions.md`,
+   so the gate can live **inside** the application rather than as a proxy beside it. On an inherited
+   AGPL stack (MediaCMS, Superdesk) the gate must be a **separate service**; that is a licence
+   decision, not an architecture preference.
+2. **Consent primitive.** Encode and decode consent state with
+   **[InteractiveAdvertisingBureau/iabtcf-es](https://github.com/InteractiveAdvertisingBureau/iabtcf-es)**
+   (**Apache-2.0**, 155★) — the only permissive, officially-maintained consent primitive on the
+   plane. For US state signals add the **GPP** encoding; 🔴 **IAB's GPP repository ships with no
+   licence file, so treat the spec as implementable and the repo as unvendorable.**
+3. **Four gates, not one configuration.** Key each egress decision on jurisdiction:
+   - **US** → was there **informed written consent**? Emit a decision record (step 4). Post-_Salazar_
+     the class includes non-video subscribers, so **gate the tag, not the player**.
+   - **EU** → per-member-state consent under **LCEN / TDDDG / LSSI-CE**, which do **not** agree;
+     and per CNIL, **session-replay tools require prior consent named on the banner's first layer**.
+   - **Japan** → **two independent tests**: the **TBA Art. 27-12** external-transmission test on the
+     request itself, and the **APPI Art. 31** linkage test at login. A pass on one is not a pass.
+   - **Brazil** → if relying on **legitimate interest** for audience measurement, the gate must
+     **prove non-combination** (Pattern 341).
+4. **Decision record.** Every allow/deny writes `{timestamp, jurisdiction, consent basis, tag, outcome}`
+   to an append-only log. 📌 **This is the deliverable North America actually buys** — the enforcer
+   there is a plaintiff class, and a class action is argued in the **past tense**.
+5. **Verify continuously** with **[privacy-tech-lab/gpc-web-crawler](https://github.com/privacy-tech-lab/gpc-web-crawler)**
+   (**MIT**, 14★) for GPC honouring, and Pattern 339 for the tag census.
+
+🔴 **Do not vendor DuckDuckGo's tracker data into this.** `tracker-radar` and `tracker-blocklists`
+are **CC BY-NC-SA 4.0** (licence bytes read this pass) and a client deliverable is commercial use.
+
+---
+
+## Pattern 339 — The retrospective pixel inventory, for counsel rather than marketing
+
+**Problem.** After _Salazar_, the question a media client is asked is not *"what fires today?"* but
+*"what fired on our video pages for the last four years, and what did it receive?"* No open tool
+answers the past-tense question.
+
+**Recipe.**
+
+1. **Point-in-time census.** Run **[the-markup/blacklight-collector](https://github.com/the-markup/blacklight-collector)**
+   (**GPL-3.0**, 35,148 B verified, 246★) across the video URL set — it reports trackers, session
+   recorders and third-party cookies per page.
+2. **Scale and depth.** Where Blacklight is a probe, **[openwpm/OpenWPM](https://github.com/openwpm/OpenWPM)**
+   (**GPL-3.0** — API says `NOASSERTION`, the 36,674 B file says *"Licensed GPL v3"*, 1,432★) is the
+   instrument: it records what every third party actually received, at crawl scale.
+   🔴 **Both are GPL-3.0 ⇒ run them as a measurement SERVICE that emits reports. Do not link either
+   into a product.** That single constraint shapes the whole engagement.
+3. **In-application detection.** Embed **[Trysac/u289-tracker-audit](https://github.com/Trysac/u289-tracker-audit)**
+   (**MIT**, 1,069 B, 0★, zero runtime dependencies, Node 20+) in CI to fail a build that introduces
+   a script, pixel, iframe or inline snippet before consent. 📌 **It is MIT and it has zero stars —
+   on this plane that combination is normal, and it is the only on-plane detector you may actually
+   ship.**
+4. **Reconstruct the past** from what the organisation already keeps: tag-manager version history,
+   CDN and CSP report-only logs, release tags. **The archaeology, not the scan, is the billable
+   work** — and it is the part no repository does.
+5. **Mobile.** Streaming viewing is mostly in apps. Audit the app with
+   **[Exodus-Privacy/exodus](https://github.com/Exodus-Privacy/exodus)** (**AGPL-3.0**, 833★) —
+   again a service, never a dependency.
+
+**Output:** a dated inventory keyed to the decision log of Pattern 338. **Buyer is legal, not
+marketing, which changes who signs the statement of work.**
+
+---
+
+## Pattern 340 — The MIT-tag rescue: a lawfully permissive news-tracking measurement tool
+
+🥇 **The single most actionable line this pass produced, and it is invisible to the GitHub API.**
+
+**[joseasenjo/tracker-watch](https://github.com/joseasenjo/tracker-watch)** is *"passive,
+reproducible measurement of third-party tracking on **news websites**"* — the only media-specific
+instrument on the plane, found only by `sort=updated` because it has **0★**. The API reports
+`NOASSERTION`. Its 6,936 B licence says six things at once:
+
+| Component | Terms |
+|---|---|
+| Source code (`traceguard/`, `site_src/`, `extension/`, tests, workflows) | 🔴 **PolyForm Noncommercial 1.0.0** from **2026-10-15**; commercial licences by email |
+| Published **data** | ✅ **CC BY 4.0** |
+| Vendored filter lists (`extension/vendor/`) | Their own licences, per `extension/THIRD_PARTY.md` |
+| Name and logo | **No rights granted** |
+| End-user permission | Any organisation, *"including a media outlet,"* may **use** published builds, the site and the data — but not copy, modify, redistribute, host, or build a service on them |
+| 🥇 **Everything up to tag `last-mit-2026-10-14`** | ✅ **MIT, and the grant is expressly NOT withdrawn** |
+
+**Recipe.**
+
+1. `git clone https://github.com/joseasenjo/tracker-watch && git checkout last-mit-2026-10-14`
+   ⇒ an **MIT-licensed** news-site tracking measurement tool (extension release `lens-v0.1.0`),
+   lawfully usable in commercial work, permanently.
+2. Treat the post-tag upstream as **read-only intelligence**: consume the **CC BY 4.0 published
+   data** (attribution required) without touching the PolyForm source.
+3. If the current tool is wanted in a deliverable, **email the author** — commercial licences are
+   offered. **A named licensor who answers email is a cheaper path than a reimplementation**, and
+   this is one of the few places on this plane where that door exists.
+4. 🔴 **Audit `extension/vendor/` before shipping anything.** The vendored filter lists keep their
+   own terms, and `easylist/easylist` — the likeliest among them — **has no licence file in its
+   repository at all**, delegating to an external page this session could not reach.
+
+📌 **The generalisable move: when the API says `NOASSERTION`, read the bytes AND read the git
+history. A relicensing almost always leaves a usable tag behind, and nobody looks for it.**
+
+---
+
+## Pattern 341 — Removing the element of the offence: self-hosted measurement with provable non-combination
+
+**Problem.** Brazil's ANPD guidance permits **audience measurement on legitimate interest only where
+the data is not combined with other tracking and not used for behavioural profiles**. Every
+publisher asserts this in a privacy policy; none can demonstrate it. Meanwhile **every** regime on
+this plane turns on a **third-party** disclosure.
+
+**The insight.** 📌 **Self-hosting does not mitigate the risk — it deletes the element.** The VPPA
+prohibits *disclosure to a third party*; APPI Art. 31 governs *provision to a recipient*; TBA
+Art. 27-12 governs *external transmission*. **Remove the third party and three of the four duties
+have nothing to attach to, leaving only Brazil's non-combination condition — which is a testable
+software property.**
+
+**Recipe.**
+
+1. **Replace third-party analytics** with **[matomo-org/matomo](https://github.com/matomo-org/matomo)**
+   (**GPL-3.0**, 22,100★) or **Umami** (**MIT**, 40,690★, already in `agents/top.md`) on
+   infrastructure the publisher controls. 🔴 GPL-3.0 ⇒ **deploy, do not embed**; Umami's MIT has no
+   such constraint, which is why it is the default recommendation here.
+2. **Prove non-combination, do not assert it.** Give the measurement store **no join key** to
+   identity: no user id, no email hash, no device id, and a session key that is **salted per day and
+   discarded**. Then make it checkable — a scheduled assertion that the analytics schema contains no
+   column joinable to the subscriber table, **failing the build if one appears.** 📌 **That assertion
+   IS the Brazilian legitimate-interest argument, expressed as a test rather than a paragraph.**
+3. **Gate what remains** through Pattern 338 and **census it** through Pattern 339, so the claim
+   "nothing leaves" is continuously verified rather than designed once.
+4. **Serve the video from** **[owncast/owncast](https://github.com/owncast/owncast)** (**MIT**,
+   11,760★) or **[ossrs/oryx](https://github.com/ossrs/oryx)** (**MIT**, 905★) where live is in
+   scope — both permissive, both self-hosted, same argument.
+
+🔴 **State the cost honestly, because it is real.** The publisher loses the vendor's benchmarking
+cohort and its ad-tech integrations, and somebody now has to operate the stack. **What it buys is
+that three of four jurisdictions stop applying and the fourth becomes a unit test.** For a
+multinational broadcaster that trade is usually worth it; for a single-market ad-funded publisher it
+often is not. **Quote both and let the client choose.**

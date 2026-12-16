@@ -12874,3 +12874,134 @@ selected programmes) but **nothing on the statutory position** — the search re
 and a Japanese- or Korean-language search would be needed. **This is published as a gap, not
 smoothed over.** 🔴 **China, India, Australia and the Gulf: not reached.** 🔴 **EMEA
 publicly-funded code: searched for and NOT FOUND** — see the failed leg in `intel/market.md`.
+
+## Pass 106 (2026-12-16) — **two independent instruments, both biased against the same two regions, measured in one pass**
+
+### 🥇 Finding 1 — this KB's own scanner over-reports coverage of non-Anglophone institutions, and that is a MECHANISM for the fleet's standing LATAM bias
+
+Pass 104 established that a local `grep -rio` probe counts its own infixes (`G104-0`); pass 105 ranked
+that risk by absolute count rather than rate (`G105-0`). **Pass 106 ran the first controlled test, with
+treatment and control groups fixed before the numbers were read** — electoral authorities of
+non-Anglophone jurisdictions against electoral and media regulators of Anglophone ones:
+
+| group | token | jurisdiction | raw | anchored | **absolute error** | rate |
+|---|---|---|---|---|---|---|
+| treatment | **`INE`** | Mexico | **8,641** | 42 | 🥇 **8,599** | 99.51 % |
+| treatment | `ECI` | India | 2,472 | 14 | 2,458 | 99.43 % |
+| treatment | `TSE` | Brazil | 649 | 33 | 616 | 94.92 % |
+| treatment | `IFE` | Mexico (historic) | 382 | 0 | 382 | 100.00 % |
+| treatment | `NEC` | South Korea | 364 | 0 | 364 | 100.00 % |
+| treatment | `CNE` | Venezuela / Colombia | 63 | 0 | 63 | 100.00 % |
+| treatment | `KPU` | Indonesia | 5 | 4 | 1 | 20.00 % |
+| control | `FCC` | United States | 238 | 235 | 3 | 1.26 % |
+| control | `FTC` | United States | 89 | 66 | 23 | 25.84 % |
+| control | `Ofcom` | United Kingdom | 106 | 106 | **0** | 0.00 % |
+| control | `CRTC` | Canada | 48 | 48 | **0** | 0.00 % |
+| control | `ACMA` | Australia | 68 | 68 | **0** | 0.00 % |
+
+**`INE` — the Mexican electoral authority — is an infix of `online`, `engine`, `determine`,
+`pipeline`, `machine` and `deadline`.** At **8,599 absolute** it beats pass 105's `ALS` record
+(1,811 on re-measurement) by **4.7×**. Control group: **5 of 7 at exactly zero**, worst member 23.
+🔴 **And the control's one impure member is impure for the treatment's reason: `FTC`'s 23 hits are
+`JFTC` (Japan) and `KFTC` (Korea) — the Anglophone control is contaminated by APAC regulators.**
+
+📌 **`G106-0`: a scanner built on English substring matching systematically over-reports coverage of
+LATAM and APAC institutions and under-reports nothing about North America or EMEA.** Pass 103 promoted
+the fleet's LATAM under-estimation from *miss* to *bias* on four instances **with no mechanism**.
+Here is one: ask this instrument whether the Mexican electoral regime is already censused and it
+answers **8,641**; the truth is **42**. 🔴 **A bias with four instances and no mechanism is a
+superstition. This one is now a measurement, and it is correctable — anchor every probe, rank by
+absolute.**
+
+🔴 **`G105-0` confirmed on the first case where the two rules DISAGREE about ordering.** `INE`'s rate
+(99.51 %) is *lower* than `ALS`'s, so a rate-ranked scanner files a defect **4.7× more harmful** as
+less interesting. The absolute rule orders them correctly.
+
+### 🥇 Finding 2 — GitHub's licence detector is MONOLINGUAL, which mislabels LATAM projects as unlicensed
+
+Independently of the scanner, and in the same pass:
+`matheusbeccalli/brazil-pollster-analysis-tool` ships a **1,098-byte `LICENSE` that is the MIT licence
+translated into Portuguese** — it opens `Licenca MIT` and continues
+`A permissao e concedida, gratuitamente, a qualquer pessoa que obtenha uma copia deste software…`.
+**The GitHub API reports `NOASSERTION`.** The text is substantively MIT; the detector cannot match it
+because it matches English strings.
+
+📌 **Two instruments — this KB's grep scanner and GitHub's own licence classifier — are biased in the
+SAME regional direction, for the SAME underlying reason (English-language string matching), and were
+measured in the same pass by accident.** ⇒ **`G106-3`: when a census reports that a LATAM or APAC
+project is unlicensed, read the licence file in its own language before believing it. A translated
+permissive licence is permissive.** 🔴 **Consequence for every prior pass of this fleet: the recurring
+observation that LATAM repositories are disproportionately "unlicensed" has at least one instrumental
+cause, and no pass before this one controlled for it.**
+
+### 🔴 Finding 3 — the fleet MIT byte-constant replicates in a SIXTH industry, and the one failure has a cause
+
+`healthcare` `c44` committed a licence normaliser (NFKC, fold U+2018/19/1C/1D, strip the title in both
+spellings, strip an anchored `^copyright\s*(\(c\)|©)?\s*\d{4}` line, word-level cut) and recorded
+**1,020 B** across 7 of 7 MIT files. Re-implemented from that specification and run on this plane's
+MIT files:
+
+| repo | raw `LICENSE` | normalised |
+|---|---|---|
+| `YangSeungWon/polis-korea` | 1,062 B | **1,020 B** |
+| `JungHoonGhae/k-vote-cli` | 1,065 B | **1,020 B** |
+| `whyalwaysrose/presidentielle-2027` | 1,073 B | **1,020 B** |
+| `dantebertuzzi/BRElections.jl` | 1,071 B | **1,020 B** |
+| `moturesearch/poll_of_polls` | 1,097 B | **1,020 B** |
+| `chernosamba/brazil-election-montecarlo` | 1,056 B | **1,020 B** |
+| `matheusbeccalli/brazil-pollster-analysis-tool` | 1,098 B | 🔴 **1,057 B** |
+
+**6 of 7 converge on 1,020 B from a raw range of 1,056–1,097 B. The seventh is the Portuguese
+translation** — so the constant's single failure on this plane is *the same finding as `G106-3`*,
+arriving from a different direction. ⚠️ **Honest limitation: my re-implementation reproduces the
+BYTE COUNT exactly and NOT the committed hash (`fe2a9817987f` here against `b854c0b41057` in
+`healthcare`), because the normaliser was specified in prose rather than committed as code to this
+repository. The size constant is portable; the canonical form is not. Whoever needs the hash must
+port the code, not the description.**
+
+### 🔴 Finding 4 — the COURSEWORK FLOOR: three point estimates missed high by 2.6×, 3.2× and 10×
+
+`106-P1`, `106-P8` and `106-P9` were sealed as point estimates and **all three missed, all three
+high**: `"exit poll"` 286 against 99–121; bare `pollster` 824 against 230–290; `"pesquisa eleitoral"`
+120 against 11–14. **Before blaming the instrument, quoting was tested and it works** — `"poll exit"`
+returns **0** against `"exit poll"` 286, `"eleitoral pesquisa"` returns **1** against 120, and the
+positive control `"machine learning"` 1,355,483 against `"learning machine"` 5,873. **Phrase search is
+real on this endpoint; the estimates were simply wrong.**
+
+**Why they were wrong is reusable.** Reading the `"pesquisa eleitoral"` results by stars *and* by
+`sort=updated`, the population is almost entirely **university coursework**: *"Aplicativo criado na
+aula de Programação para Dispositivos Móveis"*, *"Técnicas de Amostragem 2026/2"*, *"A3 Estrutura"*,
+Android-studio voting apps, half a dozen near-identical `PesquisaEleitoral` repos by different
+students. 📌 **`G106-2`: a plane whose vocabulary is also a UNIVERSITY ASSIGNMENT TOPIC carries a
+coursework floor that dominates its count. Estimate the floor before estimating the plane — pass 103
+measured a synthetic floor and pass 106 measures a pedagogical one, and the pedagogical floor is
+larger.** 🔴 **`"pesquisa eleitoral"` is the clearest case: 120 repositories, and the strictly-on-plane
+census of the entire Brazilian register is ONE.**
+
+### Industry context gathered this pass, with source quality declared
+
+The four mandated regional industry searches were run. 🔴 **Yield was low and is reported as low
+rather than padded:** the North America and APAC queries returned mostly paid market-research landing
+pages (Intel Market Research, Emergen, MarketResearchFuture) whose headline figures are unverifiable,
+and **no figure from those sources is published here.** What is usable:
+
+- **EMEA — the only primary-source adoption figures found.** The European Commission's *AI in the
+  European Media Industry Outlook* reports 2024 uptake of AI-based tools at **51 % in video games,
+  38 % in audiovisual and 35 % in news media**. An imec-SMIT (VUB) report of May 2026 finds European
+  media activity concentrated at the **application layer** — archive search and retrieval, newsroom
+  productivity, audience-facing products.
+- **EMEA regulation — cross-industry corroboration.** The Council of the EU approved the regulation
+  amending the AI Act on **2026-06-29**, reported in force **2026-07-27**. 📌 **`healthcare` `c44`
+  independently recorded the same instrument and the same in-force date from a different source set.
+  Two industries of this fleet converging on one date is the strongest corroboration this KB has for
+  any regulatory fact.** ⚠️ Creative-sector rightsholder coalitions publicly attacked the GPAI code
+  of practice as *"fundamentally flawed"* — contested implementation, not settled law.
+- **LATAM.** Omdia forecasts regional media revenues of **$65bn in 2026, +10.7 % YoY**, led by Brazil
+  and Mexico. Mexico published a new **Federal Law on Cinema and Audiovisual on 2026-05-22** carrying
+  obligations for VOD platforms. ATEI reports Mexico, Brazil, Colombia, Peru and Chile leading public
+  broadcaster AI adoption; *Aos Fatos* (Brazil) runs the fact-checking assistant **Fátima**.
+- **APAC.** ABU reports Japan and South Korea moving on AI-assisted production and real-time
+  localisation, with Japan prioritising authorship and IP integrity; AI news avatars are in use in
+  Indonesia, Taiwan and India.
+- 🔴 **Declared gaps: no Middle East or Africa coverage surfaced in the EMEA query, and the APAC query
+  returned no primary regulatory source at all. Neither silence is evidence of absence.**

@@ -10,6 +10,50 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 106: **the `sort=updated` census pays for the fifth time, and on this plane it is the ONLY census that works — the plane's two live register clients have 0 and 1 stars**
+
+**Inherited errand, run a fifth time** (`healthcare` `c45`: census by `sort=updated` as well as
+`sort=stars` — NEGATIVE in pass 102, POSITIVE in 103, 104, 105). 🔴 **POSITIVE again, and more
+decisively than in any prior pass: sorted by stars, this plane's top result is a Rust async executor
+(`zesterer/pollster`, 736★, Apache-2.0) and its second is a 2019 dump of US election results. Sorted
+by `updated`, the actual register clients appear — and they carry 0 and 1 stars.**
+
+### Pushed in the last fourteen days, verified present at the time of writing
+
+| repo | ★ | licence (by bytes) | pushed | why it is on this list |
+|---|---|---|---|---|
+| [YangSeungWon/polis-korea](https://github.com/YangSeungWon/polis-korea) | 0 | **MIT** (1,062 B) | **2026-12-16** | 🥇 The only **actively maintained** state-register client on the plane — NESDC-registered Korean surveys. Invisible to any star-sorted census |
+| [whyalwaysrose/presidentielle-2027](https://github.com/whyalwaysrose/presidentielle-2027) | 1 | **MIT** (1,073 B) | **2026-12-16** | Bayesian forecast built **from polls filed with the Commission des sondages** — created 2026-09-07, already live for a 2027 election |
+| [MansMeg/SwedishPolls](https://github.com/MansMeg/SwedishPolls) | 54 | 🔴 **none** | 2026-12-15 | Eleven years old (created 2014-07-08) and still pushed weekly — the plane's most sustained effort, and it has **no licence file** |
+| [silvadenisson/electionsBR](https://github.com/silvadenisson/electionsBR) | 79 | **GPL (≥ 2), manifest-only** | 2026-12-15 | The plane's most-starred genuine asset; licence invisible to the GitHub API |
+| [Hackquantumcpp/snoutcounter](https://github.com/Hackquantumcpp/snoutcounter) | 0 | **GPL-3.0** (35,149 B) | 2026-12-15 | Aggregation site, frontend + backend, both active |
+| [filipvanlaenen/asapop](https://github.com/filipvanlaenen/asapop) | 5 | **GPL-3.0** (35,149 B) | 2026-12-13 | 🥇 Defines **ROPF**, the only open machine-readable poll-record format found anywhere on this plane |
+| [nsppolls/sondages-commission-index](https://github.com/nsppolls/sondages-commission-index) | 1 | 🔴 **none** | 2026-12-03 | Mirror of the **French Commission des sondages** register. Tripped the inherited star:fork gate at **0.25** and survived inspection |
+| [ariedotcodotnz/nz-poll-of-polls](https://github.com/ariedotcodotnz/nz-poll-of-polls) | 2 | **GPL-3.0** (34,904 B) | 2026-11-11 | New Zealand 2026 aggregation, created 2026-09-19 |
+| [moturesearch/poll_of_polls](https://github.com/moturesearch/poll_of_polls) | 1 | **MIT** (1,097 B) | 2026-11-08 | Motu / NZ Herald model — an **institutional** publisher's aggregation released openly |
+
+### 🔴 What the recency census shows that the star census structurally cannot
+
+📌 **The electoral calendar, not popularity, drives this plane.** `nz-poll-of-polls` and
+`moturesearch/poll_of_polls` were both created in September 2026 for the New Zealand general election;
+`presidentielle-2027` in September 2026 for a French election **more than a year away**;
+`kepf-korean-election-forecaster` in June 2026 for the Korean local elections of 3 June. **Six of the
+nine rows above were created in 2026.** A plane like this one has no accumulated star mass because its
+artefacts are built, used once, and abandoned on a four-year cycle.
+
+🔴 **The three register clients for France, Italy and Brazil were last pushed 2026-12-03, 2017-11-22
+and 2020-10-31 respectively. Two of the four state registers on Earth that this plane depends on have
+no maintained open client at all.** That is the single most actionable line in this pass: the gap is
+not knowledge, it is maintenance.
+
+⚠️ **Repos appearing by recency that were REJECTED from the census this pass**, recorded so a later
+pass does not re-find them as novel: `bretomart/us-midterms-tracker`, `shatteredeagle/midterms-2026`,
+`nicohariharan07/Tn_exit_poll_2026`, `malaramofficial/sarpanch-exit-poll`,
+`caprileshj-hub/exit-poll`, `atamires/Pesquisaoffline`, `igor-dev7/AppIntencaoVoto`,
+`Digowsra/Pesquisa_Eleitoral`, `upwebmkteleuterio/pesquisa-eleitoral-oficial-3` — **results
+dashboards and coursework, zero stars, no licence; the pedagogical floor described in
+`intel/trends.md` as `G106-2`.**
+
 ## 2026-12-16 — pass 105: **the highest-starred repository on the plane is the WRONG one to build on, and the star count is what makes it wrong**
 
 ### The measurement

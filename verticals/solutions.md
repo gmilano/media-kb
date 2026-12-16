@@ -5469,3 +5469,57 @@ Auracast for phones, earbuds and newer hearing aids** — is the defensible reco
 replacement framing in vendor blogs is not supported. ⚠️ **Cost claims ($5,000–$75,000+ for a loop,
 "under an hour" Auracast installs) come from vendor-leaning sources with no cited basis and are
 reproduced here as UNVERIFIED.**
+
+## Pass 106 (2026-12-16) — the poll-publication plane: **the registers ARE the platform, and the survey platforms everyone would reach for are the ones a studio cannot resell**
+
+**The plane has no vertical application.** There is no Odoo of electoral polling, no OpenMRS of
+survey disclosure. What exists is (a) **four state registers that behave like platforms** — public,
+queryable, authoritative — and (b) **general survey platforms** that collect the data the registers
+describe. A studio engagement here composes the two. Licences below are read **from bytes**; three of
+the four platform rows are reported wrongly by the GitHub API.
+
+### Tier 1 — the state registers, treated as the platform layer
+
+| register | jurisdiction | what it serves | access | open client |
+|---|---|---|---|---|
+| **PesqEle** (TSE) | Brazil | Every registered poll with contractor, cost, funding origin, sampling plan, weighting, margin of error and the warranting statistician's CONRE number | Public on the TSE portal once filed | [conre3/pesqEle](https://github.com/conre3/pesqEle) — MIT |
+| **Commission des sondages** notices | France | Pollster, client, sample size, interview dates, **full question wording**, margin-of-error statement | Published online; **anyone may consult the notice once the poll is published** | [nsppolls/sondages-commission-index](https://github.com/nsppolls/sondages-commission-index) — no licence |
+| **sondaggipoliticoelettorali.it** | Italy | Deposited polls, pre-publication | Public site | [fraba/scrape_sondaggipoliticoelettorali.it](https://github.com/fraba/scrape_sondaggipoliticoelettorali.it) — no licence, dormant since 2017 |
+| **NESDC** register | South Korea | Registered election surveys | Public | [YangSeungWon/polis-korea](https://github.com/YangSeungWon/polis-korea) — MIT, pushed 2026-12-16 |
+
+🔴 **Two of the four clients carry no licence at all, and the Italian one has been dormant for nine
+years. A studio that needs the Italian register must expect to rewrite the client, not adopt it.**
+
+### Tier 2 — the survey platforms that can be customised with AI on top
+
+| platform | ★ | licence — **BY BYTES** | API reports | pushed | fit for this plane |
+|---|---|---|---|---|---|
+| [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | 3,822 | **GPL-2.0** (49,469 B) | 🔴 `NOASSERTION` | 2026-12-16 | The closest thing to a standard open survey platform; **GPL-2.0 means a derivative distributed to a client is copyleft** |
+| [surveyjs/survey-library](https://github.com/surveyjs/survey-library) | 4,950 | **MIT** | `MIT` | 2026-12-16 | 🥇 **The only permissive row.** Form/questionnaire rendering a studio can embed and resell without copyleft obligations |
+| [kobotoolbox/kpi](https://github.com/kobotoolbox/kpi) | 191 | **AGPL-3.0** (34,488 B) | `AGPL-3.0` | 2026-12-16 | Field data collection with strong offline support; **AGPL reaches across the network — hosting it for a client is distribution** |
+| [getodk/collect](https://github.com/getodk/collect) | 809 | **Apache-2.0** (`LICENSE.md`, 10,494 B) | 🔴 `NOASSERTION` | 2026-12-16 | 🥇 Android offline field collection, **permissive**; the natural client for in-person poll fieldwork in LATAM and APAC |
+| [formbricks/formbricks](https://github.com/formbricks/formbricks) | **13,396** | 🔴 **SPLIT LICENCE — open core with an enterprise carve-out** | 🔴 `NOASSERTION` | 2026-12-16 | **The most-starred platform here and the one to be most careful with** |
+
+### 🔴 The formbricks finding, stated plainly because 13,396 stars will otherwise decide it
+
+`formbricks/formbricks`'s `LICENSE` (35,154 B) opens:
+
+> `Copyright (c) 2024 Formbricks GmbH` · *Portions of this software are licensed as follows:* ·
+> *All content that resides under the `apps/web/modules/ee` directory of this repository … is
+> licensed under the license defined in `apps/web/modules/ee/LICENSE`.*
+
+📌 **This is the same shape pass 103 found in `pretix/pretix` (AGPL-3.0 plus four §7 Additional
+Terms) and pass 44 found in `cerr/CT_SwallowingAndChewing_DeepLabV3` (prose GPL plus a no-commercial
+rider): a repository that reads as open at the top level and carries a commercially-reserved
+directory inside it.** Third occurrence in four passes ⇒ **open-core-by-directory is not an exception,
+it is a standing pattern in star-ranked platform results, and the API flags it only as
+`NOASSERTION`.** 🔴 **Pick `surveyjs` or `getodk/collect` when the deliverable must be resold;
+pick `formbricks` only after reading `apps/web/modules/ee/LICENSE` for the specific engagement.**
+
+### What a vertical solution on this plane actually looks like
+
+Not a product — **a jurisdiction-parameterised compliance service** wrapped around the registers:
+field collection on **getodk/collect** (Apache-2.0) or **surveyjs** (MIT), a **ROPF**-shaped record of
+the mandated disclosure, a filing adapter per jurisdiction, and an embargo calendar. The build is
+small; the value is that **nobody has built it once, let alone four times.** See
+`compose/patterns.md` for the wiring.

@@ -9589,3 +9589,85 @@ third-party code (28th consecutive pass, it is POLICY), and a repository whose p
 stated is not a finding.** It is listed, marked, and excluded from every count above. 📌 **Had it been
 admitted on its star count alone it would have led the table — which is exactly the inspect-before-
 admit discipline pass 103 asked for, applied against this pass's own convenience.**
+
+## Pass 106 (2026-12-16) — the electoral opinion-poll publication plane: **the agent layer is a measured NULL, and the one jurisdiction that genuinely NEEDS a language model has no code at all**
+
+**The plane.** The duty on a **media publisher or broadcaster** to (a) **register or deposit** an
+electoral opinion poll with a state authority before publishing it, (b) publish **mandated
+methodology metadata** beside the number, and (c) observe a **pre-election embargo**, including the
+separate and stricter ban on **exit polls**. Sealed in `compose/predictions_pass106.md` before the
+first search. Not political-ad transparency (censused, pass 25), not election integrity, not voting
+technology.
+
+### 🔴 The agent layer: ZERO substantive agentic repositories, strictly on-plane
+
+`106-P10` predicted this and it HOLDS. **What was searched, with totals, every query run through
+`search/repositories`:**
+
+| query | total | on-plane agentic repos |
+|---|---|---|
+| `"opinion poll" agent LLM` | **0** | 0 |
+| `"poll" compliance embargo` | **0** | 0 |
+| `"election survey" disclosure` | **0** | 0 |
+| `"ficha tecnica" pesquisa eleitoral` | **0** | 0 |
+| `registro de pesquisa eleitoral` | **0** | 0 |
+| `"transparency initiative" poll` | **0** | 0 |
+| `"poll methodology"` | 1 | 0 — a 2015 PDF-generation library, dormant |
+| `AAPOR` | 72 | 0 — all survey-methodology *teaching* material (short courses, `srvyr`, response-rate calculators) |
+
+🔴 **Negative controls for this batch, minted fresh at query time: `zafulmek` **0**, `brindolac`
+**0**; positive control `opinion` **26,746**. The zeros above are instrument-checked.**
+
+### 🥇 The finding that matters more than the null: **Korea is the only jurisdiction on Earth whose poll embargo regulates WORDING rather than NUMBERS — and it is the only place on this plane where a language model is the correct tool**
+
+South Korea's 중앙선거여론조사심의위원회 (**NESDC**, the Election Survey Deliberation Commission) bars
+publication *and citation* of party-support or outcome-predicting polls **from 6 days before polling
+day until 18:00 on polling day**. The part that changes the engineering:
+
+> **The ban covers reporting the state of the race in WORDS even when no figure is given** —
+> 「우세·열세」 (ahead/behind), 「경합·박빙」 (tight/neck-and-neck), 「추격」 (closing), 「압도」
+> (dominant) are all prohibited characterisations.
+
+📌 **Every other regime on this plane can be enforced with a date comparison and a numeric-field
+check. Korea's cannot: it requires classifying EDITORIAL PROSE against a prohibited-characterisation
+list, in Korean, under a deadline.** That is a text-classification problem, which is to say the only
+genuine agent use-case the plane contains. **And there is no open-source implementation of it.**
+
+🔴 **Korea is also the only jurisdiction in this census that publishes enforcement statistics.** For
+the 9th nationwide local elections (polling day 2026-06-03), as reported in late May 2026:
+**123 violations detected nationwide — 25 criminal referrals (고발), 8 investigation requests
+(수사의뢰), 4 administrative fines (과태료), 86 warnings and other dispositions.** A compliance
+deliverable that can cite a 25-referral enforcement record is a different sale from one that cites a
+statute alone.
+
+### The nearest things to an agent, all verified present, none strictly on-plane
+
+| repo | ★ | fork | s:f | licence (by bytes) | pushed | what it actually is | on-plane? |
+|---|---|---|---|---|---|---|---|
+| [JungHoonGhae/k-vote-cli](https://github.com/JungHoonGhae/k-vote-cli) | 3 | 0 | n/f | **MIT** (1,065 B → 1,020 B normalised) | 2026-07-08 | Korean election open data (results, polls, turnout) as one command, **exposed to AI agents over MCP** | ❌ results feed, not the register |
+| [YangSeungWon/polis-korea](https://github.com/YangSeungWon/polis-korea) | 0 | 0 | n/f | **MIT** (1,062 B → 1,020 B) | **2026-12-16** | Visualises **NESDC-registered** surveys plus historical results | ✅ register client |
+| [matheusbeccalli/brazil-pollster-analysis-tool](https://github.com/matheusbeccalli/brazil-pollster-analysis-tool) | 0 | 0 | n/f | **MIT, in Portuguese** (1,098 B; API says `NOASSERTION`) | 2026-10-25 | CLI ranking Brazilian polling institutes by historical accuracy | ✅ audits registered pollsters |
+| [filipvanlaenen/asapop](https://github.com/filipvanlaenen/asapop) | 5 | 2 | 2.50 | **GPL-3.0** (35,149 B) | 2026-12-13 | Defines **ROPF (Rich Opinion Poll File Format)** — the only open machine-readable poll-record format found | ✅ the plane's format layer |
+
+📌 **`k-vote-cli` is the single repository in this census that speaks MCP, and it serves the results
+feed rather than the poll register — so even the one agent-ready artefact on the plane is pointed at
+the wrong table.**
+
+### 🔴 What `105-P10`'s offer got wrong, stated as a correction to an inherited claim
+
+Pass 105 recorded a null agent layer on the assistive-listening plane and offered:
+*the agentic layer appears only where the duty produces DOCUMENTS.* **This plane produces documents
+by construction** — Brazil files a registration per poll, Canada requires a methodology report per
+poll on a public website, France requires a notice per poll — **and the agent layer is still empty.**
+⇒ 📌 **`R106-3`: documents are NECESSARY but NOT SUFFICIENT. The agentic layer needs documents AT
+VOLUME held by a REPEAT obligee with a recurring deadline. A poll disclosure is a few hundred words,
+a few times per cycle, per publisher — below the volume at which anyone automates.** The counting is
+the point: Brazil's register receives thousands of filings per cycle **across all pollsters**, but no
+single obligee files enough to justify building anything.
+
+### Honest statement of shortfall against the standing minimum
+
+The standing instruction is **five agents minimum where they exist**. On this plane **they do not
+exist**: four repositories above are the complete set of anything agent-adjacent, only one of them
+speaks an agent protocol, and none implements the duty. **Four real rows are published and the
+shortfall is declared rather than padded** — there is no fifth row that is not an invention.

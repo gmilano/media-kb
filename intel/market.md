@@ -3568,6 +3568,57 @@ conformance certificate can exist until **IEC 60118-17 publishes (December 2027)
 declared GAP: the AODA and the Accessible Canada Act plausibly reach this duty and were NOT verified
 this pass.**
 
+### Pass 106 (2026-12-16) — the opinion-poll publication layer in North America
+
+**The region's only binding instrument is CANADIAN, and the United States has none** — so this leg
+cannot be stated as one rule, which is what `106-P6` sealed and what the measurement confirmed.
+
+**Canada — the most prescriptive disclosure CONTENT measured anywhere on this plane.** Under the
+Canada Elections Act, the first person to transmit the results of an election survey during an
+election period — and anyone who transmits them within the following 24 hours — must provide, with
+the results: the **sponsor's name**, the **name of the person or organisation that conducted the
+survey**, the **date or period of fieldwork**, and the **number of people contacted**. Beyond the
+published line, the **sponsor must ensure a report on the results is published and remains, for the
+remainder of the election period, on a publicly accessible internet site**. A survey **not based on
+recognised statistical methods** must be labelled as such by the first publisher and by anyone
+repeating it within 24 hours. **Failure is an offence under s. 495**, and the explicit
+report-publication duty was added by the Elections Modernization Act (Bill C-76).
+⚠️ **No 2026 amendment to these provisions surfaced; the consolidated Act on the Justice Canada site
+is the authority, and the bill text found alongside it (C-2) is a bill, not law.**
+
+**United States — no statute at all.** Publication is permitted at any time; exit-poll restraint
+before polls close is a **voluntary** arrangement among the news organisations that commission the
+polls, and methodology disclosure runs through the **AAPOR Transparency Initiative**, which is
+self-regulation. 🔴 **This is the cleanest NA/US-versus-Canada split this KB has recorded: the duty
+exists on one side of the border and is a norm on the other.**
+
+#### 🔴 The region has the strictest rule on Earth and ZERO lines of open code, and the reason is architectural
+
+Searches for `"Canada Elections Act"` (**0 repositories**), `"election survey" Canada sponsor`
+(**0**), and `"election survey" disclosure` (**0**) returned nothing. **Canada is the controlled
+negative case for `R106-1`:** the four jurisdictions that keep a **central register** (Brazil,
+France, Italy, Korea) each have a volunteer mirror; Canada's duty is **discharged on each sponsor's
+own website**, so there is no single artefact to copy and nobody has built anything. The only
+NA-authored repository in the whole census is `Hackquantumcpp/snoutcounter` (GPL-3.0, 0★), an
+aggregation site that discharges no duty.
+
+#### Opportunities
+
+1. 🥇 **The Canadian sponsor-report obligation is a product-shaped gap.** Every sponsor must stand up
+   a public methodology report per survey and keep it live for the rest of the election period. There
+   is no template, no schema and no hosting pattern in open source. **A `ROPF`-backed report
+   generator with a retention clock is a small build against a statutory deadline, and it is
+   reusable by every sponsor in the country.**
+2. **The 24-hour re-transmission trap is the compliance risk nobody tools for.** The obligation binds
+   not only the first publisher but anyone republishing within 24 hours — which in practice means
+   aggregators, wire clients and social desks. **An outlet's syndication path is where this breaks,
+   and the fix is a pre-publish check in the CMS, not a policy memo.**
+3. **The US opportunity is the inverse: there is no duty, so the sale is credibility, not
+   compliance.** AAPOR transparency is voluntary and therefore a differentiator; the deliverable is a
+   disclosure artefact a newsroom publishes because its competitors do not.
+4. ⚠️ **Do not quote a Canadian "register" to a client. There isn't one** — a proposal that assumes a
+   central filing system will be wrong in the first meeting.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7553,6 +7604,69 @@ intercoms, platform announcements — all in EAA scope, all with the 2030 runway
 and **none of it served by the venue-auditorium thinking a client will bring from a US brief.**
 ⚠️ **Confirm national transposition**: the venue-level duty, where it exists at all, lives in member
 states' transposing law, not in the Directive.
+
+### Pass 106 (2026-12-16) — the opinion-poll publication layer in EMEA
+
+**EMEA holds the densest, most heterogeneous embargo layer on Earth, the only authority dedicated to
+polls specifically, and essentially the whole open-source analyst tier of this plane.**
+
+**France — the poll-specific authority, and the register this plane's best mirror points at.** Before
+any poll is published the polling organisation must file a **notice** with the **Commission des
+sondages**, whose minimum contents include the pollster's name, the commissioning client, the sample
+size, the interview dates, the **full text of the questions**, and a statement that every poll
+carries a margin of error. **Once the poll is published, anyone may consult that notice, and the
+Commission publishes it on its own website.** Absent the mentions the law imposes, publication is
+*irrégulière*; the Commission has also held that publishing results whose origin cannot be
+established is an offence. 🥇 **A communiqué of September 2026 extends coverage: from 2026-09-15,
+polls on topics debated in the 2027 presidential campaign are in scope even without voting
+intentions.** ⚠️ **One secondary source reports a Conseil d'État ruling of 2026-06-17 holding that the
+law does not permit the Commission to impose binding rules on pollsters by regulation. NOT verified
+against an official source — do not put it in a contract.** ⚠️ **One commentator describes the law as
+`très peu appliquée`; that is opinion, not an official finding.**
+
+**The embargo patchwork, and it is genuinely incommensurable.** Sixteen EU member states ban
+reporting of opinion polls, with windows from **a full month down to 24 hours** before polling day;
+**Italy, Slovakia and Luxembourg exceed seven days**; **Cyprus prohibits publication seven days out**;
+**Spain and Poland run shorter blackouts**; **France's own ban is now 24 hours**, after a court
+overturned the seven-day ban of 1977. 🔴 **Germany has no opinion-poll embargo but it IS a criminal
+offence to release exit-poll figures before all polling stations have closed** — a correction to this
+pass's own sealed text, which said "Germany with no embargo" and was right only about opinion polls.
+**The United Kingdom leaves opinion polls unrestricted and bars exit-poll publication until voting
+ends.** Beyond the EU: **Israel** bars publication of polls in the final days before a vote, and
+**Morocco's HACA** set strict media rules ahead of the 2026 parliamentary elections.
+
+**Italy — a mandatory deposit site, and a declared evidence gap.** Polls must be deposited on the
+official **sondaggipoliticoelettorali.it** before media publication. 🔴 **A dedicated search returned
+nothing on the Italian filing rule; the evidence that the register exists is the open-source scraper
+built against it (`fraba/scrape_sondaggipoliticoelettorali.it`, 2017, no licence). AGCOM or Italian
+legislation must be read directly before this is quoted. Declared gap, not coverage.**
+
+#### Where the supply actually is: EMEA owns the analyst tier
+
+| repo | ★ | licence (by bytes) | what it is |
+|---|---|---|---|
+| `nsppolls/nsppolls` | **98** | 🔴 none | The French poll compilation — the most-starred genuine asset on the plane |
+| `MansMeg/SwedishPolls` | 54 | 🔴 none | Eleven years of structured Swedish poll records, still pushed weekly |
+| `filipvanlaenen/eopaod` | 29 | GPL-3.0 | European Opinion Polls as Open Data |
+| `ZeitOnline/wahltrend` | 25 | **BSD-3-Clause** (API said `NOASSERTION`) | 🥇 A **publisher's own** polling model, released by ZEIT ONLINE |
+| `petres/pollofpolls` | 17 | GPL-3.0 | R client for pollofpolls.eu |
+| `filipvanlaenen/asapop` | 5 | GPL-3.0 | 🥇 Defines **ROPF**, the plane's only open poll-record format |
+| `juliuste/wahlrecht` | 5 | ISC | Scraper of wahlrecht.de, **declared unmaintained** |
+
+#### Opportunities
+
+1. 🥇 **ROPF is EMEA-authored and is the plane's only schema. Adopt it, extend it, and the extension
+   is the asset** — the statutes compel fields ROPF does not carry (funding origin, question wording,
+   warranting statistician, sponsor report URL). **Whoever ships the extended schema sets the
+   standard for a plane that currently has none.**
+2. **The France question-wording requirement is the hardest field to automate and the most valuable.**
+   Full question text must be filed; it is also the field that determines whether two polls are
+   comparable. **A wording-diff service across filed notices is a genuinely new analytical product,
+   and the register is public.**
+3. **Sixteen different embargo windows is a calendar product, not a legal memo.** A pan-European
+   publisher needs *(country, election, window, prohibited act)* as data. Nobody publishes it.
+4. 🔴 **Two of EMEA's three most-starred assets have NO licence file.** Any engagement building on
+   `nsppolls` or `SwedishPolls` starts with a permissions conversation, not a `git clone`. Budget it.
 
 ### APAC
 
@@ -11552,6 +11666,64 @@ accessibility — is the most commercially transferable idea found on the whole 
 **airports, stations and stadiums** rather than cinemas. ⚠️ **It is a 0★ repository two days old with
 no licence file; the IDEA is the finding, not the code.** 🔴 **China, India, Australia and the Gulf:
 not reached this pass.**
+
+### Pass 106 (2026-12-16) — the opinion-poll publication layer in APAC
+
+**APAC holds the strictest prohibitions on Earth, the only regime that regulates WORDING rather than
+numbers, and the only published enforcement record in the entire census.**
+
+**India — criminal, and the window is weeks rather than hours.** Section **126A** of the
+Representation of the People Act, 1951 prohibits conducting an exit poll and publishing its results
+in print or electronic media during a period notified by the ECI; **for the 2026 general and
+bye-elections that window ran from 07:00 on 2026-04-09 to 18:30 on 2026-04-29.** Separately, the
+**48-hour silence period** under s. 126(1)(b) prohibits displaying election matter by television or
+similar apparatus in a polling area, **and the ECI has stated this includes the results of opinion
+polls and survey findings on electronic media** in the 48 hours before close of poll in a state.
+
+**South Korea — the regime that regulates adjectives.** The **중앙선거여론조사심의위원회 (NESDC)** bars
+publication **and citation** of party-support or outcome-predicting polls **from six days before
+polling day until 18:00 on polling day**. 🥇 **The prohibition explicitly reaches characterisations of
+the race with no figure attached — 「우세·열세」 (ahead/behind), 「경합·박빙」 (tight), 「추격」
+(closing), 「압도」 (dominant).** Polls conducted *before* the window may be published if the
+fieldwork date is clearly stated, and results already public before the window may be cited.
+🔴 **Enforcement is real and published: for the 9th nationwide local elections (polling day
+2026-06-03), 123 violations were detected nationwide — 25 criminal referrals (고발), 8 investigation
+requests (수사의뢰), 4 administrative fines (과태료) and 86 warnings and other dispositions**, as
+reported in late May 2026. ⚠️ **The Public Official Election Act article number was not confirmed in
+primary sources this pass; `law.go.kr` must be read before an article is cited in a contract.**
+
+**Singapore** imposes a complete ban on exit polls and runs a statutory cooling-off day. **Japan has
+no publication embargo**, and the media conduct their own large-scale polls. 🔴 **Declared gap: the
+APAC industry query returned no primary regulatory source at all, and nothing on Japanese or Chinese
+poll-publication rules surfaced. Not coverage.**
+
+#### Supply: thin, new, and built for one election each
+
+`YangSeungWon/polis-korea` (MIT, pushed **2026-12-16**) visualises **NESDC-registered** surveys and is
+**the only actively maintained state-register client on the plane in any region**;
+`JungHoonGhae/k-vote-cli` (MIT) is the only repository in the census that speaks **MCP**, and it
+serves the results feed rather than the register; `tjgksmf1012/kepf-korean-election-forecaster`
+(no licence) corrects house and ARS-mode bias; `ariedotcodotnz/nz-poll-of-polls` (GPL-3.0) and
+`moturesearch/poll_of_polls` (MIT, Motu / NZ Herald) were both created in September 2026 for the New
+Zealand general election.
+
+#### Opportunities
+
+1. 🥇 **Korea is the single highest-value engagement on this plane in any region, and it is an NLP
+   problem.** Every other jurisdiction's gate is a date comparison plus a field check. Korea's
+   requires classifying **editorial Korean prose** against a prohibited-characterisation list, inside
+   a publishing deadline, with a 25-referral enforcement record behind it. **No open-source
+   implementation exists. This is the one place on the plane where a language model is the correct
+   tool rather than a decoration.**
+2. **India's duty is an EDITORIAL-CALENDAR product.** A multi-week notified window, state-by-state
+   staggering, and a 48-hour rolling silence per state means the compliant answer differs by state on
+   the same day. **A newsroom needs this as a lookup, not a lawyer's email.**
+3. **Korea's citation ban reaches the archive, not just the article.** Because *citation* of polls is
+   banned during the window, a publisher's own back-catalogue becomes a liability — related-article
+   modules, newsletters and auto-recirculation can all breach it. **Suppression of recirculation
+   during a window is a concrete, testable requirement.**
+4. ⚠️ **Japan's absence of a rule is not an absence of risk** — it is an absence of *this* rule, and
+   it was not verified against a primary source this pass.
 
 ### LATAM
 
@@ -15639,6 +15811,77 @@ request. That is a records system, it is buildable, and the liability structure 
 will pay for half of it.**
 
 
+
+### Pass 106 (2026-12-16) — the opinion-poll publication layer in LATAM
+
+**LATAM holds the most prescriptive registration regime on Earth, the only statute in the census that
+names a NATURAL PERSON as warrantor, and — because of that — the only open-source artefact on this
+plane built by a regulatory body.** `106-P6`'s LATAM leg holds for the sixth consecutive industry in
+which this fleet predicted LATAM would not be empty.
+
+**Brazil — prior registration, with the money and the warrantor named.** Under **Lei 9.504/1997
+art. 33** and **Resolução TSE 23.600/2019**, every electoral poll must be registered in **PesqEle**
+— electronically, **at least five days before publication**. The filing carries: **who commissioned
+the poll, the value and the origin of the funds, the methodology, the fieldwork period, the sampling
+plan and weighting, the confidence interval and the margin of error.** **Resolução TSE 23.747 of
+2026-02-26** amended the regime: the five-day count runs from 1 January of the election year, and
+**the responsible statistician must be named, with digital signature and registration number from the
+Conselho Regional de Estatística**. Reporting outlets **must cite the registration number when
+publishing results**, and unregistered `enquetes` are prohibited outright during the campaign.
+Publication without prior registration carries a statutory fine of **50,000 to 100,000 UFIR**.
+⚠️ **Quote the fine in UFIR: secondary sources convert to reais inconsistently and the conversion
+depends on the year's UFIR value.** 🔴 **Rules have applied since 2026-01-01; a 2026 engagement is
+mid-cycle, not pre-cycle.**
+
+**The region, measured rather than asserted.** WAPOR's cross-national survey reports **73 countries
+(46 %) operate some pre-election poll embargo** and **24 (15 %) do not permit election polling at
+all**, and that **Latin America has the highest share of countries with pre-election poll
+embargoes** — 🥇 **an independent, quantified confirmation of this fleet's LATAM prediction, found
+after sealing.** **Dominican Republic:** the JCE's restriction on polls outside campaign periods was
+**provisionally suspended in August 2026**, while **mandatory registration and accreditation of
+polling firms remained in force** — so the registration layer survived the suspension of the embargo
+layer. **Argentina** runs an eight-day embargo; **Mexico** requires methodology deposit with the INE;
+**Peru** requires registration with the JNE.
+
+#### 🥇 The finding of the pass, and it is LATAM's: the eighth arm shape
+
+The only strictly-on-plane repository with traction anywhere on Earth is
+[`conre3/pesqEle`](https://github.com/conre3/pesqEle) — **13★, MIT (declared in the R `DESCRIPTION`;
+the API says `NOASSERTION`), a scraper of the statisticians registered in TSE polls.** Its owner is
+**CONRE-3, the Conselho Regional de Estatística 3ª Região** — the council that issues the very
+registration numbers Resolução 23.747/2026 compels. 📌 **Because Brazil's statute names an individual
+professional as warrantor, it creates an enforcement actor no other jurisdiction has: the licensing
+body, cross-checking the state register against its own roll. `R106-2` — WARRANTOR-BODY, an eighth
+arm shape, and so far a LATAM-only one.**
+
+Also LATAM-authored: `silvadenisson/electionsBR` (**79★**, GPL ≥ 2 by manifest, pushed 2026-12-15),
+`dantebertuzzi/BRElections.jl` (MIT), `chernosamba/brazil-election-montecarlo` (MIT),
+`matheusbeccalli/brazil-pollster-analysis-tool` (**MIT in Portuguese**), `lucianoamor/la-borra`
+(GPL-2.0, Argentina, dormant), `cnavarreteliz/encuestas-electorales-chile` (no licence),
+`diegovalle/Elections-2012` (Mexico, dormant 14 years).
+
+🔴 **And the region is where this KB's own instruments failed.** The grep scanner over-reports `INE`
+(Mexico) by **8,599 hits**, `TSE` (Brazil) by 616 and `CNE` by 63, against Anglophone controls at
+zero — and GitHub's licence classifier reads a **Portuguese MIT licence** as unlicensed. 📌 **Two
+independent instruments, both biased against this region, both measured this pass. The recurring
+finding that LATAM looks thin has an instrumental cause, and no prior pass controlled for it.**
+
+#### Opportunities
+
+1. 🥇 **Brazil's `ficha técnica` is the richest regulated poll record in the world and it is PUBLIC.**
+   Contractor, cost, funding origin, sampling plan, weighting, margin of error, warranting
+   statistician — per poll, per cycle. **Nobody has built the analytics layer over it.** A pollster
+   accuracy-and-funding league table is possible in Brazil and nowhere else; one person has started
+   (`brazil-pollster-analysis-tool`, 0★) and it is a CLI.
+2. **The registration-number check is a one-day build with a statutory consequence.** Outlets must
+   cite the number on publication. **Scanning an archive for published polls lacking a valid number
+   finds real exposure immediately** — see `compose/patterns.md` Pattern 309-B.
+3. **The warrantor layer is a service, not a feature.** Where a statute names an individual
+   statistician, the professional-liability question follows. **The council already scrapes the
+   register; it does it with a dormant 2020 tool.**
+4. ⚠️ **Resolution numbers and dates for the Dominican Republic, Argentina, Mexico and Peru came from
+   secondary trackers and news reports, NOT from official gazettes. Published because they are
+   actionable, flagged because they must be verified before contract.**
 
 ## Globant positioning
 
@@ -22682,3 +22925,47 @@ body on this plane publishes an open artefact**: Bluetooth SIG, IEC, ETSI, HLAA,
 Hearing Access and IFHOH were all checked — **guidance PDFs, no code.** 🔴 **Monoculture of evidence,
 fourth consecutive industry: only North America and EMEA rest on instruments from the regulator or
 standards body itself.**
+
+## Cross-cutting — pass 106 (2026-12-16): the opinion-poll publication plane, and the first time this KB can predict the PRESENCE of open supply from the ARCHITECTURE of a duty
+
+🥇 **`R106-1`, with a controlled negative case.** Four jurisdictions keep a **central register** of
+electoral polls — Brazil (PesqEle), France (Commission des sondages notices), Italy
+(sondaggipoliticoelettorali.it) and South Korea (NESDC). **All four have a volunteer open-source
+mirror or client, built by four unrelated parties in four languages.** Canada imposes the **strictest
+disclosure content measured anywhere on this plane** and has **zero** repositories, because its duty
+is discharged on **each sponsor's own website** — there is no single artefact to copy. The United
+States, with no duty at all, likewise has nothing. 📌 **Supply follows the ARCHITECTURE of the
+obligation, not its severity: a centralised filing register creates a target worth mirroring; a
+distributed disclosure duty creates several hundred websites and no project.**
+
+🔴 **No region holds the whole problem, and this time the split is sharper than in any prior pass.**
+Brazil has the register **and** the warranting statistician; Canada has the strictest disclosure
+content **and no register**; France has the question-wording requirement; Korea has the only
+wording-level ban **and** the only published enforcement record; India has the only multi-week
+criminal window. 📌 **Seventh confirmation of this fleet's regional law, and the cleanest: a region
+is not thin, it is thin ON AN AXIS. A publisher operating in three of these four has a problem no
+national vendor has ever had to solve — which is exactly the engagement a global studio can price and
+a local supplier cannot.**
+
+**The primitive that exists nowhere on Earth.** Across **18 queries in five languages** — including
+`"ficha tecnica" pesquisa eleitoral` **0**, `registro de pesquisa eleitoral` **0**,
+`"election survey" disclosure` **0**, `"transparency initiative" poll` **0**, `"Canada Elections Act"`
+**0** — **there is no cross-jurisdiction, machine-readable record of a poll's mandated disclosure.**
+The nearest thing is **ROPF** inside `asapop` (GPL-3.0, 5★). Four states compel substantially the same
+seven or eight fields and there is no shared schema, so each of the four register mirrors re-invents
+the parse.
+
+🔴 **Evidence monoculture, checked and this time REFUTED.** Three consecutive industries of this fleet
+recorded that only North America and EMEA rest on instruments from the regulator or standards body
+itself. **That does not hold here:** Brazil's **Resolução TSE 23.747/2026** and the public **PesqEle**
+portal, Korea's **NESDC** enforcement statistics, and India's **ECI** notification are all
+regulator-issued instruments, and **the only regulator-authored open-source artefact on the plane is
+LATAM's (`conre3/pesqEle`, CONRE-3).** 📌 **The monoculture was a property of the planes chosen, not
+of the regions.**
+
+**What is NOT here, declared.** No standards body on this plane publishes an open artefact: **AAPOR**
+(72 repositories, all teaching material), **WAPOR**, the **British Polling Council** (**0
+repositories**) and **ESOMAR** were all checked — codes of conduct and PDFs, no code. 🔴 **And the
+agent layer is a measured null across eight queries with controls, on a plane that produces a document
+per poll — which refutes pass 105's offer that documents alone summon the agentic layer. What it needs
+is documents AT VOLUME under a REPEAT obligee, and no single publisher files enough.**

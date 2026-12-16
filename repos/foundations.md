@@ -10454,3 +10454,124 @@ of these, [sidloki/alis](https://github.com/sidloki/alis) (MPL-2.0 — *"a mobil
 locations with assistive listening systems"*), **has not been touched since 2018-04-21.**
 📌 **That is the greenfield: the receiver-count calculator is a weekend of work against a published
 table, and it is the single most requestable artefact on this plane.**
+
+## Pass 106 (2026-12-16) — the opinion-poll publication plane: **four state registers, four volunteer mirrors, and the one country with the strictest disclosure rule on Earth has no code because it has no register**
+
+**Every row below was verified present via `gh api search/repositories -f q=repo:owner/name` AFTER
+being written, and every licence was read from BYTES, never from the API `license` field (pass 104
+discipline). 27 of 27 repositories verified present.**
+
+### 🥇 The law of this plane, and it is about the SHAPE of the duty rather than its strictness
+
+| jurisdiction | what the duty requires | is there a central REGISTER? | open-source mirror / client |
+|---|---|---|---|
+| **Brazil** | Prior registration in **PesqEle** ≥ 5 days before publication: contractor, **value and origin of funds**, methodology, period, sampling plan, weighting, confidence interval, margin of error, and the **responsible statistician's name, digital signature and CONRE registration number** (Res. TSE 23.747/2026; Lei 9.504/1997 art. 33) | ✅ **yes**, public on the TSE portal | ✅ [conre3/pesqEle](https://github.com/conre3/pesqEle) |
+| **France** | Notice filed with the **Commission des sondages** before publication: pollster, commissioning client, sample size, interview dates, **full question text**, margin-of-error statement; the Commission publishes the notice | ✅ **yes**, published online | ✅ [nsppolls/sondages-commission-index](https://github.com/nsppolls/sondages-commission-index) |
+| **Italy** | Deposit on the official **sondaggipoliticoelettorali.it** site before media publication | ✅ **yes** | ✅ [fraba/scrape_sondaggipoliticoelettorali.it](https://github.com/fraba/scrape_sondaggipoliticoelettorali.it) |
+| **South Korea** | Registration with **NESDC**; publication/citation banned 6 days out to 18:00 on polling day | ✅ **yes** | ✅ [YangSeungWon/polis-korea](https://github.com/YangSeungWon/polis-korea) |
+| **Canada** | 🔴 **The most prescriptive disclosure CONTENT in the census** — first publisher must give sponsor, conductor, dates and number contacted; the **sponsor must publish a full methodology report on a public website and keep it there for the rest of the election period**; non-statistical surveys must say so; breach is an offence under s. 495 | ❌ **no** — the duty is DISTRIBUTED across each sponsor's own website | 🔴 **NONE. Zero repositories.** |
+| **United States** | 🔴 **No statute.** AAPOR Transparency Initiative is voluntary self-regulation | ❌ no | ❌ nothing to mirror |
+
+📌 **`R106-1` — where a state keeps a REGISTER, somebody mirrors it; where the duty is DISCHARGED ON
+THE OBLIGEE'S OWN WEBSITE, nobody builds anything at all.** Four registers, four mirrors, built by
+four unrelated parties in four languages. Canada has the strictest disclosure *content* of any
+jurisdiction measured and **not one line of open code**, because there is no single artefact to copy —
+the compliance surface is several hundred separate sponsor websites. 🔴 **This is the first time this
+KB can predict the PRESENCE OR ABSENCE of open supply from the ARCHITECTURE of the obligation rather
+than from its severity, and Canada is the controlled negative case.**
+
+### Strictly-on-plane census, under `106-P5`'s sealed inclusion boundary
+
+**Six repositories. Licences read from bytes. Every URL verified.**
+
+| repo | ★ | fork | s:f | licence — BY BYTES | API says | pushed | region |
+|---|---|---|---|---|---|---|---|
+| [conre3/pesqEle](https://github.com/conre3/pesqEle) | **13** | 4 | 3.25 | **MIT** (`DESCRIPTION`: `License: MIT + file LICENSE`; `LICENSE` is a **37-byte** CRAN stub: `YEAR: 2017 / COPYRIGHT HOLDER: CONRE-3`) | `NOASSERTION` | 2020-10-31 | LATAM |
+| [YangSeungWon/polis-korea](https://github.com/YangSeungWon/polis-korea) | 0 | 0 | n/f | **MIT** (1,062 B) | `MIT` | **2026-12-16** | APAC |
+| [whyalwaysrose/presidentielle-2027](https://github.com/whyalwaysrose/presidentielle-2027) | 1 | 0 | n/f | **MIT** (1,073 B) | `MIT` | **2026-12-16** | EMEA |
+| [nsppolls/sondages-commission-index](https://github.com/nsppolls/sondages-commission-index) | 1 | 4 | **0.25** | **NONE — no licence file on `main`** | `NONE` | 2026-12-03 | EMEA |
+| [matheusbeccalli/brazil-pollster-analysis-tool](https://github.com/matheusbeccalli/brazil-pollster-analysis-tool) | 0 | 0 | n/f | **MIT, translated into Portuguese** (1,098 B, opens `Licenca MIT`) | `NOASSERTION` | 2026-10-25 | LATAM |
+| [fraba/scrape_sondaggipoliticoelettorali.it](https://github.com/fraba/scrape_sondaggipoliticoelettorali.it) | 0 | 0 | n/f | **NONE — no licence file** | `NONE` | 2017-11-22 | EMEA |
+
+**Ceiling: 13★ against a sealed ceiling of ≤ 120★ — `106-P5` holds by a factor of 9.** 🔴 **This is the thinnest plane this KB has ever
+censused by star mass: six repositories totalling 15★.** For comparison the assistive-listening plane
+(pass 105) and healthcare's swallowing plane (22★ across 123 repos) were previously the thinnest.
+
+### Wider tier — the analyst layer that CONSUMES the disclosures (on-plane-adjacent, excluded from the ceiling)
+
+| repo | ★ | fork | s:f | licence — BY BYTES | pushed | what it is | region |
+|---|---|---|---|---|---|---|---|
+| [nsppolls/nsppolls](https://github.com/nsppolls/nsppolls) | **98** | 26 | 3.77 | **NONE — no licence file** | 2022-05-24 | The French poll compilation the collective publishes from the Commission's notices | EMEA |
+| [silvadenisson/electionsBR](https://github.com/silvadenisson/electionsBR) | **79** | 20 | 3.95 | 🥇 **GPL (≥ 2) — declared ONLY in the R `DESCRIPTION` manifest** (1,152 B) | 2026-12-15 | CRAN package for TSE electoral data | LATAM |
+| [MansMeg/SwedishPolls](https://github.com/MansMeg/SwedishPolls) | 54 | 18 | 3.00 | **NONE — no licence file** | 2026-12-15 | Structured record of every published Swedish poll, with house and *n* | EMEA |
+| [filipvanlaenen/eopaod](https://github.com/filipvanlaenen/eopaod) | 29 | **46** | **0.63** | **GPL-3.0** (35,149 B) | 2024-03-30 | European Opinion Polls as Open Data | EMEA |
+| [ZeitOnline/wahltrend](https://github.com/ZeitOnline/wahltrend) | 25 | 3 | 8.33 | **BSD-3-Clause** (1,499 B, contains *Neither the name*) | 2024-11-29 | 🔴 A **publisher's own** polling model, released by ZEIT ONLINE | EMEA |
+| [petres/pollofpolls](https://github.com/petres/pollofpolls) | 17 | 8 | 2.12 | **GPL-3.0** (`LICENSE.md` 34,904 B) + `DESCRIPTION: GPL (>= 3)` | 2026-10-09 | R client for pollofpolls.eu | EMEA |
+| [cnavarreteliz/encuestas-electorales-chile](https://github.com/cnavarreteliz/encuestas-electorales-chile) | 6 | 0 | n/f | **NONE** | 2022-08-01 | Chilean plebiscite poll tracking | LATAM |
+| [filipvanlaenen/asapop](https://github.com/filipvanlaenen/asapop) | 5 | 2 | 2.50 | **GPL-3.0** (35,149 B) | 2026-12-13 | 🥇 **Defines ROPF — the only open machine-readable poll-record format on the plane** | EMEA |
+| [juliuste/wahlrecht](https://github.com/juliuste/wahlrecht) | 5 | 0 | n/f | **ISC** (730 B) | 2020-06-01 | Scraper of wahlrecht.de; **README declares it unmaintained** | EMEA |
+| [JungHoonGhae/k-vote-cli](https://github.com/JungHoonGhae/k-vote-cli) | 3 | 0 | n/f | **MIT** (1,065 B) | 2026-07-08 | Korean election data CLI **with MCP** | APAC |
+| [diegovalle/Elections-2012](https://github.com/diegovalle/Elections-2012) | 3 | 5 | **0.60** | **NONE** | 2012-07-13 | Mexican presidential poll-of-polls, dormant 14 years | LATAM |
+| [dantebertuzzi/BRElections.jl](https://github.com/dantebertuzzi/BRElections.jl) | 2 | 0 | n/f | **MIT** (1,071 B) | 2026-10-26 | TSE data access in Julia | LATAM |
+| [lucianoamor/la-borra](https://github.com/lucianoamor/la-borra) | 2 | 0 | n/f | **GPL-2.0** (18,047 B) | 2015-12-18 | Argentine monitoring of *published* polls, dormant | LATAM |
+| [ariedotcodotnz/nz-poll-of-polls](https://github.com/ariedotcodotnz/nz-poll-of-polls) | 2 | 0 | n/f | **GPL-3.0** (34,904 B) | 2026-11-11 | Bayesian aggregation, NZ 2026 | APAC |
+| [chernosamba/brazil-election-montecarlo](https://github.com/chernosamba/brazil-election-montecarlo) | 2 | 0 | n/f | **MIT** (1,056 B) | 2026-11-16 | Monte Carlo simulation, Brazil 2026 | LATAM |
+| [moturesearch/poll_of_polls](https://github.com/moturesearch/poll_of_polls) | 1 | 0 | n/f | **MIT** (1,097 B) | 2026-11-08 | Motu / NZ Herald poll-of-polls model | APAC |
+| [pcdi/wahlrechtr](https://github.com/pcdi/wahlrechtr) | 1 | 0 | n/f | 🔴 **PLACEHOLDER NEVER FILLED IN** — see below | 2021-05-30 | R interface to wahlrecht.de | EMEA |
+| [tjgksmf1012/kepf-korean-election-forecaster](https://github.com/tjgksmf1012/kepf-korean-election-forecaster) | 0 | 0 | n/f | **NONE** | 2026-06-17 | Korean Bayesian aggregation with house-effect correction | APAC |
+| [Hackquantumcpp/snoutcounter](https://github.com/Hackquantumcpp/snoutcounter) | 0 | 0 | n/f | **GPL-3.0** (35,149 B) | 2026-12-15 | Poll aggregation and electoral modelling site | NA |
+
+### 🔴 FIVE licence states on one plane, and THREE of them are invisible to the GitHub API
+
+Pass 44 (`healthcare`) found the *declared-only-in-prose* state; pass 103 found the *AGPL + §7
+riders* state. This plane exhibits **five**, and the three middle ones all report `NONE` or
+`NOASSERTION`:
+
+1. **Canonical file present** → detected correctly (GPL-3.0 at **35,149 B**; `LICENSE.md` variants at
+   **34,904 B** — a stable 245-byte delta between the two renderings, worth knowing before diffing).
+2. 🥇 **Declared only in the ECOSYSTEM MANIFEST.** `electionsBR` (**79★ — the most-starred repo in
+   the wider tier**) carries `License: GPL (>= 2)` in its R `DESCRIPTION` and **no `LICENSE` file at
+   all**. The API reports `NONE`. **CRAN enforces this field, so it is authoritative — a
+   `LICENSE`-file census and the GitHub API are both wrong about the licence of the plane's largest
+   asset.** Same state: `conre3/pesqEle` (MIT + 37-byte stub).
+3. 🥇 **CANONICAL TEXT, TRANSLATED.** `brazil-pollster-analysis-tool` ships the **MIT licence in
+   Portuguese** (`Licenca MIT`, `A permissao e concedida, gratuitamente…`). The API reports
+   `NOASSERTION` **because GitHub's licence detector is monolingual** — see `intel/trends.md` for the
+   controlled finding this produces.
+4. 🔴 **PLACEHOLDER NEVER FILLED IN.** `pcdi/wahlrechtr`'s `DESCRIPTION` reads, verbatim:
+   > ``License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a license``
+   **Its declared licence is the instruction to pick a licence.** Not unlicensed by decision —
+   unlicensed by an unedited `usethis` scaffold. **New state, not previously recorded by this fleet.**
+5. **Absent entirely** — 7 of the 25 censused repositories, including **both of the two
+   highest-starred** (`nsppolls/nsppolls` 98★ and `SwedishPolls` 54★).
+
+📌 **Modal licence, both denominators declared.** Strictly-on-plane (6 repos): **MIT, 4 of 6** —
+permissive. Wider census (25 repos): **absent, 7**; MIT **8**; GPL-family **7**. 🔴 **Either way
+`106-P13`'s prediction of a copyleft/GPL mode FAILS** — see the scorecard in `agents/trending.md`.
+
+### 🔴 The inherited star:fork gate fires three times and is WRONG three times
+
+Pass 103's synthetic detector — *hold any repository below a 2.0 star:fork ratio out of the data until
+inspected* — was applied as a gate to every row above. **It tripped on exactly three repositories:**
+
+| repo | ★ | fork | ratio | inspection verdict |
+|---|---|---|---|---|
+| `nsppolls/sondages-commission-index` | 1 | 4 | **0.25** | **genuine** — a data mirror inside an org whose main repo has 98★; contributors **fork to submit data updates**, so forks exceed stars by design |
+| `filipvanlaenen/eopaod` | 29 | 46 | **0.63** | **genuine** — "European Opinion Polls as **Open Data**"; same fork-to-contribute-a-row model |
+| `diegovalle/Elections-2012` | 3 | 5 | **0.60** | **genuine** — a dormant 2012 analysis repo forked for coursework |
+
+📌 **`R106-4`: the star:fork detector has a 3/3 false-positive rate on this plane, and the cause is
+structural — pass 103 built it on a plane of purchase-automation SOFTWARE, where a fork is a user; on
+a plane of DATA, a fork is a contribution. Apply the gate only to repositories that are software.**
+🔴 **All three trips were data repositories and none was synthetic. Had the gate been obeyed rather
+than inspected, this pass would have deleted the French register mirror — the single best evidence
+for `R106-1` — from its own census.**
+
+### The primitive that exists nowhere
+
+**A machine-readable, cross-jurisdiction record of a poll's mandated disclosure — a "poll card"** —
+does not exist. The nearest thing on Earth is **ROPF**, defined inside `asapop` (GPL-3.0, 5★), which
+covers opinion polls, incomplete results and electoral lists and converts to CSV. 🔴 **Four states
+compel the same seven or eight fields — pollster, client, dates, sample, method, margin of error, and
+in Brazil the warranting statistician — and there is no shared schema, so each of the four mirrors
+above re-invents the parse.** That is the gap a studio can close in weeks.

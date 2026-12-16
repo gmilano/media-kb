@@ -16191,3 +16191,85 @@ Table 219.3**, which counts *receivers*.
 and **no single region's law tells you that you need both.** Only somebody who has read all four
 instruments prices the engagement correctly — and the four instruments are reconciled, with their
 conflicts named, in `intel/market.md` under this pass.
+
+## Pattern 309 — The poll-disclosure filing gate: one record, four registers, four incompatible filings (pass 106)
+
+**Problem.** A publisher or a polling institute operating across jurisdictions must, for every single
+electoral poll, (a) file it with a different authority in a different format before publication,
+(b) print a different set of mandated fields beside the number, and (c) not publish it at all inside a
+different embargo window. Today each of those is done by hand, per country, per poll, and **the
+penalty for getting it wrong is criminal in two of the four jurisdictions measured.**
+
+**Why this is buildable now.** The four registers are public and already have open clients; the only
+missing piece is the record that sits between them. **No shared schema exists** — see
+`repos/foundations.md` — so every existing client re-invents the parse.
+
+### The wiring, with the specific repositories
+
+1. **Canonical record — start from ROPF, do not invent a schema.**
+   [`filipvanlaenen/asapop`](https://github.com/filipvanlaenen/asapop) (**GPL-3.0**, 35,149 B, Java,
+   pushed 2026-12-13) defines the **Rich Opinion Poll File Format**: opinion polls, incomplete
+   results, electoral lists, with conversion to CSV and SAPOR output. 🔴 **Licence decision, stated
+   up front: ROPF the FORMAT can be implemented freely; `asapop` the IMPLEMENTATION is GPL-3.0, so
+   link it as a separate process (CLI over files) rather than embedding it in a proprietary service.
+   The file format is the asset here, not the JAR.**
+2. **Extend ROPF with the fields the statutes compel and ROPF does not carry** — at minimum the
+   commissioning client, the **funding origin and cost** (Brazil), the **full question wording**
+   (France), the **sponsor's methodology-report URL** (Canada), and the **warranting statistician's
+   council registration number and digital signature** (Brazil). Model these as required-by-
+   jurisdiction, not globally required: a Canadian filing has no statistician field and a Brazilian
+   filing is invalid without one.
+3. **Field collection.** [`getodk/collect`](https://github.com/getodk/collect) (**Apache-2.0**,
+   `LICENSE.md` 10,494 B, 809★) for offline in-person fieldwork, or
+   [`surveyjs/survey-library`](https://github.com/surveyjs/survey-library) (**MIT**, 4,950★) for
+   online instruments. 🔴 **Both are permissive, which `LimeSurvey` (GPL-2.0, 49,469 B) and
+   `kobotoolbox/kpi` (AGPL-3.0, 34,488 B) are not — on this plane the permissive options are the good
+   ones, so there is no trade-off to argue about.**
+4. **Filing adapters, one per register, each starting from a verified client:**
+   Brazil → [`conre3/pesqEle`](https://github.com/conre3/pesqEle) (MIT via `DESCRIPTION`; **dormant
+   since 2020, expect to rewrite**) · France →
+   [`nsppolls/sondages-commission-index`](https://github.com/nsppolls/sondages-commission-index)
+   (**no licence file — ask before reusing**) · Italy →
+   [`fraba/scrape_sondaggipoliticoelettorali.it`](https://github.com/fraba/scrape_sondaggipoliticoelettorali.it)
+   (**no licence, dormant 9 years — treat as documentation of the site's shape, not as code**) ·
+   Korea → [`YangSeungWon/polis-korea`](https://github.com/YangSeungWon/polis-korea) (MIT, pushed
+   2026-12-16, **the only actively maintained register client of the four**).
+5. **Embargo calendar as a state machine, not a config flag.** The windows are not commensurable:
+   **India** bars exit polls across a multi-week notified window (for the 2026 general and bye-elections,
+   **07:00 on 2026-04-09 to 18:30 on 2026-04-29**) and bars display of opinion-poll results on
+   electronic media for **48 hours** before close under s. 126(1)(b) RPA 1951 · **Korea** bars
+   publication *and citation* from **6 days out to 18:00 on polling day** · **France** bars publication
+   on the eve and the day of the vote · **Brazil** permits publication once registered but bans
+   unregistered `enquetes` outright during the campaign. Model as *(jurisdiction, election, window,
+   prohibited act)* where the prohibited act differs per row — publishing, citing, or conducting.
+6. 🥇 **Korea needs a text classifier and nowhere else does.** The NESDC ban reaches *wording*:
+   「우세·열세」, 「경합·박빙」, 「추격」, 「압도」 are prohibited characterisations of the race **even
+   with no figure attached**. So the Korean gate is not a numeric-field check — it is a classifier over
+   editorial prose, and it is **the only place on this plane where a language model is the right
+   tool.** Wire it as an editorial pre-publication check in the CMS, with the prohibited-characterisation
+   list as versioned data rather than a prompt.
+7. **The one thing not to build.** Do not build a forecasting model. The analyst layer already has
+   ~20 of them (`nsppolls`, `eopaod`, `pollofpolls`, `wahltrend`, `snoutcounter`, two New Zealand
+   poll-of-polls) and **none of them discharges a duty.**
+
+### Why a studio can sell this and a local supplier cannot
+
+**No single region holds the problem.** Brazil has the register and the warranting statistician,
+Canada has the strictest disclosure content and no register, France has the question-wording
+requirement, Korea has the wording ban and the only published enforcement record, India has the
+criminal exit-poll window. 📌 **A client publishing polls in three of those four has a problem no
+national vendor has ever had to solve, and the primitive — resolve a published poll to its
+authoritative filing and its per-jurisdiction obligations — exists in open source nowhere on Earth
+across the 18 queries run this pass.**
+
+### Pattern 309-B — the evidence pack, for the client who is already exposed
+
+For a publisher that has **already** published across these jurisdictions, the first deliverable is
+not a build: it is a **retrospective reconciliation** of published polls against register filings.
+The registers are public and the mirrors above already parse them, so this is days of work and it
+produces the one artefact a regulator's letter demands — a per-poll record of what was filed, when,
+by whom, and what was printed beside the number. 🔴 **In Brazil this is also the cheapest way to find
+the exposure that matters: publication without prior registration carries a statutory fine of 50,000
+to 100,000 UFIR under Lei 9.504/1997, and the registration number must be cited on publication, so a
+missing number in the archive is the violation, already visible.** ⚠️ **Quote the UFIR figure as UFIR,
+not as reais — secondary sources convert it inconsistently and the conversion depends on the year.**

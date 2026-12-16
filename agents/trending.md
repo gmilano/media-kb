@@ -9,6 +9,112 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 110: **the plane's own census instrument was the thing that broke, twice**
+
+**What this pass is.** A **new plane** chosen by scanner under pass 109's standing errand — the
+**comics / manga / webtoon localisation plane** (detection ▸ OCR ▸ translation ▸ inpainting ▸
+re-lettering, plus the credit/disclosure layer on top). **55 strictly on-plane artefacts censused**,
+51 of them new to this KB. Full table in `agents/top.md`; sealed predictions and their scoring in
+`compose/predictions_pass110.md`.
+
+### 🥇🥇🥇 Executing pass 109's errand killed this pass's FIRST plane choice before a word was written
+
+The errand was: probe candidate-plane virginity on rule **and** party **and** product handles, and
+publish the per-class readings. Executed over **53 candidate planes**, it did more than confirm pass
+109 — **it refuted this pass's own plane choice at the last moment.** `compensated news access` (the
+press publishers' right and its payment rails) had been chosen, swept across four regions and was
+about to be sealed. Its readings: `press publishers right` **3**, `neighbouring right` **0**,
+`link tax` **0**, `ancillary copyright` **0**, `snippet tax` **0**, `Corint Media` **0**, `CEPIC`
+**0**, `News Media Alliance` **0**, `rsl.xml` **0**, `Really Simple Licensing` **3**, `RSL Collective`
+**5**. Eleven handles, three classes, ten of them under 5.
+
+**Then the bare acronym: `RSL` reads 48** (word-bounded, case-sensitive, 8 files) — and
+`repos/foundations.md:500` already holds the official **RSL 1.0 specification repo at 47★**, with an
+RSL term editor at `:502`. 📌 **`R110-0`: the product rung is NOT one rung.** On the same artefact:
+full name **3** · bare acronym **48** · filename **0**. 🔴 **The filename sub-rung — the one pass 109
+nominated as productive — reads ZERO on a standard this KB had already censused by name.** Virginity
+must be probed on **five** sub-rungs: rule · party-full · party-acronym · product-name ·
+product-filename.
+
+### 🥇🥇 The local grep is contaminated, the mechanism is DIFFERENT from the index's, and `MIT` was never controlled
+
+Pass 109's contamination law concerns the GitHub index, where a term is contaminated by being
+**adoptable as an owner's handle**. The local grep has no owner field, so a second mechanism governs:
+**substring-inside-ordinary-words.** Measured over this KB's 98,650 lines, naive substring vs
+word-bounded vs word-bounded case-sensitive:
+
+| handle | substring | word | word+case | contamination |
+|---|---|---|---|---|
+| `ACE` | 2,642 | 36 | **9** | **99.7 %** |
+| `TAG` | 712 | 80 | **11** | **98.5 %** |
+| `CAP` | 1,643 | 276 | **106** | **93.5 %** |
+| `ICOM` | 30 | **0** | **0** | **100 % — a PHANTOM census** |
+| `ACES` | 264 | 25 | 21 | 92.0 % |
+| `ECAD` | 117 | 32 | 32 | 72.6 % |
+| `GARM` | 23 | 23 | 23 | 0.0 % — real |
+| `Nielsen` | 32 | 32 | 32 | 0.0 % — real |
+
+🔴 **`ICOM` is the finding: on its naive reading the GLAM/deaccession plane looked CENSUSED under a
+party handle; word-bounded that reading is ZERO.** 📌 **`R110-0b`: pass 109's law says a low
+rule-reading HIDES census. The inverse was never stated and is equally real — a high party-reading
+MANUFACTURES census. Two indexes, two mechanisms; carrying one index's decontamination rule to the
+other gets you wrong in the opposite direction.**
+
+🔴 **And it reaches this KB's own control token. `MIT` reads 8,082 as substring and 6,380
+word-bounded: 21.1 % contamination in the instrument used to validate every other probe for roughly
+ten passes.** Every `MIT` count in this KB's history is inflated by about a fifth. **An uncontrolled
+control is worse than none, because it is believed.**
+
+### 🥇🥇 The estimator's error law is not the one pass 107 published
+
+Pass 107's rule — *is the phrase plausible as a shipped artefact's name* — predicted which GitHub
+counts this KB can estimate, and pass 107, 108 and 109 all confirmed it by mis-estimating the
+*implausible* class and nailing the plausible one. **This pass inverted it completely:**
+
+| query | class under pass 107's rule | sealed | actual | signed error |
+|---|---|---|---|---|
+| `"manga translation"` | plausible as a name ⇒ estimable | **95** (85–105) | **272** | 🔴 **−177 (−65.1 %)** |
+| `scanlation` | plausible as a name ⇒ estimable | **60** (54–66) | **240** | 🔴 **−180 (−75.0 %)** |
+| `"lettering automation"` | craft term ⇒ NOT estimable | **≤ 2** | **2** | ✅ **0 — the fragile control HELD** |
+
+📌 **`R110-3`: the estimator's error is not governed by phrase-plausibility but by the SIZE OF THE
+AMATEUR POPULATION behind the phrase.** Pass 107's rule was derived entirely on professional and duty
+planes, where the only people writing the phrase are the few who owe the duty. **On a fan plane,
+thousands of hobby repositories carry the phrase and the estimate is low by 3–4×. The rule is not
+wrong; its domain was never stated.**
+
+### 🥇 The native-script handle found a 3,801★ artefact that every English query missed
+
+`漫画翻译` returned **`MashiroSaber03/Saber-Translator` (GPL-3.0, 3,801★, pushed the day of this
+pass)** — the **fourth-largest artefact on the plane**, absent from all seven English queries.
+`漫画 翻訳` (total 3) and `만화 번역` (total 8) returned a further **10 on-plane artefacts**, none of
+them reachable in Latin script. 📌 On a plane whose artefacts are built by and for a
+native-script community, the Latin-script census is not a census.
+
+### 🔴 Scorecard of the sealed envelope, published entire — 8 hits, 5 failures
+
+| id | claim | outcome |
+|---|---|---|
+| `110-P1` | most-starred on-plane artefact **> 2,000★** | ✅ **HIT** — 10,779★, an order of magnitude over pass 108's 30★ and pass 109's 120★ ceilings |
+| `110-P2` | modal licence **COPYLEFT** and permissive ★-mass **< 50 %** | ✅ **HIT, with declared reserve** — copyleft 20 vs permissive 19 (a one-item margin); ★-mass 32.0 % (robust) |
+| `110-P3` | `"manga translation"` = 95 (85–105) | 🔴 **FAIL**, signed error **−177** |
+| `110-P4` | `scanlation` = 60 (54–66) | 🔴 **FAIL**, signed error **−180** |
+| `110-P5` | `"lettering automation"` ≤ 2 — the deliberate fragile control | ✅ **HIT** (2) |
+| `110-P6` | most-starred artefact is **end-to-end** ⇒ `109-P13` breaks | ✅ **HIT** — and **37 / 55 = 67.3 %** of the plane is end-to-end |
+| `110-P7` | most-starred artefact is single-stage | 🔴 **FAIL by design** — the declared-exhaustive pair worked |
+| `110-P8` | ≥ 1 on-plane artefact findable only by native script | ✅ **HIT** — 11 of them, one at 3,801★ |
+| `110-P9` | ≥ 1 API-vs-bytes licence disagreement, modal mode `NOASSERTION` | ✅ **HIT** — **6 disagreements, 5 of them `NOASSERTION`-vs-real** |
+| `110-P10` | ≥ 3 of the top 10 carry a non-buildable licence | 🔴 **FAIL — 0 of 10.** The top 10 is **100 % licensed**; the blocker is real but it is **copyleft (7/10), not absence** |
+| `110-P11` | ≥ 50 % of on-plane repos carry no declared affiliation | ✅ **HIT on a DECLARED SAMPLE** — 0 of the 8 largest declare one; **not measured across all 55 and not claimed to be** |
+| `110-P12` | **zero** artefacts emit translator credit, AI-translation disclosure or provenance | ✅ **HIT** — 0 hits across the 7 largest READMEs, against `C2PA` at 217 hits elsewhere in this KB |
+| `110-P13` | no licensed corpus shipped **and** ≥ 1 artefact ships weights with **no dataset licence stated at all** | 🔴 **SPLIT — clause A HIT, clause B FAIL.** `manga-ocr` **names** Manga109-s. The corpus is not hidden, it is **declared and restrictive**, which is worse and more precise than what was sealed |
+
+🔴 **The five failures are worth more than the eight hits, and three of them correct instruments rather
+than add data: `110-P3`/`110-P4` refute pass 107's estimator law, and `110-P10` refutes this KB's
+working assumption that unlicensed code is the engagement blocker. On this plane every one of the ten
+largest artefacts HAS a licence and seven of them are copyleft — the blocker is the obligation, not
+the vacuum.**
+
 ## 2026-12-16 — pass 109: **the AUDIENCE built the disclosure layer, and a declared-exhaustive pair had BOTH arms fail**
 
 **What this pass is.** A **new plane**, chosen by SCANNER rather than by plausibility: the

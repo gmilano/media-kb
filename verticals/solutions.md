@@ -5652,3 +5652,51 @@ asserted:** the FOI plane has `alaveteli` (AGPL-3.0, 423★, 162 MB) and `froide
 multi-tenant systems with deployments in many countries**. The disclosure plane's largest *permissive*
 asset is 204★ and 191 MB of model weights. 📌 **It is not that this plane has no code. It is that this
 plane has no PLATFORM under a licence a studio can ship.**
+
+---
+
+## Pass 110 (2026-12-16) — the platform layer under comics localisation, and the join nobody has made
+
+**The question this section answers.** The 55 artefacts in `agents/top.md` are *tools*: they take a
+page in and give a page out. A client engagement needs a *system* — a library that holds the volumes,
+a workflow that routes them, a translation memory that keeps terminology consistent across 200
+chapters, and a reader that serves the result. **Those platforms exist, they are mature, they are
+mostly permissive — and none of them is wired to the comic pipeline.**
+
+| Platform | Repo | Licence (byte-verified where marked) | ★ | What it is, and the AI layer it is missing |
+|---|---|---|---|---|
+| **Komga** | https://github.com/gotson/komga | **MIT** | 6,934 | 🥇 **The best customisation target on this plane.** A media server for comics, manga, BDs and magazines with a **REST API**, OPDS and Kobo sync. MIT, pushed daily. It already models series, volumes, chapters, pages and reading progress — **the exact object graph a localisation pipeline needs and every tool above re-invents as a folder of PNGs** |
+| **Kavita** | https://github.com/Kareadita/Kavita | **GPL-3.0** | 12,310 | Larger, faster, richer reading server covering comics, manga and books. **GPL — a hosted derivative is fine, a proprietary fork is not.** Choose Komga when the client wants to own the code, Kavita when they want the features |
+| **Mihon** | https://github.com/mihonapp/mihon | **Apache-2.0** | 26,251 | **The largest artefact in this whole section.** Android manga reader with a plugin/extension architecture. Permissive. **The obvious delivery surface for on-device translation — and `LemonMTL`/`koharu` are the obvious engine. Nobody has joined them** |
+| **Weblate** | https://github.com/WeblateOrg/weblate | **GPL-3.0** | 6,210 | Web localisation platform with translation memory, glossaries, QA checks, review workflow and version-control integration. **It is the missing middle of every pipeline above: the tools translate a page and forget it; Weblate remembers the terminology across the series** |
+| **Tolgee** | https://github.com/tolgee/tolgee-platform | 🔴 **MULTI-LICENCE MONOREPO — BYTES (11,865 B); the API field says `NOASSERTION`. Apache-2.0 by default, with `ee/` and `webapp/src/ee` under a SEPARATE enterprise licence** | 4,173 | Developer-friendly localisation platform. 📌 **A seventh licence-metadata disagreement, and a new shape: the split is PER DIRECTORY, like MPL-2.0's per-file copyleft. An integrator who vendors the repo wholesale ships the enterprise directories too** |
+| **Calibre** | https://github.com/kovidgoyal/calibre | **GPL-3.0** | 26,764 | Ebook management with a mature conversion and metadata pipeline. Relevant where the deliverable is a distributable EPUB/CBZ rather than a served library |
+| **LabelPlus** | https://github.com/LabelPlus/LabelPlus | **GPL-2.0** | 284 | **The plane's only interchange format** — see `repos/foundations.md`. The format a workflow platform should read and write if it wants the existing translation groups to adopt it |
+
+### 🔴 The join that does not exist, stated precisely
+
+Every one of the 55 localisation tools treats a chapter as **a directory of images**. Every one of the
+platforms above treats it as **a modelled entity with an API**. 📌 **There is no artefact anywhere in
+this census that connects them.** Concretely, none of the following exists as open source:
+
+- a **Komga or Kavita plugin** that sends a volume through a translation pipeline and writes the
+  result back as a new language edition of the same series;
+- a **Weblate or Tolgee connector** that treats extracted balloon text as translatable units, so that
+  a 200-chapter series keeps one glossary and one translation memory instead of 200 independent runs;
+- a **Mihon extension** that calls an on-device engine, although both the reader (Apache-2.0, 26,251★)
+  and the engine (`koharu`, Apache-2.0, 7,046★) are permissive and actively maintained.
+
+🔴 **This is the single most buildable deliverable the pass found, and it is buildable precisely
+because the two halves are permissive: Komga (MIT) + koharu (Apache-2.0) + Weblate's API. The
+copyleft concentration measured on this plane sits in the TOOLS, not in the PLATFORMS.**
+
+### ⚠️ Gaps in this section, declared rather than padded
+
+- **OmegaT**, the established open-source CAT tool, **was not tabled**: it is not hosted on GitHub
+  under a canonical organisation and the handles searched returned only unrelated third-party plugins
+  (`miurahr/omegat-pdic`, `havet/TMX2Moses`). **Searched, not found here, and therefore not published
+  with a guessed URL.**
+- **No publisher-side editorial or rights platform** (the equivalent of Odoo for ERP or OpenMRS for
+  healthcare) was found for comics. The licensing, territory and royalty administration that a manga
+  publisher actually runs on is **entirely proprietary**, and this pass found no open counterpart.
+  **Searched on rule, party and product handles; declared as a genuine absence.**

@@ -3755,6 +3755,43 @@ frameworks, bidding protocols, taxonomies — and code to detect ad-blockers.** 
    Canada goes unexamined or unplaced in this KB.
 4. 🔴 **A single North American pitch will be wrong in one of the two countries.** Price them apart.
 
+
+### Pass 110 (2026-12-16) — the comics / manga / webtoon localisation layer in North America
+
+**Position: the market, not the makers.** North America is where translated manga and webtoons are
+**sold** — and, on this plane, that is all it is. 🔴 **Of the 55 strictly on-plane artefacts censused
+this pass, NOT ONE carries a declared North American affiliation.** The most research-complete
+artefact on the plane (`ragavsachdeva/magi`, 481★ — panel, character, text-block and speaker
+detection) has **no README and no licence file**, so this KB assigns it no region at all. **Gap query
+class declared: measured on rule, party-full, party-acronym, product-name, product-filename and
+native-script handles. This is a measured absence, not an unsearched one.**
+
+**Instruments that do bite here, and they are not localisation law — they are synthetic-media law.**
+The US has no instrument addressing translation credit or AI-translation disclosure. What it has is a
+labelling and consent regime that a localisation deliverable falls into sideways: the **TAKE IT DOWN
+Act** (enforced from May 2026) and the **NO FAKES Act** (advanced June 2026) push vendors toward
+documented consent and labelled output; **California SB 53** and **Texas TRAIGA** bind at state level;
+and **Executive Order 14365** (11 December 2025) created a Justice Department task force to challenge
+state AI laws, with a bipartisan federal pre-emption draft stalled since June 2026. ⚠️ **Several of
+these datings come from secondary trackers and market-research pages; they are published because they
+are actionable and flagged because they need checking against primary text.** 🔴 **Canada: no federal
+AI statute — AIDA died with Bill C-27 in January 2025 — and no on-plane code. Declared gap.**
+
+**The opportunity, stated as the thing a studio can actually sell.** The buyer here is a **licensed
+English-language publisher or a platform**, and the thing they cannot buy is **provenance**. The
+census found **zero artefacts that emit a translator credit, an AI-translation disclosure or a
+provenance manifest** (`110-P12`, confirmed across the seven largest READMEs) — on a plane whose entire
+output is published matter, and in a KB that censuses `C2PA` at 217 hits across 12 files. 📌 **The
+deliverable is the join: a localisation pipeline that writes a C2PA manifest naming the engine, the
+human reviewer and the licensed source edition. It is the only region where the buyer has a legal
+reason to want one, and there is no competitor because no open artefact does it.**
+
+⚠️ **The engagement's hard constraint, and it is a North American constraint specifically.** The
+publisher's lawyers will ask what the weights were trained on. On this plane the honest answer is
+usually Manga109-s or nothing stated. **The clean subset is `MomoTranslator` (MIT, pure OpenCV, no
+weights at all) and the Apache-2.0 group (`koharu`, `MangaTranslator`, `manga-cleaner`, `LemonMTL`)
+with their checkpoints traced.** Quote the legal triage as week one, not as a risk line.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7955,6 +7992,50 @@ vocabulary returns an empty set and would have declared the plane dead.**
 4. 🔴 **EMEA contributes no code to this plane, and the AVMSD-register probe returning 0 is the reason a
    studio should not expect a European reference implementation to appear.**
    contract.** These are law-firm notes and official portals, not gazette texts read in full.
+
+
+### Pass 110 (2026-12-16) — the comics / manga / webtoon localisation layer in EMEA
+
+**Position: the second-largest market on Earth, one attributable artefact, and the only enforcement
+action against a named aggregator this pass will cite.** France is the largest manga market outside
+Japan and Europe is the plane's second commercial centre, yet EMEA's on-plane code supply is
+**one artefact**, and it is attributable only through its **licence file**:
+`P4ST4S/AutoScanlate-AI` (36★), whose bespoke licence names a French author and a `.dev` contact
+domain. 🔴 **And it is a NON-COMMERCIAL licence** — self-titled "NON-COMMERCIAL OPEN SOURCE LICENSE",
+a contradiction under the Open Source Definition. **The region's single contribution to this plane
+cannot be used in a client deliverable.**
+
+⚠️ **`Ryadlagdim/manga-arabic-translator` (English→Arabic, pushed 2026-12-16, no licence file) is NOT
+assigned to EMEA.** Target language is not affiliation. This KB assigns a region from declared
+affiliation, and an Arabic output language declares a market, not an author. **The rule is kept and
+the cost of keeping it is published.**
+
+**Instruments. The EU has the labelling duty the whole plane will eventually be judged against, and
+nobody has implemented it.** **Article 50 of the AI Act** — transparency for AI-generated or
+AI-manipulated content — is the only instrument in any region that attaches directly to the *output*
+of a localisation pipeline. Sources place its application at **2 August 2026**, with a grace period to
+**2 December 2026** for systems already on the market, while others place the content-marking duty at
+2 December 2026 following the **Digital Omnibus**; a Commission guidance document on Article 50 and a
+finalised **Code of Practice on AI-generated content transparency** are reported as published on
+**20 July 2026**. ⚠️ **Those dates conflict across sources and the conflict is PUBLISHED, NOT AVERAGED
+— verify against the Official Journal before putting any of them in a contract.** The **AVMSD review**
+is expected to be the 2026–2027 vehicle for aligning audiovisual rules with the AI Act. Separately,
+penalties are framed around **3 % of turnover** in trade reporting of the labelling regime.
+
+**Enforcement, cited as an instrument and not as a target list.** Spanish police dismantled the
+large Spanish-language aggregator **TuMangaOnline in April 2026**. 🔴 **Per the restraint declared in
+`compose/predictions_pass110.md`, this pass names no other aggregator, mirror or index, links to none,
+and treats enforcement actions as instruments rather than as a source of examples.**
+
+**The opportunity.** EMEA is the one region where the **compliance layer is the product**. A European
+publisher shipping AI-assisted translations into the EU market needs, from August or December 2026
+depending on which reading survives, a defensible answer to "is this labelled, and by whom was it
+reviewed?" 📌 **The deliverable is an Article 50 evidence trail wired into the pipeline: per-page
+record of engine, model version, human reviewer and sign-off, exported as a manifest. The census found
+no artefact that produces one. In EMEA that is not a nice-to-have, it is the thing that makes the
+pipeline shippable at all.** Build it on the permissive half — `koharu` (Apache-2.0) under a Komga
+(MIT) library — because the copyleft head of this plane would otherwise force publication of the
+client's whole service.
 
 ### APAC
 
@@ -12175,6 +12256,60 @@ that ranking attached, not as an equal.**
    duty handles missed. **For a Japan, Korea or Indonesia engagement, budget a native-language sweep
    before concluding anything about supply.**
    withdrawn to a hypothesis by pass 107 itself and is NOT reinstated here.**
+
+
+### Pass 110 (2026-12-16) — the comics / manga / webtoon localisation layer in APAC
+
+**Position: APAC wins this plane on every axis at once, and that has not happened before in this KB.**
+Previous passes repeatedly found the three axes — code, data, rule — split across continents, so that
+an engagement was necessarily multi-regional. **Here one region holds the source material, the
+commercial deployment, the state subsidy, the enforcement machinery and the largest artefacts.**
+
+**Code.** The plane's head is APAC-made in substance even where it is unattributable in form. The
+**fourth-largest artefact, `MashiroSaber03/Saber-Translator` (GPL-3.0, 3,801★), was reachable ONLY
+through the native-script handle `漫画翻译`** and appeared in none of the seven English queries;
+`漫画 翻訳` and `만화 번역` returned a further ten on-plane artefacts invisible in Latin script.
+**Two artefacts are regionally attributable by declared evidence, and in both cases the evidence is in
+the LICENCE FILE rather than the README:**
+
+- `msxie92/MangaInpainting` (189★) — its licence names **The Chinese University of Hong Kong** and
+  Tien-Tsin Wong. 🥇 **A new attribution route for this KB: the LICENCE file names a jurisdiction.
+  It is stronger evidence than README language, because a licence is a legal instrument and a language
+  is a choice.** The licence grants commercial use on written notice plus mandatory citation.
+- `changjun7539-maker/MangaTransStudio` — a **Korean-language licence** pointing at a Korean
+  distribution domain. 🔴 **All rights reserved: modification, decompilation and redistribution
+  forbidden, personal use only.**
+
+**Rule, and the instruments are unusually concrete.** **Japan** is the only state on Earth
+*subsidising* this plane: Nikkei reported in **January 2026** that the government will foster
+translators able to localise manga rapidly with AI, explicitly to pull readers off pirate sites, and
+the **Agency for Cultural Affairs** is using AI to find illegal sites; **METI** is reported weighing a
+subsidy package — **¥11.5 bn** in one account, a ~$70 m package for nine publishers in another, with
+the named companies differing between outlets. ⚠️ **Those figures conflict and are published as
+conflicting.** Japan otherwise has no binding AI statute, relies on a voluntary **"comply or explain"
+Transparency & IP Code**, and permits AI training under a statutory **TDM exception**. **South Korea's
+AI Basic Act took effect 22 January 2026** — the broadest AI-specific law in Asia — and
+**Article 31(1) requires operators to notify users IN ADVANCE that a product is powered by generative
+AI**; Korea **declined** to add a TDM exception in February 2026. **Indonesia** is the most active on
+publisher rights: **Komdigi has proposed reviewing Presidential Regulation No. 32 of 2024** to secure
+economic value for news used as AI training data, and a **copyright bill licensing AI training through
+collective bodies** was reported heading to a **12 December** vote, opposed by Google, Meta and
+TikTok, with government and parliament reported as agreeing that wholly AI-generated works receive no
+copyright protection. ⚠️ **The Indonesian bill's status and vote date rest on a single blog-class
+source and must be checked against parliamentary records.**
+
+**Enforcement.** The **Content Overseas Distribution Association (CODA)**, representing major manga
+publishers, helped shut the largest scanlation aggregator in early 2026.
+
+**The opportunity, and it is the inverse of the usual one.** 📌 **In APAC the studio is not selling
+capability — the capability is local, free and better. It is selling LEGITIMATION.** Korea's Article
+31(1) is a *prior notification* duty: a Korean platform shipping AI-translated webtoons must tell the
+reader before they read. Japan's subsidy is aimed at *trained humans using AI*, not at automation.
+**Both point at the same deliverable: a human-in-the-loop localisation desk with a per-page record of
+what the machine did and which person approved it.** `BallonsTranslator` (GPL-3.0, 5,382★) is the
+reference for the *shape* of that workflow; the record-keeping layer does not exist anywhere and is
+the billable part. 🔴 **Build it beside the copyleft head, not inside it: `koharu` (Apache-2.0) is the
+only multi-thousand-★ engine that will not oblige the client to publish their service.**
 
 ### LATAM
 
@@ -16509,6 +16644,46 @@ the reason the mechanism exists: code follows platforms, not statutes.**
 
 4. ⚠️ **Statute and resolution numbers here come from legal press and official portals, not from
    gazette texts read in full. Verify before contract.**
+
+
+### Pass 110 (2026-12-16) — the comics / manga / webtoon localisation layer in LATAM
+
+**Position: one artefact, found on the last sweep of the pass, and attributable by a word.** LATAM's
+entire on-plane code supply is **`josisss/sakura-translate` (MIT, 1,098 B → 1,020 B normalised, 0★,
+pushed 2026-12-16)** — a self-hosted AI translator for *"mangás, manhwas, **HQs**"*. 🥇 **`HQ` =
+*história em quadrinhos*, the Brazilian term for comics. It is a MARKET term, not merely a Portuguese
+word, and this KB assigns the region on that basis — the same attribution route that `healthcare`
+`c44` established with `ILPI`: a term of art names a jurisdiction, a language does not.**
+
+🔴 **It was found by the `sort=updated` errand and by nothing else.** At 0★ it is invisible to every
+star-ranked query this pass ran. **Tenth consecutive pass in which that errand paid, and the first in
+which it produced a region's only attributable artefact.** ⚠️ `jedzqer/manga-translator-android`
+(618★, **AGPL-3.0 by bytes against a `NOASSERTION` API field**) explicitly targets *Português
+(Brasil)* — **but a target language is not an affiliation and it is NOT counted here.**
+
+**Instruments: LATAM has no localisation rule, and a very live platform-remuneration fight.** Nothing
+in the region addresses translation credit or AI-translation labelling. What is moving is the
+*upstream* question of whether platforms and AI systems must pay for content at all. In **Brazil**:
+**PL 2.630/2020** carried platform-payment provisions in later drafts, **PL 1.354/2019** follows the
+Australian bargaining model, and a newer **PL 6.155/2026** proposes a **5 % levy on Big Tech revenue
+in Brazil**; a researcher has publicly alleged pressure to strip the copyright articles from the final
+text. **CADE** is investigating whether Google abused dominance by using journalistic content in AI
+tools without compensating publishers. Brazilian media, music and rights associations have jointly
+demanded remuneration for content used in AI training. Reporting also claims **one outlet in four has
+lost more than 20 % of its audience** since Google's AI Overviews rolled out. ⚠️ **Bill numbers, dates
+and that audience figure come from trackers, trade press and advocacy sources, not official gazettes;
+several of the LatAm Journalism Review items carry inconsistent metadata dates. Published because
+actionable, flagged because unverified in primary source.** 🔴 **Spanish-speaking LATAM returned no
+instrument and no code on any handle class: declared gap, measured, not assumed.**
+
+**The opportunity, and it is a real one precisely because the region is thin.** Brazil is a top-three
+manga and webtoon market by readership and its official translation pipeline is a fraction of demand.
+📌 **The deliverable here is the most conventional of the four regions and the easiest to close: a
+Portuguese-and-Spanish localisation desk, built on the permissive stack (`koharu` Apache-2.0 for the
+engine, Komga MIT for the library, Weblate for terminology across long-running series), sold to a
+publisher or platform that currently licenses only its top titles.** There is no local open-source
+incumbent to compete with — **the region's one artefact is a 0★ weekend project under MIT, which a
+studio may freely build on and should credit.**
 
 ## Globant positioning
 
@@ -23822,3 +23997,59 @@ REGISTERS.**
   licensed. **Nobody is watching live, so it is declared and not done.**
 - 🔴 **No individual creator is named and no self-regulator complaint ruling against a private person is
   reproduced**, per the restraint declared in `compose/predictions_pass109.md`.
+
+---
+
+## Pass 110 (2026-12-16) — cross-region: the first plane in this KB that ONE region wins outright
+
+**The standing regional law of this fleet, as inherited.** Six consecutive confirmations across
+industries held that **a region is not thin, it is thin IN AN AXIS** — code, data, or rule — and that
+the axes scatter, so a serious engagement is necessarily multi-regional. `healthcare` `c44` put it
+most sharply: disfagia split its three axes across three continents and *therefore* only a global
+studio could quote it.
+
+🔴 **This plane breaks that pattern, and it is the first one in 110 passes to break it cleanly.**
+
+| axis | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **source material** | — | — | 🥇 **all of it** | — |
+| **code (attributable)** | **0** | 1, **non-commercial** | 2, both via **licence file** | 1, **MIT** |
+| **code (in substance)** | — | — | 🥇 **the head, incl. 3,801★ reachable only via `漫画翻译`** | — |
+| **state support** | — | — | 🥇 **Japan: METI subsidy + Agency for Cultural Affairs** | — |
+| **enforcement machinery** | — | 1 action (Spain, April 2026) | 🥇 **CODA** | — |
+| **output-labelling rule** | synthetic-media law only | 🥇 **AI Act Art. 50** | Korea **Art. 31(1)** prior notice | **none** |
+| **commercial market** | 🥇 **largest** | 2nd | large + domestic | large, under-served |
+
+📌 **`R110-12`: APAC holds five of seven axes. The inherited law — that no region reunites the axes —
+is not a law about regions; it is a law about DUTY PLANES.** A duty is created by a legislature, so
+its instruments are national and its code follows the obligees, who are scattered. **A CRAFT plane's
+axes follow the craft, and this craft has one homeland.** The two previous passes censused duties
+(judicial transparency, paid-promotion disclosure) and both scattered. This pass censused a craft and
+it concentrated. **The axis-scatter law should be restated as applying to duty planes only, and this
+pass is its first counter-example.**
+
+🔴 **The one axis APAC does not hold is the one a studio sells: the OUTPUT-LABELLING RULE lives in
+EMEA.** Article 50 attaches to AI-generated or AI-manipulated content wherever it is placed on the EU
+market — so a Japanese publisher shipping AI-assisted translations into Europe is bound by a European
+instrument while sitting on Japanese code, Japanese subsidy and Japanese source material. 📌 **That
+single mismatch is the entire commercial case for a global studio on this plane: the capability is in
+one region, the obligation is in another, and nobody who holds only one of them can ship.**
+
+### 🔴 Transversal gaps, declared entire
+
+- **No standards body, publisher association or collecting society has an open artefact.** The census
+  of rights-holder and trade bodies returned nothing permissive, maintained and in use. The rights
+  layer of this plane is **entirely proprietary or entirely absent.**
+- **No artefact on this plane emits a translator credit, an AI-translation disclosure or a provenance
+  manifest** — zero of 55, confirmed across the seven largest READMEs, in a KB that censuses `C2PA`
+  at 217 hits. **The duty layer is missing exactly where the output is published.**
+- **No open publisher-side rights, territory or royalty platform for comics exists at all** — the
+  Odoo-equivalent of this industry is absent. Searched on rule, party and product handles.
+- **No artefact ships a licensed training corpus. Not one of 55.** The code licences are clean in a
+  third of cases and the corpora are clean in none.
+- 🔴 **Affiliation: 0 of the 8 largest artefacts declare one.** The two regional attributions this
+  pass made in APAC were made from **licence files**, and the one in LATAM from a **market term**.
+  **`gh api users/{login}` remains denied (ninth consecutive pass: "sessions are bound to their
+  configured repositories"), so no artefact is placed by its owner's profile.** The region that
+  plainly leads this plane is the region this KB can least often prove — and that bill is published
+  rather than paid silently by guessing.

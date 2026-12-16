@@ -10,6 +10,49 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 110: **the `sort=updated` errand pays a TENTH time, and this time it found the only LATAM artefact on the plane**
+
+`healthcare` `c45`'s errand — census by `sort=updated` as well as `sort=stars` — run for the tenth
+consecutive pass. On this plane it was not a supplement; **it was the only way to see half the
+population.**
+
+`sort=stars` on `manga translation`, `comic translation`, `manga ocr`, `scanlation`,
+`webtoon translation`, `speech balloon detection` and `manga inpainting` returns a stable head: the
+same six or seven multi-thousand-★ pipelines in every query. **`sort=updated` on the same handles,
+on 2026-12-16, returned a completely disjoint population — eleven artefacts at 0–4★ pushed THAT DAY:**
+
+| Repo | Licence | ★ | Pushed | Why it matters |
+|---|---|---|---|---|
+| https://github.com/josisss/sakura-translate | **MIT** (1,098 B → **1,020 B**) | 0 | 2026-12-16 | 🥇 **The only LATAM-attributable artefact on the plane.** Self-hosted AI translator for "mangás, manhwas, **HQs**" — `HQ` = *história em quadrinhos* |
+| https://github.com/Ryadlagdim/manga-arabic-translator | **none** | 0 | 2026-12-16 | English→Arabic manga/manhua in the browser. ⚠️ **Target language is NOT affiliation: no region assigned** |
+| https://github.com/finnuen/LemonMTL | **Apache-2.0** | 29 | 2026-12-16 | Android port of `koharu` — on-device detection, OCR, translation. **Permissive and current** |
+| https://github.com/LighghtEeloo/picnic | **Apache-2.0** | 0 | 2026-12-16 | macOS companion reader for **printed** manga — line-by-line JA→ZH against a physical book |
+| https://github.com/minh282906/MoFu | **MIT** (1,065 B → **1,020 B**) | 4 | 2026-12-16 | Fully local manga text + furigana via ONNX + llama.cpp, no API |
+| https://github.com/Shitful1919810/LabelQt | **MIT** (1,064 B → **1,020 B**) | 1 | 2026-12-16 | Cross-platform Qt editor for **LabelPlus** project files — the interchange format gets a second implementation |
+| https://github.com/meangrinch/MangaTranslator | **Apache-2.0** | 392 | 2026-12-16 | Permissive end-to-end app; appears in both sorts |
+| https://github.com/Liiesl/EasyScanlate | **MIT** (1,063 B → **1,020 B**) | 67 | 2026-12-16 | Manhwa-oriented automation |
+| https://github.com/ucx0204/CarrotMangaTranslator | **GPL-3.0** | 116 | 2026-12-16 | Desktop OCR + translation + inpainting |
+| https://github.com/tuantran00541-spec/manga-translator | **AGPL-3.0** | 1 | 2026-12-16 | Typesetting + inpainting + OCR |
+| https://github.com/4163/bloom-tl | **GPL-3.0** | 0 | 2026-12-15 | Translation workflow driven by coding agents over `manga-translator-ui` |
+| https://github.com/sagniKdas53/manga-tl | **none** | 0 | 2026-12-16 | Automated scanlation translation + typesetting dashboard |
+| https://github.com/changjun7539-maker/MangaTransStudio | 🔴 **ALL RIGHTS RESERVED** (1,290 B) | 0 | 2026-12-15 | JA→KO translation/proofing/typesetting for Windows. **A LICENSE file that grants nothing** |
+
+📌 **`R110-4`: on this plane the two sorts do not disagree about ranking — they return DISJOINT
+POPULATIONS.** The star sort returns a mature oligopoly of six pipelines; the update sort returns a
+daily churn of single-developer forks and ports. **Every artefact this pass could attribute to LATAM,
+and the only one it could attribute to a region by a declared market term rather than a language,
+came from the update sort.** A studio that censuses this plane by stars will conclude it is a solved
+Chinese/Japanese monoculture; the update sort shows a worldwide amateur front line.
+
+### 🔴 Star:fork ratio — pass 103's synthetic detector, recorded
+
+`manga-image-translator` 9.8 · `koharu` 12.9 · `BallonsTranslator` 14.5 · `manga-translator-ui` 20.4 ·
+`comic-translate` 8.6 · `manga-ocr` 19.4 · `mokuro` 14.4 · `SickZil-Machine` 9.5 ·
+`comic-translation` 12.7 · `manga-translator-android` 18.7 · `magi` 20.9 · `Poricom` 15.5.
+**Range 8.6–20.9, no outlier above 25 and none below 8.** 📌 **Nothing on this plane's head shows the
+high-★/low-fork signature of purchased attention — unusually clean for a plane this large, and
+consistent with a population whose stars come from people who actually ran the tool.**
+
 ## 2026-12-16 — pass 109: **the `sort=updated` errand pays a NINTH time, and this time the two sorts disagree about the METHOD**
 
 **The inherited errand** (from `healthcare` `c45`) is to census by `sort=updated` as well as

@@ -10839,3 +10839,97 @@ and this is the case that justifies it.**
 this KB has twice corrected its own under-recording of this repository (an earlier cycle had it at
 ~96k): the star field of a top-200 repository drifts faster than a monthly refresh, and any pass quoting
 it should quote its measurement date.**
+
+---
+
+## Pass 110 (2026-12-16) — foundations of the comics / manga / webtoon localisation plane
+
+**What a foundation is on this plane.** The localisation chain has five mechanical stages — **text
+block / balloon detection ▸ vertical-and-hand-lettered OCR ▸ constrained MT ▸ screentone-aware
+inpainting ▸ re-typesetting**. A foundation is an artefact a studio can **build on**, which on this
+plane means two things at once: a licence that permits it and **weights whose corpus permits it**.
+🔴 **The second filter removes more artefacts than the first, and this is the only plane in this KB
+where that has been true.**
+
+| Repo | Licence (byte-verified) | ★ | Stage | Why it is foundational |
+|---|---|---|---|---|
+| https://github.com/koharu-rs/koharu | **Apache-2.0** | 7,046 | all five | **The permissive anchor of the whole plane.** Rust, actively pushed, and the only multi-thousand-★ artefact a commercial deliverable can be based on without a copyleft obligation. Already ported to Android as `LemonMTL` |
+| https://github.com/zyddnys/manga-image-translator | **GPL-3.0** | 10,779 | all five | **The reference implementation of the chain.** Read it to learn the stage boundaries; its GPL means a derivative service must publish. Its own README proposes paired-manga corpora it does not have |
+| https://github.com/ogkalu2/comic-translate | **Apache-2.0** | 3,033 | all five | Second permissive pipeline, app + browser extension. Uses a **LaMa-class checkpoint** for inpainting — trace that checkpoint before shipping |
+| https://github.com/kha-white/manga-ocr | **Apache-2.0** | 2,855 | OCR | **The de-facto manga OCR**, depended on by `Poricom` and others. ⚠️ **Weights trained on Manga109-s + CC-100. Apache-2.0 on the code does not extend to the corpus** |
+| https://github.com/dmMaze/BallonsTranslator | **GPL-3.0** | 5,382 | all five + manual edit | The reference for the **human-in-the-loop** shape: automatic pass plus hand correction of image and text layers. The right model for a paid localisation desk |
+| https://github.com/MashiroSaber03/Saber-Translator | **GPL-3.0** | 3,801 | all five | Fourth-largest artefact on the plane and **reachable only through `漫画翻译`**. Non-technical-user framing, which is where the market actually is |
+| https://github.com/LabelPlus/LabelPlus | **GPL-2.0** | 284 | interchange | 🥇 **The plane's only INTERCHANGE FORMAT.** Translation groups exchange LabelPlus project files; `Shitful1919810/LabelQt` is a second independent implementation of the reader. **A format with two implementations is infrastructure; one with one is a file extension** |
+| https://github.com/msxie92/MangaInpainting | 🔴 **Bespoke CUHK licence (2,470 B) — commercial use granted on WRITTEN NOTICE + mandatory citation** | 189 | inpainting | **Screentone-aware inpainting — the one stage generic models do badly.** Manga pages are not photographs: erasing lettering over halftone requires reconstructing the tone, and this is the published method for it |
+| https://github.com/alicewish/MomoTranslator | **MIT** (1,060 B → **1,020 B**) | 233 | all five | 🥇 **The only head artefact with NO MODEL WEIGHTS — pure OpenCV.** Therefore the only one with **zero corpus liability**, and the correct starting point when the client's lawyers say no to trained weights |
+| https://github.com/NeTRuNNeRGLiTCH/manga-cleaner | **Apache-2.0** | 80 | cleaning | Permissive, single-stage, embeddable. The cleaning step isolated from any pipeline |
+| https://github.com/Aeonss/StitchTool | **MIT** (1,055 B → **1,020 B**) | 73 | prepress | 🥇 **The only WEBTOON-specific artefact in the foundations set.** Webtoons are infinite vertical strips, not pages: they must be stitched, split and de-duplicated before any page-oriented tool can touch them. **Every manga pipeline above silently assumes a page** |
+| https://github.com/ragavsachdeva/magi | 🔴 **NO LICENCE FILE** | 481 | detection + transcript | **The most research-complete artefact on the plane** — panels, characters, text blocks *and* speaker attribution, which is what accessibility and audio-description output needs. **And it cannot be used by anyone.** Published here precisely so the gap is visible |
+
+### 🔴 Finding 1 — the licence distribution inverts every previous plane in this KB
+
+**55 strictly on-plane artefacts: copyleft 20 (36.4 %) · permissive 19 (34.5 %) · no licence field 16
+(29.1 %).** By ★-mass over 44,539★: **copyleft 64.6 % · permissive 32.0 % · unlicensed 3.5 %.**
+
+⚠️ **Declared reserve: 20 against 19 is a one-item margin and a single reclassification flips the
+modal count. The ★-mass figure does not flip.** 📌 **`R110-2`: licence modality is a property of the
+SUPPLY COMMUNITY — compliance, academic, or fan — not of the industry, the obligee or the owner's
+legal form.** This KB measured permissive-modal supply on academic planes (citability) and
+low-unlicensed shares on state-owned planes (procurement). **The scanlation-descended fan toolchain is
+a third class, and its norm is GPL.** A studio forecasting reusability must forecast per community.
+
+### 🔴 Finding 2 — the fleet MIT byte-constant replicates in a SEVENTH industry, and it detected a hidden rider
+
+Re-implemented from the prose specification committed to this KB (NFKC · fold U+2018/19/1C/1D · strip
+the title in both spellings · strip an anchored `^copyright\s*(\(c\)|©)?\s*\d{4}` line · word-level
+cut) and run on this plane's twelve MIT-named licence files:
+
+**11 of 11 clean files converge on 1,020 B, hash `fe2a9817987f`, from a raw range of 1,055–1,098 B.**
+
+🥇 **The twelfth is the finding. `JeffersonQin/YuzuMarker` (113★) normalises to 1,377 B / hash
+`7d2e97dc7797` — 357 B over the constant — because its MIT text carries an "Additional Clause"
+restricting for-profit proprietary derivatives to companies that have purchased a commercial
+licence.** 📌 **`R110-9`: the MIT byte-constant is not a curiosity, it is a RIDER DETECTOR. Any
+MIT-named file whose normalised form is not 1,020 B has been edited, and the edit is where the
+commercial restriction lives.** The GitHub API field for this repository says `NOASSERTION`; a census
+of licence *names* reads "MIT"; **only the byte count gets it right.** ⚠️ **Limitation restated from
+pass 106: this re-implementation reproduces the SIZE exactly and the hash matches this KB's own prior
+re-implementation (`fe2a9817987f`) but NOT `healthcare`'s committed `b854c0b41057`. The size constant
+is portable; the canonical form is not.**
+
+### 🔴 Finding 3 — six licence-metadata disagreements, and `NOASSERTION` points in BOTH directions
+
+| Repo | API field | Bytes say | Direction |
+|---|---|---|---|
+| `jedzqer/manga-translator-android` | `NOASSERTION` | **AGPL-3.0** (34,700 B) | **Stricter than metadata** — network copyleft on a translation service |
+| `JeffersonQin/YuzuMarker` | `NOASSERTION` | **MIT + commercial rider** (1,436 B) | **Stricter** — not OSI-conformant |
+| `P4ST4S/AutoScanlate-AI` | `NOASSERTION` | **Bespoke non-commercial** (3,175 B) | **Stricter** — self-titled "non-commercial open source", a contradiction under the OSD |
+| `changjun7539-maker/MangaTransStudio` | `NOASSERTION` | **All rights reserved** (1,290 B) | **Stricter** — a LICENSE file that grants nothing but personal use |
+| `msxie92/MangaInpainting` | `NOASSERTION` | **Bespoke CUHK academic licence** (2,470 B) | 🥇 **LOOSER than metadata — commercial use IS granted**, on written notice and a citation |
+| `wiryaimd/manga-translator` | **`MIT`** | **No licence file at all** (6 filenames × 2 branches) | **Looser than reality** — the metadata asserts a grant the repository does not make |
+
+📌 **`R110-5`: `NOASSERTION` is not a direction.** `healthcare` `c44` found a repository that read
+permissive and forbade the engagement's two uses; this pass found the mirror image — a repository that
+reads as nothing and **permits commercial use**. **Four of six disagreements are stricter than the
+metadata, one is looser, and one runs the opposite way entirely (metadata asserts MIT where no file
+exists). Read the bytes. When there is no file, read the README. When the file is MIT-shaped, count
+the bytes.**
+
+### 🔴 Finding 4 — the gap that no licence fixes: the corpus
+
+🔴 **No artefact on this plane ships a licensed training corpus. Not one of 55.** The weights are the
+deliverable and the weights are the liability:
+
+- **`kha-white/manga-ocr`** — Apache-2.0 code, **weights trained on Manga109-s**, a corpus distributed
+  for academic research. The permissive code licence **does not and cannot launder the corpus
+  licence.** This is the most-depended-on OCR on the plane.
+- **`zyddnys/manga-image-translator`** — its own README proposes acquiring "a large amount of paired
+  translated manga/image data" to train an image-conditioned NMT model. **It does not have it, and
+  says so.**
+- **`msxie92/MangaInpainting`** — a published SIGGRAPH method whose licence permits commercial use;
+  the corpus behind the weights is a separate question its licence does not answer.
+
+📌 **The commercially clean subset of a 55-artefact plane is four or five artefacts, and the filter
+that removes the rest is not the software licence — it is the corpus.** 🔴 **Honest limitation: this
+pass verified corpus provenance by reading READMEs and licence files, not by auditing weights. An
+artefact that says nothing about its corpus has not been cleared; it has been unexamined.**

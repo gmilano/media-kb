@@ -9851,3 +9851,102 @@ regulated one.**
 decision ▸ label-sufficiency decision ▸ auditable record), and not one emits an auditable disclosure
 decision record.** Every regime in the regional census — FTC, DFA Art. 11, CONAR 2026, ASCI, SAMR —
 turns on a determination that nothing in this census records.
+
+---
+
+## Pass 110 (2026-12-16) — the comics / manga / webtoon **localisation** plane
+
+**Plane definition and inclusion criterion, declared at sealing in
+`compose/predictions_pass110.md`:** an artefact is *strictly on-plane* when its **purpose** is to
+detect, read, translate, erase, re-letter or credit text **on a drawn comic/manga/webtoon page**.
+General-purpose OCR, general MT, general inpainting, general image editors, manga *readers*,
+*downloaders* and aggregators are **excluded**. **An artefact that merely CAN be pointed at a comic is
+not on-plane; one built for the page is.**
+
+🔴 **Honest disclosure before the table: 4 of the 55 artefacts below were ALREADY IN THIS KB.**
+`agents/trending.md:3911` records that **pass 54 tabled the localisation tier** — specifically
+`koharu` and `comic-translate`. The five-rung virginity probe fired on exactly one handle
+(`comic-translate`, 6 hits / 4 files) and this pass proceeded anyway after declaring the risk at
+sealing. **Measured overlap: 4 / 55 = 7.3 % re-census, 51 artefacts new.** 📌 **`R110-1`: the
+product-name reading is PROPORTIONAL, not a binary gate — `RSL` at 48 hits / 8 files meant a censused
+plane, `comic-translate` at 6 hits / 4 files meant a 7.3 % overlap. Read the magnitude, not the
+threshold.**
+
+**55 strictly on-plane artefacts found** across rule, party, product and **native-script** handles,
+under `sort=stars` **and** `sort=updated`. Licences below are **verified by BYTES** where the API
+field was `NOASSERTION`, absent, or disagreed with the file; ★ and push dates are as at 2026-12-16.
+
+| Agent | Repo | Licence (byte-verified where marked) | ★ / forks | Last push | What it does |
+|---|---|---|---|---|---|
+| **manga-image-translator** | https://github.com/zyddnys/manga-image-translator | **GPL-3.0** | 10,779 / 1,101 | 2026-12-14 | The plane's anchor. Full chain — text detection ▸ OCR ▸ MT ▸ inpainting ▸ re-lettering — for manga and arbitrary images, with a web UI and a userscript front end |
+| **koharu** | https://github.com/koharu-rs/koharu | **Apache-2.0** | 7,046 / 546 | 2026-12-15 | ML-powered manga translator written in Rust. **The most-starred PERMISSIVE artefact on the plane and therefore the default commercial starting point** |
+| **BallonsTranslator** | https://github.com/dmMaze/BallonsTranslator | **GPL-3.0** | 5,382 / 372 | 2026-12-15 | Computer-aided comic/manga translation desktop tool: machine translation plus hand editing of both image and text layers |
+| **Saber-Translator** | https://github.com/MashiroSaber03/Saber-Translator | **GPL-3.0** | 3,801 / — | 2026-12-16 | End-to-end manga translation aimed at non-technical users. 🥇 **Found ONLY by the native-script handle `漫画翻译`; invisible to every English query this pass ran** |
+| **manga-translator-ui** | https://github.com/hgmzhn/manga-translator-ui | **GPL-3.0** | 3,425 / 168 | 2026-12-15 | Desktop GUI over `manga-image-translator` for JA/KO/EN pages, with pluggable OpenAI/Gemini translation back ends |
+| **comic-translate** | https://github.com/ogkalu2/comic-translate | **Apache-2.0** | 3,033 / 354 | 2026-11-09 | Comic/manga translator app and browser extension. *(Tabled previously by pass 54; ★ restated as at this pass.)* |
+| **manga-ocr** | https://github.com/kha-white/manga-ocr | **Apache-2.0** | 2,855 / 147 | 2026-07-19 | Japanese OCR specialised for manga — vertical text, furigana, hand lettering, overlapping art. ⚠️ **Trained on Manga109-s: see the dataset warning below** |
+| **mokuro** | https://github.com/kha-white/mokuro | **GPL-3.0** | 1,810 / 126 | 2026-07-20 | Produces a selectable-text overlay so manga can be read, searched and looked up in a browser without altering the art |
+| **SickZil-Machine** | https://github.com/KUR-creative/SickZil-Machine | **AGPL-3.0** | 1,526 / 160 | 2022-11-22 | Text segmentation and removal ("cleaning") for manga/comics. ⚠️ Unmaintained since 2022 — port the method, do not deploy the code |
+| **comic-translation** | https://github.com/jtl1207/comic-translation | **GPL-3.0** | 647 / 51 | 2022-11-22 | Deep-learning comic translation assistant: translation, text removal and automatic re-typesetting |
+| **manga-translator-android** | https://github.com/jedzqer/manga-translator-android | 🔴 **AGPL-3.0 — BYTES (34,700 B); the API field says `NOASSERTION`** | 618 / 33 | 2026-12-13 | On-device Android manga translation, English and Brazilian Portuguese targets |
+| **magi** | https://github.com/ragavsachdeva/magi | 🔴 **NO LICENCE FILE** | 481 / 23 | 2025-06-27 | Generates a full manga transcript — detects characters, panels, text blocks and speaker association. **The most research-complete artefact on the plane and the least reusable** |
+| **Poricom** | https://github.com/blueaxis/Poricom | **GPL-3.0** | 449 / 29 | 2023-11-23 | Desktop manga OCR application wrapping `manga-ocr` |
+| **MangaTranslator** | https://github.com/meangrinch/MangaTranslator | **Apache-2.0** | 392 / 59 | 2026-12-16 | Permissive end-to-end manga translation app, actively pushed |
+| **LabelPlus** | https://github.com/LabelPlus/LabelPlus | **GPL-2.0** | 284 / 38 | 2026-07-21 | The long-standing comic-translation annotation format and editor; the de-facto interchange format for translation groups |
+| **MomoTranslator** | https://github.com/alicewish/MomoTranslator | **MIT** (1,060 B → **1,020 B** normalised) | 233 / 33 | 2024-08-15 | Pure-OpenCV comic translation tool — **no model weights, therefore no corpus liability** |
+| **Text_Segmentation_Image_Inpainting** | https://github.com/yu45020/Text_Segmentation_Image_Inpainting | **GPL-3.0** | 223 / 36 | 2019-04-10 | Text segmentation + inpainting for manga pages. Archived in practice; a method reference |
+| **MangaInpainting** | https://github.com/msxie92/MangaInpainting | 🔴 **Bespoke CUHK academic licence — BYTES (2,470 B); API says `NOASSERTION`. Commercial use IS granted, subject to WRITTEN NOTICE to the author and a MANDATORY CITATION** | 189 / 26 | 2021-09-06 | "Seamless Manga Inpainting with Semantics Awareness" (SIGGRAPH 2021). **Screentone-aware inpainting — the one stage generic LaMa-class models do badly** |
+| **manga-translator** (Kinsella) | https://github.com/cameronkinsella/manga-translator | **MIT** (1,072 B → **1,020 B**) | 153 / 10 | 2026-02-01 | Lightweight OCR + translation utility, clean permissive baseline |
+| **BubbleBlaster** | https://github.com/Aeonss/BubbleBlaster | **MIT** (1,055 B → **1,020 B**) | 145 / 17 | 2024-08-28 | Removes lettering from speech bubbles; written for translation groups |
+| **CarrotMangaTranslator** | https://github.com/ucx0204/CarrotMangaTranslator | **GPL-3.0** | 116 / 21 | 2026-12-16 | Desktop OCR, translation, editing and inpainting over user-provided pages |
+| **YuzuMarker** | https://github.com/JeffersonQin/YuzuMarker | 🔴 **NOT MIT — MIT text + a commercial-use RIDER. BYTES 1,436 B; normalised 1,377 B against the fleet constant of 1,020 B. API says `NOASSERTION`** | 113 / 5 | 2022-02-27 | Manga translation / typesetting tool. **Derivatives must be free or not-for-profit unless a commercial licence is purchased** |
+| **BallonsTranslator-Pro** | https://github.com/thomaswantstobeaskeleton/BallonsTranslator-Pro | **GPL-3.0** | 107 / 10 | 2026-07-31 | Fork of BallonsTranslator extending OCR, detection, inpainting, fonts and export |
+| **manga-image-translator-rust** | https://github.com/frederik-uni/manga-image-translator-rust | 🔴 **NO LICENCE FILE** | 101 / 12 | 2026-09-19 | Rust reimplementation of the anchor pipeline |
+| **JMTrans** | https://github.com/ttop32/JMTrans | **AGPL-3.0** | 88 / 11 | 2021-01-16 | URL-to-translated-page manga pipeline |
+| **manga-translator** (wiryaimd) | https://github.com/wiryaimd/manga-translator | 🔴 **API says MIT; NO LICENCE FILE FOUND (6 filenames × 2 branches). The DISAGREEMENT RUNS THE OTHER WAY** | 84 / 7 | 2026-07-30 | Android manga/manhwa/manhua translation to arbitrary target languages |
+| **manga-cleaner** | https://github.com/NeTRuNNeRGLiTCH/manga-cleaner | **Apache-2.0** | 80 / 10 | 2026-11-15 | Automates the cleaning stage only — permissive, single-purpose, easy to embed |
+| **StitchTool** | https://github.com/Aeonss/StitchTool | **MIT** (1,055 B → **1,020 B**) | 73 / 6 | 2026-04-08 | Webtoon image stitcher / splitter / de-duplicator — **the webtoon-specific prepress step the manga tools skip** |
+| **EasyScanlate** | https://github.com/Liiesl/EasyScanlate | **MIT** (1,063 B → **1,020 B**) | 67 / 14 | 2026-12-16 | Manhwa-oriented end-to-end automation |
+| **Kites** | https://github.com/Unheat/Kites | **GPL-3.0** | 53 / 7 | 2026-12-08 | 100 % local-first in-browser translation — no page leaves the device |
+| **AutoScanlate-AI** | https://github.com/P4ST4S/AutoScanlate-AI | 🔴 **Bespoke NON-COMMERCIAL licence — BYTES (3,175 B); API says `NOASSERTION`. Self-titled "NON-COMMERCIAL OPEN SOURCE LICENSE", which is a contradiction in terms under the OSD** | 36 / 3 | 2026-11-19 | Fully local GPU-accelerated comic translation pipeline |
+| **koma-studio** | https://github.com/klaus-2/koma-studio | **MIT** (1,087 B → **1,020 B**) | 31 / — | 2026-12-15 | Cross-platform AI manga translation / scanlation studio |
+| **LemonMTL** | https://github.com/finnuen/LemonMTL | **Apache-2.0** | 29 / — | 2026-12-16 | Android port of `koharu` — on-device detection, OCR and translation |
+| **ManhwaStudio** | https://github.com/Vasyanator/ManhwaStudio | **GPL-3.0** | 16 / 2 | 2026-12-11 | Specialised comic/manga/webtoon translation program |
+| **MangoTL** | https://github.com/gpdir16/MangoTL | **AGPL-3.0** | 12 / 1 | 2026-11-26 | In-browser translation of manga, manhwa and webtoon images |
+| **MoFu** | https://github.com/minh282906/MoFu | **MIT** (1,065 B → **1,020 B**) | 4 / — | 2026-12-16 | Local manga text + furigana reading via ONNX and llama.cpp, no API calls |
+| **sakura-translate** | https://github.com/josisss/sakura-translate | **MIT** (1,098 B → **1,020 B**) | 0 / — | 2026-12-16 | Self-hosted AI translator for mangás, manhwas and **HQs**. 🥇 **`HQ` = *história em quadrinhos*, a BRAZILIAN term of art ⇒ LATAM by declared market vocabulary, not by README language** |
+| **MangaTransStudio** | https://github.com/changjun7539-maker/MangaTransStudio | 🔴 **ALL RIGHTS RESERVED — BYTES (1,290 B, Korean + English); API says `NOASSERTION`. Modification, decompilation and redistribution FORBIDDEN; personal use only** | 0 / — | 2026-12-15 | Japanese-to-Korean manga translation, proofing and typesetting for Windows |
+| **manga-bubble-detector** | https://github.com/Plantere/manga-bubble-detector | 🔴 **NO LICENCE FILE** | 2 / 1 | 2025-03-04 | Speech-balloon detection with YOLOv12 — the narrowest single-stage artefact found |
+
+**Below-threshold but real, recorded so the census is not padded and not silently trimmed** — all found
+by the `sort=updated` errand on the day of this pass and all genuinely on-plane:
+`Shitful1919810/LabelQt` (MIT 1,064 B → 1,020 B, 1★, a cross-platform Qt editor for LabelPlus
+projects), `tuantran00541-spec/manga-translator` (AGPL-3.0, 1★),
+`onikoro-kkr/duet-comic-translator` (no licence, 1★), `heelee912/NANOBArnANgA` (no licence, 5★),
+`kdrkdrkdr/manga-tr` (no licence, 4★), `FURUYAN1234/comic-translation` (MIT 1,075 B → 1,020 B, 3★),
+`dbdnjsduf-netizen/fangall-comic-translator` (AGPL-3.0, 3★),
+`moonhole0512/OllamaMangaTranslator` (no licence, 3★),
+`CopilotRiceEater/manga-trans` (MIT 1,081 B → 1,020 B, 2★),
+`ImDarkShadow/comic-translator` (GPL-3.0, 33★), `Ryadlagdim/manga-arabic-translator` (no licence, 0★),
+`LighghtEeloo/picnic` (Apache-2.0, 0★), `Naufal00487/MangaTranslator` (no licence, 0★),
+`4163/bloom-tl` (GPL-3.0, 0★), `sagniKdas53/manga-tl` (no licence, 0★),
+`vlc3k/comics-text-recognition` (no licence, 0★).
+
+### 🔴 The two findings that decide whether any of this is deliverable
+
+**1 — The licence modality is COPYLEFT, and that is a property of the SUPPLY COMMUNITY.** Across the
+55: **copyleft 20 (36.4 %), permissive 19 (34.5 %), no licence field 16 (29.1 %)** — and by **★-mass**
+the split is far sharper: **copyleft 64.6 %, permissive 32.0 %, unlicensed 3.5 %** of 44,539★.
+⚠️ **Declared reserve: the modal count is 20 against 19. A single reclassification flips it; the
+★-mass result at 32 % does not flip and is the one to rely on.** 📌 This KB measured permissive-modal
+supply on academic planes and state-owned planes. **This plane's supply is the FAN TOOLCHAIN descended
+from scanlation, where GPL is the community norm — so licence modality tracks the supply community
+(compliance / academic / fan), not the industry and not the owner's legal form.**
+
+**2 — The corpus is the liability, and it is NAMED rather than hidden.** `kha-white/manga-ocr` is
+**Apache-2.0 code whose weights are trained on Manga109-s** (and CC-100), a corpus distributed for
+academic research. **The code licence does not and cannot launder the corpus licence.** 🔴 **No
+artefact on this plane ships a licensed training corpus.** For a commercial deliverable the usable
+subset is therefore much smaller than the census: **`MomoTranslator` (MIT, pure OpenCV, no weights)**,
+**`koharu` / `MangaTranslator` / `manga-cleaner` / `LemonMTL` (Apache-2.0)** — and for each of those
+the weights must still be traced before shipping.

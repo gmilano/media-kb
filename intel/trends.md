@@ -13244,3 +13244,89 @@ referrals and deepfakes eroding trust; DoubleVerify reports 97 % of marketers pl
 planning/buying for 2026; the DPP's *European Media Trends 2026* finds a quarter of European media
 companies shifting toward in-house build. **None of this was verified against primary sources and none
 of it bears specifically on the disclosure duty.**
+
+---
+
+## Pass 110 (2026-12-16) — trends on the comics / manga / webtoon localisation plane
+
+### 🔴 Trend 1 — the plane integrates where duty planes fragment, and the ratio is 67 %
+
+Pass 109 sealed and confirmed that supply on a censused plane arrives as **fragments** — label-string
+detectors, datasets, filter-list rules — and that nothing implements a duty end to end. **This pass
+predicted that law would break here and it broke decisively: 37 of 55 strictly on-plane artefacts
+(67.3 %) implement the full chain** — detection ▸ OCR ▸ translation ▸ inpainting ▸ re-lettering — and
+the most-starred artefact on the plane (10,779★) is one of them. Single-stage components are the
+minority: cleaning 4, CAT editor 3, OCR 2, detection 2, inpainting 1.
+
+📌 **`R110-6`: fragmentation is a property of DUTY planes, where no single party owns the whole
+obligation and each obligee builds only its own piece. Where a USER wants a finished artefact — a
+readable page — supply integrates.** This is a structural test a studio can run before quoting: ask
+whether the thing being censused is owed by someone or wanted by someone. **Owed ⇒ expect fragments
+and expect to build the spine. Wanted ⇒ expect pipelines and expect to compete with them.**
+
+### 🔴 Trend 2 — the head is an oligopoly and the tail is a daily churn, and they do not overlap
+
+`sort=stars` returns the same six or seven pipelines on every handle. `sort=updated`, run on the day of
+this pass, returned **eleven on-plane artefacts at 0–4★ pushed that same day** — a population the star
+sort cannot see at all. 📌 **`R110-4`: the two sorts do not rank the same population differently; they
+return DISJOINT populations.** A studio censusing by stars concludes this plane is a solved
+Chinese-and-Japanese monoculture. The update sort shows single-developer ports in Portuguese, Arabic,
+Korean and Vietnamese appearing daily. **Both readings are true and only one of them is a market.**
+
+### 🔴 Trend 3 — the money is moving toward HUMANS USING AI, not toward automation
+
+The clearest signal in the policy sweep is not a labelling rule, it is a **subsidy design**. Nikkei
+reported in January 2026 that Japan's programme trains **translators to use AI**, not systems to
+replace them, and the stated purpose is to close the gap pirate sites exploit — a Tokyo startup's June
+2026 estimate puts only **~30,000 manga titles ever officially translated into English**, with pirated
+English versions outnumbering official ones roughly **five to one**. ⚠️ **Both figures are secondhand
+and unverified against the original interview.** Korea's **Article 31(1)** points the same way from the
+other end: it obliges *prior notification* to the reader rather than restricting the technique. And
+Kakao was reported routing translation through a subsidiary relying on specialist professionals, with
+an official citing unresolved copyright and ethics concerns. ⚠️ **That reporting is roughly 900 days
+old and may be superseded.**
+
+📌 **The engagement implication is specific and it contradicts the obvious pitch.** The obvious pitch
+is throughput. **The fundable pitch is a reviewed pipeline with a record of who reviewed it** — which
+is what a subsidy aimed at trained humans, a prior-notification duty and a publisher's liability all
+independently reward. `BallonsTranslator` (GPL-3.0, 5,382★) is the reference for the shape;
+**the record-keeping is the part nobody has built.**
+
+### 🔴 Trend 4 — the craft constraint the market has not priced: webtoons are not pages
+
+Every multi-thousand-★ artefact on this plane assumes **a page**. Webtoons are **infinite vertical
+strips**, and the entire plane contains exactly **one** artefact for the prepress step they require —
+`Aeonss/StitchTool` (MIT, 73★), which stitches, splits and de-duplicates strips before a page-oriented
+tool can touch them. 📌 **The fastest-growing format on the plane is served by its 28th-largest
+artefact.** Meanwhile the commercial platforms have moved: WEBTOON's merged global platform was
+reported adding opt-in AI translation into **seven languages in March 2026**, and a Naver
+representative said translation costs and global launches are handled in-house. ⚠️ **Both from
+vendor-adjacent secondary sources.** **The open stack has not followed the format, and that is a gap a
+studio can close in weeks rather than quarters.**
+
+### 🔴 Trend 5 — the instrument that will decide this plane is not about comics
+
+No jurisdiction regulates comic translation. **Article 50 of the EU AI Act regulates the OUTPUT of any
+system that generates or manipulates content**, and a translated, re-lettered page is manipulated
+content placed on a market. Sources put application at **2 August 2026** with a grace period to
+**2 December 2026**, others at 2 December 2026 after the **Digital Omnibus**; Commission guidance and
+a finalised Code of Practice on AI-content transparency are reported from **20 July 2026**; trade
+coverage frames exposure at **3 % of turnover**. ⚠️ **These dates conflict across sources and the
+conflict is published rather than averaged — check the Official Journal before contracting.**
+
+📌 **`R110-13`: on a craft plane the binding instrument arrives from OUTSIDE the craft.** A studio
+scanning for "manga regulation" finds nothing and concludes the plane is unregulated. **The duty is
+there; it is filed under synthetic media.** This is the same lesson as `R110-0` one layer out: the
+vocabulary you search with determines what you are able to see, in the statute book exactly as in the
+GitHub index and in this KB's own grep.
+
+### ⚠️ Honest limitations of this pass's trend reading
+
+- **Corpus provenance was checked by reading READMEs and licence files, not by auditing weights.** An
+  artefact silent about its corpus has been **unexamined, not cleared.**
+- **Affiliation was sampled, not enumerated:** 0 of the 8 largest declare one; the remaining 47 were
+  not individually checked and no proportion over the full 55 is claimed.
+- **The rights-layer absence (`110-P12`) was measured across the 7 largest READMEs**, not all 55.
+- **Market and adoption figures in this section come from trade press, vendor pages and secondary
+  trackers.** Where two sources disagree, both numbers appear. Nothing here has been confirmed against
+  a primary legal text or a company filing.

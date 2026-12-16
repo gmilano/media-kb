@@ -16552,3 +16552,178 @@ timing band against the primary instrument before it reaches a contract or a pro
 Bilibili). For a client whose exposure is Instagram, TikTok or X, steps 2 and 4 have NO open starting
 point at all** — the four X/Instagram artefacts found exist only to *scrape or hide* a platform-rendered
 label, because **the label is not served through any open interface.**
+
+---
+
+## Pattern 110.1 — The reviewable localisation desk: permissive engine, modelled library, remembered terminology
+
+**Why.** Three independent instruments reward the same architecture and none of them rewards raw
+throughput: Japan's subsidy trains **humans using AI**; Korea's **AI Basic Act Art. 31(1)** obliges
+**prior notification** to the reader; the **EU AI Act Art. 50** attaches a labelling duty to
+manipulated content placed on the EU market. **All three are satisfied by a pipeline that keeps a
+per-page record of what the machine did and which person approved it — and no artefact among the 55
+censused produces one.**
+
+**Why these components and not the obvious ones.** The plane's head is **copyleft**: `manga-image-
+translator` (GPL-3.0, 10,779★) and `BallonsTranslator` (GPL-3.0, 5,382★) are the best tools and the
+wrong foundation for a client's proprietary service. **The permissive path is narrower and it exists.**
+
+```
+          ┌─────────────────── Komga (MIT, 6,934★) ───────────────────┐
+          │  series ▸ volume ▸ chapter ▸ page  +  REST API  +  OPDS   │
+          └───────┬──────────────────────────────────────▲────────────┘
+                  │ fetch source edition                 │ write language edition
+                  ▼                                      │
+   ┌──────────────────────────────┐       ┌──────────────┴───────────────┐
+   │  StitchTool (MIT, 73★)       │       │  re-letter + export          │
+   │  strips ▸ pages  [WEBTOON]   │       └──────────────▲───────────────┘
+   └──────────────┬───────────────┘                      │
+                  ▼                                      │
+   ┌──────────────────────────────┐       ┌──────────────┴───────────────┐
+   │  koharu (Apache-2.0, 7,046★) │──────▶│  Weblate (GPL-3.0, 6,210★)   │
+   │  detect ▸ OCR ▸ translate    │ units │  TM + glossary + REVIEW      │
+   └──────────────┬───────────────┘       └──────────────┬───────────────┘
+                  ▼                                      │
+   ┌──────────────────────────────┐                      │
+   │ manga-cleaner (Apache-2.0)   │                      ▼
+   │ inpaint / screentone         │       ┌──────────────────────────────┐
+   └──────────────────────────────┘       │  DECISION RECORD per page    │
+                                          │  engine · model · reviewer · │
+                                          │  source edition · timestamp  │
+                                          │  → C2PA manifest  [BUILD]    │
+                                          └──────────────────────────────┘
+```
+
+**Wiring it, concretely.**
+
+1. **Library is the system of record, not a folder.** [Komga](https://github.com/gotson/komga) (MIT,
+   6,934★) already models series/volume/chapter/page with a REST API. Every tool in the census
+   re-invents this as a directory of PNGs. **Register the source edition in Komga first and give every
+   page a stable id** — the decision record is keyed on it.
+2. **If the product is webtoons, run the prepress step FIRST.**
+   [StitchTool](https://github.com/Aeonss/StitchTool) (MIT, 73★) splits infinite vertical strips into
+   page-equivalents. 🔴 **Skip this and every page-oriented model downstream degrades silently rather
+   than failing — the plane's single largest unpriced craft constraint.**
+3. **Engine: [koharu](https://github.com/koharu-rs/koharu) (Apache-2.0, 7,046★)** — the only
+   multi-thousand-★ engine that will not oblige publication of the client's service. Its Android port
+   [LemonMTL](https://github.com/finnuen/LemonMTL) (Apache-2.0) is the on-device path when pages must
+   not leave the handset. **Fallbacks, both Apache-2.0:**
+   [comic-translate](https://github.com/ogkalu2/comic-translate) (3,033★) and
+   [MangaTranslator](https://github.com/meangrinch/MangaTranslator) (392★).
+4. **Inpainting is where generic models fail.** Manga pages carry **screentone**, so erasing lettering
+   means reconstructing halftone, not blurring pixels. Permissive and embeddable:
+   [manga-cleaner](https://github.com/NeTRuNNeRGLiTCH/manga-cleaner) (Apache-2.0, 80★). The published
+   method for the hard case is [MangaInpainting](https://github.com/msxie92/MangaInpainting) — 🔴 **read
+   its licence first: bespoke CUHK terms that DO grant commercial use but require a WRITTEN NOTICE to
+   the author and a mandatory citation. The GitHub API reports `NOASSERTION` and is wrong in the
+   permissive direction.**
+5. **Terminology is the difference between a demo and a series.** Pipe extracted balloon text into
+   [Weblate](https://github.com/WeblateOrg/weblate) (GPL-3.0, 6,210★) as translatable units so a
+   200-chapter run keeps **one glossary and one translation memory**. ⚠️ Weblate is GPL-3.0 — **run it
+   as a service alongside, do not link it into the client's binary.** Tolgee is the Apache-2.0-ish
+   alternative but 🔴 **its repository is a MULTI-LICENCE MONOREPO: Apache-2.0 by default with `ee/`
+   and `webapp/src/ee` under a separate enterprise licence. Vendor it wholesale and you ship those
+   directories too.**
+6. **Build the decision record. This is the billable part.** Nothing in the census emits one. Per page:
+   source edition id, engine and model version, whether a human edited it, who signed off, timestamp.
+   Export as a **C2PA manifest** attached to the published page. **That single artefact is what
+   satisfies Art. 50 in the EU, Art. 31(1) in Korea, and a North American publisher's lawyers, from
+   one implementation.**
+
+**Interchange, if the client already has translation groups.**
+[LabelPlus](https://github.com/LabelPlus/LabelPlus) (GPL-2.0, 284★) is the plane's only interchange
+format and now has a second independent reader in
+[LabelQt](https://github.com/Shitful1919810/LabelQt) (MIT). **Read and write LabelPlus projects or the
+existing workforce will not adopt the pipeline.**
+
+🔴 **Do not ship these without clearing the corpus.** `manga-ocr` (Apache-2.0, 2,855★) is the plane's
+default OCR and **its weights are trained on Manga109-s**, an academic-research corpus. A permissive
+code licence does not launder a corpus licence. **The zero-corpus-liability option is
+[MomoTranslator](https://github.com/alicewish/MomoTranslator) (MIT, 233★, pure OpenCV, no weights at
+all)** — lower ceiling, no legal tail. Quote corpus triage as week one.
+
+---
+
+## Pattern 110.2 — The five-rung virginity probe: stop re-censusing your own knowledge base
+
+**Why.** This pass chose a plane, swept four regions, and was about to write when the bare acronym
+`RSL` read **48** against the full name's **3** and the filename's **0** — and the KB turned out to
+already hold the specification repo it was about to "discover". **The cost of not running this probe
+is a whole pass.** It is equally a client-facing procedure: the same defect makes a studio pitch
+capabilities a client already owns.
+
+**The procedure.** For each candidate subject, probe **five sub-rungs** and publish all five:
+
+| sub-rung | example on a standard | example on a craft |
+|---|---|---|
+| rule-naming | `press publishers right` | `scanlation` |
+| party-full | `Really Simple Licensing`, `RSL Collective` | `Digital Comics Museum` |
+| **party-acronym** | **`RSL`** | `CBZ`, `ACBF` |
+| product-name | `rslstandard` | `comic-translate`, `Manga-OCR` |
+| product-filename | `rsl.xml` | `ComicInfo.xml` |
+
+```
+for each candidate:
+    for each of the five sub-rungs:
+        n_substring  = grep -oiF  term | wc -l
+        n_word       = grep -oiE '\bterm\b' | wc -l      # ← REPORT THIS ONE
+        n_word_cs    = grep -oE  '\bTERM\b' | wc -l      # ← for ACRONYMS
+    virgin  ⟺  all five sub-rungs read low
+    censused ⟺  ANY ONE sub-rung reads high
+```
+
+**Three rules this pass paid for:**
+
+1. 🔴 **Decontaminate before you count, and state the matcher.** Naive substring matching gave
+   **`ACE` 2,642 → 9** word-bounded case-sensitive (**99.7 % contamination**), **`TAG` 712 → 11**,
+   **`CAP` 1,643 → 106**, and **`ICOM` 30 → 0 — a 100 % PHANTOM census** that would have rejected a
+   genuinely virgin subject. Controls are not exempt: **`MIT` reads 8,082 substring and 6,380
+   word-bounded — 21.1 % contamination in the token this KB used to validate every other probe.**
+2. 🔴 **A single firing sub-rung is a MAGNITUDE, not a gate.** `RSL` at 48 hits / 8 files meant
+   *censused*. `comic-translate` at 6 hits / 4 files meant **7.3 % overlap (4 of 55 artefacts)** — a
+   real but acceptable cost, declared in advance and measured afterwards. **Read the number, not the
+   threshold.**
+3. 🔴 **Two indexes, two contamination mechanisms.** In the **GitHub index** a term is contaminated by
+   being adoptable as an **owner's handle** (`swallow`, `Fnold`). In a **local prose corpus** it is
+   contaminated by being a **substring of ordinary words** (`ACE`, `CAP`, `ICOM`). **Carrying one
+   index's decontamination rule to the other gets you wrong in the opposite direction.**
+
+---
+
+## Pattern 110.3 — Licence triage by bytes: the MIT constant as a rider detector
+
+**Why.** On this plane the engagement blocker is **not** unlicensed code — all ten of the
+largest on-plane artefacts carry a licence, which falsified this pass's own prediction. **The blocker
+is a licence that looks standard and is not.**
+
+**The procedure, in order. Each step catches what the previous one cannot.**
+
+1. **Never trust the API field.** Six of the 55 artefacts disagree with their own metadata, and
+   `NOASSERTION` points **both ways**: stricter than metadata four times (AGPL-3.0; MIT-plus-rider;
+   bespoke non-commercial; all-rights-reserved), **looser once** (`MangaInpainting` — commercial use
+   actually granted), and **inverted once** (`wiryaimd/manga-translator`: API says `MIT`, **no licence
+   file exists on 6 filenames × 2 branches**).
+2. **Fetch the bytes across the grid.** Six filenames (`LICENSE`, `LICENSE.md`, `LICENSE.txt`,
+   `license`, `LICENCE`, `COPYING`) × two branches (`main`, `master`).
+3. **Count the bytes before you read the name.** Normalise (NFKC · fold U+2018/19/1C/1D · strip the
+   title in both spellings · strip an anchored `^copyright\s*(\(c\)|©)?\s*\d{4}` line · word-level cut)
+   and compare against **1,020 B**. 🥇 **11 of 11 clean MIT files on this plane hit 1,020 B exactly,
+   from a raw range of 1,055–1,098 B — a SEVENTH industry. The twelfth, `YuzuMarker`, normalised to
+   1,377 B, and the 357 excess bytes ARE the commercial-use rider.** 📌 **`R110-9`: the MIT
+   byte-constant is a rider detector. A licence-NAME census reads `YuzuMarker` as MIT; the API reads
+   `NOASSERTION`; only the byte count is right.**
+4. **When there is no file, read the README.** Absence of a file is not absence of conditions
+   (`healthcare` `c44`).
+5. **When the file is present, do not assume it grants anything.** `MangaTransStudio` ships a
+   `LICENSE.txt` that **forbids modification, decompilation and redistribution** and permits personal
+   use only. **File presence is not evidence of openness.**
+6. **Check for per-directory splits.** `tolgee/tolgee-platform` is Apache-2.0 **except** `ee/` and
+   `webapp/src/ee`. Vendoring the repository wholesale imports the enterprise terms.
+7. **Then, and only then, check the corpus.** 🔴 **Zero of 55 artefacts ship a licensed training
+   corpus.** `manga-ocr` is Apache-2.0 code over **Manga109-s** weights. **The corpus filter removes
+   more of this plane than the licence filter does, and no step above detects it — you have to read
+   the model card.**
+
+**What to hand the client in week one:** a table of every candidate repository with four columns —
+*API field*, *bytes*, *normalised size*, *corpus* — and a one-line verdict. On this plane that table
+reduces 55 artefacts to roughly five that a commercial deliverable can be built on.

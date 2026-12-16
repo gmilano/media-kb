@@ -10,6 +10,147 @@ updated: 2026-12-16
 > which projects actually sustained momentum and which spiked and died.
 
 
+## 2026-12-16 — pass 103: the ticket-resale, bot-exclusion & all-in price-disclosure plane — **the first plane in 103 passes whose open-source supply belongs to the ADVERSARY, at 878 : 1; the star-sorted top of this plane is WRONG in two independent ways, one of them a nine-repository synthetic cluster created four days before this pass; and a controlled CJK test shows GitHub does not treat a two-character Chinese query as a phrase at all**
+
+**The plane.** The duty on a seller of live-event tickets: who may resell and at what price, keeping
+automated buyers out of the primary sale, and disclosing the total price including fees at first
+display. Sealed in `compose/predictions_pass103.md` at **2026-12-16T09:37:36Z**, before the first
+`WebSearch` and before the first `search/repositories` call.
+
+### 🥇 Headline 1 — the fourth arm shape, and the widest ratio this KB has measured
+
+**Adversarial 36,013★ / 13 repositories against compliance 41★ / 12 repositories = 878 : 1.** Against
+**13.4 : 1** (pass 89), **65 : 1** (pass 99) and **undefined** (pass 101, denominator zero). The
+adversarial tier is **Chinese-language 抢票 purchase automation for Damai (大麦网)**, topped by
+`WECENG/ticket-purchase` at **8,442★** — which has **no licence file at all**, confirmed by byte
+probe across six filenames and two branches. ⇒ 📌 **`R103-2`: where the duty is a decision procedure
+imposed on the SELLER and the adversary is economically motivated and individual, the open supply
+appears on the ADVERSARY's side — a fourth arm shape (ADVERSARIAL-DOMINANT), distinct from
+compliance, from pass 101's adversarial-as-artefact, and from pass 102's EVIDENCE arm.** `103-P2`
+**CONFIRMED on all three of its conjuncts.**
+
+### 🥇🥇 Headline 2 — the star-sorted top of this plane is wrong TWICE, by two unrelated mechanisms
+
+**(a) A NINE-REPOSITORY SYNTHETIC CLUSTER, CREATED FOUR DAYS BEFORE THIS PASS, OCCUPIES THE ENTIRE
+TOP OF `"ticket resale"` BY STARS.** The exact sentence *"Ties a resold ticket to the new holder at
+the door"* returns **exactly 9 repositories**: `fatimabutt09/resale-android`,
+`Splishyplash/resale-flutter`, `4Guskin4/resale-idpy`, `HAcker0error/resale-node`,
+`JoeyJGarcia/resale-rn`, `VeraIkhalo/resale-ios`, `jenomobchody-Feri/resale-dotnet`,
+`achrafmahfoudi97/resale-idnet`, `dedsfe/resale-flask` — **nine distinct owner accounts, all created
+2026-12-12, each 1–3 KB in size (README only, no implementation), 10–12★ and 7–11 forks.**
+🔴 **An unattended ingest sorting by stars would have published all nine as this plane's leading
+assets, and eight of them sit above every genuine compliance repository on Earth.**
+
+📌 **A QUANTIFIED, REUSABLE DETECTOR FALLS OUT OF IT — the star:fork ratio separates the two
+populations with NO OVERLAP.** Organic on-plane repositories (n=10): **3.68 – 11.43**. The synthetic
+cluster (n=9): **0.00 – 1.43**, including one member at **0★ with 10 forks**, a shape organic
+behaviour cannot produce. **Gap: 1.43 → 3.68, zero overlap.** ⇒ **Gate for every future pass in this
+fleet: flag any repository whose star:fork ratio is below 2.0 before it is written as data.** This
+KB already had the raw material — `repos/foundations.md` computed libebur128 at 5.3 — but had never
+used the ratio as a *discriminator*.
+
+**(b) THE NATIVE-LANGUAGE PROBE PUTS A BOOK COLLECTION AT THE TOP, 3.2× LARGER THAN THE REAL LEADER.**
+`抢票` sorted by stars returns `Dujltqzv/Some-Many-Books` at **27,381★** in first place, with
+`cirosantilli/x86-bare-metal-examples` (5,493★) and `cirosantilli/china-dictatorship` (3,407★) also
+above most of the real tier. **Top-20 contamination: 6 of 20 = 30.0 % contain no bigram match at
+all**, and a further 2 of 20 are **railway** ticketing (`nageoffer/12306` 3,804★, `Why8n/EasyTrain`
+667★), which is transport and not live events.
+
+### 🥇🥇 Headline 3 — GitHub does not treat a two-character CJK query as a phrase, demonstrated by control
+
+**`youufis/SmartKBS` (137★, an AGPL-3.0 school teaching platform) matches the query `抢票` while
+containing neither the bigram 抢票 nor either character adjacent to the other.** Its description
+contains **抢答** (quick-answer) and **投票** (vote). ⇒ **GitHub matched 抢 from 抢答 and 票 from 投票 as
+separate unigrams with no adjacency requirement.** Quoting helps but does not fix it: bare `抢票`
+**900**, quoted `"抢票"` **813** (−9.7 %). ⇒ 📌 **`G103-2`: a CJK query of n characters behaves like an
+unquoted conjunction of n unigrams, so every CJK count carries a contamination floor no Latin-script
+probe has — and on this plane the real mass is CJK, so this is not a footnote, it is the measurement.**
+This is a *new failure mode*, not an instance of pass 102's `G102-0` (which covers hyphens, acronyms
+and abstract nouns in Latin script).
+
+### 🔴 Headline 4 — the English probe for this plane is 0/10 on-plane, and the reason is developer culture
+
+`"ticket bot"` returns **3,895** repositories and its top ten are **Discord helpdesk bots**
+(`discord-tickets/bot` 1,506★, `Sayrix/Ticket-Bot` 497★, `open-discord-bots/open-ticket` 434★).
+**Zero of the top ten concern event tickets.** The dominant referent of *ticket* among developers is a
+**support ticket**, so the plane's most natural English probe is the one that cannot see it. ⇒ This
+is the cleanest confirmation yet of pass 102's `R102-2` and it sharpens it — see the scoring of
+`103-P8`/`103-P9` below.
+
+### Scoring the sealed envelope — **7 confirmed, 4 failed, 1 split**
+
+| id | sealed | measured | verdict |
+|---|---|---|---|
+| **103-P1** | `"ticket scalping"` = **24** (21–27) | **24** | ✅ **EXACT. Signed error 0 %.** |
+| **103-P2** | compliance ≈ 0, adversarial largest ever, ratio ≥ 100:1 | 41★ / 36,013★ / **878:1** | ✅ **CONFIRMED, all three conjuncts** |
+| **103-P3** | top on-plane repo is ADVERSARIAL | `WECENG/ticket-purchase` 8,442★ | ✅ **CONFIRMED** |
+| **103-P4** | top on-plane repo is COMPLIANCE | — | ❌ **FAILED BY DESIGN** (exclusive pair; exactly one failed, as declared) |
+| **103-P5** | ceiling **≤ 3,000★** under the declared inclusion criterion | **8,442★** | ❌ **FAILED. Breached by 5,442★ = 2.8×.** The inclusion criterion was declared at sealing and is unchanged; the ceiling was simply wrong. |
+| **103-P6** | four regional legs | NA ✅ · EMEA ✅ · APAC ✅ · **LATAM ❌** | ⚠️ **SPLIT — 3 of 4. See below; the LATAM miss is the most useful thing in the envelope.** |
+| **103-P7** | `"ticket touting"` > 0, other two = 0 | touting **7** ✅, `"speculative ticketing"` **0** ✅, **`"resale price cap"` 7** ✗ | ❌ **FAILED as a conjunction.** The *generalisation* ("unmeasurability dies where the duty has a popular name") is **not supported**: a statutory-register phrase returned 7 too. |
+| **103-P8** | `scalper` = **600** (525–675) | **7,583** | ❌ **FAILED HIGH. Signed error +1,164 % (12.6×).** |
+| **103-P9** | `pretix` = **64** (56–72) | **639** | ❌ **FAILED HIGH. Signed error +898 % (10.0×).** |
+| **103-P10** | no compliance agent; adversarial self-describes as agent/bot | 0 compliance agents; tier self-describes as 抢票 throughout | ✅ **CONFIRMED, both arms** |
+| **103-P11** | `pretix` ≥ 9/10 on-plane; `scalper` ≤ 2/10 live-event | pretix **11/12 shown are pretix-ecosystem**; `scalper` top-10 holds **0** live-event repos | ✅ **CONFIRMED, both arms** |
+| **103-P12** | largest artefact is a TOOL; no public resale-price dataset | largest is executable automation; no dataset found | ✅ **CONFIRMED** |
+
+🥇 **THE FAILURES ARE WORTH MORE THAN THE HITS, AND THIS TIME THEY CONVERGE ON ONE INSTRUMENT LAW.**
+`103-P1` (a **quoted two-word phrase**) was **exact to the unit**. `103-P8` and `103-P9` (both **bare
+single tokens**) failed **high by 12.6× and 10.0×**. The three estimates were made by the same
+estimator in the same minute. ⇒ 📌 **`R103-3`, refining pass 102's `R102-2`: it is not that a bare
+token "estimates the token rather than the plane" — it is that a bare token's total is dominated by
+INCIDENTAL MENTION anywhere in name, description or topics, and is therefore not estimable at all,
+while a quoted multi-word phrase IS estimable to within a few per cent. Pass 102 failed high on three
+bare tokens and read it as a calibration problem; across two passes it is now a GRAMMAR problem, and
+the remedy is syntactic, not statistical: never seal a point estimate on a bare token.**
+
+🔴 **And `103-P9` kills half of my own reasoning about coinages.** `pretix` is a coined brand and its
+top ten is **pure** (`R35-2` confirmed in a fifth industry) — but it returned **639**, ten times my
+estimate, because an ecosystem brand with a **plugin architecture** generates unbounded on-plane mass.
+⇒ 📌 **Coinage predicts PURITY, not SCALE. Purity and abundance are independent axes, and `R35-2` has
+been quietly conflating them since healthcare pass 35.**
+
+### 🔴 The LATAM leg failed, and it failed in the direction this fleet keeps failing
+
+I sealed that LATAM holds **≈ 0 anti-scalping statute and ≈ 0 code**, with only a discount
+entitlement (*meia-entrada*) to its name. **Wrong on the statute, and badly.** Brazil's **Decreto
+13.108/2026, signed 31 August 2026**, regulates ticket sale and resale and targets *cambismo digital*
+directly: resale platforms must **state they are not official channels** and must display **the
+original face price, the resale price, and the amount added over face value**; artificial suppression
+of the *meia-entrada* quota is deemed abusive; organisers must disclose total tickets and the
+*meia-entrada* share within 30 days of the event; and reporting indicates **anti-bot provisions and
+free ticket transfer commencing 21 September** with **custodial penalties of 2–4 years** for supplying
+or diverting tickets for resale. ⇒ **LATAM does not hold the weakest instrument on this plane; on the
+specific question of resale-price transparency it holds one of the most prescriptive on Earth, and it
+is four months old.** 🔴 **Fourth consecutive industry in which this fleet has underestimated LATAM's
+statutory layer. It is no longer a miss, it is a BIAS, and it should be pre-registered against rather
+than re-discovered.**
+
+### What is genuinely new this week, by date
+
+- **2026-12-12** — the nine-repository `resale-*` synthetic cluster is created (see Headline 2a).
+- **2026-12-15** — `SOLDIER-627/Dunpiao` (MIT, 31★) pushed: Damai/Maoyan automation via real-device
+  `uiautomator2`, i.e. the tier is **migrating to on-device automation**, which defeats server-side
+  bot detection that keys on network signature. **The defensive implication is the only one recorded
+  here.**
+- **2026-12-16** — `damaiqiangpiao/damai` (586★) pushed **on the day of this pass**; `pretix/pretix`
+  also pushed today.
+- **2026-12-01** — the UK government announces it will legislate a **face-value resale cap** within
+  weeks, skipping the promised draft stage, with platform fines up to **10 % of global turnover**.
+- **2026-11** — the EU **Digital Fairness Act** proposal adds ticket pricing, virtual-queue and resale
+  **transparency** duties while **expressly stopping short of a price cap**.
+
+### Standing policy, restated
+
+🔴 **Zero third-party code executed — 26th consecutive pass, it is policy. Nothing was cloned. The
+adversarial tier is censused by count, star mass, licence and maintenance date only; no operational
+detail of any purchase-automation tool is recorded here or anywhere in this KB.** Zero outward
+actions: no issues, no PRs, no comments, no contact. The nine synthetic-cluster accounts and the
+three unlicensed top-tier repositories each have someone who could be notified, which is a real
+outward action requiring a human's approval, and **nobody is watching live — so it is declared and not
+taken, for the fourteenth consecutive pass in this fleet.**
+
+
 ## 2026-12-16 — pass 102: the net-neutrality, zero-rating, traffic-management & IP-interconnection plane — **the open supply on this plane is built by the REGULATORS THEMSELVES and the EU wrote "open source" into its own tool specification, which gives `R101-1` the counter-case it needed; but the pass's real yield is three numeric predictions that ALL failed HIGH off ONE instrument defect and ONE category error, `healthcare`'s `R35-2` falsified in BOTH arms of a single controlled pair, and the end of a 10-industry unmeasurability streak**
 
 **The plane.** An access network's treatment of a media stream in transit: the duty not to block,

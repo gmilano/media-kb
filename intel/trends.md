@@ -12519,3 +12519,148 @@ of a ROAD in Nepal. And `agent` carries three referents — LLM agent, agent-bas
 all of which collide on this one plane.**
 
 **Noise series `#181`–`#186` numbered in-file this pass, continuing from `#180`.**
+
+## Pass 103 (2026-12-16) — trends on the ticket-resale, bot-exclusion & all-in price-disclosure plane
+
+### Trend 377 — **the 2026 regulatory wave on live-event ticketing is the fastest-moving duty this KB has censused, and every instrument postdates every open platform**
+
+Within the **eleven months** of this year: the FTC's all-in fee rule became enforceable (**12 May
+2025** effective, litigated through 2026), **StubHub settled for $10M** (order entered **10 April
+2026**), a court let the **FTC's BOTS Act theory against Ticketmaster proceed** (reported **28
+September 2026**), **Brazil's Decreto 13.108/2026** was signed (**31 August 2026**), the **EU proposed
+the Digital Fairness Act** with resale transparency duties (**November 2026**), and the **UK announced
+a face-value cap** skipping its own promised draft stage (**1 December 2026**). 🔴 **Meanwhile the
+newest substantial open ticketing platform in the census predates the lot of it, and not one of the
+five implements a single one of these duties.** 📌 **The gap between the regulatory layer and the
+engineering layer on this plane is now measured in statutes, not features — which is the condition
+under which a studio sells a build rather than an integration.**
+
+### Trend 378 — **the duty is converging on ONE primitive in four mutually incompatible wrappers**
+
+The UK must **block** a listing above face value; Brazil must **display the delta** over face value;
+the FTC rule must **show a total** including mandatory fees; Japan must know whether a ticket was
+**issued as "specified"**. 📌 **All four reduce to: resolve an arbitrary resale listing to its
+authoritative primary record and its true face value.** **That primitive does not exist in open source
+anywhere on Earth** — verified across fifteen queries in four languages — **and it is the only asset on
+this plane that all four regions would buy.** See `intel/market.md` cross-regional block.
+
+### Trend 379 — **on-device automation is the 2026 countermeasure, and it dates to the week of this pass**
+
+`SOLDIER-627/Dunpiao` (MIT, 31★, pushed **2026-12-15**) and `currycan/HaTickets` (Apache-2.0, 649★)
+both run **real-device automation** (`uiautomator2`, Tauri+Rust desktop) rather than HTTP-level
+scripting. 🔴 **This matters defensively and only defensively: server-side bot detection that keys on
+network signature, header order or TLS fingerprint does not see a real phone driving a real app.** The
+trend is recorded as a **threat-model datum for a defender**; **no operational detail is recorded and
+nothing was executed** (26th consecutive pass).
+
+### Trend 380 — **the compliance tier's recurring idea has failed for eight years and keeps being rebuilt**
+
+Of the twelve defensive repositories on Earth, **five are blockchain/NFT ticketing**
+(`t04glovern/stubber` 2018, `nonymousoctopus/NFTickets-V1` 2023, `Marshal-Kalynchuk/ethereum-ticketing-app`
+2025, `Datwebguy/facevalue` 2026, `Stellar-Soroban/stellar-seat` 2026). 🔴 **`stubber` is from 2018,
+abandoned, and still ranks third on the plane by stars.** 📌 **The idea is rebuilt roughly annually,
+never maintained, and never adopted — because the binding constraint is not ticket provenance (which a
+database already solves) but the ISSUER's commercial incentive to permit resale.** ⚠️ **Note the one
+genuine exception: `stellar-seat` is the only stack where the cap can live inside the transfer rule
+itself, which is a real architectural argument rather than a provenance claim.**
+
+### Trend 381 — **the open-source supply on this plane is a geography of ONE language**
+
+**36,013★ of adversarial mass, and the top twelve repositories are Chinese-language**, targeting
+Damai, bilibili 会员购, Maoyan and Tmall. **Searches in Chinese for the compliance side
+(`实名制 购票`) and in Korean (`매크로 티켓`) returned ZERO repositories.** 📌 **The attacker publishes in
+Chinese; the defender publishes in nothing.** 🔴 **Attribution caveat carried from `intel/market.md`:
+these are placed in APAC by platform target and repository language, not by declared affiliation,
+because `gh api users/{login}` remains denied (ninth consecutive pass).**
+
+### Trend 382 — **the plane's own name is unsearchable in English and this is a property of developer culture, not of the plane**
+
+`"ticket bot"` returns **3,895** repositories whose top ten are **Discord helpdesk bots**
+(`discord-tickets/bot` 1,506★, `Sayrix/Ticket-Bot` 497★, `open-discord-bots/open-ticket` 434★) — **0
+of 10 concern event tickets.** 📌 **The dominant referent of *ticket* among developers is a SUPPORT
+TICKET, so the most natural English probe for this plane is the one probe that structurally cannot
+see it.** Compare `healthcare`'s finding that a token's governing variable is its **dominant cultural
+referent**: here the referent is set by developers' own tooling, which is the first time this KB has
+seen a plane obscured by the vocabulary of software engineering itself.
+
+---
+
+## Instrument findings — pass 103
+
+### 🥇 `G103-0` — **a negative control this KB has PUBLISHED is guaranteed to fire, and the KB's own transparency is what poisons it**
+
+The local-grep control `zzqqxx` returned **3** where it must return 0. Not noise: the three hits are
+`agents/top.md:8449`, `agents/trending.md:902` and `intel/trends.md:9983`, each carrying the literal
+string `zzqqxx-invented-negative-control-token` **recorded by an earlier pass as having returned 0 on
+GitHub.** ⇒ 📌 **In a KB that publishes its instruments, every published control becomes KB text, so
+re-using it as a LOCAL control reports contamination caused by its own prior use. The local-grep
+control and the GitHub-side control must be minted SEPARATELY and the local one must never be
+published in the form it was used.** Fresh controls this pass: **7 of 7 at 0** against positive
+controls `license` **4,471** and `Apache` **4,310**.
+
+### 🥇 `G103-1` — **virginity must be probed on BOTH sides of the artefact/duty seam**
+
+Pass 102 sealed that *"the head token of a plane is a worse virginity test than its neighbourhood,
+because a censused plane is written up in the vocabulary of its ARTEFACTS, not of its DUTY."* **Here
+the inverse held.** The artefact vocabulary was occupied (`ticketing` 23, `ticket` 34, `Hi.Events` 6,
+`Live Nation` 9) while the duty vocabulary was **empty across 27 tokens**. ⇒ **A KB that has censused
+platforms has not thereby censused the law those platforms must obey, and the reverse is equally
+true. Probe both sides or the nomination is not evidence.**
+
+### 🥇🥇 `G103-2` — **GitHub does not treat a two-character CJK query as a phrase, shown by positive control**
+
+`youufis/SmartKBS` (137★, AGPL-3.0, a **school teaching platform**) matches the query `抢票` **while
+containing neither the bigram nor either character adjacent to the other** — its text has **抢答** and
+**投票**, so GitHub matched **抢** and **票** as separate unigrams. Quoting narrows but does not fix:
+bare `抢票` **900**, quoted `"抢票"` **813** (−9.7 %). **Top-20 contamination 6/20 = 30.0 %**, with the
+#1 result by stars a **27,381★ book collection**, 3.2× larger than the real leader. ⇒ 📌 **A CJK query
+of n characters behaves like an unquoted conjunction of n unigrams. Every CJK count carries a
+contamination floor no Latin-script probe has — and on this plane the real mass is CJK, so this is the
+measurement, not a footnote.** **Distinct from `G102-0`**, which covers hyphens, acronyms and abstract
+nouns in Latin script.
+
+### 🥇🥇 `R103-3` — **refining `R102-2`: a bare token is not estimable AT ALL; a quoted phrase is estimable to the unit**
+
+Three point estimates, one estimator, one minute, sealed before any search: the **quoted two-word
+phrase** `"ticket scalping"` came in **EXACT at 24**; the **bare tokens** `scalper` (**7,583** vs 600)
+and `pretix` (**639** vs 64) failed **high by 12.6× and 10.0×**. ⇒ **Pass 102 failed high on three
+bare tokens and read it as calibration. Across two passes it is a GRAMMAR problem: a bare token's
+total is dominated by incidental mention anywhere in name, description or topics. The remedy is
+syntactic, not statistical — never seal a point estimate on a bare token.**
+
+### 🥇 **`R35-2` conflated two axes and this pass separates them**
+
+`pretix` is a coined brand and its top ten is **pure** (`R35-2` confirmed in a fifth industry) — **and
+it returned 639, ten times the estimate**, because an ecosystem brand with a **plugin architecture**
+generates unbounded on-plane mass. ⇒ 📌 **Coinage predicts PURITY, not SCALE. Purity and abundance are
+independent axes, and `R35-2` has been quietly conflating them since `healthcare` pass 35.**
+
+### 🥇🥇 **The synthetic-cluster detector — a quantified, reusable gate**
+
+Nine repositories created **2026-12-12**, nine distinct owners, 1–3 KB each, sharing the exact
+description sentence *"Ties a resold ticket to the new holder at the door"*, occupied the **entire
+star-sorted top of `"ticket resale"`**. **Star:fork separates them from the organic population with
+ZERO overlap: organic 3.68–11.43 (n=10), synthetic 0.00–1.43 (n=9)** — including one member at **0★
+with 10 forks**. ⇒ 📌 **Gate from this pass forward: hold any repository with a star:fork ratio below
+2.0 out of the data until inspected.** 🔴 **An unattended star-sorted ingest would have published all
+nine as this plane's leading assets, above every genuine compliance repository on Earth.**
+
+### Licence corrections published by bytes — the metadata is not the licence, 5th consecutive industry
+
+- 🥇 **`pretix/pretix` (2,599★): API says `NOASSERTION`; the bytes say AGPL-3.0 PLUS four §7
+  Additional Terms in a 51,854-byte file** — ~17 KB over canonical AGPL — **whose Term 1(d) withholds
+  the §13 exception from anyone who uses pretix "to organize, promote, or sell products or services
+  offered or executed by third parties", i.e. from the agency deployment pattern itself.** A **fourth
+  licence state** for this fleet: file present, SPDX unresolvable, operative terms a conditional
+  exception. Full reading in `repos/foundations.md`.
+- **`WECENG/ticket-purchase` (8,442★, the largest on-plane artefact on Earth): NO licence file**,
+  confirmed across six filenames × two branches ⇒ all rights reserved.
+- **`ZianTT/BHYG` (1,901★), `RookieTree/DaMaiHelper` (1,851★) and
+  `il-ho-kim/Ticket-Scalping-Report-Assistant` (0★): no licence file**, same probe.
+- **`Pactum7/ticket-grabbing`: Apache-2.0 at 11,337 B — 20 bytes short of the canonical 11,357 B**,
+  i.e. modified or re-wrapped; flagged, not assumed benign.
+
+**Noise series `#187`–`#192` numbered in-file this pass, continuing from `#186`.** `#187` `ticket`
+(support tickets) · `#188` `抢票` (CJK unigram split) · `#189` `scalper` (GPU/console restock) ·
+`#190` `12306` (railway, not live events) · `#191` `"fair ticketing"` (spin-latch primitives in
+systems code) · `#192` `resale` (general e-commerce resale).

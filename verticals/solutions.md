@@ -5327,3 +5327,43 @@ code in both countries and only one of them is alive seven years later.**
 conformance review against the BEREC Guidelines; zero-rating tariff auditing in any of the four
 jurisdictions that regulate it; or IP-interconnection dispute preparation. Four named gaps, measured,
 with zero repositories between them.**
+
+## Pass 103 (2026-12-16) — real platforms on the ticket-resale & bot-exclusion plane
+
+**What a client can actually deploy, and under what terms.** This plane's platform arm was partly
+censused by pass 19; this section adds the **resale-control** dimension and corrects the licence of
+the leading stack.
+
+| Platform | Repo / site | License (verified by bytes) | Stars | Deployable for a client? | Resale-control capability |
+|---|---|---|---|---|---|
+| **pretix** | https://github.com/pretix/pretix | ⚠️ AGPL-3.0 **+ four §7 Additional Terms**, 51,854 B | 2,599 | ⚠️ **Not under the §13 exception** — Additional Term 1(d) excludes using pretix to sell services executed by third parties, i.e. the agency pattern. Needs a commercial licence or full AGPL §13 compliance. | Strongest of the open stacks: ticket personalisation, transfer control, order-level limits. Vendor also sells a hosted service (`pretix.eu`). |
+| **alf.io** | https://github.com/alfio-event/alf.io | GPL-3.0, 35,120 B | 1,638 | ⚠️ Copyleft, but **no §7 attribution rider** and **no anti-SaaS carve-out** — for a self-hosted client deployment this is the *less* encumbered of the two mature stacks. | Named-attendee tickets, check-in control, per-category limits. |
+| **Hi.Events** | https://github.com/HiEventsDev/Hi.Events | ⚠️ AGPL-3.0 + §7(b) attribution (file `LICENCE`) | 4,232 | ⚠️ Attribution term must be preserved in a client-facing deployment (already recorded at §1121). | Event management and ticket sales; resale control is not a headline feature. |
+| **pretixscan** (Android / iOS / desktop) | https://github.com/pretix/pretixscan-android | **Apache-2.0**, 11,358 B | 41 | ✅ **Yes, cleanly.** | 🥇 The door. **Permissive, and therefore the one place in the stack where identity-bound entry and resold-ticket re-binding can be customised for a client without a licence negotiation.** |
+| **stellar-seat** | https://github.com/Stellar-Soroban/stellar-seat | **Apache-2.0**, 10,292 B | 21 | ✅ Yes, but it is small and young. | Resale is a first-class, rule-constrained on-chain operation — the only open stack where the *cap* can live in the transfer rule itself. |
+
+**5 rows, 5 real platforms, 5 licences read as bytes.**
+
+🥇 **THE STRUCTURAL POINT FOR A STUDIO, AND IT IS THE OPPOSITE OF THE USUAL ADVICE.** On most planes
+this KB censuses, the permissive layer is the *engine* and the copyleft layer is the *application*.
+**Here it is inverted: the sale engine is copyleft with riders, and the permissive code is the
+scanning client at the door.** ⇒ **The deployable architecture is therefore not "fork the ticket
+shop" but "keep the shop as supplied and put the regulated logic at the door and in a sidecar"** —
+which is why `compose/patterns.md` `P70` wires the duty into the Apache-2.0 scan client and an
+external service rather than into the AGPL core.
+
+🔴 **The honest gap: not one of these five implements a single one of the three duties the 2026
+statutes impose.** No resale-price-cap enforcement, no all-in fee disclosure at first display, no
+purchase-limit attestation or incident reporting. **Every open ticketing platform on Earth predates
+the 2026 regulatory wave and none has caught up with it** — a client asking "which open platform makes
+me compliant with the UK cap or Brazil's decree?" must be told: **none, today.** That is the opening,
+and it is a build, not an integration.
+
+### What the commercial market has that the open market does not
+
+Bot exclusion is **bought, not built** — it is a commodity sold by CDN and bot-management vendors
+(virtual waiting rooms, device attestation, residential-proxy detection), which is exactly the
+precondition pass 101's `R101-1` names for an open supply of ~0. **The open-source world supplies the
+attack and the commercial world supplies the defence, and the statute lands on the party that must
+buy the defence.** That asymmetry is the single most quotable sentence available for a ticketing
+engagement, and it is measured in `agents/top.md` at **878 : 1**.

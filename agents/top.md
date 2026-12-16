@@ -9249,3 +9249,78 @@ agent would add value are all **evidence-assembly**, not detection:
 
 🔴 **Stated as an opportunity and NOT as a finding: none of the three is a repository anyone has
 built, and this KB does not convert an absence into a roadmap item without saying so.**
+
+## Pass 103 (2026-12-16) — the ticket-resale, bot-exclusion & all-in price-disclosure plane
+
+**Scope.** The duty on a seller of **live-event tickets** covering who may resell and at what price,
+the duty to keep automated buyers out of the primary sale, and the duty to disclose the total price
+including fees at first display. **Not the ticketing platform itself** — pass 19 and
+`verticals/solutions.md` §1121 already own that arm.
+
+🥇 **THE HEADLINE: THIS IS THE FIRST PLANE IN 103 PASSES WHOSE OPEN-SOURCE SUPPLY IS OWNED BY THE
+ADVERSARY, AND THE MARGIN IS NOT CLOSE.** The agent layer here is **purchase automation**, it is
+**overwhelmingly Chinese-language**, and it is **larger than the compliance layer by a factor of
+878**. Measured star mass, live-event-ticket repositories only: **adversarial 36,013★ across 13
+repositories against compliance 41★ across 12.** For comparison this KB measured
+**13.4 : 1** (pass 89) and **65 : 1** (pass 99), and pass 101 could not compute the ratio because the
+denominator was zero. ⇒ 📌 **`R103-2` holds: where the duty is a decision procedure imposed on the
+SELLER and the adversary is economically motivated and individual, the open supply appears on the
+ADVERSARY's side — a FOURTH arm shape (ADVERSARIAL-DOMINANT), distinct from compliance, from pass
+101's adversarial-as-artefact and from pass 102's EVIDENCE arm.**
+
+🔴 **Catalogued as a THREAT MODEL, which is the only reason it is here.** These repositories are the
+thing a ticketing client is defending against, and a studio that cannot describe the attacker's
+actual toolchain cannot scope the defence. **No operational detail is recorded, nothing was cloned
+and nothing was executed** (26th consecutive pass — it is policy, see `compose/patterns.md`). Licences
+are reported because they bear on the *defender's* question of what can be studied and cited, not
+because any of this is incorporable.
+
+### Tier A — purchase-automation agents (the adversarial tier), licence verified by bytes
+
+| Agent | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| Damai auto-purchase | https://github.com/WECENG/ticket-purchase | ⚠️ **NONE — no licence file** (6 filenames × 2 branches probed, all 404) | 8,442 | 2026-05-14 | Automated purchase against Damai (大麦网) with person, city, session-date and price selection. **The single largest on-plane artefact on Earth, and it is all-rights-reserved.** |
+| damaihelper | https://github.com/Guyungy/damaihelper | AGPL-3.0 (34,523 B, canonical) | 6,123 | 2026-08-19 | Purchase script spanning Damai, Taopiaopiao and Binwandao. |
+| Automatic_ticket_purchase | https://github.com/MakiNaruto/Automatic_ticket_purchase | MIT (1,067 B) | 5,849 | 2024-03-13 | Damai purchase script. Unmaintained for ~33 months yet still 3rd by stars. |
+| shiyutim/tickets | https://github.com/shiyutim/tickets | MIT (1,065 B) | 3,697 | 2026-12-08 | Damai + bilibili 会员购 interface-level purchasing, remaining-stock monitoring, WeChat notification. |
+| Tmall_Tickets | https://github.com/cehui0303/Tmall_Tickets | GPL-3.0 (35,149 B) | 2,293 | — | Tmall ticket channel automation. |
+| ticket-grabbing | https://github.com/Pactum7/ticket-grabbing | Apache-2.0 (11,337 B — **20 B short of canonical 11,357 B**) | 2,018 | 2026-07-23 | Maoyan / Fenwandao / Damai AutoX.js scripts, mobile, all-session selection. |
+| BHYG | https://github.com/ZianTT/BHYG | ⚠️ **NONE — no licence file** | 1,901 | 2026-06-24 | bilibili 会员购 purchase helper. |
+| DaMaiHelper | https://github.com/RookieTree/DaMaiHelper | ⚠️ **NONE — no licence file** | 1,851 | 2024-11-16 | Damai purchase script. |
+| Autoticket | https://github.com/Entromorgan/Autoticket | MIT (1,068 B) | 1,447 | 2020-07-30 | Purchase automation; dormant since 2020 and still 9th by stars. |
+| bili_ticket_rush | https://github.com/Violiate/bili_ticket_rush | GPL-3.0 (35,149 B) | 1,074 | 2026-12-11 | bilibili ticket purchasing. |
+| HaTickets | https://github.com/currycan/HaTickets | Apache-2.0 (10,258 B — appendix absent) | 649 | 2026-11-05 | Damai automation, mobile (U2) and desktop (Tauri + Rust) variants. |
+| cppTickerBuy | https://github.com/mikumifa/cppTickerBuy | MIT (1,065 B) | 638 | 2025-05-16 | bilibili 会员购 purchasing. |
+| Dunpiao | https://github.com/SOLDIER-627/Dunpiao | MIT (1,077 B) | 31 | 2026-12-15 | Damai/Maoyan real-device automation via uiautomator2. **Pushed the day before this pass.** |
+
+**13 rows, 13 real repositories, 13 licences read as bytes.** Permissive mass (MIT + Apache-2.0) is
+**7 of 13 by count**; **3 of 13 carry NO licence file at all**, including the largest.
+
+### Tier B — the defensive / compliance agent layer, in full
+
+**This is the complete list. It is twelve repositories and 41 stars, and ten of them are student or
+hobby projects.** Fewer real rows beat padding, so the thinness is printed rather than disguised.
+
+| Agent | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| stellar-seat | https://github.com/Stellar-Soroban/stellar-seat | Apache-2.0 (10,292 B) | 21 | 2026-12-03 | On-chain event ticketing and resale on Stellar/Soroban. Best-maintained defensive artefact on the plane. |
+| Event-X | https://github.com/wesammustafa/Event-X | MIT | 7 | 2025-08-23 | Local-events platform that names scalping prevention as a design goal. |
+| stubber | https://github.com/t04glovern/stubber | MIT (1,093 B) | 5 | 2018-05-24 | Traceable ticket sales on-chain to deter scalping. **The canonical dead idea of this plane: 2018, abandoned, still 3rd by stars.** |
+| NFTickets-V1 | https://github.com/nonymousoctopus/NFTickets-V1 | MIT (1,072 B) | 3 | 2023-03-05 | Blockchain ticketing with anti-scalping and anti-fraud mechanisms. |
+| GenuineGate | https://github.com/ravindran-dev/GenuineGate | MIT (1,068 B) | 1 | 2026-01-14 | Real-time anti-scalping bot protection. |
+| ethereum-ticketing-app | https://github.com/Marshal-Kalynchuk/ethereum-ticketing-app | MIT | 1 | 2025-07-10 | NFT ticketing with anti-scalping and bulk-buy limits. |
+| facevalue | https://github.com/Datwebguy/facevalue | NONE | 1 | 2026-09-28 | Face-value-only resale with fan verification and claimed privacy preservation. |
+| Scalp_Shield | https://github.com/JustisDutt/Scalp_Shield | NONE | 1 | 2026-01-09 | XGBoost fraud-detection model for identifying likely scalping. |
+| ship-tickets | https://github.com/Rendurdreams/ship-tickets | Apache-2.0 | 1 | 2026-09-25 | Modular open ticketing for independent venues, "fair ticketing, open rails". |
+| anti-macro-ticket | https://github.com/CordingBeginer/anti-macro-ticket | NONE | 0 | 2026-09-16 | Anti-macro fair-ticketing system to prevent scalping. |
+| Ticket-Scalping-Report-Assistant | https://github.com/il-ho-kim/Ticket-Scalping-Report-Assistant | ⚠️ **NONE — no licence file** | 0 | 2026-12-03 | 암표 신고 도우미 — a Korean scalping-**report** assistant. **The only enforcement-side artefact found anywhere, in any language.** |
+| ticket-scalping-RL-simulation | https://github.com/ramonperezf/ticket-scalping-RL-simulation | MIT (1,075 B) | 0 | 2026-07-07 | A PPO-trained RL agent controlling a growing pool of buying bots — **the only artefact on the plane that MODELS the attacker instead of being one.** |
+
+🥇 **The two most useful rows in Tier B have ZERO stars and were found only because the inherited
+`sort=updated` errand was run.** By stars they do not exist. See `repos/trending.md` for the errand's
+discharge.
+
+🔴 **`103-P10` scored CONFIRMED on both arms:** no compliance-side repository anywhere describes
+itself as an *agent*, while the adversarial tier self-describes as 抢票 (*grab-ticket*) software
+throughout. **The agentic vocabulary on this plane belongs to the attacker — the first plane in this
+KB where that is true.**

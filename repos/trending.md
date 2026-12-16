@@ -11,6 +11,73 @@ updated: 2026-12-16
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
 
+## 2026-12-16 — pass 103: **the inherited `sort=updated` errand is run a SECOND time and its answer FLIPS to POSITIVE — and it flips under the exact condition pre-registered for it before the search began**
+
+### The errand, and why this is a real experiment rather than a repeat
+
+`healthcare` `c45` left the fleet an errand: **census by `sort=updated`, not only by `sort=stars`**,
+because that pass's best asset had **0★** and never appeared by stars. **Pass 102 ran it on the
+net-neutrality plane and reported a declared NEGATIVE** — recency surfaced a Russian VPN, a
+telecom-fraud auditor and six pieces of student coursework, and nothing on-plane.
+
+**This pass pre-registered the condition under which it should pay, in the sealed envelope, before
+any search:** *"re-run here on a plane whose adversarial tier is recency-skewed by construction (a
+purchase bot is worthless once the venue changes its flow), which is the condition under which recency
+sorting should finally pay if it ever does."* ⇒ **It paid. The errand discharges POSITIVE, and the
+pre-registered mechanism is the one that produced it.**
+
+### What `sort=updated` found that `sort=stars` cannot see
+
+| Repo | Stars | License (verified) | Last push | Why stars cannot see it |
+|---|---|---|---|---|
+| https://github.com/il-ho-kim/Ticket-Scalping-Report-Assistant | **0** | ⚠️ **NONE — no licence file** | 2026-12-03 | 암표 신고 도우미 — a Korean scalping-**report** assistant. 🥇 **The ONLY enforcement-side artefact found on this plane in any language.** At 0★ it is invisible to every star-sorted census ever run by this KB. |
+| https://github.com/ramonperezf/ticket-scalping-RL-simulation | **0** | MIT (1,075 B) | 2026-07-07 | A PPO-trained RL agent controlling a growing pool of buying bots. 🥇 **The only artefact on the plane that MODELS the attacker rather than being one** — i.e. the only thing here a defender could legitimately study. |
+| https://github.com/CordingBeginer/anti-macro-ticket | **0** | NONE | 2026-09-16 | Anti-macro fair-ticketing system. Third zero-star defensive artefact, third invisible to stars. |
+| https://github.com/SOLDIER-627/Dunpiao | 31 | MIT (1,077 B) | **2026-12-15** | Damai/Maoyan automation via real-device `uiautomator2`, pushed the day before this pass. By stars it ranks below ~40 Discord helpdesk bots. |
+
+📌 **The generalisation the two runs now support jointly, which neither supports alone:
+`sort=updated` pays exactly where the plane's artefacts DEPRECIATE — where an asset stops working
+because its target changed — and returns noise where the plane's instruments are durable.** Pass 102's
+plane ran on fifteen-year-old measurement methodology, so recency found nothing; this plane's assets
+rot the moment a venue alters its purchase flow, so recency found four things stars could not.
+**Two passes, opposite results, one stated mechanism — the errand is discharged and should now be
+applied CONDITIONALLY rather than universally.**
+
+### 🔴 The counter-discovery: recency sorting has a contamination mode of its own
+
+`抢票` sorted by `updated` returned, in its first six: `lovedaan/12306-helper` (**China Railway**
+ticketing — transport, not live events), `youufis/SmartKBS` (**a school teaching platform**, 137★,
+which matches the query without containing either character pair — see `agents/trending.md` Headline
+3), and `lukxo-1/seatflow` (a Spring Boot **seat-locking exercise**). ⇒ **Recency sorting does not
+reduce contamination, it REDISTRIBUTES it — it trades famous off-plane repositories for obscure
+off-plane repositories, and the obscure ones are harder to recognise as off-plane.** On a star-sorted
+list a 27,381★ book collection is obviously wrong; a 0★ seat-locking exercise is not.
+
+### Repos trending on this plane this week — infrastructure and platform tier
+
+| Repo | License (verified by bytes) | Stars | Forks | ★:fork | Push | Note |
+|---|---|---|---|---|---|---|
+| https://github.com/pretix/pretix | ⚠️ AGPL-3.0 **+ 4 §7 Additional Terms**, 51,854 B (API: `NOASSERTION`) | 2,599 | 706 | 3.68 | **2026-12-16** | Pushed on the day of this pass. Licence corrected from metadata to bytes — see `repos/foundations.md`. |
+| https://github.com/alfio-event/alf.io | GPL-3.0, 35,120 B | 1,638 | 404 | 4.05 | 2026-12-15 | The less-encumbered mature stack: copyleft, but no §7 rider and no anti-SaaS carve-out. |
+| https://github.com/HiEventsDev/Hi.Events | ⚠️ AGPL-3.0 + §7(b), file `LICENCE` | 4,232 | 769 | 5.50 | 2026-12-13 | Re-verified at a new star count; first censused by this KB at `verticals/solutions.md` §1121. |
+| https://github.com/Violiate/bili_ticket_rush | GPL-3.0, 35,149 B | 1,074 | 94 | 11.43 | 2026-12-11 | Highest ★:fork ratio in the organic population — the top of the honest range. |
+| https://github.com/damaiqiangpiao/damai | NONE | 586 | — | — | **2026-12-16** | Pushed the day of this pass. |
+
+### 🔴 The nine repositories that are NOT in the table above, and why
+
+The entire star-sorted top of `"ticket resale"` — **nine repositories created 2026-12-12, 1–3 KB
+each, ★:fork ratios of 0.00–1.43** — is excluded as a **synthetic cluster**, documented in full in
+`agents/trending.md` (Headline 2a). **They are recorded here as the reason this file now carries a
+★:fork column at all.** 📌 **Standing gate from this pass forward: any repository with a star:fork
+ratio below 2.0 is held out of the data until inspected. Organic on-plane range measured this pass:
+3.68 – 11.43 (n=10). Synthetic range: 0.00 – 1.43 (n=9). Zero overlap.**
+
+🔴 **Nothing in this file was cloned or executed, 26th consecutive pass.** Every URL above was
+re-verified present via `gh api search/repositories` with `repo:owner/name` after the text was
+written, and every licence byte-count was read from `raw.githubusercontent.com` rather than taken from
+the API's SPDX field — which was wrong for **two** of the repositories listed.
+
+
 ## 2026-12-16 — pass 102: **the `sort=updated` errand inherited from `healthcare` `c45` is EXECUTED and its answer is NEGATIVE — recency sorting rescued nothing on a plane whose instruments are fifteen years old, and it surfaced a Russian VPN, a telecom-fraud auditor and six pieces of student coursework instead**
 
 ### The inherited errand, run and reported against itself

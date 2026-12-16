@@ -15800,3 +15800,121 @@ fleet writes from here must exercise at least one input it is required to REJECT
 🔴 **`CERO` third-party code executed: 26th consecutive pass, and it is POLICY, not circumstance.**
 `git clone` and reading are permitted; running someone else's code is not. The function above is this
 pass's own and its controls were exercised before publication.
+
+---
+
+## Pass 103 (2026-12-16) — compose patterns for the ticket-resale, bot-exclusion & all-in price-disclosure plane
+
+Four recipes. **Every repo named below was verified present via `repo:owner/name` after the text was
+written, and every licence was read as bytes from `raw.githubusercontent.com`, not taken from the API
+badge — which was wrong for two of them.** 🔴 **Nothing here was cloned or executed (26th consecutive
+pass, it is policy), and no recipe incorporates, wraps or improves any purchase-automation tool.**
+
+### `P69` — The face-value resolver: the one primitive all four regions require, and it exists nowhere
+
+**The gap this fills, and it is the largest on the plane.** The UK must **block** a resale listing
+above face value; **Brazil's Decreto 13.108/2026** must **display the markup over face value**; the
+**FTC fee rule** must **show a total including mandatory fees**; **Japan's 2019 Act** must know whether
+a ticket was **issued as "specified"**. 📌 **All four reduce to one primitive: resolve an arbitrary
+resale listing to its authoritative primary record and its true face value.** Verified absent across
+fifteen queries in four languages.
+
+**Wire it as follows.**
+
+1. **Primary-record ingest — use the permissive half of the stack.** Take the event/ticket model from
+   **`pretix/pretix`** (https://github.com/pretix/pretix) **as a SCHEMA REFERENCE ONLY, not as a
+   dependency** — its AGPL-3.0 + §7 Term 1(d) withholds the §13 exception from exactly the agency
+   deployment (see `repos/foundations.md`). Read the model, implement your own.
+2. **Entity resolution** between a resale listing (event name, venue, date, section, row, seat) and
+   the primary record. **This is the defensible IP and the hard part**: no shared identifier exists
+   across issuers. Expect fuzzy venue aliasing, localised event titles, and section/row notations that
+   differ per issuer.
+3. **Permitted-ceiling computation**, per jurisdiction, as a rules table rather than code paths —
+   because the four regimes disagree about whether the transaction may occur at all:
+   `UK: face + unavoidable_fees` · `IE: face` · `BR: unconstrained + mandatory delta disclosure` ·
+   `US-fed: unconstrained + all-in display` · `US-DC: face × 1.10` · `US-VT: face × 1.10 (venues ≤ 3,000)` ·
+   `JP: ≤ sale price, criminal above` .
+4. **Emit the three artefacts the statutes actually name**: a block/allow decision (UK), a displayable
+   delta (BR), and a total-price-first render assertion (US).
+
+⚠️ **The per-jurisdiction figures above are compiled from secondary sources and must be checked
+against enacted text before they enter a contract.** They are given to show the SHAPE of the rules
+table, not as legal advice.
+
+### `P70` — Put the regulated logic at the DOOR, because that is the only permissive code in the stack
+
+**The licensing inversion that decides the architecture.** On most planes this KB censuses, the
+permissive layer is the engine and the copyleft layer is the application. **Here it is inverted:**
+
+| Layer | Repo | Licence (bytes) | Can a studio customise it for a client? |
+|---|---|---|---|
+| The sale (server) | https://github.com/pretix/pretix | AGPL-3.0 + 4 × §7 terms, 51,854 B | ⚠️ **Not under the §13 exception** — Term 1(d) |
+| The sale (alternative) | https://github.com/alfio-event/alf.io | GPL-3.0, 35,120 B | ⚠️ Copyleft, but **no §7 rider, no anti-SaaS carve-out** |
+| **The door (scan client)** | https://github.com/pretix/pretixscan-android | **Apache-2.0, 11,358 B** | ✅ **Yes, cleanly** |
+| The transfer rule | https://github.com/Stellar-Soroban/stellar-seat | **Apache-2.0, 10,292 B** | ✅ Yes |
+
+⇒ 📌 **The deployable architecture is NOT "fork the ticket shop". It is: run the shop as supplied,
+and put identity-bound entry, resold-ticket re-binding and face-value transfer checks into the
+Apache-2.0 scan client plus an external sidecar that talks to the shop over its API.** This keeps the
+regulated behaviour — the part the client is paying for and the part that changes with each statute —
+entirely outside the copyleft boundary. **`alf.io` is the better base where the client wants the shop
+itself modified**, because GPL-3.0 without a §7 attribution rider is a materially easier conversation
+than AGPL-3.0 with one.
+
+### `P71` — The MAIN Event Ticketing Act limit-attestation service (North America)
+
+**The specification exists; the implementation does not.** The bill, reported as advancing in House
+committee on **16 September 2026**, would require issuers to **maintain technological controls that
+enforce posted purchase limits** and to **report known circumvention incidents to the FTC within 30
+days**. `repos/foundations.md` records that **no open library anywhere implements purchase-limit
+attestation**.
+
+**Wire it as follows.** (a) A **limit registry** binding each event to its posted limit and the
+identity basis the limit is counted on. (b) An **attestation log** — append-only, per-order, recording
+the limit in force, the counting key and the decision, because the duty is to *maintain controls*,
+which is an evidentiary claim, not a feature. (c) A **circumvention-incident detector** whose output
+is a **30-day-clock case file**, not an alert. (d) For the detector's evaluation set, the only
+legitimate open artefact on the plane is
+**https://github.com/ramonperezf/ticket-scalping-RL-simulation** (MIT, 1,075 B, 0★) — a PPO-trained
+agent controlling a growing pool of buying bots. 🥇 **It is the only repository here that MODELS the
+attacker rather than being one, which makes it the only one a defender can legitimately study**, and
+it was found only because the inherited `sort=updated` errand was run. ⚠️ **It is a simulation at 0★
+by a single author; treat it as a test fixture, not as a validated benchmark.**
+
+### `P72` — The pre-write hygiene gate, extended with the two detectors this pass had to invent
+
+Appended to the gate committed in earlier passes. **Both additions caught real, publication-grade
+errors in this pass**, and both are published as predicates rather than as prose so they reproduce.
+
+```python
+#!/usr/bin/env python3 -I
+# P72 — pass-103 additions to the pre-write gate.
+# (1) SYNTHETIC-CLUSTER GATE. Measured this pass: organic on-plane star:fork 3.68-11.43 (n=10);
+#     synthetic cluster 0.00-1.43 (n=9); ZERO overlap. One member had 0 stars and 10 forks.
+def suspect_synthetic(stars, forks):
+    # True -> hold out of the data until inspected by hand. Never auto-publish a True.
+    if forks is None or forks == 0:
+        return False                      # not enough signal; judge another way
+    return (stars / forks) < 2.0          # threshold sits inside a gap with no observed members
+
+# (2) CJK PROBE GATE. GitHub tokenizes CJK into UNIGRAMS: a 2-char query behaves like an
+#     unquoted AND of 2 chars with NO adjacency requirement. Verified by positive control:
+#     youufis/SmartKBS matched the query but contains neither char pair (it has 抢答 and 投票).
+def cjk_count_is_reportable(query, sample_descriptions):
+    # A CJK count may only be published alongside its measured contamination rate.
+    if not any('\u4e00' <= ch <= '\u9fff' for ch in query):
+        return True                                            # not a CJK probe
+    hits = sum(1 for d in sample_descriptions if query in d)    # literal substring, not the index
+    rate = 1.0 - hits / max(len(sample_descriptions), 1)
+    return rate, "MUST publish this contamination rate with the count"
+
+# (3) CONTROL-MINTING GATE (from G103-0). A control this KB has PUBLISHED is guaranteed to fire
+#     on a local grep. Local-grep controls and GitHub-side controls must be minted separately,
+#     and a local control must never be published in the form it was used.
+def control_is_valid_locally(token, kb_text):
+    return kb_text.count(token) == 0      # assert BEFORE scanning, or the scan is not evidence
+```
+
+🔴 **Why `(3)` is in the gate and not in a footnote: the control `zzqqxx` returned 3 this pass, and
+all three hits were earlier passes publishing it as a control that had returned 0.** The KB's own
+transparency poisoned its own instrument, and only asserting controls *before* scanning caught it.

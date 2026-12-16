@@ -10251,3 +10251,66 @@ politically loaded. Say so at the outset rather than mid-engagement.**
   Anatel's and SUBTEL's open datasets, consumed by third-party dashboards
   (`DaniloSFValim/rankingprovedoresrj`, **CC-BY-4.0**, 1★, a fixed-broadband market panel for Rio de
   Janeiro state). **The region publishes data and writes no code — see `intel/market.md`.**
+
+## Pass 103 (2026-12-16) — foundations for the ticket-resale & bot-exclusion plane
+
+🥇 **THE LICENCE FINDING OF THE PASS, AND IT IS A THIRD LICENCE STATE THIS FLEET HAS NOT SEEN:
+`pretix/pretix` SHIPS A 51,854-BYTE LICENCE FILE THAT THE GITHUB API REPORTS AS `NOASSERTION`, AND
+THE EXTRA ~17 KB OVER CANONICAL AGPL IS A SET OF §7 ADDITIONAL TERMS WRITTEN TO EXCLUDE THE AGENCY
+DEPLOYMENT PATTERN BY NAME.** The taxonomy so far held (i) licence file present, (ii) licence file
+absent, (iii) `healthcare` `c44`'s prose-only declaration with non-OSI riders. **This is a fourth:
+file present, SPDX unresolvable, and the operative terms are a CONDITIONAL EXCEPTION whose conditions
+are the consultancy's own business model.** Read from bytes at
+`raw.githubusercontent.com/pretix/pretix/master/LICENSE`:
+
+- The file opens *"pretix is licensed under the GNU Affero General Public License, version 3.0"*, so
+  the base grant is **AGPL-3.0**, not the `NOASSERTION` the API reports and not Apache (which older
+  versions used, and whose text is still appended in full).
+- **Additional Term 1** grants relief from **AGPL §13 (Remote Network Interaction)** — the clause that
+  forces source disclosure for hosted software — **but only if you do NOT** (a) make pretix available
+  to third parties as SaaS, (b) offer a service whose value primarily derives from pretix, (c) offer a
+  service accomplishing pretix's primary purpose, or **(d) "use pretix to organize, promote, or sell
+  products or services offered or executed by third parties."**
+- 🔴 **Clause 1(d) is the one that decides the engagement.** Deploying pretix so a *client* can sell
+  tickets to *its* events is, on the plain words, using pretix to sell services executed by third
+  parties. **⇒ The §13 exception is unavailable to precisely the studio-deployment pattern, so AGPL
+  §13 applies in full and the hosted instance owes source to its users.**
+- **Additional Term 2** (§7(b)) forbids removing the "built using pretix" notice at the bottom of
+  every generated page; a modified version may rephrase it but **the word *pretix* must remain a link
+  to `https://pretix.eu/`.** **Term 3** (§7(c)) forbids giving the impression that a modified
+  distribution is authorised by pretix.
+- The tree is **mixed-licence**: `src/pretix/static/`, `src/pretix/locale/`, `doc/` and `deployment/`
+  are **Apache-2.0**, the rest AGPL-3.0 + the terms above.
+
+📌 **Consequence, stated for a proposal rather than for a licence lawyer: on this plane there is no
+permissive foundation to build a client-facing ticketing product on. All three substantial open
+stacks are copyleft WITH attribution riders**, and pretix's rider is the most restrictive of the
+three for a studio. The viable routes are a **commercial licence from the vendor**, **full AGPL §13
+compliance including source provision to ticket buyers**, or **building the resale-control layer as a
+separate permissive service that talks to the stack over its API** — which is the recipe written up
+as `P70` in `compose/patterns.md`.
+
+### Foundational repositories — licence verified by bytes, existence re-verified after writing
+
+| Repo | License (verified) | Stars | Forks | Last push | Why it is foundational here |
+|---|---|---|---|---|---|
+| https://github.com/pretix/pretix | ⚠️ **AGPL-3.0 + four §7 Additional Terms** (`LICENSE`, 51,854 B; API says `NOASSERTION`) | 2,599 | 706 | 2026-12-16 | The reference open ticket shop for conferences, festivals and concerts. Ships genuine resale-control primitives, and the only one of these actively pushed on the day of this pass. |
+| https://github.com/alfio-event/alf.io | GPL-3.0 (`LICENSE`, 35,120 B) | 1,638 | 404 | 2026-12-15 | Open ticket-reservation system for conferences and events; the European alternative stack. Copyleft, no §7 rider. |
+| https://github.com/HiEventsDev/Hi.Events | ⚠️ AGPL-3.0 + §7(b) attribution (`LICENCE`, British spelling) | 4,232 | 769 | 2026-12-13 | Already censused by this KB at `verticals/solutions.md` §1121; re-verified here at a new star count. Highest-starred open event platform. |
+| https://github.com/pretix/pretixscan-android | Apache-2.0 (`LICENSE`, 11,358 B — canonical **with** appendix) | 41 | — | 2026-12-03 | The **door** half of the stack: the scanning/check-in client. 🥇 **Permissive where the server is not** — which is exactly where identity-bound-entry logic belongs, and the single most useful licensing fact on this plane. |
+| https://github.com/Stellar-Soroban/stellar-seat | Apache-2.0 (`LICENSE`, 10,292 B) | 21 | — | 2026-12-03 | On-chain ticketing with resale as a first-class, rule-constrained operation. Small, but permissive and current. |
+| https://github.com/marcoonroad/spadille | MIT (`LICENSE`, 1,071 B) | 48 | 9 | 2024-08-02 | Verifiable, deterministic fair-draw ticket generation for lotteries and raffles. **Off-plane for resale, on-plane for the ALLOCATION problem** a presale queue actually poses. |
+| https://github.com/t04glovern/stubber | MIT (`LICENSE`, 1,093 B) | 5 | — | 2018-05-24 | Included as the plane's **negative result**: traceable-ticket anti-scalping, 2018, abandoned. Eight years on it is still a top-3 anti-scalping repository by stars, which is a statement about the tier, not about the project. |
+
+**7 rows, 7 real repositories, 7 licences read as bytes.** 🔴 **Permissive count: 3 of 7
+(`pretixscan-android`, `stellar-seat`, `spadille`), and not one of them is a ticket SHOP.** The
+inverted shape of this plane in one line: **the parts you can build on are the door and the draw; the
+part you cannot build on is the sale.**
+
+🔴 **Gap declared rather than padded.** The quality bar asks for five foundational repositories and
+seven are listed, but **only three are permissive and only two of those three are on-plane for the
+duty itself.** Queries run: `"ticket resale"`, `"ticket scalping"`, `anti-scalping`,
+`"fair ticketing"`, `pretix`, `"resale price cap"`, `"ticket touting"`, `"BOTS Act"`,
+`"all-in pricing"`, `"drip pricing"`, `抢票`, `"抢票"`, `大麦 抢票`, `实名制 购票`, `매크로 티켓`. **No
+foundational library exists anywhere for fee disclosure, for resale-price-cap enforcement, or for
+purchase-limit attestation** — the three things the 2026 statutes actually require.

@@ -3407,6 +3407,64 @@ longitudinal differential-treatment measurement built on `wehe-android` + `ndt-s
 an exhibit rather than as a filing. The Apache-2.0 licence on both makes that commercially clean,
 and it is the one deliverable on this plane that a null federal duty makes MORE valuable, not less.**
 
+#### Pass 103 (2026-12-16) — the ticket-resale, bot-exclusion & all-in price-disclosure layer in North America
+
+**The duty.** The only region with a **federal bot-exclusion statute** — the **Better Online Ticket
+Sales (BOTS) Act of 2016**, which bans circumventing a seller's purchase limits or security controls
+and bans reselling tickets knowingly obtained that way — **and** a **federal all-in price-disclosure
+rule now in force**: the FTC's **Rule on Unfair or Deceptive Fees**, effective **12 May 2025**,
+requiring anyone offering, displaying or advertising live-event tickets, resellers and marketplaces
+included, to show the **total price with all mandatory fees up front**. 🔴 **And still NO federal
+resale price cap** — the **TICKET Act** remains pending in the Senate.
+
+**Enforcement is now live, which is the part that changed in 2026.**
+
+- **FTC + states v. Live Nation / Ticketmaster**, filed **September 2025** under the FTC Act and the
+  BOTS Act. Reporting indicates the **motion to dismiss was denied on 28 September 2026**, letting
+  deceptive-practice claims over **drip pricing** proceed, with the court observing that a continued
+  "plus fees" qualifier could be *"vague and ambiguous."*
+- **StubHub** settled for **$10M in consumer refunds** over failure to disclose total prices up front,
+  order entered **10 April 2026**.
+- A reported **April 2026 ruling holds the BOTS Act reaches "any person" who circumvents ticket
+  limits — not only automated bots**, which materially widens the statute.
+- The **MAIN Event Ticketing Act** would require issuers to **maintain technological controls that
+  enforce posted purchase limits** and to **report known circumvention incidents to the FTC within 30
+  days**; reported as advancing in House committee **16 September 2026**.
+- **State all-in rules** stack on top: Colorado, Connecticut, Hawaii, Maine, Maryland, Minnesota,
+  Nevada, New York, North Carolina, Tennessee.
+- **State caps are arriving and being litigated.** **Washington DC**'s RESALE Act caps resale markups
+  at **10 %** and bans bots and speculative tickets, with **four resale platforms (SeatGeek, Vivid
+  Seats, Gametime, TickPick) suing to block it**. **Vermont**: since **1 July 2026**, no resale above
+  **110 %** of original price for venues of 3,000 seats or fewer. **North Carolina**: reported **20 %**
+  markup cap and **10 %** fee cap. **Massachusetts**: the proposed **Great Divide Act** would cap at
+  **110 %** of face value. **California** enacted a speculative-ticket ban but its 10 % cap bill
+  failed.
+
+🔴 **Sealed leg `103-P6`/NA predicted the bot statute was "barely enforced (≤ 5 actions in its
+lifetime)". That is the weakest part of a leg scored CONFIRMED overall, and it is reported as
+near-failure rather than as a hit:** between the 2021 first-ever actions and the 2025–26 wave
+(Ticketmaster, StubHub, Key Investment Group, Elite Events, an October 2026 broker suit), the count is
+**at or just past the stated bound**. **The direction of travel is unambiguous and the prediction was
+written for the wrong decade.**
+
+##### Opportunities — ticket resale & bot exclusion · North America
+
+1. 🥇 **The MAIN Event Ticketing Act is a specification waiting for an implementation, and it is the
+   single most concrete build on this plane.** "Maintain technological controls that enforce posted
+   purchase limits" plus "report circumvention incidents to the FTC within 30 days" is a **limit-
+   attestation and incident-reporting service** — and `repos/foundations.md` records that **no open
+   library anywhere implements purchase-limit attestation.** Build it against the Apache-2.0
+   `pretixscan` client rather than the AGPL core (see `compose/patterns.md` `P71`).
+2. **Drip-pricing exposure is now a litigated fact, not a theory.** The deliverable is a
+   **fee-disclosure conformance harness** that renders a seller's own funnel and asserts total-price-
+   first at every step, across the federal rule and ten state regimes. ⚠️ **The ten state rules are
+   from a secondary compilation and must be checked against each state's text before a contract.**
+3. 🔴 **Sell the state patchwork as the problem it is.** A national client faces a **10 % cap in DC
+   (under challenge), 110 % in Vermont, 120 % reported in North Carolina, a speculative-ticket ban in
+   California and no cap federally** — a per-jurisdiction rules engine, not a feature flag.
+
+🔴 **Canada: absent from every source consulted. Declared gap, not coverage.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7295,6 +7353,53 @@ Apache-2.0 stack, for a streamer that needs to prove it is BELOW the threshold**
 licence split matters: the RTR layer is Apache-2.0 and shippable, the RIPE layer is GPL-3.0 and is a
 deployment, not a component.
 
+#### Pass 103 (2026-12-16) — the ticket-resale, bot-exclusion & all-in price-disclosure layer in EMEA
+
+**The duty.** The only region with a **hard statutory face-value resale cap already in force**, and
+the region that moved fastest in the two weeks before this pass.
+
+- **Ireland — the in-force instrument.** The **Sale of Tickets (Cultural, Entertainment, Recreational
+  and Sporting Events) Act 2021**, in force **31 July 2021**, bans resale **above face value** for
+  **designated** events and venues, with penalties up to **€100,000 or two years' imprisonment**.
+  Face-value resale remains lawful. Designation is applied for by venue operators and organisers under
+  the 2021 Designation Regulations. ⚠️ **The commonly-cited 1,000-capacity threshold conflicts across
+  sources, and the Minister may designate smaller venues in the public interest — verify against the
+  enacted text before advising.**
+- 🥇 **United Kingdom — announced 1 December 2026, fifteen days before this pass.** The government
+  will legislate a resale cap at **the original ticket price plus unavoidable fees**, **skipping the
+  draft stage it had previously promised**, with a **separate cap on platform fees (level not yet
+  set)**, a **strict duty on platforms to monitor and enforce the cap**, extraterritorial reach to any
+  platform facilitating resale to UK fans **including social media**, and **fines up to 10 % of global
+  turnover**. Commencement date and obligations on primary issuers are **unresolved**.
+- **EU — the Digital Fairness Act, proposed November 2026.** Adds **ticket pricing, virtual-queue and
+  resale transparency** duties and **expressly stops short of a price cap or a ban on the secondary
+  market**. Resellers would have to display the **original organiser price** alongside category and
+  seating detail. In **January 2026** a coalition including CAA, UTA, WME, the European live sector
+  and FEAT asked the Commission to bring secondary ticketing within scope; **Euroconsumers wants a
+  binding ban above face value.** ⚠️ **Sources disagree on whether the legal text is published —
+  check the Commission's own publication before quoting it in a contract.**
+- **Italy** is the strictest national regime, with **named-ticket requirements** for certain large
+  events. **Germany** has **no specific resale statute** — organiser terms govern — **and has said it
+  is preparing secondary-market rules.**
+
+##### Opportunities — ticket resale & bot exclusion · EMEA
+
+1. 🥇 **The UK's "monitor and enforce" duty is the largest single build on this plane worldwide, and
+   it has a hard deadline nobody can quote yet.** A strict platform obligation to police a price cap
+   is a **continuous listing-surveillance system**: ingest listings, resolve each to its primary
+   face value, compute the permitted ceiling including unavoidable fees, and block or delist. **No
+   open implementation of any part of this exists** (`repos/foundations.md`). **Fines at 10 % of
+   global turnover set the budget for the conversation.**
+2. **The hardest sub-problem is not the cap, it is the JOIN.** Enforcing "original price plus
+   unavoidable fees" requires resolving a resale listing to the authoritative primary record — across
+   issuers, with no shared identifier. **That is a entity-resolution product, and it is the defensible
+   piece of IP on this plane.**
+3. **Sell Ireland as the proving ground.** A five-year-old in-force cap with €100k penalties is where
+   a UK-bound client can test enforcement logic against real designations before the UK clock starts.
+4. ⚠️ **Flag the divergence to any pan-European client: the EU is legislating TRANSPARENCY while the
+   UK is legislating a CAP.** A platform serving both needs both behaviours, and the UK's duty reaches
+   it regardless of establishment.
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -11090,6 +11195,54 @@ how much traffic a service actually sends and what it costs to carry — which i
 product as EMEA's `≥ 2 %` threshold, sold to the opposite side of the table.** 📌 **One engineering
 artefact, two commercial stories, two continents: build it once on the Apache-2.0 RTR/M-Lab layer and
 sell the EMEA threshold defence and the Korean fee negotiation from the same codebase.**
+
+#### Pass 103 (2026-12-16) — the ticket-resale, bot-exclusion & all-in price-disclosure layer in APAC
+
+🥇 **The region holds BOTH extremes of this plane simultaneously, and that is the finding: the
+world's harshest criminal law against resale AND the world's largest open-source supply of the
+software that defeats it.**
+
+- **Japan — the criminal instrument.** The **Act on Prohibition of Unauthorised Ticket Resale**, in
+  force **14 June 2019**, bans reselling "specified" tickets above sale price as a business without
+  the organiser's consent, and bans acquiring them for that purpose. Penalties: **up to one year's
+  imprisonment, a fine up to ¥1,000,000, or both.** A ticket is "specified" only if it carries
+  prescribed markings — **a name-, date-, venue- and seat-bound ticket whose purchaser's identity was
+  verified** — so **the statute's reach is a function of how the ticket was ISSUED.** Official resale
+  channels remain lawful and the major issuers operate them. ⚠️ A 2025 penal reform renamed
+  imprisonment to "detention"; some secondary guides misdate the Act to 2024 — **2019 is the
+  supported date.**
+- **South Korea.** The **Public Performance Act**, enforced **March 2022**, penalises **macro use**
+  with up to a year's imprisonment or a ₩10,000,000 fine; reporting describes a revision raising
+  exposure to **fines up to 50× face value** where unfair profit is found. 🔴 **Commentators note the
+  macro-specific framing limits its effect** — and the only enforcement-side open artefact on Earth
+  found by this pass is **Korean** (`il-ho-kim/Ticket-Scalping-Report-Assistant`, 0★).
+- 🔴 **China — the other extreme, and it is not a statute, it is a codebase.** The plane's entire
+  adversarial mass is Chinese-language automation against **Damai (大麦网, Alibaba)**, bilibili 会员购,
+  Maoyan and Tmall: **36,013★ across 13 repositories**, led by `WECENG/ticket-purchase` at **8,442★
+  with no licence file at all**. Real-name ticketing (实名制) is the operative control, and
+  `SOLDIER-627/Dunpiao` (2026-12-15) shows the tier **migrating to on-device automation**, which is
+  precisely the countermeasure to server-side bot detection.
+
+⚠️ **Dates and penalty figures for Korea and Japan come from consumer guides and secondary trackers,
+not from primary statute text in the original language. They are published because they are
+actionable and flagged because they must be contrasted against the official text.** Searches in
+Chinese (`实名制 购票`) and Korean (`매크로 티켓`) returned **zero repositories**, so the regional
+attribution above rests on repository language and platform target, not on declared affiliation.
+
+##### Opportunities — ticket resale & bot exclusion · APAC
+
+1. 🥇 **Japan's statute is the one place on Earth where the duty is discharged by ISSUANCE, not by
+   policing resale.** Because only a **"specified"** ticket is protected, the compliance product is an
+   **issuance-conformance service** — does this ticket carry the markings and the verified-identity
+   binding that bring it inside the Act? — and it is a **deterministic, checkable artefact**, which is
+   rare on this plane. **That is the cleanest buildable specification in the whole pass.**
+2. **The threat-model engagement is real here and nowhere else at this scale.** A client selling into
+   China or Japan faces a **documented, actively maintained, 36,000-star** attacker toolchain. The
+   deliverable is a **defensive assessment keyed to observed technique classes** — above all the
+   **on-device automation shift dated 2026-12-15** — not a generic bot-mitigation RFP.
+3. **Korea is the enforcement-workflow opportunity.** A statute aimed at macros plus a zero-star
+   citizen-reporting helper is the signature of **reporting capacity, not detection capacity**: the
+   build is triage and evidence packaging for regulators, not another detector.
 
 ### LATAM
 
@@ -15014,6 +15167,55 @@ speed test"; it is "give a fifteen-year-old statute its first evidentiary instru
 precedent that a national regulator already relies on this exact codebase is the strongest reference
 a LATAM telecom-regulator engagement can carry.** 🔴 **Pair it with the honest warning: Chile already
 has a ruling it does not enforce, so an instrument without an enforcement workflow repeats 2014.**
+#### Pass 103 (2026-12-16) — the ticket-resale, bot-exclusion & all-in price-disclosure layer in LATAM
+
+🥇 **MY SEALED PREDICTION FOR THIS REGION WAS WRONG, AND THE CORRECTION IS THE MOST USEFUL FINDING IN
+THE ENVELOPE.** I sealed that LATAM holds **≈ 0 anti-scalping statute and ≈ 0 code**, with only a
+discount entitlement to its name. **Brazil holds one of the most prescriptive resale-transparency
+instruments on Earth and it is four months old.**
+
+- 🥇 **Brazil — Decreto 13.108/2026, signed 31 August 2026.** Regulates ticket sale and resale and
+  targets ***cambismo digital*** directly, implementing the **Código de Defesa do Consumidor** and the
+  **Lei da Meia-Entrada**, across both box office and apps. **Sports events under Lei 14.597/2023 are
+  excluded.** Operative duties:
+  - **Resale platforms must state they are not official channels.**
+  - **Listings must display the original face price, the resale price, AND the amount added over face
+    value** — i.e. a **computed, displayable delta**, which is a machine-checkable requirement.
+  - Artificially suppressing *meia-entrada* availability, imposing excessive technological or
+    registration barriers, or charging fees that empty the benefit are **deemed abusive**.
+  - **Promotional tickets may not count toward the legal *meia-entrada* quota**, and organisers must
+    **disclose total tickets issued and the *meia-entrada* share within 30 days after the event.**
+  - Reporting indicates **anti-bot provisions and free ticket transfer commencing 21 September**, with
+    **custodial penalties of 2–4 years** for supplying or diverting tickets for resale.
+  ⚠️ **Sourced from Brazilian news outlets and one law-firm analysis, NOT from the Diário Oficial
+  text; one outlet misdates the decree to March. Verify the decree itself before contracting.**
+- **Brazil also retains *meia-entrada*** — a statutory **half-price entitlement** for students and
+  other classes, which remains the one ticket-PRICE mandate none of the other three regions has. **The
+  half of my prediction that survived is this one, and it survived for the wrong reason: I offered it
+  as evidence the region regulates a *different variable*, when in fact Brazil regulates BOTH.**
+- 🔴 **Argentina: searched in Spanish and returned nothing usable on *reventa de entradas*. Declared
+  gap.** 🔴 **Chile, Colombia, Mexico: no instrument surfaced on this plane. Declared gaps, not
+  coverage.**
+- 🔴 **Code: zero. No LATAM-affiliated repository appears anywhere in the census**, adversarial or
+  defensive, in Portuguese or Spanish.
+
+##### Opportunities — ticket resale & bot exclusion · LATAM
+
+1. 🥇 **Brazil's "display the amount added over face value" is the most machine-specified resale duty
+   this KB has measured on this plane, and it is the mirror of the UK's cap.** The UK forbids the
+   delta; Brazil **requires you to compute and display it**. **The same entity-resolution engine —
+   resolve a listing to its primary face value — satisfies both.** 📌 **Build it once, sell the UK
+   enforcement story and the Brazilian disclosure story from one codebase.** That is the single
+   strongest cross-regional argument available on this plane.
+2. **The *meia-entrada* quota reporting is a discrete, dated, auditable deliverable**: total tickets
+   and the *meia-entrada* share, published within 30 days of each event, with anti-circumvention rules
+   about promotional inventory. That is a **reporting pipeline with a statutory clock**, and it is the
+   kind of work that starts small and renews annually.
+3. 🔴 **Say the uncomfortable part to the client: Brazil criminalised bot-driven resale with 2–4 year
+   penalties and there is not one line of open-source code in the region addressing any of it.** The
+   regulatory layer is ahead of the engineering layer by a wide margin, which is the condition under
+   which a studio sells a build rather than an integration.
+
 
 ## Globant positioning
 
@@ -21916,3 +22118,43 @@ two from commentary, for the fourth industry running.**
   code.** The parties that hold the packets published **nothing**, in any region — which is the
   cleanest statement of `102-P4`'s failure and the reason the only available open tooling is the
   tooling built to catch them.
+
+## Pass 103 (2026-12-16) — cross-regional: the ticket-resale plane has no home region, and the reason is new
+
+🥇 **Every region on this plane holds a DIFFERENT STAGE, and for the first time in this KB the
+regional split is not law-versus-code but FOUR INCOMPATIBLE ANSWERS TO THE SAME QUESTION — "what may
+the resale price be?"**
+
+| Region | What it holds | What it lacks | The answer to "what may the resale price be?" |
+|---|---|---|---|
+| **North America** | Federal **bot ban** (BOTS Act 2016) + federal **all-in disclosure** in force since 12 May 2025 + live litigation against the largest seller | **No federal cap**; a contradictory state patchwork now being litigated | **Anything — but disclose the total up front** |
+| **EMEA** | The only **in-force face-value cap** (Ireland 2021, €100k/2yr) and the **UK cap announced 1 Dec 2026** with 10 %-of-turnover fines | Published UK text; an EU-wide cap (the DFA declines one) | **Face value, full stop** |
+| **APAC** | **Criminal** liability (Japan 2019, Korea 2022) keyed to how the ticket was **issued** | Any open compliance code; the region instead hosts the **36,013★ attacker toolchain** | **Nothing above sale price, on pain of imprisonment** |
+| **LATAM** | **Brazil Decreto 13.108/2026** — compute and **display the markup**; plus *meia-entrada* | Any code at all; instruments outside Brazil | **Anything — but publish exactly how much you added** |
+
+📌 **This is a fifth distinct kind of regional shape for this fleet.** Pass 92 found mutually useless
+artefacts; pass 100 near-identical ones; pass 101 the same byte under opposite retention duties; pass
+102 a relay in which no region held two of four stages. **Here all four regions regulate the SAME
+variable — the resale price — and legislate FOUR MUTUALLY INCOMPATIBLE treatments of it: unconstrained
+with disclosure, capped at face, criminalised, and unconstrained with markup disclosure.** ⇒ **A
+resale product cannot be localised by configuration, because the four regimes disagree about whether
+the transaction may happen at all. It must be built as four behaviours behind one entity-resolution
+core.**
+
+🥇 **And that core is the same in all four.** The UK must block a listing above face value; Brazil
+must display the delta over face value; the FTC rule must show a total that includes fees; Japan must
+know whether the ticket was issued as "specified". **All four require the same primitive: resolve an
+arbitrary resale listing to its authoritative primary record and its true face value.** 📌 **That
+primitive does not exist in open source anywhere on Earth — verified across fifteen queries in four
+languages — and it is the one asset on this plane that every region would buy.**
+
+🔴 **The evidence monoculture, stated plainly, 4th consecutive industry.** Only **North America** and
+**EMEA** are documented here from regulator or court instruments. **APAC** rests on consumer guides
+and secondary trackers; **LATAM** rests on news outlets and one law-firm note rather than the Diário
+Oficial. **Each is flagged at the point of use above, and none is promoted to primary by repetition.**
+
+🔴 **Attribution limits, declared.** No repository in this census declares institutional affiliation,
+and `gh api users/{login}` remains denied to this session (ninth consecutive pass), so **the Chinese
+adversarial tier is placed in APAC by PLATFORM TARGET (Damai, bilibili, Maoyan, Tmall) and repository
+language, not by author**. That is a weaker attribution than `healthcare` `c44`'s regulatory-term rule
+and it is labelled as such rather than presented as equivalent.

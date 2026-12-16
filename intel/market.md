@@ -3619,6 +3619,46 @@ aggregation site that discharges no duty.
 4. ⚠️ **Do not quote a Canadian "register" to a client. There isn't one** — a proposal that assumes a
    central filing system will be wrong in the first meeting.
 
+### Pass 107 (2026-12-16) — the court-reporting-restriction layer in North America
+
+🔴 **NA SPLITS INTERNALLY FOR THE SECOND CONSECUTIVE PASS, AND IN THE SAME DIRECTION. That is now a
+structural property of the region, not a coincidence.** Pass 106 found Canada binding on poll
+disclosure and the US silent. On an unrelated plane the split repeats exactly.
+
+**United States — the weakest jurisdiction on Earth on this plane, by constitutional design.**
+*Nebraska Press Assn. v. Stuart*, 427 U.S. 539 (1976): a trial judge may not gag pretrial coverage;
+"any prior restraint on expression comes to this Court with a 'heavy presumption' against its
+constitutional validity," and there can be no prohibition on publishing information pertaining to
+pending judicial proceedings. ⚠️ **Not absolute** — the Court expressly declined to hold that prior
+restraint can never be employed, and the ruling turned on a record lacking evidence that lesser
+measures would fail. **But the operative position is that the duty is an ethical norm, not a law.**
+
+**Canada — binds hard, by statute, with criminal consequence.** Criminal Code **s. 486.4(1)** lets the
+court order that information identifying a victim or witness not be published; **s. 486.5(1)–(2)**
+extends it on application where the proper administration of justice requires it; **s. 486.6(1)** makes
+non-compliance an offence punishable on summary conviction. Amendments to the publication-ban regime
+came into force **26 October 2023**, including clarification of when a prosecution for breach shall
+not occur. ⚠️ **A law-firm summary puts penalties at up to six months and/or a $5,000 fine summarily,
+up to two years indictable; the Criminal Code text governs and was not reconciled line-by-line this
+pass.** ⚠️ **YCJA ss. 110–111 (youth identity) were searched for and NOT found in usable detail — a
+declared gap, not a finding of absence.**
+
+🔴 **And NA contributes ZERO code.** `YCJA` returns 23 repositories and **0 of the top 10 are
+on-plane** (`YCJavaBlog`, `YCJavaTraining…`, plus a 40★ random-string repository that this pass's
+star:fork gate flags as synthetic). `"Youth Criminal Justice Act"` quoted returns **0**.
+`"Contempt of Court Act"` **0**. **No US artefact either, which is consistent — there is no prior
+restraint to implement.** 📌 **So North America is the region with the sharpest statutory exposure in
+Canada, the loudest free-press doctrine in the US, and not one line of open-source tooling in either.**
+
+**Market reading for the region** (background, from this pass's mandated sweep): NA leads AI-in-media
+adoption at roughly **33.6 %–40.6 %** of global revenue depending on the firm and scope, with US
+studios and platforms the primary deployers. Grant Thornton puts regulatory uncertainty at **34 %**
+for the sector, noting it operates under lighter statutory regulation than banking or insurance.
+⚠️ **Treat the market-share range as methodology-dependent; several of the sources are
+market-research aggregators of low credibility.** 📌 **The relevant point for this plane: "lighter
+statutory regulation" is true in the US and FALSE in Canada, and a single North American pitch that
+assumes the US position will be wrong in Toronto.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7667,6 +7707,59 @@ legislation must be read directly before this is quoted. Declared gap, not cover
    publisher needs *(country, election, window, prohibited act)* as data. Nobody publishes it.
 4. 🔴 **Two of EMEA's three most-starred assets have NO licence file.** Any engagement building on
    `nsppolls` or `SwedishPolls` starts with a permissions conversation, not a `git clone`. Budget it.
+
+### Pass 107 (2026-12-16) — the court-reporting-restriction layer in EMEA
+
+🥇 **EMEA WINS THIS PLANE OUTRIGHT AND WINS IT 9-TO-1: nine of the ten model-bearing artefacts in
+`agents/top.md` are EMEA, and so are 15 of the 22 censused repositories.** This is the most lopsided
+regional result this KB has recorded on any plane.
+
+**Why it is lopsided: the duty here is tied to a POSITIVE publication programme.** France must publish
+its judgments as open data, and may only do so pseudonymised — so the prohibition generates
+engineering demand on a government timetable. **Prud'hommes decisions from 30 September 2026;
+first-instance and appeal criminal decisions by end-2026.** Over **2 million** decisions already
+published via Judilibre, pseudonymised automatically by an AI algorithm with targeted human re-reading
+based on importance, sensitivity or doubts about quality. Names of natural-person parties and third
+parties are removed; **legal entities, magistrates and clerks remain.**
+
+**The French cluster, which is most of the plane:** `ELS-RD/anonymisation` (Apache-2.0, 89★ — the
+plane's top artefact, owned by **Lefebvre Sarrut**, a commercial legal publisher),
+`Cour-de-cassation/moteurNER` (20★, 🔴 **no licence file**), `etalab-ia/pseudonymisation_decisions_ce`
+(17★, no licence, archived), `etalab-ia/pseudo_conseil_etat` (MIT, archived),
+`comptoir-des-signaux/sas-confiance-ia` (EUPL-1.2, 2026-12-10), `tealamenta/pseudonymisation-ner`
+(MIT, 2026-11-11), `glitchr-omnisense/omnilex-judilibre` (MIT, 2026-11-30), `C-Viel/Anonymisation`
+(MIT), `confidensia-lab/distillation-laplume` (no licence).
+
+**Switzerland supplies a second cluster from one weekend:** `calderbuild/velum` and
+`kangraemin/redacta-apertus`, both Apache-2.0, both air-gapped, both on **Apertus**, Switzerland's
+public open model, both from **Hack Apertus 2026, Track 2B**. **Combined stars: 1.**
+
+**Ukraine supplies the third:** `Ovkubiky/ua-court-pseudonymizer` (no licence, pushed **2026-12-16**,
+built on **44,758** 2024 decisions) and `uk_legal_faker` (MIT) for synthetic test identities.
+
+**Norway supplies the only shared yardstick:** `NorskRegnesentral/text-anonymization-benchmark` (MIT,
+84★) — 1,268 ECHR cases annotated for identifiers, masking decisions and co-reference.
+
+🔴 **And the United Kingdom — the jurisdiction with the densest codified restriction layer and a LIVE
+November 2026 High Court order — contributes NOTHING.** *PPT v ITN & Guardian* [2026] EWHC 2818 (KB),
+3 Nov 2026: claim dismissed, anonymity retained, order binding the public at large including online
+publication, three witnesses ciphered `CA`/`CB`/`CC`, court file marked so non-parties are bound, and
+the order **lifting automatically on first identifying publication by either defendant**. A court
+reporter is reported to be using the precedent to challenge lifetime anonymity orders in three
+Northern Ireland cases. **Searched and not found: any UK open artefact.** `"Contempt of Court Act"`
+**0**, `"reporting restrictions"` **1**, `"anonymity order"` **0**, `jigsaw identification` **3** (none
+on-plane). ⚠️ **The neutral citation is reported as both EWHC 2818 and EWHC 2560; judiciary.uk governs
+and the two were not reconciled.**
+
+📌 **The EMEA reading for a studio: this region has the engines and no press-side product. A French or
+Swiss engagement starts from working permissive code; a UK engagement starts from a blank page against
+the hardest live duty in the census.** ⚠️ **Background from the mandated sweep, flagged as
+vendor/analyst material: DPP's European Media Trends 2026 names AI the dominant driver of strategic
+change with rising interest in digital sovereignty; an imec-SMIT (VUB) report of May 2026 argues value
+accrues to whoever controls infrastructure, data, models, interfaces and rights. In MENA, Deloitte
+reports 96 % AI adoption in media and telecoms ranging from 75 % in the UAE to 35 % in Lebanon, with
+regional media AI spending put at ~$520 m for 2026 — none of which was verified against primary
+sources and none of which bears on this plane.**
 
 ### APAC
 
@@ -11724,6 +11817,51 @@ Zealand general election.
    during a window is a concrete, testable requirement.**
 4. ⚠️ **Japan's absence of a rule is not an absence of risk** — it is an absence of *this* rule, and
    it was not verified against a primary source this pass.
+
+### Pass 107 (2026-12-16) — the court-reporting-restriction layer in APAC
+
+**APAC holds the criminal edge of this plane, and it is the only region where the duty was restated to
+the press AS A CLASS in 2026.**
+
+**India.** **POCSO s. 23** bars media disclosure of a child victim's identity, and the protection
+reaches beyond the name. *Nipun Saxena v. Union of India* (2018) held that protection extends to
+information that **directly or indirectly** reveals identity, and drew the reporting line: that a case
+is listed may be reported; courtroom proceedings, victim statements and evidence from in-camera trials
+may not. 🥇 **On 28 September 2026 the Supreme Court directed media outlets, journalists and publishing
+platforms to practise responsible, empathetic and restrained journalism in reporting sexual offences,
+citing BNS s. 72 and POCSO s. 23**, appointed an amicus curiae, and listed the matter for further
+hearing on 5 October 2026. A February 2026 Tamil Nadu matter in which minors' photographs were posted
+online was treated by the High Court as a breach of POCSO protection. ⚠️ **These are news and
+commentary sources, not the orders; the Supreme Court's published order should govern and the
+5 October outcome was not retrieved.**
+
+⚠️ **RESERVE DECLARED AND A SEALED CLAIM WITHDRAWN.** `107-P6`'s APAC leg asserted that APAC holds
+"the broadest contempt power, reaching criticism of the judiciary itself." **That was not measured
+comparatively against EMEA this pass. It is withdrawn from a finding to a hypothesis and is pass 108's
+errand.** 📌 **The leg still holds on its stated falsifier — APAC's child-victim ban is criminal — but
+the breadth claim was surplus and is retracted rather than quietly kept.**
+
+🥇 **APAC supplies the plane's only non-European code, and it is CIVIC-TECH, not state or commercial:**
+`HAQ-Centre-for-Child-Rights/judgement_analysis` (**AGPL-3.0**, 34,523 B, 2★ — an Indian child-rights
+NGO analysing POCSO judgments and their annotations), `CivicDataLab/POCSO_case_law_analysis` (MIT,
+1,069 B, 1★) and `curioswati/POCSO-law-implementation-tracker` (no licence, 1★, crediting HAQ and
+CDL). 🔴 **This is the signal behind this pass's `G107-2`: the non-Anglophone jurisdiction has a
+civic-tech layer on its statute and the Anglophone one has none. `POCSO` returns 3 on-plane in its top
+ten; `YCJA` returns 0.**
+
+📌 **And note what the Indian artefacts are FOR: analysing how the law is applied, not helping a
+publisher comply. Even APAC's exception is on the research side of the duty, not the newsroom side —
+category (a) of this plane's census is zero in every region without exception.**
+
+⚠️ **Background from the mandated sweep, not plane-specific and not primary-sourced:** Latham & Watkins
+describes APAC AI regulation diverging into binding risk-based frameworks (South Korea, Vietnam) and
+targeted rules (China), with significant acceleration over the past 12 months; Kantar's Media Reactions
+2026 finds roughly one in three APAC consumers using AI to research brands, and ranks Google first for
+consumer Ad Equity ahead of Netflix, YouTube, TikTok and Instagram; public broadcasters in Australia
+and Singapore are reported to be exploring AI for newsroom workflows and verification. **None of this
+was verified and none of it bears on the restriction duty.** 🔴 **Declared gaps: Japan, Korea, China
+and Australia were NOT searched for a restriction regime on this plane. Four of APAC's largest media
+markets are therefore unplaced, and that is a budget limit of this pass, not a finding of absence.**
 
 ### LATAM
 
@@ -15882,6 +16020,60 @@ finding that LATAM looks thin has an instrumental cause, and no prior pass contr
 4. ⚠️ **Resolution numbers and dates for the Dominican Republic, Argentina, Mexico and Peru came from
    secondary trackers and news reports, NOT from official gazettes. Published because they are
    actionable, flagged because they must be verified before contract.**
+
+### Pass 107 (2026-12-16) — the court-reporting-restriction layer in LATAM
+
+🥇 **SEVENTH CONSECUTIVE INDUSTRY IN WHICH THIS FLEET'S PRIOR UNDER-ESTIMATION OF LATAM'S STATUTORY
+LAYER WAS WRONG — and this time LATAM legislates at a finer grain than any other region in the
+census.**
+
+**Brazil — ECA (Lei 8.069/1990) art. 143.** The caput prohibits divulgation of judicial, police and
+administrative acts involving children and adolescents to whom an infraction is attributed. **The
+parágrafo único reaches the press directly: a report of the fact may not identify the minor, and the
+prohibition covers fotografia, referência a nome, apelido, filiação, parentesco, residência — e,
+inclusive, as INICIAIS do nome e sobrenome.** Current wording from **Lei 10.764/2003**. Case law treats
+identification as capable of being **direct or indirect**, including via identification of the parents
+or the address; a tribunal found publication of an adolescent's unblurred face in a school fight to be
+a breach because it permitted identification.
+
+🥇 **This is the automatic regime `107-P6` predicted, and it is stronger than predicted: no order, no
+application, no judge.** 🔴 **And initials are the finest grain any jurisdiction in this census
+legislates at — which is precisely the device Anglophone newsrooms use to COMPLY** (`CA`, `CB`, `CC`
+in the UK's own *PPT* order of November 2026). 📌 **The identical editorial device is the compliance
+mechanism in EMEA and the offence in Brazil. A jigsaw detector built to UK norms is illegal output in
+Brazil while passing its own tests — see `compose/patterns.md` P363.**
+
+**Sanction shape, and it is a distribution outage rather than a fine.** ECA art. 143 **§ 2**
+contemplates that the judicial authority may order **apreensão da publicação ou suspensão da
+programação da emissora por até dois dias**. ⚠️ **ADIn 869-2 declared an expression of that provision
+unconstitutional and the surviving scope was NOT verified against a primary source this pass. The
+Planalto text shows amendments by Lei 15.487 and Lei 15.426 of 2026, but the retrieved passages belong
+to other articles and do NOT confirm any change to art. 143 — verify on Planalto before contract.**
+
+🔴 **LATAM's code contribution is ONE repository, it has no licence, and it is not Brazilian:**
+`rociocastropinto/legal-text-cleaner-peru` (🔴 **no licence file**, 0★, pushed 2026-06-17) — an NLP
+pipeline standardising formatting in Spanish-language **Peruvian** legal text. Region attributed from
+the repository name and the described corpus. **`DarioNav/anonimizador` (no licence, 2026-11-25) is
+Spanish-language and describes anonymising judicial documents offline, but declares NO jurisdiction —
+⚠️ language is not a jurisdiction, and this KB does not place a repository by the language of its
+README** (the rule established when `healthcare` found a Brazilian regulatory term, not Portuguese
+prose, was the valid attribution). **So Brazil — the jurisdiction with the strictest rule on the plane
+— has no artefact at all.**
+
+📌 **The engagement shape this dictates: in LATAM the rule is maximal and the tooling is absent, which
+is the inverse of EMEA (tooling present, press-side product absent) and of NA (exposure present in
+Canada, tooling absent everywhere). A Brazilian engagement is a build from zero against the strictest
+threshold in the census — and the threshold, not the model, is the hard part.**
+
+⚠️ **Background from the mandated sweep, flagged: Aspen Digital's January 2026 report points to
+LATAM GPT — a regional open LLM led by Chile's CENIA with 30+ institutions across eight countries — as
+relevant to newsrooms, which is the LATAM analogue of the Apertus pattern this pass found in
+Switzerland (`G107-3`). Colombia's FLIP and Argentina's ADEPA have studied AI adoption in media while
+tracking regulatory debates. Peru's regulation of Law No. 31814 took effect January 2026; Mexico's
+AI-related copyright, labour and audiovisual amendments were approved by both chambers in April 2026
+and reported pending DOF publication. None of this was verified against official gazettes and none of
+it is restriction-specific.** 🔴 **No LATAM country was found to publish reporting-restriction orders
+as data, consistent with the global finding that no jurisdiction does.**
 
 ## Globant positioning
 
@@ -22969,3 +23161,84 @@ repositories**) and **ESOMAR** were all checked — codes of conduct and PDFs, n
 agent layer is a measured null across eight queries with controls, on a plane that produces a document
 per poll — which refutes pass 105's offer that documents alone summon the agentic layer. What it needs
 is documents AT VOLUME under a REPEAT obligee, and no single publisher files enough.**
+
+## Pass 107 addendum (2026-12-16) — the court-reporting-restriction plane: why this one is priced differently from every plane before it
+
+**The plane** is the publisher's duty **not** to publish what a statute or court order places
+off-limits. 🔴 **It is the first NEGATIVE duty in 107 passes, and the polarity changes the economics,
+not just the law.**
+
+### The one number that frames every proposal
+
+| category of artefact | repositories found | whose problem it solves |
+|---|---|---|
+| anonymise the court's own output before publishing it | **22** | **the court's** |
+| may this newsroom name this person today? | **0** | the press's |
+| mirror of a register of reporting-restriction ORDERS | **0** | the press's |
+| jigsaw-identification detection across an archive | **0** | the press's |
+
+📌 **One hundred per cent of the supply serves the party that WROTE the rule. Zero per cent serves the
+party the rule BINDS.** **A mandate creates a deliverable and therefore a market. A prohibition is
+discharged by inaction, which has no deliverable — so the obligee with the real criminal exposure is
+the obligee with no tooling.** 🔴 **That is the whole commercial case for this plane, and it is
+measured rather than asserted.**
+
+### The ninth arm shape, and why it is the most legible one yet
+
+The plane's top artefact — `ELS-RD/anonymisation`, Apache-2.0, 89★ — belongs to **Lefebvre Sarrut**,
+one of Europe's largest legal publishers. Its README states the incentive without being asked:
+*"The only French legal cases massively acquired by Lefebvre Sarrut not pseudo-anonymized are those
+from appeal courts (Jurica database)."* **Anonymisation is the gate on its own inventory. It
+open-sourced the gate because the gate is not the product — the corpus behind it is.**
+
+📌 **`R107-2`: where a duty is NEGATIVE, open supply appears at the DOWNSTREAM REPUBLISHER — the
+commercial party whose product cannot lawfully exist until somebody discharges the prohibition.** The
+self-bound regulator is present and does not ship: the Cour de cassation's own repository is a
+**communication page with no licence file**, and Etalab's two are **archived**.
+
+### Regions — and the finding is that NO region has both halves
+
+| region | the rule | the code | verdict |
+|---|---|---|---|
+| **NA** | **split**: US has effectively none (*Nebraska Press*); Canada binds criminally (ss. 486.4/486.5/486.6) | **0 repositories** | sharpest exposure, zero tooling |
+| **EMEA** | densest and codified; a LIVE Nov 2026 UK order | **15 of 22** — France, Switzerland, Ukraine, Norway | engines present, **no press-side product; UK contributes nothing** |
+| **APAC** | criminal child-victim ban; a 28-Sep-2026 SC direction to the press as a class | **3** — all Indian civic-tech, all research-side | the only non-European code, and still not newsroom-side |
+| **LATAM** | **the strictest**: ECA art. 143 reaches *iniciais*, automatically, with no order | **1** (Peru, unlicensed); **Brazil has none** | maximal rule, absent tooling |
+
+🥇 **SIXTH confirmation of the fleet's regional law, and the sharpest version of it: no region holds
+rule and code together. EMEA has the engines and the weakest commercial pull; LATAM has the strictest
+rule and no engines; Canada has criminal exposure and nothing; the US has a doctrine that makes the
+product unsellable.** 📌 **A restriction product is therefore necessarily multi-regional — the engine
+comes from EMEA, the hardest threshold from Brazil, the criminal pricing from Canada, and the
+research corpus from India. That is an assembly only a global studio can perform, and it is why a
+local supplier cannot quote it.**
+
+### Opportunities, and what NOT to say in a first meeting
+
+1. 🔴 **Do not quote a global price.** The same recipe prices at four unrelated numbers: a summary
+   criminal offence in Canada, a POCSO/BNS exposure under an activist Supreme Court in India, a
+   two-day distribution outage in Brazil, and **approximately nothing in the United States**.
+2. 🔴 **Do not promise "accuracy."** The quality property on this plane is **recall at a fixed
+   precision floor**, judged on what the system failed to suppress. A 99 %-accurate gate that misses
+   one complainant is a contempt.
+3. ⚠️ **Do not assume a register exists.** No jurisdiction publishes reporting-restriction orders as
+   data. A proposal that assumes a feed will be wrong in the first meeting — the same failure mode
+   pass 106 recorded for Canadian poll registers.
+4. ⚠️ **Three of the plane's most relevant artefacts, including the French supreme court's own, have
+   NO LICENCE FILE** (8 of 22 overall, 36.4 %). **Any engagement here opens with a permissions
+   conversation, not a `git clone`.** Budget it.
+5. 🔴 **The absence of open agents is not an absence of demand.** `107-P10` measured zero permissive
+   agentic repositories on a plane that generates a document per story per day. **The third conjunct
+   is tolerable error cost: where a false negative is a criminal contempt, the agent gets built
+   privately. The demand is being met behind closed doors at undisclosed prices — which is exactly
+   the condition under which a studio can enter.**
+
+### What is NOT here, declared
+
+**No press body anywhere publishes an open artefact for this duty** — no press council, editors'
+society or media-law NGO. **No standards body either.** **CanLII, CourtListener/RECAP, Rechtspraak.nl
+and BAILII were searched for anonymisation practice and returned nothing substantive; they are
+recorded as UNVERIFIED comparators, not as absences.** **Japan, Korea, China and Australia were not
+searched on this plane at all.** 🔴 **And `gh api users/{login}` remains denied for a ninth pass, so
+four of the 22 repositories declare no jurisdiction and are assigned no region — a cost of the
+attribution rule, paid in the open.**

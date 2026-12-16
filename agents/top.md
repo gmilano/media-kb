@@ -9671,3 +9671,60 @@ The standing instruction is **five agents minimum where they exist**. On this pl
 exist**: four repositories above are the complete set of anything agent-adjacent, only one of them
 speaks an agent protocol, and none implements the duty. **Four real rows are published and the
 shortfall is declared rather than padded** — there is no fifth row that is not an invention.
+
+## Pass 107 (2026-12-16) — the court-reporting-restriction plane: the NER/LLM agent layer
+
+**Plane:** the publisher's duty **not** to publish what a statute or court order places off-limits.
+Sealed in `compose/predictions_pass107.md` before the first search. 🔴 **The first NEGATIVE duty in
+107 passes.**
+
+🔴 **The headline for this file is a NULL, and it is a measured one.** `107-P10` predicted zero
+substantive permissive **agentic** repositories strictly on-plane, against pass 106's refined rule
+that *documents at volume under a repeat obligee with a recurring deadline* summon an agentic layer.
+**This plane satisfies that rule completely** — a newsroom runs this check on every crime story,
+daily, forever — **and the agentic layer is still empty.**
+
+**Eight declared queries with controls:** `contempt agent LLM` **0** · `prepublication legal review
+LLM` **0** · `newsroom legal risk LLM` **0** · `court anonymisation LLM` **0** · `defamation check
+agent` **0** · `reporting restriction agent` **10 (all off-plane)** · `editorial compliance agent`
+**4 (all off-plane)** · `anonymisation agent LLM` **3 (all off-plane)**. Controls: `jejezek agent`
+**0**, `padedoj` **0**, `LLM agent` **158,476**. The 17 non-zero results are an anti-nanny-state
+agent skill, a rail-wagon dangerous-goods agent, web scrapers, several Terms-of-Service dumps, generic
+editorial content pipelines and three generic PII gateways. **None checks a legal restriction before
+publication.**
+
+📌 **The missing third conjunct, named: TOLERABLE ERROR COST.** Volume summons the agent; **liability
+decides whether anybody publishes it.** Where a false negative is a criminal contempt or the
+re-identification of a child complainant, the agent is built privately and never open-sourced. ⇒
+**pass 105's rule needed documents; pass 106 added volume and repetition; pass 107 adds that the
+error must be survivable. Three conjuncts, and the third is the one that voids this plane.**
+
+### What DOES exist: the model/NER layer, not the agent layer
+
+These are the substantive model-bearing artefacts. **Every one of them detects or replaces personal
+identifiers in COURT output. Not one of them answers a publisher's question.**
+
+| Agent / model artefact | Repo | Licence (bytes) | ★ / forks | Last push | What it actually does | Region (basis) |
+|---|---|---|---|---|---|---|
+| **ELS-RD anonymisation** | [ELS-RD/anonymisation](https://github.com/ELS-RD/anonymisation) | Apache-2.0 (11,348 B) | 89★ / 13 | 2020-12-09 **archived** | Flair-based NER over French legal cases; **detection only — README explicitly refuses the replacement step**. Trained on data annotated by Lefebvre Sarrut employees | EMEA (README names Lefebvre Sarrut + Jurica) |
+| **Text Anonymization Benchmark (TAB)** | [NorskRegnesentral/text-anonymization-benchmark](https://github.com/NorskRegnesentral/text-anonymization-benchmark) | MIT (1,089 B) | 84★ / 11 | 2026-01-19 | 1,268 **ECHR** cases annotated for identifiers, masking decisions and co-reference, with evaluation metrics. The plane's only shared yardstick | EMEA (Norsk Regnesentral; ECHR corpus) |
+| **moteurNER** | [Cour-de-cassation/moteurNER](https://github.com/Cour-de-cassation/moteurNER) | 🔴 **NO LICENCE FILE** | 20★ / 1 | 2023-02-14 | The French supreme court's pseudonymisation engine — **as a communication page about the engine, not the engine**. Mentions a successor annotation interface, "Label", offered for reuse by other institutions | EMEA (the court is the owner) |
+| **sas-confiance-ia** | [comptoir-des-signaux/sas-confiance-ia](https://github.com/comptoir-des-signaux/sas-confiance-ia) | **EUPL-1.2 (13,792 B)** | 4★ / 0 | **2026-12-10** | Pseudonymisation airlock placed *before* an LLM call, for French local authorities. 🔴 **The only EUPL artefact in this KB's census** | EMEA (French-language, collectivités territoriales) |
+| **pseudonymisation-ner** | [tealamenta/pseudonymisation-ner](https://github.com/tealamenta/pseudonymisation-ner) | MIT (1,072 B) | 0★ / 0 | **2026-11-11** | spaCy + Flair + CamemBERT NER over French court decisions, with post-processing, an API **and a model registry** — the most complete live pipeline on the plane | EMEA (French decisions, French models) |
+| **velum** | [calderbuild/velum](https://github.com/calderbuild/velum) | Apache-2.0 (11,340 B) | 1★ / 0 | 2026-10-05 | Air-gapped anonymisation of **Swiss** court decisions on **Apertus**, Switzerland's public open LLM. Hack Apertus 2026, Track 2B | EMEA (README names Swiss decisions + Apertus) |
+| **redacta-apertus** | [kangraemin/redacta-apertus](https://github.com/kangraemin/redacta-apertus) | Apache-2.0 (11,340 B) | 0★ / 0 | 2026-10-13 | Offline anonymisation of **Swiss** court decisions on Apertus. Same event as `velum` | EMEA (README names Swiss decisions + Apertus) |
+| **ua-court-pseudonymizer** | [Ovkubiky/ua-court-pseudonymizer](https://github.com/Ovkubiky/ua-court-pseudonymizer) | 🔴 **NO LICENCE FILE** | 0★ / 0 | **2026-12-16** | Local pseudonymiser for Ukrainian rulings, consistent placeholder per person, built around a corpus of **44,758** 2024 decisions. **Pushed the day of this pass** | EMEA (Ukrainian register) |
+| **distillation-laplume** | [confidensia-lab/distillation-laplume](https://github.com/confidensia-lab/distillation-laplume) | 🔴 **NO LICENCE FILE** | 0★ / 0 | 2026-06-07 | CamemBERT-NER distillation 11L→9L for a pseudonymisation pipeline — the only efficiency work on the plane | EMEA (French-language, CamemBERT) |
+| **pseudonymisation-gateway** | [Wolfgangrush/pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway) | MIT (**1,107 B**) | 1★ / 0 | **2026-12-03** | Jurisdiction-aware PII pseudonymisation middleware in front of cloud LLMs for legal-tech. ⚠️ **README makes unverified self-promotional claims (use across 22 repos); not inspected, not executed** | Global (no jurisdiction declared) |
+
+🔴 **Nine of the ten are EMEA. That is not a sampling artefact — it is what the plane is** (see
+`intel/market.md` pass 107). ⚠️ **Three of the ten carry NO licence file, including the court's own.**
+⚠️ **`distillation-laplume` and `ua-court-pseudonymizer` are single-author repositories with zero
+stars and zero forks; they are published here as EXISTENCE and RECENCY evidence, not as recommended
+dependencies, and neither was executed.**
+
+**The discipline this table honours, stated plainly:** every row has a real URL verified by existence
+query after writing, a licence read **from the file's bytes** rather than the API field, a real push
+date, and a region attributed from README text or organisation identity with the basis named in the
+row. **There are ten rows because ten artefacts were found. There is no eleventh row and no example
+row.**

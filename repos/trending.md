@@ -10,6 +10,60 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 107: **the `sort=updated` census pays for the SIXTH time, and this plane shows WHY: the three most-starred assets are all dormant or archived, and every live 2026 artefact has 0–4 stars**
+
+**Inherited errand, run a sixth time** (`healthcare` `c45`: census by `sort=updated` as well as
+`sort=stars` — NEGATIVE in pass 102, POSITIVE in 103, 104, 105, 106). 🔴 **POSITIVE again, and this
+plane is the cleanest demonstration yet, because here the two sorts disagree about MAINTENANCE rather
+than about relevance.**
+
+| sort | what the top of the list is | state |
+|---|---|---|
+| `stars` | `ELS-RD/anonymisation` **89★** | **archived**, last push 2020-12-09 |
+| `stars` | `NorskRegnesentral/text-anonymization-benchmark` **84★** | live (2026-01-19), but a **dataset** |
+| `stars` | `Cour-de-cassation/moteurNER` **20★** | last push **2023-02-14**, no licence |
+| `updated` | `comptoir-des-signaux/sas-confiance-ia` **4★** | **2026-12-10**, EUPL-1.2 |
+| `updated` | `Ovkubiky/ua-court-pseudonymizer` **0★** | **2026-12-16 — pushed the day of this pass** |
+| `updated` | `Wolfgangrush/pseudonymisation-gateway` **1★** | **2026-12-03**, MIT |
+| `updated` | `glitchr-omnisense/omnilex-judilibre` **0★** | **2026-11-30**, MIT |
+| `updated` | `tealamenta/pseudonymisation-ner` **0★** | **2026-11-11**, MIT |
+| `updated` | `calderbuild/velum` **1★** | **2026-10-05**, Apache-2.0 |
+| `updated` | `kangraemin/redacta-apertus` **0★** | **2026-10-13**, Apache-2.0 |
+| `updated` | `davidmelash/uk_legal_faker` **0★** | **2026-10-20**, MIT |
+
+📌 **Sorted by stars this plane looks like a solved 2020 research problem with an archived winner.
+Sorted by `updated` it is an active 2026 build-out in at least five jurisdictions. The two sorts do
+not rank the same list differently — they describe two different worlds, and only one of them is
+true.** 🔴 **Nine of the eleven live artefacts carry 0 or 1 star. A star floor of 2 would have
+deleted this plane.** (Third consecutive pass in which a star floor is shown to be a filter of death;
+`healthcare` `c43` and `c44` titled it, this one replicates it on an unrelated plane in an unrelated
+industry.)
+
+### 🥇 A SECOND, UNPLANNED FINDING FROM THE SAME ERRAND: A HACKATHON IS A REGIONAL SUPPLY EVENT, AND IT IS VISIBLE ONLY BY `updated`
+
+Two of the live artefacts are the **same jurisdiction, the same month and the same event**:
+
+| repo | licence (bytes) | pushed | README affiliation |
+|---|---|---|---|
+| [calderbuild/velum](https://github.com/calderbuild/velum) | Apache-2.0 (11,340 B) | 2026-10-05 | *"sovereign, air-gapped anonymization of **Swiss court decisions** with **Apertus** (**Hack Apertus 2026, Track 2B**)"* |
+| [kangraemin/redacta-apertus](https://github.com/kangraemin/redacta-apertus) | Apache-2.0 (11,340 B) | 2026-10-13 | *"offline anonymisation of **Swiss court decisions** with **Apertus** (Hack…)"* |
+
+🔴 **Both are built on Apertus, Switzerland's publicly-funded open LLM, and both were produced at one
+hackathon with a track for exactly this problem.** 📌 **`G107-3`: a state that funds a sovereign model
+and then runs a hackathon track against its own court-publication problem manufactures an open-source
+supply cluster in a single weekend — and because hackathon output has no stars, a star-ranked census
+cannot see it at all. Check for a national model + a public hackathon before concluding a jurisdiction
+has no supply.** ⚠️ **Neither repository was executed (30th consecutive pass of that policy) and
+neither has been assessed for quality; what is measured is that they EXIST, are permissively licensed,
+and name their jurisdiction in their own README.**
+
+### Repos added to `repos/foundations.md` this pass
+
+All 22 verified present by `repo:owner/name` existence query after writing; 20 of 22 licences resolved
+by fetching the file and counting bytes. The plane's full census, licence distribution and the
+category breakdown that makes it a market finding are in `repos/foundations.md` and
+`intel/market.md` under pass 107.
+
 ## 2026-12-16 — pass 106: **the `sort=updated` census pays for the fifth time, and on this plane it is the ONLY census that works — the plane's two live register clients have 0 and 1 stars**
 
 **Inherited errand, run a fifth time** (`healthcare` `c45`: census by `sort=updated` as well as

@@ -5523,3 +5523,36 @@ field collection on **getodk/collect** (Apache-2.0) or **surveyjs** (MIT), a **R
 the mandated disclosure, a filing adapter per jurisdiction, and an embargo calendar. The build is
 small; the value is that **nobody has built it once, let alone four times.** See
 `compose/patterns.md` for the wiring.
+
+## Pass 107 (2026-12-16) — the court-reporting-restriction plane: the platforms that actually run
+
+**The customisable systems on this plane are not media systems. They are STATE PUBLICATION
+PLATFORMS** — the national services that publish court output, each of which has already solved the
+anonymisation gate and is the natural integration point for anything a newsroom needs.
+
+| Platform | Jurisdiction | What it is | Openness | AI layer Globant can put on top |
+|---|---|---|---|---|
+| **Judilibre** | France | The Cour de cassation's open-data service for judicial decisions; search + API via the state **PISTE** gateway. Over **2 million** decisions published, per the court's own open-data project director | **Data under Licence Ouverte 2.0**; 🔴 **the pseudonymisation code itself is NOT published as a usable codebase** — `Cour-de-cassation/moteurNER` is a communication page with no licence file. ⚠️ A third-party AI directory labels the anonymisation "open source", which **conflicts** with the official licence terms; the official terms govern | A restriction-aware reader over the API: `glitchr-omnisense/omnilex-judilibre` (MIT, 1,068 B) already does filtered search, whole-decision fetch, link graph and **"what changed since a date"** — the diff hook is what a monitoring product needs |
+| **Apertus + Hack Apertus** | Switzerland | Switzerland's publicly-funded open LLM, plus a 2026 hackathon that ran a track on court-decision anonymisation | Model public; two Apache-2.0 hackathon artefacts (`velum`, `redacta-apertus`) | **Sovereign, air-gapped anonymisation** — both artefacts are explicitly offline/air-gapped, which is the deployment shape a court or a broadcaster's legal desk will accept |
+| **PISTE** | France | The French state's API gateway through which Judilibre is consumed; publishes its own open-data CGU | Terms public (`CGU_open_data_V8`) | Nothing to build — it is the credential and rate-limit layer every French integration passes through. Budget for it |
+| **e-justice registers (Ukraine)** | Ukraine | The national register of court decisions, the corpus behind `ua-court-pseudonymizer` (**44,758** 2024 decisions) and `uk_legal_faker` | Register public; the two clients carry **no licence** and **MIT** respectively | Synthetic-data generation for testing a pseudonymiser without touching real case data — `uk_legal_faker` generates case-declined names, real street addresses and РНОКПП/passport/IBAN patterns. ⚠️ **That is a re-identification-adjacent capability and belongs behind an approval gate** |
+
+### 🔴 The comparators this pass did NOT verify, named so the gap is visible
+
+**CanLII** (Canada), **CourtListener / RECAP** (Free Law Project, US), **Rechtspraak.nl**
+(Netherlands) and **BAILII** (UK/Ireland) are the obvious peers of Judilibre and the places a
+restriction-aware product would plug in. **A dedicated search for how each handles anonymisation
+returned nothing substantive on any of the four.** They are listed here as **UNVERIFIED** and as the
+first errand for pass 108 — not as findings. 📌 **An informed gap is information; silence looks like
+coverage.**
+
+### What is NOT a platform here, and it matters commercially
+
+🔴 **There is no platform, anywhere, that publishes reporting-restriction ORDERS as data.** The UK's
+own November 2026 *PPT v ITN & Guardian* order illustrates what such a platform would have to carry:
+it binds the public at large including online publication, it requires the court file to be marked so
+that non-parties requesting copies are bound by its terms, it gives three witnesses cipher identities
+(`CA`, `CB`, `CC`), and it **lifts automatically on first publication by either defendant of
+allegations identifying the claimant**. **That last clause is a machine-readable state transition on a
+legal object, and no register anywhere records it.** ⇒ **the (b) category of this plane's census is
+empty because the data source it would mirror does not exist.**

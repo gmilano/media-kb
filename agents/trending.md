@@ -9,6 +9,189 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 107: the court-reporting-restriction plane — **ONE LAW EXPLAINS FIVE POINT-ESTIMATE MISSES ACROSS TWO PASSES IN OPPOSITE DIRECTIONS; the ninth arm shape is the DOWNSTREAM REPUBLISHER; and the thing a newsroom actually needs does not exist at all**
+
+**The plane.** The duty on a media publisher **not** to publish what a statute or a court order has
+placed off-limits: automatic anonymity for sexual-offence complainants and children in proceedings,
+discretionary reporting-restriction and publication-ban orders, strict-liability contempt, and jury
+secrecy. 🔴 **The first NEGATIVE duty this KB has censused in 107 passes. Every prior plane was a
+mandate; this one is a prohibition.** Sealed in `compose/predictions_pass107.md` at 14:40Z, before
+the first `WebSearch` and the first `search/repositories` call.
+
+### 📋 Scorecard of the sealed envelope, published entire: **6 holds · 1 hold with declared reserve · 7 FAILURES**
+
+| id | verdict | measurement |
+|---|---|---|
+| **107-P1** | 🔴 **FAIL — and the failure is the pass's best finding** | `"contempt of court"` = **2** against sealed 129 (116–142). Signed error **−127 (−98.4 %)**. The estimate was **65× too high**, and it was the ANCHOR-DERIVED one |
+| **107-P2** | 🔴 **FAIL — falsified by its own stated criterion** | Largest permissive on-plane artefact is `ELS-RD/anonymisation` (Apache-2.0, 11,348 B, 89★), owned by **Lefebvre Sarrut** — a commercial legal publisher, not a court. The court's own repo exists, has 20★, and **carries no licence file at all** |
+| **107-P3** | 🔴 **FAIL by design** | The declared exclusive pair resolves to arm B |
+| **107-P4** | ✅ **HOLD** | Top strictly-on-plane repository is owned by a **non-state** party (Lefebvre Sarrut R&D) |
+| **107-P5** | 🔴 **FAIL, and deliberately so** | Ceiling sealed at **≤ 45★**; measured **89★**. Signed error **+44★ (+98 %)**. 📌 Pass 106's ceiling held by 9× and taught nothing; this one was set tight, broke, and located the plane's real top |
+| **107-P6** | ✅ **HOLD, one reserve declared** | **NA splits exactly as predicted** (US: no prior restraint — *Nebraska Press* 1976, "heavy presumption" against validity; Canada: Criminal Code ss. 486.4/486.5 with s. 486.6 making breach a summary offence). **EMEA** densest and codified. **APAC** criminal child-victim ban (POCSO s. 23, *Nipun Saxena* 2018, and a fresh **28-Sep-2026 Supreme Court directive** to media citing BNS s. 72 and POCSO s. 23). **LATAM most AUTOMATIC — and stronger than predicted** (see Headline 4). ⚠️ **Reserve: I claimed APAC holds the "broadest contempt power". India's reach over criticism of the judiciary was NOT measured comparatively against EMEA this pass — the claim is unverified and is withdrawn to a hypothesis** |
+| **107-P7** | ✅ **HOLD, and more sharply than sealed** | The handle ladder is real and has a DEAD bottom rung: statute **acronyms** work (`POCSO` **102**, `YCJA` **23**, `LOPIVI` **11**) while statute **full names** return **0 across the board** — `"Youth Criminal Justice Act"` **0**, `"Contempt of Court Act"` **0**, `"Sexual Offences Amendment"` **0**. Controls: `kusomes` **0**, `zalicin` **0**, `redaction` **9,607** |
+| **107-P8** | 🔴 **FAIL** | `"reporting restrictions"` = **1** against sealed 44 (39–49). Signed error **−43 (−97.7 %)** |
+| **107-P9** | 🔴 **FAIL as an estimate, and the PREDICTION THAT IT WOULD MISS holds** | bare `anonymisation` = **698** against sealed 900 (810–990). Signed error **−202 (−22.4 %)**. 🔴 **It was the CLOSEST of the three — the exact inverse of the sealed grammar regime, which said the bare token was the unestimable one** |
+| **107-P10** | ✅ **HOLD** | **Zero** substantive permissive agentic repositories strictly on-plane across 8 declared queries with controls (`contempt agent LLM` 0, `court anonymisation LLM` 0, `newsroom legal risk LLM` 0, `defamation check agent` 0, `prepublication legal review LLM` 0; the three non-zero queries return nanny-state skills, rail-freight consignment agents, ToS dumps and generic PII gateways) |
+| **107-P11** | ✅ **HOLD decisively — and it is the commercial finding of the pass** | Category (c), court-ordered anonymisation of judgments: **≈ 18 of 22**. Categories (a) pre-publication naming check, (b) restriction-ORDER register client, (d) jigsaw detection: **0, 0 and 0** |
+| **107-P12** | ⚠️ **HOLD with declared reserve** | The largest on-plane artefact is a suppression transform, as sealed — **but it implements only the DETECTION half and its README explicitly refuses the replacement half** ("It doesn't manage the pseudo-anonymization step"). ⚠️ **Reserve: the plane's #2 artefact (`text-anonymization-benchmark`, 84★) is a DATASET, i.e. pass 104's category, so the top two straddle two artefact kinds and "the largest artefact kind" is decided by one place** |
+| **107-P13** | ✅ **HOLD on both halves — the first licence prediction to hold in three passes** | Modal strictly-on-plane licence is **permissive: 12 of 22 (54.5 %)** — MIT 9, Apache-2.0 3. No-licence share **8 of 22 (36.4 %)** against a sealed floor of 30 %. Copyleft is a rump of 2 (AGPL-3.0 1, EUPL-1.2 1) |
+| **107-P14** | 🔴 **FAIL — and it fails in the most interesting available direction** | Sealed: "low for both groups, no clean separation." Measured: **POCSO 3/10 on-plane (30 %), YCJA 0/10 (0 %)**. They DO separate — **and the non-Anglophone group is the PRECISE one** |
+
+🔴 **Seven failures against six holds, for the second consecutive pass. Four of the seven
+(`107-P1`, `107-P8`, `107-P9`, `107-P14`) are failures of this KB's own INSTRUMENTS, not of its
+reading of the world — and they are worth more than the holds.**
+
+### 🥇🥇🥇 HEADLINE 1 — ONE LAW EXPLAINS FIVE POINT-ESTIMATE MISSES ACROSS TWO PASSES POINTING IN OPPOSITE DIRECTIONS. IT IS NOT GRAMMAR, NOT WORD COUNT, AND NOT OWNERSHIP.
+
+Pass 103 offered *bare tokens unestimable, quoted phrases estimable*. Pass 104 refuted it 0-for-3 and
+offered a **denominator**. Pass 105 found a bare coined trademark estimable and offered **ownership**.
+Pass 106 sealed a two-regime synthesis, and **all three of its estimates missed HIGH** (+160 %,
++217 %, +900 %). This pass sealed two quoted phrases and one bare token, and **both quoted phrases
+missed LOW by ~98 %** while the bare token came closest. **No grammar rule survives a corpus that
+misses in both directions.**
+
+The controlled test, groups chosen before the numbers were read:
+
+| phrase | words | plausible as a SHIPPED ARTEFACT's name? | `search/repositories` total |
+|---|---|---|---|
+| `"natural language processing"` | 3 | **yes** | **69,693** |
+| `"named entity recognition"` | 3 | **yes** | **8,041** |
+| `"optical character recognition"` | 3 | **yes** | **6,673** |
+| `"exit poll"` (pass 106's anchor) | 2 | **yes** — a data product | **286** |
+| `"court record"` | 2 | **yes** — a data product | **217** |
+| `"freedom of information"` | 3 | partly — names FOI portals | **150** |
+| `"burden of proof"` | 3 | **no** | **31** |
+| `"contempt of court"` | 3 | **no** | **2** |
+| `"reporting restrictions"` | 2 | **no** | **1** |
+| `"anonymity order"` | 2 | **no** | **0** |
+
+**Word count varies 2–3 inside BOTH groups, so word count is not the variable. Quoting is constant
+across every row, so quoting is not the variable. Nothing in either group is trademarked, so
+ownership is not the variable. The groups separate by three to four ORDERS OF MAGNITUDE.**
+
+🥇 **And here is the mechanism, measured, not argued.** `search/repositories` searches **name,
+description and topics** — not the README:
+
+| phrase | default (name/desc/topics) | `in:readme` | ratio |
+|---|---|---|---|
+| `"contempt of court"` | **2** | **110** | **55×** |
+| `"reporting restrictions"` | **1** | **258** | **258×** |
+| `"contempt of court" in:name` | — | **0** | — |
+
+📌 **`G107-0`: GitHub `search/repositories` totals are not predictable from a phrase's grammar, its
+word count, or whether its name is owned. They are predictable from ARTEFACT-NAMEABILITY — whether
+the phrase could plausibly be the name or the one-line description of a thing somebody ships. A
+phrase naming a legal CONDITION rather than a THING is suppressed by 1.5–2.5 orders of magnitude
+below its true corpus frequency, and `in:readme` recovers it.** 🔴 **This retro-explains both passes
+at once: pass 106's three misses were all artefact-nameable (a poll dataset, a library, a dataset) and
+came in far ABOVE intuition; this pass's two were not and came in far BELOW. Five misses, two
+directions, one law.**
+
+🥇 **Corollary that cost this pass a prediction: ANCHORING MADE IT WORSE.** `107-P1` was explicitly
+built from pass 106's published `"exit poll"` = 286 and missed by **65×**; `107-P8`, built from naked
+intuition, missed by **44×**. **The anchor-derived estimate was the worse of the two**, because the
+anchor was matched on the wrong axis — legal register — instead of on nameability. **A
+nameability-matched anchor would have worked: `"publication ban"` **1** and `"anonymity order"` **0**
+sit either side of `"contempt of court"` **2**.** 📌 **`G107-1`: anchoring only beats intuition when
+the anchor is matched on the variable that actually governs. Matched on the wrong axis it is worse
+than intuition, because it carries false authority.**
+
+### 🥇🥇 HEADLINE 2 — THE NINTH ARM SHAPE: THE DOWNSTREAM REPUBLISHER. THE SELF-BOUND REGULATOR DOES APPEAR — AND PUBLISHES A PRESS RELEASE.
+
+`107-P2` predicted that a NEGATIVE duty would put open supply at the party that is simultaneously the
+rule's author and its largest obligee — the court. **The court is there. It just doesn't ship.**
+
+- `Cour-de-cassation/moteurNER` — the French supreme court's own pseudonymisation engine. **20★, 1
+  fork, last push 2023-02-14, and NO LICENCE FILE** (6 filenames × 2 branches, confirmed by bytes).
+  Its own description calls it *"communication sur le moteur de pseudonymisation"* — **it is an
+  announcement about an engine, not the engine.**
+- `etalab-ia/pseudonymisation_decisions_ce` — the French state's digital agency, for the Conseil
+  d'État. **17★, archived, last push 2020-05-07, no licence file.**
+- `etalab-ia/pseudo_conseil_etat` — same agency, **MIT (1,070 B), archived 2022-02-28.**
+
+**The usable artefact belongs to `ELS-RD` — Lefebvre Sarrut Research & Development.** Lefebvre Sarrut
+is one of Europe's largest legal publishers. Its README states the incentive outright: *"The only
+French legal cases massively acquired by Lefebvre Sarrut not pseudo-anonymized are those from appeal
+courts (Jurica database). The input data are manually annotated data by Lefebvre Sarrut employees."*
+
+📌 **`R107-2` (revised from the sealed text): where a duty is NEGATIVE, open supply appears at the
+DOWNSTREAM REPUBLISHER — the commercial party whose product cannot lawfully exist until somebody
+discharges the prohibition, and who therefore builds the discharge tool and gives it away. Ninth arm
+shape. The self-bound regulator is present but publishes announcements, unlicensed; the obligee
+(the press) builds nothing at all.** 🔴 **And the mechanism is cleaner than any prior arm shape: the
+republisher is not being altruistic and not being compelled. Anonymisation is the gate on its own
+inventory. It open-sources the gate because the gate is not the product — the corpus behind it is.**
+
+### 🥇🥇 HEADLINE 3 — THE PLANE'S SUPPLY SERVES THE COURT'S PUBLICATION PROBLEM. THE NEWSROOM'S PROBLEM HAS ZERO ARTEFACTS.
+
+`107-P11` held decisively and this is what it means in a client meeting. Of 22 censused repositories:
+
+| category under `107-P5` | count | what it serves |
+|---|---|---|
+| **(c)** court-ordered anonymisation of judgments before publication | **≈ 18** | **the court's** duty to publish its own output lawfully |
+| **(a)** pre-publication check: may this newsroom name this person? | **0** | — |
+| **(b)** client/mirror of a register of reporting-restriction ORDERS | **0** | — |
+| **(d)** jigsaw-identification detection across published items | **0** | — |
+
+🔴 **Every single artefact on this plane solves the problem of the institution that WROTE the rule.
+The problem of the institution the rule BINDS — a newsroom asking "is this name publishable today?"
+— has not one open artefact anywhere on Earth.** And the duty is live: the UK High Court's
+*PPT v ITN & Guardian* order of November 2026 binds the public at large including online publication,
+states that identification or speculation elsewhere **including on social media does not authorise
+publication in breach of the order**, and **lifts automatically on first publication by either
+defendant** — a machine-readable state change that no system anywhere tracks.
+
+📌 **The negative-duty corollary, generalised: a prohibition's open-source supply accrues to whoever
+must PUBLISH despite it, never to whoever must merely REFRAIN. Refraining has no deliverable, so it
+has no repository — and so the obligee with the real exposure is the one with no tooling.**
+
+### 🥇 HEADLINE 4 — LATAM'S REGIME IS NOT MERELY THE MOST AUTOMATIC, IT IS THE ONLY ONE THAT NAMES THE INITIALS
+
+`107-P6`'s LATAM leg predicted "blanket statutory secrecy requiring no order from any judge."
+Measured: **Brazil's ECA (Lei 8.069/1990) art. 143, parágrafo único** bans press identification of a
+child or adolescent to whom an infraction is attributed, and the prohibition reaches
+**fotografia, referência a nome, apelido, filiação, parentesco, residência — e, inclusive, as
+INICIAIS do nome e sobrenome.** No order. No application. No judge. 🔴 **Initials are the finest
+grain any jurisdiction in this census legislates at, and they are precisely the device Anglophone
+newsrooms use to COMPLY (`CA`, `CB`, `CC` in the UK's own *PPT* order).** ⇒ **The identical editorial
+device is the compliance mechanism in EMEA and the offence in Brazil.** 📌 **Seventh consecutive
+industry in which this fleet's prior under-estimation of LATAM's statutory layer was wrong.**
+⚠️ **Flagged: ECA § 2 allows seizure of the publication or suspension of programming for up to two
+days, and ADIn 869-2 struck part of that provision — the surviving scope was not verified against a
+primary source this pass.**
+
+### 🥇 HEADLINE 5 — `G106-0` DOES NOT CROSS TO THE REMOTE INDEX INTACT. THE NOISE IS SYMMETRIC; THE SIGNAL IS NOT.
+
+Pass 106 proved this KB's local `grep` over-reports non-Anglophone institutions (`INE` 8,641 raw / 42
+anchored). `107-P14` predicted the remote index would be merely noisy, not ordered. **It is ordered,
+and backwards.**
+
+| group | token | total | top-10 on-plane | what the noise is |
+|---|---|---|---|---|
+| treatment (India) | `POCSO` | 102 | **3 / 10 = 30 %** | `POCSolutionTest`, `POCSonarQube`, `POCsongLyrics`, `pocsoap2` — i.e. **`POC` + `So…`** |
+| control (Canada) | `YCJA` | 23 | **0 / 10 = 0 %** | `YCJavaBlog`, `YCJavaTraining…` — i.e. **`YC` + `Java`** |
+
+🔴 **Both groups are wrecked by substring collision with ENGLISH DEVELOPER JARGON, so the NOISE is not
+regionally biased — the remote index is doing substring matching on repository names just as the local
+scanner does on text, and `POCSolutionTest` does not contain `POCSO` as a word.** But the **signal**
+separates hard: India has a civic-tech layer annotating POCSO judgments (`HAQ-Centre-for-Child-Rights`,
+`CivicDataLab`, `curioswati`); Canada has **none** on the YCJA.
+
+📌 **`G107-2`: the fleet's regional blind spot lives in the LOCAL instrument only — but the correction
+is not "APAC and LATAM are over-reported". It is "APAC and LATAM genuinely hold the civic-tech layer
+the Anglophone jurisdictions lack, and the local scanner was hiding it behind its own noise."** 🔴 **A
+bias that over-reports coverage and a world that under-supplies it are the same number with opposite
+signs, and this fleet has been reading the sign wrong for five passes.**
+
+### Instrument hygiene, published
+
+- **Star:fork gate (pass 103), applied to every row.** 🔴 **One flag: `CivicDataLab/POCSO_case_law_analysis` at 1★/1 fork = ratio 1.0, below the 2.0 floor.** Inspected and admitted: a 2019 CivicDataLab repository with a real 1,069-byte MIT file and a coherent POCSO case-law corpus — low ratio from being small, not synthetic. 🔴 **A genuine synthetic WAS caught, off-plane: `X95P7/-DP-0R-llQCeS-tb-i_lO-5n-N-wsx5jfZt4P-Hy-uW-bBN-Ll-Vs-z-k-m8jc-Om-srfd-M-UOC-L-W-D-l_f2hgY-e` at 40★ with a random-string name and description — the top `YCJA` result by stars.**
+- **Licence by BYTES (pass 104), 20 of 22 resolved, 0 taken from the API field.** MIT raw range **1,063–1,107 B** (`C-Viel` 1,063 · `glitchr-omnisense` 1,068 · `CivicDataLab` 1,069 · `etalab-ia`/`fidpa` 1,070 · `tealamenta`/`davidmelash` 1,072 · `NorskRegnesentral` 1,089 · `Wolfgangrush` **1,107**). Apache-2.0 **11,340 B** (`velum`, `redacta-apertus`) and **11,348 B** (`ELS-RD`). AGPL-3.0 **34,523 B**. EUPL-1.2 **13,792 B** — 🔴 **a licence state new to this KB's census, and it is the EU's own.** ⚠️ `Wolfgangrush` at 1,107 B sits **above** the fleet's established MIT band; cause is a longer copyright line, terms not inspected for riders.
+- **Negative controls minted by rule**, `random.Random(107)` over the published grammar `(CV)×3 + C`, `C = bcdfghjklmnprstvwz`, `V = aeiou`: `kusomes`, `zalicin`, `jejezek`, `padedoj`, `golakis` — **5 of 5 at 0 local raw and 0 local anchored**; `kusomes` and `zalicin` also **0 remote**. Positive controls: local `MIT` 6,196 · `court` 198; remote `redaction` 9,607 · `LLM agent` 158,476.
+- **22 of 22 published repository URLs re-verified present after writing.**
+- 🔴 **THE AUDITOR WAS WRONG BEFORE THE CONTENT WAS — fourth instance of this KB catching its own medium.** The table auditor flagged **65 header-as-data violations** across `agents/top.md`, `agents/trending.md`, `repos/foundations.md` and `repos/trending.md`. **All 65 were false positives of the auditor**, which classified a row as a separator or as data and never checked whether the *next* line was a separator — so every legitimate Markdown header row (`| Agent | Repo | Licence | …`) read as a header compiled into data. **The auditor was corrected, not the content.** Re-run: **10,834 data rows, 1,703 header rows, 1,703 separators, 0 empty rows, 0 header-as-data** across the whole KB. 📌 **The header count and the separator count match EXACTLY at 1,703, which is the internal consistency check the first auditor could not perform — and the reason its 65 flags should have been disbelieved on sight.** 🔴 **Pass 44 of `healthcare` sealed that the least-audited place in this fleet is the MEDIUM, not the data. This pass is the fourth confirmation, and it arrived in the same hour as `G107-0`, which says the same thing about the remote index. Two instruments, one lesson: apply the orthographic discipline to the PREDICATES, not only to the queries.**
+- 🔴 **`gh api users/{login}` remains DENIED** (ninth pass) — no repository is placed by owner profile. Every region attribution below rests on README text, organisation identity or data source, and says which.
+
 ## 2026-12-16 — pass 106: the opinion-poll publication plane — **an EIGHTH arm shape (WARRANTOR-BODY); the fleet's LATAM bias gets a MECHANISM, measured twice in one pass by two unrelated instruments; and three sealed point estimates miss high by up to 10×**
 
 **The plane.** The duty on a media publisher to **register** an electoral opinion poll before

@@ -16273,3 +16273,131 @@ the exposure that matters: publication without prior registration carries a stat
 to 100,000 UFIR under Lei 9.504/1997, and the registration number must be cited on publication, so a
 missing number in the archive is the violation, already visible.** ⚠️ **Quote the UFIR figure as UFIR,
 not as reais — secondary sources convert it inconsistently and the conversion depends on the year.**
+
+## Pass 107 (2026-12-16) — recipes for the court-reporting-restriction plane (P361–P366)
+
+**Plane** sealed in `compose/predictions_pass107.md`. 🔴 **The governing fact for every recipe below:
+100 % of this plane's open-source supply serves the COURT's duty to publish its own output lawfully,
+and 0 % serves the PUBLISHER's duty to refrain. So every recipe here is built by repurposing a
+court-side engine for a press-side question — that repurposing IS the engagement.**
+
+### Pattern P361 — The publishable-name gate: turn a court-side anonymiser inside out
+
+**The client problem.** A newsroom's sub-editor asks: *may we name this person, in this story, today?*
+**No open artefact anywhere answers it** (category (a) of the census: zero).
+
+**The build, concretely.**
+1. **Detector.** Start from [`tealamenta/pseudonymisation-ner`](https://github.com/tealamenta/pseudonymisation-ner)
+   (MIT, 1,072 B, pushed 2026-11-11) — it is the most complete live pipeline on the plane: spaCy +
+   Flair + CamemBERT, post-processing, an API **and a model registry**. For English copy, swap the
+   model and keep the pipeline shape.
+2. **Yardstick.** Evaluate against [`NorskRegnesentral/text-anonymization-benchmark`](https://github.com/NorskRegnesentral/text-anonymization-benchmark)
+   (MIT, 1,089 B) — 1,268 ECHR cases annotated for identifiers, masking decisions **and
+   co-reference**. 🔴 **Co-reference is the part that matters here: a restriction is breached by the
+   chain, not the mention.**
+3. **Invert the output.** A court-side anonymiser returns *"redact these spans."* A press-side gate
+   needs *"these spans are restricted, these are clear, and here is the instrument."* **Same spans,
+   inverted verdict, plus a citation field.** That citation field is the whole product.
+4. **Wire into the CMS** as a pre-publication check with human final approval — the shape
+   `intel/trends.md` records vendors converging on across adjacent planes.
+
+🔴 **The quality metric is NOT accuracy. It is RECALL AT A FIXED PRECISION FLOOR, because the system
+is judged on what it failed to suppress** (`107-P12`). **A gate that is 99 % accurate and misses one
+complainant's name is a contempt, not a 99 %.** Specify it that way in the SOW or the acceptance test
+will be wrong.
+
+### Pattern P362 — The restriction-order register that does not exist (and the state machine it needs)
+
+**The gap, measured:** category (b) of the census is **zero repositories**, and it is zero because
+**the data source does not exist** — no jurisdiction publishes reporting-restriction orders as data.
+
+**What such a register must model**, taken from the UK's own *PPT v ITN & Guardian* order (Nov 2026):
+
+| field | why it is not optional |
+|---|---|
+| **binds** | "the public at large", **including online publication** — not just the parties |
+| **cipher map** | three witnesses given identities `CA`, `CB`, `CC` — the cipher is part of the order |
+| **file marking** | the court file is marked so **non-parties requesting copies** are bound |
+| **social-media clause** | identification elsewhere, including social media, **does not authorise** publication |
+| 🔴 **auto-lift condition** | the order continues **"until the first publication by either Defendant of the Allegations which identifies the Claimant"** |
+
+📌 **That last row is a machine-readable state transition on a legal object: the restriction's
+lifetime is defined by an event in the publication stream it governs. A register without it is a PDF
+list; a register with it is a monitoring product.** **Build it as an append-only event log per order,
+not a table of current states** — the auto-lift means the current state is derived, and the client
+will be asked to prove what the state was on a past date.
+
+### Pattern P363 — The jigsaw detector: the only category where the press is structurally ahead
+
+**Category (d) is also zero**, and it is the one category where a publisher holds the data nobody else
+does: **its own archive.** Jigsaw identification is the breach that happens when item 1 gives the
+street, item 2 gives the school and item 3 gives the initials — **each lawful, the set not.**
+
+**The build:** run the P361 detector across the **published archive**, not the draft; build an entity
+graph keyed on co-reference; flag any protected entity whose attribute set across items crosses an
+identifiability threshold. 🔴 **Brazil sets the threshold lower than any other jurisdiction in the
+census — ECA art. 143 names `iniciais` explicitly — so a Brazilian deployment must treat initials as
+an identifier, while a UK deployment treats initials (`CA`, `CB`, `CC`) as the COMPLIANCE device.**
+📌 **The same two-letter string is the remedy in one jurisdiction and the offence in another. The
+threshold is a per-jurisdiction configuration, not a model parameter — get that wrong and the product
+is illegal in Brazil while passing its own tests.**
+
+### Pattern P364 — The sovereign, air-gapped deployment, already built twice in Switzerland
+
+**For the client that will not send case material to a cloud model** — which is most courts and every
+broadcaster's legal desk.
+
+**Start from the hackathon cluster, both Apache-2.0 (11,340 B), both naming their jurisdiction in
+their own README:** [`calderbuild/velum`](https://github.com/calderbuild/velum) (2026-10-05) and
+[`kangraemin/redacta-apertus`](https://github.com/kangraemin/redacta-apertus) (2026-10-13). Both run
+**offline/air-gapped on Apertus**, Switzerland's publicly-funded open model.
+
+**Wire it as:** Apertus (or the local equivalent sovereign model) → P361 detector → human approval →
+CMS. For the LLM hop specifically, put
+[`comptoir-des-signaux/sas-confiance-ia`](https://github.com/comptoir-des-signaux/sas-confiance-ia)
+(**EUPL-1.2**, 13,792 B, pushed 2026-12-10) in front: it is purpose-built as a pseudonymisation
+airlock *before* an LLM call. 🔴 **EUPL-1.2 is copyleft with an interoperability clause and is the
+EU's own licence. It is neither MIT nor GPL and a client expecting one of those two will mis-price
+it — raise it in the first legal review, not the last.**
+⚠️ **None of these three has been executed by this KB (30th consecutive pass of that policy) and none
+has been assessed for quality. What is established is existence, licence bytes and declared
+jurisdiction.**
+
+### Pattern P365 — Test without touching real case data
+
+**The problem:** you cannot build a re-identification detector on a corpus of protected material, and
+you cannot ship one without testing against realistic identifiers.
+
+**The artefact:** [`davidmelash/uk_legal_faker`](https://github.com/davidmelash/uk_legal_faker) (MIT,
+1,072 B, 2026-10-20) generates synthetic Ukrainian court-decision identities — **names declined by
+grammatical case**, real street addresses, and РНОКПП / passport / IBAN patterns. The declension
+matters: a detector trained on nominative-only names fails on inflected languages, which is most of
+EMEA and none of the English-language benchmarks.
+
+🔴 **Handle with an explicit gate.** A faithful generator of jurisdiction-correct personal identifiers
+is a re-identification-adjacent capability. **Use it to produce test fixtures; do not ship it in the
+product; do not point it at a real register.** 📌 **And state that in the SOW — a client's security
+review will find it in the dependency tree and ask.**
+
+### Pattern P366 — The evidence pack, for the publisher that is already exposed
+
+**For a client that has already published across these jurisdictions**, the first deliverable is not a
+build. It is a **retrospective sweep of the published archive against the restrictions that were in
+force at the time of each publication** — which is the P363 detector pointed backwards.
+
+**Why it is cheap and why it is the one a lawyer's letter demands:** the archive is the client's own,
+the detector is open-source, and the output is a per-item record of *what was published, when, which
+instrument applied, and whether it was breached.* **Days of work, and it produces the only artefact
+that answers a regulator or a claimant's solicitor.**
+
+🔴 **The jurisdictional pricing, from this pass's regional legs:** in **Canada** breach of a s. 486.4
+or 486.5 order is a **summary offence under s. 486.6** — the exposure is criminal and individual. In
+**India** the exposure runs to **POCSO s. 23** and **BNS s. 72**, under a Supreme Court that issued a
+direction to the press as a class on **28 Sep 2026**. In **Brazil** ECA art. 143 § 2 contemplates
+**seizure of the publication or suspension of programming for up to two days** — a distribution
+outage, not a fine. In the **United States** there is, for practical purposes, **nothing to sweep**:
+*Nebraska Press* (1976) leaves prior restraint with a "heavy presumption" against validity. 📌 **So
+this recipe prices at four completely different numbers in four regions, and the US number is near
+zero. Do not sell it there, and do not quote a global figure.** ⚠️ **ECA § 2's surviving scope after
+ADIn 869-2, and the exact current penalties under s. 486.6, were not verified against primary sources
+this pass and must be before contract.**

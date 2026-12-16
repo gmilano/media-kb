@@ -10575,3 +10575,82 @@ covers opinion polls, incomplete results and electoral lists and converts to CSV
 compel the same seven or eight fields — pollster, client, dates, sample, method, margin of error, and
 in Brazil the warranting statistician — and there is no shared schema, so each of the four mirrors
 above re-invents the parse.** That is the gap a studio can close in weeks.
+
+## Pass 107 (2026-12-16) — the court-reporting-restriction plane: the full census
+
+**Plane and boundary** sealed in `compose/predictions_pass107.md` at 14:40Z before the first search.
+Inclusion: (a) pre-publication checks on whether a person or fact may lawfully be named, (b) clients
+or mirrors of a register of reporting-restriction / publication-ban **orders**, (c) court-ordered
+anonymisation of judgments as a condition of their publication, (d) jigsaw-identification detection.
+Excluded: general PII redaction, general court scrapers, case-law search engines, anti-SLAPP and
+shield-law tooling (pass 76), defamation, disinformation, election material (pass 106).
+
+### The census — 22 repositories, all URLs verified present after writing
+
+| # | Repo | Licence (bytes, read from file) | ★ / forks | Last push | Cat. | Jurisdiction (basis) |
+|---|---|---|---|---|---|---|
+| 1 | [ELS-RD/anonymisation](https://github.com/ELS-RD/anonymisation) | Apache-2.0 (11,348 B) | 89★ / 13 | 2020-12-09 **arch** | c | France (README: Lefebvre Sarrut, Jurica) |
+| 2 | [NorskRegnesentral/text-anonymization-benchmark](https://github.com/NorskRegnesentral/text-anonymization-benchmark) | MIT (1,089 B) | 84★ / 11 | 2026-01-19 | c | Norway / ECHR (owner + corpus) |
+| 3 | [Cour-de-cassation/moteurNER](https://github.com/Cour-de-cassation/moteurNER) | 🔴 **none** | 20★ / 1 | 2023-02-14 | c | France (the court itself) |
+| 4 | [etalab-ia/pseudonymisation_decisions_ce](https://github.com/etalab-ia/pseudonymisation_decisions_ce) | 🔴 **none** | 17★ / 4 | 2020-05-07 **arch** | c | France (Etalab, Conseil d'État) |
+| 5 | [etalab-ia/pseudo_conseil_etat](https://github.com/etalab-ia/pseudo_conseil_etat) | MIT (1,070 B) | 9★ / 1 | 2022-02-28 **arch** | c | France (Etalab, Conseil d'État) |
+| 6 | [comptoir-des-signaux/sas-confiance-ia](https://github.com/comptoir-des-signaux/sas-confiance-ia) | **EUPL-1.2 (13,792 B)** | 4★ / 0 | **2026-12-10** | c | France (collectivités territoriales) |
+| 7 | [HAQ-Centre-for-Child-Rights/judgement_analysis](https://github.com/HAQ-Centre-for-Child-Rights/judgement_analysis) | AGPL-3.0 (34,523 B) | 2★ / 0 | 2020-02-26 | c | India (POCSO judgments; owner is an Indian child-rights NGO) |
+| 8 | [fidpa/datenschutz-rechtsprechung-api](https://github.com/fidpa/datenschutz-rechtsprechung-api) | MIT (1,070 B) | 2★ / 0 | 2026-08-29 | c | DACH (description names DACH case law) |
+| 9 | [CivicDataLab/POCSO_case_law_analysis](https://github.com/CivicDataLab/POCSO_case_law_analysis) | MIT (1,069 B) | 1★ / 1 | 2020-08-04 | c | India (POCSO; CivicDataLab) |
+| 10 | [calderbuild/velum](https://github.com/calderbuild/velum) | Apache-2.0 (11,340 B) | 1★ / 0 | 2026-10-05 | c | Switzerland (README: Swiss decisions, Apertus) |
+| 11 | [Wolfgangrush/pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway) | MIT (1,107 B) | 1★ / 0 | **2026-12-03** | c | — (none declared) |
+| 12 | [curioswati/POCSO-law-implementation-tracker](https://github.com/curioswati/POCSO-law-implementation-tracker) | 🔴 **none** | 1★ / 0 | — | c | India (POCSO; HAQ / CDL credited in description) |
+| 13 | [tealamenta/pseudonymisation-ner](https://github.com/tealamenta/pseudonymisation-ner) | MIT (1,072 B) | 0★ / 0 | **2026-11-11** | c | France (French decisions, CamemBERT) |
+| 14 | [kangraemin/redacta-apertus](https://github.com/kangraemin/redacta-apertus) | Apache-2.0 (11,340 B) | 0★ / 0 | 2026-10-13 | c | Switzerland (README: Swiss decisions, Apertus) |
+| 15 | [Ovkubiky/ua-court-pseudonymizer](https://github.com/Ovkubiky/ua-court-pseudonymizer) | 🔴 **none** | 0★ / 0 | **2026-12-16** | c | Ukraine (Ukrainian rulings corpus) |
+| 16 | [DarioNav/anonimizador](https://github.com/DarioNav/anonimizador) | 🔴 **none** | 0★ / 0 | 2026-11-25 | c | Spanish-language (description only — ⚠️ language is **not** a jurisdiction) |
+| 17 | [davidmelash/uk_legal_faker](https://github.com/davidmelash/uk_legal_faker) | MIT (1,072 B) | 0★ / 0 | 2026-10-20 | c | Ukraine (`uk_` = Ukrainian; РНОКПП/passport/IBAN generators) |
+| 18 | [glitchr-omnisense/omnilex-judilibre](https://github.com/glitchr-omnisense/omnilex-judilibre) | MIT (1,068 B) | 0★ / 0 | **2026-11-30** | c | France (Judilibre API via PISTE) |
+| 19 | [C-Viel/Anonymisation](https://github.com/C-Viel/Anonymisation) | MIT (1,063 B) | 0★ / 0 | 2025-03-31 | c | France (PDF *caviardage* of decisions) |
+| 20 | [confidensia-lab/distillation-laplume](https://github.com/confidensia-lab/distillation-laplume) | 🔴 **none** | 0★ / 0 | 2026-06-07 | c | France (CamemBERT-NER distillation) |
+| 21 | [JoanixX/semantic-search-court-records](https://github.com/JoanixX/semantic-search-court-records) | 🔴 **none** | 0★ / 0 | 2026-08-21 | c | — (none declared) |
+| 22 | [rociocastropinto/legal-text-cleaner-peru](https://github.com/rociocastropinto/legal-text-cleaner-peru) | 🔴 **none** | 0★ / 0 | 2026-06-17 | c | **Peru** (repo name + Spanish-language Peruvian legal text) |
+
+**Twenty-two rows because twenty-two repositories were found. No header row is data; no example row
+exists; no row was padded to reach a minimum.**
+
+### 🔴 The census's defining property: ALL 22 fall in ONE category, and it is the COURT's category
+
+| category | count | share |
+|---|---|---|
+| **(c)** anonymise the court's own output before publishing it | **22** | **100 %** |
+| **(a)** may this newsroom name this person today? | **0** | 0 % |
+| **(b)** client/mirror of a reporting-restriction ORDER register | **0** | 0 % |
+| **(d)** jigsaw-identification detection across published items | **0** | 0 % |
+
+📌 **The duty binds the press. One hundred per cent of the open-source supply serves the court. The
+obligee has no tooling and the rule's author has all of it** — the full argument is in
+`agents/trending.md` under pass 107, Headline 3.
+
+### Licence distribution — `107-P13` held on both halves
+
+| state | count | share | detail |
+|---|---|---|---|
+| **Permissive** | **12** | **54.5 %** | MIT 9 (1,063–1,107 B), Apache-2.0 3 (11,340 / 11,348 B) |
+| **No licence file** | **8** | **36.4 %** | confirmed by bytes, 6 filenames × 2 branches each |
+| Copyleft | 2 | 9.1 % | AGPL-3.0 (34,523 B), **EUPL-1.2 (13,792 B)** |
+
+🔴 **Including the court's own repository among the eight unlicensed.** 📌 **The mechanism `107-P13`
+sealed was right in form and the ecosystem was the variable — this is academic and civic Python NLP,
+not R/CRAN, and it licenses permissively.** 🔴 **EUPL-1.2 is a state new to this KB. It is
+copyleft-with-an-interoperability-clause and is the European Union's own licence; a client that
+expects "permissive or GPL" will mis-price it.**
+
+### Gaps declared, not left silent
+
+- **No UK artefact at all**, on the jurisdiction with the densest codified restriction layer and a
+  live November 2026 High Court order. Searched: `"Contempt of Court Act"` **0**, `"reporting
+  restrictions"` **1**, `"anonymity order"` **0**, `jigsaw identification` **3** (none on-plane).
+- **No US artefact**, consistent with there being no enforceable prior restraint to implement.
+- **No Canadian artefact**, on a jurisdiction that binds hard by statute. `YCJA` returns 23 results
+  and **0 of the top 10 are on-plane**.
+- **No artefact from any press body.** Checked: no open repository from a press council, an editors'
+  society or a media-law NGO performs the (a) check.
+- ⚠️ **Rows 11, 16, 20, 21 declare no jurisdiction and are NOT assigned a region.** `gh api
+  users/{login}` is denied in this session (ninth pass), so no repository is placed by owner profile.

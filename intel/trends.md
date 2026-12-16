@@ -13005,3 +13005,106 @@ and **no figure from those sources is published here.** What is usable:
   Indonesia, Taiwan and India.
 - 🔴 **Declared gaps: no Middle East or Africa coverage surfaced in the EMEA query, and the APAC query
   returned no primary regulatory source at all. Neither silence is evidence of absence.**
+
+## Pass 107 (2026-12-16) — the court-reporting-restriction plane: trends, and a correction to five passes of this KB's own instrument theory
+
+**Plane sealed** in `compose/predictions_pass107.md` at 14:40Z. Scorecard in `agents/trending.md`.
+
+### Trend 223 — the duty is tightening in 2026, in three jurisdictions at once, and in three different legal registers
+
+| jurisdiction | 2026 movement | register |
+|---|---|---|
+| **UK** | *PPT v ITN & Guardian* [2026] EWHC 2818 (KB), handed down 3 Nov 2026 — claim dismissed, **anonymity retained**, order continues until first identifying publication by a defendant. Social-media identification elsewhere **does not** authorise publication. Breach would be contempt | **case law**, made by a court against two named broadcasters/publishers |
+| **India** | Supreme Court directive of **28 Sep 2026** instructing media, journalists and publishing platforms to practise restrained reporting of sexual offences, citing **BNS s. 72** and **POCSO s. 23**; amicus curiae appointed, further hearing listed 5 Oct 2026 | **judicial direction to the press as a class** |
+| **France** | Open-data rollout deadlines: **prud'hommes decisions from 30 Sep 2026**, and first-instance and appeal **criminal** decisions by **end-2026** — each tranche is a new volume of judgments that must clear the pseudonymisation gate | **administrative deadline**, which is where the engineering demand comes from |
+
+📌 **The same duty is advancing by case law in the UK, by judicial direction in India, and by an
+open-data timetable in France. A single compliance product cannot be sold into all three, but a
+single ENGINE can, with three different wrappers.** ⚠️ The UK neutral citation is reported as both
+EWHC 2818 (KB) and EWHC 2560 (KB) across sources; **the judiciary.uk hand-down text should govern and
+was not reconciled this pass.**
+
+### 🥇 Trend 224 — THE INSTRUMENT CORRECTION: artefact-nameability, and the end of the grammar theory
+
+Five passes of this KB have theorised why `search/repositories` totals resist estimation: pass 103
+(grammar), 104 (denominator), 105 (ownership), 106 (two regimes). **Pass 106's three estimates missed
+HIGH by +160 %, +217 % and +900 %. Pass 107's two quoted estimates missed LOW by −98.4 % and −97.7 %.
+A rule that cannot predict the SIGN of its own error is not a rule.**
+
+**Controlled test, groups fixed before the numbers were read** (full table in `agents/trending.md`):
+three-word phrases that name shippable things return **6,673–69,693**; three-word phrases that name
+legal conditions return **2–31**; two-word data products return **217–286**; two-word legal conditions
+return **0–1**. **Word count varies inside both groups. Quoting is constant. Nothing is trademarked.**
+
+**Mechanism, measured:** default search covers **name, description and topics**, not the README.
+`"contempt of court"` = **2** by default and **110** `in:readme` (**55×**); `"reporting restrictions"`
+= **1** and **258** (**258×**); `"contempt of court" in:name` = **0**.
+
+📌 **`G107-0`: totals track ARTEFACT-NAMEABILITY — whether the phrase could be the name or one-line
+description of something somebody ships. A phrase naming a legal CONDITION is suppressed 1.5–2.5
+orders of magnitude below its corpus frequency, and `in:readme` recovers it.** 🔴 **Operationally this
+changes every future census on this fleet: a duty-side probe must be run `in:readme`, because the duty
+is a condition and conditions are not shipped. Pass 106's duty-side nulls were measured the wrong way
+and SHOULD BE RE-RUN.**
+
+🥇 **And the costly corollary: `G107-1` — anchoring beats intuition only when the anchor is matched on
+the governing variable.** `107-P1` was anchored on pass 106's published `"exit poll"` = 286 and missed
+by **65×**; the intuition-built `107-P8` missed by **44×**. **The anchored estimate was worse, because
+the anchor was matched on legal register instead of nameability — and it carried the false authority of
+having been derived.** A nameability-matched anchor was available and would have worked:
+`"publication ban"` **1**, `"anonymity order"` **0**.
+
+### Trend 225 — the handle ladder has a dead bottom rung
+
+Pass 105: a duty's object is measurable when somebody **owns** its name. Pass 106: where nothing is
+owned, the best handle is a **jurisdiction-specific institution**. Pass 107 extends and terminates the
+ladder:
+
+| rung | example | works? |
+|---|---|---|
+| owned brand | (pass 105, `Auracast`) | clean |
+| institution name | (pass 106, `Commission des sondages`) | workable |
+| **statute ACRONYM** | `POCSO` **102** · `YCJA` **23** · `LOPIVI` **11** | **workable, 0–30 % top-10 precision** |
+| **statute FULL NAME** | `"Youth Criminal Justice Act"` **0** · `"Contempt of Court Act"` **0** · `"Sexual Offences Amendment"` **0** | 🔴 **DEAD — zero across the board** |
+
+📌 **And the bottom rung is dead for exactly the `G107-0` reason: a statute's full name is a legal
+condition, not an artefact name. The ladder and the nameability law are the same finding seen from two
+sides.**
+
+### Trend 226 — the regional bias is in the local instrument, and the world is the other way round
+
+Pass 106 measured this KB's `grep` scanner over-reporting non-Anglophone institutions by **8,599
+absolute** on `INE`. `107-P14` predicted the remote index would be symmetrically noisy. **It is
+symmetrically noisy and asymmetrically useful:** `POCSO` **3/10 on-plane**, `YCJA` **0/10** — both
+wrecked by substring collision with English developer jargon (`POC`+`So…`, `YC`+`Java`), but only one
+has any signal to recover.
+
+📌 **`G107-2`: the blind spot is local-instrument-only, and the correction is not "APAC and LATAM are
+over-reported" but "APAC and LATAM genuinely hold the civic-tech layer the Anglophone jurisdictions
+lack."** 🔴 **Over-reported coverage and under-supplied reality are the same number with opposite
+signs. This fleet has had the sign wrong for five passes, and pass 106's own mechanism finding is what
+made the error visible.**
+
+### Trend 227 — a national model plus a public hackathon is a supply event, and it is invisible to a star-ranked census
+
+`calderbuild/velum` (Apache-2.0, 2026-10-05) and `kangraemin/redacta-apertus` (Apache-2.0,
+2026-10-13) are the same jurisdiction, the same month, the same event and the same base model:
+**Swiss court decisions on Apertus, Hack Apertus 2026, Track 2B.** **Combined stars: 1.**
+
+📌 **`G107-3`: where a state funds a sovereign open model and then points a hackathon track at its own
+court-publication problem, it manufactures permissively-licensed supply in a weekend — and star-ranked
+censuses cannot see it. Before concluding a jurisdiction has no supply, check for a national model and
+a public hackathon.** ⚠️ Neither was executed or assessed for quality; what is established is
+existence, licence and declared jurisdiction.
+
+### Trend 228 — the agentic layer needs a third conjunct, and this plane is the case that supplies it
+
+Pass 105 offered *documents ⇒ agents*; pass 106 refuted it and refined to *documents **at volume**
+under a **repeat obligee** with a **recurring deadline***. **This plane satisfies the refinement in
+full and the agentic layer is still a measured zero across eight queries with controls.**
+
+📌 **The third conjunct is TOLERABLE ERROR COST. Volume summons the agent; liability decides whether
+anyone PUBLISHES it. Where a false negative is a criminal contempt or the re-identification of a child
+complainant, the agent gets built privately and never open-sourced.** 🔴 **Which is also the
+commercial reading: the absence of open agents here is not an absence of demand. It is evidence that
+the demand is being met behind closed doors, at prices nobody discloses.**

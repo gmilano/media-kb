@@ -10375,3 +10375,82 @@ detector with one.**
 3. 🔴 **Two specifications a client is obliged to implement — IAB GPP and, as far as this session
    could verify, GPC — ship with no licence file at all.** Implementing an unlicensed specification
    is routine and nobody flags it; **say it out loud at the outset rather than mid-engagement.**
+
+---
+
+## Pass 105 (2026-12-16) — assistive-listening foundations: the stack is four layers deep and the client owns none of them
+
+**What a studio actually builds on for Auracast / LE Audio assistive listening.** Every row verified
+present via `search/repositories` with `repo:owner/name` and every licence read as bytes from
+`raw.githubusercontent.com`.
+
+### Layer 1 — the codec (mandatory, not optional)
+
+LC3 is **required** by the LE Audio specification. There is no Auracast without it.
+
+| repo | ★ | licence (bytes) | pushed | note |
+|---|---|---|---|---|
+| [google/liblc3](https://github.com/google/liblc3) | **266** | **Apache-2.0** (11,358 B) | 2026-10-23 | **The one to build on.** Maintained, permissive, used by Android and by Zephyr |
+| [ninjasource/lc3-codec](https://github.com/ninjasource/lc3-codec) | 32 | **Apache-2.0** (11,340 B) | 2023-07-27 | Rust, `no_std` — the right shape for a receiver MCU. ⚠️ **3 years stale** |
+| [ianmarmour/LC3](https://github.com/ianmarmour/LC3) | 0 | MIT (1,067 B) | 2026-10-31 | Rust, claims **full conformance**. New and unproven, but the claim is testable |
+| [zephyrproject-rtos/liblc3codec](https://github.com/zephyrproject-rtos/liblc3codec) | 70 | 🔴 **NO LICENCE FILE** | 2023-08-07 | **Do not start here.** Superseded by `google/liblc3`; stars mislead |
+
+### Layer 2 — the host stack (where BAP, CAP and the broadcast roles live)
+
+| repo | ★ | licence | pushed | note |
+|---|---|---|---|---|
+| [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | **17,367** | **Apache-2.0** | 2026-12-16 | **The only complete open LE Audio host stack**: broadcast source, broadcast sink, scan delegator, broadcast assistant |
+| [bluez/bluez](https://github.com/bluez/bluez) | 1,200 | GPL-2.0 | 2026-12-16 | The Linux side. ⚠️ **GPL-2.0 — fine for a venue appliance, a decision for an embedded product** |
+
+🔴 **This is the licence seam that matters on this plane and it is the only one.** The embedded path
+(Zephyr) is **Apache-2.0** and the Linux path (BlueZ) is **GPL-2.0**. **Choose the target before
+choosing the architecture, not after** — the two are not interchangeable late in a build.
+
+### Layer 3 — silicon reference designs (the vendors are the real maintainers)
+
+| repo | ★ | licence (bytes) | pushed | silicon |
+|---|---|---|---|---|
+| [ernimen7/esp32-p4-c6-le-audio](https://github.com/ernimen7/esp32-p4-c6-le-audio) | 37 | MIT (1,088 B) | 2026-11-16 | Espressif ESP32-P4 + C6, CIS and BIS |
+| [cotigac/infineon-le-audio](https://github.com/cotigac/infineon-le-audio) | 1 | **Apache-2.0** (10,729 B) | 2026-03-26 | **Infineon** PSoC Edge E82 + CYW55512, full-duplex + Auracast |
+| [stm32-hotspot/STM32WBA-BLE-Audio-Broadcast-Assistant](https://github.com/stm32-hotspot/STM32WBA-BLE-Audio-Broadcast-Assistant) | 2 | ⚠️ **ST per-component manifest** (4,988 B) | 2025-06-23 | **STMicroelectronics** STM32WBA |
+| [jankawulok/esp32c3-iso](https://github.com/jankawulok/esp32c3-iso) | 0 | **Apache-2.0** (11,358 B) | 2026-12-11 | Espressif ESP32-C3, reusable **ISO/BIS receiver** component |
+
+⚠️ **The ST row is not a plain SPDX licence.** `LICENSE.md` is a **component table** — copyright and
+licence **per component**, not one grant over the repository. 📌 **This is the fourth distinct licence
+state this fleet has catalogued** (after: file present · file absent · prose-only with non-OSI
+riders · AGPL with §7 additional terms): **a per-component manifest, where the answer to "what licence
+is this" is "which file are you asking about".** It cannot be reduced to a single SPDX identifier and
+**a procurement form that demands one will get a wrong answer.**
+
+### Layer 4 — commissioning and receiving (the thin, fragile top)
+
+| repo | ★ | licence (bytes) | pushed | note |
+|---|---|---|---|---|
+| [MadManJohnSmith/auracast-assistant](https://github.com/MadManJohnSmith/auracast-assistant) | 0 | **Apache-2.0** (11,358 B) | 2026-11-07 | Linux assistant: discover and join a broadcast |
+| [AstraeusLabs/web-broadcast-assistant](https://github.com/AstraeusLabs/web-broadcast-assistant) | 10 | 🔴 NO LICENCE FILE | 2025-10-22 | WebUSB assistant — commission from a browser, no install |
+| [axute/auracast-bau-qr-code](https://github.com/axute/auracast-bau-qr-code) | 2 | MIT | 2026-01-16 | **Broadcast Audio URI QR generator**, all BAU v1.0 fields |
+| [napthemax/auracast-sender](https://github.com/napthemax/auracast-sender) | 5 | MIT (1,071 B) | 2026-09-14 | Mac → hearing aids via USB LE Audio dongle |
+| [Flairmesh/FlooCatchLinux](https://github.com/Flairmesh/FlooCatchLinux) | 2 | MIT (1,079 B) | 2026-03-28 | Receiver app for a real shipping dongle |
+| [stythelad/asha-windows](https://github.com/stythelad/asha-windows) | 2 | MIT (1,071 B) | 2026-11-01 | **ASHA** — the *other* protocol, see below |
+
+### 🔴 The second protocol nobody budgets for: ASHA
+
+**Auracast is not the only way audio reaches a hearing aid.** Android's **ASHA** (Audio Streaming for
+Hearing Aids) is the installed base, and it is a **different protocol with different repositories**:
+[thivyan-studios/hark-app](https://github.com/thivyan-studios/hark-app) (**42★**, BSD-3-Clause,
+1,529 B, pushed **2026-12-15** — the most recently maintained repository on the whole plane) and
+[stythelad/asha-windows](https://github.com/stythelad/asha-windows) (MIT). 📌 **A venue brief that
+says "support hearing aids" and a technical brief that says "Auracast" are not the same brief.
+Scope which protocols are in, in writing, at the proposal stage** — ASHA, Auracast, telecoil and
+MFi are four stacks, and a client who assumes one word covers them will discover the other three
+during acceptance testing.
+
+### 🔴 The gap, stated as a gap: there is no venue-side anything
+
+Across the whole census, **zero** repositories exist for the thing a venue actually owes:
+**no ADA Table 219.3 receiver-count calculator**, **no ALS commissioning or field-verification
+tool**, **no venue ALS inventory with a live maintainer.** The only artefact ever written for the last
+of these, [sidloki/alis](https://github.com/sidloki/alis) (MPL-2.0 — *"a mobile application to find
+locations with assistive listening systems"*), **has not been touched since 2018-04-21.**
+📌 **That is the greenfield: the receiver-count calculator is a weekend of work against a published
+table, and it is the single most requestable artefact on this plane.**

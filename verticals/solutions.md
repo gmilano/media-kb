@@ -5413,3 +5413,59 @@ compliance problem into an infrastructure problem, **and the infrastructure prob
 can quote with confidence while the compliance problem is one no vendor can honestly fix.**
 🔴 **It is not free: the publisher loses the vendor's benchmarking cohort and its ad-tech
 integrations, and someone must now run the thing. Say both halves.**
+
+---
+
+## Pass 105 (2026-12-16) — assistive listening: the platforms are SILICON and an RTOS, not applications
+
+**The customisable systems on this plane are not products a venue logs into.** There is no Odoo here,
+no OpenMRS, no Moodle. The platform layer is **an Apache-2.0 real-time operating system and four
+chip-vendor reference designs**, and that is the whole of it.
+
+| platform | what it is | licence | why it is the platform |
+|---|---|---|---|
+| **[Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr)** (17,367★) | Linux Foundation RTOS | **Apache-2.0** | **The only complete open LE Audio host stack on Earth**: BAP, CAP, broadcast source and sink, scan delegator, broadcast assistant. Pushed **2026-12-16** |
+| **[BlueZ](https://github.com/bluez/bluez)** (1,200★) | the Linux Bluetooth stack | **GPL-2.0** | The gateway/appliance path. ⚠️ Copyleft — architectural decision, not a detail |
+| **[google/liblc3](https://github.com/google/liblc3)** (266★) | the LE Audio codec | **Apache-2.0** | Mandatory. Android ships it; Zephyr uses it |
+| **Espressif ESP32-P4 / C6 / C3** | silicon + reference code | MIT / Apache-2.0 | Cheapest credible path to a working broadcast source or receiver |
+| **Infineon PSoC Edge + CYW55512** | silicon + reference code | **Apache-2.0** | Full-duplex LE Audio with Auracast in one reference |
+| **STMicroelectronics STM32WBA** | silicon + reference code | ⚠️ per-component manifest | Broadcast-assistant reference; licence is **per file**, not per repo |
+
+### 🔴 The honest shape of an engagement here — and it is not a software engagement
+
+**Everything above sits BELOW the client's problem.** A cinema chain, a theatre, an airport or a
+broadcaster does not need an LC3 encoder; it needs *this* auditorium to be compliant and verifiable.
+⇒ **The deliverable is INTEGRATION and COMMISSIONING, with a thin greenfield layer on top:**
+
+1. **Receiver-count compliance calculator** — ADA **Table 219.3** scales receivers to seating
+   capacity (201–500 seats: 2 + 1 per 25 over 50; 501–1,000: 20 + 1 per 33 over 500), with **≥ 25 %
+   and no fewer than two** hearing-aid compatible, and a **documented exception where an induction
+   loop serves all seats**. Multi-auditorium sites under common management may compute from building
+   totals **provided every receiver works with every system**. **Nothing open implements this.**
+2. **Broadcast commissioning kit** — `AstraeusLabs/web-broadcast-assistant` (WebUSB, no install) plus
+   `axute/auracast-bau-qr-code` for the posted join code. Both real, both thin, **one unlicensed**.
+3. **Dual-path evidence pack** — see `compose/patterns.md` Pattern P105-2. The jurisdictions disagree
+   about **which sense** hearing access is routed through, so a single global design fails.
+
+### ⚠️ The thing to tell the client before they buy anything
+
+🔴 **The venue installation standard does not exist yet.** Center for Hearing Access puts
+**IEC 60118-17** — latency, sound quality, connectivity — at **December 2027**; a separate vendor
+guide names **IEC 63087** on a different schedule. **The two sources name different documents, so
+the schedule is published here as contested and must be checked against IEC directly.** Until one
+publishes, **nobody can state whether a given installation will conform.**
+
+🔴 **And no technology is "ADA certified", Auracast included.** HLAA is explicit that the ADA does not
+rate assistive listening technologies — **the deployment is what gets judged.** The 2010 Standards
+name induction loops, infrared and FM *as examples*, which is the origin of most of the confusion a
+client will arrive with. 📌 **So the compliance artefact is not a product datasheet; it is a
+commissioning record for that room. That is a services deliverable, and it is defensible.**
+
+⚠️ **Do not propose ripping out loops.** 2026 deployments at Lincoln Center's David Geffen Hall, the
+Asolo Theater and two Albuquerque venues **added Auracast alongside existing loops**. Hearing-loss
+organisations expect coexistence for **at least ten years**, and **as of October 2026 iPhones cannot
+join an Auracast broadcast unaided.** Equal Access Audio's default — **a loop for telecoil users plus
+Auracast for phones, earbuds and newer hearing aids** — is the defensible recommendation, and the
+replacement framing in vendor blogs is not supported. ⚠️ **Cost claims ($5,000–$75,000+ for a loop,
+"under an hour" Auracast installs) come from vendor-leaning sources with no cited basis and are
+reproduced here as UNVERIFIED.**

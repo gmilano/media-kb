@@ -12748,3 +12748,129 @@ plainly reach this conduct; **no enforcement action located**) · **Mexico and C
 **nothing returned**, nothing asserted) · **no PIPC action against a streaming provider
 specifically** · **no Korean guidance on how the 2026 amendments treat cookies** · **China, India and
 Australia not reached this pass.**
+
+---
+
+## Pass 105 (2026-12-16) — assistive listening: a transport change mid-flight, against a standard that is not written
+
+### Trend 1 — Auracast arrived in real venues in 2026, and every documented install ADDED it rather than replaced
+
+2026 is the first year with named, non-pilot deployments: **Lincoln Center's David Geffen Hall**, the
+**Asolo Theater** (Sarasota), **two Albuquerque venues**, the **Marriott Theatre** (Lincolnshire,
+Illinois), and a **Frankfurt Airport** trial streaming gate announcements to passengers' own devices.
+🔴 **In every case the existing hearing loop stayed in place.** Hearing-loss organisations expect
+loops and Auracast to **coexist for at least ten years** (Center for Hearing Access, as of
+October 2026). ⚠️ **Vendor blogs describing Auracast as replacing loops are not supported by the
+deployment record**; the strongest defensible claim is that it replaces **ageing FM and infrared**
+systems, which is a different and much smaller claim.
+
+### 🔴 Trend 2 — THE COMMERCIAL HEADLINE: the venue standard is due **December 2027** and the installs are happening NOW
+
+**IEC 60118-17** — latency, sound quality, connectivity for venue installations — is scheduled for
+**December 2027** per Center for Hearing Access. A separate 2026 vendor guide instead names
+**IEC 63087**, covering the 2.4 GHz band for direct streaming, on another schedule. ⚠️ **Two sources,
+two different documents: published here as CONTESTED and to be checked against IEC in primary
+source before it goes in a contract.** What is not contested: **until one of them publishes, no party
+can state whether an installation conforms.**
+
+📌 **Everyone installing Auracast for accessibility compliance in 2026–2027 is installing against an
+unpublished standard.** That is the single most actionable fact on this plane. It is not a reason to
+wait — the duty to provide assistive listening is **already** in force in North America and
+unaffected by Auracast's existence — but it means **the evidence a venue keeps is the commissioning
+record for that room, not a conformance certificate, because no certificate can exist yet.**
+
+### Trend 3 — "ADA certified" does not exist, and the 2010 Standards' examples are the reason clients think it does
+
+HLAA is explicit: **the ADA does not rate assistive listening technologies; the deployment is
+judged.** The 2010 Standards name induction loops, infrared and FM **as examples**, and vendors have
+read that list as an approved-technology list for fifteen years. 📌 **Correct the client's premise in
+the first meeting: there is no certification to buy, which is precisely why the measurable,
+documented commissioning record is worth paying for.**
+
+### 🔴 Trend 4 — FOUR protocols, one word. ASHA is the installed base and it is not Auracast
+
+| protocol | reach | open code |
+|---|---|---|
+| **Telecoil / induction loop** | the installed base in venues; works with any telecoil hearing aid | ~none (analogue, no software layer) |
+| **ASHA** (Android) | the installed base in **phones** | **yes** — `hark-app` 42★ BSD-3, `asha-windows` MIT |
+| **Auracast / LE Audio broadcast** | new; all five largest hearing-aid makers now ship a supporting aid | **yes** — the whole census in `agents/top.md` |
+| **MFi hearing aids** (Apple) | large; ⚠️ **iPhones could not join an Auracast broadcast unaided as of October 2026** | none found |
+
+📌 **"Support hearing aids" is four engineering briefs, not one.** The single most expensive
+misunderstanding available on this plane is a statement of work that names one and is acceptance-
+tested against another.
+
+### 🥇 Trend 5 — instrument: a FIFTH contamination mechanism, and it refutes this pass's own sealed reasoning
+
+Pass 104 catalogued three (local **infix-of-common-word**; GitHub **adoptable-as-a-name**; **domain
+homonym**). This plane adds a fifth and supplies a fresh instance of the third.
+
+| mechanism | instance on this plane | measured |
+|---|---|---|
+| **infix of common word** (local grep) | **`ALS` ⊂ `also`, `false`** | **1,771 raw → 1 anchored = 99.94 %** — this KB's largest absolute contamination ever |
+| **domain homonym** (GitHub) | `"induction loop"` → **traffic engineering** | **11 of 13** top results are vehicle detectors; the star-head is a **lawn mower** |
+| 🥇 **RE-COINED TRADEMARK** (new) | `Auracast` → **weather apps** | **≈ 36 % of top-30 star mass off-plane**; the **#2 slot** (19★) is an **LED badge** app |
+| **short-token phrase decay** (new, below) | `"LE Audio"` → `LEAF`, `LED`, `Learning`, `Lesser` | phrase constraint collapses — see Trend 6 |
+
+🔴 **`105-P7` was sealed with the claim that *"a trademark is a stronger measurability guarantee than
+a product name, because exactly one organisation controls its spelling."* The numbers in the
+prediction held and THE REASON IS REFUTED.** `Auracast` decomposes into **`aura` + `cast`**, both
+ordinary English morphemes, and developers who have never heard of the Bluetooth SIG independently
+coin it for **weather-forecast apps** (5 of the top 30), **LED badge controllers** (2, including the
+#2 slot at 19★), an **XREAL AURA screen mirror** and an **Android Auto browser**. ⇒ 📌 **`R105-1`: a
+trademark buys a clean query only when it is NOT DECOMPOSABLE INTO COMMON MORPHEMES. A coinable
+trademark gets re-coined, and the re-coiners never encounter the original to avoid it.** 🔴 **This is
+recorded as a refutation and not a hit: the count clause survived, the mechanism I offered as the
+contribution did not, and the mechanism was the part worth having.**
+
+### 🥇 Trend 6 — instrument: GitHub's PHRASE search decays with token length, measured with a reversal control
+
+`R103-3` (pass 103) rests on quoted phrases being exact. Pass 104 refuted its *estimates*. This pass
+refutes the *mechanism*, with a controlled **word-order reversal** — if quoting is honoured, reversing
+the phrase must change the result:
+
+| phrase | forward | reversed | ratio | shortest token |
+|---|---|---|---|---|
+| `"hearing loop"` | **11** | **1** | **11.0 : 1** | 4 chars |
+| `"induction loop"` | **14** | **4** | **3.5 : 1** | 4 chars |
+| `"LE Audio"` | **883** | **546** | 🔴 **1.6 : 1** | **2 chars** |
+
+Controls: `"zyrblat audio"` = **0**; `"machine learning"` = **1,355,404**.
+
+📌 **`G105-2`: phrase search is honoured for ordinary tokens and decays toward a bare conjunction as
+the shortest token in the phrase shortens; at two characters it is nearly gone.** The top `"LE Audio"`
+results — `leaf-audio` (528★), `LED-Audio-Spectrum`, `LearningfromAudio`, `LesserAudioSwitch`,
+`Saffire LE audio interface` — **contain the phrase nowhere.** 🔴 **And note the direction against
+`G104-0`: for LOCAL grep, pass 104 proved token length is NOT the governing variable (infix-hood is);
+for GITHUB PHRASE search, length IS the variable. Two instruments, two opposite predicates, one word
+"contamination" covering both — which is the conflation pass 104 named and this pass makes
+unavoidable.**
+
+### 🔴 Trend 7 — six consecutive point estimates, six misses, and the bias has a DIRECTION
+
+| pass | probe | predicted | actual | signed error |
+|---|---|---|---|---|
+| 104 | `"Video Privacy Protection Act"` | 9 | 0 | **−100 %** |
+| 104 | `"tracking pixel"` | 260 | 481 | **+85 %** |
+| 104 | `"consent mode"` | 150 | 621 | **+314 %** |
+| **105** | `"assistive listening"` | **14** | **21** | **+50 %** |
+| **105** | `Auracast` | **60** | **129** | **+115 %** |
+| **105** | `"hearing loop"` | **8** | **11** | **+37.5 %** |
+
+**0 of 6 landed. 5 of 6 missed HIGH.** 📌 **The error is not variance, it is BIAS: this fleet
+systematically underestimates how many repositories exist with a given string in them, because it
+estimates from the size of the real plane and GitHub returns the size of the string's population.
+⇒ Recommendation for pass 106 and beyond: stop point-estimating raw totals. Predict ORDER OF
+MAGNITUDE, or predict the ON-PLANE count after classification — which is the quantity the KB actually
+uses and the only one a plane's size can govern.**
+
+### 🔬 Gaps declared, because silence looks like coverage
+
+🔴 **Canada: ABSENT.** Not reached this pass; the AODA and the Accessible Canada Act plausibly reach
+this duty and were not verified. 🔴 **Japan and Korea: the LEGAL layer was not reached.** English-
+language search returned deployment evidence (**Yokohama City Hall** loops in atrium, common
+conference room and council chamber with loaner receivers; **Tokyo Metropolitan Theatre** loops for
+selected programmes) but **nothing on the statutory position** — the search result said so in terms,
+and a Japanese- or Korean-language search would be needed. **This is published as a gap, not
+smoothed over.** 🔴 **China, India, Australia and the Gulf: not reached.** 🔴 **EMEA
+publicly-funded code: searched for and NOT FOUND** — see the failed leg in `intel/market.md`.

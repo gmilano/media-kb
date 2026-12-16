@@ -10,6 +10,60 @@ updated: 2026-12-16
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-16 — pass 105: **the highest-starred repository on the plane is the WRONG one to build on, and the star count is what makes it wrong**
+
+### The measurement
+
+Sorting this plane by stars puts a **stale, unlicensed** codec above the **maintained, Apache-2.0,
+conformance-tested** one, and puts an **uninspectable** repository above both.
+
+| rank by ★ | repo | ★ | licence (read as BYTES) | pushed | verdict |
+|---|---|---|---|---|---|
+| 1 | [auracast-research/auracast-hackers-toolkit](https://github.com/auracast-research/auracast-hackers-toolkit) | 42 | 🔴 none | 2026-10-06 | 🔴 **HELD OUT** — no description, **no README (404)**, no licence |
+| 2 | [zephyrproject-rtos/liblc3codec](https://github.com/zephyrproject-rtos/liblc3codec) | 70 | 🔴 **none** | **2023-08-07** | 🔴 **DO NOT BUILD ON** — superseded 3 years ago |
+| 3 | [google/liblc3](https://github.com/google/liblc3) | **266** | **Apache-2.0** (11,358 B) | **2026-10-23** | ✅ **THE ONE TO BUILD ON** |
+
+*(Rank column is by position within the `auracast`/LC3 query families; `google/liblc3` leads on raw
+stars and the two above it lead their own queries, which is exactly the trap.)*
+
+🔴 **The trap is the OWNER STRING.** `zephyrproject-rtos/liblc3codec` looks canonical — it is a Linux
+Foundation organisation — and a reader sorting by institutional credibility lands on a repository that
+**has no licence file under either `main` or `master` across six filenames** and **has not been
+touched since August 2023**. Zephyr itself is Apache-2.0; **inheritance is not a grant, and counsel
+will ask for the file.**
+
+📌 **This is the inverse of the defect this KB has spent 105 passes measuring.** Passes 27–104
+measured GitHub's *index* returning junk for good queries. **Here the index is correct and the
+RANKING is the defect**: all three repositories are real, on-plane and correctly returned. **The
+damage is done entirely by the reader's sort order.** ⇒ **`G105-3`: on a SUPPLIER-DOMINANT plane,
+never present the census sorted by stars. Sort by `pushed_at` and carry the licence bytes in the same
+row** — because the thing that makes a component safe to embed (maintenance + an actual licence file)
+is uncorrelated with the thing that makes it visible.
+
+### The platform tier, as it should be presented
+
+| repo | ★ | licence | pushed | layer |
+|---|---|---|---|---|
+| [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | 17,367 | Apache-2.0 | **2026-12-16** | host stack — the only complete open LE Audio implementation |
+| [bluez/bluez](https://github.com/bluez/bluez) | 1,200 | **GPL-2.0** | **2026-12-16** | host stack, Linux — ⚠️ copyleft |
+| [google/liblc3](https://github.com/google/liblc3) | 266 | Apache-2.0 | 2026-10-23 | codec, mandatory |
+| [thivyan-studios/hark-app](https://github.com/thivyan-studios/hark-app) | 42 | BSD-3-Clause | **2026-12-15** | **ASHA** — the *other* protocol, and the freshest repo on the plane |
+| [ernimen7/esp32-p4-c6-le-audio](https://github.com/ernimen7/esp32-p4-c6-le-audio) | 37 | MIT | 2026-11-16 | silicon reference |
+| [ninjasource/lc3-codec](https://github.com/ninjasource/lc3-codec) | 32 | Apache-2.0 | 2023-07-27 | codec, Rust `no_std` — ⚠️ stale |
+| [jankawulok/esp32c3-iso](https://github.com/jankawulok/esp32c3-iso) | 0 | Apache-2.0 | **2026-12-11** | ISO/BIS receiver component — **invisible by stars, current by date** |
+
+### 🔴 The trending search returned nothing about this plane, and that is the fourth consecutive pass it has
+
+The mandated "GitHub trending" search surfaces trend-tracker pages and listicles, never this plane.
+**Pass 104 graded those aggregators against the index and found 1 of 5 of their repositories did not
+exist.** This pass did not re-run that experiment — **it was already done and re-running it would
+re-publish a number this KB has printed.** What is new: **the `sort=updated` census found the entire
+silicon-vendor tier that `sort=stars` cannot see** (`infineon-le-audio` 1★, `esp32c3-iso` 0★,
+`auracast-assistant` 0★, `HearBridge-android` 0★, `BridgeCast` 0★). 📌 **On this plane recency is not
+a supplementary instrument, it is the PRIMARY one — vendor reference code is published to be copied,
+not starred.** Fourth run of healthcare `c45`'s errand; **fourth verdict, third consecutive POSITIVE,
+and the first time the KB can say in advance when it will pay: it pays on SUPPLIER-DOMINANT planes.**
+
 
 ## 2026-12-16 — pass 104: **the trend aggregators were graded against the index, and 1 of 5 of their repositories DOES NOT EXIST while another's stars were wrong by 41%**
 

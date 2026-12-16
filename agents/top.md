@@ -9445,3 +9445,147 @@ reliability measurement.
 `open-director in:name` sorted by stars returns `APIs-guru/openapi-directory`, an Azure
 Active-Directory sample and `OpenDirectoryDownloader`. **A 404 is not a finding and it is not
 written up as one.**
+
+---
+
+## Pass 105 (2026-12-16) — the assistive-listening plane: the duty is POSITIVE, so the supply sits UPSTREAM of the obligee
+
+**Plane.** The duty on a venue, exhibitor or broadcaster to deliver intelligible audio **directly into
+a hard-of-hearing person's own hearing device** — statutory provisioning of assistive listening
+systems (ALS), the transport that carries it (telecoil / induction loop, FM, infrared, and the
+2025–2026 arrival **Auracast broadcast audio over Bluetooth LE Audio**), and receivers for it.
+Sealed in `compose/predictions_pass105.md` at **2026-12-16T12:38:15Z**, before the first `WebSearch`
+and before the first `search/repositories` call.
+
+### 🥇 `R105-2` — SUPPLIER-DOMINANT, a sixth arm shape, and the first one that is UPSTREAM
+
+This KB now holds six measured answers to "whose side does the open code appear on":
+
+| arm shape | condition | sealed in |
+|---|---|---|
+| **COMPLIANCE** | duty is a reporting obligation on a known obligee | earlier passes |
+| **REGULATOR** | regulator itself must run a measurement | `R102-1` (pass 102) |
+| **EVIDENCE** | duty is discharged by producing a record | pass 102 |
+| **ADVERSARY** | duty is a decision procedure on a seller, adversary economically motivated and individual | `R103-2` (pass 103) |
+| **ADVOCATE** | obligee and adversary are the SAME entity | `R104-2` (pass 104) |
+| 🥇 **SUPPLIER** | **duty is a POSITIVE obligation to provision an INTEROPERABLE capability** | **`R105-2` (this pass)** |
+
+**Measured star mass by party, strictly on-plane:**
+
+| party | star mass | repositories |
+|---|---|---|
+| **Component / silicon / standards ecosystem** | **≈ 408★** | Google, Zephyr Project, Infineon, STMicroelectronics, Espressif ecosystem |
+| **Obligee (venues, exhibitors, broadcasters)** | **0★** | **none exist** |
+| **Regulator (DOJ, Access Board, ANCINE, ETSI, IEC)** | **0★** | **none exist** |
+| **Advocate (HLAA, Center for Hearing Access, IFHOH)** | **0★** | publishes guidance PDFs, **no code** |
+| **Adversary** | **n/a** | there is no adversary on this plane |
+
+📌 **`R105-2`: where the duty is a POSITIVE obligation to provision an interoperable technical
+capability, open supply appears UPSTREAM OF THE OBLIGEE in the component layer, because the
+capability must exist as a shippable product before any obligee can be made to deploy it.** The venue
+that owes the duty writes no software at all — it buys a box. 📌 **Commercial consequence, and it is
+the one that matters for a studio: on an ADVOCATE plane (pass 104) you can hand the client community
+tooling; on a SUPPLIER plane the open code is a layer BELOW the client's problem, so the deliverable
+is necessarily INTEGRATION and COMMISSIONING, not adoption.**
+
+### The on-plane census — 24 published rows, every URL re-verified, every licence read as BYTES
+
+**Boundary** (declared at sealing, not after): primary purpose is (a) implementing broadcast-audio or
+assistive-listening transport for hearing accessibility, (b) a receiver or assistant for such a
+broadcast, or (c) auditing venue ALS provision. **Excluded:** general Bluetooth stacks and RTOSes,
+general audio codecs not deployed for hearing accessibility, hearing-aid DSP research, captioning and
+sign-language work (censused), general accessibility checkers.
+
+| repo | ★ | forks | ★:fork | licence (verified bytes) | pushed | what it is |
+|---|---|---|---|---|---|---|
+| [google/liblc3](https://github.com/google/liblc3) | **266** | 101 | 2.63 | **Apache-2.0** (11,358 B) | 2026-10-23 | **The head of the plane.** LC3 — the mandatory codec of LE Audio, hence of Auracast and of hearing-aid streaming |
+| [zephyrproject-rtos/liblc3codec](https://github.com/zephyrproject-rtos/liblc3codec) | 70 | 36 | 1.94 ⚠️ | 🔴 **NO LICENCE FILE** | 2023-08-07 | Superseded LC3 codec; see the licence finding below |
+| [thivyan-studios/hark-app](https://github.com/thivyan-studios/hark-app) | 42 | 4 | 10.5 | BSD-3-Clause (1,529 B) | 2026-12-15 | Android hearing-aid streaming over **ASHA** + transcription |
+| [auracast-research/auracast-hackers-toolkit](https://github.com/auracast-research/auracast-hackers-toolkit) | 42 | 4 | 10.5 | 🔴 NO LICENCE FILE | 2026-10-06 | 🔴 **HELD OUT OF THE DATA** — see the gate below |
+| [ernimen7/esp32-p4-c6-le-audio](https://github.com/ernimen7/esp32-p4-c6-le-audio) | 37 | 2 | 18.5 | MIT (1,088 B) | 2026-11-16 | LE Audio CIS/BIS + LC3 on ESP32-P4 + ESP32-C6 |
+| [ninjasource/lc3-codec](https://github.com/ninjasource/lc3-codec) | 32 | 4 | 8.0 | **Apache-2.0** (11,340 B) | 2023-07-27 | LC3 in Rust, `no_std`, embedded-targeted |
+| [siewedu/auracast_assistant](https://github.com/siewedu/auracast_assistant) | 14 | 3 | 4.67 | 🔴 NO LICENCE FILE | 2025-07-20 | Auracast assistant demo application |
+| [AstraeusLabs/web-broadcast-assistant](https://github.com/AstraeusLabs/web-broadcast-assistant) | 10 | 8 | 1.25 ⚠️ | 🔴 NO LICENCE FILE | 2025-10-22 | WebUSB broadcast assistant — commissioning from a browser |
+| [napthemax/auracast-sender](https://github.com/napthemax/auracast-sender) | 5 | 0 | — | MIT (1,071 B) | 2026-09-14 | Mac → Auracast hearing aids via a USB LE Audio dongle |
+| [larsgk/fixed-source](https://github.com/larsgk/fixed-source) | 5 | 2 | 2.5 | 🔴 NO LICENCE FILE | 2025-08-07 | Broadcast Audio Source with pre-encoded audio |
+| [malarisch/esp32s31-auracast-transmitter](https://github.com/malarisch/esp32s31-auracast-transmitter) | 4 | 1 | 4.0 | not verified | 2026-10-21 | ESP32-S31 Auracast transmitter |
+| [larsgk/web-broadcast-assistant-old](https://github.com/larsgk/web-broadcast-assistant-old) | 3 | 4 | 0.75 ⚠️ | **Apache-2.0** | 2024-03-08 | Predecessor of the above; superseded, kept for the method |
+| [stythelad/asha-windows](https://github.com/stythelad/asha-windows) | 2 | 0 | — | MIT (1,071 B) | 2026-11-01 | **ASHA** hearing-aid streaming for Windows, in Python |
+| [axute/auracast-bau-qr-code](https://github.com/axute/auracast-bau-qr-code) | 2 | 2 | 1.0 ⚠️ | MIT | 2026-01-16 | **Broadcast Audio URI (BAU) QR generator** — the venue's posted join code |
+| [stm32-hotspot/STM32WBA-BLE-Audio-Broadcast-Assistant](https://github.com/stm32-hotspot/STM32WBA-BLE-Audio-Broadcast-Assistant) | 2 | 1 | 2.0 | ⚠️ ST per-component manifest (4,988 B) | 2025-06-23 | **STMicroelectronics** silicon reference |
+| [Flairmesh/FlooCatchLinux](https://github.com/Flairmesh/FlooCatchLinux) | 2 | 0 | — | MIT (1,079 B) | 2026-03-28 | Receiver app for the FlooGoo FMA120 Auracast receiver |
+| [cotigac/infineon-le-audio](https://github.com/cotigac/infineon-le-audio) | 1 | 0 | — | **Apache-2.0** (10,729 B) | 2026-03-26 | **Infineon** PSoC Edge E82 + CYW55512 full-duplex LE Audio + Auracast |
+| [Flairmesh/FlooCatchMac](https://github.com/Flairmesh/FlooCatchMac) | 1 | 0 | — | MIT | 2026 | macOS sibling of FlooCatchLinux |
+| [MadManJohnSmith/auracast-assistant](https://github.com/MadManJohnSmith/auracast-assistant) | 0 | 0 | — | **Apache-2.0** (11,358 B) | 2026-11-07 | Linux Auracast assistant — discovery and join |
+| [jankawulok/esp32c3-iso](https://github.com/jankawulok/esp32c3-iso) | 0 | 0 | — | **Apache-2.0** (11,358 B) | 2026-12-11 | Reusable ESP32-C3 **ISO/BIS receiver** component for ESP-IDF |
+| [ianmarmour/LC3](https://github.com/ianmarmour/LC3) | 0 | 0 | — | MIT (1,067 B) | 2026-10-31 | **"Fully conformant"** LC3 in Rust — conformance claimed on the tin |
+| [roman885-85/hearlink-assistive-listening-esp32](https://github.com/roman885-85/hearlink-assistive-listening-esp32) | 0 | 1 | 0.0 ⚠️ | MIT (1,132 B) | 2026-11-24 | DIY wireless ALS transmitter + receiver pair |
+| [make2hear/make2hear.github.io](https://github.com/make2hear/make2hear.github.io) | 0 | 0 | — | GPL-3.0 (35,149 B) | 2026-10-06 | DIY low-cost assistive listening device |
+| [BeautyMelon/HearBridge-android](https://github.com/BeautyMelon/HearBridge-android) | 0 | 1 | 0.0 ⚠️ | **Apache-2.0** (11,357 B) | 2026-10-17 | Android real-time hearing assistance, on-device DSP |
+| [sidloki/alis](https://github.com/sidloki/alis) | 0 | 0 | — | MPL-2.0 | 2018-04-21 | 🔴 The **only** venue-ALS-inventory app ever written. **Dead since 2018.** |
+
+**Excluded by the boundary but load-bearing for any build:**
+[zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) (**17,367★**, Apache-2.0,
+pushed **2026-12-16** — carries the complete LE Audio host stack including Auracast broadcast source
+and sink) and [bluez/bluez](https://github.com/bluez/bluez) (1,200★, GPL-2.0, pushed 2026-12-16).
+
+### 📜 Licence — the first plane in five where licence is NOT the blocker, and `R105-2` predicted it
+
+**18 licence files read as BYTES** (no licence reported from the API field alone, per pass 104):
+
+| licence | count | share |
+|---|---|---|
+| **Apache-2.0** | 6 | 33.3 % |
+| **MIT** | 6 | 33.3 % |
+| **BSD-3-Clause** | 1 | 5.6 % |
+| GPL-3.0 | 1 | 5.6 % |
+| Vendor per-component manifest (ST) | 1 | 5.6 % |
+| 🔴 **No licence file at all** | **3** | **16.7 %** |
+
+**Permissive = 13 of 18 = 72.2 %.** 📌 **Set against healthcare's 81.3 % UNLICENSED on the dysphagia
+plane, this is the cleanest licence picture this fleet has measured — and it was predicted from the
+arm shape rather than observed and rationalised afterwards: component-layer code exists to be
+embedded in somebody else's shipped product, so permissive licensing is a commercial precondition
+upstream.** 🔴 **Honest correction to my own sealed `105-P13`: I predicted the mode would be
+Apache-2.0 specifically. It is a 6–6 TIE with MIT. The clause that carries the engineering
+consequence held; the clause I wrote to make it sharp did not, and a tie is not a mode.**
+
+🔴 **Licence finding — a Linux Foundation project repository with no licence file.**
+`zephyrproject-rtos/liblc3codec` (70★) returns **no licence file under either `main` or `master`
+across six filenames**, while Zephyr itself is Apache-2.0. It was last pushed **2023-08-07** and is
+superseded by `google/liblc3`. 📌 **The consequence is pure signal inversion: the stale, unlicensed
+codec carries 70★ and the live, Apache-2.0, conformance-tested one carries 266★ — a reader sorting by
+"official-looking owner" lands on the wrong one.** The licence is almost certainly intended to be
+Apache-2.0 by inheritance; **intent is not a grant, and a client's counsel will ask for the file.**
+
+### 🔴 The inherited star:fork gate FAILED 6 of 6 on this plane, and the repair is a floor
+
+Pass 103 sealed a synthetic-repository detector — *hold any repository with a star:fork ratio below
+2.0 out of the data until inspected* — and this pass applied it as a gate. **Six on-plane
+repositories tripped it. All six were inspected. All six are genuine.**
+
+| repo | ★:fork | verdict on inspection |
+|---|---|---|
+| `zephyrproject-rtos/liblc3codec` | 1.94 | genuine — Linux Foundation project |
+| `AstraeusLabs/web-broadcast-assistant` | 1.25 | genuine — working WebUSB tool |
+| `axute/auracast-bau-qr-code` | 1.00 | genuine — BAU QR generator, v1.0 fields |
+| `larsgk/web-broadcast-assistant-old` | 0.75 | genuine — explicitly superseded predecessor |
+| `roman885-85/hearlink-...-esp32` | 0.00 | genuine — DIY ALS, MIT, 1,132 B licence read |
+| `BeautyMelon/HearBridge-android` | 0.00 | genuine — Apache-2.0, on-device DSP |
+
+📌 **`G105-1` — the repair, and it is a FLOOR not a threshold.** Pass 103 derived 2.0 from a
+population whose organic members ran **3.68–11.43★ per fork**. That population was *large* repos. On
+this plane the median repository has **2★**, where a single fork drives the ratio from ∞ to 0.00 —
+**the ratio is integer quantisation noise, not a signal.** ⇒ **the star:fork gate is undefined below
+roughly 20★ and must not be applied there; above that floor it kept its discriminating power
+(`hark-app` 10.5, `esp32-p4-c6-le-audio` 18.5, `liblc3` 2.63 all organic).** 🔴 **Pass 103's gate was
+not wrong, it was unscoped — and an unscoped gate on a thin plane rejects the entire plane.**
+
+🔴 **One repository IS held out, and not by the gate.**
+`auracast-research/auracast-hackers-toolkit` is the nominal star-head of every `auracast` query at
+**42★**. It has **no description, no README (`raw.githubusercontent.com` returns 404) and no licence
+file.** ⇒ **It cannot be characterised without executing or deep-reading it, this pass executes no
+third-party code (28th consecutive pass, it is POLICY), and a repository whose purpose cannot be
+stated is not a finding.** It is listed, marked, and excluded from every count above. 📌 **Had it been
+admitted on its star count alone it would have led the table — which is exactly the inspect-before-
+admit discipline pass 103 asked for, applied against this pass's own convenience.**

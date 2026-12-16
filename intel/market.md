@@ -3513,6 +3513,61 @@ adjacent plane. Declared gap, not coverage.** PIPEDA and Quebec's Law 25 plainly
    marketing — which changes who signs the statement of work.
 
 
+### Pass 105 (2026-12-16) — the assistive-listening layer in North America
+
+**The only region on Earth with a QUANTITATIVE provisioning mandate — and it also holds the head of
+the code supply, which no other region does.**
+
+**The instrument.** The **2010 ADA Standards for Accessible Design**, §219 and §706, require assistive
+listening systems in assembly areas with audio amplification, and **Table 219.3 scales the receiver
+count to seating capacity**:
+
+| seating capacity | receivers required |
+|---|---|
+| 201–500 | **2 + 1 for each 25 seats over 50** |
+| 501–1,000 | **20 + 1 for each 33 seats over 500** |
+
+- **Hearing-aid compatibility sub-quota: ≥ 25 % of receivers, and never fewer than two.** A **neck
+  loop** is what makes a receiver hearing-aid compatible.
+- **Induction-loop exception:** where an induction loop serves **all** seats, the hearing-aid-
+  compatible portion need not be provided separately — **but the overall receiver count still
+  applies.**
+- **Multi-auditorium buildings under common management** may compute from the building's total seats,
+  **provided every receiver is usable with every system.**
+- **Two-channel receivers** can also carry audio description, so no separate AD devices are needed.
+
+⚠️ **Status caveat, published rather than smoothed:** these figures come from ADA.gov text plus
+secondary guides, and **one cinema guide's seat-band table does not reconcile with the formula**.
+The DOJ's movie captioning and audio-description rulemaking was a **proposal** whose Q&A set a
+captioning-device count *below* the 2010 ALS figures; **this pass did not confirm whether that rule
+was finalised.** For a named venue: the Standards text at ada.gov, and counsel.
+
+**Enforcement is PRIVATE SUIT**, not a regulator — the same structure pass 104 found for the VPPA,
+and the second consecutive North American plane where the duty has no supervising agency.
+
+🔴 **No technology is "ADA certified", Auracast included.** HLAA states plainly that the ADA does not
+rate assistive listening technologies — **the deployment is judged.** The 2010 Standards name
+induction loops, infrared and FM **as examples**, and fifteen years of vendors reading that as an
+approved-technology list is the origin of nearly every client misconception on this plane.
+
+**The code.** 🥇 **North America holds the head of the supply and it is a component, not a venue
+tool:** [`google/liblc3`](https://github.com/google/liblc3) — **266★, Apache-2.0 (11,358 B verified),
+pushed 2026-10-23** — the LC3 codec mandated by LE Audio and therefore by Auracast. Google is
+documented by the organisation name itself. **Venue-side open code from this region: ZERO**, exactly
+as `105-P6` predicted.
+
+**2026 deployments, named:** **Lincoln Center's David Geffen Hall**; the **Marriott Theatre**
+(Lincolnshire, Illinois), reported among the first performing-arts venues to install Auracast; the
+**Asolo Theater** (Sarasota); and **two Albuquerque venues**. 🔴 **All of them kept the existing
+loop.**
+
+**Opportunity, concretely.** The **receiver-count calculator against Table 219.3 does not exist in
+open source** — not in this region, not anywhere. It is a weekend of work against a published table
+and it is the most requestable artefact on this plane. Second: **commissioning records**, because no
+conformance certificate can exist until **IEC 60118-17 publishes (December 2027)**. 🔴 **Canada is a
+declared GAP: the AODA and the Accessible Canada Act plausibly reach this duty and were NOT verified
+this pass.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -7447,6 +7502,57 @@ the region that moved fastest in the two weeks before this pass.
 4. ⚠️ **Flag the divergence to any pan-European client: the EU is legislating TRANSPARENCY while the
    UK is legislating a CAP.** A platform serving both needs both behaviours, and the UK's duty reaches
    it regardless of establishment.
+
+### Pass 105 (2026-12-16) — the assistive-listening layer in EMEA
+
+🔴 **THE LEG I SEALED AND LOST.** `105-P6` predicted EMEA would hold *"the standard and the only
+publicly-funded code."* **It holds neither cleanly, and the publicly-funded code does not exist.**
+
+**The duty does not reach auditoriums.** The **European Accessibility Act** (Directive 2019/882,
+applicable 28 June 2025) **contains no venue-level assistive-listening requirement for cinema or
+theatre auditoriums.** Its hearing-loop language reaches **help points on station platforms,
+self-service tills in shops, and lift intercoms** — *terminals and self-service devices*, not seating.
+Services already in operation have **leeway to 2030**. 📌 **So in EMEA the regulated object is a
+KIOSK and in North America it is a ROOM. Same directive-level ambition, two different physical
+things, and a chain that reads one as the other will equip the wrong hardware.**
+
+**The standard is in a contested state and this is published as contested.** EN 301 549 **v4.1.1**
+appears to have been published in **early September 2026**, described by one source as the first
+edition written for the Act. **But a checklist reviewed in October 2026 states that v3.2.1 is the
+only edition cited in the Official Journal, cited only under the Web Accessibility Directive, and
+that NO edition is cited under the EAA — so the presumption of conformity may not yet apply.**
+⚠️ **The sources conflict. The Official Journal is the authority and nothing here should reach a
+contract without checking it.** On hearing, the v4.1.1 text reached this pass is generic: where ICT
+provides auditory modes, at least one mode of operation must not require hearing — **a clause about
+ICT products and services, not about loops or seating.**
+
+⚠️ **Vendor and blog pages overstate this badly** — one calls EN 301 549 "the venue inspection
+checklist", another says it requires venues offering audio content to provide equivalent access.
+**Neither matches the standard's own text and neither should be relied on.**
+
+**The code: silicon vendors, not public money.** EMEA's contribution to this plane is **commercial
+reference design**:
+
+| repo | ★ | licence (verified) | pushed | attribution |
+|---|---|---|---|---|
+| [stm32-hotspot/STM32WBA-BLE-Audio-Broadcast-Assistant](https://github.com/stm32-hotspot/STM32WBA-BLE-Audio-Broadcast-Assistant) | 2 | ⚠️ **per-component manifest** (4,988 B) | 2025-06-23 | **STMicroelectronics** — organisation name documented |
+| [cotigac/infineon-le-audio](https://github.com/cotigac/infineon-le-audio) | 1 | **Apache-2.0** (10,729 B) | 2026-03-26 | **Infineon** PSoC Edge + CYW55512 — named in the repository, owner is an individual |
+
+🔴 **Attribution limits stated: `gh api users/{login}` remains DENIED to this session (ninth
+consecutive pass), so no repository here is placed by its owner's profile.** `larsgk/*` and
+`AstraeusLabs/*` — the two most substantive broadcast-assistant toolchains on the plane — carry **no
+documented affiliation in-repo and are therefore NOT assigned to any region**, EMEA included. **That
+is the cost of the rule and it is paid in the open.**
+
+**The deployment signal.** A **Frankfurt Airport** trial in 2026 streamed gate announcements directly
+to passengers' own devices — the clearest EMEA instance, and an **airport, not an auditorium**, which
+is precisely where the EAA's terminal-shaped duty points.
+
+**Opportunity.** EMEA is where the **terminal** path is sellable: help points, ticketing kiosks, lift
+intercoms, platform announcements — all in EAA scope, all with the 2030 runway for existing services,
+and **none of it served by the venue-auditorium thinking a client will bring from a US brief.**
+⚠️ **Confirm national transposition**: the venue-level duty, where it exists at all, lives in member
+states' transposing law, not in the Directive.
 
 ### APAC
 
@@ -11400,6 +11506,52 @@ as a streaming precedent. **China, India, Australia and the rest of APAC: not re
 3. **Pixel-inventory for the ~71,000 Korean deployers** of one vendor SDK. The PIPC has already
    established the theory; every one of those deployers now has the same unanswered question.
 
+
+### Pass 105 (2026-12-16) — the assistive-listening layer in APAC
+
+**Holds the manufacturing and the consumer-side code; holds NO statute that names the technology —
+as predicted. And the legal layer is a declared GAP, not a finding of absence.**
+
+🔴 **The honest statement first: this pass did NOT reach the statutory position for Japan or Korea.**
+English-language search returned deployment evidence and said in terms that it found nothing on
+Japan's 障害者差別解消法 (Act for Eliminating Discrimination against Persons with Disabilities), its
+2026 status, or any Korean rule on hearing loops in public facilities. **A Japanese- or Korean-
+language search is required and was not run. What follows is deployment evidence, and it is labelled
+as such rather than presented as regulatory coverage.**
+
+**Deployment, documented.** **Yokohama City Hall** operates hearing loops in its **atrium**, part of
+its **common conference room**, and the **City Council plenary hall**, and **lends receivers to
+visitors**. The **Tokyo Metropolitan Theatre** offers loops in its seating areas **for selected
+programmes**. 📌 **Both are MUNICIPAL and both are voluntary as far as this pass could establish —
+which is consistent with the sealed prediction that APAC reaches this duty only through a generic
+reasonable-accommodation obligation (mandatory for private businesses in Japan since April 2024) and
+never names a technology.**
+
+**The code, and it is the consumer side rather than the venue side:**
+
+| repo | ★ | licence (verified bytes) | pushed | attribution basis |
+|---|---|---|---|---|
+| [BeautyMelon/HearBridge-android](https://github.com/BeautyMelon/HearBridge-android) | 0 | **Apache-2.0** (11,357 B) | 2026-10-17 | Chinese-language README — 听桥, on-device noise reduction, voice enhancement, hearing compensation, dynamic compression and safety limiting |
+| `kyb110811/BridgeCast` | 0 | none | 2026-12-14 | Korean-language description — **edge-AI multilingual Auracast public-announcement system** |
+| `kk673/AuraCast` | 1 | GPL-3.0 | 2026-12-15 | Korean-language description — **off-plane** (XREAL AURA screen mirroring; counted in the re-coinage contamination, not in the census) |
+
+⚠️ **Attribution rests on repository LANGUAGE, which is the weakest basis this KB uses and is marked
+as such.** Healthcare `c44` established that a **regulatory term** names a jurisdiction and a
+**language** does not. **None of these repositories carries a documented affiliation**, and
+`gh api users/{login}` is denied.
+
+🔴 **The region that manufactures the hardware writes almost none of the open code.** All five of the
+largest hearing-aid makers now ship an Auracast-capable aid, and the hearing-aid and LE Audio supply
+chain is overwhelmingly APAC-manufactured — **yet the open supply traced to this region is two 0★
+consumer apps.** 📌 **That is the SUPPLIER-DOMINANT arm shape (`R105-2`) seen from its other end:
+the component layer is open where a vendor wants adoption of a chip, and closed where the vendor sells
+a finished hearing aid. Openness tracks the business model, not the engineering layer.**
+
+**Opportunity.** `BridgeCast`'s premise — **Auracast as multilingual public announcement**, not as
+accessibility — is the most commercially transferable idea found on the whole plane, and it points at
+**airports, stations and stadiums** rather than cinemas. ⚠️ **It is a 0★ repository two days old with
+no licence file; the IDEA is the finding, not the code.** 🔴 **China, India, Australia and the Gulf:
+not reached this pass.**
 
 ### LATAM
 
@@ -15422,6 +15574,69 @@ returned.**
 3. 🔴 **The honest one: a mapping study.** For Mexico and Colombia this KB cannot presently
    say what the rule is. **A two-week jurisdictional mapping is a legitimate first deliverable, and
    saying so is better than selling a build on a rule nobody has read.**
+
+### Pass 105 (2026-12-16) — the assistive-listening layer in LATAM
+
+🥇 **LATAM holds the most PRESCRIPTIVE per-screen instrument of the four regions — and it routes
+hearing access through a DIFFERENT SENSE than North America's does. That divergence, not the
+instrument, is this pass's regional finding.**
+
+🔴 **First, a failure of my own, published before the finding it sits under.** `105-P6` named **ANCINE
+Instrução Normativa 128/2016** as the live instrument. **ANCINE's own page records IN 128/2016 as
+REVOKED by Instrução Normativa nº 165, de 29 de setembro de 2022.** I cited an instrument that had
+been dead for four years. 📌 **The fleet's LATAM bias has been corrected into an OVER-correction: I
+predicted LATAM would be non-empty, was right, and got the citation wrong by reaching for a
+half-remembered number instead of checking revocation status. "Is this instrument still in force" is
+a MANDATORY probe for a regulatory KB, not an optional one.**
+
+**What is actually in force — and it is stronger than I predicted.** **IN 165/2022**, under **Lei
+13.146/2015 (Lei Brasileira de Inclusão)**, in force since **January 2023**:
+
+- **Exhibitors** must hold assistive technology for **four** features — **legendagem, legenda
+  descritiva, audiodescrição and Libras** — and make it available in **all commercial sessions,
+  whenever a patron requests it.**
+- **Distributors** must supply **copies carrying those features** for every work they distribute.
+- 🥇 **ANCINE states SOLIDARY LIABILITY between exhibitor and distributor.** **No other region's
+  instrument on this plane assigns joint liability across the supply chain** — not the ADA, not the
+  EAA, not anything found in APAC.
+- Phase-in ran by exhibitor-group size (roughly 50 % of the park within 14 months, the whole park
+  within two years; 6 months for descriptive subtitling and 12 for Libras on the distributor side).
+  **Those deadlines have passed, so what matters now is the full requirement.**
+
+⚠️ **One genuine conflict in the sources, published unresolved:** some read IN 165 as requiring the
+features **in all sessions**, while **ANCINE's own FAQ says availability is on patron request.**
+**The norm's official text settles it; the difference changes the staffing model and therefore the
+price.** ⚠️ **All numbers here come from ANCINE's gov.br pages plus secondary Brazilian guides, not
+from the Diário Oficial.**
+
+### 🥇 The finding: Brazil mandates the VISUAL path where North America mandates the AUDIO path
+
+IN 165's four features are **captions, descriptive captions, audio description and sign language** —
+and the norm is **technology-neutral**, defining required functions rather than choosing hardware.
+**Hearing access is delivered to the EYES.** The 2010 ADA Standards instead count **assistive
+listening receivers** and deliver to the **EARS**, via telecoil, FM, infrared or now Auracast.
+🔴 **A search for *laço de indução* / *sistema de loop magnético* in IN 165 returned nothing; this
+pass could not establish that any Brazilian instrument addresses induction loops at all.**
+
+📌 **Consequence, and it is a trap that looks like compliance:** a chain that standardises on
+Auracast is compliant in a US auditorium and **has discharged not one line of IN 165** in a Brazilian
+one. A chain that standardises on Brazilian-style caption and Libras delivery **fails ADA Table
+219.3**, which counts receivers and does not care about captions. **Same beneficiary group, two
+mutually incompatible technical treatments, and neither jurisdiction's law tells you the other
+exists.** This is wired as a routing decision in `compose/patterns.md` **Pattern P105-2**.
+
+**The code: ZERO.** No LATAM repository was found on this plane in any arm — not venue-side, not
+component, not advocacy. 🔴 **Stated as a measured absence, with the queries named** (`Auracast`,
+`"assistive listening"`, `"hearing loop"`, `"induction loop"`, `"broadcast audio" bluetooth`, `telecoil`,
+`"broadcast assistant"`, `ASHA hearing aid`, each run by stars and by recency): **no Portuguese- or
+Spanish-language repository surfaced in any of them.**
+
+**Opportunity.** Brazil is the one jurisdiction on Earth where **per-session, per-screen accessibility
+EVIDENCE is a standing obligation with joint liability up the supply chain** — and that evidence
+layer has **no open tooling in any language**. 📌 **An exhibitor must be able to show, for a given
+screening, that the copy carried the four tracks and that the assistive technology was available on
+request. That is a records system, it is buildable, and the liability structure means the distributor
+will pay for half of it.**
 
 
 
@@ -22401,3 +22616,69 @@ deliverable more than any difference in the rule would.**
    for `"privacy by design" video streaming`. **Every single tool with real adoption is on the
    viewer's side of the table, not the publisher's.** That asymmetry is the commercial finding of
    this pass, and it is recorded as `R104-2` in `agents/trending.md`.
+
+---
+
+## Opportunities — cross-regional, pass 105 (2026-12-16): the assistive-listening plane
+
+**The one-sentence finding.** 🥇 **Four jurisdictions protect the same audience and disagree about
+which SENSE to route the service through, while the standard that would make any installation
+verifiable does not publish until December 2027 — so the only defensible deliverable in 2026 is a
+commissioning record, and the only region with both a duty and the code supply is North America.**
+
+| | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **Regulated object** | the **ROOM** (assembly area) | the **KIOSK** (help point, till, lift intercom) | unspecified | the **SCREEN** (per session) |
+| **Sensory path mandated** | 🔊 **audio to the hearing device** | ⚙️ terminals | ⚪ none named | 👁️ **captions + Libras** |
+| **Quantitative?** | ✅ **Table 219.3** receiver counts | ❌ | ❌ | ⚠️ functions, not counts |
+| **Enforcement** | **private suit** | DPA / market surveillance, 2030 runway | generic accommodation duty | **ANCINE, solidary liability** |
+| **Names a technology?** | examples only (loop/IR/FM) | loops for terminals | ❌ | ❌ technology-neutral |
+| **Open code from the region** | 🥇 **`google/liblc3` 266★ Apache-2.0** | 2 silicon-vendor refs | 2 consumer apps, 0★ | 🔴 **zero** |
+| **Venue-side open code** | **0** | **0** | **0** | **0** |
+
+### 🔴 The four facts to put in front of a client in the first meeting
+
+1. **There is no certification to buy.** No technology is ADA-certified, Auracast included; **the
+   deployment is judged.** The compliance artefact is therefore a **commissioning record for that
+   room** — which is a services deliverable, and a defensible one.
+2. **The venue standard is not written.** **IEC 60118-17** (latency, sound quality, connectivity) is
+   scheduled for **December 2027**; a second source names **IEC 63087** on a different schedule.
+   ⚠️ **Contested between sources, to be checked against IEC directly.** Everyone installing today is
+   installing against an unpublished standard — **not a reason to wait, since the duty is already in
+   force, but a reason to document.**
+3. **"Support hearing aids" is four engineering briefs**: telecoil, **ASHA**, Auracast/LE Audio, and
+   Apple MFi. ⚠️ **iPhones could not join an Auracast broadcast unaided as of October 2026.** Scope
+   which protocols are in, in writing, at proposal stage.
+4. **Do not rip out the loop.** Every documented 2026 install **added** Auracast beside the existing
+   loop; hearing-loss organisations expect coexistence for **at least ten years**. The defensible
+   recommendation is **a loop for telecoil users plus Auracast for phones, earbuds and newer aids.**
+   ⚠️ Vendor cost claims (**$5,000–$75,000+** per loop, **"under an hour"** Auracast installs) carry
+   no cited basis and are reproduced as **UNVERIFIED**.
+
+### Where the money is, placed
+
+- **North America — the receiver-count calculator and the commissioning record.** Table 219.3 is
+  published, arithmetical, and **implemented nowhere in open source**. Highest ratio of value to
+  effort on the entire plane.
+- **EMEA — the TERMINAL path.** Help points, ticketing kiosks, lift intercoms, platform
+  announcements: in EAA scope, 2030 runway for existing services, and **invisible to anyone working
+  from a US auditorium brief.**
+- **APAC — Auracast as multilingual public announcement**, not as accessibility (the `BridgeCast`
+  premise). Points at airports, stations and stadiums. ⚠️ **The idea is the finding; the code is a
+  two-day-old 0★ repository with no licence.**
+- **LATAM — the per-session accessibility evidence system.** Brazil's **IN 165/2022** makes it a
+  standing obligation with **solidary liability** between exhibitor and distributor, and **no open
+  tooling exists in any language.** The liability structure means two parties share the bill.
+
+### 🔬 Gaps declared, because silence reads as coverage
+
+🔴 **Canada: ABSENT** — AODA and the Accessible Canada Act not verified. 🔴 **Japan and Korea: the
+LEGAL layer was NOT REACHED**; only deployment evidence was obtained, and the search said so in terms.
+🔴 **China, India, Australia, the Gulf: not reached.** 🔴 **EMEA publicly-funded code: searched for and
+NOT FOUND — a sealed prediction that failed.** 🔴 **Two of the plane's most substantive toolchains
+(`larsgk/*`, `AstraeusLabs/*`) carry no in-repo affiliation and are assigned to NO region**, because
+`gh api users/{login}` has been denied to this session for nine consecutive passes. 🔴 **No standards
+body on this plane publishes an open artefact**: Bluetooth SIG, IEC, ETSI, HLAA, the Center for
+Hearing Access and IFHOH were all checked — **guidance PDFs, no code.** 🔴 **Monoculture of evidence,
+fourth consecutive industry: only North America and EMEA rest on instruments from the regulator or
+standards body itself.**

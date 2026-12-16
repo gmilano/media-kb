@@ -9,6 +9,210 @@ updated: 2026-12-16
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-16 — pass 105: the assistive-listening plane — **a SIXTH arm shape (SUPPLIER-DOMINANT, and the first that is UPSTREAM); a trademark that gets RE-COINED; and GitHub's phrase search measured decaying to a conjunction**
+
+**The plane.** The duty on a venue, exhibitor or broadcaster to deliver intelligible audio **directly
+into a hard-of-hearing person's own hearing device**: statutory provisioning of assistive listening
+systems, the transport (telecoil, FM, infrared, and **Auracast over Bluetooth LE Audio**), and
+receivers for it. Sealed in `compose/predictions_pass105.md` at **2026-12-16T12:38:15Z**, before the
+first `WebSearch` and before the first `search/repositories` call.
+
+### 🔴 SCORE, PUBLISHED ENTIRE: **6 hits (2 with declared reservations) · 6 genuine failures · 1 failure by design.** Two of the hits are worth less than they look and one of the failures kills my own headline
+
+| id | result | measured |
+|---|---|---|
+| **105-P1** | 🔴 **FAIL** | `"assistive listening"` = **21**, predicted **14** (13–16). Signed error **+7 = +50 %** |
+| **105-P2** | ✅ **HIT** | Component layer ≈ **408★**; obligee **0★**; regulator **0★**; advocate **0★**. `R105-2` sealed |
+| **105-P3** | ✅ **HIT** | Top strictly-on-plane repo is **`google/liblc3`** — a **codec**, i.e. transport infrastructure |
+| **105-P4** | ⚖️ **FAIL BY DESIGN** | The declared exclusive pair; exactly one had to fail and this is it |
+| **105-P5** | ✅ **HIT** | Ceiling ≤ **900★**; highest strictly-on-plane = **266★** = **29.6 %** of the declared ceiling |
+| **105-P6** | 🔴 **FAIL on the conjunction** | NA ✅ · APAC ✅ · LATAM ✅ **on substance but my CITATION WAS DEAD** · **EMEA ❌**. Itemised below |
+| **105-P7** | ⚠️ **HIT on the letter — REASON REFUTED** | `"assistive listening system"` = **4** (< 10 ✓), `Auracast` = **129** (> 40 ✓), controls **0 · 0 · 1,355,404** ✓. **But the mechanism I offered is false** |
+| **105-P8** | 🔴 **FAIL** | `Auracast` = **129**, predicted **60** (54–66). Signed error **+69 = +115 %** |
+| **105-P9** | 🔴 **FAIL** | `"hearing loop"` = **11**, predicted **8** (7–9). Signed error **+3 = +37.5 %** |
+| **105-P10** | ⚠️ **HIT with reservation** | No agentic/LLM repo on-plane in any arm. **Reservation: three ML-feature repos sit close** — `hark-app` (transcription, 42★), `BridgeCast` (edge-AI translation), `sundaytranslate` (AI captions). None runs a reasoning loop or uses tools; **"agentic" is doing real work in that sentence and I am declaring it** |
+| **105-P11** | 🔴 **FAIL** | Required bare `Auracast` to land. It missed by **+115 %**. **Both** halves of `R103-3`'s successor are now unsupported |
+| **105-P12** | ✅ **HIT** | Largest on-plane artefact is a **protocol/spec implementation** (LC3). `ianmarmour/LC3` states **"fully conformant"** on the tin — the quality property is conformance, as predicted |
+| **105-P13** | 🔴 **FAIL on the conjunction** | Permissive **13/18 = 72.2 %** ✅, but **Apache-2.0 and MIT TIE at 6 each**. A tie is not a mode |
+
+### 🥇🥇🥇 HEADLINE 1 — `R105-2`: SUPPLIER-DOMINANT. THE SIXTH ARM SHAPE, AND THE FIRST ONE THAT SITS *UNDER* THE CLIENT'S PROBLEM
+
+Measured star mass by party, strictly on-plane: **component/silicon/standards ecosystem ≈ 408★
+(Google, Zephyr Project, Infineon, STMicroelectronics, Espressif ecosystem) · obligee 0★ · regulator
+0★ · advocate 0★ · adversary n/a (there is none).**
+
+📌 **`R105-2`: where the duty is a POSITIVE obligation to provision an interoperable technical
+capability, open supply appears UPSTREAM OF THE OBLIGEE, because the capability must exist as a
+shippable product before any obligee can be made to deploy it.** The venue that owes the duty writes
+no software; it buys a box. 🥇 **Commercial consequence, which is why this matters more than the
+taxonomy: on an ADVOCATE plane (pass 104) you hand the client community tooling. On a SUPPLIER plane
+the open code is a layer BELOW the client's problem — so the deliverable is INTEGRATION and
+COMMISSIONING, and a proposal that offers "adopt these repos" is answering a question the client did
+not ask.**
+
+### 🥇🥇🥇 HEADLINE 2 — `105-P7` IS A HIT AND ITS REASON IS FALSE. A TRADEMARK GETS RE-COINED, AND THAT IS A FIFTH CONTAMINATION MECHANISM
+
+I sealed: *"a trademark is a stronger measurability guarantee than a product name, because exactly
+one organisation controls its spelling."* **The numbers held. The reason is refuted by its own data.**
+
+**`Auracast` top-30 by stars: ≈ 36 % of star mass is NOT the Bluetooth technology.** The **#2 slot**
+(19★) is an **LED badge** controller. Five of the top thirty are **weather-forecast apps**
+(`neerajc0des/AuraCast` 5★, `vishva-19/AuraCast` 2★, `Vivek-Raghav/...` 2★, `crlsyajie/AuraCast` 1★,
+`Ishaan145/auracast-weather-app` 1★). Also present: an **XREAL AURA screen mirror**, an **Android Auto
+browser**, and a second LED-badge fork.
+
+⇒ 📌 **`R105-1`: a trademark buys a clean query only when it is NOT DECOMPOSABLE INTO COMMON
+MORPHEMES.** `Auracast` = **`aura` + `cast`**, and "cast" is what a weather forecast does. **The
+re-coiners never encounter the original, so they never avoid it** — which is why this mechanism is
+invisible to the "adoptable as a name" predicate healthcare `c44` sealed and to the "infix of a common
+word" predicate pass 104 sealed. **Five mechanisms now: infix-of-common-word (local) · adoptable-as-a-
+name (GitHub owner) · domain homonym · RE-COINED TRADEMARK · short-token phrase decay.**
+
+🔴 **I am scoring this as a hit on the letter and recording the refutation in the same breath, because
+the mechanism was the contribution and the count was just a number.**
+
+### 🥇🥇 HEADLINE 3 — GITHUB'S PHRASE SEARCH DECAYS TO A CONJUNCTION AS ITS SHORTEST TOKEN SHORTENS, MEASURED BY WORD-ORDER REVERSAL
+
+If quoting is honoured, reversing a phrase must change the count. Control: `"zyrblat audio"` = **0**;
+`"machine learning"` = **1,355,404**.
+
+| phrase | forward | reversed | ratio | shortest token |
+|---|---|---|---|---|
+| `"hearing loop"` | 11 | 1 | **11.0 : 1** | 4 chars |
+| `"induction loop"` | 14 | 4 | **3.5 : 1** | 4 chars |
+| `"LE Audio"` | **883** | **546** | 🔴 **1.6 : 1** | **2 chars** |
+
+**`G105-2`.** The top `"LE Audio"` results — `leaf-audio` (528★), `LED-Audio-Spectrum`,
+`LearningfromAudio`, `LesserAudioSwitch`, a **Focusrite Saffire LE** mixer UI — **contain the phrase
+nowhere.** 🔴 **And the predicate runs OPPOSITE to `G104-0`: for local `grep`, pass 104 proved length
+is NOT the governing variable (infix-hood is). For GitHub phrase search, length IS the variable.**
+Two instruments, two contradictory predicates, one word covering both.
+
+### 🥇🥇 HEADLINE 4 — `G105-0`: THE SCANNER'S RECORD, AND THE FIRST PASS WHERE A NON-ZERO WAS THE LIE
+
+**`ALS`** — the standard abbreviation for *assistive listening system*, the exact duty-side term of
+this plane — **is an infix of `also` and `false`: 1,771 raw → 1 anchored = 99.94 %**, this KB's
+**largest absolute contamination ever measured**, beating `ACR`'s 1,170 by 51 %.
+
+📌 **`G105-0`: rank contamination risk by `raw − anchored` (ABSOLUTE), not by rate.** A scanner reports
+a number, not a rate, and **`ALS` = 1,771 would have declared this the most thoroughly censused plane
+in the KB. Under anchoring the entire 14-token duty-and-artefact probe is ZERO. It is the least.**
+🔴 **Pass 104 recorded a 16-row contamination table and stated honestly that it rescued no plane.
+Here the correction IS the pass** — and it confirms pass 104's corollary from the other side: every
+`0` the scanner returns is safe, and **this is the first pass where a NON-zero was the lie.**
+
+### 🔴 HEADLINE 5 — THE LATAM LEG: I SEALED A PREDICTION NAMING AN INSTRUMENT THAT HAD BEEN DEAD FOR FOUR YEARS
+
+`105-P6` named **ANCINE Instrução Normativa 128/2016** as the live Brazilian instrument reaching
+individual cinema screens. **ANCINE's own page records IN 128/2016 as REVOKED by Instrução Normativa
+nº 165, de 29 de setembro de 2022.**
+
+**The substance of the leg survives and is stronger than I predicted:** IN 165/2022 binds
+**distributors AND exhibitors**, in **all commercial sessions**, **on patron request**, with
+**solidary liability** between them — **the most prescriptive per-screen instrument of the four
+regions**, exactly as claimed. **But I cited a corpse**, and 🔴 **this KB's own earlier text was more
+accurate than my prediction**: `compose/patterns.md:14475` already paired IN 128/2016 with IN 165/2022.
+📌 **The lesson is specific and not about LATAM: the fleet's LATAM bias has been corrected into an
+over-correction. I predicted LATAM would be non-empty, was right, and got the instrument wrong because
+I reached for the citation I half-remembered instead of checking the revocation status. For a
+regulatory KB, "is this instrument still in force" is a MANDATORY probe, not an optional one.**
+
+⚠️ **And a correction to published KB text falls out of it:** `intel/trends.md:10362` and
+`intel/market.md:14875` carry the parenthetical that IN 165/2022 *"replaced IN 126/2018"*. **The
+ANCINE record reached this pass says it revoked IN 128/2016.** Both readings rest on secondary
+sources; **the Diário Oficial is the authority and neither belongs in a contract unchecked.** Recorded
+rather than silently edited, because this log is append-only.
+
+### 🔴 HEADLINE 6 — SIX CONSECUTIVE POINT ESTIMATES, SIX MISSES, AND THE BIAS HAS A DIRECTION
+
+Passes 104 and 105 together: **−100 %, +85 %, +314 %, +50 %, +115 %, +37.5 %. 0 of 6 landed; 5 of 6
+missed HIGH.** 📌 **This is BIAS, not variance: the fleet estimates from the size of the real plane
+and GitHub returns the size of the string's population. ⇒ Pass 106 should stop point-estimating raw
+totals and predict either ORDER OF MAGNITUDE or the ON-PLANE count after classification — the latter
+being the only quantity a plane's actual size can govern.**
+
+### 🔴 HEADLINE 7 — THE INHERITED STAR:FORK GATE FIRED 6 TIMES AND WAS WRONG 6 TIMES. THE REPAIR IS A FLOOR
+
+Pass 103's detector (*hold anything below 2.0★:fork until inspected*) flagged six on-plane
+repositories — `liblc3codec` 1.94, `web-broadcast-assistant` 1.25, `auracast-bau-qr-code` 1.00,
+`web-broadcast-assistant-old` 0.75, `hearlink-...-esp32` 0.00, `HearBridge-android` 0.00. **All six
+inspected. All six genuine. False-positive rate 6/6 = 100 %.**
+
+📌 **`G105-1`: the star:fork gate is a FLOOR, not a threshold — it is undefined below roughly 20★.**
+Pass 103 derived 2.0 from *large* repos running 3.68–11.43★ per fork. **Here the median repository has
+2★, where one fork moves the ratio from ∞ to 0.00: integer quantisation noise, not signal.** Above the
+floor it kept its power (`hark-app` 10.5, `esp32-p4-c6-le-audio` 18.5, `liblc3` 2.63 — all organic).
+🔴 **Pass 103's gate was not wrong, it was UNSCOPED; and an unscoped gate on a thin plane rejects the
+whole plane.**
+
+🔴 **One repository IS held out, by inspection rather than by ratio.**
+`auracast-research/auracast-hackers-toolkit` is the nominal star-head of every `auracast` query at
+**42★** and has **no description, no README (404 on `raw.githubusercontent.com`) and no licence
+file.** **A repository whose purpose cannot be stated is not a finding** — listed, marked, excluded
+from every count, and **not executed** (28th consecutive pass of that policy).
+
+### 📌 Inherited debt — the `sort=updated` errand, run a FOURTH time: **POSITIVE again**
+
+Declared NEGATIVE by pass 102, POSITIVE by 103, POSITIVE by 104, **POSITIVE here — and decisively.**
+Recency surfaced the **entire silicon-vendor tier**, which is invisible by stars: `cotigac/infineon-
+le-audio` (1★), `jankawulok/esp32c3-iso` (0★, pushed 2026-12-11), `MadManJohnSmith/auracast-assistant`
+(0★), `BeautyMelon/HearBridge-android` (0★), `kyb110811/BridgeCast` (0★), `marcselman/auracast-auto-
+connect` (0★). 📌 **`R105-2` explains WHY the errand pays here: vendor reference code is published to
+be copied, not starred, so on a SUPPLIER-DOMINANT plane recency is the only instrument that sees the
+load-bearing tier. The errand's value is not constant across planes — it is a function of the arm
+shape, which is the first time this KB can say when it will pay in advance.**
+
+### 🔬 The MIT normalizer constant: the LENGTH replicates from the published SPEC, the HASH does not
+
+Healthcare `c44` published a normalizer giving **1,020 B / `b854c0b41057`** on canonical MIT files,
+and it has been cited across five industries. **This pass re-implemented it FROM THE PUBLISHED
+SPECIFICATION ALONE** (NFKC · fold U+2018/19/1C/1D · strip title in both spellings · copyright
+anchored to `^copyright\s*(\(c\)|©)?\s*\d{4}` · word-cut) — not from the committed code, which lives in
+`healthcare-kb` and was not in this session's scope.
+
+**Result: 1,020 B on 6 of 6 MIT files, one single class — from a raw range of 1,067–1,132 B.**
+🔴 **But the digest is `fe2a9817987f`, NOT `b854c0b41057`.** ⇒ 📌 **The constant has two separable
+components and only one of them is reproducible from the prose: the published spec fixes the LENGTH
+exactly and does not fix the CONTENT. Some normalisation detail — most likely the joiner used in the
+word-cut — is in the code and not in the specification.** 🔴 **Published as a partial replication, not
+as a confirmation. A cross-industry constant that cannot be regenerated from its own documentation is
+a constant with a dependency nobody has written down.** The 1,132 B outlier is `hearlink-assistive-
+listening-esp32`, inflated by a multi-byte UTF-8 copyright holder (*Церква «Відродження»*) —
+**which the normalizer absorbed correctly, and which is the clearest evidence the length half works.**
+
+### 🔴 HEADLINE 8 — MY TABLE AUDITOR REPEATED PASS 104'S DEFECT, IN A NEW PLACE, AFTER BEING WARNED
+
+Pass 104 reported that its hygiene auditor's three "defects" were all **its own false positives**, and
+concluded: *"the least audited place in this KB is not the data, it is the MEASURING DEVICE."* **I
+read that, added the fence-handling it asked for, and shipped a different false positive in the same
+function.**
+
+My auditor flagged **38 HEADER-AS-DATA defects** across the KB — `| Repo | License | Stars |`,
+`| id | prediction | what would falsify it |`, and the Spanish `| Nombre | Licencia | Descripción |`
+rows this fleet has genuinely mis-ingested before. **All 38 were legitimate markdown table headers.**
+The auditor never looked at the **next line**: a header row is legitimate precisely when a separator
+row follows it, and a header-as-DATA defect is a header-shaped row sitting in a table BODY. With a
+one-line lookahead: **43 header-looking rows, 43 legitimate, 0 defects.**
+
+📌 **`G105-4`: the predicate for "header as data" is POSITIONAL, not lexical.** No amount of
+vocabulary tuning finds it, because the words in a real header and a mis-ingested one are *identical*
+— that is what makes the defect possible in the first place. 🔴 **Recorded as the third consecutive
+pass in which this KB's auditor was wrong and its data was right. The warning was explicit, I acted
+on it, and I still shipped the same class of error one line away — which suggests the lesson is not
+"audit the auditor once" but "an auditor that has never produced a true positive on this KB is
+unvalidated, and 105 passes of clean data means it has never been tested against a real defect."**
+
+### Controls, declared
+
+**Local negatives (minted fresh — pass 104 burned its five by publishing them):** `zindrak`,
+`plumfeather`, `quorvax105`, `snibbet tariff`, `frangible oyster` — **5 of 5 at 0.** Local positives:
+`license` **3,061**, `Apache` **4,323**, `region` **1,256**. **Remote negatives, minted separately at
+query time per `G103-0`:** `"zyrblat harmonic"` **0**, `"quibblewax telecoil"` **0**, `"zyrblat audio"`
+**0**. Remote positives: `"audio codec"` **1,168**, `"machine learning"` **1,355,404**.
+🔴 **The five local tokens above are now BURNED. The fleet has burned 10 in two passes; pass 106
+should mint controls BY RULE (a seeded consonant string) rather than by invention — the control
+vocabulary is a depleting resource and inventing them is the slowest part of the probe.**
+
 
 ## 2026-12-16 — pass 104: the video-viewing-records privacy plane — **the plane is unmeasurable by BOTH of its names, for OPPOSITE reasons; a fifth arm shape (ADVOCATE-DOMINANT); and pass 103's own estimation law is REFUTED 0-for-3**
 

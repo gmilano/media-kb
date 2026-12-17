@@ -3984,6 +3984,49 @@ evidence base for its own sector does not exist, and price discovery accordingly
 3. ⚠️ **Do not propose Ableton Link in a closed deliverable without pricing the licence.** `Ableton/link`
    reads `NOASSERTION` at the API and is **GPLv2+ or proprietary-by-negotiation**, with the
    counterparty selling a competing product. This is a week-one decision.
+### Pass 116 (2026-12-17) — the location, permitting & production-logistics layer in North America
+
+🥇 **NA holds the DATA and the MONEY RULE, and builds NO TOOL. Every North American artefact on this
+plane is an ANALYSIS of the permit data rather than an instrument for obtaining a permit.**
+
+**The data.** New York City and Chicago publish film permits as **open data**, and that single fact
+explains the entire shape of NA supply: `datanews/film-permits` (NYC 2011–2015), `kjhealy/nycsets` (the
+data as an R package, **MIT by bytes**), `michele-schultz/nyc_film_tv_prod_boom`, `asiyerr/film-permit-pulse`,
+`IslamSayedData/nyc-film-permits`, `susanaef0903-source/NYCFilmPermitsCapstone` (a Tableau capstone over
+**20,226 permits**), `harmanchawla/Film_Permits_NYC`, `YohanaTariku1/nyc-film-permits-eda`,
+`trevorData/Filming` (Chicago). 🔴 **Nine artefacts, one dataset, and not one of them helps anybody file.**
+
+**The money rule, which is where the region's leverage actually sits:**
+
+| jurisdiction | instrument | relevance to this plane |
+|---|---|---|
+| **California** | tiered credit **35 %–50 %**, refundable and transferable, **plus permit-fee waivers** | the fee waiver makes the permit a *credit-eligibility* artefact, not just an approval |
+| **New York State** | sales-tax exemption **+ permit-fee waivers**; **$100 M** Independent Film Tax Credit window opened **12 Jan 2026** | same coupling |
+| **Illinois** | **SB 1911** — raises rates and extends the programme | enacted |
+| **Ontario** | **35 %** Film and Television Tax Credit; 🥇 **location fees eligible up to 5 % of qualifying expenditure** | the only instrument found that prices the LOCATION line directly |
+| **Federal (proposed)** | a **20 %–30 % stackable** incentive introduced **Sept 2026** | ⚠️ **proposal, not law — do not put it in a contract** |
+
+**The institution.** NYC MOME asks applicants to check its **Film Office Hot Spot Map** before submitting,
+runs walkthroughs of the online permit process, and states it continues to *simplify applications and
+eliminate unnecessary permitting burdens*.
+
+🥇 **Opportunity — and it is the one build on this plane with a public-money rationale attached.** Because
+California and New York **waive permit fees** and Ontario makes **location fees creditable**, the permit
+record is already an input to an incentive claim — but the production assembles that evidence by hand,
+from a system that does not export it. **Build the permit-to-incentive evidence bridge: ingest the
+jurisdiction's own permit records (open in NYC and Chicago, exportable elsewhere), reconcile them against
+the production's location-fee ledger, and emit the schedule an auditor accepts.** The data is already
+public, the credit is already statutory, and `kjhealy/nycsets` (**MIT**) is a working ingest for the
+largest market.
+
+🔴 **Canada is present only through Ontario's credit and has ZERO attributable code — declared, as in
+every recent pass.** 🔴 **Probed on the product rung (`FilmLA`, `film permit`, `filming permit`, `film
+office`, `permit portal`), the rule rung (`production permit`, `street closure`, `location release`,
+`location agreement`) and by `sort=updated` as well as `sort=stars`. The absence is measured, not
+assumed.** ⚠️ **Several incentive figures above come from trade publications (EP, Giggster, screendaily)
+rather than statute text, and one source set carries dates later than this pass; verify against the state
+or provincial authority before relying on any of them.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8433,6 +8476,51 @@ among the top ten audiovisual players in Europe.
 3. **Article 50 is the cheap hook for an agentic layer.** `areino/band-manager` shows the pattern (an MCP
    server over a band's own schedule). Any such assistant deployed in the EU owes a transparency
    disclosure **from August 2026** — trivial to build in now, expensive to retrofit.
+### Pass 116 (2026-12-17) — the location, permitting & production-logistics layer in EMEA
+
+🥇 **EMEA holds the INSTITUTIONS and has the most digitised permit layer on earth — and contributes
+ZERO usable open code. Its four major film languages return a hard zero.**
+
+**The institutions, each a public body that commissioned a bespoke digital permit system:**
+
+| body | instrument | measured detail |
+|---|---|---|
+| **Royal Film Commission – Jordan** | unified online portal for **filming permits and location-scouting requests** | 🥇 commission reports pilot turnaround fell from **~10 working days to under 5**. ⚠️ **a pilot figure, explicitly not a guaranteed timeline** |
+| **Portugal Film Commission** | *Filmar em Portugal* **simulator** for filming licence / authorisation requests | competence to simplify the whole filming process in Portugal |
+| **Hellenic Film Commission (Greece)** | **LOCATE** digital application system | runs **February–October**; 🔴 **2026, exceptionally, April–October** |
+| **screen.brussels** | film commission handling **filming AND parking permits** | the parking permit is a distinct instrument and is handled in the same place |
+| **EUFCN** | European Film Commissions Network — contacts, intelligence, training to members | the coordinating body; **publishes no code** |
+| **British Film Commission**, **Film London**, **Abu Dhabi Film Commission** | national / city commissions | active |
+
+🔴 **And the code is a hard zero, measured in the languages of the region's four largest film industries:**
+
+| probe | language | GitHub `total_count` |
+|---|---|---|
+| `permis de tournage` | French | **0** |
+| `Drehgenehmigung` | German | **0** |
+| `permiso de rodaje` | Spanish | **0** |
+| `comissão de filmagem` | Portuguese | **0** |
+
+**The region's single on-plane repository is `Ramo212121/diyarbakir-sinema-ofisi`** (Diyarbakır Cinema
+Office, **Turkey**, affiliation documented in the repository itself) — **341 MB, the largest artefact on
+the plane, and its 726-byte `LICENSE` reads "All rights reserved… No permission is granted to copy,
+modify, distribute, sublicense or use any part of this repository."** The GitHub API reports
+`NOASSERTION`. 🔴 **The most complete film-office codebase in EMEA is the least usable object in the
+census, and the metadata field reads as though it might be available.**
+
+🥇 **Opportunity.** EMEA is where the **shape** of the permit workflow has been solved repeatedly and
+**privately**: at least four public bodies built intake → multi-agency routing → approval → issue, each
+against a different legal regime, each alone, none publishing. **The sellable artefact is not another
+portal — it is the reference implementation of that shape with the jurisdiction's rules as DATA**, which
+is the only part that differs between Amman, Lisbon, Athens and Brussels. **EUFCN is the natural
+convening body and it currently publishes contacts and training, not software** — a gap with a named
+owner.
+
+🔴 **AFRICA: NOT SEARCHED, and published as not-searched rather than as a gap.** Beyond the four European
+languages above, no Arabic, Swahili, Amharic or French-African probe was run on this plane, and the only
+African signal in the census is institutional (Abu Dhabi is West Asia, not Africa). **An absence that was
+never probed is not a finding, and is not reported as one.**
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -12938,6 +13026,64 @@ retrieved source carried a 2027 dateline that could not be reconciled.**
 3. ⚠️ **Do not reach for the `セットリスト` population as a code base.** It is overwhelmingly fan-archive
    software; the two Apache-2.0 artefacts in it (`ruifan75/seTORI`) are **VTuber stream databases**, and
    using them as evidence of performer tooling would be a category error this pass nearly made.
+### Pass 116 (2026-12-17) — the location, permitting & production-logistics layer in APAC
+
+🥇 **APAC holds the only on-plane CODE written in the plane's own vocabulary, and the WEAKEST rule of any
+region — and those two facts are causally connected.**
+
+🔴 **Japan has NO unified nationwide film permit.** There is no top-down administrative order system: a
+production needs **separate permission from each location's owner or manager**, plus **approval from the
+local police**, plus **the consent of residents in the area**. Filming on a road requires a **road-use
+permit issued by the police chief**. 🥇 **The Japanese government's own IP-strategy handbook names "low
+predictability regarding permits and licenses" as an outstanding issue** — the regulator agreeing, in
+print, that the process is unpredictable. Tokyo's **Location Box** advises on road permits and states it
+cannot advise on visas or work permits. Incentives run through **VIPO**, with guidelines under revision.
+
+**South Korea.** The **Korea Heritage Service** issued filming guidelines for cultural-heritage sites:
+productions must have **on-site safety personnel** and submit a **pledge to prevent damage** as part of
+the permit application. ⚠️ **The guidelines are explicitly "more of a guideline in nature" — reference
+material for issuing permits, not binding rules.** Lead times are the binding constraint instead: subway
+filming **≈ 2 weeks**, drone filming in Seoul **≈ 3 weeks** (PACT country intelligence). Visiting crews
+are generally **not** required to hold work permits.
+
+**And APAC is the only region whose supply is reachable in the plane's own language:**
+
+| probe | script | `total_count` | on-plane artefacts |
+|---|---|---|---|
+| `香盤表` (shooting schedule) | JP | **10** | `nakamara/locomap`, `shudai777/kouban`, `Eito-web/koubannhyou_sisakudannkai_G`, `Prorium-git/yamaguchi-ryu-scripts` |
+| `ロケ地` (location) | JP | **4** | `nakamara/locomap`, `Tech0-SWAT/studio-classification`, `RIDLEYsan/studio-classification` |
+| `撮影許可` (filming permission) | JP | **1** | — (the single hit is a 27,401★ book list) |
+| `拍摄许可` | ZH | **18** | — none on-plane |
+| `촬영허가` | KO | **0** | 🔴 **zero** |
+
+**`nakamara/locomap`** (*ロケ進行マップ* — shares the **香盤表** and shoot progress on a map, 0★, **no
+licence**, pushed 2026-11-18) is **the most on-plane artefact in the entire census**: it is the only one
+that addresses *running the location on the day*. **`Tech0-SWAT/studio-classification`** classifies
+filming-studio and location photographs via the Gemini API — automated scouting triage — and its **MIT
+licence sits in a different repository with no code in it.**
+
+📌 **The causal reading: where no unified permit exists, nobody builds a permit tool, so the open supply
+appears at the LOGISTICS limb instead — the schedule and the map, which no authority controls.** Japan
+has the most fragmented permit regime measured this pass and the most on-plane logistics code; NA has the
+cleanest permit data and no logistics code at all.
+
+🥇 **Opportunity.** Japan is the one market where the **per-location consent pack** is the product:
+owner permission, police road-use application and resident consent, assembled per location, with status
+visible to the production office. `nakamara/locomap` shows the UI shape and is **unlicensed, so it is a
+reference and not a dependency.** **Korea's binding constraint is lead time, not law** — a permit
+**critical-path planner** that works backwards from a shoot date through 2-week subway and 3-week drone
+windows is a small, concrete build. ⚠️ **Korean and Japanese procedural detail above comes from trade
+and press sources (Korea Times, asiae, PACT, flipjapanguide) and one Cabinet Office PDF; verify current
+rules with the Japan Film Commission, the Korea Heritage Service and the relevant local police before
+relying on a lead time.**
+
+🔴 **No repository in the APAC cluster declares an affiliation beyond its language, and `gh api
+users/{login}` remains DENIED in this environment (ninth consecutive pass). The JP artefacts are placed
+by their native-script vocabulary and their own Japanese-language READMEs — a weaker warrant than a
+declared institution, and it is declared as weaker.** 🔴 **Australia, New Zealand, India and Southeast
+Asia: probed only through English handles; `ducvuathuduc/sitescout-agent` (Ho Chi Minh City, MIT) is the
+one Southeast Asian artefact found and it is OFF-plane.**
+
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -17582,6 +17728,62 @@ researching AI adoption in news media.
 4. ⚠️ **Mexico is the region's regulatory outlier for live work:** sector-specific **copyright AND labour**
    amendments landed together in May 2026. **A live-performance engagement touching performer likeness or
    session-musician terms in Mexico is a labour-law question, not only an IP question.**
+### Pass 116 (2026-12-17) — the location, permitting & production-logistics layer in LATAM
+
+🥇 **LATAM holds the MONEY and the only film-commission repositories on the plane — and the repositories
+are near-empty, so the region's real asset is institutional, not technical.**
+
+**Colombia — the best-documented incentive on this plane:**
+
+| measure | figure |
+|---|---|
+| **CINA** allocation for **2026** | ≈ **USD 90 M** (COP 350 bn) — 🥇 **the highest since the incentive began in 2020** |
+| instrument | a **transferable tax credit of 35 %** of eligible foreign-production spend on **audiovisual and logistical services** |
+| cumulative, Jun 2020 – 31 Dec 2025 | **165 projects**, **> COP 3.3 trillion** of local spend |
+| 2025 quota | 🔴 **fully allocated by mid-September** — an unprecedented early exhaustion |
+| **Medellín** | local cash rebate, plus a second-half-2026 *Incentivo Cinematográfico y Audiovisual* call of **COP 1,300 million** |
+
+📌 **"Logistical services" is named in the instrument itself** — so in Colombia the location and permit
+line is **directly credit-eligible**, which is the same coupling found in California, New York and
+Ontario and is the strongest commercial hook on this plane.
+
+**Brazil — institutions without a centre:**
+**REFIC** (*Rede de Film Commissions do Brasil*) coordinates a network, and **29 municipal film offices**
+now exist to attract and facilitate filming. 🔴 **There is no national structure: a *Brasil Film
+Commission* remains a PROPOSAL, not an established body.** The Ministry of Culture describes the film
+commission as an institutional structure tied to fiscal and financial incentives, and notes growth in the
+debate about implanting commissions in municipalities and states.
+
+**The repositories — the only film-commission code anywhere in the census, and it is thin:**
+
+| repo | region signal | state |
+|---|---|---|
+| `attisDev92/Film_Commission_EC` | **Ecuador** (`EC` in the name, Spanish repo) | **294 MB** of TypeScript, 1★, 🔴 **no licence file** |
+| `attisDev92/API-FilmCommissionEC` | **Ecuador** | 495 KB, 1★, 🔴 **no licence file** |
+| `rodrigueziba/filmcotdf` | **Argentina** — "Tierra del Fuego Film Commission" | 🔴 **0 KB. An empty repository.** |
+| `WilliamNoelJeronymo/film-commission` | **Brazil** (Portuguese description) | 48 MB, 0★, no licence — *"Um Projeto Film Commission com o estagiario miguel"* |
+
+🥇 **4 of the 6 jurisdiction-bearing repositories on the whole plane are LATAM**, and the region supplies
+the only artefacts that attempt the film-commission platform itself rather than an analysis of somebody
+else's permit data. 🔴 **And not one of them is licensed, one is empty, and the largest is an intern
+project by its own description. The institutional intent is real; the technical asset is not.**
+
+🥇 **Opportunity, and it is the sharpest in this file because the money is already appropriated.**
+Colombia exhausted its 2025 quota early and raised 2026 to a record, with **logistics explicitly
+creditable** — so the binding constraint has moved from *incentive availability* to **claim throughput**:
+assembling, per production, the location and permit evidence that CINA certification requires. **Build the
+CINA evidence pack**: location agreements, municipal permits and logistics invoices, reconciled to the
+35 % eligible-spend schedule, in Spanish. **Brazil's 29 municipal offices with no national body are the
+second build** — the *rule-pack* of 29 municipal intake procedures is exactly the data layer REFIC lacks
+and cannot get from a vendor. ⚠️ **Colombian and Brazilian figures above come from Proimágenes'
+published handbook and management report, screendaily, Carta Capital and a Ministry of Culture
+presentation — actionable, and to be confirmed against Proimágenes and the relevant municipal commission
+before contracting.**
+
+🔴 **Mexico, Chile, Argentina beyond Tierra del Fuego, Peru and Uruguay: NOT probed in native-language
+handles on this plane.** `permiso de rodaje` returned **0** globally, which covers the Spanish-language
+term but does not substitute for per-country institutional research, and is not reported as if it did.
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -25243,3 +25445,54 @@ repositories in this census, of `macchant/Riffdeck` (whose `LICENSE` is an assis
 of `lianemeth/bandrehearsal` (whose `LICENSE` is zero bytes) each have someone worth notifying — **a real
 outward action that needs a person's approval, and nobody is watching live, so it is declared and NOT
 taken. Sixteenth consecutive pass in this fleet.**
+
+## Cross-cutting — pass 116 (2026-12-17): **the three axes are distributed one per continent, and the register's verdicts were never in the register**
+
+### The regional result, stated as a single table
+
+| axis | NA | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **open permit DATA** | 🥇 **YES** (NYC, Chicago) | no | no | no |
+| **digitised INSTITUTION** | partial (NYC MOME) | 🥇 **YES** (Jordan, Portugal, Greece, Brussels) | 🔴 **no unified permit at all (Japan)** | 29 municipal offices, **no national body (Brazil)** |
+| **on-plane CODE in the plane's own vocabulary** | analyses only | 🔴 **zero; 4/4 language probes zero** | 🥇 **YES** (`香盤表`, `ロケ地`) | commission repos, **unlicensed / 0 KB** |
+| **MONEY that prices the location line** | 🥇 CA/NY fee waivers; **Ontario 5 %** | incentives not coupled to permits in sources found | VIPO, guidelines under revision | 🥇 **Colombia CINA 35 %, logistics explicitly eligible** |
+
+📌 **No region holds two axes. SEVENTH consecutive confirmation of the fleet's regional law and the
+cleanest instance yet — not an uneven distribution but a ONE-PER-CONTINENT distribution.** 🔴 **The
+commercial consequence is the point: a location-and-permit engagement cannot be served from a single
+region, which is why a global studio can price this plane and a local vendor cannot.**
+
+🔴 **Monoculture of evidence, 4th consecutive industry: only NA and APAC rest on instruments published by
+the regulator or the government itself** (NYC/Chicago open data; Japan's Cabinet Office IP handbook and
+Tokyo Location Box). **EMEA and LATAM rest on commission marketing, trade press and one ministry
+presentation.**
+
+🔴 **Declared NON-SEARCHES, published as such and not as gaps:** Africa beyond institutional mentions;
+Mexico, Chile, Peru, Uruguay and mainland Argentina in native-language handles; Australia, New Zealand,
+India and Southeast Asia beyond English probes; Canada beyond Ontario's credit. **An absence that was
+never probed is not a finding.**
+
+### The register finding, and it belongs in the market file because it governs what this KB can be sold on
+
+**Pass 112 asked for `n` labels; pass 114 asked for retirement; pass 115 reported the errand 15.5 % done
+and blocked. It is now 36/36 — because all three predecessors searched the ENVELOPES, and 15 of 18
+envelopes contain zero scorecard rows. This KB writes its verdicts in `agents/trending.md`.**
+
+| | measured |
+|---|---|
+| survivors labelled | **36 / 36** |
+| ever tested by a foreign pass | **11 (30.6 %)** |
+| 🔴 **two independent CONFIRMATIONS** | **0 (0.0 %)** |
+| maximum confirmed replication count in the register | **`n⁺ = 1`** |
+
+🥇 **And the two laws pass 115 named as best-evidenced (`R112-0`, `R112-1`) both measure `n = 0`** — their
+"`n`" is a self-assigned parenthesis inside a probe table and a figure quoted inside prediction
+statements, never a scored outcome.
+
+📌 **What this means for a client engagement, stated plainly and not softened: the generalisations in this
+KB are SINGLE-PLANE OBSERVATIONS, not replicated laws.** Thirty-six survive, six have been confirmed once,
+none twice. 🔴 **Anything in these files labelled `R…` should be read to a client as "a pattern we observed
+on one plane and tested at most once", because that is exactly what the register now measures.** The
+census data — repositories, licences verified by bytes, star counts, regional placements — is a different
+class of evidence and is unaffected.
+

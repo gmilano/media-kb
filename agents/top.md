@@ -10448,3 +10448,86 @@ change between versions — so the consolidation is real but not yet bankable.**
 📌 **Three for three: every instrument this pass pointed at the plane was broken in a different
 direction, and all three were found by checking the instrument against a case it should obviously have
 got right. The medium is still the least-audited part of this KB.**
+
+## Pass 116 (2026-12-17) — the location-scouting, film-permitting & production-logistics plane: **the agent layer is four MIT repositories that each cover a different limb, and the best one turns a scout's 360° panorama into shots**
+
+**Plane.** Getting a production legally onto a real-world location: **finding** it, **capturing** it for
+the director, **obtaining the permit** from whoever controls the street, and **running the location on
+the day**. The operator is the **location manager, the production office or the film commission** — not
+the director, not the editor.
+
+**Why this plane, and the probe set is attached because `115-O1` says it must be.** Scanned fresh over
+**27 files / 105,337 lines / 8,880,768 chars**; pass 112's shelf is empty and `115-O1` established that a
+shelf entry inherits the probe set that made it. **22 of 24 probes returned ZERO**, including the plane's
+own name in four languages:
+
+| probe | hits | | probe | hits |
+|---|---|---|---|---|
+| `location scout` | **0** | | `permit portal` | **0** |
+| `film permit` | **0** | | `location library` | **0** |
+| `filming permit` | **0** | | `scouting` | **0** |
+| `location release` | **0** | | `permiso de rodaje` | **0** |
+| `film office` | **0** | | `autorisation de tournage` | **0** |
+| `production permit` | **0** | | `Drehgenehmigung` | **0** |
+| `location manager` | **0** | | `ロケハン` | **0** |
+| `recce` | **0** | | `ロケ地` | **0** |
+| `tech scout` | **0** | | `location contract` | **0** |
+| `location database` | **0** | | `street closure` | **0** |
+| `location agreement` | **0** | | `FilmLA` | **0** |
+| `film commission` | 5 | | `location fee` | 1 |
+
+🔴 **The two non-zero probes are six incidental mentions and were read before the plane was spent**: a
+film commission appears as an **actor** on the production-safety plane (pass 79), the carbon plane
+(pass 26) and the tax-incentive material — never as the subject. **The plane itself has never been
+censused.**
+
+### The agent layer — 4 MIT artefacts, and not one covers two limbs
+
+| Agent | Repo | License | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| 360 Scout to Film Consistency | [Alvinvision/360-Scout-to-Film-Consistency](https://github.com/Alvinvision/360-Scout-to-Film-Consistency) | **MIT** (1,064 B, **v18 `859`/`ff77843f5056`** verified) | 8 | 2026-11-02 | Takes a 2:1 equirectangular panorama shot by a scout and extracts overlapping perspective views inside ComfyUI, so every shot in a sequence is derived from **one real capture of one real place**. *"Scout Once. Create Every Shot."* **The most-starred artefact on the plane and the only alive permissive one** |
+| chicago-filming | [16arsal/chicago-filming](https://github.com/16arsal/chicago-filming) | **MIT** (1,064 B, **v18 `859`/`ff77843f5056`** verified) | 0 | 2026-12-05 | A **skill for Claude Code and Codex** that looks up film and TV shoots planned on Chicago streets. 🥇 **The plane's only agent-native artefact: the permit layer reached as a tool call rather than as a dashboard** |
+| nycsets | [kjhealy/nycsets](https://github.com/kjhealy/nycsets) | **MIT by BYTES** (`LICENSE.md` 1,071 B → **v18 `859`/`ff77843f5056`**; API says `NOASSERTION`) | 0 | 2026-12-15 | NYC film-permit data packaged for R. ⚠️ **See the `NOASSERTION` finding below — this repo ships two licence files and GitHub read the wrong one** |
+| studio-classification (licence half) | [RIDLEYsan/studio-classification](https://github.com/RIDLEYsan/studio-classification) | **MIT** (1,066 B, **v18 `859`/`ff77843f5056`** verified) | 0 | 2025-08-28 | 🔴 **1 KB: a README and a LICENSE, and NO CODE.** The working Gemini classifier for filming-studio and location photographs lives in its unlicensed twin — see below |
+
+### 🥇🥇 The licence and the code are in different repositories
+
+`RIDLEYsan/studio-classification` is **MIT and 1 KB**. `Tech0-SWAT/studio-classification` is **4 KB of
+Python, no licence file**, same name, same description (*撮影スタジオ・ロケ地物件の画像分類スクリプト*
+— image classification of filming studios and location properties, via the Gemini API), **same push date
+(2025-08-28)**. File probes confirm it: the MIT repo has `README.md` + `LICENSE` and no `requirements.txt`;
+the unlicensed repo has `README.md` + `requirements.txt` and no `LICENSE`.
+
+📌 **A census that reads licences publishes the MIT shell; a census that reads code publishes the
+unlicensed twin. Both rows would be true and both would be useless. The honest row names the PAIR**, and
+the engagement consequence is concrete: the only automated location-photo classifier on this plane is
+**not incorporable**, and the thing that is incorporable is an empty directory.
+
+### 📜 The licence shape of the plane, by BYTES and not by metadata
+
+**14 strictly on-plane artefacts, 28★ in total.** 🔴 **9 of 14 = 64.3 % ship NO licence file at all**,
+confirmed by fetching bytes on `main` and `master` across six filenames — replicating `healthcare` `c44`'s
+**81.3 %** and holding pass 115's `115-P6` floor for a second plane. Permissive **count** share **4 / 14 =
+28.6 %**; permissive **★-mass** share **8 / 28 = 28.6 %**. ⚠️ **The two shares being equal to one decimal
+place is ARITHMETIC COINCIDENCE on a 14-row table, is declared as such, and NO law is coined from it** —
+pass 113 established that the modal licence of a small table is not a robust statistic.
+
+🔴 **And 15★ of the 28 — 53.6 %, the single largest holding on the plane — sit in `datanews/film-permits`,
+a dump of NYC permits for 2011–2015 whose last push was 2016-02-22.** Strip it and the plane holds **13★
+across 13 live artefacts.**
+
+### 🔴 `Ramo212121/diyarbakir-sinema-ofisi` — the metadata says `NOASSERTION`, the bytes say ALL RIGHTS RESERVED
+
+**Licence-metadata disagreement, ELEVENTH consecutive industry** — and the worst direction yet recorded.
+The API returns `NOASSERTION`, which reads as *unknown, possibly usable*. The 726-byte `LICENSE` reads:
+
+> Copyright (c) 2026 Ramazan Karahan and Diyarbakır Sinema Ofisi. **All rights reserved.** … **No
+> permission is granted to copy, modify, distribute, sublicense or use any part of this repository, in
+> whole or in part, for any other purpose** without prior written permission … The Diyarbakır Sinema
+> Ofisi name and logo, the photographs, the film posters and all written content are the property of
+> Diyarbakır Sinema Ofisi or their respective rights holders, **and are not licensed for any use.**
+
+`norm_v18` returns `None` on it, correctly refusing to treat it as an MIT grant. 📌 **This is the only
+institutional film-office codebase in EMEA (341 MB of JavaScript, the largest artefact on the plane) and
+it is the least usable thing in the census. An engagement that reads the API field and plans to fork it
+has planned a copyright infringement.**

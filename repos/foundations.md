@@ -11484,3 +11484,53 @@ only Crumar tooling) and `dguedry/stagerig` (the second plugin host) are **all a
 five are invisible to a star-ordered census.** 📌 **Fifteenth consecutive run of this errand and its
 largest payout yet: five of the nine most distinctive artefacts in this census would not have been
 found without it.**
+
+## Pass 116 (2026-12-17) — foundations for the location-scouting, film-permitting & production-logistics plane: **there is no foundation, and the substitute is a geospatial agent written for retail siting in Ho Chi Minh City**
+
+**The honest finding first: this plane has NO foundational layer of its own.** There is no open permit
+schema, no location-data interchange format, no shared scouting substrate — nothing standing to the
+location manager as OpenTimelineIO stands to the edit bay or as IIIF stands to the archive. **14 strictly
+on-plane artefacts, 28★, and the four permissive ones are each a leaf, not a base.**
+
+**What exists instead, and it is worth more than a thin foundation would be:**
+
+| repo | license | ★ | last push | why it is the substitute |
+|---|---|---|---|---|
+| [ducvuathuduc/sitescout-agent](https://github.com/ducvuathuduc/sitescout-agent) | **MIT** | 3 | **2026-12-07** | 🥇 **OFF-PLANE and structurally exact.** An agent for siting small businesses in Ho Chi Minh City: resolves an area, draws **walking catchments**, counts competitors and demand points, measures drive access and **ranks candidate sites** — asked in English or Vietnamese. 🔴 **Every reported figure carries a `[Tn]` reference back to the request that produced it.** That is the evidence discipline a location recommendation needs, already implemented, under MIT. The domain is retail; the engine is location scoring |
+| [Alvinvision/360-Scout-to-Film-Consistency](https://github.com/Alvinvision/360-Scout-to-Film-Consistency) | **MIT** (`859`/`ff77843f5056`) | 8 | 2026-11-02 | The only on-plane permissive artefact that is alive. Turns **one** equirectangular capture into the whole shot sequence, so the scout's day of work becomes the previs |
+| [kjhealy/nycsets](https://github.com/kjhealy/nycsets) | **MIT by bytes** | 0 | **2026-12-15** | The permit **data** layer, packaged and versioned rather than scraped per project |
+| [16arsal/chicago-filming](https://github.com/16arsal/chicago-filming) | **MIT** (`859`/`ff77843f5056`) | 0 | 2026-12-05 | The permit **lookup** layer, and the only one shaped as a tool call |
+
+### 🔴 The four zeros, stated as measurements and not as absences of effort
+
+| what was probed for | probes | result |
+|---|---|---|
+| a permit **interchange schema** | `permit portal`, `location release`, `location agreement`, `location contract` | **0 / 4** |
+| a **location data** standard | `location database`, `location library` | **0 / 2** |
+| EMEA **native-language** supply | `permis de tournage`, `Drehgenehmigung`, `permiso de rodaje`, `comissão de filmagem` | **0 / 4** |
+| a **film-office** codebase that is usable | `film office` (639 results) | 🔴 **8/8 of head is BOX office** |
+
+📌 **The absence of a schema is not neutral here: the permit is the one artefact on this plane that is
+issued by a different authority in every city, so the layer that does not exist is precisely the layer
+that would make the rest portable.** A production shooting in four cities fills four unrelated forms, and
+no open artefact in this census reduces that to one.
+
+### 📜 MIT byte-constant — `norm_v18` reproduced, denominator declared and NOT inflated
+
+The committed function at `compose/patterns.md` `P63` gives canonical MIT = **859 / `ff77843f5056`**.
+**This plane has exactly THREE MIT licence files. All three were fetched and all three reproduce the
+constant**, from a raw range of **1,064–1,071 B**:
+
+| file | raw bytes | `norm_v18` |
+|---|---|---|
+| `16arsal/chicago-filming` `LICENSE` | 1,064 | **859 / `ff77843f5056`** ✅ |
+| `kjhealy/nycsets` `LICENSE.md` | 1,071 | **859 / `ff77843f5056`** ✅ |
+| `RIDLEYsan/studio-classification` `LICENSE` | 1,066 | **859 / `ff77843f5056`** ✅ |
+| `kjhealy/nycsets` `LICENSE` | **42** | **`None`** ✅ correctly refuses — the R metadata stub |
+| `Ramo212121/diyarbakir-sinema-ofisi` `LICENSE` | 726 | **`None`** ✅ correctly refuses — all rights reserved |
+
+🔴 **Scored 3/3 on a denominator of 3. No tenth file was simulated to make the table look fuller**, and
+the two `None` rows are reported as successful refusals rather than dropped. ⚠️ **`norm_v18`'s companion
+check (c) — probe `.md` and lowercase variants — is the single step that found `nycsets`'s real grant;
+without it the plane's data layer is published as unlicensed.**
+

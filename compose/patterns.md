@@ -17309,3 +17309,111 @@ is exactly what makes an agent useful here and also what makes the naive design 
 📌 **The transferable point: on a plane with no integration boundary, the agent's correct position is
 BESIDE the real-time path, never inside it — and the only artefact that found that position has no
 licence, which is this plane in one sentence.**
+
+## Pattern 346 — The jurisdiction rule-pack: ship the part no commission can buy (Global; the plane's one reusable public good)
+
+**The gap, measured.** Eight platforms serve this plane (`verticals/solutions.md`) and **not one is open**.
+Four are public bodies that each commissioned a bespoke permit system against a different legal regime.
+The regimes differ in **content** and are identical in **SHAPE**: intake → route to the agencies with
+jurisdiction → collect approvals → issue → log.
+
+**The recipe.**
+1. **Engine:** [`ducvuathuduc/sitescout-agent`](https://github.com/ducvuathuduc/sitescout-agent) (**MIT**,
+   3★, pushed 2026-12-07) — area resolution, walking catchments, competitor/demand counts, drive access
+   and candidate ranking, already built and already **citing every figure back to the request that
+   produced it** (`[Tn]` references). Domain is retail siting; **the engine is location scoring and ports
+   unchanged.**
+2. **Tool surface:** [`16arsal/chicago-filming`](https://github.com/16arsal/chicago-filming) (**MIT**,
+   `859`/`ff77843f5056`) — the shape of a permit lookup exposed as a **Claude Code / Codex skill** rather
+   than a dashboard. Copy the shape, widen the city.
+3. **Data layer:** [`kjhealy/nycsets`](https://github.com/kjhealy/nycsets) (**MIT by bytes** — see the
+   `NOASSERTION` finding in `intel/trends.md` Trend 389) for NYC, Chicago's open permit feed beside it.
+4. **The rule-pack itself — the deliverable:** per city, a data file holding the **routing table** (which
+   agencies have jurisdiction over street, park, transit, pyrotechnics, drone), the **attachment
+   schedule**, and the **statutory clock**. Rules as DATA, never as code.
+5. **Do NOT fork** [`Ramo212121/diyarbakir-sinema-ofisi`](https://github.com/Ramo212121/diyarbakir-sinema-ofisi):
+   its API field says `NOASSERTION` and its 726 bytes say **all rights reserved**.
+
+**Why it sells.** The platform is the part the commissions already bought. The rule-pack is the part that
+is different in every city and therefore the part none of them can buy. 🔴 **And it is the only artefact
+on this plane that gets more valuable with each jurisdiction added, which is the test of a public good.**
+
+## Pattern 347 — The permit-to-incentive evidence bridge (North America; the build with statutory money behind it)
+
+**Why here.** California **waives permit fees** inside a 35–50 % tiered credit, New York waives them
+alongside a sales-tax exemption and a **$100 M** independent credit whose window opened **12 Jan 2026**,
+and **Ontario makes location fees eligible up to 5 % of qualifying expenditure**. ⇒ **The permit record is
+already an input to an incentive claim.** The production assembles that evidence by hand from systems
+that do not export it.
+
+**The recipe.** `kjhealy/nycsets` (**MIT**) as the NYC ingest → reconcile permit records against the
+production's own location-fee ledger → emit the schedule an incentive auditor accepts, with each line
+citing the permit that evidences it. **Colombia's CINA names "logistical services" as eligible, so the
+same bridge re-points at Proimágenes with the schedule translated, not rebuilt** (Pattern 348).
+
+**Guard.** The proposed **federal 20–30 % stackable** credit is a **September 2026 proposal, not law** —
+it must not appear in a deliverable as an entitlement.
+
+## Pattern 348 — The CINA evidence pack (LATAM; the constraint has moved from money to throughput)
+
+**Why now.** Colombia allocated ≈ **USD 90 M** to CINA for 2026, the highest since 2020, after the **2025
+quota was fully allocated by mid-September**. The instrument is a **transferable 35 % credit on eligible
+audiovisual and logistical services**. ⇒ 📌 **The binding constraint is no longer whether incentive exists;
+it is claim throughput.**
+
+**The recipe.** Location agreements + municipal permits + logistics invoices → reconciled to the 35 %
+eligible-spend schedule → delivered in Spanish, per production. Build it on the Pattern 346 rule-pack with
+**Colombian municipal intake procedures as the first pack**, and **Brazil's 29 municipal offices as the
+second** — REFIC coordinates a network with **no national body**, so the 29-procedure rule-pack is the data
+layer it cannot obtain from a vendor.
+
+**Guard.** 🔴 Every figure here is from Proimágenes' published handbook and management report, screendaily
+and a Ministry of Culture presentation. **Confirm against Proimágenes before contracting**, and do not
+represent the *Brasil Film Commission* as existing — it is a proposal.
+
+## Pattern 349 — The per-location consent pack and the lead-time critical path (APAC; built because no permit exists)
+
+**Why here.** 🔴 **Japan has no unified nationwide film permit**: a production needs permission from each
+location's owner or manager, **plus** local police approval, **plus** resident consent, and a road shoot
+needs a **road-use permit from the police chief**. The government's own IP handbook names *"low
+predictability regarding permits and licenses"* as an outstanding issue. **Korea's constraint is a clock
+instead of a law**: subway ≈ **2 weeks**, Seoul drone ≈ **3 weeks**, and the Korea Heritage Service's
+heritage-site guidelines require **on-site safety personnel** and a **damage-prevention pledge** while
+being explicitly *"more of a guideline in nature"*.
+
+**The recipe.** (a) **Japan — the consent pack**: per location, assemble owner permission, police
+road-use application and resident consent, with status visible to the production office.
+[`nakamara/locomap`](https://github.com/nakamara/locomap) (ロケ進行マップ — shares the **香盤表** and shoot
+progress on a map) shows the UI shape; 🔴 **it has NO licence file, so it is a reference and NOT a
+dependency.** (b) **Korea — the critical-path planner**: work backwards from the shoot date through each
+authority's statutory window, and surface the date after which a subway or drone shot is unobtainable.
+
+**Why nobody has built it.** 📌 **Where no unified permit exists, nobody builds a permit tool — the open
+supply appears at the LOGISTICS limb instead, which no authority controls.** That is why APAC holds the
+plane's only vocabulary-native code and its weakest rule at the same time.
+
+## Pattern 350 — The two-repository licence check, and the `.md` probe that decides whether your data layer is usable (Global; 5 minutes, and it changed two rows this pass)
+
+**Two failures this plane produced, both invisible to a metadata census:**
+
+1. **Licence and code in different repositories.** `RIDLEYsan/studio-classification` is **MIT and 1 KB** —
+   a README and a LICENSE, **no code**. Its twin `Tech0-SWAT/studio-classification` is **4 KB of working
+   Gemini classifier with no licence**. Same name, same description, same push date. ⇒ **Before
+   publishing an MIT row, check the repository contains code**: probe `requirements.txt` /
+   `package.json` / a source file, not just `LICENSE`. A 1 KB `size` field is the cheap tell.
+2. **`NOASSERTION` caused by a valid metadata stub.** `kjhealy/nycsets` ships a **42-byte** `LICENSE`
+   (`YEAR: 2026` / `COPYRIGHT HOLDER: …` — the standard R convention) **and** a **1,071-byte**
+   `LICENSE.md` with the real MIT grant. GitHub read the stub. ⇒ **Always probe `.md`, lowercase and
+   `LICENCE` variants**, then run `norm_v18`: it returns **`None`** for the stub and
+   **`859`/`ff77843f5056`** for the grant, so the two are separated mechanically rather than by judgement.
+
+**The check, in order.** `search/repositories` with `repo:owner/name` → read `size` (1 KB ⇒ suspect a
+shell) → fetch `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`, lowercase, on **both**
+`main` and `master` → **verify the HTTP code before trusting the bytes** → `norm_v18` each one → publish
+the licence the BYTES support, and name the file it came from.
+
+**What it caught this pass.** `nycsets` moved from *unlicensed* to **MIT** (it is the plane's permit-data
+layer), and `diyarbakir-sinema-ofisi` moved from `NOASSERTION` to **all rights reserved** (it is the
+plane's largest artefact). 🔴 **Two rows, opposite directions, both wrong in the metadata, both decided
+by 726 and 42 bytes.**
+

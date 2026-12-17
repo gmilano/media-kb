@@ -5943,3 +5943,46 @@ Recorded as **census decisions**, not silently dropped:
 | `sandiz/rs-manager` (55★) · `xlzipx/clone-hero-chart-manager` (50★) | **OFF-PLANE — rhythm games** | Rocksmith and Clone Hero setlists are game content. |
 | `mlenzen/collections-extended` (47★, Apache-2.0) | **OFF-PLANE — homograph** | A Python `setlist` is a data structure (unique list / indexed set). |
 | `mattasolik-design/nmc-public-assets` | **OFF-PLANE — worship, already censused** | Church social-post graphics. The house-of-worship presentation plane was censused by an early pass (`OpenLP` 10, `FreeShow` 8). |
+
+## Pass 116 addendum (2026-12-17) — the location & permitting platform layer: **120+ film offices run on proprietary SaaS and the open-source alternative does not exist**
+
+This is the Odoo question for the location-and-permit plane, and the answer is the bluntest in this file:
+**there is no open-source film-office platform at all.** The layer is served by a small number of
+proprietary vendors, and the institutions buying them are **public bodies** — which is what makes the gap
+commercially interesting rather than merely unfortunate.
+
+| Platform | Vendor / owner | Open? | What it does | Status |
+|---|---|---|---|---|
+| **Reel-Scout** | Reel-Scout, Inc. (US) | 🔴 **Proprietary** | Film-office platform: **location library**, production tracking, crew and vendor directories, reporting | Its site claims **120+ film offices worldwide**; a trade award is listed for 2026. ⚠️ **Category-leader claims are self-reported vendor marketing, not independent** |
+| **Location Pro** | Location Pro (US) | 🔴 **Proprietary** | Location scouting, directory management, **permit workflows with multi-agency routing**, project tracking | Active; sold to commissions and agencies |
+| **FilmApp** | FilmApp | 🔴 **Proprietary** | Municipal permitting: producers apply for **road closures, pyrotechnics and state-park access through one digital interface** | Named by a third-party guide alongside Reel-Scout; ⚠️ **no first-party source found in this pass — flagged, not asserted** |
+| **Film Permits** | film-permits.com | 🔴 **Proprietary** | Permit service | Active |
+| **Royal Film Commission – Jordan portal** | RFC Jordan (public body) | 🔴 Not published | Unified online portal for **filming permits and location-scouting requests** | 🥇 Commission reports pilot turnaround fell from **~10 working days to under 5**. ⚠️ **A pilot result, explicitly not a guaranteed timeline** |
+| **Filmar em Portugal simulator** | Portugal Film Commission (public body) | 🔴 Not published | Simulator for **filming licence / authorisation requests** | Active |
+| **LOCATE** | Hellenic Film Commission (public body) | 🔴 Not published | Digital application system for filming in Greece | Runs **February–October**; 🔴 **for 2026, exceptionally, April–October** |
+| **NYC permit system + Hot Spot Map** | NYC MOME (public body) | 🔴 System closed, 🟢 **DATA open** | Online permit application; applicants check the **Film Office Hot Spot Map** before applying | Active; MOME states it continues to *simplify applications and eliminate unnecessary permitting burdens* |
+
+### 🥇🥇 The structural fact worth selling
+
+**Four of the eight rows above are PUBLIC BODIES that commissioned bespoke digital permit systems, and
+not one of them published the code.** Each built the same object — an application form, a multi-agency
+routing table, a status tracker and a location library — against a *different* legal regime, and each
+paid for it alone.
+
+📌 **This is the clearest reusable-public-good gap this file has recorded.** The plane's regimes differ in
+their *content* (what you must attach, who must countersign) but are **identical in their SHAPE**: intake
+→ route to the agencies with jurisdiction → collect approvals → issue → log. **A permissively-licensed
+reference implementation of that shape, with the jurisdiction's rules as data rather than as code, is a
+product that eight buyers in this table would each have preferred to a bespoke build.**
+
+🟢 **The honest substitute to propose this quarter**, in the shape this file has used since pass 92:
+**do not propose a platform.** Propose the **jurisdiction rule-pack** — the per-city routing table and
+attachment schedule expressed as data — on top of `ducvuathuduc/sitescout-agent`'s MIT geospatial engine
+(`repos/foundations.md`) and `16arsal/chicago-filming`'s tool-call shape. The platform is the part the
+commissions already bought; **the rule-pack is the part none of them can buy, because it is the part that
+is different in every city.**
+
+⚠️ **Vendor-claim hygiene: every "industry benchmark", "global leader" and "120+ offices" figure in the
+table above comes from the vendor's own marketing. They are published because they size the layer and
+marked because nothing independent corroborates them.**
+

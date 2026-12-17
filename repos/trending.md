@@ -10,6 +10,65 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 116: **the plane's live population is invisible to a star census, and the register's verdicts were never in the register**
+
+**Plane:** location scouting, film permitting & production logistics. **Scanned fresh** (22/24 probes
+zero, probe set published in `agents/top.md`), not taken off pass 112's exhausted shelf.
+
+### The infrastructure census, by BOTH sorts — and they do not overlap
+
+| repo | ★ / forks | licence (by bytes) | last push | size | what it is |
+|---|---|---|---|---|---|
+| [Alvinvision/360-Scout-to-Film-Consistency](https://github.com/Alvinvision/360-Scout-to-Film-Consistency) | 8 / 3 | **MIT** `859`/`ff77843f5056` | 2026-11-02 | 17.9 MB | 360° scout panorama → overlapping perspective shots in ComfyUI |
+| [Ramo212121/diyarbakir-sinema-ofisi](https://github.com/Ramo212121/diyarbakir-sinema-ofisi) | 3 / 0 | 🔴 **ALL RIGHTS RESERVED** (726 B) | 2026-11-01 | **341 MB** | Diyarbakır Cinema Office site: location scouting + filming permits |
+| [attisDev92/Film_Commission_EC](https://github.com/attisDev92/Film_Commission_EC) | 1 / 1 | **none** | 2026-05-08 | **294 MB** | Ecuadorian film-commission platform (TypeScript) |
+| [attisDev92/API-FilmCommissionEC](https://github.com/attisDev92/API-FilmCommissionEC) | 1 / 1 | **none** | 2025-05-09 | 495 KB | its API half |
+| [kjhealy/nycsets](https://github.com/kjhealy/nycsets) | 0 / 0 | **MIT by bytes** (`LICENSE.md`) | **2026-12-15** | 7.3 MB | NYC film-permit data as an R package |
+| [16arsal/chicago-filming](https://github.com/16arsal/chicago-filming) | 0 / 0 | **MIT** `859`/`ff77843f5056` | 2026-12-05 | 596 KB | Claude Code / Codex skill for Chicago street shoots |
+| [nakamara/locomap](https://github.com/nakamara/locomap) | 0 / 0 | **none** | 2026-11-18 | 116 KB | ロケ進行マップ — shares the 香盤表 and shoot progress on a map |
+| [Tech0-SWAT/studio-classification](https://github.com/Tech0-SWAT/studio-classification) | 0 / 0 | **none** | 2025-08-28 | 4 KB | Gemini classifier for studio / location photographs |
+| [RIDLEYsan/studio-classification](https://github.com/RIDLEYsan/studio-classification) | 0 / 0 | **MIT** `859`/`ff77843f5056` | 2025-08-28 | **1 KB** | 🔴 the same project's LICENCE, with no code |
+| [shudai777/kouban](https://github.com/shudai777/kouban) | 0 / 1 | **none** | 2026-08-28 | 46 KB | 撮影香盤表 Generator |
+| [rahullshinde/Group_72_Conversational_AI](https://github.com/rahullshinde/Group_72_Conversational_AI) | 0 / 0 | **none** | 2026-12-10 | 11.3 MB | Film Production Location and Permit Coordination Assistant |
+| [datanews/film-permits](https://github.com/datanews/film-permits) | 15 / 3 | **none** | 🔴 **2016-02-22** | 1.9 MB | NYC film permits 2011–2015 — **dead, and 53.6 % of the plane's ★** |
+| [michele-schultz/nyc_film_tv_prod_boom](https://github.com/michele-schultz/nyc_film_tv_prod_boom) | 0 / 0 | **none** | **2026-12-16** | 8.1 MB | NYC permit + spending analysis |
+| [asiyerr/film-permit-pulse](https://github.com/asiyerr/film-permit-pulse) | 0 / 0 | **none** | **2026-12-15** | 403 KB | NYC permit analysis |
+
+**14 rows, all 14 re-verified present through the `repo:` existence gate AFTER writing** (pass 109's URL
+hygiene errand, executed a seventeenth time). **28★ in total.**
+
+### 🥇🥇 The population `sort=stars` cannot see is the entire live plane
+
+**By ★** the head is a repository whose last commit predates the current US administration by two terms.
+**By `updated`** the head is five NYC permit analyses pushed in the last three weeks, **every one at 0★**,
+and the two MIT artefacts that matter are both in that set. 🔴 **Zero overlap between the two heads.**
+
+📌 **`R110-4` — demoted by pass 115 for want of a foreign verdict — is confirmed here for the first time,
+by the pass that also proved the demotion machinery was reading the wrong file.** The two findings are
+the same finding: **the verdict was always being produced, and never being written where the register
+could see it.**
+
+⚠️ `healthcare` `c45`'s inherited errand — *census by `sort=updated`, not only `sort=stars`* — is executed
+for a **sixteenth** consecutive time, and this is the plane where skipping it would have cost the most:
+**the entire permissive, maintained, agent-native layer has 0★ and is invisible to a star census.**
+
+### 🔴 The star:fork synthetic detector, and an honest null
+
+`R103`'s detector flags repositories whose forks approach or exceed their stars. On this plane:
+`Dbar2/basement-ready` is **11★ / 12 forks** — forks exceed stars. ⚠️ **It is OFF-PLANE and the detector
+is not what excludes it**: the repository is a pun (*"film your basement"* — it tests whether a basement
+can become a legal second home), caught by reading the description, not by the ratio. **Among the 14
+strictly on-plane rows the detector fires ZERO times**, and that is published as a null result rather
+than omitted: `shudai777/kouban` (0★/1f) and the `attisDev92` pair (1★/1f) are low-count, not synthetic.
+
+### 🔴 Dead and empty, measured
+
+**`rodrigueziba/filmcotdf`** ("Tierra del Fuego Film Commission") is **0 KB** — a name and nothing else.
+**`Eito-web/koubannhyou_sisakudannkai_G`** is **0 KB**. **`datanews/film-permits`** has not been pushed in
+**ten years and ten months**. 📌 **Three of the plane's most evocative repository names resolve to an
+empty directory or a decade-old dump, and all three are reachable from a probe that looks productive.
+Name-level censusing on this plane returns artefacts that do not exist.**
+
 ## 2026-12-16 — pass 115: **the population `sort=stars` cannot see supplied five of the nine most distinctive artefacts, and the plane's foundation is one vendor's to grant**
 
 **Plane:** the gig-execution plane (setlist · click/backing playback · per-song patch change), taken off

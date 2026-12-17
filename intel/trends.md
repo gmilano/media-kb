@@ -13857,3 +13857,93 @@ pass 114's rule literally would have struck 62 % of this KB's laws while truthfu
 was *"retired at n ≤ 1"*. 🔴 **And the audit instrument was itself contaminated by a real statute — the
 fifteenth consecutive pass in which this KB's sharpest finding is a defect in its own measuring
 equipment.**
+
+## Pass 116 (2026-12-17) — trends on the location-scouting, film-permitting & production-logistics plane
+
+### Trend 387 — ★★★ The industry's own vocabulary can be captured by the industry's own other word
+
+`film office` returns **639 repositories and 8 of the top 8 are BOX-office analytics.** Not one is a film
+office.
+
+**Third consecutive pass to measure semantic capture, and the capturing agent is a different species each
+time:**
+
+| pass | captured term | captured by | species |
+|---|---|---|---|
+| 114 | an industry term | the **AI boom** | current hype cycle |
+| 115 | `click track` | **click analytics** | a twenty-year-old adjacent field |
+| **116** | **`film office`** | **`box office`** | 🥇 **a COLLOCATION inside the same industry** |
+
+📌 **So semantic capture is not an artefact of hype and not an artefact of an adjacent discipline. The
+industry can capture its own vocabulary from itself, and domain expertise in the query is no protection —
+`film office` is exactly what a film-office specialist would type.** 🔴 **The operational rule: a two-word
+industry probe must be checked against the OTHER collocation of its own head noun before its count is
+believed.**
+
+⚠️ **A fourth species found in the same sweep and recorded here because it is new to this KB: CROSS-LANGUAGE
+HAN COLLISION.** The Japanese `香盤表` (shooting schedule) returns **Hong Kong property listings**, because
+`香` and `盤` are shared with `香港` and `放盤`. **Not a handle, not a common word, not an acronym, not a
+collocation — two languages sharing a writing system.** The heritable rule from `R109`'s handle ladder does
+not cover it, and no word-bounding fixes it.
+
+### Trend 388 — ★★★ On this plane the live population has zero stars, and a star census returns a decade-old corpse
+
+| census | head |
+|---|---|
+| `sort=stars` | `datanews/film-permits` — **15★, last push 2016-02-22** |
+| `sort=updated` | five NYC permit analyses from the last three weeks, **all 0★** |
+
+**Zero overlap.** **15★ of the plane's 28★ — 53.6 % — sit in that one dead repository.** Strip it and the
+plane is **13★ across 13 live artefacts**, and the single permissive, maintained, agent-native artefact
+(`16arsal/chicago-filming`) has **0★**.
+
+📌 **`R110-4` gets its first foreign verdict here, one pass after being demoted for never having had
+one.** ⇒ 🔴 **The deeper reading, and it is about the register rather than the plane: this KB's passes
+have been PRODUCING verdicts and writing them somewhere the register cannot read. The demotion machinery
+and the confirmation were running in the same building and never met.** See `agents/trending.md`
+HEADLINE 1.
+
+### Trend 389 — ★★★ A third cause of `NOASSERTION`: present, valid, and not a licence
+
+`kjhealy/nycsets` ships a **42-byte** `LICENSE` reading only `YEAR: 2026` / `COPYRIGHT HOLDER: Kieran
+Healy`, **and** a **1,071-byte** `LICENSE.md` carrying the real MIT grant. GitHub read the stub.
+
+**The 42-byte file is not malformed — it is the standard R convention**, where `DESCRIPTION` declares
+`License: MIT + file LICENSE` and the file supplies only the year and holder.
+
+| cause | this KB's prior taxonomy | mechanism |
+|---|---|---|
+| 1 | file **ABSENT** | nothing to read |
+| 2 | file **MIS-NAMED** / non-OSI rider in prose | detector reads the wrong thing |
+| **3** | 🥇 **file PRESENT, VALID by its ecosystem, NOT A LICENCE TEXT** | **two files, detector picks the stub** |
+
+📌 **`norm_v18` separates them mechanically — `None` for the stub, canonical `859` for the grant — so the
+third cause is DETECTABLE and does not need judgement.** 🔴 **But only if the `.md` variant is probed.
+Companion check (c) of `P63` is the whole of the difference between "this plane's permit data is MIT" and
+"this plane's permit data is unlicensed".**
+
+### Trend 390 — ★★ The licence and the code can live in different repositories
+
+`RIDLEYsan/studio-classification` — **MIT, 1 KB, README + LICENSE, no code.**
+`Tech0-SWAT/studio-classification` — **4 KB of Python, no licence.** Same name, same description, same
+push date.
+
+📌 **Neither a licence census nor a code census returns a true row.** The pair is the unit, and this KB's
+table format — one repository per row — has no way to express it except in prose. ⚠️ **Recorded as a
+reporting-format limitation, not as a new law: `n = 1` and this KB's coinage freeze stands.**
+
+### Trend 391 — ★★★ Three axes, four regions, one axis each — and therefore no local vendor can quote it
+
+| axis | region that holds it | what it holds | what it lacks |
+|---|---|---|---|
+| **DATA** | **North America** | NYC and Chicago publish permits as **open data** | every artefact is an **analysis**, none is a permit tool |
+| **INSTITUTION** | **EMEA** | the most digitised permit platforms on earth (Jordan, Portugal, Greece, Brussels) | 🔴 **zero open code; four major film languages return a hard zero** |
+| **CODE** | **APAC** | the only artefacts written in the plane's own vocabulary (`香盤表`, `ロケ地`) | 🔴 **the weakest rule — Japan has NO unified nationwide film permit** |
+| **MONEY** | **LATAM** | Colombia's CINA at ~**USD 90 M** for 2026; 29 municipal film offices in Brazil | repositories that are **near-empty or 0 KB** |
+
+📌 **SEVENTH consecutive confirmation of the fleet's regional law, and the cleanest instance yet: the axes
+are not unevenly spread, they are distributed ONE PER CONTINENT, and no region holds two.** 🔴 **A
+location-and-permit engagement is therefore NECESSARILY multiregional — which is the precise commercial
+reason a global studio can price this plane and a local vendor cannot.** Detail and sources in
+`intel/market.md`.
+

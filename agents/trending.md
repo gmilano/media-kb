@@ -9,6 +9,81 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 121: **the pass where `NOASSERTION` meant NO COMMERCIAL USE five times on one plane, and the shelf's own CJK verdict was overturned**
+
+**Plane:** **make-up, hair & prosthetics (SFX make-up)** — the art department's fourth limb, after
+pass 119's costume and pass 120's festival circuit. **Shelved by 119 and 120, probed three times, taken
+on its third appearance.** Virgin in both registers: **13 of 13** practitioner terms at literal zero and
+**0 of 4,623** pass headings, with the positive control in the same run (`market` 1,298,
+`distribution` 291, `VFX` 160, `cinema` 137, `costume` 95).
+
+**Predictions sealed at 08:36:00Z, before the first network call — fifth consecutive execution of pass
+116's standing errand.** 🥇 **And `seal_v2` ran for the first time, which is the whole point of pass
+120's worst error: grepping this KB for counterexamples BEFORE sealing deleted a face-landmark
+prediction that `google-ai-edge/mediapipe` (Apache-2.0, 37,899★, censused at `agents/top.md:5325`)
+already refuted. Pass 120 published that error; this pass prevented it, at a cost of one command.**
+
+### 🥇🥇🥇 The headline: the plane's capability ceiling is legally unreachable, and the API hides it
+
+**Five artefacts report SPDX `NOASSERTION`. All five were fetched and read. None is unlicensed; all five
+forbid commercial use.** `SHMT` (NeurIPS 2024, **the most capable make-up transfer there is**),
+`EleGANt` (ECCV 2022), `SSAT` (AAAI 2022) are **CC BY-NC-SA 4.0**; `HairPort` (SIGGRAPH 2026) is
+**CC BY-NC-ND 4.0** — *NoDerivatives, so fine-tuning is barred too*; `Adv-Makeup` is a **Tencent
+academic-only** licence. 🔴 **The newer the artefact, the more restricted: everything shippable on this
+plane was published in 2024 or earlier.** 📌 **Capability and usability are inversely correlated here,
+and a scanner reading the SPDX field sees none of it.** Full table and the eighth licence species —
+**BSD-shaped with prepended riders**, one of which forbids running alongside other open-source software
+— in `agents/top.md`.
+
+### 🥇🥇🥇 The shelf's CJK verdict is OVERTURNED, and the cause was never tokenisation
+
+Pass 120's debt #3 ordered: *"build a tokenisation-aware CJK predicate, or STOP RUNNING CJK probes"*,
+because `衣装` had returned a 27,415★ book list and `戏服` a Golang interview guide. **Measured here, that
+diagnosis is wrong and the instrument is recoverable.**
+
+| probe | total | top result | reading |
+|---|---|---|---|
+| `特殊メイク` (ja, SFX make-up) | **0** | — | 🥇 **clean zero, no contamination at all** |
+| `특수분장` (ko, SFX make-up) | **0** | — | 🥇 **clean zero** |
+| `特效化妆` (zh, SFX make-up) | **6** | `Dujltqzv/Some-Many-Books` | 4 of 6 genuinely on-plane after subtracting the book list |
+| `妆容迁移` (zh, make-up transfer) | **5** | `Dujltqzv/Some-Many-Books` | 4 of 5 genuinely make-up transfer |
+| *control* `衣装` (pass 120's failure) | 343 | `Dujltqzv/Some-Many-Books` | — |
+| *control* `假发` (wig) | 743 | `fighting41love/funNLP` | — |
+| *control* `义肢` (prosthetic limb) | 9 | `Dujltqzv/Some-Many-Books` | — |
+
+🔴 **`Dujltqzv/Some-Many-Books` (27,419★) ranks #1 on FIVE OF SIX CJK probes — on totals as different as
+5, 9, 343 and 743.** It is a personal book list whose description is a long run of CJK characters and
+full-width spaces, so it matches nearly any CJK substring. ⇒ 📌 **The contamination is not distributed
+across the index, it is ONE IDENTIFIABLE REPOSITORY, and it is subtractable in one line.** 🔵 **And
+four- and five-character domain compounds are nearly clean on their own, where two-character probes are
+drowned.** ⇒ **`cjk_v1`, adopted: probe with ≥ 4-character domain compounds and subtract the known CJK-soup
+repos (`Some-Many-Books`, `funNLP`, `cirosantilli/*`). The CJK probe carries information and is
+REINSTATED — pass 120 was ready to abandon a whole region's instrument on the strength of two queries.**
+🔴 **Consequence for this plane: `特殊メイク` 0 and `특수분장` 0 are now REAL zeros with a working instrument
+beside them, not unmeasured ground — Japan and Korea genuinely have no open SFX make-up code.**
+
+### The adversarial sub-theme, which is the finding a media client actually buys
+
+Three on-plane repositories apply make-up **to defeat face recognition** — `AMT-GAN` (**MIT**, 93★),
+`Adv-Makeup` (academic-only, 77★) and `veil` (1★, no licence). 📌 **A make-up plane quietly contains a
+performer-likeness-protection capability, and likeness is this industry's live labour dispute. One of
+the three is MIT.** ⚠️ **Dual-use is explicit and is flagged where it is published.**
+
+### Scorecard and what was refused
+
+**12 predictions sealed, 9 hold, 2 fail, 1 partial** — full table in `compose/predictions_pass121.md`.
+🔴 **`121-P4` (★ concentration > 40 % in one repo) FAILS at 15.1 %, and this is the SECOND CONSECUTIVE
+PASS to fail a concentration prediction in the same direction** (pass 120 predicted > 50 %, measured
+31.9 %). 📌 **This KB systematically over-predicts star concentration; two passes is a pattern, and the
+correction is pre-registered.** **`121-P6` fails on its count limb** (7 of 10 medical/robotic, not ≥ 8)
+**while holding on the limb that mattered** (0 of 10 film) — and the three non-medical captors reveal a
+contamination species this KB's taxonomy did not have: **METAPHOR** (a JS touch-event emulator named
+`prosthetic-hand`, a web proxy named `prosthetic`, a `cognitive_prosthetic`). **Existence gate: 42/42 of
+pass 120's published slugs present, 0 false absences.** **CERO third-party code executed — 27th
+consecutive pass. CERO outward actions: 0 issues, 0 PRs, 0 comments, 0 contacts** — the owners of six
+unlicensed repositories holding 2,263★ have someone worth telling, **nobody is watching live, so it is
+declared and NOT taken, 15th consecutive pass in this fleet.**
+
 ## 2026-12-17 — pass 120: **the pass that predicted a zero its own knowledge base already refuted, and found the shelf is a self-poisoning instrument**
 
 **Plane:** **film-festival submission, programming & screener security** — the circuit layer between a

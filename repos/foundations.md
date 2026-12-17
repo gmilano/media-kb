@@ -11918,3 +11918,84 @@ clean MIT files found on this plane, from a raw range of **1,065–1,198 B**: `i
 · `DCP_Misc_Tools` 1,067 · `openreview-py` 1,067 · `videoseal` 1,087 · `content-seal` 1,086 ·
 `invisible-watermark` 1,066. 🔴 **Denominator declared and not inflated: the plane has 11 clean MIT
 files, 11 were hashed, and no twelfth is simulated.**
+
+## Pass 121 (2026-12-17) — foundations of the make-up, hair & prosthetics plane: **the plane where the MIT constant replicated for a third time and the research ceiling is legally out of reach**
+
+**26 repositories examined, 25 censused on-plane, holding 5,798★.** Existence by
+`gh api search/repositories -f q=repo:owner/name` — **31/31 present, 0 false absences** — every licence
+read **by bytes**, every MIT grant hashed, and **every `NOASSERTION` opened and read** (see
+`agents/top.md`: five of five were non-commercial, not unlicensed).
+
+### The foundational layer — permissive, and it is a SEGMENTATION layer, not a make-up layer
+
+🔴 **`121-P2` sealed that ≥ 3 of 5 foundational repos would be beauty-AR / face-parsing / transfer
+research rather than film make-up software. It holds 5 of 5, because film make-up software does not
+exist** (one artefact, 0★, unlicensed — `agents/top.md`). **What a studio actually builds on here is
+face and hair SEGMENTATION.**
+
+| repo | licence (BYTES) | ★ / forks | pushed | role in the stack | region of origin |
+|---|---|---|---|---|---|
+| [yakhyo/face-parsing](https://github.com/yakhyo/face-parsing) | **MIT** (1,085 B, `859/ff77843f5056`) | 347 / 53 | **2026-12-17** | **The keystone.** BiSeNet + SegFormer facial semantic segmentation, real time. Gives per-region masks (lip, brow, eye, skin, hair) — the coordinate system every make-up operation needs | not declared |
+| [YBIGTA/pytorch-hair-segmentation](https://github.com/YBIGTA/pytorch-hair-segmentation) | **MIT** (1,063 B, `859/ff77843f5056`) | 480 / 95 | 2023-03-23 | The most-starred permissive hair-mask model. **YBIGTA is Yonsei University's data-science society → APAC (Korea), declared in the org** | **APAC** |
+| [thangtran480/hair-segmentation](https://github.com/thangtran480/hair-segmentation) | **MIT** (1,092 B, `859/ff77843f5056`) | 251 / 64 | 2021-05-21 | Hair segmentation targeted at mobile devices | **APAC** (Vietnam, by author name — ⚠️ weak attribution, not a declared affiliation) |
+| [wonbeomjang/mobile-hair-segmentation-pytorch](https://github.com/wonbeomjang/mobile-hair-segmentation-pytorch) | **MIT** (1,071 B, `859/ff77843f5056`) | 160 / 28 | 2023-02-16 | Real-time hair matting on-device. **The on-set deployment shape: no cloud round-trip, no footage leaving the trailer** | **APAC** (Korea, weak attribution) |
+| [JACKYLUO1991/Face-skin-hair-segmentaiton-and-skin-color-evaluation](https://github.com/JACKYLUO1991/Face-skin-hair-segmentaiton-and-skin-color-evaluation) | **Apache-2.0** | 182 / 43 | 2020-11-07 | HLNet — joint face/skin/hair segmentation **plus skin-tone grading**. 🔴 **The only repo on the plane that touches skin tone at all, and see the finding below** | not declared |
+| [mantasu/face-crop-plus](https://github.com/mantasu/face-crop-plus) | **MIT** (canonical) | 105 / 9 | 2023-06-23 | Face alignment, cropping, quality enhancement and attribute parsing — the preprocessing every model above assumes and none ships | not declared |
+
+**Prior art, cited and NOT re-censused:** [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe)
+(**Apache-2.0**, 37,899★) is **pass 57's**, censused at `agents/top.md:5325` as that plane's *"one large,
+permissive, maintained dependency"*. 📌 **`seal_v2` found it before sealing and a prediction asserting
+its absence was deleted unwritten.** 🔵 **It is the live-capture front-end this plane composes against —
+prior art, not overlap. The structural fact worth carrying: THIS PLANE IS VIRGIN WHILE ITS SUBSTRATE IS
+CENSUSED, a state the shelf's instruments cannot express.**
+
+### 🔴 The only skin-tone engagement on the plane is a FEATURE, not a FAIRNESS evaluation
+
+`121-P8` sealed that **0 of the censused make-up-transfer repos document a skin-tone fairness
+evaluation.** **It holds: 0 of 6** (`PSGAN`, `CPM`, `Stable-Makeup`, `SHMT`, `EleGANt`,
+`face-makeup.PyTorch`) mention Fitzpatrick, Monk Skin Tone, skin tone, dark skin, bias, fairness or any
+demographic term. **The single repository that matched was read** (per `virgin_v5`) and it is
+`JACKYLUO1991/…skin-color-evaluation`, whose three hits are its own title and method: *"Facial Skin
+Tones Evaluation"*, *"masked color moment for skin tone grade evaluation"*.
+
+📌 **So the distinction is sharper than the count.** **Skin tone appears on this plane exactly once, as
+a CLASSIFICATION OUTPUT — a thing to measure and grade — and never once as a FAIRNESS AXIS, a thing the
+model might be worse at.** 🔴 **On a plane whose entire subject is putting colour on human skin, not one
+artefact reports how it performs across skin tones.** ⇒ **For a studio this is not an ethics footnote,
+it is an acceptance-test gap: the first question a broadcaster's standards desk asks about an automated
+make-up tool is the one no upstream repo has answered.** 🔵 **It is also, concretely, the cheapest
+defensible differentiator on the plane — a published per-tone evaluation of `PSGAN` + `CPM` +
+`Stable-Makeup` (all permissive) would be the first that exists.**
+
+### 🥇🥇 The MIT constant holds for a THIRD plane — and `norm_v19` is RETIRED on the evidence
+
+**13 of 13** clean MIT files on this plane, raw range **1,057–1,092 B**, normalise to
+**859 / `ff77843f5056`** under `norm_v18` — the identical constant measured on pass 119's and pass 120's
+planes. 🔴 **Denominator declared and not inflated: the plane has 13 clean MIT files, 13 were hashed,
+and no fourteenth is simulated.** Controls in the same run: `Xiaojiu-z/Stable-Makeup` and
+`smthemex/ComfyUI_Stable_Makeup` (both 11,357 B Apache-2.0) **correctly return `None` at the gate**.
+
+🔵 **Authors on this plane are Chinese, Korean, Vietnamese, Japanese and European and have never met;
+their MIT files differ by up to 35 raw bytes and agree to the byte after normalisation.** ⇒ **An MIT
+file that does NOT hash to `859/ff77843f5056` has been edited, and that is now a one-command test.**
+
+⇒ 🥇 **Debt #6 is DISCHARGED AGAINST `norm_v19`, which is RETIRED.** Pass 120 left it *"24 for 24 and
+never once differentiated from `norm_v18` outside the Microsoft variant"* and asked for a verdict.
+**Here it is 13 for 13 more — 37 across three planes.** `norm_v19` subtracts exactly one byte
+(859 → 858) and remaps the hash **uniformly, on every file, every time**: it has never once changed
+which files are judged identical, which is the only question a normaliser exists to answer. 📌 **A
+transform that relabels every member of a set identically partitions nothing. `norm_v18` is the
+constant; `norm_v19` is retired, and the Microsoft trailing-period variant that motivated it has not
+recurred in 37 files.**
+
+### What this plane cannot give you, stated as a gap rather than left silent
+
+- 🔴 **No 3D path.** Nothing censused here reaches **prosthetic appliance design** — the scan → sculpt →
+  mould → silicone workflow. `121-P6`'s probe (`prosthetic in:name`, 1,802 repos) returned **0 film
+  prosthetics in the top 10**; the word belongs to medical and robotic limbs. **Blender and photogrammetry
+  are the real substrate there and they are general tools, listed in `verticals/solutions.md`.**
+- 🔴 **No continuity layer.** See `agents/top.md`: one artefact, 0★, unlicensed.
+- 🔴 **No video.** Every model above is **single-image**. Make-up on a moving performer across a day's
+  coverage is the actual problem and nothing on this plane addresses temporal consistency.
+- 🔴 **No standards body and no guild has an open artefact** (`121-P12`, held — and `shiseido` on GitHub
+  is a private individual's 2016 coursework, not the cosmetics company; see `intel/market.md`).

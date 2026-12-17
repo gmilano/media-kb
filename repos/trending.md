@@ -10,6 +10,66 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 121: **the make-up plane — 25 repos, 5,798★, and less than half of that mass is shippable**
+
+**Plane:** make-up, hair & prosthetics — its third shelving and first census. **26 repositories
+examined, 25 censused on-plane holding 5,798★.** Existence by
+`gh api search/repositories -f q=repo:owner/name` (**31/31 present**), **every licence read by BYTES**,
+**every `NOASSERTION` opened**, every MIT grant hashed.
+
+### 🥇🥇🥇 The licence picture, which is the whole investment case
+
+| class | repos | ★ mass | share of ★ |
+|---|---|---|---|
+| **permissive** (MIT 8, Apache-2.0 3, BSD-3 1, CC0 1) | **13** | **2,800** | **48.3 %** |
+| 🔴 **no licence file at all** (`main` + `master`, 5 filenames) | **6** | **2,263** | **39.0 %** |
+| 🔴 **explicitly NON-COMMERCIAL** (CC BY-NC-SA ×3, CC BY-NC-ND ×1, Tencent academic ×1) | **5** | **620** | **10.7 %** |
+| AGPL-3.0 | 1 | 115 | 2.0 % |
+
+📌 **MIT is modal by count (8 of 25 = 32.0 %) and "no licence file" is second (24.0 %) — so the plane
+reads permissive on a count and is 51.7 % unusable by weight.** 🔴 **The single largest repository on
+the plane, `DingProg/Makeup` (877★), carries no licence whatsoever.**
+
+### The ★-concentration prediction failed again, in the same direction, for the second pass running
+
+`121-P4` sealed *"the largest on-plane repo holds > 40 % of on-plane ★"*. **Measured: 15.1 %.** Top-2 =
+28.6 %, top-5 = 57.2 %. **Pass 120 sealed > 50 % and measured 31.9 %.** 📌 **Two consecutive passes
+over-predicted concentration by roughly the same factor. The inherited intuition — that an open-source
+plane has one dominant artefact — is wrong for planes that are ACADEMIC RATHER THAN INFRASTRUCTURAL:
+a paper-per-repo field spreads its mass across a long tail of comparable implementations, because each
+paper ships its own.** ⇒ **Pre-registered: predict concentration from the plane's PUBLICATION MODEL, not
+its size.**
+
+### Freshness — the plane is old, and what is new is locked
+
+| repo | licence | ★ | pushed | note |
+|---|---|---|---|---|
+| [yakhyo/face-parsing](https://github.com/yakhyo/face-parsing) | **MIT** | 347 | **2026-12-17** | 🥇 **The only actively-maintained permissive artefact — pushed the day of this pass** |
+| [cgwire/kitsu](https://github.com/cgwire/kitsu) | AGPL-3.0 | 801 | **2026-12-17** | The borrowed platform layer (`verticals/solutions.md`) |
+| [fanshouheng/makeup-match-prototype](https://github.com/fanshouheng/makeup-match-prototype) | AGPL-3.0 | 115 | 2026-10-12 | Privacy-first, browser-local facial-proportion analysis for matching make-up tutorials (China) |
+| [Acoder-a/AI-BeautyGAN](https://github.com/Acoder-a/AI-BeautyGAN) | **MIT** | 1 | 2026-08-10 | 🔵 **1★ and clean — invisible to any star-sorted census** |
+| [deepmancer/HairPort](https://github.com/deepmancer/HairPort) | 🔴 **CC BY-NC-ND 4.0** | 44 | 2026-07-17 | SIGGRAPH 2026, and the most restricted thing here |
+| [Floraxu-1113/costume-makeup-props-direction-skill](https://github.com/Floraxu-1113/costume-makeup-props-direction-skill) | 🔴 none | 0 | 2026-07-06 | **The only film-make-up-department artefact on earth** |
+| [john-rocky/CoreML-Face-Parsing](https://github.com/john-rocky/CoreML-Face-Parsing) | 🔴 none | 27 | 2026-11-19 | On-device face-part segmentation for iOS incl. a virtual make-up demo — **the right deployment shape, unlicensed** |
+
+🔴 **Of the seven repositories pushed in 2026, three have no licence and one is NoDerivatives. Three are
+usable.** 📌 **Inherited errand from `healthcare c45` — census by `sort=updated`, not only `sort=stars` —
+is vindicated here: `AI-BeautyGAN` (1★) and `ComfyUI_SHMT` (0★) are clean MIT code that a
+star-sorted census never reaches, and `ComfyUI_SHMT` is one of only two artist-facing surfaces on the
+plane.**
+
+### Instrument work landed this pass
+
+- 🥇 **The MIT constant `859 / ff77843f5056` replicated on a THIRD plane: 13 of 13 files, raw range
+  1,057–1,092 B.** Denominator declared, not inflated. Controls (two 11,357 B Apache-2.0 files) correctly
+  gated out.
+- 🥇 **`norm_v19` RETIRED on evidence** — 37 files across three planes, never once changed a partition.
+  See `repos/foundations.md` and `compose/patterns.md` P66.
+- 🥇 **`cjk_v1` adopted and the CJK probe REINSTATED** — the contamination was one identifiable
+  repository, not tokenisation. See `agents/trending.md`.
+- 🔴 **A 4,604 → 4,623 denominator drift found in the shelf's own virginity claim** — the heading count
+  is quoted across passes as though it were a constant, and pass 120 added 19 to it.
+
 ## 2026-12-17 — pass 120: **the plane whose foundations were all built for conferences, and the 159 : 1 ratio that proves it**
 
 **Plane:** film-festival submission, programming & screener security — its fifth shelving and first

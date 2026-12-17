@@ -6201,3 +6201,30 @@ filmmaker trade blogs, platform marketing or a software directory. **No festival
 fetched in their original form this pass**, and the platform-exclusivity clauses quoted above are taken
 from festival announcement pages and FilmFreeway/Festhome listings rather than from signed rules.
 **Verify against the official entry page before any client commitment.**
+
+## Pass 121 addendum (2026-12-17) — the make-up, hair & prosthetics platform layer: **the customisable system this plane needs is a production tracker, and the one that exists is AGPL**
+
+The brief for this file is *real systems that can be customised with AI on top* — the Odoo / OpenMRS /
+Moodle shape. **On this plane there is no vertical system at all: no make-up department platform exists,
+open or closed** (`121-P1`, held — one artefact on earth, 0★, unlicensed). **So the platform layer has
+to be borrowed, and these are the four real systems to borrow from.**
+
+| platform | licence | ★ / forks | pushed | what it really is | how make-up sits on it |
+|---|---|---|---|---|---|
+| [cgwire/kitsu](https://github.com/cgwire/kitsu) | 🔴 **AGPL-3.0** | 801 / 197 | **2026-12-17** | **Collaboration platform for animation and VFX productions** — the open ShotGrid/Flow alternative, with assets, shots, tasks, review and casting breakdowns, in real studio use | **The correct host for make-up continuity.** A character look is an *asset* with versions, a scene is a *shot*, and a look-per-scene assignment is exactly Kitsu's asset-to-shot casting relation. 🔴 **AGPL: a hosted service built on it triggers the network clause — this is a deployment-model decision, not a licence footnote. Taken as given, it is the single most load-bearing artefact in this entry** |
+| [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) | GPL-3.0 | — | — | Node-graph runtime for diffusion models, the de-facto artist-facing surface | **The delivery vehicle.** Two make-up nodes already exist — `smthemex/ComfyUI_Stable_Makeup` (**Apache-2.0**) and `ywythu/ComfyUI_SHMT` (**MIT wrapper around a NON-COMMERCIAL model** ⚠️). A make-up pipeline shipped as ComfyUI nodes needs no new UI |
+| **Blender** | GPL-2.0-or-later | — | — | 3D modelling, sculpting and retopology | **The only real prosthetic-appliance path.** Scan → sculpt the appliance onto the performer's scanned face → flatten for mould. 🔴 **Nothing on this plane automates this and no open tool is specific to it** |
+| **AliceVision / Meshroom** | MPL-2.0 | — | — | Photogrammetry pipeline | **Turns a phone-camera turntable of a performer's head into the mesh Blender needs** — the open substitute for a commercial 3D head scan. MPL is copyleft **per file**, so a wrapper around it stays proprietary while edits to its own files do not |
+
+📌 **The honest shape of a make-up engagement, therefore: Kitsu carries the DATA, ComfyUI carries the
+MODELS, Blender and Meshroom carry the PHYSICAL craft, and the make-up logic is the part you write.**
+🔵 **That is a genuinely cheap position — four mature systems, no vertical incumbent to displace, and
+the only competitor is a spreadsheet and a digital camera.** 🔴 **And it is cheap because the department
+has never been served: the absence of an incumbent is the opportunity AND the warning, since nobody has
+validated that this department will adopt software at all.**
+
+⚠️ **Scope marks.** Kitsu's metadata was verified live this pass by
+`gh api search/repositories -f q=repo:cgwire/kitsu` (**AGPL-3.0, 801★, 197 forks, pushed 2026-12-17**).
+**ComfyUI, Blender and AliceVision were NOT re-censused this pass** — they are named here as the
+platform context and their licences are stated from general knowledge, **not from bytes read in this
+run**, unlike every repository in `agents/top.md`. **Verify before any client commitment.**

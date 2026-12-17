@@ -10819,3 +10819,130 @@ byte census.** See `compose/patterns.md` P65.
 via search and **not** verified against the festivals' own regulations. Fee and policy figures in
 `intel/market.md` carry the same mark and must be checked against each festival's official entry page
 before any client commitment.
+
+## The make-up, hair & prosthetics plane — the art department's fourth limb — added 2026-12-17 (pass 121)
+
+**Plane:** make-up, hair and prosthetics (SFX make-up) — the department that puts pigment, hair and
+silicone on a performer's body. **Shelved by passes 119 and 120, probed three times, taken on its third
+appearance.** Virgin in both registers: **13 of 13** practitioner terms at literal zero
+(`makeup`, `make-up`, `prosthetic`, `wig`, `hair department`, `hairstyl`, `airbrush`, `bald cap`,
+`silicone appliance`, `barber`, `special effects makeup`, `creature effects`, `beauty makeup`), and
+**0 of 4,623** distinct pass headings — with the positive control in the same run on the same predicate
+(`market` 1,298, `distribution` 291, `VFX` 160, `cinema` 137, `costume` 95).
+
+**Predictions sealed at 08:36:00Z, before the first network call — fifth consecutive execution of pass
+116's standing errand.** `compose/predictions_pass121.md`. 🥇 **`seal_v2` executed for the first time and
+it deleted a prediction before it could be published** — see that file.
+
+### 🔴 The finding that governs every row below: `NOASSERTION` on this plane does not mean "no licence". It means **NO COMMERCIAL USE**.
+
+Five of this plane's research artefacts report SPDX `NOASSERTION` through the GitHub API. **Every one
+was fetched and read by bytes.** None is unlicensed. **All five forbid the only use a studio has for
+them.**
+
+| repo | API says | **the bytes say** | B | the clause that decides it |
+|---|---|---|---|---|
+| `Snowfallingplum/SHMT` | `NOASSERTION` | 🔴 **CC BY-NC-SA 4.0** | 20,849 | NonCommercial. **NeurIPS 2024, the most capable make-up transfer on the plane** |
+| `Chenyu-Yang-2000/EleGANt` | `NOASSERTION` | 🔴 **CC BY-NC-SA 4.0** | 20,848 | NonCommercial (ECCV 2022) |
+| `Snowfallingplum/SSAT` | `NOASSERTION` | 🔴 **CC BY-NC-SA 4.0** | 20,848 | NonCommercial (AAAI 2022) |
+| `deepmancer/HairPort` | `NOASSERTION` | 🔴 **CC BY-NC-ND 4.0** | 19,126 | NonCommercial **AND NoDerivatives — SIGGRAPH 2026, and you may not even fine-tune it** |
+| `TencentYoutuResearch/Adv-Makeup` | `NOASSERTION` | 🔴 **Tencent academic-only** | 25,647 | see below — a new licence species |
+
+📌 **Why this matters more than a licence audit usually does:** a scanner that treats `NOASSERTION` as
+*"unknown, ask legal later"* will put all five into the maybe pile. **They are not a maybe. They are a
+no**, and four of the five say so in a file that is twenty kilobytes long and perfectly unambiguous.
+🔵 **Third consecutive industry in which the SPDX field was wrong in a decision-relevant direction**
+(`healthcare c44`: `openmrs-core` NOASSERTION → MPL-2.0; pass 120: `UNLICENSE`). **Here it was wrong
+five times in the same direction on the same plane.**
+
+### 🥇🥇🥇 A new licence species, and it is the eighth distinct way a licence hides in this KB
+
+**`TencentYoutuResearch/Adv-Makeup`'s LICENSE is BSD-3-Clause in shape with two riders prepended**, and
+the rest of its 25,647 bytes is the **Python Software Foundation / BeOpen / CNRI stack** carried in as
+third-party notices (**71 mentions of Python** in a make-up repository's licence file):
+
+> 1. Use in source and binary forms shall only be for the purpose of **academic research**.
+> 2. Running Adv-Makeup**算法** shall not run or work with **other open source software**.
+
+🔴 **Clauses 3, 4 and 5 are verbatim BSD-3-Clause.** ⇒ **A scanner that pattern-matches BSD clause text
+calls this BSD. GitHub refuses to classify it and says `NOASSERTION`. The bytes say academic-only AND
+non-composable.** 📌 **Clause 2 forbids running it alongside other open-source software — which the repo
+itself violates, since it imports PyTorch.** 🔵 **And the clause is written with a Chinese word for
+"algorithm" embedded mid-sentence in an English licence, which is the tell that it was assembled rather
+than drafted.** ⇒ **Species #8: BSD-SHAPED WITH PREPENDED RIDERS.** The previous seven are catalogued at
+`compose/patterns.md` P65; the shared lesson is unchanged and keeps being re-earned: **read the bytes,
+and read them to the end.**
+
+### Tier 1 — permissive, commercially usable, licence READ BY BYTES
+
+| agent / tool | repo | licence (bytes) | ★ | forks | pushed | what it does |
+|---|---|---|---|---|---|---|
+| **PSGAN** | [wtjiang98/PSGAN](https://github.com/wtjiang98/PSGAN) | **MIT** (1,069 B, `859/ff77843f5056`) | 782 | 150 | 2024-03-13 | Pose- and expression-robust make-up transfer (CVPR 2020). **The plane's largest cleanly-licensed artefact** |
+| **CPM** | [VinAIResearch/CPM](https://github.com/VinAIResearch/CPM) | **BSD-3-Clause** | 419 | 63 | 2024-11-12 | *"Lipstick ain't enough"* (CVPR 2021) — colour **and pattern** transfer, so it handles painted designs, not just tint. **VinAI, Vietnam → APAC** |
+| **face-makeup.PyTorch** | [zllrunning/face-makeup.PyTorch](https://github.com/zllrunning/face-makeup.PyTorch) | **MIT** (1,060 B, `859/ff77843f5056`) | 540 | 155 | 2021-08-04 | Lip and hair colour editing driven by face-parsing maps. The simplest usable path from mask → recolour |
+| **face-parsing** | [yakhyo/face-parsing](https://github.com/yakhyo/face-parsing) | **MIT** (1,085 B, `859/ff77843f5056`) | 347 | 53 | **2026-12-17** | Real-time facial semantic segmentation (BiSeNet + SegFormer). 🔵 **Pushed the day this pass ran — the only actively-maintained permissive artefact on the plane** |
+| **Stable-Makeup** | [Xiaojiu-z/Stable-Makeup](https://github.com/Xiaojiu-z/Stable-Makeup) | **Apache-2.0** (11,357 B) | 234 | 27 | 2024-07-14 | Diffusion-based make-up transfer. **The only diffusion-era model on the plane that is not non-commercial** |
+| **AMT-GAN** | [CGCL-codes/AMT-GAN](https://github.com/CGCL-codes/AMT-GAN) | **MIT** (1,067 B, `859/ff77843f5056`) | 93 | 15 | 2023-05-10 | CVPR 2022 — generates make-up that **defeats face recognition while looking like make-up**. See the adversarial sub-theme below |
+| **ComfyUI_Stable_Makeup** | [smthemex/ComfyUI_Stable_Makeup](https://github.com/smthemex/ComfyUI_Stable_Makeup) | **Apache-2.0** (11,357 B) | 108 | 10 | 2025-07-03 | ComfyUI node wrapping Stable-Makeup. 📌 **The artist-facing surface: the only way any of this reaches a person who does not run Python** |
+| **awesome-makeup-transfer** | [thaoshibe/awesome-makeup-transfer](https://github.com/thaoshibe/awesome-makeup-transfer) | **CC0-1.0** | 286 | 41 | 2025-12-10 | The curated index of the field, maintained within the last year. Start here before re-searching |
+| **AI-BeautyGAN** | [Acoder-a/AI-BeautyGAN](https://github.com/Acoder-a/AI-BeautyGAN) | **MIT** (1,057 B, `859/ff77843f5056`) | 1 | 0 | 2026-08-10 | BeautyGAN reimplementation with a real-time "magic mirror" web app. 🔵 **1★ and the freshest clean-licensed code here — by stars it is invisible** |
+| **ComfyUI_SHMT** | [ywythu/ComfyUI_SHMT](https://github.com/ywythu/ComfyUI_SHMT) | **MIT** (1,065 B, `859/ff77843f5056`) | 0 | 1 | 2025-02-17 | ComfyUI node for SHMT. ⚠️ **THE WRAPPER IS MIT AND THE MODEL IT CALLS IS CC BY-NC-SA. An MIT node around a non-commercial model does not make it usable — this is the licence-laundering shape, and it is here by accident, not design** |
+
+### Tier 2 — NON-COMMERCIAL. Read, cite, benchmark against. Do not ship.
+
+| agent | repo | licence (bytes) | ★ | pushed | why it is still worth knowing |
+|---|---|---|---|---|---|
+| **SHMT** | [Snowfallingplum/SHMT](https://github.com/Snowfallingplum/SHMT) | 🔴 **CC BY-NC-SA 4.0** (20,849 B) | 210 | 2025-01-24 | NeurIPS 2024, self-supervised hierarchical latent-diffusion transfer. **The capability ceiling of the plane, and it is off-limits** |
+| **EleGANt** | [Chenyu-Yang-2000/EleGANt](https://github.com/Chenyu-Yang-2000/EleGANt) | 🔴 **CC BY-NC-SA 4.0** (20,848 B) | 187 | 2022-07-23 | ECCV 2022 — **locally editable** transfer, the closest thing to per-region artistic control |
+| **SSAT** | [Snowfallingplum/SSAT](https://github.com/Snowfallingplum/SSAT) | 🔴 **CC BY-NC-SA 4.0** (20,848 B) | 102 | 2024-12-24 | AAAI 2022, symmetric semantic-aware transformer |
+| **HairPort** | [deepmancer/HairPort](https://github.com/deepmancer/HairPort) | 🔴 **CC BY-NC-ND 4.0** (19,126 B) | 44 | 2026-07-17 | SIGGRAPH 2026 — 3D-aware hairstyle transfer with in-context bald conversion. 🔴 **NoDerivatives: fine-tuning is a derivative work, so even adaptation is barred. The newest artefact on the plane is the most restricted** |
+| **Adv-Makeup** | [TencentYoutuResearch/Adv-Makeup](https://github.com/TencentYoutuResearch/Adv-Makeup) | 🔴 **Tencent academic-only** (25,647 B) | 77 | 2022-12-06 | IJCAI 2021 — imperceptible adversarial make-up. **Species #8, above** |
+
+### Tier 3 — no licence file at all, in `main` and `master`, under five filenames. Study, do not fork.
+
+| repo | ★ | pushed | note |
+|---|---|---|---|
+| [DingProg/Makeup](https://github.com/DingProg/Makeup) | **877** | 2022-04-11 | 🔴 **The single largest repository on the plane carries no licence whatsoever** |
+| [Honlan/BeautyGAN](https://github.com/Honlan/BeautyGAN) | 700 | 2019-07-15 | The paper everything here descends from (ACM MM 2018). **No licence** — and `thaoshibe/BeautyGAN-PyTorch-reimplementation` (**MIT**, 1,057 B, 89★) is the lawful way to the same method |
+| [hukenovs/easyportrait](https://github.com/hukenovs/easyportrait) | 350 | 2024-09-19 | Face-parsing **dataset** + models, no licence file |
+| [Taeu/Style-Your-Hair](https://github.com/Taeu/Style-Your-Hair) | 332 | 2024-02-21 | Pose-invariant hairstyle transfer, no licence |
+| [EdVince/PSGAN-NCNN](https://github.com/EdVince/PSGAN-NCNN) | 195 | 2021-10-30 | PSGAN on ncnn — **on-device inference**, which is the deployment shape a set needs, and it is unlicensed while its upstream is MIT |
+| [Azmarie/Hairstyle-Transfer](https://github.com/Azmarie/Hairstyle-Transfer) | 159 | 2020-05-24 | End-to-end hair attribute editing, no licence |
+
+**Licence structure of the 25 on-plane repositories, counted and weighted:** **MIT modal by count
+(8/25 = 32.0 %)**, then **no licence file (6/25 = 24.0 %)**, Apache-2.0 3, CC BY-NC-SA 3, and one each
+of BSD-3-Clause, CC0, AGPL-3.0, Tencent-academic and CC BY-NC-ND. 🔴 **By ★ mass: permissive 48.3 %,
+NO LICENCE FILE 39.0 %, explicitly non-commercial 10.7 %.** 📌 **Less than half the plane's attention
+sits on code a studio may ship, and the deficit is not copyleft — it is absence and non-commerciality.**
+
+### 🥇🥇 The sub-theme nobody is looking for here, and it is the one with a media client attached
+
+Three of this plane's repositories are not about beautification at all. They apply make-up **to defeat
+face recognition**: `CGCL-codes/AMT-GAN` (**MIT**, 93★, CVPR 2022), `TencentYoutuResearch/Adv-Makeup`
+(academic-only, 77★, IJCAI 2021) and `John-ssj/veil` (1★, no licence — *"prevents the faces in a photo
+from being used as AI training data"*). 📌 **A make-up plane contains, unannounced, a performer-likeness
+protection capability — and performer likeness is this industry's live labour dispute.** 🔵 **`AMT-GAN`
+is MIT, which makes it the only one of the three that can be built on.** ⚠️ **Dual-use is explicit: the
+same artefact that shields a performer's face from scraping also defeats a verification system. It is
+listed because the defensive use is a real client need, and flagged because the offensive one is the
+same code.**
+
+### 🔴 The film make-up department itself: **one artefact on earth, 0★, unlicensed**
+
+`121-P1` predicted no permissive tool specific to film/TV make-up department work at ≥ 20★. **Searched:
+`special effects makeup prosthetic film` = 0 · `makeup department film production continuity` = 0 ·
+`makeup continuity tracker` = 0 · `prosthetic appliance tracking film` = 0 · `makeup artist kit
+management` = 0 · `character makeup breakdown script` = 1.** The one hit, read:
+[Floraxu-1113/costume-makeup-props-direction-skill](https://github.com/Floraxu-1113/costume-makeup-props-direction-skill)
+— **0★, no licence, pushed 2026-07-06** — an **agent skill** that reads a script and produces costume,
+make-up and props direction. 📌 **The only artefact addressing this department's actual work is an LLM
+skill written in the last six months, and it bundles costume + make-up + props exactly as pass 119's
+plane and this one divide.** ⇒ **The continuity problem — which look, on which character, in which
+scene, photographed from which angle — has no open tooling in any language. That is the build.**
+
+⚠️ **Sourcing note.** Every repository above was existence-gated through
+`gh api search/repositories -f q=repo:owner/name` (**31/31 present**) and every licence claim rests on
+bytes fetched from `raw.githubusercontent.com`, not on the API's SPDX field — which, on this plane, was
+wrong five times. **The IATSE/Local 798 agreement discussed in `intel/trends.md` was NOT read in
+primary form: both hosting hosts are blocked by this session's network policy, and it is cited as
+named-not-read.**

@@ -4145,6 +4145,39 @@ code on this plane.**
 - 🔴 **Reliability note.** Every fee, policy and platform-exclusivity statement in this section is from
   festival guidance pages, filmmaker trade blogs or platform marketing†. **No festival's signed
   regulations and no IATSE agreement PDF were read in full this pass.** Scope any commitment against the
+
+#### Pass 121 (2026-12-17) — make-up, hair & prosthetics: **North America holds the labour instrument and almost none of the code**
+
+- 🔴 **Code: effectively absent.** Of the 25 on-plane repositories, **not one declares a North American
+  affiliation in-repo.** The plane's research mass is Chinese, Korean and Vietnamese (see APAC).
+  **NA's contribution is `facebookresearch`-adjacent infrastructure censused by OTHER passes, not by this
+  one.**
+- 🥇 **The labour instrument is here, and it is the most decision-relevant document on the plane.**
+  A **Supplemental Digital Production Agreement dated 1 March 2025 between the AMPTP and IATSE
+  Local 798 (Make-Up Artists and Hair Stylists, New York)** carries, per its own table of contents, an
+  article titled **"Artificial Intelligence to Supplemental Digital Production Agreement"**. ⇒ **AI terms
+  exist in a make-up-and-hair collective agreement, which means an automated look-design tool on a union
+  production is a BARGAINED matter, not a procurement decision.**
+  🔴 **DECLARED GAP, AND IT IS A HARD ONE: the agreement was NOT READ IN PRIMARY FORM. Both hosts
+  carrying the PDF (`local798.net`, `amptp.org`) are blocked by this session's network policy — a 403
+  from the agent proxy and an unresolvable host respectively. The article's existence and title come from
+  search-result metadata. The text of the clause is UNREAD and is not paraphrased here.** ⚠️ **No client
+  commitment may rest on this line until the PDF is read.**
+- ⚠️ **Local 706 (Hollywood) — the larger make-up and hair local — could NOT be shown to carry equivalent
+  language.** Searched; its *Artisan* newsletter surfaced instead of contract text. **Reported as
+  not-located, not as absent.**
+- **Commerce is NA-led and closed.** **ModiFace** — the beauty-AR company whose technology powered
+  Sephora, Smashbox and Covergirl — **was acquired by L'Oréal** and folded into its Digital Services
+  Factory. 🔴 **`121-P12` holds: no cosmetics brand has a maintained permissive repository on this plane.
+  And the probe produced a textbook confirmation of the `healthcare c44` name-adoption rule — the GitHub
+  user `shiseido` exists with 6 repositories (`homework`, `canvasClock`, `baidumap`, a dry-cleaning app),
+  all 0★, all from 2016. It is a private individual, not the cosmetics company.** `loreal`, `esteelauder`,
+  `MAC-Cosmetics`, `iatse` and `local706` do not exist as GitHub accounts at all.
+- 📌 **The NA opportunity is therefore COMPLIANCE-SHAPED, not capability-shaped.** The region supplies the
+  constraint (a bargained AI article, performer-likeness politics, state voice-and-likeness statutes) and
+  none of the code. **A studio engagement here is "build the evidence trail for an automated look
+  pipeline that a union production can accept" — and the adversarial make-up sub-theme (`AMT-GAN`, MIT)
+  is the only on-plane artefact that points at performer protection rather than performer replacement.**
   primary documents.
 
 ### EMEA
@@ -8785,6 +8818,35 @@ IMPLEMENTATIONS AND THE COMMERCIAL ECOSYSTEM AT ONCE.** Not a thin region with o
 - ⚠️ **Declared gap:** **no EU-level instrument was found touching festival submission or AI disclosure
   on the circuit**, and the EU AI Act's Article 50 transparency duty was **not traced to any festival
   rule this pass**. **Searched and not found, not unexamined.** Italy, the Nordics, Turkey and the Gulf
+
+#### Pass 121 (2026-12-17) — make-up, hair & prosthetics: **EMEA is the plane's thinnest region, and the gap is declared rather than smoothed over**
+
+- 🔴 **Code: ONE artefact, and its affiliation is undeclared.** `mantasu/face-crop-plus` (**MIT**, 105★)
+  is the preprocessing layer every model on the plane assumes; the author's affiliation is **not stated
+  in-repo** and `gh api users/{login}` remains **DENIED** in this session (*"sessions are bound to their
+  configured repositories"* — **ninth consecutive pass**), so **it is NOT assigned to EMEA and is counted
+  as unplaced.** 📌 **The cost of the attribution rule, paid in the open again.**
+- 🔴 **No European make-up, hair or prosthetics artefact was found at any star count, in English, German,
+  French, Spanish or Portuguese.** **Searched and not found, not unexamined.** ⚠️ **Italian, Nordic,
+  Turkish and Gulf terms were NOT probed in their own languages — reported as unprobed, not as absent.**
+- **The regulation that actually bites here is not AI regulation.** **EU Cosmetics Regulation
+  1223/2009** governs what may be put on skin, and the EU's **animal-testing ban** governs how it is
+  validated. ⚠️ **Both are named from general domain knowledge; NEITHER was retrieved in primary form
+  this pass and no article number is asserted.** 📌 **The structural point survives the sourcing caveat:
+  a virtual try-on that RECOMMENDS a product touches cosmetics law, while one that PREVIEWS A LOOK for a
+  film does not — and that line decides whether a studio tool inherits a regulated-product compliance
+  burden. It is the cheapest scoping question to get right and the most expensive to get wrong.**
+- **The AI Act layer is real but generic to the industry, not to this plane:** **Article 50 transparency
+  obligations apply from 2 August 2026**, and the **European Parliament adopted its position on the AI Act
+  Omnibus simplification proposal by 569 votes to 45**. ⚠️ **Secondary sourcing (industry press and law-firm
+  trackers); contrast against the Official Journal before contract language.** 🔵 **The EBU's AI Forum 2026
+  and the DPP's *European Media Trends 2026* both report digital sovereignty as the driver of European
+  media AI strategy — which matters here because an on-device hair/face segmentation stack
+  (`mobile-hair-segmentation-pytorch`, `CoreML-Face-Parsing`) is a SOVEREIGNTY-COMPATIBLE architecture:
+  no performer's face leaves the trailer.**
+- 📌 **The EMEA opportunity is the ON-DEVICE, NO-EGRESS build.** The region has the compliance appetite
+  and the sovereignty argument, and the plane happens to have mobile-first permissive segmentation code.
+  🔴 **What it does not have is any European artefact to anchor a local-partner story.**
   festival circuits were **not probed in their own languages** — reported as unprobed, not as absent.
 
 ### APAC
@@ -13489,6 +13551,48 @@ native-language channel is captured by video games.**
 - **The engagement shape, stated conditionally because the evidence is thin.** If the vendor's 35.2 %
   is directionally right, APAC is the region where a festival platform has the most users and the least
   software. **The defensible first step is measurement in-language, not a build** — and this pass did not
+
+#### Pass 121 (2026-12-17) — make-up, hair & prosthetics: **APAC WINS THE PLANE OUTRIGHT, and it is the first plane in this KB where one region holds the code, the method and the commerce at once**
+
+`121-P7` sealed *"APAC wins the plane on substance"* **before the census. It holds, and by a wider
+margin than predicted.**
+
+- 🥇🥇 **The research is APAC's, essentially in full.** Every method this plane descends from was
+  published in Asia: **BeautyGAN** (ACM MM 2018, `Honlan/BeautyGAN`, 700★ — the ancestor of everything
+  here), **PSGAN** (CVPR 2020, **MIT**, 782★ — the largest clean artefact), **CPM**
+  (`VinAIResearch/CPM`, **BSD-3-Clause**, 419★, CVPR 2021 — **VinAI, Vietnam, affiliation declared in the
+  org name**), **SSAT** (AAAI 2022), **EleGANt** (ECCV 2022), **Stable-Makeup** (**Apache-2.0**),
+  **SHMT** (NeurIPS 2024) and **Adv-Makeup** (`TencentYoutuResearch` — **affiliation declared in the org
+  name, Tencent, China**).
+- 🥇 **The segmentation foundations are Korean, with affiliation DOCUMENTED rather than inferred:**
+  `YBIGTA/pytorch-hair-segmentation` (**MIT**, 480★) — **YBIGTA is Yonsei University's data-science
+  society, named in the organisation itself.** 🔵 **An organisation name is a stronger attribution than a
+  README language and far stronger than an author's name**, which is why `thangtran480/hair-segmentation`
+  (**MIT**, 251★, Vietnam) and `wonbeomjang/mobile-hair-segmentation-pytorch` (**MIT**, 160★, Korea) are
+  marked **weak attribution — placed by author name only, not by a declared affiliation.**
+- 🥇🥇🥇 **And the regional instrument itself was REPAIRED here.** Pass 120 was ready to abandon CJK
+  probing fleet-wide. **Measured: `特殊メイク` = 0 and `특수분장` = 0 are CLEAN TRUE ZEROS with no
+  contamination, beside working positive controls `特效化妆` = 6 and `妆容迁移` = 5.** ⇒ **Japan and Korea
+  publish no open SFX make-up code, and that is now a MEASUREMENT rather than an instrument failure.**
+  🔴 **This is the most expensive gap on the plane: Japanese 特殊メイク is a major craft tradition with a
+  deep commercial industry, and it has no open-source presence at all.** Full method in
+  `agents/trending.md` (`cjk_v1`).
+- **Commerce is APAC's too, and it is the global category leader.** **Perfect Corp. (YouCam), Taiwan**, is
+  the independent incumbent in beauty AR and has moved to **API licensing**: a **February 2026** partnership
+  with True Beauty Lashes (LashLovr, using its Virtual Try-On and Face Analyzer API), a **hair and beard
+  API suite (June 2026)**, an **API project-management tool (June 2026)** and **AR foundation try-on for
+  TIRTIR (May 2026)**. **Meitu (China)** and **Banuba** are the other named players. ⚠️ **Dates and product
+  names are from the company's own newsroom and trade press — vendor sourcing, actionable but not
+  independent.**
+- 🔵 **Chinese artefacts are also the only ones shipping PRIVACY-FIRST architecture:**
+  `fanshouheng/makeup-match-prototype` (**AGPL-3.0**, 115★, pushed 2026-10-12) analyses facial proportions
+  **locally in the browser**, and `John-ssj/veil` applies make-up transfer specifically to stop a face
+  being used as training data.
+- 📌 **The APAC opportunity is PARTNERSHIP AND LICENSING, not greenfield build.** The region owns the
+  methods and the category-leading vendor; what it lacks is the film-department application — **nobody in
+  APAC has built the continuity layer either.** ⇒ **The defensible move is to compose APAC's permissive
+  research (`PSGAN` MIT + `CPM` BSD + `Stable-Makeup` Apache) into the production workflow nobody has
+  built, rather than to re-derive the models.**
   take it.
 
 ### LATAM
@@ -18336,6 +18440,42 @@ that works comes from a term of Brazilian institutional law, not from language.*
   screener watermarking.** 📌 **Fund it against the regional-bloc argument rather than one festival's
   budget: the per-festival budget is a few hundred dollars of fee revenue, and the Ibero-American
   co-production bodies are the only buyers at the right scale.**
+
+#### Pass 121 (2026-12-17) — make-up, hair & prosthetics: **LATAM has the SCHOLARSHIP and the TRAINING and none of the code — and the English probe would have published a zero**
+
+🥇 **The regional-language rule (pass 120's debt #2) was executed BEFORE anything was sealed or
+published, and it changed the answer.** `121-P7` was deliberately sealed **without** a LATAM zero for
+exactly this reason. **The English-language probe returns nothing for LATAM on this plane. Spanish and
+Portuguese queries return a documented regional practice.**
+
+- 🥇 **Academic work exists and is specifically on this plane.** A **Universidad Industrial de Santander
+  (UIS, Colombia, 2026)** thesis addresses **the design of a process for creating characterisation
+  prostheses using digital technologies**, with a section on 3D technologies applied to prosthetic design.
+  ⚠️ **Only its contents listing was retrievable; conclusions NOT verified.** 📌 **This is the 3D
+  appliance-design path that the entire global repository census lacks — and it exists as LATAM
+  scholarship rather than as code.**
+- 🥇 **Brazil has the institutional infrastructure, named in its own language:** a **UDESC** article on
+  **silicone prostheses for entertainment and forensic medicine**, and the **Laboratório de Caracterização
+  e Adereços** at **UNIRIO (Universidade Federal do Estado do Rio de Janeiro)** — a university
+  characterisation-and-props laboratory. **Senac São Paulo** runs vocational courses in **próteses cênicas
+  de silicone e transfer** (scenic silicone prosthetics), and a **UNESP** dissertation covers SFX make-up
+  for cinema. 🔵 **"Próteses cênicas" is a TRADE TERM, and like `healthcare c44`'s `ILPI` it names a
+  practice community, not merely a language.**
+- 🔴 **And the market datum is a WARNING, not an opportunity, which is why it is published:** a **Unicamp**
+  report states that **many prosthetics studios have closed due to falling demand**
+  (*"muitos estúdios de próteses tem fechado devido à desintensificação da procura"*). 📌 **The craft this
+  plane serves is CONTRACTING in Brazil. A tool sold as efficiency into a shrinking department is sold
+  against its buyer's interest — the honest framing for LATAM is capability preservation and training,
+  not headcount reduction.**
+- 🔴 **Code: ZERO. No LATAM repository was found on this plane in English, Spanish or Portuguese.** **This
+  zero is published only because it was measured in all three languages** — pass 120's `120-O3` found
+  that pass 119's LATAM zero was an English-language artefact, and this pass does not repeat that error.
+  ⚠️ **Argentina, Chile, Mexico, Peru and Uruguay were NOT probed in country-specific institutional terms.**
+- 📌 **The LATAM opportunity is the one place where the plane's missing 3D path has a local anchor:**
+  UIS's digital-prosthesis process + UNIRIO's and Senac's training base + Blender/Meshroom (free, and the
+  budget constraint is why it matters) = **a characterisation-prosthetics digital workflow built where the
+  craft knowledge and the teaching institutions already are.** 🔵 **Region placed by SOURCE OF THE
+  SCHOLARSHIP and by regulatory/trade term, not by author name.**
 
 ## Globant positioning
 
@@ -26325,3 +26465,40 @@ bytes.** 🔵 **That is the inverse of the usual failure mode in this KB — the
 to the byte and the business layer is entirely secondary — and it is published that way rather than
 dressed up.** **Before any client commitment: fetch the festival's own regulations, the IATSE agreement
 PDF and the Human Provenance in Film specification.**
+
+## Market map — pass 121 addendum (2026-12-17): the make-up, hair & prosthetics plane, **where the region that owns the code and the region that owns the constraint are on opposite sides of the world**
+
+**Plane censused: 25 repositories, 5,798★.** The cross-regional structure, stated once because no single
+regional section shows it:
+
+| axis | region that holds it | evidence |
+|---|---|---|
+| **The research and the methods** | 🥇 **APAC, overwhelmingly** | BeautyGAN, PSGAN, CPM, SSAT, EleGANt, Stable-Makeup, SHMT, Adv-Makeup — China, Korea, Vietnam, Taiwan |
+| **The permissive segmentation foundations** | 🥇 **APAC** | `YBIGTA` (Yonsei, declared), + 2 Korean/Vietnamese MIT repos (weak attribution) |
+| **The commercial category** | **APAC (Perfect Corp/YouCam, Taiwan)** vs **NA (ModiFace → L'Oréal)** — both closed | vendor newsrooms, trade press |
+| **The labour constraint** | 🔴 **NA, exclusively** | AMPTP–IATSE **Local 798** Supplemental Digital Production Agreement, 1 Mar 2025, with an **"Artificial Intelligence"** article — ⚠️ **named, NOT read: both hosts network-blocked** |
+| **The product-safety constraint** | **EMEA** | EU Cosmetics Regulation 1223/2009 + animal-testing ban ⚠️ **named from domain knowledge, not retrieved** |
+| **The physical-craft knowledge and training** | 🥇 **LATAM** | UIS Colombia digital-prosthesis thesis; UNIRIO characterisation lab; Senac próteses cênicas; UNESP/UDESC |
+| **Film make-up department software** | 🔴 **NOBODY** | one artefact on earth, 0★, unlicensed |
+
+🥇🥇🥇 **SEVENTH confirmation of this fleet's regional law, and the clearest instance yet: a region is
+not thin, it is thin ON AN AXIS.** **APAC holds the code, NA holds the permission to use it, EMEA holds
+the rules about what may touch skin, and LATAM holds the craft knowledge and the teaching institutions.**
+📌 **No region holds two of the four. A make-up engagement is therefore NECESSARILY multi-regional — the
+models come from Asia, the clearance comes from a New York collective agreement, and the only documented
+3D appliance-design process is a Colombian thesis.** 🔵 **That is precisely the shape a global studio can
+quote and a local vendor cannot.**
+
+🔴 **MONOCULTIVO DE EVIDENCIA, fourth industry running — and this pass is the worst case so far.** Only
+**NA** has an instrument from a bargaining party, and **this pass could not read it.** EMEA's regulations
+were not retrieved in primary form. APAC's commercial facts come from the vendor's own newsroom. LATAM's
+come from university repositories — **which are, ironically, the most independently-sourced evidence on
+the plane.** ⇒ 📌 **Inverted sourcing quality: the region with the least code has the best-sourced
+evidence, and the region with the most code has the most vendor-dependent evidence.**
+
+🔴 **Declared gaps, in full, because an informed gap is information and silence looks like coverage:**
+**Canada absent again** (fifth industry running). **Africa and the Middle East: not probed on this plane
+in any language.** **India: not probed, despite a film industry whose make-up and prosthetics volume
+plausibly exceeds every market named above — this is the largest single unexamined region of the pass and
+it is named rather than quietly omitted.** **Japan and Korea: measured at zero open code with a repaired
+CJK instrument — a real finding, not an absence of effort.**

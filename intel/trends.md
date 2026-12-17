@@ -14293,3 +14293,72 @@ the contractual ability to refuse the technology the way writers can.** ⚠️ *
 Designers Guild) wardrobe-specific terms were NOT located — declared gap.** ⚠️ **And one source dates
 the Basic Agreement's expiry to 30 September 2026 against an understanding that the 2024 Basic runs to
 2027; the conflict is published, not resolved.**
+
+## Pass 121 (2026-12-17) — trends on the make-up, hair & prosthetics plane: **the first plane in this KB where the newest research is the least usable, measured rather than asserted**
+
+### 1. ★★★ Capability and licence are moving in OPPOSITE directions, and the dates prove it
+
+| year | artefact | capability | licence |
+|---|---|---|---|
+| 2018 | BeautyGAN | the founding method | 🔴 no licence file |
+| 2020 | PSGAN | pose/expression robust | ✅ **MIT** |
+| 2021 | CPM | colour **and pattern** | ✅ **BSD-3-Clause** |
+| 2022 | EleGANt, SSAT | locally editable | 🔴 **CC BY-NC-SA 4.0** |
+| 2024 | Stable-Makeup | diffusion | ✅ **Apache-2.0** |
+| 2024 | **SHMT** (NeurIPS) | **latent diffusion, the ceiling** | 🔴 **CC BY-NC-SA 4.0** |
+| 2026 | **HairPort** (SIGGRAPH) | **3D-aware hair transfer** | 🔴 **CC BY-NC-ND 4.0** — *no derivatives* |
+
+📌 **Everything shippable on this plane was published in 2024 or earlier. Every 2026 research artefact is
+non-commercial, and the newest is also NoDerivatives, which bars even fine-tuning.** 🔵 **This is not a
+general open-source trend — pass 120's plane showed the opposite (MIT modal, maintained). It is specific
+to academic computer-vision output, where CC BY-NC-SA has become the default lab licence.** ⇒ **The
+practical consequence: a 2026 proposal that promises state-of-the-art make-up transfer is promising
+something it cannot lawfully ship. The best LAWFUL capability on this plane is from 2024.**
+
+### 2. ★★★ `NOASSERTION` is not "unknown" — on this plane it meant "no commercial use", five times out of five
+
+Every `NOASSERTION` repository was opened and read by bytes. **Five of five carried a real, long,
+unambiguous non-commercial licence.** 🔴 **Fourth consecutive industry in which the SPDX metadata field
+misled in a decision-relevant direction, and the first in which it did so SYSTEMATICALLY on one plane.**
+📌 **Operational rule, now earned four times over: `NOASSERTION` triggers a byte read, never a
+"follow up with legal later" — because the answer is usually already written down in 20 kB of
+perfectly clear English.**
+
+### 3. ★★ Nobody has reported how any of this performs across skin tones
+
+**0 of 6** make-up-transfer repositories mention Fitzpatrick, Monk Skin Tone, skin tone, dark skin, bias
+or fairness. **The one repository that engages skin tone treats it as a CLASSIFICATION OUTPUT to grade,
+not as an axis the model might be worse along.** 🔴 **On a plane whose subject is applying colour to human
+skin, this is an acceptance-test gap before it is an ethics gap** — and it is the first question a
+broadcaster's standards desk will ask. 🔵 **It is also the cheapest defensible differentiator available
+here: a per-tone evaluation of the three permissive models would be the first in existence.**
+
+### 4. ★★ The craft is contracting in at least one major market, and the trend press does not say so
+
+A **Unicamp** report records that **many Brazilian prosthetics studios have closed on falling demand.**
+📌 **Set against the industry-level 2026 forecasts — Netflix disclosing ~300 titles that touched
+generative-AI workflows in H1 2026 (L.E.K.), Google's $75 m investment in A24 to co-develop AI filmmaking
+tools, McKinsey calling gen-AI the most transformative force since streaming — the picture for THIS
+department is not disruption-by-AI but demand decline that predates it.** 🔴 **A tool pitched as
+efficiency into a contracting craft department is pitched against its own buyer. The honest framing is
+capability preservation, training and continuity support.** ⚠️ **One regional source; not generalised
+beyond Brazil.**
+
+### 5. ★★ AI terms have reached a make-up-and-hair collective agreement — and this pass could not read them
+
+The **AMPTP–IATSE Local 798** Supplemental Digital Production Agreement (**1 March 2025**, Make-Up Artists
+and Hair Stylists, New York) carries an article titled **"Artificial Intelligence"** per its table of
+contents. 🔴 **DECLARED GAP: both hosts serving the PDF are blocked by this session's network policy
+(`local798.net` → 403 at the agent proxy; `amptp.org` → does not resolve). The clause is NAMED, NOT READ,
+and is not paraphrased.** ⚠️ **Local 706 (Hollywood) could not be shown to carry equivalent language —
+not-located, not absent.** 📌 **Even unread, the existence of the article changes the engagement shape: an
+automated look-design tool on a union production is a bargained matter. Reading that article is the single
+highest-value unknown on this plane and it is pre-registered as debt for pass 122.**
+
+### 6. ★ The adversarial inversion: make-up as anti-recognition, not as beautification
+
+`AMT-GAN` (**MIT**, CVPR 2022), `Adv-Makeup` (academic-only, IJCAI 2021) and `veil` all use make-up
+transfer **to defeat face recognition or to poison training data.** 📌 **The plane contains a
+performer-likeness-protection capability that nobody filed under make-up — and likeness is the industry's
+live labour dispute.** ⚠️ **Explicitly dual-use: the same code that shields a performer's face defeats a
+verification system. Published with the defensive use named and the offensive use flagged.**

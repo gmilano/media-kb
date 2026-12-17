@@ -17924,3 +17924,133 @@ only buyer at the right scale, and data sovereignty over unreleased national cin
 that reaches them.** 🔵 **The same stack serves the APAC gap, where a WeChat Mini Program front-end
 (`Olorinm/festival-miniapp`, 7★ — and 🔴 **no licence, so study it, do not fork it**) is the only
 regionally-native delivery vehicle anyone has attempted.**
+
+## Pattern 357 — The make-up continuity desk (the plane's only real unit of work; Global, APAC models + NA clearance)
+
+**The problem, stated the way the department states it:** which look, on which character, in which scene,
+photographed from which angle, and does today's application match the one from eleven shooting days ago.
+**This is done today with a digital camera and a spreadsheet, and there is no open tool for it anywhere
+on earth** — measured: six queries, one hit, 0★, unlicensed (`agents/top.md`).
+
+**The wiring, with real repos:**
+
+1. **Host the data in [`cgwire/kitsu`](https://github.com/cgwire/kitsu)** (**AGPL-3.0**, 801★, pushed
+   2026-12-17). A **character look** is an *asset* with versions; a **scene** is a *shot*; "this look
+   appears in these scenes" is Kitsu's existing asset-to-shot casting relation. **Do not build a tracker —
+   Kitsu already is one, and it is in real animation/VFX studio use.** 🔴 **The AGPL network clause decides
+   your deployment model before you write a line: on-prem per production, or your own service becomes
+   AGPL. Decide this first, not at delivery.**
+2. **Segment each continuity still with
+   [`yakhyo/face-parsing`](https://github.com/yakhyo/face-parsing)** (**MIT**, 347★, pushed 2026-12-17 —
+   the only actively-maintained permissive artefact on the plane). Per-region masks (lip, brow, eye, skin,
+   hair) become the **coordinate system** in which "the same look" is a comparable measurement rather than
+   an opinion.
+3. **Add hair with [`YBIGTA/pytorch-hair-segmentation`](https://github.com/YBIGTA/pytorch-hair-segmentation)**
+   (**MIT**, 480★) or, for on-set and no-egress,
+   [`wonbeomjang/mobile-hair-segmentation-pytorch`](https://github.com/wonbeomjang/mobile-hair-segmentation-pytorch)
+   (**MIT**, 160★).
+4. **Compare, do not generate.** Per-region colour statistics between today's still and the approved
+   reference give a **drift number per face region**. 📌 **This is the whole pattern: the department's need
+   is MEASUREMENT, and the plane's research is all GENERATION. Generation is the part you do not need and
+   cannot license; measurement is the part nobody has built and needs no restricted model at all.**
+5. **Only then, optionally, preview with
+   [`wtjiang98/PSGAN`](https://github.com/wtjiang98/PSGAN)** (**MIT**) or
+   [`VinAIResearch/CPM`](https://github.com/VinAIResearch/CPM) (**BSD-3-Clause**, handles painted patterns,
+   not just tint) — for *proposing* a look in prep, never for deciding a match on set.
+
+🔴 **What you may NOT wire in, and the reason is the licence, not the quality:** `SHMT`, `EleGANt`, `SSAT`
+(**CC BY-NC-SA 4.0**) and `HairPort` (**CC BY-NC-ND 4.0** — fine-tuning barred). ⚠️ **And specifically do
+NOT take [`ywythu/ComfyUI_SHMT`](https://github.com/ywythu/ComfyUI_SHMT) as a shortcut: the NODE is MIT
+and the MODEL it loads is non-commercial. An MIT wrapper does not launder a non-commercial model.**
+
+**Why it is defensible:** steps 1–4 use only **AGPL + MIT** code, need **no restricted model**, run
+**on-device** (so no performer's face leaves the trailer — the EMEA sovereignty argument), and deliver the
+one artefact the department already keeps by hand. **The AI is in the measurement, not in the pixels.**
+
+## Pattern 358 — The per-skin-tone evaluation nobody has published (Global; the cheapest differentiator on the plane)
+
+**The gap, measured:** `0 of 6` make-up-transfer repositories report any evaluation across skin tones —
+not Fitzpatrick, not Monk Skin Tone, not one demographic term. The only repo touching skin tone
+([`JACKYLUO1991/…skin-color-evaluation`](https://github.com/JACKYLUO1991/Face-skin-hair-segmentaiton-and-skin-color-evaluation),
+**Apache-2.0**, 182★) treats tone as a **grading output**, not as a fairness axis.
+
+**The recipe, and it is small:**
+
+1. Take the three **permissive** models — `PSGAN` (**MIT**), `CPM` (**BSD-3**), `Stable-Makeup`
+   (**Apache-2.0**). **No licence obstacle, no model gate.**
+2. Stratify a held-out set by **Monk Skin Tone** (10 points) — the scale is published and citable.
+3. Report transfer fidelity **per tone band**, with the failure modes named, and **pre-register the gates
+   before running** (the `rayc0/iddsi-open` discipline imported from `healthcare c44`: publish the
+   measurement even when it fails, and especially then).
+4. Use `JACKYLUO1991`'s HLNet (**Apache-2.0**) for the tone-grading step so the stratification itself is
+   reproducible from open code.
+
+📌 **Why this is worth more than a model:** it is the first question a broadcaster's standards desk asks,
+no upstream repo has answered it, it costs one evaluation rather than one research programme, **and it is
+publishable** — which converts a compliance cost into the plane's only piece of independent evidence.
+🔵 **It also substitutes for a pilot: a client asking "can we automate make-up application across our
+cast" gets a measured answer instead of a three-month trial.**
+
+## Pattern 359 — The performer-likeness shield (NA-constrained, MIT-only, and flagged dual-use)
+
+**Three on-plane repositories apply make-up to defeat face recognition.** Only one is usable:
+[`CGCL-codes/AMT-GAN`](https://github.com/CGCL-codes/AMT-GAN) (**MIT**, 93★, CVPR 2022) — generates
+make-up that **protects facial privacy while still looking like make-up**. The other two are
+`TencentYoutuResearch/Adv-Makeup` (🔴 **academic-only + a clause forbidding use alongside other
+open-source software**) and `John-ssj/veil` (🔴 no licence).
+
+**Where it fits:** promotional stills and BTS imagery of performers, released under a likeness regime that
+NA's collective agreements are actively bargaining over. **The ask is "publish this image without feeding
+the scrapers", and `AMT-GAN` is the only lawful open implementation of that idea on this plane.**
+
+⚠️ **Dual-use, stated plainly and not buried:** the identical capability defeats a face-verification
+system. **It is recorded because the defensive application is a real and current client need, and flagged
+because the code does not know which one it is being used for.** 🔴 **Do not propose it into any identity,
+KYC or access-control context.**
+
+## P66 — `norm_v19` is RETIRED, and the rule it leaves behind (Global; method, not content)
+
+**Pass 120 committed `norm_v19` at P63 specifically so it could be refused, and asked pass 121 for a
+verdict on evidence. Verdict: RETIRED.**
+
+**Evidence:** 13 of 13 clean MIT files on this plane (raw range **1,057–1,092 B**) normalise under
+`norm_v18` to **859 / `ff77843f5056`** — the same constant as on pass 119's and pass 120's planes, now
+**37 files across three planes**. `norm_v19` returns **858 / `6ba6d7415021`** for every one of them.
+
+📌 **The reasoning, which is the transferable part:** `norm_v19` differs from `norm_v18` by
+`rstrip(b'.')`, and on every MIT file that strips exactly one byte. **It therefore relabels every member
+of the set identically. A transform that moves every point by the same offset partitions nothing** — and
+a normaliser exists for exactly one purpose, to answer *"are these two licences the same?"* 🔴 **It has
+never changed that answer, in 37 attempts, and the Microsoft trailing-period variant that motivated it has
+not recurred.** ⇒ **`norm_v18` is the fleet constant. `norm_v19` is retired, not carried as debt.**
+
+🔵 **And the constant is more useful than the retirement:** authors on this plane are Chinese, Korean,
+Vietnamese, Japanese and European, have never met, and their MIT files differ by up to 35 raw bytes while
+agreeing to the byte after normalisation. ⇒ **An MIT file that does NOT hash to `859/ff77843f5056` has
+been EDITED, and that is a one-command test for a rider hidden in a familiar-looking licence** — which is
+exactly how `TencentYoutuResearch/Adv-Makeup` would have been caught before reading 25 kB by hand.
+
+## P67 — `cjk_v1`: the CJK probe is REINSTATED, and the diagnosis it replaces was wrong (Global; method)
+
+**Pass 120's debt #3 ordered: build a tokenisation-aware CJK predicate or STOP RUNNING CJK PROBES**,
+on the evidence that `衣装` returned a 27,415★ book list and `戏服` a Golang interview guide. **Measured
+this pass, the diagnosis is wrong in its cause and its remedy.**
+
+**`Dujltqzv/Some-Many-Books` (27,419★) ranks #1 on five of six CJK probes**, across totals of 5, 9, 343
+and 743. Its description is a long run of CJK characters and full-width spaces, so it matches nearly any
+CJK substring. **The contamination is not spread through the index — it is a SMALL, NAMEABLE SET of
+CJK-soup repositories** (`Dujltqzv/Some-Many-Books`, `fighting41love/funNLP`, `cirosantilli/*`).
+
+**`cjk_v1`, adopted:**
+1. **Probe with ≥ 4-character domain compounds**, never 2-character words. Measured contrast on one run:
+   `特殊メイク` **0**, `특수분장` **0**, `特效化妆` **6**, `妆容迁移` **5** — against 2-character controls
+   `衣装` 343, `假发` 743.
+2. **Subtract the known soup repositories before reading a count.**
+3. **Read the survivors** (`virgin_v5`), because 4 of 6 and 4 of 5 above were genuinely on-plane.
+
+🔴 **What this cost and what it recovers:** pass 120 published APAC as *unmeasured* on its plane because of
+this, and was one pass from retiring a whole region's instrument on the strength of two queries. **Here it
+yields a real finding instead: Japan and Korea publish NO open SFX make-up code — a measured zero with a
+working positive control beside it, not an absence of effort.** 📌 **The general lesson is the one this KB
+keeps re-earning from a new direction: when an instrument returns noise, identify the NOISE SOURCE before
+condemning the instrument. Pass 120 inferred a property of the language; the cause was one repository.**

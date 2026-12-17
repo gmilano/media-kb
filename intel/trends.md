@@ -14206,3 +14206,90 @@ no extra call.**
 - **Datasets: ONE originated, academic, MIT** — `Garment-Pattern-Generator`'s *Datasets of 3D Garments
   with Sewing Patterns*.
 - **Regions: 32 of 36 repositories carry NO jurisdiction signal at all (88.9 %).** 🔴 **This number was 94.4 % before the existence-gate fix: two of the four attributable repositories were among the four the broken gate had marked UNCONFIRMED. The instrument defect was silently inflating a published regional statistic.** See `intel/market.md`.
+
+## 2026-12-17 — pass 120: the film-festival submission, programming & screener plane
+
+**Trend 353 — DISCLOSURE WON AND BANS LOST, AND THE DISCLOSURE IS A DIFFERENT FREE-TEXT FIELD AT EVERY
+FESTIVAL.** The 2026–27 cycle settled the AI question on the circuit, and it settled it the same way
+everywhere: **festivals ask filmmakers to declare AI use rather than forbid it.** TIFF's 2026 FAQ asks
+filmmakers to disclose at submission *and to detail which components AI applies to*; Sundance requires
+disclosure of any AI usage; Berlinale accepts AI-assisted films and *may ask for additional information
+during submission*; SXSW requires disclosure as part of submission; Tribeca requires disclosure
+(⚠️ **one source reports Tribeca's 2026 rules contain no AI clause — the two conflict and both are
+published here, unaveraged**); BFI London's submissions page carries **no AI clause at all**.†
+📌 **Four festivals, four different questions, one production.** A feature submitting to twenty
+festivals answers the same factual question twenty times in twenty incompatible shapes, by hand, under
+deadline. **That is the plane's actual unit of work and no software anywhere performs it.**
+
+🔴 **Trend 354 — CANNES IS A PUBLISHED CONTRADICTION AND THIS KB REFUSES TO RESOLVE IT.** Several
+outlets report that Cannes ruled generative-AI films out of competition in **April 2026**. One source
+that went to the regulations reports the **2026 rules contain no clause on AI whatsoever**.† **No
+festival text saying otherwise was located.** ⚠️ **Published as a contradiction, not as a fact and not
+as an average** — the standing rule from `intel/trends.md:14094`. 🔵 **What IS documented at Cannes is
+adjacent and already in this KB** (`intel/market.md:21349`): **Human Provenance in Film**, a voluntary
+three-tier labelling standard — **No AI Used / Assistive AI / Generative AI** — launched at the
+**Marché du Film in May 2026** and *designed to travel through sales and distribution paperwork*.
+📌 **That is the schema the twenty-festival disclosure problem has been waiting for, and nothing
+implements it.**
+
+**Trend 355 — NO FESTIVAL USES AI TO SELECT, AND THE PROGRAMMERS SAY SO IN THEIR OWN RULES.** As of
+mid-2026 there is **no verified evidence that any major festival uses AI to triage or score
+submissions**†; the AI-dedicated festivals state that a **human programming team** reviews
+submissions, assesses eligibility and selects the programme, with juries judging *artistic quality,
+originality, cinematic craft and the creative integration of AI*.† 🔴 **This is not a technology gap, it
+is a legitimacy constraint: the selection decision is the festival's entire product, and automating it
+destroys the thing being sold.** 📌 **Consequence for any engagement: build for the programmer's
+INBOX — deduplication, eligibility checking, format validation, disclosure normalisation, screener
+security — and never for the programmer's VERDICT.** The number of festivals *accepting* AI-generated
+submissions is reported to have risen **8 (2024) → 30+ (2026)**†, ⚠️ a vendor-blog figure with no
+primary dataset behind it.
+
+**Trend 356 — THE SCREENER IS ALREADY WATERMARKED, BY HAND, WITH PROPRIETARY TOOLS.** Festival
+submission guidance already instructs filmmakers that festivals *apply their own forensic watermarking
+to submissions for anti-piracy tracking*, and festival FAQs describe screening links as
+*password-protected, time-limited, watermarked or download-disabled*, with per-recipient links†.
+🥇 **So the demand is established, operational and universal — and `facebookresearch/videoseal` (MIT,
+839★, pushed 2026-11-10) does exactly this for video, for free, against an f6s software category of
+paid vendors.** 🔴 **The adoption gap is total: not one festival-side repository in the index links
+to it.**
+
+**Trend 357 — THE COST OF THE CIRCUIT IS A MEASURABLE NUMBER AND IT IS WHY THE PLANE HAS NO SOFTWARE.**
+Published 2026–27 fees: **Sundance $125 late feature / $95 late short**; **Berlinale €175 feature /
+€75 short**; **Cannes ~€25 short / €75 feature** (third-party listing)†. A 15–25 festival run is
+estimated at **$800–$1,500 in entry fees alone**, before DCP and travel†. 📌 **The money on this plane
+flows from thousands of individual filmmakers to hundreds of small non-profits, one $75 transaction at
+a time. There is no party with both the budget and the incentive to build shared infrastructure — which
+is precisely the structural condition under which an open substrate wins, and precisely why none has
+emerged.**
+
+🔴 **Trend 358 — THE FESTIVAL COUNT DISAGREES WITH ITSELF BY 8×, AND THE DISAGREEMENT IS PUBLISHED.**
+Submission databases *"currently track more than **1,500** actively listed festivals worldwide"*†;
+an EBSCO research starter citing a 2024 article states *"more than **twelve thousand** film festivals
+take place throughout the world each year"*†. **Both are recorded. Neither is averaged.** 📌 **The gap
+is almost certainly definitional — "listed on a submission platform" versus "an event that happens" —
+and that definition is itself the market-sizing question.** Vendor market figure, marked and not to be
+quoted to a client: **$3.2 bn (2025) → $3.37 bn (2026)**, with **APAC ~35.2 %** and **Europe ~28.8 %**
+of it.† Audience trend: average tickets per festival **~5,600 (2021) → 7,500+ (2025)**, sourced to an
+Eventive white paper whose body this pass **could not read past the title page** — declared, not
+inferred.
+
+🥇🥇 **Trend 359 — THE PLANE'S DEEPEST ASYMMETRY: THE LARGEST REGIONAL MARKET HAS THE SMALLEST CODE
+LAYER.** The same vendor split that puts **APAC at ~35.2 % of global festival market value** sits
+against an APAC open-source layer of **exactly one repository** — `Olorinm/festival-miniapp`, a WeChat
+Mini Program festival planner, **7★, no licence file**. 🔴 **One third of the money, one repository, and
+that repository cannot be used by anyone because it carries no grant.** See `intel/market.md`.
+
+**Trend 360 — AND THE UNION WROTE THE AI CLAUSE BEFORE THE FESTIVALS DID** (this pass's discharge of
+pass 119's debt #5). The **2026–2028 IATSE Low Budget Theatrical Agreement**, published by the
+**Costume Designers Guild**, carries **a dedicated AI article for the first time**: employees assigned
+to use an AI system *"including by inputting prompts or otherwise overseeing the use of the AI System,
+shall continue to be covered under the terms of this Agreement"*, and **the employer must provide the
+International Union with any written policies governing AI use** by covered employees, with a carve-out
+for temporary feasibility testing. **IATSE Local 212 (Alberta, Canada)** carries near-identical AI
+language alongside costume-designer rates.† 📌 **The obligation that matters to a studio is the second
+one: deploying an AI tool in a covered department produces a DOCUMENT OWED TO A UNION.** 🔴 **Dissent is
+on the record too — the ADG Set Designers Council recommended voting the deal down, arguing crew lack
+the contractual ability to refuse the technology the way writers can.** ⚠️ **Local 892 (Costume
+Designers Guild) wardrobe-specific terms were NOT located — declared gap.** ⚠️ **And one source dates
+the Basic Agreement's expiry to 30 September 2026 against an understanding that the 2024 Basic runs to
+2027; the conflict is published, not resolved.**

@@ -6158,3 +6158,46 @@ indistinguishable from a broken query.
   (`costumier`) or German (`Kostümbild`).** **`figurino` and `vestuario` are the highest-value unprobed
   handles** — Brazil and Mexico both have large costume-producing industries, and this pass has no
   measurement of either. **Reported as unprobed, not as absent.**
+
+### Festival submission & programming platforms — pass 120 (2026-12-17): the vertical where every incumbent is closed and every open option is a conference tool
+
+**The commercial layer — all proprietary, and the regional split is the point.** None of these has an
+open-source counterpart; this is the clearest "buy or build, never fork" vertical the KB has censused.
+
+| platform | operator / region | model | what it is |
+|---|---|---|---|
+| **FilmFreeway** | **North America** (Canada) | Proprietary; free for filmmakers to browse, festivals pay | 🥇 **The category-dominant submission rail.** The platform of record for most of the English-speaking circuit **and for much of LATAM** — ANIMA LATINA (Buenos Aires) and ÍCARO (Centroamérica) both name it as their *sole* channel† |
+| **Withoutabox** | **North America** (Amazon / IMDb) | Discontinued | The predecessor FilmFreeway displaced. Named here because its death is why one platform now holds the rail |
+| **Festhome** | **EMEA** (Spain, Barcelona) | Proprietary; free accounts for festival staff | 🥇 **The second rail, and it is the one LATAM festivals actually mandate.** Festival de Cine Latinoamericano de Rosario (Argentina) and 3 Margens (Triple Frontera) both route submissions through it — the latter *"exclusivamente … no se aceptarán inscripciones por ningún otro medio"*† |
+| **MoviBeta** | **EMEA** (Spain) | Proprietary, paid for filmmakers | A third Iberian platform. Not free to submitters† |
+| **Promofest / Submittable** | **EMEA** (Spain) | Proprietary | Distribution company operating a submission service† |
+| **FilmFest Platform** | **EMEA** (France) | Proprietary | The staple for small and mid-range French-speaking festivals† |
+| **Docfilmdepot** | **EMEA** | Proprietary | Documentary-specific submissions† |
+| **WFCN** | Global | Free for filmmakers and for no-fee festivals | The free-tier entrant† |
+| **Eventive** | **North America** | Proprietary SaaS | Virtual/hybrid festival screening, ticketing and audience analytics; publisher of the 2026 *Resurgence of Film Festivals* white paper† |
+| **Forensic-watermarking vendors** | Global | Proprietary, per-asset pricing | A whole f6s software category of AI "self-training invisible watermark" and crawler products for screener leak tracing†. 🔴 **This is the category `facebookresearch/videoseal` (MIT, 839★) competes with for free** |
+
+**The open layer — and every single entry was built for a conference, not a festival.**
+
+| platform | repo | licence (bytes) | ★ | what it gives a festival |
+|---|---|---|---|---|
+| **Indico** | [indico/indico](https://github.com/indico/indico) | **MIT** (1,101 B → 859) | 2,142★ | 🥇 **The recommended substrate.** Abstracts/calls, review workflows, programme committees, timetabling, registration, rooms. CERN-maintained, permissive, daily commits |
+| **Open Source Event Manager** | [openSUSE/osem](https://github.com/openSUSE/osem) | **MIT** (1,082 B → 859) | 930★ | CFP → review → programme → tickets → sponsors, in one Rails app. 506 forks |
+| **frab** | [frab/frab](https://github.com/frab/frab) | **MIT** (1,198 B → 859) ⚠️ bundling notice | 730★ | Scheduling and speaker coordination from the CCC lineage. **The only permissive option whose licence the API mislabels** |
+| **pretalx** | [pretalx/pretalx](https://github.com/pretalx/pretalx) | 🔴 **AGPL-3.0 + 2,699 B rider** | 966★ | The closest functional match to submission → review → schedule. **Copyleft: deploy as a service, do not embed** |
+| **pretix** | [pretix/pretix](https://github.com/pretix/pretix) | 🔴 **AGPL-3.0 + 17,331 B rider** | 2,599★ | Box office and entry control; **its own description names festivals**. Same copyleft constraint, larger rider |
+| **HotCRP** | [kohler/hotcrp](https://github.com/kohler/hotcrp) | **BSD-style (Kohler/UC)** (1,540 B) | 446★ | Blind review, conflicts of interest, reviewer assignment, scoring rubrics — **a jury engine under another name** |
+| **OpenReview** | [openreview/openreview-py](https://github.com/openreview/openreview-py) | **MIT** (1,067 B → 859) | 277★ | Programmable review workflows via API — the only agent-drivable option |
+| **DCP-o-matic** | [cth103/dcpomatic](https://github.com/cth103/dcpomatic) | GPL-2.0 | 175★ | **Prior art, pass 10.** The canonical DCP authoring tool — what a festival receives and projects |
+
+🔴 **THE GAP, STATED AS A SENTENCE A CLIENT CAN ACT ON: there is no open-source film-festival
+submission platform. Not a weak one — none.** `festival submission management` returns **4 repositories
+in the entire index**, the best at **1★**; `film submission tracker filmmaker` returns **0**; a
+dedicated web search for an open FilmFreeway alternative returned **only proprietary products**†.
+**Every option above is either a closed platform or a conference tool wearing a festival's job.**
+
+⚠️ **The honest caveat on this whole section.** Every row marked † comes from festival guidance pages,
+filmmaker trade blogs, platform marketing or a software directory. **No festival's own regulations were
+fetched in their original form this pass**, and the platform-exclusivity clauses quoted above are taken
+from festival announcement pages and FilmFreeway/Festhome listings rather than from signed rules.
+**Verify against the official entry page before any client commitment.**

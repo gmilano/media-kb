@@ -17783,3 +17783,144 @@ reading twenty-four lines tells them apart, and reading them cost under a minute
 ⚠️ **And the limit of this pattern, named so it is not oversold: it tells you what THIS KB has already
 written. It says nothing about what exists in the world. A plane can be virgin here and saturated on
 GitHub — which is precisely what `cloth simulation` turned out to be, at 4,665★.**
+
+## P65 — The licence-and-existence gate, third revision: what pass 119's defect and this pass's own defect together prove (Global; run before any repo table ships)
+
+**Pass 118 ruled *"metadata from search, existence from raw"*. Pass 119 implemented it, keyed the raw
+probe on GUESSED README filenames, and the gate deleted four real repositories whose failures
+correlated by author.** This pass re-keyed the gate and then **broke it again in the opposite
+direction.** Both halves are published, because together they give the rule its final shape.
+
+| # | the defect | how it showed up | the fix |
+|---|---|---|---|
+| **1** | 🔴 **Existence keyed on a guessed filename** (pass 119) | `raw.githubusercontent.com` is case-sensitive; three repos used `ReadMe.md`, one had no root readme. **4 real repos deleted, all correlated by author** | **Key existence on the REPOSITORY, never on a file**: `git ls-remote --exit-code https://github.com/<slug>`. **Regression: pass 119's 36 published slugs ⇒ 36/36 present, 0 false absences** |
+| **2** | 🔴 **LICENCE keyed on a guessed filename** (**this pass, and it is mine**) | `kinaklub/next.filmfest.by` published by my own probe as **"NO LICENCE FILE (7 names)"**. The API said `Unlicense`. **The API was right**: the file is `UNLICENSE` — the one filename the Unlicense convention mandates, and the one my list did not hold. Its README even explains the choice | **A byte-probe ABSENCE must be reconciled against the API's SPDX claim before it is published.** When the API names a licence and the bytes say absent, **the suspect is the NAME LIST, not the repository** |
+| **3** | 🔴 **`norm_v18` returning a number is NOT an MIT assertion** | `kohler/hotcrp` passes the gate (`find(b'Permissionishereby')` succeeds) and returns **1,210 / `31a2fc8354a9`**. It is **not MIT** — it is a BSD-style Kohler / Regents-of-the-University-of-California licence | **Only `859 / ff77843f5056` asserts MIT.** The grant phrase is a necessary gate and a BSD variant can pass it. **Never infer MIT from "v18 returned a value"** |
+| **4** | 🔴 **The research signal on an operations plane is `arXiv`, not a DOI** | Debt #3's instrument (`grep -E '10\.[0-9]{4,}/'`) returned **0 of 7** on-plane repos. `facebookresearch/videoseal` — the one research artefact — carries **`arxiv.org/abs/2412.09492`** and no DOI | **Probe `arxiv` OR `10\.[0-9]{4,}/`.** A DOI-only probe returns a false zero on exactly the repos it exists to find |
+| **5** | 🔴 **Two-character CJK probes are not instruments** | `衣装` returned a **27,415★ book list** and a VPN repo as top hits; `戏服` returned the same book list and a Golang interview guide | **A CJK probe needs `in:name` scoping and a tokenisation-aware predicate.** Until then, **neither its hits nor its zeros carry information** |
+
+🔴 **The generalisation, and it is the sixth pass in a row to land on the same place: every filename in
+a census is a GUESS, and a guess inherits the conventions of whatever it guessed.** Pass 119 guessed
+READMEs; this pass guessed licences. **The only non-guessed keys available are the repository itself
+(`ls-remote`) and the fields the API hands back (`default_branch`, `license.spdx_id`). Use those as
+keys and use filenames only as a last resort, with the API's claim as the cross-check.**
+
+### P63 addendum (2026-12-17) — **`norm_v19` COMMITTED, discharging pass 119's debt #2**
+
+Pass 119 found that `norm_v19` was cited as authority in **two published data rows**
+(`agents/top.md:10676`, `repos/foundations.md:11606`) while `def norm_v19` had **0 occurrences
+KB-wide** — the file holding the function did not hold the current constant. **It is committed here so
+it can be refused.**
+
+```python
+import hashlib, re
+def norm_v19(d: bytes):
+    """v18 + rstrip(b'.') after the quote fold. Returns (length, md5[:12]) or (None, None)."""
+    s = re.sub(rb'\s+', b'', d)                  # 1. kill ALL whitespace (pass 92)
+    j = s.find(b'Permissionishereby')             # 2. BODY ONLY -> drops the title line
+    if j < 0:
+        return None, None                         # NOTE (P65 #3): passing this gate is NOT "MIT"
+    s = s[j:]
+    s = s.replace(b'\xe2\x80\x9c', b'"').replace(b'\xe2\x80\x9d', b'"')  # curly -> straight
+    s = s.replace(b"'", b'"')                     # 3. fold quote char (pass 100)
+    s = s.rstrip(b'.')                            # 4. v19: absorb the Microsoft trailing-period variant
+    return len(s), hashlib.md5(s).hexdigest()[:12]
+```
+
+**Validation on this plane, 2026-12-17 — 11 of 11 clean MIT files, raw range 1,065–1,198 B:**
+
+| repo | raw | `norm_v18` | `norm_v19` |
+|---|---|---|---|
+| `indico/indico` | 1,101 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `openSUSE/osem` | 1,082 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `frab/frab` | 1,198 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `brightfish-be/DcpToolkit` | 1,100 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `markokraemer/trackstage` | 1,070 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `kazaneza/African-Movies-Festival-…` | 1,065 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `OwenYou/DCP_Misc_Tools` | 1,067 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `openreview/openreview-py` | 1,067 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `facebookresearch/videoseal` | 1,087 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `facebookresearch/content-seal` | 1,086 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| `ShieldMnt/invisible-watermark` | 1,066 | **859 / `ff77843f5056`** | **858 / `6ba6d7415021`** |
+| *control* `kohler/hotcrp` (BSD-style) | 1,540 | 1,210 / `31a2fc8354a9` | 1,209 / `7e848cfb317a` | 
+| *control* `pretix` (AGPL+rider) | 51,854 | **None** ✅ | **None** ✅ |
+| *control* `blendogames/filmfester` (Zlib) | 853 | **None** ✅ | **None** ✅ |
+
+📌 **`norm_v19` is now 24 for 24 across two planes (13 in pass 119, 11 here) and has NEVER ONCE
+differentiated itself from `norm_v18` outside the single Microsoft variant that motivated it.** 🔵 **It
+is retained rather than retired because it strictly dominates — it absorbs that variant and reproduces
+`v18` everywhere else — but the honest statement is that on 24 real files it is a one-byte difference
+with no decision attached. Published so a later pass can retire it on evidence.**
+
+## Pattern 310 — The twenty-festival AI-disclosure desk (the plane's only real unit of work; Global)
+
+**The problem, stated as a producer experiences it.** One finished feature submits to twenty festivals.
+**TIFF** asks for disclosure *and which components AI applies to*; **Sundance** asks for any AI usage;
+**SXSW** asks as part of submission; **Berlinale** accepts and *may request further information*;
+**Tribeca** is contradictory in the sources; **BFI London** asks nothing; **Cannes** is a published
+contradiction.† **Twenty incompatible free-text answers to one set of facts, written by hand, under
+deadline, by the person least able to afford a mistake.** 🔴 **No software anywhere does this**, and
+`AI agent video submission review triage` returns **TOTAL = 0** in the index.
+
+**The wiring, with the specific repos named.**
+
+1. **Schema** — adopt **Human Provenance in Film**'s three tiers (**No AI Used / Assistive AI /
+   Generative AI**, launched at the Marché du Film, May 2026) as the internal canonical vocabulary.
+   It is the only festival-facing provenance schema that exists and it was **designed to travel through
+   sales and distribution paperwork** — which is the same journey a disclosure makes.
+2. **Facts layer** — the production's actual AI usage, per department, per shot. 🔵 **This is already
+   half-built in this KB:** pass 119's costume/props ground and pass 59's dailies ground both record
+   department-level artefacts, and **C2PA/provenance assertions already censused in `agents/top.md`**
+   carry per-asset claims. **Do not invent a new store; read the one the post pipeline already writes.**
+3. **Review and scoring backend** — **`indico/indico` (MIT)** or **`kohler/hotcrp` (BSD-style)**. Both
+   model exactly the missing object: a *submission* with *per-reviewer scores*, *conflicts of interest*
+   and a *committee decision*. **A festival jury is a programme committee with a different noun.**
+   🔴 **Use Indico, not pretalx or pretix: those two are AGPL-3.0 with 17 KB and 2.7 KB of riders, and
+   this deliverable is a client's proprietary desk.**
+4. **Renderer** — one mapping per festival from the canonical tier to that festival's required wording.
+   **This is the billable artefact and it is a content problem, not an ML problem**: each mapping is a
+   short, auditable, human-reviewed template.
+5. **Screener security, same pipeline** — **`facebookresearch/videoseal` (MIT, 839★)** for
+   per-recipient forensic video watermarking, **`ShieldMnt/invisible-watermark` (MIT, 1,994★)** for
+   stills and posters. Festivals already demand watermarked, time-limited, download-disabled,
+   per-recipient links†, and currently buy that from proprietary vendors.
+6. **Delivery format** — **`cth103/dcpomatic` (GPL-2.0, pass 10)** or **`brightfish-be/DcpToolkit`
+   (MIT)** for the DCP the festival actually projects. ⚠️ **DCP-o-matic is GPL-2.0: deploy it as a tool,
+   do not link it into a closed product.**
+
+🔴 **The guard rail that makes this sellable, and it must be said in the first meeting: this pattern
+NEVER touches the selection decision.** No major festival uses AI to triage or score submissions†, the
+selection decision is the festival's entire product, and an engagement that appears to automate it will
+be refused. **Build the programmer's inbox — eligibility, format validation, deduplication, disclosure
+normalisation, screener security. Never the programmer's verdict.**
+
+## Pattern 311 — The sovereign festival stack (LATAM-first, and the argument is jurisdiction, not cost)
+
+**The situation, documented in the festivals' own convocatorias†.** A publicly-funded Latin American
+festival routes every filmmaker's unreleased film, personal data and payment details through
+**Festhome** (Barcelona) or **FilmFreeway** (Canada), and several have closed every other door by
+contract — *"las inscripciones deberán realizarse exclusivamente a través de la plataforma Festhome; no
+se aceptarán inscripciones por ningún otro medio."* 🔵 **And the proof that an alternative is
+constructible is already running: the Festival Internacional del Nuevo Cine Latinoamericano de La
+Habana takes submissions through its own site and in person, outside both platforms, because it
+cannot use them.**
+
+**The stack, all permissive, no copyleft negotiation anywhere in it:**
+
+| layer | repo | licence | why this one |
+|---|---|---|---|
+| Submissions + review + programme | **`indico/indico`** | **MIT** (859/`ff77843f5056`) | Calls, review workflows, committees, timetabling. CERN-maintained, daily commits |
+| Alternative / lighter | **`openSUSE/osem`** | **MIT** | 506 forks — the most-adapted event manager in open source |
+| Scheduling | **`frab/frab`** | **MIT** ⚠️ audit bundled deps | CCC-lineage scheduling; the API mislabels its licence as `NOASSERTION` |
+| Jury scoring, blind review, COI | **`kohler/hotcrp`** | BSD-style (Kohler/UC) | Conflict handling and rubrics, battle-tested on thousands of submissions |
+| Agent-drivable review | **`openreview/openreview-py`** | **MIT** | The only API-first review system; drive it from an agent without scraping |
+| Screener watermarking | **`facebookresearch/videoseal`** | **MIT** | Per-recipient forensic video marks — the paid vendors' function, free |
+| Projection format | **`brightfish-be/DcpToolkit`** | **MIT** | Read/write DCPs in PHP; pairs with DCP-o-matic for authoring |
+
+📌 **Do NOT fund this against one festival's budget.** Entry-fee revenue per festival is a few hundred
+to a few thousand dollars (`intel/trends.md` Trend 357) and the money arrives €25 at a time. **Fund it
+against the Ibero-American co-production bodies and the national film agencies — a regional bloc is the
+only buyer at the right scale, and data sovereignty over unreleased national cinema is the argument
+that reaches them.** 🔵 **The same stack serves the APAC gap, where a WeChat Mini Program front-end
+(`Olorinm/festival-miniapp`, 7★ — and 🔴 **no licence, so study it, do not fork it**) is the only
+regionally-native delivery vehicle anyone has attempted.**

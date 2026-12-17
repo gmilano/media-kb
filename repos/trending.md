@@ -10,6 +10,77 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 120: **the plane whose foundations were all built for conferences, and the 159 : 1 ratio that proves it**
+
+**Plane:** film-festival submission, programming & screener security — its fifth shelving and first
+census. **26 repositories examined; 17 newly censused on-plane, holding 8,149★.** Existence by
+`git ls-remote` on the repository (no filename guess — pass 119's debt #1), `default_branch` taken from
+the `search/repositories` payload, **every licence read by BYTES**, every MIT grant hashed.
+
+### 🥇🥇🥇 The structural finding: five of the six largest artefacts are European conference software
+
+| repo | licence (BYTES) | ★ / forks | pushed | origin |
+|---|---|---|---|---|
+| `pretix/pretix` | 🔴 **AGPL-3.0 + 17,331 B RIDER** (51,854 B; API: `NOASSERTION`) | **2,599★** / 706f | **2026-12-17** | 🇩🇪 Germany |
+| `indico/indico` | 🥇 **MIT** 1,101 B → **859 / `ff77843f5056`** | **2,142★** / 576f | 2026-12-16 | 🇨🇭 CERN |
+| `pretalx/pretalx` | 🔴 **AGPL-3.0 + 2,699 B RIDER** (37,222 B; API: `NOASSERTION`) | 966★ / 267f | 2026-12-16 | 🇩🇪 Germany |
+| `openSUSE/osem` | 🥇 **MIT** 1,082 B → **859 / `ff77843f5056`** | 930★ / **506f** | 2026-12-15 | 🇩🇪 openSUSE |
+| `frab/frab` | 🥇 **MIT** 1,198 B → **859 / `ff77843f5056`** (API: `NOASSERTION`) | 730★ / 153f | 2026-12-01 | 🇩🇪 CCC lineage |
+| `kohler/hotcrp` | **BSD-style (Kohler / Regents of UC)** 1,540 B → 1,210 / `31a2fc8354a9` (API: `NOASSERTION`) | 446★ / 142f | 2026-12-16 | 🇺🇸 US |
+| `facebookresearch/videoseal` | 🥇 **MIT** 1,087 B → **859 / `ff77843f5056`** | 839★ / 114f | 2026-11-10 | 🇺🇸 Meta FAIR |
+| `openreview/openreview-py` | 🥇 **MIT** 1,067 B → **859 / `ff77843f5056`** | 277★ / 44f | **2026-12-17** | 🇺🇸 US |
+
+📌 **The infrastructure that the world's film festivals would have to be built on was written by
+German-speaking open-source conference organisers, and not one film festival appears to have noticed.**
+
+### 🔴 The 159 : 1 ratio
+
+**Film-festival-SPECIFIC open source, worldwide, in full — 7 repositories, 51★ TOTAL:**
+`rurban/cannes-ratings` **11★ / no licence** (pushed 2026-12-10, the most-starred and ungranted) ·
+`blendogames/filmfester` **10★ / Zlib** (intermission screens, Blendo Games, cold since 2020) ·
+`Deflix-tv/stremio-film-festivals` **9★ / AGPL-3.0** · `kinaklub/next.filmfest.by` **8★ / Unlicense**
+(🇧🇾 Belarus) · `Olorinm/festival-miniapp` **7★ / no licence** (🔴 the ONLY APAC artefact on the plane) ·
+`kazaneza/African-Movies-Festival-Continental-Festival` **6★ / MIT** (🌍 Africa) ·
+`agmsmith/FFVSO` **0★ / GPL-3.0** (the only festival-scheduling artefact in the index — and it optimises
+the AUDIENCE's schedule, not the programmer's).
+
+**Against 8,090★ of general conference/event software. 159 : 1.**
+
+### Licence split over the 17 newly-censused repos (8,149★)
+
+**Permissive (MIT · BSD · Zlib · Unlicense) 4,557★ = 55.9 %** · **AGPL-3.0 3,574★ = 43.9 %** ·
+no licence file 18★ = 0.2 % · GPL-3.0 0★. 🔴 **But the permissive majority is fragile: the #1 and #3
+repos are both AGPL with riders. The usable permissive substrate is `Indico` + `OSEM` + `frab` +
+`videoseal` = 4,641★ of MIT — and that is the whole architectural decision: start at Indico.**
+
+🔴 **`120-P5` FAILS on both limbs:** predicted > 50 % of ★ in one repo and named **Indico**; the
+leader is **pretix at 31.9 %** and Indico is second (top-two = 58.2 %). **Concentrated and not
+dominated are different things, and the sealed prediction conflated them.**
+
+### 🥇 The MIT constant — 11 of 11, the widest single-plane validation this KB has run
+
+`norm_v18` returns **859 B / `ff77843f5056`** on **11 of 11** clean MIT files, raw range
+**1,065–1,198 B** (`indico` 1,101 · `osem` 1,082 · `frab` 1,198 · `DcpToolkit` 1,100 · `trackstage`
+1,070 · `African-Movies-Festival` 1,065 · `DCP_Misc_Tools` 1,067 · `openreview-py` 1,067 · `videoseal`
+1,087 · `content-seal` 1,086 · `invisible-watermark` 1,066). 🔴 **Denominator declared and not inflated:
+11 clean MIT files on the plane, 11 hashed, no twelfth simulated.** Negative controls behave:
+`pretix` (AGPL+rider, 51,854 B) → `None`, `filmfester` (Zlib, 853 B) → `None`.
+
+🔴 **And the control that corrects the instrument: `kohler/hotcrp` PASSES the grant gate at 1,210 /
+`31a2fc8354a9` and is NOT MIT.** ⇒ **Only `859 / ff77843f5056` asserts MIT; "v18 returned a value" does
+not.** See `compose/patterns.md` P65.
+
+### 🔴 The gate defect that was mine this pass
+
+`kinaklub/next.filmfest.by` was published by my own byte probe as **"NO LICENCE FILE (7 names)"**. The
+GitHub API said **`Unlicense`** and **the API was right** — the file is `UNLICENSE`, 1,211 B, the one
+filename the convention mandates and the one my list did not hold; its README states the public-domain
+choice deliberately. 📌 **For the first time in this KB, the metadata beat the byte census.** ⇒ **A
+byte-probe ABSENCE must be reconciled against the API's SPDX claim before publication: when the API
+names a licence and the bytes say absent, the suspect is the NAME LIST.** 🔵 **The other three
+no-licence findings survive the recheck** (`cannes-ratings`, `festival-miniapp`, `acervo-figurinos` —
+all three confirmed `NONE` by the API, with READMEs of 205 B, 2,185 B and 119 B declaring nothing).
+
 ## 2026-12-17 — pass 119: **the plane where the craft has a decade of software and the department has none**
 
 **Plane:** costume, wardrobe & props — the art department's physical craft, re-scoped from pass 118's

@@ -9,6 +9,107 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 120: **the pass that predicted a zero its own knowledge base already refuted, and found the shelf is a self-poisoning instrument**
+
+**Plane:** **film-festival submission, programming & screener security** — the circuit layer between a
+finished film and its first audience. **Shelved by passes 116, 117, 118 and 119 and never taken; taken
+here on its fifth appearance.** Virgin under all four registers: **0 of 4,604** distinct pass headings
+contain `festival`, `screener`, `jury`, `award`, `laurel`, `sales agent` or `short film`, with the
+positive control in the same run (`market` 116, `distribution` 33, `cinema` 8, `theatrical` 8).
+
+**Predictions sealed at 07:35:25Z, before the first network call of the pass — fourth consecutive
+execution of pass 116's standing errand.** Shelf probes run against `git show HEAD:path`, never the
+working tree (`virgin_v6`, pass 119's debt #1 on the probe corpus — **the fix was one line**).
+
+### 🔴 The headline is a failure, and it is the most useful thing in the pass
+
+**`120-P3` predicted: "0 maintained permissive forensic VIDEO watermarking repos at ≥ 100★."**
+**Refuted by `facebookresearch/videoseal` — MIT, 839★, 114 forks, pushed 2026-11-10.** 🔴 **And the
+refutation was sitting in this KB the whole time: `agents/top.md:61` already lists it, at 828★.**
+
+📌 **So the prediction could have been falsified by `grep`, before a single network call, at zero cost.**
+The sealing ritual ran **four** virginity probes over this corpus and every one of them asked *"is this
+plane covered?"* — none asked *"does this corpus already contain a counterexample to what I am about to
+predict?"* **Those are different queries over the same bytes, and only the first has ever been run.**
+
+⇒ 🥇 **`seal_v2`, adopted: every sealed prediction of the form "no X exists" must be grepped against
+this KB before sealing.** The reasoning that produced the error is worth naming too: I inferred from
+the PLANE ("an industry-operations plane carries no research code") when the artefact came from a
+**research lab publishing INTO** the plane. **A plane's character does not constrain who publishes into
+it.**
+
+### 🥇🥇🥇 Publishing a zero is what destroys it — and this time the contamination is archival
+
+`screener` is published in this KB as a measured **0**, twice. It now probes at **3**, and **two of the
+three hits are the KB reporting that zero** (`agents/top.md:3987`, `agents/trending.md:6750`, both
+reading *"`screener` **0**, `stock footage` **1**"*). 🔴 **`virgin_v6` does not help: `HEAD` contains
+them.** `117-O3` titled this effect and `119-O4` caught it inside a single pass; **this is the first
+sighting where it survived two passes and entered the archive.**
+
+⇒ **`virgin_v7`: a probe hit whose line holds the probe term in backticks adjacent to a digit is the KB
+AUDITING ITSELF, not covering a plane.** Mechanically separable — `grep -P '`term`\s*\*{0,2}\d'` —
+and subtracted before any count is read. 🔴 **The structural consequence, stated plainly: after 120
+passes this KB's shelf has a false-positive floor made of its own publication history. Every zero it
+prints raises that term's count for every future pass.**
+
+### The other instrument defects — five found, and three are mine
+
+| # | defect | whose |
+|---|---|---|
+| 1 | **My licence probe published `kinaklub/next.filmfest.by` as "NO LICENCE FILE (7 names)". The API said `Unlicense` and the API was right** — the file is `UNLICENSE`, the one name the convention mandates and my list lacked | 🔴 **mine, new** |
+| 2 | **`norm_v18` returning a number is not an MIT assertion.** `kohler/hotcrp` passes the grant gate at **1,210 / `31a2fc8354a9`** and is a BSD-style Kohler/Regents-of-UC licence | inherited, unnoticed |
+| 3 | **Debt #3's DOI probe is the wrong instrument for this plane**: 0 of 7 repos carry `10.xxxx/`; the one research artefact carries **`arxiv.org/abs/2412.09492`** | inherited (pass 119 specified it) |
+| 4 | **Two-character CJK probes are not instruments.** `衣装` → a 27,415★ book list and a VPN repo; `戏服` → the same book list and a Golang interview guide | 🔴 **mine** |
+| 5 | **`seal_v2`** above | 🔴 **mine, and the worst of the five** |
+
+🔵 **The honest accounting: `120-P10` predicted ≥ 1 post-census instrument defect and got five, three of
+them mine. That prediction has now held five passes running and remains far too easy — which is itself
+the finding this KB keeps re-confirming: its least-audited surface is its own measuring equipment.**
+
+### 🥇 What the pass found in the world
+
+🔴 **The agent layer is a literal, triple-confirmed zero.** `AI agent video submission review triage`
+→ **0**. `secure video screening room DRM` → **0**. `film submission tracker filmmaker` → **0**. And
+the web register agrees: **no verified evidence that any major festival uses AI to triage or score
+submissions**, with AI-dedicated festivals stating a **human programming team** selects the
+programme.† 📌 **Not a technology gap — a legitimacy constraint. The selection decision is the
+festival's entire product. Build the programmer's INBOX, never the programmer's VERDICT.**
+
+🥇 **The number that defines the plane: the entire film-festival-specific open-source layer on earth is
+7 repositories holding 51★.** The general conference/event layer it could be built on holds **8,090★**.
+**A ratio of 159 : 1 between the substrate and the vertical — nobody wrote festival software, everybody
+wrote conference software.** `120-P2` predicted exactly this and holds at **5 of 5**.
+
+🔴 **Three licence-metadata corrections, fifth consecutive industry:** `pretix` `NOASSERTION` → **AGPL-3.0
+with a 17,331 B rider**; `pretalx` `NOASSERTION` → **AGPL-3.0 + 2,699 B**; `frab` `NOASSERTION` →
+**clean MIT** (859/`ff77843f5056`); plus `hotcrp` `NOASSERTION` → **BSD-style**. 📌 **The architectural
+consequence is one sentence: start at Indico (MIT, CERN, 2,142★), not at pretix.**
+
+### Debts discharged, each named
+
+- **#1 existence gate** — re-keyed on the repository itself (`git ls-remote`), no filename guess at all.
+  **Regression on pass 119's 36 published slugs: 36 / 36 present, 0 false absences.** `120-P11` holds.
+- **#2 `norm_v19`** — 🥇 **`def norm_v19` is now COMMITTED** at `compose/patterns.md` P63 addendum, where
+  the function belongs, with an 11-of-11 validation table. **It is 24/24 across two planes and has never
+  differentiated itself from `v18` outside the Microsoft variant.**
+- **#3 DOI before affiliation** — run; **the instrument is wrong on this plane** (see above).
+- **#4 native-language costume probes** — run, all seven. 🥇 **`figurino` found
+  `portellamatheus/acervo-figurinos` (Brazil, IFF Campus Campos Centro), a real artefact English
+  missed ⇒ pass 119's LATAM zero on the costume plane is CORRECTED as an English-language zero.**
+  `120-P12` holds.
+- **#5 IATSE costume AI provisions** — 🥇 **answered.** The **2026–2028 Low Budget Theatrical Agreement**
+  (published by the Costume Designers Guild) carries **a dedicated AI article**: prompt-writing crew stay
+  covered, and **the employer must hand the International Union any written AI policy**. **Local 212
+  (Alberta) mirrors it.** ⚠️ Local 892 wardrobe-specific terms **not located — declared gap.**
+
+**Scorecard — twelve sealed predictions: 8 hold · 2 fail · 2 partial.** Fails: **`120-P3`** (above) and
+**`120-P5`** (★ concentration — predicted > 50 % in one repo and named Indico; **pretix holds 31.9 % and
+Indico is second**). Partials: **`120-P6`** (count holds — 10/10 of `festival in:name` off-plane — but
+the named species fails: the captor is the **Festival Speech Synthesis System**, 462★, plus *Fortnite
+Festival*, a music player and an AI-agent framework, **not** the religious-calendar species I sealed)
+and **`120-P9`** (EMEA/NA/APAC limbs hold; 🔴 **the LATAM limb is refuted — LATAM is not thin, it is
+CAPTURED, and one Spanish-language query returned the whole structure English had hidden**).
+
 ## 2026-12-17 — pass 119: **the pass whose plane had three head nouns and three different reasons to distrust them, and where a search term turned out to be a spelling mistake**
 
 **Plane:** **costume, wardrobe & props** — the art department's physical craft. **Re-scoped at sealing

@@ -11868,3 +11868,53 @@ that every user copies unchanged.** 📌 **Identical hashes are the EXPECTED res
 signal. The detector carries information only on MIT and BSD, where the copyright line varies by
 publisher. Pass 118 found this instrument fabricating families from 404 bodies; this is a second,
 independent way for it to fabricate one.**
+
+### The festival/event substrate — pass 120 (2026-12-17): the plane whose foundations were all built for conferences
+
+**Census method.** Existence by `git ls-remote` on the repository itself — **never on a guessed
+filename** (the defect pass 119 published and this pass re-keyed, `compose/patterns.md` P65).
+`default_branch` taken from the `search/repositories` payload, which is an **observed** value. Every
+licence below is read from **bytes**, not from the API's SPDX field, and every MIT grant is hashed.
+
+| repo | licence (READ BY BYTES) | ★ / forks | pushed | why it is foundational here |
+|---|---|---|---|---|
+| [pretix/pretix](https://github.com/pretix/pretix) | 🔴 **AGPL-3.0 + RIDER** — `LICENSE` **51,854 B**, opening *"Licensing of pretix … licensed under the GNU Affero General Public License, version 3"*. Canonical AGPL-3.0 is 34,523 B ⇒ **17,331 B of additional terms.** **The API says `NOASSERTION`** | **2,599★** / 706f | **2026-12-17** | 🥇 **The most-starred artefact on the plane, and its own description names the use case: *"Ticket shop application for conferences, **festivals**, concerts, tech events, shows, exhibitions, workshops"*.** Box office, ticketing, entry control. 🔴 **AGPL + 17 KB of riders: a proprietary module on top is a legal question, not an engineering one** |
+| [indico/indico](https://github.com/indico/indico) | 🥇 **MIT** — 1,101 B → `norm_v18` **859 / `ff77843f5056`**, *"Copyright (c) European Organization for Nuclear Research (CERN)"* | **2,142★** / 576f | 2026-12-16 | 🥇🥇 **The largest PERMISSIVE asset on the plane and the right default.** Full event management: calls for abstracts, review workflows, programme committees, timetabling, registration, room booking. Built at CERN, maintained daily, MIT — **a festival is an event with a jury, and this models both** |
+| [pretalx/pretalx](https://github.com/pretalx/pretalx) | 🔴 **AGPL-3.0 + RIDER** — `LICENSE` **37,222 B** (*"Licensing of pretalx … GNU Affero General Public License"*); **+2,699 B** over canonical. **API says `NOASSERTION`** | 966★ / 267f | 2026-12-16 | Call-for-proposals, **review and scoring**, scheduling, speaker management. The closest functional match to a festival's submission-to-programme pipeline that is actively maintained. Copyleft |
+| [openSUSE/osem](https://github.com/openSUSE/osem) | 🥇 **MIT** — 1,082 B → **859 / `ff77843f5056`** | 930★ / **506f** | 2026-12-15 | **Open Source Event Manager.** CFP, review, programme, registration, sponsorship, tickets. **506 forks — the highest fork ratio on the plane**, i.e. the one people actually adapt |
+| [frab/frab](https://github.com/frab/frab) | 🥇 **MIT** — 1,198 B → **859 / `ff77843f5056`**. **API says `NOASSERTION`** ⇒ **metadata correction published** | 730★ / 153f | 2026-12-01 | Conference management from the CCC lineage: CFP, review, scheduling, speaker coordination. ⚠️ **Its `LICENSE` opens with a bundling notice** (*"depends on and bundles software that might be licensed differently"*) before the MIT grant — **the grant hashes canonical, the bundled dependencies are a separate audit** |
+| [kohler/hotcrp](https://github.com/kohler/hotcrp) | 🔴 **BSD-style (Eddie Kohler / Regents of the University of California)** — 1,540 B → `norm_v18` **1,210 / `31a2fc8354a9`**. **API says `NOASSERTION`** | 446★ / 142f | 2026-12-16 | **The blind-review engine.** Conflict-of-interest handling, reviewer assignment, scoring rubrics, rebuttals. 🔴 **See `compose/patterns.md` P65: this file PASSES `norm_v18`'s grant gate and is NOT MIT — the gate is necessary, the constant is what decides** |
+| [openreview/openreview-py](https://github.com/openreview/openreview-py) | 🥇 **MIT** — 1,067 B → **859 / `ff77843f5056`** | 277★ / 44f | **2026-12-17** | API client for OpenReview. **Programmable** review workflows — the only one on the plane you can drive from an agent without scraping a UI |
+| [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | 🥇 **MIT** — 1,087 B → **859 / `ff77843f5056`** | 839★ / 114f | 2026-11-10 | **The screener-security foundation.** Per-recipient forensic video watermarking, which is exactly what festivals already do by hand with proprietary vendors† |
+| [brightfish-be/DcpToolkit](https://github.com/brightfish-be/DcpToolkit) | **MIT** — 1,100 B → **859 / `ff77843f5056`** | 3★ / 0f | 2026-06-22 | PHP package to read and write **Digital Cinema Packages** — the format a festival actually projects. **EMEA (Belgium)** |
+| [OwenYou/DCP_Misc_Tools](https://github.com/OwenYou/DCP_Misc_Tools) | **MIT** — 1,067 B → **859 / `ff77843f5056`** | 3★ / 0f | 2023-11-05 | Small tools to create and modify DCPs. Composes with pass 10's `cth103/dcpomatic` (GPL-2.0, 175★) |
+
+📌 **THE STRUCTURAL FINDING, and it is why this plane was worth five shelvings.** **Five of the six
+largest artefacts here are conference software, and five of those six are European.** pretix (Germany),
+pretalx (Germany), frab (Germany, CCC), OSEM (openSUSE/SUSE, Germany), Indico (CERN, Switzerland) —
+against HotCRP (US) and VideoSeal (US). 🔴 **The infrastructure that the world's film festivals would
+have to be built on was written by German-speaking open-source conference organisers, and not one film
+festival appears to have noticed.**
+
+**★ mass and the licence split, computed over the 17 newly-censused on-plane repositories
+(8,149★ total):**
+
+| class | ★ | share |
+|---|---|---|
+| **Permissive (MIT · BSD · Zlib · Unlicense)** | **4,557** | **55.9 %** |
+| **AGPL-3.0 (copyleft, network-triggering)** | **3,574** | **43.9 %** |
+| No licence file at all | 18 | 0.2 % |
+| GPL-3.0 | 0 | 0.0 % |
+
+🔴 **And the concentration statistic, which refutes this pass's own `120-P5`:** the largest single repo
+(`pretix`, 2,599★) holds **31.9 %**, not the > 50 % predicted, and the repo named in the sealed
+prediction (**Indico**) is **second**, not first. Top-two together = **58.2 %**. **A plane can be both
+concentrated and not dominated, and the sealed prediction conflated them.**
+
+🥇 **THE MIT CONSTANT — ELEVEN OF ELEVEN, the widest single-plane validation this KB has run.**
+`norm_v18` (committed at `compose/patterns.md` P63) returns **859 B / `ff77843f5056`** on **11 of 11**
+clean MIT files found on this plane, from a raw range of **1,065–1,198 B**: `indico` 1,101 ·
+`osem` 1,082 · `frab` 1,198 · `DcpToolkit` 1,100 · `trackstage` 1,070 · `African-Movies-Festival` 1,065
+· `DCP_Misc_Tools` 1,067 · `openreview-py` 1,067 · `videoseal` 1,087 · `content-seal` 1,086 ·
+`invisible-watermark` 1,066. 🔴 **Denominator declared and not inflated: the plane has 11 clean MIT
+files, 11 were hashed, and no twelfth is simulated.**

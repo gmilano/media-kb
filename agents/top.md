@@ -10763,3 +10763,59 @@ ilumination") and a **product configurator** ("costumize design able products").
 it with "costumers" for "customers". 📌 **Not substring noise (the word is whole), not brand
 collocation, not a handle, not a metaphor — orthographic confusion in the corpus itself. Five distinct
 noise mechanisms are now catalogued and each defeats a different predicate.**
+
+## The film-festival submission, programming & screener plane — added 2026-12-17 (pass 120)
+
+🔴 **The agent layer on this plane is a LITERAL ZERO, and it is the cleanest zero in this KB's recent
+history because two independent instruments return it.** `gh api search/repositories` on
+`AI agent video submission review triage` returns **TOTAL = 0**. `secure video screening room DRM`
+returns **TOTAL = 0**. `film submission tracker filmmaker` returns **TOTAL = 0**. And the web register
+agrees: as of mid-2026 there is **no verified evidence that any major festival uses AI to triage or
+score submissions**; the AI-specific festivals that exist state that *a human programming team reviews
+submissions, assesses eligibility and selects the programme*.†
+
+🔵 **Positive control, so the zeros are legible** (`G102-0`): the identical predicate on the same run
+returns **26,807** for `festival in:name`, **1,292** for `film festival`, and **2,145** for
+`laurel in:name`. The index is answering; this plane is empty.
+
+**What exists instead is a MODEL layer that the plane needs and has not adopted, and an EVENT-SOFTWARE
+layer it could adopt tomorrow.** Every row below is verified present by `git ls-remote`, licence read
+by BYTES from `raw.githubusercontent.com` on the `default_branch` taken from the search payload.
+
+| artefact | repo | licence (READ BY BYTES) | ★ / forks | pushed | what it actually does on this plane |
+|---|---|---|---|---|---|
+| **VideoSeal** | [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | **MIT** — 1,087 B → `norm_v18` **859 / `ff77843f5056`** | 839★ / 114f | 2026-11-10 | 🥇🥇🥇 **The single most decision-relevant artefact on the plane.** Open, efficient **video** watermarking. Festivals already apply forensic watermarks to screeners as standard practice† — this is the only permissive thing on earth that does it for video at scale. **Already in this KB at `agents/top.md:61` (828★ then, 839★ now)** |
+| **Invisible Watermark** | [ShieldMnt/invisible-watermark](https://github.com/ShieldMnt/invisible-watermark) | **MIT** — 1,066 B → **859 / `ff77843f5056`** | 1,994★ / 177f | 2023-09-23 | Blind **image** watermarking. The poster/still half of a screener package. Cold since 2023 |
+| **Content-Seal** | [facebookresearch/content-seal](https://github.com/facebookresearch/content-seal) | **MIT** — 1,086 B → **859 / `ff77843f5056`** | 245★ | — | The multimodal successor; audio + image + video in one |
+| **OpenReview client** | [openreview/openreview-py](https://github.com/openreview/openreview-py) | **MIT** — 1,067 B → **859 / `ff77843f5056`** | 277★ / 44f | **2026-12-17** | The API client for the largest open peer-review system. **The closest thing to a programmable jury-scoring backend that exists**, and it was built for papers |
+| **HotCRP** | [kohler/hotcrp](https://github.com/kohler/hotcrp) | 🔴 **BSD-style (Kohler / Regents of the University of California)** — 1,540 B → `norm_v18` **1,210 / `31a2fc8354a9`**. **The API says `NOASSERTION`** | 446★ / 142f | 2026-12-16 | Conference review software: blind review, conflict-of-interest handling, reviewer assignment, scoring. **A festival jury is a programme committee with a different noun** |
+| **trackstage** | [markokraemer/trackstage](https://github.com/markokraemer/trackstage) | **MIT** — 1,070 B → **859 / `ff77843f5056`** | 2★ / 2f | 2026-11-11 | Call-for-papers, agenda and speaker management — explicitly *"open-source Sessionboard alternative"*. **The only agent-era entrant, and it is at 2★** |
+| **FFVSO** | [agmsmith/FFVSO](https://github.com/agmsmith/FFVSO) | GPL-3.0 — 35,148 B | **0★** / 0f | 2026-06-30 | 🔴 **Fringe Festival Visitor Schedule Optimizer — the ONLY festival-scheduling artefact in the index, at zero stars, and it optimises the AUDIENCE's schedule, not the programmer's** |
+| **filmfester** | [blendogames/filmfester](https://github.com/blendogames/filmfester) | **Zlib** — 853 B (`norm_v18` correctly returns `None`) | 10★ / 0f | 2020-09-09 | Control board for online film-festival **intermission screens**. Permissive, tiny, abandoned — and the only thing built by a working studio (Blendo Games) |
+| **cannes-ratings** | [rurban/cannes-ratings](https://github.com/rurban/cannes-ratings) | 🔴 **NO LICENCE FILE** (10 names × observed branch; README 205 B declares nothing) | 11★ | **2026-12-10** | Collected film-festival reviews and ratings. **The most-starred film-festival-specific artefact on the plane and it carries no grant at all** |
+| **next.filmfest.by** | [kinaklub/next.filmfest.by](https://github.com/kinaklub/next.filmfest.by) | 🥇 **Unlicense** — `UNLICENSE`, 1,211 B, public domain | 8★ | 2022-11-22 | Site for *Cinema Perpetuum Mobile* (Belarus). **Its README states the choice deliberately** — chosen so commercial reuse carries no restriction. **EMEA** |
+| **festival-miniapp** | [Olorinm/festival-miniapp](https://github.com/Olorinm/festival-miniapp) | 🔴 **NO LICENCE FILE** | 7★ | 2026-11-18 | Film-festival planner as a **WeChat Mini Program**. 🔴 **The ONLY APAC code artefact on the entire plane.** See `intel/market.md` |
+| **African Movies Festival** | [kazaneza/African-Movies-Festival-Continental-Festival](https://github.com/kazaneza/African-Movies-Festival-Continental-Festival) | **MIT** — 1,065 B → **859 / `ff77843f5056`** | 6★ / 0f | 2023-01-31 | A continental African festival showcase site. **EMEA/Africa**, permissive, cold |
+| **stremio-film-festivals** | [Deflix-tv/stremio-film-festivals](https://github.com/Deflix-tv/stremio-film-festivals) | AGPL-3.0 — 34,523 B (canonical) | 9★ / 4f | 2020-07-12 | Catalogues of festival **winners** for Stremio. The audience side, not the submission side |
+
+📌 **The arithmetic that defines this plane, and it is the finding.** The **film-festival-specific**
+open-source layer on earth — every row above that is actually about a film festival — is
+**7 repositories holding 51★ in total** (`cannes-ratings` 11, `filmfester` 10,
+`stremio-film-festivals` 9, `next.filmfest.by` 8, `festival-miniapp` 7, `African-Movies-Festival` 6,
+`FFVSO` 0). The **general event/conference** layer it could be built on holds **8,090★**
+(`repos/foundations.md`). 🔴 **That is a ratio of 159 : 1 between the substrate and the vertical.
+Nobody has written festival software; everybody has written conference software.**
+
+🔴 **THREE LICENCE-METADATA CORRECTIONS PUBLISHED THIS PASS — the fifth consecutive industry in which
+the GitHub API's SPDX field disagrees with the bytes.** `pretix` and `pretalx` both read `NOASSERTION`
+and are **AGPL-3.0 with riders**; `frab` reads `NOASSERTION` and is **clean MIT**; `kohler/hotcrp`
+reads `NOASSERTION` and is a **BSD-style university licence**. See `repos/foundations.md` for the byte
+counts. 🔵 **And the reverse error, which is new and is mine:** `kinaklub/next.filmfest.by` was marked
+**`NO LICENCE FILE`** by my own byte probe and the API's `Unlicense` was right — the file is
+`UNLICENSE`, a name my 7-name list did not hold. **For the first time in this KB the metadata beat the
+byte census.** See `compose/patterns.md` P65.
+
+† = secondary source (festival guidance pages, filmmaker trade blogs and a vendor directory), reached
+via search and **not** verified against the festivals' own regulations. Fee and policy figures in
+`intel/market.md` carry the same mark and must be checked against each festival's official entry page
+before any client commitment.

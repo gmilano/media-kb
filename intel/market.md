@@ -4114,6 +4114,39 @@ code on this plane.**
   not pattern geometry — it is wiring a European MIT substrate into American union terms and studio
   production systems, and that wiring is the billable part.**
 
+**Pass 120 (2026-12-17) — the film-festival submission, programming & screener plane in North America.**
+
+- 🥇 **The region owns the RAIL and owns none of the code.** **FilmFreeway** (Canada) is the
+  category-dominant submission platform for the English-speaking circuit and, per the festivals' own
+  announcements, for much of LATAM as well†. **Withoutabox** (Amazon/IMDb) is discontinued, which is why
+  a single company now sits between most filmmakers and most festivals. **Eventive** (US) holds the
+  virtual/hybrid screening and audience-analytics layer. 🔴 **All proprietary, no open counterpart, and
+  a dedicated search for one returned only more proprietary products†.**
+- **The disclosure obligation is strictest and most explicit here, and it is already in force.**
+  **Sundance** requires disclosure of any AI usage; **SXSW** requires it as part of submission;
+  **Tribeca** requires it per one source and has *no AI clause* per another (⚠️ **conflict published,
+  not averaged**); **TIFF (Canada)** asks filmmakers to disclose at submission **and to detail which
+  components AI applies to** — the most specific question any festival asks†. 🔵 **Canada is present on
+  this plane twice** (TIFF's component-level disclosure and IATSE **Local 212**'s AI article in Alberta),
+  **which closes a gap this KB's `healthcare` sibling has declared open twice.**
+- 🥇🥇 **The union wrote the enforceable version.** The **2026–2028 IATSE Low Budget Theatrical
+  Agreement** obliges the employer to **hand the International Union any written policy governing AI
+  use** by covered employees, and keeps prompt-writing crew inside the agreement†. 📌 **Deliverable, and
+  it is not a slide: an AI-policy document and a per-department usage log that survives union review.
+  Priced as compliance engineering, not as an AI pilot.**
+- **The buyers.** Sundance Institute, TIFF, SXSW, Tribeca, AFI, the studio and streamer festival-strategy
+  desks, and the sales agents who assemble festival packages. **The budget holder for shared
+  infrastructure does not exist** — see `intel/trends.md` Trend 357 — **so sell to a single large
+  festival or to a studio's distribution desk, never to "the circuit".**
+- ⚠️ **Do not pitch AI selection or AI triage of submissions in this region.** The programming decision
+  is the festival's product and no major festival automates it†. **The sellable surface is the
+  programmer's inbox — eligibility, format validation, deduplication, disclosure normalisation and
+  screener security — explicitly not the verdict.**
+- 🔴 **Reliability note.** Every fee, policy and platform-exclusivity statement in this section is from
+  festival guidance pages, filmmaker trade blogs or platform marketing†. **No festival's signed
+  regulations and no IATSE agreement PDF were read in full this pass.** Scope any commitment against the
+  primary documents.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8717,6 +8750,42 @@ IMPLEMENTATIONS AND THE COMMERCIAL ECOSYSTEM AT ONCE.** Not a thin region with o
   (Italian), and any Arabic, Hebrew, Turkish, Nordic or Polish handle.** **Italy and the UK both have
   large costume-house industries — Tirelli in Rome, Angels in London — and this pass has no measurement
   of either channel. Reported as unprobed, not as absent.**
+
+**Pass 120 (2026-12-17) — the film-festival submission, programming & screener plane in EMEA.**
+
+- 🥇🥇🥇 **EMEA WINS THIS PLANE OUTRIGHT, AND IT WINS IT WITH SOFTWARE WRITTEN FOR CONFERENCES.** Five
+  of the six largest artefacts on the plane are European: **pretix** (Germany, 2,599★, AGPL-3.0 with a
+  **17,331 B rider**), **Indico** (CERN/Switzerland, 2,142★, **MIT**), **pretalx** (Germany, 966★,
+  AGPL-3.0 **+2,699 B rider**), **OSEM** (openSUSE/Germany, 930★, **MIT**, 506 forks) and **frab**
+  (Germany/CCC, 730★, **MIT** — the API says `NOASSERTION` and the bytes say otherwise). 📌 **The
+  infrastructure the world's festivals would have to be built on was written by German-speaking
+  open-source conference organisers, and no film festival appears to have noticed.**
+- 🥇 **And the region also owns the second submission rail.** **Festhome** (Barcelona) is the platform
+  LATAM festivals mandate by name; **MoviBeta** and **Promofest** (Spain), **FilmFest Platform**
+  (France, the staple for francophone festivals) and **Docfilmdepot** complete a wholly Iberian-and-French
+  commercial layer†. 🔴 **Spain operates the submission infrastructure for Latin American cinema and
+  France operates it for francophone Africa — both closed.**
+- **The regulatory texture is the lightest of any region and that is itself the finding.** **Berlinale**
+  accepts AI-assisted films and may request additional information at submission (€175 feature / €75
+  short); **Cannes** is a published contradiction — trade outlets report a generative-AI ban from April
+  2026, the regulations reportedly contain **no AI clause at all**, and ⚠️ **both readings are published
+  here unresolved**; **BFI London** carries **no AI clause**†. 🔵 **What EMEA does have is the only
+  SCHEMA on the plane: Human Provenance in Film — No AI Used / Assistive AI / Generative AI — launched at
+  the Marché du Film in May 2026 and built to travel through sales paperwork** (already censused at
+  `intel/market.md:21349`). 📌 **A standard with three tiers, zero implementations and a region full of
+  MIT event software is the most actionable combination on this plane.**
+- 🥇 **The permissive asset to start from is Indico, not pretix.** The two largest repos are **AGPL-3.0
+  with riders** — 51,854 B and 37,222 B of licence text respectively — so a proprietary module on top is
+  a legal question. **Indico (MIT, 1,101 B → `859/ff77843f5056`, CERN, daily commits) carries no such
+  negotiation and models calls, review, committees and timetabling already.**
+- **Smaller regional artefacts, both permissive and both cold:** `kinaklub/next.filmfest.by`
+  (**Unlicense**, 8★, Belarus — *Cinema Perpetuum Mobile*, and its README states the public-domain choice
+  deliberately) and `kazaneza/African-Movies-Festival-Continental-Festival` (**MIT**, 6★, Africa).
+  `brightfish-be/DcpToolkit` (**MIT**, Belgium) covers the DCP the festival projects.
+- ⚠️ **Declared gap:** **no EU-level instrument was found touching festival submission or AI disclosure
+  on the circuit**, and the EU AI Act's Article 50 transparency duty was **not traced to any festival
+  rule this pass**. **Searched and not found, not unexamined.** Italy, the Nordics, Turkey and the Gulf
+  festival circuits were **not probed in their own languages** — reported as unprobed, not as absent.
 
 ### APAC
 
@@ -13388,6 +13457,39 @@ native-language channel is captured by video games.**
   with its own craft vocabulary). ⚠️ **No Japanese-language probe was run on this plane — `衣装` was NOT
   SEARCHED — and neither was `戏服` (Chinese) or any Korean handle. The region that won this plane won
   it on English-language handles alone, which almost certainly understates it.**
+
+**Pass 120 (2026-12-17) — the film-festival submission, programming & screener plane in APAC.**
+
+- 🔴🔴 **THE SHARPEST REGIONAL ASYMMETRY THIS KB HAS MEASURED: ~35 % OF THE MONEY, ONE REPOSITORY, AND
+  THAT REPOSITORY CANNOT LEGALLY BE USED.** The vendor market split puts **APAC at ~35.2 % of global
+  festival market value** — the largest of any region†. The region's entire open-source presence on this
+  plane is **`Olorinm/festival-miniapp`** (7★, pushed 2026-11-18): a film-festival planner built as a
+  **WeChat Mini Program**, with **no licence file under ten filename variants on its observed default
+  branch**. 📌 **One third of the plane's value, one repository, zero grants.**
+- 🔵 **The one artefact is nonetheless the most regionally-native thing on the plane.** A WeChat Mini
+  Program is the correct delivery vehicle for a Chinese festival audience and **nothing in the European
+  or North American layer targets it** — pretix, Indico, OSEM, pretalx and frab are all web apps built
+  for browsers and email. **A Mini Program front-end over a permissive event backend is a build nobody
+  has done.**
+- 🔴 **DECLARED GAP, AND IT IS THE MOST EXPENSIVE ONE OF THE PASS.** **Busan, Tokyo, Shanghai, Hong Kong
+  and the Korean and Japanese circuits returned NOTHING on this plane.** An explicit English-language
+  search naming Busan, Tokyo and Shanghai alongside AI regulation and submission platforms **returned
+  only Western festivals**. **No AI-disclosure rule, no submission platform and no regulatory instrument
+  was located for any APAC festival.** ⚠️ **This is a gap in our knowledge, not evidence of low APAC
+  activity — do not read it as the latter.**
+- 🔴 **And the reason the gap is probably an artefact is proven inside this very pass.** Debt #4 ran
+  native-language probes on pass 119's plane and **Portuguese found a real repository that English had
+  missed** (`portellamatheus/acervo-figurinos`). **The same correction has not been applied here:
+  `映画祭`, `영화제`, `电影节` and `电影节 报名` were NOT searched.** 🔴 **Worse, the two CJK probes this
+  pass DID run are demonstrably broken instruments** — `衣装` returned a 27,415★ book list and a VPN
+  repository as its top hits, and `戏服` returned the same book list plus a Golang interview guide.
+  **Two-character CJK terms match inside unrelated large Chinese documents, so a CJK probe needs a
+  tokenisation-aware predicate before its zeros or its hits mean anything.** See `compose/patterns.md`
+  P65. **Until that exists, APAC on this plane is unmeasured, and it is published as unmeasured.**
+- **The engagement shape, stated conditionally because the evidence is thin.** If the vendor's 35.2 %
+  is directionally right, APAC is the region where a festival platform has the most users and the least
+  software. **The defensible first step is measurement in-language, not a build** — and this pass did not
+  take it.
 
 ### LATAM
 
@@ -18190,6 +18292,50 @@ that works comes from a term of Brazilian institutional law, not from language.*
   carries no copyleft negotiation.** Fund it against the volume argument: **a telenovela wardrobe
   department tracks more garments per week than a feature does per shoot, which makes it the best
   pilot site in the world for a costume-operations system and the worst-served one today.**
+
+**Pass 120 (2026-12-17) — the film-festival submission, programming & screener plane in LATAM.**
+
+- 🥇🥇🥇 **THE FINDING THAT REFUTES THIS PASS'S OWN SEALED PREDICTION: LATAM IS NOT THIN ON THIS PLANE.
+  IT IS CAPTURED, AND THE CAPTURE IS DOCUMENTED IN THE FESTIVALS' OWN CONVOCATORIAS.** `120-P9` predicted
+  LATAM would be "thin in English probes" — it was, returning nothing. **A Spanish-language search
+  returned the whole structure immediately.** 📌 **The thinness was a property of the instrument, not of
+  the region, and the correction was available for the price of one query in the right language.**
+- **Who owns the rail, named festival by festival†:** **Festhome** (Barcelona) is mandated by the
+  **Festival de Cine Latinoamericano de Rosario** (Argentina, entries to 20-ene-2026) and by
+  **3 Margens** (Triple Frontera, no submission fee, closing 20-ago-2026) — the latter *"las
+  inscripciones deberán realizarse **exclusivamente** a través de la plataforma Festhome; no se
+  aceptarán inscripciones por ningún otro medio."* **FilmFreeway** (Canada) is the sole channel for
+  **ANIMA LATINA** (Buenos Aires, free entry, 1-ene → 31-mar-2026) and **ÍCARO** (Centroamérica,
+  12-abr → 30-jun-2026). 🔴 **The submission rail for Latin American cinema is owned in Barcelona and
+  in Vancouver, and several festivals have contractually closed every other door.**
+- 🥇🥇 **THE EXCEPTION PROVES THE MECHANISM, AND IT IS THE MOST INTERESTING DATA POINT IN THE SECTION.**
+  The **Festival Internacional del Nuevo Cine Latinoamericano de La Habana** (47th edition, entries to
+  15-ago-2026) takes submissions **through its own website and in person at the Casa del Festival** —
+  outside both platforms†. 📌 **The one festival in the region that cannot use the commercial rails runs
+  its own, and accepts paper. Platform capture is not a preference here; it is a payments-and-sanctions
+  outcome, and the alternative it forces is a self-hosted submission system — which is exactly the
+  artefact the rest of the region would need and does not have.**
+- 🔴 **Code layer: ZERO.** Not one Latin American repository appears anywhere on this plane, in Spanish
+  or in English. The region has one of the densest festival circuits on earth — Ventana Sur, Gramado,
+  Morelia, Mar del Plata, Cartagena, Guadalajara, La Habana — **and contributes nothing to the software
+  that runs it.** ⚠️ **AI festival-management software was searched for in Spanish and returned
+  nothing: *"no encontré nada sobre software de gestión con inteligencia artificial para festivales"*.**
+- 🔵 **Debt #4 discharged here, and it changes a published number.** Pass 119 reported `figurino` and
+  `vestuario` as *"the highest-value unprobed handles … reported as unprobed, not as absent"*. **Probed
+  this pass: `figurino` returns 20 repositories, of which `portellamatheus/acervo-figurinos`
+  (🔴 no licence file, 1★, 2026-05-19) is a REAL on-plane artefact — an *Acervo de Visualidades da Cena*
+  from the theatre-teaching degree at IFF Campus Campos Centro, Brazil.** 🔴 **Pass 119's LATAM zero on
+  the costume plane was therefore an ENGLISH-LANGUAGE ZERO and is hereby corrected.** (`vestuario`,
+  `costumier` and `sartoria` return only clothing e-commerce — the merchandise sense, confirming pass
+  119's `apparel` reading. `Kostümbild` returns 0.)
+- 🥇 **The opportunity, priced honestly.** **Sovereignty is the argument and it is a real one:** a
+  publicly-funded Latin American festival currently ships every filmmaker's unreleased film, personal
+  data and payment details through a platform in another jurisdiction, under a clause that forbids any
+  alternative. **The build is a self-hosted submission and jury system on `Indico` (MIT) or `OSEM`
+  (MIT) — both permissive, so no copyleft negotiation — with `videoseal` (MIT) for per-recipient
+  screener watermarking.** 📌 **Fund it against the regional-bloc argument rather than one festival's
+  budget: the per-festival budget is a few hundred dollars of fee revenue, and the Ibero-American
+  co-production bodies are the only buyers at the right scale.**
 
 ## Globant positioning
 
@@ -26130,3 +26276,52 @@ GPL-3.0, 90★) — written by a third party, against the vendors' interest.** �
 into a conversation: on this plane the standards bodies publish documents, the vendors publish nothing,
 the apparel-retail research labs publish the best permissive code, and the costume departments that need
 all of it publish spreadsheets.**
+
+## Market size and cross-regional reading — pass 120 addendum (2026-12-17): the film-festival submission, programming & screener plane
+
+**Market figure, marked as unreliable on its face.** One vendor research house values the global film
+festivals market at **$3.2 bn (2025) → $3.37 bn (2026)**, splitting it **APAC ~35.2 % / Europe ~28.8 %**†.
+🔴 **A single commercial-vendor estimate with no audited dataset behind it. It is recorded because the
+REGIONAL SPLIT is load-bearing for the reading below, and it must not be quoted to a client as a
+market size.**
+
+🔴 **And the denominator under it disagrees with itself by 8×.** Submission databases track *"more than
+**1,500** actively listed festivals worldwide"*†; an EBSCO research starter citing a 2024 article says
+*"more than **twelve thousand** film festivals take place throughout the world each year"*†. **Both
+published. Neither averaged.** 📌 **The gap is definitional — "listed on a commercial submission
+platform" versus "an event that happens" — and the difference between those two numbers is precisely
+the population that the platform layer does not reach. The 10,500 festivals in the gap are the
+addressable market for anything self-hosted.**
+
+🥇🥇🥇 **THE CROSS-REGIONAL READING, AND IT IS A CLEAN THREE-WAY SPLIT WITH NOBODY HOLDING TWO PIECES.**
+
+| the piece | who holds it | evidence |
+|---|---|---|
+| **The CODE** | 🇪🇺 **EMEA, overwhelmingly** | 5 of the 6 largest repos: pretix, pretalx, frab, OSEM (Germany) + Indico (CERN). 3,802★ of permissive event software (Indico 2,142 + OSEM 930 + frab 730) |
+| **The RAIL** | 🇨🇦🇪🇸 **NA + EMEA, both closed** | FilmFreeway (Canada) and Festhome (Spain) between them hold the English-speaking circuit **and** LATAM |
+| **The RULES** | 🇺🇸🇨🇦 **North America** | Sundance, SXSW, Tribeca and TIFF all require AI disclosure; TIFF asks at component level; IATSE 2026–28 obliges employers to hand written AI policies to the union |
+| **The MONEY** | 🌏 **APAC (~35.2 %)** | …against **one** repository, **7★**, **no licence** |
+| **The DEMAND** | 🌎 **LATAM** | One of the densest circuits on earth, **zero** code, and festivals contractually forbidden from leaving the foreign platforms |
+
+📌 **SEVENTH CONFIRMATION OF THIS FLEET'S REGIONAL LAW, and the most extreme instance yet: a region is
+never simply thin — it is thin ON AN AXIS.** Here **five axes sit in four regions and no region holds
+two.** 🔴 **A festival-platform engagement is therefore NECESSARILY multi-regional: the code is
+European, the compliance obligations are North American, the volume is Asian and the unmet demand is
+Latin American. That is a sentence a global studio can say and a local vendor cannot.**
+
+🔴 **THE LICENCE READING THAT DECIDES THE ARCHITECTURE, in one line.** The plane's two largest
+artefacts are **AGPL-3.0 carrying riders of 17,331 B and 2,699 B over the canonical text**, so anything
+embedded on top of pretix or pretalx is a legal question before it is an engineering one. **The
+permissive path exists and is strong — Indico (MIT, CERN, 2,142★), OSEM (MIT, 930★, 506 forks), frab
+(MIT, 730★) and videoseal (MIT, 839★) — and it is 4,641★ of maintained, MIT-licensed substrate that a
+studio can build a proprietary product on without asking anyone.** 📌 **The whole architectural
+decision on this plane reduces to: start at Indico, not at pretix.**
+
+⚠️ **EVIDENCE MONOCULTURE, DECLARED.** 🔴 **Not one primary document was read in full this pass.** Every
+fee, every disclosure rule, every platform-exclusivity clause and the market figure come from festival
+guidance pages, filmmaker trade blogs, platform marketing, a software directory or a vendor research
+summary. **The only primary-source instruments touched this pass were the GitHub index and the licence
+bytes.** 🔵 **That is the inverse of the usual failure mode in this KB — the code layer here is measured
+to the byte and the business layer is entirely secondary — and it is published that way rather than
+dressed up.** **Before any client commitment: fetch the festival's own regulations, the IATSE agreement
+PDF and the Human Provenance in Film specification.**

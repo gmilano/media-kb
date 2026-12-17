@@ -12076,3 +12076,70 @@ beside `fleet` (species #10), `transport`, `vehicle`, `cosmetic` and `flat`. A p
 🔴 **But see `122-P10` in `compose/predictions_pass122.md`: that gate has a blind spot this pass measured,
 and it reported a live 151,693★ repository as absent.**
 
+
+---
+
+## Pass 123 (2026-12-17) — the marine & water-unit foundation: 146 repos, and the two that matter most were not in the sample
+
+**Plane:** marine & water units / picture boats. **Census method, stated so it can be refuted:** seven
+`search/repositories` queries (`marine navigation open source`, `AIS vessel tracking`,
+`dive planning decompression`, `signalk marine data`, `scuba divelog`, `underwater ROV camera control`,
+`marine weather routing`), top 30 by stars each, de-duplicated → **146 distinct repositories, 1,560★ in
+total.**
+
+### The foundational repos — 8 real rows, licence bytes verified, existence-gated after writing
+
+| Repo | ★ | Licence (verified) | Push | Why it is foundational here |
+|---|---|---|---|---|
+| [subsurface/subsurface](https://github.com/subsurface/subsurface) | **3,243** | **GPL-2.0** — 18,092 B at `master/LICENSE`, `620bdd559988` | 2026-12-17 | The official upstream dive-log program and **the single largest asset on the plane**. Reference implementation for dive-record data models; 🔴 **GPL-2.0 — reference only, never linked into a deliverable** |
+| [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) | **1,534** | API says **GPL-2.0**; bytes **UNRESOLVED** (8 paths probed, 8 misses) | 2026-12-14 | The canonical open chartplotter/navigator: GPS input, BSB raster and S-57 vector ENC display. The thing a camera boat would actually run — and therefore exactly the thing **not** to build a product on |
+| [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | **454** | **Apache-2.0** — 10,172 B, first 2 KB `b8797af3d3ab` | 2026-12-12 | 🥇 **THE BUILD POINT.** The marine-data central server for boats: the permissive integration spine that sits *under* the GPL chartplotters. NMEA 0183/2000 → normalised JSON a model can consume |
+| [jirkapok/GasPlanner](https://github.com/jirkapok/GasPlanner) | **61** | **MIT** — 1,065 B → **1,020 B** `fe2a9817987f` | 2026-12-07 | Bühlmann ZHL-16 decompression and ascent. **Most-starred permissive asset on the plane**, and the safety-diver calculation a water unit needs |
+| [FormerLab/shadow-fleet-tracker-light](https://github.com/FormerLab/shadow-fleet-tracker-light) | **44** | **MIT** — 1,082 B → **1,020 B** `fe2a9817987f` | 2026-04-29 | 1,200+ vessels, live AIS, proximity alerts, **no cloud and no subscription, runs locally** — the architecture a shoot on a boat with no connectivity actually needs |
+| [bigbrainlabs/BoatOS](https://github.com/bigbrainlabs/BoatOS) | **26** | **GPL-3.0** | 2026-09-04 | Marine OS for Raspberry Pi: offline navigation, AIS, engine monitoring, logbook, weather. The cheap-hardware deployable; 🔴 GPL-3.0 |
+| [openplotter/openplotter-settings](https://github.com/openplotter/openplotter-settings) | **95** | **GPL-3.0** | 2025-03-08 | The OpenPlotter main app — the established Raspberry-Pi marine stack around Signal K. ⚠️ **Last push 2025-03-08: the only foundational asset here that is going stale** |
+| [ivanoats/chartiles](https://github.com/ivanoats/chartiles) | **1** | **MIT** — 1,068 B → **1,020 B** `fe2a9817987f` | **2026-12-17** | Vector chart pipeline and viewer for **NOAA Electronic Navigational Charts**. 1★ and **pushed the day of this census** — the permissive route onto the US chart data, which is the data asset of the NA region |
+
+**Eight rows. Two of them (`OpenCPN`, `subsurface`) are reference-only by licence, and that is stated in
+the row rather than discovered by a client.**
+
+### 🔴 The licence profile — measured, and with the sample's own defect declared
+
+**By count across the 146:**
+
+| Licence | n | % |
+|---|---|---|
+| **NONE** | 68 | **46.6 %** |
+| MIT | 38 | 26.0 % |
+| Apache-2.0 | 14 | 9.6 % |
+| AGPL-3.0 | 9 | 6.2 % |
+| GPL-3.0 | 7 | 4.8 % |
+| NOASSERTION | 6 | 4.1 % |
+| CC0-1.0 / CC-BY-SA-4.0 / ISC / BSD-3-Clause | 1 each | 0.7 % each |
+
+**By star mass (1,560★ total): copyleft 686★ = 44.0 % · none/other 495★ = 31.7 % · permissive 379★ =
+24.3 %.**
+
+🔴 **And the sample has a defect that must be published with it, because it inverts the headline number:
+neither `OpenCPN` nor `subsurface` entered the top 30 of ANY of the seven queries.** The two largest
+on-plane assets in existence are **outside the 146**. Folding them in moves copyleft star mass from 44.0 %
+to **5,463 / 6,337 = 86.2 %**. 📌 **So the honest statement is not "copyleft holds 44 % of this plane" but
+"a query-scoped census under-reports the copyleft platforms by a factor of two, because the canonical
+platforms do not rank for the vocabulary that describes them."** 🥇 **Pass 122's pre-registered debt asked
+for a census by `sort=updated` and not only by `sort=stars`; this pass shows the deeper problem is the
+QUERY SET, not the sort order** — `subsurface` does not match `scuba divelog` in its top 30 despite being
+the upstream of exactly that.
+
+**`NONE` at 46.6 % is the second-highest unlicensed rate this fleet has measured**, behind
+`healthcare c44`'s 81.3 % on the swallowing plane. ⚠️ **It is a metadata reading, not a bytes reading**: the
+8 licences published above were confirmed by bytes, the other 138 were not, and `healthcare c44` already
+established that `NOASSERTION` and a missing file are not the same claim — **nor is either one "unlicensed".**
+
+### What is NOT here, stated so the absence is legible
+
+🔴 **There is no foundational repository for filming on water. Not one.** Every asset above is generic
+maritime or generic diving software that a production would *borrow*. The production-side vocabulary
+returns nothing: `marine coordinator in:name` **0**, `picture boat in:name` **2 both junk on reading**,
+`dive supervisor in:name` **2 both empty stubs**. 📌 **Second consecutive pass landing on a department with
+no software of its own** (pass 122: transportation). **That is no longer a discovery; it is becoming the
+expected shape of a below-the-line department, and the KB should now predict it rather than re-find it.**

@@ -10,6 +10,49 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 123: **146 repos, 1,560★, and the two biggest assets on the plane were not in the sample**
+
+**Plane:** marine & water units / picture boats. **Census stated so it can be refuted:** seven
+`search/repositories` queries (`marine navigation open source`, `AIS vessel tracking`,
+`dive planning decompression`, `signalk marine data`, `scuba divelog`, `underwater ROV camera control`,
+`marine weather routing`), top 30 by stars each, de-duplicated → **146 distinct repositories, 1,560★.**
+
+**Licence by count:** **NONE 68 = 46.6 %** · MIT 38 = 26.0 % · Apache-2.0 14 = 9.6 % · AGPL-3.0 9 = 6.2 % ·
+GPL-3.0 7 = 4.8 % · NOASSERTION 6 = 4.1 % · CC0-1.0 / CC-BY-SA-4.0 / ISC / BSD-3-Clause 1 each.
+**By star mass: copyleft 686★ = 44.0 % · none/other 495★ = 31.7 % · permissive 379★ = 24.3 %.**
+
+🔴 **AND THE SAMPLE'S DEFECT, PUBLISHED WITH IT BECAUSE IT INVERTS THE HEADLINE: neither `OpenCPN` nor
+`subsurface` entered the top 30 of ANY of the seven queries.** The two largest on-plane assets in existence
+sit **outside the 146**. Folding them in moves copyleft star mass from 44.0 % to **5,463 / 6,337 =
+86.2 %**. 📌 **The honest statement is not "copyleft holds 44 % of this plane" but "a query-scoped census
+under-reports the copyleft platforms by a factor of two, because the canonical platforms do not rank for
+the vocabulary that describes them".** 🥇 **Pass 122's debt asked for `sort=updated` alongside
+`sort=stars`; this pass shows the deeper defect is the QUERY SET, not the sort order — `subsurface` is the
+upstream of dive logging and does not appear in the top 30 of `scuba divelog`.**
+
+**New / notable this week, licences confirmed by bytes:**
+
+| Repo | ★ | Licence | Push | Note |
+|---|---|---|---|---|
+| [ivanoats/chartiles](https://github.com/ivanoats/chartiles) | 1 | **MIT** 1,068 B → 1,020 B | **2026-12-17** | NOAA ENC vector-chart pipeline, **pushed the day of census**. The permissive route onto the US chart data |
+| [terravic/tech-dive-skills](https://github.com/terravic/tech-dive-skills) | 0 | **Apache-2.0** 11,357 B | **2026-12-15** | ZH-L16C + Gradient Factors + CNS/OTU, packaged as a skill. **Two days old** |
+| [subsurface/subsurface](https://github.com/subsurface/subsurface) | 3,243 | **GPL-2.0** 18,092 B | **2026-12-17** | Still pushed daily after years — the plane's anchor, and reference-only by licence |
+| [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | 454 | **Apache-2.0** 10,172 B | 2026-12-12 | 🥇 **The build point.** Permissive spine under the copyleft front-ends |
+| [tg12/phantomtide](https://github.com/tg12/phantomtide) | 130 | **NONE** | 2026-12-09 | Maritime intelligence: AIS analysis, sanctions monitoring, anomaly detection. ⚠️ **No licence file — not incorporable, however relevant** |
+| [openplotter/openplotter-settings](https://github.com/openplotter/openplotter-settings) | 95 | GPL-3.0 | **2025-03-08** | ⚠️ **The one foundational asset going stale** — 21 months without a push |
+
+🔴 **Excluded from the census and re-published as a warning for the second pass running:
+`deploynode7930/studiobinder` — 181★ at pass 122, 187★ today. +6★ in ~2 days under a published warning.**
+Badge reads `License-MIT`; `LICENSE` bytes are **CC BY-SA 4.0** (724 B, `4bb84c5ea8e9`); it offers a
+Windows installer for a commercial SaaS that ships none. **It still outranks every genuine film repository
+on this plane by stars, which is why the warning is repeated rather than filed.**
+
+🔴 **And the production-side vocabulary returns nothing buildable:** `marine coordinator in:name` **0** ·
+`picture boat in:name` **2, both junk on reading** (one matched on the OWNER handle) · `dive supervisor
+in:name` **2, both 0★ unlicensed stubs**. 📌 **Second consecutive pass on a department with no software of
+its own. That is now the EXPECTED shape of a below-the-line department and the KB should predict it rather
+than re-discover it.**
+
 ## 2026-12-17 — pass 122: **the transport plane — 27 repos, 15,037★, and 99.53 % of that mass has never heard of film**
 
 **Plane:** transportation department & picture vehicles. **Pre-registered as top candidate by pass 121 and

@@ -4212,6 +4212,45 @@ as sealed.**
   department's budget line rather than replacing its people.
 
 
+
+### Pass 123 (2026-12-17) — the marine & water-unit layer in North America
+
+**Plane:** marine & water units / picture boats. **This region holds the DATA and a film-specific safety
+instrument — and the instrument is CANADIAN.**
+
+- 🥇🥇 **The instrument: Actsafe Safety Bulletin #15 / MP-04-2025-V1, *Watercraft Safety* (British
+  Columbia).** The only film-specific watercraft safety document located anywhere in North America. It
+  defines the **marine coordinator** as responsible for safety relating to production operations on the
+  watercraft and as **the link between boat operators and the production crew**; has the **stunt coordinator
+  with the marine coordinator** designate safety personnel and support vessels; puts the **safety talk**
+  with the **1st AD plus both coordinators**; and separates the safety limitations of **picture boats** from
+  **work boats** as distinct planning objects alongside weather and **non-film vessel traffic**.
+- 🔴 **`healthcare c44`, one pass ago, recorded "Canada AUSENTE otra vez: hueco declarado". On this plane
+  Canada is the region's instrument holder.** **Teamsters Local 155's marine-personnel division
+  (`intel/market.md:26666`) is also BC.** 📌 **"Canada is absent" was a property of the planes this fleet
+  had chosen, not of Canada — and a country-level generalisation should not have been drawn from a
+  plane-level sample.**
+- 🥇 **The data asset: NOAA Electronic Navigational Charts**, free and public, with
+  [`ivanoats/chartiles`](https://github.com/ivanoats/chartiles) (**MIT**, 1,068 B → 1,020 B normalised,
+  **pushed 2026-12-17**) the permissive vector-tile pipeline onto them. **Public data plus a permissive
+  pipeline is the cheapest layer in the whole `P123-1` stack.**
+- ⚠️ **US federal: no screen-specific water-filming standard located.** Practitioner material describes
+  permitting with the **USCG** and coordination with **port harbourmasters**, but every such claim found is
+  **self-reported vendor marketing** (Marine Coordination, Water Safety Team, Latitude 32 Productions,
+  Trident Marine) and independently unverified. **Searched and not found, not unexamined.**
+- **Broader regional frame, carried not re-derived:** guild agreements remain the binding AI instrument
+  (WGA and SAG-AFTRA post-2023; **DGA expanded AI protections in its 2026 agreement**), **New York's
+  synthetic-performer law takes effect June 2026**, and **LA County production jobs fell over 35 % from
+  October 2022 to February 2026** (Duke Tech Policy Lab). ⚠️ The disclosure-date claims come from a vendor
+  blog and need primary-source confirmation before contract use.
+
+**Opportunity, placed:** 🥇 **the compliant water-unit day-pack, sold into BC first.** The region has a
+named safety document, a union that certifies marine personnel, free chart data and a permissive pipeline
+onto it — **four of the five pieces of `P123-1` are regional and free.** ✅ **Sell:** safety-brief and
+hazard-survey generation anchored to Actsafe #15, as a production-services add-on to a BC or
+Pacific-Northwest shoot. ❌ **Do not sell** US federal compliance on this plane: there is no federal screen
+water standard to be compliant with, and a client's counsel will say so.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8912,6 +8951,43 @@ binding constraint rather than a compliance footnote.**
 - ✅ **Sell:** a tachograph-aware unit-move planner — the one proposition on this plane with a statutory
   hook, permissive libraries and a per-country variation that a global studio cannot staff locally.
 
+
+
+### Pass 123 (2026-12-17) — the marine & water-unit layer in EMEA
+
+**Plane:** marine & water units / picture boats. **This region regulates the VESSEL and says nothing about
+the SHOOT — the exact inverse of APAC.**
+
+- **The vessel codes a camera boat plausibly falls under (UK MCA):** **Workboat Code Edition 3**
+  (SI 2023/1216, small workboats and pilot boats in UK waters); **"The Safety of Small Vessels in
+  Commercial Use for Sport or Pleasure — A Code of Practice"**, in force **from 12 December 2025** for
+  vessels **under 24 m carrying no more than 12 passengers**; **MGN 280**; and the **Inland Waters Small
+  Passenger Boat Code (COP13)** for river and estuarial work.
+- ⚠️ 🔴 **No MCA guidance written for filming was located — searched and not found.** A hired camera boat is
+  in scope because it is used *commercially* rather than for pleasure, but **which code binds a given shoot
+  is an operator question**; the practitioner advice located was to ask the operator **what the boat is
+  coded for and how many people it may carry**. 📌 **A production therefore cannot carry a compliance
+  artefact into the UK: the object regulated is the hull, not the day.**
+- **Regional code asset:**
+  [`FormerLab/shadow-fleet-tracker-light`](https://github.com/FormerLab/shadow-fleet-tracker-light) (**MIT**,
+  44★, 1,082 B → 1,020 B normalised) — Baltic Sea AIS, 1,200+ vessels, proximity alerts, **no cloud and no
+  subscription, runs locally.** 🥇 **New attribution route, worth recording as method: its region was
+  established from the LICENCE copyright line — `Copyright (c) 2026 Former Lab (formerlab.eu)` — a domain
+  inside the licence file.** 📌 **Stronger than README language and weaker than a legal term of art: a
+  ccTLD-less domain names an organisation, not a jurisdiction, so this is attribution by ORGANISATION and
+  is labelled as such.**
+- **Broader regional frame, carried:** the **EU AI Act Article 50 transparency duties** are the live
+  instrument for audiovisual output; **ACT's June 2026 issue paper** argues against blanket generative-AI
+  labelling under Article 50; the **EBU** is pressing for updated rules on media visibility and competition;
+  **DPP's European Media Trends 2026** names AI the dominant driver of strategic change. ⚠️ Mostly trade and
+  advocacy material — positions, not obligations.
+
+**Opportunity, placed:** ✅ **Sell the operator-interface problem.** Because the UK regulates the hull, the
+recurring production cost is **establishing what each chartered vessel is coded for, and reconciling that
+against the day's cast-and-crew count** — a structured, repeatable data problem sitting on the critical path
+of every UK water shoot. ✅ **Sell** a vessel-compliance register joined to the call sheet (`P123-2`).
+❌ **Do not sell** a "UK filming-on-water compliance product": there is no instrument to anchor it to, and
+this pass looked.
 
 ### APAC
 
@@ -13691,6 +13767,45 @@ only legible because pass 121's `cjk_v1` was rebuilt first.**
 - ✅ **Sell:** in India specifically, a permit-to-transport workflow joining India Cine Hub permissions to
   unit movement — the institutions exist, the software does not, and the volume is there.
 
+
+
+### Pass 123 (2026-12-17) — the marine & water-unit layer in APAC
+
+**Plane:** marine & water units / picture boats. 🥇🥇🥇 **APAC HOLDS THE RULE, AND IT IS THE ONLY
+SECTOR-SPECIFIC NATIONAL STANDARD THIS KB HAS FOUND IN 123 PASSES.**
+
+- 🥇🥇🥇 **AS/NZS 2299.4, *Occupational diving operations — Part 4: Film and photographic diving*** (first
+  published 2005, Australia/New Zealand). **A national standard written specifically for screen work**,
+  applicable per Screen Safe Australia **to all persons involved in the production, freelancers and actors
+  included.** It carries:
+  - **A mandatory Dive Supervisor** for all diving work on any production using breathing apparatus.
+  - **A dive plan linked to the production's Safety Risk Assessment**, with safety divers and spotters.
+  - **A hazard survey performed TWICE** — submerged objects, depth and water quality, in pre-production and
+    **again immediately before the jump**, in consultation with the Stunt Coordinator.
+  - **Graded performer competency** via the **Film Industry National Underwater Diving Grading Procedure**,
+    required *irrespective of what the production asks for*.
+  - **A 12 m depth threshold** beyond which additional requirements attach (per an older UTS draft), and
+    **supervisor authority to cancel filming** on weather risk.
+- **Alongside it: Australia's National Guidelines for Screen Safety** list **maritime filming and diving**
+  among activities requiring detailed pre-production risk assessment and a **SWMS**.
+- ⚠️ **Caveat published with the find:** the detail came from **Screen Safe Australia and UTS safety
+  manuals, one dated 2004 and one a draft**; **the current AS/NZS 2299.4 text was not read in full**, and
+  those sources explicitly note **state and territory WHS variation**. An **AMSA commercial-dive-rules**
+  claim was found only on a vendor page and **could not be confirmed from AMSA**.
+- **Other regional practice:** Thailand supports international water shoots through specialist vendors
+  (5 Star Marine Productions publishes a guide for foreign productions filming on the water) — **service
+  capacity, not regulation.**
+- **Broader regional frame, carried:** **Hong Kong Filmart 2026** was AI-dominated (Google, Alibaba,
+  Midjourney); **ByteDance Seedance 2.0** and **Alibaba's open HappyHorse** are the named model players;
+  ⚠️ **a Chinese state-media figure that over 95 % of 120,000+ Q1-2026 microdramas were AI-generated is
+  state-sourced and independently unverified.**
+
+**Opportunity, placed:** 🥇 **This is the region where the artefact is the product.** A standard with a
+mandatory role, a twice-run survey and a graded credential is a **document-generation and
+evidence-custody problem with a statutory shape** — and `dive supervisor in:name` returns **two empty 0★
+stubs**, so nothing open addresses it. ✅ **Sell:** AS/NZS 2299.4 dive-plan and grading-record generation
+wired to `P123-1`, into Australian and NZ service productions. ⚠️ **Read the current standard before
+quoting it** — this pass read descriptions of it, not the text.
 
 ### LATAM
 
@@ -18604,6 +18719,46 @@ published: Spanish and Portuguese were queried, not assumed.**
 - ✅ **Sell:** co-production transport coordination — a multi-country shoot under Brazil's 13 bilateral
   agreements crosses incentive and transport regimes simultaneously, and nobody has built the join.
 
+
+
+### Pass 123 (2026-12-17) — the marine & water-unit layer in LATAM
+
+**Plane:** marine & water units / picture boats. 🔴 **The screen-specific rule DOES NOT EXIST, and that was
+measured against the Brazilian Navy's own normative texts rather than inferred from silence.**
+
+- **Searched in Portuguese, against primary documents.** The **only** explicit mention of filming located is
+  in **NORMAM-201/DPC**, which refers to *operações de gravação, filmagem* — and **scopes them to operations
+  of a purely scientific nature** (oceanographic, limnological, geophysical prospecting). **A commercial
+  production is not in that scope.**
+- **The generic chain a production must actually traverse instead:**
+  - **NORMAM-203/DPC** — authorisation to operate, requiring a **charter contract between owner and the
+    national charterer** (*contrato de afretamento, celebrado entre o proprietário e o afretador nacional*)
+    and a **registry certificate issued by the flag state**.
+  - **NORMAM-204/DPC** — traffic and permanence of vessels in Brazilian jurisdictional waters, where **the
+    authorisation may be cancelled at any moment** if operational problems affecting navigation safety,
+    safeguarding of human life or pollution prevention are identified.
+- 📌 **So a Brazilian water shoot is authorised as a VESSEL operation and never as a FILMING operation.**
+  The permission **names no production, references no screen safety standard, and carries a revocation
+  clause with no published appeal timeline sitting directly on the shoot's critical path.** 🔴 **That is
+  the informed gap this section consists of — documents named, so it cannot be read as absence of effort.**
+- ⚠️ **It remains a negative result from one search pass.** The recommended next step is the **DPC** or the
+  jurisdiction's **Capitania dos Portos** directly. **"Not found" must not be upgraded to "does not exist"
+  without it.** 🔴 **No LATAM repository was located on this plane at all** — and unlike `healthcare c44`,
+  where LATAM supplied the only deployable permissive platform, **here the region contributes no code.
+  Declared, not padded.**
+- **Broader regional frame, carried:** **Mexico** is the active market — copyright and labour amendments
+  reportedly effective **May 2026**, a new **film and audiovisual law** with VOD obligations, and a Chamber
+  of Deputies measure requiring **dubbing into Spanish or Indigenous languages be performed by people, not
+  AI** ⚠️ (chamber-level approval; confirm enactment). **Brazil, Argentina, Chile, Colombia and Costa Rica**
+  are each advancing separate AI frameworks, and **CISAC estimates up to 21 % of audiovisual creators'
+  revenue at risk by 2028**. ⚠️ Law-firm and advocacy sourcing; check official gazettes.
+
+**Opportunity, placed:** ✅ **Sell the authorisation-chain navigator, not a compliance product.** The
+billable problem in Brazil is that **a production's water day depends on a revocable vessel authorisation it
+does not control** — so the deliverable is **charter-contract and flag-certificate readiness plus a
+contingency plan priced against the revocation clause**. ❌ **Do not sell** AS/NZS-style dive-plan compliance
+here: **there is no local instrument to anchor it to**, and quoting a foreign standard as if it bound a
+Brazilian shoot would be wrong.
 
 ## Globant positioning
 
@@ -26701,3 +26856,39 @@ studio agreement was renegotiated with AI explicitly deferred. ⛔ **Do not buil
 `basecamp/fizzy` for any hosted product (**"O'Saasy" SaaS carve-out, species #11**), or on
 `Mobile-Telematics/TelematicsApp-Android` at all (**its `LICENSE` is a commercial service agreement,
 species #12**).
+
+---
+
+## Pass 123 (2026-12-17) — cross-regional: the plane whose three axes sit on three continents
+
+**Plane:** marine & water units / picture boats. **The finding is the DISTRIBUTION, not a winner.**
+
+| Axis | Region holding it | Instrument / asset |
+|---|---|---|
+| **The RULE** | 🥇 **APAC** | **AS/NZS 2299.4 *Film and photographic diving*** — mandatory Dive Supervisor, dive plan tied to the Safety Risk Assessment, **twice-run** hazard survey, **Film Industry National Underwater Diving Grading Procedure**, 12 m threshold. **The only sector-specific national standard in 123 passes** |
+| **The DATA** | **North America** | **NOAA Electronic Navigational Charts**, free and public, with `ivanoats/chartiles` (MIT) the permissive pipeline onto them |
+| **The REGIONAL SAFETY INSTRUMENT** | **North America — specifically CANADA** | **Actsafe #15 / MP-04-2025-V1 *Watercraft Safety*** (BC), plus Teamsters Local 155's marine-personnel certification |
+| **The VESSEL CODES** | **EMEA** | MCA **Workboat Code Ed. 3** (SI 2023/1216), the **<24 m / ≤12-passenger** code from **12 Dec 2025**, **MGN 280**, **COP13** |
+| **A SCREEN-SPECIFIC RULE** | 🔴 **LATAM — measured void** | **NORMAM-201/DPC** mentions *filmagem* but **scopes it to purely scientific operations**; **NORMAM-203/204** are the generic, **revocable** vessel chain |
+| **CODE** | ✅ **Global / unplaced** | `signalk-server` (Apache-2.0), `GasPlanner` (MIT), `vessel-traffic-mcp` (MIT), `tech-dive-skills` (Apache-2.0) — **none of it regionally attributable, and none of it about film** |
+
+🥇 **SEVENTH confirmation of this fleet's regional law, and the sharpest form yet: no region reunites rule +
+code + data, and on this plane the three axes sit on THREE DIFFERENT CONTINENTS.** APAC regulates the
+**shoot** (the dive); EMEA regulates the **hull**; NA supplies the **chart data** and the only film-specific
+**safety bulletin**, from **Canada**; LATAM supplies a **documented void**. 📌 **A water-unit engagement is
+therefore NECESSARILY multiregional — and the regimes do not merely differ in strictness, THEY ATTACH TO
+DIFFERENT OBJECTS, so a production cannot carry its compliance artefact across a border.** 🥇 **That is the
+precise reason a global studio can price this work and a local vendor cannot: the deliverable is the
+TRANSLATION between instruments that were never designed to correspond.**
+
+🔴 **Transversal hole, confirmed in a second industry:** **no standards body, union or vendor on this plane
+publishes a single open repository.** Marine Coordination, Water Safety Team, Latitude 32 Productions,
+Trident Marine, Marine Department (UK), 5 Star Marine Productions (Thailand) — **all private, all
+self-reporting their credentials, none with code.** 📌 **`healthcare c44` recorded exactly this for IDDSI,
+ASHA and ESSD. Two industries, same shape: the bodies that write the rules publish no software, and the
+software that exists was written by people with boats, not by people with productions.**
+
+🔴 **Canada, specifically, must now be re-measured rather than re-declared.** This fleet has carried
+"Canada absent" as a standing gap. **One plane produced the region's only film-specific instrument from
+British Columbia, plus a union marine certification already sitting in this file at line 26666.** 📌 **The
+gap was never Canada; it was the planes. Any future pass writing "Canada absent" owes a probe first.**

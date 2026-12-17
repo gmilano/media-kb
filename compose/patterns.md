@@ -18184,3 +18184,83 @@ collision in SOME OTHER FIELD, so it is stable. This one places it in THIS CORPU
 pass — and it is invisible to exactly the instrument that greps the KB to ask whether a plane is virgin.**
 📌 **`pass`, `plane`, `shelf`, `register` and `probe` are now equally unusable for the same reason.**
 
+
+---
+
+## Pass 123 (2026-12-17) — water-unit recipes: four permissive pieces and one paper join
+
+**Plane:** marine & water units / picture boats. **Every repo named below was existence-gated and its
+licence confirmed by bytes in this pass.** 🔴 **The GPL assets are named as reference implementations and
+are deliberately NOT in any wiring diagram.**
+
+### `P123-1` — The water-unit safety desk (the pattern this plane exists for)
+
+**Problem it solves:** a shoot day on the water needs five facts in one artefact, and today a marine
+coordinator joins them on paper.
+
+**Wiring, concretely:**
+
+1. **Spine — [`SignalK/signalk-server`](https://github.com/SignalK/signalk-server)** (Apache-2.0, 454★).
+   Run it on the picture boat and on each support boat. It ingests **NMEA 0183 / NMEA 2000 / AIS** off the
+   existing instruments and republishes normalised JSON over HTTP + WebSocket. **Build as a Signal K
+   plugin — that is the extension point and it is permissive.**
+2. **Traffic — [`tools-mcp/vessel-traffic-mcp`](https://github.com/tools-mcp/vessel-traffic-mcp)** (MIT,
+   1,020 B normalised). Expose it to the agent as a **read-only MCP server** for AIS, ship tracking and
+   schedules, BYOK provider. This is what answers *"what non-film traffic is in the shooting box in the
+   next 90 minutes"* — **the exact hazard Actsafe #15 names as a distinct planning layer.**
+3. **Charts — [`ivanoats/chartiles`](https://github.com/ivanoats/chartiles)** (MIT, pushed 2026-12-17).
+   Vector-tile pipeline over **NOAA Electronic Navigational Charts** for the shooting-box basemap. **Free
+   public data, permissive pipeline — the cheapest layer in the stack.**
+4. **Dive envelope — [`jirkapok/GasPlanner`](https://github.com/jirkapok/GasPlanner)** (MIT, 61★) for the
+   Bühlmann ZHL-16 gas and ascent profile, or
+   [`terravic/tech-dive-skills`](https://github.com/terravic/tech-dive-skills) (Apache-2.0) when you want
+   **ZH-L16C with Gradient Factors plus CNS/OTU oxygen tracking** already packaged as a skill.
+5. **Output artefacts, which are the billable part:** the agent composes (a) the **Actsafe #15 safety-talk
+   brief** for the 1st AD, marine coordinator and stunt coordinator, and (b) the **AS/NZS 2299.4 dive
+   plan** linked to the production's Safety Risk Assessment, including the pre-production and
+   immediately-prior **hazard survey** records and the **Film Industry National Underwater Diving Grading**
+   level of every performer in the water.
+
+🔴 **Licence gate on this pattern: do NOT link `OpenCPN` (GPL-2.0) or `subsurface` (GPL-2.0, 18,092 B
+confirmed) into the deliverable.** Interoperate with OpenCPN over Signal K; treat Subsurface as the
+reference dive-record schema. **The whole reason this pattern is viable is that the spine is Apache-2.0 and
+the copyleft lives only in UI the production does not ship.**
+
+### `P123-2` — The call-sheet join (greenfield, and the gap is named in `verticals/solutions.md`)
+
+**[`travisoberlander/film-production-manager`](https://github.com/travisoberlander/film-production-manager)**
+(MIT, 1,020 B normalised) is a client-agnostic production skill producing **call sheets, shot lists,
+breakdowns, schedules and DPRs**. Wire its call-sheet generation to the `P123-1` spine so a water-unit call
+sheet carries **tide window, weather window, traffic advisory and dive plan** as first-class fields rather
+than as a note in the comments box.
+
+📌 **Nothing open or closed does this today** — StudioBinder, Yamdu, SetHero and Croogloo, all already
+catalogued in `verticals/solutions.md`, model none of a water unit, a tide window or a dive plan.
+**Greenfield on a permissive base. Price as new build.**
+
+### `P123-3` — `licence_template_gate`: a reusable triage step, discovered by accident this pass
+
+**Run the 1,020 B MIT normaliser over every MIT candidate before writing a single row.** Procedure: NFKC
+normalise; fold `U+2018/19/1C/1D`; strip the title line in both spellings; strip the copyright line anchored
+to `^copyright\s*(\(c\)|©)?\s*\d{4}`; collapse whitespace; compare byte length **and** word count.
+
+- **1,020 B / 162 words → canonical, unmodified MIT.** 7 of 8 MIT files on this plane.
+- **Any deviation is a finding, not noise.** It is either a **modified grant** or — new this pass — an
+  **UNEXECUTED TEMPLATE**: `aphillips04/DiveSuite` normalises to **1,052 B / 166 words** because its
+  copyright line reads `Copyright (c) [year] [fullname]` and `[year]` does not match `\d{4}`, so the line
+  survives the strip. **The 4-word excess IS the defect.**
+
+📌 **Cheap, deterministic, and it catches a class that both a file census and a name census read as clean
+MIT. Run it at triage, before the engagement, not after.** ⚠️ **Reimplemented from the description
+published at `healthcare-kb compose/patterns.md:5281`; it reproduces that constant's LENGTH (1,020 B /
+162 words) but not its digest, so treat the two as the same measurement and NOT the same instrument.**
+
+### `P123-4` — What NOT to build, from the zeros
+
+🔴 **Do not propose a "marine coordinator app" as a differentiator on the basis of an empty search.** The
+search is empty (`marine coordinator in:name` **0**), but the two role-named repositories that do exist
+(`dive supervisor in:name` → `callum24870-tech/-Dive-Supervisor`, `z6mzggbkw7-wq/Dive-Supervisor-prototype`)
+are **0★, unlicensed, and one has no description at all**. 📌 **An empty field on a plane with a mandatory
+statutory role and a private vendor market is more likely to mean "this is sold as a service by people with
+boats" than "nobody thought of it". Sell the artefact (the compliant dive plan and safety brief), not the
+app.**

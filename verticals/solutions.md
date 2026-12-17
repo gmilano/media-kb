@@ -6272,3 +6272,37 @@ permissive repository.** `teamsters`, `ht399`, `local399`, `local817`, `amptp`, 
 `shiseido` discipline pass 121 established, it holds `local155/local` and `local155/1`, both 0★, both
 empty, both 2025, no description and no licence. A private individual, not Teamsters Local 155.**
 
+
+---
+
+## Pass 123 (2026-12-17) — the water-unit platform layer: Signal K is the Odoo of this plane
+
+**Plane:** marine & water units / picture boats.
+
+**The customisable real systems on this plane, and which of them can carry AI on top:**
+
+| Platform | Licence | Role | Can Globant build on it? |
+|---|---|---|---|
+| **[Signal K server](https://github.com/SignalK/signalk-server)** (454★, Apache-2.0, 10,172 B verified) | **Apache-2.0** | The **open marine data standard and server**: normalises NMEA 0183 / NMEA 2000 / AIS into JSON over HTTP and WebSocket, with a plugin architecture | ✅ **YES — this is the platform.** Permissive, plugin-extensible, actively pushed (2026-12-12). An AI layer attaches as a Signal K plugin without touching anyone's copyleft |
+| **[OpenCPN](https://github.com/OpenCPN/OpenCPN)** (1,534★) | **GPL-2.0** (bytes UNRESOLVED) | The chartplotter a vessel runs: S-57 vector ENC + BSB raster display, GPS input | 🔴 **NO for product.** Reference implementation and a thing to *interoperate with*, never to link |
+| **[OpenPlotter](https://github.com/openplotter/openplotter-settings)** (95★) | **GPL-3.0** | The Raspberry-Pi marine distribution assembled around Signal K | ⚠️ **Deployment target, not a codebase.** Ship a Signal K plugin that *runs on* OpenPlotter; do not fork OpenPlotter |
+| **[Subsurface](https://github.com/subsurface/subsurface)** (3,243★, 18,092 B GPL verified) | **GPL-2.0** | The canonical dive-log: dive computer import, profile analysis, the de-facto dive record schema | 🔴 **NO for product** — but its **data model is the thing to copy conceptually**, and schema ideas are not copyrightable expression |
+| **[BoatOS](https://github.com/bigbrainlabs/BoatOS)** (26★) | **GPL-3.0** | Offline navigation, AIS, engine monitoring, logbook and weather on a Pi | ⚠️ Copyleft; useful as the *evidence* that the offline-first architecture is viable on cheap hardware |
+| **[StudioBinder, Yamdu, SetHero, Croogloo](https://www.studiobinder.com/)** *(already catalogued in this file)* | **Proprietary SaaS** | Production management: call sheets, schedules, breakdowns | ❌ Closed. **And none of them models a water unit, a tide window or a dive plan** — the gap this pass is actually about |
+
+📌 **The Odoo-shaped answer for this plane is Signal K**, and the comparison is exact: an Apache-2.0 server
+with a plugin API, a real installed base, and a surrounding ecosystem of copyleft front-ends that a
+customiser should interoperate with rather than absorb. **`verticals/solutions.md` exists to name that
+platform per plane, and on the water it is not ambiguous.**
+
+### 🔴 The gap that is a product, not a complaint
+
+**No platform in this table — open or closed — joins the production side to the water side.** A water-unit
+day needs, in one artefact: the call sheet, the tide and weather window, the non-film vessel traffic in the
+shooting box, the safety-diver gas and decompression envelope, and the signed safety talk. **Five systems,
+five formats, and the join is done on paper by a marine coordinator.** The open pieces for four of the five
+exist and are permissively licensed (Signal K, GasPlanner, `vessel-traffic-mcp`, `chartiles`); the fifth —
+the production record — exists only as one MIT Claude skill with 1★
+([travisoberlander/film-production-manager](https://github.com/travisoberlander/film-production-manager)).
+📌 **That is a greenfield build on a permissive base with a named regulatory artefact as its output. Price
+it as new build, not as integration.**

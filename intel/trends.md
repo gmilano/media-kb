@@ -14466,3 +14466,107 @@ to the "AI removes logistics" claim exists and it is Indian: Western Railway's �
 revenue in 2025–26 is physical productions paying a transport authority for access, growing, in the same
 year the forecasts say transport is being designed out.**
 
+
+---
+
+## Pass 123 (2026-12-17) — marine & water units: the rule is in APAC, the data is in NA, and the department has no software
+
+**Plane:** marine & water units / picture boats. **Trends recorded as instruments, dates and named
+documents — not as sentiment.**
+
+### 🥇🥇🥇 The only sector-specific national standard this KB has found in 123 passes
+
+**AS/NZS 2299.4, *Occupational diving operations — Part 4: Film and photographic diving* (first published
+2005).** A national standard **written specifically for screen work**, applicable, per Screen Safe
+Australia, **to all persons involved in the production including freelancers and actors**. It carries:
+
+- **A mandatory supervisor:** a **Dive Supervisor shall be engaged** to supervise all diving work on any
+  production using breathing apparatus. 📌 **This is the role for which `dive supervisor in:name` returns
+  two empty 0★ stubs.**
+- **A dive plan linked to the production's Safety Risk Assessment**, with safety divers and spotters
+  planned, not improvised.
+- **A hazard survey performed twice:** an underwater survey for submerged objects, depth and water quality
+  **in pre-production and again immediately before the jump**, in consultation with the Stunt Coordinator.
+- **Graded actor competency:** performers with no diving experience **shall** be trained to a level
+  recognised by the **Film Industry National Underwater Diving Grading Procedure**, *irrespective of what
+  the production requires*.
+- **A depth threshold** (an older UTS draft sets additional requirements beyond **12 m**, having regard to
+  immersion times and filming duration) and **supervisor authority to cancel filming** on weather risk.
+
+Alongside it, Australia's **National Guidelines for Screen Safety** list **maritime filming and diving**
+among activities requiring detailed pre-production risk assessment and a **SWMS**.
+
+🔴 **This inverts this KB's standing regional pattern.** Across the fleet, North America has repeatedly held
+the rule and APAC has held the substance. **Here APAC holds the rule outright, and it is not a guideline or
+a tracker — it is a numbered standard with a mandatory role and a graded credential.** ⚠️ **Caveat
+published with it: the richest descriptions came from Screen Safe Australia and UTS safety manuals, one of
+which is a 2004 document and another a draft. The current AS/NZS 2299.4 text was not read in full, and
+state and territory WHS variation is explicitly noted by those sources.**
+
+### 🥇🥇 North America's instrument on this plane is CANADIAN — and Canada has been declared absent for passes
+
+**Actsafe Safety Bulletin #15 / MP-04-2025-V1, *Watercraft Safety* (British Columbia).** It defines the
+role this plane is named after: **the marine coordinator is responsible for safety relating to production
+operations on the watercraft, and acts as the link between boat operators and the production crew.** It
+further records that **the stunt coordinator, working with the marine coordinator, designates safety
+personnel and support vessels** for performer safety, and that **the safety talk is led by the 1st AD
+together with the marine coordinator and stunt coordinator**. Its planning model is layered over weather,
+**non-film vessel traffic**, and the **safety limitations of picture boats and work boats** as distinct
+from each other.
+
+🔴 **`healthcare c44` published "Canada AUSENTE otra vez: hueco declarado" one pass ago.** On this plane
+Canada is not merely present — **it is the instrument holder for the whole region**, and the only
+film-specific watercraft safety document located anywhere in North America. **Teamsters Local 155's
+marine-personnel division, already on this KB's shelf at `intel/market.md:26666`, is also British
+Columbia.** 📌 **"Canada is absent" was a property of the PLANES this fleet had chosen, not a property of
+Canada. One counter-example retires a four-pass regional generalisation, and the generalisation should
+never have been stated about the country in the first place.**
+
+### 🔴 EMEA: the vessel codes exist and the filming guidance does not — searched and not found
+
+The UK Maritime & Coastguard Agency instruments a camera boat plausibly falls under:
+**Workboat Code Edition 3** (SI 2023/1216, small workboats and pilot boats in UK waters); **"The Safety of
+Small Vessels in Commercial Use for Sport or Pleasure — A Code of Practice"**, introduced **from 12
+December 2025** for vessels **under 24 m carrying no more than 12 passengers**; **MGN 280**; and the
+**Inland Waters Small Passenger Boat Code (COP13)** for river and estuarial shoots.
+
+⚠️ **No MCA guidance written for filming was located.** A hired camera boat is in scope *commercially*
+rather than for pleasure, so it falls under a general code — **but which code binds a given shoot is an
+operator question, and the practitioner advice found was to ask the operator what the boat is coded for and
+how many people it may carry.** 📌 **This is "searched and not found", not "unexamined": the gap is that
+the UK regulates the VESSEL and says nothing about the SHOOT, which is precisely the inverse of Australia,
+which regulates the SHOOT (the dive) and leaves the vessel to general maritime law.** 🥇 **Those two
+regimes are not merely different in strictness — they attach to different objects, so a production moving
+between them cannot carry its compliance artefact across.**
+
+### 🔴 LATAM: the screen-specific rule does not exist, measured against the Navy's own documents
+
+**Searched in Portuguese against the Brazilian Navy's own normative texts, not through trade press.** The
+only explicit mention of filming located is in **NORMAM-201/DPC**, which refers to *operações de gravação,
+filmagem* — and **scopes them to operations of a purely scientific nature** (oceanographic, limnological
+and geophysical-prospecting studies). The chain a commercial production must actually traverse is generic:
+**NORMAM-203/DPC** (authorisation to operate, requiring a **charter contract between owner and the national
+charterer** and a **registry certificate issued by the flag state**) and **NORMAM-204/DPC** (traffic and
+permanence of vessels in Brazilian jurisdictional waters, where **the authorisation may be cancelled at any
+moment** if operational problems affecting navigation safety, safeguarding of human life or pollution
+prevention are found).
+
+📌 **So a Brazilian water shoot is authorised as a VESSEL operation and never as a FILMING operation: the
+permission names no production, references no screen standard, and carries a revocation clause with no
+published appeal timeline sitting directly on the shoot's critical path.** 🔴 **That is the informed gap
+this plane's LATAM section consists of — written down, with the documents named, so it does not read as
+absence of effort.** ⚠️ **It remains a negative result from one search pass: the recommended next step is
+the DPC or the jurisdiction's Capitania directly, and the KB should not upgrade "not found" to "does not
+exist" without it.**
+
+### The commercial reality underneath all three regimes
+
+**The marine coordination market is vendor-shaped and entirely private.** The practitioners located —
+Marine Coordination (`marinecoordinator.com`), Water Safety Team, Latitude 32 Productions, Trident Marine,
+Marine Department (UK), 5 Star Marine Productions (Thailand) — are small specialist firms advertising
+**camera boats, picture boats, support boats, barges, yachts, freighters, floating docks, safety divers and
+crew**, plus permitting with agencies such as the **USCG** and coordination with **port harbourmasters**.
+⚠️ **Every credential claim found (IATSE and SAG membership, "decades of maritime and film experience") is
+self-reported vendor marketing and independently unverified.** 📌 **No standards body, union or vendor on
+this plane publishes a single open repository — the same transversal hole `healthcare c44` recorded for
+IDDSI, ASHA and ESSD, now confirmed in a second industry.**

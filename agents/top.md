@@ -11042,3 +11042,131 @@ see the standing policy in `compose/predictions_pass122.md`.**
 document dump. `picture car film` → **1**, and it is *"a carousel of picture **car**ds"* — 🔴 **the same
 trailing-boundary defect that `virgin_v9` fixes KB-side, reproduced independently in the GitHub index.**
 
+
+---
+
+## Pass 123 (2026-12-17) — marine & water units / picture boats: the agent layer is permissive because it is a LAYER, not because it is a plane
+
+**Plane:** **marine & water units and picture boats** — the water unit of a production: the marine
+coordinator, the picture boat that appears on camera, the camera and support boats around it, and the
+safety divers under it. **Pre-registered as top candidate by pass 122 and taken on first appearance**,
+with virginity independently re-measured before the first search (below).
+
+🔴 **Virginity re-measured, not assumed — and this is the second pass running that the re-measurement was
+the cheap step that prevented an expensive one.** Every practitioner probe returned exactly **1** hit, and
+**all of them are the same line: `compose/predictions_pass122.md:352`, the shelf table naming this plane as
+a candidate.** `marine coordinator` **1/1 metatext** · `picture boat` **1/1 metatext** · `water unit`
+**1/1 metatext** · `underwater unit` **1/1 metatext** · `dive supervisor` **1/1 metatext** ·
+`underwater` **1/1 metatext** · `maritime` **1/1 metatext** · `boat` **1/1 metatext**. `water safety`
+**0** · `scuba` **0**. **The plane is virgin; the shelf was describing itself.** Positive controls alive on
+the same instrument: `picture vehicle` **19** · `Teamsters` **18** · `license` **4,304**.
+📌 **`marine` returns 5, of which 1 is that metatext and the other 4 are all the SAME fact** — Teamsters
+Local 155's marine-personnel division, already on this KB's shelf at `intel/market.md:26666`. **Four hits,
+one fact: a hit count is not a coverage count.**
+
+🔴 **And one probe had to be discarded as unusable — poisoned by this KB's own prose.** `diver` returns
+**139** hits and **not one is about a diver**: the census is `divergence` 38, `divergent` 28, `diveris` 20,
+`diverge` 17, `diverging` 15, `diverse` 10, `diversity` 6, `diverges` 5, `diverged` 4, `diverting` 2.
+📌 **`diver` joins `flat`, `pass`, `plane`, `production` and `shelf` on the unusable-token list, and it is
+the first one added because of the KB's OWN analytical vocabulary rather than the industry's.** Pass 120
+sealed that the shelf is self-poisoning; this is the mechanism, named.
+
+### The agents — 5 real rows, every URL existence-gated, every licence confirmed by bytes
+
+| Agent / skill | Repo | ★ | Licence (bytes verified) | What it does on this plane |
+|---|---|---|---|---|
+| **vessel-traffic-mcp** | [tools-mcp/vessel-traffic-mcp](https://github.com/tools-mcp/vessel-traffic-mcp) | 9 | **MIT** — 1,088 B raw, **1,020 B normalised** `fe2a9817987f` | Read-only **MCP server** for vessel AIS, ship tracking and schedules, BYOK maritime providers. **The one piece of this plane that is already agent-shaped**: gives a model the non-film traffic picture inside a shooting box without writing a line of AIS parsing |
+| **Technical Diving Decompression engine** | [dungnotnull/technical-diving-decompression-training-agent-skill](https://github.com/dungnotnull/technical-diving-decompression-training-agent-skill) | 5 | **MIT** — 1,077 B raw, **1,020 B normalised** `fe2a9817987f` | Trimix/Heliox decompression profiles and physiology, packaged explicitly as a **production-grade Claude Code harness (v1.0.1)**. The safety-diver envelope as a tool call |
+| **tech-dive-skills** | [terravic/tech-dive-skills](https://github.com/terravic/tech-dive-skills) | 0 | **Apache-2.0** — 11,357 B, first 2 KB `b8797af3d3ab` | Bühlmann ZH-L16C with Gradient Factors, CNS/OTU oxygen-toxicity tracking, plus an interactive dashboard. **Pushed 2026-12-15 — two days old at census.** 0★ and current beats 60★ and abandoned on an operational plane |
+| **film-production-manager** | [travisoberlander/film-production-manager](https://github.com/travisoberlander/film-production-manager) | 1 | **MIT** — 1,074 B raw, **1,020 B normalised** `fe2a9817987f` | Client-agnostic production-management skill: call sheets, shot lists, breakdowns, schedules, DPRs, edit tracker. **The join point** — the only censused agent that speaks *production* rather than *sea* |
+| **GasPlanner** | [jirkapok/GasPlanner](https://github.com/jirkapok/GasPlanner) | 61 | **MIT** — 1,065 B raw, **1,020 B normalised** `fe2a9817987f` | Bühlmann ZHL-16 gas planning, decompression and ascent. **The most-starred permissive asset on the whole plane** and the de-facto reference implementation |
+
+**Five rows, five real repositories, five confirmed licences. No sixth row is written because a fifth real
+agent plus a padded sixth is worth less than five.**
+
+### 🥇🥇🥇 The finding: permission on this plane is a property of the LAYER, not of the plane
+
+🔴 **This discharges pass 122's pre-registered debt item 2 — *"apply the layer rule to `seal_v2`'s output:
+ask which LAYER prior art occupies before concluding the plane is cheap"* — and the answer is sharper than
+the debt anticipated.** The plane is not permissive or copyleft. **It is permissive at the composable layer
+and copyleft at the deployable layer, cleanly, with almost no crossover:**
+
+| Layer | Representative assets | Licence |
+|---|---|---|
+| **Deployable platform** (the thing a vessel actually runs) | `subsurface/subsurface` **3,243★ GPL-2.0** · `OpenCPN/OpenCPN` **1,534★ GPL-2.0** · `Ysurac/FlightAirMap` **627★ AGPL-3.0** · `openplotter/openplotter-settings` **95★ GPL-3.0** · `bigbrainlabs/BoatOS` **26★ GPL-3.0** | 🔴 **COPYLEFT, without exception** |
+| **Composable spine, libraries and agents** | `SignalK/signalk-server` **454★ Apache-2.0** · `jirkapok/GasPlanner` **61★ MIT** · `FormerLab/shadow-fleet-tracker-light` **44★ MIT** · `tools-mcp/vessel-traffic-mcp` **MIT** · `terravic/tech-dive-skills` **Apache-2.0** · `ivanoats/chartiles` **MIT** | ✅ **PERMISSIVE, without exception** |
+
+📌 **The operational consequence is a single sentence, and it is the most directly billable thing this pass
+produced: Globant's build point on this plane is Signal K, not OpenCPN.** The Apache-2.0 integration spine
+sits *underneath* the GPL chartplotters — so the data layer a studio would extend is already permissive,
+and the GPL sits only in the UI that a production does not need to ship. **A pass that had asked "is this
+plane permissive?" would have got a useless average. The layer question gets a build decision.**
+
+### 🔴 The zeros, READ rather than counted — and the owner-handle law replicating in a second industry
+
+**`marine coordinator in:name` = 0.** No positive-control problem: `ais in:name` **83,221** ·
+`scuba in:name` **2,603** · `nmea in:name` **2,154** · `seamanship in:name` **13**. The instrument works;
+the role has no software.
+
+🥇 **`picture boat in:name` = 2, and BOTH WERE READ AND BOTH ARE JUNK.** `6721716013-boat/picture` (0★, no
+licence file, **empty description**) is in the result set because **`boat` is in the OWNER HANDLE** — the
+repository is called `picture`. `kimi17-bot/picture_of_boat` (1★, no licence) is described, in full, as
+*"boat picture"*. 📌 **`healthcare c44`'s headline law — `in:name` scopes to `owner/repo`, and the governing
+rule is whether a word is adoptable as the name of a person or organisation — replicates in `media` on its
+first test, and `boat` is adoptable.** 🔴 **Counted, this plane has 2 picture-boat repositories. Read, it
+has 0. The KB has published both numbers and only one of them is true.**
+
+**`dive supervisor in:name` = 2, both read, both empty:** `callum24870-tech/-Dive-Supervisor` (0★, no
+licence, *"Dive-Supervisor PWA"*) and `z6mzggbkw7-wq/Dive-Supervisor-prototype` (0★, no licence, **no
+description at all**). **Two named after the role that AS/NZS 2299.4 makes mandatory, neither implementing
+it.**
+
+### 🥇🥇 A FOURTH licence state, and the normaliser found it before I read the file
+
+`aphillips04/DiveSuite` (**MIT** per API, `master/LICENSE.txt`, 1,069 B) — *"An open source suite of tools
+for divers including dive/decompression planning, gas blending and more"* — **contains, literally,
+`Copyright (c) [year] [fullname]`. The template placeholders were never filled in.**
+
+🔴 **`healthcare c44` published three licence states — file present, file absent, and declared-in-prose-only
+with non-OSI riders. This is a FOURTH: file present, OSI text byte-intact, and the grant UNEXECUTED — no
+licensor named, no year.** A census of files reads it as MIT. A census of names reads it as MIT. **Both are
+wrong in the same direction: there is a permission notice with nobody granting the permission.** Whether
+that is a valid licence is a question for counsel, which is exactly the point — **it is the cheapest
+possible thing to discover before a client engagement and the most expensive thing to discover after.**
+
+🥇 **And it was not found by reading. It was found by MEASURING.** The 1,020 B MIT constant flagged it
+automatically: **7 of the 8 MIT files on this plane normalise to exactly 1,020 B / 162 words /
+`fe2a9817987f`, and `DiveSuite` normalises to 1,052 B / 166 words** — because the copyright-stripping rule
+is anchored to `^copyright\s*(\(c\)|©)?\s*\d{4}` and **`[year]` is not a year, so the line survives
+normalisation.** The 4-word excess *is* the unexecuted line. 📌 **The normaliser is also an
+unfilled-template detector. That capability was discovered by measurement, not designed — and it is the
+first time an instrument in this KB has found a defect class it was not built to find.**
+
+🔴 **Honesty about the replication, stated before anyone checks it: the LENGTH constant replicates for a
+SIXTH industry (1,020 B / 162 words) but my digest is `fe2a9817987f`, NOT `healthcare c44`'s
+`b854c0b41057`.** I reimplemented the normaliser from its published description rather than running the
+code committed at `healthcare-kb compose/patterns.md:5281`. **This replicates the CONSTANT, not the
+INSTRUMENT, and the two must not be reported as the same claim.**
+
+### 🔴 `UNRESOLVED`, not `absent` — pass 122's debt item 1, applied the first time it bit
+
+**`OpenCPN/OpenCPN` (1,534★): the API reports `GPL-2.0`. Eight byte requests — `LICENSE`, `LICENSE.md`,
+`LICENSE.txt`, `COPYING` across both `main` and `master` — returned eight misses.** Per
+`122-O2` this is published as **UNRESOLVED**: this probe cannot distinguish *"no licence file"* from
+*"licence file somewhere this probe does not look"*, and `gh api repos/{owner}/{repo}` remains denied in
+this environment. **By contrast `subsurface/subsurface` returns 18,092 B of GNU GPL at `master/LICENSE` on
+the first request.** 📌 **Same licence family, same plane, same probe: one resolves and one does not. The
+difference is file placement, and placement is not a property anyone should infer a licence from.**
+
+### 🔴 The flagged impersonation front is still growing, and now there is a RATE
+
+`deploynode7930/studiobinder` — pass 122 published it at **181★** via the new `badge_v1` detector (README
+badge reads `License-MIT`; the `LICENSE` bytes are **CC BY-SA 4.0**, 724 B, `4bb84c5ea8e9`; StudioBinder is
+a real commercial web SaaS with **no Windows installer**, and this repository offers one).
+
+🥇 **Today the API reads 187★. That is +6★ in roughly two days, while under a published warning.** 📌 **The
+first longitudinal measurement of a front in this KB, and the direction is the uncomfortable one: being
+catalogued as a fake by a knowledge base does not slow it down.** It stays **excluded from the census and
+published as a warning, not a finding** — and it remains, as pass 122 recorded, **above every genuine film
+repository on this plane by star count**, which is the whole reason the warning has to be repeated rather
+than filed.

@@ -9,6 +9,78 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 123: **the layer rule, discharged — and a licence that grants permission with nobody granting it**
+
+**Plane:** **marine & water units / picture boats** — the marine coordinator, the picture boat on camera,
+the camera and support boats, the safety divers underneath. **Pre-registered as top candidate by pass 122
+and taken on first appearance**, virginity independently re-measured first: **every practitioner probe
+returned exactly 1 hit and all of them were `compose/predictions_pass122.md:352` — the shelf table naming
+this plane.** The plane was virgin; the shelf was describing itself.
+
+🥇🥇🥇 **THE HEADLINE — PERMISSION IS A PROPERTY OF THE LAYER, NOT OF THE PLANE, AND THIS IS THE FIRST
+PASS TO MEASURE IT CLEANLY.** Pass 122 pre-registered the debt (`122-O8`). The answer: **deployable
+platforms are copyleft WITHOUT EXCEPTION** (`subsurface` 3,243★ GPL-2.0 · `OpenCPN` 1,534★ GPL-2.0 ·
+`FlightAirMap` 627★ AGPL-3.0 · `openplotter` 95★ GPL-3.0 · `BoatOS` 26★ GPL-3.0) and **the composable
+spine, libraries and agents are permissive WITHOUT EXCEPTION** (`signalk-server` 454★ Apache-2.0 ·
+`GasPlanner` 61★ MIT · `shadow-fleet-tracker-light` 44★ MIT · `vessel-traffic-mcp` MIT ·
+`tech-dive-skills` Apache-2.0 · `chartiles` MIT). 📌 **One billable sentence: Globant's build point here is
+Signal K, not OpenCPN — the Apache-2.0 spine sits UNDER the GPL chartplotters, so the copyleft lives only
+in UI a production never ships.** 🔵 **A pass asking "is this plane permissive?" gets a useless average; the
+LAYER question gets a build decision.**
+
+🥇🥇 **A FOURTH LICENCE STATE — AND THE NORMALISER FOUND IT BEFORE I READ THE FILE.**
+`aphillips04/DiveSuite` (MIT per API, `master/LICENSE.txt`, 1,069 B) contains, literally,
+**`Copyright (c) [year] [fullname]`** — the placeholders were never filled in. `healthcare c44` published
+three states (file present / file absent / prose-only with non-OSI riders); this is a fourth: **file
+present, OSI text byte-intact, grant UNEXECUTED — no licensor named, no year.** 🔴 **And it was found by
+MEASUREMENT, not reading: 7 of 8 MIT files normalise to exactly 1,020 B / 162 words / `fe2a9817987f`, and
+`DiveSuite` lands at 1,052 B / 166 words because the copyright strip is anchored to `\d{4}` and `[year]` is
+not a year, so the line survives. The 4-word excess IS the defect.** 📌 **First time an instrument in this
+KB found a defect class it was not built to find.** 🔴 **Honesty: the LENGTH constant replicates for a
+sixth industry, the digest does not (`fe2a9817987f` ≠ `healthcare`'s `b854c0b41057`) — reimplemented from
+the description, so this replicates the CONSTANT and not the INSTRUMENT.**
+
+🥇🥇 **THE ZEROS WERE READ, NOT COUNTED, AND THE OWNER-HANDLE LAW REPLICATED IN A SECOND INDUSTRY.**
+`picture boat in:name` = **2, both read, both junk**: `6721716013-boat/picture` (0★, unlicensed, empty
+description) is in the result set because **`boat` is in the OWNER HANDLE** — the repo is called `picture`;
+`kimi17-bot/picture_of_boat` is described in full as *"boat picture"*. 🔴 **Counted, this plane has 2
+picture-boat repositories; read, it has 0.** `marine coordinator in:name` = **0** with positive controls
+alive (`ais` 83,221 · `scuba` 2,603 · `nmea` 2,154 · `seamanship` 13). `dive supervisor in:name` = **2,
+both 0★ unlicensed stubs** — named after the role AS/NZS 2299.4 makes mandatory, implementing none of it.
+
+🥇 **THE FLAGGED FRONT IS STILL GROWING, AND NOW THERE IS A RATE.** `deploynode7930/studiobinder` — pass
+122 caught it at **181★** with `badge_v1` (badge `License-MIT`, bytes **CC BY-SA 4.0** 724 B
+`4bb84c5ea8e9`, offering a Windows installer for a SaaS that has none). **Today: 187★. +6★ in ~2 days under
+a published warning.** 📌 **First longitudinal measurement of a front in this KB, and the direction is the
+uncomfortable one.** Still excluded from the census, still published as a warning.
+
+🔴 **`UNRESOLVED`, NOT `ABSENT` — `122-O2` applied the first time it bit.** `OpenCPN/OpenCPN` (1,534★): API
+says `GPL-2.0`; **8 byte probes (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING` × `main`, `master`)
+returned 8 misses**, and `gh api repos/{owner}/{repo}` stays denied here. **`subsurface` returns 18,092 B of
+GPL at `master/LICENSE` on the first request. Same family, same plane, same probe — one resolves, one does
+not, and the difference is file placement.**
+
+🔴 **AND A PROBE HAD TO BE RETIRED, POISONED BY THIS KB'S OWN PROSE.** `diver` → **139 hits, zero about
+divers**: `divergence` 38, `divergent` 28, `diveris` 20, `diverge` 17, `diverging` 15, `diverse` 10,
+`diversity` 6. 📌 **First unusable token added to the list because of the KB's own ANALYTICAL vocabulary
+rather than the industry's.**
+
+**Regions, and the reparto is again the finding:** 🥇 **APAC holds the RULE and it is the only
+sector-specific national standard found in 123 passes** — **AS/NZS 2299.4 *Film and photographic diving***,
+with a **mandatory Dive Supervisor**, a dive plan tied to the Safety Risk Assessment, a **twice-performed**
+hazard survey, the **Film Industry National Underwater Diving Grading Procedure** for performers and a 12 m
+threshold. **NA's instrument is CANADIAN** (**Actsafe #15 / MP-04-2025-V1 Watercraft Safety**, BC) 🔵 **one
+pass after `healthcare c44` declared Canada absent — so "Canada is absent" was a property of the PLANES,
+not of Canada.** **EMEA regulates the VESSEL and not the SHOOT** (MCA **Workboat Code Ed. 3** SI 2023/1216;
+the <24 m / ≤12-passenger code **from 12 Dec 2025**; **MGN 280**; **COP13**) ⚠️ **no MCA filming guidance
+located — searched and not found.** **LATAM: the screen-specific rule DOES NOT EXIST, measured against the
+Navy's own texts** — **NORMAM-201/DPC** mentions *gravação, filmagem* but **scopes it to purely scientific
+operations**, leaving **NORMAM-203** (charter contract + flag-state certificate) and **NORMAM-204**
+(**authorisation cancellable at any moment**) as the generic chain. 📌 **So a Brazilian water shoot is
+authorised as a VESSEL operation, never as a FILMING one.** 🥇 **No region reunites rule + code + data —
+APAC the rule, NA the data (NOAA ENC) and the regional instrument, EMEA the vessel codes, LATAM a measured
+void — so a water-unit engagement is NECESSARILY multiregional.**
+
 ## 2026-12-17 — pass 122: **the department with no software, and the pass where `NOASSERTION` meant eight different things and "unlicensed" none of them**
 
 **Plane:** **transportation department & picture vehicles** — the unit's movement between locations, and

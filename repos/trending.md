@@ -10,6 +10,70 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 118: **the plane where a standards body out-licenses the whole commercial layer, and where the most useful repo has zero stars**
+
+**Plane:** sports broadcast graphics & officiating — the render and decision layer, re-scoped from
+pass 117's nomination after pass 19 and pass 81 were found to have censused the data and rights
+substrates (`118-O1`). This file tracks the **infrastructure and platform** side.
+
+### The 2026 movement on this plane is an EBU specification, and it is MIT
+
+🥇 **`ebu/ograf` — the European Broadcasting Union's open specification for HTML-based broadcast
+graphics — is MIT (1,090 B, bytes-verified), 158★ / 18 forks, pushed 2026-12-02.** Around it, in the
+last twelve months:
+
+| repo | licence (bytes) | ★ / forks | push | role in the OGraf stack |
+|---|---|---|---|---|
+| [`TuomoKu/SPX-GC`](https://github.com/TuomoKu/SPX-GC) | **MIT** 1,077 B | 444★ / 100f | 2026-06-16 | the control client |
+| [`ebu/ograf`](https://github.com/ebu/ograf) | **MIT** 1,090 B | 158★ / 18f | 2026-12-02 | **the specification** |
+| [`zerodensity/ograf-studio`](https://github.com/zerodensity/ograf-studio) | **AGPL-3.0** 34,523 B | 78★ / 15f | **2026-12-17** | authoring + AI-assisted design |
+| [`SuperFlyTV/ograf-server`](https://github.com/SuperFlyTV/ograf-server) | **MIT** 1,068 B | 46★ / 13f | 2026-11-06 | render/control server |
+| [`Streamshapers/StreamShapers-Ferryman`](https://github.com/Streamshapers/StreamShapers-Ferryman) | **AGPL-3.0** 35,186 B | 39★ / 3f | 2025-10-09 | Lottie JSON → HTML template |
+| [`furrymayo/noPlayout`](https://github.com/furrymayo/noPlayout) | **Apache-2.0** 11,358 B | 2★ / 0f | **2026-12-17** | OGraf v1 playout engine (CEF/NDI) |
+
+📌 **Four of six permissive, and the specification itself is the permissive one. This KB has recorded
+since pass 11 that M&E's turnkey platform layer is "overwhelmingly copyleft" — on this plane that
+reading is now wrong, and the cause is that the layer organised itself around a published spec rather
+than around a product.**
+
+### 🔴 The two repositories pushed on the day of measurement both have ≤ 2 stars
+
+`furrymayo/noPlayout` (**Apache-2.0**, 2★) and `zerodensity/ograf-studio` (AGPL-3.0, 78★) were both
+pushed **2026-12-17**, the day of this census. **And the single most directly agent-relevant artefact
+on the entire plane has ZERO stars:**
+[`Wasp3dgit/wasp3d-designer-mcp-connector`](https://github.com/Wasp3dgit/wasp3d-designer-mcp-connector)
+— **MIT**, an **MCP server** that drives WASP3D Designer's live broadcast graphics (scene objects,
+templates, variables, data binding) from natural language, shipped as a `.mcpb` Claude Desktop
+extension. 📌 **`healthcare` `c45`'s errand — census by `sort=updated`, not only `sort=stars` — is
+executed for the 18th time and earns its keep again: `sort=stars` returns this repository at no depth
+whatsoever, because it has no stars.**
+
+### 🔴 `118-P4` fails on a definition this pass closed in advance
+
+`116-P4` was **REFUSED as unscoreable** because "head" was undefined; `117-P4` inherited the
+ambiguity. **`118-P4` defined it at sealing: head = the top 10 rows returned, disjoint = zero
+`owner/repo` in common.** Measured on `broadcast graphics`:
+
+- head by `sort=stars`: `gpac/gpac`, `nodecg/nodecg`, `CasparCG/server`, `Sofie-Automation/sofie-core`,
+  `nebulabroadcast/nebula`, `CasparCG/client`, `RCVolus/lol-pick-ban-ui`, **+ 3 malware fronts**
+- head by `sort=updated`: `Varnishfloremain/Newbluefx-Totalfx-Latest-Version`, `cleanairhq/cleanairhq`,
+  `matchavez/nzihl-season-data`, `gurleen/dtv-graphics-2027`, `triphung-git/piggy`,
+  `gavinwhite03/razor`, **`gpac/gpac`**, `justingehrts/astrographics`, `halvar20000/iracing-overlays`,
+  `furrymayo/noPlayout`
+
+**They share `gpac/gpac`. `118-P4` FAILS cleanly, with no interpretive room — which is the point of
+defining the term before measuring.** 📌 **Three passes were needed to turn this prediction from
+unscoreable into scoreable, and it took failing it to prove the definition works.**
+
+🔵 **Two genuinely new on-plane repos surfaced only by `sort=updated`, both 0★, both worth watching:**
+`matchavez/nzihl-season-data` (a season-level data warehouse feeding **NZIHL/NZWIHL** broadcast
+graphics — New Zealand ice hockey, nightly box-score scrape, 🔴 no licence) and
+`gurleen/dtv-graphics-2027` (**Drexel DragonsTV** insert graphics for the 2026-27 season, 🔴 no
+licence). 📌 **Both are the same species as `ystv/ystv-sports-graphics`: a student or small-league
+broadcaster writing its own graphics stack because nothing affordable exists between OBS overlays and
+Ross XPression. That gap is the plane's commercial opportunity, stated by three independent
+instances.**
+
 ## 2026-12-17 — pass 117: **a plane whose newest, most permissive and most agent-native code all has zero stars, and whose licences need five states to describe**
 
 **Plane:** choreography & dance notation. **Re-probed before spending** (`virgin_v2` 8/8 zero outside

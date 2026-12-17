@@ -14014,3 +14014,81 @@ incompatible attempts at the same format problem in eighteen months, none with m
 the fragmentation is the opportunity.** The deliverable a studio can actually sell is **not another
 notation format** — it is the **converter layer between the five that exist**, plus the licensed corpus
 that none of them has.
+
+## Pass 118 (2026-12-17) — sports broadcast graphics & officiating: what actually changed
+
+### 1. The officiating layer stopped being research and became deployed infrastructure — in the same year the open layer stayed at 44 stars
+
+**FIFA's upgraded semi-automated offside technology runs at the 2026 World Cup (11 June – 19 July,
+Canada / Mexico / USA)** and the specifics matter for anyone building on this plane:
+
+- Clear offsides go **directly to the on-field officials**, not via the VAR as in 2022. Assistant
+  referees receive an **audio alert in the earpiece** when a player is more than **10 cm** offside —
+  tightened from the **50 cm** threshold tested at the Club World Cup.
+- **All 1,248 players from the 48 competing teams were scanned to build AI avatars** that drive the
+  offside animations.
+- A **"line-of-sight" 3D reconstruction** gives the VAR a virtual view from each goalkeeper's position,
+  to judge whether an offside attacker obstructed the keeper.
+- A **chipped ball** determines whether the ball crossed the touchline and which team touched it last.
+- 🔴 **Declared limit, and it is the commercially important one: the system handles POSITIONAL offside
+  only. It cannot adjudicate interference without contact, and the assistant referee retains the
+  final call on raising the flag.**
+
+📌 **The gap this opens is precise.** The deployed systems decide *geometry*; the open artefacts that
+exist — `X-VARS`, `VarCnn`, `Neerajj9/...` — attempt *explanation and subjective judgement*, which is
+exactly the part FIFA excludes. 🔵 **So the open layer is not behind the commercial layer on this
+plane; it is working on the half the commercial layer declines to touch.** That is an unusually clean
+positioning argument, and it is the opposite of the usual "open source is a cheaper version of the
+vendor" story.
+
+⚠️ **Sourcing: the offside specifics above trace to FIFA's own 3 June 2026 announcement and BBC-sourced
+reporting of it. The 10 cm and 50 cm thresholds and the 1,248 figure come from that reporting, not from
+a FIFA technical specification, and should be confirmed against the IFAB/FIFA circular before going
+into a contract.**
+
+### 2. The licence distribution inverted, and a standards body did it
+
+For 117 passes this KB has measured licence **absence** as the modal state of every plane it censused.
+**On this plane it is 15.0 % and MIT is 55.0 %** (strict on-plane top 20, every row byte-verified).
+📌 **The mechanism is not cultural but structural: `ebu/ograf` is an MIT specification, and the
+implementers of a specification inherit its licensing posture.** 🔵 **Practical consequence: the first
+week of an engagement here is not legal triage — the first week is architecture. That has not been
+true of any plane this KB has measured.**
+
+### 3. The agent layer on this plane is real, small, and almost entirely unstarred
+
+Six agent-native artefacts were found where `118-P6` predicted at most two. **The most on-point of
+them — an MCP server that drives live broadcast graphics from natural language
+(`Wasp3dgit/wasp3d-designer-mcp-connector`, MIT) — has zero stars**, and `zerodensity/ograf-studio`
+ships **AI-assisted authoring** inside an AGPL editor pushed the day of this measurement. 📌 **The
+pattern across passes 81, 117 and 118 is consistent and now worth stating as a rule: on planes with
+an installed commercial base, the agent layer arrives as a CONTROL ADAPTER to existing professional
+tools, not as a replacement for them. Stars measure audience, and these tools' audience is a few
+thousand broadcast engineers worldwide.**
+
+### 4. Three candidate laws, published with evidence rather than coined
+
+🔴 **Coinage freeze held for a third consecutive pass: ZERO `R` numbers coined.** The three findings
+that would otherwise be laws are recorded here so pass 119 can promote or refute them:
+
+| candidate | evidence this pass | how to refute it |
+|---|---|---|
+| **The brand-collocation capture law** | The captor of `sports graphics` at top-10 is **`EA SPORTS`** video games (5 of 10). Pass 117's captor of `aspiration` was **.NET Aspire** (`prom3theu5/aspirational-manifests`, 909★). **Two consecutive passes: the dominant captor of a plane's two-word probe is a BRAND that collocates with the head noun** | find a plane whose top-10 captor is a generic-word homograph rather than a product brand |
+| **The register-coverage law** (`118-O1`) | A plane is not virgin because its practitioner vocabulary is zero; the KB indexes planes under **its own** chosen words (`officiating`, `scoreboard`), and those must be probed too | find a plane where practitioner-register zeros correctly predicted KB-register zeros |
+| **The specification-hygiene law** | Where a standards body publishes a permissive **specification**, the implementing ecosystem is permissive (OGraf: 4 of 6). Where it publishes an unlicensed **schema**, the layer is unlicensed (`iptc/sport-schema`, still unlicensed since pass 81) | find a permissive spec with a copyleft-dominated implementer ecosystem |
+
+### 5. 🔴 The industry-level context, and the part of it this pass could not verify
+
+Trade and analyst sources converge on 2026 as the year M&E moved from AI experimentation to scaling:
+Akamai's *State of AI in Media 2026* frames the question as turning experimentation into business
+value; TV Tech calls 2026 "the year of scaling AI throughout the media enterprise" while predicting
+false starts in agentic advertising; a TVBEurope round-up calls it the era of agentic AI, **while
+Adobe's own research warns the industry is overestimating consumer readiness for fully agentic
+experiences.** On sports specifically, **S&P Global Market Intelligence puts global sports rights
+above $67 bn in 2026, with North America at 52 % of global rights spending**, and IMG's 2026 report
+calls AI a disruptive force across sports media.
+
+⚠️ **Every figure in this paragraph comes from vendor-sponsored or trade sources (Akamai, Adobe, CGI,
+IMG, S&P), not from primary filings, and some carry publication dates later than this pass.** 🔴 **They
+are published because they are directionally actionable and marked because they are not independently
+corroborated. This KB does not average two trade estimates into a number that nobody published.**

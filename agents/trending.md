@@ -9,6 +9,131 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 118: **the pass that re-tested one of this KB's own published zeros and found it was never true, and scored 3 of 12 doing it**
+
+**Plane:** the **sports broadcast-graphics & officiating plane** — scorebug and lower-third render,
+graphics playout control, and the officiating-decision layer (VAR, offside, goal-line).
+**Pre-registered by pass 117.** **Predictions sealed at 04:34:51Z, before the first network call of
+this pass** — second consecutive pass the seal-before-census errand has been executed, and the
+ordering is disclosed at the head of `compose/predictions_pass118.md`.
+
+### 🥇🥇🥇 The headline: a published zero, re-tested, and false at the time of publication
+
+Pass 19 (2026-11-26) published *"No open agent for officiating, VAR or rules adjudication was located
+at any star level"* and *"No open-source officiating or VAR tooling."* **Both are false.**
+
+| artefact | licence | ★ | first available | what pass 19 said did not exist |
+|---|---|---|---|---|
+| [`heldJan/X-VARS`](https://github.com/heldJan/X-VARS) | 🔴 none | 33★ | **2024-06** | a multimodal LLM reasoning "from the point of view of a referee" |
+| [`Neerajj9/Computer-Vision-based-Offside-Detection-in-Soccer`](https://github.com/Neerajj9/Computer-Vision-based-Offside-Detection-in-Soccer) | **MIT** | 44★ | **2021-12** | open offside adjudication |
+| [`aamir09/VarCnn`](https://github.com/aamir09/VarCnn) | **MIT** | 9★ | **2022-01** | automated VAR |
+| [`kennethleungty/English-Premier-League-VAR-Analysis`](https://github.com/kennethleungty/English-Premier-League-VAR-Analysis) | **MIT** | 13★ | **2021-06** | open VAR tooling |
+
+📌 **The artefacts predate the zero by two to five years. This is not a decayed claim — it was wrong
+when written, and it was wrong because pass 19 probed the word `officiating` while the code is
+indexed under `offside detection` and `video assistant referee`.** 🔴 **A published zero is the most
+load-bearing thing this KB produces: a studio reads "no open tooling exists" and budgets to build
+from scratch. This one would have funded three months of work that four MIT repositories had already
+done.** ⇒ **Standing errand adopted: every pass that publishes a zero must publish the PROBE SET that
+produced it, so a later pass can re-run it. Pass 19 published the conclusion and not the query.**
+
+### 🥇🥇🥇 Three of the top ten by stars on this plane are malware distribution fronts
+
+Searching `broadcast graphics` by stars — the single most natural query a studio engineer would run —
+returns **`grigorybutler/casparcg` (175★), `emiliobanerjee/vizrt-viz-artist` (172★) and
+`peng-dogan2005/ross-xpression` (170★) at ranks 8, 9 and 10.** All three impersonate commercial
+products. **Ten members of the family were confirmed:**
+
+| repo | ★ | forks | size | created | pushed | gap |
+|---|---|---|---|---|---|---|
+| `gianggroup21/telestream-wirecast` | 169 | **0** | 707 KB | 2026-12-13 04:34 | 04:40 | 6 min |
+| `grigorybutler/casparcg` | 175 | **0** | 693 KB | 2026-12-13 14:31 | 14:36 | 5 min |
+| `emiliobanerjee/vizrt-viz-artist` | 172 | **0** | 692 KB | 2026-12-13 15:05 | 15:13 | 8 min |
+| `reyesbarbara1998/vizrt-viz-engine` | 168 | **0** | 711 KB | 2026-12-13 19:20 | 19:28 | 8 min |
+| `peng-dogan2005/ross-xpression` | 170 | **0** | 716 KB | 2026-12-13 19:20 | 19:28 | 8 min |
+| `Fast-plus1990/newbluefx-titler-pro-7-ultimate` | 15 | **0** | 665 KB | 2026-12-15 22:33 | 22:34 | 1 min |
+| `Gardner-zeynep06/telestream-wirecast-gear` | 16 | **0** | 689 KB | 2026-12-15 22:41 | 22:42 | 1 min |
+| `cligir800/grass-valley-edius-x-pro` | 19 | **0** | 616 KB | 2026-12-15 22:49 | 22:50 | 1 min |
+| `idebud1139/grass-valley-edius-x-workgroup` | 17 | **0** | 605 KB | 2026-12-15 22:53 | 22:55 | 2 min |
+| `codebearnet984/newbluefx-totalfx` | 19 | **0** | 662 KB | 2026-12-15 22:55 | 22:56 | 1 min |
+
+🔴 **The decisive evidence is not the stars — it is the licence bytes. All ten ship a BYTE-IDENTICAL
+`LICENSE`: 724 B, 94 words, 15 lines, md5 `270ff95917b7`, reading "Creative Commons
+Attribution-ShareAlike 4.0 International", copyright "The Reference Page Contributors".** Ten
+repositories, ten different owner accounts, one file to the byte. 📌 **A byte-identical licence across
+unrelated owners is a generator fingerprint, and it is a far stronger cluster key than any
+behavioural signal.**
+
+**Two purchase cohorts, caught on the clock:**
+- **2026-12-13 — five repos, 168–175★** (mean 170.8, range 7)
+- **2026-12-15 — five repos, 15–19★** (mean 17.2, range 4), **all five created inside a 22-minute
+  window, one every ~5 minutes**
+
+🔴 **An exact ×10 ratio between the two cohorts' star counts. Two price tiers from one supplier.**
+**Across all ten: 1,700 stars, ZERO forks, ONE open issue.** For comparison on the same plane:
+`nodecg` 1,314★/166f (7.9:1), `CasparCG/server` 1,118★/330f (3.4:1), `sofie-core` 352★/63f (5.6:1).
+📌 **Pass 103's star:fork synthetic detector fired ZERO times in pass 117 and fires TEN times here —
+the null it published was a property of that plane, not of the instrument.**
+
+### 🥇🥇 A SIXTH licence state: three readers, three answers, all three wrong
+
+| reader | what it reports for all ten |
+|---|---|
+| GitHub API `license` field | `NOASSERTION` |
+| README shields.io badge | **`License-MIT`** — a rendered **image**, not prose |
+| `LICENSE` bytes | **CC BY-SA 4.0**, a *content* licence |
+| what the repository actually offers | redistribution of **proprietary** Vizrt / Ross Video / Telestream / Grass Valley software |
+
+🔴 **`healthcare` `c44` established the fifth state — "declared only in prose, with non-OSI riders".
+This is the sixth and it is weaker still: declared only inside an `<img>` URL.** A byte census reads
+these as CC BY-SA; a *prose* reader — the fix healthcare prescribed — **also** misses it, because the
+string "MIT" never appears in prose, only in a shields.io query parameter. 📌 **And every reading is
+wrong about the thing that matters, because none of the three licences is the publisher's to grant.**
+🔵 **`118-P1` HOLDS for the fourteenth consecutive industry, modal mode `NOASSERTION`-vs-real
+confirmed at 10 of 11 disagreements — but it holds on an artefact class the prediction never
+contemplated.**
+
+🔴 **And a NEW disagreement direction, the dangerous one.** `tsukumijima/jikkyo-api` — **API reports
+`MIT`; 0 of 12 licence-file probes across `main` and `master` find any file.** Every prior
+disagreement this KB has recorded ran the safe way (API too conservative: `NOASSERTION` over a real
+licence). **This one runs the other way: the API asserts a permissive grant where no grant exists.**
+📌 **That is the direction that gets unlicensed code incorporated in the belief it was MIT, and it is
+the first instance in fourteen industries.**
+
+🔵 **One legitimate bridge exists and should not be confused with the family:**
+[`bitfocus/companion-module-rossvideo-xpression`](https://github.com/bitfocus/companion-module-rossvideo-xpression)
+— **MIT, 1,107 B → `858`/`6ba6d7415021`**, 3★, pushed 2026-12-06. **It controls XPression over its
+documented protocol and redistributes nothing.** 📌 **The honest way to touch a proprietary broadcast
+product in open source is a control module, and it earns 3 stars while the impersonation earns 170.**
+
+### Scorecard — pass 118's own twelve predictions: **3 hold · 9 fail**
+
+🔴 **The worst scorecard in this KB's history, and the cause is nameable: the plane was sealed on the
+strength of pass 19's zero, and that zero was false.** Nine failures are not nine surprises — they are
+mostly one surprise propagating, which is why the count is reported but not dressed up.
+
+| # | Verdict | One-line reason |
+|---|---|---|
+| `118-P1` | ✅ **HOLDS** (14th industry) | 10 of 11 disagreements are `NOASSERTION`-vs-real; modal mode confirmed |
+| `118-P2` | ❌ **FAILS** | **3 of 20 = 15.0 %** lack a licence file, not ≥ 50 %. **MIT is modal at 55.0 %** |
+| `118-P3` | ❌ **FAILS on the species clause** | Capture at top-10 is **80 %** ✅ but the captor is **`EA SPORTS` video games** — a *brand collocation of the head noun*, the explicit falsifier |
+| `118-P4` | ❌ **DOUBLE FAIL** | The two heads share `gpac/gpac`; and the best on-plane artefact is **1,314★**, not ≤ 2★ |
+| `118-P5` | ❌ **FAILS** | **47.1 % unassigned (16 of 34)**, not ≥ 60 %. The most attributable plane this KB has measured |
+| `118-P6` | ❌ **FAILS** (2nd consecutive) | **≥ 6** agent-native artefacts, including an **MCP server for broadcast graphics** |
+| `118-P7` | ✅ **HOLDS** | `nodecg/nodecg`, 1,314★, **MIT** 1,121 B → `858`/`6ba6d7415021`. Robust to the "head" ambiguity: `SPX-GC` (444★) is MIT too |
+| `118-P8` | ❌ **FAILS** | Correct — exclusive pair, exactly one failed. 🔴 **And my sealed "prior leaning" toward arm B was WRONG, which is the part worth recording** |
+| `118-P9` | ❌ **DOUBLE FAIL** | Pass 19's zero falsified by `X-VARS`; **and `ebu/ograf` breaks the institutional-supply law at `n = 4`** |
+| `118-P10` | ❌ **FAILS** (2nd consecutive) | `SoccerNet-XFoul`: **22k video-QA triplets from 70+ referees**, originated on-plane |
+| `118-P11` | ✅ **HOLDS** | Two post-census instrument defects: the **404-body md5** fake family, and the **existence gate's 422 false-negative** |
+| `118-P12` | ✅ **HOLDS** | `117-P12` fails on **form**; the register stays at **zero** laws at `n⁺ ≥ 2`, and this pass declines to rescue it |
+
+🔴 **`118-P9`'s failure is the one to read twice.** It was sealed as *"the institutional-supply
+prediction, now at `n = 4` if it holds"* — the fourth consecutive industry in which no standards body,
+league or federation publishes a maintained permissive repository. **The EBU does exactly that, at
+158★, MIT, pushed 2026-12-02.** 📌 **A law that survived four industries died the moment it met an
+industry with a standards body that writes software instead of documents. The law was never about
+institutions; it was about which institutions this KB had happened to census.**
+
 ## 2026-12-17 — pass 117: **the shelf probe that proves a plane virgin is the thing that makes it non-virgin, and the MIT constant broke on a full stop**
 
 **Plane:** the **choreography & dance-notation plane** — Labanotation, Kinetography Laban, Benesh,

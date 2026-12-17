@@ -10635,3 +10635,59 @@ is the whole reason both tables are printed.**
 - 🔴 **A pirated-textbook listing is in the index.** `iufmalekbenlanoctreyabook/-READ-PDF-EBOOK-EPUB-KINDLE-Labanotation-The-System-of-Analyzing-and-Recording-Movement-by-Ann-H` appears in the `labanotation` star census. It is an ebook-piracy spam repo naming **Ann Hutchinson Guest's canonical textbook**. **Excluded, and named rather than silently dropped** — a census that quietly deletes rows cannot be audited.
 - **Pass 103's star:fork synthetic detector: run over all 49 index rows returned by the two head probes, fires ZERO times.** No repository shows ★ ≥ 50 with 0 forks, and none shows forks > stars. **The null is published.**
 - **Fork mode declared** (pass 116 hygiene control #3): all counts are bare queries, `fork:true` not set.
+
+## Pass 118 (2026-12-17) — the sports broadcast-graphics & officiating plane: **the first plane in 118 passes where the modal licence is MIT rather than absence, and the first where three of the top ten by stars are malware fronts**
+
+**The plane.** Everything between the tracking data and the viewer's screen in a live sports
+broadcast: the scorebug and lower-third render layer, the playout/graphics control client, and the
+officiating-decision layer (VAR, offside, goal-line). **Re-scoped before spending** — see
+`118-O1` in `compose/predictions_pass118.md`: pass 19 (2026-11-26) and pass 81 (2026-12-09) already
+censused the sports *data* and *rights* substrates, and pass 19 published an explicit zero at the
+officiating layer. **This pass takes the render-and-decision layer between them, and re-tests that
+zero.**
+
+🔴 **PASS 19's PUBLISHED ZERO IS FALSIFIED, AND IT WAS FALSE WHEN PUBLISHED, NOT DECAYED.** Pass 19
+wrote *"No open agent for officiating, VAR or rules adjudication was located at any star level"*
+(this file, line 1911). **`heldJan/X-VARS` — a multimodal LLM that reasons about football video
+"from the point of view of a referee" — has existed since 2024-06 and the MIT offside-detection
+repositories since 2021.** 📌 **The artefacts predate pass 19's claim by two to five years. The
+failure was in pass 19's SEARCH VOCABULARY (`officiating`), not in the world: the code is indexed
+under `offside detection` and `video assistant referee`.** This is the first time this KB has
+re-tested one of its own published zeros and found it wrong rather than stale.
+
+### Tier 1 — agent-native and permissive, on the officiating/graphics plane
+
+🔴 **`118-P6` predicted ≤ 2 agent-native artefacts on this plane and FAILS at ≥ 6 — the second
+consecutive pass this prediction has failed.**
+
+| Agent | Repo | Licence (bytes verified) | ★ / forks | Last push | What it does |
+|---|---|---|---|---|---|
+| X-VARS | https://github.com/heldJan/X-VARS | 🔴 **NO LICENCE FILE** — 0 of 12 probes on `main`+`master` | 33★ / 3f | 2024-06-18 | Multimodal LLM that answers refereeing questions about football video. **Originates `SoccerNet-XFoul`.** arXiv 2404.06332 |
+| OGraf Studio | https://github.com/zerodensity/ograf-studio | **AGPL-3.0** (34,523 B) | 78★ / 15f | **2026-12-17** | Visual editor and **AI-assisted authoring** for EBU OGraf broadcast graphics. Pushed the day of this measurement |
+| WASP3D Designer MCP | https://github.com/Wasp3dgit/wasp3d-designer-mcp-connector | **MIT** | 0★ / 0f | 2026-05-11 | **An MCP server for broadcast graphics**: drives scene objects, templates, variables and data-bound live TV graphics from a prompt. 📌 **0★ — invisible to any star-ordered census** |
+| Matcha AI | https://github.com/FTS18/Matcha-AI-DTU | **MIT** | 4★ / 0f | 2026-12-01 | Automated sports-broadcast assistant: raw match footage → broadcast package |
+| soccer-ai-commentator | https://github.com/AntoineBohin/soccer-ai-commentator | **MIT** | 15★ / 0f | 2025-04-28 | End-to-end pipeline generating natural-language commentary. **Already in this KB from pass 81** |
+| sport-video-AI-analysis | https://github.com/dennyschwender/sport-video-AI-analysis | **MIT** | 8★ / 0f | 2025-11-25 | Upload footage, detect events, cut highlights |
+
+### Tier 2 — the officiating-decision layer, which pass 19 recorded as empty
+
+| Agent | Repo | Licence (bytes) | ★ / forks | Last push | Note |
+|---|---|---|---|---|---|
+| Offside detection (CV) | https://github.com/Neerajj9/Computer-Vision-based-Offside-Detection-in-Soccer | **MIT** — 1,069 B → `norm_v19` **858 / `6ba6d7415021`** | 44★ / 9f | 2021-12-08 | The most-forked officiating artefact. Cold but complete |
+| VarCnn | https://github.com/aamir09/VarCnn | **MIT** | 9★ / 0f | 2022-01-09 | CNN approach to automating VAR |
+| offsides_detection | https://github.com/icaropires/offsides_detection | **MIT** | 6★ / 2f | 2022-12-08 | CV offside detection |
+| EPL VAR analysis | https://github.com/kennethleungty/English-Premier-League-VAR-Analysis | **MIT** — 1,070 B → **858 / `6ba6d7415021`** | 13★ / 4f | 2021-06-01 | Analysis of VAR decisions, 2019–2021 |
+| RefWatch (Wear OS) | https://github.com/githubbar/RefWatch | **GPL-3.0** | 2★ / 0f | 2026-10-12 | Soccer referee assistant on the wrist. The only *live, on-field* officiating artefact found |
+
+🥇 **The plane's single most valuable asset, and it is not usable as it stands.** `SoccerNet-XFoul`
+— **22,000 video-question-answer triplets annotated by more than 70 experienced football referees**,
+originated by the X-VARS authors. 📌 **A referee-annotated explanation corpus is precisely the
+training substrate an officiating-explanation agent needs, and nothing else on the plane comes
+close.** 🔴 **But the repository has NO LICENCE FILE and the dataset is distributed from a Google
+Drive folder. The best asset on the plane is legally unusable without contacting the authors.**
+⇒ **`118-P10` predicted zero originated datasets and FAILS, for the second consecutive pass.**
+
+🔴 **Region NOT assigned to `X-VARS`.** The arXiv link is in the README; the authors' institution is
+not. Under this KB's standing rule a region is assigned only on a repo-declared, jurisdiction-bearing
+signal, and `gh api users/{login}` remains denied (**tenth consecutive pass**). The most important
+artefact on the plane is therefore published **unplaced**, which is the cost of the rule, paid in the open.

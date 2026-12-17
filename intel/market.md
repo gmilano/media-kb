@@ -4041,6 +4041,38 @@ almost no code.**
 - 🔴 **Canada: NOT SEARCHED on this plane.** No Canadian-specific probe (product, institution or French-language) was run. **An absence that was never probed is not a finding and is not reported as one.**
 
 
+#### Pass 118 (2026-12-17) — the sports broadcast-graphics & officiating plane in North America
+
+**The region owns the money, the event and the regulatory vacuum — and holds almost no attributable
+code on this plane.**
+
+- 💰 **The market is here.** **S&P Global Market Intelligence puts global sports rights above $67 bn in
+  2026, with North America at 52 % of global rights spending.** The **FIFA World Cup 2026 (11 June –
+  19 July) is co-hosted by the USA, Canada and Mexico** and is the deployment event for FIFA's upgraded
+  semi-automated offside system, referee body cams and chipped-ball touchline detection.
+- ⚖️ **The regulatory position is absence, and it is load-bearing.** As of 2026 the United States still
+  has **no comprehensive federal AI statute**; states are legislating individually. 📌 **For this plane
+  that means an AI-generated graphic, an AI-called offside or an AI commentary track faces no
+  disclosure requirement at federal level — so the governing instrument is the CONTRACT, not the
+  statute.** Law-firm commentary (Venable, Reed Smith) stresses that a league deploying AI must
+  coordinate AI rights across media, athlete-likeness, sponsorship, technology and data agreements
+  simultaneously. **The 1,248 player avatars FIFA scanned are a likeness-rights artefact before they
+  are a technical one.**
+- 🏒 **Adoption is at the fan-experience layer**, not the graphics layer: a major North American
+  professional hockey league signed an AI personalisation deal in late September 2026.
+- 🔴 **CODE: the region holds almost nothing attributable.** Of 34 strictly on-plane repositories,
+  **zero** carry a repo-declared North American institutional signal. The two candidates —
+  `gurleen/dtv-graphics-2027` (**Drexel DragonsTV**, Philadelphia, named in the description) and
+  `matchavez/nzihl-season-data` — are **student/amateur broadcasters with 0★ and no licence file**.
+  `nodecg/nodecg` (1,314★, MIT), the plane's keystone, declares **no jurisdiction** and is NOT assigned.
+- 🔴 **Canada: ZERO attributable code, declared as in every recent pass.** Probed on the product rung
+  (`scorebug`, `scoreboard overlay`, `broadcast graphics`), the rule rung (`officiating`, `VAR system`)
+  and by `sort=updated` as well as `sort=stars`. **Canada co-hosts the World Cup and supplies nothing
+  to this plane's open layer.** The absence is measured, not assumed.
+- 🔵 **The opportunity, stated plainly: North America is where this plane is BOUGHT and EMEA is where it
+  is BUILT.** A studio selling here is integrating European open source into American rights-holder
+  obligations — and the scarce skill is the likeness-and-rights wiring, not the renderer.
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8547,6 +8579,57 @@ system is structurally invisible to open source.**
 - **Market context:** the **DPP European Media Trends 2026** report names AI the dominant driver of strategic change alongside digital sovereignty, with **a quarter of European media companies having changed strategy to build more in-house**; the **EBU ran its AI Forum in March 2026**; the imec-SMIT study (May 2026) argues adoption without control of infrastructure, data, models, interfaces and rights confers no value. 📌 **"Build in-house" plus "sovereignty" is the exact disposition that makes a permissive-substrate heritage engagement sellable in this region.**
 - 🔴 **Native-language supply: PROBED AND ZERO.** `Tanznotation` **0** · `notation choregraphique` **0** · `danstekens` **0**. **Three European-language probes at absolute zero, published as measurements.** ⚠️ **No Arabic, Hebrew, Turkish, Nordic, Polish or Russian probe was run on this plane — NOT SEARCHED, not "none found".** Hebrew matters specifically: **Eshkol-Wachman Movement Notation is Israeli in origin**, and the only converter for it ([`dancescores/Eshkol-Wachman_ASCII_converter`](https://github.com/dancescores/Eshkol-Wachman_ASCII_converter), unlicensed, 0★) carries no affiliation. **That is the highest-value unprobed handle in the region.**
 
+
+#### Pass 118 (2026-12-17) — the sports broadcast-graphics & officiating plane in EMEA
+
+🥇 **THIS IS THE FIRST PLANE IN THIS KB WHERE EMEA HOLDS THE SPECIFICATION, THE REFERENCE
+IMPLEMENTATIONS AND THE COMMERCIAL ECOSYSTEM AT ONCE.** Not a thin region with one axis — all three.
+
+- 🥇 **The specification.** [`ebu/ograf`](https://github.com/ebu/ograf) — the **European Broadcasting
+  Union's** open specification for HTML-based broadcast graphics. **MIT (1,090 B, bytes-verified),
+  158★ / 18 forks, pushed 2026-12-02.** 📌 **Region assigned on the strongest basis this KB accepts: the
+  owner organisation IS a named international institution with a declared seat.** 🔴 **And it breaks the
+  institutional-supply law that had survived four consecutive industries** — see `118-P9`.
+- 🥇 **The reference implementations, both from public broadcasters.**
+  [`CasparCG/server`](https://github.com/CasparCG/server) (**GPL-3.0**, 1,118★ / 330f) from **SVT, the
+  Swedish public broadcaster**, and [`Sofie-Automation/sofie-core`](https://github.com/Sofie-Automation/sofie-core)
+  (**MIT** 1,094 B, 352★ / 63f, pushed 2026-12-15) from **NRK, the Norwegian public broadcaster**.
+  📌 **Sofie is MIT at the core and drives the GPL-3.0 playout engine across a PROCESS boundary — the
+  licensing architecture to copy on this plane, and it was designed by a broadcaster, not a vendor.**
+- 🥇 **The commercial ecosystem, and it is permissive or near-permissive.**
+  [`zerodensity/ograf-studio`](https://github.com/zerodensity/ograf-studio) (AGPL-3.0, 78★, **pushed
+  2026-12-17**, AI-assisted authoring — **Zero Density, Istanbul**);
+  [`SuperFlyTV/ograf-server`](https://github.com/SuperFlyTV/ograf-server) (**MIT**, 46★ — **SuperFly.tv,
+  Norway**); [`Streamshapers/StreamShapers-Ferryman`](https://github.com/Streamshapers/StreamShapers-Ferryman)
+  (AGPL-3.0, 39★, Lottie → HTML, **German**);
+  [`bitfocus/companion-module-rossvideo-xpression`](https://github.com/bitfocus/companion-module-rossvideo-xpression)
+  (**MIT**, **Bitfocus AS, Norway**); [`TuomoKu/SPX-GC`](https://github.com/TuomoKu/SPX-GC) (**MIT**,
+  444★ / 100f, Finnish authorship). ⚠️ **The last five are assigned on a CORPORATE or personal basis,
+  which is weaker than a declared institutional seat, and is marked as weaker.**
+- 🏛️ **The other standards body is here too, and it is the counter-example.** **IPTC** (International
+  Press Telecommunications Council): `iptc/sportsml-python` is **MIT** but **seven years cold**
+  (2019-01-25), and `iptc/sport-schema` — the semantic-web successor to SportsML, 38★ — **STILL has no
+  licence file, exactly as recorded at pass 81.** 📌 **Two standards bodies, two postures: EBU publishes
+  a maintained MIT specification, IPTC publishes an unlicensed schema. The institutional-supply law was
+  never about institutions — it was about which ones had been censused.**
+- 🇬🇧🇮🇹🇨🇭 **The amateur rung is also EMEA and it is repo-declared.**
+  [`ystv/ystv-sports-graphics`](https://github.com/ystv/ystv-sports-graphics) (**Apache-2.0**, York
+  Student Television, UK — institution in the owner name);
+  [`BridestoweBelstoneCC/Cricket-Live-Stream`](https://github.com/BridestoweBelstoneCC/Cricket-Live-Stream)
+  (GPL-3.0, pushed 2026-12-16, a Devon cricket club named in the owner org);
+  [`mstrupp/Stadion-Anzeigetafel`](https://github.com/mstrupp/Stadion-Anzeigetafel) (🔴 no licence,
+  German-language, **declares compatibility with Swiss Timing timing systems in its description**);
+  `AEBWP/tabellone-hockey` (🔴 no licence, Italian-only, ice-hockey operator console, pushed 2026-12-05).
+- ⚖️ **Regulation: the EU AI Act's Article 50 transparency duties are the live instrument** and
+  advertising/marketing firms are preparing for them; EU Member States are pushing to revise the
+  **Audiovisual Media Services Directive** to address generative AI; the **DPP's 2026 European media
+  trends report** names AI the dominant driver of technology strategy and finds a quarter of companies
+  shifting work in-house. ⚠️ **These are trade and vendor sources (DPP, LBB Online, VSN, EBU event
+  pages), not the Official Journal. The pass-117 caution stands: contrast any AI Act date against the
+  Official Journal before putting it in a contract.**
+- 🔴 **AFRICA: NOT SEARCHED, and published as not-searched rather than as a gap.** Beyond the European
+  languages probed (German, Italian), no Arabic, Swahili, Amharic or French-African probe was run on
+  this plane. **An absence that was never probed is not a finding.**
 
 ### APAC
 
@@ -13123,6 +13206,55 @@ channel is captured by video games.**
 - **Market context:** APAC generative-AI adoption is reported second only to North America in pace; **Variety** puts the Asia-Pacific screen economy on a path toward **$200 bn** with monetisation as the defining gap; public broadcasters in **Australia and Singapore** are testing AI for newsroom workflows, **archiving and verification**. 📌 **"Archiving" is the word that matters — it is the same budget line a notation-preservation engagement draws on.** ⚠️ **Several of these figures are vendor or trade-press projections and are marked as such.**
 - 🔴 **Australia, New Zealand, Indonesia and the Philippines: NOT SEARCHED on this plane.** No product, institution or language probe was run. **Reported as unprobed.**
 
+
+#### Pass 118 (2026-12-17) — the sports broadcast-graphics & officiating plane in APAC
+
+**The region supplies the plane's only MCP server and its only live-commentary substrate, and its
+native-language channel is captured by video games.**
+
+- 🥇 **The plane's most agent-native artefact is APAC's — and it has zero stars.**
+  [`Wasp3dgit/wasp3d-designer-mcp-connector`](https://github.com/Wasp3dgit/wasp3d-designer-mcp-connector)
+  — **MIT**, an **MCP server** that creates and animates scene objects, manages templates, sets
+  variables and drives data-bound live TV graphics **from a natural-language prompt**, shipped as a
+  `.mcpb` Claude Desktop extension. **WASP3D is a broadcast-graphics product line.** ⚠️ **Region
+  assigned on the PRODUCT's known origin, which this KB rates as weaker than a repo-declared
+  institution: the README names the product but no jurisdiction, and `gh api users/{login}` is denied
+  (tenth consecutive pass). Marked as weaker, and a reader who rejects the basis should treat this row
+  as unassigned.**
+- 🇮🇳 **`FTS18/Matcha-AI-DTU`** — **MIT**, 4★, pushed 2026-12-01 — an automated sports-broadcast
+  assistant turning raw match footage into a broadcast package. ⚠️ **Assigned on `DTU` in the
+  REPOSITORY NAME (Delhi Technological University) and nothing else; the README does not expand the
+  acronym. This is the weakest attribution basis used in this pass and is published as such.**
+- 🇯🇵 **The live-commentary substrate, and it is genuinely Japanese.**
+  [`tsukumijima/jikkyo-api`](https://github.com/tsukumijima/jikkyo-api) — 23★, pushed 2026-12-04, an
+  unofficial API over the **ニコニコ実況** archive, the Japanese live-comment overlay layer that has no
+  Western equivalent. 🔴 **And it carries this pass's most dangerous licence defect: the GitHub API
+  reports `MIT` while 0 of 12 licence-file probes across `main` and `master` find any file.** Related:
+  `rot1024/jikkyo` (59★, 🔴 no licence, Niconico-style commentary player).
+- 🔴 **THE NATIVE-LANGUAGE PROBE RESULT IS A CAPTURE FINDING, NOT A ZERO.** `スコアボード` (scoreboard)
+  returns **42** repositories and the head is **entirely Minecraft server plugins** (`EasyScoreboardAPI`,
+  `ColorTeaming`, `HIVE-Scoreboard`) — the *video-game* sense of "scoreboard". 📌 **This is the
+  brand/subject-collocation capture law firing in a second language: `sports graphics` is captured by
+  EA SPORTS in English and `スコアボード` by Minecraft in Japanese. The capture is a property of the
+  WORD, not of the language.** **`放送グラフィックス` (broadcast graphics) returns an absolute ZERO.**
+- 🔴 **Korean: `체육 중계` returns ZERO.** **Chinese: my probe `表格比分` is a BAD PROBE and is published
+  as such** — it returned 237 hits whose head is a Chinese NLP library (85,086★) and a book list, i.e.
+  pure substring noise, so **no conclusion about the Chinese-language channel is drawn either way.**
+  📌 **A bad probe is reported as a bad probe, not as a measured zero — this pass spent two of its own
+  findings (`118-O2`, the `404`-body hash) on exactly that confusion and will not add a third.**
+- ⚖️ **Regulation diverges sharply across the region.** **Japan's AI Promotion Act is innovation-oriented
+  and light-touch**, with a second AI Basic Plan approved by Cabinet (a strategy document, not law);
+  **India has signalled dedicated AI legislation and its regulators are focused on synthetically
+  generated information and deepfakes** — 📌 **which bears directly on this plane, because an AI-generated
+  player avatar in a broadcast graphic is synthetic information about a real identifiable person.**
+  Australian and Singaporean public broadcasters are testing AI for newsroom workflow, archive and
+  verification; APAC is described as second only to North America in generative-AI adoption pace.
+  ⚠️ **Sources are trade and law-firm round-ups (ABU, Latham, Deloitte, AsiaTechX), several with dates
+  later than this pass; treat as directional and confirm against primary instruments.**
+- 🔴 **China, Australia and New Zealand hold no attributable on-plane code.** The one New Zealand signal
+  — `matchavez/nzihl-season-data`, a nightly box-score warehouse feeding **NZIHL/NZWIHL** broadcast
+  graphics — is **0★ with no licence file**, and the league is named in the description but no
+  jurisdiction-bearing institution is, so it is **counted as unassigned**.
 
 ### LATAM
 
@@ -17835,6 +17967,51 @@ supply gap this KB has recorded against the clearest demand.**
 - **Regional AI capacity exists and is institutional.** **Latam-GPT**, led by Chile's **CENIA** with more than **30 institutions across eight countries**, is a regional foundation model with media organisations participating. **Colombia's FLIP** and **Argentina's ADEPA** have both researched AI adoption in media, ADEPA publishing a tools-and-workflows guide. **Aspen Digital's January 2026 *Mind the Gap*** report records regional leaders pressing for human-in-the-loop review and clear disclosure. 📌 **A regional model plus organised press institutes is the distribution channel a heritage-notation engagement would use; the capacity gap is tooling, not institutions.**
 - 🥇 **The opportunity, stated concretely.** **LATAM has among the richest living folk-dance corpora in the world and zero lines of open notation code.** The transplantable design already exists and is European: [`gberonja/folkogon`](https://github.com/gberonja/folkogon), a Croatian folklore platform built by a small team (see Pattern 117.3). **Rebuild that shape on the permissive triad — `LabanLite` (CC0-1.0) as pivot format, Apache-2.0 ingestion, `stepjson` (CC-BY-4.0) interchange — and license the deliverable on day one, which `folkogon` itself did not do.** Fund it against **UNESCO Intangible Cultural Heritage** documentation duties and national culture-ministry budgets. ⚠️ **This is a greenfield build priced as new work. There is nothing in the region to adopt, and this section does not pretend otherwise.**
 
+
+#### Pass 118 (2026-12-17) — the sports broadcast-graphics & officiating plane in LATAM
+
+**The region has the clearest demand on the plane and the thinnest supply — and the one attribution
+that works comes from a term of Brazilian institutional law, not from language.**
+
+- 🔴 **ZERO permissively-licensed, maintained on-plane repositories, and the zero is PROBED.**
+  Native-language probes run this pass: **`placar esportivo` (Portuguese) → 27 results, every one
+  0–1★ and none with a licence file**; **`marcador deportivo` (Spanish) → 66, same shape**;
+  **`grafismo deportivo` → an absolute ZERO.** Positive control: `scoreboard overlay` → 252, so the
+  instrument works and the Iberian-language channels are genuinely thin.
+- 🇧🇷 **The one attribution that holds, and the basis is the finding.**
+  `JeffersonMachiner/PlacaEsportivoIFSC` (0★, 🔴 no licence, pushed 2026-11-26) — a gymnasium
+  scoreboard for **IFSC**. 📌 **`IFSC` = *Instituto Federal de Santa Catarina*, a federal institute
+  created under Brazilian federal law — an INSTITUTIONAL term that names a jurisdiction, carried in the
+  repository NAME.** 🔵 **This replicates the attribution route `healthcare` `c44` opened with `ILPI`,
+  in a different industry: a term of a country's own institutional nomenclature is a stronger regional
+  warrant than the README's language, because a legal term names a jurisdiction and a language does
+  not.** Also present: `celsomramalho/MyPlacar` (1★, no licence, pushed 2026-12-15) — Portuguese-only,
+  **assigned on language alone and therefore marked weaker.**
+- 📺 **Demand is demonstrated and it is at broadcast scale.** **CazéTV / LiveMode live-streamed every
+  FIFA World Cup 2026 match in Brazil** — a creator-led, YouTube-based rights model that needs exactly
+  this plane's output (scorebugs, lower thirds, replay graphics) at a cost structure no Vizrt or Ross
+  licence fits. **TV Azteca in Mexico signed a two-year deal with WSC Sports** to automate and publish
+  Liga MX and national-team content with AI. 📌 **Two of the region's largest sports-media operations
+  are running AI-assisted production on commercial stacks while contributing nothing to the open layer —
+  the sharpest supply/demand asymmetry this KB has recorded on any plane.**
+- ⚖️ **Regulation is moving, and Mexico moved first.** **Mexico: amendments to the Federal Copyright
+  Law (LFDA) and Federal Labour Law (LFT) published 14 May 2026 — the first sector-specific AI rules in
+  the country, and the first with binding compliance effect.** 📌 **A labour-law AI provision matters on
+  this plane specifically: graphics operators and replay operators are the roles an agentic graphics
+  stack displaces.** **Brazil: Bill 2338/2023 is still in Congress** (EU-style risk tiering); **CONAR
+  updated its advertising self-regulation in 2026 to cover avatars, virtual profiles and AI-generated
+  content**; the electoral court required large platforms to file AI-governance compliance plans by
+  August 2026 (elections, not sports). ⚠️ **Bill numbers, resolution references and dates here come from
+  law-firm guides and trade press (Chambers, CMS, Latin Lawyer, todotvnews), NOT from the Diário Oficial
+  or the DOF. They are published because they are actionable and marked because they are secondary.**
+- 🔴 **Argentina, Chile, Colombia, Peru and Uruguay: NOT probed in country-specific institutional terms
+  on this plane.** `marcador deportivo` and `placar esportivo` cover the two languages but do not
+  substitute for per-country institutional research, and this is not reported as if it did.
+- 🔵 **The opportunity is unusually concrete.** The region's demand is creator-led streaming at
+  broadcast quality; the plane's supply is an **MIT specification (`ebu/ograf`) plus an MIT runtime
+  (`nodecg`) plus an MIT OCR path that needs no league data deal (`scoresight`)**. 📌 **A Portuguese-
+  and Spanish-localised OGraf template pack with a CazéTV-scale operator workflow is a product nobody
+  has built, in a region that has twice demonstrated it will pay for the commercial equivalent.**
 
 ## Globant positioning
 
@@ -25636,3 +25813,74 @@ inherited by the institutions it was built for, and `michelledebock` whose unlic
 the plane's only originated corpus, each have someone worth notifying — **a real outward action needing a
 person's approval, and nobody is watching live, so it is declared and NOT taken. Eighteenth consecutive
 pass in this fleet.**
+
+## Pass 118 (2026-12-17) — cross-regional reading of the sports broadcast-graphics & officiating plane
+
+### The regional shape, and it is the inverse of every plane this KB has measured
+
+| axis | NA | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| **the specification** | — | 🥇 **EBU OGraf, MIT, maintained** | — | — |
+| **reference implementations** | — | 🥇 **SVT (CasparCG) + NRK (Sofie)** | — | — |
+| **commercial ecosystem** | — | 🥇 **Zero Density, SuperFly, Streamshapers, Bitfocus** | one MCP server, 0★ | — |
+| **the agent layer** | — | AI-assisted authoring (AGPL) | 🥇 **the only MCP server on the plane** | — |
+| **the money / the event** | 🥇 **52 % of global rights; World Cup co-host** | — | second-fastest adoption | 🥇 **creator-led streaming at broadcast scale** |
+| **binding AI regulation** | 🔴 **none federal** | 🥇 **AI Act Art. 50 live** | diverging; India on synthetic media | 🥇 **Mexico LFDA/LFT, in force 14 May 2026** |
+| **attributable open code** | 🔴 **ZERO institutional** | **13 of 34** | **3 of 34** | **2 of 34, both 0–1★** |
+
+🔴 **SEVENTH confirmation of the fleet's regional law, and this is the first plane to confirm it by
+CONCENTRATION rather than by dispersion.** The standing law is: *a region is not thin, it is thin on an
+AXIS.* Passes 111 and 117 found the axes scattered across three continents, making the engagement
+necessarily multi-regional. **Here EMEA holds three of the five axes outright** — specification,
+implementation and ecosystem — **while the money sits in North America and the unmet demand sits in
+LATAM.** 📌 **The consequence for pricing is the same and arrives by the opposite route: the plane is
+still necessarily multi-regional, because the region that BUILT it is not the region that BUYS it.
+A European vendor can sell the renderer; only a global studio can wire a European open stack into
+American likeness-rights obligations and Brazilian creator-economy workflows.**
+
+### 🔴 `118-P5` FAILS, and the failure is worth more than the prediction
+
+Sealed: **≥ 60 %** of strictly on-plane repositories would carry no repo-declared, jurisdiction-bearing
+signal. **Measured: 16 of 34 unassigned = 47.1 %.**
+
+| attribution basis | n | strength |
+|---|---|---|
+| named international institution in the owner org (`ebu`, `iptc`) | 3 | 🥇 strongest |
+| named institution/club in the owner org (`ystv`, `BridestoweBelstoneCC`) | 2 | strong |
+| institutional term in the repository NAME (`...IFSC`) | 1 | strong — **the `ILPI` route, replicated** |
+| public broadcaster documented in this KB (SVT, NRK) | 2 | strong |
+| corporate owner org (Zero Density, SuperFly, Streamshapers, Bitfocus) | 4 | ⚠️ weaker |
+| jurisdiction-bearing body named in the description (Swiss Timing) | 1 | ⚠️ weaker |
+| native-language content only (IT, JP, PT, ES) | 4 | ⚠️ weakest |
+| product origin / acronym in repo name only (WASP3D, DTU) | 2 | ⚠️⚠️ weakest used this pass |
+| 🔴 **no jurisdiction-bearing signal — NOT ASSIGNED** | **16** | — |
+
+📌 **At 47.1 % this is by a wide margin the most regionally attributable plane this KB has censused
+(pass 116 measured 93.0 % unassigned, 40 of 43). The cause is structural: this plane is owned by
+broadcasters, standards bodies and vendors — entities whose names ARE jurisdictions — rather than by
+individual researchers.** 🔵 **The methodological consequence: the unassigned rate is a measurement of
+the PLANE's ownership structure, not of the KB's diligence. It should stop being read as a diligence
+metric.**
+
+🔴 **And the cost of the rule is paid visibly again: `heldJan/X-VARS`, the artefact that originates the
+plane's single most valuable asset (`SoccerNet-XFoul`, 22k referee-annotated triplets), declares an
+arXiv link but no institution, so it is published UNPLACED.** `gh api users/{login}` denied, tenth
+consecutive pass.
+
+### 🔴 What nobody on this plane publishes — the gap with a named owner
+
+The institutional-supply law broke this pass (`ebu/ograf`), but it broke **once**. Censused and empty:
+
+- **FIFA, UEFA, IFAB** — the bodies that write the Laws of the Game and commissioned semi-automated
+  offside: **no open repository of any kind on this plane.**
+- **Hawk-Eye (Sony), Stats Perform, Genius Sports, Sportradar** — the officiating and tracking-data
+  incumbents: **no permissive, maintained repository found.**
+- **Vizrt, Ross Video, Chyron, Grass Valley, Telestream** — the graphics incumbents: **no open
+  repository.** 🔴 **What exists under their names on GitHub is ten malware-distribution fronts
+  impersonating their products, and exactly ONE legitimate artefact: `bitfocus/companion-module-
+  rossvideo-xpression` (MIT, 3★) — a third-party control module, not a vendor release.**
+
+📌 **The asymmetry to take into a conversation: the body that governs the sport publishes nothing, the
+vendors that sell the graphics publish nothing, and the broadcasters' union publishes the
+specification everybody is converging on. On this plane the open layer is a PUBLIC-BROADCASTER artefact,
+and that is why it is MIT.**

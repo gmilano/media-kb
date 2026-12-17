@@ -17513,3 +17513,101 @@ the piece a studio should read first.
 ⚠️ **Composition caveat, stated plainly: two of the four are unlicensed or copyleft-by-pointer, and all
 four are solo projects with no release, no tests visible from the index and 0–1★.** **This is a pattern
 for what to BUILD, informed by what exists — not a stack to deploy.**
+
+## Pattern 351 — The OGraf-native sports graphics stack (MIT end to end, no vendor licence)
+
+**Problem.** A rights-holder or creator-led broadcaster needs professional scorebugs, lower thirds and
+replay graphics. The commercial answer is Vizrt or Ross XPression at a licence cost that only a
+national broadcaster absorbs. The amateur answer is an OBS overlay that looks like one.
+
+**The recipe — every component byte-verified in `repos/foundations.md` this pass.**
+
+| step | component | licence | why this one |
+|---|---|---|---|
+| 1. template format | [`ebu/ograf`](https://github.com/ebu/ograf) | **MIT** 1,090 B | The EBU specification. Author templates **once**; they run in several engines. Not a product — the contract between them |
+| 2. render/playout | [`furrymayo/noPlayout`](https://github.com/furrymayo/noPlayout) | **Apache-2.0** 11,358 B | OGraf v1 playout: CEF offscreen, **NDI** and web outputs. ⚠️ 2★ — adopt-and-maintain |
+| 3. graphics control | [`TuomoKu/SPX-GC`](https://github.com/TuomoKu/SPX-GC) | **MIT** 1,077 B | Operator-ready control client, 444★/100f. The part you would otherwise build and get wrong |
+| 4. runtime/dashboard | [`nodecg/nodecg`](https://github.com/nodecg/nodecg) | **MIT** 1,121 B | Bundle runtime + operator dashboard + browser sources, 1,314★. **Where your own product code lives** |
+| 5. studio orchestration | [`Sofie-Automation/sofie-core`](https://github.com/Sofie-Automation/sofie-core) | **MIT** 1,094 B | Rundowns and device control, from NRK. Add only when the client runs a real gallery |
+| 6. data in, without a league deal | [`royshil/scoresight`](https://github.com/royshil/scoresight) | **MIT** 1,110 B | **OCR of the venue's existing physical scoreboard** from a camera |
+
+**Wiring.** `scoresight` OCRs the venue scoreboard → writes state into a `nodecg` replicant →
+`nodecg` bundles render **OGraf-conformant** templates → `noPlayout` or `SPX-GC` plays them to NDI /
+SDI → `sofie-core` sequences the rundown if the client has a gallery.
+
+🥇 **The licensing property that makes this sellable: steps 1–6 are MIT or Apache-2.0, so your bundle
+code and templates stay proprietary.** 🔴 **If you add `CasparCG/server` (GPL-3.0) as the playout
+engine, drive it over **AMCP as a separate process** — which is exactly how Sofie does it. Do not link
+it. `zerodensity/ograf-studio` and `JumpShot-Interactive/TeleScore` are **AGPL-3.0**: usable as
+authoring tools on a workstation, **not** embeddable in a hosted service without releasing source.
+
+📌 **Step 6 is the one to lead with in a pitch.** Every competing proposal needs a data agreement with
+the league or a tracking-data vendor before it renders a single number. **`scoresight` reads the
+scoreboard the venue already owns, with a camera.** That removes the longest-lead-time item from the
+project plan, and it is MIT.
+
+---
+
+## Pattern 352 — The officiating-explanation agent, and the honest statement of why it cannot ship yet
+
+**Problem.** A federation or broadcaster wants AI that explains officiating decisions to viewers —
+not that makes them. **FIFA's 2026 semi-automated offside system explicitly decides POSITIONAL offside
+only and excludes subjective interference**, so the explanation half is unclaimed by the incumbent.
+
+**What exists, verified this pass.**
+
+| component | repo | licence | state |
+|---|---|---|---|
+| the corpus | **`SoccerNet-XFoul`** via [`heldJan/X-VARS`](https://github.com/heldJan/X-VARS) | 🔴 **NO LICENCE FILE**; dataset on Google Drive | **22,000 video-question-answer triplets annotated by 70+ experienced referees** |
+| the model | [`heldJan/X-VARS`](https://github.com/heldJan/X-VARS) | 🔴 **NO LICENCE FILE** | Multimodal LLM reasoning "from the point of view of a referee"; arXiv 2404.06332 |
+| geometry baseline | [`Neerajj9/...Offside-Detection-in-Soccer`](https://github.com/Neerajj9/Computer-Vision-based-Offside-Detection-in-Soccer) | **MIT** 1,069 B → `858`/`6ba6d7415021` | 44★/9f, cold since 2021-12 but complete |
+| decision corpus | [`kennethleungty/English-Premier-League-VAR-Analysis`](https://github.com/kennethleungty/English-Premier-League-VAR-Analysis) | **MIT** 1,070 B → `858` | VAR decisions 2019–2021 |
+| on-field delivery | [`githubbar/RefWatch`](https://github.com/githubbar/RefWatch) | **GPL-3.0** | Wear OS referee assistant — the only wearable path found |
+
+🔴 **THE BLOCKER, AND IT IS LEGAL, NOT TECHNICAL.** The corpus and the model that make this pattern
+possible are in a repository with **no licence file at all**, and the dataset ships from a Google Drive
+folder. 📌 **In a proposal this is a strength, not a weakness: the first deliverable is a licensing
+conversation with the X-VARS authors, and naming that as week one — instead of discovering it in month
+three — is what separates a studio from a vendor.** 🔵 **Fallback if that conversation fails: the
+geometry baseline and the EPL decision corpus are both MIT and byte-verified, which supports a
+*geometry + retrieval* explainer with no learned referee judgement. Weaker product, shippable licence.**
+
+⚠️ **Do not promise subjective-decision accuracy.** The incumbent with 1,248 scanned player avatars and
+a chipped ball declines to adjudicate interference-without-contact. **A proposal that quietly implies an
+open-source stack will do what FIFA's system refuses to do is the failure mode this pattern exists to
+prevent.**
+
+---
+
+## Pattern 353 — The pre-clone hygiene gate for any GitHub-sourced engagement
+
+🔴 **Derived from this pass's measurement, not from principle: searching `broadcast graphics` by stars
+puts THREE malware-distribution fronts in the top ten results.** Ten family members were confirmed,
+all sharing a byte-identical 724 B `LICENSE` (md5 `270ff95917b7`).
+
+**The gate, in the order it is cheapest to run:**
+
+1. **`forks == 0` with `stars > 100`.** Ten of ten caught; **zero false positives among the 25
+   legitimate repositories censused this pass** (`nodecg` 7.9:1, `CasparCG/server` 3.4:1,
+   `sofie-core` 5.6:1 stars:forks). 📌 **Stars are purchasable; forks are not, because a fork requires a
+   real account to want the code.**
+2. **`created_at` within 30 days + `pushed_at` within minutes of it.** The family's push-after-create
+   gap was **1–8 minutes**, then never touched again.
+3. **Read the `LICENSE` BYTES, with the HTTP status checked first.** 🔴 **Use `curl -fsS` and reject
+   bodies under 30 B — GitHub's 14-byte `404: Not Found` body hashes to a stable, plausible-looking
+   `3be7b8b182cc` and will cluster every licence-less repository into a fake "family". This pass
+   committed that exact defect mid-census.**
+4. **Compare the licence the README *displays* with the licence the file *contains*.** The family's
+   READMEs render a **shields.io `License-MIT` badge** — a picture of a licence — over **CC BY-SA 4.0**
+   bytes, while the API reports `NOASSERTION`. **Three readers, three answers.**
+5. **Never treat a `search/repositories` 422 as proof of absence.** `AllLiver/Froggi` and
+   `AllLiver/FOSSO` return 422 from the search index while serving both README and `LICENSE` over
+   `raw.githubusercontent.com` with HTTP 200.
+
+🔵 **And the limit of the gate, stated so nobody over-trusts it:** `zodiac1A/wirecast-pro-16` ships a
+**byte-canonical MIT licence — 1,068 B → `858`/`6ba6d7415021`, an exact fleet-constant match** — over
+what it presents as proprietary Telestream Wirecast. 📌 **A licence hash verifies the TEXT of a grant,
+never the RIGHT to make it. Step 4 catches the badge/bytes mismatch; nothing in steps 1–5 catches a
+correctly-copied licence attached to software the publisher does not own.** ⚠️ **No code from any
+repository named in this pattern was executed, and the family's download targets were deliberately not
+fetched — 41st consecutive pass, and it is policy.**

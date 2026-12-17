@@ -6046,3 +6046,50 @@ openly specified.
 - **`thegetty/scores`** (Getty Research Institute) is on-plane and is **not** a platform: it is the source repository of a digital book, with its figure images in a **private** submodule under publication-only third-party licences, and a `LICENSE` that reserves rather than grants.
 - **Dance-game and rhythm-game engines** (`diegoperea20/OpenJustDance`, `benank/everyone.dance`, the maimai DX / Stepmania / osu! cluster) are **excluded**: they score performance against a chart, they do not represent choreography symbolically. They are also the dominant semantic capture agent for `dance score` and for the Chinese probe `舞谱` — see `intel/trends.md`.
 - **No standards body, professional association or trade organisation on this plane publishes a maintained permissively-licensed repository.** `Dance Notation Bureau` **0** · `Benesh Institute` **0** · `Laban Bartenieff` **0** · `ICKL` **74 repositories, 0 on-plane** (all handle contamination). **Probed with a positive control; the zeros are measurements, not silence.**
+
+## Pass 118 (2026-12-17) — sports broadcast graphics & officiating: **the platform layer, and the middle that pass 19 called empty**
+
+> All rows verified 2026-12-17: existence via `raw.githubusercontent.com` (HTTP 200, status checked
+> before bytes), metadata via `search/repositories`, licence by **reading the file**.
+
+Pass 19 recorded this layer as *"scoreboard overlay utilities (permissive, tiny) … the middle is
+empty"* (this file, line 1133). **The middle is no longer empty — it filled in 2026 around the EBU's
+OGraf specification — and the tiny permissive utilities are still there and still maintained.**
+
+### The customisable platforms — the M&E analogue of Odoo / OpenMRS / Moodle for this plane
+
+| Platform | Repo | Licence (bytes) | ★ / forks | Last push | What you get, and what you add AI to |
+|---|---|---|---|---|---|
+| **NodeCG** | https://github.com/nodecg/nodecg | **MIT** 1,121 B | 1,314★ / 166f | **2026-12-17** | A broadcast-graphics *runtime*: bundles, a dashboard for operators, and browser-source graphics. **The platform to build a studio product on** — permissive, large, and pushed today |
+| **SPX-GC** | https://github.com/TuomoKu/SPX-GC | **MIT** 1,077 B | 444★ / 100f | 2026-06-16 | A finished, operator-ready **graphics control client** for HTML and OGraf templates. Closest thing on the plane to a turnkey product you may modify and resell |
+| **CasparCG Server** | https://github.com/CasparCG/server | **GPL-3.0** 35,147 B | 1,118★ / 330f | 2026-11-11 | The playout engine (SVT). ⚠️ **GPL-3.0 → drive it as a separate process over AMCP, which is how Sofie does it.** Do not link |
+| **Sofie** | https://github.com/Sofie-Automation/sofie-core | **MIT** 1,094 B | 352★ / 63f | 2026-12-15 | NRK's full studio automation: rundowns, device control, playout orchestration. **MIT at the core, and it drives the GPL playout across a process boundary — the licensing pattern to copy** |
+| **OGraf** | https://github.com/ebu/ograf | **MIT** 1,090 B | 158★ / 18f | 2026-12-02 | Not a platform — **the interchange specification** both of the above are converging on. Build templates once, run them in several engines |
+| **TeleScore** | https://github.com/JumpShot-Interactive/TeleScore | **AGPL-3.0** 34,523 B | 74★ / 17f | 2025-02-10 | Flexible multi-sport scoring and timing, PyQt. ⚠️ **AGPL — network copyleft; unusable in a hosted client product without releasing source** |
+| **ScoreSight** | https://github.com/royshil/scoresight | **MIT** 1,110 B | 164★ / 28f | 2026-12-12 | **OCR of the venue's existing physical scoreboard** from a camera. 📌 **The integration shortcut on this plane: it needs no data deal with the league** |
+
+### The utility layer pass 19 found, re-measured — and it is alive
+
+| Utility | Repo | Licence | ★ / forks | Last push | Note |
+|---|---|---|---|---|---|
+| fly-scoreboard | https://github.com/mmlTools/fly-scoreboard | **GPL-2.0** 18,045 B | 12★ / 10f | 2026-11-28 | Pass 19 recorded it; **still maintained three years on** |
+| streamn-scoreboard | https://github.com/StreamnDad/streamn-scoreboard | **GPL-2.0** 17,984 B | 9★ / 1f | 2026-11-28 | Youth hockey; writes state to text files for any overlay |
+| Froggi | https://github.com/obfedder/Froggi | **MIT** 1,092 B | 12★ / 1f | 2025-05-14 | Single Rust binary, self-hosted, portable |
+| wrestling_scoreboard | https://github.com/Oberhauser-Dev/wrestling_scoreboard | **MIT** 1,057 B | 6★ / 0f | 2026-12-15 | Flutter; scoreboard **and** competition management |
+| LiveLT | https://github.com/migillett/LiveLT | **MIT** 1,072 B | 5★ / 0f | 2025-05-23 | Lower-third generator |
+| Cricket-Live-Stream | https://github.com/BridestoweBelstoneCC/Cricket-Live-Stream | **GPL-3.0** 35,149 B | 4★ / 3f | **2026-12-16** | Grassroots cricket: scorebar **and instant replay** |
+| ystv-sports-graphics | https://github.com/ystv/ystv-sports-graphics | **Apache-2.0** 9,793 B | 3★ / 0f | 2026-05-02 | York Student Television's own stack |
+
+### 🔴 The procurement hazard, stated for a studio to act on
+
+**Searching `broadcast graphics` on GitHub by stars puts three malware-distribution fronts in the top
+ten** (ranks 8–10, 170–175★, 0 forks, impersonating Vizrt Viz Artist, Ross XPression and CasparCG).
+**Ten family members confirmed, all sharing a byte-identical 724 B `LICENSE` (md5 `270ff95917b7`).**
+📌 **Any engagement that starts with "find the top open-source broadcast graphics projects" needs a
+fork-count and licence-byte check before a single clone. The cheapest sufficient filter found this
+pass: `forks == 0` AND `stars > 100` AND `created < 30 days ago` — it caught all ten with no false
+positives among the 25 legitimate repositories censused.**
+
+⚠️ **No third-party code from any repository in this file was executed — 41st consecutive pass, and it
+is policy, not caution about this particular family.** The GitHub Pages download targets the family
+links to were **not fetched**, deliberately.

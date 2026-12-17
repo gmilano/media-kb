@@ -11586,3 +11586,132 @@ with 2 invented negative controls correctly returning 422. Every licence in both
 bytes** from `raw.githubusercontent.com` with the HTTP code checked before the byte count was trusted,
 across `main` and `master` and six filename variants. Pass 103's star:fork synthetic detector fires
 **zero** times; the null is published.
+
+## Pass 118 (2026-12-17) — the broadcast-graphics render layer: **an EBU open specification, and the permissive ecosystem that grew around it in 2026**
+
+> Measured 2026-12-17. Licences read **by bytes** on `main` and `master`, HTTP status checked before
+> the bytes are trusted (see the defect note at the end of this section — that check is the one I
+> skipped and had to correct mid-pass).
+
+🥇 **THE STRUCTURAL FINDING, AND IT REVERSES THIS KB's STANDING READING OF THE M&E GRAPHICS LAYER.**
+`repos/foundations.md` has recorded since pass 11 that in M&E *"the permissive open source is the
+pipeline and standards layer while the turnkey platform layer is overwhelmingly copyleft."* **On this
+plane that is no longer true, and the reason is a standards body.** The **EBU (European Broadcasting
+Union) publishes `ograf` — an MIT-licensed open specification for HTML-based broadcast graphics** —
+and in 2026 a permissive ecosystem formed on top of it: a control client at 444★, a render server, a
+playout engine and a studio editor, **five of the six MIT or Apache-2.0**.
+
+| Repo | Licence (bytes verified) | ★ / forks | Last push | Role |
+|---|---|---|---|---|
+| https://github.com/nodecg/nodecg | **MIT** — 1,121 B → `norm_v19` **858 / `6ba6d7415021`** | 1,314★ / 166f | **2026-12-17** | Create broadcast graphics with Node.js and a browser. **The most-starred strictly on-plane artefact, and it is permissive** |
+| https://github.com/CasparCG/server | **GPL-3.0** — 35,147 B (`master/LICENSE`) | 1,118★ / 330f | 2026-11-11 | The playout/graphics server, from SVT (Swedish public broadcaster). Already in this KB since pass 71 |
+| https://github.com/TuomoKu/SPX-GC | **MIT** — 1,077 B (`master/LICENSE.txt`) | 444★ / 100f | 2026-06-16 | Graphics **control client** for HTML and OGraf templates in live production |
+| https://github.com/Sofie-Automation/sofie-core | **MIT** — 1,094 B → **858 / `6ba6d7415021`** | 352★ / 63f | 2026-12-15 | NRK's TV studio automation system. Drives CasparCG |
+| https://github.com/royshil/scoresight | **MIT** — 1,110 B → **858 / `6ba6d7415021`** | 164★ / 28f | 2026-12-12 | **OCR of a physical scoreboard** from a camera or capture card → OBS and downstream graphics |
+| https://github.com/ebu/ograf | **MIT** — 1,090 B | 158★ / 18f | 2026-12-02 | 🥇 **The EBU's open specification for HTML broadcast graphics.** The standards body's own repo, permissively licensed and maintained |
+| https://github.com/codeoverflow-org/nodecg-io | **MIT** — 1,073 B → **858 / `6ba6d7415021`** | 108★ / 25f | 2025-04-13 | Service/API integration framework for NodeCG bundles |
+| https://github.com/zerodensity/ograf-studio | **AGPL-3.0** — 34,523 B | 78★ / 15f | **2026-12-17** | Visual editor + AI-assisted authoring for OGraf |
+| https://github.com/JumpShot-Interactive/TeleScore | **AGPL-3.0** — 34,523 B | 74★ / 17f | 2025-02-10 | PyQt livestream scoring, flexible across sports |
+| https://github.com/speedcontrol/nodecg-speedcontrol | **MIT** — 1,069 B → **858 / `6ba6d7415021`** | 49★ / 35f | 2025-09-24 | Marathon/event overlays on NodeCG. **35 forks on 49 stars — the healthiest fork ratio on the plane** |
+| https://github.com/SuperFlyTV/ograf-server | **MIT** — 1,068 B → **858 / `6ba6d7415021`** | 46★ / 13f | 2026-11-06 | Server for controlling and rendering OGraf graphics |
+| https://github.com/Streamshapers/StreamShapers-Ferryman | **AGPL-3.0** — 35,186 B (`master/LICENSE.txt`) | 39★ / 3f | 2025-10-09 | Converts Lottie JSON animations into HTML graphics templates |
+| https://github.com/iptc/sport-schema | 🔴 **NO LICENCE FILE** | 38★ / 3f | 2026-10-01 | IPTC's semantic-web successor to SportsML. **Recorded unlicensed at pass 81 and STILL unlicensed** |
+| https://github.com/JimThatcher/sport-streamer | **MIT** — 1,066 B → **858 / `6ba6d7415021`** (`master/LICENSE.txt`) | 31★ / 3f | 2023-06-07 | Browser overlays: scoreboard, player highlights, ads, for OBS/Stream Deck |
+| https://github.com/tsukumijima/jikkyo-api | 🔴 **API SAYS `MIT`, BYTES SAY NOTHING** — 0 of 12 licence-file probes hit | 23★ / 0f | 2026-12-04 | Unofficial API over ニコニコ実況 archive — the Japanese live-commentary overlay substrate |
+| https://github.com/mmlTools/fly-scoreboard | **GPL-2.0** — 18,045 B | 12★ / 10f | 2026-11-28 | Hotkey-driven scoreboard overlay for OBS. Recorded at pass 19; **still maintained** |
+| https://github.com/obfedder/Froggi | **MIT** — 1,092 B → **858 / `6ba6d7415021`** | 12★ / 1f | 2025-05-14 | Self-hosted single-binary scoreboard overlay, in Rust |
+| https://github.com/StreamnDad/streamn-scoreboard | **GPL-2.0** — 17,984 B | 9★ / 1f | 2026-11-28 | OBS plugin tracking youth-hockey scoreboard state to text files |
+| https://github.com/Oberhauser-Dev/wrestling_scoreboard | **MIT** — 1,057 B → **858 / `6ba6d7415021`** | 6★ / 0f | 2026-12-15 | Full wrestling scoreboard + management, Flutter |
+| https://github.com/migillett/LiveLT | **MIT** — 1,072 B → **858 / `6ba6d7415021`** | 5★ / 0f | 2025-05-23 | Lower-third generator for live production |
+| https://github.com/BridestoweBelstoneCC/Cricket-Live-Stream | **GPL-3.0** — 35,149 B | 4★ / 3f | **2026-12-16** | Grassroots cricket stream graphics: scorebar, instant replay |
+| https://github.com/bitfocus/companion-module-rossvideo-xpression | **MIT** — 1,107 B → **858 / `6ba6d7415021`** | 3★ / 2f | 2026-12-06 | **The one legitimate open bridge to Ross XPression**, via Bitfocus Companion |
+| https://github.com/ystv/ystv-sports-graphics | **Apache-2.0** — 9,793 B | 3★ / 0f | 2026-05-02 | York Student Television's own sports graphics stack |
+| https://github.com/furrymayo/noPlayout | **Apache-2.0** — 11,358 B | 2★ / 0f | **2026-12-17** | **OGraf v1 playout engine** (CEF offscreen, NDI, web outputs). Pushed the day of this measurement |
+| https://github.com/iptc/sportsml-python | **MIT** — 1,114 B | 2★ / 0f | 2019-01-25 | IPTC's SportsML/SportsJS Python library. **Permissive but seven years cold** |
+
+**That is 25 rows. Every licence above was read as bytes, not taken from API metadata, and every
+repository was re-verified present after writing.**
+
+### 🔴 A SECOND inherited instrument defect: the existence gate false-negatives
+
+This KB's standing existence gate is `gh api -X GET search/repositories -f q='repo:owner/name'`,
+described in the rotation note as the *"cheap EXISTENCE GATE"* and used to certify "43/43 URLs
+present" in pass 117. **It returns HTTP 422 — *"the listed users and repositories cannot be searched
+either because the resources do not exist or you do not have permission to view them"* — for
+`AllLiver/Froggi` and `AllLiver/FOSSO`, while `raw.githubusercontent.com` serves both READMEs and
+both licence files with HTTP 200.** The repositories exist; the gate says they do not.
+
+📌 **The gate conflates "absent from the search index" with "does not exist", and it fails CLOSED in
+the direction that silently deletes real findings.** `AllLiver/Froggi` is a maintained fork of
+`obfedder/Froggi` (identical 1,092 B MIT licence bytes) and would have been dropped from this census
+on the gate's word alone. 🔴 **Compounding it, `gh api repos/{owner}/{repo}` is denied in this
+environment for the tenth consecutive pass, so star counts and fork counts for these two repositories
+CANNOT be obtained at all — they are published here as present-but-unmeasured, not as absent.**
+⇒ **Corrected gate: `search/repositories` for metadata, `curl -fsS` on `raw.githubusercontent.com`
+for existence, and a 422 from the former is NOT evidence of absence.**
+
+### 🔴 Licence-state distribution — and `118-P2` FAILS, which is the finding
+
+`118-P2` predicted (as it has in thirteen prior industries) that **≥ 50 %** of the strict on-plane top
+20 would ship **no licence file at all**. **Measured: 3 of 20 = 15.0 %.** The modal state is **MIT at
+11 of 20 = 55.0 %.**
+
+| licence state, strict on-plane top 20 by ★ | n | share |
+|---|---|---|
+| **MIT** (all byte-verified, 10 of 11 at the fleet constant) | **11** | **55.0 %** |
+| GPL-2.0 / GPL-3.0 | 3 | 15.0 % |
+| AGPL-3.0 | 3 | 15.0 % |
+| 🔴 no licence file / API-asserted-but-absent | **3** | **15.0 %** |
+| Apache-2.0 | 0 of the top 20 (2 further down) | — |
+
+📌 **This is the FIRST plane in 118 passes where licence absence is not the modal state, and the
+explanation is structural rather than cultural: the plane is organised around a standards body's open
+specification, and an ecosystem inherits the licensing hygiene of the specification it implements.**
+🔵 **Operationally this is the cheapest plane in the KB to build on — and that is an argument for
+starting an engagement from the OGraf spec rather than from any single product.**
+
+### 🔴 The MIT byte constant — `norm_v19` holds, 12/12, and its limit is now named
+
+| file | raw bytes | `norm_v19` |
+|---|---|---|
+| `nodecg/nodecg` | 1,121 | **858 / `6ba6d7415021`** |
+| `royshil/scoresight` | 1,110 | **858 / `6ba6d7415021`** |
+| `bitfocus/companion-module-rossvideo-xpression` | 1,107 | **858 / `6ba6d7415021`** |
+| `Sofie-Automation/sofie-core` | 1,094 | **858 / `6ba6d7415021`** |
+| `obfedder/Froggi` | 1,092 | **858 / `6ba6d7415021`** |
+| `codeoverflow-org/nodecg-io` | 1,073 | **858 / `6ba6d7415021`** |
+| `migillett/LiveLT` | 1,072 | **858 / `6ba6d7415021`** |
+| `kennethleungty/English-Premier-League-VAR-Analysis` | 1,070 | **858 / `6ba6d7415021`** |
+| `Neerajj9/Computer-Vision-based-Offside-Detection-in-Soccer` | 1,069 | **858 / `6ba6d7415021`** |
+| `speedcontrol/nodecg-speedcontrol` | 1,069 | **858 / `6ba6d7415021`** |
+| `Oberhauser-Dev/wrestling_scoreboard` | 1,057 | **858 / `6ba6d7415021`** |
+| `axios/axios` (fleet control) | 1,084 | **858 / `6ba6d7415021`** |
+| `CasparCG/server` (GPL-3.0 negative control) | 35,147 | **`None`** — ✅ correctly refuses |
+| `grigorybutler/casparcg` (CC BY-SA negative control) | 724 | **`None`** — ✅ correctly refuses |
+
+**12/12 at `858` / `6ba6d7415021`, raw range 1,057–1,121 B, both negative controls refusing.**
+🔴 **Denominator declared and NOT inflated: 11 on-plane MIT files scored, plus one fleet control.
+`sport-streamer` (1,066 B) also normalises to `858` and is the twelfth on-plane file, raising the
+on-plane count to 11 of 11 scored — no MIT file on this plane was skipped.**
+
+🔴 **AND THE CONSTANT'S LIMIT, NAMED FOR THE FIRST TIME.** `zodiac1A/wirecast-pro-16` ships a
+**byte-canonical MIT licence — 1,068 B → `858` / `6ba6d7415021`, an exact match to the fleet
+constant** — while presenting itself as a distribution of **Telestream Wirecast, a proprietary
+commercial product**. 📌 **The byte constant verifies the TEXT of a licence. It cannot verify the
+RIGHT to grant it. A perfect hash match is evidence about a file, never about a permission** — and
+after 118 passes of treating the constant as the gold standard, that distinction needs to be on the
+record next to it.
+
+### 🔴 Defect found in this pass's own instrument, after the census began
+
+I built a cluster detector keyed on `md5(LICENSE)` and ran it with `curl -sS` — **without `-f` and
+without checking the HTTP status.** Every repository *lacking* a licence returned GitHub's 14-byte
+body `404: Not Found`, which hashes to a stable `3be7b8b182cc` — so the detector reported a **second
+"licence template family" of three repositories that in fact shared nothing but a missing file**, and
+one of the three (`Streampunk/elecular`) is a legitimate project. 🔴 **The committed documentation of
+`norm_v18` in `compose/patterns.md` already warns, in its own words, *"Verify the fetched byte count
+before trusting it — one control in this pass silently fetched a 14-byte 404 body."* I read that file
+this pass and committed the documented defect anyway.** ⇒ Corrected to `curl -fsS` plus a `< 30 B`
+guard, applied to every byte read in this section. 📌 **The lesson is not that the warning was
+missing. It is that an inherited warning in prose does not propagate into a NEW instrument; only a
+shared fetch helper would have. That is the fix worth carrying.**

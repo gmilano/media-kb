@@ -6228,3 +6228,47 @@ validated that this department will adopt software at all.**
 **ComfyUI, Blender and AliceVision were NOT re-censused this pass** — they are named here as the
 platform context and their licences are stated from general knowledge, **not from bytes read in this
 run**, unlike every repository in `agents/top.md`. **Verify before any client commitment.**
+
+## Pass 122 (2026-12-17) — the transportation & picture-vehicle plane: **three real platforms to customise, and the ERP module nobody in film uses**
+
+**The customisable systems on this plane, read from bytes, in the Odoo/OpenMRS/Moodle sense — real
+production systems that AI can be layered onto rather than research code.**
+
+| Platform | Owner | Licence (resolved from bytes) | What it already does | Why it is the right base |
+|---|---|---|---|---|
+| **Traccar** | traccar (open governance) | **Apache-2.0** | GPS tracking server, **200+ device protocols**, geofencing, trip/stop detection, reports; self-hosted or managed | 🥇 **The plane's Odoo. Permissive, pushed 2026-12-17, and it already speaks to whatever tracker is in a production truck. Nothing else on the plane needs to be written from scratch at the device layer** |
+| **Fleetbase** | Fleetbase | 🔴 **AGPL-3.0** | Modular "logistics & supply chain operating system": orders, drivers, routing, fleet-ops console, extensions API | **The most complete product here and the most constrained. Internal studio deployment is fine; a HOSTED offering triggers network copyleft.** Its extension API is the cheapest route to a film-specific module |
+| **Odoo — `addons/fleet`** | Odoo S.A. | **LGPL-3.0** — `LICENSE` 43,529 B, sha `abc09dad5f84`; **API says `NOASSERTION`** | Manifest read by bytes: *"Manage your fleet and track car costs"*, category `Human Resources/Fleet` — vehicles, leasing, insurance, contracts, services, costs | 🔵 **Already censused in this KB for other planes; this pass reads its fleet module specifically. The accounting and cost side of a transport department is SOLVED here and in LGPL, which is the friendliest copyleft on the plane** |
+| **OpenRemote fleet-management** | OpenRemote Inc. | 🔴 **AGPL-3.0** — `LICENSE.txt` **155,036 B**, sha `f8487cf5436a`; **API says `NOASSERTION`** | Fleet/telematics layer over an IoT asset platform | A fallback if an asset-management substrate is wanted beneath the fleet layer. Same AGPL constraint |
+| **ERPNext** | Frappe | 🔴 **GPL-3.0** | Full ERP; the Frappe app ecosystem includes `efeone/beams` (**MIT**), the broadcaster back-office **already censused at `verticals/solutions.md:1504`**, whose doctypes include `vehicle_log_detail`, `fuel_card_log` and `key_log` | 🥇 **The only place in open source where production vehicle logs are already modelled for a MEDIA organisation — found by `seal_v2` before this pass's census, on this KB's own shelf** |
+
+📌 **The gap this table makes visible: every row is competent at *the vehicle* and no row knows anything
+about *the shoot*. None models a picture vehicle as a dressed, continuity-bound prop, a unit move against
+a shooting schedule, or a driver call time derived from a call sheet. That join — and only that join — is
+what a studio engagement would be building.**
+
+### The commercial layer, and it is suppliers rather than software
+
+**There is no proprietary "transportation department platform" to compete with either.** What exists is a
+**vehicle-supply trade**, and it is a referral market, not a software market:
+
+- **North America:** Movie Picture Cars and Picture Vehicle Rentals both issued June-2026 releases
+  advertising nationwide picture-car fleets across the US, Canada and the UK; **M.K. Picture Car Services**
+  (Toronto) supplies period and unusual vehicles. **Sony Pictures' own transportation department runs a
+  named fleet — eight 15-passenger Ford E-350 vans, eight trailers and 84 power units plus tractors.**
+- **EMEA:** **Enterprise** states it works with the transportation teams at Pinewood, Shepperton and
+  Warner Bros. UK; **Motorhouse Hire** has supplied the industry since the 1970s; a UK supplier advertises
+  a **400+ vehicle "fully compliant" fleet** — ⚠️ *"compliant"* here means roadworthiness and driving-time
+  law, which is the constraint identified in `intel/trends.md`. German picture-vehicle supply appears on
+  **Crew United** listings rather than through any platform.
+- 🔴 **All supplier claims in this section are VENDOR SELF-DESCRIPTION from marketing pages and trade
+  directories. No pricing, no fleet audit and no independent verification was obtainable. They are leads,
+  not data, and are marked so.**
+
+🔴 **`122-P12` HOLDS: no studio, no transport union and no picture-vehicle supplier has a maintained
+permissive repository.** `teamsters`, `ht399`, `local399`, `local817`, `amptp`, `iatse`,
+`cinemavehicles`, `picturecarwarehouse`, `studiopicturevehicles` **do not exist as GitHub accounts** (9 of
+10 return a `422` "resources do not exist"). 📌 **`local155` DOES exist — and READING it, per the
+`shiseido` discipline pass 121 established, it holds `local155/local` and `local155/1`, both 0★, both
+empty, both 2025, no description and no licence. A private individual, not Teamsters Local 155.**
+

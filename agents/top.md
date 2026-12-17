@@ -10946,3 +10946,99 @@ bytes fetched from `raw.githubusercontent.com`, not on the API's SPDX field — 
 wrong five times. **The IATSE/Local 798 agreement discussed in `intel/trends.md` was NOT read in
 primary form: both hosting hosts are blocked by this session's network policy, and it is cited as
 named-not-read.**
+
+## Pass 122 (2026-12-17) — the transportation department & picture-vehicle plane: **the agent layer does not exist, and the number that says so is 0.47 %**
+
+**Plane:** the department that moves the unit between locations and supplies, dresses and drives the
+vehicles that appear on camera. Pre-registered as TOP CANDIDATE by pass 121's shelf at 10/10 true zero;
+**re-measured here at 20/20 true zero under `virgin_v9`**, against a measured denominator of **4,660**
+distinct `## `/`### ` headings. Positive controls on the same run: `market` **1,305**, `distribution`
+**293**, `VFX` **164**, `cinema` **140**, `costume` **102**, `permit` **106**, `dailies` **45**.
+
+### 🥇🥇🥇 The central number: the film-specific layer is **0.47 %** of its own plane's attention
+
+**27 repositories censused on-plane, holding 15,037★. Nine of them are film-specific, and those nine hold
+70★ between them.**
+
+| layer | repos | ★ | share of plane |
+|---|---|---|---|
+| General-purpose telematics / fleet / tachograph | 18 | **14,967** | **99.53 %** |
+| **Film-specific** | **9** | **70** | **0.47 %** |
+
+🔴 **`122-P1` HOLDS. There is exactly one film-specific repository on this plane at ≥ 20★ —
+`koosoli/OpenShotDesigner` (59★) — and it is GPL-3.0, so the count of MAINTAINED PERMISSIVE FILM-SPECIFIC
+REPOSITORIES AT ≥ 20★ IS ZERO.** 📌 **The department that controls a studio feature's single largest
+below-the-line logistics line has no open-source tool, and the gap is not narrow — it is three orders of
+magnitude down from the generic software that surrounds it.**
+
+### The film-specific layer, in full — all nine, with nothing padded
+
+| Repo | Licence (resolved) | ★ | Pushed | What it is |
+|---|---|---|---|---|
+| [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 🔴 **GPL-3.0** — `LICENSE`, **35,809 B**, sha `febe38b633f2`. **API said `NOASSERTION`** | 59 | 2026-12-14 | Production planning suite for directors, DPs, ADs and script supervisors. **The plane's only ≥ 20★ film artefact, and copyleft** |
+| [kazim-45/openframe](https://github.com/kazim-45/openframe) | **MIT** | 7 | 2026-10-22 | Pre-production suite: storyboard, shot list, characters, **locations**, mood board |
+| [opengateapp/opengate](https://github.com/opengateapp/opengate) | **GPL-3.0** | 2 | 2026-11-03 | Film production management: screenplay, breakdown, stripboard, calendar, **call sheets** |
+| [jjcxdev/callsheet](https://github.com/jjcxdev/callsheet) | 🔴 **NONE** | 1 | 2025-02-15 | Web-based call sheet generator for film and television productions |
+| [Yaser-123/SceneGuard](https://github.com/Yaser-123/SceneGuard) | **MIT** | 1 | 2026-02-01 | Production feasibility analysis — scores scenes for budget and logistics risk |
+| [imranbru99/film-production-travel-logistics](https://github.com/imranbru99/film-production-travel-logistics) | 🔴 **NONE** | 0 | 2026-11-29 | 🥇 **The closest artefact on earth to this plane: *"Gripforge Callsheet Routes"*, Laravel 13 + Filament 3, film production travel logistics — call sheets JOINED TO ROUTES.** No licence |
+| [Beautiful-Destinations/bd-travel-agent](https://github.com/Beautiful-Destinations/bd-travel-agent) | 🔴 **NONE** | 0 | 2026-05-12 | **The plane's only AGENT**: a production travel-planning plugin for Claude Code, multi-city routing. No licence |
+| [Pamf1973/pro-pocket-productions](https://github.com/Pamf1973/pro-pocket-productions) | 🔴 **NONE** | 0 | 2026-07-07 | Mobile-first logistics and budgeting for independent film producers |
+| [FotaRobertDaniel/FilmProduction-Budget-Manager_OOP_cpp](https://github.com/FotaRobertDaniel/FilmProduction-Budget-Manager_OOP_cpp) | **GPL-3.0** | 0 | 2023-01-07 | C++ logistics manager: automates cast and extra assignments. **Stale** |
+
+📌 **Read the licence column down: of nine film-specific artefacts, four have NO LICENCE FILE AT ALL, three
+are GPL, and two are MIT at 7★ and 1★. There is no permissive, maintained, load-bearing starting point.**
+🔵 **The two most on-plane artefacts in existence — `film-production-travel-logistics` and
+`bd-travel-agent` — are both 0★ and both unlicensed, which is to say the only people who have built for
+this department did not license their work.**
+
+### 🔴🔴🔴 WARNING ROW — the highest-starred "call sheet" repository on GitHub is a fake-installer front
+
+| Repo | ★ | What the metadata says | What the bytes say |
+|---|---|---|---|
+| [deploynode7930/studiobinder](https://github.com/deploynode7930/studiobinder) | **181** | *"Studiobinder — Film Production Planning Software on Windows 10/11"*; README badge reads **`License-MIT`** | 🔴 **`LICENSE` is CC BY-SA 4.0 (724 B, sha `4bb84c5ea8e9`), © "The Reference Page Contributors", and it covers *"README, scripts, button graphics, build artifacts"* — then disclaims *"not to any upstream vendor software referenced by it"*.** README's call to action is **"📀 Launch the Installer"**, pointing at a GitHub Pages site |
+
+🔴 **StudioBinder is a real commercial web SaaS with no Windows installer. This repository offers one.**
+**It ranks #1 by stars for `call sheet production` — above every genuine film tool on the plane — on an
+account named `deploynode7930`, with an anonymous "Contributors" copyright.** ⚠️ **Published as a WARNING,
+not as a tool. It is not counted in the nine film-specific repos or in the 70★.** 📌 **This is the fourth
+pass to meet this population (`118` found three such fronts in one top ten), but the first to find a
+MECHANISED DETECTOR for it:** 🥇 **the README licence BADGE contradicts the LICENSE BYTES — badge says
+MIT, file says CC BY-SA. That comparison is one `curl` and one `grep`, it needs no judgement, and it is
+now `badge_v1` in `compose/patterns.md`.** 🔵 **No code was downloaded or executed — licence and README
+bytes only, 28th consecutive pass.**
+
+### Licence metadata — **8 of 8 `NOASSERTION` repos resolved to something specific, and NOT ONE was unlicensed**
+
+🥇🥇🥇 **The strongest statement this KB has made about SPDX, and the fifth consecutive industry in which
+it misled in a decision-relevant direction:**
+
+| Repo | ★ | API | **Bytes** | Consequence |
+|---|---|---|---|---|
+| [basecamp/fizzy](https://github.com/basecamp/fizzy) | 8,350 | `NOASSERTION` | 🥇 **"O'Saasy License Agreement"**, © 2025 37signals LLC, `LICENSE.md` 1,439 B sha `ba80f19e780d` | 🔴 **SPECIES #11 — MIT-SHAPED WITH A SaaS CARVE-OUT.** Contains MIT's permission grant and warranty disclaimer **verbatim**, with **condition 2 inserted into MIT's own condition list**: no downstream recipient may offer it *"as a hosted, managed, or Software-as-a-Service product… where the primary value of the service is the functionality of the Software itself"*. **A clause-matching scanner calls this MIT. It is not OSI-conformant and a studio cannot offer it as a hosted service** |
+| [Mobile-Telematics/TelematicsApp-Android](https://github.com/Mobile-Telematics/TelematicsApp-Android) | 75 | `NOASSERTION` | 🔴 **A COMMERCIAL SERVICE CONTRACT** — 18,722 B sha `a8794850d24c`, opening *"Telematics SDK Standard license Terms&Conditions… These **Damoov Service Terms** together with the Privacy Policy"* | 🔴 **SPECIES #12 — THE LICENCE SLOT HOLDS A SERVICE AGREEMENT, NOT A LICENCE.** The repo describes itself as an *"Open-source telematics app"*. **It is not incorporable on any terms a studio would accept** |
+| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7,376 | `NOASSERTION` | **Split** — 1,966 B sha `c52bf3a138a8`: *"Portions of this software are licensed as follows"*, `docs/` carved out separately | ⚠️ **Per-path licensing. Which directory a file came from decides its terms** |
+| [odoo/odoo](https://github.com/odoo/odoo) | 56,543 | `NOASSERTION` | **LGPL-3.0** — 43,529 B sha `abc09dad5f84`, *"Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3"* | **Already censused in this KB.** Its `addons/fleet/` module is read by bytes in `verticals/solutions.md` |
+| [openremote/fleet-management](https://github.com/openremote/fleet-management) | 51 | `NOASSERTION` | **AGPL-3.0** — `LICENSE.txt` **155,036 B** sha `f8487cf5436a` | **Network copyleft: a hosted studio service triggers source disclosure** |
+| [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 59 | `NOASSERTION` | **GPL-3.0** — 35,809 B sha `febe38b633f2` | The plane's only ≥ 20★ film artefact, and not permissive |
+| [imranbru99/laravel-fleet-management](https://github.com/imranbru99/laravel-fleet-management) | 0 | `NOASSERTION` | **MIT** — 1,425 B sha `447bd72d445e`, **two copyright lines** (IMRAN Dev BD; Imran Ahmed) | **Cleanly incorporable — and by the SAME AUTHOR as the plane's closest artefact** |
+| [deploynode7930/studiobinder](https://github.com/deploynode7930/studiobinder) | 181 | `NOASSERTION` | **CC BY-SA 4.0** — 724 B sha `4bb84c5ea8e9` | See the warning row above |
+
+📌 **`NOASSERTION` meant eight different specific things and "no licence" ZERO times. Three of the eight —
+the SaaS carve-out, the service contract and the split licence — bar or complicate exactly the commercial
+use a studio engagement needs, and the SPDX field shows none of it.**
+
+### The one author who has actually built for this department
+
+🔵 **`imranbru99` ships BOTH `film-production-travel-logistics` (call sheets joined to routes) AND
+`laravel-fleet-management` (MIT, vehicles/drivers/fuel/trips).** 📌 **One developer independently
+assembled the two halves this plane needs and licensed only one of them. That is the entire global
+supply of film-transport software, and it is one person's side project.** 🔴 **No contact was made —
+see the standing policy in `compose/predictions_pass122.md`.**
+
+### What was searched and found empty, stated so the zeros are legible
+
+`film production transportation department` → **0 repositories**. `unit move film production schedule` →
+**0**. `stunt driving vehicle film` → **0**. `picture vehicle film` → **1**, and it is a UK companies-house
+document dump. `picture car film` → **1**, and it is *"a carousel of picture **car**ds"* — 🔴 **the same
+trailing-boundary defect that `virgin_v9` fixes KB-side, reproduced independently in the GitHub index.**
+

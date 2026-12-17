@@ -10,6 +10,84 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 122: **the transport plane — 27 repos, 15,037★, and 99.53 % of that mass has never heard of film**
+
+**Plane:** transportation department & picture vehicles. **Pre-registered as top candidate by pass 121 and
+taken on its first appearance** (unlike make-up, which took three). **27 repositories censused on-plane
+holding 15,037★.** Existence re-verified after writing: **30 of 30 present**, 0 renames, 0 absences, keyed
+on `repo:owner/name` with no filename guess.
+
+### The mass distribution — and it is the sharpest split this KB has measured
+
+| layer | repos | ★ | share |
+|---|---|---|---|
+| General-purpose telematics / fleet / tachograph | 18 | **14,967** | **99.53 %** |
+| **Film-specific** | **9** | **70** | **0.47 %** |
+
+🥇 **`traccar/traccar` alone = 8,354★ = 55.6 % of the plane.** Top-2 **89.9 %**, top-5 **97.1 %**.
+📌 **`122-P3` HOLDS and the publication-model rule is vindicated on its first test: infrastructural planes
+CONCENTRATE (55.6 %) where academic planes LONG-TAIL (pass 121: 15.1 %, pass 120: 31.9 %).**
+
+### 🥇🥇 The foundation is permissive — and NONE of it was on this KB's shelf
+
+🔴 **`122-P2`'s second limb FAILS: 0 of 5 foundational repos were already censused, where I sealed ≥ 2.**
+Pass 77 holds **nine** routing/VRP engines — the *optimisation mathematics*. This plane needs the
+*device, tracking and compliance* layer. **Adjacent tiers of one stack, and the shelf held exactly one.**
+🔵 **A plane is cheap only if the LAYER it needs is on the shelf, not if an adjacent pass touched its
+subject. The thesis I sealed before the census — "three quarters of the build is already specified" —
+was wrong, and the correction is published rather than quietly dropped.**
+
+| Repo | Licence | ★ | Pushed | Tier |
+|---|---|---|---|---|
+| [traccar/traccar](https://github.com/traccar/traccar) | **Apache-2.0** | **8,354** | **2026-12-17** | 1 — 200+ device protocols. **The plane's spine** |
+| [fleetbase/fleetbase](https://github.com/fleetbase/fleetbase) | 🔴 **AGPL-3.0** | **5,163** | **2026-12-17** | 1 — most complete product; network copyleft |
+| [teslamotors/fleet-telemetry](https://github.com/teslamotors/fleet-telemetry) | **Apache-2.0** | 920 | 2026-12-01 | 1 — manufacturer telemetry ingest |
+| [jugglingcats/tachograph-reader](https://github.com/jugglingcats/tachograph-reader) | 🔴 **NONE** | 95 | 2020-12-07 | 2 — **most-starred in its tier, unlicensed, dead 6 years** |
+| [traconiq/tachoparser](https://github.com/traconiq/tachoparser) | 🔴 **AGPL-3.0** | 63 | 2026-11-02 | 2 — most complete `.ddd` parser |
+| [CSS-Electronics/cancloud](https://github.com/CSS-Electronics/cancloud) | **Apache-2.0** | 59 | 2026-12-15 | 3 — CAN-bus logger platform |
+| [sapuCodes/SmartRide](https://github.com/sapuCodes/SmartRide) | **MIT** | 55 | 2026-11-03 | 3 — only permissive mobile client |
+| [openremote/fleet-management](https://github.com/openremote/fleet-management) | 🔴 **AGPL-3.0** (bytes; API said `NOASSERTION`) | 51 | 2026-11-30 | 1 |
+| [RobDeGeorge/OCTAVE](https://github.com/RobDeGeorge/OCTAVE) | 🔴 **GPL-3.0** | 49 | 2026-11-28 | 3 |
+| [Syax89/DDDTachograph_Reader](https://github.com/Syax89/DDDTachograph_Reader) | **MIT** | 21 | **2026-12-12** | 2 — decoding **+ signature verification** |
+| [way-platform/tachograph-go](https://github.com/way-platform/tachograph-go) | **MIT** | 18 | 2026-10-14 | 2 — cleanest permissive `.ddd` library |
+| [Velli20/Tachograph](https://github.com/Velli20/Tachograph) | **MIT** | 14 | 2020-09-17 | 2 — stale |
+| [kuznetsovin/go_tachograph_card](https://github.com/kuznetsovin/go_tachograph_card) | 🔴 **NONE** | 21 | 2019-09-19 | 2 — stale |
+| [assettrackhq/routly](https://github.com/assettrackhq/routly) | 🔴 **AGPL-3.0** | 7 | **2026-12-17** | 1 — new, moving fast |
+| [assettrackhq/awesome-telematics](https://github.com/assettrackhq/awesome-telematics) | **CC0-1.0** | 2 | 2026-12-15 | 3 — **CC0 index of the whole plane** |
+| [nugget/shadetree](https://github.com/nugget/shadetree) | **Apache-2.0** | 0 | 2026-12-14 | 1 — permissive, schema-first, no traction |
+| [imranbru99/laravel-fleet-management](https://github.com/imranbru99/laravel-fleet-management) | **MIT** (1,425 B, 2 copyright lines; API said `NOASSERTION`) | 0 | 2026-10-29 | 1 — **same author as the plane's closest film artefact** |
+| [Mobile-Telematics/TelematicsApp-Android](https://github.com/Mobile-Telematics/TelematicsApp-Android) | 🔴 **COMMERCIAL SERVICE TERMS — species #12** | 75 | 2026-09-22 | ⛔ not incorporable |
+
+📌 **Tier 2's licensing hygiene runs OPPOSITE to pass 121's plane: here the two MIT libraries are the
+NEWEST (Oct and Dec 2026) and the unlicensed ones are the OLDEST. On the make-up plane, capability and
+commercial usability were inversely correlated; on this one they are aligned and improving.**
+
+### 🔴 The film-specific nine, and why none of them is a starting point
+
+Four have **no licence file at all**, three are **GPL**, and the two MIT ones hold **7★ and 1★**. The two
+closest to this department —
+[imranbru99/film-production-travel-logistics](https://github.com/imranbru99/film-production-travel-logistics)
+(*"Gripforge Callsheet Routes"*, Laravel 13 + Filament 3 — **call sheets joined to routes**, the exact
+join this plane needs) and
+[Beautiful-Destinations/bd-travel-agent](https://github.com/Beautiful-Destinations/bd-travel-agent)
+(a production travel-planning agent for Claude Code, multi-city routing) — are **both 0★ and both
+unlicensed.** Full table with licences in `agents/top.md`.
+
+🔴 **Excluded from the census and published as a warning: `deploynode7930/studiobinder` (181★) — a
+fake-installer front whose README badge claims `License-MIT` while its `LICENSE` is CC BY-SA 4.0 ©
+"The Reference Page Contributors", offering a Windows "installer" for a web-only SaaS. Caught by
+`badge_v1`: badge-vs-bytes disagreement, one `curl` and one `grep`.**
+
+### Zeros, with their positive controls beside them so they are legible
+
+`film production transportation department` **0** · `unit move film production schedule` **0** ·
+`stunt driving vehicle film` **0** · `movie production management open source` **2** ·
+`film production logistics` **8** · `callsheet in:name` **166** (mostly non-film: power-dialer CRMs, API
+call definitions, a Tauri day-board) · `crew travel production` **4**, none on-plane.
+**CJK under `cjk_v1`:** `촬영차량` **TRUE 0** · `撮影車両` 2 → ~0 on-plane · `劇用車` 3 → ~0 on-plane ·
+`剧组车辆` 4 → ~0 on-plane · **controls `车辆管理系统` 950, `自動車管理` 26, `車両管理システム` 14.**
+
+
 ## 2026-12-17 — pass 121: **the make-up plane — 25 repos, 5,798★, and less than half of that mass is shippable**
 
 **Plane:** make-up, hair & prosthetics — its third shelving and first census. **26 repositories

@@ -14362,3 +14362,107 @@ transfer **to defeat face recognition or to poison training data.** 📌 **The p
 performer-likeness-protection capability that nobody filed under make-up — and likeness is the industry's
 live labour dispute.** ⚠️ **Explicitly dual-use: the same code that shields a performer's face defeats a
 verification system. Published with the defensive use named and the offensive use flagged.**
+
+## Pass 122 (2026-12-17) — trends on the transportation & picture-vehicle plane: **the binding constraint is driving-time law, and the Official Journal is unreachable from here**
+
+### 1. 🥇🥇🥇 `T122-1` — THE PLANE'S CONSTRAINT IS NOT SOFTWARE AND NOT LICENSING: IT IS HOURS BEHIND THE WHEEL
+
+**`122-P7` HOLDS.** Sealed before the census: *"the binding constraint is DRIVING-TIME LAW, and at least
+one jurisdiction carries an explicit film/TV derogation."* Measured:
+
+- **EU Regulation (EC) No 561/2006** governs driving times, breaks and rest periods, enforced through the
+  **digital tachograph**. **Article 13(1)(h)** lists, among vehicles a Member State *may* exempt, those
+  *"used in connection with… radio and television broadcasting"*.
+- 🥇 **So the derogation EXISTS, and its shape is the finding: it is NATIONAL DISCRETION, NOT A UNION-WIDE
+  CARVE-OUT.** Member States *may* exempt Article 13(1) vehicles; whether they have, and whether a drama
+  production's camera trucks count as *"broadcasting"* as against a news unit's, **is decided per country
+  and is not answerable from the Regulation's text alone.**
+- 📌 **Consequence for an engagement, and it is the opposite of the usual AI-regulation story: compliance
+  here is not about the model, it is about whether the vehicle is in scope at all. A pan-European shoot
+  can cross a border and change tachograph regime mid-unit-move.** 🔵 **That is a scheduling constraint
+  expressible in software, and it is precisely what the plane's permissive `.ddd` libraries
+  (`way-platform/tachograph-go`, `Syax89/DDDTachograph_Reader`, both MIT) exist to read.**
+- 🔴 **DECLARED LIMIT, AND IT IS SEVERE: `eur-lex.europa.eu` IS BLOCKED AT THIS SESSION'S AGENT PROXY
+  (`connect_rejected, HTTP 403`). The Article 13(1)(h) text above comes from secondary summaries of
+  consolidated EUR-Lex versions, NOT from the Official Journal.** The healthcare sibling pass ordered
+  *"contrast against the Official Journal before putting it in a contract"* — **here the Official Journal
+  cannot be opened at all. Do not put this in a contract without reading 02006R0561 directly.**
+- **United States:** FMCSA hours-of-service rules reach commercial motor vehicles; the plane's open ELD
+  tooling is **entirely unlicensed and hobbyist** (`fedhako7/electronic-logging-device`,
+  `Raymond9734/trucking-logistics-app`, `Zion-support/driver-hours-compliance`,
+  `DorothyMartha/eld-trip-planner` — **0–3★ each, not one with a licence file**). ⚠️ **No film-specific
+  FMCSA exemption was located, and its absence is reported as unmeasured rather than as absence.**
+
+### 2. 🥇🥇 `T122-2` — THE LABOUR INSTRUMENT IS REAL, IT IS NORTH AMERICAN, AND IT JUST DEFERRED AI FOR THREE YEARS
+
+**`122-P6`'s NA limb holds.** This department is **unionised to a degree no other plane in this KB has
+matched**:
+
+- **Teamsters Local 399** (Hollywood) covers studio drivers. A **2026** studio agreement was reached after
+  roughly six weeks of negotiation. 🥇 **The decision-relevant term, and it is an absence: reporting states
+  that AI *"may come back as a bargaining subject in three years, when the technology is further along."*
+  ⇒ The transportation department has NO AI PROVISION in its current studio agreement, and the parties
+  agreed to revisit rather than to regulate.** 🔵 **For a studio engagement that is a window, not a
+  blocker — and it is a dated window.**
+- **Commercials:** Local 399 members ratified three-year AICP agreements effective **1 July 2026** —
+  **Drivers by 94.12 %**, **Locations by 96.90 %** — with increases of **4 % (from 28 June 2026), 3.5 %
+  (from 4 July 2027) and 3 %**.
+- 🔴 **NOT READ IN PRIMARY FORM, AND THE REASON IS THE ENVIRONMENT, NOT THE RESEARCH:** the agreements
+  themselves sit on `ht399.org` and `amptp.org`, **both refused at the agent proxy with
+  `connect_rejected, HTTP 403`**. **Every figure in this section is from secondary trade reporting.**
+  📌 **Pass 121 recorded `amptp.org` as *"does not resolve"*; it resolves and is REFUSED. A dead host needs
+  a different source; a refused host needs a settings change. Pass 121's debt #1 is therefore not a
+  research debt at all.**
+
+### 3. 🥇 `T122-3` — CANADA, PROBED FOR THE FIRST TIME IN SIX INDUSTRIES, HAS THE BROADEST SINGLE CERTIFICATION ON THE PLANE
+
+Pass 121 debt #5 discharged. **Teamsters Local 155 covers eight divisions of British Columbia's film
+industry: drivers, catering, mechanics, marine personnel, security, animal handlers and wranglers, and
+miscellaneous** — **this plane's entire scope, plus pass 121's shelved animal-wrangling candidate, under
+one certification**, within the **BC Council of Film Unions** (2025–2028 MOA). 🔴 **The Teamsters Local
+362 / CMPA master agreement ran April 2023 – March 2026; its renewal could NOT be confirmed because
+`cmpa.ca`, `icg669.com`, `teamsters.ca` and `negotech.service.canada.ca` are all blocked. Reported as
+UNVERIFIED, not as lapsed.** 📌 **Canada is the one jurisdiction that publishes collective agreements
+through a GOVERNMENT portal (NEGOTECH) rather than through private association sites — so it is the
+region where this plane's labour instrument is in principle citable from a primary source, and the only
+reason it is not cited here is the proxy.**
+
+### 4. 🥇 `T122-4` — INDIA HAS THE PLANE'S ONLY GOVERNMENT PLATFORM AND ITS ONLY HARD PUBLIC NUMBER
+
+Pass 121 debt #4 discharged — **probed rather than quietly omitted, and it was not empty**:
+
+- **India Cine Hub**, operated by the **NFDC**, is a national portal for applying for shoot permissions —
+  **the only government-run production-logistics platform located on this plane in any region.**
+- 🥇 **Western Railway reported ₹1.72 crore in revenue from film and advertisement shoots on its premises
+  between 1 April 2025 and 15 February 2026** — **a transport authority publishing its own film income.
+  That is the best number type this plane produced anywhere: not a vendor forecast, an operator's receipt.**
+- **Operationally:** large Indian shoots plan transport as *"a set of grids, not one fleet"*; on
+  *Dhurandhar*, **police vans built by modifying Gypsies could not legally be driven to the location** and
+  had to be transported — **a picture-vehicle constraint that is a transport-law problem, which is this
+  whole plane in one anecdote.**
+- ⚠️ **No Hindi/Tamil/Telugu-language repository search returned an on-plane artefact. India contributes
+  the plane's institutions and none of its code.**
+
+### 5. 🔴 `T122-5` — THE EVIDENCE BASE OF THIS PLANE IS SECONDARY IN ALL FOUR REGIONS, BY ENVIRONMENT
+
+**Eight hosts refused at the agent proxy this pass** — `amptp.org`, `www.amptp.org`, `ht399.org`,
+`local798.net`, `teamsters.ca`, `cmpa.ca`, `icg669.com`, `negotech.service.canada.ca` — **plus
+`eur-lex.europa.eu`.** 📌 **Both sides of this plane's bargaining table and the primary text of its
+governing regulation are unreadable from here.** 🔴 **This is the KB's "evidence monoculture" concern in
+its hardest form yet: on the make-up plane only NA and EMEA rested on a regulator's own instruments;
+on this plane NO REGION DOES, and the cause is not research effort but a network allowlist. Declared, not
+worked around.**
+
+### 6. `T122-6` — WHAT THE INDUSTRY PRESS SAYS ABOUT THIS PLANE, WHICH IS THAT IT SHOULD DISAPPEAR
+
+The 2026 trend literature does not discuss transport tooling; it discusses **transport avoidance**. LED
+volume stages are described as letting producers *"avoid the logistics and risks of extreme locations"*,
+and one analysis projects AI reducing *"travel, accommodation, and equipment transport costs"* for fully
+digital films. ⚠️ **Both are forecasts, not measurements, and one is a vendor-adjacent blog.** 🔵 **The
+honest reading for a studio: virtual production shifts transport spend, it does not remove it — a volume
+stage still requires crew, catering and equipment movement, and the department's unionised scope
+(`T122-2`, `T122-3`) does not shrink because the backdrop is synthetic.** 📌 **A measured counterweight
+to the "AI removes logistics" claim exists and it is Indian: Western Railway's ₹1.72 crore of shoot
+revenue in 2025–26 is physical productions paying a transport authority for access, growing, in the same
+year the forecasts say transport is being designed out.**
+

@@ -9,6 +9,113 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 122: **the department with no software, and the pass where `NOASSERTION` meant eight different things and "unlicensed" none of them**
+
+**Plane:** **transportation department & picture vehicles** — the unit's movement between locations, and
+the vehicles that appear on camera. The art department's fourth limb after costume (119), make-up (121)
+and the festival circuit (120) is not an art department limb at all; it is **logistics**, and this is the
+first operations plane this KB has taken since pass 116's permitting limb.
+**Pre-registered as TOP CANDIDATE by pass 121 at 10/10 zero; re-measured at 20/20** under the new
+`virgin_v9`, against a **measured** denominator of **4,660** headings (pass 121: 4,623; pass 120: 4,604 —
+**three consecutive measured values, so "0 of N" is comparable across passes for the first time**).
+
+🥇🥇🥇 **HEADLINE 1 — THE FILM-SPECIFIC LAYER IS 0.47 % OF ITS OWN PLANE.** 27 repos censused on-plane
+holding **15,037★**; the **nine** film-specific ones hold **70★**. **Zero are permissive, maintained and
+≥ 20★** — the only film artefact above 20★ is `koosoli/OpenShotDesigner` (59★) and it is **GPL-3.0**
+(resolved from 35,809 bytes; the API said `NOASSERTION`). 📌 **The two most on-plane artefacts in
+existence are `imranbru99/film-production-travel-logistics` ("Gripforge Callsheet Routes" — call sheets
+joined to routes) and `Beautiful-Destinations/bd-travel-agent` (a production travel-planning plugin for
+Claude Code). Both are 0★ and BOTH ARE UNLICENSED.**
+
+🥇🥇🥇 **HEADLINE 2 — `NOASSERTION` RESOLVED TO EIGHT DIFFERENT SPECIFIC THINGS AND TO "NO LICENCE" ZERO
+TIMES, AND TWO OF THEM ARE SPECIES NEW TO THIS KB.** Fifth consecutive industry in which SPDX misled in a
+decision-relevant direction. 🔴 **Species #11, MIT-SHAPED WITH A SaaS CARVE-OUT:** `basecamp/fizzy`
+(**8,350★**) ships an *"O'Saasy License Agreement"* that reproduces MIT's permission grant and warranty
+disclaimer **verbatim** and inserts **one numbered condition into MIT's own condition list** — no hosting
+it as a competing SaaS. **A clause-matching scanner calls it MIT; it is not OSI-conformant.** 🔴 **Species
+#12, THE LICENCE SLOT HOLDS A SERVICE CONTRACT:** `Mobile-Telematics/TelematicsApp-Android` (75★) calls
+itself *"Open-source telematics app"* and its `LICENSE` is 18,722 B of **Damoov Service Terms** — a
+commercial agreement, not a grant. **Not incorporable on any terms.**
+
+🥇🥇🥇 **HEADLINE 3 — THE #1 "CALL SHEET" REPO ON GITHUB IS A FAKE-INSTALLER FRONT, AND THIS PASS FOUND A
+ONE-COMMAND DETECTOR FOR THE CLASS.** `deploynode7930/studiobinder` (**181★**, above every genuine film
+tool on the plane) advertises *"Film Production Planning Software on Windows 10/11"* with a README badge
+reading **`License-MIT`**, while its `LICENSE` is **CC BY-SA 4.0** © *"The Reference Page Contributors"*,
+scoped to *"README, scripts, button graphics, build artifacts"*, and its call to action is
+**"📀 Launch the Installer"** — for a product that is a web SaaS with no installer. 🥇 **`badge_v1`: compare
+the README licence BADGE against the LICENSE BYTES. Badge-vs-bytes disagreement is a mechanical,
+judgement-free signal, and it fired on the first repo it was pointed at.** ⚠️ Published as a warning row;
+excluded from the nine and from the 70★. **No code downloaded or executed.**
+
+🥇🥇 **HEADLINE 4 — THE PUBLICATION-MODEL RULE IS VINDICATED ON ITS FIRST TEST, FROM TWO DIRECTIONS AT
+ONCE, AFTER TWO CONSECUTIVE FAILURES IN THE SAME DIRECTION.** Pass 121 (`121-O4`) pre-registered: predict
+★ concentration from the plane's **publication model** — infrastructural → concentrated, academic →
+long-tailed. **Sealed this pass as INFRASTRUCTURAL ⇒ > 40 %. Measured: `traccar/traccar` holds 55.6 %**
+(top-2 **89.9 %**, top-5 **97.1 %**), against pass 120's 31.9 % and pass 121's 15.1 % on academic ground.
+📌 **And the rule's SECOND limb confirms independently: the DOI probe (`arxiv` OR `10\.[0-9]{4,}/`)
+returns 0 of 8 on this plane, where pass 121's academic plane returned 5 of 7.** 🔵 **One rule, two
+instruments, same verdict — the inherited "every plane has one dominant artefact" intuition is now
+properly scoped to infrastructure.**
+
+🥇🥇 **HEADLINE 5 — `fleet` IS CAPTURED BY THIS KB'S OWN VOICE, WHICH IS A CONTAMINATION SPECIES THAT GETS
+WORSE THE LONGER THIS KB RUNS.** `fleet` reads **642 lines and 106 headings**, and **498 of 642 are the
+literal strings "this fleet" / "the fleet"** — meaning *this agent fleet*, the instrument doing the
+measuring. **Exactly 2 of 642 are vehicle-sense.** 🥇 **Species #10, SELF-REFERENTIAL CORPUS VOCABULARY:
+the collision is with the MEASURER'S OWN JARGON, not with another field — so it is invisible to every
+instrument that greps this KB to ask whether a plane is virgin, and it compounds with every pass.**
+📌 **And the same token is contaminated GITHUB-side by a THIRD, unrelated field: `fleet in:name` is 8 of
+10 IT/device/Kubernetes management (`fleetdm`, `rancher/fleet`, `coreos/fleet`, Estimote beacons,
+`kolide`, `PaddleFleetX`). One word, three incompatible domains.**
+
+🔴 **HEADLINE 6 — THE WORST PROBE WORD IN THIS INDUSTRY IS THE INDUSTRY'S OWN HEAD NOUN.** `122-P8` held
+19 of 19, and the mechanism is that **every single apparent film hit in the substrate READMEs was the
+DEPLOYMENT sense of `production`** (*"run production workloads"*, *"Swagger UI in production"*,
+*"docker-compose.prod.yml"*). **False-positive rate: 100 %.** `production` joins `fleet`, `transport`,
+`vehicle`, `cosmetic` and `flat` on the unusable list.
+
+🔴 **HEADLINE 7 — EVERY PRIMARY LABOUR AND LEGAL SOURCE ON THIS PLANE IS BLOCKED, IN ALL FOUR REGIONS, AND
+PASS 121 MISDIAGNOSED WHY.** `122-P13` holds and is wider than sealed. **Eight hosts refused at the agent
+proxy with `connect_rejected, HTTP 403 — this session's network settings don't allow this host`:**
+`amptp.org`, `www.amptp.org`, `ht399.org`, `local798.net`, `teamsters.ca`, `cmpa.ca`, `icg669.com`,
+`negotech.service.canada.ca` — **and `eur-lex.europa.eu`, the EU's own Official Journal.** 📌 **Pass 121
+recorded amptp.org as *"does not resolve"*, i.e. a DNS failure. It is not: it is an ALLOWLIST REFUSAL. The
+distinction decides the remedy — a dead host needs another source, a refused host needs a settings
+change.** 🔴 **Consequence stated plainly: both sides of this plane's bargaining table (the employers'
+association and the union) and the primary text of its governing regulation are unreadable from here, so
+EVERY labour and regulatory claim below is SECONDARY-SOURCED BY ENVIRONMENT CONSTRAINT, not by choice.**
+
+🥇 **HEADLINE 8 — CANADA IS PROBED FOR THE FIRST TIME IN SIX INDUSTRIES, AND IT IS NOT THIN HERE.**
+Pass 121 debt #5 discharged. **Teamsters Local 155 covers eight divisions of British Columbia's film
+industry — drivers, catering, mechanics, marine personnel, security, and animal handlers and wranglers —
+which is this plane's entire scope under one certification**, within the BC Council of Film Unions
+(2025–2028 MOA). 🔴 **The Local 362 / CMPA master agreement ran April 2023 – March 2026 and its renewal
+could not be confirmed: the agreement text is on `cmpa.ca` and `negotech.service.canada.ca`, both blocked.
+Declared as unverified, not reported as lapsed.**
+
+🥇 **HEADLINE 9 — INDIA IS PROBED, AND IT HAS THE PLANE'S ONLY GOVERNMENT PERMITTING PLATFORM AND ITS ONLY
+HARD PUBLIC REVENUE NUMBER.** Pass 121 debt #4 discharged, named rather than quietly omitted.
+**India Cine Hub**, run by the **NFDC**, is a national shoot-permission portal; **Western Railway reported
+₹1.72 crore from film and advertisement shoots on its premises between 1 April 2025 and 15 February
+2026** — a transport authority publishing its own film revenue, which is the best number type this plane
+produced anywhere. 📌 **And the plane's sharpest operational anecdote is Indian: on *Dhurandhar*, police
+vans built by modifying Gypsies could not legally be driven to the location and had to be transported.**
+
+**Instrument changes this pass:** 🥇 **`virgin_v9`** — `\b` at **both** ends of a probe phrase, forced by a
+defect found mid-probe: `picture car` read **5** and was *"the picture **car**ries information"* ×5;
+`camera car` read **1** (*"camera **car**d"*); `unit move` read **1** (*"unit **move**d three places"*).
+**Under `v9`, 20/20 true zero.** 🔵 **The defect was MINE and pass 121's shelf was RIGHT — reported because
+`car` is a prefix of `card`, `cargo`, `carriage` and `carries`.** 🥇 **`badge_v1`** (above). 🥇 **`cjk_v1`
+TRANSFERRED OUT OF SAMPLE:** pass 121 named `Dujltqzv/Some-Many-Books` and `cirosantilli/*` as the CJK
+soup repos to subtract, and they rank **#1 on 5 of 8** probes on this completely unrelated plane.
+**After subtraction: `劇用車` (the real Japanese term for picture car) ≈ 0 on-plane, `촬영차량` TRUE ZERO,
+`剧组车辆` ≈ 0 — while the generic `车辆管理系统` returns 950 and `自動車管理` 26, so the instrument is
+demonstrably alive.**
+
+**Scorecard: 10 hold · 1 FAILS · 2 PARTIAL** — see `compose/predictions_pass122.md`. 🔴 **The failure
+(`122-P10`) is the most valuable line of the pass: this KB's existence gate reported `comfyanonymous/ComfyUI`
+ABSENT while `Comfy-Org/ComfyUI` carries 151,693★.**
+
+
 ## 2026-12-17 — pass 121: **the pass where `NOASSERTION` meant NO COMMERCIAL USE five times on one plane, and the shelf's own CJK verdict was overturned**
 
 **Plane:** **make-up, hair & prosthetics (SFX make-up)** — the art department's fourth limb, after

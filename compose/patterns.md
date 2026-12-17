@@ -18054,3 +18054,133 @@ yields a real finding instead: Japan and Korea publish NO open SFX make-up code 
 working positive control beside it, not an absence of effort.** 📌 **The general lesson is the one this KB
 keeps re-earning from a new direction: when an instrument returns noise, identify the NOISE SOURCE before
 condemning the instrument. Pass 120 inferred a property of the language; the cause was one repository.**
+
+## Pattern 168 — The tachograph-aware unit-move planner (pass 122, the transportation & picture-vehicle plane)
+
+**The only proposition on this plane with a statutory hook, permissive libraries beneath it, and a join
+that nothing in open source has made.** Named repos, named licences, named wiring.
+
+### The stack, bottom to top — every licence resolved from BYTES this pass
+
+| layer | repo | licence | why this one |
+|---|---|---|---|
+| **Device ingest** | [traccar/traccar](https://github.com/traccar/traccar) | **Apache-2.0** | 200+ tracker protocols, pushed 2026-12-17, **55.6 % of the plane's ★**. Whatever box is in the truck, it already speaks to this |
+| **Driving-time evidence** | [way-platform/tachograph-go](https://github.com/way-platform/tachograph-go) (**MIT**, Go SDK) **or** [Syax89/DDDTachograph_Reader](https://github.com/Syax89/DDDTachograph_Reader) (**MIT**, decode **+ signature verification**) | **MIT** | The `.ddd` file is the EVIDENTIARY artefact of Regulation 561/2006. **Pick `Syax89` when the record must be admissible — it verifies signatures; pick `way-platform` when you only need to read** |
+| **Vehicle cost & contracts** | [odoo/odoo](https://github.com/odoo/odoo) `addons/fleet` | **LGPL-3.0** (43,529 B, sha `abc09dad5f84`) | Leasing, insurance, services, cost-per-vehicle already modelled. **LGPL is the friendliest copyleft on the plane — link, don't fork** |
+| **Routing** | pass 77's tier: [VROOM-Project/vroom](https://github.com/VROOM-Project/vroom) (**BSD-2-Clause**) or [PyVRP/PyVRP](https://github.com/PyVRP/PyVRP) (**MIT**) | permissive | 🥇 **Already on this KB's shelf from pass 77 — the one layer that was** |
+| **The film layer** | 🔴 **WRITE IT** | — | Nothing models it. See below |
+
+### 🔴 The three objects you must write, because nothing in open source models them
+
+`122-P8` held **19 of 19**: every apparent film reference in the substrate READMEs was the *deployment*
+sense of "production". So the film layer is greenfield, and it is exactly three objects:
+
+1. **The unit move** — a scheduled relocation of the whole unit between locations, with a window, a
+   convoy composition, and a dependency on the shooting schedule. **Not a "route": a route has stops, a
+   unit move has a CALL TIME it must not breach.**
+2. **The driver call time** — derived from the call sheet, and the object where the two bodies of law
+   meet: the **call sheet** sets when a driver is needed, **Regulation 561/2006** sets how long they may
+   then drive, and the **union agreement** sets what they are paid for the gap. 🥇 **This is the join. It
+   is the whole value of the build.**
+3. **The picture vehicle as a dressed prop** — a vehicle with continuity state (period dressing, plates,
+   damage, hero/supporting/background role) that must match across non-consecutive shooting days.
+   **Closer to pass 119's costume continuity than to anything in fleet software.**
+
+### Wiring
+
+```
+call sheet  ──►  unit move  ──►  VROOM/PyVRP           (convoy order, permissive)
+    │                 │
+    │                 └──────►  traccar                (actual position, Apache-2.0)
+    │                                │
+    └──►  driver call time  ◄─────────┘
+                 │
+                 ├──►  tachograph-go / DDDTachograph_Reader   (.ddd driving-time evidence, MIT)
+                 └──►  Odoo addons/fleet                      (cost per vehicle-day, LGPL-3.0)
+
+picture vehicle (continuity state)  ──►  scene/day matrix  ──►  dressing & plate checklist
+```
+
+### 🔴 The licence rules that govern this recipe — read them before quoting
+
+- ⛔ **`fleetbase/fleetbase` and `openremote/fleet-management` are AGPL-3.0.** Internal studio deployment
+  is fine. **A hosted multi-tenant studio offering triggers network copyleft — legal sign-off first.**
+- ⛔ **`basecamp/fizzy` (8,350★) is NOT MIT** despite containing MIT's grant verbatim: its **"O'Saasy
+  License Agreement"** bars offering it as a hosted/managed/SaaS product (**species #11**).
+- ⛔ **`Mobile-Telematics/TelematicsApp-Android` is not usable at all** — its `LICENSE` slot holds
+  **Damoov's commercial service terms**, not a grant (**species #12**).
+- ⛔ **`jugglingcats/tachograph-reader` (95★)** — the most-starred tachograph repo — **has no licence file
+  and has been dead since 2020.** Do not build on it, however tempting its star count.
+- ✅ **Clean to incorporate:** `traccar` (Apache-2.0), both MIT `.ddd` libraries, `PyVRP` (MIT), `vroom`
+  (BSD-2), `teslamotors/fleet-telemetry` (Apache-2.0), `nugget/shadetree` (Apache-2.0),
+  `imranbru99/laravel-fleet-management` (MIT), `assettrackhq/awesome-telematics` (CC0-1.0).
+
+### Regional variants — because the axes are in different places (`intel/market.md`)
+
+- **EMEA:** the tachograph limb is the PRODUCT. Art. 13(1)(h) is a **national discretion**, so the planner
+  must carry a per-country in-scope/out-of-scope flag and re-evaluate at each border crossing.
+  🔴 **Read 02006R0561 on EUR-Lex directly — it is proxy-blocked here and this KB has only secondary text.**
+- **North America:** sell it as **compliance evidence and budget defence**, never as headcount reduction.
+  AI was explicitly **deferred three years** in the 2026 studio agreement; there is no governing provision,
+  which is exposure rather than permission.
+- **APAC / India:** the valuable join is **India Cine Hub (NFDC) permission → unit move**. The institutions
+  exist, the software does not. The *Dhurandhar* modified-Gypsy case is the canonical requirement: a
+  picture vehicle that **may not legally be driven to its own location**.
+- **LATAM:** co-production transport across Brazil's 13 bilateral agreements. 🔴 **No LATAM driving-time
+  instrument was verified — do not assume a 561/2006 analogue exists.**
+
+---
+
+## Pattern 169 — `badge_v1`: catch a fake-installer front with one `curl` and one `grep` (pass 122)
+
+**Found by pointing it at the highest-starred "call sheet" repository on GitHub, which turned out to be a
+fake-installer front for a product that has no installer.**
+
+**The predicate:** compare the licence the README **BADGE** claims against the licence the **LICENSE BYTES**
+state. Disagreement is a mechanical, judgement-free signal.
+
+```
+curl -fsS https://raw.githubusercontent.com/OWNER/REPO/main/README.md | grep -oE 'License-[A-Za-z0-9.+-]+'
+curl -fsS https://raw.githubusercontent.com/OWNER/REPO/main/LICENSE  | head -c 200
+```
+
+**First firing — `deploynode7930/studiobinder` (181★):** badge says **`License-MIT`**; `LICENSE` is
+**CC BY-SA 4.0**, 724 B, sha `4bb84c5ea8e9`, © *"The Reference Page Contributors"*, scoped to *"README,
+scripts, button graphics, build artifacts"* and disclaiming *"any upstream vendor software referenced by
+it"*. README's call to action: **"📀 Launch the Installer."**
+
+📌 **Why badge-vs-bytes works where star count and recency fail: a front must ADVERTISE legitimacy
+(hence an MIT badge) while its actual LICENSE file describes what the repository really is (a page of
+links). The deception lives in the gap, and the gap is two HTTP requests wide.** 🔵 **Corollaries worth
+checking together: a `Type-Reference` badge, an anonymous "Contributors" copyright, a GitHub Pages
+"installer" for a web-only SaaS, and a star count out of all proportion to the commit history.**
+⚠️ **Not a malware verdict on its own — it is a STOP-AND-READ trigger. No code was downloaded or executed
+to produce this finding; licence and README bytes only.**
+
+---
+
+## Pattern 170 — `virgin_v9` and the unusable-token list (pass 122)
+
+🥇 **`virgin_v9`: apply `\b` at BOTH ends of a probe phrase.** `virgin_v3` anchored only the start, which
+on a plane whose head noun is `car` produced three false positives in twenty probes: `picture car` → 5,
+all *"the picture **car**ries information the sound does not"*; `camera car` → 1, *"copy a camera
+**car**d"*; `unit move` → 1, *"the unit **move**d three places"*. **Under `v9`: 20/20 true zero.**
+🔵 **`car` is a prefix of `card`, `cargo`, `carriage` and `carries` — four of the commonest words in a
+media corpus.**
+
+### 🔴 The unusable-token list, consolidated — probes that read as coverage and mean nothing
+
+| token | reads | what it actually is | species |
+|---|---|---|---|
+| **`production`** | everywhere | 🔴 **19 of 19 hits were the DEPLOYMENT sense** (*"run production workloads"*, *"Swagger UI in production"*). **100 % false-positive rate, and it is this INDUSTRY'S OWN HEAD NOUN** | #1 homograph, worst case |
+| **`fleet`** | 642 lines / 106 headings | 🥇 **498 of 642 are literally *"this fleet"* / *"the fleet"*** — the measuring instrument's own jargon. **2 of 642 vehicle-sense** | 🥇 **#10 SELF-REFERENTIAL CORPUS VOCABULARY** |
+| `transport` | 12 headings | all 12 the NETWORK sense (transport stream, ST 2110, QUIC, *light transport*) | #1 homograph |
+| `vehicle` | 1 heading | radio audience measurement (*"Receiver and vehicle counts"*) | #1 homograph |
+| `cosmetic` | 21 | the English adjective | #1 homograph |
+| `flat` | — | set-construction sense unusable | #1 homograph |
+
+🥇 **Species #10 is new and it is the one that compounds: every other contamination species places the
+collision in SOME OTHER FIELD, so it is stable. This one places it in THIS CORPUS, so it grows with every
+pass — and it is invisible to exactly the instrument that greps the KB to ask whether a plane is virgin.**
+📌 **`pass`, `plane`, `shelf`, `register` and `probe` are now equally unusable for the same reason.**
+

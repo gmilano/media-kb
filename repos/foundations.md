@@ -11999,3 +11999,80 @@ recurred in 37 files.**
   coverage is the actual problem and nothing on this plane addresses temporal consistency.
 - 🔴 **No standards body and no guild has an open artefact** (`121-P12`, held — and `shiseido` on GitHub
   is a private individual's 2016 coursework, not the cosmetics company; see `intel/market.md`).
+
+## Pass 122 (2026-12-17) — foundations for the transportation & picture-vehicle plane: **the foundation is real, mature and permissive, and NONE of it was on this KB's shelf**
+
+🔴 **`122-P2` SPLITS, AND ITS SECOND LIMB FAILS — the failure is the more useful half.** Sealed:
+*"≥ 3 of the 5 foundational repos are general-purpose fleet/telematics code"* ✅ **holds 5 of 5**; and
+*"≥ 2 of them are ALREADY ON THIS KB'S SHELF from pass 77"* 🔴 **FAILS — measured 0 of 5.**
+
+📌 **The diagnosis, which corrects the thesis I sealed before the census.** `seal_v2` found pass 77's nine
+routing engines (`graphhopper`, `valhalla`, `VROOM`, `jsprit`, `PyVRP`, `timefold-solver`,
+`itinero/routing`, plus GPL `openrouteservice` and `pgrouting`) and I concluded *"three quarters of the
+build is already specified on this KB's own shelf."* **That was wrong.** Pass 77 censused the
+**optimisation mathematics** — solvers that answer *"what order should the stops go in"*. This plane needs
+the **device, tracking and compliance layer** — *"where is the truck, who drove it, and for how long"*.
+🔵 **Same stack, adjacent tiers, and the KB held exactly one of them. A plane is not cheap because an
+adjacent pass touched its subject; it is cheap only if the LAYER it needs is on the shelf.**
+
+### Tier 1 — the tracking and fleet platforms (the layer that must run continuously)
+
+| Repo | Licence | ★ / forks | Pushed | Note |
+|---|---|---|---|---|
+| [traccar/traccar](https://github.com/traccar/traccar) | **Apache-2.0** | **8,354★** | **2026-12-17** | 🥇 **The plane's dominant artefact: 200+ device protocols, self-hosted or managed. 55.6 % of all on-plane ★ by itself.** Permissive, active today, and the one piece of this plane that needs no justification |
+| [fleetbase/fleetbase](https://github.com/fleetbase/fleetbase) | 🔴 **AGPL-3.0** | **5,163★** | **2026-12-17** | Modular "logistics and supply chain operating system" — the most complete product on the plane. **Network copyleft: hosting it for a studio triggers disclosure. Internal use is fine; a hosted studio offering is a legal conversation** |
+| [teslamotors/fleet-telemetry](https://github.com/teslamotors/fleet-telemetry) | **Apache-2.0** | **920★** | 2026-12-01 | Vehicle telemetry ingest server from the manufacturer. Permissive, narrow, and the cleanest reference implementation of high-volume vehicle event intake |
+| [openremote/fleet-management](https://github.com/openremote/fleet-management) | 🔴 **AGPL-3.0** (155,036 B, sha `f8487cf5436a`; **API said `NOASSERTION`**) | 51★ | 2026-11-30 | Fleet/telematics layer over the OpenRemote IoT platform. Same AGPL constraint as Fleetbase |
+| [assettrackhq/routly](https://github.com/assettrackhq/routly) | 🔴 **AGPL-3.0** | 7★ | **2026-12-17** | Self-hosted fleet management + GPS tracking: live map, trip detection. **New and moving fast** |
+| [nugget/shadetree](https://github.com/nugget/shadetree) | **Apache-2.0** | 0★ | 2026-12-14 | *"Federated, open source vehicle and fleet management"* — permissive, brand-new, schema-first. **Zero traction; named because the licence is right and the design is the one this plane wants** |
+
+### Tier 2 — the driving-time compliance layer, and **this is the tier that makes the plane legally real**
+
+**EU digital tachograph (`.ddd`) files are the evidentiary artefact of driving-time law. The tooling to
+read them is permissive, maintained and small enough to adopt whole.**
+
+| Repo | Licence | ★ | Pushed | Note |
+|---|---|---|---|---|
+| [Syax89/DDDTachograph_Reader](https://github.com/Syax89/DDDTachograph_Reader) | **MIT** | 21★ | **2026-12-12** | Full `.ddd` decoding **plus signature verification** — the part that makes a record admissible |
+| [way-platform/tachograph-go](https://github.com/way-platform/tachograph-go) | **MIT** | 18★ | 2026-10-14 | Go SDK for `.ddd` files. **The cleanest permissive library on the tier** |
+| [traconiq/tachoparser](https://github.com/traconiq/tachoparser) | 🔴 **AGPL-3.0** | 63★ | 2026-11-02 | Most complete parser: VU **and** driver card, 1st and 2nd generation. **Most capable, most restrictive — the tier's usual shape** |
+| [jugglingcats/tachograph-reader](https://github.com/jugglingcats/tachograph-reader) | 🔴 **NONE** | 95★ | 2020-12-07 | **The tier's most-starred repo has no licence file and has been dead six years.** Do not build on it |
+| [Velli20/Tachograph](https://github.com/Velli20/Tachograph) | **MIT** | 14★ | 2020-09-17 | Android tachograph app. Stale but permissive |
+| [kuznetsovin/go_tachograph_card](https://github.com/kuznetsovin/go_tachograph_card) | 🔴 **NONE** | 21★ | 2019-09-19 | Card reader example. Stale, unlicensed |
+
+📌 **Tier 2's structure is the plane's commercial tell: the two MIT libraries are the NEWEST (Oct and Dec
+2026) and the unlicensed ones are the OLDEST. The licensing hygiene of this niche improved in 2026, which
+is the opposite of pass 121's make-up plane, where capability and usability were inversely correlated.**
+
+### Tier 3 — telematics clients and data loggers
+
+| Repo | Licence | ★ | Pushed | Note |
+|---|---|---|---|---|
+| [CSS-Electronics/cancloud](https://github.com/CSS-Electronics/cancloud) | **Apache-2.0** | 59★ | 2026-12-15 | Telematics platform for CANedge CAN-bus loggers — the route to engine-level data from a picture vehicle |
+| [sapuCodes/SmartRide](https://github.com/sapuCodes/SmartRide) | **MIT** | 55★ | 2026-11-03 | Flutter app: real-time telematics and trip tracking. **The only permissive mobile client on the plane** |
+| [RobDeGeorge/OCTAVE](https://github.com/RobDeGeorge/OCTAVE) | 🔴 **GPL-3.0** | 49★ | 2026-11-28 | Cross-platform telematics vehicle experience |
+| [assettrackhq/awesome-telematics](https://github.com/assettrackhq/awesome-telematics) | **CC0-1.0** | 2★ | 2026-12-15 | Curated index of open GPS/fleet/telematics software. **CC0 — the cheapest possible starting map of this plane** |
+| [Mobile-Telematics/TelematicsApp-Android](https://github.com/Mobile-Telematics/TelematicsApp-Android) | 🔴 **COMMERCIAL SERVICE TERMS** (see `agents/top.md`) | 75★ | 2026-09-22 | 🔴 **Calls itself open source; the `LICENSE` slot holds Damoov's service agreement. NOT INCORPORABLE** |
+
+### 🥇🥇 `122-P8` HOLDS at 19 of 19 — and it produced the worst probe word in this entire industry
+
+Sealed: *"0 of the censused fleet/VRP repos model a FILM-SPECIFIC OBJECT."* **Confirmed, and every
+apparent counterexample was read rather than counted.** Grepping four substrate READMEs for
+`film|movie|production|call sheet|scene|shoot` returned **19 hits across 4 repos, and 19 of 19 are the
+ORDINARY SOFTWARE SENSE OF "PRODUCTION"** — *"run production workloads on AWS"*, *"the recommended way to
+run Fleetbase in production"*, *"serve Swagger UI in production"*, *"docker-compose.prod.yml # Production"*.
+**Zero `film`. Zero `movie`. Zero `call sheet`. Zero `shoot`.**
+
+🔴 **⇒ `production` IS THE MOST DANGEROUS PROBE TOKEN IN THIS KB AND IT IS THE INDUSTRY'S OWN HEAD NOUN.**
+In a media corpus it reads as *film production*; in every software README on earth it means *the
+deployment environment*. **False-positive rate measured at 100 %.** 📌 **Add it to the unusable list
+beside `fleet` (species #10), `transport`, `vehicle`, `cosmetic` and `flat`. A probe table containing
+`production` reads as coverage everywhere and means nothing.**
+
+### Existence gate
+
+**30 of 30 repositories published by this pass were re-verified present** via
+`gh api -X GET search/repositories -f q='repo:owner/name'` after writing, with **0 renames and 0 absences**.
+🔴 **But see `122-P10` in `compose/predictions_pass122.md`: that gate has a blind spot this pass measured,
+and it reported a live 151,693★ repository as absent.**
+

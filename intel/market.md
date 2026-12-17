@@ -4180,6 +4180,38 @@ code on this plane.**
   is the only on-plane artefact that points at performer protection rather than performer replacement.**
   primary documents.
 
+#### Pass 122 (2026-12-17) — the transportation department & picture-vehicle layer in North America
+
+**NA holds the LABOUR INSTRUMENT and the SUPPLY TRADE, and contributes no code. `122-P6`'s NA limb holds
+as sealed.**
+
+- 🥇 **The instrument: Teamsters Local 399 (Hollywood) covers studio drivers; Local 817 covers the East
+  Coast.** A **2026** studio agreement was reached after roughly six weeks of bargaining. 🥇 **The
+  decision-relevant term is an ABSENCE: AI *"may come back as a bargaining subject in three years, when
+  the technology is further along."* ⇒ There is NO AI provision in the transportation department's current
+  studio agreement, and the parties chose deferral over regulation.** 🔵 **For a studio engagement that is
+  a dated window, not a blocker — but it means any AI tooling introduced into this department today is
+  governed by nothing, which is a reputational exposure rather than a legal one.**
+- **Commercials:** three-year AICP agreements effective **1 July 2026**, ratified **Drivers 94.12 %**,
+  **Locations 96.90 %**; increases **4 % / 3.5 % / 3 %**.
+- **Supply trade:** Movie Picture Cars and Picture Vehicle Rentals both announced nationwide picture-car
+  fleets (June 2026) spanning the US, Canada and the UK. **Sony Pictures runs its own named fleet: eight
+  15-passenger Ford E-350 vans, eight trailers, 84 power units plus tractors.**
+- 🔴 **ZERO on-plane open-source code originates in North America that this pass could attribute.** The
+  plane's spine (`traccar`) is open-governance and unattributed; `fleetbase` is unattributed;
+  `teslamotors/fleet-telemetry` is the one NA-attributable repo and it is a **manufacturer's telemetry
+  ingest server**, not film software.
+- 🔴 **EVIDENCE LIMIT, DECLARED: `ht399.org` and `amptp.org` — the union's site and the employers'
+  association's site — are BOTH refused at this session's agent proxy (`connect_rejected, HTTP 403`).
+  Every figure above is secondary trade reporting. Pass 121 recorded `amptp.org` as "does not resolve";
+  it resolves and is refused, which is a different problem with a different remedy.**
+- ⛔ **Do not sell:** an AI scheduling layer pitched as reducing driver headcount. **This is the most
+  heavily unionised department in the KB and its agreement was just renegotiated.**
+- ✅ **Sell:** compliance evidence and cost attribution — a defensible per-unit-move record built on
+  `traccar` (Apache-2.0) with Odoo `addons/fleet` (LGPL-3.0) for cost, framed as protecting the
+  department's budget line rather than replacing its people.
+
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8848,6 +8880,38 @@ IMPLEMENTATIONS AND THE COMMERCIAL ECOSYSTEM AT ONCE.** Not a thin region with o
   and the sovereignty argument, and the plane happens to have mobile-first permissive segmentation code.
   🔴 **What it does not have is any European artefact to anchor a local-partner story.**
   festival circuits were **not probed in their own languages** — reported as unprobed, not as absent.
+
+#### Pass 122 (2026-12-17) — the transportation department & picture-vehicle layer in EMEA
+
+**EMEA wins the plane on REGULATION, exactly as sealed in `122-P6`, and the regulation is the plane's
+binding constraint rather than a compliance footnote.**
+
+- 🥇🥇 **Regulation (EC) No 561/2006** governs driving time, breaks and rest, enforced via the **digital
+  tachograph**. **Article 13(1)(h)** permits Member States to exempt vehicles *"used in connection with…
+  radio and television broadcasting"*. 🥇 **The shape is the finding: a NATIONAL DISCRETION, not a
+  Union-wide carve-out — so whether a drama unit's camera trucks are in scope is decided per country, and
+  a cross-border shoot can change regime mid-unit-move.**
+- 🥇 **And EMEA regulation is the one place on this plane where the LAW HAS PERMISSIVE TOOLING:** the
+  digital tachograph's `.ddd` file is the evidentiary artefact, and **`way-platform/tachograph-go` (MIT,
+  18★, Oct 2026)** and **`Syax89/DDDTachograph_Reader` (MIT, 21★, Dec 2026 — decoding *plus signature
+  verification*)** read it cleanly. **`traconiq/tachoparser` (AGPL-3.0, 63★)** is the most complete and
+  the most restrictive. 🔵 **This is the only region whose regulatory obligation maps onto an incorporable
+  open artefact, and both MIT libraries appeared in the last quarter of 2026.**
+- 🔴 **DECLARED EVIDENCE FAILURE, AND IT IS THE WORST OF THE PASS: `eur-lex.europa.eu` IS BLOCKED AT THIS
+  SESSION'S AGENT PROXY. The Article 13(1)(h) reading above is from secondary summaries, NOT from the
+  Official Journal. Consolidated versions (2010, 2024) exist and MUST be read directly before any
+  contractual commitment.**
+- **Supply trade:** Enterprise states it serves the transportation teams at **Pinewood, Shepperton and
+  Warner Bros. UK**; **Motorhouse Hire** has supplied the industry since the 1970s; one UK supplier
+  advertises a **400+ vehicle "fully compliant" fleet** — ⚠️ *"compliant"* meaning roadworthiness and
+  driving-time law, which is this section's subject. German picture-vehicle supply surfaces only through
+  **Crew United** directory listings.
+- ⚠️ **No EMEA-attributable on-plane repository was located.** The region supplies the rulebook and buys
+  the vehicles; it writes none of the software. **Reported as measured absence of ATTRIBUTION, since
+  `gh api users/{login}` remains denied and no repo could be placed by owner profile.**
+- ✅ **Sell:** a tachograph-aware unit-move planner — the one proposition on this plane with a statutory
+  hook, permissive libraries and a per-country variation that a global studio cannot staff locally.
+
 
 ### APAC
 
@@ -13594,6 +13658,39 @@ margin than predicted.**
   research (`PSGAN` MIT + `CPM` BSD + `Stable-Makeup` Apache) into the production workflow nobody has
   built, rather than to re-derive the models.**
   take it.
+
+#### Pass 122 (2026-12-17) — the transportation department & picture-vehicle layer in APAC
+
+**APAC was sealed as "thin on code" in `122-P6` and the measurement confirms it — but the measurement is
+only legible because pass 121's `cjk_v1` was rebuilt first.**
+
+- 🥇 **`cjk_v1` TRANSFERRED OUT OF SAMPLE AND PAID IMMEDIATELY.** Pass 121 identified
+  `Dujltqzv/Some-Many-Books` (27,422★) and `cirosantilli/*` as the CJK "soup" repositories whose
+  CJK-character descriptions match nearly any substring. **On this unrelated plane they rank #1 on 5 of 8
+  probes.** Subtracting them:
+  - **`劇用車`** — the actual Japanese trade term for *picture car* — **3 total, ≈ 0 on-plane.**
+  - **`촬영차량`** (Korean, shooting vehicle) — **TRUE ZERO.**
+  - **`撮影車両`** (Japanese) — 2 total, ≈ 0 on-plane. **`剧组车辆`** (Chinese, film-crew vehicles) — 4 total,
+    ≈ 0 on-plane.
+  - **Positive controls on the same run, so the zeros are legible: `车辆管理系统` 950 · `自動車管理` 26 ·
+    `車両管理システム` 14 · `차량관리시스템` 2.**
+- 📌 **The structure: generic vehicle-management vocabulary is ENORMOUS in Chinese (950) and present in
+  Japanese and Korean, while the FILM-SPECIFIC compound is at or near zero in all three languages. APAC
+  writes a great deal of fleet software and none of it for film.**
+- 🔵 **One adjacent artefact worth naming: `COMmmmONS-MLIT/community-bus-kit` — a community-bus toolkit
+  under an account identifying Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT).
+  Off-plane, but it is the only government-adjacent open transport artefact located in the region.**
+- 🥇🥇 **INDIA IS PART OF APAC AND IT IS WHERE THE PLANE'S INSTITUTIONS ARE** (pass 121 debt #4, discharged):
+  **India Cine Hub**, run by the **NFDC**, is a national shoot-permission portal — **the only
+  government-run production-logistics platform located in any region this pass.** **Western Railway
+  reported ₹1.72 crore from film and advertisement shoots on its premises between 1 April 2025 and
+  15 February 2026** — an operator's receipt, not a vendor forecast. On *Dhurandhar*, **police vans built
+  by modifying Gypsies could not legally be driven to location and had to be transported.**
+  ⚠️ **No Hindi/Tamil/Telugu search returned an on-plane repository: India contributes institutions and
+  no code.**
+- ✅ **Sell:** in India specifically, a permit-to-transport workflow joining India Cine Hub permissions to
+  unit movement — the institutions exist, the software does not, and the volume is there.
+
 
 ### LATAM
 
@@ -18476,6 +18573,37 @@ Portuguese queries return a documented regional practice.**
   budget constraint is why it matters) = **a characterisation-prosthetics digital workflow built where the
   craft knowledge and the teaching institutions already are.** 🔵 **Region placed by SOURCE OF THE
   SCHOLARSHIP and by regulatory/trade term, not by author name.**
+
+#### Pass 122 (2026-12-17) — the transportation department & picture-vehicle layer in LATAM
+
+**LATAM was sealed as "thin on code" and the regional-language rule was executed BEFORE any zero was
+published: Spanish and Portuguese were queried, not assumed.**
+
+- 🔴 **MEASURED ZERO, WITH THE METHOD STATED: searches in Spanish and Portuguese for
+  `transporte`/`veículos de cena`/`logística audiovisual` returned NO on-plane repository and NO
+  region-specific platform.** 🔵 **Per the regional-language rule (pass 120 debt #2), this is published as
+  a measured absence rather than silence — but it is an absence of CODE, not of industry.**
+- **What LATAM does have is production volume and incentive machinery, which is the demand side of this
+  plane:** Mexico's long-awaited audiovisual incentive was created to compete with Colombia and Brazil
+  (reported February 2026), with a **16 % tax rebate** cited by a promotional source; **Colombia's CINA
+  programme delivers up to 35 % tax credits**, with trade reporting claiming productions there run cheaper
+  than Mexico or Brazil; Brazil's Ministry of Culture guide lists bilateral co-production agreements with
+  **13 countries** including Canada, France, Germany, India, Italy, Portugal, Spain and the UK.
+- ⚠️ **ALL OF THE ABOVE IS SECONDARY: vendor marketing pages, trade press and a ministry guide. No figure
+  here was verified against a gazette or a film-agency primary document, and the 16 % and 35 % figures
+  come from promotional sources. Marked because they are actionable, not because they are confirmed.**
+- 📌 **The honest regional reading, and it inverts the usual LATAM story in this KB: on most planes LATAM
+  supplies the one deployable permissive artefact (pass 121's `geronticare`, the fanwork plane's
+  archive). HERE IT SUPPLIES NONE — and the reason is structural rather than regional. This plane's code
+  is written by telematics vendors and tachograph integrators, who sell into European and North American
+  compliance regimes. There is no LATAM driving-time instrument analogous to Regulation 561/2006 driving
+  demand for the tooling.**
+- 🔴 **Hueco declarado: no LATAM transport-union agreement covering film drivers was located in any
+  language, and no national driving-time regulation was checked against a primary source. That is an
+  UNMEASURED gap, not a measured zero, and the two are not the same.**
+- ✅ **Sell:** co-production transport coordination — a multi-country shoot under Brazil's 13 bilateral
+  agreements crosses incentive and transport regimes simultaneously, and nobody has built the join.
+
 
 ## Globant positioning
 
@@ -26502,3 +26630,74 @@ in any language.** **India: not probed, despite a film industry whose make-up an
 plausibly exceeds every market named above — this is the largest single unexamined region of the pass and
 it is named rather than quietly omitted.** **Japan and Korea: measured at zero open code with a repaired
 CJK instrument — a real finding, not an absence of effort.**
+
+## Market map — pass 122 addendum (2026-12-17): the transportation department & picture-vehicle plane, **where the market is a referral trade and the only sized thing is a railway's receipts**
+
+### Market size — **this plane has NO market estimate, I did not look for one, and the refusal is the finding**
+
+There is no analyst category for "film transportation department software" because **there is no such
+software market to size** — `agents/top.md` measures the entire global open-source supply at **nine
+repositories and 70★**, and `verticals/solutions.md` finds no proprietary platform either. **What exists
+instead is a VEHICLE-SUPPLY TRADE operating through directories and referrals.**
+
+**The honest numbers on this plane are therefore operational constants and one operator's receipt:**
+
+| figure | value | source type | confidence |
+|---|---|---|---|
+| **Western Railway revenue from film & advertisement shoots, 1 Apr 2025 – 15 Feb 2026** | **₹1.72 crore** | 🥇 **A transport authority reporting its OWN income** | **Highest on the plane — an operator's receipt, not a forecast** |
+| Local 399 / AICP commercials increases, from 1 Jul 2026 | **4 % / 3.5 % / 3 %** over three years | Trade press (primaries proxy-blocked) | Medium |
+| Local 399 ratification margins | **Drivers 94.12 %**, **Locations 96.90 %** | Trade press | Medium |
+| Sony Pictures transportation fleet | 8 × 15-passenger vans, 8 trailers, **84 power units** + tractors | Trade publication | Medium — a named studio fleet, useful for sizing a pilot |
+| One UK supplier's fleet | **400+ vehicles**, "fully compliant" | Vendor marketing | Low — self-description |
+| Mexico incentive rebate / Colombia CINA credit | **16 %** / **up to 35 %** | Promotional and trade sources | Low — unverified against primary schemes |
+
+📌 **A per-unit figure beats a market figure here, as on passes 49, 50 and 99: a studio does not buy "a
+transportation platform", it buys driver days and vehicle days against a shooting schedule. Price the
+pilot from the 84 power units, not from a TAM.**
+
+### 🥇🥇🥇 Cross-regional: **the three axes sit in three different regions and NO region holds two of them**
+
+| axis | region that holds it | evidence |
+|---|---|---|
+| **The LABOUR instrument** | 🇺🇸 **North America** | Teamsters Local 399 / 817 studio + AICP agreements; **AI deferred three years** |
+| **The REGULATORY instrument** | 🇪🇺 **EMEA** | Regulation 561/2006, tachograph, **Art. 13(1)(h) broadcasting derogation at national discretion** — and the only regulation on the plane with **permissive MIT tooling** |
+| **The INSTITUTIONS and the only hard number** | 🇮🇳 **APAC (India)** | **India Cine Hub / NFDC** permitting portal; **Western Railway ₹1.72 crore** |
+| **The CODE** | ⚠️ **NOWHERE ATTRIBUTABLE** | `traccar` and `fleetbase` are unattributed open governance; `gh api users/{login}` denied for a ninth pass |
+| **Broadest single union certification** | 🇨🇦 **Canada** | **Local 155: drivers, catering, mechanics, marine, security, animal handlers — the whole plane under one certification** |
+
+🥇 **SEVENTH confirmation of this fleet's regional law, and the cleanest instance yet: a region is not
+thin, it is thin ON AN AXIS. Here the axes are distributed across four jurisdictions and not one region
+holds two, so a transportation engagement is NECESSARILY multi-regional — which is precisely why a global
+studio can quote it and a local vendor cannot.** 🔵 **And unlike pass 121, where APAC won on substance,
+here NO region wins: the code axis is held by nobody this pass could place.**
+
+### 🔴 The gap that governs every claim above: **the primary sources are refused, not missing**
+
+**Nine hosts were refused at this session's agent proxy with `connect_rejected, HTTP 403 — this session's
+network settings don't allow this host`:** `amptp.org`, `www.amptp.org`, `ht399.org`, `local798.net`,
+`teamsters.ca`, `cmpa.ca`, `icg669.com`, `negotech.service.canada.ca`, **`eur-lex.europa.eu`.**
+
+🔴 **Consequence, stated once and plainly: BOTH SIDES of this plane's bargaining table — the employers'
+association and the unions — and THE PRIMARY TEXT OF ITS GOVERNING REGULATION are unreadable from this
+environment. Every labour and regulatory figure in this addendum is secondary-sourced by ENVIRONMENT
+CONSTRAINT, not by research choice.** 📌 **Pass 121 recorded `amptp.org` as *"does not resolve"* — a DNS
+diagnosis. It resolves and is REFUSED. The distinction decides the remedy: a dead host needs a different
+source, a refused host needs a settings change, and pass 121's debt #1 was therefore never a research
+debt.** ⚠️ **Canada is the sharpest loss: it is the one jurisdiction publishing collective agreements
+through a GOVERNMENT portal (NEGOTECH), so it is the region where this plane's labour instrument is in
+principle citable from a primary source — and that portal is blocked.**
+
+### Opportunities — the one proposition with a statutory hook
+
+✅ **The build:** a **tachograph-aware unit-move planner**. `traccar` (Apache-2.0) for device ingest,
+`way-platform/tachograph-go` or `Syax89/DDDTachograph_Reader` (both **MIT**) for `.ddd` driving-time
+evidence, Odoo `addons/fleet` (**LGPL-3.0**) for vehicle cost, and a thin film layer modelling the three
+objects nothing in open source models: **the unit move, the driver call time derived from a call sheet,
+and the picture vehicle as a continuity-bound dressed prop.** Recipe in `compose/patterns.md`.
+
+⛔ **Do not sell:** headcount reduction in the most unionised department in this KB, six months after its
+studio agreement was renegotiated with AI explicitly deferred. ⛔ **Do not build on** `fleetbase` or
+`openremote/fleet-management` for a HOSTED studio offering without legal sign-off (**AGPL-3.0**), on
+`basecamp/fizzy` for any hosted product (**"O'Saasy" SaaS carve-out, species #11**), or on
+`Mobile-Telematics/TelematicsApp-Android` at all (**its `LICENSE` is a commercial service agreement,
+species #12**).

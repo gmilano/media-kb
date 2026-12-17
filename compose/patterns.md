@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -17168,3 +17168,144 @@ OPERATORS. A nonsense term proves the matcher discriminates; it says nothing abo
 did anything. Run both, every pass.** **Correct form: one term per query** —
 `teleprompter portugues` = 8, `teleprompter guion` = 14, `prompteur` = 118, `teleprompter hindi` = 3,
 `teleprompter bahasa` = 2.
+
+---
+
+# Pass 115 (2026-12-16) — gig-execution patterns
+
+> **Numbering computed, not guessed**, per the notice at the head of this file:
+> `grep -oE '^## Pattern [0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n | tail -1` → **341**.
+> This pass numbers **Pattern 342–345** from that maximum.
+> Every repository named below appears with its verified licence **bytes** and last-push date in
+> `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
+
+## Pattern 342 — The set as data: the interchange format nobody has a reason to write
+
+**Why.** ChordPro standardises the *chart*. **Nothing standardises the SET.** Measured across this
+census: `vrslev/playbacker` stores a set as **YAML**, `stronk-dev/Akkoord` in **SQLite**,
+`simota/stagebook` as **JSON in `localStorage`** plus a share-URL, `acleitao-projects/LiveSetApp` as
+`.txt`/`.cho` plus private state, and `xDarkzx/GigChain-Keys` warns in its own README that **setlist
+file formats may still change between versions**. **Six artefacts, six private formats, zero importers.**
+A band that outgrows one app retypes the night.
+
+**The recipe.**
+
+1. **Publish the specification, not a product.** `setlist.json` — an ordered array of songs, each with
+   `tempo`, `timeSignature`, `key`, `durationSec`, `segue`, `patchRef`, `stems[]`, `chartRef`, `notes`.
+2. **Anchor every field in an artefact that already ships it**, so the spec is a union of observed
+   practice rather than an opinion:
+   - `tempo`, `key`, `durationSec`, `segue` ← `simota/stagebook`'s staff setlist prints exactly these
+   - `stems[]` ← `GigChain-Keys` (eight stems, separate outputs) and `LiveSetApp` (five-stem sync)
+   - `patchRef` ← `jimm/patchmaster`, `nBalykin/nord-sheets`, `GigChain-Keys`
+   - `chartRef` ← **ChordPro**, the one format the plane agrees on
+3. **Write importers for the two formats that already have users**: ChordPro files, and
+   `GigChain-Keys`'s on-disk setlist — ⚠️ **the latter against a declared-unstable format, so version
+   the importer and expect to track it.**
+4. 🔴 **Write NOTHING that reads a repository you cannot licence.** `LiveSetApp` and `stagebook` have **no
+   grant**. Use their *published field lists* as requirements — a requirement is not copyrightable, an
+   implementation is. **Clean-room from the README, never a fork.**
+5. **Licence it Apache-2.0 or CC0 and hand it over.** The value to a studio is being the author of the
+   format its competitors import, not owning it.
+
+📌 **Why this is cheap and why it stays unbuilt: no vendor on this plane benefits from portability, and
+there is no vendor on this plane at all** — not one artefact has a paid tier or a cloud. **The absence of
+a commercial counterparty is exactly why the commons gap persists and exactly why a studio can close it
+in days.**
+
+## Pattern 343 — Licence triage for a plane where "open source" means five different things
+
+**Why.** This plane has **five licence states** and four of them read as "open source" to a census that
+checks names. A client asking *"can we use this?"* about any of these artefacts needs bytes, not badges.
+
+**The procedure — run it in this order, and stop at the first NO.**
+
+```
+1. repo: gate              -> does it exist in the form you were told?   (3/3 reconstructed handles were false this pass)
+2. fetch the bytes         -> 7 filenames x 2 branches (LICENSE, LICENSE.md, LICENSE.txt, LICENCE, COPYING, UNLICENSE, license)
+3. is the file non-empty?  -> lianemeth/bandrehearsal: HTTP 200, 0 bytes
+4. is it a LICENCE at all? -> macchant/Riffdeck: 350 B of chatbot instructions about uploading a LICENSE
+5. does it GRANT?          -> RyanDsilva/segue: "no licence or other right is granted, by implication, estoppel or otherwise"
+6. does it grant COMMERCIAL use? -> ntworm/rc-setlist: PolyForm Noncommercial 1.0.0
+7. normalise and compare   -> NFKC, fold quotes, strip title, strip anchored copyright, word-cut; MIT == 1,020 B
+8. no file? READ THE README    -> suckyble/ReaSetlistManager: "open-source. Feel free to modify and adapt for your own stage needs."
+```
+
+🔴 **Step 7 is not optional and this plane proves why.** `RyanDsilva/segue`'s **proprietary** notice is
+**1,108 B** against this plane's MIT **raw** range of **1,057–1,095 B**. **A ±20 B tolerance on the raw
+length would have classified an explicit all-rights-reserved notice as MIT.** The normalised constant
+(**8/8 at 1,020 B**, digest `fe2a9817987f`) is the only reading that separates them.
+
+🔴 **Step 8 is where this plane differs from every previous one.** `ReaSetlistManager` (33★, the 7th
+artefact by stars) grants *modification and adaptation for the reader's own stage* — **which is arguably
+a personal-use permission and certainly not a commercial grant, a redistribution right or a warranty
+disclaimer.** 📌 **"Open-source" written in a README by someone who never chose a licence is the single
+most dangerous string on this plane, because it is the one a keyword census believes.**
+
+**What to hand the client in week one:** a table with six columns — *API field · file found · bytes ·
+normalised size · what it actually grants · verdict* — and a one-line answer per repository. On this
+plane that table reduces 31 artefacts to **nine** a commercial deliverable can be built on, and **three**
+with no obligations at all.
+
+## Pattern 344 — The band↔venue hand-off, generalised from the one repository that solved it
+
+**Why.** Every show involves one repeated, unautomated transaction: **the band tells the venue's crew
+what it needs.** Setlist with timings, stage plot, channel list, gear list, monitor requests, per-song
+lighting and sound cues, guest list, timetable. **Exactly one artefact in this census does it**
+(`simota/stagebook`, Japan, **no licence**), and `stage plot`, `monitor mix` and `in-ear` read **0** in
+this KB before this pass.
+
+**The recipe.**
+
+1. **Model the show, not the song.** The unit is a *performance slot*: band, venue, date, load-in,
+   soundcheck, set length, changeover.
+2. **Generate the crew's documents from the same data as the performer's**, which is `stagebook`'s actual
+   insight: a **performer setlist** (large type, sized to song count) and a **staff setlist** (start
+   time, duration, BPM, key, segue, notes) are **two renderings of one object**. Build the object once.
+3. **Attach the physical layer**: stage plot, channel list, gear list, monitor/in-ear requests. These are
+   the fields generic Western tooling omits and a live house requires.
+4. **Keep it local-first.** `stagebook` is `localStorage` + JSON export + share-URL and needs no server;
+   `Akkoord` is one Go binary with SQLite. 📌 **A venue's wifi is the least reliable component in the
+   building — local-first is an engineering requirement here, not a privacy preference.**
+5. **Compose it with Pattern 342**: the staff setlist IS `setlist.json` with the timing fields rendered.
+6. ⚠️ **Localise the CONVENTIONS, not just the strings.** Kana-ordered guest lists, name-held
+   reservations and fixed-slot billing are Japanese live-house conventions; a European festival needs
+   none of them and needs other things. **Translating the UI is not localising the workflow** — pass 114
+   made the same finding on prompters, where ten of ten localised the chrome and none the script.
+
+**Licence note:** `stagebook` has **no grant**. This pattern is written from its **published field
+list**, which is a requirement set. **Clean-room implementation only.**
+
+## Pattern 345 — The agentic layer where the whole plane is local files
+
+**Why.** The plane's entire agent layer is **one repository**: `areino/band-manager` exposes band
+commitments through a real **MCP server** (`mcp.php`, JSON-RPC over HTTP, bearer token) with two-way
+Spotify playlist sync, so an assistant can answer *"what's coming up this month?"* and *"add a gig at
+Sala X"*. **It has no licence file.** Everything else on the plane is local files and local MIDI — which
+is exactly what makes an agent useful here and also what makes the naive design wrong.
+
+**The recipe.**
+
+1. **Put the agent on the PLANNING side, never on the stage.** 🔴 **Nothing on a performance rig may wait
+   on a network call.** Setlist building, rehearsal scheduling, chart fetching, stem preparation and
+   post-show admin are agentic; **advancing the set, firing a patch change and running the click are
+   not, ever.** The boundary is the downbeat.
+2. **Expose the band's own data over MCP, read-mostly**, following `band-manager`'s shape: commitments,
+   setlists, song library, rehearsal history. Writes go through an explicit confirmation step —
+   *"add a gig"* is a calendar mutation other people depend on.
+3. **Give the agent the chart and stem inventory as tools, not as context.** *"Do we have stems for every
+   song in Saturday's set?"* is the question a band actually asks, and it is a join over a file tree —
+   cheap as a tool call, hopeless as a prompt stuffed with filenames.
+4. **Compose with Pattern 342**: an agent that can read and write `setlist.json` works across every
+   artefact that adopts it, and is worthless against six private formats.
+5. ⚠️ **Jurisdiction check before deployment, because this is where the regional work lands.** An
+   assistant in the **EU** owes **AI Act Article 50** transparency **from 2026-08-02**; in **Brazil**, if
+   it is reachable by minors it inherits **Decree 12,880/2026**'s transparency and risk-assessment
+   duties, and **Decree 12,975/2026** requires an in-country seat and reporting channel. ⚠️ **Both
+   Brazilian decree numbers come from law-firm summaries and need primary-source confirmation before
+   they enter a contract.**
+6. **Do not use `band-manager` itself.** No licence file on 7 filenames × 2 branches. **It is a design
+   reference and nothing more.**
+
+📌 **The transferable point: on a plane with no integration boundary, the agent's correct position is
+BESIDE the real-time path, never inside it — and the only artefact that found that position has no
+licence, which is this plane in one sentence.**

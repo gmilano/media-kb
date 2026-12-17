@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,85 @@ updated: 2026-12-16
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-16 — pass 115: **the population `sort=stars` cannot see supplied five of the nine most distinctive artefacts, and the plane's foundation is one vendor's to grant**
+
+**Plane:** the gig-execution plane (setlist · click/backing playback · per-song patch change), taken off
+**pass 112's shelf of recorded-virgin, unworked planes** — the last entry on it. 🔴 **The shelf entry's
+name covered four limbs and only one was virgin; see `agents/trending.md` for `115-O1`.**
+
+### 🥇 The foundation: dual-licensed, and the commercial limb belongs to a competitor
+
+[Ableton/link](https://github.com/Ableton/link) — **1,378★, 189 forks, pushed 2026-12-14** — is the
+de-facto standard by which a laptop, a drum machine and three phones agree where beat one is. **Every
+artefact on this plane that wants to play a click to a band wants Link.** The API field reads
+🔴 **`NOASSERTION`**; the bytes (`LICENSE.md`, **801 B**) open *"Copyright 2016, Ableton AG, Berlin. All
+rights reserved."* and the grant is **GPLv2-or-later OR proprietary by negotiation** — with the
+counterparty selling a competing DAW. ⚠️ **The permissive escape hatch is narrow and must be stated
+precisely: the Pure Data external `abl_link~` and its Debian packaging are BSD-3-Clause WRAPPERS. The
+wrapper is BSD; the engine underneath is still Link. A BSD wrapper around a dual-licensed core is how a
+proprietary product acquires a GPL obligation.**
+
+### 🥇 The plane has no interchange format for the thing it exists to move
+
+**ChordPro standardises the chart; nothing standardises the SET.** Measured: `vrslev/playbacker` = YAML ·
+`stronk-dev/Akkoord` = SQLite · `simota/stagebook` = JSON in `localStorage` + share-URL ·
+`acleitao-projects/LiveSetApp` = `.txt`/`.cho` + private state · `xDarkzx/GigChain-Keys` = its own format,
+**declared unstable in its own README**. 📌 **Six artefacts, six private formats, zero importers between
+them. A band that outgrows one app retypes the night.** Specified as **Pattern 342** — and it stays
+unbuilt because **not one artefact on this plane has a paid tier or a cloud**, so no vendor benefits from
+portability and there is no vendor at all.
+
+### `sort=updated`, fifteenth run of `healthcare` `c45`'s errand — biggest structural payout yet
+
+All **20** most-recently-pushed `setlist` repositories were pushed **on the day of this pass**:
+**17/20 at 0★ · 17/20 at 0 forks · 16/20 with no licence declared · 5/20 not in English** (Slovak,
+Portuguese, Japanese, French, Turkish). **Two strictly on-plane artefacts appear here that NO
+star-ordered query returned:**
+
+| Repo | Licence (BYTES) | ★ | Created | What it is |
+|---|---|---|---|---|
+| [dguedry/stagerig](https://github.com/dguedry/stagerig) | **GPL-3.0** (35,149 B) | 16 | 2026-09-13 | A live-performance plugin host for Linux — **the second MainStage-class host, born eleven days before `GigChain-Keys`** |
+| [larszu/UnableSet](https://github.com/larszu/UnableSet) | **no file** | 1 | 2026-07-05 | Browser setlist + playback controller for **Ableton Live**, built from locators |
+| [bloodearnest/chordless](https://github.com/bloodearnest/chordless) | **no file** | 0 | 2025-11-22 | Managing and sharing chord charts and setlists |
+
+🔴 **Five of the nine most distinctive artefacts in this census sit at 0–16★ and would not exist in a
+star-ordered census:** `stronk-dev/Akkoord` (the only public-domain dedication), `nBalykin/nord-sheets`
+(the only Nord Stage controller), `areino/band-manager` (the only MCP server),
+`danielspils/this-seven-goes-to-eleven` (the only Crumar tooling) and `dguedry/stagerig` (the second
+plugin host).
+
+### Infrastructure published this pass
+
+`Ableton/link` **dual GPLv2+/proprietary** 1,378★ · `jjazzboss/JJazzLab` **LGPL-2.1** 634★ ·
+`dguedry/stagerig` **GPL-3.0** 16★ · `spheras/backingtrainer` **GPL-3.0** 11★ ⚰️ (last push **2018-09-14**) ·
+`prof-spock/LilypondToBandVideoConverter` **MIT** 10★ · `ntworm/rc-setlist` 🔴 **PolyForm Noncommercial** 9★ ·
+`vrslev/playbacker` **MIT** 4★ ⚰️ (**archived read-only 2024-06-15**) · `jimm/keymaster` **no file** 3★ ⚰️
+(last push **2024-10-15**) · `larszu/UnableSet` **no file** 1★ · `stronk-dev/Akkoord` **Unlicense** 0★ ·
+`albertoapr/repertorio` **Apache-2.0** 0★ · `nBalykin/nord-sheets` **no file** 0★ ·
+`Josu16/PercussionMIDIMatrix` **no file** 0★ · `danielspils/this-seven-goes-to-eleven` **no file** 0★ ·
+`bloodearnest/chordless` **no file** 0★.
+
+### MIT byte-constant — seventh industry, and it settles a two-pass caution
+
+**8 MIT files recovered on this plane; 8/8 normalise to 1,020 B** from a raw range of **1,057–1,095 B**
+(spread 38 B), digest **`fe2a9817987f`**. 🥇 **This run re-implemented the normaliser from scratch from the
+prose spec committed in `compose/patterns.md` and reproduced the digest exactly.** 📌 **An independent
+reimplementation reproducing the digest means it is reproducible FROM THE SPEC, so the divergence from the
+fleet's `b854c0b41057` is a difference of SPECIFICATION VERSION, not implementation noise — pass 113's
+caution was aimed at the wrong thing, and it is the spec the fleet must version.**
+⚠️ **`prof-spock/LilypondToBandVideoConverter`'s MIT file carries NO title line at all** — it opens on the
+copyright — **and still lands on 1,020 B**, exercising a limb of the normaliser this plane had not tested.
+🔴 **And the raw count is a FALSE FRIEND: `RyanDsilva/segue`'s all-rights-reserved proprietary notice is
+1,108 B, thirteen bytes outside this plane's MIT raw range. A ±20 B tolerance would have called it MIT.**
+
+### Pass 103's star:fork detector — second consecutive plane where it has no discriminating power
+
+`shurshun/count-in` **75.5** 🚩 (created 2026-11) and `xDarkzx/GigChain-Keys` **34.0** 🚩 (2026-09) against
+**5.0–11.5 for everything created 2012–2021**. 📌 **The ratio sorts by creation date, not by plausibility,
+replicating pass 114's cohort reading exactly. Both FLAGGED, NEITHER excluded** — `count-in`'s 151★ in
+eleven weeks and `GigChain-Keys`'s eye-verified feature set are both consistent with genuine attention.
+**Any citation of this detector must carry the cohort caveat.**
 
 ## 2026-12-16 — pass 114: **the population `sort=stars` cannot see is, on this plane, the entire non-English half**
 

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -3934,6 +3934,56 @@ that.** A prompter that stamps each segment with its authorship and surfaces it 
 small build with a direct contractual rationale — and it pairs with this KB's existing C2PA census
 (`c2pa` **582** occurrences) rather than needing new infrastructure.
 
+### Pass 115 (2026-12-16) — the gig-execution layer in North America
+
+🔴 **ZERO on-plane artefacts are attributable to North America, and the gap is DECLARED, not inferred.**
+Probed on the product rung (`OnSong`, `MobileSheets`, `BandHelper`, `Setlist Helper`, `Gig Performer`,
+`Cantabile`, `MainStage`, `Camelot`), the rule rung (`setlist`, `backing track`, `click track`,
+`patch change`, `song order`, `stage plot`, `monitor mix`), and by `sort=updated` as well as
+`sort=stars`. **Not one repository in the 31-artefact census carries a repo-declared,
+jurisdiction-bearing signal pointing at the United States or Canada.** 🔴 **Canada absent again —
+declared, as in every recent pass.**
+
+⚠️ **And the reason matters more than the count: the North American product layer here is
+PROPRIETARY AND HEALTHY.** The plane's reference products — **MainStage** (Apple), **Gig Performer**,
+**OnSong**, **BandHelper**, **MobileSheets**, **Ableton Live** — are commercial, mature, and sold to the
+world's largest live-music market. **Two of the plane's most capable open artefacts define themselves
+against one of them**: `xDarkzx/GigChain-Keys` bills itself as a *"free MainStage alternative"* and
+`Josu16/PercussionMIDIMatrix` as *"a C-based alternative to [MainStage's] Scripter"*. 📌 **North America
+does not supply this plane with code; it supplies the INCUMBENT the rest of the world writes
+alternatives to. A region can be central to a plane and contribute nothing open to it.**
+
+**Market and regulatory picture (web sweep, GIVEN):** PwC puts global E&M revenue at **US$3.5 tn for
+2025**; **Grant Thornton** reports **87 % of M&E boards have approved major AI investments** while the
+sector *"innovates faster than it governs"*, with regulatory uncertainty troubling **34 %** in media
+against **44 %** across sectors. **Forrester** (for AWS) reads the region as *"bullish on genAI but
+bogged down in early experimentation."* The binding instruments for creative work are **contractual, not
+statutory** — the **WGA, SAG-AFTRA and DGA** agreements carry the generative-AI protections, on
+four-year terms — plus **New York's disclosure rules for synthetic performers**. ⚠️ **No federal AI
+framework surfaced for media; several sources describe the US position as unsettled, and one
+market-research page claiming a "robust regulatory environment" contradicts every other source and is
+not relied on here.**
+
+🔴 **The live-performance evidence gap, stated rather than papered over.** Every adoption statistic above
+measures **content production and distribution**. **Nobody publishes an adoption figure for live
+performance** — Pollstar's 2026 panels offer only that AI frees *"time and manpower"* for data work with
+humans checking output. **A proposal to a North American touring or venue client must say that the
+evidence base for its own sector does not exist, and price discovery accordingly.**
+
+#### Opportunity — North America
+
+1. **The MainStage exit, as a migration service.** The incumbent is macOS-only and the two credible open
+   hosts (`GigChain-Keys`, `dguedry/stagerig`) are **both GPL-3.0 and both under four months old**. A
+   studio's sellable asset is not the host — it is the **patch-and-setlist migration** off a proprietary
+   format, plus hardening an alpha for a touring rig that cannot crash. **Sell reliability engineering,
+   not the app.**
+2. **The interchange specification.** Six artefacts, six private formats, zero importers
+   (`repos/foundations.md`). A published, permissive `setlist.json` carrying per-song tempo, key, patch
+   reference, stem manifest and segue is **a specification, not a model** — cheap, and valuable precisely
+   because no vendor gains by writing it.
+3. ⚠️ **Do not propose Ableton Link in a closed deliverable without pricing the licence.** `Ableton/link`
+   reads `NOASSERTION` at the API and is **GPLv2+ or proprietary-by-negotiation**, with the
+   counterparty selling a competing product. This is a week-one decision.
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8337,6 +8387,52 @@ supply is therefore published as NOT SEARCHED, not as a gap.** Hebrew and Arabic
 as ASR speech packs and UI strings; **no EMEA artefact renders RTL script**, which is the region's own
 largest unmet need.
 
+### Pass 115 (2026-12-16) — the gig-execution layer in EMEA
+
+**EMEA supplies the plane's single most commercially usable artefact, and it has zero stars.**
+
+| Artefact | Repo | Licence (BYTES) | Placement evidence |
+|---|---|---|---|
+| **Akkoord** | [stronk-dev/Akkoord](https://github.com/stronk-dev/Akkoord) | 🥇 **Unlicense** (1,212 B) — public-domain dedication | README states *"The interface is in Dutch"* and *"Dutch in the interface, English in the code"*; the name is explained in-repo as Dutch for both *"chord"* and *"agreed"* |
+| guitare | [ganderdesign/guitare](https://github.com/ganderdesign/guitare) | LGPL-2.1 | French — *"Setlists du groupe de guitare du jeudi"* |
+| Pepeto-setlisty | [ambrus-k/Pepeto-setlisty](https://github.com/ambrus-k/Pepeto-setlisty) | none | Slovak locale in name |
+
+🥇 **`Akkoord` is the only artefact in this census a studio can take, modify and ship with no obligation
+whatsoever** — no attribution, no copyleft, no notice — and it deploys as **one Go binary with SQLite and
+no external services**, the simplest shape in the census. It covers chord sheets, setlists, rehearsal
+planning, a song library and session recordings. 📌 **Ranked by stars it is last of thirty-one. Ranked by
+what a commercial engagement actually needs — a permissive grant and a trivial deployment — it is
+first. This is the clearest case in this KB of a star-ordered census inverting the real ranking.**
+
+⚠️ **Placement tier declared: `Akkoord` is placed on a SELF-DECLARED UI LOCALE, which this fleet ranks
+BELOW a term of law and below a national-platform dependency.** The author's own jurisdiction is not
+declared anywhere in the repository. **It is placed as EMEA and not as the Netherlands specifically.**
+
+**Regulatory picture (web sweep, GIVEN).** The **EU AI Act's Article 50 transparency duty applies from
+2026-08-02**, while the **Digital Omnibus on AI** moved the high-risk timetable for AI embedded in
+regulated products to **2028-08-02** and the Annex III standalone systems to **2027-12-02**. ⚠️ **Some
+sources still describe the pre-adoption proposal: check the Official Journal before putting a date in a
+contract.** **GDPR applies in full** wherever these systems touch personal data — directly relevant here,
+because a band app holds member contact details and a venue's guest list. The **European Commission's
+Media Industry Outlook** finds AI uptake rising but *"uneven"*; the **DPP's European Media Trends 2026**
+names AI the dominant driver of strategic change and records growing interest in **digital
+sovereignty**; an **imec-SMIT** mapping study calls for collective approaches so smaller and regional
+players are not left behind; the **European Audiovisual Observatory** places Netflix, YouTube and Meta
+among the top ten audiovisual players in Europe.
+
+#### Opportunity — EMEA
+
+1. **Internationalise `Akkoord` and you have a product.** A public-domain, single-binary, self-hosted
+   band platform needs **a week of i18n** to stop being Dutch-only. There is no licence negotiation, no
+   copyleft and no vendor. **This is the highest return-per-hour item on the whole plane.**
+2. **GDPR-shaped self-hosting is a genuine European selling point here, not a compliance chore.** Every
+   artefact on this plane is local-first by nature — `Akkoord` needs no external services,
+   `simota/stagebook` keeps everything in `localStorage`. **A festival or venue group that must not ship
+   artist and guest data to a US SaaS has an open, self-hostable answer, and the "digital sovereignty"
+   framing the DPP reports is already the client's own language.**
+3. **Article 50 is the cheap hook for an agentic layer.** `areino/band-manager` shows the pattern (an MCP
+   server over a band's own schedule). Any such assistant deployed in the EU owes a transparency
+   disclosure **from August 2026** — trivial to build in now, expensive to retrofit.
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -12787,6 +12883,61 @@ not delimit words with spaces — so the plane's 2026 default **does not work** 
 most artefacts. 📌 **A character-level scroll cursor plus vertical layout is a contained, well-specified
 build that no repository on this plane has attempted.**
 
+### Pass 115 (2026-12-16) — the gig-execution layer in APAC
+
+**APAC contributes exactly one strictly on-plane artefact, and it is the most domain-specific thing in
+the census.**
+
+| Artefact | Repo | Licence (BYTES) | Placement evidence |
+|---|---|---|---|
+| **Stagebook** | [simota/stagebook](https://github.com/simota/stagebook) | 🔴 **No licence file** (7 filenames × 2 branches) | Japanese throughout, and placed on **institutional vocabulary**: **ライブハウス** (live house), **取り置き** (the venue's name-held guest list, ordered by kana), **ステージ図** (stage plot) |
+
+**What it does, and why it has no equivalent anywhere else on the plane:** it produces a band's entire
+paper pack for one show in the browser — the **performer's setlist in type sized to the song count**, a
+**staff setlist carrying per-song start time, duration, BPM, key, segue and notes**, a **stage plot with
+channel list, gear list and monitor requests**, **per-song lighting and sound cues**, the **取り置き
+guest list in kana order**, and a **load-in-to-load-out timetable**. 📌 **`stage plot`, `monitor mix` and
+`in-ear` all read ZERO in this KB before this pass. The one artefact that covers the hand-off between a
+band and a venue's crew is Japanese, has no licence, and has no stars.**
+
+🔴 **And `stagebook` carries this KB's sharpest refutation of the "no licence = author unaware"
+inference.** It declares **SIL OFL 1.1** for its bundled fonts and **generates
+`dist/THIRD_PARTY_LICENSES.txt` at build time** so every dependency ships with its terms — **and grants
+nothing for its own code.** **The author automated third-party licence compliance and still did not
+license their own work.**
+
+🥇 **The regional finding that generalises beyond this plane: the same word names a different plane in
+Japanese.** `セットリスト` returns **38** repositories, of which **roughly 37 are fan artefacts** — VTuber
+**歌枠** setlist databases (`ruifan75/seTORI`, Apache-2.0), idol-live archives
+(`soko-no-otaku/aqours-setlists`), analytics macros — and **one** is the performer's working document.
+📌 **A native-script probe treated as a translation of its English handle imports the wrong population
+and reports it as coverage.**
+
+**Regulatory and market picture (web sweep, GIVEN).** **Fortune**, citing Chinese state media, reports
+**over 95 % of Chinese microdramas released in Q1 2026 were AI-generated**, against near zero a year
+earlier, and attributes part of the region's video-AI growth to **comparatively looser copyright rules**.
+A market-research projection puts APAC generative AI in M&E at **US$1.97 bn (2024) → US$20.7 bn (2034)**
+— ⚠️ **research-firm marketing material, cited as a direction and not as a number.** **Hong Kong's
+Filmart 2026** ran a dedicated AI hub with Google, Alibaba, Midjourney, Kling and Minimax; platform
+players include **ByteDance (Seedance 2.0)**, **Alibaba**, **Tencent Video** and **iQIYI**. An **ASEAN**
+policy brief records slow progress on regional media-regulation cooperation; **Deloitte's** APAC deck
+cites China's GenAI rules as the region's strong instrument. ⚠️ **No comprehensive APAC regulatory map
+for AI in media surfaced — regulation is the weakest-evidenced area in this region's sweep, and one
+retrieved source carried a 2027 dateline that could not be reconciled.**
+
+#### Opportunity — APAC
+
+1. **The venue hand-off, productised.** `stagebook` has identified a real, repeated, unautomated
+   transaction — **band → venue crew, once per show** — and solved it on paper for one country.
+   **Nothing else in this census touches it.** A permissive reimplementation generalising
+   **ステージ図 / channel list / monitor requests** to other markets is a clean greenfield build, and
+   `stagebook` cannot be vendored: **it has no grant, so this is a clean-room spec exercise, not a fork.**
+2. **Japan's live-house circuit is a volume market with institutional conventions** — fixed-slot billing,
+   name-held guest lists, kana ordering. Those conventions are exactly what generic Western tooling gets
+   wrong, and they are **documented in a repository anyone can read**.
+3. ⚠️ **Do not reach for the `セットリスト` population as a code base.** It is overwhelmingly fan-archive
+   software; the two Apache-2.0 artefacts in it (`ruifan75/seTORI`) are **VTuber stream databases**, and
+   using them as evidence of performer tooling would be a category error this pass nearly made.
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -17353,6 +17504,84 @@ permissively licensed.** The missing piece is not the recogniser but the **produ
 these is packaged, signed, or distributable to a broadcaster. **Packaging and operator training is the
 sellable work, and it starts from code that already exists in the right language.**
 
+### Pass 115 (2026-12-16) — the gig-execution layer in LATAM
+
+🥇 **LATAM is the largest national cluster on this plane, it is overwhelmingly Brazilian, and it is
+INVISIBLE to every English-language query.** The English probes (`setlist`, `backing track`,
+`MainStage alternative`) returned it **not at all**. Two Portuguese probes returned it immediately:
+**`cifras setlist` = 18** and **`repertorio banda` = 38**, with the Brazilian share of both close to
+total.
+
+| Artefact | Repo | Licence (BYTES) | ★ | Placement evidence |
+|---|---|---|---|---|
+| **LiveSetApp** | [acleitao-projects/LiveSetApp](https://github.com/acleitao-projects/LiveSetApp) | 🔴 **No licence file** | 1 | 🇧🇷 marker + EN/PT bilingual UI + **`src/cifraclub-import.js`** — a source file implementing import from **Cifra Club** |
+| CifrasHub | [actus7/cifrashub](https://github.com/actus7/cifrashub) | **MIT** (1,079 B → 1,020 B) | 3 | *"cifras"* throughout, Portuguese |
+| opensetlist-app | [OpenSetList/opensetlist-app](https://github.com/OpenSetList/opensetlist-app) | **MIT** (1,068 B → 1,020 B) | 3 | Org profile in Portuguese: *"projetos de setlists e **cifras** para músicos"* |
+| SongFlow | [Silva-D-Romario/projeto-web1](https://github.com/Silva-D-Romario/projeto-web1) | **No licence file** | 1 | *"gerenciamento de bandas, músicas e repertórios"* (Spring Boot + Flutter) |
+| repertorio | [albertoapr/repertorio](https://github.com/albertoapr/repertorio) | **Apache-2.0** (11,357 B) | 0 | *"Sistema gerenciador de repertório musical para bandas"* |
+
+🥇🥇 **`acleitao-projects/LiveSetApp` is functionally the second-most complete artefact on the plane and
+it has ONE star and NO licence.** It is an **offline-first PWA** carrying live setlists, backing tracks,
+**cifras**, **five-stem synchronised playback**, transposition that never modifies the source text, a
+separate pitch-preserving audio shift, one-click **Cifra Club** import with clipboard cleanup — and the
+property that matters most on a stage: ***"the audio never stops"*** while the set is reordered, a song
+is added or removed, or a chart is edited **mid-song**.
+
+📌 **A THIRD ATTRIBUTION TIER, recorded as a judgement call.** This fleet's rule is that **language is
+not jurisdiction** (set where Brazil's `ILPI` named a jurisdiction and a Portuguese README did not); pass
+114 added **self-declared locale tags**. `LiveSetApp` supplies a tier that sits above both: **a code
+dependency on a national platform.** Shipping and maintaining `cifraclub-import.js` is a **functional
+commitment to the Brazilian market** — the integration is worthless anywhere else. 🔴 **Ranked: a term of
+law names a jurisdiction · a national-platform dependency in the source tree commits to a market · a
+locale tag self-declares one · the language of the prose suggests nothing. Used to place ONE artefact
+this pass, and flagged rather than slipped silently into a region column.**
+
+⚠️ **The rest of LATAM, probed and reported as measured:** the Portuguese probes returned a long tail of
+Brazilian band-management repositories (`museu-do-novo/repertorio`, `nadsonnarana/repertorio`,
+`dhiotavares-cell/Set-stage`, `diaquinodev/caderno-de-cifras`, `laugustoc/setlist`,
+`aninhajob000-ui/bandaPlanner`) — **almost all at 0★ and almost none with a licence file.**
+🔴 **Spanish-language America is a DECLARED GAP, not an unsearched one:** `repertorio banda` returns
+Portuguese results almost exclusively, and the one Spanish-adjacent on-plane artefact,
+`Josu16/PercussionMIDIMatrix`, carries **no jurisdiction-bearing declaration** and is therefore **not
+placed**. **Spanish-language gig-execution tooling was searched and not found.**
+
+**Regulatory picture (web sweep, GIVEN).** ⚠️ **All instrument numbers below come from law-firm
+summaries and trackers, NOT from official gazettes — they are published because they are actionable and
+flagged because they must be verified in primary sources before they enter a contract.**
+**Brazil:** **Decree 12,880/2026** imposes transparency, risk-assessment and safeguard duties on
+conversational generative-AI services reachable by minors; **Decree 12,975/2026** requires application
+providers to maintain a legal representative and seat in Brazil, a reporting channel, and measures
+against artificial distribution networks; the **Digital Child and Adolescent Statute (Law
+15,211/2025)** has been in force since March 2026. A São Paulo appeals court increased damages against
+Facebook over AI-manipulated intimate images under the Internet Civil Act.
+**Mexico:** amendments to the **Federal Copyright Law (LFDA)** and **Federal Labour Law (LFT)**
+published **14 May 2026** — described as Mexico's first sector-specific AI regulation — and a new
+**Federal Law on Cinema and Audiovisual** published **22 May 2026** imposing obligations on VOD
+platforms; a further LFDA bill codifying intermediary secondary liability went to Senate committees on
+**8 October 2026**. **Colombia:** still pending — creators at **FICCI 2026** publicly called for rules on
+how AI systems use creative works. **Region-wide:** no LATAM country has a mature harmonised AI regime;
+**CISAC** is campaigning for audiovisual authors; **FLIP** (Colombia) and **ADEPA** (Argentina) are
+researching AI adoption in news media.
+
+#### Opportunity — LATAM
+
+1. 🥇 **Licence remediation is the engagement, and it is week one.** The region's best artefacts —
+   `LiveSetApp` above all — are **functionally ahead of the English-language head and legally
+   unusable.** **A studio cannot vendor them.** What it *can* do is build the permissive implementation
+   **to the requirement set Brazilian authors have already proven**, with `LiveSetApp`'s own list as the
+   specification: offline-first, audio that survives a mid-song reorder, five-stem sync, transposition
+   that never mutates the source. **Clean-room from a published requirement list, not a fork.**
+2. **Cifra Club integration is a moat, not a feature.** Brazilian musicians' charts live there. Any
+   product entering this market without import from it starts behind a 3★ repository, and **the
+   integration is already demonstrated in public source** (`cifraclub-import.js`).
+3. **Brazil's decrees make the agentic layer a compliance question on day one.** A band or venue
+   assistant reachable by minors inherits **Decree 12,880/2026**'s transparency and risk-assessment
+   duties, and **Decree 12,975/2026** requires an in-country seat and reporting channel. 📌 **As in
+   healthcare (`CFM 2.454/2026`), Brazil turns the evidence trail from a proposal extra into a
+   REQUIREMENT — and that is an argument for a studio with local presence, not against one.**
+4. ⚠️ **Mexico is the region's regulatory outlier for live work:** sector-specific **copyright AND labour**
+   amendments landed together in May 2026. **A live-performance engagement touching performer likeness or
+   session-musician terms in Mexico is a labour-law question, not only an IP question.**
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI
@@ -24954,3 +25183,63 @@ party: 0 issues, 0 pull requests, 0 comments, 0 contacts.** The owners of the 11
 same-day repositories, and of the AR prompter shipping with no licence file, have someone worth notifying —
 **a real outward action that needs a person's approval, and nobody is watching live, so it is declared and
 NOT taken. Fifteenth consecutive pass in this fleet.**
+
+---
+
+## Pass 115 (2026-12-16) — cross-region reading on the gig-execution plane
+
+🥇 **SEVENTH confirmation of the fleet's regional law, and this plane states it more bluntly than any
+before it: a region is not thin, it is thin ON AN AXIS — and here each axis sits in a different
+hemisphere.**
+
+| axis | region that holds it | evidence |
+|---|---|---|
+| **The incumbent products the plane is written against** | **North America** | MainStage, Gig Performer, OnSong, BandHelper, Ableton Live — all proprietary, all healthy. **Zero open code attributable to the region.** |
+| **The one artefact with a clean commercial grant** | **EMEA** | `stronk-dev/Akkoord`, **Unlicense**, single Go binary, 0★, Dutch UI |
+| **Functional completeness** | **LATAM (Brazil)** | `acleitao-projects/LiveSetApp` — five-stem sync, mid-song reorder, Cifra Club import — **1★, no licence** |
+| **The band↔venue hand-off** | **APAC (Japan)** | `simota/stagebook` — stage plot, channel list, monitor requests, per-song cues — **0★, no licence** |
+| **The tempo-sync standard everything needs** | **EMEA (Berlin), as a VENDOR** | `Ableton/link` — GPLv2+ **or** proprietary-by-negotiation |
+| **The one agent integration** | **unplaced** | `areino/band-manager` (MCP server) carries no jurisdiction-bearing declaration |
+
+🔴 **No region holds two axes, and the three artefacts that are functionally best are in three different
+regions with no licence between them.** 📌 **A gig-execution engagement is therefore NECESSARILY
+multi-regional: the requirement set comes from Brazil, the only clean grant from the Netherlands, the
+venue workflow from Japan, and the product the client is leaving from California. That is precisely the
+shape a global studio can quote and a local supplier cannot.**
+
+🥇 **The regional finding that is new to this KB: the English-language index is not a sample of this
+plane, it is a BIASED one, and the bias is functional rather than merely demographic.** The English head
+holds the plane's **most-starred** artefacts; the non-English tail holds its **most-complete** ones.
+
+| probe | language | totals | best artefact it surfaced |
+|---|---|---|---|
+| `setlist`, `backing track`, `MainStage alternative` | English | 3,394 / 582 / 2 | `GigChain-Keys` (3/3 limbs, GPL-3.0, 34★) |
+| `cifras setlist`, `repertorio banda` | Portuguese | 18 / 38 | `LiveSetApp` (2/3 limbs + five-stem sync, **no licence**, 1★) |
+| `セットリスト` | Japanese | 38 | `stagebook` (the venue hand-off, **no licence**, 0★) |
+| `Setliste Band` | German | 🔴 **0** | — **searched, nothing found** |
+| `гастроли сетлист` | Russian | 🔴 **0** | — **searched, nothing found** |
+
+🔴 **The two zeros are DECLARED GAPS, not silence.** German and Russian were probed with the same
+one-term-per-query discipline as every other language (pass 114 proved a boolean `OR` is inert in this
+index) and returned nothing on-plane. **Published as searched-and-empty, because a gap nobody reports
+looks exactly like coverage.**
+
+⚠️ **Monoculture of evidence, fourth consecutive industry: only North America and EMEA are supported by
+instruments from a regulator, an accreditor or the regulator's own publications.** APAC's and LATAM's
+instrument numbers here come from **law-firm summaries, trade press and market-research trackers**, and
+every one of them is flagged in its regional section. **This is a property of what is published in
+English, not of what those regions do.**
+
+🔴 **Hardware coupling, measured, and it cuts across all four regions.** Four artefacts bind to **one
+named instrument or host** rather than to a protocol — `nBalykin/nord-sheets` (**Nord Stage 4**),
+`danielspils/this-seven-goes-to-eleven` (**Crumar Seven**), `Josu16/PercussionMIDIMatrix` (**Apple
+MainStage**), `soundshed/soundshed-app` (**Positive Grid Spark**). 📌 **Nothing on this plane is portable
+across a band's actual rig, and the instrument's nationality is NOT the author's — none of these four is
+placed on the strength of the hardware it drives, and saying so is the rule, not a disclaimer.**
+
+🔴 **No third-party code executed — 38th consecutive pass, it is POLICY. No action toward any outside
+party: 0 issues, 0 pull requests, 0 comments, 0 contacts.** The owners of the **twelve** unlicensed
+repositories in this census, of `macchant/Riffdeck` (whose `LICENSE` is an assistant's instructions) and
+of `lianemeth/bandrehearsal` (whose `LICENSE` is zero bytes) each have someone worth notifying — **a real
+outward action that needs a person's approval, and nobody is watching live, so it is declared and NOT
+taken. Sixteenth consecutive pass in this fleet.**

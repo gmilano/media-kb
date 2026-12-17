@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -11344,3 +11344,143 @@ the artefact. 📌 **Pass 103's detector is measuring a decade-long collapse in 
 to starring, and on a plane whose head was all created in 2026 it will flag the entire head. Published as
 an OBSERVATION with its plane named — no `R` number — and with the practical consequence stated: on this
 plane the detector has NO discriminating power and `Flow` is flagged, NOT excluded.**
+
+---
+
+# Pass 115 (2026-12-16) — foundations under the gig-execution layer
+
+> The layer beneath the setlist apps: the tempo-sync standard every one of them wants, the MIDI
+> transport they all speak, and the chart format they all read. **All rows verified 2026-12-16 by the
+> `repo:` gate and by reading licence bytes.**
+
+## 🥇 The foundation of this plane is dual-licensed and the commercial limb is one company's to grant
+
+| Repo | API field | **Licence BYTES** | ★ | Forks | Last push | What it is |
+|---|---|---|---|---|---|---|
+| [Ableton/link](https://github.com/Ableton/link) | 🔴 `NOASSERTION` | **GPLv2+ OR proprietary (dual)** — `LICENSE.md`, 801 B, opening *"Copyright 2016, Ableton AG, Berlin. All rights reserved."* | 1,378 | 189 | 2026-12-14 | **Ableton Link** — the de-facto standard for tempo and beat sync between devices and apps on a stage. |
+
+🔴 **This is the single most important procurement fact on the plane, and it is structural rather than
+incidental.** Link is the protocol by which a laptop, a drum machine and three phones agree on where
+beat one is. Every artefact in this census that wants to play a click **to** a band wants Link. **It is
+GPLv2-or-later for open use and proprietary-by-negotiation for closed use — with one company on the
+other side of the negotiation, and that company sells a competing product.** 📌 **A studio can ship a
+GPL deliverable on Link, or it can negotiate, or it can implement MIDI clock and lose the phones. There
+is no fourth door, and the decision belongs in week one of an engagement, not week six.**
+
+⚠️ **The permissive escape hatch is real but narrow and must be stated precisely:** the **Pure Data**
+external `abl_link~` and its Debian packaging are **BSD-3-Clause** *wrappers*, which is compatible with
+either limb — **the wrapper is BSD, the engine underneath is still Link.** A BSD wrapper around a
+dual-licensed core does not make the core permissive, and reading it that way is how a proprietary
+product acquires a GPL obligation.
+
+## The rest of the foundation layer, and why it is so thin
+
+| Layer | What the plane needs | What exists openly | Verdict |
+|---|---|---|---|
+| **Tempo / beat sync** | Link | `Ableton/link` (dual) + BSD wrappers | **Gated by one vendor** |
+| **Transport** | MIDI clock, program change, Web MIDI | Browser **Web MIDI API** + per-app code | **Standard, no library needed** — `nBalykin/nord-sheets` and `Josu16/PercussionMIDIMatrix` each reimplement it |
+| **Chart format** | ChordPro | [ChordPro/chordpro](https://github.com/ChordPro/chordpro) **Artistic-2.0**, 549★ — censused by an earlier pass | **The one genuine standard the plane agrees on** |
+| **Per-song patch state** | a portable rig description | 🔴 **NOTHING.** Every artefact invents its own file format | **The real gap — see below** |
+| **Stage paperwork** | plots, channel lists, timetables | only `simota/stagebook` (no licence) | **One artefact, unusable** |
+
+🥇🥇 **THE PLANE HAS NO INTERCHANGE FORMAT FOR THE THING IT EXISTS TO MOVE.** ChordPro standardises the
+*chart*; **nothing standardises the SET** — the ordered list with its per-song tempo, key, patch,
+stems and segue. Measured across the census: `vrslev/playbacker` stores a set as **YAML**,
+`xDarkzx/GigChain-Keys` warns in its own README that *"setlist files may still change between
+versions"*, `simota/stagebook` exports **JSON** to `localStorage` and a share-URL, `stronk-dev/Akkoord`
+keeps it in **SQLite**, and `acleitao-projects/LiveSetApp` holds `.txt`/`.cho` plus its own state.
+📌 **Six artefacts, six private formats, zero importers between them. A band that outgrows one app
+retypes the night. For a studio this is the most concrete greenfield deliverable on the plane and it is
+a specification, not a model: `setlist.json` with per-song tempo, key, patch reference, stem manifest
+and segue — publishable, permissive, and valuable precisely because no vendor benefits from writing
+it.**
+
+## Pass 103's star:fork synthetic detector — run as required, and it reads COHORT again
+
+| Repo | ★ | Forks | ★:fork | Created |
+|---|---|---|---|---|
+| `shurshun/count-in` | 151 | 2 | **75.5** 🚩 | 2026-11 |
+| `xDarkzx/GigChain-Keys` | 34 | 1 | **34.0** 🚩 | 2026-09 |
+| `jjazzboss/JJazzLab` | 634 | 55 | 11.5 | 2019-09 |
+| `Ableton/link` | 1,378 | 189 | 7.3 | 2016-02 |
+| `pandulapeter/campfire` | 130 | 18 | 7.2 | 2017-11 |
+| `devmount/SongDrive` | 48 | 7 | 6.8 | 2016-11 |
+| `suckyble/ReaSetlistManager` | 33 | 5 | 6.6 | 2025-12 |
+| `jimm/patchmaster` | 22 | 4 | 5.5 | 2012-04 |
+| `soundshed/soundshed-app` | 127 | 25 | 5.0 | 2021-01 |
+
+🔴 **Replicating pass 114 exactly: the ratio sorts by CREATION DATE, not by plausibility.** Everything
+created 2016–2021 sits at **5.0–7.3**; the two artefacts created in 2026 sit at **34.0 and 75.5**.
+**Both are FLAGGED and NEITHER is excluded** — `count-in`'s 151★ in eleven weeks and `GigChain-Keys`'s
+eye-verified feature set are both consistent with genuine recent attention rather than inflation.
+📌 **Second consecutive plane on which pass 103's detector has no discriminating power because the head
+is new. The detector measures the era in which a repository was created, and should carry that caveat
+every time it is cited.**
+
+## MIT byte-constant — SEVENTH industry, denominator declared and NOT inflated
+
+**8** MIT licence files were recovered on this plane. **8 / 8 normalise to exactly 1,020 B**, from a raw
+range of **1,057–1,095 B** (spread **38 B**), digest **`fe2a9817987f`**.
+
+| repo | raw | normalised |
+|---|---|---|
+| `prof-spock/LilypondToBandVideoConverter` | 1,057 B | **1,020 B** |
+| `vrslev/playbacker` | 1,060 B | **1,020 B** |
+| `ako/backing-tracks` | 1,063 B | **1,020 B** |
+| `OpenSetList/opensetlist-app` | 1,068 B | **1,020 B** |
+| `soundshed/soundshed-app` | 1,069 B | **1,020 B** |
+| `shurshun/count-in` | 1,073 B | **1,020 B** |
+| `actus7/cifrashub` | 1,079 B | **1,020 B** |
+| `devmount/SongDrive` | 1,095 B | **1,020 B** |
+
+🥇 **And this run resolves, in this KB's favour, a caution that has been carried for two passes.** Pass
+113 recorded that the digest is *implementation-specific* and that only the LENGTH is the constant;
+pass 114 repeated the caution at `n=2` when it again got `fe2a9817987f` rather than the fleet's
+`b854c0b41057`. **This pass re-implemented the normaliser from scratch, from the prose specification
+committed in `compose/patterns.md`, and got `fe2a9817987f` again.** 📌 **An independent
+reimplementation reproducing the digest means the digest is reproducible FROM THE SPEC, so the
+divergence from `b854c0b41057` is a difference in the SPECIFICATION VERSION, not implementation noise.
+The caution was aimed at the wrong thing: compare digests only against the same written spec, and the
+spec, not the digest, is what the fleet must version.**
+
+⚠️ **One row earns a note.** `prof-spock/LilypondToBandVideoConverter`'s file carries **no "MIT
+License" title line at all** — it opens directly on `Copyright 2018, Dr. Thomas Tensi` — and still
+lands on 1,020 B. **The normaliser strips the title where it exists and is unharmed where it never
+did**, which is the first time that limb of it has been exercised on this plane.
+
+## `sort=updated` — fifteenth run of `healthcare` `c45`'s errand, and the tail is the plane
+
+**All 20** of the most recently pushed `setlist` repositories were pushed on **2026-12-16**, the day of
+this pass. Measured, not estimated:
+
+| measurement | reading |
+|---|---|
+| at **0 ★** | **17 / 20** (the exceptions: `campfire` 130★, `dguedry/stagerig` 16★, `larszu/UnableSet` 1★) |
+| at **0 forks** | **17 / 20** |
+| **no licence declared** | **16 / 20** |
+| description or name not in English | **5 / 20** — `ambrus-k/Pepeto-setlisty` (Slovak), `andrehz4/setlists-pj-ev` (Portuguese), `snowdrop2089-cmyk/Setlist-Pulse` (Japanese), `ganderdesign/guitare` (French), `AliKilic7/KonserSetlist` (Turkish) |
+
+🔴 **And the errand paid for itself twice over: two genuinely on-plane artefacts appear in this listing
+that NO star-ordered query returned.**
+
+| Repo | Licence (BYTES) | ★ | Created | What it is |
+|---|---|---|---|---|
+| [dguedry/stagerig](https://github.com/dguedry/stagerig) | **GPL-3.0** (35,149 B) | 16 | 2026-09-13 | **A live-performance plugin host for Linux**, for keyboards and audio — *"point your keyboards at it and it plays"*. **A second MainStage-class host, independent of `GigChain-Keys` and born within three weeks of it.** |
+| [larszu/UnableSet](https://github.com/larszu/UnableSet) | **No licence file** | 1 | 2026-07-05 | Browser-based setlist and playback controller for **Ableton Live**, building a live-reorderable setlist from locators. |
+| [bloodearnest/chordless](https://github.com/bloodearnest/chordless) | **No licence file** | 0 | 2025-11-22 | Managing and sharing chord charts and setlists. |
+
+🥇 **`dguedry/stagerig` sharpens this pass's central media finding.** The sealed envelope predicted the
+plane was permanently fragmented; `GigChain-Keys` refuted that; **`stagerig` shows the refutation is not
+a single lucky repository but a COHORT — two independent live-performance plugin hosts, both created in
+September 2026, both still pushing in December.** 📌 **Something changed on this plane in Q3 2026, and
+whatever it is produced at least two independent answers to the same problem within three weeks. The
+most likely cause — that writing a cross-platform plugin host got dramatically cheaper — is a
+hypothesis this pass states and does NOT claim to have measured.**
+
+🔴 **`sort=stars` cannot see this population at all, and it is where the plane's distinctiveness lives.**
+`stronk-dev/Akkoord` (the only public-domain dedication), `nBalykin/nord-sheets` (the only Nord Stage
+controller), `areino/band-manager` (the only MCP server), `danielspils/this-seven-goes-to-eleven` (the
+only Crumar tooling) and `dguedry/stagerig` (the second plugin host) are **all at 0–16★ and four of the
+five are invisible to a star-ordered census.** 📌 **Fifteenth consecutive run of this errand and its
+largest payout yet: five of the nine most distinctive artefacts in this census would not have been
+found without it.**

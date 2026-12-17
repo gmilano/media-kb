@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -5886,3 +5886,60 @@ any keyword-matching census, and the distinction is the whole point:**
 vertical script is unusable for the broadcast it was localised for, and on this plane that is 10 out of
 10.** 🔴 **For a studio this is the plane's largest unserved requirement and it is a genuine
 differentiator: Arabic-language and Japanese broadcast prompting has no open implementation at all.**
+
+---
+
+# Pass 115 (2026-12-16) — deployable platforms on the gig-execution plane
+
+> Real, running systems a studio could stand up for a client this week, with the licence read from the
+> bytes. **The honest headline: on this plane there are exactly three, and the two best are copyleft.**
+
+## The three that can actually be deployed
+
+| Platform | Repo | Licence (BYTES) | ★ | Deployment shape | What you get | What it costs you |
+|---|---|---|---|---|---|---|
+| **GigChain Keys** | [xDarkzx/GigChain-Keys](https://github.com/xDarkzx/GigChain-Keys) | **GPL-3.0** (35,149 B) | 34 | Desktop app — Windows 10/11, macOS Apple Silicon, Linux AppImage/.deb | The whole rig: setlist with per-song VST3/VST2 sounds, chords and lyrics sized to read from the keys, a click, tempo per song, MIDI clock in/out, backing tracks with up to eight stems routed to separate outputs | **GPL-3.0**, and a **public alpha** whose README warns setlist file formats may change between versions |
+| **stagerig** | [dguedry/stagerig](https://github.com/dguedry/stagerig) | **GPL-3.0** (35,149 B) | 16 | Linux plugin host | A live-performance plugin host for keyboards and audio | **GPL-3.0**; Linux only |
+| **Akkoord** | [stronk-dev/Akkoord](https://github.com/stronk-dev/Akkoord) | 🥇 **Unlicense** (1,212 B) | 0 | **Single Go binary + SQLite, no external services** | Chord sheets, setlists, rehearsal planning, a song library and session recordings, self-hosted | **Dutch-language interface**; 0★, so no community to lean on |
+
+🥇 **`stronk-dev/Akkoord` is the most commercially usable artefact on the entire plane and it has zero
+stars.** A **public-domain dedication** imposes nothing at all — no attribution, no copyleft, no notice
+— and it ships as **one Go binary with SQLite and no external dependencies**, which is the easiest
+deployment shape in this census by a wide margin. 📌 **A studio evaluating this plane on stars would
+rank it last of twenty-eight and would be wrong. The only work it needs is internationalising a Dutch
+UI, which is a week, against the alternative of a GPL obligation or a from-scratch build.**
+
+## What does NOT exist here, stated plainly
+
+**There is no Odoo for this plane.** There is no permissively-licensed, multi-tenant, maintained
+platform that a band, a venue or a tour could adopt as a system of record. The comparison this KB uses
+across industries does not have a candidate here:
+
+| The usual comparator | On this plane |
+|---|---|
+| Odoo (ERP), OpenMRS (healthcare), Moodle (education) — permissive or at least mature copyleft, multi-tenant, with an ecosystem | **Nothing.** The largest artefact is a 634★ backing-track generator (LGPL-2.1); the most complete is an eleven-week-old GPL public alpha; the most usable is a 0★ Go binary with a Dutch UI |
+| A standard data format to migrate between vendors | **Nothing.** Six artefacts, six private formats, zero importers (see `repos/foundations.md`) |
+| A hosted open-core option | **Nothing.** Not one artefact on the plane offers a paid cloud tier |
+
+🔴 **The absence of any open-core business model on this plane is itself the explanation for its
+shape.** Pass 113 derived its laws where the integration boundary is a remote metered API and a vendor
+has a reason to keep a repository alive. **Here nobody is monetising anything**: no artefact has a paid
+tier, no artefact has a cloud, and `GigChain-Keys` advertises *"Free forever, no ads, no account"* as a
+selling point. 📌 **This is why artefacts stall rather than pivot, and why licence hygiene is poor: there
+is no commercial counterparty anywhere on the plane to whom a licence would matter. Compare the
+prompter plane (pass 114), which reached the same conclusion from a null integration boundary — two
+different absences, one shared consequence.**
+
+## The adjacent platforms a client will ask about, and the line drawn around them
+
+Recorded as **census decisions**, not silently dropped:
+
+| Artefact | Decision | Reason |
+|---|---|---|
+| [ntworm/rc-setlist](https://github.com/ntworm/rc-setlist) (9★) | **On-plane, UNUSABLE** | PolyForm **Noncommercial** 1.0.0 by bytes. It is the only setlist tooling for **Ableton Live**, the DAW most touring playback rigs actually run — and a client deliverable may not touch it. |
+| [jwilkins/booth](https://github.com/jwilkins/booth) (32★, `NOASSERTION`) · `kckDeepak/AI-DJ-Mixing-System` (67★, MIT) | **ADJACENT, not on-plane** | A DJ set is an ordered performance, but there is no band, no click played *to* anyone and no per-song patch. Classified out to keep the plane crisp; flagged here because a client who says "setlist" sometimes means a DJ rig. |
+| `DaiMoO-Studio/AnyBacking` (9★, AGPL-3.0) | **EXCLUDED per the sealed restraint** | Its purpose is **vocal removal from commercial recordings** to make sing-along tracks, not a band rehearsing its own material. Excluded as sealed, and **no technique from it is reproduced.** |
+| `Selbi182/SetlistFmToSpotifyPlaylist` (50★, MIT) · `leopic/chronicles` · `alexdanilowicz/Setlist-Visualizer` | **OFF-PLANE — the fan-archive limb** | These record what an audience *heard*; the plane is about what a performer *does*. See `intel/trends.md` for why that distinction is load-bearing in Japanese. |
+| `sandiz/rs-manager` (55★) · `xlzipx/clone-hero-chart-manager` (50★) | **OFF-PLANE — rhythm games** | Rocksmith and Clone Hero setlists are game content. |
+| `mlenzen/collections-extended` (47★, Apache-2.0) | **OFF-PLANE — homograph** | A Python `setlist` is a data structure (unique list / indexed set). |
+| `mattasolik-design/nmc-public-assets` | **OFF-PLANE — worship, already censused** | Church social-post graphics. The house-of-worship presentation plane was censused by an early pass (`OpenLP` 10, `FreeShow` 8). |

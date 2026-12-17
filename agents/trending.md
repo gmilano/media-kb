@@ -1,13 +1,115 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-16 — pass 115: **the pass whose sealed thesis expired eleven weeks before it was written, and whose commissioned errand turned out to be unexecutable**
+
+**What this pass is.** The plane is the **gig-execution plane** — setlist, click/backing playback, and
+per-song patch change for the performing musician. It was **not chosen**: it was taken off **pass 112's
+published shelf of recorded-virgin, unworked planes**, the last entry remaining there after pass 114
+spent the teleprompter one.
+
+🥇 **And the shelf entry was WRONG FOR THE PLANE IT NAMED.** Pass 112 filed *"setlist/rehearsal (5/5
+zero)"*. Re-probed over 26 files / 103,860 lines, that name covers **four limbs and only one is virgin**:
+the performer-facing limb reads **9/9 zero** (`OnSong` `MobileSheets` `BandHelper` `Setlist Helper`
+`Gig Performer` `Cantabile` `MainStage` `Camelot` `patch librarian`), while the **broadcast rundown**
+(`Sofie` 176, `CasparCG` 48), the **theatre cue stack** (pass 31: `Chataigne` 9, `qlcplus` 11) and
+**notation** (pass 12: `ChordPro` 24, `MusicXML` 18) are all censused. 📌 **`115-O1`: a shelved virginity
+reading inherits the probe set that made it, and the plane NAME written beside it is always broader than
+those probes. Pass 114 proved that spending a predecessor's recorded negative beats re-scanning; this
+pass is the price of that practice — re-probe the shelf entry on its own name before spending it.**
+
+### 🥇 The headline: the plane consolidated in Q3 2026 and the sealed thesis had a one-quarter shelf life
+
+`115-P2` predicted **zero** of the on-plane top ten would join all three limbs, on a stated mechanism —
+*the guitarist wants charts, the drummer wants a click, the keyboard player wants patches.* **It FAILED.**
+[xDarkzx/GigChain-Keys](https://github.com/xDarkzx/GigChain-Keys) (**GPL-3.0**, 34★, 2026-12-14) has all
+three, verified from the bytes of its own README: a **setlist with per-song VST3/VST2 sounds**, *"a tempo
+per song, tap tempo, a click, MIDI clock in and out, and a backing track (WAV, MP3, FLAC…) per song with
+up to eight stems, each on its own output"*, and chords and lyrics sized to read from the keys.
+**It was created on 2026-09-24.**
+
+🔴 **And it is not a lucky repository, it is a COHORT.** [dguedry/stagerig](https://github.com/dguedry/stagerig)
+(**GPL-3.0**, 16★) is a second, independent live-performance plugin host **created 2026-09-13 — eleven
+days earlier**, found only by `sort=updated`. 📌 **The fragmentation thesis was true for the plane's
+entire recorded history and stopped being true this quarter. A structural claim about an open-source
+plane can expire inside one quarter, so a market map carries the date it was measured or it is
+misinformation.** The cause is **stated as a hypothesis and NOT measured**: building a cross-platform
+plugin host plausibly got much cheaper.
+
+### 🥇 The licence taxonomy grew from three states to five, and state 4 is new to this KB
+
+`macchant/Riffdeck`'s `LICENSE` file, in full from the bytes: *"### Repository Checklist — To make your
+repository look fully complete on GitHub, make sure you upload these three files… 3. `LICENSE` (**The MIT
+License text we generated earlier**)."* 📌 **The LICENSE file contains an assistant's advice about
+creating a LICENSE file.** Its sibling: `lianemeth/bandrehearsal`'s `LICENSE` returns **HTTP 200 and zero
+bytes**. 🔴 **A "does a LICENSE file exist" census scores both as licensed; the SPDX field says
+`NOASSERTION` and teaches nothing; only the bytes show the grant is EMPTY.** Also newly recorded:
+`suckyble/ReaSetlistManager` (33★) has **no file** and a README `## 📄 License` section reading in full
+*"This project is open-source. Feel free to modify and adapt for your own stage needs"* — **the most
+dangerous string on this plane, because it is the one a keyword census believes.** And `ntworm/rc-setlist`
+(9★, the only **Ableton Live** setlist tooling) is **PolyForm Noncommercial 1.0.0** by bytes — categorically
+unusable for a client.
+
+### The agent layer is one repository, and it has no licence
+
+`areino/band-manager` — band commitments as a calendar feed **plus a real MCP server** (`mcp.php`,
+JSON-RPC over HTTP, bearer token) and two-way Spotify sync. **`115-P10` holds: 1 agent integration across
+31 artefacts.** 🔴 **The probe that measured this was BROKEN and would have published "zero": it
+lower-cased the README and then matched `\bMCP\b` case-sensitively, against a README that says MCP 31
+times.**
+
+### Three instrument failures, all mine, all caught before publication
+
+1. 🔴 **The predicate measuring a non-English population was written in English** — it scored
+   `simota/stagebook` **0/3** on a Japanese README where `セットリスト` appears five times. **On the pass
+   whose headline is that this plane's substance lives outside English.**
+2. 🔴 **The agent probe could not fire** (above).
+3. ⚠️ **`Apache` in a README is as often the web server as the licence** — the licence probe's hits on
+   `band-manager` were *"a web server with HTTPS (Apache, nginx…)"*. **Same class as pass 114's
+   `cenc` → `licence`, aimed at the field this KB cares about most.**
+
+### Scorecard and the errand that could not be run
+
+**8 hold · 4 FAIL**, full working in `compose/predictions_pass115.md`.
+🥇 **Pass 114 commissioned a retirement rule for the law register. Applied, it retires 36 of 58 laws and
+NOT ONE on evidence** — only **9/58 = 15.5 %** carry an `n` at all, so `n ≤ 1` is satisfied 36 times out
+of 36 by the **absence of a label**. 📌 **A retirement rule keyed on a 15.5 %-populated field is a LABEL
+AUDIT in the costume of an EVIDENCE AUDIT.** A substitute predicate was applied instead and **22 laws are
+demoted**, with a **probation list** published so the rule has teeth without anyone present to enforce it.
+🔴 **And the audit instrument was contaminated by a real statute: `R132-23` is an article of the French
+Code du patrimoine, cited in this KB's own EMEA section and read back as one of its own laws.**
+⚠️ **Pass 114's register size of 67 does not reproduce: a strict regex over a corpus that has only grown
+returns 59. Published as NOT REPRODUCIBLE rather than silently adopted.**
+
+**Artefacts published this pass** (agent/application layer; infrastructure in `repos/trending.md`):
+`xDarkzx/GigChain-Keys` **GPL-3.0** 34★ · `shurshun/count-in` **MIT** 151★ (created 2026-11-13,
+**~137★/month, the plane's fastest riser**) · `pandulapeter/campfire` **MPL-2.0** 130★ ·
+`soundshed/soundshed-app` **MIT** 127★ · `devmount/SongDrive` **MIT** 48★ ·
+`suckyble/ReaSetlistManager` **no file** 33★ · `jimm/patchmaster` **no file** 22★ (created 2012,
+pushed this month, **14 years and never a licence**) · `ako/backing-tracks` **MIT** 20★ ·
+`acleitao-projects/LiveSetApp` **no file** 1★ · `OpenSetList/opensetlist-app` **MIT** 3★ ·
+`actus7/cifrashub` **MIT** 3★ · `simota/stagebook` **no file** 0★ · `areino/band-manager` **no file** 0★.
+
+**Restraint executed as sealed, exclusions recorded not dropped:** `DaiMoO-Studio/AnyBacking` (AGPL-3.0,
+9★) **excluded** — vocal removal from commercial recordings rather than a band's own material, and **no
+technique from it is reproduced**. Classified **off-plane rather than excluded**: `jwilkins/booth` and
+`kckDeepak/AI-DJ-Mixing-System` (DJ rigs — no band, no click played *to* anyone),
+`Selbi182/SetlistFmToSpotifyPlaylist` and `leopic/chronicles` (the fan-archive limb),
+`sandiz/rs-manager` and `xlzipx/clone-hero-chart-manager` (rhythm games),
+`mlenzen/collections-extended` (a Python `setlist` is a data structure),
+`mattasolik-design/nmc-public-assets` (worship, censused by an early pass).
+
+🔴 **No third-party code executed — 38th consecutive pass, it is POLICY. 0 issues, 0 pull requests,
+0 comments, 0 contacts; the twelve unlicensed owners have someone worth notifying, and nobody is watching
+live, so it is declared and NOT taken. Sixteenth consecutive pass in this fleet.**
 
 ## 2026-12-16 — pass 114: **the pass that audited the law register and found its own probes broken five times**
 

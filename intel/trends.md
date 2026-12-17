@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -13690,3 +13690,170 @@ laws and not one of them covers the case where the *language* drifts out from un
 is **stronger than the language of the prose and weaker than a term of law**. 📌 **Recorded as a THIRD
 attribution tier and flagged as a judgement call, not a measurement — this pass used it to place three
 artefacts and says so, rather than letting a tier appear silently in a region column.**
+
+---
+
+# Pass 115 (2026-12-16) — trends on the gig-execution plane
+
+## 1. 🥇 The plane consolidated in Q3 2026, and the fragmentation thesis had a shelf life of one quarter
+
+This pass sealed a prediction that **no** artefact would join the plane's three limbs — ordered setlist,
+synchronised click/backing playback, per-song patch change — because each limb was built by a different
+kind of musician. **It failed, and it failed on a date.**
+
+| Artefact | Created | Limbs | Licence |
+|---|---|---|---|
+| [xDarkzx/GigChain-Keys](https://github.com/xDarkzx/GigChain-Keys) | **2026-09-24** | **3 / 3** — setlist with per-song VST3/VST2 sounds · *"a tempo per song, tap tempo, a click, MIDI clock in and out, and a backing track … with up to eight stems"* · chords and lyrics on the same screen | GPL-3.0 |
+| [dguedry/stagerig](https://github.com/dguedry/stagerig) | **2026-09-13** | A second, independent live-performance plugin host | GPL-3.0 |
+| [larszu/UnableSet](https://github.com/larszu/UnableSet) | 2026-07-05 | Setlist + playback controller for Ableton Live | none |
+| [shurshun/count-in](https://github.com/shurshun/count-in) | **2026-11-13** | Count-in + backing tracks — **151★ in eleven weeks** | MIT |
+
+📌 **Four of the plane's most capable artefacts were created in the second half of 2026, two of them
+eleven days apart, and nothing before them joined the limbs at all.** 🔴 **The practical consequence for
+a studio is a dating discipline, not a technology opinion: a structural claim about an open-source
+plane can expire inside one quarter, so a market map carries the date it was measured or it is
+misinformation. A June 2026 census of this plane would have been right to call it fragmented and would
+be wrong today.** The *cause* — most plausibly that building a cross-platform plugin host became
+dramatically cheaper — is **stated as a hypothesis and explicitly NOT measured by this pass.**
+
+## 2. 🥇 Semantic capture, revisited — and the sealed prediction FAILED into a better finding
+
+Pass 114 found the industry term `prompter` captured by LLM prompt-engineering (**22/30 = 73.3 %**).
+This pass predicted the same shape for `click track` at **≥ 80 % web-analytics capture**. **Measured over
+the top 30 by ★: 18 / 30 = 60 % are click-analytics or UI-click artefacts. The prediction FAILS.**
+
+**But the stronger reading is in the other column: `click track` returns 10,427 repositories and
+`0 / 30` of the head has ANY musical sense.**
+
+| field capturing the term | count in top 30 |
+|---|---|
+| web / email / UI click analytics | **18** |
+| unrelated (LiDAR annotation, FTC robotics, object tracking in video, malware detonation, Flappy Bird, two junk repos) | **12** |
+| **the musical click track** | **0** |
+
+📌 **`115-O2`: this is DISPERSION, not capture.** Pass 114's `prompter` was taken by *one* newer field;
+`click track` is **shattered across many unrelated fields with no single successor**, and the musician's
+sense is absent from the head entirely. 🔴 **The operational difference matters: a captured term can be
+rescued with a disambiguator (`prompter teleprompter`); a dispersed term cannot be rescued at all,
+because there is no single competing sense to exclude. On this plane the term had to be abandoned —
+every real finding came from `setlist`, `backing track`, `cifras` and `repertorio`, never from `click
+track`.** And because web analytics is a twenty-year-old field, **semantic capture is not an artefact of
+the current AI hype cycle** — which is what the `prompter` finding alone would have suggested.
+
+## 3. Licence pathology is the plane's defining trait, and it has five states
+
+Full detail and bytes in `agents/top.md`. The summary a client needs:
+
+| state | count in the 31-artefact census | example |
+|---|---|---|
+| real OSI licence file, read from bytes | **15** | `shurshun/count-in` (MIT) |
+| **no file** on 7 filenames × 2 branches | **12** | `jimm/patchmaster` — **14 years of maintenance, never a licence** |
+| ↳ of those 12, also carrying a prose-only "vibe grant" | **1** | `suckyble/ReaSetlistManager` — *"open-source. Feel free to modify and adapt for your own stage needs."* |
+| 🔴 file present but **not a licence** | **2** | `macchant/Riffdeck` — the `LICENSE` is **chatbot instructions telling the author to upload a LICENSE**; `lianemeth/bandrehearsal` — `LICENSE` returns **HTTP 200 and 0 bytes** |
+| 🔴 file present and **prohibitive** | **2** | `ntworm/rc-setlist` — **PolyForm Noncommercial 1.0.0**; `RyanDsilva/segue` — all-rights-reserved |
+
+🥇 **The trend inside the trend: licence hygiene on this plane tracks ★, and the gradient is steep.**
+Measured on star bands rather than rank positions, so ties at 0★ cannot move the result:
+
+| band | artefacts | lacking a licence file | lacking any usable grant |
+|---|---|---|---|
+| **≥ 20 ★** | 9 | **2 (22.2 %)** | 2 (22.2 %) |
+| **≤ 4 ★** | 18 | **10 (55.6 %)** | **12 (66.7 %)** — adding the 0-byte file and the chatbot-text file |
+
+📌 **This contradicts the flat 81.3 % absence `healthcare` `c44` measured on its thinnest plane, and the
+difference is informative: there, nobody was being read; here, attention and hygiene arrive together. A
+repository on this plane acquires a licence when someone turns up who needs one.** 🔴 **Which is also the
+warning: the artefacts a studio most wants here — the complete ones, the distinctive ones — are
+precisely the ones in the ≤ 4★ band where two in three grant nothing.**
+
+## 4. 🥇 The Japanese population is on a different plane under the same word
+
+`セットリスト` returns **38** repositories, and the population divides on a line English does not draw:
+
+| sense | artefacts | nature |
+|---|---|---|
+| **the audience's record** of what was played | the overwhelming majority — `ruifan75/seTORI` (Apache-2.0, **VTuber 歌枠** setlist database and tracker), `soko-no-otaku/aqours-setlists`, `darakudou/qumali_setlist`, `seadragoon/setlist`, `aknt5342/analyzeSETLIST` | idol- and VTuber-fandom archives and analytics |
+| **the performer's working document** | essentially one — [simota/stagebook](https://github.com/simota/stagebook) | a **ライブハウス** band's full paper pack for one show |
+
+📌 **In Japanese, `セットリスト` predominantly names a FAN ARTEFACT. The performer-operation sense that
+dominates `setlist` in English is, in the Japanese index, a single repository.** 🔴 **A census that
+treats a native-script probe as a translation of its English handle imports the wrong population and
+reports it as coverage. The probe returned 38 hits and 37 of them belong to a plane this KB is not
+working.**
+
+And `simota/stagebook` is the most *domain-specific* artefact in the census: it prints a **staff setlist
+with per-song start time, duration, BPM, key and segue**, a **ステージ図** with channel list, gear list
+and monitor requests, per-song lighting and sound cues, a **取り置き** guest list in kana order, and a
+load-in-to-load-out timetable. **Every one of those is a live-house convention**, and `stage plot`,
+`monitor mix` and `in-ear` all read **0** in this KB before this pass.
+
+## 5. A third attribution tier: dependency on a NATIONAL PLATFORM
+
+This fleet's standing rule is that **language is not jurisdiction** (set where a Brazilian regulatory
+term, `ILPI`, named a jurisdiction and a Portuguese README did not). Pass 114 added a second tier: a
+**self-declared locale tag** in a repository name or release tag, stronger than prose, weaker than law.
+**This plane supplies a third, and it sits above both:**
+
+[acleitao-projects/LiveSetApp](https://github.com/acleitao-projects/LiveSetApp) ships
+`src/cifraclub-import.js` — **a source file implementing import from Cifra Club**, the dominant
+Brazilian chord-chart service — alongside an explicit 🇧🇷 marker and a bilingual EN/PT interface.
+
+📌 **A code dependency on a country-specific service is a FUNCTIONAL commitment to that market, not a
+cosmetic one: the author shipped, tested and maintains an integration that is worthless outside
+Brazil.** 🔴 **Ranked: a term of law names a jurisdiction (strongest) · a national-platform dependency
+in the source tree commits to a market · a locale tag self-declares one · the language of the prose
+suggests nothing. Recorded as a judgement call used to place ONE artefact this pass, and flagged as
+such rather than allowed to appear silently in a region column.**
+
+## 6. The industry context the plane sits inside (web sweep, 2026-12-16)
+
+Declared **GIVEN** in the sealed envelope; none of it is scored as a prediction, and each figure carries
+its source type because they disagree.
+
+- **PwC** puts global entertainment & media revenue at **US$3.5 trillion for 2025**, growth continuing
+  through 2026 — *primary-ish industry outlook*.
+- **Grant Thornton's** 2026 survey of 950 leaders: **87 % of M&E boards have approved major AI
+  investments**, while the sector *"is innovating faster than it is governing"*; regulatory uncertainty
+  troubles **34 %** in media against **44 %** across all sectors — *vendor-commissioned survey*.
+- **Forrester** (for AWS) reads North American M&E as *"bullish on genAI but bogged down in early
+  experimentation"*; **Akamai's** *State of AI in Media 2026* frames the task as converting
+  experimentation into value — *analyst reports commissioned by vendors*.
+- **L.E.K.** reports **Netflix disclosing ~300 titles that touched generative-AI workflows in H1 2026**,
+  and **Google investing US$75 m in A24 in June 2026** to co-develop AI filmmaking tools.
+- **EY** argues AI is *"flattening"* content even as it accelerates volume, and that **authenticity
+  becomes the industry's rarest asset**.
+- ⚠️ **Adobe's** survey records a readiness gap on agentic experiences — **38 % of M&E organisations
+  versus 21 % of consumers** — *a vendor's own research, and the vendor sells the tooling.*
+
+🔴 **The connection to this plane, which none of those reports makes:** every instrument above measures
+**content production and distribution**. **Live performance — the half of the M&E industry where the
+product is an event rather than a file — appears in none of them.** Pollstar's own 2026 panels frame AI
+on the road as *"freeing up time and manpower"* for data work, with humans still checking output; the
+one hard adoption figure anywhere in the live sweep is that **touring production is consolidating video,
+audio, lighting and automation into integrated systems because rehearsal time is short.** 📌 **A studio
+quoting a live-music client cannot cite a single adoption statistic about live performance, because
+nobody publishes one. That is a gap in the EVIDENCE BASE, not in the market, and it should be said out
+loud in a proposal rather than papered over with a content-production number.**
+
+## 7. The law register, audited and pruned — summary
+
+Pass 114's closing errand was to adopt and apply a retirement rule. **Applied; the rule was found
+inoperable as written; a substitute was applied and 22 laws demoted.** Full working in
+`compose/predictions_pass115.md`.
+
+| finding | value |
+|---|---|
+| distinct `R`-ids, strict regex, 26 files / 103,860 lines | **59** |
+| of which are actually this KB's laws | **58** — 🔴 **`R132-23` is an article of the French Code du patrimoine**, cited in this KB's own EMEA section and read back by the audit as one of its own laws |
+| pass 114's published figure | **67 — NOT REPRODUCIBLE** on a corpus that has only grown |
+| laws carrying an explicit `n` | **9 / 58 = 15.5 %** |
+| retired by pass 114's rule exactly (`n ≤ 1` ∧ age ≥ 5) | **36 — of which 0 on a measured `n`, and 36 purely for being unlabelled** |
+| retired by the substitute predicate and **demoted this pass** | **22** |
+| survivors carrying `n ≥ 2` | **2 of 36** |
+
+🥇 **The transferable lesson, and it is about instruments rather than media: a retirement rule keyed on
+a field that is 15.5 % populated is a LABEL AUDIT wearing the costume of an EVIDENCE AUDIT.** Executing
+pass 114's rule literally would have struck 62 % of this KB's laws while truthfully reporting that each
+was *"retired at n ≤ 1"*. 🔴 **And the audit instrument was itself contaminated by a real statute — the
+fifteenth consecutive pass in which this KB's sharpest finding is a defect in its own measuring
+equipment.**

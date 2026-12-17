@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -10299,3 +10299,152 @@ evidence is the authors' own README prose, which is a claim about provenance and
   whole copyright line, so the rider vanishes and the file scores a clean 1,020 B. 📌 **A rider placed ON
   the copyright line is invisible to the fleet's MIT constant. The instrument proves the BODY is stock
   MIT; it cannot see a reservation bolted to the header. Read the first three lines by eye.**
+
+---
+
+# Pass 115 (2026-12-16) — the gig-execution layer: setlist, click and patch change
+
+> **Plane:** software that gets a performing musician through their own show — the **ordered setlist**,
+> the **synchronised backing-track / click playback** the band plays to, and the **per-song patch or
+> preset change** that reconfigures the performer's own rig between numbers. The operator **is the
+> performer**. Not the theatre cue stack (pass 31), not the broadcast rundown (`Sofie`/`CasparCG`,
+> already censused), not the prompter (pass 114), not notation (pass 12).
+> **Every row verified 2026-12-16**: existence through the `repo:` gate (**32/32 present**, re-run
+> *after* writing), ★ and push dates from `search/repositories`, and **licence read from the actual
+> bytes on 7 filenames × 2 branches** — which on this plane changed the verdict five times.
+
+## 🥇 The licence finding that governs this entire plane — FIVE STATES, NOT TWO
+
+This KB's licence taxonomy had two states (file present / file absent), to which `healthcare` `c44`
+added a third (declared in prose only). **This plane has five, and four of them are indistinguishable
+from "open source" to any census that reads names instead of bytes.** Every row below was fetched.
+
+| state | artefact | API `license` | what the BYTES actually are |
+|---|---|---|---|
+| **1. Real OSI licence file** | `shurshun/count-in` | `MIT` | MIT, 1,073 B → normalises to 1,020 B ✅ |
+| **2. No file at all** | `jimm/patchmaster` (22★, alive since 2012) | `null` | 7 filenames × 2 branches = **404 on all 14** |
+| **3. Prose-only "vibe grant"** | `suckyble/ReaSetlistManager` (33★) | `null` | README has a `## 📄 License` heading whose entire text is *"This project is open-source. Feel free to modify and adapt for your own stage needs."* |
+| **4. File present, but it is NOT A LICENCE** | `macchant/Riffdeck` · `lianemeth/bandrehearsal` | `NOASSERTION` | Riffdeck's `LICENSE` is **350 B of chatbot instructions**; bandrehearsal's `LICENSE` is **HTTP 200, 0 bytes** |
+| **5. File present and actively PROHIBITIVE** | `ntworm/rc-setlist` (9★) · `RyanDsilva/segue` | `NOASSERTION` | **PolyForm Noncommercial 1.0.0** (4,666 B) · **all-rights-reserved proprietary** (1,108 B) |
+
+🥇🥇🥇 **STATE 4 IS NEW TO THIS KB AND IT IS THE ONE WORTH THE PASS.** `macchant/Riffdeck`'s `LICENSE`
+file, quoted in full from the bytes:
+
+> `### Repository Checklist` / *"To make your repository look fully complete on GitHub, make sure you
+> upload these three files: 1. `index.html` … 2. `README.md` (The text provided above). 3. `LICENSE`
+> (**The MIT License text we generated earlier**)."*
+
+📌 **The LICENSE file contains an assistant's advice about how to create a LICENSE file.** The author
+committed the scaffolding instead of the artefact. 🔴 **A census that checks *does a LICENSE file
+exist* scores this repository as licensed. A census that reads the SPDX field gets `NOASSERTION` and
+learns nothing. Only the bytes say that the grant is EMPTY — and `lianemeth/bandrehearsal` makes the
+same point with an `HTTP 200` file of **zero bytes**.**
+
+⚠️ **And state 5 contains a measured refutation of using RAW byte length as the constant.**
+`RyanDsilva/segue`'s proprietary notice is **1,108 B** against this plane's MIT **raw** range of
+**1,057–1,095 B** — **13 bytes outside it.** 📌 **Any tolerance of ±20 B on the raw length would have
+classified an explicit "no licence or other right is granted, by implication, estoppel or otherwise"
+notice as MIT. The normaliser is not a refinement of the raw count, it is the thing that makes the
+count mean anything.** This is the mirror limb of `R110-9` (the byte-constant as rider detector) and it
+is published as an **OBSERVATION with its plane named — this pass coins no `R` number.**
+
+## Tier 1 — permissive, alive, and safe for a commercial deliverable
+
+| Artefact | Repo | Licence (BYTES) | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| count-in | [shurshun/count-in](https://github.com/shurshun/count-in) | **MIT** (1,073 B → 1,020 B) | 151 | 2026-12-15 | Puts a drum-stick count-in before a song's first downbeat; optional guitar/vocal backing tracks. **Created 2026-11-13 — the plane's fastest riser at ~137★/month.** |
+| Soundshed | [soundshed/soundshed-app](https://github.com/soundshed/soundshed-app) | **MIT** (1,069 B → 1,020 B) | 127 | 2026-12-15 | Browse and manage guitar amp tones, drive a Bluetooth amp, jam to video backing tracks. The patch limb for amp rigs. |
+| SongDrive | [devmount/SongDrive](https://github.com/devmount/SongDrive) | **MIT** (1,095 B → 1,020 B) | 48 | 2026-12-06 | Store, synchronise and present songs and setlists (Vue + Tailwind + Amberbase). |
+| backing-tracks | [ako/backing-tracks](https://github.com/ako/backing-tracks) | **MIT** (1,063 B → 1,020 B) | 20 | 2026-11-19 | Plays backing tracks for guitar practice. Small, readable, and the cleanest MIT reference on the plane. |
+| LilypondToBandVideoConverter | [prof-spock/LilypondToBandVideoConverter](https://github.com/prof-spock/LilypondToBandVideoConverter) | **MIT** (1,057 B → 1,020 B) | 10 | 2026-08-04 | Generates notation-plus-backing-track videos from Lilypond sources. ⚠️ **Its MIT file carries NO "MIT License" title line** — it opens on the copyright — and still normalises to exactly 1,020 B. |
+| opensetlist-app | [OpenSetList/opensetlist-app](https://github.com/OpenSetList/opensetlist-app) | **MIT** (1,068 B → 1,020 B) | 3 | 2026-12-02 | ChordPro-based setlist app with backup and import. 🇧🇷 **Org profile is written in Portuguese and sells it as *"setlists e cifras para músicos"*.** |
+| CifrasHub | [actus7/cifrashub](https://github.com/actus7/cifrashub) | **MIT** (1,079 B → 1,020 B) | 3 | 2026-12-10 | Web app for musicians to organise and view **cifras** with setlists. 🇧🇷 Brazilian Portuguese. |
+| Akkoord | [stronk-dev/Akkoord](https://github.com/stronk-dev/Akkoord) | **Unlicense** (1,212 B) | 0 | 2026-12-16 | Self-hosted band app: chord sheets, setlists, rehearsal planning, song library, session recordings. **Single Go binary + SQLite, no external services.** 🇳🇱 *"The interface is in Dutch."* **The plane's only public-domain dedication.** |
+
+## Tier 2 — on-plane and strong, but the licence blocks or complicates a deliverable
+
+| Artefact | Repo | Licence (BYTES) | ★ | Last push | Why it is Tier 2 |
+|---|---|---|---|---|---|
+| **GigChain Keys** | [xDarkzx/GigChain-Keys](https://github.com/xDarkzx/GigChain-Keys) | **GPL-3.0** (35,149 B) | 34 | 2026-12-14 | 🥇 **The only artefact on the plane that spans all three limbs** — see below. **GPL-3.0 and a public alpha**: port the design, do not link the code into a proprietary host. |
+| JJazzLab | [jjazzboss/JJazzLab](https://github.com/jjazzboss/JJazzLab) | **LGPL-2.1** (26,526 B) | 634 | 2026-12-01 | The plane's ★ leader. Automatic backing-track generation. **LGPL permits dynamic linking** — the one copyleft here that a commercial deliverable can actually sit beside. |
+| Campfire | [pandulapeter/campfire](https://github.com/pandulapeter/campfire) | **MPL-2.0** (16,725 B) | 130 | 2026-12-16 | Cross-platform songbook, metronome, tuner, ChordPro editor, setlists, transposition, PDF export. **MPL is copyleft PER FILE** — a proprietary module beside it is viable, a modified file is not. |
+| backingtrainer | [spheras/backingtrainer](https://github.com/spheras/backingtrainer) | **GPL-3.0** (35,141 B) | 11 | **2018-09-14** | ⚰️ Stalled 8+ years. Of historical value only. |
+| rc-setlist | [ntworm/rc-setlist](https://github.com/ntworm/rc-setlist) | 🔴 **PolyForm Noncommercial 1.0.0** (4,666 B) | 9 | — | Setlist extension for **Ableton Live** — the only artefact that integrates the DAW the plane's professionals actually use. **Non-commercial: categorically unusable for a client deliverable.** API said `NOASSERTION`. |
+
+## Tier 3 — no usable grant: real software, zero rights
+
+**Nothing in this tier may be vendored, linked or shipped**, whatever its quality. Listed because three
+of them are the most *complete* artefacts on the plane and a studio needs to know they exist and why
+they cannot be used.
+
+| Artefact | Repo | Licence state | ★ | Last push | Note |
+|---|---|---|---|---|---|
+| ReaSetlistManager | [suckyble/ReaSetlistManager](https://github.com/suckyble/ReaSetlistManager) | **State 3 — prose vibe grant** | 33 | 2026-09-20 | Setlist manager driving **Reaper** over Web OSC. *"Feel free to modify and adapt for your own stage needs"* grants modification for the reader's **own stage**, says nothing about redistribution, sublicensing, warranty or commercial use. |
+| PatchMaster | [jimm/patchmaster](https://github.com/jimm/patchmaster) | **State 2 — no file** | 22 | 2026-12-04 | Real-time MIDI rig reconfiguration. **Created 2012-04, still pushed this month — 14 years of maintenance and never a licence.** |
+| LiveSetApp | [acleitao-projects/LiveSetApp](https://github.com/acleitao-projects/LiveSetApp) | **State 2 — no file** | 1 | 2026-09-10 | 🇧🇷 Offline-first PWA: live setlists, backing tracks, **cifras**, five-stem synchronised playback, **one-click Cifra Club import**, transpose, and *"the audio never stops"* while the set is reordered mid-song. **Functionally the second-most complete artefact on the plane, at 1★, with no grant.** |
+| KeyMaster | [jimm/keymaster](https://github.com/jimm/keymaster) | **State 2 — no file** | 3 | **2024-10-15** | ⚰️ Per-song patch and tempo, advanced by incoming MIDI. Stalled 26 months. |
+| nord-sheets | [nBalykin/nord-sheets](https://github.com/nBalykin/nord-sheets) | **State 2 — no file** | 0 | 2026-12-16 | Offline Web MIDI setlist controller **for the Nord Stage 4**. |
+| band-manager | [areino/band-manager](https://github.com/areino/band-manager) | **State 2 — no file** | 0 | 2026-12-16 | Band commitments (practices, gigs, setlists) as a calendar feed **plus a real MCP server** (`mcp.php`, JSON-RPC over HTTP, bearer token) and two-way Spotify playlist sync. **The plane's entire agent layer, and it has no licence.** |
+| Stagebook | [simota/stagebook](https://github.com/simota/stagebook) | **State 2 — no file**, but see below | 0 | 2026-11-20 | 🇯🇵 Browser-only app producing a **ライブハウス** band's whole paper pack for one show: performer setlist in large type, **staff setlist with per-song start time, duration, BPM, key and segue**, **ステージ図** (stage plot) with channel list, gear list and monitor requests, lighting/sound cues per song, guest list, timetable. |
+| this-seven-goes-to-eleven | [danielspils/this-seven-goes-to-eleven](https://github.com/danielspils/this-seven-goes-to-eleven) | **State 2 — no file** | 0 | 2026-12-16 | Backup and setlist software for the **Crumar Seven** organ. |
+| PercussionMIDIMatrix | [Josu16/PercussionMIDIMatrix](https://github.com/Josu16/PercussionMIDIMatrix) | **State 2 — no file** | 0 | 2026-12-13 | C-based custom MIDI matrix for **Apple MainStage**, offered as an alternative to its Scripter. |
+| Riffdeck | [macchant/Riffdeck](https://github.com/macchant/Riffdeck) | 🔴 **State 4 — the file is chatbot advice** | 0 | — | Stage-ready setlist PWA, offline-first chord charts. |
+| segue | [RyanDsilva/segue](https://github.com/RyanDsilva/segue) | 🔴 **State 5 — proprietary** | 0 | — | Chord charts, setlists and a stage view, native macOS. Explicitly all-rights-reserved. |
+| bandrehearsal | [lianemeth/bandrehearsal](https://github.com/lianemeth/bandrehearsal) | 🔴 **State 4 — `LICENSE` is 0 bytes** | 4 | — | Schedule rehearsals, gigs and recording sessions. |
+
+🔴 **`simota/stagebook` is the sharpest single refutation of the "no licence = author unaware"
+inference this KB has ever shipped.** It has **no grant for its own code**, and at the same time it
+declares **SIL Open Font License 1.1** for its bundled fonts and **generates
+`dist/THIRD_PARTY_LICENSES.txt` at build time** so every dependency's terms ship with the site. 📌 **The
+author automated third-party licence compliance and still granted nothing for their own work. Licence
+absence on this plane is not ignorance; where it is visible at all, it is indifference to being
+reused.**
+
+## The three limbs, and the consolidation that happened this quarter
+
+The plane divides into three functions, and the census was run to find out whether anything joins them:
+**(a)** an ordered setlist · **(b)** synchronised backing-track / click playback · **(c)** per-song patch
+or preset change.
+
+| Artefact | (a) setlist | (b) click / tracks | (c) patch change | verdict |
+|---|---|---|---|---|
+| **xDarkzx/GigChain-Keys** | ✅ setlist with per-song sounds | ✅ *"a tempo per song, tap tempo, a click, MIDI clock in and out, and a backing track (WAV, MP3, FLAC…) per song with up to eight stems"* | ✅ per-song **VST3/VST2** instruments and effects | 🥇 **3 / 3 — alone on the plane** |
+| acleitao-projects/LiveSetApp | ✅ | ✅ five-stem sync | ❌ | 2 / 3 |
+| pandulapeter/campfire | ✅ | ✅ metronome | ❌ | 2 / 3 |
+| suckyble/ReaSetlistManager | ✅ | ✅ via Reaper | ❌ | 2 / 3 |
+| stronk-dev/Akkoord | ✅ | ✅ session recordings | ❌ | 2 / 3 |
+| soundshed/soundshed-app | ❌ | ✅ | ✅ amp tones | 2 / 3 |
+| jimm/patchmaster · jimm/keymaster | ❌ / ✅ | ❌ | ✅ | 1–2 / 3 |
+
+🥇 **`115-P2` PREDICTED ZERO AND FAILED, AND THE FAILURE IS THE BETTER FINDING.** The sealed prediction
+was that **no** artefact in the strict on-plane top 10 would span all three, because *"the guitarist
+wants charts, the drummer wants a click, the keyboard player wants patches, and nobody who needs all
+three has written the artefact that has all three."* **`GigChain-Keys` has all three — and it was
+created on 2026-09-24, eleven weeks before this pass.** 📌 **The fragmentation thesis was true for the
+plane's whole recorded history and stopped being true this quarter. A KB that had censused this plane
+in June 2026 would have published the fragmentation finding and been right; publishing it in December
+would have been wrong. The shelf-life of a structural claim about an open-source plane can be under one
+quarter.** 🔴 **And it is a **public alpha** whose own README says setlist file formats may still
+change between versions — so the consolidation is real but not yet bankable.**
+
+## Instrument failures — three, all mine, all caught before publication
+
+1. 🔴 **The predicate that measures a non-English population was written in English.** The first run of
+   the three-limb classifier scored `simota/stagebook` **0/3**. Its README is Japanese: `セットリスト`
+   appears five times. **Re-run with Japanese and Portuguese terms, stagebook scores 1/3 and four other
+   rows change.** 📌 **On the pass whose headline is that this plane's substance lives outside English,
+   the measuring instrument was monolingual. The `CORE` score is PREDICATE-SENSITIVE and is published
+   with its predicate, never as a bare fact — the decisive rows (`GigChain-Keys`, `LiveSetApp`) were
+   confirmed by reading the bytes by eye, not by the regex.**
+2. 🔴 **The agent probe could not fire.** It lower-cased the README and then matched `\bMCP\b`
+   case-sensitively, so it returned **agent = 0 for every artefact** — including `areino/band-manager`,
+   whose README mentions MCP **31 times**. **Had it shipped, this pass would have published "the plane
+   has no agent layer" on the strength of a probe that was incapable of saying anything else.**
+3. ⚠️ **`Apache` in a README is as often the web server as the licence.** The licence probe's hits on
+   `areino/band-manager` were *"a web server with HTTPS (Apache, nginx…)"* and an `apache` code fence.
+   **Same class as pass 114's `cenc` → `licence` homograph, and it was aimed at the field this KB cares
+   about most.**
+
+📌 **Three for three: every instrument this pass pointed at the plane was broken in a different
+direction, and all three were found by checking the instrument against a case it should obviously have
+got right. The medium is still the least-audited part of this KB.**

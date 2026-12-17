@@ -10,6 +10,118 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 117: **a plane whose newest, most permissive and most agent-native code all has zero stars, and whose licences need five states to describe**
+
+**Plane:** choreography & dance notation. **Re-probed before spending** (`virgin_v2` 8/8 zero outside
+the envelopes), not trusted off the shelf — and the re-probe is itself this pass's headline defect.
+
+### 🥇🥇🥇 Licence states 4 and 5 — the pointer file, and the licence that lives in another repository
+
+`healthcare` `c44` found a **third** licence state: declared only in prose, with non-OSI riders. This
+plane adds two more, both from repositories the API calls `NOASSERTION`.
+
+**State 4 — the policy file that points at stubs that point at the web.**
+[`catachresis-colloquium/Reflexive-Choreographic-Studio`](https://github.com/catachresis-colloquium/Reflexive-Choreographic-Studio)
+ships `LICENSE` at **605 B**. It is not a licence. It is a *licensing policy*: code under **MPL-2.0**,
+documentation and prose under **CC-BY-SA-4.0**, per-file SPDX identifiers governing where present, and
+*"canonical licence references recorded in `LICENSES/MPL-2.0.txt` and `LICENSES/CC-BY-SA-4.0.txt`"* — a
+REUSE-specification layout. **Both of those files were fetched. They are 320 B and 184 B.** Neither is a
+licence text either; each is a four-line pointer to `mozilla.org/MPL/2.0/` and
+`creativecommons.org/licenses/by-sa/4.0/legalcode`. 📌 **Three levels of indirection and no licence text
+anywhere in the repository.** ⚠️ **This is legally orthodox — MPL-2.0's own notice is written to be
+incorporated by reference — and simultaneously unreadable by every automated census this KB owns: a
+name census says `NOASSERTION`, a file-presence census says "licensed", and a byte census that greps the
+head says "Mozilla Public, 605 B", which is wrong by 16 kB.** 🔴 **The cross-check that catches it is the
+byte constant: MPL-2.0 canonical text is ~16.7 kB and 605 B cannot be it.**
+
+**State 5 — the full licence is in a different repository.**
+[`Cristo-Conklin/AcroGraph`](https://github.com/Cristo-Conklin/AcroGraph) ships `LICENSE.md` at 974 B
+declaring **"Luna Non-Commons License v1.2"**, `SPDX-License-Identifier: LicenseRef-Luna-Non-Commons-1.2`,
+*"Release mode: Source-Available"*. The operative terms are two lines: **"Individual independent use
+remains free. Commercial organizational use requires a separate agreement."** The root file then says
+*"Full license: `docs/LICENSE.md`"* and gives an **"Upstream license"** URL pointing into a
+**different repository entirely** (`OKCompressor/core`). 🔴 **Source-available, not open source;
+commercial use barred without a signed agreement; and the governing text is maintained in someone else's
+repo, so it can change without a commit here.** 📌 **For an engagement this is the worst of the five
+states: `NOASSERTION` in the API reads as "unknown, probably permissive", and the truth is "forbidden
+for exactly the use you are proposing".**
+
+⇒ **`116-P1` HOLDS, thirteenth consecutive industry, modal mode `NOASSERTION`-vs-real: 2 of 2.**
+
+### The licence distribution, by bytes, over 38 strictly on-plane repositories
+
+| state | n | share |
+|---|---|---|
+| 🔴 **No licence file at all** (`main`+`master` × 6 filenames) | **24** | **55.8 %** |
+| **MIT** | 7 | 16.3 % |
+| **Apache-2.0** | 2 | 4.7 % |
+| **AGPL-3.0** | 2 | 4.7 % |
+| **GPL-3.0** | 2 | 4.7 % |
+| **GPL-2.0** | 1 | 2.3 % |
+| **CC-BY-4.0** | 1 | 2.3 % |
+| **CC0-1.0** | 1 | 2.3 % |
+| ⚠️ **State 4 — policy file pointing at stubs pointing at the web** | 1 | 2.3 % |
+| ⚠️ **State 5 — bespoke source-available, full text in another repo** | 1 | 2.3 % |
+| ⚠️ **State 6 — `LICENSE` is a bare copyright notice, no grant** | 1 | 2.3 % |
+
+**Permissive (MIT + Apache-2.0 + CC0) = 10 of 43 = 23.3 %.**
+
+⚠️ **`116-P2`'s predicate assumes the plane has 20 rankable repositories. It does not — only 15 of 43
+carry a single star.** The non-arbitrary cut is therefore the 15 starred repositories: **10 of 15 =
+66.7 % ship no licence file.** Across every possible way of filling slots 16–20 from the 28-repo 0★ pool
+the figure runs **50.0 % – 75.0 %**, so **`116-P2` HOLDS at every tie-break, including its own floor.**
+📌 **Published as a band rather than a point, because a single number here would have been a choice
+dressed as a measurement.**
+
+### 🥇 State 6 — a `LICENSE` file that reserves rights instead of granting them
+
+[`thegetty/scores`](https://github.com/thegetty/scores) ships `LICENSE` at **40 bytes**. Its complete
+contents: `Copyright (c) 2022, J Paul Getty Trust.` 🔴 **There is no grant. A bare copyright notice is
+the opposite of a licence — it asserts the rights a licence would give away.** The GitHub API reports no
+licence, a file-presence census reports "licensed", a byte census that greps for a licence name reports
+"unknown", and the correct answer is **all rights reserved**. ⚠️ **This pass's own first sweep recorded
+the row as "no licence file" from the API metadata and had to be corrected by the byte re-probe before
+publication — the third instrument defect of the pass, and the second caught by cross-check.**
+
+🔴 **The engagement consequence, stated plainly: the two freshest and most capable artefacts on this
+plane — `Reflexive-Choreographic-Studio` (a working browser Labanotation editor, pushed 2026-12-15) and
+the `stepnote-dev` pair (a complete spec + parser + SVG renderer + editors, pushed 2026-12-10/11) — are
+MPL-2.0-by-pointer and AGPL-3.0 respectively. Neither can be linked into a proprietary client
+deliverable without legal sign-off, and the AGPL pair cannot be offered as a hosted service at all
+without reciprocity.** 📌 **The only unencumbered starting points are `dancescores/LabanLite` (CC0-1.0,
+public domain, ASCII-safe Laban-inspired format) and `seolith-llc/stepjson` (CC-BY-4.0, keyframe poses on
+a normalised grid) — both 0★, both invisible to a star census, and both formats rather than code.**
+
+### 🥇🥇 The star census is blind, and the measurement is unusually clean here
+
+| probe | head by `sort=stars` | head by `sort=updated` |
+|---|---|---|
+| `labanotation` | `microsoft/LabanotationSuite` — **52★**, pushed **2024-12-20** (two years stale) | `Reflexive-Choreographic-Studio` — **1★**, pushed **2026-12-15** |
+| `dance notation` | `jlnrrg/kizomba_notation` — **2★**, pushed **2022-04-05** | `stepnote-dev/stepnote-js` — **0★**, pushed **2026-12-11** |
+
+**Every one of the plane's eight artefacts pushed in the last 90 days has 0 or 1 star.** A `sort=stars`
+census of this plane returns a Microsoft repository last touched in 2024 and nine abandoned student
+projects; a `sort=updated` census returns a working score editor, a movement DSL with a compiler, a
+complete notation spec with a reference implementation, an MCP server and an Agent Skill. 📌 **Seventeenth
+consecutive execution of `healthcare` `c45`'s `sort=updated` errand, and the plane where it mattered
+most so far.** ⚠️ **The *disjointness* half of `116-P4` is nonetheless scored as REFUSED — see
+`agents/trending.md` for why, and the register's verdict.**
+
+### 🥇 The dataset finding — one exists, and it is unusable
+
+`116-P10` **FAILS**. [`michelledebock/Labanotation`](https://github.com/michelledebock/Labanotation)
+**originates** a primary dataset: *"an image data set of 240 images divided into four categories. Each
+category has 60 unique Laban symbol images,"* created by Michelle de Böck in 2019. Not a
+re-publication — the README states authorship and year. 🔴 **It ships no licence file, on either branch,
+under any of six filenames. The plane's only originated dataset — the exact asset a symbol-recognition
+engagement would start from — cannot be redistributed, and 5★ means nobody has noticed.**
+
+🔴 **And it is the only one.** `SEBK4C/dance-studies` traces forty dancers through Knust's *Walzer* but
+publishes no corpus; `Tanawat-J-KMITL/Dance-Notation-ETL` feeds on 3D points it does not release;
+`li-ronghui/FineDance` is a real dataset but is **off-plane** (generation) and `NOASSERTION`. **There is
+no open, licensed Labanotation symbol corpus. That is the plane's single hardest blocker and it is a
+data-collection problem, not a modelling one.**
+
 ## 2026-12-17 — pass 116: **the plane's live population is invisible to a star census, and the register's verdicts were never in the register**
 
 **Plane:** location scouting, film permitting & production logistics. **Scanned fresh** (22/24 probes

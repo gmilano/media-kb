@@ -17417,3 +17417,99 @@ layer), and `diyarbakir-sinema-ofisi` moved from `NOASSERTION` to **all rights r
 plane's largest artefact). 🔴 **Two rows, opposite directions, both wrong in the metadata, both decided
 by 726 and 42 bytes.**
 
+
+---
+
+## Pattern 117.1 — The notation interchange layer: the one deliverable this plane is actually asking for
+
+**Why.** Five mutually incompatible open dance-notation formats appeared in eighteen months, none with
+more than 2★ (`intel/trends.md`). **Nobody needs a sixth. The converter between them is unbuilt, and it
+is the cheapest defensible asset on the plane.**
+
+**The wiring, with every component named and its licence verified by bytes:**
+
+```
+          ┌─ LabanLite (CC0-1.0)          ── ASCII-safe Laban, PUBLIC DOMAIN  ← pivot format
+          │
+video ──► LabanCompiler (Apache-2.0) ──┐
+          danse-macabre (Apache-2.0) ──┤
+                                       ├──►  MotionIR  ──►  stepjson (CC-BY-4.0)
+pose  ──► MediaPipe (Apache-2.0) ──────┤    (-LabanASM, MIT)      │
+          via Movement-notation         │                         └──► Stepnote text
+                                       │                               (implement the SPEC,
+          ┌─ LabanotationSuite (MIT) ───┘                                do NOT vendor the repo)
+          └─ robot gesture export
+```
+
+1. **Pick `dancescores/LabanLite` (CC0-1.0, 7,048 B) as the pivot format.** It is the only public-domain artefact on the plane: no attribution, no reciprocity, no sign-off. Every other format converts in and out of it, and the client owns the result outright.
+2. **Take the IR from [`LazyFox-007/-LabanASM`](https://github.com/LazyFox-007/-LabanASM) (MIT, 1,068 B → `858`/`6ba6d7415021`).** It already defines **MotionIR** plus a compiler for an assembly-style movement DSL. **It is three weeks old and has 0★ — read it before writing your own IR, because it is the only one that exists.**
+3. **Ingest from video with [`bo09327405/LabanCompiler`](https://github.com/bo09327405/LabanCompiler) (Apache-2.0, 11,357 B) and [`Marc-Dvci/danse-macabre`](https://github.com/Marc-Dvci/danse-macabre) (Apache-2.0, 11,358 B).** Both are permissive **with an express patent grant**, which matters because pose-to-symbol is patent-dense. Two independent implementations means you can cross-check one against the other on the same clip — which is the only validation available absent a labelled corpus.
+4. **Ingest from live pose with Apache-2.0 MediaPipe**, following the route [`shaharlondon/Movement-notation`](https://github.com/shaharlondon/Movement-notation) already takes.
+5. **Emit `stepjson` (CC-BY-4.0, 18,657 B) for data interchange and Stepnote for human-readable text.** 🔴 **Implement the Stepnote *specification*; do NOT vendor [`stepnote-js`](https://github.com/stepnote-dev/stepnote-js), which is AGPL-3.0 (34,523 B) and would oblige source release for a hosted service.** The spec repo is AGPL too — read it, implement from it, cite it.
+6. **Export robot gesture through [`microsoft/LabanotationSuite`](https://github.com/microsoft/LabanotationSuite) (MIT, 1,162 B).** ⚠️ Two years stale: **adopt-and-maintain, there is no upstream.**
+
+**What to promise:** lossless round-tripping between the three permissive formats, with a public
+conformance suite. **What not to promise:** recognition accuracy — see 117.2.
+
+---
+
+## Pattern 117.2 — The corpus pattern: why the first phase is data collection, and how to price it
+
+**Why.** 🔴 **There is no open, licensed Labanotation symbol corpus.** The plane's only *originated*
+dataset — [`michelledebock/Labanotation`](https://github.com/michelledebock/Labanotation), **240 images,
+4 categories × 60 unique Laban symbols, created 2019** — **ships no licence file on either branch under
+any of six filenames.** Every symbol-recognition proposal on this plane is therefore a proposal to
+*create* training data, whether or not it says so.
+
+**The recipe:**
+
+1. **Do not plan around `michelledebock/Labanotation`.** It is the obvious starting point, it is 5★ so nobody has flagged it, and **it cannot be redistributed.** Use it to size the problem (240 images / 4 classes tells you the floor), not to train a shippable model.
+2. **Generate the corpus synthetically from the format, not from photographs.** Laban symbols are a closed, compositional glyph set. Render them from `LabanLite` (CC0) strings across fonts, scales, rotations and degradations. **A synthetic corpus derived from a public-domain format has clean provenance end to end** — which is the thing the client is actually buying.
+3. **Validate against the two independent video→score implementations** (`LabanCompiler`, `danse-macabre`) rather than against a held-out split you do not have. Agreement between two unrelated pipelines on the same clip is weak evidence; **publish it as weak evidence**, the way `healthcare` `c44`'s IDDSI artefact published its own failure.
+4. **Price phase 1 as data creation with a deliverable corpus the client owns and may license.** On a plane where the only existing dataset is unusable, **the corpus is the moat, not the model.**
+5. 🔴 **Pre-register the abstention gate.** Symbol recognition that silently guesses is worse than useless for an archive, because a wrong score enters the record as fact. **Calibrated abstention is incorporable from `healthcare` `c44`'s `iddsi-open` and is the single most reusable thing in this fleet.**
+
+---
+
+## Pattern 117.3 — The heritage engagement: `folkogon` as the transplantable design
+
+**Why.** [`gberonja/folkogon`](https://github.com/gberonja/folkogon) is a Croatian folklore digital
+platform — documentation, education and public presentation of Croatian folk music and dance, with
+explicit regional scope (Međimurje, Podravina, Slavonija, Zagorje) and coverage from notated scores to
+interactive tools. 🔴 **It ships no licence file, so the CODE is not adoptable. The DESIGN is.**
+
+**The transplant, and why it is the LATAM play specifically:**
+
+1. **The shape:** a regional-tradition archive that pairs notation, audio, video and teaching material per dance, with public access and institutional custody. **One small enthusiast team built it for Croatia.** The architecture is unremarkable; the *scoping* is the insight — by region and tradition, not by format.
+2. **LATAM has the richest living folk-dance corpus of any region and ZERO on-plane repositories** (`intel/market.md`). `notacao de danca` **0**, `notacion de danza` **0** — probed, not assumed. **The gap is total and the demand is institutional.**
+3. **Fund it where the obligation already exists:** UNESCO Intangible Cultural Heritage inscriptions carry documentation and safeguarding duties, and national culture ministries hold the budget. **Sell the duty, not the technology.**
+4. **Use the permissive triad from 117.1** so the resulting archive is not itself trapped: CC0 pivot format, Apache-2.0 ingestion, CC-BY-4.0 interchange. 📌 **The lesson of `folkogon` is precisely that a good heritage platform with no licence file cannot be inherited by the institution it was built for.** **Licence the deliverable on day one.**
+5. ⚠️ **Contact and attribution:** the `folkogon` team are the people who have already solved the scoping problem. **Approaching them is a real outward action requiring a person's approval; it is declared here and NOT taken** — see the standing policy note.
+
+---
+
+## Pattern 117.4 — The agent layer, composed: what the four agent-native artefacts are actually for
+
+**Why.** `116-P6` predicted at most two agent artefacts on this plane and there are **four**, three
+pushed within six months. On a plane with **no** standards-body software, that inversion is the finding
+(`agents/top.md`). **Here is how they compose, because individually none of them is a product.**
+
+| Artefact | Licence | Role in the composition |
+|---|---|---|
+| [`philokalos-athos/DancenotationMCP`](https://github.com/philokalos-athos/DancenotationMCP) | 🔴 no licence file | **The tool surface.** Local, single-user, headless-first **MCP server** for dance notation. ⚠️ **Unlicensed — reimplement the interface, do not vendor the code** |
+| [`ChengSir404/human-dance-choreographer`](https://github.com/ChengSir404/human-dance-choreographer) | **MIT**, `858`/`6ba6d7415021` | **The constraint checker.** An **Agent Skill** for human-executable choreography: 8-count rehearsal notation and **movement-feasibility checks**. 🥇 **The feasibility gate is the genuinely novel part and it is MIT** |
+| [`WWStoryMode/BodyPrompt`](https://github.com/WWStoryMode/BodyPrompt) | **MIT**, `858`/`6ba6d7415021` | **The search front-end.** Words → body: prompting as choreographic search, rendered as stick-figure scores |
+| [`catachresis-colloquium/Reflexive-Choreographic-Studio`](https://github.com/catachresis-colloquium/Reflexive-Choreographic-Studio) | ⚠️ MPL-2.0 + CC-BY-SA-4.0 **by pointer** | **The human editor.** Browser Labanotation score editor with a deterministic core. **File-level copyleft: build beside it, not inside it** |
+
+**The wiring:** `BodyPrompt` proposes → `human-dance-choreographer`'s feasibility gate rejects what a
+body cannot do → the surviving phrase is written to the `LabanLite` pivot (117.1) → a human corrects it
+in a score editor → `DancenotationMCP`'s interface exposes the whole thing to an agent as tools.
+
+🔴 **The one component worth taking seriously on its own is the feasibility gate.** An LLM will cheerfully
+emit choreography that requires three arms or violates conservation of momentum. **A checker that
+rejects physically impossible movement is domain-specific, reusable, MIT-licensed and 0★** — and it is
+the piece a studio should read first.
+
+⚠️ **Composition caveat, stated plainly: two of the four are unlicensed or copyleft-by-pointer, and all
+four are solo projects with no release, no tests visible from the index and 0–1★.** **This is a pattern
+for what to BUILD, informed by what exists — not a stack to deploy.**

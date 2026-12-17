@@ -10531,3 +10531,107 @@ The API returns `NOASSERTION`, which reads as *unknown, possibly usable*. The 72
 institutional film-office codebase in EMEA (341 MB of JavaScript, the largest artefact on the plane) and
 it is the least usable thing in the census. An engagement that reads the API field and plans to fork it
 has planned a copyright infringement.**
+
+---
+
+## Pass 117 (2026-12-17) — the choreography & dance-notation plane: where the agent layer is bigger than the institutional layer
+
+**Plane scope, declared before the table** so the rows can be refused: **symbolic representation of
+human movement for performance** — notation systems (Labanotation/Kinetography Laban, Benesh,
+Eshkol-Wachman, Stepnote), score editors, movement annotation, and notation↔motion conversion.
+**Markerless capture and neural dance *generation* are ADJACENT, not on-plane** — `mocap` is already
+censused by this KB (`zju3dv/EasyMocap` PRL v1.0, `freemocap/freemocap` AGPL-3.0) and re-counting it
+would inflate this plane with ground already worked. Rows outside the strict scope are published in a
+separate adjacency table and are **excluded from every percentage on this page**.
+
+**Virginity, measured not assumed** (`virgin_v2`, hits outside `compose/predictions_pass*.md`, over
+28 files / 106,411 lines): `Labanotation` **0** · `Benesh` **0** · `Eshkol` **0** · `DanceForms` **0** ·
+`dance score` **0** · `choreographic` **0** · `movement notation` **0** · `Kinetography` **0** — **8/8
+zero.** ⚠️ Raw counts are non-zero for four of these; every occurrence is inside pass 116's own shelf
+table. See `117-O1`.
+
+### The strict on-plane agent layer — 4 artefacts, and `116-P6` predicted at most 2
+
+| Agent | Repo | ★/forks | Licence (verified by BYTES) | Pushed | What it actually is |
+|---|---|---|---|---|---|
+| DancenotationMCP | [philokalos-athos/DancenotationMCP](https://github.com/philokalos-athos/DancenotationMCP) | 1★ / 0f | 🔴 **NO LICENCE FILE** (`main`+`master` × 6 names) | 2026-07-30 | Local, single-user, headless-first **MCP server** for dance notation, explicitly *"inspired by LabanWriter"* |
+| human-dance-choreographer | [ChengSir404/human-dance-choreographer](https://github.com/ChengSir404/human-dance-choreographer) | 0★ / 0f | **MIT**, 1,068 B → `858`/`6ba6d7415021` | 2026-09-21 | **Agent Skill** for human-executable choreography: 8-count rehearsal notation, movement-feasibility checks |
+| Reflexive-Choreographic-Studio | [catachresis-colloquium/Reflexive-Choreographic-Studio](https://github.com/catachresis-colloquium/Reflexive-Choreographic-Studio) | 1★ / 0f | ⚠️ API `NOASSERTION` → **MPL-2.0 (code) + CC-BY-SA-4.0 (prose)**, per-file SPDX | 2026-12-15 | Browser **Labanotation movement-score editor** with a deterministic core; the plane's freshest artefact |
+| BodyPrompt | [WWStoryMode/BodyPrompt](https://github.com/WWStoryMode/BodyPrompt) | 0★ / 0f | **MIT**, 1,086 B → `858`/`6ba6d7415021` | 2026-10-19 | *Words → Body*: prompting as choreographic search, AI motion-generation rendered as stick-figure scores |
+
+🔴 **`116-P6` FALSIFIED: 4 ≥ 3.** 📌 **And the shape of the failure is the finding.** On a plane with
+**zero** standards-body software, **zero** professional-association software and a canonical
+institutional editor (**LabanWriter**) that has **no repository at all**, there are **four agent-native
+artefacts, three of them pushed in the last six months**. **The agent layer on this plane is strictly
+larger and strictly fresher than the institutional layer.** This is the first plane in 117 passes where
+that is true.
+
+### The rest of the strict on-plane census, by stars
+
+| Repo | ★/forks | Licence (verified by BYTES) | Pushed | Note |
+|---|---|---|---|---|
+| [microsoft/LabanotationSuite](https://github.com/microsoft/LabanotationSuite) | 52★ / 21f | **MIT**, 1,162 B → `858`/`6ba6d7415021` | 2024-12-20 | Microsoft Applied Robotics Research; Labanotation → robot gesture. ⚠️ **Two years stale** |
+| [furylynx/MAE](https://github.com/furylynx/MAE) | 10★ / 1f | **GPL-3.0**, 35,147 B | 2020-01-06 | Movement Analysis Engine — events from a described movement |
+| [nataliapinpin/PoseEstimationLabanotation](https://github.com/nataliapinpin/PoseEstimationLabanotation) | 6★ / 0f | 🔴 **NO LICENCE FILE** | 2023-08-29 | Pose estimation → Labanotation |
+| [michelledebock/Labanotation](https://github.com/michelledebock/Labanotation) | 5★ / 0f | 🔴 **NO LICENCE FILE** | 2019-05-27 | 🥇 **The plane's only ORIGINATED dataset** — 240 images, 4 categories × 60 unique Laban symbols, created 2019 |
+| [CirilBohak/LabanVisualiser](https://github.com/CirilBohak/LabanVisualiser) | 5★ / 2f | **GPL-2.0**, 18,026 B | 2013-12-17 | JS port of the LINTEL visualiser |
+| [dtukel/RobotLaban](https://github.com/dtukel/RobotLaban) | 5★ / 0f | 🔴 **NO LICENCE FILE** | 2017-02-08 | Extended Labanotation for an industrial robot |
+| [akouk/UnityLabanotation](https://github.com/akouk/UnityLabanotation) | 4★ / 0f | 🔴 **NO LICENCE FILE** | 2023-01-22 | Unity script animating body parts from Labanotation |
+| [jlnrrg/kizomba_notation](https://github.com/jlnrrg/kizomba_notation) | 2★ / 0f | 🔴 **NO LICENCE FILE** | 2022-04-05 | Notation for basic Kizomba figures |
+| [yongkangl/dpns](https://github.com/yongkangl/dpns) | 1★ / 0f | 🔴 **NO LICENCE FILE** | 2023-05-13 | Dance posture notation |
+| [nerdofthedance/Nerd-of-the-Dance](https://github.com/nerdofthedance/Nerd-of-the-Dance) | 1★ / 0f | **MIT**, 1,071 B → `858`/`6ba6d7415021` | 2019-05-17 | Annotates musical scores with dance steps, on **Lilypond + Frescobaldi** |
+| [shaharlondon/Movement-notation](https://github.com/shaharlondon/Movement-notation) | 1★ / 0f | 🔴 **NO LICENCE FILE** | 2026-08-15 | Reads movement with **MediaPipe**, draws it live |
+| [bo09327405/LabanCompiler](https://github.com/bo09327405/LabanCompiler) | 0★ / 2f | **Apache-2.0**, 11,357 B | 2024-10-05 | Generates Labanotation from video input |
+| [LazyFox-007/-LabanASM](https://github.com/LazyFox-007/-LabanASM) | 0★ / 0f | **MIT**, 1,068 B → `858`/`6ba6d7415021` | 2026-12-07 | Assembly-style movement **DSL** derived from Labanotation, with compiler + MotionIR |
+| [Marc-Dvci/danse-macabre](https://github.com/Marc-Dvci/danse-macabre) | 0★ / 0f | **Apache-2.0**, 11,358 B | 2026-11-28 | Turns a dance into a Labanotation score |
+| [stepnote-dev/stepnote-spec](https://github.com/stepnote-dev/stepnote-spec) | 0★ / 0f | **AGPL-3.0**, 34,523 B | 2026-12-10 | Open plain-text notation for dance footwork: spec, grammar, schemas |
+| [stepnote-dev/stepnote-js](https://github.com/stepnote-dev/stepnote-js) | 0★ / 0f | **AGPL-3.0**, 34,523 B | 2026-12-11 | Parser, model, SVG renderer, playback, graphical editors for Stepnote |
+| [seolith-llc/stepjson](https://github.com/seolith-llc/stepjson) | 0★ / 0f | **CC-BY-4.0**, 18,657 B | 2026-10-18 | Machine-readable notation for dance steps: keyframe poses on a normalised grid |
+| [dancescores/LabanLite](https://github.com/dancescores/LabanLite) | 0★ / 0f | **CC0-1.0**, 7,048 B | 2025-06-13 | 🥇 Compact ASCII-safe format inspired by Labanotation — **the only public-domain artefact on the plane** |
+| [dancescores/LabanToAsciiLossless](https://github.com/dancescores/LabanToAsciiLossless) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-01-16 | One-to-one Labanotation → ASCII converter, read top-down |
+| [dancescores/Eshkol-Wachman_ASCII_converter](https://github.com/dancescores/Eshkol-Wachman_ASCII_converter) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-01-16 | Converter for **Eshkol-Wachman** notation, by a self-described dancer |
+| [jagen31/here-come-the-dudes](https://github.com/jagen31/here-come-the-dudes) | 0★ / 0f | **MIT**, 1,070 B → `858`/`6ba6d7415021` | 2026-09-15 | A party-dance notation |
+| [Tanawat-J-KMITL/Dance-Notation-ETL](https://github.com/Tanawat-J-KMITL/Dance-Notation-ETL) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-06-17 | 🌏 **APAC, documented in repo**: KMITL (Thailand) ↔ NIT/Sendai (Japan) exchange; notation recognition + auto-caption for **traditional Japanese folk dance** from 3D points |
+| [gberonja/folkogon](https://github.com/gberonja/folkogon) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-04-26 | 🌍 **EMEA, documented in repo**: Croatian folklore platform (Međimurje, Podravina, Slavonija, Zagorje), notation to interactive tools |
+| [mlisztes/knust-dictionary](https://github.com/mlisztes/knust-dictionary) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-03-12 | Online adaptation of **Albrecht Knust's *Dictionary of Kinetography Laban*** |
+| [Cristo-Conklin/AcroGraph](https://github.com/Cristo-Conklin/AcroGraph) | 0★ / 0f | 🔴 API `NOASSERTION` → **"Luna Non-Commons License v1.2"** (974 B) — **source-available, NOT open source** | 2026-12-15 | Graph-based acroyoga notation and movement modelling |
+| [thegetty/scores](https://github.com/thegetty/scores) | 0★ / 0f | 🔴 **`LICENSE` = 40 B, a BARE COPYRIGHT NOTICE with no grant** (`Copyright (c) 2022, J Paul Getty Trust.`) ⇒ **all rights reserved** | 2026-02-17 | 🏛️ **Getty Research Institute** — *The Scores Project: Experimental Notation in Music, Art, Poetry, and Dance, 1950–1975*. Figure images are third-party-licensed **for this publication only** and live in a **private** submodule `thegetty/scores-images` |
+| [iory/labanotation](https://github.com/iory/labanotation) | 0★ / 0f | **MIT**, 1,058 B → `858`/`6ba6d7415021` ⚠️ *copyright line first, no title — my head regex missed it; caught by re-probe* | 2022-05-08 | No description, no README body |
+| [SEBK4C/dance-studies](https://github.com/SEBK4C/dance-studies) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-12-12 | Traces forty dancers through **Knust's *Walzer***, compares two timings |
+| [RBT-81/KINETO_STUDIO](https://github.com/RBT-81/KINETO_STUDIO) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-10-28 | "From Animation to Labanotation" |
+| [iceiceissb/robot-laban](https://github.com/iceiceissb/robot-laban) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-07-26 | Human-in-the-loop Labanotation → humanoid-robot choreography |
+| [clombion/urbankiz-language-playground](https://github.com/clombion/urbankiz-language-playground) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-09-21 | Urban Kiz notation validation: combo reader, teaching breakdown, dancer feedback |
+| [m4ra/notation_typer](https://github.com/m4ra/notation_typer) | 0★ / 0f | **GPL-3.0**, 35,149 B | 2021-02-12 | Keyboard-based writer for dance notation |
+| [JSchalon/bachelor-thesis](https://github.com/JSchalon/bachelor-thesis) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2025-04-17 | VueJS interaction editor for movement notation |
+| [jacobatxa/dance-notation](https://github.com/jacobatxa/dance-notation) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2026-09-30 | No description |
+| [dturneresq/ddnl](https://github.com/dturneresq/ddnl) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2018-12-28 | Digital Dance Notation Language |
+| [sourcelibre/dancenotationplugin](https://github.com/sourcelibre/dancenotationplugin) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2014-09-22 | Dance-notation plugin for Tiki |
+| [Labanovators/Labanotation](https://github.com/Labanovators/Labanotation) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2023-12-02 | Flask app, `./run.sh`, no description |
+| [zactodd/dance_notation_visualiser](https://github.com/zactodd/dance_notation_visualiser) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2021-05-21 | No description |
+| [laurasher/labanotation](https://github.com/laurasher/labanotation) | 0★ / 0f | 🔴 **NO LICENCE FILE** | 2020-12-08 | No description |
+
+**43 strictly on-plane repositories. All 43 URLs re-verified present through the `repo:` existence gate
+AFTER writing (43/43), alongside 2 invented negative controls that correctly returned 422.**
+
+### Adjacency table — counted, named, and EXCLUDED from this page's percentages
+
+| Repo | ★ | Licence | Why it is NOT on-plane |
+|---|---|---|---|
+| [lisiyao21/Bailando](https://github.com/lisiyao21/Bailando) | 445★ | `NOASSERTION` | CVPR 2022 — 3D dance *generation* via actor-critic GPT. Generation, not notation |
+| [cathzvccc/Figure-Skating-Choreography-](https://github.com/cathzvccc/Figure-Skating-Choreography-) | 326★ | MIT | Generates a skating programme from music BPM. Generation; sport, not dance notation |
+| [li-ronghui/FineDance](https://github.com/li-ronghui/FineDance) | 182★ | `NOASSERTION` | ICCV 2023 motion-capture dataset for generation |
+| [Chuyuyan/dance-trainer](https://github.com/Chuyuyan/dance-trainer) | 13★ | MIT | Practice-room video tooling: skeleton overlay, mirror, slow-mo, A-B loop |
+| [diegoperea20/OpenJustDance](https://github.com/diegoperea20/OpenJustDance) | 6★ | MIT | Dance *game* with pose estimation |
+
+🔴 **Scope sensitivity published, because it decides `116-P7`/`116-P8`.** Under the strict scope the
+most-starred on-plane artefact is `microsoft/LabanotationSuite` (52★, **MIT**) ⇒ `116-P7` holds. Under a
+scope that admitted neural generation it would be `Bailando` (445★, `NOASSERTION`) ⇒ `116-P8` would hold
+instead. **The scope was declared at the top of this section before the licences were read, and it is the
+plane's own name. A reader who prefers the wider scope can flip the verdict using the table above — which
+is the whole reason both tables are printed.**
+
+### Census hygiene notes
+
+- 🔴 **A pirated-textbook listing is in the index.** `iufmalekbenlanoctreyabook/-READ-PDF-EBOOK-EPUB-KINDLE-Labanotation-The-System-of-Analyzing-and-Recording-Movement-by-Ann-H` appears in the `labanotation` star census. It is an ebook-piracy spam repo naming **Ann Hutchinson Guest's canonical textbook**. **Excluded, and named rather than silently dropped** — a census that quietly deletes rows cannot be audited.
+- **Pass 103's star:fork synthetic detector: run over all 49 index rows returned by the two head probes, fires ZERO times.** No repository shows ★ ≥ 50 with 0 forks, and none shows forks > stars. **The null is published.**
+- **Fork mode declared** (pass 116 hygiene control #3): all counts are bare queries, `fork:true` not set.

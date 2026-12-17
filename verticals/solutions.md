@@ -5986,3 +5986,63 @@ is different in every city.**
 table above comes from the vendor's own marketing. They are published because they size the layer and
 marked because nothing independent corroborates them.**
 
+
+---
+
+## Pass 117 (2026-12-17) — the choreography & dance-notation plane: the vertical platforms, and the honest answer about what to customise
+
+🔴 **The headline for this section is a negative, and it is the most useful thing on the page: there is
+no Odoo here.** No OpenMRS, no Moodle, no mature multi-tenant platform with a plugin API and a community
+that a studio can customise on top of. **The plane's 43 repositories contain no system with more than
+52 stars, no system with more than 21 forks, and nothing that has ever had a release cadence.** An
+engagement that assumes a customisable incumbent will spend its first month discovering there is none.
+
+### What actually exists, in the three tiers that matter for a build decision
+
+**Tier 1 — formats and specifications (adopt these; they are the durable part).**
+
+| Artefact | Licence (BYTES) | What it specifies | Verdict |
+|---|---|---|---|
+| [stepnote-dev/stepnote-spec](https://github.com/stepnote-dev/stepnote-spec) | **AGPL-3.0**, 34,523 B | Plain-text notation for dance footwork: grammar, schemas, conformance | 🥇 **The most complete open specification on the plane.** ⚠️ AGPL on a *spec* repo is unusual and legally awkward — a specification is not normally the kind of work AGPL contemplates. **Implement the format; do not vendor the repo** |
+| [seolith-llc/stepjson](https://github.com/seolith-llc/stepjson) | **CC-BY-4.0**, 18,657 B | Machine-readable dance steps as keyframe poses on a normalised grid | ✅ **Correct instrument for a data format.** Attribution only. **The safest format to standardise a client's corpus on** |
+| [dancescores/LabanLite](https://github.com/dancescores/LabanLite) | **CC0-1.0**, 7,048 B | Compact ASCII-safe format inspired by Labanotation | ✅ **Public domain.** Use freely, including as the on-disk format of a proprietary product |
+
+**Tier 2 — editors and engines (the closest thing to a platform; all encumbered or stale).**
+
+| Artefact | Licence | Pushed | Platform-ness |
+|---|---|---|---|
+| [catachresis-colloquium/Reflexive-Choreographic-Studio](https://github.com/catachresis-colloquium/Reflexive-Choreographic-Studio) | MPL-2.0 + CC-BY-SA-4.0 by pointer | 2026-12-15 | A browser score editor with a deterministic core. **The only thing resembling an application.** File-level copyleft |
+| [stepnote-dev/stepnote-js](https://github.com/stepnote-dev/stepnote-js) | AGPL-3.0 | 2026-12-11 | Parser + model + SVG renderer + playback + editors. **A real stack.** Network copyleft kills SaaS |
+| [microsoft/LabanotationSuite](https://github.com/microsoft/LabanotationSuite) | MIT | 2024-12-20 | GUI + corpus + robot export. **Permissive and the only forked asset — but two years cold** |
+| [furylynx/MAE](https://github.com/furylynx/MAE) | GPL-3.0 | 2020-01-06 | Movement analysis engine. Six years cold |
+
+**Tier 3 — the unmigrated incumbent, which is not on GitHub at all.** **LabanWriter** (Dance Notation
+Bureau / Ohio State University) is the canonical Labanotation editor of the field. It returns **one**
+GitHub repository and that repository is a third-party MCP reimplementation. 📌 **The incumbent platform
+of this vertical is desktop software distributed outside the open-source index. "No open platform" and
+"no platform" are different claims, and only the first one is true here.**
+
+### The adjacent platforms a real engagement would actually sit on
+
+Because the plane has no vertical platform of its own, the practical architecture borrows from two
+neighbouring verticals that **do** have mature permissive systems — both already censused by this KB:
+
+| Need | Borrow from | Licence | Why it fits |
+|---|---|---|---|
+| Score rendering, engraving, notation UI conventions | **Lilypond / Frescobaldi** — the route [`nerdofthedance/Nerd-of-the-Dance`](https://github.com/nerdofthedance/Nerd-of-the-Dance) (MIT) already takes | GPL family | Music notation has solved staff layout, spacing and engraving. Dance notation is a vertical score with the same typesetting problems |
+| Pose extraction feeding the notation layer | **MediaPipe** — the route [`shaharlondon/Movement-notation`](https://github.com/shaharlondon/Movement-notation) takes | Apache-2.0 | Permissive, maintained, and the input side of every notation pipeline here |
+| Cultural-heritage archive, catalogue and public access | **the folkogon pattern** — [`gberonja/folkogon`](https://github.com/gberonja/folkogon) | 🔴 no licence file | A Croatian folklore platform spanning notation to interactive tools. **The design is the asset; the code is unlicensed** |
+
+🔴 **The licence-sanitation finding, carried over from `healthcare` `c44` and reconfirmed here: 24 of 43
+on-plane repositories (55.8 %) ship no licence file at all.** On this plane that is compounded by three
+further states — a policy file pointing at stubs pointing at the web, a bespoke source-available licence
+whose text lives in another repository, and a 40-byte `LICENSE` that is a bare copyright notice with no
+grant. 📌 **The first week of an engagement here is legal triage, not architecture.** And unlike
+`healthcare`, **writing from scratch is cheap**, because the formats are small and three of them are
+openly specified.
+
+### Recorded as census decisions, not silently dropped
+
+- **`thegetty/scores`** (Getty Research Institute) is on-plane and is **not** a platform: it is the source repository of a digital book, with its figure images in a **private** submodule under publication-only third-party licences, and a `LICENSE` that reserves rather than grants.
+- **Dance-game and rhythm-game engines** (`diegoperea20/OpenJustDance`, `benank/everyone.dance`, the maimai DX / Stepmania / osu! cluster) are **excluded**: they score performance against a chart, they do not represent choreography symbolically. They are also the dominant semantic capture agent for `dance score` and for the Chinese probe `舞谱` — see `intel/trends.md`.
+- **No standards body, professional association or trade organisation on this plane publishes a maintained permissively-licensed repository.** `Dance Notation Bureau` **0** · `Benesh Institute` **0** · `Laban Bartenieff` **0** · `ICKL` **74 repositories, 0 on-plane** (all handle contamination). **Probed with a positive control; the zeros are measurements, not silence.**

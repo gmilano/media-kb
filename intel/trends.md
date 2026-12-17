@@ -13947,3 +13947,70 @@ location-and-permit engagement is therefore NECESSARILY multiregional — which 
 reason a global studio can price this plane and a local vendor cannot.** Detail and sources in
 `intel/market.md`.
 
+
+---
+
+## Pass 117 (2026-12-17) — trends: semantic capture is language-specific, and the industry context the plane sits in
+
+### 🥇🥇🥇 Capture has a different agent in every language, and multi-word compounds resist it entirely
+
+`116-P3` predicted the plane's most natural two-word English probe would be **≥ 80 % captured at top-10
+by a collocation of its own head noun**, and named music notation as the likely captor. **It failed in
+both directions at once, and the failure is a better law than the prediction.**
+
+| probe | language | total | top-10 on-plane | capture | the capturing agent |
+|---|---|---|---|---|---|
+| **`dance notation`** | EN, 2-word compound | 25 | **10 / 10** | **0 %** | 🥇 **NONE. Not captured at all.** Music notation appears **zero** times |
+| `labanotation` | EN, coinage | 24 | 9 / 10 | 10 % | one pirated-textbook spam listing |
+| `choreography` | EN, 1 word | 2,372 | 2 / 10 | **~70 %** | 🔴 **distributed-systems *saga/BPMN choreography*** (`eventuate-tram`, `chor-js`, `sam-goodwin/eventual`, `purpleidea/mgmt`) **and UI *motion choreography*** (`obsidian-prism`, `LottieFiles/motion-design-skill`, `react-native-screen-choreography`) |
+| `dance score` | EN, 2 words, polysemous | 251 | 1 / 10 | **~90 %** | 🔴 **rhythm games and dance-game scoring** (Stepmania, osu!, maimai DX, QQ炫舞) |
+| **`舞谱`** | ZH | 61 | 0 / 6 | **100 %** | 🔴 **rhythm-game beatmap tooling** — `谱` is the chart, so the compound resolves to maimai DX / iDOLM@STER / 炫舞 tools |
+| **`舞踊譜`** | JA | 1 | 0 / 1 | **100 %** | a 27,403★ personal book-list repository |
+| `benesh` | EN, surname | 33 | **0 / 10** | **100 %** | 🔴 **personal handles and profile configs** (`Benesha07`, `LucasBenesh`, `beneshed`, `BeneShop`), a Ghanaian farming company, and a *Code Coupling Framework* |
+| `ICKL` | EN, acronym | 74 | **0 / 10** | **100 %** | 🔴 `IckleBot`, `ickle` (a DataFrame library), `Ickle-Bubba-Theme` (a pushchair brand), `IcklePickles` |
+
+📌 **Three laws fall out of one table.**
+
+**(1) A rigid two-word compound is the most capture-resistant probe form there is.** `dance notation`
+has no competing sense in English, so it returns a clean plane — **0 % capture on 25 repositories.**
+`choreography` and `dance score` each have a thriving second sense in software, and they return 70–90 %
+noise. 🔴 **`116-P3` assumed length drives capture. It does not: SEMANTIC MONOPOLY does. A two-word
+probe is safer only because compounds are more likely to be monosemous, not because they are longer.**
+
+**(2) The capture agent is language-specific and cannot be predicted from the English one.** In English
+`dance notation` is clean while `dance score` is captured by rhythm games. In Chinese the *notation*
+compound `舞谱` is **itself** captured by rhythm games, because `谱` means both "score" and "beatmap". ⇒
+**A multilingual census cannot reuse the English probe's cleanliness finding. Each language's capture
+must be measured separately, and this KB has been assuming otherwise.**
+
+**(3) The eponym law.** `benesh` is 100 % captured because *Benesh* is a surname; `labanotation` is 10 %
+captured because it is a coinage nobody is called. **Same field, same era, same kind of system, opposite
+censusability — the only variable is whether the eponym survived as a bare surname.** This extends
+`healthcare` `c44`'s name-adoptability rule from *contamination risk* to *structural invisibility*: the
+world's second dance-notation system is not under-represented in open source, it is **unfindable by
+name**.
+
+### The industry context this plane sits inside — and where it contradicts the plane
+
+Searched this pass at the industry level, with the sources' own reliability on their face.
+
+- **The sector has moved from "whether" to "whether it pays".** Akamai's *State of AI in Media 2026* frames the challenge as turning widespread experimentation into business value rather than adoption; TV Tech's panel calls 2026 the year of scaling AI across the media enterprise. ⚠️ **Akamai is vendor research.**
+- **Agentic is the declared theme, and the declared disappointment.** TVBEurope's contributors expect 2026 to be "the era of agentic AI"; TV Tech warns of several false starts; **Adobe finds the industry is overestimating consumer readiness for fully agentic experiences.** 📌 **This plane is a small, sharp counter-example: its agent layer (an MCP server, an Agent Skill, two AI score tools) is larger and fresher than its institutional layer — agentic arrived here before the platform did.**
+- **Production-side generative AI is now at scale in volume terms.** L.E.K. reports **Netflix disclosed roughly 300 titles touched generative-AI workflows in H1 2026 alone**; Deloitte notes gen-AI lowering barriers to creation across M&E.
+- **The economics of discovery are the live wound.** AlphaSense notes AI Overviews reference news publications while reducing clicks through; Reuters Institute and Nieman Lab both centre publisher economics and trust erosion. **Not this plane's problem, and worth saying so rather than padding.**
+- 🔴 **Where the industry narrative and this plane diverge, sharply.** The sector's 2026 story is about **volume** — more content, cheaper, faster. **This plane is about PRESERVATION of works that exist only as embodied practice.** Choreography is the one major art form with no dominant machine-readable score format, and the trend data has nothing to say about it. 📌 **An engagement here is not sold on the industry trend deck. It is sold on heritage obligation, rights documentation and institutional memory — and those buyers are museums, archives, national companies and funders, not studios.**
+
+### Why the preservation framing is the commercially real one
+
+Choreographic works are **copyrightable** in most jurisdictions but are, in practice, **fixed by video
+rather than notated**. Video fixes a *performance*, not the *work* — it cannot be queried, diffed,
+excerpted by phrase, or re-staged without interpretation. 📌 **That gap is the commercial thesis of this
+plane, and every artefact in the census is an attempt at it: `stepnote-spec` (plain-text footwork),
+`stepjson` (keyframes on a normalised grid), `LabanLite` (ASCII-safe Laban), `-LabanASM` (a movement DSL
+with an IR), `LabanCompiler` and `danse-macabre` (video → score).** **Five independent, mutually
+incompatible attempts at the same format problem in eighteen months, none with more than 2 stars.**
+
+🔴 **Read that as a market signal and it reads clearly: the need is felt by many and served by none, and
+the fragmentation is the opportunity.** The deliverable a studio can actually sell is **not another
+notation format** — it is the **converter layer between the five that exist**, plus the licensed corpus
+that none of them has.

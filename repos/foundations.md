@@ -11534,3 +11534,55 @@ the two `None` rows are reported as successful refusals rather than dropped. ⚠
 check (c) — probe `.md` and lowercase variants — is the single step that found `nycsets`'s real grant;
 without it the plane's data layer is published as unlicensed.**
 
+
+---
+
+## Pass 117 (2026-12-17) — foundational repos for the choreography & dance-notation plane
+
+**Scope declared before the table:** symbolic representation of human movement for performance —
+notation systems, score editors, movement annotation, notation↔motion conversion. Markerless capture
+and neural dance *generation* are adjacent and already censused elsewhere in this KB.
+
+### The five that can actually be built on, ranked by what a client may legally do with them
+
+| # | Repo | Licence (BYTES) | ★ | Pushed | Why it is foundational — and the constraint |
+|---|---|---|---|---|---|
+| 1 | [dancescores/LabanLite](https://github.com/dancescores/LabanLite) | **CC0-1.0**, 7,048 B | 0★ | 2025-06-13 | 🥇 **The only public-domain artefact on the plane.** Compact, ASCII-safe format inspired by Labanotation. **No attribution, no reciprocity, no sign-off** — the single unencumbered starting point |
+| 2 | [microsoft/LabanotationSuite](https://github.com/microsoft/LabanotationSuite) | **MIT**, 1,162 B → `858`/`6ba6d7415021` | 52★ / 21f | 2024-12-20 | Microsoft Applied Robotics Research: Labanotation → robot gesture, with a GUI and a sample corpus. **The plane's only asset with real fork traction.** ⚠️ **Two years stale — adopt-and-maintain, there is no upstream** |
+| 3 | [seolith-llc/stepjson](https://github.com/seolith-llc/stepjson) | **CC-BY-4.0**, 18,657 B | 0★ | 2026-10-18 | Machine-readable notation for dance steps: keyframe poses on a normalised grid. **A data format, so CC-BY is the right instrument** — attribution only, usable in a commercial product |
+| 4 | [bo09327405/LabanCompiler](https://github.com/bo09327405/LabanCompiler) | **Apache-2.0**, 11,357 B | 0★ / 2f | 2024-10-05 | Video → Labanotation. **Apache-2.0 carries an express patent grant**, which matters on a plane where pose-to-symbol pipelines are patent-dense |
+| 5 | [LazyFox-007/-LabanASM](https://github.com/LazyFox-007/-LabanASM) | **MIT**, 1,068 B → `858`/`6ba6d7415021` | 0★ | 2026-12-07 | Assembly-style movement **DSL** derived from Labanotation, with a compiler and a **MotionIR** intermediate representation. **The most architecturally serious permissive artefact here, and three weeks old** |
+
+**Five is the honest number, and it is what exists — not a quota.** The plane holds 43 strictly on-plane
+repositories; **10 are permissive (MIT / Apache-2.0 / CC0) = 23.3 %**, and of those ten, five are
+single-file toys or empty shells (`iory/labanotation` has no README body, `jagen31/here-come-the-dudes`
+is a party-dance joke notation, `nerdofthedance/Nerd-of-the-Dance` is a Lilypond plugin last touched in
+2019). **The five above are the ones with enough substance to start from.**
+
+### The capable artefacts a client CANNOT simply adopt — named, because the constraint is the finding
+
+| Repo | Licence (BYTES) | Pushed | What it is | Why it is blocked |
+|---|---|---|---|---|
+| [catachresis-colloquium/Reflexive-Choreographic-Studio](https://github.com/catachresis-colloquium/Reflexive-Choreographic-Studio) | ⚠️ API `NOASSERTION` → **MPL-2.0** (code) + **CC-BY-SA-4.0** (prose), per-file SPDX, licence texts **by URL only** | 2026-12-15 | A working **browser Labanotation movement-score editor** with a deterministic core — functionally the best thing on the plane | **MPL-2.0 is file-level copyleft.** A proprietary module *beside* it is viable; edits *inside* its files must be published. Needs legal sign-off, not a refusal |
+| [stepnote-dev/stepnote-spec](https://github.com/stepnote-dev/stepnote-spec) + [stepnote-js](https://github.com/stepnote-dev/stepnote-js) | **AGPL-3.0**, 34,523 B each | 2026-12-10 / 11 | An open plain-text notation for dance footwork: **specification, grammar, schemas, parser, model, SVG renderer, playback and graphical editors** — the most complete stack on the plane | 🔴 **AGPL-3.0 reaches across the network boundary.** Offering this as a hosted service obliges source release to every user. **For a SaaS deliverable this is a hard stop** |
+| [furylynx/MAE](https://github.com/furylynx/MAE) | **GPL-3.0**, 35,147 B | 2020-01-06 | Movement Analysis Engine — emits events from a described movement | GPL-3.0, and six years unmaintained |
+| [Cristo-Conklin/AcroGraph](https://github.com/Cristo-Conklin/AcroGraph) | 🔴 **"Luna Non-Commons License v1.2"** (974 B) — source-available | 2026-12-15 | Graph-based acroyoga notation and movement modelling | 🔴 **Not open source. "Commercial organizational use requires a separate agreement."** The governing text lives in a *different* repository (`OKCompressor/core`) and can change without a commit here |
+
+📌 **The pattern to carry into a proposal: on this plane, capability and permissiveness are inversely
+correlated.** The two most complete systems are AGPL-3.0 and MPL-2.0-by-pointer; the only public-domain
+asset is a format with no implementation. **A client who wants a shippable proprietary product here is
+buying a build, not an adoption — and the honest first slide says so.**
+
+### The three structural blockers, stated as blockers
+
+1. 🔴 **There is no open, licensed Labanotation symbol corpus.** The plane's only *originated* dataset, [`michelledebock/Labanotation`](https://github.com/michelledebock/Labanotation) (240 images, 4 categories × 60 unique Laban symbols, 2019), **ships no licence file on either branch under any of six filenames.** Symbol recognition is the first thing any engagement here needs and the training data cannot legally be redistributed. **This is a data-collection problem, not a modelling problem, and it should be scoped as one.**
+2. 🔴 **The canonical institutional editor is not in the index.** `LabanWriter` (Dance Notation Bureau / Ohio State University) returns **exactly one** repository and it is `philokalos-athos/DancenotationMCP`, a third-party MCP server *inspired by* it. **The incumbent exists and has not migrated.** A census that reads only GitHub reports a vacuum where there is an unmigrated incumbent — and an engagement that assumes greenfield will meet it late.
+3. 🔴 **Benesh Movement Notation — the standard of the Royal Ballet and the Royal Academy of Dance — has no open implementation at all,** and is structurally invisible to a name census because *Benesh* is a surname. See the eponym law in `agents/trending.md`. **Half the world's professional dance notation is simply not represented in open source.**
+
+### Census provenance
+
+All 43 on-plane URLs re-verified present through the `repo:` existence gate **after** writing (**43/43**),
+with 2 invented negative controls correctly returning 422. Every licence in both tables was read **by
+bytes** from `raw.githubusercontent.com` with the HTTP code checked before the byte count was trusted,
+across `main` and `master` and six filename variants. Pass 103's star:fork synthetic detector fires
+**zero** times; the null is published.

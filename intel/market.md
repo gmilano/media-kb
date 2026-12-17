@@ -4026,6 +4026,20 @@ office`, `permit portal`), the rule rung (`production permit`, `street closure`,
 assumed.** ⚠️ **Several incentive figures above come from trade publications (EP, Giggster, screendaily)
 rather than statute text, and one source set carries dates later than this pass; verify against the state
 or provincial authority before relying on any of them.**
+#### Pass 117 (2026-12-17) — the choreography & dance-notation plane in North America
+
+**The region owns the plane's only starred asset and its entire institutional canon, and has published
+almost no code.**
+
+- 🥇 **The most-starred artefact on the plane is North American and permissive.** [`microsoft/LabanotationSuite`](https://github.com/microsoft/LabanotationSuite) — Microsoft Applied Robotics Research, **MIT** (1,162 B, bytes-verified, `norm_v19` → `858`/`6ba6d7415021`), **52★ / 21 forks**, Labanotation → robot gesture with a GUI and a sample corpus. ⚠️ **Last pushed 2024-12-20 — two years cold. Adopt-and-maintain; there is no upstream.** 📌 **Region assigned on a CORPORATE basis** (the copyright line names a US-incorporated company), **which is weaker than a repo-declared jurisdiction and is marked as weaker.**
+- 🏛️ **The canonical institutions of this field are all North American, and none of them ships open code.** The **Dance Notation Bureau** (New York) and **Ohio State University** maintain **LabanWriter**, the field's standard Labanotation editor. 🔴 **`Dance Notation Bureau` → 0 repositories. `LabanWriter` → exactly 1, and it is [`philokalos-athos/DancenotationMCP`](https://github.com/philokalos-athos/DancenotationMCP), a third-party MCP server *inspired by* it.** **The incumbent exists, is authoritative, and has not migrated to open source.** An engagement that assumes greenfield will meet it late and expensively.
+- 🏛️ **The Getty Research Institute** (Los Angeles) publishes [`thegetty/scores`](https://github.com/thegetty/scores) — *The Scores Project: Experimental Notation in Music, Art, Poetry, and Dance, 1950–1975*, free to download. 🔴 **Its `LICENSE` is 40 bytes reading only `Copyright (c) 2022, J Paul Getty Trust.` — a reservation of rights, not a grant — and the figure images sit in a PRIVATE submodule under publication-only third-party licences.** **Closest thing to institutional supply in any region, and still not adoptable.**
+- 🔴 **`Laban/Bartenieff Institute of Movement Studies` (New York) → 0 repositories.** Probed with a positive control (`labanotation` → 24); the zero is a measurement.
+- **Labour and rights context, which is the real commercial lever here.** The four-year **WGA, SAG-AFTRA and DGA** agreements cover AI labour terms for writers, performers and directors. 📌 **Choreographers are covered by none of them.** Choreographic works are copyrightable in the US but are fixed in practice by **video, not notation** — and video fixes a performance, not the work. **That unprotected gap is the pitch: rights documentation for choreographers is an unserved legal need with an identifiable buyer.**
+- **Sector framing:** Grant Thornton's 2026 M&E survey puts AI *regulatory* concern in the sector at **34 %**, explicitly because M&E operates under lighter statutory regulation than banking or insurance. **Do not sell compliance urgency to a US client on this plane** — sell heritage obligation and rights fixation instead.
+- ⚠️ **Market-size figures for "AI in media" in North America range from 33.6 % to 40.6 % of the global total across Grand View, Precedence and Forrester, on different scope definitions. They are vendor research, they are not about this plane, and they should not be quoted to a client as if they were.**
+- 🔴 **Canada: NOT SEARCHED on this plane.** No Canadian-specific probe (product, institution or French-language) was run. **An absence that was never probed is not a finding and is not reported as one.**
+
 
 ### EMEA
 
@@ -8520,6 +8534,19 @@ owner.
 languages above, no Arabic, Swahili, Amharic or French-African probe was run on this plane, and the only
 African signal in the census is institutional (Abu Dhabi is West Asia, not Africa). **An absence that was
 never probed is not a finding, and is not reported as one.**
+#### Pass 117 (2026-12-17) — the choreography & dance-notation plane in EMEA
+
+**The region holds the plane's only repo-documented heritage platform, and its most important notation
+system is structurally invisible to open source.**
+
+- 🥇 **The one repo-declared EMEA artefact, and it is the design worth copying.** [`gberonja/folkogon`](https://github.com/gberonja/folkogon) — *Folkogon*, a Croatian folklore digital platform for documentation, education and presentation of Croatian folk music and dance, **with explicit regional scope declared in the README (Međimurje, Podravina, Slavonija, Zagorje)** and coverage from notated scores to interactive tools, built by a small enthusiast team. 🔴 **No licence file on either branch under any of six filenames.** 📌 **The jurisdiction is established by the README's own regional and institutional vocabulary, not by the language it is written in — this KB does not assign a region from language alone.**
+- 🔴 **Benesh Movement Notation — the standard of the Royal Ballet and the Royal Academy of Dance, London — has NO open implementation, and cannot be found by name.** `Benesh Institute` → **0 repositories**. `benesh` → **33 repositories, 0 of the top 10 on-plane**: personal handles (`Benesha07`, `LucasBenesh`, `beneshed`), a Shopify store, a Ghanaian farming company and a *Code Coupling Framework*. 📌 **Because *Benesh* is a surname** (Rudolf and Joan Benesh). **Half the world's professional dance notation is both unimplemented and unsearchable, and the second fact helps explain the first.** See the eponym law in `agents/trending.md`.
+- **Germany contributes the field's reference lexicon and not the code.** [`mlisztes/knust-dictionary`](https://github.com/mlisztes/knust-dictionary) is an online adaptation of **Albrecht Knust's *Dictionary of Kinetography Laban***; [`SEBK4C/dance-studies`](https://github.com/SEBK4C/dance-studies) traces forty dancers through **Knust's *Walzer***. 🔴 **Both unlicensed, both 0★, and NEITHER declares an affiliation or jurisdiction ⇒ NEITHER is assigned to EMEA.** ⚠️ **The SUBJECT is German; the authorship is undeclared. Assigning a region from subject matter would be the error this KB catalogues.**
+- **Slovenia, same situation:** [`CirilBohak/LabanVisualiser`](https://github.com/CirilBohak/LabanVisualiser) (GPL-2.0, 18,026 B, 5★) ports the **LINTEL** visualiser to JavaScript. **LINTEL is Slovenian work and the author is a University of Ljubljana researcher — but the repository declares neither, so no region is assigned.** 📌 **The cost of the rule, paid in the open.**
+- **Regulation — and the one date that actually binds on this plane.** The **EU AI Act's Article 50 transparency obligations apply from 2 August 2026**, which reaches synthetic or AI-assisted movement content presented to the public. The **European Parliament has voted 569–45** to adopt its position on the AI Act Omnibus simplification proposal. ⚠️ **Several retrieved sources describe the Omnibus as a PROPOSAL at differing stages; verify against the Official Journal before putting any date in a contract.** 📌 **Note the asymmetry with `healthcare` `c44`: there the Digital Omnibus pushed high-risk duties out by a year, but Article 50 was unaffected. On this plane Article 50 is the ONLY limb that bites, so the delay buys nothing.**
+- **Market context:** the **DPP European Media Trends 2026** report names AI the dominant driver of strategic change alongside digital sovereignty, with **a quarter of European media companies having changed strategy to build more in-house**; the **EBU ran its AI Forum in March 2026**; the imec-SMIT study (May 2026) argues adoption without control of infrastructure, data, models, interfaces and rights confers no value. 📌 **"Build in-house" plus "sovereignty" is the exact disposition that makes a permissive-substrate heritage engagement sellable in this region.**
+- 🔴 **Native-language supply: PROBED AND ZERO.** `Tanznotation` **0** · `notation choregraphique` **0** · `danstekens` **0**. **Three European-language probes at absolute zero, published as measurements.** ⚠️ **No Arabic, Hebrew, Turkish, Nordic, Polish or Russian probe was run on this plane — NOT SEARCHED, not "none found".** Hebrew matters specifically: **Eshkol-Wachman Movement Notation is Israeli in origin**, and the only converter for it ([`dancescores/Eshkol-Wachman_ASCII_converter`](https://github.com/dancescores/Eshkol-Wachman_ASCII_converter), unlicensed, 0★) carries no affiliation. **That is the highest-value unprobed handle in the region.**
+
 
 ### APAC
 
@@ -13083,6 +13110,19 @@ by their native-script vocabulary and their own Japanese-language READMEs — a 
 declared institution, and it is declared as weaker.** 🔴 **Australia, New Zealand, India and Southeast
 Asia: probed only through English handles; `ducvuathuduc/sitescout-agent` (Ho Chi Minh City, MIT) is the
 one Southeast Asian artefact found and it is OFF-plane.**
+#### Pass 117 (2026-12-17) — the choreography & dance-notation plane in APAC
+
+**The region supplies the plane's only documented institutional collaboration, and its native-language
+channel is captured by video games.**
+
+- 🥇 **The only repo-documented cross-institutional project on the entire plane, in any region.** [`Tanawat-J-KMITL/Dance-Notation-ETL`](https://github.com/Tanawat-J-KMITL/Dance-Notation-ETL) — a collaboration for the **NIT/Sendai (Japan) International Exchange / Internship programme**, authored from **KMITL (King Mongkut's Institute of Technology Ladkrabang, Thailand)**, doing **dance-notation recognition and auto-captioning for traditional Japanese folk dance** from raw 3D points, explicitly framed in the README as *"much like AI generated closed captions on videos"*. Nix flakes + `uv`, `bvhio` for motion data. 🔴 **No licence file.** 📌 **Affiliation is DOCUMENTED in the README's first lines — both institutions, by name — which makes this the strongest regional attribution in the census, stronger than the corporate basis used for Microsoft in North America.**
+- 🔴 **Japan is the plane's most expensive gap, and it is now measured rather than assumed.** Japan has a vast catalogue of notated traditional dance (舞踊) and a national intangible-heritage apparatus. **`舞踊譜` returns exactly ONE repository, and it is a 27,403★ personal book-list.** ⇒ **Zero Japanese-language dance-notation code.** The one Japan-facing artefact on the plane is Thai-authored (above). ⚠️ **`gh api users/{login}` remains denied in this environment, so no repository is placed by owner profile** — ninth consecutive pass.
+- 🔴 **The Chinese channel is CAPTURED, and the captor is instructive.** `舞谱` returns **61 repositories; the top six are all rhythm-game beatmap tooling** — maimai DX chart generators, `QQX5Tools` for QQ炫舞, iDOLM@STER beatmap authoring, a Transformer-based Simai chart generator pushed 2026-12-14. **Because `谱` denotes both a written score and a game beatmap.** 📌 **The English compound `dance notation` is uncaptured while its direct Chinese translation is 100 % captured — a multilingual census cannot inherit the English result.** See `intel/trends.md`.
+- **India: searched through English handles only, and the result is one repository.** [`anushkasingh98/kathak-text2speech`](https://github.com/anushkasingh98/kathak-text2speech) (MIT, 0★, 2024-07-02) — text-to-speech for **Kathak** dance notation. ⚠️ **No Devanagari, Tamil or Telugu probe was run. Bharatanatyam, Odissi and Kathakali each have established notational and mnemonic traditions (bols, adavus) and were NOT searched.** **This is a gap in our probing, not evidence of absence.**
+- **Regulation.** Latham & Watkins (September 2026) sorts the region into binding risk-based frameworks (**South Korea**, **Vietnam**), targeted rules (**China**), and a further category; the alert reports significant acceleration across the region in the past year. **South Korea's AI Framework Act** pairs obligations with adoption support (public data sharing, R&D funding). **China's rules on labelling and disclosure of generative content** are the limb that touches synthetic movement media. 📌 **Korea's data-sharing provisions are the most directly useful: the plane's blocker is corpus, and a statute that funds public data release is a funding route, not a constraint.**
+- **Market context:** APAC generative-AI adoption is reported second only to North America in pace; **Variety** puts the Asia-Pacific screen economy on a path toward **$200 bn** with monetisation as the defining gap; public broadcasters in **Australia and Singapore** are testing AI for newsroom workflows, **archiving and verification**. 📌 **"Archiving" is the word that matters — it is the same budget line a notation-preservation engagement draws on.** ⚠️ **Several of these figures are vendor or trade-press projections and are marked as such.**
+- 🔴 **Australia, New Zealand, Indonesia and the Philippines: NOT SEARCHED on this plane.** No product, institution or language probe was run. **Reported as unprobed.**
+
 
 ### LATAM
 
@@ -17783,6 +17823,18 @@ before contracting.**
 🔴 **Mexico, Chile, Argentina beyond Tierra del Fuego, Peru and Uruguay: NOT probed in native-language
 handles on this plane.** `permiso de rodaje` returned **0** globally, which covers the Spanish-language
 term but does not substitute for per-country institutional research, and is not reported as if it did.
+#### Pass 117 (2026-12-17) — the choreography & dance-notation plane in LATAM
+
+🔴 **ZERO on-plane repositories, and the zero is PROBED rather than inferred. This is the clearest
+supply gap this KB has recorded against the clearest demand.**
+
+- **The probe set, published so it can be re-run and refuted.** `notacao de danca` → **0** · `notacion de danza` → **0**. **Two native-language probes at absolute zero**, against the positive control `labanotation` → 24 and `dance notation` → 25. ⚠️ **No Portuguese- or Spanish-accented variant (`notação`, `notación`), and no probe on `coreografia`, `samba`, `forró`, `tango`, `cueca`, `marinera`, `candombe` or `capoeira` was run. Those are NOT SEARCHED, and are not reported as absent.** 📌 **`capoeira` in particular has a documented movement vocabulary and an existing software community; it is the highest-value unprobed handle in the region.**
+- **The two Lusophone-subject artefacts in the census are NOT assigned to LATAM, and the reasoning is published.** [`jlnrrg/kizomba_notation`](https://github.com/jlnrrg/kizomba_notation) (2★, unlicensed, 2022) notates basic **Kizomba** figures and [`clombion/urbankiz-language-playground`](https://github.com/clombion/urbankiz-language-playground) (0★, unlicensed, 2026-09-21) builds an **Urban Kiz** notation validator with a combo reader and dancer feedback. **Kizomba is Angolan and Lusophone; Urban Kiz is its European diaspora form. Neither repository declares a jurisdiction, an institution or a regulatory term, and the handles are not Lusophone-shaped.** 🔴 **Subject matter is not jurisdiction. Neither is assigned — to LATAM, to EMEA, or to Africa.** 📌 **And note what this exposes: the plane's Lusophone-heritage work sits in a diaspora, which is a real finding about where this art form's documentation effort actually lives.**
+- 🔴 **Africa is a separate declared hole, not covered by "LATAM".** No African probe of any kind was run on this plane — no Portuguese-African, French-African, Arabic, Swahili or Yoruba handle, and no institution. **Angola is the origin of Kizomba and is absent from this census entirely.** **NOT SEARCHED.**
+- **Regulation, with the sources' reliability on their face.** **Peru:** the regulation of **Law 31814** took effect **January 2026** on a risk-based approach. **Mexico:** AI-related amendments to its **copyright, labour and film laws** were approved and pending publication as of the source date — 📌 **the only legislative package in any region that touches copyright, labour AND film together, which is precisely the intersection a choreographic-rights engagement sits in.** **Baker McKenzie:** no Latin American country yet has a fully mature, harmonised cross-sector AI regime. ⚠️ **One EU IP Helpdesk source is dated 2026 but labels its own legislative snapshot May 2025; the Mexican package's publication status was not confirmed in a primary gazette this pass. Verify before any client commitment.** 🔴 **Resolution numbers and dates here come from law-firm bulletins and trackers, NOT from official gazettes.**
+- **Regional AI capacity exists and is institutional.** **Latam-GPT**, led by Chile's **CENIA** with more than **30 institutions across eight countries**, is a regional foundation model with media organisations participating. **Colombia's FLIP** and **Argentina's ADEPA** have both researched AI adoption in media, ADEPA publishing a tools-and-workflows guide. **Aspen Digital's January 2026 *Mind the Gap*** report records regional leaders pressing for human-in-the-loop review and clear disclosure. 📌 **A regional model plus organised press institutes is the distribution channel a heritage-notation engagement would use; the capacity gap is tooling, not institutions.**
+- 🥇 **The opportunity, stated concretely.** **LATAM has among the richest living folk-dance corpora in the world and zero lines of open notation code.** The transplantable design already exists and is European: [`gberonja/folkogon`](https://github.com/gberonja/folkogon), a Croatian folklore platform built by a small team (see Pattern 117.3). **Rebuild that shape on the permissive triad — `LabanLite` (CC0-1.0) as pivot format, Apache-2.0 ingestion, `stepjson` (CC-BY-4.0) interchange — and license the deliverable on day one, which `folkogon` itself did not do.** Fund it against **UNESCO Intangible Cultural Heritage** documentation duties and national culture-ministry budgets. ⚠️ **This is a greenfield build priced as new work. There is nothing in the region to adopt, and this section does not pretend otherwise.**
+
 
 ## Globant positioning
 
@@ -25496,3 +25548,91 @@ on one plane and tested at most once", because that is exactly what the register
 census data — repositories, licences verified by bytes, star counts, regional placements — is a different
 class of evidence and is unaffected.
 
+
+---
+
+## Pass 117 (2026-12-17) — cross-regional: the plane where no region holds code, data and rule together, and the register declines to score itself
+
+**Plane:** choreography & dance notation. **43 strictly on-plane repositories, all 43 URLs re-verified
+present after writing, every licence read by BYTES.**
+
+### The regional ledger, and the shape of it is the finding
+
+| region | code | data | rule | institutions |
+|---|---|---|---|---|
+| **North America** | **1** artefact, and it is the plane's most-starred and only MIT-with-traction asset (`microsoft/LabanotationSuite`, 52★/21f) ⚠️ **two years stale**, region assigned on a **corporate** basis | 🔴 the only *originated* dataset is NA-adjacent and **unlicensed** | choreographers covered by **none** of the WGA/SAG-AFTRA/DGA AI agreements; works fixed by video, not notation | 🥇 **the entire canon** — Dance Notation Bureau, Ohio State/LabanWriter, Getty, LIMS — and **zero adoptable code** |
+| **EMEA** | **1** artefact, repo-declared (`gberonja/folkogon`, 🔴 unlicensed) | none | **EU AI Act Art. 50 from 2 Aug 2026** — the only limb that bites here | Royal Academy of Dance / Benesh Institute → **0 repos**, and **unsearchable by name** |
+| **APAC** | **1** artefact, and the strongest attribution in the census (`Dance-Notation-ETL`, KMITL ↔ NIT/Sendai, 🔴 unlicensed) | feeds on 3D points it does not release | Korea's AI Framework Act **funds public data release** — a route to the plane's blocker | 🔴 Japan: zero native-language code for a major national notation tradition |
+| **LATAM** | 🔴 **ZERO, probed** (`notacao de danca` 0, `notacion de danza` 0) | none | 🥇 **Mexico's package touches copyright + labour + film together** — the exact intersection of this plane | FLIP, ADEPA, CENIA/Latam-GPT exist as a channel; no notation work |
+
+📌 **SEVENTH confirmation of the fleet's regional law, and the sharpest form of it yet: no region holds
+more than ONE on-plane repository, and NOT ONE of the four regional artefacts is licensed for use except
+the stale Microsoft one.** 🔴 **Three continents hold one unlicensed repository each. The canon is in
+North America, the only binding transparency rule is in EMEA, the only statute that funds the missing
+corpus is in APAC, and the only legal package aimed at the plane's actual subject matter is in LATAM.**
+⇒ **A choreographic-documentation engagement is NECESSARILY multi-regional — not as a sales line, but
+because the four things it needs are in four places. A local supplier cannot assemble it.**
+
+### What this plane adds to the fleet's licence taxonomy: states 4, 5 and 6
+
+`healthcare` `c44` established a third state (declared only in prose, with non-OSI riders). **This pass
+adds three more, all from repositories the GitHub API reports as `NOASSERTION` or unlicensed:**
+
+| state | exemplar | what the file is | what every census gets wrong |
+|---|---|---|---|
+| **4 — policy pointing at stubs pointing at the web** | `catachresis-colloquium/Reflexive-Choreographic-Studio` | `LICENSE` is a **605 B licensing POLICY**: MPL-2.0 code + CC-BY-SA-4.0 prose, per-file SPDX, "canonical references" in `LICENSES/` — **which are 320 B and 184 B URL stubs.** No licence text in the repository at all | name census → `NOASSERTION`; presence census → "licensed"; byte census grepping the head → "Mozilla Public, 605 B", **wrong by 16 kB** |
+| **5 — the licence lives in another repository** | `Cristo-Conklin/AcroGraph` | `LICENSE.md` (974 B) declares **"Luna Non-Commons License v1.2"**, *"Release mode: Source-Available"*, **"Commercial organizational use requires a separate agreement"** — full text in `docs/`, **upstream text in `OKCompressor/core`** | `NOASSERTION` reads as "unknown, probably fine"; the truth is **forbidden for exactly the proposed use**, under terms that can change in someone else's repo |
+| **6 — the `LICENSE` that reserves instead of grants** | `thegetty/scores` | **40 bytes**, in full: `Copyright (c) 2022, J Paul Getty Trust.` **No grant of any kind** | presence census → "licensed"; the correct reading is **all rights reserved**. 🔴 **This pass's own first sweep got it wrong from API metadata and was corrected by the byte re-probe before publication** |
+
+🔴 **Operational rule, now at six states: when the API says `NOASSERTION` or nothing, READ THE FILE — and
+when the file is short, READ IT TWICE. A licence file's PRESENCE carries no information; only its TEXT
+does.** 📌 **Licence absence remains the modal state at 24/43 = 55.8 %, confirmed by bytes on both
+branches across six filenames — `116-P2` holds at every tie-break, published as the band 50.0 %–75.0 %
+because only 15 of 43 repositories carry a single star and "top 20" is under-determined.**
+
+### The register's verdict, and why it is a refusal
+
+Pass 116 made `116-P4` the single live route to this KB's **first ever twice-confirmed law** (`R110-4`).
+🔴 **Scored as REFUSED. The register stays at ZERO laws at `n⁺ ≥ 2`.** The prediction turns on the word
+"head", which was never defined; **reading it as "the #1 repository" makes it hold on both probes, and
+reading it as "the top-10 set" makes it fail on both.** 📌 **Picking the favourable reading after the
+measurement — in the one pass where picking it would mint the record — is precisely what a register
+exists to prevent.** ⇒ **`116-P12` holds by the only route it named.** Full working in `agents/trending.md`.
+
+⚖️ **The prediction's second clause is confirmed separately and emphatically: every one of the plane's
+eight artefacts pushed in the last 90 days has 0 or 1 star.** A `sort=stars` census returns a cold
+Microsoft repository and nine abandoned student projects; `sort=updated` returns a working score editor,
+a movement DSL with a compiler and an IR, a complete notation spec with a reference implementation, an
+MCP server and an Agent Skill. **Seventeenth execution of `healthcare` `c45`'s `sort=updated` errand.**
+
+### Scorecard, hygiene and standing policy
+
+**Pass 116's twelve predictions: 7 hold · 4 fail (one by design) · 1 refused as unscoreable.** The four
+failures are the valuable part — `116-P3` (capture) and `116-P6` (agent layer) both failed because the
+plane is *less* broken than predicted, and `116-P10` failed because a dataset exists that nobody can use.
+
+🔴 **THREE instrument defects, all published, and the honest accounting of how each was found:**
+**(1)** pass 116's shelf probe is **self-invalidating** — publishing a probe set injects its terms into
+the corpus it measures, so 8 of 8 published zeros fail to reproduce; **found because the number looked
+wrong**, which is `116-P11`'s own falsifier clause. **(2)** `norm_v18` **hashes the publisher's terminal
+full stop** — `microsoft/LabanotationSuite` breaks the fleet's MIT constant by exactly one byte; **found
+by the byte-constant cross-check firing**, which satisfies the clause. `norm_v19` published and
+validated **10/10 at `858`/`6ba6d7415021`**, including the fleet's three historical controls, with three
+negative controls refusing. **(3)** the Getty row was classified from API metadata rather than bytes;
+**found by cross-check, corrected before publication.** ⇒ **`116-P11` holds on defects 2 and 3, not on 1,
+and the distinction is published rather than smoothed.**
+
+**Hygiene:** frontmatter **9/9**; `region:` closed vocabulary; `^## Opportunities by region$` exactly
+**1**, with all **4/4** regional blocks inside it; append-only preserved in both trending logs (pass 117
+on top, pass 116 intact beneath); **43/43** URLs re-verified present with **2/2** invented controls
+correctly returning 422; pass 103's star:fork synthetic detector **fires zero times and the null is
+published**; fork mode declared (bare queries, `fork:true` unset); one term per query, **zero boolean
+`OR`** (pass 114).
+
+🔴 **Standing policy, executed as sealed: NO third-party code executed — 40th consecutive pass, it is
+POLICY. NO action toward any outside party: 0 issues, 0 pull requests, 0 comments, 0 contacts.** The
+owners of the 24 unlicensed repositories, the `folkogon` team whose heritage platform cannot be
+inherited by the institutions it was built for, and `michelledebock` whose unlicensed symbol dataset is
+the plane's only originated corpus, each have someone worth notifying — **a real outward action needing a
+person's approval, and nobody is watching live, so it is declared and NOT taken. Eighteenth consecutive
+pass in this fleet.**

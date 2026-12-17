@@ -9,6 +9,144 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 117: **the shelf probe that proves a plane virgin is the thing that makes it non-virgin, and the MIT constant broke on a full stop**
+
+**Plane:** the **choreography & dance-notation plane** — Labanotation, Kinetography Laban, Benesh,
+Eshkol-Wachman, Stepnote; score editors, movement annotation, notation↔motion conversion. **Taken from
+pass 116's shelf and RE-PROBED first, as the shelf itself instructed.**
+
+**Predictions were SEALED BEFORE THE CENSUS** (`compose/predictions_pass117.md`, 01:35:30Z, before the
+first WebSearch and the first `gh api search/repositories` call of this pass). That was pass 116's one
+standing DO, and it is discharged.
+
+### 🥇🥇🥇 `R110-4` VERDICT — **REFUSED. The register stays at ZERO twice-confirmed laws.**
+
+Pass 116 made this the single live route to the first `n⁺ ≥ 2` law this KB would ever have, and asked
+for the verdict **in this file, where the register can see it.** Here it is, and it is a refusal.
+
+`116-P4` reads: *"The head by `sort=stars` and the head by `sort=updated` are **DISJOINT**."* **The word
+"head" was never defined, and the two available readings give opposite verdicts:**
+
+| probe | reading A — head = the #1 repository | reading B — head = the top-10 set |
+|---|---|---|
+| `labanotation` | `microsoft/LabanotationSuite` (52★) vs `catachresis-colloquium/Reflexive-Choreographic-Studio` (1★) ⇒ **disjoint** | sets share **1** (`Reflexive-Choreographic-Studio`) ⇒ **not disjoint** |
+| `dance notation` | `jlnrrg/kizomba_notation` (2★) vs `stepnote-dev/stepnote-js` (0★) ⇒ **disjoint** | sets share **3** (`jacobatxa/dance-notation`, `DancenotationMCP`, `Dance-Notation-ETL`) ⇒ **not disjoint** |
+
+🔴 **Scored as NOT-A-HOLD, and the reason is procedural, not evidential.** The reading that makes it
+hold was not fixed at sealing. **Choosing it now — in the one pass where choosing it would mint this
+KB's first twice-confirmed law — is exactly the move a register exists to prevent.** 📌 **A prediction
+whose verdict depends on a definition supplied after the measurement is not a prediction; it is a
+description.** ⇒ `R110-4` stays at **`n⁺ = 1`**. ⇒ **`116-P12` HOLDS**: the register still contains zero
+laws at `n⁺ ≥ 2`, by the only route it named.
+
+⚖️ **The prediction's SECOND clause holds unambiguously and is recorded separately:** the plane's most
+on-plane live artefact has **≤ 2★** — `Reflexive-Choreographic-Studio` at **1★** (pushed 2026-12-15) and
+`stepnote-js` at **0★** (pushed 2026-12-11). **The entire permissive, maintained, agent-native layer of
+this plane is invisible to a star census.** That part of `R110-4` is confirmed on the evidence; the
+*disjointness* claim is what is refused.
+
+### Scorecard — pass 116's twelve predictions, scored against this plane
+
+| # | Claim | Verdict | Measurement |
+|---|---|---|---|
+| **116-P1** | Licence/metadata disagreement, modal mode `NOASSERTION`-vs-real | ✅ **HOLDS** | **2 of 2** `NOASSERTION` repos disagree with their bytes. **13th consecutive industry** |
+| **116-P2** | ≥ 50 % of strict on-plane top 20 ship no licence file | ✅ **HOLDS under every tie-break** | Only **15** of 43 repos have ANY stars, so "top 20" is under-determined. Non-arbitrary cut: **10/15 = 66.7 %**. Across all possible 20-repo cuts the band is **50.0 %–75.0 %**, so it holds even at the floor. Floor now `n = 3` |
+| **116-P3** | Two-word probe ≥ 80 % captured by a collocation of its head noun (named: music notation) | ❌ **DOUBLE FAIL** | `dance notation` top-10 = **10/10 ON-plane, 0 % capture**; music notation appears **0** times. See `117-O5` |
+| **116-P4** | Star-head and updated-head disjoint; best live artefact ≤ 2★ | ⚖️ **REFUSED** (clause 2 ✅) | Above. Ambiguous between two readings with opposite verdicts |
+| **116-P5** | ≥ 60 % carry no jurisdiction-bearing signal | ✅ **HOLDS** | **40 of 43 = 93.0 %** unassigned. 7 native-language probes published, 5 at absolute zero |
+| **116-P6** | The agent layer is ≤ 2 artefacts | ❌ **FAILS** | **4**: an MCP server, an Agent Skill, an AI score editor, a prompt→motion tool |
+| **116-P7** | Most-starred strictly on-plane artefact is permissive | ✅ **HOLDS** | `microsoft/LabanotationSuite`, 52★, **MIT**, 1,162 B bytes-verified |
+| **116-P8** | Arm B: it is not permissive | ❌ **FAILS** | Correct — exclusive pair, **exactly one failed** |
+| **116-P9** | Zero institutional bodies publish a maintained permissive repo | ✅ **HOLDS**, `n = 4` | `Dance Notation Bureau` **0** · `Benesh Institute` **0** · `Laban Bartenieff` **0**. Near-miss declared below |
+| **116-P10** | Zero on-plane artefacts originate a primary dataset | ❌ **FAILS** | `michelledebock/Labanotation` originates one: **240 images, 4 categories × 60 Laban symbols, 2019** |
+| **116-P11** | ≥ 1 instrument defect, found by cross-check not by an implausible number | ✅ **HOLDS — on the second defect only** | Defect 1 found by the number looking wrong (**hits the falsifier**); defect 2 found by the **byte-constant cross-check firing**. Both published |
+| **116-P12** | Register still at zero laws `n⁺ ≥ 2` unless `116-P4` holds | ✅ **HOLDS** | `116-P4` refused ⇒ register stays at zero |
+
+**7 hold · 4 fail (one by design) · 1 refused as unscoreable.** 🔴 **The refusal is worth more than the
+seven holds, because it is the first time this KB has declined to score a prediction in its own favour.**
+
+### 🥇🥇🥇 The MIT byte-constant BROKE, and the culprit is a full stop
+
+The fleet constant `norm_v18` ⇒ **859 / `ff77843f5056`** has held 7/7 and 3/3 across industries. **This
+plane has seven MIT files. Six reproduce it. One does not:** `microsoft/LabanotationSuite` returns
+**858 / `6ba6d7415021`** — one byte short, different hash.
+
+**Diffed to the byte: the common prefix is 858 of 859 characters. Microsoft's file ends
+`...DEALINGSINTHESOFTWARE`; every other MIT file ends `...DEALINGSINTHESOFTWARE.`** 📌 **`norm_v18`
+folds whitespace, folds curly quotes and folds the apostrophe — and then hashes the publisher's terminal
+full stop.** 🔴 **This is pass 100's finding recurring one punctuation mark to the left: pass 100 retired
+its predecessor for hashing the publisher's quotation marks.**
+
+**`norm_v19` — published so it can be refused, `rstrip(b'.')` after the quote fold:**
+
+| file | raw | `norm_v19` |
+|---|---|---|
+| `microsoft/LabanotationSuite` | 1,162 B | **858 / `6ba6d7415021`** |
+| `LazyFox-007/-LabanASM` | 1,068 B | **858 / `6ba6d7415021`** |
+| `WWStoryMode/BodyPrompt` | 1,086 B | **858 / `6ba6d7415021`** |
+| `nerdofthedance/Nerd-of-the-Dance` | 1,071 B | **858 / `6ba6d7415021`** |
+| `ChengSir404/human-dance-choreographer` | 1,068 B | **858 / `6ba6d7415021`** |
+| `jagen31/here-come-the-dudes` | 1,070 B | **858 / `6ba6d7415021`** |
+| `iory/labanotation` | 1,058 B | **858 / `6ba6d7415021`** |
+| `axios/axios` (fleet control) | 1,084 B | **858 / `6ba6d7415021`** |
+| `chalk/chalk` (fleet control) | 1,117 B | **858 / `6ba6d7415021`** |
+| `mrdoob/three.js` (fleet control) | 1,081 B | **858 / `6ba6d7415021`** |
+| `Marc-Dvci/danse-macabre` (Apache-2.0) | 11,358 B | **`None`** — ✅ correctly refuses |
+| `Reflexive-Choreographic-Studio` (policy file) | 605 B | **`None`** — ✅ correctly refuses |
+| `thegetty/scores` (bare copyright, 40 B) | 40 B | **`None`** — ✅ correctly refuses |
+
+**10/10 at `858` / `6ba6d7415021`, raw range 1,058–1,162 B, all three negative controls refusing.**
+🔴 **Denominator declared and NOT inflated: this plane has 7 MIT files and 7 were scored; the other 3
+rows are the fleet's own historical controls, re-run to prove `v19` does not break what `v18` got right.**
+📌 **`v19` strictly dominates `v18`: it absorbs Microsoft's variant and reproduces on every prior
+control. The old value `859`/`ff77843f5056` is not refuted — it is the same text with one more period.**
+
+### 🥇🥇 The eponym law — a notation system named after a person cannot be censused by its own name
+
+`benesh` ⇒ **33 repositories, 0 of the top 10 on-plane.** What comes back: `Benesha07`, `LucasBenesh`,
+`BeneshaMarpna`, `beneshed`, `benesh-lights`, `BeneShop`, `beneshare`, a Ghanaian farming company, and
+`philip-davis/benesh` (a *Code Coupling Framework*). **Benesh Movement Notation is the world's
+second notation system, the standard of the Royal Ballet and the Royal Academy of Dance — and it is
+structurally invisible to a name census, because *Benesh* is a surname** (Rudolf and Joan Benesh).
+
+📌 **This replicates `healthcare` `c44`'s law — that the governing rule is whether a word is adoptable as
+the NAME of a person or organisation — and GENERALISES it:** `labanotation` returns **24 repositories, 9
+on-plane**, because *Labanotation* is a **coinage** (Laban + notation) that no one is called. **Same
+field, same era, same kind of system, opposite censusability — and the only variable is whether the
+eponym survived as a bare surname.** 🔴 **Operational consequence: for any eponymous system, probe the
+COINAGE or the system's full multi-word name, never the founder's surname.**
+
+### `116-P9`'s near-miss, declared rather than hidden
+
+🏛️ **`thegetty/scores` — the Getty Research Institute** — is on-plane and recently pushed (2026-02-17):
+*The Scores Project: Experimental Notation in Music, Art, Poetry, and Dance, 1950–1975*, a digital book
+published May 2025 and free to download. **`116-P9` HOLDS, and the byte read is what settles it.** The
+API reports no licence; my first sweep recorded "no licence file" from that metadata. **Re-probed for
+bytes, the repository DOES ship a `LICENSE` — of 40 bytes, reading in its entirety `Copyright (c) 2022,
+J Paul Getty Trust.`** 🔴 **A bare copyright notice is not a licence; it is the RESERVATION of the rights
+a licence would grant. The file's presence makes the repository look licensed to a presence census and
+all-rights-reserved to a lawyer.** And the README confirms the direction of travel: the figure images are
+third-party-licensed **for this publication only** and are kept in a **private** submodule. The Getty is
+also a research institute rather than a standards body, so the prediction holds twice over. ⚠️ **But it is the closest thing to
+institutional supply on this plane and suppressing it to protect a clean "zero" would be the exact
+failure mode this KB convicts others of.**
+
+🔴 **And the stronger form of the same finding: `LabanWriter` returns exactly ONE repository, and it is
+not LabanWriter.** It is `philokalos-athos/DancenotationMCP`, a third-party MCP server *inspired by* it.
+**LabanWriter — the Dance Notation Bureau / Ohio State University editor that is the canonical software
+of this entire field — has no repository in the index at all.** 📌 **The institutional tooling of this
+plane exists; it is simply not on GitHub, and a census that only reads GitHub would report a vacuum where
+there is actually an unmigrated incumbent.**
+
+### `ICKL` — the acronym trap, replicated exactly
+
+`ICKL` (International Council of Kinetography Laban) ⇒ **74 repositories, 0 on-plane.** The index
+returns `sahan/IckleBot` (an Android boilerplate generator, 16★), `amhsirak/ickle` (a DataFrame library,
+14★), `Ickle-Bubba-Theme` (a Shopify theme for a British pushchair brand), `IcklePickles--trip-tracker`
+and an auto-generated `repo-upq4ickl`. ⚠️ **`Kinetography` itself returns exactly 1 repository
+(`mlisztes/knust-dictionary`, unlicensed) — cited here only alongside the `ICKL` positive control,
+because a bare 1 and a broken instrument look identical.**
+
 ## 2026-12-17 — pass 116: **the three-pass errand finished the moment it was pointed at the right FILE, and the two laws my predecessor called best-evidenced both measure zero**
 
 **Plane:** the **location-scouting, film-permitting & production-logistics plane** — finding a real

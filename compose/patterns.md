@@ -17611,3 +17611,175 @@ never the RIGHT to make it. Step 4 catches the badge/bytes mismatch; nothing in 
 correctly-copied licence attached to software the publisher does not own.** ⚠️ **No code from any
 repository named in this pattern was executed, and the family's download targets were deliberately not
 fetched — 41st consecutive pass, and it is policy.**
+
+## Pattern 354 — The costume-department system built on a 0★ props stockroom and a 492★ pattern platform (Global; 6–10 weeks to a usable pilot)
+
+**The problem.** A costume department on a drama series tracks, per character, per episode, per scene:
+what was built, what was bought, what was hired, which double wears which copy, what was damaged, what
+must match last week's footage, and when each actor is available for a fitting. Today that is a
+spreadsheet, a WhatsApp group and a camera roll. **There is no open system for it — this pass measured
+the absence and the measurement is the reason the recipe exists.**
+
+**What exists and what does not, so the build is priced honestly.**
+
+| layer | status | asset |
+|---|---|---|
+| garment drafting | 🥇 **mature, permissive** | [`freesewing/freesewing`](https://github.com/freesewing/freesewing) MIT · [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) MIT |
+| pattern output for a cutting table | 🥇 **mature** | [`cfcurtis/pdfstitcher`](https://github.com/cfcurtis/pdfstitcher) MPL-2.0 |
+| physical inventory with provenance | 🔵 **exists, 0★, MIT** | [`parler-haut-interagir-librement/stockroom`](https://github.com/parler-haut-interagir-librement/stockroom) + its Symfony bundle |
+| build planning against deadlines | 🔵 **exists for COSPLAY, not film** | [`OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli`](https://github.com/OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli) MIT |
+| **fittings, doubles, damages, continuity** | 🔴 **NOTHING** | — this is the build |
+| script → costume breakdown | 🔵 **adjacent, pass 79** | the production safety/breakdown plane already censused |
+| on-set continuity capture | 🔵 **adjacent, pass 59** | `continuity-guardian` (MIT), `ShotContinuity-2B` (Apache-2.0), both 0★ |
+
+**The wiring.**
+
+```
+SCRIPT ──► breakdown (pass 79 layer) ──► per-scene costume requirement
+                                               │
+                                               ▼
+                            ┌──────── stockroom (MIT, Symfony bundle) ────────┐
+                            │  nested containers: store → rail → garment bag   │
+                            │  items: bulk-counted OR individually tracked     │
+                            │  movement journal: every check-out and return    │
+                            │  per-event load lists  ══► PER-SHOOT-DAY lists   │
+                            └──────────────────┬───────────────────────────────┘
+                                               │  ADD (this is the build):
+                                               ├─ character ↔ garment ↔ double ↔ copy N
+                                               ├─ fitting appointments vs cast availability
+                                               ├─ damage / repair / duplicate state machine
+                                               └─ continuity pin: garment ↔ scene ↔ still
+                                               │
+         ┌─────────────────────────────────────┴──────────────────────────┐
+         ▼                                                                ▼
+  MAKE path: FreeSewing / GarmentCode (MIT)                    MATCH path: pass 59 dailies
+  parametric draft ──► pdfstitcher (MPL) ──► cutting table      continuity stills ──► the pin
+```
+
+**Why `stockroom` and not a generic asset system.** Its data model is already the costume one: nested
+containers that mirror a store, items that can be *"counted as a quantity of interchangeable pieces or
+followed one by one"* — which is exactly the bulk-trim-versus-hero-garment distinction — and
+**per-event load lists**, which become per-shoot-day lists with no remodelling. **It is MIT, so the
+production layer on top can be proprietary and the client owns it.**
+
+🔴 **The licensing decision that governs the whole build, made once and early.** Draft on the
+**MIT/MPL** path (`FreeSewing` + `GarmentCode` + `pdfstitcher` + `stockroom`) and keep
+**`Seamly2D` (GPL-3.0) at the FILE boundary only** — import and export its pattern files, never link
+its code. **`Seamly2D` is the better-maintained drafting tool and the worse integration target, and
+those two facts are not in tension if the boundary is a file format.**
+
+🔴 **Do NOT vendor these three, and the reasons are different:**
+[`Style3D/garmagenet-impl`](https://github.com/Style3D/garmagenet-impl) is **CC BY-NC-ND 4.0** by bytes
+(the API says `NOASSERTION`) — **no commercial use and no modification, which forbids both halves of an
+engagement**; [`blackbeardred/props-inventory`](https://github.com/blackbeardred/props-inventory) ships
+a `LICENSE` reading **"All rights reserved"**; and
+[`Dicklesworthstone/franken_textiles`](https://github.com/Dicklesworthstone/franken_textiles) carries an
+**"MIT License (with OpenAI/Anthropic Rider)"** that withholds all rights from named AI companies **and
+from anyone acting "for the benefit of" them, contractors and service providers included**. 📌 **That
+last one is a question for counsel before a services business touches it, not a question for an
+engineer. Flag it; do not build on it.**
+
+**What to pilot in six weeks.** One department, one block of episodes. `stockroom` deployed as-is;
+the character/double/copy model and the fitting calendar added on top; the continuity pin wired to
+whatever stills the department already shoots on a phone. **No model, no agent, no generation.**
+📌 **The AI belongs in version two — and the honest reason is that the department has no structured
+record for a model to read until version one exists. Selling generation before the record is selling
+the roof before the walls.**
+
+## Pattern 355 — Patterns-as-code: the only representation on this plane an agent can actually reason over (Global; 2–3 weeks to a demo)
+
+**The problem.** "Generative AI for costume" usually means an image model producing a picture of a
+garment that cannot be cut, sewn or costed. **The useful version produces a PATTERN** — pieces, seam
+allowances, grain lines, notches — that a cutter can use and a producer can price.
+
+**Why this is now possible, and it is a representation argument, not a model argument.**
+[`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) (**MIT**, 564★)
+expresses a sewing pattern as a **modular parametric program**. A program is text, text is what a
+language model manipulates reliably, and a parametric program **fails loudly** when its parameters are
+incoherent — unlike an image, which fails silently and beautifully.
+
+```
+BRIEF (character, period, silhouette, fabric, budget)
+   │
+   ▼
+LLM ──writes/edits──► GarmentCode program (MIT, Python, parametric)   ◄── the agent surface
+   │                            │
+   │                            ▼
+   │                     flat pattern pieces
+   │                            │
+   │        ┌───────────────────┼────────────────────────┐
+   │        ▼                   ▼                        ▼
+   │   pdfstitcher (MPL)   cloth drape:            seam-length check:
+   │   tiled PDF for the   DiffCloth (MIT) or      agent-domain-platforms/
+   │   cutting table       ppf-contact-solver      garment-patterns (Apache-2.0)
+   │                       (Apache-2.0, 4,665★)    already does exactly this
+   │                            │
+   └──◄── CRITIQUE LOOP ────────┘   drape render + seam mismatch + fabric yardage
+```
+
+**Each box is a real, verified, permissive repo.**
+[`agent-domain-platforms/garment-patterns`](https://github.com/agent-domain-platforms/garment-patterns)
+(**Apache-2.0**) is worth singling out: it *"redrafts a FreeSewing Sandy half-circle skirt and exports
+SVG, checking seam lengths at the waistband"* — **the only artefact in the census that composes with an
+incumbent instead of replacing it, and it is a working example of the critique step above.**
+[`eulercodes/Flatee`](https://github.com/eulercodes/Flatee) (**MIT**) supplies the opposite direction —
+3D surface → flat pieces — **with a JSON interchange format, which is the part to reuse.**
+
+🥇 **The differentiable path is the one nobody is selling yet.**
+[`omegaiota/DiffCloth`](https://github.com/omegaiota/DiffCloth) (**MIT**, 439★) is differentiable cloth
+with dry frictional contact. **That turns "simulate this garment" into "find the garment parameters
+whose simulation matches the footage" — which is costume CONTINUITY as an optimisation problem**, and
+it composes directly with pass 59's dailies layer.
+
+⚠️ **The honest limits, stated before a client states them.** `GarmentCode`'s last push is
+**2025-06-29** and `FreeSewing`'s is **2025-04-02** — both are stale, and a pilot inherits that
+maintenance. **Neither is a costume tool**; both are fashion/research tools whose output a costume
+department can use. **And the fabric behaviour that matters most to a costume designer — how a specific
+bolt of a specific cloth falls on a specific body — is precisely what none of these simulators has
+calibrated data for.**
+
+## Pattern 356 — The two-register virginity probe, and the read that no count can replace (Global; 20 minutes, run before any census)
+
+**The problem.** This KB has now spent five passes discovering that a `grep` count over its own
+contents does not tell it whether a plane has been censused. **Pass 117 was misled by a count, pass 118
+was misled by a count and by its own guess about a count, and this pass was handed a plane whose three
+head nouns each failed for a DIFFERENT reason.** The procedure below is what survived.
+
+```bash
+# REGISTER 1 — the practitioner's vocabulary
+grep -rEoi "\b${TERM}\b" --include='*.md' . | grep -v predictions_pass | wc -l   # virgin_v3
+
+# REGISTER 2 — the KB's OWN indexing vocabulary: what did IT call this ground?
+grep -rhoE "^#{2,3} .*(pass [0-9]+|— added).*" --include='*.md' . | sort -u > headings.txt
+grep -iE "${DOMAIN_NOUN}" headings.txt                                          # virgin_v4
+
+# THE READ — non-negotiable, and the only step that catches species 4 and 5
+grep -rEoin ".{40}\b${TERM}\b.{30}" --include='*.md' . | grep -v predictions_pass
+```
+
+**Worked on this pass's plane, and the three head nouns behaved three different ways:**
+
+| term | raw | word-boundary | outside envelopes | **after READING** | why |
+|---|---|---|---|---|---|
+| `prop` | 1,617 | 7 | **0** | **0** | substring noise, 100.0 % |
+| `costume` | 23 | 23 | 8 | 🔴 **0** | **metaphor in the KB's own prose**, 100.0 % |
+| `continuity` | 74 | 68 | 54 | 🔴 **49 REAL** | **a full prior census (pass 59)** that pass 118 guessed was business continuity |
+
+📌 **No count-based predicate separates row 2 from row 3. Both are non-zero, both are whole words, both
+are correctly spelled, both appear in media prose. One is empty and one is a completed plane. Only
+reading twenty-four lines tells them apart, and reading them cost under a minute.**
+
+🔴 **The three rules this yields, in priority order.**
+1. **A shelf annotation must cite LINE NUMBERS, not conjectures.** Pass 118 spent its warning on a
+   hypothesis when the answer was three `grep`s away; pass 117 did the same in the other direction on
+   `costume`. **Both warnings were wrong, and a reading would have cost either of them a minute.**
+2. **Probe the KB's own heading register, not just the trade's.** 709 distinct pass headings exist here;
+   searching them for the domain noun is one command and it is what `118-O1` was built from.
+3. **Publish a positive control beside every zero.** 🔴 **`0 of 709` is also exactly what a broken
+   `grep` returns. On this plane the same predicate, on the same run, found 49 real `continuity` hits
+   and 3 real `script supervisor` hits — and the zeros are legible only because that control sits
+   beside them.**
+
+⚠️ **And the limit of this pattern, named so it is not oversold: it tells you what THIS KB has already
+written. It says nothing about what exists in the world. A plane can be virgin here and saturated on
+GitHub — which is precisely what `cloth simulation` turned out to be, at 4,665★.**

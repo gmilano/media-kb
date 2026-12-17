@@ -14092,3 +14092,117 @@ calls AI a disruptive force across sports media.
 IMG, S&P), not from primary filings, and some carry publication dates later than this pass.** 🔴 **They
 are published because they are directionally actionable and marked because they are not independently
 corroborated. This KB does not average two trade estimates into a number that nobody published.**
+
+## Pass 119 (2026-12-17) — trends on the costume, wardrobe & props plane
+
+### The five noise species, now complete enough to be a checklist
+
+This KB has spent roughly thirty passes discovering, one at a time, that a non-zero `grep` count is not
+a coverage signal. **This pass closes the set at five, because it found the one that defeats every
+predicate built for the other four.** Each mechanism is named, dated and given its defeating test.
+
+| # | species | the instance | what it defeats | the test that catches it |
+|---|---|---|---|---|
+| 1 | **Substring noise** | `prop` → 1,617 raw, **0** real (**100.0 %**, this KB's record) | bare `grep -F` | word-boundary match (`virgin_v3`) |
+| 2 | **Brand collocation** | `EA SPORTS` on `sports graphics`; .NET *Aspire* on `aspirational` | word-boundary match | read the top-10 owners |
+| 3 | **Handle contamination** | `Swallowing/AHI`; `Fnold` ⊃ `fnol` (imported from `healthcare` `c44`) | `in:name`, which scopes to `owner/repo`, not to the repo | check whether the token is adoptable as a personal or org name |
+| 4 | **Metaphor, in the KB's OWN voice** | `costume` → 8 hits, **100.0 % figurative** — *"the same trap in a different costume"*, *"a consent question wearing a licence costume"* | every count-based predicate; the word is whole and correctly spelled | 🔴 **READ the lines** (`virgin_v5`) |
+| 5 | 🥇 **Orthographic confusion in the CORPUS** | `costume` written for **`custom`**: a GPL banking system, a Compose day/night button, a microscope filter, a product configurator *"costumize design able products"*; `costumers` for `customers` | all of the above, including reading — the lines are real sentences about real software | compare the term against its near-homograph before trusting a capture reading |
+
+📌 **Species 4 and 5 are the two this KB could not have found by being more careful with queries,
+because neither is a query defect. Species 4 is the KB's own prose style colliding with the planes it
+has not yet censused — a self-inflicted wound that grows with every metaphor written. Species 5 is a
+property of the world's developers, not of the searcher.** 🔴 **And the generalisation that matters:
+the first three species are defeated by better MATCHING and the last two only by better READING. Thirty
+passes of predicate engineering bought a ceiling, and this is where it sits.**
+
+### 🔴 The law register: one candidate NARROWED, one CONFIRMED, zero coined — the freeze holds a fourth pass
+
+Pass 118 left three candidate laws in this file with their refutation conditions attached, and froze
+coinage. **`119-P12` predicted the freeze would hold AND that at least one candidate would be refuted
+or narrowed, with brand-collocation capture the named target. Both clauses hold.**
+
+**1. The brand-collocation capture law — NARROWED, as predicted.** The claim was that a plane's natural
+two-word probe gets captured by a BRAND that collocates with the head noun (.NET *Aspire*, *EA SPORTS*).
+**On `costume design` the capture is real at 80 % and the captor is a MISSPELLING — neither a brand nor
+a sector.** ⇒ **The law survives only in the weaker form: *a natural-language probe is captured by
+whatever larger body of text shares its string*, and brand collocation is one mechanism of several.
+Predicting WHICH captor remains out of reach, and this pass predicted it wrong.**
+
+**2. The specification-hygiene law — CONFIRMED, and by a mechanism the pass did not go looking for.**
+The candidate claim: institutions publish SPECIFICATIONS, individuals publish IMPLEMENTATIONS.
+🔴 **USITT — the United States Institute for Theatre Technology — publishes the USITT ASCII interchange
+format and NOT ONE LINE OF CODE. The only implementation,
+[`claudeheintz/lxascii`](https://github.com/claudeheintz/lxascii) (BSD-3-Clause, 3★, `license.txt`
+lower-case), is one person's Java library.** 📌 **This is the same shape as pass 118's `ebu/ograf`
+finding stood on its head: EBU published a spec AND the code; USITT published the spec and nothing
+else. The law's content is intact and its SCOPE is now the interesting question.**
+
+**3. The register-coverage law — NOT TESTED this pass, declared as such.** `virgin_v4` was applied and
+the plane passed both registers, so the law had no opportunity to fire. 🔴 **A predicate that does not
+fire is not a predicate that was validated. No confirmation is claimed.**
+
+**Coinage: ZERO `R` numbers, a fourth consecutive pass.** 📌 **The register now subtracts as well as
+adds, which was the whole point of `119-P12`.**
+
+### 🔴 The institutional-supply law survives at `n = 5`, and the survival comes with a scope restriction that explains its one break
+
+Pass 118 broke this law at `n = 4` with `ebu/ograf` (EBU, MIT, 158★, maintained). **This pass sealed the
+hypothesis that the break was a property of BROADCAST ENGINEERING institutions specifically, not of
+institutions generally — and tested it where it would be easiest to break again.** Result: **no
+costume, theatre-craft or stage-technology institution publishes a maintained, permissively-licensed
+repository.** Probed: USITT, OISTAT, the Society of British Theatre Designers, costume societies,
+theatre technology institutes. 📌 **The restriction worth carrying forward: institutions that run an
+ENGINEERING DEPARTMENT ship code; institutions that run a MEMBERSHIP and a STANDARDS COMMITTEE ship
+documents. EBU has engineers. USITT has committees.** 🔵 **Falsifiable, and the cheapest falsifier is
+named for whoever tests it next: find a membership-and-standards body with a maintained permissive
+repository, or find an engineering-staffed institution that publishes only documents.**
+
+### The industry context this plane sits in — scaling, not adopting
+
+The 2026 trade consensus across Akamai, Deloitte, TVBEurope and TV Technology is uniform enough to state
+once: **the question has moved from whether to adopt AI to how to get value from widespread
+experimentation**, with 2026 framed as the **agentic** year following the generative one. Lek reports
+**Netflix disclosing that roughly 300 titles touched generative-AI workflows in the first half of 2026
+alone**. ⚠️ **All of these are analyst and vendor estimates and are marked as such.**
+
+📌 **How that lands HERE, which is the only part that is this KB's own work: "300 titles touched
+generative AI" is a statement about the POST and PREVIS ends of production. Costume, props and the art
+department are the parts of a production that remain irreducibly physical, and the measurement in this
+pass is that their software has not been touched by the agentic wave at all — four thin agent wrappers,
+all pushed within ten days, all at 0–2★.** 🔵 **The strategic reading: this is the last large
+production department where a studio arriving in 2027 is not arriving late. Every other layer this KB
+has censused has an incumbent; this one has a 0★ props stockroom and a dead costume tool from 2018.**
+
+### 🔴 A December-2026 burst in open garment CAD, reported as a burst and NOT as a trend
+
+Between **2026-12-14 and 2026-12-17** this census saw at least fourteen distinct garment-pattern repos
+pushed, several describing themselves in near-identical terms (*draw patterns in 2D, sew them, drape
+them with cloth simulation*) and two positioning explicitly **"instead of Marvelous Designer"**. Two
+carry commercial funnels: [`nodemode-dev/formfabric`](https://github.com/nodemode-dev/formfabric)
+(Apache-2.0) points at `formai.tools/download/?utm_source=github` — **a UTM-tagged download page** — and
+[`jbm-home/rustle3d`](https://github.com/jbm-home/rustle3d) (GPL-3.0) at a hosted app. Two contain
+essentially nothing: `antbaga/BagaSew_Documentation` is **3 KB**, and `BlenderProcedural/cloth-designer`
+describes itself as *"product page … description only, not the add-on"* while carrying **300 MB**.
+
+🔴 **What is NOT claimed: nothing here is called malware, a fraud or a coordinated family. Pass 118
+found genuine impersonation fronts on its plane and this pass found no equivalent evidence — the
+download targets were deliberately NOT fetched, so the question is OPEN, not answered.** 📌 **What IS
+claimed, and is enough on its own: a repository's star count and its byte size both track MARKETING on
+this plane as readily as they track code, and four of fourteen are funnels or shells. A census that
+ranks by stars and reads descriptions would place at least two product pages in a client deck.**
+🔵 **The due-diligence rule this yields: before citing a repo built in the last fortnight, check whether
+its homepage is a download funnel and whether its size is consistent with its claims. Two API fields,
+no extra call.**
+
+### 🔴 The plane's own supply shape, stated as the finding a client pays for
+
+- **Craft tooling: STRONG.** A 1,083★ maintained CAD incumbent, a 492★ permissive platform with a
+  genuine contributor base, a 564★ patterns-as-code framework, and a 4,665★ Apache-2.0 physics solver
+  under all of it.
+- **Department tooling: ABSENT.** One MIT props stockroom at **0★**; one unlicensed festival props desk;
+  one dead 2018 costume tool; zero fitting, continuity, breakdown, doubles or damages systems.
+- **Agent layer: FOUR thin wrappers, none older than ten days, none above 2★.**
+- **Datasets: ONE originated, academic, MIT** — `Garment-Pattern-Generator`'s *Datasets of 3D Garments
+  with Sewing Patterns*.
+- **Regions: 32 of 36 repositories carry NO jurisdiction signal at all (88.9 %).** 🔴 **This number was 94.4 % before the existence-gate fix: two of the four attributable repositories were among the four the broken gate had marked UNCONFIRMED. The instrument defect was silently inflating a published regional statistic.** See `intel/market.md`.

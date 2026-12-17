@@ -11715,3 +11715,156 @@ this pass and committed the documented defect anyway.** ⇒ Corrected to `curl -
 guard, applied to every byte read in this section. 📌 **The lesson is not that the warning was
 missing. It is that an inherited warning in prose does not propagate into a NEW instrument; only a
 shared fetch helper would have. That is the fix worth carrying.**
+
+## The costume, wardrobe & props substrate — pattern CAD, cloth physics and the licence traps — added 2026-12-17 (pass 119)
+
+### 🔴 Licence by BYTES — SIX states on one plane, and three are traps
+
+**Every row fetched with one shared helper** (`curl -fsS`, HTTP status checked, **bodies < 30 B
+rejected**), which is pass 118's defect 3 fixed as CODE rather than as prose. Pass 118 read its own
+prose warning about the 14-byte `404` body and then committed the same defect in a new instrument;
+a shared fetch function is the only thing that propagates.
+
+| Repo | API `license` | **BYTES say** | size | Verdict |
+|---|---|---|---|---|
+| [`Style3D/garmagenet-impl`](https://github.com/Style3D/garmagenet-impl) | `NOASSERTION` | 🔴 **CC BY-NC-ND 4.0** | 19,125 B / `e46501191b77` | **DISAGREE — the worst state on the plane.** NonCommercial *and* NoDerivatives: cannot be sold in a deliverable and cannot be modified. **Reported by the API as "unknown"** |
+| [`Dicklesworthstone/franken_textiles`](https://github.com/Dicklesworthstone/franken_textiles) | `NOASSERTION` | 🔴 **"MIT License (with OpenAI/Anthropic Rider)"** | 3,939 B / `2a82aad1e9c5` | **DISAGREE, and a licence state NEW TO THIS KB** — see below |
+| [`blackbeardred/props-inventory`](https://github.com/blackbeardred/props-inventory) | `NOASSERTION` | 🔴 **"All rights reserved"** | 692 B / `90daa2646112` | **DISAGREE. A file named `LICENSE` that grants nothing.** "Has a licence file" is not "is open source" |
+| [`openfashion-labs/ac9_cloth_sim`](https://github.com/openfashion-labs/ac9_cloth_sim) | `NOASSERTION` | **GPL-3.0 + an NVIDIA §7 linking exception** | 35,415 B / `5d31f228f65b` | **DISAGREE.** The exception is *prepended*, so GitHub's matcher fails. **266 B of added text turns a recognised licence into an unknown one** |
+| [`nodemode-dev/formfabric`](https://github.com/nodemode-dev/formfabric) | `Apache-2.0` | Apache-2.0 with a prepended `Copyright 2026 NodeAgentc, Inc.` | 11,380 B / `ef9824cb7e28` | **AGREE** — but +25 B over canonical, which is the same mechanism that broke `ac9_cloth_sim`, below the matcher's tolerance |
+| [`Shenfu-Research/GarmentDiffusion`](https://github.com/Shenfu-Research/GarmentDiffusion) | `NOASSERTION` | **no file**, 8 names × 2 branches | — | **AGREE** — genuine absence |
+| [`TheArmoredGarage/Armorsmith-Designer`](https://github.com/TheArmoredGarage/Armorsmith-Designer) | `NOASSERTION` | **no file** | — | **AGREE** |
+| [`vraj-parmar/pny-inventory-app`](https://github.com/vraj-parmar/pny-inventory-app) | `NOASSERTION` | **no file** | — | **AGREE** |
+
+📌 **`119-P1` HOLDS — licence-metadata disagreement, FIFTEENTH consecutive industry — and the modal mode
+is `NOASSERTION`-vs-real-licence at 4 of 5 disagreements, as sealed.** 🔴 **The sharper reading: on this
+plane `NOASSERTION` does not mean "no licence". Of five `NOASSERTION` rows that have a file, FOUR carry
+real and materially different terms, two of which FORBID the engagement. A pipeline that treats
+`NOASSERTION` as "unlicensed, therefore ignorable" and one that treats it as "unknown, therefore
+probably fine" are both wrong, and they are wrong in opposite directions.**
+
+### 🔴 The licence state that is new to this KB: MIT with a named-party AI rider
+
+[`Dicklesworthstone/franken_textiles`](https://github.com/Dicklesworthstone/franken_textiles) (12★,
+1.02 GB, pushed 2026-12-17) ships a file titled **"MIT License (with OpenAI/Anthropic Rider)"**. The
+grant is verbatim MIT, then:
+
+> *"Restricted Parties" means OpenAI, L.L.C.; Anthropic, PBC; any of their respective Affiliates; and
+> any person or entity acting directly or indirectly on behalf of, for the benefit of, or under the
+> direction of any of the foregoing (including any officer, director, employee, contractor, agent,
+> consultant, service provider, or representative). … Notwithstanding any other provision of this
+> License, no rights are granted to any Restricted Party.*
+
+and defines "use" to include *"indexing, analyzing, … or incorporating the Software or any Derivative
+Works into any dataset, training corpus, evaluation harness, or pipeline for machine learning or other
+automated systems."*
+
+🔴 **Three facts, stated separately from any legal opinion, because this KB is not qualified to give
+one.** (1) **Despite the name, this is not an open-source licence** — it discriminates against specific
+persons and groups, which OSD §5 forbids; calling it "MIT" in the title does not make the API's
+`NOASSERTION` wrong so much as *insufficiently alarming*. (2) **The rider reaches contractors,
+consultants and service providers acting "for the benefit of" a Restricted Party**, which is a
+description that a services business should read carefully before vendoring anything from this
+repository. (3) 📌 **The reflexive observation, published because hiding it would be worse: this KB is
+an automated indexing pipeline, and the rider's definition of "use" names indexing. Recording that a
+public repository exists and what its public licence says is a factual citation, not a grant of
+rights — but the honest position is to FLAG this repo, NOT to build on it, and to route it to counsel
+before anybody does.** **It is cited here and is NOT recommended for adoption.**
+
+### The cloth-physics substrate — permissive, mature, and the only part of this plane that is genuinely strong
+
+| Repo | Licence — **by bytes** | ★ / forks | Pushed | Why it matters |
+|---|---|---|---|---|
+| [`st-tech/ppf-contact-solver`](https://github.com/st-tech/ppf-contact-solver) | **Apache-2.0** — 11,355 B | **4,665★** / 359f | 2026-12-16 | 🥇 **The largest permissive asset anywhere near this plane.** Contact solver for shells, solids, rods, rigid bodies and sand. 🔴 **The ONLY repo in the 36-repo census with a documented jurisdiction: ZOZO, Inc., Japan — named 63 times in its own README** |
+| [`johnBuffer/ClothSimulation`](https://github.com/johnBuffer/ClothSimulation) | **MIT** — 1,068 B → `858` | 775★ / 60f | 2024-07-26 | Verlet cloth, small and readable. The teaching reference |
+| [`mmmovania/opencloth`](https://github.com/mmmovania/opencloth) | **BSD-2-Clause** — 1,312 B | 555★ / 96f | 2026-12-17 | A collection of cloth algorithms in OpenGL. Still being pushed after a decade |
+| [`omegaiota/DiffCloth`](https://github.com/omegaiota/DiffCloth) | **MIT** — 1,065 B → `858` | 439★ / 42f | 2024-05-10 | **Differentiable** cloth with dry frictional contact — the gradient path for fitting simulation to footage |
+| [`vitalight/Velvet`](https://github.com/vitalight/Velvet) | **MIT** — 1,065 B → `858` | 226★ / 42f | 2026-02-08 | CUDA XPBD cloth engine |
+| [`maria-korosteleva/Garment-Pattern-Generator`](https://github.com/maria-korosteleva/Garment-Pattern-Generator) | **MIT** — 1,074 B → `858` | 285★ / 41f | 2024-06-14 | 🥇 **Originates a primary dataset** — *Generating Datasets of 3D Garments with Sewing Patterns*. See `119-P10` |
+| [`maria-korosteleva/Garment-Pattern-Estimation`](https://github.com/maria-korosteleva/Garment-Pattern-Estimation) | **MIT** — 1,074 B → `858` | 192★ / 23f | 2024-12-23 | Sewing patterns reconstructed from 3D point clouds — the scan→pattern direction |
+| [`openfashion-labs/ac9_cloth_retopo`](https://github.com/openfashion-labs/ac9_cloth_retopo) | **GPL-3.0** — 35,149 B / `1ebbd3e34237` | 90★ / 13f | 2026-12-08 | Retopologises CLO / Marvelous Designer meshes **into the flat pattern shape** — the bridge from proprietary garment CAD back to 2D |
+| [`liren2515/ISP`](https://github.com/liren2515/ISP) | `NOASSERTION` | 53★ / 3f | 2025-04-24 | *Implicit Sewing Patterns*, NeurIPS 2023 — multi-layered garment draping |
+
+### 🔴 `119-P2` HOLDS, and the inversion was the right call
+
+Sealed prediction: **permissive ≥ 40 % modal, absence < 35 %** — an explicit INVERSION of `118-P2`,
+which had predicted ≥ 50 % absence and failed at 15 %. **Measured across the strict on-plane top 20 by
+stars: permissive (MIT / Apache-2.0 / BSD) = 12 of 20 = 60.0 %; no licence file at all = 2 of 20 =
+10.0 %; copyleft = 4; MPL = 1; CC-NC-ND = 1.** 📌 **Second consecutive plane where licence absence is
+NOT modal, which retires the fleet's oldest standing prior: "absence is the default state of media open
+source" was true of hackathon planes and is false of planes with packaged, distributed desktop
+software. The predicate should have been conditioned on SOFTWARE AGE all along, not on industry.**
+
+### 🔴 The MIT byte constant — `norm_v19` holds 13/13, and this plane CANNOT tell `v18` from `v19`
+
+| file | raw | `norm_v18` | `norm_v19` |
+|---|---|---|---|
+| `Anyesh/wardrowbe` | 1,065 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `omegaiota/DiffCloth` | 1,065 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `vitalight/Velvet` | 1,065 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `johnBuffer/ClothSimulation` | 1,068 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `freesewing/freesewing` | 1,070 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `abbyfluoroethane/fitcheck` | 1,072 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `maria-korosteleva/GarmentCode` | 1,074 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `maria-korosteleva/Garment-Pattern-Generator` | 1,074 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `maria-korosteleva/Garment-Pattern-Estimation` | 1,074 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli` | 1,077 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `Lustiges-aus-dem-Computer/Ocnus` | 1,082 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `parler-haut-interagir-librement/stockroom` | 1,155 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `opopina/fashioncraft` | 1,163 B | `859`/`ff77843f5056` | **`858`/`6ba6d7415021`** |
+| `st-tech/ppf-contact-solver` (Apache, control) | 11,355 B | **`None`** ✅ | **`None`** ✅ |
+| `FashionFreedom/Seamly2D` (GPL, control) | 35,149 B | **`None`** ✅ | **`None`** ✅ |
+| bare copyright line (invented control) | 26 B | **`None`** ✅ | **`None`** ✅ |
+
+**13/13 at `858`/`6ba6d7415021`, raw range 1,065–1,163 B, 3/3 negative controls refusing. Denominator
+declared and NOT inflated: 13 MIT files were found on this plane and 13 were scored.**
+
+🔴 **And now the part that a 13/13 result hides. `norm_v18` ALSO returns a single constant on all 13
+files — `859`/`ff77843f5056`. The two versions differ only in `rstrip(b'.')`, and every MIT file on
+this plane ends with the terminal full stop, so the input that MOTIVATED `v19` (pass 118's `nodecg`,
+which lacks it) does not occur here.** 📌 **A 13/13 agreement under both versions carries exactly ZERO
+discriminating power between them. This plane does not validate `v19`; it merely fails to contradict
+it. Reporting "13/13 ✅" without that sentence would have been the most quietly misleading number in
+the pass.**
+
+⚠️ **A documentation-coherence defect found while running this, and it is the KB's own.** The canonical
+home of the normaliser — **`compose/patterns.md` P63** — still publishes `norm_v18` and presents
+`859`/`ff77843f5056` as the current constant. `norm_v19` exists only as a prose delta in
+`agents/trending.md:205`, with no `def` block anywhere (`def norm_v19` = **0 occurrences** across the
+KB). **Both constants are internally consistent and the delta is exactly reconstructable, so nothing
+measured is wrong — but a reader who follows the documented procedure gets the superseded number.**
+📌 **The file that holds the FUNCTION holds the OLD constant. P63's own rule is *"Publish the function
+and the identity you measure under — never the figure alone"*, and the KB is now in partial violation
+of it in the one file where it is written down.**
+
+### 🔴 Instrument defect, POST-CENSUS, and it is mine: an existence gate keyed on a guessed filename
+
+Pass 118's defect 4 concluded: **"metadata from search, existence from raw"**. I implemented exactly
+that this pass. **It still deleted four real repositories.**
+
+| repo | search API | my raw gate | truth |
+|---|---|---|---|
+| `maria-korosteleva/GarmentCode` | 200 | 🔴 **UNCONFIRMED** | **PRESENT** — readme is **`ReadMe.md`** |
+| `maria-korosteleva/Garment-Pattern-Generator` | 200 | 🔴 **UNCONFIRMED** | **PRESENT** — **`ReadMe.md`** |
+| `maria-korosteleva/Garment-Pattern-Estimation` | 200 | 🔴 **UNCONFIRMED** | **PRESENT** — **`ReadMe.md`** |
+| `FashionFreedom/Seamly2D` | 200 | 🔴 **UNCONFIRMED** | **PRESENT** — **no root readme at all** under 7 names × 3 branches; only `LICENSE` |
+
+**The gate probed `README.md`, `readme.md`, `README.rst`, `README`, `README.markdown`.
+`raw.githubusercontent.com` is case-SENSITIVE and three of these use `ReadMe.md`.** 📌 **The failures
+are CORRELATED BY AUTHOR, which is the worst property an existence gate can have: it does not lose
+findings at random, it loses whole authors — and the author it lost is Maria Korosteleva, who holds the
+plane's most composable framework AND the only originated dataset in it. The gate would have silently
+deleted the evidence for `119-P10`.**
+
+⇒ **Fix, and it generalises past this bug: an existence gate must be keyed on a path ALREADY OBSERVED
+for that repository — here the `LICENSE` the licence census had already fetched — never on a guessed
+one. "Existence from raw" is necessary and insufficient; any filename guess inherits that filename's
+conventions.** **After the fix: 36/36 published slugs PRESENT, 2/2 invented controls refused.**
+
+⚠️ **A second instrument caveat, cheaper but worth recording: the `md5(LICENSE)` family detector is
+degenerate on GPL and Apache.** `FashionFreedom/Seamly2D`, `jbm-home/rustle3d` and
+`openfashion-labs/ac9_cloth_retopo` all hash to `1ebbd3e34237` — **because GPL-3.0 is a verbatim text
+that every user copies unchanged.** 📌 **Identical hashes are the EXPECTED result there, not a clone
+signal. The detector carries information only on MIT and BSD, where the copyright line varies by
+publisher. Pass 118 found this instrument fabricating families from 404 bodies; this is a second,
+independent way for it to fabricate one.**

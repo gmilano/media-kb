@@ -9,6 +9,149 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-17 — pass 119: **the pass whose plane had three head nouns and three different reasons to distrust them, and where a search term turned out to be a spelling mistake**
+
+**Plane:** **costume, wardrobe & props** — the art department's physical craft. **Re-scoped at sealing
+time** from pass 118's `costume, props & continuity`, because `grep` before the first network call
+showed `continuity` is **already censused by pass 59** (90.7 % of its 54 hits are SCRIPT continuity, not
+the business continuity pass 118 predicted). **Predictions sealed at 06:36:27Z, before the first
+`WebSearch` and before the first `gh api` call** — third consecutive pass, full envelope in
+`compose/predictions_pass119.md`.
+
+**Scorecard: 9 of 12 hold.** ⚠️ **Read with one caveat stated up front: `119-P7`/`119-P8` is a designed
+exclusive pair, so exactly one of them had to fail by construction. Of the ten INDEPENDENT predictions,
+eight hold and two fail (`119-P3`, `119-P6`). Counting the pair as two scoreable items inflates the
+headline, and pass 118's 3-of-12 was computed the same way — so the two are comparable, but neither is
+a clean "n of 12".**
+
+| # | Verdict | Measurement |
+|---|---|---|
+| `119-P1` | ✅ **HOLDS** (15th consecutive industry) | 5 licence disagreements; **4 of 5 are `NOASSERTION`-vs-real** ⇒ modal mode as sealed |
+| `119-P2` | ✅ **HOLDS — and the INVERSION was the call** | permissive **12/20 = 60.0 %** (≥ 40 % predicted), absence **2/20 = 10.0 %** (< 35 % predicted) |
+| `119-P3` | ❌ **FAILS — and it is the pass's most useful failure** | capture on `costume design` is **80 %**, but the captor is **a MISSPELLING of `custom`**, not the retail/game sector named at sealing |
+| `119-P4` | ✅ **HOLDS** | the `garment pattern` heads **share `openfashion-labs/ac9_cloth_sim`**; best on-plane artefact is **Seamly2D at 1,083★** (≥ 100★ predicted) |
+| `119-P5` | ✅ **HOLDS** | **32 of 36 = 88.9 %** carry no jurisdiction signal (≥ 60 % predicted). 🔴 **The figure was 94.4 % until the gate fix recovered two institutional attributions — see the correction note below** |
+| `119-P6` | ❌ **FAILS, THIRD CONSECUTIVE TIME ⇒ RETIRED** | **4** agent-native artefacts against ≤ 2 predicted. **Retired per the seal's own terms rather than re-sealed a fourth time** |
+| `119-P7` | ❌ **FAILS** | the most-starred strictly on-plane artefact is `FashionFreedom/Seamly2D`, **GPL-3.0** (35,149 B verified) |
+| `119-P8` | ✅ **HOLDS** | 🔴 **And my sealed leaning was WRONG for the second consecutive pass — by the exact mechanism I named at sealing** ("pattern-CAD's best-known projects are GPL desktop applications"). Naming the losing mechanism and then betting against it is worse than not naming it |
+| `119-P9` | ✅ **HOLDS** — institutional-supply law restored to `n = 5` **with a scope restriction** | no costume/theatre institution publishes code. USITT publishes the **USITT ASCII spec**; one individual implemented it |
+| `119-P10` | ✅ **HOLDS — after being re-pointed following two failures** | `Garment-Pattern-Generator` originates *Datasets of 3D Garments with Sewing Patterns*, **MIT, academic** — species AND institutional class both called correctly |
+| `119-P11` | ✅ **HOLDS, by an embarrassing margin** | **four** post-census instrument defects, **two of them mine and new** |
+| `119-P12` | ✅ **HOLDS** | coinage freeze holds a **fourth** pass (0 `R` numbers); **brand-collocation capture NARROWED**, **specification-hygiene CONFIRMED** |
+
+### 🥇🥇🥇 The finding: a search term that is a spelling mistake
+
+`costume design`, top ten by stars. **Four of ten are the word `custom`, misspelled**: a GPL
+**co-operative banking system**, a Jetpack Compose **day/night button** (*"a Day/Night costume Button"*),
+an open-source **microscope illumination filter** (*"a costume side ilumination"*), and a **product
+configurator** (*"costumize design able products"*). `costume shop` repeats it with *"costumers"* for
+*"customers"*.
+
+📌 **This is a fifth noise species and the first that defeats READING as well as counting** — the
+matched lines are real sentences about real software, so a human skim classifies them as "off-topic
+but legitimate" and never notices they are one plane's head noun colliding with another word's typo.
+🔴 **`119-P3` predicted the captor would be retail-fashion try-on and game character customisation.
+That species IS real — `props inventory` is captured almost entirely by **FiveM / GTA roleplay prop
+scripts** and `wardrobe management` by **consumer closet apps** — but on the probe the prediction
+actually named, the captor is orthographic. The prediction was right about the world and wrong about
+the term, which is the distinction that makes it a failure rather than a technicality.**
+
+### The agent layer, such as it is — four wrappers, none older than ten days
+
+| Agent | Repo | Licence | ★ | Pushed |
+|---|---|---|---|---|
+| fitcheck — **the plane's only MCP server** | [abbyfluoroethane/fitcheck](https://github.com/abbyfluoroethane/fitcheck) | **MIT** → `858`/`6ba6d7415021` | 0★ | 2026-12-16 |
+| Flatee — 3D → flat pieces, **JSON format + agent skill** | [eulercodes/Flatee](https://github.com/eulercodes/Flatee) | **MIT** | 2★ | 2026-12-15 |
+| patternverdict — measurements → pattern, for agents | [3447nazmul/patternverdict](https://github.com/3447nazmul/patternverdict) | **MIT** | 0★ | 2026-12-17 |
+| garment-patterns — **redrafts a FreeSewing skirt and checks seam lengths** | [agent-domain-platforms/garment-patterns](https://github.com/agent-domain-platforms/garment-patterns) | **Apache-2.0** | 0★ | 2026-12-15 |
+
+📌 **`garment-patterns` is the one to watch: it is the only artefact in the census that COMPOSES with an
+incumbent rather than announcing a replacement for Marvelous Designer.**
+
+### 🔴 Four post-census instrument defects, and two are mine and new
+
+1. 🔴 **My existence gate deleted four real repositories, and pass 118's fix is what I was implementing.**
+   Pass 118 ruled *"metadata from search, existence from raw"*. I did that — and keyed the raw probe on
+   guessed README filenames. `raw.githubusercontent.com` is **case-sensitive**; three repos use
+   **`ReadMe.md`** and `Seamly2D` has **no root readme at all**. 📌 **The failures are CORRELATED BY
+   AUTHOR — all three `ReadMe.md` repos are Maria Korosteleva's, who holds the plane's most composable
+   framework and its only originated dataset. The gate would have silently deleted the evidence for
+   `119-P10`.** ⇒ **An existence gate must key on a path already OBSERVED for that repo, never a guessed
+   one.** After the fix: **36/36 present, 2/2 invented controls refused.**
+2. 🔴 **The `md5(LICENSE)` family detector is degenerate on GPL and Apache.** Seamly2D, `rustle3d` and
+   `ac9_cloth_retopo` all hash to `1ebbd3e34237` **because GPL-3.0 is a verbatim text copied unchanged**.
+   Identical hashes there are the expected result, not a clone signal. **Pass 118 caught this instrument
+   fabricating families from 404 bodies; this is a second, independent way for it to fabricate one.**
+3. ⚠️ **The KB now carries two live MIT constants and the file holding the FUNCTION holds the OLD one.**
+   `compose/patterns.md` P63 publishes `norm_v18` → `859`/`ff77843f5056`; `norm_v19` → `858`/`6ba6d7415021`
+   exists only as a prose delta in this file (`def norm_v19` = **0 occurrences** KB-wide). Nothing measured
+   is wrong and the delta is exactly reconstructable — **but P63's own rule is "publish the function and
+   the identity you measure under", and the KB is in partial violation of it where that rule is written.**
+
+4. 🥇🥇 **The probe corpus includes the pass's own output — found while re-measuring the pass-120 shelf
+   before shipping it.** `art department` read **0** at sealing (06:36Z) and reads **3** now; the three
+   hits are **this pass's own files**, which describe the plane as *"the art department's physical
+   craft"*. `festival` has drifted **8 → 11** since pass 118 published it, the same way. 🔴 **Every pass
+   contaminates its successors' probe space, most heavily on the terms adjacent to the plane it just
+   worked — which are exactly the terms the next shelf wants to test. A plane can read as "worked"
+   purely by having been DESCRIBED as adjacent, with no census of it ever taken.** 📌 **This is species
+   #4 caught in real time: `119-O1` found prose noise written months ago; this is prose noise written
+   ninety minutes ago, by me, while documenting `119-O1`.** ⇒ **`virgin_v6`: probe `git show HEAD:path`,
+   not the working tree. One command, whole class of error removed.**
+
+### 🔴 The correction the gate defect forced, published as a correction
+
+Before the existence-gate fix, this pass had measured **34 of 36 = 94.4 %** of on-plane repositories as
+carrying no jurisdiction signal, and had already written that figure into two files. **Re-reading the
+four repositories the broken gate had marked UNCONFIRMED recovered TWO institutional attributions, both
+declared in the repository itself:**
+
+- [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) ⇒ **EMEA** —
+  `igl.ethz.ch`, `garmentcode.ethz.ch`, and an **ETH Zürich Research Collection DOI**
+  (`10.3929/ethz-b-000690432`). 📌 **An institutional DOI is the strongest attribution signal this KB has
+  encountered: it is issued BY the institution and cannot be adopted as a handle or a name.**
+- [`maria-korosteleva/Garment-Pattern-Generator`](https://github.com/maria-korosteleva/Garment-Pattern-Generator)
+  ⇒ **APAC** — contact addresses at **`@kaist.ac.kr`**, an institutional email domain.
+
+**Corrected figure: 32 of 36 = 88.9 % unassigned. `119-P5` still HOLDS** (≥ 60 % predicted), so no
+verdict changes — **but the defect was inflating a published statistic in the direction that makes this
+KB's regional coverage look worse than it is, and it would have shipped.**
+
+🥇 **And the recovery produced an attribution rule that is new to this KB: the SAME AUTHOR is in TWO
+regions.** Korosteleva published `Garment-Pattern-Generator` from **KAIST (Korea, 2021)** and
+`GarmentCode` from **ETH Zürich (Switzerland, 2024)**. 📌 **Attribution is per-REPOSITORY and per-ERA,
+never per-person. An owner-profile lookup — the very thing `gh api users/{login}` would have done, and
+which this environment has denied for nine passes — would have collapsed both into one region and been
+wrong about one of them. The denied capability turns out to have been protecting the measurement.**
+
+🔵 **A third candidate was examined and REFUSED, which is what makes the two acceptances meaningful.**
+`freesewing/freesewing`'s README matches `.be`, `.ca` and `.fr` — but reading the lines shows they are
+**contributor avatar links in an all-contributors table** (`uza.be`, `rachel.ostic.ca`,
+`chrisbarrett.fr`). **A 337-fork project's TLD soup is evidence of DISTRIBUTION, not of jurisdiction.
+Not assigned.** 📌 **Species 4 again, one level up: the match was whole, correctly spelled and in the
+right file, and reading it still reversed the conclusion.**
+
+### 🔴 `norm_v19` holds 13/13 — and this plane cannot tell it from `norm_v18`
+
+**13/13 at `858`/`6ba6d7415021`, raw 1,065–1,163 B, 3/3 negative controls refusing, denominator declared
+as the 13 MIT files this plane actually has.** 🔴 **`norm_v18` also returns a single constant on the same
+13 files (`859`/`ff77843f5056`), because every MIT file here ends with the terminal full stop and the
+pathological input that motivated `v19` does not occur on this plane. A 13/13 agreement under both
+versions has exactly ZERO discriminating power between them.** 📌 **Publishing "13/13 ✅" without that
+sentence would have been the most quietly misleading number in the pass.**
+
+### Standing policy, executed as sealed
+
+🔴 **NO third-party code executed — 42nd consecutive pass, and it is POLICY.** The two commercial
+download funnels found on this plane (`formai.tools/download/?utm_source=github` and a hosted app) were
+**deliberately NOT fetched**, which is also why this pass makes **no claim** that the December burst
+contains anything malicious — the question is left OPEN rather than answered in either direction.
+🔴 **NO action toward any outside party: 0 issues, 0 pull requests, 0 comments, 0 contacts.** The owner
+of `vraj-parmar/pny-inventory-app` (right scope, no licence file), the `Style3D` authors (whose API
+metadata misreports a CC BY-NC-ND licence as unknown) and GitHub itself all have someone worth
+notifying. **Each is a real outward action requiring a person's approval, nobody is watching live, so it
+is declared and NOT taken. Twentieth consecutive pass in this fleet.**
+
 ## 2026-12-17 — pass 118: **the pass that re-tested one of this KB's own published zeros and found it was never true, and scored 3 of 12 doing it**
 
 **Plane:** the **sports broadcast-graphics & officiating plane** — scorebug and lower-third render,

@@ -10,6 +10,71 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-17 — pass 119: **the plane where the craft has a decade of software and the department has none**
+
+**Plane:** costume, wardrobe & props — the art department's physical craft, re-scoped from pass 118's
+nomination after `continuity` was found to be pass 59's ground. **36 repositories censused by
+`sort=stars` AND `sort=updated` (19th execution of that errand), every licence read by BYTES, every URL
+re-verified after writing.**
+
+### The supply shape, in one table, because it is the whole engagement
+
+| layer | state | evidence |
+|---|---|---|
+| **cloth physics** | 🥇 **strong, permissive, large** | [`st-tech/ppf-contact-solver`](https://github.com/st-tech/ppf-contact-solver) **Apache-2.0, 4,665★/359f** · [`johnBuffer/ClothSimulation`](https://github.com/johnBuffer/ClothSimulation) MIT 775★ · [`mmmovania/opencloth`](https://github.com/mmmovania/opencloth) BSD-2 555★ · [`omegaiota/DiffCloth`](https://github.com/omegaiota/DiffCloth) MIT 439★ · [`vitalight/Velvet`](https://github.com/vitalight/Velvet) MIT 226★ |
+| **pattern CAD** | 🥇 **mature, with a copyleft incumbent** | [`FashionFreedom/Seamly2D`](https://github.com/FashionFreedom/Seamly2D) **GPL-3.0, 1,083★**, pushed 2026-12-14 · [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) MIT 564★ · [`freesewing/freesewing`](https://github.com/freesewing/freesewing) **MIT 492★ / 337f** |
+| **pattern output** | 🔵 **solved, unglamorous** | [`cfcurtis/pdfstitcher`](https://github.com/cfcurtis/pdfstitcher) **MPL-2.0**, 192★ — copyleft **per file**, so a proprietary module beside it is viable |
+| **props / wardrobe operations** | 🔴 **one MIT repo at 0★** | [`parler-haut-interagir-librement/stockroom`](https://github.com/parler-haut-interagir-librement/stockroom) — nested containers, movement journal, per-event load lists, *"for a troupe, a convention or a school"* |
+| **costume-department systems** | 🔴 **ABSENT** | zero fitting, continuity, breakdown, doubles or damages tooling. Top `costume design` hit by stars is **dead since 2018 and unlicensed** |
+
+🔴 **`119-P4` HOLDS and the star census is NOT blind here, which is the inversion the seal staked.** The
+`garment pattern` heads by `sort=stars` and `sort=updated` **share `openfashion-labs/ac9_cloth_sim`**,
+and the best strictly on-plane artefact has **1,083★**, not the ≤ 2★ that two prior passes measured on
+thin craft planes. 📌 **The generalisable bit: a plane with packaged, distributed DESKTOP software has
+starred incumbents, and a plane of hackathon prototypes does not. Three passes of "the best artefact has
+0★" were measuring software AGE, not industry.**
+
+### 🔴 Licence states: SIX on one plane, and three are read as permissive by a metadata census
+
+| repo | API | **bytes** | consequence |
+|---|---|---|---|
+| [`Style3D/garmagenet-impl`](https://github.com/Style3D/garmagenet-impl) | `NOASSERTION` | 🔴 **CC BY-NC-ND 4.0**, 19,125 B | **no commercial use AND no derivatives** — forbids both halves of an engagement, reported by the API as "unknown" |
+| [`Dicklesworthstone/franken_textiles`](https://github.com/Dicklesworthstone/franken_textiles) | `NOASSERTION` | 🔴 **"MIT License (with OpenAI/Anthropic Rider)"**, 3,939 B | withholds all rights from named AI companies **and anyone acting "for the benefit of" them — contractors and service providers included**. **Not an open-source licence despite the title** |
+| [`blackbeardred/props-inventory`](https://github.com/blackbeardred/props-inventory) | `NOASSERTION` | 🔴 **"All rights reserved"**, 692 B | **a `LICENSE` file that grants nothing** |
+| [`openfashion-labs/ac9_cloth_sim`](https://github.com/openfashion-labs/ac9_cloth_sim) | `NOASSERTION` | **GPL-3.0 + NVIDIA §7 linking exception**, 35,415 B | **266 B of prepended exception text turns a recognised licence into an unknown one.** Its sibling `ac9_cloth_retopo` has the plain text and the API reads it correctly |
+
+📌 **The lesson is sharper than "metadata is not the licence", which this KB has said fifteen times.
+On this plane `NOASSERTION` has a FILE four times out of five, and the terms in those files range from
+plain GPL to a total prohibition. Treating `NOASSERTION` as "unlicensed, ignore" and treating it as
+"unknown, probably fine" are both wrong, in opposite directions, and the second one ships.**
+
+### 🔴 The December-2026 burst, reported as a burst and NOT as a trend
+
+Fourteen garment-pattern repos pushed between **2026-12-14 and 2026-12-17**, several in near-identical
+language, two positioned explicitly *"instead of Marvelous Designer"*. **Two carry commercial funnels**
+— [`nodemode-dev/formfabric`](https://github.com/nodemode-dev/formfabric) (Apache-2.0) points at a
+**UTM-tagged download page**, [`jbm-home/rustle3d`](https://github.com/jbm-home/rustle3d) (GPL-3.0) at a
+hosted app. **Two are shells** — `antbaga/BagaSew_Documentation` is **3 KB**, and
+`BlenderProcedural/cloth-designer` calls itself *"product page … description only, not the add-on"*
+while carrying **300 MB**.
+
+🔴 **NOT claimed: that any of this is malicious. Pass 118 found genuine impersonation fronts on its
+plane; this pass found no equivalent evidence and did not fetch the download targets, so the question is
+OPEN.** 📌 **Claimed, and sufficient on its own: four of fourteen are funnels or shells, so on this plane
+stars and repository size track MARKETING as readily as code. Two API fields — `homepage` and `size` —
+catch it with no extra call, and a stars-ranked census that reads descriptions would put a product page
+in a client deck.**
+
+### Verification, stated so it can be checked
+
+**36/36 published repository URLs PRESENT** via `raw.githubusercontent.com`, **2/2 invented negative
+controls refused**. **All licence bytes fetched through ONE shared helper** (`curl -fsS`, status checked,
+**bodies < 30 B rejected**) — pass 118's 404-body defect fixed as code rather than prose, after pass 118
+proved prose insufficient by reading its own warning and committing the defect anyway in a new
+instrument. 🔴 **That helper's first version still had a defect of its own, keyed on guessed README
+filenames; it is written up in `agents/trending.md` and `repos/foundations.md` because it deleted four
+real repositories before the cross-check caught it.**
+
 ## 2026-12-17 — pass 118: **the plane where a standards body out-licenses the whole commercial layer, and where the most useful repo has zero stars**
 
 **Plane:** sports broadcast graphics & officiating — the render and decision layer, re-scoped from

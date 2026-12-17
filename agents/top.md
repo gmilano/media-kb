@@ -10691,3 +10691,75 @@ Drive folder. The best asset on the plane is legally unusable without contacting
 not. Under this KB's standing rule a region is assigned only on a repo-declared, jurisdiction-bearing
 signal, and `gh api users/{login}` remains denied (**tenth consecutive pass**). The most important
 artefact on the plane is therefore published **unplaced**, which is the cost of the rule, paid in the open.
+
+## The costume, wardrobe & props plane — the art department's physical craft — added 2026-12-17 (pass 119)
+
+**Plane re-scoped at sealing time.** Pass 118 pre-registered `costume, props & continuity`. `grep`
+before the first network call showed the plane's three head nouns behave completely differently, so
+`continuity` was DROPPED and the plane taken is **costume, wardrobe & props**. Working in
+`compose/predictions_pass119.md`; the short version is in the two tables below.
+
+🔴 **Why `continuity` was dropped, in one line: it is NOT virgin.** Pass 118 warned that `continuity`
+(54 hits) was *"near-certainly **business** continuity"*. Decomposed: **business continuity is 5 of 54
+= 9.3 %**, and **49 of 54 = 90.7 % is SCRIPT continuity already censused by pass 59** — which published
+`JonathanSolvesProblems/dailies` (MIT), [`bodhai-2/continuity-guardian`](https://github.com/bodhai-2/continuity-guardian)
+(MIT) and [`Ikteder/ShotContinuity-2B`](https://github.com/Ikteder/ShotContinuity-2B) (Apache-2.0) by
+name. **The warning was right that the term mattered and wrong about every detail of why.**
+
+### 🔴 The agent layer: FOUR artefacts, and the prediction that it would be ≤ 2 has now failed three times running
+
+`119-P6` predicted **≤ 2** agent-native artefacts. **It FAILS at four**, after failing at 4 in pass 117
+and at ≥ 6 in pass 118. 📌 **Per the seal's own terms — *"if it fails a third time, the predicate is
+retired as a standing prior rather than re-sealed a fourth time"* — `119-P6` is RETIRED. Three
+consecutive failures across three unrelated planes is not a run of bad luck; it is the measurement
+telling us the agent layer is no longer the scarce thing in media open source.**
+
+| Agent / skill | Repo | Licence — **by bytes** | ★ / forks | Pushed | What it actually does |
+|---|---|---|---|---|---|
+| fitcheck | [abbyfluoroethane/fitcheck](https://github.com/abbyfluoroethane/fitcheck) | **MIT** — 1,072 B → `858`/`6ba6d7415021` | 0★ / 0f | 2026-12-16 | **An MCP server for wardrobe inventory.** The only Model-Context-Protocol artefact on the plane. 1.5 MB of code, so not a stub |
+| Flatee | [eulercodes/Flatee](https://github.com/eulercodes/Flatee) | **MIT** | 2★ / 0f | 2026-12-15 | 3D surfaces (STL/OBJ/STEP) → flat 3- and 4-sided garment pattern pieces, **with a JSON interchange format and an agent skill**. The JSON format is the reusable part |
+| patternverdict | [3447nazmul/patternverdict](https://github.com/3447nazmul/patternverdict) | **MIT** | 0★ / 0f | 2026-12-17 | Body measurements → shirt/dress/trouser pattern pieces + fabric estimate, **written for agent consumption**. 52 KB — a thin wrapper, recorded as one |
+| garment-patterns | [agent-domain-platforms/garment-patterns](https://github.com/agent-domain-platforms/garment-patterns) | **Apache-2.0** | 0★ / 0f | 2026-12-15 | Redrafts a **FreeSewing Sandy half-circle skirt** and exports SVG, checking seam lengths at the waistband. 📌 **The only artefact in the census that COMPOSES with an incumbent rather than replacing it** |
+
+📌 **The pattern across all four: 0–2★, pushed within the last ten days, MIT or Apache, and each is a
+THIN layer over somebody else's geometry.** That is the shape of an opportunity, not of a market — the
+agent layer here is new enough that a studio arriving now is not late.
+
+### The costume-and-props artefacts proper — and the honest headline is that the CRAFT has tooling and the PRODUCTION does not
+
+🔴 **The central finding of this pass, stated before the table because the table alone hides it: open
+source serves the person who MAKES a garment and serves nobody who RUNS a costume department.**
+Parametric pattern CAD is a decade-old niche with real installed bases, a 1,083★ incumbent and a
+1.46 star:fork ratio on `freesewing` that indicates a genuine contributor community. **Costume-shop
+operations — fittings, continuity, breakdown, multi-character tracking, rental and returns — has one
+0★ repository and a dead 2018 project.**
+
+| Agent / tool | Repo | Licence — **by bytes** | ★ / forks | Pushed | Note |
+|---|---|---|---|---|---|
+| Seamly2D | [FashionFreedom/Seamly2D](https://github.com/FashionFreedom/Seamly2D) | **GPL-3.0** — 35,149 B / `1ebbd3e34237` | **1,083★** / 195f | 2026-12-14 | **The most-starred strictly on-plane artefact, and it is copyleft.** Parametric CAD patternmaking, actively maintained |
+| GarmentCode | [maria-korosteleva/GarmentCode](https://github.com/maria-korosteleva/GarmentCode) | **MIT** — 1,074 B → `858` | 564★ / 104f | 2025-06-29 | Modular programming framework for parametric sewing patterns. **Patterns as CODE** — the most composable thing on the plane |
+| FreeSewing | [freesewing/freesewing](https://github.com/freesewing/freesewing) | **MIT** — 1,070 B → `858` | 492★ / **337f** | 2025-04-02 | ⚠️ **20 months stale.** But **star:fork = 1.46**, by far the lowest on the plane: this is a real community, not a star magnet |
+| pdfstitcher | [cfcurtis/pdfstitcher](https://github.com/cfcurtis/pdfstitcher) | **MPL-2.0** — 16,725 B | 192★ / 28f | 2026-07-22 | Stitches tiled PDF patterns and edits line properties. 📌 **The single most USED tool here by actual makers, and it is file plumbing, not AI** |
+| fashioncraft | [opopina/fashioncraft](https://github.com/opopina/fashioncraft) | **MIT** — 1,163 B → `858` | 124★ / 22f | 2026-12-14 | 2D draft → sew → GPU drape, Rust + egui. ⚠️ Licence carries **two** copyright lines (ClothCraft + FashionCraft) — a rename in progress |
+| stockroom | [parler-haut-interagir-librement/stockroom](https://github.com/parler-haut-interagir-librement/stockroom) | **MIT** — 1,155 B → `858` | **0★** / 0f | 2026-12-09 | 🥇 **THE props find of the pass. "A props stockroom: nested containers, items, a journal of every movement, and per-event load lists" — explicitly for "a troupe, a convention or a school".** The only artefact built for a props department rather than a wardrobe |
+| cosplay-build-planner | [OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli](https://github.com/OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli) | **MIT** — 1,077 B → `858` | 0★ / 0f | 2026-12-07 | Foam, fabric, paint, budget and convention deadlines in a local-first CLI. 📌 **Cosplay has modelled costume CONSTRUCTION PLANNING that film costume departments have not** |
+| pny-inventory-app | [vraj-parmar/pny-inventory-app](https://github.com/vraj-parmar/pny-inventory-app) | 🔴 **NO LICENCE FILE** (8 names × 2 branches) | 0★ / 0f | 2026-12-11 | "Props and costumes desk for a community festival: check-out, returns, end-of-day counts." **Exactly the right scope and legally unusable** |
+| Armorsmith Designer | [TheArmoredGarage/Armorsmith-Designer](https://github.com/TheArmoredGarage/Armorsmith-Designer) | 🔴 **NO LICENCE FILE** | 6★ / 1f | **2018-07-25** | "An easy to use costume design tool." **Dead for eight years and still the top on-plane hit for `costume design` by stars** |
+| Ocnus | [Lustiges-aus-dem-Computer/Ocnus](https://github.com/Lustiges-aus-dem-Computer/Ocnus) | **MIT** — 1,082 B → `858` (`LICENSE.md`, title variant) | 3★ / 1f | 2020-03-17 | A costume **RENTAL** service, iOS/Android/web. Stale, but the only artefact that models rental at all |
+| lxascii | [claudeheintz/lxascii](https://github.com/claudeheintz/lxascii) | **BSD-3-Clause** — 1,482 B (`license.txt`, lower-case) | 3★ / 0f | 2020-04-06 | Parses **USITT ASCII** files. 📌 **The institution published the STANDARD; an individual published the CODE. See `119-P9`** |
+
+🔴 **Licence states on this plane: SIX, and three of them are traps that a metadata census reads as
+permissive.** Full byte evidence in `repos/foundations.md`; the headline is
+[`Style3D/garmagenet-impl`](https://github.com/Style3D/garmagenet-impl) — **API `NOASSERTION`, bytes
+`CC BY-NC-ND 4.0`**. **NonCommercial AND NoDerivatives is the worst possible state for a studio, and
+the API reports it as "unknown", which a careless pipeline treats as "probably fine".**
+
+### 🔴 A fifth noise species, and it is a SPELLING ERROR
+
+`costume` as a search term is captured by **`costume` written in place of `custom`**. In the top ten by
+stars for `costume design`, **four are this**: a GPL **banking system**, a Jetpack Compose **day/night
+button** ("a Day/Night costume Button"), a **microscope illumination filter** ("a costume side
+ilumination") and a **product configurator** ("costumize design able products"). `costume shop` repeats
+it with "costumers" for "customers". 📌 **Not substring noise (the word is whole), not brand
+collocation, not a handle, not a metaphor — orthographic confusion in the corpus itself. Five distinct
+noise mechanisms are now catalogued and each defeats a different predicate.**

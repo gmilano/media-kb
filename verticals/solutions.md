@@ -6093,3 +6093,68 @@ positives among the 25 legitimate repositories censused.**
 ⚠️ **No third-party code from any repository in this file was executed — 41st consecutive pass, and it
 is policy, not caution about this particular family.** The GitHub Pages download targets the family
 links to were **not fetched**, deliberately.
+
+## Costume, wardrobe & props platforms — the customisable layer — added 2026-12-17 (pass 119)
+
+🔴 **The structural finding, and it is the one a studio should hear first: on this plane the CRAFT has
+real platforms and the DEPARTMENT has none.** There is mature, installed, customisable software for
+drafting a garment. There is essentially nothing for running a costume shop — fittings, multi-character
+continuity, breakdown-to-build tracking, rental, returns, doubles and damages. **That asymmetry is the
+engagement.**
+
+### Group 1 — Pattern CAD: the real, customisable incumbents
+
+| Platform | Repo | Licence | ★ / forks | What it is | Customisation route |
+|---|---|---|---|---|---|
+| **Seamly2D** | [FashionFreedom/Seamly2D](https://github.com/FashionFreedom/Seamly2D) | **GPL-3.0** | 1,083★ / 195f | Parametric CAD patternmaking, desktop, actively maintained (pushed 2026-12-14). The plane's Odoo-equivalent | ⚠️ **GPL-3.0 desktop app: a derivative distributed to a client must ship source.** Integrate at the FILE boundary (its pattern format), not by linking |
+| **FreeSewing** | [freesewing/freesewing](https://github.com/freesewing/freesewing) | **MIT** | 492★ / **337f** | A monorepo of NPM packages: parametric patterns as composable JS designs, with a core library | 🥇 **The permissive one, and the only platform here a studio can embed and relicense freely.** ⚠️ **20 months stale — fork risk is real, but 337 forks and a 1.46 star:fork ratio say the community is genuine** |
+| **GarmentCode** | [maria-korosteleva/GarmentCode](https://github.com/maria-korosteleva/GarmentCode) | **MIT** | 564★ / 104f | Patterns expressed as a modular PROGRAM rather than a drawing | 🥇 **Patterns-as-code is the only representation on this plane an agent can reason over.** The natural substrate for a generative costume tool |
+| **pdfstitcher** | [cfcurtis/pdfstitcher](https://github.com/cfcurtis/pdfstitcher) | **MPL-2.0** | 192★ / 28f | Stitches tiled PDF patterns, edits line properties | **MPL is copyleft PER FILE**, so a proprietary module alongside it is viable where GPL-3.0 would not be. 📌 **The least glamorous and most-used tool on the plane** |
+| **FashionCraft** | [opopina/fashioncraft](https://github.com/opopina/fashioncraft) | **MIT** | 124★ / 22f | 2D draft → sew → GPU drape, Rust + egui, pushed 2026-12-14 | Young but permissive and fast-moving; a credible base if Seamly2D's copyleft blocks a deal |
+
+### Group 2 — Props and wardrobe operations: one real system, and it has zero stars
+
+| Platform | Repo | Licence | ★ | What it is |
+|---|---|---|---|---|
+| **phil/stockroom** | [parler-haut-interagir-librement/stockroom](https://github.com/parler-haut-interagir-librement/stockroom) | **MIT** | **0★** | 🥇 **"A props stockroom: nested containers, items, a journal of every movement, and per-event load lists"** — nested containers (room → shelf → crate), items counted in bulk or tracked individually, a full movement journal, built for *"a troupe, a convention or a school"*. **Shipped as both an application and a reusable Symfony bundle** ([`stockroom-bundle`](https://github.com/parler-haut-interagir-librement/stockroom-bundle), MIT) |
+| **pny-inventory-app** | [vraj-parmar/pny-inventory-app](https://github.com/vraj-parmar/pny-inventory-app) | 🔴 **NONE** | 0★ | "Props and costumes desk for a community festival: check-out, returns, end-of-day counts and race-safe stock", Next.js. **Right scope, legally unusable** |
+| **props-inventory** | [blackbeardred/props-inventory](https://github.com/blackbeardred/props-inventory) | 🔴 **"All rights reserved"** | 0★ | A `LICENSE` file that grants nothing. Listed so nobody else spends a call discovering that |
+| **wardrobe** | [wardrobe-hq/wardrobe](https://github.com/wardrobe-hq/wardrobe) | **AGPL-3.0** | 29★ | Self-hosted clothing management *"for your personal wardrobe or commercial store"* — the only one that even gestures at a commercial inventory. ⚠️ **AGPL reaches across the network: hosting it for a client triggers source obligations** |
+| **wardrowbe** | [Anyesh/wardrowbe](https://github.com/Anyesh/wardrowbe) | **MIT** | 937★ | Self-hosted AI wardrobe management. **Consumer closet, not a costume department** — the most-starred thing the word "wardrobe" returns, and it is adjacent, not on-plane |
+
+📌 **`stockroom` is the design to copy and it is MIT, which means a studio can take the data model —
+nested containers, per-item provenance, per-event load lists — and build the production layer on top
+without a licensing conversation. That is the single most actionable sentence on this plane.**
+
+### Group 3 — The physics layer underneath, and it is the strong one
+
+[`st-tech/ppf-contact-solver`](https://github.com/st-tech/ppf-contact-solver) (**Apache-2.0**, 4,665★,
+ZOZO Inc., Japan) is a production-grade contact solver; [`omegaiota/DiffCloth`](https://github.com/omegaiota/DiffCloth)
+(MIT, 439★) is **differentiable**, which is the path from *simulate a garment* to *fit a simulation to
+what the camera actually saw*; [`openfashion-labs/ac9_cloth_retopo`](https://github.com/openfashion-labs/ac9_cloth_retopo)
+(GPL-3.0, 90★) converts **CLO / Marvelous Designer meshes back into flat pattern shape**, which is the
+bridge between the proprietary tools costume departments actually license and the open stack above.
+
+### 🔴 What does NOT exist, probed and published as absences
+
+Each of these was searched; a positive control is given beside it so the zeros are legible rather than
+indistinguishable from a broken query.
+
+- 🔴 **No open costume-shop management system of any kind.** `costume shop` → the top ten by stars is
+  Halloween retail, a costume-rental college project and four hits that are the word *custom*
+  misspelled. **Positive control: `wardrobe management` → 937★ head, so the query mechanism works.**
+- 🔴 **No fitting-scheduling, costume-continuity or costume-breakdown tool.** `costume design` returns
+  one dead 2018 project (`Armorsmith-Designer`, 6★, no licence) and one 2020 rental prototype
+  (`Ocnus`, 3★, MIT) in its entire top ten.
+- 🔴 **No institution on this plane publishes code.** `USITT` → no USITT-published repository;
+  `OISTAT` → **100 % noise, all competitive-programming tooling** (`oistatement`, `OIstation` — *OI* is
+  Olympiad in Informatics); `Society of British Theatre Designers` → **0 results**;
+  `theatre technology institute` → **0 results**; `costume society` → 1 result, a vandalised spam repo.
+  📌 **But USITT publishes a SPECIFICATION — USITT ASCII — and an individual implemented it
+  ([`claudeheintz/lxascii`](https://github.com/claudeheintz/lxascii), BSD-3-Clause, 3★). See
+  `intel/trends.md` on the specification-hygiene law.**
+- ⚠️ **NOT SEARCHED, declared rather than implied: no native-language probe was run on this plane in
+  Japanese (`衣装`), Chinese (`戏服`), Korean, Spanish (`vestuario`), Portuguese (`figurino`), French
+  (`costumier`) or German (`Kostümbild`).** **`figurino` and `vestuario` are the highest-value unprobed
+  handles** — Brazil and Mexico both have large costume-producing industries, and this pass has no
+  measurement of either. **Reported as unprobed, not as absent.**

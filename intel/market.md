@@ -4073,6 +4073,47 @@ code on this plane.**
   is BUILT.** A studio selling here is integrating European open source into American rights-holder
   obligations — and the scarce skill is the likeness-and-rights wiring, not the renderer.
 
+
+#### Pass 119 (2026-12-17) — the costume, wardrobe & props plane in North America
+
+- 🔴 **ZERO attributable on-plane code, and the two near-misses are published with the reason each was
+  refused.** (a) [`OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli`](https://github.com/OpenCode-Projects-AtlasRearden8/cosplay-build-planner-cli)
+  (MIT, 1,077 B → `858`/`6ba6d7415021`) carries **"Asdale Dynamics, LLC"** in its copyright line. *LLC*
+  is a US-style entity form, which is suggestive — **but a corporate suffix in a licence header is not a
+  declared jurisdiction, and this KB has refused weaker-and-stronger signals than this on four planes.
+  NOT assigned.** (b) [`claudeheintz/lxascii`](https://github.com/claudeheintz/lxascii) (BSD-3-Clause,
+  1,482 B, `license.txt` lower-case) parses **USITT ASCII**, the format of a US institution. 🔴 **Subject
+  matter is not jurisdiction — the rule this KB broke once and now holds. NOT assigned.**
+- 🔴 **Canada: the strongest near-miss this KB has recorded, and the rule still refuses it.**
+  [`parler-haut-interagir-librement/stockroom`](https://github.com/parler-haut-interagir-librement/stockroom)
+  — the **best props artefact on the entire plane** (MIT, nested containers, movement journal, per-event
+  load lists, built for *"a troupe, a convention or a school"*) — carries **"Philippe Gamache, doing
+  business as Le Gnome Archiviste; a Parler Haut Interagir Librement project"** in its licence and a
+  French organisation name. **The README is in English and declares no country, no institution and no
+  regulatory term. NOT assigned.** 📌 **Compare `healthcare` `c44`, where `ILPI` — a Brazilian
+  REGULATORY term — was accepted as an attribution route precisely because a term of law names a
+  jurisdiction and a language does not. There is no equivalent term here, so the refusal is consistent
+  rather than merely strict.** 🔵 **This is the cost of the rule, paid on the pass's single most useful
+  find, and recorded so the rule can be argued with later.**
+- **Where the market actually is.** North America leads AI-in-media by share on every estimate retrieved,
+  and ⚠️ **the estimates disagree by a third and are published unreconciled, not averaged: 33.6 %
+  (Grand View, 2024 scope) to 40.60 % (Precedence, 2025 generative-AI scope).** Forrester characterises
+  North American M&E as **bullish on generative AI but bogged down in early experimentation**; Grant
+  Thornton's 2026 M&E survey puts the sector at **34 %** on its readiness measure and attributes the gap
+  to lighter statutory regulation than banking or insurance.
+- **Regulation, and the honest finding is that the binding instrument here is a CONTRACT, not a statute.**
+  The US federal picture is fragmented; the levers that reach a costume department are **collective
+  agreements**, and the four-year WGA / SAG-AFTRA / DGA agreements are already censused in this KB
+  (`SAG-AFTRA` = 53 hits, `IATSE` = 9). ⚠️ **NOT SEARCHED this pass: whether the IATSE agreements that
+  actually cover costume crafts — the Costume Designers Guild and the Motion Picture Costumers — carry
+  AI provisions. That is the single most decision-relevant unknown for a North American engagement on
+  this plane, and this pass did not measure it. Reported as unprobed, not as absent.**
+- 🔵 **The opportunity, stated plainly.** **North America is where this plane is BOUGHT and nowhere near
+  where it is BUILT.** The whole open substrate is European and Asian (ETH Zürich, KAIST, ZOZO, Style3D);
+  the buyers are American studios running costume departments on spreadsheets. 📌 **The scarce skill is
+  not pattern geometry — it is wiring a European MIT substrate into American union terms and studio
+  production systems, and that wiring is the billable part.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8630,6 +8671,52 @@ IMPLEMENTATIONS AND THE COMMERCIAL ECOSYSTEM AT ONCE.** Not a thin region with o
 - 🔴 **AFRICA: NOT SEARCHED, and published as not-searched rather than as a gap.** Beyond the European
   languages probed (German, Italian), no Arabic, Swahili, Amharic or French-African probe was run on
   this plane. **An absence that was never probed is not a finding.**
+
+
+#### Pass 119 (2026-12-17) — the costume, wardrobe & props plane in EMEA
+
+- 🥇 **EMEA holds the plane's most composable asset, and the attribution is the strongest kind this KB
+  has seen: an institutional DOI.** [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode)
+  (**MIT**, 1,074 B → `858`/`6ba6d7415021`, 564★ / 104f) is the official implementation of *GarmentCode:
+  Programming Parametric Sewing Patterns*, declared in its own `ReadMe.md` via **`igl.ethz.ch`**,
+  a live configurator at **`garmentcode.ethz.ch`**, and an **ETH Zürich Research Collection DOI,
+  `10.3929/ethz-b-000690432`** (SIGGRAPH; the companion *GarmentCodeData* accepted to ECCV). 📌 **A DOI
+  is issued BY the institution and cannot be adopted as a personal handle or an organisation name —
+  which makes it immune to the two contamination species (#3 handle, #5 orthographic) that have broken
+  attributions on four earlier planes. It should be the preferred signal wherever it exists.**
+  🔴 **This repository was one of the four my own existence gate marked UNCONFIRMED. EMEA's only
+  attributable asset was nearly deleted by my instrument, not by the world.**
+- **Pattern CAD's permissive incumbent is here too, and it is NOT assigned, deliberately.**
+  [`freesewing/freesewing`](https://github.com/freesewing/freesewing) (MIT, 492★ / **337f**, star:fork
+  **1.46** — the healthiest community ratio on the plane) matches `.be`, `.ca` and `.fr` in its README.
+  🔴 **Reading those lines shows they are contributor avatar links in an all-contributors table
+  (`uza.be`, `rachel.ostic.ca`, `chrisbarrett.fr`). A 337-fork project's TLD soup is evidence of
+  DISTRIBUTION, not jurisdiction. NOT assigned.**
+- **Regulation — and on this plane exactly one limb bites.** The **EU AI Act's Article 50 transparency
+  obligations apply from 2 August 2026**, reaching AI-assisted content presented to the public. The
+  **European Parliament adopted its position on the AI Act Omnibus simplification proposal by 569 votes
+  to 45.** ⚠️ **Retrieved sources describe the Omnibus at differing stages of adoption; verify against
+  the Official Journal before putting a date in a contract.** 📌 **Consistent with `healthcare` `c44`'s
+  reading: the Digital Omnibus moved high-risk duties out by a year and left Article 50 untouched — so
+  on a plane where Article 50 is the only limb that applies, the delay buys a costume department
+  nothing.**
+- **Market context, and it is the disposition that makes this sellable.** The **DPP European Media Trends
+  2026** report names AI the dominant driver of strategic change alongside **digital sovereignty**, with
+  **a quarter of European media companies having changed strategy to build more in-house**; the **EBU ran
+  its AI Forum in March 2026**; the **imec-SMIT (Vrije Universiteit Brussel) mapping of May 2026** argues
+  that adoption without control of infrastructure, data, models, interfaces and rights confers no value,
+  and warns that smaller and regional players risk being left behind. **DoubleVerify reports 97 % of
+  marketers planning AI in media planning and buying in 2026, unevenly across workflows.**
+  📌 **"Build in-house" plus "sovereignty" plus an ETH-licensed MIT substrate is the cleanest
+  permissive-substrate story in any region on this plane.**
+- **MENA, included rather than folded away.** Deloitte and Khaleej Times put regional media AI spending
+  at about **US$520 million in 2026**, with adoption ranging from **75 % in the UAE to 35 % in Lebanon** —
+  ⚠️ **a 40-point spread inside one region, which is the reason this KB reports MENA separately instead
+  of letting a single EMEA average stand for it.**
+- ⚠️ **NOT SEARCHED in EMEA on this plane: `Kostümbild` (German), `costumier` (French), `sartoria`
+  (Italian), and any Arabic, Hebrew, Turkish, Nordic or Polish handle.** **Italy and the UK both have
+  large costume-house industries — Tirelli in Rome, Angels in London — and this pass has no measurement
+  of either channel. Reported as unprobed, not as absent.**
 
 ### APAC
 
@@ -13255,6 +13342,52 @@ native-language channel is captured by video games.**
   — `matchavez/nzihl-season-data`, a nightly box-score warehouse feeding **NZIHL/NZWIHL** broadcast
   graphics — is **0★ with no licence file**, and the league is named in the description but no
   jurisdiction-bearing institution is, so it is **counted as unassigned**.
+
+
+#### Pass 119 (2026-12-17) — the costume, wardrobe & props plane in APAC
+
+- 🥇🥇 **APAC wins this plane on substance, and it wins it twice over.** Of the four repositories in a
+  36-repo census that carry any jurisdiction signal at all, **three are APAC**:
+  - [`st-tech/ppf-contact-solver`](https://github.com/st-tech/ppf-contact-solver) — **Apache-2.0**
+    (11,355 B), **4,665★ / 359f**, pushed 2026-12-16. A production contact solver for shells, solids,
+    rods, rigid bodies and sand. 🔴 **Affiliation documented beyond argument: `ZOZO` appears 63 times in
+    its own README, with `Inc.` and `Japan`.** 📌 **The largest permissive asset anywhere near this
+    plane belongs to a JAPANESE FASHION E-COMMERCE company's research arm — not to a studio, a vendor or
+    a university. The cloth physics a costume pipeline needs was paid for by apparel retail.**
+  - [`maria-korosteleva/Garment-Pattern-Generator`](https://github.com/maria-korosteleva/Garment-Pattern-Generator)
+    — **MIT** (1,074 B → `858`), 285★ / 41f. **The plane's only ORIGINATED primary dataset**
+    (*Generating Datasets of 3D Garments with Sewing Patterns*), attributed via **`@kaist.ac.kr`
+    institutional contact addresses — KAIST, Korea.**
+  - [`Style3D/garmagenet-impl`](https://github.com/Style3D/garmagenet-impl) — 84★, attributed via
+    **`.cn` and `.edu` domains**. 🔴 **And it is the plane's worst licence: API `NOASSERTION`, bytes
+    `CC BY-NC-ND 4.0` (19,125 B) — no commercial use and no derivatives. China supplies the most
+    advanced multimodal sewing-pattern generator on the plane and licenses it so that nobody can ship
+    it.**
+- 🥇 **The attribution rule this region produced, new to this KB.** `Garment-Pattern-Generator` is
+  **KAIST (2021)** and `GarmentCode` is **ETH Zürich (2024)** — **the same author, two regions, two
+  eras.** 📌 **Attribution is per-REPOSITORY and per-ERA, never per-person. An owner-profile lookup
+  would have collapsed both into one region and been wrong about one. `gh api users/{login}` has been
+  denied in this environment for nine consecutive passes, and on this plane that denial protected the
+  measurement rather than degrading it.**
+- **Regulation.** Latham & Watkins (September 2026) reports **significant acceleration across APAC in the
+  past twelve months** and sorts the region into binding risk-based frameworks (**South Korea**,
+  **Vietnam**), targeted rules (**China**), and a further category. **China's labelling and disclosure
+  rules for generative content** are the limb that reaches synthetic costume or character imagery.
+  **South Korea's AI Framework Act** pairs obligations with adoption support — public data sharing and
+  R&D funding. 📌 **Korea's data-sharing provisions matter specifically here: this plane's single
+  originated dataset is KAIST's, and a statute that funds public data release is the route to a second
+  one, not an obstacle.**
+- **Market context.** **Variety** puts the Asia-Pacific screen economy on a path toward **US$200 bn**
+  with monetisation as the defining gap; a vendor report projects APAC generative-AI-in-M&E from
+  **US$1.97 bn (2024) to US$20.7 bn (2034)** ⚠️ **— a vendor projection, marked as such and not relied
+  on.** Public broadcasters in **Australia and Singapore** are testing AI for newsroom workflows,
+  archiving and verification; **ASEAN**'s own policy brief concedes that regional regulatory cooperation
+  is recognised but slow.
+- 🔴 **Japan is simultaneously the region's strongest and least-measured channel.** It supplies the
+  4,665★ Apache-2.0 solver **and** has a large traditional-costume apparatus (能 and 歌舞伎 costume, each
+  with its own craft vocabulary). ⚠️ **No Japanese-language probe was run on this plane — `衣装` was NOT
+  SEARCHED — and neither was `戏服` (Chinese) or any Korean handle. The region that won this plane won
+  it on English-language handles alone, which almost certainly understates it.**
 
 ### LATAM
 
@@ -18012,6 +18145,51 @@ that works comes from a term of Brazilian institutional law, not from language.*
   (`nodecg`) plus an MIT OCR path that needs no league data deal (`scoresight`)**. 📌 **A Portuguese-
   and Spanish-localised OGraf template pack with a CazéTV-scale operator workflow is a product nobody
   has built, in a region that has twice demonstrated it will pay for the commercial equivalent.**
+
+
+#### Pass 119 (2026-12-17) — the costume, wardrobe & props plane in LATAM
+
+- 🔴 **ZERO on-plane code attributable to LATAM, and the one candidate is refused on the record.**
+  [`opopina/fashioncraft`](https://github.com/opopina/fashioncraft) (**MIT**, 1,163 B → `858`, 124★ / 22f,
+  pushed 2026-12-14) is a credible young 2D-draft-to-3D-drape tool, and its licence carries
+  **"Ricardo Rivadeneira and FashionCraft contributors"**. 🔴 **A personal name is not a jurisdiction —
+  the rule imported from `healthcare` `c44`, where a Brazilian REGULATORY term was accepted and a
+  README's language was not. The repository declares no country, institution or term of law.
+  NOT assigned.** 🔵 **Recorded here rather than silently dropped, because if this KB ever relaxes the
+  rule, this is one of the rows that changes.**
+- 🥇 **Mexico has the most precisely relevant legislation of any jurisdiction in this census, and it is
+  relevant for a structural reason, not a general one.** Per Latin Lawyer, **2026 amendments to Mexico's
+  copyright, labour AND film laws** covering AI were approved by both chambers in **April 2026** and were
+  **pending publication in the official gazette** as of the source. 📌 **Costume sits at exactly that
+  three-way intersection and almost nothing else in media does: costume workers are below-the-line
+  LABOUR, costume designs are COPYRIGHTABLE works, and production incentives run through FILM law. A
+  package that moves all three at once lands directly on a costume department's cost base.**
+  ⚠️ **Publication status NOT confirmed against a primary gazette this pass. Verify before any client
+  commitment.**
+- **The rest of the regulatory picture, with each source's reliability on its face.** **Peru** is
+  furthest along: the risk-based regulation under **Law 31814 took effect in January 2026**, with
+  prohibited uses and human oversight for high-risk systems. **Brazil, Colombia and others** are moving
+  on deepfakes, elections and privacy rather than broad AI rules. **Baker McKenzie:** no Latin American
+  country yet has a fully mature, harmonised cross-sector AI regime. 🔴 **These numbers and dates come
+  from law-firm bulletins and trackers, NOT from official gazettes — published because they are
+  actionable and flagged because they must be checked.**
+- **Regional AI capacity exists and is institutional, which is the distribution channel.** **Latam-GPT**,
+  led by Chile's **CENIA** with more than **30 institutions across eight countries**; **Colombia's FLIP**
+  and **Argentina's ADEPA** have both researched AI adoption in media, ADEPA publishing a tools-and-
+  workflows guide; **Aspen Digital's January 2026 *Mind the Gap*** report presses for human-in-the-loop
+  review, disclosure and provenance signals.
+- 🔴 **The most expensive declared gap of this pass, and it is a probing gap rather than a supply gap.**
+  **`figurino` (Portuguese) and `vestuario` (Spanish) were NOT SEARCHED.** 📌 **Those are the two highest-
+  value unprobed handles in the entire census. Brazil and Mexico both run large costume-producing
+  industries — telenovela and series production at volume, with standing wardrobe departments — and this
+  pass has no measurement of either channel in its own language. The LATAM zero above is an
+  ENGLISH-LANGUAGE zero, and it is published as one.**
+- 🔵 **The opportunity, priced honestly.** **There is nothing in the region to adopt on this plane, and
+  this section does not pretend otherwise.** The transplantable design is `stockroom` (MIT) for the props
+  half and `GarmentCode`/`FreeSewing` (MIT) for the craft half — **both permissive, so a LATAM build
+  carries no copyleft negotiation.** Fund it against the volume argument: **a telenovela wardrobe
+  department tracks more garments per week than a feature does per shoot, which makes it the best
+  pilot site in the world for a costume-operations system and the worst-served one today.**
 
 ## Globant positioning
 
@@ -25884,3 +26062,71 @@ The institutional-supply law broke this pass (`ebu/ograf`), but it broke **once*
 vendors that sell the graphics publish nothing, and the broadcasters' union publishes the
 specification everybody is converging on. On this plane the open layer is a PUBLIC-BROADCASTER artefact,
 and that is why it is MIT.**
+
+## Global players — pass 119 addendum (the costume, wardrobe & props plane)
+
+🔴 **The regional reading of this plane in one sentence: three of the four attributable repositories are
+APAC, the fourth is EMEA, North America and LATAM have ZERO, and 32 of 36 repositories carry no
+jurisdiction signal at all — so this is simultaneously the plane APAC wins and the plane almost nobody
+can be placed on.**
+
+| region | attributable on-plane assets | signal type | the state of it |
+|---|---|---|---|
+| **APAC** | **3** — `st-tech/ppf-contact-solver` (Apache-2.0, 4,665★), `maria-korosteleva/Garment-Pattern-Generator` (MIT, dataset), `Style3D/garmagenet-impl` (CC BY-NC-ND) | README corporate identity (ZOZO, 63×) · `@kaist.ac.kr` · `.cn`/`.edu` | 🥇 **Wins on substance, on English handles alone** |
+| **EMEA** | **1** — `maria-korosteleva/GarmentCode` (MIT, 564★) | 🥇 **ETH Zürich Research Collection DOI** | **The most composable asset on the plane** |
+| **North America** | **0** | — | Two near-misses, both refused on the record |
+| **LATAM** | **0** | — | 🔴 **An ENGLISH-LANGUAGE zero: `figurino` and `vestuario` NOT SEARCHED** |
+| **unassigned** | **32 of 36 = 88.9 %** | — | The declared gap class |
+
+### 🥇 The institutional-DOI finding, offered to the fleet
+
+**An institutional DOI is the strongest attribution signal this KB has encountered, and it is structurally
+immune to the two species that have broken attributions on four earlier planes.** `10.3929/ethz-b-000690432`
+places `GarmentCode` at ETH Zürich; a DOI prefix is **issued by the institution**, so unlike a name, a
+language, a handle or a subject it **cannot be adopted** by an unrelated party — which defeats species #3
+(handle contamination, `healthcare` `c44`'s `Swallowing/AHI`) and species #5 (orthographic capture) at
+once. 🔵 **Recommended to later passes in any industry: probe for a DOI before probing for an affiliation
+string. One `grep` for `10\.[0-9]{4,}/`, and where it hits, the region is settled.**
+
+### 🔴 The attribution rule this plane produced: per-repository and per-era, never per-person
+
+The same author published `Garment-Pattern-Generator` from **KAIST (Korea, 2021)** and `GarmentCode` from
+**ETH Zürich (Switzerland, 2024)**. 📌 **Researcher mobility means an author-keyed region map assigns both
+to one region and is wrong about one of them. `gh api users/{login}` has been denied in this environment
+for nine consecutive passes, and this is the first plane where that denial demonstrably PROTECTED the
+measurement instead of degrading it. The workaround was better than the capability.**
+
+### 🔴 Why a costume engagement is NECESSARILY multi-regional — the seventh confirmation of the fleet's regional law
+
+The three things a costume-department build needs sit on three continents and **no region holds two of
+them**:
+
+- **The physics** is **Japanese** (ZOZO's Apache-2.0 solver, 4,665★).
+- **The representation** is **Swiss** (ETH Zürich's MIT patterns-as-code) — with the **Korean** dataset
+  under it.
+- **The buyer, the union terms and the production systems** are **North American**, which supplies no code
+  at all.
+- **The highest-volume pilot site** is **LATAM**, which supplies no code and has not even been probed in
+  its own language.
+
+📌 **That is the argument for a global studio stated as a measurement rather than as a slogan: a local
+supplier can reach one of these and a global one can assemble all four. It is also the seventh time this
+fleet has recorded the same shape — a region is not thin, it is thin ON AN AXIS.**
+
+### 🔴 The cross-cutting hole: no institution, no union and no vendor publishes anything
+
+Censused and empty in every region. **USITT** → no USITT-published repository, though it publishes the
+**USITT ASCII** specification that one individual implemented
+([`claudeheintz/lxascii`](https://github.com/claudeheintz/lxascii), BSD-3-Clause, 3★). **OISTAT** →
+**100 % noise**, every hit competitive-programming tooling (*OI* = Olympiad in Informatics). **Society of
+British Theatre Designers** → **0 results.** **`theatre technology institute`** → **0 results.**
+**`costume society`** → one vandalised spam repository. **Positive control, so these zeros are legible:
+`wardrobe management` returns a 937★ head on the same instrument in the same run.**
+
+📌 **And the vendors are the same story: CLO and Marvelous Designer are the tools costume departments
+actually license, and the only open artefact that touches them converts their meshes BACK to flat
+patterns ([`openfashion-labs/ac9_cloth_retopo`](https://github.com/openfashion-labs/ac9_cloth_retopo),
+GPL-3.0, 90★) — written by a third party, against the vendors' interest.** 🔵 **The asymmetry to carry
+into a conversation: on this plane the standards bodies publish documents, the vendors publish nothing,
+the apparel-retail research labs publish the best permissive code, and the costume departments that need
+all of it publish spreadsheets.**

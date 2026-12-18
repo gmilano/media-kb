@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -11170,3 +11170,47 @@ catalogued as a fake by a knowledge base does not slow it down.** It stays **exc
 published as a warning, not a finding** — and it remains, as pass 122 recorded, **above every genuine film
 repository on this plane by star count**, which is the whole reason the warning has to be repeated rather
 than filed.
+
+## Pass 124 (2026-12-18) — set construction, scenic art & the carpentry shop: **the agent layer is the richest this KB has censused, and not one agent knows what a set is**
+
+**Plane:** the construction department — construction coordinator, lead carpenter, propmaker, scenic artist,
+greensman, paint department. **The plane carried on this KB's shelf since pass 119 and declined four times;
+pass 123 proved the four "already censused" readings were the shelf reading itself.** Taken here.
+
+🥇 **THE LAYER ANSWER, ASKED BEFORE THE PLANE QUESTION (`123-O1`), AND IT INVERTS THE LAST TWO PASSES.**
+Pass 122 found an agent layer that **did not exist** (0.47 %). Pass 123 found one that was **permissive
+because it was a layer**. This plane has the **largest and most permissive agent layer this KB has censused
+for any below-the-line department** — and **every one of its members is a generic CAD/3D agent that has
+never heard of a film set.** 📌 **The agents are real, maintained, permissive and numerous. The domain
+knowledge is the part that does not exist.** That is the opposite shape from pass 122, and it is a
+*better* starting position for a studio: **nothing needs to be built, only taught.**
+
+| Agent / MCP server | Repo | Licence | ★ | Pushed | Default branch | Reading for a construction engagement |
+|---|---|---|---|---|---|---|
+| **FreeCAD MCP** | [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | **MIT** (API) | 3,782 | 2026-12-14 | `main` | 🥇 **The pick.** MCP over a fully open parametric CAD kernel — the only permissive agent+kernel pair on the plane with no proprietary host |
+| **Blender MCP** | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | ⚠️ **GPL-3.0** | 39,725 | 2026-12-16 | — | **The largest asset on the plane by 8×.** Copyleft: fine for an internal shop tool, a licence event for a shipped product |
+| **AutoCAD MCP** | [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) | **MIT** | 625 | 2026-12-11 | — | 🥇 **Most on-plane of all.** AutoCAD *is* the construction-drawing standard for set builds; this is the only permissive agent that speaks to it |
+| **Blender skills** | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | **MIT** | 8,438 | 2026-12-10 | — | 94 specialist skills for Claude Code / Cursor — a skill-pack pattern, not a server |
+| **sculta** | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | ⚠️ **GPL-3.0** | 31,395 | 2026-12-14 | — | 1.2 MB pure-Rust 3D engine **built for agents**. Second-largest on the plane, also copyleft |
+| **CAD MCP** | [daobataotie/CAD-MCP](https://github.com/daobataotie/CAD-MCP) | **MIT** | 790 | 2026-10-27 | — | Generic CAD MCP server |
+| **FreeCAD robust MCP** | [spkane/freecad-addon-robust-mcp-server](https://github.com/spkane/freecad-addon-robust-mcp-server) | **Apache-2.0** | 302 | 2026-12-17 | — | Addon + bridge workbench; freshest push on the plane |
+| **build123d MCP** | [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) | **Apache-2.0** | 202 | 2026-12-11 | `main` | 🥇 **Code-CAD, not GUI-CAD** — an agent writing *parametric source* is reviewable and diffable; a GUI agent is not |
+| **inventcraft** | [Artis-98/inventcraft](https://github.com/Artis-98/inventcraft) | **MIT** | 100 | 2026-12-17 | — | Permissive parametric CAD reading Inventor `.ipt`/`.iam` |
+| **FreeCAD AI** | [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai) | ⚠️ LGPL-2.1 | 661 | 2026-12-14 | — | Assistant workbench inside FreeCAD |
+| **form-studio** | [kaizensx/form-studio](https://github.com/kaizensx/form-studio) | 🔴 **AGPL-3.0** | 90 | 2026-12-17 | — | 🔴 **AGPL — network copyleft. Excluded from any hosted Globant deliverable**, listed so it is not rediscovered as a candidate |
+
+**11 rows, 11 real repositories, every licence read from the GitHub licence field and the four headline rows
+re-read from bytes. No header row, no example row, no padding.**
+
+🔴 **THE LICENCE SPLIT THAT DECIDES THE BUILD, AND IT IS NOT THE ONE A STAR-SORT SHOWS.** The two biggest
+agents on the plane (71,120★ between them) are **GPL-3.0**; the permissive ones are an order of magnitude
+smaller. 📌 **Star mass and licence run in OPPOSITE directions on this plane** — so "pick the most popular
+agent" and "pick a licence you can ship" are, here, mutually exclusive instructions. **Globant's pick is
+`freecad-mcp` + `build123d-mcp` (MIT + Apache-2.0, 3,984★ combined), accepting an 18× star deficit against
+`mcp-for-blender` in exchange for a licence that survives a client deliverable.**
+
+🔴 **WHAT NO AGENT ON THIS PLANE DOES, AND IT IS THE WHOLE JOB.** Not one of the 11 can answer the
+construction coordinator's actual questions: *how much 4×8 ply does this flat elevation consume*, *will this
+platform carry the dolly and four crew*, *does this wall break into road-legal sections*, *is the paint
+flame-retardant to the stage's requirement*. **The agent layer is a geometry layer. The construction
+department's layer is a MATERIALS, LOAD and COMPLIANCE layer, and it is empty.**

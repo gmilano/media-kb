@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -12143,3 +12143,50 @@ returns nothing: `marine coordinator in:name` **0**, `picture boat in:name` **2 
 `dive supervisor in:name` **2 both empty stubs**. 📌 **Second consecutive pass landing on a department with
 no software of its own** (pass 122: transportation). **That is no longer a discovery; it is becoming the
 expected shape of a below-the-line department, and the KB should now predict it rather than re-find it.**
+
+## Pass 124 (2026-12-18) — the set-construction fabrication stack: **MIT at the toy end, GPL at the working end, and the upstream is the unlicensed one**
+
+**Every licence below was read from BYTES** over `raw.githubusercontent.com` on the repository's **measured
+`default_branch`**, not from the API field alone. Where the two disagree, both are printed.
+
+| Repo | Licence by BYTES | API field | ★ | Pushed | Branch | Layer | Reading |
+|---|---|---|---|---|---|---|---|
+| [lairdubois/lairdubois-opencutlist-sketchup-extension](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension) | **GPL-3.0** (35,140 B) | GPL-3.0 | 645 | 2026-12-15 | `master` | cut list | 🥇 **The only maintained tool on earth that does the carpenter's actual job** — cut lists and cutting diagrams off a 3D model. 🔴 **And it is copyleft AND tethered to proprietary SketchUp** |
+| [build123d/build123d](https://github.com/build123d/build123d) | **Apache-2.0** (11,381 B) | Apache-2.0 | 4,163 | 2026-12-16 | `main` | code-CAD | 🥇 **The permissive spine.** Parametric geometry as reviewable Python |
+| [microsoft/maker.js](https://github.com/microsoft/maker.js) | **Apache-2.0** (11,345 B) | Apache-2.0 | 2,083 | 2026-12-11 | `master` | 2D→CNC | Drawings straight to laser/CNC/plotter paths |
+| [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | **Apache-2.0** (11,485 B, 4× `Apache License`) | 🔴 `NOASSERTION` | 6,327 | 2026-12-13 | `master` | code-CAD | 🥇 **NOASSERTION that is BENIGN** — the word `CadQuery` is prepended as a title line to an otherwise byte-intact Apache 2.0. **Safe. See `intel/trends.md`** |
+| [Jack000/SVGnest](https://github.com/Jack000/SVGnest) | **MIT** (1,075 B) | MIT | 2,633 | 2024-02-01 | `master` | nesting | ⚠️ **Stale 2.9 years.** Still the reference nesting implementation |
+| [fel88/DeepNestPort](https://github.com/fel88/DeepNestPort) | **MIT** (1,062 B) | MIT | 132 | 2026-01-05 | `master` | nesting | 🥇 **Byte-exact to the fleet's MIT constant.** C# port, maintained more recently than either upstream |
+| [deepnest-next/deepnest](https://github.com/deepnest-next/deepnest) | **MIT + referral** (1,366 B) | 🔴 `NOASSERTION` | 233 | 2026-11-22 | `main` | nesting | ⚠️ **233 B of excess is a REFERRAL**: `END OF MIT LICENSE` then "see folders/file headers for individual licenses" → `LICENSES.md`. **MIT at the root, unknown in the subtrees** |
+| [Jack000/Deepnest](https://github.com/Jack000/Deepnest) | 🔴 **NONE** (404 at `LICENSE`/`.txt`/`.md`/`COPYING`; `package.json` has **no** `license` field) | NONE | 1,204 | 2020-07-07 | `master` | nesting | 🔴 **1,204★ and legally unusable — all rights reserved by default.** **Use the fork, never the parent** |
+| [tamasmeszaros/libnest2d](https://github.com/tamasmeszaros/libnest2d) | ⚠️ **LGPL-3.0** (7,635 B) | LGPL-3.0 | 456 | 2024-05-03 | `master` | nesting | Library form; LGPL dynamic linking is workable |
+| [GridSpace/grid-apps](https://github.com/GridSpace/grid-apps) | 🔴 **NO LICENCE FILE** — MIT asserted **only** in `package.json` | MIT | 958 | 2026-12-09 | `master` | CAM | 🔴 **A FIFTH licence state** (see below). npm consumers see MIT; repo consumers see nothing |
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | ⚠️ **LGPL-2.1** (27,029 B) | LGPL-2.1 | 36,673 | 2026-12-17 | `main` | CAD kernel | The largest open CAD kernel; the agent layer's host |
+| [solvespace/solvespace](https://github.com/solvespace/solvespace) | ⚠️ **GPL-3.0** | GPL-3.0 | 4,297 | 2026-12-17 | `master` | CAD | Constraint solver, tiny footprint |
+| [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | 🔴 **Apache-2.0 + ENTERPRISE CARVE-OUT** (12,240 B) | 🔴 `NOASSERTION` | 870 | 2026-12-10 | `main` | AEC interop | 🔴 **NOASSERTION that is ADVERSE** — `packages/server/modules/gatekeeper/` and `.../workspaces/` are **Enterprise Edition, NOT Apache**. Read the directory list before vendoring |
+| [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | ⚠️ `COPYING` holds **GPL** text (32,472 B) | LGPL-3.0 | 3,079 | 2026-12-17 | 🔴 **`v0.9.0`** | BIM | ⚠️ **Default branch is a TAG-SHAPED name, not `main`/`master`** — healthcare `c45`'s debt 11 paid again. A consumer reading only `COPYING` concludes GPL |
+
+**14 rows, 14 existence-gated repositories, 13 licences read from bytes.** Minimum of 5 cleared nearly 3×.
+
+🥇🥇 **THE FIFTH LICENCE STATE, AND IT IS THE MOST DANGEROUS ONE YET BECAUSE IT LOOKS CLEANEST.**
+Pass 123 published four states (file present / file absent / prose-only with non-OSI riders / **file present,
+OSI text byte-intact, grant UNEXECUTED**). `GridSpace/grid-apps` is a fifth: **no licence file at any of six
+canonical names, no `README.md` at the probed case — and GitHub's API reports `MIT` with full confidence,
+sourced from `package.json`.** 📌 **A metadata-only census records this as a clean 958★ MIT CAM toolchain.
+A bytes census records that the repository contains no grant at all.** The npm registry and the git
+repository say different things about the same artefact.
+
+🔴 **AND THE README CASE CUTS BOTH WAYS, WHICH RETIRES A SHORTCUT.** `GridSpace/grid-apps` serves
+`readme.md` (200) and 404s `README.md`; `Jack000/Deepnest` serves `README.md` (200) and 404s `readme.md`.
+📌 **A case-fixed path probe produces a false 404 on roughly half of repositories, in both directions. Any
+"file absent" claim in this KB that rested on one spelling is unsound.** This pass caught its own instance
+of it mid-measurement.
+
+🥇 **THE SHAPE OF THE STACK, STATED SO IT CAN BE REFUTED: star mass and licence permissiveness run in
+OPPOSITE directions, and they do so at BOTH layers.** Agent layer: the two biggest are GPL-3.0 (71,120★)
+and the permissive picks total 3,984★. Fabrication layer: the only tool that does the real job is GPL-3.0
+and SketchUp-tethered, the unlicensed original outweighs its MIT fork 5.2× (1,204★ vs 233★), and the
+byte-clean MIT entry is the smallest thing in the table (132★). 📌 **On this plane, "most adopted" and
+"shippable" are never the same repository. Pass 123 found copyleft at the deployable layer and permissive
+at the composable layer; this plane replicates that split and adds the reason — the copyleft artefacts are
+the ones that bothered to finish the job.**

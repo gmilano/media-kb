@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -18264,3 +18264,98 @@ are **0★, unlicensed, and one has no description at all**. 📌 **An empty fie
 statutory role and a private vendor market is more likely to mean "this is sold as a service by people with
 boats" than "nobody thought of it". Sell the artefact (the compliant dive plan and safety brief), not the
 app.**
+
+## Pass 124 (2026-12-18) — set-construction recipes: **a permissive spine exists, the domain layer does not, and one recipe is a measurement fix**
+
+**Every repo named below was existence-gated and licence-read by bytes this pass. Where a component is
+copyleft or unlicensed it is marked, because the licence is the design constraint on this plane.**
+
+### `P124-1` — The build-compliance brief (the pattern this plane exists for)
+
+**The problem.** A construction coordinator must show that a set is braced for build / shoot / strike loads,
+that a 1.2 m × 3 m clear passage survives the dressing, and that shop noise controls are in place. Today
+that is a PDF checklist filled in by hand.
+
+**The wiring, all permissive:**
+1. **Geometry as source** — [`build123d/build123d`](https://github.com/build123d/build123d) (**Apache-2.0**,
+   4,163★). The set is *Python*, so every dimension is queryable and every agent edit is a reviewable diff.
+2. **Agent front end** — [`pzfreo/build123d-mcp`](https://github.com/pzfreo/build123d-mcp) (**Apache-2.0**,
+   202★) for authoring, or [`neka-nat/freecad-mcp`](https://github.com/neka-nat/freecad-mcp) (**MIT**,
+   3,782★) when the client's model is already a FreeCAD/STEP asset.
+3. **Clearance check** — compute the walkable envelope from the model and assert **≥1.2 m wide × 3 m high**
+   around the set and all emergency exits (Actsafe BC, `intel/market.md`).
+4. **Phase load cases** — three load sets, not one: construction, filming, demolition. Actsafe is explicit
+   that bracing must carry all three; **a single "in-service" load case is the error this step prevents.**
+5. **Output** — the Actsafe Construction & Demolition checklist, pre-filled, with the clearance envelope
+   and phase load cases attached.
+
+🔴 **Do NOT wire `OpenCutList` into a deliverable** (GPL-3.0 **and** a SketchUp plug-in): it is the reference
+for *what the output should contain*, not a component.
+🥇 **Why this is sellable: the requirements are NUMBERS (87 dBA, Class C, 1.2 m, 3 m, 1.2 m trench), the
+output is a NAMED ARTEFACT, and Tier C of `verticals/solutions.md` is measured empty across eight probes.**
+
+### `P124-2` — The materials take-off, and why it is a greenfield build rather than an integration
+
+**The gap.** No permissive tool turns a set model into a sheet-goods order. `OpenCutList` does it and cannot
+be shipped; `cutlistoptimizer` is proprietary.
+
+**The wiring:**
+1. `build123d` (Apache-2.0) → extract every panel as a 2D outline.
+2. **Nesting** — [`Jack000/SVGnest`](https://github.com/Jack000/SVGnest) (**MIT**, 2,633★, ⚠️ stale since
+   2024-02-01) or [`fel88/DeepNestPort`](https://github.com/fel88/DeepNestPort) (**MIT**, 132★, pushed
+   2026-01-05 — **the fresher of the two and byte-exact to the fleet's MIT licence constant**).
+   🔴 **NEVER [`Jack000/Deepnest`](https://github.com/Jack000/Deepnest)** — 1,204★ and **no licence grant
+   anywhere**, not in any of four canonical filenames and not in `package.json`. **Use
+   [`deepnest-next/deepnest`](https://github.com/deepnest-next/deepnest) (MIT at root) if a maintained
+   Deepnest is required — but read its `LICENSES.md`, because its licence file explicitly refers per-folder
+   terms elsewhere.**
+3. **Cut-path export** — [`microsoft/maker.js`](https://github.com/microsoft/maker.js) (**Apache-2.0**,
+   2,083★) for CNC/laser paths off the nested layout.
+4. **Output** — a 4×8 sheet count, an offcut map, and a per-flat bill of materials.
+
+📌 **Three permissive components, one greenfield join. The join is the billable part.**
+
+### `P124-3` — `phrase_gate_v11`: never publish a GitHub multi-word count again
+
+**Discovered by this pass failing its own prediction `124-P1`.** GitHub search has **no phrase operator**:
+`in:name` and `search/code` both treat a multi-word query as an **unordered bag of tokens**.
+
+```bash
+# WRONG — this number means nothing:
+gh api -X GET search/repositories -f q="set construction in:name" --jq '.total_count'   # 123
+
+# RIGHT — read before you count, and test order-sensitivity explicitly:
+gh api -X GET search/repositories -f q="set construction in:name" -f per_page=25 -f sort=stars \
+  --jq '.items[] | "\(.stargazers_count)★ \(.full_name) :: \(.description)"'            # 0/25 on-plane
+gh api -X GET search/repositories -f q="setconstruction in:name" --jq '.total_count'     # 0 — the real phrase
+```
+
+**Gate:** a multi-word count may be published **only** with (a) the top ≥10 hits read and classified, and
+(b) the concatenated single-token form reported beside it. **`set construction` 123 → `setconstruction` 0.**
+
+### `P124-4` — `exists_v2`: the two negative states of `repo:`
+
+```bash
+out=$(gh api -X GET search/repositories -f q="repo:$SLUG" -f per_page=1 --jq '.total_count' 2>&1); rc=$?
+# rc=0 && out=1  -> EXISTS
+# rc=0 && out=0  -> owner resolves, repo does not. Evidence of absence.
+# rc=1 (HTTP 422) -> EVIDENCE OF NOTHING. May be invented OR renamed.
+#                    MANDATORY: re-probe `<name> in:name` before writing any absence.
+```
+
+🔴 **Caught two renames this pass that a 422-as-absent reading would have published as false zeros:**
+`gumyr/build123d` → `build123d/build123d` (4,163★, Apache-2.0) and `ahujasid/blender-mcp` →
+`ahujasid/mcp-for-blender` (**39,725★ — the largest asset on the plane**).
+
+### `P124-5` — What NOT to build, from the zeros
+
+- 🔴 **Not a scene-shop ERP.** Eight probes measure Tier C empty, and the three union-adjacent artefacts that
+  exist are 0★ single-author scaffolding. **The craft does not buy software; price services.**
+- 🔴 **Not a standards product.** ESTA's TSP has been in task groups ~18 months and has published nothing on
+  this plane, and `esta tsp entertainment in:name` = **0**. **Third consecutive industry in which no union or
+  standards body publishes a single open repository.**
+- 🔴 **Not a Blender-centred deliverable** unless the client accepts **GPL-3.0**: the two largest agents on
+  this plane (`mcp-for-blender` 39,725★, `sculta` 31,395★) are copyleft, and **star mass and shippable
+  licence run in opposite directions at both layers.**
+- ⚠️ **Not APAC microdrama.** If the reported >95 % AI-generated share of 120,000+ Q1 2026 Chinese
+  microdramas is right, that tier has **no set to build.** Sell construction into the prestige tier.

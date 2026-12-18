@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -6306,3 +6306,55 @@ the production record — exists only as one MIT Claude skill with 1★
 ([travisoberlander/film-production-manager](https://github.com/travisoberlander/film-production-manager)).
 📌 **That is a greenfield build on a permissive base with a named regulatory artefact as its output. Price
 it as new build, not as integration.**
+
+## Pass 124 (2026-12-18) — the set-construction platform layer: **the drafting standard is proprietary, the one open tool is a plug-in to it, and the shop-management tier does not exist**
+
+**The question this file exists to answer — "what real system can we customise with AI on top?" — has three
+different answers on this plane, and one of them is "none".**
+
+### Tier A — the drafting platforms the department actually runs on (all proprietary)
+
+| Platform | Status | Role on the plane | AI/customisation surface |
+|---|---|---|---|
+| **AutoCAD** | 🔴 Proprietary | **The construction-drawing standard.** Set construction drawings ship as 2D AutoCAD | 🥇 **`U-C4N/Autocad-MCP` (MIT, 625★)** is the permissive agent bridge — see `agents/top.md` |
+| **SketchUp + LayOut** | 🔴 Proprietary | Covers most smaller builds; the art department's modelling default | 🥇 **`OpenCutList` (GPL-3.0, 645★)** is a SketchUp extension — the open tool is a *plug-in to a closed host* |
+| **Vectorworks Spotlight** | 🔴 Proprietary | Theatrical & event work: scenery and lighting plot in one document | No open agent bridge found |
+| **Rhino + Grasshopper** | 🔴 Proprietary | Parametric, fabrication-ready scenic geometry | Grasshopper is the parametric habit the open stack has to displace |
+
+### Tier B — the open platforms that can replace or flank Tier A
+
+| Platform | Repo | Licence (bytes) | ★ | Customisable with AI on top? |
+|---|---|---|---|---|
+| **FreeCAD** | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | ⚠️ LGPL-2.1 | 36,673 | 🥇 **Yes, and it is the only open host with a mature agent ecosystem** — 4 independent MCP servers censused |
+| **Blender** | [blender/blender](https://github.com/blender/blender) | ⚠️ GPL (API `NOASSERTION`) | 23,879 | Yes — `mcp-for-blender` (GPL-3.0, 39,725★), `blender-skills` (MIT, 8,438★) |
+| **build123d** | [build123d/build123d](https://github.com/build123d/build123d) | **Apache-2.0** | 4,163 | 🥇 **Yes, and it is the permissive one.** Code-CAD: the model IS source, so an agent's output is diffable and reviewable |
+| **Speckle** | [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | 🔴 Apache-2.0 **+ EE carve-out** | 870 | Partly — the collaboration/workspace modules are **not** Apache |
+| **IfcOpenShell** | [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | ⚠️ LGPL-3.0 | 3,079 | Yes, for anything that needs BIM/IFC interchange |
+
+### Tier C — shop management, scheduling, labour and materials budget
+
+🔴 **THIS TIER IS EMPTY, AND THE EMPTINESS IS MEASURED, NOT ASSUMED.** There is no Odoo, no OpenMRS, no
+Moodle for a scene shop. Measured this pass, every probe read rather than counted:
+
+| Probe | Count | What reading it showed |
+|---|---|---|
+| `set construction scheduling film` | **0** | True zero |
+| `art department film in:name` | **0** | True zero |
+| `theatre scenery software` | **0** | True zero |
+| `theatrical rigging open source` | **0** | True zero |
+| `stagecraft in:name` | 197 | 🔴 **Read top 12: ZERO are theatre stagecraft.** CI/CD "stage" pipelines, LLM slide tools, a Claude Code plugin, ticketing. One 3★ Unity theatre toy from 2021 |
+| `scenic in:name` | 1,796 | 🔴 **Read top 8: ZERO are scenic art.** A JAX vision library, Rails DB views, an Elixir UI framework, a gene-regulatory-network package (×3), an autonomous-driving scenario DSL |
+| `iatse in:name` | 26 | 🔴 **Read ALL 26: ZERO are union-published.** Ukrainian surnames (`Iatsenko`, `Iatsentyi`), `IATSeg` (image segmentation), `IATSearch`, student mockups. **Every one is 0★** |
+| `esta tsp entertainment in:name` | **0** | 🔴 The ANSI-accredited standards body for this industry publishes **nothing** |
+
+📌 **The three genuinely union-adjacent artefacts that do exist — an IATSE 478 member-tools repo, a Local 16
+stewards' payroll macro, a Local 856 work-activity logger — are 0★, unlicensed, single-author scaffolding.
+The craft's software exists only as individual members' private workarounds.** 🥇 **Third consecutive
+industry in which no union or standards body publishes a single open repository** (pass 123: marine;
+`healthcare c44`: IDDSI/ASHA/ESSD). **This is now a structural law of below-the-line work, not a finding.**
+
+🥇 **THE BUILD DECISION, IN ONE SENTENCE.** The only maintained tool that does the carpenter's real job
+(`OpenCutList`) is **GPL-3.0 inside a proprietary host**, so Globant cannot ship it and cannot extend it
+cleanly — **which makes the materials/cut-list/load tier the one genuinely greenfield, permissively-buildable
+opportunity on this plane**, with `build123d` (Apache-2.0) as the geometry spine and `SVGnest`/`DeepNestPort`
+(MIT) as the nesting engine. **Price it as new build on a permissive base, not as integration.**

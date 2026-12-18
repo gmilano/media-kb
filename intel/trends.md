@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -14570,3 +14570,136 @@ crew**, plus permitting with agencies such as the **USCG** and coordination with
 self-reported vendor marketing and independently unverified.** 📌 **No standards body, union or vendor on
 this plane publishes a single open repository — the same transversal hole `healthcare c44` recorded for
 IDDSI, ASHA and ESSD, now confirmed in a second industry.**
+
+### Trend 392 — 🥇🥇🥇 Noise series #181: **two industries spent three passes disputing a licence digest, and BOTH were right — the difference was one normalising rule**
+
+**The longest-running instrument dispute in this fleet is closed, and it is closed by showing that nobody
+was wrong.**
+
+| Pass | Published constant | Normaliser | Verdict here |
+|---|---|---|---|
+| `healthcare c44` | `1,020 B` / `b854c0b41057` | undocumented | — |
+| `healthcare c45` | **`1,032 B` / `7c9b48b52dec`** | strip the `^Copyright … YYYY` line | ✅ **Replicated byte-exact** on `fel88/DeepNestPort` |
+| `media` pass 123 | **`1,020 B` / `fe2a9817987f`** | reimplemented "from its published description" | ✅ **Replicated byte-exact** on two files |
+
+🔴 **Pass 123 accused itself of a reimplementation error. Measured here: there was no error.** Both digests
+are correct and they are **digests of two different normalisers that differ by exactly one rule** —
+whether the licence's **title line** is stripped along with the copyright line:
+
+```
+Jack000/SVGnest     copyright-strip →  1042 B / dcdd5bec314a  ||  copyright+title-strip → 1020 B / 162 w / fe2a9817987f
+fel88/DeepNestPort  copyright-strip →  1032 B / 7c9b48b52dec  ||  copyright+title-strip → 1020 B / 162 w / fe2a9817987f
+```
+
+🥇 **Under the two-strip normaliser both files collapse to `1020 B / 162 words / fe2a9817987f` — which is
+simultaneously pass 123's digest AND the fleet's long-inherited `1,020 B` constant.** The 10-byte,
+2-word residue that `healthcare c45`'s one-strip normaliser leaves is exactly
+`The MIT License (MIT)` (21 B, 4 words) minus `MIT License` (11 B, 2 words). **Verified by construction, not
+asserted.**
+
+📌 **THE LAW: `healthcare c45` found the copyright line was the variable inside the MIT text. It is the
+FIRST of two. The second is the title line, and it is why `1,020` and `1,032` are the same constant.**
+🥇 **This is the first time this KB has resolved a cross-industry disagreement by vindicating both parties
+rather than overturning one, and it only became visible because pass 124 was required by its own envelope
+(`124-P6`) to report length and digest as TWO claims instead of one "replication".**
+
+🔴 **The honest residue: `deepnest-next/deepnest` lands at `1,253 B / 183 w / e477640bd818` under the same
+normaliser and does NOT collapse.** That one is a genuine textual variant — 233 B of
+`END OF MIT LICENSE` banner plus a referral to per-folder `LICENSES.md` — **not a normaliser artefact.
+Reported beside the clean result so the constant is not oversold: 2 of 3 MIT files on this plane obey it.**
+
+### Trend 393 — 🥇🥇 Noise series #182: **`NOASSERTION` is not a verdict, and this pass holds the counterexample that proves it — in both directions, from one plane**
+
+`healthcare c45` proposed promoting "`NOASSERTION` → read the bytes" to a permanent rule, on the evidence
+of **three industries, zero times benign** (`legal 42` strong copyleft, `financial 41` AGPL+commercial,
+`c45` CC BY-NC-SA). **The rule survives. The generalisation attached to it does not.**
+
+| Repo | API field | Bytes say | Verdict |
+|---|---|---|---|
+| [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | `NOASSERTION` | **Apache-2.0, byte-intact** (11,485 B vs canonical 11,358; 4× `Apache License`, 2× `Version 2.0`) — the single word `CadQuery` is prepended as a title | ✅ **BENIGN. 6,327★ of permissive CAD misreported as unknown** |
+| [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | `NOASSERTION` | **Apache-2.0 + an Enterprise Edition carve-out**: `packages/server/modules/gatekeeper/` and `packages/server/modules/workspaces/` are **excluded** | 🔴 **ADVERSE. The collaboration tier is not Apache** |
+
+🥇 **Same metadata string, opposite conclusions, one pass, one plane.** 📌 **`NOASSERTION` carries NO
+information about direction — it means only "GitHub's classifier declined", and a classifier declines as
+readily for a prepended word as for a revoked grant. The instruction that survives is "read the bytes"; the
+instruction "expect the worst" is now refuted by a 6,327★ counterexample.** **Four industries, four passes,
+and the fourth is the one that breaks the streak — which is exactly when a streak should be tested.**
+
+### Trend 394 — 🥇🥇🥇 Noise series #183: **GitHub search has no phrase operator, and this KB has been publishing token-conjunction counts as phrase counts for 124 passes**
+
+🔴 **The single largest measurement defect found this pass, and it touches every count this KB has ever
+published from `in:name` or `search/code`.**
+
+Sealed prediction `124-P1` was "`set construction in:name` = 0". **Measured: 123.** The prediction FAILED —
+and **reading the hits (`123-O2`) showed the count was never measuring the phrase at all.**
+
+| Mechanism | Evidence from the top 25 |
+|---|---|
+| 🥇 **Token ORDER-INSENSITIVITY — the dominant one** | `set construction` ≡ `construction set`: `lmaydev/OpenConstructionSet` (Kenshi modding SDK), `shadeMe/Construction-Set-Extender` (Oblivion), `ihmcrobotics/simulation-construction-set` (robotics), `zoltan-dulac/Matrix-Construction-Set` (CSS), `geon/bb-construction-set`, `seamusjr/bookmarklet-construction-set`, `CountZer0/PipelineConstructionSet` |
+| **`data set construction`** | `andreatozzi99/DataSetConstruction`, and five `QQ767172261/*` construction-site CV **datasets** — doubly contaminated: construction site AND dataset |
+| **Mathematical / financial `set`** | `A-CONSTRUCTION-OF-KAKEYA-SETS-IN-ARBITRARY-DIMENSION`, `...SET50-Annual-Reports` (Thai stock index) |
+
+**Controls that rule out instrument failure:** `cnc in:name` 20,453 · `nesting` 2,654 · `woodworking` 864 ·
+`cutlist` 327 · `stagecraft` 197. **And the exclusion test is decisive: `set construction in:name NOT dataset`
+= 120 — removing `dataset` removed 3 of 123.** The contamination is not datasets; **it is word order.**
+
+🔴 **The same defect is in `search/code`, and there it is catastrophic:** `NFPA 140` → **209,152**,
+`load bearing scenery` → **122,368**, `sheet goods nesting` → **55,842**. **These are AND-conjunctions over
+the whole index, not phrase matches.** 📌 **`healthcare c45` paid `search/code` as "the only channel that
+sees the norm layer" — true of its READ hits, and worthless of its COUNTS. The channel stays; its numbers
+must never be published as evidence of prevalence again.**
+
+🥇 **THE LAW, and it supersedes three passes of narrower rules: GitHub search treats a multi-word query as
+an UNORDERED BAG OF TOKENS, in `in:name` and in `search/code` alike. A multi-word count is therefore a
+measurement of nothing. Only read hits are information.** **`124-P1` is scored a FAIL and the correction is
+worth more than the hit would have been.**
+
+### Trend 395 — 🥇 Noise series #184: **`repo:owner/name` has TWO negative states and one of them lies — and this pass caught it hiding a 39,725★ asset**
+
+The fleet's standing existence gate is "`repo:owner/name` verifies existence with `total_count == 1`".
+**Measured with positive and negative controls: the positive branch is sound and the negative branch has two
+distinct states that mean different things.**
+
+| Query | Result | Truth |
+|---|---|---|
+| `repo:FreeCAD/FreeCAD` | `total_count: 1` | Real ✅ |
+| `repo:Ultimaker/libnest2d` | **`total_count: 0`** | Owner resolves, repo does not |
+| `repo:gmilano/this-repo-does-not-exist-124` (invented control) | 🔴 **HTTP 422** | Does not exist |
+| `repo:gumyr/build123d` | 🔴 **HTTP 422** | 🥇 **EXISTS — renamed to `build123d/build123d`, 4,163★, Apache-2.0, pushed 2026-12-16** |
+| `repo:ahujasid/blender-mcp` | 🔴 **HTTP 422** | 🥇 **EXISTS — renamed to `ahujasid/mcp-for-blender`, 39,725★** |
+
+🔴 **An invented slug and a RENAMED slug return the identical HTTP 422.** 📌 **A pass that read 422 as
+"ABSENT" would have published two false zeros this pass, one of them on the single largest asset of the
+plane and the other on its permissive CAD spine.** 🥇 **RULE: `total_count: 0` is evidence of absence;
+HTTP 422 is evidence of NOTHING and obliges a `{name} in:name` re-probe before any absence is written.**
+**Same error of form as the three this fleet has already retired — `curl -sI`'s 403, the Apache constant,
+the `-w` recount: generalising on the wrong axis.**
+
+### Trend 396 — Noise series #185: **the boring contaminant wins again, three times in one pass, exactly as `healthcare c45` ordered**
+
+`healthcare c45` closed with a direct instruction: *"`media` must seal the BORING mechanism and leave the
+elegant one as the alternative, not the reverse."* **Followed, and it paid three times:**
+
+| Token | Expected (elegant) | **Measured (boring)** |
+|---|---|---|
+| `lumber` | timber-trade jargon | 🔴 **`lumber` ⊂ `plumber`** — `pdfplumber` ×5, `hasielhassan/PlumberManager` ×1. **6 hits, 0 about timber** |
+| `stagecraft` | theatre craft | 🔴 **the SOFTWARE sense of "stage"** — CI/CD stage pipelines, an 18-stage dev pipeline, LLM slide decks. **Read 12, 0 about theatre** |
+| `iatse` | the union | 🔴 **Ukrainian surname transliteration** — `Iatsenko`, `Iatsentyi` — plus `IATSeg`, `IATSearch`. **Read 26, 0 union-published** |
+| `scenic` | scenic art | 🔴 **five unrelated technical senses** — JAX vision, Rails views, Elixir UI, gene regulatory networks, an AV scenario DSL |
+
+📌 **Not one of the four was poisoned by a clever homonym. Substring-inside-an-ordinary-word, the software
+industry's own metaphor, and a surname. 🥇 `stagecraft` is the sharper case: the token was captured by the
+vocabulary of the very industry doing the measuring — the same self-poisoning family as pass 123's `diver`
+→ `divergence`.** **Unusable-token list extended: `lumber`, `stagecraft`, `scenic`, `iatse`, `set construction`.**
+
+### Trend 397 — Noise series #186: **the agent layer is large, permissive and domain-blind — the inverse of pass 122, and a better starting position**
+
+Pass 122 measured an agent layer that did not exist (0.47 %). This plane has **11 real, maintained agents**,
+and the richest MCP ecosystem this KB has censused for any below-the-line department. 🔴 **And not one of
+them knows what a film set is.** They are generic CAD/3D agents: FreeCAD ×4, Blender ×2, AutoCAD ×1,
+code-CAD ×2, generic ×2.
+
+🥇 **THE SHAPE, AND IT IS THE OPPOSITE OF A GAP: the tooling is done and the DOMAIN is missing.** For a
+studio engagement that is the cheaper of the two failures — **nothing needs to be built, only taught.**
+📌 **But the taught part is not geometry. It is materials take-off, structural load and flame-spread
+compliance, and `verticals/solutions.md` Tier C measures that tier at empty with eight probes.**

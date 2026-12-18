@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -4251,6 +4251,48 @@ hazard-survey generation anchored to Actsafe #15, as a production-services add-o
 Pacific-Northwest shoot. ❌ **Do not sell** US federal compliance on this plane: there is no federal screen
 water standard to be compliant with, and a client's counsel will say so.
 
+
+### Pass 124 (2026-12-18) — the set-construction, scenic-art & carpentry-shop layer in North America: **Canada holds the craft-specific instrument for the SECOND consecutive plane, and the US holds only generic construction law**
+
+**Key players — the institutions, since no vendor on this plane publishes software.** IATSE **Local 44**
+(Affiliated Property Craftspersons, LA) and **Local 52** (Studio Mechanics, NY) hold the craft jurisdictions;
+**ESTA**'s Technical Standards Program is **the only ANSI-accredited standards program for the entertainment
+technology industry**; **Actsafe Safety Association** and **WorkSafeBC** hold British Columbia.
+
+**The regulatory axis is occupational safety, confirming `124-P7` — and it is generic construction law
+applied to film, with ONE entertainment-specific exception.**
+
+| Instrument | Where | What it actually requires | Status |
+|---|---|---|---|
+| 🥇 **Actsafe BC — Carpentry department page** | 🇨🇦 British Columbia | **Film carpentry shops average ~87 dBA; Class C hearing protection recommended** | 🥇 **The only CRAFT-SPECIFIC written instrument found on this plane in any region** |
+| 🥇 **Actsafe BC — Construction & Demolition fact sheet** | 🇨🇦 BC | Sets **braced to carry loads applied during construction, filming AND demolition**; a clear lit passage **≥1.2 m wide × 3 m high** around the set and emergency exits; cable mats over crossing hoses/cables | Reported from Actsafe; **undated in the result, so treat the revision date as unverified** |
+| **BC General Safety Guidelines / MP Primer** | 🇨🇦 BC | No overloading scaffolds, no climbing cross-braces, **three points of contact**; ladders on firm level base; **a qualified worker — "usually the construction coordinator or key grip" — supervises erection**; **trench >4 ft (1.2 m)** requires the Production Safety Representative and a trained competent person for shoring | Reported |
+| **OSHA 10** | 🇺🇸 | **Local 52 vesting requires a valid OSHA 10 card, defined as no more than three years past issue** | Reported from Local 52's own vesting document |
+| **Local 52 Majors Agreement safety language** | 🇺🇸 NY | "Ladders shall be provided or erected when necessary for access to and from platforms"; employer weighs **crew size, proximity of emergency medical care, type of equipment and tools, and whether the construction requires work at elevations** | 🔴 **The text located is the 2018 agreement — may have been superseded. NOT verified as current** |
+| **ESTA TSP / ANSI** | 🇺🇸 cross-border | ESTA, IATSE locals nationwide, vendors, insurers and educators have been **in task groups for ~18 months drafting a set of safety standards** | 🔴 **In drafting. No published standard for set construction located, and ESTA publishes ZERO open repositories** |
+
+🥇🥇 **THE REPLICATION THAT MATTERS, AND IT IS THE SECOND IN TWO PASSES.** Pass 123 found that North
+America's only film-specific instrument on the marine plane was **Canadian (Actsafe BC)**, inverting the
+fleet's standing "NA holds the regulatory instrument = the USA" pattern. **Pass 124 replicates it on an
+unrelated plane: Actsafe maintains a dedicated Carpentry department page and a Construction & Demolition
+fact sheet, while the US contribution is OSHA 10 — a generic construction card — plus a standard still in
+committee.** 📌 **Two planes, two passes, same inversion. This is no longer an anomaly: within North
+America, the craft-specific written instrument for below-the-line work is produced in British Columbia, and
+the United States supplies general construction law plus collective-bargaining clauses.**
+**`124-P5` HIT: Canada was re-measured, not re-declared absent (`123-O3`), and it produced the headline.**
+
+**Market context (industry-level, not plane-level — stated so the two are not confused).** Duke's Tech
+Policy Lab reports **LA County production jobs down over 35 % from October 2022 to February 2026**; the
+Academy has introduced a rule on AI aimed at encouraging human authorship. 🔴 **Neither is specific to
+construction, and no construction-department headcount, wage or shop-capacity figure was located for any
+North American jurisdiction. That is a measurement gap, not an absence of activity.**
+
+**Opportunity — and it is priced off the Canadian instrument, not the American one.** The Actsafe
+requirements are **quantified and therefore automatable**: 87 dBA, Class C protection, 1.2 m × 3 m clear
+passage, load cases for three distinct phases (build / shoot / strike), trench depth 1.2 m. 🥇 **A
+build-compliance brief that reads a set model and emits the Actsafe checklist with the clearance envelope
+and phase load cases is a concrete deliverable with a named artefact as output.** **Price it as greenfield
+on a permissive base (`build123d` Apache-2.0), because Tier C of `verticals/solutions.md` is empty.**
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -8989,6 +9031,49 @@ of every UK water shoot. ✅ **Sell** a vessel-compliance register joined to the
 ❌ **Do not sell** a "UK filming-on-water compliance product": there is no instrument to anchor it to, and
 this pass looked.
 
+
+### Pass 124 (2026-12-18) — the set-construction, scenic-art & carpentry-shop layer in EMEA: **the region governs the AI question and is SILENT on the craft, and the silence is this pass's honest gap**
+
+**Measured and reported as a gap, because silence must not be allowed to look like coverage.**
+🔴 **Four searches returned NO EMEA instrument, standard, guideline or trade body specific to set
+construction, scenic art or carpentry in film.** No EMEA analogue of Actsafe BC's carpentry page was found;
+no EU or national scenery-construction standard was located; no European scenic-trades body publishes an
+open repository. 📌 **This is an INFORMED gap: the searches ran and returned nothing on-plane. It is not
+evidence that no such instrument exists — EMEA construction safety is governed by national OSH law that a
+plane-level search does not reach. The next pass on this plane should probe national OSH codes directly
+rather than re-running film-sector queries.**
+
+**What EMEA does hold is the AI layer, and it holds it harder than any other region.**
+
+| Instrument | Date | Content | Status |
+|---|---|---|---|
+| **EU AI Act, Article 50** | **Transparency/labelling duties fully applicable 2 August 2026** | Transparent labelling of AI-generated content — reaches film production directly | 🔴 **Reported via Reed Smith, NOT read from primary source** |
+| **AI Omnibus** | **In force 27 July 2026** | Amends the Article 50 regime | 🔴 **Reported. Reed Smith itself advises checking dates against the official text** |
+| **ACT (broadcasters) issue paper** | June 2026 | Pushes back on blanket measures such as **mandatory labelling of genAI content** | Published position paper |
+| **Creator coalition objection** | 2026 | Writers, performers, producers and publishers warn **Europe's AI Act is not properly protecting copyright** | Reported |
+
+🔴 **`eur-lex.europa.eu` was NOT read — and this pass does not pre-register reading it.** Pass 122 and
+pass 123 both carried "read the primary text" as a debt, and `healthcare c45` recorded **25 consecutive
+passes** of the same network-policy refusal across `eur-lex`, `planalto` and `gov.br`. **Pass 123's debt 7
+ruled this an ENVIRONMENT SETTING, not a research task.** 📌 **Honoured here: every EMEA date above is
+marked "reported", the primary-source read is NOT listed as a debt for pass 125, and the instruction to stop
+pre-registering it is carried forward. An unpayable debt re-registered for a fourth pass is a lie about what
+the next pass can do.**
+
+**Adoption.** The European Commission's Futurium outlook states adoption of AI tools **is rising but uptake
+remains uneven** across audiovisual and media. Akamai's 2026 report notes Eurostat puts information-and-
+communication companies, which include media, **significantly above other sectors**. One Spanish AI-driven
+feature reportedly cost **under $230,000, largely AI subscriptions**. 🔴 **No EMEA-wide adoption figure for
+film and TV production specifically was located; the only granular 2026 data this KB has is DACH/Nordic
+(`healthcare c45`'s note). Not an absence — a measurement gap.**
+
+**Opportunity.** EMEA is where an **AI-use disclosure trail** on a construction deliverable becomes a
+compliance artefact rather than a nicety: if an agent generates a set's geometry or a cut list, Article 50's
+labelling regime is the reason the provenance has to be recorded. 🥇 **The sellable artefact is the
+agent-authored construction drawing WITH its generation trail attached — and `build123d` (Apache-2.0) makes
+that trail trivial, because the model is source code and the agent's contribution is a reviewable diff.**
+**That is a genuine EMEA-specific argument for code-CAD over GUI-CAD, and it is the one regional insight
+this pass can defend.**
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -13807,6 +13892,47 @@ stubs**, so nothing open addresses it. ✅ **Sell:** AS/NZS 2299.4 dive-plan and
 wired to `P123-1`, into Australian and NZ service productions. ⚠️ **Read the current standard before
 quoting it** — this pass read descriptions of it, not the text.
 
+
+### Pass 124 (2026-12-18) — the set-construction, scenic-art & carpentry-shop layer in APAC: **the region is dismantling the demand for physical sets faster than anyone is regulating how to build them**
+
+🔴 **No APAC instrument specific to set construction, scenic art or carpentry was located.** Pass 123 found
+APAC holding the real instrument on the marine plane (**AS/NZS 2299.4**); **the equivalent Australian or
+New Zealand scenery-construction standard was NOT probed this pass and is NOT claimed either way.** 📌 **An
+informed gap with a named next step: `AS/NZS` scenery and temporary-structure standards are the first thing
+pass 125 should probe if it returns to this plane.**
+
+**What APAC holds instead is the demand-side shock, and it is the largest number on this plane.**
+
+| Finding | Figure | Source quality |
+|---|---|---|
+| 🥇 **Chinese microdramas AI-generated** | **over 95 % of the 120,000+ released in Q1 2026** | 🔴 **Chinese state media, via Fortune. NOT verified against a primary source — and the single most consequential number in this file if true** |
+| **Hengdian** (China's film hub) | Studios reportedly **going quiet** as production shifts to AI-generated short drama | Reported |
+| **MPA estimate, APAC ex-China** | **$9–15 bn annually** in P&L improvement by 2031, **production efficiency the largest share** | 🔴 Reported; MPA figures flagged by the source as needing verification |
+| **Hong Kong Filmart 2026** | Lineup **heavily AI-focused**; organisers promoting AI adoption and creator/technologist collaboration | Reported |
+| **Japan / India / Korea** | **Governance-led** adoption in Japan; creative expansion across India and Korea | Reported, no figures |
+| **ASEAN** | Policymakers **recognise the need for regional cooperation in media regulation, but progress is slow** | ASEAN policy brief |
+| **Copyright** | A Chinese AI video firm agreed to **strengthen copyright safeguards** on its video/image models under an AI copyright truce with the MPA | Reported |
+
+🥇🥇 **THE READING THAT MATTERS FOR A CONSTRUCTION ENGAGEMENT, AND IT IS UNCOMFORTABLE.** Every other region
+on this plane raises questions about how to build sets more safely or more cheaply. **APAC raises whether
+the set gets built at all.** If over 95 % of 120,000 microdramas are AI-generated and Hengdian's stages are
+idling, the construction department on that production volume is **not being optimised — it is being
+removed.** 📌 **This is the first plane in this KB where one region's trend line points at the plane's
+EXISTENCE rather than its efficiency.** 🔴 **And it rests on one state-media statistic this pass could not
+verify, so it is written as the conditional it is.**
+
+**The distinction that keeps this honest:** microdrama is a *format* with no set to build; prestige film and
+television in Japan, Korea and Australia still build physically, and the MPA's "production efficiency"
+framing explicitly assumes production continues. **Both things are true at once, on different tiers of the
+same regional market.** 🥇 **For Globant, APAC therefore splits into two opposite engagements — a
+virtual-production/AI-content engagement where the shop is disappearing, and a conventional construction
+engagement in the prestige tier where it is not. Selling the wrong one into the wrong tier is the error this
+block exists to prevent.**
+
+🔴 **Gaps, named.** No APAC construction-safety instrument. No set-construction labour or shop-capacity
+figures for any APAC country. No Indian, Australian or Indonesian plane-level data — **the same four-country
+absence `healthcare c45` recorded, now replicated on an unrelated plane, which makes it a property of this
+KB's APAC search strategy rather than of the planes.**
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -18760,6 +18886,45 @@ contingency plan priced against the revocation clause**. ❌ **Do not sell** AS/
 here: **there is no local instrument to anchor it to**, and quoting a foreign standard as if it bound a
 Brazilian shoot would be wrong.
 
+
+### Pass 124 (2026-12-18) — the set-construction, scenic-art & carpentry-shop layer in LATAM: **the region legislated the AI question first and the craft not at all, and every finding here is industry-level**
+
+🔴 **STATED PLAINLY BEFORE ANYTHING ELSE: no LATAM instrument, guideline, standard or trade body specific to
+set construction, scenic art or carpentry was located.** Every finding below is **industry-level** and
+would be equally true of any department. 📌 **This is the honest shape of this block, and it is reported
+rather than padded: the region has moved earlier and harder than any other on AI in audiovisual work, and
+has published nothing this pass could find about how scenery is built.**
+
+| Instrument | Date | Content | Status |
+|---|---|---|---|
+| 🥇 **Mexico — Federal Law on Cinema and Audiovisual** | **published 22 May 2026** | New framework replacing the 1992 regime; regulatory obligations for VOD platforms; reported **10 % screen quota**, mandatory streaming visibility, **AI-related labour protections**, progressive public funding, and annual federal support replacing the incentives lost in the 2020 repeal | 🔴 **Reported, not read.** Source itself advises confirming against the **Diario Oficial** |
+| **Mexico — LFDA + LFT amendments** | **reported published 14 May 2026** | **Mexico's first sector-specific AI regulation.** Excludes AI-related uses from the rights automatically granted by audiovisual production contracts → **separate written agreements required** | 🔴 **Publication status CONFLICTS across sources** — one reports it published, Latin Lawyer describes it as proposed and pending in early 2026. **Unresolved, and flagged rather than picked** |
+| **Mexico — AI in dubbing** | 2026 | The film law limits AI in dubbing, reportedly pressuring Netflix, Prime Video and ViX; stated motive is **preserving linguistic identity** and strengthening the national industry | Reported (Expansión) |
+| **Colombia** | FICCI 2026 | **No clear AI rules.** Panel speakers said Colombia **cannot afford to delay** regulation; a future business-friendly tax-incentive reform for cultural industries is flagged | Reported |
+| **Regional** | 2026 | **No LATAM country has a mature, harmonised AI regime.** Brazil, Argentina, Chile, Colombia and Costa Rica each advancing separate frameworks → **divergent requirements per jurisdiction** | Reported |
+
+🥇 **THE ONE PLANE-RELEVANT INFERENCE, AND IT IS LABOUR LAW, NOT SAFETY LAW.** Mexico's amendments reach the
+**Federal Labour Law (LFT)**, not just copyright — and they work by **removing AI uses from the bundle of
+rights a production contract automatically conveys.** 📌 **Applied to this plane that is unusually concrete:
+if an agent generates a scenic artist's backing or a propmaker's pattern, the contract that hired that
+craftsperson does NOT automatically convey the AI-related use. A separate written agreement is required.**
+🥇 **That makes Mexico the only jurisdiction in this file where the agent layer of `agents/top.md` creates a
+documented CONTRACTING obligation rather than a disclosure obligation — and contracting obligations are
+billable work.**
+
+🔴 **The gap, measured and not smoothed over.** Nothing located for **Brazil, Argentina, Chile or Peru** at
+plane level — the regional searches returned **almost exclusively Mexico**, where `healthcare c45`'s LATAM
+searches returned almost exclusively Brazil. 📌 **Two passes, two industries, two different single-country
+monocultures. That is a property of the SEARCH, not of the region: the query language and phrasing select
+one country and silence the rest.** **Pass 125 should run the LATAM probe per-country by name rather than
+regionally, and this pass states that it did not.**
+
+**Opportunity.** Mexico's screen quota plus annual federal support plus restored incentives means
+**physical production volume in Mexico is being deliberately increased by statute at the same moment APAC's
+is being hollowed out** — the two regions of this file point in opposite directions. 🥇 **A construction
+engagement is better placed in Mexico in 2026 than in any other market this pass measured, and the sellable
+artefact is the AI-use contracting trail the LFT amendments require, bolted to the same permissive code-CAD
+spine (`build123d`, Apache-2.0) recommended for EMEA.** **One build, two regional compliance skins.**
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI

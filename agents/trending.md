@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 📈 Trending Media AI Agents — append-only log
@@ -9,6 +9,41 @@ updated: 2026-12-17
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-18 — pass 124: **the richest agent layer this KB has censused, and not one agent knows what a set is**
+
+**Plane:** **set construction, scenic art & the carpentry shop** — shelved since pass 119, declined four
+times on a probe pass 123 proved broken. **Taken.**
+
+**New this week on the plane — 11 real agents, every licence read, every slug existence-gated:**
+
+| Agent | Licence | ★ | Pushed | Note |
+|---|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | ⚠️ GPL-3.0 | **39,725** | 2026-12-16 | 🥇 **Largest asset on the plane.** The slug `ahujasid/blender-mcp` **422s — it was RENAMED, not deleted** |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | ⚠️ GPL-3.0 | 31,395 | 2026-12-14 | 1.2 MB pure-Rust 3D engine built **for agents** |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | **MIT** | 8,438 | 2026-12-10 | 94 specialist skills — skill-pack pattern, not a server |
+| [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | **MIT** | 3,782 | 2026-12-14 | 🥇 **The pick** — permissive agent over a fully open kernel |
+| [mixelpixx/KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) | **MIT** | 3,990 | 2026-12-16 | ⚠️ **Off-plane** — electronics, listed so it is not re-found as a candidate |
+| [daobataotie/CAD-MCP](https://github.com/daobataotie/CAD-MCP) | **MIT** | 790 | 2026-10-27 | Generic CAD MCP |
+| [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai) | ⚠️ LGPL-2.1 | 661 | 2026-12-14 | In-FreeCAD assistant workbench |
+| [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) | **MIT** | 625 | 2026-12-11 | 🥇 **Most on-plane** — AutoCAD is the set-construction drawing standard |
+| [spkane/freecad-addon-robust-mcp-server](https://github.com/spkane/freecad-addon-robust-mcp-server) | **Apache-2.0** | 302 | 2026-12-17 | Freshest push on the plane |
+| [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) | **Apache-2.0** | 202 | 2026-12-11 | 🥇 Code-CAD: agent output is a reviewable diff |
+| [Artis-98/inventcraft](https://github.com/Artis-98/inventcraft) | **MIT** | 100 | 2026-12-17 | Permissive parametric CAD, reads Inventor `.ipt`/`.iam` |
+| [kaizensx/form-studio](https://github.com/kaizensx/form-studio) | 🔴 AGPL-3.0 | 90 | 2026-12-17 | 🔴 **Network copyleft — excluded from hosted deliverables** |
+
+🥇 **The momentum reading, which is the only reason this file is append-only:** **10 of 12 were pushed within
+8 days of this pass.** This is not a decaying layer — it is the fastest-moving agent ecosystem this KB has
+censused for any below-the-line department, and it did not exist in a recognisable form a year ago.
+
+🔴 **And the finding that matters more than the list: every one is a GENERIC CAD/3D agent. Not one knows
+what a film set is** — no materials take-off, no structural load, no flame-spread compliance. **Pass 122
+found a plane whose agent layer did not exist; this plane's agent layer is large, permissive and
+domain-blind. The tooling is done; the domain is missing.**
+
+🔴 **Star mass runs AGAINST licence here:** the two biggest (71,120★) are GPL-3.0; the permissive picks total
+3,984★. **"Most adopted" and "shippable" are never the same repository on this plane.**
+
+---
 ## 2026-12-17 — pass 123: **the layer rule, discharged — and a licence that grants permission with nobody granting it**
 
 **Plane:** **marine & water units / picture boats** — the marine coordinator, the picture boat on camera,

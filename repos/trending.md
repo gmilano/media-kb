@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -10,6 +10,49 @@ updated: 2026-12-17
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-18 — pass 124: **a 123-hit count that measured nothing, and a 39,725★ repo hiding behind an HTTP 422**
+
+**Plane:** set construction, scenic art & the carpentry shop. **Census stated so it can be refuted:** 14
+fabrication/CAD repositories existence-gated via `repo:owner/name`, **13 licences read from BYTES** over
+`raw.githubusercontent.com` on each repository's **measured `default_branch`**, plus 8 emptiness probes with
+every non-zero hit **read, not counted**.
+
+**Freshest on the plane this week** (pushed within 10 days of this pass):
+
+| Repo | Licence (bytes) | ★ | Pushed | Branch |
+|---|---|---|---|---|
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | ⚠️ LGPL-2.1 (27,029 B) | 36,673 | 2026-12-17 | `main` |
+| [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | **Apache-2.0** (11,485 B) — API says `NOASSERTION` | 6,327 | 2026-12-13 | `master` |
+| [solvespace/solvespace](https://github.com/solvespace/solvespace) | ⚠️ GPL-3.0 | 4,297 | 2026-12-17 | `master` |
+| [build123d/build123d](https://github.com/build123d/build123d) | **Apache-2.0** (11,381 B) | 4,163 | 2026-12-16 | `main` |
+| [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | ⚠️ `COPYING` is GPL text (32,472 B); API LGPL-3.0 | 3,079 | 2026-12-17 | 🔴 `v0.9.0` |
+| [microsoft/maker.js](https://github.com/microsoft/maker.js) | **Apache-2.0** (11,345 B) | 2,083 | 2026-12-11 | `master` |
+| [GridSpace/grid-apps](https://github.com/GridSpace/grid-apps) | 🔴 **NO LICENCE FILE** — MIT only in `package.json` | 958 | 2026-12-09 | `master` |
+| [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | 🔴 Apache-2.0 **+ EE carve-out** (12,240 B) | 870 | 2026-12-10 | `main` |
+| [lairdubois/…-opencutlist-…](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension) | ⚠️ GPL-3.0 (35,140 B) | 645 | 2026-12-15 | `master` |
+| [deepnest-next/deepnest](https://github.com/deepnest-next/deepnest) | **MIT + referral** (1,366 B) | 233 | 2026-11-22 | `main` |
+
+**Stale but still the reference:** [`Jack000/SVGnest`](https://github.com/Jack000/SVGnest) (MIT, 2,633★,
+**2024-02-01 — 2.9 years**) · [`tamasmeszaros/libnest2d`](https://github.com/tamasmeszaros/libnest2d)
+(LGPL-3.0, 456★, 2024-05-03) · [`Jack000/Deepnest`](https://github.com/Jack000/Deepnest) (🔴 **no licence
+grant**, 1,204★, **2020-07-07**).
+
+🥇 **Two instrument corrections this census forced, both published with the numbers rather than after them:**
+
+1. 🔴 **`repo:` has TWO negative states and one lies.** `repo:gumyr/build123d` and
+   `repo:ahujasid/blender-mcp` both return **HTTP 422** — the *identical* response an invented control slug
+   returns — **yet both exist under new names** (`build123d/build123d` 4,163★; `ahujasid/mcp-for-blender`
+   **39,725★**). `total_count: 0` is evidence of absence; **422 is evidence of nothing.**
+2. 🔴 **A `README.md` probe is case-unsafe in BOTH directions.** `GridSpace/grid-apps` serves `readme.md`
+   and 404s `README.md`; `Jack000/Deepnest` serves `README.md` and 404s `readme.md`. **Any "file absent"
+   claim resting on one spelling is unsound** — this pass caught its own instance mid-measurement.
+
+🔴 **The census's own honest limit:** no repository in this table is placed by region. `gh api users/{login}`
+is **still refused — 10th consecutive pass — and the refusal is explicit about SCOPE** (`sessions are bound
+to their configured…`), not a 403 or 404. **Owner geography is not measurable in this environment, so no
+regional attribution is claimed for any repository above.**
+
+---
 ## 2026-12-17 — pass 123: **146 repos, 1,560★, and the two biggest assets on the plane were not in the sample**
 
 **Plane:** marine & water units / picture boats. **Census stated so it can be refuted:** seven

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -14703,3 +14703,111 @@ code-CAD ×2, generic ×2.
 studio engagement that is the cheaper of the two failures — **nothing needs to be built, only taught.**
 📌 **But the taught part is not geometry. It is materials take-off, structural load and flame-spread
 compliance, and `verticals/solutions.md` Tier C measures that tier at empty with eight probes.**
+
+---
+
+## Pass 125 (2026-12-19) — catering & craft service
+
+### Trend 398 — 🥇🥇🥇 Noise series #187: **`NOASSERTION` spans the entire adoptability range, and this pass measured it end to end on ONE plane**
+
+Eight repositories on this plane carried the API string `NOASSERTION`. Reading the bytes resolved **all
+eight** into **five distinct legal outcomes**: fully-permissive **Apache-2.0-by-reference** (`foodguard` 744 B,
+`openrecipeformat` 612 B) · **MIT with cosmetic deviations** (`Chicago/food-inspections-evaluation`) ·
+**AGPL-3.0** behind prepended prose (`foodsoft`) or a **British spelling** (`Hi.Events`/`LICENCE`) ·
+**LGPL-3.0** behind a pointer to `COPYRIGHT` (`odoo`) · **Commons Clause**, source-available
+(`TandoorRecipes/recipes`) · **vendor-proprietary** (`databricks`, "DB license").
+📌 **One string, from "ship it to a client" to "you may not use this off our platform."** Pass 124 proposed
+`NOASSERTION`-as-verdict and refuted it with two cases; **this pass closes it with eight and a measured
+range.** 🔴 **`healthcare c47` recorded, twice, that of its `NOASSERTION` repos "NONE is non-commercial".
+That streak breaks here — 2 of 8 are — and it breaks on the clause most hostile to a consultancy.**
+
+### Trend 399 — 🥇🥇 Noise series #188: **the MIT "constant" is a property of the normaliser; the transportable invariant is the WORD COUNT**
+
+`125-P6` sealed pass 124's constant — **1,020 B / 162 w / `fe2a9817987f`** — deliberately as **two separate
+claims**. **Both byte-claims FAILED.** Measured on nine MIT files here: **1,025 B / `cebd8bb5c4c7`**, with
+**8 of 9 byte-identical to one another**. The gap to pass 124 is **5 bytes at an identical word count** —
+pure whitespace handling between two implementations of the same written rule *"strip the title and copyright
+lines"*. 🥇 **`162 words` reproduced exactly, and has now reproduced across `healthcare c47`, media 124 and
+media 125 — three planes, two industries.**
+📌 **Law: the WORD COUNT is the invariant of the licence text. The BYTE COUNT and the DIGEST encode the
+normaliser and do not travel.** 🔵 **`3047-R2` proved itself against the pass that was obeying it: a figure
+was imported under an explicit prohibition on importing figures, and it did not reproduce.** 🥇 The same
+instrument then **paid for itself**: a word-level diff of `Chicago/food-inspections-evaluation` against a
+known-MIT file on this plane returned exactly three operations — two straight→**curly-quote** substitutions
+and one inserted 18-word dependency notice — **proving by measurement that a 476★ government artefact the API
+calls unlicensed is MIT.**
+
+### Trend 400 — 🥇🥇 Noise series #189: **the adjacent-plane referent collision — a probe can be correctly spelled, in the right industry, about the right material, and still measure the wrong plane**
+
+Pass 123 found the clever homonym; pass 124 found the boring substring (`lumber` ⊂ `plumber`). **This is
+neither.** The `v10` probes `nutrition` (**20**), `dietary` (**2**) and `food` (**110**) are genuinely about
+food inside a media KB — and **every hit belongs to this KB's food-ADVERTISING plane** (Open Food Facts,
+Nutri-Score, UK NPM 2004/05, Korea's EDNP ad ban). The collision is not in the string but in the
+**referent**: the *product being advertised* versus the *meal served to crew*. Controls: `restaurant` **0**,
+`meal` **0**. 🔴 **Had this pass probed `food` rather than `craft service`, the plane would have been deferred
+a fifth time as "already censused".**
+🥇 **It then reproduced ACROSS LANGUAGES in the same pass:** Portuguese `segurança alimentar` returns **89**
+GitHub hits and **all 10 read are food *security*** — PNAE/PAA school feeding, SAN surveys, hunger policy —
+**not food safety**, which is `segurança dos alimentos` (**9**). **A 10× over-count produced purely by
+translation.** 📌 **General defence: a probe term must name the PRACTITIONER (`craft service`, `caterer`,
+`manipulador de alimentos`), never the MATERIAL (`food`, `nutrition`, `alimentar`).**
+🔴 **And the mechanism bit the licence classifier in this very pass: `MIT` ⊂ `perMIT` — `permit` being this
+plane's central regulatory term. A case-insensitive `MIT` grep over *"temporary food establishment permit /
+rate limiting / submit / transmit"* returns 4; the word-boundary form returns 0.**
+
+### Trend 401 — 🥇🥇 Noise series #190: **fourth consecutive industry with zero union-published repositories — and the members publish *for* the institution that publishes nothing**
+
+Pass 124 promoted this to a structural law on its third industry. **It survives a fourth test.** 32 hits read
+across four queries — `iatse` (26), `teamsters` (20), `servsafe` (26), `food handler` (26) — and **not one is
+published by a union, guild or certification body.**
+🥇 **The sharper shape: the IATSE results are member-authored local-chapter sites** —
+`p-johnson0/iatse42-website`, `ryanjohnson36/iatselocal311`, `forgonetokens/tools-iatse478`,
+`carlenns/IATSE856Work` — **all 0★.** The members build for the institution; the institution builds nothing.
+**ServSafe**, owned by the National Restaurant Association, is represented entirely by **student flashcards
+and quiz apps**. 🔵 The repeated count of exactly **26** across three unrelated queries was checked and
+dismissed as coincidence — the result sets are disjoint, and `food safety in:name` returns **1,402**, so
+there is no cap at 26.
+
+### Trend 402 — 🥇🥇 Noise series #191: **the asymmetry FLIPS — on this plane the regulator out-publishes the regulated craft, 476 stars to zero**
+
+Every prior plane in this KB measured an obligant publishing a *text* and a craft publishing *code*, or
+neither publishing anything. **Catering inverts it.** The **City of Chicago** publishes
+[`food-inspections-evaluation`](https://github.com/Chicago/food-inspections-evaluation) — **476★, MIT, code
+that predicts *critical* food-safety violations** — while the craft, its unions and its certification bodies
+publish **zero repositories above one star**. Reported (hosts refused by this environment, see hygiene): the
+**UK FSA** publishes a Food Hygiene Rating Scheme API and a Food Alerts API on `data.food.gov.uk` under the
+**Open Government Licence**; **USDA FSIS** publishes an unauthenticated Recall/Public-Health-Alert API and an
+MPI establishment API; large US cities publish inspections through **Socrata**. Corroborated on GitHub
+without touching the blocked hosts: `food hygiene rating in:name` = **79**, `food inspection in:name` =
+**767**, whose top hits form a real consumer ecosystem of API clients — **but 9 of 10 read carry NO licence
+at all.**
+📌 **The obligant publishes openly; the ecosystem around it publishes unlicensed. The distance between "open
+data" and "reusable code" is a full licence tier.** 🔴 **And the prize is stale: `food-inspections-evaluation`
+was last pushed 2019-04-15.**
+
+### Trend 403 — 🔴 Noise series #192: **the axis splits in two as sealed — and "never film-specific" failed on its first test, for the second pass running**
+
+`125-P7` sealed a two-axis plane: a **generic public-law** axis (food safety applied to a temporary/mobile
+kitchen) and a **film-specific private-law** axis (the meal penalty, contractual). **The split HIT. The
+"never film-specific" clause FAILED.**
+**Westchester County, New York** runs a *Production Registration for On-Location Food Services* — an **$85
+health-department food-service permit specifically for filming, videotaping and commercial photography**,
+separate from its mobile-food-unit permit (reported). 🥇 **A film-specific public-law food instrument exists,
+and it is county-level — which is why no amount of national-level searching across 124 passes found it.**
+🔵 **This is pass 124's `124-P7` failure reproduced exactly: right on the axis, wrong on the "never specific"
+clause, two passes running. The lesson is not about food or carpentry — "never X" is the clause that always
+breaks, and this KB should stop sealing it.**
+Other reported public-law instruments: **Houston** requires filing **≥14 days** ahead (effective 2026-06-01)
+and moves mobile-unit permitting to **Texas DSHS on 2026-07-01**; **Tacoma-Pierce County** caps a temporary
+permit at **one location for up to 21 days**; **King County** charges **$120** per single-event permit and
+**$215/hour** for a blanket event permit. On the private-law axis, the **2026–2028 Low Budget Theatrical
+Agreement** carries a tiered delayed-meal penalty rising **$8.50 → $18.00 per half hour**, with an
+alternative meals system available on a **two-thirds secret-ballot** crew vote; **Teamsters Local 817**'s
+2025–2028 drivers agreement left meal allowance, per diem and overtime thresholds **unchanged** this cycle
+(last increase 2025-11-02, next 2027-10-31) — all reported.
+🔴 **A sub-finding worth the SOW: two HACCP agents created four days apart take opposite positions on who
+owns the legal threshold.** `Sam9682/ai-haccp` states *"the server never supplies temperature limits"*;
+`krautdawg/openhaccp` ships **`Grenzwerte mit Rechtsgrundlage`** and makes the corrective action mandatory.
+**The agent that refuses normative authority has NO licence; the agent that carries the law is AGPL. On this
+plane the two are available only separately.**
+

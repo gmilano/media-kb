@@ -1,13 +1,85 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-19 — pass 125: **the craft has no agent, the regulator has a 476★ model, and `NOASSERTION` meant five different things on one plane**
+
+**Plane:** **catering & craft service** — pre-registered 🥇🥇🥇 by pass 124 after being carried on the shelf
+since pass 123. Taken. `v10` content-only probes: **24 of 30 plane terms TRUE ZERO**, and **all six
+non-zero terms were read and demoted off-plane** (`nutrition` 20, `Teamsters` 17, `Local 155` 8,
+`catering` 4, `menu` 4, `dietary` 2).
+
+**The agent layer, censused and existence-gated (`git ls-remote --symref --exit-code`, licences read from
+BYTES on the measured `default_branch`):**
+
+| Agent / MCP server | ★ | Licence **read from bytes** | API says | Pushed | What it does |
+|---|---|---|---|---|---|
+| [CSOAI-ORG/fsa-food-safety-mcp](https://github.com/CSOAI-ORG/fsa-food-safety-mcp) | 0 | **MIT** (1,069 B) | MIT | 2026-12-07 | UK FSA + EU Reg 178/2002 + HACCP compliance over MCP: business classification, allergen labelling, traceability, recall procedure |
+| [CSOAI-ORG/restaurant-ai-mcp](https://github.com/CSOAI-ORG/restaurant-ai-mcp) | 0 | **MIT** (1,081 B) | MIT | 2026-12-07 | Restaurant-management and food-service tools over MCP |
+| [TechTharun/foodguard](https://github.com/TechTharun/foodguard) | 0 | **Apache-2.0 _by reference_** (744 B) | 🔴 NOASSERTION | 2026-09-23 | MCP server + Claude Agent Skill: allergens, packaged-food labels, recalls, preliminary process hazards |
+| [compass-food/compass-mcp](https://github.com/compass-food/compass-mcp) | 0 | **MIT** (1,082 B) | MIT | 2026-10-20 | Explainable dietary decision layer for agents |
+| [InGarlicBreadWeTrust/haccp-log](https://github.com/InGarlicBreadWeTrust/haccp-log) | 0 | **MIT** (1,077 B) | MIT | 2026-10-21 | 🥇 Local-first, **stdlib-only**, zero network: cold-chain readings, time-temperature-abuse detection, tamper-evident SHA-256 audit chain |
+| [smol0901-jpg/Haccp-VSh](https://github.com/smol0901-jpg/Haccp-VSh) | 0 | **MIT** (1,069 B) | MIT | 2026-09-08 | 🇷🇺 SQLite LAN server + PWA client, template management, Excel/JSON export |
+| [krautdawg/openhaccp](https://github.com/krautdawg/openhaccp) | 0 | **AGPL-3.0** (34,524 B) | AGPL-3.0 | 2026-12-16 | 🇩🇪 **Created 2026-12-15 — four days old.** Names `Catering, Kantine` in its own scope |
+| [Sam9682/ai-haccp](https://github.com/Sam9682/ai-haccp) | 0 | 🔴 **NONE** — all 7 canonical names 404, no manifest, no grant token in README | NONE | **2026-12-19** | Temperature monitoring, supplier management, incident reporting; remote MCP for natural-language logging |
+| [razvannicolae/Food-Facts-MCP](https://github.com/razvannicolae/Food-Facts-MCP) | 0 | 🔴 **NONE** | NONE | 2026-03-22 | USDA FoodData Central + FatSecret nutrition data |
+| [O-Nics/haccp](https://github.com/O-Nics/haccp) | 0 | 🔴 **CONTRADICTORY — see below** | NONE | 2026-10-07 | Multi-tenant restaurant HACCP API (Laravel 12 / PHP 8.4), RBAC, OpenAPI docs |
+
+🔴 **Ten agents. ZERO stars. All ten.** Not a median — **the maximum of the distribution is 0**. The newest
+was pushed the morning this pass ran and the oldest is nine months old, and none has a single star.
+
+## 🥇🥇🥇 Three findings from the agent layer that outlive this plane
+
+1. 🥇🥇🥇 **`NOASSERTION` spanned FIVE distinct legal outcomes on ONE plane — measured across 8 repos.**
+   Pass 124 found *"same string, opposite conclusions"* with two examples. This pass measures the full
+   range: **Apache-2.0-by-reference** (`foodguard`, `openrecipeformat` — fully adoptable) ·
+   **AGPL-3.0 with prepended prose** (`foodsoft`) · **AGPL-3.0 behind a British-spelled `LICENCE` file**
+   (`Hi.Events`) · **LGPL-3.0 behind a pointer to `COPYRIGHT`** (`odoo`) · **Commons Clause** (`Tandoor` —
+   source-available, consulting barred) · **vendor-proprietary** (`databricks` DB licence) ·
+   **MIT with the title line missing** (`Chicago` — the most adoptable artefact on the plane).
+   📌 **One API string, from fully permissive to proprietary. A licence census that reads metadata is not a
+   licence census.**
+2. 🥇🥇 **A SIXTH licence state, reproduced twice in one pass: `grant-by-reference`.** `foodguard` (744 B)
+   and `techhat/openrecipeformat` (612 B) ship the Apache **notice stanza** — the snippet meant for source
+   file headers — *as* the `LICENSE` file. The 11,357 B of actual terms are absent and incorporated only by
+   URL. **Both are adoptable; both read as NOASSERTION.** 🔵 Set beside `healthcare c47`'s `grant-aumentado`
+   (MIT **+** 772 B of clinical disclaimer = 1,792 B, also adoptable), the law is now stateable:
+   **the LENGTH of a licence file carries no information about adoptability, in either direction. Only
+   reading it does.**
+3. 🥇 **A licence state with THREE channels giving three different KINDS of answer.** `O-Nics/haccp`:
+   **README asserts `MIT`** · **`composer.json` declares `"license": ""`, a deliberate blank** · **no
+   licence file at any of 7 canonical names.** Healthcare's `manifiesto-sin-grant` had two channels
+   disagreeing in content; this has three disagreeing in *kind* — an assertion, a blank, and an absence.
+   **Classified NOT ADOPTABLE: a README sentence is not a grant, and an empty manifest field arguably
+   rebuts it.** 🔴 **A web search reported this repo as "MIT". It would have been published as data.**
+
+## 🔴 The agent-design split that showed up four days apart
+
+Two HACCP agents take **opposite positions on who owns the legal threshold**:
+
+- `Sam9682/ai-haccp` states in its README: **"The server never supplies temperature limits. Limits come
+  only from thresholds the operator sets."** The agent refuses normative authority.
+- `krautdawg/openhaccp` ships **`Grenzwerte mit Rechtsgrundlage`** — limit values *with their legal basis* —
+  and makes the corrective action **mandatory** on a deviation. The agent carries normative authority.
+
+📌 **Same plane, same month, incompatible designs, and the choice is a client-liability decision rather than
+an engineering one. Name it in the SOW before writing code.** The permissive option (`ai-haccp`) has **no
+licence at all**; the option that carries the law is **AGPL**. 🔴 **On this plane, normative authority and a
+shippable licence are available only separately.**
+
+**Industry-level context for the same week (stated separately so it is not confused with the plane).**
+Netflix disclosed ~**300 titles** touching generative-AI workflows in H1 2026 (reported, L.E.K.); time spent
+in Gen-AI apps **doubled H1 2025 → H1 2026** (Sensor Tower via Akamai); the DPP names AI the dominant driver
+of European media change, with **a quarter of European media companies shifting work in-house** on the back
+of AI coding tools. 🔴 **None of the 8 industry-level searches this pass returned a single craft-service or
+catering result — `125-P9` HIT.**
 
 ## 2026-12-18 — pass 124: **the richest agent layer this KB has censused, and not one agent knows what a set is**
 

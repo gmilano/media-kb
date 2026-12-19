@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -18359,3 +18359,136 @@ out=$(gh api -X GET search/repositories -f q="repo:$SLUG" -f per_page=1 --jq '.t
   licence run in opposite directions at both layers.**
 - ⚠️ **Not APAC microdrama.** If the reported >95 % AI-generated share of 120,000+ Q1 2026 Chinese
   microdramas is right, that tier has **no set to build.** Sell construction into the prestige tier.
+
+---
+
+## Pass 125 (2026-12-19) — catering & craft service: concrete recipes
+
+Every component named below was **existence-gated** with `git ls-remote --symref --exit-code` and its
+**licence read from bytes on the measured `default_branch`**. Tier C being empty
+(`verticals/solutions.md`), every recipe here is an **integration on permissive bases with a greenfield
+join** — and the join is the billable part.
+
+### `P125-1` — The shooting-location catering compliance brief (North America)
+
+**The problem:** the unit of food-safety compliance is the **county**, and a production that moves county
+re-permits. Nobody sells this.
+
+**The wiring:**
+1. **Jurisdiction resolve** — take the shooting schedule, resolve each location to its county health
+   jurisdiction. Greenfield; the rules are reported in `intel/market.md` (Houston ≥14 days and the
+   **2026-07-01** Texas DSHS mobile-unit transfer; Tacoma-Pierce **one location / 21 days**; King County
+   **$120** single-event and **$215/hour** blanket; **Westchester's $85 film-specific permit**).
+2. **Vendor risk score** — [`Chicago/food-inspections-evaluation`](https://github.com/Chicago/food-inspections-evaluation)
+   (**MIT**, 476★) predicts *critical* violations from inspection history. ⚠️ **Last pushed 2019-04-15 —
+   retrain, do not run as-is**, and read its licence from bytes because the API calls it unlicensed.
+3. **Consumables** — [`grocy`](https://github.com/grocy/grocy) (**MIT**, 9,782★) already models stock by
+   location with batch and expiry tracking: the craft-truck inventory problem, solved.
+4. **Output** — a per-location permit obligation list with lead times and fees, plus a ranked caterer
+   shortlist by predicted critical-violation risk.
+
+📌 **Two MIT bases, one greenfield join. No copyleft anywhere in the chain.**
+
+### `P125-2` — The meal-interval checker that serves two legal systems with one engine
+
+**The insight from `intel/market.md`:** **Colombia** mandates a **≥45-minute uninterrupted meal period at
+intervals of no more than six hours** by *public labour law*; the US **2026–2028 Low Budget Theatrical
+Agreement** reaches the same six-hour interval by *private contract*, priced at **$8.50 → $18.00 per half
+hour** of delay. **Same arithmetic, opposite instrument.**
+
+**The wiring:**
+1. Parse the call sheet / shooting schedule → crew call times per department.
+2. Evaluate the interval rule. **One engine, two outputs:** in Bogotá it emits a **compliance breach** before
+   the day is shot; in Los Angeles it emits a **projected penalty cost** at the tiered rate, plus the
+   two-thirds secret-ballot alternative-meals option as a modelled scenario.
+3. Persist with [`haccp-log`](https://github.com/InGarlicBreadWeTrust/haccp-log) (**MIT**) — stdlib-only,
+   **zero network egress**, tamper-evident SHA-256 chain. 🥇 **Zero dependencies and zero egress is what gets
+   it through a studio security review unmodified.**
+
+📌 **No model, no benchmark, no licence negotiation. The cheapest deliverable on the plane and the only one
+with a statutory trigger.**
+
+### `P125-3` — The crew-feeding spine on Odoo, when the client accepts copyleft
+
+**The wiring:** [`Odoo`](https://github.com/odoo/odoo) (**LGPL-3.0**, 56,569★ — default branch **`20.0`**,
+not `main`) already models supplier → purchase → stock → meal → settlement across its Purchase, Inventory,
+**Lunch** and Restaurant/POS modules. Add:
+1. **Menu and dietary layer** — [`mealie`](https://github.com/mealie-recipes/mealie) (**AGPL-3.0**, 14,196★,
+   default branch **`mealie-next`**) for recipes, plans and shopping lists via its API.
+2. **Allergy decisioning** — [`compass-mcp`](https://github.com/compass-food/compass-mcp) (**MIT**) as the
+   explainable dietary-restriction layer: the crew-allergy question, answered with a reason.
+3. **Head-count and per-crew ordering** — [`Hi.Events`](https://github.com/HiEventsDev/Hi.Events)
+   (**AGPL-3.0**, 4,233★ — licence file is spelled **`LICENCE`**, default branch **`develop`**).
+4. **Settlement across a group** — [`foodsoft`](https://github.com/foodcoops/foodsoft) (**AGPL-3.0**) for
+   order cycles and apportionment.
+
+🔴 **The licence posture is the decision, not the architecture: this chain is LGPL + AGPL end to end. Get it
+signed off before the first sprint, or build `P125-1`/`P125-2` instead.**
+
+### `P125-4` — The compliance-agent layer, and the authority question you must answer first
+
+**Two MIT MCP servers give an agent the regulatory corpus:**
+[`fsa-food-safety-mcp`](https://github.com/CSOAI-ORG/fsa-food-safety-mcp) (**MIT**) exposes **UK FSA + EU Reg
+178/2002 + HACCP** — classification, allergen labelling, traceability, recall; and
+[`foodguard`](https://github.com/TechTharun/foodguard) (**Apache-2.0 by reference**) adds allergen screening,
+packaged-food labels, recalls and preliminary hazard analysis. Wire either behind
+[`haccp-log`](https://github.com/InGarlicBreadWeTrust/haccp-log) (**MIT**) for the audit trail.
+
+🔴 **Answer this before writing code.** Two HACCP agents created four days apart take opposite positions on
+**who owns the legal threshold**: `Sam9682/ai-haccp` declares *"the server never supplies temperature
+limits"* (authority refused, pushed to the operator, **no licence at all**), while
+[`openhaccp`](https://github.com/krautdawg/openhaccp) ships **`Grenzwerte mit Rechtsgrundlage`** — the limit
+*with its statutory basis* — and makes the corrective action mandatory (**AGPL-3.0**).
+📌 **This is a client-liability decision, not an engineering one, and on this plane the two options are
+available only separately: the permissive option refuses the law, and the option that carries the law is
+copyleft. Name the choice in the SOW.**
+
+### `P125-5` — Gates added this pass
+
+```bash
+# existence_v3 — composes 3047-R3 with exists_v2. `curl -sI` on raw/HEAD/README.md tests A FILE, not A REPO.
+out=$(git ls-remote --symref --exit-code "https://github.com/$SLUG" HEAD 2>/dev/null); rc=$?   # NOT in a pipe:
+br=$(printf '%s\n' "$out" | sed -n 's#^ref: refs/heads/\([^\t]*\).*#\1#p' | head -1)           # $? would be head's
+# EXISTS iff rc==0 AND $br non-empty.  Invented control measured rc=128.  22/22 real repos measured rc=0.
+# 🔴 A pipe here is the defect that this pass's own invented control caught. Capture git's status directly.
+
+# default_branch_v1 — NEITHER main NOR master: 4 of the 22-repo census (18.2%) and 5 of 27 published slugs (18.5%):
+#   develop (Hi.Events, TandoorRecipes/recipes), mealie-next (mealie), 20.0 (odoo),
+#   public-github-stewlg (StewLG/CraftServices).  Two independent samples, same ~18% rate.
+# NEVER hardcode `main` in a raw.githubusercontent.com URL. Use the $br measured above.
+
+# licence_token_v1 — case-SENSITIVE, word-boundary. `MIT` is a substring of perMIT / liMITing / subMIT.
+grep -oE '\b(MIT|Apache-2\.0|Apache License|AGPL(-3\.0)?|GPL-[23]\.0|BSD-[23]|Commons Clause)\b'   # RIGHT
+grep -io 'MIT'                                                                                     # WRONG: 4 hits
+#   on "temporary food establishment permit / rate limiting / submit / transmit" vs 0 for the correct form.
+#   🔴 `permit` is THIS PLANE's central regulatory term, so the contamination is maximal here.
+
+# mit_constant_v2 — report the WORD COUNT, which travels; the byte count and digest encode the normaliser.
+#   This plane: 8 of 9 MIT files identical at 1,025 B / 162 w / cebd8bb5c4c7.
+#   Pass 124 published 1,020 B / 162 w / fe2a9817987f. ONLY `162 w` reproduced — across 3 planes, 2 industries.
+
+# practitioner_not_material_v1 — a probe term must name the PRACTITIONER, never the MATERIAL.
+#   craft service 0 · caterer 0 · food handler 0   <- the plane, correctly measured as virgin
+#   food 110 · nutrition 20 · dietary 2            <- the food-ADVERTISING plane, same industry, wrong referent
+#   segurança alimentar 89 (= food SECURITY) vs segurança dos alimentos 9 (= food safety)  <- across languages
+```
+
+### `P125-6` — What NOT to build, from the zeros
+
+- ⛔ **Never on [`TandoorRecipes/recipes`](https://github.com/TandoorRecipes/recipes)** (8,784★).
+  **Commons Clause** bars *"fees for hosting or consulting/support services"* **by name**. A Globant
+  deliverable built on it **is** the prohibited act. Every search result this pass called it "open source".
+- ⛔ **Never on [`databricks.../lakehouse-industry-data-models`](https://github.com/databricks-industry-solutions/lakehouse-industry-data-models)**
+  (259★). Its `restaurants/v1|v2|mvm/` schemas carry `critical_control_point` and are the richest normative
+  find of the pass — and the **"DB license"** permits use only *"in connection with your use of the
+  Databricks Services."* **Read it for vocabulary; ship nothing from it.**
+- 🔴 **Not a craft-service product.** Ten agents, **maximum of the star distribution is 0**. Tier C empty
+  across eight GitHub probes, four market-language probes and nine web searches. The only on-set product is
+  proprietary ([Crafty Film](https://crafty.film/) — ⚠️ reported, host refused by this environment, not
+  verified live). **The craft does not buy software. Price services.**
+- 🔴 **Not a union deliverable.** Fourth consecutive industry with **zero** union-published repositories;
+  the IATSE hits are **member-authored local-chapter sites at 0★**. The institution is not a software buyer.
+- 🔴 **Not an APAC craft-service engagement scoped in craft-service vocabulary** — it returns nothing.
+  **Scope it as manufacturing execution** (`食品製造業向けMES`, HACCP 衛生管理, FIFO, traceability), which is
+  how the region frames the same obligation.
+

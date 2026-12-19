@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -4293,6 +4293,55 @@ passage, load cases for three distinct phases (build / shoot / strike), trench d
 build-compliance brief that reads a set model and emits the Actsafe checklist with the clearance envelope
 and phase load cases is a concrete deliverable with a named artefact as output.** **Price it as greenfield
 on a permissive base (`build123d` Apache-2.0), because Tier C of `verticals/solutions.md` is empty.**
+
+#### Pass 125 (2026-12-19) — catering & craft service in North America: **the only film-specific food instrument on Earth is a county permit, and the best artefact belongs to a city**
+
+**The regional fact that determines the deliverable.** `125-P7` sealed that the public-law axis would be
+*"generic construction-style food safety, never film-specific"*. **That clause is false, and North America is
+where it broke.** **Westchester County, New York** operates a *Production Registration for On-Location Food
+Services*: an **$85 health-department food-service permit issued specifically for filming, videotaping and
+commercial photography**, administratively separate from its mobile-food-unit permit (reported — the
+county's own host was not read; see hygiene). 🥇 **This is the first film-specific food instrument this KB
+has located in any region, and it is COUNTY-level — which is precisely why 124 passes of national-level
+searching never saw it.**
+
+**The rest of the public-law axis is generic and jurisdiction-shredded**, all reported: **Houston** requires
+temporary-food-permit filing **≥14 days** before the event (effective **2026-06-01**) and hands mobile-unit
+permitting to **Texas DSHS** on **2026-07-01**; **Tacoma-Pierce County (WA)** caps a temporary permit at
+**one location for up to 21 days** and requires WA L&I approval and insignia for trucks and trailers;
+**King County (WA)** charges **$120** for a single-event permit and **$215 per hour** for a blanket event
+permit; Delaware and Bridgeview (IL) set 10-business-day and 14-day lead times on their 2026 forms.
+📌 **There is no statewide, let alone federal, film-catering rule. The unit of compliance is the county, and
+a production that moves counties re-permits.**
+
+**The private-law axis is film-specific and contractual.** The **2026–2028 Low Budget Theatrical Agreement**
+carries a tiered delayed-meal penalty rising **$8.50 → $18.00 per half hour**, and permits an alternative
+meals system where **two-thirds of the crew approve by secret ballot**. **Teamsters Local 817**'s 2025–2028
+drivers agreement left meal allowance, per diem and overtime thresholds **unchanged** this cycle (last
+increase **2025-11-02**, next **2027-10-31**); its personal-vehicle and equipment allowances rise
+**2026-10-04**. 🔴 **No craft-service-specific meal-penalty clause was located in any union agreement — an
+informed gap. A widely-cited vendor page pairs "IATSE Local 161 / Teamsters Local 817" on a six-hour meal
+clock; Local 817 is a Teamsters drivers local, so that pairing is recorded as UNVERIFIED.**
+
+**The artefact.** 🥇🥇 **[`Chicago/food-inspections-evaluation`](https://github.com/Chicago/food-inspections-evaluation)
+— 476★, published by the City of Chicago, and MIT.** It is code that predicts **critical** food-safety
+violations from inspection history. It is simultaneously (a) the largest food-safety-specific artefact on
+this plane in any region, (b) **government-published**, (c) **recorded by the GitHub API as unlicensed**
+because its licence file omits the words *MIT License*, uses curly quotes and appends an 18-word dependency
+notice, and (d) **last pushed 2019-04-15**. 🔴 **Seven years stale, and still the best thing here.**
+
+**Opportunity, priced off the county instrument rather than the union one.** A **shooting-location
+compliance brief**: take the shooting schedule, resolve each location to its county health jurisdiction, and
+emit the permit obligations (lead time, duration cap, fee, mobile-unit split) plus a predicted
+critical-violation risk score per candidate caterer from the Chicago model. **The permit rules are
+quantified and therefore automatable; the risk model is MIT and already trained.** Price it as integration
+on two permissive bases (`Chicago` MIT + `grocy` MIT), because Tier C of `verticals/solutions.md` is empty.
+
+🔴 **Measurement gaps, named rather than left silent.** No craft-service headcount, day-rate or per-crew-meal
+cost figure was located for any North American jurisdiction. No union publishes a machine-readable agreement.
+No county publishes its temporary-food rules as data — **every rule above was read from a web result, not
+from the issuing authority's host, which this environment refuses.**
+
 ### EMEA
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in EMEA: **the hardest regime on Earth, and the only one that can compel the data AND set the price**
@@ -9074,6 +9123,59 @@ agent-authored construction drawing WITH its generation trail attached — and `
 that trail trivial, because the model is source code and the agent's contribution is a reviewable diff.**
 **That is a genuine EMEA-specific argument for code-CAD over GUI-CAD, and it is the one regional insight
 this pass can defend.**
+
+#### Pass 125 (2026-12-19) — catering & craft service in EMEA: **the only artefact on the plane that ships the law with the number, and it is four days old**
+
+**The regional fact that determines the deliverable.** 🥇 **[`krautdawg/openhaccp`](https://github.com/krautdawg/openhaccp)
+was CREATED 2026-12-15 — four days before this pass — is AGPL-3.0, is German, and names `Catering, Kantine`
+in its own declared scope.** It is the **only artefact located on this plane, in any region, that ships
+`Grenzwerte mit Rechtsgrundlage` — limit values together with their legal basis** — and that makes the
+`Sofortmaßnahme` (immediate corrective action) **mandatory** when a reading breaches one. It covers
+refrigeration and core temperatures, goods receipt, cleaning, pest control, **frying-oil testing** and
+hygiene training, entered from a phone or a wall tablet with name-and-PIN, and emits **a clean PDF for the
+`Lebensmittelkontrolle`**. 📌 **EMEA holds the normative layer this plane has been missing — a tool in which
+the threshold and its statutory authority travel together — and it is unknown (0★) and copyleft.**
+
+**The obligant publishes, and publishes well** (all reported; `data.food.gov.uk` and `api.ratings.food.gov.uk`
+were refused by this environment's network policy). The **UK Food Standards Agency** publishes the **Food
+Hygiene Rating Scheme API** and a **Food Alerts API** under the **Open Government Licence**. **EU Regulation
+178/2002** is the general food-law instrument, and it is the one a machine can already reach:
+[`CSOAI-ORG/fsa-food-safety-mcp`](https://github.com/CSOAI-ORG/fsa-food-safety-mcp) (**MIT**) exposes
+**UK FSA + EU Reg 178/2002 + HACCP** over MCP — business classification, allergen labelling, traceability and
+recall procedure. 🥇 **EMEA is the only region on this plane where the regulatory corpus is reachable by an
+agent under a permissive licence.**
+
+🔴 **But the ecosystem around that open data is unlicensed.** `food hygiene rating in:name` = **79**;
+reading the top ten returns `mjmgooch/food-hygiene-ratings` (7★), `FilipGrebowski/Food-Hygiene-Ratings` (3★),
+`Agentnir18/Food-Hygiene-Rating-App` (2★) and seven more — **and 9 of the 10 carry NO licence at all.** The
+single MIT exception, `johnayter/food-hygiene-rating-data`, has **1★** and was last pushed **2024-04-22**.
+📌 **An open-data mandate produced a consumer ecosystem and not one reusable component. The gap between
+"the data is open" and "the code is adoptable" is a full licence tier wide, and EMEA is where it is widest.**
+
+🔴 **A measured instrument defect, not a regional absence.** The German-language query
+`Lebensmittel HACCP in:name,description` returns **0** — while the German artefact above demonstrably
+exists. Its description says `Gastronomie, Bäckerei, Metzgerei und Kita-Küche` and `Lebensmittelkontrolle`,
+never the two tokens together. **Token conjunction failed in the market's own language; the artefact was
+found in English and confirmed in German.**
+
+**The Spanish-language stratum is a certification MARKET, not a software market.**
+`manipulador de alimentos in:name,description` returns **7**, and reading **all 7** shows **0★, no licence,
+and 6 of 7 are landing pages selling the mandatory food-handler certificate** — *"Consigue tu Carné de
+Manipulador de Alimentos"*, *"curso y examen"*. 🥇 **A market of course-sellers is itself evidence the
+obligation is real and enforced.** ⚠️ **`carné` is the Iberian spelling, so this stratum is recorded as
+Spain rather than LATAM; no country was verified per repository and none is claimed.**
+
+**Industry context, kept separate from the plane** (reported): the **DPP** names AI the dominant driver of
+European media change, with **a quarter of European media companies shifting work in-house** on the back of
+AI coding tools; the European Parliament adopted its **AI Act Omnibus** position **569–45**; MENA media AI
+spend is estimated at **$520 m in 2026** with adoption from **75 % (UAE) to 35 % (Lebanon)**.
+
+🔴 **Declared gaps:** no craft-service or film-catering instrument was located for the **Nordics, Italy,
+Spain, France or the Netherlands**; `hygiène alimentaire` returns **6** and was not read; no EMEA union or
+guild publishes anything; and **no primary legal text was read in this region** — every date and clause above
+is reported, because `eur-lex` has been refused for **28 consecutive fleet passes** (environment, not
+research).
+
 ### APAC
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in APAC: **the region designed its duty so that content usage is NOT measured — and the region's other instrument was weakened by a trade deal**
@@ -13933,6 +14035,45 @@ block exists to prevent.**
 figures for any APAC country. No Indian, Australian or Indonesian plane-level data — **the same four-country
 absence `healthcare c45` recorded, now replicated on an unrelated plane, which makes it a property of this
 KB's APAC search strategy rather than of the planes.**
+
+#### Pass 125 (2026-12-19) — catering & craft service in APAC: **the census ran in four languages and bought two artefacts, both unlicensed**
+
+**Run in the language of the market** (`healthcare c47` debt 6, discharged). English-only querying returns
+nothing for this region on this plane; the Japanese census returns real artefacts that no English query
+surfaces:
+
+| Artefact | ★ | Licence | What it is |
+|---|---|---|---|
+| [`maiashi/food-manufacturing-mes`](https://github.com/maiashi/food-manufacturing-mes) | 0 | 🔴 **NONE** | 🇯🇵 *食品製造業向けMES* — an MES for food manufacturing covering **HACCP 衛生管理, FIFO inventory and traceability**. The most complete conception of the problem found in any language |
+| [`wataru19951116-ctrl/mitsuno-ya-haccp`](https://github.com/wataru19951116-ctrl/mitsuno-ya-haccp) | 0 | 🔴 **NONE** | 🇯🇵 *小さな蜜の舎｜採蜜・HACCP衛生管理アプリ* — honey-harvesting HACCP hygiene management |
+
+**Measured per-language counts:** `衛生管理 HACCP` **2** (both read, both above) · `식품위생` **1** ·
+`Lebensmittel HACCP` **0** (a false negative — see EMEA) · `hygiène alimentaire` **6** (not read).
+🔴 **Both APAC artefacts carry no licence at any of seven canonical names. The region has the conception and
+not the grant** — the exact inverse of EMEA, which has the grant and the legal text but a four-day-old tool.
+
+📌 **The structural reading: APAC frames crew feeding as a MANUFACTURING problem** (MES, FIFO, traceability)
+**where North America frames it as a PERMIT problem and EMEA as a SELF-INSPECTION problem.** Three regions,
+three different conceptual models of the same obligation, and the model determines what software gets built.
+**For a studio that is the most useful fact in this section: an APAC engagement should be scoped against
+manufacturing-execution vocabulary, not against craft-service vocabulary, which returns nothing here.**
+
+**Industry context, kept separate from the plane** (reported): Latham & Watkins group APAC AI regulation
+into binding risk-based frameworks (**South Korea**'s comprehensive risk-based AI law, **Vietnam**) versus
+targeted rules (**China**); nine APAC countries now regulate generative-AI **content labelling**; the
+Asia-Pacific screen economy is reported racing toward **$200 bn** with monetisation as the defining gap;
+APAC generative AI in media is projected **$1.97 bn (2024) → $20.7 bn (2034)**, which is a vendor-style
+estimate and recorded as one. 🔵 **Pass 124's reported claim that >95 % of 120,000+ Q1 2026 Chinese
+microdramas were AI-generated is NOT re-asserted here: it was not re-verified this pass.**
+
+🔴 **Declared gaps, named with a next step rather than left silent.** **th / vi / hi / tl were not probed** —
+the same four languages `healthcare c47` declared unmeasured, now unmeasured for a second consecutive fleet
+pass. **No APAC food-safety regulator was found publishing a machine-readable instrument** (the North
+American and EMEA equivalents both exist), and no APAC union, guild or certification body publishes any
+repository. **No film-catering instrument of any kind was located in this region.** Next step: run
+`식품위생` and `衛生管理` against `search/code`, not `search/repositories`, and probe Thai and Vietnamese
+with the practitioner term rather than the material term.
+
 ### LATAM
 
 #### Pass 92 (2026-12-09) — the news-remuneration & mandatory-bargaining layer in LATAM: **nothing is enacted, and the bill that DID pass this month is a different instrument that would be easy to misreport**
@@ -18925,6 +19066,58 @@ is being hollowed out** — the two regions of this file point in opposite direc
 engagement is better placed in Mexico in 2026 than in any other market this pass measured, and the sellable
 artefact is the AI-use contracting trail the LFT amendments require, bolted to the same permissive code-CAD
 spine (`build123d`, Apache-2.0) recommended for EMEA.** **One build, two regional compliance skins.**
+
+#### Pass 125 (2026-12-19) — catering & craft service in LATAM: **the six-hour meal interval is STATUTORY here and CONTRACTUAL in the United States**
+
+**Run per country by name** (pass 124 debt 8, discharged as `125-P10`). Pass 124's LATAM was almost entirely
+Mexico and `healthcare c45`'s almost entirely Brazil — **two passes, two single-country monocultures, which
+pass 124 correctly diagnosed as a property of the query rather than of the region.** Queried per country,
+this pass returns **three distinct countries with on-plane material.**
+
+🥇🥇 **The finding of the section, and it is a cross-regional one.** **Colombia** requires a minimum
+**45-minute uninterrupted meal period after no more than six hours of work**, and requires catering vendors
+to hold **valid Colombian food-service licences and HACCP certification** (reported, from a production-services
+vendor page roughly 283 days old — **recorded as UNVERIFIED against primary law**, since `gov.co` was not
+read). 📌 **North America reaches the same six-hour meal interval through a PRIVATE contract — the Low
+Budget Theatrical Agreement's delayed-meal penalty — while Colombia reaches it through PUBLIC labour law.
+Same number, opposite instrument.** 🥇 **This is the sharpest available correction to `125-P7`, which sealed
+the labour axis as film-specific and contractual: that is true of the United States and false of Colombia.
+The axis split is REGIONAL, not universal, and a studio that imports the US framing into a Bogotá engagement
+imports the wrong instrument.**
+
+**Mexico** (reported): the **EFICA** presidential decree of **2026-02-16** created a transferable income-tax
+credit of up to **30 %** for productions in Mexico, and **catering is named among the goods and services
+qualifying for the 16 % VAT return** on productions exported to theatres or TV. 🥇 **Catering is therefore a
+TAX-RECOVERABLE line item in Mexico — the only region where crew feeding touches an incentive regime, which
+changes how a production wants it documented.**
+
+**Guatemala** (reported): the new film law, **Decree 27-2026**, creates a film institute and fund with
+rebates up to **30 %** for Guatemalan and **20 %** for foreign producers. It does not address catering.
+
+**The artefact.** [`VisF/food-safety-management-system`](https://github.com/VisF/food-safety-management-system)
+— a **Spanish-language PHP web application for managing food-handler cards**: *Sistema Integral de Gestión de
+Carnets de Manipuladores de Alimentos*, covering training, enrolment, documentation, evaluation, certification
+and the issuing of the official carnet. 🔴 **0★, and NO licence at any of seven canonical names, no manifest
+and no grant token in its README — study only.** ⚠️ **No country is claimed for it: the vocabulary is shared
+across Spain and Spanish-speaking Latin America, and nothing in the repository fixes a jurisdiction.**
+
+**Opportunity.** 🥇 **The LATAM deliverable is the cheapest on the plane and the only one with a statutory
+trigger.** Colombia's rule is a **pure arithmetic obligation over the call sheet**: meal period ≥ 45 min,
+interval ≤ 6 h. A **meal-compliance checker that reads the shooting schedule and flags a breach before the
+day is shot** needs no model, no benchmark and no licence negotiation — and it is the same computation that
+drives the US meal-penalty cost, so **one engine serves a compliance duty in Bogotá and a cost-avoidance
+case in Los Angeles.** Build it on `grocy` (MIT) for the consumables side and keep the schedule arithmetic
+greenfield.
+
+🔴 **Declared gaps.** **Brazil, Argentina and Chile returned nothing on-plane** despite being queried by
+name — informed gaps, not coverage. Portuguese querying is additionally compromised: `segurança alimentar`
+(**89**) means **food security**, not food safety (see Trend 400), and the correct term
+`segurança dos alimentos` returns only **9**, unread. **No LATAM regulator was found publishing a
+machine-readable food-safety instrument**, and **no primary legal text was read in this region** —
+`planalto` and `gov.br` have been refused for **28 consecutive fleet passes** (environment, not research).
+Next step: probe `ANVISA` and `boas práticas de fabricação` (**4**) for Brazil, and query Argentina's
+`SENASA` and Chile's `SEREMI de Salud` with practitioner terms.
+
 ## Globant positioning
 
 1. **Compete on media standards, not on model access.** The SIs named as EMEA leaders have generic AI

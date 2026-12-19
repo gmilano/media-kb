@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -12190,3 +12190,43 @@ byte-clean MIT entry is the smallest thing in the table (132★). 📌 **On this
 "shippable" are never the same repository. Pass 123 found copyleft at the deployable layer and permissive
 at the composable layer; this plane replicates that split and adds the reason — the copyleft artefacts are
 the ones that bothered to finish the job.**
+
+---
+
+## Pass 125 (2026-12-19) — catering & craft service: **the foundations are all generic, and the best one is a city government's**
+
+**The layer question before the plane question** (`123-O1`, discharged as `125-P2`): this plane is
+**populated at the generic food-safety / kitchen-ops layer and EMPTY at the film-specific layer**. All
+figures below re-measured this pass; **none imported** (`3047-R2`).
+
+| # | Repo | ★ / forks | Licence **read from bytes** | Pushed | Default branch | Why it is a foundation here |
+|---|---|---|---|---|---|---|
+| 1 | [odoo/odoo](https://github.com/odoo/odoo) | 56,569 / 34,588 | **LGPL-3.0** (API: NOASSERTION) | 2026-12-19 | **`20.0`** | The plane's Odoo, literally: Inventory, Purchase, Lunch and Restaurant/POS modules already model supplier → stock → meal |
+| 2 | [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) | 14,196 / 1,787 | **AGPL-3.0** | 2026-12-18 | **`mealie-next`** | Recipe/meal-plan/shopping-list engine with an API — the menu side of a catering brief |
+| 3 | [grocy/grocy](https://github.com/grocy/grocy) | 9,782 / 854 | 🥇 **MIT** (`LICENSE.md`, 1,096 B) | 2026-12-18 | `master` | **The largest permissive asset on the plane.** Stock, batch/expiry tracking, locations, products, chores — the craft-truck inventory problem, already solved |
+| 4 | [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) | 4,233 / 769 | **AGPL-3.0** (file: **`LICENCE`**) | 2026-12-18 | **`develop`** | Head-count, check-in and per-event ordering — the only mature self-hosted event spine |
+| 5 | [Chicago/food-inspections-evaluation](https://github.com/Chicago/food-inspections-evaluation) | **476** | 🥇🥇 **MIT** (API: NOASSERTION — see `repos/trending.md`) | ⚠️ 2019-04-15 | `master` | **Published by the City of Chicago.** Code that predicts *critical* food-safety violations. The risk-scoring prior for a catering-vendor qualification model |
+| 6 | [foodcoops/foodsoft](https://github.com/foodcoops/foodsoft) | 362 / 162 | **AGPL-3.0** (prepended prose) | 2026-12-18 | `master` | Group ordering, supplier articles, order cycles, settlement — 17 years of non-profit food-coop logistics |
+| 7 | [techhat/openrecipeformat](https://github.com/techhat/openrecipeformat) | 153 | **Apache-2.0** *(by reference, 612 B)* | ⚠️ 2022-10-16 | `master` | A **specification** carrying `critical_control_point` in its reference docs — the nearest thing to a normative schema on the plane |
+| 8 | [eventalapp/evental](https://github.com/eventalapp/evental) | 25 / 1 | **AGPL-3.0** | 2026-07-05 | `master` | Event platform with web + mobile; useful only as a reference implementation |
+| 9 | [InGarlicBreadWeTrust/haccp-log](https://github.com/InGarlicBreadWeTrust/haccp-log) | 0 | **MIT** (1,077 B) | 2026-10-21 | `main` | Zero-dependency, zero-network cold-chain log with a tamper-evident hash chain. **The only permissive HACCP primitive** |
+| 10 | [yoi-13/Catering_web](https://github.com/yoi-13/Catering_web) | 0 | **MIT** (1,085 B) | 2026-12-15 | `main` | The only catering-named permissive repo found. **Its own README calls it an experiment** — treat as a sketch |
+
+### ⛔ Verified and explicitly NOT adoptable
+
+- **[TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes)** (8,784★) — **Commons Clause**,
+  which bars *"fees for hosting or consulting/support services"* by name. ⛔ **Never in a client deliverable.**
+- **[databricks-industry-solutions/lakehouse-industry-data-models](https://github.com/databricks-industry-solutions/lakehouse-industry-data-models)**
+  (259★) — **"DB license"**: *"You may not use the Licensed Materials except in connection with your use of
+  the Databricks Services."* ⛔ Its `data-models/restaurants/v1|v2|mvm/` schemas carry
+  `critical_control_point`, which makes it the richest normative find of the pass **and unusable off-platform.**
+- **[O-Nics/haccp](https://github.com/O-Nics/haccp)** — README says MIT, `composer.json` says
+  `"license": ""`, no licence file exists. ⛔ Study only.
+- **[intel-retail/storewide-loss-prevention](https://github.com/intel-retail/storewide-loss-prevention)**
+  (1★, 11 forks) — **no grant at any of 7 names, no manifest, no licence token in the README**, despite
+  carrying a kitchen food-safety use case with a pose trigger and VLM confirmation (PR #199). ⛔ Study only.
+
+🔴 **Stated as a gap, not as silence: there is no repository, at any licence, that models a FILM craft-service
+or set-catering operation.** The plane's entire film layer is one proprietary product
+([Crafty Film](https://crafty.film/)).
+

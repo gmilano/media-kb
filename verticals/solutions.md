@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -6358,3 +6358,53 @@ industry in which no union or standards body publishes a single open repository*
 cleanly — **which makes the materials/cut-list/load tier the one genuinely greenfield, permissively-buildable
 opportunity on this plane**, with `build123d` (Apache-2.0) as the geometry spine and `SVGnest`/`DeepNestPort`
 (MIT) as the nesting engine. **Price it as new build on a permissive base, not as integration.**
+
+---
+
+## Pass 125 (2026-12-19) — catering & craft service: **Tier C is empty again, and the incumbent has no repository**
+
+Tiering is by **what a client engagement may actually ship**, not by popularity. Every licence below was read
+from bytes on the measured `default_branch`.
+
+### Tier A — permissive, buildable, shippable to a client
+
+| Platform | Licence | ★ | What it already does | The AI layer to add |
+|---|---|---|---|---|
+| **[grocy](https://github.com/grocy/grocy)** | **MIT** (1,096 B) | 9,782 | Stock by location, batch + expiry tracking, products, units, chores, barcode intake | **Expiry-risk and shortfall forecasting across a shoot calendar.** This is the craft-truck inventory problem with the data model already built |
+| **[Chicago/food-inspections-evaluation](https://github.com/Chicago/food-inspections-evaluation)** | **MIT** (read from bytes; API wrongly says NOASSERTION) | 476 | A city government's model predicting *critical* violations from inspection history | **Vendor qualification scoring**: rank candidate caterers in a shooting location by predicted critical-violation risk |
+| **[openrecipeformat](https://github.com/techhat/openrecipeformat)** | **Apache-2.0** (by reference) | 153 | A recipe interchange spec that names `critical_control_point` | The interchange format between a menu agent and a HACCP log. ⚠️ Unmaintained since 2022-10 |
+| **[haccp-log](https://github.com/InGarlicBreadWeTrust/haccp-log)** | **MIT** (1,077 B) | 0 | Stdlib-only cold-chain log, time-temperature-abuse detection, SHA-256 audit chain, no network | **The audit substrate.** Zero dependencies and zero egress make it the one component that survives a studio security review unmodified |
+
+### Tier B — real systems, customisable with AI on top, but the client must accept copyleft
+
+| Platform | Licence | ★ | Note |
+|---|---|---|---|
+| **[Odoo](https://github.com/odoo/odoo)** | **LGPL-3.0** | 56,569 | **The plane's ERP.** Purchase + Inventory + Lunch + Restaurant/POS already model supplier → stock → meal → settlement. Default branch is **`20.0`**, not `main` |
+| **[Mealie](https://github.com/mealie-recipes/mealie)** | **AGPL-3.0** | 14,196 | Recipes, meal plans, shopping lists, full API. Default branch **`mealie-next`** |
+| **[Hi.Events](https://github.com/HiEventsDev/Hi.Events)** | **AGPL-3.0** | 4,233 | Head-count, check-in, per-attendee ordering. Licence file is spelled **`LICENCE`**; default branch **`develop`** |
+| **[Foodsoft](https://github.com/foodcoops/foodsoft)** | **AGPL-3.0** | 362 | Group ordering and order cycles, maintained since 2009 — the closest thing to a crew-feeding settlement engine |
+| **[OpenHACCP](https://github.com/krautdawg/openhaccp)** | **AGPL-3.0** | 0 | 🇩🇪 **Four days old.** The only artefact that ships **limit values with their legal basis** and an inspector-ready PDF. Names `Catering, Kantine` in its own scope |
+
+### Tier C — film-specific set catering / craft service
+
+🔴 **EMPTY. Measured, not assumed.** Eight GitHub probes, four market-language probes and nine web searches
+returned **zero** open-source artefacts modelling an on-set craft-service or film-catering operation.
+
+**The incumbent is proprietary and has no repository** (⚠️ **reported; `crafty.film` is refused by this
+environment and was not verified live**)**:** **[Crafty Film](https://crafty.film/)** — crew order
+from their phones, the craft-service provider receives orders in a web app, with order and inventory
+management and ready-notifications. There is no open equivalent, no fork, and no standard it implements.
+
+📌 **Fifth consecutive plane in this KB where Tier C is empty while Tier A/B are rich. That is no longer a
+finding about catering — it is the structural shape of below-the-line film crafts, and it is the reason
+this studio sells services rather than products into them.**
+
+### ⛔ Do not build on
+
+| Platform | ★ | Why |
+|---|---|---|
+| [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) | 8,784 | **Commons Clause.** Bars *"fees for hosting or consulting/support services"* **by name** — the prohibited act is our billing model |
+| [databricks.../lakehouse-industry-data-models](https://github.com/databricks-industry-solutions/lakehouse-industry-data-models) | 259 | **"DB license"** — usable only in connection with Databricks Services. Its `restaurants/` schemas are excellent and unusable elsewhere |
+| [O-Nics/haccp](https://github.com/O-Nics/haccp) | 0 | README asserts MIT · manifest declares `"license": ""` · no licence file. No grant |
+| [intel-retail/storewide-loss-prevention](https://github.com/intel-retail/storewide-loss-prevention) | 1 | Kitchen food-safety CV use case with **no grant anywhere** |
+

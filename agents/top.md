@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -11214,3 +11214,56 @@ construction coordinator's actual questions: *how much 4×8 ply does this flat e
 platform carry the dolly and four crew*, *does this wall break into road-legal sections*, *is the paint
 flame-retardant to the stage's requirement*. **The agent layer is a geometry layer. The construction
 department's layer is a MATERIALS, LOAD and COMPLIANCE layer, and it is empty.**
+
+---
+
+## Pass 125 (2026-12-19) — catering & craft service: **ten agents, zero stars, and the licence metadata is wrong on three of them**
+
+**Plane taken from pass 124's pre-registered shelf** (🥇🥇🥇, carried since pass 123). Every slug below
+passed `git ls-remote --symref --exit-code`; every licence was **read from bytes on the measured
+`default_branch`**, case-probing seven canonical filenames plus manifests. An invented control
+(`ThisIsNotAnInventedControl/zzz-fake-repo-125`) returned `git_rc=128` against `0` for all 22 real repos.
+
+| Agent | Repo | ★ | Licence (bytes) | API | Pushed | Role on a craft-service engagement |
+|---|---|---|---|---|---|---|
+| FSA food-safety MCP | [CSOAI-ORG/fsa-food-safety-mcp](https://github.com/CSOAI-ORG/fsa-food-safety-mcp) | 0 | **MIT** (1,069 B) | MIT | 2026-12-07 | Compliance Q&A over UK FSA + EU Reg 178/2002: classification, allergen labelling, traceability, recall |
+| Restaurant AI MCP | [CSOAI-ORG/restaurant-ai-mcp](https://github.com/CSOAI-ORG/restaurant-ai-mcp) | 0 | **MIT** (1,081 B) | MIT | 2026-12-07 | Generic restaurant/food-service tool surface for an agent |
+| FoodGuard | [TechTharun/foodguard](https://github.com/TechTharun/foodguard) | 0 | **Apache-2.0** *(by reference, 744 B)* | 🔴 NOASSERTION | 2026-09-23 | Allergen screening, packaged-food labels, recalls, preliminary hazard analysis |
+| Compass MCP | [compass-food/compass-mcp](https://github.com/compass-food/compass-mcp) | 0 | **MIT** (1,082 B) | MIT | 2026-10-20 | Explainable dietary-restriction decisions — the crew-allergy question |
+| HACCP-Log | [InGarlicBreadWeTrust/haccp-log](https://github.com/InGarlicBreadWeTrust/haccp-log) | 0 | **MIT** (1,077 B) | MIT | 2026-10-21 | 🥇 Stdlib-only, no network: cold-chain log, time-temperature-abuse detection, SHA-256 audit chain |
+| HACCP-VSh | [smol0901-jpg/Haccp-VSh](https://github.com/smol0901-jpg/Haccp-VSh) | 0 | **MIT** (1,069 B) | MIT | 2026-09-08 | 🇷🇺 LAN-local SQLite server + PWA, template management, Excel/JSON export |
+| OpenHACCP | [krautdawg/openhaccp](https://github.com/krautdawg/openhaccp) | 0 | **AGPL-3.0** (34,524 B) | AGPL-3.0 | 2026-12-16 | 🇩🇪 Four days old. Control plans, overdue tracking, deviations + mandatory corrective action, inspector PDF |
+| AI-HACCP | [Sam9682/ai-haccp](https://github.com/Sam9682/ai-haccp) | 0 | 🔴 **NONE** | NONE | 2026-12-19 | Natural-language temperature/incident logging via remote MCP. **Explicitly refuses to supply limits** |
+| Food-Facts MCP | [razvannicolae/Food-Facts-MCP](https://github.com/razvannicolae/Food-Facts-MCP) | 0 | 🔴 **NONE** | NONE | 2026-03-22 | USDA FoodData Central + FatSecret lookups |
+| HACCP API | [O-Nics/haccp](https://github.com/O-Nics/haccp) | 0 | 🔴 **CONTRADICTORY** | NONE | 2026-10-07 | Multi-tenant Laravel HACCP API with RBAC + OpenAPI. **Study only** |
+
+🔴 **Ten agents, and the maximum of the star distribution is 0 — not the median, the maximum.** Reported as
+the **range of per-layer values** per `healthcare c47`'s `3047-R2` rather than as a single plane figure:
+**agent layer 0–0; platform layer 1–56,569.**
+
+### Licence states on this plane, by channel
+
+| State | Instance | Why metadata is wrong |
+|---|---|---|
+| `grant-by-reference` 🆕 | `foodguard` (744 B), `openrecipeformat` (612 B) | Apache **notice stanza** shipped as `LICENSE`; the 11,357 B of terms incorporated only by URL |
+| `grant-aumentado` | `Chicago/food-inspections-evaluation` (+18-word dependency notice, curly quotes, no title line) | Classifier needs the literal words *MIT License* |
+| `grant-con-prosa` | `foodcoops/foodsoft` | AGPL body behind a prepended project description |
+| `grant-ortografico` 🆕 | `HiEventsDev/Hi.Events` | File is spelled **`LICENCE`**, not `LICENSE` |
+| `grant-por-puntero` | `odoo/odoo` | `LICENSE` defers to a separate `COPYRIGHT` file |
+| `manifiesto-en-blanco` 🆕 | `O-Nics/haccp` | README says MIT · `composer.json` says `"license": ""` · no file. **Three channels, three kinds of answer** |
+| `fuente-disponible` | `TandoorRecipes/recipes`, `databricks.../lakehouse-industry-data-models` | Real restriction; API reports the same `NOASSERTION` as the four adoptable states above |
+
+**Of 8 `NOASSERTION` repos the bytes resolve 8, and 2 are genuinely non-commercial.**
+🔴 **`healthcare c47` recorded "of 6 `NOASSERTION` the bytes resolve 6 and NONE is non-commercial" for two
+consecutive passes. That streak BREAKS here — and it breaks on the single clause most hostile to a
+consultancy.** 📌 **Exactly why `3047-R2` forbids importing a distribution between planes.**
+
+### 🔴 What does not exist, stated as a measured gap rather than left silent
+
+**There is no film, TV, set or production craft-service agent.** Not one of the 22 existence-gated repos
+names film, TV, set or production in its description; `craft service catering in:name` returns **0**; and
+`craftservice in:name` returns **5**, none of them food. **The only on-set craft/catering ordering product
+located in any channel is [Crafty Film](https://crafty.film/) — proprietary, closed, no repository.**
+⚠️ **Reported from search results only: `crafty.film` is refused by this session's network policy, so the
+product was NOT verified live and no claim is made about its current state.**
+

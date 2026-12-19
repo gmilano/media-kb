@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,98 @@ updated: 2026-12-18
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-19 — pass 125: **a 41× phrase inflation caught on the FIRST query, and a 476★ government model the API calls unlicensed**
+
+**Plane:** catering & craft service. **`phrase_gate_v11` was applied from the first query of the pass rather
+than after a failed prediction** — pass 124's debt 1, discharged.
+
+### 🥇 The phrase gate, applied before any count was published
+
+| Query | `in:name` count | **Concatenated control** | Inflation | Top hits READ |
+|---|---|---|---|---|
+| `craft service` | **205** | `craftservice` **5** | **41×** | **0 of 12 on-plane** |
+| `craft services` | **63** | `craftservices` **4** | **16×** | — |
+| `food safety` | **1,402** | `foodsafety` **283** | **5×** | — |
+| `craft service catering` | **0** | — | — | three-token conjunction collapses to zero |
+
+🔴 **The inflation RATE is term-dependent — 41× for `craft service`, 5× for `food safety` — so it cannot be
+corrected with a constant factor. There is no retro-fix for this KB's historical counts.**
+
+**What the 12 read hits actually were:** `hi-craft/Wechat-AccessibilityService` (16★, WeChat automation) ·
+`ZorTik/craftingstore-gateway-service` (3★, Minecraft store payments) · `DexDevLab/DexCraftBackgroundServices`
+· `xtremislv/career-crafter-interview-service` · `py-craft/ApiService` · `nlpn1408/coffee-craft-user-service` ·
+`Omnilon/ByteCrafters-IT-Services`. 🥇 **The closest name match of all 205,
+[`StewLG/CraftServices`](https://github.com/StewLG/CraftServices) (1★), is an air-to-ground buddy flight
+system for FPV drone OSDs.** Two mechanisms compose: **`craft` as a substring** (Minecraft, crafting,
+crafter, aircraft) **and `service` as a microservice suffix.**
+
+### The repository layer, existence-gated and licence-read from bytes
+
+| Repo | ★ / forks | Licence **from bytes** | API says | Pushed | Adoptable? |
+|---|---|---|---|---|---|
+| [odoo/odoo](https://github.com/odoo/odoo) | 56,569 / 34,588 | **LGPL-3.0** (via `COPYRIGHT` pointer) | 🔴 NOASSERTION | 2026-12-19 | ⚠️ copyleft (weak) |
+| [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) | 14,196 / 1,787 | **AGPL-3.0** | AGPL-3.0 | 2026-12-18 | ⚠️ copyleft |
+| [grocy/grocy](https://github.com/grocy/grocy) | 9,782 / 854 | **MIT** (`LICENSE.md`, 1,096 B) | MIT | 2026-12-18 | ✅ **yes** |
+| [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) | 8,784 / 920 | 🔴 **Commons Clause over AGPL** | 🔴 NOASSERTION | 2026-12-16 | ⛔ **NO — see below** |
+| [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) | 4,233 / 769 | **AGPL-3.0** (file spelled **`LICENCE`**) | 🔴 NOASSERTION | 2026-12-18 | ⚠️ copyleft |
+| [Chicago/food-inspections-evaluation](https://github.com/Chicago/food-inspections-evaluation) | **476** / — | 🥇 **MIT** (title-less, curly quotes, +18-word notice) | 🔴 NOASSERTION | ⚠️ 2019-04-15 | ✅ **yes** |
+| [foodcoops/foodsoft](https://github.com/foodcoops/foodsoft) | 362 / 162 | **AGPL-3.0** (prepended project prose) | 🔴 NOASSERTION | 2026-12-18 | ⚠️ copyleft |
+| [databricks-industry-solutions/lakehouse-industry-data-models](https://github.com/databricks-industry-solutions/lakehouse-industry-data-models) | 259 / — | 🔴 **"DB license" — vendor-proprietary** | 🔴 NOASSERTION | 2026-12-17 | ⛔ **NO** |
+| [techhat/openrecipeformat](https://github.com/techhat/openrecipeformat) | 153 / — | **Apache-2.0 _by reference_** (612 B) | 🔴 NOASSERTION | ⚠️ 2022-10-16 | ✅ yes (stale) |
+| [eventalapp/evental](https://github.com/eventalapp/evental) | 25 / 1 | **AGPL-3.0** | AGPL-3.0 | 2026-07-05 | ⚠️ copyleft |
+| [janishutz/libreevent](https://github.com/janishutz/libreevent) | 1 / 1 | **GPL-3.0** | GPL-3.0 | 2026-05-08 | ⚠️ copyleft |
+| [intel-retail/storewide-loss-prevention](https://github.com/intel-retail/storewide-loss-prevention) | 1 / 11 | 🔴 **NONE** | NONE | 2026-12-16 | ⛔ no grant |
+| [yoi-13/Catering_web](https://github.com/yoi-13/Catering_web) | 0 / 0 | **MIT** (1,085 B) | MIT | 2026-12-15 | ✅ yes — but its own README calls it an experiment |
+
+### 🥇🥇🥇 The finding that changes how this KB reads a licence
+
+**`Chicago/food-inspections-evaluation` — 476★, published by the City of Chicago itself, is MIT, and GitHub
+reports it as unlicensed.** Measured, not asserted: normalising its `LICENSE.md` gives **1,166 B / 180 words**
+against the plane's MIT constant of **1,025 B / 162 words**, and a **word-level diff against a known-MIT file
+on the same plane** returns exactly three operations — two straight-quote → **curly-quote** substitutions
+(`"Software")` → `“Software”)`) and one inserted 18-word sentence: *"Libraries and other software utilized in
+this repository are copyrighted and distributed under their respective open source licenses."*
+📌 **Three cosmetic deviations — a missing title line, smart quotes, and a factual dependency notice —
+and none of them is legal. It is MIT. The single most valuable artefact on this plane is invisible to any
+census that trusts `license.spdx_id`.** 🔵 **This is `healthcare c47`'s `grant-aumentado` reproduced in a
+second industry, now measured to the word — and the augmentation is a different one (a dependency notice,
+not a clinical disclaimer), so the state generalises.**
+
+### ⛔ The licence clause that is specifically fatal to a consultancy
+
+**`TandoorRecipes/recipes` (8,784★) is Commons Clause**, and the clause names our business model in its own
+text: *"'Sell' means ... to provide to third parties, for a fee or other consideration (including without
+limitation **fees for hosting or consulting/support services** related to the Software), a product or service
+whose value derives, entirely or substantially, from the functionality of the Software."*
+🔴 **A Globant engagement built on Tandoor is the prohibited act, by name.** Every search result this pass
+described it as "open source". 🔵 Its licence body still points at `https://github.com/vabene1111` — the
+pre-rename owner — which is exactly the rename trap `exists_v2` exists to catch.
+
+### New or moved in the last seven days (2026-12-12 → 2026-12-19)
+
+- 🥇 **[krautdawg/openhaccp](https://github.com/krautdawg/openhaccp) — CREATED 2026-12-15, four days old**,
+  AGPL-3.0, German. The only artefact on the plane that ships **limit values with their legal basis** and a
+  one-click PDF for the `Lebensmittelkontrolle`. Names `Catering, Kantine` in its own scope.
+- `Sam9682/ai-haccp` pushed **2026-12-19**, the morning this pass ran — still no licence file.
+- `yoi-13/Catering_web` pushed 2026-12-15 · `TandoorRecipes/recipes` 2026-12-16 ·
+  `intel-retail/storewide-loss-prevention` 2026-12-16 · `databricks.../lakehouse-industry-data-models` 2026-12-17 ·
+  `grocy`, `mealie`, `Hi.Events`, `foodsoft` all 2026-12-18 · `odoo` 2026-12-19.
+
+### 🔴 Two instrument defects measured this pass
+
+1. **`main` is wrong for 5 of the 27 slugs published (18.5 %), and for 4 of the 22-repo census (18.2 %).**
+   Measured default branches include `develop` (`Hi.Events`, `recipes`), `mealie-next` (`mealie`),
+   `20.0` (`odoo`) and — found during the pre-commit re-verification, not the census —
+   **`public-github-stewlg`** (`StewLG/CraftServices`). Pass 124 found one `v0.9.0`; **this pass puts a rate
+   on it, from two independent samples that agree.** A raw URL hardcoding `main` 404s on nearly a fifth of
+   everything published here.
+2. 🥇 **`MIT` ⊂ `perMIT`, `liMITing`, `liMITs`, `subMIT`, `transMIT` — and `permit` is this plane's central
+   regulatory term.** A case-insensitive grep for `MIT` over this plane's own vocabulary
+   (*"temporary food establishment permit / rate limiting / submit / transmit"*) returns **4 hits; the
+   word-boundary form returns 0.** 🔴 **The detector contaminated itself, inside the pass whose job was to
+   avoid contamination.** Fixed to `grep -oE '\b(MIT|Apache-2\.0|…)\b'`, case-SENSITIVE, before any grant
+   was published. **Pass 124's `lumber` ⊂ `plumber` mechanism, reproduced in the licence classifier.**
 
 ## 2026-12-18 — pass 124: **a 123-hit count that measured nothing, and a 39,725★ repo hiding behind an HTTP 422**
 

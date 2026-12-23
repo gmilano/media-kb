@@ -11326,3 +11326,96 @@ finding (see `intel/trends.md` pass 126): every one of them **observes** an anim
 engagement may take the toolkit permissively and **must negotiate the data separately**. A licence audit
 that walks the dependency tree sees MIT and never reaches it — the same shape `financial` pass 44 measured
 on Brazil's Pix specification, reproduced here with the grant files one directory apart.
+
+## Pass 127 (2026-12-23) — grip, rigging & dolly: **the craft vocabulary outlived its referent, and the best artefact on the plane is an AI-benchmark fixture with no licence**
+
+Plane pre-registered 🥇🥇🥇 by pass 126's shelf. Envelope `compose/predictions_pass127.md` (**6,587 B**,
+`sha256_12 50f5bd914192`), sealed **2026-12-23T15:35:39Z, before the first search**. Inherited probe values
+**re-measured, not carried** (`3047-R2`). Census: **28 slugs, 26 existence-gated ALIVE with
+`git ls-remote --symref --exit-code`, 1/1 negative control DEAD**, licences **read from bytes** on the
+measured `default_branch` via `raw.githubusercontent.com`.
+
+🥇🥇🥇 **The finding that reorganises the whole plane: the grip department's vocabulary is now used
+correctly only by software that moves a VIRTUAL camera.** Split the census by what the named move
+actually moves and the licence hygiene inverts completely:
+
+| Tier | n | Permissive | Reading |
+|---|---|---|---|
+| **Physical camera support** (sliders, pan-tilt, cranes) | 10 | **1 / 10 — 10.0 %** | GPL, AGPL, `NONE`, `NOASSERTION`, and an open-**hardware** licence |
+| **Virtual camera** (game engines, video models, 3D) | 3 | **3 / 3 — 100.0 %** | MIT and Apache-2.0, every one |
+
+📌 **Same words — dolly, truck, pedestal, crane, orbit — and a 10 % / 100 % split on whether the thing
+being rigged exists.** This is `126-R4` (*measure the tiers separately*) reproducing on its first use, and
+it is the opposite of what the plane's physical seniority would predict.
+
+### The agent & artefact census — what is actually on this plane
+
+| Repo | ★ | Licence (read from bytes) | Default branch | What it is |
+|---|---|---|---|---|
+| [`tiezhu996/stage-rigging-cue-interlock`](https://github.com/tiezhu996/stage-rigging-cue-interlock) | 0 | 🔴 **NO LICENCE FILE** (5 filenames probed) | `bug010_green` | 🥇🥇🥇 Offline cue-interlock rehearsal workbench for theatre rigging programmers and safety reviewers. **Go backend, 112 files, `interlock/evaluator.go` + `graph.go` + `interpolation.go` all with tests.** See below — it is a benchmark fixture |
+| [`kristopolous/dollygrip`](https://github.com/kristopolous/dollygrip) | 0 | **Apache-2.0** (11,358 B) | `main` | 🥇🥇 Named camera moves as **parametric 3D trajectories** driving LTX-2.5 via a camera-motion IC-LoRA. The dolly grip's craft re-expressed as generative-video control |
+| [`h3r2tic/dolly`](https://github.com/h3r2tic/dolly) | **486** | **Apache-2.0** | `main` | "Composable camera rigs" — Rust crate. The most-starred permissive artefact bearing grip vocabulary, and it has never touched a set |
+| [`WilliamFischer02/DollyGrip`](https://github.com/WilliamFischer02/DollyGrip) | 0 | **MIT** (1,100 B) | `main` | Minecraft Fabric mod: visible camera rig, keyframed orbit / truck / dolly / dolly-zoom / pedestal / crane, frame-locked PNG export, shot list per world |
+| [`isaac879/Pan-Tilt-Mount`](https://github.com/isaac879/Pan-Tilt-Mount) | **525** | **MIT** (1,082 B) | 🔴 `TMC2208-Drivers` | The **only permissive repo in the physical tier**, and the most-starred artefact in it. Stepper pan-tilt head, Arduino |
+| [`MkFoster/dolly-grip-bot`](https://github.com/MkFoster/dolly-grip-bot) | 0 | **MIT** (1,068 B) | `master` | Alexa-controlled Lego EV3 camera dolly. **The only repo where the film term means the film thing and the thing is a toy** |
+| [`bumrahh/Stage-Rigging-Cue-Drift-Prediction`](https://github.com/bumrahh/Stage-Rigging-Cue-Drift-Prediction) | 0 | **CC0-1.0** (7,048 B) | `main` | ⚠️ **Synthetic ML challenge**: its own README says `generate_raw.py` *"creates a deterministic synthetic raw dataset"*, with `grade.py`, `rubrics.yaml`, `problem.md` |
+
+**Seven rows, seven real repositories, and not one of them is a product a grip department could use.** No
+padding: `rigging plot in:name` returns a **true 0**, and the physical tier is listed in
+`repos/foundations.md` rather than here because none of it is an agent.
+
+### 🥇🥇🥇 The synthetic-fixture tier — a new class of census hit, and it is the most on-plane artefact found
+
+`tiezhu996/stage-rigging-cue-interlock` is, by content, **the best stage-rigging software on GitHub**. It
+models flown devices and their physical operating limits, cue actions and dependencies, versioned interlock
+rules, deterministic timeline expansion, and **immutable collision and rule evidence**. Its `.impeccable.md`
+names its users — *"theatre rigging programmers and safety reviewers working together at a desk during
+offline rehearsal planning"* — and its README carries an explicit safety boundary: it connects to **no
+hoist, console, PLC or stage machinery** and issues **no motion commands**.
+
+**And it was manufactured to be solved by an agent.** Measured, not inferred:
+
+| Signal | Measurement |
+|---|---|
+| Branches | **21**, named `bug001_red` / `bug001_green` … `bug010_green` — ten matched red/green pairs |
+| `HEAD` | points at `bug010_green`, i.e. a *repaired* variant, not a trunk |
+| Repository description | *"0-1 Go annotation project"* |
+| Extra top-level files | `.impeccable.md`, `runtime_smoke.json`, `benzhi.Dockerfile`, `BENZHI_README.md` |
+| Licence | 🔴 **none at `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENSE-APACHE`** |
+| Stars | **0** |
+
+⇒ **`127-R1`: a census of any craft plane must now distinguish a FOURTH tier — artefacts generated as
+agent-evaluation fixtures.** They are **more domain-accurate than real projects on the same plane**, because
+they were written from a domain specification rather than from a practitioner's itch, and they are
+**unusable**: no licence, no trunk, no users, and a repository whose branch structure encodes ten planted
+defects. 📌 **Detector, cheap and specific: paired `bugNNN_red`/`bugNNN_green` branch sets, a description
+naming an annotation or labelling task, and zero stars. One `git ls-remote --heads` call.**
+
+🥇 **The ladder this KB has been climbing now has a rung above prose-in-a-fixture.** Pass 126: the plane's
+governing phrase exists on GitHub only as a README gag. Pass 127: the plane's best software exists only as
+a test for AI agents. **PROCESS ▸ CAMPO ▸ CASILLA ▸ PROSE-IN-FIXTURE ▸ THE WHOLE APPLICATION AS FIXTURE.**
+
+### 🥇🥇 `key grip` is three homonyms and a cryptographic primitive
+
+`"key grip" in:name` returns **3**, and **all three are off-plane by three different mechanisms**:
+
+| Repo | ★ | What it actually is |
+|---|---|---|
+| `rubbercitywizards/KeyGrip` | **155** | An iOS/Mac **pasteboard manager** with presentation notes |
+| `greathorse12/KeyGrip-public` | 1 | Touch widgets for running a **home theater** from a phone — the *other* theatre |
+| `f0rbit/key-grip` | 0 | The website of a **band called Key Grip** |
+
+And the concatenated control `keygrip in:name` returns **21**, headed by
+[`crypto-utils/keygrip`](https://github.com/crypto-utils/keygrip) at **929★ MIT** — the Node.js
+cookie-signing library. ⇒ **The head of the grip department shares a name with a cryptographic key holder,
+and the cryptographic one outweighs every film artefact on this plane combined by roughly 2:1.**
+📌 This is `3049-R4` (*capture is language- and domain-specific*) in English, on a trade role.
+
+### 🔴 `c-stand` is UNPROBEABLE — added to the permanent unusable-token list
+
+`c-stand in:name` returns **25,477**, headed by `WordPress/WordPress-Coding-Standards` (2,849★),
+`standard/eslint-config-standard`, `slevomat/coding-standard`, `stylelint/stylelint-config-standard`.
+**The hyphen is stripped and the token is absorbed as the suffix of `*-coding-standard`.** The grip
+department's single most iconic object cannot be searched for by name.
+⇒ **Same family as `MIT` ⊂ `LIMITED` and `AHA` ⊂ `Sub-Saharan`, different mechanism: not substring but
+HYPHEN-STRIPPING PLUS SUFFIX ABSORPTION.** 📌 **Unusable tokens now: `MIT`, `AHA`, `c-stand`.**

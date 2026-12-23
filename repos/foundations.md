@@ -12304,3 +12304,82 @@ The two AGPL files disagree by ten words (**5,545** vs **5,535**).
 **18.2 %** — ✅ **`126-P8` predicted ≥ 10 % and the figure lands on the ~18 % the fleet measured in two
 earlier independent samples.** A hardcoded `main` would have mis-read the licence of the single most
 important permissive repo on the plane (`sleap`) and of the plane's **only** on-plane artefact.
+
+## Pass 127 (2026-12-23) — the grip & rigging foundation: **the permissive mass is in STRUCTURAL ANALYSIS, and the Apache-2.0 byte constant splits three ways in one census**
+
+Existence gated with `git ls-remote --symref --exit-code`; licences **read from bytes** on the measured
+`default_branch`; stars / SPDX / `archived` / `pushed_at` from `search/repositories`.
+
+### The foundation tier — five repos, all verified, all usable
+
+| Repo | ★ | Licence (bytes read) | Last push | Default branch | Why it is the foundation here |
+|---|---|---|---|---|---|
+| [`JWock82/PyNite`](https://github.com/JWock82/PyNite) | **807** | **MIT** (1,072 B) | **2026-12-19** | `main` | 🥇 3D linear-elastic FEA in pure Python: member point loads, linearly varying distributed loads, nodal loads, **load cases combined into load combinations**, P-Δ for frames. This is the rigging load calculation, and it is MIT and pushed four days ago |
+| [`SMPTE/ris-osvp-metadata-camdkit`](https://github.com/SMPTE/ris-osvp-metadata-camdkit) | 55 | **BSD-3-Clause** (`LICENSE.txt`, 1,507 B, opens *"Copyright (c) Society of Motion Picture and Television Engineers"*) | **2026-12-21** | `main` | **OpenTrackIO** reference implementation — camera position, orientation and lens data on the wire. The one standards-body repo on this plane, and it is permissive |
+| [`ros-industrial/kuka_experimental`](https://github.com/ros-industrial/kuka_experimental) | 346 | **Apache-2.0** (11,323 B) | 2025-05-28 | 🔴 `melodic-devel` | Drivers for the industrial arms used as motion-control camera rigs. The robot under a Bolt-class rig is a KUKA, and its open driver stack is Apache |
+| [`isaac879/Pan-Tilt-Mount`](https://github.com/isaac879/Pan-Tilt-Mount) | **525** | **MIT** (1,082 B) | 2021-10-29 | 🔴 `TMC2208-Drivers` | The only permissive repo in the physical-support tier, and the most-starred one |
+| [`nebulabroadcast/nebula`](https://github.com/nebulabroadcast/nebula) | 333 | ⚠️ **GPL-3.0** | **2026-12-18** | 🔴 `develop` | MAM + broadcast automation, in 24/7 use since 2012. Listed as the adjacency, **not** as a dependency — see the licence note |
+
+**Five rows because five were verified.** `ritchie46/anaStruct` and `sempex/openslide` are **ALIVE on
+`ls-remote` and are not listed**, because `search/repositories` answered **HTTP 422** for both and their
+licence and star counts are therefore unmeasured — see the channel note below.
+
+### The physical-support tier — populous, and almost entirely unusable
+
+`camera slider in:name` returns **232**. The top of that distribution, read:
+
+| Repo | ★ | Licence | Default branch |
+|---|---|---|---|
+| [`SasaKaranovic/DIY-Camera-Slider`](https://github.com/SasaKaranovic/DIY-Camera-Slider) | 132 | ⚠️ GPL-3.0 | `master` |
+| [`digitalbird01/DigitalBird-Camera-Slider`](https://github.com/digitalbird01/DigitalBird-Camera-Slider) | 119 | 🔴 **NONE** | `master` |
+| [`clehn8ok/DIY3AxisCameraSlider`](https://github.com/clehn8ok/DIY3AxisCameraSlider) | 37 | 🔴 **NONE** | — |
+| [`dmcke5/ESP32_3Axis_CameraSlider`](https://github.com/dmcke5/ESP32_3Axis_CameraSlider) | 31 | 🥇 **CERN-OHL-S-2.0** (13,276 B) | `main` |
+| [`NEWTech-Creative/3Axis_Camera_Slider_DIY_Arduino`](https://github.com/NEWTech-Creative/3Axis_Camera_Slider_DIY_Arduino) | 29 | ⚠️ GPL-3.0 | — |
+
+📌 **Zero permissive repositories in the top five of the plane's most populous tier**, and tier-wide
+**1 of 10 — 10.0 %**.
+
+🥇 **`127-R2`: a plane whose artefact is a MACHINE returns a HARDWARE licence, and this KB's taxonomy had
+no row for one.** `CERN-OHL-S-2.0` is **strongly reciprocal** and reciprocates over *hardware designs* — a
+category the fleet's software-only SPDX reading silently treats as "some copyleft". **It appeared twice in
+this census** (`dmcke5/ESP32_3Axis_CameraSlider`, `Liononway/3-axis-motion-controlled-camera-crane`).
+**Measured byte length, for the fingerprint table: 13,276 B.**
+
+### 🥇🥇🥇 The Apache-2.0 constant: three values in ONE census, and the difference that costs ZERO bytes is the one that matters
+
+Pass 126 published the triple **(normaliser, unit, value)** as `126-R1`, and `healthcare c49` confirmed
+11,357 B raw across three industries. **This pass measured three Apache-2.0 files on one plane and got
+three different numbers, none of them 11,357:**
+
+| Repo | Raw bytes | Leading blank line + 33-space title indent | Trailing newline | Placeholder style |
+|---|---|---|---|---|
+| `kristopolous/dollygrip` | **11,358** | ✅ present | ✅ present | `[yyyy] [name of copyright owner]` |
+| `zy13027/Stage_Wire_Rigging` | **11,324** | ❌ absent | ✅ present | `{yyyy} {name of copyright owner}` |
+| `ros-industrial/kuka_experimental` | **11,323** | ❌ absent | 🔴 **absent** | `{yyyy} {name of copyright owner}` |
+
+**Decomposed by `diff` against each other, not asserted:**
+
+- `wire − kuka = 1 B` — **exactly the final newline**. (`\ No newline at end of file` on kuka.)
+- `dolly − wire = 34 B` — **exactly one leading `\n` plus the 33 spaces that centre the title.**
+- `dolly` vs the other two also differs in the **bracket style of the appendix placeholder**
+  (`[]` versus `{}`) — and **that difference costs 0 B, because the strings are the same length.**
+
+🥇🥇🥇 **`127-R3`: the placeholder style identifies the UPSTREAM REVISION of the Apache text, and no byte
+count can see it.** `{}` is the older apache.org rendering; `[]` is the current one. Two files can agree on
+the byte count and come from different revisions of the licence, and two files from the *same* revision
+differ by 1 B over a newline. ⇒ **`126-R1`'s triple is INSUFFICIENT. The fingerprint is a QUADRUPLE:
+(normaliser, unit, value, upstream revision)** — and the fourth term is the only one an audit cares about,
+because it is the only one that is not an accident of whoever pressed Save.
+
+📌 **Legitimate values of the "same" Apache-2.0 text now measured by this fleet: 10,177 · 11,323 · 11,324 ·
+11,357 · 11,358.** 📌 **MIT, same census: 1,068 · 1,072 · 1,082 · 1,100 B** — four values on one plane,
+extending `healthcare c49`'s 1,070 / 1,071 / 1,079. **The weight MARKS and NEVER DECIDES.**
+
+### 🔴 Channel defect reproduced: `search/repositories` 422s on repositories that are demonstrably alive
+
+Pass 126's debt 6 — *gate existence with `ls-remote`, never with a search hit count* — **reproduced twice
+in one census**. `sempex/openslide` and `ritchie46/anaStruct` both resolve a symref and a `HEAD` SHA
+through `git ls-remote`, and both return **HTTP 422 `"The listed users and repositories cannot be searched
+either because the resources do not exist or you do not have permission to view them"`** for a `repo:`
+qualifier that works for twenty-six other slugs in the same run. ⇒ **Two channels disagree about existence,
+and the cheap one is wrong.** They are recorded here as unmeasured rather than as absent.

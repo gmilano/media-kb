@@ -14946,3 +14946,102 @@ function words; one is an on-topic welfare handbook, **0★, unlicensed, and not
 controls in the same four scripts ran **143 / 19 / 209 / 39**, so the instrument was sound.
 ⇒ **The concatenated control is not an English-only defence; it is needed in every language whose common
 words are short.**
+
+## Pass 127 (2026-12-23) — grip, rigging & dolly: the craft's vocabulary survived its referent
+
+Plane sealed in `compose/predictions_pass127.md` (6,587 B, `sha256_12 50f5bd914192`,
+2026-12-23T15:35:39Z, before the first search). Noise series taken from the LOCAL counter: **#199–#205**
+(Trends 410–416). The global `noise_series_next` belongs to other industries and was **not touched**.
+
+### Trend 410 — 🥇🥇🥇 Noise series #199: **the plane's best software was manufactured to be solved by an AI agent**
+
+`tiezhu996/stage-rigging-cue-interlock` models flown devices and their operating limits, cue dependencies,
+versioned interlock rules, deterministic timeline expansion and immutable collision evidence — **112 files
+of Go with `interlock/evaluator.go`, `graph.go` and `interpolation.go`, each with a test** — and a
+`.impeccable.md` that names its users as *"theatre rigging programmers and safety reviewers."* It also has
+**21 branches in ten `bugNNN_red`/`bugNNN_green` pairs**, a `HEAD` on `bug010_green`, a description reading
+*"0-1 Go annotation project"*, **0★ and no licence file.**
+
+⇒ **A fourth census tier exists and the fleet has never named it: the SYNTHETIC FIXTURE.** It is
+systematically *more* domain-accurate than the real repositories beside it, because it was written from a
+specification rather than from a practitioner's itch — and it is strictly unusable. **Detector: paired
+`bugNNN_red`/`bugNNN_green` branch sets + an annotation-task description + 0★; one `ls-remote --heads`.**
+📌 **The ladder gains a rung: PROCESS ▸ FIELD ▸ CHECKBOX ▸ PROSE-IN-FIXTURE ▸ THE WHOLE APPLICATION AS
+FIXTURE.** Second instance in the same census: `bumrahh/Stage-Rigging-Cue-Drift-Prediction`, whose README
+states its dataset is synthetic and ships `grade.py` and `rubrics.yaml`.
+
+### Trend 411 — 🥇🥇🥇 Noise series #200: **an inherited probe value of 1 is a citation, not noise**
+
+Pass 126 shelved `key grip` **1** as a value to re-measure, suspecting its own probe log. The hit is
+`intel/market.md:4269` — a **WorkSafeBC / BC guideline** naming *"the construction coordinator or key
+grip"* as the qualified supervisor of scaffold erection, written by pass 124 on a different plane.
+**The regulatory anchor of this plane was already in the KB, filed under someone else's.**
+⇒ **`127-R4`: read the hit before classifying the count.** One `sed -n '4269p'` reframed the plane before
+the first search returned.
+
+### Trend 412 — 🥇🥇🥇 Noise series #201: **probe-log contamination is a property of the FILE, not of the practice**
+
+Measured both ways across the 8 content files versus `compose/predictions_*`: `key grip` **1 / 10**,
+`best boy` **0 / 5**, `dolly grip` **0 / 5**, `rigging grip` **0 / 5**. **Three inherited zeros stayed
+zero**, because pass 126's shelf lives outside the grepped set — it had already applied its own
+prescribed defence without noticing. Meanwhile `animal welfare` went **1 → 15**, because pass 126 wrote
+its *analysis of the contamination* into three content files.
+⇒ **`127-R5`: publishing zeros is safe; publishing the ESSAY about the zeros is the contaminant.** The
+write-up is now fourteen times the defect. **Pass 126's "fleet-wide and monotonic" is true only of KBs
+that put their probe logs in their content files.**
+
+### Trend 413 — 🥇🥇🥇 Noise series #202: **the licence fingerprint needs a fourth term, and it weighs nothing**
+
+Three Apache-2.0 files on one plane: **11,358 · 11,324 · 11,323 B**. `diff` pins every byte —
+**1 B is the trailing newline, 34 B is a leading newline plus 33 spaces of title centring** — and the
+remaining difference, **`[]` versus `{}` in the appendix placeholder, costs 0 B** while identifying a
+**different upstream revision** of the Apache text.
+⇒ **`127-R3`: `(normaliser, unit, value)` → `(normaliser, unit, value, UPSTREAM REVISION)`.** The only
+term an audit cares about is the one a byte count cannot see. 🔴 **11,357 B did not appear at all**, so
+`127-P6` is refuted and the fleet's constant is confirmed as a **marker, never a decision**.
+
+### Trend 414 — 🥇🥇 Noise series #203: **licence hygiene inverts on whether the camera physically exists**
+
+Physical camera support: **10 repos, 1 permissive — 10.0 %.** Virtual camera: **3 repos, 3 permissive —
+100.0 %.** Identical vocabulary (dolly, truck, pedestal, crane, orbit); opposite hygiene. The physical
+tier is hobby hardware under GPL, AGPL, `NONE` and **CERN-OHL-S-2.0**; the virtual tier is Rust crates and
+video-model tooling under MIT and Apache-2.0.
+⇒ **`126-R4` vindicated on first use**, and a sharper split than the 21.6 % / 90 % that motivated it.
+🥇 **The practical reading for Globant: the grip department's craft is adoptable only where it has been
+virtualised.** Everything that touches a real dolly is copyleft or ungranted.
+
+### Trend 415 — 🥇 Noise series #204: **`c-stand` is absorbed as a SUFFIX, which is a new failure mode**
+
+`c-stand in:name` = **25,477**, headed by `WordPress/WordPress-Coding-Standards`. The hyphen is stripped
+and the token becomes the tail of `*-coding-standard`. ⇒ Same family as `MIT` ⊂ `LIMITED` and
+`AHA` ⊂ `Sub-Saharan`, **different mechanism: hyphen-stripping plus suffix absorption, not substring.**
+📌 **Unusable-token list: `MIT`, `AHA`, `c-stand`.** 🥇 And `key grip` adds the homonym variant: three
+hits, three distinct referents (a pasteboard app at 155★, home-theatre widgets, a band), while the
+concatenated control `keygrip` is headed by a **929★ MIT cookie-signing library**.
+
+### Trend 416 — 🔴 Noise series #205: **the non-`main` default-branch figure tracks COHORT VINTAGE, not open source**
+
+**12 of 27 — 44.4 %**, against ~18 % in three earlier fleet samples. This plane's physical tier is
+Arduino-era hardware from 2014–2021, when `master` was GitHub's default.
+⇒ **`127-R6`: the statistic is a proxy for when the code was written, and it is only useful if read that
+way.** 🔴 **And it silently mixes two phenomena**: eight `master` defaults are vintage, while
+`bug010_green` is not a trunk at all but a repaired variant inside a bug-injection fixture. **Only reading
+the branch name separates them.**
+
+### 🔴 Gaps — stated, because an unstated gap looks exactly like coverage
+
+| # | Gap | Why it matters |
+|---|---|---|
+| `127-G1` | **No primary normative text was read. 31st consecutive fleet pass.** LOLER/ACOP L113, NR-35 and Portaria 1.680/2025, LPA HG11, the National Guidelines for Screen Safety, Ontario Guideline No. 43 and the ACTSAFE camera-crane guideline are **search extracts**, marked as reported at every point of use | The ACTSAFE line naming *"key grips, 2nd grips, or dolly grips"* is **the single load-bearing citation of this pass** and it rests on an extract |
+| `127-G2` | **EMEA film-specific rigging guidance: searched, not found.** HSE entertainment-sector material and any BECTU instrument did not surface | `127-P2`'s EMEA clause could not be tested, only left unrefuted |
+| `127-G3` | **Japan, Korea, India, China: no film-rigging instrument found.** APAC rests entirely on Australia | The region is one country deep |
+| `127-G4` | **Mexico, Argentina, Chile, Colombia: not covered.** LATAM rests entirely on Brazil's NR-35 | Same defect, other region |
+| `127-G5` | **`RigMechanix` is the nearest open-source fit on Earth and its licence is unverified** — SourceForge is outside every channel this KB trusts | The one potentially adoptable rigging-analysis tool is unassessable |
+| `127-G6` | **`sempex/openslide` and `ritchie46/anaStruct` are ALIVE but 422 on `search/repositories`** | Stars and licence unmeasured for two census members |
+| `127-G7` | **`belisoful/GripTruck` and `zy13027/Stage_Wire_Rigging` have no README and no description** | Two slugs counted as existing and classified as unreadable, not as findings |
+| `127-G8` | **Portaria 1.680/2025's content was not retrievable** | The most recent change to the LATAM instrument is unknown |
+
+**Code of third parties NOT EXECUTED** (reading bytes, trees and branch names is not executing).
+**One repository cloned with `--filter=blob:none --no-checkout`, which materialises no file.**
+**Zero outward actions: 0 issues, 0 PRs, 0 comments — 30th consecutive pass.**
+**No human watched this run live.**

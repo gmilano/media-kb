@@ -10,6 +10,62 @@ updated: 2026-12-23
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-23 (pass 127) — 🥇🥇🥇 **the Apache-2.0 constant splits three ways in one census, and the variation that costs ZERO bytes is the only one an audit would care about**
+
+> Infrastructure and platform repos for the **GRIP, RIGGING & DOLLY** plane. Licences read from bytes on
+> the measured `default_branch`; existence gated with `git ls-remote --symref --exit-code`.
+
+### 🥇🥇🥇 Three Apache-2.0 files, three byte counts, two upstream revisions
+
+| Repo | Raw bytes | Title indent + leading `\n` | Trailing newline | Appendix placeholder |
+|---|---|---|---|---|
+| `kristopolous/dollygrip` | **11,358** | ✅ | ✅ | `[yyyy] [name of copyright owner]` |
+| `zy13027/Stage_Wire_Rigging` | **11,324** | ❌ | ✅ | `{yyyy} {name of copyright owner}` |
+| `ros-industrial/kuka_experimental` | **11,323** | ❌ | 🔴 **absent** | `{yyyy} {name of copyright owner}` |
+
+Decomposed by `diff`, not asserted: **`wire − kuka = 1 B`, exactly the final newline.
+`dolly − wire = 34 B`, exactly one leading `\n` plus 33 spaces of title centring.** And the `[]` versus
+`{}` placeholder difference — **the only one that tells you which revision of the Apache text you have —
+costs 0 B**, because the two strings are the same length.
+
+⇒ **`127-R3`: `126-R1`'s triple (normaliser, unit, value) is insufficient; the fingerprint is a QUADRUPLE
+with UPSTREAM REVISION as the fourth term.** 📌 **11,357 B, the fleet's published constant, did NOT appear
+in this census** — `127-P6` refuted. **Known legitimate values of the same text: 10,177 · 11,323 · 11,324 ·
+11,357 · 11,358.** **MIT on this plane: 1,068 · 1,072 · 1,082 · 1,100 B.**
+
+### 🔴 `search/repositories` reports two live repositories as unsearchable — pass 126's debt 6, reproduced twice
+
+`sempex/openslide` and `ritchie46/anaStruct` resolve a symref and a `HEAD` SHA through `git ls-remote`,
+and both answer **HTTP 422** to a `repo:` qualifier that worked for twenty-six other slugs in the same run.
+**Recorded as unmeasured, not as absent.** The cheap channel is the wrong one, again.
+
+### The default-branch measurement — 44.4 %, and it demolishes the ~18 % fleet figure
+
+**12 of 27 slugs with a measured default branch are not on `main` — 44.4 %.** Three earlier fleet samples
+landed near 18 %. The branches: `master` ×8, plus `TMC2208-Drivers`, `develop`, `melodic-devel`, and
+`bug010_green`.
+
+📌 **`127-R6`: the figure tracks the COHORT'S VINTAGE, not the industry.** This plane's physical tier is
+Arduino-era hobby hardware from 2014–2021, when `master` was GitHub's default; the ~18 % samples were drawn
+from planes dominated by post-2020 ML repositories. **A fleet "constant" that moves from 18 % to 44 % on
+cohort age was never a property of open source — it is a proxy for when the code was written**, and it is
+a *useful* one: on this plane a non-`main` default is a reliable hint that the repo predates 2020.
+
+🥇 **And one non-`main` default is not vintage at all**: `tiezhu996/stage-rigging-cue-interlock` defaults to
+`bug010_green`, which is not a trunk but a *repaired variant* in a bug-injection fixture. **The same
+measurement therefore mixes two unrelated phenomena** — legacy naming and synthetic-fixture structure — and
+only reading the branch name tells them apart.
+
+### Trending infrastructure, this week
+
+| Repo | ★ | Licence | Push | Note |
+|---|---|---|---|---|
+| [`SMPTE/ris-osvp-metadata-camdkit`](https://github.com/SMPTE/ris-osvp-metadata-camdkit) | 55 | **BSD-3-Clause** | **2026-12-21** | OpenTrackIO / OpenLensIO reference implementation; reported adopted by Epic Games, Mo-Sys and Stage Precision, and supported by Unreal Engine from 5.6 |
+| [`JWock82/PyNite`](https://github.com/JWock82/PyNite) | **807** | **MIT** | **2026-12-19** | Active FEA under rigging load calculation |
+| [`nebulabroadcast/nebula`](https://github.com/nebulabroadcast/nebula) | 333 | ⚠️ GPL-3.0 | **2026-12-18** | MAM + playout automation, continuously developed since 2012 |
+| [`patch-gg/anymove`](https://github.com/patch-gg/anymove) | **826** | **Apache-2.0** | 2026-11-13 | Motion capture for any creature from one AI video — **the pass-126 animal plane and the pass-127 camera-move plane meeting in one repo** |
+| [`kristopolous/dollygrip`](https://github.com/kristopolous/dollygrip) | 0 | **Apache-2.0** | 2026-10-30 | New: named camera moves as parametric trajectories over open-weights video models |
+
 ## 2026-12-23 (pass 126) — 🥇🥇🥇 **the licence constant is a property of the CUT, not of the unit — which means pass 125 prescribed the wrong fix for the right problem, and this pass's own detector then shipped the same class of bug**
 
 > Plane: **animal performers & wrangling**. Infrastructure and platform layer.

@@ -9,6 +9,112 @@ updated: 2026-12-23
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-23 (pass 127) — 🥇🥇🥇 **the best stage-rigging software on GitHub was manufactured as an AI-agent benchmark fixture, and the grip department's vocabulary now belongs to virtual cameras**
+
+> Plane: **GRIP, RIGGING & DOLLY**, pre-registered 🥇🥇🥇 by pass 126. Envelope
+> `compose/predictions_pass127.md` (**6,587 B**, `sha256_12 50f5bd914192`) sealed **2026-12-23T15:35:39Z,
+> before the first search**. Inherited probes **re-measured, not carried** (`3047-R2`).
+> Census: **28 slugs, 26 existence-gated ALIVE, 1/1 negative control DEAD.**
+
+### 🥇🥇🥇 `127-P5` REFUTED, and the refutation is worth more than the hit would have been
+
+I sealed that the inherited `key grip` **1** would prove to be this KB's own probe record — pass 126's
+`probe_log_self_contamination`, caught in advance. **It is not.** The single hit is
+**`intel/market.md:4269`**, and it reads:
+
+> *"a qualified worker — **"usually the construction coordinator or key grip"** — supervises erection"*
+
+— a **WorkSafeBC / BC motion-picture safety guideline** row, written by pass 124 on the set-construction
+plane. ⇒ **The regulatory anchor of this entire plane was already in this KB, filed under someone else's
+plane, and pass 126's shelf had logged it as residue to re-measure.** 📌 **`127-R4`: an inherited probe
+value of 1 is not noise to clear; it is a CITATION to read. The cheapest finding of this pass cost one
+`sed -n '4269p'` and it reframed the plane before the first search result arrived.**
+
+### 🥇🥇🥇 And the contamination mechanism is narrower than pass 126 published — measured both ways
+
+| Term | Hits in the 8 **content** files | Hits in `compose/predictions_*` |
+|---|---|---|
+| `key grip` | **1** (the BC guideline above) | **10** |
+| `best boy` | **0** | **5** |
+| `dolly grip` | **0** | **5** |
+| `rigging grip` | **0** | **5** |
+
+**Three inherited zeros stayed zero.** Pass 126 declared the defect *"fleet-wide, monotonic, and therefore
+worst in the oldest and best-run KB"* — but its own shelf went into `compose/predictions_pass126_scored.md`,
+which is **outside the grepped content set**, i.e. it had already applied its own prescribed defence #2
+without noticing. Meanwhile the term it *did* write into `agents/trending.md` moved:
+
+**`animal welfare`: 1 → 15 hits in the content files**, because pass 126 wrote its *analysis of the
+contamination* into `agents/top.md`, `agents/trending.md` and `intel/trends.md`.
+
+⇒ **`127-R5`: probe-log contamination is a property of WHICH FILE the zero lands in, not of publishing
+zeros.** The honest discipline is safe; the *write-up* is the contaminant. 🥇 **The essay about the defect
+is now fourteen times bigger a contaminant than the defect was.**
+
+### 🥇🥇🥇 The synthetic-fixture tier — a fourth census tier, and it holds the plane's best artefact
+
+[`tiezhu996/stage-rigging-cue-interlock`](https://github.com/tiezhu996/stage-rigging-cue-interlock) is the
+most domain-accurate stage-rigging application on GitHub: a Go backend of **112 files** with
+`interlock/evaluator.go`, `interlock/graph.go`, `interlock/interpolation.go` — **each with a test file** —
+plus `rigging_device.go`, `cue_definition.go`, `interlock_rule.go`, a `.impeccable.md` design-context
+document naming *"theatre rigging programmers and safety reviewers"* as its users, and a README safety
+boundary disclaiming any connection to hoists, consoles, PLCs or stage machinery.
+
+**It was built to be solved by an agent:** **21 branches**, ten matched `bugNNN_red` / `bugNNN_green`
+pairs, `HEAD` pointing at `bug010_green`, description *"0-1 Go annotation project"*, `runtime_smoke.json`,
+**0★, and no licence file at any of five filenames probed.**
+
+⇒ **`127-R1`: census a craft plane in 2026 and you will hit artefacts generated as agent-evaluation
+fixtures. They are MORE domain-accurate than the real projects beside them — written from a specification
+rather than from a practitioner's itch — and they are strictly unusable.** 📌 **Detector: paired
+`bugNNN_red`/`bugNNN_green` branch sets + an annotation-task description + 0★. One `git ls-remote --heads`.**
+🥇 Second instance in the same census: `bumrahh/Stage-Rigging-Cue-Drift-Prediction` (CC0-1.0), whose README
+states outright that its dataset is *"a deterministic synthetic raw dataset"* with `grade.py` and
+`rubrics.yaml`. **Two of the plane's four most on-topic repositories are fixtures.**
+
+### 🥇🥇 The 10 % / 100 % split: licence hygiene inverts on whether the camera is real
+
+| Tier | n | Permissive | Example |
+|---|---|---|---|
+| Physical camera support | 10 | **10.0 %** | `digitalbird01/DigitalBird-Camera-Slider` 119★ **NONE** |
+| Virtual camera | 3 | **100.0 %** | `h3r2tic/dolly` 486★ **Apache-2.0** |
+
+**Same vocabulary, opposite hygiene.** `126-R4` asked for tiers to be measured separately; on its first
+application it produced a cleaner split than the one that motivated it.
+
+### 🥇🥇 `key grip` is three homonyms, and a 929★ cryptographic library
+
+`"key grip" in:name` = **3**: an iOS **pasteboard manager** (155★), touch widgets for a **home theater**
+(the other theatre), and **a band's website**. Concatenated control `keygrip` = **21**, headed by
+`crypto-utils/keygrip` at **929★ MIT** — Node.js cookie signing. 🔴 **And `c-stand in:name` = 25,477**,
+headed by `WordPress/WordPress-Coding-Standards`: the hyphen is stripped and the token is absorbed as the
+suffix of `*-coding-standard`. **Unusable-token list is now `MIT`, `AHA`, `c-stand`.**
+
+### Probes, in full — every non-zero READ, every zero stated
+
+| Probe (`in:name`) | Hits | Read result |
+|---|---|---|
+| `key grip` | 3 | 0 on-plane — pasteboard app, home-theatre widgets, a band |
+| `keygrip` (concatenated control) | 21 | 0 on-plane — cookie signing, a Minecraft mod, Deno ports |
+| `dolly grip` | 2 | **1 on-plane**: a Lego EV3 camera dolly (MIT). The other is a Minecraft mod |
+| `dollygrip` (control) | 3 | **1 on-plane-adjacent**: `kristopolous/dollygrip`, Apache-2.0, generative camera moves |
+| `camera dolly` | 21 | 0 on-plane — three.js helpers, VRChat tools, one 3-axis build (GPL-3.0) |
+| `camera slider` | **232** | The physical tier. Top 5 read: 2 GPL, 2 `NONE`, 1 CERN-OHL-S |
+| `camera crane` | 7 | 1 relevant (`Liononway`, CERN-OHL-S-2.0, 1★); the rest are crane *birds* and construction cranes |
+| `motion control camera` | 18 | 0 adoptable — all ≤2★, mostly `NONE` |
+| `stage rigging` | 7 | **2 fixtures, 1 thesis, 1 unreadable, 3 noise** |
+| `grip truck` | 1 | `belisoful/GripTruck`, 1★, no description, no README — **unreadable, recorded as unmeasured** |
+| `jib arm` | 3 | 0 on-plane — an Arma 3 mod, a chatbot arm, lootable armbands |
+| `gaffer film` | **0** | True zero |
+| `rigging plot` | **0** | True zero |
+| `virtual camera dolly` | **0** | True zero |
+| `cinematography camera move` | **0** | True zero |
+| `c-stand` | 25,477 | 🔴 **Unprobeable** — see above |
+| `slider camara` (ES) | 2 | 1 Spanish-language slider, **ungeolocatable**; 1 Lithuanian author |
+| `dolly camara` (ES) | **0** | True zero |
+| `maquinista cine` (ES) | **0** | True zero |
+| `grua camara` (ES) | **0** | True zero |
+
 ## 2026-12-23 (pass 126) — 🥇🥇🥇 **the KB's own published zeros have become the next pass's false positives, and `AHA` — the acronym of the body that certifies this entire plane — scores 55 hits and zero on-plane**
 
 > Plane: **ANIMAL PERFORMERS & WRANGLING**, pre-registered 🥇🥇🥇 by pass 125. Envelope

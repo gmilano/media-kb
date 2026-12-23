@@ -6442,3 +6442,45 @@ unit here is the join between a permissive observation stack and a greenfield co
 debt 3, fifth plane running): Animl's `NOASSERTION` hides an explicit commercial prohibition, which is the
 difference between a reference architecture and a legal problem. **A licence audit that trusts the API
 field would have shipped it.**
+
+## Pass 127 (2026-12-23) — grip, rigging & dolly: **Tier C is empty for the fifth consecutive plane, but for the FIRST time the proprietary incumbent is a mature, dominant product**
+
+✅ **`127-P3` CONFIRMED.** There is **no open-source vertical platform for grip equipment management,
+rigging documentation, lift planning or on-set work-at-height compliance** — nothing standing to this plane
+as Odoo stands to ERP, OpenMRS to healthcare or Moodle to education. Searched: `stage rigging`,
+`rigging plot`, `truss calculator`, `camera crane`, `grip truck`, `c-stand` (unprobeable, see
+`agents/top.md`), plus Spanish `slider camara`, `dolly camara`, `grua camara`, `maquinista cine`.
+
+🥇🥇🥇 **And here this plane breaks the pattern of the last four.** On carpentry (124), catering (125) and
+wrangling (126) Tier C was empty *and so was the market* — the incumbent had no product and often no
+repository. **On this plane the incumbent is excellent.**
+
+| Platform | Licence | What it is | Shape |
+|---|---|---|---|
+| **Vectorworks Braceworks** | 🔴 Proprietary add-on | Models entire rigging systems in 3D — trusses, hoists, loads — with structural analysis of the rigged result | **Tier D, and it is the category king.** The drafting standard of the industry |
+| **SkyCiv** | 🔴 Proprietary, cloud, 14-day trial | Cloud structural analysis, marketed explicitly for **event rigging** | Tier D |
+| **RigMechanix** (SourceForge) | ⚠️ **Licence unverified — not on GitHub, not `ls-remote`-gateable** | *"Rapid safety analysis of 1D and simple 2D rigged structures"* with an expandable truss and beam database | 🥇 The **nearest open-source fit on Earth**, and this KB cannot verify its licence through any channel it trusts |
+| **StageBuilder Pro** | 🔴 Proprietary, free-to-use, browser | Stage plot builder | Tier D |
+| [`nebulabroadcast/nebula`](https://github.com/nebulabroadcast/nebula) | ⚠️ **GPL-3.0**, 333★, pushed 2026-12-18 | MAM + broadcast automation in 24/7 use since 2012 | Adjacent tier: it manages the *output*, never the equipment |
+| [`tiezhu996/stage-rigging-cue-interlock`](https://github.com/tiezhu996/stage-rigging-cue-interlock) | 🔴 **NO LICENCE FILE** | The most product-shaped rigging-safety application found — **and it is an agent-evaluation fixture** (21 `bugNNN_red`/`green` branches, 0★) | **Tier F: the fixture tier.** Shaped like a product, usable by nobody |
+
+### 🥇🥇 The procurement sentence for this plane, and it is the inverse of pass 125's and 126's
+
+**On the last three planes the advice was "there is nothing to buy, so build." Here it is "there is
+something excellent to buy, and it is closed — so integrate, do not rebuild."** Braceworks already solves
+the hard part (structural analysis of a rigged truss system), it is embedded in the drafting tool every
+designer already runs, and no open-source project is within reach of it.
+
+📌 **Where the open layer wins is BELOW and BESIDE it, never against it:**
+
+- **Below** — [`JWock82/PyNite`](https://github.com/JWock82/PyNite) (**MIT**, 807★, pushed 2026-12-19)
+  gives load cases and load combinations in Python, which is what you need to *automate* a check, not to
+  *draw* one. Braceworks is interactive; PyNite is scriptable. **That is the gap and it is permissive.**
+- **Beside** — nothing in Tier D produces the one artefact every region's safety regime actually demands:
+  **the record that a competent person inspected this rig, on this date, against this limit.** Braceworks
+  proves the design; **no product proves the day.**
+
+🔵 **`NOASSERTION` and `NONE` again decided rather than labelled:** the two most product-shaped artefacts
+on the plane (`digitalbird01/DigitalBird-Camera-Slider`, 119★, *"Professional level DIY Camera Motion
+Control System"*, and the cue-interlock fixture) both carry **no licence file at all**. Sixth consecutive
+plane on which reading the bytes changed the verdict rather than the metadata.

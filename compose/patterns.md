@@ -18610,3 +18610,125 @@ back to the shot, with the tracking data doubling as the **presence record** for
 📌 **One MIT add-on turns the welfare-evidence pipeline and the creature-animation pipeline into the same
 pipeline.** 🥇 **That is the cheapest differentiator on the plane: the compliance artefact is a by-product
 of work the VFX team is already doing.**
+
+## Pass 127 (2026-12-23) — grip, rigging & dolly: concrete recipes
+
+Every component named below was **existence-gated** with `git ls-remote --symref --exit-code` and its
+**licence read from bytes** on the measured `default_branch`. 🔴 **Three exclusions first, because on this
+plane the exclusions carry more money than the inclusions:**
+
+- **Vectorworks Braceworks** is the category king and is **proprietary**. Do not try to rebuild it.
+  Integrate beside it or script beneath it.
+- [`tiezhu996/stage-rigging-cue-interlock`](https://github.com/tiezhu996/stage-rigging-cue-interlock) is
+  the best-shaped rigging application found and has **NO LICENCE FILE** and ten planted defects across
+  twenty-one branches. **Read it for its data model. Never vendor a line of it.**
+- The physical camera-support tier is **GPL-3.0, AGPL-3.0, `NONE` and CERN-OHL-S-2.0** —
+  `digitalbird01/DigitalBird-Camera-Slider` (119★) is the most product-shaped and grants nothing.
+  **`isaac879/Pan-Tilt-Mount` (MIT, 525★) is the only permissive base in the tier.**
+
+### `P127-1` — The competent-person record, keyed four ways (all regions; the artefact no incumbent produces)
+
+**The problem.** Braceworks proves the *design*. No product in any region proves **the day**: that a
+competent person inspected this rig, against this limit, on this date. And the four regions disagree about
+who the record is *about* — so a single schema with four form templates is the wrong build.
+
+**The wiring:**
+1. **Jurisdiction resolver** → selects the primary key, not the form:
+   - **North America:** `production × shooting day` (CA SPPP risk assessment; ACTSAFE names the **key grip,
+     2nd grip or dolly grip** as the qualified inspector — use that enumeration literally as the role list).
+   - **EMEA:** `asset × thorough-examination date` (LOLER 1998 + ACOP L113).
+   - **APAC:** `person × licence expiry` (NSW dogging/rigging licence; LPA HG11 as the hazard taxonomy).
+   - **LATAM:** `person × medical-fitness date` (NR-35 *trabalhador autorizado*: health assessed **and**
+     trained; recorded fall-arrest inspections; NBR 16.486 anchorage).
+2. **Load check, scripted** — [`JWock82/PyNite`](https://github.com/JWock82/PyNite) (**MIT**, 807★, pushed
+   2026-12-19): model the truss or support as a frame, attach the rigged loads as **load cases**, and
+   combine them into **load combinations**. This is the part Braceworks does interactively and nobody does
+   programmatically. **P-Δ is available for frames, which is what a tall speed-rail or a crane base needs.**
+3. **Seal** — append-only hash-chained record per rig-day: rig ID, limit checked, PyNite combination hash,
+   inspector identity and role, jurisdiction key from step 1.
+4. **Export** — the SPPP risk-assessment attachment (NA), the examination register row (EMEA), the licence
+   currency report (APAC), the *autorizado* attestation (LATAM).
+
+📌 **One MIT engine, one greenfield register, four primary keys.** 🥇 **Sell it to the HIRE COMPANY in EMEA
+and to the PRODUCTION in North America** — the duty sits on different parties, so the buyer differs even
+though the software does not.
+
+### `P127-2` — Scripted load combinations as a CI gate on the rigging plot (Global; the cheapest differentiator)
+
+**The insight.** A rigging plot changes every time a lighting or camera department asks for one more point.
+The structural check is re-run by hand, late, by one person with the licence.
+
+**The wiring:** rig definition in version control (YAML: members, nodes, fixings, point loads) →
+**`PyNite`** builds the frame and evaluates every declared load combination on every commit → fail the
+build when any member or reaction exceeds its declared limit → publish the passing combination hash into
+the `P127-1` record.
+
+📌 **This is ordinary CI applied to a structure, and no vendor on the plane offers it** because the
+incumbents are interactive drafting tools. **MIT, scriptable, and it turns a licensed human's bottleneck
+into a gate that runs in seconds.** ⚠️ **It does not replace the competent person — it gives them a diff.**
+
+### `P127-3` — The virtual-to-physical move translator (Global; built on the 100 % permissive tier)
+
+**The structural find.** Every permissively-licensed artefact bearing grip vocabulary moves a **virtual**
+camera: [`h3r2tic/dolly`](https://github.com/h3r2tic/dolly) (**Apache-2.0**, 486★, *"composable camera
+rigs"*), [`kristopolous/dollygrip`](https://github.com/kristopolous/dollygrip) (**Apache-2.0**, named moves
+as **parametric 3D trajectories** driving LTX-2.5 via a camera-motion IC-LoRA), and
+[`WilliamFischer02/DollyGrip`](https://github.com/WilliamFischer02/DollyGrip) (**MIT**, Minecraft:
+orbit · truck · dolly · dolly-zoom · pedestal · crane, frame-locked PNG export).
+
+**The wiring:**
+1. **Author the move once, parametrically** — adopt `dollygrip`'s preset model (speed, travel, easing as
+   *numbers*, not as prompt text) as the interchange shape.
+2. **Carry it on the wire** — [`SMPTE/ris-osvp-metadata-camdkit`](https://github.com/SMPTE/ris-osvp-metadata-camdkit)
+   (**BSD-3-Clause**, pushed 2026-12-21): **OpenTrackIO** for camera position, orientation and lens,
+   **OpenLensIO** for the lens model. Reported adopted by Epic Games, Mo-Sys and Stage Precision, and
+   supported in Unreal Engine from 5.6.
+3. **Execute it physically** — emit axis targets for the real rig:
+   [`isaac879/Pan-Tilt-Mount`](https://github.com/isaac879/Pan-Tilt-Mount) (**MIT**) for a pan-tilt head, or
+   [`ros-industrial/kuka_experimental`](https://github.com/ros-industrial/kuka_experimental)
+   (**Apache-2.0**, 346★) for an industrial-arm rig of the class under a motion-control crane.
+4. **Previsualise it** in the engine with the same numbers, so previs and the shoot day share one
+   trajectory rather than two interpretations of one adjective.
+
+📌 **Four permissive components — Apache, Apache, BSD, MIT and Apache — and zero copyleft.**
+🥇🥇 **The deliverable is the bridge the 10 % / 100 % split says nobody has built: the parametric camera
+move is adoptable, the physical rig that would execute it is not, and OpenTrackIO is the only
+standards-body wire format between them.**
+
+### `P127-4` — The LOLER examination register for hired production lifting equipment (EMEA; generic law, film-specific logistics)
+
+**The insight.** LOLER's **thorough examination** is a dated, per-item, legally recurring obligation on
+every hoist, sling, shackle, truss and eyebolt a production hires — and EMEA has **no film-specific
+instrument at all**, which means the duty is unambiguous and unmodified.
+
+**The wiring:** asset register keyed by serial → examination due-dates and certificates → **hire-out
+blocking** when an item's examination has lapsed → per-production manifest showing every lifting item on
+the truck with its examination status on the shoot date → the `P127-1` seal as the day's evidence.
+
+📌 **The buyer is the equipment-hire company, not the production** — they hold the LOLER duty, they hold
+the assets, and they are the only party on this plane with a recurring compliance cost and a database
+already. 🥇 **Lowest-regulatory-risk entry point on the plane: the law is generic, settled since 1998, and
+not film-specific — so nothing about the product depends on an unread normative text.**
+
+### `P127-5` — The fixture harvest (Global; method, not content — and it is free)
+
+**The insight from this pass.** `tiezhu996/stage-rigging-cue-interlock` is unusable as code and
+**extremely valuable as a specification**: it encodes a domain model for flown devices and their operating
+limits, cue actions with dependencies, versioned interlock rules, deterministic timeline expansion, and
+immutable collision evidence — plus a `.impeccable.md` naming users and use cases.
+
+**The wiring:**
+1. **Detect** the fixture tier: `git ls-remote --heads` → paired `bugNNN_red` / `bugNNN_green` branch sets;
+   cross-check for a description naming an annotation or labelling task, and 0★.
+2. **Harvest the SHAPE, never the bytes** — read `ls-tree` paths and the design document; take the entity
+   list and the invariants. 🔴 **No licence means no copying: reimplement from the model, do not vendor.**
+3. **Use it as a greenfield spec** for `P127-1`'s record, which is exactly the artefact the fixture models
+   and no product provides.
+
+📌 🥇🥇🥇 **This recipe is portable to all twelve industry KBs and gets cheaper every month.** Synthetic
+agent-evaluation fixtures are proliferating, they are built from domain specifications, and they
+consistently out-model the real repositories on the same plane. **They are the only source of free,
+well-structured domain models with no licence entanglement — precisely because nothing in them may be
+copied.** ⚠️ **And they are a measurement hazard in the same breath: counted naively, two of this plane's
+four most on-topic repositories are fixtures, which would have overstated the plane's open-source health
+by 50 %.**

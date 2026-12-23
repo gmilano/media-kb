@@ -27430,3 +27430,129 @@ claim reported (hosts refused, 30th consecutive fleet pass).
 every body publishing permissive code is a conservation lab with no normative authority.** The regulators
 own the rules and no software; the labs own the software and no rules. **The join between them does not
 exist in open source in any region, and that join is the engagement.**
+
+## Opportunities by region — pass 127 (2026-12-23): the grip, rigging & dolly plane, **where the duty is occupational rather than film-specific in three regions of four, and the one exception attaches it to a tax credit instead of a statute**
+
+✅ **`127-P2` HOLDS at exactly 3 of 4** — sealed as a count, not as a universal (`126-R3`). Every
+regulatory claim below is **reported**: it comes from search extracts, not from primary text. **No primary
+normative document was opened this pass** — see the gap list in `intel/trends.md`.
+
+### North America
+
+🥇 **The only region with film-specific instruments on this plane — and they are GUIDANCE, or money, never statute.**
+
+| Instrument | Jurisdiction | What it says about rigging and camera support | Status |
+|---|---|---|---|
+| **ACTSAFE Camera Cranes guideline** | 🇨🇦 BC | 🥇🥇 Inspections *"can be done by qualified workers (e.g. **key grips, 2nd grips, or dolly grips**)"* — **the only instrument found in any region that names the grip trade as the competent person** | Reported, industry guidance |
+| **WorkSafeBC / BC General Safety Guidelines (MP Primer)** | 🇨🇦 BC | *"a qualified worker — usually the construction coordinator or **key grip** — supervises erection"* of scaffolds; three points of contact; trench > 4 ft requires the Production Safety Representative | Reported — **already in this file at line 4269, written by pass 124** |
+| **Ontario Safety Guideline No. 43 (Industrial & Construction)** | 🇨🇦 ON | 🥇 An inspector *"may issue orders for compliance… with respect to the installation/erection and removal of **stages, set, sound systems and lighting systems** for film and television productions"* — construction law applied to the set, explicitly | Reported |
+| **California Safety on Production Pilot Program (SPPP)** | 🇺🇸 CA | Enhanced safety requirements for any production taking the **Program 4.0 Film & TV Tax Credit**; a Safety Advisor may run a specific risk assessment for **overhead rigging** | Reported |
+| **Texas TDI film-crew safety guidance** | 🇺🇸 TX | Inspect ladders, scaffolding and rigging before each use | Reported |
+| **AMPTP Safety Bulletins; Disney / Paramount production safety manuals** | 🇺🇸 | Per-department HOD guidance including a Grip HOD programme | Reported, private |
+
+📌 **Opportunity:** the instrument that names the grip is **BC's**, the instrument that attaches money to a
+risk assessment is **California's**, and neither produces a machine-readable record. **The product is the
+evidence layer under the SPPP risk assessment** — a per-rig, per-day attestation keyed to the credit the
+production is claiming. 🥇 **This is the only region where a compliance artefact has a funding line
+attached to it, which is the shortest path from a safety duty to a purchase order on this plane.**
+
+🔴 **Canada is now the region with the strongest film-specific guidance in this KB, on two consecutive
+planes.** The fleet's standing "Canada absent" gap was never Canada.
+
+### EMEA
+
+🔴 **No film-specific rigging instrument found. The duty is wholly generic, and the gap is stated as a gap.**
+
+| Instrument | What it covers | Film specificity |
+|---|---|---|
+| **LOLER 1998** (Lifting Operations and Lifting Equipment Regulations) | *"operations concerned with the lifting or lowering of a load"*, including **attachments used for anchoring, fixing or supporting loads**; periodic **thorough examination** | 🔴 **None found** |
+| **PUWER 1998** | Provision and use of work equipment generally | 🔴 None |
+| **ACOP L113** (*Safe use of lifting equipment*) | The approved code supporting LOLER | 🔴 None |
+| **HSE guidance on lifting people** | Equipment used to lift people at work — the nearest fit for crew or performers on a rig | 🔴 None |
+
+⚠️ **Searched and NOT found:** HSE entertainment-sector guidance on film rigging, any 2026 amendment
+touching production, and any BECTU-side instrument. **This is an informed gap, not coverage.** The
+prediction that EMEA's only candidate would be *guidance rather than statute* could not even be tested,
+because no film-specific EMEA artefact surfaced at all.
+
+📌 **Opportunity:** LOLER's **thorough examination** is a recurring, dated, per-item legal obligation on
+every hoist, sling, shackle and truss a production hires. **It is a register, it is already mandatory, and
+it is kept on paper and spreadsheets.** The EMEA product is the examination register for rented
+production lifting equipment — generic law, film-specific logistics, and the hire companies are the buyer.
+
+### APAC
+
+🔴 **Generic law plus strong INDUSTRY guidance — and the industry guidance is the better artefact.**
+
+| Instrument | Jurisdiction | Note |
+|---|---|---|
+| **Model Code of Practice: Managing the Risk of Falls at Workplaces** | 🇦🇺 Model WHS | An approved code under **s.274 WHS Act**; codes are **admissible in court proceedings** | 
+| **Live Performance Australia — Working at Height Hazard Guide (HG11)**, rev. **Sept 2024**, and its **Event Rigging Hazard Guide** companion | 🇦🇺 | 🥇 Live entertainment and events; states that the requirements of the Australian WHS/OHS framework are **mandatory**. The most rigging-specific document found in any region |
+| **National Guidelines for Screen Safety** (MEAA + Screen Producers Australia, Feb 2022) | 🇦🇺 | Screen-sector WHS practice; its working-at-height content was **not retrievable this pass** |
+| **High-risk work licensing — Dogging / Rigging licence** | 🇦🇺 NSW | SafeWork NSW guidance: *"all rigging staff are licensed"* — an example in guidance, **not a production-wide legal requirement** |
+| **High-risk construction work at height threshold: 3 m → 2 m from 2026-07-01** | 🇦🇺 SA | Aligns SA with the model WHS Regulations. **Construction work, not entertainment rigging** |
+| **ACMA, *AI in media* (2026-04)** | 🇦🇺 | Regulator report; **not opened this pass** |
+
+📌 **Opportunity:** Australia is the one jurisdiction where **a licence number attaches to the person doing
+the rigging**. A licence is a verifiable fact with an expiry date — the single easiest compliance primitive
+to productise. 🥇 **The APAC product is crew-licence currency: who on this unit holds a current
+dogging/rigging licence, and does the rig they are about to build require one.**
+
+🔴 **Stated as a gap:** nothing was found for Japan, Korea, India or China on film rigging specifically.
+**The plane's most on-topic artefact on Earth is Chinese-language** (`stage-rigging-cue-interlock`) **and
+it is a benchmark fixture, not a market signal.**
+
+### LATAM
+
+🔴 **Generic work-at-height law, zero audiovisual specificity, and the search for it was run in Portuguese and returned nothing on-sector.**
+
+| Instrument | Jurisdiction | What it requires |
+|---|---|---|
+| **NR-35 — Trabalho em Altura** | 🇧🇷 Brazil | Applies to work **above 2.0 m with a risk of fall**. Work may begin only after protective measures are adopted and must be **suspended when a risk situation arises**. A *trabalhador autorizado* is one whose **state of health has been assessed and found fit**. Requirements for **temporary anchorage systems** and for **recorded inspection of personal fall-arrest systems** |
+| **Portaria 1.680/2025** | 🇧🇷 | Recent amendment to NR-35; **content not retrievable this pass** |
+| **NBR 16.486** | 🇧🇷 (ABNT) | Anchorage systems, referenced by NR-35 material |
+
+⚠️ **Explicitly searched and NOT found:** any Brazilian norm, ABNT standard or ANCINE instrument that
+mentions *produção audiovisual*, *set de filmagem* or *rigging* in connection with NR-35. **Mexico,
+Argentina, Chile and Colombia: not covered this pass — an informed gap.** LATAM's active audiovisual
+legislating in 2026 is on **AI, dubbing, quotas and copyright** (the Mexican LFDA/LFT amendments of
+2026-05-14 and the Federal Law on Cinema and Audiovisual of 2026-05-22, both reported), **not on crew
+safety.**
+
+📌 **Opportunity:** NR-35's *trabalhador autorizado* is defined by a **health assessment plus training**,
+and its fall-arrest inspections are **recorded by law**. That is the same register as EMEA's LOLER
+examination, but keyed to the **person** rather than the **equipment**. 🥇 **A single product covers both
+if it models person-certification and equipment-examination as one register with two subjects** — and
+Brazil is the region where the person side is legally obligatory and completely untooled.
+
+🔴 **`127-P8` LOST, and by a NEW mechanism.** I sealed that at least one on-plane repository would be
+LATAM-origin. The only Spanish-language candidate, `DaFe1234/ProyectoSliderCamaras`, has **no README, no
+owner location and `NOASSERTION`** — it is **unplaceable**, not absent. Pass 126 lost the same line with
+*zero candidates*; pass 127 loses it with *one candidate that cannot be geolocated*. 📌 **Two losses, two
+mechanisms — so "no LATAM presence in open-source production tooling" is now a measured property with a
+measured reason: the region's artefacts exist but carry no metadata that places them.**
+
+## Pass 127 (2026-12-23) — cross-regional: **four regions, four different SUBJECTS of the same duty, and the grip is named in only one**
+
+| Region | Who or what the duty attaches to | Named artefact | Names the grip? |
+|---|---|---|---|
+| **North America** | **The production**, via guidance and tax-credit conditions | ACTSAFE / WorkSafeBC / Ontario G43 / CA SPPP | 🥇 **YES — "key grips, 2nd grips, or dolly grips"** |
+| **EMEA** | **The equipment**, via periodic thorough examination | LOLER 1998 + ACOP L113 | ❌ No |
+| **APAC** | **The licensed individual**, via high-risk work licensing | LPA HG11 + Event Rigging guide + NSW licence | ❌ No (the *rigger* is named; the *grip* is not) |
+| **LATAM** | **The authorised worker**, via health fitness + training | NR-35 + NBR 16.486 | ❌ No |
+
+🥇🥇🥇 **The cross-region sentence.** On the animal plane (pass 126) four regions put four different
+*subjects* under the duty and **not one imposed a duty on the production**. Here all four impose a duty —
+**and they disagree about who holds it: the production, the equipment, the licence, or the body of the
+worker.** ⇒ **A compliance product for this plane cannot be regionalised by translating forms. The
+SUBJECT of the record changes, which means the primary key changes**: production × day in North America,
+asset × examination date in EMEA, person × licence expiry in APAC, person × medical fitness in LATAM.
+
+📌 **`127-R7`: when the duty's subject differs by region, the regional variation is a DATA MODEL variation,
+not a localisation variation** — and that is the difference between one product with four form templates
+and one product with four primary keys. **Price it as the latter.**
+
+🥇 **And the market shape is the inverse of the last three planes.** Carpentry, catering and wrangling had
+no incumbent. Here **Vectorworks Braceworks is a dominant, mature, proprietary category king** that solves
+the engineering and leaves the *evidence* untouched in all four regions. **The engagement is not "build the
+platform"; it is "build the record that the platform's output was actually inspected on the day."**

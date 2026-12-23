@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -12230,3 +12230,77 @@ figures below re-measured this pass; **none imported** (`3047-R2`).
 or set-catering operation.** The plane's entire film layer is one proprietary product
 ([Crafty Film](https://crafty.film/)).
 
+
+## Pass 126 (2026-12-23) — the animal-performer foundation: **Apache-2.0 is a byte constant because nobody edits it, and MIT is not because the copyright line lives INSIDE the grant**
+
+All rows existence-gated (`git ls-remote --symref --exit-code`, status captured outside the pipe) with the
+licence read from bytes on the **measured** `default_branch`. **34 gated / 34 alive / 4 negative controls
+dead.** Licence distribution, every value read from bytes: **MIT 15 · Apache-2.0 4 · BSD 3 · AGPL 3 ·
+LGPL 1 · GPL 1 · bespoke non-commercial 1 · no licence file 6** → **22 of 34 permissive (64.7 %)**,
+**6 of 34 with no readable grant (17.6 %)**.
+
+🔴 **`126-P7` REFUTED as sealed, and the refutation is more useful than the prediction.** I sealed
+"≥ 40 % of on-or-near-plane repositories carry no readable grant". Measured across the census: **17.6 %.**
+But split at the boundary `126-P4` predicted, the figure is not one number at all:
+
+| Tier | No readable grant |
+|---|---|
+| **Adjacent (observation): top-10 by stars across four queries** | **8 of 37 = 21.6 %** |
+| **On-plane (direction): `animal casting`, `animal talent`, `animal wrangling`, `no animals were harmed`** | **🔴 36 of 40 ≈ 90 %** (`no animals were harmed` is **6 of 6**) |
+
+⇒ **Licence hygiene tracks the SAME boundary as the star counts, on an axis the envelope did not predict.**
+The 40 % threshold is wrong in both directions at once — far too high for the observation tier and far too
+low for the plane itself.
+
+### The foundations worth building on
+
+| Repo | License | Stars | Branch | Why it is a foundation |
+|---|---|---|---|---|
+| [microsoft/CameraTraps](https://github.com/microsoft/CameraTraps) | **MIT** | — | `main` | The PyTorch-Wildlife framework under the MegaDetector line; the base other tools import |
+| [microsoft/Biodiversity](https://github.com/microsoft/Biodiversity) | **MIT** | 1,095 | `main` | AI-for-Good hub: project catalogue and the entry point to the whole Microsoft wildlife stack |
+| [agentmorris/MegaDetector](https://github.com/agentmorris/MegaDetector) | **MIT** | 358 | `main` | The detector itself, upstream of every camera-trap tool in this census |
+| [DeepLabCut/DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) | ⚠️ **LGPL-3.0** | 5,881 | `main` | The markerless pose-estimation standard. **LGPL, so link — do not vendor** |
+| [talmolab/sleap](https://github.com/talmolab/sleap) | **BSD-3-Clause-Clear** | 634 | **`develop`** | The permissive alternative to DeepLabCut for multi-animal tracking. 🥇 **The licence that makes this plane buildable** |
+| [JunkyByte/easy_ViTPose](https://github.com/JunkyByte/easy_ViTPose) | **Apache-2.0** | 255 | `main` | SOTA ViTPose packaged for humans *and* animals — the pose backbone |
+| [WildlifeDatasets/wildlife-tools](https://github.com/WildlifeDatasets/wildlife-tools) | **MIT** | 85 | `main` | Individual re-identification: the "which animal is this one" primitive |
+| [FabianPlum/OmniTrax](https://github.com/FabianPlum/OmniTrax) | **MIT** | 39 | `main` | 🥇 Tracking **inside Blender** — the only bridge in the census between animal ML and a production tool |
+| [hhandika/trapir](https://github.com/hhandika/trapir) | **MIT** | 0 | `main` | Cross-platform camera-trap data management; small, permissive, forkable |
+
+### 🥇🥇🥇 The licence-constant finding, and it corrects the fix pass 125 prescribed
+
+Pass 125 left its successor this debt: *"Report the WORD COUNT for any licence constant, never the byte
+count or digest alone — 162 w has now reproduced across three planes and two industries while two
+byte-constants disagreed."* **Measured on ten MIT files from this plane: the word count disagrees too.**
+
+| Measured on the file **as shipped** | Values found |
+|---|---|
+| MIT, word count | **164 · 168 · 168 · 168 · 169 · 169 · 169 · 169 · 170 · 170** — **seven distinct values, no constant** |
+| MIT, after stripping the title and `Copyright` lines | **162 words, 10 of 10, exactly** — and `sha256_12` **`fe2a9817987f`**, **10 of 10 identical** |
+
+🥇 **So the unit of measure was never the defect. The CUT is.** Words are exactly as unstable as bytes
+when the copyright line is counted, because **MIT puts the per-project copyright line INSIDE the grant
+file**, while **Apache-2.0 keeps it out** — which is why four Apache-2.0 files in this census
+(`camtrap-detector`, `DeepPoseKit`, `FMPose3D`, `easy_ViTPose`) are **byte-identical at 1,581 words /
+`43070e2d4e53`** without any normalisation at all. ⇒ **`126-R1`: a licence constant must be published as
+(normaliser, unit, value). Apache-2.0 is constant raw; MIT is constant only normalised; neither fact
+transfers to the other.**
+
+🥇🥇 **Cross-industry reproduction, unplanned:** the normalised MIT body measures **162 words / 1,020 bytes
+/ `fe2a9817987f`** — **byte-identical to the constant `financial` pass 44 recorded as its own**
+(`1.020 B / fe2a9817987f`), reached here by a different normaliser, on a different plane, in a different
+industry. **And it explains the discrepancy that KB recorded**: `legal`'s constant (1,022 B /
+`21a2121221d2`) differs by **two bytes** — that is a different CUT of the same licence, not a different
+licence, so `3043-R3`'s "does not import" is a statement about normalisers, not about grants.
+
+🔵 **Also measured, from the same pull:** `microsoft/Biodiversity`, `microsoft/MegaDetector` and
+`microsoft/CameraTraps` share one LICENSE file byte-for-byte (`a03acaea0251`, 168 w) — a single
+organisational template, which is why Microsoft's three repos agree while the ten-repo field does not.
+The two AGPL files disagree by ten words (**5,545** vs **5,535**).
+
+### `126-P8` — default branches, measured not assumed
+
+**4 of 22** repositories in the primary census do **not** default to `main`: `talmolab/sleap` and
+`TravisWheelerLab/DIPLOMAT` (`develop`), `jgraving/DeepPoseKit` and `raywaag/p-c-casting` (`master`).
+**18.2 %** — ✅ **`126-P8` predicted ≥ 10 % and the figure lands on the ~18 % the fleet measured in two
+earlier independent samples.** A hardcoded `main` would have mis-read the licence of the single most
+important permissive repo on the plane (`sleap`) and of the plane's **only** on-plane artefact.

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,83 @@ updated: 2026-12-19
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-23 (pass 126) — 🥇🥇🥇 **the licence constant is a property of the CUT, not of the unit — which means pass 125 prescribed the wrong fix for the right problem, and this pass's own detector then shipped the same class of bug**
+
+> Plane: **animal performers & wrangling**. Infrastructure and platform layer.
+> **34 slugs existence-gated / 34 alive / 4 negative controls DEAD.** Licences read from BYTES on the
+> **measured** `default_branch`. Instrument: `compose/code/p126-wrangling/census.sh`, **self-test 6/6**.
+
+### 🥇🥇🥇 The MIT "constant" does not exist in the file as shipped
+
+Pass 125 left this debt: *"Report the WORD COUNT for any licence constant, never the byte count or digest
+alone — 162 w has reproduced across three planes and two industries while two byte-constants disagreed."*
+**Measured on eleven MIT files from this plane:**
+
+| Measurement | Result |
+|---|---|
+| Word count of `LICENSE` **as shipped** | **164 · 168 · 168 · 168 · 169 · 169 · 169 · 169 · 170 · 170 · 170** — **seven distinct values** |
+| Same files, title and `Copyright` lines stripped | **162 words — 11 of 11** |
+| `sha256_12` of the normalised body | **`fe2a9817987f` — 11 of 11 identical** |
+| Byte length of that normalised body | **1,020 B** |
+
+⇒ **Words are exactly as unstable as bytes.** The instability was never in the unit; it is in **what the
+measurement includes**. **MIT puts the per-project copyright line INSIDE the grant file; Apache-2.0 keeps
+it out** — which is why four Apache-2.0 files here (`camtrap-detector`, `DeepPoseKit`, `FMPose3D`,
+`easy_ViTPose`) are **byte-identical at 1,581 words / `43070e2d4e53` with no normalisation whatsoever**.
+**`126-R1`: publish a licence constant as the triple (normaliser, unit, value), never as a number.**
+
+🥇🥇 **Unplanned cross-industry reproduction.** `1,020 B / fe2a9817987f` is **byte-identical to the MIT
+constant `financial` pass 44 recorded as its own** — reached here by a different normaliser, on a
+different plane, in a different industry. **It also explains the discrepancy that KB published:** `legal`'s
+constant (`1,022 B / 21a2121221d2`) differs by **two bytes**, so `3043-R3`'s "does not import" is a
+statement about *normalisers*, not about grants. **The licences were always the same; the rulers were not.**
+
+### 🥇🥇🥇 The R toolchain defeats licence detection — including this pass's own detector
+
+[`taylorbcraft/ezTrack`](https://github.com/taylorbcraft/ezTrack) (animal-movement R package, `master`)
+ships **two** files:
+
+| File | Content | Words |
+|---|---|---|
+| `LICENSE` | `YEAR: 2025` / `COPYRIGHT HOLDER: Taylor Craft` — **a fill-in form, granting nothing** | **6** |
+| `LICENSE.md` | **Clean MIT**, normalising to **162 w / `fe2a9817987f`** | 170 |
+
+This is what `usethis::use_mit_license()` writes by default. **GitHub's classifier reads `LICENSE`, finds
+no grant, and reports `NOASSERTION`** — and **this pass's first detector did the same thing**, because it
+took the first filename that existed instead of the first file that contained a grant. 🔴 **The instrument
+shipped the very defect it was built to catch, and the data was right while the tool was wrong.**
+**Fixed as `126-R2`:** read **every** candidate filename and keep the one containing an actual grant;
+report a stub as a stub. Re-run after the fix: `ezTrack` reads **MIT**, and the other six
+no-grant repositories stayed no-grant — **so the fix did not simply relabel everything green.**
+
+### 🥇🥇 `NOASSERTION` resolved by bytes changed a verdict, not a label
+
+[`tnc-ca-geo/animl-frontend`](https://github.com/tnc-ca-geo/animl-frontend) (27★) — the most
+production-ready camera-trap platform in the census — reports `NOASSERTION`. **The bytes are a bespoke
+901-word "The Nature Conservancy Limited License"**: perpetual, worldwide, derivative works permitted, and
+expressly **not for "any commercial, promotional, endorsement, advertising or merchandising use."**
+📌 **A dependency-tree licence audit that trusts the API field ships this into a client engagement.**
+
+### 🥇 Existence and searchability are independent
+
+[`microsoft/CameraTraps`](https://github.com/microsoft/CameraTraps) resolves under
+`git ls-remote --symref --exit-code`, serves its `LICENSE` from `raw.githubusercontent.com` (**MIT**, 168 w,
+`a03acaea0251`), and **appears in no `search/repositories` result** under either its own name or
+`PyTorch-Wildlife`. Checked for a rename redirect and **ruled out**: its `HEAD`
+(`82b20f3e2248`) differs from `microsoft/MegaDetector`'s (`54d50c3a84d9`), so they are distinct live
+repositories. ⇒ **A census built only on search under-counts, and the gap is invisible from inside search.**
+
+🔵 Microsoft's `Biodiversity`, `MegaDetector` and `CameraTraps` share one `LICENSE` byte-for-byte
+(`a03acaea0251`) — an organisational template, which is why those three agree while the eleven-repo field
+does not. The two AGPL files disagree by **ten words** (5,545 vs 5,535).
+
+### Default branches, measured
+
+**4 of 22** in the primary census are not `main`: `talmolab/sleap` and `TravisWheelerLab/DIPLOMAT`
+(**`develop`**), `jgraving/DeepPoseKit` and `raywaag/p-c-casting` (**`master`**) — **18.2 %**, landing on
+the ~18 % the fleet measured in two earlier independent samples. ✅ **`126-P8` confirmed.** Hardcoding
+`main` would have mis-read the plane's best permissive repo *and* its only on-plane artefact.
 
 ## 2026-12-19 — pass 125: **a 41× phrase inflation caught on the FIRST query, and a 476★ government model the API calls unlicensed**
 

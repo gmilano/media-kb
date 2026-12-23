@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -6408,3 +6408,37 @@ this studio sells services rather than products into them.**
 | [O-Nics/haccp](https://github.com/O-Nics/haccp) | 0 | README asserts MIT · manifest declares `"license": ""` · no licence file. No grant |
 | [intel-retail/storewide-loss-prevention](https://github.com/intel-retail/storewide-loss-prevention) | 1 | Kitchen food-safety CV use case with **no grant anywhere** |
 
+
+## Pass 126 (2026-12-23) — animal performers & wrangling: **Tier C is empty for the fourth consecutive plane, and the most production-ready platform on the plane is NON-COMMERCIAL by a bespoke NGO licence**
+
+✅ **`126-P5` CONFIRMED in all four regions.** There is **no open-source vertical platform for animal
+talent, animal booking, on-set welfare records or humane-certification compliance** — nothing that stands
+to this plane as Odoo stands to ERP or OpenMRS to healthcare. Searched: `animal talent`, `animal casting`,
+`humane certification`, `camera trap data management platform`, `animal shelter management`,
+`film production management open source`, plus `hi`/`th`/`vi`/`tl` probes. **What exists is adjacent and
+addresses a different referent.**
+
+### What is actually there, and why each one is the wrong shape
+
+| Platform | Repo | License (read from bytes) | Stars | What it really is |
+|---|---|---|---|---|
+| **Animl** | [tnc-ca-geo/animl-frontend](https://github.com/tnc-ca-geo/animl-frontend) | 🔴 **"The Nature Conservancy Limited License"** — bespoke, **901 words**, `4297b006fa9b` | 27 | The most production-ready camera-trap platform in the census. **Perpetual, worldwide, derivative works allowed — and expressly NOT for "any commercial, promotional, endorsement, advertising or merchandising use."** The API reports `NOASSERTION`; the bytes report a prohibition |
+| OpenGate | [opengateapp/opengate](https://github.com/opengateapp/opengate) | ⚠️ **GPL-3.0** (5,644 w) | 2 | 🥇 Free film production management with **screenplay, breakdown and stripboard** — and **script breakdown is precisely where an animal requirement enters a production.** The right insertion point, the wrong licence, two stars |
+| trapir | [hhandika/trapir](https://github.com/hhandika/trapir) | **MIT** (169 w) | 0 | Cross-platform camera-trap data management. Small and permissive — the only forkable base here |
+| PawPath | [xiaoyixuan0308-cyber/pawpath-shelter-management](https://github.com/xiaoyixuan0308-cyber/pawpath-shelter-management) | **MIT** (170 w) | 154 | Shelter and adoption workflows. **Referent is rescue, not performance** — an animal to be rehomed, never an animal under direction |
+| Hospitium | [ninetwentyfour/Hospitium](https://github.com/ninetwentyfour/Hospitium) | 🔴 **NO LICENCE FILE** | 37 | Rescue/shelter management, unmaintained since 2021-07-19 and ungranted |
+| RefuPet / petsync | [hackapet-project/petsync_web_V2](https://github.com/hackapet-project/petsync_web_V2) | ⚠️ **AGPL-3.0** (5,535 w) | 6 | Web shelter platform; AGPL makes it a poor base for a hosted client deliverable |
+
+### 🥇🥇 The procurement sentence for this plane
+
+**An engagement on this plane buys an integration, never a platform.** The only permissive bases are a
+0★ data-management app and the observation stack in `repos/foundations.md`; the only platform that behaves
+like a product (**Animl**) **cannot be used commercially**, and the only tool that sits where the work
+actually begins (**OpenGate**'s script breakdown) is **GPL-3.0 with two stars**. 📌 **Globant's billable
+unit here is the join between a permissive observation stack and a greenfield compliance record** — see
+`compose/patterns.md` pass 126.
+
+🔵 **`NOASSERTION` resolved by bytes once again changed the verdict, not merely the label** (pass 125's
+debt 3, fifth plane running): Animl's `NOASSERTION` hides an explicit commercial prohibition, which is the
+difference between a reference architecture and a legal problem. **A licence audit that trusts the API
+field would have shipped it.**

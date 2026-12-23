@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -18492,3 +18492,121 @@ grep -io 'MIT'                                                                  
   **Scope it as manufacturing execution** (`食品製造業向けMES`, HACCP 衛生管理, FIFO, traceability), which is
   how the region frames the same obligation.
 
+
+## Pass 126 (2026-12-23) — animal performers & wrangling: concrete recipes
+
+Every component named below was **existence-gated** with `git ls-remote --symref --exit-code` (status
+captured outside the pipe) and its **licence read from BYTES on the measured `default_branch`**.
+**Tier C is empty** (`verticals/solutions.md`), and the on-plane agent tier is **one unlicensed repository
+from 2018**, so every recipe here is an **integration on a permissive observation stack with a greenfield
+compliance join — and the join is the billable part.**
+
+🔴 **Two components are named here only to be excluded, and the exclusions are the most valuable lines:**
+**Animl** (`tnc-ca-geo/animl-frontend`) is the most product-shaped platform on the plane and its bespoke
+901-word licence **forbids commercial use**; **DeepLabCut** is the most-starred animal-pose project in
+existence and is **LGPL-3.0** — link, never vendor. Use `talmolab/sleap` (**BSD-3-Clause-Clear**, default
+branch **`develop`**) wherever a permissive pose/tracking base is required.
+
+### `P126-1` — The on-set animal presence record (North America; the evidence the certifier does not produce)
+
+**The problem.** The governing instrument is a **private certification mark**, its guidelines are a PDF,
+the certifier publishes **no monitoring data**, and the credit's reliability is **publicly disputed by
+PETA**. A production that wants to prove — not assert — what happened on set has nothing to buy.
+
+**The wiring:**
+1. **Capture** — [`microsoft/SPARROW`](https://github.com/microsoft/SPARROW) (**MIT**, 81★, pushed
+   2026-12-22): solar-powered edge recording, already built for unattended multi-day deployment. Repurpose
+   from habitat to set perimeter.
+2. **Detect** — [`agentmorris/MegaDetector`](https://github.com/agentmorris/MegaDetector) (**MIT**, 358★)
+   or [`microsoft/MegaDetector`](https://github.com/microsoft/MegaDetector) (**MIT** V6) for
+   animal/person/vehicle presence per frame. **This yields the two facts that matter: was the animal
+   present, and was a handler present with it.**
+3. **Identify the individual** — [`WildlifeDatasets/wildlife-tools`](https://github.com/WildlifeDatasets/wildlife-tools)
+   (**MIT**, 85★) for re-identification, so "the dog" becomes *which* dog across takes and days — the unit
+   a welfare guideline actually regulates (rest periods are per animal, not per species).
+   🔴 **Do NOT pull `WildlifeDatasets/wildlife-datasets` (AGPL-3.0, same organisation, 226★) into the
+   deliverable.** The tools are MIT; the datasets are AGPL. Same org, one directory apart.
+4. **Human review** — [`conservationtechlab/matchypatchy`](https://github.com/conservationtechlab/matchypatchy)
+   (**MIT**, 12★): a GUI built for *validating* AI re-identification. On a compliance record the
+   human-attested step is not optional, and this is the only artefact in the census that already models it.
+5. **Seal** — greenfield: an append-only, hash-chained per-scene record (animal ID, continuous on-set
+   minutes, rest intervals, handler present, species guideline version in force).
+
+📌 **Two MIT bases, one MIT GUI, one greenfield join, zero copyleft.** 🥇 **Sell it as insurance and
+liability evidence, not as welfare software** — the disputed credit is the reason the record has value.
+
+### `P126-2` — The AWBI clearance register, parsed (APAC; the only real dataset on this plane)
+
+**The insight from `intel/market.md`.** India is **the only jurisdiction where clearance is a precondition
+of shooting**, via **Pre-Shoot Permission** and a **NOC** (reported, Performing Animals (Registration)
+Rules 2001) — and **AWBI is reported to publish monthly lists of cleared films, advertisements and TV
+serials as PDFs, with title and language.** Nobody has turned that into a series.
+
+**The wiring:**
+1. **Acquire** the monthly PDFs from `awbi.gov.in`. ⚠️ **Blocked in this session
+   (`connect_rejected, HTTP 403`), so acquisition is unvalidated here and is the first engagement task.**
+2. **Extract** title, language, production type (film / ad / serial), approval type (**PSP vs NOC — they
+   are distinct and must not be collapsed**), and date.
+3. **Normalise** across six scripts/languages (Tamil, Telugu, Hindi, Kannada, Malayalam, Marathi).
+   🔴 **Do not transliterate to English only** — pass 126's own probes measured Hindi at **0** while the
+   English controls ran at 143, which is exactly how a language-blind pipeline loses its subject.
+4. **Publish** a queryable longitudinal series: animal use by language market, by production type, over
+   time.
+
+📌 **Deliverable: the only longitudinal dataset on animal use in production anywhere in the world.**
+Buyers: insurers, studios planning Indian shoots, and plausibly the Board itself. **No model, no licence
+negotiation, no copyleft — a parser and a schema.**
+
+### `P126-3` — One pre-approval engine, two jurisdictions (APAC + LATAM)
+
+**The structural find.** **India (AWBI PSP/NOC)** and **Brazil (IBAMA prior authorisation + a veterinarian
+as *responsável técnico*)** are both **pre-shoot approval regimes** — the production must be cleared
+*before* it shoots, unlike North America's after-the-fact credit and EMEA's business licensing.
+**Same workflow, different forms, and the two regions with the least open-source code on the plane.**
+
+**The wiring:** one application-assembly engine over a jurisdiction-resolution table →
+(a) **India:** PSP + NOC packet, per-language title handling;
+(b) **Brazil:** authorisation request **plus the veterinarian's identity, scope and sign-off** — reported as
+mandatory *throughout* recording, which makes the vet a named, liable professional rather than a
+certification visit;
+(c) shared: species list, dates, locations, welfare conditions (rest periods, prohibition on punishment).
+
+📌 🥇 **Brazil's mandatory veterinarian is the single most sellable fact on this plane**: a signature, a
+scope and a liability — the three things a compliance product needs — already required by regulation, with
+no tooling in existence.
+
+### `P126-4` — The synthetic-animal disclosure desk (EMEA; the substitute technology, not the animal)
+
+**The insight.** EMEA's film-animal licensing is the **most generic** of the four regions, but it is the
+only region where the *substitute* technology carries a reporting duty: the **EU AI Act Article 50**
+transparency obligations are reported to apply from **2026-08-02**, and the plane's trajectory is
+replacement of live animals by synthetic ones.
+
+**The wiring:**
+1. **Shot-level inventory** of synthetic-creature work, taken at **script breakdown** — the stage where an
+   animal requirement first enters a production. [`opengateapp/opengate`](https://github.com/opengateapp/opengate)
+   (⚠️ **GPL-3.0**, 2★) is the only open tool that models screenplay → breakdown → stripboard.
+   🔴 **GPL-3.0: integrate at arm's length or reimplement the breakdown schema; do not link it into a
+   proprietary deliverable.**
+2. **Asset provenance** for each synthetic animal: which model produced it, from what reference footage,
+   under what licence — note that `AniMer` (**MIT**) and `FMPose3D` (**Apache-2.0**) are permissive, while
+   the pose standard `DeepLabCut` is **LGPL**.
+3. **Emit the Art. 50 disclosure artefact** per shot, and **reconcile it against the welfare record from
+   `P126-1`**: the same scene is either a live-animal welfare obligation or a synthetic-media disclosure
+   obligation, **never neither.**
+
+📌 🥇🥇 **This is the only recipe on the plane that survives the plane's own disappearance.** As live
+animals are replaced, the welfare duty evaporates and the disclosure duty appears on the same shot —
+**so the reconciliation layer is the durable asset, and it is the one piece no region has published.**
+
+### `P126-5` — The Blender bridge (Global; the one artefact that already lives in a production tool)
+
+[`FabianPlum/OmniTrax`](https://github.com/FabianPlum/OmniTrax) (**MIT**, 39★, pushed 2026-11-04) is
+**multi-animal tracking and pose estimation as a Blender add-on** — the only component in a 34-repo census
+that sits *inside* a tool a VFX department already runs.
+
+**The wiring:** plate → `OmniTrax` tracking inside Blender → skeleton retarget to a synthetic creature →
+back to the shot, with the tracking data doubling as the **presence record** for `P126-1`.
+📌 **One MIT add-on turns the welfare-evidence pipeline and the creature-animation pipeline into the same
+pipeline.** 🥇 **That is the cheapest differentiator on the plane: the compliance artefact is a by-product
+of work the VFX team is already doing.**

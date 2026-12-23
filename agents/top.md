@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -11267,3 +11267,62 @@ located in any channel is [Crafty Film](https://crafty.film/) — proprietary, c
 ⚠️ **Reported from search results only: `crafty.film` is refused by this session's network policy, so the
 product was NOT verified live and no claim is made about its current state.**
 
+
+## Pass 126 (2026-12-23) — animal performers & wrangling: **the plane has exactly ONE agent on Earth, it has no licence file, and it was last touched in 2018**
+
+**Plane pre-registered 🥇🥇🥇 by pass 125.** Envelope `compose/predictions_pass126.md`
+(11,974 B, `sha256_12 ff3f6d80a050`, sealed `2026-12-23T03:38:31Z` **before the first search**).
+Every row below was **existence-gated with `git ls-remote --symref --exit-code`, exit status captured
+OUTSIDE the pipe, and the licence read from BYTES on the MEASURED `default_branch`** — never `main` by
+assumption (`125` debt 5). **34 slugs gated, 34 alive, 4/4 negative controls DEAD**, two of which are real
+organisations with invented repository names (`microsoft/AnimalWrangler`, `agentmorris/MegaWrangler`).
+
+### The agent layer of the plane itself — one row, and it is the whole tier
+
+| Agent | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| p-c-casting | [raywaag/p-c-casting](https://github.com/raywaag/p-c-casting) | **NO LICENCE FILE** (read on `master`) | 0 | 2018-12-06 | *"Site created for out of work animal actors."* The only artefact on GitHub that addresses animal performers as performers. Default branch is **`master`**, not `main` |
+
+🔴 **That is not an excerpt. That is the tier.** `animal wrangler in:name` **0** and the concatenated
+control `animalwrangler in:name` **0** — the field is genuinely empty, not mis-measured
+(`phrase_gate_v11`, applied from the first query). `animal wrangling` **9**, `animal talent` **9**,
+`animal casting` **13**, `no animals were harmed` **6** — **all read, and reading demoted all but one.**
+
+### Why the counts were not zero, read term by term (`123-O2`)
+
+| Term | Count | What reading it showed |
+|---|---|---|
+| `animal casting` | **13** | 🥇 **12 of 13 are object-oriented TYPE-CASTING exercises** — `(Animal) dog`, Java/C# inheritance homework in four languages. The film sense of *casting* (selecting a performer) and the OOP sense (converting a type) collide on the exact token. The 13th is `p-c-casting` above |
+| `animal wrangling` | **9** | **DATA**-wrangling: R packages, `dplyr` tutorials, a CRAN mirror, one Unity VR farm game. Zero on-plane |
+| `animal talent` | **9** | Game skill trees (ICARUS *Animal Talents*), ASCII-art "talent", and two 0★ kiosk apps for signing **talent releases at an event venue named Animal Farm** — a homonym on BOTH words at once |
+| `no animals were harmed` | **6** | 🥇🥇 **The certification phrase that governs this entire plane appears on GitHub only as a README gag** — "no animals were harmed in the making of this repository". Six for six. Zero on-plane |
+| `humane certification` | **1** | Farm-animal welfare certification, not filmed entertainment |
+
+### The adjacent tier that DOES exist — observation, not direction
+
+These are real, permissive and maintained. **They do not do the plane's job**, and the distinction is the
+finding (see `intel/trends.md` pass 126): every one of them **observes** an animal; none **directs** one.
+
+| Agent / model | Repo | License (bytes, measured branch) | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| MegaDetector (upstream) | [agentmorris/MegaDetector](https://github.com/agentmorris/MegaDetector) | **MIT** (164 w as shipped) | 358 | 2026-12-20 | The reference animal/person/vehicle detector for camera-trap imagery |
+| MegaDetector V6 | [microsoft/MegaDetector](https://github.com/microsoft/MegaDetector) | **MIT** (168 w) | 65 | 2026-12-02 | Microsoft AI for Good's maintained V6 line |
+| AddaxAI | [PetervanLunteren/AddaxAI](https://github.com/PetervanLunteren/AddaxAI) | **MIT** (170 w) | 217 | 2026-12-22 | End-to-end camera-trap analysis: detection, species recognition, human verification, dashboards |
+| SPARROW | [microsoft/SPARROW](https://github.com/microsoft/SPARROW) | **MIT** (168 w) | 81 | 2026-12-22 | Solar-powered edge acoustic + visual wildlife observation |
+| camtrap-detector | [bencevans/camtrap-detector](https://github.com/bencevans/camtrap-detector) | **Apache-2.0** (1,581 w) | 58 | 2026-12-17 | Desktop MegaDetector v5 runner for non-technical operators |
+| OmniTrax | [FabianPlum/OmniTrax](https://github.com/FabianPlum/OmniTrax) | **MIT** (169 w) | 39 | 2026-11-04 | 🥇 **Multi-animal tracking and pose estimation as a BLENDER add-on** — the only artefact in the census that lands inside a VFX tool |
+| AniMer | [luoxue-star/AniMer](https://github.com/luoxue-star/AniMer) | **MIT** (169 w) | 47 | 2025-07-17 | Animal pose **and shape** estimation, family-aware transformer (CVPR 2025) |
+| wildlife-tools | [WildlifeDatasets/wildlife-tools](https://github.com/WildlifeDatasets/wildlife-tools) | **MIT** (169 w) | 85 | 2026-12-21 | Individual animal re-identification toolkit |
+| matchypatchy | [conservationtechlab/matchypatchy](https://github.com/conservationtechlab/matchypatchy) | **MIT** (170 w) | 12 | 2026-12-09 | GUI for **human validation** of AI re-identification — the review step, which is the part a production would actually need |
+| easy_ViTPose | [JunkyByte/easy_ViTPose](https://github.com/JunkyByte/easy_ViTPose) | **Apache-2.0** (1,581 w) | 255 | 2025-09-10 | Fast 2D human **and animal** multi-pose estimation |
+| FMPose3D | [AdaptiveMotorControlLab/FMPose3D](https://github.com/AdaptiveMotorControlLab/FMPose3D) | **Apache-2.0** (1,581 w) | 238 | 2026-09-21 | Monocular 3D pose for humans and other animals |
+| SLEAP | [talmolab/sleap](https://github.com/talmolab/sleap) | **BSD-3-Clause-Clear** (257 w) | 634 | 2026-11-10 | Multi-animal pose tracking. ⚠️ **Default branch is `develop`** |
+| sleap-nn | [talmolab/sleap-nn](https://github.com/talmolab/sleap-nn) | **BSD** (227 w) | 23 | 2026-12-19 | SLEAP's neural backend, actively pushed |
+| DIPLOMAT | [TravisWheelerLab/DIPLOMAT](https://github.com/TravisWheelerLab/DIPLOMAT) | **BSD** (219 w) | 10 | 2026-10-06 | Identity-preserving multi-animal tracking. ⚠️ **Default branch is `develop`** |
+| DeepLabCut | [DeepLabCut/DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) | ⚠️ **LGPL-3.0** (1,234 w) | 5,881 | 2026-12-18 | The most-starred animal-pose project in existence — **and the only copyleft one at the top of this tier** |
+| wildlife-datasets | [WildlifeDatasets/wildlife-datasets](https://github.com/WildlifeDatasets/wildlife-datasets) | ⚠️ **AGPL-3.0** (5,545 w) | 226 | 2026-12-22 | 🔴 **Same organisation as `wildlife-tools`, opposite licence.** The tools are MIT; the DATASETS are AGPL |
+
+🥇🥇 **The split inside `WildlifeDatasets` is the single most useful procurement fact on this plane:** an
+engagement may take the toolkit permissively and **must negotiate the data separately**. A licence audit
+that walks the dependency tree sees MIT and never reaches it — the same shape `financial` pass 44 measured
+on Brazil's Pix specification, reproduced here with the grant files one directory apart.

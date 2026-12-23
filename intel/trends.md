@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -14811,3 +14811,138 @@ owns the legal threshold.** `Sam9682/ai-haccp` states *"the server never supplie
 **The agent that refuses normative authority has NO licence; the agent that carries the law is AGPL. On this
 plane the two are available only separately.**
 
+
+## Pass 126 (2026-12-23) — animal performers & wrangling: the boundary is between OBSERVING an animal and DIRECTING one
+
+### 1. 🥇🥇🥇 The plane splits exactly where both surviving fleet hypotheses said it would — and the envelope said so BEFORE measuring
+
+`126-P4` was sealed as a **boundary** test rather than a size claim, with the reason stated in advance:
+the fleet's two surviving hypotheses — **H-E** (*the open tier follows access that needs no permission*,
+restored by `financial` pass 44) and the weak form of **`3043-R1`** (*the open tier measures
+reusability*) — **both predict RICH for observation** (anyone may point a camera at a forest; "what
+species is this" is asked by many over many images) **and both predict POOR for wrangling** (licensed,
+insured, union-signatory; asked by few over few animals). **They agree, so this plane cannot discriminate
+them, and the envelope said that instead of claiming a discrimination afterwards** (`44-R4`).
+
+**Measured:**
+
+| Side of the boundary | GitHub `total_count` |
+|---|---|
+| **Observation** — `species identification` 1,921 · `camera trap` 1,430 · `wildlife detection` 1,241 | **four figures** |
+| **Direction** — `animal casting` 13 · `animal talent` 9 · `animal wrangling` 9 · `no animals were harmed` 6 · `animal wrangler` **0** | **single digits, and all but one demoted on reading** |
+
+✅ **The split falls precisely between observing and directing.** And it reproduces on a **second,
+independent axis the envelope did not predict**: **licence hygiene.** No readable grant in the observation
+tier = **21.6 %**; in the direction tier ≈ **90 %**, with `no animals were harmed` at **6 of 6**.
+⇒ **`126-R4`: on any plane, measure the adjacent-referent tier and the plane tier separately on BOTH stars
+and licence hygiene; a single blended number hides the boundary that matters commercially.**
+
+### 2. 🥇🥇🥇 The KB's own zero-probe discipline has become a contamination source
+
+See `agents/trending.md` for the measurement. **`animal welfare` returns 1, and the hit is a prior pass's
+published record that it was 0.** Fourth contamination mechanism named by this KB, and the first that is
+**self-inflicted, monotonic and fleet-wide**: every KB in the rotation publishes zero-probe lists into the
+same content files it greps, so **every honest zero becomes a successor's false positive, forever, in one
+direction only.** The better the KB's method discipline, the worse its probe contamination.
+📌 **This is the first measurement defect in this fleet that is CAUSED BY a good practice.**
+
+### 3. The industry context this plane sits inside (web sweep, 2026-12-23)
+
+Reported, for scoping — none of it is animal-specific, and that is itself the point.
+
+- **2026 is reported as the year AI moved from experimentation to scaled operations in M&E**; Akamai's
+  *State of AI in Media 2026* frames the challenge as turning experimentation into measurable value, and
+  trade press describes 2026 as *"the era of agentic AI"* after the generative phase.
+- **Netflix is reported to have disclosed ~300 titles touching generative-AI workflows in H1 2026**, and
+  Deloitte reports gen-AI lowering production barriers for small studios.
+- 🥇 **The relevance to this plane is the substitute technology.** Every advance in synthetic creatures,
+  animal pose/shape models (`AniMer`, `FMPose3D`) and animatronic control reduces the number of live
+  animals on set. **This KB already holds the animatronic adjacency** (`animatronic` 2, `creature effects`
+  1, in a theme-park attraction-maintenance context). **The plane's long-run trajectory is replacement, and
+  the compliance artefact survives the replacement**, because a disclosure duty attaches to the synthetic
+  animal (EU AI Act Art. 50, reported from 2026-08-02) exactly where a welfare duty attached to the live one.
+- **Adobe cautions the industry is overestimating consumer readiness for fully agentic experiences**, which
+  is consistent with what this plane shows: an agent tier of **one unlicensed repository from 2018**.
+
+### 4. Regulation produces PDFs, not code — and the correlation runs backwards
+
+| Region | Strength of film-animal instrument | Open-source code on the plane |
+|---|---|---|
+| **APAC** (India PSP/NOC; Australia NSW/VIC/ACT codes) | 🥇 **Strongest and most film-specific on Earth** | **Zero** |
+| **LATAM** (Brazil IBAMA + mandatory vet) | Real pre-approval duty | **Zero** |
+| **North America** (private certification mark) | Contractual, disputed | **One repo, 0★, no licence** |
+| **EMEA** (UK exhibition licensing; Spain regional) | Most generic of the four | **Zero** |
+
+⇒ **The two regions with the strongest pre-shoot approval duties have no code at all.** This is the same
+shape `financial` pass 44 recorded when it refuted `3043-R1`'s strong form: **compulsion by law does not
+create an open tier.** Here it reproduces in media, on a plane with no payment rail and no API —
+**which makes it the cleanest instance of that finding the fleet has, because there is no confounding
+callable endpoint anywhere on the plane.**
+
+### 5. The law register, audited — what this pass added and what it refused to add
+
+**Added (all "reported"):** Performing Animals (Regulation) Act 1925 (UK); Animal Welfare Act 2006 s.13;
+Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018; Animal Welfare
+(Licensing of Animal Exhibits) (Wales) Regulations 2020; Performing Animals (Registration) Rules 2001
+(India); NSW *Code of Practice for the welfare of animals in films and theatrical performances*; Victoria
+*Code of Practice for the Welfare of Film Animals* (POCTA 1986); ACT film-set code; USDA Animal Welfare Act
+(exhibitors, not scenes); IBAMA audiovisual authorisation (Brazil).
+
+🔴 **Refused:** Mexico's April 2026 copyright/labour/**film**-law amendments. They are **AI** amendments and
+surface on animal-film queries. **Named in `intel/market.md` LATAM so the next pass does not buy them as a
+film-animal instrument.**
+
+🔴 **Declared gaps, not coverage:** **Scotland** (covered by neither the England nor the Wales instrument);
+**China and Japan** (searched, nothing returned — two of the three largest APAC content markets);
+**Colombia, Chile, Peru** on this plane. **No primary text was read in any region**: 9 of 9 hosts refused
+via `curl` (`connect_rejected, HTTP 403`) and `ENOTFOUND` via `WebFetch`.
+
+### Trend 404 — 🥇🥇🥇 Noise series #193: **a good practice became a measurement defect, and it is the first of its kind in this fleet**
+
+`animal welfare` scored **1** in the content files, and the hit is this KB's own published record that the
+term was **0**. Four contamination mechanisms are now named here — clever homonym (123), boring substring
+(124), adjacent-plane referent collision (125) — and **this is the first caused BY method discipline
+rather than by a string accident.** Publishing honest zeros is correct; the zeros then become the
+successor's false positives, **monotonically, fleet-wide, in all twelve KBs at once.** The better the
+discipline, the worse the contamination. **Defence shipped in `compose/code/p126-wrangling/`.**
+
+### Trend 405 — 🥇🥇🥇 Noise series #194: **the fleet's acronym rule PREDICTED correctly across an industry boundary, on three characters**
+
+`financial`'s `44-R1` (never probe a regulatory acronym under five characters) was written on
+`SCA`/`VRP`/`AISP`/`PISP`/`ASPSP`. **Applied blind to media, `AHA` — the acronym of the body that certifies
+this entire plane — returns 55 / 6 / 0** (insensitive / case-sensitive / word-bounded), every hit
+re-segmentation (`aHash`, `Sub-Saharan`, `sahana/eden`). ⇒ **Second industry, same law, predicted in
+advance. `44-R1` is the fleet's only probe rule with forecasting power and it now has an out-of-sample hit.**
+
+### Trend 406 — 🥇🥇 Noise series #195: **`MIT` ⊂ `LIMITED`, inside MIT's own warranty clause**
+
+Measured: bare `MIT` matches `PERMIT`, `LIMITATION`, `SUBMIT` **and `LIMITED`** — but none of their
+lowercase forms, so **the defect fires only in upper case, which is exactly the register licence
+disclaimers use** (*"INCLUDING BUT NOT LIMITED TO"*). An unanchored detector therefore **accepts an MIT
+licence for the wrong reason**. `44-R1`'s `SCA` ⊂ `SCALABILITY` and this are **one phenomenon**, and this
+KB now carries the word-boundary rule on **probe tokens and licence tokens alike**.
+
+### Trend 407 — 🥇🥇 Noise series #196: **the R toolchain hides a clean MIT grant behind a six-word form**
+
+`usethis::use_mit_license()` writes `YEAR:` / `COPYRIGHT HOLDER:` to **`LICENSE`** and the real grant to
+**`LICENSE.md`**. GitHub's classifier reads the first and reports `NOASSERTION`; **this pass's own detector
+did the same** until `126-R2` made it read every candidate and keep the one containing a grant.
+`taylorbcraft/ezTrack` is **cleanly MIT** and was published as unlicensed by two independent tools.
+🔴 **The instrument shipped the defect it was built to catch.**
+
+### Trend 408 — 🥇 Noise series #197: **existence and searchability are independent properties**
+
+`microsoft/CameraTraps` resolves under `ls-remote`, serves its MIT `LICENSE` from
+`raw.githubusercontent.com`, and **appears in no `search/repositories` result** under any name tried.
+Rename-redirect **ruled out by HEAD comparison** (`82b20f3e2248` vs `54d50c3a84d9`). ⇒ **A search-built
+census under-counts, and the shortfall is invisible from inside search.** Gate existence with `ls-remote`,
+never with a search hit count.
+
+### Trend 409 — 🔴 Noise series #198: **a multi-word probe in a short-function-word language returns spam, not silence**
+
+Vietnamese `phúc lợi động vật` returned **11** where Hindi, Thai and Tagalog returned **0**. Reading the
+eleven: **ten are Vietnamese SEO content farms** (medical-clinic and prefab-housing) matching on common
+function words; one is an on-topic welfare handbook, **0★, unlicensed, and not about film.** Positive
+controls in the same four scripts ran **143 / 19 / 209 / 39**, so the instrument was sound.
+⇒ **The concatenated control is not an English-only defence; it is needed in every language whose common
+words are short.**

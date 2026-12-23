@@ -1,13 +1,89 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-23 (pass 126) — 🥇🥇🥇 **the KB's own published zeros have become the next pass's false positives, and `AHA` — the acronym of the body that certifies this entire plane — scores 55 hits and zero on-plane**
+
+> Plane: **ANIMAL PERFORMERS & WRANGLING**, pre-registered 🥇🥇🥇 by pass 125. Envelope
+> `compose/predictions_pass126.md` (**11,974 B**, `sha256_12 ff3f6d80a050`) sealed **2026-12-23T03:38:31Z,
+> before the first search**. Probes **re-measured, not inherited** (`3047-R2`).
+> Census: **34 slugs existence-gated, 34 alive, 4/4 negative controls DEAD.**
+
+### 🥇🥇🥇 `probe_log_self_contamination` — a fourth contamination mechanism, and the first that is self-inflicted and monotonic
+
+`animal welfare` returned **1** hit in the content files. The hit is **this KB's own record of having
+measured it as zero** — the literal string `` `animal welfare` **0** `` written into `agents/trending.md`
+by an earlier pass. Pass 123 named the clever homonym, 124 the boring substring (`lumber` ⊂ `plumber`),
+125 the adjacent-plane referent collision. **This is none of them.** The term is on-plane in meaning,
+correctly spelled, in the right industry — and its only occurrence is the proof that it was absent.
+
+⇒ **Every pass that honours the discipline of publishing its zero probes converts each of those zeros into
+a one for its successor.** The defect is **fleet-wide** (all twelve KBs publish zero-probe lists into the
+files they then grep), **accrues in one direction only**, and is therefore **worst in the oldest and
+best-run KB**. 📌 **Defence, now in `compose/code/p126-wrangling/`: exclude lines that are themselves probe
+records (`` `term` **N** ``) from the probe predicate, or move probe logs outside the grepped content set.**
+
+### 🥇🥇🥇 `AHA`: the fleet's five-character acronym rule predicts correctly in a third industry
+
+`financial` pass 44 produced `44-R1` — *never probe a regulatory acronym under five characters; probe the
+expansion*. **`AHA` is three characters and is the acronym of American Humane, the body whose "No Animals
+Were Harmed" mark governs this entire plane.** Measured:
+
+| Predicate | Hits |
+|---|---|
+| `AHA`, case-insensitive | **55** |
+| `AHA`, case-SENSITIVE | **6** |
+| `\bAHA\b`, word-boundary, case-sensitive | **0** |
+
+**All 55 are re-segmentation**: `aHash`, `tahasiddiquii`, `nehemiaharchives`, `sahabatfb`, `Karahan`,
+`shaharlondon`, `sahana/eden`; the surviving six are every instance of the string `SUB-SAHARAN AFRICA`.
+⇒ **`44-R1` held, in media, on a three-character acronym, predicted in advance by another industry.**
+
+🥇 **And the identical defect was then found inside this pass's own licence detector.** `MIT` is a
+substring of `LIMITED` — which appears in the MIT warranty clause itself (*"INCLUDING BUT NOT LIMITED
+TO"*). Measured: bare `MIT` matches `PERMIT`, `LIMITATION`, `SUBMIT` and `LIMITED` but **not** their
+lowercase forms, so the defect fires **only in upper case** — exactly the register licence disclaimers are
+written in. **An unanchored detector therefore ACCEPTS an MIT licence for the wrong reason**, and a false
+positive is worse than an absence because an absence is visible in the output.
+
+### The agent census — one row is the entire on-plane tier
+
+| Term probed | `in:name` | Concatenated control | Read result |
+|---|---|---|---|
+| `animal wrangler` | **0** | `animalwrangler` **0** | Field genuinely empty, not mis-measured |
+| `animal wrangling` | 9 | — | **DATA**-wrangling: R packages, CRAN mirror, one VR farm game. 0 on-plane |
+| `animal casting` | 13 | — | 🥇 **12 of 13 are OOP TYPE-CASTING homework.** Film *casting* vs. type *casting*, same token |
+| `animal talent` | 9 | — | Game skill trees, ASCII art, two kiosk apps for a venue named *Animal Farm* — homonym on both words |
+| `no animals were harmed` | 6 | — | 🥇🥇 **6 of 6 are README gags.** The governing certification phrase of the plane exists on GitHub only as a joke |
+| `animal handler` | 3 (content) | `animalhandler` 2 | 🔴 **The same Teamsters Local 155 division list passes 123, 124 and 125 each bought. FOURTH consecutive pass** |
+
+**The only on-plane artefact on Earth:**
+[`raywaag/p-c-casting`](https://github.com/raywaag/p-c-casting) — *"Site created for out of work animal
+actors"* — **0★, NO LICENCE FILE, last push 2018-12-06, default branch `master`.**
+
+### Debt 9 discharged — th / vi / hi / tl, owed by three consecutive fleet passes
+
+| Language | Plane term | Hits | Positive control | Control hits |
+|---|---|---|---|---|
+| Hindi | `पशु कल्याण` | **0** | `वीडियो` | 143 |
+| Thai | `สวัสดิภาพสัตว์` | **0** | `วิดีโอ` | 19 |
+| Vietnamese | `phúc lợi động vật` | **11** | `video tiếng việt` | 209 |
+| Tagalog | `kapakanan ng hayop` | **0** | `pelikula` | 39 |
+
+**The controls are all non-zero, so the four plane-zeros are real and not an encoding failure.** 🥇 Reading
+the eleven Vietnamese hits: **ten are Vietnamese-language SEO content farms** (medical-clinic and
+prefab-housing spam) matching on common function words; **one is on-topic** —
+[`panda1835/phucloidongvat`](https://github.com/panda1835/phucloidongvat), a Vietnamese animal-welfare
+handbook, **0★, no licence file**, and not about film. ⇒ **A multi-word phrase probe in a language with
+short, high-frequency function words returns spam rather than silence**; the defence is the same
+concatenated control used for English.
 
 ## 2026-12-19 — pass 125: **the craft has no agent, the regulator has a 476★ model, and `NOASSERTION` meant five different things on one plane**
 

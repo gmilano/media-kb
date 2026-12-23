@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -4341,6 +4341,40 @@ on two permissive bases (`Chicago` MIT + `grocy` MIT), because Tier C of `vertic
 cost figure was located for any North American jurisdiction. No union publishes a machine-readable agreement.
 No county publishes its temporary-food rules as data — **every rule above was read from a web result, not
 from the issuing authority's host, which this environment refuses.**
+
+
+#### Pass 126 (2026-12-23) — animal performers & wrangling in North America: **the instrument is a PRIVATE certification mark, not a statute, and the plane's only repository on Earth has no licence**
+
+⚠️ **Every regulatory statement in this block is written "reported".** All nine primary hosts for this
+plane were refused by this session's network policy — `americanhumane.org`, `film.ca.gov`,
+`legislation.gov.uk`, `awbi.gov.in`, `dpi.nsw.gov.au`, `agriculture.vic.gov.au`, `madrid.org`,
+`mdpi.com` — **`connect_rejected, HTTP 403` on 9 of 9 via `curl`, `ENOTFOUND` via `WebFetch`.
+Two channels, same hosts, DIFFERENT error classes, counted separately. 30th consecutive fleet pass.
+Environment, not research. No primary text was read.**
+
+**The binding instrument is contractual.** The governing mark is American Humane's **"No Animals Were
+Harmed"**, reported as the industry-sanctioned programme for animals in filmed entertainment for 80+ years,
+and reported as covering **1,000+ productions in 30 countries** in its 2025 impact report. Its **2026
+NAWH Guidelines for Safe Animal Use** are reported as a **PDF**, published December 2025, species-specific.
+Certification tiers are reported as **full** (a Safety Representative on set throughout) and **modified**
+(not every scene monitored), among four. ✅ **`126-P2` CONFIRMED: no code, no machine-readable rule set,
+no published monitoring data — the entire normative content of this plane is a PDF and a human on set.**
+
+- **Federal law does not reach the scene.** The USDA Animal Welfare Act governs exhibitors and licensing,
+  not what a camera is pointed at. There is no reported federal film-animal instrument.
+- **State and municipal layer:** the California Film Commission publishes an *Animal Regulations and
+  Permits* page (reported; host refused). State anti-cruelty statutes are the enforcement backstop.
+- **Labour agreements are the real lever**, as on every craft plane in this KB: the WGA, SAG-AFTRA and DGA
+  four-year agreements are reported as the vehicle for on-set protections.
+- 🔴 **The mark is contested.** PETA reports animals seriously injured or killed on productions that
+  carried the credit. **A certification whose reliability is publicly disputed is a market for evidence.**
+
+**Opportunity — North America.** The deliverable is **the evidence layer the certification itself does not
+produce**: a tamper-evident, per-scene record of which animals were present, for how long, under whose
+supervision, against the species-specific guideline in force. **Nobody sells this, the certifier does not
+publish data, and the credit is disputed — which is precisely why an auditable record has value.** Build it
+on the permissive observation stack (`repos/foundations.md`) plus a greenfield compliance record; **do not**
+build it on Animl, whose bespoke licence forbids commercial use.
 
 ### EMEA
 
@@ -9175,6 +9209,47 @@ Spain, France or the Netherlands**; `hygiène alimentaire` returns **6** and was
 guild publishes anything; and **no primary legal text was read in this region** — every date and clause above
 is reported, because `eur-lex` has been refused for **28 consecutive fleet passes** (environment, not
 research).
+
+
+#### Pass 126 (2026-12-23) — animal performers & wrangling in EMEA: **the region I predicted would uniquely hold the film-specific statute turns out to hold the most GENERIC one**
+
+⚠️ Reported throughout; primary hosts refused (see the North America block of this pass).
+
+🔴 **`126-P3`'s EMEA clause REFUTED, and refuted by the envelope's own next bullet.** I sealed that EMEA
+would be *"the only region to hold a FILM-SPECIFIC STATUTORY licensing regime for performing animals"* —
+and then, three lines later, gave APAC one too. **The universal quantifier was wrong on its own terms
+before a single search ran, and the measurement refuted it three times over** (India, Australia, Brazil).
+**This is the THIRD consecutive fleet pass to lose a universal clause** (`124-P7` carpentry, `125-P7`
+catering, now `126-P3`), and pass 125's debt 1 — *"seal the axis; leave the quantifier out"* — **was
+honoured in `126-P1` and violated in `126-P3` in the same envelope.** ⇒ **`126-R3`: the no-universals rule
+must be applied per PREDICTION, not per envelope; one disciplined line does not immunise the others.**
+
+**What EMEA actually has, reported:**
+- **UK — the oldest instrument and the least film-specific.** The **Performing Animals (Regulation) Act
+  1925** is reported as still on the statute book (up to date to 2026-01-20), but for England it is
+  reported as superseded in practice by **Animal Welfare Act 2006 s.13** and the **Animal Welfare
+  (Licensing of Activities Involving Animals) (England) Regulations 2018**. The relevant licensable
+  activity is **"keeping or training animals for exhibition"** — a general category in which statutory
+  guidance reportedly mentions film sets only as an example of *relevant experience for an applicant*.
+  **The regime licenses the trainer's business, not the shoot.**
+- **Wales** operates a separate scheme, reported as the Animal Welfare (Licensing of Animal Exhibits)
+  (Wales) Regulations 2020, which replaces the 1925 registration requirement in Wales.
+- 🔴 **Scotland: NOT MEASURED.** It is covered by neither source reached and is **not** covered by the
+  England or Wales instruments. **Declared gap, not coverage.**
+- **Spain** is reported as the EMEA jurisdiction with express filming-with-animals rules at
+  autonomous-community level; Film Madrid reportedly publishes a dedicated *filming with animals* page, and
+  a 2023 peer-reviewed study (*Animals* 13(7):1144) reportedly treats animal protection in filming in Spain
+  specifically. **Host refused; not read.**
+- **EU:** no single film-animal instrument found. The AI Act's **Article 50** transparency duties are
+  reported as applying from **2026-08-02** — relevant here because **synthetic animals are this plane's
+  substitute technology**, so the instrument that bites hardest on EMEA animal work is a *disclosure* rule
+  about the CGI that replaces the animal, not a welfare rule about the animal.
+
+**Opportunity — EMEA.** Two distinct sales. (1) **A trainer-licensing compliance pack**: the licensable
+unit is a business, renewable, inspected, and fragmented across England / Wales / Scotland / Spain's
+communities — a jurisdiction-resolution problem identical in shape to the county-permit problem pass 125
+found in North American catering. (2) 🥇 **Article 50 disclosure tooling for synthetic-animal shots** —
+the only region where the substitute technology, not the animal, carries the reporting duty.
 
 ### APAC
 
@@ -14073,6 +14148,49 @@ American and EMEA equivalents both exist), and no APAC union, guild or certifica
 repository. **No film-catering instrument of any kind was located in this region.** Next step: run
 `식품위생` and `衛生管理` against `search/code`, not `search/repositories`, and probe Thai and Vietnamese
 with the practitioner term rather than the material term.
+
+
+#### Pass 126 (2026-12-23) — animal performers & wrangling in APAC: **🥇 the most film-specific animal instruments on Earth are here, in TWO countries, and the envelope gave the region only one**
+
+⚠️ Reported throughout; primary hosts refused (see the North America block of this pass).
+
+✅ **`126-P3`'s APAC clause CONFIRMED and then exceeded.** I sealed that **India** would be the APAC outlier
+with the strongest single film-specific instrument, *"stronger and more film-specific than anything in
+North America"*. **Measured: true — and Australia matches it, which the envelope did not foresee.**
+
+- **India — the only pre-approval regime for a shoot.** The **Animal Welfare Board of India (AWBI)**
+  operates under the reported **Performing Animals (Registration) Rules 2001**. Two **distinct** approvals
+  are reported: **Pre-Shoot Permission (PSP)** and a **No Objection Certificate (NOC)**. 🥇🥇 **AWBI is
+  reported to publish MONTHLY LISTS of cleared films, advertisements and TV serials as PDFs, naming title
+  and language** (Tamil, Telugu, Hindi, Kannada, Malayalam, Marathi). ⇒ **This is the only jurisdiction in
+  the census where a public register says which productions used animals and were cleared.** It is a
+  dataset, published monthly, on a government host — **and it is a PDF on a host this session cannot
+  reach.** 📌 **The single highest-value primary artefact found anywhere on this plane.**
+- **Australia — dedicated codes of practice, named for film.** Regulation is **state-based with no national
+  legislation** (reported). **NSW:** a *Code of Practice for the welfare of animals in films and theatrical
+  performances*, plus a **film/theatre animal notification form**, and NSW is reported as **the only
+  jurisdiction requiring notification of ALL productions**. **Victoria:** a *Code of Practice for the
+  Welfare of Film Animals* under POCTA 1986. **ACT:** a code for animals used on film sets.
+  **Queensland:** a licence reported as required to exhibit native wildlife or non-indigenous animals in
+  film or TV, but **not** livestock or domestic animals. A 2021 review in *Animals* reportedly argued for
+  standardised national legislation. 🥇 **Australia's instruments are titled for film; the UK's is titled
+  for exhibition. On specificity, APAC beats EMEA twice.**
+- 🔴 **China and Japan: NOT MEASURED.** Searched; nothing on film-animal permits returned in either.
+  **Declared gap. Two of the three largest APAC content markets are unmeasured on this plane**, and that is
+  information, not coverage.
+- **Language probes (debt 9, first time in the fleet):** Hindi `पशु कल्याण` **0**, Thai `สวัสดิภาพสัตว์`
+  **0**, Tagalog `kapakanan ng hayop` **0**, Vietnamese `phúc lợi động vật` **11** (ten SEO content farms,
+  one on-topic handbook, **zero on-plane**). Positive controls in the same scripts: **143 / 19 / 39 / 209**,
+  all non-zero. ⇒ **The zeros are real. India regulates this plane harder than anyone and has published no
+  code for it in any language.**
+
+**Opportunity — APAC.** 🥇🥇 **The AWBI clearance register is the plane's one tractable data asset**: a
+monthly, titled, language-tagged public record of animal use in Indian production. Parsing it into a
+queryable series yields the only longitudinal dataset on this plane anywhere — useful to insurers,
+studios and the Board itself. **Second sale: a PSP/NOC application-assembly tool**, since India is the only
+place where clearance is a *precondition* of shooting rather than a credit awarded afterwards. **Third:
+the Australian notification pack**, where NSW's all-productions duty makes the obligation universal and
+the artefact is a form.
 
 ### LATAM
 
@@ -19948,6 +20066,46 @@ reforms address AI use of performers, not the sale); **no Portuguese- or Spanish
 live-commerce project** surfaced in any of the five repository probes run this pass — the entire open estate
 in this plane is Chinese- or English-language.
 
+
+
+#### Pass 126 (2026-12-23) — animal performers & wrangling in LATAM: **Brazil has a real instrument and only the Portuguese/Spanish probe could see it — the third time this KB has caught its own English-only false gap**
+
+⚠️ Reported throughout; primary hosts refused (see the North America block of this pass).
+
+✅ **`126-P3`'s LATAM clause CONFIRMED in both halves**: statute-by-country, no film-specific federal
+instrument in most of the region, **zero attributable code** — *and* an English-only probe would have
+under-read it. 🥇 **The probe was run in Spanish and Portuguese, and that is the only reason Brazil appears
+in this block at all.** Pass 112 and pass 121 each published a confident, false LATAM gap this way;
+**this is the third occurrence and the first where the defence was applied BEFORE the gap was published.**
+
+- **Brazil — the region's only reported film-animal permit regime.** **IBAMA** is reported to require
+  **prior authorisation** for animals in audiovisual productions, together with a **veterinarian as
+  technical responsible (*responsável técnico*)**. Reported minimum conditions: **a vet present throughout
+  the recording**, a prohibition on punishment or suffering, and mandated rest periods. **Enforcement is
+  reported as limited.** 🔵 Source is secondary journalism, not the regulator — `gov.br` and `ibama.gov.br`
+  are on this fleet's standing blocked list, **29 consecutive passes**, so the requirement is reported and
+  not verified against IBAMA itself.
+- **Mexico — no animal-film regime found, and a near-miss worth naming.** Mexico's **April 2026 amendments
+  to its copyright, labour AND FILM laws** (reported as approved, pending DOF publication) are **AI
+  amendments, not animal ones.** 🔴 **A keyword search for "film law 2026 Mexico" lands on them and would
+  read as an animal instrument to anyone skimming.** It is not one. Named here so the next pass does not
+  buy it.
+- **Argentina — none found.** Resolution 1697/2019, which surfaces on these queries, covers **livestock,
+  working animals and sport horses — not shoots.** A 2025 Congressional animal-law dossier surveys Brazil
+  and Mexico without reaching audiovisual work.
+- **Colombia, Chile, Peru — not reached on this plane.** Peru's AI law regulation (in force January 2026)
+  and the region's deepfake enforcement priorities are about synthetic media, **which on this plane is the
+  substitute technology, not the animal.** **Declared gap.**
+- 🔴 **Zero attributable open-source code in the region on this plane**, by this KB's standing attribution
+  rule. The Vietnamese handbook was the census's only non-English on-topic artefact, and it is not LATAM.
+
+**Opportunity — LATAM.** The sale is **the veterinarian's record**, because Brazil is the only jurisdiction
+in the census that puts a named professional on set by regulation rather than by private certification.
+**That is a signature, a scope and a liability — the three things a compliance product needs** — and the
+instrument already exists while the tooling does not. Pair it with the AWBI pattern from APAC: both are
+pre-approval regimes, so one application-assembly engine serves Brazil and India with different forms.
+📌 **And state the shape plainly: the two regions with the weakest open-source presence on this plane are
+the two with the strongest pre-shoot approval duties. Regulation is not producing code here.**
 
 ### Global players — pass 25 addendum (the traffic & billing layer)
 
@@ -27250,3 +27408,25 @@ software that exists was written by people with boats, not by people with produc
 "Canada absent" as a standing gap. **One plane produced the region's only film-specific instrument from
 British Columbia, plus a union marine certification already sitting in this file at line 26666.** 📌 **The
 gap was never Canada; it was the planes. Any future pass writing "Canada absent" owes a probe first.**
+
+### Global players — pass 126 addendum (the animal-performer & wrangling layer)
+
+**The certifier, the regulators, and the absent software.** Named for engagement scoping; every regulatory
+claim reported (hosts refused, 30th consecutive fleet pass).
+
+| Actor | Region | Role on this plane | Publishes code? |
+|---|---|---|---|
+| **American Humane** | North America | Owner of the **"No Animals Were Harmed"** certification mark; Safety Representatives on set; **2026 NAWH Guidelines** as a PDF | 🔴 **No.** No repository, no machine-readable rule set, no monitoring data |
+| **Animal Welfare Board of India (AWBI)** | APAC | **Pre-Shoot Permission + NOC** under the reported Performing Animals (Registration) Rules 2001; monthly clearance lists | 🔴 No code. 🥇 **But it publishes a monthly public register — the plane's only real dataset** |
+| **NSW DPI / Agriculture Victoria / ACT** | APAC | Film-specific **codes of practice**; NSW notification of all productions | 🔴 No |
+| **IBAMA** | LATAM | Reported prior authorisation + veterinarian as technical responsible for audiovisual production | 🔴 No |
+| **Defra / local authorities (England), Welsh Government** | EMEA | Licensing of *keeping or training animals for exhibition*; the 1925 Act's successor regimes | 🔴 No |
+| **Microsoft AI for Good Lab** | Global | **MegaDetector / CameraTraps / SPARROW / Biodiversity** — the permissive observation stack this plane borrows | ✅ **Yes, MIT** |
+| **The Nature Conservancy** | Global | **Animl**, the most product-shaped camera-trap platform | ⚠️ **Yes — under a bespoke 901-word licence that forbids commercial use** |
+| **Talmo Lab / DeepLabCut** | Global | Multi-animal pose and tracking: `sleap` (BSD) vs `DeepLabCut` (LGPL) | ✅ Yes; **licence choice is the differentiator** |
+| **SAG-AFTRA, WGA, DGA, Teamsters Local 155/817** | North America | The contractual layer that actually binds; Local 155 lists *animal handlers* as a division | 🔴 No |
+
+🥇🥇 **The cross-region sentence:** **every body with normative authority on this plane publishes PDFs, and
+every body publishing permissive code is a conservation lab with no normative authority.** The regulators
+own the rules and no software; the labs own the software and no rules. **The join between them does not
+exist in open source in any region, and that join is the engagement.**

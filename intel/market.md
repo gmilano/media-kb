@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -27556,3 +27556,115 @@ and one product with four primary keys. **Price it as the latter.**
 no incumbent. Here **Vectorworks Braceworks is a dominant, mature, proprietary category king** that solves
 the engineering and leaves the *evidence* untouched in all four regions. **The engagement is not "build the
 platform"; it is "build the record that the platform's output was actually inspected on the day."**
+
+## Opportunities by region — pass 128 (2026-12-24): the animatronics, creature effects & puppetry plane, **where the duty is amusement-device law in all four regions and the film set is regulated as a workshop with a machine in it**
+
+✅ **`128-P2` HIT, and STRONGER than sealed: 4 of 4, not the predicted ≥ 3 of 4.** Every regulatory claim
+below is **reported** — it comes from search extracts, not from primary text. **No primary normative
+document was opened this pass** (`128-G1`); the gap register is in `intel/trends.md`.
+
+🔴 **Sealed corollary also HOLDS: in every region measured, the AMUSEMENT-DEVICE instrument is more
+specific to the animatronic than the film instrument is — because no region produced a film-specific
+animatronics instrument at all.** Per `3050-R2` this is *"none found in four regions searched"*, not
+*"none exists"*.
+
+### North America
+
+| Instrument | Jurisdiction | What it governs | Status |
+|---|---|---|---|
+| **ASTM F2291, Design of Amusement Rides and Devices** | 🇺🇸 ASTM F24 | Patron restraint, acceleration limits, loads and strengths, hydraulics, pneumatics, **safety-related control systems**, electrical, fencing | Reported, voluntary consensus standard |
+| **ASTM F3598, amusement ride risk assessment** | 🇺🇸 ASTM F24 | Terminology, principles and methodology for ride risk assessment | Reported |
+| **ASTM F2137** | 🇺🇸 | G-force measurement; **EN 13814 refers to it directly** | Reported |
+| **OSHA machine guarding / general industry** | 🇺🇸 federal | The animatronic on a film set as powered plant | Reported |
+| **State amusement-device statutes** | 🇺🇸 state | Inspection and permitting of fixed and portable devices | Reported, varies by state |
+
+📌 **Opportunity:** the F24 family is **harmonised with EN 13814 on accelerations**, so a single
+risk-assessment data model serves both the North American and EMEA duty. **The product is the
+per-mechanism attestation record** — which servo, which load path, which inspection, which date — because
+F3598 prescribes a *methodology* and generates no machine-readable artefact. 🥇 **This is the one region
+where the standards body has published a risk-assessment method specific enough to be implemented as a
+schema.**
+
+### EMEA
+
+| Instrument | Jurisdiction | What it governs | Status |
+|---|---|---|---|
+| **EN 13814-1:2019+A1:2024** | 🇪🇺 CEN | Design, calculation, manufacture and installation of amusement rides and devices. **Current Part 1 dated July 2024** | Reported |
+| **EN 13814-2 / -3** | 🇪🇺 CEN | Part 2 operation, maintenance and use; Part 3 inspection requirements | Reported |
+| **National adoptions (e.g. BS, DIN EN 13814:2024)** | 🇬🇧 🇩🇪 | The same text as a national standard | Reported |
+| **Machinery Directive 2006/42/EC and its successor Regulation** | 🇪🇺 | General machinery safety | 🔴 **Relationship to EN 13814 NOT established this pass** (`128-G2`) |
+
+🥇 **EN 13814:2019 has been adopted by, or is the amusement-ride safety reference in, more than 40
+countries** — reported. **Worker health and safety is explicitly left to national regulation** by the
+standard's own scope, which splits the duty: the *device* is European, the *worker* is national.
+
+📌 **Opportunity:** that split is a **data-model variation** (`127-R7`), and it is the cheapest one in
+this file — **one device record, N national worker-duty overlays**. EMEA is also where the plane's open
+tooling actually lives: **`Springwald/AnimatronicWorkbench-AWB` (MIT, German author) and
+`eurofurence/fursuit-reg-tool` (MIT, 🇩🇪, pushed 2026-12-18)**. 🥇 **The only region holding both a duty
+and a maintained permissive artefact.**
+
+### APAC
+
+| Instrument | Jurisdiction | What it governs | Status |
+|---|---|---|---|
+| **Managing the risks of plant in the workplace (model code)** | 🇦🇺 Safe Work Australia | **"Plant" explicitly includes amusement devices**, machinery, conveyors, power tools. **Codes are admissible in court** under the WHS Act | Reported |
+| **Guide to amusement devices and passenger ropeways** | 🇦🇺 Safe Work Australia | Operator guidance, inflatables, annual inspections. **Under review following model WHS amendments** | Reported |
+| **Amusement Devices Code of Practice 2023** | 🇦🇺 QLD | Approved code **effective 1 February 2024**; Queensland-developed, **not a national model code** | Reported |
+| **Industrial Safety and Health Ordinance** | 🇯🇵 | Powered plant generally | 🔴 **NOT FOUND for this plane — searched and missing** (`128-G6`) |
+
+📌 **Opportunity:** Australia is the only jurisdiction in this file where **non-compliance with a code is
+admissible as evidence in court**, which converts a safety record from good practice into a litigation
+asset. **The product is the evidentiary inspection log.** 🔴 **And the honest gap: the Japanese
+instrument was searched for and not found. Japan is the world's largest animatronics market by
+installed base — the silence here is the instrument's, not the market's.**
+
+### LATAM
+
+| Instrument | Jurisdiction | What it governs | Status |
+|---|---|---|---|
+| **NR-12, Segurança no Trabalho em Máquinas e Equipamentos** | 🇧🇷 | Machinery and equipment safety. **Mandatory**, enforced by the Ministry of Labour under the CLT; covers **new and used** equipment; **structure drawn from EU Machinery Directive 2006/42/EC** | Reported |
+| **NR-12 application to amusement devices / animatronics** | 🇧🇷 | — | 🔴 **NOT FOUND. Searched; nothing retrieved addresses fixed rides, animatronics or park equipment** (`128-G7`) |
+
+📌 **Opportunity — and it is the strongest artefact finding in this file, not the strongest regulatory
+one.** 🥇🥇 **LATAM is the region that WON this pass's declared-perdible prediction after two consecutive
+losses.** `Daniel-Carrapeiro-Mendes/animatronico-funtime-foxy` — **MIT, pushed 2026-09-27, a *busto
+animatrônico* with 6 servos, LED and buzzer** — is on-plane, permissive and placeable by README language
+(Brazilian Portuguese). Second artefact: `SvFuentes19864/jack-rostro-animatronico` (Spanish, ESP32 face
+control, 2025-11-26). **`animatronico` returns 88 repositories, `animatrónico` 67.**
+
+🥇🥇🥇 **And the third is the one that places the region decisively: `caaporacreatureshop/Cat-logo-Caapora-Creature-Shop-` is the ONLY `"creature shop"` on GitHub on Earth, and it is Latin American.** `<html lang="es">`, `<title>CaaPora Creature Shop | Diseñado por Rosart</title>`, 13,034 B of catalogue (`catálogo` ×3, `criatura` ×4, `escultura` ×1), named for **Caapora**, a figure of Tupi folklore. **0★, no licence file, pushed 2026-11-11.** 🔴 **It is a storefront, not a tool — it does not move Tier C** — but it means the single global instance of this craft's own trade name on the world's largest code host belongs to a LATAM shop. 📌 **The regional reading: LATAM holds the plane's only named creature shop AND its only permissive on-plane build, and holds neither a duty-bearer nor a verified regulatory instrument (`128-G7`).**
+
+🔴 **And the mechanism behind that population is worth naming: the Spanish- and Portuguese-language tier
+of this plane is FNAF-DRIVEN.** *Five Nights at Freddy's* is what carries the word *animatrónico* into
+Latin American GitHub — the Funtime Foxy bust above is a fan build. 🥇 **That is the inverse of semantic
+capture: a game franchise is RECRUITING builders onto a physical craft plane, and those builders ship
+MIT. The region's open-source animatronics capacity is real, it is young, and it arrived through
+fandom rather than through industry.**
+
+## Pass 128 (2026-12-24) — cross-regional: **four regions, one duty, and the film set is nowhere in it**
+
+🥇🥇🥇 **The finding that places this plane: every instrument found in all four regions regulates the
+animatronic as AMUSEMENT-PARK PLANT or as GENERAL MACHINERY, and not one of the four produced a
+film-specific animatronics rule.** Pass 127 found the grip plane governed occupationally in 3 of 4
+regions **with North America as the exception** (ACTSAFE naming the key grip, California's SPPP attaching
+money to a risk assessment). **This plane has no exception at all.**
+
+🔑 **`128-R8`: the two planes differ in WHO IS AT RISK, and that is what decides whether a film-specific
+instrument exists.** A grip rigs a load *over a crew*, so the film industry wrote film guidance. An
+animatronic is a machine the crew stands *next to*, indistinguishable in law from any other powered
+plant — so no film regulator wrote anything, and the standards that govern it were written for theme
+parks, where the person at risk is a **paying member of the public**. 📌 **Consequence for a studio
+engagement: the compliance artefact a production needs for its animatronic is a MACHINERY SAFETY FILE,
+not a film safety bulletin, and the buyer who already owns that obligation is the PARK, not the
+production.**
+
+🥇🥇 **Which inverts this plane's commercial geography.** The regulatory money is in theme parks — where
+ASTM F24, EN 13814 and the Australian codes all land, with inspection regimes, permits and admissible
+codes behind them. The *film* creature shop has the craft, the vocabulary and the 715 repositories, and
+**no duty-bearer of its own**. 🔴 **This is the healthcare fleet pass's `H-c49` question arriving on a
+media plane from the opposite direction: there the duty was expensive and the open tier was still poor.
+Here the open tier is POPULOUS (715 repos) and the duty sits with a DIFFERENT BUYER than the one who
+writes the code.** 📌 **Testable next: the park operator has the duty and the money; the fan builder has
+the code and the MIT licence; nothing connects them. If that gap is real it is a market, and if it is
+not, something is routing between them that this pass did not find.**

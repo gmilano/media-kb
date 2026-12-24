@@ -1,0 +1,21 @@
+# pass 128 census -- animatronics, creature effects & puppetry
+# first line is used as the positive control, so it must be a repo that exists
+patch-gg/anymove
+zhangdong-cheku/Embodied_Perception_Head
+telarium/chuckECheese_animatronic
+Springwald/AnimatronicWorkbench-AWB
+Esser50K/AnimatronicEye
+playfultechnology/arduino-animatronic
+Nimrod-Galor/eye-animatronics
+urnormalcoderbb/DIY-Animatronic-Endoskeleton
+frappu9-a11y/Half-Body-Animatronic
+XRobots/Animatronic-Elmo
+AllPartsCombined/Leap-Animatronic-Hand
+3D-Gurke/Finuccis-Animatronic_Skull
+sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685
+eurofurence/fursuit-reg-tool
+CatMe0w/fursuit.catme0w.org
+Daniel-Carrapeiro-Mendes/animatronico-funtime-foxy
+SvFuentes19864/jack-rostro-animatronico
+mcallegari/qlcplus
+OpenLightingProject/ola

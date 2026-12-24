@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -6484,3 +6484,52 @@ designer already runs, and no open-source project is within reach of it.
 on the plane (`digitalbird01/DigitalBird-Camera-Slider`, 119★, *"Professional level DIY Camera Motion
 Control System"*, and the cue-interlock fixture) both carry **no licence file at all**. Sixth consecutive
 plane on which reading the bytes changed the verdict rather than the metadata.
+
+## Pass 128 (2026-12-24) — animatronics, creature effects & puppetry: **Tier C is empty for the SIXTH consecutive plane, and the incumbent this time is a 2009-era Windows application nobody has replaced**
+
+### Tier A — the craft tool (choreograph a mechanism)
+
+| Platform | Licence | Shape | Verdict for client work |
+|---|---|---|---|
+| **Visual Show Automation (VSA)** | 🔴 **Proprietary, Windows-only** | The category incumbent for animatronic choreography | **Dominant by default, not by quality.** Named in community discussion as the benchmark since at least 2009; no successor found. 🔴 **Reported from search extracts — the vendor's own site was not opened** (`128-G3`) |
+| [Springwald/AnimatronicWorkbench-AWB](https://github.com/Springwald/AnimatronicWorkbench-AWB) | ✅ **MIT by the bytes** (API: `NOASSERTION`) | Desktop editor + thin clients to choreograph animatronic movements | 🥇 **The only open artefact in this KB that is product-shaped for this craft.** 10★, pushed 2026-11-15, actively developed, and carries an SBOM. **The realistic open starting point** |
+| [mcallegari/qlcplus](https://github.com/mcallegari/qlcplus) | ✅ **Apache-2.0** | DMX / Art-Net / sACN / **OSC** show control | 🥇🥇🥇 **1,615★, pushed 2026-12-23.** Not animatronics — but it is the mature, permissive, *maintained* timeline-and-transport layer, and animatronic controllers already accept its protocols |
+
+### Tier B — the protocol and transport layer
+
+| Platform | Licence | Role |
+|---|---|---|
+| [OpenLightingProject/ola](https://github.com/OpenLightingProject/ola) | **LGPL-2.1** (read from `COPYING`, 26,436 B) | Translates between every DMX transport. Deploy as a separate process; do not link |
+| **Generic Pan-Tilt (MIT Media Lab)** | Reported open-source; **licence NOT verified** (`128-G4`) | Two-axis motion platform for entertainment and research, **DMX512-A** with modular payloads. 🔴 **Project page not opened; no repository located this pass — recorded as unverified, not as a row to build on** |
+| [x42/libltc](https://github.com/x42/libltc) | **LGPL-3.0** | Linear timecode — locks a creature move to the camera roll |
+
+### 🔴 Tier C — shop management, scheduling, labour and materials budget: **EMPTY, sixth consecutive plane**
+
+**Seven probes, all phrases quoted (`3050-R6`), all true zeros:**
+
+| probe | `total_count` |
+|---|---|
+| `"creature shop" management` | **0** |
+| `"prop shop" inventory` | **0** |
+| `"animatronic maintenance"` | **0** |
+| `"servo inventory"` | **0** |
+| `"puppet rehearsal"` | **0** |
+| `"creature fabrication"` | **0** |
+| `"fx shop" scheduling` | **0** |
+
+Plane-level context: `"creature effects"` = **1** repository on Earth; `"creature shop"` = **1**.
+
+📌 **Sixth consecutive plane with a rich Tier A/B and an empty Tier C** (123 wardrobe-adjacent, 124
+carpentry, 125 catering, 126 wrangling, 127 grip, 128 animatronics). 🥇 **That is no longer a per-plane
+observation. The open-source world builds the CRAFT'S INSTRUMENT and never the CRAFT'S BUSINESS — a
+maker will publish the thing that moves a servo and will not publish the thing that tracks whose servo
+it was, what it cost and when it was serviced.** 🔑 **For Globant this is the single most repeatable
+product opening in six passes: the business layer of a physical craft is unoccupied in both directions —
+no open tool and, except for the choreography incumbent, no closed one either.**
+
+🔴 **One honest caveat on the "empty" verdict (`3050-R2`):** these are **probe zeros**, and this pass
+proved its own fleet-prescribed verification instrument returns a uniform false negative. A zero means
+*GitHub's repository index returns nothing for this phrase*, not *the artefact does not exist*. The
+nearest counterexample is already in Tier A's neighbourhood: **`eurofurence/fursuit-reg-tool` (MIT, 3★,
+pushed 2026-12-18) is a real registration-and-management system** — it just manages **convention
+attendees rather than shop jobs**, and no Tier C probe would ever have surfaced it.

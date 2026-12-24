@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -11419,3 +11419,96 @@ and the cryptographic one outweighs every film artefact on this plane combined b
 department's single most iconic object cannot be searched for by name.
 ⇒ **Same family as `MIT` ⊂ `LIMITED` and `AHA` ⊂ `Sub-Saharan`, different mechanism: not substring but
 HYPHEN-STRIPPING PLUS SUFFIX ABSORPTION.** 📌 **Unusable tokens now: `MIT`, `AHA`, `c-stand`.**
+
+## Pass 128 (2026-12-24) — animatronics, creature effects & puppetry: **the plane has 715 repositories and its brightest star is 67★, and the word "creature" has already left for the render farm**
+
+**Plane:** animatronics, creature effects and puppetry — the crew that builds and performs a physical
+creature: servo armatures, cable mechanisms, silicone skin, radio-controlled heads, on-set puppeteering.
+**Taken on the shelf's own ranking after its 🥇🥇🥇 first choice was disqualified** — see
+`compose/predictions_pass128.md` §`128-G0`.
+
+**Predictions sealed at 06:36:40Z before the first network call**, `compose/predictions_pass128.md`
+(10,530 B, `sha256_12 53d0b66a1aff`), own commit `0a5b1fc`. Outcomes in
+`compose/predictions_pass128_scored.md`. **Scorecard: 5 HIT · 3 REFUTED.**
+
+### 🔴 The finding that governs every row: this plane is POPULOUS, PERMISSIVE AND STARLESS at the same time
+
+Three properties the fleet has not previously seen together. `animatronic in:name` returns **715
+repositories** — richer than any craft tier in passes 124–127. The **top of the plane by stars is 67★**,
+and **22 of the 65 repositories censused have zero stars**. The modal *declared* licence is **MIT (17 of
+65)**; the modal licence overall is **absence (38 of 65, 58.5 %)**.
+
+📌 **There is no shortage of code here and no concentration of it either.** Every repository is one
+person's single build. That is a different procurement problem from an empty plane: the studio's cost is
+not *finding* a starting point, it is **choosing among 715 of them with no signal to rank by**.
+
+### Tier 1 — permissive, on-plane, maintained (every row verified `EXISTS`, controls passing)
+
+| Agent / repo | Licence | ★ | Pushed | What it actually is | Région |
+|---|---|---|---|---|---|
+| [zhangdong-cheku/Embodied_Perception_Head](https://github.com/zhangdong-cheku/Embodied_Perception_Head) | **MIT** | 38★ | 2026-12-18 | 🥇 **The best artefact on the plane.** Open-source **16-servo animatronic bionic robot head**, 8-plate 3MF print set, ESP32-S3. The only censused repo that is both a complete mechanism *and* current | APAC (inferred from owner handle — **inference, not measurement**, `128-G5`) |
+| [telarium/chuckECheese_animatronic](https://github.com/telarium/chuckECheese_animatronic) | **MIT** | 18★ | 2026-09-13 | Retrofit of a **1981 Chuck E. Cheese character (Pasquall)** — a real decommissioned show animatronic driven from modern code. 🥇 **The only repo on the plane working on PRODUCTION hardware rather than a 3D print** | Global |
+| [Springwald/AnimatronicWorkbench-AWB](https://github.com/Springwald/AnimatronicWorkbench-AWB) | **MIT by the bytes** — API says `NOASSERTION` | 10★ | 2026-11-15 | **Desktop editor + thin clients to choreograph animatronic movements.** The most product-shaped artefact censused: the open analogue of Visual Show Automation | EMEA (German author) |
+| [frappu9-a11y/Half-Body-Animatronic](https://github.com/frappu9-a11y/Half-Body-Animatronic) | **MIT** | 0★ | 2026-12-22 | 3D-printed half-body animatronic, servo-controlled arms. **Pushed two days before this pass** — the plane is alive, just unstarred | Global |
+| [Daniel-Carrapeiro-Mendes/animatronico-funtime-foxy](https://github.com/Daniel-Carrapeiro-Mendes/animatronico-funtime-foxy) | **MIT** | 1★ | 2026-09-27 | 🥇 **Busto animatrônico** with 6 servos, LED and buzzer. **The LATAM artefact `128-P8` was sealed to look for** — placeable by README language (Brazilian Portuguese), permissive, and on-plane | LATAM |
+| [eurofurence/fursuit-reg-tool](https://github.com/eurofurence/fursuit-reg-tool) | **MIT** | 3★ | 2026-12-18 | Fursuit registration system for Eurofurence. **The nearest thing to a management artefact on the whole plane** — and it manages *convention attendees*, not shop jobs | EMEA (🇩🇪) |
+| [sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685](https://github.com/sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685) | **MIT** | 6★ | 2019-10-30 | PCA9685 servo tuning and control sketches. **Stale, but it is the plane's de-facto reference for the one chip everything here uses** | Global |
+
+### Tier 2 — real and useful, but the licence constrains client work
+
+| Agent / repo | Licence | ★ | Pushed | Why it is constrained |
+|---|---|---|---|---|
+| [Esser50K/AnimatronicEye](https://github.com/Esser50K/AnimatronicEye) | **GPL-3.0** | 67★ | 2024-11-05 | **The most-starred repository on the entire plane.** Software *and* hardware files for an animatronic eye. Copyleft: separate process, no linking |
+| [playfultechnology/arduino-animatronic](https://github.com/playfultechnology/arduino-animatronic) | **GPL-3.0** | 14★ | 2024-03-06 | Arduino animatronic control system. Same constraint |
+| [XRobots/Animatronic-Elmo](https://github.com/XRobots/Animatronic-Elmo) | **GPL-3.0** | 9★ | 2020-01-14 | James Bruton's build. Widely copied, copyleft, stale |
+| [AllPartsCombined/Leap-Animatronic-Hand](https://github.com/AllPartsCombined/Leap-Animatronic-Hand) | **GPL-3.0** | 9★ | 2021-10-26 | Animatronic hand driven by Leap Motion — **the plane's only performer-capture-to-mechanism bridge**, and it is copyleft and four years cold |
+| [ManlyMorgan/Animatronic-Eye](https://github.com/ManlyMorgan/Animatronic-Eye) | **none** | 32★ | 2025-03-17 | 32★ and **no licence file at any spelling**. Not adoptable |
+| [3D-Gurke/Finuccis-Animatronic_Skull](https://github.com/3D-Gurke/Finuccis-Animatronic_Skull) | **none** | 10★ | 2019-11-03 | 3D-printable animatronic skull mechanism. No licence |
+| [SvFuentes19864/jack-rostro-animatronico](https://github.com/SvFuentes19864/jack-rostro-animatronico) | `NOASSERTION` | 1★ | 2025-11-26 | Spanish-language ESP32 animatronic face control. **Second LATAM artefact; licence unresolved — no file served at the spellings probed** |
+
+**Seven permissive rows and seven constrained rows. Fourteen real repositories, no header row, no example
+row** — the fleet's named recurring defect, checked by `scripts/table_hygiene.py` before commit.
+
+### 🥇🥇🥇 `patch-gg/anymove` — the shelf's own 826★ citation, READ rather than inherited, and it refutes the line sealed about it
+
+`128-P5` predicted this repository would carry **no** creature vocabulary and would be a general
+robot/humanoid motion library. **Measured on its README (19,482 B, HTTP 200):**
+
+| token | count | token | count |
+|---|---|---|---|
+| `creature` | **14** | `animatronic` | **0** |
+| `rig` | **27** | `servo` | **0** |
+| `Blender` | **16** | `PWM` / `GPIO` / `Arduino` / `ESP32` | **0** |
+| `film` | 3 | `silicone` / `mould` / `latex` / `foam` | **0** |
+
+Its own first line reads *"motion capture for any creature, from one AI video"* — **dragon, giant spider,
+fire demon, wolf**. Metadata via `repo:` search (828★, **Apache-2.0**, created **2026-10-27**, pushed
+**2026-11-13**).
+
+🔑 **So the line is REFUTED on its own falsifier and the refutation is worth more than the hit would have
+been.** The repository is saturated with creature vocabulary and holds **zero** tokens of physical
+mechanism. It animates a **rigged mesh in Blender**. ⇒ **`128-R1`: pass 127 found the grip department's
+vocabulary had migrated to the virtual camera; pass 128 finds the creature department's vocabulary has
+migrated to the virtual creature. Two adjacent crafts, same mechanism, measured independently — this is
+now a PROPERTY of physical-craft planes in this KB, not an observation about one of them.** 📌 **And the
+practical consequence for a studio: searching the creature vocabulary returns the render pipeline. The
+physical plane is reachable only through its HARDWARE nouns — `servo`, `PCA9685`, `ESP32`, `3MF`.**
+
+### 🔴 `NOASSERTION` on this plane means the OPPOSITE of what it meant on pass 121's plane
+
+Pass 121 read five `NOASSERTION` artefacts by bytes and found every one **more restrictive** than
+reported (CC BY-NC-SA, CC BY-NC-ND, a Tencent academic-only licence). **This pass read three and found
+the two that serve a file to be more PERMISSIVE than reported:**
+
+| repo | API says | the bytes say | B | why the API could not match it |
+|---|---|---|---|---|
+| `Springwald/AnimatronicWorkbench-AWB` | `NOASSERTION` | ✅ **MIT** | **2,104** | MIT grant + an appended `## Third party material` **SBOM of 7 dependencies** (waveshare, M5Stack, MIDI-Keyboard, MD_YX5300 **LGPL-3.0**, taglib-sharp **LGPL-2.1**, M5Unit-MiniJoyC). Template matching fails on the appendix |
+| `OpenLightingProject/ola` | `NOASSERTION` | ✅ **LGPL-2.1** | **26,436** | `COPYING`, not `LICENSE` — the full 1999 LGPL text |
+| `BobGlicksman/Animatronics` | `NOASSERTION` | 🔴 **genuinely nothing** | — | no file at 5 spellings × 2 branches, HTTP 404 throughout |
+
+🥇 **`128-R2`: `NOASSERTION` is not a direction, it is an ABSENCE OF MATCH — and the thing most likely to
+defeat the match is a licence file that has been made MORE informative, not less.** AWB's extra 1,034 B
+is a dependency bill disclosing two LGPL components. **A studio filtering on the SPDX field discards an
+MIT tool *because its author documented his copyleft dependencies*, and simultaneously loses the
+disclosure itself.** 📌 Pass 121 and pass 128 together: **the field is uninformative in BOTH directions
+and the only remedy is the bytes.**

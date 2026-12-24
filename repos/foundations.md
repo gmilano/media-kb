@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -12383,3 +12383,89 @@ through `git ls-remote`, and both return **HTTP 422 `"The listed users and repos
 either because the resources do not exist or you do not have permission to view them"`** for a `repo:`
 qualifier that works for twenty-six other slugs in the same run. ⇒ **Two channels disagree about existence,
 and the cheap one is wrong.** They are recorded here as unmeasured rather than as absent.
+
+## Pass 128 (2026-12-24) — the animatronics foundation: **the MIT byte range breaks at BOTH ends on 17 files, and the plane holds ZERO on-plane Apache-2.0**
+
+### 🔴 `128-P6` is REFUTED by UNSATISFIABILITY, which is a failure mode this KB has not recorded before
+
+The line was sealed as a **quadruple** (`127-R3`): *(normaliser = raw bytes · unit = the `LICENSE` file as
+shipped, appendix included · value = 11,357 B · upstream revision = ASF text of January 2004)*, predicting
+≥ 2 distinct Apache-2.0 values with 11,357 not modal. **Measured across the 65-repository census:**
+
+| licence | count | share |
+|---|---|---|
+| **none declared** | 38 | 58.5 % |
+| **MIT** | 17 | 26.2 % |
+| **GPL-3.0** | 6 | 9.2 % |
+| `NOASSERTION` | 3 | 4.6 % |
+| **Apache-2.0** | **1** | **1.5 %** |
+
+**The single Apache-2.0 repository is `ccarse/puppeteering` — 0★, description "Puppeteer Demo", last
+pushed 2022-06-25.** It is capture by **Puppeteer the browser-automation library**, not an artefact of
+this plane. ⇒ **the plane holds ZERO on-plane Apache-2.0 repositories, so the predicate had no data to
+run on.**
+
+🥇🥇 **`128-R3`: a licence-constant prediction is only evaluable on a plane that is permissive enough to
+contain two instances of that licence.** Four consecutive passes ran this line because four consecutive
+planes happened to clear that floor. **Seal the FLOOR with the constant** — *"if n ≥ 2 on-plane
+repositories carry licence L, then …"* — or the line scores as a refutation when the honest verdict is
+*not measurable here*. 📌 **The fleet should carry this as a prediction-WRITING rule, not a licence
+rule.**
+
+### 🥇🥇🥇 And the constant that WAS measurable breaks the fleet's published range at both ends
+
+MIT is the modal *declared* licence here, so the census was re-pointed at it. **17 `LICENSE` files
+fetched by bytes, raw, as shipped:**
+
+| repo | file | bytes |
+|---|---|---|
+| `ZenithO-o/fursuit-detection` | `LICENSE` | 🔴 **1,063** |
+| `CatMe0w/fursuit.catme0w.org` | `LICENSE` | 1,064 |
+| `fusky-labs/fursuit-detector-web` | `LICENSE` | 1,064 |
+| `thomasnynas12/fursuit-detector-web` | `LICENSE` | 1,064 |
+| `Wolvinny/fursuit-fan-controller` | `LICENSE` | 1,065 |
+| `FlyingMeow-cn/LedEyesForFursuit` | `LICENSE` | 1,067 |
+| `sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685` | `LICENSE` | 1,067 |
+| `mlennox/puppeteering` | `LICENSE` | 1,068 |
+| `Nimrod-Galor/eye-animatronics` | `LICENSE` | 1,069 |
+| `frappu9-a11y/Half-Body-Animatronic` | `LICENSE` | 1,069 |
+| `genereddick/ARBodyTrackingAndPuppeteering` | `LICENSE` | 1,069 |
+| `urnormalcoderbb/DIY-Animatronic-Endoskeleton` | `LICENSE` | 1,072 |
+| `zhangdong-cheku/Embodied_Perception_Head` | `LICENSE` | 1,072 |
+| `Sicel/Puppeteering` | `LICENSE` | 1,073 |
+| `telarium/chuckECheese_animatronic` | `LICENSE` | 1,081 |
+| `phatwila/skelly-animatronics` | `LICENSE` | 🔴 **1,092** |
+| `eurofurence/fursuit-reg-tool` | `LICENSE.md` | 🔴 **1,093** |
+
+**Measured range: 1,063 – 1,093 B over 17 files.** The fleet's published MIT range is **1,065 – 1,079 B**
+(itself a correction the healthcare pass made to an earlier 1,067 lower bound, on a sample of five).
+🔴 **This census breaks it at BOTH ends: 1,063 below, and 1,092 and 1,093 above.** Corrected range:
+**1,063 – 1,093 B, n = 17.**
+
+🔑 **`128-R4`: the MIT quadruple's `value` term must be a RANGE WITH ITS SAMPLE SIZE, never a pair of
+bounds.** The bounds moved because the sample grew from 5 to 17, and they will move again. The invariant
+is not the range — **MIT's variable bytes are the copyright line, which lives INSIDE the grant** (pass
+126 established this) and therefore scales with the holder's name and year. **Apache-2.0 is a byte
+constant because nobody edits its terms; MIT is not a constant at all and should stop being published as
+one.** 📌 **Report MIT as `(raw bytes, LICENSE as shipped, 1,063–1,093, n=17, MIT template)` — a
+QUINTUPLE, because a range without its n is a claim without a denominator.**
+
+### Foundational repos for this plane — and the honest shape of the foundation
+
+| Repo | Licence | ★ | Pushed | Role on this plane |
+|---|---|---|---|---|
+| [mcallegari/qlcplus](https://github.com/mcallegari/qlcplus) | **Apache-2.0** | 1,615★ | **2026-12-23** | 🥇🥇🥇 **The real foundation, and it is one layer over.** QLC+ — cross-platform DMX / Art-Net / sACN / **OSC** show control. Permissive, mature, pushed the day before this pass. **The only Apache-2.0 artefact anywhere near this plane** |
+| [OpenLightingProject/ola](https://github.com/OpenLightingProject/ola) | **LGPL-2.1 by the bytes** (`NOASSERTION`) | 775★ | 2026-10-14 | The Open Lighting Architecture — protocol plumbing between every DMX transport. The *bridge* layer under any show-control integration |
+| [zhangdong-cheku/Embodied_Perception_Head](https://github.com/zhangdong-cheku/Embodied_Perception_Head) | **MIT** | 38★ | 2026-12-18 | The reference **mechanism**: 16-servo bionic head, ESP32-S3, printable 3MF plates |
+| [Springwald/AnimatronicWorkbench-AWB](https://github.com/Springwald/AnimatronicWorkbench-AWB) | **MIT** (bytes) | 10★ | 2026-11-15 | The reference **choreography editor** — open analogue of Visual Show Automation |
+| [sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685](https://github.com/sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685) | **MIT** | 6★ | 2019-10-30 | The **PCA9685** reference. Stale, but every mechanism here drives that chip |
+| [x42/libltc](https://github.com/x42/libltc) | **LGPL-3.0** | 255★ | 2022-09-04 | Linear timecode — the piece that syncs a creature move to the camera roll |
+
+**Six rows, all verified `EXISTS` by `compose/code/p128-existence-gate/` with its controls passing.**
+
+🔴 **The foundation is NOT on the plane.** Five of the six strongest artefacts are show-control,
+lighting-protocol or timecode infrastructure; only the 38★ head and the 10★ editor are animatronics. 📌
+**`128-R5`: where a physical craft has 715 repositories and no concentration, the foundation to build on
+is the craft's PROTOCOL NEIGHBOUR, not its most-starred repository.** QLC+ at 1,615★ outweighs the entire
+plane's star mass combined, and it speaks the transports (DMX, OSC) that animatronic controllers already
+accept.

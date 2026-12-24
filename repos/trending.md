@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,62 @@ updated: 2026-12-23
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-24 (pass 128) — 🥇🥇🥇 **a licence-constant prediction is only evaluable where the licence exists twice, and the MIT range breaks at both ends on a sample three times larger than the fleet's**
+
+> Infrastructure and platform repos for the **ANIMATRONICS, CREATURE EFFECTS & PUPPETRY** plane. Every
+> licence below read from bytes, never from the SPDX field. Every URL verified `EXISTS` by
+> `compose/code/p128-existence-gate/` with its negative control returning ABSENT.
+
+🥇🥇🥇 **`128-P6` REFUTED BY UNSATISFIABILITY — a failure mode this KB has not recorded.** The Apache-2.0
+quadruple was sealed per `127-R3` and predicted ≥ 2 distinct raw values with 11,357 B not modal. The
+65-repository census holds **exactly ONE Apache-2.0 repository**, and it is `ccarse/puppeteering` — **0★,
+"Puppeteer Demo", pushed 2022-06-25** — i.e. capture by **Puppeteer the browser-automation library**.
+⇒ **zero on-plane Apache-2.0 repositories; the predicate had no data to run on.** 🔑 **`128-R3`: seal the
+FLOOR with the constant — "if n ≥ 2 on-plane repositories carry licence L, then …" — or the line scores
+as a refutation when the honest verdict is NOT MEASURABLE HERE. Four passes ran this line only because
+four planes happened to clear a floor nobody had written down.** 📌 **This is a prediction-WRITING rule,
+and the fleet should carry it as one.**
+
+🥇🥇🥇 **THE CONSTANT THAT *WAS* MEASURABLE BREAKS THE PUBLISHED RANGE AT BOTH ENDS.** MIT is the modal
+declared licence here (17 of 65), so the census was re-pointed at it. **17 `LICENSE` files fetched raw:
+1,063 · 1,064 · 1,064 · 1,064 · 1,065 · 1,067 · 1,067 · 1,068 · 1,069 · 1,069 · 1,069 · 1,072 · 1,072 ·
+1,073 · 1,081 · 1,092 · 1,093 B.** The fleet publishes **1,065–1,079 B** (itself a healthcare-pass
+correction of an earlier 1,067 floor, on **n = 5**). 🔴 **Broken below by `ZenithO-o/fursuit-detection`
+at 1,063 and above by `phatwila/skelly-animatronics` at 1,092 and `eurofurence/fursuit-reg-tool` at
+1,093.** Corrected: **1,063–1,093 B, n = 17.** 🔑 **`128-R4`: MIT's bounds moved because the sample grew
+from 5 to 17 and they will move again. Publish MIT as a QUINTUPLE — `(raw bytes, LICENSE as shipped,
+1,063–1,093, n=17, MIT template)` — because a range without its n is a claim without a denominator.
+Apache-2.0 is a byte constant because nobody edits its terms; MIT is not a constant at all and should
+stop being published as one.**
+
+### The infrastructure that actually matters here — and it is one layer OVER the plane
+
+| Repo | Licence (from bytes) | ★ | Pushed | Why it is the foundation |
+|---|---|---|---|---|
+| [mcallegari/qlcplus](https://github.com/mcallegari/qlcplus) | **Apache-2.0** | **1,615★** | **2026-12-23** | 🥇🥇🥇 QLC+ — cross-platform **DMX / Art-Net / sACN / OSC** show control. Permissive, mature, pushed the day before this pass. **Its star mass alone exceeds the entire animatronics plane combined** |
+| [OpenLightingProject/ola](https://github.com/OpenLightingProject/ola) | **LGPL-2.1** (API: `NOASSERTION`) | 775★ | 2026-10-14 | Open Lighting Architecture — the transport-translation layer every DMX integration sits on |
+| [x42/libltc](https://github.com/x42/libltc) | **LGPL-3.0** | 255★ | 2022-09-04 | Linear timecode: the piece that locks a creature move to the camera roll |
+
+🔴 **`128-R5`: where a physical craft has 715 repositories and NO concentration, the repo to build on is
+the craft's PROTOCOL NEIGHBOUR, not its most-starred artefact.** The plane's own peak is 67★ and
+copyleft; QLC+ is 1,615★, Apache-2.0, current, and already speaks the transports (DMX, OSC) that
+animatronic controllers accept. **Permissive mass is adjacent, not native.**
+
+🥇 **DEFAULT-BRANCH FIGURE, READ BY NAME AND NOT ONLY BY COUNT (`127-R6`): 27 of 65 non-`main` =
+41.5 %** — against pass 127's 44.4 % on a 27-repo census. **Two consecutive hobby-origin hardware planes
+land near 42 %, against the fleet's ~18 % software baseline.** The names are plain `master` in every case
+except one: `kunalsmh/animatronic-eyes` defaults to **`v1.1`**, a release tag used as a trunk. 📌 **Cohort
+vintage, confirmed on a second plane: Arduino-era repositories were created when `master` was the
+default and nobody has migrated them, because a repo with one head and no collaborators has no reason
+to.**
+
+🔴 **`search/repositories` quoting note, declared (`3050-R6`):** the healthcare pass proved unquoted
+`search/code` is an AND-of-tokens, not a phrase search. **That inflation does NOT transfer to
+`search/repositories`** — `animatronic maintenance` and `"animatronic maintenance"` both returned **0**
+here, because this endpoint matches name/description/README rather than file bodies. **Every phrase probe
+this pass was nevertheless run quoted, and this note is published so the rule is not over-generalised to
+an endpoint it was not measured on.**
 
 ## 2026-12-23 (pass 127) — 🥇🥇🥇 **the Apache-2.0 constant splits three ways in one census, and the variation that costs ZERO bytes is the only one an audit would care about**
 

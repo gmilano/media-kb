@@ -1,0 +1,23 @@
+VERDICT  REPOSITORY
+EXISTS   patch-gg/anymove
+EXISTS   zhangdong-cheku/Embodied_Perception_Head
+EXISTS   telarium/chuckECheese_animatronic
+EXISTS   Springwald/AnimatronicWorkbench-AWB
+EXISTS   Esser50K/AnimatronicEye
+EXISTS   playfultechnology/arduino-animatronic
+EXISTS   Nimrod-Galor/eye-animatronics
+EXISTS   urnormalcoderbb/DIY-Animatronic-Endoskeleton
+EXISTS   frappu9-a11y/Half-Body-Animatronic
+EXISTS   XRobots/Animatronic-Elmo
+EXISTS   AllPartsCombined/Leap-Animatronic-Hand
+EXISTS   3D-Gurke/Finuccis-Animatronic_Skull
+EXISTS   sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685
+EXISTS   eurofurence/fursuit-reg-tool
+EXISTS   CatMe0w/fursuit.catme0w.org
+EXISTS   Daniel-Carrapeiro-Mendes/animatronico-funtime-foxy
+EXISTS   SvFuentes19864/jack-rostro-animatronico
+EXISTS   mcallegari/qlcplus
+EXISTS   OpenLightingProject/ola
+
+controls: negative=ABSENT positive=EXISTS (channel discriminates)
+checked: 19  absent: 0

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -18732,3 +18732,112 @@ well-structured domain models with no licence entanglement — precisely because
 copied.** ⚠️ **And they are a measurement hazard in the same breath: counted naively, two of this plane's
 four most on-topic repositories are fixtures, which would have overstated the plane's open-source health
 by 50 %.**
+
+## Pass 128 (2026-12-24) — animatronics, creature effects & puppetry: concrete recipes
+
+**Every repo named below was verified `EXISTS` by `compose/code/p128-existence-gate/verify_repos.sh`
+with its negative control returning ABSENT.** Licences are read from bytes, not from the SPDX field —
+on this plane the field is wrong in both directions (`128-R2`).
+
+### Pattern P128-A — The creature-move pipeline, wired through the PROTOCOL rather than the plane
+
+**The problem:** a production has a practical creature and wants its moves authored, versioned, cued to
+timecode and replayed identically across takes. The plane's own 715 repositories are single-person
+builds with no timeline, no cue stack and no sync.
+
+**The recipe — and the load-bearing decision is that the spine is NOT an animatronics repo:**
+
+1. **Authoring / cue stack — [mcallegari/qlcplus](https://github.com/mcallegari/qlcplus) (Apache-2.0,
+   1,615★, pushed 2026-12-23).** Use QLC+ as the show spine: scenes, chasers, cue lists, and an **OSC**
+   and **DMX/Art-Net/sACN** output. It was built for lighting; a servo channel is a DMX channel.
+2. **Transport translation — [OpenLightingProject/ola](https://github.com/OpenLightingProject/ola)
+   (LGPL-2.1, read from `COPYING`, 26,436 B, 775★).** 🔴 **Run as a SEPARATE PROCESS over its network
+   interface. Do not link it into client code** — LGPL-2.1 reciprocity attaches on linking.
+3. **Mechanism driver — [sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685](https://github.com/sonyhome/PWM_Servomotor_Animatronics_with_Adafruit_PCA9685)
+   (MIT, 1,067 B licence).** Stale since 2019, and it is still the plane's reference for the **PCA9685**,
+   the one chip nearly every build here drives. Take the channel-mapping and calibration logic; write
+   the DMX-to-PWM bridge yourself (it is small).
+4. **Reference mechanism to build against — [zhangdong-cheku/Embodied_Perception_Head](https://github.com/zhangdong-cheku/Embodied_Perception_Head)
+   (MIT, 38★, pushed 2026-12-18).** A complete **16-servo bionic head**, ESP32-S3, printable 3MF plates.
+   Use it as the integration target: 16 channels is enough to exercise a real cue stack.
+5. **Timecode lock — [x42/libltc](https://github.com/x42/libltc) (LGPL-3.0, 255★).** Separate process.
+   Gives the creature move a frame-accurate relationship to the camera roll, which is what makes takes
+   comparable.
+
+**Why this order:** the permissive mass on this plane is **adjacent, not native** (`128-R5`). QLC+ alone
+outweighs the entire animatronics plane's star mass, is Apache-2.0, and was pushed the day before this
+pass. 🔴 **Licence hygiene for the bid: MIT at steps 3–4, Apache-2.0 at step 1, and LGPL at steps 2 and 5
+as separate processes. Nothing in this pipeline obliges the client to publish code.**
+
+### Pattern P128-B — The choreography editor, when the client wants to own the tool
+
+**The problem:** the category incumbent is **Visual Show Automation — proprietary, Windows-only**, named
+as the benchmark in community discussion since at least 2009, with no successor found (`128-G3`,
+unverified).
+
+**The recipe:**
+
+1. **Fork [Springwald/AnimatronicWorkbench-AWB](https://github.com/Springwald/AnimatronicWorkbench-AWB)
+   — MIT *by the bytes*, 10★, pushed 2026-11-15.** Desktop editor plus thin clients to choreograph
+   animatronic movements; the only product-shaped open artefact for this craft in this KB.
+2. 🔴 **Read `LICENSE.md` (2,104 B) before the bid, not the API field.** GitHub reports
+   **`NOASSERTION`**; the bytes are **MIT** plus an appended `## Third party material` SBOM naming seven
+   dependencies — including **MD_YX5300 (LGPL-3.0)** and **taglib-sharp (LGPL-2.1)**. **Those two decide
+   the integration shape, and the SPDX field hides both the permission and the obligation** (`128-R2`).
+3. **Replace the two LGPL components or isolate them.** The MP3/serial-player and tag-reading paths are
+   the ones that carry reciprocity; everything else in the tree is MIT or permissive.
+4. **Target QLC+'s OSC interface as the export format** rather than inventing one, so an AWB fork and the
+   P128-A spine interoperate.
+
+### Pattern P128-C — The Tier C build, which is the actual commercial opening
+
+**The problem, measured:** seven quoted probes for the craft's business layer returned **seven true
+zeros** (`"creature shop" management`, `"prop shop" inventory`, `"animatronic maintenance"`,
+`"servo inventory"`, `"puppet rehearsal"`, `"creature fabrication"`, `"fx shop" scheduling`). **Sixth
+consecutive plane with a rich Tier A/B and an empty Tier C.**
+
+**The recipe — and it is deliberately not an AI build:**
+
+1. **Start from the duty, not the craft.** Per this pass's cross-regional finding (`128-R8`), the entity
+   that *owes* a machinery-safety record is the **park operator** (ASTM F2291/F3598 in North America,
+   EN 13814-1:2019+A1:2024 in EMEA, the Safe Work Australia plant code and Queensland's Amusement Devices
+   Code of Practice 2023 in APAC, NR-12 in LATAM). The *film* creature shop has no duty-bearer.
+2. **Model the mechanism, not the show:** per-animatronic asset record → servo/actuator BOM → inspection
+   events → load path → sign-off, keyed to the instrument the jurisdiction names.
+3. **Four regions, four primary keys (`127-R7`).** EN 13814 explicitly leaves **worker** health and
+   safety to national regulation while standardising the **device** — so EMEA alone is *one device record
+   with N national overlays*. **Price that as a data-model variation, not as localisation.**
+4. **Only then add the agent layer:** ingest maintenance free-text and inspection photographs into the
+   structured event record. 🔴 **Do not lead with the model.** The artefact that does not exist is the
+   **record**, and the regulators generate none — F3598 prescribes a methodology and emits nothing
+   machine-readable.
+5. **Reference artefact for the shape:** [eurofurence/fursuit-reg-tool](https://github.com/eurofurence/fursuit-reg-tool)
+   (MIT, 3★, pushed 2026-12-18) — a real registration-and-management system for the adjacent costume
+   craft. It manages **convention attendees** rather than shop jobs, and it is the closest thing on the
+   plane to the schema above.
+
+### Pattern P128-D — Reaching the plane at all: search it by HARDWARE nouns
+
+**The problem (`128-R1`):** the craft's own vocabulary has migrated to the render pipeline.
+`patch-gg/anymove` (828★, Apache-2.0) scores `creature` **14** and `rig` **27** with `servo`,
+`animatronic`, `PWM`, `GPIO`, `Arduino`, `ESP32`, `silicone`, `mould`, `latex`, `foam` at **0 apiece** —
+it animates a Blender mesh. Searching "creature" returns the render farm; `"creature effects"` returns a
+**game mod**.
+
+**The recipe for a studio's own sourcing sweep:**
+
+1. **Probe the hardware, not the craft:** `animatronic in:name` (**715**), `animatronics in:name`
+   (**165**), `pwm servo in:name` (**345**), `"servo sequencer"` (**8**), plus the chip itself
+   (`PCA9685`).
+2. **Probe the craft's non-English registers** — they are where the plane's youngest builders are:
+   `animatronico` (**88**), `animatrónico` (**67**). **The Spanish/Portuguese tier is FNAF-driven**, and
+   it ships MIT.
+3. **Never probe the MATERIAL layer by its material nouns.** `"mold making" silicone` (4),
+   `"foam latex"` (1) return affiliate spam and a mattress page — species 6 (`128-R6`), which farms
+   exactly those consumer-material words.
+4. **Rank by `pushed_at`, not by stars.** The plane's peak is **67★** and 22 of 65 repositories have
+   **zero**; stars carry no signal here, while `frappu9-a11y/Half-Body-Animatronic` (MIT) was pushed two
+   days before this pass.
+5. **Verify with `git ls-remote` and a negative control, never `curl -sI`** — in this environment the
+   latter returns HTTP 403 for every github.com URL, including repositories already fetched at 200
+   (`compose/code/p128-existence-gate/`).

@@ -1,13 +1,91 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-24 (pass 128) — 🥇🥇🥇 **the creature department's vocabulary has migrated to the render farm, exactly as the grip department's did — two crafts, one mechanism, measured a week apart**
+
+> Plane: **ANIMATRONICS, CREATURE EFFECTS & PUPPETRY**. Envelope `compose/predictions_pass128.md`
+> (10,530 B, `sha256_12 53d0b66a1aff`, sealed 06:36:40Z before the first network call, own commit
+> `0a5b1fc`). Scorecard in `compose/predictions_pass128_scored.md`: **5 HIT · 3 REFUTED**.
+
+🥇🥇🥇 **THE HEADLINE — `128-R1`, AND IT IS A REPRODUCTION, NOT AN OBSERVATION.** Pass 127 found the
+grip department's vocabulary (`dolly`, `rigging`, `camera support`) had been taken over by **virtual**
+cameras. `128-P5` was sealed about a different repository on a different plane and it produced the
+**same mechanism**: `patch-gg/anymove` (**828★, Apache-2.0, created 2026-10-27, pushed 2026-11-13**) is
+saturated with the creature craft's vocabulary — `creature` **14**, `rig` **27**, `Blender` **16** — and
+holds **zero** tokens of physical mechanism: `animatronic` 0, `servo` 0, `PWM` 0, `GPIO` 0, `Arduino` 0,
+`ESP32` 0, `silicone` 0, `mould` 0, `latex` 0, `foam` 0. Its own first line: *"motion capture for any
+creature, from one AI video"*. ⇒ **Two adjacent physical crafts, probed independently a week apart, both
+had their nouns taken by the digital pipeline. That makes it a property of physical-craft planes in this
+KB.** 📌 **Operational consequence: the physical plane is unreachable through its own craft words and
+reachable only through HARDWARE nouns — `servo`, `PCA9685`, `ESP32`, `3MF`.**
+
+🥇🥇🥇 **THE SECOND HEADLINE — THIS PASS'S OWN SHELF LIED TO IT, AND THE DEBT LIST CAUGHT IT BEFORE THE
+SEAL.** Pass 127's shelf ranked **hair, make-up & prosthetics** 🥇🥇🥇 "**TAKE IT**", asserting it was
+"**still unprobed here**". Pass 126's shelf said the same. **Pass 121 took that plane in full** —
+`agents/top.md:10823`, `intel/trends.md:14297`, and eight sealed lines in
+`compose/predictions_pass121.md`. Measured: `make-up` **113** content hits, `makeup` **73**,
+`prosthetic` **25**, `hair` **75**, `wig` **12**, `Local 798` **9**. ⇒ 🔑 **`128-G0`: a shelf is written
+from the probe log of the pass that writes it, and a plane taken by an EARLIER pass leaves no trace in
+that log. A shelf's virginity claim is a claim about ONE PASS'S PROBES, never about the KB.** It
+survived two consecutive shelves and was caught only because debt 2 (`127-R4`) said to check the KB
+first. **The debt list paid for itself on its second item.**
+
+🥇🥇 **THE PLANE IS POPULOUS, PERMISSIVE AND STARLESS AT ONCE — a combination this fleet has not
+recorded.** `animatronic in:name` **715** · `animatronics in:name` **165** · `animatronic` **1,269**.
+**Top of the plane by stars: 67★** (`Esser50K/AnimatronicEye`, GPL-3.0, 2024). **22 of 65 censused
+repositories have zero stars.** Modal declared licence **MIT (17/65)**; modal licence overall **absence
+(38/65, 58.5 %)**. 📌 **The procurement problem is not finding a starting point — it is ranking 715 of
+them with no signal.**
+
+🥇🥇 **`NOASSERTION` INVERTED ITS MEANING BETWEEN TWO PASSES OF THE SAME KB.** Pass 121 read five
+`NOASSERTION` artefacts and found every one **more restrictive** than reported (CC BY-NC-SA, CC BY-NC-ND,
+Tencent academic-only). This pass read three and found the two that serve a file **more permissive**:
+`Springwald/AnimatronicWorkbench-AWB` = **MIT, 2,104 B**; `OpenLightingProject/ola` = **LGPL-2.1,
+26,436 B** (in `COPYING`, not `LICENSE`); `BobGlicksman/Animatronics` = genuinely nothing, 404 at five
+spellings × two branches. 🔑 **`128-R2`: `NOASSERTION` is not a direction, it is an ABSENCE OF MATCH —
+and what defeats the match is most often a licence file made MORE informative.** AWB's extra 1,034 B is
+an appended **SBOM of seven dependencies disclosing LGPL-3.0 and LGPL-2.1 components**. **A studio
+filtering on the SPDX field discards an MIT tool because its author documented his copyleft dependencies,
+and loses the disclosure in the same motion.**
+
+🥇 **A SIXTH NOISE SPECIES, AND IT PREYS SPECIFICALLY ON A CRAFT'S MATERIAL VOCABULARY.** The KB closed
+its species list at five (substring, brand collocation, handle contamination, metaphor-in-own-voice,
+orthographic confusion). The material-layer probes found a mechanism that is none of them: **the
+repository that is not software.** `"mold making" silicone` → 4 hits, of which two are keyword-stuffed
+affiliate listings (*"Tired of juggling sticky notes, spreadsheets, and forgotten batches?"*), one a
+liquid-rubber vendor page, one a 3D-printed thumb ring; `"foam latex"` → 1 hit, a **mattress affiliate
+page**. 🔑 **`128-R6`: the first five species are defeated by better matching or better reading of the
+TERM; this one is defeated only by asking whether the artefact is a PROGRAM AT ALL. It concentrates on
+consumer-material nouns — silicone, foam, latex — because those words carry commercial search value, so
+GitHub gets farmed for them. Every physical craft's MATERIAL layer is therefore noisier than its
+MECHANISM layer by construction.**
+
+🥇 **`128-P7` REFUTED, AND THE MECHANISM IS BETTER THAN THE PREDICTION.** The synthetic-fixture detector
+(`127-R1`) was specified before counting and found **0 fixtures in the top 10**: nine repositories carry
+exactly one head, and the tenth (`AnimatronicWorkbench-AWB`) carries `RelaxRanges` + `main`, a feature
+branch. 🔑 **`128-R7`: the fixture tier exists only where the artefact can be EXECUTED AND VERIFIED IN
+CI. Pass 127's plane was captured by benchmark fixtures because stage-rigging calculators are pure
+software. This plane's artefacts need physical servos to run, so no harness can score them.** 📌 **Ask
+whether the plane's artefact has a RUNTIME before spending the quarantine budget.**
+
+🔴 **AND THE FLEET'S OWN PRESCRIBED VERIFICATION INSTRUMENT IS BROKEN IN THIS ENVIRONMENT.** The quality
+bar says *"Verify every URL before writing it (`curl -sI`). A 404 is not a finding."* Run against 18
+repositories, `curl -sI https://github.com/<owner>/<repo>` returned 🔴 **HTTP 403 for all 18** — including
+`patch-gg/anymove`, whose README this pass had already downloaded at **HTTP 200**. **The agent proxy
+blocks github.com HTML.** A pass that trusted it would have deleted its entire census as 404s. 🔑 **The
+defect is not the 403, it is the UNIFORMITY (`127-R8`): a uniform batch cannot distinguish "all absent"
+from "instrument broken".** Re-verified through `git ls-remote` with a negative control: **18/18 EXISTS,
+control correctly ABSENT.** Shipped as `compose/code/p128-existence-gate/` — industry-agnostic, **6 GREEN
+/ 0 RED on its first adversarial run**, every planted mutation asserting it changed the file per
+`3050-R5`.
 
 ## 2026-12-23 (pass 127) — 🥇🥇🥇 **the best stage-rigging software on GitHub was manufactured as an AI-agent benchmark fixture, and the grip department's vocabulary now belongs to virtual cameras**
 

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -15045,3 +15045,131 @@ the branch name separates them.**
 **One repository cloned with `--filter=blob:none --no-checkout`, which materialises no file.**
 **Zero outward actions: 0 issues, 0 PRs, 0 comments — 30th consecutive pass.**
 **No human watched this run live.**
+
+## Pass 128 (2026-12-24) — animatronics, creature effects & puppetry: the craft that has 715 repositories and no centre
+
+**Noise series continued from the LOCAL counter: #206–#213 (Trends 417–424).** The global
+`noise_series_next` in `globant-kb/rotation.json` belongs to other industries and **was not touched**.
+
+**Heading denominator, re-measured this pass and NOT inherited (debt 11):** across `agents/`, `repos/`,
+`verticals/`, `intel/` and `compose/`, **5,523 total headings, 5,268 distinct**. Pass 126 published
+5,580 / 5,376. 🔴 **The figures are not comparable and the difference is not a loss: this measurement
+excludes `README.md` and the earlier one is not documented as to scope.** 📌 **A denominator published
+without its predicate is not re-measurable — state the globs next time.**
+
+### Trend 417 — 🥇🥇🥇 Noise series #206: **a KB's own shelf can assert virginity about a plane the KB already censused**
+
+Pass 127's shelf ranked **hair, make-up & prosthetics** 🥇🥇🥇 "TAKE IT — still unprobed here". Pass 126's
+shelf said the same. **Pass 121 censused that plane in full**, with its own sealed envelope and a
+five-row licence table read by bytes. Measured before sealing: `make-up` **113**, `makeup` **73**,
+`prosthetic` **25**, `hair` **75**, `wig` **12**, `Local 798` **9**. 🔑 **`128-G0`: the shelf is written
+from the probe log of the pass that writes it, and a plane taken by an EARLIER pass leaves no trace in
+that log. A shelf's virginity claim is a claim about ONE PASS'S PROBES, never about the KB.** 📌 **The
+defect survived two consecutive shelves and was caught by debt item 2 (`127-R4` — check the KB first),
+which means the debt list earned its place on its second entry. Re-verify every shelf claim against the
+KB's own HEADINGS, which is the one register a later pass cannot fail to write into.**
+
+### Trend 418 — 🥇🥇🥇 Noise series #207: **the fleet's prescribed URL check returns a uniform false negative in this environment**
+
+The quality bar says *"Verify every URL before writing it (`curl -sI`). A 404 is not a finding."* Run
+against this pass's 18 candidate repositories, `curl -sI https://github.com/<owner>/<repo>` returned
+🔴 **HTTP 403 for all 18** — including `patch-gg/anymove`, whose README had already been downloaded at
+**HTTP 200** in the same session. The agent proxy blocks github.com HTML. 🔑 **The defect is not the 403,
+it is the UNIFORMITY (`127-R8`): a uniform batch cannot distinguish "all absent" from "instrument
+broken", and a pass that trusted it would have deleted its entire census as 404s.** Channels that DO
+work and were used instead: **`git ls-remote`** (18/18 EXISTS, negative control correctly ABSENT),
+**`repo:owner/name` via `search/repositories`**, and **`raw.githubusercontent.com`**. 📌 Shipped as
+`compose/code/p128-existence-gate/` — industry-agnostic, refuses to publish a verdict until a negative
+control returns ABSENT *and* a positive control returns EXISTS.
+
+### Trend 419 — 🥇🥇🥇 Noise series #208: **a physical craft's vocabulary migrates to the digital pipeline — reproduced on a second plane**
+
+Pass 127 found `dolly`, `rigging` and `camera support` captured by **virtual** cameras. `128-P5` was
+sealed about a different repository on a different plane and reproduced the mechanism exactly:
+`patch-gg/anymove` (**828★, Apache-2.0**) scores `creature` **14**, `rig` **27**, `Blender` **16** and
+`animatronic` / `servo` / `PWM` / `GPIO` / `Arduino` / `ESP32` / `silicone` / `mould` / `latex` / `foam`
+**0 apiece**. 🔑 **`128-R1`: two adjacent physical crafts, probed independently a week apart, both had
+their nouns taken by the render pipeline. This is now a PROPERTY of physical-craft planes in this KB.**
+📌 **The physical plane is reachable only through HARDWARE nouns.**
+
+### Trend 420 — 🥇🥇 Noise series #209: **`NOASSERTION` inverted its meaning between two passes of the same KB**
+
+Pass 121 read five `NOASSERTION` artefacts and found every one **more restrictive** than reported
+(CC BY-NC-SA ×3, CC BY-NC-ND, Tencent academic-only). Pass 128 read three and found both that serve a
+file **more permissive**: `AnimatronicWorkbench-AWB` = **MIT, 2,104 B**; `ola` = **LGPL-2.1, 26,436 B**
+in `COPYING`; `BobGlicksman/Animatronics` = genuinely nothing (404 at five spellings × two branches).
+🔑 **`128-R2`: `NOASSERTION` is not a direction, it is an ABSENCE OF MATCH — and what defeats the match
+is most often a licence file made MORE informative.** AWB's extra 1,034 B is an **SBOM of seven
+dependencies disclosing LGPL-3.0 and LGPL-2.1 components**. 🔴 **A studio filtering on the SPDX field
+discards an MIT tool *because its author documented his copyleft dependencies*, and loses the disclosure
+in the same motion.**
+
+### Trend 421 — 🥇🥇 Noise series #210: **a sixth noise species, and it preys on a craft's MATERIAL vocabulary specifically**
+
+The species list was closed at five (substring, brand collocation, handle contamination,
+metaphor-in-own-voice, orthographic confusion). The material-layer probes found one that is none of
+them: **the repository that is not software.** `"mold making" silicone` → 4 hits: two keyword-stuffed
+affiliate listings (*"Tired of juggling sticky notes, spreadsheets, and forgotten batches?"*), one
+liquid-rubber vendor page, one 3D-printed thumb ring. `"foam latex"` → 1 hit, a **mattress affiliate
+page**. 🔑 **`128-R6`: the first five species are defeated by better MATCHING or better READING of the
+term; this one is defeated only by asking whether the artefact is a PROGRAM AT ALL. It concentrates on
+consumer-material nouns — silicone, foam, latex — because those words carry commercial search value, so
+the index gets farmed for them. Every physical craft's MATERIAL layer is noisier than its MECHANISM
+layer by construction.**
+
+### Trend 422 — 🥇🥇 Noise series #211: **a licence-constant prediction is unevaluable below a population floor nobody had written down**
+
+`128-P6` was sealed as a proper quadruple (`127-R3`) and still could not be scored: the census holds
+**exactly one Apache-2.0 repository** and it is `ccarse/puppeteering`, a **Puppeteer browser-automation
+demo at 0★** — **zero on-plane Apache-2.0**. 🔑 **`128-R3`: seal the FLOOR with the constant — "if n ≥ 2
+on-plane repositories carry licence L, then …" — or an honest *not measurable here* scores as a
+refutation.** 📌 **And the constant that WAS measurable broke: 17 MIT files measure 1,063–1,093 B against
+the fleet's published 1,065–1,079 (n=5). `128-R4`: publish MIT as a QUINTUPLE with its sample size,
+because a range without its n is a claim without a denominator. Apache-2.0 is a byte constant because
+nobody edits its terms; MIT is not a constant at all.**
+
+### Trend 423 — 🥇 Noise series #212: **the synthetic-fixture tier exists only where the artefact has a RUNTIME**
+
+`128-P7` predicted ≥ 1 fixture in the top 10 and was **refuted: 0 of 10.** Nine repositories carry
+exactly one head; the tenth carries a feature branch. 🔑 **`128-R7`: pass 127's plane was captured by
+AI-benchmark fixtures because stage-rigging calculators are pure software that a harness can execute and
+score. This plane's artefacts need physical servos to run, so no harness can score them.** 📌 **Ask
+whether the plane's artefact has a RUNTIME before spending the quarantine budget — the detector is cheap
+but not free, and this is the predicate that decides whether to deploy it.**
+
+### Trend 424 — 🥇🥇 Noise series #213: **the only `"creature shop"` on GitHub is a LATAM shop's own catalogue, and it sharpens the sixth species rather than illustrating it**
+
+🔑 **This entry exists because `128-G9` was raised as a self-inflicted gap and then paid before the pass
+closed, which is the whole point of `127-R4`: an inherited count of 1 is a CITATION TO READ.** Both
+single hits were read:
+
+| probe | the one hit | reading |
+|---|---|---|
+| `"creature effects"` | `f0reverr-root/Mewgenics-Weather-Manager` (0★, no licence, 2026-03-08) | 🔴 **OFF-PLANE.** A **game mod tool** toggling *"weather, disaster, and creature effects"* in the game *Mewgenics*. **The craft's term is captured by GAME-MECHANICS vocabulary** — "creature effects" means status effects on a game entity |
+| `"creature shop"` | `caaporacreatureshop/Cat-logo-Caapora-Creature-Shop-` (0★, no licence, 2026-11-11) | 🥇 **ON-PLANE and LATAM.** `<html lang="es">`, `<title>CaaPora Creature Shop \| Diseñado por Rosart</title>`, 13,034 B of `index.html` plus a one-line README — **a working creature shop's own catalogue**, `catálogo` ×3, `criatura` ×4, `escultura` ×1. Named for **Caapora**, a Tupi folklore figure, in a Spanish-language site |
+
+🥇🥇 **And it CORRECTS `128-R6` rather than confirming it.** The sixth species was defined as *"the
+repository that is not software"*. **This repository is not software either — and it is not noise.** It is
+a real practitioner's real shop front, which is precisely the kind of artefact a craft census wants to
+find. 🔑 **`128-R9`: the discriminant for species 6 is not "is it a program" but "is the repository an
+asset OF THE CRAFT or an asset of a SEARCH ENGINE".** The mattress affiliate page and the
+sticky-notes-silicone listings fail that test; the Caapora catalogue passes it. 📌 **A predicate that
+filtered on "contains no code" would have deleted the only creature shop on GitHub along with the spam.**
+
+🔴 **It does not, however, move Tier C.** A catalogue is a shop's *storefront*, not its *shop
+management* — no jobs, no inventory, no scheduling. **Tier C remains empty, correctly, for the sixth
+consecutive plane.**
+
+### 🔴 Gap register — blocked, unsearched and unread, 32nd consecutive fleet pass
+
+| id | gap | class |
+|---|---|---|
+| **`128-G1`** | **No primary normative text was opened this pass.** Every regulatory claim in `intel/market.md` is a search extract. ASTM F2291 / F3598 / F2137 and EN 13814-1:2019+A1:2024 are all **paywalled standards** — ANSI and BSI webstore preview pages only | Environment + commercial |
+| **`128-G2`** | **The relationship between EN 13814 and the Machinery Directive 2006/42/EC (and its successor Regulation) was NOT established.** Searched; the results covered EN 13814 and ASTM F24 harmonisation but never the Directive link | Research, open |
+| **`128-G3`** | **Visual Show Automation, the category incumbent, was not verified.** Named only through community discussion in search extracts; the vendor site was not opened and the product's current status is unknown | Research, open |
+| **`128-G4`** | **MIT Media Lab "Generic Pan-Tilt" licence not verified and no repository located.** Reported as open-source with DMX512-A support; recorded as a row that is NOT adoptable until the licence is read | Research, open |
+| **`128-G5`** | **The `Région` column of `agents/top.md` is INFERRED from owner handle or affiliation** where the repo does not declare it. 🔴 **And this pass lost the channel that could have fixed it: `gh api users/{login}` is REFUSED** — *"sessions are bound to their configured repositories"* — so owner location is now **environmentally unmeasurable**, not merely unmeasured | Environment, NEW |
+| **`128-G6`** | **Japan's industrial-safety instrument for this plane was searched for and not found.** Japan is plausibly the largest installed base of show animatronics on Earth; the silence is the instrument's, not the market's | Research, open |
+| **`128-G7`** | **NR-12's application to amusement devices / animatronics not established.** Nothing retrieved addresses fixed rides or park equipment; a Portuguese-language probe (`parques de diversões NR-12`) was identified as the next step and **not run** | Research, open |
+| **`128-G8`** | **The 65-repository census is a hand-built sample over ~30 probes, not an exhaustive census of the 715**, and is not presented as one | Method, declared |
+| **`128-G9`** | ~~`"creature effects"` = 1 and `"creature shop"` = 1 counted and not read~~ — **RAISED AND THEN PAID INSIDE THIS PASS.** See Trend 424 | ✅ **Closed** |

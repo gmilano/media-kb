@@ -19040,3 +19040,95 @@ notification.
 classifier's label set must come from the labels, not from descriptions of the labels** — so this pattern
 is specified and deliberately not implemented. 📌 **It is the highest-value unread asset on this plane in
 any region, and it is free. Allow-list one host and it becomes the best pattern on the page.**
+
+### Pattern P131-A — The continuity report as the AI-disclosure ledger (the plane's missing join, and the one a client can be sold in 2026)
+
+**The duty.** **EU AI Act Article 50 transparency obligations apply from 2 August 2026** to any producer
+worldwide whose AI-generated or manipulated content is foreseeably disseminated in the EU, with a
+**creative carve-out** conceding that an intrusive on-screen label *"may undermine the experience of a
+film"*. Studios separately require **internal disclosure of AI-assisted workflows**. Both duties are
+answered **per shot**, and the continuity report is the only document a production already keeps per take.
+
+**The wiring, with real repos and their verified licences.**
+
+1. **Breakdown** — [`ggvfx/film-breakdown-assistant`](https://github.com/ggvfx/film-breakdown-assistant)
+   (**MIT**, 1,063 B, 10★): parse the script into scenes and elements.
+2. **Schema** —
+   [`UniversalScheduleStandard`](https://github.com/UniversalScheduleStandard/UniversalScheduleStandard)
+   (**CC BY 4.0**, 13,754 B, 19★): store the breakdown and the schedule in the open proposal rather than
+   in a bespoke table. **Attribution is the only condition; there is no copyleft to inherit.**
+3. **Lining** — [`ctonick/LinedBinder`](https://github.com/ctonick/LinedBinder) (**MIT**, 1,069 B) as the
+   reference implementation of the lined script. 🔴 **It is macOS-only and self-described
+   "(unsupported)", so read it as a data-model donor, not a dependency.**
+4. **Per-take capture** — [`ERROR404DTIR/shotledger`](https://github.com/ERROR404DTIR/shotledger)
+   (**MIT**, 1,067 B) for scene-by-scene reports out of CSV logs; add one column per take:
+   `ai_touched ∈ {none, generated, manipulated, assisted}` plus the tool and model version.
+5. **Delivery** — emit the **Netflix Dialogue List** shape (three tabs: transcription, change log,
+   project info; columns In-Timecode → Annotations; versioning 1.0, +.1 per delivery) and convert dubbing
+   artefacts with [`Netflix/ttal-dapt-conv`](https://github.com/Netflix/ttal-dapt-conv) (**Apache-2.0**,
+   11,343 B) into **W3C DAPT**.
+
+**Why this is a join and not a product.** Every piece above exists; **nothing connects the per-take record
+to the delivery document**, and that gap is exactly where the disclosure obligation now sits.
+
+**Acceptance criterion:** a per-scene AI-provenance annex, generated from the lined script, in the
+Dialogue List's own column grammar, that a distributor's legal team can read without opening the film.
+🔴 **Falsifier: if the client's distributors accept a single blanket production-level AI declaration, the
+per-shot ledger is over-built — ask for one distributor's actual delivery checklist before writing code.**
+
+### Pattern P131-B — The script-deposit package (APAC / India), gated on one legal question
+
+**The asset.** India's Cinematograph (Certification) Rules **1983** required the applicant to *"deliver to
+the Board the full shooting script of the film together with dialogues"*, with the print otherwise sent to
+the **Curator of the National Film Archive of India, Poona**, collectible at the applicant's expense only
+after the script is delivered; applications also required **a synopsis of the script, the full text of the
+songs and one copy of the dialogues**.
+
+**The recipe.** Continuity record + lined script + song texts → a versioned deposit package bound to the
+certified cut, with a delivery receipt and a one-year timer from first release.
+
+🔴 **Stated as gated, and why.** The 1983 Rules were **expressly superseded** by the 2024 Rules (G.S.R.
+214(E), 15 March 2024), further amended in 2026 (G.S.R. 385(E)), and **the current text is unread**
+(`131-G1`). **The single mirror that holds the 1983 text carries no repeal notice.** 📌 **The first
+deliverable of any Indian engagement on this plane is a one-page check of the 2024 Rules' deposit
+provision — not a build.** **Falsifier: if the 2024 Rules dropped the deposit, this pattern dies and
+`P131-A` replaces it, because India's proposed synthetic-content metadata rules put it back on the same
+per-shot-provenance footing as the EU.**
+
+### Pattern P131-C — The continuísta pack (LATAM), built on borrowed code and a local vocabulary
+
+**The asset.** Brazil is the only jurisdiction found where this craft is a **registered occupation** —
+**CBO 2619-05 *Continuísta***, in family 2619 *Assistentes de direção (TV) e continuístas* — and where the
+statutory definition of the *Técnico em Espetáculos de Diversões* already contains **`registro`**, the
+record itself (Lei 6.533/1978). Mexico added **LFDA/LFT AI amendments (14 May 2026)** and a new **Ley
+Federal de Cinematografía y el Audiovisual (22 May 2026)**.
+
+**The recipe.** `P131-A` localised: Portuguese-first UI over the same breakdown → lined script → per-take
+ledger chain, with CBO-2619 role labels, Mexican AI-disclosure fields, and export to the Dialogue List
+grammar for the streamers that buy the content.
+
+🔴 **Stated with its constraint: nothing in this pattern can be sourced from regional open source.**
+`continuista cine` → **0**, `continuidad guion rodaje` → **0**, `claqueta cine` → **2 and both copyleft**
+(GPL-3.0, AGPL-3.0). **Third consecutive pass with no permissive on-plane LATAM artefact.** 📌 **The
+region contributes the vocabulary, the labour framing and the buyer; the code has to be imported and
+localised.**
+
+### Pattern P131-D — Probing a craft plane whose nouns have two referents (method, reusable across industries)
+
+Four rules, each paid for by a defect in this pass or the last:
+
+1. **Probe word-bounded AND hyphen-insensitive.** `slate` reads 6 headings unbounded and **0** bounded;
+   `credit` reads 19 and **2**. **A method that only adds terms forgets the ones it had** — pass 59 had
+   this rule in 2026-11-28.
+2. **Check whether the craft noun is in a NEIGHBOURING pass's published ZERO LIST.** Zero headings plus
+   non-zero content lines is the signature. **A plane declared empty by a neighbour is worse than a plane
+   censused by one: successors inherit a zero nobody measured.**
+3. **When a word has two referents in the same industry, apply `130-R6`: do the senses share the WORD or
+   the DEVICE?** Narrative continuity and set continuity share the word only — **606★ against 0★** — so
+   the star-rich sense is a vocabulary neighbour, never a base.
+4. **Read the copyright LINE, not the byte count.** `licence_bytes = template_base + bytelen(copyright
+   line) + [leading blank] + bytelen(terminator)`, **MIT 1,037 / Apache-2.0 11,311, 16/16**. **Two files
+   of identical size had different owners eleven years apart.**
+
+**Acceptance criterion:** the next pass's shelf check runs all four and still finds the plane taken —
+**in which case rule 5 exists and this list is, like its four predecessors, incomplete.**

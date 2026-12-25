@@ -1,0 +1,25 @@
+# Pass 131 census — script supervision & continuity. First line is the positive control.
+koosoli/OpenShotDesigner
+banksythequantLab/script-supervisor
+ctonick/LinedBinder
+ERROR404DTIR/shotledger
+ImaniGomez/Scripty
+goxsyang/slate
+highlifesociety412-oss/film-qa
+Chan-masa/field-takes
+starfishpatkhoo/shoot-logger
+sidsharths1245/clapperboard
+peterjosvai/film_script
+alexyorke/clapperboard
+asweigart/virtualclapperboard
+kabirahuja2431/FlawedFictions
+Derposoft/plot_hole_detection
+Derposoft/plot_hole_detection_next
+NachaFromMars/novel-guardian
+danjdewhurst/story-skills
+nachobust/FilmOrganizer
+ggvfx/film-breakdown-assistant
+billpar/ai-cinematic-pipeline
+UniversalScheduleStandard/UniversalScheduleStandard
+alejandrorivas-pixel/claqueta
+JoseJordanF/Claqueta

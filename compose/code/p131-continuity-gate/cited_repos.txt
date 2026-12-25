@@ -1,0 +1,15 @@
+# Repos named anywhere in pass 131's prose but outside the census. First line = positive control.
+Netflix/ttal-dapt-conv
+Lithographic/viscriptix-app
+Ikteder/ShotContinuity-2B
+JonathanSolvesProblems/dailies
+bodhai-2/continuity-guardian
+timmcglinchey/film-tool-hub
+sushant354/lawsofindia
+nyaayaIN/laws-of-india
+prof-ramos/skills
+MatheusHaliski/Decia-app-2026
+montrealroots/SLATE
+edwinbuild/cinedub
+Dujltqzv/Some-Many-Books
+ricky5932TW/market-terminal

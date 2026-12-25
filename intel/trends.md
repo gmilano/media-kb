@@ -15474,3 +15474,155 @@ restricted**, which is a materially different statement from "WebFetch does not 
 inherited note. WebSearch works and was the channel that resolved SB 831 and four regions of duty.
 `gh api repos/{o}/{r}` and `users/{l}` refused for unattached repos (`130-R5`); `search/*` open;
 `raw.githubusercontent.com` open; `git ls-remote` the only existence oracle.
+
+## Pass 131 (2026-12-25) — the script-supervision & continuity plane: **the craft with no duty for fifty years just became the evidence layer for AI disclosure, and its entire open tier is 79 stars**
+
+Sealed envelope `compose/predictions_pass131.md` (commit `2b6f66e`, pushed before the first search).
+Gate `compose/code/p131-continuity-gate/`: census **24/24 EXISTS**, cited run reported below, controls
+discriminating on both runs.
+
+### Trend 441 — 🥇🥇🥇 Noise series #230: **a token can read as the KB's sixth-most-covered and be covered zero times, and the defect is one character**
+
+Hyphen-insensitive but unbounded, `slate` returns **6 headings / 177 content lines** across this KB's six
+content files; **word-bounded (`\b`) it returns 0 / 11.** The 177 were `legislated` (27), `translate`
+(91), `LibreTranslate` (38), `GreenSlate` (6) and `slated` (6). `credit` collapses from **19 headings to
+2** (`accredited`, `accreditation`, `tax-credit`). 🔴 **The clapperboard is the single most recognisable
+object of this craft and the probe reported it as heavily covered.** 📌 **Pass 59 insisted on word
+boundaries on 2026-11-28 and published the reason (`DIT` 939 → 3, `LUT` 244 → 4). Four revisions of the
+shelf method since — `128-G0`, `129-R7`, `130-G0`, `130-R11` — each added a term, and none re-added that
+one. A method that only ever grows forgets.**
+
+### Trend 442 — 🥇🥇🥇 Noise series #231: **a plane can be non-virgin by having been declared EMPTY, and that is the opposite of covered**
+
+Every craft noun on this plane reads virgin at the heading level: `script supervisor` **0**,
+`continuity report` **0**, `lined script` **0**, `clapperboard` **0 / 0**, `CCSL` **0 / 0**. **And pass
+59 published `script supervisor`, `script supervision` and `continuity report` inside its own zero list**
+(`agents/top.md:5444`, `agents/trending.md:6650`) in order to justify taking the on-set-data plane
+instead — then **catalogued four craft-tier artefacts under that plane's census**. 🥇 **Sixth term of the
+virginity check: a token with ZERO headings and NON-ZERO content lines may be sitting in a neighbouring
+pass's published zero. Covered means someone censused it; this is worse — someone told the successors not
+to.** 📌 **And the remedy is `130-R3` exactly: re-run the inherited probes and diff the MEMBERS. Pass
+130's own shelf values moved — `script supervisor film` 6 → 8, `continuity report film` 0 → 2 — in
+eighteen days.**
+
+### Trend 443 — 🥇🥇🥇 Noise series #232: **two Apache-2.0 files with different owners and eleven years between them weigh exactly the same**
+
+`Netflix/ttal-dapt-conv` and `Ikteder/ShotContinuity-2B` are **both 11,343 B**. Their appendix lines are
+`   Copyright 2015 Netflix, Inc.` and `   Copyright 2026 Alibaba Cloud` — **both 31 bytes**.
+`Lithographic/viscriptix-app` is 11,340 B with a 28-byte line. **All three share a 11,311 B base**, and
+the formula closes 3/3:
+
+> **`licence_bytes = template_base + bytelen(copyright line) + 1·[leading blank line] + bytelen(terminator)`**
+> **MIT base 1,037 B — 13/13 · Apache-2.0 base 11,311 B — 3/3 · 16/16 exact.**
+
+🔴 **Byte equality is not an identity test, not a holder test and not a year test.** 🔴 **And this KB's
+published canonical 11,357 B rejects all three genuine grants** — five rejections across two passes.
+**Pass 129 said four values at n=4, pass 130 said one at n=2, and both were describing the length of
+somebody's name.**
+
+### Trend 444 — 🥇🥇 Noise series #233: **pass 130's "missing newline" term was really a terminator byte, and the proof is a space**
+
+`kabirahuja2431/FlawedFictions` ends `SOFTWARE.` followed by **a space and no newline**: 1,068 B.
+`ImaniGomez/Scripty` ends `SOFTWARE.` followed by **a newline**: also 1,068 B, with the same 30-byte
+copyright line. **Two files, identical size, opposite terminators.** And `billpar/ai-cinematic-pipeline`
+carries **`Copyright (c) 2026` with no holder at all**, losing the separating space too: **1,056 B, one
+byte below the 1,057 this KB called a baseline.** 📌 **The sign pass 130 fixed was right; the predicate
+was wrong. It is not "does the file end in a newline", it is "how many bytes is whatever it ends with".**
+
+### Trend 445 — 🥇🥇🥇 Noise series #234: **a 2B-parameter continuity checker is shipping Alibaba Cloud's copyright notice, and the grant is perfectly valid**
+
+`Ikteder/ShotContinuity-2B` (Apache-2.0, 0★) carries **`Copyright 2026 Alibaba Cloud`** in its licence
+appendix. The repository is not Alibaba's. **The grant is genuine; the attribution inside it belongs to
+the upstream it was derived from.** 🔴 **Healthcare's `3052-R8` in a new shape: not a FALSE provenance but
+a TRUE provenance pointing somewhere the reader will never look.** 📌 **An engagement that adopts this
+repo inherits an Apache-2.0 §4(c) attribution obligation naming a third party — and the only way to see it
+is to read line 189 of a file nobody reads.**
+
+### Trend 446 — 🥇🥇🥇 Noise series #235: **the craft's job title now belongs to the thing that replaces the craft**
+
+`banksythequantLab/script-supervisor` (**MIT, 1,081 B, 0★, 2026-08-09**) is the only repository on GitHub
+whose declared purpose is this job title, and it is an *"autonomous script supervisor agent for **AI film
+production**"* — it supervises generated footage. **There is no set, no take, no slate and no person in
+it.** Meanwhile the only repository that actually lines a script, `ctonick/LinedBinder` (**MIT, 0★,
+pushed 2026-12-23**), describes itself as **"(unsupported)"**. 🥇 **Across this KB's craft planes the
+usual failure is that open source ignores the craft. Here it took the NAME and left the WORK** — a
+distinct species from the eight already catalogued, and the first in which the capturing repository is
+genuinely on-industry.
+
+### Trend 447 — 🥇🥇 Noise series #236: **the plane with no duty acquired one in 2026, and it is the same duty in every region**
+
+**EU AI Act Article 50 transparency obligations have applied since 2 August 2026**, extraterritorially,
+with a **creative carve-out** conceding that an intrusive label *"may undermine the experience of a
+film"*. **Studios are reported to require internal disclosure of AI-assisted workflows and human
+oversight of creative decisions. India has proposed metadata requirements for synthetic content. Mexico
+published LFDA/LFT AI amendments on 14 May 2026 and a new Ley Federal de Cinematografía y el Audiovisual
+on 22 May 2026.** 🥇 **Four jurisdictions, one shape: a PER-SHOT provenance question. The continuity
+report is the only per-take document a production already makes.** 🔴 **If the label may not be burned
+into the picture, it has to live in the paperwork — and the paperwork has ten open repositories summing to
+79★, six of them unlicensed.**
+
+### Trend 448 — 🥇 Noise series #237: **two referents of one word, and open source funded the one with no person on set**
+
+`continuity` returns **10,187** repositories and **zero of the top ten is film continuity** — Apple
+Continuity (×3), business continuity, a Minecraft connected-textures mod, electrical continuity on a
+multimeter, rotation continuity in graphics, an agent-memory server. Within the industry the word splits
+again: **narrative continuity** (story bibles, plot holes) sums to **606★** across four permissive repos,
+against the set-floor craft tier's **0★**. 📌 **Species 7 (honest adjacent-discipline capture) with the
+sharpest edge yet: both senses are real, both are "continuity in media", and the fundable one is the one
+that needs no shoot.** 🥇 **`130-R6`'s test decides it cleanly — the two senses share the WORD and not the
+DEVICE, so the narrative tier is a vocabulary neighbour and not a base.**
+
+### What the primary-text channel did this pass
+
+🥇 **A statute was read in full and it says what the craft produces is owed to the state.** India's
+**Cinematograph (Certification) Rules, 1983** (130,285 B, 26 rules, from `sushant354/lawsofindia`)
+require the applicant to *"deliver to the Board the full shooting script of the film together with
+dialogues"*, on pain of the print being sent to the **Curator of the National Film Archive of India,
+Poona**.
+
+🔴 **And the two-mirror discipline pass 130 prescribed FAILED here, in a way worth recording.** There is
+**exactly one mirror**. Probes for a second returned: `"full shooting script"` → **126**, whose visible
+members are screenplay dumps (`win-win.txt` ×2), a **kerning-pair corpus** and prompt libraries;
+`"National Film Archive of India" script dialogues` → **21**, of which **eight are the same Wikipedia
+article (*Khoon Ka Khoon*, 1935) used as a plagiarism-detection lab fixture at three different
+universities**. 📌 **Pass 127 found the plane's best software was a benchmark fixture; pass 131 finds the
+plane's primary text is a plagiarism fixture. The corpus-building habits of computer-science courses are
+now a measurable captor of legal probes.**
+
+🔴🔴 **The worst part is what one mirror cannot tell you.** The 1983 Rules were **expressly superseded**
+by the Cinematograph (Certification) Rules, **2024** (G.S.R. 214(E), 15 March 2024), themselves amended in
+2026 (G.S.R. 385(E)) — **learned from secondary channels only.** The mirror carries no repeal notice.
+🥇 **Pass 130's lesson was that a single mirror can be a YEAR stale and look clean. This pass's is worse:
+a single mirror can be REPEALED and look clean. Staleness is invisible to every check except reading the
+header; repeal is invisible even to that.**
+
+### 🔴 Defects found in this pass's own instruments — thirteenth consecutive fleet pass
+
+| # | Defect | Mechanism, and what it would have published |
+|---|---|---|
+| 1 | 🥇🥇 **My first virginity probe was unbounded and I nearly sealed `slate` as a covered token** | 6 headings / 177 content lines, all capture. **Caught pre-seal by re-reading pass 59's own method note, and the corrected numbers went INTO the envelope rather than into the write-up** |
+| 2 | 🥇🥇🥇 **I sealed a prediction naming the WRONG Brazilian instrument** | `131-P8` names Decreto 82.385/1978's annex. The craft is in fact codified in the **CBO (2619-05)**, and the annex — which the Ministry itself calls outdated — **could not be read at all** (`planalto.gov.br` DNS). 🔴 **The prediction is scored UNRESOLVED, not HIT: I found the craft named in a federal instrument, but not in the one I sealed** |
+| 3 | **I read a captured ranking for `場記` before noticing the craft artefact was absent from it** | `場記` → 614, top results a 27,827★ book list and a K-line trading terminal (市**場記**帳). The real 場記 artefact (`goxsyang/slate`, 0★) is nowhere in that top-N. **Pass 130's law reproduced on a second CJK token** |
+| 4 | **I quoted a $250,000 reshoot figure before checking whose number it was** | It is **a vendor's** estimate (PlotGuard), reported secondarily. **It is published above labelled as a vendor claim, and nothing is built on it** |
+| 5 | **I stopped probing hosts after two DNS failures rather than mapping the allow-list** | `planalto.gov.br` and `iatselocal634.com` both fail resolution; per the proxy's own guidance I did not sweep further. 🔴 **This means `131-G2`/`131-G4` are recorded as UNREAD without knowing whether a third host would have worked — an honest limit, not a measurement** |
+
+### Gaps and unread primaries — 35th consecutive fleet pass
+
+| Id | Gap | Status |
+|---|---|---|
+| **`131-G1`** | **Cinematograph (Certification) Rules, 2024 + Amendment Rules 2026** — does the script-and-dialogues deposit survive? | 🔴 **UNREAD and this is the pass's single highest-value open question.** The 1983 text was read in full; the operative text was not. **Everything APAC on this plane depends on it** |
+| **`131-G2`** | **IATSE Local 634, *Script Department Positions and Descriptions (2025)*** | 🔴 **UNREAD** — `iatselocal634.com` fails **DNS resolution**. 🥇 **A per-position duty list for exactly this craft, published free. Cheapest unpaid debt on the board** |
+| **`131-G3`** | **France IDCC 3097, Title II classification avenant of 26 Sep 2025 (extended 26 Mar 2026)** — the *scripte*'s grade | ⚠️ **PARTIAL.** Existence, extension date and entry into force confirmed from secondary channels; **the grid itself unread** |
+| **`131-G4`** | **Decreto 82.385/1978, Quadro anexo** — the 1978 list of regulated entertainment functions | 🔴 **UNREAD** — `planalto.gov.br` fails DNS. **Partly substituted by the CBO (2619-05), which is a different instrument and says so** |
+| **`131-G5`** | **Netflix Dialogue List Style Guide, full column set and TTAL spec** | ⚠️ **PARTIAL.** Structure, column endpoints and versioning policy obtained via search snippets; **the guide itself unopened** |
+| **`131-G6`** | **CBFC advisory of 26 October on incomplete submissions** | 🔴 **UNREAD.** Reported to be issued under the 1952 Act and the 2024 Rules; would resolve `131-G1` in one page |
+| **`131-G7`** | **eur-lex** | 🔴 **42nd consecutive pass unread** |
+| **`131-G8`** | **`G66-7` — execution debt** | 🔴 **35th consecutive pass. Nothing censused here has been deployed or run.** 🥇 **But `ctonick/LinedBinder` and `Netflix/ttal-dapt-conv` are both small, permissive and runnable — a two-day spike would discharge it on this plane** |
+
+**Instrument status.** `curl -sI` unusable as an existence verifier (**17th consecutive pass**);
+`git ls-remote` remains the only existence oracle. **WebFetch works and the HOSTS are the restriction** —
+`planalto.gov.br` and `iatselocal634.com` fail **DNS resolution**, which is the allow-list failure class
+pass 130 separated from HTTP 403, and **two failures were treated as enough to stop probing hosts** per
+the proxy's own guidance. `raw.githubusercontent.com` open and it carried this pass's primary text.
+`gh api search/*` open; **`search/code` still has no phrase operator** (pass 124), so every quoted probe
+above is an AND of terms and is reported as such. WebSearch works and supplied all four regions of duty.

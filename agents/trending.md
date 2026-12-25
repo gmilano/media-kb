@@ -9,6 +9,80 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 131) — 🥇🥇🥇 **the craft's own job title now belongs to an agent that supervises AI-generated footage, the clapperboard reads as the KB's sixth-most-covered token and is covered zero times, and the plane was declared empty by a neighbouring pass that never censused it**
+
+**Plane:** script supervision & continuity. **Gate:** `compose/code/p131-continuity-gate/`, census
+**24/24 EXISTS**, controls discriminating, `verify_repos.sh` reused unmodified for the **fourth**
+consecutive pass. **Envelope `2b6f66e`, sealed and pushed before the first search.**
+
+### Trend — the job title has been taken by the thing that replaces the job
+
+`banksythequantLab/script-supervisor` (**MIT**, 1,081 B read by bytes, **0★**, pushed 2026-08-09) is the
+only repository on GitHub whose stated purpose is this craft's job title, and it is an *"autonomous
+script supervisor agent for AI film production"*. 🥇 **It supervises generated footage. There is no set,
+no take, no lined script and no person — and it owns the name.** The one repository that *does* line a
+script, `ctonick/LinedBinder` (**MIT, 0★, 2026-12-23**), calls itself **"(unsupported)"** in its own
+description.
+
+### Trend — this KB's own prose captured its probes, and the fix is one character
+
+Hyphen-insensitive but **unbounded**, `slate` returns **6 headings / 177 content lines** in this KB —
+sixth-heaviest token measured on this plane. **Word-bounded it is 0 / 11.** The 177 were `legislated`
+(27), `translate` (91), `LibreTranslate` (38) and `GreenSlate` (6). `credit` falls from **19 headings to
+2** (`accredited`, `tax-credit`). 📌 **Pass 59 insisted on `\b` in 2026-11-28 and wrote the reason down;
+four shelf-method revisions since then (`128-G0`, `129-R7`, `130-G0`, `130-R11`) each added a term and
+none re-added that one.**
+
+### Trend — three agents, one duty, and the duty arrived this year
+
+**The EU AI Act's Article 50 transparency obligations have applied since 2 August 2026**, and they reach
+any business worldwide that generates content foreseeably disseminated in the EU. Law-firm analysis of
+the film case notes virtual presenters, synthetic set extensions and AI-assisted graphics may each be a
+deep fake, with a creative carve-out acknowledging that an intrusive label *"may undermine the experience
+of a film"*. Separately, studios are reported to be requiring **internal disclosure of AI-assisted
+workflows and human oversight of creative decisions**. 🥇 **Disclosure is a per-shot fact, and the
+continuity report is the only per-shot document a production already produces. The plane with no safety
+duty acquired a NEW duty in 2026, and it lands exactly on this craft's paperwork.**
+
+### Trend — the licence "constant" is dead, and both licences obey one formula
+
+Pass 130 closed MIT at 11/11 on `1,057 + bytelen(holder) + 10·[old title] − 1·[no trailing newline]`.
+**On this plane it holds 11/13 (84.6 %) — above the sealed 80 % — and the two residuals name the law:**
+
+> **`licence_bytes = template_base + bytelen(copyright line) + [leading blank line] + [terminator byte]`**
+> **MIT `template_base` = 1,037 · Apache-2.0 `template_base` = 11,311 · 16/16 exact**
+
+🔴 **`kabirahuja2431/FlawedFictions` ends `SOFTWARE.` + a SPACE instead of a newline** — so pass 130's
+"missing newline" term is really "whatever the terminator byte is", and the two cases cancel.
+🔴 **`billpar/ai-cinematic-pipeline` has an EMPTY holder** (`Copyright (c) 2026`), losing the separating
+space as well: **1,056 B, one byte below the baseline this KB called a floor.**
+
+🥇🥇🥇 **And the Apache-2.0 result retires equality testing for good.** `Netflix/ttal-dapt-conv` and
+`Ikteder/ShotContinuity-2B` are **both 11,343 B and have DIFFERENT copyright holders** — `Copyright 2015
+Netflix, Inc.` and `Copyright 2026 Alibaba Cloud` are both 31 bytes on line 189. **Byte equality does not
+imply the same holder, the same year, or the same project.** `Lithographic/viscriptix-app` is 11,340 B
+with a 28-byte holder line. **Three files, one base, 3/3 exact — and none of them is the 11,357 B this KB
+publishes as canonical.**
+
+### Trend — a 2B-parameter continuity checker is shipping Alibaba Cloud's copyright notice
+
+`Ikteder/ShotContinuity-2B`'s Apache-2.0 appendix reads **`Copyright 2026 Alibaba Cloud`**. The repo is
+not Alibaba's. **The grant is valid and the attribution inside it belongs to the upstream whose template
+(and, the name suggests, whose 2B-parameter model) it was built from.** 🔴 **This is healthcare's
+`3052-R8` in a new shape: not a false provenance, but a TRUE provenance pointing somewhere the reader
+will not look. An engagement that adopts this inherits an attribution obligation it has not read.**
+
+### Repos added to the KB this pass
+
+`banksythequantLab/script-supervisor` · `ctonick/LinedBinder` · `ERROR404DTIR/shotledger` ·
+`ImaniGomez/Scripty` · `goxsyang/slate` · `highlifesociety412-oss/film-qa` · `Chan-masa/field-takes` ·
+`starfishpatkhoo/shoot-logger` · `sidsharths1245/clapperboard` · `peterjosvai/film_script` ·
+`alexyorke/clapperboard` · `asweigart/virtualclapperboard` · `kabirahuja2431/FlawedFictions` ·
+`Derposoft/plot_hole_detection` (+`_next`) · `NachaFromMars/novel-guardian` · `danjdewhurst/story-skills` ·
+`nachobust/FilmOrganizer` · `ggvfx/film-breakdown-assistant` · `billpar/ai-cinematic-pipeline` ·
+`UniversalScheduleStandard/UniversalScheduleStandard` · `Netflix/ttal-dapt-conv` ·
+`alejandrorivas-pixel/claqueta` · `JoseJordanF/Claqueta`
+
 ## 2026-12-25 (pass 130) — 🥇🥇🥇 **the craft's job title belongs to the Bee Movie script, its one real artefact is a reverse-engineered MrBeast prop in the public domain, and the spam that displaced a prior finding turns out to be a single owner with 20,547 repositories**
 
 **Plane:** stunts, pyrotechnics & practical special effects. **Gate:** `compose/code/p130-hazard-gate/`,

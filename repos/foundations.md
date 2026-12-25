@@ -12681,3 +12681,88 @@ licences, and **two more were probed and found to have NO licence file at all**:
 `RaptorHunter56/Fireworks-Firing-Systems` and `fguiet/kQuatreWPF` — both real, both on-plane, both
 unadoptable. **"Absent" and "present but unlicensed" are opposite in an engagement and identical in a
 count** (`129-R5`), so they are named rather than dropped.
+
+## Pass 131 (2026-12-25) — foundations for the script-supervision & continuity plane: **the craft's only working implementations are four unstarred apps, one of them two days old and calling itself unsupported, and the licence "constant" turns out to be one formula covering two licences**
+
+All rows read by bytes through `compose/code/p131-continuity-gate/licence_bytes.sh`; existence by
+`git ls-remote` only (census **24/24 EXISTS**, controls discriminating). Star counts are point-in-time,
+**2026-12-25**.
+
+### Tier 1 — the craft's actual implementations (none is an agent, and that is the finding)
+
+| Repo | Licence (byte-read) | Stars | Last push | What it actually is |
+|---|---|---|---|---|
+| [`ctonick/LinedBinder`](https://github.com/ctonick/LinedBinder) | **MIT**, `main:LICENSE` **1,069 B**, holder `Chris Tonick` (12 B) | 0★ | **2026-12-23** | 🥇 **The only standalone digital LINED SCRIPT on GitHub.** macOS binder for film editorial. 🔴 **Its own description says "(unsupported)" — two days old and already disclaimed** |
+| [`koosoli/OpenShotDesigner`](https://github.com/koosoli/OpenShotDesigner) | 🔴 **GPL-3.0**, 35,809 B (API says `NOASSERTION`; **false alarm**, established by pass 79 and unchanged) | **67★** | 2026-12-24 | **The plane's most-starred artefact, and it is copyleft.** Production-planning suite naming script supervisors in its own description; lined script, floor plan, shot list, storyboard, equipment manifest. **INHERITED — pass 79; 56★ → 59★ → 67★ across three passes** |
+| [`ERROR404DTIR/shotledger`](https://github.com/ERROR404DTIR/shotledger) | **MIT**, 1,067 B, holder `ERROR404DT` (10 B) | 0★ | 2026-12-01 | Scene-by-scene film shot reports from production CSV logs, **including continuity**. The closest thing on the plane to a continuity-report generator |
+| [`ImaniGomez/Scripty`](https://github.com/ImaniGomez/Scripty) | **MIT**, 1,068 B, holder `Imani Gomez` (11 B) | 0★ | 2025-05-14 | Film calculation app *"that allows script supervisors to keep track of calculations"* — timings and page counts, the craft's arithmetic |
+| [`goxsyang/slate`](https://github.com/goxsyang/slate) | 🔴 **NO LICENCE FILE** — 22 spellings × 2 branches | 0★ | 2026-11-04 | **場記記錄 PWA — "Film slate / script supervisor tool".** The only non-English craft implementation found, and unadoptable |
+| [`Chan-masa/field-takes`](https://github.com/Chan-masa/field-takes) | 🔴 **NO LICENCE FILE** | 0★ | 2026-05-17 | Logs recorder filenames against **scene, cut and take numbers** — the sound department's half of the same identity triple |
+| [`starfishpatkhoo/shoot-logger`](https://github.com/starfishpatkhoo/shoot-logger) | 🔴 **NO LICENCE FILE** | 8★ | 2023-08-22 | Timecode / take tracking for videographers. **The most-starred unlicensed artefact on the plane** |
+| [`sidsharths1245/clapperboard`](https://github.com/sidsharths1245/clapperboard) | 🔴 **NO LICENCE FILE** | 4★ | 2026-05-24 | Described, in full, as *"Slate tracker"* |
+| [`peterjosvai/film_script`](https://github.com/peterjosvai/film_script) | 🔴 **NO LICENCE FILE** | 0★ | 2026-10-03 | Markdown → **Fountain** converter. The format bridge the craft's documents would need |
+| [`timmcglinchey/film-tool-hub`](https://github.com/timmcglinchey/film-tool-hub) | 🔴 **NO LICENCE FILE** | 0★ | 2026-11-27 | **INHERITED.** Printable script-supervisor pack — take log, continuity form. **Still the state of the art for the paper workflow** |
+
+🔴 **Six of ten have no licence file at all — 60 %**, against 66.7 % (healthcare c52), 30.8 % (c50) and
+30 % (c49). **"Absent" and "present but unlicensed" are opposite in an engagement and identical in a
+count** (`129-R5`), so they are named rather than dropped.
+
+### Tier 2 — the breakdown & schedule layer the continuity record plugs into
+
+| Repo | Licence (byte-read) | Stars | Last push | Why it matters here |
+|---|---|---|---|---|
+| [`UniversalScheduleStandard/UniversalScheduleStandard`](https://github.com/UniversalScheduleStandard/UniversalScheduleStandard) | **CC BY 4.0**, `LICENSE.md` **13,754 B** (API says `NOASSERTION`) | 19★ | 2026-06-13 | 🔑 **A proposed open standard for storing and transporting production schedules and breakdowns.** The only standards-shaped artefact adjacent to this craft. 📌 **Its API `NOASSERTION` is caused by the file being titled with a markdown `### ` heading — the same mechanism pass 130 measured on the NIST statement** |
+| [`billpar/ai-cinematic-pipeline`](https://github.com/billpar/ai-cinematic-pipeline) | **MIT**, **1,056 B** — 🔴 **holder EMPTY** | 20★ | 2026-06-20 | Methodology + template kit for narrative short films. **Its licence is one byte BELOW the 1,057 baseline this KB has called a floor, because `Copyright (c) 2026` has no holder and therefore no separating space** |
+| [`ggvfx/film-breakdown-assistant`](https://github.com/ggvfx/film-breakdown-assistant) | **MIT**, 1,063 B, holder `George` (6 B) | 10★ | 2026-04-05 | Parses scripts into scenes and elements — the upstream of a lined script |
+| [`nachobust/FilmOrganizer`](https://github.com/nachobust/FilmOrganizer) | **MIT**, 1,066 B, holder `nachobust` (9 B) | 3★ | 2026-12-18 | Free script breakdown + shooting schedule app |
+| [`Netflix/ttal-dapt-conv`](https://github.com/Netflix/ttal-dapt-conv) | **Apache-2.0**, **11,343 B**, appendix `Copyright 2015 Netflix, Inc.` | 0★ | 2026-11-10 | 🥇 **The only permissive tool anywhere near the as-broadcast deliverable — and it is published by the BUYER of that deliverable.** Converts Netflix's **TTAL** dubbing-script format to **DAPT** (the W3C Dubbing and Audio description Profiles of TTML2) |
+
+### 🥇🥇🥇 The licence law, closed across two licences at 16/16
+
+Pass 130 left MIT at 11/11 and Apache-2.0 explicitly unexplained ("stable within a sample, unstable
+between samples"). **Thirteen MIT files and three Apache-2.0 files read by bytes on this plane close
+both with a single formula:**
+
+> **`licence_bytes = template_base + bytelen(copyright line) + 1·[file opens with a blank line] + bytelen(terminator after the last line)`**
+>
+> **MIT `template_base` = 1,037 B** (13/13 exact) · **Apache-2.0 `template_base` = 11,311 B** (3/3 exact)
+
+| File | Copyright line | len | Lead | Term | Predicted | Actual |
+|---|---|---|---|---|---|---|
+| `billpar/ai-cinematic-pipeline` | `Copyright (c) 2026` | 18 | no | `\n` | 1,056 | **1,056** |
+| `ggvfx/film-breakdown-assistant` | `Copyright (c) 2026 George` | 25 | no | `\n` | 1,063 | **1,063** |
+| `alexyorke/clapperboard` | `Copyright (c) 2017 Decagon` | 26 | no | `\n` | 1,064 | **1,064** |
+| `nachobust/FilmOrganizer` | `Copyright (c) 2026 nachobust` | 28 | no | `\n` | 1,066 | **1,066** |
+| `ERROR404DTIR/shotledger` | `Copyright (c) 2026 ERROR404DT` | 29 | no | `\n` | 1,067 | **1,067** |
+| `ImaniGomez/Scripty` | `Copyright (c) 2025 Imani Gomez` | 30 | no | `\n` | 1,068 | **1,068** |
+| `kabirahuja2431/FlawedFictions` | `Copyright (c) 2024 Kabir Ahuja` | 30 | no | **` ` (space!)** | 1,068 | **1,068** |
+| `ctonick/LinedBinder` | `Copyright (c) 2026 Chris Tonick` | 31 | no | `\n` | 1,069 | **1,069** |
+| `JonathanSolvesProblems/dailies` | `Copyright (c) 2026 Jonathan Andrei` | 34 | no | `\n` | 1,072 | **1,072** |
+| `danjdewhurst/story-skills` | `Copyright (c) 2026 Daniel Dewhurst` | 34 | no | `\n` | 1,072 | **1,072** |
+| `NachaFromMars/novel-guardian` | `Copyright (c) 2026 Tiểu Tâm × Nấng` | **40 B / 34 chars** | no | `\n` | 1,078 | **1,078** |
+| `banksythequantLab/script-supervisor` | `Copyright (c) 2026 Derek Soltis (Banksy AI)` | 43 | no | `\n` | 1,081 | **1,081** |
+| `bodhai-2/continuity-guardian` | `Copyright (c) 2026 Sagnik and Continuity Guardian contributors` | 62 | no | `\n` | 1,100 | **1,100** |
+| `Derposoft/plot_hole_detection` | five named holders | 102 | no | **none** | 1,139 | **1,139** |
+| `Netflix/ttal-dapt-conv` | `   Copyright 2015 Netflix, Inc.` | 31 | **yes** | none | 11,343 | **11,343** |
+| `Ikteder/ShotContinuity-2B` | `   Copyright 2026 Alibaba Cloud` | 31 | **yes** | none | 11,343 | **11,343** |
+| `Lithographic/viscriptix-app` | `   Copyright 2026 Viscriptix` | 28 | no | `\n` | 11,340 | **11,340** |
+
+**What this retires, in order of cost to a buyer:**
+
+1. 🔴 **Equality testing against a published constant.** This KB's canonical **11,357 B** rejects all
+   three genuine Apache-2.0 grants above; pass 130 already showed it rejects two more.
+2. 🔴 **Byte equality as an identity test.** `ttal-dapt-conv` and `ShotContinuity-2B` are **the same
+   number of bytes with different holders and a decade between their copyright years**, because
+   `Netflix, Inc.` and `Alibaba Cloud` happen to occupy the same 31 bytes.
+3. 🔴 **Pass 130's trailing-newline TERM, as stated.** `FlawedFictions` swapped its final newline for a
+   **space**: same byte count, no newline. The term is the terminator's **length**, not its presence.
+4. ✅ **`129-R2` (bytes, not characters) is confirmed a second time and more cheaply than the first.**
+   `Tiểu Tâm × Nấng` is **34 characters and 40 bytes** on that line; counting characters predicts 1,072
+   and misses by 6. Pass 130's confirming case missed by 2.
+
+### Honest statement against the standing minimum
+
+The bar is **5 foundational repos when they exist.** **Fifteen are published above with byte-read
+licences.** 🔴 **But the honest reading of the craft tier is that it contains ten artefacts summing to
+79★, of which 67★ is a single GPL-3.0 suite and six have no licence at all** — and the only new
+permissive thing that lines a script was published **two days ago and disclaims its own support**.

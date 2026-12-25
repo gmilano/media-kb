@@ -10,6 +10,48 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 131) — 🥇🥇🥇 **two Apache-2.0 files with different owners and a decade between them weigh the same, the MIT "newline" term was really a terminator byte, and the only permissive tool near the as-broadcast script is published by the company that demands it**
+
+**Infrastructure and platform repos for the script-supervision & continuity plane.** Existence:
+`git ls-remote`, census **24/24 EXISTS**, controls discriminating. Licences: byte-read, never the API
+badge.
+
+### New to this file
+
+| Repo | Licence (byte-read) | Stars | Push | Layer |
+|---|---|---|---|---|
+| [`Netflix/ttal-dapt-conv`](https://github.com/Netflix/ttal-dapt-conv) | **Apache-2.0**, 11,343 B | 0★ | 2026-11-10 | 🥇 **TTAL → DAPT conversion, published by Netflix.** The deliverable's only permissive tooling comes from the BUYER of the deliverable |
+| [`UniversalScheduleStandard/UniversalScheduleStandard`](https://github.com/UniversalScheduleStandard/UniversalScheduleStandard) | **CC BY 4.0**, 13,754 B | 19★ | 2026-06-13 | Proposed open standard for production schedules and breakdowns |
+| [`ctonick/LinedBinder`](https://github.com/ctonick/LinedBinder) | **MIT**, 1,069 B | 0★ | **2026-12-23** | The only standalone digital lined script; self-described **"(unsupported)"** |
+| [`ERROR404DTIR/shotledger`](https://github.com/ERROR404DTIR/shotledger) | **MIT**, 1,067 B | 0★ | 2026-12-01 | Continuity-bearing shot reports from CSV |
+| [`kabirahuja2431/FlawedFictions`](https://github.com/kabirahuja2431/FlawedFictions) | **MIT**, 1,068 B | 17★ | 2025-04-16 | The plane's only benchmark — plot-hole detection |
+| [`danjdewhurst/story-skills`](https://github.com/danjdewhurst/story-skills) | **MIT**, 1,072 B | **582★** | 2026-12-25 | Narrative-continuity agent skills; the plane's star mass |
+
+### The licence law, and what it costs to ignore it
+
+> **`licence_bytes = template_base + bytelen(copyright line) + [leading blank line] + bytelen(terminator)`**
+> **MIT base 1,037 B (13/13) · Apache-2.0 base 11,311 B (3/3) · 16/16 exact**
+
+- 🔴 **`Netflix/ttal-dapt-conv` = `Ikteder/ShotContinuity-2B` = 11,343 B, different holders** (`Copyright
+  2015 Netflix, Inc.` / `Copyright 2026 Alibaba Cloud`, both 31 bytes on line 189). **Equal bytes, eleven
+  years apart, two unrelated owners.**
+- 🔴 **This KB's published canonical 11,357 B rejects all three Apache grants read this pass.** Five
+  rejections across two passes. **Stop equality-testing; classify by grant text.**
+- 🔴 **Pass 130's `−1·[no trailing newline]` is a special case of a terminator byte.**
+  `FlawedFictions` ends `SOFTWARE.` + **space**: 1,068 B with no newline, identical to `Scripty`'s
+  1,068 B with one.
+- ✅ **Cross-industry constants unchanged and now cited across three industries:** CC0-1.0 **7,048 B**,
+  GPL-3.0 **35,149 B**. New to the table this pass: **CC BY 4.0 = 13,754 B** (markdown-titled copy) and
+  **GPL-3.0 at 35,809 B** for `OpenShotDesigner` — 🔴 **660 B above the "constant", so GPL-3.0 is subject
+  to the same law and the same warning.**
+
+### Archived / corrected
+
+- **`sherbalex/Safety-and-Stunts` stays ABSENT.** Re-checked this pass as a control on the gate; the
+  search index still has no live copy. Pass 130's correction holds.
+- **`koosoli/OpenShotDesigner` 56★ (pass 79) → 59★ (pass 122) → 67★ (pass 131)** — the only artefact on
+  three consecutive craft planes that is actually growing.
+
 ## 2026-12-25 (pass 130) — 🥇🥇🥇 **the MIT formula closes 11/11 once a sign is fixed, the Apache "constant" takes one value at n=2 and it is not the one this KB publishes, and the search index served a repository that does not exist**
 
 **Plane:** stunts, pyrotechnics & practical special effects. Full workings in `repos/foundations.md`.

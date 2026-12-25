@@ -6659,3 +6659,62 @@ absence with the probes above rather than nominating a platform that does not se
 *adoptable* substrate is **`ApexPyro` (Apache-2.0)** at the device layer and **`OpenSquib` (CC0-1.0)** at
 the initiator layer — neither of which is a business system, and both of which are named here so the next
 pass does not re-discover them as a Tier-C finding they are not.
+
+## Pass 131 (2026-12-25) — platforms for the script-supervision & continuity plane: **there is no Odoo here, the nearest base is a GPL-3.0 planning suite, and the only open spec for the craft's downstream deliverable belongs to a streamer**
+
+**What a platform would have to do on this plane:** hold a scene/shot/take identity triple, line a script
+against coverage, carry per-take notes with timecode, and emit the documents the craft is contractually
+and (in one region) statutorily obliged to produce — the continuity report, the as-broadcast script, the
+dialogue list.
+
+### The Odoo-class verdict, stated with its probes
+
+**There is no Odoo here**, and the probes are printed so the next pass re-tests rather than inherits:
+`script continuity app film` → **0** · `dialogue list timecode transcription` → **0** ·
+`spotting list subtitle` → **0** · `CCSL combined continuity` → **0** · `as-broadcast script` → **3,
+none on plane**. The nearest candidates are not business systems:
+
+| Platform | Licence (byte-read) | Why it is the realistic base — and its catch |
+|---|---|---|
+| [`koosoli/OpenShotDesigner`](https://github.com/koosoli/OpenShotDesigner) | 🔴 **GPL-3.0**, 35,809 B, **67★**, pushed 2026-12-24 | **The only running system that lines a script.** Planning suite naming script supervisors explicitly: lined script, shot list, floor plan, storyboard, equipment manifest. 🔴 **GPL-3.0 — a client product built on it inherits copyleft. It is a reference design and an evaluation target, not a base** |
+| [`UniversalScheduleStandard`](https://github.com/UniversalScheduleStandard/UniversalScheduleStandard) | **CC BY 4.0**, 13,754 B, 19★ | 🔑 **The data model, not the app.** An open proposal for transporting breakdowns and schedules — the only standards-shaped asset adjacent to the craft, and permissively licensed. **Adopt the schema, build the app** |
+| [`Netflix/ttal-dapt-conv`](https://github.com/Netflix/ttal-dapt-conv) | **Apache-2.0**, 11,343 B, 0★ | 🔑 **The one permissive tool on the downstream deliverable**, and it maps a streamer's internal **TTAL** to the **W3C DAPT** profile of TTML2. **The open standard exists at the far end of the pipeline and nowhere at the near end** |
+| [`ctonick/LinedBinder`](https://github.com/ctonick/LinedBinder) | **MIT**, 1,069 B, 0★, 2026-12-23 | The only permissive lined-script implementation in existence. 🔴 **macOS-only and self-described "(unsupported)" two days after publication** |
+| [`timmcglinchey/film-tool-hub`](https://github.com/timmcglinchey/film-tool-hub) | 🔴 **no licence file** | **INHERITED.** The printable pack — take log, continuity form. **Still the honest state of the art: the platform layer of this craft is paper** |
+
+### What the buyer's spec actually demands — read this before designing anything
+
+The **as-broadcast script is a private standard, not a public one**, and the published shape of it comes
+from Netflix's Partner Help Center **Dialogue List Style Guide**, which calls the Dialogue List *"the
+as-broadcast script"* and requires:
+
+- a **three-tab Excel file** — transcription, change log, project info;
+- transcription columns running **In-Timecode → Annotations**, including **Burned-In Subtitle** and
+  **On-Screen Text**, timed to the **final** version of picture;
+- a revision table setting the previous version beside the current one with a description of the change,
+  **versioning from 1.0, +.1 per delivery**;
+- **no logos, identifiers or fulfilment-partner credit** anywhere in the file.
+
+📌 **That is a schema, a diff format and a version policy — i.e. a specification a tool could target
+directly — and no open tool targets it.** 🔴 **It is also a per-buyer spec: the dubbing deliverable is a
+different format (TTAL) from the same buyer, which is why `ttal-dapt-conv` exists at all.**
+
+### Tier C — the commercial blank, and this time it has a NEW legal trigger
+
+**Zero open systems produce a continuity report, an as-broadcast script or a CCSL.** What changed in 2026
+is the reason a client will pay for one:
+
+- **EU AI Act Article 50 transparency obligations apply from 2 August 2026**, reaching any producer
+  worldwide whose content is foreseeably disseminated in the EU, with a **creative carve-out** that
+  concedes an intrusive label *"may undermine the experience of a film"* — i.e. **the disclosure has to be
+  carried in the paperwork rather than burned into the picture**.
+- Studios are reported to require **internal disclosure of AI-assisted workflows and human oversight of
+  creative decisions** as a condition of using the tools at all.
+- **India requires the delivery of the full shooting script with dialogues to the state board** (see
+  `intel/market.md`, APAC) — the only jurisdiction found where the craft's own document has a statutory
+  consequence.
+
+🥇 **Three duties, one document.** Per-shot AI disclosure, per-shot studio governance and a per-film
+statutory deposit all need the same artefact: **a per-take record that says what was shot, how, and with
+what.** The script supervisor's log is the only document in production that is already per-take.
+🔴 **And the open tier that would carry it is ten repos summing to 79★, six of them unlicensed.**

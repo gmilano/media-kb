@@ -11655,3 +11655,91 @@ agents**, and the table says so in its own column rather than padding to five. T
 returned the zeros are printed above with their totals so the next pass can re-test them rather than
 inherit them — which is exactly what this pass did to pass 79's two inherited probe values, and it was
 right to (`130-R3`).
+
+## Pass 131 (2026-12-25) — script supervision & continuity: **the plane this KB told its own successors was empty, where five of the seven agents were already catalogued, and the craft's one new job-titled agent is a 0★ repo pushed four months ago**
+
+**Plane:** the person and the record that keep a film continuous across takes — lined script, continuity /
+daily progress report, take log, slate and scene-take identification, screen direction and matching
+action — and the downstream paperwork that record becomes: the **as-broadcast script**, the **dialogue
+list**, the **CCSL**. **Boundary:** pass 59 owns the camera-negative floor (offload, ASC MHL, DIT);
+pass 114 owns on-camera script delivery; pass 121 owns make-up continuity; passes 12/14 own dubbing and
+localisation. **Sealed envelope:** `compose/predictions_pass131.md`, commit `2b6f66e`, pushed before the
+first search. **Gate:** `compose/code/p131-continuity-gate/`, `verify_repos.sh` **reused unmodified for
+the fourth consecutive pass** — census **24/24 EXISTS**, controls discriminating.
+
+### 🔴 How this plane was reached, and why "virgin" was the wrong word for it
+
+`131-G0b`, measured before the first search: **every craft noun reads virgin** — `script supervisor`
+**0 headings**, `continuity report` **0**, `lined script` **0**, `clapperboard` **0 / 0**,
+`screen direction` **0 / 0**, `CCSL` **0 / 0** — and the plane is nonetheless **pre-worked**, because
+**pass 59 published `script supervisor`, `script supervision` and `continuity report` inside its OWN zero
+list** (`agents/top.md:5444`) to justify taking the on-set-data plane instead. 📌 **A token with zero
+headings and non-zero content lines may be sitting in an adjacent pass's published zero — which is the
+opposite of virgin: it is a plane this KB has already told its successors is empty.**
+
+🥇 **And two of pass 130's shelf numbers dissolved under a predicate pass 59 had already insisted on and
+the shelf method never inherited: `\b`.** Unbounded, `slate` reads **6 headings / 177 content lines** and
+is the sixth-most-covered token in the KB; word-bounded it is **0 / 11**. The 177 were
+`legi`**`slate`**`d`, `tran`**`slate`**, `LibreTran`**`slate`**, `Green`**`Slate`**. `credit` falls
+**19 → 2** headings (`ac`**`credit`**`ed`, `tax-`**`credit`**). **The clapperboard — the single most
+recognisable object of this craft — is covered zero times and read as heavily covered.**
+
+### Tier 1 — the craft tier: agents that read or write a script supervisor's record
+
+All licences below were **read by bytes** (`compose/code/p131-continuity-gate/licence_bytes.sh`), never
+taken from the API badge. 🔴 **Three of these five rows are INHERITED from pass 59 and are marked as
+such — this pass did not discover them, it re-verified them.**
+
+| Agent | Repo | Licence (byte-read) | Stars | Last push | Note |
+|---|---|---|---|---|---|
+| script-supervisor | [banksythequantLab/script-supervisor](https://github.com/banksythequantLab/script-supervisor) | **MIT**, `master:LICENSE` **1,081 B**, holder `Derek Soltis (Banksy AI)` | 0★ | 2026-08-09 | 🥇 **NEW, and the only repository on GitHub whose stated purpose is the job title.** "Autonomous script supervisor agent for AI film production — Gemini/ADK brain." **It supervises AI-generated film, not a set** — the craft's name has been taken by the thing that replaces the footage, not by the thing that records it |
+| film-qa | [highlifesociety412-oss/film-qa](https://github.com/highlifesociety412-oss/film-qa) | 🔴 **NO LICENCE FILE** — 22 spellings × 2 branches | 0★ | 2026-10-26 | "QA and Continuity Bot — script supervisor / lore keeper." A continuity bot for a named fictional universe. **Present and unadoptable** (`129-R5`) |
+| dailies | [JonathanSolvesProblems/dailies](https://github.com/JonathanSolvesProblems/dailies) | **MIT**, 1,072 B, holder `Jonathan Andrei` | 0★ | 2026-10-16 | **INHERITED — pass 59.** Smart-glasses POV footage → queryable continuity records. Still the only project that attacks the craft as a data problem from the floor |
+| continuity-guardian | [bodhai-2/continuity-guardian](https://github.com/bodhai-2/continuity-guardian) | **MIT**, 1,100 B, holder `Sagnik and Continuity Guardian contributors` | 0★ | — | **INHERITED — pass 59.** Gemini over dailies, results in ClickHouse. Hackathon prototype |
+| ShotContinuity-2B | [Ikteder/ShotContinuity-2B](https://github.com/Ikteder/ShotContinuity-2B) | **Apache-2.0**, 11,343 B — 🔴 **and its appendix reads `Copyright 2026 Alibaba Cloud`** | 0★ | — | **INHERITED — pass 59.** Storyboard/shot-log continuity checker. **The grant is genuine; the attribution in it is someone else's** — see `131-R4` |
+
+**Sum of the craft tier: 0★.** Five agents, four permissive, **zero stars between them**, and **three were
+already in this file before this pass started**.
+
+### Tier 2 — the narrative-continuity tier, which is where the stars are
+
+Same problem word, different object: these keep a *story* consistent, not a *shoot*.
+
+| Agent | Repo | Licence (byte-read) | Stars | Last push | Note |
+|---|---|---|---|---|---|
+| story-skills | [danjdewhurst/story-skills](https://github.com/danjdewhurst/story-skills) | **MIT**, 1,072 B | **582★** | 2026-12-25 | Agent skills for end-to-end story writing, packaged for Codex and Claude Code. **Pushed the day this pass ran** |
+| FlawedFictions | [kabirahuja2431/FlawedFictions](https://github.com/kabirahuja2431/FlawedFictions) | **MIT**, 1,068 B, holder `Kabir Ahuja` | 17★ | 2025-04-16 | 🥇 **The plane's only BENCHMARK.** Plot-hole detection; its paper reports that reasoning models do **not** improve, and sometimes worsen, with more reasoning budget. **A continuity task with a published ceiling** |
+| novel-guardian | [NachaFromMars/novel-guardian](https://github.com/NachaFromMars/novel-guardian) | **MIT**, 1,078 B, holder `Tiểu Tâm × Nấng` | 2★ | 2026-06-23 | Continuity guardian for novels: bible, characters, locations, events. 🔑 **Its holder is 15 characters and 21 BYTES — the decisive confirmation of `129-R2`** |
+| plot_hole_detection | [Derposoft/plot_hole_detection](https://github.com/Derposoft/plot_hole_detection) | **MIT**, `LICENSE.txt` **1,139 B**, five named holders (83 B) | 4★ | 2023-04-15 | Academic; `plot_hole_detection_next` (MIT, 1,139 B, 1★, 2026-05-10) is the same team's successor |
+
+**Tier 2 sums to 606★ against Tier 1's 0★.** 📌 **The word "continuity" has two referents in this
+industry and open source has funded the one that does not need a person on set.**
+
+### ⛔ What the agent layer does NOT contain (probed, with totals, so the next pass re-tests rather than inherits)
+
+- **No agent produces a lined script.** The only lined-script implementation found anywhere is a
+  **non-agent macOS app**, `ctonick/LinedBinder` (MIT, 0★, pushed **2026-12-23**, and its own description
+  says *"(unsupported)"*), plus the lined-script feature inside `koosoli/OpenShotDesigner` (**GPL-3.0**).
+- **No agent produces an as-broadcast script, a dialogue list or a CCSL.** `as-broadcast script` → **3**
+  repos, none on plane; `spotting list subtitle` → **0**; `CCSL combined continuity` → **0**;
+  `dialogue list timecode transcription` → **0**.
+- **`continuity` top 10 by stars contains zero film-continuity repositories** — Apple Continuity (×3),
+  business continuity, a Minecraft connected-textures mod, electrical continuity on a multimeter,
+  rotation continuity in graphics, and an agent-memory server. **Total 10,187.**
+- **Japanese: `スクリプター` → 0**, with controls behaving (`記録` **9,038**, `日本語` **8,808**).
+  **`映倫` → 2**, neither on plane. A real zero, not a tokenisation artefact.
+- **Spanish/Portuguese: `continuista cine` → 0, `continuidad guion rodaje` → 0.** `claqueta cine` → 2,
+  **both copyleft** (`JoseJordanF/Claqueta` GPL-3.0; `alejandrorivas-pixel/claqueta` AGPL-3.0).
+- **Chinese: `場記` → 614 and it is substring capture** — top results are a 27,827★ book list, a K-line
+  trading terminal (市**場記**帳) and engineering notes. **The one real 場記 artefact,
+  `goxsyang/slate` (場記記錄 PWA), is 0★ and appears nowhere in that ranking** — pass 130's law holds:
+  *capture is a property of the RANKING, and the craft survives inside it.*
+
+### Honest statement against the standing minimum
+
+The fleet bar is **5 agents when they exist.** **Five are published above and the bar is met on a
+technicality I am not going to hide: three of the five came from pass 59 and one of the two new ones
+supervises AI-generated footage rather than a film set.** The genuinely new craft artefacts of this pass
+are **not agents** — a macOS lined-script binder, a shot-report generator, a calculation app and a
+場記 PWA — and they are published in `repos/foundations.md` where they belong rather than padded into
+this table.

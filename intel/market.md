@@ -28004,3 +28004,190 @@ trade. A single "compliance" product for this craft is two products.**
 **custody and competence**, and **no open system produces one** (`armorer firearm film` → 0). The market
 map for this plane is therefore not a map of vendors — **it is a map of five registries that each want a
 filing, and a craft that keeps its records on paper.**
+
+## Opportunities by region — pass 131 (2026-12-25): the script-supervision & continuity plane, **the first craft plane in six with NO safety duty in any region — and the instrument that binds it instead turns out to follow the presence or absence of a UNION**
+
+**Plane:** the continuity record — lined script, continuity / daily progress report, take log, slate
+identity, and the as-broadcast script, dialogue list and CCSL it becomes. **Boundary:** pass 59 owns the
+camera-negative floor; pass 114 script delivery; pass 121 make-up continuity; passes 12/14 dubbing and
+localisation; **pass 93 owns classification and age-rating, and is CITED rather than re-measured below**.
+
+**Market sizing:** 🔴 **refused.** No vendor estimate exists for "script supervision software" that this
+KB would stand behind, and the honest numbers on this plane are **a buyer's file format, a collective
+agreement's classification grid, and one statutory deposit obligation** — all enforceable, unlike a range.
+The one price quoted anywhere is a **vendor's** claim that a single continuity-error reshoot costs
+**$250,000+** (PlotGuard, via secondary reporting); it is recorded as a vendor claim and nothing is built
+on it.
+
+### North America
+
+**The duty is a collective agreement, and the craft has its own local.** IATSE **Local 871** is in terms
+the *"Script Supervisors/Continuity, Coordinators, Accountants, and Allied Production Specialists
+Guild"* — the craft is a named bargaining unit, not a line item in a general crew agreement. 🔴 **Its
+public contracts page lists Basic Agreements for 2015–2018, 2018–21 and 2021 plus a 2017 Script
+Coordinator / Writers' Assistant agreement, and no current text** — the operative 2026 terms are not
+published.
+
+🥇 **Canada holds the craft-specific instrument for the THIRD consecutive craft plane in this KB**
+(pass 124: construction; pass 129: electrical). **AQTIS 514 IATSE publishes a dedicated *Continuity
+Department*** with its own membership and departmental definition, and **IATSE Local 634 publishes a
+*Script Department Positions and Descriptions (2025)* document** — a per-position duty list for exactly
+this craft. 🔴 **`iatselocal634.com` fails DNS resolution under this session's network policy, so the
+document is located and named but UNREAD (`131-G2`).**
+
+**The buyer's spec is also North American, and it is private.** Netflix's **Dialogue List Style Guide**
+defines the as-broadcast script as a three-tab Excel deliverable with a fixed column set
+(**In-Timecode → Annotations**), a revision table and **versioning from 1.0, +.1 per delivery**.
+📌 **The region that has no statute for this craft has the most precise specification of its output — and
+that specification belongs to a company, not a regulator.**
+
+**Market context measured this pass:** Netflix disclosed roughly **300 titles touching generative-AI
+workflows in H1 2026** (per L.E.K. analysis), which also finds **pre-production and on-set AI use still
+early**; **Google invested $75 million in A24 in June 2026** to co-develop AI filmmaking tools; and
+studios are reported to be standing up **internal AI governance requiring legal review, disclosure of
+AI-assisted workflows and human oversight of creative decisions**.
+
+**Opportunity (North America).** 🔑 **Build the continuity record as the AI-disclosure ledger**, and sell
+it to the studio's own governance function rather than to the production. The duty-holder for disclosure
+is the studio; the only per-take document in existence is the script supervisor's; and the delivery
+format at the far end (the Dialogue List) is already specified down to the column. **The engagement is a
+join, not a product: breakdown → lined script → per-take notes → disclosure flags → Dialogue List.**
+🔴 **Do not propose it as a safety or compliance product: there is no statute here to anchor it.**
+
+### EMEA
+
+**The duty is a collective agreement that the STATE has extended, which is the strongest contractual
+instrument found on any craft plane so far.** France's **Convention collective nationale de la production
+cinématographique (IDCC 3097)** covers the **scripte** among the Title II technicians who participate in
+making the film. Its **avenant of 26 September 2025 on the Title II classification was extended by
+arrêté of 26 March 2026 (JORF of 3 April 2026)**, with the Title II minimum-salary grid in force from
+**1 May 2026**. 🔴 **The scripte's exact classification level inside the extended text is UNREAD
+(`131-G3`) — Légifrance and legisocial were not opened.** **Extension (*arrêté d'extension*) makes the
+agreement binding on the whole branch, so in France this craft's grade is effectively erga omnes while
+remaining a negotiated instrument.**
+
+**And the region supplies this plane's new duty.** The **EU AI Act's Article 50 transparency
+obligations have applied since 2 August 2026**, reaching **any business worldwide** whose AI-generated or
+manipulated content is foreseeably disseminated in the EU. Law-firm analysis for film notes that
+**virtual presenters, synthetic set extensions and AI-assisted graphics may each constitute a deep fake**,
+while the Act contains a **creative carve-out** conceding that an intrusive label *"may undermine the
+experience of a film, programme, game, advertisement or other creative work"*. Post houses supplying
+AI-touched content are reported to be obliged to **inform the client**, so the duty cascades down the
+production chain. **The UK has no AI-specific legislation and regulates through existing sectoral
+regulators**; Austria's WKO publishes industry guidance on **KI-Kennzeichnung** for the film and music
+trades.
+
+**Opportunity (EMEA).** 🔑 **The carve-out is the product.** If the label may not be burned into the
+picture, the disclosure must live in a **document that travels with the film** — and the continuity
+record is the only candidate that is already per-shot. 🥇 **A per-scene AI-provenance annex generated from
+the lined script, in the Dialogue List's own column grammar, is a deliverable Article 50 creates and no
+open tool produces.** Secondary: a **classification-aware crew-grade check** for French productions, built
+off the extended Title II grid — small, but it is the only place where this craft's grade is legally
+fixed.
+
+### APAC
+
+🥇🥇🥇 **The only jurisdiction on Earth found this pass where the continuity document is a STATUTORY
+deliverable with a sanction attached.** India's **Cinematograph (Certification) Rules, 1983** — read in
+full this pass from a GitHub mirror of the Indian central-rules corpus — require, verbatim:
+
+> *"Before return of the copy of the film under sub-rule (3), the applicant shall deliver to the Board
+> **the full shooting script of the film together with dialogues**: Provided that where the script as
+> aforesaid is not delivered within one month after the expiry of one year from the first release of the
+> film, the film shall be sent to the **Curator of the National Film Archive of India, Poona**, and the
+> applicant shall thereafter collect the same at his own expense, only after obtaining a release order
+> from the Board after delivering the script aforesaid."*
+
+and, for non-feature films, deposit of a print **or, in lieu of it**, *"the shooting script or a verbatim
+commentary or a tape record of the commentary"*. The application provisions likewise require **a synopsis
+of the script, the full text of the songs and one copy of the dialogues**.
+
+🔴 **And here is the limit, stated in the same breath as the finding: these Rules were EXPRESSLY
+SUPERSEDED.** The **Cinematograph (Certification) Rules, 2024** (G.S.R. 214(E), gazetted **15 March
+2024**) were made *"in supersession of the Cinematograph (Certification) Rules, 1983"*, and a further
+**Cinematograph (Certification) Amendment Rules, 2026** (G.S.R. 385(E)) exists. **The current text is
+UNREAD** (`131-G1`) — `cbfcindia.gov.in` and `egazette.gov.in` were not opened, and **the single mirror
+that holds the 1983 text carries no sign that it has been repealed.** 📌 **Nothing above may be cited as
+current Indian law. It is cited as the shape of a duty that India had, and that a buyer should be asked
+about.**
+
+**The rest of the region, measured:** **Asia's screen industries largely operate without organised unions
+negotiating for film workers**, which is why the contractual instrument that binds this craft in NA and
+EMEA cannot exist there. **Korea** is reported to have no settled standards for synthesising a
+performer's face or voice or for training on copyrighted works, with roughly **one content company in
+three** already using AI in production. **India** is reorganising around AI with Google, Microsoft and
+Nvidia partnering local filmmakers, and has **proposed metadata requirements for synthetically generated
+content**. **China** reportedly produced **over 120,000 microdramas in Q1 2026 of which more than 95 %
+were AI-generated** (state-media figure, recorded as such). **Japan** is the cautious case and this
+plane's software register is empty there: **`スクリプター` → 0** with controls behaving (`記録` 9,038,
+`日本語` 8,808), **`映倫` → 2** and neither on plane.
+
+**Opportunity (APAC).** 🔑 **India is the only region where the product has a legal buyer by default** —
+*if* the 2024 Rules carried the deposit forward. **The first deliverable of any Indian engagement on this
+plane is therefore a one-page legal check, not a build.** If the duty survived: a **script-deposit
+package generator** (full shooting script + dialogues + songs, versioned against the certified cut) is a
+compliance artefact with a named recipient and a named penalty. If it did not: **the metadata rules for
+synthetic content put India back on the same per-shot-provenance footing as the EU**, and the EMEA
+pattern applies unchanged.
+
+### LATAM
+
+**The craft is a codified state occupation here, which no other region matched.** Brazil's
+**Classificação Brasileira de Ocupações** carries family **2619 — *Assistentes de direção (TV) e
+continuístas*** and the occupation **2619-05 — *Continuísta***. **Lei 6.533/1978** and its regulation
+**Decreto 82.385/1978** define the *Técnico em Espetáculos de Diversões* as anyone who participates, even
+auxiliarily, in *"elaboração, registro, apresentação ou conservação"* of productions — **`registro`, the
+record, is in the statutory definition of the profession** — and place the job titles themselves in an
+annex. 🔴 **The annex is UNREAD (`131-G4`): `planalto.gov.br` fails DNS resolution, and the Ministry's own
+public consultation states the annex is outdated, with *"funções que caíram em desuso, bem como a ausência
+de inúmeras funções existentes atualmente"*, asking for CBO occupations to be added.** 📌 **So the craft is
+named in the CBO and its presence in the 1978 annex is unverified — the prediction this pass sealed on the
+annex is therefore reported as unresolved rather than confirmed.**
+
+**Mexico legislated the sector twice in one month in 2026:** amendments to the **Ley Federal del Derecho
+de Autor** and the **Ley Federal del Trabajo** published **14 May 2026** (reported as Mexico's first
+sector-specific AI rules), and a new **Ley Federal de Cinematografía y el Audiovisual** published
+**22 May 2026** introducing obligations for VOD platforms. **Argentina** has no comprehensive AI statute
+and works from administrative measures and labour-law principles.
+
+🔴 **The open tier is empty and this is now the third consecutive pass to record that for this region.**
+`continuista cine` → **0**. `continuidad guion rodaje` → **0**. `claqueta cine` → **2, both copyleft**
+(`JoseJordanF/Claqueta` GPL-3.0; `alejandrorivas-pixel/claqueta` AGPL-3.0, a screenplay editor). **No
+permissively-licensed on-plane artefact in Spanish or Portuguese exists.**
+
+**Opportunity (LATAM).** 🔑 **The region's asset is its vocabulary and its labour framing, not its code.**
+Brazil is the only country found where the record-keeping function is a *registered occupation* — which
+makes a **Portuguese-language continuity toolchain** (continuísta-facing, CBO-2619-aware, exportable to
+the Netflix Dialogue List grammar) both a product and a labour-compliance artefact. 🥇 **And Mexico's May
+2026 audiovisual law plus its LFDA/LFT AI amendments make it the one LATAM jurisdiction where an
+AI-disclosure annex has fresh statutory hooks to attach to.** 🔴 **Nothing here is buildable from regional
+open source: the base has to come from the NA/EMEA artefacts above and be localised.**
+
+## Pass 131 (2026-12-25) — cross-regional: **four regions, four CLASSES of instrument, and the class is predicted by whether the craft has a union**
+
+The last five craft planes each had a hard physical duty — driving-time law (122), construction law
+(124), amusement-device law (128), the electrical code (129), hazard-class licensing (130). **This craft
+carries no physical hazard and has no safety duty in any of the four regions.** What binds it instead:
+
+| Region | Instrument class | The actual instrument | Does it name the craft? |
+|---|---|---|---|
+| **North America** | **Collective agreement** | IATSE **Local 871** (a guild *named* for script supervisors/continuity); AQTIS 514's **Continuity Department**; IATSE 634's *Script Department Positions and Descriptions (2025)* | ✅ **By name, and in the name of the bargaining unit** |
+| **EMEA** | **Collective agreement EXTENDED BY THE STATE** | France **IDCC 3097**, Title II classification avenant of 26 Sep 2025, **extended by arrêté of 26 Mar 2026**; grid in force 1 May 2026 | ✅ **The *scripte* is a covered Title II function; its grade level unread** |
+| **APAC** | **Statutory deposit obligation** | India, Cinematograph (Certification) Rules **1983** — *"the full shooting script of the film together with dialogues"*, sanction: the print goes to the NFAI Curator. 🔴 **Superseded 2024; current text unread** | ⚠️ **It names the DOCUMENT, not the person** |
+| **LATAM** | **Occupational classification** | Brazil **CBO 2619-05 *Continuísta***; Lei 6.533/1978 + Decreto 82.385/1978 (annex unread) | ✅ **By its own job title, in a federal occupational register** |
+
+🥇🥇🥇 **The finding: the class of instrument follows the UNION.** Where the craft bargains collectively,
+the binding text is a contract (NA), and where the state extends that contract it becomes general law
+without ceasing to be a contract (EMEA). Where the screen industry has **no organised unions** — reported
+as the APAC norm — **the only instrument left is the state's own interest in the FILM, so the duty
+attaches to the document and not to the person**. And where labour is regulated by occupational
+registration rather than by craft bargaining, the craft appears as **an occupation code** (LATAM).
+📌 **Four regions, four instrument classes, one craft, and not a line of safety law anywhere.**
+
+🥇 **The second cross-regional finding is that the plane acquired a NEW duty in 2026 and it is the same
+duty everywhere.** Article 50 (EMEA, extraterritorial), studio AI-governance disclosure (NA), proposed
+synthetic-content metadata (India), the LFDA/LFT amendments and the new audiovisual law (Mexico).
+**All four are per-shot provenance questions, and all four land on the one document this craft already
+produces per take.** 🔴 **The craft with no statutory duty for fifty years has just been handed the
+evidence role for the industry's biggest regulatory change — and its open-source tier is ten repositories
+summing to 79★, six of them with no licence file at all.**

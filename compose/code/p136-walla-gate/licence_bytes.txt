@@ -1,0 +1,17 @@
+netease-youdao/EmotiVoice                      LICENSE               14337 B
+remsky/Kokoro-FastAPI                          LICENSE               11357 B
+bilibili/GPT-SoVITS                            LICENSE                1065 B
+jamiepine/voicebox                             LICENSE                1078 B
+OpenBMB/VoxCPM                                 LICENSE               11298 B
+myshell-ai/OpenVoice                           LICENSE                1057 B
+k2-fsa/OmniVoice                               LICENSE               11342 B
+OpenMOSS/MOSS-TTSD                             LICENSE               11375 B
+FireRedTeam/FireRedTTS2                        LICENSE               11357 B
+Enemyx-net/VibeVoice-ComfyUI                   LICENSE                1085 B
+olewave/fa-bench                               LICENSE               11358 B
+DanielSWolf/rhubarb-lip-sync                   LICENSE.md            27808 B
+tqrx-s/NoiseX-92-babble                        NO_LICENCE_FILE_IN_TREE
+Mahmoudli1999/native-instruments-rc-24         LICENSE                 724 B
+riverkernelrepo6734/xln-audio-addictive-keys   LICENSE                 724 B
+Kimberlysanchez2001/softube-metal-amp-room     LICENSE                 724 B
+gmilano/walla-loop-group-kb-control-absent     CLONE_FAILED

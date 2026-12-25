@@ -12067,3 +12067,70 @@ region-differentiated too.
 ships THREE licence files.** A badge that describes the code and not the artefact a studio would actually
 deploy is a badge that misleads at exactly the decision point. **Read `LICENSE.Freesound` before quoting
 this model to a client** — it is 10,381,409 B and it is an obligation, not a document (`Pattern 371`).
+
+---
+
+## Pass 136 (2026-12-25) — the crowd-voice substitute tier, and a craft tier that `search/repositories` cannot see
+
+**Plane:** walla, loop group & crowd voice — the *performed* crowd. Sealed in `compose/predictions_pass136.md`
+(`e5bf4fd`, pushed before the first search; remote HEAD verified `== e5bf4fd` at seal).
+
+🔴 **The craft tier is empty as a PURPOSE and `136-P9` holds: zero repositories on Earth whose stated purpose
+is recording, casting, cueing or managing walla / loop group / crowd voice have ≥10★.** `walla sound` returns
+**3 repositories in total** (a Wallace & Gromit student game twice, and a wallabies soundboard). `walla crowd`
+returns **2**. `group ADR looping` returns **0**. ✅ **But the craft CONTENT exists, and only one channel
+reaches it** — see `136-R1` below and `repos/foundations.md`.
+
+### The substitute tier — what a studio actually builds a crowd bed from (`136-P8`, HIT)
+
+There is no walla tool, so the capability arrives under a different noun: **multi-speaker and voice-cloning
+TTS**. All rows below: existence by `git ls-remote --exit-code`, metadata by `search/repositories` with a
+`repo:` qualifier, **licence by reading the file out of a clone and classifying it with
+`licence_law3.py` (grant clause, never the licence name)**. Stars are point-in-time 2026-12-25.
+
+| Repo | Licence (read, not badged) | Bytes | ★ | Last push | Why it is on this plane |
+|---|---|---|---|---|---|
+| [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | MIT | 1,065 EXACT | 65,463 | 2026-11-11 | Few-shot cloning from ~1 min of voice — one hired walla performer becomes many |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | MIT | 1,078 EXACT | 63,676 | 2026-12-16 | Local voice studio; clone + dictate, no per-seat cloud cost on a 30-voice bed |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Apache-2.0 ⚠️ **MODIFIED** | 11,298 (−34) | 44,625 | 2026-11-09 | Tokenizer-free multilingual TTS; creative voice design |
+| [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | MIT (verbatim grant) | 1,057 | 38,481 | 2025-04-19 | Instant cloning; accent/tone control for crowd variety |
+| [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | Apache-2.0 | 11,342 EXACT | 18,787 | 2026-12-21 | 600+ languages — the localisation case for a crowd bed |
+| [netease-youdao/EmotiVoice](https://github.com/netease-youdao/EmotiVoice) | Apache-2.0 ⚠️ **+3,000 B rider** | 14,337 | 8,548 | 2026-09-03 | Multi-voice, prompt-controlled emotion — crowd mood on a dial |
+| [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Apache-2.0 | 11,357 EXACT | 5,836 | 2026-12-24 | OpenAI-compatible serving wrapper; the deployment layer |
+| [Enemyx-net/VibeVoice-ComfyUI](https://github.com/Enemyx-net/VibeVoice-ComfyUI) | MIT | 1,085 EXACT | 1,599 | 2026-02-18 | Node-graph integration — wires into an existing ComfyUI post pipeline |
+| [OpenMOSS/MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Apache-2.0 | 11,375 EXACT | 1,437 | 2026-12-01 | **Multi-speaker DIALOGUE synthesis** — the closest artefact to a loop group |
+| [FireRedTeam/FireRedTTS2](https://github.com/FireRedTeam/FireRedTTS2) | Apache-2.0 | 11,357 EXACT | 1,437 | 2025-10-26 | **Long-form streaming multi-speaker dialogue** — continuous bed, not clips |
+
+**Ten repositories, ten verified licences, zero header rows, zero padding.** Eight are MIT or canonical
+Apache-2.0 and safe to build on. **Two are not what their badge says, and both matter commercially:**
+
+🔴 **`netease-youdao/EmotiVoice` ships 14,337 B where canonical Apache-2.0 is 11,357 B. The extra 3,000 B is
+a `Legal Disclaimer and Notices` section naming TWELVE third-party dependencies** — Pytorch, ESPnet, WeTTS,
+HiFi-GAN, Transformers, KAN-TTS, StyleTTS, tacotron, tacotron2, torch-stft — **and, critically, two TRAINING
+DATASETS: LibriTTS and Hi-Fi TTS, both CC BY 4.0.** ✅ **This is pass 135's Woosh pathology reproduced on a
+different plane and a different vendor: the code is permissive, the DATA underneath carries attribution
+obligations, and the badge shows only the code.** ✅ **And it is the live case that vindicates `135-R1`:
+`licence_law3.py` held the class at Apache-2.0 while flagging the delta, where the retired `licence_law2.py`
+would have mis-read a dependency's licence as the repository's.**
+
+🔴 **`OpenBMB/VoxCPM`'s Apache-2.0 is 34 bytes SHORT of what the formula predicts** — a canonical Apache file
+has nothing to remove without removing terms. **44,625★ is not a reason to skip reading it.** Flagged, not
+classified: this KB does not guess what was cut.
+
+✅ **`myshell-ai/OpenVoice` is a correction to the INSTRUMENT, not to the row.** Its LICENSE reads 1,057 B
+against a predicted 1,076 and an arithmetic-only test calls it modified. Reading it: **the grant clause is
+MIT verbatim.** The 19-byte deficit decomposes exactly — **the file is reflowed to 6 lines where the GitHub
+template uses 21 (−15 newlines), and it is typeset with 4 typographic curly quotes (12 bytes where ASCII
+would spend 4)**. => **`136-R2`: licence byte arithmetic measures TYPOGRAPHY, not TERMS.** The row is MIT.
+
+### The craft tier, reachable only through `search/code`
+
+| Repo | Licence (read) | ★ | Last push | What it actually holds |
+|---|---|---|---|---|
+| [Wavefront-Labs/skills-library](https://github.com/Wavefront-Labs/skills-library) | Apache-2.0 (11,358 EXACT) | 1 | 2026-12-20 | **Two practitioner-grade walla craft documents**, 113 sound skills, 51,522 skill files in all |
+| [acendan/reascripts](https://github.com/acendan/reascripts) | MIT | 41 | 2026-09-08 | REAPER scripts incl. **UCS language tables** (`UCS_us.txt`, `UCS_se.txt`) |
+| [lid664951-crypto/transcriptionist-v3](https://github.com/lid664951-crypto/transcriptionist-v3) | GPL-2.0 | 109 | 2026-02-13 | 音译家 — AI sound-effects library manager with UCS label data 🔴 copyleft |
+| [olewave/fa-bench](https://github.com/olewave/fa-bench) | Apache-2.0 (11,358 EXACT) | 36 | 2026-12-24 | Phone/word timestamp accuracy on TIMIT + Buckeye **with babble noise** |
+
+**Not one of these four is reachable by `search/repositories` on any craft noun.** Verified: `walla`,
+`loop group` and `skills library walla` each return `Wavefront-Labs/skills-library` **0 times in the top 30**.

@@ -6875,3 +6875,58 @@ the vendors have already converted to it, and the client's own library is the as
 normaliser and a rights ledger over a library the client already owns** — which is buildable from the two
 MIT utilities without inheriting anyone's copyleft, and which is exactly what the regional duties measured
 in `intel/market.md` this pass turn out to require.
+
+---
+
+## Pass 136 (2026-12-25) — the walla, loop-group & crowd-voice plane: **no platform exists, and the one that comes closest is copyleft and Chinese-named**
+
+**`136-P7` HIT: there is no commercial crowd-voice platform, service or application anywhere.** The
+commercial tier of this plane is **library licensing** — Sound Ideas Walla Series (US$295, 425 royalty-free
+broadcast WAVs), Sound Ideas Crowds & Applause 606, Travsonic Walla Collection Vol. 1–2 on Artlist, A Sound
+Effect's SB100 Crowd Walla (US$50), and a Unity Asset Store collection. **There is nothing to add an agentic
+layer on top of, because there is no application underneath.**
+
+### What exists instead — the customisable systems actually adjacent to this plane
+
+All rows: existence by `git ls-remote --exit-code` (known-absent control correctly reported ABSENT),
+metadata by `search/repositories` with a `repo:` qualifier, licence read from a clone and classified by
+grant clause with `licence_law3.py`. Stars point-in-time 2026-12-25.
+
+| Platform | Licence (read) | ★ | Last push | What it is, and what it would take |
+|---|---|---|---|---|
+| [lid664951-crypto/transcriptionist-v3](https://github.com/lid664951-crypto/transcriptionist-v3) | **GPL-2.0** 🔴 | 109 | 2026-02-13 | 音译家 — an AI **sound-effects library manager** carrying UCS label data. The closest thing on Earth to a crowd-library application. 🔴 **Copyleft: a Globant derivative is publishable, not proprietary.** |
+| [acendan/reascripts](https://github.com/acendan/reascripts) | **MIT** ✅ | 41 | 2026-09-08 | REAPER scripting suite with **UCS language tables** (`UCS_us.txt`, `UCS_se.txt`). The DAW-side integration point — REAPER is the loop-group stage's common recorder. |
+| [Wavefront-Labs/skills-library](https://github.com/Wavefront-Labs/skills-library) | **Apache-2.0** ✅ (11,358 B EXACT) | 1 | 2026-12-20 | Not a platform — **the craft's method, written as machine-readable skills** with frontmatter, tags and cited sources. The spec an agent would follow. |
+| [olewave/fa-bench](https://github.com/olewave/fa-bench) | **Apache-2.0** ✅ (11,358 B EXACT) | 36 | 2026-12-24 | Phone/word **timestamp-accuracy benchmark on TIMIT + Buckeye under babble noise** — the measuring stick for "is this crowd bed intelligible?" |
+| [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | **Apache-2.0** ✅ (11,357 B EXACT) | 5,836 | 2026-12-24 | OpenAI-compatible TTS serving wrapper — the deployment shell a 30-voice bed runs inside. |
+
+**Five rows, five verified licences, no header row, no example row, no padding.** 🔴 **One of the five is
+GPL-2.0 and it is the only one that is an application;** the four permissive ones are a benchmark, a
+scripting suite, a documentation corpus and a serving wrapper. ✅ **This is the same license shape this file
+records for M&E generally: the permissive layer is pipeline and standards, the turnkey layer is copyleft.**
+
+### 🥇 The integration surface, and a seller confirmed it without meaning to
+
+The Unity Asset Store walla collection is listed as **"UCS Categorized & Soundminer Metadata tagged."**
+📌 **The commercial crowd-library tier has already adopted the Universal Category System** — the standard pass
+135 measured as the plane's public-domain substrate (`Pattern 369`, `135-G2` still open on its terms at
+source). ✅ **Confirmation from a party with no stake in this KB's thesis: on a plane with no incumbent
+application, the integration surface is the METADATA, not the software.**
+
+### What a Globant engagement actually builds here
+
+**Not a crowd generator.** The client already owns crowd beds — they sit in the **M&E (Music & Effects)
+stem** of every title in the catalogue, and every dubbed language version is laid over that same stem, which
+is why the craft's own documentation describes the job as *"splitting tracks so the M&E stays usable."*
+
+✅ **The product is a UCS-normalised, per-clip PROVENANCE AND CONSENT LEDGER over the M&E crowd beds a client
+already owns** — buildable from `acendan/reascripts` (MIT) + `brettbuddin/ucsrename` and `jmrsound/ucs-tools`
+(both MIT, catalogued pass 135) without inheriting anyone's copyleft, measurable with `olewave/fa-bench`
+(Apache-2.0), and specified by `Wavefront-Labs/skills-library` (Apache-2.0).
+
+🔴 **And it is the artefact that the regional duties in `intel/market.md` actually require**: California's
+audio-ad disclosure from 1 January 2027 needs a per-asset synthetic/not-synthetic claim; SAG-AFTRA's
+background-replica consent needs a per-performer consent record; Korea's Art. 31 and China's deep-synthesis
+measures need machine-readable labels at render time; and Mexico's 14 May 2026 reform needs proof that the
+cloning right was never granted by the contract. **One ledger, four duties. The crowd bed itself is not the
+deliverable — the evidence about it is.**

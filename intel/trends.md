@@ -16047,3 +16047,93 @@ intervening commit `85c775c` (the healthcare runner) rewrote `rotation.json` in 
 📌 **Every runner serialises the whole file and clobbers every other industry's field.** ✅ **The standing
 rule holds and is now explained: publish from `max(field, local maximum READ FROM THE FILES)` + 1, never
 from the field alone.**
+
+---
+
+## Pass 136 (2026-12-25) — the walla, loop-group & crowd-voice plane
+
+### Trend 484 (`#267`) — **A census channel that reads metadata cannot measure a craft, and this KB has been reading its zeros wrong for 135 passes**
+
+`search/repositories` indexes **names, descriptions and topics**. On this plane it reports an absolute zero:
+`walla sound` = **3 repositories on Earth**, `walla crowd` = **2**, `group ADR looping` = **0**,
+`ガヤ 音声` = **0**. One `search/code` query — `"loop group" walla` — returns **481** and surfaces
+`Wavefront-Labs/skills-library`: **Apache-2.0, 51,522 skill files, 113 of them sound**, holding two
+practitioner-grade walla craft documents. 🔴 **It is returned 0 times in the top 30 for `walla`, `loop group`
+and `skills library walla`.** ✅ **FOURTH fleet reproduction** (healthcare `3051-R2`, `3052-R2`). **Standing
+rule: run `search/code` before publishing any craft-tier zero.**
+
+### Trend 485 (`#268`) — **Licence byte arithmetic measures TYPOGRAPHY, not TERMS — the instrument cracks for the fifth consecutive pass**
+
+`myshell-ai/OpenVoice` (38,481★) reads **1,057 B against a predicted 1,076**, which an arithmetic test calls
+modified. **The grant clause is MIT verbatim.** The 19-byte deficit decomposes exactly: **the file is
+reflowed to 6 lines where the GitHub template uses 21 (−15 newlines), and typeset with 4 typographic curly
+quotes (12 bytes where ASCII spends 4).** 📌 **This KB has published licence byte counts as an identity
+signal since pass 44. Pass 131 closed the constants as formulas; pass 133 found a title baked into the MIT
+base; this pass finds the formula confounded by LINE WRAPPING and UNICODE PUNCTUATION.** ✅ **`licence_law3.py`
+got it right because it matches the granting clause. The arithmetic is a MODIFICATION DETECTOR, not an
+identity test, and this KB should stop writing it as one.**
+
+### Trend 486 (`#269`) — **Two of ten licences disagree with their badge, and the pathology is the same one pass 135 found on a different vendor**
+
+`netease-youdao/EmotiVoice` badges Apache-2.0 and ships **14,337 B — a 3,000 B rider naming twelve
+dependencies and, critically, two TRAINING DATASETS, LibriTTS and Hi-Fi TTS, both CC BY 4.0.**
+`OpenBMB/VoxCPM` (44,625★) badges Apache-2.0 and ships **11,298 B, 34 bytes SHORT of canonical** — flagged,
+not classified. ✅ **The badge describes the code; the obligation lives in the data.** ✅ **And it is the live
+case that vindicates `135-R1`: law3 held the class while flagging the delta, where the retired law2 would
+have read a dependency's licence as the repository's.**
+
+### Trend 487 (`#270`) — **The installer farm has added a lawyer: a licence-file check now passes it**
+
+The **top three star-sorted results for `room tone`** are repositories named after commercial audio plugins
+their accounts do not own (399★, 390★, 249★, all pushed within eight days). **All three ship a byte-identical
+724 B CC BY-SA 4.0 licence — one MD5 across three unrelated accounts — while their READMEs badge
+`License-MIT`.** Identical trees, `files/*.rs` as camouflage, one-click PowerShell installer. 🔴 **Pass 132
+recorded that this KB's fake-installer detector went blind. This measures WHERE the adversary moved: into
+plausible licence metadata.** ✅ **What still works: a vendor trademark in a repo name owned by someone else,
+a one-click installer, and an identical tree across unrelated accounts.** Nothing was fetched or run.
+
+### Trend 488 (`#271`) — **The Bee Movie script is a measurable noise floor, and on a thin plane it is the majority of the result set**
+
+Five copypasta repositories (242★, 99★, 54★, 41★, 36★) hold **5 of the top 10 for `crowd voice`, 5 of the top
+10 for `room tone`**, and 1 of 10 for each of `babble noise`, `loop group`, `group voice`. 📌 **On a plane
+whose real population is three repositories, a viral README is most of what a star-sorted search returns.**
+✅ **Stable, nameable, cheap to subtract — added as a RESULT FILTER, not a token.**
+
+### Trend 489 (`#272`) — **`ADR`'s real captor is a securities instrument, and the warning this KB carried named the smaller one**
+
+Pass 134 warned off `ADR` for substring noise (Adreno, Adrenaline, AdRules). Measured this pass:
+`"group ADR"` returns **2,948** results owned by **American Depositary Receipts** —
+`BangaloreSharks/SharkStock :: pickles/currnews/news/*/TAL`, `Ncohen10/StockAlgorithm :: Data/NYSE.txt`.
+✅ **The token stays unusable; the REASON is corrected.** 📌 **A carried-forward warning with the wrong
+mechanism is still a warning that fails the next person who tries to work around it.**
+
+### Trend 490 (`#273`) — **The craft's own quality standard may put it outside copyright everywhere — stated as a hypothesis, not a finding**
+
+The craft is defined by *"keeping it unintelligible for dubbing"*; loop-group leaders deliberately avoid
+recognisable words. **Brazil's Lei 9.610/1998 art. 5º XIII protects those who *"representem um papel …
+interpretem ou executem obras literárias ou artísticas"*** — a role, or a work. 🔴 **A walla performer
+performs neither, by design.** => **`136-R5`: performers' neighbouring rights may not attach to walla in any
+region, which would explain why the binding instrument is a LABOUR agreement rather than an IP one.**
+🔴 **Rome Convention and WPPT primary text unread (`136-G1`) — INFERENCE, not measurement. Not to be quoted
+to a client until read.**
+
+### Trend 491 (`#274`) — **Two regions change the rules within a week of this pass, in opposite directions**
+
+**California's synthetic-performer advertising disclosure takes effect 1 January 2027 and reaches AUDIO ads;
+New York's, in force since 9 June 2026, covers VISUAL advertising only.** A synthetic crowd bed is
+audio-only — **outside New York's duty, inside California's from next week.** Simultaneously, **Denmark's
+8 October 2026 bill** creating a neighbouring right in the **voice** is aimed at entry into force **at the
+start of 2027**. 📌 **Two of four regions move inside seven days, and this KB's regional reading has a stated
+expiry date for the first time.** ✅ **Meanwhile `136-P5` is REFUTED: China has labelled synthetic media at
+render time since 1 September 2025 with 13,421 accounts penalised in February 2026, while Korea — the region
+this KB named — has deferred enforcement for at least a year.**
+
+### Market numbers attached, because the plane's own are missing
+
+**Netflix disclosed that roughly 300 titles touched generative-AI workflows in H1 2026 alone** (L.E.K.,
+citing Netflix). **34% of media & entertainment respondents use generative AI organisation-wide or across
+multiple functions** (Adobe 2026 Digital Trends). L.E.K. places **post-production and localisation as the
+most mature adoption areas**, with dubbing "moved from experimentation into regular use"; McKinsey reports
+final-output adoption lagging and names **"protections for creative talent across IP, contracts, and
+labor"** among the barriers. 🔴 **No source in any search gave a market size, agency count or day rate for
+loop-group work in any region (`136-G3`). The plane has a labour market and this KB cannot measure it.**

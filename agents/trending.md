@@ -9,6 +9,37 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 136) — 🥇🥇🥇 **the loop group's open-source substitute is multi-speaker dialogue TTS, two of its ten licences are not what their badge says, and the craft itself turns out to exist only as Apache-2.0 DOCUMENTATION**
+
+**Plane:** walla, loop group & crowd voice — the *performed* crowd, not ADR and not a generator. Sealed in
+`compose/predictions_pass136.md` (`e5bf4fd`), pushed before the first search.
+**This file tracks agents and generative models; the infrastructure movement is in `repos/trending.md`.**
+
+🔴 **There is no walla agent and there is no walla model.** `walla sound` = **3 repositories on Earth**,
+`walla crowd` = **2**, `group ADR looping` = **0**. The capability arrives under another noun entirely.
+
+**The models that moved, and the two that need reading before they are quoted:**
+
+| Model / agent | Licence (read, not badged) | ★ | Pushed | Movement on this plane |
+|---|---|---|---|---|
+| [OpenMOSS/MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Apache-2.0 (11,375 EXACT) | 1,437 | 2026-12-01 | 🥇 **Multi-speaker DIALOGUE synthesis — the nearest open artefact to a loop group** |
+| [FireRedTeam/FireRedTTS2](https://github.com/FireRedTeam/FireRedTTS2) | Apache-2.0 (11,357 EXACT) | 1,437 | 2025-10-26 | **Long-form streaming** multi-speaker — a continuous bed, not clips |
+| [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | Apache-2.0 (11,342 EXACT) | 18,787 | 2026-12-21 | 600+ languages — the crowd bed that survives localisation |
+| [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | MIT (1,065 EXACT) | 65,463 | 2026-11-11 | Few-shot: one hired performer becomes a crowd |
+| [netease-youdao/EmotiVoice](https://github.com/netease-youdao/EmotiVoice) | Apache-2.0 ⚠️ **+3,000 B** | 8,548 | 2026-09-03 | 🔴 **Rider names 12 deps and TWO CC BY 4.0 training datasets** |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Apache-2.0 ⚠️ **−34 B** | 44,625 | 2026-11-09 | 🔴 **34 bytes short of canonical; flagged, not classified** |
+
+🥇 **The week's finding is not a model at all.** `Wavefront-Labs/skills-library` (**Apache-2.0, 1★, pushed
+2026-12-20**) carries two practitioner-grade walla craft documents — `loop-group-and-walla-sessions.md`
+(`version: 2`) and `walla-and-crowd-loops.md` (`version: 3`) — sourced to MPSE, SAG-AFTRA, *The Foley Grail*
+and Purcell's *Dialogue Editing for Motion Pictures*. **`search/repositories` returns it 0 times in the top
+30 for every craft noun tried.** ✅ **On this plane the open-source movement is in documentation of the craft
+and in the substitute for it — not in a tool for it.**
+
+📌 **Carried forward from pass 135 and confirmed again here:** the badge describes the code, the obligation
+lives in the data. **Two of ten licences read this pass disagree with their own badge** — the same ratio
+`SonyResearch/Woosh` produced last pass on a different vendor and a different plane.
+
 ## 2026-12-25 (pass 135) — 🥇🥇🥇 **the craft tier is empty above the noise floor while a practice tier three days old sits beneath it, the plane's most-adopted model excludes the EU/UK/Korea by name, and an "open weights" model turns out to carry 168,117 attribution obligations owed to 8,118 people**
 
 **Plane:** foley artistry & SFX recording — the craft, not the generator. Sealed in

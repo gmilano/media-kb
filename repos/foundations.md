@@ -13157,3 +13157,92 @@ cut a corner on documentation — it has breached 168,117 attribution terms.** S
 VST3, and **write-back into Wwise**. 🔴 **Four English probes did not reach it.** It was found through
 `効果音`. ✅ **And its licence byte count, 35,149 B, is the same constant the healthcare KB measured on an
 unrelated GPL-3.0 repository — the first licence constant this fleet has confirmed across two industry KBs.**
+
+---
+
+## Pass 136 (2026-12-25) — the channel finding: `search/repositories` cannot measure a craft
+
+**`136-R1`, and it is the pass's load-bearing result.** This KB has run 135 passes whose primary census
+channel is `search/repositories` — a search over **names, descriptions and topics only**. On this plane that
+channel reports an absolute zero: `walla sound` = **3 repositories on Earth**, all off-plane; `walla crowd` =
+**2**; `group ADR looping` = **0**; `ガヤ 音声` (the Japanese industry term) = **0**.
+
+🥇🥇🥇 **The zero is not a zero. `search/code` — which reads file contents and paths — finds the craft
+immediately.** One query, `"loop group" walla`, returns **481 results**, and the top two are:
+
+- `Wavefront-Labs/skills-library :: skills/creative-arts/film-live-action/film-sound-design/`
+  `loop-group-and-walla-sessions.md` — **3,463 B, Apache-2.0, `level: practitioner`, `version: 2`,
+  `updated: 2026-11-17`**, with YAML frontmatter, a tag vocabulary that covers the entire craft
+  (`loop-group-session`, `group-walla`, `group-adr`, `crowd-voices`, `callouts`, `efforts`, `m-and-e`,
+  `clearance`, `loop-group-coordinator`) and **cited sources** including MPSE, SAG-AFTRA and Vanessa Theme
+  Ament's *The Foley Grail*.
+- `Wavefront-Labs/skills-library :: skills/creative-arts/animation/sound-design/walla-and-crowd-loops.md`
+  — 2,475 B, Apache-2.0, `version: 3`, sourced to Purcell's *Dialogue Editing for Motion Pictures*.
+
+**The repository is Apache-2.0 (LICENSE 11,358 B, `licence_law3.py` EXACT), 1★, pushed 2026-12-20, and holds
+51,522 skill files of which 113 are sound-design or sound-post.** Its description reads *"Open skills library:
+step-by-step methods and tool-specific skills for AI agents"* — **no craft noun anywhere in its name,
+description or topics.** Measured: `walla`, `loop group` and `skills library walla` each return it **0 times
+in the top 30** of `search/repositories`.
+
+=> **`136-R1`: a census channel that indexes metadata cannot see a craft that lives in file CONTENT. For 135
+passes this KB has read "0 repositories" as "the craft has no open source" — on this plane that inference was
+wrong, and the corpus it missed is the richest craft artefact the plane has.** 🔴 **This is the FOURTH time
+the fleet has caught this exact mistake** (healthcare `c52` found the Morse Falls Scale in 43 locale
+directories of a repo whose metadata never said `morse`; `3051-R2`, `3052-R2`). ✅ **It is now a standing
+rule for this KB, not a healthcare import: run `search/code` BEFORE publishing any craft-tier zero.**
+
+### Why `search/code` also has to be read by PATH, not by count
+
+The raw counts are worthless on their own and the discriminant is the same one healthcare measured
+(`3052-R2`): **the path, not the total.**
+
+| Query | Total | What the top results actually are |
+|---|---|---|
+| `"loop group" walla` | 481 | ✅ **On-plane**: two craft documents, then UCS language tables (`acendan/reascripts`) |
+| `"crowd walla"` | 510 | 🟡 Mixed: `openOMSI-org/openOMSI :: tools/ambience/CREDITS.md`, and a licensed Epidemic Sound `Stadium Crowd Walla` asset import in `LiaaQ/chrysalis` |
+| `"walla" "sound effects"` | 12,561 | 🔴 **Off-plane**: a Babylon 5 Usenet archive (`sgrimm/lurkers-guide`), IMDb review datasets, and a dataset directory literally named `Walla` |
+| `"group ADR"` | 2,948 | 🔴 **Off-plane, and the captor is FINANCE**: `BangaloreSharks/SharkStock :: pickles/currnews/news/*/TAL`, `Ncohen10/StockAlgorithm :: Data/NYSE.txt` |
+| `"room tone"` | 75,648 | 🔴 README prose only (`LabSound`, `audiojs/audio`, `MTG/freesound-datasets`) — **no repository whose purpose is room tone** |
+
+🔴 **`ADR` is now measured twice and the captor pass 134 named was the smaller one.** Pass 134 warned off
+`ADR` for substring noise (Adreno, Adrenaline, AdRules). The real captor is **semantic and far larger: ADR =
+American Depositary Receipt**, a securities instrument, and it owns `"group ADR"` outright. **The token stays
+unusable; the REASON in the unusable-token list is corrected.**
+
+### 🔴 A hazard tier that a licence-file check would pass
+
+The top three results for `room tone` by stars are **not** audio repositories. They are
+`Mahmoudli1999/native-instruments-rc-24` (399★), `riverkernelrepo6734/xln-audio-addictive-keys` (390★) and
+`Kimberlysanchez2001/softube-metal-amp-room` (249★) — all pushed within eight days of this pass, all named
+after **commercial audio plugins their accounts do not own**, and all offering **"Install in One Click" /
+"PowerShell Setup Button"** pointing at a GitHub Pages site on the same account.
+
+**Measured, as text, without fetching or running anything:**
+
+- **All three ship a byte-identical 724 B LICENSE — same MD5 `270ff95917b72b...` across all three.** It reads
+  `Creative Commons Attribution-ShareAlike 4.0 International`, `Copyright (c) 2026 The Reference Page
+  Contributors`, and carves out *"not to any upstream vendor software referenced by it"*.
+- **Identical file layout in all three**: `CHANGELOG.md`, `LICENSE`, `README.md`, `assets/Click-{dark,light}.svg`,
+  `assets/cover.png`, `docs/assets/{app,dom}.<hash>.js`, `docs/index.html`, `files/*.rs`.
+- 🔴 **The README badge says `License-MIT`. The LICENSE file says CC BY-SA 4.0. The farm's own template
+  disagrees with itself.**
+
+=> **`136-R3`: pass 132 recorded that this KB's fake-installer detector went blind because the adversary
+moved. It is now measured WHERE it moved — the farm has added a plausible, lawyer-shaped licence file and a
+Rust-source directory. A "has a LICENSE file" check PASSES all three.** ✅ **The signals that still work are
+the ones a licence reader never looks at: a vendor trademark in the repository name owned by someone else, a
+one-click installer, and an identical tree across unrelated accounts.** 🔴 **Nothing from these repositories
+was fetched, executed or installed, and no row of this KB cites them as a finding.**
+
+### `136-R4` — the Bee Movie floor, measured across six probes
+
+Five repositories whose README is the Bee Movie script copypasta (`danderfer/Comp_Sci_Sem_2` 242★,
+`MarkipTheMudkip/in-class-project-2` 99★, `S4ltster/Beemovie` 54★, `landonasato/Function` 41★,
+`HimangshuCyber/Math-Quiz` 36★) occupy, by stars, **5 of the top 10 for `crowd voice`, 5 of the top 10 for
+`room tone`**, and 1 of the top 10 for each of `babble noise`, `loop group` and `group voice`.
+
+📌 **On a plane whose real population is three repositories, a viral copypasta is literally the majority of
+what a star-sorted search returns.** ✅ **It is a stable, nameable noise floor and it is cheap to subtract —
+but only if you know it is there.** It is added to the unusable-token apparatus as a **result filter**, not a
+token.

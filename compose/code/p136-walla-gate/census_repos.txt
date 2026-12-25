@@ -1,0 +1,17 @@
+netease-youdao/EmotiVoice
+remsky/Kokoro-FastAPI
+bilibili/GPT-SoVITS
+jamiepine/voicebox
+OpenBMB/VoxCPM
+myshell-ai/OpenVoice
+k2-fsa/OmniVoice
+OpenMOSS/MOSS-TTSD
+FireRedTeam/FireRedTTS2
+Enemyx-net/VibeVoice-ComfyUI
+olewave/fa-bench
+DanielSWolf/rhubarb-lip-sync
+tqrx-s/NoiseX-92-babble
+Mahmoudli1999/native-instruments-rc-24
+riverkernelrepo6734/xln-audio-addictive-keys
+Kimberlysanchez2001/softube-metal-amp-room
+gmilano/walla-loop-group-kb-control-absent

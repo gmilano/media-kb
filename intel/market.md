@@ -28780,3 +28780,158 @@ availability are anti-correlated here**, which is the reverse of the assumption 
 with machine-readable reservations. It *is* EMEA's Art. 53 compliance, it *is* North America's missing
 evidence layer, and it *is* Brazil's arts. 62–65 remuneration base. **Only Korea's labelling duty needs
 something else, and that something is a watermark at render time.**
+
+---
+
+## Opportunities by region — pass 136 (2026-12-25): the walla, loop-group & crowd-voice plane, **the first plane in this KB where the labour is protected by CONTRACT precisely because it is engineered to fall outside COPYRIGHT — and two regions change the rules within days of this pass**
+
+> `136-P1` 🟡 **SPLIT** (collective agreement is the primary instrument in 3 of 4 regions — but North America
+> turns out to have **both**, and statute is arriving fast). `136-P3` ✅ **HIT** (no region's binding
+> instrument names walla, loop group, group voice or looping). `136-P5` 🔴 **REFUTED** — see APAC.
+> 📌 **Four passes, four classes: 133 a buyer's private spec, 134 a personality/voice statute, 135 copyright
+> in the recording, 136 a LABOUR agreement.** ✅ **And the reason is structural, not incidental.**
+
+### 🥇🥇🥇 The structural finding that places every region
+
+The craft's own documentation states the deliverable's defining constraint. `Wavefront-Labs/skills-library ::
+walla-and-crowd-loops.md` (Apache-2.0, read this pass) describes the task as *"keeping it unintelligible for
+dubbing"*, and `loop-group-and-walla-sessions.md` as *"splitting tracks so the M&E stays usable"*.
+Independently, `filmsound.org` and Backstage both record that loop-group leaders deliberately avoid
+recognisable words so the crowd stays subliminal.
+
+**Brazil's Lei 9.610/1998 art. 5º XIII defines the protected performer, verbatim:** *"todos os atores,
+cantores, músicos, bailarinos ou outras pessoas que **representem um papel**, cantem, recitem, declamem,
+**interpretem ou executem obras literárias ou artísticas** ou expressões do folclore"*. The same
+work-and-role framing runs through the Rome Convention and WPPT definitions of a performer.
+
+🔴 **A walla performer represents no role and interprets no work — by design. That is the craft's quality
+standard.** => **`136-R5`, stated as a HYPOTHESIS with its falsifier, not as a finding: performers'
+neighbouring rights may not attach to walla at all, in any region, because there is no work being performed.
+If so, the collective agreement is not merely the *usual* instrument on this plane — it is the *only* one,
+and `136-P1` is explained rather than coincidental.** 🔴 **This KB could not reach the Rome Convention or
+WPPT primary text this session (`136-G1`); the Brazilian definition is primary-grade, the treaty reading is
+INFERENCE. Falsifier: national case law or a treaty commentary extending performer status to non-semantic
+vocalisation. It must not be quoted to a client until read.**
+
+### North America
+
+**Instrument: a collective agreement AND, as of this pass, a thickening statutory layer — and the statute
+has an audio-shaped hole that closes in six days.**
+
+- **The agreement.** SAG-AFTRA's 2023 TV/Theatrical terms define a **Background Actor Digital Replica** as a
+  digital version of a background actor's **voice or likeness**, require consent before use, mandate **48
+  hours' notice** before scanning (or notice at booking if less), pay replica-creation time **as work time**,
+  bar counting a replica toward the day's background headcount, and state replicas **will not be used to
+  avoid engaging background actors**. SAG-AFTRA's guidance confirms the replica definitions cover voice.
+  🔴 **`136-P2` is a 🟡 PARTIAL, honestly scored: background/group terms are a SEPARATE and narrower regime
+  than a principal's, but this KB could not reach the contract text to compare clause-for-clause
+  (`sagaftra.org` does not resolve in this session). The direction is sourced; the magnitude is not.**
+- **The statute, and this is the commercially urgent line.** New York's **synthetic-performer advertising
+  disclosure law took effect 9 June 2026 — and it covers VISUAL advertising, not audio-only.** California's
+  equivalent was **signed 16 September 2026 and takes effect 1 January 2027 — and it DOES reach audio ads.**
+  Behind them: NY's Digital Replica Contracts Act (S7676B, eff. 2025-01-01), California AB 2602 and AB 1836
+  (eff. 2025-01-01), **Montana (eff. 2026-01-01)**, Illinois and Tennessee.
+
+🥇🥇🥇 **A synthetic crowd bed is audio-only. It therefore sits OUTSIDE New York's disclosure duty and INSIDE
+California's from 1 January 2027 — seven days after this pass runs.** ✅ **This is the sharpest dated finding
+on the plane: the same artefact, in the same campaign, is undisclosed in one state and disclosable in the
+other, and the boundary moves next week.** 🔴 **Any North American engagement scoped on the 2026 position is
+wrong in January.** (Closes `134-G2`: the New York synthetic-performer law is now dated and its scope read —
+**visual only** — though from law-firm secondary sources, not the enacted text.)
+
+### EMEA
+
+**Instrument: contract plus the EU AI Act's Art. 50 transparency duty — and `136-P4` holds on its letter
+while being six days from wrong.**
+
+**No EU member state has a performer-specific synthetic-voice statute IN FORCE.** But **Denmark introduced a
+bill on 8 October 2026** amending the Danish Copyright Act to cover realistic AI imitations of a person's
+**face and voice**, with the minister aiming for **entry into force at the start of 2027**. Commentators read
+it as a **new neighbouring right in the voice itself**, not classic copyright, and it expressly protects
+performers as well as ordinary people. It carries an exception for **caricature, parody, satire and criticism
+of power and society**. 🔴 **Sources conflict on the date** (IP Helpdesk quotes a draft saying 1 July 2026;
+Verfassungsblog cites 31 March 2026; both predate the 8 October introduction and appear stale) — **recorded
+as a conflict, not resolved.**
+
+🥇 **If Denmark commences, EMEA flips from the weakest instrument on this plane to the strongest, because a
+right in the voice itself does not care whether a work was performed** — which is exactly the gap
+`136-R5` identifies in every other region's performer law. 📌 **And it scales badly for this plane in a way
+no statute anticipated: a 30-voice crowd bed is 30 separate voice rights.**
+
+### APAC
+
+🔴 **`136-P5` is REFUTED, and the refutation is the pass's most useful regional line.** This KB predicted
+Korea remained the only region with a duty biting at **render time**. It is not even the earliest.
+
+- **China.** The **Deep Synthesis Provisions (2023)** require **consent to recreate a person's voice**, and
+  the labelling measures **took effect 1 September 2025**, requiring **both explicit (visible) and implicit
+  (metadata) labels**. **13,421 accounts were penalised in February 2026** for labelling violations. The
+  **Beijing Internet Court**, in the country's first AI voice-infringement case (2024), held that recreating
+  an identifiable voice without consent can infringe.
+- **South Korea.** The **AI Basic Act took effect 22 January 2026**; **Art. 31** requires that synthetic
+  **sound**, images or video hard to distinguish from real content be notified or labelled, with
+  machine-readable metadata accepted — but an operator using only the invisible route **must still surface a
+  "generated by generative AI" notice at least once**. 🔴 **Enforcement is deferred: the ministry has said it
+  will hold off investigations and fines for at least a year.**
+- **Japan.** No statute. The **"NOMORE 無断生成AI" campaign** (launched October 2024, **26 leading voice
+  actors**, backed by the **Japan Actors Union** and the **Japan Audio Producers' Association**) is the
+  instrument, alongside a Justice Ministry report giving performers a civil-law path against identifiable AI
+  voice replicas. The Union's proposed **"voice portrait right" (声の肖像権) is NOT law.**
+
+📌 **The corrected regional reading: China has the OLDER duty and the only ENFORCEMENT record; Korea has the
+duty with the explicit statutory word "sound" and a one-year enforcement holiday; Japan has 26 named voice
+actors and no statute at all.** ✅ **Two regions now label at render time, not one — and the one this KB
+named is the one not yet enforcing.**
+
+### LATAM
+
+**Instrument: a labour-and-copyright reform that names the WORK, and it is the only instrument in the world
+that gets close to naming this craft.**
+
+**Mexico published amendments to the Federal Copyright Law (LFDA) and the Federal Labour Law (LFT) on
+14 May 2026** — the first sector-specific AI regulation in Mexico. Under them, **contracts between performing
+artists and audiovisual producers no longer automatically grant the right to use AI to clone or impersonate
+an artist's voice or image.** 🔴 **Sources conflict on reach**: one reports Congress approved an **Article 29
+requiring that dubbing of foreign films into Spanish or any indigenous language be performed by real
+people**; another says the law does not ban AI dubbing but makes unauthorised clone-based dubbing
+actionable. **A third reports that protection for ordinary people's image and voice was REMOVED from Article
+87 before passage.** (Partially closes `134-G4`: dated and described, secondary-grade, **reach unresolved**.)
+
+🥇🥇🥇 **The finding that only this plane could produce, and it follows from the M&E stem.** Walla is
+recorded once into the **Music & Effects stem**, and every dubbed language version is laid **over** that same
+stem — that is what *"splitting tracks so the M&E stays usable"* means. **Mexico City is the centre of
+Latin-American Spanish dubbing.** => **If Mexico requires the dub to be performed by real people, a compliant
+human dub can still be sitting on a SYNTHETIC crowd, because the walla was never part of the dub.** ✅ **The
+statute reaches the foreground voice and passes straight over the background one, in the single market where
+the foreground duty is strictest.**
+
+**Brazil:** **PL 2338/2023** (arts. 62–65, remuneration) remains the pending LATAM instrument, **Chamber vote
+scheduled February 2027** (`135-G3`, carried). Art. 5º XIII of Lei 9.610/1998 is quoted at the head of this
+section and is the basis for `136-R5`.
+
+### The market, placed (`136-P7` — HIT)
+
+🔴 **There is no commercial crowd-voice platform, service or application. The commercial tier of this plane is
+LIBRARY LICENSING, and it is small.** Measured: **Sound Ideas Walla Series — US$295, 425 royalty-free
+effects, broadcast WAV**; Sound Ideas Crowds & Applause (series 606); **Travsonic Walla Collection Vol. 1 & 2
+on Artlist**; **A Sound Effect SB100 Crowd Walla at US$50**, with per-pack prices roughly US$25–60; and a
+Unity Asset Store collection, *Public Spaces — Crowds, Walla and Everyday Ambiences*.
+
+🥇 **The Unity pack is listed as "UCS Categorized & Soundminer Metadata tagged" — the commercial walla tier
+has ALREADY adopted UCS.** ✅ **That is pass 135's thesis confirmed on a new plane by a seller who had no
+reason to confirm it: on a plane with no incumbent platform, the integration surface is the METADATA.**
+📌 **Commercial consequence: the product is not a crowd generator. It is a rights-and-metadata ledger over
+crowd beds the client already owns and re-uses across every language of every title.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`136-G1`** — Rome Convention and WPPT performer definitions, **unread**. `136-R5` rests on them.
+- **`136-G2`** — SAG-AFTRA contract text: **`sagaftra.org` does not resolve in this session.** The
+  background-vs-principal comparison is sourced only to guidance summaries and third-party explainers.
+- **`136-G3`** — **loop-group CASTING market: no data found.** No agency count, no day rate, no market size
+  in any region. Searched; absent. **This is the plane's largest unknown and it is commercial, not legal.**
+- **`136-G4`** — Mexico's Article 29 reach (outright human-dubbing mandate vs. actionable-cloning rule) is
+  **contradicted across three sources** and the published text was not reached.
+- **`136-G5`** — **Canada and all of LATAM outside Mexico and Brazil: nothing found.** An informed gap.
+- **Carried:** `133-G2` (SMPTE 258M-2004, network-blocked), `133-G4` (Brazil federal audiovisual incentive,
+  **four consecutive passes**), **eur-lex: 42nd pass.**

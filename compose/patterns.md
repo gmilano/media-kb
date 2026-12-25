@@ -19633,3 +19633,137 @@ and the client's library, reported per UCS category, with the thresholds and the
 ✅ **Evidence that outputs do not reproduce a given library's expression is the only artefact that keeps a
 Japanese deployment inside the exception.** Build it on `JunWooBeck/envsound-ucs` (58,057 clips) as the
 reference distribution — **as data, not as a linked dependency** (CC-BY-SA).
+
+---
+
+## Pattern 374 — The M&E crowd-bed consent ledger (the flagship of this plane)
+
+**Why.** Four regions demand four different artefacts about a synthetic or re-used crowd bed, and one
+per-clip record satisfies all four: California's audio-ad synthetic-performer disclosure (**eff.
+2027-01-01**), SAG-AFTRA's Background Actor Digital Replica consent, Korea AI Basic Act Art. 31 and China's
+deep-synthesis labelling (both bite at render time), and Mexico's 14 May 2026 LFDA/LFT reform, under which
+the cloning right is **no longer automatically granted** by a performer contract.
+
+```
+[Client M&E stems, per title, per language]
+      ↓  extract crowd/walla layer
+[acendan/reascripts (MIT) — REAPER-side extraction + UCS language tables]
+      ↓  normalise category + filename
+[brettbuddin/ucsrename (MIT, 1,069 B) + jmrsound/ucs-tools (MIT, 1,071 B)]   ← catalogued pass 135
+      ↓  per-clip record
+[Ledger: UCS CatID · source (recorded | synthesised | licensed) · performer consent ref
+         · training-data licence chain · region flags · render-time label payload]
+      ↓  verify intelligibility claim
+[olewave/fa-bench (Apache-2.0, 11,358 B EXACT) — phone/word timestamps under babble noise]
+```
+
+**Why `fa-bench` is in this recipe and not decoration.** The craft's quality standard is *"keeping it
+unintelligible for dubbing."* `fa-bench` measures phone- and word-level timestamp accuracy **under babble
+noise** — so it is the only permissive instrument found that can produce a *number* for "this bed carries no
+recognisable words." ✅ **That number is simultaneously the craft QC check and the evidence that the bed is
+not a performance of a work.**
+
+🔴 **Do not put `lid664951-crypto/transcriptionist-v3` (GPL-2.0) in the shipped product.** It is the closest
+existing application and it is copyleft. Use it to validate the data model, then build the ledger clean.
+
+---
+
+## Pattern 375 — One hired loop group, synthesised to crowd scale, with the consent chain intact
+
+**Why.** The commercially honest version of this plane. A loop group is **booked and recorded** — which keeps
+the performance human, keeps SAG-AFTRA's engagement terms satisfied, and keeps Mexico's human-dubbing reform
+unproblematic — and synthesis is used only to **multiply layers**, which is what loop groups already do with
+multiple passes.
+
+```
+[Booked loop-group session, 6–12 performers, callouts per the craft spec]
+      ↓   (spec: Wavefront-Labs/skills-library, Apache-2.0,
+      ↓    loop-group-and-walla-sessions.md — cast, perspective, layering, clearance)
+[bilibili/GPT-SoVITS (MIT, 1,065 B) — few-shot, ~1 min per performer]
+   or [OpenMOSS/MOSS-TTSD (Apache-2.0, 11,375 B) — multi-speaker DIALOGUE]
+   or [FireRedTeam/FireRedTTS2 (Apache-2.0, 11,357 B) — long-form STREAMING, continuous bed]
+      ↓  serve
+[remsky/Kokoro-FastAPI (Apache-2.0, 11,357 B) — OpenAI-compatible endpoint]
+      ↓
+[Pattern 374 ledger]  ← consent ref per performer, captured AT the session, not after
+```
+
+✅ **Why this ordering and not the reverse:** SAG-AFTRA requires **48 hours' notice** before creating a
+replica and pays replica-creation time **as work time**. Capturing consent at booking costs a line in a
+contract; reconstructing it after a session costs the session. 🔴 **Replicas may not be counted toward the
+background headcount and may not be used to avoid engaging background actors** — so this pattern multiplies a
+booked group, it does not replace one.
+
+---
+
+## Pattern 376 — The pre-flight licence gate for any voice model (built from this pass's two failures)
+
+**Why.** Two of the ten voice models catalogued this pass are not what their badge says, and both failures are
+invisible to every check this KB used before pass 135.
+
+```
+for each candidate model:
+  1. git ls-remote --exit-code https://github.com/{o}/{r} HEAD      ← existence. NOT curl -sI.
+  2. git clone --depth 1 --filter=blob:none --no-checkout          ← contents. NOT gh api contents (403).
+     git ls-tree -r --name-only HEAD | grep -iE '^(licen[cs]e|copying|unlicense)'
+  3. python3 -I licence_law3.py <file>                             ← GRANT CLAUSE, never the licence name
+  4. if bytes != predicted:  READ THE FILE. Do not classify. Decide which of:
+        (a) a third-party ATTRIBUTION RIDER      → EmotiVoice, +3,000 B, 12 deps + 2 CC BY 4.0 DATASETS
+        (b) TERMS REMOVED                        → VoxCPM, −34 B, flagged not classified
+        (c) TYPOGRAPHY ONLY                      → OpenVoice, −19 B = −15 newlines +8 curly-quote bytes
+  5. if the model ships WEIGHTS: the weights' licence is a DIFFERENT licence. Find it.
+```
+
+🥇 **Step 4(c) is the new one and it is why step 3 cannot be skipped.** `OpenVoice`'s MIT is verbatim by grant
+clause and 19 bytes off by arithmetic, because the file is reflowed to 6 lines and typeset with curly quotes.
+=> **`136-R2`: licence byte arithmetic is a MODIFICATION DETECTOR, not an identity test.** A pipeline that
+rejects on bytes rejects 38,481★ of genuine MIT; one that accepts on badges ships EmotiVoice's dataset
+obligations unnoticed. **Both tests are needed and only the grant clause decides.**
+
+---
+
+## Pattern 377 — Searching for a craft that has no repositories
+
+**Why.** This plane's craft tier reads as an absolute zero through `search/repositories` and is not a zero.
+This is the reusable procedure, and it is cheap.
+
+```
+1. search/repositories  "<craft noun>"        ← metadata only. A zero here means NOTHING.
+2. search/code  '"<craft noun>" <second noun>' -repo:gmilano/media-kb
+                                              ← file CONTENT. Read results by PATH, not by count.
+3. Classify each hit by path:
+      skills/… | docs/… | *.md            → the craft as DOCUMENTATION   (Wavefront-Labs)
+      */ucs_*  | *.rs | *.py | *.lua      → the craft as IMPLEMENTATION  (acendan/reascripts)
+      datasets/… | */train/neg/… | ftp/…  → OFF-PLANE corpus noise       (IMDb, Usenet archives)
+4. Subtract the known result floor BEFORE counting:
+      the 5 Bee Movie copypasta repos (242★, 99★, 54★, 41★, 36★)  ← 5 of top 10 on a thin plane
+      the installer farm (vendor trademark in repo name + one-click installer + shared licence MD5)
+5. Subtract SELF-capture (135-R6) before applying any heading term.
+```
+
+🔴 **Step 2's `-repo:` exclusion is not optional** (healthcare `3052-R3`: a KB that cites a rare identifier
+is the top result for it). 🔴 **Step 4's second line is new this pass:** the farm now ships a plausible
+licence file, so licence-presence cannot be a filter — **repo name, installer and tree identity can.**
+
+---
+
+## Pattern 378 — The region-flag matrix a crowd bed has to carry (and its expiry date)
+
+**Why.** One bed, four regions, four different answers — and two of them change within a week of this pass.
+
+| Region | Duty that reaches a synthetic crowd bed | Bites at | Status 2026-12-25 |
+|---|---|---|---|
+| North America (NY) | Synthetic-performer ad disclosure — **visual ads only** | Publication | In force 2026-06-09. **A crowd bed is audio: OUTSIDE.** |
+| North America (CA) | Synthetic-performer ad disclosure — **reaches AUDIO** | Publication | Signed 2026-09-16, **in force 2027-01-01 — 7 days away** |
+| North America (union) | SAG-AFTRA Background Actor Digital Replica consent | Booking + session | In force; 48h notice; replica time paid as work |
+| EMEA | EU AI Act Art. 50 transparency + contract | Publication | In force. **Denmark's voice right: bill 2026-10-08, aimed at early 2027** |
+| APAC (CN) | Deep-synthesis consent + explicit AND implicit labels | **Render time** | In force 2025-09-01. **13,421 accounts penalised 2026-02** |
+| APAC (KR) | AI Basic Act Art. 31 — synthetic **sound** labelling | **Render time** | In force 2026-01-22. **Enforcement deferred ≥1 year** |
+| APAC (JP) | No statute — NOMORE 無断生成AI + Actors Union guidance | Reputation | Campaign since 2024-10. **声の肖像権 is NOT law** |
+| LATAM (MX) | LFDA/LFT reform — cloning right not auto-granted by contract | Contract | Published 2026-05-14. **Art. 29 reach contested** |
+| LATAM (BR) | PL 2338/2023 arts. 62–65 remuneration | Pending | **Chamber vote February 2027** |
+
+🔴 **The ledger field that makes this work is not "is it synthetic" — it is "which STEM is it in."** Walla
+lives in the **M&E stem**, which every dubbed language version reuses. **Mexico can require a human dub and
+still receive a synthetic crowd underneath it, because the walla was never part of the dub.** ✅ **Flag the
+stem, not just the asset.**

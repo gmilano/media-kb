@@ -10,6 +10,37 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 136) — 🥇🥇🥇 **the craft-tier zero was an artefact of the channel: one `search/code` query finds an Apache-2.0 practitioner corpus of 51,522 skill files that `search/repositories` cannot surface on any craft noun, and the plane's top-starred "room tone" results are a three-repo installer farm sharing one MD5**
+
+**Plane:** walla, loop group & crowd voice — the *performed* crowd, not ADR and not a generator. Sealed in
+`compose/predictions_pass136.md` (`e5bf4fd`), pushed before the first search.
+
+**New this week, and the word "new" is doing real work:** `Wavefront-Labs/skills-library` was **pushed
+2026-12-20, five days before this pass**, and carries `loop-group-and-walla-sessions.md` at `version: 2` and
+`walla-and-crowd-loops.md` at `version: 3`, both `updated: 2026-11-17`, both **Apache-2.0**. At **1★** it is
+below every star threshold this KB has ever used, and it is the most complete open artefact on the plane.
+
+| Repo | Licence (read) | ★ | Pushed | Movement |
+|---|---|---|---|---|
+| [Wavefront-Labs/skills-library](https://github.com/Wavefront-Labs/skills-library) | Apache-2.0 | 1 | 2026-12-20 | 🆕 **The craft, written down. 113 sound skills of 51,522.** |
+| [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | Apache-2.0 | 18,787 | 2026-12-21 | 600+ languages — localisation-side crowd beds |
+| [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Apache-2.0 | 5,836 | 2026-12-24 | Serving layer moving weekly |
+| [OpenMOSS/MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Apache-2.0 | 1,437 | 2026-12-01 | Multi-speaker **dialogue** — nearest thing to a loop group |
+| [olewave/fa-bench](https://github.com/olewave/fa-bench) | Apache-2.0 | 36 | 2026-12-24 | Alignment accuracy **under babble noise** |
+
+🔴 **The week's hazard, and it is new behaviour.** Three repositories named after commercial audio plugins
+(`native-instruments-rc-24` 399★, `xln-audio-addictive-keys` 390★, `softube-metal-amp-room` 249★), all pushed
+in the last eight days, hold the **top three star-sorted results for `room tone`**. They ship a
+**byte-identical 724 B CC BY-SA licence (one MD5 across three unrelated accounts)** while their READMEs badge
+`License-MIT`, and an identical tree ending in a one-click PowerShell installer. **A "has a LICENSE file"
+check passes all three** — which is precisely the gap pass 132 predicted the adversary would move into.
+Nothing was fetched or run.
+
+📌 **Momentum reading.** The plane has **no craft-tool momentum because it has no craft tools**; the movement
+is entirely in the multi-speaker TTS substitute tier, where four Apache-2.0 projects pushed inside the last
+25 days. ✅ **The honest trend is that the plane's open-source motion is happening to its SUBSTITUTE, not to
+its craft** — and the craft's only open artefact is documentation, not code.
+
 ## 2026-12-25 (pass 135) — 🥇🥇🥇 **the UCS metadata tier measured end to end: the standard is public domain, the reference implementation is ShareAlike, and exactly two permissive tools exist to manage 168,117 obligations**
 
 **Infrastructure and platform repos for the foley/SFX plane.** Existence by `git ls-remote` (**21/21

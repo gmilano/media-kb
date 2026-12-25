@@ -1,0 +1,141 @@
+
+==============================================================================
+STEP 1 — the real schema loads, and foreign keys are ON
+==============================================================================
+tables created from ChurchCRM's real Install.sql: 15
+  event_attend
+  event_types
+  events_event
+  group_grp
+  person_custom
+  person_custom_master
+  person_per
+  volunteer_assignment_vasg
+  volunteer_ministry_vmin
+  volunteer_occurrence_vocc
+  volunteer_position_vpos
+  volunteer_requirement_vreq
+  volunteer_response_vrsp
+  volunteer_schedule_vsch
+  volunteer_team_vtem
+
+foreign_keys pragma = 1
+
+==============================================================================
+STEP 2 — insert a REAL background-artistry engagement, existing tables only
+==============================================================================
+inserted: ministry, team, position, event, schedule, occurrence,
+          requirement, person, assignment, response, attendance
+rows: {'volunteer_assignment_vasg': 1, 'volunteer_response_vrsp': 1, 'event_attend': 1, 'volunteer_requirement_vreq': 1}
+
+==============================================================================
+STEP 3 — the booking half of the voucher, queried from existing tables
+==============================================================================
+  person_ref                 = A. Performer
+  production_ref             = Day 14 - town square crowd
+  shoot_date                 = 2026-12-25
+  call_time                  = 2026-12-25 06:28:00
+  wrap_time                  = 2026-12-25 19:05:00
+  would_have_hired_count     = 120-150
+  booking_status             = accepted
+  booking_source             = coordinator
+  consent_timestamp_proxy    = 2026-12-18 15:42:00
+  consent_channel_proxy      = web
+
+=> the booking lifecycle, the headcount and the call/wrap times come out
+   of the EXISTING schema with no modification whatsoever.
+
+==============================================================================
+STEP 4 — the twelve fields, scored against the real schema
+==============================================================================
+  OK   person_ref               volunteer_assignment_vasg.vasg_per_ID -> person_per.per_ID
+  OK   production_ref           volunteer_occurrence_vocc.vocc_event_id -> events_event.event_id
+  OK   shoot_date               volunteer_occurrence_vocc.vocc_OccurrenceDate
+  OK   call_time                event_attend.checkin_date
+  OK   wrap_time                event_attend.checkout_date
+  GAP  bumps[]                  -- nowhere in 87 tables --
+  GAP  wardrobe_ref             -- nowhere in 87 tables --
+  GAP  mileage                  -- nowhere in 87 tables --
+  GAP  agreement                -- nowhere in 87 tables --
+  GAP  rate_basis               -- nowhere in 87 tables --
+  GAP  consent_scope            -- nowhere in 87 tables --
+  OK   would_have_hired_count   volunteer_requirement_vreq.vreq_MinCount / vreq_MaxCount
+
+  land on existing structure : 6/12
+  have no home               : 6/12  -> bumps[], wardrobe_ref, mileage, agreement, rate_basis, consent_scope
+
+==============================================================================
+STEP 5 — `141-P1` under test: can the gaps be closed WITHOUT A NEW TABLE?
+==============================================================================
+ChurchCRM's custom-field mechanism is the candidate, and it is real:
+src/ChurchCRM/Service/CustomFieldService.php:695 executes
+
+    ALTER TABLE `$table` ADD `$column` $columnType DEFAULT NULL
+
+So a 'custom field' in ChurchCRM is a COLUMN on person_custom, created by
+DDL at runtime. person_custom itself ships with ONE column (per_ID) and no
+value columns at all -- confirmed in the loaded schema below.
+  person_custom columns as shipped: ['per_ID']
+
+That mechanism can carry a SCALAR. Eleven of the twelve fields are scalars.
+`bumps[]` is NOT: a background day carries zero-or-more bumps (wet work,
+wardrobe change, own car, smoke, haircut), each with its own rate line.
+A repeating group cannot be a column without either
+  (a) denormalising to bump_1..bump_N -- which fixes N and loses the rate
+      line, or
+  (b) packing JSON into one column -- which makes the rate line unqueryable,
+      and the rate line is the thing a payroll auditor checks.
+Both defeat the purpose of the artefact, which is EVIDENCE.
+
+  ran the real custom-field DDL path against the live database: OK
+  person_custom columns after one custom field: ['per_ID', 'c1']
+  => a custom field is a COLUMN. No new TABLE was needed for a scalar.
+
+==============================================================================
+STEP 6 — the minimal honest DDL, applied and exercised
+==============================================================================
+applied: 6 ALTER TABLE ... ADD COLUMN (scalars, on the engagement)
+applied: 1 CREATE TABLE voucher_bump_vbmp (the repeating group)
+
+foreign key enforcement is real -- inserting a bump against a
+non-existent engagement must fail:
+  rejected as expected: FOREIGN KEY constraint failed
+
+and the bump domain is a real CHECK constraint:
+  rejected as expected: CHECK constraint failed: vbmp_Kind IN
+                       ('wet_work','wardrobe_change','own_car','smoke','haircut','night','meal_penalty')
+
+==============================================================================
+STEP 7 — the voucher of record, produced as evidence
+==============================================================================
+  --------------------------------------------------------------------------
+  person_ref               = A. Performer
+  production_ref           = Day 14 - town square crowd
+  shoot_date               = 2026-12-25
+  call_time                = 2026-12-25 06:28:00
+  wrap_time                = 2026-12-25 19:05:00
+  agreement                = SAG-AFTRA 2026 TV/Theatrical, Schedule X (general background)
+  rate_basis               = schedule_x.general_background.day @ 2026-07-01
+  consent_scope            = replica:none; stills:promo_only
+  wardrobe_ref             = WR-0142
+  mileage_km               = 38.4
+  would_have_hired_count   = 120
+  bumps                    = wet_work x1; own_car x1; wardrobe_change x2
+  accepted_at              = 2026-12-18 15:42:00 (web)
+  --------------------------------------------------------------------------
+
+NOTE: no money. Not one currency amount is stored anywhere above --
+only a rate BASIS and an effective DATE, which is `Pattern 392` step 5's
+own requirement and the reason the artefact survives a rate change.
+
+==============================================================================
+VERDICT
+==============================================================================
+  141-P1 (no new TABLE)      : REFUTED -- 1 new table was unavoidable
+                               (`bumps[]` is a repeating group)
+  fields on existing schema  : 6/12
+  closed by ADD COLUMN       : 6/12
+  required a new TABLE       : 1/12 (bumps[])
+  total DDL to ship a voucher: 6 columns + 1 table, on an MIT base
+
+  database written to: /tmp/media-kb/compose/code/p141-voucher-build/voucher.db

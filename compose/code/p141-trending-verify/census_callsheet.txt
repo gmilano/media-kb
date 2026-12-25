@@ -1,0 +1,26 @@
+=== census: the production-management / call-sheet layer
+QUERY: call sheet  total=1362
+  Taoviqinvicible/Tools-termux	615*	NONE	2018-11-25	1.[Script Termux] -Cmatrix *apt-get update *apt-get upgrad
+  jettbrains/-L-	181*	GPL-3.0	2021-08-18	W3C Strategic Highlights  September 2019  This report was 
+  zsergey/Apple-Inspired-Puller	140*	MIT	2024-08-20	Bottom sheet for iOS that I call puller. It has Apple's na
+  ihormalovanyi/SweetCurtain	116*	NONE	2024-10-21	A framework that provides CurtainController. CurtainContro
+  rramatchandran/big-o-performance-java	87*	MIT	2023-01-10	# big-o-performance A simple html app to demonstrate perfo
+
+QUERY: call sheet production  total=83
+  jettbrains/-L-	181*	GPL-3.0	2021-08-18	W3C Strategic Highlights  September 2019  This report was 
+  rramatchandran/big-o-performance-java	87*	MIT	2023-01-10	# big-o-performance A simple html app to demonstrate perfo
+  koosoli/OpenShotDesigner	67*	NOASSERTION	2026-12-24	A free, open-source production planning suite for director
+  kazim-45/openframe	7*	MIT	2026-10-22	Pre-production suite for filmmakers. Storyboard, shot list
+  internetfan420/callsheetgenerator	6*	NONE	2018-10-23	create production call sheets on the on go with JSpdf!!  d
+
+QUERY: production management film  total=153
+  Danicet1993/pomfort-silverstack	414*	NOASSERTION	2026-12-24	Pomfort Silverstack is on-set data management software for
+  harold-online1663/filmlight-baselight-editions	394*	NOASSERTION	2026-12-24	Filmlight Baselight Editions; colour grading and finishing
+  xm6018924/BSAI-ComfyUI-H3-Film-Factory	16*	MIT	2026-12-25	Complete film production toolkit for MiniMax H3: asset lib
+  viictorgarza/VAUTEXDashboard	4*	NONE	2026-06-25	VAUTEX Films Production Management
+  zouchengji1129-dev/Professional-Film-Television-Production-Management-Platform	2*	MIT	2026-12-16	专业影视制作工作台：本地优先的影视与短剧制作管理台，支持项目管理、排期、资产与团队协作。
+
+QUERY: OpenShotDesigner  total=2
+  koosoli/OpenShotDesigner	67*	NOASSERTION	2026-12-24	A free, open-source production planning suite for director
+  mmartincic/openshotdesigner-selfhost	2*	NOASSERTION	2026-10-08	
+

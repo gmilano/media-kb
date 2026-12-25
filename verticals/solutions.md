@@ -7201,3 +7201,69 @@ checksum — it is a statement about which optional appendix the packager pasted
   **In the plane's best data model, the performer's availability is not what "availability"
   means.** **`140-P4` HIT twice over** — in this KB (`avail` = the distribution avail of
   `Pass 16`, 447 local mentions, **0** about a performer) and inside the plane's repositories.
+
+---
+
+## Pass 141 (2026-12-25) — 🥇🥇🥇 **the vertical platform for the voucher is a CHURCH CRM, and this pass stopped asserting that and ran it**
+
+`Pattern 392` step 2 named **`ChurchCRM/CRM`** as the base for the background-performer
+engagement record on the strength of a description — *"it already models people, families,
+groups, volunteers and events, which is a background holding area with the nouns renamed."*
+**Pass 141 cloned it and loaded its schema.** The description was right about the nouns and
+**wrong about the depth, in the platform's favour.**
+
+### The platform, verified
+
+| Platform | Repo | Licence (read) | Stars | Last push | Tables | What it really is for this plane |
+|---|---|---|---|---|---|---|
+| **ChurchCRM** | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | **MIT**, 1,076 B, grant verb confirmed | 1,029★ | pushed daily (clone taken 2026-12-25) | **87** (90 `CREATE TABLE` matches, 3 of them prose false-positives) | 🥇 **An 18-table volunteer scheduling subsystem that models the BOOKING LIFECYCLE** — not a roster with renamed nouns |
+| **OpenCATS** | [opencats/OpenCATS](https://github.com/opencats/OpenCATS) | 🔴 **DUAL: MPL-2.0 + CATS Public License 1.1a** (declared in line 1 of `master/LICENSE.md`) | 803★ | — | — | `Pattern 392` step 1's base. **Re-graded this pass; see `repos/foundations.md`** |
+| **Open Shot Designer** | [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 🔴 **BESPOKE**, 35,809 B, MIT verb absent | 67★ | 2026-12-24 | — | The only actively-developed production-planning suite with scheduling + call sheets. **Not verifiable as permissive** |
+| **openframe** | [kazim-45/openframe](https://github.com/kazim-45/openframe) | **MIT**, 1,067 B | 7★ | 2026-10-22 | — | Pre-production suite. **The entire verified-permissive tier of this layer, at seven stars** |
+
+### 🥇🥇🥇 What ChurchCRM already models, that pass 140 said nothing on GitHub does
+
+Pass 140's headline was *"open source can synthesise a crowd and cannot engage one — nothing at
+any star level under any licence BOOKS one."* **That holds for the craft corpus and is false for
+the substrate.** Read from `src/mysql/install/Install.sql`:
+
+| The booking concept this plane needs | Where ChurchCRM already has it |
+|---|---|
+| avail check → pencil → confirm → release | `volunteer_assignment_vasg.vasg_Status` — `enum('pending','accepted','declined','cancelled','substituted','completed')` |
+| who booked them, and how | `vasg_Source` — `enum('coordinator','self_signup','substitute')`, plus `vasg_AssignedBy_per_ID` |
+| the substitution chain (who replaced whom) | `vasg_Replaces_vasg_ID`, a self-referencing FK |
+| the evidence trail of a performer's answer | `volunteer_response_vrsp` — response, **timestamp** and `vrsp_Channel enum('web','coordinator')` |
+| call time / wrap time | `event_attend.checkin_date` / `checkout_date` |
+| the crowd headcount a scene requires | `volunteer_requirement_vreq.vreq_MinCount` / `vreq_MaxCount` |
+| who is cleared for a tier | `volunteer_qualification_vqal`, with `vqal_GrantedBy_per_ID` |
+
+🥇 **The avail→pencil→confirm cycle, the substitution chain and a timestamped consent-adjacent
+audit trail all exist, under other nouns, in an MIT repository with 1,029 stars that is pushed
+daily.** 🔴 **`140-P5`'s literal limb survives on the craft channel and is overturned on the
+substrate channel — and this KB could not have known that without loading the schema.**
+
+### 🔴 And what it does NOT have, which is the whole commercial point
+
+Measured over the cloned tree: `mileage` **0** hits in PHP and 0 in SQL · `wardrobe` **0 / 0** ·
+`waiver` **0 / 0** · `pay rate` **0 / 0** · `consent` **4 PHP hits, none on-plane, 0 in SQL**.
+
+**`141-P4` HIT.** The platform models **the roster and the day** and holds **nothing** that is a
+*rate basis*, a *bump*, a *wardrobe reference*, a *mileage claim* or a *consent scope*.
+🥇 **Which is the correct division of labour to sell against: the booking half is a solved,
+MIT-licensed, actively-maintained problem, and the EVIDENCE half is the product.**
+
+### What it cost to close the gap — run, not estimated
+
+`compose/code/p141-voucher-build/` (`extract_ddl.py`, `build_voucher.py`, `schema_sqlite.sql`,
+`output.txt`). Real DDL out of the real `Install.sql`, loaded into a real engine with foreign
+keys **ON**, a real engagement inserted, and the voucher produced as a real query result.
+
+**Total DDL to ship the voucher of record on an MIT base: 6 `ALTER TABLE … ADD COLUMN` + 1
+`CREATE TABLE`.** Six of the twelve fields needed nothing at all.
+
+🔴 **The prediction that this needed NO new table is REFUTED, and the reason is structural:**
+`bumps[]` is a **repeating group**, and ChurchCRM's custom-field mechanism
+(`src/ChurchCRM/Service/CustomFieldService.php:695`) executes
+`ALTER TABLE \`$table\` ADD \`$column\` $columnType DEFAULT NULL` — **it adds COLUMNS**. A column
+can hold a scalar; it cannot hold zero-or-more rate lines without fixing N or packing JSON, and
+**the rate line is the thing a payroll auditor checks.** Full account in `Pattern 399`.

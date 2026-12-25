@@ -10,6 +10,49 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 141) — 🥇🥇🥇 **the infrastructure finding is that there is no infrastructure: `call sheet` returns 1,362 repositories and the top five are an iOS bottom sheet, a Termux script pack and a big-O demo**
+
+Infrastructure and platform repos for the **production-management / call-sheet layer**, reached
+because the execution pass needed to know whether `Pattern 392`'s build had an existing home.
+**4 queries, `sort=stars`, counts and leaders recorded so the next pass re-tests rather than
+inherits.**
+
+| Query | Repos | The top of the set — read, not assumed |
+|---|---|---|
+| `call sheet` | **1,362** | 🔴 **Zero on-plane in the top 5.** `Taoviqinvicible/Tools-termux` 615★ ⚠️ **existence UNCONFIRMED — see note**, `jettbrains/-L-` 181★ (a **W3C Strategic Highlights** text dump), `zsergey/Apple-Inspired-Puller` 140★ (*"**Bottom sheet for iOS** that I call puller"*), `ihormalovanyi/SweetCurtain` 116★ (a `CurtainController` sheet framework), `rramatchandran/big-o-performance-java` 87★ |
+| `call sheet production` | **83** | ✅ **The craft appears**: `koosoli/OpenShotDesigner` 67★ (**bespoke licence**, pushed 2026-12-24), `kazim-45/openframe` 7★ (**MIT**, 1,067 B read) |
+| `production management film` | **153** | ⛔ Led by **two redistributions of proprietary software** at 414★ and 394★ (see `agents/top.md`). The permissive entrants are `xm6018924/BSAI-ComfyUI-H3-Film-Factory` 16★ MIT and `zouchengji1129-dev/Professional-Film-Television-Production-Management-Platform` 2★ MIT |
+| `OpenShotDesigner` | 2 | The suite plus one self-host mirror, both NOASSERTION |
+
+⚠️ **One census row could not be verified and is marked rather than published as data.**
+`Taoviqinvicible/Tools-termux` was returned by `search/repositories` with 615★ and a 2018-11-25
+push date, and **no other channel available here confirms it exists**: `git ls-remote` returns
+empty with a non-zero exit, `raw.githubusercontent.com` returns **404 on both `main` and
+`master`**, and `gh api repos/{owner}/{repo}` is refused by this session's repository scope (a
+fact about the session, **not** about the repo). 🔴 **`search/repositories` is not scoped and
+needs no attachment; per-repo API reads are scoped. So the search index can name a repository
+this session cannot verify by any means** — the row is retained only to document the captor, and
+its star count must not be cited. **Added to the shelf for pass 142.**
+
+### 🥇🥇🥇 The token finding, and it INVERTS this KB's own rule
+
+**`call sheet` is a dead token, and both of its words are software terms** — `call` is a function
+call, `sheet` is an **iOS bottom sheet** and a spreadsheet. That is the same intersection-of-two-
+captors shape as pass 140's `background actor` (`background` = CSS/threading, `actor` =
+concurrency model).
+
+🔴 **But the consequence runs the other way, and that is the finding.** `Pattern 387` and
+`Pattern 394` say the *qualified* run is the one to distrust, because the industry word deletes
+the real leader. Here **the qualifier is the only thing that reaches the craft at all**: bare
+`call sheet` has **zero** on-plane repos in its top 5 at 1,362 results, and `call sheet
+production` surfaces both real entrants at 83.
+
+**The discriminant is not bare-versus-qualified.** It is whether the craft appears **anywhere**
+in the bare top-N. If it does, the qualifier can delete it and the bare run is authoritative. If
+it does not, the qualifier cannot delete what was never there — it can only reveal it.
+**That is `Pattern 398`, and it is the first refinement this KB has made to `Pattern 387` that
+changes which run to believe.**
+
 ## 2026-12-25 (pass 140) — 🥇🥇🥇 **the industry word deletes 30 repositories including Disney's own, `OpenCATS` turns out to be MPL-2.0 rather than the NOASSERTION this KB published for three passes, and the licence instrument is precise on every permissive file and blind on all three that constrain a consultancy**
 
 Infrastructure and platform repos for the background-artistry / booking plane.

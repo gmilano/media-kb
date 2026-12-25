@@ -1,0 +1,12 @@
+hpcaitech/Open-Sora
+heygen-com/hyperframes
+mutonby/openshorts
+ChurchCRM/CRM
+opencats/OpenCATS
+AcademySoftwareFoundation/OpenTimelineIO
+AcademySoftwareFoundation/openexr
+Netflix/vmaf
+PKU-YuanGroup/Open-Sora-Plan
+DataAnts-AI/CutScript
+markreidvfx/pyaaf2
+Tencent-Hunyuan/HunyuanVideo

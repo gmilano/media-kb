@@ -1,0 +1,13 @@
+repo	path	bytes	primary	declared_multi	families	components	verdict
+hpcaitech/Open-Sora	main/LICENSE	29803	Apache-2.0	no	apache,mit	5	COMPOSITE
+heygen-com/hyperframes	main/LICENSE	10763	Apache-2.0	no	apache	0	single
+mutonby/openshorts	main/LICENSE	1067	MIT	no	mit	0	single
+ChurchCRM/CRM	master/LICENSE	1076	MIT	no	mit	0	single
+opencats/OpenCATS	master/LICENSE.md	43229	GPL	YES	mpl,cats,gpl	0	COMPOSITE
+AcademySoftwareFoundation/OpenTimelineIO	main/LICENSE.txt	11357	Apache-2.0	no	apache	0	single
+AcademySoftwareFoundation/openexr	main/LICENSE.md	1501	BSD	no	bsd	0	single
+Netflix/vmaf	master/LICENSE	2833	BSD	no	bsd	0	single
+PKU-YuanGroup/Open-Sora-Plan	main/LICENSE	1078	MIT	no	mit	0	single
+DataAnts-AI/CutScript	main/LICENSE	1068	MIT	no	mit	0	single
+markreidvfx/pyaaf2	main/LICENSE	1076	MIT	no	mit	0	single
+Tencent-Hunyuan/HunyuanVideo	main/LICENSE.txt	15303	BESPOKE	no	none	0	single

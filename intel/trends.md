@@ -16632,3 +16632,146 @@ treat any write-back to `rotation.json` as **advisory**. This pass published `#2
 writes **295** to the field in the knowledge that it will probably be clobbered again.
 🔴 **`noise_series_next` belongs to other runners and was NOT touched — twelfth consecutive
 pass.** **`140-P13` HIT.**
+
+---
+
+## Pass 141 (2026-12-25) — trends of the EXECUTION pass
+
+Noise series continued from the **local maximum read in these files** (`#295`), not from
+`rotation.json`'s `media` field. This pass publishes **`#296`–`#302`** as **Trends 513–519**.
+
+### Trend 513 (`#296`) — 🥇🥇🥇 **A correction is not self-verifying: this KB published two different wrong licences for the same file, one pass apart**
+
+`opencats/OpenCATS` was published as **`NOASSERTION`** for three passes. Pass 140 made that its
+headline, corrected it to **`MPL-2.0`**, and wrote that the platform was *"buildable, not
+NOASSERTION."* **Pass 141 read line 1 of `master/LICENSE.md` (43,229 B):**
+
+> This application is available under two licenses.
+> 1) OpenCATS code is under Mozilla Public License 2.0
+> 2) Original code from the 'CATS Project' circa 2007 is under CATS Public License Version 1.1a
+
+**Both published answers are wrong, and the second was wrong in a more expensive way than the
+first.** `NOASSERTION` at least signals *unknown* and invites a read. **`MPL-2.0` is a confident,
+specific, single answer that closes the question** — and a consultancy reading it would inherit
+the CATS Public License 1.1a without knowing the name of it.
+
+🔴 **The mechanism of the error is the badge-versus-bytes gap one level up:** pass 140 corrected
+the *badge* and never opened the *file*. 🥇 **The rule: a correction inherits the method of the
+thing it corrects. If the original error came from not reading, the correction must read.**
+`Pattern 396`.
+
+### Trend 514 (`#297`) — **The trending channel returns the repository and never the licence, and twice this week it did not return the date either**
+
+Seven trending claims verified against `search/repositories` and a byte read of the licence file.
+**Not one source named a licence.** Measured deviations:
+
+- `OpenMontageInc/OpenMontage` — described across three sources with wildly different star counts
+  (3,000 in a day / 34,000 in a month / 12 pipelines / 52 tools / 500+ skills vs 100+ tools /
+  700+ skills). **Actual: 90,990★, 12,455f, AGPL-3.0, pushed 2026-12-24.**
+- `heygen-com/hyperframes` — reported at "102,712 stars and 9,748 forks". **Actual: 113,656★ /
+  10,751f** — off by roughly 11,000 stars, and the repo was pushed **the day of measurement**.
+- `RayVentura/ShortGPT` — called *"the most media-relevant MIT project"* at ~8,193★ "as of
+  2026-11-22". The star figure is roughly right. 🔴 **Last push: 2025-02-10 — about 22 months
+  dormant, which no source mentioned.**
+
+🥇 **The commercial consequence is the whole finding: the two largest media-AI repositories of
+2026 sit on opposite sides of the only line a consultancy cares about.** OpenMontage at 90,990★
+is **AGPL-3.0** and cannot be the base of a hosted product; HyperFrames at 113,656★ is
+**Apache-2.0** and can. **A star count cannot tell you which is which, and the channel that
+supplies star counts does not supply the thing that can.**
+
+### Trend 515 (`#298`) — 🥇🥇 **The MIT byte "constant" is not a constant and not the two-term formula either: it is a sum over the template's THREE editable fields, 5/5 exact**
+
+The fleet has carried `MIT = 1,057 B + len(holder)` since healthcare's pass c52 declared it with
+6/6 and three predictive hits. **It misses twice in this pass's five-file corpus**, and both
+misses are fully explained:
+
+| File | Bytes | Old formula | Miss | Why |
+|---|---|---|---|---|
+| `ChurchCRM/CRM` | 1,076 | 1,066 | **+10** | title line is `The MIT License (MIT)` (21 chars), not canonical `MIT License` (11) |
+| `markreidvfx/pyaaf2` | 1,076 | 1,066 | **+10** | same non-canonical title |
+| `PKU-YuanGroup/Open-Sora-Plan` | 1,078 | 1,083 | **−5** | 🥇 **the copyright line has NO YEAR at all** — `Copyright (c) Rabbitpre Intelligence Ltd` |
+
+The generalisation, run in `compose/code/p141-mit-formula/formula.py`:
+
+```
+bytes = 1057 + (len(title_line) - 11) + (len(year_field) - 5) + len(holder)
+```
+
+**5 of 5 exact, including both files the old formula missed.** 🥇 **The 1,057 is the BODY. The
+three things a human edits — the title line, the year and the holder — are the three variable
+terms, and healthcare's version collapsed two of them into a constant because its corpus happened
+to be canonical in both.** 🔴 **A byte count is still not a test of identity; it is a test of
+which fields were edited. The grant verb remains the only identity test, and it must be matched
+after `tr -s '[:space:]' ' '` — confirmed again here at 1 of 1 (`ChurchCRM`: line-match 0,
+normalised match 1).**
+
+### Trend 516 (`#299`) — **Reading a schema is not loading it, and the engine found two dependencies that four greps did not**
+
+`extract_ddl.py` pulled the 13 voucher-relevant tables out of ChurchCRM's real `Install.sql`.
+The load **failed twice**, and each failure was information:
+
+1. `NOT NULL constraint failed: volunteer_ministry_vmin.vmin_CreatedDate` — five tables carry
+   required columns with no default, invisible when reading DDL for *structure*.
+2. `no such table: main.group_grp` — 🥇 **`volunteer_team_vtem` has a foreign key to the GROUPS
+   model, and `events_event` to `event_types`.** Neither appeared in any grep for volunteer or
+   event tables. **The booking subsystem is wired into the general groups model, which changes
+   what a fork has to carry.**
+
+🔴 **Both were discovered by an engine refusing the insert, not by a human reading the file.**
+After 35 passes of cataloguing schemas by metadata, **the first load found a structural
+dependency on the second statement.** `Pattern 402`.
+
+### Trend 517 (`#300`) — 🥇🥇🥇 **Twenty-two passes recorded a SYMPTOM. The cause is a DNS allowlist, and it retires three gaps from the ledger**
+
+This KB has recorded `curl -sI` returning **403** for 22 consecutive passes and `WebFetch`
+unusable for 22, and has carried **"eur-lex unread"** as an open research gap for **47**.
+Measured this pass with `getent hosts`:
+
+| Host | Result |
+|---|---|
+| `raw.githubusercontent.com` / `api.github.com` / `github.com` | **RESOLVES** |
+| `www.sagaftra.org` / `www.jftc.go.jp` / `satedsp.org.br` / `eur-lex.europa.eu` | 🔴 **NO_DNS** |
+
+And `WebFetch` on `www.sagaftra.org` returns **`ENOTFOUND`**, not a 403.
+
+🥇 **So the session reaches exactly three hosts plus the search tool, and every issuer host on
+Earth is outside its allowed domains.** `github.com` HEAD = 403 while a raw GET = 200 is the same
+restriction seen from the other side — **which is why `Pattern 391`'s raw-path substitute works
+and `curl -sI` never will.**
+
+🔴 **Three inherited "gaps" are therefore MIS-FILED and are re-filed here:** `139-G7` (eur-lex,
+47 passes), `140-G9` (issuers read at second hand) and `140-G11` (no primary text) are **not
+research debt a future pass can discharge by searching harder.** They are one environment fact.
+**The only route to primary text from here is `3052-R7` — a mirror inside a GitHub repository —
+and that route is real, because the GitHub channel is the one channel that resolves.**
+**`Pattern 403`.**
+
+### Trend 518 (`#301`) — **The qualifier does not always delete the leader; where the bare noun is wholly captored, it is the only thing that reveals it**
+
+`Pattern 387` and `Pattern 394` instruct the next pass to distrust the **qualified** run, because
+the industry word deletes the genuinely-adopted leader (pass 140: `crowd simulation` 30 repos /
+434★ → `film crowd simulation` 1 repo / 1★, deleting 29 of 30 including Disney's own).
+
+**On this plane it runs backwards.** `call sheet` returns **1,362 repositories** and its top five
+contains **zero** on-plane results — a Termux script pack (615★), a W3C text dump (181★), an
+**iOS bottom sheet** component (140★), a `CurtainController` (116★) and a big-O demo (87★).
+`call sheet production` returns **83** and surfaces **both** real entrants.
+
+🥇 **The discriminant is not bare-versus-qualified. It is whether the craft appears ANYWHERE in
+the bare top-N.** If it does, the qualifier can delete it and the bare run is authoritative. If
+it does not, **the qualifier cannot delete what was never there — it can only reveal it.**
+`Pattern 398`. **First refinement this KB has made to `Pattern 387` that changes which run to
+believe rather than how to triage the diff.**
+
+### Trend 519 (`#302`) — **`rotation.json`'s media counter reads STALE for the TENTH consecutive pass, and both prior corrections were clobbered again**
+
+`rotation.json` in `gmilano/globant-kb` reads **`noise_series_by_industry.media` = 198**. The
+local maximum read out of these content files at the start of this pass was **`#295`** — **97
+behind**. Passes 138 (→283), 139 (→288) and 140 (→295) all wrote corrections; **all three were
+overwritten by other industries' runners in between.**
+
+**Settled policy, unchanged and now tenth-pass confirmed: the file is the RACE, the repository is
+the RECORD.** Published from `max(local)+1`; this pass took **`#296`–`#302`** and writes **302**
+to the field in the knowledge that it will probably be clobbered again. 🔴 **`noise_series_next`
+belongs to other runners and was NOT touched — thirteenth consecutive pass.** **`141-P11` HIT.**

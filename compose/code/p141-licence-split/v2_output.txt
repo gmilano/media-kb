@@ -1,0 +1,15 @@
+repo                                       path             bytes   primary      multi=declared_multi fam=families               comp=components verdict
+hpcaitech/Open-Sora                        main/LICENSE     29803   Apache-2.0   multi=no   fam=apache,mit             comp=5   COMPOSITE
+heygen-com/hyperframes                     main/LICENSE     10763   Apache-2.0   multi=no   fam=apache                 comp=0   single
+mutonby/openshorts                         main/LICENSE     1067    MIT          multi=no   fam=mit                    comp=0   single
+ChurchCRM/CRM                              master/LICENSE   1076    MIT          multi=no   fam=mit                    comp=0   single
+opencats/OpenCATS                          master/LICENSE.md 43229   GPL          multi=YES  fam=mpl,cats,gpl           comp=0   COMPOSITE
+AcademySoftwareFoundation/OpenTimelineIO   main/LICENSE.txt 11357   Apache-2.0   multi=no   fam=apache                 comp=0   single
+AcademySoftwareFoundation/openexr          main/LICENSE.md  1501    BSD          multi=no   fam=bsd                    comp=0   single
+Netflix/vmaf                               master/LICENSE   2833    BSD          multi=no   fam=bsd                    comp=0   single
+PKU-YuanGroup/Open-Sora-Plan               main/LICENSE     1078    MIT          multi=no   fam=mit                    comp=0   single
+DataAnts-AI/CutScript                      main/LICENSE     1068    MIT          multi=no   fam=mit                    comp=0   single
+markreidvfx/pyaaf2                         main/LICENSE     1076    MIT          multi=no   fam=mit                    comp=0   single
+Tencent-Hunyuan/HunyuanVideo               main/LICENSE.txt 15303   BESPOKE      multi=no   fam=none                   comp=0   single
+
+COMPOSITE: 2 of 12 read

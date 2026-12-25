@@ -20291,3 +20291,272 @@ leaving 1). The other three pairs deleted only noise.
    is shorter, cleaner, and missing the leader (`Trend 502`, `Trend 508`).
 5. **Record both counts either way** (`Pattern 387` step 5), so a later pass can tell a measured
    absence from a qualifier artefact.
+
+---
+
+## Pattern 395 — Read line 1 of the licence file before you budget a per-file provenance audit
+
+**The error this pass paid for.** `Pattern 392` step 1 told the next pass: *"any file inherited
+from the 2007 CATS Project carries the bespoke CATS Public License 1.1a, declared only in that
+file's Exhibit A notice. Run `licence_law7.py --split` over the tree and budget the read."*
+
+**It is not declared only in the per-file notices. It is declared in the first sentence of
+`master/LICENSE.md`.** One `curl` and one `head -1` answered a question that was scoped as a
+tree-wide instrumented audit.
+
+**The recipe, in order, cheapest first:**
+
+1. `curl` the licence file and **print its first three lines**. Dual licensing is almost always
+   announced, because the licensor wants it known.
+2. Match the declaration before counting headers:
+   `grep -iE 'available under (two|three|dual|multiple) licen|dual[- ]licen'`.
+3. **Only then** count licence families, and only then consider walking the tree.
+4. 🔴 **Try `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING` and `COPYING.md` across BOTH `main`
+   and `master`, and RECORD WHICH ONE ANSWERED.** For OpenCATS, `LICENSE` is a **404 on both
+   branches** — only `master/LICENSE.md` exists. **A one-filename probe reports the plane's only
+   adopted ATS as unlicensed, which is the most plausible origin of the `NOASSERTION` this KB
+   published for three passes.**
+
+**Cost of step 1–2: two HTTP requests. Cost of what was specified instead: a tree walk.**
+
+## Pattern 396 — A correction inherits the method of the thing it corrects
+
+`opencats/OpenCATS` was published `NOASSERTION` for three passes. Pass 140 corrected it to
+`MPL-2.0` — **by reading the API badge, which is the same class of evidence that produced the
+original error.** Pass 141 read the file and found two licences.
+
+🔴 **`MPL-2.0` was more dangerous than `NOASSERTION`.** `NOASSERTION` signals *unknown* and
+invites a read; a confident single SPDX identifier **closes the question** and gets copied
+forward into a client deck.
+
+**The rule:** when correcting a published licence, **state the evidence class of the correction**
+— badge, bytes read, or grant verb matched — **in the row itself**. This KB now does: rows carry
+`(10,763 B read)` or `(verb confirmed)` rather than a bare SPDX string. **If the correction's
+evidence class is no stronger than the error's, it is a restatement, not a correction.**
+
+## Pattern 397 — The ~400★ repository that is a redistribution of commercial software
+
+**Third consecutive pass in which the star leader of an on-plane query is not an on-plane
+project.** Pass 140: `safety advisor`'s 291★ leader is a GitHub-docs HTML scrape farm. Pass 141:
+the **two** highest-starred hits for `production management film` are
+`Danicet1993/pomfort-silverstack` (414★) and `harold-online1663/filmlight-baselight-editions`
+(394★) — **Windows redistributions of Pomfort Silverstack and FilmLight Baselight, both
+proprietary products**, both NOASSERTION, both pushed 2026-12-24.
+
+**The signature, checkable in one request:**
+
+1. Repo name is `vendor-product` or `vendor-product-editions` with **no org behind it**.
+2. `README.md` opens with `<h1 align="center">Product Name — marketing tagline for Windows
+   10/11</h1>` followed by **shields.io badges**.
+3. Licence is `NOASSERTION` **and** the product is one you can buy.
+4. Pushed very recently, with a star count that does not match any community footprint.
+
+🔴 **Never cite one. Publish it in `agents/top.md` as a trap with the README quoted**, so the next
+pass does not spend a query rediscovering it. **A star count is a popularity measure, not a
+provenance measure, and on this plane it is now wrong at the top of the set three passes running.**
+
+## Pattern 398 — Which run to believe: ask whether the craft appears anywhere in the BARE top-N
+
+**Refines `Pattern 387` and `Pattern 394`, and inverts their advice on one class of token.**
+
+`Pattern 394` says the qualified run is the one to distrust, because the industry word deletes an
+adopted leader. That is right when the craft **is present** in the bare result. It is **wrong**
+when the bare noun is wholly captored.
+
+| Token | Bare | Craft in bare top-5? | Qualified | Verdict |
+|---|---|---|---|---|
+| `crowd simulation` (pass 140) | 30 repos / 434★ | ✅ yes — `Menge`, `Horde`, `SeExpr` | 1 repo / 1★ | **believe BARE**; the qualifier deleted 29 of 30 |
+| `call sheet` (pass 141) | 1,362 repos | 🔴 **no** — iOS bottom sheet, Termux pack, W3C dump | 83 repos, **both real entrants** | **believe QUALIFIED**; the bare run never held the craft |
+
+**The procedure:**
+
+1. Run bare. **Read the top 5 and classify each as on-plane or captor.**
+2. If ≥1 is on-plane → the bare run is authoritative; treat any qualified run as lossy.
+3. If **0** are on-plane → the qualifier cannot delete the craft, because the craft is not there.
+   **Run qualified and treat it as the only channel.**
+4. **Record both counts and the top-5 classification**, so the next pass can tell a measured
+   absence from a qualifier artefact.
+
+## Pattern 399 — The voucher of record, BUILT: what the twelve fields actually cost on an MIT base
+
+**Supersedes `Pattern 392` step 5 as specification, because it was run.**
+`compose/code/p141-voucher-build/` — real DDL out of ChurchCRM's real `Install.sql`, loaded into
+a real engine with foreign keys **ON**, a real background engagement inserted, the voucher
+produced as a real query result. Full transcript in `output.txt`.
+
+### What already exists — 6 of 12, no modification whatsoever
+
+| Field | Where ChurchCRM already puts it |
+|---|---|
+| `person_ref` | `volunteer_assignment_vasg.vasg_per_ID` → `person_per.per_ID` |
+| `production_ref` | `volunteer_occurrence_vocc.vocc_event_id` → `events_event.event_id` |
+| `shoot_date` | `volunteer_occurrence_vocc.vocc_OccurrenceDate` |
+| `call_time` | `event_attend.checkin_date` |
+| `wrap_time` | `event_attend.checkout_date` |
+| `would_have_hired_count` | `volunteer_requirement_vreq.vreq_MinCount` / `vreq_MaxCount` |
+
+**And the booking lifecycle comes free**: `vasg_Status` is
+`enum('pending','accepted','declined','cancelled','substituted','completed')`, `vasg_Source` is
+`enum('coordinator','self_signup','substitute')`, `vasg_Replaces_vasg_ID` is the substitution
+chain, and `volunteer_response_vrsp` is a timestamped, channelled audit of the performer's answer.
+
+### What it costs to close the rest — measured, not estimated
+
+```sql
+-- 6 scalars, on the ENGAGEMENT not the person: a rate basis and a consent
+-- scope are facts about ONE DAY, not about a human being.
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_Agreement     TEXT;
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_RateBasis     TEXT;
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_RateEffective TEXT;
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_ConsentScope  TEXT;
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_WardrobeRef   TEXT;
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_MileageKm     REAL;
+
+-- 1 table, because `bumps[]` is a REPEATING GROUP and nothing else is
+CREATE TABLE voucher_bump_vbmp (
+  vbmp_ID        INTEGER PRIMARY KEY,
+  vbmp_vasg_ID   INTEGER NOT NULL,
+  vbmp_Kind      TEXT NOT NULL CHECK (vbmp_Kind IN
+                   ('wet_work','wardrobe_change','own_car','smoke','haircut','night','meal_penalty')),
+  vbmp_RateBasis TEXT NOT NULL,
+  vbmp_Qty       REAL NOT NULL DEFAULT 1,
+  vbmp_Notes     TEXT,
+  CONSTRAINT fk_vbmp_assignment FOREIGN KEY (vbmp_vasg_ID)
+    REFERENCES volunteer_assignment_vasg (vasg_ID) ON DELETE CASCADE
+);
+```
+
+**Total: 6 columns + 1 table.** Both constraints were exercised against the live database — a bump
+against a non-existent engagement is rejected (`FOREIGN KEY constraint failed`) and
+`vbmp_Kind='not_a_bump'` is rejected (`CHECK constraint failed`).
+
+### 🔴 Why the new table is unavoidable, which is the finding
+
+**ChurchCRM's custom-field mechanism is real and it is DDL.**
+`src/ChurchCRM/Service/CustomFieldService.php:695` executes
+
+```php
+$connection->exec("ALTER TABLE `$table` ADD `$column` $columnType DEFAULT NULL");
+```
+
+and `person_custom` ships with **exactly one column, `per_ID`**, and no value columns at all —
+confirmed against the loaded schema. **So a "custom field" in ChurchCRM is a COLUMN, created at
+runtime.** It carries a scalar, and eleven of the twelve fields are scalars.
+
+`bumps[]` is not. A background day carries **zero-or-more** bumps, each with its own rate line.
+A column can only hold that by fixing N (`bump_1..bump_N`, losing the rate line) or packing JSON
+(making the rate line unqueryable) — **and the rate line is precisely what a payroll auditor
+checks.** Both options defeat the artefact's purpose, which is **evidence**.
+
+### 🥇 And no money is stored anywhere
+
+The record holds a **rate BASIS and an effective DATE** — `schedule_x.general_background.day @
+2026-07-01` — and not one currency amount. That was `Pattern 392`'s own requirement and
+`141-P12` now justifies it with measurement: **four regions express the day in four different
+units** (a day, a ten-hour day, a zero, and a per-engagement *bolo* or *piso*). **A number in
+this field would be wrong in three regions on the day it was written.**
+
+## Pattern 400 — Add `scan_notice_at`: the duty North America attaches to BOOKING, not to footage
+
+The one field `Pattern 392`'s twelve did not anticipate. SAG-AFTRA's own FAQ: a producer wanting
+to scan a background actor for a digital replica must give notice **at least 48 hours in
+advance, or at hiring if that is less than 48 hours**. 🔴 *(SECONDARY grade — `sagaftra.org` is
+DNS-unreachable from this session; see `Pattern 403`.)*
+
+**It is a timestamped duty measured against another timestamp**, so it is a field and a
+constraint, not a note:
+
+```sql
+ALTER TABLE volunteer_assignment_vasg ADD COLUMN vasg_ScanNoticeAt TEXT;
+-- the test a distributor's auditor runs:
+--   scan occurred  AND  (shoot_date - vasg_ScanNoticeAt) < 48h
+--   AND vasg_ScanNoticeAt > vasg_AssignedDate   -- i.e. notice was NOT given at hiring
+-- => the clause was not satisfied.
+```
+
+🥇 **Wire it to `vasg_AssignedDate`, which already exists**, because the "or at hiring" limb makes
+the hiring moment the alternative anchor. **Two timestamps the base already has plus one new one
+make the clause machine-checkable.** Pair with `vasg_ConsentScope` and
+`vreq_MinCount` — *"a replica may not be used to avoid the background coverage numbers"* — and the
+three clauses North America actually bargained are all queryable off one engagement row.
+
+## Pattern 401 — Probe per STATE, not per country, and never per region
+
+Pass 139: LATAM = Brazil. Pass 140: LATAM = Argentina, and it concluded *"the region is never
+'LATAM' — it is whichever single country the probe happened to reach."* **Pass 141 measures that
+the same error repeats one level down.**
+
+In Brazil the background day is priced by **state union**, and the prices are not close:
+
+| Issuer | Instrument | Price |
+|---|---|---|
+| SATED-SC | Tabela de Piso Salarial 2026 | **R$ 295,40** *figuração* 🔴 scope excludes general audiovisual |
+| SATED-SP | Convenção Coletiva 2026–2027 (cinema, TV/streaming, internet) | **cachê teste R$ 100** / R$ 120 publicidade |
+| SATED-RJ | Convenção Coletiva 2025/2026 | **cachê teste R$ 87,62** |
+| SATED-RS | *Valores de Cachê Teste* | e.g. R$ 130,00 (sung voice ≤60s / dubbing) |
+
+**More than 3× spread on adjacent instruments with different scopes.**
+
+**The recipe:** (1) identify the **state** the shoot is in, not the country; (2) find that
+state's society; (3) read the convention's **annexe**, where the figuração table lives, not the
+summary; (4) **record the scope clause** — SATED-SC's R$ 295,40 covers theatrical spectacles,
+advertising films and out-door, **not general audiovisual**, and quoting it as Brazil's
+audiovisual rate would be wrong by category rather than by amount.
+
+🔴 **And check the craft word before the probe.** Querying *extras* with *convenio* and *tarifas*
+returns **`horas extra`** — Ley Federal del Trabajo overtime calculators. **In Spanish the
+plane's own English word means OVERTIME.** Use *figurante* (ES) and *figuração* (PT).
+
+## Pattern 402 — Load the schema; do not read it
+
+**The instrument lesson of the execution pass.** Four greps over ChurchCRM's `Install.sql`
+established the table list, the booking enums and the custom-field mechanism. **The load then
+failed twice, and each failure was a fact the greps had not produced:**
+
+1. `NOT NULL constraint failed: volunteer_ministry_vmin.vmin_CreatedDate` — five tables carry
+   required columns with no default. **Invisible when reading DDL for structure.**
+2. `no such table: main.group_grp` — **`volunteer_team_vtem` has a foreign key into the GROUPS
+   model, and `events_event` into `event_types`.** Neither appeared in any grep for volunteer or
+   event tables. **The booking subsystem is wired into the general groups model**, which changes
+   what a fork must carry and what a migration must preserve.
+
+**The recipe:** extract the DDL, **translate it mechanically and PRINT EVERY TRANSFORMATION**
+(`extract_ddl.py` prints all 91 it applied, grouped), load it with referential integrity **ON**,
+and **insert one real row of the actual domain**. 🔴 **Compute the FK closure from the engine's
+refusals, not from a grep** — then re-extract with the dependencies included.
+
+🔴 **Declare the substitution.** This ran on **SQLite, not MySQL**: `enum` became `TEXT` + `CHECK`
+with the domain preserved verbatim, `datetime` became `TEXT`, integer widths collapsed to
+`INTEGER`, and inline `KEY`/`INDEX` lines were dropped as indexes rather than constraints.
+**Every `CHECK` domain and every `FOREIGN KEY` survived, which is what the test depended on. The
+test does not establish that ChurchCRM runs; it establishes what the voucher costs.**
+
+## Pattern 403 — Distinguish an environment limit from a research gap, and stop counting it as a failure
+
+This KB carried **"eur-lex unread"** as an open research gap for **47 consecutive passes**,
+`curl -sI` 403 for **22**, and `WebFetch` unusable for **22**. One command settles all three:
+
+```
+getent hosts raw.githubusercontent.com api.github.com github.com \
+             www.sagaftra.org www.jftc.go.jp satedsp.org.br eur-lex.europa.eu
+```
+
+**The first three resolve. The last four return NO_DNS.** `WebFetch` on `www.sagaftra.org`
+returns **`ENOTFOUND`**, not `403`. **`github.com` HEAD returns 403 while a raw GET returns 200.**
+
+🥇 **So this session reaches the GitHub API, `raw.githubusercontent.com` and the search tool, and
+nothing else. Every issuer host is outside its allowed domains.** That is why `Pattern 391`'s
+raw-path substitute works and `curl -sI` never will, and it is why no pass has ever read a
+primary text.
+
+**The rule, for any KB in this fleet:**
+
+1. **Run the DNS probe once per pass** before recording a sourcing gap.
+2. If the issuer host does not resolve, record it as an **environment limit**, not as research
+   debt — and **stop incrementing a consecutive-pass counter against it**, because the counter
+   implies an effort that could succeed.
+3. The only remaining route to primary text is **`3052-R7`: a mirror inside a GitHub repository**,
+   and that route is live precisely because the GitHub channel is the channel that resolves.
+   **Probe `search/code` for the instrument's identifier before declaring it unreachable.**
+4. 🔴 **Say which hosts were probed.** An unprobed host recorded as unreachable is the same
+   manufactured absence as a one-filename licence probe (`Pattern 395` step 4).

@@ -9,6 +9,43 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 141) — 🥇🥇🥇 **the trending channel named the right repositories and not one licence, and the licence is the entire commercial answer: the most-starred agentic video system of 2026 is AGPL-3.0 and the second is Apache-2.0**
+
+**This pass did not census the agent layer** — it took the pass-140 shelf's debt 1 (*BUILD
+SOMETHING*) and spent itself on execution. What it did do is **verify every repository the
+trending channel named**, because the channel's numbers were not survivable.
+
+**7 queries run against `search/repositories`; 12 licence files fetched and read by bytes.**
+
+| What the search channel said | What the API and the licence file say |
+|---|---|
+| "OpenMontage, the trending agentic video system — 3,000 stars in a day / 34,000 in a month / 12 pipelines / 52 tools / 500+ skills" (sources disagreed with each other) | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — **90,990★ / 12,455f**, pushed **2026-12-24**, and 🔴 **AGPL-3.0** (34,523 B, read). **The channel never mentioned the licence** |
+| "HyperFrames reached 102,712 stars and 9,748 forks after a surge on 2026-12-14" | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — **113,656★ / 10,751f**, pushed **2026-12-25**, **Apache-2.0** (10,763 B, no-appendix variant). **Off by ~11,000 stars and already stale** |
+| "ShortGPT, the most media-relevant MIT project, ~8,193★ as of 2026-11-22" | [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) — 8,291★ **MIT**, last push 🔴 **2025-02-10**. Star count roughly right; **~22 months dormant, which the channel did not say** |
+| "OpenShorts, self-hosted AI video automation" | [mutonby/openshorts](https://github.com/mutonby/openshorts) — **10,837★ MIT** (1,067 B), pushed 2026-12-23. ✅ **Confirmed and buildable** |
+| "Open-Sora, ~29.9k stars" | [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) — 30,014★, but pushed **2026-04-09** (8 months stale) and its LICENSE is **COMPOSITE** (bundles OpenAI CLIP under MIT) |
+| "CutScript, open-source AI text-based video editor" | [DataAnts-AI/CutScript](https://github.com/DataAnts-AI/CutScript) — **282★ MIT**, pushed 2026-03-06. Real, permissive, far smaller than implied |
+| "LudwigKienle/ai-video-production-editor, a local AI filmmaking studio" | 229★ and 🔴 **GPL-3.0**, not permissive. Alongside it `tin2tin/Pallaidium` 1,578★ **GPL-3.0** |
+
+🥇🥇🥇 **The pattern across all seven: the channel returns the repository and never the licence,
+and the licence is where the commercial answer lives.** The two biggest media-AI repositories of
+2026 sit on opposite sides of the only line that matters to a consultancy — **OpenMontage at
+90,990★ is AGPL-3.0 and cannot be the base of a hosted product** (`Pattern 392` step 4, now
+tested against the plane's largest repo instead of its analogues), **while HyperFrames at
+113,656★ is Apache-2.0 and can.**
+
+🔴 **Name pollution on the leader:** three of the next four `openmontage` hits are mirrors and
+forks — `charliewwdev/OpenMontage` (138★, AGPL-3.0), `deenojo/OpenMontage` (25★, *"Mirror of
+https://github.com/calesthio/OpenMontage"*), and `47thtechcorner/RayCodes_OpenMontage` (87★,
+**no licence file**). **A fork of an AGPL project is still AGPL; a fork with no licence file
+grants nothing at all.**
+
+⛔ **And the two highest-starred hits for `production management film` are redistributions of
+proprietary software** — `Danicet1993/pomfort-silverstack` (414★) and
+`harold-online1663/filmlight-baselight-editions` (394★), both pushed 2026-12-24, both
+NOASSERTION, both shipping a Windows build of a commercial product. **Published in
+`agents/top.md` as traps, cited as findings nowhere.**
+
 ## 2026-12-25 (pass 140) — 🥇🥇🥇 **the agent channel returns the general agent-harness floor on this plane and nothing else, while the craft's one real artefact is a 0★ Apache-2.0 skills corpus whose casting skill has redefined casting as ANTHROPOMETRY**
 
 Agents for the background-artistry / booking plane. **12 repositories censused: 12/12 licence

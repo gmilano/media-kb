@@ -1,0 +1,13 @@
+repo	bytes	primary	apache_hdrs	mit_hdrs	bsd	gpl	cc	components	verdict
+hpcaitech/Open-Sora	29803	Apache-2.0	4	1	0	0	0	5	COMPOSITE
+heygen-com/hyperframes	10763	Apache-2.0	1	0	0	0	0	0	single
+mutonby/openshorts	1067	MIT	0	1	0	0	0	0	single
+ChurchCRM/CRM	1076	MIT	0	0	0	0	0	0	single
+opencats/OpenCATS	43229	UNKNOWN	0	0	0	0	0	0	single
+AcademySoftwareFoundation/OpenTimelineIO	11357	Apache-2.0	1	0	0	0	0	0	single
+AcademySoftwareFoundation/openexr	1501	UNKNOWN	0	0	1	0	0	0	single
+Netflix/vmaf	2833	UNKNOWN	0	0	1	0	0	0	single
+PKU-YuanGroup/Open-Sora-Plan	1078	MIT	0	1	0	0	0	0	single
+DataAnts-AI/CutScript	1068	MIT	0	1	0	0	0	0	single
+markreidvfx/pyaaf2	1076	MIT	0	0	0	0	0	0	single
+Tencent-Hunyuan/HunyuanVideo	15303	UNKNOWN	0	0	0	0	0	0	single

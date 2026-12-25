@@ -29713,3 +29713,190 @@ would-have-hired headcount in the North American clause actually gets decided.**
   pass), `138-G5` (Mexico's commencement, 5th pass), and **`G66-7` EXECUTION DEBT — 35th
   consecutive pass: nothing deployed or tested against a real system; everything catalogued by
   bytes, metadata and read files.**
+
+---
+
+## Opportunities by region — pass 141 (2026-12-25): the EXECUTION pass, **and the first pass in 22 that can say WHY no primary text has ever been read — it is not a research gap, it is a DNS allowlist**
+
+Sealed in `compose/predictions_pass141.md` (**6,028 B, `sha256-12 c82816ec5a83`**, commit
+`ceba537`), pushed before the first web search.
+
+🔴 **Grading, per `Pattern 385`: every instrument below was read through search-result quotation,
+not at its issuing host.** And this pass finally measured the reason. `getent hosts` returns:
+
+| Host | Resolves in this session? |
+|---|---|
+| `raw.githubusercontent.com`, `api.github.com`, `github.com` | ✅ **yes** |
+| `www.sagaftra.org` | 🔴 **NO_DNS** |
+| `www.jftc.go.jp` | 🔴 **NO_DNS** |
+| `satedsp.org.br` | 🔴 **NO_DNS** |
+| `eur-lex.europa.eu` | 🔴 **NO_DNS** |
+
+🥇🥇🥇 **So "no primary text read, 22nd consecutive pass" and "eur-lex unread, 47th consecutive
+pass" are NOT research failures and no future pass can close them by trying harder.** The
+session reaches the GitHub API, `raw.githubusercontent.com` and the search tool; **every issuer
+host is outside its allowed domains.** `curl -sI` returning 403 on `github.com` while a raw GET
+returns 200 is the same fact seen from the other side. **This retires three inherited gaps from
+the ledger as mis-filed and converts them into one environment statement — `Trend 517`.**
+🔴 **Do not put a rate below into a client budget. Use it to size the opportunity, then buy the
+current rate card from the issuer on a network that can reach them.**
+
+### 🥇🥇🥇 The structural finding that places every region
+
+Pass 137 found four regions excluding the deliverable by carve-out. Pass 140 found four regions
+governed by a collective agreement with a published day rate. **Pass 141 adds the fifth
+jurisdiction and it completes the shape in the least convenient way: Japan HAS an instrument, it
+took effect this year, and it excludes the background performer BY NAME.**
+
+| Region | The booking-time duty, measured this pass | Unit the money is expressed in |
+|---|---|---|
+| **North America** | **48 hours' notice before scanning** a background actor — *"or at hiring if that is less than 48 hours"* | **$/day** (Schedule X) |
+| **EMEA** | **EU AI Act Art. 50** transparency and marking on synthetic output | **£/10-hour day**, **€/day** |
+| **APAC** | 🔴 **Written contract before shooting — エキストラは除く (extras excluded)** | 🔴 **frequently ¥0** (JP); worker status (KR) |
+| **LATAM** | Collective conventions by medium | **R$/piso**, **R$/cachê teste**, **$/bolo** |
+
+🥇 **Four regions, four different rate bases, four different UNITS — a day, a ten-hour day, a
+zero and a per-engagement *bolo* or *piso*. `141-P12` HIT: the `rate_basis` field cannot carry a
+number in any region, only a formula and an effective date.** That is no longer `Pattern 392`'s
+assumption; it is measured across four regions and now enforced in running code.
+
+### North America
+
+**The duty is fixed at BOOKING TIME, which is exactly where the voucher sits.** SAG-AFTRA's own
+FAQ states that a producer wanting to scan a background actor to create a digital replica must
+give notice **at least 48 hours in advance, or at hiring if that is less than 48 hours**, and
+that consent is generally required for motion-picture use unless the photography or soundtrack
+remains substantially scripted, performed or recorded. The 2024 contract bulletin adds that
+producers **cannot use a digital replica to avoid the background coverage numbers** — required
+headcounts must still be filled by humans.
+
+🥇 **Both duties are facts about the engagement, not the footage, and both now have a field:**
+this pass's build carries `vasg_ConsentScope` and the headcount already existed as
+`vreq_MinCount`. **A `scan_notice_at` timestamp is the one field the 48-hour rule adds that
+`Pattern 392`'s original twelve did not anticipate — see `Pattern 400`.**
+
+Enforcement is **negotiation and arbitration**, not a regulator: studios must notify SAG-AFTRA
+each time a synthetic performer is created, and the union may then bargain compensation. The
+four-year deal was ratified by **91.4%** of those voting and carries **no strike rights over AI
+until 2030**. A **tentative 2026 Television Animation Agreement** was reported in November 2026.
+🔴 **Confirms `Pattern 392`'s commercial read: in North America this is a contract-performance
+and provenance product, not a compliance product.**
+
+Market context, graded as vendor/consultancy estimate: Netflix disclosed that roughly **300
+titles touched generative-AI workflows in H1 2026 alone**, and Google took a **$75M stake in A24
+in June 2026** to co-develop AI filmmaking tools. **Those are the buyers for a provenance record.**
+
+### EMEA
+
+**The obligation is statutory here, and the broadcasters are fighting its scope.** The EU AI
+Act's **Article 50** transparency rules apply from **2026-08-02** on the AI-Omnibus-amended
+timeline, with a machine-readable marking deadline for existing systems following it. 🔴 **Date
+conflict, declared and unresolved:** a European Audiovisual Observatory note refers to a Council
+revision approved **2026-06-29** and to updated Article 50 requirements by **2026-12-02**. **The
+two cannot be reconciled from secondary sources and the primary text is DNS-unreachable.**
+
+🥇 **The useful structural fact for a consultancy:** businesses that only *passively disseminate*
+content — which can include broadcasters — **are generally not "deployers"** under the Act,
+though they are encouraged to preserve labels applied upstream. **So the labelling duty lands on
+the producer, and the broadcaster's job becomes not DESTROYING provenance in transit.** That is a
+pipeline-integrity requirement, and it is the same artefact as the voucher pointed downstream.
+
+In **June 2026** the **EBU** and private-broadcaster group **ACT** wrote to the Commission
+objecting that the draft Article 50 guidelines define deepfakes so broadly that broadcasters
+would label large volumes of non-deceptive content. The **EACA** has published a practitioner
+guide for advertisers. Background rates on this plane stand where pass 140 left them: **UK
+£114.39 + £13.81 holiday = £128.20** per 10-hour day; **Spain €59.00/day** plus €9.67 special-day.
+
+### APAC
+
+🥇🥇🥇 **`140-G6` IS CLOSED, and the answer reverses two passes of reading.** Pass 139 and pass
+140 both concluded that Japan answers with *no instrument*. **Probed in Japanese, Japan answers
+with four.**
+
+1. **公正取引委員会 / 内閣官房 — 実演家等と芸能事務所、放送事業者等及びレコード会社との取引の適正化に関する指針.**
+   Amended **令和7年9月30日**, in force **令和8年1月1日 = 2026-01-01**. For dramas, a written
+   contract must be exchanged **before shooting begins** for performers including supporting
+   roles — 🔴 **「エキストラは除く」, extras expressly excluded.**
+2. **文化庁 (2022) public-comment record** — a submitted comment asks whether the custom of
+   **unpaid extras** violates the Labour Standards Act and calls for explicit rules on hourly
+   pay and breaks. 🔴 **A public comment, not an administrative finding. Graded as such.**
+3. **文化庁 (2015) research report** — extras fall outside individual contracts, **but 日本俳優連合
+   holds a 団体協約 (collective agreement) with NHK** covering accident compensation.
+4. **日本俳優連合 — 音声に関する生成AI利用ガイドライン Ver 1.0, 全22条, published 2026-10-15**,
+   requiring **written consent from the performer at each stage** and appropriate compensation.
+
+🥇 **So Japan's shape is: a state instrument that excludes the extra by name, and a private
+association that covers them by agreement.** This is pass 139's "the issuer is a private
+association, not a legislature" finding reproduced in the one region that appeared to have
+nothing — **and the appearance of nothing was an artefact of searching in English. `141-P8` HIT.**
+
+**South Korea:** the **AI Framework Act** took effect **January 2026** — risk-based, with extra
+obligations on generative AI, **extraterritorial reach** over activities abroad affecting the
+Korean market, and mandatory labelling of synthetic media. 2026 copyright guidelines state that
+**storing works during model training constitutes reproduction in principle**. 🔴 **Date conflict
+declared: one source gives 21 January 2025 for the Act; the others give 2026.** Industry voices
+say the law has not caught up with generative AI in film and that likeness questions remain open.
+
+**China — the region's real number, and it is enormous.** AI-generated-content labelling measures
+took effect **September 2025**. Reportedly about **122,000 of roughly 128,000 short dramas
+released in Q1 2026 were made with AI**. 🔴 *Single-sourced, graded SECONDARY, and the ratio is
+extraordinary enough that it must be re-measured.* In **March 2026** bloggers accused an AI
+short-drama series of using their **facial features and costumes without consent**.
+🥇 **That is the voucher thesis stated by the market itself: an AI production industry operating
+at six-figure volume with a live consent dispute and no engagement record.**
+
+### LATAM
+
+🥇🥇🥇 **LATAM is not one country. In Brazil it is not even one union — it is FOUR, at four
+different prices, and the KB's rule "probe per country, per society" is still too coarse.**
+
+| Issuer | Instrument | The published price |
+|---|---|---|
+| **SATED-SC** | Tabela de Piso Salarial 2026 — ARTÍSTICA | **R$ 295,40** for *figuração* 🔴 **scope: theatrical spectacles, advertising films and out-door — NOT general audiovisual** |
+| **SATED-SP** | Convenção Coletiva 2026–2027, covering cinema, TV/streaming and internet | **cachê teste minimum R$ 100** (audiovisual) / **R$ 120** (publicidade) |
+| **SATED-RJ** | Convenção Coletiva de Trabalho **2025/2026** (registered) | **cachê teste R$ 87,62** |
+| **SATED-RS** | *Valores de Cachê Teste* table | e.g. **R$ 130,00** for sung voice up to 60s / dubbing 🔴 *(document date unclear)* |
+
+**Mexico (ANDA) returned NOTHING on background rates.** The only 2026 ANDA material reachable is
+a member-discount page. 🔴 **`141-P9` SPLIT: the "≥2 countries answer" limb FAILS — only Brazil
+answered — but the reason is sharper than the prediction.** Argentina (pass 140: **$190,706 per
+*bolo***, SUTEP convenios 137/75, 524/07, 802/23) and Brazil together make the regional picture,
+and **within Brazil the price of a day of figuração varies by STATE by more than 3×** — R$ 87,62
+to R$ 295,40 on adjacent instruments with different scopes.
+
+🥇 **The rule this replaces:** pass 140 wrote *"the region is never LATAM — it is whichever
+single country the probe happened to reach."* **Pass 141 measures that the same is true one level
+down: it is never 'Brazil', it is whichever SATED the probe reached.** A rate card for a LATAM
+engagement is a **state-level** artefact. **`Pattern 401`.**
+
+🔴 **And the Spanish probe produced the pass's cheapest captor:** querying *extras* alongside
+*convenio* and *tarifas* returns **`horas extra`** — overtime-hour calculators under the Ley
+Federal del Trabajo — not background performers. **In Spanish the plane's own English word means
+OVERTIME.** The craft words are *figurante* (ES) and *figuração* (PT). **Added to the unusable-
+token list.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`141-G4` — no primary text was read, 22nd consecutive pass, and now explained:** every
+  issuer host above is **DNS-blocked in this session**. SAG-AFTRA, the JFTC, the SATEDs and
+  eur-lex all publish; **none is reachable from here.** `WebFetch` on `www.sagaftra.org` returns
+  `ENOTFOUND`, not a 403. **This is an environment limit and is recorded as one.**
+- **`141-G5` — `eur-lex.europa.eu` does not resolve.** The 47-pass "eur-lex unread" gap is
+  hereby **re-filed from research debt to environment limit.** 🔴 **It should stop being counted
+  as a pass-over-pass failure; the only route is `3052-R7` (a mirror inside a GitHub repo).**
+- **`141-G6` — Mexico (ANDA) and Colombia and Chile returned nothing on background rates.**
+  Mexico was probed; Colombia and Chile were **not**, and that is stated so it is not read as
+  coverage.
+- **`141-G7` — two date conflicts are unresolved**: EU AI Act Art. 50 (2026-08-02 vs a
+  2026-12-02 requirement date) and Korea's AI Framework Act (Jan 2026 vs 21 Jan 2025).
+  **Both need the primary text, which is unreachable.**
+- **`141-G8` — China's "122,000 of 128,000 Q1 2026 short dramas" is SINGLE-SOURCED.** The most
+  commercially significant number in this pass is the least corroborated. **Re-measure.**
+- **`141-G9` — the SATED-SP figuração annexe was not reached.** The convention is reported;
+  **the figuração table itself sits in an annexe that did not surface.** The R$ 295,40 figure is
+  SATED-**SC** and its scope excludes general audiovisual. 🔴 **Do not quote it as Brazil's
+  audiovisual figuração rate.**
+- **Inherited and still open:** `139-G8` (GEMA v Suno date still disputed), `136-G1` (Rome
+  Convention / WPPT, 6th pass), `138-G5` (Mexico's commencement, 6th pass). 🥇 **`G66-7`
+  EXECUTION DEBT — DISCHARGED AT PASS 141 after 35 consecutive passes.** See
+  `compose/code/p141-voucher-build/output.txt`.

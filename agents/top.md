@@ -12435,3 +12435,64 @@ record.**
 books a background performer or models a voucher.** The guard limb is **REFUTED**: a permissive
 ≥10★ tier on this plane does exist (`Menge` 157★ Apache-2.0, `Horde` 112★ MIT). **It is entirely
 on the substitution side, which is a finding and not a rescue.**
+
+---
+
+## Pass 141 (2026-12-25) — the EXECUTION pass: the agent layer is not censused, it is **BUILT AGAINST**
+
+This pass took **debt 1** from `compose/predictions_pass140_scored.md` instead of a craft tier, so
+this file gains no craft census. What it gains is the **licence-verified** set of repos that the
+build actually touched or that the trending channel named, each read by bytes through
+`Pattern 391`'s raw-GET substitute (`curl -sI` is 403 for the **22nd** pass — see `Trend 517`).
+
+🔴 **Rows already published by earlier passes are not repeated here.** `OpenMontageInc/OpenMontage`,
+`heygen-com/hyperframes`, `mutonby/openshorts` and `hpcaitech/Open-Sora` are already in this file;
+two of them are **re-graded** below rather than re-listed.
+
+### New rows — verified 2026-12-25 by `search/repositories` + a read of the licence file
+
+| Agent / tool | Repo | Licence (read, not badged) | Stars / forks | Last push | What it is |
+|---|---|---|---|---|---|
+| openframe | [kazim-45/openframe](https://github.com/kazim-45/openframe) | **MIT** (1,067 B; verb confirmed after `tr -s` normalisation) | 7★ / 0f | 2026-10-22 | *"Pre-production suite for filmmakers. Storyboard, shot list…"* — 🥇 **the only VERIFIED-MIT pre-production suite this KB has found on the production-management layer.** 7 stars, and it is the whole permissive tier |
+| CutScript | [DataAnts-AI/CutScript](https://github.com/DataAnts-AI/CutScript) | **MIT** (1,068 B, byte-exact to formula) | 282★ / 52f | 2026-03-06 | Text-based AI video editor — edit video by editing the transcript. Permissive and real, but **9 months without a push** |
+| rendiv | [thecodacus/rendiv](https://github.com/thecodacus/rendiv) | **Apache-2.0** | 170★ / 33f | 2026-09-28 | *"The video editor built for AI. Create videos with React + TypeScript"* — programmable timeline, permissive |
+| ShortGPT | [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | **MIT** | 8,291★ / 1,210f | 🔴 **2025-02-10** | The search channel named this *"the most media-relevant MIT project"* at ~8,193★ "as of 2026-11-22". The star count was roughly right; **what it never said is that the repo has not been pushed in ~22 months.** See `Trend 514` |
+| Open-Sora-Plan | [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | **MIT** (1,078 B — and the **only MIT file in this pass's corpus with NO YEAR** in its copyright line) | 12,213★ / 1,074f | 2026-11-18 | T2V reproduction effort. Its licence file is the measurement that generalised the MIT byte formula — `Trend 515` |
+| Open Shot Designer | [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 🔴 **BESPOKE — 35,809 B, first line `Open Shot Designer`, MIT grant verb ABSENT** (API says `NOASSERTION`) | 67★ / 10f | 2026-12-24 | The one production-planning suite (scheduling + call sheets) the search channel could name. **Actively pushed yesterday, and NOT verifiable as permissive.** Read it, do not build on it |
+
+### ⛔ Two rows at ~400★ that are NOT findings, published so the next pass does not promote them
+
+| Repo | Stars | Licence | What it actually is |
+|---|---|---|---|
+| [Danicet1993/pomfort-silverstack](https://github.com/Danicet1993/pomfort-silverstack) | 414★ | NOASSERTION | 🔴 **A repackaged Windows build of Pomfort Silverstack, a PROPRIETARY on-set data-management product.** README: *"Pomfort Silverstack – On-Set Footage Backup and Verification for Windows 10/11"*, shields badges, pushed 2026-12-24 |
+| [harold-online1663/filmlight-baselight-editions](https://github.com/harold-online1663/filmlight-baselight-editions) | 394★ | NOASSERTION | 🔴 **Same shape for FilmLight Baselight**, a proprietary grading system: *"Scene-Referred Colour Grading Plugin on Windows 10/11"*, pushed 2026-12-24 |
+
+🥇 **These are the two highest-starred results for `production management film`, and both are
+redistributions of commercial software.** Pass 140 found a **291★ GitHub-docs scrape farm**
+leading `safety advisor`; **the shape repeats, and it now has a name — see `Pattern 397`.**
+🔴 **Neither is cited anywhere else in this KB and neither may be.**
+
+### Re-grades of rows this KB already publishes
+
+- 🥇🥇🥇 **`opencats/OpenCATS` — published as `NOASSERTION`, corrected by pass 140 to `MPL-2.0`,
+  and BOTH are wrong.** Its licence file declares **two licences in its first sentence**. Full
+  measurement in `repos/foundations.md` and `Trend 513`. **The correction was itself incomplete,
+  and it took one pass to catch.**
+- **`hpcaitech/Open-Sora` — published as flat `Apache-2.0`; the file is COMPOSITE.** 29,803 B
+  against a canonical 11,357: four Apache notices plus **OpenAI's CLIP under MIT
+  (`Copyright (c) 2021 OpenAI`)** across a five-item component list. The grant on hpcaitech's own
+  code is unchanged; **the row is incomplete, not wrong.**
+- **`heygen-com/hyperframes` — Apache-2.0 CONFIRMED and now explained.** 10,763 B, and **zero**
+  occurrences of `APPENDIX: How to apply the Apache License`: it is the **no-appendix variant**.
+  594 B short of canonical, operative terms intact. 113,656★ / 10,751f, pushed **2026-12-25**.
+  🔴 **The aggregator that reported "102,712 stars" was wrong by ~11,000 and stale.**
+- **`OpenMontageInc/OpenMontage` — AGPL-3.0 CONFIRMED by byte read** (34,523 B, `GNU AFFERO
+  GENERAL PUBLIC LICENSE`), **90,990★ / 12,455f**, pushed 2026-12-24. 🔴 **The most-starred
+  agentic video system of 2026 is the one a hosted product cannot use** — `Pattern 392` step 4's
+  rule, now confirmed against the plane's biggest repo rather than its analogues. Three of the
+  next four `openmontage` hits are **mirrors and forks** (`charliewwdev` 138★ AGPL-3.0,
+  `deenojo` 25★ *"Mirror of…"*, `47thtechcorner/RayCodes_OpenMontage` 87★ **no licence**).
+
+**Denominator, declared and not inflated:** 6 new rows written, 2 traps published as traps,
+4 existing rows re-graded. **12 licence files were fetched and read by bytes; 12 of 12 answered.**
+Nothing in the tables above is a header, an example or a placeholder.

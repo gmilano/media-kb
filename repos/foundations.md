@@ -13528,3 +13528,93 @@ including every row in the table.** **`140-P2` HIT.**
   craft noun is the intersection of two captors.**
 - **`140-G3` — `supporting artist`, the UK/Equity term, is unusable on the repo channel:**
   942 repositories, headed by a Tidal downloader at 749★ that *"supports artists"*.
+
+---
+
+## Pass 141 (2026-12-25) — 🥇🥇🥇 **the base this KB tells clients to build on declares TWO licences in its first sentence, and this KB has now published two different wrong answers about it**
+
+Pass 141 is the **execution** pass (debt 1 of the pass-140 shelf), so this file gains no craft
+census. It gains the **licence re-audit of the bases this KB names as starting points** — debt 2
+— and that audit produced the sharpest licence result in this KB's history.
+
+### The instrument, and its scope, declared before the result
+
+`compose/code/p141-licence-split/split_audit_v2.sh`, run over
+`compose/code/p141-licence-split/scope.txt`. 🔴 **Scope is 12 repositories, not the 921 distinct
+repos in `verticals/solutions.md` nor the 4,091 across all eight content files.** The 12 are the
+bases this KB actually tells an engagement to start from, plus the four rows the trending channel
+named this week. **A 12-row audit is not "every platform row" and is not reported as one.**
+
+Method: fetch `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `COPYING.md` across `main` and
+`master`, **record which path answered**, then read the declaration before counting headers.
+
+### The result
+
+| Repo | Path that answered | Bytes | Primary | Declares multiple? | Families present | Verdict |
+|---|---|---|---|---|---|---|
+| [opencats/OpenCATS](https://github.com/opencats/OpenCATS) | 🔴 **`master/LICENSE.md`** | **43,229** | MPL-2.0 | 🥇 **YES, in line 1** | mpl, cats, (gpl named) | **COMPOSITE** |
+| [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) | `main/LICENSE` | 29,803 | Apache-2.0 | no | apache, **mit** | **COMPOSITE** |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `main/LICENSE` | 10,763 | Apache-2.0 | no | apache | single (**no-appendix variant**) |
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | `master/LICENSE` | 1,076 | **MIT** | no | mit | single |
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | `main/LICENSE.txt` | **11,357** | Apache-2.0 | no | apache | single (**the canonical length**) |
+| [AcademySoftwareFoundation/openexr](https://github.com/AcademySoftwareFoundation/openexr) | `main/LICENSE.md` | 1,501 | BSD | no | bsd | single |
+| [Netflix/vmaf](https://github.com/Netflix/vmaf) | `master/LICENSE` | 2,833 | BSD | no | bsd | single |
+| [mutonby/openshorts](https://github.com/mutonby/openshorts) | `main/LICENSE` | 1,067 | **MIT** | no | mit | single |
+| [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | `main/LICENSE` | 1,078 | **MIT** | no | mit | single |
+| [DataAnts-AI/CutScript](https://github.com/DataAnts-AI/CutScript) | `main/LICENSE` | 1,068 | **MIT** | no | mit | single |
+| [markreidvfx/pyaaf2](https://github.com/markreidvfx/pyaaf2) | `main/LICENSE` | 1,076 | **MIT** | no | mit | single |
+| [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | `main/LICENSE.txt` | 15,303 | 🔴 **BESPOKE** | no | none matched | single |
+
+**12 of 12 fetched. 2 COMPOSITE. `141-P6` HIT at exactly two, which is the predicted floor and
+not a comfortable margin.**
+
+### 🥇🥇🥇 What OpenCATS actually says
+
+`master/LICENSE.md`, line 1 onward, verbatim:
+
+> This application is available under two licenses.
+>
+>  1) OpenCATS code is under Mozilla Public License 2.0
+>
+>  2) Original code from the 'CATS Project' circa 2007 is under CATS Public License Version 1.1a
+>     (a modified Mozilla Public License)
+
+The file names **CATS Public License nine times** against **Mozilla five**, and `Version 1.1a`
+four times. **The 2007 code is the larger share of the named mentions.**
+
+Three consequences, in order of how much they cost:
+
+1. 🔴 **`Pattern 392` step 1 told the next pass to run a per-file Exhibit A hunt over the tree and
+   "budget the read". The answer was in LINE 1 of the licence file.** An expensive instrument was
+   specified where a one-line read sufficed. **That is `Pattern 395`.**
+2. 🔴 **`LICENSE` returns 404 on BOTH branches. Only `master/LICENSE.md` exists.** A verifier
+   probing one filename reports the plane's only adopted ATS as **having no licence at all** —
+   which is very likely how `NOASSERTION` got into this KB in the first place. The healthcare
+   fleet's `48-L3` ("a short probe manufactures absences") reproduces here exactly.
+3. 🥇 **This KB has now published two different wrong answers about the same file.** `NOASSERTION`
+   through three passes, corrected by pass 140 to `MPL-2.0`, and **the correction was itself
+   incomplete.** A correction is not self-verifying — `Pattern 396`.
+
+### 🔴 And the instrument broke again — ninth consecutive pass, caught by its own control
+
+`split_audit.sh` **v1** read the exact bytes that say *"available under two licenses"* and
+classified the file **`single`**, because it only counted licence-family headers and never read
+the declaration. It also reported `primary=UNKNOWN` for BSD and for Tencent's bespoke text, and
+it did not record **which filename answered** — so it could not have surfaced the 404 above.
+**v2 fixes all three and is published beside v1 so the diff is auditable.**
+
+🔴 **v2 has a declared residual defect, stated rather than hidden:** it reports OpenCATS's
+`primary` as **GPL**, because MPL-2.0's own §3.3 *names* the GNU GPL as a secondary licence. **A
+mention is not a grant, and v2 cannot yet tell them apart.** Carried as `141-R1`.
+
+### 🔴 Gaps in this file's own layer, stated because silence looks exactly like coverage
+
+- **`141-G1` — the audit is 12 of 4,091 published repos (0.29%).** Debt 2 asked for "every
+  platform row". **It is not discharged; it is sampled, and the sample found 2 composites.**
+- **`141-G2` — `Tencent-Hunyuan/HunyuanVideo` (15,303 B) matched no family at all.** Pass 140
+  established by reading that it excludes the EU, UK and South Korea and caps MAU. **The
+  instrument still cannot classify it; only a human read can.**
+- **`141-G3` — the `call sheet` layer has no permissive platform.** Censused: **1,362
+  repositories**, and the entire top 5 is off-plane (see `verticals/solutions.md`). The one
+  actively-developed production-planning suite, `koosoli/OpenShotDesigner`, is **bespoke-licensed**.
+  **The only verified-MIT entrant is `kazim-45/openframe` at 7★.**

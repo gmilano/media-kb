@@ -1,0 +1,46 @@
+QUERY: openmontage  total=397
+  OpenMontageInc/OpenMontage	90990*	12455f	AGPL-3.0	2026-12-24	Create and edit videos with AI agents. OpenMontage is an ope
+  charliewwdev/OpenMontage	138*	31f	AGPL-3.0	2026-12-08	Open-source AI studio for short dramas, short videos and pro
+  47thtechcorner/RayCodes_OpenMontage	87*	28f	NONE	2026-06-22	OpenMontage: 100% Free Local AI Video Production System usin
+  deenojo/OpenMontage	25*	7f	AGPL-3.0	2026-08-29	Mirror of https://github.com/calesthio/OpenMontage
+  GML-MMGroup/AdCraft	1088*	131f	NOASSERTION	2026-12-18	AdCraft — 首个面向营销广告的 Agentic 视频制作平台。无限画布 · 拉片复刻 · 全流程自动化，从创意到
+
+QUERY: hyperframes  total=3759
+  heygen-com/hyperframes	113656*	10751f	Apache-2.0	2026-12-25	Open-source AI video editor: edit your footage, create and r
+  huytranvan2010/AI-auto-generate-video	528*	228f	MIT	2026-10-17	Auto generate AI video with hyperframes
+  heygen-com/hyperframes-launches	779*	85f	Apache-2.0	2026-10-04	Open-source HyperFrames compositions behind HeyGen's product
+  heygen-com/hyperframes-community-skills	360*	42f	Apache-2.0	2026-11-24	Community-maintained skills for specialized HyperFrames work
+  latent-spaces/brag	24848*	1944f	MIT	2026-12-21	You built it. Now brag. Turn the project you just created in
+
+QUERY: openshorts  total=214
+  mutonby/openshorts	10837*	2315f	MIT	2026-12-23	Open source AI clip generator: turns long videos into viral 
+  faris-sait/openshorts	474*	91f	MIT	2026-04-17	AI-powered vertical video generator that turns long YouTube 
+  mutonby/openshorts-plugin	143*	18f	MIT	2026-10-19	OpenShorts plugin for Claude: turn long videos into vertical
+  jnMetaCode/openshorts	84*	18f	MIT	2026-11-01	OpenShorts (Kaipian) — open-source, local-first short-video 
+  gastonmorsetto/openshorts	11*	7f	NOASSERTION	2026-09-21	Mirror of mutonby/openshorts
+
+QUERY: cutscript video editor  total=2
+  DataAnts-AI/CutScript	282*	52f	MIT	2026-03-06	Open-source AI-powered text-based video editor. Edit video b
+  Sancus/CutScript	0*	0f	MIT	2026-06-06	Open-source, local-first, Descript-like AI text-based audio/
+
+QUERY: open-sora  total=210
+  hpcaitech/Open-Sora	30014*	3122f	Apache-2.0	2026-04-09	Open-Sora: Democratizing Efficient Video Production for All
+  PKU-YuanGroup/Open-Sora-Plan	12213*	1074f	MIT	2026-11-18	This project aim to reproduce Sora (Open AI T2V model), we w
+  SoraWebui/SoraWebui	2391*	505f	Apache-2.0	2024-08-04	SoraWebui is an open-source Sora web client, enabling users 
+  openai/openai-sora-sample-app	103*	54f	MIT	2025-12-16	Sample app to get started using the Video API with Sora
+  Curated-Awesome-Lists/Awesome-Open-AI-Sora	260*	37f	Apache-2.0	2026-09-03	Sora AI Awesome List – Your go-to resource hub for all thing
+
+QUERY: shortgpt  total=51
+  RayVentura/ShortGPT	8291*	1210f	MIT	2025-02-10	🚀🎬 ShortGPT - Experimental AI framework for youtube shorts /
+  sramshetty/ShortGPT	80*	19f	MIT	2024-04-29	Unofficial implementations of block/layer-wise pruning metho
+  icip-cas/ShortGPT	12*	3f	NONE	2025-05-30	
+  rupeshs/shortgpt	13*	1f	MIT	2023-05-07	Ask shortgpt for instant and concise answers
+  rupeshs/shortgpt-lite	6*	1f	NONE	2023-06-01	Get short and concise answers from GPT 3/GPT 4
+
+QUERY: ai-video-production-editor  total=62
+  LudwigKienle/ai-video-production-editor	229*	52f	GPL-3.0	2026-12-23	Open-source AI video production editor for filmmakers and AI
+  gausian-AI/Gausian_native_editor	929*	28f	NOASSERTION	2026-07-01	Gausian - Rust-based local video editor for AI video product
+  tin2tin/Pallaidium	1578*	163f	GPL-3.0	2026-12-18	PALLAIDIUM — a generative AI movie studio, seamlessly integr
+  thecodacus/rendiv	170*	33f	Apache-2.0	2026-09-28	The video editor built for AI. Create videos with React + Ty
+  sankar2389/cine-studio	3*	2f	MIT	2026-09-07	AI-native film & video pre-production — StudioBinder-style 5
+

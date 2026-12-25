@@ -21603,3 +21603,60 @@ for a resolvable source (owner/name, raw URL, or a 7–40 hex commit) → **prin
 **unattributed** (names no document — a research failure) and **attributed but unresolvable** (names the
 instrument, gives nothing to resolve it with — a formatting rule). Instrument:
 `compose/code/p148-packager-gate/citation_sweep.py`, with its broken predecessor beside it.
+
+---
+
+## Pattern 430 — Sign the stream AFTER the packager, and make the FILENAME a gate you control
+
+> **Numbering note:** continues the `## Pattern N` series (previous maximum **429**). Measured, built
+> and validated in pass 149; instruments in `compose/code/p149-postpackager-signer/`.
+
+**The problem.** A client must ship adaptive-bitrate video carrying a machine-readable AI-content
+label. Three of four regions require the mark and **name no format**; the only interoperable answer is
+C2PA. Signing the mezzanine file before packaging **does not work** — the manifest is destroyed by the
+packaging step with **exit code 0**.
+
+**The parts, all verified by bytes at a named commit.**
+
+| Part | Repo | Licence | HEAD |
+|---|---|---|---|
+| Signer + validator | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** (dual) | `f7f8d6884f09` |
+| CLI, if you want one | [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 | — |
+| Byte-preserving remux control | [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | MIT | per `repos/foundations.md` |
+| Per-jurisdiction policy | [johncrestani1/m3m3tic](https://github.com/johncrestani1/m3m3tic) | Apache-2.0 | `1dd747d0d5aa` — **fix four dates first** |
+
+**The recipe.**
+
+1. **Package first, sign second.** Transcode and segment with whatever the shop already runs. Do **not**
+   sign the mezzanine; pre-packaging manifests do not survive (measured: `no JUMBF data found` on both
+   carriable profiles, `ffmpeg` **exit 0**).
+2. **Force the init-segment extension to `.mp4` in the packager, not in a rename step afterwards.**
+   For HLS: `-hls_fmp4_init_filename init.mp4` (already the default). For DASH:
+   `-init_seg_name 'init-stream$RepresentationID$.mp4'` — **the default is `.m4s`, and `.m4s` is
+   refused by the signer and the reader even when the bytes are byte-identical.** Do it in the packager
+   so the name is right at rest and in delivery; a rename after signing re-breaks the reader.
+3. **Sign over the Merkle path, not per file.** `Builder::sign_fragmented_files(signer, init_path,
+   fragment_glob, out_dir)` (`sdk/src/builder.rs:3461`). **Pass an ABSOLUTE glob** — a relative one
+   silently matches nothing and errors `at least one fragment path must be provided`. Note the output
+   **mirrors the input path beneath `out_dir`**; look there, not at `out_dir` itself.
+4. **Validate with a reader you did not write, and read the STATUS codes, not just the state.**
+   `Reader::with_fragmented_files(init, &fragments)` → `validation_state()` **and**
+   `validation_status()`. Byte-presence is **not** evidence of compliance (`148-R2`); a cert-trust
+   failure and a hash failure must never collapse into one verdict.
+5. **Return four verdicts, not three.** `PRESENT`, `STRIPPED`, **`NOT_OFFERABLE`** (signer refused the
+   file by extension — curable with one line of packager config) and `NOT_CARRIABLE` (MPEG-TS: a
+   container property, not a failure). **Collapsing `NOT_OFFERABLE` into "fails" costs the client the
+   difference between a config change and a format migration.**
+6. **Re-read after every transform, forever.** Anything that touches the asset after signing — ad
+   insertion, repackaging, a CDN transform — is assumed to destroy the manifest until a post-step
+   re-read says otherwise.
+7. **Route by jurisdiction in policy, not in code.** The visible-label limb (North America electoral
+   statutes, LATAM electoral law) and the embedded limb (EMEA Art. 50, APAC named keys) are **different
+   deliverables**. Keep the mapping in Rego beside the pipeline; `m3m3tic` is the only open substrate
+   for it and its Korean, UAE, UK and Nigerian dates are **wrong** (`149-P3`) — fork, fix, add a test.
+
+**What this recipe does NOT claim.** The certificate is a test cert and the TSA is disabled, so
+`Trusted` here means *manifest, hard binding and Merkle path verify* — not that a production trust list
+would accept it. Only `stream0` was signed in the DASH arms. Only `ffmpeg`'s muxer was measured; the
+`.m4s` default is **dominant, not proven universal** (`149-G3`). **And none of this has been deployed
+against a client system — `G66-7`, 38 passes.**

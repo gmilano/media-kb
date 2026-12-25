@@ -1,0 +1,8 @@
+
+===== TIER 1 (unattributed) = 0 =====
+
+===== TIER 2 (attributed but UNRESOLVABLE) = 1 =====
+  intel/trends.md:12012
+      Data resulting from the use of the means of verification under point (k) shall be collected in BINARY FORMAT ONLY.
+
+TOTAL=1  TIER1=0  TIER2=1

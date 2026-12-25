@@ -1,0 +1,59 @@
+=============== CONTROL 0: sign progressive, validate progressive ===============
+SIGNED_PROGRESSIVE=/tmp/p149-exp/lab/signed.mp4
+ARM=file
+STATE=Trusted
+STATUS=<none>
+
+=============== ARM BEFORE: sign -> package ===============
+--- hlsB ffmpeg exit=0
+--- hlsB init=init.mp4 fragments=6
+ARM=fragmented
+STATE=ReadError
+ERROR=no JUMBF data found
+
+--- dashC ffmpeg exit=0
+--- dashC init=init-stream0.m4s fragments=12
+ARM=fragmented
+STATE=ReadError
+ERROR=type is unsupported
+
+=============== ARM AFTER: package -> sign ===============
+--- hlsB package exit=0
+--- hlsB init=init.mp4 fragments=6
+--- hlsB fragment glob: seg*.m4s
+SIGNED_FRAGMENTED=/tmp/p149-exp/lab/after_hlsB
+--- hlsB sign exit=0
+total 12
+drwxr-xr-x 3 root root 4096 Dec 25 21:48 .
+drwxr-xr-x 6 root root 4096 Dec 25 21:48 ..
+drwxr-xr-x 2 root root 4096 Dec 25 21:48 pkg_hlsB
+ARM=after_hlsB
+STATE=NO_SIGNED_OUTPUT
+
+--- dashC package exit=0
+--- dashC init=init-stream0.m4s fragments=12
+--- dashC fragment glob: chunk-stream0-*.m4s
+Error: type is unsupported
+--- dashC sign exit=1
+total 8
+drwxr-xr-x 2 root root 4096 Dec 25 21:48 .
+drwxr-xr-x 8 root root 4096 Dec 25 21:48 ..
+ARM=after_dashC
+STATE=NO_SIGNED_OUTPUT
+
+=== THE FILENAME EXPERIMENT (the pass headline) ===
+sha256 of the init segment, both names:
+5edbc2175259106845c3a8ba74debfd6490c6351dc147f684974b35094fffb6a  pkg_dashC/init-stream0.m4s
+sha256sum: dashrename/init-stream0.mp4: No such file or directory
+
+--- signed-as-.mp4, validated as .mp4 ---
+ls: cannot access '/tmp/p149-exp/lab/deploy/chunk-stream0-*.m4s': No such file or directory
+ARM=fragmented
+STATE=ReadError
+ERROR=No such file or directory (os error 2)
+
+--- SAME BYTES, validated as .m4s ---
+ls: cannot access '/tmp/p149-exp/lab/deploy/chunk-stream0-*.m4s': No such file or directory
+ARM=fragmented
+STATE=ReadError
+ERROR=type is unsupported

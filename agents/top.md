@@ -13081,3 +13081,58 @@ verb, never the badge.**
 files** (`3,166`/`3,167`, `1,082`/`1,083`, `11,334`/`11,335`). Byte counts in the rows above are
 therefore **provenance of a read at a named commit**, not an identity test and not a stable description.
 **Every row above carries its HEAD commit for that reason.**
+
+---
+
+## Pass 149 (2026-12-25) — the signing layer, measured by RUNNING it: 🥇🥇🥇 **the agent that signs a stream exists, is permissive, has 470 stars — and the census channel reports its licence as `NOASSERTION`**
+
+> **Verification channel for every row below:** existence by `git ls-remote --symref` (an existence
+> test, **not** an identity test — `147-R3`); licence by **bytes** from `raw.githubusercontent.com` at
+> the **resolved default branch**, every spelling collected and never the first (`Pattern 414`), grant
+> verb matched **after `tr -s '[:space:]' ' '`** (healthcare `3052-R4`); stars/push by
+> `search/repositories`. Byte counts are **provenance of a read at a named commit, not an identity
+> test** (`148-R3`). **Three rows. Three real repositories. No padding.**
+
+| Repo | Licence (read by bytes) | HEAD at read | ★ | Last push | What it does on this plane |
+|---|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **Dual: MIT (`LICENSE-MIT`, 1,083 B) OR Apache-2.0 (`LICENSE-APACHE`, 11,335 B)** | `f7f8d6884f09` | 470 | 2026-12-24 | 🥇🥇🥇 **The post-packager signer.** `Builder::sign_fragmented_files` (`sdk/src/builder.rs:3461`) signs an init segment plus a fragment glob over the Merkle path; `Reader::with_fragmented_files` (`sdk/src/reader.rs:482`) validates it. **Built and run this pass.** |
+| [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 | — | 189 | 2026-12-25 | The CLI. **No longer inside `c2pa-rs`** — it moved to its own repository, which is why pass 148's "installed in this environment" note could not be acted on. |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | Apache-2.0 | — | 114 | 2026-12-22 | The Python binding. **Absent from this container**; a dependency to install, not a tool to assume. |
+
+### 🔴 `149-P8` is REFUTED, and the refutation corrects this KB's own framing
+
+**Sealed claim:** *no permissively-licensed repository above 100 stars implements signing at the
+carriage layer.* **Three do** — 470, 189 and 114 stars, all permissive. Pass 147 measured the
+*third-party* carriage tier at 0–7 stars and this KB generalised that into a claim about the whole
+layer. **The reference SDK was never counted, and it is the thing that does the work.** 🥇 **The
+lesson is not "the tier is bigger than we thought" — it is that a census of third parties was
+published as a census of the plane.**
+
+### 🥇🥇 And the census channel cannot see its licence
+
+`search/repositories` returns **`NOASSERTION`** for `contentauth/c2pa-rs`. The repository root carries
+**both** `LICENSE-MIT` and `LICENSE-APACHE`, which is the ordinary Rust dual-licence idiom, and the API
+has no field for it. **The most important permissive repository on this plane reads as unlicensed in
+the only channel that scales.** This is `Pattern 414` and pass 144's dual-licence finding reproduced at
+the top of the stack: a `NOASSERTION` is an instruction to read bytes, never a finding.
+
+### 🥇🥇 The tier that outnumbers this one by 66×
+
+A census of `content-credentials in:name,description,topics` (762 repositories) returns, as its
+**most-starred result**, [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)
+— **MIT (`LICENSE`, 1,089 B, HEAD `435c1b57ccde`), ★31,169, pushed 2026-12-25**. Beside it
+[wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) (Apache-2.0,
+★6,858) and `JayDev-27/Synthid-remover` (MIT, ★17).
+
+**31,169 ÷ 470 = 66×.** 🥇 **That is the SAME ratio pass 142 measured between the tools that verify
+provenance and the tools that destroy it** — and it has now appeared twice, on two different layers,
+with two different repository sets. **The countermeasure tier is not a footnote on this plane; it is
+the plane's largest open-source community, and it is permissively licensed too.** A client asking
+"can we label our output" is operating in a market where the best-staffed open project is dedicated to
+removing the label.
+
+### 🔴 What this file still does NOT contain
+
+**No agent on this plane is an agent.** Every row above is a **library**. Fourteen passes of census
+have produced no autonomous signing agent, and this pass did not find one either. Stated as a gap
+(`149-G5`), not dressed as a tier.

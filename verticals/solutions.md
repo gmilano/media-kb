@@ -7600,3 +7600,53 @@ does not.
 ### 🔴 Gap carried: `141-G3`, ninth pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 149 (2026-12-25) — the platform question this plane poses: **there is still no platform, and this pass found the exact line of configuration that decides compliance inside the ones that exist**
+
+Pass 144 established that the labelling duty lands in the **export step** of platforms that already
+exist, not in a new platform. Pass 147 found the carriage layer unregulated. **Pass 149 locates the
+decision precisely: it is the packager's segment-naming template.**
+
+### What a vertical actually has to change
+
+Every platform in this layer that delivers adaptive bitrate runs a packager, and the packager has a
+naming template. The measurement in `repos/foundations.md` shows that the **same init-segment bytes**
+are signable and validatable as `.mp4` and refused as `.m4s`. So for any platform in the table below,
+the compliance work on this plane is:
+
+1. **Sign AFTER packaging**, not before — pre-packaging signatures do not survive (`no JUMBF data
+   found`, ffmpeg **exit 0**, measured on two of four profiles this pass).
+2. **Name the init segment `.mp4`** — `-hls_fmp4_init_filename init.mp4` already does this for HLS;
+   DASH's `-init_seg_name` defaults to `init-stream$RepresentationID$.$ext$` with `$ext$` = `m4s`.
+3. **Re-read after every transform.** `ffmpeg` destroys the manifest silently in the profiles that
+   carry it at all.
+
+**That is a configuration change and a post-step, not a platform migration.** It is the cheapest
+compliance deliverable this KB has measured in 15 passes — and it is cheap *because* pass 148 built the
+expensive version first and proved it wrong.
+
+### The licence wall in front of the platforms, unchanged and re-stated
+
+The screen from pass 147 is not re-run this pass and is **declared, not refreshed**: the permissive
+open source on this plane is the **pipeline and standards layer**, while the turnkey platform layer is
+overwhelmingly copyleft. Nothing found this pass changes that shape. What changed is that the
+**permissive layer now demonstrably contains a working, validating streaming signer** — dual
+MIT/Apache-2.0, ★470 — so the thing a client must buy or build on top of a copyleft platform is
+**smaller than this KB has been saying.**
+
+### 🥇 The policy layer that no vertical ships
+
+[`johncrestani1/m3m3tic`](https://github.com/johncrestani1/m3m3tic) (Apache-2.0, 10,768 B,
+HEAD `1dd747d0d5aa`, **★0**) holds **20 jurisdictions of labelling and disclosure rules as executable
+OPA/Rego**, including `eu/ai-act-article50-2026.rego`, `cn/deep-synthesis-ai-labeling.rego`,
+`kr/ai-basic-act-2026.rego` and `kr/fair-labeling-disclosure.rego`. **No vertical platform in this file
+ships anything of the kind.** This pass audited it rather than catalogued it, and found **four datable
+factual errors** (see `intel/trends.md`) — which is the point: 🥇 **a 0-star repository with four
+errors in it is still the most complete open policy substrate on this plane, and fixing four dates is a
+day of work against building twenty jurisdictions from nothing.**
+
+### 🔴 Gap carried: `141-G3`, TENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

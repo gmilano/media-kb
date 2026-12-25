@@ -14131,3 +14131,73 @@ AI-content provenance is the **packager**, and the layer that can restore it is 
 ### 🔴 Gap carried: `141-G3`, ninth pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 149 (2026-12-25) — the substrate under the signature: 🥇🥇🥇 **the duty is gated by a FILE EXTENSION, and the gate sits in the reference implementation, not in the container**
+
+Pass 145 found the duty blocked by a **container**. Pass 147 found it destroyed by a **tool**. Pass 148
+found it invalidated by a **packaging step**. **Pass 149 built the thing pass 148 nominated, and the
+blocking constraint turned out to be none of those: it is the STRING AFTER THE DOT.**
+
+### The measurement
+
+One DASH package, produced by `ffmpeg` with default naming. One init segment,
+**`sha256 5edbc2175259106845c3a8ba74debfd6490c6351dc147f684974b35094fffb6a`**. Two filenames.
+
+| The same bytes, named | Offered to `sign_fragmented_files` | Validated by `Reader::with_fragmented_files` |
+|---|---|---|
+| `init-stream0.m4s` — **what a DASH packager ships** | 🔴 `Error: type is unsupported` | 🔴 `type is unsupported` |
+| `init-stream0.mp4` — **one `cp` away** | ✅ signs | ✅ **`STATE=Trusted`** |
+
+`cmp -s` reports **byte-identical**. The hash is printed on both sides of the gate in
+`compose/code/p149-postpackager-signer/filename_gate_results.txt`. **Nothing about the asset changed.**
+
+The gate is `Context::io().supported_extension()`, reached from `Reader::with_fragmented_files`
+(`sdk/src/reader.rs:489`). The SDK **does** know `.m4s` — `store_asset_io_fragments.rs:681` matches it
+explicitly — **but only for FRAGMENTS. The init segment is resolved by extension, and `.m4s` is not in
+its table.** So the layer that understands fragmented delivery perfectly well refuses the one file that
+fragmented delivery must begin with, whenever the packager used the conventional name for it.
+
+### 🥇🥇 Why this is a foundations finding and not a bug report
+
+Three of the four regions' instruments require a **machine-readable** mark on generated content and
+name **no format** (see `intel/market.md`, this pass). The only interoperable answer anyone ships is
+C2PA. **So the duty, as written, is satisfiable only through an implementation whose entry condition is
+a filename convention that the dominant packaging tool does not follow by default.** That is not a
+standards gap and not a legal gap. It is a **default**, and defaults are what actually ship.
+
+### The BEFORE/AFTER matrix, across pass 147's four delivery profiles
+
+Signed with `c2pa-rs` at `f7f8d6884f09`; validated by the same library; **never by byte-presence**
+(`148-R2`). Positive control first: progressive sign → progressive validate = **`Trusted`**.
+
+| Profile | Sign **BEFORE** packaging | Sign **AFTER** packaging |
+|---|---|---|
+| **A** — stream-copy remux, `frag_keyframe+empty_moov` | 🔴 `no JUMBF data found`, **ffmpeg exit 0** | n/a — single file, no init/fragment split |
+| **B** — HLS, fMP4 segments (`init.mp4`) | 🔴 `no JUMBF data found`, **ffmpeg exit 0** | ✅ **`STATE=Trusted`** |
+| **C** — DASH (`init-stream0.m4s`) | 🔴 `type is unsupported` (cannot even be read) | 🔴 `NOT_OFFERABLE` → ✅ **`Trusted` after one `mv`** |
+| **D** — MPEG-TS | 🔴 `type is unsupported` | **`NOT_CARRIABLE`** — a container property, not a failure |
+
+🥇 **`149-P1` HIT on both limbs.** The post-packaging signature validates; the pre-packaging one does
+not survive. **Pass 148's recommendation against its own patch is confirmed by building the
+alternative** — the sidecar is architecturally correct, and this is the first time this KB has
+confirmed a prior pass's negative result by construction rather than by argument.
+
+### 🥇 A fourth verdict the gate must return
+
+`P70` fixed three verdicts — `PRESENT`, `STRIPPED`, `NOT_CARRIABLE`. Profile C needs a fourth:
+**`NOT_OFFERABLE`** — the signer refused the file before reading a byte. **`NOT_OFFERABLE` is cured by
+`mv`; `NOT_CARRIABLE` cannot be cured at all.** Reporting both as "fails" costs a client the difference
+between a one-line configuration change and a format migration. Recorded as `Pattern 430`.
+
+### Substrate rows added this pass
+
+| Repo | Licence (bytes) | HEAD | ★ | Role |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT 1,083 B OR Apache-2.0 11,335 B** (dual) | `f7f8d6884f09` | 470 | The signer **and** the validator. `sign_fragmented_files`, `with_fragmented_files`, `add_merkle_for_fragmented`. |
+| [johncrestani1/m3m3tic](https://github.com/johncrestani1/m3m3tic) | Apache-2.0 (`LICENSE`, 10,768 B) | `1dd747d0d5aa` | 0 | **20-jurisdiction labelling policy as executable Rego.** Audited as a substrate this pass — see `intel/trends.md`. |
+
+### 🔴 Gap carried: `141-G3`, TENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

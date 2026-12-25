@@ -9,6 +9,51 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 149) — 🥇🥇🥇 **the same bytes are `Trusted` named `.mp4` and `type is unsupported` named `.m4s`: on this plane the label's fate is decided by a FILENAME**
+
+**Sealed `149-P1` asked whether signing AFTER packaging validates where signing BEFORE does not. It
+does — and isolating why produced something the seal did not predict.**
+
+One DASH package from `ffmpeg`'s default configuration. One init segment,
+`sha256 5edbc2175259106845c3a8ba74debfd6490c6351dc147f684974b35094fffb6a`. `cmp -s`: **byte-identical**.
+
+```
+--- as .mp4 (control)                              STATE=Trusted
+--- as .m4s (what a DASH packager actually ships)  ERROR=type is unsupported
+```
+
+**ffmpeg's DASH muxer names init segments `.m4s` by default.** The SDK knows `.m4s` for *fragments*
+(`store_asset_io_fragments.rs:681`) but resolves the *init segment* by extension, and `.m4s` is not in
+that table. Three of four regions require a machine-readable mark and name **no format**; the only
+interoperable answer is C2PA; **so the duty inherits the naming defaults of whatever implements it.**
+
+🥇🥇 **The agent tier on this plane is bigger than this KB said, and `149-P8` is REFUTED.**
+`contentauth/c2pa-rs` is **★470, dual MIT OR Apache-2.0** (`LICENSE-MIT` 1,083 B / `LICENSE-APACHE`
+11,335 B, HEAD `f7f8d6884f09`) and **it is the carriage-layer signer** — `sign_fragmented_files` plus
+`with_fragmented_files`. With `c2patool` (★189) and `c2pa-python` (★114), three permissive repositories
+above 100 stars implement the thing pass 147 called a 0–7-star tier. **Pass 147 censused THIRD PARTIES
+and this KB published it as a census of the plane** (`149-R4`).
+
+🥇🥇 **And the census channel cannot read its licence: `search/repositories` returns
+`NOASSERTION`** for the dual-licensed root. A `NOASSERTION` is an instruction to read bytes, never a
+finding (`Pattern 414`).
+
+🥇🥇 **The countermeasure tier outnumbers it 66×, the SECOND time this KB has measured that
+exact ratio.** A `content-credentials` census (762 repos) returns as its most-starred result
+`guillaumemeyer/watermarks-remover` — **MIT, 1,089 B, HEAD `435c1b57ccde`, ★31,169** — beside
+`wiltodelta/remove-ai-watermarks` (Apache-2.0, ★6,858). **31,169 ÷ 470 = 66×**, the same ratio pass 142
+found between tools that verify provenance and tools that destroy it. **The best-staffed permissive
+community on this plane is dedicated to removing the label.**
+
+🔴 **`149-R1`: pass 148's nomination asserted "Everything needed is installed and proven to work in
+this environment." `c2patool`, the `c2pa` Python binding and `shaka-packager` were all ABSENT.**
+Sessions are ephemeral containers. `c2patool` has also **left `c2pa-rs` for its own repository**, and
+every sign failed `http status: 403` until the TSA host was commented out of the test settings. **A
+nomination may name tools; it may not assert they are installed.**
+
+**Nothing in this section is a new repository discovery.** It is the same three repositories measured
+by running them. **The tier still contains no autonomous agent — only libraries (`149-G5`).**
+
 ## 2026-12-25 (pass 148) — 🥇🥇🥇 **the agent that labels content for three of this KB's four regions is executable policy in a repository with ZERO stars, and its Korean effective date is 21 days wrong**
 
 **Sealed `148-P2` said there is no open-source implementation of Korea's AI Basic Act labelling

@@ -1,0 +1,27 @@
+### 1. source asset
+### 2. package to DASH (ffmpeg names the init segment .m4s — this is the default, not a trick)
+chunk-stream0-00001.m4s
+chunk-stream0-00002.m4s
+chunk-stream0-00003.m4s
+chunk-stream0-00004.m4s
+
+### 3. offer the DASH init segment to the signer AS PACKAGED (.m4s)
+    Error: type is unsupported
+
+### 4. the ONLY change: copy the SAME BYTES to a .mp4 name
+    byte-identical: YES
+    5edbc2175259106845c3a8ba74debfd6490c6351dc147f684974b35094fffb6a  /tmp/p149-filename-gate/pkg/init-stream0.m4s
+    5edbc2175259106845c3a8ba74debfd6490c6351dc147f684974b35094fffb6a  /tmp/p149-filename-gate/pkg/init-stream0.mp4
+    SIGNED_FRAGMENTED=/tmp/p149-filename-gate/signed/renamed
+
+### 5. validate the signed asset under BOTH names — same bytes, two verdicts
+--- as .mp4 (control)
+    ARM=fragmented
+    STATE=Trusted
+    STATUS=<none>
+--- as .m4s (what a DASH packager actually ships)
+    ARM=fragmented
+    STATE=ReadError
+    ERROR=type is unsupported
+
+### VERDICT: if step 5 prints Trusted then type-is-unsupported, the gate is the FILENAME.

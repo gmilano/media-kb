@@ -31064,3 +31064,147 @@ from source, and ran a four-arm experiment with a control that proves the instru
 still not a deployment against a client system**, so the debt is reduced and reported as reduced. 🥇 **And
 it is the first pass in 37 that produced a recommendation AGAINST its own nominated build** — which is
 the kind of result only execution can produce.
+
+---
+
+## Opportunities by region — pass 149 (2026-12-25): the SIGNING plane, **the first plane in this KB where the deliverable was built, VALIDATED, and the binding constraint turned out to be a filename rather than a law, a container or a tool**
+
+> **Instrument class on this plane, by region:** North America — **sub-federal electoral and
+> advertising statute**; EMEA — **horizontal AI regulation with no named format**; APAC — **statute
+> with named metadata keys**; LATAM — **electoral law and consumer code**. Four regions, four classes,
+> and **not one of them names the carriage layer** (`149-P6` HIT).
+
+### North America
+
+**The duty is real, it is sub-federal, and it lives where a media census does not look.** There is
+still **no federal AI-label rule for political advertising**; the NCSL count stands at **31 states**
+with laws on deepfakes or synthetic media in political messaging as of **2026-12-04**. Instruments in
+force this year: **Vermont Act 75** (effective **2026-03-05**, disclosure within 90 days of an
+election, with carve-outs for newscasts, satire and parody), **Louisiana Act 806** (AI electioneering
+communications, from **2026-08-01**), and **Wisconsin**'s prominent-label requirement. On the
+*commercial* limb, **New York** is the only state requiring a specific AI disclosure, for **synthetic
+performers**, since **2026-06-09**.
+
+**Market position:** North America is estimated at **33.6 %–40.6 %** of global AI-in-media revenue
+depending on the firm and scope — a 7-point spread that is itself the honest finding. Labour
+instruments (the **2026 WGA, SAG-AFTRA and DGA** agreements) address AI directly, which on this plane
+matters more than statute: they bind the **production** side where the statutes bind the
+**distribution** side.
+
+🥇 **The opportunity.** The three-step fix this pass measured — sign after packaging, name the init
+segment `.mp4`, re-read after every transform — is **a configuration change plus a post-step**, and the
+region's duty-holders are **broadcasters and platforms running per-state rules simultaneously**. The
+sellable artefact is **not** a signer; it is a **per-state policy table wired to the signer**, which is
+exactly the shape of `m3m3tic`'s Rego and exactly what no vertical platform ships.
+
+### EMEA
+
+**The region with the most comprehensive rule and the least technical specificity.** The **EU AI Act
+Article 50** transparency obligations apply from **2026-08-02**. They require outputs to be marked in a
+**machine-readable format** and to be **detectable** as artificially generated — and they **name no
+standard**. The **Code of Practice on Transparency of AI-Generated Content** was published
+**2026-06-10** and the Commission's **Guidelines** on **2026-07-20**; the Guidelines are **non-binding**
+and authoritative interpretation rests with the CJEU. The **AI Omnibus** grace for systems already on
+the market before 2026-08-02 ran to **2026-12-02** — **which has now passed**, so as of this pass the
+marking duty is live for existing systems too.
+
+🔴 **The structural fact, unchanged for six passes and now measured from the other side:** the EU
+demands **interoperability** and names no format; the only interoperable answer anyone ships is C2PA;
+and C2PA's reference implementation **refuses a conventionally-named DASH init segment**. **A duty
+with no named format inherits the defaults of whatever implements it.**
+
+🥇 **The opportunity.** Digital sovereignty is the region's own framing — the **DPP's European Media
+Trends 2026** names AI as the dominant driver alongside sovereignty, and the **EBU's AI Forum**
+(Brussels, **2026-03-25**) pushed structured governance. A **self-hosted, EU-resident signing and
+validation service** built on dual MIT/Apache-2.0 code is a sovereignty product, not just a compliance
+product. Adoption is uneven across audiovisual sectors by the Commission's own outlook, which is the
+gap a studio engagement fills.
+
+### APAC
+
+**The region that names the keys, and the region whose dates this pass found wrong in code.** The
+**Latham & Watkins** September 2026 survey sorts the region into binding risk-based laws (**South
+Korea**, **Vietnam**) and targeted rules (**China**). **Korea's AI Basic Act took effect
+2026-01-22** — verified this pass against the Korean government's own announcements and Cooley's
+2026-01-27 analysis — with the Enforcement Decree enacted **2026-01-21** and a **one-year grace on
+administrative fines**. **China's Deep Synthesis Provisions** have been in force since **2023-01-10**
+and name **seven exact metadata keys** (pass 144).
+
+**Market position:** second only to North America in adoption pace; the APAC generative-AI M&E segment
+is projected from **USD 1.97 bn (2024) to USD 20.7 bn (2034)**, and the Asia-Pacific screen economy is
+racing toward **USD 200 bn**. Roughly **one in three** APAC consumers use AI to research brands
+(Kantar *Media Reactions 2026*), varying widely by market.
+
+🥇 **The opportunity, sharpened by a correction this pass had to make.** The open policy substrate for
+this region **exists and is wrong**: `m3m3tic`'s `kr/ai-basic-act-2026.rego` states the effective date
+as **2026-01-01**, which is **21 days early**, and the same error is propagated into
+`kr/fair-labeling-disclosure.rego` and twice into `_jurisdiction-graph.yaml`. **A Korean engagement
+that adopted this substrate unmodified would have mis-dated its own compliance cliff in four places.**
+The deliverable is an **audited, test-covered fork** — the repository already ships a Rego test harness
+(`tests/policies/`), so the fix is verifiable, not merely asserted.
+
+### LATAM
+
+**Confirmed again as the region that writes the indicator, and this pass confirms WHERE: electoral
+law.** Pass 148 found Brazil's instrument after four passes of missing it. Pass 149 re-reads that as a
+channel rather than an exception. **Brazil's TSE rule is the strictest found anywhere**: it does not
+merely require disclosure, it **bans deepfakes in campaign content**, with penalties reaching
+**revocation of a candidate's registration**. Brazil also has **Law 15,211/2025** (child protection, in
+force since **March 2026**) and **Decree 12,880/2026** on conversational generative AI accessible to
+minors — **neither of which carries a metadata requirement**, which narrows `147-G4` rather than
+closing it.
+
+**Elsewhere in the region the picture is fragmented and honest about it:** no Latin American country
+has a fully mature harmonised AI regime. **Mexico** — President Sheinbaum announced an expert committee
+in **September 2026**; several bills are before Congress and **none has advanced**. **Uruguay** was the
+first in the region to sign the Council of Europe AI framework convention (2025) — and is also, per
+pass 147, where the most complete permissive carriage-layer signer was built, at 3 stars.
+**Newsroom governance is where LATAM leads**: Listín Diario (Dominican Republic, January 2026),
+El Comercio (Lima, early 2026, a ~10-page guide), and SiPreBA's *Notes Toward Regulating Artificial
+Intelligence in the Media* (May 2026, with the Heinrich Böll Foundation).
+
+🥇 **The opportunity.** The region's duty is **visible disclosure under electoral law**, not embedded
+metadata. The **visible-label renderer** nominated in pass 148 remains unclaimed and is now better
+specified: build it to the Brazilian electoral specification, sell it into North America where
+**31 states** demand the same visible artefact under their own electoral statutes. **The visible limb
+is the cross-region product; the embedded limb is the EMEA/APAC product.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`149-G1` — Africa / Middle East NOT probed this pass.** Shelf debt returns to **1**. Pass 148 closed
+  it at 5; it is reopened honestly rather than carried as covered. Nigeria's **ARCON Act 2022** surfaced
+  only as a *dated error* inside `m3m3tic` (it records **2022-05-25**; the Act was assented and
+  commenced **2022-06-27** and gazetted **2022-07-05**), and the UAE's instrument surfaced the same
+  way. **Neither was probed as a region.**
+- **`149-G2` — no region's in-force instrument names the carriage layer.** `149-P6` **HIT**: searched
+  across all four regions; the EU names "machine-readable format", China names file-metadata keys,
+  Korea names the duty, LATAM names the visible label. **Nobody names the segment, the manifest or the
+  init file.** The layer that actually drops the mark is regulated by no one, **third consecutive
+  pass**.
+- **`149-G3` — the DASH naming default is not known to be universal.** Measured on **ffmpeg's** DASH
+  muxer only. `shaka-packager`, `Bento4` and `GPAC` were **not** tested — `shaka-packager` is **absent
+  from this container** (`149-R1`). The finding is about a dominant default, not a proven universal.
+- **Carried:** `147-G2`, `147-G3`, `144-G6`/`145-G1` (**GB 45438 unread, 7 passes**), `146-G3` (India's
+  gazette, both hosts 403), `142-G7` (`PL 2338/2023`, **9 passes**), `141-G3` (**10 passes**), `131-G1`.
+- **eur-lex remains unreachable — 41st pass.** The one surviving tier-2 citation in this KB is a
+  verbatim passage of **Reg. (EU) 2017/1128 Art. 5** that can be attributed but not resolved, for
+  exactly this reason, and it is now **marked unsourced in place** rather than left standing.
+
+## Pass 149 (2026-12-25) — cross-region reading: **four regions, four instrument classes, and the first plane whose answer is a FILENAME**
+
+Pass 147's answer was a dependency. Pass 148's was a sidecar. **Pass 149's is a string after a dot.**
+
+The regions divide cleanly on **which limb of the duty they bind**: North America and LATAM bind the
+**visible** label through electoral and advertising statute; EMEA and APAC bind the **embedded,
+machine-readable** mark through horizontal AI regulation. **No region binds both, and no region binds
+the carriage layer at all.** That three-way split is the commercial map: **one visible-label renderer
+sells into two regions, one signing post-step sells into the other two, and the policy table that
+routes between them is the only part nobody ships.**
+
+🔴 **`G66-7` — 38 passes — is PARTIALLY DISCHARGED a FOURTH time and further again.** This pass built a
+third-party SDK from source **in a cold container**, wrote a harness against its real API, ran a
+controlled four-arm experiment with a passing positive control, and **isolated the causal variable to a
+single filename with a byte-identity proof**. 🥇 **It is the first pass in 38 to CONFIRM the previous
+pass's recommendation against its own build by constructing the alternative** — pass 148 argued the
+sidecar was correct, pass 149 made the sidecar validate. **It is still not a deployment against a
+client system**, so the debt is reduced and reported as reduced, not closed.

@@ -12010,8 +12010,12 @@ the plane where that specification is **maximal**, and the tier is **empty**.
 | **combination grammar** | (i)–(k) **only in combination with** one of (a)–(h) — *unless* the postal address under (i) sits in a publicly available official register | 🥇 **first typed composition rule** |
 | **temporal exception** | **(k) (IP check) may be the SOLE means only on RE-verification** under reasonable doubt | — |
 | 🥇🥇 **return type** | **"Data resulting from the use of the means of verification under point (k) shall be collected in BINARY FORMAT ONLY."** | 🥇🥇 **first statute in this KB to specify the DATA TYPE of a compliance output — one bit** |
+
 | purpose limitation | used **solely** to verify the Member State of residence | — |
 | retention limit | **not stored longer than necessary** to complete the verification | — |
+
+🔴 **UNSOURCED IN PLACE (`149-P5`, the one surviving tier-2 citation in this KB).** The quoted passage above is attributed to **Reg. (EU) 2017/1128 Art. 5** and is **not resolvable** to any repository, commit or path. `eur-lex` has been unreachable from this environment for **41 passes** (HTTP 403 at the proxy), and `search/code` on the identifier has **not** been tried — healthcare `3052-R7` says to try it before declaring a host-blocked text unreachable. **Marked, not removed: the wording is reproduced faithfully and its provenance is a secondary reading, not a primary source.** Audited by `compose/code/p149-postpackager-signer/citation_sweep_v4.py`.
+
 
 **And the measured supply, same session:**
 
@@ -18079,3 +18083,256 @@ for a **third** consecutive pass.
    as identity (`Pattern 414`), a shared **organisation** as a sibling-licence predictor
    (`Pattern 417`), `"GB 45438"` as a count, `content credentials` as a census query, `c2pa` sorted by
    stars, `search/repositories` as an organisation census.
+
+---
+
+## Pass 149 (2026-12-25) — the post-packager signer: what BUILDING the alternative taught that arguing could not
+
+> **Noise series.** `rotation.json`'s `media` field read **198** on open; the maximum actually present
+> in these files was **`#371`** (Trend 588, pass 148). Published from `max(local) + 1`, taking
+> **`#372`–`#380`** (Trends 589–597). **EIGHTEENTH consecutive stale reading** — and pass 148 wrote
+> *"the field is corrected to 371 at close"*, which **did not happen**, because pass 148 never wrote
+> `rotation.json` at all. Recorded before use; **actually corrected at close this time.**
+
+### Trend 589 (`#372`) — 🥇🥇🥇 **Compliance on this plane is decided by a FILENAME: the same bytes are `Trusted` as `.mp4` and `type is unsupported` as `.m4s`**
+
+The nomination asked whether signing **after** packaging works. It does. But isolating *why* the
+pre-packaging arm failed produced something the nomination did not predict and that no amount of
+reading would have found.
+
+One DASH package. One init segment,
+`sha256 5edbc2175259106845c3a8ba74debfd6490c6351dc147f684974b35094fffb6a`. `cmp -s` says
+**byte-identical**. Two names, two verdicts:
+
+```
+--- as .mp4 (control)      STATE=Trusted
+--- as .m4s (what a DASH packager actually ships)   ERROR=type is unsupported
+```
+
+**ffmpeg's DASH muxer names init segments `.m4s` by default.** The gate is
+`Context::io().supported_extension()`, reached from `Reader::with_fragmented_files`
+(`sdk/src/reader.rs:489`). The SDK **knows** `.m4s` — `store_asset_io_fragments.rs:681` matches it
+explicitly — **but only for fragments. The init segment is resolved by extension, and `.m4s` is not in
+its table.**
+
+🥇 **Three of four regions require a "machine-readable" mark and name no format. The only
+interoperable answer is C2PA. C2PA's reference implementation refuses the conventionally-named DASH
+init segment. Therefore the duty, as written, inherits the naming defaults of the tool that implements
+it.** That is the whole finding, and it is a **default**, not a standard and not a statute.
+
+### Trend 590 (`#373`) — **`149-P1` HIT on both limbs, and pass 148's negative result is CONFIRMED BY CONSTRUCTION**
+
+Across pass 147's four delivery profiles, signed and validated by `c2pa-rs` at `f7f8d6884f09`, never by
+byte-presence (`148-R2`), positive control passing (`progressive → Trusted`):
+
+| Profile | Sign **BEFORE** | Sign **AFTER** |
+|---|---|---|
+| A — stream-copy remux | 🔴 `no JUMBF data found`, **exit 0** | n/a (no init/fragment split) |
+| B — HLS fMP4 (`init.mp4`) | 🔴 `no JUMBF data found`, **exit 0** | ✅ **`Trusted`** |
+| C — DASH (`init-stream0.m4s`) | 🔴 `type is unsupported` | 🔴 `NOT_OFFERABLE` → ✅ **`Trusted` after one `mv`** |
+| D — MPEG-TS | 🔴 `type is unsupported` | **`NOT_CARRIABLE`** (container property) |
+
+🥇 **First pass in 38 to confirm a previous pass's recommendation AGAINST its own build by building the
+alternative.** Pass 148 argued the sidecar was architecturally correct after its patch produced an
+`Invalid` asset. Pass 149 made the sidecar **validate**. **An argument and a passing control are not
+the same artefact, and this KB now has the second one.**
+
+### Trend 591 (`#374`) — 🥇🥇 **`149-R1`: a previous pass's statement about "this environment" describes a machine that no longer exists**
+
+Pass 148's nomination 1 closed: *"Everything needed is installed and proven to work in this
+environment."* **Measured before this pass sealed anything: `c2patool` ABSENT, the `c2pa` Python
+binding ABSENT, `shaka-packager` ABSENT.** Sessions are **ephemeral containers**; pass 148's clone and
+every artefact it built were reclaimed.
+
+Two further costs landed on top of it: **`c2patool` is no longer inside `c2pa-rs`** (it moved to its own
+repository), so even the name in the nomination pointed at the wrong place; and **every sign failed
+`http status: 403`** until `tsa_url = "http://timestamp.digicert.com"` was commented out of the test
+settings, because the agent proxy blocks the TSA host. **Neither is a defect in c2pa. Both are facts
+about where the work runs, and a nomination that asserts its own environment forward is an
+unfalsifiable instruction.** => **A nomination may name tools; it may not assert they are installed.**
+
+### Trend 592 (`#375`) — 🥇🥇 **The countermeasure tier outnumbers the provenance tier by 66×, and the ratio has now appeared TWICE on two different layers**
+
+A census of `content-credentials in:name,description,topics` (762 repositories) returns as its
+**most-starred result** a **watermark remover**:
+
+| Repo | Licence (bytes) | HEAD | ★ |
+|---|---|---|---|
+| `guillaumemeyer/watermarks-remover` | **MIT**, 1,089 B | `435c1b57ccde` | **31,169** |
+| `wiltodelta/remove-ai-watermarks` | Apache-2.0 | — | 6,858 |
+| `contentauth/c2pa-rs` | **MIT OR Apache-2.0** (dual) | `f7f8d6884f09` | **470** |
+
+**31,169 ÷ 470 = 66×** — **the same ratio pass 142 measured** between tools that verify provenance and
+tools that destroy it. 🥇 **Two different layers, two different repository sets, one ratio.** The
+countermeasure community is **larger, better starred and equally permissive**. Any client proposal on
+this plane that presents labelling as an uncontested technical problem is wrong about its own market.
+
+### Trend 593 (`#376`) — 🥇🥇 **`149-P3` HIT: the 20-jurisdiction policy substrate carries FOUR datable errors, and the worst one is propagated into four places**
+
+`johncrestani1/m3m3tic` (Apache-2.0, 10,768 B, HEAD `1dd747d0d5aa`, **★0**) audited as a **substrate,
+not catalogued as a row**. Every date claim extracted and checked against the instrument it cites:
+
+| Jurisdiction | What the repo asserts | What the instrument says | Error |
+|---|---|---|---|
+| **Korea** | `kr/ai-basic-act-2026.rego:3` — effective **2026-01-01** | AI Basic Act took effect **2026-01-22**; Enforcement Decree enacted 2026-01-21 | 🔴 **21 days early, in 4 places** |
+| **UAE** | `ae/media-license.rego:2` — *"Federal Decree-Law No. **34/2023**"*, effective **2023-01-02** | **No. 34 of 2021**, published 2021-09-26, in force **2022-01-02** | 🔴 **act year AND date both one year out** |
+| **United Kingdom** | `gb/asa-cap-code-ed12.rego:3` — Edition 12 effective **2014-09-01** | CAP Code Ed. 12 came into force **2010-09-01** | 🔴 **four years late** |
+| **Nigeria** | `ng/arcon-prevetting.rego:3` — effective **2022-05-25** | ARCON Act 2022 assented and commenced **2022-06-27**, gazetted **2022-07-05** | 🔴 **matches neither date** |
+
+Verified correct and left alone: EU Art. 50 (2026-08-02), DSA (2024-02-17), China Deep Synthesis
+(2023-01-10), Japan stealth marketing (2023-10-01), FTC Endorsement Guides (2023-06-29), India CCPA
+(2022-06-09), Québec Bill 96 (2022-06-01), Singapore PDPA (2021-02-01), Türkiye Law 7416 (2022-07-07),
+Australia ACL (2011-01-01).
+
+🥇 **The Korean error is the instructive one.** It appears in `kr/ai-basic-act-2026.rego` **twice**
+(header and user-facing `message`), in `kr/fair-labeling-disclosure.rego:110`, and in
+`_jurisdiction-graph.yaml` **twice** (`reference:` and `effective:`). **One wrong fact, five
+sites. A policy repository with a generated graph propagates a date error faster than a prose
+document does** — and the graph is the artefact a consumer trusts most. **Audit the graph, not the
+policy.** => **`149-R2`.**
+
+🥇 **And the verdict that matters commercially is not "it is wrong".** Twenty jurisdictions of
+executable disclosure policy with a Rego test harness (`tests/policies/`) and four fixable dates is
+**a day of work**; building twenty jurisdictions from nothing is a quarter. **The audit converts a
+liability into an asset, which is exactly what pass 148 nominated it for.**
+
+### Trend 594 (`#377`) — 🥇 **The most important permissive repository on this plane reads as `NOASSERTION`**
+
+`search/repositories` returns **`NOASSERTION`** for `contentauth/c2pa-rs`. Read by bytes at the
+resolved default branch: **`LICENSE-MIT` = 1,083 B** (grant verb `to deal in the Software without
+restriction`, matched after `tr -s '[:space:]' ' '`) **and `LICENSE-APACHE` = 11,335 B**. It is the
+ordinary Rust dual-licence idiom and the API has no field for it.
+
+This is `Pattern 414` and pass 144's dual-licence finding reproduced **at the top of the stack**.
+🔴 **A `NOASSERTION` is an instruction to read bytes. It is never a finding, and this KB has now been
+caught treating it as one on the single library its whole plane depends on.**
+
+Note also, per `148-R3`: `LICENSE-APACHE` reads **11,335 B** here against the **11,334** this KB has
+also published. **The byte count is provenance of a read at a named commit. It is not an identity
+test**, and no claim above rests on it.
+
+### Trend 595 (`#378`) — 🔴 **`149-P8` REFUTED: this KB published a census of THIRD PARTIES as a census of the plane**
+
+**Sealed:** *no permissively-licensed repository above 100 stars implements signing at the carriage
+layer.* **Three do:** `c2pa-rs` (★470, dual MIT/Apache, and it is the thing that does the work),
+`c2patool` (★189, Apache-2.0), `c2pa-python` (★114, Apache-2.0).
+
+Pass 147 measured the **third-party** carriage tier at 0–7 stars against ffmpeg's 29,541 and this KB
+generalised it into a claim about the layer. **The reference SDK was never in the frame.** 🥇 **The
+defect is not an undercount, it is a scope substitution** — and it is the same shape as `148-R6` (a
+media-shaped census read as coverage of a labelling duty), one layer down. => **`149-R4`: a census that
+excludes the reference implementation is not a census of the plane.**
+
+### Trend 596 (`#379`) — **`149-P5` REFUTED: the citation debt was already paid, and finding that out broke the sweeper twice**
+
+**Sealed:** *with the false-positive rate under 30 %, the tier-2 count exceeds 10.* **Measured:
+TIER 1 = 0, TIER 2 = 1.** Pass 148's own fix — re-attributing the 1983 Indian Rules to
+`github.com/sushant354/lawsofindia` — closed most of what remained.
+
+Getting to that number took **three revisions**, and the two failures are the useful part:
+
+- 🔴 **v2 fixed `148-R5` and introduced its mirror image.** Adding a statutory-language gate cut false
+  positives from 70 % to near zero. But its resolver accepted **any `owner/name.md` within ±25 lines,
+  including this KB's own internal cross-references** (`intel/trends.md`, `repos/trending.md` — both
+  observed crediting unrelated quotations) **and any bare 7–40 hex string**. **It manufactured
+  *resolved* out of mere proximity.** A false-positive fix that silently becomes a false-negative
+  generator is **worse** than the defect it replaced, because the output looks clean. => **`149-R3`.**
+- 🔴 **`Article N` was in the marker set AND the instrument set.** So KB prose mentioning "the one
+  Article 7 repository" scored as a statutory quotation. **An instrument identifier is not statutory
+  language.** Removing it left the single genuine hit.
+
+**The one survivor:** `intel/trends.md:12012`, a verbatim passage of **Reg. (EU) 2017/1128 Art. 5**
+(*"Data resulting from the use of the means of verification under point (k) shall be collected in
+binary format only."*) — attributable to the instrument, **not resolvable to any repository, commit or
+path**, because **eur-lex has been unreachable for 41 passes**. It is **marked unsourced in place**
+this pass rather than left standing.
+
+### Trend 597 (`#380`) — **`rotation.json`'s media counter reads stale for the EIGHTEENTH consecutive pass, and the previous pass's promised correction never happened**
+
+Field `media` = **198**; local maximum actually present = **`#371`**; **173 behind**. Published from
+`max(local) + 1`, taking `#372`–`#380`. **Pass 148 wrote that it would correct the field to 371 and did
+not write `rotation.json` at all** — a promise recorded in the KB that no commit backs. 🥇 **A
+correction asserted in prose and never executed is indistinguishable, eighteen passes later, from one
+that was never promised.** The field is corrected to **380** at close **in the same commit that
+advances the rotation**, so the two cannot separate again.
+
+## Scorecard — pass 149
+
+| id | Claim | Verdict |
+|---|---|---|
+| `149-P1` | Signing **after** packaging validates; **before** does not | ✅ **HIT** — `Trusted` vs `no JUMBF data found` |
+| `149-P2` | `c2pa-rs` builds here, working signer+validator, < 30 min | ✅ **HIT** (~15 min cold) |
+| `149-P3` | ≥ 3 datable errors in `m3m3tic`'s jurisdiction policies | ✅ **HIT** (4: KR, AE, GB, NG) |
+| `149-P4` | ≥ 2 **further** jurisdictions label under electoral/advertising law | ✅ **HIT** (VT, LA, WI, PR, NY, KR-KFTC) |
+| `149-P5` | Tier-2 citation count **exceeds 10** at < 30 % FP | 🔴 **REFUTED** (1) |
+| `149-P6` | **No** in-force instrument names the carriage layer | ✅ **HIT** |
+| `149-P7` | This pass's own instrument breaks, caught by its own control | ✅ **HIT** (six defects) |
+| `149-P8` | **No** permissive carriage-layer signer above 100 stars | 🔴 **REFUTED** (470 / 189 / 114) |
+
+**6 HIT — 2 REFUTED.** 🥇 **Sixth consecutive pass of this KB in which a REFUTED line produced a
+headline**: `149-P8`'s refutation is `149-R4` (a census that excludes the reference implementation),
+and `149-P5`'s is `149-R3` (a false-positive fix that becomes a false-negative generator).
+
+**`149-P7`'s six defects, all caught by this pass's own controls:** (1) `nohup … &` reported **exit 0**
+for a build that had not finished — the launcher's status read as the build's; (2)
+`sign_fragmented_files` **mirrors the input path beneath the output directory**, so the harness
+reported `NO_SIGNED_OUTPUT` for a sign that **succeeded**; (3) a **relative** fragment glob silently
+matches nothing; (4) `rm -rf "$LAB"` made the runner **non-idempotent** and it destroyed the manual
+evidence of its own headline, which is why `filename_gate.sh` is self-contained; (5) `Article N` as a
+statutory marker; (6) `exit=$?` **after a pipe** reports `head`'s status, not the command's.
+
+## Nominations for pass 150 (media reads its own first)
+
+1. 🥇🥇🥇 **TEST THE FILENAME GATE AGAINST THE PACKAGERS THAT ARE NOT ffmpeg (`149-G3`).** The headline
+   is measured on **one** muxer's default. If `shaka-packager`, `GPAC` and `Bento4` also name init
+   segments `.m4s`, this stops being a defect and becomes **the industry default**, and the fix becomes
+   a one-line patch to `c2pa-rs`'s extension table that serves every DASH shop on Earth.
+   **Prediction to seal: ≥ 2 of the three name the DASH init segment with a `.m4s`-class extension by
+   default.** Falsifier: fewer than 2 — then ffmpeg is the outlier and the finding narrows to it.
+   **Then open the pull request**: `149-G6`, and it is the cheapest route this KB has ever had to a
+   real upstream contribution.
+2. 🥇🥇 **FIX THE FOUR DATES AND SHIP THE FORK (`149-G4`).** `m3m3tic` has a Rego test harness and four
+   wrong dates in five places. **Prediction to seal: a test can be written that FAILS on the current
+   Korean date and passes on 2026-01-22, and ≥ 2 of the other three errors are reachable the same way.**
+   Falsifier: the harness cannot express a date assertion. **This is the first nomination in this KB's
+   history whose deliverable is a patch to someone else's repository with a test attached** — and
+   `G66-7` will not be discharged by anything less.
+3. 🥇🥇 **PROBE AFRICA / MIDDLE EAST AS A REGION, NOT AS AN ERROR (`149-G1`).** Nigeria and the UAE
+   surfaced this pass **only as wrong dates inside someone else's policy file**. That is not regional
+   coverage; it is a region appearing as a defect in a substrate. **Prediction to seal: ≥ 1
+   jurisdiction in Africa or the Middle East has an in-force AI-labelling or synthetic-media disclosure
+   duty.** Falsifier: none found, in which case the gap is real and gets recorded as real.
+4. 🥇 **READ `GB 45438` — SEVENTH pass (`144-G6`/`145-G1`).** China names seven exact metadata keys and
+   this KB has never read the standard that specifies them. Pass 152's nomination will say the same
+   thing unless someone sources a mirror; **healthcare `3052-R7` says to try `search/code` on the
+   identifier before declaring a host-blocked text unreachable, and that has never been tried here.**
+5. **Carried, unresolved:** `149-G2` (no instrument regulates the carriage layer — **third pass**),
+   `147-G6` (five-reader matrix, one of five run), `147-G2`, `147-G3`, `146-G3` (India's gazette, both
+   hosts 403), `142-G7` (`PL 2338/2023`, **9 passes**), `141-G3` (**10 passes**), `131-G1`,
+   **eur-lex (41st pass)**, and **`G66-7` at 38 passes — PARTIALLY DISCHARGED A FOURTH TIME**: a
+   third-party SDK built from source in a cold container, a harness written against its real API, a
+   four-arm controlled experiment with a passing positive control, and a byte-identity proof isolating
+   the causal variable. **Still not a deployment against a client system.**
+6. **Unusable-token list — this pass's additions first:** 🥇 **a previous pass's claim that a tool is
+   "installed in this environment"** (`149-R1` — containers are ephemeral; three of the named tools were
+   absent); 🥇 **a generated jurisdiction graph as a place a date error cannot hide** (`149-R2` — one
+   wrong Korean date, five sites); 🥇 **a false-positive fix that is not re-tested for false negatives**
+   (`149-R3` — the v2 resolver credited this KB's own internal cross-references); 🥇 **a census that
+   excludes the reference implementation** (`149-R4`); 🥇 **`Article N` as statutory language** (it is an
+   identifier); 🥇 **`nohup … &` exit status as a build result**; 🥇 **`exit=$?` after a pipe**; plus all
+   carried: `git apply --check` as evidence a patch works (`148-R1`), byte-preservation as evidence of
+   C2PA compliance (`148-R2`), a licence byte count as reproducible across passes (`148-R3`),
+   `gh api repos/.../git/trees` outside the attached set (`148-R4`), a quotation regex without a
+   statutory gate (`148-R5`), a MEDIA-shaped census as coverage of a labelling duty (`148-R6`),
+   `main`/`master` as a branch axis (`147-R2`), `git ls-remote` as proof of a current owner/name
+   (`147-R3`), a case-insensitive substring grep for `c2pa`/`aigc` (`147-R4`), a verbatim quotation
+   without repository, commit and path (`147-R5`), `ffmpeg` anywhere in a provenance pipeline without a
+   post-step re-read, a `corpus/*.txt` path as evidence of a legal dump (`146-R4`), a matching LINE as
+   evidence of what code does (`Trend 560`), a shared licence byte count as a predictor of shared code,
+   a case-sensitive key match on any container (`D3`), a two-valued PRESENT/ABSENT verdict, bare `SGI`,
+   a secondary roundup's stars or licence (**wrong a FOURTH time this pass — `OpenBroadcaster` surfaced
+   again from a DAM roundup and still names no resolvable repository and no licence**), a grant verb
+   **alone** as a permissiveness test (`145-R2`), `标识` alone, the **first** licence filename as
+   identity (`Pattern 414`), a shared **organisation** as a sibling-licence predictor (`Pattern 417`),
+   `"GB 45438"` as a count, `content credentials` as a census query, `c2pa` sorted by stars,
+   `search/repositories` as an organisation census.

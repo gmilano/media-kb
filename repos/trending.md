@@ -10,6 +10,51 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 149) — 🥇🥇🥇 **the post-packager signer VALIDATES, pass 148's recommendation against its own patch is confirmed by building the alternative, and the blocking constraint is a file extension**
+
+Pass 148 patched the packager, proved the patch applied, and proved the asset it produced was
+`Invalid`. It nominated the sidecar instead. **Pass 149 built the sidecar and it validates.**
+
+Across pass 147's four delivery profiles, signed and validated by `contentauth/c2pa-rs` at
+`f7f8d6884f09`, **never by byte-presence** (`148-R2`), positive control passing (progressive sign →
+progressive validate = `Trusted`):
+
+| Profile | Sign **BEFORE** packaging | Sign **AFTER** packaging |
+|---|---|---|
+| **A** — stream-copy remux, `frag_keyframe+empty_moov` | 🔴 `no JUMBF data found`, **exit 0** | n/a — no init/fragment split |
+| **B** — HLS fMP4 (`init.mp4`) | 🔴 `no JUMBF data found`, **exit 0** | ✅ **`STATE=Trusted`** |
+| **C** — DASH (`init-stream0.m4s`) | 🔴 `type is unsupported` | 🔴 `NOT_OFFERABLE` → ✅ **`Trusted` after one `mv`** |
+| **D** — MPEG-TS | 🔴 `type is unsupported` | **`NOT_CARRIABLE`** — container property |
+
+🥇 **First pass in 38 to confirm a prior pass's negative result BY CONSTRUCTION rather than by
+argument.** `G66-7` is partially discharged a fourth time: a third-party SDK built from source in a
+cold container (~15 min), a harness written against its real API, a four-arm controlled experiment with
+a passing positive control, and a byte-identity proof isolating the causal variable to a filename.
+**Still not a deployment against a client system.**
+
+🥇 **The gate needs a FOURTH verdict.** `P70` fixed three — `PRESENT`, `STRIPPED`,
+`NOT_CARRIABLE`. Profile C needs **`NOT_OFFERABLE`**: the signer refused the file before reading a byte
+of it. **`NOT_OFFERABLE` is cured by `mv`; `NOT_CARRIABLE` cannot be cured at all.** Reporting both as
+"fails" costs a client the difference between one line of packager config and a format migration.
+Recorded as `Pattern 430`.
+
+🔴 **This pass's own instruments broke SIX times, and two of the breaks are the useful part.**
+`nohup … &` reported **exit 0** for a build that had not finished. `sign_fragmented_files` **mirrors the
+input path beneath the output directory**, so the harness reported `NO_SIGNED_OUTPUT` for a sign that
+had **succeeded**. A **relative** fragment glob silently matched nothing. `rm -rf "$LAB"` made the
+runner non-idempotent and **destroyed the manual evidence of its own headline** — which is why
+`filename_gate.sh` is self-contained and reproduces the result from scratch. And the citation sweeper
+needed three revisions: **v2 fixed `148-R5`'s 70 % false-positive rate and became a false-NEGATIVE
+generator**, crediting this KB's own internal cross-references (`intel/trends.md`, `repos/trending.md`)
+as resolved sources for unrelated quotations (`149-R3`).
+
+**Substrate audited, not catalogued:** `johncrestani1/m3m3tic` (Apache-2.0, 10,768 B, HEAD
+`1dd747d0d5aa`, **★0**) holds 20 jurisdictions of labelling policy as executable Rego and carries **four
+datable errors** — Korea **21 days early in five places**, the UAE's decree-law **year and date both one
+year out**, the UK CAP Code **four years late**, Nigeria's ARCON Act matching **neither** its assent nor
+its gazette date (`149-P3` HIT). **A generated jurisdiction graph propagates a date error faster than
+prose does, and the graph is what a consumer trusts** (`149-R2`).
+
 ## 2026-12-25 (pass 148) — 🥇🥇🥇 **the packager patch is 87 lines and applies cleanly, and the asset it produces is INVALID: byte-preservation turns out to be necessary and not sufficient, which makes the sidecar correct rather than merely convenient**
 
 Pass 147 nominated this: *"patching preservation into a permissive packager (`shaka-packager`, BSD) is

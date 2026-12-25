@@ -7133,3 +7133,71 @@ implementation.** Treat it as **a specification to implement against**, graded
 
 🔴 **No permissive FCP/Avid/Resolve plug-in for music conform.** CommandPost and MarkerData
 reach into FCP permissively, and **neither moves a cue when the picture changes.**
+
+---
+
+## Pass 140 (2026-12-25) — platforms for the booking/engagement plane: **a CORRECTION to the platform this KB told three passes to build on**
+
+### 🥇🥇🥇 `Pattern 110` was built on a licence this KB never read. It is not NOASSERTION — it is a SPLIT licence
+
+`Pass 50` catalogued **OpenCATS** as ⚠️ *NOASSERTION* and wrote `Pattern 110` — *"Casting on
+OpenCATS: bend the only adopted platform rather than forking a 0★ repo."* **The repository's
+`LICENSE.md` was read this pass, 43,229 B, and its first line settles it:**
+
+> *"This application is available under two licenses.*
+> *1) OpenCATS code is under **Mozilla Public License 2.0***
+> *2) Original code from the 'CATS Project' circa 2007 is under **CATS Public License Version
+> 1.1a** (a modified Mozilla Public License)"*
+
+| Platform | Repo | License — **CORRECTED** | Stars / Forks | Last push | Created | Reading |
+|---|---|---|---|---|---|---|
+| OpenCATS | [opencats/OpenCATS](https://github.com/opencats/OpenCATS) | 🥇 **MPL-2.0** + 🔴 **CATS Public License 1.1a** on 2007-era files (was published as *NOASSERTION*) | 803★ / 338f | 2026-12-22 | 2009-07-17 | **The only adopted ATS on this plane, and it is BUILDABLE.** MPL-2.0 is *file-level* weak copyleft: modified MPL files must be published, surrounding code need not be |
+
+🔴 **What the correction changes, precisely — this makes the platform MORE usable, not less,
+and it adds one engineering obligation:**
+
+1. ✅ **MPL-2.0 is commercially workable** for a Globant engagement. "NOASSERTION" reads as
+   *unknown, therefore do not touch*; MPL-2.0 reads as *build on it, publish your edits to
+   its files*. **Three passes of unnecessary caution.**
+2. 🔴 **But which grant binds a given file is knowable only from that file's own Exhibit A
+   notice, never from `LICENSE.md`.** Any file inherited from the 2007 CATS codebase carries
+   a **bespoke modified MPL**. **Budget a per-file provenance read before quoting** — it is
+   cheap if planned and expensive if discovered at delivery.
+3. 🥇 **This is a NEW licence class for this KB** — `140-R2`, the **split licence**. It is not
+   pass 139's scope preamble: a scope preamble narrows *what one grant covers* (code yes,
+   weights no); a split licence applies *two different grants by the provenance of the file*.
+   Now gated in `compose/code/p140-casting-gate/licence_law7.py`.
+
+### The rest of the platform tier, licences read
+
+| Platform | Repo | License | Stars / Forks | Last push | What it is, and the bar |
+|---|---|---|---|---|---|
+| ChurchCRM | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | ✅ **MIT** (1,076 B, read) | 1,029★ / 707f | **2026-12-25** | People + families + groups + **volunteer roster + events**. 🥇 **The most adopted permissive people-roster platform reachable from this plane, and the one a Japanese film-commission extras register actually resembles** |
+| Open Shot Designer | [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 🔴 **GPL-3.0 (MODIFIED)** (35,809 B, read) — badge said *NOASSERTION* | 67★ / 14f | **2026-12-24** | Production planning for **directors, DPs, ADs and script supervisors** — the AD is the person who orders the background. **The most-starred on-plane production planner, pushed the day before measurement.** 🔴 Copyleft with a modified preamble: read before any derivative |
+| Lancelot | [RoadToMythicGlory/lancelot-ai](https://github.com/RoadToMythicGlory/lancelot-ai) | 🔴 **AGPL-3.0** (34,019 B, read) | 5★ / 0f | 2026-11-07 | Self-hosted broadcast-operations ERP — **the only media-vertical ERP found.** 🔴 Network copyleft |
+| Crewtavo | [jviars/crewtavo](https://github.com/jviars/crewtavo) | 🔴 **AGPL-3.0** (34,523 B, read) | 49★ / 23f | 2026-12-23 | Field-service management — jobs, dispatch, **timesheets**: booking a day's labour, in another industry. 🔴 Network copyleft |
+
+🔴 **The two AGPL files differ by 504 B and BOTH are genuine** (one carries the *How to Apply*
+appendix, one does not). **`140-R1`: for a long-form licence the byte count is not even a
+checksum — it is a statement about which optional appendix the packager pasted.**
+
+### 🔴 Gaps on the platform tier
+
+- **`140-G4` — no vertical platform on Earth models the background VOUCHER.** OpenCATS tracks
+  candidates and pipelines; ChurchCRM tracks volunteers and events; crewtavo tracks timesheets.
+  **None holds the artefact that records a background performer's day** — in/out, bumps,
+  wardrobe, mileage — **and that artefact is now the provenance record a distributor asks for**
+  (see `intel/market.md`). **This is the build gap, and `Pattern 392` specifies it.**
+- **`140-G5` — `Pass 50`'s own casting repositories do not reach the engagement record, and
+  the measurement had to be made by CLONING because the channel lied.** `search/code` with a
+  `repo:` qualifier returned **0 for five of six** pass-50 repositories — **and the control
+  term `the` also returned 0 for the same five**, i.e. they are **not indexed for code search
+  at all.** 🔴 **Five zeros would have been published as absences; the positive control caught
+  it** (`134`'s rule, reproduced). Cloned instead: `jacobgwilliams/casting-site` (210 files) and
+  `mojadollc/castingbackend` (145 files) read **0** for `voucher`, `day rate`, `timesheet`,
+  `payroll`, `call time` and `call sheet`. **`140-P6` HIT — the carve-out holds.**
+- 🥇 **And the clone produced the pass's sharpest captor:** in `casting-site`'s own schema the
+  word **`availability` means CAP-THEOREM AVAILABILITY** — *"17. AVAILABILITY OVER CONSISTENCY"*.
+  **In the plane's best data model, the performer's availability is not what "availability"
+  means.** **`140-P4` HIT twice over** — in this KB (`avail` = the distribution avail of
+  `Pass 16`, 447 local mentions, **0** about a performer) and inside the plane's repositories.

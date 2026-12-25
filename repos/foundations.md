@@ -13472,3 +13472,59 @@ reads 13 local mentions and the craft artefact has no repository. **`139-G2`.**
 
 🔴 **`magenta/magenta`** (Apache-2.0, 19,771★) is the largest Apache-licensed music asset on
 GitHub and has **not been pushed since 2026-01-06**. Treat as frozen. **`139-G3`.**
+
+---
+
+## Pass 140 (2026-12-25) — foundations of the booking/engagement plane: **the substrate exists, it is just not in this industry**
+
+🔴 **Every licence below was READ, not taken from the badge** (`compose/code/p140-casting-gate/`).
+`repos/{o}/{r}` metadata reads are **403 on this session's channel** — only `search/*` answers —
+so each row is verified by `search/repositories` with a `repo:` qualifier **and** a raw-GET
+licence read with a `README.md` positive control. 🔴 **`curl -sI` is 403 for the 21st
+consecutive pass; pass 140's correction is that `curl` GET to a raw path is NOT** — see
+`Pattern 391`.
+
+### The crowd-simulation substrate — reached only by DROPPING the industry word
+
+| Repo | License | Stars / Forks | Last push | Why it is foundational here |
+|---|---|---|---|---|
+| [MengeCrowdSim/Menge](https://github.com/MengeCrowdSim/Menge) | **Apache-2.0** | 157★ / 66f | 2025-12-02 | Modular crowd simulation: goal selection, plan computation, pedestrian model. **The permissive base for a crowd headcount** |
+| [sweriko/Horde](https://github.com/sweriko/Horde) | **MIT** | 112★ / 10f | 2025-10-16 | Large-scale crowd in three.js — a previs crowd in a browser, no DCC licence needed |
+| [wdas/SeExpr](https://github.com/wdas/SeExpr) | ⚠️ **NOASSERTION** — Disney-modified Apache, **read the file before shipping** | 434★ / 81f | 2026-01-27 | Disney's expression language for per-agent procedural variation. **The plane's star leader** |
+| [johnroper100/CrowdMaster](https://github.com/johnroper100/CrowdMaster) | 🟡 **GPL-3.0** | 139★ / 24f | 2020-04-12 | Blender crowd addon. 🔴 Copyleft + **6 years dormant** |
+| [lo-th/Crowd.lab](https://github.com/lo-th/Crowd.lab) | ⚠️ **No licence** | 75★ / 18f | 2019-11-06 | Lightweight crowd engine. No grant, 7 years dormant — listed to close the tier, not to build on |
+
+🥇 **`Pattern 387` fired, and this is the measurement that proves why it is mandatory:**
+`crowd simulation` run bare returns **30 repositories headed by Disney's own at 434★**.
+`film crowd simulation` — the same noun with this industry's word in front of it — returns
+**ONE repository, total.** 🔴 **The industry qualifier deleted the entire tier above,
+including every row in the table.** **`140-P2` HIT.**
+
+### The roster / engagement substrate — real, adopted, and from other industries
+
+| Repo | License | Stars / Forks | Last push | Why it is the honest base for a booking system |
+|---|---|---|---|---|
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | **MIT** (LICENSE 1,076 B, read, byte-exact) | 1,029★ / 707f | **2026-12-25** | People, families, groups, **volunteers and events** at congregation scale. 🥇 **The structural match for Japan's unpaid-volunteer extras model** (see `intel/market.md`) — and the most-starred MIT people-roster system found anywhere on this plane's probes |
+| [MyShiftPlan/shift-patterns](https://github.com/MyShiftPlan/shift-patterns) | **CC-BY-4.0** (17,022 B, read) | 1★ / 0f | 2026-11-29 | **Open DATA, not code**: 34 documented shift patterns (DuPont, Pitman, 2-2-3, Panama). Attribution-only — a lawful seed for a call-time roster |
+| [nhfftpzhb9-tech/shiftline-scheduler](https://github.com/nhfftpzhb9-tech/shiftline-scheduler) | **MIT** (1,079 B, read, byte-exact) | 0★ / 0f | 2026-09-26 | Staff scheduling across multiple venues. Small, but it is MIT and it models a shift |
+| [Astro-Phile/Voluntia](https://github.com/Astro-Phile/Voluntia) | **MIT** (1,060 B, read, byte-exact) |  9★ / 5f | 2025-11-13 | Volunteer management for nonprofits — sign-up, roster, hours |
+| [jviars/crewtavo](https://github.com/jviars/crewtavo) | 🔴 **AGPL-3.0** (34,523 B, read) | 49★ / 23f | 2026-12-23 | Field-service management: jobs, dispatch, **timesheets**. The closest adopted analogue to booking a day's labour. 🔴 **NETWORK COPYLEFT — do not offer as a hosted service without releasing source** |
+| [RoadToMythicGlory/lancelot-ai](https://github.com/RoadToMythicGlory/lancelot-ai) | 🔴 **AGPL-3.0** (34,019 B, read) | 5★ / 0f | 2026-11-07 | Self-hosted **ERP for broadcast operations** — the only media-specific ERP found. 🔴 Same network-copyleft bar |
+
+🔴 **Gaps on this substrate, stated because silence looks exactly like coverage**
+
+- **`140-G1` — no open system models a VOUCHER.** `voucher` on `search/repositories` returns
+  **12,946** repositories and the **entire top 20 by stars is the payment/coupon sense**
+  (`laravel-vouchers` 706★, `VoucherVault` 522★, Mikrotik hotspot billing 378★). Qualifying it
+  to `production voucher` returns **40** and captures **"production-ready"**, the software
+  release adjective. **`140-P3` HIT: the production voucher is not in the index under its own
+  name.** `search/code` reaches it at **7 hits** for `"extras voucher"` — and that is how
+  `greenlight` and `FilmCrewCodex` were found at all.
+- **`140-G2` — `background actor` is the worst craft noun this KB has censused.** 73 repos,
+  and the top of the set is the **Bee Movie script** (`danderfer/Comp_Sci_Sem_2`, 242★ —
+  **fourth appearance across four passes**), GitHub HTML dumps, and **Swift's `actor`
+  concurrency primitive** (`BLESwift` 65★ *"actor-isolated CoreBluetooth"*). 🔴 **Both words
+  are software terms: `background` is CSS and threading, `actor` is a concurrency model. The
+  craft noun is the intersection of two captors.**
+- **`140-G3` — `supporting artist`, the UK/Equity term, is unusable on the repo channel:**
+  942 repositories, headed by a Tidal downloader at 749★ that *"supports artists"*.

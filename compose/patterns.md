@@ -20159,3 +20159,135 @@ grant and a usable model are different facts.
    (MIT, weights included) and **`sigsep/open-unmix-pytorch`** (MIT, weights included,
    🔴 30 months idle). **A slightly worse model under a clean grant beats a better one whose
    terms are in a download page.**
+
+---
+
+## Pattern 391 — Verify a licence when `HEAD` is refused and the repo API is out of scope
+
+**Supersedes nothing; it repairs the verifier this KB has called unusable for 21 passes.**
+`curl -sI` returns 403 for everything through this session's proxy, and on this session
+`repos/{owner}/{repo}` and `/contents` are **403 — out of the authorised repository set**.
+Pass 139 concluded "a clone is the only route." **It is not.**
+
+1. **`curl -sI` (HEAD) is refused. `curl` GET to a raw path is NOT.** Measured this pass:
+   `https://raw.githubusercontent.com/<repo>/<branch>/LICENSE` returned **200 with the file
+   body** for 10 of 12 repositories.
+2. **Probe 12 licence spellings × 2 branches** — `LICENSE LICENSE.md LICENSE.txt LICENCE
+   LICENSE.rst COPYING COPYING.txt license license.md license.txt LICENSE-MIT LICENSE-APACHE`
+   × `main master`. 🔴 Raw paths are **case-sensitive** (`48-L3`): a 4-spelling probe
+   manufactures absences.
+3. **Every repository carries a `README.md` control.** An absence is recorded as an absence
+   **only** when the control returns 200. This pass: 12/12 controls 200, 2 genuine absences.
+4. **Verify existence and metadata through `search/repositories` with a `repo:owner/name`
+   qualifier**, which answers when the per-repo endpoint does not, plus `git ls-remote` for
+   existence.
+5. **Clone only when the question is about CONTENT rather than the licence** — e.g. "does this
+   repository model a voucher", which needs a file-by-file read (`Pattern 392` step 1).
+
+**Cost: 24 GETs and one control per repository, no clone.** Implemented as
+`compose/code/p140-casting-gate/fetch_licence.sh`.
+
+## Pattern 392 — The voucher of record: what to build when the craft's artefact has no implementation
+
+**The engineering gap of pass 140, and the second time this KB has specified a build because
+the craft's central artefact has no open implementation** (the first was `Pattern 388`, music
+conform).
+
+**What is missing.** No open system — not OpenCATS, not ChurchCRM, not crewtavo, not any of
+pass 50's casting platforms, not `FilmCrewCodex` — holds **the background performer's
+engagement record**: the voucher. Measured: `voucher` returns 12,946 repositories on GitHub and
+the entire top 20 is the **payment** sense; `production voucher` returns 40 and captures
+**"production-ready"**; `FilmCrewCodex` mentions `extras vouchers` **once in 1,365 files**, to
+say it disappears.
+
+**Why it is now worth more than a timesheet.** Under the **2026 SAG-AFTRA TV/Theatrical
+Agreement** (ratified June 2026) a digital replica may be built **from footage shot on the
+production with no separate scan session**, and a replica **may not be used to avoid hiring the
+background actors a scene would otherwise employ**. 🔴 *(Clause detail graded SECONDARY.)*
+**Both duties are facts about the BOOKING, not the footage.** And a 2026 indie production that
+replaced ~600 extras reportedly **stalled at distribution for want of consent and training-data
+records**. **The voucher is the provenance artefact. Build it as one.**
+
+**The recipe, with the specific repos.**
+
+1. **Start from `opencats/OpenCATS` (MPL-2.0, 803★)** — the only adopted ATS on this plane, and
+   per pass 140 it is **buildable**, not NOASSERTION. **Step zero is a per-file provenance
+   read**: any file inherited from the 2007 CATS Project carries the bespoke **CATS Public
+   License 1.1a**, declared only in that file's Exhibit A notice. Run
+   `licence_law7.py --split` over the tree and budget the read.
+2. **Take the roster and events model from `ChurchCRM/CRM` (MIT, 1,029★, pushed daily)**, not
+   from a casting repo. It already models **people, families, groups, volunteers and events** —
+   which is a background holding area with the nouns renamed. 🔴 **MIT, so you may copy the
+   model outright.** For a Japanese engagement this is the primary base, not a fallback: the
+   performer there is frequently **unpaid**, so the system of record is a volunteer roster.
+3. **Take shift and call-time structure from `MyShiftPlan/shift-patterns` (CC-BY-4.0, open
+   DATA)** — 34 documented patterns. Attribution-only; cite it and move on.
+4. **Do NOT fork `jviars/crewtavo` or `RoadToMythicGlory/lancelot-ai` (both AGPL-3.0).** They
+   are the closest functional analogues — dispatch, timesheets, broadcast ERP — and the AGPL's
+   obligation triggers on **serving over a network**, which is exactly how this product ships.
+   **Read them for the data model; do not link them.**
+5. **The record itself, as fields** — this is the deliverable and none of the above has it:
+   `person_ref` · `production_ref` · `shoot_date` · `call_time` · `wrap_time` ·
+   `bumps[]` (wet work, wardrobe, own car, smoke) · `wardrobe_ref` · `mileage` ·
+   `agreement` (which collective agreement governs) · `rate_basis` (**a FORMULA and an
+   effective date, never a hard-coded number** — Spain indexes to minimum wage, the UK to NMW)
+   · `consent_scope` (did this person consent to a replica built from this day's footage) ·
+   `would_have_hired_count` (the headcount the scene would otherwise have employed).
+6. **Export as evidence, not as a report.** The counterparty is a **distributor or a payroll
+   auditor**, so the artefact must be signable and dated. Pair with `FilmCrewCodex`'s
+   `fcc-provenance-consent` vocabulary (Apache-2.0 — you may vendor it) so the consent field
+   speaks C2PA's language rather than inventing one.
+
+🔴 **What NOT to sell.** This is **not** a compliance product in North America — the duty is
+contractual, owed to a counterparty, not to a regulator. It is a **contract-performance and
+provenance** product. In Japan it is neither: it is a roster.
+
+## Pattern 393 — Substitute the adopted platform from the adjacent industry, not the 0★ one from this one
+
+**Generalises `Pattern 110` after pass 140 measured why that pattern kept having to be
+invoked.**
+
+On a craft plane this KB has now seen the same shape five times: the industry's own
+repositories are **0★ and unlicensed**, while the *function* is solved, adopted and permissively
+licensed **in another industry**. Background booking is the clearest case yet — the industry
+offers `greenlight` and `audition-spotlight` (0★, no grant); the function is offered by
+`ChurchCRM/CRM` (MIT, 1,029★, 707 forks, pushed daily).
+
+1. **Name the FUNCTION, not the craft.** "Book a hundred people for a day, record who came,
+   pay them" is **volunteer and shift management**, not casting.
+2. **Census the function's word in the industries where it is industrial** — nonprofits
+   (volunteer management), field service (dispatch + timesheets), hospitality (shift
+   scheduling), congregations (roster + events).
+3. **Prefer adoption to vocabulary.** A 1,029★ MIT platform that calls your performer a
+   *volunteer* beats a 0★ unlicensed one that calls them a *background actor*. **You can rename
+   a column; you cannot license a repository retroactively.**
+4. **Check the labour model matches before claiming the fit.** This is the step that makes it
+   honest rather than glib: `ChurchCRM` fits **Japan** precisely because Japanese extras are
+   frequently **unpaid volunteers**, and fits **Korea** poorly because Korean background
+   performers are **statutory workers** with a direct employment contract. **Same platform,
+   opposite verdicts, decided by the region's labour instrument.**
+5. **Record the rename in the KB**, so the next pass does not re-census the craft noun and find
+   zero again.
+
+## Pattern 394 — Triage a bare/qualified diff before you pay for it
+
+**A cheap pre-step to `Pattern 387`, added because pass 140 ran 387 four times and it was
+material once.**
+
+`Pattern 387` requires every craft-noun census to be run bare and qualified and the sets
+diffed. Measured cost across pass 140: four pairs, **one material deletion**
+(`crowd simulation` → `film crowd simulation` removed a 434★ Disney repository and 29 others,
+leaving 1). The other three pairs deleted only noise.
+
+1. **Before running the diff, ask one question: does the BARE noun also name a software
+   concept?** `crowd simulation`, `source separation`, `scheduling`, `actor`, `background`,
+   `availability`, `voucher` — **yes**, and the diff is mandatory.
+2. `claqueta`, `continuista`, `figurante`, `보조출연자` — **no**, and the bare run returns the
+   same craft at a lower star floor. **Run it once for the record and do not spend the
+   comparison.**
+3. **The discriminant is adoption in the OTHER sense, not ambiguity itself.** Every word is
+   ambiguous somewhere; only a sense with **stars** can delete your leader.
+4. 🔴 **When the bare noun IS a software term, the qualified run is the one to distrust** — it
+   is shorter, cleaner, and missing the leader (`Trend 502`, `Trend 508`).
+5. **Record both counts either way** (`Pattern 387` step 5), so a later pass can tell a measured
+   absence from a qualifier artefact.

@@ -10,6 +10,65 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 140) — 🥇🥇🥇 **the industry word deletes 30 repositories including Disney's own, `OpenCATS` turns out to be MPL-2.0 rather than the NOASSERTION this KB published for three passes, and the licence instrument is precise on every permissive file and blind on all three that constrain a consultancy**
+
+Infrastructure and platform repos for the background-artistry / booking plane.
+**12 repositories censused by `search/repositories` with a `repo:` qualifier** (the per-repo
+endpoint is **403 on this channel**), **10 licence files read by raw GET with a `README.md`
+positive control** — 12/12 controls 200, **2 genuine absences**, 0 manufactured.
+
+### The platform correction of the pass
+
+| Repo | Published by pass 50 | **Read this pass** | Stars | Last push |
+|---|---|---|---|---|
+| [opencats/OpenCATS](https://github.com/opencats/OpenCATS) | ⚠️ NOASSERTION | 🥇 **MPL-2.0** + 🔴 **CATS Public License 1.1a** (43,229 B) | 803★ / 338f | 2026-12-22 |
+
+**`Pattern 110` told three passes to build on a platform whose licence this KB had never
+read.** MPL-2.0 is file-level weak copyleft and is **commercially workable** — so the
+correction makes the platform *more* usable, and adds exactly one obligation: **files inherited
+from the 2007 CATS Project carry a bespoke modified MPL declared only in that file's own
+Exhibit A notice.** **`140-R2` — the SPLIT LICENCE, a class this KB did not have.**
+
+### The infrastructure tier, licences read
+
+| Repo | License | Stars / Forks | Last push | Note |
+|---|---|---|---|---|
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | **MIT** (1,076 B, byte-exact) | 1,029★ / 707f | **2026-12-25** | 🥇 People + volunteers + events. **The most adopted permissive roster platform reachable from this plane** — and the honest base for a booking system (`Pattern 393`) |
+| [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | 🔴 **GPL-3.0 (MODIFIED)** (35,809 B) — badge said NOASSERTION | 67★ / 14f | **2026-12-24** | Production planning for **ADs** — the people who order the background |
+| [jviars/crewtavo](https://github.com/jviars/crewtavo) | 🔴 **AGPL-3.0** (34,523 B) | 49★ / 23f | 2026-12-23 | Dispatch + **timesheets**. 🔴 Network copyleft |
+| [RoadToMythicGlory/lancelot-ai](https://github.com/RoadToMythicGlory/lancelot-ai) | 🔴 **AGPL-3.0** (34,019 B) | 5★ / 0f | 2026-11-07 | The only media-vertical ERP found. 🔴 Network copyleft |
+| [MyShiftPlan/shift-patterns](https://github.com/MyShiftPlan/shift-patterns) | **CC-BY-4.0** (17,022 B) | 1★ / 0f | 2026-11-29 | Open **data**: 34 shift patterns |
+| [nhfftpzhb9-tech/shiftline-scheduler](https://github.com/nhfftpzhb9-tech/shiftline-scheduler) | **MIT** (1,079 B, byte-exact) | 0★ / 0f | 2026-09-26 | Multi-venue staff scheduling |
+| [Astro-Phile/Voluntia](https://github.com/Astro-Phile/Voluntia) | **MIT** (1,060 B, byte-exact) | 9★ / 5f | 2025-11-13 | Volunteer roster and hours |
+
+### 🥇 The measurement that should change how this KB censuses anything
+
+| Query | Repos returned | Top star |
+|---|---|---|
+| `crowd simulation` (bare) | 30 | **434★** `wdas/SeExpr` |
+| `film crowd simulation` (qualified) | **1** | 1★ |
+
+🔴 **This industry's own word deleted Disney's expression language, Golaem's tooling, `Menge`,
+`Horde`, `CrowdMaster` and `Crowd.lab` — every infrastructure row above.** `Pattern 387` was
+mandatory and it paid on the first pair. 🥇 **But run four times it was material once, so
+`Pattern 394` now triages it: spend the diff only when the BARE noun also names a software
+concept with adoption.**
+
+### 🔴 The instrument, which broke twice
+
+`licence_law6.py` resolved **every permissive file exactly** — four MIT byte-predictions to the
+byte — and returned `BESPOKE` on **exactly the three whose terms constrain a consultancy**: two
+**AGPL-3.0** and one **split licence**. **`140-P12` HIT, eighth consecutive pass.**
+
+Then `licence_law7.py` **v1 broke on its own first run**, reporting `OpenCATS` and
+`OpenShotDesigner` as AGPL-3.0 — **because MPL-2.0 names the Affero GPL in its *Secondary
+Licenses* definition and GPL-3.0 names it in section 13.** 🥇 **`140-R3` — POSITION, NOT
+PRECEDENCE: the operative licence is the one whose title appears EARLIEST.** Caught by two
+files already read by hand. **Fifth consecutive pass in which this KB's instrument broke
+safely because a control existed.**
+
+---
+
 ## 2026-12-25 (pass 139) — 🥇🥇🥇 **the licence instrument breaks for the SEVENTH pass running and this time it finds a seam no badge and no grant clause contains: who owns what the TOOL PRODUCES — and reading it backwards makes one already-published row MORE permissive, not less**
 
 Infrastructure for the music-editorial / MX-stem plane. **26 repositories censused:

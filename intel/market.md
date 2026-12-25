@@ -29519,3 +29519,197 @@ used AI to make music and 11% had made fully AI-generated music.**
   `138-G5` (Mexico's commencement, 4th pass), **`G66-7` EXECUTION DEBT — 34th consecutive
   pass: nothing deployed or tested against a real system; everything catalogued by bytes,
   metadata and read files.**
+
+---
+
+## Opportunities by region — pass 140 (2026-12-25): the background-artistry / booking plane, **the first plane in this KB where ALL FOUR regions are governed by a COLLECTIVE AGREEMENT and not one by a statute — and the only plane whose deliverable has a published PRICE in three of them**
+
+Sealed in `compose/predictions_pass140.md` (`ad7c845`), pushed before the first search.
+🔴 **Grading, per `Pattern 385`: every instrument below was read through search-result
+quotation, not at its issuing host.** `curl -sI` is 403 (21st pass) and `WebFetch` unusable
+(21st). The SAG-AFTRA Schedule X rates, the PACT/Equity rate card, the Korean judgment and the
+SUTEP scales are **ALL SECONDARY-GRADE** here — several come from casting-agency and payroll
+sites rather than the issuer. 🔴 **Do not put a rate in a client budget on this basis; use it
+to size the opportunity and then buy the current rate card.**
+
+### 🥇🥇🥇 The structural finding that places every region
+
+Pass 137 found four regions whose statutes **missed** the deliverable by carve-out. Pass 138
+found four heterogeneous instruments converging on one question. Pass 139 found that in **3 of
+4** regions the issuer was a **private association** rather than a legislature. **This plane
+completes that movement: it is 4 of 4, and the instrument is the same class in all four — a
+collective agreement between organised labour and an employers' body.**
+
+| Region | Instrument | Issuer — **none is a legislature** | In force | The published price of a day |
+|---|---|---|---|---|
+| **North America** | **2026 TV/Theatrical Agreement**, Schedule X | **SAG-AFTRA ↔ AMPTP** | ✅ Ratified **June 2026** (91.42%), runs **2026-07-01 → 2030-06-30** | **$231/day** general background (from 2026-07-01); $241 special ability; $270 stand-in; **$238** from 2027-07-01 |
+| **EMEA** | **PACT/Equity Supporting Artist Agreement**; Spain's **Convenio de Figurantes** | **PACT ↔ Equity**; Spanish producers ↔ unions | ✅ Rates from **2026-04-01** (UK); **2026-01-01** (ES) | **£114.39 + £13.81 holiday = £128.20**/10-hr day; Spain **€59.00/day** +€9.67 special-day |
+| **APAC** | **Labour-law worker status** + union-brokered **direct contracts** | Seoul Administrative Court + **전국보조출연자노동조합** | ✅ Worker status settled; direct contracts **2026-10-04** | 🔴 **Japan: frequently ¥0** — see below |
+| **LATAM** | **Convenios colectivos 137/75 (cine), 524/07 (TV), 802/23 (publicidad)** | **SUTEP** (Argentina) | ✅ Scales published **2024–2027** | **$190,706/bolo**, categoría *Extra Especial*, October 2026 |
+
+🥇 **Four regions, one class of instrument, and a published rate in three of them. `140-P8`
+HIT at 4 of 4 — stronger than pass 139's 3 of 4. `140-P10` HIT: there is no sized market for
+background casting anywhere, and the honest numbers are a DAY RATE and a HEADCOUNT.**
+**This closes `136-G3`, this KB's longest-standing commercial gap — open since pass 136 and
+carried unclosed through 137, 138 and 139.**
+
+### North America
+
+**The rate is published, the AI rule is in the same agreement, and they are now coupled.** The
+**2026 TV/Theatrical Agreement** was ratified in **June 2026** by **91.42%** and runs to
+**2030-06-30**. General background is **$231/day** from 2026-07-01, rising to **$238**
+(2027-07-01), **$245** (2028-07-01) and **$252** (2029-07-01); special-ability background
+**$241**; stand-ins **$270**. Overtime after eight hours, plus **"bumps"** for wet work,
+wardrobe, or bringing your own car. Under the Commercials Contract a general extra's session
+fee is reported at **$466.60** (2026-04-01 → 2027-03-31).
+
+🥇🥇 **The clause that creates the product.** Secondary summaries of the ratified agreement
+report two provisions that, read together, make the engagement record load-bearing:
+
+1. **A digital replica may be built from footage shot on the production — with no separate
+   scan session** — and such a replica falls under the same consent and payment rules.
+2. **A replica may not be used to avoid hiring the background actors a scene would otherwise
+   employ.**
+
+🔴 **So the production must be able to show (a) that a given person was present and consented
+on a given day, and (b) how many people it would otherwise have hired.** **Both are facts about
+the BOOKING, not about the footage — and the only artefact that has ever recorded them is the
+background voucher.** 🔴 *Clause-level detail graded SECONDARY: ImageVault, AURA and Royall are
+commercial/advocacy sites; the official Schedule X was not reached.*
+
+🔴 **And the market is already moving against the headcount.** A 2026 case study reports an
+indie production that used **~600 AI extras**, saved **~$17,500**, and then **stalled at
+distribution when the distributor asked for consent and training-data records**. One risk
+analysis cites an **unsourced** SAG-AFTRA estimate of *"thousands of background day-player jobs
+already eliminated"* — 🔴 **recorded here as UNVERIFIED and not usable in a deck**; the figure
+appears only on sites that do not cite it.
+
+**Opportunity.** The buyer is a **production or payroll house that must evidence a background
+day under a contract it has already signed**. The product is a **voucher of record**: person,
+date, call time, out time, bumps, wardrobe, consent scope, and a would-have-hired headcount —
+exportable as evidence to a distributor. 🥇 **It is not a compliance product and not an HR
+product: it is a PROVENANCE product that happens to be a timesheet.**
+
+### EMEA
+
+**Two collective agreements, two published rate cards, and the rates are indexed to the minimum
+wage rather than negotiated afresh.** The **PACT/Equity Supporting Artist Agreement** sets a
+basic day rate of **£114.39 plus £13.81 holiday pay = £128.20** for a 10-hour day from
+**2026-04-01**, overtime **£9.53 per half hour** beyond 10 hours, costume fitting **£57.20**,
+and a **£14.30** public-holiday/night enhancement — **tied to National Minimum Wage changes**.
+A separate **FAA/PACT** background schedule covers London and the south-east at **£111.21 +
+£13.42**, and PACT/Equity rates apply outside London (beyond a 40-mile radius of Charing
+Cross) where no BBC or ITV agreement governs. The parent **Pact/Equity TV Agreement** ran a
+three-year deal of **+7% (2024-01-01), +3.5% (2025-01-01), +3% (2026-01-01)**.
+
+**Spain runs a dedicated extras agreement, separate from the actors' one:** the *Convenio de
+Figurantes de Obras Audiovisuales* sets **€59.00/day** from **2026-01-01** with a **€9.67**
+special-working-day supplement, and a **€60.88/day** minimum reported for 2027. 🥇 **Its
+2016–2019 state agreement remains in force by *ultraactividad* until a successor is signed** —
+**the rates move by formula while the agreement itself is a decade stale.** 🔴 **A system that
+hard-codes a rate will be wrong here; a system that stores the FORMULA and its effective date
+will not.**
+
+🥇 **Where the rate card actually lives is itself the finding.** The PACT rate card was reached
+as a PDF on **a casting agency's site (`celex.co.uk`) and a payroll vendor's (`downloads.adc.ep.com`,
+Entertainment Partners)** — not at PACT. **The buyer's own spec is distributed by its
+counterparties.** *(`Pattern 385`, third plane running.)*
+
+**Opportunity.** The buyer is a **UK/Spanish production or payroll bureau applying a formula-
+indexed rate card across agreements that overlap by geography**. The product is a **rate
+engine**: which agreement governs this booking (PACT/Equity vs FAA/PACT vs BBC vs ITV vs
+Convenio de Figurantes), at which effective date, with which supplements. 🔴 **The
+discriminant is a 40-mile radius from Charing Cross — a GEOFENCE. That is engineering, and
+nobody has shipped it.**
+
+### APAC
+
+🥇🥇 **The one region where the instrument is LABOUR LAW — and the two countries inside it run
+opposite models.**
+
+**Korea — the performer is a worker, and the intermediary is being removed.** The Seoul
+Administrative Court held that drama **보조출연자** (background performers) **are workers under
+the Labor Standards Act (근로기준법)**, reasoning that they work under the on-site director's
+supervision and are paid **in proportion to the time they are mobilised** — the court's own
+dependency test asks whether the employer sets the work content and fixes the hours and place.
+🔴 *The judgment is from the 2010s, not 2026, and is cited here at second hand.*
+**Then, on 2026-10-04:** **150 background performers** on Seoul's *정조대왕 능행차* (King Jeongjo
+royal procession) signed **direct employment contracts with the production company, bypassing
+the multi-level subcontracting chain (다단계 하도급)** — reported as **the first time** this has
+happened in a Seoul-City-sponsored cultural project, per the **전국보조출연자노동조합** (National
+Background Performers' Union) and a Seoul city councillor's office, which states an intent to
+extend it to other public bodies and to normalise a standard labour contract. 🔴 **Sourced from
+the union and the councillor's office; the production company's side was not reached.**
+
+🥇 **The engagement-record problem in its purest form: what is being dismantled is the
+SUBCONTRACTING CHAIN, and the reason it matters is that when a performer is booked through
+intermediaries, the record of their day belongs to none of them.**
+
+**Japan — the opposite: there may be no rate at all.** Film-commission extras registration is
+**free and routinely carries no appearance fee and no travel allowance** (*出演料なし*,
+travel at the performer's own expense); 2026 recruitment notices for feature films describe
+**unpaid volunteer** participation. Where extras are paid, a secondary guide puts the going
+rate at **¥5,000–10,000 per day**, paid **per appearance (1回あたりの出演料), not hourly**.
+🔴 **No public 2026 guideline for 芸能従事者 or extras was found at MHLW or the actors'
+associations — an informed gap, `140-G6`.**
+
+🔴 **The consequence for tooling, stated plainly: Japan's background performer often has no
+rate to record and no payroll to feed, so the engagement record has no commercial driver
+there.** 🥇 **The structural analogue is not a casting system — it is a VOLUNTEER ROSTER, and
+the most adopted permissive one is `ChurchCRM/CRM` (MIT, 1,029★).** *(See
+`verticals/solutions.md`; the substitution is deliberate and is specified in `Pattern 393`.)*
+
+**Opportunity.** Two different products in one region. **Korea:** a **direct-engagement record
+that survives the removal of the intermediary** — the union's own stated goal is a standard
+labour contract, and a standard contract needs a standard record. **Japan:** a **volunteer
+roster with a consent scope**, not a payroll system. 🔴 **Selling the Korean product into Japan
+would fail on the first question: what is the day rate.**
+
+### LATAM
+
+**The region answers with labour, and it has the most granular rate card of the four.**
+Argentina's **SUTEP** maintains **three separate collective agreements** by medium — **137/75**
+for film extras (*Extras Cinematográficos*), **524/07** for television extras, and **802/23**
+for advertising-film extras — with salary scales published across **2024 to 2027**. The 802/23
+scale gives **$190,706 per *bolo*** for the *Extra Especial* category as of **October 2026**.
+🔴 *The figure is a third-party summary; SUTEP's own grid was not reached. Note also that a
+widely reposted "Convenio Colectivo SUTEP 2026" document is a repost of **524/07**, which
+entered force in 2008 — **not** a new 2026 agreement. This KB records the misdating because a
+search result presents it as current.*
+
+🥇 **The unit of engagement in this region has its own word: the *bolo* — one day's engagement
+of an extra, priced as a unit.** **No other region's rate card has a name for the thing being
+bought.** 🔴 **`140-P14` HIT: LATAM's on-plane instrument is labour (convenios, SUTEP), not an
+AI-provenance rule — inverting pass 139, where LATAM was the region that published the AI
+registration FIELD. The same region answers two adjacent planes from two different bodies of
+law.**
+
+**Opportunity.** The buyer is a **service producer running international productions across
+three agreements that differ by MEDIUM rather than by geography** — a shoot that is part
+advertising and part television crosses 802/23 and 524/07 on the same day. The product is the
+***bolo* ledger**: medium, category, convenio, scale date, per-unit price. 🥇 **Argentina is
+also where a global production buys crowd days cheaply, which makes it the region where the
+would-have-hired headcount in the North American clause actually gets decided.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`140-G6` — Japan has no reachable public instrument**, only job listings and blogs. In the
+  world's third-largest content market, **the absence of a rule about unpaid extras is itself
+  the thing to verify next pass** — probe MHLW (厚生労働省) and 日本俳優連合 directly.
+- **`140-G7` — Mexico and Brazil returned NOTHING on background-performer rates or agreements.**
+  Searched in Spanish and Portuguese alongside Argentina; **LATAM is Argentina on this plane**,
+  exactly as pass 139 found it was Brazil on the music plane. 🔴 **The region is never "LATAM" —
+  it is whichever single country the probe happened to reach. Probe per country, per society.**
+- **`140-G8` — Canada, India and China: not probed.** Stated so it is not read as coverage.
+- **`140-G9` — the SAG-AFTRA Schedule X, the PACT rate card and the SUTEP grid were all read at
+  SECOND HAND.** All three issuers publish; none was reached. 🔴 **But `138`'s `3052-R7`
+  applies and paid out twice this pass: the PACT card exists as a PDF on at least two
+  counterparty hosts. Before declaring an issuer unreachable, probe its counterparties.**
+- **`140-G10` — the "thousands of background day-player jobs eliminated" figure is UNSOURCED**
+  and appears only on sites that do not cite it. **Not usable. Recorded as unresolved.**
+- **`140-G11` — no primary text was read, 21st consecutive pass.**
+- **Inherited and still open:** `139-G7` (EU AI Act Art. 50 at eur-lex — **46th consecutive
+  pass**), `139-G8` (GEMA v Suno date still disputed), `136-G1` (Rome Convention / WPPT, 5th
+  pass), `138-G5` (Mexico's commencement, 5th pass), and **`G66-7` EXECUTION DEBT — 35th
+  consecutive pass: nothing deployed or tested against a real system; everything catalogued by
+  bytes, metadata and read files.**

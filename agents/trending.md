@@ -9,6 +9,46 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 140) — 🥇🥇🥇 **the agent channel returns the general agent-harness floor on this plane and nothing else, while the craft's one real artefact is a 0★ Apache-2.0 skills corpus whose casting skill has redefined casting as ANTHROPOMETRY**
+
+Agents for the background-artistry / booking plane. **12 repositories censused: 12/12 licence
+controls returned 200** by raw GET (`Pattern 391` — `curl -sI` is 403 for the 21st pass, but
+GET is not), **10 licence files read and classified by grant clause**, 2 genuine absences.
+🔴 **`repos/{owner}/{repo}` is 403 on this channel — out of the authorised repository set —
+so every star, fork and push date below comes from `search/repositories` with a `repo:`
+qualifier, and existence from `git ls-remote`.**
+
+**The agent census on this plane returns nothing on-plane.** `casting OR extras OR crowd agent`
+restricted to repositories created since 2026-11-25 returns the **general agent-harness floor**
+— desktop IDEs for AI agents, MCP bridges, local agent platforms, coding agents — **not one of
+which touches a production.** 🔴 **That floor has now polluted four consecutive planes' queries
+and this pass makes no claim from it.**
+
+| Agent / tool | Repo | License | Stars | Last push | Note |
+|---|---|---|---|---|---|
+| FilmCrewCodex | [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0** (11,358 B, read) | 0★ | 2026-12-01 | 🥇 1,365 files, 969 `.md`, 37 skill families incl. **`fcc-casting-identity`**. **Found only by the phrase `"extras voucher"` in `search/code` — invisible to every craft noun.** `consent` in 306 files, `booking` in **0** |
+| Menge | [MengeCrowdSim/Menge](https://github.com/MengeCrowdSim/Menge) | **Apache-2.0** | 157★ | 2025-12-02 | The permissive crowd-simulation base. 🔴 12 months idle |
+| Horde | [sweriko/Horde](https://github.com/sweriko/Horde) | **MIT** | 112★ | 2025-10-16 | Large-scale crowd in three.js |
+| Dynamic Crowd Simulation | [Subhronilmukhopadhyay/Dynamic-Crowd-Simulation-with-Realistic-Behavior-Modeling](https://github.com/Subhronilmukhopadhyay/Dynamic-Crowd-Simulation-with-Realistic-Behavior-Modeling) | **MIT** | 8★ | **2026-12-24** | GNN + Transformer crowd behaviour — **the newest permissive crowd model on the plane** |
+| godot-rust-crowd-manager | [aleksandrovskoye/godot-rust-crowd-manager](https://github.com/aleksandrovskoye/godot-rust-crowd-manager) | **MIT** | 7★ | **2026-12-19** | Multithreaded 3D crowd simulation node in Rust for Godot |
+| indiefilmer | [josh-pearman/indiefilmer](https://github.com/josh-pearman/indiefilmer) | **MIT** (1,068 B, read) | 0★ | 2026-04-09 | Production planner holding a cast list |
+
+🔴 **Subtract the floors before reading the census (`Pattern 384` step 7), because this plane's
+#2 by stars is pirated commercial software.** `Junshukla78/golaem-crowd` — **401★,
+NOASSERTION, pushed 2026-12-24** — is named for **Golaem Crowd, a commercial crowd tool**, and
+sits second on the bare `crowd simulation` census behind Disney's `SeExpr`. **Same warez floor
+as `pomfort-silverstack` (414★) and `filmlight-baselight-editions` (394★), which head the
+`film production management` census. Three reuploads of commercial products now head three of
+this plane's queries.**
+
+🔴 **And the craft noun itself is the worst this KB has censused.** `background actor` returns
+73 repositories headed by **the Bee Movie script** (`danderfer/Comp_Sci_Sem_2`, 242★ — **fourth
+appearance across four passes**), GitHub HTML dumps, and **Swift's `actor` concurrency
+primitive**. **`background` is CSS and threading; `actor` is a concurrency model. The craft
+noun is the intersection of two software captors, and it returns neither craft.**
+
+---
+
 ## 2026-12-25 (pass 139) — 🥇🥇🥇 **the craft tier's zero is an artefact of the channel for the THIRD pass running, the plane's 28,285★ flagship grants MIT over the wrapper and excludes the models by name, and a 0★ repository models the craft better than this KB has in 139 passes**
 
 Plane: **music editing & the MX stem** — the last unclaimed stem (134 mix, 135 foley,

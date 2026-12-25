@@ -12363,3 +12363,75 @@ central mechanical task — picture re-cuts, cues must move, hit points must be 
 has **no open implementation at any star level**. The only artefact that even models the
 problem is `CineForge`'s `picture_version` field, and a field is not an implementation.
 **That is the engineering gap on this plane — see `Pattern 388`.**
+
+---
+
+## Pass 140 (2026-12-25) — background artistry & the booking/engagement record: **the permissive tier on this plane SYNTHESISES a crowd and nothing on it ENGAGES one**
+
+Sealed in `compose/predictions_pass140.md` (`ad7c845`), pushed before the first search.
+🔴 **Carve-out held and measured:** `Pass 50` owns the casting *platform*, the audition and
+performer consent. This pass owns the **booking** and the **engagement record** — the avail,
+the call time, the **voucher**, the day rate, the crowd headcount. `casting` as a whole word
+read **125** local mentions at seal; the booking vocabulary read **0** (`supporting artist`,
+`extras casting`, `background wrangler`, `crowd count`, `figurante`, `engagement record`,
+`availability check`, `보조출연자`, `エキストラ` — all zero).
+
+### 🥇🥇🥇 The headline, measured three independent ways
+
+**Open source has the tooling to GENERATE a crowd and none to ENGAGE one.**
+
+1. **The permissive ≥10★ tier on this plane is crowd SIMULATION** — `Menge` (Apache-2.0,
+   157★) and `Horde` (MIT, 112★). Both are real, both are usable, **and neither books
+   anybody.** They are the substitute for the booked crowd, not a tool for it.
+2. **In the plane's only permissively licensed craft corpus — `FilmCrewCodex`, 1,365 files,
+   Apache-2.0 — `consent` appears in 306 files and `booking` in ZERO.** So do `day rate`,
+   `timesheet`, `release form` and `chaperone`. The single phrase `extras vouchers` appears
+   **once in 1,365 files**, in a sentence listing the logistics that *disappear*.
+3. **The artefacts that DO model a booking are 0★ and carry no grant at all** — verified
+   absent with a 200 control, so genuinely all-rights-reserved.
+
+🔴 **And the commercial consequence is already documented:** a 2026 indie production
+reportedly saved **~$17,500** with synthetic crowds, then **stalled at distribution when the
+distributor asked for consent and training-data records** it could not produce. **The
+artefact the distributor wanted is the engagement record. It exists in no open system.**
+*(Graded 🔴 secondary/low-quality — a single uncorroborated case study; see `intel/market.md`.)*
+
+### Tier 1 — permissive, ≥10★, and genuinely usable (but on the SUBSTITUTION side)
+
+| Agent / tool | Repo | License | Stars / Forks | Last push | What it actually does |
+|---|---|---|---|---|---|
+| Menge | [MengeCrowdSim/Menge](https://github.com/MengeCrowdSim/Menge) | **Apache-2.0** | 157★ / 66f | 2025-12-02 | Crowd-simulation framework with pluggable pedestrian models — the most adoptable permissive crowd engine on the plane. 🔴 **12 months idle** |
+| Horde | [sweriko/Horde](https://github.com/sweriko/Horde) | **MIT** (LICENSE read) | 112★ / 10f | 2025-10-16 | Large-scale crowd simulation in three.js — browser-native, the cheapest route to a previs crowd headcount |
+| CrowdMaster | [johnroper100/CrowdMaster](https://github.com/johnroper100/CrowdMaster) | 🟡 **GPL-3.0** | 139★ / 24f | 2020-04-12 | Blender crowd-simulation addon. 🔴 **Copyleft and dormant since April 2020** — reference, not a base |
+| SeExpr | [wdas/SeExpr](https://github.com/wdas/SeExpr) | ⚠️ **NOASSERTION** (Disney-modified Apache) | 434★ / 81f | 2026-01-27 | Walt Disney Animation Studios' embeddable expression language, used to drive procedural variation across a crowd. **The plane's most-starred repository — and `film crowd simulation` cannot see it** |
+| FilmCrewCodex | [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0** (LICENSE 11,358 B, read) | 0★ / 0f | 2026-12-01 | 1,365 files / 969 `.md` of film-crew skills incl. **`fcc-casting-identity`**, `fcc-provenance-consent`, `fcc-performance`. Ships `NOTICE`, evals and `build/lint.py`. **Reached only by a practitioner phrase — invisible to every craft noun** |
+| indiefilmer | [josh-pearman/indiefilmer](https://github.com/josh-pearman/indiefilmer) | **MIT** (LICENSE 1,068 B, read) | 0★ / 0f | 2026-04-09 | Film production planner: cast, crew, scenes. The only MIT artefact that holds a cast list at all |
+
+**Six rows, and the honest reading of them: four simulate a crowd, one documents a craft, one
+plans a production. Not one books a performer or records a day.**
+
+### 🥇🥇 The skill that redefines the craft — read, not inferred
+
+`FilmCrewCodex`'s `fcc-casting-identity/SKILL.md` states its own scope as **"Casting
+transformed for generated production"**. Its deliverable is `identity_spec.yaml`: age, build,
+**numeric stature in metres above the floor**, derived **eye heights by pose**, identity
+invariants, relative scale — validated by `scripts/check_identity_scale.py --table`.
+
+🥇 **Casting here is an ANTHROPOMETRY problem, not an engagement.** And the corpus's word
+`background` (151 files) means **the background of the FRAME**, not the performer; its `crowd`
+(81 files) is "crowd built from real photos (consent required)". **The only permissive corpus
+that models casting has replaced the booked human with a measured geometry and a consent
+record.**
+
+### Tier 2 — on-plane, and unusable: verified absent licences with positive controls
+
+| Artefact | Repo | License | Stars | Last push | Why it cannot be built on |
+|---|---|---|---|---|---|
+| greenlight — `ExtrasManager.tsx` | [jhartman00/greenlight](https://github.com/jhartman00/greenlight) | ⚠️ **No licence** (12 names × 2 branches probed, control `README.md` = 200) | 0★ / 0f | 2026-04-06 | Carries `src/components/scheduling/ExtrasManager.tsx` — **the only component on GitHub named for managing extras inside a scheduler.** No grant |
+| audition-spotlight — `BackgroundExtraRelease.tsx` | [PerformersappAI/audition-spotlight](https://github.com/PerformersappAI/audition-spotlight) | ⚠️ **No licence** (same probe, control = 200) | 0★ / 0f | 2026-12-19 | Ships an actual **Background Extra Release** agreement page — the engagement-time consent artefact this plane needs. No grant. Pushed 6 days before measurement |
+| App Registro de Extras por Casting | [alexrodriguezpolo/AppRegistrodeExtrasporCasting](https://github.com/alexrodriguezpolo/AppRegistrodeExtrasporCasting) | ⚠️ **No licence** | 0★ / 0f | **2014-06-06** | *"Registros de Extras"* — the plane's only Spanish-language extras registry, and **the only artefact that names the register itself.** Dormant 12 years |
+
+🔴 **`140-P5` SPLIT.** The literal limb HOLDS — **no permissive repository at any star level
+books a background performer or models a voucher.** The guard limb is **REFUTED**: a permissive
+≥10★ tier on this plane does exist (`Menge` 157★ Apache-2.0, `Horde` 112★ MIT). **It is entirely
+on the substitution side, which is a finding and not a rescue.**

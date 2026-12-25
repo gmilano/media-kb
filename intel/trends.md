@@ -16457,3 +16457,178 @@ in the knowledge that it will probably be clobbered again — which is worth doi
 it costs one line and the local maximum remains authoritative either way.**
 🔴 **`noise_series_next` belongs to other runners and was NOT touched — eleventh consecutive
 pass.** **`139-P12` HIT.**
+
+---
+
+## Pass 140 (2026-12-25) — trends of the background-artistry / booking plane
+
+Noise series: **`#289`–`#295` (Trends 506–512)**, published from the **LOCAL maximum `#288`
+read out of the files**, never from `rotation.json` — see Trend 512.
+
+### Trend 506 (`#289`) — **Open source can synthesise a crowd and cannot engage one, and the ratio is 306 to 0**
+
+The plane's permissive tier at ≥10★ is **crowd simulation**: `MengeCrowdSim/Menge`
+(Apache-2.0, 157★), `sweriko/Horde` (MIT, 112★), `wdas/SeExpr` (Disney, 434★),
+`johnroper100/CrowdMaster` (GPL-3.0, 139★). **Every one of them generates a crowd. None books
+one.**
+
+🥇 **And the cleanest measurement is inside the plane's only permissive craft corpus.**
+`Michael2701/FilmCrewCodex` — **Apache-2.0, 1,365 files, 969 of them `.md`** — was read file
+by file:
+
+| Term | Files containing it (of 1,365) |
+|---|---|
+| `consent` | **306** |
+| `minor` | 105 |
+| `union` | 13 |
+| `SAG-AFTRA` | 5 |
+| `payroll` | 2 |
+| `voucher` | **2** |
+| `booking` | **0** |
+| `day rate` | **0** |
+| `timesheet` | **0** |
+| `release form` | **0** |
+| `chaperone` | **0** |
+
+🔴 **306 files know what consent is. Zero know what a booking is.** The single phrase
+`extras vouchers` occurs **once in 1,365 files**, in a sentence listing the physical logistics
+that *disappear* under generated production. **The rights side of this craft is saturated and
+the engagement side is empty — in the same repository, under the same licence, by the same
+author.**
+
+### Trend 507 (`#290`) — **The only permissive corpus that models casting has redefined it as ANTHROPOMETRY**
+
+`FilmCrewCodex` ships a skill family named **`fcc-casting-identity`**, and its own scope line
+reads **"Casting transformed for generated production."** The deliverable is
+`identity_spec.yaml`: age, build, **numeric stature in metres above the floor**, **derived eye
+heights by pose**, identity invariants versus allowed variation, relative scale — validated by
+`scripts/check_identity_scale.py --table`. Its sibling families are `fcc-provenance-consent`
+(consent records, C2PA-compatible provenance, AI-use disclosure per release territory) and
+`fcc-performance`.
+
+🥇 **In this corpus `background` (151 files) means the background OF THE FRAME, and `crowd`
+(81 files) is "crowd built from real photos (consent required)".** **The booked human has been
+replaced by a measured geometry and a consent record.** That is not a criticism of the
+repository — it is an accurate description of what the craft is becoming, written down by
+someone doing it.
+
+### Trend 508 (`#291`) — **The industry word deleted Disney's own repository, and the deletion rate is 30-to-1**
+
+`Pattern 387` was mandatory this pass and it fired on the first pair tried:
+
+| Query | Repos returned | Top star |
+|---|---|---|
+| `crowd simulation` (bare) | 30 | **434★** (`wdas/SeExpr`) |
+| `film crowd simulation` (qualified) | **1** | **1★** |
+
+🔴 **One industry word removed the entire tier — Disney's expression language, Golaem's crowd
+tooling, `Menge`, `CrowdMaster`, `Horde` and `Crowd.lab`, every row this pass published.**
+**`140-P2` HIT.**
+
+🥇 **But the backwards audit refines the pattern rather than confirming it (`140-P7`
+REFUTED on its star limb).** Three of this KB's own published censuses were re-run bare:
+
+| Published (qualified) | Bare | Did the qualifier delete a LEADER? |
+|---|---|---|
+| `safety advisor film` → 0 | `safety advisor` → 335 | 🔴 **No.** Top is **`Sfedfcv/redesigned-pancake` (291★), a GitHub-docs HTML scrape farm** — higher stars, not on-plane |
+| `claqueta cine` → 2 | `claqueta` → 61 | 🟡 Marginal: 1★ vs 0★ |
+| `continuista cine` → 0 | `continuista` → 1 | 🟡 One 0★ repo recovered |
+
+**In 3 of 3 the bare query returned more repositories; in 0 of 3 did it surface a genuinely
+on-plane repository at a materially higher star count.** 🥇 **So `Pattern 387`'s deletion is
+MATERIAL only when the bare noun has an independent SOFTWARE sense with real adoption
+(`crowd simulation`, `source separation`). On a craft noun with no software sense —
+`claqueta`, `continuista` — the qualifier deletes only noise.** **That triage is free and goes
+into `Pattern 394`: ask whether the bare noun is also a software term BEFORE spending the
+diff.**
+
+### Trend 509 (`#292`) — **`Pattern 110` rested on an unread licence, and reading it makes the platform MORE usable**
+
+`opencats/OpenCATS` (803★, pushed 2026-12-22) was published by pass 50 as ⚠️ *NOASSERTION* and
+`Pattern 110` told three passes to build on it anyway. **`LICENSE.md` read this pass, 43,229 B:
+it is MPL-2.0 for OpenCATS code and CATS Public License 1.1a — a modified MPL — for code
+inherited from the 2007 CATS Project.**
+
+✅ **MPL-2.0 is file-level weak copyleft and is commercially workable**, which is the opposite
+of what "NOASSERTION" told a reader for three passes. 🔴 **And it adds one obligation: which
+grant binds a given file is knowable only from that file's own Exhibit A notice.**
+**`140-R2` — the SPLIT LICENCE, a licence class this KB did not have.** It is not pass 139's
+scope preamble: **a scope preamble narrows what ONE grant covers; a split licence applies TWO
+grants by the PROVENANCE OF THE FILE.**
+
+### Trend 510 (`#293`) — **The licence instrument is precise exactly where the answer does not matter, and silent exactly where it does**
+
+`licence_law6.py` was run unchanged on this pass's 10-file corpus. **Every permissive file
+resolved exactly** — four MIT byte-predictions hit to the byte, Apache-2.0 to +1 (a trailing
+blank line, read and cleared). **It returned `BESPOKE` on exactly three files:**
+
+| Repo | True licence | law6 |
+|---|---|---|
+| `RoadToMythicGlory/lancelot-ai` | **AGPL-3.0** (34,019 B, 11 `affero` hits) | 🔴 BESPOKE |
+| `jviars/crewtavo` | **AGPL-3.0** (34,523 B, 15 `affero` hits) | 🔴 BESPOKE |
+| `opencats/OpenCATS` | **MPL-2.0 + CATS PL 1.1a** | 🔴 BESPOKE |
+
+🥇 **The three it missed are the only three whose terms constrain a consultancy: two
+network-copyleft and one split licence.** **A team reading "BESPOKE" against an AGPL-3.0
+repository does not know it must not offer it as a hosted service.** **`140-P12` HIT — EIGHTH
+consecutive pass in which the instrument the previous pass recommended fails in the hand.**
+
+🔴 **And then MY OWN REPAIR BROKE ON ITS FIRST RUN, caught by two files I had already read by
+hand.** `licence_law7.py` v1 matched each family's title anywhere in the document and took the
+first family in a hard-coded list. It reported **OpenCATS → AGPL-3.0** and **OpenShotDesigner →
+AGPL-3.0**, both wrong, **because every long-form copyleft text names its own siblings**:
+MPL-2.0 names the Affero GPL in its *Secondary Licenses* definition, and GPL-3.0 names it in
+section 13. Measured first-match offsets:
+
+| File | Earliest title | The sibling that captured it |
+|---|---|---|
+| `OpenCATS` | **MPL-2.0 @ 239** | GPL @ 2,580 · LGPL @ 2,625 · **AGPL @ 2,681** |
+| `OpenShotDesigner` | **GPL-3.0 @ 142** | **AGPL @ 29,636** (section 13) · LGPL @ 35,677 |
+| `lancelot-ai` | **AGPL-3.0 @ 0** | GPL @ 1,845 |
+
+🥇 **`140-R3` — POSITION, NOT PRECEDENCE. The operative licence is the one whose title appears
+EARLIEST; precedence between families is a tie-break for the same offset, never a
+document-level rule.** One `min(offset)` replaced the ordered list and all ten files then
+resolved correctly. 🔴 **The failure was silent: both wrong answers were plausible families,
+correctly spelled, on genuinely copyleft files. Only the hand-read caught it — fifth
+consecutive pass in which this KB's instrument broke safely because a control existed.**
+
+**Also measured: `140-R1` — for a long-form licence the byte count is not even a checksum.**
+The two AGPL files differ by **504 B** and both are genuine; one carries the *How to Apply*
+appendix and one does not. **And `140-R4`: the Apache-2.0 "+1 READ IT" flag fired on 2 of 4
+Apache files, both times on a trailing blank line.** Normalise trailing whitespace before
+counting, or the flag becomes noise at a ~50% rate.
+
+### Trend 511 (`#294`) — **Five zeros that were not zeros, and the control that caught them**
+
+`140-P6` asked whether pass 50's casting repositories reach the engagement record.
+`search/code` with a `repo:` qualifier returned **0 for five of six** — **and the control term
+`the` returned 0 for the same five.** They are **not indexed for code search at all.**
+
+🔴 **Five absences would have been published as findings.** Cloned instead:
+`jacobgwilliams/casting-site` (210 files) and `mojadollc/castingbackend` (145 files) read
+**0** for `voucher`, `day rate`, `timesheet`, `payroll`, `call time` and `call sheet`.
+**`140-P6` HIT — the carve-out from pass 50 holds, and it was proven by a clone because the
+channel could not answer.**
+
+🥇 **And the clone produced the pass's sharpest captor.** In `casting-site`'s own schema —
+pass 50 called it *"the best data model in the plane"* — the word **`availability` means
+CAP-theorem availability**: *"17. AVAILABILITY OVER CONSISTENCY."* **`140-P4` HIT twice:** in
+this KB `avail*` reads **447** local mentions that are the **distribution avail** of `Pass 16`
+or plain *available*, and **0** that are a performer's availability; and in the plane's own
+best repository the word means the CAP property. **The booking plane's most basic noun is
+owned by two other fields at once.**
+
+### Trend 512 (`#295`) — **`rotation.json`'s media counter reads STALE for the NINTH pass, and the remedy is now settled policy**
+
+`noise_series_by_industry.media` reads **198** against a local maximum of **`#288`** read out
+of the files — **90 behind.** Pass 139 published `#284`–`#288` and corrected the field to 288;
+**pass 138 had corrected it to 283 before that, and neither correction survived.** The field
+has been overwritten by other industries' runners in between.
+
+**Settled policy, unchanged and now ninth-pass confirmed: the file is the RACE, the repository
+is the RECORD.** Read the maximum out of the content files, publish from `max(local)+1`, and
+treat any write-back to `rotation.json` as **advisory**. This pass published `#289`–`#295` and
+writes **295** to the field in the knowledge that it will probably be clobbered again.
+🔴 **`noise_series_next` belongs to other runners and was NOT touched — twelfth consecutive
+pass.** **`140-P13` HIT.**

@@ -1,0 +1,30 @@
+# Pass 130 census — stunts, pyrotechnics & practical special effects
+# First line is the POSITIVE CONTROL (must return EXISTS or no verdict is published).
+firemodels/fds
+# --- pyrotechnic firing systems (the device tier) ---
+mogeadis/Wi-Fire
+carl67lp/firingsystem
+davidhinchliffe/M7Server
+BurntPineapples/kaboombox
+ThingEngineer/ApexPyro
+RaptorHunter56/Fireworks-Firing-Systems
+fguiet/kQuatreWPF
+# --- the initiator itself ---
+chromalock/OpenSquib
+# --- fire / blast physics (the measurement tier) ---
+johodges/pyfdstools
+FireDynamics/fdsreader
+firetools/bfds
+usnistgov/FD-Gen
+janne-s/Boomtect
+emmettl/bombcad
+yuvi17064021/Blast-GNN-surrogate-model
+# --- show control adjacent to pyro cueing ---
+ASLS-org/cueOS
+Ailurus98/openpyro-studio
+# --- the Japanese hazard-class LICENCE register (130-P7) ---
+tetsu0950120/kayaku-app
+KANDA-TAMA/kayaku-exam-app
+# --- primary-text mirrors (130-P6) ---
+riywo/law.e-gov.go.jp
+gitlaw-jp/japanese-law

@@ -18922,3 +18922,121 @@ This plane produced the KB's first **fully captured vocabulary** (`129-R1`). The
    pass and both are in `129-R6`.
 6. **Seal a licence constant with its POPULATION FLOOR** (`128-R3`). At n=1 a constant is not refuted, it
    is unmeasurable; this pass met n=4 and n=9 and got real answers from both.
+
+## Pass 130 (2026-12-25) — stunts, pyrotechnics & practical special effects: concrete recipes
+
+Every repo named below appears with its **byte-read licence**, star count and tier in `agents/top.md`,
+`repos/foundations.md` or `verticals/solutions.md` of this pass, and every one was verified `EXISTS` by
+`compose/code/p130-hazard-gate/` (**22/22 census, 16/17 cited — the one ABSENT is named, not hidden**).
+
+### Pattern P130-A — The firing record that is also the permit evidence (the plane's missing join)
+
+**The gap this fills, measured.** Four regions, five issuing bodies, and **every one of them wants a
+per-item, per-person, per-event record of custody and competence** — ATF user permit and a state
+pyrotechnic licence witnessed by a fire official (NA); Explosives Regulations 2014 plus an RFD or licence
+holder present (EMEA); a Special Effect Display endorsement with a notification duty (APAC); a SEDENA or
+Exército/SFPC filing (LATAM). **`armorer firearm film` returns 0 and
+`explosives magazine inventory` returns 0.** Both ends of this exist and are permissive; **only the join
+is missing.**
+
+**Wire it:**
+
+1. **Device layer — [`ThingEngineer/ApexPyro`](https://github.com/ThingEngineer/ApexPyro)**
+   (**Apache-2.0**, 10,947 B). 🔑 **Adopt it for one property: real-time *continuity checking*.** It is
+   the only permissively-licensed firing controller found that verifies a circuit *before* it fires, and
+   a continuity pass with a timestamp is the atom of every regional filing above. **Do not rewrite the
+   controller — emit from it.**
+2. **Initiator layer — [`chromalock/OpenSquib`](https://github.com/chromalock/OpenSquib)**
+   (**CC0-1.0**, 7,048 B, 17★). Its `server` component is **a fan-out command bus over a fleet of
+   networked squibs with per-device state** — which is already a per-item registry in all but name. 🥇 **CC0
+   means zero licence friction in a client deliverable: no attribution clause, no notice file, no
+   copyleft.** Use its device table as the custody schema's spine.
+3. **Record layer — build it; this is the billable part.** One row per device per event:
+   `device_id · operator_licence_no · licence_class · licence_expiry · continuity_pass_at ·
+   fired_at · witness · jurisdiction`. 🔴 **Make `jurisdiction` a first-class column, not a config value** —
+   `intel/market.md` shows five different issuing-body shapes, and a schema that assumes one regulator
+   will not ship in two of the five.
+4. **Competence layer — [`Open-Agent-Safety/OpenAgentSafety`](https://github.com/Open-Agent-Safety/OpenAgentSafety)**
+   (**MIT**, 1,072 B, 43★). Not film, and that is fine: its architecture is **gating a dangerous action
+   behind human approval**, which is structurally the stunt-coordinator sign-off. Use it as the harness
+   that *tests* the gate, not as the gate.
+
+**Acceptance criterion:** given a shot with three squibs in Ontario, the system refuses to arm until it
+holds a current coordinator certificate **with a high-fall endorsement** on file and two named spotters,
+and emits a filing-shaped record afterwards. **Falsifier for the whole pattern: if a studio's existing
+paper process already produces that record, this is a digitisation job, not a product.**
+
+### Pattern P130-B — Previs the burn with the regulator's own solver, and never cite it
+
+**The asymmetry to exploit.** **`firemodels/fds`** (NIST Fire Dynamics Simulator, **934★**, NIST Statement,
+1,828 B) is the solver fire-safety engineering runs on, it is **US-government public domain**, and its own
+licence says *"not intended to be used in any situation where a failure could cause risk of injury or
+damage to property."* 🔑 **So it is free to adopt and forbidden to rely on — which makes it exactly right
+for ruling options OUT and exactly wrong as the safety record.**
+
+**Wire it:**
+
+1. **Author the case inside the DCC — [`firetools/bfds`](https://github.com/firetools/bfds)**
+   (**GPL-3.0**, 35,149 B). A Blender add-on that builds and manages FDS cases. 🔴 **GPL-3.0: run it as an
+   artist-side authoring tool, do not link it into a distributed product.**
+2. **Generate the sweep — [`usnistgov/FD-Gen`](https://github.com/usnistgov/FD-Gen)** (NIST Statement,
+   1,866 B) for bulk input decks: vary flame-bar placement, extract rate, camera standoff.
+3. **Post-process permissively — [`johodges/pyfdstools`](https://github.com/johodges/pyfdstools)**
+   (**MIT**, 1,075 B, 30★). 🥇 **This is the seam that keeps the pipeline adoptable**: it is the MIT route
+   into the NIST stack, so the parts you ship are MIT + public domain and the GPL stays on the artist's
+   workstation. (`FireDynamics/fdsreader`, GPL-3.0, 35,131 B, 79★ is the faster reader — same copyleft
+   caveat as step 1.)
+4. **Sound the result — [`janne-s/Boomtect`](https://github.com/janne-s/Boomtect)** (**MIT**, 1,072 B, 9★)
+   derives blast and sonic-boom audio from physics with flash-to-bang shaping, which is what the sound
+   department will ask for once the effect is designed.
+
+**Acceptance criterion:** the deliverable says *"these three flame-bar placements were eliminated in
+simulation"* and never says *"this placement is safe."* 📌 **The second sentence is the one the licence
+forbids and the one a court would read.**
+
+### Pattern P130-C — The competence registry, built where the licence actually has software (APAC/Japan)
+
+**The observation this is built on.** `火薬` returns **3** repositories and **two are exam-preparation apps
+for the 甲種火薬類取扱保安責任者試験** — the Class-A Explosives Handling Safety Supervisor examination.
+🥇 **The only Japanese software on this plane is people qualifying for the licence, not anyone exercising
+it.** Meanwhile the statute itself (read in full, `intel/trends.md` Trend 437) attaches the duty to
+**the magazine's owner/occupier or anyone consuming above a specified quantity**, names the
+**prefectural governor** as authoriser 95 times, and **never mentions film**.
+
+**Wire it:**
+
+1. **Take the register as the product surface, not the craft.** The audience is captive, examined and
+   **renewing** — 甲種 and 乙種 grades, with `KANDA-TAMA/kayaku-exam-app` showing 280 past questions across
+   Heisei 30 → Reiwa 6 as evidence the demand is real and already self-served badly.
+2. **Join it to the production side that has no carve-out.** Because 映画 = 0 in the Act, a Japanese
+   production cannot cite a sector exemption; it must show a licensed handler and a quantity. **The
+   product is therefore: which of our crew holds which grade, valid until when, for what quantity, in
+   which prefecture.**
+3. **Do not localise an English tool into Japanese — probe the Japanese register first.** `129-R6` and this
+   pass's CJK controls (`日本語` 8,798, `花火` 737, so `スタント` = 0 is real) say a monolingual probe measures
+   the prober. 🔴 **`特技` is unusable — CJK substring capture, 0 on-plane in the top 8.**
+
+**Acceptance criterion:** a prefecture-aware expiry view that a production manager can read before a shoot
+day. **Falsifier: if Japanese productions in practice sub-contract all pyrotechnics to a licensed vendor
+who carries the register, the buyer is the vendor and not the production — check that before building.**
+
+### Pattern P130-D — The ETIS classifier (EMEA), and the honest note on why it is not built here
+
+**The asset.** HSE publishes a **free Crown-copyright hazard taxonomy** as separate Entertainment
+Information Sheets — **ETIS16** (explosives/pyrotechnics effects), **ETIS17** (stunts and fights),
+**ETIS18** (locations and temporary studios), **ETIS20** (firearms and other weapons) — indexed at
+`hse.gov.uk/PUBNS/entindex.htm`, and a **February 2026 parliamentary written answer** confirms the
+guidance is free and names stunts, firearms and vehicle filming as its examples. **HSE is also the
+enforcer**, reserved to it for film and television undertakings by **Schedule 2 of the Health and Safety
+(Enforcing Authority) Regulations 1998** — so the taxonomy and the enforcement come from the same body.
+
+**The recipe** is pass 79's script-breakdown classifier with the ETIS sheets as the label set: breakdown →
+per-scene hazard labels → method statement → the risk assessment the London and West Midlands codes already
+require, with firearms scenes routed to the armourer/RFD check and pyrotechnic scenes to the MPS Film Unit
+notification.
+
+🔴 **Stated as unbuilt and why.** **`hse.gov.uk` fails DNS resolution under this session's network policy**
+(`130-G1`), so the sheets were located and quoted through secondary channels but **never opened**. **A
+classifier's label set must come from the labels, not from descriptions of the labels** — so this pattern
+is specified and deliberately not implemented. 📌 **It is the highest-value unread asset on this plane in
+any region, and it is free. Allow-list one host and it becomes the best pattern on the page.**

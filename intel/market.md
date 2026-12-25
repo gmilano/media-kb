@@ -27809,3 +27809,198 @@ network one, and no amount of allow-listing fixes it** (33rd consecutive fleet p
 primaries). The one genuinely free primary in reach — **New Zealand's Electricity (Safety) Regulations
 2010 on `legislation.govt.nz`** — was surfaced and **not opened**, and that is the cheapest debt on this
 list to pay.
+
+## Opportunities by region — pass 130 (2026-12-25): the stunts, pyrotechnics & practical-effects plane, **where the duty is hazard-class LICENSING in all four regions, the issuer is a different kind of body in each, and the one jurisdiction whose statute we read in full does not mention film at all**
+
+**Method note.** `130-P2` was sealed predicting hazard-class licensing of explosives and/or firearms as
+the binding instrument in **≥ 3 of 4 regions**, rather than general occupational-safety law (pass 79's
+family) or an electrical/machinery code (passes 128–129's). **Outcome: 4 of 4. Confirmed, and above its
+own threshold.** 🥇 **The sharper result is the one the prediction did not ask for: the ISSUER differs in
+every region — a federal bureau, a police force plus the safety regulator, a state work-safety regulator,
+and in LATAM the ARMY.**
+
+🔴 **And the plane has TWO duty families, not one.** The explosive is **licensed by the state**; the human
+fall is **certified by the industry**. `130-P2` is correct about the half it names and silent about the
+other half, and that is recorded here rather than smoothed over.
+
+### North America
+
+**The duty.** Two layers, and both are hazard-class. Federally, the **ATF** issues the **explosives user
+permit** governing acquisition, storage and use — and **squibs are listed as explosives in federal
+regulation**, which puts the bullet-hit effect squarely inside the explosives regime. At state level,
+California requires a **state pyrotechnic operator licence** for film and television special effects, the
+theatrical grade being **"Special Effects First Class"**, with a **fire official witnessing a
+demonstration before a permit issues**. **NFPA 1126** (*Standard for the Use of Pyrotechnics Before a
+Proximate Audience*) reaches its **2026 edition**, which closes gaps around professional-use-only products
+and **cold spark machines** and requires operators to qualify as pyrotechnic professionals. **NFPA 1
+§32.2** carries film-production fire-permit requirements. In Georgia, productions coordinate soundstage
+compliance and pyrotechnic permits with **local fire marshals**.
+
+**🥇 A debt of this KB's own, discharged.** Pass 79 recorded **California SB 831** with status
+**"⚠️ UNCONFIRMED … known only from a Senate Judiciary analysis reference"** (`intel/market.md:23954`).
+**Resolved: SB 831 (Cortese) — *Motion picture productions: set safety: firearms: ammunition* — FAILED to
+pass, in May 2022.** It would have mandated reporting of firearms incidents on set, directed Cal/OSHA to
+write worksite regulations, restricted live ammunition, and required a qualified armorer or prop master to
+hold firearms training and a specified permit. **It was opposed by the Alliance of Special Effects and
+Pyrotechnic Operators** and had already been scaled back from a proposed ban on real guns after industry
+pushback. 🔴 **An enacted successor regime exists and is in force — California set-safety law covering
+firearms and safety advisors, with a "Safety on Set" obligation attached to the state tax credit and a
+pilot running 1 July 2025 – 30 June 2030.** 🥇 **That is pass 79's own law confirmed on a second plane:
+the safety duty is enforced through the production subsidy.**
+
+**The stunt half.** **Ontario's Safety Guidelines for the Film and Television Industry, Guideline No. 25
+(High fall)** is the most specific competence rule found in any region: the **stunt coordinator must hold
+current certification from a recognised organisation plus an endorsement for high falls**, and **at least
+two safety spotters** are required on any fall over **15 feet**. 🥇 **Ontario names the duty-holder by
+name for the second consecutive plane** — pass 129 found it naming the **best boy** in the electrical
+code. Industry-side, **CSATF Safety Bulletin #4 (Stunts)** was **revised 2026-09-25**, with **#4A**
+covering pneumatic, ratchet and winch devices and **#18** covering air bags; **SAG-AFTRA's** coordinator
+standard rests on **500 days of union stunt work**, which is an experience threshold and not a
+competence test for any particular specialty.
+
+**Opportunity.** The armourer custody chain and the pyrotechnic shot permit are both **legally mandated
+and completely unbuilt** (`verticals/solutions.md`). The permit-issuance step is the wedge: a fire
+official must witness a demonstration, a tax-credit condition must be evidenced, and **nothing produces
+the record**.
+
+### EMEA
+
+**The duty.** The UK keeps the hazard class and the enforcement unusually clean. **Schedule 2 of the
+Health and Safety (Enforcing Authority) Regulations 1998 reserves the activities of a radio, television or
+film undertaking to HSE itself** — so HSE is the enforcer even on premises that would ordinarily fall to a
+local authority. On the licensing side the **Explosives Regulations 2014** govern the pyrotechnic article,
+and for weapons the **London code of practice requires a licence holder for the weapon, or a Registered
+Firearms Dealer or their servant, to be present** for any live-firing weapon, while the **West Midlands
+code requires an armourer present** for firearms or offensive weapons. **The Metropolitan Police Film Unit
+must be consulted in advance of filming**, and local codes require notification of the film contact and
+emergency services whenever physical or pyrotechnic effects are used, with a **risk assessment and method
+statement** supplied.
+
+**🥇 The underrated asset, named by pass 79 and still unopened by it, now located precisely.** HSE
+publishes **free Crown-copyright Entertainment Information Sheets** as a hazard taxonomy, indexed at
+`hse.gov.uk/PUBNS/entindex.htm`: **ETIS16** (special or visual effects involving explosives or
+pyrotechnics), **ETIS17** (stunts and fights), **ETIS18** (buildings used as locations and temporary
+studios) and **ETIS20** (management of firearms and other weapons in productions). **A February 2026
+parliamentary written answer confirms the guidance is free and names stunts, firearms and vehicle filming
+as the examples.** 📌 **This is a complete, free, government-published label set for a risk-assessment
+classifier — the single most reusable asset on this plane in any region.** 🔴 **It could not be opened from
+this session: `hse.gov.uk` fails DNS resolution under the session's network policy. It is quoted here from
+secondary channels and marked as such.**
+
+**Regulatory context, not this plane's duty:** the **EU AI Act's Article 50 transparency obligations apply
+from 2 August 2026**, with deepfake and synthetic-content labelling the live question for European
+productions. That governs the *output*, not the hazard — it is recorded here to keep the two apart.
+
+**Opportunity.** Take the ETIS sheets as the taxonomy and the method statement as the output artefact.
+**EMEA is the only region where the regulator has already done the classification work and given it away.**
+
+### APAC
+
+**The duty.** **Australia has no federal fireworks law**, so screen pyrotechnics are licensed
+**state by state** — SafeWork NSW, WorkSafe Victoria, Resources Safety & Health Queensland, WorkSafe WA,
+SafeWork SA. 🥇 **And SafeWork SA carries the clearest film-specific hook found in any region: a
+"Special Effect Display" endorsement on a pyrotechnician's licence, for controlled pyrotechnics or
+fireworks secondary to another activity — "such as a film stunt, theatrical production, or live
+concert" — with a duty on the pyrotechnician to notify the regulator of each such display.** Testing is
+reserved to a holder of a **Licence to Test Pyrotechnics or Explosives**. **Screen Safe Australia**
+publishes *High Risk Production Activities* guidance, noting that several states distinguish **on-set**
+use of explosives and pyrotechnics from use in open areas, and citing **AS 2187.3-1999**. Australia's
+**National Guidelines for Screen Safety** sit over the top. In New Zealand the **Stunt Guild of New
+Zealand** grades its coordinators at **Level 5**.
+
+**🥇🥇🥇 Japan — the only jurisdiction on this plane whose statute this pass read in full, and the
+finding is a negative one.** The **Explosives Control Act (火薬類取締法)**, Act No. 149 of 4 May 1950, was
+read verbatim from two independent mirrors (`repos/foundations.md`, `intel/trends.md`): **144 distinct
+articles**, licensing by the **都道府県知事 (prefectural governor)** with **許可 (authorisation)** appearing
+**119 times**, and the competent person **火薬類取扱保安責任者** appearing **19 times** in **甲種 (Class A)**
+and **乙種 (Class B)** grades. The duty attaches to **the owner or occupier of an explosives magazine, OR
+anyone consuming explosives above a ministerially-specified quantity**.
+
+🔴 **映画 (film) appears ZERO times. 演劇 (theatre) appears ZERO times.** 煙火 (fireworks) appears 9 times
+and がん具煙火 (toy fireworks) 4. **Japan's hazard-class licence names fireworks specifically and the screen
+industry not at all** — the exact inverse of North America, APAC-Australia and LATAM, each of which has a
+film-specific grade, endorsement or class. 📌 **A Japanese production is licensed as a quantity of
+explosive, with no screen-sector carve-out to cite.**
+
+**Opportunity.** 🥇 **The Japanese code register for this plane contains the LICENCE and not the CRAFT.**
+`火薬` returns **3** repositories and **two of them are exam-preparation apps for the
+甲種火薬類取扱保安責任者試験** (`tetsu0950120/kayaku-app`; `KANDA-TAMA/kayaku-exam-app`, carrying 280 past
+questions from Heisei 30 to Reiwa 6). **The only Japanese software on this plane is people qualifying for
+the licence, not anyone exercising it** — and that is a competence-management product with a captive,
+examined, renewing audience.
+
+### LATAM
+
+**The duty — and the region's distinguishing feature is WHO holds it.** 🥇🥇 **In both of LATAM's major
+production markets, film pyrotechnics sit under the ARMED FORCES, not under a police force, a safety
+regulator or a governor.**
+
+- **Mexico** — the **Ley Federal de Armas de Fuego y Explosivos** makes the **Secretaría de la Defensa
+  Nacional (SEDENA)** the authorising regulator for pyrotechnic activity. **A new Reglamento was published
+  in the Diario Oficial de la Federación on 20 November 2026**, providing different authorisations by
+  activity. Mexican classification carries a **pyrotechnic class for use in cinematography, theatre and
+  spectacles** — a Veracruz 2026 civil-protection programme refers to **Class VIII** for cinematography,
+  theatre and special effects. **Pending and unresolved:** an October 2026 congressional initiative to
+  reform pyrotechnic-risk law, and a December 2026 *"Ley Paquita"* proposal to ban detonating fireworks
+  for recreational, festive and ceremonial use. 🔴 **Neither addresses film work, but a ban framed around
+  *estruendo* would reach a set if drafted carelessly — worth watching, not yet a finding.**
+- **Brazil** — the **Exército Brasileiro** regulates, inspects and authorises *produtos controlados*
+  through the regional **SFPC (Serviço de Fiscalização de Produtos Controlados)**, under the **R-105**
+  regulation and **Decreto 10.030/2019**. 🥇 **The prohibited-conduct list names the screen use directly:
+  *"empregar PCE em cenografia"* — employing controlled explosive products in SCENOGRAPHY — is an offence
+  absent authorisation, alongside detonating or staging a pyrotechnic spectacle without authorisation.**
+  **So Brazil does name the film use; it names it as a thing you may not do without the Army's leave.**
+
+**Declared gap, measured rather than assumed.** No Brazilian or Mexican instrument was found addressing
+**stunt performance** as distinct from pyrotechnics — no *dublê* or *acrobacia* competence standard, and
+no identified NR (NR-35 work-at-height being the obvious candidate) applied to a film set. **Searched and
+not found; this is an informed gap, not coverage.**
+
+**The code register.** `130-P8` is **REFUTED**: no permissively-licensed on-plane LATAM artefact exists.
+Every non-zero probe was read to its top four. `pirotecnia` → **72**, all 0–3★ and unlicensed, led by an
+OOP homework project; the two most plausible, `edmay97/pirotecnia.bucaramanga` (Colombia) and
+`leonardoAlonso/InventarioLaHormiga`, both verified `EXISTS` and neither carries a licence file.
+`fogos de artificio` → **44**, fireworks animations in Java and JavaScript. `acrobacia` → **26**, games
+and 3D exercises. 🥇 **And the sealed sub-clause lands with a twist: `efectos especiales` → 50 is captured
+not by consumer fireworks but by VFX** — `VFX_ForArtists`, `cinematic-visual-effects`, `DessertEffects`.
+📌 **The Spanish name for this craft has been taken by its DIGITAL sibling — the third consecutive plane
+on which the craft's own noun migrated to the render farm, after `creature` (pass 128) and `gaffer`
+(pass 129).**
+
+**Opportunity.** **The Army is a documentation counterparty, and that is unusual and exploitable.** A
+SEDENA or SFPC authorisation file is a defined, auditable submission with a named issuer — far more
+tractable than an open-ended duty of care. **LATAM is the region where this plane's product is a FILING,
+and the two largest markets both route it through a military registry.**
+
+## Pass 130 (2026-12-25) — cross-regional: **the first plane in this KB whose duty-holder must be LICENSED BY THE STATE in four regions out of four, and whose other half is certified by nobody but the industry itself**
+
+**The count that was sealed and met.** `130-P2` asked for hazard-class licensing in ≥ 3 of 4 regions.
+**All four.** Stated as a count, not a universal (`126-R3`).
+
+**The structure the count missed, and which is the real result:**
+
+| Region | Instrument | **Who issues** | Does it name the screen? |
+|---|---|---|---|
+| **North America** | ATF explosives user permit + state pyrotechnic operator licence; NFPA 1126 (2026 ed.), NFPA 1 §32.2 | **Federal bureau + state fire official** | ✅ **"Special Effects First Class"** |
+| **EMEA** | Explosives Regulations 2014; firearms via RFD/licence holder; HSWA enforced by HSE under Sch. 2 EA Regs 1998 | **Police (MPS Film Unit consulted) + HSE** | ✅ **ETIS16 / ETIS17 / ETIS20** |
+| **APAC (AU)** | State pyrotechnician licences; AS 2187.3-1999 | **State work-safety regulator** | ✅ **"Special Effect Display" endorsement, naming *film stunt*** |
+| **APAC (JP)** | **火薬類取締法**, Act No. 149 of 1950, 144 articles | **都道府県知事 (prefectural governor)** | ⛔ **映画 = 0, 演劇 = 0** |
+| **LATAM** | Ley Federal de Armas de Fuego y Explosivos (MX); R-105 + Decreto 10.030/2019 (BR) | 🥇 **The ARMY** — SEDENA; Exército/SFPC | ✅ **Class VIII cinematography (MX); "PCE em cenografia" (BR)** |
+
+🥇🥇🥇 **Four regions, five jurisdictions, and FIVE different kinds of issuing body: a federal bureau, a
+police force, a state safety regulator, a prefectural governor, and an army.** Pass 129 found the duty
+attaching **per-installation**; here it attaches **per-magazine, per-quantity-consumed, per-display and
+per-filing**, and `129-R1`'s rule survives changing its unit four times. **What does not survive is any
+assumption about the counterparty: a product that assumes "the regulator" is one shape of organisation
+will not ship in two of these five jurisdictions.**
+
+🔴 **The plane's other half has no state licence at all.** High falls, ratchets, air rams and wire work
+are governed by **industry certification** — Ontario's recognised-organisation certificate plus a
+high-fall endorsement, the Stunt Guild of New Zealand's Level 5, CSATF's bulletins, SAG-AFTRA's 500 days.
+📌 **One plane, two duty families: the explosive is licensed by the state, the body is certified by the
+trade. A single "compliance" product for this craft is two products.**
+
+**The commercial shape, stated plainly.** Every region demands a per-item, per-person, per-event record of
+**custody and competence**, and **no open system produces one** (`armorer firearm film` → 0). The market
+map for this plane is therefore not a map of vendors — **it is a map of five registries that each want a
+filing, and a craft that keeps its records on paper.**

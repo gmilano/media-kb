@@ -6592,3 +6592,70 @@ Spotlight** and **WYSIWYG**; rental/inventory is **Flex Rental Solutions** and *
 discussion in search extracts, no vendor page was opened.** The genuinely empty square is the join:
 **nothing open connects a lighting plan to a power plan to a load calculation**, even though
 `129-R1`'s general-trade calculators compute every number such a join would need.
+
+## Pass 130 (2026-12-25) — stunts, pyrotechnics & practical special effects: **the hazard-specific business layer is a TRUE ZERO, while the generic one next to it is the same unadoptable shelf pass 129 found — so Tier C's state is a property of the CUT**
+
+### The probes, with their totals
+
+| Tier-C probe | Total | What is there |
+|---|---|---|
+| `explosives magazine inventory` | **0** | 🔴 **True zero.** Nothing, at any licence |
+| `explosive inventory management` | **0** | 🔴 **True zero** |
+| `safety certification tracking crew` | **0** | 🔴 **True zero** |
+| `permit expiry tracking compliance` | **4** | Generic document-expiry trackers (`hwf-expiry-tracker` MIT, `fleet-doc-expiry-vault` MIT) — **0 on-plane**, no permit or licence semantics |
+| `equipment rental management film` | **4** | All **0★**: `Film_Equipment_Rentals`, `cinegear-rental`, `film-equipment-warehouse-mini-program` (GPL-3.0), `equipped` |
+| `film production equipment rental` | **6** | All **0–1★**, incl. two Beijing/China rental storefronts — **none stunt- or SFX-specific** |
+
+### 🥇🥇🥇 `130-R10` — TIER C'S EMPTINESS IS A PROPERTY OF THE CUT, NOT OF THE PLANE
+
+`130-P3` predicted that pass 129's broken streak would stay broken: **≥ 1 real on-plane running system,
+0 of them permissively licensed.** The outcome is **SPLIT, and the split is the finding**:
+
+- **Cut the plane at the HAZARD** — magazine stock, explosive consumption logs, shot permits, competence
+  certification — and Tier C is a **true zero on three of three probes**. The streak *resumes*.
+- **Cut it at the adjacent GENERIC film-rental layer** and you get exactly pass 129's `129-R5` state:
+  real storefronts, all 0–1★, licence absent or copyleft, **present but unadoptable**.
+
+📌 **So pass 129's "Tier C changed state, not size" and passes 123–128's "Tier C is empty" are both
+true, of different cuts of the same territory.** 🥇 **This reproduces pass 126's law — the licence
+constant is a property of the CUT, not of the unit — on a completely different quantity.** The rule
+generalises past licences: **any census statistic of a craft plane inherits the boundary the pass drew,
+and a streak counted across passes that drew different boundaries is not a streak.**
+
+### 🔴 The commercially important blank, and the law that creates it
+
+**There is no software anywhere for the armourer's custody chain.** `armorer firearm film` → **0**.
+`prop weapon tracking` → **2**, one of which is a `surviv.io` HTML dump and the other farm spam
+(`130-R2`).
+
+**And every region's law demands exactly that artefact:**
+
+- **North America** — California's enacted set-safety regime requires permitted armorers, firearms
+  training and federal documentation, and prohibits live ammunition on sets bar narrow exceptions. The
+  **ATF explosives user permit** governs acquisition, storage and use; **squibs are listed as explosives
+  in federal regulation**.
+- **EMEA** — London's code of practice requires a **licence holder or Registered Firearms Dealer present**
+  for any live-firing weapon; the West Midlands code requires **an armourer present** for firearms or
+  offensive weapons.
+- **APAC** — pyrotechnicians hold a state licence with a **Special Effect Display endorsement**, and must
+  **notify the regulator** of each display.
+- **LATAM** — Mexico's **SEDENA** and Brazil's **Exército / SFPC** authorise per-activity, with Brazil
+  naming *"empregar PCE em cenografia"* as a prohibited act absent authorisation.
+
+📌 **Four regions, four regulators, one shared requirement: a per-item, per-person, per-event record of
+custody and competence. Zero open systems produce it.** 🥇 **This is the clearest Tier-C commercial blank
+this KB has recorded, because unlike an unsized market it has a NAMED legal trigger in every region.**
+
+### What exists adjacent, and can be bent to the job
+
+| Platform | Licence | Why it is the realistic base |
+|---|---|---|
+| [`ASLS-org/cueOS`](https://github.com/ASLS-org/cueOS) | **GPL-3.0**, 35,149 B, 10★ | Show-control on Cortex-M4 with real cue structures. 🔴 **GPL-3.0 and embedded — a client product built on it inherits copyleft; it is a reference design, not a base** |
+| [`Ailurus98/openpyro-studio`](https://github.com/Ailurus98/openpyro-studio) | **GPL-3.0**, 34,674 B | A **Blender extension**: 3D fireworks show designer. The only open *design-time* pyro tool found |
+| [`ThingEngineer/ApexPyro`](https://github.com/ThingEngineer/ApexPyro) | **Apache-2.0**, 10,947 B | 🔑 **The one permissively-licensed firing controller with continuity checking.** The adoptable base for anything that must prove a circuit was verified before it fired |
+
+**Odoo-class verdict for this plane: there is no Odoo here.** Pass 130 searched for one and reports its
+absence with the probes above rather than nominating a platform that does not serve the craft. The nearest
+*adoptable* substrate is **`ApexPyro` (Apache-2.0)** at the device layer and **`OpenSquib` (CC0-1.0)** at
+the initiator layer — neither of which is a business system, and both of which are named here so the next
+pass does not re-discover them as a Tier-C finding they are not.

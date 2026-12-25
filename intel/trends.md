@@ -15299,3 +15299,178 @@ artefact, not the better-starred one.**
 | **`129-G6`** | **Japan was not probed** — third consecutive pass. The Japanese register (`照明`, `撮影照明`) was never run, and `direct-light` ships a 日本語 UI, which is direct evidence the register is live | Research, open |
 | **`129-G7`** | **NR-10's application to temporary/mobile audiovisual installations not established.** No annex found; a state-level (São Paulo / Rio) film-commission instrument could exist and was not reached | Research, open |
 | **`129-G8`** | **The census is a hand-built sample over ~30 probes, not an exhaustive census**, and is not presented as one. `gaffer` alone holds 590 repositories of which 10 were read | Method, declared |
+
+## Pass 130 (2026-12-25) — stunts, pyrotechnics & practical special effects: the craft every regulator licenses and no repository serves
+
+**Noise series continued from the LOCAL counter: #222–#229 (Trends 433–440).** The local maximum re-read
+in the files was **#221**; the apparent `#226` remains `epsilon-records/labelkit#226`, a GitHub **issue**
+reference, read and excluded for the third consecutive pass (`127-R4`). 🔴 **Note for pass 131: this pass
+publishes noise id #226, which now COLLIDES in plain text with that issue reference. The disambiguator is
+the prefix — a noise id always appears as `Noise series #NNN` inside a `### Trend` heading; an issue
+reference always carries its `owner/repo` or bare repo name.** The global `noise_series_next` (497) and
+`noise_series_by_industry.media` (198) belong to the fleet's other runners and **were not read as the
+source**; the media field is corrected at close from 198 to **229** (gaming's rule).
+
+### Trend 433 — 🥇🥇🥇 Noise series #222: **the "spam species" is one owner with 20,547 repositories, and it has been inside this KB's last five craft planes**
+
+Pass 128 catalogued *species 6 — spam farming a craft's consumer nouns* as a **kind** of noise. It is not
+a kind. **`user:ncreighton` holds 20,547 repositories**, all named `premium-<craft-noun>-001-<slug>`, all
+**0★**, all **unlicensed**, systematically enumerating the vocabulary of every traditional craft on Earth:
+saddle-seat flocking, forge welding, timber splicing, kalamkari, volute carving, winder stairs, parchment
+making, oak-bark tanning, mill gears, fibrous plaster, sgraffito, fire backs, bread ovens, chimneys,
+cheese caves, parquet, vellum binding, estate railings, dry-stone walling.
+
+Measured against this KB's own censused planes: **`grip` 17 · `rigging` 16 · `pyro` 15 · `puppet` 13 ·
+`lighting` 8 · `props` 4 · `dolly` 3 · `stunt` 3 · `costume` 1 · `wardrobe` 1** (and `gaffer` 0,
+`animatronic` 0).
+
+🔑 **Why five passes missed it: the farm's repos are 0★, so any star-sorted top-10 buries them. They
+surface only where a plane's total is TINY — which is exactly the near-zero regime where this KB does its
+most load-bearing work.** 📌 **Fleet remedy, one qualifier: `-user:ncreighton`, and treat any
+`premium-*-001-*` name as farm output on sight.**
+
+### Trend 434 — 🥇🥇🥇 Noise series #223: **a reproduced COUNT is not a reproduced FINDING, and one member of the reproduced count does not exist**
+
+Pass 79 published two probes on this plane. Re-tested 18 days later: **`pyrotechnics safety` is still
+exactly 1 and `stunt safety` is still exactly 4 — and both memberships have changed.** The single
+`pyrotechnics safety` hit was a Notion template and is now farm spam (Trend 433); it was **displaced**.
+Three of the four `stunt safety` members are pass 79's named homonyms, and the fourth is new.
+
+🔴🔴 **And the fourth does not exist.** `sherbalex/Safety-and-Stunts` was served live by
+`search/repositories` and came back **ABSENT** from the existence gate with both controls behaving. **So
+the probe is 3 verifiable repositories and one phantom, and the `TOTAL=4` that two passes have now read is
+partly an index artefact.** 📌 **A pass that re-ran these probes and diffed the NUMBERS would have
+reported "unchanged" and been wrong three ways.**
+
+### Trend 435 — 🥇🥇🥇 Noise series #224: **species 8 — viral-copypasta capture, which fails by making the whole list dismissible**
+
+`stunt coordinator` → 11, and **the top seven by stars are the Bee Movie script** (242★, 99★, 54★, 41★,
+36★, 29★, 21★), each opening *"According to all known laws of aviation…"*. The only on-plane result is
+**0★ and Chinese**.
+
+🔑 **The distinguishing failure mode.** Species 6 (spam) and species 7 (adjacent discipline) both produce
+*plausible* near-misses that a careful reader interrogates. **Species 8 produces obvious garbage — and
+dismissing the list is how the one real artefact at rank 8 gets dismissed with it.** A meme text pasted
+into thousands of repos matches craft phrases by accident, and because meme repos accrue genuine stars it
+outranks the craft by two orders of magnitude.
+
+### Trend 436 — 🥇🥇🥇 Noise series #225: **a primary statute read in full, from a GitHub mirror, after the regulator's own host proved unreachable — the 33-pass debt breaks**
+
+**`130-P6` HITS.** Thirty-three consecutive fleet passes closed with *"blocked and unread primaries are
+environment, not research."* This pass read one.
+
+`hse.gov.uk` and `leginfo.legislature.ca.gov` both fail **DNS resolution** under the session's network
+policy — a different failure class from the `curl -sI` HTTP 403 this KB has logged for 16 passes, and the
+two have been conflated. **`github.com` resolves and serves** (control pair, n=2, obtained at zero extra
+cost). So the primary was reached **as a mirror inside a repository**, which is healthcare's `3052-R7`
+applied to media for the first time:
+
+- **`riywo/law.e-gov.go.jp` → `data/text/火薬類取締法.txt` — 144,928 B**
+- **`gitlaw-jp/japanese-law` → `か/火薬類取締法.txt` — 145,644 B**
+
+**Verified, not merely declared** (`3052-R8` — a declared provenance is not provenance): correct title and
+enactment line (Act No. 149 of 4 May 1950), **144 distinct articles in BOTH mirrors**, and a contamination
+sweep returning **nothing foreign** — every apparent other-statute match is a fragment of この法律
+("this Act"), with only 地方自治法 and 行政不服審査法 as ordinary cross-references.
+
+🥇🥇🥇 **The two mirrors agree on all 144 articles and disagree on EXACTLY ONE LINE — the amendment
+currency.** Mirror A is current to **Act No. 44 of 2013-06-14**; mirror B to **Act No. 69 of 2014-06-13**
+and additionally carries the **未施行 (not-yet-in-force) register**, two more 附則 blocks (69 vs 67).
+📌 **A pass that fetched one mirror and verified title, article count and contamination would have
+published a clean verification of a text that is a year stale — and the staleness is invisible to every
+check except reading the header.** **Two mirrors is the cheapest currency test available, and no single
+mirror can be current by inspection.**
+
+### Trend 437 — 🥇🥇🥇 Noise series #226: **the statute names fireworks and does not name film — the exact inverse of the electrical plane**
+
+From the primary text itself: **映画 (film) = 0. 演劇 (theatre) = 0.** 煙火 (fireworks) = 9,
+がん具煙火 (toy fireworks) = 4. 許可 (authorisation) = 119. **都道府県知事 (prefectural governor) = 95.**
+**火薬類取扱保安責任者 = 19**, in 甲種/乙種 grades. The duty attaches to **the owner or occupier of an
+explosives magazine, OR anyone consuming explosives above a ministerially-specified quantity.**
+
+🔴 **Pass 129 found the film set named in its own article of the electrical code in three regions of four.
+Pass 130 finds the opposite in Japan: the hazard-class statute specifies fireworks and ignores the screen
+entirely.** A Japanese production is licensed **as a quantity of explosive**, with no sector carve-out to
+cite. 🥇 **And `129-R1`'s "the duty attaches where the hazard is regulated per-installation" survives by
+changing unit — here it is per-magazine AND per-quantity-consumed, in one sentence.**
+
+### Trend 438 — 🥇🥇 Noise series #227: **the Japanese code register holds the LICENCE and not the CRAFT**
+
+`129-G6` (Japan) was three passes old. Discharged. **CJK controls first** (`129-R6` — a monolingual probe
+measures the prober): `日本語` **8,798**, `花火` **737**, so the channel answers Japanese. Therefore
+`スタント` **= 0** is a **real zero**, not a tokenisation artefact.
+
+`火薬` returns **3**, and **two are exam-preparation apps for the 甲種火薬類取扱保安責任者試験** —
+`tetsu0950120/kayaku-app` and `KANDA-TAMA/kayaku-exam-app`, the latter carrying **280 past questions from
+Heisei 30 to Reiwa 6**. 🥇 **The only Japanese software on this plane is people QUALIFYING for the licence,
+not anyone exercising it.** `130-P7` clause A is confirmed verbatim from the statute; **clause B is SPLIT
+— the register is neither empty nor the games/fireworks/anime I predicted.** 📌 **`特技` (2,095) is
+unusable: CJK substring capture by large Chinese NLP and book-list repositories, 0 on-plane in the top 8.**
+
+### Trend 439 — 🥇🥇 Noise series #228: **the reference fire solver disclaims safety-critical use in its own licence**
+
+`firemodels/fds` — **NIST's Fire Dynamics Simulator, 934★**, the solver fire-safety engineering is built
+on — ships the NIST Software Licensing Statement (1,828 B), which states verbatim: *"This software is not
+intended to be used in any situation where a failure could cause risk of injury or damage to property."*
+It also states that **NIST-employee software is not subject to US copyright protection**, which is why
+GitHub reports `NOASSERTION` rather than a missing licence.
+
+📌 **For a client: adoptable without restriction, and uncitable as assurance. Use FDS for previs and for
+ruling options out; never as the record that a burn is safe.** 🥇 **Second consecutive plane whose best
+artefact disclaims its own application — pass 129 found a tool whose README says it is not a measurement;
+this pass finds a solver whose LICENCE says it is not for safety.** And the bridge already exists:
+`firetools/bfds` (GPL-3.0, 35,149 B) authors FDS cases **from inside Blender**.
+
+### Trend 440 — 🥇 Noise series #229: **adjacent-discipline capture is useless when the discipline shares the WORD and adoptable when it shares the DEVICE**
+
+`129-R1` catalogued species 7 as *honest and useless*. This plane's permissive mass is **display and
+consumer fireworks firing systems** — textbook species 7 — and it is **honest and directly USABLE**:
+`mogeadis/Wi-Fire` (MIT, 1,074 B), `BurntPineapples/kaboombox` (MIT, 1,073 B),
+`davidhinchliffe/M7Server` (MIT, 1,076 B), `ThingEngineer/ApexPyro` (Apache-2.0, 10,947 B, with real-time
+**continuity checking**). **An e-match, a continuity check and an 8-channel relay are the same physical
+instrument whether the cue is a wedding or a squib.**
+
+📌 **Refinement to `129-R1`: ask whether the adjacent discipline shares the DEVICE or merely the NOUN.
+Shared noun (hobby photometry vs a gaffer's light meter) → useless. Shared device (display pyro vs film
+pyro) → adopt it.** 🥇 **And `130-R10`: Tier C's emptiness turned out to be a property of the CUT too —
+cut at the hazard and it is a true zero on 3 of 3 probes; cut at the adjacent generic film-rental layer and
+it is pass 129's "present but unadoptable" shelf. Pass 126's law generalises past licences to any census
+statistic.**
+
+### 🥇🥇🥇 `130-R11` — the virginity probe's third failure mode is ORTHOGRAPHIC, and it struck this pass's own shelf draft
+
+`129-R7` says probe the head noun before the modifier. `130-G0` adds: probe the **duty** noun too. **Both
+were honoured, and the pass-131 shelf still drafted a plane that is already censused.**
+
+*Picture vehicles, precision driving & the transport department* was written up as 🥇🥇🥇 **TAKE IT** on
+`picture vehicle` **0 headings**, `precision driver` **0**, `transport captain` **0**. All three
+reproduce. **`vehicle` bare returns 11 headings**, and behind them is **pass 122 (2026-12-17), the
+transportation department & picture-vehicle plane** — six content files, four regions, duty identified as
+driving-time law.
+
+🔑 **The mechanism is a HYPHEN.** This KB's prose writes **`picture-vehicle`**; the probe wrote
+`picture vehicle`; no depth of top-N closes that gap. 📌 **Rule: probe the compound's head noun BARE, and
+make every probe hyphen-insensitive, because the KB hyphenates what the probe spaces.** 🔴 **Fourth
+consecutive pass in which the shelf's own virginity method failed on its first use — and the first time
+the failure was orthographic rather than semantic. Three passes have now each added a term to this check
+and each has been incomplete; the honest prior is that the fifth term exists and has not been found.**
+
+### Gaps and unread primaries — 34th consecutive fleet pass, and the first on which the debt was PARTLY paid
+
+| Id | Gap | Status |
+|---|---|---|
+| **`130-G1`** | **HSE ETIS16 / ETIS17 / ETIS18 / ETIS20** — the free Crown-copyright hazard taxonomy, named by pass 79, located precisely this pass at `hse.gov.uk/PUBNS/entindex.htm` | 🔴 **UNREAD.** `hse.gov.uk` fails **DNS resolution** under the session's network policy. **Not a paywall — an allow-list.** 🥇 **Highest-value unread asset on this plane in any region: a complete, free, government-published label set for a risk-assessment classifier** |
+| **`130-G2`** | **California SB 831 full text and the enacted successor's operative sections** | ⚠️ **PARTIAL.** Status resolved (**failed, May 2022**) and the successor regime identified, **both from secondary channels only**. `leginfo.legislature.ca.gov` fails DNS. **Pass 79's "UNCONFIRMED" is discharged as a STATUS and still open as a TEXT** |
+| **`130-G3`** | **火薬類取締法 current amendment state** | ⚠️ **PARTIAL and this is the honest limit.** Read in full from two mirrors, current only to **2014-06-13 plus two 未施行 amendments**. **Twelve years may have passed over this text and `e-gov.go.jp` is unreachable.** 🔴 **Nothing in this pass's Japanese findings may be cited as current law — only as the Act as it stood in 2014** |
+| **`130-G4`** | **NFPA 1126 (2026 ed.) and NFPA 1 §32.2** | 🔴 **UNREAD and PAYWALLED** — a commercial constraint no allow-listing fixes (`129`'s standing finding, reproduced on a new standards family) |
+| **`130-G5`** | **AS 2187.3-1999; Australia's National Guidelines for Screen Safety; Ontario Guideline No. 25** | 🔴 **UNREAD.** 🥇 **Ontario's guideline is published free by the province and is the cheapest primary on this plane — the direct successor to `129-G4`, which was New Zealand's free regulations and which pass 129 also left unopened** |
+| **`130-G6`** | **Brazil: any instrument addressing STUNT performance** (`dublê`, `acrobacia`, NR-35 on a film set) | 🔴 **SEARCHED AND NOT FOUND.** An informed gap: the pyrotechnic side is clear (R-105, Decreto 10.030/2019, *"PCE em cenografia"*), the human-performance side returned nothing in either language |
+| **`130-G7`** | **eur-lex** | 🔴 **41st consecutive pass unread** |
+| **`130-G8`** | **`G66-7` — execution debt** | 🔴 **34th consecutive pass. Nothing in this census has been deployed or run against a real system; everything is catalogued by bytes, metadata and primary text.** 🥇 **But `OpenSquib` is the first artefact in several passes that is actually runnable end-to-end by a studio — client app, server, firmware and PCB, CC0-1.0 — so the debt has, for once, an obvious place to be paid** |
+
+**Instrument status.** `curl -sI` unusable as an existence verifier (**16th consecutive pass**).
+**WebFetch tested for the first time since pass 124 and it WORKS — it is the HOSTS that are
+restricted**, which is a materially different statement from "WebFetch does not work" and corrects the
+inherited note. WebSearch works and was the channel that resolved SB 831 and four regions of duty.
+`gh api repos/{o}/{r}` and `users/{l}` refused for unattached repos (`130-R5`); `search/*` open;
+`raw.githubusercontent.com` open; `git ls-remote` the only existence oracle.

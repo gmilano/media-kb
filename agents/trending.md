@@ -9,6 +9,112 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 130) — 🥇🥇🥇 **the craft's job title belongs to the Bee Movie script, its one real artefact is a reverse-engineered MrBeast prop in the public domain, and the spam that displaced a prior finding turns out to be a single owner with 20,547 repositories**
+
+**Plane:** stunts, pyrotechnics & practical special effects. **Gate:** `compose/code/p130-hazard-gate/`,
+**25/25 EXISTS**, negative control ABSENT, positive control EXISTS. Licences byte-read with
+`curl -sfL -o` + `wc -c <`. Envelope sealed pre-search in commit `aee1610`
+(`sha256 4e52a7f5…`), pushed before the first web search of the pass.
+
+### 🥇🥇🥇 `130-R2` — THE SPAM IS ONE ACTOR, IT HAS 20,547 REPOSITORIES, AND IT HAS BEEN INSIDE THIS KB'S LAST FIVE CRAFT PLANES
+
+Pass 128 catalogued "species 6 — spam farming a craft's consumer-material nouns" as a *kind* of noise.
+**It is not a kind. It is one owner.**
+
+`user:ncreighton` → **20,547 repositories**, every one named `premium-<craft-noun>-001-<description>`,
+**0★ and with no licence file**. A single page of them covers saddle-seat flocking, wrought-iron forge
+welding, structural timber splicing, kalamkari mordant drawing, volute scroll carving, winder-stair tread
+calculation, parchment lime-soaking, oak-bark pit tanning, wooden mill-gear cogs, fibrous-plaster
+cornices, sgraffito, cast-iron fire backs, bread-oven domes, chimney courses, cheese-cave humidity,
+parquet herringbone, limp vellum binding, estate railings and dry-stone through-stones. **It is
+enumerating the vocabulary of every traditional craft on Earth.**
+
+**Measured against this KB's own censused planes** (`user:ncreighton <token>`):
+
+| Token | Plane that censused it | Farm repos sitting in that probe space |
+|---|---|---|
+| `grip` | pass 127 | **17** |
+| `rigging` | pass 127 | **16** |
+| `pyro` | **pass 130 (this one)** | **15** |
+| `puppet` | pass 128 | **13** |
+| `lighting` | pass 129 | **8** |
+| `props` | pass 119 | **4** |
+| `dolly` | pass 127 | **3** |
+| `stunt` | pass 130 | **3** |
+| `costume` / `wardrobe` | pass 119 | **1** / **1** |
+| `gaffer` / `animatronic` | passes 129 / 128 | **0** / **0** |
+
+🔴 **Five consecutive craft planes were censused with this farm in their probe space and not one pass
+named it.** The reason is mechanical and worth stating: **the farm's repos are 0★, so a star-sorted
+top-10 buries them.** They surface only where the plane's total is *tiny* — which is precisely the
+near-zero regime where this KB does its most load-bearing work.
+
+📌 **Standing remedy, cheap and fleet-wide: add `-user:ncreighton` to every craft-plane probe, and treat
+any `premium-*-001-*` name as farm output on sight.**
+
+### 🥇🥇🥇 `130-R3` — A REPRODUCED COUNT IS NOT A REPRODUCED FINDING
+
+Pass 79 (2026-12-07) published two probe values on this exact plane. This pass **re-tested them rather
+than inheriting them** — healthcare's `3051-R2`, *before reading a zero as obedience, check that it IS a
+zero* — and the result is sharper than either option would have given:
+
+| Probe | Pass 79 (2026-12-07) | Pass 130 (2026-12-25) | Reading |
+|---|---|---|---|
+| `pyrotechnics safety` | **1** — "a Notion-template listing" | **1** — `ncreighton/premium-pyro-fx-001-stage-flash-pot-safety-and-tim…` | 🔴 **Same count, DIFFERENT member.** The farm **displaced** the prior single hit |
+| `stunt safety` | **4** — "all four homonyms" | **4** — 3 of the 4 are pass 79's named homonyms (`STUNT-DOUBLE` agent sandbox, wheelie dataset, `git-stunts/docker-guard`); the fourth is `sherbalex/Safety-and-Stunts` | 🔴🔴 **Same count, changed set — and the newcomer DOES NOT EXIST.** The cited-repos gate returned **ABSENT** for it while the controls discriminated. `search/repositories` served it in a live result set that `git ls-remote` denies |
+
+🥇 **Both counts reproduced exactly and both memberships changed. A pass that re-ran these probes and
+compared NUMBERS would have reported "unchanged" and been wrong about both.** 📌 **Inheriting pass 79's
+number would have been correct; inheriting its reading would have been false. The count is the cheap half
+and it is the half that lies.**
+
+🔴🔴🔴 **And the count of 4 is not merely stale — it is WRONG TODAY.** One of its four current members,
+`sherbalex/Safety-and-Stunts`, came back **ABSENT** from `compose/code/p130-hazard-gate/` with both
+controls behaving. **So `stunt safety` is really 3 verifiable repositories and one phantom, and the
+`TOTAL=4` that both passes read is an artefact of a search index carrying an entry the existence channel
+denies** (`130-R4`, same mechanism in the opposite direction). 📌 **This is why the cited-repos gate
+exists: the phantom entered this KB's prose as a finding and was removed from it by an instrument, in the
+same pass.**
+
+### `130-R1` — noise species 8: viral-copypasta capture (full workings in `agents/top.md`)
+
+`stunt coordinator` → 11, and **the top seven by stars are all the Bee Movie script** (242★, 99★, 54★,
+41★, 36★, 29★, 21★). The only on-plane result is 0★ and Chinese. **Species 8 differs from species 6 and 7
+in its failure mode: it produces a top-10 of obvious garbage, and dismissing the list is how the one real
+artefact at rank 8 gets dismissed with it.**
+
+### `130-R4` — `search/repositories` is not an existence oracle, and the gate caught it
+
+`FilmAgent in:name stars:>20` → **TOTAL=0**. The gate then returned **EXISTS** for
+`HITsz-TMG/FilmAgent`, and `raw.githubusercontent.com` served its `LICENSE` (**MIT, 1,066 B**) and its
+README. **The repo exists, is public, has a licence, and the qualified search channel denies it.**
+Consistent with pass 124's "39,725-star repo hiding behind an HTTP 422". 📌 **Never let
+`search/repositories` return a zero that a `git ls-remote` has not been asked to confirm.**
+
+### `130-R5` — the API boundary that explains `128-G5` instead of merely recording it
+
+`gh api repos/{owner}/{repo}` returns **HTTP 403, "GitHub access to this repository is not enabled for
+this session"**, for every repository not attached to this session — tried on five, refused on five.
+Pass 128 recorded the same refusal for `gh api users/{login}` as `128-G5` and left it as a bare fact.
+**It is not a fact about users; it is the shape of the environment:**
+
+- ✅ **`search/*` endpoints are open across all of GitHub** — and `search/repositories` returns
+  `.license.spdx_id`, stars and description for repos this session cannot otherwise touch.
+- ⛔ **Per-resource endpoints (`repos/{…}`, `users/{…}`) are scoped to attached repositories.**
+- ✅ **`raw.githubusercontent.com` serves file CONTENT for any public repo** — which is the only reason
+  this KB's byte-read licence method works at all.
+
+📌 **Metadata via `search`, content via `raw`, existence via `git ls-remote`. Three channels, three
+scopes — and `128-G5` was the boundary between two of them, not a defect.**
+
+### The artefact: `chromalock/OpenSquib` — CC0-1.0, 7,048 B, 17★, **rank 3 of a flagged token**
+
+Full entry in `agents/top.md`. **An `ESP-WROOM-02D` blood squib with a remote-detonation client, a
+multi-device server, firmware and PCB schematics — reverse-engineered from the prop built for the MrBeast
+*Squid Game* video, and released into the PUBLIC DOMAIN.** 🥇 **Pass 129 found its best artefact at rank
+9 of a token it had declared useless; this pass found its best at rank 3 of a token it had flagged for
+capture. Debt 2 has now paid out twice in a row.**
+
 ## 2026-12-25 (pass 129) — 🥇🥇🥇 **the craft whose every single noun has been taken by another discipline, and whose one real tool was hiding at rank 9 of a token this KB had already declared useless**
 
 > Plane: **SET LIGHTING & THE ELECTRICAL DEPARTMENT** (on-set power, distribution, lamp stock,

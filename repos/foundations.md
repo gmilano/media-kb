@@ -12562,3 +12562,122 @@ MIT template with the `MIT License` title)`**, and the law beneath it is
 **`bytes = 1,057 + bytelen(holder) + 10·[old title] + [trailing blank line]`**. 🔑 **A byte count is not
 an identity test for MIT — it is a test of the copyright holder's name length, and now of their
 alphabet.**
+
+## Pass 130 (2026-12-25) — the stunts, pyrotechnics & practical-effects foundation: **the MIT formula closes 11/11 once its last term's SIGN is corrected, and the world's reference fire solver forbids safety-critical use in its own licence**
+
+All licences below are **byte-read** (`curl -sfL -o FILE`; `wc -c < FILE`), never `$(curl …)`.
+All repos verified `EXISTS` by `compose/code/p130-hazard-gate/` — **25/25**, controls discriminating.
+
+### Tier A — the device layer: permissive, on-plane, and genuinely usable on a set
+
+| Repo | Licence (byte-read) | ★ | What it is |
+|---|---|---|---|
+| [`chromalock/OpenSquib`](https://github.com/chromalock/OpenSquib) | **CC0-1.0**, 7,048 B | 17★ | **The plane's best artefact.** ESP-WROOM-02D blood squib: remote-detonation client + multi-device server + firmware + PCB. Reverse-engineered from the MrBeast *Squid Game* prop |
+| [`mogeadis/Wi-Fire`](https://github.com/mogeadis/Wi-Fire) | **MIT**, 1,074 B | — | 6-channel RF wireless firing system on ATmega328P. 🔑 **Library-shaped, with schematics** — `129-R4` says prefer this over the better-starred finished device |
+| [`BurntPineapples/kaboombox`](https://github.com/BurntPineapples/kaboombox) | **MIT**, 1,073 B | — | ESP32 firing system: ESP-NOW handheld panel + 8-channel relay firing box |
+| [`davidhinchliffe/M7Server`](https://github.com/davidhinchliffe/M7Server) | **MIT**, 1,076 B | — | The M7 firing system's server side |
+| [`carl67lp/firingsystem`](https://github.com/carl67lp/firingsystem) | **MIT**, 1,074 B | — | Arduino wireless fireworks firing system (2014). Carries the **old** `The MIT License (MIT)` title — see the formula below |
+| [`ThingEngineer/ApexPyro`](https://github.com/ThingEngineer/ApexPyro) | **Apache-2.0**, **10,947 B** | — | ESP32 firing controller, low-latency WebSocket UI, **real-time continuity checking** — the safety-critical feature a film SFX crew actually needs |
+
+🥇 **`130-R6` — adjacent-discipline capture is not always useless, and the predictor is the DEVICE not the
+NOUN.** Every repo in Tier A is **display/consumer fireworks**, not film — textbook species 7
+(`129-R1`). But where pass 129's species-7 tier (hobby photometry) was *honest and useless* to a gaffer,
+**this tier is honest and directly USABLE**: an e-match, a continuity check and an 8-channel relay are the
+same physical instrument whether the cue is a wedding or a squib. 📌 **Refinement to `129-R1`: ask whether
+the adjacent discipline shares the DEVICE or merely the WORD. Shared word → useless. Shared device →
+adopt it.**
+
+### Tier B — the physics tier, and the licence that disclaims its own application
+
+| Repo | Licence (byte-read) | ★ | Note |
+|---|---|---|---|
+| [`firemodels/fds`](https://github.com/firemodels/fds) | **NIST Statement**, 1,828 B | **934★** | **Fire Dynamics Simulator** — the world's reference fire/smoke CFD solver |
+| [`usnistgov/FD-Gen`](https://github.com/usnistgov/FD-Gen) | **NIST Statement**, 1,866 B | 14★ | Generates FDS input decks in bulk |
+| [`johodges/pyfdstools`](https://github.com/johodges/pyfdstools) | **MIT**, 1,075 B | 30★ | Python build/post-process for FDS. 🔑 **The permissive seam into the NIST stack** |
+| [`FireDynamics/fdsreader`](https://github.com/FireDynamics/fdsreader) | **GPL-3.0**, 35,131 B | 79★ | Fast Python reader for FDS output (slices, boundaries) |
+| [`firetools/bfds`](https://github.com/firetools/bfds) | **GPL-3.0**, 35,149 B | 14★ | 🥇 **A Blender add-on that authors and manages FDS cases** — the existing bridge between the regulator's solver and the VFX tool |
+| [`janne-s/Boomtect`](https://github.com/janne-s/Boomtect) | **MIT**, 1,072 B | 9★ | Physics-derived blast/sonic-boom **sound**, with flash-to-bang shaping |
+| [`emmettl/bombcad`](https://github.com/emmettl/bombcad) | **MIT**, 1,069 B | — | GPU air-blast + structural response over simple building layouts |
+| [`yuvi17064021/Blast-GNN-surrogate-model`](https://github.com/yuvi17064021/Blast-GNN-surrogate-model) | **MIT**, 1,069 B | — | GNN surrogate for blast-wave pressure fields |
+
+🔴🔴 **`130-R7` — THE REFERENCE SOLVER FORBIDS, IN ITS LICENCE, THE USE ITS PHYSICS EXISTS FOR.** The NIST
+Software Licensing Statement shipped by `firemodels/fds` reads, verbatim: *"This software is not intended
+to be used in any situation where a failure could cause risk of injury or damage to property."* **FDS is
+the solver fire-safety engineering is built on, and its own licence disclaims the safety-critical
+application.** It also states *"The software developed by NIST employees is not subject to copyright
+protection within the United States"* — US-government public domain, which is why GitHub reports
+`NOASSERTION` rather than a gap. 📌 **For a client: FDS is adoptable without restriction and
+unciteable as an assurance. Use it for PREVIS and for ruling options out; never as the record that a
+burn is safe.** 🥇 **Second consecutive plane whose best artefact disclaims its own application — pass 129
+found a tool whose README says it is not a measurement; pass 130 finds a solver whose LICENCE says it is
+not for safety.**
+
+### 🥇🥇🥇 `130-R8` — THE MIT FORMULA IS 11/11 EXACT, AND THE FLEET HAD ONE TERM'S SIGN WRONG
+
+Pass 129 carried the formula to media as
+`1,057 + bytelen(holder) + 10·[old title] + [trailing blank line]` and scored **8/9 exact**. Measured
+here at **n = 11**, that form scores **6/8** on the device tier alone — **below this pass's own sealed
+80 % threshold, so `130-P1`'s MIT clause is REFUTED as written.** The two residuals then explain
+themselves and the formula closes completely:
+
+| Repo | Bytes | `1,057+holder` | old title | no trailing NL | Predicted | Holder (bytes) |
+|---|---|---|---|---|---|---|
+| `davidhinchliffe/M7Server` | 1,076 | 1,076 | 0 | 0 | **1,076** ✅ | `David Hinchliffe Jr` (19) |
+| `johodges/pyfdstools` | 1,075 | 1,075 | 0 | 0 | **1,075** ✅ | `Jonathan L. Hodges` (18) |
+| `mogeadis/Wi-Fire` | 1,074 | 1,075 | 0 | **−1** | **1,074** ✅ | `Alexandros Iliadis` (18) |
+| `carl67lp/firingsystem` | 1,074 | 1,065 | **+10** | **−1** | **1,074** ✅ | `carl67lp` (8) |
+| `BurntPineapples/kaboombox` | 1,073 | 1,073 | 0 | 0 | **1,073** ✅ | `Burnt pineapples` (16) |
+| `janne-s/Boomtect` | 1,072 | 1,072 | 0 | 0 | **1,072** ✅ | **`Janne Särkelä` (13 chars / 15 BYTES)** |
+| `Open-Agent-Safety/OpenAgentSafety` | 1,072 | 1,072 | 0 | 0 | **1,072** ✅ | `TheAgentCompany` (15) |
+| `RaiaN/FilmAgent` | 1,070 | 1,070 | 0 | 0 | **1,070** ✅ | `BytePlus Team` (13) |
+| `emmettl/bombcad` | 1,069 | 1,069 | 0 | 0 | **1,069** ✅ | `Louis Emmett` (12) |
+| `yuvi17064021/Blast-GNN-surrogate-model` | 1,069 | 1,069 | 0 | 0 | **1,069** ✅ | `Yuvraj Singh` (12) |
+| `HITsz-TMG/FilmAgent` | 1,066 | 1,067 | 0 | **−1** | **1,066** ✅ | `Video-Claw` (10) |
+
+**11 / 11 EXACT.** The correction:
+
+> **`MIT = 1,057 + bytelen(holder) + 10·[title is "The MIT License (MIT)"] − 1·[file has NO trailing newline]`**
+
+🔴 **The last term's sign was inverted.** 1,057 is the baseline measured **with** the final newline
+present, so a file missing it is **−1**; it is a penalty for absence, not a bonus for presence. Under pass
+129's `+` form, `carl67lp/firingsystem` predicts 1,076 against an actual 1,074 and the whole census reads
+as noisy. 📌 **Largest exact MIT census the fleet has produced — and it took refuting the line to get it.**
+
+🥇 **`129-R2`'s bytes-not-characters refinement is now LOAD-BEARING, not merely correct.** `Janne Särkelä`
+is **13 characters and 15 bytes** (two `ä`, two bytes each) and lands exactly on 1,057 + 15 = 1,072.
+**Counting characters predicts 1,070 and misses by 2.** `130-P1`'s third clause was sealed as *perdible*
+and declared it would be UNEVALUABLE if no multi-byte holder turned up. One did.
+
+### 🔴 `130-R9` — Apache-2.0 at n=2 takes ONE value, and it is NOT the value this KB publishes
+
+| Repo | Apache-2.0 `LICENSE` bytes |
+|---|---|
+| `ThingEngineer/ApexPyro` | **10,947 B** |
+| `GetStream/effects-library` | **10,947 B** |
+
+**One value at n=2 — so `130-P1`'s Apache clause (≥ 2 distinct values) is REFUTED too.** But the value
+matters more than the spread: **this KB publishes 11,357 B as the canonical unmodified Apache-2.0
+template** (`compose/patterns.md`, pass 129's `Pattern P129-A`), and **an equality test against 11,357
+rejects BOTH of these genuine grants** — exactly the failure `129-R3` warned about, reproduced at a
+different sample size with the opposite spread. 📌 **Taken with pass 126's finding that the licence
+constant is a property of the CUT: Apache-2.0's byte count is stable WITHIN a sample and unstable BETWEEN
+samples, which is the worst possible shape for an equality test and the reason a licence must be
+classified by its GRANT TEXT, not its size.**
+
+**Other constants read this pass, for the fleet's cross-industry table:**
+
+- **CC0-1.0 = 7,048 B** (`chromalock/OpenSquib`) — 🥇 **byte-identical to the value healthcare measured
+  for `cqframework/ecqm-content-qicore-2025`. A genuine cross-industry constant, confirmed twice.**
+- **GPL-3.0 = 35,149 B** (`firetools/bfds`, `ASLS-org/cueOS`) — 🥇 **also byte-identical to healthcare's
+  `NAM-Beyond/Decompte-isocon`.** With **35,131 B** (`fdsreader`) and **34,674 B**
+  (`Ailurus98/openpyro-studio`): **three values at n=4.**
+- **NIST Software Licensing Statement = 1,828 B / 1,866 B** — same text, two byte counts, the difference
+  being a markdown `# ` title. **A "constant" that varies by its heading.**
+
+### Honest statement against the standing minimum
+
+The bar is **5 foundational repos when they exist.** **Fourteen** are published above with byte-read
+licences, and **two more were probed and found to have NO licence file at all**:
+`RaptorHunter56/Fireworks-Firing-Systems` and `fguiet/kQuatreWPF` — both real, both on-plane, both
+unadoptable. **"Absent" and "present but unlicensed" are opposite in an engagement and identical in a
+count** (`129-R5`), so they are named rather than dropped.

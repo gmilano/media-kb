@@ -1,0 +1,19 @@
+# Repos named anywhere in pass 130's prose but not in census_repos.txt.
+# First line is the POSITIVE CONTROL.
+firemodels/fds
+GetStream/effects-library
+HITsz-TMG/FilmAgent
+RaiaN/FilmAgent
+Open-Agent-Safety/OpenAgentSafety
+ys3027289298-creator/GSB_film_stunt_coordinator_01
+sherbalex/Safety-and-Stunts
+SANDHIYAPRIYADHARSHINI/STUNT-DOUBLE
+UzaifTalpur/One-Wheeling-Motorcycle-Stunt-Detection-Dataset
+git-stunts/docker-guard
+andymeneely/squib
+tailscale/squibble
+edmay97/pirotecnia.bucaramanga
+leonardoAlonso/InventarioLaHormiga
+jarestrepogu/VFX_ForArtists
+danderfer/Comp_Sci_Sem_2
+S4ltster/Beemovie

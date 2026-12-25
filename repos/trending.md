@@ -10,6 +10,64 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 130) — 🥇🥇🥇 **the MIT formula closes 11/11 once a sign is fixed, the Apache "constant" takes one value at n=2 and it is not the one this KB publishes, and the search index served a repository that does not exist**
+
+**Plane:** stunts, pyrotechnics & practical special effects. Full workings in `repos/foundations.md`.
+**Gates:** census **22/22 EXISTS**, cited **16/17 EXISTS + 1 ABSENT**, controls discriminating on both.
+
+### 🥇🥇🥇 The MIT formula closes completely — and the fleet had a sign wrong
+
+`130-P1`'s MIT clause predicted ≥ 80 % conformance to pass 129's form and scored **6/8 = 75 %** on the
+device tier. **Refuted as sealed.** The two residuals then named their own cause, and at **n = 11** the
+corrected form is **11/11 EXACT**:
+
+> **`MIT = 1,057 + bytelen(holder) + 10·[title is "The MIT License (MIT)"] − 1·[no trailing newline]`**
+
+🔴 **The trailing-newline term is a PENALTY FOR ABSENCE, not a bonus for presence** — 1,057 is the
+baseline measured with the final newline already in it. Pass 129 carried it as `+ [trailing blank line]`;
+under that sign `carl67lp/firingsystem` predicts 1,076 against an actual 1,074.
+
+🥇 **`129-R2` is now load-bearing:** `janne-s/Boomtect`'s holder `Janne Särkelä` is **13 characters and 15
+bytes**, and only the byte reading lands on its actual 1,072. **This was `130-P1`'s *perdible* third
+clause, sealed as UNEVALUABLE-if-absent. A multi-byte holder turned up.**
+
+### 🔴 Apache-2.0: one value at n=2, and an equality test against this KB's published constant rejects both
+
+`ThingEngineer/ApexPyro` **10,947 B** · `GetStream/effects-library` **10,947 B**. `130-P1`'s Apache clause
+(≥ 2 distinct values) is **REFUTED**. **But this KB publishes 11,357 B as canonical, and 11,357 rejects
+both of these genuine grants.** Pass 129 found four values at n=4; pass 130 finds one at n=2. 📌 **Apache-2.0
+is stable WITHIN a sample and unstable BETWEEN samples — the worst shape for an equality test, and the
+reason to classify by GRANT TEXT, not by size.**
+
+### Cross-industry licence constants, confirmed byte-identical across two industries
+
+| Licence | Media (pass 130) | Healthcare | Verdict |
+|---|---|---|---|
+| **CC0-1.0** | **7,048 B** (`chromalock/OpenSquib`) | **7,048 B** (`cqframework/ecqm-content-qicore-2025`) | 🥇 **Genuine constant, two industries** |
+| **GPL-3.0** | **35,149 B** (`firetools/bfds`, `ASLS-org/cueOS`) | **35,149 B** (`NAM-Beyond/Decompte-isocon`) | 🥇 **Reproduces** — but **35,131 B** and **34,674 B** also occur here: **3 values at n=4** |
+| **NIST Statement** | **1,828 B** / **1,866 B** | — | **A constant that varies by its markdown heading** |
+
+### 🔴🔴 `130-R4` — the search index is not an existence oracle, and it fails in BOTH directions
+
+- **False negative:** `FilmAgent in:name stars:>20` → **TOTAL=0**, while `git ls-remote` returns EXISTS for
+  `HITsz-TMG/FilmAgent` and `raw` serves its MIT `LICENSE` (1,066 B). Consistent with pass 124's
+  "39,725-star repo hiding behind an HTTP 422".
+- **False positive:** `stunt safety` → **TOTAL=4**, and one of the four, `sherbalex/Safety-and-Stunts`,
+  came back **ABSENT**. **It had already been written into this KB's prose as a finding and the
+  cited-repos gate removed it before publication.**
+
+📌 **Channel map (`130-R5`): metadata via `search/*` (all of GitHub) · content via `raw` (all public
+repos) · existence via `git ls-remote` (the only channel that answers it) · `repos/{o}/{r}` and
+`users/{l}` **HTTP 403 for anything unattached**, which is what pass 128's `128-G5` actually was.**
+
+### Trending on this plane: nothing is trending, and that is the measurement
+
+**There is no momentum to report.** The device tier is hobby-scale (17★ top, most 0–2★), the physics tier
+is a decade-old government solver, and the craft tier has no tools at all. The one artefact that moved is
+`HITsz-TMG/FilmAgent` — and it moved by **ceasing to be FilmAgent**: its README is now
+`VideoClaw: AI 创意视频生成员工` and its copyright holder is `Video-Claw`. **The most notable change on this
+plane in 2026 is a repository changing identity out from under its own citation.**
+
 ## 2026-12-25 (pass 129) — 🥇🥇🥇 **the Apache-2.0 constant splits FOUR ways in one census, the MIT formula is confirmed on a second industry and sharpened from characters to bytes, and the permissive substrate turns out to be a tier the envelope never named**
 
 > Plane: **SET LIGHTING & THE ELECTRICAL DEPARTMENT**. Envelope `compose/predictions_pass129.md`

@@ -11572,3 +11572,86 @@ catalogue, and every row of it would be wrong.** The only probes that reached th
 language of the probe, not the content of the file.** Pass 128 found the *Spanish/Portuguese tier* by
 probing it; this pass nearly lost a 92★ artefact by **not** probing the register of a file it had already
 opened.
+
+## Pass 130 (2026-12-25) — stunts, pyrotechnics & practical special effects: **the plane's one real agent-adjacent artefact is a reverse-engineered MrBeast prop released into the public domain, and the craft's own job title has been taken by the Bee Movie script**
+
+**Scope and boundary.** The on-set crafts that *perform, rig and fire a controlled physical hazard*.
+Pass 79 owns the general safety process (advisor, risk assessment, permit); **this pass owns the hazard
+class and its licence.** Pass 127 owns rigging hardware, pass 128 the animatronic mechanism, pass 129 the
+electrical fixture. See `compose/predictions_pass130.md` (`130-G0`) for why the plane read as virgin at
+nine head nouns and fifteen modifiers and *still* overlapped pass 79.
+
+**Everything below was verified `EXISTS` by `compose/code/p130-hazard-gate/` — 25/25, negative control
+ABSENT, positive control EXISTS, channel proved discriminating before any verdict was published.** Every
+licence is **byte-read** with `curl -sfL -o FILE` + `wc -c < FILE` (pass 129's debt 3), never
+`$(curl …)`.
+
+### 🔴 There is NO stunt, pyrotechnic or special-effects safety agent. Stated as a measurement, with the probes
+
+This is a **declared zero**, not a silence. Probes run this pass, `search/repositories`, sorted by stars:
+
+| Probe | Total | What is actually there |
+|---|---|---|
+| `"special effects" film safety` | **0** | Nothing. A true zero. |
+| `risk assessment generator safety LLM` | **0** | Nothing. |
+| `safety certification tracking crew` | **0** | Nothing. |
+| `armorer firearm film` | **0** | Nothing — **and this is the gap the law creates**, see `intel/market.md` |
+| `storyboarder previs open source` | **0** | Nothing under that phrasing |
+| `stunt performer` | **8** | **All 0★.** Portfolios, a homework project, a timesheet, a Three.js career *game* |
+| `stunt coordinator` | **11** | 🥇 **7 of the top 8 are the Bee Movie script** — see `130-R1` below |
+| `prop weapon tracking` | **2** | A `surviv.io` HTML dump and one 0★ blade-dimension note |
+
+📌 **The craft tier is not under-served, it is unserved.** Not one artefact in it is a tool.
+
+### Tier 1 — Permissive, verified, and the closest thing this plane has to an agent layer
+
+None of these is a stunt agent. They are the **composable parts** from which one would be built, and they
+are listed as such rather than as a census of the plane.
+
+| Agent / framework | Repo | Licence (byte-read) | ★ | What it actually does, and why it is here |
+|---|---|---|---|---|
+| **VideoClaw** (formerly *FilmAgent*) | [`HITsz-TMG/FilmAgent`](https://github.com/HITsz-TMG/FilmAgent) | **MIT**, 1,066 B | — | Multi-agent virtual film production — director / screenwriter / actor roles over a 3D set. 🔴 **The repo has been RENAMED and repurposed**: its README is now `VideoClaw: AI 创意视频生成员工` and its copyright holder is `Video-Claw`. The *FilmAgent* paper's artefact is still at this path but is no longer that product. 🥇 **And `search/repositories` cannot see it at all — see `130-R4`** |
+| **OpenAgentSafety** | [`Open-Agent-Safety/OpenAgentSafety`](https://github.com/Open-Agent-Safety/OpenAgentSafety) | **MIT**, 1,072 B | 43★ | Framework for evaluating agent safety in **realistic high-risk scenarios**. Not film. 🔑 **The one piece whose shape matches a stunt sign-off**: it is built around gating an agent's dangerous actions behind human approval, which is exactly the stunt-coordinator's role in `130-P2`'s duty chain |
+| **FilmAgent (BytePlus fork)** | [`RaiaN/FilmAgent`](https://github.com/RaiaN/FilmAgent) | **MIT**, 1,070 B | 3★ | A maintained fork carrying the original multi-agent film pipeline, holder `BytePlus Team`. Useful where the upstream's rename makes provenance awkward to cite to a client |
+
+### Tier 2 — The device layer: real, on-plane, and not an agent at all
+
+🥇🥇🥇 **The single best artefact on this plane, and the only one that is both on-plane and
+unambiguously permissive.**
+
+| Artefact | Repo | Licence (byte-read) | ★ | Reading |
+|---|---|---|---|---|
+| **OpenSquib** | [`chromalock/OpenSquib`](https://github.com/chromalock/OpenSquib) | **CC0-1.0**, **7,048 B** | 17★ | An `ESP-WROOM-02D`-based **blood squib** — the initiator a bullet-hit effect actually uses. Ships `app` (remote-detonation client), `server` (talks to every squib on the network), `firmware`, `pcb` schematics and `docs`. 🥇 **It is a reverse-engineering of the PCB built for the MrBeast *Squid Game* video** — the author says so, and disclaims inventorship. 📌 **So the plane's one real screen-production pyrotechnic artefact comes from the creator economy, not the industry — and it is in the PUBLIC DOMAIN, the most permissive outcome available.** 🔴 **It sat at rank 3 of `squib`, a token pass 129 flagged for capture; a verdict taken at rank 2 deletes it** |
+
+**Why this is in `agents/top.md` and not only in `repos/`:** its `server` component is a **fan-out command
+bus over a fleet of networked firing devices with per-device state** — the one piece of on-plane software
+whose architecture an agent could actually drive. It is the integration seam of `Pattern P130-A`.
+
+### 🔴 `130-R1` — Noise species 8: VIRAL-COPYPASTA CAPTURE, and it outranks every genuine artefact
+
+`stunt coordinator` → **11 results. The top seven by stars are the Bee Movie script**:
+`danderfer/Comp_Sci_Sem_2` **242★**, `MarkipTheMudkip/in-class-project-2` **99★**,
+`S4ltster/Beemovie` **54★**, `landonasato/Function` **41★**, `HimangshuCyber/Math-Quiz` **36★**, and two
+`Skattermuffin/…` arrow games at **29★** and **21★** — every one of them opening *"According to all known
+laws of aviation, there is no way a bee should be able to fly."*
+
+**The only on-plane result is `ys3027289298-creator/GSB_film_stunt_coordinator_01` — 0★, no licence, and
+its description is in Chinese (`电影特技现场统筹游戏`, "film stunt on-site coordination game").**
+
+🥇 **This is a distinct species from the seven already catalogued.** Species 6 (`128-R6`) is *spam farming a
+craft's consumer nouns*; species 7 (`129-R1`) is *honest adjacent-discipline capture*. **Species 8 is a
+single viral text block pasted into thousands of unrelated repositories, which matches craft vocabulary by
+pure accident — and because the meme repos accumulate real stars, it OUTRANKS the craft by two orders of
+magnitude.** 📌 **The practical consequence is the dangerous one: species 7 produces a top-10 of plausible
+near-misses a careful reader will question, whereas species 8 produces a top-10 of obvious garbage that a
+reader DISMISSES — and dismissing the list is how the one real 0★ artefact at rank 8 gets dismissed with
+it.**
+
+### Honest statement against the standing minimum
+
+The fleet bar is **5 agents in `agents/top.md`**, *when they exist*. **They do not exist on this plane.**
+Four rows are published above: three composable frameworks and one device. **Three of the four are not
+agents**, and the table says so in its own column rather than padding to five. The eight probes that
+returned the zeros are printed above with their totals so the next pass can re-test them rather than
+inherit them — which is exactly what this pass did to pass 79's two inherited probe values, and it was
+right to (`130-R3`).

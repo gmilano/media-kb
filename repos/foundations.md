@@ -13246,3 +13246,92 @@ Five repositories whose README is the Bee Movie script copypasta (`danderfer/Com
 what a star-sorted search returns.** ✅ **It is a stable, nameable noise floor and it is cheap to subtract —
 but only if you know it is there.** It is added to the unusable-token apparatus as a **result filter**, not a
 token.
+
+---
+
+## Pass 137 (2026-12-25) — the delivery-spec layer, and 🥇🥇🥇 **this KB's own licence instrument classified three of its flagship BSD foundations as granting nothing**
+
+**Plane:** dialogue editing & the M&E / split-track deliverable. Sealed in
+`compose/predictions_pass137.md` (`3a9e7ab`).
+
+### The foundational repo for this plane, and it is BSD — which is how the defect was found
+
+| Repo | Licence (read) | ★ | Last push | Why it matters |
+|---|---|---|---|---|
+| [bbc/bmx](https://github.com/bbc/bmx) | **BSD-3-Clause (1,555 B)** | 88 | 2025-09-29 | **The only open implementation of AS-11 UK DPP** — the MXF OP1a wrapper, descriptive-metadata framework and segmentation that UK broadcasters (BBC, ITV, C4, C5, Sky) ingest. `bmxtranswrap` writes the file; `mxf2raw --info` reads the metadata back. **Permissive, so Globant can embed it.** |
+
+**Why this repo is the plane's foundation and not a footnote:** the AS-11 UK DPP audio track layout is
+**where the M&E stem is declared to the broadcaster.** Get the layout metadata wrong and, in the
+craft's own words, *"AD and M&E get routed wrongly on air."* The duty travels in the metadata, and
+`bmx` is the only open thing that writes it.
+
+### 🥇🥇🥇 `137-R2` — the instrument deletes permissive licences, and it does it to THIS KB's own rows
+
+`licence_law3.py` (pass 136, 21/21 no-regression, this KB's current licence law) matches only MIT's
+`to deal in the Software without restriction` and Apache's terms header. **Every BSD licence file
+contains the string `All rights reserved`**, so law3's reservation guard fires and the file falls
+through. Measured on the three BSD rows **this file already publishes**:
+
+| Repo (already catalogued above) | True class, read | `licence_law3.py` says | `licence_law4.py` says |
+|---|---|---|---|
+| `AcademySoftwareFoundation/OpenColorIO` | BSD-3-Clause (1,485 B) | 🔴 **UNKNOWN** | ✅ BSD-3-Clause |
+| `AcademySoftwareFoundation/openexr` | BSD-3-Clause (1,501 B) | 🔴 **PROPRIETARY — "GRANTS NOTHING"** | ✅ BSD-3-Clause |
+| `Netflix/vmaf` | BSD-2-Clause-Patent (2,833 B) | 🔴 **UNKNOWN** | ✅ BSD-2-Clause-**Patent**, express patent grant |
+
+🔴 **Run over its own catalogue, this KB's licence law reports one of its flagship foundational repos
+as granting nothing and two as unknown.** ✅ **The ROWS were always right — `openexr` has been
+correctly labelled BSD-3-Clause in this file since pass 1. It is the INSTRUMENT that was wrong**, which
+is the same shape as pass 136's `myshell-ai/OpenVoice` correction: *a correction to the instrument,
+not to the row.*
+
+📌 **`135-R1` is hereby reproduced on a DIFFERENT LICENCE FAMILY, and in the dangerous direction.**
+Pass 135's defect read a dependency's licence as the repository's — an over-grant. **This one
+under-grants: it tells a reader that a permissive, embeddable, patent-granting repository is
+unusable.** A team acting on law3's output would have walked away from Netflix's VMAF.
+
+**Repaired in `compose/code/p137-stem-gate/licence_law4.py`**, which *imports* law3 and intercepts only
+the two cases it gets wrong — so **no-regression holds BY CONSTRUCTION, not by re-measurement**.
+Verified anyway: **36 prior-pass licence files, 0 disagreements with law3's verdicts.**
+
+### `137-R3` — "grants nothing" and "grants copyright but withholds patents" must not share a label
+
+The second defect, measured on the same corpus. **`Fraunhofer-IIS/mpeghdec` (102★, pushed 2026-07-24)**
+— the decoder for **MPEG-H 3D Audio**, the audio system **Brazil** (DTV+, formalised 2025-08) and
+**Japan** (ARIB, approved 2025-03) have *both* selected for next-generation broadcast — ships a
+bespoke 3,955 B licence that grants redistribution *"without payment of copyright license fees"* and
+then says, in its own section 3, verbatim:
+
+> **3. No PATENT LICENSE**
+> NO EXPRESS OR IMPLIED LICENSES TO ANY PATENT CLAIMS, including without limitation the patents of
+> Fraunhofer, ARE GRANTED BY THIS SOFTWARE LICENSE.
+
+with commercial patent licences to be obtained from the **Via LA** pool. law3 returns
+**PROPRIETARY / "GRANTS NOTHING"** — the right flag for the wrong reason, and the reason is the entire
+commercial point. ✅ **law4 returns `BESPOKE — grants copyright royalty-free, withholds all patent
+claims`.** 📌 **One verdict sends a team to find another decoder; the other sends it to budget for a
+patent licence. They are different facts and this KB will no longer print them as the same one.**
+
+### The craft, written down — Apache-2.0, and reachable only through `search/code` (`136-R1`, fifth reproduction)
+
+[`Wavefront-Labs/skills-library`](https://github.com/Wavefront-Labs/skills-library) — **Apache-2.0
+(11,358 B EXACT)**, 1★, pushed 2026-12-20 — the corpus pass 136 discovered on the walla plane, now
+measured to carry **this plane's entire craft**:
+
+| Document | Bytes | `version` | What it specifies |
+|---|---|---|---|
+| `sound-design/dialogue-editing.md` | 10,658 | 3 | Comping, timing to picture, cleanup, ADR, episode consistency, **delivering the dialogue stem** — 9 numbered sections + a worked example |
+| `sound-design/m-and-e-mix.md` | 2,694 | 2 | **Building a fully-filled M&E**, fill for effects that lived in the DX track, walla handling, QC |
+| `sound-design/dialogue-denoise.md` / `-declick.md` / `-mix-master.md` | 2,781 / 2,604 / 8,007 | — | The cleanup craft, step by step |
+| `encode-delivery/netflix-delivery-spec.md` | — | — | The buyer spec |
+| `encode-delivery/as-11-dpp-delivery.md` | — | 2 | **The EMEA spec**: MXF OP1a, AVC-Intra 100, R128 −23 LUFS, PSE/Harding, segmentation, M&E track layout |
+| `editorial/as-broadcast-dialogue-list.md` | — | — | The as-broadcast dialogue list |
+
+🔴 **Not one of these is reachable by `search/repositories` on any craft noun.** At **1★** it sits below
+every star threshold this KB has ever used and is, again, the most complete open artefact on the plane.
+**Fifth consecutive fleet reproduction: a metadata channel cannot measure a craft.**
+
+🔴 **And a counter-measurement, so the rule is not over-claimed:** `search/code` on this plane returns
+**inflated and unreliable `total_count` values** — `"M&E stem"` reports **743** while its top results
+are an `ffmpeg-skill` repository's unrelated Python scripts, and `"dialogue editing" extension:md`
+reports **653** on similarly loose matches. ✅ **`search/code` is a good INSTRUMENT OF DISCOVERY and a
+bad instrument of CENSUS. Use it to find the artefact; never quote its count.**

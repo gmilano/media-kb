@@ -16137,3 +16137,117 @@ most mature adoption areas**, with dubbing "moved from experimentation into regu
 final-output adoption lagging and names **"protections for creative talent across IP, contracts, and
 labor"** among the barriers. 🔴 **No source in any search gave a market size, agency count or day rate for
 loop-group work in any region (`136-G3`). The plane has a labour market and this KB cannot measure it.**
+
+---
+
+### Trend 492 (`#275`) — 🥇🥇🥇 **The craft document and the tool that implements it disagree by 20 dB, and both are in this KB**
+
+The plane's acceptance test is **written down** in an Apache-2.0 practitioner document and
+**implemented** in an MIT CLI. They do not agree, and the disagreement is in the direction that
+passes bad work.
+
+`Wavefront-Labs/skills-library :: sound-design/m-and-e-mix.md` (Apache-2.0, `version: 2`,
+`updated: 2026-11-17`) specifies the test verbatim:
+
+> Domestic mix and (M&E + DX stem) summed in phase null to near silence (**residual under about
+> −60 dBFS**), proving stems are complete.
+
+`alexeymohr/FinalPass` (MIT, v0.2.0) implements exactly that test as `finalpass null` — and ships
+
+> `DEFAULT_NULL_THRESHOLD_DBFS = -40.0`   (`src/finalpass/null_test.py:32`)
+
+🔴 **A 20 dB gap between the specification and its only implementation.** −40 dBFS is **100× more
+residual energy** than −60 dBFS. **A stem set run through `finalpass null` at defaults passes while
+carrying a residual the craft document says is a failure** — which on this plane means dialogue
+leaking into an M&E stem that a dubbing territory will lay a second voice on top of.
+
+✅ **Neither artefact is wrong in isolation.** −40 dBFS is a defensible flagging threshold for a tool
+that must not drown a user in false positives on a real mix; −60 dBFS is the craft's completeness
+proof. 📌 **The defect is that nothing connects them — and the connection is a one-line flag:**
+
+```bash
+finalpass null --threshold-dbfs -60 PRINTMASTER.wav --stems DX.wav MX.wav FX.wav
+```
+
+=> **`137-R4`: when a craft document specifies a numeric acceptance threshold and a tool implements
+the same test, CHECK THE DEFAULT. The tool's default is tuned for usability; the document's number is
+the contract.** 🥇 **Both artefacts were already in this KB — `FinalPass` catalogued in pass 134's
+licence corpus, `skills-library` discovered in pass 136 — and the 20 dB gap between them survived two
+passes because no pass had ever opened them at the same time.**
+
+### Trend 493 (`#276`) — **Two regions are moving the dialogue stem out of the deliverable and into the EMISSION FORMAT, and the decoder for it grants no patents**
+
+**Brazil** formalised **MPEG-H 3D Audio as the sole audio system of DTV+ in August 2025**, with
+rollout around the 2026 World Cup. **Japan's** next-generation broadcast system was **approved by ARIB
+in March 2025** and relies on the same. 📌 **In an object-based system the dialogue is carried as its
+own object with its own metadata — so the D/M/E split stops being a file you build and hand over, and
+becomes a property of the broadcast that the viewer's decoder can rebalance** (which is also how
+dialogue-enhancement accessibility is delivered).
+
+🔴 **And the open decoder for it withholds patents.** `Fraunhofer-IIS/mpeghdec` (102★) grants
+redistribution *"without payment of copyright license fees"* and then states **"3. No PATENT LICENSE
+… NO EXPRESS OR IMPLIED LICENSES TO ANY PATENT CLAIMS … ARE GRANTED"**, directing commercial users to
+the **Via LA** pool.
+
+=> **`137-R5`: the two regions moving fastest to make the dialogue stem a first-class, addressable
+object are the two regions where you cannot ship a decoder for it without buying a patent licence.**
+✅ **The capability becomes more valuable and less free at the same time, in the same jurisdictions.**
+🔴 **ARIB and ABNT/SBTVD primary texts UNREAD (`137-G1`) — the MPEG-H selection is sourced to a vendor
+page (Avid) and a secondary report. Dated and described, not verified at source. Not to be quoted to
+a client until read.**
+
+### Trend 494 (`#277`) — **New York exempts translation by name, and Mexico's dubbing ban changed statutory VEHICLE mid-passage — which is why three sources disagreed about it**
+
+🥇 **The single most consequential sentence found on this plane, and it is a carve-out.** New York's
+**GBL § 396-b** (in force **2026-06-09**) requires disclosure of synthetic performers in advertising
+**but exempts uses where the AI "solely involves the language translation of a human performer."**
+📌 **A dubbed dialogue stem is, definitionally, the language translation of a human performer. New
+York's duty passes straight over the plane's central artefact.** ✅ **Pass 136 found that New York's
+duty missed a synthetic crowd bed because the bed is AUDIO and the statute is VISUAL. This pass finds
+it misses the DIALOGUE stem for an entirely different and explicit reason. Two planes, two different
+mechanisms, same region, same statute: the duty has a translation-shaped hole in it.**
+
+🥇🥇 **`136-G4` CLOSED, and the contradiction explained.** Pass 136 recorded that three sources
+disagreed on Mexico's "Article 29" reach. Measured this pass: **the reform CHANGED VEHICLE.** It began
+in **February 2026** as an initiative to reform the **Ley Federal del Derecho de Autor** (announced by
+Culture Secretary Claudia Curiel de Icaza: consent and payment for use of a dubbing actor's voice in
+AI products). It **became Article 29 of the new Ley Federal de Cine y Audiovisual**, approved *in lo
+general* by the **Chamber of Deputies in March 2026**, under which **dubbing of foreign works may only
+be performed by natural persons** (*actores, intérpretes o ejecutantes*) — i.e. **AI-generated dubbing
+is prohibited** — with penalties reported up to **40,000 days of minimum wage**.
+
+=> **`137-R6`: the three sources were not in conflict; they were describing three different bills at
+three different dates. A contradiction across sources about "the same law" should first be tested as a
+CHANGE OF VEHICLE before it is recorded as a disagreement.** 🔴 **Residual uncertainty, stated: one
+source presents the law as already in force (May 2026), another as approved only *in lo general*. The
+published text was not reached. `137-G2` — reach and commencement still unverified at source.**
+
+### Trend 495 (`#278`) — **The plane's honest numbers are a spec version and a labour ratio, exactly as pre-registered**
+
+**`137-P5` HIT.** No market size exists for dialogue editing or stem preparation in any region. What
+exists:
+
+- **The spec version:** *Netflix Sound Mix Specifications & Best Practices* **v1.6** — the number that
+  actually governs the deliverable.
+- **The labour ratio:** **1–1.4 hours of dialogue editing per minute of material** 🔴 (a practitioner
+  estimate from a **2021** forum thread — the only per-minute figure found anywhere, and it is five
+  years old and not a price).
+- **The segment, sized four ways and disagreeing:** audio post-production at **US$7.2bn (2025)** → 12.8bn
+  by 2033 at 7.8% CAGR, against **US$5.41bn (2025)** → 9.78bn by 2035 — **a 1.33× spread for the same
+  year**; the broader post-production market at **US$45.53bn (2026)**, which includes VFX; and
+  IBISWorld's narrower US audio-production-studios figure of **US$1.7bn (2026)**. All vendor-published.
+
+✅ **Adoption, from better sources:** EY reports agentic AI expanding across post-production, dubbing and
+localisation; L.E.K. places **post and localisation as the most mature adoption areas**; one industry
+analysis states that **AI dialogue cleanup tools have become standard in post-production audio
+workflows** — 📌 **the plane's cleanup half is already automated and commoditised, which is precisely
+why the value sits in the acceptance gate and not in the cleanup.**
+
+🔴 **The labour side is moving against automation in the same period:** the **SAG-AFTRA contract
+ratified 2026-06-04** requires AI recreations and synthetic performances to be **paid on par with human
+work**, removing the wage arbitrage behind automated voice replacement. **Amazon** plans AI dubbing
+across **240+ countries and regions**, beginning with *Maxton Hall* season 3 on **2026-12-09**;
+**YouTube** opened auto-dubbing to all creators in **February 2026 across 27 languages**; and
+**Netflix's German dubbing contracts** reportedly gained a clause permitting recordings to be used to
+**train AI systems** — 🔴 **the training-rights fight on this plane is contractual, not statutory, and
+it is being fought over the DIALOGUE stem specifically.**

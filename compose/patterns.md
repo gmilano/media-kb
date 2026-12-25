@@ -19767,3 +19767,154 @@ licence file, so licence-presence cannot be a filter — **repo name, installer 
 lives in the **M&E stem**, which every dubbed language version reuses. **Mexico can require a human dub and
 still receive a synthetic crowd underneath it, because the walla was never part of the dub.** ✅ **Flag the
 stem, not just the asset.**
+
+---
+
+## Pattern 379 — The M&E / split-track acceptance gate (the plane's flagship, and every component is permissive)
+
+**Why.** The client's dialogue editors exist and their DAWs are bought. What does not exist, at the
+client or in open source, is **proof that the stem set is correct before it ships** — and incomplete
+M&E is reported as the single most common stem-delivery failure. The same artefact that satisfies the
+buyer also satisfies three of four regional duties, so it is built once.
+
+**Components — all verified 2026-12-25 by `git ls-remote`, all licences read by grant clause:**
+
+| Role | Repo | Licence (read) |
+|---|---|---|
+| Acceptance tests | [`alexeymohr/FinalPass`](https://github.com/alexeymohr/FinalPass) | **MIT (1,068 EXACT)** |
+| Broadcast wrapper + metadata | [`bbc/bmx`](https://github.com/bbc/bmx) | **BSD-3-Clause (1,555 B)** |
+| The craft specification | [`Wavefront-Labs/skills-library`](https://github.com/Wavefront-Labs/skills-library) | **Apache-2.0 (11,358 EXACT)** |
+| Timeline interchange to the edit | [`AcademySoftwareFoundation/OpenTimelineIO`](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | **Apache-2.0** |
+| AAF round-trip to Pro Tools/Avid | [`markreidvfx/pyaaf2`](https://github.com/markreidvfx/pyaaf2) | **MIT** |
+
+✅ **No copyleft anywhere in the chain. Nothing here is AGPL, GPL or bespoke.**
+
+**Wiring.**
+
+1. **Ingest the delivery folder.** `finalpass all --spec netflix_51 /deliverables` classifies logical
+   assets, picks the presentation for the spec, and runs loudness, null, M&E, channel-integrity and
+   downmix checks in one pass.
+2. **Prove the stems are complete — with the CRAFT's threshold, not the tool's default
+   (`137-R4`, and this is the step everyone gets wrong):**
+   ```bash
+   finalpass null --threshold-dbfs -60 \
+       PRINTMASTER_51.wav --stems DX_51.wav MX_51.wav FX_51.wav
+   ```
+   🔴 **Without `--threshold-dbfs -60` this runs at `-40.0` and passes stem sets the craft document
+   calls incomplete — a 100× residual-energy difference. See `Pattern 380`.**
+3. **Prove no original-language dialogue survives in the M&E:**
+   `finalpass me --me M_AND_E_51.wav --dx DX_51.wav` (dialogue-bleed check).
+4. **Attach the region's numbers as data, not as prose.** The specs ship as YAML and are selected,
+   not re-implemented: `netflix_51` (−27 LUFS ±2 dialog-gated, −2 dBTP, LRA ≤18), `ebu_r128`
+   (−23 LUFS ±0.5, −1 dBTP), `atsc_a85` (−24 LKFS ±2, −2 dBTP), `streaming_-14`.
+5. **Wrap for EMEA delivery where the buyer is a UK broadcaster:**
+   ```bash
+   bmxtranswrap -t as11op1a --dm-file as11 as11_core.txt --dm-file dpp dpp_meta.txt \
+       --seg segments.txt -o PROG_ID.mxf input.mxf
+   ```
+   then read the metadata back with `mxf2raw --info` and **assert the audio track layout matches the
+   actual audio** — if it does not, AD and M&E get routed wrongly on air.
+6. **Emit one signed report per delivery.** FinalPass writes machine-readable JSON plus a
+   self-contained HTML report, and **an AAF marker session for timed failures** so a failure opens in
+   the mixer's own DAW at the frame where it happens. 📌 **That AAF export is why this is a product and
+   not a linter: the gate hands the problem back in the editor's tool, at the timecode.**
+
+**What it is not.** Not a dialogue editor and not a separator. **It makes no creative decision**, which
+is exactly why it is sellable into a union-covered, statute-covered plane.
+
+---
+
+## Pattern 380 — Reconciling a craft threshold with a tool default (the 20 dB trap, generalised)
+
+**Why.** `137-R4`, measured on this plane: the Apache-2.0 craft document specifies a phase-null
+residual **under about −60 dBFS**; the MIT tool that implements that exact test defaults to
+**−40.0 dBFS**. Both are defensible in isolation — a tool default is tuned not to drown a user in
+false positives on a real mix; a craft number is the completeness contract. **Nothing connects them,
+and the gap passes bad work.**
+
+**The recipe, which is three lines of policy and no code:**
+
+1. **Pin the contract threshold in the project, never the tool's default.** Put `-60` in the delivery
+   profile next to the spec name; treat the tool default as "unset".
+2. **Run both, and report the delta.** `--threshold-dbfs -60` for the gate, `-40` for triage. A set
+   that passes at −60 ships. A set that fails at −60 but passes at −40 is **not a failure to reject —
+   it is the queue to hand to a human**, and on a real mix that queue is where the craft judgement is.
+3. **Record which number you used in the report.** A pass/fail with no threshold attached is not
+   evidence, and this plane's whole product is evidence.
+
+**Generalised rule for the whole KB.** 🥇 **When a craft document specifies a numeric acceptance
+threshold and a tool implements the same test, CHECK THE DEFAULT BEFORE QUOTING THE TOOL.** This KB
+has catalogued hundreds of tools by licence and last-push date and has **never once** compared a
+tool's default against the standard it claims to implement. **The two artefacts here had both been in
+this KB for passes — FinalPass since pass 134, skills-library since pass 136 — and the 20 dB gap
+survived because no pass opened them at the same time.**
+
+---
+
+## Pattern 381 — When the stems do not exist: reconstruct, then gate (and the legal gate comes FIRST)
+
+**Why.** Catalogue titles, archive programmes and anything delivered before split-track was contractual
+arrive as a **finished mix with no stems**. The dub cannot be made without an M&E. Open source can
+reconstruct one — badly enough that the legal question matters more than the audio question.
+
+**Components (verified, licences read):**
+
+| Role | Repo | Licence (read) | 🔴 State |
+|---|---|---|---|
+| Cinematic D/M/E separation | [`kwatcharasupat/bandit`](https://github.com/kwatcharasupat/bandit) | Apache-2.0 (10,902 B, **appendix unrendered — names no licensor**) | **Frozen 2025-07-29** |
+| Same, v2 | [`kwatcharasupat/bandit-v2`](https://github.com/kwatcharasupat/bandit-v2) | Apache-2.0 | **Frozen 2025-07-29** |
+| Audio-visual separation | [`pantheon5100/AVCASS`](https://github.com/pantheon5100/AVCASS) | MIT (1,087 EXACT, **holder is Meta Platforms**) | 2026-08-05 |
+| Target-speaker extraction | [`arbazsiddiqui/voxlock`](https://github.com/arbazsiddiqui/voxlock) | **Apache-2.0 (11,358 EXACT)** | **Live, 2026-11-17** |
+| Verification | [`alexeymohr/FinalPass`](https://github.com/alexeymohr/FinalPass) | **MIT (1,068 EXACT)** | Live |
+
+**Wiring, in this order — step 0 is not optional.**
+
+0. 🔴 **LEGAL GATE FIRST. Ask which territory the reconstructed M&E will be dubbed for, before
+   separating anything.** **Mexico: Article 29 requires the dub itself to be performed by natural
+   persons** — a reconstructed M&E is permitted, **a synthesised replacement dialogue stem is not**.
+   **Brazil and Japan: the delivery target may be MPEG-H**, whose decoder grants **no patent licence**
+   (Via LA) — budget it before promising a deliverable. **EMEA: the M&E version is exempt from the
+   programme loudness duty** (EBU Tech 3343), so do not spend the engagement normalising it.
+1. **Separate.** `bandit` for a full D/M/E split; `AVCASS` where picture is available and helps decide
+   what is dialogue; `voxlock` where the job is one speaker against others rather than a full split.
+2. **Never ship the separation as the deliverable.** Treat the output as a **fill source** for the
+   craft's own method: `m-and-e-mix.md` step 3 — fill the hole the DX removal leaves with matching BG,
+   which is a creative act a model does not perform.
+3. **Gate the result through `Pattern 379`** at the craft threshold (`Pattern 380`). A reconstructed
+   M&E that fails `finalpass me` is leaking the original performance into the territory's dub bed.
+4. **Record provenance per stem**: reconstructed vs. original, which model, which commit. 📌 **On this
+   plane the provenance record IS the product** — see `Pattern 379` step 6.
+
+🔴 **Licence caveats that must travel with any quote of this pattern:** `bandit`'s Apache file leaves
+`{{ year }}` and `{{ organization }}` unrendered and therefore **names no licensor**; `AVCASS`'s MIT
+names **Meta Platforms, Inc.**, not the paper's authors. **Terms are permissive in both; the identity
+of the grantor is unresolved in both. Flag to counsel, do not resolve in engineering.**
+
+---
+
+## Pattern 382 — The region-flag matrix a DIALOGUE stem has to carry (and the three carve-outs it hides behind)
+
+**Why.** `Pattern 378` gave the matrix for a synthetic *crowd bed*. The **dialogue** stem is the
+opposite case: it is where the performer lives, so it attracts every duty — and then three of four
+regions let it out by name.
+
+| Region | Duty reaching the dialogue stem | Bites at | Status 2026-12-25 |
+|---|---|---|---|
+| NA (NY) | GBL § 396-b synthetic-performer ad disclosure | Publication | In force 2026-06-09. 🔴 **EXEMPTS "language translation of a human performer" — a dub is OUTSIDE** |
+| NA (CA) | Synthetic-performer ad disclosure, **reaches audio** | Publication | **In force 2027-01-01 — 7 days away** |
+| NA (union) | SAG-AFTRA: AI recreations paid **on par with human work** | Booking + session | **Ratified 2026-06-04** |
+| EMEA | AS-11 UK DPP track layout + EBU R128 | Ingest / QC | In force. 🔴 **Tech 3343: the M&E version NEED NOT match programme loudness** |
+| APAC (KR) | AI Basic Act Art. 31 labelling | Render time | In force 2026-01-22. 🔴 **Binds PROVIDERS; a post house is a USER — OUTSIDE** |
+| APAC (CN) | Deep-synthesis labelling | Render time | In force 2025-09-01; 3 services named by the regulator |
+| APAC (JP) | **No statute.** ARIB/MPEG-H makes dialogue an object | Emission | ARIB approved 2025-03. Actors Union guidance 🔴 unconfirmed |
+| LATAM (MX) | **Art. 29, Ley Federal de Cine y Audiovisual: dubbing of foreign works by NATURAL PERSONS only** | **Performance** | Approved *in lo general* 2026-03. 🔴 Commencement unverified |
+| LATAM (BR) | PL 2338/2023 arts. 62–65; DTV+/MPEG-H | Pending / emission | **Chamber vote Feb 2027**; MPEG-H formalised 2025-08 |
+
+🥇 **The ledger field that makes this work is not "is it synthetic" and not "which stem" — it is
+"was this a PERFORMANCE or a TRANSLATION."** New York turns on exactly that word, and Mexico turns on
+whether a natural person performed it. ✅ **Flag the ACT, not just the asset:** per dialogue stem,
+record *performed-by-human | translated-by-human | translated-by-AI | synthesised*, and the territory
+it was made for. **Four values and one territory field satisfy nine rows of the matrix above.**
+
+🔴 **Expiry dates, stated: California bites in 7 days; Brazil votes in February 2027; Korea's deferral
+runs out during 2027. This matrix is not a standing fact and must be re-measured next pass.**

@@ -9,6 +9,60 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 137) — 🥇🥇🥇 **the plane's acceptance test is specified in one Apache-2.0 document and implemented in one MIT CLI that disagree by 20 dB, both were already in this KB, and the craft tier's star ranking is owned by pirated copies of the tools the craft actually uses**
+
+**Plane:** dialogue editing & the M&E / split-track deliverable — the craft that CLEANS production
+sound and the file it hands over. Sealed in `compose/predictions_pass137.md` (`3a9e7ab`), pushed
+before the first search.
+**This file tracks agents and generative models; the infrastructure movement is in `repos/trending.md`.**
+
+🔴 **There is no dialogue-editing agent and no M&E-preparation agent.** `dialogue editing` =
+**260 repositories and not one on-plane**; `dialogue editor post production` = **2**; `M&E stem` = **3**;
+`split track delivery audio` = **1**; `DME stem` = **1**. The capability arrives, as on three previous
+planes, under another noun — here **source separation**.
+
+**The models that moved, and the two that must be read before they are quoted:**
+
+| Model / agent | Licence (read, not badged) | ★ | Pushed | Movement on this plane |
+|---|---|---|---|---|
+| [arbazsiddiqui/voxlock](https://github.com/arbazsiddiqui/voxlock) | Apache-2.0 (11,358 EXACT) | 229 | 2026-11-17 | 🥇 **The liveliest artefact on the plane** — target-speaker extraction, 27M params, one CPU thread |
+| [kwatcharasupat/bandit](https://github.com/kwatcharasupat/bandit) | Apache-2.0 ⚠️ **−452 B** | 192 | 2025-07-29 | **The reference open D/M/E separator — and FROZEN 17 months.** 🔴 Appendix unrendered: names no licensor |
+| [kwatcharasupat/bandit-v2](https://github.com/kwatcharasupat/bandit-v2) | Apache-2.0 | 94 | 2025-07-29 | *"Remastering Divide and Remaster"* — same freeze date as its parent |
+| [pantheon5100/AVCASS](https://github.com/pantheon5100/AVCASS) | MIT (1,087 EXACT) ⚠️ | 30 | 2026-08-05 | Audio-**visual** separation: uses picture to decide what is dialogue. 🔴 **Copyright holder is Meta Platforms** |
+| [ChickenPige0n/Beeswax](https://github.com/ChickenPige0n/Beeswax) | MIT | 8 | **2026-12-25** | 🆕 **Pushed the day of this pass** — TSE built on VoxLock |
+| [gaudiolab-mcp/gaudio-developers-mcp](https://github.com/gaudiolab-mcp/gaudio-developers-mcp) | MIT (1,067 EXACT) | 1 | 2026-05-27 | Named **`gsep_dme_dtrack_v1`** DME models 🔴 **MIT covers the CLIENT; the models are a hosted API** |
+
+🥇🥇🥇 **The finding of the pass, and it is an engineering defect nobody owns.**
+`Wavefront-Labs/skills-library :: sound-design/m-and-e-mix.md` (Apache-2.0, `version: 2`) specifies the
+plane's completeness proof as a phase-null **residual under about −60 dBFS**. `alexeymohr/FinalPass`
+(MIT) implements that exact test as `finalpass null` and defaults to **`-40.0`** — **100× more residual
+energy.** **A stem set passes the tool and fails the craft.** Fixed by one flag
+(`--threshold-dbfs -60`, `Pattern 380`). 📌 **Both artefacts were already catalogued in this KB —
+FinalPass in pass 134's licence corpus, skills-library in pass 136 — and the gap survived because no
+pass had opened them at the same time.**
+
+🔴 **The noise floor on this plane is NEW and it is worse than pass 136's.** The Bee Movie copypasta
+(`136-R4`) **does not appear at all**. What dominates a star-sorted search is **pirated-commercial-software
+lures impersonating the craft's own toolchain**: `steinberg-nuendo-14` **401★**, `audio-ease-altiverb-7`
+**265★**, `premiere-pro-for-windows-basic` **109★**, two `iZotope-RX` shells — all NOASSERTION or NONE.
+✅ **They out-star every genuine artefact on the plane by two orders of magnitude (401★ against
+FinalPass's 1★).** 🥇 **New mechanism, named: on a craft plane the lure impersonates THE CRAFT'S OWN
+TOOLS, so the more precisely you name the craft, the more lures you get.** 🔴 **Nothing was fetched,
+executed or installed.**
+
+✅ **`137-P11` SPLIT — the captor's CLASS is stable, its OCCUPANT is not.** Pass 136 measured
+`koronto11/ludo-npc-ai` at **104★, rank 1** for `dialogue editing AI`. Re-measured: it is **91★ and
+rank 5** — **13 stars LOST in a month** — and rank 1 is now `nagidev/DialogueNodes` (**545★**, MIT, a
+**Godot branching-dialogue plugin**). 📌 **The mechanism pass 136 named holds exactly — *dialogue* means
+conversation in software and production sound in post — but naming the repository was a mistake: on
+this plane the captor is a POPULATION, not a project.**
+
+🆕 **Also measured, and flagged rather than catalogued:** `OpenMontageInc/OpenMontage` is **90,960★,
+pushed 2026-12-24, and AGPL-3.0** — network copyleft, which the secondary roundup that surfaced it did
+not mention. It carries **zero** dialogue-skill files (`search/code`), so **it is not on this plane**,
+but a KB that lists it without its licence would be handing a team an unusable dependency. 🔴 **A
+second repository named `OpenMontage` (`charliewwdev`, 138★, AGPL-3.0) exists — name collision.**
+
 ## 2026-12-25 (pass 136) — 🥇🥇🥇 **the loop group's open-source substitute is multi-speaker dialogue TTS, two of its ten licences are not what their badge says, and the craft itself turns out to exist only as Apache-2.0 DOCUMENTATION**
 
 **Plane:** walla, loop group & crowd voice — the *performed* crowd, not ADR and not a generator. Sealed in

@@ -10,6 +10,69 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 137) — 🥇🥇🥇 **this KB's own licence instrument, run over this KB's own catalogue, reports Netflix's VMAF and the Academy's OpenEXR as granting nothing — and the format two regions just standardised on grants no patents at all**
+
+**Plane:** dialogue editing & the M&E / split-track deliverable. Sealed in
+`compose/predictions_pass137.md` (`3a9e7ab`), pushed before the first search.
+**Distinct from `agents/trending.md`: this file tracks infrastructure and platform repos.**
+
+**New this week, and "new" is doing real work again:** `ChickenPige0n/Beeswax` was pushed **on the day
+of this pass**, and `Wavefront-Labs/skills-library` — the Apache-2.0 practitioner corpus pass 136
+discovered at 1★ — **pushed 2026-12-20** and turns out to carry this plane's entire craft, including
+`sound-design/m-and-e-mix.md`, `encode-delivery/netflix-delivery-spec.md` and
+`encode-delivery/as-11-dpp-delivery.md`.
+
+| Repo | Licence (read) | ★ | Pushed | Movement |
+|---|---|---|---|---|
+| [bbc/bmx](https://github.com/bbc/bmx) | **BSD-3-Clause (1,555 B)** | 88 | 2025-09-29 | 🥇 **The only open implementation of AS-11 UK DPP** — permissive, authoritative, and quiet for 15 months |
+| [Wavefront-Labs/skills-library](https://github.com/Wavefront-Labs/skills-library) | Apache-2.0 (11,358 EXACT) | 1 | 2026-12-20 | **The craft, written down.** `dialogue-editing.md` at 10,658 B, `version: 3` |
+| [Fraunhofer-IIS/mpeghdec](https://github.com/Fraunhofer-IIS/mpeghdec) | 🔴 **BESPOKE — copyright free, NO patent licence** | 102 | 2026-07-24 | **The decoder for Brazil's and Japan's next-generation broadcast audio** |
+| [alexeymohr/FinalPass](https://github.com/alexeymohr/FinalPass) | **MIT (1,068 EXACT)** | 1 | 2026-10-03 | The delivery-QC layer, **with buyer specs as YAML** |
+| [Miguel-Herrero/Audio-remaster](https://github.com/Miguel-Herrero/Audio-remaster) | 🔴 **GPL-3.0 (35,149 B)** | 1 | 2026-12-20 | **The only end-to-end M&E pipeline on Earth** — and copyleft |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** | 90,960 | 2026-12-24 | Largest media-agent platform on GitHub. **Network copyleft. Zero dialogue skills — not on this plane.** |
+
+### 🥇🥇🥇 `137-R2` — the instrument under-grants, which is the direction that costs money
+
+`licence_law3.py` matches MIT's grant clause and Apache's terms header, and **every BSD licence file
+contains the string `All rights reserved`** — so its reservation guard fires and BSD falls through.
+Measured on the three BSD rows **`repos/foundations.md` has published since pass 1**:
+
+| Repo this KB already catalogues | True class, read | law3 said | law4 says |
+|---|---|---|---|
+| `AcademySoftwareFoundation/OpenColorIO` | BSD-3-Clause (1,485 B) | 🔴 UNKNOWN | ✅ BSD-3-Clause |
+| `AcademySoftwareFoundation/openexr` | BSD-3-Clause (1,501 B) | 🔴 **PROPRIETARY — "GRANTS NOTHING"** | ✅ BSD-3-Clause |
+| `Netflix/vmaf` | BSD-2-Clause-Patent (2,833 B) | 🔴 UNKNOWN | ✅ BSD-2-Clause-**Patent** |
+
+✅ **The ROWS were always right; the INSTRUMENT was wrong** — the same shape as pass 136's OpenVoice
+correction. 📌 **`135-R1` reproduced on a different licence family and in the dangerous direction: law3
+tells a reader that a permissive, embeddable, patent-GRANTING repository is unusable. A team acting on
+it walks away from Netflix's VMAF.** Repaired in `compose/code/p137-stem-gate/licence_law4.py`, which
+**imports law3 and intercepts only its two defects, so no-regression holds by construction** —
+verified anyway at **36 prior files, 0 disagreements**.
+
+### `137-R3` — "grants nothing" and "withholds patents" are different facts
+
+`Fraunhofer-IIS/mpeghdec` grants redistribution *"without payment of copyright license fees"* and then
+states **"3. No PATENT LICENSE … NO EXPRESS OR IMPLIED LICENSES TO ANY PATENT CLAIMS … ARE GRANTED"**,
+directing commercial users to **Via LA**. law3: PROPRIETARY/"grants nothing". law4: **BESPOKE — grants
+copyright royalty-free, withholds all patent claims.** 📌 **One verdict sends a team to find another
+decoder; the other sends it to budget for a patent pool. This KB will no longer print them as the same
+verdict** — and it matters now, because **Brazil formalised MPEG-H as DTV+'s sole audio system in
+August 2025 and Japan's ARIB approved it in March 2025.**
+
+### Channel limits re-measured
+
+✅ **Working:** `git ls-remote` (**15/15 PRESENT + a known-absent control correctly ABSENT**),
+`git clone`, `search/repositories`, `search/code`, WebSearch.
+🔴 **`search/code`'s `total_count` is UNRELIABLE on this plane** — `"M&E stem"` reports **743** while
+its top hits are an unrelated `ffmpeg-skill` repo's Python scripts. **Good instrument of discovery,
+bad instrument of census: use it to find, never to count.**
+🔴 **`gh api repos/{owner}/{repo}` is 403** for repositories outside this session's scope (`135-R3`
+confirmed again) — `search/repositories` and `git clone` reach them, the direct endpoint does not.
+🔴 **`WebFetch` unusable (18th pass). `curl -sI` unusable as a verifier (18th pass).**
+🔴 **The Netflix and Amazon partner specs were NOT read at source (`137-G7`) — the plane's binding
+instrument in its largest region has never been read by this KB.** **eur-lex: 43rd pass.**
+
 ## 2026-12-25 (pass 136) — 🥇🥇🥇 **the craft-tier zero was an artefact of the channel: one `search/code` query finds an Apache-2.0 practitioner corpus of 51,522 skill files that `search/repositories` cannot surface on any craft noun, and the plane's top-starred "room tone" results are a three-repo installer farm sharing one MD5**
 
 **Plane:** walla, loop group & crowd voice — the *performed* crowd, not ADR and not a generator. Sealed in

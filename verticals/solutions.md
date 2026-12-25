@@ -6930,3 +6930,79 @@ background-replica consent needs a per-performer consent record; Korea's Art. 31
 measures need machine-readable labels at render time; and Mexico's 14 May 2026 reform needs proof that the
 cloning right was never granted by the contract. **One ledger, four duties. The crowd bed itself is not the
 deliverable — the evidence about it is.**
+
+---
+
+## Pass 137 (2026-12-25) — the dialogue-editing & M&E / split-track plane: **there is no platform, and the only end-to-end implementation on Earth is one person's GPL-3.0 restoration of a 1984 TV series**
+
+**Plane:** dialogue editing & the M&E / split-track deliverable. Sealed in
+`compose/predictions_pass137.md` (`3a9e7ab`).
+
+### The platform layer, measured
+
+🔴 **There is no vertical platform for this plane — no open-source dialogue-editing application, and
+no open M&E-preparation system.** The craft is performed inside **proprietary DAWs** (Avid Pro Tools,
+Steinberg Nuendo, REAPER, DaVinci Resolve Fairlight), none of which is open source and none of which
+this KB can recommend as a substrate.
+
+| Candidate | Licence (read) | ★ | Verdict for a Globant engagement |
+|---|---|---|---|
+| [Miguel-Herrero/Audio-remaster](https://github.com/Miguel-Herrero/Audio-remaster) | **GPL-3.0 (35,149 B, canonical)** | 1 | 🥇 **The only end-to-end M&E pipeline found on this plane** — and 🔴 **copyleft: do not embed.** See below. |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **AGPL-3.0** | 90,960 | 🔴 **Network copyleft.** The largest media-agent platform on GitHub and **unusable as an embedded component**; deploy unmodified and integrate over its API, or not at all. |
+| [Fraunhofer-IIS/mpeghdec](https://github.com/Fraunhofer-IIS/mpeghdec) | **BESPOKE — copyright royalty-free, NO patent licence** | 102 | 🔴 **Budget for a Via LA patent licence before shipping to Brazil or Japan.** See `repos/foundations.md` `137-R3`. |
+| [bbc/bmx](https://github.com/bbc/bmx) | **BSD-3-Clause (1,555 B)** | 88 | ✅ **Embed freely.** The AS-11 UK DPP writer. |
+| [alexeymohr/FinalPass](https://github.com/alexeymohr/FinalPass) | **MIT (1,068 EXACT)** | 1 | ✅ **Embed freely.** The delivery-QC layer, with buyer specs as YAML. |
+
+### 🥇 The one complete implementation, and why it is worth reading even though it cannot be used
+
+**`Miguel-Herrero/Audio-remaster`** (GPL-3.0, 1★, pushed 2026-12-20) rebuilds the **Spanish audio of
+*Sherlock Holmes* (1984)**: it extracts the audio from a DVD and a Blu-ray, **separates the Spanish
+dialogue from the DVD**, lays it over **the music and effects from the Blu-ray**, corrects the frame
+rate, syncs, sets loudness, generates a REAPER project, renders and muxes an MKV — **every step
+resumable and reproducible**, with design notes versioned at `v1.0.0` → `v2.0.0`.
+
+📌 **That is the entire M&E workflow of this plane, implemented, by one person, for one television
+series.** 🔴 **And it is GPL-3.0 — Globant cannot embed it.** ✅ **But it is the plane's best available
+specification of the workflow in executable form, and reading it is free.** It is also the honest
+answer to "is anyone actually doing this in open source": **yes, once, as archival restoration, not as
+production tooling.**
+
+### 🔴 The warez tier — this plane's noise floor is NOT pass 136's, and it is worse
+
+Pass 136 named the **Bee Movie copypasta** floor (`136-R4`). **It does not appear on this plane at all.**
+What appears instead, and dominates a star-sorted search, is **pirated-commercial-software lures**:
+
+| Rank-by-stars result | ★ | Licence | What it actually is |
+|---|---|---|---|
+| `morganting23/steinberg-nuendo-14` | 401 | NOASSERTION | **Nuendo 14 "free download"** |
+| `patel-oksana-7/audio-ease-altiverb-7` | 265 | NOASSERTION | **Altiverb 7 "free download"** |
+| `theonephilip9-design/premiere-pro-for-windows-basic` | 109 | NONE | **Premiere Pro "free download"** |
+| `Daindronestorm17454/iZotope-RX-...-Advanced` | 23 | NONE | **iZotope RX 11 "free download"** |
+| `iZotope-RX-12-Standard/.github` | 0 | NONE | an org shell for the same |
+
+🔴 **Four of the top ten results for this plane's own craft nouns are lures for the exact proprietary
+tools the craft uses, and they out-star every genuine artefact on the plane by two orders of
+magnitude** (401★ vs FinalPass's 1★). ✅ **The mechanism is new and worth naming: on a craft plane the
+lure impersonates THE CRAFT'S OWN TOOLCHAIN, so the more precisely you name the craft, the more
+lures you get.** 🔴 **Nothing from these repositories was fetched, executed or installed, and no row of
+this KB cites them as a finding.** Added to the result-filter apparatus (`Pattern 377`, step 4) as the
+**warez floor**, distinct from the Bee Movie floor and the installer farm.
+
+### What a Globant engagement actually builds here
+
+**Not a dialogue editor, and not a separator.** The client's dialogue editors already exist and their
+DAWs are already bought. What does not exist — at the client or in open source — is **proof that the
+deliverable is correct before it is shipped.**
+
+✅ **The product is a GATED M&E / SPLIT-TRACK ACCEPTANCE SERVICE**: every stem set checked against the
+buyer's spec *as data*, with the phase-null and dialogue-bleed tests run automatically and a signed
+report attached to the delivery. Buildable today from **`alexeymohr/FinalPass` (MIT)** +
+**`bbc/bmx` (BSD-3-Clause)** + the **Apache-2.0 craft specification** in
+`Wavefront-Labs/skills-library`, **without inheriting anyone's copyleft** — the full recipe is
+`Pattern 379`.
+
+🔴 **And it is what the regional duties in `intel/market.md` require**: Mexico's Art. 29 needs proof a
+dub was performed by a person; New York's ad-disclosure carve-out turns on whether a synthetic voice
+was *translation* or *performance*; AS-11 UK DPP needs the M&E track layout declared correctly or the
+accessibility routing breaks on air. **One acceptance gate, and it is the same artefact in all four
+regions — which is exactly what `137-P2` predicted and what the evidence below confirms.**

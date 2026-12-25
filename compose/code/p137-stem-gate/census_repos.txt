@@ -1,0 +1,18 @@
+# Pass 137 — repositories cited, all decided by `git ls-remote --exit-code` on 2026-12-25.
+# 15 PRESENT + 1 deliberate known-absent control = 16/16 decided. curl -sI unusable (18th pass).
+Wavefront-Labs/skills-library
+alexeymohr/FinalPass
+gaudiolab-mcp/gaudio-developers-mcp
+kwatcharasupat/bandit
+kwatcharasupat/bandit-v2
+pantheon5100/AVCASS
+arbazsiddiqui/voxlock
+ChickenPige0n/Beeswax
+hiroki-abe-58/ComfyUI-VoxLock
+Miguel-Herrero/Audio-remaster
+rloginovsky/seedance-music-remover
+nagidev/DialogueNodes
+koronto11/ludo-npc-ai
+markreidvfx/pyaaf2
+AcademySoftwareFoundation/OpenTimelineIO
+gmilano/dialogue-editing-kb-control-absent

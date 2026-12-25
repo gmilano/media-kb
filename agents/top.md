@@ -12134,3 +12134,89 @@ would spend 4)**. => **`136-R2`: licence byte arithmetic measures TYPOGRAPHY, no
 
 **Not one of these four is reachable by `search/repositories` on any craft noun.** Verified: `walla`,
 `loop group` and `skills library walla` each return `Wavefront-Labs/skills-library` **0 times in the top 30**.
+
+---
+
+## Pass 137 (2026-12-25) — the dialogue-editing & M&E / split-track plane: **the craft tier is empty and the SEPARATION tier is not, and the gap between them is the whole commercial story**
+
+**Plane:** dialogue editing and the split-track (D/M/E) deliverable. Sealed in
+`compose/predictions_pass137.md` (`3a9e7ab`), pushed before the first search.
+**Every row below: existence decided by `git ls-remote --exit-code` (15/15 PRESENT, plus a
+deliberate known-absent control that correctly reported ABSENT), licence read out of a clone and
+classified by GRANT CLAUSE with `compose/code/p137-stem-gate/licence_law4.py`.**
+
+### 🥇 The structural finding: open source can take a mix APART and can CHECK a stem set, but cannot MAKE one
+
+| What the open tier can do | Best permissive artefact | State |
+|---|---|---|
+| **Separate** a finished mix back into D/M/E | `kwatcharasupat/bandit` Apache-2.0, 192★ | 🔴 **Frozen — last push 2025-07-29, ~17 months** |
+| **Verify** a delivered stem set against a buyer spec | `alexeymohr/FinalPass` MIT, 1★ | ✅ **Live — v0.2.0, pushed 2026-10-03** |
+| **Build** the stems in the first place | — | 🔴 **Nothing. That is the craft.** |
+
+📌 **The separation tier is academic and stale; the verification tier is practitioner-written and
+alive; the creation tier does not exist.** ✅ **Commercially this is the cleanest read this KB has
+produced on any craft plane: Globant cannot sell the dialogue editor's judgement, and does not need
+to — it can sell the EVIDENCE that the judgement was exercised correctly.**
+
+### The separation tier (permissive, licence read)
+
+| Repo | Licence (read, not badged) | ★ | Last push | What it does |
+|---|---|---|---|---|
+| [arbazsiddiqui/voxlock](https://github.com/arbazsiddiqui/voxlock) | Apache-2.0 (11,358 EXACT) | 229 | 2026-11-17 | Target-speaker extraction: keeps one voice, removes the others. 27M params, runs on one CPU thread. **The liveliest thing on the plane.** |
+| [kwatcharasupat/bandit](https://github.com/kwatcharasupat/bandit) | Apache-2.0 ⚠️ **10,902 B, −452** | 192 | 2025-07-29 | **BandIt: Cinematic Audio Source Separation** — the reference open model for splitting a finished mix into dialogue / music / effects. 🔴 **See the licence note below: this file names no licensor.** |
+| [kwatcharasupat/bandit-v2](https://github.com/kwatcharasupat/bandit-v2) | Apache-2.0 | 94 | 2025-07-29 | Reimplementation for *"Remastering Divide and Remaster"*. Same freeze date as its parent. |
+| [pantheon5100/AVCASS](https://github.com/pantheon5100/AVCASS) | MIT (1,087 EXACT) ⚠️ **holder is Meta** | 30 | 2026-08-05 | Audio-**visual** cinematic source separation; uses the picture to decide what is dialogue. 🔴 Licence note below. |
+| [ChickenPige0n/Beeswax](https://github.com/ChickenPige0n/Beeswax) | MIT | 8 | 2026-12-25 | Target-speaker extraction built on VoxLock. **Pushed the day of this pass.** |
+| [hiroki-abe-58/ComfyUI-VoxLock](https://github.com/hiroki-abe-58/ComfyUI-VoxLock) | MIT | 2 | 2026-10-18 | Unofficial ComfyUI nodes for VoxLock — the plane's only graph-tool integration. |
+
+### 🥇🥇🥇 The verification tier — one repository, 1★, and it is the plane's most useful artefact
+
+| Repo | Licence (read) | ★ | Last push | What it actually holds |
+|---|---|---|---|---|
+| [alexeymohr/FinalPass](https://github.com/alexeymohr/FinalPass) | **MIT (1,068 EXACT)** | 1 | 2026-10-03 | **Delivery-QC CLI for post-production sound.** `finalpass null` (printmaster vs stem sum), `finalpass me` (M&E stem vs DX stem for dialogue bleed), `loudness`, `channels`, `downmix`, AAF marker export for timed failures. |
+
+🥇 **It ships the buyer and regional specs as machine-readable YAML** — `netflix_51`, `netflix_stereo`,
+`ebu_r128`, `atsc_a85` (+`_51`, `_mono`), `streaming_-14` — each with its source URL and its target:
+Netflix **−27 LUFS ±2 dialog-gated, −2 dBTP, LRA ≤18**; EBU R128 **−23 LUFS ±0.5, −1 dBTP**;
+ATSC A/85 **−24 LKFS ±2, −2 dBTP**.
+
+✅ **And it is more epistemically honest than several passes of this KB have been.** Each preset
+states in its own `notes` field which numbers are the standard's and which are the tool's: *"R128
+itself prescribes no LRA cap; the lra_max of 18 in this preset is a FinalPass convention ... not an
+official R128 requirement."* **A 1★ repository separates its conventions from its sources in the data
+file.** 📌 Adopted as a standard this KB will hold itself to.
+
+🔴 **`alexeymohr/FinalPass` was ALREADY in this KB — catalogued in pass 134's corpus as
+`mit_alexeymohr_finalpass.txt` — and was never placed on a plane.** It took three passes to notice
+that the file this KB had already read was the tool for the plane two passes later.
+
+### The API-client tier, which is not a local capability and must not be quoted as one
+
+| Repo | Licence (read) | ★ | Last push | The catch |
+|---|---|---|---|---|
+| [gaudiolab-mcp/gaudio-developers-mcp](https://github.com/gaudiolab-mcp/gaudio-developers-mcp) | MIT (1,067 EXACT) | 1 | 2026-05-27 | MCP server exposing **`gsep_dme_dtrack_v1` / `gsep_dme_d2track_v1` — named DME-separation models** 🔴 **but the MIT covers the CLIENT only; the models are Gaudio Lab's hosted API.** Korean vendor (APAC). |
+
+### 🔴 Licence notes — on this plane the TERMS are fine and the LICENSOR IDENTITY is broken
+
+**`kwatcharasupat/bandit`, −452 B, read not guessed (`136-R2`).** Word-level diff against a canonical
+11,358 B Apache file gives exactly three differences: section 4's sub-clauses relabelled `(a)(b)(c)(d)`
+→ `1. 2. 3. 4.`, one missing full stop, and — the 452 bytes — **the APPENDIX still contains the literal
+cookiecutter variables `{{ year }}` and `{{ organization }}`.** Sections 1–9 are intact and genuine.
+=> **`137-R1`: a fourth resolution class for a licence byte delta, beyond pass 136's typography and
+rider — the UNRENDERED TEMPLATE. The grant is real Apache-2.0; the file never names its own licensor.**
+
+**`pantheon5100/AVCASS`, 1,087 B EXACT.** The grant clause is MIT verbatim and the byte count is
+predicted exactly — **and the copyright line reads `Copyright (c) Meta Platforms, Inc. and
+affiliates.`, with no year.** A repository presented as "the official implementation of the paper"
+ships **Meta's** notice. The terms are MIT; **who granted them is unresolved.** Flagged, not resolved.
+
+📌 **Two of the four permissive files examined on this plane name a licensor who is not the author.**
+✅ **Byte arithmetic detected both; only reading resolved them. That is exactly the division of labour
+`136-R2` prescribed, and it held.**
+
+### What is NOT here, stated because silence looks exactly like coverage
+
+🔴 **There is no dialogue-editing agent and no M&E-preparation agent.** `dialogue editing` on
+`search/repositories` = **260 repositories and not one on-plane**; `dialogue editor post production`
+= **2**; `M&E stem` = **3**; `split track delivery audio` = **1**; `DME stem` = **1**.
+**`137-P7` holds for the craft tier: zero craft repositories at ≥10★.**

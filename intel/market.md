@@ -28935,3 +28935,206 @@ crowd beds the client already owns and re-uses across every language of every ti
 - **`136-G5`** — **Canada and all of LATAM outside Mexico and Brazil: nothing found.** An informed gap.
 - **Carried:** `133-G2` (SMPTE 258M-2004, network-blocked), `133-G4` (Brazil federal audiovisual incentive,
   **four consecutive passes**), **eur-lex: 42nd pass.**
+
+---
+
+## Opportunities by region — pass 137 (2026-12-25): the dialogue-editing & M&E / split-track plane, **the first plane in this KB whose binding instrument is the same artefact in all four regions AND whose statutes, where they exist, all miss it — three of four by an explicit carve-out**
+
+**Plane:** dialogue editing and the split-track (D/M/E) deliverable. Sealed in
+`compose/predictions_pass137.md` (`3a9e7ab`), pushed before the first search.
+
+### 🥇🥇🥇 The structural finding that places every region
+
+**`137-P2` HIT, and `137-P1` HIT in a stronger form than it was written.** The instrument that binds
+this plane is a **buyer's delivery specification in all four regions** — and separately, **no statute
+in any region names the M&E stem, the split-track deliverable or the dialogue stem**. But the reason
+differs by region, and in three of the four it is an *explicit exclusion* rather than an oversight:
+
+| Region | Binding instrument | Issued by | What the statute does with the plane |
+|---|---|---|---|
+| **North America** | Netflix/Amazon spec; ATSC A/85 (−24 LKFS) | Buyer; ATSC | 🔴 **NY GBL § 396-b EXEMPTS "language translation of a human performer" BY NAME** |
+| **EMEA** | **AS-11 UK DPP** + EBU R128 (−23 LUFS) | **DPP** (broadcaster consortium), under **Ofcom**'s code | 🔴 **EBU Tech 3343 says stem mixes and the M&E version NEED NOT MATCH programme loudness — named, then excused** |
+| **APAC** | ARIB next-gen / MPEG-H; A/85 (JP −24 LKFS) | ARIB; buyer | 🔴 **Korea's AI Basic Act Art. 31 binds AI PROVIDERS, not users — a post house is a USER** |
+| **LATAM** | **DTV+ / MPEG-H**; EBU R128 (BR −23/−24) | ABNT/SBTVD; buyer | ✅ **Mexico Art. 29 is the ONE instrument that reaches the dialogue stem — and still misses the M&E stem** |
+
+📌 **Four regions, one class of instrument, and the plane's deliverable is named in delivery specs
+everywhere and in statute nowhere.** ✅ **Commercially this is the strongest version of the thesis this
+KB has reached: the compliance artefact and the delivery artefact are the SAME FILE, so the acceptance
+gate is sold once and satisfies four regions.**
+
+### North America
+
+**Instrument: the buyer's spec, and it is published.** *Netflix Sound Mix Specifications & Best
+Practices* **v1.6** governs: **−27 LUFS ±2 LU dialog-gated** (measured over dialogue only, via Dolby
+Dialogue Intelligence), **−2 dBTP**, programme **LRA ≤ 18**, SMPTE channel order `L R C LFE Ls Rs`.
+Netflix's **M&E Creation and Delivery Guidelines** state that *"the Split DME stems from the mix stage
+are the base foundations for M&E creation"* and recommend a **production-FX (PFX) editorial pass on
+the dialogue stem**. Netflix also defines the **Dialogue Guide** — the 5.1/5.0 dialogue stem or its mono
+mixdown — **supplied with the M&E as a timing reference for dubbing teams**. 🔴 **Incomplete M&E is
+reported as the single most common stem-delivery failure.** For non-buyer delivery: **ATSC A/85:2013
+with Corrigendum No. 1 (approved 2021-02-11), −24 LKFS ±2, −2 dBTP.**
+
+🥇 **The statutory finding, and it is the pass's sharpest: New York's GBL § 396-b (in force
+2026-06-09) requires synthetic-performer disclosure in advertising but EXEMPTS uses where the AI
+"solely involves the language translation of a human performer."** **A dubbed dialogue stem is exactly
+that.** 📌 **Pass 136 found this same statute missing a synthetic crowd bed because the bed is audio
+and the duty is visual; this pass finds it missing the dialogue stem by an explicit written
+carve-out. Same statute, two planes, two different holes.**
+
+**Labour, which is where the duty actually lives.** The **SAG-AFTRA contract ratified 2026-06-04**
+requires AI recreations and synthetic performances to be **paid on par with human work** — removing
+the wage arbitrage behind automated voice replacement and **moving localisation decisions into talent
+contracts**. 🔴 **A North American mobile-game company was sued by 30+ voice actors in a class action
+in early 2026** (secondary-sourced). **California** has required explicit written consent for AI voice
+cloning since 2025; its **synthetic-performer advertising disclosure reaches AUDIO from 2027-01-01 —
+seven days after this pass** (carried from pass 136, `Pattern 378`). Federally, the **TAKE IT DOWN Act
+does not reach commercial AI dubbing**.
+
+🔴 **`137-G3` — CANADA: nothing found, third consecutive pass.** No Canadian dubbing rule, no
+Canadian delivery spec, no Canadian repository. The only Canadian datum on this plane is a loudness
+figure (**−24 LKFS, −2 dBTP, per ATSC A/85**) from a vendor reference table whose country-to-row
+mapping the source itself renders ambiguously. **An informed gap, and it is now this region's oldest.**
+
+### EMEA
+
+**Instrument: a broadcaster CONSORTIUM spec sitting on a standards-body recommendation, under a
+regulator's code — a three-layer stack, and `137-P4` is therefore PARTIAL.** The envelope predicted a
+standards body alone. Measured, the chain is: **Ofcom's Broadcasting Code** (regulator) → **the DPP**
+(Digital Production Partnership, a BBC/ITV/C4 consortium — a *buyer* body) → **AS-11 UK DPP**
+(AMWA/SMPTE-constrained MXF) → **EBU R128** (standards body, loudness only).
+
+**AS-11 UK DPP is where the M&E stem is declared to the broadcaster:** MXF OP1a, AVC-Intra 100,
+1920×1080i25, **PCM 24-bit/48 kHz on typically 4 or 16 tracks with a defined layout (stereo on 1–2,
+plus M&E or 5.1 as required)**, **EBU R128 −23 LUFS (±0.5 LU file, ±1 LU live), −1 dBTP**, a passed
+**photosensitive-epilepsy (Harding/Ofcom)** test, and segmentation metadata whose durations must sum
+exactly to programme duration. 🔴 **"Track layout metadata must match the actual audio, or AD and M&E
+get routed wrongly on air"** — the duty travels in the metadata, and getting it wrong breaks the
+accessibility routing, not just the dub.
+
+🥇 **The region NAMES the deliverable and then EXCUSES it.** **EBU Tech 3343** (guidelines for
+producing under R128) states that R128 calls for measuring the **whole programme** regardless of its
+voice/music/effects components, and that **stem mixes or an M&E version need not match the
+programme's loudness**. ✅ **So EMEA is the one region whose instrument explicitly contemplates the
+M&E stem — in order to exempt it from the only numeric duty attached to the programme.** It also sets
+a **loudness-to-dialogue ratio of ≤5 LU** and notes that separate stems help precisely because the
+dialogue track is not contaminated by music and effects.
+
+✅ **EMEA is also the only region that supplies a PERMISSIVE implementation of its own spec:**
+**`bbc/bmx`, BSD-3-Clause (1,555 B), 88★** — `bmxtranswrap` writes AS-11 UK DPP with its metadata
+framework, `mxf2raw` reads it back. 📌 **The region whose duty is most precisely specified is the only
+one that ships the code to satisfy it, and ships it under a licence Globant can embed.** 🔴 **Last push
+2025-09-29 — 15 months. Permissive, authoritative, and quiet.**
+
+🔴 **`137-G4` — the EU AI Act Art. 50 was not re-read at source this pass; it is carried from pass 136's
+reading. eur-lex: 43rd pass.**
+
+### APAC
+
+**Instrument: the emission format itself, and that is new.** **Japan's** next-generation broadcast
+system was **approved by ARIB in March 2025** and relies on **MPEG-H 3D Audio** — an object-based
+system in which **dialogue is a separate addressable object with its own metadata**. 📌 **In Japan the
+dialogue/M&E split is becoming a property of the broadcast rather than a file handed over.** Japanese
+loudness remains **−24 LKFS, −2 dBTP** (A/85-derived).
+
+🔴 **And the open decoder grants no patents.** `Fraunhofer-IIS/mpeghdec` (102★, pushed 2026-07-24,
+bespoke 3,955 B licence) grants royalty-free *copyright* redistribution and states **"3. No PATENT
+LICENSE … NO EXPRESS OR IMPLIED LICENSES TO ANY PATENT CLAIMS … ARE GRANTED"**, directing commercial
+users to the **Via LA** pool. **This is the plane's single most expensive procurement fact** (`137-R3`,
+`137-R5`).
+
+🥇 **Korea's duty does not reach a post house, and this corrects pass 136's regional reading.**
+The **AI Basic Act** took effect **2026-01-22**; **Art. 31** imposes notice and labelling duties, with
+administrative fines to **KRW 30m per violation** and enforcement **deferred at least a year** by the
+science ministry. **But the obligations fall on AI PROVIDERS, and creators and production companies
+that use AI as a tool to make videos are classified as USERS, not directly covered.** ✅ **A studio
+preparing a dialogue stem with an AI tool is a user. Korea's Art. 31 passes over the plane.** 📌 **Pass
+136 named Korea as the region whose duty bites at render time; on this plane that duty does not reach
+the duty-holder at all. The reading is corrected, not carried.** **China** has required labelling of
+AI-generated content since **2025-09-01**, with its regulator naming three services for failure to
+label (corrections and warnings, no fine stated). **Japan** has **no statute**; a vendor guide reports
+an **Actors Union guideline of October 2026** on consent for AI voice use per language 🔴 **(not
+confirmed from a primary source — `137-G5`).**
+
+🥇 **APAC supplies the plane's only named DME-separation product**, and it is Korean:
+**Gaudio Lab's `gsep_dme_dtrack_v1` / `gsep_dme_d2track_v1`**, reachable through the **MIT-licensed**
+`gaudiolab-mcp/gaudio-developers-mcp` MCP server. 🔴 **The MIT covers the client; the models are a
+hosted commercial API. Not a local capability and not to be quoted as open source.**
+
+### LATAM
+
+**Instrument: the emission format, plus the one statute on Earth that reaches the dialogue stem.**
+**Brazil formalised MPEG-H as the SOLE audio system of DTV+ in August 2025**, with rollout around the
+2026 World Cup — the same object-based future as Japan, and the same Via LA patent problem.
+Brazilian loudness is **EBU R128-derived, −23 to −24 LUFS** (source table ambiguous on peak).
+
+🥇🥇🥇 **Mexico's Article 29 is the only instrument in any region that reaches the plane's own
+artefact — and `136-G4` closes by explaining the contradiction rather than resolving a dispute.** The
+reform **changed statutory vehicle mid-passage**: announced **February 2026** by Culture Secretary
+**Claudia Curiel de Icaza** as a reform of the **Ley Federal del Derecho de Autor** (consent and
+payment for a dubbing actor's voice in AI products), it **became Article 29 of the new Ley Federal de
+Cine y Audiovisual**, approved *in lo general* by the **Chamber of Deputies in March 2026**: **dubbing
+of foreign works may be performed only by natural persons** — *actores, intérpretes o ejecutantes* —
+i.e. **AI-generated dubbing is prohibited**, with penalties reported to **40,000 days of minimum
+wage**. ✅ **Three sources were not in conflict; they were describing three bills at three dates
+(`137-R6`).** 🔴 **`137-G2`: one source presents it as in force from May 2026, another as approved only
+*in lo general*; the published text was not reached. Commencement unverified.**
+
+📌 **And pass 136's finding survives this one intact and is now doubly confirmed.** Mexico's statute
+reaches the **dialogue** stem — the one that carries the performer. It says nothing about the **M&E**
+stem. **Mexico City is the centre of Latin-American Spanish dubbing.** ✅ **A compliant human dub,
+performed by natural persons as Article 29 requires, can still sit on top of a synthetic M&E bed,
+because the walla and effects were never part of the dub.**
+
+🥇 **The LATAM token for this plane, and it is not the literal translation.** Brazil calls the M&E
+track the **"banda internacional"** — the international track — and uses it to produce Portuguese
+dubs. 🔴 **Measured at source: `banda internacional` returns FOUR repositories on Earth and not one is
+on-plane** (a Mozambican band's landing page, a rock top-ten list, a lyric-translation platform, and a
+credential dump), and `search/code` on it returns **Spanish BOE legal dumps** (`legalize-dev/legalize-es`)
+— the same captor the fleet measured for Spanish-language probes. ✅ **The industry term exists, is
+in daily use, and has zero code anywhere.** Added to the unusable-token apparatus.
+
+🔴 **`137-G6` — Brazil's PL 2338/2023 (arts. 62–65) Chamber vote remains scheduled February 2027**
+(carried, `135-G3`). **No Brazilian or Argentine dubbing statute found.** **`133-G4` Brazil's federal
+audiovisual incentive — FIFTH consecutive pass.** **LATAM outside Mexico and Brazil: nothing found
+(`136-G5`, carried).**
+
+### The market, placed (`137-P5` — HIT, `137-P6` — PARTIAL)
+
+🔴 **No market size exists for dialogue editing or stem preparation in any region.** The honest
+numbers are **a spec version** (*Netflix Sound Mix Specifications & Best Practices* **v1.6**) and **a
+labour ratio** (**1–1.4 hours of dialogue editing per minute of material**, 🔴 a practitioner estimate
+from a **2021** forum thread — the only per-minute figure found anywhere, five years old, and a
+duration not a price). The surrounding segment is sized four ways and disagrees with itself:
+**US$7.2bn (2025) → 12.8bn by 2033 @ 7.8% CAGR** against **US$5.41bn (2025) → 9.78bn by 2035** — a
+**1.33× spread for the same base year** — plus a broader post-production figure of **US$45.53bn (2026)**
+(includes VFX) and IBISWorld's narrower US audio-production-studios **US$1.7bn (2026)**. All
+vendor-published.
+
+🟡 **`137-P6` PARTIAL.** The envelope predicted the commercial tier is **QC/verification**, not
+dialogue-editing tools. **Half right.** The QC tier is real and named (**Baton, Vidchecker, Aurora**,
+and the broadcasters' own portal checks, per the AS-11 craft document) — **but the dialogue-editing
+tool market is also real, large and proprietary** (Pro Tools, **Nuendo**, **iZotope RX**,
+**Altiverb**), which this pass measured indirectly and unmistakably: **those four products are the
+subjects of the warez-lure repositories that dominate this plane's star-sorted search results**
+(`verticals/solutions.md`). 📌 **The tool market's existence was proved by its pirates.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`137-G1`** — **ARIB and ABNT/SBTVD primary texts UNREAD.** The MPEG-H selections in Japan and
+  Brazil — on which `137-R5` and two regional readings rest — are sourced to a vendor page and a
+  secondary report. **Dated and described, not verified. Not to be quoted to a client until read.**
+- **`137-G2`** — **Mexico's Article 29 commencement and final text.** Approved *in lo general*
+  March 2026; one source says in force May 2026. **Published text not reached.**
+- **`137-G3`** — **CANADA: nothing, third consecutive pass.** No rule, no spec, no repository.
+- **`137-G4`** — **EU AI Act Art. 50 not re-read at source** this pass. **eur-lex: 43rd pass.**
+- **`137-G5`** — **Japan's Actors Union October 2026 AI-voice guideline:** vendor-sourced only.
+- **`137-G6`** — **Brazil PL 2338/2023**, Chamber vote Feb 2027; **no BR/AR dubbing statute found.**
+- **`137-G7`** — 🔴 **The Netflix and Amazon partner specs were NOT read at source.** `partnerhelp.netflixstudios.com`
+  and `portal.amazonstudios.com` appear in search results but **were not fetched** (`WebFetch`
+  unusable, 🔴 **18th pass**; `curl -sI` unusable as a verifier, 🔴 **18th pass**). **Every Netflix
+  number in this section is secondary-grade**, including the ones that agree across sources.
+  **The plane's binding instrument in its largest region has never been read by this KB.**
+- **Carried:** `136-G1` (Rome Convention / WPPT performer definitions, **unread — and this is the
+  plane where the dialogue stem would make them bite**), `136-G3` (casting market), `135-G2` (UCS 8.2.1
+  at source), `133-G2` (SMPTE 258M), **`133-G4` Brazil's federal audiovisual incentive — FIFTH
+  consecutive pass**.

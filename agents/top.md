@@ -13136,3 +13136,84 @@ removing the label.
 **No agent on this plane is an agent.** Every row above is a **library**. Fourteen passes of census
 have produced no autonomous signing agent, and this pass did not find one either. Stated as a gap
 (`149-G5`), not dressed as a tier.
+
+---
+
+## Pass 150 (2026-12-25) — the agent layer measured against FOUR packagers instead of one: 🥇🥇🥇 **the agent that signs a stream works out of the box on two of the three real packagers, and the one it fails on is the one everybody uses**
+
+**Sealed `150-P1` asked whether the `.m4s` init-segment name pass 149 found in ffmpeg is an INDUSTRY
+default. It is not. It is an ffmpeg default, and that changes the commercial answer completely.**
+
+Pass 149 proved a byte-identical CMAF init segment is `Trusted` named `.mp4` and `type is
+unsupported` named `.m4s`, and that `.m4s` is what ffmpeg's DASH muxer calls it. This pass ran the
+other three packagers at their own defaults — **no init-segment naming flag passed to any of them**,
+the method rule sealed before the first search — and then put the init segment each one actually
+wrote through sign → validate with `contentauth/c2pa-rs` at `f7f8d68`.
+
+| Packager (version run) | Init segment, as IT named it | Ext | C2PA sign | Validate with fragments |
+|---|---|---|---|---|
+| `ffmpeg` 6.1.1-3ubuntu5 | `init-stream0.m4s` | **`.m4s`** | 🔴 **`type is unsupported`** | — (cannot sign) |
+| GPAC `MP4Box` 2.2.1 | `src_dashinit.mp4` | `.mp4` | ✅ ok | ✅ **`Trusted`** (2 fragments) |
+| Bento4 `mp4-dash.py` | `video/avc1/init.mp4` | `.mp4` | ✅ ok | ✅ **`Trusted`** (8 fragments) |
+| `shaka-packager` v3.9.3 | **none — it REFUSES to choose** | n/a | n/a | n/a |
+| `ffmpeg` **+ one flag** (the remedy) | `init-stream0.mp4` | `.mp4` | ✅ ok | ✅ **`Trusted`** (2 fragments) |
+
+🥇 **`150-P1` is REFUTED: 0 of 3, against a threshold of 2.** Not one of the three non-ffmpeg
+packagers gives the init segment a `.m4s`-class extension. Pass 149's finding is **narrowed to ffmpeg
+by name**, and the headline it produced is corrected here rather than carried.
+
+🥇🥇🥇 **And the correction inverts the deliverable.** If `.m4s` had been the industry default, the fix
+was a patch to `c2pa-rs` serving every DASH shop on Earth. Because it is an **ffmpeg** default, the fix
+for a client is **one flag on one command** — `-init_seg_name init-stream$RepresentationID$.mp4` —
+which needs no upstream PR, no release cycle and no standards campaign. **That remedy was RUN, not
+asserted** (`ffmpeg_remedy.sh`): the flag renames both init segments to `.mp4`, `ffmpeg` rewrites the
+manifest's `initialization=` template to match so playback still resolves, and the result validates
+`Trusted` against **stock, unmodified** `c2pa-rs`. **The cheapest remedy this KB
+has ever published, and pass 149's framing would have hidden it behind an upstream contribution.**
+
+### 🥇🥇 shaka-packager returns a verdict neither `.mp4` nor `.m4s`: it refuses to have a default
+
+Run with no naming flag at all, shaka-packager exits 1 with
+`Streams must specify 'output' or 'segment template'`. Given a `segment_template` but no
+`init_segment`, it exits 1 with **`Please specify 'init_segment'. All non-TS multi-segment content
+must provide an init segment.`** It will not name the file for you.
+
+**This is a third verdict class and it belongs in any conformance kit on this plane: `OPERATOR_NAMED`.**
+On ffmpeg the compliance-relevant extension is a *default you must override*; on GPAC and Bento4 it is
+a *default that happens to be right*; on shaka-packager it is a *required decision* — which is the only
+one of the three where the person deploying it is forced to notice. => **`150-R1`.**
+
+### Agent-layer rows added this pass, licence read BY BYTES, never by badge
+
+| Repo | ★ | Licence (badge → bytes) | Pushed | What it is on this plane |
+|---|---|---|---|---|
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | 470 | `NOASSERTION` → **MIT OR Apache-2.0** | 2026-12-24 | The reference signer/validator. Built from source here; both arms of this pass run on it |
+| [`Jiboyu78/AIGClable`](https://github.com/Jiboyu78/AIGClable) | 0 | `NOASSERTION` → **Apache-2.0** (1,512 B short form) | 2026-12-16 | Field-level conformance rules for **GB 45438-2025**, clause-referenced. See `intel/trends.md` |
+| [`KyaniteLabs/kinocut`](https://github.com/KyaniteLabs/kinocut) | 331 | Apache-2.0 → **Apache-2.0** (10,732 B) | 2026-12-24 | Guardrailed video-editing **MCP server** wrapping ffmpeg — the exact layer this pass's flag belongs in |
+| [`IntelLabs/atlas-cli`](https://github.com/IntelLabs/atlas-cli) | 23 | Apache-2.0 → **Apache-2.0** (11,356 B, canonical) | 2026-12-24 | CLI for creating, managing and verifying content provenance |
+| [`JuneYaooo/rea-video`](https://github.com/JuneYaooo/rea-video) | 21,858 | Apache-2.0 → **Apache-2.0** (11,339 B) | 2026-12-25 | Shot-by-shot video reverse-engineering: filmed, AI-generated or code |
+
+Existence of every row confirmed by `git ls-remote` this pass (`verify_repos.sh`), which is an
+existence test and **not** an identity test (`145-R3`, `147-R3`).
+
+### 🔴 The census channel cannot state the licence of the layer this plane runs on — 4 of 6
+
+| Repo | Badge says | Bytes say |
+|---|---|---|
+| `axiomatic-systems/Bento4` | `NONE` | **no licence file in 22 spellings across `main`+`master`** |
+| `shaka-project/shaka-packager` | `NOASSERTION` | **BSD text** (3,166 B) |
+| `FFmpeg/FFmpeg` | `NOASSERTION` | `LICENSE.md` is a 4,351-byte **prose summary**, not a licence text |
+| `Jiboyu78/AIGClable` | `NOASSERTION` | **Apache-2.0** short form + a trailing four-clause notice |
+| `gpac/gpac` | LGPL-2.1 | **LGPL text** (`COPYING`, 26,425 B) — agrees |
+| `KyaniteLabs/kinocut` | Apache-2.0 | **Apache-2.0** — agrees |
+
+🥇 **Third consecutive pass in which the badge cannot state the licence of the most plane-relevant
+repository** (pass 149: `c2pa-rs`). **The packager a client already runs — Bento4 — has no
+discoverable licence file at all**, which is a procurement blocker that no badge reports and that no
+roundup in this KB's history has ever mentioned.
+
+### 🔴 What this file still does NOT contain
+
+No autonomous agent that *decides* where to sign, which packager profile to use, or what to do when a
+validator returns `Invalid`. Every row above is a library or a CLI driven by a human or a script.
+Restated as a gap (`150-G1`), not dressed as a tier — fourth consecutive pass.

@@ -1,0 +1,27 @@
+diff --git a/sdk/src/asset_handlers/bmff_io.rs b/sdk/src/asset_handlers/bmff_io.rs
+index 8af9923..ab35ab1 100644
+--- a/sdk/src/asset_handlers/bmff_io.rs
++++ b/sdk/src/asset_handlers/bmff_io.rs
+@@ -70,8 +70,9 @@ const FULL_BOX_TYPES: &[&str; 80] = &[
+     "txtC", "mime", "uri ", "uriI", "hmhd", "sthd", "vvhd", "medc",
+ ];
+ 
+-static SUPPORTED_TYPES: [&str; 15] = [
++static SUPPORTED_TYPES: [&str; 16] = [
+     "avif",
++    "m4s",
+     "heif",
+     "heic",
+     "mp4",
+diff --git a/sdk/src/utils/mime.rs b/sdk/src/utils/mime.rs
+index 6d0b8d6..fe41bf9 100644
+--- a/sdk/src/utils/mime.rs
++++ b/sdk/src/utils/mime.rs
+@@ -29,6 +29,7 @@ pub fn extension_to_mime(extension: &str) -> Option<&'static str> {
+         "heif" => "image/heif",
+         "mp2" | "mpa" | "mpe" | "mpeg" | "mpg" | "mpv2" => "video/mpeg",
+         "mp4" => "video/mp4",
++        "m4s" => "video/iso.segment",
+         "avi" => "video/avi",
+         "avif" => "image/avif",
+         "mov" | "qt" => "video/quicktime",

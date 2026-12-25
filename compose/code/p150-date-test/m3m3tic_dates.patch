@@ -1,0 +1,31 @@
+diff --git a/policies/_jurisdiction-graph.yaml b/policies/_jurisdiction-graph.yaml
+index ceb7fba..9200a31 100644
+--- a/policies/_jurisdiction-graph.yaml
++++ b/policies/_jurisdiction-graph.yaml
+@@ -108,7 +108,7 @@ tiers:
+           reference: "KFTC"
+         - id: "AI_BASIC_ACT"
+           name: "AI Basic Act"
+-          reference: "Effective 2026-01-01"
++          reference: "Effective 2026-01-22"
+       policy_packs:
+         - "m3m3tic.policy.kr.fair_labeling_disclosure"
+         - "m3m3tic.policy.kr.ai_basic_act_2026"
+@@ -365,7 +365,7 @@ policy_registry:
+     file: "kr/ai-basic-act-2026.rego"
+     jurisdiction: "KR"
+     status: "active"
+-    effective: "2026-01-01"
++    effective: "2026-01-22"
+ 
+   - id: "m3m3tic.policy.br.cdc_disclosure"
+     file: "br/cdc-disclosure.rego"
+@@ -395,7 +395,7 @@ policy_registry:
+     file: "ng/arcon-prevetting.rego"
+     jurisdiction: "NG"
+     status: "active"
+-    effective: "2022-05-25"
++    effective: "2022-07-05"
+ 
+   - id: "m3m3tic.policy.sg.pdpa_ai_governance"
+     file: "sg/pdpa-ai-governance.rego"

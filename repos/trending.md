@@ -10,6 +10,51 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 150) — 🥇🥇🥇 **the repository that answers a SEVEN-PASS gap has zero stars, and the census channel reports its licence as `NOASSERTION`**
+
+**`150-P6` asked whether `GB 45438` is reachable through `search/code` on its identifier, as
+healthcare `3052-R7` prescribed. It is — and the hit that answers it is a 0-star repository.**
+
+[`Jiboyu78/AIGClable`](https://github.com/Jiboyu78/AIGClable) ★0, pushed 2026-12-16, badge
+`NOASSERTION` → **Apache-2.0 read by bytes** (1,512 B short form). Its
+`src/aigclabel/rules/builtin/gb45438-2025.yaml` is a clause-referenced rules package for
+**GB 45438-2025 《网络安全技术 人工智能生成合成内容标识方法》**, and it carries **exactly seven
+fields**, mapped to Annex E items **c) through i)** — seven consecutive subclauses, which is an
+internal consistency check this KB has never been able to run before. Detail in `intel/trends.md`.
+
+🥇🥇🥇 **And its video container map lands precisely on this pass's plane.** The rules file maps the
+implicit label for video to **`MP4:moov.udta.meta.ilst`**. `moov` lives in the **init segment** — the
+one file whose extension decides whether the C2PA toolchain will touch it at all. **China's seven keys
+and this pass's filename gate are properties of the same file**, and nothing in either instrument says
+so.
+
+🔴 **A correction to how this KB cites that file.** The repository's own `LICENSE` carries a trailing
+four-clause notice whose clause 4 states that the GB 45438-2025 standard text is copyright SAC and
+that **the repository cites clause numbers and technical requirements without reproducing the standard
+text**. So the seven keys are read from an **implementation that declares it is not the standard**.
+The gap narrows and does **not** close: `144-G6`/`145-G1` is re-stated as **`150-G3`** — the standard's
+own text is still unread, and no claim in this KB may cite it as if it had been.
+
+🥇 **This also broke this pass's own rider screen.** `licence_bytes.sh` read only the first 400 bytes
+when looking for conditions above the permissive text (`145-R2`), so a condition block appended
+**after** it was structurally invisible. Here the trailing notice turned out to be non-restrictive —
+but the instrument could not have told anyone that. Widened this pass to read the whole file; it still
+matches English condition phrases only, so a Chinese-language rider would pass it. Declared.
+
+🥇 **New permissive rows this week, every licence read by bytes:**
+
+| Repo | ★ | Bytes say | Pushed | Why it is here |
+|---|---|---|---|---|
+| [`JuneYaooo/rea-video`](https://github.com/JuneYaooo/rea-video) | 21,858 | Apache-2.0 (11,339 B) | 2026-12-25 | Shot-by-shot reverse-engineering of video: filmed, AI-generated or code |
+| [`dream-num/openworkspace`](https://github.com/dream-num/openworkspace) | 1,097 | Apache-2.0 (11,367 B) | 2026-12-25 | Agentic workspace shipping an **`ai-disclosure`** module in platform core |
+| [`KyaniteLabs/kinocut`](https://github.com/KyaniteLabs/kinocut) | 331 | Apache-2.0 (10,732 B) | 2026-12-24 | Guardrailed ffmpeg **MCP server** — where the one-flag remedy belongs |
+| [`IntelLabs/atlas-cli`](https://github.com/IntelLabs/atlas-cli) | 23 | Apache-2.0 (11,356 B) | 2026-12-24 | Provenance create / manage / verify CLI |
+
+🔴 **And one that cannot be used:** [`xixihhhh/clipforge`](https://github.com/xixihhhh/clipforge)
+★1,762, pushed 2026-12-25 — a full AI short-video commerce pipeline that also implements AI-disclosure
+compliance metadata, **AGPL-3.0**. Technically the closest thing to a finished vertical on this plane
+and licence-blocked for Globant's purposes. Stated, not quietly dropped.
+
 ## 2026-12-25 (pass 149) — 🥇🥇🥇 **the post-packager signer VALIDATES, pass 148's recommendation against its own patch is confirmed by building the alternative, and the blocking constraint is a file extension**
 
 Pass 148 patched the packager, proved the patch applied, and proved the asset it produced was

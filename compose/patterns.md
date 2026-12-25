@@ -21660,3 +21660,113 @@ packaging step with **exit code 0**.
 would accept it. Only `stream0` was signed in the DASH arms. Only `ffmpeg`'s muxer was measured; the
 `.m4s` default is **dominant, not proven universal** (`149-G3`). **And none of this has been deployed
 against a client system — `G66-7`, 38 passes.**
+
+---
+
+## Pattern 431 — The packager gate: pick the muxer, set ONE flag, and prove it with a validator you did not write
+
+**Why.** Pass 149 established that a byte-identical CMAF init segment is `Trusted` named `.mp4` and
+`type is unsupported` named `.m4s`. Pass 150 established that **only ffmpeg** names it `.m4s`, that the
+remedy is **one flag**, and that the upstream patch alternative is three lines across two files **and
+creates a name collision**. This recipe is the result, and every line of it was run.
+
+**Who it is for.** Any client delivering DASH or HLS fMP4 who must satisfy EU AI Act Art. 50(2)'s
+machine-readable limb, China's GB 45438-2025 implicit label, or any duty that will later have to be
+*proved* rather than asserted.
+
+### Step 1 — Find out which muxer the client actually runs
+
+This decides everything and takes one command. Measured defaults, no naming flag passed:
+
+| Muxer | Init segment it writes | Signable by stock `c2pa-rs`? | What you do |
+|---|---|---|---|
+| `ffmpeg` (any 6.x) | `init-stream0.m4s` | 🔴 **No — `type is unsupported`** | **Set the flag in Step 2** |
+| GPAC `MP4Box` 2.2.1 | `src_dashinit.mp4` | ✅ Yes → `Trusted` | Nothing. Verify in Step 3 |
+| Bento4 `mp4-dash.py` | `video/avc1/init.mp4` | ✅ Yes → `Trusted` | Nothing — but see the licence note |
+| `shaka-packager` v3.9.3 | **none; it refuses** | n/a | **Name it `.mp4` explicitly** (`OPERATOR_NAMED`) |
+
+### Step 2 — The one-line change, for the ffmpeg case only
+
+```bash
+# BROKEN (the default): writes init-stream0.m4s, which c2pa-rs will not open
+ffmpeg -i src.mp4 -c copy -f dash out/manifest.mpd
+
+# FIXED: one flag. Verified this pass against STOCK, UNMODIFIED c2pa-rs.
+ffmpeg -i src.mp4 -c copy \
+       -init_seg_name 'init-stream$RepresentationID$.mp4' \
+       -f dash out/manifest.mpd
+```
+
+`ffmpeg` rewrites the manifest's `initialization=` template to match, so **playback still resolves** —
+checked, not assumed. For `shaka-packager`, the equivalent is naming it yourself:
+
+```bash
+packager 'in=src.mp4,stream=video,init_segment=v/init.mp4,segment_template=v/$Number$.m4s' \
+         --mpd_output out/manifest.mpd
+```
+
+### Step 3 — Sign AFTER the packager, then validate WITH the fragments
+
+Pass 149 settled the order: sign after packaging. Pass 150 adds the part that breaks conformance kits:
+
+```rust
+// Validating the init segment ALONE returns Invalid -- the BMFF Merkle hash covers fragments
+// that are not being presented. A kit that reports this as the verdict reports non-compliance
+// for a compliant asset.
+let alone = Reader::from_shared_context(&ctx).with_file(&init)?;        // => Invalid  (expected!)
+let real  = Reader::from_shared_context(&ctx)
+                .with_fragmented_files(&init, &fragments)?;             // => Trusted
+```
+
+🔴 **And exclude the init segment from `fragments`.** If anyone has patched the SDK to accept `.m4s`,
+the init and the media segments become indistinguishable by extension and a `*.m4s` glob will swallow
+the init, turning `Trusted` into `Invalid` (`150-R5`). This pass's own harness did exactly that.
+
+### Step 4 — The five verdicts this gate must be able to return
+
+`Pattern 415` had one acceptance test; `P70` extended it to three; this pass forces five:
+
+1. **`TRUSTED`** — init + fragments validate together.
+2. **`INVALID`** — manifest present, binding fails. A real failure.
+3. **`NO_JUMBF`** — no manifest at all (what signing *before* packaging produces, pass 149).
+4. **`UNSUPPORTED_TYPE`** — the SDK would not open the file. **This is a FILENAME verdict, not a
+   compliance verdict**, and conflating the two is what cost this KB two passes.
+5. **`OPERATOR_NAMED`** — the packager has no default and the name is a deployment decision
+   (`shaka-packager`). Cannot be audited from the asset alone; must be read from the pipeline config.
+
+### Step 5 — The licence gate, before anything ships
+
+| Component | Licence read BY BYTES | Verdict |
+|---|---|---|
+| `contentauth/c2pa-rs` | **MIT OR Apache-2.0** (badge says `NOASSERTION`) | ✅ ship it |
+| `KyaniteLabs/kinocut` | **Apache-2.0**, 10,732 B | ✅ ship it — and it is where the Step 2 flag belongs |
+| `IntelLabs/atlas-cli` | **Apache-2.0**, 11,356 B | ✅ ship it |
+| `gpac/gpac` | **LGPL**, 26,425 B | ⚠️ separate process only, never linked |
+| `axiomatic-systems/Bento4` | 🔴 **no licence file, 22 spellings** | 🔴 **do not ship** (`150-G2`) |
+| `FFmpeg/FFmpeg` | `LICENSE.md` is a prose summary, not a licence | ⚠️ read `COPYING.*`, pick the build |
+
+🥇 **Note the inversion before you choose** (`150-R2`): the two packagers that are conformant out of the
+box are the two with the worst licences, and the one with the cleanest licence produces nothing until
+you name the file. **Permissiveness is not a proxy for conformance on this plane.**
+
+### Step 6 — Where to put it so it only has to be done once
+
+[`KyaniteLabs/kinocut`](https://github.com/KyaniteLabs/kinocut) ★331 Apache-2.0 is a guardrailed
+video-editing **MCP server wrapping ffmpeg**. Setting `-init_seg_name` there sets it for **every agent
+and every tenant** calling through it, and no downstream pipeline has to know. That is the only
+platform-level remedy this plane has produced in 150 passes.
+
+### What this recipe does NOT claim
+
+The certificate is a test cert and **the TSA is disabled** (the default digicert host returns HTTP 403
+in this network), so `Trusted` here means *manifest, hard binding and Merkle path verify* — **not** that
+a production trust list would accept it, and **not** that the timestamp would hold. Only `stream0` was
+signed in the DASH arms. The four muxers were run at the versions named and no others. **And none of
+this has been deployed against a client system — `G66-7`, 39 passes.**
+
+### Instruments, all committed and all run from their published location
+
+`compose/code/p150-packager-gate/filename_default.sh` (the four-arm default-name experiment),
+`p150_gate.rs` (sign → validate, four arms plus a rename control), `ffmpeg_remedy.sh` (Step 2, verified),
+`m4s_support.patch` (the upstream patch that was built and then argued against), `licence_bytes.sh`,
+`verify_repos.sh`, and `compose/code/p150-date-test/` (the failing-first Rego tests).

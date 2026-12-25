@@ -31208,3 +31208,161 @@ single filename with a byte-identity proof**. 🥇 **It is the first pass in 38 
 pass's recommendation against its own build by constructing the alternative** — pass 148 argued the
 sidecar was correct, pass 149 made the sidecar validate. **It is still not a deployment against a
 client system**, so the debt is reduced and reported as reduced, not closed.
+
+---
+
+## Opportunities by region — pass 150 (2026-12-25): the PACKAGER plane, **the first plane in this KB where the remedy turned out to be one flag on one command, and where the region recorded as emptiest for four passes answered with a binding Legal Notice**
+
+Four regions, four `###` subsections, as this file has carried them since pass 100. Nothing below is a
+LATAM-only finding and nothing below is a LATAM-shaped gap.
+
+### North America
+
+**Instrument state.** The duty here is a **visible-label duty in advertising and electoral statute**,
+not a machine-readable one — which is why a media-shaped census never sees it (`148-R6`, widened by
+`149-P4`). New York's synthetic-performer disclosure law, as amended, takes effect **2026-06-09**, with
+civil penalties of **$1,000** for a first violation and **$5,000** per subsequent one, and it applies
+to advertising **in any medium**. Liability sits with the advertiser or content creator: publishers and
+platforms are **not** liable merely for carrying a non-compliant ad. California has followed with its
+own synthetic-performer disclosure requirement, and its AI Transparency Act (**SB 942**) has an
+operative date deferred to **2026-08-02**. NCSL counted **31 states** with political synthetic-media
+laws as of **2026-12-04** (carried from pass 149). Federal posture is contested: an Executive Order
+directs agencies to challenge state AI laws and the FTC's July 2026 proposed policy statement raises
+preemption, but **no state AI law has been preempted to date**.
+
+**Opportunity.** The region's duty is satisfied by a *visible* label, so the engineering work is the
+one thing a visible label cannot do at scale: **prove which assets carried it**. The one-flag remedy
+measured this pass turns an ffmpeg-based delivery chain into one that can carry a signed init segment,
+which is the only durable evidence an advertiser can show a regulator months later.
+🔴 **Policy-substrate warning specific to this region:** `m3m3tic`'s **US and Canadian policies are both
+in the half that does not parse** under current OPA (see `verticals/solutions.md`). A North America
+engagement that adopted that substrate as-is would ship two dead policies.
+
+### EMEA
+
+**Instrument state.** EU AI Act **Article 50** has applied since **2026-08-02**. Art. 50(2) puts the
+**machine-readable** marking duty on *providers*; Art. 50(4) puts a **visible** label duty on
+*deployers* of deepfakes and of AI-generated text on matters of public interest — so a broadcaster is a
+deployer, not a provider, and inherits the *visible* limb. The Omnibus grace for systems already on the
+market expired **2026-12-02**, now **23 days past**. The Code of Practice (2026-06-10) and the
+Commission's Guidelines (2026-07-20) are **non-binding** and prescribe **no technique**: Recital 133
+lists watermarks, metadata, cryptographic provenance, logging and fingerprints as alternatives, and a
+standardised EU label is **still being developed**.
+
+**Opportunity.** The region names the duty and declines to name the format, so whoever supplies the
+format supplies the compliance. That is a provenance-pipeline engagement, and this pass makes it
+cheaper: the chokepoint is a **single ffmpeg flag** plus a validator in CI.
+🔴 **Policy-substrate warning:** **all four** EMEA policies in `m3m3tic` — `eu/ai-act-article50-2026`,
+`eu/dsa-ad-transparency-2024`, `gb/asa-cap-code-ed12`, `ru/ord-erid-marking-347fz` — are in the
+non-parsing half. **The Article 50 policy, the single most load-bearing file in that substrate for this
+region, does not run.** Also: the UK CAP Code date in that substrate is wrong by four years
+(asserted Ed. 12 effective 2014-09-01; actually 2010-09-01) and, unlike Korea's and Nigeria's, **that
+error is not reachable by any test** — its only copy is a comment (`150-G4`).
+
+### APAC
+
+**Instrument state.** China remains the most advanced: the labelling Measures took effect
+**2025-09-01**, the CAC has taken **public enforcement action against three platforms**, and a second
+phase is announced. **This pass finally read what the seven metadata keys ARE** — `Label`,
+`ContentProducer`, `ProduceID`, `ReservedCode1`, `ContentPropagator`, `PropagateID`, `ReservedCode2`,
+mapping to **GB 45438-2025 Annex E c)–i)** — though from a third-party implementation that explicitly
+declares it does not reproduce the standard text (`150-G3`). Korea's **AI Basic Act** took effect
+**2026-01-22** (independently confirmed this pass; the 2026-01-01 date in the `m3m3tic` substrate is
+wrong and is **patched with a failing-first test** this pass), reaches **overseas providers serving
+Korean users**, and carries a penalty grace period of **at least one year**. India has **not** enacted
+a labelling mandate — the late-2025 draft amendments remain under consultation.
+
+**Opportunity.** 🥇🥇 **China is the only jurisdiction on Earth whose labelling requirement names a
+container location**, and this pass established that the location it names for video —
+`moov.udta.meta.ilst` — **lives in the init segment**, the same file whose extension decides whether
+the C2PA toolchain will touch it. **A single engineering artefact — a correctly named, correctly
+signed init segment — serves the Chinese metadata duty and the EU machine-readable duty at once.**
+That is the strongest cross-region technical leverage this KB has found.
+🔴 **Policy-substrate warning:** both Chinese policies and the Australian one are in the non-parsing half.
+
+### LATAM
+
+**Instrument state.** Brazil's **TSE Resolução nº 23.755**, approved **2026-03-02**, requires **clear
+identification of all electoral content created or significantly altered by AI**, across **text,
+images, audio and video**; bars new AI-produced or AI-altered material in the **72 hours** before
+voting and the **24 hours** after; bars AI platforms from recommending candidates **even when a user
+asks**; and requires ad-boosting companies to provide mechanisms for declaring AI use. **`PL 2338/2023`
+remains unadvanced** — now the **tenth consecutive pass** this KB has carried it unresolved
+(`142-G7`), with 2026 sources confirming the Chamber's special committee closed without deliberating
+the items that matter for the 2026 election.
+
+**Opportunity.** The region's binding duty is **electoral and time-boxed**, which makes it the one
+region where the compliance artefact must carry a **timestamp that an auditor can check after the
+fact** — exactly what a signed init segment is for, and exactly what the disabled TSA in this pass's
+harness is a reminder cannot be faked. A Brazilian broadcaster or ad platform needs the 72/24-hour
+window enforced *mechanically*, which is a scheduling-plus-provenance build, not a labelling build.
+✅ **And LATAM is one of only two regions with no broken policy in the `m3m3tic` substrate.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`150-G3` — GB 45438-2025's own text is still unread, SEVENTH pass.** The seven keys are now known
+  from an implementation that declares it does not reproduce the standard. The gap narrows; it does not
+  close, and nothing in this KB may cite the standard as if read.
+- **`150-G4` — the UK date error is structurally untestable.** Its only copy is a comment. A comment is
+  not data. Promote it into the policy registry before claiming it is fixed.
+- **`150-G2` — Bento4 has no discoverable licence file** in 22 spellings across both branch names, and
+  it is one of only two arms that produced a `Trusted` asset out of the box.
+- **India, measured and absent.** Searched this pass; no enacted labelling mandate, drafts still in
+  consultation. Recorded as an **informed absence**, not as coverage.
+- **Japan: still nothing of substance on this plane.** `jp/stealth-marketing-2023` parses and runs, but
+  this KB has found no Japanese instrument that touches synthetic-media labelling. Fourth pass.
+- **`G66-7`, 39 passes.** Nothing in this pass was deployed against a client system either. A fifth
+  partial discharge — four packagers obtained and run, an SDK built from source, a controlled A/B with
+  the patch as the only variable, a one-flag remedy verified against stock upstream, and a failing-first
+  test written against a third party's repository but NOT submitted to it — **is still not a deployment.**
+
+---
+
+## Pass 150 (2026-12-25) — cross-region reading: **Africa and the Middle East stop being a defect in someone else's policy file, and the answer arrives as a binding Legal Notice**
+
+**Sealed `150-P5` (nomination 3, `149-G1`) asked for at least ONE in-force AI-labelling or
+synthetic-media disclosure duty in Africa or the Middle East. Pass 149 had seen those two regions only
+as *wrong dates inside a third party's policy file*, which is not coverage. Measured: TWO.**
+
+1. 🥇🥇🥇 **Kenya — the strongest of the two, and it is law, not guidance.** The **Code of Conduct for
+   Media Practice, 2025** was gazetted **2025-05-14** and came into force **2025-07-29**, replacing the
+   2013 Code of Conduct for the Practice of Journalism. It is published on Kenya Law as a **Legal
+   Notice (LN 88 of 2025)** — subsidiary legislation, not a voluntary industry code. Its **section 27**
+   covers emerging technologies, and in **February 2026** the Media Council of Kenya stated publicly
+   that publishing AI-generated content **without disclosure is a breach of the Code**. Journalists are
+   required to disclose use of AI tools in news gathering and production.
+2. **South Africa — election-specific and time-boxed.** The IEC **Disinformation Code** for the 2026
+   local elections has covered **text since 2026-09-04**, with images, video and audio scheduled for
+   **February 2027**. A code with an end date rather than a general commercial rule, and recorded as
+   such.
+
+**Also measured and recorded as NOT qualifying, so the count cannot be inflated:** the UAE has no
+AI-specific labelling law — its binding obligation is an **advertiser permit from the UAE Media Council,
+required since 2026-02-01** for promotional content created inside the UAE. Nigeria has no deepfake or
+labelling statute; the FCCPC item is a **draft**. Saudi Arabia's SDAIA deepfake guidance is
+**guidance**, routed through the PDPL. Kenya's own **AI Bill** was gazetted **2026-02-19** and read a
+first time in the Senate **2026-04-02** — a **bill**, not a duty.
+
+🥇🥇🥇 **The pattern is now five regions deep and it is the most reliable finding in this KB.** Every
+in-force labelling duty this KB has found outside the EU and China sits **somewhere other than AI law**:
+North America in **advertising and electoral** statute, LATAM in **electoral** regulation, Africa in a
+**media-practice code** and an **electoral** code, the Middle East in **media licensing**. `148-R6`
+began as a note about Brazil, became a channel finding at pass 149, and is now a **law of this plane**:
+=> **`150-R4`: a census scoped to "AI regulation" will miss the majority of the world's in-force
+labelling duties, because the majority of them are not in AI law.** The practical consequence for an
+engagement is concrete — **ask the client's advertising, electoral-compliance and broadcast-licensing
+counsel, not their AI counsel.**
+
+🔴 **And `150-P8` holds for the fourth consecutive pass.** Across all four regions plus the two new
+jurisdictions, **no in-force instrument names fragmented delivery, the streaming manifest, or the
+segment** as the thing that must carry the label. EMEA names *"machine-readable format"* and no
+standard; APAC names **metadata keys** and, in China's case, a **box path inside the container**;
+North America, LATAM, Kenya and South Africa name the **visible** label. The closest any instrument
+comes is China's `moov.udta.meta.ilst` — which is a location *inside* a file, not the carriage layer
+that moves it. **The layer where the duty actually dies is still regulated by nobody**, and this pass
+proved the layer below it is decided by `Path::extension()`.
+
+🔴 **`G66-7` reduced a fifth time, still open at 39 passes.** Pass 147 swapped a library, pass 148 built
+a patch and disproved it, pass 149 built the signer and validated it, pass 150 found the remedy is a
+flag and verified it against stock upstream and wrote a failing-first test against a third party's
+repository. **None of it has run against a client system.** The debt is reported as reduced, not closed.

@@ -14201,3 +14201,58 @@ between a one-line configuration change and a format migration. Recorded as `Pat
 ### 🔴 Gap carried: `141-G3`, TENTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 150 (2026-12-25) — the substrate under the filename: 🥇🥇🥇 **three of four packagers were built or installed and run here, and the one that blocks the duty is the one with 70,464 stars**
+
+Pass 149 closed with the `.m4s` default *"dominant, not proven universal"* (`149-G3`). This pass
+proved it is **not even dominant** — it is singular. The three packagers pass 149 could not reach were
+obtained and run: GPAC from Ubuntu (`apt-get install gpac`, 2.2.1), Bento4 **built from source** with
+CMake (`mp4fragment`, `mp4split`, `mp4info`, `mp4encrypt`, `mp4dump`), and `shaka-packager` v3.9.3 as
+the upstream release binary. **`150-P2`'s falsifier did not fire: all three were obtained, two emitted
+a real fragmented-MP4 init segment, and the third refused to by design.**
+
+### The substrate rows, licence read BY BYTES
+
+| Repo | ★ | Badge | **Bytes** | Pushed | Role on this plane |
+|---|---|---|---|---|---|
+| [`FFmpeg/FFmpeg`](https://github.com/FFmpeg/FFmpeg) | 70,464 | `NOASSERTION` | `LICENSE.md` 4,351 B is a **prose summary**, not licence text | 2026-12-25 | The muxer whose default blocks the duty |
+| [`gpac/gpac`](https://github.com/gpac/gpac) | 3,344 | LGPL-2.1 | **LGPL text**, `COPYING` 26,425 B — agrees | 2026-12-17 | Names the init `src_dashinit.mp4`; signs and validates `Trusted` |
+| [`shaka-project/shaka-packager`](https://github.com/shaka-project/shaka-packager) | 2,687 | `NOASSERTION` | **BSD text**, 3,166 B | 2026-12-19 | Refuses to default the init name at all |
+| [`axiomatic-systems/Bento4`](https://github.com/axiomatic-systems/Bento4) | 2,541 | `NONE` | 🔴 **no licence file in 22 spellings, `main`+`master`** | 2026-12-22 | Names the init `init.mp4`; signs and validates `Trusted` |
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | 470 | `NOASSERTION` | **MIT OR Apache-2.0** | 2026-12-24 | The validator all four arms were judged by |
+
+🥇🥇 **The permissiveness ranking is the inverse of the usefulness ranking.** The two packagers that
+produce a signable init segment out of the box are **LGPL** (GPAC) and **licence-unknown** (Bento4).
+The one with a clean permissive licence read by bytes — `shaka-packager`, BSD — produces nothing
+without being told the name. And the one a client is overwhelmingly likely to already be running,
+ffmpeg, is the only one whose default output **cannot be signed at all**. => **`150-R2`: on this plane
+licence permissiveness and out-of-the-box conformance are anti-correlated, so "pick the permissive
+one" is not a recipe.**
+
+### 🔴 Bento4 has no discoverable licence file, and that is a procurement finding
+
+Twenty-two spellings across both branch names returned nothing. **Globant cannot put Bento4 in a client
+deliverable on the strength of anything this KB can read**, even though it is the arm that produced a
+`Trusted` asset with the least ceremony. Recorded as **`150-G2`**, and it is the first time this KB has
+had to flag a *working* component as unusable for licence reasons rather than for technical ones.
+
+### 🥇 The gate's exact location in the reference implementation, for the record
+
+`Reader::with_fragmented_files` calls `self.context.io().supported_extension(path)` and
+`ok_or(Error::UnsupportedType)`. `supported_extension` is three lines: lowercase the path's extension,
+look it up among the registered handlers, return `None` if absent. **The duty's fate on this plane is
+decided by `Path::extension()`** — not by a box, not by a codec, not by a container profile.
+
+### Substrate the patch would have to touch, measured
+
+Two production sites, not one (`150-P3` REFUTED): `sdk/src/utils/mime.rs`'s extension→MIME map, and
+`sdk/src/asset_handlers/bmff_io.rs`'s `SUPPORTED_TYPES` — whose **length is part of its type**
+(`[&str; 15]`), so adding one entry is two changed lines there alone. Three further matches for `m4s`
+exist in the tree and **all three are inside `#[test]` blocks**, classified by path before being
+counted (`147-R4`); counting them as decision sites would have overstated the gate by 150 %.
+
+### 🔴 Gap carried: `141-G3`, ELEVENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

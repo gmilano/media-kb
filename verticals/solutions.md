@@ -7650,3 +7650,74 @@ day of work against building twenty jurisdictions from nothing.**
 ### 🔴 Gap carried: `141-G3`, TENTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 150 (2026-12-25) — the platform question, answered from the other side: 🥇🥇🥇 **the policy layer no vertical ships was found shipped — and HALF of it does not execute**
+
+Pass 149 recorded *"the policy layer that no vertical ships"* as this plane's missing tier, and pass
+148 catalogued [`johncrestani1/m3m3tic`](https://github.com/johncrestani1/m3m3tic) as **"executable
+policy"** covering three of four regions. This pass **executed it**, which no previous pass did.
+
+### 🔴 The measurement: 12 of 24 policies do not parse, and the shared helper does not compile
+
+With `opa` **1.23.3** (released 2026-12-16), run over the repository's own `policies/` tree:
+
+| Result | Count | Which |
+|---|---|---|
+| Parse clean under OPA 1.x | **12** | `ae`, `br`, `in`, `jp`, `kr`×2, `mlm`, `mx`, `ng`, `sa`, `sg`, `tr` |
+| 🔴 **Parse FAIL** (Rego v0 syntax) | **12** | `_interface`, `brand`×2, `ca`, `ru`, `us`, `cn`×2, `au`, `eu`×2, `gb` |
+
+Run again with `--v0-compatible`, which should rescue v0 syntax, **`policies/_interface.rego` fails to
+COMPILE** — eight `args must not shadow input` errors. That file is the shared helper every policy
+imports. **So the policy set cannot be executed as a set by either mode of current OPA**: not as v1
+(half won't parse) and not as v0 (the helper won't compile). Individual v1-clean policy files do run —
+this pass ran `ae/media-license.rego` and got a real deny with a real message.
+
+🥇🥇🥇 **And the broken half is not a random half.** Sort the 12 non-parsing policies by region:
+
+- **North America** — `us/ftc-endorsement-2024.1`, `ca/quebec-french-language`: **both broken**. `mx` works.
+- **EMEA** — `eu/ai-act-article50-2026`, `eu/dsa-ad-transparency-2024`, `gb/asa-cap-code-ed12`,
+  `ru/ord-erid-marking-347fz`: **all four broken**. `ae`, `sa`, `tr` work.
+- **APAC** — `cn/deep-synthesis-ai-labeling`, `cn/advertising-law-absolute-terms`, `au/acl-section18`:
+  **broken**. `in`, `jp`, `kr`×2, `sg` work.
+- **LATAM** — `br/cdc-disclosure`: **works**. Nothing broken.
+
+**The EU AI Act Article 50 policy and China's deep-synthesis labelling policy — the two instruments
+this entire KB treats as the centre of the plane — are both in the non-parsing half.** The half that
+runs is APAC-minus-China, LATAM, the Middle East and Africa. => **`150-R3`: "executable policy" is a
+claim about a file, not about a runtime, and this KB made it for four passes without once running the
+engine.** Pass 148's catalogue entry is **qualified in place**, not withdrawn: the policies exist and
+are readable; they are not all runnable.
+
+🥇 **A LATAM/Africa inversion, third consecutive plane.** The two regions with the fewest instruments
+in this KB's own market map are the two with **zero** broken policies. Same shape as healthcare's
+`3052-R5` and this KB's passes 147–148: the region recorded as thinnest is not the region that fails.
+
+### What a vertical still has to change, restated with this pass's finding
+
+No vertical on this plane ships a conformance gate. The configuration line that decides compliance is
+now known exactly, and it is **not** in any vertical's settings UI:
+
+```
+ffmpeg -init_seg_name 'init-stream$RepresentationID$.mp4'   # not the default; the default breaks signing
+```
+
+A vertical that wraps ffmpeg — and [`KyaniteLabs/kinocut`](https://github.com/KyaniteLabs/kinocut)
+★331 **Apache-2.0** (bytes, 10,732 B) is a guardrailed ffmpeg MCP server that does exactly this — can
+set that flag **once, centrally, for every tenant**, and no tenant ever has to know. That is the
+nearest thing to a platform-level remedy this plane has produced in 150 passes.
+
+### The licence wall in front of the platforms, re-measured and unchanged in shape
+
+| Platform-ish candidate | ★ | Licence by bytes | Verdict for Globant |
+|---|---|---|---|
+| [`dream-num/openworkspace`](https://github.com/dream-num/openworkspace) | 1,097 | Apache-2.0 (11,367 B) | ✅ usable; ships an `ai-disclosure` module in platform core |
+| [`KyaniteLabs/kinocut`](https://github.com/KyaniteLabs/kinocut) | 331 | Apache-2.0 (10,732 B) | ✅ usable; the ffmpeg chokepoint |
+| [`xixihhhh/clipforge`](https://github.com/xixihhhh/clipforge) | 1,762 | AGPL-3.0 (badge; not re-read by bytes this pass) | 🔴 licence-blocked despite being the most complete |
+| [`axiomatic-systems/Bento4`](https://github.com/axiomatic-systems/Bento4) | 2,541 | **no licence file found, 22 spellings** | 🔴 blocked: nothing readable to rely on |
+| [`gpac/gpac`](https://github.com/gpac/gpac) | 3,344 | LGPL (26,425 B) | ⚠️ usable as a separate process, not linked |
+
+### 🔴 Gap carried: `141-G3`, ELEVENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

@@ -9,6 +9,52 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 150) — 🥇🥇🥇 **the blocking default belongs to ONE muxer: 0 of 3 other packagers name the init segment `.m4s`, and the fix is a flag, not a patch**
+
+**Sealed `150-P1` predicted ≥ 2 of `shaka-packager`, GPAC and Bento4 would give the DASH init segment a
+`.m4s`-class extension by default. Measured: ZERO. `150-P1` is REFUTED and pass 149's headline narrows
+to ffmpeg by name.**
+
+Every arm was run with **no init-segment naming flag**, the method rule sealed before the first search.
+
+- `ffmpeg` 6.1.1 → `init-stream0.m4s` → **`type is unsupported`**, cannot even be signed.
+- GPAC `MP4Box` 2.2.1 → `src_dashinit.mp4` → signs → **`Trusted`**.
+- Bento4 `mp4-dash.py` → `video/avc1/init.mp4` → signs → **`Trusted`**.
+- `shaka-packager` v3.9.3 → **refuses to have a default**: `Please specify 'init_segment'. All non-TS
+  multi-segment content must provide an init segment.`
+
+🥇🥇🥇 **The commercial consequence is the opposite of what pass 149 implied.** Not a patch to
+`c2pa-rs` serving every DASH shop on Earth — **one flag**,
+`-init_seg_name 'init-stream$RepresentationID$.mp4'`, which was run this pass and produces a
+`Trusted` asset against **stock, unmodified** `c2pa-rs`, with the manifest's `initialization=`
+template rewritten to match so playback still resolves.
+
+🥇🥇 **The patch was built anyway, and it is not one line.** `150-P3` predicted a single enumerable
+table and a one-line change. Measured: **two production sites** (`sdk/src/utils/mime.rs`'s
+extension→MIME map and `sdk/src/asset_handlers/bmff_io.rs`'s `SUPPORTED_TYPES`), and the array's
+**length lives in its type** (`[&str; 15]`), so the minimum is **3 changed lines across 2 files**.
+`150-P3` **REFUTED**. The patch does work — with it, ffmpeg's `.m4s` init goes from
+`type is unsupported` to **`Trusted`**, in a controlled A/B where the patch was the only variable —
+but it **creates** a hazard: once `.m4s` is accepted, the init segment and the media segments become
+**indistinguishable by extension**, and a `*.m4s` fragment glob silently swallows the init and
+returns `Invalid`. This pass's own harness fell into exactly that hole before its control caught it.
+
+🥇 **A new row, and it is the one that matters on this plane:**
+[`KyaniteLabs/kinocut`](https://github.com/KyaniteLabs/kinocut) ★331, **Apache-2.0 read by bytes**
+(10,732 B), pushed 2026-12-24 — a guardrailed video-editing **MCP server wrapping ffmpeg**. It is the
+exact layer the one-flag remedy belongs in: an agent calling ffmpeg through it inherits whatever
+`-init_seg_name` that server sets, for every client, without touching the client's pipeline.
+
+🥇 Also added, licence **by bytes**: [`IntelLabs/atlas-cli`](https://github.com/IntelLabs/atlas-cli)
+★23 Apache-2.0 (11,356 B, canonical) for provenance create/manage/verify, and
+[`Jiboyu78/AIGClable`](https://github.com/Jiboyu78/AIGClable) ★0 — badge `NOASSERTION`, **bytes
+Apache-2.0** — which is where **GB 45438-2025's seven metadata keys finally became readable** after
+seven passes of this gap. See `intel/trends.md`.
+
+🔴 **The countermeasure tier is still the popular one, third appearance:**
+`guillaumemeyer/watermarks-remover` ★31,180 **MIT**, pushed 2026-12-25, against `c2pa-rs`'s ★470 —
+**66×**, the same ratio pass 149 measured on two other layers.
+
 ## 2026-12-25 (pass 149) — 🥇🥇🥇 **the same bytes are `Trusted` named `.mp4` and `type is unsupported` named `.m4s`: on this plane the label's fate is decided by a FILENAME**
 
 **Sealed `149-P1` asked whether signing AFTER packaging validates where signing BEFORE does not. It

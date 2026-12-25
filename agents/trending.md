@@ -9,6 +9,52 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 143) — 🥇🥇🥇 **the agent layer of this plane can prove what a thing IS and cannot take back permission to have made it: 6 repos reference China's mandatory labelling standard, 0 implement a withdrawal, and the one repo that answers to "revoke consent" + "likeness" is PROPRIETARY**
+
+**Census channel, declared before the numbers** (`143-R1`): `repos/{owner}/{repo}` returned **403 on
+12 of 12** repositories surfaced this pass — this session attaches two repositories and the per-repo
+API is scoped to them, while `search/code` is not scoped at all. Verification therefore ran on
+`ls-remote` (existence), `search/repositories` with a `repo:` qualifier (stars/push) and
+`raw.githubusercontent.com` (**licence read by bytes, 22 spellings, both branches**).
+**14 of 14 citations verified; 0 gone.**
+
+### What moved on this plane
+
+| Repo | Licence (bytes) | ★ | Push | Movement |
+|---|---|---|---|---|
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT** (1,100) | **44,291** | 2026-12-24 | 🥇 New to this KB. The **largest permissive repo ever placed on the provenance plane**, and it already names **GB 45438-2025** in code. |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** (11,340) | **21,801** | 2026-12-25 | New. Ships a labelling **probe**, not a policy document. |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0** (11,946) | **6,856** | 2026-12-24 | Pass 142 read **6,855**. **+1 in four days** — the inversion is stable, not a spike. |
+| [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368) | 1,091 | 2026-12-25 | New. Disclosure as an **ADR** plus an operator skill. |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523) | 1,761 | 2026-12-25 | New. The strongest labelling implementation found — **and unvendorable**. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT** (1,083) | **470** | 2026-12-24 | **Unchanged at 470★ from pass 142.** The reference implementation is still 14× smaller than the tool that strips its output. |
+| [EcosystemNetwork/loar](https://github.com/EcosystemNetwork/loar) | **MIT** (1,082) | 2 | 2026-12-25 | New. Implements consent **GRANTING** in shipped UI. 🔴 Its **101** `revoke` hits are **API keys, auth sessions and token vesting** — not likeness consent. |
+| [GodingWal/VoxTree](https://github.com/GodingWal/VoxTree) | 🔴 **PROPRIETARY** (1,188) | 0 | 2026-12-07 | New, and published as a **caution**: a 1,188-byte `LICENSE` reading "All rights reserved", sitting in MIT's byte neighbourhood. |
+
+### 🔴 The shape of the plane, stated as a ratio
+
+**6 repositories reference `GB 45438-2025`. ZERO implement a consent withdrawal.** The agent
+layer here is **overwhelmingly a DISCLOSURE layer**: it labels, probes, stamps and verifies. The
+retraction half of consent is absent from it almost entirely — which is consistent with the legal
+finding this pass made, that **no performer-specific instrument in any region contains a withdrawal
+limb** (`Trend 528`). **The code mirrors the statutes: everyone can say what a thing is; nobody can
+take it back.**
+
+### 🔴 Tokens that failed on this plane, added to the unusable list
+
+- **`"GB 45438"` as a COUNT** — reports **1,632** hits; the top-20 paths resolve to **6–8 distinct
+  repositories**. The count measures matches, the paths measure the plane.
+- **`"revoked_at" + "consent"`** — **86,091** hits, essentially all GDPR cookie-consent boilerplate.
+  Zero on-plane signal.
+- **`"consent_revocation"`** — 4,480 hits, same problem.
+- **`repos/{owner}/{repo}` as an existence check** — 403 means *unattached*, not *absent*.
+- 🥇 **`revoke` / `revocation` / `withdraw` scoped to a media repository** — they measure its
+  **authentication layer**. `repo:EcosystemNetwork/loar revoke` = **101 hits**, every path resolving
+  to API keys, sessions, secrets rotation or `TokenVesting.sol`. **`revoke` is a first-class verb in
+  auth, so any repo with a login reports fluency in revocation while implementing none for consent.**
+
+*History below is never rewritten.*
+
 ## 2026-12-25 (pass 142) — 🥇🥇🥇 **the trending channel on this plane is ranked by its own opposite: the two most-starred permissive repositories matching `c2pa` are watermark REMOVERS, at 31,156★ and 6,855★ against the reference implementation's 470★**
 
 **This pass censused the agent layer for the first time in two passes**, because `Pattern 392`

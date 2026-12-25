@@ -12569,3 +12569,82 @@ false absence for OpenCATS at pass 141. See `Pattern 407`.
 bytes, 22 of 22 answered, 0 inferred from a badge**. 2 of the 22 are COMPOSITE (9.1%). Three rows
 are published as cautions rather than recommendations, and are labelled as such. Nothing in the
 tables above is a header, an example or a placeholder.
+
+## Pass 143 (2026-12-25) — the REVOCATION plane: **every tool here can prove what a thing is, none can take back permission to have made it, and the one repo that answers to the plane's own nouns grants nothing at all**
+
+**Census channel declared first, because it changed this pass.** `repos/{owner}/{repo}` returned
+**HTTP 403 for 12 of 12** repositories surfaced by `search/code` — this session has only two
+repositories attached, and the per-repo API is scoped to them. `search/code` is **not** so scoped.
+Every row below is therefore verified on the three channels that still answer:
+**existence** by `git ls-remote`, **stars/push** by `search/repositories` with a `repo:` qualifier,
+and **licence by reading the file's bytes** over `raw.githubusercontent.com` across **22 spellings
+on both default branches**. No row's licence comes from a badge or from the API's `license` object.
+Instrument and raw output: `compose/code/p143-revocation/verify_cited.sh`, `cited_verified.tsv`.
+
+| Repo | Licence (read by bytes) | ★ | Last push | What it is on this plane |
+|---|---|---|---|---|
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT** (`LICENSE-MIT`, 1,100 B) | **44,291** | 2026-12-24 | 🥇 The largest permissive repo this KB has ever placed on the provenance plane. Generative media workstation; references **GB 45438-2025** in its API surface (`video_info/read_only.rs`). |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** (11,340 B) | **21,801** | 2026-12-25 | Video generation agent carrying a labelling **probe** (`rea_video/probe.py`) and a disclosure taxonomy — compliance built in, not bolted on. |
+| [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368 B) | 1,091 | 2026-12-25 | Carries `docs/compliance/ai-disclosure.md`, an ADR (`0079-ai-content-disclosure`) **and** an operator skill. The clearest worked example of disclosure-as-policy in the census. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT** (`LICENSE-MIT`, 1,083 B) | 470 | 2026-12-24 | The C2PA reference implementation. **470★ — unchanged from pass 142's reading**, and still two orders of magnitude below the tools that strip its output. |
+| [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0** (11,358 B) | 0 | 2026-12-01 | Source of `fcc.consent_request@1`, the vocabulary pass 143's build writes against. **11,358 B — byte-identical to pass 142's reading.** |
+| [EcosystemNetwork/loar](https://github.com/EcosystemNetwork/loar) | **MIT** (1,082 B) | 2 | 2026-12-25 | A likeness marketplace that implements consent **GRANTING** in shipped UI (`ListVoiceForSaleDialog.tsx`: `submitConsent`, `permitSale/Lease/License`, `prohibitions`). 🔴 **It does NOT implement withdrawal** — see the correction below. |
+
+### 🔴 Three rows published as CAUTIONS, not recommendations
+
+| Repo | Licence (read by bytes) | ★ | Why it is a caution |
+|---|---|---|---|
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | **AGPL-3.0** (34,523 B) | 1,761 | Implements labelling metadata (`src/lib/compliance-metadata.ts`) — and is the one **strong** implementation on the plane that Globant cannot vendor into client work. Copyleft, network clause. |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0** (11,946 B) | **6,856** | Pass 142 read this at 6,855★; it is **6,856★** today. Permissively licensed, actively maintained, and its purpose is to **destroy** the labels the rest of this table creates. |
+| [GodingWal/VoxTree](https://github.com/GodingWal/VoxTree) | 🔴 **PROPRIETARY** (`LICENSE`, 1,188 B) | 0 | **The most important row in this table.** See below. |
+
+### 🥇🥇🥇 `VoxTree` — a file named `LICENSE`, 1,188 bytes, that grants nothing
+
+`GodingWal/VoxTree` answers to this plane's own nouns (it was surfaced by
+`"revoke consent" + "likeness"`, and ships `app/terms` and `app/pilot` pages about withdrawing
+consent). It has a file called `LICENSE`. That file reads:
+
+> `Copyright (c) 2026 Goding Dak Wal / VoxTree. All rights reserved.`
+> `…proprietary and confidential… No part of the Software may be copied, modified, merged,`
+> `published, distributed, sublicensed, sold, or otherwise used…`
+
+**1,188 B sits in the immediate neighbourhood of canonical MIT** (1,082 / 1,083 / 1,100 B elsewhere
+in this very table). A byte-range heuristic — which this KB has published and relied on — puts an
+**all-rights-reserved notice** beside MIT and Apache rows. It was caught here only because this
+pass's classifier keys on the **grant verb** and returned `UNCLASSIFIED` rather than guessing.
+**An absent licence is a known unknown; a 1,188-byte `LICENSE` that forbids use is a false
+positive wearing the right filename.** See `Pattern 412`.
+
+### Two rows with NO licence file, published with the marker rather than silently
+
+| Repo | Probe | Consequence |
+|---|---|---|
+| [diamitani/contract_agent](https://github.com/diamitani/contract_agent) | 🔴 absent at **22 spellings, both branches** | Carries a `talent-likeness-release-form` questionnaire — directly on-plane and **all rights reserved** by default. Not vendorable. |
+| [creator-assertions/creator-assertions.github.io](https://github.com/creator-assertions/creator-assertions.github.io) | 🔴 absent at **22 spellings, both branches** | The CAWG site itself, carrying meeting notes dated **2026-11-30**. Consistent with `Pattern 407`: this org publishes specifications that grant no copyright licence to their own text. |
+
+**Denominator, declared and not inflated:** **14 repositories cited, 14 existence-verified by
+`ls-remote` (14/14 EXIST, 0 gone), 14 licence probes run by bytes, 12 answered, 2 absent at 22
+spellings, 0 inferred from a badge.** Three rows are published as cautions and are labelled as
+such. Nothing in the tables above is a header, an example or a placeholder.
+
+### 🔴 A correction this pass made to itself, before publishing
+
+`EcosystemNetwork/loar` was first written into the table above as *"the only repo in the census that
+implements a withdrawal control in shipped UI"*. **That was wrong, and reading the file is what
+caught it.** `ListVoiceForSaleDialog.tsx` implements consent **granting** — a three-step
+consent→pricing→submit flow calling `submitConsent` with `permitSale`, `permitLease`,
+`permitLicense` and a `prohibitions` set. The only revocation-shaped language in it is a **comment**:
+*"Consent: record an attestation revision authorizing sale/lease/license."*
+
+Probed properly, `repo:EcosystemNetwork/loar revoke` returns **101 hits** — and the paths resolve to
+**`apps/server/src/lib/apiKeys.ts`, `routes/auth.ts`, `docs/secrets-rotation.md`, `siwe.ts`,
+`TokenVesting.sol`, `wallet-auth.ts`**. 🥇 **Every one of them is API-key, session, secrets or token
+revocation. Not one is a likeness consent.** `revocation` returns 11 and `withdraw` 58, the same way.
+
+**This is the plane's own vocabulary trap, and it is the sharpest one this KB has hit:** `revoke` is
+a *first-class verb in authentication*, so any repository with an auth layer reports fluency in
+revocation while implementing none of it for consent. **A count of `revoke` in a media repository
+measures its session management.** Added to the unusable-token list.
+
+**`143-P9` is therefore CONFIRMED, not refuted: no permissive repository on this plane implements
+consent withdrawal.** The one candidate that looked like it did, did not.

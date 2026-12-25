@@ -7331,3 +7331,63 @@ is a receipt. `Pattern 405`.
 verified-MIT entrant at 7★. **Pass 142 did not re-census that layer** (the shelf forbade a new craft
 tier) and therefore **does not refresh the finding**. It stands as pass 141 left it, and the
 recommendation is unchanged: **build the record on ChurchCRM, not on a 0★ production suite.**
+
+## Pass 143 (2026-12-25) — the platform question for revocation: **the base needs no new platform, and the one thing it needs from the platform is a self-service DSR flow**
+
+Pass 142 closed on **ChurchCRM + FilmCrewCodex** as a shippable stack with `revocation` as the gap.
+Pass 143 built the revocation and can now answer what the **platform** layer has to supply.
+
+### What revocation cost on the adopted MIT base
+
+| Layer | Verified licence | What pass 143 added |
+|---|---|---|
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | MIT | **1 table (`consent_revocation_vrev`), 0 columns.** Predicted 1 table + 1 column; the status is derivable by `LEFT JOIN`. |
+| [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0**, 11,358 B | **Nothing.** `fcc.consent_request@1` already carries `revocation.how`, `revocation.effect_on_existing`, `revocation.revoked_on` and `replica_assets[].deletion_on_revocation`. **Zero invented terms** (`143-P3` HIT). |
+
+🥇 **The vocabulary was ahead of the schema, and it had been for two passes.** Pass 142 recorded
+`revocation` as "the one schema-required term with no column anywhere in the base" and ranked
+building it first. Built, it turns out the **specification needed no extension at all** — only the
+database did, and only by one table. **The cheapest debt on the shelf was the one labelled
+🥇🥇🥇.**
+
+### 🔴 The platform requirement that LATAM's statute creates, and no other region's does
+
+Brazil's **LGPD Art. 8 §5** requires revocation by **"procedimento gratuito e facilitado"** — a free
+and facilitated procedure. **This is a platform requirement with statutory force**, and it is the
+only place in this plane's law where the *interface* is regulated rather than the right:
+
+- A withdrawal behind a **support ticket**, an email to legal, or a countersigned form is
+  **non-compliant in Brazil** in a way it is not in the EU, which grants the right without
+  specifying the route.
+- ChurchCRM supplies the member-facing self-service surface this needs. **That is now the strongest
+  argument for the ChurchCRM choice** — stronger than the field overlap pass 141 chose it for.
+- **Design against Brazil and every other region is satisfied by construction.** No region asks for
+  more than Brazil does on procedure.
+
+### What NO platform on this plane supplies
+
+🔴 **A consent withdrawal, at all.** `143-P9` CONFIRMED: **no permissive repository on this plane
+implements one.** The nearest candidate, `EcosystemNetwork/loar` (MIT), implements consent
+**granting**; its 101 `revoke` hits are API keys and sessions. See `agents/top.md`.
+
+🔴 **A status/revocation channel.** Pass 143's build needed a **signed status list** — a second
+artefact a verifier consults, with a freshness rule — because a revoked consent cannot invalidate an
+already-signed export from inside that export's own bytes (`Trend 530`). **No vertical platform
+censused across 143 passes ships one**, and neither C2PA's reference implementation nor the CAWG
+assertions define one for consent. **It is 244 B of signed JSON in this build**; it is also a
+**service** with an availability obligation, and that is a line item, not a schema change.
+
+### Still no permissive production-planning platform (`141-G3`, third pass)
+
+`141-G3` recorded that the `call sheet` layer has **no permissive platform**, with the only
+verified-MIT entrant at 7★. **Pass 143 did not re-census that layer** — the shelf forbade a new
+craft tier for a third pass — and therefore **does not refresh the finding**. It stands as pass 141
+left it. The recommendation is unchanged: **build the record on ChurchCRM, not on a 0★ production
+suite.**
+
+### 🔴 A caution about one platform-shaped repo in this pass's census
+
+[GodingWal/VoxTree](https://github.com/GodingWal/VoxTree) presents as a voice-likeness platform with
+consent-withdrawal pages, and is **proprietary** — a 1,188-byte `LICENSE` reading *"All rights
+reserved… proprietary and confidential"*. It is **not a base to build on** and appears here only so
+that a future pass does not rediscover it as a candidate. See `agents/top.md` and `Pattern 412`.

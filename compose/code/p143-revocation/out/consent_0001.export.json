@@ -1,0 +1,33 @@
+{
+  "consent_request": {
+    "evidence_ref": "SAG-AFTRA 2026 TV/Theatrical, Schedule X (general background)",
+    "identity": "bg-performer-0142",
+    "likeness_kinds": [
+      "face",
+      "body"
+    ],
+    "request_id": "CNSQ-EXAMPLE-FEATURE-D14-0001",
+    "revocation": {
+      "effect_on_existing": "unspecified",
+      "how": "written notice to production"
+    },
+    "schema": "fcc.consent_request@1",
+    "status": "active",
+    "territories": [
+      "worldwide"
+    ],
+    "training": "not-permitted",
+    "valid_from": "2026-12-25",
+    "valid_until": "2027-12-25"
+  },
+  "revocation_check": {
+    "consent_id": "CNSQ-EXAMPLE-FEATURE-D14-0001",
+    "note": "A verifier MUST consult the status list. This export cannot answer the revocation question from its own bytes.",
+    "status_at_signing": "active",
+    "status_list": "consent_status_list.json"
+  },
+  "signer": {
+    "note": "Attests this export's INTEGRITY. Never the performer's consent.",
+    "signed_at": "2026-12-25T15:40:00+00:00"
+  }
+}

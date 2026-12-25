@@ -30080,3 +30080,172 @@ expressible today even where no law compels it.**
   audiovisual figuração rate**), `139-G8`, `136-G1`, `138-G5`. **`G66-7` remains DISCHARGED** —
   pass 142 is the second consecutive pass with a running artefact, and the artefact is committed at
   `compose/code/p142-evidence-export/out/`.
+
+## Opportunities by region — pass 143 (2026-12-25): the consent-WITHDRAWAL plane, **the first plane in this KB where the right exists in three of four regions and is a performer's right in NONE of them — in every case it is a DATA SUBJECT's right, which moves the build to a different legal department and a different budget**
+
+### 🥇🥇🥇 The structural finding that places every region
+
+This KB has spent four passes on performer consent and assumed, without checking, that the right to
+withdraw lives where the right to consent lives. It does not. Pass 143 read the withdrawal limb of
+each region's instrument and found a clean split:
+
+| Instrument type | Has a withdrawal limb? |
+|---|---|
+| **Performer / likeness instruments** — California AB 2602 & AB 1836, SAG-AFTRA 2026 TV/Theatrical, EU AI Act Art. 50, China's GB 45438-2025 | 🔴 **NO — not one of them** |
+| **Data-protection instruments** — GDPR Art. 7(3), Brazil's LGPD Art. 8 §5 / Art. 18 IX, China's PIPL | ✅ **YES — in all three regions that have one** |
+
+**The commercial consequence is concrete and inverts the usual pitch.** A studio asking for "a
+consent system" is asking for an entertainment-contract artefact. A performer asking to withdraw is
+exercising a **data-protection** right, with a data-protection regulator, a statutory response clock
+and a statutory procedure. **The buyer of the consent record and the enforcer of the revocation are
+not in the same department, and in three of four regions they are not even under the same statute.**
+Build the record so the withdrawal path is a DSR path, or it will be rebuilt later under audit.
+
+### North America
+
+🔴 **The region with the most performer-specific law has the weakest withdrawal right of the four.**
+
+- **No federal statute is in force.** The **NO FAKES Act of 2026 (S. 8915)** was reported favourably
+  by Senate Judiciary on **2026-06-18** and a unanimous-consent request was **objected to on
+  2026-11-17**. It has passed neither chamber. 🔴 Sources disagree on bill number and objection
+  date; both are recorded here as reported and neither was read in the primary.
+- **The one federal rule operating** is the **TAKE IT DOWN Act**, whose platform takedown duties
+  took effect **2026-05-19** — and it covers non-consensual intimate imagery, not performance.
+- **California AB 2602** (Labor Code §927) makes a digital-replica clause unenforceable, but only
+  where **all three** conditions hold: the replica replaces in-person work, the uses are not
+  reasonably described, **and** the performer had neither negotiating counsel nor a union contract
+  expressly covering replicas. It voids **the clause**, not the consent, and commentary disagrees
+  on whether it creates any private remedy at all.
+- **AB 1836** (deceased personalities, effective 2026-01-01) carries liability of the greater of
+  **$10,000 or actual damages** — the only published number on this limb in the region.
+- **SAG-AFTRA 2026 TV/Theatrical** was ratified **2026-06-05 (91.42% in favour)**. Its replica terms
+  tighten consent — dubbing into another language requires consent for pictures starting principal
+  photography **on or after 2027-07-01** — but 🔴 **no general right to withdraw was found in the
+  summary.** The union *encourages members to negotiate* termination rights. **An encouraged
+  contract term is not a right.**
+- 🥇 The one real withdrawal-shaped limb in the region is **narrow and conditional**: the
+  **Interactive Media Agreement (July 2025)** lets performers **suspend** consent to generation of
+  new material **during a strike**.
+
+**Opportunity.** Sell the **evidence** layer, not the compliance layer: AB 2602's three conditions
+are *evidentiary* (was counsel present? were uses described?), and a voucher that records them
+contemporaneously is worth more than one that records a signature. 🔴 **Do not sell a "right to
+withdraw" into this region** — it does not exist in statute, and promising it oversells the law.
+
+### EMEA
+
+✅ **The strongest withdrawal right of the four regions, and it is not in the AI Act.**
+
+- **GDPR Art. 7(3)**: consent may be withdrawn **at any time**, and practitioner analysis treats this
+  as **non-waivable** — a contract cannot make a likeness licence "irrevocable", nor condition
+  withdrawal on repayment. For a plane whose standard contract language is *irrevocable, perpetual,
+  worldwide*, that is the single most commercially significant sentence in this file.
+- **Art. 17(1)(b)** erasure follows withdrawal; **Art. 9** applies where voice or face is processed
+  for identification, requiring **explicit** consent.
+- 🔴 **The hard limit, stated because it is the product boundary:** withdrawal **does not undo
+  training**. **CNIL guidance (reportedly updated 2026-01-05)** accepts **output filtering** as an
+  alternative where retraining is disproportionate. **The remedy is a filter, not a forgetting** —
+  which is exactly what pass 143's build models (a status list consulted at verification, not a
+  retraction of what was signed).
+- **EU AI Act Art. 50** transparency duties applied from **2026-08-02**, with marking for systems
+  already on the market deferred to **2026-12-02**; Commission guidelines published **2026-07-20**
+  allow artistic and fictional works to disclose in a manner that does not hamper enjoyment of the
+  work. The **"nudifier" prohibition** takes effect **2026-12-02**. 🔴 **Art. 50 requires audience
+  NOTICE, not performer CONSENT** — a distinction this KB had blurred.
+
+**Opportunity.** The richest engagement on the plane: a withdrawal path that is a **DSR workflow**
+with an output-filter fallback, built on permissive bases. This is the only region where the right
+is strong enough that failing to implement it is a regulatory exposure rather than a contract risk.
+
+### APAC
+
+✅ **The only region ENFORCING a labelling duty with published counts — and its labelling
+instrument contains no withdrawal limb at all.**
+
+- 🥇 **Debt 2 is discharged: the standard has an identifier.** China's mandatory national standard
+  is **GB 45438-2025**, in force with the Labelling Measures since **2025-09-01**, issued jointly by
+  **CAC, MIIT, MPS and NRTA**. 🔴 **It is `GB`, not `GB/T`** — pass 142 predicted a "`GB/T`-style
+  identifier", and the distinction is the substance: **`GB` is the MANDATORY series and `GB/T` the
+  RECOMMENDED one.** Predicting the recommended series for a duty that is being enforced would have
+  understated it exactly.
+- **The mechanism is implementable and specific:** explicit (human-perceptible) labels **and**
+  implicit metadata labels, with the metadata field named **`AIGC`** carrying **seven keys fixed by
+  Annex E** of the standard. Platforms must **read** that metadata and flag suspected AI content;
+  app stores must check labelling; **labels may not be removed or forged**.
+- **Enforcement is live**: the CAC named **three ByteDance products** on **2026-04-28**; the
+  *Qinglang* campaign's second phase targets AI misinformation and impersonation. 🔴 Enforcement
+  counts remain **single-channel** via secondary sources (`142-G9` stands, unresolved).
+- **Interim Measures for Anthropomorphic AI Interactive Services** were promulgated **2026-04-10**,
+  in force **2026-07-15**. 🔴 Sourced to Wikipedia only; flagged, not relied on.
+- **Withdrawal** in this region comes from **PIPL**, not from the labelling regime. 🔴 **No
+  withdrawal, deletion or likeness-consent limb was found in GB 45438-2025 itself**, across two
+  searches. The labelling duty is owed to the **audience**; the withdrawal right is owed to the
+  **data subject**; nothing joins them.
+- 🔴 **`www.cac.gov.cn` and `www.sac.gov.cn` DO NOT RESOLVE** from this environment (probed at seal).
+  No primary text was read. Everything above is secondary.
+
+**Opportunity.** The **largest enforced market on this plane**, and **the only region where the duty
+is machine-checkable**: `AIGC` + Annex E's seven keys is a conformance test, not a policy. A
+labelling conformance checker is a shippable product here — and pass 143's census found
+**permissive repos that already reference the standard** (`storytold/artcraft` at 44,291★,
+`JuneYaooo/rea-video` at 21,801★), which closes `142-G6`'s "no repository implements it".
+
+### LATAM
+
+✅ **The procedurally strongest withdrawal right of all four regions — and the only region whose
+legislature has proposed making consent itself unavailable.**
+
+- **Brazil's LGPD** grants revocation **"a qualquer momento, por procedimento gratuito e
+  facilitado"** (**Art. 8 §5**, with **Art. 18 IX**). 🥇 **No other region's instrument specifies the
+  PROCEDURE.** EMEA grants the right; Brazil grants the right **and** forbids you from making it
+  expensive or difficult to exercise. **That is a UX requirement with statutory force**, and it
+  lands directly on the product: a withdrawal flow behind a support ticket is non-compliant in
+  Brazil in a way it is not in the EU.
+- Its limit mirrors EMEA's: revocation takes effect for **new** uses, and processing already carried
+  out remains valid until erasure is requested. **Image and voice are personal data where they
+  identify a natural person (Art. 5 I)** — 🔴 though the LGPD **never uses the word "voz"**, so the
+  protection is by identification, not by enumeration.
+- 🥇 **`PL 4041/2025` is the most radical instrument on this plane in any region**: it would bar
+  assignment of a **dubbing artist's** voice, image or biometric data to AI systems that fully
+  replace human work **even with consent given under the LGPD**. 🔴 Reported status **2026-12-07:
+  "aguardando parecer do relator"** — source is a blog, **not** the Câmara's own record.
+  **Where every other region debates how consent is obtained, Brazil debates whether it can be
+  given at all** — and the dubbing craft is where it does so, which is precisely the craft tier
+  passes 137–139 censused.
+- **`PL 2338/2023`** passed the Senate with training-and-remuneration provisions and **remains
+  pending before Congress**. 🔴 `142-G7` **stands**: its text was still not read this pass.
+- **Colombia** has the region's operative criminal rules: **Law 2502 of 2025** defines deepfakes to
+  cover AI-altered photo, video, image and audio, and **Laws 2502/2025 + 2573/2026** strengthen
+  impersonation protection — 🔴 **without establishing remuneration** for training use. A general AI
+  bill (**Bill 025 of 2026**) is pending. Its **Constitutional Court** heard a 2026 action over
+  allegedly AI-manipulated material on Facebook and TikTok seeking removal and account measures —
+  **the region's platform-liability frontier.**
+- **Chile** remains the region's gap: its 2023 bill would require disclosure where AI content
+  noticeably resembles real people, but 🔴 **nothing AI-specific is in force**; liability runs
+  through IP law, civil liability and constitutional *recurso de protección*.
+- `141-G6` is therefore **discharged**: both Colombia and Chile were probed, and **Colombia
+  returns an instrument** while Chile returns a bill. `143-P9`'s ≥1-of-2 threshold is met.
+
+**Opportunity.** Build the withdrawal flow **to Brazil's procedural standard** — free, easy,
+self-service, logged — and it satisfies every other region by construction, because no other region
+asks for more than the right itself. 🥇 **Brazil is the binding constraint and therefore the right
+place to design against.** Then watch `PL 4041/2025`: if it passes, **the dubbing engagement stops
+being a consent problem and becomes a staffing prohibition**, and no consent artefact saves it.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`143-G1`** — **Google's Credentio is on `googlesource.com`, not GitHub.** Every census channel
+  this KB runs is blind to non-GitHub forges by construction. Its licence is **unverified**.
+- **`143-G2`** — **No primary legal text was read this pass, in any region.** `c2pa.org`,
+  `spec.c2pa.org`, `eur-lex.europa.eu`, `www.sagaftra.org`, `www.cac.gov.cn` and `www.sac.gov.cn`
+  all **fail DNS** here. Every instrument above is secondary. **41st consecutive pass for eur-lex.**
+- **`143-G3`** — **GB 45438-2025's Annex E is cited, not read.** The seven `AIGC` keys are the one
+  machine-checkable artefact on this plane and this KB still does not know their names.
+  **This is the cheapest high-value probe available to pass 144.**
+- **`143-G4`** — **India, Japan, Korea and Australia were not probed** on the withdrawal limb.
+  "APAC" above is **China**. Calling it APAC would be the bucket error this KB's own region
+  vocabulary exists to prevent.
+- **`143-G5`** — **Africa and the Middle East were not probed at all.** "EMEA" above is **EU/UK**.
+  Same error, same correction: it is not EMEA coverage, and saying so is the only honest option.
+- **`142-G9` stands** — China's enforcement counts remain single-channel.
+- **`142-G7` stands** — `PL 2338/2023`'s text remains unread; only its status is sourced.

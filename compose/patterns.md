@@ -20762,3 +20762,122 @@ prevent. **It passed on the happy path and failed the instant a negative control
 5. 🔴 **Keep the money out.** The voucher stores a rate **basis** and an effective **date** and not
    one currency amount (pass 141), which is why the same assertions survive a rate change and why
    the artefact can cross all four regions, where the unit differs in every one.
+
+## Pattern 410 — The revocable consent record: one table, zero columns, two signed artefacts
+
+**Problem.** A signed consent export (`Pattern 404`, pass 142) is permanent. A consent that cannot
+be withdrawn is a receipt, and in three of four regions the right to withdraw is statutory.
+
+**Recipe, built and transcripted in `compose/code/p143-revocation/`.**
+
+1. **Base:** [`ChurchCRM/CRM`](https://github.com/ChurchCRM/CRM) (MIT) carrying the pass-141 voucher
+   (6 columns + `voucher_bump_vbmp`) and pass-142's `vasg_ScanNoticeAt`.
+2. **Add exactly one table.** `consent_revocation_vrev` — one row per withdrawal **event**, because
+   withdrawal can be partial, superseded, and carries its own date, author and effect. Constrain the
+   domains in DDL, do not validate in application code:
+   - `vrev_Channel CHECK IN ('written','portal','union','court')`
+   - `vrev_Scope CHECK IN ('all','replica_only','stills_only')`
+   - `vrev_EffectExisting CHECK IN ('withdraw_future_only','delete_existing','unspecified')`
+   - `FOREIGN KEY (vrev_vasg_ID) REFERENCES volunteer_assignment_vasg(vasg_ID)`
+3. **Add zero columns.** Derive status; do not store it:
+   ```sql
+   SELECT a.vasg_ID,
+          CASE WHEN r.n IS NULL OR r.n = 0 THEN 'active' ELSE 'revoked' END AS status
+     FROM volunteer_assignment_vasg a
+     LEFT JOIN (SELECT vrev_vasg_ID, COUNT(*) n FROM consent_revocation_vrev
+                 WHERE vrev_Scope IN ('all','replica_only') GROUP BY vrev_vasg_ID) r
+       ON r.vrev_vasg_ID = a.vasg_ID;
+   ```
+   A stored status column is a second place for the answer to be wrong.
+4. **Speak the existing vocabulary.** [`Michael2701/FilmCrewCodex`](https://github.com/Michael2701/FilmCrewCodex)
+   (Apache-2.0, 11,358 B) `fcc.consent_request@1` already defines `revocation.how`,
+   `revocation.effect_on_existing`, `revocation.revoked_on` and
+   `replica_assets[].deletion_on_revocation`. **Invent nothing.**
+5. **Emit TWO signed artefacts, not one** — see `Pattern 411`, which is the part that is easy to get
+   wrong and expensive to retrofit.
+
+**Measured cost:** **1 table, 0 columns, 0 invented vocabulary terms** on an adopted MIT base.
+
+---
+
+## Pattern 411 — Revocation needs a status list, and that makes the export non-self-contained
+
+**Problem.** Revoking a consent must invalidate an export that was already signed and already
+handed over — **without re-signing history**, which is impossible for artefacts in third-party hands.
+
+**Why the obvious approach fails.** Put `status: "active"` in the signed payload and the bytes stay
+correctly signed forever. Nothing inside the file is wrong; the file just cannot know that the
+answer changed. **Signature validity and consent validity are different predicates.**
+
+**Recipe.**
+
+1. The export commits to where it may be contradicted — a `revocation_check` object carrying
+   `consent_id`, the `status_list` name, and `status_at_signing`.
+2. Publish a **separately signed** `consent_status_list` (schema, `as_of`, and a `revoked[]` array of
+   `{consent_id, revoked_on, scope, effect_on_existing, deletion_due}`). **244 B in this build.**
+3. The verifier answers **three** verdicts, never two:
+   - `TAMPERED` — export signature fails, **or the status list's signature fails**
+   - `REVOKED` — export signature valid, consent present on the list
+   - `VALID` — export signature valid, consent absent from a list that itself verifies
+4. **Sign the status list.** An unauthenticated revocation channel is a channel an adversary
+   silences by substituting an empty list. In this build, a forged empty list returns `TAMPERED`.
+
+**🔴 State the cost in the proposal.** This is certificate revocation (CRL/OCSP) arriving in media
+provenance. **Offline verification survives** — both artefacts are files, no network required — but
+**self-contained verification does not.** An export handed over alone cannot be revocation-checked,
+by construction. Budget the status list as a **service with an availability obligation**, not as a
+schema change.
+
+---
+
+## Pattern 412 — Classify a licence by its GRANT VERB, never by its byte count
+
+**Problem.** This KB has used licence file size as an identity signal. Pass 143 read a **1,188-byte
+file named `LICENSE`** that states *"All rights reserved… proprietary and confidential… No part of
+the Software may be copied, modified… or otherwise used"* — sitting among canonical MIT files
+measured at **1,082 / 1,083 / 1,100 B** in the same run.
+
+**Recipe.**
+
+1. Fetch across **22 spellings on both default branches**. Include the **British `LICENCE`** — a
+   15,423★ MIT repository (`Zulko/moviepy`) sat in a "no licence file" bucket for a whole pass
+   because the probe only spelled it in American English. Include lowercase `license.txt`.
+2. **Collapse whitespace before matching:** `tr -s '[:space:]' ' '`. The GitHub MIT template breaks
+   `to deal in the Software without restriction` across a line at column 76, so a line-wise `grep`
+   returns **zero on genuine canonical MIT**.
+3. Match the **grant verb**, in this order: `to deal in the Software without restriction` → MIT;
+   `Apache License` + `Version 2.0` → Apache-2.0; `GNU AFFERO` → AGPL (**check AFFERO before
+   GENERAL**, or AGPL reports as GPL); `GNU LESSER` → LGPL; `GNU GENERAL PUBLIC` → GPL;
+   `Mozilla Public License` → MPL-2.0; `Redistribution and use in source and binary` → BSD.
+4. **Emit `UNCLASSIFIED` rather than guessing.** This is the whole value of the pattern: `VoxTree`
+   was caught because no grant verb matched, not because 1,188 was out of range.
+5. **Never read a licence from a badge, a README, or the API's `license` object.** A README-only
+   licence has been **copyleft every time** this KB has found one (AGPLv3, LGPL-2.1, GPLv3 — 3 of 3).
+
+**Instrument:** `compose/code/p143-revocation/verify_cited.sh`. **14 of 14 citations verified.**
+
+---
+
+## Pattern 413 — Measure credential survival with a `-c copy` control, or measure nothing
+
+**Problem.** "Transcoding strips provenance" is the industry shorthand and it is **wrong in its
+mechanism**, which means pipelines are hardened against the wrong failure.
+
+**Recipe (runs with `ffmpeg` alone; no C2PA tooling required).**
+
+1. **Assert the credential is present before measuring whether it survives.** MP4 accepts only a
+   restricted tag set and silently drops freeform `-metadata`; either use Matroska or
+   `-movflags use_metadata_tags`. **Normalise tag keys to lower case** — Matroska uppercases them on
+   write, and a case-sensitive membership test reads a present tag as absent.
+2. Measure **two limbs separately**: the **manifest's presence** (`ffprobe -show_entries
+   format_tags`) and the **asset hash** — `ffmpeg -f rawvideo -pix_fmt rgb24 -` piped to SHA-256,
+   which is what a content binding is computed over.
+3. Run four operations: re-encode, resize, **`-c copy` (the control)**, and `-map_metadata -1`.
+4. A real credential is valid only if **both** limbs hold.
+
+**Measured result:** re-encode and resize **KEEP the metadata and BREAK the hash**. `-c copy` keeps
+both. `-map_metadata -1` drops the tag and keeps the hash.
+
+**🥇 The consequence for a delivery pipeline:** the dangerous artefact is **a credential that is
+present and wrong**, not one that is missing. A verifier that checks only for presence reports
+**success** on a re-encoded asset. **Check the binding, not the box.**

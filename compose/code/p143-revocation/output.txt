@@ -1,0 +1,163 @@
+### build_revocation.py
+
+==============================================================================
+STEP 0 — environment, stated before anything is claimed
+==============================================================================
+  c2patool     ABSENT
+  exiftool     ABSENT
+  => as at pass 142: no C2PA validator sees anything below.
+     The revocation built here is expressed in C2PA/CAWG VOCABULARY only.
+
+==============================================================================
+STEP 1 — 143-P3: does the vocabulary already carry revocation?
+==============================================================================
+  `revocation` is a REQUIRED term of fcc.consent_request@1 : True
+  its sub-terms          : ['how', 'effect_on_existing', 'revoked_on']
+  of which required      : ['how', 'effect_on_existing']
+  replica_assets[] carries: True  -> `deletion_on_revocation`
+
+  terms this build must INVENT: NONE
+  143-P3 -> HIT: the vocabulary already carries every term needed.
+
+==============================================================================
+STEP 2 — 143-P1: what does revocation actually COST in DDL?
+==============================================================================
+  new tables : ['consent_revocation_vrev']  -> 1
+  status DERIVED from the table alone, no new column: (1, 'active')
+  columns added so far: 19 -> 19
+
+  🔴 143-P1 MEASURED: the predicted status COLUMN is DERIVABLE from the
+     table by LEFT JOIN. Adding it would be a DENORMALISATION, not a
+     requirement. Revocation costs 1 TABLE + 0 COLUMNS.
+     The prediction said 1 table + 1 column -> REFUTED, in the CHEAP direction.
+
+==============================================================================
+STEP 3 — issue the export while the consent is ACTIVE, and sign it
+==============================================================================
+  payload   : 835 B canonical JSON
+  signature : 64 B Ed25519
+  status at signing: active
+  ✅ signed while ACTIVE. Nothing below re-signs this file.
+
+==============================================================================
+STEP 4 — 143-P2: REVOKE the consent. Nothing is re-signed.
+==============================================================================
+  revocation rows : 1
+  status at signing : active
+  status now        : revoked
+  status list : 244 B, signed (64 B)
+  ✅ the EXPORT was not touched. Its bytes and signature are unchanged.
+
+==============================================================================
+STEP 5 — 143-P10: did revocation change the SCOPE fields?
+==============================================================================
+  territories  : ['worldwide']  (unchanged)
+  valid_until  : 2027-12-25  (unchanged)
+  The revocation row carries its OWN date and effect. Withdrawal did not
+  narrow the territory or shorten the term -- it is a DIFFERENT AXIS.
+  143-P10 -> HIT (and the new table is therefore not avoidable by
+  expressing revocation as a scope narrowing).
+
+==============================================================================
+VERDICT
+==============================================================================
+  143-P1  revocation DDL cost          : 1 table + 0 columns  -> REFUTED (predicted 1+1; the column is derivable)
+  143-P3  invented vocabulary terms    : 0 -> HIT
+  143-P2  revoked without re-signing   : yes — export bytes untouched,
+          contradiction carried by a SECOND signed artefact
+  143-P10 scope fields unchanged       : HIT
+
+  written to: /tmp/media-kb/compose/code/p143-revocation/out
+
+### verify_revocation.py
+==============================================================================
+INDEPENDENT VERIFIER — reads out/ only. No DB. No network. No C2PA tooling.
+==============================================================================
+
+[A] export as shipped, against the CURRENT status list
+    verdict : REVOKED
+    reason  : signature INTACT, but consent CNSQ-EXAMPLE-FEATURE-D14-0001 was revoked on 2026-12-25 (scope=all, effect_on_existing=delete_existing, deletion_due=2027-01-24)
+
+[B] same export, against an UNSIGNED/forged empty status list
+    verdict : TAMPERED
+    reason  : STATUS LIST signature does not verify
+
+[C] export with ONE letter of `territories` flipped
+    verdict : TAMPERED
+    reason  : export signature does not verify: the bytes were altered
+
+==============================================================================
+143-P5 — are tamper and revocation DISTINGUISHABLE?
+==============================================================================
+  verdicts: {'A': 'REVOKED', 'B': 'TAMPERED', 'C': 'TAMPERED'}
+  -> HIT: a revoked-but-intact export reports REVOKED; a mutated one reports TAMPERED.
+
+==============================================================================
+🔴 THE COST, stated plainly — this is what pass 143 actually found
+==============================================================================
+  Pass 142 closed with: "verified from the files on disk, with the PUBLIC KEY
+  ALONE, offline." That sentence is true of an UNREVOCABLE consent and false of a
+  revocable one.
+
+  Case [B] is the proof. The export's own bytes still say `status: active`, and
+  they are correctly signed. Nothing inside the file is wrong. The file simply
+  cannot answer the question, because the answer changed after it was written.
+
+  A revocable consent therefore needs TWO signed artefacts and a freshness rule,
+  which is certificate-revocation semantics (CRL/OCSP) arriving by the same logic
+  in a different industry. Offline verification SURVIVES -- the status list is
+  itself signed and needs no network -- but self-contained verification does not.
+
+  An export that is handed over ALONE is, by construction, an export whose
+  revocation status cannot be checked. That is a product boundary, not a bug,
+  and it belongs in any proposal that promises a performer a right to withdraw.
+
+### manifest_survival.py (v3)
+
+==============================================================================
+STEP 0 — the tool, named and versioned
+==============================================================================
+  ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  c2patool: ABSENT -> no JUMBF box is written. See the limit above.
+  credential to carry: 835 B (pass 143's signed export)
+
+==============================================================================
+STEP 1 — make an asset and EMBED the credential in its metadata
+==============================================================================
+  mp4 + -movflags use_metadata_tags carries the tag: YES
+  wrote asset_signed.mkv  (11371 B)
+  metadata keys present : ['c2pa_claim_generator', 'content_credential', 'encoder']
+  credential in metadata: YES
+  asset (pixel) hash    : 01fcb17798804c7b1e3101b6…  over 6912000 B of decoded frames
+
+==============================================================================
+STEP 2 — the operations a normal post pipeline performs
+==============================================================================
+  operation                        cred?   pixels?   file bytes
+  -------------------------------- ------- --------- ----------
+  re-encode (libx264 crf 28)       KEPT    CHANGED   9287
+  resize to 160x120                KEPT    CHANGED   7895
+  remux, -c copy (CONTROL)         KEPT    SAME      11379
+  remux + -map_metadata -1         LOST    SAME      11067
+
+==============================================================================
+VERDICT — 143-P4
+==============================================================================
+  A real C2PA credential is valid only if BOTH limbs hold:
+  the manifest must be PRESENT and the asset hash must MATCH.
+
+  re-encode (libx264 crf 28)       -> credential would be INVALID  (manifest kept; hash broken)
+  resize to 160x120                -> credential would be INVALID  (manifest kept; hash broken)
+  remux, -c copy (CONTROL)         -> credential would be VALID  (manifest kept; hash matches)
+  remux + -map_metadata -1         -> credential would be INVALID  (manifest lost; hash matches)
+
+  🔴 The decisive limb is the HASH, not the metadata.
+     re-encode : metadata KEPT, pixels CHANGED
+     resize    : metadata KEPT, pixels CHANGED
+     CONTROL   : metadata KEPT, pixels SAME
+
+  143-P4 -> HIT: the credential does NOT survive a re-encode.
+
+  🥇 And the control is what makes this a measurement rather than an
+     assertion: `-c copy` keeps BOTH limbs, so the failure above is
+     caused by RE-ENCODING and not by ffmpeg merely touching the file.

@@ -1,0 +1,1 @@
+{"as_of":"2026-12-25T15:45:00+00:00","revoked":[{"consent_id":"CNSQ-EXAMPLE-FEATURE-D14-0001","deletion_due":"2027-01-24","effect_on_existing":"delete_existing","revoked_on":"2026-12-25","scope":"all"}],"schema":"fcc.consent_status_list@local"}

@@ -10,6 +10,50 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 143) — 🥇🥇🥇 **a second C2PA reference implementation landed this year and it is NOT ON GITHUB, so every census channel this KB runs is blind to it by construction**
+
+This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.
+
+### The infrastructure finding of this pass
+
+**Google published `Credentio`**, a C++ library for generating and validating Content Credentials,
+at **`mediaprovenance.googlesource.com/credentio`**. Its README states *"This is not an officially
+supported Google product."*
+
+🔴 **It is not a GitHub repository.** `search/code`, `search/repositories`, `ls-remote` against
+github.com and `raw.githubusercontent.com` **all miss it by construction** — not by ranking, not by
+tokenisation, but because the forge is a different host. **Its licence was NOT read by bytes** and it
+is recorded as **located, unverified**, not as a catalogued row.
+**`143-G1`: a non-GitHub forge is a census blind spot, not an absence.** This KB has 143 passes of
+"the plane has one reference implementation at 470★" behind it; that sentence was a statement about
+**GitHub**, and it was never qualified as one.
+
+### Verified infrastructure rows this pass
+
+| Repo | Licence (read by bytes) | ★ | Push | Note |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT** (`LICENSE-MIT`, 1,083 B) | **470** | 2026-12-24 | The GitHub reference implementation. `c2patool` releases ran to **0.26.65 (2026-06-09)**. |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT** (`LICENSE-MIT`, 1,100 B) | **44,291** | 2026-12-24 | Generative media workstation referencing **GB 45438-2025** in its API surface. |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** (11,340 B) | **21,801** | 2026-12-25 | Labelling probe + disclosure taxonomy. |
+| [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368 B) | 1,091 | 2026-12-25 | Disclosure ADR + compliance docs + operator skill. |
+| [Zulko/moviepy](https://github.com/Zulko/moviepy) | **MIT** (`LICENCE.txt`, 1,071 B) | **15,423** | 2026-08-26 | 🥇 **Recovered from pass 142's "no licence file" bucket** — the file is there, spelled the **British** way. |
+| [WordPress/WordPress](https://github.com/WordPress/WordPress) | **GPL** (`license.txt`, 19,903 B) | 21,604 | 2026-12-25 | Also recovered: lowercase `license.txt`. |
+| [kelkalot/every-ai-policy-ever](https://github.com/kelkalot/every-ai-policy-ever) | **CC** (19,087 B) | 1 | 2026-10-19 | Carries `records/cn-gb-45438-2025.html` — a policy corpus, not an implementation. |
+| [creator-assertions/creator-assertions.github.io](https://github.com/creator-assertions/creator-assertions.github.io) | 🔴 **NO LICENCE FILE** (22 spellings, both branches) | 0 | 2026-12-14 | The CAWG site, with meeting notes dated **2026-11-30**. Consistent with `Pattern 407`. |
+
+### 🔴 The environment limits that shape every row above
+
+- **`repos/{owner}/{repo}` is SCOPED to this session's attached repositories** and returned **403 on
+  12 of 12** repos surfaced by `search/code`. `search/*`, `ls-remote` and `raw` are **unscoped**.
+  **A 403 there is not evidence about the repository** (`143-R1`, `Trend 535`).
+- **NO_DNS, probed once at seal and not counted against:** `c2pa.org`, `spec.c2pa.org`,
+  `eur-lex.europa.eu` (**41st pass**), `www.sagaftra.org`, `www.cac.gov.cn`, `www.sac.gov.cn`.
+- **`c2patool` ABSENT**, `exiftool` **ABSENT**, `sqlite3` CLI **ABSENT** (module present).
+  🥇 **`ffmpeg` 6.1.1 PRESENT** — which is what made `Pattern 413` runnable after four passes of
+  the manifest-survival debt sitting on the shelf unexecuted.
+
+*History below is never rewritten.*
+
 ## 2026-12-25 (pass 142) — 🥇🥇🥇 **the infrastructure under this plane is ONE reference implementation at 470★ and three specification repos that grant no copyright licence to their own text**
 
 | Repo | Licence file, read by bytes | Bytes | Stars | What it is |

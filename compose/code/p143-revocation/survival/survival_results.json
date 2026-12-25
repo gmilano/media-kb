@@ -1,0 +1,22 @@
+[
+  {
+    "operation": "re-encode (libx264 crf 28)",
+    "credential_kept": true,
+    "pixel_hash_same": false
+  },
+  {
+    "operation": "resize to 160x120",
+    "credential_kept": true,
+    "pixel_hash_same": false
+  },
+  {
+    "operation": "remux, -c copy (CONTROL)",
+    "credential_kept": true,
+    "pixel_hash_same": true
+  },
+  {
+    "operation": "remux + -map_metadata -1",
+    "credential_kept": false,
+    "pixel_hash_same": true
+  }
+]

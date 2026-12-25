@@ -13752,3 +13752,91 @@ The `primary` column was re-derived for all 35 GPL-family rows with **v5**, and 
 including **`audacity/audacity`**, which v4 reported as **AGPL-3.0** and which is **GPL**. The table
 above is the **corrected** distribution; the raw v4 run, the v5 re-derivation and the row-by-row diff
 are all committed (`split_report_v4.tsv`, `gpl_family_v5.tsv`, `v4_v5_diff.tsv`).
+
+## Pass 143 (2026-12-25) — the substrate under revocation: **the withdrawal right exists in three of four regions and in none of them is it a performer's right, so the plumbing is DATA-PROTECTION plumbing and not entertainment plumbing**
+
+Pass 143 took the shelf's debt 1 (`revocation` as a product) and built it. The foundational
+question that build forced is **what layer a withdrawal actually lives in** — and the answer
+relocates this whole plane.
+
+### The foundations actually used by this pass's build
+
+| Repo | Licence (read by bytes) | ★ | Role in the build |
+|---|---|---|---|
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | MIT | 1,029 | The adopted MIT base the voucher and now the revocation table sit on (carried from pass 141, not re-censused this pass). |
+| [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0** (11,358 B) | 0 | Supplies `fcc.consent_request@1`. **Its `revocation` term is REQUIRED and already carries `how`, `effect_on_existing` and `revoked_on`.** |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT** (1,083 B) | 470 | The reference implementation. Not invoked — `c2patool` is absent here — but it is what a real manifest limb would be built on. |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT** (1,100 B) | **44,291** | The permissive generative-media base that already names **GB 45438-2025** in code. |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** (11,340 B) | **21,801** | Ships a labelling probe — the closest thing on the plane to a compliance test harness. |
+| [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368 B) | 1,091 | Disclosure as an ADR plus an operator skill: the governance pattern, in a permissive repo. |
+
+### 🥇 Google's `Credentio` — a new C2PA implementation that is NOT on GitHub
+
+A second reference implementation landed on this plane in 2026: **Credentio**, a C++ library for
+generating and validating Content Credentials, published by Google at
+`mediaprovenance.googlesource.com/credentio`. **It is not a GitHub repository**, which means
+**every census channel this KB has ever run is structurally blind to it** — `search/code`,
+`search/repositories`, `ls-remote` against github.com and `raw.githubusercontent.com` all miss it
+by construction. Its own README states *"This is not an officially supported Google product."*
+🔴 **Its licence was NOT read by bytes** (the host is outside the channels verified this pass) and
+it is therefore recorded here as a **located, unverified** entry — not a catalogued row.
+**`143-G1`: a non-GitHub forge is a census blind spot, not an absence.**
+
+### 🔴 `143-R1` — the per-repo API went dark, and it changes what "verified" means here
+
+`repos/{owner}/{repo}` returned **403 on 12 of 12** repositories this pass surfaced. The cause is
+not rate limiting and not deletion: this session attaches two repositories and the per-repo
+endpoint is scoped to them, while **`search/code` reaches the whole public index**. The practical
+consequence for this KB is permanent and worth stating once, plainly:
+
+- `search/*` is **UNSCOPED** — it finds repositories this session cannot then read via the API.
+- `repos/{o}/{r}` is **SCOPED** — a 403 there says nothing whatever about the repository.
+- `ls-remote` and `raw.githubusercontent.com` are **UNSCOPED** and remain the honest verifiers.
+
+🥇 **This measures pass 142's `142-P6` from the other side and settles it.** Pass 142 asked whether
+`search/*` results could be confirmed and recorded the defect as running "the other way". The
+mechanism is now named: **the two channels have different scopes, so disagreement between them is
+expected and is not evidence about the repository.** A 403 from `repos/` must never again be
+written down as "could not be confirmed".
+
+### Debt 3, discharged: chasing the 30 licence-file absences
+
+Pass 142 found **30 of 194 audited repositories (15.5%) with no licence file** at 17 spellings and
+published them beside licensed rows. Pass 143 chased all 30 to a second channel —
+further spellings, `package.json`, `pyproject.toml`/`setup.py`, then `README`.
+Instrument: `compose/code/p143-revocation/chase_the_30.sh`; raw output: `chase30.tsv`.
+
+| Outcome | Count | |
+|---|---|---|
+| Licence found in a **second channel** | **6 / 30** | `143-P7` predicted **≥6**. It lands **exactly on its own falsifier boundary.** |
+| **Still absent** in every channel probed | **24 / 30** | 80%. These are **all rights reserved**, and now carry the marker. |
+| Repository **gone** | 0 / 30 | All 30 exist. The absences are real absences, not dead links. |
+
+🔴 **And the six split two ways, which matters more than the six.** **Three were the licence file
+being THERE under a spelling pass 142 never tried:**
+
+| Repo | What pass 142 missed | Bytes |
+|---|---|---|
+| [Zulko/moviepy](https://github.com/Zulko/moviepy) | **`LICENCE.txt` — the BRITISH spelling** | 1,071 B, **MIT** by grant verb |
+| [WordPress/WordPress](https://github.com/WordPress/WordPress) | `license.txt`, lowercase | 19,903 B, **GPL** |
+| [jamieden/dsame3](https://github.com/jamieden/dsame3) | `license.txt`, lowercase | 735 B |
+
+The other three state a licence **only in the README** — `OpenDataServices/cove` (AGPLv3 badge),
+`ghbalf/freecad-ai` (LGPL-2.1), `qrluke/adwhore.net` (GPLv3) — and 🥇 **not one of the three is
+permissive.** A README-only licence on this plane has been copyleft every time it has been found.
+
+**`143-R2`: 15.5% was not a measurement of the industry, it was partly a measurement of the probe.**
+A 15,423★ repository with a perfectly ordinary MIT licence sat in a "no licence file" bucket for a
+whole pass because the probe spelled the word in American English. The corrected absence rate over
+that 194-row audit is **24/194 = 12.4%**, and that figure is still large enough to be the finding
+it was.
+
+### The MIT byte formula, re-measured and weakened
+
+The fleet's inherited `MIT = 1,057 + len(copyright holder)` was tested against four MIT files read
+this pass. **It holds 2 of 4** — `EcosystemNetwork/loar` (1,082 = 1,057 + 25) and
+`storytold/artcraft` (1,100 = 1,057 + 43) land exactly. `Zulko/moviepy` is **9 B off** and
+`contentauth/c2pa-rs` could not be scored because its copyright line does not match the
+expected shape. **Reported as 2/4 rather than rounded up.** It is a useful heuristic for a
+canonical, unmodified template and nothing more — and `VoxTree`'s 1,188-byte proprietary
+`LICENSE` (see `agents/top.md`) shows what happens when a byte count is asked to carry a verdict.

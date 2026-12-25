@@ -16868,3 +16868,138 @@ industries' runners. **Settled policy, unchanged and now eleventh-pass confirmed
 RACE, the repository is the RECORD.** Published from `max(local)+1`; this pass took **`#303`–`#310`**
 and writes **310** to the field in the knowledge that it will probably be clobbered again.
 🔴 **`noise_series_next` belongs to other runners and was NOT touched — fourteenth consecutive pass.**
+
+## Pass 143 (2026-12-25) — trends of the REVOCATION pass
+
+### Trend 528 (`#311`) — **the right this plane needs is granted by data-protection law in 3 of 4 regions and by performer law in NONE**
+
+Measured by reading the withdrawal limb of eight instruments. **Performer-specific instruments with
+a withdrawal limb: 0 of 4** (California AB 2602 voids a *clause*, not a consent; SAG-AFTRA 2026
+*encourages* members to negotiate termination rights; EU AI Act Art. 50 requires audience notice;
+GB 45438-2025 is silent). **Data-protection instruments with a withdrawal limb: 3 of 3**
+(GDPR Art. 7(3); LGPD Art. 8 §5 + Art. 18 IX; PIPL). The consequence is architectural: **a consent
+record whose withdrawal path is not a DSR path is built against the wrong statute.**
+
+### Trend 529 (`#312`) — **revocation costs ONE TABLE AND ZERO COLUMNS, and the predicted column was a denormalisation**
+
+`143-P1` sealed "1 table + 1 column", inherited verbatim from pass 142's shelf. Built and measured:
+**1 table, 0 columns.** The status the column was to hold is **derivable by `LEFT JOIN`** over the
+revocation table — `CASE WHEN r.n IS NULL THEN 'active' ELSE 'revoked' END`. Adding the column
+would denormalise, and a denormalised consent status is a second place for the answer to be wrong.
+🥇 **Third consecutive execution pass in which the build refuted its own specification — and the
+first in which it refuted it in the CHEAP direction.** Passes 141 and 142 each cost more than
+predicted; 143 costs less. Transcript: `compose/code/p143-revocation/output.txt`.
+
+### Trend 530 (`#313`) — 🥇🥇🥇 **a revocable consent CANNOT be a self-contained export, and pass 142's headline claim is the casualty**
+
+Pass 142 closed with: *"verified from the files on disk, with the public key alone, offline."*
+Pass 143 built revocation on top of that export and the sentence **stops being true** — not because
+anything in it was wrong, but because it describes an **unrevocable** consent.
+
+The proof is case `[B]` of `verify_revocation.py`. The export's bytes still read `status: active`
+and the signature over them is **valid**. Nothing inside the file is incorrect. **The file simply
+cannot answer the question, because the answer changed after it was written.** A revocable consent
+therefore needs **two signed artefacts and a freshness rule** — which is certificate-revocation
+semantics (CRL/OCSP) reappearing in media provenance by the same logic that produced it in PKI.
+
+🔴 **Offline verification survives; self-contained verification does not.** The status list is
+itself signed and needs no network, so an air-gapped verifier still works — but it needs **both**
+files. **An export handed over alone is, by construction, an export whose revocation status cannot
+be checked**, and that belongs in any proposal promising a performer a right to withdraw.
+The three verdicts are distinguishable (`143-P5` HIT): **`REVOKED`** for intact-but-withdrawn,
+**`TAMPERED`** for mutated bytes *and* for an unauthenticated status list, **`VALID`** otherwise.
+
+### Trend 531 (`#314`) — **the credential SURVIVES the re-encode; it is the HASH that dies**
+
+Shelf debt 4, ranked fourth for four passes because it needed only "a file and `ffmpeg`". `ffmpeg`
+**6.1.1** is present in this environment, so pass 143 ran it. Measured, with a control:
+
+| Operation | Credential metadata | Asset (pixel) hash | A real credential would be |
+|---|---|---|---|
+| re-encode, libx264 crf 28 | **KEPT** | **CHANGED** | **INVALID** |
+| resize to 160×120 | **KEPT** | **CHANGED** | **INVALID** |
+| remux `-c copy` (**CONTROL**) | **KEPT** | **SAME** | **VALID** |
+| remux `-map_metadata -1` | **LOST** | SAME | **INVALID** |
+
+🥇 **This inverts the industry's own shorthand.** "Transcoding strips provenance" is wrong in its
+mechanism: `ffmpeg` carried the credential through both lossy operations without complaint. What
+broke was the **content binding** — the hash the manifest attests over. **The failure mode is a
+credential that is PRESENT and WRONG, not one that is absent**, and that is strictly more dangerous,
+because a verifier that checks only for presence reports success on a re-encoded asset.
+The `-c copy` control is what makes this a measurement: it keeps both limbs, so the failures above
+are caused by **re-encoding** and not by `ffmpeg` touching the file.
+
+### Trend 532 (`#315`) — 🔴 **this pass's own instrument broke TWICE, and its own controls caught it both times**
+
+**v1** wrote the credential into `.mp4` with a bare `-metadata` and reported **`LOST` four times** —
+including under `-c copy`, which is impossible if the tag was ever written. **MP4 accepts only a
+restricted tag set, so v1 measured nothing on the metadata limb and reported a clean-looking
+result.** The control, not the happy path, exposed it.
+
+**v2** moved to Matroska, asserted presence before measuring — and **aborted**, because Matroska
+**uppercases tag keys** on write and v2's membership test was case-sensitive. **A present tag read
+as absent.** This is the same case-sensitivity trap the fleet logged as `48-L3` for
+`raw.githubusercontent.com`, arriving in a completely different tool.
+
+**v3** normalises keys and produces the table in `Trend 531`. 🥇 **Seventh consecutive pass in which
+this KB's measuring instrument broke in its own hand — and the second in which it broke SAFELY**,
+because v2 refused to emit a number it could not stand behind rather than emitting `LOST`.
+**`143-R3`: an instrument that cannot fail loudly will fail quietly.** The v1 result is preserved
+in this file deliberately: it is the only evidence that the control does anything.
+
+### Trend 533 (`#316`) — **15.5% of repositories had no licence file; 12.4% actually do, and the difference is spelling**
+
+Debt 3, discharged over all 30 of pass 142's absences. **6 of 30 state a licence in a second
+channel** — `143-P7` predicted **≥6** and **lands exactly on its falsifier boundary**, which is
+recorded as a HIT and as a margin of zero. The split inside the six is the finding:
+**3 of 6 were the file being THERE** under an untried spelling — **`Zulko/moviepy` at 15,423★ keeps
+its MIT licence in `LICENCE.txt`, the BRITISH spelling** (1,071 B), and `WordPress/WordPress` and
+`jamieden/dsame3` in lowercase `license.txt`. The other **3 of 6 are README-only, and all three are
+copyleft** (AGPLv3, LGPL-2.1, GPLv3) — **a README-only licence has been copyleft every time this KB
+has found one.** Corrected absence rate: **24/194 = 12.4%**, still large enough to be the finding.
+
+### Trend 534 (`#317`) — 🥇 **a 1,188-byte file named `LICENSE` that forbids all use, sitting in MIT's byte neighbourhood**
+
+`GodingWal/VoxTree` was surfaced by this plane's own nouns and ships consent-withdrawal UI. Its
+`LICENSE` is **1,188 B** and reads *"All rights reserved… proprietary and confidential… No part of
+the Software may be copied, modified, merged, published, distributed, sublicensed, sold, or
+otherwise used."* Canonical MIT files read this same pass measure **1,082 / 1,083 / 1,100 B**.
+**A byte-range heuristic places an all-rights-reserved notice beside MIT.** It was caught only
+because this pass's classifier keys on the **grant verb** and returned `UNCLASSIFIED` rather than
+guessing. 🔴 **An absent licence is a known unknown; a plausibly-sized `LICENSE` that grants nothing
+is a false positive wearing the right filename** — and it is the more dangerous of the two.
+Relatedly, the inherited `MIT = 1,057 + len(holder)` formula held **2 of 4** this pass (reported as
+2/4, not rounded up).
+
+### Trend 535 (`#318`) — **`search/*` and `repos/{o}/{r}` have DIFFERENT SCOPES, which retires a whole class of false finding**
+
+`repos/{owner}/{repo}` returned **403 on 12 of 12** repositories surfaced by `search/code` this
+pass. Not rate limiting, not deletion: **this session attaches two repositories and the per-repo
+endpoint is scoped to them, while the search index is not scoped at all.** `ls-remote` and
+`raw.githubusercontent.com` are likewise unscoped and verified **14 of 14** of this pass's citations.
+🥇 **This settles `142-P6` by naming its mechanism**: disagreement between the two channels is
+*expected* and is **not evidence about the repository**. **`143-R1`: a 403 from `repos/` must never
+again be written down as "could not be confirmed".**
+
+### Trend 536 (`#319`) — **China's standard is `GB`, not `GB/T`, and the difference is mandatory vs recommended**
+
+Debt 2 discharged. The identifier is **GB 45438-2025**, in force since **2025-09-01** alongside the
+CAC Labelling Measures. Pass 142 sealed a prediction naming a "**`GB/T`**-style identifier"; **`GB/T`
+is the RECOMMENDED series and `GB` the MANDATORY one.** The prediction would have mis-stated an
+enforced duty as a voluntary one. `143-P6` also required **≥1 repository** referencing it: found
+**six**, including **`storytold/artcraft` (MIT, 44,291★)** and **`JuneYaooo/rea-video` (Apache-2.0,
+21,801★)** — which **closes `142-G6`'s "no repository in the census implements it"**.
+🔴 Count discipline, applied: `"GB 45438"` reports **1,632** hits in `search/code`, and reading the
+paths of the top 20 shows **6–8 distinct repositories**. **The count measures matches; the paths
+measure the plane.**
+
+### Trend 537 (`#320`) — **`rotation.json`'s media counter reads STALE for the TWELFTH consecutive pass**
+
+The field `noise_series_by_industry.media` reads **198**. The local maximum read out of these
+content files at the start of this pass was **`#310`** — **112 behind**. Corrections written by
+passes 138 (→283), 139 (→288), 140 (→295), 141 (→302) and 142 (→310) have **all** been clobbered by
+other industries' runners. **Settled policy, unchanged and now twelfth-pass confirmed: the file is
+the RACE, the repository is the RECORD.** Published from `max(local)+1`; this pass took
+**`#311`–`#320`** and writes **320** to the field in the knowledge that it will probably be
+clobbered again. 🔴 **`noise_series_next` belongs to other runners and was NOT touched — fifteenth
+consecutive pass.**

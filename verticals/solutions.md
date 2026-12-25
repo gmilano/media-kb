@@ -7529,3 +7529,39 @@ nothing**.
 
 Still **no permissive production-planning platform**. Not probed this pass; the plane was the
 labelling implementation layer. Declared rather than silently dropped.
+
+---
+
+## Pass 147 (2026-12-25) — the platforms that would carry the duty, and the licence wall in front of all of them
+
+The carriage plane's verticals are the **broadcast MAM / automation** and **newsroom** systems — the
+places a provenance obligation would actually be administered. All verified 2026-12-25 by bytes on
+the **real default branch**.
+
+| Platform | Licence (bytes, by grant verb) | Repo | ★ | Safe as a base? |
+|---|---|---|---|---|
+| **Nebula** — media asset management + broadcast automation, in 24/7 broadcast use since 2012 | 🔴 **GPL-3.0** (35,140 B) | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 333 | 🔴 **No for vendoring.** The closest open equivalent to a commercial MAM, and the natural host for a provenance ledger — but copyleft. Deploy and integrate **across a process/API boundary**; do not link. Default branch **`develop`**. |
+| **Superdesk** — end-to-end news creation, production, curation and distribution | 🔴 **AGPL-3.0** (34,519 B) | [superdesk/superdesk](https://github.com/superdesk/superdesk) | 762 | 🔴 **No for a hosted multi-tenant product.** AGPL reaches network use. Already named in this KB as the host for the **Art. 50(4) editorial-responsibility ledger** — that remains the right design and the wrong licence for a SaaS shape. Default branch **`develop`**. |
+| **Owncast** — self-hosted live streaming + chat | **MIT** (1,072 B) | [owncast/owncast](https://github.com/owncast/owncast) | 11,781 | 🥇 **Yes.** The only permissive **live platform** on this list. Provenance-blind today (`C2PA=0` under a path-filtered probe), which makes it the cleanest demonstrator for bolting the Qualabs signer onto a real origin. Default branch **`develop`**. |
+| **SRS** — RTMP/WebRTC/HLS/SRT/GB28181 origin | **MIT** (1,086 B) | [ossrs/srs](https://github.com/ossrs/srs) | 29,541 | 🥇 **Yes**, and it is the volume default on this plane. Provenance-blind. Default branch **`develop`**. |
+| **OvenMediaEngine** — sub-second WebRTC / LL-HLS origin | 🔴 **AGPL-3.0** (34,453 B) | [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) | 3,321 | 🔴 **No.** AGPL. **Renamed owner — the old `AirenSoft/` path still resolves via a silent redirect (`147-R3`).** |
+
+🔴 **A row this KB did NOT write, and why.** A secondary source named **OpenBroadcaster** as an
+open-source community radio/TV media-asset-management platform. `git ls-remote` on
+`openbroadcaster/openbroadcaster` returns **ABSENT**. The organisation is real — `openbroadcaster/mapping`
+(GPL-3.0, 10★) exists — but the platform repository under that name does not. **It is recorded here as
+a checked absence instead of a published 404.** 📌 Third consecutive pass in which a secondary roundup
+named a repository that does not exist at the path given.
+
+### 🔑 The licence picture of this plane, stated plainly
+
+**Of the five platforms that could administer this duty, three are copyleft (GPL-3.0, AGPL-3.0 ×2) and
+the two permissive ones are pure transport with no asset management at all.** The commercially usable
+combination is therefore **not** "take a MAM and add provenance" — it is **"take a permissive origin
+(Owncast or SRS), add the Apache-2.0 Qualabs signer after the packager, and validate in the player
+with the MIT ARD bridge or the Apache-2.0 SVTA library."** Every component of that sentence was
+verified by bytes this pass, and none of it requires a copyleft dependency.
+
+### 🔴 Gap carried: `141-G3`, eighth pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

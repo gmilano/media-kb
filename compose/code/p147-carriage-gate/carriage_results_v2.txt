@@ -1,0 +1,5 @@
+video-dev/hls.js|src=305|C2PA=0|jumbf=0|contentcred=0|synthid=0|AIGC=0|provenance=1
+Dash-Industry-Forum/dash.js|src=997|C2PA=0|jumbf=0|contentcred=0|synthid=0|AIGC=0|provenance=0
+Eyevinn/mp4ff|src=773|C2PA=6|jumbf=0|contentcred=0|synthid=0|AIGC=0|provenance=0
+AirenSoft/OvenMediaEngine|src=1849|C2PA=0|jumbf=0|contentcred=0|synthid=0|AIGC=0|provenance=0
+contentauth/c2pa-rs|src=666|C2PA=360|jumbf=155|contentcred=8|synthid=0|AIGC=0|provenance=85

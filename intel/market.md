@@ -30771,3 +30771,149 @@ reader against **1,155 artefacts it did not write**, found a real defect class, 
 the fix on a four-fixture matrix. That is an instrument meeting external reality. **It is not a
 deployment against a client system**, so the debt is reduced and not cleared, and it is reported as
 reduced rather than closed.
+
+---
+
+## Opportunities by region — pass 147 (2026-12-25): the CARRIAGE plane, **the first plane in this KB where the region with the WEAKEST law has produced the STRONGEST code — and where no region's in-force instrument regulates the layer that actually drops the field**
+
+**Sealed `147-P5` — "not one of the four regions' live instruments addresses the transport/delivery
+layer" — HOLDS.** Every in-force instrument found binds a **provider**, a **deployer**, a **platform**
+or an **advertiser**. Not one names a manifest, a stream or a transport packet. The one instrument
+that comes close is a **Mexican initiative** that is not law. 🔑 **Meanwhile the field is destroyed at
+exactly that unregulated layer, by the default packager, silently (see `repos/trending.md`).** The
+regulatory gap and the engineering gap are in the *same place*, and that is the commercial opening.
+
+### North America
+
+**In force.** California's **AI Transparency Act (SB 942, as amended by AB 853)** is reported
+operative **2026-08-02**, binding generative-AI providers with **over 1 M monthly California users** to
+three distinct things: a **visible label**, **embedded (latent) metadata**, and a **free detection
+tool**; additional duties attach to **large hosting platforms from 2027-01-01**. New York's **General
+Business Law § 396-b**, effective **2026-06-09**, requires any advertisement featuring a **synthetic
+performer** to disclose it conspicuously. Texas's **TRAIGA** took effect **2026-01-01** with disclosure
+duties for AI political ads and deepfakes. **There is no federal AI-transparency statute.**
+⚠️ Sources conflict on whether a 2026 act repealed and re-enacted the California framework; the
+re-enactment claim rests on a single secondary source and is **not** carried here as fact.
+
+🔑 **Opportunity (North America).** 🥇🥇🥇 **California is the only instrument on Earth that demands
+embedded metadata AND a detection tool from the same party — and the default packaging step destroys
+the first while the second is sold as proof it exists.** A provider that signs correctly and then
+packages with ffmpeg ships assets its own mandated detector will report as unmarked. **The deliverable
+is a packaging-step conformance gate**: run the asset through the actual delivery profile, re-read the
+field on the far side, and fail the build when it is gone. Measured cost this pass: the reader is a
+~60-line box walker; the evidence is four lines of `ffprobe`/byte comparison. Secondary: the
+**§ 396-b synthetic-performer disclosure** is an *advertising* duty, so it lands on agency workflows,
+not broadcast engineering — a different buyer in the same account.
+
+### EMEA
+
+**In force, and the last deadline has already passed.** **Article 50** of the EU AI Act has applied
+since **2026-08-02**, and generative systems already on the market before that date had until
+**2026-12-02** to add machine-readable marking — **23 days ago as of this pass**. The Commission's
+**Code of Practice on Transparency of AI-generated Content** is voluntary; Article 50 itself is not.
+🥇 **The exception that matters to M&E is confirmed by a new source class this pass**: the Commission's
+own communication states that **media service providers may rely on their existing editorial processes
+and standards to benefit from the exception under Article 50(4), second paragraph** — which
+corroborates, from a Commission text, the reading this KB has carried since pass ~135 that the
+exemption is **a newsroom workflow state rather than a technical control**. On **17 June** the **EBU**
+and the main associations representing Europe's commercial broadcasters wrote to the Commission asking
+for a **narrower deepfake definition, clearer disclosure timing and proportionate marking standards** —
+the industry is contesting scope, not existence. Radio is explicitly in scope: stations using cloned or
+synthetic voices must disclose on air.
+
+🔑 **Opportunity (EMEA).** 🥇🥇 **The compliance window is not approaching — it closed on 2026-12-02,
+so the EMEA engagement is REMEDIATION, not readiness.** Every European broadcaster that has been
+packaging with an unmodified ffmpeg/`shaka-packager` chain since August has a measurable, demonstrable
+defect in its output today, and the demonstration costs one asset and four commands. **Pair it with the
+Art. 50(4) ledger**: the exception is only available to a provider who can *evidence* editorial
+responsibility per item, which is a record no open newsroom system emits — and the two candidate hosts
+(**Superdesk**, AGPL-3.0; **Nebula**, GPL-3.0) are both copyleft, so the ledger is a **service beside**
+them, never a fork of them.
+
+### APAC
+
+**In force, with the region's only named enforcement.** China's labelling measures have applied since
+**September 2025**, and in **April 2026** the **CAC directed local cyberspace authorities to act against
+the Jianying and Maoxiang apps and the Jimeng AI website for failing to implement labelling properly** —
+🥇 **the only concrete, named enforcement action against a labelling failure found in any region across
+147 passes.** A second enforcement phase is reported as planned. **South Korea's AI Basic Act** took
+effect **2026-01-22** and requires labelling of realistic AI-generated audio, image and video, with
+**fines deferred — earliest 2027-01-22**. **Japan's AI Promotion Act carries no penalties**; a separate
+report that the lower house passed a binding **election-related** AI labelling rule is **unconfirmed and
+in tension with a tracker stating no general labelling obligation applies** (`147-G5`).
+
+🔑 **Opportunity (APAC).** 🥇🥇 **Korea has a hard, dated cliff: the fine deferral ends 2027-01-22, which
+is under a month away.** A duty that has been unenforced for a year becomes enforceable, against
+broadcasters who have had no financial reason to build. That is the sharpest-dated pipeline in any
+region this pass. China's opening is different in kind: the duty is enforced **and named**, so the buyer
+is already remediating, and the work is conformance against **GB 45438** — whose text this KB **still has
+not read** (`144-G6`/`145-G1`, **fifth pass**, `openstd.samr.gov.cn` and `std.samr.gov.cn` both 403 here).
+📌 **Japan is NOT reported as a finding this pass**: two conflicting secondary sources and no primary
+text is an open question, and it is recorded as one.
+
+### LATAM
+
+**Not one labelling duty in force anywhere in the region — and the region wrote the plane's best code.**
+**Brazil:** `PL 2338/2023` passed the Senate in December 2024 and remains in the Chamber of Deputies; an
+**urgency vote on 2026-12-16 carried 298–154**, and the **floor vote then slipped to February 2027**. The
+rapporteur's text is reported to set **synthetic-media labels with fines up to 2 % of global group
+revenue** and to keep a chapter requiring generative developers to **publish training-data summaries and
+remunerate rights holders**. Any Chamber amendment returns it to the Senate. **It is not law**
+(`142-G7`, **seventh pass**). **Chile:** the **Ley Antideepfakes** (Boletín 17795-19) was approved **in
+general** by the Chamber on **2026-07-22 with 128 votes** and remains in first constitutional stage, with
+reported duties to **label synthetic content and remove reported material within 72 hours**; the separate
+**general AI bill** is in the Senate, where 🔴 **an indication removes the four risk categories and the
+high-risk regime outright and would make synthetic content identifiable only *"en lo posible"* (as far as
+possible)** — converting the labelling obligation into an aspiration. **Ley 21.719** (data protection) was
+set to enter force **2026-12-01**. **Mexico:** a **Ley General de IA** was presented in the Senate on
+**2026-12-10** with a synthetic-content labelling article (**art. 184**) and deepfake prohibitions; a
+**March 2026 initiative** would amend **telecommunications and broadcasting law** so that platforms, media
+and AI providers identify AI-generated content; a further initiative proposes **watermarks** on
+AI-generated images and video. **None is in force.**
+
+🔑 **Opportunity (LATAM).** 🥇🥇🥇 **The inversion of the pass, and it is commercially usable: the region
+with no binding duty produced the most complete open implementation of the duty.**
+[qualabs/c2pa-live-video-toolkit](https://github.com/qualabs/c2pa-live-video-toolkit) (**Apache-2.0**) —
+built by a **Uruguayan** streaming-engineering company — signs live CMAF DASH/HLS by **two C2PA spec
+methods (§19.3 ManifestBox and §19.4 VSI)**, ships a full `streamer → signer → origin → attack-proxy`
+pipeline and three npm packages, and is the only artefact on this plane that tests **tampering** as well
+as signing. **The LATAM engagement is therefore not compliance — it is EXPORT.** A LATAM studio can be
+positioned as the implementation partner for the EMEA remediation and the Korean cliff, on a permissive
+stack built in the region. 🔴 **And the Chilean dilution is the thing to watch, not celebrate:** it is the
+only movement found in any region this pass that makes a labelling duty **weaker**, and it means a
+Chile-anchored compliance pitch may have no statute behind it by the time it lands.
+🔴 `147-G4`: **no in-force LATAM labelling instrument exists to build a compliance product against.**
+Argentina, Colombia and Peru returned **nothing relevant** on the plane's queries — stated as an
+**informed absence**, not as coverage.
+
+---
+
+## Pass 147 (2026-12-25) — cross-region reading: **four regions, one unregulated layer, and the first plane whose answer is a DEPENDENCY rather than a document**
+
+1. 🥇🥇🥇 **The regulatory gap and the engineering gap coincide.** No region's in-force instrument names
+   the transport layer (`147-P5` HOLDS), and the transport layer is precisely where the field is
+   destroyed — by the default packager, silently, exit code 0. **Everywhere else on this plane the
+   regulator was ahead of the code; here both are absent in the same place.**
+2. 🥇🥇 **The duty's clocks, ordered, and three of the four have already struck.** China **Sept 2025**
+   (enforced, named action **April 2026**) → Korea **2026-01-22** (fines from **2027-01-22**) → EU
+   **2026-08-02**, back-catalogue **2026-12-02 (passed)** → California **2026-08-02**, platforms
+   **2027-01-01**. **LATAM: none.** The only region whose duty is still ahead of it is the one that
+   wrote the reference implementation.
+3. 🥇 **The deliverable is the same object in all four regions, and it is a build step, not a report.**
+   A packaging-step gate that re-reads the field *after* the delivery profile runs satisfies the
+   Californian metadata limb, the Article 50 machine-readable limb, the Chinese conformance limb and the
+   Korean labelling limb with one artefact, because all four demand a mark that survives to the viewer.
+4. 🔴 **No region regulates the half nobody can check.** Both the Californian and the Chinese duties have
+   a **visible-label** limb, and `147-P4` went **UNSCORED** this pass because `tesseract` is not
+   installed in this environment — so the visible half remains unmeasured here for a second pass, and is
+   reported as unmeasured rather than assumed easy.
+5. **Nomination for `c148` arising from the region read:** the **Korean cliff of 2027-01-22** is the most
+   precisely dated commercial event on this plane and APAC's instrument text is unread in two of three
+   jurisdictions. 🔑 **It is worth more than another census.**
+
+🔴 **`G66-7` — 36 passes — is PARTIALLY DISCHARGED for a second time, and further than before.** This
+pass did not merely run this KB's reader against foreign artefacts: it **built an asset, ran it through
+four real delivery profiles of a third-party tool, executed a third-party Go test suite (8 tests, all
+passing), and measured a byte-exact difference between two libraries.** That is execution against real
+software. **It is still not a deployment against a client system**, so the debt is **reduced, not
+cleared**, and it is reported as reduced.

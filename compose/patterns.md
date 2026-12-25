@@ -21333,3 +21333,176 @@ the `Label` **value domain** is checked, not just presence; the report carries *
 half of the duty**, with the visible half marked unverified unless OCR ran; a **reference asset set**
 ships as a deliverable; the four Indian clocks are **four timers**; and every statutory quotation
 has passed the **rule-number check** and carries its **source grade**.
+
+---
+
+## Pattern 422 — Sign AFTER the packager, re-read AFTER the profile, or ship nothing
+
+**Problem.** A provider signs an asset correctly and the viewer receives nothing. Measured this pass:
+**ffmpeg 6.1.1 destroys a C2PA `uuid` box in `-c copy` remux, HLS fMP4, DASH and MPEG-TS, and exits 0 in
+all four.** No `-movflags` combination and no `-map_metadata 0` changed it; `ffmpeg -h full` has **zero**
+occurrences of `c2pa`. The California metadata limb and the Article 50 machine-readable limb are both
+failed by a pipeline that reports success.
+
+**Recipe — the order is the whole pattern.**
+
+```
+   ffmpeg/shaka-packager            Qualabs signer              origin
+   (segment ONLY — never            (Apache-2.0; §19.3          (Owncast MIT or
+    trust it with the field)   ──▶   ManifestBox or §19.4  ──▶    SRS MIT)
+            │                        VSI, per segment)              │
+            │                                                       ▼
+            │                                           dash.js + @qualabs/
+            └──▶ GATE: re-read the box on the far          c2pa-live-dashjs-plugin
+                 side of the delivery profile                   (validates each
+                 (mp4ff MIT, or ~60-line box walker)             segment on download,
+                        │                                        via @svta/cml-c2pa)
+                        ▼                                            │
+                 FAIL THE BUILD if absent                   hls.js + ARD/netTrek
+                                                            C2paHlsBridge (MIT)
+```
+
+1. **Segment with whatever you already run.** Do not try to make the packager preserve the field; it
+   does not, and `-movflags` will not help.
+2. **Sign after segmentation** with [qualabs/c2pa-live-video-toolkit](https://github.com/qualabs/c2pa-live-video-toolkit)
+   (**Apache-2.0**, 11,356 B, verified 2026-12-25). Pick the method explicitly: **ManifestBox (C2PA
+   §19.3)** writes a per-segment manifest box; **VSI (§19.4, Verifiable Segment Information)** keeps
+   validation external. The toolkit selects between them with a strategy factory and `USE_VSI_METHOD`.
+3. **Gate before publish.** Re-read the box *after* the exact delivery profile that will ship. Use
+   [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) (**MIT**, 1,101 B) — measured this pass to preserve
+   the box byte-for-byte, 23,447 → 23,447 B, `MisplacedBoxes` empty — or the ~60-line box walker in
+   `compose/code/p147-carriage-gate/`. **Fail the build on absence.**
+4. **Validate in the player**, because metadata nobody reads is not a disclosure: `dash.js` +
+   `@qualabs/c2pa-live-dashjs-plugin`, or `hls.js` + ARD's **MIT** `C2paHlsBridge`, both ultimately
+   over `@svta/cml-c2pa` (**Apache-2.0**, 85★).
+
+**Acceptance criteria.** The gate runs the **real** profile, not a proxy for it; it asserts on the
+**far side**; MPEG-TS returns **`NOT_CARRIABLE`** rather than `ABSENT` (pass 146's rule — accusing a
+muxer of non-compliance for a container property is a category error); the player limb is present, not
+just the signer; and the report names **which** of §19.3 / §19.4 was used, because they are not
+interchangeable to a validator.
+
+⚠️ **Licence note, and it is sibling-scoped (`Pattern 417`):** the Apache-2.0 on the Qualabs toolkit
+covers the toolkit. The **Eyevinn `c2pa-demo-signer`/`c2pa-demo-landing`** repos — the only `emsg`-route
+implementations found — carry **no licence file at all** on their real default branch (19 spellings
+checked). **They are readable as prior art and not vendorable.**
+
+---
+
+## Pattern 423 — Resolve the default branch; never guess `main`/`master`
+
+**Problem.** GitHub serves a **permanent redirect for renamed branches**, so
+`raw.githubusercontent.com/<owner>/<repo>/master/LICENSE` returns **200 on repositories with no `master`
+ref**. Confirmed on `shaka-packager`, `Comcast/scte35-go`, `ossrs/srs` and `owncast/owncast`; an
+arbitrary branch name returns **404**, so this is a redirect and not a wildcard.
+
+🔑 **State the consequence correctly.** This does **not** manufacture false absences — the bytes returned
+are the right bytes. It manufactures **false path provenance**: the probe reads the default branch twice
+(so "× 2 branches" is a no-op that doubles cost for zero coverage) and then **cites a branch that does
+not exist**. `ossrs/srs` is the sharpest case — default branch **`develop`**, probe reported
+`master|LICENSE|1,086 B|MIT`. On `nebulabroadcast/nebula`, default **`develop`**, **both** `main` and
+`master` return 200.
+
+**Recipe.** One extra call, before any spelling loop:
+
+```bash
+def=$(git ls-remote --symref "https://github.com/$repo" HEAD \
+      | awk '/^ref:/{sub("refs/heads/","",$2); print $2; exit}')
+curl -s "https://raw.githubusercontent.com/$repo/$def/$spelling"
+```
+
+**Acceptance criteria.** Every published licence row carries the branch it was actually read from; no row
+names `main` or `master` unless `ls-remote --heads` listed that ref; the spelling loop still collects
+**every** match and never the first (`Pattern 414`); and family is decided by **grant verb** with
+whitespace normalised first, never by byte count (`Pattern 412`). Shipped as
+`compose/code/p147-carriage-gate/licence_probe_v2.sh`.
+
+---
+
+## Pattern 424 — Screen a repository name for a RENAME before you cite it
+
+**Problem.** `git ls-remote https://github.com/AirenSoft/OvenMediaEngine` returns **EXISTS**. That
+owner/name **no longer exists** — the project is `OvenMediaLabs/OvenMediaEngine`. `search/repositories`
+with `repo:AirenSoft/OvenMediaEngine` returns **HTTP 422, "resources do not exist"**. A negative control
+on a fictional repository returns **ABSENT**, so `ls-remote` is not merely permissive.
+
+**Recipe.** Two channels, and they disagree **by design**:
+
+| Question | Channel that answers it |
+|---|---|
+| Is there a repository behind this URL? | `git ls-remote` — **historical names included** |
+| Is **this** the repository's current owner/name? | `search/repositories` with `repo:owner/name` — **422 means renamed or gone** |
+
+Run both. **Where they disagree, the API is right about the name and `ls-remote` is right about the
+bytes.** Cite the current name, and record the old one as a redirect so the correction is auditable.
+
+**Acceptance criteria.** No row is published on `ls-remote` alone (`145-R3`, now extended from branch
+renames to owner renames); a 422 is treated as a **rename signal**, never as "repo is dead"; and the
+licence is re-read under the **new** name before the row ships — here, AGPL-3.0, 34,453 B under both
+paths, so the licence held and only the citation was wrong.
+
+---
+
+## Pattern 425 — Grep for provenance case-sensitively, in source paths only, with a positive control
+
+**Problem.** A case-insensitive substring grep reported `c2pa=2` and `aigc=32` in `owncast`. Both were
+artefacts: the `c2pa` hits sit inside an **npm integrity hash**
+(`…GWRAI1VdvPIXdG70VJc2pAMw3NA6…`, `package-lock.json`), the `aigc` hits inside **base64** in `_next`
+bundles (`…GrAb2B04HigfSCCoIcAiGCJwI…`). Case-sensitive matching restricted to source paths returns **0**.
+
+**Recipe.**
+1. **Exclude the build layer**: `.git`, `node_modules`, `3rdparty`, `vendor`, `_next`, `dist`, `build`,
+   `*.map`, `*.min.js`, `package-lock.json`, `yarn.lock`.
+2. **Include source and manifest extensions only**: `.c .h .cc .cpp .go .rs .py .js .ts .tsx .java
+   .m3u8 .mpd .xml .md .json .yaml`.
+3. **Match `C2PA`/`c2pa` case-sensitively**; reserve case-insensitive matching for multi-word phrases
+   (`content credential`) that cannot occur inside base64.
+4. **Run a positive control in the same batch.** `contentauth/c2pa-rs` must return a large number
+   (measured: `C2PA=360`, `jumbf=155`). **Without a control, a mis-formed probe and a genuinely empty
+   repository look identical** — healthcare's `c52` rule, re-confirmed here.
+5. **Triage by PATH, then read the line.** A hit in `*_test.go` or a comment is awareness, not
+   implementation — which is exactly how `mp4ff` was correctly classified as **preserving** C2PA while
+   implementing none of it.
+
+**Acceptance criteria.** Every published count names its exclusions; every batch contains a positive
+control and reports it; and no count is published without the matching **paths** beside it.
+
+---
+
+## P70 — The carriage gate: what to run, in what order, and the three verdicts it must be able to return (Global; concrete, and it supersedes `Pattern 415`'s single-verdict test for streamed delivery)
+
+**This supersedes nothing about file delivery and everything about stream delivery.** A conformance
+check written for a file returns PRESENT/ABSENT on one object. A stream has an init segment, N media
+segments, a manifest, and a container that may be unable to hold the field at all.
+
+**The gate, in order.**
+
+1. **Resolve the delivery profile** actually in use — not "HLS", but `-hls_segment_type fmp4` versus
+   MPEG-TS, because they differ in **kind**: one drops the field, the other **cannot carry it**.
+2. **Build a reference asset** that carries the box, and keep it in the repository. Measured gap: across
+   **1,839 committed assets** on this plane (pass 146's 1,155 + this pass's 684), **zero** carry the
+   field — so there is nothing to borrow, and even `mp4ff` constructs its C2PA fixture in code from a
+   string literal.
+3. **Run the profile**, then **re-read the far side**: the init segment **and** at least two media
+   segments **and** the manifest. Pass 147 measured the field absent from `init.mp4`, from every `.m4s`,
+   from the 1,233 B `.mpd` and from the 222 B `.m3u8`.
+4. **Return one of THREE verdicts per object**, never two:
+   - **`PRESENT`** — box found at the expected position for the declared method (§19.3 or §19.4).
+   - **`STRIPPED`** — the field was present upstream and is gone downstream. **This is a defect in the
+     pipeline and must fail the build.**
+   - **`NOT_CARRIABLE`** — the container cannot hold the key class (MPEG-TS). **This is a property of the
+     container, not a compliance failure**, and must be reported separately or the report accuses a muxer
+     of non-compliance for existing.
+5. **Grade the generative verdict three ways, not two** — `none` / `partial` / `generated`, keyed on IPTC
+   `digitalSourceType` (`trainedAlgorithmicMedia` → generated, `compositeWithTrainedAlgorithmicMedia` →
+   partial), exactly as ARD's **MIT** bridge does independently.
+6. **Mark the half you cannot attest.** Both the Californian and Chinese duties have a **visible-label**
+   limb. No gate here attests it: `tesseract` is not installed in this environment and the OCR
+   false-negative rate on burned-in label text is **unmeasured** (`147-P4`, UNSCORED). **Every report
+   carries two lines, one per half, and the visible half is marked UNVERIFIED unless OCR actually ran.**
+
+**Acceptance criteria.** Three verdicts, not two; init **and** segments **and** manifest all read; the
+declared signing method named in the report; the generative level graded; the visible half marked
+unverified by default; and the gate's own licence probe resolving the **real default branch**
+(`Pattern 423`). Reference implementation and the two broken-then-fixed instruments ship in
+`compose/code/p147-carriage-gate/`.

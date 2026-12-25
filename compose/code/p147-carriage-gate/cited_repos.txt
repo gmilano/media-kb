@@ -1,0 +1,8 @@
+qualabs/c2pa-live-video-toolkit
+Eyevinn/c2pa-demo-signer
+Eyevinn/c2pa-demo-landing
+ARD-C2PA-SAMPLES/C2PA-hls.js-validation
+ARD-C2PA-SAMPLES/c2pa_signfrag_awslambdakms
+Security4Media/c2pa-video-player
+blakewallan/c2pa-manifest-validator
+lars-1987/metastrip

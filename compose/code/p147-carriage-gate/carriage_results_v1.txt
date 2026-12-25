@@ -1,0 +1,5 @@
+shaka-project/shaka-packager|OK|files=1887|c2pa=0|jumbf=0|contentcred=0|provenance=0|synthid=0|aigc=0
+ossrs/srs|OK|files=6850|c2pa=0|jumbf=0|contentcred=0|provenance=1|synthid=0|aigc=7
+owncast/owncast|OK|files=2236|c2pa=2|jumbf=0|contentcred=0|provenance=0|synthid=0|aigc=32
+Comcast/scte35-go|OK|files=57|c2pa=0|jumbf=0|contentcred=0|provenance=0|synthid=0|aigc=0
+futzu/threefive|OK|files=97|c2pa=0|jumbf=0|contentcred=0|provenance=0|synthid=0|aigc=0

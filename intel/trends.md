@@ -17591,3 +17591,194 @@ pass.** Settled policy, restated: **the file is the RACE, the repository is the 
 7. **Noise series from the LOCAL counter: took `#342`–`#353` (Trends 559–570)** from local maximum
    `#341`. **`rotation.json`'s `media` field read 198 — 143 behind, FIFTEENTH consecutive stale
    reading.** Corrected to **353** at close; `noise_series_next` **NOT** touched.
+
+---
+
+## Pass 147 (2026-12-25) — the carriage pass: what EXECUTION taught that six passes of census could not
+
+**Noise series from the LOCAL counter: taking `#354`–`#362` (Trends 571–579)** from local maximum
+`#353`. 🔴 **`rotation.json`'s `media` field read 198 on open — 155 behind, SIXTEENTH consecutive stale
+reading.** Corrected to **362** at close; `noise_series_next` **NOT** touched (it belongs to whichever
+industry ran last with its own series).
+
+### 1. `#354` / Trend 571 — 🥇🥇🥇 The finding of the pass is a byte comparison, not a repository count
+
+One asset carrying a real C2PA `uuid` box (`d8fec3d6-1b0e-483c-9297-5828877ec481`), four delivery
+profiles, two libraries. **ffmpeg 6.1.1 destroyed the box in all four — `-c copy` remux, HLS fMP4, DASH,
+MPEG-TS — and exited 0 every time. `Eyevinn/mp4ff` (MIT) preserved it byte-for-byte**, 23,447 → 23,447 B,
+and 23,482 → 23,482 B for the two-box merkle case. **Six passes of counting repositories could not have
+produced this sentence; one experiment did.** 📌 **The strip is not platform policy. It is the default
+packaging step, and it is silent.**
+
+### 2. `#355` / Trend 572 — 🥇🥇🥇 The sealed prediction was REFUTED and the refutation is worth more
+
+`147-P2` said there is **no** carriage-layer implementation. There are at least **five**, all permissive,
+implementing the spec **by section number**: **Qualabs** (Apache-2.0, §19.3 ManifestBox + §19.4 VSI, with
+an attack-proxy), **ARD/netTrek** (MIT, fragment-level HLS.js with trust lists), **SVTA Common Media
+Library** (Apache-2.0, 85★), **Security4Media** (Apache-2.0), **blakewallan** (Apache-2.0).
+**Sixth consecutive pass whose headline comes from a refuted line.** 🔑 **The gap was never in the
+engineering — it is in the census channel**, which ranks by stars and so cannot see a 3★ toolkit.
+
+### 3. `#356` / Trend 573 — 🥇🥇 The region with the weakest law wrote the strongest code
+
+**LATAM has no labelling duty in force anywhere** and produced the most complete open implementation on
+the plane (Qualabs, **Uruguay**). China, Korea, the EU and California all have duties in force or dated,
+and **none of them produced a comparable artefact.** 📌 **A two-pass pattern now: `c51`/`c52` of
+healthcare measured LATAM as the region that publishes the indicator; media measures LATAM as the region
+that ships the implementation. The constant is LATAM as PRODUCER, not as laggard.**
+
+### 4. `#357` / Trend 574 — 🔴 `147-R2`: "22 spellings × 2 branches" was never a two-branch probe
+
+GitHub serves a **permanent redirect for a renamed branch**, so `raw.githubusercontent.com/<repo>/master/…`
+returns **200 on repositories that have no `master` ref at all** — confirmed on `shaka-packager`,
+`scte35-go`, `srs` and `owncast`, with a control proving an arbitrary branch name returns **404**.
+🔑 **Stated precisely, because the obvious overclaim is wrong: this does NOT manufacture false
+absences — the licence bytes it returns are correct. It manufactures false PATH PROVENANCE.** The probe
+reads the default branch twice, doubling cost for no coverage, and then **cites a branch that does not
+exist**. `ossrs/srs` is the sharpest case: default branch is **`develop`**, and the probe reported
+`master|LICENSE|1086 B|MIT`. On `nebulabroadcast/nebula`, default **`develop`**, **both** `main` and
+`master` answer 200. **Remedy, one extra call: resolve the default with `ls-remote --symref` and probe
+that.** Shipped as `licence_probe_v2.sh`.
+
+### 5. `#358` / Trend 575 — 🔴 `147-R3`: `ls-remote` proves a NAME that may no longer exist
+
+`AirenSoft/OvenMediaEngine` → **`git ls-remote` says EXISTS**; **`search/repositories` returns HTTP 422,
+"resources do not exist"**. The repository is now **`OvenMediaLabs/OvenMediaEngine`** (AGPL-3.0, 34,453 B,
+3,321★). A negative control on a genuinely fictional repo returns **ABSENT**, so `ls-remote` is not simply
+agreeing with everything. 📌 **This is `145-R3` ("existence, not identity") reproduced on a NEW axis —
+owner rename rather than branch rename — and it unifies with Trend 574: GitHub's redirect layer makes
+EVERY name-based check answer about a name that may be historical. The only channel that answers about
+the CURRENT name is the one this KB distrusts for other reasons.**
+
+### 6. `#359` / Trend 576 — 🔴 `147-R4`: a case-insensitive grep manufactures provenance out of base64
+
+v1 of this pass's carriage probe reported `c2pa=2` and `aigc=32` for `owncast`. **Both were artefacts.**
+The `c2pa` hits sit inside an npm integrity hash (`…GWRAI1VdvPIXdG70VJc2pAMw3NA6…`) in
+`package-lock.json`; the `aigc` hits inside base64 in `_next` bundles (`…GrAb2B04HigfSCCoIcAiGCJwI…`).
+**Case-sensitive matching restricted to source paths returns 0.** 📌 **`Trend 560` is re-confirmed on a
+new mechanism: a matching LINE is not evidence of what code does — and here, not even evidence that the
+token is a word.** **Seventh consecutive pass in which the pass's own instrument broke in the hand**
+(`147-P6` HIT, **three** independent defects). Both probe defects ship **fixed and labelled**, with the
+v1 defect kept in each file's header comment, because the lesson is the artefact.
+
+🥇 **The third defect is the instructive one, and it was caught only by running the SHIPPED copy from its
+published location.** `carriage_survival_test.sh` resolved its helper script with a relative
+`$(dirname "$0")` **before** `cd`-ing to the lab directory, so every `ffmpeg` step received no input file
+— and the script **still printed a clean, well-formed, entirely empty report**. 📌 **An instrument that
+fails silently and still produces a report is more dangerous than one that errors: a census run that way
+yields "0 provenance fields everywhere", which is exactly the answer this pass expected to find.** Fixed
+by resolving the helper to an absolute path with an existence assertion, and re-run from the published
+path to reproduce the headline. **Rule: verify an instrument from the location it ships to, not from the
+directory it was written in.**
+
+### 7. `#360` / Trend 577 — 🥇 The graded verdict this KB prescribed exists in code it did not write
+
+Pass 146 put a **two-valued PRESENT/ABSENT verdict** on the unusable-token list. ARD's bridge
+independently ships a **three-valued** classification — `none` / `partial` / `generated` — keyed on
+**IPTC `digitalSourceType`**: `trainedAlgorithmicMedia` → generated,
+`compositeWithTrainedAlgorithmicMedia` → partial. **A method prescription of this KB confirmed by an
+external production implementation. The first time that has happened on this plane.**
+
+### 8. `#361` / Trend 578 — 🔴 The asset floor holds one layer down: 684 assets, zero conformant
+
+`147-P7` **CONFIRMED**: `Eyevinn/mp4ff` ships **54** committed media assets and `shaka-packager` **630**,
+and **not one of the 684 carries a C2PA or JUMBF structure.** With pass 146's 1,155: **1,839 assets
+measured across this plane, zero conformant.** 🥇 **The sharpest detail: the one library that provably
+preserves the field ships no fixture containing it** — its C2PA test constructs the box in code from a
+string literal. **Every conformance claim on this plane, including this KB's, is still checked against
+fixtures its own author wrote.**
+
+### 9. `#362` / Trend 579 — 🔴 `147-P3` HIT, on the limb that is worse than the one predicted
+
+The prediction allowed two limbs: a **generated corpus** or an **unmarked mirror**. It hits on the second.
+This KB publishes a **multi-sentence verbatim quotation** of India's Cinematograph (Certification) Rules,
+1983, attributed only to *"a GitHub mirror of the Indian central-rules corpus"* — **and the repository is
+named nowhere.** `market.md` and `trends.md` cite **464 distinct GitHub URLs** between them, and **zero**
+appear within ±300 lines of the one place a statute is quoted verbatim. 📌 **The passage may well be
+genuine — "Curator of the National Film Archive of India, Poona" reads as authentic period drafting — but
+it is UNAUDITABLE BY CONSTRUCTION: it cannot be re-read, re-checked, or screened for synthetic content.**
+That is a different and more durable exposure than `Sutra`'s synthetic statute, because nothing about it
+looks wrong. **New rule: a verbatim quotation must carry its repository, commit and path, or it is not a
+citation.**
+
+---
+
+## Scorecard — pass 147
+
+**3 HIT (`P3`, `P5`, `P7`) · 1 REFUTED (`P2`) · 1 HIT-as-method (`P6`, two defects) · 2 UNSCORED
+(`P1`, `P4`).**
+
+- 🥇 **`147-P2` REFUTED** — and it produced the headline. **Sixth consecutive pass of this KB in which the
+  refuted line is the finding.**
+- **`147-P6` HIT** — the instrument broke **three** times (branch axis, grep false positives, and a
+  silent path failure that still printed a clean report). **Seventh consecutive pass.** Declared in the seal precisely so it could not be presented afterwards as a planned
+  demonstration.
+- 🔴 **`147-P1` UNSCORED, and said plainly:** the five implementers' readers were **not installed and not
+  run**, so the one-asset interoperability claim was **not tested**. Per the seal's own scoring rule,
+  "not probed" scores **UNSCORED, never HIT**. What was done instead is strictly upstream of it — whether
+  the asset survives *carriage* at all — and that turned out to be the binding constraint. **The claim
+  stands untested and is carried as `147-G6`.**
+- 🔴 **`147-P4` UNSCORED:** `tesseract` is **not installed** in this environment, which the seal named in
+  advance as the unscored condition. The visible half of the duty remains unmeasured for a second pass.
+
+### Environment limits, probed or carried this pass
+
+**403 / unreachable at the proxy:** **`eur-lex.europa.eu` (46th pass)**,
+**`digital-strategy.ec.europa.eu` (NEW)**, **`assets.clapesuc.cl` (NEW)**,
+**`sil.gobernacion.gob.mx` (NEW — the Mexican Senate's own document host)**, `egazette.gov.in`,
+`www.meity.gov.in`, `openstd.samr.gov.cn`, `std.samr.gov.cn`, `c2pa.org`, `spec.c2pa.org`,
+`www.cac.gov.cn`, `www.sagaftra.org`, `github.com` over HTTP.
+**Working:** `raw.githubusercontent.com` (**7th consecutive pass**), `git clone` and `git ls-remote`
+(`146-R5`), `search/repositories`, `WebSearch`. **`WebFetch` remains retired.**
+🥇 **ADDED to the usable-channel list: `go test` and `ffmpeg` — this environment can EXECUTE third-party
+media code, and 146 passes never tried.** That is how the headline was obtained.
+
+---
+
+## Nominations for pass 148 (media reads its own first)
+
+1. 🥇🥇🥇 **THE PACKAGING-STEP GATE, BUILT AND PROVED (`147-G1`).** The gap is now exactly located: every
+   carriage implementation is a **sidecar**, and **no packager writes or preserves provenance**. The
+   deliverable is a gate that runs the asset through the real delivery profile and **fails the build when
+   the field does not survive** — the artefact all four regions' duties need. **Prediction to seal:
+   patching preservation into a permissive packager (`shaka-packager`, BSD) is a SMALLER change than
+   building another sidecar — under 200 lines to pass the box through.** Falsifier: it exceeds 200 lines
+   or the packager's architecture forbids unknown top-level boxes, in which case the sidecar is correct
+   and should be said so in writing.
+2. 🥇🥇 **THE KOREAN CLIFF (`147-G5` + APAC).** Fines under Korea's AI Basic Act become available
+   **2027-01-22** — weeks away, and the most precisely dated commercial event on this plane. **Prediction
+   to seal: there is no open-source implementation of Korea's labelling requirement at all, and the
+   Korean text is unread here for the same reason the Chinese one is.** Cheap, and it either opens the
+   region or records a real absence.
+3. 🥇🥇 **RUN THE FIVE READERS (`147-G6`, the untested `P1`).** This pass replaced the interoperability
+   question with a carriage question and must not pretend otherwise. `c2pa-rs` is installable and
+   `@svta/cml-c2pa`, `@contentauth/c2pa-web` and the Qualabs plugins are on **npm** — so the five-reader
+   matrix is now **buildable here**, which it was not when `P1` was sealed. **Keep the original falsifier.**
+4. 🥇 **PAY THE CITATION DEBT (`147-R5`).** Re-attribute the verbatim 1983 Indian quotation with a
+   repository, commit and path, or **mark it unsourced in place**. Then sweep every other verbatim
+   statutory quotation in this KB for the same defect. **Prediction to seal: ≥ 2 more verbatim passages
+   carry no resolvable source.**
+5. **Carried, unresolved:** `147-G2` (no manifest field in HLS/DASH — and no instrument asks),
+   `147-G3` (SCTE-35 untouched), `147-G4` (**no in-force LATAM labelling instrument**),
+   `144-G6`/`145-G1` (**GB 45438 unread, 5 passes**), `146-G3` (India's gazette, both hosts 403),
+   `142-G7` (**`PL 2338/2023`, 7 passes — now dated to a February 2027 floor vote**), `141-G3`
+   (**8 passes**), `131-G1`, and **`G66-7` at 36 passes, PARTIALLY DISCHARGED A SECOND TIME AND FURTHER** —
+   an asset was built, four delivery profiles were run, and a third-party test suite executed.
+   **Still not a deployment against a client system.**
+6. **Unusable-token list — this pass's additions first:** 🥇 **`main`/`master` as a BRANCH AXIS** (`147-R2`
+   — GitHub redirects renamed branches, so it reads the default twice and cites a path that does not
+   exist); 🥇 **`git ls-remote` as proof of a CURRENT owner/name** (`147-R3` — renamed owners resolve
+   silently); 🥇 **a case-insensitive substring grep for `c2pa`/`aigc`** (`147-R4` — matches npm integrity
+   hashes and base64); 🥇 **a verbatim statutory quotation without repository, commit and path**
+   (`147-R5`); 🥇 **an instrument verified only from the directory it was written in** (the shipped copy
+   failed silently and still printed a clean, empty report); 🥇 **`ffmpeg` anywhere in a provenance
+   pipeline without a post-step re-read** (it strips the
+   field and exits 0); plus all carried: a `corpus/*.txt` path as evidence of a genuine legal dump
+   (`146-R4`), a matching LINE as evidence of what code does (`Trend 560`), a shared licence BYTE COUNT as
+   a predictor of shared code, a case-sensitive key match on any container (`D3`), a two-valued
+   PRESENT/ABSENT verdict, bare `SGI`, a secondary roundup's stars or licence (**wrong again this pass —
+   `OpenBroadcaster` named a repository that does not exist**), a grant verb **alone** as a permissiveness
+   test (`145-R2`), `标识` alone, the **first** licence filename as identity (`Pattern 414`), a shared
+   **organisation** as a sibling-licence predictor (`Pattern 417`), `"GB 45438"` as a count,
+   licence **byte count** as identity (`Pattern 412`), `content credentials` as a census query, `c2pa`
+   sorted by stars, `search/repositories` as an organisation census.

@@ -14045,3 +14045,49 @@ whose lowercase `license` path is **named in `Pattern 414` and in this KB's own 
 which it breaks on a defect the KB had already documented and fixed.** The instrument ships
 **unfixed and labelled** in `compose/code/p146-foreign-asset/rider_probe.sh`, because the lesson is
 the artefact.
+
+---
+
+## Pass 147 (2026-12-25) — the carriage layer under the plane: 🥇🥇 **the duty cannot ride the file, and the libraries that decide whether it rides the STREAM are all permissive**
+
+Pass 146 established that MPEG-TS carries neither key class. This pass went one layer down and asked
+what the **delivery** libraries do. The answer splits cleanly: **the parsers preserve, the packagers
+destroy, and the choice between them is a dependency decision a studio makes once.**
+
+**All rows verified 2026-12-25.** Existence by `git ls-remote`; current name confirmed against
+`search/repositories`; licence **by bytes** on the **real default branch** resolved with
+`ls-remote --symref` (`147-R2`), classified by **grant verb** with whitespace normalised first.
+
+### The foundations, verified
+
+| Repo | Licence (bytes, by grant verb) | ★ | Push | Why it is a foundation |
+|---|---|---|---|---|
+| [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | **MIT** (1,101 B) | 670 | 2026-12-24 | 🥇🥇🥇 **The single most important repo of this pass.** Go library for **fragmented** MP4/CMAF. It is **C2PA-aware without being a C2PA implementation**: `InitSegment.Children` keeps the boxes between `ftyp` and `moov`, and the segment reader keeps boxes between `styp` and the first `sidx` — *"such as a C2PA manifest box"*, in its own source comments. **Measured here: preserves the box byte-for-byte through decode→encode.** |
+| [shaka-project/shaka-packager](https://github.com/shaka-project/shaka-packager) | **BSD** (3,166 B) — API badge says `NOASSERTION` | 2,687 | 2026-12-19 | The reference VOD/live DASH+HLS packager with Common Encryption. **Zero `C2PA`, `jumbf`, `AIGC` or `synthid` in 1,887 files** under a path-filtered probe. The packaging step a broadcaster already owns, and it is provenance-blind. |
+| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B) | 29,541 | 2026-12-24 | The most-starred repo on this plane by an order of magnitude (RTMP/WebRTC/HLS/SRT/GB28181). **Zero real provenance hits** — see `147-R4`, the apparent `aigc` hits are base64 inside vendored source maps. ⚠️ Default branch is **`develop`**, not `master`. |
+| [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) | **BSD** (1,785 B, `LICENSE.md`) — badge `NOASSERTION` | 5,556 | 2026-12-23 | The DASH reference client, and the **host** the Qualabs plugin attaches provenance validation to. Carries none itself: `C2PA=0` over 997 source files. |
+| [video-dev/hls.js](https://github.com/video-dev/hls.js) | **Apache-2.0** (1,337 B) — badge `NOASSERTION` | 17,107 | 2026-12-21 | The HLS client, and the host ARD's fragment-level bridge hooks into. `C2PA=0` over 305 source files — **the provenance lives in the bridge, never in the player.** |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **dual: MIT (1,082 B) + Apache-2.0 (11,334 B)** — badge `NOASSERTION` | 470 | 2026-12-24 | The reference C2PA implementation and this pass's **positive control**: `C2PA=360`, `jumbf=155`, `provenance=85`. **mp4ff's own test cites where `c2pa-rs` places the manifest box**, which is the only direct interoperability link measured between the provenance layer and the carriage layer. |
+| [streaming-video-technology-alliance/common-media-library](https://github.com/streaming-video-technology-alliance/common-media-library) | **Apache-2.0** | 85 | 2026-12-24 | The SVTA's common JS media library, source of `@svta/cml-c2pa`. **An industry alliance shipping a permissive validator — and 147 passes of this KB never recorded it.** |
+| [gpac/gpac](https://github.com/gpac/gpac) | 🔴 **LGPL-2.1** (26,425 B, `COPYING`) | 3,344 | 2026-12-17 | MP4Box's engine — the other serious packager. **Copyleft: fine as a tool invoked across a process boundary, not for vendoring into a studio product.** |
+| [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) | 🔴 **AGPL-3.0** (34,453 B) | 3,321 | 2026-12-16 | Sub-second WebRTC/LL-HLS origin. **AGPL bars the multi-tenant service shape outright.** Listed because it is the live-origin default, and because its **rename** is this pass's `147-R3` correction. |
+| [Comcast/scte35-go](https://github.com/Comcast/scte35-go) | **Apache-2.0** (11,356 B) | 47 | 2026-12-21 | ANSI/SCTE-35 in Go, from an operator. **`C2PA=0`, `jumbf=0` over 57 files** — the ad-splice signalling path carries no provenance, and no instrument asks it to. |
+| [futzu/threefive](https://github.com/futzu/threefive) | **MIT** (1,073 B) | 165 | **2024-11-27** | SCTE-35 across MPEGTS, HLS and DASH. **`C2PA=0`.** ⚠️ **No push in over two years** — cite as a parser, not as a maintained dependency. |
+
+### 🔴 What is NOT here, stated as a gap rather than left silent
+
+- **`147-G1` — no packager writes provenance.** Not one of `shaka-packager`, `srs`, `owncast`, `gpac`
+  or `OvenMediaEngine` contains a single genuine provenance token. Every carriage implementation found
+  this pass is a **sidecar**: a signer that runs *after* the packager (Qualabs) or a validator that runs
+  *inside the player* (ARD, SVTA, Security4Media). **The packager itself remains unclaimed, and it is
+  the one component every broadcaster already runs.**
+- **`147-G2` — the manifest carries nothing.** The HLS playlist (222 B) and the DASH MPD (1,233 B)
+  produced from a C2PA-carrying asset contain **no provenance field of any kind**. No instrument in
+  any region requires one, and no open tool emits one.
+- **`147-G3` — SCTE-35 is untouched.** Two permissive, independent SCTE-35 implementations, zero
+  provenance. Recorded as measured rather than assumed.
+
+### 🔴 Gap carried: `141-G3`, eighth pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass; the plane was carriage.
+Declared rather than silently dropped.

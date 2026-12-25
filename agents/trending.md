@@ -9,6 +9,37 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 147) — 🥇🥇🥇 **the agents that label a live stream are built by a Uruguayan company, a German public broadcaster and an industry alliance, and they have 3, 6 and 85 stars against the 29,541 of the server that carries their output**
+
+**The sealed prediction of this pass was that there is no open-source AI-labelling implementation at
+the carriage layer at all. It is REFUTED. There are at least five.** The gap was never in the
+engineering — it is in the **census channel**, which ranks by stars and therefore cannot see any of
+them. This is the **sixth consecutive pass whose headline comes from a refuted line.**
+
+**New this pass, all verified by bytes on the real default branch (`147-R2`):**
+
+| Repo | Licence (bytes) | ★ | Push | Why it matters |
+|---|---|---|---|---|
+| [qualabs/c2pa-live-video-toolkit](https://github.com/qualabs/c2pa-live-video-toolkit) | **Apache-2.0** (11,356 B) | 3 | 2026-10-06 | Signs **live CMAF DASH/HLS** two ways — **ManifestBox (§19.3)** and **VSI (§19.4)**. Full pipeline + **attack-proxy** + 3 npm packages. **LATAM.** |
+| [ARD-C2PA-SAMPLES/C2PA-hls.js-validation](https://github.com/ARD-C2PA-SAMPLES/C2PA-hls.js-validation) | **MIT** (1,105 B) | 6 | 2026-11-26 | A **public broadcaster's** fragment-level HLS.js validator with official + interim **trust lists**. |
+| [streaming-video-technology-alliance/common-media-library](https://github.com/streaming-video-technology-alliance/common-media-library) | **Apache-2.0** | 85 | 2026-12-24 | `@svta/cml-c2pa` — **the industry alliance's own validator**, never recorded here in 146 passes. |
+| [Security4Media/c2pa-video-player](https://github.com/Security4Media/c2pa-video-player) | **Apache-2.0** (11,356 B) | 7 | 2026-12-10 | Video.js player that displays Content Credentials — the presentation half. |
+| [ARD-C2PA-SAMPLES/c2pa_signfrag_awslambdakms](https://github.com/ARD-C2PA-SAMPLES/c2pa_signfrag_awslambdakms) | **MIT** (1,063 B) | 2 | **2025-01-04** | Fragment signing with the key in **KMS**. ⚠️ Unpushed ~2 years. |
+| [blakewallan/c2pa-manifest-validator](https://github.com/blakewallan/c2pa-manifest-validator) | **Apache-2.0** (11,282 B) | 0 | 2026-04-22 | Claims adaptive-streaming packages in scope. |
+| [Eyevinn/c2pa-demo-signer](https://github.com/Eyevinn/c2pa-demo-signer) | ⛔ **no licence file** | 0 | 2026-02-15 | The only **`emsg`** route found. 🔴 **No grant — unusable as it stands.** |
+| [lars-1987/metastrip](https://github.com/lars-1987/metastrip) | **MIT** (1,070 B) | **18** | 2026-12-22 | 🔴 **Strips C2PA and AI markers — and out-stars every signer above.** |
+
+🥇 **The graded verdict exists in production code, exactly as this KB prescribed.** Pass 146 put a
+two-valued PRESENT/ABSENT verdict on the unusable-token list. ARD's bridge independently ships a
+**three-valued** classification — `none` / `partial` / `generated` — keyed on **IPTC
+`digitalSourceType`** (`trainedAlgorithmicMedia` → generated;
+`compositeWithTrainedAlgorithmicMedia` → partial). **A prescription of this KB's method layer is
+confirmed by code it did not write.**
+
+🔴 **The agent layer's blind spot, named:** every implementation found is a **sidecar** — it signs
+after the packager or validates inside the player. **No agent writes provenance from inside the
+packaging step**, which is the only step every broadcaster already runs (`147-G1`).
+
 ## 2026-12-25 (pass 146) — 🥇🥇🥇 **the agents on this plane write a field that exists in no asset anywhere: 1,155 committed assets, 233 carrying XMP, 0 carrying Annex E**
 
 **Census channel, declared before the numbers** (`146-R1`): existence by `git ls-remote`, stars/push

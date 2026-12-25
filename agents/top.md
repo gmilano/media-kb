@@ -12986,3 +12986,67 @@ implementation of the duty, and this KB has listed it as the latter for two pass
 | [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | ⛔ **no licence file** (22 spellings × 2 branches) | 2 | 2026-12-25 | Writes all seven keys; **labels none of its own 695 assets**. |
 | [shwetankg07/legal-radar](https://github.com/shwetankg07/legal-radar) | **MIT** (1,070 B) | **0** | 2026-10-10 | 🥇 **New, and the single most useful row of this pass.** The only *permissive* source this KB has reached that states India's duty operationally, rule by rule. **0 stars.** |
 | [Guru-Dronacharya/Sutra](https://github.com/Guru-Dronacharya/Sutra) | ⛔ **no licence file** (22 spellings × 2 branches) | 0 | 2026-12-01 | ⛔ **DO NOT CITE AS LAW.** `corpus/it_rules_2026.txt` is a **synthetic statute**, self-labelled *"SAMPLE – NOT OFFICIAL TEXT"*, with rule numbers that **do not match the real amendment**. |
+
+---
+
+## Pass 147 (2026-12-25) — the CARRIAGE plane: 🥇🥇🥇 **the agents that label a live stream exist, and the census channel cannot see them because they have 0–7 stars while the tool that destroys their output has 29,541**
+
+**Sealed prediction `147-P2` said there was no open-source AI-labelling implementation at the carriage
+layer at all. It is REFUTED, and the refutation is the finding.** There are at least five, they are
+permissive, they implement the C2PA specification **by section number**, and the most complete one is
+built by a **Uruguayan** company. Every one of them is invisible to a census ranked by stars.
+
+**Verification for every row below (`147-R1`):** existence by `git ls-remote`; current owner/name
+re-checked against `search/repositories` (`147-R3` — see the `OvenMediaEngine` row); licence **by
+bytes** from `raw.githubusercontent.com` on the **real default branch resolved by
+`ls-remote --symref`**, never by guessing `main`/`master` (`147-R2`); family by **grant verb** with
+whitespace normalised before matching; stars and push date from `search/repositories` on 2026-12-25.
+
+### The carriage-layer agents, verified
+
+| Repo | Licence (bytes, by grant verb) | ★ | Push | What it **actually** does at the carriage layer |
+|---|---|---|---|---|
+| [qualabs/c2pa-live-video-toolkit](https://github.com/qualabs/c2pa-live-video-toolkit) | **Apache-2.0** (11,356 B) | 3 | 2026-10-06 | 🥇🥇🥇 **The most complete open implementation on this plane, and it is LATAM.** Signs **live CMAF DASH/HLS** by two spec methods — **ManifestBox (C2PA §19.3)** and **VSI, Verifiable Segment Information (§19.4)** — selected by a strategy factory. Ships `streamer`→`signer`→`origin-server`→`attack-proxy` plus a `manifest-server`, and publishes **three npm packages**. Validation via `@svta/cml-c2pa`. |
+| [ARD-C2PA-SAMPLES/C2PA-hls.js-validation](https://github.com/ARD-C2PA-SAMPLES/C2PA-hls.js-validation) | **MIT** (1,105 B) | 6 | 2026-11-26 | 🥇🥇 **A public broadcaster's own fragment-level validator** (`@nettrek/c2pa-hls-bridge`, © netTrek GmbH). Intercepts HLS.js fragment loading, scans for the `uuid` box (`0x75756964`) per the C2PA BMFF-embedding section, keeps a **timecode-mapped interval tree**, and ships **official + interim trust lists**. |
+| [ARD-C2PA-SAMPLES/c2pa_signfrag_awslambdakms](https://github.com/ARD-C2PA-SAMPLES/c2pa_signfrag_awslambdakms) | **MIT** (1,063 B) | 2 | 2025-01-04 | Signs **fragments** with HLS/DASH output on Lambda + S3 + KMS. The only row here that places the signing key in a **KMS**, which is what a broadcaster will actually ask for. ⚠️ **No push in ~2 years.** |
+| [streaming-video-technology-alliance/common-media-library](https://github.com/streaming-video-technology-alliance/common-media-library) | **Apache-2.0** | 85 | 2026-12-24 | 🥇 **The industry alliance's own validator** (`@svta/cml-c2pa`), and the dependency the Qualabs plugins validate with. Actively pushed. **This KB has catalogued the streaming plane for 147 passes and never recorded it.** |
+| [Security4Media/c2pa-video-player](https://github.com/Security4Media/c2pa-video-player) | **Apache-2.0** (11,356 B) | 7 | 2026-12-10 | React + Video.js player that validates video Content Credentials and displays them. The **presentation** half of the duty, permissively licensed. |
+| [blakewallan/c2pa-manifest-validator](https://github.com/blakewallan/c2pa-manifest-validator) | **Apache-2.0** (11,282 B) | 0 | 2026-04-22 | States **adaptive streaming packages** in scope. 0 stars. |
+| [Eyevinn/c2pa-demo-signer](https://github.com/Eyevinn/c2pa-demo-signer) | ⛔ **no licence file** (19 spellings, real default branch `master`) | 0 | 2026-02-15 | **emsg + uuid box approaches for live streaming** — the `emsg` route is a carriage mechanism nothing else here uses. 🔴 **UNUSABLE BY GLOBANT AS IT STANDS:** no licence file, so no grant. Worth an upstream request, not a vendoring decision. |
+| [Eyevinn/c2pa-demo-landing](https://github.com/Eyevinn/c2pa-demo-landing) | ⛔ **no licence file** (19 spellings, real default branch `master`) | 0 | 2026-02-15 | The verification front-end for the above. Same blocker. |
+| [lars-1987/metastrip](https://github.com/lars-1987/metastrip) | **MIT** (1,070 B) | **18** | 2026-12-22 | 🔴 **The counter-current, and it out-stars every signer here.** Strips metadata, **C2PA Content Credentials and AI markers** from photos, PDFs, Office docs and video. **Pass 142's finding holds on the carriage plane too: the trending channel is ranked by this plane's own opposite.** |
+
+### The tool that is actually in the pipeline, measured by execution
+
+| Tool | Licence | What it did to a C2PA-carrying asset | Exit code |
+|---|---|---|---|
+| **ffmpeg 6.1.1** (`-c copy` remux) | LGPL/GPL | 🔴 **DESTROYED the manifest box** | **0** |
+| **ffmpeg 6.1.1** (`-f hls -hls_segment_type fmp4`) | LGPL/GPL | 🔴 **DESTROYED it** — absent from `init.mp4` and from every `.m4s` segment | **0** |
+| **ffmpeg 6.1.1** (`-f dash`) | LGPL/GPL | 🔴 **DESTROYED it** — absent from init and chunks; the `.mpd` (1,233 B) carries no provenance field | **0** |
+| **ffmpeg 6.1.1** (`-f mpegts`) | LGPL/GPL | 🔴 **DESTROYED it** — confirms pass 146's `NOT_CARRIABLE` for the broadcast container | **0** |
+| [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | **MIT** (1,101 B) | 🥇 **PRESERVED it byte-for-byte** — 23,447 B in, 23,447 B out, `bytes.Equal` **true**, `MisplacedBoxes` empty; and 23,482 → 23,482 for the two-box **merkle** case | 0 |
+
+🥇🥇🥇 **This is the commercial answer of the pass, and it is a one-library swap, not a standards
+campaign.** On one identical asset, the industry-default tool silently removes the field and reports
+success, and an MIT Go library preserves it exactly. `ffmpeg -h full` contains **zero** occurrences of
+`c2pa` and no `jumbf` or `provenance` option, and **none** of `-movflags frag_keyframe`,
+`frag_keyframe+empty_moov`, `frag_keyframe+write_colr` or `-map_metadata 0` changed the outcome.
+📌 **A deployer who packages with ffmpeg ships content that claims compliance and carries nothing,
+and nothing in the toolchain tells them.**
+
+### A correction this pass owes, and pays
+
+| Repo | This KB said | Verified truth | How it was caught |
+|---|---|---|---|
+| `AirenSoft/OvenMediaEngine` | an existing repo under that owner | 🔴 **That owner/name NO LONGER EXISTS.** It is **[OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine)**, **AGPL-3.0** (34,453 B), **3,321★**, pushed 2026-12-16 | `git ls-remote` on the old name says **EXISTS** (GitHub serves a silent permanent redirect); `search/repositories` with `repo:AirenSoft/OvenMediaEngine` returns **HTTP 422, "resources do not exist"**. A control on a genuinely absent repo returns **ABSENT**, so `ls-remote` is not merely agreeing with everything (`147-R3`). |
+
+### Licence badge against licence bytes, this pass's lot
+
+**4 of 11** carriage repos report **`NOASSERTION`** in `search/repositories` while carrying a canonical
+licence file that the byte read classifies without ambiguity: `shaka-packager` (**BSD**, 3,166 B),
+`hls.js` (**Apache-2.0**, 1,337 B), `dash.js` (**BSD**, 1,785 B, in `LICENSE.md`), `c2pa-rs`
+(**dual MIT 1,082 B + Apache-2.0 11,334 B**). **36 % disagreement.** Pass 146 reported the
+badge-vs-bytes streak as broken at 16 passes on a lot of canonical templates; on this lot it is back.
+📌 **`Pattern 412` holds and is re-confirmed: read the grant verb, never the badge — and never the
+byte count, since `c2pa-rs` and `Security4Media/c2pa-video-player` share 11,356 B/11,334 B Apache
+texts while sharing no code.**

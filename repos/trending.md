@@ -10,6 +10,53 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 147) — 🥇🥇🥇 **the infrastructure finding is a one-library swap: on one identical asset ffmpeg destroys the provenance box in all four delivery paths and exits 0, while an MIT Go library preserves it byte-for-byte**
+
+**This is the first finding in this KB's history established by EXECUTION rather than census.** An
+asset was built carrying a real C2PA `uuid` box (UUID `d8fec3d6-1b0e-483c-9297-5828877ec481`,
+`box_purpose` per the C2PA BMFF-embedding section), confirmed as valid 4-second video by `ffprobe`,
+and then put through the delivery operations a broadcaster actually runs.
+
+| Operation | Tool | Result | Exit |
+|---|---|---|---|
+| `-c copy` remux | ffmpeg 6.1.1 | 🔴 **box GONE** | **0** |
+| `-f hls -hls_segment_type fmp4` | ffmpeg 6.1.1 | 🔴 **GONE** from `init.mp4` and every `.m4s` | **0** |
+| `-f dash` | ffmpeg 6.1.1 | 🔴 **GONE** from init + chunks; `.mpd` (1,233 B) has no provenance field | **0** |
+| `-f mpegts` | ffmpeg 6.1.1 | 🔴 **GONE** — confirms pass 146's `NOT_CARRIABLE` | **0** |
+| decode → encode | **Eyevinn/mp4ff** (MIT) | 🥇 **PRESERVED**: 23,447 → 23,447 B, `bytes.Equal` **true**, `MisplacedBoxes` empty | 0 |
+| decode → encode, **two** boxes (merkle) | **Eyevinn/mp4ff** (MIT) | 🥇 **PRESERVED**: 23,482 → 23,482 B, byte-identical | 0 |
+
+🔴 **It cannot be configured away.** `ffmpeg -h full` contains **zero** occurrences of `c2pa` and no
+`jumbf` or `provenance` option. `-movflags frag_keyframe`, `frag_keyframe+empty_moov`,
+`frag_keyframe+write_colr` and `-map_metadata 0` were each tried: **the box did not survive any of
+them.** 📌 **The field is not dropped by a platform policy — it is dropped by the default packaging
+step, silently, with a success exit code.** That is the mechanism behind the industry report that no
+major platform preserved a credentialed video's manifest: the strip happens before the platform.
+
+🥇 **mp4ff's preservation is deliberate, not accidental.** Its own `CHANGELOG` records that
+re-encoding *"no longer drops or moves boxes such as C2PA `uuid` boxes"*, and
+`TestDecodeSegmentWithUUIDBeforeSidx` asserts that a segment carrying a manifest box **where
+`c2pa-rs` places it** re-encodes to identical bytes so the first `sidx` still references the `moof`.
+**That test was run here and passes**, together with `TestDecodeInitBoxes` and five UUID tests.
+
+**Verified infrastructure rows this pass** — licence by bytes on the **real default branch**:
+
+| Repo | Licence (bytes) | ★ | Push | Carriage status |
+|---|---|---|---|---|
+| [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | **MIT** (1,101 B) | 670 | 2026-12-24 | 🥇 **Preserves.** The remedy. |
+| [shaka-project/shaka-packager](https://github.com/shaka-project/shaka-packager) | **BSD** (3,166 B) | 2,687 | 2026-12-19 | Provenance-blind: 0 hits / 1,887 files |
+| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B) | 29,541 | 2026-12-24 | Provenance-blind (default branch **`develop`**) |
+| [gpac/gpac](https://github.com/gpac/gpac) | 🔴 **LGPL-2.1** (26,425 B) | 3,344 | 2026-12-17 | Copyleft; tool-boundary use only |
+| [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) | 🔴 **AGPL-3.0** (34,453 B) | 3,321 | 2026-12-16 | **Renamed from `AirenSoft/` — see `147-R3`** |
+| [Comcast/scte35-go](https://github.com/Comcast/scte35-go) | **Apache-2.0** (11,356 B) | 47 | 2026-12-21 | SCTE-35: 0 provenance |
+| [futzu/threefive](https://github.com/futzu/threefive) | **MIT** (1,073 B) | 165 | **2024-11-27** | SCTE-35: 0 provenance; ⚠️ stale 2 yrs |
+
+🔴 **`147-P7` CONFIRMED and extended: 684 committed media assets across two carriage repositories
+(`mp4ff` 54, `shaka-packager` 630) and NOT ONE carries a C2PA or JUMBF structure.** Added to pass
+146's 1,155 implementer assets: **1,839 assets measured across this plane, zero conformant.**
+🥇 **The sharpest detail: the one library that provably preserves the field ships 54 assets and not a
+single fixture that contains it.** Its C2PA test builds the box in code, from a string literal.
+
 ## 2026-12-25 (pass 146) — 🥇🥇🥇 **the container boundary is a property of the KEY CLASS, not of the container — and the broadcast delivery container carries neither**
 
 This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.

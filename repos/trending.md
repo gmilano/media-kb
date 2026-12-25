@@ -10,6 +10,62 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 134) — infrastructure for the sound-post & dub-stage plane: **OMF has two readers on Earth and neither is permissive, a licence that reads as zlib inverts zlib's one binding clause, and the MIT law closes once its base is re-factored from 1,026 to 1,025**
+
+**Plane:** sound post — the dub-stage turnover. **Envelope:** `compose/predictions_pass134.md` (`d201ee9`,
+sealed and pushed before the first search). **Licences read from cloned bytes; existence by
+`git ls-remote`, 29/29.**
+
+### The format tier — `134-R1`
+
+| Repo | License (read) | ★ | Last push | Note |
+|---|---|---|---|---|
+| [Omfoo](https://github.com/OmfooGuy/Omfoo) | 🔴 **bespoke modified-zlib** (1,595 B) | 4 | 2022-09-12 | Windows DLL for reading OMF |
+| [libomf](https://github.com/MartinDelille/libomf) | **LGPL-2.1** (26,526 B) | 1 | 2018-10-09 | Read/write OMF — unpushed 8 years |
+| [OLAAF](https://github.com/dmajorsound/OLAAF) | GPL-2.0 (17,711 B) | 1 | 2026-12-24 | AAF import for Reaper — only AAF bridge into a non-Avid DAW |
+| [AAF_Collider](https://github.com/czyz/AAF_Collider) | MIT (1,066 B) | 8 | 2023-02-24 | Gathers media referenced by a Media Composer AAF |
+| [pyaaf2](https://github.com/markreidvfx/pyaaf2) | MIT (1,076 B, re-read) | 179 | 2024-11-25 | Carried from pass 133, re-verified unchanged |
+
+🔴🔴 **`"Open Media Framework"` returns exactly 2 repositories, 5 stars between them, and NEITHER is
+MIT/Apache/BSD.** **An engagement that must ingest OMF has no permissive option at any star level** —
+strictly worse than pass 133's picture-side finding. 📌 **OMF is simultaneously live in commercial
+delivery specs (the 2 GB ceiling is why houses prefer AAF) and dead in open source.**
+
+### 🥇🥇🥇 `134-R2` — the licence that resembles zlib and reverses it
+
+`Omfoo`'s licence is zlib with **"an acknowledgment… is required"** where canonical zlib says
+**"would be appreciated but is not required"**, plus a **COM IID reuse ban** and a **trademark
+restriction** — **5 restrictions against zlib's 3**. ✅ Canonical wording confirmed against SPDX first.
+🔴 **No byte test and no SPDX badge catches this; only reading the clause does.** => **`NOASSERTION`
+under 2,000 B means bespoke, and bespoke is read clause by clause, never pattern-matched.**
+
+### 🥇🥇 `134-R3` — the MIT law closes at 15/15 once re-factored
+
+`134-P6` **REFUTED** (2 misses of 7), and both misses closed the law:
+`MarkerMatic` **+38 = a SECOND copyright line** (37 B + its newline); `ardour-mcp` **+1 = a trailing
+space with no terminating newline** (confirmed by diff).
+
+```
+MIT_bytes = 1025 + len(title) + Σᵢ (len(copyright_lineᵢ) + 1) + len(trailing whitespace)
+```
+
+✅ **Residue exactly 1,025 on 8/8 this pass, and it reproduces pass 133's 7/7** — on one copyright line
+the two forms are the same number. 📌 **`1,026` was a single-line special case wearing a general case's
+clothes.** 🔴 **The Apache limb does NOT close** (`134-G1`): `soundcraft/LICENSE-APACHE` is 10,174 B with
+the **appendix absent but the patent grant intact** (benign, Rust dual-licence convention), while
+`open-dubbing` is **11,325 B — 32 B short with the appendix present, and those 32 bytes are unexplained.**
+**Published as a gap, not rounded away.**
+
+### 🔴🔴🔴 `134-R4` — the method finding: twelve licence absences that were a 403
+
+`gh api repos/{owner}/{repo}/contents/LICENSE` over **9 spellings** returned **ABSENT on 12 of 12**.
+**All twelve were false.** The positive control (`pyaaf2`, catalogued at 1,076 B) **returned ABSENT in the
+same batch**, exposing an **HTTP 403** — per-repository content reads are session-scoped;
+`search/repositories` is not. ✅ **Working channel: `git clone --depth 1` reaches any public repository.**
+🥇 **`133-R2`'s positive-control rule paid for itself by PREVENTING a publication.** 🔴 **And `curl -sI`
+is not merely broken: its first line is the proxy's `200 Connection Established` for a real repo and a
+fake one alike, so `curl -sI URL | head -1` reports `200 OK` for a repository that does not exist.**
+
 ## 2026-12-25 (pass 133) — infrastructure for the assistant-editing & conform plane: **both licence constants closed as formulas, the MIT base turns out to have had a title baked into it, and the format Avid ships is read by two libraries nobody has touched in two years**
 
 🥇🥇🥇 **THE MIT FORMULA GAINS A TERM IT ALWAYS NEEDED: THE TITLE LINE.**

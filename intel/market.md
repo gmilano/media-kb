@@ -28463,3 +28463,175 @@ NONE of them** — because the binding document was never about the worker. **It
 📌 **Standing law after three passes: where the duty attaches to a PERSON, union presence predicts the
 instrument; where it attaches to a FILE, the buyer predicts it and the union is a separate, weaker
 overlay.**
+
+## Market size — pass 134 addendum (2026-12-25): the AI dubbing & localization segment, sized four ways within a 1.5× spread
+
+🥇 **The narrowest segment spread this KB has recorded.** Four independent estimates:
+
+| Source type | Figure | Base year | CAGR |
+|---|---|---|---|
+| AI dubbing & localization market | **USD 1.4 bn** | 2025 | 24.1 % (2026–2036) |
+| AI dubbing tools market | **USD 1.16 bn** | **2026** | 14.2 % |
+| AI-assisted voice-over localization | **USD 1.11 bn** | 2025 | 18.5 % (2026–2034) |
+| AI localization **for OTT** (narrower scope) | **USD 0.91 bn** | **2026** | — |
+
+📌 **Figure to stand behind: ~USD 1.0–1.2 bn in 2026, growing in the high teens.** The 0.91 figure is a
+narrower scope (OTT only), not a disagreement. ✅ **Spread of ~1.5× on comparable scopes, against the
+28× this file recorded for connected TV (pass 32) and the 100× for AI dubbing's own scope at pass 12.**
+🔴 **All four are vendor or market-research publications; none is a national statistic.** 📌 **What is
+NOT sized anywhere: the professional dub stage itself.** The money is counted for *replacing* dubbing
+labour and not for the facilities that currently do it — **so the segment that a studio engagement
+actually buys has no published number.**
+
+## Opportunities by region — pass 134 (2026-12-25): the sound-post & dub-stage plane, **where the SAME turnover that pass 133 found bound by a private spec in all four regions is bound by STATUTE in all four — because the sound carries a PERSON**
+
+🥇🥇🥇 **The finding of the pass, and it is a two-pass result that neither pass could have produced alone.**
+
+| | Picture side — pass 133 | 🔴 Sound side — this pass |
+|---|---|---|
+| What travels | a **file** (EDL/AAF/OTIO) | a **performance** (a human voice) |
+| Binding instrument | private **delivery specification**, written by the buyer | 🔴 **statute**, in all four regions |
+| Who writes it | the buyer (Netflix/DPP/NABA) | 🔴 **the legislature** |
+| Class across regions | identical in 4/4 | 🔴 **identical in 4/4 — and a different class** |
+
+📌 **The instrument does not follow the craft, the region, or the union. It follows WHAT IS INSIDE THE
+FILE.** The turnover *package* is a buyer spec on both sides (`134-P3a` **HIT**: the handle length, reel
+breakdown, 2-pop and start-timecode convention are set by the dub stage's own spec sheet, and the sources
+agree only that *"a studio's own spec should override the general guidance"*). **The moment the package
+contains a synthesised human voice, a statute attaches — in every region measured.**
+
+🔴 **`134-P3b` REFUTED, and this is the refutation that produced the headline.** The pass predicted that
+every statutory duty on the sound plane would attach to **loudness** (the noun carved out to passes 71 and
+91). **It does not. Four regions attach statutory duties to the VOICE, and none of those four is a
+loudness duty.** 📌 **The carve-out was drawn around the wrong noun: this pass carved out the duty it
+already knew about and walked into the one it did not.**
+
+### North America
+
+**Instrument: a patchwork of STATE statutes plus an unfinished federal bill — the only region with no
+single national instrument.**
+
+- 🔴 **No federal AI statute.** The **NO FAKES Act** (voice and likeness) has been introduced repeatedly
+  and **is not enacted**. **Tennessee's ELVIS Act** protects voice as a property right at state level.
+- **California AI Transparency Act** — reported **operative 1 January 2026**, with **enforcement fines
+  from April 2026**.
+- **New York** — 🔴 **sources conflict and the conflict is left standing** (`134-G2`): one reports a
+  synthetic-performer law effective **June 2026**, another an *AI in Media Transparency Act* taking effect
+  in **2027**. **Not resolved this pass; do not quote a New York date to a client.**
+- **Labour:** the **2026 IATSE negotiations** (below-the-line crew, which is where assistant editors and
+  sound editors sit) are reported to be addressing AI in post-production explicitly. 🔴 **Outcome
+  unverified** — carried as `134-G3`.
+- **Adoption:** one statistics aggregator reports **77.5 % of American Cinema Editors members** using AI
+  in professional post-production in Q2 2026, with **transcription and audio cleanup the most common
+  uses**. 🔴 **Low-authority source, single origin, no primary study found. Quoted as a claim, not a
+  number this KB stands behind.**
+
+🥇 **Opportunity:** the **compliance-evidence product**, and NA is the region that needs it most *because*
+it is fragmented — a studio delivering to all 50 states needs one artefact that satisfies the strictest.
+**Build: a per-asset disclosure ledger keyed to the state of distribution.** 📌 **Pattern 365.**
+
+### EMEA
+
+**Instrument: ONE statute, extraterritorial, with the sharpest teeth and a firm date.**
+
+- 🥇 **EU AI Act (Regulation (EU) 2024/1689) Article 50** transparency duties apply from
+  **2 August 2026**, including a **machine-readable marking duty** for providers of synthetic-audio
+  systems.
+- **Grace period:** systems already on the EU market before 2 August 2026 are reported to have until
+  **2 December 2026** to implement machine-readable watermarking (attributed to the Digital Omnibus
+  revision).
+- **Separate audience-disclosure duty** on dubbing studios and distributors — reported to apply
+  **whether or not the performer consented**, and to require disclosure *"clearly perceivable by users"*,
+  with penalties cited **up to 3 % of global annual turnover**.
+- 🥇 **The carve-out that defines the market:** a professional voice actor recording an adapted script in a
+  booth under a human artistic director **is not an AI system generating audio**. **Fully synthetic voice
+  replacement is.** 📌 **This is the cleanest regulatory line on the whole plane and it is worth money:
+  it tells a studio exactly which of its workflows is in scope.**
+- **Enforcement is already real:** in **April 2026, 25 French dubbing actors obtained removal of 47
+  AI-generated voice models** reproducing their voices without consent or payment, from a US-based
+  platform. 🔴 **Extraterritorial by design — anyone targeting the EU public is in scope, wherever
+  established.**
+- **Open source:** EMEA's two dubbing repositories both exist to serve **minority languages** —
+  `Softcatala/open-dubbing` (Apache-2.0, 443★, Catalan) and `Edmon02/armenian-video-dubbing`
+  (Apache-2.0, 4★). 📌 **EMEA contributes the best CONCEPT and the smallest code.**
+
+🥇 **Opportunity:** **watermarking-at-the-mix**, not watermarking-at-export. The Article 50 marking duty
+falls on the *provider of the synthetic-audio system*; a studio that mixes a synthetic line into a stem
+needs the marking to survive the mix. **Build: provenance that survives stem-summing.** 📌 **Pattern 364
+— and `FinalPass`'s stem-sum null test is the acceptance check it needs.**
+
+### APAC
+
+**Instrument: three national regimes with three different philosophies, and the region's open source is
+the largest on the plane.**
+
+- 🔴 **India — the strictest near-term regime.** Amendments to the **IT Rules took effect 20 February
+  2026**: platforms in breach risk **loss of safe-harbour**, and a **three-hour takedown window** applies
+  to certain categories of unlawful synthetic content. **Localization vendors serving Indian platforms are
+  reported to be in scope.**
+- **South Korea — the broadest framework.** The **AI Basic Act took effect 22 January 2026** with its
+  enforcement decree. 🥇 **Content that is obviously AI-generated — including via a label embedded in the
+  output — is EXEMPT under the decree's exception clause.** 📌 **Korea therefore pays you to watermark: the
+  marking is not a burden, it is the exemption.**
+- **Japan — light-touch.** Non-binding **soft law**; **no content-labelling obligation applies to
+  AI-generated translations.**
+- 🥇🥇 **APAC holds the plane's code.** `krillinai/OpenCreator` (Apache-2.0, **15,180★**),
+  `buxuku/SmartSub` (MIT, 6,425★), `liuzhao1225/YouDub-Desktop` (Apache-2.0, 6,042★),
+  `stepfun-ai/Step-Audio-EditX` (Apache-2.0, 1,011★). **All four are permissive. All four are Chinese.**
+- **Demand:** one vendor guide puts APAC at **33 % of localization market share in 2026** and
+  fastest-growing. 🔴 Vendor-sourced.
+
+🔴 **`134-P9` REFUTED** — the pass predicted APAC would yield **no** permissively-licensed sound-post
+repository. **It yields the four largest on the plane.** 📌 **And the reason the prediction was wrong is
+itself the regional finding: the pass probed APAC with the PROFESSIONAL craft nouns, and APAC's
+contribution is on the CONSUMER localization axis at scale.** ✅ **Probing in Japanese changed the answer
+outright: `"audio post" japan`, `dubbing tool korea` and `ADR recording japanese` each returned **0**,
+while `吹き替え` returned **16** and `音響効果` returned **4**.** 🥇 **Six English probes read as an
+APAC vacuum; one Japanese probe read as a populated plane. The zero was the probe's, not the region's** —
+healthcare's `3052-G4` lesson reproducing in media.
+
+🥇 **Opportunity:** **Korea first.** It is the one jurisdiction where the compliance artefact (an embedded
+label) is also the **exemption**, so the product has a positive ROI rather than a cost-avoidance story.
+📌 **Pattern 366.**
+
+### LATAM
+
+**Instrument: the only region that regulates the CRAFT rather than the technology — and the strictest
+text on the plane.**
+
+- 🥇🥇🥇 **Mexico.** A reform to the **Federal Copyright Law and the Federal Labour Law** was published
+  **14 May 2026** — reported as **Mexico's first sector-specific AI regulation**. Coverage of the dubbing
+  article describes **dubbing of foreign films into Spanish or any indigenous language being required to be
+  performed by real people**.
+- 🔴 **The scope is genuinely contested and this file does not resolve it** (`134-G4`): some outlets report
+  an **outright ban** on AI voices in dubbing and animation; a more cautious analysis says the law **does
+  not ban AI dubbing outright** but makes **unauthorised voice-clone dubbing legally actionable**.
+  **Two materially different products follow from the two readings. Read the published text before
+  advising.**
+- 📌 **Why it binds the region:** Mexico is reported to hold **~65 % of Latin American dubbing
+  production**. **A Mexican rule is a regional rule by market share, not by treaty.**
+- **Brazil:** the dubbing association has **proposed** protections in Brazil's AI bill and a **Senate
+  proposal** exists. 🔴 **Nothing enacted found.** 📌 **Note this is the SECOND consecutive pass to leave a
+  Brazil question open** — pass 133's `133-G4` (federal audiovisual incentive) is still unresolved.
+- 🔴 **Zero LATAM-origin repositories found on this plane**, in English, Spanish or Portuguese. **Stated
+  as a measured gap, not inferred from silence.**
+
+🥇 **Opportunity, and it is the inverse of every other region's:** elsewhere the product proves that
+synthetic voice was **disclosed**; in Mexico the product must prove that the voice was **human**.
+**Build: a human-performance attestation — booth session logs, performer identity, take provenance —
+not a watermark.** 📌 **Pattern 367.** 🥇 **This is the third consecutive pass in which LATAM is not the
+laggard but the region that writes the sharpest instrument** (`c51` caidas, `c52` Anvisa in healthcare;
+Mexico here).
+
+## Pass 134 (2026-12-25) — cross-region reading: **the instrument follows the CONTENTS of the file**
+
+**Standing law after four passes, restated and now sharper.** Pass 131: where the duty attaches to a
+**person**, union presence predicts the instrument. Pass 132: it is the duty-**holder**'s union, not the
+craft's. Pass 133: where the duty attaches to a **file**, the **buyer** predicts it and the union is a
+weaker overlay. 🥇 **Pass 134: where the file CONTAINS a person, the LEGISLATURE predicts it — and the
+buyer's spec governs everything else in the same package.**
+
+📌 **Both instruments bind the same AAF at the same moment.** The handles, reels and 2-pop come from the
+dub stage's spec sheet; the synthetic line inside track 14 comes under Article 50, the IT Rules, the AI
+Basic Act or the Mexican reform depending on where it plays. 🔴 **A delivery-compliance product that
+checks only the spec sheet passes a package that is unlawful in four regions.**

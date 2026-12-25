@@ -9,6 +9,45 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 134) — 🥇🥇🥇 **eight craft nouns return a true zero and the ninth returns twelve GAMES, the plane's most-adopted artefact is the one licence Globant cannot embed, and a 403 manufactured twelve licence absences that only a positive control stopped from being published**
+
+**Plane:** sound post — the dub-stage turnover. **Envelope:** `compose/predictions_pass134.md` (`d201ee9`,
+sealed **and pushed to the remote before the first web search**; remote HEAD verified `== d201ee9`).
+**Carve-outs declared at seal:** loudness/R128/CALM (passes 71 & 91) and the picture-side conform
+(pass 133). **Scorecard: 4 HIT · 5 REFUTED · 1 SPLIT · 2 OPEN.**
+
+🥇 **The ninth term earned its keep before the pass began.** Pass 133 ranked the colour/dailies-grading
+plane 🥇🥇🥇 for this run. **The cardinality threshold — fixed this pass — struck it** (`dailies` carries
+**12 headings** across all eight files; pass 59 owns it end to end) **and promoted the candidate pass 133
+ranked second.** 📌 **A threshold tuned to flatter its author does not strike its author's own top pick.**
+
+**New this week on this plane — all verified 2026-12-25 by `git ls-remote` (29/29) and by reading cloned
+licence bytes:**
+
+| Repo | License | ★ | Last push | Why it is new here |
+|---|---|---|---|---|
+| [MarkerMatic](https://github.com/jms5194/MarkerMatic) | MIT (1,113 B, read) | 57 | 2026-12-13 | Most-starred permissive tool that touches a real mix stage — cueing between consoles and DAWs |
+| [ProTools-Post-Swiss-Knife](https://github.com/sebedard-creator/ProTools-Post-Swiss-Knife) | MIT (1,075 B, read) | 1 | 2026-12-08 | The **only** ADR-side tool found on the plane |
+| [conformkit](https://github.com/hug0-l/conformkit) | MIT (1,080 B, read) | 1 | 2026-10-19 | The only artefact naming film/TV **sound** post in its own description |
+| [FinalPass](https://github.com/alexeymohr/FinalPass) | MIT (1,068 B, read) | 1 | 2026-10-03 | Delivery QC CLI — its **stem-sum null** is the dub stage's own acceptance test |
+| [ardour-mcp](https://github.com/pyroqbit/ardour-mcp) | MIT (1,069 B, read) 🔴 | 6 | 2025-06-16 | The only agent→DAW bridge on the plane — 🔴 **copyright line is the unfilled template** |
+| [OpenCreator](https://github.com/krillinai/OpenCreator) | Apache-2.0 | 15,180 | 2026-12-24 | Largest permissive dubbing stack found |
+| [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) | Apache-2.0 | 1,011 | 2026-04-09 | The plane's only permissive audio-edit **model** at scale |
+| [open-dubbing](https://github.com/Softcatala/open-dubbing) | Apache-2.0 (11,325 B, read) | 443 | 2025-07-08 | Only EMEA-origin dubbing pipeline — exists to serve Catalan |
+| [soundcraft](https://github.com/storytold/soundcraft) | **Apache-2.0 + MIT** (both read) | 4,894 | 2026-12-25 | 🥇 A **permissively licensed DAW** — the exception in a copyleft layer |
+
+🔴 **`"dialogue editor" stars:>=20` returns 12, and all 12 are game branching-dialogue editors** —
+noise species 9 (the sibling vertical) reproducing, with `gaming` as the sibling. **In film the noun is a
+job; in games it is a program; the program wins 12–0.** **`dialogue editor` joins the unusable list.**
+
+🔴 **`debpalash/VoiceStudio` — AGPL-3.0, 135,328★** (verified three ways, including presence in the
+`stars:>130000` band of 92 repositories) **is the most-adopted artefact on the plane and the one licence an
+embedded proprietary product cannot take.** 📌 Pass 60's thesis holds for a seventh craft plane.
+
+🥇 **`foley` was pre-registered as a probable unusable token and is the cleanest token on the plane:
+8 of the top 10 are genuinely audio.** 📌 **"This word has another meaning" is a hypothesis; this KB has
+been charging it as a finding. The captor must be measured.**
+
 ## 2026-12-25 (pass 133) — 🥇🥇🥇 **a 65-pass-old zero re-run verbatim and it did not move one repository, the assistant editor's dailies room turns out to have been rebuilt for a video generator, and the MIT formula this KB prescribed last pass fails on the plane's most-depended-on library**
 
 **Plane:** assistant editing, conform & turnover. **Envelope:** `compose/predictions_pass133.md` (`06ece43`,

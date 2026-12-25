@@ -15846,3 +15846,124 @@ this session, so FREE readability could NOT be tested and is NOT claimed** (`133
 reputation as a vendor convention, and one README falsified it in one fetch. The artefact that documents a
 standard's existence is often the open-source adapter, not the standards body's website — especially when
 the standards body's website is unreachable.**
+
+## Pass 134 (2026-12-25) — trends on the sound-post & dub-stage plane
+
+> **Noise series taken from the LOCAL counter**, per this KB's standing rule: local maximum re-read from
+> the files at seal was **`#250`**; this pass publishes **`#251`–`#258`**. 🔴 `rotation.json`'s
+> `noise_series_by_industry.media` read **198** at seal — **52 behind the files, and the THIRD consecutive
+> pass to find that field stale.** Corrected at close. The global `noise_series_next` belongs to other
+> runners and was not touched.
+
+### Trend 465 — 🥇🥇🥇 Noise series `#251`: **the craft noun is a PERSON in film and a PROGRAM in games, and the program wins the index 12–0**
+
+`"dialogue editor" stars:>=20` returns **12**. **All twelve are game branching-dialogue editors** —
+`whiskers` (301★, Godot), `TalkerMakerDeluxe` (139★), `Crochet` (123★), `Talkit` (105★),
+`TinyDialogueEditor`, `monologue`, `LE-dialogue-editor`, `DEVN`, `cyanide-studio/dialogue`,
+`Dialogue-Editor-Tutorial`, `ClearDialogue`, `VP-GAMES/DialogueEditor`. **Zero are film sound post.**
+🥇 **Noise species 9 — the sibling vertical (`#241`) — reproducing, and this time the sibling is
+`gaming`, another industry in this same twelve-industry rotation.** 📌 **The species now has a mechanism,
+not just instances: when a film craft is a JOB TITLE and the adjacent medium has a TOOL of the same name,
+the tool wins, because tools get repositories and jobs do not.**
+
+### Trend 466 — 🥇🥇🥇 Noise series `#252`: **a format still named in 2026 delivery specs has two readers on Earth and neither is permissive**
+
+`"Open Media Framework"` → **2 repositories**: `OmfooGuy/Omfoo` (4★, bespoke licence, last push
+**2022-09-12**, Windows DLL) and `MartinDelille/libomf` (1★, **LGPL-2.1**, last push **2018-10-09**).
+**Five stars between them. Neither MIT, Apache-2.0 nor BSD.** 🔴 **Meanwhile the delivery guidance read
+this pass still says to send OMF when the audio team asks for it** (OMF's **2 GB ceiling** being the usual
+reason to prefer AAF). 📌 **A format can be simultaneously LIVE in commercial practice and DEAD in open
+source, and the second fact is invisible from the first.**
+
+### Trend 467 — 🥇🥇🥇 Noise series `#253`: **a licence that reads as zlib and inverts the one clause that matters**
+
+`Omfoo`'s licence is zlib **with its attribution clause reversed** — canonical zlib says an acknowledgment
+*"would be appreciated but **is not required**"*; Omfoo says it **"is required"** — plus **two added
+restrictions** (a COM IID reuse ban and a trademark restriction), **five in total against zlib's three**.
+✅ Canonical wording confirmed against the SPDX list before asserting. 🥇 **The resemblance is the
+hazard.** 🔴 **Byte-length tests and SPDX badges both miss it; only reading the clause catches it.**
+=> **`NOASSERTION` under 2,000 B means bespoke, and bespoke gets read clause by clause.**
+
+### Trend 468 — 🥇🥇 Noise series `#254`: **the licence law was right and mis-factored — the base is 1,025**
+
+Pass 133 published `MIT = 1,026 + len(title) + len(copyright) + terminator` at 7/7. This pass broke it
+**twice** and the breaks closed it: `MarkerMatic` (+38) has **two copyright lines** and the formula counts
+only the first; `ardour-mcp` (+1) has **a trailing space and no terminating newline**.
+**Refactored: `1,025 + len(title) + Σ(len(copyrightᵢ)+1) + len(trailing whitespace)`** — residue exactly
+**1,025 on 8/8** this pass, **and it reproduces pass 133's 7/7**, because on a single copyright line the
+two forms are the same number. **Standing: 15/15.** 📌 **`1,026` was not wrong; it was a special case
+wearing a general case's clothes. The way to tell the difference is to find the term that varies —
+here, the NUMBER of copyright lines.**
+
+### Trend 469 — 🔴🔴🔴 Noise series `#255`: **a 403 manufactured twelve absences, and only a positive control stopped them being published**
+
+Reading licences through `gh api repos/{owner}/{repo}/contents/LICENSE` across **9 spellings** returned
+**ABSENT on 12 of 12** sound-post repositories. 🔴 **All twelve readings were false.** The control —
+`markreidvfx/pyaaf2`, catalogued by this KB at 1,076 B — **returned ABSENT in the same batch**, exposing
+the cause: *"GitHub access to this repository is not enabled for this session"*, **HTTP 403**.
+**Per-repository content reads are session-scoped; `search/repositories` is not.**
+✅ **Working channel: `git clone --depth 1` reaches any public repository** and returned every licence
+byte in this pass. 🥇 **`133-R2`'s positive-control rule paid for itself on the first pass that inherited
+it — by preventing a publication rather than enabling one.** 📌 **An absence is evidence only when a
+presence was proven through the SAME channel in the SAME batch.**
+
+### Trend 470 — 🔴 Noise series `#256`: **a broken verifier is survivable; a verifier that PASSES is not**
+
+15th consecutive pass measuring `curl -sI` as unusable — but this pass measured the **matched pair** and
+found the trap. For a repository that **exists** and one that **does not**, `curl -sI` returns **403 for
+both** (cannot discriminate) **and prints `HTTP/1.1 200 Connection Established` as its FIRST line for
+both**, because that line is the proxy's `CONNECT` reply. 🔴 **`curl -sI URL | head -1` therefore reports
+`200 OK` for a repository that does not exist.** 📌 **Every verifier must be run against a known-absent
+control, not only a known-present one.**
+
+### Trend 471 — 🥇🥇🥇 Noise series `#257`: **six English probes read as an APAC vacuum; one Japanese probe populated it**
+
+`"audio post" japan` → **0**. `dubbing tool korea` → **0**. `ADR recording japanese` → **0**.
+`dubbing india open source` → **0**. **`吹き替え` → 16. `音響効果` → 4.**
+🥇 **The zero belonged to the probe, not the region** — healthcare's `3052-G4` reproducing in media, and
+cheap to avoid. 🔴 **New sub-species, measured in the same batch: GitHub tokenises CJK by n-gram, so
+`吹き替え` substring-matches unrelated compounds** — a takoyaki shop's `紙吹雪` (confetti) and a desktop
+mascot's `吹き出し` (speech bubble) both scored. **3 of 16 hits are n-gram noise; 13 are genuinely
+dubbing.** 📌 **The Japanese analogue of the acronym floor (`44-R1`): short CJK queries have a
+substring floor the same way short Latin acronyms do.**
+
+### Trend 472 — 🥇🥇 Noise series `#258`: **the token this KB pre-registered as useless is the cleanest one on the plane**
+
+`foley` was sealed as a *probable* unusable token (surname, `Foley catheter`, Foley's theorem), predicting
+**≥7 of the top 10 off-plane**. Measured: **8 of 10 ARE audio** — only `foleys_gui_magic` (the surname, in
+a JUCE module) and `capsule-club-ui` miss. 🔴 **`134-P4` REFUTED.** 📌 **A craft noun that is also a
+surname is not thereby captured — the surname has to actually out-rank the craft, and here it does not.
+"This word has another meaning" is a HYPOTHESIS, and this KB has now been charging it as a finding.**
+🥇 **Correct generalisation: the captor must be MEASURED, never inferred from the existence of a
+homonym.**
+
+### Trend 473 — 🥇🥇🥇 **the same turnover is bound by a private spec on the picture side and by STATUTE on the sound side, in all four regions**
+
+Pass 133 found the picture-side conform bound by **a buyer's delivery specification in 4/4 regions** — the
+first plane in this KB whose instrument was the same class everywhere. **The sound side of the same
+turnover is bound by statute in 4/4**: **EU AI Act Art. 50** (from 2026-08-02, marking + disclosure,
+penalties to 3 % of global turnover), **India's IT Rules** (from 2026-02-20, three-hour takedown,
+safe-harbour loss), **Korea's AI Basic Act** (from 2026-01-22), **Mexico's copyright/labour reform**
+(published 2026-05-14). 🥇 **The instrument follows neither the craft nor the region but the CONTENTS of
+the file: the package is a spec, the voice inside it is a statute.** 🔴 **`134-P3b` refuted — the pass
+carved out `loudness` as the plane's statutory noun and the statutes turned out to attach to the VOICE.**
+
+### Trend 474 — 🔴 **the permissive code and the regulated act are in different hemispheres**
+
+Every one of the four largest permissive dubbing stacks is **Chinese** (`OpenCreator` 15,180★ Apache-2.0,
+`SmartSub` 6,425★ MIT, `YouDub-Desktop` 6,042★ Apache-2.0, `Step-Audio-EditX` 1,011★ Apache-2.0) — built
+in the region with the **lightest** disclosure duty on synthetic audio among those measured. **Every
+sharp statutory instrument is European or Latin American** — written where the permissive code is
+smallest (EMEA's two dubbing repositories total **447★** and both exist to serve minority languages).
+📌 **The build/comply split is geographic: the tools come from APAC, the obligations from EMEA and LATAM,
+and the integration work — which is Globant's actual product — sits in the gap.**
+
+### Trend 475 — 🔴 **the generation layer is served and the CRAFT layer is empty, on both ends of the plane**
+
+Foley **generation** has four models above 90★ (two Apache-2.0, one MIT). Foley **artistry** — mic
+placement, props, pit, spotting sessions — has **nothing at any star level**. The same shape holds for
+dialogue: four permissive **dubbing** stacks above 1,000★, **zero** tools for a dialogue editor.
+📌 **Open source on this plane automates the OUTPUT of a craft and never the PRACTICE of it** — which is
+why the craft nouns return a true zero while the plane's artefacts return thousands of stars. ✅ **This
+also explains `134-P1` and `134-P7` resolving in opposite directions in the same pass: the craft tier is
+genuinely empty (P1 hit) and the turnover tier genuinely is not (P7 refuted).**

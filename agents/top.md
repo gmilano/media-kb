@@ -11913,3 +11913,105 @@ of licence posture has evidence of nothing.**
 🥇 **This breaks pass 132's reading that the badge/bytes disagreement streak had ended at 11 repositories
 and 0 disagreements** — pass 132 hypothesised its batch was "dominated by canonical unmodified
 templates", and this pass shows that was the batch, not the world.
+
+## Pass 134 (2026-12-25) — the sound-post / dub-stage plane: **eight craft nouns return a true zero, the one that returns twelve repositories returns twelve GAMES, and the plane's most-adopted artefact is the one Globant cannot embed**
+
+**Plane:** sound post — the dub-stage turnover. **Envelope:** `compose/predictions_pass134.md` (`d201ee9`,
+sealed and **pushed to the remote before the first web search**; remote HEAD verified `== d201ee9`).
+**Carve-outs declared at seal:** loudness/R128/CALM (passes 71 & 91 own it) and the picture-side conform
+(pass 133 owns it). **All rows below verified 2026-12-25** — existence by `git ls-remote`, stars and
+last-push by `search/repositories`, licence by **reading the bytes of a cloned `LICENSE`**.
+
+### 🥇🥇🥇 The craft tier: a true zero on eight nouns, and a sibling-vertical capture on the ninth
+
+`134-P1` **HIT.** `search/repositories` at `stars:>=20`:
+
+| Craft noun | `stars:>=20` | Bare | Reading |
+|---|---|---|---|
+| `"re-recording mixer"` | **0** | 1 | true zero |
+| `"supervising sound editor"` | **0** | 1 | true zero |
+| `"dub stage"` | **0** | 4 | true zero |
+| `"dialnorm"` | — | 5 | true zero |
+| 🔴 `"dialogue editor"` | **12** | 271 | 🔴🔴🔴 **12 of 12 are GAME branching-dialogue editors** |
+| ✅ *positive control* `pyaaf2` | — | 5 | 179★ head — **channel confirmed live in the same batch** |
+| ✅ *positive control* `"audio post production"` | — | 56 | non-zero — **the plane is not invisible, the nouns are** |
+
+🔴 **The twelve, read to the bottom:** `LittleMouseGames/whiskers` (301★, MIT, *"A Visual Dialogue Editor
+made using the Godot Engine"*), `digiwombat/TalkerMakerDeluxe` (139★, MIT), `FaultyFunctions/Crochet`
+(123★, MIT), `ajboni/Talkit` (105★, MIT), `LittleLittleStory/TinyDialogueEditor` (53★),
+`monologue-tool/monologue` (53★, MIT), `Levrault/LE-dialogue-editor` (48★, GPL-3.0),
+`DillonHandyside/DEVN-DialogueEditorForVisualNovels` (47★), `cyanide-studio/dialogue` (41★, Apache-2.0),
+`KasperGameDev/Dialogue-Editor-Tutorial` (35★), `SkyAphid/ClearDialogue` (34★), `VP-GAMES/DialogueEditor`
+(26★, MIT). **Not one is film sound post. Twelve of twelve are narrative tooling for games.**
+🥇 **This is noise species 9 — the SIBLING VERTICAL (`#241`) — reproducing exactly, and the sibling is
+`gaming`, another industry in this same rotation.** 📌 **`dialogue editor` is added to the unusable-token
+list: in film it is a person, in games it is a program, and the program wins the index 12–0.**
+
+### Tier 1 — permissive and sound-post specific (the plane's real inventory)
+
+`134-P7` **REFUTED**, and the refutation is the better news: the pass predicted **fewer than 3** distinct
+sound-post turnover repositories and found **five**, of which **four are MIT**.
+
+| Agent / tool | Repo | License | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| conformkit | https://github.com/hug0-l/conformkit | MIT (**1,080 B, read**) | 1 | 2026-10-19 | Edit-list and conform toolkit **for film/TV sound post-production** (alpha) — the only artefact on the plane that names the craft in its own description |
+| FinalPass | https://github.com/alexeymohr/FinalPass | MIT (**1,068 B, read**) | 1 | 2026-10-03 | **Delivery QC CLI for post-production sound**: loudness, **stem-sum null**, M&E — the stem-sum null test is the dub stage's own acceptance check |
+| ProTools-Post-Swiss-Knife | https://github.com/sebedard-creator/ProTools-Post-Swiss-Knife | MIT (**1,075 B, read**) | 1 | 2026-12-08 | Utility for audio-post environments: **ADR**, note-taking — the only ADR-side tool found |
+| AAF_Collider | https://github.com/czyz/AAF_Collider | MIT (**1,066 B, read**) | 8 | 2023-02-24 | Media-copying script that takes an **AAF of a Media Composer sequence** and gathers its media — the turnover's first physical step |
+| MarkerMatic | https://github.com/jms5194/MarkerMatic | MIT (**1,113 B, read**) | 57 | 2026-12-13 | Automates **cueing and marker placement between consoles and DAWs** — the most-starred permissive tool that touches a real mix stage |
+| 🔴 ardour-mcp | https://github.com/pyroqbit/ardour-mcp | MIT (**1,069 B, read — see warning**) | 6 | 2025-06-16 | **MCP server for the Ardour DAW** — the only agent-to-DAW bridge found on this plane |
+| pyaaf2 | https://github.com/markreidvfx/pyaaf2 | MIT (**1,076 B, re-read this pass**) | 179 | 2024-11-25 | Read/write AAF — carried from pass 133; **re-verified, unchanged** |
+
+🔴 **Warning on `ardour-mcp`, and it is a licence warning, not a code one: its `LICENSE` copyright line is
+still the unfilled template — `Copyright (c) [year] [fullname]`.** **The grant names no grantor.** ✅ The
+body is otherwise canonical MIT (verified by diff against `alexeymohr/FinalPass`; the only other
+difference is a trailing space on the final line and no terminating newline). 📌 **Treat as
+licence-ambiguous and ask the author to fill it before shipping it in client work — this is the cheapest
+possible fix and the only blocker on the plane's one agent bridge.**
+
+### Tier 2 — the dubbing & synthetic-voice limb (permissive, abundant, and newly REGULATED)
+
+🔴 **Read `intel/market.md` for this pass before selling any of these: as of 2026 every one of the four
+regions attaches a STATUTORY duty to synthetic voice.** The code is permissive; the deployment is not free.
+
+| Agent / model | Repo | License | ★ | Last push | Region of origin | Note |
+|---|---|---|---|---|---|---|
+| OpenCreator (ex-KrillinAI) | https://github.com/krillinai/OpenCreator | Apache-2.0 | 15,180 | 2026-12-24 | APAC (CN) | Video translation + dubbing, 120+ languages — **the most-adopted permissive dubbing stack found** |
+| SmartSub | https://github.com/buxuku/SmartSub | MIT | 6,425 | 2026-12-23 | APAC (CN) | Subtitles, translation, **AI dubbing and voice cloning**, offline via local Whisper/FunASR |
+| YouDub-Desktop | https://github.com/liuzhao1225/YouDub-Desktop | Apache-2.0 | 6,042 | 2026-12-23 | APAC (CN) | AI video localization and dubbing |
+| Step-Audio-EditX | https://github.com/stepfun-ai/Step-Audio-EditX | Apache-2.0 | 1,011 | 2026-04-09 | APAC (CN) | **3B LLM-based audio edit model** — zero-shot voice editing; the plane's only permissive *model* at scale |
+| open-dubbing | https://github.com/Softcatala/open-dubbing | Apache-2.0 (**11,325 B, read**) | 443 | 2025-07-08 | **EMEA (Catalonia)** | AI dubbing system from **Softcatalà** — the only EMEA-origin dubbing pipeline found, and it exists to serve a minority language |
+| youtube-auto-dub | https://github.com/heyncth/youtube-auto-dub | MIT (**1,088 B, read**) | 311 | 2026-10-20 | APAC (VN) | Transcribe → translate → dub pipeline |
+| armenian-video-dubbing | https://github.com/Edmon02/armenian-video-dubbing | Apache-2.0 | 4 | 2026-10-06 | EMEA (AM) | ASR + translation + voice pipeline for Armenian — **second minority-language EMEA entry** |
+
+### Tier 3 — foley & sound-effects generation (and the token the KB expected to be useless)
+
+`134-P4` **REFUTED, and comprehensively.** The pass pre-registered `foley` as *probably* unusable and
+predicted **≥7 of the top 10 would not be audio-post**. Measured: **8 of 10 ARE audio** — only
+`ffAudio/foleys_gui_magic` (609★, the surname **Foley** in a JUCE GUI module) and
+`finktheartist/capsule-club-ui` (190★) are off-plane.
+🥇 **`foley` is the cleanest craft token on this plane, and the KB guessed the opposite.** 📌 **The lesson
+is narrow and worth keeping: a craft noun that is also a surname is not thereby captured — the surname
+has to actually be more popular than the craft, and in foley's case it is not.**
+
+| Model | Repo | License | ★ | Last push | Note |
+|---|---|---|---|---|---|
+| FoleyCrafter | https://github.com/open-mmlab/FoleyCrafter | Apache-2.0 | 675 | 2026-06-15 | Video→audio foley generation (IJCV 2026), OpenMMLab |
+| HunyuanVideo-Foley | https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley | **NOASSERTION** | 1,114 | 2025-09-28 | Most-starred foley model — 🔴 **Tencent community licence, not OSI-permissive; read it before use** |
+| Diff-Foley | https://github.com/luosiallen/Diff-Foley | Apache-2.0 | 209 | 2024-05-29 | Synchronised video-to-audio via latent diffusion |
+| CondFoleyGen | https://github.com/XYPB/CondFoleyGen | MIT | 94 | 2023-12-08 | Conditional audio generation from video |
+
+🔴 **Scope warning that the star counts hide: every row in Tier 3 generates foley. None of them is a tool
+for a foley ARTIST** — no mic-placement, prop, pit or spotting-session tooling exists at any star level.
+**The generation layer is well served and the craft layer is empty.**
+
+### 🥇🥇 The plane's most-adopted artefact is the one Globant cannot embed
+
+`debpalash/VoiceStudio` — **AGPL-3.0**, **135,328★**, pushed 2026-12-25 — *"the open-source, fully-local
+ElevenLabs alternative"*. **The star count was disbelieved and then verified three ways**: stable across
+two query forms, and present in the `stars:>130000` band (92 repositories on all of GitHub).
+📌 **So the single most-adopted artefact on the sound plane is AGPL-3.0 — copyleft that reaches across a
+network boundary.** ✅ **This is pass 60's thesis holding for a seventh craft plane: the permissive open
+source is the pipeline and standards layer; the turnkey product layer is copyleft.** 🔴 **A client who
+asks for "the open source ElevenLabs" is asking for the one licence an embedded proprietary product
+cannot take.**

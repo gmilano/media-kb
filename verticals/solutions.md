@@ -6807,3 +6807,43 @@ craft plane in the last eight, and it is a consequence of the Academy Software F
 🔴 **The one real platform risk is maintenance, not licence:** `pyaaf2` (the AAF layer, 179★) last pushed
 **2024-11-25**, `otio-avb-adapter` (the Avid-bin layer) last pushed **2022-07-10**. **The formats Avid
 actually ships are read by two libraries that nobody has touched in two years.**
+
+## The sound-post platform layer — added 2026-12-25 (pass 134)
+
+> The M&E equivalent of Odoo for this plane is a **DAW**: a real, running system a studio already uses,
+> which an agentic layer can be added to rather than replacing. All rows verified 2026-12-25 (existence by
+> `git ls-remote`, licence by **reading cloned bytes**).
+
+| Platform | Repo | License | ★ | Last push | Customisable with AI on top? |
+|---|---|---|---|---|---|
+| 🥇 **SoundCraft** | https://github.com/storytold/soundcraft | **Apache-2.0 + MIT (dual, both read)** | 4,894 | 2026-12-25 | 🥇🥇🥇 **Yes, and this is the exception that matters** — a clean-room DAW under a *permissive* licence, pushed the day of this pass |
+| Ardour | https://github.com/Ardour/ardour | **GPL-2.0-or-later** (API: `NOASSERTION`) | 5,554 | 2026-12-24 | ⚠️ Yes via **process boundary only** — it is the professional-grade option and the licence forbids embedding |
+| JUCE | https://github.com/juce-framework/JUCE | **dual GPL/commercial** (API: `NOASSERTION`) | 9,276 | 2026-12-22 | ⚠️ Yes, **with a paid licence** — the plugin substrate under most of the industry's tools |
+| OpenTimelineIO | https://github.com/AcademySoftwareFoundation/OpenTimelineIO | Apache-2.0 | 2,185 | 2026-12-18 | ✅ Yes — carried from earlier passes; the one timeline interchange both picture and sound can read |
+| Matchering | https://github.com/sergree/matchering | GPL-3.0 | 2,789 | 2026-12-24 | ⚠️ Service boundary only — reference-based mastering |
+| VoiceStudio | https://github.com/debpalash/VoiceStudio | 🔴 **AGPL-3.0** | 135,328 | 2026-12-25 | 🔴 **No** — network copyleft; see `agents/top.md` |
+| OLAAF | https://github.com/dmajorsound/OLAAF | GPL-2.0 (**17,711 B, read**) | 1 | 2026-12-24 | ⚠️ AAF import **for Reaper** — the only AAF bridge into a non-Avid DAW, and copyleft |
+
+### 🥇🥇🥇 The licence shape of THIS layer inverts the one pass 133 found next door
+
+Pass 133 closed the picture-side conform plane with *"the cleanest licence posture of any craft plane in
+the last eight… a consequence of the Academy Software Foundation existing."* **One plane over, on the
+sound side of the same turnover, the posture is the opposite:**
+
+| | Picture side (pass 133) | 🔴 Sound side (this pass) |
+|---|---|---|
+| Interchange layer | Apache-2.0 (OTIO, ASWF-governed) | Apache-2.0 (**the same OTIO**) |
+| Format readers | MIT (`pyaaf2`, 179★) | 🔴 **LGPL-2.1 and bespoke-zlib** (OMF) |
+| Platform layer | Apache-2.0 / MIT throughout | 🔴 **GPL-2.0, GPL-3.0, AGPL-3.0, dual-commercial** |
+| Most-adopted artefact | MIT | 🔴 **AGPL-3.0** |
+
+📌 **The discriminant is not the craft and not the region — it is whether a foundation governs the
+layer.** OTIO is permissive on both sides *because ASWF governs it*. The moment the plane leaves
+foundation-governed interchange and reaches a **running application**, the sound side is copyleft and the
+picture side is not. 🥇 **`SoundCraft` is the single counter-example, it is 2026-vintage, and it is
+described by its own authors as clean-room** — which is what it takes to produce a permissive DAW at all.
+
+🔴 **Practical consequence for an engagement, stated plainly:** a sound-post product that must *embed* a
+timeline engine has **exactly one** permissive option (`SoundCraft`, 4,894★, young). Everything
+battle-tested on a real dub stage is reachable **only across a process boundary** — which is an
+architecture decision that has to be made on day one, not discovered at integration.

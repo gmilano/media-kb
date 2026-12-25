@@ -12968,3 +12968,120 @@ description of a real library returns nothing.** 🔴 **Every zero from a multi-
 on its own. Probe the ARTEFACT NAME, or probe single words and intersect by hand.** ✅ **This is the
 repo-side twin of healthcare's `3052-R2` and it was caught by a positive control, not by luck: the same
 session that read 0 for the description read 179★ for the name.**
+
+## The sound-post substrate — OMF, AAF and the dub-stage handoff — added 2026-12-25 (pass 134)
+
+**All rows verified 2026-12-25**: existence by `git ls-remote` (**29/29**), stars and last push by
+`search/repositories`, **licence by reading the bytes of a cloned `LICENSE` file**.
+
+### 🥇🥇🥇 `134-R1` — OMF has exactly TWO readers on Earth, five stars between them, and NEITHER is permissive
+
+`134-P2` **HIT**, and by a wider margin than the 50★ it predicted. Probed by **artefact name**
+(`133-G1` forbids reporting a zero from a multi-word query):
+
+| Probe | Total | Reading |
+|---|---|---|
+| `"Open Media Framework"` | **2** | 🔴 **the entire population** |
+| `OMF audio` | 1 | a bottle-song cover — noise |
+| `omfi` | 82 | 🔴 **captured by `open-meteo`'s `.om` file format and by `OMFIT` (fusion physics)** |
+| `pyomf` | 1 | `omf2097/pyomftools` — *One Must Fall 2097*, a 1994 DOS game |
+
+| Repo | License (read) | ★ | Last push | Note |
+|---|---|---|---|---|
+| https://github.com/OmfooGuy/Omfoo | 🔴 **bespoke, modified zlib (1,595 B)** | 4 | 2022-09-12 | Windows **DLL** for reading OMF files |
+| https://github.com/MartinDelille/libomf | **LGPL-2.1 (26,526 B)** | 1 | 2018-10-09 | Read and write OMF — **unpushed for 8 years** |
+
+🔴🔴 **Neither is MIT, Apache-2.0 or BSD. A Globant engagement that must INGEST an OMF has no permissive
+option at any star level.** 📌 **This is strictly worse than pass 133's picture-side finding: there the
+formats Avid ships were read by two libraries nobody had touched in two years; here the format is read by
+two libraries nobody has touched in four and eight years, and both carry conditions.**
+
+### 🥇🥇🥇 `134-R2` — a licence that reads as zlib and INVERTS zlib's one clause that matters
+
+`OmfooGuy/Omfoo`'s `LICENSE.md` is reported `NOASSERTION` by the GitHub API, which is correct but
+uninformative. **Read, it is the zlib licence with its attribution clause reversed and two restrictions
+added:**
+
+| Clause | Canonical zlib | Omfoo |
+|---|---|---|
+| Attribution in product documentation | *"would be appreciated but **is not required**"* | 🔴 *"**is required**"* |
+| Number of restrictions | **3** | **5** |
+| COM interface identifiers | — | 🔴 *"You must not re-use any of the original IIDs in your derivative works"* |
+| Trademark | — | 🔴 *"Omfoo(TM) is a common law trademark… You cannot use the name… except to satisfy the acknowledgment"* |
+
+✅ **Canonical zlib wording confirmed against the SPDX licence list before this was asserted.**
+🥇 **The danger is the resemblance.** A reviewer who recognises the shape of zlib — and zlib is a licence
+most reviewers wave through — reads past the one word that converts an optional courtesy into a
+**mandatory redistribution obligation**. 🔴 **Neither a byte-length test nor an SPDX badge catches this.
+Only reading the clause does.** => **Standing rule: `NOASSERTION` on a file under 2,000 B means a bespoke
+licence, and a bespoke licence is read clause by clause, never pattern-matched to the standard it
+resembles.**
+
+### 🥇🥇 `134-R3` — the licence law was RIGHT and MIS-FACTORED; the base is 1,025, not 1,026
+
+`134-P6` **REFUTED** — it predicted pass 133's published formula would hold on every newly fetched MIT
+file, and it missed **2 of 7**. 🥇 **Both misses are now fully explained, and the explanation closes the
+law instead of patching it.**
+
+| File | Actual | Pass-133 law | Miss | Cause, measured |
+|---|---|---|---|---|
+| `jms5194/MarkerMatic` | 1,113 B | 1,075 | **+38** | 🥇 **TWO copyright lines.** `copyright_line()` returns the first only; the second (`Copyright (c) 2025-2026 Liam Steckler`, 37 B) **+ its newline = exactly 38** |
+| `pyroqbit/ardour-mcp` | 1,069 B | 1,068 | **+1** | 🥇 **a trailing SPACE** on the final line (`SOFTWARE. `) with **no terminating newline** — confirmed by diff |
+
+**The law, refactored so that it generalises:**
+
+```
+MIT_bytes = 1025 + len(title) + Σᵢ (len(copyright_lineᵢ) + 1) + len(trailing whitespace)
+```
+
+📌 **Pass 133's `1,026` is this law's single-copyright-line special case**: it folded the copyright line's
+own newline into the base, which is algebraically identical for *one* line and silently wrong for two.
+✅ **Residue measured at exactly 1,025 on 8 of 8 files this pass** — `conformkit` (1,080),
+`ProTools-Post-Swiss-Knife` (1,075), `FinalPass` (1,068), `AAF_Collider` (1,066), `youtube-auto-dub`
+(1,088), `MarkerMatic` (1,113), `soundcraft/LICENSE-MIT` (1,102), and `pyaaf2` (1,076, the control)
+— **and it reproduces pass 133's 7/7 corpus, because on one copyright line the two forms are the same
+number.** **Combined standing: 15/15.**
+
+🔴 **The Apache limb does NOT close and is published as a gap, not a law** (`134-G1`):
+`storytold/soundcraft`'s `LICENSE-APACHE` is **10,174 B** — **1,183 B** short, because the **APPENDIX is
+absent** (verified: no `APPENDIX` heading; ends at `END OF TERMS AND CONDITIONS`). ✅ **It retains the
+patent grant (§3), so it is substantively Apache-2.0** — the Rust dual-licence convention, benign.
+🔴 **But `Softcatala/open-dubbing` is 11,325 B — 32 B short with the appendix PRESENT and the placeholder
+unfilled, and this pass could not account for those 32 bytes.** 📌 **Stated as unexplained rather than
+rounded away. The Apache formula has at least one unmodelled term (appendix presence) and probably two.**
+
+### 🔴🔴🔴 `134-R4` — the method finding of the pass: a censused ABSENCE that was the CHANNEL, caught only by a positive control
+
+This pass first read licences with `gh api repos/{owner}/{repo}/contents/LICENSE` across **9 spellings**
+and got **ABSENT on 12 of 12 repositories.**
+
+🔴 **That reading was false, and it was a fabrication waiting to be published.** The positive control —
+`markreidvfx/pyaaf2`, catalogued by this KB at **1,076 B** — returned **ABSENT in the same batch**. The
+underlying error: *"GitHub access to this repository is not enabled for this session"* (**HTTP 403**).
+**Per-repository content reads are scoped to the session's own repositories; `search/repositories`, which
+takes no repository argument, is not.**
+
+✅ **Working channel, found and used for every licence byte in this pass:**
+`git clone --depth 1 https://github.com/OWNER/REPO` **reaches any public repository** where the contents
+API does not. `pyaaf2`'s `LICENSE` came back at **1,076 B, EXACT** — and note the filename is `LICENSE`,
+not the `LICENSE.txt` the pass-133 corpus recorded.
+
+📌 **Without the control this file would now assert that twelve sound-post repositories ship no licence —
+a census of absences manufactured entirely by a 403.** 🥇 **`133-R2`'s rule earned its keep on the first
+pass that inherited it, and it earned it by stopping a publication, not by enabling one.**
+=> **`134-R4`: an absence is only evidence when a presence was proven through the SAME channel in the
+SAME batch.**
+
+### 🔴 `curl -sI` is still not a verifier — 15th consecutive pass, and this pass finds the TRAP
+
+Re-measured with a **matched pair**:
+
+| Target | `curl -sI` first line | `curl -sI` real status | `git ls-remote` |
+|---|---|---|---|
+| `markreidvfx/pyaaf2` (**exists**) | `HTTP/1.1 200 Connection Established` | **403** | ✅ exists |
+| `markreidvfx/pyaaf2-does-not-exist-qqq` (**does not**) | `HTTP/1.1 200 Connection Established` | **403** | ✅ absent |
+
+🔴 **403 for both, so it cannot discriminate — and the FIRST line is the proxy's `CONNECT` reply, which is
+`200` for everything.** 📌 **A verifier written as `curl -sI URL | head -1` therefore reports `200 OK` for
+a repository that does not exist.** **This is worse than a broken verifier: it is a verifier that passes.**
+✅ **`git ls-remote --exit-code` remains the only existence test this KB will accept.**

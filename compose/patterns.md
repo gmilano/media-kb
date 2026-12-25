@@ -19389,3 +19389,143 @@ to the certificate. **Build nothing new: it is a report over the audit trail.**
 🔴 **Do not sell this in Brazil without resolving `133-G4` first.** Sources conflict on whether a federal
 incentive exists at all (a federal guide describes Rouanet-Law financing; a training-centre source says
 only Rio de Janeiro and São Paulo have programmes). **Unresolved this pass.**
+
+## Pass 134 (2026-12-25) — sound-post & dub-stage patterns
+
+> Every repo named below appears with its verified licence and last-push date in this pass's sections of
+> `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`. **Licences were read from cloned
+> bytes, not from badges** (`134-R4`).
+
+## Pattern 363 — The sound turnover gate (picture lock → dub stage, with the spec sheet as the test)
+
+**Problem.** The dub stage rejects a turnover and the assistant re-exports blind, because the acceptance
+criteria live in a PDF spec sheet and the AAF does not know what they are.
+
+**Stack, all permissive, all verified this pass:**
+- `markreidvfx/pyaaf2` (MIT, 179★) — read the AAF the editorial system produced.
+- `AcademySoftwareFoundation/OpenTimelineIO` (Apache-2.0, 2,185★) — normalise to one timeline model.
+- `hug0-l/conformkit` (MIT, 1★) — edit-list/conform logic **written for film/TV sound post**.
+- `alexeymohr/FinalPass` (MIT, 1★) — the acceptance checks: loudness, **stem-sum null**, M&E presence.
+- `czyz/AAF_Collider` (MIT, 8★) — gather the media the AAF references.
+
+**Wiring.** `AAF_Collider` resolves media → `pyaaf2` parses the sequence → OTIO normalises → `conformkit`
+emits the sound-side edit list → **`FinalPass` runs the spec sheet as assertions** → fail closed with a
+per-assertion report.
+
+🥇 **The insight that makes this sellable: the spec sheet is executable.** The four variables the sources
+disagreed on — **handle length** (5 s / 6 s / 10 s depending on the house), **reel breakdown** (one house
+caps reels at 20 min and wants exact start/stop timecode per reel), **2-pop and start-timecode
+convention**, and **AAF-vs-OMF choice** — are the entire configuration surface. 📌 **Ship them as a
+config file per client, not as code.**
+🔴 **Known gaps to design around, both measured this pass:** multichannel tracks — one house warns that
+**only the top track exports** from a multichannel sequence; and **OMF's 2 GB ceiling**, which is why AAF
+is the default. 🔴 **If the house demands OMF you leave the permissive world entirely** (`134-R1`): the
+only readers are `libomf` (LGPL-2.1) and `Omfoo` (bespoke, Windows DLL). **Quote OMF ingest as a separate
+line item with a licence review attached.**
+
+## Pattern 364 — Provenance that survives stem-summing (EMEA / EU AI Act Article 50)
+
+**Duty.** From **2 August 2026**, providers of synthetic-audio systems owe a **machine-readable marking**
+duty, and dubbing studios/distributors owe a **separate audience-disclosure** duty — reported as applying
+**whether or not the performer consented**, with penalties cited up to **3 % of global annual turnover**.
+Systems on the market before that date are reported to have until **2 December 2026** to implement
+watermarking.
+
+**Why the obvious build fails.** Marking at final export marks the MIX. A synthetic line enters at
+track 14 and is **summed** into a stem; an export-time watermark cannot say which of 200 tracks was
+synthetic, and the disclosure duty is about the content, not the file.
+
+**Build instead:** mark **at the clip**, carry the mark **through the sum**, and prove it at delivery.
+- Provenance ledger keyed to **clip + timecode range + track**, written when the synthetic line is placed.
+- `stepfun-ai/Step-Audio-EditX` (Apache-2.0, 1,011★) or `Softcatala/open-dubbing` (Apache-2.0, 443★) as
+  the generator — **whichever it is, it writes the ledger entry, not the mixer.**
+- `alexeymohr/FinalPass` (MIT) — its **stem-sum null test** is already the right instrument: it proves the
+  stems sum to the mix. ✅ **Extend it to assert that every ledger entry is accounted for in the sum.**
+- `pyaaf2` / OTIO — carry the ledger as timeline metadata so it survives the turnover.
+
+🥇 **Sell the carve-out as much as the compliance:** a voice actor recording an adapted script in a booth
+under a human artistic director **is not an AI system generating audio**. **The first deliverable of this
+engagement is a classification of the client's workflows into in-scope and out-of-scope** — that is a
+week of work that removes most of the compliance surface before a line of marking code is written.
+
+## Pattern 365 — The per-asset disclosure ledger, keyed to the state of distribution (North America)
+
+**Duty.** No federal statute. **California's AI Transparency Act** reported operative **1 Jan 2026** with
+fines from **April 2026**; **Tennessee's ELVIS Act** protecting voice as property; **NO FAKES Act** still
+unenacted; **New York conflicting** (`134-G2` — do not quote a date).
+
+**Build.** `Pattern 364`'s ledger plus a **jurisdiction resolver**: asset → distribution territories →
+the strictest applicable duty → the disclosure artefact that satisfies it. **One ledger, N renderings.**
+
+📌 **Why this is the NA-shaped product and not a copy of the EMEA one:** EMEA gives you one rule and a
+date, so the work is *implementation*. NA gives you fifty rules and no date, so the work is
+*determination* — and determination is the part that cannot be bought off the shelf.
+🔴 **Do not build a New York branch until `134-G2` is resolved against primary sources.**
+
+## Pattern 366 — The label that IS the exemption (APAC / Korea first)
+
+🥇 **Korea's AI Basic Act** (in force **22 January 2026**) exempts, under its enforcement decree's
+exception clause, content that is **obviously AI-generated, including via a label embedded in the
+output**.
+
+**This inverts the business case.** Everywhere else the marking is a cost that buys the absence of a
+penalty. **In Korea the marking buys an exemption from the regime itself.**
+
+**Build.** `Pattern 364`'s clip-level marking, with the Korean label as a **first-class output** rather
+than a compliance appendix. Generator: `krillinai/OpenCreator` (Apache-2.0, 15,180★) or
+`buxuku/SmartSub` (MIT, 6,425★) — both already in the region, both permissive, both pushed within 48 h of
+this pass.
+
+🔴 **Then India, and price it differently.** The **IT Rules** amendments (**20 February 2026**) put
+**safe-harbour** at risk and impose a **three-hour takedown window** on certain unlawful synthetic
+content, with localization vendors serving Indian platforms reported to be in scope. 📌 **A three-hour
+window is an OPERATIONS product (on-call, queue, audit trail), not a marking product.** **Japan needs
+neither** — soft law, no labelling obligation on AI-generated translations.
+
+## Pattern 367 — The human-performance attestation (LATAM / Mexico)
+
+🥇🥇🥇 **The inverse of every other region's product.** Mexico's reform to the **Federal Copyright Law and
+Federal Labour Law** (published **14 May 2026**) is reported to require that dubbing of foreign films into
+**Spanish or any indigenous language** be performed **by real people**.
+
+**So the artefact does not prove that synthetic voice was disclosed. It proves the voice was HUMAN.**
+
+**Build.** A booth-session attestation: performer identity, session timestamps, take-by-take provenance,
+the ADR cue list, and the chain from cue to delivered stem.
+- `sebedard-creator/ProTools-Post-Swiss-Knife` (MIT, 1★) — the only ADR-side tool found on the plane;
+  it already does **ADR and note-taking**, which is the raw material.
+- `jms5194/MarkerMatic` (MIT, 57★) — cueing and marker placement **between consoles and DAWs**; the marker
+  stream is the session's own timeline of what was recorded when.
+- `pyaaf2` / OTIO — attach the attestation to the turnover so it travels with the deliverable.
+
+🔴 **Do not ship this until `134-G4` is resolved.** Sources directly contradict each other on whether
+Mexico **bans** AI dubbing or merely makes **unauthorised voice-clone** dubbing actionable. **The ban
+reading makes this attestation mandatory; the actionable reading makes it merely prudent.** **Read the
+published text first.**
+📌 **Market justification: Mexico is reported to hold ~65 % of Latin American dubbing production, so the
+Mexican artefact is the regional artefact by market share.**
+
+## Pattern 368 — The agent-to-DAW bridge, and the cheapest discharge of `G66-7` yet found
+
+🔴 **Execution debt `G66-7` stands at its 38th consecutive pass**: this KB catalogues by bytes and
+metadata and has deployed nothing against a real system. **This pass found the cheapest discharge it has
+seen**, and records it as a *candidate*, not as done.
+
+**Stack — three MIT repos, all local, no API key:**
+- `pyroqbit/ardour-mcp` (MIT, 6★) — **an MCP server for the Ardour DAW.** 🥇 **The only agent-to-DAW
+  bridge found on this plane at any star level.**
+- `Ardour/ardour` (GPL-2.0-or-later, 5,554★, pushed 2026-12-24) — a professional DAW that actually runs.
+  ✅ **Reached across a process boundary via MCP, so the copyleft does not reach the agent** — the MCP
+  transport is exactly the boundary this licence requires.
+- `jms5194/MarkerMatic` (MIT, 57★) — marker and cue automation between consoles and DAWs.
+
+**The test that would discharge the debt**, stated so the next pass can just run it: open one real session
+in Ardour, drive it through `ardour-mcp`, place a cue with `MarkerMatic`, export stems, and **run
+`alexeymohr/FinalPass`'s stem-sum null against the result**. **Pass/fail is objective and the whole chain
+is permissive or process-separated.**
+
+🔴 **One blocker, and it is a licence blocker on the bridge itself:** `ardour-mcp`'s `LICENSE` carries the
+**unfilled template copyright** `Copyright (c) [year] [fullname]` — **a grant naming no grantor**
+(`134-R3`). ✅ **The body is otherwise canonical MIT, verified by diff.** 📌 **Cheapest possible remedy:
+open an issue asking the author to fill the line. Until then the bridge is fine to PROTOTYPE on and not
+fine to ship.**

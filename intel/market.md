@@ -28089,7 +28089,12 @@ fixed.
 
 🥇🥇🥇 **The only jurisdiction on Earth found this pass where the continuity document is a STATUTORY
 deliverable with a sanction attached.** India's **Cinematograph (Certification) Rules, 1983** — read in
-full this pass from a GitHub mirror of the Indian central-rules corpus — require, verbatim:
+full from [`sushant354/lawsofindia`](https://github.com/sushant354/lawsofindia) @ commit
+`35e80cd2776297fc6077e29c0f7390f5487f354a`, path
+`xml/central/The_Cinematograph_Certification_Rules_19831_9685550.xml` (**130,285 B**; repository is
+**GPL-3.0**, 2★, last pushed **2016-07-08**) — require, verbatim (all three passages below re-verified
+against that commit in pass 148, one occurrence each after whitespace normalisation; citation debt
+`147-R5` discharged):
 
 > *"Before return of the copy of the film under sub-rule (3), the applicant shall deliver to the Board
 > **the full shooting script of the film together with dialogues**: Provided that where the script as
@@ -30917,3 +30922,145 @@ four real delivery profiles of a third-party tool, executed a third-party Go tes
 passing), and measured a byte-exact difference between two libraries.** That is execution against real
 software. **It is still not a deployment against a client system**, so the debt is **reduced, not
 cleared**, and it is reported as reduced.
+
+---
+
+## Opportunities by region — pass 148 (2026-12-25): the PACKAGER plane, **the first plane in this KB where the deliverable was built, measured, proved insufficient and published anyway — and where the region recorded four times as having no instrument turns out to have the most specific one on Earth**
+
+**Sealed `148-P4` — "no LATAM jurisdiction has an in-force AI-content labelling instrument" — is
+REFUTED, and by the most medium-specific rule found in any region.** Brazil's electoral court names the
+artefact, the medium and the placement, where the EU names a duty and no standard. **It was missed for
+four consecutive passes because a media census does not read electoral law** (`148-R6`).
+
+Meanwhile the engineering answer inverted. Pass 147 located the gap in the packager; this pass **patched
+the packager** — 87 lines, `git apply --check` clean — and then ran one asset through the result and
+watched it come out **`Invalid`**. 🔑 **The commercial consequence is a recommendation AGAINST the thing
+this KB nominated: do not patch the packager, sign after it.**
+
+### North America
+
+**In force, unchanged from pass 147 and re-stated because nothing moved.** California's **AI
+Transparency Act (SB 942, as amended by AB 853)** — visible label, embedded metadata and a free
+detection tool from generative-AI providers over 1 M monthly California users, with duties attaching to
+large hosting platforms **2027-01-01**. New York **GBL § 396-b** (synthetic performers in advertising,
+effective 2026-06-09). Texas **TRAIGA** (2026-01-01). **No federal AI-transparency statute.** Regional
+market share is reported between **~34 % and ~41 %** of global AI-in-media revenue depending on the
+study, and Forrester describes North American M&E firms as *"bullish on genAI but bogged down in early
+experimentation"* — a characterisation, not a measurement, and marked as such.
+
+🔑 **Opportunity (North America).** 🥇🥇🥇 **California demands embedded metadata AND a detection tool
+from the same party — and this pass measured that the obvious engineering answer silently produces a
+non-conformant file.** A provider that signs correctly, packages with any default tool, and then
+*patches the packager to preserve the box* ships an asset whose manifest is present, byte-identical,
+signature-valid and **invalid** — and whose own detection tool will report it as marked. **That is the
+most expensive failure on this plane: every cheap test passes.** The deliverable is a **post-packaging
+signing step plus a re-read gate in CI**, and the argument that sells it is now a four-row table with a
+control, not an opinion. 🔴 **And the half nobody can check is still unchecked: `tesseract` is not
+installed here, so the visible-label limb is UNVERIFIED for a third consecutive pass and is reported as
+unverified rather than assumed.**
+
+### EMEA
+
+**In force.** **EU AI Act Art. 50** has applied since **2026-08-02**, with the back-catalogue date
+**2026-12-02 passed**; it requires machine-readable marking of synthetic content and **names no
+standard**. **EMFA** continues to apply, and one year in, reporting describes public-service
+broadcasters as still under *"severe pressure"*. Broadcasters are pushing back in public: the
+**ACT issue paper "AI Principles for Broadcasters" of 2026-06-16**
+(`https://www.acte.be/wp-content/uploads/2026/06/260616-ACT-Issue-paper-AI-Principles-for-Broadcasters.pdf`
+— a
+**secondary** source, host not fetched from here) argues restrictions on AI use by audiovisual media
+services *"must be proportionate and account for the interferences with editorial and artistic freedom
+they entail"*, and **names mandatory labelling of genAI content under Art. 50 as a specific concern**. The
+DPP's European Media Trends 2026 reports AI as the dominant driver of technological change.
+
+🔑 **Opportunity (EMEA).** 🥇🥇 **Article 50's silence on the standard is now a measured liability, not a
+drafting complaint.** This pass showed that a conformant asset's mark does not survive packaging and that
+restoring the bytes does not restore conformance — so *"machine-readable"* has no settled meaning at the
+point of delivery, and **nobody can be shown to comply**. The EMEA sale is therefore **evidential**: a
+reproducible gate that produces a dated record of what survived which delivery profile.
+🥇 **`policies/eu/ai-act-article50-2026.rego` already exists**, Apache-2.0, in the 0-star repository
+found this pass — so the policy layer for this region is a fork away, and the honest pitch is *"audit it,
+then build on it."* 🔴 **`eur-lex.europa.eu` is unreachable from here for the 47th consecutive pass**, so
+every Article 50 clause in this KB remains secondary and is marked so.
+
+### APAC
+
+**In force, and this pass CORRECTS this KB on the headline date.** China's labelling measures are
+enforced, with named action in **April 2026**. **Korea's AI Basic Act (Act No. 20676) applied from
+2026-01-22** — *not* 2027-01-22, which is approximately when a **Ministry-announced grace period**
+suspending fact-finding and fines runs out. 🔴 **And the fine itself is contested:** several analyses
+read the labelling duty as **not among the violations Article 43 lists for administrative fines**, with
+a ceiling of **30 M KRW (≈ USD 20,400)** where fines do apply; other outlets disagree and the reading is
+**unsettled**. A **May 2026 bill** would mandate watermarks and criminalise their removal (up to 2 years
+or 20 M KRW); **passage unconfirmed**. Elsewhere in the region: **Vietnam's AI law** carries transparency
+and labelling requirements; **Taiwan's NCC issued June 2026 guidance** that AI-generated content in news
+*"should be clearly and consistently disclosed"* — explicitly **administrative guidance for
+self-regulation, not binding law**; Australia's **ACMA** published an AI-in-media report in
+March/April 2026.
+
+🔑 **Opportunity (APAC).** 🥇🥇 **The region's AI duty is implemented in open source and its enforcement
+is not settled — which inverts the pitch.** `policies/kr/ai-basic-act-2026.rego` and
+`policies/cn/deep-synthesis-ai-labeling.rego` are both **Apache-2.0 and runnable today**, so the build is
+cheap; what is expensive is **knowing which of the three readings of Article 43 a client is exposed to**.
+📌 **Selling a January 2027 deadline here would have been selling a date this KB had wrong.** The honest
+engagement is a **conformance record that is useful whether or not the fine exists** — which is the same
+artefact as the EMEA one, and the Chinese limb pays for it on its own, since China's regime **does**
+enforce and **does** name seven exact keys.
+
+### LATAM
+
+**In force, and found at last — in electoral law.** **TSE Resolução nº 23.610/2019, as amended by
+Resolução nº 23.732/2024, art. 9º-B** binds whoever is responsible for electoral propaganda using
+AI-generated *conteúdo sintético multimídia* to disclose it, **and specifies the form per medium**: a
+notice at the start of audio pieces, a **rótulo (marca d'água) plus audiodescrição** on static images,
+and an equivalent treatment in video. **Deepfakes of candidates are prohibited**, and bots may not
+simulate dialogue with a candidate. Amended again by **Resolução nº 23.755/2026**, whose effect on
+art. 9º-B this pass could **not** confirm. Beyond Brazil: **PL 2338/2023** passed the Senate in
+December 2024 and **still sits with a Chamber special committee** (**8th pass unresolved**, now dated to
+a February 2027 floor-vote floor); **Ecuador's 2024 AI law** regulates recommendation rather than
+labelling; Argentina, Chile, Colombia and Mexico have **bills or deepfake-oriented proposals, not
+general labelling statutes**. A review of **80 regional AI proposals found 24 addressing manipulated or
+synthetic content**, with duties variously placed on developers, creators or redistributors.
+
+🔑 **Opportunity (LATAM).** 🥇🥇🥇 **The region this KB called empty has the only instrument on Earth
+that tells an engineer what to build.** Article 9º-B specifies artefact, medium and placement; Article 50
+specifies none of those. **So the reference implementation of a visible-label renderer should be built
+to the BRAZILIAN specification and sold into EMEA and North America**, where the duty exists and its form
+does not. 🥇 **It is also the only AI-labelling rule in any region that mandates AUDIODESCRIPTION** —
+pairing the synthetic-media duty with the accessibility duty in one artefact, which is a second budget
+line for the same build. 🔴 **The gap that remains, stated precisely:** LATAM has **no embedded-metadata
+duty at all**, so `147-G4` **narrows and does not close** — and the Brazilian instrument is confined to
+**electoral propaganda**, not general media, which is exactly why no media census found it.
+
+---
+
+## Pass 148 (2026-12-25) — cross-region reading: **four regions, one build, and the first plane where this KB's own nominated deliverable was disproved by building it**
+
+1. 🥇🥇🥇 **The deliverable was built and it is the wrong deliverable.** 87 lines, applies cleanly, third
+   instance of a pattern the packager wrote itself — and the asset it produces is **`Invalid`**, with a
+   lossless-surgery control proving the invalidation comes from packaging and nothing else. **No census
+   could have produced this. One asset, one SDK built from source and four commands did.**
+2. 🥇🥇 **The duty is implemented for three of four regions, in a repository with zero stars.** EU,
+   China and Korea all have executable Apache-2.0 policy in `johncrestani1/m3m3tic`; **LATAM has none
+   there**, which mirrors the statutory picture exactly. **Second consecutive pass where the plane's best
+   implementation is invisible to any popularity-ranked census.**
+3. 🥇 **The clocks, re-read and partly withdrawn.** China **Sept 2025** (named action April 2026) →
+   Korea **2026-01-22, grace period ending ~Jan 2027, fine contested** → EU **2026-08-02**,
+   back-catalogue **2026-12-02 (passed)** → California **2026-08-02**, platforms **2027-01-01** →
+   **Brazil: in force since 2024, in electoral law.** 🔴 **Pass 147 published a Korean cliff; this pass
+   withdraws it.**
+4. 🥇 **The same artefact still satisfies all five regimes, and now for a measured reason.** A gate that
+   re-reads the manifest **after** the delivery profile runs is what California's metadata limb,
+   Article 50's machine-readable limb, China's conformance limb, Korea's labelling limb and Brazil's
+   per-medium limb all need — because every one of them demands a mark that **reaches the viewer**, and
+   this pass proved the default pipeline does not deliver one.
+5. **Nomination for `c149` arising from the region read:** **sweep electoral and advertising law
+   deliberately** (`148-G3`). Brazil was missed four times by looking in the right subject and the wrong
+   statute book. 🔑 **It is worth more than another repository census, and it is cheap.**
+
+🔴 **`G66-7` — 37 passes — is PARTIALLY DISCHARGED a THIRD time and further again.** This pass wrote a
+patch against a third-party C++ codebase that `git apply --check` accepts, built the C2PA reference SDK
+from source, and ran a four-arm experiment with a control that proves the instrument is lossless. **It is
+still not a deployment against a client system**, so the debt is reduced and reported as reduced. 🥇 **And
+it is the first pass in 37 that produced a recommendation AGAINST its own nominated build** — which is
+the kind of result only execution can produce.

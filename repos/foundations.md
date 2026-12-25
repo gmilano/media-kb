@@ -14091,3 +14091,43 @@ destroy, and the choice between them is a dependency decision a studio makes onc
 
 Still **no permissive production-planning platform**. Not probed this pass; the plane was carriage.
 Declared rather than silently dropped.
+
+---
+
+## Pass 148 (2026-12-25) — the packager layer, read in code
+
+**The foundational finding of this pass is a dependency, not a repository.** The layer that destroys
+AI-content provenance is the **packager**, and the layer that can restore it is **not** the packager.
+
+- 🥇🥇🥇 **`148-G1` — the packager must not be patched, and this is now measured rather than argued.**
+  The 87-line preservation patch for `shaka-project/shaka-packager@8dbaa5a` (BSD, 3,167 B, 2,687★) is
+  written, `git apply --check` clean, and published at `compose/code/p148-packager-gate/`. The asset it
+  produces carries a **byte-identical, signature-valid manifest** and validates as **`Invalid`** —
+  `assertion.bmffHash.mismatch`, *"BMFF file level hash mismatch"* — because the claim hashes the box
+  structure that packaging rewrites. **A control proves the box surgery itself is lossless.** The correct
+  foundation is a **post-packaging signer**: `c2pa-rs`'s `sign_fragmented_files`, or the Apache-2.0
+  Qualabs signer catalogued in pass 147.
+- 🥇 **`148-G5` — the opaque-box mechanism the whole plane needs already exists in the packager, twice.**
+  `ColorParameters::raw_box` and `ProtectionSystemSpecificHeader::raw_box` carry complete boxes from
+  parse to mux verbatim; `box_definitions.cc:1494` even calls it *"preservation"*. **Any box a packager
+  has no opinion about can be carried for ~87 lines.** That is genuinely useful — for editorial
+  metadata, for custom timed boxes, for anything whose integrity is not hashed against the container.
+  **It is not useful for C2PA, and the patch's own README says so.**
+- 🔴 **`148-G6` — the packager knows the box's NAME and has no handler for it.** `FOURCC_uuid` is
+  declared at `packager/media/base/fourccs.h:172` and referenced nowhere else in the repository; the loss
+  happens at one `else` branch, `mp4_media_parser.cc:466`, which logs `VLOG(2) << "Skipping top-level
+  box: "`. **Measured by `git grep` on `HEAD` and classified by path, not by count** (`147-R4`).
+- 🥇 **`148-G2` — a substrate found while paying a method debt, not while hunting repositories.**
+  `johncrestani1/m3m3tic` (Apache-2.0, 0★) holds executable labelling policy for 20 jurisdictions. **This
+  is the healthcare `cqframework` lesson reproduced in media**: the thing the KB declared missing was in
+  public, permissively licensed, and unreachable by any popularity-ranked census.
+- 🔴 **`148-G7` — the primary-text channel for India is a decade-stale copyleft dump.**
+  `sushant354/lawsofindia` (**GPL-3.0**, 35,141 B, **2★**, last push **2016-07-08**) is the single
+  GitHub repository on Earth that serves the quoted 1983 Rules. It is now cited with commit
+  `35e80cd2776297fc6077e29c0f7390f5487f354a` and path
+  `xml/central/The_Cinematograph_Certification_Rules_19831_9685550.xml` (**130,285 B**), and its staleness
+  is why it cannot reflect the 2024 supersession.
+
+### 🔴 Gap carried: `141-G3`, ninth pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

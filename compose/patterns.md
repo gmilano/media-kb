@@ -21506,3 +21506,100 @@ declared signing method named in the report; the generative level graded; the vi
 unverified by default; and the gate's own licence probe resolving the **real default branch**
 (`Pattern 423`). Reference implementation and the two broken-then-fixed instruments ship in
 `compose/code/p147-carriage-gate/`.
+
+---
+
+## Pattern 426 — The post-packaging provenance gate (replaces the packager patch, and says why)
+
+**Supersedes the approach nominated by pass 147.** That nomination — patch the packager to preserve the
+manifest — was built, measured and disproved in pass 148. This is what to build instead.
+
+**The failure it prevents, measured on one asset:**
+
+| # | Asset | `validation_state` |
+|---|---|---|
+| 1 | Signed original | **Valid** |
+| 2 | After packaging | *no JUMBF data found* (box dropped, **exit 0**) |
+| 3 | Box restored **byte-for-byte** | 🔴 **Invalid** — `assertion.bmffHash.mismatch` |
+| 4 | **Control** — restore without repackaging | **Valid**, `cmp`-identical to #1 |
+
+**Wiring, with every component named and its licence read by bytes:**
+
+1. **Package first, unmodified.** `shaka-project/shaka-packager` (**BSD**, `LICENSE` 3,167 B, 2,687★,
+   `8dbaa5a`). Do **not** apply the preservation patch for this purpose. Emit CMAF: one init segment plus
+   fragments.
+2. **Sign after.** `contentauth/c2pa-rs` (**dual MIT 1,083 B + Apache-2.0 11,335 B**, 470★,
+   `f7f8d6884f09`) → **`Builder::sign_fragmented_files(signer, init_pattern, frag_pattern, out_dir)`**.
+   This is the **Merkle** path (`BmffHash` with `MerkleMap`, `sdk/src/assertions/bmff_hash/`), built for
+   exactly this case. The alternative sidecar, already catalogued in pass 147, is `qualabs/c2pa-live-video-toolkit`
+   (**Apache-2.0**, live CMAF signing by C2PA §19.3/§19.4).
+3. **Re-read, always, as a build step.** After every delivery profile, walk the output's top-level boxes
+   and assert the C2PA `uuid` box (extended type `d8fec3d6-1b0e-483c-9297-5828877ec481`) is present
+   **and that a reader returns `Valid`** — presence alone is the trap this pattern exists to close.
+   `compose/code/p148-packager-gate/boxes.py` does the walk;
+   `carriage_probe.rs` does the verdict.
+4. **Fail the build on anything but `Valid`.** Three verdicts, never two: `Valid` /
+   `Invalid` / `absent`. A two-valued PRESENT/ABSENT gate scores asset #3 above as a pass.
+5. **Decide per jurisdiction from policy, not from code.** Load
+   `johncrestani1/m3m3tic` `policies/eu/ai-act-article50-2026.rego`,
+   `policies/cn/deep-synthesis-ai-labeling.rego`, `policies/kr/ai-basic-act-2026.rego` into OPA
+   (**Apache-2.0**) — **after auditing their dates**, since the Korean one is 21 days wrong.
+6. **Mark the half you cannot attest.** The visible-label limb (California, China, **and Brazil's
+   `rótulo` + `audiodescrição`**) is **not** attested here: `tesseract` is not installed and the OCR
+   false-negative rate is unmeasured for a third pass. **Every report carries two lines, one per limb,
+   and the visible limb reads UNVERIFIED unless OCR actually ran.**
+
+**Acceptance criteria.** Signing happens strictly after packaging; the gate re-reads **after** each
+delivery profile and asserts a **verdict**, not a presence; three verdicts, not two; the jurisdiction
+decision comes from audited policy files cited by commit; the visible limb is marked unverified by
+default. **Reference implementation, the four-arm experiment, the lossless-surgery control, the
+87-line patch and both broken instrument versions ship in `compose/code/p148-packager-gate/`.**
+
+## Pattern 427 — Carry an opaque box through a packager (what the patch IS good for)
+
+The 87-line patch is real and worth keeping — **for boxes whose integrity is not hashed against the
+container**. `shaka-packager` already carries two such boxes verbatim (`ColorParameters::raw_box`,
+`ProtectionSystemSpecificHeader::raw_box`); the patch generalises the mechanism to any top-level box and
+gates it behind `--preserve_opaque_top_level_boxes`.
+
+**Use it for:** editorial metadata boxes, house-standard timed boxes, `uuid` boxes carrying data that is
+self-contained. **Never for:** anything carrying a hash over the file structure — C2PA included.
+
+**What the patch costs, as a warning to whoever extends it.** The expensive part is **not** the box
+plumbing; it is the **three offset computations** in `single_segment_segmenter.cc` (`GetInitRange`,
+`GetIndexRange`, `GetSegmentRanges`) that must all account for the inserted bytes. **Miss one and the
+output is silently mis-indexed** — a corrupt manifest range rather than a build error.
+
+## Pattern 428 — Prove a patch's dataflow, because `git apply` cannot
+
+**`148-R1`.** The first version of this pass's patch passed `git apply --check` and preserved
+**nothing**: it called `absl::GetFlag(FLAGS_preserve_opaque_top_level_boxes)` on a flag that was never
+defined, and nothing ever filled `Segmenter::opaque_boxes_`, so the writer's `if (opaque_boxes_size())`
+was permanently false. Both versions ship, side by side, so the difference is readable.
+
+**The two checks that caught them, and the order that matters:**
+
+1. **Symbols:** `grep` the patch for every identifier it introduces and confirm each has a *definition*
+   somewhere in the patch or the tree. An `ABSL_FLAG` needs a definition **and** an `ABSL_DECLARE_FLAG`.
+2. **Dataflow, end to end:** trace producer → carrier → consumer and confirm each **hop** exists, not
+   merely each **end**. The v1 defect was that both ends existed and the middle hop did not — the same
+   defect class as a two-branch probe that reads the default branch twice (`147-R2`).
+
+**Acceptance criterion.** A patch is not reported as working until a reader can name the line that
+produces the value, the line that carries it and the line that consumes it. 🔑 **`git apply --check`
+answers "does this text fit", never "does this code do anything."**
+
+## Pattern 429 — Gate a quotation sweep on statutory register, and read every hit
+
+**`148-R5`.** A sweep for unsourced verbatim quotations with no statutory-language gate scores a file's
+own header blurb as a statute; a sweep over blockquotes only is blind to inline quotations, **which is
+where every genuine hit turned out to live**. The corrected sweeper still runs at **70 % false
+positives** (3 genuine of 10 hits — the rest are this KB's own scare quotes).
+
+**The recipe.** Collect blockquote *and* inline quoted passages ≥ 15 words → require a statutory marker
+(`shall`, `Provided that`, `sub-rule`, `Article`, `§`, `deberá`, `deve`, `第…条`, `조`) → check ±25 lines
+for a resolvable source (owner/name, raw URL, or a 7–40 hex commit) → **print every hit and read it**.
+**Never report the count.** Then split the survivors into the two tiers that need different fixes:
+**unattributed** (names no document — a research failure) and **attributed but unresolvable** (names the
+instrument, gives nothing to resolve it with — a formatting rule). Instrument:
+`compose/code/p148-packager-gate/citation_sweep.py`, with its broken predecessor beside it.

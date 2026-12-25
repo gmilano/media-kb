@@ -13050,3 +13050,34 @@ badge-vs-bytes streak as broken at 16 passes on a lot of canonical templates; on
 📌 **`Pattern 412` holds and is re-confirmed: read the grant verb, never the badge — and never the
 byte count, since `c2pa-rs` and `Security4Media/c2pa-video-player` share 11,356 B/11,334 B Apache
 texts while sharing no code.**
+
+---
+
+## Pass 148 (2026-12-25) — the decision layer, verified by bytes at a pinned commit
+
+> Verified with `compose/code/p148-packager-gate/verify_rows.sh`: existence by `git ls-remote`
+> (an existence test, **not** an identity test — `147-R3`), stars and last push by
+> `search/repositories` with a `repo:` qualifier, licence **by bytes at the resolved HEAD commit**
+> across **12 filename spellings** (`Pattern 414` — never the first), grant verb matched **after
+> whitespace normalisation** (healthcare `3052-R4`, because the GitHub template breaks
+> `to deal` / `in the Software` at column 76). **Three rows. Every one real; no padding.**
+
+| Agent / policy set | Repo | Licence (read by bytes) | Badge | ★ | Last push | What it is |
+|---|---|---|---|---|---|---|
+| **m3m3tic** | [johncrestani1/m3m3tic](https://github.com/johncrestani1/m3m3tic) | **Apache-2.0** — `LICENSE` 10,768 B, verb *"Licensed under the Apache License"* | Apache-2.0 ✅ | 0 | 2026-07-23 | **Open Policy Agent policies for 20 jurisdictions**, including the AI-labelling duty for Korea, China and the EU as runnable `rego.v1`. The decision layer a labelling agent needs. 🔴 **Audit before use** — its Korean effective date is 21 days wrong. |
+| **c2pa-rs** | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **Dual** — `LICENSE-MIT` 1,083 B (verb *"to deal in the Software without restriction"*) + `LICENSE-APACHE` 11,335 B | 🔴 `NOASSERTION` | 470 | 2026-12-24 | The C2PA **reference implementation**. Signs, reads and validates; `sign_fragmented_files` is the Merkle path for already-packaged CMAF. **Built from source in this environment** (278 crates, 2 m 26 s) and used to produce this pass's verdicts. |
+| **shaka-packager** | [shaka-project/shaka-packager](https://github.com/shaka-project/shaka-packager) | **BSD** — `LICENSE` 3,167 B, verb *"Redistribution and use in source and binary forms"* | 🔴 `NOASSERTION` | 2,687 | 2026-12-19 | The packager everyone already runs. **Zero provenance tokens**, and `FOURCC_uuid` declared once and used nowhere. The 87-line preservation patch in `compose/code/p148-packager-gate/` targets it. |
+
+### 🔴 Badge against bytes, this pass's lot
+
+**2 of 3** report **`NOASSERTION`** in `search/repositories` while carrying a canonical licence file the
+byte read classifies without ambiguity. **67 % disagreement on a 3-row lot** — a small sample, said so,
+and consistent with the 36 % measured on pass 147's 11-row lot. 📌 **`Pattern 412` holds: read the grant
+verb, never the badge.**
+
+### 🔴 And a correction to how this file records licences
+
+`148-R3`: this KB publishes **two different byte counts, one byte apart, for the same three licence
+files** (`3,166`/`3,167`, `1,082`/`1,083`, `11,334`/`11,335`). Byte counts in the rows above are
+therefore **provenance of a read at a named commit**, not an identity test and not a stable description.
+**Every row above carries its HEAD commit for that reason.**

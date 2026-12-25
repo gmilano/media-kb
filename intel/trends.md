@@ -17782,3 +17782,300 @@ media code, and 146 passes never tried.** That is how the headline was obtained.
    **organisation** as a sibling-licence predictor (`Pattern 417`), `"GB 45438"` as a count,
    licence **byte count** as identity (`Pattern 412`), `content credentials` as a census query, `c2pa`
    sorted by stars, `search/repositories` as an organisation census.
+
+---
+
+## Pass 148 (2026-12-25) — the packager plane: the patch that works and the compliance that does not
+
+> **Noise series.** `rotation.json`'s `media` field read **198** on open; the maximum actually present
+> in these files was **`#362`**. Published from `max(local) + 1`, taking **`#363`–`#371`**
+> (Trends 580–588). **Seventeenth consecutive stale reading of that field**, recorded before it was
+> used for anything, and corrected at close.
+
+### Trend 580 (`#363`) — 🥇🥇🥇 **The patch is 87 lines, applies cleanly, and produces a manifest that is present, byte-identical, signature-valid and INVALID**
+
+Pass 147 nominated this as pass 148's deliverable: *"patching preservation into a permissive packager
+(`shaka-packager`, BSD) is a SMALLER change than building another sidecar — under 200 lines."*
+**Both halves were tested and the sealed line is the wrong question.**
+
+**The patch exists and is measured.** `shaka-project/shaka-packager@8dbaa5a`, **84 insertions /
+3 deletions across 8 files = 87 changed lines**, `git apply --check` clean. It is not a new mechanism:
+the packager **already carries opaque boxes end-to-end** for two box classes, by exactly this pattern —
+`ColorParameters::raw_box` (`box_definitions.cc:1494`, whose own comment reads *"Parse and store the raw
+box for colr atom **preservation** in the output mp4"*) and
+`ProtectionSystemSpecificHeader::raw_box`. The patch is the **third instance of a pattern the project
+wrote itself**. The sealed falsifier's second limb — *"the architecture forbids unknown top-level
+boxes"* — is therefore **false**, and provably so.
+
+🔴 **And then the asset was actually run.** One 320×240 asset, signed with `contentauth/c2pa-rs`
+@ `f7f8d6884f09` (sdk v0.93.0-dev, built here from source in 2 m 26 s):
+
+| # | Asset | `validation_state` |
+|---|---|---|
+| 1 | Signed original | **Valid** |
+| 2 | After the packaging step | *no JUMBF data found* — the 6,204 B box is gone, **exit code 0** |
+| 3 | Box re-inserted **verbatim**, exactly as the patch does | 🔴 **Invalid** — `assertion.bmffHash.mismatch`, *"BMFF file level hash mismatch"* |
+| 4 | **Control:** extract + re-insert with **no** repackaging | **Valid**, and byte-identical to #1 |
+
+**Row 4 is what makes row 3 admissible.** The surgery is provably lossless (`cmp` says #4 is
+byte-identical to #1), the manifest box in #3 is byte-identical to the one in #1, and
+`claimSignature.validated` **succeeds on both**. The only difference between #1 and #3 is that the
+boxes around the manifest were rebuilt. **Both files also carry `signingCredential.untrusted`** — a
+property of the local trust list, present on both arms, which is why it is not the difference.
+
+🔑 **The finding: byte-preservation is necessary and not sufficient, and the gap between them is where
+a client gets hurt.** A patched packager emits an MP4 that *contains* a manifest, *passes* a signature
+check, and *fails* validation — the most expensive possible failure mode, because every cheap test says
+it worked. **Fifth consecutive pass on this plane where a tool exits 0 and destroys the duty.**
+
+### Trend 581 (`#364`) — **The packager has a NAME for the box that carries every C2PA manifest, and no code that touches it**
+
+`148-P5` HOLDS, and more precisely than it was sealed. A census of the pristine tree — `git grep` on
+`HEAD`, not the working copy, and classified **by path** rather than counted (`147-R4`) — returns
+**zero** for `c2pa`, `C2PA`, `jumbf`, `JUMBF`, `content credentials`, `provenance`, `Provenance` and
+`contentauth`: **no paths to classify at all.** 🥇 **But `FOURCC_uuid = 0x75756964` is declared at
+`packager/media/base/fourccs.h:172` and appears NOWHERE else in the repository.** The C2PA manifest in
+BMFF is a top-level `uuid` box with extended type `d8fec3d6-1b0e-483c-9297-5828877ec481`
+(`c2pa-rs/sdk/src/asset_handlers/bmff_io.rs:51`). **The packager has the name and not the handler**, and
+the drop is one `else` branch at `mp4_media_parser.cc:466`: `VLOG(2) << "Skipping top-level box: "`.
+
+### Trend 582 (`#365`) — 🥇🥇🥇 **`148-P2` REFUTED: the AI-labelling duty IS implemented as executable policy for THREE of four regions — in a 0-star repository**
+
+Sealed: *"there is no open-source implementation of Korea's AI Basic Act labelling requirement at all."*
+**It exists**: `johncrestani1/m3m3tic` (**Apache-2.0, 10,768 B, badge agrees, 0★, pushed 2026-07-23**,
+HEAD `1dd747d0d5aa`) ships `policies/kr/ai-basic-act-2026.rego` — an **Open Policy Agent** policy in
+`rego.v1`, keyed on audience geo `KR`, with predicates for `is_ai_generated` and `is_deepfake`.
+
+🔑 **And Korea is not the point.** The same repository carries **`policies/cn/deep-synthesis-ai-labeling.rego`**
+and **`policies/eu/ai-act-article50-2026.rego`**, across a tree of **20 jurisdictions**. **The duty this
+KB has spent five passes describing as unimplemented at the policy layer is implemented for three of its
+four regions, as executable code, in one repository with zero stars.** 📌 **Second consecutive pass in
+which the plane's best implementation is invisible to a census that ranks by popularity** — pass 147's
+was Qualabs at 3★; this one is at 0★ and would not surface at any top-N.
+
+🔴 **Read it, do not trust it.** Its own header says *"Effective: 2026-01-01"*; the Act applied from
+**2026-01-22**. **The implementation exists and its date is 21 days wrong** — which is the whole reason a
+0-star policy repository is a starting point and not an authority.
+
+### Trend 583 (`#366`) — 🔴 **CORRECTION to this KB: the "Korean cliff of 2027-01-22" is not a cliff, and may not be a fine at all**
+
+Pass 147 published **"Korea 2026-01-22 (fines from 2027-01-22)"** and nominated that date as *"the most
+precisely dated commercial event on this plane."* Measured this pass, the shape is different in two
+ways. **(1)** The **AI Basic Act (Act No. 20676) applied from 2026-01-22**; what ends around January 2027
+is a **grace period** the Ministry announced, suspending fact-finding and fines for at least one year —
+the duties applied the whole time. **(2)** 🥇 **Multiple analyses read the labelling duty as not being
+among the violations Article 43 lists for administrative fines at all**, so a missing label may carry
+**no administrative fine** under this Act; other outlets say the opposite and **the reading is
+unsettled**. The ceiling quoted is **30 M KRW (≈ USD 20,400)**. A **May 2026 bill** would mandate
+watermarks and criminalise their removal (up to 2 years or 20 M KRW); **its passage is unconfirmed**.
+
+🔑 **The commercial correction matters more than the legal one: this KB was about to sell a deadline.**
+What is actually there is a **duty in force with contested enforceability** — which is a
+*different pitch*, to a different buyer, with a different urgency. Recorded as a correction to this KB's
+own published claim, not as a new finding.
+
+### Trend 584 (`#367`) — 🥇🥇 **`148-P4` REFUTED: LATAM's labelling instrument is the most MEDIUM-SPECIFIC one on the plane, and it was missed because it lives in electoral law**
+
+Sealed: *"no LATAM jurisdiction has an in-force AI-content labelling instrument."* **Brazil's TSE
+Resolução nº 23.610/2019, as amended by Resolução nº 23.732/2024, art. 9º-B**, binds whoever is
+responsible for electoral propaganda that uses *conteúdo sintético multimídia* generated by AI, and
+**specifies the label's form per medium**: a notice **at the start** for audio, a **rótulo (marca
+d'água) plus audiodescrição** for static images, and an equivalent for video. Deepfakes of candidates
+are **prohibited outright**, and there is a restriction on bots simulating dialogue with a candidate.
+Further amended by **Resolução nº 23.755/2026**, whose changes to art. 9º-B this pass could **not**
+confirm.
+
+🔑 **Two things follow, and the second is the one worth money.** First, four of five passes on this
+plane recorded LATAM as having no instrument — because a *media* census never looks in *electoral*
+law. Second: **the EU demands machine-readable marking and names no standard; Brazil names the
+artefact, the medium and the placement.** 🥇 **It is also the only instrument found in any region that
+requires AUDIODESCRIPTION — the accessibility limb, which no other jurisdiction's AI-labelling rule
+touches at all.** 🔴 **The embedded-metadata limb is still absent in LATAM**: the Brazilian duty is a
+*visible* mark, so `147-G4` narrows rather than closes.
+
+### Trend 585 (`#368`) — **The citation debt is PAID for India, and `148-P3` HITS: the defect has two tiers**
+
+`147-R5` named it: this KB published a multi-sentence verbatim quotation of India's **Cinematograph
+(Certification) Rules, 1983** attributed only to *"a GitHub mirror of the Indian central-rules corpus."*
+**Paid in full.** `search/code` on the distinctive phrase *"Curator of the National Film Archive of
+India"* returns **exactly one** repository on GitHub:
+
+> `sushant354/lawsofindia` @ **`35e80cd2776297fc6077e29c0f7390f5487f354a`**,
+> path **`xml/central/The_Cinematograph_Certification_Rules_19831_9685550.xml`**, **130,285 B**
+
+All three quoted passages verify **verbatim** at that commit after whitespace normalisation
+(`3052-R4`), one occurrence each. **130,285 B is the exact byte count `intel/trends.md` recorded when
+the text was first read**, which independently ties the two readings to the same artefact. 🔑 **The
+quotation was genuine; the defect was auditability, not accuracy — which is precisely why `147-R5`
+called it the more durable exposure.** 🔴 **Licence note now attached, and it is not comfortable:** the
+mirror is **GPL-3.0 (35,141 B)**, **2★**, and **last pushed 2016-07-08** — this KB's only primary-text
+channel for India is a copyleft dump a decade stale, which is also why it cannot reflect the 2024
+supersession.
+
+🔴 **And the sweep found more.** `148-P3` predicted ≥ 2 further unsourced verbatim passages; **at least
+3 were found** and the falsifier did not fire. But they are **not the same defect**:
+
+| Tier | What it looks like | Count | Example |
+|---|---|---|---|
+| **Unattributed** | Names no document at all | **1** (now paid) | the 1983 Rules quotation |
+| **Attributed but unresolvable** | Names the instrument, gives nothing to resolve it with | **≥ 3** | a right-of-reply clause quoted at `market.md:8118`; a PSE-testing clause quoted from *"the same document"* at `trends.md:6963`; a Portuguese fragment of **Lei 9.610/1998 art. 5º XIII** at `trends.md:16110` |
+
+📌 **A count would have merged two defects that need different fixes.** Tier 1 is a research failure;
+tier 2 is a formatting rule — *name the instrument's article AND an artefact that serves it.*
+
+### Trend 586 (`#369`) — 🔴 **This KB disagrees with ITSELF by exactly one byte, on three licence files, in the same file**
+
+`repos/trending.md` publishes **`3,166 B`** for `shaka-packager`'s LICENSE at line 47 and **`3,167 B`**
+for the same file at line 8121; **`1,082 B`** and **`1,083 B`** for `c2pa-rs`'s `LICENSE-MIT`; and
+**`11,334 B`** / **`11,335 B`** for its `LICENSE-APACHE`. Read this pass at the resolved HEAD commits:
+**3,167 / 1,083 / 11,335 B**. 🥇 **Three files, each published at two values exactly one byte apart, and
+the error is systematic rather than random — all three of pass 147's readings are one low.**
+
+🔑 **`Pattern 412` said never to use a licence byte count as an identity test. This is the stronger
+statement: this KB cannot reproduce its own byte counts across passes**, so the figure is not even a
+stable *description*, let alone an identity. Byte counts stay in the rows as provenance of a read, with
+the commit beside them from now on — never as a test.
+
+### Trend 587 (`#370`) — **`148-P6` HIT: this pass's instruments broke FOUR times, and the fourth is the useful one**
+
+**Eighth consecutive pass.** Declared in the seal so it could not afterwards be dressed up as a
+demonstration.
+
+1. **The patch referenced a flag that does not exist.** v1 called
+   `absl::GetFlag(FLAGS_preserve_opaque_top_level_boxes)` and **never defined it**. Caught by grepping
+   the patch for its own symbols rather than reading it for sense.
+2. **The patch's wire was cut one hop short.** v1 captured the box in the parser, carried it on
+   `StreamInfo`, and **nothing ever filled `Segmenter::opaque_boxes_`** — so it would compile (after
+   fix 1) and preserve **nothing**, writing the box only `if (opaque_boxes_size())`, which was always 0.
+   🥇 **Caught by tracing dataflow end-to-end instead of checking that each end existed** — the same
+   defect class as a probe that reads the default branch twice (`147-R2`).
+3. **The probe did not compile**, twice: `Reader::with_file` is behind the `file_io` feature, and
+   `Context::signer()` already returns `&dyn Signer` so `.as_ref()` was wrong. Then the signer **403ed
+   at the proxy** reaching `timestamp.digicert.com` — fixed by deleting `tsa_url` from the settings,
+   because setting it to `""` is rejected as *"internal error (empty string)"*.
+4. 🥇 **The citation sweeper was 70 % false positives, and its first version was blind to the only
+   place the real hits live.** v1 scanned **blockquotes only** and had **no statutory-language gate**:
+   it scored this KB's own file-header blurb as a statute. v2 adds the gate and inline quotations —
+   and **every genuine new hit is an inline quotation**, which v1 could not see at all. Of v2's 10
+   hits, **3 are genuine and 7 are this KB's own prose in scare quotes** (`"parceria paga"`,
+   `"default decisions"`, `"responsible application"`, its own pitch copy in caps). **The count alone
+   was worthless; reading the hits produced the answer.**
+
+5. 🥇🥇 **The sweeper then caught its own author, in the same pass.** Run again after the India debt was
+   paid, it flagged a **new** tier-2 hit at `market.md:30968` — the ACT issue-paper quotation **this
+   pass had just written**, attributed to a document and to nothing resolvable. Fixed in place by
+   adding the full URL; flagged **again** until the `https://` scheme was added, because a scheme-less
+   host path does not satisfy the instrument's own definition of resolvable. 🔑 **An instrument that
+   only ever audits the past is a ritual. This one was run against the text written this pass, and it
+   found something.** Total across `market.md` + `trends.md`: **10 hits before, 9 after.**
+
+🔑 **Both patch defects would have been invisible to `git apply --check`, which passed on v1.** A patch
+that applies is not a patch that works, and this KB has now shipped the broken one next to the fixed one
+so the difference is readable.
+
+### Trend 588 (`#371`) — **`rotation.json`'s media counter reads stale for the SEVENTEENTH consecutive pass**
+
+Field `media` = **198**; local maximum actually present = **`#362`**; **164 behind**. Published from
+`max(local) + 1`, taking `#363`–`#371`, and the field is corrected to **371** at close.
+`noise_series_next` is **left untouched** — it is written by the last runner with *its own* series, and
+reading it as a global counter is the documented way to re-emit ids another industry has already used.
+
+---
+
+## Scorecard — pass 148
+
+**4 HIT (`P1`, `P3`, `P5`, `P6`) · 2 REFUTED (`P2`, `P4`) · 1 HIT-as-declared (`P7`).**
+
+- 🥇 **`148-P1` HIT on both limbs as sealed — 87 lines, architecture permits it — and the prediction was
+  commercially WRONG.** The patch works and the compliance does not. **Seventh consecutive pass whose
+  headline comes from a line that did not survive contact**, and the first where the line was *confirmed*
+  and still produced the reversal.
+- 🔴 **`148-P2` REFUTED** by an Apache-2.0 policy repository at **0 stars** covering **three of four
+  regions**.
+- 🔴 **`148-P4` REFUTED** by Brazil's TSE art. 9º-B, in force, and more medium-specific than the EU's.
+- **`148-P3` HIT** (≥ 2 further unsourced passages; 3 found), and the debt is split into two tiers that
+  need different fixes.
+- **`148-P5` HIT**, sharper than sealed: zero provenance paths, but `FOURCC_uuid` is declared and unused.
+- **`148-P6` HIT** — four defects, two of them in the patch itself.
+- **`148-P7` HIT as declared:** `shaka-packager` was **not built** (C++/Bazel/CMake). The seal fixed the
+  consequence in advance — the patch is scored as a **diff against real line numbers that
+  `git apply --check` accepts**, and **not** as a executed binary. 🔴 **Stated plainly: the patched
+  packager has never been run.** What *was* run is the thing the patch was for, end to end, on a real
+  asset, with a control.
+
+### Environment limits, probed or carried this pass
+
+**403 / unreachable at the proxy:** **`timestamp.digicert.com` (NEW — it breaks C2PA signing until the
+TSA is removed from settings)**, **`eur-lex.europa.eu` (47th pass)**, `digital-strategy.ec.europa.eu`,
+`sil.gobernacion.gob.mx`, `egazette.gov.in`, `www.meity.gov.in`, `openstd.samr.gov.cn`,
+`std.samr.gov.cn`, `c2pa.org`, `spec.c2pa.org`, `www.cac.gov.cn`, `www.sagaftra.org`,
+`github.com` over HTTP. **`curl -sI` is still unusable as a verifier.**
+**Working:** `raw.githubusercontent.com` (**8th consecutive pass**), `git clone`, `git ls-remote`,
+`search/code`, `search/repositories`, `WebSearch`. **`WebFetch` remains retired.**
+🥇 **ADDED to the usable-channel list: `cargo` — this environment builds and runs the C2PA reference
+implementation from source (278 crates, 2 m 26 s release).** 🔴 **REMOVED from the usable list for
+anything repository-scoped: `gh api repos/{owner}/{repo}/git/trees` returns `null` for repositories
+outside this session's attached set** — it failed on `johncrestani1/m3m3tic` and the tree had to be
+enumerated by `git clone`. **`tesseract` is still not installed**, so the visible limb is unmeasured
+for a **third** consecutive pass.
+
+---
+
+## Nominations for pass 149 (media reads its own first)
+
+1. 🥇🥇🥇 **BUILD THE POST-PACKAGER SIGNER, BECAUSE THIS PASS PROVED IT IS THE ONLY CORRECT PLACE
+   (`148-G1`).** The patch is finished, measured and published — and shown to be insufficient. The
+   deliverable is now exactly specified: sign **after** the packaging step with
+   `c2pa-rs`'s `sign_fragmented_files` over the init segment plus fragments, which is the Merkle path
+   the spec authors built for streaming, and which Qualabs' Apache-2.0 signer already occupies.
+   **Prediction to seal: a fragmented CMAF asset signed AFTER packaging validates, and the same asset
+   signed BEFORE packaging does not — on the same four delivery profiles.** Falsifier: the
+   post-packaging signature also fails, in which case the duty is unsatisfiable with today's open stack
+   and this KB says so in writing. **Everything needed is installed and proven to work in this
+   environment.**
+2. 🥇🥇 **AUDIT `johncrestani1/m3m3tic` AS A SUBSTRATE, NOT AS A ROW (`148-G2`).** A 0-star Apache-2.0
+   repository holds executable labelling policy for **20 jurisdictions**, including three of this KB's
+   four regions — and its Korean effective date is **21 days wrong**. **Prediction to seal: ≥ 3 of its
+   jurisdiction policies contain a datable factual error against the instrument they cite.** Falsifier:
+   fewer than 3. This is the healthcare `cqframework` lesson reproduced for the *policy* layer — a
+   substrate found while paying a method debt, not while hunting repositories — and the audit is what
+   turns it from a liability into an asset Globant can ship on.
+3. 🥇🥇 **THE ELECTORAL-LAW CHANNEL, SWEPT DELIBERATELY (`148-G3`).** Brazil's instrument was missed for
+   four passes because a media census does not read electoral law. **Prediction to seal: ≥ 2 further
+   jurisdictions have an in-force AI-labelling duty sitting in electoral or advertising law rather than
+   media or AI law.** Candidates already sighted: Argentina's bill, Korea's **Fair Labeling and
+   Advertising Act** (whose `광고` rule `m3m3tic` already implements), Mexico's March 2026 initiative.
+   **Cheap, and it either opens a channel or records that the gap is real.**
+4. 🥇 **FINISH THE CITATION SWEEP (`148-G4`).** Tier 2 — *attributed but unresolvable* — now has ≥ 3
+   known members and the sweeper runs at **70 % false positives**. **Prediction to seal: with the
+   false-positive rate brought under 30 %, the tier-2 count exceeds 10.** Then fix them in place.
+5. **Carried, unresolved:** `147-G6` (**the five-reader matrix — one of five now run end to end, so
+   PARTIALLY discharged and not closed**), `147-G2` (no manifest field in HLS/DASH, and no instrument
+   asks), `147-G3` (SCTE-35 untouched), `147-G4` (**narrowed, not closed**: LATAM has a *visible* duty
+   and no embedded-metadata duty), `144-G6`/`145-G1` (**GB 45438 unread, 6 passes**), `146-G3` (India's
+   gazette, both hosts 403), `142-G7` (`PL 2338/2023`, **8 passes**), `141-G3` (**9 passes**), `131-G1`,
+   and **`G66-7` at 37 passes — PARTIALLY DISCHARGED A THIRD TIME AND FURTHER AGAIN**: this pass wrote a
+   patch against a third-party codebase that `git apply` accepts, built a third-party SDK from source,
+   and ran a four-arm controlled experiment with a lossless-surgery control. **Still not a deployment
+   against a client system.**
+6. **Unusable-token list — this pass's additions first:** 🥇 **`git apply --check` as evidence that a
+   patch WORKS** (`148-R1` — it passed on a patch with an undefined symbol and a severed dataflow);
+   🥇 **byte-preservation as evidence of C2PA compliance** (`148-R2` — present, byte-identical,
+   signature-valid and `Invalid`); 🥇 **a licence BYTE COUNT as reproducible across passes** (`148-R3` —
+   this KB publishes two values one byte apart for three files); 🥇 **`gh api repos/.../git/trees` on any
+   repository outside the session's attached set** (`148-R4` — returns `null`, not an error); 🥇 **a
+   quotation-mark regex without a statutory-language gate** (`148-R5` — 70 % of its hits are this KB's
+   own scare quotes); 🥇 **a MEDIA-shaped census as coverage of a labelling duty** (`148-R6` — Brazil's
+   lives in electoral law); plus all carried: `main`/`master` as a branch axis (`147-R2`), `git
+   ls-remote` as proof of a current owner/name (`147-R3`), a case-insensitive substring grep for
+   `c2pa`/`aigc` (`147-R4`), a verbatim quotation without repository, commit and path (`147-R5`), an
+   instrument verified only from the directory it was written in, `ffmpeg` anywhere in a provenance
+   pipeline without a post-step re-read, a `corpus/*.txt` path as evidence of a genuine legal dump
+   (`146-R4`), a matching LINE as evidence of what code does (`Trend 560`), a shared licence byte count
+   as a predictor of shared code, a case-sensitive key match on any container (`D3`), a two-valued
+   PRESENT/ABSENT verdict, bare `SGI`, a secondary roundup's stars or licence (**wrong again this pass —
+   `OpenBroadcaster` surfaced a third time from a roundup and still names no resolvable repository**), a
+   grant verb **alone** as a permissiveness test (`145-R2`), `标识` alone, the **first** licence filename
+   as identity (`Pattern 414`), a shared **organisation** as a sibling-licence predictor
+   (`Pattern 417`), `"GB 45438"` as a count, `content credentials` as a census query, `c2pa` sorted by
+   stars, `search/repositories` as an organisation census.

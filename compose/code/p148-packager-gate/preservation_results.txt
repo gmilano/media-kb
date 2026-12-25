@@ -1,0 +1,19 @@
+pass 148 — the preservation experiment, verbatim output
+date: 2026-12-25
+c2pa-rs: contentauth/c2pa-rs @ f7f8d6884f09 (sdk v0.93.0-dev, cargo 1.100.1, release build)
+ffmpeg : 6.1.1-3ubuntu5
+
+--- 1. signed original ---
+READ   signed.mp4
+  validation_state = Valid
+
+--- 2. after ffmpeg repackage (box dropped, exit 0) ---
+NOREAD repacked_stripped.mp4 -> no JUMBF data found
+
+--- 3. box re-inserted VERBATIM (what the 87-line patch does) ---
+READ   preserved.mp4
+  validation_state = Invalid
+
+--- 4. CONTROL: extract+reinsert with NO repackage ---
+byte-identical to signed.mp4
+  validation_state = Valid

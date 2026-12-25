@@ -1,0 +1,193 @@
+diff --git a/packager/media/base/stream_info.h b/packager/media/base/stream_info.h
+index 919fc52..3080190 100644
+--- a/packager/media/base/stream_info.h
++++ b/packager/media/base/stream_info.h
+@@ -111,6 +111,9 @@ class StreamInfo {
+   }
+   const std::string& language() const { return language_; }
+   bool is_encrypted() const { return is_encrypted_; }
++  const std::vector<uint8_t>& opaque_top_level_boxes() const {
++    return opaque_top_level_boxes_;
++  }
+   bool has_clear_lead() const { return has_clear_lead_; }
+   const EncryptionConfig& encryption_config() const {
+     return encryption_config_;
+@@ -118,6 +121,9 @@ class StreamInfo {
+ 
+   void set_duration(int64_t duration) { duration_ = duration; }
+   void set_codec(Codec codec) { codec_ = codec; }
++  void set_opaque_top_level_boxes(const std::vector<uint8_t>& data) {
++    opaque_top_level_boxes_ = data;
++  }
+   void set_codec_config(const std::vector<uint8_t>& data) {
+     codec_config_ = data;
+   }
+@@ -159,6 +165,9 @@ class StreamInfo {
+   // Optional byte data required for some audio/video decoders such as Vorbis
+   // codebooks.
+   std::vector<uint8_t> codec_config_;
++  // Complete top-level boxes from the input that this packager does not parse,
++  // concatenated in file order, headers included. Preserved byte-for-byte.
++  std::vector<uint8_t> opaque_top_level_boxes_;
+   // Optional byte data required for some layered video decoders such as
+   // MV-HEVC.
+   std::vector<uint8_t> layered_codec_config_;
+diff --git a/packager/media/formats/mp4/box_definitions.cc b/packager/media/formats/mp4/box_definitions.cc
+index f1959d5..7b6cbd1 100644
+--- a/packager/media/formats/mp4/box_definitions.cc
++++ b/packager/media/formats/mp4/box_definitions.cc
+@@ -1516,6 +1516,30 @@ size_t ColorParameters::ComputeSizeInternal() {
+   return raw_box.size();
+ }
+ 
++OpaqueBox::OpaqueBox() = default;
++OpaqueBox::~OpaqueBox() = default;
++
++FourCC OpaqueBox::BoxType() const {
++  return box_type;
++}
++
++bool OpaqueBox::ReadWriteInternal(BoxBuffer* buffer) {
++  if (buffer->Reading()) {
++    BoxReader* reader = buffer->reader();
++    DCHECK(reader);
++    box_type = reader->type();
++    raw_box.assign(reader->data(), reader->data() + reader->size());
++  } else {
++    DCHECK(!raw_box.empty());
++    buffer->writer()->AppendVector(raw_box);
++  }
++  return true;
++}
++
++size_t OpaqueBox::ComputeSizeInternal() {
++  return raw_box.size();
++}
++
+ PixelAspectRatio::PixelAspectRatio() = default;
+ PixelAspectRatio::~PixelAspectRatio() = default;
+ 
+diff --git a/packager/media/formats/mp4/box_definitions.h b/packager/media/formats/mp4/box_definitions.h
+index 025e307..956a52d 100644
+--- a/packager/media/formats/mp4/box_definitions.h
++++ b/packager/media/formats/mp4/box_definitions.h
+@@ -65,6 +65,16 @@ struct ProtectionSystemSpecificHeader : FullBox {
+   std::vector<uint8_t> raw_box;
+ };
+ 
++// A top-level box this packager does not parse, carried through verbatim.
++// Same mechanism as ColorParameters and ProtectionSystemSpecificHeader:
++// |raw_box| holds the complete box, header included.
++struct OpaqueBox : Box {
++  DECLARE_BOX_METHODS(OpaqueBox);
++
++  FourCC box_type = FOURCC_NULL;
++  std::vector<uint8_t> raw_box;
++};
++
+ struct SampleAuxiliaryInformationOffset : FullBox {
+   DECLARE_BOX_METHODS(SampleAuxiliaryInformationOffset);
+ 
+diff --git a/packager/media/formats/mp4/mp4_media_parser.cc b/packager/media/formats/mp4/mp4_media_parser.cc
+index 8249284..043d0e4 100644
+--- a/packager/media/formats/mp4/mp4_media_parser.cc
++++ b/packager/media/formats/mp4/mp4_media_parser.cc
+@@ -464,6 +464,11 @@ bool MP4MediaParser::ParseBox(bool* err) {
+     // (Since 'default-base-is-moof' is mandated, no data references can come
+     // before the head of the 'moof', so keeping this box around is sufficient.)
+     return !(*err);
++  } else if (absl::GetFlag(FLAGS_preserve_opaque_top_level_boxes)) {
++    VLOG(2) << "Preserving top-level box: " << FourCCToString(reader->type());
++    opaque_top_level_boxes_.insert(opaque_top_level_boxes_.end(),
++                                   reader->data(),
++                                   reader->data() + reader->size());
+   } else {
+     VLOG(2) << "Skipping top-level box: " << FourCCToString(reader->type());
+   }
+@@ -918,6 +923,9 @@ bool MP4MediaParser::ParseMoov(BoxReader* reader) {
+     }
+   }
+ 
++  for (const auto& stream : streams)
++    stream->set_opaque_top_level_boxes(opaque_top_level_boxes_);
++
+   init_cb_(streams);
+   if (!FetchKeysIfNecessary(moov_->pssh))
+     return false;
+diff --git a/packager/media/formats/mp4/mp4_media_parser.h b/packager/media/formats/mp4/mp4_media_parser.h
+index b6bac3a..eb03db3 100644
+--- a/packager/media/formats/mp4/mp4_media_parser.h
++++ b/packager/media/formats/mp4/mp4_media_parser.h
+@@ -98,6 +98,8 @@ class MP4MediaParser : public MediaParser {
+   int64_t mdat_tail_;
+ 
+   std::unique_ptr<Movie> moov_;
++  // Complete top-level boxes not parsed here, in file order, headers included.
++  std::vector<uint8_t> opaque_top_level_boxes_;
+   std::unique_ptr<TrackRunIterator> runs_;
+ 
+   DISALLOW_COPY_AND_ASSIGN(MP4MediaParser);
+diff --git a/packager/media/formats/mp4/segmenter.h b/packager/media/formats/mp4/segmenter.h
+index 102a86c..5a2089c 100644
+--- a/packager/media/formats/mp4/segmenter.h
++++ b/packager/media/formats/mp4/segmenter.h
+@@ -114,6 +114,10 @@ class Segmenter {
+ 
+   const MuxerOptions& options() const { return options_; }
+   FileType* ftyp() { return ftyp_.get(); }
++  OpaqueBox* opaque_boxes() { return &opaque_boxes_; }
++  uint32_t opaque_boxes_size() {
++    return opaque_boxes_.raw_box.empty() ? 0 : opaque_boxes_.ComputeSize();
++  }
+   Movie* moov() { return moov_.get(); }
+   BufferWriter* fragment_buffer() { return fragment_buffer_.get(); }
+   SegmentIndex* sidx() { return sidx_.get(); }
+@@ -146,6 +150,7 @@ class Segmenter {
+ 
+   const MuxerOptions& options_;
+   std::unique_ptr<FileType> ftyp_;
++  OpaqueBox opaque_boxes_;
+   std::unique_ptr<Movie> moov_;
+   std::unique_ptr<MovieFragment> moof_;
+   std::unique_ptr<BufferWriter> fragment_buffer_;
+diff --git a/packager/media/formats/mp4/single_segment_segmenter.cc b/packager/media/formats/mp4/single_segment_segmenter.cc
+index d6d0945..cbaeba7 100644
+--- a/packager/media/formats/mp4/single_segment_segmenter.cc
++++ b/packager/media/formats/mp4/single_segment_segmenter.cc
+@@ -50,14 +50,15 @@ SingleSegmentSegmenter::~SingleSegmentSegmenter() {
+ bool SingleSegmentSegmenter::GetInitRange(size_t* offset, size_t* size) {
+   // In Finalize, ftyp and moov gets written first so offset must be 0.
+   *offset = 0;
+-  *size = ftyp()->ComputeSize() + moov()->ComputeSize();
++  *size = ftyp()->ComputeSize() + opaque_boxes_size() + moov()->ComputeSize();
+   return true;
+ }
+ 
+ bool SingleSegmentSegmenter::GetIndexRange(size_t* offset, size_t* size) {
+   // Index range is right after init range so the offset must be the size of
+   // ftyp and moov.
+-  *offset = ftyp()->ComputeSize() + moov()->ComputeSize();
++  *offset =
++      ftyp()->ComputeSize() + opaque_boxes_size() + moov()->ComputeSize();
+   *size = options().mp4_params.generate_sidx_in_media_segments
+               ? vod_sidx_->ComputeSize()
+               : 0;
+@@ -66,7 +67,8 @@ bool SingleSegmentSegmenter::GetIndexRange(size_t* offset, size_t* size) {
+ 
+ std::vector<Range> SingleSegmentSegmenter::GetSegmentRanges() {
+   std::vector<Range> ranges;
+-  uint64_t next_offset = ftyp()->ComputeSize() + moov()->ComputeSize() +
++  uint64_t next_offset = ftyp()->ComputeSize() + opaque_boxes_size() +
++                         moov()->ComputeSize() +
+                          (options().mp4_params.generate_sidx_in_media_segments
+                               ? vod_sidx_->ComputeSize()
+                               : 0) +
+@@ -126,6 +128,8 @@ Status SingleSegmentSegmenter::DoFinalize() {
+   // Write ftyp, moov and sidx to output file.
+   std::unique_ptr<BufferWriter> buffer(new BufferWriter());
+   ftyp()->Write(buffer.get());
++  if (opaque_boxes_size())
++    buffer->AppendVector(opaque_boxes()->raw_box);
+   moov()->Write(buffer.get());
+ 
+   if (options().mp4_params.generate_sidx_in_media_segments)

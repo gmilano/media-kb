@@ -9,6 +9,41 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 148) — 🥇🥇🥇 **the agent that labels content for three of this KB's four regions is executable policy in a repository with ZERO stars, and its Korean effective date is 21 days wrong**
+
+**Sealed `148-P2` said there is no open-source implementation of Korea's AI Basic Act labelling
+requirement anywhere. It is REFUTED, and the refutation is much larger than Korea.**
+
+`johncrestani1/m3m3tic` — **Apache-2.0** (10,768 B, badge and bytes agree), **0★**, pushed
+**2026-07-23**, HEAD `1dd747d0d5aa` — is a tree of **Open Policy Agent** policies across **20
+jurisdictions**, and it carries the AI-labelling duty for three of this KB's four regions as runnable
+`rego.v1`:
+
+| Path | Instrument it encodes | Region |
+|---|---|---|
+| [`policies/kr/ai-basic-act-2026.rego`](https://github.com/johncrestani1/m3m3tic/blob/main/policies/kr/ai-basic-act-2026.rego) | Korea, AI Basic Act — `is_ai_generated`, `is_deepfake`, keyed on audience geo `KR` | APAC |
+| [`policies/cn/deep-synthesis-ai-labeling.rego`](https://github.com/johncrestani1/m3m3tic/blob/main/policies/cn/deep-synthesis-ai-labeling.rego) | China, deep-synthesis labelling measures | APAC |
+| [`policies/eu/ai-act-article50-2026.rego`](https://github.com/johncrestani1/m3m3tic/blob/main/policies/eu/ai-act-article50-2026.rego) | EU AI Act Article 50 | EMEA |
+| [`policies/kr/fair-labeling-disclosure.rego`](https://github.com/johncrestani1/m3m3tic/blob/main/policies/kr/fair-labeling-disclosure.rego) | Korea, Fair Labeling and Advertising Act — only `광고` is accepted as a disclosure label, English alternatives are **not** valid | APAC |
+
+🔑 **This is not an agent in the sense this file usually catalogues — it is the decision layer an agent
+needs, and it is the part nobody had.** Five passes of this KB described the labelling duty as
+unimplemented at the policy layer. It was implemented, in one repository, invisible to every census that
+ranks by stars. **Second consecutive pass in which the plane's best implementation sits below any
+plausible top-N** — pass 147's was a 3★ Uruguayan signer, this one is at 0★.
+
+🔴 **And it must be audited before it is used.** `ai-basic-act-2026.rego` declares *"Effective:
+2026-01-01"*; the Act applied from **2026-01-22**. **21 days wrong, in the field a compliance
+engagement is priced on.** The correct posture is *fork and audit*, not *adopt* — carried as `148-G2`
+with a sealed prediction for pass 149 that **≥ 3 of its 20 jurisdiction policies carry a datable factual
+error**.
+
+🔴 **What was NOT found, said plainly:** no agent, in any repository, that renders Brazil's per-medium
+label (`rótulo` + `audiodescrição`) required by **TSE art. 9º-B** — the most engineering-ready labelling
+specification found in any region this pass. **`policies/br/` in this very repository contains only
+`cdc-disclosure.rego`, a consumer-code rule, and no AI policy at all.** The LATAM absence reproduces in
+the code layer exactly as it does in the statute books.
+
 ## 2026-12-25 (pass 147) — 🥇🥇🥇 **the agents that label a live stream are built by a Uruguayan company, a German public broadcaster and an industry alliance, and they have 3, 6 and 85 stars against the 29,541 of the server that carries their output**
 
 **The sealed prediction of this pass was that there is no open-source AI-labelling implementation at

@@ -7565,3 +7565,38 @@ verified by bytes this pass, and none of it requires a copyleft dependency.
 ### 🔴 Gap carried: `141-G3`, eighth pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 148 (2026-12-25) — the platform question this plane actually poses
+
+The platform layer for AI-content labelling is now resolved into **three components, and only one of
+them is a platform**:
+
+| Component | What to use | Licence | Why |
+|---|---|---|---|
+| **Origin / packaging** | `shaka-project/shaka-packager` | **BSD** (3,167 B) | 2,687★, pushed 2026-12-19, permissive, and what broadcasters already run. **Use it unmodified.** |
+| **Provenance signing** | `contentauth/c2pa-rs` → `sign_fragmented_files`, **after** packaging | **Dual MIT + Apache-2.0** | The reference implementation, and the only path whose hash model survives fragmentation. |
+| **Policy / decision** | `johncrestani1/m3m3tic` `policies/{eu,cn,kr}/` | **Apache-2.0** (10,768 B) | Executable per-jurisdiction labelling rules. **Fork and audit; do not adopt.** |
+
+🔑 **The sentence this pass changes.** Pass 147 concluded: *"take a permissive origin, add the
+Apache-2.0 Qualabs signer after the packager, and validate in the player."* **That conclusion survives,
+and pass 148 supplies the reason it was right** — the alternative was tried. Patching the packager to
+preserve the manifest byte-for-byte is **87 lines**, applies cleanly, and yields an asset whose manifest
+is present, byte-identical, signature-valid and **`Invalid`**. 🔴 **"After the packager" is not a
+convenience. It is the only place a C2PA claim can be made, because the claim covers bytes the packager
+has not written yet.**
+
+### 🔴 What is still missing at the platform layer, stated as an absence
+
+**No open platform renders Brazil's label.** TSE art. 9º-B specifies a **`rótulo` (marca d'água)** plus
+**`audiodescrição`** for static images and a start-of-piece notice for audio — the most
+engineering-ready labelling specification found in any region — and **nothing implements it**, including
+the 20-jurisdiction policy repository found this pass, whose `policies/br/` holds only a consumer-code
+disclosure rule. 🥇 **The visible-label renderer is an unclaimed, specified, cross-region build**: write
+it to the Brazilian specification, sell it into EMEA and North America where the duty exists and its form
+does not.
+
+### 🔴 Gap carried: `141-G3`, ninth pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

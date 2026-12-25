@@ -10,6 +10,82 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 148) — 🥇🥇🥇 **the packager patch is 87 lines and applies cleanly, and the asset it produces is INVALID: byte-preservation turns out to be necessary and not sufficient, which makes the sidecar correct rather than merely convenient**
+
+Pass 147 nominated this: *"patching preservation into a permissive packager (`shaka-packager`, BSD) is
+a SMALLER change than building another sidecar — under 200 lines."* **The patch was written, measured
+and published. Then the asset was run, and the nomination was disproved by its own deliverable.**
+
+### The patch — real, applied, and in this repository
+
+| Measure | Value |
+|---|---|
+| Target | [`shaka-project/shaka-packager`](https://github.com/shaka-project/shaka-packager) @ **`8dbaa5a`** — **BSD** (LICENSE **3,167 B**, verb *"Redistribution and use in source and binary forms"*), **2,687★**, pushed **2026-12-19**, badge reports **`NOASSERTION`** |
+| Size | **84 insertions / 3 deletions across 8 files = 87 changed lines** |
+| Applies | `git apply --check` **clean**, verified from the published copy at `compose/code/p148-packager-gate/` |
+| Built | 🔴 **No.** C++/Bazel/CMake, not built in this environment — declared as the UNSCORED condition in the seal *before* the search, not afterwards |
+
+**It is not a new mechanism.** The packager already carries opaque boxes end-to-end for two box classes
+by exactly this pattern — `ColorParameters::raw_box`, whose own comment at `box_definitions.cc:1494`
+reads *"Parse and store the raw box for colr atom **preservation** in the output mp4"*, and
+`ProtectionSystemSpecificHeader::raw_box`. **The patch is the third instance of a pattern the project
+wrote itself**, which disposes of the sealed limb *"the architecture forbids unknown top-level boxes"*.
+
+### The result that matters
+
+One 320×240 asset, signed with [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) @
+`f7f8d6884f09` (**dual MIT 1,083 B + Apache-2.0 11,335 B**, **470★**, pushed **2026-12-24**, badge
+`NOASSERTION`), SDK built here from source — **278 crates, 2 m 26 s**:
+
+| # | Asset | `validation_state` |
+|---|---|---|
+| 1 | Signed original | **Valid** |
+| 2 | After the packaging step (`ffmpeg`, stands in for any packager) | *no JUMBF data found* — the **6,204 B** box is gone, **exit code 0** |
+| 3 | Box re-inserted **verbatim**, which is exactly what the patch does | 🔴 **Invalid** — `assertion.bmffHash.mismatch`, *"BMFF file level hash mismatch"* |
+| 4 | **Control:** extract + re-insert with **no** repackaging | **Valid**, and `cmp`-identical to #1 |
+
+🔑 **Row 4 is what makes row 3 admissible.** The surgery is provably lossless, the box in #3 is
+byte-identical to the one in #1, `claimSignature.validated` succeeds on **both**, and both carry
+`signingCredential.untrusted` from the local trust list — so the **only** difference between #1 and #3
+is that the boxes around the manifest were rebuilt, and that alone invalidates the claim.
+
+**Why:** the claim carries a **BMFF hash assertion over the file's box structure**, and packaging
+rewrites that structure by definition. The claim must therefore be made **after** packaging — which is
+what `c2pa-rs`'s own `sign_fragmented_files` does, and what the Apache-2.0 Qualabs signer found in
+pass 147 already occupies.
+
+🥇 **The commercial conclusion, stated against this KB's own nomination: do not patch the packager. The
+sidecar is the correct architecture, and the reason is measurable — a provenance claim cannot cover
+bytes that do not exist yet.** The patch ships anyway, for what it is honestly good for: carrying boxes
+a packager has no opinion about. **It must never be sold to a client as C2PA compliance.**
+
+### The census under it, read by path and not counted
+
+🔴 **Zero provenance tokens in the pristine tree** — `c2pa`, `C2PA`, `jumbf`, `JUMBF`,
+`content credentials`, `provenance`, `Provenance`, `contentauth` all return **no paths at all** under
+`git grep` on `HEAD` (not the working copy, which this pass's own patch had already contaminated).
+🥇 **But `FOURCC_uuid = 0x75756964` is declared at `packager/media/base/fourccs.h:172` and appears
+nowhere else in the repository.** The C2PA manifest in BMFF *is* a top-level `uuid` box
+(extended type `d8fec3d6-1b0e-483c-9297-5828877ec481`, `c2pa-rs/sdk/src/asset_handlers/bmff_io.rs:51`).
+**The packager has the name and not the handler**, and the loss is one `else` branch at
+`mp4_media_parser.cc:466`.
+
+### 🔴 This KB cannot reproduce its own licence byte counts
+
+`repos/trending.md` publishes **3,166 B** (L47) and **3,167 B** (L8121) for the *same*
+`shaka-packager` LICENSE; **1,082 B** and **1,083 B** for `c2pa-rs`'s `LICENSE-MIT`; **11,334 B** and
+**11,335 B** for its `LICENSE-APACHE`. Measured this pass at the resolved HEAD commits:
+**3,167 / 1,083 / 11,335**. 🥇 **Three files, two published values each, exactly one byte apart, and the
+discrepancy is systematic — pass 147's three readings are each one low.** `Pattern 412` said never to
+use a byte count as an *identity* test; `148-R3` is stronger — **it is not a reproducible
+*description* either.** Byte counts stay as provenance of a read, with the commit beside them, and
+never as a test.
+
+### 🔴 Gap carried: `141-G3`, ninth pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass; the plane was the packager.
+Declared rather than silently dropped.
+
 ## 2026-12-25 (pass 147) — 🥇🥇🥇 **the infrastructure finding is a one-library swap: on one identical asset ffmpeg destroys the provenance box in all four delivery paths and exits 0, while an MIT Go library preserves it byte-for-byte**
 
 **This is the first finding in this KB's history established by EXECUTION rather than census.** An

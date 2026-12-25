@@ -30249,3 +30249,190 @@ being a consent problem and becomes a staffing prohibition**, and no consent art
   Same error, same correction: it is not EMEA coverage, and saying so is the only honest option.
 - **`142-G9` stands** — China's enforcement counts remain single-channel.
 - **`142-G7` stands** — `PL 2338/2023`'s text remains unread; only its status is sourced.
+
+## Opportunities by region — pass 144 (2026-12-25): the AI-content-LABELLING plane, **the first plane in this KB where the two biggest regimes fail in opposite directions — one specifies nothing and demands interoperability, the other specifies everything and does not get it**
+
+🔴 **Every instrument below is read from SECONDARY sources.** `eur-lex.europa.eu` (42nd consecutive
+pass), `openstd.samr.gov.cn`, `std.samr.gov.cn`, `www.cac.gov.cn`, `www.sac.gov.cn`, `www.ppc.go.jp`,
+`www.pipc.go.kr`, `www.meity.gov.in`, `www.oaic.gov.au`, `popia.co.za` and `dpc.gov.ae` **all fail
+DNS from this environment**, probed once at seal (`Pattern 403`). **No primary legal text was read in
+any region this pass.** The one near-primary artefact is a **clause quoted inside Apache-2.0 source**
+(`3052-R7`), and it is marked as such everywhere it is cited.
+
+### 🥇🥇🥇 The structural finding that places every region
+
+Two regimes, one obligation, opposite failures:
+
+- **EMEA specifies no standard and demands interoperability.** Article 50 requires marks that are
+  *"effective, reliable, robust and interoperable"*, and the Commission's guidelines accept
+  watermarks, metadata, cryptographic provenance, logging or fingerprints — then direct providers to
+  *"publicly-available industry standard detection solutions"* **without naming one**.
+- **APAC-China specifies seven exact keys and does not get interoperability.** GB 45438-2025
+  Annex E fixes the key names, the XMP namespace and a provider-code scheme — and the **five
+  implementations censused this pass write five different things** (`agents/top.md`).
+
+🥇 **The commercial consequence is the same in both and it is the sale:** in neither region can a
+client prove compliance by pointing at a standard. **In EMEA because there is nothing to point at; in
+China because pointing at it does not make two readers agree.** The deliverable is therefore the
+same artefact in both: **a written, testable conformance profile naming the exact shape, with a
+reader and a writer that round-trip** — which is a Globant deliverable and not a vendor feature.
+
+### North America
+
+**Instrument: still a bill.** The **NO FAKES Act (S.4591)** was reintroduced in a revised form in
+**May 2026**, advanced out of the Senate Judiciary Committee on a **unanimous vote on 2026-06-18**,
+and was **placed on the Senate Legislative Calendar on 2026-06-24**. It would create a federal
+property right in voice and likeness. 🔴 **No floor vote and no House passage were found; the status
+read here stops in June 2026 and may have moved.**
+
+🥇 **What is new and matters structurally:** the revision **adds a DMCA-style counter-notice
+process** so a user can contest the takedown of a digital replica. **That is a DISPUTE mechanism,
+not a withdrawal right** — it lets someone argue a replica should stay up, not require that one come
+down. **North America is the only region on this plane whose newest consent-adjacent machinery runs
+in the opposite direction from the other three.** EFF and CDT have maintained First Amendment
+objections.
+
+**State layer:** Tennessee's **ELVIS Act** remains the first-of-kind, and NO FAKES would **not
+preempt it**. 🔴 **`144-G3`: no other state likeness or deepfake statute was reached this pass**, and
+`Pattern 401` (*probe per state, never per region*) is therefore **unsatisfied for this plane**.
+
+**Labelling duty: none federal.** North America is the only region of the four with **no AI-content
+labelling obligation** on the table. **Sell provenance here as a trust and licensing asset, not as
+compliance** — the compliance argument does not exist yet, and saying so is the credible position.
+
+### EMEA
+
+**Instrument: AI Act Article 50, live.** Commission guidelines published **2026-07-20**, in effect
+**2026-08-02**. Providers of generative systems must mark outputs in a machine-readable form that is
+*"effective, reliable, robust and interoperable"*, and detection must also yield **human-readable**
+results. The **Code of Practice on Transparency of AI-generated Content** (dated **2026-06-10**) is a
+**voluntary** route; providers declining it must show compliance by *"alternative equivalently
+adequate means"* — 🥇 **an undefined standard of proof, which is the billable gap.**
+
+**UK: no AI-specific labelling statute**, and therefore no labelling duty for AI in film. 🔴 **The
+region with the most prescriptive AI statute on Earth contains the largest European production market
+with no labelling rule at all** — a two-regime single region, as `Trend 528`'s EMEA row already noted
+for withdrawal.
+
+**Withdrawal limb (carried from pass 143):** the EU's withdrawal right is a **data-subject** right,
+not a performer's right. Unchanged this pass.
+
+**Opportunity:** the *"equivalently adequate means"* memorandum — a defensible, written argument that
+a given marking stack satisfies four adjectives no regulator has operationalised. **Pair it with the
+conformance profile above and it is one engagement, not two.**
+
+### APAC
+
+🥇 **The densest region on this plane, and the only one with three live instruments.**
+
+- **China — GB 45438-2025** (mandatory series) + **TC260-PG-20252A**. Seven-key Annex E metadata
+  field, registered TC260 XMP namespace, 27-character provider codes for **both** the generation
+  service provider **and** the content propagation service provider. **Labelling rules have applied
+  since September 2025.** 🥇 **The two-party code scheme is the most commercially significant detail
+  recovered this pass: the standard assumes a *chain* of at least two accountable parties, so a
+  client distributing third-party generated content is a `ContentPropagator` with its own code and
+  its own `ReservedCode2` — a duty most clients will not know they hold.**
+- **Korea — AI Basic Act, in force 2026-01-22.** Generative providers must disclose AI involvement
+  via visible notice or machine-readable watermark. Fines reported up to **KRW 30 million** (~USD
+  20,700), with enforcement **reportedly deferred at least one year**. Korea also **declined** to add
+  a text-and-data-mining exception to its Copyright Act in **February 2026**. 🥇 **A labelling duty
+  with deferred fines plus no TDM exception is the inverse of the usual AI-policy trade: permissive
+  on disclosure enforcement, restrictive on training inputs.**
+- **India — IT Rules amendments on *synthetically generated information*, in force 2026-02-20.**
+  **Prominent visible label AND permanent provenance metadata** where technically feasible, with
+  takedown in **3 hours** — **2 hours** for intimate deepfakes. 🥇 **The only regime of the four that
+  pairs a persistent-metadata duty with a clock, and the only one whose clock is in hours.**
+- **Japan — contested, and declared as contested.** The **AI Promotion Act** is described as an AI
+  statute **with no penalties**. Reports that the lower house passed binding AI-content labelling in
+  **June 2026** as amendments to the **Public Offices Election Act** and a platform-accountability law
+  **could not be confirmed as enacted** from the sources reached. 🔴 **`144-G4`: Japan's labelling
+  status is UNRESOLVED and is not counted in either direction.** This is the third consecutive pass
+  in which Japan required a special note.
+- **Australia — existing law, by choice.** No standalone economy-wide AI statute; the **National AI
+  Plan** addresses AI risk through existing law and targeted policy. A **federal technical standard
+  requiring watermarks and metadata applies to government agencies** — 🥇 **so in Australia the
+  labelling duty exists only where the government is the customer, which makes public-sector media
+  work the entire addressable compliance market.**
+
+**Withdrawal limb, measured this pass (shelf debt 4):** **India** has the clearest — the DPDP Act
+gives data principals the right to **withdraw consent at any time**, with erasure among the listed
+rights and a **Consent Manager** framework; withdrawal-related provisions reported to commence
+**2026-11-13**. **Korea's PIPA** gives access, correction, **suspension** and **deletion** — the limb
+is there in substance, but explicit withdrawal mechanics were not found. **Japan's APPI is
+disputed**: one guide states the APPI *does not explicitly allow an individual to withdraw consent*,
+while another says deletion may be requested where consent was the basis; a 2026 amendment adding
+enhanced deletion and suspension rights **for children** is **not yet in force**. **Australia was not
+reached at all.** 🔴 **Scored honestly as 1 clear, 1 substantive-but-unconfirmed, 1 disputed, 1
+unmeasured — not rounded up to the prediction's "≥2".** **Zero of the four has a
+performer-specific withdrawal right**, which is the part that held cleanly.
+
+### LATAM
+
+🔴 **The informed gap of this pass, and it is a DELIBERATE omission rather than an absence.**
+
+A dedicated search for synthetic-content labelling across Brazil, Chile, Mexico and Peru returned
+**nothing on labelling or watermarking requirements in any of them**. That is written down here
+because silence looks exactly like coverage. What the region does have:
+
+- **Brazil — `PL 2338/2023`** passed the Senate in December 2024 and **remains in the Chamber of
+  Deputies**, awaiting the rapporteur's report in a special committee. Timing is **contested across
+  sources**: a vote before end-2026, a slide to 2027, or a slip past the October 2026 elections.
+  🥇 **The finding is not the delay. It is that neither `PL 2338/2023` nor the big-tech bill
+  `PL 4675/2025` regulates CONTENT — reported as a deliberate decision by the government to leave
+  the issue out.** **Brazil's labelling gap is a policy choice, not a legislative backlog**, and that
+  is a materially different thing to tell a client: it will not close by waiting.
+  **LGPD remains in force** and already grants review of automated decisions.
+- **Peru — the regional outlier and the only enacted AI law in Latin America**: the **regulation of
+  Law No. 31814**, from **September 2025**.
+- **Chile** — no AI statute in force; the bill is **Boletín 16.821-19**, at its second constitutional
+  stage in the Senate. Data law **Ley 21.719** is **fully in force 2026-12-01** — six days before this
+  pass closes, making it the region's freshest binding instrument.
+- **Mexico** — sources conflict: a proposed Federal Law Regulating Artificial Intelligence with
+  passage expected in 2026, against a reading of no general AI law with only sectoral amendments.
+  🔴 Recorded as unresolved.
+
+**Opportunity:** LATAM is the only region of the four where a client can adopt the Annex E or
+Article 50 shape **voluntarily, ahead of any duty, as a commercial differentiator** — and where
+doing so costs nothing in compliance risk because there is no conflicting local rule to satisfy.
+🥇 **Brazil's content carve-out means a Brazilian broadcaster exporting to the EU is governed only by
+the EU's rule, so the EMEA conformance profile is directly resellable into LATAM's export market.**
+
+### Africa / Middle East — probed this pass for the first time (shelf debt 4)
+
+**`144-P8` holds, in two jurisdictions:**
+
+- **UAE — PDPL (Federal Decree-Law No. 45 of 2021):** data subjects **may withdraw consent at any
+  time**, without affecting processing already carried out, plus a right to **rectification or
+  erasure**.
+- **Saudi Arabia — PDPL:** **Implementing Regulation Article 12** covers the right to **withdraw
+  consent** and sets minimum standards for how withdrawal is accepted; withdrawal procedures must be
+  **as easy as those for giving consent**; a right to **destruction** is reported.
+  🔴 Amendments to the Implementing Regulations are **proposed** and their status is unverified.
+- **South Africa — POPIA: NOT CONFIRMED.** Only a thin comparison-table reading
+  (*"correction / deletion on statutory grounds"*) was reached, and **section 11 wording was not
+  found**. 🔴 **`144-G5`: recorded as unmeasured, not as absent.**
+
+🥇 **Both confirmed jurisdictions are data-protection instruments, and neither is a performer right —
+making this the sixth and seventh jurisdictions in a row to place the withdrawal duty with the data
+office rather than the entertainment statute.** `Trend 528`'s split now holds across **three
+continents**, which retires the "four-region coincidence" reading of it.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`144-G1`** — **India is the most concrete labelling regime reachable and the one this KB has
+  least material on.** No Indian repository, no Indian implementation and no rule text was reached.
+  **Highest-value regional gap on the board.**
+- **`144-G2`** — **no `suspension` (reversible withdrawal) in this KB's build.** W3C has the term;
+  `consent_revocation_vrev` has no un-revoke.
+- **`144-G3`** — **no US state likeness statute beyond Tennessee's ELVIS Act was reached**, leaving
+  `Pattern 401` unsatisfied for this plane.
+- **`144-G4`** — **Japan's AI-content labelling status is unresolved**; sources conflict on whether
+  the June 2026 amendments are law. Third consecutive pass needing a Japan note.
+- **`144-G5`** — **POPIA section 11 not read**; South Africa unmeasured, not absent.
+- **`144-G6`** — **the standard's own text remains unread.** Annex E is known through a conformant
+  Apache-2.0 implementation quoting its clause. **If `openstd.samr.gov.cn` ever resolves, the seven
+  keys should be re-verified against it before any client deliverable cites them as authoritative.**
+- **Carried, unresolved:** `142-G7` (`PL 2338/2023` text unread), `142-G9` (China enforcement counts
+  single-channel), `141-G3` (no permissive production-planning platform, **fourth pass unrefreshed**),
+  and 🔴 **`G66-7`, the execution debt — now discharged for a fourth consecutive pass**: this pass
+  shipped a running HTTP status service with four distinguishable verdicts.

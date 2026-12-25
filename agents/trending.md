@@ -9,6 +9,45 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 144) — 🥇🥇🥇 **the seven Annex E keys are recovered from Apache-2.0 code, and the five repositories that implement them write five different things**
+
+**Census channel, declared before the numbers** (`144-R1`, inheriting `143-R1`): `repos/{owner}/{repo}`
+is scoped to this session's attached repositories and was **not used**. Verification ran on
+`ls-remote` (existence), `search/repositories` with a `repo:` qualifier (stars/push) and
+`raw.githubusercontent.com` (**licence read by bytes, 22 spellings, both branches, classified by
+grant verb**). **15 of 15 citations verified; 0 gone.**
+
+### What moved on this plane
+
+| Repo | Licence (grant verb) | ★ | Push | Movement |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B) | 1,310 | 2026-12-24 | 🥇 **New, and the find of the pass.** The only permissive repository that writes all **seven** Annex E keys and documents the envelope rule. |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,761 | 2026-12-25 | New. The most-starred repo that actually writes the duty — via `ffmpeg -metadata`, under **Chinese-language keys**. |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** | **91,018** | 2026-12-24 | **+2,157 in 9 days** (88,861 at pass 143). Still the largest M&E agent, still AGPL, still not a base. |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT *or* Apache-2.0, at your option** | **44,294** | 2026-12-24 | 🔴 **Licence CORRECTED this pass.** Published as "MIT" for two passes; it is dual-licensed and the Apache patent grant was unrecorded. |
+| [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368 B) | 1,095 | 2026-12-25 | Cites `GB 45438` in three documents and writes **none** of the seven keys. Cite-only. |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 **AGPL-3.0** (34,523 B) | 101 | 2026-12-13 | New. Writes **3 of 7** keys at runtime while typing all seven, four as optional. |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | 2 | 2026-11-17 | New. 2★, and the cleanest typed model of the field in the census — with a **3-value `Label`** that contradicts OneBox's fixed `"1"`. |
+| [rsfree/qwen2api](https://github.com/rsfree/qwen2api) | 🔴 **NONE** (22 spellings) | 10 | 2026-11-20 | 🔴 New, and the **remover**: strips the TC260 label and documents its 630-byte `iTXt` layout while deleting it. |
+
+### 🔴 The secondary channel reproduced an error this KB already measured
+
+The mandated trending sweep returned a roundup describing **OpenMontage at *"about 63K stars"*** —
+and `agents/top.md` already records a secondary source off by **41%** on exactly this repository.
+**Measured today: 91,018.** 🥇 **The web channel did not merely lag; it reproduced the specific
+defect this KB documented two passes ago.** The same sweep asserted **SRS is GPL-2.0**; the grant
+verb read says **MIT** (1,086 B). **Two for two wrong on licences this KB had already verified.**
+
+### What did NOT move
+
+**Nothing in the agent tier of this plane is older than about two weeks and nothing is adopted.**
+Excluding the two large generalists (`OpenMontage`, `artcraft`), the **entire Annex E implementer
+tier totals 3,184★ across six repositories**, four of which are under 11★. 🔴 **The most prescriptive
+AI-content obligation on Earth has a permissive implementation tier of two repositories — one at
+1,310★ and one at 2★ — and they disagree with each other about the value domain of `Label`.**
+
+---
+
 ## 2026-12-25 (pass 143) — 🥇🥇🥇 **the agent layer of this plane can prove what a thing IS and cannot take back permission to have made it: 6 repos reference China's mandatory labelling standard, 0 implement a withdrawal, and the one repo that answers to "revoke consent" + "likeness" is PROPRIETARY**
 
 **Census channel, declared before the numbers** (`143-R1`): `repos/{owner}/{repo}` returned **403 on

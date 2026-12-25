@@ -1,0 +1,38 @@
+
+==============================================================================
+CASE [A] — fresh list, consent revoked
+==============================================================================
+  REVOKED: consent present in a list 5s old
+
+==============================================================================
+CASE [B] — REPLAY: a correctly-signed list from BEFORE the revocation
+==============================================================================
+  The bytes are authentic. The signature verifies. The list simply
+  predates the withdrawal, so it does not contain it.
+
+  verifier with NO freshness rule : VALID: consent absent from a list 259205s old
+  verifier WITH max_age=3600s   : STALE: list is 259205s old, policy allows 3600s
+
+==============================================================================
+CASE [C] — mutated list (one byte), freshness rule irrelevant
+==============================================================================
+  TAMPERED: signature over the served bytes does not verify
+
+==============================================================================
+CASE [D] — forged signature over an authentic-looking fresh list
+==============================================================================
+  TAMPERED: signature over the served bytes does not verify
+
+==============================================================================
+RESULT
+==============================================================================
+  four verdicts, four distinguishable: REVOKED / STALE / TAMPERED / TAMPERED
+  pass 143 shipped THREE (VALID/REVOKED/TAMPERED). STALE is the fourth,
+  and it is the ONLY one that needs a NUMBER chosen by the relying party.
+
+  144-P5 MEASURED: the same authentic artefact reads VALID to a verifier
+  with no freshness rule and STALE to one with max_age=3600s.
+  The difference between accepting and refusing a REVOKED consent is
+  entirely the policy number -- which is the finding, not the transport.
+
+  all four verdicts as specified: True

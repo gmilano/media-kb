@@ -10,6 +10,49 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 144) — 🥇🥇🥇 **the infrastructure of this plane is a REGISTERED XMP NAMESPACE, and the two biggest regimes on Earth have produced zero interoperable implementations between them**
+
+This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.
+
+### The infrastructure finding of this pass
+
+The Annex E field is not carried by a library, a format or a service. It is carried by a
+**registered custom XMP namespace** — `xmlns:TC260="http://www.tc260.org.cn/ns/AIGC/1.0/"` — written
+as a `<TC260:AIGC>` element or attribute, and a second instrument, **`TC260-PG-20252A`**, that
+issues the **27-character provider codes** the field's `ContentProducer` and `ContentPropagator` keys
+carry. 🥇 **Neither identifier existed anywhere in this KB before this pass**, and the namespace is
+the single most reusable artefact recovered: it is the key under which any conformance reader must
+look, in any container, in any of the five incompatible shapes measured in `agents/top.md`.
+
+### 🔴 The container disagreement, which is an infrastructure problem and not an application one
+
+| Container | Written by | Consequence |
+|---|---|---|
+| XMP packet → PNG `iTXt` (`XML:com.adobe.xmp`) / JPEG `APP1` | `wangzhishou/OneBox` (Apache-2.0) | The standard's own shape. A reader for this finds nothing in the other three. |
+| **ISO-BMFF top-level box** typed `AIGC`, appended after the file | `3078024889/lingxi-quantum` (no licence) | Media offsets unchanged, players ignore it safely — and **no XMP reader will ever see it**. |
+| **`ffmpeg -metadata`** key/value pairs, **Chinese-language key names** | `xixihhhh/clipforge` (AGPL-3.0) | The most-adopted shape (1,761★) and it **shares no key name with the standard**. |
+| **HTTP/SSE response envelope** | `zerone-agents/agent-runtime` (MIT) | Not a file at all — the label never touches the asset. |
+
+🥇 **Four containers, one clause.** The infrastructure question this raises is the billable one:
+**where does a conformance reader look?** There is no answer in the standard as reached, and this is
+exactly the interoperability property the EU's Article 50 demands by adjective and specifies by
+nothing.
+
+### The platform layer, re-measured
+
+| Repo | Licence | ★ | Note |
+|---|---|---|---|
+| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B, grant verb) | 29,541 | 🥇 **Re-verified against a secondary source that called it GPL-2.0 this pass.** This KB's row was right. |
+| [owncast/owncast](https://github.com/owncast/owncast) | **MIT** | 11,780 | Unchanged; still a permissive streaming base. |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 🔴 **AGPL-3.0** | 5,220 | Secondary sources disagreed (GPL-2.0 vs AGPL-3.0) in the same sweep; API says AGPL-3.0. |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0** | 333 | **New to this KB.** Broadcast MAM + playout automation. The closest open source comes to a real station, and copyleft. |
+| [cta-wave/common-media-server-data](https://github.com/cta-wave/common-media-server-data) | 🔴 **NONE**, re-verified | 25 | **Marked this pass** after four passes unmarked in `Pattern 32` step 3 while its sibling carried a caution two steps above. |
+
+🔴 **The permissive turnkey platform gap is unchanged for this plane and every other**: there is still
+no Odoo here. The new entrant is GPL-3.0 and the most-adopted labelling implementation is AGPL-3.0.
+
+---
+
 ## 2026-12-25 (pass 143) — 🥇🥇🥇 **a second C2PA reference implementation landed this year and it is NOT ON GITHUB, so every census channel this KB runs is blind to it by construction**
 
 This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.

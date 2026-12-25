@@ -13766,7 +13766,7 @@ relocates this whole plane.
 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | MIT | 1,029 | The adopted MIT base the voucher and now the revocation table sit on (carried from pass 141, not re-censused this pass). |
 | [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0** (11,358 B) | 0 | Supplies `fcc.consent_request@1`. **Its `revocation` term is REQUIRED and already carries `how`, `effect_on_existing` and `revoked_on`.** |
 | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT** (1,083 B) | 470 | The reference implementation. Not invoked — `c2patool` is absent here — but it is what a real manifest limb would be built on. |
-| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT** (1,100 B) | **44,291** | The permissive generative-media base that already names **GB 45438-2025** in code. |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT or Apache-2.0, at your option** (corrected pass 144) | **44,291** | The permissive generative-media base that already names **GB 45438-2025** in code. |
 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** (11,340 B) | **21,801** | Ships a labelling probe — the closest thing on the plane to a compliance test harness. |
 | [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368 B) | 1,091 | Disclosure as an ADR plus an operator skill: the governance pattern, in a permissive repo. |
 
@@ -13840,3 +13840,65 @@ this pass. **It holds 2 of 4** — `EcosystemNetwork/loar` (1,082 = 1,057 + 25) 
 expected shape. **Reported as 2/4 rather than rounded up.** It is a useful heuristic for a
 canonical, unmodified template and nothing more — and `VoxTree`'s 1,188-byte proprietary
 `LICENSE` (see `agents/top.md`) shows what happens when a byte count is asked to carry a verdict.
+
+## Pass 144 (2026-12-25) — the substrate under Annex E: 🥇🥇🥇 **the EU demands interoperability and names no standard; China names seven exact keys and gets no interoperability**
+
+All rows verified 2026-12-25: existence by `git ls-remote`, stars/push by `search/repositories` with
+a `repo:` qualifier, licence by bytes across **22 spellings on both branches** and classified by
+**grant verb** (`Pattern 412`). **15 of 15 verified, 0 gone.** Instrument:
+`compose/code/p144-annexe-gate/`.
+
+### 🥇🥇🥇 The inversion, stated as the finding of the pass
+
+Put the two largest AI-content-labelling regimes on Earth side by side on the **same** obligation —
+make generated media machine-detectable — and they fail in **opposite** directions.
+
+| | **EU (Article 50)** | **China (GB 45438-2025)** |
+|---|---|---|
+| What the instrument names | *"effective, reliable, robust and **interoperable**"* machine-readable marks; compliance may be shown via the Code of Practice on Transparency of AI-generated Content | **Seven exact key names**, a **registered XMP namespace** (`http://www.tc260.org.cn/ns/AIGC/1.0/`), and 27-character provider codes from **TC260-PG-20252A** |
+| Which technical standard it mandates | 🔴 **None.** Guidelines accept watermarks, metadata, cryptographic provenance, logging or fingerprints, singly or combined, and direct providers to *"publicly-available industry standard detection solutions"* **without naming one** | 🔴 **Itself** — and its text sits behind `openstd.samr.gov.cn`, which does not resolve from here |
+| Interoperability achieved | **Unknown — unmeasurable**, because nothing is specified to measure against | 🔴 **Measured, this pass: NOT achieved.** Five implementations, five shapes (`agents/top.md`) |
+| Dates | Guidelines published **2026-07-20**, in effect **2026-08-02**; Code of Practice dated **2026-06-10** | Mandatory series, referenced by 6+ repositories; Annex E keys recovered this pass |
+
+🥇 **The conclusion a client needs in the first meeting: specificity and interoperability are not the
+same property, and on this plane each regime has exactly one of them.** A vendor who says "we are
+Article 50 compliant" has made an unfalsifiable claim; a vendor who says "we write the Annex E
+field" has made a falsifiable one that **five different readers will answer five different ways.**
+🔴 Every row of the EU column is from **secondary sources** — law-firm and Commission-summary
+material. `eur-lex.europa.eu` has not resolved for **42 consecutive passes**.
+
+### A contrary note, recorded because it cuts against the headline
+
+An academic preprint reached this pass arguing that **dual-mode marking is hard by construction**:
+marks robust enough for human inspection get learned as spurious features during training, while
+marks suited to machine verification are **fragile under ordinary processing**. That is pass 143's
+`Pattern 413` result arriving from the literature — the credential survived an `ffmpeg` re-encode
+and the hash it binds to died. 🔴 **So the EU's four adjectives may be jointly unsatisfiable with
+present technique, which would make "names no standard" a symptom rather than a drafting failure.**
+Stated as an argument encountered, not as a measurement.
+
+### Foundations table, pass 144
+
+| Repo | Licence (grant verb, bytes) | ★ | Push | Why it matters |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B) | 1,310 | 2026-12-24 | 🥇 **The substrate of this plane.** The only permissive repository found that writes all seven Annex E keys into real containers (XMP packet builder + PNG `iTXt` + JPEG `APP1` injectors) and documents the envelope rule. **Start here for any China-market labelling work.** |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | 2 | 2026-11-17 | The cleanest **typed** model of the field, and the only one that carries it in a response envelope rather than a file. 2★ and more useful as a schema than most of the plane. |
+| [zerone-agents/agent-hub](https://github.com/zerone-agents/agent-hub) | **Apache-2.0** (18,055 B) | 4 | 2026-11-17 | 🔴 API badge reads **`NOASSERTION`**; the grant verb reads **Apache-2.0**. The sixth consecutive pass in which the API's licence object under-reports a real grant. |
+| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B) | 29,541 | 2026-12-24 | 🥇 **Re-verified against a secondary source that called it GPL-2.0.** A 2026 platform roundup reached this pass asserting GPL-2.0 for SRS; the grant verb says MIT. **This KB's existing row was right and the roundup is wrong** — recorded because the verification channel is the asset. |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0** (API) | 333 | 2026-12-18 | Broadcast MAM + playout automation, new to this KB. ⛔ **GPL-3.0 — not a base for client-delivered software.** It is the nearest open MAM to a real station, which is exactly why its licence matters. |
+| [cta-wave/common-media-server-data](https://github.com/cta-wave/common-media-server-data) | 🔴 **NONE** — re-verified absent, 22 spellings × 2 branches | 25 | — | **Marked this pass.** Carried for passes as an unmarked step 3 of `Pattern 32`'s wiring recipe while its sibling `common-media-client-data` carried a caution two steps above it. **A spec to implement, not code to copy.** |
+
+### The licence instrument, and what it got wrong this pass
+
+Eleven licence files were read by bytes and classified by grant verb. **Ten agreed with the API
+badge. One disagreed, and the disagreement was correct in both directions** — `storytold/artcraft`
+is **dual MIT-or-Apache-2.0** (see `agents/top.md`), so the badge's `Apache-2.0` and the byte read's
+`MIT` are each half of the answer. 🔴 **`fetch_licence.sh` stops at the first HTTP 200 across its 22
+spellings, which makes every dual-licensed repository report as one licence chosen by probe order.**
+Fixed by `Pattern 414`: collect **all** matching filenames, never the first.
+
+🔴 **Four of fifteen (26.7%) have no licence file in any of 22 spellings on either branch** —
+`3078024889/lingxi-quantum`, `rsfree/qwen2api`, `AIPlayerDayu/aigc-tag-tool`,
+`mqyfeifei/online_learning_system`. Against this KB's corrected 12.4% baseline (`143-R2`) that is
+**more than double**, and the reason is legible: this is a **two-week-old compliance plane** where
+the code is newer than its authors' licence hygiene. **It is not evidence that the fleet rate moved.**

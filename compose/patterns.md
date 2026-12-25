@@ -5028,7 +5028,8 @@ and the players already emit it.
    [`common-media-client-data-custom-keys`](https://github.com/streaming-video-technology-alliance/common-media-client-data-custom-keys)
    (MIT, 2★).
 3. **Server side:** CMSD ([`common-media-server-data`](https://github.com/cta-wave/common-media-server-data), 25★)
-   for origin/CDN hints, and [`OC-API`](https://github.com/streaming-video-technology-alliance/OC-API)
+   (⚠️ **no licence file either — re-verified 2026-12-25 across 22 spellings on both branches; it is a
+   spec to implement, not code to copy**, exactly as its sibling in step 1), for origin/CDN hints, and [`OC-API`](https://github.com/streaming-video-technology-alliance/OC-API)
    (**MIT**, 4★) if Open Caching is in play (CDNI: RFC 8006/8007/8008/8804 + SVTA extensions).
 4. **The agent — this is the product.** Consume per-session CMCD, score each CDN against QoE
    definitions from [`R4WG20-QoE-Metrics`](https://github.com/cta-wave/R4WG20-QoE-Metrics) (28★,
@@ -20881,3 +20882,157 @@ both. `-map_metadata -1` drops the tag and keeps the hash.
 **🥇 The consequence for a delivery pipeline:** the dangerous artefact is **a credential that is
 present and wrong**, not one that is missing. A verifier that checks only for presence reports
 **success** on a re-encoded asset. **Check the binding, not the box.**
+
+## Pattern 414 — Collect EVERY licence filename, never the first: a dual-licensed repo reports as whichever one your probe reaches first
+
+**Problem.** `Pattern 412` fixed *how* to classify a licence (grant verb, not byte count). It did
+not fix *how many* licences to look for. This pass's `fetch_licence.sh` walked 22 spellings and
+**stopped at the first HTTP 200** — so [`storytold/artcraft`](https://github.com/storytold/artcraft),
+**44,294★** and the largest permissive repository in this KB, reported as **MIT** and was published
+that way for two passes. It is **MIT *or* Apache-2.0 at the licensee's option**: `LICENSE-MIT`
+(1,100 B) and `LICENSE-APACHE` (10,174 B) both present, no `LICENSE`.
+
+🥇 **The discarded half is the one with commercial content.** Apache-2.0 carries an **express patent
+grant**; MIT does not. For a generative-media base a client ships, that choice is the difference
+between an answerable and an unanswerable patent question — and it was available, free, for two
+passes.
+
+**Recipe.**
+
+1. Probe all 22 spellings on both branches and **do not break on the first hit**. Collect the set.
+2. If the set has more than one member, classify **each** by grant verb and report **all** of them,
+   joined by the word the project uses — `at your option`, `dual-licensed`, `either`.
+3. Treat a **badge/byte disagreement as a dual-licence signal**, not as an error. Here the API said
+   `Apache-2.0` and the bytes said `MIT`; **both were right**, which no single-answer model can represent.
+4. Multi-licence naming conventions to expect: `LICENSE-MIT` + `LICENSE-APACHE` (the Rust-ecosystem
+   convention — if a repo is Rust, expect this before you expect a single `LICENSE`),
+   `LICENSE.MIT` + `LICENSE.Apache-2.0`, and `COPYING` + `COPYING.LESSER` (GNU).
+5. **Read the README's licence sentence LAST and only to corroborate** (`Pattern 412` step 5 still
+   holds — never as the source). Here it said *"dual-licensed under MIT or Apache-2.0, at your
+   option"* and matched the files.
+
+**Acceptance criterion:** for every published row, the number of licence files found is stated, and
+any row with more than one names them all. **Instrument:** `compose/code/p144-annexe-gate/fetch_licence.sh`
+(and its defect, preserved — it is the evidence the control works). ✅ **EXECUTED.**
+
+---
+
+## Pattern 415 — Write the Annex E field in the EXPORT step, against five shapes and not one
+
+**Why it sells.** China's **GB 45438-2025** is the only AI-content obligation on Earth with a
+machine-checkable field, its labelling rules have applied since **September 2025**, and the field's
+seven keys are now known. **The duty attaches when a file is written**, so this is an integration
+into an export path — **not a platform migration**.
+
+**The seven keys** (`agents/top.md` carries the provenance):
+`Label` · `ContentProducer` · `ProduceID` · `ReservedCode1` · `ContentPropagator` · `PropagateID` ·
+`ReservedCode2`, under `xmlns:TC260="http://www.tc260.org.cn/ns/AIGC/1.0/"`, with the 27-character
+provider codes coming from **TC260-PG-20252A**.
+
+**Wiring.**
+
+1. **The writer:** take [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) —
+   **Apache-2.0**, 1,310★, pushed 2026-12-24. Its `XmpAigcPacket` builds the packet and its
+   `PngAigcInjector` / `JpegAigcInjector` place it (`iTXt` keyword `XML:com.adobe.xmp`; JPEG `APP1`).
+   🥇 **It is the only permissive implementation that writes all seven keys AND documents the
+   envelope rule** — *do not wrap the JSON in a second `{"AIGC": …}` layer*.
+2. **The schema:** take the typed model from
+   [`zerone-agents/agent-runtime`](https://github.com/zerone-agents/agent-runtime) (**MIT**, 1,063 B)
+   — but ⛔ **reconcile `Label` before you use both**: OneBox fixes it to `"1"`, zerone types it
+   `"1" | "2" | "3"` (*AI-generated / possibly / suspected*). **Pick one, write it down, and make the
+   reader agree.** A boolean `Label` gets two of three values wrong.
+3. **Claim BOTH party roles.** The field has a producer half and a **propagator** half. A client that
+   distributes third-party generated content is a `ContentPropagator` and needs **its own 27-character
+   code**, `PropagateID` and `ReservedCode2`. ⛔ **The four keys every partial implementation drops are
+   exactly these four** — so a client inheriting any of them inherits the producer view only.
+4. **Read all four containers, write one.** A conformance reader must look in: XMP (PNG `iTXt` /
+   JPEG `APP1`), an **ISO-BMFF top-level `AIGC` box**, **`ffmpeg -metadata`** under Chinese-language
+   keys, and an **HTTP/SSE envelope**. **Writing one shape and reading four is the deliverable.**
+5. ⛔ **Do not build on** [`xixihhhh/clipforge`](https://github.com/xixihhhh/clipforge) (AGPL-3.0,
+   1,761★) or [`AiyaFun/beacon`](https://github.com/AiyaFun/beacon) (AGPL-3.0) — read them for the
+   shape. ⛔ **Do not copy** [`3078024889/lingxi-quantum`](https://github.com/3078024889/lingxi-quantum):
+   it writes all seven keys correctly and has **no licence file in 22 spellings**. Reimplement.
+6. **Test with the remover.** `rsfree/qwen2api/scripts/strip_aigc_meta.py` (🔴 **no licence** — read,
+   do not vendor) documents the exact 630-byte `iTXt` packet. **Build the acceptance test by
+   round-tripping against what the stripper removes**: write, strip, assert the reader reports absent.
+
+**Acceptance criterion:** one asset round-trips through the writer and the reader in **all four
+containers**, `Label` semantics are stated in writing, **both** the producer and propagator halves are
+populated, and the stripper test fails closed. 🔴 **Steps 1–3 specified and NOT EXECUTED** — no asset
+was written this pass; `agents/top.md` carries only the census. **`144-G6`: the standard's own text
+remains unread, so re-verify the seven keys against `openstd.samr.gov.cn` before a client deliverable
+cites them as authoritative.**
+
+---
+
+## Pattern 416 — Serve the status list, and make `max_age` the FIRST number in the contract
+
+**Problem.** Pass 143 proved a revocable consent cannot be a self-contained export: the export's
+bytes keep reading `active` and the signature over them stays valid, because the answer changed after
+the file was written. `Pattern 411` shipped the status list as a **file**. A file is not an
+obligation — **availability is**, and availability brings a number nothing supplies.
+
+**Measured this pass** (`compose/code/p144-status-service/`, both transcripts committed):
+
+| Case | Verdict | Why |
+|---|---|---|
+| fresh list, consent revoked | **`REVOKED`** | consent present in a list 5 s old |
+| 🔴 **replay**: correctly-signed list from *before* the withdrawal, **no freshness rule** | **`VALID`** | consent absent from a list 259,205 s old — **the signature verifies and the answer is wrong** |
+| same replay, `max_age=3600s` | **`STALE`** | list is 259,205 s old, policy allows 3,600 s |
+| one byte mutated | **`TAMPERED`** | signature does not verify |
+| forged signature over authentic fresh bytes | **`TAMPERED`** | signature does not verify |
+
+🥇 **`STALE` is a fourth verdict, and it is the only one of the four whose threshold no statute or
+standard supplies.** The **W3C Bitstring Status List v1.1** names the *mechanism* and not the
+*window*. **The difference between accepting and refusing a revoked consent is entirely the policy
+number.**
+
+**Recipe.**
+
+1. Serve the signed list over HTTP with the signature in a header. **The transport is ~12 lines**
+   (`python3 http.server`; no framework needed, and `py-flask` is absent in this environment).
+2. **Cost: exactly 1 table** beyond `consent_revocation_vrev` — `consent_status_publication_vpub`
+   (`as_of`, `digest`, `signature`). A list signed on demand needs **zero** new state; the table
+   exists **only** to detect replay, which is the attack the freshness rule creates.
+3. **Put `max_age` in the contract, not in the code**, and make the verifier a **separate program
+   from the issuer** — the policy does not belong to the party being checked.
+4. **Emit four verdicts, never three.** Collapsing `STALE` into `VALID` is the replay; collapsing it
+   into `TAMPERED` tells the client to chase a forgery that did not happen.
+5. 🔴 **Add `suspension`.** W3C distinguishes irreversible `revocation` from reversible `suspension`.
+   A withdrawn-then-re-granted consent is a suspension, and `consent_revocation_vrev` **has no
+   un-revoke** (`144-G2`).
+
+**Acceptance criterion:** the replay case reports `VALID` with no freshness rule and `STALE` with
+one, in a committed transcript, and `max_age` appears in a written policy before it appears in code.
+✅ **EXECUTED** — `out/freshness_output.txt`, exit 0, four verdicts distinguishable.
+
+---
+
+## Pattern 417 — Mark the SIBLING: a licence caution two steps up a recipe does not cover step three
+
+**Problem.** `143-R2` left **24 repositories** with no licence in any probed channel. Eight are cited
+in this file. **Seven carry an explicit caution.** One did not:
+`cta-wave/common-media-server-data`, at **step 3** of `Pattern 32`'s wiring recipe — while
+`cta-wave/common-media-client-data` carries *"⚠️ no licence file — it is a spec to implement, not code
+to copy"* at **step 1 of the same numbered recipe**. Both re-verified this pass as **absent across 22
+spellings on both branches**.
+
+🥇 **The failure mode is not carelessness — the marking discipline is 7 of 8. It is the SIBLING:**
+same organisation, same kind of artefact, adjacent steps, one marked and one not. A reader following
+a numbered recipe top to bottom sees a caution at step 1 and **reasonably infers step 3 is clean**.
+
+**Recipe.**
+
+1. When a recipe cites **two or more repositories from one organisation**, check each one's licence
+   **independently**. Shared ownership predicts nothing about a licence file.
+2. **Repeat the marker in every step.** A caution is scoped to its step, never to the recipe.
+3. Audit by **extracting the repo set per `Pattern`** and diffing it against the known
+   licence-absence list — mechanical, and it found this in one run
+   (`compose/code/p144-mark-the-24/cite_audit.sh`).
+4. Where the recipe says *build on*, the absence of a licence must change the **verb**, not just add
+   a warning: the discipline that works, seen in `Pattern 218` and `Pattern 160`, is
+   **"read it and reimplement"** / **"borrow the shape, not the code"**.
+
+**Acceptance criterion:** no repository from the licence-absence list appears in any `Pattern` step
+without a marker in that step. ✅ **EXECUTED** — `Pattern 32` step 3 marked; 24 of 24 audited, 1
+defect found, 1 fixed.

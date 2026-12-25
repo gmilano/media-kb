@@ -7391,3 +7391,47 @@ suite.**
 consent-withdrawal pages, and is **proprietary** — a 1,188-byte `LICENSE` reading *"All rights
 reserved… proprietary and confidential"*. It is **not a base to build on** and appears here only so
 that a future pass does not rediscover it as a candidate. See `agents/top.md` and `Pattern 412`.
+
+## Pass 144 (2026-12-25) — the platform question for Annex E: **there is no platform, the duty lands in the EXPORT STEP of platforms that already exist, and the one new entrant is GPL-3.0**
+
+### The shape of this layer, measured rather than asserted
+
+The mandated platform sweep for this pass asked for an Odoo-equivalent — a real, running,
+customisable system — for AI-content labelling. **There is none, and the reason is structural
+rather than a gap in the market:** the Annex E duty attaches to the moment a file is written, so
+every implementation found this pass lives in an **export path**, not in a platform.
+
+| Candidate | Licence | ★ | Verdict |
+|---|---|---|---|
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0** | 333 | **New to this KB.** Broadcast MAM + playout automation — assets, folders, views, full-text search, metadata editing, watchfolder ingest. The closest thing to a real station in open source. ⛔ **GPL-3.0: deploy unmodified, integrate over its API, keep client code in a separate process.** |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 🔴 **AGPL-3.0** | 5,220 | Self-hosted media portal, not a MAM. ⛔ Network copyleft. 🔴 Secondary sources this pass disagreed with each other (GPL-2.0 vs AGPL-3.0); the API says **AGPL-3.0**. |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** | 1,761 | The **most-starred thing on this plane that actually writes the duty** — and it writes it with `ffmpeg -metadata` under Chinese-language keys. ⛔ AGPL, so it is a **reference for the shape**, never a base. |
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** | 1,310 | 🥇 **Not a platform — a library, and that is the recommendation.** The Annex E writer belongs in the export path of whatever platform the client already runs. |
+| [ossrs/srs](https://github.com/ossrs/srs) / [owncast/owncast](https://github.com/owncast/owncast) | **MIT** / **MIT** | 29,541 / 11,780 | Unchanged and still the two permissive streaming bases. **SRS re-verified MIT this pass** against a roundup that called it GPL-2.0. |
+
+### 🥇 The recommendation, and it is a change of layer rather than a change of platform
+
+**Do not look for a labelling platform. Put the writer in the export step.** Of the five Annex E
+implementations censused this pass, **four sit in an encoder, a muxer or a response handler** and
+one sits in a caption pipeline — none is a system anyone administers. The buildable stack is:
+
+> the client's existing MAM or CMS (whatever it is) → **OneBox's Apache-2.0 writer** in the render
+> or publish step → the client's existing delivery.
+
+That is a **three-day integration against a library**, not a platform migration, and it is the
+cheapest compliance win in this KB. See `Pattern 415`.
+
+### 🔴 The platform-shaped trap of this pass
+
+[`3078024889/lingxi-quantum`](https://github.com/3078024889/lingxi-quantum) presents as a complete
+media stack with a server-only AIGC labelling module and **writes all seven keys correctly** — and
+carries **no licence file in any of 22 spellings on either branch**. It is 2★, pushed the day of this
+pass. ⛔ **Read it and reimplement; do not copy a line.** It appears here only so that a future pass
+does not rediscover it as a base.
+
+### Still no permissive production-planning platform (`141-G3`, fourth pass)
+
+`141-G3` recorded that the `call sheet` layer has **no permissive platform**. **Pass 144 did not
+re-census that layer** — the shelf forbade a new craft tier for a fourth pass — and therefore
+**does not refresh the finding**. It stands as pass 141 left it: **build the record on ChurchCRM,
+not on a 0★ production suite.**

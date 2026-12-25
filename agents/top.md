@@ -12583,7 +12583,7 @@ Instrument and raw output: `compose/code/p143-revocation/verify_cited.sh`, `cite
 
 | Repo | Licence (read by bytes) | ★ | Last push | What it is on this plane |
 |---|---|---|---|---|
-| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT** (`LICENSE-MIT`, 1,100 B) | **44,291** | 2026-12-24 | 🥇 The largest permissive repo this KB has ever placed on the provenance plane. Generative media workstation; references **GB 45438-2025** in its API surface (`video_info/read_only.rs`). |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | **MIT or Apache-2.0, at your option** (`LICENSE-MIT` 1,100 B + `LICENSE-APACHE` 10,174 B; corrected pass 144) | **44,291** | 2026-12-24 | 🥇 The largest permissive repo this KB has ever placed on the provenance plane. Generative media workstation; references **GB 45438-2025** in its API surface (`video_info/read_only.rs`). |
 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** (11,340 B) | **21,801** | 2026-12-25 | Video generation agent carrying a labelling **probe** (`rea_video/probe.py`) and a disclosure taxonomy — compliance built in, not bolted on. |
 | [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | **Apache-2.0** (11,368 B) | 1,091 | 2026-12-25 | Carries `docs/compliance/ai-disclosure.md`, an ADR (`0079-ai-content-disclosure`) **and** an operator skill. The clearest worked example of disclosure-as-policy in the census. |
 | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT** (`LICENSE-MIT`, 1,083 B) | 470 | 2026-12-24 | The C2PA reference implementation. **470★ — unchanged from pass 142's reading**, and still two orders of magnitude below the tools that strip its output. |
@@ -12648,3 +12648,131 @@ measures its session management.** Added to the unusable-token list.
 
 **`143-P9` is therefore CONFIRMED, not refuted: no permissive repository on this plane implements
 consent withdrawal.** The one candidate that looked like it did, did not.
+
+## Pass 144 (2026-12-25) — the ANNEX E plane: 🥇🥇🥇 **the seven key names are recovered from Apache-2.0 code, and no two implementations of them write the same thing**
+
+**Channel, declared before the numbers** (`144-R1`, inheriting `143-R1`): `repos/{owner}/{repo}` is
+scoped to this session's attached repositories and is **not used**. Existence ran on `git ls-remote`,
+stars/push on `search/repositories` with a `repo:` qualifier, and licence on
+`raw.githubusercontent.com` read **by bytes across 22 spellings on both branches**, classified by
+**grant verb** (`Pattern 412`). **15 of 15 repositories verified; 0 gone.**
+Instrument: `compose/code/p144-annexe-gate/`.
+
+### 🥇🥇🥇 The seven keys, with their provenance
+
+Pass 143 closed knowing that **GB 45438-2025** fixes the `AIGC` metadata field in **Annex E** with
+**seven keys**, and not knowing the key names. They are below. They were **read out of code**, not
+assembled from prose about the standard — the failure condition this pass sealed against.
+
+| # | Key | What it carries |
+|---|---|---|
+| 1 | `Label` | the generation claim itself |
+| 2 | `ContentProducer` | 27-character code of the **generation/synthesis service provider** |
+| 3 | `ProduceID` | that provider's unique number for this content |
+| 4 | `ReservedCode1` | the producer's integrity/traceability material |
+| 5 | `ContentPropagator` | 27-character code of the **content propagation service provider** |
+| 6 | `PropagateID` | the propagator's unique number for this content |
+| 7 | `ReservedCode2` | the propagator's integrity/traceability material |
+
+The field sits under a **registered custom XMP namespace**:
+`xmlns:TC260="http://www.tc260.org.cn/ns/AIGC/1.0/"`, written as `<TC260:AIGC>` — and a second
+instrument is named in the same code, **`TC260-PG-20252A`**, which is where the **27-character
+provider codes** come from. Neither the namespace nor that identifier was in this KB before today.
+
+**Primary source read:** [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) —
+**Apache-2.0** (11,357 B, grant verb `Apache License` + `Version 2.0`), **1,310★**, pushed
+2026-12-24. Its `XmpAigcPacket.kt` states the rule in its own doc comment: *"在 TC260 空间下 AIGC
+键值中填入 GB 45438-2025 附录 E 规定的 7 要素 JSON"* — **the 7 elements specified in Annex E of
+GB 45438-2025.** 🔴 **This is still a secondary channel for the standard's text** (`3052-R7`): it is
+a conformant implementation quoting the clause, not the clause. **`openstd.samr.gov.cn` and
+`std.samr.gov.cn` do not resolve from this environment** and the standard's text was never read.
+
+### 🥇🥇🥇 The finding: seven agreed keys, and five disagreements about how to write them
+
+The key *names* are corroborated 4 ways. **Everything else about the field is contested**, and the
+disagreements are between repositories that all cite the same clause.
+
+| Repo | Licence (grant verb) | ★ | Push | Keys written | Envelope | Container |
+|---|---|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B) | 1,310 | 2026-12-24 | **7 of 7** | **flat** — and its comment *explicitly forbids* the wrap: *"不要在 JSON 外面再包一层 `{"AIGC": ...}`"* | XMP packet → PNG `iTXt` / JPEG `APP1` |
+| [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | 🔴 **NONE** — absent in 22 spellings | 2 | 2026-12-25 | **7 of 7** | **wrapped** `{"AIGC":{…}}` — precisely what OneBox forbids | **ISO-BMFF top-level box** typed `AIGC`, appended after the file |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 **AGPL-3.0** (34,523 B) | 101 | 2026-12-13 | **3 at runtime**, 7 typed with 4 optional | wrapped `{AIGC:{…}}` | text/caption layer |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | 2 | 2026-11-17 | 3 required + 4 optional | flat, in the **HTTP/SSE response envelope** | not a file at all |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,761 | 2026-12-25 | **3**, and **under Chinese-language key names** — `AIGC=1; 内容=AI生成合成; 服务提供者=…; 内容制作编号=…` | none of the TC260 names | **`ffmpeg -metadata`** |
+
+**Five axes of disagreement, all measured:**
+
+1. **The envelope** — flat (OneBox, zerone) against wrapped `{"AIGC":{…}}` (lingxi, beacon). OneBox
+   does not merely differ; it **documents the wrap as wrong**.
+2. **The mandatory subset** — 7 of 7 (OneBox, lingxi) against 3 required and 4 optional (zerone,
+   beacon). The four made optional are always the same four: `ReservedCode1`, `ContentPropagator`,
+   `PropagateID`, `ReservedCode2` — i.e. **the entire propagator half of the field**.
+3. **The value domain of `Label`** — fixed `"1"` (OneBox, lingxi) against **`"1" | "2" | "3"`**
+   (zerone, documented as *AI-generated / possibly AI-generated / suspected*). A verifier that
+   treats `Label` as a boolean gets two of those three wrong.
+4. **The key vocabulary** — the ASCII TC260 names against **clipforge's Chinese-language keys**,
+   which share the clause citation and **no key name at all**.
+5. **The container** — XMP in PNG `iTXt` / JPEG `APP1`; an ISO-BMFF box; an HTTP response header;
+   `ffmpeg -metadata`. **A reader built for any one of them finds nothing in the other three.**
+
+🥇 **This is the commercial finding of the pass.** This KB has called Annex E *"the only
+machine-checkable obligation on this plane"* for two passes. It is machine-checkable **in
+specification** and, as actually implemented by every repository reachable from here, **not
+interoperable in practice**. A conformance checker for the Chinese market cannot be written against
+"the seven keys"; it has to be written against **five concrete shapes**, and the only one of those
+five carrying a permissive licence that Globant can build on is **OneBox's** (Apache-2.0) and
+**zerone's** (MIT) — and those two disagree with each other about `Label`.
+
+### 🥇 The inverse tool, and it is the only unlicensed one that matters
+
+[`rsfree/qwen2api`](https://github.com/rsfree/qwen2api) 🔴 **NONE** (absent in 22 spellings), 10★,
+pushed 2026-11-20, ships `scripts/strip_aigc_meta.py`: *"剥离 AI 生成图片的隐式标识元数据
+(TC260 / C2PA / XMP)"* — **strip the implicit-label metadata**. Its docstring reproduces the exact
+artefact it deletes: a **630-byte `iTXt` chunk** containing
+`<TC260:AIGC>{"Label":"1","ContentProducer":"…","ProduceID":"R-…","ReservedCode1":"L-…"}</TC260:AIGC>`,
+and notes *"视频走的是另一条路"* — **video takes a different path** — which is independent
+confirmation of disagreement 5 above, written by the tool built to defeat the label.
+
+🔴 **Pass 142 found that this plane's two most-starred permissive repositories REMOVE watermarks at
+66× the reference implementation's stars. Pass 144 adds the matching artefact one layer down: a
+remover that quotes the standard's clause while deleting its field, and carries no licence at all.**
+
+### 🔴 A correction to this KB's largest permissive row, found by this pass's own instrument failing
+
+[`storytold/artcraft`](https://github.com/storytold/artcraft) — **44,294★**, pushed 2026-12-24 — has
+been published in `agents/top.md` and `repos/foundations.md` as **"MIT (`LICENSE-MIT`, 1,100 B)"**
+for two passes. It is **dual-licensed: MIT *or* Apache-2.0, at the licensee's option.** Both files
+exist (`LICENSE-MIT` 1,100 B, grant verb MIT; `LICENSE-APACHE` 10,174 B, grant verb Apache-2.0),
+there is no `LICENSE`, and the README states the option explicitly.
+
+**How it was caught:** `fetch_licence.sh` walks 22 spellings and **stops at the first HTTP 200**, so
+a dual-licensed repository reports as whichever filename the probe happens to reach first. The
+`search/repositories` badge said `Apache-2.0`; the byte read said `MIT`; **the disagreement was the
+signal, and the repository is both.** 🥇 **The row was not wrong so much as half-published, and the
+missing half is the one with commercial content: the Apache-2.0 option carries an express patent
+grant that MIT does not.** For the largest permissive repository in this KB, that half was
+available for two passes and unrecorded. **Corrected in both files. `Pattern 414` generalises it.**
+
+### Table, pass 144 — the Annex E implementers
+
+🔴 **Six rows, because six repositories implement the field. Four more cite the identifier without
+implementing it and are not listed as implementers.** No row is padding.
+
+| Agent / tool | Repo | Licence (grant verb, bytes) | ★ | Push | What it does |
+|---|---|---|---|---|---|
+| OneBox | [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B) | 1,310 | 2026-12-24 | 🥇 Android AI toolbox; the **reference-grade Annex E writer** found this pass — all 7 keys, registered TC260 namespace, PNG `iTXt` + JPEG `APP1` injectors, and the only one that documents the envelope rule. |
+| agent-runtime | [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | 2 | 2026-11-17 | Carries the label in the **HTTP/SSE response envelope** for text-only generation, with a 3-value `Label` and a 27-char provider code whose last 4 chars are a per-model slot. 2★, and the cleanest typed model of the field. |
+| lingxi-quantum | [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | 🔴 **NONE** (22 spellings) | 2 | 2026-12-25 | All 7 keys into an **ISO-BMFF `AIGC` box** so media offsets are unchanged. ⛔ **No licence: read it and reimplement.** |
+| beacon | [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 **AGPL-3.0** (34,523 B) | 101 | 2026-12-13 | Compliance lexicon + visible-label enforcement for Chinese platforms. ⛔ **Network copyleft — integrate over an API or not at all.** |
+| clipforge | [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,761 | 2026-12-25 | Writes the duty via **`ffmpeg -metadata`** under **Chinese-language keys** — the widest-adopted shape, and the one sharing no key name with the standard's own. ⛔ AGPL. |
+| strip_aigc_meta | [rsfree/qwen2api](https://github.com/rsfree/qwen2api) | 🔴 **NONE** (22 spellings) | 10 | 2026-11-20 | 🔴 The **remover**. Deletes the TC260 / C2PA / XMP implicit label and documents its exact byte layout while doing so. Listed as intelligence, **not** as a base. |
+
+### Cite-only, and named so the next pass does not re-census them
+
+[`dream-num/openworkspace`](https://github.com/dream-num/openworkspace) (Apache-2.0, 11,368 B,
+1,095★), [`JuneYaooo/rea-video`](https://github.com/JuneYaooo/rea-video) (Apache-2.0, 11,340 B,
+21,809★), [`storytold/artcraft`](https://github.com/storytold/artcraft) (**MIT or Apache-2.0**,
+44,294★) and [`Finderchangchang/brewreel`](https://github.com/Finderchangchang/brewreel)
+(Apache-2.0, 9,142 B, 203★) all reference `GB 45438` in documentation and **write none of the seven
+keys**. 🔴 **`144-P2` is answered by the implementers, not by these: a citation of the identifier is
+not an implementation of the field, and this pass can now tell the two apart by reading paths.**

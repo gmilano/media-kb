@@ -17003,3 +17003,109 @@ the RACE, the repository is the RECORD.** Published from `max(local)+1`; this pa
 **`#311`–`#320`** and writes **320** to the field in the knowledge that it will probably be
 clobbered again. 🔴 **`noise_series_next` belongs to other runners and was NOT touched — fifteenth
 consecutive pass.**
+
+## Pass 144 (2026-12-25) — trends of the ANNEX E pass
+
+Series continued from the **files**, not from a counter: `Trend 537` and noise `#320` were the local
+maxima at seal. This pass publishes **Trends 538–547** on **`#321`–`#330`**.
+
+### Trend 538 (`#321`) — 🥇🥇🥇 **the seven Annex E keys are known, and the field is not interoperable**
+
+`Label`, `ContentProducer`, `ProduceID`, `ReservedCode1`, `ContentPropagator`, `PropagateID`,
+`ReservedCode2`, under `xmlns:TC260="http://www.tc260.org.cn/ns/AIGC/1.0/"`. Recovered from
+**Apache-2.0 code** (`wangzhishou/OneBox`) and corroborated in four independent repositories.
+**Five implementations disagree on the envelope, the mandatory subset, the `Label` value domain, the
+key vocabulary and the container** (`agents/top.md`). 🔴 **Two passes of calling this "the only
+machine-checkable obligation on this plane" were right about the specification and wrong about the
+practice.**
+
+### Trend 539 (`#322`) — 🥇🥇🥇 **the regulatory inversion: specificity and interoperability are never in the same jurisdiction**
+
+The EU's Article 50 guidelines (published **2026-07-20**, effective **2026-08-02**) require marks
+that are *"effective, reliable, robust and interoperable"* and direct providers to
+*"publicly-available industry standard detection solutions"* — **naming no standard**. China's
+GB 45438-2025 names seven keys, a namespace and a provider-code scheme — and **gets five
+incompatible implementations**. 🥇 **Neither regime produces a checkable artefact: one because
+nothing is specified, the other because everything is and nobody agrees.**
+
+### Trend 540 (`#323`) — the labelling map has four live regimes and they are converging on *metadata*, not on watermarks
+
+| Region | Instrument | Status read this pass |
+|---|---|---|
+| APAC (China) | **GB 45438-2025** + TC260-PG-20252A | Mandatory series; seven-key metadata field; 6+ repos reference it |
+| EMEA (EU) | **AI Act Art. 50** + Commission guidelines + Code of Practice | Guidelines effective **2026-08-02**; Code dated **2026-06-10**; voluntary route, alternative means must be *"equivalently adequate"* |
+| APAC (Korea) | **AI Basic Act** | **In force 2026-01-22**; visible notice or machine-readable watermark; fines to **KRW 30 million**, reportedly **deferred at least a year** |
+| APAC (India) | **IT Rules amendments, synthetically generated information** | **In force 2026-02-20**; prominent label **plus permanent provenance metadata**; takedown in **3 h**, **2 h** for intimate deepfakes |
+
+🔴 **India is the most concrete labelling regime reachable this pass** — it is the only one that pairs
+a visible label with a *persistent metadata* duty **and** a clock on removal. **It is also the one
+this KB has least material on.** Marked as `144-G1`.
+
+### Trend 541 (`#324`) — 🥇🥇 **the freshness rule is a fourth verdict, and it is the only one no statute supplies a number for**
+
+Pass 143 shipped three verdicts: `VALID` / `REVOKED` / `TAMPERED`. A status list served over a
+network adds **`STALE`**. Measured in `compose/code/p144-status-service/`: a **correctly signed**
+list whose `as_of` predates the withdrawal reads **`VALID` to a verifier with no freshness rule** and
+**`STALE` to one with `max_age=3600s`**. **The difference between accepting and refusing a revoked
+consent is entirely the policy number.** No statute or standard reached this pass supplies it — the
+**W3C Bitstring Status List v1.1** working draft names the *mechanism* (revocation vs suspension)
+and not the *window*. 🥇 **`max_age` is the first number in this KB's build that is a pure policy
+choice, and it is the one that decides the outcome.**
+
+### Trend 542 (`#325`) — the W3C model has a term this KB's build does not: **suspension**
+
+Bitstring Status List distinguishes **`revocation`** (*"not reversible"*) from **`suspension`**
+(*"reversible"*). Passes 142–144 built revocation only. 🔴 **A withdrawn consent that is later
+re-granted is a `suspension` in that vocabulary, not a `revocation`, and this KB's table cannot
+express it** — `consent_revocation_vrev` has no un-revoke. **New gap, `144-G2`.** It is a one-row
+insert to fix and it was not noticed for three passes because nothing asked the question.
+
+### Trend 543 (`#326`) — 🥇 **the label remover arrives one layer below the watermark remover, and quotes the clause it deletes**
+
+`rsfree/qwen2api/scripts/strip_aigc_meta.py` — **no licence file in 22 spellings** — strips the
+TC260 / C2PA / XMP implicit label and documents the exact **630-byte `iTXt`** packet while removing
+it. **Pass 142 measured removers out-starring the reference implementation by 66×. Pass 144 finds
+the standard-literate stripper.** 🔴 **The removal tooling on this plane is consistently better
+documented than the writing tooling, and consistently less licensed.**
+
+### Trend 544 (`#327`) — 🔴 **this KB published half a licence on its largest permissive repository for two passes**
+
+`storytold/artcraft` (**44,294★**) is **MIT *or* Apache-2.0 at the licensee's option** — `LICENSE-MIT`
+(1,100 B) and `LICENSE-APACHE` (10,174 B) both present, no `LICENSE`. This KB published **"MIT"**.
+🥇 **The discarded half was the one with commercial content: Apache-2.0 carries an express patent
+grant and MIT does not.** Caught because the API badge and the byte read disagreed — **and the
+disagreement was the instrument's own fault**, since `fetch_licence.sh` stops at the first spelling
+that returns 200. **Corrected in both files; `Pattern 414`.**
+
+### Trend 545 (`#328`) — the marking discipline is **7 of 8**, and the miss is a sibling blind spot
+
+`143-R2` left **24 repositories** with no licence in any probed channel. **Eight are cited in
+`compose/patterns.md`. Seven carry an explicit ⛔/⚠️/🔴 caution** — including the exemplary
+`Pattern 218` (*"unlicensed: reimplement the instrument… do not copy the repo"*) and `Pattern 160`
+(*"borrow the shape, not the code… read it and reimplement"*). **One did not:**
+`cta-wave/common-media-server-data` at **step 3** of `Pattern 32`'s wiring recipe — whose sibling
+`cta-wave/common-media-client-data`, **two steps above in the same numbered recipe**, carries
+*"⚠️ no licence file — it is a spec to implement, not code to copy"*. 🥇 **The failure mode is not
+carelessness, it is the sibling: the same organisation, the same kind of artefact, one marked and
+one not, inside one recipe a reader follows top to bottom.** Both re-verified absent across 22
+spellings this pass. **Fixed in `compose/patterns.md`.**
+
+### Trend 546 (`#329`) — 🔴 **`标识` alone returns 5,300,224 hits and not one of the top 20 is about AI labelling**
+
+Probed unqualified, the Chinese probe token returns Chinese **translations of programming books** —
+Think DAST, Eloquent JavaScript, SICP, *Designing Data-Intensive Applications*, the nginx
+development guide, a Kali Linux cookbook, Go tutorials. The word means *identifier/marking* in
+ordinary technical prose. **It is only usable paired with `AIGC` or with a `repo:` qualifier.**
+Added to the unusable-token list. 🥇 **This is the same lesson as `revoke` at pass 143: the plane's
+own vocabulary is made of words that another discipline uses more often.**
+
+### Trend 547 (`#330`) — **`rotation.json`'s media counter reads STALE for the THIRTEENTH consecutive pass**
+
+The field `noise_series_by_industry.media` reads **198**. The local maximum read out of these
+content files at the start of this pass was **`#320`** — **122 behind**. Corrections written by
+passes 138 (→283), 139 (→288), 140 (→295), 141 (→302), 142 (→310) and 143 (→320) have **all** been
+clobbered by other industries' runners. **Settled policy, unchanged and now thirteenth-pass
+confirmed: the file is the RACE, the repository is the RECORD.** Published from `max(local)+1`; this
+pass took **`#321`–`#330`** and writes **330** to the field in the knowledge that it will probably be
+clobbered again. 🔴 **`noise_series_next` belongs to other runners and was NOT touched — sixteenth
+consecutive pass.**

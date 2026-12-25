@@ -28191,3 +28191,152 @@ synthetic-content metadata (India), the LFDA/LFT amendments and the new audiovis
 produces per take.** 🔴 **The craft with no statutory duty for fifty years has just been handed the
 evidence role for the industry's biggest regulatory change — and its open-source tier is ten repositories
 summing to 79★, six of them with no licence file at all.**
+
+## Opportunities by region — pass 132 (2026-12-25): the unit-stills, publicity & EPK plane, **where the duty-holder is not the craft but the PERFORMER, the instrument is contractual in exactly one region and codified in the other three, and the only region with strict liability is the one with no code**
+
+**Why this plane's duty is differently shaped from the last six.** On passes 126–131 the duty attached to
+the *craft* — the wrangler, the gaffer, the pyrotechnician, the script supervisor. 🥇 **Here the duty
+attaches to the person IN the photograph.** The stills photographer is the data controller and almost
+never the duty-holder; the right belongs to the performer. ⇒ **The buyer is therefore the studio's
+publicity and business-affairs function, not the camera department** — a different budget line from every
+craft plane in this sequence.
+
+### North America
+
+**The instrument is CONTRACTUAL, and this is the first region in seven passes where it is not the state.**
+
+- **SAG-AFTRA photo approval / "kill rights"** is the binding mechanism: a performer's contractual right
+  to reject unit stills of themselves before publicity use. ⚠️ **The commonly cited caps — roughly 50 % of
+  solo images and 75 % of group images — come from VENDOR glossaries and workflow blogs
+  (`imageapprovals.com`, `reelstorage.com`), not from the union's rulebook, and are published here
+  labelled as such. Nothing in this KB is built on them.**
+- **A SAG-AFTRA booklet states that still photography has always required prior written consent and must
+  be securely stored and accessible only to essential persons.** 🔴 **The document found carries a 2026
+  header over 2020 body text; its date is unresolved and it is cited with that defect attached.**
+- **Group-photo mechanics are the commercially important detail:** an image needs sign-off from *every*
+  performer holding kill rights, and **one rejection removes the image**. ⇒ **Approval is a conjunction
+  over people, not a flag on a file** — which is exactly why a spreadsheet fails at scale and why the
+  product is a graph, not a checkbox.
+- **Federal statute: none on point.** The **NO FAKES Act** remains a BILL — advanced by the Senate
+  Judiciary Committee in June 2026, with sources disagreeing on bill number (S.4591 vs S.8915) and
+  reporting unanimous consent blocked on 2026-09-30. 🔴 **It governs DIGITAL REPLICAS, not photographs of
+  a performer who was actually present**, so it does not reach this plane even if enacted.
+- **State law** (ELVIS Act TN, Utah, Washington, and New York's synthetic-performer labelling with fines
+  from 2026-06-09) is likewise **replica law**. ⇒ **`132-P3` clause A holds: no North American statute
+  regulates the publication of a production still.**
+
+**Opportunity:** the approval graph. **Buyer:** studio publicity + business affairs. **Base:**
+`ResourceSpace` (GPL-3.0, client-hosted) + `Ashampoo/kim` (Apache-2.0) for the write path.
+🔴 **Constraint: the governing terms are in a collective agreement this pass could not read in full — the
+duty is real and its exact numbers are vendor-sourced.** `132-G1`.
+
+### EMEA
+
+**The instrument is STATUTORY, in layers, and it is the only region where publishing the photograph is
+itself the regulated act.**
+
+- **National image rights sit on top of GDPR.** France, Germany, Spain and Italy each protect a person's
+  likeness under domestic law — **Germany's `Recht am eigenen Bild` is the sharpest fit, because it
+  regulates DISSEMINATION of a portrait rather than its creation**, which is precisely the unit-stills
+  question. 🔴 **Not read in primary text this pass** (`132-G2`).
+- **GDPR**: an identifiable person in a photograph is personal data; a 2026 **EDPB** joint statement on
+  AI-generated imagery is reported as asserting jurisdiction over synthetic content affecting
+  identifiable individuals.
+- **EU AI Act Art. 50 transparency applies from 2026-08-02**, with the 2026 digital omnibus giving
+  systems already on the market until **2026-12-02** for machine-readable marking. **Regulation (EU)
+  2026/1744** (in force 2026-07-27) adds prohibitions applying from **2026-12-02**. ⚠️ **These bind
+  AI-generated imagery, so they reach a RETOUCHED or AI-extended still, not a straight photograph.**
+- 🥇 **The European Commission's own copyright/GenAI consultation (open to 2026-11-10) states that
+  copyright law does not specifically protect performers against AI imitation of their likeness** and
+  points instead to GDPR, AI Act transparency and national personality rights. **The regulator is on
+  record that the gap exists.**
+
+**Opportunity:** consent-and-dissemination recordkeeping that survives a DPA audit, with the lawful basis
+attached per image per territory. **And the region publishes the duty while contributing no permissive
+code** — the same asymmetry pass 131 measured.
+
+### APAC
+
+**The instrument is CODIFIED in China and JUDGE-MADE in Japan, and it is the only region where the duty
+noun is visible in code at all.**
+
+- **China — 民法典 (Civil Code) Arts. 1018–1020, the portrait right (肖像权).** Making, using or
+  publishing a person's portrait without consent is prohibited, with statutory exceptions (personal use,
+  art appreciation, teaching and research, news reporting, official duties, public-environment incidental
+  capture, public interest). **A 2023 Intermediate People's Court decision (Peng v. Chongqing XX
+  Technology) applied these articles to a face-swap app.** 🥇 **The right attaches to IDENTIFIABILITY,
+  not to a particular photograph**, so a film still of a recognisable performer is squarely inside it.
+- 🥇🥇 **`132-P8` HITS: `肖像权` → 15,296 on `search/code`** — the duty noun IS code-visible in CJK while
+  the craft noun is not. 🔴 **And the top-10, read to the bottom, is almost entirely legal-vocabulary
+  dumps, EULAs, disclaimers and LDA topic corpora.** The one genuine artefact is
+  `wesky820/china-law-case-analysis-skills`, which ships a `肖像权纠纷/SKILL.md` — **and has no licence
+  file.** ⇒ **The word travels as boilerplate; the implementation does not exist.**
+- **Japan — no statute.** Protection is case-law: tort, privacy and personality rights, with publicity
+  rights turning on *personal similarity + economic value*. A 2022 codification proposal **had not been
+  submitted as of early 2026**. 🔴 **Japan is the second-largest content market in the region and its
+  duty on this plane is uncodified.**
+- 🔴 **`132-G3`: no source found addresses film stills specifically in either jurisdiction** — whether a
+  still is a separate copyright work, and whether distribution rights cover cast portrait rights, is
+  **UNREAD**.
+
+**Opportunity:** per-territory consent evidence for China releases, where the exception list is the
+product logic. **Buyer:** international distribution.
+
+### LATAM
+
+**The instrument is CODIFIED and the liability is STRICT — and the region has no code, for the fourth
+consecutive pass.**
+
+- 🥇🥇🥇 **Brazil: Código Civil Art. 20 + STJ Súmula 403.** Unauthorised publication of a person's image
+  **for economic or commercial purposes gives rise to damages WITHOUT proof of loss**
+  (*"Independe de prova do prejuízo a indenização pela publicação não autorizada de imagem de pessoa com
+  fins econômicos ou comerciais"*). **Intent is irrelevant.** The STJ has further held the rightholder
+  may claim **restitution of the infringer's profit** under unjust enrichment (CC Art. 884).
+  🔴 **Doctrinal dispute noted and not hidden: Art. 20's drafting entangles image with honour, and
+  commentators disagree whether commercial use requires a showing of harm to honour.** ⚠️ **Read from
+  secondary Brazilian legal commentary; `planalto.gov.br` was NOT reached this pass.**
+- 🥇 **Mexico: the Ley Federal del Derecho de Autor reform published 2026-05-14.** **Art. 87** — the
+  **image, including the voice, of performers AND OF THEIR CHARACTERS** may be used only with express
+  consent, and the protection is read to reach AI-generated results. **New Art. 118 fr. VII** lets
+  performers oppose AI cloning of voice and image. 🥇🥇 **"Their characters" is the clause that matters
+  here: a unit still of a performer IN COSTUME, IN CHARACTER, is the paradigm case.** 🔴 **One analysis
+  calls the reform an advance for performers and a regression for ordinary citizens' image rights, and is
+  silent on model training.** Mexico City has its own civil-liability image law.
+- **Puerto Rico: Ley 163-2026** amends Ley 139-2011 to include AI-generated replicas expressly;
+  **transmissible, up to 25 years post mortem.**
+- **Colombia:** *Sentencia T-184 de 2026* treats non-consented AI reuse of images as digital
+  gender-based violence 🔴 (read from an academic PDF, not from the Corte's own text).
+- **Chile:** a proposal only, not law.
+- 🔴 **`132-P7` clause A HOLDS for the fourth consecutive pass: zero permissive on-plane LATAM artefacts.**
+
+**Opportunity — and it is the sharpest commercial statement in this pass:** **Brazil is the only
+jurisdiction measured where publishing an unapproved still is actionable without the performer proving
+any damage at all.** ⇒ **The expected cost of a workflow error is highest in the region with no open
+tooling and no vendor presence.** **Buyer:** Brazilian and Mexican distribution and streaming publicity.
+
+## Pass 132 (2026-12-25) — cross-regional: **one region binds this plane by CONTRACT and three bind it by CODE, and the inversion is explained by whether the duty-holder has a UNION**
+
+**Pass 131 closed by finding that the CLASS of instrument binding a craft is predicted by whether the
+craft has a union. This pass tests that law on a plane where the duty-holder is not the craft at all —
+and it survives, with its sign inverted.**
+
+| Region | Instrument class | Duty-holder's organisation | Code on plane |
+|---|---|---|---|
+| **North America** | 🔴 **Contract** (SAG-AFTRA approval & kill rights) | **Strong performer union** | 0 craft-specific |
+| **EMEA** | **Statute, layered** (national image right + GDPR + AI Act Art. 50) | Fragmented, per-country | 0 permissive |
+| **APAC** | **Code** (中国民法典 1018–1020) / **case law** (Japan) | None on point | 0 licensed |
+| **LATAM** | **Code + strict liability** (BR CC 20 / Súmula 403; MX LFDA Art. 87) | Collecting societies, not unions | **0**, 4th pass |
+
+🥇🥇🥇 **The law restated: where the PERFORMER is unionised, the duty is bargained; where the performer is
+not, the duty is legislated.** 📌 **Pass 131 found union presence predicting the instrument class for the
+CRAFT. Pass 132 finds the same predictor working through a different party entirely — the subject of the
+photograph rather than its author.** ⇒ **The predictor is not "does this craft have a union"; it is
+"does the party who bears the risk have bargaining power". North America's performers do and legislated
+nothing; LATAM's do not and got strict liability.**
+
+🔴 **The commercial inversion, stated plainly.** Pass 130's plane was licensed by the state in 4/4
+regions and had no vendors. **This plane is bound in 4/4 regions, has working commercial vendors, and has
+an open tier of ZERO** — and the two standards that would carry the duty into the file (**IPTC Photo
+Metadata** and **PLUS**) exist **only as PDFs**, with **0 repositories between them**.
+🥇 **Demand without supply is a better engagement than supply without demand, and this is the first craft
+plane in eight passes to show it.**

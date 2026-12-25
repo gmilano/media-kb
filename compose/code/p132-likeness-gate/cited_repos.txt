@@ -1,0 +1,22 @@
+# pass 132 — only the repositories CITED in a published row or recipe
+MikeKovarik/exifr
+Exiv2/exiv2
+LeoHsiao1/pyexiv2
+Ashampoo/kim
+StefanOltmann/kim
+NextWeb4/photo-metadata-editor
+repomonkey/PhotoScribe
+pyinat/naturtag
+RhetTbull/photosmeta
+thumbsup/exiftool-json-db
+dchesterton/image
+Nordlien/PhotoTags-Synchronizer
+drewnoakes/xmp-core-dotnet
+felixc/rexiv2
+DustyTools/fotofly
+LittleSixNine/PhotoTrail
+kristijanbancic/Still-Photographer
+wesky820/china-law-case-analysis-skills
+komaji/Publicist
+bleum-music/epk
+ClientBlue553/camera-bits-photo-mechanic

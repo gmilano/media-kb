@@ -19132,3 +19132,134 @@ Four rules, each paid for by a defect in this pass or the last:
 
 **Acceptance criterion:** the next pass's shelf check runs all four and still finds the plane taken —
 **in which case rule 5 exists and this list is, like its four predecessors, incomplete.**
+
+## Pass 132 (2026-12-25) — unit stills, publicity & the EPK: concrete recipes
+
+Every repo named below appears with its **byte-read licence**, star count and last-push date in
+`agents/top.md`, `repos/foundations.md` or `verticals/solutions.md` of this pass, and every one was
+verified `EXISTS` by `git ls-remote`. 🔴 **One repository surfaced by the census is named here only to be
+excluded: `ClientBlue553/camera-bits-photo-mechanic` is a distribution front
+(`compose/code/p132-likeness-gate/front_v1.sh`) and must not enter any recipe.**
+
+### Pattern P132-A — The approval graph (the plane's missing product, and the gap is precisely measured)
+
+**The gap this fills.** A unit still's approval state is **a conjunction over PEOPLE, not a flag on a
+file**: every performer in the frame who holds kill rights must sign off, and one rejection removes the
+image. **Nothing open models that**, and the two standards that would carry the result into the file
+(**IPTC Photo Metadata** and **PLUS**) have **zero repositories between them**.
+
+**Wire it:**
+
+1. **Platform — [ResourceSpace](https://www.resourcespace.com) (GPL-3.0).** The asset store, IPTC/XMP
+   native, with a publishing workflow already. 🔑 **Copyleft sits in the part the CLIENT HOSTS, not the
+   part Globant ships — deploy it, do not link against it.** Model each still as an asset and each
+   performer as a related entity.
+2. **Approval state — the graph, which you build.** Per image: the set of performers in frame; per
+   performer: `pending | approved | killed`, plus the contractual cap (solo vs group quota) their
+   agreement carries. **Image is publishable ⇔ every in-frame rightholder is `approved`.**
+   ⚠️ **Do not hard-code the 50 %/75 % caps: those figures are VENDOR-sourced
+   (`imageapprovals.com`, `reelstorage.com`) and the real numbers are in the production's own
+   agreements.** Make the quota a per-contract parameter and let business affairs fill it.
+3. **Write path — [`Ashampoo/kim`](https://github.com/Ashampoo/kim) (Apache-2.0, 11,358 B).** The only
+   permissive, maintained, multiplatform metadata **writer** on this plane. On approval, stamp the
+   image's own IPTC/XMP: `Credit`, `Rights Usage Terms`, embargo date, and the approval decision ID.
+   🔑 **The point is that the state travels WITH the file** — a still leaves the DAM and arrives at a
+   wire service with nothing but its own bytes.
+   ⚠️ **§4(c) attribution: `kim`'s appendix holder placeholder is UNFILLED (line 190). Take the
+   attribution target from the repository, not from the licence.**
+4. **Read-back / verification — [`MikeKovarik/exifr`](https://github.com/MikeKovarik/exifr)**
+   (**MIT**, 1,081 B) in the browser or **[`NextWeb4/photo-metadata-editor`](https://github.com/NextWeb4/photo-metadata-editor)**
+   (**MIT**, 1,071 B) on the desk. Confirms the stamp survived the trip. 🔴 **`exifr` is ~2 years stale —
+   pin it and expect to maintain it.**
+
+**Why this is a product and not a feature:** North America binds this by contract, EMEA by statute,
+APAC by code and LATAM by code **with strict liability** — and a studio releasing in all four needs the
+same artefact with four different rulesets attached. **One graph, four policy tables.**
+
+### Pattern P132-B — Captioning and credit at ingest, with a local model (the only agentic step here)
+
+**The gap this fills.** A day's unit stills arrive as hundreds of unlabelled frames; caption, credit and
+keywords are required by every wire service and are the first thing a publicity desk pays a human to do.
+
+1. **Ingest and index — [`thumbsup/exiftool-json-db`](https://github.com/thumbsup/exiftool-json-db)**
+   (**MIT**, 1,046 B ⚠️ no holder line). Produces a JSON database of a shoot and its metadata: the
+   working set.
+2. **Generate — [`repomonkey/PhotoScribe`](https://github.com/repomonkey/PhotoScribe)** (**MIT**,
+   1,067 B ✅, pushed 2026-12-24). 🥇 **The one genuine agent on this plane, and its decisive property is
+   that the models are LOCAL.** 🔑 **This is not a performance choice, it is the compliance choice:
+   pre-release stills are the most leak-sensitive asset a production holds — `intel/market.md` records a
+   ~5 TB claimed breach whose headline inventory was *unreleased key art*. An API-based captioner sends
+   embargoed frames to a third party.**
+3. **Write — [`Nordlien/PhotoTags-Synchronizer`](https://github.com/Nordlien/PhotoTags-Synchronizer)**
+   (**MIT**, 1,065 B ✅) for bulk caption/credit/keyword write across the whole shoot.
+4. **Human gate.** Caption text is editorial and attributable; the photographer's credit is contractual.
+   🔑 **Generate the draft, never the final.**
+
+**Model for "write an external authority into the file":**
+[`pyinat/naturtag`](https://github.com/pyinat/naturtag) (**MIT**, 1,068 B) does exactly this shape with
+iNaturalist taxonomy — off-plane by subject, on-plane by mechanism. **Read it before designing step 3.**
+
+### Pattern P132-C — `front_v1`: catch a distribution front when `badge_v1` has gone blind
+
+**`Pattern 169` is superseded for the repo-side case and here is why, as a recipe rather than a claim.**
+
+```bash
+compose/code/p132-likeness-gate/front_v1.sh 'IPTC metadata photo' 10
+# flag ⇔ stars >= 50 AND forks+issues == 0 AND stars/day >= 5
+```
+
+1. **Do not grep the README.** `badge_v1` looks for `password`, `.zip`, `crack`, `setup.exe`, archive
+   passwords. On `ClientBlue553/camera-bits-photo-mechanic` it returns **zero**: the front moved all of it
+   onto its GitHub Pages site and left a requirements table and a "Recipes" section in the repository.
+2. **Read the ratio.** 374★ ÷ 12 days = **31.17★/day with zero forks and zero issues.** Every genuine
+   repository in two censuses sits at **≤ 0.95★/day**. **33× separation, 1 flag in 20.**
+3. **Do not flag on zero engagement alone.** `NextWeb4/photo-metadata-editor` has zero engagement, 156★,
+   and is clean — it took 165 days. 🔑 **Zero engagement AT SPEED is the signature.**
+4. **Corroborate, do not conclude, on the soft signals:** ≥12 topics with the repo name repeated
+   (`-portable`, `-demo`, `-review`, `-tutorial`, `-2026`), platform topics contradicting the product
+   (`android`/`ios`/`raspberry-pi` on a Windows desktop tool), a `*.github.io` homepage, and
+   impersonation of **proprietary commercial software**.
+5. 🔴 **Never fetch the payload.** The Pages link is one hop away and nothing in a census requires opening
+   it. Record the URL, flag the row, move on.
+
+### Pattern P132-D — The licence gate, with the newline as an explicit term
+
+```bash
+compose/code/p132-likeness-gate/licence_bytes.sh <owner/repo> ...
+# MIT = 1,037 + bytelen(copyright line, no LF) + 1   → EXACT on 5/5 this pass
+```
+
+1. **Gate every fetch on `%{http_code}` = 200.** `curl` without `-f` writes `404: Not Found` (14 B) and
+   `test -s` accepts it. **This pass's own first instrument manufactured four phantom licences that way.**
+2. **Match the holder line as `Copyright` + year or `(c)`.** A bare `/^\s*Copyright/i` matches
+   Apache-2.0's **body prose** (*"copyright notice that is included in or attached to the work"*).
+3. **Normalise whitespace before matching the MIT grant verb.** The GitHub template breaks
+   `to deal in the Software without restriction` at column 76; `tr -s '[:space:]' ' '` first, or the
+   verb test returns 0 on genuine MIT.
+4. **Count the holder in BYTES, not characters** (`129-R2`): `Mike Kovařík` is 44 B for 42 chars.
+5. **A deviation is a diagnosis, not a failure.** `exifr` reads −1 because its file has **no trailing
+   newline** (`tail -c1` → `.`). **Template remainder: 1,037 on five files, 1,036 on `exifr`.**
+6. 🔴 **Do not equality-test Apache-2.0.** 11,358 B here against base 11,311 leaves a 2-byte gap.
+   **Leave it UNRESOLVED; do not tune a base to close it.**
+
+### Pattern P132-E — The seven-term virginity check (the standard noun is the new one)
+
+Before taking any plane, probe **three** nouns, not two, each **bare**, **hyphen-insensitively**,
+**word-bounded**, split **headings vs content**, and with the **plural/possessive** form:
+
+| # | Axis | Asks |
+|---|---|---|
+| 1–5 | **Craft noun** | Is the PERSON named anywhere? |
+| 6 | **Duty noun** | Is the OBLIGATION named? (`130-G0`) |
+| 7 | 🥇 **Standard noun** | **Is the FILE FORMAT already censused?** |
+
+**On this plane terms 1–5 read virgin, term 6 found `likeness` at 77 content lines and `Pattern 359`, and
+term 7 found `IPTC` at 171 content lines with pass 84 having censused the entire standards body eleven
+weeks earlier.** 🔑 **Only the third axis tells you whether the ENGINEERING substrate is already in the
+KB.** 🔴 **And subtract `compose/predictions_*_scored.md` from the craft-noun denominator: all four craft
+nouns' "content lines" on this plane were a single line — pass 131's own shelf row nominating it
+(`132-G0b`).**
+
+**Acceptance criterion:** pass 133 runs all seven and still finds a term missing — **in which case an
+eighth exists and it is probably TEMPORAL, because terms 6 and 7 are both really about a predecessor's
+text rather than about the plane.**

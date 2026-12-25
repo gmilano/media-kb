@@ -15626,3 +15626,114 @@ pass 130 separated from HTTP 403, and **two failures were treated as enough to s
 the proxy's own guidance. `raw.githubusercontent.com` open and it carried this pass's primary text.
 `gh api search/*` open; **`search/code` still has no phrase operator** (pass 124), so every quoted probe
 above is an AND of terms and is reported as such. WebSearch works and supplied all four regions of duty.
+
+## Pass 132 (2026-12-25) — the unit-stills, publicity & EPK plane: **the first craft plane in eight passes with real commercial demand and a literally empty open tier**
+
+### Trend 449 — 🥇 Noise series `#238`/`#239`: the craft's two nouns are an English ADVERB and a Swift ACCESS MODIFIER
+
+`unit stills` → 363 repositories, 100 % capture, headed by an FTC robotics SDK and a Linux-kernel mirror,
+with `Unity-NonDrawingGraphic` (*"But **still** can receive click events"*) inside the top-10.
+`publicist` → 123, most-starred `komaji/Publicist` (MIT, 5★): *"changing swift internal access level into
+**public**."* 📌 **Two craft nouns, two different grammatical capture mechanisms, one plane. `still` is a
+high-frequency adverb; `publicist` is a homonym of a compiler operation. Neither is fixable by a word
+boundary — `131-G0`'s remedy does not reach either.**
+
+### Trend 450 — 🥇🥇🥇 Noise series `#241`: the sibling-vertical capture, the hardest kind to see
+
+**`electronic press kit` → 173 repositories, every readable one a musician's or DJ's page, zero film.**
+**The device is identical; the buyer is not.** 🔴 **Music is in scope for `media` and has never been
+censused in this KB, so this result passed on-word, on-device and on-industry and was still wrong.**
+⇒ **Check who PAYS before counting a populous, plausible result.**
+
+### Trend 451 — 🥇🥇🥇 The two standards that define this plane's duty have ZERO repositories between them
+
+| Standard | Repositories |
+|---|---|
+| IPTC Photo Metadata Standard | **0** (pass 84 censused all 21 IPTC repos; the standard itself has no code home) |
+| **PLUS** — Picture Licensing Universal System | 🔴 **0.** `PLUS picture licensing universal system` → TOTAL = 0 |
+
+**PLUS is the international standard for embedding a licence — who may use an image, for what, until
+when — inside the image itself.** It is the exact mechanism this plane's duty needs, and **no code
+implements it anywhere on GitHub.** 📌 **Pass 84 proposed that a vocabulary with no machine-readable home
+gets no implementations. This is its second and stronger instance: IPTC at least has an organisation and
+21 repositories around its standard. PLUS has nothing at all.**
+
+### Trend 452 — 🔴 The plane's #2 most-starred result is a malware front, and the KB's own detector returns zero on it
+
+`ClientBlue553/camera-bits-photo-mechanic`: **374★ in 12 days, 0 forks, 0 issues, 20 SEO topics
+(including `-portable`, `-demo`, `-review`, `-tutorial`, and `android`/`ios`/`raspberry-pi` for a Windows
+desktop tool), homepage on `*.github.io`** — ranked **#2 of `IPTC metadata photo`, below only `exifr`**.
+It impersonates **Camera Bits' Photo Mechanic**, the proprietary application that is the actual unit
+stills photographer's ingest tool.
+
+🔴 **`Pattern 169` / `badge_v1` greps the README for installer vocabulary and finds NONE of it** — no
+`password`, no `.zip`, no `crack`, no `setup.exe`. **The vocabulary moved onto the Pages site and left a
+plausible technical document behind: a requirements table and a "Recipes" section.** 🥇 **Sixth
+consecutive pass in which a predecessor's prescribed instrument breaks in the hand, and the first in which
+it breaks because the ADVERSARY moved rather than because the instrument was mis-specified.**
+
+**`front_v1` (published as code) reads the ratio instead of the prose and separates it by 33×:** 31.17★/d
+with zero engagement, against ≤0.95★/d for all 19 other censused repositories. ⚠️ **The near-miss carries
+the argument: `NextWeb4/photo-metadata-editor` also has zero engagement and is clean, because it took 165
+days. Zero engagement at SPEED is the signature.** 🔴 **The payload was not fetched and should not be.**
+
+### Trend 453 — 🥇🥇 The licence formula was missing a newline, and the published version would have inverted the result
+
+Pass 131's `licence_bytes = template_base + bytelen(copyright line) + …` does not say whether the line
+includes its LF. **Measured without it: five clean MIT files all read +1 and `exifr` alone reads 0.**
+**Restated as `1,037 + bytelen(copyright line) + 1` it is EXACT on 5/5** — and **`exifr`'s −1 is the
+proof, not the exception: its last byte is `.`, so the file lacks its final LF and is one byte short at
+the END.** ⇒ **Template remainder = 1,037 on all five, 1,036 on `exifr`.** 📌 **A term absorbed into a
+base cannot explain a deviation; a term stated explicitly can.** **And `129-R2` reconfirms on a sixth
+industry: `Mike Kovařík` costs 44 bytes for 42 characters — the holder is counted in BYTES.**
+
+### Trend 454 — 🥇 The Apache-2.0 appendix names a third party, or nobody, and never the owner
+
+Both `kim` files are **11,358 B, 202 lines, byte-identical**, and **line 190 reads
+`Copyright [yyyy] [name of copyright owner]` — unfilled.** With pass 131's `Ikteder/ShotContinuity-2B`
+(`Copyright 2026 Alibaba Cloud`) that is **n = 3 across two passes: one third party, two blanks, zero
+owners.** 📌 **The licence with the stricter attribution clause (§4(c)) is the one whose attribution
+target is routinely absent.** 🔴 **The Apache base does not close here (11,358 vs 11,311 + 45 = a 2-byte
+gap) and is left UNRESOLVED rather than tuned.**
+
+### Trend 455 — 🔴 Noise series `#242`: my negative control landed in four other projects' negative controls
+
+`zzzznonexistenttokenqqq` → **4**, every hit a search-system test fixture
+(`bm25-score-equivalence.test.ts`, `corpus-hybrid.test.ts`, `knowledge-plane.test.ts`,
+`tests/test_workflow.py`). A genuinely random token, `qqxzvbnmwerty7731`, → **0**.
+🥇🥇🥇 **A negative control made of plausible nonsense is the same nonsense other engineers reach for.**
+⇒ **Fleet-wide: every `0` reported against a plausible-nonsense control has an unexamined floor of ~4
+beneath it. Controls must be RANDOM, not nonsensical.**
+
+### Trend 456 — 🥇 Noise series `#240`: `embargo` is the second half of "however" in Spanish
+
+`photo embargo` → 3, two of them Spanish prose: *"Terminada, **sin embargo** da error con R."*
+📌 **`sin embargo` is one of the commonest adversative connectives in Spanish, so the duty noun of this
+plane is near-universal noise on any LATAM probe.** 🔴 **Added to the unusable-token list.**
+
+### The industry context this plane sits in, with its sources weighted
+
+- **EY** reports the strategic question moving from *whether* to adopt AI to *how* to apply it
+  responsibly, and that AI is **flattening** content while accelerating it — driving authenticity as a
+  differentiator. **A unit still is the least synthetic asset a production makes**, which is the
+  commercial reading of this plane that no vendor is making yet.
+- **L.E.K.** reports Netflix disclosing roughly **300 titles** touching generative-AI workflows in H1
+  2026, and **Google's $75 M investment in A24** (June 2026) to co-develop AI filmmaking tools.
+- **McKinsey** records continuing unease about generative AI's effect on an already declining number of
+  entertainment jobs.
+- ⚠️ **All of the above are consultancies and vendors with a stake in the answer, and Adobe's executive
+  survey was fielded in late 2025 — a snapshot, not current state.** **Figures are reported, not
+  relied on.**
+
+### Channel limits measured this pass
+
+🔴 **`gh api repos/{owner}/{repo}` returns HTTP 403 for every repository outside this session's
+authorised set** — new relative to pass 131's record, and it removes the direct repository endpoint from
+the census entirely. **`search/repositories` carries licence, stars, forks, issues and dates and was used
+instead.** **`raw.githubusercontent.com` open and carried every licence file read above** —
+🔴 **but `curl` without `-f` writes the 404 BODY (`404: Not Found`, 14 B) and `test -s` accepts it as a
+licence file; gate on `%{http_code}` or manufacture four phantom licences, as this pass's own first
+instrument did.** **`git ls-remote` remains the only existence oracle; `curl -sI` still unusable.**
+**`search/code` still has no phrase operator** (pass 124), so every quoted probe is an AND and is
+reported as such. **WebSearch worked and supplied all four regions of duty; no official `.gov`/`.gov.br`
+host was fetched this pass, so every statutory citation above is secondary and marked.**

@@ -1,0 +1,28 @@
+# pass 132 — probe totals, as measured. Published so pass 133 re-measures rather than inherits.
+# search/repositories, 2026-12-25
+"still photographer"                        1    # kristijanbancic/Still-Photographer — a PORTFOLIO, no licence, 0★
+unit still photography                      0
+photo approval talent                       0
+image consent release management (>2026-06) 0
+photo metadata caption credit (>2026-11)    0
+iptc rights usage terms writer              0
+embargo metadata image writer               0
+xmp plus licensing consent                  0
+PLUS picture licensing universal system     0    # the standard that defines this plane's duty
+unit stills                               363    # 100% capture — `still` is an adverb
+publicist                                 123    # 100% capture — Swift access-modifier rewriter at #1
+electronic press kit                      173    # 100% SIBLING VERTICAL — every member is a musician's
+EPK press kit                             135
+talent release form                         2    # IVF clinic, govt-jobs page
+photo embargo                               3    # Spanish `sin embargo` = "however"
+key art poster film                         4    # #1 is a fake-word generator (MIT, 11★)
+media kit generator (>2026-10)              8    # all 0★, all creator rate-cards; true n = 7 (dup repo)
+model release metadata embedded             3
+IPTC metadata photo                       104
+XMP metadata library                       64
+# search/code, with -repo:gmilano/media-kb
+肖像权                                   15296    # vocab dumps, EULAs, LDA corpora; 1 genuine artefact
+"photo approval" film                     108
+likeness                               860160    # positive control
+zzzznonexistenttokenqqq                     4    # 🔴 NEGATIVE CONTROL FAILED — 4 other projects' test fixtures
+qqxzvbnmwerty7731                           0    # negative control, genuinely random: correct

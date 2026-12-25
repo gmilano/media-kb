@@ -6718,3 +6718,62 @@ is the reason a client will pay for one:
 statutory deposit all need the same artefact: **a per-take record that says what was shot, how, and with
 what.** The script supervisor's log is the only document in production that is already per-take.
 🔴 **And the open tier that would carry it is ten repos summing to 79★, six of them unlicensed.**
+
+## Pass 132 (2026-12-25) — platforms for the unit-stills, publicity & EPK plane: **there is an Odoo here, it is called a DAM, and every one of them is copyleft or unlicensed**
+
+### The Odoo-class verdict, stated with its probes
+
+**Unlike pass 131 — where the answer was "there is no Odoo here" — this plane HAS a platform class: the
+Digital Asset Management system.** It is the right shape (a running system, customisable, with an asset
+model, rights fields and a publishing workflow) and it is genuinely open source. 🔴 **What it is not is
+permissive.**
+
+| Platform | Licence | Shape | Verdict for Globant |
+|---|---|---|---|
+| **ResourceSpace** | **GPL-3.0** | Full DAM, IPTC/XMP-native, used by newsrooms and museums | 🔴 **Closest functional fit on this plane, and copyleft.** Usable for a client-hosted deployment, not as a product base |
+| **Pimcore** | GPL-3.0 / commercial dual | DAM + PIM + CMS, enterprise-grade | 🔴 Dual-licensed — the open edition is copyleft, the permissive path is a purchase |
+| **AtroDAM** | **GPLv3** (the only licence the search channel stated explicitly) | DAM on a PIM core | 🔴 copyleft |
+| **Phraseanet** | GPL-3.0 | DAM with press-distribution features — **the closest to a publicity desk** | 🔴 copyleft |
+| **Nuxeo / Islandora / TACTIC / Razuna** | mixed, none verified permissive | Content repositories and archive platforms | ⚠️ **Licences NOT verified in this pass.** Named as candidates, not as findings |
+
+🔴 **Stated as a limit, not a result: the search channel returned no MIT/Apache DAM at all, and did not
+state a licence for most of the candidates above.** **Only `AtroDAM`'s GPLv3 was explicit in-channel.**
+The others are carried at the licence this KB has recorded previously or as **unverified**, and a
+successor should read each `LICENSE` file before any of them is proposed to a client.
+
+### 🥇🥇🥇 `132-R7` — the two standards that would carry a performer's approval into the file BOTH exist only as PDFs
+
+This is the commercially decisive finding of the pass, and it closes a loop pass 84 opened.
+
+| Standard | What it would do on this plane | Repositories |
+|---|---|---|
+| **IPTC Photo Metadata Standard** | Defines the caption, credit, `Rights Usage Terms` and `Digital Source Type` fields a still travels with | **0** — pass 84 censused all **21** IPTC repositories and found *"NO repository for the photo metadata standard itself"* |
+| **PLUS** (Picture Licensing Universal System) | **The international standard for embedding a LICENCE — who may use this image, for what, until when — inside the image** | 🔴 **0.** `PLUS picture licensing universal system` → **TOTAL = 0 repositories** |
+
+🥇 **PLUS is the one standard on Earth designed to express exactly the duty this plane turns on, it is
+referenced by IPTC and by the stock-photo industry, and it has no code anywhere on GitHub.** 📌 **Pass 84
+explained a vocabulary with no machine-readable home getting no implementations. Pass 132 measures the
+second instance and it is the stronger one: IPTC's standard at least has an organisation with 21 repos
+around it. PLUS has nothing.** ⇒ **The write path for a performer's approval does not exist as code
+because the two specifications that define it do not exist as code.**
+
+### Tier C — the commercial blank, and who is already selling into it
+
+🔴 **The blank is not empty of VENDORS, and that is new for a craft plane in this KB.** Search surfaced
+working commercial products for exactly this duty — **talent photo approval and kill-rights workflow**
+(`imageapprovals.com`, `reelstorage.com`, and `getsupers.com`, which embeds publication credits and
+embargo notices in companion JSON). 🔴 **All are vendors, all are closed, and the numbers they publish
+about the craft are marketing material** — see `intel/trends.md` for how this pass handled their figures.
+
+⇒ **The gap is precisely stated: the duty is real, the buyers exist, commercial products exist, the
+standards exist as PDFs, and the open tier is ZERO.** 🥇 **That is the most favourable Tier C reading of
+any craft plane in the last eight passes — pass 130 found a hazard duty with no vendors, pass 131 found a
+continuity duty with no vendors. This plane has demand and no open supply.**
+
+### What exists adjacent, and can be bent to the job
+
+**`ResourceSpace` (GPL-3.0) + `Ashampoo/kim` (Apache-2.0) + `repomonkey/PhotoScribe` (MIT)** is a
+deployable approval desk today — copyleft at the platform layer and permissive at both the write layer
+and the captioning layer. 🔴 **The copyleft sits in the part a client HOSTS rather than the part Globant
+SHIPS, which is the only reason this is a recommendation and not a dead end.** Wiring in
+`compose/patterns.md`.

@@ -12766,3 +12766,114 @@ The bar is **5 foundational repos when they exist.** **Fifteen are published abo
 licences.** 🔴 **But the honest reading of the craft tier is that it contains ten artefacts summing to
 79★, of which 67★ is a single GPL-3.0 suite and six have no licence at all** — and the only new
 permissive thing that lines a script was published **two days ago and disclaims its own support**.
+
+## Pass 132 (2026-12-25) — foundations for the unit-stills, publicity & EPK plane: **the licence formula was missing a NEWLINE, and the version pass 131 published would have inverted this pass's result**
+
+> **Census channel limit, stated first.** `gh api repos/{owner}/{repo}` returns **HTTP 403** for every
+> repository outside this session's authorised set, so **no row below was read from the repository
+> endpoint**. Stars, licence badge, fork and issue counts and dates come from `search/repositories`;
+> **licence text comes from `raw.githubusercontent.com`**, which is open; **existence comes from
+> `git ls-remote`**, which remains the only existence oracle. 🔴 **`curl -sI` is still unusable as a
+> verifier.**
+
+### Tier 1 — the read/write metadata layer: permissive, verified by byte and by verb
+
+| Repo | Licence (read from file) | ★ | eng. | Pushed | Role on this plane |
+|---|---|---|---|---|---|
+| [MikeKovarik/exifr](https://github.com/MikeKovarik/exifr) | **MIT** 1,081 B ✅ | 1,262 | 151 | 2024-03-29 | Fastest JS EXIF/IPTC/XMP **reader**. 🔴 stale |
+| [Exiv2/exiv2](https://github.com/Exiv2/exiv2) | NOASSERTION 🔴 | 1,175 | 610 | 2026-12-24 | The C++ reference metadata library. **Badge unreadable; treat as unresolved until the file is read** |
+| [Ashampoo/kim](https://github.com/Ashampoo/kim) | **Apache-2.0** 11,358 B | 236 | 20 | 2026-05-08 | Kotlin Multiplatform metadata **write** |
+| [StefanOltmann/kim](https://github.com/StefanOltmann/kim) | **Apache-2.0** 11,358 B | 47 | 1 | 2026-12-15 | 🥇 **Byte-identical licence to the row above.** The maintained continuation |
+| [LeoHsiao1/pyexiv2](https://github.com/LeoHsiao1/pyexiv2) | GPL-3.0 🔴 | 251 | 46 | 2026-11-22 | Python read/write. **Copyleft — not a product base** |
+| [NextWeb4/photo-metadata-editor](https://github.com/NextWeb4/photo-metadata-editor) | **MIT** 1,071 B ✅ | 156 | **0** | 2026-07-22 | Desktop IPTC editor over ExifTool |
+| [repomonkey/PhotoScribe](https://github.com/repomonkey/PhotoScribe) | **MIT** 1,067 B ✅ | 42 | 19 | **2026-12-24** | 🟢 Local-model caption/keyword generation |
+| [pyinat/naturtag](https://github.com/pyinat/naturtag) | **MIT** 1,068 B ✅ | 55 | 77 | 2026-11-01 | External authority → embedded IPTC/XMP |
+| [RhetTbull/photosmeta](https://github.com/RhetTbull/photosmeta) | **MIT** 1,040 B ⚠️ | 46 | 6 | 2022-09-17 | Library → file metadata export. ⚠️ **no copyright holder line** |
+| [thumbsup/exiftool-json-db](https://github.com/thumbsup/exiftool-json-db) | **MIT** 1,046 B ⚠️ | 21 | 5 | 2018-11-16 | JSON index of a shoot. ⚠️ **no holder line** |
+| [dchesterton/image](https://github.com/dchesterton/image) | **MIT** 1,083 B (+9) | 41 | 26 | 2014-? | PHP metadata read/write. **Modified template** |
+| [Nordlien/PhotoTags-Synchronizer](https://github.com/Nordlien/PhotoTags-Synchronizer) | **MIT** 1,065 B ✅ | 16 | 5 | — | Bulk caption/credit write |
+| [drewnoakes/xmp-core-dotnet](https://github.com/drewnoakes/xmp-core-dotnet) | **NONE** 🔴 | 66 | 30 | 2026-09-17 | .NET XMP. 🔴 **no licence file: unadoptable** |
+| [felixc/rexiv2](https://github.com/felixc/rexiv2) | GPL-3.0 🔴 | 87 | 32 | 2024-01-12 | Rust read/write |
+| [DustyTools/fotofly](https://github.com/DustyTools/fotofly) | MS-PL | 12 | 3 | — | .NET metadata, Microsoft Public Licence |
+
+**Existence verified by `git ls-remote`: 5/5 probed EXISTS** (`ClientBlue553/camera-bits-photo-mechanic`,
+`kristijanbancic/Still-Photographer`, `wesky820/china-law-case-analysis-skills`, `repomonkey/PhotoScribe`,
+`NextWeb4/photo-metadata-editor`).
+
+### 🥇🥇🥇 `132-R4` — THE LICENCE FORMULA NEEDED THE NEWLINE AS AN EXPLICIT TERM, AND THE AMBIGUITY WOULD HAVE INVERTED THE RESULT
+
+Pass 131 published, and prescribed to the fleet as debt 3:
+
+> `licence_bytes = template_base + bytelen(copyright line) + [leading blank] + bytelen(terminator)`,
+> **MIT 1,037, Apache-2.0 11,311, 16/16.**
+
+🔴 **`bytelen(copyright line)` does not say whether the line includes its own LF, and the two readings
+differ by exactly one byte on every file.** Measured **without** the LF, against base 1,037:
+
+| Repo | Bytes | Copyright line (no LF) | 1,037 + cp | δ | Diagnosis |
+|---|---|---|---|---|---|
+| `NextWeb4/photo-metadata-editor` | 1,071 | 33 | 1,070 | **+1** | clean |
+| `pyinat/naturtag` | 1,068 | 30 | 1,067 | **+1** | clean |
+| `repomonkey/PhotoScribe` | 1,067 | 29 | 1,066 | **+1** | clean |
+| `Nordlien/PhotoTags-Synchronizer` | 1,065 | 27 | 1,064 | **+1** | clean |
+| `quantumq1981/chriszemba-EPK` | 1,064 | 26 | 1,063 | **+1** | clean |
+| `MikeKovarik/exifr` | 1,081 | 44 | 1,081 | **0** | 🔴 **the only δ=0** |
+
+📌 **Read that table the way pass 131's formula tells you to and `exifr` is the only exact hit and all
+five clean files are one-byte errors. That is the inversion.** **Restate the formula with the LF as an
+explicit term and it resolves completely:**
+
+> **`licence_bytes = 1,037 + bytelen(copyright line) + 1`** — **EXACT on 5 of 5 clean MIT files.**
+
+🥇🥇🥇 **And `exifr`'s −1 is not an exception, it is the proof.** Its last byte is `.`, **not a newline**:
+`tail -c1 | od -c` → `.`. **The file is missing its final LF, so it is one byte short at the END, not in
+the copyright line.** ⇒ **Template remainder, computed as `bytes − (cp + 1)`: 1,037 · 1,037 · 1,037 ·
+1,037 · 1,037 — and 1,036 for `exifr`, which is 1,037 minus the newline it does not have.** 📌 **The base
+is confirmed to the byte on 5/5 and the single deviation is explained by a property the formula can now
+SEE. A term absorbed into a base cannot explain anything; a term stated explicitly can.**
+
+### 🥇🥇 `132-R5` — the Apache-2.0 appendix names a third party, or nobody, but never the owner
+
+Pass 131's debt 8 recorded `Ikteder/ShotContinuity-2B` shipping **`Copyright 2026 Alibaba Cloud`** in its
+Apache-2.0 appendix and said *"read line 189."* **Read here, at line 190 of both `kim` files:**
+
+```
+   Copyright [yyyy] [name of copyright owner]
+```
+
+🔴 **The placeholder is UNFILLED.** Both files are **11,358 B, 202 lines, byte-identical** (`cmp` clean).
+
+⇒ **`132-R5`, at n = 3 across two passes: one Apache-2.0 appendix names a third party, two name nobody,
+and ZERO name the repository's owner.** 📌 **MIT's copyright line names someone and is therefore
+checkable; Apache-2.0's appendix names no one and is therefore never checked — so the licence that is
+*more* explicit about attribution (§4(c)) is the one whose attribution target is routinely absent.**
+🔴 **Consequence for adoption: `Ashampoo/kim` and `StefanOltmann/kim` grant validly and tell you nothing
+about who you must attribute. The owner must be taken from the repository, not from the licence.**
+
+🔴 **And the Apache base does NOT close on this plane, which is said rather than tuned.** 11,358 against
+base 11,311 leaves 47 for a 44-byte placeholder line plus its LF = 45, **a 2-byte gap**. **I am not
+adjusting a base to absorb it.** `Apache-2.0 = 11,311 + …` is **UNRESOLVED at n=2 here**, and the honest
+statement is that the MIT limb closed and the Apache limb did not.
+
+### ⚠️ Three MIT files with NO copyright holder line
+
+`RhetTbull/photosmeta` (1,040 B, opens `### License ###`), `thumbsup/exiftool-json-db` (1,046 B) and both
+`kim` files carry the **grant** without naming a **grantor**. 🔴 **The MIT grant verb
+`to deal in the Software without restriction` is present in all three MIT cases — matched only after
+`tr -s '[:space:]' ' '`, because the GitHub template breaks the phrase at column 76** (healthcare's
+`3052-R4`, reproduced here on a sixth industry). **The grant is real; the grantor is missing.**
+
+### 🥇 `132-R6` — the only MIT-licensed EPK repository grants under a JavaScript framework's copyright
+
+`bleum-music/epk` (MIT, 2★) — **1,076 B, +11 over formula, and its copyright line reads
+`Copyright (c) 2015 gatsbyjs`.** The repository belongs to `bleum-music`. **The author scaffolded from a
+Gatsby starter and never changed the holder.** 📌 **Pass 123 recorded *"a licence that grants permission
+with nobody granting it."* This is the next case along: a licence that grants permission with the WRONG
+party granting it** — and it is, by count, **the only permissive EPK repository above 1★ in existence.**
+
+### Honest statement against the standing minimum
+
+The bar is **5 foundational repos when they exist.** **Fifteen are published above, twelve with
+byte-read licences and the grant verb checked.** 🔴 **And the honest reading is that not one of the
+fifteen was written for a film set.** This is a plane whose foundations are entirely borrowed from
+general photography: the craft-specific tier contains **one unlicensed portfolio** and **zero tools.**

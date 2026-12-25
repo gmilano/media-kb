@@ -9,6 +9,58 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 132) — 🥇🥇🥇 **the craft noun returns one repository on Earth and it is a photographer's CV, the craft's own deliverable has 173 repositories that all belong to musicians, and the plane's #2 most-starred result is a malware front that the KB's own detector cannot see**
+
+| Agent / tool | Repo | Licence (read) | Description | ★ |
+|---|---|---|---|---|
+| PhotoScribe | [repomonkey/PhotoScribe](https://github.com/repomonkey/PhotoScribe) | MIT (1,067 B ✅) | AI photo-metadata generator using **local** models — the only genuine agent on this plane | 42 |
+| photo-metadata-editor | [NextWeb4/photo-metadata-editor](https://github.com/NextWeb4/photo-metadata-editor) | MIT (1,071 B ✅) | Windows EXIF/XMP/IPTC editor over ExifTool | 156 |
+| exifr | [MikeKovarik/exifr](https://github.com/MikeKovarik/exifr) | MIT (1,081 B ✅) | Fastest JS EXIF reader. 🔴 stale ~2 y | 1,262 |
+| Ashampoo kim | [Ashampoo/kim](https://github.com/Ashampoo/kim) | Apache-2.0 (11,358 B) | Kotlin Multiplatform metadata **write** path | 236 |
+| PhotoTrail | [LittleSixNine/PhotoTrail](https://github.com/LittleSixNine/PhotoTrail) | NOASSERTION 🔴 | macOS geotagging + EXIF/IPTC/XMP viewer | 85 |
+| Still-Photographer | [kristijanbancic/Still-Photographer](https://github.com/kristijanbancic/Still-Photographer) | **NONE** 🔴 | 🥇 **The only repository on Earth matching `"still photographer"` — and it is a working photographer's PORTFOLIO, not a tool** | 0 |
+
+### 🥇🥇🥇 Noise species 9: the SIBLING VERTICAL — `#241`
+
+**`electronic press kit` → 173 repositories, and not one is a film EPK.** Every readable member is a
+**band's, artist's or DJ's** one-page site. 📌 **This is not a captured word and not a shared device — a
+band EPK and a film EPK are the same object. It is a different BUYER, inside this KB's own industry.**
+🔴 **Music has never been censused in this KB and is in scope for `media`, so the result passed every
+filter the shelf method owns: on-word, on-device, on-industry, and wrong.**
+
+### 🥇🥇 Noise species 10: the ADVERB and the ACCESS MODIFIER — `#238`, `#239`
+
+- **`#238` — `still` is an adverb.** `unit stills` → 363, headed by an **FTC robotics SDK** (334★), a
+  **Linux-kernel mirror**, a fixed-point C++ library, and `IvanMurzak/Unity-NonDrawingGraphic`:
+  *"But **still** can receive click events."*
+- **`#239` — `publicist` is a compiler concept.** 123 repositories, most-starred `komaji/Publicist`
+  (MIT, 5★): *"a tool for changing swift internal access level into **public**."* 🥇 **The craft noun of
+  a film publicist is, in software, a Swift access-modifier rewriter.**
+
+### 🔴 Noise species 11: `sin embargo` — `#240`
+
+**`photo embargo` → 3, and two are Spanish prose.** `PichuloOrchata/PhotoGallery`: *"Terminada, **sin
+embargo** da error con R."* 📌 **`embargo` is the second half of `sin embargo` — "however" — one of the
+commonest adversative connectives in Spanish. On a LATAM probe this token is not merely noisy, it is
+near-universal.** 🔴 **Added to the unusable-token list; it also explains two of the KB's existing 40
+`embargo` content lines.**
+
+### 🔴 My own negative control returned 4, not 0 — `#242`
+
+`zzzznonexistenttokenqqq` → **4 hits on `search/code`**, and all four are **other projects' own
+search-test fixtures**: `Trappist-1st/RepoScope :: tests/test_workflow.py`,
+`labyra-platform/labyra-app :: tests/unit/bm25-score-equivalence.test.ts`,
+`onxos/onx-intelligence-clean :: api/__tests__/corpus-hybrid.test.ts`,
+`Thomashighbaugh/opencode :: tests/global/knowledge-plane.test.ts`.
+
+🥇🥇🥇 **The law, and it is transferable to the whole fleet: a negative control built from
+*plausible-nonsense* lands in other engineers' negative controls.** `zzzz…`, `nonexistent` and `qqq` are
+exactly the strings a developer reaches for when writing a "returns nothing" test for a BM25 or RAG
+pipeline. **A second token, `qqxzvbnmwerty7731`, returns 0.** ⇒ **A negative control must be RANDOM, not
+nonsensical** — and every `0` the fleet has reported against a plausible-nonsense control has an
+unexamined floor of about 4 under it.
+
+---
 ## 2026-12-25 (pass 131) — 🥇🥇🥇 **the craft's own job title now belongs to an agent that supervises AI-generated footage, the clapperboard reads as the KB's sixth-most-covered token and is covered zero times, and the plane was declared empty by a neighbouring pass that never censused it**
 
 **Plane:** script supervision & continuity. **Gate:** `compose/code/p131-continuity-gate/`, census

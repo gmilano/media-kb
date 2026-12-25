@@ -11743,3 +11743,105 @@ supervises AI-generated footage rather than a film set.** The genuinely new craf
 are **not agents** — a macOS lined-script binder, a shot-report generator, a calculation app and a
 場記 PWA — and they are published in `repos/foundations.md` where they belong rather than padded into
 this table.
+
+## Pass 132 (2026-12-25) — unit stills, publicity & the EPK: **the craft noun returns exactly ONE repository on Earth and it is a photographer's portfolio, while the craft's own deliverable has 173 repositories that all belong to musicians**
+
+**Probed, with totals, before anything was written.** `search/repositories`, sorted by stars, every top-10
+read **to the bottom** (`131-P5`), licences read from the file and not from the badge.
+
+| Probe | Total | What the top-10 actually contains |
+|---|---|---|
+| `"still photographer"` | **1** | 🥇🥇🥇 `kristijanbancic/Still-Photographer` — **a working freelance unit stills photographer's PORTFOLIO.** No licence, 0★, `© 2020 - Kristijan Bančić`. **Not software.** |
+| `unit still photography` | **0** | — |
+| `photo approval talent` | **0** | — |
+| `unit stills` | 363 | 🔴 **100 % capture.** An FTC robotics SDK (334★), a Linux-kernel mirror, a fixed-point C++ library, and `Unity-NonDrawingGraphic` — *"But **still** can receive click events"* |
+| `publicist` | 123 | 🔴 **100 % capture.** Most-starred is `komaji/Publicist` (MIT, 5★): *"a tool for changing swift internal access level into **public**"* |
+| `electronic press kit` | 173 | 🔴 **On-word, on-device, WRONG INDUSTRY: every member is a musician's or DJ's one-page site.** Two are MIT, at 2★ and 1★ |
+| `talent release form` | 2 | 🔴 an IVF clinic and an Indian government-jobs page |
+| `photo embargo` | 3 | 🔴 **Spanish `sin embargo` = "however"**: *"Terminada, **sin embargo** da error con R"* |
+| `image consent release management` (pushed>2026-06) | **0** | — |
+
+### 🥇🥇🥇 `132-R1` — the craft noun's only repository is a PERSON
+
+**One repository on Earth matches `"still photographer"`, and it is the craft rather than a tool for it:
+a freelance unit stills photographer's portfolio of film stills.** 📌 **Pass 127 found this plane's
+neighbour had its best software manufactured as an AI-agent benchmark fixture. Pass 131 found its primary
+text surviving only as a plagiarism-detection fixture. Pass 132 finds the craft noun's sole repository is
+a practitioner's CV.** 🔴 **Three consecutive passes in which the single artefact behind a craft noun was
+built for a purpose other than the craft — and this is the limiting case, because it was not built for a
+purpose at all.**
+
+### 🥇🥇🥇 `132-R2` — the deliverable is FULL and the occupant is another industry
+
+**`electronic press kit` returns 173 repositories. Not one is a film EPK.** Every readable member is a
+**musician's, band's or DJ's** press-kit page: `zackhanni/artist-epk` (6★), `craigruks/dj.ruks.dev`,
+`bleum-music/epk` (MIT, 2★), `VickoFranic/epk-app` (*"for bands"*), `Geedolla/press-kit`
+(*"Afrobeats artist"*), `NarindaNoble/dj-noble-epk`.
+
+📌 **This is a shape neither `130-R6` nor `131-G0b` describes. The word is not captured by a different
+DEVICE — a band EPK and a film EPK are the same device. It is captured by a different BUYER, inside this
+KB's own industry.** 🥇 **Music is in scope for `media` and has never been censused here, so the probe
+did not read as noise: it read as 173 on-plane repositories.** ⇒ **`132-R2`: when a probe returns a
+populous, on-device, plausibly on-plane result, check WHO PAYS before counting it. A sibling vertical
+inside the same industry is the hardest capture to see, because every other filter passes.**
+
+### ⛔ What the agent layer does NOT contain, with the probes, so the next pass re-tests rather than inherits
+
+**There is no unit-stills agent, no publicity agent and no EPK agent — permissive or otherwise.** Probed:
+`iptc rights usage terms writer` **0** · `embargo metadata image writer` **0** ·
+`xmp plus licensing consent` **0** · `photo metadata caption credit` (pushed>2026-11) **0** ·
+`media kit generator` (pushed>2026-10) **8, all 0★ and all creator/influencer rate-cards, none film** —
+and two of the eight (`stanisic-dev/creative-forge`, `esardev/creative-forge`) are **the same repository
+under two owners with a byte-identical description.**
+
+### Tier 1 — what this plane actually has: the metadata layer, permissive and verified
+
+| Agent / tool | Repo | Licence (read) | ★ | Pushed | What it does on this plane |
+|---|---|---|---|---|---|
+| exifr | [MikeKovarik/exifr](https://github.com/MikeKovarik/exifr) | **MIT** (1,081 B, verb ✅) | 1,262 | 2024-03-29 | Reads EXIF/IPTC/XMP out of a still in JS. 🔴 **Stale by ~2 y** — the plane's most-starred genuine artefact is also its least maintained |
+| PhotoScribe | [repomonkey/PhotoScribe](https://github.com/repomonkey/PhotoScribe) | **MIT** (1,067 B, verb ✅) | 42 | **2026-12-24** | 🟢 **The one genuine AI agent on this plane.** Generates photo metadata with **local** models — captions and keywords written into the file |
+| photo-metadata-editor | [NextWeb4/photo-metadata-editor](https://github.com/NextWeb4/photo-metadata-editor) | **MIT** (1,071 B, verb ✅) | 156 | 2026-07-22 | Windows EXIF/XMP/**IPTC** editor over ExifTool — the closest thing to a captioning desk |
+| Ashampoo kim | [Ashampoo/kim](https://github.com/Ashampoo/kim) | **Apache-2.0** (11,358 B) | 236 | 2026-05-08 | Kotlin Multiplatform read/**write** of image metadata — the only permissive *write* path at scale |
+| PhotoTags Synchronizer | [Nordlien/PhotoTags-Synchronizer](https://github.com/Nordlien/PhotoTags-Synchronizer) | **MIT** (1,065 B, verb ✅) | 16 | 2026-? | Bulk caption/credit/keyword write across a shoot |
+| naturtag | [pyinat/naturtag](https://github.com/pyinat/naturtag) | **MIT** (1,068 B, verb ✅) | 55 | 2026-11-01 | Off-plane by subject (nature), **on-plane by mechanism**: taxonomy → embedded IPTC/XMP. The nearest working model of "write an external authority into the file" |
+
+### 🔴 `132-R3` — the plane's SECOND most-starred result is a malware-distribution front, and `Pattern 169` cannot see it
+
+`ClientBlue553/camera-bits-photo-mechanic` — **374★, created 2026-12-13, 0 forks, 0 issues, 20 SEO
+topics, homepage on `*.github.io`** — ranks **#2 of `IPTC metadata photo`, directly below `exifr`**. It
+impersonates **Camera Bits' Photo Mechanic**, the proprietary tool that *is* the unit stills
+photographer's real ingest application. 🔴 **So the one plane where this front would be most credible is
+the plane it is sitting on.**
+
+**`Pattern 169` / `badge_v1` returns ZERO on it.** Its README contains no `password`, no `.zip`, no
+`crack`, no `setup.exe`, no archive password — **the entire installer vocabulary has moved onto the Pages
+site**, leaving a polished requirements table and a "Recipes" section behind. 🥇 **Sixth consecutive pass
+in which the instrument prescribed by a predecessor breaks in the hand — and the first in which it breaks
+because the ADVERSARY moved, not because the instrument was mis-specified.**
+
+**Replacement published as `compose/code/p132-likeness-gate/front_v1.sh`: do not read the prose, read the
+RATIO.** `flag ⇔ stars ≥ 50 AND forks+issues == 0 AND stars/day ≥ 5`.
+
+| Repo | ★ | forks+issues | age | ★/day | front_v1 |
+|---|---|---|---|---|---|
+| `ClientBlue553/camera-bits-photo-mechanic` | 374 | **0** | **12 d** | **31.17** | 🔴 **FRONT** |
+| `MikeKovarik/exifr` | 1,262 | 151 | 3,067 d | 0.41 | clean |
+| `NextWeb4/photo-metadata-editor` | 156 | **0** | 165 d | 0.95 | clean |
+| `Exiv2/exiv2` | 1,175 | 610 | 3,528 d | 0.33 | clean |
+| *(16 others across two censuses)* | — | — | — | ≤ 0.95 | clean |
+
+🥇 **1 flagged of 20, and the separation is 33×: the front accrues stars 33 times faster than the fastest
+genuine repository on the plane.** 📌 **And the near-miss is the load-bearing evidence:
+`photo-metadata-editor` also has zero engagement, and is NOT flagged, because it took 165 days. Zero
+engagement alone is not the signature — zero engagement AT SPEED is.** 🔴 **The payload was not fetched
+and must not be: the Pages link is one hop from the repository and nothing in this KB requires opening
+it.**
+
+### Honest statement against the standing minimum
+
+The fleet bar is **5 agents when they exist.** **Six are published above and I am going to say plainly
+what they are:** five are **general photo-metadata libraries** that have never heard of a film set, and
+exactly one — `repomonkey/PhotoScribe`, MIT, 42★, pushed yesterday — is an **agent** in the sense this
+file uses the word. 🔴 **There is no unit-stills agent, no publicity agent and no EPK agent. The bar is
+met by the substrate, not by the craft**, and the probes above are published so the next pass re-measures
+rather than inherits.

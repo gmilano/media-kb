@@ -10,6 +10,50 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 132) — infrastructure for the unit-stills plane: **the metadata tier is real and permissive, the standards tier has zero repositories, and a star-ranked census puts a malware front at #2**
+
+| Repo | Licence (read) | ★ | eng. | Pushed | Note |
+|---|---|---|---|---|---|
+| [MikeKovarik/exifr](https://github.com/MikeKovarik/exifr) | MIT (1,081 B ✅) | 1,262 | 151 | 2024-03-29 | Plane's most-starred genuine artefact, and its stalest |
+| [Exiv2/exiv2](https://github.com/Exiv2/exiv2) | NOASSERTION 🔴 | 1,175 | 610 | 2026-12-24 | C++ reference metadata library; badge unreadable |
+| [LeoHsiao1/pyexiv2](https://github.com/LeoHsiao1/pyexiv2) | GPL-3.0 | 251 | 46 | 2026-11-22 | Python read/write — copyleft |
+| [Ashampoo/kim](https://github.com/Ashampoo/kim) | Apache-2.0 (11,358 B) | 236 | 20 | 2026-05-08 | 🥇 appendix holder placeholder **unfilled** |
+| [NextWeb4/photo-metadata-editor](https://github.com/NextWeb4/photo-metadata-editor) | MIT (1,071 B ✅) | 156 | **0** | 2026-07-22 | Zero engagement, **not** a front — 0.95★/d over 165 d |
+| [felixc/rexiv2](https://github.com/felixc/rexiv2) | GPL-3.0 | 87 | 32 | 2024-01-12 | Rust bindings |
+| [LittleSixNine/PhotoTrail](https://github.com/LittleSixNine/PhotoTrail) | NOASSERTION 🔴 | 85 | 5 | 2026-12-13 | macOS IPTC/XMP viewer |
+| [drewnoakes/xmp-core-dotnet](https://github.com/drewnoakes/xmp-core-dotnet) | **NONE** 🔴 | 66 | 30 | 2026-09-17 | 66★ and no licence file |
+| [pyinat/naturtag](https://github.com/pyinat/naturtag) | MIT (1,068 B ✅) | 55 | 77 | 2026-11-01 | External authority → embedded IPTC |
+| [StefanOltmann/kim](https://github.com/StefanOltmann/kim) | Apache-2.0 (11,358 B) | 47 | 1 | 2026-12-15 | Byte-identical licence to `Ashampoo/kim` |
+| [repomonkey/PhotoScribe](https://github.com/repomonkey/PhotoScribe) | MIT (1,067 B ✅) | 42 | 19 | **2026-12-24** | 🟢 freshest permissive artefact on the plane |
+| [dchesterton/image](https://github.com/dchesterton/image) | MIT (1,083 B, +9) | 41 | 26 | 2014 | Modified template |
+| [thumbsup/exiftool-json-db](https://github.com/thumbsup/exiftool-json-db) | MIT (1,046 B ⚠️) | 21 | 5 | 2018-11-16 | ⚠️ no holder line |
+| [Nordlien/PhotoTags-Synchronizer](https://github.com/Nordlien/PhotoTags-Synchronizer) | MIT (1,065 B ✅) | 16 | 5 | — | Bulk caption/credit write |
+| 🔴 [ClientBlue553/camera-bits-photo-mechanic](https://github.com/ClientBlue553/camera-bits-photo-mechanic) | NOASSERTION | 374 | **0** | 2026-12-24 | 🔴🔴 **FRONT — do not adopt, do not open the Pages link.** 374★ in 12 days, 20 SEO topics, impersonates proprietary Photo Mechanic |
+
+### 🔴 `#243` — the most-starred `key art poster film` result is a fake-word generator
+
+`smith86n/wiki-is-mostly-fake-radom-words-word-genrationr-` (**MIT, 11★**) outranks every genuine result
+for `key art poster film`. The remaining three are a movie-poster description page (0★), a Letterboxd scraper and
+a production-house admin panel. 📌 **`key art` is owned in this KB by pass 37 (consumer products &
+brand licensing) and nothing on this plane extends it.**
+
+### 🔴 `#244` — the same repository under two owners, byte-identical description
+
+`stanisic-dev/creative-forge` and `esardev/creative-forge` — both MIT, both 0★, pushed 2026-12-24 and
+2026-12-11, **identical description** (*"Brand-kit creative generator: data-driven templates, one
+deterministic renderer"*). 📌 **A `media kit generator` census of 8 therefore has a true n of 7.**
+
+### 🔴 `#245` — `肖像权` is carried by vocabulary dumps, EULAs and topic corpora
+
+15,296 hits, top-10 read **to the bottom**: `pengxiao-song/LaWGPT :: resources/legal_vocab.txt`,
+`thunlp/THUOCL :: data/THUOCL_law.txt`, `hankcs/LDA4j :: data/mini/文化_720.txt` **and** `健康_420.txt`
+(LDA topic-model corpora), `emlog :: TERMS.md`, `TrollRecorder :: EULA.md`,
+`comfyui-aicg3d-PoseSwap :: DISCLAIMER.md`, `SimpleTuner :: documentation/NSFW.zh.md`.
+🥇 **One genuine on-duty artefact in the whole top-10: `wesky820/china-law-case-analysis-skills` ships a
+directory literally named `肖像权纠纷/` ("portrait-right disputes") with a `SKILL.md`.** 🔴 **No licence
+file: `git ls-remote` EXISTS, `raw` returns NO-FILE across six spellings on two branches.**
+
+---
 ## 2026-12-25 (pass 131) — 🥇🥇🥇 **two Apache-2.0 files with different owners and a decade between them weigh the same, the MIT "newline" term was really a terminator byte, and the only permissive tool near the as-broadcast script is published by the company that demands it**
 
 **Infrastructure and platform repos for the script-supervision & continuity plane.** Existence:

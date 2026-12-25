@@ -9,6 +9,56 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 133) — 🥇🥇🥇 **a 65-pass-old zero re-run verbatim and it did not move one repository, the assistant editor's dailies room turns out to have been rebuilt for a video generator, and the MIT formula this KB prescribed last pass fails on the plane's most-depended-on library**
+
+**Plane:** assistant editing, conform & turnover. **Envelope:** `compose/predictions_pass133.md` (`06ece43`,
+sealed before the first search). **Scorecard:** `compose/predictions_pass133_scored.md`.
+
+🥇🥇🥇 **THE ZERO HELD, EXACTLY.** `Pattern 177` (pass 68) published three queries with their results.
+Re-run verbatim 65 passes later: `change list conform editorial` **0 → 0**, `conform automation broadcast`
+**0 → 0**, `relink media editorial` **0 → 0**, `EDL conform` **5 → 6**, `hug0-l/conformkit` **1★ → 1★**,
+`chaoz23/otio-diff` **3★ → 3★**. 🔴 **`133-P1` bet on decay and LOST.** 📌 **Age does not predict decay;
+a zero stated as a QUERY is reproducible and is the most reusable thing this KB makes.**
+
+🥇🥇🥇 **THE CRAFT NOUN SURVIVED AND ITS REFERENT MIGRATED — THIRD PASS RUNNING.**
+`wassermanproductions/circle-take` (**Apache-2.0, 31★**) is *"the dailies room for AI filmmaking"*: it
+organises takes by shot, **circles the winners**, emits a reshoot list and **prints EDL/FCPXML**. Its
+gates are *character drift, flicker, anatomy, continuity* — **generator failure modes, not camera ones.**
+🔴 **`133-P2` FALSIFIED** (sealed: zero permissive on-plane repos ≥ 10★). 📌 **On this plane the synthetic
+re-implementation is 30× more adopted than anything built for camera original.**
+
+🥇🥇 **NINE REPOSITORIES, 33 STARS BETWEEN THEM, SIX PUSHED IN 90 DAYS, ZERO AWARE OF EACH OTHER.**
+The most capable — [jdel0nAY/vfx-conform-manager](https://github.com/jdel0nAY/vfx-conform-manager) (MIT,
+0★) — was **pushed on the day of this pass** and describes the plane's core function exactly: *"Any edit in
+(EDL, XML, AAF, OTIO), checked and relinked, then rebuilt in After Effects or written out as a clean
+conform package."* **This plane is being built right now by people working in isolation.**
+
+| Agent | Licence (bytes) | ★ | Pushed | Function |
+|---|---|---|---|---|
+| [wassermanproductions/circle-take](https://github.com/wassermanproductions/circle-take) | Apache-2.0 (11,371 B) | **31** | 2026-07-25 | dailies/selects gate for generated footage → EDL/FCPXML |
+| [jdel0nAY/vfx-conform-manager](https://github.com/jdel0nAY/vfx-conform-manager) | MIT (1,070 B) | 0 | **2026-12-25** | EDL/XML/AAF/OTIO in → relink → conform package out |
+| [hug0-l/conformkit](https://github.com/hug0-l/conformkit) | MIT (1,080 B) | 1 | 2026-10-19 | sound-post conform toolkit (alpha) |
+| [tianchaodaxing-beep/pandao-caption-conform](https://github.com/tianchaodaxing-beep/pandao-caption-conform) | MIT (1,063 B) | 0 | 2026-10-01 | **captions through a revised edit via old+new EDLs** |
+| [gptenv/editorial-conform-review](https://github.com/gptenv/editorial-conform-review) | MIT (1,076 B) | 0 | 2026-12-20 | ⚠️ no description published |
+| [KanadeK/reel-ambiguity](https://github.com/KanadeK/reel-ambiguity) | 🔴 NOASSERTION | 1 | 2026-12-21 | CMX3600 conform preflight — best-specified, grants nothing |
+
+🟡 **`133-P9` SPLIT, and I am not rescuing it.** Sealed: *"no repository emits a per-department change
+list."* Four queries returned **0/0/0/0** (`change list vfx pull`, `otio change list`, `timeline diff
+departments`, `vfx pull list generator`), so the multi-department limb holds. 🔴 **But
+`pandao-caption-conform` moves ONE department's asset through a changed edit, which is the same job for a
+narrower scope — and the envelope did not anticipate a per-department tool.** 📌 **`Pattern 177`'s gap is
+open for the general case and CLOSED for captions.**
+
+🔴 **`133-R2` — A ★195 REPO WITH AN APACHE BADGE AND NO GRANT.** `wassermans-filmmaker-suite`: badge in the
+README, **no licence file in 22 spellings × 2 branches**, API says `NONE`. ✅ **Positive control in the same
+batch** (sibling returned `LICENSE` on spelling 1). **The suite is an index; members carry their own
+grants.** **Pass 132's "streak broken, 0 disagreements" was true of its batch only.**
+
+**Unusable tokens gained this pass:** `assistant editor` (2,119 — code editors), `turnover` /
+`turnover package` (32 — species turnover + HR attrition), `dailies sync` (3,094), `circled take` (394 —
+Hough circles), `conformado` (579 — ✅ pre-registered as unusable and confirmed), and
+`zzzznonexistenttokenqqq` **retired** in favour of `/dev/urandom`-generated controls (`fgflgxjgbjwmb` → 0).
+
 ## 2026-12-25 (pass 132) — 🥇🥇🥇 **the craft noun returns one repository on Earth and it is a photographer's CV, the craft's own deliverable has 173 repositories that all belong to musicians, and the plane's #2 most-starred result is a malware front that the KB's own detector cannot see**
 
 | Agent / tool | Repo | Licence (read) | Description | ★ |

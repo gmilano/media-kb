@@ -12877,3 +12877,94 @@ The bar is **5 foundational repos when they exist.** **Fifteen are published abo
 byte-read licences and the grant verb checked.** 🔴 **And the honest reading is that not one of the
 fifteen was written for a film set.** This is a plane whose foundations are entirely borrowed from
 general photography: the craft-specific tier contains **one unlicensed portfolio** and **zero tools.**
+
+## Pass 133 (2026-12-25) — foundations for the assistant-editing, conform & turnover plane: **both licence "constants" closed as formulas in one pass, and the MIT one needed a term no predecessor named**
+
+Every row's existence verified by `git ls-remote`; every licence read **by bytes** over
+`raw.githubusercontent.com` with `%{http_code}` gating.
+
+### Tier 1 — the interchange libraries the whole plane rests on (permissive)
+
+| Repo | Licence (bytes) | ★ | Pushed | Role on this plane |
+|---|---|---|---|---|
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | **Apache-2.0** (`LICENSE.txt` **11,357 B**) | **2,185** | 2026-12-18 | the only timeline interchange that is both open and specified; Academy-governed |
+| [markreidvfx/pyaaf2](https://github.com/markreidvfx/pyaaf2) | **MIT** (`LICENSE` **1,076 B**) | **179** | 2024-11-25 | "Read and write Advanced Authoring Format (AAF) files" — **the AAF layer of the industry, and it has not been pushed in over two years** |
+| [simonh10/python-edl](https://github.com/simonh10/python-edl) | **MIT** (`LICENSE` **1,094 B**) | **102** | 2023-10-17 | "A python EDL parsing library" |
+| [OpenTimelineIO/otio-aaf-adapter](https://github.com/OpenTimelineIO/otio-aaf-adapter) | **Apache-2.0** | 25 | 2026-10-22 | AAF ⇄ OTIO; the bridge off Avid |
+| [markreidvfx/otio-avb-adapter](https://github.com/markreidvfx/otio-avb-adapter) | **Apache-2.0** | 15 | 2022-07-10 | Avid Bin (AVB) ⇄ OTIO; ⚠️ unpushed since 2022 |
+| [OpenTimelineIO/otio-cmx3600-adapter](https://github.com/OpenTimelineIO/otio-cmx3600-adapter) | **Apache-2.0** | 10 | 2025-12-12 | CMX3600 EDL ⇄ OTIO; **names SMPTE 258M-2004 as its normative spec** |
+| [OpenTimelineIO/otio-fcp-adapter](https://github.com/OpenTimelineIO/otio-fcp-adapter) | **Apache-2.0** | 11 | 2026-04-08 | FCP XML ⇄ OTIO |
+| [OpenTimelineIO/raven](https://github.com/OpenTimelineIO/raven) | **Apache-2.0** | 144 | 2026-09-23 | "Raven — OpenTimelineIO Viewer Application"; the only open timeline viewer |
+| [opencinemac/vtc-py](https://github.com/opencinemac/vtc-py) | **MIT** (`LICENSE` **1,079 B**) | 26 | 2022-09-13 | "A SMTPE video timecode library for Python" — timecode arithmetic, the plane's unit of account |
+| [chaoz23/otio-diff](https://github.com/chaoz23/otio-diff) | **Apache-2.0** | **3** | 2026-07-21 | structural timeline diff — `Pattern 177`'s named artefact, **still 3★ after 65 passes** |
+
+✅ **Ten permissive rows, nine of them Apache-2.0 or MIT.** 🔴 **Three of the ten have not been pushed in
+over two years, including `pyaaf2`, which is the only way to read the format Avid actually ships.**
+
+### 🥇🥇🥇 `133-R3` — the MIT formula this KB has published for five passes is WRONG, and the missing term is the TITLE LINE
+
+Pass 132 closed prescribing `MIT = 1,037 + bytelen(copyright line, no LF) + 1`, *"5/5 exact"*.
+🔴 **Measured on this pass's seven genuine MIT grants: it fails on 2 of 7, by +10 and +9.**
+
+Both failures share one property, and it is visible in the first line of the file:
+
+| Repo | First line | len(title) | len(copyright) | trailing LF | bytes | old two-term | 🥇 four-term |
+|---|---|---|---|---|---|---|---|
+| `tianchaodaxing-beep/pandao-caption-conform` | `MIT License` | 11 | 25 | yes | **1,063** | ✅ 1,063 | ✅ 1,063 |
+| `jdel0nAY/vfx-conform-manager` | `MIT License` | 11 | 32 | yes | **1,070** | ✅ 1,070 | ✅ 1,070 |
+| `gptenv/editorial-conform-review` | `MIT License` | 11 | 38 | yes | **1,076** | ✅ 1,076 | ✅ 1,076 |
+| `opencinemac/vtc-py` | `MIT License` | 11 | 41 | yes | **1,079** | ✅ 1,079 | ✅ 1,079 |
+| `hug0-l/conformkit` | `MIT License` | 11 | 42 | yes | **1,080** | ✅ 1,080 | ✅ 1,080 |
+| 🔴 `markreidvfx/pyaaf2` | **`The MIT License (MIT)`** | **21** | 28 | yes | **1,076** | ❌ **1,066 (+10)** | ✅ 1,076 |
+| 🔴 `simonh10/python-edl` | **`The MIT License (MIT)`** | **21** | 47 | **no** | **1,094** | ❌ **1,085 (+9)** | ✅ 1,094 |
+
+📌 **The law, replacing the two-term formula outright:**
+
+> **`MIT_bytes = 1,026 + bytelen(title line) + bytelen(copyright line) + (1 if the file ends with LF else 0)`**
+> — **7/7 EXACT**, title and holder both counted in **bytes** (`129-R2`), tested with
+> `compose/code/p133-turnover-gate/licence_law.py`.
+
+🥇 **`1,037` was never a base. It was `1,026 + 11`, with the canonical title `MIT License` silently baked
+in** — so the old formula was right exactly as long as nobody used the other common title. **Two of the
+seven grants on this plane use the other title, and one of them is `pyaaf2`, the most-depended-on MIT
+artefact the plane has.** 🔴 **An audit built on the two-term formula marks `pyaaf2`'s genuine,
+unmodified MIT grant as MODIFIED.**
+
+### 🥇🥇🥇 `133-R4` — Apache-2.0 is RESOLVED after two passes, and the base this KB publishes never existed
+
+Pass 132 left Apache-2.0 **UNRESOLVED at n=2**: observed **11,358**, predicted **11,311 + 45 = 11,356**.
+
+Measured here, with the two files diffed byte-for-byte:
+
+- **`AcademySoftwareFoundation/OpenTimelineIO/LICENSE.txt` = 11,357 B**, placeholder **unfilled**
+  (`Copyright [yyyy] [name of copyright owner]`).
+- **`https://www.apache.org/licenses/LICENSE-2.0.txt` = 11,358 B**, placeholder **unfilled**.
+- ✅ **`apache_org[1:] == otio` is `True`** — the two are the same bytes, and **apache.org serves ONE extra
+  LEADING BLANK LINE.**
+- **`wassermanproductions/circle-take/LICENSE` = 11,371 B**, placeholder **filled** with
+  `2026 Sam Wasserman (wassermanproductions.com)` (45 B) in place of `[yyyy] [name of copyright owner]`
+  (32 B). ✅ **`apache_org.replace(placeholder, fill) == circle_take` is `True`** — byte-for-byte
+  identical, nothing else modified.
+
+📌 **The law:**
+
+> **`Apache2_bytes = 11,357 + (1 if served with the apache.org leading blank line) − 32 + bytelen(filled appendix identifier)`**
+> — **2/2 EXACT**, and it needs no `11,311` term.
+
+🥇 **Pass 132's "unresolved 11,358" was the canonical constant itself.** It compared a genuine unmodified
+file against a base (`11,311`) that corresponds to no file this KB has ever read. 🔴 **`11,311` is
+RETIRED. So is the `11,357`-vs-`11,358` ambiguity that has run through this KB for dozens of passes: both
+numbers are correct, and the difference is which SERVER you fetched from, not which licence you have.**
+📌 **Side effect worth keeping: the leading blank line identifies the author's SOURCE** — `circle-take`
+copied from apache.org, OTIO from GitHub's template picker.
+
+### 🔴 `133-G1` — `search/repositories` AND-joins, and a real foundation row can return zero
+
+`"aaf avid library python"` → **0 results.** `"edl parser cmx3600"` → **0 results.** Both describe
+artefacts that exist, are permissive and are in the table above. `"pyaaf2"` → **5**, with
+`markreidvfx/pyaaf2` (179★) at the head.
+📌 **A multi-word `search/repositories` query is an AND over name/description/README, so a four-word
+description of a real library returns nothing.** 🔴 **Every zero from a multi-word query is uninterpretable
+on its own. Probe the ARTEFACT NAME, or probe single words and intersect by hand.** ✅ **This is the
+repo-side twin of healthcare's `3052-R2` and it was caught by a positive control, not by luck: the same
+session that read 0 for the description read 179★ for the name.**

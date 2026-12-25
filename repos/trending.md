@@ -10,6 +10,63 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 133) — infrastructure for the assistant-editing & conform plane: **both licence constants closed as formulas, the MIT base turns out to have had a title baked into it, and the format Avid ships is read by two libraries nobody has touched in two years**
+
+🥇🥇🥇 **THE MIT FORMULA GAINS A TERM IT ALWAYS NEEDED: THE TITLE LINE.**
+Pass 132 prescribed `MIT = 1,037 + bytelen(copyright) + 1`, "5/5 exact". **Measured on 7 genuine grants
+this pass: it fails on 2, by +10 and +9.** Both failures are titled **`The MIT License (MIT)`** (21 B)
+rather than **`MIT License`** (11 B).
+
+> 🥇 **`MIT_bytes = 1,026 + bytelen(title) + bytelen(copyright) + (1 if file ends with LF)` — 7/7 EXACT.**
+
+🔴 **`1,037` was never a base: it is `1,026 + 11`, with the canonical title silently baked in.** The old
+formula is correct exactly as long as nobody uses the other common title — and **`markreidvfx/pyaaf2`
+(179★), the library that reads the format Avid actually ships, uses the other title.** **An audit on the
+two-term formula marks its genuine, unmodified grant as MODIFIED.**
+
+| Repo | Title line | title B | cp B | LF | bytes | two-term | four-term |
+|---|---|---|---|---|---|---|---|
+| `tianchaodaxing-beep/pandao-caption-conform` | `MIT License` | 11 | 25 | ✓ | 1,063 | ✅ | ✅ |
+| `jdel0nAY/vfx-conform-manager` | `MIT License` | 11 | 32 | ✓ | 1,070 | ✅ | ✅ |
+| `gptenv/editorial-conform-review` | `MIT License` | 11 | 38 | ✓ | 1,076 | ✅ | ✅ |
+| `opencinemac/vtc-py` | `MIT License` | 11 | 41 | ✓ | 1,079 | ✅ | ✅ |
+| `hug0-l/conformkit` | `MIT License` | 11 | 42 | ✓ | 1,080 | ✅ | ✅ |
+| 🔴 `markreidvfx/pyaaf2` | `The MIT License (MIT)` | **21** | 28 | ✓ | 1,076 | ❌ **+10** | ✅ |
+| 🔴 `simonh10/python-edl` | `The MIT License (MIT)` | **21** | 47 | **✗** | 1,094 | ❌ **+9** | ✅ |
+
+🥇🥇🥇 **APACHE-2.0 RESOLVED AFTER TWO PASSES, BY BYTE-EQUALITY RATHER THAN ARITHMETIC.**
+`AcademySoftwareFoundation/OpenTimelineIO/LICENSE.txt` = **11,357 B** (placeholder unfilled);
+`apache.org/licenses/LICENSE-2.0.txt` = **11,358 B** (placeholder unfilled);
+`wassermanproductions/circle-take/LICENSE` = **11,371 B** (placeholder filled, 45 B identifier).
+
+> **`Apache2_bytes = 11,357 + (1 if apache.org leading blank) − 32 + bytelen(filled appendix identifier)` — 2/2 EXACT.**
+
+✅ **Proven, not inferred: `apache_org[1:] == otio` is `True`, and
+`apache_org.replace('[yyyy] [name of copyright owner]', fill) == circle_take` is `True`** — byte-for-byte,
+nothing else modified. 🔴 **`11,311` is RETIRED: no file this KB has ever read had that length, and pass
+132's "UNRESOLVED 11,358" was the canonical constant itself.** 🥇 **The long-running `11,357`-vs-`11,358`
+ambiguity is dissolved — both are correct, and the difference is WHICH SERVER you fetched from.**
+📌 **Bonus discriminant: the leading blank line identifies the author's SOURCE.** `circle-take` copied from
+apache.org; OTIO from GitHub's template picker.
+
+**The permissive interchange tier (the real foundation of this plane):**
+
+| Repo | Licence | ★ | Pushed | Role |
+|---|---|---|---|---|
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 (11,357 B) | **2,185** | 2026-12-18 | the only open *and* specified timeline interchange |
+| [markreidvfx/pyaaf2](https://github.com/markreidvfx/pyaaf2) | MIT (1,076 B) | **179** | 🔴 **2024-11-25** | reads/writes AAF — **the Avid layer, unpushed 2 years** |
+| [OpenTimelineIO/raven](https://github.com/OpenTimelineIO/raven) | Apache-2.0 | 144 | 2026-09-23 | the only open timeline viewer |
+| [simonh10/python-edl](https://github.com/simonh10/python-edl) | MIT (1,094 B) | 102 | 2023-10-17 | EDL parsing |
+| [OpenTimelineIO/otio-aaf-adapter](https://github.com/OpenTimelineIO/otio-aaf-adapter) | Apache-2.0 | 25 | 2026-10-22 | AAF ⇄ OTIO |
+| [opencinemac/vtc-py](https://github.com/opencinemac/vtc-py) | MIT (1,079 B) | 26 | 2022-09-13 | SMPTE timecode arithmetic |
+| [markreidvfx/otio-avb-adapter](https://github.com/markreidvfx/otio-avb-adapter) | Apache-2.0 | 15 | 🔴 **2022-07-10** | Avid Bin ⇄ OTIO |
+| [OpenTimelineIO/otio-cmx3600-adapter](https://github.com/OpenTimelineIO/otio-cmx3600-adapter) | Apache-2.0 | 10 | 2025-12-12 | CMX3600 ⇄ OTIO; **names SMPTE 258M-2004** |
+| [chaoz23/otio-diff](https://github.com/chaoz23/otio-diff) | Apache-2.0 | **3** | 2026-07-21 | `Pattern 177`'s artefact — **3★ then, 3★ now** |
+
+🔴 **`133-G1` — `search/repositories` AND-joins and a real row can read zero.** `"aaf avid library python"`
+→ **0**; `"edl parser cmx3600"` → **0**; `"pyaaf2"` → **5 / 179★ MIT**. **Caught by positive control.**
+**Probe the artefact NAME, not a description of it.**
+
 ## 2026-12-25 (pass 132) — infrastructure for the unit-stills plane: **the metadata tier is real and permissive, the standards tier has zero repositories, and a star-ranked census puts a malware front at #2**
 
 | Repo | Licence (read) | ★ | eng. | Pushed | Note |

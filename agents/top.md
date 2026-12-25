@@ -11845,3 +11845,71 @@ exactly one — `repomonkey/PhotoScribe`, MIT, 42★, pushed yesterday — is an
 file uses the word. 🔴 **There is no unit-stills agent, no publicity agent and no EPK agent. The bar is
 met by the substrate, not by the craft**, and the probes above are published so the next pass re-measures
 rather than inherits.
+
+## Pass 133 (2026-12-25) — assistant editing, conform & turnover: **a 65-pass-old zero that did not move, a craft whose job title was taken by AI filmmaking, and the MIT formula this KB has published for five passes failing on two grants in seven**
+
+**Plane:** the craft between a locked cut and every department downstream — media management and relinking,
+dailies and selects, the pull list, the turnover package (CMX3600 EDL / AAF / OTIO / change lists) and the
+reconform after the cut changes. **Sealed envelope:** `compose/predictions_pass133.md` (`06ece43`, before
+the first search). **Scorecard:** `compose/predictions_pass133_scored.md`.
+
+### Tier 1 — Permissive, on-plane, verified this pass
+
+Existence verified with `git ls-remote` (the only working oracle — `curl -sI` returned **403 for both an
+existing and a non-existing repository**, 15th consecutive pass). Licence read **by bytes** from
+`raw.githubusercontent.com`, gated on `%{http_code}` (`132` defect 3). ⛔ `gh api repos/{owner}/{repo}` is
+**HTTP 403** in this session, so every star/fork column comes from `search/repositories`.
+
+| Agent / tool | Repo | Licence (bytes read) | ★ | Pushed | What it actually does (repo's own description) |
+|---|---|---|---|---|---|
+| 🥇 **Circle Take** | [wassermanproductions/circle-take](https://github.com/wassermanproductions/circle-take) | **Apache-2.0** (`LICENSE` 11,371 B) | **31** | 2026-07-25 | "The dailies room for AI filmmaking — organize every generated take by shot, gate them with local AI quality checks (character drift, flicker, anatomy, continuity), compare, circle the winners, and export selects + reshoot lists with exact prompts and seeds." **Prints FCPXML (Resolve-ready) or EDL/CSV.** |
+| 🥇 **vfx-conform-manager** | [jdel0nAY/vfx-conform-manager](https://github.com/jdel0nAY/vfx-conform-manager) | **MIT** (`LICENSE` 1,070 B) | 0 | **2026-12-25** | "Any edit in (EDL, XML, AAF, OTIO), checked and relinked, then rebuilt in After Effects or written out as a clean conform package" — **the plane's core function, stated exactly, pushed the day of this pass** |
+| **conformkit** | [hug0-l/conformkit](https://github.com/hug0-l/conformkit) | **MIT** (`LICENSE` 1,080 B) | 1 | 2026-10-19 | "Edit-list and conform toolkit for film/TV sound post-production (alpha): EDL, AAF, BWF, MIDI, re-conform, assembly, desktop UI" |
+| 🥇 **pandao-caption-conform** | [tianchaodaxing-beep/pandao-caption-conform](https://github.com/tianchaodaxing-beep/pandao-caption-conform) | **MIT** (`LICENSE` 1,063 B) | 0 | 2026-10-01 | "Move reviewed SRT captions through a revised edit using old and new EDLs. Preserve text, review cut cues, and download local caption packets." — **the only per-department reconform measured** |
+| **editorial-conform-review** | [gptenv/editorial-conform-review](https://github.com/gptenv/editorial-conform-review) | **MIT** (`LICENSE` 1,076 B) | 0 | 2026-12-20 | ⚠️ **no description published by its author**; named for the plane and licensed permissively, function unread |
+| **PortablePostSupervisor** | [balderasmx2/PortablePostSupervisor](https://github.com/balderasmx2/PortablePostSupervisor) | **Apache-2.0** (API) | 0 | 2026-12-23 | "Local video QC, conform, repair and editorial review" — ⚠️ written against one specific device (Dell GB10) |
+
+### Tier 2 — real and on-plane, but the licence blocks client work
+
+| Agent / tool | Repo | Licence | ★ | Pushed | Note |
+|---|---|---|---|---|---|
+| **reel-ambiguity** | [KanadeK/reel-ambiguity](https://github.com/KanadeK/reel-ambiguity) | 🔴 **NOASSERTION** | 1 | 2026-12-21 | "Offline CMX3600 cut-EDL conform preflight: reel collisions, source timecode ambiguity and missing handles against a CSV inventory" — **the best-specified preflight on the plane and it grants nothing** |
+| **conforming2aaf** | [americobcn/conforming2aaf](https://github.com/americobcn/conforming2aaf) | 🔴 **none** | 0 | 2026-11-26 | "MacOS app to convert an EDL/XML to AAF" |
+| **recap-edl-conform** | [scoitus/recap-edl-conform](https://github.com/scoitus/recap-edl-conform) | 🔴 **none** | 0 | 2026-06-30 | "Avid EDL cross-reference → SubCap cut-point generator" |
+
+🔴 **Six of nine on-plane repositories were pushed in the last 90 days and the most capable one was pushed
+on the day of this pass.** 📌 **This is a plane that is being built right now, by people who do not know
+about each other: zero of the nine reference any other, and the combined star count of all nine is 33.**
+
+### 🥇🥇🥇 `133-R1` — the craft's job title has been taken by AI filmmaking, for the THIRD consecutive pass
+
+`133-P2` sealed *"ZERO on-plane repositories are both permissive (MIT/Apache-2.0/BSD) and ≥ 10★."*
+🔴 **FALSIFIED by `circle-take`: Apache-2.0, 31★, and squarely on-plane.** It is *"named for the take the
+director circles on the camera report"*, it organises dailies by shot, it circles selects, it produces a
+reshoot list, and it **prints EDL/FCPXML** — the assistant editor's entire morning, implemented.
+
+🥇 **But its footage is generated, not shot.** The gates it applies are *character drift, flicker, anatomy,
+continuity* — the failure modes of a video generator, not of a camera.
+
+📌 **The law, now at n=3:** pass 131 found the script supervisor's job title held by an agent supervising
+AI-generated footage; pass 132 found the still photographer's noun returning a photographer's CV and the
+EPK's 173 repositories belonging to musicians; **pass 133 finds the assistant editor's dailies room
+rebuilt for a generator.** 🔴 **The craft noun survives and its REFERENT migrates. A census that matches
+on vocabulary alone cannot tell the two apart — and on this plane the migrated artefact is the most
+adopted thing on the plane by a factor of thirty.**
+
+### 🔴 `133-R2` — a ★195 repository with an Apache badge and no grant, measured with a positive control
+
+[wassermanproductions/wassermans-filmmaker-suite](https://github.com/wassermanproductions/wassermans-filmmaker-suite)
+(**195★, 29 forks**) renders an `license-Apache%202.0` **badge in its README** and has **no licence file in
+22 spellings × 2 branches**; `search/repositories` independently reports **`NONE`**.
+✅ **Positive control run in the same batch:** the sibling `circle-take` returns `LICENSE` on the **first**
+spelling probed, so the absence is the repository's, not the probe's (`3052-R3` / `48-L3` discipline).
+
+📌 **Stated precisely, because the distinction is commercial:** the suite is an **index** of ten separate
+repositories, and the members carry their own grants — `circle-take` really is Apache-2.0. **The
+aggregate is unlicensed; some members are not.** 🔴 **A client who clones the suite's README as evidence
+of licence posture has evidence of nothing.**
+🥇 **This breaks pass 132's reading that the badge/bytes disagreement streak had ended at 11 repositories
+and 0 disagreements** — pass 132 hypothesised its batch was "dominated by canonical unmodified
+templates", and this pass shows that was the batch, not the world.

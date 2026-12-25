@@ -28340,3 +28340,126 @@ an open tier of ZERO** — and the two standards that would carry the duty into 
 Metadata** and **PLUS**) exist **only as PDFs**, with **0 repositories between them**.
 🥇 **Demand without supply is a better engagement than supply without demand, and this is the first craft
 plane in eight passes to show it.**
+
+## Opportunities by region — pass 133 (2026-12-25): the assistant-editing, conform & turnover plane, **the FIRST plane in this KB whose binding instrument is the same CLASS in all four regions — a private delivery specification written by the buyer**
+
+🔴 **Sourcing limit, stated before the content:** `pub.smpte.org`, `www.amwa.tv` and `xmil.biz` were all
+**unreachable from this session** (HTTP 403 / connect rejected at the network layer), so **no normative
+text was read in full this pass.** Everything below is **secondary** except where a
+`raw.githubusercontent.com` artefact is cited directly. Figures from vendor directories are marked and
+**must not be quoted to a client**.
+
+### North America
+
+**The instrument is CONTRACTUAL, and it comes from two directions at once.**
+
+- **The buyer's spec.** Netflix's Post Production *Branded Delivery Specifications* and its servicing-
+  turnover guidance are the operative document for a large share of premium work. Netflix's own Backlot
+  Help pages state there are **"no exceptions to the following requirements, unless previously approved by
+  your Netflix Representative"**, and require the ProRes servicing turnover to be built from the source
+  reflecting **final locked picture, final colour grade, final VFX and final sound**, with **Dolby Vision
+  sidecar XML timing conformed to final deliverable timing**. ⚠️ Secondary; several Backlot pages carry
+  stale dates (one editorial-assets page is from 2020) — **verify the current version with the Netflix
+  post contact before building against it.**
+- **The union agreement.** The **IATSE Basic Agreement ratified in 2024** (85.9 % Basic / 87.2 % Area
+  Standards) is the labour instrument. Its AI terms provide that AI use is **covered by the contract**,
+  that **no member will be required to enter prompts that put another member out of work**, and that a
+  studio using AI on covered work must **consult the employee at the employee's request**. 🔴 **Commentary
+  on the clauses is that they are largely PROCEDURAL — an agreement to negotiate later — rather than a
+  commitment to preserve a job count.** 🔴 **The Editors Guild (IATSE Local 700) is reported to have
+  concluded that some jobs "could well become obsolete", and that technological change falls harder on
+  ASSISTANT editors than on editors.** ⚠️ Trade press; the 2024 deal runs three years, so **the next
+  cycle is 2027 — there is no 2026 agreement and this pass found none.**
+- 🥇 **Opportunity.** The exposed craft and the governing instrument point the same way: **tooling that
+  does the assistant's mechanical work and leaves an audit trail of what it did.** The consultation right
+  only has content if there is a record. **Sell the record, not the automation.**
+
+### EMEA
+
+**The instrument is also a delivery specification, but it is written by a BROADCASTER CONSORTIUM rather
+than by one buyer — and that consortium is now exporting it.**
+
+- **DPP / AMWA AS-11.** UK broadcasters have accepted **AMWA AS-11 UK DPP** files since **1 October 2014**;
+  the DPP publishes the technical subset for programme delivery. **AS-11 X6** covers commercials and
+  promos.
+- **IMF is displacing AS-11 at the top end.** The DPP states that some broadcasters have moved to **IMF**
+  as the preferred alternative to AS-11 for UHD, and that it is authoring a UHD template based on **IMF
+  Application DPP (ProRes), SMPTE RDD 59-1**. The **EBU** says it supports the IMF work **jointly with the
+  DPP and NABA**.
+- 🥇 **The structural finding.** ⚠️ One result indicates a **NABA–DPP strategic partnership formed in
+  April 2026** whose first output is **delivery specifications for North America**. 🔴 **Unverified and
+  fragmentary — flagged as `133-G3`, not asserted.** **If true, a UK body now authors North America's
+  specs, and the "regional" axis of this plane collapses further than `133-P3` sealed.**
+- **Opportunity.** EMEA is where the spec is **public and versioned** rather than behind a studio portal.
+  **A conform/turnover validator built against DPP templates is portable to the other three regions in a
+  way that one built against a single streamer's portal is not.**
+
+### APAC
+
+**The region supplies the LABOUR and none of the CODE, and this pass measured the second half.**
+
+- **Measured:** `conform editorial india` → **0 repositories**. `post production pipeline conform` → **0**.
+  `编辑 conform 剪辑` → **0**. **Zero APAC-owned permissive on-plane repositories at any star count.**
+- **Against that, the labour is concentrated here.** Trade commentary describes Asian post moving from
+  "technology upgrade" to **"ecosystem redesign"**, and names **Prime Focus** (Mumbai), **Prasad
+  Corporation** (Chennai) and **FutureWorks** (Mumbai) as the recurring players; **DNEG has acquired
+  production and post facilities in India**. ⚠️ **Vendor-directory figures (India animation/VFX at
+  "$2.2 B by 2026" from "$1.3 B in 2023", "70 % of Indian VFX studio revenue from international
+  partnerships") are attributed to IBEF via a marketing site and are 🔴 NOT verified — do not quote.**
+  📌 **The KB already refused an incompatible pair of these series at `Pattern 178`; that refusal stands.**
+- 🥇 **Opportunity, and it is the strongest on this plane.** **The people who perform this craft at volume
+  are in APAC and the tools they would use are written nowhere.** A conform/turnover automation sold into
+  an Indian post house has **an obvious paying counterparty, a measurable labour cost to displace, and no
+  incumbent open tool to displace.** 🔴 **It is also the region where the IATSE consultation right does
+  not apply — which is a commercial advantage and an ethical exposure, and should be named as both.**
+
+### LATAM
+
+**No artefact for the FIFTH consecutive pass — and the instrument is FISCAL, not technical.**
+
+- **Measured:** `asistente de montaje` → **2** (both off-plane: a hackathon repo and a Home Assistant
+  model). `conformado edicion video` → **0**. `lista de corte EDL` → **0**. `montador video` → **6**, all
+  **0★ and unlicensed**. **Zero permissive on-plane LATAM artefacts.**
+- 🥇 **Mexico's EFICA is the regional instrument, and it names post-production explicitly.** A presidential
+  decree **published 2026-02-16**, with **guidelines published 2026-03-30**, creates a **transferable
+  income-tax credit of up to 30 %** of eligible cost, covering **development, pre-production, production,
+  post-production and final delivery**. ⚠️ Secondary (law-firm and tax-press summaries): a **40 M peso
+  per-project cap**, a **MXN 5 M threshold for VFX and post-production processes** described by one firm as
+  "remarkably low", **≥ 70 % of budget spent in Mexico**, and **certificates filed BEFORE commencement**
+  for post-production processes.
+- **Brazil is unresolved and said to be so.** Sources conflict: a federal government guide describes
+  Rouanet-Law financing, while a training-centre article states only **Rio de Janeiro and São Paulo** have
+  their own incentives with **no federal programme**. 🔴 **Not resolved this pass — `133-G4`.**
+- 🥇 **Opportunity, and it is a different product from the other three regions.** EFICA's "certificate
+  filed before commencement" plus a 70 % domestic-spend test plus a per-process threshold is **an evidence
+  problem about where post work physically happened** — which is exactly what a conform/turnover log
+  records. 📌 **This repeats `127`'s shape (the one region that attaches the duty to a TAX CREDIT rather
+  than a statute) and healthcare's `3052-R5` (LATAM publishes the instrument, not the implementation).
+  Third independent confirmation of that shape in this fleet.**
+
+## Pass 133 (2026-12-25) — cross-regional: **four regions, ONE class of instrument, and the reason is that the buyer is global while the labour is not**
+
+🥇 **`133-P3` sealed "contractual in North America, statutory everywhere else". It is HIT on the
+contractual limb and REFUTED on the statutory one — and the refutation is the better finding.**
+
+| Region | Instrument | Issued by | Statutory? |
+|---|---|---|---|
+| North America | Netflix Branded Delivery Specs + IATSE Basic Agreement | **the buyer** + **the union** | 🔴 **no** |
+| EMEA | DPP AS-11 / IMF App DPP (SMPTE RDD 59-1) | **a broadcaster consortium** | 🔴 **no** |
+| APAC | the client's spec, imported with the work | **the overseas buyer** | 🔴 **no** |
+| LATAM | EFICA tax certificate (MX, 2026-02-16) | **the tax authority** | 🟡 **fiscal, not technical** |
+
+📌 **No region regulates the conform, the turnover or the assistant editor by statute. Four regions out of
+four bind this plane by PRIVATE SPECIFICATION.** 🥇 **And the explanation is structural rather than legal:
+the deliverable crosses borders and the worker does not. A spec written by a global buyer therefore
+arrives in every region unchanged, while the labour instrument (a union agreement) stops at the border —
+which is precisely why the only region with a consultation right is the one with a union, and the region
+that does most of the work has neither.**
+
+🔴 **This inverts pass 131's law rather than extending it.** Pass 131 found the instrument's CLASS
+predicted by whether the craft has a union; pass 132 found it predicted by whether the duty-HOLDER has
+one. **Pass 133 finds a plane where the union exists in one region and changes the instrument's class in
+NONE of them** — because the binding document was never about the worker. **It is about the file.**
+📌 **Standing law after three passes: where the duty attaches to a PERSON, union presence predicts the
+instrument; where it attaches to a FILE, the buyer predicts it and the union is a separate, weaker
+overlay.**

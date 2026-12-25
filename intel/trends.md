@@ -15737,3 +15737,112 @@ instrument did.** **`git ls-remote` remains the only existence oracle; `curl -sI
 **`search/code` still has no phrase operator** (pass 124), so every quoted probe is an AND and is
 reported as such. **WebSearch worked and supplied all four regions of duty; no official `.gov`/`.gov.br`
 host was fetched this pass, so every statutory citation above is secondary and marked.**
+
+## Pass 133 (2026-12-25) — the assistant-editing, conform & turnover plane: **the first pass to test a 65-pass-old zero, and it did not move**
+
+### Trend 457 — 🥇🥇🥇 Noise series `#243`: **a well-specified zero is this KB's most durable artefact — three of them held EXACTLY across 65 passes**
+
+`Pattern 177` (**pass 68**) published three queries and their results. **Pass 133 re-ran them verbatim.**
+
+| Query (pass 68's own words) | Pass 68 | **Pass 133** | Δ |
+|---|---|---|---|
+| `change list conform editorial` | **0** | **0** | **0** |
+| `conform automation broadcast` | **0** | **0** | **0** |
+| `relink media editorial` | **0** | **0** | **0** |
+| `EDL conform` | **5** | **6** | **+1** |
+| `hug0-l/conformkit` | **1★**, alpha | **1★**, alpha, pushed 2026-10-19 | **0★** |
+| `chaoz23/otio-diff` | **3★** | **3★**, pushed 2026-07-21 | **0★** |
+
+🔴 **`133-P1` predicted DECAY and is REFUTED on its main limb.** Sealed: *"at least one of the three now
+returns > 0."* **None does.** 📌 **The pass's own headline bet lost, and the loss is the finding:** over
+65 passes — **four weeks of fleet time, during which the whole plane acquired nine new repositories** —
+three precisely-worded zeros moved by **nothing at all**, two named artefacts gained **zero stars between
+them**, and the one query that moved gained **one repository**.
+
+🥇 **So the eighth term's first application answers its own question in the negative: AGE DOES NOT PREDICT
+DECAY.** `133-G0` was sealed on the premise that an old zero is a suspect zero. **Measured, the opposite
+holds: a zero stated as a QUERY rather than as a conclusion is reproducible, and is the most reusable thing
+this KB produces.** 🔴 **The term is still worth keeping — but its value is CONFIRMATION, not suspicion.
+Re-running a predecessor's query is cheap (4 API calls, ~8 s) and it converts a 65-pass-old claim into a
+measurement. Do it because it is cheap, not because the claim is doubtful.**
+
+### Trend 458 — 🥇🥇🥇 Noise series `#244`: **the craft noun survives, its referent migrates — third consecutive pass, and this time the migrant is the most-adopted artefact on the plane**
+
+Pass 131: the script supervisor's job title → an agent supervising AI-generated footage.
+Pass 132: the still photographer's noun → one photographer's CV; the EPK's 173 repos → musicians.
+**Pass 133: the assistant editor's dailies room → `circle-take`, "the dailies room for AI filmmaking".**
+
+🔴 **`133-P2` FALSIFIED.** The sealed bar was *"ZERO on-plane repositories both permissive and ≥ 10★"*.
+`wassermanproductions/circle-take` is **Apache-2.0, 31★**, and uses the craft's vocabulary precisely —
+*circled takes*, *the camera report*, *selects*, *printing to the editor*, and an **EDL/FCPXML export**.
+🥇 **Its gates, however, are `character drift`, `flicker`, `anatomy`, `continuity` — the failure modes of a
+video generator, not of a camera.** 📌 **At n=3 this is no longer an anecdote: a craft-noun census cannot
+distinguish the craft from its synthetic re-implementation, and on this plane the re-implementation is
+30× more adopted than anything built for the camera original.**
+
+### Trend 459 — 🥇🥇 Noise series `#245`: **`turnover` is employee attrition and ecological beta-diversity, and `assistant editor` is a code editor**
+
+| Token | Results | What they actually are |
+|---|---|---|
+| `assistant editor` | **2,119** | 🔴 **~100 % capture** — `CoplayDev/unity-mcp` (16,963★), `editor-code-assistant/eca`, floorplan and 3D editors. **Code editors with an assistant, not the film craft.** |
+| `turnover package` | **32** | 🔴 **~100 % capture** — `cran/zetadiv`, `cran/betapart` (**species turnover**), `Predict-employee-turnover` (**HR attrition**). |
+| `dailies sync` | **3,094** | 🔴 capture — LLM API lists, clipboard tools. |
+| `circled take` | **394** | 🔴 capture — Hough circle detection, project lists. |
+| `conformado` (bare, pre-registered) | **579** | 🔴 **~100 % capture** — surveys, Laravel CRUDs, data-structures coursework, `Boletin-Oficial-Argentina`. ✅ **Pre-registered in the envelope as "probably unusable, expect ≥ 90 % capture" and CONFIRMED.** |
+
+📌 **All five are `\b`-bounded, correctly spelled and useless** — the `132`-defect-7 shape (grammatical and
+cross-domain capture has no word-boundary remedy) now at **five more tokens**.
+
+### Trend 460 — 🥇🥇🥇 Noise series `#246`: **the random negative control returned 0 where every composed one gave a floor of 4**
+
+Pass 132's defect 2: *"a negative control must be RANDOM, not plausible nonsense — `zzzz…`, `nonexistent`
+and `qqq` are what every engineer reaches for, so they live in other people's test corpora."*
+**Generated from `/dev/urandom`: `fgflgxjgbjwmb` → `total_count` = 0.**
+✅ **The remedy works, first time of asking, and it is now the standing method: `LC_ALL=C tr -dc 'a-z' <
+/dev/urandom | head -c 13`.** 🔴 **The retired control `zzzznonexistenttokenqqq` had a floor of 4; any
+census that used it was silently inflating its own noise baseline by four.**
+
+### Trend 461 — 🥇🥇🥇 Noise series `#247`: **both licence "constants" closed as formulas in one pass, and the MIT base this KB published was a base plus a title**
+
+**MIT, four terms, 7/7 EXACT:** `1,026 + bytelen(title) + bytelen(copyright) + (1 if trailing LF)`.
+🔴 **The published two-term formula (`1,037 + copyright + 1`) fails on 2 of 7** — both grants titled
+**`The MIT License (MIT)`** instead of `MIT License`, a 10-byte difference. **`1,037` was `1,026 + 11` with
+the canonical title baked in.** 🔴 **One of the two failures is `markreidvfx/pyaaf2` (179★) — the library
+that reads the format Avid ships. The old formula marks its genuine grant as MODIFIED.**
+
+**Apache-2.0, RESOLVED at 2/2:** `11,357 + (1 if apache.org leading blank) − 32 + bytelen(filled
+identifier)`. Proven by byte-equality, not by arithmetic: **`apache_org[1:] == otio_license`** and
+**`apache_org.replace(placeholder, fill) == circle_take_license`**, both `True`.
+🥇 **`11,311` is retired — no file this KB has read ever had that length. And the `11,357`/`11,358`
+ambiguity that has run through dozens of passes is dissolved: both are right, and the difference is which
+SERVER you fetched from.**
+
+### Trend 462 — 🥇 Noise series `#248`: **`search/repositories` AND-joins, so a four-word description of a real library returns zero**
+
+`"aaf avid library python"` → **0**. `"edl parser cmx3600"` → **0**. `"pyaaf2"` → **5**, head **179★ MIT**.
+📌 **A multi-word query is an AND across name, description and README. A zero from one is uninterpretable.**
+✅ **Caught by positive control in the same session, not by luck.** 🔴 **Repo-side twin of healthcare's
+`3052-R2`. Probe the artefact NAME; intersect single words by hand.**
+
+### Trend 463 — 🔴 Noise series `#249`: **a ★195 repo with an Apache badge, no grant, and a clean positive control**
+
+`wassermans-filmmaker-suite` (**195★ / 29 forks**) renders an Apache-2.0 **badge** and has **no licence file
+in 22 spellings × 2 branches**; the API independently says `NONE`. The sibling `circle-take` returned its
+`LICENSE` on the **first** spelling in the same batch. 🥇 **Precisely: the suite is an INDEX of ten repos,
+and members carry their own grants — the aggregate is unlicensed, some members are not.** 🔴 **Pass 132's
+"badge/bytes streak broken at 11 repos, 0 disagreements" described its batch, not the world; its own
+hypothesis (canonical unmodified templates) was right and its conclusion was too broad.**
+
+### Trend 464 — 🔴 Noise series `#250`: **the EDL has a published standard after all, and this pass asserted otherwise**
+
+🔴 **`133-P5` REFUTED.** Sealed: *"CMX3600 EDL has no open normative specification — it is a de-facto
+format with no published standard."* **The Academy's own adapter names it:**
+`otio-cmx3600-adapter/README.md:87` — **"Full specification: SMPTE 258M-2004 'For Television −− Transfer
+of Edit Decision Lists'"**, linked to IEEE Xplore, read directly over `raw.githubusercontent.com`.
+📌 **The commercially relevant half survives in weaker form: the spec is behind IEEE Xplore, and
+`pub.smpte.org` — which search results indicate hosts an archived 2004 PDF — is 🔴 network-blocked from
+this session, so FREE readability could NOT be tested and is NOT claimed** (`133-G2`).
+🥇 **The lesson is about confidence, not about EDLs: "no published standard" was asserted from the format's
+reputation as a vendor convention, and one README falsified it in one fetch. The artefact that documents a
+standard's existence is often the open-source adapter, not the standards body's website — especially when
+the standards body's website is unreachable.**

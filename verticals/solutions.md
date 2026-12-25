@@ -6777,3 +6777,33 @@ deployable approval desk today — copyleft at the platform layer and permissive
 and the captioning layer. 🔴 **The copyleft sits in the part a client HOSTS rather than the part Globant
 SHIPS, which is the only reason this is a recommendation and not a dead end.** Wiring in
 `compose/patterns.md`.
+
+## Pass 133 (2026-12-25) — platforms for the assistant-editing, conform & turnover plane: **there is no Odoo here either, and the nearest thing to one is a vendor mirror that grants nothing**
+
+Pass 132 found a genuine platform tier (DAMs) and reported every one of them copyleft or unlicensed.
+**This plane is worse: the platform tier is a PROPRIETARY product with an open plug-in surface.**
+
+| Platform | Repo / home | Licence | ★ | What it is on this plane |
+|---|---|---|---|---|
+| 🔴 **Autodesk Flow Production Tracking** (ex-ShotGrid) | [fajarngo/autodesk-flow-production-tracking](https://github.com/fajarngo/autodesk-flow-production-tracking) (third-party mirror) | 🔴 **NOASSERTION** | 380 | the de-facto production tracker of the industry — **proprietary, subscription, and the 380★ repository is not Autodesk's** |
+| **ShotGrid Toolkit apps** | [shotgunsoftware/tk-shotgun](https://github.com/shotgunsoftware/tk-shotgun) *(+ `-folders`, `-launchfolder`, `-launchpublish`)* | 🔴 **NOASSERTION** | 13 / 5 / 4 / 3 | the vendor's own plug-in layer: **open source code, no SPDX grant** |
+| **Kitsu** (CGWire) | `cgwire/zou` · `cgwire/kitsu` | 🔴 **AGPL-3.0** | — | the one genuinely open production tracker; ⛔ **AGPL makes it unusable as an embedded component in client work** |
+| **Kitsu integrations** | [EstienneG/kitsu-mcp](https://github.com/EstienneG/kitsu-mcp) · [huikku/tracker-mcp-hub](https://github.com/huikku/tracker-mcp-hub) | ✅ **MIT** | 3 · 4 | 🥇 **the agent bridge onto the tracker exists and is permissive — it is the AGPL core underneath it that is the problem** |
+
+### 🥇 `133-R5` — the platform question on this plane has a different shape, and it is better news than it looks
+
+📌 **Every previous craft plane asked "is there an Odoo?" and answered no. This plane should not ask it.**
+The assistant editor's "platform" is **the NLE** — Avid Media Composer, Premiere, Resolve — and all three
+are proprietary and are not going to be replaced. **What matters commercially is not an open platform but
+an open INTERCHANGE, and that exists and is permissive: OTIO (Apache-2.0, 2,185★, Academy-governed) plus
+`pyaaf2` (MIT) plus the adapter set.**
+
+🥇 **So the Globant-relevant reading inverts the usual one.** On pass 132's plane the business layer was
+copyleft and therefore closed. **Here the business layer is proprietary and therefore irrelevant — you do
+not replace the NLE, you sit beside it and read its files.** 🔴 **And the file-reading layer has no
+copyleft problem at all: Apache-2.0 and MIT throughout.** 📌 **This is the cleanest licence posture of any
+craft plane in the last eight, and it is a consequence of the Academy Software Foundation existing.**
+
+🔴 **The one real platform risk is maintenance, not licence:** `pyaaf2` (the AAF layer, 179★) last pushed
+**2024-11-25**, `otio-avb-adapter` (the Avid-bin layer) last pushed **2022-07-10**. **The formats Avid
+actually ships are read by two libraries that nobody has touched in two years.**

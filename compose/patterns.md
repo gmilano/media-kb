@@ -19263,3 +19263,129 @@ nouns' "content lines" on this plane were a single line — pass 131's own shelf
 **Acceptance criterion:** pass 133 runs all seven and still finds a term missing — **in which case an
 eighth exists and it is probably TEMPORAL, because terms 6 and 7 are both really about a predecessor's
 text rather than about the plane.**
+
+## P68 — The licence law, closed on BOTH licences, with the probe that proves it (Global; method, and it replaces the two-term MIT formula outright)
+
+**Replaces `P63`/`P66`'s MIT arithmetic. Run `compose/code/p133-turnover-gate/licence_law.py` — it is 40
+lines and needs no API key.**
+
+```
+MIT_bytes      = 1026 + len(title_line) + len(copyright_line) + (1 if ends_with_LF else 0)      # 7/7 exact
+Apache2_bytes  = 11357 + leading_blank + (len(filled_identifier) - 32)                           # 2/2 exact
+```
+
+**Why the MIT version was wrong for five passes.** `1,037` is `1,026 + len("MIT License")`. The canonical
+title was baked into the "base", so the formula held until a grant used **`The MIT License (MIT)`** (21 B)
+— which **`markreidvfx/pyaaf2` (179★) and `simonh10/python-edl` (102★) both do.** 🔴 **The two-term formula
+reports both genuine grants as modified.**
+
+**Why Apache-2.0 looked unresolved.** Pass 132 compared an observed **11,358** against a published base of
+**11,311** and recorded a 47-byte mystery. **11,358 is simply apache.org's own serving of the canonical
+11,357 with one leading blank line.** ✅ Proven by `apache_org[1:] == github_template`.
+
+**Operational rules.**
+
+1. **Fold whitespace before matching the grant verb** (`tr -s '[:space:]' ' '`) — the GitHub template wraps
+   between `to deal` and `in the Software` at column 76 (healthcare `3052-R4`: a line-based grep deletes
+   genuine MIT grants).
+2. **Probe 22 spellings × 2 branches**, and `raw.githubusercontent.com` is **case-sensitive** (`48-L3`).
+3. **Gate every fetch on `%{http_code}`** — a 404 body is plausible bytes and `test -s` cannot tell.
+4. **Always run a positive control in the same batch.** This pass's `133-R2` finding (a ★195 repo with an
+   Apache badge and no grant) is only publishable because the sibling repo returned its `LICENSE` on the
+   first spelling in the same run.
+5. **A byte count is not an identity test.** It is a test of the title, the holder and the terminator.
+   **Never equality-test against a remembered constant; compute the formula.**
+
+---
+
+## Pattern 360 — The turnover gate: emit a per-department change list from two timelines (**the gap `Pattern 177` named in pass 68, still open at pass 133 — measured, not assumed**)
+
+**The measurement, re-run verbatim 65 passes later and unchanged:** `change list conform editorial` **0**,
+`conform automation broadcast` **0**, `relink media editorial` **0**, `timeline diff departments` **0**,
+`otio change list` **0**, `vfx pull list generator` **0**, `change list vfx pull` **0**. **Seven queries,
+seven zeros.** `chaoz23/otio-diff` is **still 3★**.
+
+**What exists now that did not in pass 68** — and it matters, because it changes the build:
+
+- [jdel0nAY/vfx-conform-manager](https://github.com/jdel0nAY/vfx-conform-manager) (**MIT**, pushed
+  **2026-12-25**): *"Any edit in (EDL, XML, AAF, OTIO), checked and relinked, then rebuilt in After Effects
+  or written out as a clean conform package."* **This is step 1 and step 2 already written.**
+- [tianchaodaxing-beep/pandao-caption-conform](https://github.com/tianchaodaxing-beep/pandao-caption-conform)
+  (**MIT**): *"Move reviewed SRT captions through a revised edit using old and new EDLs."* 🥇 **Proof the
+  per-department case is tractable — and the reference implementation for department #1.**
+- [KanadeK/reel-ambiguity](https://github.com/KanadeK/reel-ambiguity) (🔴 **NOASSERTION**): CMX3600
+  preflight for **reel collisions, source-timecode ambiguity and missing handles**. ⛔ **Do not vendor it —
+  reimplement the checks; they are the right checks.**
+
+**Wiring.**
+
+1. **Ingest both cuts** — previous locked and new — as `.otio` via
+   [otio-aaf-adapter](https://github.com/OpenTimelineIO/otio-aaf-adapter) (Apache-2.0) from Avid, or
+   [otio-cmx3600-adapter](https://github.com/OpenTimelineIO/otio-cmx3600-adapter) (Apache-2.0) from an EDL.
+   **Read AAF with [pyaaf2](https://github.com/markreidvfx/pyaaf2) (MIT) when the adapter chokes** — ⚠️ and
+   pin it, because it has not been pushed since 2024-11-25.
+2. **Preflight before diffing**, reimplementing `reel-ambiguity`'s three checks: reel collisions, ambiguous
+   source timecode, missing handles. **A diff of two bad conforms is noise.**
+3. **Diff** with [chaoz23/otio-diff](https://github.com/chaoz23/otio-diff) (Apache-2.0): clips added,
+   removed, retimed, moved.
+4. 🥇 **The gap, and the whole product: key the diff BY DEPARTMENT.** VFX wants shots whose handles moved;
+   sound wants cut points within its reels; music wants timings against cues; localisation wants the
+   caption cut points — **which `pandao-caption-conform` (MIT) already emits, so take it as the template
+   and generalise its output shape to the other four departments.**
+5. **Verify timecode arithmetic** with [vtc-py](https://github.com/opencinemac/vtc-py) (MIT). **Never
+   hand-roll drop-frame.**
+6. **Render per-department reference media** through MLT (LGPL-2.1) or an LGPL FFmpeg build — **link, do
+   not fork.**
+7. **Persist every change list as an immutable record.** 🥇 **This is the deliverable in three regions out
+   of four**: the IATSE consultation right has content only if there is a record; Mexico's **EFICA**
+   requires evidence of where post work happened; a DPP/Netflix delivery spec is a conformance claim that
+   someone must be able to re-check.
+
+**Licence posture.** Apache-2.0 / MIT throughout, LGPL by linking only. ✅ **The cleanest of any craft plane
+in the last eight passes** — a direct consequence of the Academy Software Foundation holding OTIO.
+
+⛔ **Do not reach for** `buberlo/aaf-gate` on an AAF search (policy gate, not Advanced Authoring Format —
+carried from pass 68 and still true), `Martinsos/edlib` (613★ — **sequence alignment**, not edit decision
+lists), or anything matching `turnover` (species turnover and HR attrition).
+
+---
+
+## Pattern 361 — The APAC assembly-bay offer, now with the measurement behind it (**the only region on this plane with an obvious paying counterparty and zero competing open tools**)
+
+**The two halves, both measured this pass:** `conform editorial india` → **0**,
+`post production pipeline conform` → **0**, `编辑 conform 剪辑` → **0** — **no APAC-owned permissive
+on-plane repository at any star count** — while the labour is concentrated in exactly this region
+(**Prime Focus**, Mumbai; **Prasad Corporation**, Chennai; **FutureWorks**, Mumbai; **DNEG** has acquired
+Indian facilities). ⚠️ Trade-directory sourcing; 🔴 **the "$2.2 B by 2026" and "70 % international revenue"
+figures are vendor-marketing attributions to IBEF and must not be quoted — `Pattern 178`'s refusal of the
+incompatible series stands.**
+
+**The offer.** Wrap `Pattern 360` as a service a post house runs on its own hardware: **turnover packages
+out, change lists per department, conform preflight, and an audit log** — priced against assistant-editor
+hours, which is a number the counterparty already knows.
+
+🔴 **Name the ethical exposure in the proposal, do not bury it.** APAC is the region where the IATSE
+consultation right does not reach. **That is simultaneously why the offer is commercially easy and why it
+should ship with the audit log switched on by default** — the record is what makes displaced work
+reviewable rather than invisible.
+
+---
+
+## Pattern 362 — The EFICA evidence pack (LATAM; **the one region whose instrument is fiscal, and the only craft plane where a conform log is a TAX document**)
+
+**The instrument.** Mexico's **EFICA** — presidential decree **published 2026-02-16**, guidelines
+**2026-03-30** — gives a **transferable income-tax credit of up to 30 %** of eligible cost and **names
+post-production and final delivery as eligible stages**. ⚠️ Secondary sourcing for the parameters: a
+**MXN 40 M per-project cap**, a **MXN 5 M threshold for VFX/post processes**, **≥ 70 % of budget spent in
+Mexico**, and **certificates filed BEFORE the process commences**.
+
+**Why this plane answers it.** A conform/turnover log already records, per operation: which asset, which
+version, which operator, on which machine, at what time. **EFICA asks where the post work happened and what
+it cost. That is the same record, viewed from the tax side.**
+
+**Wiring.** `Pattern 360`'s step 7 log → a per-project ledger keyed by process and spend → an export shaped
+to the certificate. **Build nothing new: it is a report over the audit trail.**
+
+🔴 **Do not sell this in Brazil without resolving `133-G4` first.** Sources conflict on whether a federal
+incentive exists at all (a federal guide describes Rouanet-Law financing; a training-centre source says
+only Rio de Janeiro and São Paulo have programmes). **Unresolved this pass.**

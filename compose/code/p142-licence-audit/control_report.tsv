@@ -1,0 +1,8 @@
+repo	path	bytes	primary	declared_multi	families	components	gpl_mention_only	verdict
+opencats/OpenCATS	master/LICENSE.md	43229	AGPL-3.0	YES	mpl,cats,agpl	0	YES	COMPOSITE
+SonyResearch/Woosh	-	NA	NOT_FOUND	-	-	-	-	UNREAD
+ChurchCRM/CRM	master/LICENSE	1076	MIT	no	mit	0	no	single
+OpenMontageInc/OpenMontage	main/LICENSE	34523	AGPL-3.0	no	agpl,gpl	0	no	COMPOSITE
+Anjok07/ultimatevocalremovergui	master/LICENSE	1896	MIT	no	mit	0	no	single
+Michael2701/FilmCrewCodex	main/LICENSE	11358	Apache-2.0	no	apache	0	no	single
+contentauth/c2pa-rs	-	NA	NOT_FOUND	-	-	-	-	UNREAD

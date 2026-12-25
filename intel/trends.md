@@ -16775,3 +16775,96 @@ overwritten by other industries' runners in between.**
 the RECORD.** Published from `max(local)+1`; this pass took **`#296`–`#302`** and writes **302**
 to the field in the knowledge that it will probably be clobbered again. 🔴 **`noise_series_next`
 belongs to other runners and was NOT touched — thirteenth consecutive pass.** **`141-P11` HIT.**
+
+---
+
+## Pass 142 (2026-12-25) — trends of the EVIDENCE-EXPORT pass
+
+Noise series continued from the **local maximum read in these files** (`#302`), not from
+`rotation.json`'s `media` field. This pass publishes **`#303`–`#310`** as **Trends 520–527**.
+
+### Trend 520 (`#303`) — 🥇🥇🥇 **The most-adopted permissive code on the provenance plane exists to DESTROY provenance, by 66×**
+
+A `c2pa` census on 2026-12-25 returns **1,624 repositories**. Top two by stars:
+`guillaumemeyer/watermarks-remover` (**MIT, 1,089 B, 31,156★**, pushed 2026-12-24) and
+`wiltodelta/remove-ai-watermarks` (**Apache-2.0, 11,946 B, 6,855★**, same push date). The standard's
+own reference implementation, `contentauth/c2pa-rs`, sits at **470★**. **66:1.** Both removers are
+permissive — a studio *can* build on them, which is not the same as should. Independently
+corroborated from the demand side: a **July 2026** report on newsroom C2PA pilots records photo
+software **stripping the manifest**, with the newsroom pressing the vendor for a patch. 🔴 **The
+plane's engineering problem is not signing. It is that the signature does not survive the
+pipeline.** `Pattern 404`.
+
+### Trend 521 (`#304`) — 🥇🥇🥇 **There is no C2PA consent assertion. This KB told three passes to speak one**
+
+`Pattern 392` step 6 (pass 140) specified that the voucher of record must speak *"C2PA's
+vocabulary"* for consent. Probed by existence this pass: `creator-assertions/consent-assertion`,
+`cawg-consent-assertion`, `cawg-consent` and `specifications` are **all absent**. The DIF **Consent
+Task Force** exists; **a published consent-assertion specification does not.** What CAWG publishes
+is the training-and-data-mining assertion, whose complete vocabulary is **four terms** —
+`cawg.data_mining`, `cawg.ai_inference`, `cawg.ai_training`, `cawg.ai_generative_training` — each
+taking `allowed` / `notAllowed` / `constrained`. **All four are about TRAINING.** No term for
+likeness, voice, replica or notice. 🔴 **A background performer's `replica:none` has nowhere to go
+in the vocabulary this KB named**, and the CDDL's `* tstr => any` extension point means adding one
+is, by definition, inventing one.
+
+### Trend 522 (`#305`) — **A 0★ repository by one author models performer consent better than the standards body does**
+
+`fcc.consent_request@1` (`Michael2701/FilmCrewCodex`, **Apache-2.0, 11,358 B canonical,
+`VERSION` 0.10.0**) defines, as JSON Schema with 18 required terms: `likeness_kinds` (face, body,
+**voice**, name, **signature-performance**), `alteration_types` (including **`new-performance`**,
+**`unperformed-dialogue`**, **`dubbing-synthetic-voice`**, `age-change`), `replica_assets[].kind`
+(including **`scan`**, `voice-model`, `embedding`, `fine-tuned-weights`), `post_mortem`, `training`,
+`territories`, and a **required `revocation` object**. **This KB mentioned the repository five times
+across three passes and had never read it.** `Pattern 407`.
+
+### Trend 523 (`#306`) — 🥇 **A schema that validates is not a consent that holds: 3 values of 23 came from the database**
+
+The voucher row rendered into `fcc.consent_request@1` and **validated on the first attempt with zero
+invented terms**. Then the mapper was made to label each value's provenance, and the result inverted
+the reading: **3 from-db, 11 derived from one string, 9 not available in the record at all.** Two of
+the nine defaulted to the **widest** available value (`territories: ["worldwide"]`, `valid_until` one
+year out) and **`revocation` is schema-required with no column anywhere in ChurchCRM**. 🔴 **The
+useful artefact was not the validation; it was the three-way provenance count.** `Pattern 405`.
+
+### Trend 524 (`#307`) — **Pass 141's channel prediction is REFUTED, and the defect runs the other way: `search/*` under-reports by whole organisations**
+
+Pass 141 pre-registered *"≥1 in 20 `search/repositories` results cannot be confirmed by `ls-remote` +
+raw GET"*. Measured: **20/20 confirmed by `ls-remote`, 20/20 returned HTTP 200 on a raw GET.**
+Refuted. But `search/repositories?q=user:creator-assertions` returns `total_count` = **3** where
+`ls-remote` confirms **at least 5** — and 🔴 **the three it cannot see are the three specification
+repositories.** The two it lists are the website and a UI theme. **Fifth consecutive pass in which a
+zero turned out to be a property of the channel.** `Pattern 406`.
+
+### Trend 525 (`#308`) — 🥇 **"A mention is not a grant" is not a fact about MPL. It is a fact about every copyleft licence with a compatibility clause**
+
+`141-R1` recorded that MPL-2.0 §3.3 *names* the GPL, which made this KB's instrument report
+OpenCATS as GPL. Pass 142 fixed that case and, in doing so, found **the identical defect in two
+families nobody had checked**: **GPL-3.0 §13 names the Affero GPL**, so every GPL-3.0 file scored
+**AGPL-3.0** (caught on `aloth/origin-lens`, first line `GNU GENERAL PUBLIC LICENSE Version 3`), and
+**the AGPL's own text contains the string `GNU GENERAL PUBLIC LICENSE`**, so every single-licence
+AGPL repo scored **COMPOSITE** — inflating the exact rate the audit exists to measure. 🔴 **Six
+defects across three instrument versions in one pass; four were invisible on the happy path and
+immediate under a control.** The general fix replaced all six: **decide the family from the TITLE
+LINE and tie-break on bytes** (GPL-3.0 = 35,149 B; AGPL-3.0 = 34,523 B). `Pattern 408`.
+
+### Trend 526 (`#309`) — **MIT-0 is MIT with its one obligation deleted, and this KB reported it as MIT**
+
+`aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws` carries **946 B**
+beginning `MIT No Attribution`. It keeps MIT's granting verb — *"to deal in the Software without
+restriction"* — and **drops the `above copyright notice … shall be included` clause**, the only duty
+MIT imposes. A matcher keyed on the verb cannot tell them apart. 🔴 **The error direction is "safe"
+(a client told to attribute when they need not), which is precisely why it survived: a conservative
+wrong answer raises no complaint.** Detected in v5 by **what is missing**, not by what is present.
+And the **MIT byte formula `1,057 + len(copyright holder)`**, inherited from the fleet, verified
+**4 of 5** on this pass's corpus — one off by a single byte.
+
+### Trend 527 (`#310`) — **`rotation.json`'s media counter reads STALE for the ELEVENTH consecutive pass**
+
+The field `noise_series_by_industry.media` reads **198**. The local maximum read out of these
+content files at the start of this pass was **`#302`** — **104 behind**. Corrections written by
+passes 138 (→283), 139 (→288), 140 (→295) and 141 (→302) have **all** been clobbered by other
+industries' runners. **Settled policy, unchanged and now eleventh-pass confirmed: the file is the
+RACE, the repository is the RECORD.** Published from `max(local)+1`; this pass took **`#303`–`#310`**
+and writes **310** to the field in the knowledge that it will probably be clobbered again.
+🔴 **`noise_series_next` belongs to other runners and was NOT touched — fourteenth consecutive pass.**

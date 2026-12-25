@@ -9,6 +9,45 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 142) — 🥇🥇🥇 **the trending channel on this plane is ranked by its own opposite: the two most-starred permissive repositories matching `c2pa` are watermark REMOVERS, at 31,156★ and 6,855★ against the reference implementation's 470★**
+
+**This pass censused the agent layer for the first time in two passes**, because `Pattern 392`
+step 6 could not be built without knowing what is on the provenance plane. What the census returned
+is an inversion, not a ranking.
+
+| Repo | Licence (read, bytes) | Stars | Last push | What it is |
+|---|---|---|---|---|
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | MIT (1,089 B) | **31,156** | 2026-12-24 | removes visible watermarks |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | Apache-2.0 (11,946 B) | **6,855** | 2026-12-24 | removes AI-generated markers |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **Apache-2.0 + MIT, 2 files** (12,418 B) | **470** | 2026-12-24 | **the C2PA reference implementation** |
+
+🔴 **66:1 in favour of removal, both removers permissive, both pushed the day before this pass.**
+And `c2pa-rs` is the repo whose GitHub badge reads `NOASSERTION` — **not because its licence is
+unclear but because it is dual-licensed in the Rust convention**, which a one-filename probe cannot
+see (`Pattern 407`).
+
+**New this week on the plane, verified by three channels (existence, raw GET, licence bytes):**
+`provemark/content-credentials` (MIT, 1,073 B, 5★, pushed 2026-12-24) ·
+`CreativeMayhemLtd/provcheck` (Apache-2.0, 11,286 B, 13★, 2026-12-23) ·
+`c2pa-design/c2pa-check` (Apache-2.0 **+ a second licence file**, 10,791 B, 2★, 2026-12-21) ·
+`swetechinc/provenancepath` (Apache-2.0, 11,357 B, 1★, 2026-12-24) ·
+`richardwooding/c2pa` (MIT, 1,072 B, 1★, 2026-12-24) ·
+`thecont1/c2pa-viewer` (Apache-2.0 but **4,327 B — the appendix is missing**, 1★, 2026-12-21) ·
+`dualeai/c2patxt` (Apache-2.0, 11,339 B, 6★, 2026-12-22).
+
+🔴 **The whole on-plane tier above the removers is 1★–18★.** The plane has a reference
+implementation, a crowd of week-old wrappers, and nothing in between.
+
+**Two MCP servers exist and are the only agent-shaped entries:** `harelrech/c2pa-mcp` (Apache-2.0
+**+ second file**, 2★) and `msmenzyk/mtl-c2pa-mcp` (MIT, 1,070 B, 3★, last push **2026-05-29**).
+
+🔴 **What the trending channel could NOT see:** `search/repositories` for
+`user:creator-assertions` returns **3** repositories; `git ls-remote` confirms **at least 5**, and
+the three it hides are **the specification repositories that carry the vocabulary** (`Pattern 406`).
+**A trending list is a ranking of what the index holds, and this index does not hold the standard.**
+
+---
+
 ## 2026-12-25 (pass 141) — 🥇🥇🥇 **the trending channel named the right repositories and not one licence, and the licence is the entire commercial answer: the most-starred agentic video system of 2026 is AGPL-3.0 and the second is Apache-2.0**
 
 **This pass did not census the agent layer** — it took the pass-140 shelf's debt 1 (*BUILD

@@ -20560,3 +20560,205 @@ primary text.
    **Probe `search/code` for the instrument's identifier before declaring it unreachable.**
 4. 🔴 **Say which hosts were probed.** An unprobed host recorded as unreachable is the same
    manufactured absence as a one-filename licence probe (`Pattern 395` step 4).
+
+---
+
+## Pattern 404 — Build the verifier, and assume the mark will be absent
+
+**When:** a client wants Content Credentials / C2PA provenance in a media pipeline.
+
+**The measurement that drives this pattern.** A `c2pa` census on 2026-12-25 returned **1,624
+repositories**. Sorted by stars, the top two are
+[`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover)
+(**MIT, 1,089 B, 31,156★**, pushed 2026-12-24) and
+[`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks)
+(**Apache-2.0, 11,946 B, 6,855★**, pushed 2026-12-24). The reference implementation,
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs), sits at **470★**. **66× in favour
+of removal, and both removers are permissive and actively pushed.** Independently, a July 2026
+newsroom report records ordinary photo-ingest software **stripping the manifest** and the newsroom
+having to press the vendor for a patch.
+
+**The recipe.**
+
+1. **Never make a pipeline step conditional on a manifest being present.** Absence is the modal case
+   and is not evidence of tampering.
+2. Treat the manifest as **one input among several**, ranked: embedded manifest → sidecar →
+   **your own detached signature over a canonical serialisation** → nothing.
+3. Ship step 3 **yourself**, because it is the only one you control.
+   `compose/code/p142-evidence-export/export_evidence.py` is 291 lines and does it in Ed25519 over
+   `json.dumps(sort_keys=True, separators=(",",":"))`.
+4. Vendor a **reader** (`Security4Media/c2pa-video-player`, Apache-2.0, 11,357 B, for playback;
+   `vbel254/credentio-local-checker`, MIT, 1,093 B, for offline checks) rather than writing one.
+5. 🔴 **Price the removal tools into the engagement.** A client asking for provenance is, in adoption
+   terms, outnumbered 66 to 1 by the people removing it. Say so at the start, not at the review.
+
+---
+
+## Pattern 405 — A schema that validates is not a consent that holds: count the value's PROVENANCE, not the document's validity
+
+**When:** mapping an existing operational record into a published consent or provenance vocabulary.
+
+**What happened.** The pass-141 voucher row was rendered into `fcc.consent_request@1` (Apache-2.0,
+vendored and read by bytes). It **validated on the first attempt with zero invented terms**. That
+result is almost meaningless on its own, and the instrument only became useful once it was made to
+**label where each value came from**:
+
+| Provenance | Count of 23 |
+|---|---|
+| Read from the database | **3** |
+| Derived from the single string `replica:none; stills:promo_only` | 11 |
+| 🔴 **Not available in the record at all** | **9** |
+
+**Two of the nine defaulted to the widest available reading** — `territories: ["worldwide"]` and
+`valid_until` one year out — and **`revocation` is required by the schema and has no column
+anywhere in the base**.
+
+**The recipe.**
+
+1. Before mapping, enumerate the **required** terms of the target schema. (`fcc.consent_request@1`:
+   18 of 24.)
+2. For every field you write, record one of three provenances: `from-db`, `derived`,
+   `NOT-IN-RECORD`. Make the mapper carry it; do not reconstruct it afterwards.
+3. **Validate, then print the three counts.** A validation pass with 9 `NOT-IN-RECORD` values is a
+   *gap report*, not a certificate.
+4. 🔴 **Flag every `NOT-IN-RECORD` value that defaults WIDE** (`worldwide`, `*`, `any`, a long
+   expiry). Those are the ones that will be read as permissions later.
+5. If a **required** term has no column, that is the product boundary — say it in those words.
+   `revocation` was this build's boundary and it is the right one: it is the field a performer
+   exercises.
+
+---
+
+## Pattern 406 — Probe by EXISTENCE before concluding a layer is empty: `search/*` under-reports by whole organisations
+
+**When:** a census returns a small number and you are about to record a gap.
+
+**What happened, and it inverts pass 141's own prediction.** Pass 141 pre-registered that
+*"≥1 in 20 `search/repositories` results cannot be confirmed by `ls-remote` + raw GET"* — that search
+**over**-reports. Measured this pass on 20 results: **20 of 20 confirmed by `ls-remote`, and 20 of
+20 returned HTTP 200 on a raw README GET.** The prediction is refuted.
+
+**The real defect runs the other way.** `search/repositories?q=user:creator-assertions` returns
+`total_count` = **3**. `git ls-remote` confirms **at least 5**, and the two search *does* list are
+the website and the UI theme. 🔴 **The three it hides are the three specification repositories — the
+only machine-readable consent vocabulary CAWG publishes.**
+
+**The recipe.**
+
+1. When a census of an org, topic or noun returns a suspiciously round, small number, **do not
+   record a gap yet**.
+2. Build a **candidate name list** from any secondary source (a docs site, a spec index, a blog) and
+   probe each with `git ls-remote https://github.com/<o>/<r>` — it is one request, needs no API
+   scope, and answers EXISTS/absent unambiguously.
+3. Report both channels side by side. A row that `ls-remote` confirms and `search` cannot see is a
+   **finding about the channel**, not about the layer.
+4. 🔴 **The two channels have different scopes in this environment and that is the cause:**
+   `search/*` reaches any public repository; `gh api repos/{owner}/{repo}` is **refused** outside the
+   session's configured set. Neither alone is a census. State which one produced each number.
+5. Corollary for this KB's own history: every "the layer is empty" finding produced from
+   `search/repositories` alone carries this risk, and **four consecutive passes have now found the
+   zero to be an artefact of the channel.**
+
+---
+
+## Pattern 407 — Read the licence FILE of the thing you are vendoring, including its filename
+
+**When:** you are about to tell a client that a dependency is "Apache-2.0 and vendorable".
+
+**What happened.** `Pattern 392` step 6 instructed three passes to speak *"C2PA's vocabulary via
+`FilmCrewCodex`'s `fcc-provenance-consent` (Apache-2.0, vendorable)"*. Read by bytes this pass:
+
+- `Michael2701/FilmCrewCodex` → `LICENSE` **11,358 B, canonical Apache-2.0**, `NOTICE` present.
+  **Correct.**
+- The three CAWG specification repos → `LICENSE` **404s on both branches**; **`license.md`**
+  answers at **880 B, byte-identical across all three** (`md5 24e6ea6c…`), and it reads:
+  *"Specifications in this repository are subject to the **W3C Patent Policy (2004)**… If source
+  code is included… that code is subject to the **Apache 2.0 license**… In the case of any conflict…
+  **the terms of the W3C Patent Policy (2004) shall apply.**"*
+- 🔴 **And there is no consent specification in that org at all** (`Pattern 406`'s probe).
+
+**So the sentence was wrong in three independent ways at once:** the vocabulary named does not
+exist, the repos that do exist are not Apache-2.0 for their normative text, and the filename a
+one-shot probe would use returns 404.
+
+**The recipe.**
+
+1. Probe a **name set**, not a name: `LICENSE LICENSE.md LICENSE.txt LICENCE license.md LICENSE-MIT
+   LICENSE-APACHE LICENSE.MIT COPYING NOTICE`. **Keep every file that answers** — two files *is* the
+   finding (`contentauth/c2pa-rs` and `SonyResearch/Woosh` are both dual-licensed this way, and the
+   GitHub API reports `NOASSERTION` for the first precisely because of it).
+2. Read **line 1** before counting licence-family headers (`Pattern 395`).
+3. For a **specification** repository, ask separately what covers the **text** and what covers the
+   **sample code**. A W3C Patent Policy grant is a patent commitment, **not** a copyright licence to
+   redistribute the prose.
+4. 🔴 **Never carry a licence claim forward from a previous pass's prose.** Four of this KB's
+   licence corrections have now come from re-reading a file it had already cited.
+
+---
+
+## Pattern 408 — A MENTION is not a GRANT, in EVERY copyleft family — fix it once, not one family per pass
+
+**When:** classifying a licence file by matching licence-family names in its text.
+
+**The history, because the repetition is the point.** `141-R1` recorded that this KB's instrument
+reported OpenCATS's primary licence as **GPL**, because **MPL-2.0 §3.3** *names* the GNU GPL as a
+Secondary License. Pass 142 set out to fix that one case. In doing so it broke, and then found, two
+more instances of **the same defect in licence families nobody had checked**:
+
+| Version | Defect | Evidence |
+|---|---|---|
+| v3 | The MPL fix re-tested only the **plain** GPL after stripping §3.3. MPL §3.3 also names the **LGPL** and the **AGPL**, so OpenCATS came back **AGPL-3.0** — worse than the GPL it replaced. | `control_report.tsv` |
+| v3 | 🔴 **Every single-licence AGPL repository was scored COMPOSITE**, because the AGPL's own text contains the string `GNU GENERAL PUBLIC LICENSE`. **This inflates the composite rate the audit exists to measure.** | `OpenMontageInc/OpenMontage`, 34,523 B |
+| v3 | 🔴 **The probe manufactured two absences.** `contentauth/c2pa-rs` — the reference implementation of the standard — came back `NOT_FOUND` because the Rust convention splits a dual licence into `LICENSE-MIT` + `LICENSE-APACHE`. | `control_report.tsv` |
+| v4 | `at your option` was in the declared-multi pattern and matched the GPL family's own **version**-choice clause. A choice of VERSION is not a choice of LICENCE. | OpenMontage control |
+| v4 | 🔴 **Every GPL-3.0 file was scored AGPL-3.0**, because **GPL-3.0 §13** names the Affero GPL. | `aloth/origin-lens`, first line `GNU GENERAL PUBLIC LICENSE Version 3` |
+| v4 | 🔴 **MIT-0 reported as MIT.** `MIT No Attribution` (946 B) keeps MIT's granting verb and **drops the one obligation MIT imposes**. | `aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws` |
+
+**The recipe, and it is short because the general rule replaces six patches.**
+
+1. **Decide the copyleft family from the TITLE LINE** — the first line containing a letter — not from
+   anywhere in the body. Every GPL-family licence contains a compatibility clause naming its
+   siblings.
+2. **Use the byte count as the tie-breaker, because the canonical texts differ:** GPL-3.0 =
+   **35,149 B**, AGPL-3.0 = **34,523 B**, Apache-2.0 = **11,357–11,358 B**, MIT = **1,057 + len(copyright
+   holder)** (verified 4 of 5 this pass, one off by 1 B), MIT-0 = **946 B**.
+3. **Detect MIT-0 by what is MISSING:** MIT's verb present **and** `above copyright notice` absent.
+4. `tr -s '[:space:]' ' '` before matching anything (`3052-R4`) — the GitHub template breaks MIT's
+   granting verb at column 76.
+5. 🔴 **Run a positive AND a negative control every time.** Four of the six defects above were
+   invisible on the happy path and immediate under a control. A classifier that cannot be made to
+   answer wrongly has not been tested.
+
+---
+
+## Pattern 409 — Express a bargained duty as a SQL assertion, and make it FAIL before you trust it
+
+**When:** a client's obligation is a clause in a collective agreement or statute and they want it
+enforced in a system rather than in a checklist.
+
+**What happened.** `Pattern 400` named three duties North America actually bargained on the
+background-artistry plane: **48-hour scan notice**, **specific consent scope**, and **a replica may
+not be used to avoid the bargained coverage numbers**. All three were expressed as SQL over the
+pass-141 schema plus **one** added column, `vasg_ScanNoticeAt`, and run:
+`compose/code/p142-evidence-export/clause_assertions.sql`.
+
+🔴 **The first version of duty D3 asserted the wrong direction.** It tested
+`(engaged + replicated) <= vreq_MinCount` and returned **PASS** for a row with **one** engagement
+against a bargained minimum of **120** — it rewarded exactly the under-hiring the clause exists to
+prevent. **It passed on the happy path and failed the instant a negative control booked a replica.**
+
+**The recipe.**
+
+1. Write each duty as a query returning exactly **two** columns: a verdict and a **detail string that
+   shows the numbers**. `'PASS'` with no numbers behind it is unauditable.
+2. Allow **three** verdicts, not two: `PASS`, `FAIL`, and **`NOT-ENGAGED`**. A duty that never fired
+   is not a duty that was met, and collapsing the two is how a compliance dashboard turns an absence
+   of data into a green tick.
+3. **Write the breach case and run it.** For each duty, mutate the row so the duty is violated and
+   assert the query returns `FAIL`. Restore the row afterwards and commit the controls beside the
+   assertions.
+4. Count the **columns added**, not the features shipped. Three bargained duties cost **one column**
+   on an adopted MIT base; that is the number that belongs in a proposal.
+5. 🔴 **Keep the money out.** The voucher stores a rate **basis** and an effective **date** and not
+   one currency amount (pass 141), which is why the same assertions survive a rate change and why
+   the artefact can cross all four regions, where the unit differs in every one.

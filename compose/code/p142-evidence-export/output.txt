@@ -1,0 +1,197 @@
+### p142-evidence-export — transcript of the run that produced Patterns 404-408
+### python3 -I export_evidence.py
+
+
+==============================================================================
+STEP 0 — environment, stated before anything is claimed
+==============================================================================
+  jsonschema     present
+  cryptography   present
+  c2patool       ABSENT
+  c2pa           ABSENT
+
+  => the C2PA limb of this build is VOCABULARY-ONLY. No C2PA manifest is
+     written, none is validated, and nothing below should be read as one.
+
+==============================================================================
+STEP 1 — `Pattern 400`: add `scan_notice_at`. EXACTLY ONE column (142-P2)
+==============================================================================
+  columns before : 18
+  columns after  : 19
+  ADDED          : ['vasg_ScanNoticeAt']   <-- 1 column(s)
+
+==============================================================================
+STEP 2 — the three bargained duties as SQL ASSERTIONS, run against the row
+==============================================================================
+  [PASS] D1 — 48-hour scan notice: a body scan may not be called with less than 48h notice
+         notice 2026-12-22 09:00:00 -> scan day 2026-12-25 = 63.0 h (duty: >= 48.0 h)
+  [PASS] D2 — consent scope: must name the replica disposition specifically, not generally
+         consent_scope = replica:none; stills:promo_only | names a replica disposition: yes
+  [NOT-ENGAGED] D3 — a replica may not be used to avoid the bargained coverage numbers
+         replica-booked rows 0 | human engagements 1 | bargained minimum 120
+
+  3/3 duties EXPRESSED in SQL on the pass-141 schema + 1 column.
+  verdicts: ['PASS', 'PASS', 'NOT-ENGAGED']
+
+==============================================================================
+STEP 2b — NEGATIVE CONTROLS: each duty must FAIL when it is breached
+==============================================================================
+  [FAIL] D1 breached (12 h notice)
+         notice 2026-12-24 21:00:00 -> scan day 2026-12-25 = 3.0 h (duty: >= 48.0 h)
+         -> control OK
+  [FAIL] D2 breached (blanket replica consent)
+         consent_scope = replica:all | names a replica disposition: yes
+         -> control OK
+  [FAIL] D3 now ENGAGED (a replica is booked, 1 human vs minimum 120)
+         replica-booked rows 1 | human engagements 0 | bargained minimum 120
+         -> control OK
+
+  🔴 Found by this control and not by the happy path: v1 of D3 asserted
+     (engaged + replicated) <= minimum and returned PASS for ONE engagement
+     against a bargained minimum of 120 — it rewarded under-hiring, which is
+     the exact abuse the clause exists to prevent. v2 asserts the clause and
+     reports NOT-ENGAGED when no replica is booked, because a duty that never
+     fired is not a duty that was met.
+
+==============================================================================
+STEP 3 — read the voucher row back out
+==============================================================================
+  person                   = A. Performer
+  production               = Day 14 - town square crowd
+  shoot_date               = 2026-12-25
+  call_time                = 2026-12-25 06:28:00
+  wrap_time                = 2026-12-25 19:05:00
+  agreement                = SAG-AFTRA 2026 TV/Theatrical, Schedule X (general background)
+  rate_basis               = schedule_x.general_background.day
+  rate_effective           = 2026-07-01
+  consent_scope            = replica:none; stills:promo_only
+  wardrobe_ref             = WR-0142
+  mileage_km               = 38.4
+  would_have_hired_count   = 120
+  accepted_at              = 2026-12-18 15:42:00
+  scan_notice_at           = 2026-12-22 09:00:00
+  status                   = accepted
+  bumps                    = [{'kind': 'wet_work', 'qty': 1.0}, {'kind': 'own_car', 'qty': 1.0}, {'kind': 'wardrobe_change', 'qty': 2.0}]
+
+==============================================================================
+STEP 4 — 142-P1: render `consent_scope` into the REAL vocabulary
+==============================================================================
+  the voucher stores this, and only this: 'replica:none; stills:promo_only'
+  the vocabulary is fcc.consent_request@1 (Apache-2.0, vendored, read by bytes).
+
+  ✅ VALIDATES against the vendored fcc.consent_request@1 schema.
+
+  terms used that are NOT in the published vocabulary (INVENTED TERMS): 0 []
+  values that came FROM THE DATABASE        :  3  ['project_id', 'valid_from', 'evidence_ref']
+  values DERIVED from the consent_scope text: 11
+  values the voucher CANNOT SUPPLY          :  9  ['request_id', 'identity', 'languages', 'territories', 'valid_until', 'post_mortem', 'revocation', 'status', 'runtime_record']
+
+  🔴 The distinction that matters: NOT ONE TERM had to be invented — the
+     vocabulary is complete. What the voucher cannot supply is VALUES, and
+     two of those ('territories', 'valid_until') default to the WIDEST and
+     LONGEST reading of a consent. A schema that validates is not a consent
+     that holds.
+       - territories: 🔴 no territory column; 'worldwide' is the WIDEST value
+       - valid_until: 🔴 no consent expiry column; one year is a GUESS
+       - revocation: 🔴 no revocation column; 'unspecified' is honest, not safe
+
+==============================================================================
+STEP 5 — the provenance record: the C2PA-shaped half
+==============================================================================
+  ✅ VALIDATES against the vendored fcc.provenance_record@1 schema.
+  c2pa_action     = c2pa.created  (a C2PA TERM, used as a string)
+  external.manifest = 'none'  <-- declared, not faked
+
+  🔴 `digital_source_type` is `digitalCapture`, NOT `trainedAlgorithmicMedia`:
+     a human stood in a square. The schema would have accepted either.
+
+==============================================================================
+STEP 6 — 142-P4: sign it, date it, verify it offline, then TAMPER with it
+==============================================================================
+  payload      : 2413 B canonical JSON (sorted keys)
+  signature    : 64 B Ed25519
+  signed_at    : 2026-12-25T14:40:00+00:00
+  ✅ verified from the files on disk, with the public key alone, offline.
+  ✅ tamper detected: flipping one letter of 'territories' invalidates it.
+
+  🔴 What this signature is NOT: it is not a C2PA manifest, not COSE, not
+     X.509, and not bound to any trust list. `c2patool` is ABSENT here
+     (step 0), so NO C2PA validator has seen this file. The C2PA claim in
+     `Pattern 392` step 6 is met at the level of VOCABULARY only.
+
+==============================================================================
+VERDICT
+==============================================================================
+  142-P1  consent validates, terms invented      : 0  -> HIT
+  142-P2  3 duties in SQL on +1 column      : expressed 3/3, controls all fail as required -> HIT
+  142-P4  offline verify + tamper detected       : yes, no C2PA tooling -> HIT
+  values the voucher could not supply           : 9/23
+
+  written to: /tmp/media-kb/compose/code/p142-evidence-export/out
+
+### python3 -I vocab_gap.py
+
+==============================================================================
+DIRECTION A — voucher fields the consent vocabulary does NOT name
+==============================================================================
+  call_time                (event_attend.checkin_date)
+  wrap_time                (event_attend.checkout_date)
+  bumps[]                  (voucher_bump_vbmp (new table))
+  wardrobe_ref             (vasg_WardrobeRef)
+  mileage                  (vasg_MileageKm)
+  agreement                (vasg_Agreement)
+  rate_basis               (vasg_RateBasis + vasg_RateEffective)
+  would_have_hired_count   (vreq_MinCount)
+  scan_notice_at           (vasg_ScanNoticeAt (added pass 142))
+
+  9 of 13 voucher fields have NO term.
+  They are all MONEY, TIME or WARDROBE — the payroll half. The vocabulary
+  is a consent vocabulary and does not pretend otherwise.
+
+  🔴 The one that is NOT payroll and still has no term: `scan_notice_at`.
+     `replica_assets[].kind` includes `scan`, so the vocabulary knows a scan
+     is a thing that exists and can be held in custody — but there is no
+     term for WHEN THE PERSON WAS TOLD. North America bargained a NOTICE
+     PERIOD; the vocabulary models ARTEFACTS and PERMISSIONS, not NOTICE.
+
+==============================================================================
+DIRECTION B — vocabulary terms with NO column anywhere in the schema
+==============================================================================
+  alteration_types       [REQUIRED]
+  draft_command          
+  evidence_ref           [REQUIRED]
+  excluded_purposes      
+  identity               [REQUIRED]
+  languages              [REQUIRED]
+  likeness_kinds         [REQUIRED]
+  media                  [REQUIRED]
+  post_mortem            
+  project_id             [REQUIRED]
+  purposes               [REQUIRED]
+  replica_assets         
+  request_id             [REQUIRED]
+  revocation             [REQUIRED]
+  runtime_record         
+  schema                 [REQUIRED]
+  territories            [REQUIRED]
+  training               [REQUIRED]
+  uses                   [REQUIRED]
+  valid_from             [REQUIRED]
+  valid_until            [REQUIRED]
+
+  21 of 24 vocabulary terms have no column; 16 of them are REQUIRED.
+  🔴 `revocation` is required by the schema and has no column anywhere in
+     ChurchCRM. A consent you cannot withdraw in the database is not a
+     consent record; it is a receipt.
+
+  🔴 DECLARED LIMIT OF THIS MATCHER, because this KB has published a
+     typography measurement as a semantic one before: `held()` compares
+     COLUMN NAMES, not meanings. Three of the terms it calls missing are
+     really PACKED into one TEXT column — `vasg_ConsentScope` carries
+     `likeness_kinds`, `alteration_types` and `excluded_purposes` as the
+     string 'replica:none; stills:promo_only'. So the honest reading of
+     Direction B is: 21 terms have no column OF THEIR OWN, 16 of those are
+     REQUIRED, and at least 3 of the 21 are addressable only by PARSING a
+     free-text field. A term you must parse is not a term you can query.
+
+  Both directions are non-empty => 142-P12 HIT.

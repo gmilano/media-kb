@@ -29900,3 +29900,183 @@ token list.**
   Convention / WPPT, 6th pass), `138-G5` (Mexico's commencement, 6th pass). 🥇 **`G66-7`
   EXECUTION DEBT — DISCHARGED AT PASS 141 after 35 consecutive passes.** See
   `compose/code/p141-voucher-build/output.txt`.
+
+---
+
+## Opportunities by region — pass 142 (2026-12-25): the evidence-export & synthetic-media-disclosure plane, **the first plane in this KB where every region has a LIVE instrument and no two of them bind the same party — and the only one where the obligation is already being ENFORCED with a published count**
+
+Pass 142 is an execution pass (`Pattern 392` step 6). The regional question it asks is narrow and
+commercial: **who is obliged to disclose or prove that media is synthetic, and what does the
+obligation attach to?** Four regions, four different answers, and **three of the four changed in
+2026**.
+
+### 🥇🥇🥇 The structural finding that places every region
+
+The duties divide cleanly, and the division is the engagement boundary:
+
+| Region | Instrument | **What the duty attaches to** | Who is bound |
+|---|---|---|---|
+| North America | **State statutes + collective agreements** | **the PERSON** — a performer's likeness, voice, replica | advertisers, producers, platforms |
+| EMEA | **EU AI Act Art. 50** | **the CONTENT** — synthetic output, deepfakes | providers **and** deployers |
+| APAC | **CAC labelling measures (China)** + Japan's trade guidelines | **the LABEL ITSELF** — the visible/metadata mark | platforms, app stores, **and users** |
+| LATAM | **A bill, not a law** | — | — |
+
+🔴 **North America protects a person, EMEA labels a file, APAC polices the label, and LATAM has not
+decided.** A single product cannot satisfy all four by doing one thing: the NA duty needs a
+**consent record with a notice timestamp**, the EMEA duty needs a **marking in the artefact**, and
+the APAC duty needs a **label whose format a regulator will accept**. `Pattern 404` + `Pattern 409`.
+
+### North America
+
+**Instrument: statute at state level, with a federal bill advancing and collective agreements doing
+the operational work.** The duty attaches to **the person**, which is why this is the only region
+whose obligation is expressible as columns on an engagement row.
+
+- **NO FAKES Act** (S.4591 / H.R.8915) **reintroduced 2026-05-20**; the **Senate Judiciary Committee
+  advanced it unanimously on 2026-06-18**. Its preemption clause would preempt *future* state
+  digital-replica laws **but not** causes of action under state statutes or common law **in
+  existence as of 2025-01-02** — which is why Tennessee's **ELVIS Act** survives it.
+- **New York:** a digital-replica contract term is **unenforceable** unless it contains a
+  **"reasonably specific description of the intended use"** *and* the performer is **represented by
+  counsel or a union**. 🥇 **That is a two-field test, and both fields are in the built schema** —
+  `consent_request.person.represented_by` and the `purposes` / `excluded_purposes` pair. The
+  **synthetic-performer advertising disclosure** law took effect **2026-06-09**.
+- **California:** **AB 2602** (consent + representation for digital replicas) in force since
+  **2025-01-01**; a synthetic-performer advertising-disclosure law **signed 2026-09-16**, effective
+  **2027-01-01**, making California the **second** state after New York.
+- **Washington:** personality-rights law amended to cover a **"forged digital likeness"**, effective
+  **2026-06-11**, with practitioners warning that existing talent-agreement and ToS consent language
+  **may not suffice** under the new definition.
+
+**Opportunity.** The clause work is **done and bargained**; the gap is that nobody stores it. Pass
+142 shows the three duties of `Pattern 400` cost **one column** (`scan_notice_at`) on an adopted MIT
+base, with each assertion proven to **fail** when breached. 🔴 **Sell the notice timestamp, not the
+policy document.** And see `142-G5`: the one thing the published consent vocabulary has **no term
+for** is *when the person was told* — in the one region that bargained a notice period.
+
+### EMEA
+
+**Instrument: EU AI Act Article 50, and it is in force.** The duty attaches to **the content**.
+
+- **Article 50 has applied since 2026-08-02.** Providers of **legacy** systems placed on the market
+  before that date had until **2026-12-02** — **23 days before this pass** — for the marking and
+  machine-readability obligations of Art. 50(2). **That transition is now spent.** One firm notes the
+  December transition **did not postpone the deployer duties**, which applied from August.
+- **Art. 50(4):** content that **looks or sounds like a real person must be labelled even where no
+  deception was intended and even where no real individual is depicted**. The disclosure is
+  **reduced** where the deepfake is part of an *evidently artistic, creative, satirical or fictional*
+  work.
+- **Penalties:** up to **€15 million or 3% of worldwide annual turnover**, whichever is higher.
+- **Commission guidelines issued 2026-07-20** (non-binding), plus a **Code of Practice on
+  Transparency of AI-Generated Content**, adherence to which helps demonstrate compliance.
+- **Operational adoption is real here and nowhere else in this census:** **France Télévisions** is
+  cited as the first operational broadcaster deployment of C2PA, with signing wired into its PAM and
+  newsroom system; **C2PA published Content Credentials Deployment Guidance 1.0 in July 2026**; the
+  **IPTC** runs a verified-news-publisher checkmark.
+- 🔴 **Simplification is live and moving the dates:** the European Parliament adopted its position on
+  the **AI Act Omnibus** simplification proposal by **569 to 45**, whose elements include **delayed
+  high-risk application dates**. Art. 50 is not high-risk, but a client planning to 2027 should treat
+  adjacent deadlines as unsettled.
+
+**Opportunity.** EMEA is the only region where the **deliverable is a marked file** and where a
+broadcaster has already paid for the plumbing. The sellable artefact is **manifest survival** — see
+`Trend 520`: the manifest is being stripped by ordinary tooling, so the work is a
+**re-sign-and-reattach step at every transcode**, not a signing step at ingest.
+
+### APAC
+
+**Instrument: China's CAC labelling measures, and APAC is the ONLY region with a published
+enforcement count.** The duty attaches to **the label**.
+
+- The CAC **labelling measures with a mandatory national labelling standard took effect
+  2025-09-01**, binding **four** classes of entity: generation-service providers, content-propagation
+  services, **app distribution platforms**, and **users**.
+- 🥇 **2026-02 — the first major enforcement disclosed: more than 13,000 social-media accounts and
+  543,000 pieces of content removed** for unlabelled AI material.
+- **2026-04:** CAC directed action against the **Jianying** and **Maoxiang** apps and the **Jimeng
+  AI** website for failing to implement labelling, including rectification orders, warnings and
+  discipline of responsible personnel.
+- **2026-05:** a **nationwide campaign** requiring all platforms to **standardise short-video
+  labels**, expanding a pilot of **12 major platforms**.
+- **Regulatory divergence across the region** (Latham & Watkins, 2026-09): **binding risk-based
+  frameworks** in **South Korea and Vietnam**, **targeted rules** in **China**; nine APAC
+  jurisdictions now have disclosure/labelling and human-oversight provisions.
+- **Japan**, carried from pass 141 and unchanged: the JFTC / 内閣官房 guideline in force **2026-01-01**
+  🔴 **excludes extras by name (エキストラは除く)**; the 日俳連 **AI voice guideline of 2026-10-15** runs to
+  **22 articles**.
+- **The region contributes exactly one permissive repo to this plane:** `speeno/hwpx-c2pa` (**MIT,
+  1,077 B**) — C2PA for the Korean HWPX document format.
+
+**Opportunity.** APAC is where the obligation is **already being enforced against named products**,
+so the buyer is a platform's compliance function rather than a studio's. The deliverable is a
+**label-format conformance check**, and 🔴 **the engagement risk is that the accepted format is a
+national standard, not C2PA** — nothing in this census implements it.
+
+### LATAM
+
+**Instrument: none in force on this plane. Stated as a gap, and the gap is dated.**
+
+- **Brazil — `PL 2338/2023` is NOT sanctioned.** The Câmara dos Deputados approved **urgency** on
+  **2026-12-16** by **298 to 154**, which sends it to a plenary vote; if the Câmara amends the Senate
+  text it returns to the Senate before sanction. The government is pushing for approval within 2026.
+  🔴 **Nine days before this pass the bill was still a bill.** Adjacent and *in force*: the Digital
+  Child and Adolescent Statute (**Law 15,211/2025**, in force since **March 2026**) and **Decree
+  12,880/2026**, which impose duties on generative-AI services reachable by minors — **a different
+  plane, and not a synthetic-media labelling duty.**
+- **Mexico:** an expert-committee plan was announced in **September 2026**; several AI bills in
+  Congress **have not advanced**. 🔴 Carried from pass 141: Mexico returned **nothing** on the
+  performer plane either.
+- **Colombia — `141-G6` CLOSED, and the answer is older than the AI debate.** The operative
+  instrument for audiovisual performers is **Ley 1403 de 2010** (with **Ley 23 de 1982** and **Ley
+  1835 de 2017**), cited as the rights framework by **Decreto 0658 de 2026**. A **Proyecto de Ley 65
+  de 2026 (Senado)** to regulate AI integrally reaches **acting as a profession, labour rights and
+  authors' rights** in its Art. 2 — **not confirmed as approved.**
+- **Chile — `141-G6` CLOSED, and it points the WRONG WAY.** The existing instrument is **Ley 20.243**
+  (moral and economic rights of performers in audiovisual fixations, deferring to **Ley 17.336**).
+  The 2026 movement is a government **"megarreforma"** article added at the end of Title III of the
+  IP law — the limitations-and-exceptions title — that would let AI systems use Chilean authors'
+  works; **Chileactores** and the **SCD** publicly rejected it, and the SCD called on Congress to
+  oppose. 🔴 **This is the only region in the census whose 2026 legislative movement would REDUCE
+  performer protection rather than extend it.**
+- **Uruguay** is the **first Latin American signatory** of the Council of Europe's AI Framework
+  Convention (2025); **Peru** published regulations under its AI law in **September 2025**.
+
+**Opportunity.** Where there is no statute there is still a buyer: **Listín Diario (Dominican
+Republic, January 2026)** and **El Comercio (Peru, early 2026)** published newsroom AI guidelines,
+and **ADEPA (Argentina)**, **FLIP (Colombia)** and **SiPreBA** have published studies and guides. 🥇
+**LATAM's demand is for INTERNAL GOVERNANCE, not for compliance** — the artefact is a
+newsroom-policy-to-pipeline mapping, which is cheaper to deliver and currently unserved. **And the
+`fcc.consent_request@1` field `territories` takes ISO 3166 codes, so a LATAM-scoped consent is
+expressible today even where no law compels it.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`142-G4` — the specification version is unsettled and unverifiable here.** Sources put Content
+  Credentials at **2.3** and at **2.4**; `spec.c2pa.org` **does not resolve** in this environment.
+  **Do not quote a version from this KB.**
+- **`142-G5` — the vocabulary has no term for NOTICE, in the one region that bargained one.**
+  `replica_assets[].kind` knows `scan`; nothing in `fcc.consent_request@1` records **when the person
+  was told**. North America's 48-hour duty is therefore storable (one column) but **not expressible
+  in the published consent vocabulary**.
+- **`142-G6` — APAC's accepted label FORMAT was not identified.** China's measures reference a
+  **mandatory national labelling standard**; this pass did not reach its identifier or its content,
+  and **no repository in the census implements it.** 🔴 **The largest enforced market on this plane
+  may not accept the format the rest of the plane produces.**
+- **`142-G7` — Brazil's `PL 2338` text was not read for synthetic-media labelling provisions.** The
+  bill's *status* is sourced; its *content* on this plane is not. Searching it returned nothing on
+  Anatel or ANPD duties either way.
+- **`142-G8` — no primary text was read this pass, and the reason is the known one.** `eur-lex.europa.eu`,
+  `www.sagaftra.org`, `c2pa.org` and `spec.c2pa.org` **do not resolve** (`Pattern 403`'s DNS probe,
+  run once as that pattern requires). 🥇 **This is an environment limit, not research debt, and per
+  `Pattern 403` no consecutive-pass counter is incremented against it.** The live route remains a
+  **mirror inside a GitHub repository** — which is exactly how the CAWG CDDL and the FilmCrewCodex
+  schemas were read this pass, by clone and by bytes.
+- **`142-G9` — China's enforcement figures are single-channel.** The 13,000 accounts / 543,000 items
+  and the April and May 2026 actions all reach this pass through law-firm and trade secondary
+  sources; no CAC release was read. **Treat the counts as reported, not as verified.**
+- **Inherited and still open:** `141-G8` (China's "122,000 of 128,000 Q1 2026 short dramas",
+  single-sourced, **not re-measured this pass** — the shelf ranked it 6th and the build took the
+  slots), `141-G9` (the SATED-SP figuração annexe; 🔴 **do not quote SATED-SC's R$ 295,40 as Brazil's
+  audiovisual figuração rate**), `139-G8`, `136-G1`, `138-G5`. **`G66-7` remains DISCHARGED** —
+  pass 142 is the second consecutive pass with a running artefact, and the artefact is committed at
+  `compose/code/p142-evidence-export/out/`.

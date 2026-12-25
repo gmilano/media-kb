@@ -1,0 +1,2 @@
+rows: 194 | licence files READ for: 164 repos | COMPOSITE: 10
+composite rate over repos READ: 6.1%

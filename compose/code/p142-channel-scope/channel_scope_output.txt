@@ -1,0 +1,37 @@
+=== A->B: 20 search results, each checked by ls-remote + raw GET ===
+REPO                                           SEARCH     LS-REMOTE  RAW     
+haidrrrry/claude-watermark-remover             74*        OK         200      NOASSERTION main 2026-11-09
+CreativeMayhemLtd/provcheck                    13*        OK         200      NOASSERTION main 2026-12-23
+Security4Media/c2pa-video-player               7*         OK         200      Apache-2.0 main 2026-12-10
+dualeai/c2patxt                                6*         OK         200      Apache-2.0 main 2026-12-22
+aloth/origin-lens                              6*         OK         200      GPL-3.0 main 2026-12-03
+provemark/content-credentials                  5*         OK         200      MIT main 2026-12-24
+msmenzyk/mtl-c2pa-mcp                          3*         OK         200      MIT main 2026-05-29
+c2pa-design/c2pa-check                         2*         OK         200      Apache-2.0 master 2026-12-21
+harelrech/c2pa-mcp                             2*         OK         200      Apache-2.0 main 2026-09-21
+danraveh-ai/c2pacheck                          2*         OK         200      MIT main 2026-07-07
+speeno/hwpx-c2pa                               2*         OK         200      MIT main 2026-11-11
+AivaStack/signunder                            2*         OK         200      Apache-2.0 main 2026-10-29
+richardwooding/c2pa                            1*         OK         200      MIT main 2026-12-24
+swetechinc/provenancepath                      1*         OK         200      Apache-2.0 main 2026-12-24
+lakbychance/c2pa-detect                        1*         OK         200      MIT main 2025-12-23
+Nanshanelectrician/c2pa-checker-js             1*         OK         200      NONE main 2026-12-07
+vbel254/credentio-local-checker                1*         OK         200      MIT main 2026-08-16
+thecont1/c2pa-viewer                           1*         OK         200      NOASSERTION main 2026-12-21
+AdrianCeja/c2pa-web                            1*         OK         200      MIT main 2026-08-19
+kylosarc/watermark                             1*         OK         200      MIT main 2026-12-16
+
+confirmed by ls-remote: 20 / 20
+
+=== B->A: repos that EXIST but search cannot see (the INVERSE direction) ===
+REPO                                                     LS-REMOTE   SEARCH user:<org> LISTS IT?
+creator-assertions/identity-assertion                    EXISTS      NO
+creator-assertions/training-and-data-mining-assertion    EXISTS      NO
+creator-assertions/metadata-assertion                    EXISTS      NO
+creator-assertions/creator-assertions.github.io          EXISTS      yes
+creator-assertions/antora-ui                             EXISTS      yes
+
+search/repositories user:creator-assertions total_count = 3
+
+=== D: per-repo API read, for a repo outside the session's set ===
+{"message":"GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has, use the old name. For any other repository: If this session has an add_repo tool (it may be a deferred tool that has to be loaded first), use it to request access to the repository you need, then retry. If add_repo answers that read access is already available and you need GitHub API or write access, call add_repo again with access:\"push\" to attach the repository with credentials. If this session has no add_repo tool, it cannot add a repository itself: use another way your instructions give to reach the repository if there is one, and otherwise say so in your answer and go on with whatever does not need it.","documentation_url":"https://docs.anthropic.com/en/docs/claude-code/github-actions"}gh: GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has, use the old name. For any other repository: If this session has an add_repo tool (it may be a deferred tool that has to be loaded first), use it to request access to the repository you need, then retry. If add_repo answers that read access is already available and you need GitHub API or write access, call add_repo again with access:"push" to attach the repository with credentials. If this session has no add_repo tool, it cannot add a repository itself: use another way your instructions give to reach the repository if there is one, and otherwise say so in your answer and go on with whatever does not need it. (HTTP 403)

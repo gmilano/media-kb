@@ -9976,7 +9976,7 @@ Every row below was measured today: `default_branch` resolved from metadata **be
 
 | Repo | Stars | Licence (read from bytes) | Branch | Consequence |
 |---|---|---|---|---|
-| `github.com/ckan/ckan` | **5,175★** | 🥇 **AGPL-3.0 — declared in a 2,504 B SHORT-FORM grant notice in `LICENSE.txt`, which the API will not classify (`NOASSERTION`). An EIGHTH licence hiding place.** | `master` | 2026-12-11 | The obvious host for a public ownership register. **AGPL — a separate service, never linked into client code.** |
+| `github.com/ckan/ckan` | **5,175★** | 🥇 **AGPL-3.0 — declared in a 2,504 B SHORT-FORM grant notice in `LICENSE.txt`, which the API will not classify (`NOASSERTION`). An EIGHTH licence hiding place.** | `master` | Pushed 2026-12-11. The obvious host for a public ownership register. **AGPL — a separate service, never linked into client code.** |
 | `github.com/openownership/register` | 21★ | **AGPL-3.0** — 34,523 B / collapsed 33,690 / `2cd0fb7883a3` | **`master`** | A demonstration **transnational** beneficial-ownership register (UK, Denmark, Slovakia). The reference implementation of the thing EMFA Art. 6 asks for. Last pushed 2024-10-30. |
 | `github.com/openaleph/ftm-lakehouse` | 10★ | **AGPL-3.0** — **byte-identical to the above: 34,523 B / `2cd0fb7883a3`** | `main` | Storage/archive standard for FollowTheMoney data. |
 | `github.com/OpenDataServices/cove` | 47★ | 🥇 **AGPL-3.0+ — recovered from `setup.py` classifiers (`GNU Affero General Public License v3 or later`); API says `NOASSERTION`** | **`live`** | **Convert, Validate and Explore** data following open standards — i.e. **the BODS validator.** ⚠️ **Branch is `live`. A probe assuming `main` returns 404 on every path.** |
@@ -13618,3 +13618,137 @@ mention is not a grant, and v2 cannot yet tell them apart.** Carried as `141-R1`
   repositories**, and the entire top 5 is off-plane (see `verticals/solutions.md`). The one
   actively-developed production-planning suite, `koosoli/OpenShotDesigner`, is **bespoke-licensed**.
   **The only verified-MIT entrant is `kazim-45/openframe` at 7★.**
+
+---
+
+## Pass 142 (2026-12-25) — the provenance SUBSTRATE: **one reference implementation at 470★, three specification repos that grant nothing, and a 66× adoption inversion above them**
+
+Pass 142 is an **execution** pass (`Pattern 392` step 6). The foundations layer is censused only so
+far as step 6 needed it: what, underneath the agents, actually implements or defines Content
+Credentials. All rows read by bytes this pass; transcript in
+`compose/code/p142-channel-scope/cited_licences_v5.tsv`.
+
+### The substrate, such as it is
+
+| Repo | Licence (read by bytes) | Bytes | Stars | Last push | What it is under the agents |
+|---|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **Apache-2.0 + MIT**, two files | 12,418 | 470 | 2026-12-24 | The reference implementation. Everything on the plane that is not a wrapper is a binding to this. |
+| [creator-assertions/identity-assertion](https://github.com/creator-assertions/identity-assertion) | **W3C Patent Policy (2004) + Apache-2.0 for sample code only** | 880 | 0 | — | The CAWG identity assertion. Proves *who signed*, not *who consented*. |
+| [creator-assertions/training-and-data-mining-assertion](https://github.com/creator-assertions/training-and-data-mining-assertion) | same, byte-identical | 880 | 0 | — | **The only machine-readable CONSENT vocabulary CAWG publishes** — and it is consent **for training**, not for likeness. Four terms, listed below. |
+| [creator-assertions/metadata-assertion](https://github.com/creator-assertions/metadata-assertion) | same, byte-identical | 880 | 0 | — | Metadata assertion. |
+| [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | **Apache-2.0**, canonical | 11,358 | — | — | **The consent vocabulary that actually models a performer.** `VERSION` 0.10.0. Schemas vendored into `compose/code/p142-evidence-export/vendor/`. |
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | **MIT**, canonical | 1,076 | 1,029 | daily | The relational base pass 141 built the voucher on; pass 142 adds one column to it. |
+
+### 🥇🥇🥇 The structural finding: **there is no C2PA consent assertion, and this KB spent three passes telling clients to speak one**
+
+`Pattern 392` step 6 says the voucher must speak *"C2PA's vocabulary"* for consent. **Probed this
+pass, by existence (`git ls-remote`) rather than by search, because search cannot see this org:**
+
+| Candidate repository | `ls-remote` |
+|---|---|
+| `creator-assertions/consent-assertion` | **absent** |
+| `creator-assertions/cawg-consent-assertion` | **absent** |
+| `creator-assertions/cawg-consent` | **absent** |
+| `creator-assertions/specifications` | **absent** |
+| `creator-assertions/identity-assertion` | EXISTS |
+| `creator-assertions/training-and-data-mining-assertion` | EXISTS |
+| `creator-assertions/metadata-assertion` | EXISTS |
+
+**The DIF Consent Task Force exists; a published consent-assertion specification does not.** What
+exists instead is the training-and-data-mining assertion, whose **entire vocabulary**, read from
+`docs/modules/ROOT/partials/schemas/cddl/training-mining.cddl` and vendored verbatim, is:
+
+```
+cawg.data_mining · cawg.ai_inference · cawg.ai_training · cawg.ai_generative_training
+    use: "allowed" | "notAllowed" | "constrained"   (+ optional constraint_info)
+    * tstr => any      ; "allow for any other custom use case"
+```
+
+🔴 **Four terms, and all four are about TRAINING.** There is no term for likeness, no term for
+voice, no term for a digital replica, and no term for notice. A background performer's
+`replica:none` has **nowhere to go** in CAWG's published vocabulary. The extension point
+`* tstr => any` means a term *can* be added — which is the definition of inventing one.
+
+### What answers instead, and it is not a standards body
+
+`fcc.consent_request@1` (Apache-2.0, FilmCrewCodex, **read this pass and vendored**) carries, in one
+schema, the terms the plane actually needs:
+
+| Vocabulary term | Values |
+|---|---|
+| `likeness_kinds` | `face` · `body` · `voice` · `name` · `signature-performance` · `other` |
+| `alteration_types` | `none` · `cosmetic` · `timing` · `continuity` · **`new-performance`** · **`unperformed-dialogue`** · `translation` · **`dubbing-synthetic-voice`** · `age-change` · `other` |
+| `replica_assets[].kind` | `identity-pack` · `voice-model` · `embedding` · **`scan`** · `fine-tuned-weights` · `recordings` · `other` |
+| `training` | `not-permitted` (default) · `permitted-in-scope` |
+| `post_mortem` | `not-permitted` · `permitted-with-estate` · `not-applicable` |
+| `revocation` | `how` + `effect_on_existing` + `revoked_on` — **required by the schema** |
+
+🥇 **A 0★ repository published by one author models the consent of a performer better than the
+standards body whose vocabulary this KB told clients to speak.** `Pattern 405`.
+
+### Gaps on this layer, stated because silence looks exactly like coverage
+
+- **`142-G1` — the audit is 194 sampled rows of 3,931 published repositories (4.9%).** Pass 141's
+  was 12 of 4,091 (0.29%). **This is sixteen times wider and still a sample; it is declared as one.**
+  Sampling rule, published so it can be re-run: every 41st line from offset 7, plus every 39th from
+  offset 11, of the sorted distinct repo list, deduped.
+- **`142-G2` — `search/repositories` cannot see the `creator-assertions` organisation.** `user:` and
+  `org:` both return **3**; `ls-remote` confirms **at least 5**, three of which are the specification
+  repos themselves. **The three repos that carry the vocabulary are exactly the three search hides.**
+  `Pattern 406`.
+- **`142-G3` — no C2PA validator has run in this environment.** `c2patool` is **ABSENT** and
+  `c2pa.org` / `spec.c2pa.org` **do not resolve** (DNS probed this pass per `Pattern 403`). Every
+  C2PA claim in this pass is a claim about **vocabulary**, never about validation.
+- **`142-G4` — the specification version is unsettled in the sources.** One 2026 source puts
+  Content Credentials at **2.3**, another at **2.4**, and `spec.c2pa.org` is unreachable to settle
+  it. 🔴 **Do not quote a version number from this KB.**
+
+### 🥇 The licence shape of this KB's own published corpus, measured at 194 rows
+
+`142-P5` asked whether pass 141's 2-in-12 composite rate (16.7%) would hold at scale. **It does
+not.** And the audit that refuted it produced the more useful number: **what licence the repositories
+this KB tells clients to build on actually carry, read from bytes rather than from badges.**
+
+**Sample:** 194 repositories drawn from the 3,931 distinct `github.com/owner/repo` published across
+the eight content files. Rule, published so it can be re-run: *every 41st line from offset 7, plus
+every 39th from offset 11, of the sorted distinct list, deduped.* Licence files probed under **17
+filenames across both `main` and `master`**, every file that answered kept.
+
+| Measure | Result |
+|---|---|
+| Licence files **read** | **164 of 194** |
+| 🔴 **No licence file at any of 17 names on either branch** | **30 of 194 = 15.5%** |
+| **COMPOSITE** (two licences declared, or two licence files) | **10 of 164 = 6.1%** |
+| `primary` **corrected** by the v5 title-line rule | **11 of 35 GPL-family rows probed** |
+
+| Primary licence (read) | Repos | Share of those read |
+|---|---|---|
+| MIT | 61 | **37.2%** |
+| Apache-2.0 | 35 | **21.3%** |
+| AGPL-3.0 | 17 | 10.4% |
+| GPL-3.0 / 2.0 | 16 | 9.8% |
+| BSD | 16 | 9.8% |
+| BESPOKE (no recognised family) | 13 | 7.9% |
+| Creative Commons | 3 | 1.8% |
+| LGPL | 2 | 1.2% |
+| MPL-2.0 | 1 | 0.6% |
+
+**Permissive (MIT · Apache-2.0 · BSD · ISC · MIT-0 · Unlicense · WTFPL): 112 = 68.3%.**
+**Copyleft (GPL · AGPL · LGPL · MPL): 36 = 22.0%.** **Bespoke / CC: 16 = 9.8%.**
+
+🔴 **The three numbers to carry into an engagement, and the third is the one that bites:**
+
+1. **Roughly two in three** of the repositories in this KB are safe to build a hosted product on.
+2. **Roughly one in five is copyleft**, and **AGPL-3.0 alone is 10.4%** — deploy at arm's length or
+   not at all.
+3. 🔴 **One in six (15.5%) has NO LICENCE FILE.** Not `NOASSERTION`, not bespoke — **absent**. Those
+   are not permissive by default; they are **all rights reserved**. They are the single largest
+   category after MIT and Apache, and this KB has been publishing them in tables beside licensed
+   rows for 142 passes.
+
+**Declared limit (`142-R1`):** the 194-row run was produced by **v4**, which carries the GPL→AGPL
+title defect. The **COMPOSITE verdict is unaffected** — both are single-family — so **6.1% stands**.
+The `primary` column was re-derived for all 35 GPL-family rows with **v5**, and **11 reclassified**,
+including **`audacity/audacity`**, which v4 reported as **AGPL-3.0** and which is **GPL**. The table
+above is the **corrected** distribution; the raw v4 run, the v5 re-derivation and the row-by-row diff
+are all committed (`split_report_v4.tsv`, `gpl_family_v5.tsv`, `v4_v5_diff.tsv`).

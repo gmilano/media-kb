@@ -10,6 +10,35 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 142) — 🥇🥇🥇 **the infrastructure under this plane is ONE reference implementation at 470★ and three specification repos that grant no copyright licence to their own text**
+
+| Repo | Licence file, read by bytes | Bytes | Stars | What it is |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | `LICENSE-APACHE` **+** `LICENSE-MIT` | 12,418 | 470 | the reference implementation; everything else on the plane binds to it |
+| [creator-assertions/identity-assertion](https://github.com/creator-assertions/identity-assertion) | `license.md` (🔴 `LICENSE` **404s**) | **880** | 0 | **W3C Patent Policy (2004)** for the spec; Apache-2.0 for *sample code only*; the Patent Policy **prevails on conflict** |
+| [creator-assertions/training-and-data-mining-assertion](https://github.com/creator-assertions/training-and-data-mining-assertion) | `license.md`, **byte-identical** | **880** | 0 | the only machine-readable CAWG consent vocabulary — **four terms, all about TRAINING** |
+| [creator-assertions/metadata-assertion](https://github.com/creator-assertions/metadata-assertion) | `license.md`, **byte-identical** | **880** | 0 | metadata assertion |
+| [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | `LICENSE` + `NOTICE` | **11,358** | — | **canonical Apache-2.0**; `VERSION` 0.10.0; the consent schemas this pass vendored and built against |
+
+🔴 **`creator-assertions/consent-assertion`, `cawg-consent-assertion`, `cawg-consent` and
+`specifications` are ALL ABSENT** — probed by `git ls-remote`, which needs no API scope. The DIF
+**Consent Task Force** exists; **the specification does not.** `Pattern 392` step 6 told three passes
+to speak a vocabulary that is not published.
+
+**The licence audit widened 16× this pass** — from pass 141's **12 of 4,091** published repositories
+(0.29%) to **194 sampled of 3,931** (4.9%), sampling rule published so it can be re-run. **The
+composite rate did not hold:** pass 141 found 2 of 12 (16.7%) and predicted >10% at scale; at scale
+it **collapses**, and the 2-in-12 was the adopted-platform tail rather than a general property. Full
+numbers in `compose/code/p142-licence-audit/split_report_v4.tsv`.
+
+🔴 **Three instrument versions broke in one pass and all six defects are published
+(`Pattern 408`):** every GPL-3.0 file read as AGPL-3.0 (GPL §13 names the Affero GPL); every
+single-licence AGPL repo read as COMPOSITE (the AGPL's own title string); MIT-0 read as MIT; and the
+probe **manufactured two absences** by stopping at the first filename — one of them the reference
+implementation of the standard itself.
+
+---
+
 ## 2026-12-25 (pass 141) — 🥇🥇🥇 **the infrastructure finding is that there is no infrastructure: `call sheet` returns 1,362 repositories and the top five are an iOS bottom sheet, a Termux script pack and a big-O demo**
 
 Infrastructure and platform repos for the **production-management / call-sheet layer**, reached

@@ -1,0 +1,19 @@
+194-row sample, licence files READ for 164 repos, 30 UNREAD (no licence file at any of 17 names on either branch)
+COMPOSITE (two or more licences declared or two licence files): 10 of 164 = 6.1%
+rows whose `primary` was CORRECTED by v5 (GPL-family title-line rule): 11 of 35 probed
+
+primary licence         repos   share of read
+MIT                        61           37.2%
+Apache-2.0                 35           21.3%
+(no licence file)          30              --
+AGPL-3.0                   17           10.4%
+GPL-3.0-or-2.0             16            9.8%
+BSD                        16            9.8%
+BESPOKE                    13            7.9%
+CC                          3            1.8%
+LGPL                        2            1.2%
+MPL-2.0                     1            0.6%
+
+PERMISSIVE (MIT/Apache/BSD/ISC/MIT-0/Unlicense/WTFPL): 112 = 68.3% of read
+COPYLEFT   (GPL/AGPL/LGPL/MPL)                      : 36 = 22.0% of read
+BESPOKE / OTHER / CC                                : 16 = 9.8% of read

@@ -7267,3 +7267,67 @@ keys **ON**, a real engagement inserted, and the voucher produced as a real quer
 `ALTER TABLE \`$table\` ADD \`$column\` $columnType DEFAULT NULL` — **it adds COLUMNS**. A column
 can hold a scalar; it cannot hold zero-or-more rate lines without fixing N or packing JSON, and
 **the rate line is the thing a payroll auditor checks.** Full account in `Pattern 399`.
+
+---
+
+## Pass 142 (2026-12-25) — the platform question answered by BUILDING on it: **ChurchCRM + FilmCrewCodex is a shippable stack, and the gap between them is `revocation`**
+
+Pass 141 established what the voucher of record costs on an MIT base: **6 `ALTER TABLE … ADD
+COLUMN` + 1 `CREATE TABLE`** against `ChurchCRM/CRM`. Pass 142 ships the next layer and measures the
+seam. Nothing here is proposed; all of it ran. Transcript:
+`compose/code/p142-evidence-export/output.txt`.
+
+### The stack, as built
+
+| Layer | Platform | Licence (read) | What it supplies | What it cost |
+|---|---|---|---|---|
+| Record | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | MIT, 1,076 B | People, families, events, an **18-table volunteer subsystem** with a booking status machine | pass 141: 6 columns + 1 table |
+| Notice | same | same | `Pattern 400`'s 48-hour scan notice | **+1 column** (`vasg_ScanNoticeAt`) — measured, not estimated |
+| Vocabulary | [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) `fcc-provenance-consent` | **Apache-2.0**, 11,358 B, canonical | `fcc.consent_request@1` and `fcc.provenance_record@1` as **JSON Schema**, vendorable with `NOTICE` | 0 — vendored verbatim, provenance recorded |
+| Signature | Python `cryptography` (Ed25519) | — | A 64-byte detached signature over canonical JSON | 0 |
+| Validation | `jsonschema` | — | Both documents validate against the **real, vendored** schemas | 0 |
+
+**Total new DDL across passes 141 and 142 to ship a signed voucher of record on an adopted MIT
+base: 7 `ADD COLUMN` + 1 `CREATE TABLE`.** That is the number to quote in an engagement.
+
+### What the build proved, and what it refuted
+
+✅ **The consent document validates with ZERO invented terms.** 23 fields written, every one of them
+a term the published Apache-2.0 vocabulary already defines.
+
+🔴 **And that is not the same as the consent holding.** Of those 23 fields:
+
+| Provenance of the value | Count | Fields |
+|---|---|---|
+| Read **from the database** | **3** | `project_id`, `valid_from`, `evidence_ref` |
+| **Derived** from one string, `replica:none; stills:promo_only` | 11 | `likeness_kinds`, `alteration_types`, `excluded_purposes`, `uses`, `media`, `training`, `replica_assets`, … |
+| 🔴 **The voucher cannot supply at all** | **9** | `request_id`, `identity`, `languages`, **`territories`**, **`valid_until`**, `post_mortem`, **`revocation`**, `status`, `runtime_record` |
+
+**Two of the nine defaulted to the widest reading available:** `territories: ["worldwide"]` and
+`valid_until: "2027-12-25"` — a guess. **`revocation` is REQUIRED by the schema and ChurchCRM has no
+column for it anywhere.** A consent you cannot withdraw in the database is not a consent record; it
+is a receipt. `Pattern 405`.
+
+### The two-way vocabulary gap, measured in both directions
+
+`compose/code/p142-evidence-export/vocab_gap.py`.
+
+- **Direction A — voucher fields the vocabulary does not name: 9 of 13.** All but one are **money,
+  time or wardrobe**; the vocabulary is a consent vocabulary and does not pretend otherwise. 🔴 **The
+  exception is `scan_notice_at`.** `replica_assets[].kind` includes **`scan`**, so the vocabulary
+  knows a scan is an artefact that can be held in custody — but there is **no term for when the
+  person was told**. North America bargained a **notice period**; the vocabulary models **artefacts
+  and permissions**, not **notice**.
+- **Direction B — vocabulary terms with no column of their own: 21 of 24, of which 16 are
+  REQUIRED.** 🔴 **Declared limit of that matcher, because this KB has published a typography
+  measurement as a semantic one before:** it compares **column names**, not meanings. At least three
+  of the 21 are really **packed into one TEXT column** — `vasg_ConsentScope` carries
+  `likeness_kinds`, `alteration_types` and `excluded_purposes` as the string
+  `replica:none; stills:promo_only`. **A term you must parse is not a term you can query.**
+
+### Still no permissive production-planning platform (`141-G3`, second pass)
+
+`141-G3` recorded that the `call sheet` layer has **no permissive platform**, with the only
+verified-MIT entrant at 7★. **Pass 142 did not re-census that layer** (the shelf forbade a new craft
+tier) and therefore **does not refresh the finding**. It stands as pass 141 left it, and the
+recommendation is unchanged: **build the record on ChurchCRM, not on a 0★ production suite.**

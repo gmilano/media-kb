@@ -12496,3 +12496,76 @@ leading `safety advisor`; **the shape repeats, and it now has a name — see `Pa
 **Denominator, declared and not inflated:** 6 new rows written, 2 traps published as traps,
 4 existing rows re-graded. **12 licence files were fetched and read by bytes; 12 of 12 answered.**
 Nothing in the tables above is a header, an example or a placeholder.
+
+---
+
+## Pass 142 (2026-12-25) — the EVIDENCE-EXPORT plane: **every tool on it VERIFIES provenance, the two biggest tools on it DESTROY provenance, and the gap between them is 66×**
+
+Pass 141 did not census the agent layer; it built against it. Pass 142 **does** census — but of the
+plane `Pattern 392` step 6 names, the provenance/Content-Credentials layer, because step 6 could not
+be built without knowing what is on it. Every row below was verified **this pass** by three
+channels: existence (`git ls-remote`), content (`raw.githubusercontent.com` GET), and **licence read
+by bytes** (`compose/code/p142-licence-audit/split_audit_v5.sh`; the per-row transcript is
+`compose/code/p142-channel-scope/cited_licences_v5.tsv`). **22 licence files were fetched and read;
+22 of 22 answered.** Star counts are from `search/repositories` on 2026-12-25 and are point-in-time.
+
+### 🥇🥇🥇 The finding, before the table: the plane's most-adopted permissive code works AGAINST it
+
+| Repo | Licence (read) | Bytes | Stars | Last push | What it is |
+|---|---|---|---|---|---|
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | **MIT** | 1,089 | **31,156** | 2026-12-24 | Removes visible watermarks from images and video. Matches a `c2pa` census because removal and provenance are the same subject from opposite ends. |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0** | 11,946 | **6,855** | 2026-12-24 | Removes the AI-generated markers that EU AI Act Art. 50 and China's labelling measures exist to require. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **Apache-2.0 + MIT** (2 files, read) | 12,418 | **470** | 2026-12-24 | The **reference implementation** of C2PA. The GitHub API reports `NOASSERTION` for it — **because it is dual-licensed in the Rust convention (`LICENSE-APACHE` + `LICENSE-MIT`), not because its licence is unclear.** |
+
+🔴 **31,156 ★ for removal against 470 ★ for the reference implementation is a 66× ratio**, and both
+of the removers are **permissively licensed and pushed the day before this pass**. For a studio this
+is not a curiosity: it is the adoption reality a provenance engagement is sold into. **Build the
+verifier, and assume the mark will be absent — a July 2026 newsroom report found ordinary photo
+tooling STRIPPING the C2PA manifest outright.** `Pattern 404`.
+
+### Tier 1 — permissive, on-plane, licence read this pass
+
+| Agent / tool | Repo | Licence (read, not badged) | Bytes | Stars | Last push | What it is |
+|---|---|---|---|---|---|---|
+| Content Credentials | [provemark/content-credentials](https://github.com/provemark/content-credentials) | MIT | 1,073 | 5 | 2026-12-24 | Content Credentials signing/reading. Holder `Maurice van Loon`. |
+| c2pa-video-player | [Security4Media/c2pa-video-player](https://github.com/Security4Media/c2pa-video-player) | Apache-2.0 | 11,357 | 7 | 2026-12-10 | Player that surfaces Content Credentials during video playback — the **display** end, which almost nothing else covers. |
+| c2patxt | [dualeai/c2patxt](https://github.com/dualeai/c2patxt) | Apache-2.0 | 11,339 | 6 | 2026-12-22 | C2PA for text assets. Relevant because the voucher export of `Pattern 392` step 6 **is** a text asset. |
+| provcheck | [CreativeMayhemLtd/provcheck](https://github.com/CreativeMayhemLtd/provcheck) | Apache-2.0 | 11,286 | 13 | 2026-12-23 | Provenance checker; second-most-starred on-plane verifier found. |
+| c2pa-check | [c2pa-design/c2pa-check](https://github.com/c2pa-design/c2pa-check) | Apache-2.0 **+ second file** | 10,791 | 2 | 2026-12-21 | Validator. 🔴 **COMPOSITE: two licence files.** Read both before vendoring. |
+| c2pa-mcp | [harelrech/c2pa-mcp](https://github.com/harelrech/c2pa-mcp) | Apache-2.0 **+ second file** | 12,415 | 2 | 2026-09-21 | MCP server exposing C2PA to an agent. 🔴 **COMPOSITE: two licence files.** |
+| mtl-c2pa-mcp | [msmenzyk/mtl-c2pa-mcp](https://github.com/msmenzyk/mtl-c2pa-mcp) | MIT | 1,070 | 3 | 2026-05-29 | Second MCP server on the plane. Holder `MusicTech Lab`. |
+| c2pa (Go) | [richardwooding/c2pa](https://github.com/richardwooding/c2pa) | MIT | 1,072 | 1 | 2026-12-24 | Go binding. The only non-Rust, non-JS implementation found. |
+| signunder | [AivaStack/signunder](https://github.com/AivaStack/signunder) | Apache-2.0 | 11,358 | 2 | 2026-10-29 | Signing utility. Byte-identical Apache text to FilmCrewCodex's. |
+| provenancepath | [swetechinc/provenancepath](https://github.com/swetechinc/provenancepath) | Apache-2.0 | 11,357 | 1 | 2026-12-24 | Provenance chain tracking. |
+| media-provenance-on-aws | [aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws](https://github.com/aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws) | **MIT-0** (not MIT) | 946 | 18 | 2026-12-22 | AWS reference guidance for C2PA on managed infrastructure. 🔴 **MIT-0 = MIT with the attribution clause REMOVED.** This KB's own instrument reported it as MIT until v5; see `Pattern 408`. |
+| hwpx-c2pa | [speeno/hwpx-c2pa](https://github.com/speeno/hwpx-c2pa) | MIT | 1,077 | 2 | 2026-11-11 | C2PA for the Korean HWPX document format — **the only APAC-origin permissive repo on this plane in the census.** |
+| c2pa-detect | [lakbychance/c2pa-detect](https://github.com/lakbychance/c2pa-detect) | MIT | 1,067 | 1 | 2025-12-23 | Detection only. Holder string is the repo name. |
+| credentio-local-checker | [vbel254/credentio-local-checker](https://github.com/vbel254/credentio-local-checker) | MIT | 1,093 | 1 | 2026-08-16 | Local, offline checker — the posture `Pattern 392` step 6 needs. |
+| c2pa-web | [AdrianCeja/c2pa-web](https://github.com/AdrianCeja/c2pa-web) | MIT | 1,068 | 1 | 2026-08-19 | Browser-side reader. |
+| c2pa-viewer | [thecont1/c2pa-viewer](https://github.com/thecont1/c2pa-viewer) | Apache-2.0 | 4,327 | 1 | 2026-12-21 | Viewer. 🔴 **4,327 B is not canonical Apache-2.0 (11,357–11,358 B); the appendix is missing.** |
+
+### Tier 3 — read, and NOT to be built on
+
+| Repo | Licence (read) | Bytes | Why not |
+|---|---|---|---|
+| [aloth/origin-lens](https://github.com/aloth/origin-lens) | **GPL-3.0** | 35,149 | Copyleft; a hosted verifier cannot use it. 🔴 **The GitHub badge says GPL-3.0 and this KB's own v4 instrument said AGPL-3.0** — because GPL-3.0 §13 *names* the Affero GPL. The bytes settle it: GPL-3.0 = 35,149 B, AGPL-3.0 = 34,523 B. `Pattern 408`. |
+
+### The vocabulary repos — real, read, and **not** what this KB said they were
+
+| Repo | Licence file (read) | Bytes | What it actually grants |
+|---|---|---|---|
+| [creator-assertions/identity-assertion](https://github.com/creator-assertions/identity-assertion) | `license.md` | **880** | 🔴 **W3C Patent Policy (2004) for the SPECIFICATION; Apache-2.0 only for sample code; the Patent Policy PREVAILS on conflict.** |
+| [creator-assertions/training-and-data-mining-assertion](https://github.com/creator-assertions/training-and-data-mining-assertion) | `license.md` | **880** | Same file, **byte-identical** (`md5 24e6ea6c…`). Carries the four-term training vocabulary. |
+| [creator-assertions/metadata-assertion](https://github.com/creator-assertions/metadata-assertion) | `license.md` | **880** | Same file, byte-identical. |
+| [Michael2701/FilmCrewCodex](https://github.com/Michael2701/FilmCrewCodex) | `LICENSE` + `NOTICE` | **11,358** | **Genuine, canonical Apache-2.0.** `VERSION` reads `0.10.0`. **This is the one in the group that `Pattern 392` described correctly.** |
+
+🔴 **`Pattern 392` step 6 told three passes to speak "C2PA's vocabulary via `FilmCrewCodex`'s
+`fcc-provenance-consent` (Apache-2.0, vendorable)". Half of that is wrong.** FilmCrewCodex is
+Apache-2.0 and vendorable; **the CAWG specifications are not Apache-2.0**, and `LICENSE` **404s** on
+all three CAWG repos while `license.md` answers — the same filename-case trap that manufactured a
+false absence for OpenCATS at pass 141. See `Pattern 407`.
+
+**Denominator, declared and not inflated:** 22 repositories cited, **22 licence files read by
+bytes, 22 of 22 answered, 0 inferred from a badge**. 2 of the 22 are COMPOSITE (9.1%). Three rows
+are published as cautions rather than recommendations, and are labelled as such. Nothing in the
+tables above is a header, an example or a placeholder.

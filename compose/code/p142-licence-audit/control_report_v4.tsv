@@ -1,0 +1,8 @@
+repo	files_found	paths	bytes	primary	declared_multi	families	components	verdict
+opencats/OpenCATS	1	LICENSE.md:96038d21	43229	CATS-PL	YES	mpl,cats,mplsecondary-mention-only	0	COMPOSITE
+SonyResearch/Woosh	2	LICENSE.MIT:31f2c03b,LICENSE.Apachev2:faf79351	11312	Apache-2.0	no	apache,mit	0	COMPOSITE
+ChurchCRM/CRM	1	LICENSE:b967f1d3	1076	MIT	no	mit	0	single
+OpenMontageInc/OpenMontage	1	LICENSE:eb1e6478	34523	AGPL-3.0	no	agpl	0	single
+Anjok07/ultimatevocalremovergui	1	LICENSE:7823d05d	1896	MIT	no	mit	0	single
+Michael2701/FilmCrewCodex	1	LICENSE:2a944942	11358	Apache-2.0	no	apache	0	single
+contentauth/c2pa-rs	2	LICENSE-MIT:758bf9ce,LICENSE-APACHE:2c6bc26c	12418	Apache-2.0	no	apache,mit	0	COMPOSITE

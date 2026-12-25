@@ -1,0 +1,3 @@
+548a6442f974506f78bfb955a2ee2411069dd669
+   ^ Michael2701/FilmCrewCodex HEAD at vendoring, VERSION=0.10.0, Apache-2.0 (11358 B)
+e203ac5e795cd4000d53d0d12cab144c1bcc1111  creator-assertions/training-and-data-mining-assertion HEAD at vendoring

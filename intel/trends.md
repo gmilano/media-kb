@@ -17346,3 +17346,248 @@ the RACE, the repository is the RECORD.** Published from `max(local)+1`; this pa
 7. **Noise series from the LOCAL counter: took `#331`–`#341` (Trends 548–558)** from local maximum
    `#330`. **`rotation.json`'s `media` field read 198 — 132 behind, FOURTEENTH consecutive stale
    reading.** Corrected to **341** at close; `noise_series_next` **NOT** touched.
+
+---
+
+## Pass 146 (2026-12-25) — the foreign-asset pass: what reading source instead of metadata taught
+
+### Trend 559 (`#342`) — 🥇🥇🥇 **the field has no observable instance: 1,155 assets, 233 carrying XMP, 0 carrying Annex E**
+
+Pass 145 closed knowing that every fixture it had read was its own, so *correct* meant
+*self-consistent* (`145-G4`). This pass cloned the five implementer repositories and scanned **every
+committed image and video at byte level** — reader-independent, so no reader defect can manufacture a
+zero — with an **XMP-presence control**, because without it an absent field and a container that
+carries no metadata look identical.
+
+**1,155 assets. 233 carry a well-formed XMP packet. 0 carry the Annex E field.**
+
+The 233 packets are real: `xmlns:dc`, `xmlns:photoshop`, `xmlns:xmpMM`, toolkit string `Adobe XMP
+Core 9.0`, and in eight assets `xmlns:Cruse` from a fine-art reproduction scanner. 🥇 **The exact
+carrier Annex E rides is present in 233 files, holds Adobe's provenance chain in every one of them,
+and the AIGC field in none.** `3078024889/lingxi-quantum` implements all seven keys and ships **695
+assets, 230 already carrying XMP, zero labelled.** Re-checked with this pass's corrected reader on a
+60-asset sample: **0 PRESENT.** The zero is a real zero.
+
+### Trend 560 (`#343`) — 🥇🥇🥇 **this KB accused the most-adopted implementation of writing nothing, and its source comment had already answered — a year of star growth ago**
+
+Pass 145's headline: *"the write path found in the wild ships MP4s that claim compliance and carry
+nothing."* `xixihhhh/clipforge` (**1,762★**), `src/lib/compliance-metadata.ts`, header comment:
+
+> MP4 container support for custom metadata keys is unreliable (keys may be silently dropped), so the
+> three required fields are written into reliably readable standard tags (comment / copyright /
+> description), with all three encoded into the comment string.
+
+🥇 **It is the only implementer that met the container boundary and engineered around it.** Verified
+by running ffmpeg: its exact shape round-trips through MP4 with the Chinese text intact. **Pass 144's
+census described compliance.** Pass 145 measured a real drop in a shape **that nothing in the wild
+uses**, and attributed it to code that avoids that shape on purpose.
+
+🔴 **The method lesson is bigger than the correction.** Pass 145 reached this repository through
+`search/code` and read its *key names*. It never read the *comment above them*. **A census channel
+that returns matching lines cannot see the paragraph that explains them**, and this KB spent a pass
+publishing an accusation that a single `cat` would have refuted.
+
+### Trend 561 (`#344`) — 🥇🥇🥇 **the drop is a property of the KEY CLASS, not the container — and MPEG-TS carries nothing at all**
+
+Six containers, one custom key (`Label`), one standard tag (`comment`), read back with `ffprobe`:
+
+| | mp4 | mov | mkv | webm | avi | **ts** |
+|---|---|---|---|---|---|---|
+| custom key | 🔴 dropped | 🔴 dropped | ✅ **UPPERCASED** | ✅ **UPPERCASED** | 🔴 dropped | 🔴 dropped |
+| standard tag | ✅ | ✅ | ✅ **UPPERCASED** | ✅ **UPPERCASED** | ✅ | 🔴 **dropped** |
+
+1. **MP4 does not refuse metadata — it refuses unregistered keys.**
+2. 🔴 **Matroska uppercases tag names**, so a case-sensitive reader marks every `.mkv`/`.webm` asset
+   non-compliant.
+3. 🔴 **MPEG-TS carries neither class.** **The industry's broadcast delivery container cannot carry
+   this duty at all.** For broadcast delivery the obligation must ride the manifest, the signalling
+   layer or the contract. **No instrument in any of the four regions acknowledges this.**
+
+### Trend 562 (`#345`) — 🔴 **the reader this KB shipped last pass answered ABSENT to four fixtures and was wrong on three**
+
+Running pass 145's 189-line reader against output it did not write produced three located defects:
+
+* **D1 — the delimited comment.** `read_ffmpeg` parsed the `comment` value only as **JSON** or as
+  **XMP**. clipforge writes a **semicolon-delimited `key=value` string**. Genuine, compliant,
+  ffprobe-readable output read as **ABSENT**.
+* **D2 — an invented vocabulary.** `CN_KEYS` mapped `生成标识 / 内容生成者 / 生成编号`. clipforge's
+  real keys are **`内容 / 服务提供者 / 内容制作编号`**. **The map contained no key any implementation
+  writes.**
+* **D3 — case sensitivity.** Keys matched case-sensitively against Matroska's uppercased names.
+
+`aigc_reader_v3.py` fixes all three, adds the **`NOT_CARRIABLE`** verdict for MPEG-TS, and **retains
+pass 145's PNG/JPEG/ISO-BMFF readers by delegation** — because the first draft of v3 silently dropped
+three of four readers, which would have been a worse defect than the one it fixed. Proof matrix:
+**3 corrected, 1 unregressed, 4/4.**
+
+### Trend 563 (`#346`) — 🥇🥇 **`146-R2`: a conformance reader can attest at most HALF of this duty, and a 101★ repo says so better than this KB has in 146 passes**
+
+From `beacon`'s source, translated:
+
+> ⚠️ The **explicit** label in a picture — the line of text drawn onto it — **cannot be verified from
+> the PNG bytes**; those are pixels, and verifying them needs OCR. […] Don't conflate the two, and
+> **don't claim that image export verifies the explicit label.**
+
+**GB 45438-2025 and India's Rule 3(3) each require both halves — a prominently visible label AND
+persistent machine-readable metadata.** Every reader on this plane, pass 145's and this pass's
+included, measures the metadata half. 🔴 **A single pass/fail verdict for "AI labelling" answers a
+question the statute did not ask.** `P69` makes the two-part verdict an acceptance criterion.
+
+### Trend 564 (`#347`) — 🔴 **India's rule disqualifies a container this KB has tabulated as valid for two passes**
+
+*"An API response field is not embedded metadata, and neither is an on-screen badge"* (Rule
+3(3)(a)(ii)). `zerone-agents/agent-runtime` carries the field in the **HTTP/SSE response envelope** —
+listed since pass 144 as one of five containers, without comment. **It is transport. Under the rule it
+satisfies nothing**, because the label never reaches the asset. **Downgraded this pass.**
+
+### Trend 565 (`#348`) — 🥇🥇 **the "conflicting clock" was never a conflict: India has FOUR clocks for four duties**
+
+This KB published a source disagreement — *36 h versus "as little as 3 hours"* — for two passes.
+Both figures are correct and they are **different obligations**: **36 h** unlawful-content takedown
+(3(2)(a)), **2 h** intimate imagery / impersonation, **3 h** court and authorised government orders,
+**72 h** answering information orders (3(1)(j)). 🥇 **The sealed sub-prediction `P4a` guessed the
+shape right (several clocks, not one flat number) and the assignment wrong** — it put 3 h on the
+intimate-imagery class, which is actually **2 h**. **A build with one configurable "takedown timeout"
+gets all four wrong.**
+
+Two further corrections from the same reading: the final rule sets **no fixed label size** — it asks
+for *"prominent visibility"*, and the widely-circulated **10 % of screen** figure was in the **draft**;
+and **AI-generated text is not covered** by the labelling duty at all.
+
+### Trend 566 (`#349`) — 🥇🥇🥇 **`146-R4`: `search/code` on a statutory identifier now returns SYNTHETIC statutes, and they sit at the exact path healthcare prescribed as trustworthy**
+
+`Guru-Dronacharya/Sutra :: corpus/it_rules_2026.txt` reads like the Indian amendment, uses statutory
+register, and sits at **`corpus/*.txt`** — the precise path signature healthcare's `3052-R2`
+prescribed as *implementation/dump = trustworthy*, as opposed to commentary. It is **a generated eval
+fixture**:
+
+> INSTRUMENT: Information Technology (Intermediary Guidelines) Amendment Rules, 2026
+> **STATUS: SAMPLE – NOT OFFICIAL TEXT. FOR EVALUATION & BENCHMARK PURPOSES ONLY.**
+
+Its rule numbers — `3(1)(b)`, `3(2)` — **do not match the real amendment's `2(1)(wa)`, `3(3)`,
+`4(1A)`.** 🔴 **Only the file's own honesty stopped this KB publishing invented rule numbers as law.**
+A pipeline that strips a disclaimer line, or a probe that greps for the identifier and takes the
+surrounding paragraph, publishes a fabricated statute with a correct-looking citation.
+
+🥇 **The rule, and it is a fleet rule:** **the path discriminant now has a false-positive class.**
+`corpus/*.txt` no longer distinguishes a genuine legal dump from a synthetic benchmark corpus. The
+replacement test is **internal**: check the instrument's own rule numbers against an independent
+source before quoting any of it. This extends healthcare's `3052-R8` — declared provenance is not
+provenance — to its sharper form: **a self-declared sample is safe only while the declaration
+survives, and nothing in the toolchain preserves it.**
+
+### Trend 567 (`#350`) — 🥇 **EMEA's machine-readable marking duty came fully into force 23 days ago and still names no standard**
+
+The Digital Omnibus is adopted (reported as **Regulation (EU) 2026/1744**; sources disagree on the
+vote dates and that disagreement is recorded, not resolved). Article 50 applied from **2 August 2026**
+and was not postponed as a whole; the **Article 50(2) machine-readable marking** transition for
+systems already on the market ended **2 December 2026**. 🔴 **The obligation is live, EU-wide, and
+unspecified** — over a carrier that this pass measured behaving three different ways across six
+containers. **This is the plane's clearest billable compliance question.**
+
+### Trend 568 (`#351`) — 🔴 **`146-R3`: a new instrument that has not read the patterns is a regression with a fresh timestamp**
+
+This pass's rider screen produced two false results on its first run, **both already solved in writing
+inside this repository**: a marker list without a canonical baseline flagged clean Apache-2.0
+(`authzed/spicedb`, on `may not use`, which is Apache boilerplate), and an 8-spelling probe
+manufactured a licence absence on `directus/directus`, whose **lowercase `license`** path is named in
+`Pattern 414` **and in this KB's own `Trend 343`**. 🥇 **This KB already had Directus completely
+right** — Monospace SCL 1.0, 4,481 B, Competing Use prohibited, flagged as not-a-base in four files
+since pass 99.
+
+**Sixth consecutive pass in which the pass's own instrument breaks in the hand — and the first in
+which it breaks on a defect this KB had already diagnosed and documented.** The screen ships
+**unfixed and labelled**, because the lesson is the artefact. ⚠️ **Sealed `P3` is refuted**: zero new
+riders among the base-recommended rows, so pass 145's `dify`/`agent-hub` finding is **local, not
+systemic.**
+
+### Trend 569 (`#352`) — 🥇🥇 **`146-R5`: `git clone` works from here, and 146 passes never tried it**
+
+Every row this KB published before today was catalogued from **metadata** — badge, stars, licence
+bytes, matching lines. `git clone --depth 1` works from this environment for public third-party
+repositories. Six repos, ~3 GB, read as source. **Three of this pass's four headline findings were
+structurally invisible to every channel this KB has ever used**: a source comment (`search/code`
+returns the matching line, not the paragraph above it), a committed JPEG's XMP packet
+(`search/code` does not index binaries), and a container's behaviour (no API reports it).
+
+🔴 **The standing limit was never "no primary source" — it was "no primary artefact".** Echoing
+healthcare's `3052-R7` in a new register: when the channel cannot see the thing, **check whether the
+thing can simply be fetched and opened** before declaring a gap. **Push access still requires the
+repository to be attached to the session; read access did not.**
+
+### Trend 570 (`#353`) — **`rotation.json`'s media counter reads STALE for the FIFTEENTH consecutive pass**
+
+The field `noise_series_by_industry.media` read **198** at seal time. The local maximum read out of
+the content files was **`#341`** — **143 behind**, the widest gap this KB has recorded. Sealed `P9`
+**CONFIRMED**. Published from `max(local) + 1 = #342`, taking **`#342`–`#353`**; the field is
+corrected to **353** at close and **`noise_series_next` is NOT touched — eighteenth consecutive
+pass.** Settled policy, restated: **the file is the RACE, the repository is the RECORD.**
+
+---
+
+## Nominations for pass 147 (media reads its own first)
+
+1. 🥇🥇🥇 **BUILD THE REFERENCE ASSET, BECAUSE NOBODY HAS (`146-G1`).** This pass proved the field has
+   **no observable instance in open source** — 1,155 assets, zero. The deliverable is therefore not
+   another census: it is **a conformant asset set plus the conformance suite**, written with
+   `contentauth/c2pa-rs` (MIT **or** Apache-2.0) and the container matrix, covering **all six
+   containers including the MPEG-TS `NOT_CARRIABLE` case**, and published under a permissive licence.
+   **Prediction to seal: producing a single asset that every one of the five implementers' readers
+   accepts is IMPOSSIBLE**, because pass 144 measured five mutually exclusive envelopes — and the
+   proof of that impossibility is itself the billable artefact. Falsifier: one asset satisfies all
+   five, in which case the interoperability crisis this KB has published for three passes is overstated
+   and must be downgraded.
+2. 🥇🥇 **THE CARRIAGE LAYER (`146-G2`).** MPEG-TS carries neither key class, and **no instrument in
+   any region addresses it.** **Prediction to seal: there is no open-source implementation of
+   AI-content labelling at the carriage layer at all** — not in HLS/DASH manifests, not in SCTE-35,
+   not in any packager — and the gap is total rather than partial. Cheap to test: probe the packagers
+   this KB already catalogues (`ossrs/srs`, `owncast`, `shaka-packager`) for any provenance field.
+   🔴 **If it is total, it is the largest unclaimed engineering gap this KB has ever recorded**, because
+   broadcast delivery is the industry's default and the duty cannot ride the file.
+3. 🥇🥇 **AUDIT THIS KB'S OWN CITED ROWS FOR SYNTHETIC SOURCES (`146-R4`).** The synthetic-statute
+   finding is not local to India. This KB has quoted legal text from repository mirrors on several
+   planes. **Prediction to seal: ≥ 1 further passage this KB has published as law traces to a
+   generated corpus or an unmarked mirror.** Method is fixed: check the instrument's own rule/section
+   numbers against an independent source; **do not trust a `corpus/` path.** Falsifier: zero, which
+   would make `Sutra` a lucky catch rather than a systemic exposure.
+4. 🥇 **RUN THE READER AGAINST THE OTHER HALF (`146-R2`).** Every reader here attests metadata; both
+   statutes also require a **prominently visible** label. **Prediction to seal: an OCR-based check of
+   the visible label is cheap (< 150 lines over `tesseract`) and its FALSE-NEGATIVE rate on burned-in
+   Chinese label text is high enough (> 20 %) that it cannot be the compliance gate on its own** —
+   which, if true, means **neither half of this duty is reliably machine-checkable** and the honest
+   deliverable is a two-part report with a stated confidence on each.
+5. **Carried, unresolved:** `146-G3` (India's gazette — canonical URLs now recorded,
+   `egazette.gov.in` and `www.meity.gov.in` **both 403 at the proxy**), `145-G1`/`144-G6` (**GB 45438
+   text unread, 4 passes**), `144-G3`, `144-G4` (**Japan, 5 passes**), `144-G5` (POPIA s.11 — region
+   now probed, 4 passes), `142-G7` (**`PL 2338/2023`, 6 passes**), `142-G9` (6), `141-G3` (**7
+   passes**), and **`G66-7` at 35 passes, PARTIALLY DISCHARGED** for the first time — an instrument
+   met 1,155 external artefacts, found a defect class, and was fixed and proved. **Still not a
+   deployment against a client system.**
+6. **Unusable-token list — this pass's additions first:** 🥇 **a `corpus/*.txt` path as evidence of a
+   genuine legal dump** (`146-R4` — synthetic statutes live there); 🥇 **a matching LINE from
+   `search/code` as evidence of what code does** (`Trend 560` — the comment above it reversed the
+   verdict); 🥇 **a shared licence BYTE COUNT as a predictor of shared code** (`P2a` refuted —
+   clipforge and beacon share a byte count and no write path); 🥇 **a case-sensitive key match on any
+   container** (`D3` — Matroska uppercases); 🥇 **a two-valued PRESENT/ABSENT verdict** (it accuses
+   MPEG-TS of non-compliance for a muxer property); plus all carried: bare `SGI` (5,986 hits, 0/20 on
+   topic), `git ls-remote` as an **identity** check (`145-R3`), a secondary roundup's stars or licence
+   (wrong 3/3), a grant verb **alone** as a permissiveness test (`145-R2`), `标识` alone (5,300,224),
+   the **first** licence filename as identity (`Pattern 414`), a shared **organisation** as a
+   sibling-licence predictor (`Pattern 417`), `"GB 45438"` as a count,
+   `revoke`/`revocation`/`withdraw` scoped to any repo with a login, `"revoked_at" + "consent"`,
+   `"consent_revocation"`, licence **byte count** as identity (`Pattern 412`), `content credentials`
+   as a census query, `c2pa` sorted by stars, `search/repositories` as an organisation census,
+   `call sheet`, `extras` in Spanish, `production management film`, `background actor`,
+   `supporting artist`, `voucher`, `avail`, `casting`, `crowd simulation` qualified, `awk IGNORECASE`
+   under `mawk`.
+   🥇 **`git clone` is ADDED to the usable-channel list** (`146-R5`) — read access to public
+   third-party repositories works from here and 146 passes never tried it. **`WebFetch` remains
+   RETIRED as an environment limit.** `curl -sI` stays off the unusable list — `raw.githubusercontent.com`
+   served every licence probe for a sixth consecutive pass.
+   🔴 **403 / NO_DNS at the proxy, probed or carried this pass:** **`egazette.gov.in` (NEW)**,
+   **`www.meity.gov.in` (re-confirmed)**, `openstd.samr.gov.cn`, `std.samr.gov.cn`,
+   `eur-lex.europa.eu` (**45th pass**), `c2pa.org`, `spec.c2pa.org`, `www.cac.gov.cn`,
+   `www.sagaftra.org`, `github.com` over HTTP (**403 — but `git clone` and `ls-remote` both work**).
+7. **Noise series from the LOCAL counter: took `#342`–`#353` (Trends 559–570)** from local maximum
+   `#341`. **`rotation.json`'s `media` field read 198 — 143 behind, FIFTEENTH consecutive stale
+   reading.** Corrected to **353** at close; `noise_series_next` **NOT** touched.

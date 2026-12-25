@@ -7472,3 +7472,60 @@ not merely identified its licence family. The screen is in
 **No permissive production-planning platform** has been found for this industry in six passes.
 Nothing on this plane changes that, and this pass did not probe for it. **Stated, not silently
 dropped.**
+
+---
+
+## Pass 146 (2026-12-25) — the customisable bases, re-screened for riders, and the screen's own two defects
+
+### 🥇🥇 The rider screen found no new rider, and that is a real answer
+
+This pass sealed `P3`, predicting **≥ 2 further base-recommended repositories** would turn out to
+carry conditions above a permissive text, after pass 145 found two. Re-running the `145-R2` screen
+over the repositories this file recommends as **bases**: **zero new riders.** Pass 145's `dify` /
+`agent-hub` finding looks **local**, not systemic — stated here because a refuted prediction is the
+cheapest true thing this KB produces.
+
+🔴 **But the screen raised two candidates and both were its own defects**, so the clean result is
+reported together with the instrument's error rate:
+
+| Repo | Screen said | Verified truth | The screen's defect |
+|---|---|---|---|
+| [authzed/spicedb](https://github.com/authzed/spicedb) | 🔴 rider | ✅ **Apache-2.0, clean** (11,342 B, **under** canonical 11,357 B) | the marker `may not use` is **canonical Apache-2.0 boilerplate** |
+| [directus/directus](https://github.com/directus/directus) | ⛔ no licence file (8 spellings) | 🔴 **bespoke licence — already correctly recorded in this file since pass 99** | the file is at **lowercase `license`** |
+
+### 🥇 The bases, re-verified this pass
+
+| Platform | Licence (bytes, by grant verb) | Repo | ★ | Safe as a base? |
+|---|---|---|---|---|
+| **Ghost** | **MIT** (1,064 B) | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | 56,021 | ✅ **Yes.** Still the cleanest publishing base in this file. |
+| **Komga** | **MIT** (1,074 B) | [gotson/komga](https://github.com/gotson/komga) | — | ✅ Yes — media library/server. |
+| **Subtitle Edit** | **MIT** (1,070 B) | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | — | ✅ Yes — subtitle/caption tooling. |
+| **SPX-GC** | **MIT** (1,077 B) | [TuomoKu/SPX-GC](https://github.com/TuomoKu/SPX-GC) | — | ✅ Yes — broadcast graphics control. |
+| **c2pa-rs / c2pa-python** | **MIT (1,082 B) OR Apache-2.0** | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 470 / 114 | ✅ Yes, **at the licensee's option** — take the Apache half for the patent grant. |
+| **Mozilla Hubs** | ⚠️ **MPL-2.0** (16,725 B) | [Hubs-Foundation/hubs](https://github.com/Hubs-Foundation/hubs) | — | ⚠️ **Qualified.** File-level share-alike: modified MPL files stay MPL. Usable as a base, **not** as a silent fork. 🔴 **This KB's grant-verb law classifies MPL as `OTHER` — it has no rule for weak copyleft.** |
+| **AzuraCast** | 🔴 AGPL-3.0 (34,282 B) | [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | — | 🔴 No for a product; fine for a client's own deployment. |
+| **Directus** | 🔴 **Monospace SCL 1.0** (4,481 B, lowercase `license`) | [directus/directus](https://github.com/directus/directus) | 39,005 | 🔴 **No.** Competing Use prohibited; licence-key circumvention forbidden. **Unchanged since pass 99 and re-verified today.** |
+
+### 🔴 The platform-shaped trap of this pass
+
+[`datacendia/decision-governance-infrastructure`](https://github.com/datacendia/decision-governance-infrastructure)
+(**CC BY 4.0, 1,241 B; badge `NOASSERTION`; 1★; pushed 2026-04-09**) presents as governance
+*infrastructure* and supplies **4 of the 6** results this plane returns for Africa/Middle East. It is
+**prose under a documentation licence** — `DCII_Framework_v2.1.md`, `primitive-specifications.md`,
+`GLOBAL-REGULATORY-EQUIVALENCE.md`. ⚠️ **Nothing to deploy.** Cite it as a source, never schedule it
+as a component, and note that a region's entire apparent coverage here is **one vendor's white paper
+set**.
+
+### 🥇 The vertical question this plane actually raises
+
+There is **no platform on this plane at all** — no Odoo, no OpenMRS. What exists is a **field**
+(seven keys in a registered XMP namespace), five disagreeing writers, and **zero assets in the wild
+that carry it**. The customisable base for an AI-labelling engagement is therefore **not a platform**:
+it is `contentauth/c2pa-rs` for provenance plus **a container-aware writer you build**, because —
+measured this pass — the container decides what can be written at all, and **MPEG-TS can carry
+nothing**.
+
+### 🔴 Gap carried: `141-G3`, seventh pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass; the plane was the
+labelling implementation layer. Declared rather than silently dropped.

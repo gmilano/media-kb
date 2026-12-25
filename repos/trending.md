@@ -10,6 +10,80 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 146) — 🥇🥇🥇 **the container boundary is a property of the KEY CLASS, not of the container — and the broadcast delivery container carries neither**
+
+This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.
+
+### The infrastructure finding of this pass, measured with ffmpeg rather than inferred
+
+Pass 145 concluded that *"the ISO-BMFF family silently refuses the field."* That is **half true, and
+the missing half is the whole engineering answer.** Writing one **custom** key (`Label`) and one
+**standard** key (`comment`) into six containers and reading both back with `ffprobe`
+(`compose/code/p146-foreign-asset/container_matrix.sh`):
+
+| Container | custom key `Label` | standard key `comment` | key case on read-back |
+|---|---|---|---|
+| **mp4** | 🔴 **DROPPED** | ✅ survives | as written |
+| **mov** | 🔴 **DROPPED** | ✅ survives | as written |
+| **mkv** | ✅ survives | ✅ survives | 🔴 **UPPERCASED** |
+| **webm** | ✅ survives | ✅ survives | 🔴 **UPPERCASED** |
+| **avi** | 🔴 **DROPPED** | ✅ survives | as written |
+| **ts** (MPEG-TS) | 🔴 **DROPPED** | 🔴 **DROPPED** | — |
+
+🥇 **Three infrastructure facts, none of them previously in this KB:**
+
+1. **MP4 does not refuse metadata — it refuses *unregistered keys*.** Standard tags survive it
+   perfectly, Chinese text intact. This is exactly why `clipforge` writes into
+   `comment`/`copyright`/`description` and why pass 145's accusation against it was wrong.
+2. 🔴 **Matroska uppercases tag names.** `Label` comes back as `LABEL`, `comment` as `COMMENT`. **Any
+   case-sensitive conformance reader reports every `.mkv` and `.webm` asset as non-compliant** — and
+   pass 145's reader was case-sensitive, so it did.
+3. 🔴 **MPEG-TS carries neither key class.** **The industry's broadcast delivery container cannot
+   carry this duty at all** — not as a custom key, not as a standard tag. For a broadcaster the
+   obligation cannot ride the file, and must ride the **carriage layer** (manifest, SCTE signalling,
+   contract) or it does not travel. **This is the single most commercially consequential row this
+   plane has produced**, and no statute measured on this plane acknowledges it.
+
+### 🥇🥇 The correct verdict set is three-valued, not two
+
+A reader that answers only `PRESENT`/`ABSENT` **accuses MPEG-TS of non-compliance for a property of
+the muxer**. `aigc_reader_v3.py` adds **`NOT_CARRIABLE`**, and that is now a required verdict for
+anything this KB ships against this plane:
+
+| Fixture | v1 (pass 145) | v3 (this pass) | What it proves |
+|---|---|---|---|
+| `xmp7.png` (seven keys, XMP) | PRESENT | PRESENT | the XMP path is **not regressed** |
+| `shapeA.mp4` (clipforge's real shape) | 🔴 ABSENT | ✅ **PRESENT** | `D1` — the delimited `comment` value |
+| `tsfix.mkv` (custom keys, Matroska) | 🔴 ABSENT | ✅ **PRESENT** | `D2`/`D3` — key case-folding |
+| `out.ts` (MPEG-TS) | 🔴 ABSENT | ✅ **NOT_CARRIABLE** | the container, not the asset, is the limit |
+
+**v1 answered ABSENT to all four. Three of those four answers were wrong**, and the fourth was right
+for the wrong reason.
+
+### The platform layer, and a base this KB recommends
+
+The `145-R2` rider screen was re-run over the repositories cited as **bases** in
+`verticals/solutions.md`. Result, stated against this pass's own prediction (`P3`, which expected ≥2
+new riders): **no new rider was found**, and the two candidates the screen raised were **both its own
+defects** —
+
+| Repo | Screen said | Truth | Why |
+|---|---|---|---|
+| [authzed/spicedb](https://github.com/authzed/spicedb) | 🔴 rider | ✅ **Apache-2.0, clean** (11,342 B) | the marker `may not use` is **inside canonical Apache boilerplate** |
+| [directus/directus](https://github.com/directus/directus) | ⛔ no licence file | 🔴 **bespoke licence, already correctly recorded here** | the file is at **lowercase `license`**, which this KB's own `Trend 343` and `Pattern 414` already prescribe probing |
+
+🥇 **This KB already had Directus right** — `Monospace Sustainable Core License 1.0`, 4,481 B,
+Competing Use prohibited, licence-key circumvention forbidden, flagged as *not* a base in four files.
+**The probe written this pass reproduced a false negative that this KB had already diagnosed and
+written a pattern step against.** That is the finding: **a new instrument that does not read the
+patterns is a regression with a fresh timestamp.**
+
+| Repo | Licence (bytes, by grant verb) | ★ | Push | Note |
+|---|---|---|---|---|
+| [datacendia/decision-governance-infrastructure](https://github.com/datacendia/decision-governance-infrastructure) | ⚠️ **CC BY 4.0** (1,241 B) — badge `NOASSERTION` | 1 | 2026-04-09 | **New.** `P6` instance: badge and bytes disagree. **CC BY on a governance *framework* licenses the prose, not an implementation** — and it is 4 of the 6 hits for Africa/Middle East on this plane. |
+| [directus/directus](https://github.com/directus/directus) | 🔴 **Monospace SCL 1.0** (4,481 B), lowercase `license` | 39,005 | — | Re-verified unchanged. **Not a base.** |
+| [authzed/spicedb](https://github.com/authzed/spicedb) | **Apache-2.0** (11,342 B) | — | — | Cleared; the screen was wrong, not the row. |
+
 ## 2026-12-25 (pass 145) — 🥇🥇🥇 **the infrastructure of this plane has a container boundary nobody documented: the ISO-BMFF family silently refuses the field**
 
 This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.

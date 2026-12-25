@@ -9,6 +9,67 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 146) — 🥇🥇🥇 **the agents on this plane write a field that exists in no asset anywhere: 1,155 committed assets, 233 carrying XMP, 0 carrying Annex E**
+
+**Census channel, declared before the numbers** (`146-R1`): existence by `git ls-remote`, stars/push
+by `search/repositories` with a `repo:` qualifier, licence **by bytes** across 22 spellings × 2
+branches classified by grant verb, every `search/code` probe carrying `-repo:gmilano/media-kb`.
+🥇 **New channel: `git clone --depth 1` of the repositories themselves** — it works from here, and
+146 passes of this KB had never tried it. Six repos, ~3 GB, read as source instead of as metadata.
+
+### What moved this week
+
+🥇🥇🥇 **The field has no observable instance in open source.** Scanning every committed image and
+video in the five implementer repositories at **byte** level: **1,155 assets, 233 carrying a
+well-formed XMP packet, 0 carrying the Annex E field.** The control matters — without it, "no field"
+and "no metadata" look identical. The 233 packets carry `dc`, `photoshop`, `xmpMM` and the toolkit
+string `Adobe XMP Core 9.0`. **The exact carrier the standard rides is present in 233 files, holds
+Adobe's provenance chain in all of them, and the AIGC field in none.** `3078024889/lingxi-quantum`
+implements all seven keys and ships **695 assets, 230 already carrying XMP, zero labelled**.
+
+🥇🥇🥇 **This KB owes `clipforge` a correction, and the source wrote it down a year before this KB
+accused it.** Pass 145 published that the wild write path *"ships MP4s that claim compliance and carry
+nothing"*. `src/lib/compliance-metadata.ts` says, in its own header: *"MP4 container support for
+custom metadata keys is unreliable (keys may be silently dropped), so the three required fields are
+written into reliably readable standard tags (comment / copyright / description)."* **It is the only
+implementer that hit the container boundary and engineered around it.** Verified by running ffmpeg:
+its shape round-trips through MP4 intact, Chinese text and all.
+
+🥇🥇 **`AiyaFun/beacon` (101★) is the most careful implementation on the plane and states the boundary
+this whole plane elides**: the *explicit* label is pixels and **cannot be verified from bytes** — that
+needs OCR — so only the *implicit* label is machine-checkable, and it says plainly: *"don't claim that
+image export verifies the explicit label."* **Both China's and India's rules require both halves.
+Every reader on this plane attests one.**
+
+⚠️ **`zerone-agents/agent-runtime` is downgraded from implementation to transport.** India's rule, as
+read this pass: *"An API response field is not embedded metadata, and neither is an on-screen badge."*
+Its HTTP/SSE envelope shape has sat in this KB's container table as one of five valid shapes for two
+passes. **Under the rule it satisfies nothing.**
+
+🔴 **A 0★ MIT repository is the best source on India's duty this KB has ever reached.**
+[`shwetankg07/legal-radar`](https://github.com/shwetankg07/legal-radar) (**MIT, 1,070 B, 0★**, pushed
+2026-10-10) states the obligation rule by rule, with the rule numbers, and **resolves the clock
+conflict this KB has carried for two passes** (see `intel/market.md`). Second consecutive plane where
+the most useful row has almost no stars.
+
+⛔ **New unusable artefact class: the synthetic statute.** `Guru-Dronacharya/Sutra ::
+corpus/it_rules_2026.txt` reads like the Indian amendment, sits at the exact `corpus/*.txt` path that
+healthcare's `3052-R2` prescribes as the trustworthy signature, and is **a generated eval fixture** —
+self-labelled *"SAMPLE – NOT OFFICIAL TEXT"*, with rule numbers that **do not match the real rule**.
+Only its own honesty stopped it being published here as law.
+
+### Agent rows touched this pass
+
+| Repo | Licence (bytes, grant verb) | ★ | Push | Change |
+|---|---|---|---|---|
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 AGPL-3.0 (34,523 B) | 1,762 | 2026-12-25 | 🥇 **Correction: clears the container boundary and documents it** |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 AGPL-3.0 (34,523 B) | 101 | 2026-12-13 | 🥇 **Upgraded — states its verification boundary** |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | MIT (1,063 B) | 2 | 2026-11-17 | ⚠️ **Downgraded to transport** |
+| [shwetankg07/legal-radar](https://github.com/shwetankg07/legal-radar) | **MIT** (1,070 B) | 0 | 2026-10-10 | 🥇 **New — the operational reading of India's rule** |
+| [Guru-Dronacharya/Sutra](https://github.com/Guru-Dronacharya/Sutra) | ⛔ none (22×2) | 0 | 2026-12-01 | ⛔ **New — synthetic statute, do not cite** |
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | Apache-2.0 (11,357 B, patent ✅) | 1,310 | 2026-12-24 | Unchanged; 331 assets, 0 labelled |
+| [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | ⛔ none (22×2) | 2 | 2026-12-25 | 695 assets, 230 with XMP, **0 labelled** |
+
 ## 2026-12-25 (pass 145) — 🥇🥇🥇 **the two most-starred "open source" agents on this plane are licensed against multi-tenant service, and both hide it behind `NOASSERTION`**
 
 **Census channel, declared before the numbers** (`145-R1`): `repos/{owner}/{repo}` is scoped to this

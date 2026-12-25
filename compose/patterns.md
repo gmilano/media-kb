@@ -21196,3 +21196,140 @@ it wrote the label, but that its platform does not let anyone take it off. Taked
 **Acceptance criterion.** The asset carries label **and** metadata; the platform API refuses label
 removal and that refusal is tested; the takedown path is instrumented against a **3-hour** budget;
 and the compliance memo cites **G.S.R. 120(E)** with the unread-text caveat stated.
+
+---
+
+## P69 — The container-aware AI-labelling conformance kit: what to write, where it survives, and the half of the duty you cannot attest (Global; concrete, and it replaces `Pattern 415`'s single-verdict acceptance test)
+
+**Supersedes the acceptance criterion of `Pattern 415` and `Pattern 416`.** Those specified a reader
+that answers present/absent. Measured this pass, that verdict set is **wrong in two directions**: it
+reports compliant assets as absent (three ways), and it reports a container that *cannot carry the
+field* as non-compliant.
+
+### Step 1 — Write into the key class the container actually keeps
+
+Measured with ffmpeg, not inferred (`compose/code/p146-foreign-asset/container_matrix.sh`):
+
+| Container | Custom key (`Label`, `ContentProducer`, …) | Standard tag (`comment`, `copyright`, `description`) |
+|---|---|---|
+| **mp4 / mov** | 🔴 **silently dropped, exit 0** | ✅ survives |
+| **mkv / webm** | ✅ survives, **UPPERCASED** | ✅ survives, **UPPERCASED** |
+| **avi** | 🔴 dropped | ✅ survives |
+| **ts (MPEG-TS)** | 🔴 dropped | 🔴 **dropped** |
+
+**Therefore:**
+
+1. **For MP4/MOV — the industry's file deliverables — write the standard tags.** This is exactly what
+   [`xixihhhh/clipforge`](https://github.com/xixihhhh/clipforge) does (AGPL-3.0, **read the shape, do
+   not link**): three mandatory fields packed into `comment`, with `copyright` and `description`
+   carrying human-readable restatements.
+   ```sh
+   ffmpeg -i in.mp4 -c copy \
+     -metadata "comment=AIGC=1; 内容=AI生成合成; 服务提供者=<27-char code>; 内容制作编号=<id>" \
+     -metadata "copyright=AI-generated content by <provider>" \
+     -metadata "description=<human-readable disclosure>" out.mp4
+   ```
+   ✅ **Verified to round-trip intact, Chinese text included.**
+2. **For PNG/JPEG — write the standard's own XMP shape**, under
+   `xmlns:TC260="http://www.tc260.org.cn/ns/AIGC/1.0/"`, as a `<TC260:AIGC>` element with the **seven
+   keys flat** — *not* wrapped in `{"AIGC":{…}}`, which `wangzhishou/OneBox` (**Apache-2.0, 11,357 B,
+   patent grant** — the one implementer you may actually link) documents as wrong. For the
+   byte-level chunk writer, read
+   [`AiyaFun/beacon`](https://github.com/AiyaFun/beacon)'s `web/src/lib/deliverable/png-meta.ts`
+   (AGPL-3.0, **read, do not link**): hand-built `iTXt` chunk, keyword `AIGC`, CRC32, and a JPEG path
+   that **returns the input unchanged** when the `APP1` segment will not fit.
+3. 🔴 **For MPEG-TS — do not write to the file. It cannot carry the field.** Move the obligation to
+   the **carriage layer**: the HLS/DASH manifest, the signalling, or the delivery contract. **Say this
+   in writing to the client**, because no instrument in any of the four regions addresses it and the
+   client's compliance team will assume the file carries it.
+
+### Step 2 — Read with a THREE-valued verdict and case normalisation
+
+Use `compose/code/p146-foreign-asset/aigc_reader_v3.py`, not pass 145's reader, which answered
+**ABSENT to all four** fixtures and was wrong on three:
+
+```sh
+AIGC_V1_DIR=../p145-annexe-reader python3 -I aigc_reader_v3.py asset.mp4 asset.png asset.mkv asset.ts
+```
+
+| Verdict | Meaning | Why it must exist |
+|---|---|---|
+| `PRESENT` | the metadata half is there | — |
+| `ABSENT` | the container **can** carry it and it is not there | the only true non-compliance |
+| **`NOT_CARRIABLE`** | **the container cannot carry it** | MPEG-TS. Reporting `ABSENT` here accuses the asset of a muxer's property. |
+
+**Three mandatory reader behaviours**, each from a measured defect:
+
+* **Canonicalise key case** before matching — Matroska uppercases (`Label` → `LABEL`).
+* **Parse the `comment` value three ways** — JSON, XMP, **and semicolon-delimited `key=value`**. The
+  delimited form is the one the 1,762★ implementation actually writes.
+* **Accept both Chinese vocabularies** — the in-production `内容 / 服务提供者 / 内容制作编号` **and**
+  the ASCII TC260 names. A map containing only the names this KB guessed matches nothing in the wild.
+
+### Step 3 — Validate the value domain, not just presence
+
+`Label`'s domain in the standard is **`"1" | "2" | "3"`** (AI-generated / possibly / suspected).
+🔴 **clipforge writes `内容=AI生成合成` — a Chinese phrase, outside the domain.** It carries all three
+mandatory fields and a `Label` value the standard does not admit. **A presence check passes it; a
+domain check fails it.** Decide which one you are selling and say so.
+
+### Step 4 — 🥇 Attest BOTH halves, or state which half you measured (`146-R2`)
+
+**GB 45438-2025 and India's Rule 3(3) each require a prominently visible label AND persistent
+machine-readable metadata.** No byte-level reader can see the visible half — it is pixels, and
+verifying it needs OCR. `beacon`'s source says so plainly and tells its own callers not to claim
+otherwise. **Your report must therefore have two lines, not one:**
+
+```
+implicit (metadata) label : PRESENT      [machine-verified, aigc_reader_v3]
+explicit (visible) label  : NOT VERIFIED [pixels; requires OCR; enforced by render path]
+```
+
+⛔ **A single pass/fail verdict for "AI labelling" answers a question the statute did not ask**, and
+it is the specific claim a regulator can disprove with one screenshot.
+
+### Step 5 — Build the reference asset, because none exists (`146-G1`)
+
+**Measured this pass: 1,155 committed assets across the five implementer repositories, 233 carrying a
+well-formed XMP packet, 0 carrying the Annex E field.** There is no reference asset to diff against,
+no conformance suite to buy, and **the writers do not label their own repository assets**. Take
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (**MIT 1,083 B *or* Apache-2.0 11,335 B
+with patent grant — your option**) as the provenance base and ship the asset set as the **first
+deliverable**, under a permissive licence. It is the artefact the whole plane is missing.
+
+### Step 6 — Get the clocks right: there are four, not one
+
+| Clock | Duty |
+|---|---|
+| **36 h** | takedown of unlawful content (Rule 3(2)(a)) |
+| **2 h** | intimate imagery, nudity, sexual acts, impersonation incl. morphed images |
+| **3 h** | court orders and authorised government notices |
+| **72 h** | answering lawful government information orders (Rule 3(1)(j)) |
+
+⛔ **Do not build one configurable "takedown timeout".** Operational detail from
+[`shwetankg07/legal-radar`](https://github.com/shwetankg07/legal-radar) (**MIT, 1,070 B, 0★** — a
+zero-star repository is the best permissive source on this duty that this KB has reached), corroborated
+on rule numbers and dates by `nachi065/AI-Security-Wiki` (**CC-BY-SA-4.0 — cite, do not absorb**).
+Also from that reading: **no fixed label size** (the rule says *prominent visibility*; the **10 % of
+screen** figure was in the **draft**), and **AI-generated text is not covered**.
+
+### Step 7 — 🔴 Gate your own legal sources against synthetic statutes (`146-R4`)
+
+Before quoting any statutory text found in a repository:
+
+1. **Check the instrument's own rule/section numbers against an independent source.**
+   `Guru-Dronacharya/Sutra :: corpus/it_rules_2026.txt` cites `3(1)(b)` and `3(2)`; the real amendment
+   inserts **`2(1)(wa)`, `3(3)` and `4(1A)`.** **The numbers are the tell.**
+2. ⛔ **Do not treat a `corpus/*.txt` path as evidence of a genuine dump.** That signature now has a
+   false-positive class: the LLM-generated benchmark fixture, which self-labels *"SAMPLE – NOT
+   OFFICIAL TEXT"* — a label nothing in a toolchain preserves.
+3. **Mark every quotation with its grade.** India's text is **secondary in this KB**:
+   `egazette.gov.in` and `www.meity.gov.in` are **403 at this environment's proxy**. **Quote
+   G.S.R. 120(E) with the canonical URLs and tell the client the gazette has not been read.**
+
+**Acceptance criteria.** The writer picks its key class **from the container**; the reader
+**normalises case**, **parses the delimited comment**, and returns **`NOT_CARRIABLE`** for MPEG-TS;
+the `Label` **value domain** is checked, not just presence; the report carries **two lines, one per
+half of the duty**, with the visible half marked unverified unless OCR ran; a **reference asset set**
+ships as a deliverable; the four Indian clocks are **four timers**; and every statutory quotation
+has passed the **rule-number check** and carries its **source grade**.

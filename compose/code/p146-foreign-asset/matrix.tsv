@@ -1,0 +1,7 @@
+container	custom_key_Label	standard_key_comment	case_folded
+mp4	DROPPED	TAG:comment=AIGC=1	no
+mov	DROPPED	TAG:comment=AIGC=1	no
+mkv	TAG:LABEL=1	TAG:COMMENT=AIGC=1	YES(upper)
+webm	TAG:LABEL=1	TAG:COMMENT=AIGC=1	YES(upper)
+avi	DROPPED	TAG:comment=AIGC=1	no
+ts	DROPPED	DROPPED	no

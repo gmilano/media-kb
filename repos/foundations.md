@@ -13969,3 +13969,79 @@ ArtCraft contributors` 43→1,100) and **missed twice**, both for identifiable r
 adds a non-template suffix (+41). 🥇 **The formula is a test of TEMPLATE CONFORMANCE, not of licence
 identity — and it fails exactly where a legal team has touched the file, which is where you most want
 to read it.**
+
+---
+
+## Pass 146 (2026-12-25) — the foundations recovered by reading source instead of metadata
+
+🥇 **Channel note that reframes 146 passes of this file.** Every row in this file before today was
+catalogued from **metadata** — the API's badge, the star count, the licence bytes. This pass
+established that **`git clone --depth 1` works from this environment** and read six repositories as
+**source**, ~3 GB. Three of this pass's four headline findings were **invisible to every channel this
+KB has used**, because they are facts about code and about committed binaries, not about repository
+descriptions. **`search/repositories` cannot see a source comment and `search/code` cannot see a JPEG.**
+
+### 🥇🥇🥇 The foundational fact of this plane, measured at byte level
+
+| Measurement | Value |
+|---|---|
+| Committed image/video assets across the five implementer repos | **1,155** |
+| Carrying a well-formed XMP packet (the control) | **233** |
+| Carrying the **Annex E / TC260** field | **0** |
+
+**The carrier is proven and the field is unused.** The XMP that *is* present was written by
+mainstream creative tooling — `Adobe XMP Core 9.0`, plus `xmlns:Cruse` from a fine-art reproduction
+scanner — and carries `xmpMM:DocumentID`/`InstanceID`, which **is** a provenance chain, just not this
+one. 🔴 **The infrastructure for AI-content provenance already ships in these files and is being used
+for a different purpose.**
+
+### 🥇🥇 Container foundations — the matrix that belongs in every build on this plane
+
+Measured, not inferred (`compose/code/p146-foreign-asset/container_matrix.sh`):
+
+| Container | Custom key | Standard tag | Verdict for a build |
+|---|---|---|---|
+| mp4 / mov | 🔴 dropped | ✅ survives | **Use standard tags.** This is what `clipforge` does and why it works. |
+| mkv / webm | ✅ survives | ✅ survives | **Normalise case on read** — Matroska uppercases every key. |
+| avi | 🔴 dropped | ✅ survives | standard tags only |
+| **ts (MPEG-TS)** | 🔴 dropped | 🔴 **dropped** | 🔴 **The duty cannot ride the file. Move it to the carriage layer.** |
+
+### Foundational repositories, re-verified or added this pass
+
+| Repo | Licence (bytes, by grant verb) | ★ | Push | Why it is a foundation |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B, patent grant ✅) | 1,310 | 2026-12-24 | The reference writer for the standard's own XMP shape; `XmpAigcPacket.kt` states the envelope rule and forbids the wrap. **Permissive, patent grant, usable.** |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 **AGPL-3.0** (34,523 B) | 101 | 2026-12-13 | 🥇 **Read for shape, do not link.** Hand-written PNG `iTXt` chunk with CRC32, JPEG XMP `APP1`, MIME dispatch, graceful no-op when the segment will not fit. **The best-engineered implementation on the plane.** |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,762 | 2026-12-25 | 🥇 **Read for shape, do not link.** The one implementation that met the MP4 custom-key boundary and solved it. **Correction to pass 145 recorded in `agents/top.md`.** |
+| [shwetankg07/legal-radar](https://github.com/shwetankg07/legal-radar) | **MIT** (1,070 B) | **0** | 2026-10-10 | 🥇 **New, and permissive.** India's duty stated rule by rule with the rule numbers; resolves this KB's two-pass clock conflict. **A 0★ repo is the best source on this plane.** |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT (1,083 B) OR Apache-2.0 (11,335 B, patent ✅)** — badge `NOASSERTION` | 470 | 2026-12-24 | Unchanged. The C2PA reference implementation and the only mature provenance base. |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT (1,083 B) OR Apache-2.0** — badge publishes **half** | 114 | 2026-12-22 | Unchanged. The practical integration point. |
+
+### ⛔ NOT foundations — verified this pass, and the reason is the licence or the content
+
+| Repo | Licence (bytes) | Why not |
+|---|---|---|
+| [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | ⛔ **none** (22 spellings × 2 branches) | Writes all seven keys correctly; **no grant**. Reimplement, do not copy. |
+| [Guru-Dronacharya/Sutra](https://github.com/Guru-Dronacharya/Sutra) | ⛔ **none** (22 × 2) | 🔴 **Its `corpus/it_rules_2026.txt` is a SYNTHETIC statute.** Not a foundation; a hazard. |
+| [datacendia/decision-governance-infrastructure](https://github.com/datacendia/decision-governance-infrastructure) | ⚠️ **CC BY 4.0** (1,241 B), badge `NOASSERTION` | A prose framework under a **documentation** licence. Cite it; there is nothing to build on. |
+| [directus/directus](https://github.com/directus/directus) | 🔴 **Monospace SCL 1.0** (4,481 B) | Re-verified. **Competing Use prohibited.** Already correctly recorded here — see `verticals/solutions.md`. |
+
+### 🥇🥇 `146-R2` — a conformance reader can attest at most HALF of this duty
+
+Recovered from `beacon`'s source, and it is a foundational constraint rather than a repo property:
+**the explicit (visible) label is pixels and cannot be verified from bytes; only the implicit
+(metadata) label can.** GB 45438-2025 and India's Rule 3(3) each require **both**. Therefore **no
+byte-level reader can ever report compliance** — it can report the metadata half and must say so.
+Any build that reports a single pass/fail verdict for "AI labelling" is **answering a question the
+statute did not ask**. Acceptance criteria updated in `compose/patterns.md` (`P69`).
+
+### 🔴 `146-R3` — a new instrument that has not read the patterns is a regression with a fresh timestamp
+
+This pass wrote a rider screen and it produced **two false results on its first run**, both of which
+this KB had already solved in writing: a marker list without a canonical baseline flagged clean
+Apache-2.0 (`authzed/spicedb`), and an 8-spelling probe manufactured an absence on `directus/directus`,
+whose lowercase `license` path is **named in `Pattern 414` and in this KB's own `Trend 343`**.
+**Sixth consecutive pass in which the pass's own instrument breaks in the hand — and the first in
+which it breaks on a defect the KB had already documented and fixed.** The instrument ships
+**unfixed and labelled** in `compose/code/p146-foreign-asset/rider_probe.sh`, because the lesson is
+the artefact.

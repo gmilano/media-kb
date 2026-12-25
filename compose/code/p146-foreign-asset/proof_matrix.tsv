@@ -1,0 +1,5 @@
+fixture	v1_pass145	v3_pass146	defect_proven
+xmp7.png	PRESENT	PRESENT	XMP path NOT regressed
+shapeA.mp4	ABSENT	PRESENT	D1 delimited comment value
+tsfix.mkv	ABSENT	PRESENT	D3 Matroska key case-folding
+out.ts	ABSENT	NOT_CARRIABLE	MPEG-TS carries no format tags

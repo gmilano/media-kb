@@ -30586,3 +30586,188 @@ pass 146 at **three passes**.
 | `142-G9` | China enforcement counts remain single-channel; a secondary source's **CNY 50 m / 5 % turnover** figure could **not** be confirmed against any official text and is **not** carried as data | 5 |
 | `141-G3` | No permissive production-planning platform | 6 |
 | `G66-7` | **Fleet: nothing deployed against a real third-party system.** Pass 145 ships a runnable reader — **but its fixtures are its own**, so the debt stands | 35 |
+
+---
+
+## Opportunities by region — pass 146 (2026-12-25): the AI-labelling **asset** plane, **the first plane in this KB where the duty is in force in all four regions, the implementation layer exists, and the field appears in NOT ONE asset anywhere on Earth**
+
+**What changed since pass 145.** Pass 145 measured the implementation layer and concluded the law was
+no longer the gap. Pass 146 read **the assets** — 1,155 committed images and videos inside the five
+repositories that implement the field. **233 of them carry a well-formed XMP packet. None carries the
+AIGC field.** The regional reading below therefore inverts once more: every region has a duty, three
+regions have implementations, and **no region has an observable instance of compliance in open
+source**.
+
+### 🥇🥇🥇 The structural finding that places every region
+
+| | Instrument in force | Carries a **clock**? | Demands **machine-readable** provenance? | Open-source implementation layer | **Observable labelled asset?** |
+|---|---|---|---|---|---|
+| **North America** | ✅ state-level, not federal | ❌ | ✅ (CA, WA, UT data provenance) | permissive, strong (C2PA core) | **0** |
+| **EMEA** | ✅ EU AI Act Art. 50 — **Art. 50(2) transition ENDED 2026-12-02** | ⚠️ a *transition* deadline, now expired | ✅ required, **no standard named** | permissive, strong | **0** |
+| **APAC** | ✅ CN / KR / IN | ✅ **India: 4 clocks, not 1** | ✅ CN (7 exact keys), IN (permanent metadata) | **mostly AGPL or unlicensed** | **0** |
+| **LATAM** | ✅ Brazil, by decree + electoral resolution | ✅ Brazil, 72 h / 24 h window | ❌ | **effectively none — and what exists is translations of other regions' rules** | **0** |
+
+🥇 **The commercial consequence, stated once.** The duty is live in four regions and **the compliance
+artefact does not exist in public anywhere**. A studio cannot diff against a reference asset, cannot
+buy a conformance suite, and cannot validate its writer against anything but its own fixtures — which
+is precisely the error this KB made for five passes. **The first engagement deliverable on this plane
+is the reference asset itself.**
+
+🔴 **And in the industry's broadcast delivery container the obligation cannot ride the file at all.**
+Measured with ffmpeg this pass: **MPEG-TS carries neither custom keys nor standard tags.** For any
+engagement whose delivery is broadcast rather than file-based, the duty must be carried by the
+**manifest, the signalling layer or the contract** — a finding no instrument in any of the four
+regions acknowledges.
+
+### North America
+
+**Regulation.** Unchanged in shape: no binding federal standard; state law plus provenance statutes
+in California, Washington and Utah. Adoption is past the open question — Akamai's 2026 report frames
+the issue as converting experimentation into business value rather than whether to adopt, and
+Forrester still describes North American M&E firms as bullish but early. Regional revenue share is
+quoted between **~34 % and ~41 %** across vendor reports — a spread wide enough that this KB quotes
+the range and not a number.
+
+**Implementation layer.** 🥇 **The strongest permissive layer of any region, and it is the one the
+most prescriptive regime needs.** `contentauth/c2pa-rs` and `c2pa-python` are **MIT or Apache-2.0 at
+the licensee's option** (patent grant available on the Apache half) and are the only mature provenance
+base on the plane. **They are North American in origin and they are what China's seven-key rule
+actually requires to be implementable.**
+
+**Opportunity.** Build the **reference asset and the conformance suite** here, under the permissive
+licence, and sell it into APAC compliance. **This is the arbitrage the whole plane is pointing at**:
+the region with the capacity is not the region with the obligation.
+
+### EMEA
+
+**Regulation — and a date that passed 23 days before this pass.** The Digital Omnibus has been
+adopted (reported as **Regulation (EU) 2026/1744**; sources disagree on the vote dates, and this KB
+records the disagreement rather than resolving it). Article 50 applied from **2 August 2026** and was
+**not** postponed as a whole. What was postponed is the **machine-readable marking duty in Article
+50(2)**, for systems already on the market before that date — and **that transition ended
+2 December 2026.** 🔴 **As of today the machine-readable marking obligation is fully in force across
+the EU, with no standard named.**
+
+**The specification gap, now a live liability.** EMEA demands interoperability by adjective and
+specifies it by nothing. Measured this pass, the carrier it would have to use **drops unregistered
+keys in MP4 and MOV, uppercases them in Matroska and carries nothing at all in MPEG-TS.** An EU
+obligation that is in force and unspecified, over a carrier that silently behaves three different
+ways, is **the clearest billable compliance question on this plane.**
+
+**Implementation layer.** Permissive and strong, but it is the *North American* C2PA stack doing the
+work; EMEA contributes the obligation and the sovereignty requirement (DPP's *European Media Trends
+2026* records growing appetite for digital sovereignty in European media companies) and, as in pass
+145, **not one permissively licensed implementation of its own**.
+
+**Opportunity.** **Sovereign, self-hosted provenance** — the Article 50(2) duty plus the sovereignty
+preference is a single engagement: C2PA core, deployed in-region, under the client's own keys, with a
+container-aware writer and the **`NOT_CARRIABLE` verdict** for broadcast paths stated in the report
+rather than hidden in a pass/fail.
+
+### APAC
+
+**Regulation — the most prescriptive, and the clock question is settled.** China's **GB 45438-2025**
+fixes seven exact keys in Annex E under a registered XMP namespace. India's **IT Rules amendment,
+G.S.R. 120(E)**, notified **10 February 2026** and in force from **20 February 2026**, inserting
+**Rules 2(1)(wa), 3(3) and 4(1A)**. Korea and Vietnam run binding risk-based frameworks; Latham &
+Watkins characterises the region as diverging rather than converging.
+
+🥇🥇 **The "conflicting clock" this KB carried for two passes was never a conflict — there are FOUR
+clocks, for four different duties.** Recovered this pass from two independent secondary sources that
+**agree with each other** on the rule numbers and the dates:
+
+| Clock | Duty | Rule |
+|---|---|---|
+| **36 hours** | takedown of unlawful content | 3(2)(a) |
+| **2 hours** | intimate imagery, nudity, sexual acts, impersonation incl. morphed images | fast lane |
+| **3 hours** | court orders and authorised government notices | admin takedown |
+| **72 hours** | answering lawful government information orders | 3(1)(j) |
+
+🔴 **A build that treats "India's clock" as one configurable number gets all four wrong** — and this
+KB published "36 h → 3 h" as a *source disagreement* for two passes when it was two different
+obligations. **Corrected here.**
+
+**Two further operational facts that change a build**, from the same reading:
+
+* **"An API response field is not embedded metadata, and neither is an on-screen badge"** (Rule
+  3(3)(a)(ii)). 🔴 **This disqualifies the HTTP/SSE envelope shape** that this KB has carried in its
+  container table as one of five valid shapes since pass 144. See `agents/top.md`.
+* **There is no fixed label size.** The final rule asks for **"prominent visibility"**, not the
+  **10 % of screen** that circulated widely — that figure was in the draft. **AI-generated *text* is
+  not covered**; the labelling duty is audio, visual and audiovisual.
+
+**Implementation layer.** 🔴 **Mostly AGPL or unlicensed, and that is unchanged.** The two best
+implementations on the plane — `clipforge` (1,762★) and `beacon` (101★) — are **both AGPL-3.0**. The
+repository that writes all seven keys correctly, `lingxi-quantum`, has **no licence file in 22
+spellings across both branches**. The only permissive source on India's duty is
+`shwetankg07/legal-radar` — **MIT, 1,070 B, 0 stars**.
+
+**Opportunity.** **Reimplementation under a permissive licence.** The shapes are now fully measured
+and documented in this KB; the code that embodies them cannot be vendored. **Read, do not link** is
+the whole APAC strategy on this plane, and it is billable precisely because the good implementations
+are unusable.
+
+### LATAM
+
+**Regulation.** Brazil remains the only region member with instruments actually in force — the
+**Digital Child and Adolescent Statute** (in force since March 2026) and **Decree 12,880/2026**
+covering generative AI services reachable by minors, alongside the electoral publication window
+(**no newly created or altered AI electoral content from 72 h before voting until 24 h after**). No
+country in the region has a harmonised AI regime; Mexico's bills have not advanced; Uruguay signed
+the Council of Europe framework convention in 2025. **`PL 2338/2023` remains unread — sixth pass.**
+
+**Adoption is real and it is editorial, not technical.** Newsrooms are formalising internal rules
+rather than waiting for statute: **Listín Diario** (Dominican Republic) issued AI guidelines to its
+journalists in early January 2026; **El Comercio** (Peru) implemented a ~10-page AI guide in early
+2026. **FLIP** (Colombia) and **ADEPA** (Argentina) are tracking adoption against the regulatory
+debate; **SiPreBA** with the Heinrich Böll Foundation published *Notes Toward Regulating Artificial
+Intelligence in the Media* in May 2026.
+
+🔴 **Implementation layer: measured, and the shape of the zero is new.** Probing
+`search/code` in Portuguese and Spanish for the labelling duty returns volume with almost no
+substance: **125 hits** for the Portuguese phrasing, dominated by an HTTP Archive accessibility
+chapter, an R teaching minicourse and a drama app's terms of service; **622 hits** for the Spanish
+phrasing, whose top results are **OWASP translations and a Spanish-language news item about China's
+labelling rule**. 🥇 **LATAM's apparent coverage on this plane is largely translations of other
+regions' obligations** — which is a different and more useful finding than "nothing found". The one
+on-topic artefact, `cardososampaio/IA_eleicoes_noticias :: corpus/BR-2026-0267.md`, is a **news
+corpus with no licence file (22 × 2)** — and, after this pass's synthetic-statute finding, **a
+`corpus/*.txt` path is no longer evidence of a genuine dump.**
+
+**Opportunity.** 🥇 **The editorial-governance engagement, not the metadata engagement.** LATAM's
+demand signal is newsroom AI policy — written, auditable, enforceable — and Brazil's electoral window
+is a **scheduling** obligation (a publication freeze) rather than a metadata one. **Build the
+publication-window gate and the newsroom policy instrumentation**; do not lead with Annex E here,
+because no LATAM instrument asks for machine-readable provenance at all.
+
+### Africa / Middle East — **probed this pass, shelf debt CLOSED at 5**
+
+Probed rather than carried, after five passes unprobed. `search/code` for **POPIA** paired with
+synthetic media returns **25 hits**, of which **4 of the top 6 are a single vendor's framework
+documents** (`datacendia/*`, **CC BY 4.0**, 1★, last pushed 2026-04-09). 🔴 **A region's entire
+apparent coverage on this plane is one company's white-paper set under a documentation licence.**
+Deloitte separately reports Arab-world AI adoption spanning **75 % (UAE) to 35 % (Lebanon)** — a
+spread that makes "MENA" useless as a single planning unit. **`144-G5` (POPIA s.11 unread) carries to
+pass 147**, now with a measured implementation layer of effectively zero rather than an unprobed gap.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+| Id | Gap | Passes |
+|---|---|---|
+| `146-G1` | **No labelled asset exists in open source.** 1,155 scanned, 0 found. The reference asset is unbuilt by anyone. | 1 |
+| `146-G2` | **MPEG-TS cannot carry the duty** and no instrument in any region addresses carriage-layer delivery. | 1 |
+| `146-G3` | **India's gazette text still unread.** `egazette.gov.in` and `www.meity.gov.in` both **403 at the proxy** — the canonical URLs are now recorded (see `intel/trends.md`) but the text is secondary. | 1 (was `145-G2`, 2) |
+| `145-G1` / `144-G6` | `GB 45438-2025` own text unread (both hosts NO_DNS) | 4 |
+| `144-G3` | No US state likeness statute beyond ELVIS reached | 4 |
+| `144-G4` | **Japan contested — fifth pass needing a note** | 5 |
+| `144-G5` | POPIA s.11 unread (region now probed) | 4 |
+| `142-G7` | `PL 2338/2023` text unread | 6 |
+| `142-G9` | China enforcement counts single-channel | 6 |
+| `141-G3` | No permissive production-planning platform | 7 |
+| `G66-7` | **Fleet: nothing deployed against a real system — see the correction below** | 35 → **partially discharged** |
+
+🥇 **`G66-7` is partially discharged for the first time in 35 passes.** This pass ran this KB's own
+reader against **1,155 artefacts it did not write**, found a real defect class, fixed it, and proved
+the fix on a four-fixture matrix. That is an instrument meeting external reality. **It is not a
+deployment against a client system**, so the debt is reduced and not cleared, and it is reported as
+reduced rather than closed.

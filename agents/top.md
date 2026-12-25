@@ -12886,3 +12886,103 @@ disqualifying.
 🔴 **`144-G1` is now a measured gap, not an empty one.** India's duty is **in force** and the
 implementation layer is **four unlicensed repositories, one share-alike corpus, one AGPL monitor and
 exactly one permissive repo with 4 stars.** **That is the opportunity, stated as a number.**
+
+---
+
+## Pass 146 (2026-12-25) — the foreign-asset pass: the field has no observable instance, and the two repos this KB accused of writing nothing both document the boundary
+
+**Channel declared before the numbers (`146-R1`).** Existence by `git ls-remote`; stars/push by
+`search/repositories` with a `repo:` qualifier; licence **by bytes** from `raw.githubusercontent.com`
+across **22 spellings × 2 branches**, classified by **grant verb** with whitespace normalised. Every
+`search/code` probe carried `-repo:gmilano/media-kb`. 🥇 **New channel this pass: `git clone --depth 1`
+of the cited repositories themselves.** It works from this environment, and in 146 passes this KB had
+never used it — every previous row was catalogued from metadata. **Six repositories, ~3 GB, read as
+source.**
+
+### 🥇🥇🥇 The finding: 1,155 assets, 233 carrying XMP, **0 carrying Annex E**
+
+`145-G4` said every fixture this KB had ever read was its own. So this pass read the implementers'
+own committed assets — at **byte** level, which no reader defect can fake, with an **XMP-presence
+control** so that "the field is absent" and "this container carries no metadata" could not be
+confused.
+
+| Repo | Committed assets | Carry **any** XMP | Carry **Annex E** |
+|---|---|---|---|
+| [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | 695 | **230** | **0** |
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | 331 | 1 | **0** |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 88 | 2 | **0** |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 40 | 0 | **0** |
+| [rsfree/qwen2api](https://github.com/rsfree/qwen2api) | 1 | 0 | **0** |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | 0 | — | — |
+| **Total** | **1,155** | **233** | **0** |
+
+🥇 **The carrier works and is in use; the field is not.** The 233 XMP packets are real and
+well-formed — `xmlns:dc`, `xmlns:photoshop`, `xmlns:xmpMM`, toolkit string `Adobe XMP Core 9.0`, and
+in eight assets a `xmlns:Cruse` namespace from a fine-art reproduction scanner. **The exact mechanism
+Annex E rides is present in 233 files and carries Adobe's provenance chain in every one of them and
+the AIGC field in none.**
+
+🔴 **The writers do not label their own repositories.** `lingxi-quantum` implements all seven keys and
+ships 695 assets, 230 of them already carrying an XMP packet, **not one of them labelled**. Re-checked
+with the corrected reader of this pass on a 60-asset sample: **0 PRESENT**, so the zero is not an
+artefact of a broken reader (`3052-R2`: before reading a zero as obedience, check that it *is* a zero).
+
+**This is the pass's commercial finding.** A studio cannot buy, borrow or diff a reference asset for
+this field, because **no reference asset exists in open source**. Every conformance claim on this
+plane — including this KB's — is checked against fixtures its own author wrote.
+
+### 🥇🥇🥇 The correction this KB owes: pass 145's headline was wrong about both AGPL implementations
+
+Pass 145 published that *"the write path found in the wild ships MP4s that claim compliance and carry
+nothing"* and that neither repository documents the boundary. **Both halves are false, and the source
+says so in its own comments.**
+
+| Repo | ★ | Licence (bytes, by grant verb) | What it **actually** writes | Boundary documented? |
+|---|---|---|---|---|
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 1,762 | 🔴 **AGPL-3.0** (34,523 B) | `comment` / `copyright` / `description` — **standard tags**, with the triple packed into `comment` | ✅ **Yes, explicitly**: *"MP4 container support for custom metadata keys is unreliable (keys may be silently dropped), so the three required fields are written into reliably readable standard tags"* |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 101 | 🔴 **AGPL-3.0** (34,523 B) | **PNG `iTXt`** (keyword `AIGC`, hand-written chunk + CRC32), **JPEG XMP APP1**, dispatched by MIME; HTML `<meta name="aigc-metadata">` for pages | ✅ **Yes**: *"the only thing byte-verifiable is the implicit label"*; JPEG writer returns the input unchanged if the segment will not fit |
+
+🥇 **clipforge did not fail to clear the container boundary — it is the only implementer that met it
+and engineered around it**, by refusing custom keys precisely because they are dropped. **Pass 144's
+census described compliance.** Pass 145's silent-drop measurement was correct about the *shape it
+tested* and wrong about the *shape in the wild*.
+
+⚠️ **`P2a` refuted.** The two were predicted to be near-identical because their licence files have an
+identical byte count. They share **no write path at all**: clipforge is container tags via `ffmpeg`,
+beacon is hand-written PNG chunks. **A shared licence byte count predicted nothing** — which is the
+third separate way this KB has now caught byte count masquerading as identity (`Pattern 412`).
+
+### 🥇🥇 The duty that no reader on this plane can attest
+
+`beacon` states the boundary better than this KB has in 146 passes, in a source comment:
+
+> ⚠️ The **explicit** label in a picture — the line of text drawn onto it — **cannot be verified from
+> the PNG bytes**; those are pixels, and verifying them needs OCR. […] Don't conflate the two, and
+> don't claim that image export verifies the explicit label.
+
+Both **GB 45438-2025** and **India's Rule 3(3)** require *both* halves: a prominently visible label
+**and** persistent machine-readable metadata. **Every reader this plane has — pass 145's, this
+pass's, and every one catalogued — attests exactly one half of the obligation.** A compliance report
+that says "label present" on the strength of a metadata read is **answering a different question from
+the one the statute asks**, and a studio that ships it is exposed on the half it never measured.
+
+### 🔴 India's rule disqualifies a shape this KB has catalogued as valid
+
+From the operational reading recovered this pass (see `intel/market.md`): **"An API response field is
+not embedded metadata, and neither is an on-screen badge."** `zerone-agents/agent-runtime` (MIT,
+1,063 B, 2★) carries the field in the **HTTP/SSE response envelope** — one of the five "containers"
+this KB has tabulated since pass 144 without comment. **Under India's rule that shape satisfies
+nothing**, because the label never reaches the asset. It is a useful *transport* and it is not an
+implementation of the duty, and this KB has listed it as the latter for two passes.
+
+### The re-verified implementer set
+
+| Repo | Licence (bytes, by grant verb) | ★ | Push | Status after this pass |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B, patent ✅) | 1,310 | 2026-12-24 | Still the reference writer. **Ships 331 assets, 1 with XMP, 0 labelled.** |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,762 | 2026-12-25 | 🥇 **Correction owed and paid**: it clears the container boundary and documents it. Read the shape; the licence still bars vendoring. |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 **AGPL-3.0** (34,523 B) | 101 | 2026-12-13 | 🥇 **Upgraded**: the most careful implementation on the plane, and the only one that states its verification boundary. |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | 2 | 2026-11-17 | ⚠️ **Downgraded**: transport, not an implementation of the duty (above). |
+| [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | ⛔ **no licence file** (22 spellings × 2 branches) | 2 | 2026-12-25 | Writes all seven keys; **labels none of its own 695 assets**. |
+| [shwetankg07/legal-radar](https://github.com/shwetankg07/legal-radar) | **MIT** (1,070 B) | **0** | 2026-10-10 | 🥇 **New, and the single most useful row of this pass.** The only *permissive* source this KB has reached that states India's duty operationally, rule by rule. **0 stars.** |
+| [Guru-Dronacharya/Sutra](https://github.com/Guru-Dronacharya/Sutra) | ⛔ **no licence file** (22 spellings × 2 branches) | 0 | 2026-12-01 | ⛔ **DO NOT CITE AS LAW.** `corpus/it_rules_2026.txt` is a **synthetic statute**, self-labelled *"SAMPLE – NOT OFFICIAL TEXT"*, with rule numbers that **do not match the real amendment**. |

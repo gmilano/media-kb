@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -6533,3 +6533,62 @@ proved its own fleet-prescribed verification instrument returns a uniform false 
 nearest counterexample is already in Tier A's neighbourhood: **`eurofurence/fursuit-reg-tool` (MIT, 3★,
 pushed 2026-12-18) is a real registration-and-management system** — it just manages **convention
 attendees rather than shop jobs**, and no Tier C probe would ever have surfaced it.
+
+## Pass 129 (2026-12-25) — set lighting & the electrical department: **Tier C is NOT empty for the first time in seven planes — it holds five storefronts, and every one of them is 0★ and unlicensed**
+
+Six consecutive planes (124–128) returned Tier C — the *business* layer of a physical craft — as a set of
+true zeros. 🔴 **This pass breaks that streak, and the way it breaks matters more than the streak.**
+
+### Tier A — the platform layer that exists and can be built on
+
+| Platform | Repo | Licence (bytes) | Stars | Last push | What it is |
+|---|---|---|---|---|---|
+| QLC+ | [mcallegari/qlcplus](https://github.com/mcallegari/qlcplus) | **Apache-2.0** (10,173 B `COPYING`) | **1,617★** | 2026-12-23 | Cross-platform lighting-control desk. 🔴 **Pass 31's plane, not this one** — it controls fixtures, it does not plan, power or inventory them |
+| Open Lighting Architecture | [OpenLightingProject/ola](https://github.com/OpenLightingProject/ola) | **LGPL-2.1** (26,436 B `COPYING`; API says `NOASSERTION`) | 775★ | 2026-10-14 | The protocol router — "the travel adaptor for the lighting industry". Also pass 31's |
+| Direct Light | [oukeming64-tech/direct-light](https://github.com/oukeming64-tech/direct-light) | **MIT** (1,066 B) | 92★ | 2026-09-05 | 🥇 **The one customisable system actually on this plane.** Front-end only, no backend, MIT, with a documented plan-package export format |
+
+### Tier C — the shop floor: lighting-package inventory, prep, rental return, power planning
+
+**Probed 2026-12-25, every phrase in quotes (`3050-R6`), every non-zero READ (`127-R4`):**
+
+| Probe | Total | What was behind it |
+|---|---|---|
+| `"lighting package" rental` | **0** | True zero |
+| `"cable ramp"` | **0** | True zero |
+| `"power distribution" entertainment` | **0** | True zero |
+| `"amperage" calculator lighting` | **0** | True zero |
+| `"electrical load" calculator film` | **0** | True zero |
+| `"lamp inventory"` | **7** | 🔴 **Zero film.** Lighthouse lamps (maritime), mining cap lamps, **salt lamps**, a VIIRS satellite simulator |
+| `"equipment rental" film lighting` | **2** | Two same-owner SEO pages (`hwong0809/beijing-…`, `/china-film-equipment-rental`), 0★, no licence — species 6 |
+| 🥇 `"gear rental" film` | **5** | **Five REAL film gear-rental systems.** See below |
+
+**The five, read individually — this is the tier, in full:**
+
+| Repo | Licence | Stars | Last push | What it is |
+|---|---|---|---|---|
+| [daniels-project-space/db-cinema-v2](https://github.com/daniels-project-space/db-cinema-v2) | **none** | 0★ | **2026-12-25** | Standalone transactional film-gear rental storefront — **pushed the day of this pass** |
+| [shridharshini-12/lensrent](https://github.com/shridharshini-12/lensrent) | **none** | 0★ | 2026-11-18 | Camera & film gear rental platform |
+| [elkirkmo/grip-app](https://github.com/elkirkmo/grip-app) | **none** | 0★ | 2026-11-02 | Front end for a production house's gear rentals |
+| [smbale/neomovie-os](https://github.com/smbale/neomovie-os) | **none** | 0★ | 2026-08-30 | Low-budget indie-film production hardware/software stack |
+| [Dplaksya/waxwing-on-set](https://github.com/Dplaksya/waxwing-on-set) | **none** | 0★ | 2026-05-28 | A Toronto gear-rental van's site |
+
+🥇🥇🥇 **`129-R5` — Tier C changed STATE, not size, and the new state is worse for a buyer.** For six planes
+the finding was *nobody has built the business layer*. Here **five people have built it, within the last
+seven months, and all five shipped it with 0★ and NO LICENCE FILE.** 📌 **"Absent" and "present but
+unadoptable" look identical in a count and are opposite in an engagement:** an absent tier is a
+greenfield build; this tier is **five existing codebases a client cannot legally use**, which is a
+*licensing* conversation, not a *build* conversation. 🔑 **For Globant the opening is unchanged but the
+pitch inverts: the gap is not imagination, it is that nobody who builds this ever adds a LICENSE file.**
+
+🔴 **Honest caveat (`3050-R2`):** these are probe results. `"gear rental" film` = 5 means GitHub's
+repository index returns five for that phrase — the craft's real shop-floor software is overwhelmingly
+proprietary SaaS, which no GitHub probe can see at all.
+
+### The incumbent, and the gap that is genuinely empty
+
+The category incumbents here are **proprietary and unchallenged**: lighting-plot drafting is **Vectorworks
+Spotlight** and **WYSIWYG**; rental/inventory is **Flex Rental Solutions** and **Rentman**; photometrics is
+**Lightwright**. 🔴 **`129-G3`: none of these was verified this pass — they are named from craft
+discussion in search extracts, no vendor page was opened.** The genuinely empty square is the join:
+**nothing open connects a lighting plan to a power plan to a load calculation**, even though
+`129-R1`'s general-trade calculators compute every number such a join would need.

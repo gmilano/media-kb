@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -27668,3 +27668,144 @@ Here the open tier is POPULOUS (715 repos) and the duty sits with a DIFFERENT BU
 writes the code.** 📌 **Testable next: the park operator has the duty and the money; the fan builder has
 the code and the MIT licence; nothing connects them. If that gap is real it is a market, and if it is
 not, something is routing between them that this pass did not find.**
+
+## Opportunities by region — pass 129 (2026-12-25): the set-lighting & electrical plane, **the FIRST plane in this KB where the film set has its own named article in the electrical code — in three regions of four**
+
+🥇🥇🥇 **This inverts four consecutive passes.** Pass 126 (animals), 127 (grip) and 128 (animatronics) each
+closed with the craft *unnamed* by its own duty: pass 127 found "four regions, four different SUBJECTS of
+the same duty, and the grip is named in only one"; pass 128 found "four regions, one duty, and the film
+set is nowhere in it". **Set lighting is the exception, and it is not close.** Three of four regions carry
+an instrument whose TITLE contains the words *film*, *motion picture* or *television*.
+
+### North America
+
+**The duty is film-specific at BOTH levels — code and provincial guidance.**
+
+- **NFPA 70 (National Electrical Code), Article 530 — "Motion Picture and Television Studios and Remote
+  Locations".** A dedicated article, with parts covering *Portable Equipment in Production Areas of
+  Studios and Remote Locations*. The **2023 cycle rewrote it** and expanded the scope explicitly to
+  **on-location production, not only major production centres**; the title gained "and Remote Locations".
+  The **2026 edition** is published. Article **520** separately covers *Theaters and Audience Areas of
+  Motion Picture and Television Studios*.
+- 🥇 **Article 530 now cross-references ESTA's `ANSI E1.58` — "Electrical Safety Standard for Portable
+  Stage and Studio Equipment Used Outdoors"** (E1.58-2017, reaffirmed 2022). **The entertainment industry's
+  own standards body is cited by the national electrical code.**
+- **Ontario**: *Safety Guidelines for the Film and Television Industry*, **Appendix B — Electrical
+  Safety**, pointing to **CSA C22.1** and requiring a **wiring permit** for a temporary distribution
+  system; plus **ESA SPEC 003 R7, "Electrical Guidelines for Television, Film, Live Performance and
+  Event"**. 🥇🥇 **Ontario's guidance DEFINES THE CRAFT ROLES AS DUTY-HOLDERS**: the *best boy* as the
+  technician who designs, sets up and strikes temporary power distribution, and the *generator operator*
+  as the person who starts, monitors, load-balances and shuts down the genny.
+
+**Opportunity.** 🥇 **The only region where the craft role is a named party in a safety instrument.** A
+compliance artefact here has a defined author (the best boy) and a defined object (the temporary
+distribution system) — and **`tomoflahti/electrical-calculator-app` (Apache-2.0) already computes to
+NEC**. The product is the permit-and-record pack, not the calculation.
+
+### EMEA
+
+**The duty is split in two, and the split is documented by the IET itself.**
+
+- **BS 7671** (IET Wiring Regulations, 18th edition, listed as 2018+A4:2026) — **Section 551** governs
+  generator-fed installations, including Regulations **551.4.3.2.1** and **551.4.4.2** requiring an
+  independent means of earthing where a generator is a switched alternative supply.
+- 🔴 **The IET states plainly that *there is no section of BS 7671 that specifically applies to temporary
+  electrical installations for the entertainment industry*.**
+- 🥇 **`BS 7909` fills exactly that hole** — the code of practice for temporary electrical systems for
+  entertainment and related purposes, whose scope covers **structures, sets and mobile units for touring
+  shows and theatrical, radio, TV and film productions**. Film-named, but a **code of practice**, not a
+  statutory installation standard.
+- An IET worked example is **location filming with a generator parked in a street** — the case where no
+  obvious earth connection exists. A generator installation stays "temporary" as long as the intent is to
+  return to grid power, with **no fixed time limit**.
+
+**Opportunity.** 🥇 **The two-document structure is itself the product opportunity.** A UK gaffer must
+satisfy a *statutory* earthing rule (551.4.3.2.1) and an *industry* code (7909) that live in different
+books. **Nothing open reconciles them**, and the IET's own published position is that **Section 551 needs
+a wholesale review**. 🔴 **`129-G2`: whether an EU-level instrument (Low Voltage Directive / HD 60364)
+carries an entertainment annex was NOT established** — the probe returned UK material only.
+
+### APAC
+
+**The region with the most clearly drawn film-specific line, and it is the only one with statutory force.**
+
+- 🥇🥇 **`AS/NZS 4249:2022` — "Electrical installations and safety practices — Film, video and television
+  sites"** (published 2022-06-10; **Amendment 1**, 2023-11-17). It sets minimum requirements for supplying
+  power on **limited-duration sites** and for in-service testing of portable equipment there; it mandates
+  **RCDs** and sets overhead-span limits (**spans over 13 m on catenary wire**).
+- 🥇🥇🥇 **In New Zealand it is LAW-ADJACENT, not advisory: the Electricity (Safety) Regulations 2010 name
+  AS/NZS 4249:2022 + A1 as a compliance route** for electrical installations and appliances at **film and
+  television sites**. **This is the only film-specific electrical instrument found in any region with
+  statutory backing.**
+- The boundary is drawn explicitly from the other side too: **`AS/NZS 3002:2021` ("Shows, carnivals and
+  events") EXCLUDES film, video and television sites**, which is why 4249 exists. 3002 itself applies at
+  **>30 attendees or where staff are employed**.
+- Companion standards the 2022 edition directs users to: **AS/NZS 3000** (wiring rules), **3002**, and
+  **3008.1** (cable sizing).
+
+**Opportunity.** 🥇 **A standard that names the site type, mandates a testable control (RCD) and is cited
+by regulation is the best conformance target this KB has recorded on a craft plane.** An in-service
+test-and-tag register for a film site is a *defined, auditable artefact* in NZ — and the general-trade
+calculators in `repos/foundations.md` already compute cable sizing to the companion standard.
+
+### LATAM
+
+🔴 **The one region of four with NO film-specific electrical instrument — and the probe says so explicitly
+rather than returning silence.**
+
+- **`NR-10` (Segurança em Instalações e Serviços em Eletricidade)**, Brazil's general electrical-safety
+  Regulatory Norm, applies to anyone working on or near electrical installations — which covers a film
+  crew — but **nothing retrieved addresses audiovisual production, temporary sets or mobile
+  installations**. Its requirements are generic: authorised-professional supervision, shutdown devices
+  that prevent re-energisation, collective protection before PPE, and a **minimum 40-hour** basic course
+  for authorised workers.
+- ⚠️ **Unverified and flagged as such:** one secondary source reports a 2026 revision under **Portaria MTE
+  nº 737** adding a **digital electrical-installation record (PIE) integrated with the PGR**. **Not
+  confirmed against gov.br — recorded as `129-G7`, not as a finding.**
+- Searched and not found: any ANCINE/Spcine or state-film-commission electrical annex; any NR-10 annex for
+  temporary or mobile installations. **`"carga eléctrica" instalacion`, `luminotecnia` and `fotometria`
+  returned architectural and ASTRONOMICAL results, not film** (see `129-P8`).
+
+**Opportunity.** 🥇 **LATAM is the region where the generic duty must be TRANSLATED into the craft, and
+nobody has.** In NA/EMEA/APAC a vendor can point at Article 530, BS 7909 or AS/NZS 4249; a Brazilian line
+producer has only NR-10 and must argue the mapping themselves. 🔑 **That mapping — NR-10 → a film set's
+temporary distribution — is an unoccupied advisory product, and it is the same shape as the gap pass 128
+found in NR-12 for park equipment.** 🔴 **Honest limit: this is a two-probe conclusion in Portuguese and
+Spanish; a state-level (São Paulo / Rio) instrument could exist and was not reached.**
+
+## Pass 129 (2026-12-25) — cross-regional: **the first craft plane whose duty-holder is the craft itself, and the open tier that could serve it does not know the craft exists**
+
+**Four regions, and for once the subject of the duty is not in dispute — it is the film set, by name, in
+three of them.**
+
+| Region | Instrument | Names film? | Force |
+|---|---|---|---|
+| **North America** | NEC Article 530 (+520), → ANSI E1.58; Ontario ESA SPEC 003 R7 | ✅ **in the title** | Adopted code + provincial guidance |
+| **EMEA** | BS 7671 §551 (statutory earthing) **+** BS 7909 (entertainment) | ✅ **in BS 7909's scope** | Standard + code of practice |
+| **APAC** | **AS/NZS 4249:2022 + A1** | ✅ **in the title** | 🥇 **Cited by NZ Electricity (Safety) Regulations 2010** |
+| **LATAM** | NR-10, general | 🔴 **no** | Regulatory Norm, generic |
+
+🥇🥇🥇 **The commercial reading, and it is the inverse of pass 128's.** On the animatronics plane the duty
+and the money sat with the **park**, while the code and the MIT licences sat with **fan builders**, and
+nothing connected them. Here **the duty sits exactly where the craft sits** — Ontario names the best boy;
+NZ names the film site — **and the disconnect has moved to the open-source tier instead.** The five
+permissive repositories that could compute every number these instruments require
+(`electrical-calculator-app`, `qmlElectrical`, `elektrik-hesap`, `uom-converter`, `dc24v-voltage-drop`)
+are **general electrical trade tools that have never heard of a film set**, and the one real craft tool
+(`direct-light`, MIT, 92★) **states in its own README that its numbers are previz parameters and
+explicitly not on-set measurements**.
+
+📌 **So the market is a translation layer, and both of its ends are already built and permissively
+licensed.** The buyer is a production's electrical department facing a named instrument in three regions;
+the substrate is an Apache-2.0 calculator that already computes to NEC and IEC 60364; the missing piece is
+**the mapping between a lighting plan and a compliance record** — the thing `verticals/solutions.md` found
+nothing open connects. 🔑 **This is the most concretely specified opening in six passes, because for the
+first time the regulation names the customer.**
+
+🔴 **`129-G1`: no primary normative text was opened this pass.** Every regulatory claim above is a search
+extract. **NFPA 70, BS 7671, BS 7909, AS/NZS 4249:2022 and ANSI E1.58 are ALL paywalled standards** —
+NFPA, BSI, Standards Australia and ESTA webstore pages only. 🔴 **This is a commercial constraint, not a
+network one, and no amount of allow-listing fixes it** (33rd consecutive fleet pass with unread
+primaries). The one genuinely free primary in reach — **New Zealand's Electricity (Safety) Regulations
+2010 on `legislation.govt.nz`** — was surfaced and **not opened**, and that is the cheapest debt on this
+list to pay.

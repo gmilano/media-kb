@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -18841,3 +18841,84 @@ it animates a Blender mesh. Searching "creature" returns the render farm; `"crea
 5. **Verify with `git ls-remote` and a negative control, never `curl -sI`** — in this environment the
    latter returns HTTP 403 for every github.com URL, including repositories already fetched at 200
    (`compose/code/p128-existence-gate/`).
+
+## Pass 129 (2026-12-25) — set lighting & the electrical department: concrete recipes
+
+Every repo named below appears with its **byte-read licence**, star count and last-push date in
+`agents/top.md`, `repos/foundations.md` or `verticals/solutions.md` of this pass, and every one was
+verified `EXISTS` by `compose/code/p129-electric-gate/` (16/16, controls discriminating).
+
+### Pattern P129-A — The lighting plan that becomes a compliance record (the plane's missing join)
+
+**The gap this fills, measured:** three of four regions name the film set in their electrical instrument
+(NEC **Article 530**, **BS 7909**, **AS/NZS 4249:2022**), Ontario names the **best boy** as the duty-holder
+— and *nothing open connects a lighting plan to a power plan to a load calculation*. Both ends are built
+and permissive; only the join is missing.
+
+**Wire it:**
+
+1. **Plan layer — [`oukeming64-tech/direct-light`](https://github.com/oukeming64-tech/direct-light)**
+   (**MIT**, 1,066 B, 92★, Tauri 2 + pure front-end). Use its **"导出方案" / lighting-plan package export**
+   as the integration seam: it already emits an offline HTML carrying the shot view, the top-down plan and
+   **lamp numbers with their parameters**. 🔑 **Do not re-implement the planner — consume its export.**
+2. **Load layer — [`tomoflahti/electrical-calculator-app`](https://github.com/tomoflahti/electrical-calculator-app)**
+   (**Apache-2.0**, 11,357 B canonical). 🥇 **The decisive property: it computes to NEC *and* IEC 60364**,
+   which is exactly the NA/EMEA split. Feed it the fixture list from step 1 → per-circuit load, cable size,
+   voltage drop.
+3. **Unit layer — [`chengmarc/uom-converter`](https://github.com/chengmarc/uom-converter)** (**Apache-2.0**,
+   11,358 B). **AWG ↔ mm²** — mandatory the moment a plan crosses between a NEC and an IEC jurisdiction,
+   which is every international co-production.
+4. **Library form — [`berkantshn/elektrik-hesap`](https://github.com/berkantshn/elektrik-hesap)** (**MIT**,
+   1,064 B, pushed 2026-12-08). Zero-dependency **TypeScript library + CLI**: the only artefact of the tier
+   shaped so an agent can call it directly rather than drive a GUI.
+5. **Measurement layer — [`gabrielebaudo/opple-bridge`](https://github.com/gabrielebaudo/opple-bridge)**
+   (**MIT**, 1,071 B) + the **Opple Light Master**. 🥇 **This closes a gap the plan tool declares about
+   itself:** `direct-light`'s README states its numbers are *previz parameters, **not on-set light-meter
+   readings*** (位置单位为米，灯光数值是预演参数，不是现场测光值). The bridge supplies the real reading the
+   planner refuses to fake.
+6. **Record layer — build this; it does not exist.** Emit the artefact the instrument actually wants: for
+   **Ontario**, the temporary-distribution design with its **wiring permit** reference and the best boy
+   named; for **NZ**, the **in-service test-and-tag register** and **RCD** verification that AS/NZS 4249
+   mandates; for the **UK**, the pair BS 7671 **§551.4.3.2.1** earthing + BS 7909 inspection record.
+
+🔴 **Licence note:** steps 2–4 are Apache-2.0/MIT and safe to vendor. **Do NOT pull `veebch/photon`
+(GPL-3.0, 605★) into a client deliverable** merely because it is the best-starred meter on the plane —
+`129-R4`: on this plane the device is copyleft and the library is permissive.
+
+### Pattern P129-B — The LATAM translation pack (the region's named gap, and the only one of four)
+
+**Measured:** NA/EMEA/APAC each give a line producer an instrument to point at. **A Brazilian production
+has only `NR-10`, a generic electrical-safety norm with no audiovisual annex** — searched, not found
+(`129-G7`). The mapping must be argued by whoever is on set.
+
+**Wire it:** take **P129-A steps 2–4** (all permissive, all code-agnostic arithmetic) and add a
+**jurisdiction mapping layer** stating, clause by clause, how NR-10's generic duties land on a film set:
+authorised-professional supervision → who signs the distro design; shutdown devices preventing
+re-energisation → the set's lockout practice; collective protection before PPE → cable management and
+ramps before gloves; the **40-hour** authorised-worker course → which crew members hold it.
+
+🥇 **Why this is a product and not a document:** the arithmetic is identical across regions, so the
+*calculators* port unchanged; what does not port is **which record discharges the duty**. Build the mapping
+as data (jurisdiction → required artefact), not as prose, and P129-A step 6 becomes a per-region template
+rather than four codebases. 🔴 **Do not ship the `Portaria MTE nº 737` / digital-PIE claim until it is
+verified against gov.br (`129-G5`) — it is one secondary source.**
+
+### Pattern P129-C — Probing a craft plane whose every noun is taken (method, reusable across industries)
+
+This plane produced the KB's first **fully captured vocabulary** (`129-R1`). The recipe that survived it:
+
+1. **Probe the bare HEAD NOUN before any modifier**, and treat `0 headings / >0 content` as the signature
+   of a plane already censused under another name. **`DMX` at 0/60 found pass 31 unaided** — `129-R7`.
+2. **Read the top 10 of every captured token before using it.** `gaffer` returns six honest captors and
+   **one real craft tool at rank 9** (`direct-light`, MIT, 92★). 🔑 **A "this token is useless" verdict
+   taken at rank 3 would have deleted the best artefact on the plane.**
+3. **Probe the artefact's OWN language register, not yours** — `129-R6`/Trend 431. An English token sweep
+   of a Chinese README returned near-zero on a repo saturated with the craft.
+4. **Verify existence with `compose/code/p129-electric-gate/`, never `curl -sI`** (HTTP 403 for every
+   github.com URL here, 15th consecutive fleet pass). The gate refuses to report until its negative
+   control comes back ABSENT and its positive control EXISTS.
+5. **Count licence bytes with `curl -o file` + `wc -c < file`.** 🔴 **`$(curl …)` strips trailing newlines
+   and `curl -s -o` without `-f` writes the 404 body as a 14-byte "licence"** — both defects fired in this
+   pass and both are in `129-R6`.
+6. **Seal a licence constant with its POPULATION FLOOR** (`128-R3`). At n=1 a constant is not refuted, it
+   is unmeasurable; this pass met n=4 and n=9 and got real answers from both.

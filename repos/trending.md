@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,53 @@ updated: 2026-12-24
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-25 (pass 129) — 🥇🥇🥇 **the Apache-2.0 constant splits FOUR ways in one census, the MIT formula is confirmed on a second industry and sharpened from characters to bytes, and the permissive substrate turns out to be a tier the envelope never named**
+
+> Plane: **SET LIGHTING & THE ELECTRICAL DEPARTMENT**. Envelope `compose/predictions_pass129.md`
+> (12,817 B, `b647e9d1c18c`, commit `104ba71`). Infrastructure and platform repos; the agent layer is in
+> `agents/trending.md`.
+
+**🥇🥇 The substrate is GENERAL electrical engineering, not photometry.** `129-P4` sealed that the permissive
+mass would sit in the *measurement* tier and is **REFUTED**: measurement is copyleft almost all the way down
+(`veebch/photon` **GPL-3.0** 605★, `wxnan/LightMeter` **AGPL-3.0**, `FYRUS_LM_FlashMeter` **GPL-3.0**), with
+exactly one permissive maintained tool (`lightstop`, Apache-2.0). The adoptable tier is the **electrical
+load / voltage-drop calculator** layer — which the envelope never named:
+
+| Repo | Licence (bytes, read) | Stars | Last push | Why it matters here |
+|---|---|---|---|---|
+| [tomoflahti/electrical-calculator-app](https://github.com/tomoflahti/electrical-calculator-app) | **Apache-2.0** (11,357 — canonical) | 2★ | 2025-07-14 | 🥇 Computes to **NEC *and* IEC 60364** — exactly the NA/EMEA code split. NEC is where **Article 530** lives |
+| [haydenburrows30/qmlElectrical](https://github.com/haydenburrows30/qmlElectrical) | **MIT** (1,078) | 9★ | 2025-11-22 | Broadest permissive electrical calculator suite |
+| [berkantshn/elektrik-hesap](https://github.com/berkantshn/elektrik-hesap) | **MIT** (1,064) | 5★ | **2026-12-08** | The only **library + CLI** shape — the form an agent can call |
+| [chengmarc/uom-converter](https://github.com/chengmarc/uom-converter) | **Apache-2.0** (11,358 — canonical **+1 B**) | 2★ | 2026-11-27 | **AWG ↔ mm²**, mandatory for any NEC↔IEC co-production |
+| [zgyy1234/dc24v-voltage-drop](https://github.com/zgyy1234/dc24v-voltage-drop) | **MIT** (1,088) | 2★ | **2026-12-23** | Cable voltage drop, zh/en. Pushed two days before this pass |
+
+🔴 **None of the five knows what a film set is** — and that is exactly why they are usable: the
+craft-specific layer is where the licences and the maintenance stop.
+
+🥇🥇🥇 **`129-R3` — Apache-2.0 splits four ways: 10,173 / 10,253 / 11,357 / 11,358 B.** The canonical 11,357
+appears once; **11,358 differs by one trailing blank line**; **10,253** is appendix-trimmed; **10,173**
+(`qlcplus` `COPYING`) has the `APPENDIX: How to apply` section removed outright. 🔴 **An equality test
+against 11,357 rejects three of four genuine grants, and the one-byte case is the one a diff calls
+identical.** 🥇 **`128-R3` earned its keep on first use: the sealed population floor (n≥2) turned what would
+have been a bogus refutation at n=1 into a real measurement at n=4.**
+
+🥇🥇🥇 **`129-R2` — the fleet's MIT formula reproduced on a second industry: 8 of 9 exact.**
+`MIT = 1,057 + bytelen(holder)`, verified against `PaulMX`→1,063 · `FALCREB`→1,064 · `Keming Ou`→1,066 ·
+`Gabriele Baudo`→1,071 · `Marcos Castañeda`→1,074 · `Alexandre Simoneau`→1,075 · `Electrical Calculator`→1,078
+· `dc24v-voltage-drop contributors`→1,088. 🥇 **`Marcos Castañeda` is the row that sharpens healthcare's
+`3052-R6`: 16 characters but 17 BYTES (`ñ` is two bytes in UTF-8), and the file is 1,074 = 1,057 + 17. The
+formula counts bytes of the holder, not characters** — undetectable in an all-ASCII sample. The lone
+outlier `Ked-Ki/lx.plot` (1,080 vs 1,069 predicted) is **fully explained**: the older title variant
+`The MIT License (MIT)` (+10 B) plus a trailing blank line (+1 B). ⇒ **9 of 9 explained.** Quintuple for
+media: **`(wc -c on the raw file, LICENSE as shipped, 1,063–1,088, n=9, 'MIT License' title)`**.
+
+🥇🥇 **`129-R4` — the licence gradient INVERTS this KB's standing M&E rule.** *Permissive at the pipeline,
+copyleft at the platform* fails here: the instrument closest to the physics is GPL/AGPL and the generic
+trade library is MIT/Apache. 📌 **The predictor is the FORM of the artefact, not its layer — a hobbyist
+shipping a finished DEVICE picks GPL; a developer shipping a LIBRARY picks MIT.** For a client deliverable,
+prefer the library-shaped artefact over the better-starred one.
+
 
 ## 2026-12-24 (pass 128) — 🥇🥇🥇 **a licence-constant prediction is only evaluable where the licence exists twice, and the MIT range breaks at both ends on a sample three times larger than the fleet's**
 

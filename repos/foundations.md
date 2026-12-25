@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -12469,3 +12469,96 @@ lighting-protocol or timecode infrastructure; only the 38★ head and the 10★ 
 is the craft's PROTOCOL NEIGHBOUR, not its most-starred repository.** QLC+ at 1,615★ outweighs the entire
 plane's star mass combined, and it speaks the transports (DMX, OSC) that animatronic controllers already
 accept.
+
+## Pass 129 (2026-12-25) — the set-lighting & electrical foundation: **the permissive substrate is GENERAL electrical engineering, and the plane's own measurement tier is copyleft**
+
+All rows verified 2026-12-25: existence via `compose/code/p129-electric-gate/` (**16/16 EXISTS**, negative
+control ABSENT, positive control EXISTS — channel proved discriminating before any verdict was
+published); licence read from the **bytes** at `raw.githubusercontent.com`, never from the SPDX field
+(`128-R2`). 🔴 **`curl -sI` not used — HTTP 403 for every github.com URL in this environment, 15th
+consecutive fleet pass.**
+
+### The tier that actually underpins a set-electrical tool — general electrical calculation
+
+🥇 **This tier was NOT in the sealed envelope, and it is where the permissive mass turned out to be.**
+`129-P4` predicted the mass would sit in *photometric measurement*; measurement proved copyleft, and the
+adoptable substrate is the **electrical-load / voltage-drop calculator** layer, which is permissive,
+maintained, and already speaks the codes that govern this plane.
+
+| Repo | Licence (bytes, read) | Stars | Last push | Role on this plane |
+|---|---|---|---|---|
+| [tomoflahti/electrical-calculator-app](https://github.com/tomoflahti/electrical-calculator-app) | **Apache-2.0** (11,357 B — canonical) | 2★ | 2025-07-14 | 🥇 **Wiring calculator supporting NEC *and* IEC 60364** — the two code families that govern NA and EMEA set power. The single most on-point substrate found: NEC is where **Article 530** lives |
+| [haydenburrows30/qmlElectrical](https://github.com/haydenburrows30/qmlElectrical) | **MIT** (1,078 B) | 9★ | 2025-11-22 | The broadest permissive **electrical-engineering calculator suite** (PySide/QML): voltage drop, load, cable sizing |
+| [berkantshn/elektrik-hesap](https://github.com/berkantshn/elektrik-hesap) | **MIT** (1,064 B) | 5★ | **2026-12-08** | Zero-dependency **TypeScript library + CLI** for electrical calculation. The only one shaped as a *library* — the form an agent can call |
+| [chengmarc/uom-converter](https://github.com/chengmarc/uom-converter) | **Apache-2.0** (11,358 B — canonical **+1 B**) | 2★ | 2026-11-27 | Unit converter for the electrical trade: **AWG ↔ mm²**, the conversion every international co-production needs |
+| [zgyy1234/dc24v-voltage-drop](https://github.com/zgyy1234/dc24v-voltage-drop) | **MIT** (1,088 B) | 2★ | **2026-12-23** | DC cable voltage-drop calculator (zh/en). Pushed two days before this pass — the liveliest of the tier |
+
+**Five rows, all verified.** 🔴 **None of them knows what a film set is** — they are trade tools, and that
+is precisely why they are usable: the craft-specific layer is where the licences and the maintenance stop.
+
+### The measurement tier — populous, and copyleft almost all the way down
+
+| Repo | Licence | Stars | Last push | Note |
+|---|---|---|---|---|
+| [veebch/photon](https://github.com/veebch/photon) | **GPL-3.0** | **605★** | 2026-09-06 | A DIY **incident light meter** — the most-starred artefact anywhere near this plane, and copyleft |
+| [the-waterwheel/lightstop](https://github.com/the-waterwheel/lightstop) | **Apache-2.0** (10,253 B) | 63★ | 2026-11-18 | Android reflected-light meter, RAW metering, Zone System. **The ONE permissive, maintained measurement tool** |
+| [wxnan/LightMeter](https://github.com/wxnan/LightMeter) | **AGPL-3.0** | 35★ | 2026-05-10 | 照度测量仪 — Android illuminance meter. **AGPL: network copyleft, the hardest form for a client deliverable** |
+| [fyrus7/FYRUS_LM_FlashMeter](https://github.com/fyrus7/FYRUS_LM_FlashMeter) | **GPL-3.0** | 14★ | 2023-11-17 | Incident **flash** meter + white balance. The closest to a cine tool, and GPL |
+| [alsimoneau/viirs_simulator](https://github.com/alsimoneau/viirs_simulator) | **MIT** (1,075 B) | 0★ | 2021-04-02 | Simulates **VIIRS satellite** images from a lamp inventory. Permissive — and it is **light-pollution astronomy**, filed here only because it is what `"lamp inventory"` returns |
+
+🥇🥇 **`129-R4`: the licence gradient of this plane runs OPPOSITE to the fleet's rule for M&E.** This KB's
+standing finding is *permissive at the pipeline, copyleft at the platform* (`repos/foundations.md:97`).
+Here the **measurement instrument** — the thing closest to the physics — is GPL/AGPL, while the **generic
+trade calculator** is MIT/Apache. 📌 **The predictor is not the layer, it is WHO WROTE IT: a hobbyist
+publishing a finished device picks GPL; a developer publishing a library picks MIT.** The form of the
+artefact (device vs. library) predicts the licence better than its position in the stack.
+
+### 🔴 `129-R3` — the Apache-2.0 "byte constant" splits FOUR ways in one census, and the decisive split costs ONE byte
+
+Pass 127 found the Apache-2.0 constant splitting three ways; pass 128 could not test it (n=1, which
+produced `128-R3`). **This pass met the floor with n=4 and found four distinct values:**
+
+| Repo | Bytes | Lines | `APPENDIX: How to apply` | Reading |
+|---|---|---|---|---|
+| `chengmarc/uom-converter` | **11,358** | 202 | present | Canonical **+1 B** — a single trailing blank line |
+| `tomoflahti/electrical-calculator-app` | **11,357** | 201 | present | **The canonical unmodified template** |
+| `the-waterwheel/lightstop` | **10,253** | 186 | present | **−1,104 B**: appendix present but the template body trimmed |
+| `mcallegari/qlcplus` (`COPYING`) | **10,173** | 176 | **absent** | **−1,184 B**: the appendix section removed outright |
+
+📌 **`129-R3`: Apache-2.0 is a byte constant only among files nobody edited, and "nobody edited it" is not
+a property you can assume at n≥3.** The quadruple published here is
+**`(wc -c on the raw file, LICENSE/COPYING as shipped, {10,173 · 10,253 · 11,357 · 11,358}, n=4,
+upstream 11,357)`**. 🔴 **An equality test against 11,357 rejects three of four genuine Apache-2.0
+grants**, and the one-byte case (11,358) is the one a diff-based audit would call identical.
+
+### 🥇🥇🥇 `129-R2` — the fleet's MIT formula CONFIRMED on a second industry, and sharpened: the holder is counted in BYTES, not characters
+
+The fleet's healthcare pass (`3052-R6`) proposed **`MIT = 1,057 + len(holder)`** against 6 files.
+**Independently reproduced here on 9 files from a different industry: 8 exact hits.**
+
+| Repo | True bytes | Copyright holder as shipped | len | 1,057+len |
+|---|---|---|---|---|
+| `pmx40/stage3d` | **1,063** | `PaulMX` | 6 | 1,063 ✅ |
+| `berkantshn/elektrik-hesap` | **1,064** | `FALCREB` | 7 | 1,064 ✅ |
+| `oukeming64-tech/direct-light` | **1,066** | `Keming Ou` | 9 | 1,066 ✅ |
+| `gabrielebaudo/opple-bridge` | **1,071** | `Gabriele Baudo` | 14 | 1,071 ✅ |
+| `MarcosCastanedaVentura/MCP_Dialux` | **1,074** | `Marcos Castañeda` | **17** | 1,074 ✅ |
+| `alsimoneau/viirs_simulator` | **1,075** | `Alexandre Simoneau` | 18 | 1,075 ✅ |
+| `haydenburrows30/qmlElectrical` | **1,078** | `Electrical Calculator` | 21 | 1,078 ✅ |
+| `zgyy1234/dc24v-voltage-drop` | **1,088** | `dc24v-voltage-drop contributors` | 31 | 1,088 ✅ |
+| `Ked-Ki/lx.plot` | **1,080** | `Kevin Freese` | 12 | 1,069 🔴 **+11** |
+
+🥇 **`Marcos Castañeda` is the row that sharpens the law.** It is **16 characters and 17 bytes** (`ñ` is
+two bytes in UTF-8) and the file is **1,074 = 1,057 + 17**. **The formula counts BYTES of the holder
+string, not characters** — a distinction healthcare's all-ASCII sample could not have detected.
+
+🥇 **And the single outlier is fully explained, not waved away.** `lx.plot` uses the **older title
+variant** `The MIT License (MIT)` (21 B) where the canonical template writes `MIT License` (11 B) =
+**+10 B**, plus **one trailing blank line** = **+1 B**. 10 + 1 = 11. ⇒ **9 of 9 explained: 8 by the
+formula, 1 by a named and measured template variant.**
+
+📌 **The quintuple for media is therefore `(wc -c on the raw file, LICENSE as shipped, 1,063–1,088, n=9,
+MIT template with the `MIT License` title)`**, and the law beneath it is
+**`bytes = 1,057 + bytelen(holder) + 10·[old title] + [trailing blank line]`**. 🔑 **A byte count is not
+an identity test for MIT — it is a test of the copyright holder's name length, and now of their
+alphabet.**

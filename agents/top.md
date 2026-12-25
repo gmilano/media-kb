@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -11512,3 +11512,63 @@ is a dependency bill disclosing two LGPL components. **A studio filtering on the
 MIT tool *because its author documented his copyleft dependencies*, and simultaneously loses the
 disclosure itself.** 📌 Pass 121 and pass 128 together: **the field is uninformative in BOTH directions
 and the only remedy is the bytes.**
+
+## Pass 129 (2026-12-25) — set lighting & the electrical department: **the craft whose every noun belongs to someone else, and whose one real tool says in its own README that it is not a measurement**
+
+**Plane boundary, stated because two neighbours were already taken.** Pass 31 holds the protocol layer
+(DMX/sACN/Art-Net show control, `agents/top.md:2998`); pass 60 holds the CG layer (relighting, lookdev,
+`agents/top.md:5502`). This pass is the department that **hangs, powers, inventories and measures the
+physical lamp on a film set**. 🔴 **The shelf that nominated this plane offered QLC+ and OLA as its
+"spine"; both are pass 31's.** See `129-G0` in `intel/trends.md`.
+
+### The agent / tool layer — every row verified `EXISTS` by `compose/code/p129-electric-gate/` (16/16, controls discriminating), licence read from the BYTES
+
+| Tool | Repo | Licence (bytes, read) | Stars | Last push | What it does, and the verdict |
+|---|---|---|---|---|---|
+| 🥇 Direct Light | [oukeming64-tech/direct-light](https://github.com/oukeming64-tech/direct-light) | **MIT** (1,066 B) | **92★** | 2026-09-05 | 白棚灯光预演 — a white-studio **lighting previz sandbox for directors, DPs and gaffers** (灯光师). Tauri 2 desktop + pure front-end web, no backend; zh-Hans / English / 日本語. Exports a printable offline **lighting-plan package** with shot view, top-down plan and **lamp numbers + parameters**. **The only tool on this plane built for the craft by someone who knows it.** |
+| Opple bridge | [gabrielebaudo/opple-bridge](https://github.com/gabrielebaudo/opple-bridge) | **MIT** (1,071 B) | 3★ | 2026-09-15 | BLE→WiFi bridge for the **Opple Light Master** photometer — puts a real illuminance/CCT/flicker reading on the network. The single piece that closes Direct Light's self-declared gap. |
+| stage3d | [pmx40/stage3d](https://github.com/pmx40/stage3d) | **MIT** (1,063 B) | 3★ | 2026-10-14 | In-browser 3D stage planner for sound **and lighting technicians** (PA, truss, fixtures). Live-event shaped — pass 31's plane — but the nearest thing to a free plot tool. |
+| lightstop | [the-waterwheel/lightstop](https://github.com/the-waterwheel/lightstop) | **Apache-2.0** (10,253 B — *appendix-stripped*, see `129-R3`) | 63★ | 2026-11-18 | Offline **Android reflected-light meter** with RAW metering and Zone System. The one genuinely permissive, maintained, on-plane *measurement* tool found. |
+| lx.plot | [Ked-Ki/lx.plot](https://github.com/Ked-Ki/lx.plot) | **MIT** (1,080 B — older title variant, `129-R2`) | 2★ | **2015-03-11** | Web app for drafting **theatrical lighting plots**. Real, permissive, and untouched for 11 years. |
+| plotedit | [jerryjonas3/plotedit](https://github.com/jerryjonas3/plotedit) | **GPL-3.0** | 2★ | 2026-12-09 | Simple lighting-plot editor, pushed this month. Copyleft — read before vendoring. |
+| MCP_Dialux | [MarcosCastanedaVentura/MCP_Dialux](https://github.com/MarcosCastanedaVentura/MCP_Dialux) | **MIT** (1,074 B) | 1★ | 2026-10-14 | MCP server converting a **DWG luminotecnia plan** into a Dialux exercise. Spanish-language, MCP-shaped — and **architectural**, not film (see `129-P8`). |
+| Rigview | [JSLliv/Rigview](https://github.com/JSLliv/Rigview) | **no licence file** | 0★ | 2026-05-31 | **MVR viewer** for lighting technicians. MVR is the plane's interchange format; the only open viewer has no grant. |
+
+**Eight rows. Five permissive, one copyleft, one unlicensed, and one (`MCP_Dialux`) on an adjacent plane
+and declared as such.** There is no ninth worth an engagement's attention; the rest of every probe was
+another discipline wearing this craft's words.
+
+### 🥇🥇🥇 `129-R1` — the first plane in this KB whose ENTIRE vocabulary is captured. Not one noun survives.
+
+Every head noun of the set-electrical craft resolves, on GitHub, to a different discipline. Measured
+2026-12-25, `search/repositories`, top-10 by stars read individually:
+
+| The craft's word | Total | What actually owns it |
+|---|---|---|
+| `gaffer` | **590** | **Six distinct captors, zero craft in the top 8.** `gchq/Gaffer` (Apache-2.0, 1,784★) a graph **database**; `GafferHQ/gaffer` (BSD-3, 1,121★) **CG lookdev** — *this KB's own pass-60 row*; `gregzaal/Gaffer` (428★) a **Blender** add-on; `benoitc/gaffer` (365★) a **process manager**; `Haian-Jin/Neural_Gaffer` (MIT, 346★) **NeurIPS relighting**; `gafferongames` (154★) a **games-networking** blog |
+| `generator` | — | 🥇 **Taken by generative AI.** `"generator" film production power` = **6**, and they are *AI script generators*, *AI call-sheet generators* and an *SRGAN upscaler*. The electrical department's core machine noun now means a content generator |
+| `distro` | **16** | **Distrobox**, the Linux container tool. `"distro box"` returns zero film at any rank |
+| `photometric` | **50** | **Computer-vision photometric *stereo*** (shape-from-shading, CVPR/NeurIPS). Zero light measurement |
+| `light meter` | **434** | **Hobby photometry and stills photography** — 8 of the top 10 (`129-P7`) |
+| `lamp inventory` | **7** | **Lighthouses** (maritime navigation), **mining cap lamps**, **salt lamps**, and a **VIIRS satellite** light-pollution simulator |
+| `fotometria` | **49** | **Astronomy** — star clusters, transient events, aperture photometry |
+
+🔑 **This is not noise in the species-6 sense (`128-R6`, spam farming consumer nouns). Every captor above
+is a real, honest engineering community whose vocabulary simply arrived first.** 📌 **Consequence for the
+fleet: on a plane like this the unusable-token list is not a footnote, it is the entire finding. A
+keyword-built census of set lighting returns a graph database, a Linux container tool and a star
+catalogue, and every row of it would be wrong.** The only probes that reached the craft were
+**`"lighting plot"`, `"lighting technician"`** and the **non-English** register.
+
+### 🔴 `129-R6` — three defects in MY OWN instruments this pass, and the third nearly shipped a false finding
+
+| # | Defect | How it was caught, and what it would have published |
+|---|---|---|
+| 1 | **`$(curl …)` strips trailing newlines**, so every byte count was 1–3 B short | 8 of 9 MIT files came out off-by-exactly-−1 against `1,057 + len(holder)`. **The signature was the uniformity.** Fixed by `curl -o file` + `wc -c < file`. 🔴 **I then hypothesised the KB's published constants were systematically low — and TESTED it: `ola` 26,436 ✓, `3dgrut` 11,355 ✓, `TRELLIS` 1,141 ✓. Pass 128 was right and I was wrong. The defect was mine alone** |
+| 2 | **`curl -s -o` without `-f` writes the 404 BODY to the file** | Produced a **14-byte "licence file"** for `Springwald/AnimatronicWorkbench-AWB` — the literal string `404: Not Found`. The real grant is `LICENSE.md` = **2,104 B**, exactly as pass 128 published. 📌 **A naive census reports that repo as "licence present, 14 B stub". A 404 that lands as plausible DATA is worse than a 404 that errors** |
+| 3 | 🥇🥇 **I probed a bilingual repo's CHINESE readme with ENGLISH tokens** and read the near-zero as a result | First pass over `direct-light` returned `gaffer` 1, `color temperature` 0, `HMI` 0, `softbox` 0 — I was one step from publishing *"it names the craft's people but not its lamps."* Re-probed in the repo's own register: **灯具 (fixtures) 5 · 布光 (lighting setup) 6 · 灯位 (light positions) 4 · 控光 (modifiers) 3 · 色温 (colour temperature) 1 · 灯光师 (gaffer) 2**, and `README.en.md` holds `fixture` 7, `softbox` 2. **The repo is saturated with the craft. My probe was monolingual** |
+
+🥇 **`129-R6` generalises past this plane: a token count against a multilingual artefact measures the
+language of the probe, not the content of the file.** Pass 128 found the *Spanish/Portuguese tier* by
+probing it; this pass nearly lost a 92★ artefact by **not** probing the register of a file it had already
+opened.

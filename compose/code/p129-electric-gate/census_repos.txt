@@ -1,0 +1,17 @@
+# pass 129 — set lighting & the electrical department. First line = POSITIVE CONTROL.
+mcallegari/qlcplus
+oukeming64-tech/direct-light
+the-waterwheel/lightstop
+gabrielebaudo/opple-bridge
+pmx40/stage3d
+haydenburrows30/qmlElectrical
+berkantshn/elektrik-hesap
+zgyy1234/dc24v-voltage-drop
+tomoflahti/electrical-calculator-app
+chengmarc/uom-converter
+Ked-Ki/lx.plot
+MarcosCastanedaVentura/MCP_Dialux
+alsimoneau/viirs_simulator
+LettError/LightMeter
+veebch/photon
+OpenLightingProject/ola

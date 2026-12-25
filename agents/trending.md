@@ -1,13 +1,61 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-25 (pass 129) — 🥇🥇🥇 **the craft whose every single noun has been taken by another discipline, and whose one real tool was hiding at rank 9 of a token this KB had already declared useless**
+
+> Plane: **SET LIGHTING & THE ELECTRICAL DEPARTMENT** (on-set power, distribution, lamp stock,
+> photometrics). Envelope `compose/predictions_pass129.md` (**12,817 B**, `sha256_12 b647e9d1c18c`,
+> sealed **2026-12-25T00:37:01Z**, commit `104ba71`) — sealed before the first search, never annotated.
+> Boundary: **pass 31 owns DMX/show control, pass 60 owns CG lighting.** Scorecard:
+> `compose/predictions_pass129_scored.md` — **2 HIT · 2 SPLIT · 4 REFUTED.**
+
+**The agent layer, measured 2026-12-25** — existence via `compose/code/p129-electric-gate/` (16/16, controls
+discriminating), licence read from the **bytes**:
+
+| Tool | Licence (bytes) | Stars | Last push | Note |
+|---|---|---|---|---|
+| [oukeming64-tech/direct-light](https://github.com/oukeming64-tech/direct-light) | **MIT** (1,066) | **92★** | 2026-09-05 | 🥇 Lighting previz sandbox **for directors, DPs and gaffers**; zh/en/ja; exports a printable lighting-plan package |
+| [the-waterwheel/lightstop](https://github.com/the-waterwheel/lightstop) | **Apache-2.0** (10,253) | 63★ | 2026-11-18 | Android reflected-light meter, RAW + Zone System. The one permissive maintained meter |
+| [gabrielebaudo/opple-bridge](https://github.com/gabrielebaudo/opple-bridge) | **MIT** (1,071) | 3★ | 2026-09-15 | BLE→WiFi bridge for the Opple Light Master photometer |
+| [pmx40/stage3d](https://github.com/pmx40/stage3d) | **MIT** (1,063) | 3★ | 2026-10-14 | In-browser 3D stage planner for sound & lighting technicians |
+| [jerryjonas3/plotedit](https://github.com/jerryjonas3/plotedit) | **GPL-3.0** | 2★ | 2026-12-09 | Lighting-plot editor, pushed this month |
+| [Ked-Ki/lx.plot](https://github.com/Ked-Ki/lx.plot) | **MIT** (1,080) | 2★ | **2015-03-11** | Theatrical lighting-plot drafting. Real, permissive, 11 years untouched |
+| [MarcosCastanedaVentura/MCP_Dialux](https://github.com/MarcosCastanedaVentura/MCP_Dialux) | **MIT** (1,074) | 1★ | 2026-10-14 | MCP server, DWG luminotecnia plan → Dialux. **Architectural, not film** |
+| [JSLliv/Rigview](https://github.com/JSLliv/Rigview) | **no licence** | 0★ | 2026-05-31 | MVR viewer — the plane's interchange format, with no grant |
+
+🥇🥇🥇 **`129-R1` — the first plane in this KB whose ENTIRE vocabulary is captured.** `gaffer` (**590**) has
+**six distinct captors and no craft in the top 8**: a graph database (`gchq/Gaffer`, Apache-2.0, 1,784★), CG
+lookdev (`GafferHQ/gaffer`, BSD-3, 1,121★ — *this KB's own pass-60 row*), a Blender add-on (428★), a process
+manager (365★), neural relighting (`Neural_Gaffer`, MIT, 346★), a games-networking blog (154★).
+**`generator` has been taken by generative AI** — `"generator" film production power` = 6, all AI script and
+call-sheet generators. **`distro` → Distrobox. `photometric` (50) → computer-vision photometric stereo.
+`light meter` (434) → hobby photography. `lamp inventory` (7) → lighthouses, mining cap lamps, salt lamps
+and a VIIRS satellite simulator. `fotometria` (49) → astronomy.** 🔑 **None is spam — every captor is an
+honest engineering community that got there first. A keyword-built census of this craft returns a graph
+database, a Linux container tool and a star catalogue.**
+
+🥇🥇🥇 **And the pass's best artefact was at RANK 9 of the token declared useless.** `oukeming64-tech/direct-light`
+(MIT, 92★) sits ninth in `gaffer` by stars. **`129-P6` predicted 0 of the top 10 would be the craft and is
+REFUTED by it.** 📌 **A "this token is captured" verdict taken at rank 3 deletes the best tool on the plane.**
+
+🔴 **Three defects in my own instruments, and the third nearly shipped a false finding.** (1) `$(curl …)`
+**strips trailing newlines** → every byte count 1–3 B short; caught because 8 of 9 MIT files were off by
+exactly −1. I then hypothesised the KB's published constants were systematically low and **tested it**:
+`ola` 26,436 ✓, `3dgrut` 11,355 ✓, `TRELLIS` 1,141 ✓ — **pass 128 was right, the defect was mine alone.**
+(2) `curl -s -o` without `-f` **writes the 404 body to the file**, producing a 14-byte "licence" for
+`AnimatronicWorkbench-AWB` whose real grant is `LICENSE.md` = 2,104 B, exactly as pass 128 published.
+(3) 🥇 **I probed a Chinese README with English tokens** and was one step from publishing *"it names the
+craft's people but not its lamps"*; in its own register `direct-light` holds **灯具 5 · 布光 6 · 灯位 4 ·
+控光 3 · 色温 1 · 灯光师 2**, and `README.en.md` holds `fixture` 7.
+
 
 ## 2026-12-24 (pass 128) — 🥇🥇🥇 **the creature department's vocabulary has migrated to the render farm, exactly as the grip department's did — two crafts, one mechanism, measured a week apart**
 

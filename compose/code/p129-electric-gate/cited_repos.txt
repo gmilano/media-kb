@@ -1,0 +1,22 @@
+# Every OTHER repo cited by pass 129's prose. First line = POSITIVE CONTROL.
+mcallegari/qlcplus
+jerryjonas3/plotedit
+JSLliv/Rigview
+gchq/Gaffer
+GafferHQ/gaffer
+gregzaal/Gaffer
+benoitc/gaffer
+Haian-Jin/Neural_Gaffer
+mas-bandwidth/gafferongames
+wxnan/LightMeter
+fyrus7/FYRUS_LM_FlashMeter
+MatthewZelriche/UE4-Light-Detector
+daniels-project-space/db-cinema-v2
+shridharshini-12/lensrent
+elkirkmo/grip-app
+smbale/neomovie-os
+Dplaksya/waxwing-on-set
+hwong0809/beijing-film-equipment-rental
+hwong0809/china-film-equipment-rental
+merunaku/luminotecnia
+Springwald/AnimatronicWorkbench-AWB

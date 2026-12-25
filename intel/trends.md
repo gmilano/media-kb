@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 📡 Trends — Media & Entertainment
@@ -15173,3 +15173,129 @@ consecutive plane.**
 | **`128-G7`** | **NR-12's application to amusement devices / animatronics not established.** Nothing retrieved addresses fixed rides or park equipment; a Portuguese-language probe (`parques de diversões NR-12`) was identified as the next step and **not run** | Research, open |
 | **`128-G8`** | **The 65-repository census is a hand-built sample over ~30 probes, not an exhaustive census of the 715**, and is not presented as one | Method, declared |
 | **`128-G9`** | ~~`"creature effects"` = 1 and `"creature shop"` = 1 counted and not read~~ — **RAISED AND THEN PAID INSIDE THIS PASS.** See Trend 424 | ✅ **Closed** |
+
+## Pass 129 (2026-12-25) — set lighting & the electrical department: the craft the law names and the code does not
+
+**Noise series continued from the LOCAL counter: #214–#221 (Trends 425–432).** The local maximum re-read
+in the files was **#213**; the apparent `#226` is `epsilon-records/labelkit#226`, a GitHub **issue**
+reference, read and excluded (`127-R4`). The global `noise_series_next` (497) and
+`noise_series_by_industry.media` (198) belong to the fleet's other runners and **were not read as the
+source**; the media field is corrected at close (gaming's rule).
+
+### Trend 425 — 🥇🥇🥇 Noise series #214: **a KB's heading check cannot see a plane filed under a different HEAD NOUN**
+
+Pass 128 discovered that a shelf can claim virginity about a plane the KB already censused (`128-G0`) and
+prescribed the remedy: **check the shelf's claim against the KB's own headings before acting on it.** This
+pass executed that remedy on the first try and **the remedy passed while the claim was still false.**
+
+The shelf's five heading probes — `gaffer`, `lighting technician`, `DMX`, `lighting plot`, `electric` —
+**all reproduce at 0**. A sixth token the shelf never measured does not: **`lighting` alone returns 8
+headings**, behind which sits **pass 60's** entire lighting/lookdev/rendering census. And **`DMX` returns
+0 headings but 60 content hits**, behind which sits **pass 31's** live-event, show-control & stagecraft
+plane — whose own pre-seal gap-grep is recorded as having covered `DMX`, `sACN`, `Art-Net`, `GDTF`, `MVR`,
+`projection mapping`, `show control`, `stagecraft` and **`lighting control`**.
+
+🔑 **The mechanism: a heading check inherits its vocabulary from the probe that motivated it.** Pass 31
+filed the territory under *show control*; pass 60 under *look development*. Neither heading contains a
+single one of the five craft-role nouns, so a craft-role probe returns a clean zero against a KB that had
+already censused the adjacent machinery **twice**. 📌 **`129-R7`, the repaired remedy: probe the bare HEAD
+NOUN before any modifier, and read the content hits of any token scoring 0 in headings and >0 in text.
+`DMX` at 0/60 is that exact signature and would have caught pass 31 unaided.** 🔴 **And the shelf's error
+was not only epistemic: it handed pass 129 a "spine already found" — QLC+ and OLA — that belongs to pass
+31.**
+
+### Trend 426 — 🥇🥇🥇 Noise series #215: **the first media plane whose duty names the craft, after four consecutive planes where it did not**
+
+Passes 126–128 each closed with the craft unnamed by the law that governs it. **Three of four regions here
+carry an instrument whose title says *film*, *motion picture* or *television*:** NEC **Article 530**
+("Motion Picture and Television Studios and Remote Locations", rewritten 2023 to cover on-location work,
+2026 edition published, cross-referencing **ANSI E1.58**); **BS 7909** (scope: "theatrical, radio, TV or
+film productions"); **AS/NZS 4249:2022 + A1** ("Film, video and television sites"). **Ontario's ESA
+guidance goes further and makes the CRAFT ROLE the duty-holder**, defining the *best boy* as the person
+who designs and strikes temporary power distribution. Only **LATAM** falls back to general law (**NR-10**).
+
+🥇 **And APAC supplies the only statutory one: New Zealand's Electricity (Safety) Regulations 2010 name
+AS/NZS 4249:2022 as a compliance route.** 📌 **The conclusion a fleet can carry: "the craft is unnamed by
+its duty" was never a law, it was a property of crafts whose hazard is MECHANICAL. Electricity is
+regulated per-installation, and a film set IS an installation — so the instrument has a place to attach.**
+
+### Trend 427 — 🥇🥇🥇 Noise series #216: **the first plane in this KB whose ENTIRE vocabulary is captured — not one noun survives**
+
+`gaffer` (590) → six distinct captors: a **graph database** (`gchq/Gaffer`, 1,784★), **CG lookdev**
+(`GafferHQ/gaffer`, 1,121★ — *this KB's own pass-60 row*), a **Blender add-on** (428★), a **process
+manager** (365★), **neural relighting** (346★), a **games-networking blog** (154★). `generator` → **AI
+content generators** (`"generator" film production power` = 6: AI script and call-sheet generators, an
+SRGAN upscaler). `distro` → **Distrobox**, the Linux container tool. `photometric` (50) →
+**computer-vision photometric stereo**. `light meter` (434) → **hobby photometry and stills photography**.
+`lamp inventory` (7) → **lighthouses, mining cap lamps, salt lamps, a VIIRS satellite simulator**.
+`fotometria` (49) → **astronomy**.
+
+🔑 **None of these is species-6 spam (`128-R6`). Every captor is a real engineering community whose
+vocabulary arrived first.** 📌 **`129-R8`: this is a SEVENTH noise species — *adjacent-discipline capture*,
+honest and useless — and on a plane like this the unusable-token list IS the finding. A keyword-built
+census of set lighting returns a graph database, a container tool and a star catalogue, and every row of
+it is wrong.** Only `"lighting plot"`, `"lighting technician"` and the **non-English register** reached
+the craft.
+
+### Trend 428 — 🥇🥇🥇 Noise series #217: **the fleet's MIT byte formula confirmed on a second industry, and sharpened from characters to BYTES**
+
+Healthcare's `3052-R6` proposed `MIT = 1,057 + len(holder)` on 6 files. **Independently reproduced here on
+9 files from a different industry: 8 exact hits, and the 9th fully explained.** 🥇 **The sharpening comes
+from one row: `Marcos Castañeda` is 16 characters and 17 BYTES (`ñ` is two bytes in UTF-8), and the file
+is 1,074 = 1,057 + 17.** The formula counts **bytes of the holder string**, which an all-ASCII sample
+cannot detect. The outlier `Ked-Ki/lx.plot` (1,080, predicted 1,069) uses the **older title variant**
+`The MIT License (MIT)` (21 B vs 11 B) = **+10**, plus a **trailing blank line** = **+1**. ⇒ full law:
+**`bytes = 1,057 + bytelen(holder) + 10·[old title] + [trailing blank line]`.** 📌 **A byte count is not an
+identity test for MIT; it is a test of the holder's name length and now of their alphabet.**
+
+### Trend 429 — 🥇🥇 Noise series #218: **the Apache-2.0 constant splits FOUR ways in one census, and the decisive split costs one byte**
+
+Pass 127 split it three ways; pass 128 could not test it at n=1 (which produced `128-R3`). **This pass met
+the sealed floor at n=4 and found 10,173 / 10,253 / 11,357 / 11,358.** The canonical 11,357 is present
+once; **11,358 differs by a single trailing blank line**; 10,253 and 10,173 are **appendix-trimmed** and
+**appendix-removed** respectively. 🔴 **An equality test against 11,357 rejects three of four genuine
+Apache-2.0 grants, and the one-byte case is the one a diff-based audit calls identical.** 🥇 **`128-R3`
+earned its keep on first use: sealing the population floor turned a line that would have scored
+"refutation" at n=1 into a real measurement at n=4.**
+
+### Trend 430 — 🥇🥇 Noise series #219: **Tier C changed STATE, not size — and "present but unadoptable" is worse for a buyer than "absent"**
+
+Six consecutive planes returned the craft's business layer as true zeros. Here **five real film
+gear-rental systems exist, all built within seven months** — `db-cinema-v2` (pushed the day of this pass),
+`lensrent`, `grip-app`, `neomovie-os`, `waxwing-on-set` — and **all five are 0★ with NO LICENCE FILE.**
+📌 **An absent tier is a greenfield build; this tier is five codebases a client cannot legally use, which
+is a licensing conversation, not a build one. A count cannot tell the two apart.** 🔑 **The gap on this
+plane is not imagination — it is that nobody who builds the craft's business layer ever adds a LICENSE.**
+
+### Trend 431 — 🥇🥇 Noise series #220: **a token count against a multilingual artefact measures the language of the probe**
+
+Probing `oukeming64-tech/direct-light` (MIT, 92★) with English tokens returned `color temperature` 0,
+`HMI` 0, `softbox` 0, `key light` 0 — **and I was one step from publishing "it names the craft's people but
+not its lamps."** The README is Chinese. Re-probed in its own register: **灯具 (fixtures) 5 · 布光 (lighting
+setup) 6 · 灯位 (light positions) 4 · 控光 (modifiers) 3 · 色温 (colour temperature) 1 · 灯光师 (gaffer) 2**,
+and the repo's `README.en.md` holds `fixture` 7, `softbox` 2. **The artefact is saturated with the craft;
+the probe was monolingual.** 📌 **Pass 128 found the Spanish/Portuguese tier by probing it; this pass
+nearly lost a 92★ artefact by not probing the register of a file it had already opened.**
+
+### Trend 432 — 🥇 Noise series #221: **the licence gradient inverts this KB's standing M&E rule, and the predictor is the FORM of the artefact**
+
+This KB's long-standing finding is *permissive at the pipeline, copyleft at the platform*. On this plane
+the **measurement instrument** — closest to the physics — is **GPL-3.0** (`veebch/photon`, 605★),
+**AGPL-3.0** (`wxnan/LightMeter`) and **GPL-3.0** (`FYRUS_LM_FlashMeter`), while the **generic trade
+calculator** is **MIT/Apache-2.0** five times over. 📌 **`129-R4`: the predictor is not the layer, it is who
+wrote it and in what shape — a hobbyist publishing a finished DEVICE picks GPL; a developer publishing a
+LIBRARY picks MIT.** 🔑 **For a client deliverable this is the actionable form: prefer the library-shaped
+artefact, not the better-starred one.**
+
+### 🔴 Gaps recorded this pass, stated as gaps
+
+| id | gap | class |
+|---|---|---|
+| **`129-G1`** | **No primary normative text was opened.** NFPA 70, BS 7671, BS 7909, AS/NZS 4249:2022 and ANSI E1.58 are **all paywalled** (NFPA, BSI, Standards Australia, ESTA webstores). Every regulatory claim in `intel/market.md` is a search extract | Commercial, not network |
+| **`129-G2`** | **No EU-level instrument established.** Whether the Low Voltage Directive or HD 60364 carries an entertainment annex was searched and not answered; results were UK-only | Research, open |
+| **`129-G3`** | **The proprietary incumbents are unverified** — Vectorworks Spotlight, WYSIWYG, Lightwright, Flex Rental Solutions, Rentman are named from craft discussion in search extracts; **no vendor page was opened** | Research, open |
+| **`129-G4`** | 🥇 **New Zealand's Electricity (Safety) Regulations 2010 are FREE on `legislation.govt.nz` and were surfaced but NOT opened.** The one reachable primary on this plane. **Cheapest debt on the list** | Execution, NEW |
+| **`129-G5`** | **Brazil's `Portaria MTE nº 737` / digital PIE record is from ONE secondary source** and is recorded in `intel/market.md` as unverified, not as a finding | Research, open |
+| **`129-G6`** | **Japan was not probed** — third consecutive pass. The Japanese register (`照明`, `撮影照明`) was never run, and `direct-light` ships a 日本語 UI, which is direct evidence the register is live | Research, open |
+| **`129-G7`** | **NR-10's application to temporary/mobile audiovisual installations not established.** No annex found; a state-level (São Paulo / Rio) film-commission instrument could exist and was not reached | Research, open |
+| **`129-G8`** | **The census is a hand-built sample over ~30 probes, not an exhaustive census**, and is not presented as one. `gaffer` alone holds 590 repositories of which 10 were read | Method, declared |

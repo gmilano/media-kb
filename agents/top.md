@@ -12298,3 +12298,68 @@ performance.** The voice-cloning models this KB already catalogues (GPT-SoVITS, 
 VibeVoice) are *synthesis* tools; every regional duty measured in `intel/market.md` this pass
 attaches to **a person having performed the line**, which is the one thing a synthesis model
 cannot evidence. **The gap is not a model. It is a FIELD — see `Pattern 383`.**
+
+---
+
+## Pass 139 (2026-12-25) — the music-editorial / MX-stem plane: **the craft noun returns a floor, the code channel returns a 2,205-template data model at 0★, and the plane's most-starred tool grants MIT over the wrapper and nothing over the models**
+
+Sealed in `compose/predictions_pass139.md` (`226a8b2`), pushed before the first search.
+**Every row below: existence by `git ls-remote` (26/26 PRESENT, control correctly ABSENT),
+licence read out of a clone and classified by GRANT CLAUSE, stars and push date from
+`search/repositories` at the time of the probe.**
+
+### Tier 1 — Permissive, active, and on this plane
+
+| Agent / Tool | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| Spleeter | [deezer/spleeter](https://github.com/deezer/spleeter) | MIT | 28,587 | 2026-10-28 | Deezer's source-separation library with pretrained 2/4/5-stem models. **The most-starred repository on this plane — and it does not appear in a star-sorted census of `music source separation`, because its description never says "music" (`139-R3`).** |
+| Demucs | [facebookresearch/demucs](https://github.com/facebookresearch/demucs) | MIT | 10,460 | 2024-04-24 | Hybrid spectrogram/waveform separation; still the quality reference. 🔴 **No push in 20 months — a frozen baseline, not a live dependency.** |
+| CommandPost | [CommandPost/CommandPost](https://github.com/CommandPost/CommandPost) | MIT | 575 | 2026-12-25 | Workflow automation for Final Cut Pro, including marker and cue export. 🥇 **Reachable only through the code channel — no craft noun on `search/repositories` surfaces it.** |
+| music-skill | [owoevan-dev/music-skill](https://github.com/owoevan-dev/music-skill) | MIT | 511 | 2026-12-25 | Agent skill that writes instrumental music as **editable notes**, then performs and renders it. Same author as pass 135's `sfx-skill`. |
+| ReelCue | [bmz404/ReelCue](https://github.com/bmz404/ReelCue) | MIT | 283 | 2026-12-24 | **Video scoring for agents**: compares nine music previews, picks a style, generates an original score. The closest thing found to an automated spotting assistant. |
+| MarkerData | [TheAcharya/MarkerData](https://github.com/TheAcharya/MarkerData) | MIT | 72 | 2026-12-10 | Marker extraction for Final Cut Pro. **Markers are how a music editor's spotting notes leave the NLE**; this is the permissive route out. |
+| CineForge Director | [QuantumMentor-tech/CineForge-Drirector](https://github.com/QuantumMentor-tech/CineForge-Drirector) | MIT | **0** | 2026-12-16 | 🥇🥇🥇 **The find of the pass. 3,730 files, 2,205 templates**, including `music-spotting-session.md`, `music-cue-record.md`, `audio-stems-handoff.md`, `music-editorial-handoff.md`, `temporary-audio-cue-sheet.md` and **two separate cue-sheet models**. See `139-R2`. (Repo name is misspelled upstream — `Drirector`.) |
+| filmcraft | [OmkarPalika/filmcraft](https://github.com/OmkarPalika/filmcraft) | MIT | 5 | 2026-07-20 | Film-professional agent skill carrying a `music-and-lyrics.md` reference. |
+
+### Tier 2 — Real and useful, but the licence or staleness constrains client work
+
+| Agent / Tool | Repo | License | Stars | Last push | Constraint |
+|---|---|---|---|---|---|
+| Ultimate Vocal Remover GUI | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | MIT **over the code only** | 28,285 | 2026-12-18 | 🔴 **`139-R1`. Badge says `NOASSERTION`; the grant clause is verbatim MIT; and 23 lines of preamble exclude the models: "Models are not part of UVR … its license is shown in the Download Center." The wrapper is MIT and the capability is unlicensed-in-repo.** |
+| madmom | [CPJKU/madmom](https://github.com/CPJKU/madmom) | BSD-2-Clause **code** / CC BY-NC-SA 4.0 **models** | 1,754 | 2026-03-20 | 🔴 **`139-R1`, second instance, different mechanism: split by FILE EXTENSION.** `.py/.pyx/.pxd/.c` are BSD-2; `.npy/.npz/.h5/.hdf5/.pkl/.mat` are **NonCommercial**. Beat/downbeat tracking is the craft's core measurement and **its models cannot ship in a client product.** |
+| Magenta | [magenta/magenta](https://github.com/magenta/magenta) | Apache-2.0 | 19,771 | 2026-01-06 | Apache end to end, but **~12 months without a push.** |
+| MSST (training) | [ZFTurbo/Music-Source-Separation-Training](https://github.com/ZFTurbo/Music-Source-Separation-Training) | MIT | 1,710 | 2026-12-25 | MIT and pushed today — but it is a **training harness**, and the model weights it trains carry their own terms. |
+| python-audio-separator | [nomadkaraoke/python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) | MIT | 1,592 | 2026-12-24 | MIT CLI/library — **but it runs UVR-family model files, so `139-R1` passes straight through it to the client.** |
+| BS-RoFormer | [lucidrains/BS-RoFormer](https://github.com/lucidrains/BS-RoFormer) | MIT | 1,076 | 2026-11-29 | SOTA separation architecture, MIT. Architecture only — **no weights.** |
+| Open-Unmix | [sigsep/open-unmix-pytorch](https://github.com/sigsep/open-unmix-pytorch) | MIT | 1,530 | 2024-06-17 | MIT including weights (the cleanest grant on the plane) — **but no push in 30 months.** |
+| Stemdeck | [stemdeckapp/stemdeck](https://github.com/stemdeckapp/stemdeck) | AGPL-3.0 | 4,893 | 2026-12-25 | Active and capable; **AGPL — not embeddable in a client deliverable.** |
+
+🥇 **`139-R4` — the permissive tier on this plane is real, well-starred and ACTIVE, and
+every single row of it solves the PRODUCER's problem, not the POST problem.** Separation
+takes a finished mix apart; the craft's MX stem is **authored, not estimated**. The one
+artefact in this census that knows the difference is the 0★ template repository, which
+carries the field `stem_classification` → **`true_discrete_stems` vs
+`combined_mix_only_with_limitations`**. **28,587★ of tooling cannot tell a client which of
+those two it just produced; a 0★ markdown file can.**
+
+### What is NOT here, stated because silence looks exactly like coverage
+
+🔴 **There is no music-editor agent.** `music editor film` on `search/repositories` =
+**19 repositories**, top hit an AI film studio (215★) and **#2 an IPTV playlist**.
+`film music editing` = **58**, with a CSS `@font-face` file and a MediaWiki junk dump in
+the top four. `music spotting session` = **4**, headed at 242★ by **the Bee Movie script**
+(`danderfer/Comp_Sci_Sem_2`) — 🔴 **third appearance of that repository across three
+passes, now on a third unrelated query.** `temp score film` = **2**, neither on-plane.
+`MX stem audio` = **2**, one of which is an OpenWrt config file.
+
+🔴 **`music conform` = 27 repositories and EVERY ONE OF THEM IS THE `Conformer` NEURAL
+ARCHITECTURE** — speech/music enhancement transformers, music fingerprinting, a RoPE
+Conformer module. **The craft's own verb for fitting music to a re-cut picture is eaten
+whole by a model architecture whose name contains it as a substring.** Add to the unusable
+token list.
+
+🔴 **No permissive tool was found that conforms music to a picture change.** The craft's
+central mechanical task — picture re-cuts, cues must move, hit points must be re-fitted —
+has **no open implementation at any star level**. The only artefact that even models the
+problem is `CineForge`'s `picture_version` field, and a field is not an implementation.
+**That is the engineering gap on this plane — see `Pattern 388`.**

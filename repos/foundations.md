@@ -13409,3 +13409,66 @@ push, and DEFAULTS-VS-SPEC — and it does not always fire.**
 - `timecode library python MIT` = **0 results**, while `Timco` (BSD-2) exists and is 7 years stale.
   🔴 **Fifth consecutive pass in which a craft's infrastructure is unreachable by a description of
   what it does.**
+
+---
+
+## Pass 139 (2026-12-25) — foundational repos for the music-editorial / MX-stem plane
+
+Sealed in `compose/predictions_pass139.md` (`226a8b2`). **26/26 URLs decided by
+`git ls-remote` with a known-absent control; 26 licences read out of clones and classified
+by grant clause; instrument and corpus in `compose/code/p139-mx-stem-gate/`.**
+
+### The permissive spine — what Globant can actually build on here
+
+| Repo | License | Stars | Last push | Why it is foundational |
+|---|---|---|---|---|
+| [librosa/librosa](https://github.com/librosa/librosa) | **ISC** | 10,438 | 2026-12-22 | Beat tracking, tempo, onset, chroma, HPSS. **Every timing measurement the craft makes can be made here**, and ISC is the most permissive grant on the plane — no patent clause, no attribution beyond the notice. |
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 | 2,185 | 2026-12-18 | 🥇 **The one component that makes music conform expressible at all**: it is the only permissive format in which "the picture changed, here is what moved" can be stated. Licence **11,357 B EXACT**. |
+| [deezer/spleeter](https://github.com/deezer/spleeter) | MIT | 28,587 | 2026-10-28 | MIT including pretrained 2/4/5-stem weights. **The cleanest model grant on the plane** — contrast `139-R1`. |
+| [sigsep/open-unmix-pytorch](https://github.com/sigsep/open-unmix-pytorch) | MIT | 1,530 | 2024-06-17 | MIT **including the weights**, from the SigSep academic line. 🔴 30 months idle — reference, not dependency. |
+| [spotify/basic-pitch](https://github.com/spotify/basic-pitch) | Apache-2.0 | 6,294 | 2025-11-13 | Audio→MIDI. **The bridge from a recorded cue back to editable notes**, which is what a music editor needs to re-fit a cue. |
+| [Zeugma440/atldotnet](https://github.com/Zeugma440/atldotnet) | MIT | 588 | 2026-12-25 | Audio metadata read/write incl. chapters and `.cue`. **MIT 1,066 B EXACT.** |
+| [markreidvfx/pyavb](https://github.com/markreidvfx/pyavb) | MIT | 79 | 2024-11-25 | 🥇 **New to this KB.** Avid Bin files — where the music editor's cues live when the show cuts on Avid. |
+| [markreidvfx/pyaaf2](https://github.com/markreidvfx/pyaaf2) | MIT | 179 | 2024-11-25 | AAF read/write — already catalogued (pass 133); **re-verified this pass.** |
+| [opencinemac/vtc-rs](https://github.com/opencinemac/vtc-rs) | MIT | 25 | 2025-11-26 | 🥇 **New.** SMPTE timecode in Rust — the arithmetic every cue start/end depends on. |
+| [brettbuddin/musictheory](https://github.com/brettbuddin/musictheory) | MIT | 81 | 2026-02-22 | 🥇 **New**, and found paying a debt for a *different* plane. Keys, intervals, scales in Go. |
+| [lipnitsk/libcue](https://github.com/lipnitsk/libcue) | GPL-3.0 (badge `NOASSERTION`) | 71 | 2026-11-26 | 🔴 The reference `.cue` parser — **and the wrong `.cue` entirely. See the captor note below.** |
+| [idlesign/deflacue](https://github.com/idlesign/deflacue) | BSD-3-Clause | 36 | 2026-12-22 | Cue-sheet-driven audio splitter. **Same wrong `.cue`.** |
+
+### 🔴 `cue sheet` — a THIRD sense this KB never named, and it owns the term outright
+
+`cue sheet` on `search/repositories` = **500 repositories**, and **not one of the top eight is
+a cue sheet in either sense this KB cares about.** They are **CD/disc-image `.cue` files** —
+the CDDA track index: `split2flac` (259★), `libcue` (71★), `deflacue` (36★),
+`psx_cue_maker` (43★), `CUE-Sheet-Tracks` (29★). The ninth sense arrives at 32★:
+`tberg-itav/cuebilt` (MIT) is a **QLab theatre cue list**, i.e. show control.
+
+🥇 **So the term has at least four senses and this KB had named one.** The PRO filing
+("cue sheet" to a music supervisor), the editorial spotting notes ("cue sheet" to a music
+editor), **the disc-image index (which owns the search term)**, and the theatrical cue
+list. **`139-P5` predicted the rights sense had tooling and the editorial sense had none.
+REFUTED: on the repository channel BOTH have none, because the disc-image sense takes
+the whole term.**
+
+### 🔴 The two foundation-tier conclusions a buyer must not draw
+
+1. **Do not read the badge.** Of 26 repositories, **9 report `NOASSERTION`** and on reading
+   are GPL-3.0 (Ardour, MuseScore, Mixxx, libcue), BSD-2-Clause (madmom), MIT (UVR),
+   AGPL-3.0 (essentia) or LGPL-2.1 (pymxf). **The badge resolved correctly for none of them.**
+2. **Do not read the grant clause alone either** — `139-R1`. The two repositories whose
+   grant clause is *verbatim canonical permissive* are precisely the two whose **models are
+   outside the grant.**
+
+### What is NOT here
+
+🔴 **No permissive music-conform implementation at any star level.** The mechanical core of
+the craft — picture re-cuts, cues move, hit points re-fit — has no open implementation.
+`music conform` returns 27 repositories and **all 27 are the `Conformer` neural
+architecture.** OpenTimelineIO can *express* the change; nothing found *applies* it to a
+cue list. **`139-G1`.**
+
+🔴 **No open implementation of a hit-point / click-tempo map tied to picture.** `click track`
+reads 13 local mentions and the craft artefact has no repository. **`139-G2`.**
+
+🔴 **`magenta/magenta`** (Apache-2.0, 19,771★) is the largest Apache-licensed music asset on
+GitHub and has **not been pushed since 2026-01-06**. Treat as frozen. **`139-G3`.**

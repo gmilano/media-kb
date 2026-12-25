@@ -29334,3 +29334,188 @@ was not read here; California's AI Transparency Act platform duties begin 2027-0
 Brazil votes February 2027; Japan's union is actively lobbying to convert its code into statute;
 Mexico's commencement is unknown. This matrix is not a standing fact and must be re-measured next
 pass.**
+
+---
+
+## Opportunities by region — pass 139 (2026-12-25): the music-editorial / MX-stem plane, **the first plane in this KB whose binding instrument is written by a PRIVATE ASSOCIATION in three of four regions — and the only one where a region publishes an ENFORCEMENT COUNT instead of a rule**
+
+Sealed in `compose/predictions_pass139.md` (`226a8b2`), pushed before the first search.
+🔴 **Grading, per `Pattern 385`: every instrument below was read through search-result
+quotation, not at its issuing host. `curl -sI` is 403 for everything (20th pass) and
+`WebFetch` is unusable (20th). The ECAD regulation PDF, the JASRAC guidance and the KOMCA
+board notice are all SECONDARY-GRADE here and are marked as such in every sentence that
+cites them. Do not put a quoted article number in front of a client on this basis.**
+
+### 🥇🥇🥇 The structural finding that places every region
+
+Pass 137 found four regions whose statutes **missed** the deliverable by carve-out. Pass 138
+found four **heterogeneous** instruments converging on one question: *did a person perform
+this line?* **This plane inverts the issuer.** The question is *who made this music and who
+gets paid* — and in three of four regions **the body that answers it is not a legislature.
+It is the collecting society**, acting through its own registration rules, which bind by
+contract with their members rather than by statute.
+
+| Region | Instrument class | Issuer | Status | The gate it imposes |
+|---|---|---|---|---|
+| **North America** | Private contract + label licensing; a bill | Labels, PROs, Congress | 🔴 Bill **not** law | Disclosure of AI use negotiated **into recording contracts**; `NO FAKES Act` (S. 4591) advanced from Senate Judiciary **June 2026** and is not enacted |
+| **EMEA** | **Litigation by a society**, plus a bill | **GEMA** (Munich court), SACEM + France's Darcos bill | ✅ **Judgment 2026-07-31**, not final | Training on a society's repertoire without consent is infringement; EU AI Act labelling duties now in force |
+| **APAC** | **Registration rule of a society** | **JASRAC** (Japan), **KOMCA** (Korea) | ✅ JASRAC **2026-06-11**; 🟡 KOMCA **in force 2027-01-04** | Human creative input must be *recognisable*; a fully AI section is registered as a **non-work** |
+| **LATAM** | **Registration FIELD + measured enforcement** | **ECAD** + 7 associations (Brazil) | ✅ Regulation rev. **2025-12-10**, fields live | Declare **whether** AI was used, **total or partial**, **which tool**, and **the prompt** |
+
+🥇 **Four classes of instrument — contract, judgment, registration rule, registration field —
+and in none of them does a government decide whether the work gets paid. A private
+association does.** **`139-P11` HIT: 3 of 4 regions are society-issued.**
+
+### North America
+
+**The instrument is a contract, and the statute is still a bill.** `NO FAKES Act` (S. 4591)
+was advanced by the Senate Judiciary Committee in **June 2026** and is **not enacted**; the
+operative mechanism is private. UMG settled with Udio (**October 2025**) and Warner with Suno
+(**November 2025**), each pairing settlement with a licensing partnership, and licensed
+platforms launched during 2026; Klay holds agreements with all three majors and their
+publishing arms. **Labels now commonly require disclosure of AI use in recording
+contracts** — the duty reaches the deliverable through the deal memo, not the statute.
+🔴 **Counter-signal, recorded because it is the dissent and not the consensus:** in
+**June 2026, 29 creator and manager organisations** alleged that music companies were
+licensing works *without consulting creators* — seeking consent for voice uses but not for
+training. **An AI-use field in a cue record is therefore a CONTRACT deliverable in this
+region, auditable by a counterparty rather than a regulator.**
+
+**Opportunity.** The buyer is a **label, studio or post house with a contractual disclosure
+obligation and no system of record for it**. The product is `rights_status` +
+`music_category` + an AI-provenance field on every cue, exportable as evidence to a
+counterparty. 🔴 **It is not a compliance product here — there is nothing to comply with
+yet — it is a CONTRACT-PERFORMANCE product, and it must be sold as that.**
+
+### EMEA
+
+🥇 **The only region where the instrument is a COURT JUDGMENT, and the plaintiff is the
+collecting society itself.** The Munich court ruled on **2026-07-31** that **Suno** infringed
+by training on **GEMA**'s repertoire; **the judgment is not final** and GEMA's separate
+action against OpenAI (decided November 2025) is on appeal. 🔴 **One search result placed the
+GEMA–Suno ruling as still forthcoming later in 2026, contradicting the July date; the
+law-firm and court-linked reports are preferred here and the disagreement is recorded rather
+than resolved.** In parallel: **SACEM** backs France's **Darcos bill**, which would put the
+burden on AI developers to disclose whether copyrighted works were used, and **over 220
+collecting societies signed a June 2026 call** for its passage. The **EU AI Act**'s content
+labelling and training-transparency duties are now law, with a voluntary **Code of Practice
+on transparency published June 2026**.
+
+**Opportunity.** The buyer is a **European broadcaster, label or production company that must
+answer "was this trained on our repertoire, and can you show it"**. The product is a
+**provenance chain on the MX stem** — cue → recording asset → model (if any) → training
+claim → rights holder — and the one field that makes it saleable is **`jurisdiction`**,
+because a German answer and a French answer are not the same answer.
+
+### APAC
+
+🥇 **The region with the sharpest rule and the clearest gate — and it is a REGISTRATION
+gate, imposed by societies on their own members.**
+
+**Japan — JASRAC.** Guidance published **2026-06-11/12**: JASRAC manages AI-involved works
+**only where human creative input is recognisable**; where the lyrics **or** the composition
+are entirely AI-made, that section is recorded as a **"non-work (autonomously generated by
+AI)"**. JASRAC is separately pressing for amendment of **Article 30-4** of the Copyright Act
+(which permits AI training without rightsholder permission) and for an opt-out. Its own
+survey (January–March 2026) found **54% of creators oppose or somewhat oppose** their works
+being used for AI learning. 🔴 **Critics note the guidance sets no threshold for how much
+human involvement counts — the gate exists and its height is undefined.**
+
+**Korea — KOMCA.** Rules first issued **2026-08-03/04** and **withdrawn 2026-08-25**; revised
+rules approved and **in force 2027-01-04 — ten days from this pass.** AI-assisted works are
+registrable where a human made a **substantial and leading creative contribution**;
+fully prompt-generated works are excluded. **Sanctions for a false filing are commercial, not
+criminal: withhold royalties, reclaim royalties already paid, or terminate the trust.**
+🥇 **`139-P9` HIT, and it discharges `138-G4`: Korea returned nothing for two passes and
+the probe was the problem. `성우` on `search/code` = 140,032 and `더빙` = 41,344.** 🔴 **Both
+are dominated by one Namuwiki-style wiki mirror (`forkwikiman/enha_monimarkup`), and `성우`
+is also a common Korean given name — the counts prove REACHABILITY, not tooling.**
+
+🔴 **An instrument that was issued, withdrawn, and re-issued inside 22 days is the second
+mid-passage vehicle change this KB has measured** (pass 138, Mexico). **A commencement date
+is not a fact until the instrument stops moving.**
+
+**Opportunity.** The buyer is **a publisher or production-music library filing into JASRAC or
+KOMCA**. The product is a **per-section human-contribution record** — which section, which
+human, what they did, what evidence exists — because **both societies gate at the SECTION,
+not the work.** That is `music-cue-record.md` plus one evidence column.
+
+### LATAM
+
+🥇🥇🥇 **The only region on this plane that published a NUMBER, and it is an enforcement
+count.** Brazil's **ECAD** `Regulamento de Distribuição`, revision **2025-12-10**, carries
+generative-AI declaration among the registration rules for a work or version; per **UBC**,
+ECAD has adapted its registration forms so that a rightsholder declares **whether AI was
+used, whether the use was total or partial, which tool, and even the prompt**. Per ECAD data
+cited by ABMI, the collective-management database held **11,400 works and 7,400 phonograms
+BLOCKED** on an AI indication. A **TJSC preliminary injunction**, reported by UBC, held that
+public performance of AI-generated works **does not automatically escape collection**.
+Seven associations — ABRAMUS, AMAR, ASSIM, SBACEM, SICAM, SOCINPRO, UBC — plus ECAD issued a
+manifesto on behalf of a claimed **5.3 million rightsholders**; UBC and Pró-Música Brasil run
+the campaign *"Toda criação tem dono. Quem usa, paga."*
+
+🥇 **The asymmetry is the finding. North America negotiates. EMEA litigates. APAC publishes
+rules. LATAM publishes a COUNT OF BLOCKED WORKS.** 🔴 **Second consecutive fleet observation
+of this shape** — healthcare's pass c52 measured *NA retires the measure / LATAM creates the
+indicator* (`3052-R5`). **The constant is not that LATAM leads or lags; it is that LATAM
+ships the measurable artefact while other regions ship the norm.**
+
+🔴 **Stated limits.** One blog claimed a May 2026 revision of the regulation; **the only
+official PDF reachable through this channel is the December 2025 revision**, and the claim
+is NOT adopted here. The injunction is **preliminary**. Spanish-speaking LATAM returned
+**no AI registration rule at all**: SADAIC's position was not reachable, and the only 2026
+item found is a **collective-management and AI meeting in Punta del Este, Uruguay, 27–28
+April 2026** attended by SADAIC, UBC and ECAD. **`139-G5`: Brazil is not LATAM. One country
+carries this entire region's finding.**
+
+**Opportunity.** The buyer is **a Brazilian label, library or broadcaster whose catalogue is
+registered through an ECAD-affiliated association**, with real money blocked today. The
+product is a **registration-grade AI provenance record** — tool, extent, prompt, per work and
+per phonogram — and it is the **only region where the deliverable has an audit trail with a
+published denominator.**
+
+### The market, placed (`139-P10` — HIT)
+
+🔴 **There is no sized market for music editing as a segment, and this pass refuses to invent
+one.** What exists is a **rate** and a **salary**:
+
+| Figure | Value | Source grade |
+|---|---|---|
+| US music editor, average salary 2026 | **$41,252** | aggregator (Payscale) — self-reported |
+| US freelance music editor, average hourly | **$31.60** (as of 2026-05-28) | aggregator (ZipRecruiter) — posting-derived |
+| UK post-sound day rate 2025–26 | **£280 (micro-budget) – £535 (premium)**, 8+1 hr day, holiday pay included | **union ratecard (BECTU)** — the best-grade figure here |
+
+🥇 **And the best-sourced of the three does not price this craft.** The BECTU post-sound
+ratecard lines up **dialogue editors, FX editors and sound designers**; **the music editor is
+not a line on it.** 🥇🥇 **The craft that owns one of the three stems is absent from the one
+primary-grade rate card its own region publishes.** That is a sharper statement of this
+plane's commercial position than any market estimate would have been, and it is consistent
+with `139-P2`: *the craft is not missing from the open-source index because it is small — it
+is missing from the index and from the rate card and from the KB, by the same mechanism.*
+
+**Plane-level context, graded as consultancy/vendor material:** McKinsey reports adoption
+starting in **pre-production**, with leaders expecting it to reach physical production and
+**post-production in about five years**; Netflix disclosed that roughly **300 titles touched
+generative-AI workflows in H1 2026** and acquired AI post-production vendor **InterPositive in
+March 2026**; a Ditto Music survey (September 2026, 5,000+ independent artists) found **47%
+used AI to make music and 11% had made fully AI-generated music.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`139-G5` — LATAM is one country here.** Brazil carries the whole region; SADAIC, Mexico
+  and the Andean societies returned nothing on AI registration. **Next pass: probe in Spanish
+  per society, not per region.**
+- **`139-G6` — no primary text was read, 20th consecutive pass.** ECAD's regulation, JASRAC's
+  guidance, KOMCA's board notice and S. 4591 are all cited here at second hand. 🔴 **But
+  `138`'s `3052-R7` applies: the ECAD regulation exists as a PDF on at least TWO hosts
+  (`www4.ecad.org.br` and a `sbacem.org.br` mirror) — before declaring it unreachable next
+  pass, probe `search/code` for the filename.**
+- **`139-G7` — EU AI Act Art. 50 at source: eur-lex, 45th consecutive pass.**
+- **`139-G8` — the GEMA v Suno date is DISPUTED in this pass's own sources** (2026-07-31
+  versus "expected later in 2026"). Unresolved and recorded as unresolved.
+- **`136-G1` Rome Convention / WPPT — unread for the fourth pass**, and this is the plane
+  where the phonogram-producer right would bite hardest.
+- **Inherited and still open:** `138-G3` (Japan Actors Union articles in Japanese),
+  `138-G5` (Mexico's commencement, 4th pass), **`G66-7` EXECUTION DEBT — 34th consecutive
+  pass: nothing deployed or tested against a real system; everything catalogued by bytes,
+  metadata and read files.**

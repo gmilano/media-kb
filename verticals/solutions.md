@@ -7069,3 +7069,67 @@ secondary deliverable**, and **"missing M&E fill" as a named QC failure**. ✅ *
 partially discharged after 138 passes — but the mirror cites two `backlothelp.netflix.com` URLs it
 does not reproduce, and a draft SME skill is not the spec. The binding instrument in this KB's
 largest region is still unread at source.**
+
+---
+
+## Pass 139 (2026-12-25) — the vertical platforms of the music-editorial plane, and **the one that is not a platform at all**
+
+Sealed in `compose/predictions_pass139.md` (`226a8b2`). Licences read out of clones.
+
+### Real, customisable systems with AI on top
+
+| Platform | Repo | License | Stars | Last push | What it is, and what AI goes on top |
+|---|---|---|---|---|---|
+| **Ardour** | [Ardour/ardour](https://github.com/Ardour/ardour) | GPL-3.0 (badge `NOASSERTION`) | 5,556 | 2026-12-24 | The only open DAW with genuine post-production features: video timeline, varispeed, stem export, Lua scripting, OSC/MIDI control surfaces. 🥇 **Lua is the integration seam** — an agent can drive sessions without touching GPL source. 🔴 **Copyleft: deliver as an operated system or a scripted deployment, never as embedded code.** |
+| **MuseScore** | [musescore/MuseScore](https://github.com/musescore/MuseScore) | GPL-3.0 (badge `NOASSERTION`) | 15,670 | 2026-12-25 | Notation + **MusicXML in/out** — the format in which a cue can be *re-fitted* rather than re-rendered. Plugin API. 🔴 Copyleft, same posture as Ardour. |
+| **Mixxx** | [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) | GPL-3.0 (badge `NOASSERTION`) | 7,599 | 2026-12-24 | Beatgrid, key detection, cue points, **a scriptable controller layer in JavaScript**. The beatgrid engine is production-proven at scale. 🔴 Copyleft. |
+| **CommandPost** | [CommandPost/CommandPost](https://github.com/CommandPost/CommandPost) | **MIT** | 575 | 2026-12-25 | 🥇🥇 **The permissive one, and the only one that lives where the craft lives.** Workflow automation for **Final Cut Pro**: marker handling, batch export, Lua-scriptable actions. **MIT means a client deliverable can embed it.** Pushed today. |
+| **MarkerData** | [TheAcharya/MarkerData](https://github.com/TheAcharya/MarkerData) | **MIT** | 72 | 2026-12-10 | Marker extraction from FCP into structured data (CSV/JSON/Notion/Airtable). 🥇 **This is the permissive bridge from a spotting session to a database** — markers are how an editor's music notes leave the NLE. |
+| **OpenTimelineIO** | [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 | 2,185 | 2026-12-18 | Not an application — **the interchange layer that lets the others disagree in writing.** ASWF-governed; the safest dependency on this plane. |
+| **essentia** | [MTG/essentia](https://github.com/MTG/essentia) | AGPL-3.0 (`BESPOKE`) | 3,870 | 2026-11-18 | The deepest music-analysis stack (300+ descriptors, MusicNN models). 🔴 **AGPL reaches across the network: expose it as an internal analysis service, never in a client-facing product.** |
+
+### 🥇🥇🥇 The "platform" of this plane is a folder of markdown, and it is MIT
+
+**`QuantumMentor-tech/CineForge-Drirector`** — MIT, **0★**, 3,730 files, **2,205 templates**.
+It is not a platform; it is **a data model for the craft**, and it is more complete than any
+application listed above. Fields verified by reading the files out of a clone:
+
+| Template | Fields that matter |
+|---|---|
+| `music-cue-record.md` | `cue_id`, `scene_id`, **`picture_version`**, `composition_id`, `arrangement_id`, `recording_asset_id_or_null`, `music_category` (**`diegetic` / `nondiegetic_underscore` / `song` / `source_to_score`**), `timing{origin,unit,start,end,status}`, **`dialogue_priority`**, `rights_status`, `motif_ids`, `transition_in_and_out` |
+| `music-spotting-session.md` | `spotting_id`, `picture_version`, `session_type` (**`ai_planning_draft` / `human_spotting_session`**), `spotted_cues_and_silence_table{cue_code,scene,start,end,purpose,motif,dialogue_priority}` |
+| `audio-stems-handoff.md` | `cut_version`, `timebase_fps`, **`stem_classification` (`true_discrete_stems` / `combined_mix_only_with_limitations`)**, `included_element_groups` (`dialogue`, `foley`, `hard_sfx`, `designed_sfx`, `creature`, `ambience`, `room_tone`, `music`, `m_and_e_localization`), `rights_refs`, `outstanding_defects` |
+| `rights-reporting-cue-sheet.md` | `rights_sheet_id`, **`jurisdiction`**, `reporting_rows{title,composer,lyricist,publisher,PRO,usage_category,duration,ownership_pct}`, `isrc_iswc_if_assigned` |
+| `temporary-audio-cue-sheet.md` | `temp_cue_id`, `track (A1–A6)`, `source_description`, `rights_status`, `timeline_start_and_end_frames`, **`replacement_required` (mandatory `true` for scratch assets)** |
+
+🥇 **Four things this repository has that no application on this plane has.**
+
+1. **`stem_classification`.** It distinguishes an **authored** stem from a **summed or
+   separated** one. 28,587★ of separation tooling cannot tell a client which it produced.
+2. **`picture_version` on every cue.** Music conform is a *version-difference* problem, and
+   this is the only artefact found that keys the cue to the cut.
+3. **`dialogue_priority` on each cue.** 🥇 **The single field that connects this plane to
+   pass 137's dialogue stem** — the DX-vs-MX question, machine-checkable.
+4. **`jurisdiction` on the rights sheet.** 🥇 **The field that makes this pass's four-region
+   finding operable**: JASRAC, KOMCA, ECAD and the North American contract regime all key off
+   exactly this, and the duty differs per territory (see `intel/market.md`).
+
+🔴 **It also carries its own evidence discipline, which is worth more than its schema:**
+*"never fabricate vocal ranges, LUFS/dBTP measurements, listening reviews, or legal
+clearances; keep unexecuted fields `null`/`not_executed`/`NOT_OBSERVABLE`"*, and
+`approval_status: AWAITING_CREATOR_APPROVAL` as the default on every record.
+
+🔴 **Honest limits, stated.** 0 stars, one author, pushed 2026-12-16, repository name
+misspelled upstream (`Drirector`), and **its templates are empty forms — a schema, not an
+implementation.** Treat it as **a specification to implement against**, graded
+**practitioner-authored, primary as to its own content and secondary as to the craft**
+(`Pattern 385`). **It is not evidence that the craft agrees with it.**
+
+### What is NOT here
+
+🔴 **No open MAM or music-library system was found that models a cue.** The MAM tier
+(ResourceSpace, Pimcore, EnterMediaDB, OpenBroadcaster) manages *assets*; none models the
+**cue** — the thing a music editor actually tracks. **`139-G4`.**
+
+🔴 **No permissive FCP/Avid/Resolve plug-in for music conform.** CommandPost and MarkerData
+reach into FCP permissively, and **neither moves a cue when the picture changes.**

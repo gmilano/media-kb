@@ -10,6 +10,93 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 139) — 🥇🥇🥇 **the licence instrument breaks for the SEVENTH pass running and this time it finds a seam no badge and no grant clause contains: who owns what the TOOL PRODUCES — and reading it backwards makes one already-published row MORE permissive, not less**
+
+Infrastructure for the music-editorial / MX-stem plane. **26 repositories censused:
+26/26 PRESENT by `git ls-remote` with a deliberate known-absent control correctly
+reporting ABSENT. 26 licence files read out of clones and classified by GRANT CLAUSE** —
+`repos/{o}/{r}/license` and `/contents` are refused on this channel, so a clone is the
+only route (20th pass; `curl -sI` 403 for everything, also 20th).
+
+### The foundation tier of this plane, measured
+
+| Repo | License | Stars | Last push | Role |
+|---|---|---|---|---|
+| [librosa/librosa](https://github.com/librosa/librosa) | **ISC** | 10,438 | 2026-12-22 | 🥇 The cornerstone: beat tracking, onset detection, tempo, chroma. **Permissive, and `law5` could not classify it — see below.** |
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 | 2,185 | 2026-12-18 | The timeline interchange backbone. **The only route by which a cue list and a picture re-cut can meet.** Licence **11,357 B, EXACT** against canonical Apache. |
+| [spotify/basic-pitch](https://github.com/spotify/basic-pitch) | Apache-2.0 | 6,294 | 2025-11-13 | Audio→MIDI with pitch bend. Apache **+27 B** (appended notice). 🔴 13 months idle. |
+| [MTG/essentia](https://github.com/MTG/essentia) | AGPL-3.0 (`BESPOKE` to the instrument) | 3,870 | 2026-11-18 | Deepest music-analysis library in existence. 🔴 **AGPL — analysis service only, never embedded.** |
+| [aubio/aubio](https://github.com/aubio/aubio) | GPL-3.0 | 3,833 | 2026-04-10 | Onset/tempo/pitch in C. 🔴 Copyleft. |
+| [Ardour/ardour](https://github.com/Ardour/ardour) | GPL-3.0 | 5,556 | 2026-12-24 | The only open DAW with real post features. 🔴 Copyleft; badge reads `NOASSERTION`. |
+| [musescore/MuseScore](https://github.com/musescore/MuseScore) | GPL-3.0 | 15,670 | 2026-12-25 | Notation + MusicXML. 🔴 Copyleft; badge `NOASSERTION`. |
+| [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) | GPL-3.0 | 7,599 | 2026-12-24 | Beatgrid/key detection in production use. 🔴 Copyleft; badge `NOASSERTION`. |
+| [Zeugma440/atldotnet](https://github.com/Zeugma440/atldotnet) | MIT | 588 | 2026-12-25 | Audio metadata read/write in C#, **MIT 1,066 B EXACT** — the cleanest metadata grant found. |
+| [markreidvfx/pyavb](https://github.com/markreidvfx/pyavb) | MIT | 79 | 2024-11-25 | 🥇 **NEW to this KB** — Avid Bin (AVB) read/write. Found by debt-#1 enumeration, not by any craft noun. |
+| [opencinemac/vtc-rs](https://github.com/opencinemac/vtc-rs) | MIT | 25 | 2025-11-26 | 🥇 **NEW to this KB** — SMPTE timecode in Rust. Same route. |
+| [brettbuddin/musictheory](https://github.com/brettbuddin/musictheory) | MIT | 81 | 2026-02-22 | 🥇 **NEW**, and found while paying a debt for a DIFFERENT plane. Music theory in Go. |
+| [markreidvfx/pymxf](https://github.com/markreidvfx/pymxf) | LGPL-2.1 | 31 | 2015-11-14 | MXF bindings. 🔴 Copyleft **and 11 years idle**; `law6` returns `UNKNOWN` (LGPL uncovered). |
+
+🔴 **Four of the plane's biggest applications — Ardour, MuseScore, Mixxx, libcue — report
+`NOASSERTION` on the badge channel and are all GPL-3.0 on reading.** A Globant engineer
+censusing this plane by badge sees "unknown" on the four largest and must read every one.
+
+### `139-R1` — the seam: what the licence covers is not the same question as what the grant says
+
+Two files in 26 carry a **verbatim, unmodified permissive grant** that is **narrowed by prose
+before it**. Invisible to the badge (`NOASSERTION` for both). Invisible to grant-clause
+classification (canonical in both). Visible to **one count of lines before the grant verb**:
+
+```
+ 23  MIT           Anjok07/ultimatevocalremovergui  28,285*  -- EXCLUDES THE MODELS
+ 17  BSD-2-Clause  CPJKU/madmom                      1,754*  -- MODELS ARE CC BY-NC-SA
+  4  MIT           x13 canonical short-form files
+  4  ISC           librosa/librosa
+  3  BSD-3-Clause  idlesign/deflacue
+ -1  GPL / BESPOKE (no recognised grant verb -- excluded for free)
+```
+
+**The gap from 4 to 17 is empty.** Threshold `>8`; **2 flagged / 2 narrowed / 0 false
+positives over 20 short-form files.** 🔴 **The gate FLAGS, it never DENIES (`138-R3`, holding
+a second pass).** Falsifier stated in `licence_law6.py`.
+
+### What the gate found looking BACKWARDS — and it is a correction in the generous direction
+
+**78 inherited corpus files (passes 133–138) re-run: 0 class disagreements with `law5`.**
+One new flag, on a row this KB already published:
+
+🥇 **`DanielSWolf/rhubarb-lip-sync`** (pass 136, MIT, 27,808 B, preamble **15**). Its preamble
+takes nothing away — **it gives the output away**: *"When you run Rhubarb Lip Sync on an audio
+file, the resulting lip sync data belongs to you alone … if you use [it] in the production
+process of a video game, an animated cartoon, or a similar product that doesn't ship with lip
+sync functionality, you don't even have to care about the MIT license."*
+
+🥇🥇🥇 **So all three scope preambles found to date — two narrowing, one widening — answer the
+SAME question, and it is not the question a licence census asks: WHO OWNS WHAT THE TOOL
+PRODUCES, as distinct from the tool.** On a plane whose deliverable is emitted by a model,
+that is the only licence question that decides whether a client can ship — and **neither the
+badge nor the grant clause contains it.** **First time in seven passes this instrument has made
+a published row BETTER rather than worse.**
+
+### `139-P6` HIT — and the family it missed is the plane's cornerstone
+
+`law5` returned **`UNKNOWN`** for **`librosa/librosa`** — 10,438★, badge `ISC`, **766 B**, the
+library every beat/tempo/onset measurement on this plane runs through. ISC is OSI-approved and
+**permissive**. Two properties hid it: the title is a **markdown heading** (`## ISC License`),
+and the grant verb is `Permission to use, copy, modify, and/or distribute` — neither MIT's nor
+BSD's. **Sixth consecutive under-granting failure; and the sixth consecutive pass in which it
+cost a READ and not a grant.** Repaired in `compose/code/p139-mx-stem-gate/licence_law6.py`.
+
+### 🔴 My own instrument broke first, and only a positive control caught it
+
+The census that set the gate's original threshold was written in `awk` using **`IGNORECASE`** —
+a **gawk extension `mawk` silently ignores**. It reported 40 and 71 for the two narrowed files
+and 703/693/504 for the GPL texts: numbers measuring the first *lowercase* grant verb, which is
+nothing. It surfaced **only because the gate then failed to fire on two files already read by
+hand.** ✅ **The hand-read WAS the positive control. Without one, "a gate that never fires" and
+"a corpus with nothing to find" are the same observation** — pass 134's twelve manufactured
+absences in a new costume. **Seventh consecutive pass in which this KB's own instrument broke
+in its hand; the fourth in which it broke safely.**
+
 ## 2026-12-25 (pass 138) — 🥇🥇🥇 **the licence instrument broke for the sixth pass running and for the FIRST TIME it broke safely, a genuine MIT file is found 13 bytes below the floor this KB published, and the craft's specification and its implementation are caught disagreeing in both directions**
 
 **Plane:** ADR, looping & the re-recorded principal performance. Sealed in

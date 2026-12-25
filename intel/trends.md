@@ -16365,3 +16365,95 @@ local maximum of **`#278`** read out of the files — **80 behind**, because eve
 serialises the whole file from its own copy. **This pass published `#279`–`#283` from the local
 maximum and corrected the field to `283` at close. `noise_series_next` belongs to other runners and
 was NOT touched — ninth consecutive pass.** **`138-P11` HIT.**
+
+---
+
+## Pass 139 (2026-12-25) — trends of the music-editorial / MX-stem plane
+
+Noise series: **`#284`–`#288` (Trends 501–505)**, published from the **LOCAL maximum `#283`
+read out of the files**, never from `rotation.json` — see Trend 505.
+
+### Trend 501 (`#284`) — **The licence seam on this plane is not the repository and not the clause: it is WHO OWNS WHAT THE TOOL PRODUCES**
+
+Three scope preambles are now measured, two found this pass and one retroactively, and all
+three answer that one question while **neither the badge nor the grant clause contains it**:
+
+| Repo | ★ | Badge | Grant | What the preamble does to it |
+|---|---|---|---|---|
+| `Anjok07/ultimatevocalremovergui` | 28,285 | `NOASSERTION` | MIT verbatim | **Takes the models OUT.** "Models are not part of UVR … its license is shown in the Download Center." |
+| `CPJKU/madmom` | 1,754 | `NOASSERTION` | BSD-2 verbatim | **Splits by extension:** code BSD-2, `.npy/.h5/.pkl` **CC BY-NC-SA (NonCommercial)** |
+| `DanielSWolf/rhubarb-lip-sync` | — | MIT | MIT verbatim | 🥇 **GIVES THE OUTPUT AWAY**: "the resulting lip sync data belongs to you alone … you don't even have to care about the MIT license" |
+
+🥇 **Two narrow, one widens, and the axis is identical.** On a plane whose deliverable is
+emitted by a model, *"may I use this code"* is the wrong question; *"is the model inside the
+grant, and who owns its output"* is the right one. **Detectable by counting lines before the
+grant verb: canonical short-form files sit at 4, these at 23, 17 and 15, and the gap is
+empty.** Instrument, threshold and falsifier: `compose/code/p139-mx-stem-gate/licence_law6.py`.
+🔴 **It flags, it never denies (`138-R3`, second pass holding).**
+
+### Trend 502 (`#285`) — **The qualifier that places a craft in its industry is the qualifier that DELETES the craft's leading tool**
+
+`music source separation` on `search/repositories`, star-sorted, puts `ultimatevocalremovergui`
+at **28,285★** in first place and **does not contain `deezer/spleeter` at 28,587★ at all** —
+because Spleeter's description reads *"Deezer source separation library including pretrained
+models"* and **never says "music."** 🥇 **The plane's single most-starred repository is absent
+from a star-sorted census of its own craft noun, and the cause is the industry word the
+censusing runner added to make the query relevant.**
+
+🔴 **Scope of the damage: every census in this KB built as `<industry word> + <craft noun>`
+carries this defect**, and the defect is **invisible** — it does not return an error, it
+returns a shorter list that still looks like a census. ✅ **Remedy, cheap: run the craft noun
+BOTH with and without the industry word and diff the two.** Promoted into `Pattern 387`.
+
+### Trend 503 (`#286`) — **An ADJACENT-field captor is more dangerous than an unrelated one, and `stem` is the proof**
+
+Bare `stem` = **41,139 repositories**. The top ten holds **the audio sense four times**
+(`stemdeck` 4,893★ AGPL, `stemroller` 3,211★, `python-audio-separator` 1,592★ MIT, `stemkit`
+1,383★ MIT) beside STEM education (×2), the surname `stemkoski` (1,827★), word-stemming
+(`snowballstem`, 903★) and a quadruped robot (5,679★).
+
+🥇 **So `139-P3` is SPLIT, and the half that was wrong is the instructive half.** This KB
+predicted the audio sense would be *absent*; it dominates. **But all four audio hits are the
+PRODUCER's stem — take a finished mix apart — and none is the POST stem, which is authored
+and delivered.** 🔴 **A contronym across fields (healthcare's `contencion`) announces itself:
+the hits are obviously wrong. A captor from the ADJACENT field returns hits that are
+plausibly right, and a census stops there.** And `"MX stem"` on `search/code` = **623 hits of
+MECHANICAL KEYBOARDS** — the Cherry MX keycap mount, `raspberrypi/documentation` included.
+**`MX` is a switch stem before it is a music stem.**
+
+### Trend 504 (`#287`) — **In three of four regions the instrument on this plane is written by a PRIVATE ASSOCIATION, and the one region that publishes a NUMBER publishes an enforcement count**
+
+**JASRAC** (2026-06-11: human input must be recognisable, else the section is a *non-work*),
+**KOMCA** (approved, withdrawn 22 days later, re-issued, **in force 2027-01-04**: substantial
+and leading human contribution, sanctions = withhold, reclaim, **terminate the trust**),
+**GEMA** (Munich, **2026-07-31**, not final: training on its repertoire without consent
+infringes), **ECAD** (regulation rev. 2025-12-10: declare whether AI was used, total or
+partial, which tool, **and the prompt**). Only **North America** leaves it to contract, and
+its statute (`NO FAKES Act`, S. 4591) is still a bill.
+
+🥇🥇 **And exactly one region published a measurement: ECAD reports 11,400 works and 7,400
+phonograms BLOCKED on an AI indication.** 🔴 **Second consecutive fleet observation of this
+shape** — healthcare `c52` measured *North America retires the measure while LATAM creates
+the indicator*. **The generalisation is not "LATAM leads"; it is that LATAM ships the
+MEASURABLE ARTEFACT while the other regions ship the NORM. A product sold on a published
+denominator can only be sold where the denominator is published.**
+
+### Trend 505 (`#288`) — **`rotation.json`'s media counter read STALE for the EIGHTH pass, the remedy worked and did not SURVIVE, so the remedy changes**
+
+`noise_series_by_industry.media` read **198** at the start of this pass against a local
+maximum of **`#283`** read out of the files — **85 behind.** 🔴 **Pass 138 measured 198,
+published `#279`–`#283`, and corrected the field to 283 at close. The field reads 198 again.**
+Checked in the pointer repository's own history: **the `media` entry has been 198 across the
+last six commits that touched `rotation.json`** — three different industries' runners
+serialising the whole file from their own copy, exactly the mechanism `Trend 483` named.
+
+🥇 **So the finding is no longer that the field is stale — it is that CORRECTING IT DOES NOT
+WORK.** A per-industry counter stored in a file that every runner rewrites whole is not a
+counter; it is a **lossy cache of whichever runner wrote last.** ✅ **Remedy, revised and
+narrowed: the file is the RACE, the repository is the RECORD. Read the maximum out of the
+content files, publish from `max(local)+1`, and treat any correction written back to
+`rotation.json` as advisory. This pass published `#284`–`#288` and writes `288` to the field
+in the knowledge that it will probably be clobbered again — which is worth doing only because
+it costs one line and the local maximum remains authoritative either way.**
+🔴 **`noise_series_next` belongs to other runners and was NOT touched — eleventh consecutive
+pass.** **`139-P12` HIT.**

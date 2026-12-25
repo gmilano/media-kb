@@ -9,6 +9,81 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 139) — 🥇🥇🥇 **the craft tier's zero is an artefact of the channel for the THIRD pass running, the plane's 28,285★ flagship grants MIT over the wrapper and excludes the models by name, and a 0★ repository models the craft better than this KB has in 139 passes**
+
+Plane: **music editing & the MX stem** — the last unclaimed stem (134 mix, 135 foley,
+136 walla, 137 dialogue edit, 138 ADR). Sealed `226a8b2` before the first search.
+
+🥇🥇🥇 **`139-R2` — THE FIND: `QuantumMentor-tech/CineForge-Drirector`, MIT, 0★, 3,730
+files, 2,205 templates, and NOTHING in its metadata says "music."** Its description reads
+*"a skill which will tell model to act as a director and help user to make ai videos."*
+`search/repositories` cannot reach it on any craft noun at any star threshold. One
+`search/code` query for `"spotting session" music` returns it **first**. It contains, by
+name: `music-spotting-session.md`, `music-spotting.md`, `music-cue-record.md`,
+`music-editorial-handoff.md`, `music-delivery-record.md`, `music-hit-point-record.md`,
+`musical-timing-map.md`, `audio-stem-record.md`, `audio-stems-handoff.md`,
+`temporary-audio-cue-sheet.md`, `leitmotif-record.md`, `motif-transformation-record.md`,
+`shot-to-music-mapping.md`, `synchronization-drift-report.md`, `music-recording-take.md`.
+🥇 **Third consecutive pass where the code channel finds the plane's best artefact and the
+metadata channel cannot see it** (136: 51,522 Apache-2.0 skill files; 138: `user:iluvcapra`).
+**`139-P13` HIT, and `139-P2`'s zero is REFUTED by the pairing the envelope required.**
+
+🥇🥇 **It keeps the two cue sheets APART, which this KB does not.** `rights-reporting-cue-sheet.md`
+carries `title, composer, lyricist, publisher, PRO, usage_category, duration, ownership_pct,
+jurisdiction, isrc_iswc` — the PRO filing. `musical-synchronization-cue-sheet.md` and
+`temporary-audio-cue-sheet.md` carry the editorial side. **This KB has 65 local mentions of
+`cue sheet` under 3 headings and has never distinguished the two senses. `139-P5` predicted
+the editorial sense had zero tooling; it is REFUTED by a 0★ repo that models both and keeps
+them separate.**
+
+🥇🥇 **`139-R1` — the plane's flagship grants MIT over the wrapper and NOTHING over the
+capability.** `Anjok07/ultimatevocalremovergui`, **28,285★**, badge `NOASSERTION`, licence
+read out of a clone: a **verbatim, unmodified MIT grant** preceded by **23 lines** that
+narrow it — *"This license covers the UVR code only … Models are not part of UVR: each model
+belongs to its authors, and its license is shown in the Download Center."* 🔴 **The models
+are the product. Their terms are in a UI, not in the repository.** Second instance, different
+mechanism, same seam: **`CPJKU/madmom`** (1,754★, badge `NOASSERTION`) is **BSD-2-Clause for
+`.py/.pyx/.pxd/.c` and CC BY-NC-SA 4.0 — NonCommercial — for `.npy/.npz/.h5/.hdf5/.pkl/.mat`.**
+**Beat tracking is the craft's core measurement and its models cannot ship.**
+
+✅ **`139-R4` — the permissive tier is real, active and solving the WRONG PROBLEM.**
+Spleeter (MIT, 28,587★), Demucs (MIT, 10,460★), open-unmix, BS-RoFormer, MSST,
+python-audio-separator — all permissive, most pushed this month. **Every one takes a
+finished mix APART. The craft's MX stem is AUTHORED.** The only artefact that knows the
+difference is the 0★ one, whose `stem_classification` field reads
+**`true_discrete_stems` | `combined_mix_only_with_limitations`**. **`139-P4` SPLIT:
+the ≥5,000★ permissive tool exists (two of them); the deliverable claim holds.**
+
+🔴 **`139-R3` — adding the industry word to the craft noun DELETED the craft's most-starred
+tool.** `music source separation` returns UVR-GUI at 28,285★ at rank 1 — and **not
+`deezer/spleeter` at 28,587★ at all**, because Spleeter's description says *"Deezer source
+separation library"* and never says *music*. **The qualifier that places a craft in its
+industry is the qualifier that drops the craft's leading tool.** Every census in this KB
+that reads `<industry> <craft noun>` is suspect by the same mechanism.
+
+🔴 **`139-R5` — `stem` is captured by an ADJACENT field, which is worse than an unrelated
+one.** Bare `stem` = 41,139 repos; the top 10 holds the **audio** sense four times
+(stemdeck 4,893★, stemroller 3,211★, python-audio-separator, stemkit) beside STEM
+education, a surname (`stemkoski`), word-stemming (`snowballstem`) and a quadruped robot.
+**`139-P3` SPLIT: the captor prediction is REFUTED — the audio sense dominates — and the
+craft sub-clause is CONFIRMED: every audio hit is the producer's four-way split, none is
+the post stem.** 🔴 **A census here returns four real audio tools and zero on-plane ones,
+and looks like coverage.** And `"MX stem"` on `search/code` = **623 hits, all MECHANICAL
+KEYBOARDS** — the Cherry MX keycap mount, including `raspberrypi/documentation`.
+
+🔴 **`139-R6` — the warez floor is densest here, and it describes itself as on-plane.**
+`kontakt library` = 99 repos; **the top 9 by stars are all pirated commercial sample
+libraries**, `NOASSERTION`, in two cohorts: six pushed **2026-12-17** at **396–408★** and
+three pushed **2026-12-24** at **388–390★**. 🔴 **A 12-star spread across six unrelated
+accounts is a farm, not an audience.** Their descriptions read *"for film and game
+composers"* — **on-plane by description, 100% unusable.** The first genuinely permissive
+hit is **#10 and it is a Bluetooth beacon SDK** (`react-native-kontaktio` — Kontakt.io, not
+Native Instruments). **`139-P7` HIT.**
+
+**Scorecard: 6 HIT · 3 SPLIT · 3 REFUTED · 1 PARTIAL.** 🥇 **Seventh consecutive pass whose
+headline came from a refuted or split limb.** Full scoring in
+`compose/predictions_pass139_scored.md`.
+
 ## 2026-12-25 (pass 138) — 🥇🥇🥇 **the craft tier four passes called empty turns out to be ONE WORKING SOUND EDITOR with nine permissive repos, the only licensed ADR recorder on Earth is reachable only in Japanese, and this KB is caught having "corrected" a true statement into a false one**
 
 **Plane:** ADR, looping & the re-recorded principal performance — the craft that brings the actor

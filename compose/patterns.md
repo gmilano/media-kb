@@ -20033,3 +20033,129 @@ recipe rather than as a repair.**
 5. **Never publish a byte RANGE as an identity test.** `137-R6` published `MIT = 1,057 B +
    len(holder)`; a titleless MIT lands **below the floor at zero holder length**. The formula
    measures the holder's name and the presence of a title. **It is typography, not terms.**
+
+## Pattern 387 — Censusing a craft noun without letting the industry word delete its leading tool
+
+**Supersedes nothing; it is a mandatory PRE-STEP to `Pattern 377` and `Pattern 384`.**
+Measured on this plane (`Trend 502`): `music source separation` returned the plane's #1
+repository at 28,285★ and **omitted the plane's actual #1 at 28,587★**, because
+`deezer/spleeter`'s description never contains the word *music*.
+
+1. **Write the craft noun twice** — once bare, once with the industry word:
+   `source separation` / `music source separation`.
+2. **Run both, star-sorted, and DIFF the result sets.** Any repository present in the bare
+   run and absent from the qualified run is a **deletion caused by your own qualifier**.
+3. **Never publish the qualified run alone.** It is shorter, it looks cleaner, and it is the
+   one that lost the leader.
+4. **Then subtract the floors** (`Pattern 384` step 7) — and on this plane subtract a floor
+   none of the earlier passes had: the **adjacent-field captor** (`Trend 503`). An audio hit
+   on `stem` is not an on-plane hit; it is the producer's craft wearing the post craft's word.
+5. **Record both counts in the file**, so the next pass can tell a measured absence from a
+   qualifier artefact.
+
+🔴 **The failure this prevents is silent.** A bad qualifier does not error; it returns a
+shorter census that still reads like a census. **Scope: every row in this KB produced by
+`<industry> <craft noun>` is suspect, which is most of them.**
+
+## Pattern 388 — The music-conform gate: what to build when the craft's central task has no implementation
+
+**The gap, measured (`139-G1`):** picture re-cuts, cues must move, hit points must re-fit —
+and `music conform` returns **27 repositories, all of them the `Conformer` neural
+architecture**. **No permissive implementation exists at any star level.** What exists is a
+format that can *express* the change and a schema that can *key* it.
+
+**The recipe, naming the specific repos:**
+
+1. **Represent both cuts** in **`AcademySoftwareFoundation/OpenTimelineIO`** (Apache-2.0,
+   2,185★, licence verified 11,357 B EXACT). Load the old picture version and the new one.
+2. **Key every cue to a cut** with the one field that makes this tractable:
+   `picture_version` from **`QuantumMentor-tech/CineForge-Drirector`**'s
+   `templates/music-cue-record.md` (MIT, 0★). A cue without a picture version cannot be
+   conformed, only re-spotted.
+3. **Diff the timelines** and classify each cue as *unaffected* / *shifted* /
+   *straddles-an-edit* / *orphaned*. Only the first is automatable; the third and fourth are
+   **creative decisions and must be routed to a human**, with
+   `approval_status: AWAITING_CREATOR_APPROVAL` as the default (the template's own discipline).
+4. **Re-measure timing, never re-guess it:** beat/tempo/onset via **`librosa/librosa`**
+   (**ISC**, 10,438★). 🔴 **Do NOT reach for `CPJKU/madmom` here even though its beat
+   tracking is better — `139-R1`: its models are CC BY-NC-SA and cannot ship.** If the
+   client's budget requires madmom-grade tracking, it is a **service call, not a
+   dependency**, and that belongs in the estimate.
+5. **Emit the cue timing as notes, not audio**, with
+   **`spotify/basic-pitch`** (Apache-2.0, 6,294★) → MusicXML/MIDI → **`musescore/MuseScore`**
+   for re-fitting. 🔴 MuseScore is **GPL-3.0**: drive it as a tool, do not link it.
+6. **Carry the result out of the NLE permissively** via **`TheAcharya/MarkerData`** (MIT,
+   72★) for Final Cut markers, or **`CommandPost/CommandPost`** (MIT, 575★) for scripted FCP
+   actions. **These two are the only permissive bridges found into an editor on this plane.**
+7. **Gate the output** on `stem_classification` (`audio-stems-handoff.md`):
+   **`true_discrete_stems`** or **`combined_mix_only_with_limitations`** — and if any part of
+   the music came from separation rather than from the session, it is the second, and the
+   delivery note must say so.
+
+**Why this is sellable:** steps 1, 2, 5, 6 and 7 are entirely permissive (Apache + MIT + ISC),
+and step 3 is the part a client will pay for because it is the part a music editor does by
+hand today. 🔴 **Honest limit: step 3 is UNBUILT and this recipe has never been run against a
+real session — `G66-7`, 34th consecutive pass of execution debt.**
+
+## Pattern 389 — The AI-provenance cue record that satisfies four regions at once
+
+**The duty, measured this pass** (`intel/market.md`): JASRAC gates at the **section**; KOMCA
+gates on **substantial and leading human contribution** with commercial sanctions; ECAD
+requires **whether AI was used, total or partial, which tool, and the prompt**; North America
+reaches the same material **through contract**. **Four issuers, three of them private
+associations, one question.**
+
+**The build, and it is a COLUMN, not a platform:**
+
+1. **Start from `music-cue-record.md`** (MIT) — it already has `cue_id`, `scene_id`,
+   `picture_version`, `composition_id`, `arrangement_id`, `recording_asset_id_or_null`,
+   `music_category`, `timing`, `dialogue_priority`, `rights_status`.
+2. **Add, per cue AND per section of a cue** (JASRAC gates at the section, so a per-work
+   field fails Japan):
+   `ai_involvement` ∈ `{none, assisted, generated}` ·
+   `ai_tool` (name + version) · `ai_extent` ∈ `{total, partial}` ·
+   `prompt_ref` (ECAD asks for the prompt itself — store a reference, keep the text) ·
+   `human_contribution_note` (KOMCA: *substantial and leading* — in words, by a named person) ·
+   `evidence_ref` · `declared_by` + `declared_at`.
+3. **Carry `jurisdiction`** from `rights-reporting-cue-sheet.md`. 🔴 **This is the field that
+   makes the record portable: the same cue is a registrable work in one territory and a
+   "non-work" in another, and the record must hold both answers without contradiction.**
+4. **Join to the PRO filing** via the same template's
+   `reporting_rows{title, composer, lyricist, publisher, PRO, usage_category, duration,
+   ownership_pct}` + `isrc_iswc_if_assigned`.
+5. **Enforce the template's own evidence rule, verbatim:** *never fabricate … LUFS/dBTP
+   measurements, listening reviews, or legal clearances; keep unexecuted fields
+   `null`/`not_executed`/`NOT_OBSERVABLE`.* 🥇 **A provenance product whose empty fields are
+   indistinguishable from its false fields is worth less than no product.**
+
+**Commercial shape, per region:** Brazil = a **registration-grade** record against a published
+blocked-works denominator (11,400 works / 7,400 phonograms). Japan/Korea = a **filing** record,
+per section. EMEA = a **training-provenance** chain, because the question there is what the
+model was trained on. North America = a **contract-performance** record, auditable by a
+counterparty rather than a regulator. **Same columns, four buyers, and the sales motion
+differs more than the schema does.**
+
+## Pattern 390 — Reading a licence when the deliverable is produced by a model
+
+**Generalises `139-R1` beyond this plane.** Three repositories now show that a permissive
+grant and a usable model are different facts.
+
+1. **Classify by GRANT CLAUSE, not by badge.** On this plane the badge resolved correctly for
+   **none** of the nine repositories reporting `NOASSERTION`.
+2. **Then count the lines before the grant verb.** Canonical short-form permissive licences
+   (MIT / BSD-2 / BSD-3 / ISC) carry **4**. More than 8 means prose was added, and prose
+   before a grant usually says what the grant does not cover. Instrument:
+   `compose/code/p139-mx-stem-gate/licence_law6.py`, threshold `>8`, **2/2 with 0 false
+   positives over 20 files, falsifier stated in the module.**
+3. **Ask the three questions the clause cannot answer:**
+   - **Are the model weights inside the grant?** (UVR: no — "Models are not part of UVR.")
+   - **Is the grant split by file type?** (madmom: yes — `.py` BSD-2, `.h5` **NonCommercial**.)
+   - **Who owns the OUTPUT?** (rhubarb: the user, explicitly, and this one is good news.)
+4. **Where the answer is "the models are elsewhere," the licence task is not finished when the
+   repository is read.** UVR's model terms live **in a UI** ("the Download Center"),
+   per-model. **Price that as discovery work in the estimate; it cannot be settled from the
+   repository at all.**
+5. **Prefer a repo that grants the weights:** on this plane that is **`deezer/spleeter`**
+   (MIT, weights included) and **`sigsep/open-unmix-pytorch`** (MIT, weights included,
+   🔴 30 months idle). **A slightly worse model under a clean grant beats a better one whose
+   terms are in a download page.**

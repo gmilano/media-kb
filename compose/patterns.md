@@ -19529,3 +19529,107 @@ is permissive or process-separated.**
 (`134-R3`). ✅ **The body is otherwise canonical MIT, verified by diff.** 📌 **Cheapest possible remedy:
 open an issue asking the author to fill the line. Until then the bridge is fine to PROTOTYPE on and not
 fine to ship.**
+
+---
+
+## Pattern 369 — The UCS rights ledger: one artefact that discharges three of the four regional duties
+
+**Problem.** A client owns a sound-effects library of tens of thousands of clips assembled over years from
+vendors, field recordings and freelancers. They cannot prove, per clip, what they are allowed to do with it
+— and in 2026 three regions started asking.
+
+**Wiring, with licences verified by clone-read this pass.**
+
+1. **Normalise filenames and metadata to UCS** — `jmrsound/ucs-tools` (**MIT, 1,071 B, EXACT**) for the
+   format layer, `brettbuddin/ucsrename` (**MIT, 1,069 B, EXACT**) as the batch CLI. ✅ **These two are the
+   only permissive tools in the tier; everything else is CC-BY-SA or unlicensed.**
+2. **Relabel heterogeneous vendor taxonomies into UCS** — `JunWooBeck/ucs-sfx-tools` (rule-based multi-stage
+   pipeline with conflict resolution). 🔴 **CC-BY-SA-4.0: run it as an offline normalisation STEP whose
+   output is data, never link it into the deliverable.** The ShareAlike term reaches derivative works.
+3. **Attach per-clip provenance** — vendor, EULA version, seat scope, and the redistribution bar. Boom
+   Library and Soundsnap terms both forbid repackaging and Soundsnap explicitly forbids use for
+   *"training any external library or repository"*; those are per-vendor facts, so they belong in the row.
+4. **Write a machine-readable TDM reservation into the UCS metadata fields** (EMEA, DSM + AI Act Art. 53 —
+   a natural-language reservation may not qualify).
+5. **Diff against published model manifests.** `SonyResearch/Woosh :: LICENSE.Freesound` proves such
+   manifests exist and are machine-readable: 168,117 lines of `clip_id uploader licence_url`.
+
+**Why it is one artefact and not four.** It *is* EMEA's Art. 53 compliance; it *is* North America's missing
+evidence layer (the Professional Sound Alliance shipped a seal, not a ledger); it *is* the base for Brazil's
+PL 2338 arts. 62–65 remuneration. 🔴 **Only Korea's labelling duty needs something else — see `Pattern 372`.**
+
+## Pattern 370 — The stem-sum null gate, **EXECUTED** (`G66-7`, 39th pass, partially discharged)
+
+**This KB has catalogued by bytes and metadata for 39 consecutive passes without running anything. This
+pass ran something.**
+
+**The criterion.** A print master must equal the sum of its stems. Sum the stems, subtract from the PM, and
+measure the residual: a correct turnover nulls to digital silence. Anything else is a real defect.
+
+**Instrument.** `compose/code/p135-foley-gate/stem_null.py` — **committed and run**, stdlib `wave` + numpy
+only, threshold −90 dBFS.
+
+**Measured, with a positive control and two distinct negative controls (debt item 3):**
+
+| Case | Residual | Peak | Exit | Verdict |
+|---|---|---|---|---|
+| Correct PM vs its 3 stems (footsteps, cloth, props) | **−inf dBFS** | **0.00000000** | 0 | ✅ **NULLS — bit-exact** |
+| Cloth stem printed **3 dB hot** | −41.08 dBFS | 0.03982544 | 1 | ✅ correctly FAILS |
+| One stem **missing** from the print | −25.18 dBFS | 0.12500000 | 1 | ✅ correctly FAILS |
+
+✅ **The gate discriminates, and it is cheap enough to run on every delivery.**
+
+🔴 **Declared limits, because a partial discharge reported as a full one is worse than no discharge.**
+(a) **`alexeymohr/FinalPass` itself was NOT executed** — installing a cloned third-party package runs its
+setup code and was refused in this environment, so pass 134's specified recipe remains unexecuted; what ran
+is the **pass/fail criterion**, reimplemented. (b) Stems were **synthesised with ffmpeg**, not real foley
+recordings. (c) `pyroqbit/ardour-mcp` and `jms5194/MarkerMatic` were cloned and verified present but **not
+run**. 📌 **`G66-7` moves from "nothing executed" to "the criterion executed, the toolchain not". It is not
+closed.**
+
+## Pattern 371 — The attribution-manifest gate: refuse any model whose obligations you have not counted
+
+**Problem.** "Open weights" reads as "free to ship". On this plane it is not.
+
+**The check, in three commands.** Clone the model repo (**never the contents API — `gh api
+repos/{o}/{r}/contents/LICENSE` is 403 in a scoped session and manufactures false absences**, `134-R4`
+reproduced and widened this pass as `135-R3`). List the whole tree and match `licen[cs]e|copying|unlicense`
+case-insensitively — **do not guess N spellings**. Then read every file found.
+
+**Applied to `SonyResearch/Woosh` (425★, badged `Apache-2.0`):**
+
+| File | Bytes | Reading |
+|---|---|---|
+| `LICENSE.MIT` | 1,070 | canonical MIT |
+| `LICENSE.Apachev2` | 10,242 | Apache-2.0, **−1,102 B = leading indentation stripped from every line** |
+| `LICENSE.Freesound` | **10,381,409** | **168,117 attribution obligations, 8,118 creditors, 0 CC0, 11,117 under a RETIRED licence** |
+
+🔴 **Decision rule: if the manifest is not shipped with the derivative, the derivative is in breach of
+168,117 terms.** ✅ **And the weights are CC BY-NC 4.0 regardless — so for commercial delivery the answer is
+`ComfyUI_FoleyCrafter` or `Foley-Omni` (both canonical Apache-2.0, 11,357 B verified), not Woosh.**
+
+## Pattern 372 — The Korean marking pipeline, built during the grace period
+
+**Korea's AI Basic Act took effect 22 January 2026** and requires generative **sound** output to carry
+machine-readable marking (audio watermark or metadata), with visible labelling for realistic deepfakes.
+Duties fall on **AI business operators**. **The grace period is at least one year** — so the build window is
+open now and closes in 2027.
+
+**Wiring.** At render, emit (1) an audio watermark, (2) a metadata stamp written into the **same UCS fields**
+`Pattern 369` already governs, and (3) a visible notice at the head of the asset where the output is
+realistic. ✅ **Reuse the ledger, do not build a second system**: the Korean mark and the EMEA reservation
+are two values in one record. 🔴 **Do not spec `HunyuanVideo-Foley` into a Korean deployment — South Korea is
+excluded from its Territory by name.**
+
+## Pattern 373 — The Art. 30-4 expression-proximity report (Japan)
+
+**Japan's Art. 30-4** permits machine analysis **unless the purpose is to enjoy or reproduce the work's
+expression**, and the Agency for Cultural Affairs' guidance puts training aimed at reproducing the training
+data's creative expression **outside** the exception. 🔴 **A foley model is trained precisely to reproduce
+the characteristic expression of recorded sounds, which makes this the sharpest edge on the plane.**
+
+**Deliverable.** Not a legal opinion — a **measurement**: nearest-neighbour similarity between model outputs
+and the client's library, reported per UCS category, with the thresholds and the method fixed in advance.
+✅ **Evidence that outputs do not reproduce a given library's expression is the only artefact that keeps a
+Japanese deployment inside the exception.** Build it on `JunWooBeck/envsound-ucs` (58,057 clips) as the
+reference distribution — **as data, not as a linked dependency** (CC-BY-SA).

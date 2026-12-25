@@ -28635,3 +28635,148 @@ buyer's spec governs everything else in the same package.**
 dub stage's spec sheet; the synthetic line inside track 14 comes under Article 50, the IT Rules, the AI
 Basic Act or the Mexican reform depending on where it plays. 🔴 **A delivery-compliance product that
 checks only the spec sheet passes a package that is unlawful in four regions.**
+
+---
+
+## Market size — pass 135 addendum (2026-12-25): **the foley & SFX plane has no market estimate, I did not look for one, and the honest numbers are a CLIP COUNT, a CREDITOR COUNT and a RETIRED LICENCE**
+
+Consistent with passes 97–101, this pass refuses to quote a vendor range for a plane nobody sizes. What it
+has instead are **counted facts**, which are better because they are checkable:
+
+| Number | Value | How obtained |
+|---|---|---|
+| Attribution obligations inside one "open weights" SFX model | **168,117** | `wc -l` on `SonyResearch/Woosh :: LICENSE.Freesound` |
+| Distinct uploaders owed credit by that model | **8,118** | `awk '{print $2}' \| sort -u \| wc -l` |
+| Share of those clips under a **retired** CC licence (Sampling Plus 1.0) | **11,117 (6.6%)** | tallied by licence URL |
+| Share under CC0 / public domain | **0 (0.0%)** | tallied by licence URL |
+| Clips in the open UCS-unified research dataset | **58,057** | EnvSound-UCS (AudioSet + FSD50K + ESC-50) |
+| Permissive repositories in the UCS metadata tier | **2** | clone-read licences, whole tier enumerated |
+| Rights-cleared sounds in the largest commercial AI-training dataset | **1.27 million** | Pro Sound Effects, vendor-stated |
+
+🥇 **The ratio worth carrying into a pitch: 168,117 obligations against 2 permissive tools to manage them.**
+
+## Opportunities by region — pass 135 (2026-12-25): the foley & SFX-recording plane, **where the duty is COPYRIGHT IN THE RECORDING in all four regions — the third distinct instrument class in three consecutive passes**
+
+> `135-P3a` **HIT** (≥3 of 4 regions bind this plane through copyright in the sound recording — measured at
+> **4 of 4** at the root). `135-P3b` **HIT** (no region's statute names foley or sound-effects work).
+> 📌 **Three passes, three classes: pass 133 a buyer's private spec, pass 134 a personality/voice statute,
+> pass 135 copyright in the recording. The instrument follows the CONTENTS of the file** — and the contents
+> here are a *recording owned by someone*, not a performance by a person.
+
+### North America
+
+**Instrument: a private licence, and a SEAL.** The plane's duty is carried by the sound-effects library
+EULA — typically a one-time, perpetual, worldwide, non-exclusive grant that **forbids redistribution of the
+raw files, resale, and repackaging into any other sample product**, with per-seat limits (Epic Stock Media:
+one user; Boom Library bars inclusion in "any sample library, virtual instrument or stem pack where the
+CONTENT is the primary value"). 🔴 **Soundsnap's terms explicitly prohibit copying the library "for
+training any external library or repository"** — a contractual TDM bar, not a statutory one.
+
+🥇 **The 2026 development, and it is the weakest instrument class this KB has catalogued.** The
+**Professional Sound Alliance** launched **24 September 2026** — sound designers, recordists, mixers and
+library companies (chaired by Douglas Price of Pro Sound Effects; Boom Library and Sound Ideas in
+leadership; Mark Mangini a prominent member) — to fight **"data piracy"** (AI developers ingesting
+commercial libraries untrained-for) and **"sync piracy"**. 🔴 **It launched with a petition and a
+downloadable seal. Not a collective bargaining agreement, not a litigation fund.** And its position is
+complicated by its own members: **Sony AI licensed Pro Sound Effects and BOOM libraries** for the private
+Woosh model and for Wwise's Similar Sound Search. **The objection is to unlicensed use, not to licensing.**
+
+**Opportunity.** The gap is not advocacy, it is **evidence**. A library owner cannot today prove which of
+its clips entered which model. ✅ **Build the rights ledger**: UCS-normalised catalogue + per-clip licence
+provenance + a diff against published model manifests (Woosh's own 168,117-line file is the proof that such
+manifests exist and are machine-readable). **The seal is a marketing artefact; the ledger is the product.**
+
+### EMEA
+
+**Instrument: the machine-readable TDM reservation — and it is a METADATA duty.** Under the DSM Directive's
+TDM exceptions, a rightsholder's opt-out for online content **must be expressed by machine-readable means**;
+commentary notes a natural-language reservation may not qualify. **AI Act Art. 53** then obliges GPAI
+providers to operate a copyright policy that **identifies and complies with those reservations through
+state-of-the-art technologies**, and **recital 105** requires authorisation where rights were expressly
+reserved. The Commission ran a 2026 consultation aimed at developing **opt-out protocols** that Code
+signatories must adhere to.
+
+🥇🥇🥇 **This is the single most actionable regional finding of the pass.** EMEA is the one region whose
+duty attaches **to the file's metadata rather than to a contract or a label** — and this plane already has a
+universally adopted metadata standard (**UCS**) with public-domain terms. **The opt-out has to live
+somewhere, and on a sound-effects library it lives in the same embedded fields UCS already governs.**
+
+🔴 **And EMEA is where the plane's most-adopted code is forbidden.** `HunyuanVideo-Foley` (1,114★) states in
+its first three lines: *"THIS LICENSE AGREEMENT DOES NOT APPLY IN THE EUROPEAN UNION, UNITED KINGDOM AND
+SOUTH KOREA"*, with Territory defined as worldwide **excluding** those jurisdictions. **An EMEA engagement
+that specs the plane's leading model has no licence at all.** ✅ Substitutes that are clean in EMEA:
+`ComfyUI_FoleyCrafter` and `Foley-Omni` (both canonical Apache-2.0, 11,357 B verified).
+
+**Opportunity.** **The UCS-embedded TDM reservation writer**: stamp a machine-readable opt-out into every
+asset of a client's library, in the fields the industry already reads, and emit the audit trail Art. 53
+counterparties will ask for. 🥇 **Nobody is building this; the two MIT UCS utilities write filenames and
+metadata and stop there.**
+
+### APAC
+
+**Instrument: split — a copyright exception in Japan, an OUTPUT LABELLING duty in Korea.**
+**Japan, Art. 30-4** permits use of works for machine analysis **unless the purpose is to enjoy or reproduce
+the work's expression**; the Agency for Cultural Affairs' guidance says training aimed at generating outputs
+that reproduce the training data's creative expression **falls outside the exception**. 🔴 **For a
+sound-effects library this is the sharpest edge in the world: a foley model is trained precisely to
+reproduce the characteristic expression of recorded sounds.** A 2026 report notes Japan is adding
+transparency rules, crawling controls, creator-compensation talks and possible **voice protection**.
+**Korea's AI Basic Act** took effect **22 January 2026**: generative output including **sound** must carry
+machine-readable marking (audio watermarking or metadata) and realistic deepfakes a visible label; duties
+fall on **AI business operators**, not ordinary users, with a **grace period of at least one year** before
+penalties.
+
+🥇 **APAC holds the plane's only working end-to-end system and it was unreachable in English.**
+`Huckrick/SoundBot` (73★, GPL-3.0, pushed 2026-12-16) — offline search, waveform editing, VST3, Wwise
+write-back — **was found via `効果音`, after four English probes read as a vacuum.** 🔴 **And the CJK n-gram
+floor is real**: `効果音`'s top result is a 27,848★ personal **book list** matching on ideographic padding.
+
+**Opportunity.** **The Korean marking pipeline**, built now during the grace period: audio watermark +
+metadata stamp at render, emitted as part of the UCS record. And for Japan, an **expression-proximity
+report** — evidence that a model's outputs do *not* reproduce a given library's expression is the only thing
+that keeps a deployment inside Art. 30-4.
+
+### LATAM
+
+**Instrument: a bill that has not landed — and the vocabulary exists while the tooling does not.**
+Brazil's **PL 2338/2023** (Senate text, arts. **62–65**) lets rightsholders **prohibit** use of their works
+for AI training and **requires remuneration** where use is not prohibited; music and audiovisual bodies
+lobbied in May 2026 to keep the copyright chapter intact. 🔴 **The Chamber vote was postponed to February
+2027**, so as of this pass the duty is prospective, not in force. **PL 5005/2025** would separately amend
+**Lei 9.610/1998** to bar realistic digital imitation of a person's image, **voice** or performance.
+
+🔴 **Measured, before declaring any LATAM zero** (debt item 6): the Portuguese craft noun **`sonoplastia`
+returns 82 repositories and `sonoplasta` 27** — the vocabulary is alive. **But the top 8 of `sonoplastia`
+are 8/8 Brazilian TV-show soundboards** (*Vai Dar Namoro*, *Ratinho*, *Rodrigo Faro*, SBT): fan recreations
+of broadcast sound-effect stings, 10★ at the top, mostly unlicensed. **Zero are post-production craft
+tools.** Spanish `"efectos de sonido"` 143, Portuguese `"efeitos sonoros"` 369, `"diseño sonoro"` 26,
+`"desenho de som"` 1, **`ruidista` (the Spanish word for foley artist) 0**.
+
+📌 **The LATAM reading, stated exactly:** this is **not** an absent region and **not** a leading one. It is
+a region where the craft has a **popular-culture** code footprint and **no professional one**, and whose
+statutory instrument is **18 months behind its own legislature's schedule**. ✅ **The commercial consequence
+is favourable and specific:** a Brazilian engagement starting now builds the arts. 62–65 remuneration ledger
+**before** the obligation attaches, which is the cheapest moment to build it, and the same ledger satisfies
+EMEA's Art. 53 duty today.
+
+## Pass 135 (2026-12-25) — cross-region reading: **one instrument class, four different ENFORCERS, and the only region that cannot use the plane's leading tool is the one whose duty is best defined**
+
+**All four regions bind this plane through copyright in the sound recording.** What differs is who enforces
+it and against whom:
+
+| Region | Who holds the duty | Enforced by | Status |
+|---|---|---|---|
+| North America | the library owner | **private contract** + a voluntary **seal** | live, weak |
+| EMEA | the model provider | **regulator** (AI Act Art. 53) via machine-readable reservation | live, strongest |
+| APAC | the model provider (JP) / the AI business operator (KR) | **statutory exception limit** (JP) / **labelling mandate** (KR) | live, split |
+| LATAM | prospective: the AI operator | **legislature**, pending | not in force until ≥2027 |
+
+🥇 **The inversion worth carrying to a client.** EMEA has the clearest, most enforceable duty on this plane
+**and** is explicitly excluded from the licence of its most-adopted model. **North America has the weakest
+instrument — a downloadable seal — and unrestricted access to every tool.** 📌 **Regulatory clarity and tool
+availability are anti-correlated here**, which is the reverse of the assumption most engagement plans carry.
+
+✅ **And one artefact satisfies three of the four duties at once**: a UCS-normalised, per-clip rights ledger
+with machine-readable reservations. It *is* EMEA's Art. 53 compliance, it *is* North America's missing
+evidence layer, and it *is* Brazil's arts. 62–65 remuneration base. **Only Korea's labelling duty needs
+something else, and that something is a watermark at render time.**

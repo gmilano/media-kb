@@ -13085,3 +13085,75 @@ Re-measured with a **matched pair**:
 `200` for everything.** 📌 **A verifier written as `curl -sI URL | head -1` therefore reports `200 OK` for
 a repository that does not exist.** **This is worse than a broken verifier: it is a verifier that passes.**
 ✅ **`git ls-remote --exit-code` remains the only existence test this KB will accept.**
+
+---
+
+## Pass 135 (2026-12-25) — the foley & SFX layer: **the metadata tier is real, and the framework that unifies it is ShareAlike**
+
+> All rows verified this pass: existence by `git ls-remote` (21/21 decided, known-absent control correct),
+> licence by **clone + file read** (`fetch_licence.sh`, `licence_law3.py`), stars by `repo:` qualifier.
+
+### The sound-effects metadata tier — `135-P7`, **REFUTED**, and the refutation is the finding
+
+The plane's organising standard is the **Universal Category System (UCS)** — a hierarchical taxonomy and
+filename/metadata convention for sound-effects libraries, maintained as a **public-domain initiative** (Tim
+Nielsen, Justin Drury, Kai Paquin et al.), version **8.2.1** as of March 2026, and adopted wholesale by
+commercial vendors (Sound Ideas upgraded **all** its collections to UCS filenames and metadata).
+
+| Repo | Licence (bytes, read) | ★ | Last push | Role |
+|---|---|---|---|---|
+| [jmrsound/ucs-tools](https://github.com/jmrsound/ucs-tools) | **MIT** (1,071 B, EXACT) | 2 | 2026-12-03 | Format-only toolkit/library for UCS sound-effects filenames |
+| [brettbuddin/ucsrename](https://github.com/brettbuddin/ucsrename) | **MIT** (1,069 B, EXACT) | 0 | 2024-07-29 | CLI that renames audio files to UCS |
+| [JunWooBeck/ucs-sfx-tools](https://github.com/JunWooBeck/ucs-sfx-tools) | 🔴 **CC-BY-SA-4.0** (587 B) | 2 | 2026-08-28 | The DAFx26 relabeling framework: rule-based multi-stage tag→UCS pipeline with conflict resolution |
+| [JunWooBeck/envsound-ucs](https://github.com/JunWooBeck/envsound-ucs) | 🔴 **CC-BY-SA-4.0** (587 B) | 2 | 2026-06-03 | **EnvSound-UCS: 58,057 clips** unified from AudioSet, FSD50K and ESC-50 |
+| [JunWooBeck/fsd50k-ucs](https://github.com/JunWooBeck/fsd50k-ucs) · [audioset-ucs](https://github.com/JunWooBeck/audioset-ucs) · [esc50-ucs](https://github.com/JunWooBeck/esc50-ucs) | 🔴 **CC-BY-SA-4.0** (587 B each) | 2 / — / — | 2026 | The three per-source converted datasets |
+| [Skogy/UCSFilesManager](https://github.com/Skogy/UCSFilesManager) | 🔴 **no licence file in tree** | 12 | 2024-06-26 | The most-starred UCS manager, and unlicensed |
+| [J0rgeSerran0/UcsMetadataUtility](https://github.com/J0rgeSerran0/UcsMetadataUtility) | 🔴 **no licence file in tree** | 4 | 2023-02-21 | Web tool for writing UCS metadata |
+
+🔴 **`135-P7` predicted ≥3 permissive repositories in this tier and there are exactly TWO** (`ucs-tools`,
+`ucsrename` — 2★ between them). **The prediction was refuted by the licence, not by the count:** the
+academic framework that actually does the unification is **five repositories all carrying the identical
+587 B CC-BY-SA-4.0 file** (byte-identical, `md5 a7b1c10f…`, confirmed across all five).
+
+📌 **Why that matters more than the miss.** **CC-BY-SA is a ShareAlike licence applied to software and to a
+dataset.** Creative Commons itself does not recommend CC licences for software, and ShareAlike propagates to
+derivative works. So the one tool that would let a studio normalise a client's heterogeneous effects library
+into UCS is **the one tool whose output obligations reach back into whatever is built on it.**
+🥇 **The plane's standard is public domain and its reference implementation is copyleft** — the two facts a
+licence badge summary would flatten into "open source".
+
+### The generative substrate, and the attribution bill nobody reads
+
+[`SonyResearch/Woosh`](https://github.com/SonyResearch/Woosh) (425★) is the plane's 2026 foundation model:
+audio encoder/decoder, text-audio alignment, text-to-audio and video-to-audio. **Code Apache-2.0 / MIT;
+weights CC BY-NC 4.0.** It ships **three** licence files, and the third one is the finding:
+
+| File | Bytes | What it is |
+|---|---|---|
+| `LICENSE.MIT` | 1,070 | canonical MIT, EXACT on the law |
+| `LICENSE.Apachev2` | 10,242 | Apache-2.0, **−1,102 B from canonical — entirely leading indentation stripped** (`135-R4`) |
+| 🔴 `LICENSE.Freesound` | **10,381,409** | **168,117 lines — one attribution obligation per training clip** |
+
+**Measured distribution across those 168,117 clips:**
+
+| Licence | Clips | Share |
+|---|---|---|
+| CC BY 3.0 | 84,112 | 50.0% |
+| CC BY 4.0 | 72,888 | 43.4% |
+| 🔴 CC **Sampling Plus 1.0** | 11,117 | 6.6% |
+| **CC0 / public domain** | **0** | **0.0%** |
+
+🥇🥇🥇 **Not one clip of 168,117 is CC0. Every single one carries an attribution obligation, owed to 8,118
+distinct uploaders** (counted, not estimated). **And 11,117 of them sit under CC Sampling Plus 1.0 — a
+licence Creative Commons RETIRED and which was never a free-culture licence.**
+📌 **The model is "open weights". The obligation attached to those weights is a 10.4 MB manifest naming
+eight thousand people.** 🔴 **A studio that ships a Woosh derivative and does not ship that manifest has not
+cut a corner on documentation — it has breached 168,117 attribution terms.** See `Pattern 371`.
+
+### The library-management tier, reachable only in Japanese
+
+[`Huckrick/SoundBot`](https://github.com/Huckrick/SoundBot) — **GPL-3.0, 35,149 B, canonical**, 73★, pushed
+2026-12-16. A free/OSS **sound-effects library for game audio**: offline keyword search, waveform editing,
+VST3, and **write-back into Wwise**. 🔴 **Four English probes did not reach it.** It was found through
+`効果音`. ✅ **And its licence byte count, 35,149 B, is the same constant the healthcare KB measured on an
+unrelated GPL-3.0 repository — the first licence constant this fleet has confirmed across two industry KBs.**

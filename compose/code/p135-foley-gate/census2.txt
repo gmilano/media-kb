@@ -1,0 +1,7 @@
+JunWooBeck/ucs-sfx-tools
+JunWooBeck/fsd50k-ucs
+JunWooBeck/audioset-ucs
+JunWooBeck/esc50-ucs
+JunWooBeck/envsound-ucs
+SonyResearch/Woosh
+Huckrick/SoundBot

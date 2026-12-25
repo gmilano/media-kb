@@ -9,6 +9,43 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 135) — 🥇🥇🥇 **the craft tier is empty above the noise floor while a practice tier three days old sits beneath it, the plane's most-adopted model excludes the EU/UK/Korea by name, and an "open weights" model turns out to carry 168,117 attribution obligations owed to 8,118 people**
+
+**Plane:** foley artistry & SFX recording — the craft, not the generator. Sealed in
+`compose/predictions_pass135.md` (commit `467fcb3`, **pushed before the first web search**, remote HEAD
+verified at seal).
+
+🔴 **`"foley artist"` / `"field recordist"` / `"foley stage"` = 0 / 0 / 0 at `stars:>=20`**, with positive
+controls live in the same batch (`foley stars:>=20` → 23, `"sound design"` → 58, `ffmpeg` → 3,372) and a
+known-absent control returning 0. 🥇 **Read to the bottom, the sub-floor tier is not empty — it is NEW.**
+
+| Agent | Licence (clone-read) | ★ | Push | Note |
+|---|---|---|---|---|
+| [savecharlie/foley](https://github.com/savecharlie/foley) | **MIT** 1,080 B EXACT | 0 | 2026-12-22 | sources real recordings, cuts, wires, **writes the credits** |
+| [owoevan-dev/sfx-skill](https://github.com/owoevan-dev/sfx-skill) | **MIT** 1,079 B EXACT | 115 | 2026-12-20 | SFX as editable synthesis layers |
+| [CAFA-VT2A/CAFA](https://github.com/CAFA-VT2A/CAFA) | **MIT** 1,073 B EXACT | 14 | 2025-07-27 | "Controllable Automatic Foley Artist" |
+| [atharvabankarsound/Gesture-foley](https://github.com/atharvabankarsound/Gesture-foley) | 🔴 **PROPRIETARY** 1,089 B | 0 | 2026-11-14 | webcam as foley stage — **grants nothing** |
+| [Tencent-Hunyuan/HunyuanVideo-Foley](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) | 🔴 **BESPOKE** 15,544 B | 1,114 | 2025-09-28 | **Territory excludes EU, UK, South Korea** |
+| [SonyResearch/Woosh](https://github.com/SonyResearch/Woosh) | Apache/MIT code, 🔴 **CC BY-NC weights** | 425 | 2026-09-11 | **`LICENSE.Freesound` = 10,381,409 B** |
+| [smthemex/ComfyUI_FoleyCrafter](https://github.com/smthemex/ComfyUI_FoleyCrafter) | **Apache-2.0** 11,357 B canonical | 68 | 2025-05-29 | ✅ clean for EMEA |
+| [SAIL-PRLab/Foley-Omni](https://github.com/SAIL-PRLab/Foley-Omni) | **Apache-2.0** 11,357 B canonical | 31 | 2026-10-16 | ✅ clean for EMEA |
+| [XYPB/CondFoleyGen](https://github.com/XYPB/CondFoleyGen) | **MIT** 1,065 B EXACT | 94 | 2023-12-08 | |
+| [aistudynow/Comfyui-HunyuanFoley](https://github.com/aistudynow/Comfyui-HunyuanFoley) | **MIT** 1,082 B EXACT | 64 | 2025-09-13 | |
+| [klingfoley/Kling-Foley](https://github.com/klingfoley/Kling-Foley) | 🔴 **no licence file in tree** | 64 | 2025-06-26 | |
+
+🔴 **`135-R1` — a licence detector must match the GRANTING CLAUSE, never the licence NAME.** This KB's own
+`licence_law2.py` reported `Gesture-foley` as **Apache-2.0** because the file contains the string
+`Apache License` — **inside a third-party attribution section crediting MediaPipe.** The file actually says
+*"All rights reserved… No licence is granted."* **The byte delta (−10,281) caught it only because the delta
+was enormous; a proprietary notice of ~11,370 B would have passed silently.** Repaired as
+`licence_law3.py`, which also added the classes this plane required (GPL-3.0, CC-BY-SA).
+
+🔴 **`135-R2` — and my own repair overreached on its first run, which is recorded rather than quietly
+fixed.** law3 v1 called `HunyuanVideo-Foley` *"PROPRIETARY — grants nothing"*. **It grants**: *"a
+non-exclusive, non-transferable and royalty-free limited license"* — **for the Territory only**. A
+reservation is not a refusal to grant; **BESPOKE is a third class**, and reading the file is what
+distinguished them.
+
 ## 2026-12-25 (pass 134) — 🥇🥇🥇 **eight craft nouns return a true zero and the ninth returns twelve GAMES, the plane's most-adopted artefact is the one licence Globant cannot embed, and a 403 manufactured twelve licence absences that only a positive control stopped from being published**
 
 **Plane:** sound post — the dub-stage turnover. **Envelope:** `compose/predictions_pass134.md` (`d201ee9`,

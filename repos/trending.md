@@ -10,6 +10,36 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 135) — 🥇🥇🥇 **the UCS metadata tier measured end to end: the standard is public domain, the reference implementation is ShareAlike, and exactly two permissive tools exist to manage 168,117 obligations**
+
+**Infrastructure and platform repos for the foley/SFX plane.** Existence by `git ls-remote` (**21/21
+decided**, known-absent control correct). Licence by **clone + whole-tree match**, never the contents API.
+
+| Repo | Licence (clone-read) | ★ | Push | Role |
+|---|---|---|---|---|
+| [jmrsound/ucs-tools](https://github.com/jmrsound/ucs-tools) | **MIT** 1,071 B EXACT | 2 | 2026-12-03 | UCS filename/format toolkit |
+| [brettbuddin/ucsrename](https://github.com/brettbuddin/ucsrename) | **MIT** 1,069 B EXACT | 0 | 2024-07-29 | UCS batch rename CLI |
+| [JunWooBeck/ucs-sfx-tools](https://github.com/JunWooBeck/ucs-sfx-tools) | 🔴 **CC-BY-SA-4.0** 587 B | 2 | 2026-08-28 | DAFx26 tag→UCS relabeling framework |
+| [JunWooBeck/envsound-ucs](https://github.com/JunWooBeck/envsound-ucs) | 🔴 **CC-BY-SA-4.0** 587 B | 2 | 2026-06-03 | **EnvSound-UCS, 58,057 clips** |
+| [JunWooBeck/fsd50k-ucs](https://github.com/JunWooBeck/fsd50k-ucs) · [audioset-ucs](https://github.com/JunWooBeck/audioset-ucs) · [esc50-ucs](https://github.com/JunWooBeck/esc50-ucs) | 🔴 **CC-BY-SA-4.0** 587 B each | 2 / — / — | 2026 | per-source converted datasets |
+| [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) | **GPL-3.0** 35,149 B canonical | 73 | 2026-12-16 | **the plane's only end-to-end library manager** — offline search, waveform edit, VST3, Wwise write-back |
+| [Skogy/UCSFilesManager](https://github.com/Skogy/UCSFilesManager) | 🔴 none in tree | 12 | 2024-06-26 | most-starred UCS manager, unlicensed |
+| [J0rgeSerran0/UcsMetadataUtility](https://github.com/J0rgeSerran0/UcsMetadataUtility) | 🔴 none in tree | 4 | 2023-02-21 | UCS metadata web tool |
+| [twistin/soundExcape](https://github.com/twistin/soundExcape) | 🔴 none in tree | 0 | 2025-05-25 | cataloguing app for field recordists |
+
+✅ **All five `JunWooBeck` licence files are byte-identical** (`md5 a7b1c10f6999f7bbaf1524e4f8335573`).
+🥇 **`SoundBot` was unreachable in English** — four English probes returned a vacuum; it was found through
+`効果音`. **Its 35,149 B GPL-3.0 is the same constant the healthcare KB measured on an unrelated repo: the
+first licence constant this fleet has confirmed across two industry KBs.**
+
+🥇 **`134-G1` CLOSED, and the second Apache anomaly with it.** `open-dubbing`'s unexplained **−32 B** is
+**31 B of title-line indentation** (2 spaces where canonical has 33) **+ 1 B for no terminating newline**.
+`Woosh`'s `LICENSE.Apachev2` **−1,102 B** is **leading indentation stripped from every line** — 201 of 202
+lines are byte-identical after whitespace folding. `soundcraft`'s **−1,183 B** is **exactly the APPENDIX**.
+📌 **`135-R4`: every Apache byte anomaly in this KB is whitespace or a wholly removed block — never a
+changed term. A byte mismatch on an Apache file is NOT evidence of a modified obligation**, which inverts
+how this KB has been reading those deltas.
+
 ## 2026-12-25 (pass 134) — infrastructure for the sound-post & dub-stage plane: **OMF has two readers on Earth and neither is permissive, a licence that reads as zlib inverts zlib's one binding clause, and the MIT law closes once its base is re-factored from 1,026 to 1,025**
 
 **Plane:** sound post — the dub-stage turnover. **Envelope:** `compose/predictions_pass134.md` (`d201ee9`,

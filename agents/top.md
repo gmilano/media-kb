@@ -12015,3 +12015,55 @@ network boundary.** ✅ **This is pass 60's thesis holding for a seventh craft p
 source is the pipeline and standards layer; the turnkey product layer is copyleft.** 🔴 **A client who
 asks for "the open source ElevenLabs" is asking for the one licence an embedded proprietary product
 cannot take.**
+
+---
+
+## Pass 135 (2026-12-25) — the foley & SFX-recording plane: **the craft tier is empty above the noise floor, and the practice tier that does exist is three weeks old with zero stars between it**
+
+> **Verification for every row below.** Existence: `git ls-remote --exit-code` (**21/21 decided, including a
+> deliberate known-absent control that correctly reported ABSENT** — `verify_repos.sh`). Licence: **read from
+> the file, fetched by `git clone`** (`fetch_licence.sh`), classified and byte-checked by
+> `licence_law3.py`. Stars/last-push: `search/repositories` with a `repo:` qualifier.
+> 🔴 **`gh api repos/{owner}/{repo}` is 403 in this session for EVERY per-repository read, not just
+> `contents/LICENSE`** — `134-R4` reproduced and widened (`135-R3`).
+
+### The craft-practitioner tier — `135-P1`, and the manner matters more than the verdict
+
+`"foley artist"`, `"field recordist"` and `"foley stage"` each return **0** at `stars:>=20`.
+✅ Positive controls in the same batch were live (`foley stars:>=20` → 23, `"sound design" stars:>=20` → 58,
+`ffmpeg stars:>=20` → 3,372) and the known-absent control returned 0. **The channel discriminates.**
+
+🥇 **But the top 10 was read to the bottom, and below the noise floor the craft tier is NOT empty** — it is
+*new*. Three of the repositories below were pushed in the last six weeks of 2026, and one of them three days
+before this pass.
+
+| Agent | Repo | Licence (bytes, read) | ★ | Last push | What it actually does |
+|---|---|---|---|---|---|
+| **foley (savecharlie)** | [savecharlie/foley](https://github.com/savecharlie/foley) | **MIT** (1,080 B, EXACT) | 0 | 2026-12-22 | Agent that **sources real recordings** for a game's sounds, cuts them, wires them in, checks they play **and writes the credits**. The credit step is the plane's actual duty. |
+| **sfx-skill** | [owoevan-dev/sfx-skill](https://github.com/owoevan-dev/sfx-skill) | **MIT** (1,079 B, EXACT) | 115 | 2026-12-20 | Agent skill that designs original SFX as **editable layers of synthesis** rather than one opaque render. |
+| **CAFA** | [CAFA-VT2A/CAFA](https://github.com/CAFA-VT2A/CAFA) | **MIT** (1,073 B, EXACT) | 14 | 2025-07-27 | "Controllable Automatic Foley Artist" — video+text→audio with explicit timing control. |
+| **Gesture Foley** | [atharvabankarsound/Gesture-foley](https://github.com/atharvabankarsound/Gesture-foley) | 🔴 **PROPRIETARY** (1,089 B) | 0 | 2026-11-14 | Webcam becomes a foley stage: perform footsteps, cloth and hits by hand. **The single most on-plane artefact found — and it grants nothing.** See `135-R1`. |
+
+### The generation tier — `135-P2`, and the most-adopted artefact is the one Globant cannot take everywhere
+
+| Model | Repo | Licence (bytes, read) | ★ | Last push |
+|---|---|---|---|---|
+| HunyuanVideo-Foley | [Tencent-Hunyuan/HunyuanVideo-Foley](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) | 🔴 **BESPOKE** (15,544 B) — **Territory EXCLUDES the EU, UK and South Korea** | 1,114 | 2025-09-28 |
+| Woosh | [SonyResearch/Woosh](https://github.com/SonyResearch/Woosh) | **Apache-2.0** code (10,242 B) + **MIT** (1,070 B) + 🔴 **weights CC BY-NC 4.0** | 425 | 2026-09-11 |
+| CondFoleyGen | [XYPB/CondFoleyGen](https://github.com/XYPB/CondFoleyGen) | **MIT** (1,065 B, EXACT) | 94 | 2023-12-08 |
+| ComfyUI_FoleyCrafter | [smthemex/ComfyUI_FoleyCrafter](https://github.com/smthemex/ComfyUI_FoleyCrafter) | **Apache-2.0** (11,357 B, canonical) | 68 | 2025-05-29 |
+| Comfyui-HunyuanFoley | [aistudynow/Comfyui-HunyuanFoley](https://github.com/aistudynow/Comfyui-HunyuanFoley) | **MIT** (1,082 B, EXACT) | 64 | 2025-09-13 |
+| Kling-Foley | [klingfoley/Kling-Foley](https://github.com/klingfoley/Kling-Foley) | 🔴 **NO LICENCE FILE IN TREE** | 64 | 2025-06-26 |
+| Foley-Omni | [SAIL-PRLab/Foley-Omni](https://github.com/SAIL-PRLab/Foley-Omni) | **Apache-2.0** (11,357 B, canonical) | 31 | 2026-10-16 |
+
+**`135-P2` HIT: 4 of the top 5 are permissive.** 📌 **But the ranking inverts the usefulness.** The one repo
+above 1,000★ is the one with a bespoke grant whose **Territory clause excludes the European Union, the
+United Kingdom and South Korea by name** — so on this plane the *most adopted* artefact is **unavailable in
+EMEA and in part of APAC as a matter of licence, not of export control**. ✅ **This is the first time this KB
+has found a licence that is itself region-differentiated**, and it lands on a plane whose statutory duty is
+region-differentiated too.
+
+🔴 **`SonyResearch/Woosh`'s GitHub badge reads `Apache-2.0`. The weights are CC BY-NC 4.0 and the repository
+ships THREE licence files.** A badge that describes the code and not the artefact a studio would actually
+deploy is a badge that misleads at exactly the decision point. **Read `LICENSE.Freesound` before quoting
+this model to a client** — it is 10,381,409 B and it is an obligation, not a document (`Pattern 371`).

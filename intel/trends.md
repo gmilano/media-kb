@@ -15967,3 +15967,83 @@ dialogue: four permissive **dubbing** stacks above 1,000★, **zero** tools for 
 why the craft nouns return a true zero while the plane's artefacts return thousands of stars. ✅ **This
 also explains `134-P1` and `134-P7` resolving in opposite directions in the same pass: the craft tier is
 genuinely empty (P1 hit) and the turnover tier genuinely is not (P7 refuted).**
+
+---
+
+## Pass 135 (2026-12-25) — the foley & SFX-recording plane
+
+> Noise series taken from the **LOCAL** counter: local maximum re-read from the files at seal was **`#258`**;
+> this pass publishes **`#259`–`#266`**. 🔴 `rotation.json`'s `noise_series_by_industry.media` read **198**
+> at seal — **60 behind the files and the FOURTH consecutive pass to find that field stale** (`Trend 483`).
+
+### Trend 476 (`#259`) — **Open source on this plane automates the craft's OUTPUT and never its PRACTICE — and this pass found the first two counterexamples, both weeks old and both unusable**
+
+`Trend 475` (pass 134) held that open source automates a craft's output, never its practice. This pass tested
+it on foley and the headline is a **qualified refutation**. The output tier is rich: seven generation models,
+the largest at 1,114★. The practice tier returns **0 at `stars:>=20`** for `"foley artist"`,
+`"field recordist"` and `"foley stage"`. **But reading the top 10 to the bottom found two artefacts that
+automate the PRACTICE:** `atharvabankarsound/Gesture-foley` (perform footsteps and cloth by hand in front of
+a webcam — *"no props or foley pit needed"*) and `savecharlie/foley` (source real recordings, cut them, wire
+them in, **write the credits**). 🔴 **Both are 0★. One is three days old. The other grants no licence at
+all.** 📌 **The law survives as a statement about ADOPTION and fails as a statement about EXISTENCE** — and
+only a reader, never a counter, could tell the two apart.
+
+### Trend 477 (`#260`) — **A licence that varies by REGION, and it lands on the plane's most-adopted artefact**
+
+`Tencent-Hunyuan/HunyuanVideo-Foley` (1,114★) opens with *"THIS LICENSE AGREEMENT DOES NOT APPLY IN THE
+EUROPEAN UNION, UNITED KINGDOM AND SOUTH KOREA"* and defines Territory as worldwide **excluding** them.
+🥇 **First region-differentiated LICENCE in this KB** — 135 passes of region-differentiated *duties*, and now
+the grant itself is geographic. **An EMEA or Korean engagement that specs this model has no licence, and no
+star count or SPDX badge would reveal it.**
+
+### Trend 478 (`#261`) — **"Open weights" is not the same as unencumbered, and the gap is 10.4 megabytes**
+
+`SonyResearch/Woosh` is badged `Apache-2.0`. It ships **three** licence files, its **weights are CC BY-NC
+4.0**, and `LICENSE.Freesound` is **10,381,409 B / 168,117 lines — one attribution obligation per training
+clip**, owed to **8,118 distinct uploaders**. **CC0 clips: zero.** **CC Sampling Plus 1.0 (retired by
+Creative Commons, never free-culture): 11,117.** 📌 **The badge describes the code; the encumbrance is on
+the artefact a studio would deploy.** 🔴 **Any due-diligence process that reads SPDX badges and not the
+licence directory will clear this model for commercial work. It is not cleared.**
+
+### Trend 479 (`#262`) — **The plane's standard is public domain and its reference implementation is copyleft**
+
+UCS (Universal Category System, v8.2.1) is a **public-domain initiative** with near-total vendor adoption —
+Sound Ideas converted **all** its collections. The DAFx26 framework that actually unifies heterogeneous SFX
+datasets to UCS (`JunWooBeck/ucs-sfx-tools` + four dataset repos, EnvSound-UCS at 58,057 clips) is
+**CC-BY-SA-4.0**, byte-identical 587 B across all five repositories. ✅ **Adopt the standard freely; do not
+embed the implementation.** 🥇 **"Open source" flattens the two into one word and they have opposite
+consequences.**
+
+### Trend 480 (`#263`) — **The most-starred "sound effects" repositories are developer tooling, not media**
+
+Sorted by stars, the `sound effects` population is led by `Leonxlnx/earshot` (7,802★, *"sound effects for
+coding agents"*), `joshwcomeau/use-sound` (3,159★, a React hook), `kapishdima/soundcn` (1,001★, UI sounds)
+and `romainsimon/uisfx` (1,001★). 📌 **The term's high-star tier belongs to UI and agent feedback sounds.
+Media post-production does not appear until three orders of magnitude down.** 🔴 **A star-ranked scan of this
+plane returns the wrong industry entirely.**
+
+### Trend 481 (`#264`) — **Regulatory clarity and tool availability are ANTI-CORRELATED on this plane**
+
+EMEA has the plane's most enforceable duty (machine-readable TDM reservation + AI Act Art. 53) and is
+**excluded by name** from its leading model's licence. North America has the weakest instrument this KB has
+catalogued — **the Professional Sound Alliance launched on 24 September 2026 with a petition and a
+downloadable seal** — and unrestricted tool access. 📌 **Engagement plans that assume "regulated region =
+harder to build, easier to buy" have it backwards here.**
+
+### Trend 482 (`#265`) — **The craft's vocabulary survives in five languages and its code survives in two**
+
+Probed with positive controls in every batch: English craft nouns **0** above the noise floor; `bruitage`
+**57** (and **a French contronym** — `bruitage` also means adding noise to an image, as
+`charleybignon/bruitageImage` demonstrates); `効果音` **143** (inflated by a CJK n-gram floor whose top hit is
+a 27,848★ book list, but containing the plane's only real library manager); `sonoplastia` **82** (8/8
+Brazilian TV soundboards); `フォーリー` **1**; `音響効果` **4**; **`ruidista` 0**. 🥇 **Four English probes read
+as a global vacuum. The vacuum was in the probe.**
+
+### Trend 483 (`#266`) — **The stale-rotation-field mechanism is now identified, not just observed**
+
+`noise_series_by_industry.media` read **198** at this seal against a local maximum of **258** — the fourth
+consecutive stale reading. 🔴 **The cause is no longer a mystery: pass 134 recorded writing 258, and the
+intervening commit `85c775c` (the healthcare runner) rewrote `rotation.json` in full from its own copy.**
+📌 **Every runner serialises the whole file and clobbers every other industry's field.** ✅ **The standing
+rule holds and is now explained: publish from `max(field, local maximum READ FROM THE FILES)` + 1, never
+from the field alone.**

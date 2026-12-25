@@ -1,0 +1,21 @@
+savecharlie/foley                              LICENSE                1080 B
+atharvabankarsound/Gesture-foley               LICENSE                1089 B
+twistin/soundExcape                            NO_LICENCE_FILE_IN_TREE
+CAFA-VT2A/CAFA                                 LICENSE                1073 B
+GH-Jaider/foley                                LICENSE                1066 B
+Tencent-Hunyuan/HunyuanVideo-Foley             LICENSE               15544 B
+owoevan-dev/sfx-skill                          LICENSE                1079 B
+XYPB/CondFoleyGen                              LICENSE                1065 B
+smthemex/ComfyUI_FoleyCrafter                  LICENSE               11357 B
+aistudynow/Comfyui-HunyuanFoley                LICENSE                1082 B
+klingfoley/Kling-Foley                         NO_LICENCE_FILE_IN_TREE
+SAIL-PRLab/Foley-Omni                          LICENSE               11357 B
+jmrsound/ucs-tools                             LICENSE                1071 B
+brettbuddin/ucsrename                          LICENSE                1069 B
+J0rgeSerran0/UcsMetadataUtility                NO_LICENCE_FILE_IN_TREE
+Skogy/UCSFilesManager                          NO_LICENCE_FILE_IN_TREE
+pmsoundfx/PMSFX-UCS-Renamer                    NO_LICENCE_FILE_IN_TREE
+syamsulrahmat/mattlab-sfx                      NO_LICENCE_FILE_IN_TREE
+Enigma-IX/AudioTools_UCSRenamer                NO_LICENCE_FILE_IN_TREE
+MaxYari/Slop-Sound-Effects-Manager-2000        NO_LICENCE_FILE_IN_TREE
+markreidvfx/pyaaf2-does-not-exist-qqq          CLONE_FAILED

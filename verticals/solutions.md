@@ -6847,3 +6847,31 @@ described by its own authors as clean-room** — which is what it takes to produ
 timeline engine has **exactly one** permissive option (`SoundCraft`, 4,894★, young). Everything
 battle-tested on a real dub stage is reachable **only across a process boundary** — which is an
 architecture decision that has to be made on day one, not discovered at integration.
+
+---
+
+## Pass 135 (2026-12-25) — the foley & SFX-recording plane: **there is no vertical platform for this craft, and the nearest thing to one is a Japanese GPL tool**
+
+> Verified this pass by `git ls-remote` + clone-read licence. The Odoo/OpenMRS question for this plane —
+> *"what running system do we customise?"* — has a short answer and it is uncomfortable.
+
+| Platform | Repo / site | Licence (read) | ★ | What it covers | Verdict for an engagement |
+|---|---|---|---|---|---|
+| **SoundBot** | [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) | **GPL-3.0** (35,149 B, canonical) | 73 | OSS sound-effects **library manager**: offline search, waveform edit, VST3, **Wwise write-back** | 🟡 The only end-to-end system on the plane. **Copyleft** — fine as a tool the client runs, not embeddable in a proprietary deliverable. |
+| **UCS (the standard)** | [universalcategorysystem.com](https://universalcategorysystem.com) | **public-domain initiative**, v8.2.1 (Mar 2026) | — | The taxonomy and filename/metadata convention the whole industry files against | ✅ **Adopt unconditionally.** It is the one layer with no licence friction and near-total vendor adoption (Sound Ideas converted its entire catalogue). |
+| **ucs-sfx-tools + EnvSound-UCS** | [JunWooBeck/ucs-sfx-tools](https://github.com/JunWooBeck/ucs-sfx-tools) | 🔴 **CC-BY-SA-4.0** | 2 | Rule-based tag→UCS relabeling, conflict resolution, stratified merge/split; **58,057-clip unified dataset** | 🟡 **Use to normalise, do not embed.** ShareAlike reaches derivative works. |
+| **Ardour** | [Ardour/ardour](https://github.com/Ardour/ardour) | **GPL-2.0+** | — | The battle-tested DAW a foley stage would actually run | 🟡 Reachable **only across a process boundary** (see `ardour-mcp`, `Pattern 368`). Unchanged from pass 134. |
+| **Woosh** | [SonyResearch/Woosh](https://github.com/SonyResearch/Woosh) | Apache-2.0/MIT code, 🔴 **CC BY-NC 4.0 weights** | 425 | SFX foundation model | 🔴 **Not deployable commercially as released.** The non-commercial term is on the weights, which is the part that matters. |
+
+🔴 **The honest finding, stated plainly: this plane has no Odoo.** There is no open vertical that runs a
+foley stage the way OpenMRS runs a clinic or Moodle runs a course. What exists is (a) a **standard** that is
+public domain and universally adopted, (b) **two 1-kB MIT utilities** that implement a slice of it, and
+(c) a **GPL library manager written in Japanese**. ✅ **That is not a gap in the search — eight craft and
+deliverable nouns were probed in five languages, with positive controls in every batch.**
+
+📌 **What this means commercially, and it is the opposite of a disappointment.** On a plane with no
+incumbent platform, the integration surface is the **metadata**, not the application. UCS is free to adopt,
+the vendors have already converted to it, and the client's own library is the asset. **The product is a
+normaliser and a rights ledger over a library the client already owns** — which is buildable from the two
+MIT utilities without inheriting anyone's copyleft, and which is exactly what the regional duties measured
+in `intel/market.md` this pass turn out to require.

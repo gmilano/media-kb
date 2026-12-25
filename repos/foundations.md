@@ -13902,3 +13902,70 @@ Fixed by `Pattern 414`: collect **all** matching filenames, never the first.
 `mqyfeifei/online_learning_system`. Against this KB's corrected 12.4% baseline (`143-R2`) that is
 **more than double**, and the reason is legible: this is a **two-week-old compliance plane** where
 the code is newer than its authors' licence hygiene. **It is not evidence that the fleet rate moved.**
+
+---
+
+## Pass 145 (2026-12-25) — foundations re-verified, and the licence screen that changes which of them you may build on
+
+**Channel:** existence by `git ls-remote`; licence **by bytes** from `raw.githubusercontent.com`, 22
+spellings × 2 branches, **every** filename collected (`Pattern 414`), classified by **grant verb**
+with whitespace normalised (`Pattern 412` + healthcare `3052-R4`). **25 of 26 verified present.**
+
+### Safe to build on — verified permissive this pass
+
+| Repo | Licence (bytes, verb) | Patent grant | ★ | Push | What it gives a build |
+|---|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT (1,083 B) OR Apache-2.0 (11,335 B)** | ✅ via Apache half | 470 | 2026-12-24 | The provenance core. **Take the Apache half** — it is the one with the patent grant |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT OR Apache-2.0** | ✅ via Apache half | 114 | 2026-12-22 | Same, importable from the export path directly |
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | **Apache-2.0** (11,357 B) | ✅ | 2,186 | 2026-12-18 | Timeline/interchange substrate |
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B) | ✅ | 1,310 | 2026-12-24 | The only permissive **writer** of all seven Annex E keys |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **Apache-2.0** (10,763 B) | ✅ | 113,753 | 2026-12-25 | Largest genuinely permissive generative-media agent reached |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **MIT** (1,134 B) | ❌ (MIT) | 86,785 | 2026-12-25 | Permissive multi-step agent harness |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | **Apache-2.0** (11,341 B) | ✅ | 58,230 | — | General agent runtime, permissive |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0** (11,946 B) | ✅ | 6,856 | 2026-12-24 | The inverse tool — **build the acceptance test from it** |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | ❌ (MIT) | 2 | 2026-11-17 | The typed Annex E schema |
+| [muhammedsayeedurrahman/ai-authenticity-checker](https://github.com/muhammedsayeedurrahman/ai-authenticity-checker) | **MIT** (1,068 B) | ❌ (MIT) | 4 | 2026-12-09 | The only permissive repo reached that names India's duty in code |
+
+### ⛔ NOT foundations — verified this pass, and the reason is the licence, not the code
+
+| Repo | ★ | What it looks like | What it is |
+|---|---|---|---|
+| [langgenius/dify](https://github.com/langgenius/dify) | **163,708** | badge `NOASSERTION`; widely listed as "Apache-2.0" | **"Modified Apache 2.0"**: **multi-tenant operation barred** without a commercial licence; frontend LOGO/copyright may not be removed |
+| [zerone-agents/agent-hub](https://github.com/zerone-agents/agent-hub) | 4 | contains the **entire unmodified Apache-2.0 text** | Apache **Part II**, *subject to* **Part I**: no hosted service to third parties, no embedding in a commercial offering |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **91,025** | published elsewhere as **"MIT, 26.5k★"** | **AGPL-3.0** (34,523 B) |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | **96,186** | the best structured rule data on the plane | **AGPL-3.0** (34,860 B) — read the shape, do not link |
+| [nachi065/AI-Security-Wiki](https://github.com/nachi065/AI-Security-Wiki) | 9 | a compliance corpus | **CC-BY-SA-4.0** (20,138 B) — **cite, do not absorb** |
+
+### 🥇🥇 `145-R2` — a grant verb is NECESSARY, NOT SUFFICIENT
+
+`Pattern 412` told this KB to classify by the grant verb and ignore the byte count. **That is right
+about identity and wrong about completeness.** `zerone-agents/agent-hub` contains the complete,
+unmodified Apache-2.0 grant — **and is not Apache-licensed**, because a *Part I* rides above it. The
+grant-verb test cannot see a rider; the **byte count was the only cheap signal** (18,055 B against a
+canonical 11,357 — **+6,698**).
+
+**The corrected instrument is `compose/code/p145-annexe-reader/licence_law10.py`:** classify by verb,
+then gate on (a) rider language and (b) excess over the canonical template size. Run on this pass's
+corpus it produced **2 flags: 1 true rider (`agent-hub`) and 1 benign
+(`wiltodelta/remove-ai-watermarks`, +589 B of duplicated APPENDIX boilerplate).** 🔴 **It is a screen
+that tells you which files to READ, not a verdict** — and it is the fifth consecutive pass in which
+the instrument inherited from the previous pass broke in the hand.
+
+### 🔴 `145-R3` — `ls-remote` is an existence test, not an identity test
+
+`git ls-remote --exit-code https://github.com/<path> HEAD` **succeeded for two paths whose canonical
+owner is different**, because GitHub serves renamed and transferred repositories at their old
+address. `calesthio/OpenMontage` → `OpenMontageInc/OpenMontage`; `block/goose` → `aaif-goose/goose`.
+**In the first case the licence differs too — AGPL-3.0 where the source said MIT.** Every row in this
+KB verified by `ls-remote` alone is an *existence* claim; **to claim the owner, the `repo:` qualifier
+on `search/repositories` has to return it.**
+
+### 🔴 The MIT byte formula (healthcare `3052-R6`) — re-measured, 4/6
+
+`MIT bytes == 1057 + len(holder)` held **4/4 where the notice is the canonical GitHub template line**
+(`Zerone` 6→1,063; `ab-rar-6024` 11→1,068; `Alejandro Saucedo` 17→1,074; `ArtCraft Team and the
+ArtCraft contributors` 43→1,100) and **missed twice**, both for identifiable reasons:
+`contentauth` writes **`© Copyright 2020 Adobe. All rights reserved.`** (+26) and `bytedance`
+adds a non-template suffix (+41). 🥇 **The formula is a test of TEMPLATE CONFORMANCE, not of licence
+identity — and it fails exactly where a legal team has touched the file, which is where you most want
+to read it.**

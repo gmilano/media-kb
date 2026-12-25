@@ -10,6 +10,59 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 145) — 🥇🥇🥇 **the infrastructure of this plane has a container boundary nobody documented: the ISO-BMFF family silently refuses the field**
+
+This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.
+
+### The infrastructure finding of this pass
+
+The Annex E implicit label is carried by a registered XMP namespace (pass 144) — but **the container
+decides whether it survives at all**, and the boundary does not run where the standards do. Measured
+in `compose/code/p145-annexe-reader/silent_drop.py`:
+
+| Container family | Muxer | Arbitrary tag keys | Annex E via `ffmpeg -metadata` |
+|---|---|---|---|
+| **ISO-BMFF** (MP4, MOV) | `mov`/`mp4` | **discarded, exit code 0** | ❌ **impossible** — 0 bytes reach the file |
+| **Matroska** (MKV, WebM) | `matroska`/`webm` | preserved verbatim | ✅ works |
+
+🔴 **The two containers that the media industry actually delivers in are the two that cannot carry
+the field this way.** The field *can* live in an ISO-BMFF file — as a top-level `AIGC` box, or as XMP
+— but **not through the `ffmpeg -metadata` path that the census found in the wild**. 🥇 **This is the
+most reusable artefact of the pass: a one-line test (`grep -c` the key in the container bytes) that
+tells a client whether their export path is writing the duty or throwing it away.**
+
+### 🥇 The parser gap, measured
+
+| Shape | Reachable from a library? | Lines of hand-written code |
+|---|---|---|
+| PNG `iTXt` XMP | ✅ **PIL** | 0 |
+| JPEG `APP1` XMP | ❌ | ~20 (segment walk) |
+| **ISO-BMFF top-level `AIGC` box** | ❌ **neither PIL nor ffprobe** | ~30 (length+fourcc chain) |
+| `ffmpeg` format tags | ✅ **ffprobe** | 0 |
+
+**`ffprobe -show_format` does not expose an unrecognised top-level box at all** — it reports
+format-level *tags*, which is a different thing from a sibling of `moov`. **PIL cannot open an MP4.**
+The whole reader is **189 lines**; the irreducible hand-written part is the box walker.
+
+### Infrastructure repos verified this pass
+
+| Repo | Licence (bytes) | ★ | Push | Why it is infrastructure |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT (1,083 B) OR Apache-2.0 (11,335 B, patent ✅)** | 470 | 2026-12-24 | 🥇 The C2PA reference implementation — **and its badge reads `NOASSERTION`** |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT OR Apache-2.0** (same two files) | 114 | 2026-12-22 | The binding most integrations will actually import |
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | **Apache-2.0** (11,357 B, patent ✅) | 2,186 | 2026-12-18 | Held. The interchange substrate this KB keeps returning to |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0** (11,946 B, patent ✅) | 6,856 | 2026-12-24 | The inverse tool, and permissively licensed — the acceptance test |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 🔴 **AGPL-3.0** (34,860 B) | **96,186** | 2026-12-25 | Encodes 2026 labelling rules as **typed config** (`src/config/ai-regulations.ts`) |
+
+### 🔴 A correction to this KB's most important infrastructure row
+
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) — the reference implementation of
+the entire provenance plane — is **dual-licensed MIT *or* Apache-2.0**, with the Apache half carrying
+the **express patent grant**. Its GitHub badge reads **`NOASSERTION`**. 🥇 **An organisation that
+filters candidate dependencies by licence badge excludes the single most important permissive
+repository on this plane.** Second consecutive pass in which `Pattern 414` — *collect every licence
+filename, never the first* — changes a published row.
+
 ## 2026-12-25 (pass 144) — 🥇🥇🥇 **the infrastructure of this plane is a REGISTERED XMP NAMESPACE, and the two biggest regimes on Earth have produced zero interoperable implementations between them**
 
 This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.

@@ -12776,3 +12776,113 @@ implementing it and are not listed as implementers.** No row is padding.
 (Apache-2.0, 9,142 B, 203★) all reference `GB 45438` in documentation and **write none of the seven
 keys**. 🔴 **`144-P2` is answered by the implementers, not by these: a citation of the identifier is
 not an implementation of the field, and this pass can now tell the two apart by reading paths.**
+
+---
+
+## Pass 145 (2026-12-25) — the Annex E READER is BUILT, and the plane's two biggest "open source" agents turn out to be licensed against the studio's own business model
+
+**Channel, declared before the numbers (`145-R1`, inheriting `143-R1`/`144-R1`):** existence by
+`git ls-remote`; stars/push by `search/repositories` with a `repo:` qualifier; licence **by bytes**
+from `raw.githubusercontent.com`, **every** spelling collected and never the first (`Pattern 414`),
+22 spellings × 2 branches, classified by **grant verb** with whitespace normalised before matching.
+**26 repositories probed; 25 verified present, 1 GONE.** Every `search/code` probe carried
+`-repo:gmilano/media-kb`.
+
+### 🥇🥇🥇 The execution: `Pattern 415` steps 1–4 are no longer specified-and-not-executed
+
+`compose/code/p145-annexe-reader/` ships a **189-line** reader (`aigc_reader.py`) that finds the
+seven Annex E keys in **all four containers**, a 77-line single-shape writer, and a round-trip
+acceptance test that **PASSES**. The 34-pass fleet execution debt (`G66-7`) is **not** discharged —
+this still runs against fixtures this KB generated — but for the first time the artefact exists and
+the test is runnable by anyone who clones the repo.
+
+| Container | Reader path | Library that supplies it | Result |
+|---|---|---|---|
+| PNG `iTXt` (`XML:com.adobe.xmp`) | `read_png` | **PIL** (`Image.info`) | ✅ 7/7 keys |
+| JPEG `APP1` | `read_jpeg` | **none** — hand-written segment walk | ✅ 7/7 keys |
+| ISO-BMFF top-level `AIGC` box | `read_isobmff` | **none** — hand-written box chain | ✅ 7/7 keys |
+| `ffmpeg` format tags (Chinese keys) | `read_ffmpeg` | **ffprobe** | ⚠️ container-dependent — see below |
+
+### 🥇🥇🥇 The finding: the fourth shape CANNOT CARRY THE FIELD IN MP4, and it fails SILENTLY
+
+Pass 144 catalogued `ffmpeg -metadata` under Chinese-language keys as one of the five shapes found in
+the wild (`xixihhhh/clipforge`, `AiyaFun/beacon`). **Measured this pass in
+`compose/code/p145-annexe-reader/silent_drop.py`, across four containers:**
+
+| Container | `ffmpeg` exit | `生成标识` in tags | `AIGC` in tags | `生成标识` in container **BYTES** |
+|---|---|---|---|---|
+| **MP4** | **0** | ❌ | ❌ | **0** |
+| **MOV** | **0** | ❌ | ❌ | **0** |
+| MKV | 0 | ✅ | ✅ | 1 |
+| WebM | 0 | ✅ | ✅ | 1 |
+
+🔴 **The mov/mp4 muxer silently discards arbitrary metadata keys.** The Chinese-language Annex E
+keys and a bare `AIGC` key **never reach an MP4 or MOV at all** — zero occurrences in the container
+bytes — and **ffmpeg still exits 0**. Only the standard tag vocabulary survives there. **MP4 and MOV
+are the dominant delivery containers in this industry**, so an implementation that writes the field
+this way produces a file that claims compliance and carries nothing, with no error to catch in CI.
+🥇 **The only MP4-safe `ffmpeg` channel is to ride the JSON in a standard key (`comment`)**, which
+the writer now does — and which no implementation in pass 144's census does.
+
+### 🥇🥇 Two of this plane's biggest "open source" agents are licensed against multi-tenant service
+
+Both carry GitHub badge **`NOASSERTION`**, and both place a **commercial restriction above** the
+permissive text. Neither is usable as the base of a hosted client platform.
+
+| Repo | ★ | Badge | What the bytes say | Studio verdict |
+|---|---|---|---|---|
+| [langgenius/dify](https://github.com/langgenius/dify) | **163,708** | `NOASSERTION` | **"modified Apache 2.0"** (1,801 B — does **not** contain the Apache text, only cites it). **Multi-tenant operation barred** without a commercial licence; frontend LOGO/copyright may not be removed | ⛔ **Disqualified for a multi-tenant client platform** |
+| [zerone-agents/agent-hub](https://github.com/zerone-agents/agent-hub) | 4 | `NOASSERTION` | Full **unmodified Apache-2.0 text in Part II** (18,055 B) **subject to Part I additional conditions**: no hosted service to third parties, no embedding in a commercial offering, without a commercial licence | ⛔ **Not permissive** |
+
+🥇 **`zerone-agents` publishes a sibling pair with two different licences**: `agent-hub` carries the
+rider, while [`zerone-agents/agent-runtime`](https://github.com/zerone-agents/agent-runtime) is
+**genuine MIT (1,063 B)**. **`Pattern 417` is now measured, not asserted — a shared organisation
+predicts nothing about a sibling's licence.**
+
+### 🔴 A correction this pass made to a row it was about to write
+
+A secondary listicle named `calesthio/OpenMontage` as **MIT, 26.5k★** and `block/goose` as a
+general agent. Measured:
+
+| As published by the source | What `ls-remote` said | What the canonical repo actually is |
+|---|---|---|
+| `calesthio/OpenMontage`, **MIT**, 26.5k★ | **EXISTS** | [`OpenMontageInc/OpenMontage`](https://github.com/OpenMontageInc/OpenMontage) — **AGPL-3.0 (34,523 B)**, **91,025★** |
+| `block/goose` | **EXISTS** | [`aaif-goose/goose`](https://github.com/aaif-goose/goose) — **Apache-2.0 (11,341 B)**, **58,230★** |
+| `NousResearch/Hermes`, "MIT" | **GONE** | does not exist — **a 404 is not a finding** |
+
+🥇 **`git ls-remote` returned a HEAD hash for BOTH non-canonical paths**, because GitHub serves
+renamed and transferred repositories at their old address. **Existence is not identity** (`145-R3`):
+a row verified by `ls-remote` alone can carry the wrong owner — and in this case the wrong
+**licence**, AGPL-3.0 where the source said MIT, which is the difference between usable and
+disqualifying.
+
+### Table, pass 145 — the Annex E implementers, re-verified
+
+| Repo | Licence (bytes, by grant verb) | ★ | Push | Role on this plane |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B, patent grant ✅) | 1,310 | 2026-12-24 | 🥇 The writer. All seven keys + the envelope rule |
+| [zerone-agents/agent-runtime](https://github.com/zerone-agents/agent-runtime) | **MIT** (1,063 B) | 2 | 2026-11-17 | The typed schema; `Label` as `"1"\|"2"\|"3"` |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT (1,083 B) OR Apache-2.0 (11,335 B, patent ✅)** — badge `NOASSERTION` | 470 | 2026-12-24 | The C2PA reference implementation |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT (1,083 B) OR Apache-2.0 (11,335 B, patent ✅)** — badge publishes **half** | 114 | 2026-12-22 | Python binding; the practical integration point |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0** (11,946 B, patent ✅) | 6,856 | 2026-12-24 | The inverse tool — read it as the acceptance test |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,761 | 2026-12-25 | Writes the duty via `ffmpeg -metadata` — the shape that fails in MP4 |
+| [AiyaFun/beacon](https://github.com/AiyaFun/beacon) | 🔴 **AGPL-3.0** (34,523 B — byte-identical count to clipforge) | 101 | 2026-12-13 | Read for shape only |
+| [3078024889/lingxi-quantum](https://github.com/3078024889/lingxi-quantum) | ⛔ **no licence file** (22 spellings × 2 branches) | 2 | 2026-12-25 | Writes all seven keys correctly — **reimplement, do not copy** |
+| [rsfree/qwen2api](https://github.com/rsfree/qwen2api) | ⛔ **no licence file** (22 spellings × 2 branches) | 10 | 2026-11-20 | Documents the strip path — **read, do not vendor** |
+
+### The India plane (`144-G1`) — first census, by the rule's own vocabulary
+
+| Repo | Licence (bytes) | ★ | Push | What it actually is |
+|---|---|---|---|---|
+| [muhammedsayeedurrahman/ai-authenticity-checker](https://github.com/muhammedsayeedurrahman/ai-authenticity-checker) | **MIT** (1,068 B) | 4 | 2026-12-09 | 🥇 The only **permissive** repo reached that names the Indian duty in **code** (`core/cyber_complaint.py`), not only in prose |
+| [nachi065/AI-Security-Wiki](https://github.com/nachi065/AI-Security-Wiki) | ⚠️ **CC-BY-SA-4.0** (20,138 B) | 9 | 2026-12-25 | A documentation corpus — `17_India_AI_Compliance/`. **Share-alike: cite, do not absorb** |
+| [EthicalML/awesome-artificial-intelligence-regulation](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) | **MIT** (1,074 B) | 1,485 | 2026-12-19 | Index, not implementation |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 🔴 **AGPL-3.0** (34,860 B) | 96,186 | 2026-12-25 | Carries the rule in `src/config/ai-regulations.ts` — the **most-starred** repo that encodes it, and the least usable |
+| [nawaaaaaAaar/ai-watch-india](https://github.com/nawaaaaaAaar/ai-watch-india) | ⛔ **no licence file** | 1 | 2026-10-06 | Dossiers named `sgi-label.md` — the rule's vocabulary, compressed |
+| [Sankeerth28/NyayaSahayak](https://github.com/Sankeerth28/NyayaSahayak) | ⛔ **no licence file** | 0 | 2026-04-22 | `app/middleware.py` — names the duty in a code path |
+| [HarshScatterPie/dubly](https://github.com/HarshScatterPie/dubly) | ⛔ **no licence file** | 0 | 2026-12-16 | `docs/AI-LABELLING.md` |
+| [Suzzanpatel/Ai-Governance-Atlas](https://github.com/Suzzanpatel/Ai-Governance-Atlas) | ⛔ **no licence file** | 0 | 2026-11-26 | Prose only |
+
+🔴 **`144-G1` is now a measured gap, not an empty one.** India's duty is **in force** and the
+implementation layer is **four unlicensed repositories, one share-alike corpus, one AGPL monitor and
+exactly one permissive repo with 4 stars.** **That is the opportunity, stated as a number.**

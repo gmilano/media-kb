@@ -7435,3 +7435,40 @@ does not rediscover it as a base.
 re-census that layer** — the shelf forbade a new craft tier for a fourth pass — and therefore
 **does not refresh the finding**. It stands as pass 141 left it: **build the record on ChurchCRM,
 not on a 0★ production suite.**
+
+---
+
+## Pass 145 (2026-12-25) — the customisable bases, and the first one this KB must now un-recommend
+
+**Scope of this pass:** the platforms a studio would put an AI labelling / provenance layer *on top
+of*, re-verified by licence bytes rather than by badge or by reputation.
+
+| Platform | Licence (verified by bytes) | ★ | What it is | Customisable with AI on top? |
+|---|---|---|---|---|
+| [langgenius/dify](https://github.com/langgenius/dify) | ⛔ **"modified Apache 2.0" + commercial rider** (1,801 B) | 163,708 | LLM app / agent development platform — the most-deployed base of its kind | 🔴 **NO for the studio's core model.** Multi-tenant operation requires a commercial licence from the producer. A single-tenant, per-client deployment is permitted; **a hosted multi-client platform is not** |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | **Apache-2.0** (11,341 B, patent ✅) | 58,230 | Extensible agent runtime | ✅ **Yes** — the permissive substitute for the row above |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **MIT** (1,134 B) | 86,785 | Multi-step research/creation harness | ✅ Yes |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **Apache-2.0** (10,763 B, patent ✅) | 113,753 | Generative video/frame studio | ✅ Yes |
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | **Apache-2.0** (11,357 B, patent ✅) | 2,186 | Editorial interchange | ✅ Yes — the integration seam for an export-path duty |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** | 470 | Provenance core | ✅ Yes — **take the Apache half for the patent grant** |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** (34,523 B) | 91,025 | AI video generation studio | ⚠️ Self-hosted internal use only; **network copyleft reaches a hosted service** |
+
+### 🥇🥇 The un-recommendation, stated plainly
+
+This KB's compose patterns have treated a **"platform + AI layer"** base as a licence-neutral choice.
+**It is not.** The single most popular base on this plane — **163,708★** — carries a rider that bars
+**precisely** the deployment shape Globant AI Studios sells: *one hosted platform, many client
+tenants*. The restriction is not in the badge (`NOASSERTION`), not in the SPDX id, and not in any
+roundup that lists the project as "Apache-2.0". **It is in the first 300 bytes of `LICENSE`.**
+
+**The rule this yields for every vertical row in this file, going forward:** a platform is only a
+"customisable base" for studio work once someone has read its `LICENSE` **for additional conditions**,
+not merely identified its licence family. The screen is in
+`compose/code/p145-annexe-reader/licence_law10.py`; the cheapest pre-screen is **badge
+`NOASSERTION`**, which fired on **2 of 2** riders measured this pass.
+
+### 🔴 Gap carried: `141-G3`, sixth pass unrefreshed
+
+**No permissive production-planning platform** has been found for this industry in six passes.
+Nothing on this plane changes that, and this pass did not probe for it. **Stated, not silently
+dropped.**

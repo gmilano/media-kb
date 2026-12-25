@@ -1,0 +1,207 @@
+{
+  "fields_written": {
+    "Label": "1",
+    "ContentProducer": "GLOBANT-AISTUDIOS-MEDIA-0001",
+    "ProduceID": "P-2026-12-25-000001",
+    "ReservedCode1": "",
+    "ContentPropagator": "GLOBANT-AISTUDIOS-DIST-0002",
+    "PropagateID": "D-2026-12-25-000001",
+    "ReservedCode2": ""
+  },
+  "results": {
+    "A_png_itxt": {
+      "path": "/tmp/annexe_dnehb362/out.png",
+      "present": true,
+      "containers": [
+        "png_itxt"
+      ],
+      "fields": {
+        "Label": "1",
+        "ContentProducer": "GLOBANT-AISTUDIOS-MEDIA-0001",
+        "ProduceID": "P-2026-12-25-000001",
+        "ReservedCode1": "",
+        "ContentPropagator": "GLOBANT-AISTUDIOS-DIST-0002",
+        "PropagateID": "D-2026-12-25-000001",
+        "ReservedCode2": ""
+      },
+      "label": "1",
+      "label_in_domain": true,
+      "producer_half": [
+        "ContentProducer",
+        "ProduceID",
+        "ReservedCode1"
+      ],
+      "propagator_half": [
+        "ContentPropagator",
+        "PropagateID",
+        "ReservedCode2"
+      ],
+      "complete_seven": true,
+      "double_wrapped": false,
+      "missing": []
+    },
+    "B_jpeg_app1": {
+      "path": "/tmp/annexe_dnehb362/out.jpg",
+      "present": true,
+      "containers": [
+        "jpeg_app1"
+      ],
+      "fields": {
+        "Label": "1",
+        "ContentProducer": "GLOBANT-AISTUDIOS-MEDIA-0001",
+        "ProduceID": "P-2026-12-25-000001",
+        "ReservedCode1": "",
+        "ContentPropagator": "GLOBANT-AISTUDIOS-DIST-0002",
+        "PropagateID": "D-2026-12-25-000001",
+        "ReservedCode2": ""
+      },
+      "label": "1",
+      "label_in_domain": true,
+      "producer_half": [
+        "ContentProducer",
+        "ProduceID",
+        "ReservedCode1"
+      ],
+      "propagator_half": [
+        "ContentPropagator",
+        "PropagateID",
+        "ReservedCode2"
+      ],
+      "complete_seven": true,
+      "double_wrapped": false,
+      "missing": []
+    },
+    "C_isobmff_box": {
+      "path": "/tmp/annexe_dnehb362/out_box.mp4",
+      "present": true,
+      "containers": [
+        "png_itxt:ERROR:UnidentifiedImageError",
+        "isobmff_box"
+      ],
+      "fields": {
+        "Label": "1",
+        "ContentProducer": "GLOBANT-AISTUDIOS-MEDIA-0001",
+        "ProduceID": "P-2026-12-25-000001",
+        "ReservedCode1": "",
+        "ContentPropagator": "GLOBANT-AISTUDIOS-DIST-0002",
+        "PropagateID": "D-2026-12-25-000001",
+        "ReservedCode2": ""
+      },
+      "label": "1",
+      "label_in_domain": true,
+      "producer_half": [
+        "ContentProducer",
+        "ProduceID",
+        "ReservedCode1"
+      ],
+      "propagator_half": [
+        "ContentPropagator",
+        "PropagateID",
+        "ReservedCode2"
+      ],
+      "complete_seven": true,
+      "double_wrapped": false,
+      "missing": []
+    },
+    "D_ffmpeg_tags_mp4": {
+      "path": "/tmp/annexe_dnehb362/out_tags.mp4",
+      "present": true,
+      "containers": [
+        "png_itxt:ERROR:UnidentifiedImageError",
+        "ffmpeg_tags"
+      ],
+      "fields": {
+        "Label": "1",
+        "ContentProducer": "GLOBANT-AISTUDIOS-MEDIA-0001",
+        "ProduceID": "P-2026-12-25-000001",
+        "ReservedCode1": "",
+        "ContentPropagator": "GLOBANT-AISTUDIOS-DIST-0002",
+        "PropagateID": "D-2026-12-25-000001",
+        "ReservedCode2": ""
+      },
+      "label": "1",
+      "label_in_domain": true,
+      "producer_half": [
+        "ContentProducer",
+        "ProduceID",
+        "ReservedCode1"
+      ],
+      "propagator_half": [
+        "ContentPropagator",
+        "PropagateID",
+        "ReservedCode2"
+      ],
+      "complete_seven": true,
+      "double_wrapped": false,
+      "missing": []
+    },
+    "D2_ffmpeg_tags_mkv": {
+      "path": "/tmp/annexe_dnehb362/out_tags.mkv",
+      "present": true,
+      "containers": [
+        "png_itxt:ERROR:UnidentifiedImageError",
+        "ffmpeg_tags"
+      ],
+      "fields": {
+        "Label": "1",
+        "ContentProducer": "GLOBANT-AISTUDIOS-MEDIA-0001",
+        "ProduceID": "P-2026-12-25-000001",
+        "ReservedCode1": "",
+        "ContentPropagator": "GLOBANT-AISTUDIOS-DIST-0002",
+        "PropagateID": "D-2026-12-25-000001",
+        "ReservedCode2": ""
+      },
+      "label": "1",
+      "label_in_domain": true,
+      "producer_half": [
+        "ContentProducer",
+        "ProduceID",
+        "ReservedCode1"
+      ],
+      "propagator_half": [
+        "ContentPropagator",
+        "PropagateID",
+        "ReservedCode2"
+      ],
+      "complete_seven": true,
+      "double_wrapped": false,
+      "missing": []
+    },
+    "E_stripped_png": {
+      "path": "/tmp/annexe_dnehb362/stripped.png",
+      "present": false,
+      "containers": [],
+      "fields": {},
+      "label": null,
+      "label_in_domain": null,
+      "producer_half": [],
+      "propagator_half": [],
+      "complete_seven": false,
+      "double_wrapped": false,
+      "missing": [
+        "Label",
+        "ContentProducer",
+        "ProduceID",
+        "ReservedCode1",
+        "ContentPropagator",
+        "PropagateID",
+        "ReservedCode2"
+      ]
+    }
+  },
+  "P1b_probe": {
+    "ffprobe_tags_on_box_file": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavf60.16.101"
+    },
+    "ffprobe_sees_AIGC_box": false
+  },
+  "P1a_pil_on_box": {
+    "PIL_cannot_open_mp4": "UnidentifiedImageError"
+  },
+  "P5_strip_fails_closed": true
+}
+
+ACCEPTANCE: PASS

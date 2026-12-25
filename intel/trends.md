@@ -17109,3 +17109,240 @@ confirmed: the file is the RACE, the repository is the RECORD.** Published from 
 pass took **`#321`–`#330`** and writes **330** to the field in the knowledge that it will probably be
 clobbered again. 🔴 **`noise_series_next` belongs to other runners and was NOT touched — sixteenth
 consecutive pass.**
+
+---
+
+## Pass 145 (2026-12-25) — the execution pass: what the build taught that the census could not
+
+### Trend 548 (`#331`) — 🥇🥇🥇 **the industry's two main delivery containers cannot carry the field through the write path the field's own implementers use, and the failure is silent**
+
+Pass 144 catalogued `ffmpeg -metadata` under Chinese-language keys as one of five shapes found in
+real code. Pass 145 **ran it**. Measured in `compose/code/p145-annexe-reader/silent_drop.py` across
+four containers, writing `生成标识` and a bare `AIGC` tag:
+
+| Container | `ffmpeg` exit | key in tags | key in container **BYTES** |
+|---|---|---|---|
+| **MP4** | **0** | ❌ | **0** |
+| **MOV** | **0** | ❌ | **0** |
+| MKV | 0 | ✅ | 1 |
+| WebM | 0 | ✅ | 1 |
+
+🔴 **The mov/mp4 muxer discards arbitrary metadata keys and reports success.** The bytes are not in
+the file. **MP4 and MOV are what this industry delivers in**, so an export path built on the
+documented shape ships files that claim compliance and carry nothing — **with a zero exit code, so
+nothing in CI catches it.** The field *can* live in ISO-BMFF (as a top-level box, or as XMP), but
+**not that way**. 🥇 **One-line client test: `grep -c` the key in the container bytes.** The
+MP4-safe `ffmpeg` channel is a **standard** key (`comment`) carrying the JSON — which no
+implementation in pass 144's census uses.
+
+### Trend 549 (`#332`) — 🥇🥇 **`NOASSERTION` is not "no licence": it is the cheapest rider detector available, and it inverts last pass's conclusion**
+
+Pass 144 concluded that **bytes beat the badge**. Pass 145 finds the badge carrying information the
+bytes alone do not surface:
+
+| Repo | ★ | Badge | Bytes | Rider? |
+|---|---|---|---|---|
+| `langgenius/dify` | **163,708** | `NOASSERTION` | 1,801 B, no Apache text at all | ⛔ **YES** — multi-tenant barred |
+| `zerone-agents/agent-hub` | 4 | `NOASSERTION` | 18,055 B, **full** unmodified Apache text | ⛔ **YES** — Part I conditions |
+| `contentauth/c2pa-rs` | 470 | `NOASSERTION` | dual MIT **or** Apache-2.0 | ✅ no — clean dual |
+
+**3 `NOASSERTION` repos → 2 riders + 1 dual-permissive.** 🥇 **The badge is a SCREEN, not a verdict:
+GitHub says `NOASSERTION` whenever its classifier cannot match a canonical template, which happens
+for riders, for dual-licensing and for custom preambles alike.** Used as a *pre-screen* it is free
+and it fired on **2 of 2** riders. Used as a *verdict* it would have deleted the single most
+important permissive repository on this plane.
+
+### Trend 550 (`#333`) — 🥇🥇 **`145-R2`: a grant verb is NECESSARY and NOT SUFFICIENT — a file can contain all of Apache-2.0 and not be Apache-licensed**
+
+`Pattern 412` (pass 144) prescribed classification by **grant verb**, explicitly discarding byte
+count. `zerone-agents/agent-hub` contains the **complete, unmodified Apache-2.0 text** — reproduced
+in its *Part II* — and is **not Apache-licensed**, because *Part I* rides above it: *"Neither part
+grants any rights on its own."* The rider bars hosted service to third parties and embedding in a
+commercial offering.
+
+🔴 **The grant-verb test cannot see a rider, and the byte count — the signal `Pattern 412` said to
+ignore — was the only cheap flag** (18,055 B vs canonical 11,357 = **+6,698**). The corrected
+instrument (`licence_law10.py`) classifies by verb **then** gates on rider language and excess over
+canonical size: **2 flags, 1 true rider, 1 benign** (`wiltodelta/remove-ai-watermarks`, +589 B of
+duplicated APPENDIX boilerplate). **Fifth consecutive pass in which the instrument inherited from the
+previous pass broke in the hand.**
+
+### Trend 551 (`#334`) — 🥇 **the rider is an ECOSYSTEM PATTERN, and it targets the studio's business model by name**
+
+This is not a quirk of two small repos. Both measured riders bar the **same thing**: operating the
+software as a **multi-tenant or hosted service for third parties** without a commercial licence —
+and `dify`'s names the tenant concept explicitly (*"one tenant corresponds to one workspace"*). A
+third-party roundup independently flags the same construction on further AI-agent projects, warning
+that *"two of the best-known 'open source' agents now use source-available licenses."* 🥇 **The
+restriction is written against precisely the deployment shape Globant AI Studios sells: one hosted
+platform, many client tenants.** It is invisible in the SPDX id, invisible in the badge, and absent
+from every roundup that lists these projects as "Apache-2.0". **It is in the first 300 bytes of
+`LICENSE`.**
+
+### Trend 552 (`#335`) — 🔴 **`145-R3`: `ls-remote` proves existence, not identity — and this KB verifies rows with `ls-remote`**
+
+`git ls-remote --exit-code https://github.com/<path> HEAD` **succeeded for two paths whose canonical
+owner is someone else**, because GitHub serves renamed and transferred repositories at their old
+address:
+
+| Published path | `ls-remote` | Canonical repo | Licence published | Licence **measured** |
+|---|---|---|---|---|
+| `calesthio/OpenMontage` | **EXISTS** | `OpenMontageInc/OpenMontage` (**91,025★**) | "MIT, 26.5k★" | 🔴 **AGPL-3.0** (34,523 B) |
+| `block/goose` | **EXISTS** | `aaif-goose/goose` (**58,230★**) | — | Apache-2.0 (11,341 B) |
+
+🥇 **In the first case the secondary source was wrong about the licence, the owner AND the star
+count — and `ls-remote`, this KB's existence channel, confirmed the wrong path as present.** AGPL-3.0
+where the source said MIT is the difference between usable and disqualifying. **To claim an owner,
+the `repo:` qualifier on `search/repositories` must return it.** A third path,
+`NousResearch/Hermes`, named by the same class of source as an MIT agent "teams are running in
+production", **does not exist at all.**
+
+### Trend 553 (`#336`) — the reader costs 189 lines, and exactly one container needs hand-written parsing
+
+`Pattern 415` step 4 is executed. **189 lines** for all four shapes; the writer is 77.
+
+| Shape | Library | Hand-written lines |
+|---|---|---|
+| PNG `iTXt` XMP | **PIL** | 0 |
+| JPEG `APP1` XMP | — | ~20 |
+| **ISO-BMFF top-level `AIGC` box** | **none** | ~30 |
+| `ffmpeg` format tags | **ffprobe** | 0 |
+
+**`ffprobe -show_format` does not expose an unrecognised top-level box at all** — format-level *tags*
+are a different thing from a sibling of `moov` — and **PIL cannot open an MP4**. 🥇 **The box walker
+is the irreducible part, and it is a length+fourcc chain anyone can write.** ⇒ **The
+interoperability problem on this plane is a CONVENTION problem, not a tooling problem**, with one
+exception: the MP4 silent drop (`#331`), which is a real tooling constraint.
+
+### Trend 554 (`#337`) — 🥇 **suspension costs 0 tables and 1 column, because pass 143 already paid for it by accident**
+
+`144-G2` is closed. Measured in `compose/code/p145-suspension/build_suspension.py` against the real
+ChurchCRM-derived schema: **0 new tables, 1 new column** (`vrev_Kind`), and the verdict set goes
+**four → five** (`VALID` / `SUSPENDED` / `REVOKED` / `TAMPERED` / `STALE`). Status stays **derived**;
+no status column was added, consistent with pass 143.
+
+🥇 **A reinstatement is a ROW, not an un-revoke.** The repeating group pass 143 chose for an unrelated
+reason — partial, supersedable withdrawals — **already carried reversibility for free**; the only
+thing missing was which *kind* of event each row was. And SQLite **accepted** `ALTER TABLE … ADD
+COLUMN … CHECK(…)`, so no table rebuild was needed. **`SUSPENDED` does not collapse into `VALID`:**
+a suspended consent is not valid now but may become valid, which is a different operational answer
+from both `VALID` and `REVOKED`.
+
+### Trend 555 (`#338`) — 🥇🥇 **the law stopped being the gap: the duty is in force in ALL FOUR regions, and the sealed prediction that said otherwise is refuted twice over**
+
+Sealed `P7` predicted India would be the **only** jurisdiction pairing a duty with a clock, and that
+**LATAM would have none in force**. Both halves **refuted**:
+
+- **Two clocks, of different kinds.** India: a **takedown** clock (**3 h**; 2 h for intimate
+  deepfakes), in force **2026-02-20** (G.S.R. 120(E)). Brazil: a **publication window** — no newly
+  created or altered AI electoral content from **72 h before** voting until **24 h after** (TSE
+  Resolution 23,755/2026).
+- **LATAM has three instruments in force**, not bills: TSE Resolution 23,755/2026, **Decree
+  12,976/2026** (AI-generated intimate content prohibited) and **Decree 12,975/2026** (legal
+  representative and seat in Brazil).
+
+🥇 **A build that treats "the clock" as one configurable number gets both wrong** — one is a deadline
+after a notice, the other is a blackout window around an event. 🔴 **And the regional inversion of
+this plane: LATAM is the one region with a duty in force and NO machine-readable requirement.**
+Brazil regulates *publication and conduct*; a provenance-metadata product sold there is sold against
+**platform liability and an electoral window**, not against a labelling standard. **Sixth
+consecutive pass of this KB in which the refuted line produces the headline.**
+
+### Trend 556 (`#339`) — the MIT byte formula is a test of the TEMPLATE, not of the licence: 4/6
+
+healthcare's `3052-R6` (`MIT bytes == 1057 + len(holder)`) re-measured on this pass's corpus:
+**4 matches** — `Zerone` (6 → 1,063), `ab-rar-6024` (11 → 1,068), `Alejandro Saucedo` (17 → 1,074),
+`ArtCraft Team and the ArtCraft contributors` (43 → 1,100) — and **2 misses, both explained**:
+`contentauth` writes **`© Copyright 2020 Adobe. All rights reserved.`** (+26) and `bytedance` adds a
+non-template suffix (+41). 🥇 **It holds exactly while the notice is the canonical GitHub template
+line and breaks the moment a legal team has touched the file — which is precisely the file you most
+want to read.** 🔴 **And the first apparent miss was this pass's own extractor**, whose regex required
+`Copyright (c)` and returned an empty holder for the `©` form: **the instrument manufactured the
+anomaly before the data did** — a direct reproduction of healthcare `3052-R3`'s lesson in a different
+measurement.
+
+### Trend 557 (`#340`) — India's implementation layer, counted: **one permissive repository with four stars**
+
+`144-G1` is closed as a **measured** gap. Probed by the rule's own vocabulary
+(`"synthetically generated information"` = **525** hits, `"G.S.R. 120(E)"` = **247**), with
+`-repo:gmilano/media-kb` on every probe and paths classified per healthcare `3052-R2`:
+
+| Licence state | Count | Repos |
+|---|---|---|
+| ⛔ **no licence file** (22 spellings × 2 branches) | **4** | `ai-watch-india`, `NyayaSahayak`, `dubly`, `Ai-Governance-Atlas` |
+| ⚠️ share-alike | 1 | `AI-Security-Wiki` (CC-BY-SA-4.0) |
+| 🔴 network copyleft | 1 | `worldmonitor` (AGPL-3.0, **96,186★**) |
+| ✅ **permissive** | **1** | `ai-authenticity-checker` (**MIT, 4★**) |
+
+🥇 **The duty is in force, it forbids platforms from letting users strip the label — making
+stripper-resistance a contractual requirement — and the entire permissive implementation layer is
+one repository with four stars.** 🔴 **The captor check ran first and justified itself: bare `SGI`
+returns 5,986 hits with 0 of the top 20 about synthetic content** (Silicon Graphics STL, IRIX,
+geometry processing). **Added to the unusable-token list.** The sealed sub-prediction that the
+spelled-out phrase would return **< 500** is **refuted by 25** — 525 — though its purpose held: the
+count is small enough to read.
+
+### Trend 558 (`#341`) — **`rotation.json`'s media counter reads STALE for the FOURTEENTH consecutive pass**
+
+The field `noise_series_by_industry.media` read **198** at seal time. The local maximum read out of
+these content files was **`#330`** — **132 behind**. Corrections written by passes 138 (→283), 139
+(→288), 140 (→295), 141 (→302), 142 (→310), 143 (→320) and 144 (→330) have **all** been clobbered by
+other industries' runners. **Settled policy, unchanged and now fourteenth-pass confirmed: the file is
+the RACE, the repository is the RECORD.** Published from `max(local)+1`; this pass took **`#331`–
+`#341`** and writes **341** to the field knowing it will probably be clobbered again. 🔴
+**`noise_series_next` belongs to other runners and was NOT touched — seventeenth consecutive pass.**
+
+---
+
+## Nominations for pass 146 (media reads its own first)
+
+1. 🥇🥇🥇 **READ AN ASSET THIS KB DID NOT WRITE (`145-G4`, and the real `G66-7`).** The reader works;
+   its fixtures are its own, so *correct* currently means *self-consistent*. **Prediction to seal: a
+   third-party asset carrying the Annex E field is reachable — as a test fixture inside one of the
+   five implementer repos, not as a published conformance suite — and when read it DISAGREES with
+   this KB's writer on at least one of {envelope, `Label` value, key casing}.** Falsifier: no such
+   asset is reachable in any of the five, in which case the field has **no observable instance** in
+   open source and that is the finding.
+2. 🥇🥇 **THE MP4 QUESTION THE SILENT DROP RAISES.** If the `ffmpeg -metadata` shape cannot work in
+   MP4, **what do `clipforge` (1,761★) and `beacon` actually produce?** **Prediction to seal: at
+   least one of the two writes the duty only into containers where it survives, or writes it and
+   loses it — and neither documents the boundary.** Cheap: read their export path. 🔴 **This decides
+   whether pass 144's census described compliance or described a bug.**
+3. 🥇🥇 **AUDIT THIS KB'S OWN VERTICAL AND COMPOSE ROWS FOR RIDERS (`145-R2`).** `Pattern 412` has
+   been this KB's licence law for two passes and it cannot see a rider. **Prediction to seal: ≥ 2
+   further repositories already cited in `verticals/solutions.md` or `compose/patterns.md` carry
+   additional conditions above a permissive text, and ≥ 1 of them is recommended as a BASE.**
+   Falsifier: zero, which would make `dify`/`agent-hub` a local finding rather than a systemic one.
+   **Pre-screen on badge `NOASSERTION` — free, and 2 for 2 this pass.**
+4. 🥇 **CLOSE `145-G2` (India's gazette).** Everything this KB publishes on India is secondary
+   commentary that **disagrees with itself** on the takedown deadline. `www.meity.gov.in` is NO_DNS —
+   but healthcare `3052-R7` is the standing lesson: **a primary text unreachable by HTTP may be
+   reachable as a MIRROR inside an open-source repo.** **Prediction to seal: `search/code` on
+   `"G.S.R. 120(E)"` (247 hits) contains at least one verbatim mirror of the rule text**, verified
+   act by act and marked as primary-text-in-secondary-container.
+5. **Carried, unresolved:** `145-G1`/`144-G6` (standard's text unread, 3 passes), `145-G3` (April
+   2026 Indian draft unconfirmed), `144-G3`, `144-G4` (**Japan, 4 passes**), `144-G5` (POPIA s.11,
+   3 passes), `142-G7` (**`PL 2338/2023`, 5 passes**), `142-G9`, `141-G3` (**6 passes**),
+   **Africa/Middle East not probed this pass (shelf debt 5)**, and **`G66-7` at 35 passes**.
+6. **Unusable-token list — this pass's additions first:** 🥇 **bare `SGI`** (5,986 hits; 0/20 about
+   synthetic content — Silicon Graphics STL, IRIX, geometry processing); 🥇 **`git ls-remote` as an
+   IDENTITY check** (`145-R3` — it follows rename redirects); 🥇 **a secondary roundup's star count
+   or licence** (wrong on 3 of 3 checked: licence, owner and stars); **a grant verb ALONE as a
+   permissiveness test** (`145-R2`); plus all carried: `标识` alone (5,300,224), the **first** licence
+   filename as identity (`Pattern 414`), a shared **organisation** as a sibling-licence predictor
+   (`Pattern 417`, now measured false), `"GB 45438"` as a count, `revoke`/`revocation`/`withdraw`
+   scoped to any repo with a login, `"revoked_at" + "consent"`, `"consent_revocation"`, licence
+   **byte count** as identity (`Pattern 412`), `content credentials` as a census query, `c2pa` sorted
+   by stars, `search/repositories` as an organisation census, `call sheet`, `extras` in Spanish,
+   `production management film`, `background actor`, `supporting artist`, `voucher`, `avail`,
+   `casting`, `crowd simulation` qualified, `awk IGNORECASE` under `mawk`.
+   **`WebFetch` remains RETIRED as an environment limit. 🥇 `curl -sI` is NO LONGER on this list:
+   `raw.githubusercontent.com` served every licence probe this pass** — the pass-141 finding that the
+   403s were a **DNS allowlist**, not a broken verifier, is confirmed for a fifth pass.
+   🔴 **NO_DNS, probed or carried this pass:** `openstd.samr.gov.cn`, `std.samr.gov.cn`,
+   `www.meity.gov.in`, `eur-lex.europa.eu` (**43rd pass**), `c2pa.org`, `spec.c2pa.org`,
+   `www.cac.gov.cn`, `www.sagaftra.org`, `github.com` over HTTP (**403 at the proxy — `ls-remote`
+   works, `curl -L` does not**).
+7. **Noise series from the LOCAL counter: took `#331`–`#341` (Trends 548–558)** from local maximum
+   `#330`. **`rotation.json`'s `media` field read 198 — 132 behind, FOURTEENTH consecutive stale
+   reading.** Corrected to **341** at close; `noise_series_next` **NOT** touched.

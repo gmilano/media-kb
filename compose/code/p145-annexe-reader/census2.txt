@@ -1,0 +1,5 @@
+langgenius/dify
+aaif-goose/goose
+bytedance/deer-flow
+OpenMontageInc/OpenMontage
+heygen-com/hyperframes

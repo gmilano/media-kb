@@ -21036,3 +21036,163 @@ a numbered recipe top to bottom sees a caution at step 1 and **reasonably infers
 **Acceptance criterion:** no repository from the licence-absence list appears in any `Pattern` step
 without a marker in that step. ✅ **EXECUTED** — `Pattern 32` step 3 marked; 24 of 24 audited, 1
 defect found, 1 fixed.
+
+---
+
+## Pattern 418 — Read the Annex E field in FOUR containers with one 189-line module, and never trust a write you have not read back
+
+**Why it sells.** China's **GB 45438-2025** is still the only AI-content obligation with a
+machine-checkable field, and India's **IT Amendment Rules 2026** now add a *permanent provenance
+metadata* duty with a **3-hour** takedown clock. A client needs to answer one question per asset:
+**is the field there, and does it say the right thing?** `Pattern 415` specified the writer. This is
+the reader, and it is **built**: `compose/code/p145-annexe-reader/`.
+
+**Wiring.**
+
+1. **Take the reader.** `aigc_reader.py` (**189 lines**, this repo, no dependencies beyond `PIL` and
+   `ffprobe`). One entry point — `read(path)` — returning `present`, `containers`, `fields`,
+   `label_in_domain`, `producer_half`, `propagator_half`, `complete_seven`, `double_wrapped`,
+   `missing`. It looks in **all four** shapes:
+   - **PNG `iTXt`** keyword `XML:com.adobe.xmp` — via `PIL`, 0 hand-written lines.
+   - **JPEG `APP1`** — hand-written segment walk (~20 lines); `PIL.getxmp()` needs `defusedxml`, so
+     do not depend on it.
+   - **ISO-BMFF top-level `AIGC` box** — hand-written length+fourcc chain (~30 lines). ⛔ **Neither
+     `PIL` nor `ffprobe` can reach this**: `ffprobe -show_format` reports format-level *tags*, which
+     is a different thing from an unrecognised sibling of `moov`, and `PIL` cannot open an MP4.
+   - **`ffmpeg` format tags** — via `ffprobe`, including the Chinese-language key names.
+2. **Write ONE shape** — `aigc_writer.py` (77 lines) writes the seven keys as attributes on a single
+   `<TC260:AIGC/>` element under `xmlns:TC260="http://www.tc260.org.cn/ns/AIGC/1.0/"`, **not**
+   double-wrapped (OneBox's envelope rule). Both party halves are populated: a propagator-blind
+   writer is the defect pass 144 measured across every partial implementation.
+3. ⛔ **NEVER write the field into MP4 or MOV with `ffmpeg -metadata` under a non-standard key.**
+   Measured in `silent_drop.py`: the **mov/mp4 muxer discards arbitrary tag keys and exits 0** — the
+   bytes never reach the file. **MKV and WebM preserve them.** For ISO-BMFF either (a) write a
+   **top-level `AIGC` box**, (b) write **XMP**, or (c) ride the JSON in a **standard** key
+   (`comment`), which the writer now does.
+4. **Gate the export on a read-back, not on an exit code.** `ffmpeg` returning 0 is not evidence.
+   The acceptance test is `roundtrip_test.py`: write → read all four → **strip** → assert absent.
+   It **PASSES**, and the strip path **fails closed**.
+5. **Reconcile `Label` and write the decision down.** `zerone-agents/agent-runtime` types it
+   `"1"|"2"|"3"`; `wangzhishou/OneBox` fixes `"1"`. The reader reports `label_in_domain` against the
+   three-value domain rather than assuming either. ⛔ **A boolean `Label` gets two of three values
+   wrong.** `145-G4`: no third-party conformance fixture has been reached, so this remains the
+   **best available** reading and not an authoritative one.
+
+**Acceptance criterion.** One asset round-trips through writer and reader in all four containers;
+`Label` semantics are stated in writing; **both** halves populated; the stripper test fails closed;
+and **for every container, the key is verified present in the container BYTES** (`grep -c`), not
+merely accepted by the muxer. 🔴 **`145-G1`: the standard's own text is still unread
+(`openstd.samr.gov.cn` NO_DNS, 3 passes) — the seven key names are corroborated from three
+independent implementations, which is evidence, not authority.**
+
+---
+
+## Pattern 419 — Screen a candidate dependency for a RIDER before you screen it for a licence family
+
+**Why it sells.** It prevents the single most expensive mistake available on this plane: building a
+client's multi-tenant platform on a base whose licence **bars multi-tenant platforms**. Measured on
+two repos this pass, one of them with **163,708 stars**.
+
+**Wiring.**
+
+1. **Pre-screen on the badge — free.** Pull `license.spdx_id` from `search/repositories` with a
+   `repo:` qualifier. **`NOASSERTION` means GitHub's classifier could not match a canonical
+   template.** That happens for riders, for dual-licensing and for custom preambles. It fired on
+   **2 of 2** riders measured this pass. ⛔ **It is a screen, not a verdict** —
+   `contentauth/c2pa-rs` also reads `NOASSERTION` and is clean dual MIT-or-Apache-2.0.
+2. **Collect EVERY licence filename, never the first** (`Pattern 414`): 22 spellings × both default
+   branches. `fetch_licence_v2.sh` in `compose/code/p145-annexe-reader/` is the corrected probe — the
+   pass-144 version stopped at the first 200 and published half of every dual licence.
+3. **Classify by grant verb** (`Pattern 412`), **whitespace-normalised first** — the GitHub template
+   breaks `to deal in the Software` across column 76, so a line-wise `grep` returns **0 on canonical
+   MIT** (healthcare `3052-R4`).
+4. 🥇 **Then gate on the rider, because step 3 cannot see it (`145-R2`).** `licence_law10.py` tests
+   for (a) rider language — *additional conditions*, *Part I*, *commercial license from*, *may not
+   use … to provide a hosted service*, *Neither part grants any rights on its own* — and (b) **excess
+   over the canonical template size**. ⚠️ Treat both as *read this file*, not as a verdict: on this
+   pass's corpus the size gate produced **2 flags, 1 true rider and 1 benign** (+589 B of duplicated
+   APPENDIX boilerplate).
+5. **Ask the deployment question explicitly.** The two riders measured bar the **same** thing:
+   operating the software as a **multi-tenant or hosted service for third parties**. The test is not
+   "is this Apache-2.0?" but **"may we run ONE instance for MANY clients?"**
+6. **Resolve the owner before you cite it (`145-R3`).** `git ls-remote` follows GitHub's rename
+   redirect and returns a HEAD hash for a **non-canonical** path. Confirm the owner with the `repo:`
+   qualifier. Two of this pass's candidate rows had the wrong owner, **and one of those had the wrong
+   licence family with it** — AGPL-3.0 published elsewhere as MIT.
+
+**Known-good, verified by bytes this pass** — [`aaif-goose/goose`](https://github.com/aaif-goose/goose)
+(Apache-2.0, 11,341 B, patent grant), [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow)
+(MIT, 1,134 B), [`heygen-com/hyperframes`](https://github.com/heygen-com/hyperframes) (Apache-2.0,
+10,763 B, patent grant), [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (**MIT or
+Apache-2.0** — **take the Apache half for the patent grant**).
+⛔ **Rider, do not use as a base:** [`langgenius/dify`](https://github.com/langgenius/dify),
+[`zerone-agents/agent-hub`](https://github.com/zerone-agents/agent-hub).
+
+---
+
+## Pattern 420 — Model consent as EVENTS, and reversibility costs one column
+
+**Why it sells.** A withdrawn-then-re-granted consent is routine — a performer suspends use during a
+dispute and restores it on settlement. Pass 143 shipped irreversible revocation only; **`144-G2` is
+now closed for 1 column and 0 tables** (`compose/code/p145-suspension/`).
+
+**Wiring.**
+
+1. **Keep the repeating group.** Pass 143 made `consent_revocation_vrev` one row per *event* so a
+   withdrawal could be partial and supersedable. 🥇 **That decision already paid for reversibility** —
+   the only thing missing was which *kind* of event each row was.
+2. **Add exactly one column:** `vrev_Kind TEXT NOT NULL DEFAULT 'revocation' CHECK (vrev_Kind IN
+   ('revocation','suspension','reinstatement'))`. **SQLite accepts a `CHECK` on an added column**, so
+   no 12-step table rebuild is needed. **0 new tables.**
+3. **A reinstatement is a ROW, not an un-revoke.** Never mutate the withdrawal record — insert a
+   later event. The audit trail is the product (`Pattern 416`).
+4. **Derive status from the LATEST event**, do not store it — `ROW_NUMBER() OVER (PARTITION BY
+   vrev_vasg_ID ORDER BY vrev_RevokedOn DESC, vrev_ID DESC)`. Pass 143 proved the status column is a
+   denormalisation; that still holds with three event kinds.
+5. **Five verdicts, and say which are policy.** `VALID` / `SUSPENDED` / `REVOKED` from the table;
+   `TAMPERED` from the signature check; `STALE` from `max_age`. ⛔ **`SUSPENDED` does not collapse
+   into `VALID`** — it is "not valid now, may become valid", a different operational answer from
+   both. 🔴 **`max_age` remains the only number in this build that no statute supplies**
+   (`Pattern 416`).
+
+**Acceptance criterion.** Three lifecycles — revoked, suspended, suspended-then-reinstated — return
+`REVOKED` / `SUSPENDED` / `VALID` from the derived query with **no status column**, and the column
+count rises by exactly one. **Measured and passing.**
+
+---
+
+## Pattern 421 — Sell the India duty as stripper-resistance, because the rule names the stripper
+
+**Why it sells.** India's **IT Amendment Rules 2026** (**G.S.R. 120(E)**, notified 2026-02-10, in
+force **2026-02-20**) require a prominent label **plus permanent provenance metadata**, and
+**separately bar a platform from permitting users to remove or obscure that labelling**. 🥇 **That
+second clause converts a nice-to-have into a contractual test**: the client must show not only that
+it wrote the label, but that its platform does not let anyone take it off. Takedown runs on a
+**3-hour** clock (**2 h** for intimate deepfakes).
+
+**Wiring.**
+
+1. **Write the field** — `Pattern 418` step 2, with the MP4/MOV constraint from step 3. The duty is
+   *permanent metadata*, so the container boundary in `Trend 548` is a compliance boundary here.
+2. **Build the removal test as a first-class acceptance test, not a unit test.** Reimplement the
+   documented strip path (⛔ `rsfree/qwen2api` has **no licence file** in 22 spellings — **read it,
+   do not vendor it**) and assert the reader reports **absent** afterwards. Then assert your
+   *platform* refuses the same operation through its own API.
+3. **Take the one permissive base that exists.**
+   [`muhammedsayeedurrahman/ai-authenticity-checker`](https://github.com/muhammedsayeedurrahman/ai-authenticity-checker)
+   — **MIT (1,068 B), 4★** — is the only permissively licensed repository reached that names the
+   Indian duty in a **code path** rather than in prose. ⚠️ At 4 stars it is a **reference, not a
+   dependency**: read it and reimplement.
+4. ⛔ **Do not link** [`koala73/worldmonitor`](https://github.com/koala73/worldmonitor) (**AGPL-3.0**,
+   96,186★) even though it has the best structured rule data on the plane (`src/config/ai-regulations.ts`)
+   — **read the shape, write your own table**. ⚠️ **Cite, do not absorb**
+   [`nachi065/AI-Security-Wiki`](https://github.com/nachi065/AI-Security-Wiki) (**CC-BY-SA-4.0**,
+   20,138 B): share-alike reaches derived documentation.
+5. 🔴 **State the evidence limit to the client in writing (`145-G2`).** Everything this KB holds on
+   India is **secondary commentary**, and the sources **disagree** on the takedown deadline
+   (36 h → 3 h, versus "as little as 3 hours"). `www.meity.gov.in` is **NO_DNS** from this
+   environment. **Quote the gazette number and tell the client the text has not been read.**
+
+**Acceptance criterion.** The asset carries label **and** metadata; the platform API refuses label
+removal and that refusal is tested; the takedown path is instrumented against a **3-hour** budget;
+and the compliance memo cites **G.S.R. 120(E)** with the unread-text caveat stated.

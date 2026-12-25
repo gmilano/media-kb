@@ -9,6 +9,42 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 145) — 🥇🥇🥇 **the two most-starred "open source" agents on this plane are licensed against multi-tenant service, and both hide it behind `NOASSERTION`**
+
+**Census channel, declared before the numbers** (`145-R1`): `repos/{owner}/{repo}` is scoped to this
+session's attached repositories and was **not used** — it returned empty for every unattached repo
+probed, confirming `143-R1` for a third pass. Existence by `ls-remote`, stars/push by
+`search/repositories` with a `repo:` qualifier, licence **by bytes** (22 spellings × 2 branches,
+**every** filename collected, classified by grant verb). **26 probed, 25 verified, 1 GONE.**
+
+### What moved on this plane
+
+| Repo | Licence (grant verb, bytes) | ★ | Push | Movement |
+|---|---|---|---|---|
+| [langgenius/dify](https://github.com/langgenius/dify) | ⛔ **"modified Apache 2.0" + rider** (1,801 B) | **163,708** | 2026-12-25 | 🥇 **New, and the warning of the pass.** Multi-tenant operation **barred** without a commercial licence. Badge: `NOASSERTION` |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **Apache-2.0** (10,763 B, patent ✅) | **113,753** | 2026-12-25 | 🥇 New. The largest **genuinely permissive** generative-media agent reached this pass |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** (34,523 B) | **91,025** | — | New — **and published elsewhere as "MIT, 26.5k★"**. Both the licence and the star count were wrong |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **MIT** (1,134 B) | **86,785** | 2026-12-25 | New. Permissive, active, general-purpose harness |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | **Apache-2.0** (11,341 B, patent ✅) | **58,230** | — | New — reached only after a **rename** was resolved; published elsewhere as `block/goose` |
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B, patent ✅) | 1,310 | 2026-12-24 | Held. Still the only permissive writer of all seven Annex E keys |
+| [zerone-agents/agent-hub](https://github.com/zerone-agents/agent-hub) | ⛔ **Apache text + Part I rider** (18,055 B) | 4 | 2026-11-17 | 🔴 **Reclassified.** Pass 144 had the sibling; this is not permissive |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (34,523 B) | 1,761 | 2026-12-25 | Held. **Its write path is now known to fail in MP4** |
+
+### 🥇 The rider is a PATTERN, not a one-off
+
+Two repositories measured this pass place a **commercial restriction above a permissive text**, and a
+third-party roundup independently flags the same construction on further projects. **Both measured
+cases carry badge `NOASSERTION`** — so GitHub's own classifier is the cheapest rider screen there is,
+which **inverts** pass 144's conclusion that the bytes beat the badge. It is a screen and not a
+verdict: [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) also reads `NOASSERTION`
+and is **clean dual MIT-or-Apache-2.0**. **3 `NOASSERTION` repos → 2 riders + 1 dual-permissive.**
+
+### 🔴 The gone row
+
+`NousResearch/Hermes`, named by a secondary source as an MIT agent "teams are running in
+production", **does not exist** — `ls-remote --exit-code` fails. It is recorded here so no later pass
+re-censuses it.
+
 ## 2026-12-25 (pass 144) — 🥇🥇🥇 **the seven Annex E keys are recovered from Apache-2.0 code, and the five repositories that implement them write five different things**
 
 **Census channel, declared before the numbers** (`144-R1`, inheriting `143-R1`): `repos/{owner}/{repo}`

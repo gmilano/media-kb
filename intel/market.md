@@ -30436,3 +30436,153 @@ continents**, which retires the "four-region coincidence" reading of it.
   single-channel), `141-G3` (no permissive production-planning platform, **fourth pass unrefreshed**),
   and 🔴 **`G66-7`, the execution debt — now discharged for a fourth consecutive pass**: this pass
   shipped a running HTTP status service with four distinguishable verdicts.
+
+---
+
+## Opportunities by region — pass 145 (2026-12-25): the AI-labelling **implementation** plane, **the first plane in this KB where the duty is in force in all four regions and the blocking constraint is a container, not a statute**
+
+**What changed since pass 144.** Pass 144 measured the *rules* and found two regimes failing in
+opposite directions. Pass 145 **built the reader** and measured the *implementation layer*. The
+headline inverts the usual shape of this KB: **the law is no longer the gap.** Every region below
+has an instrument in force. What does not exist anywhere is a correct write path — and in the
+industry's two dominant delivery containers, the most widely copied write path **silently writes
+nothing** (`agents/top.md`, `repos/trending.md`).
+
+### 🥇🥇🥇 The structural finding that places every region
+
+| | Instrument in force | Carries a **clock**? | Demands **machine-readable** provenance? | Open-source implementation layer |
+|---|---|---|---|---|
+| **North America** | ✅ state-level, not federal | ❌ | ✅ (CA, WA, UT data provenance) | permissive, strong (C2PA core) |
+| **EMEA** | ✅ EU AI Act Art. 50 | ❌ | ⚠️ "machine-readable" required, **no standard named** | permissive, strong |
+| **APAC** | ✅ CN / KR / IN | ✅ **India, 3 h** | ✅ CN (7 exact keys), IN (permanent metadata) | **mostly AGPL or unlicensed** |
+| **LATAM** | ✅ **Brazil, by decree + electoral resolution** | ✅ **Brazil, 72 h / 24 h window** | ❌ | **effectively none** |
+
+🥇 **Two regions carry a clock, not one** — which **refutes this pass's own sealed prediction P7.**
+India's is a *takedown* clock (3 h; 2 h for intimate deepfakes). Brazil's is a *publication window*
+(no newly created or altered AI electoral content from **72 h before** voting until **24 h after**).
+**They are different instruments doing different work, and a build that treats "the clock" as one
+configurable number will get both wrong.**
+
+### North America
+
+**Regulation.** No binding federal standard. The layer is **state law plus a pending federal bill**:
+
+| Jurisdiction | Instrument | Status |
+|---|---|---|
+| **California** | **AI Transparency Act (SB 942)**, as amended by **AB 853** — latent + manifest disclosure, platform-side provenance display | Operative date **deferred to 2026-08-02**; **capture-device** obligation from **2028-01-01** |
+| **Washington** | Data-provenance requirements mirroring California and Utah | Effective **2027-02-01** |
+| **New York** | Synthetic-performer disclosure in advertising | In force — **USD 1,000** first offence, **USD 5,000** subsequent |
+| **Tennessee** | **ELVIS Act**, incl. election-content provenance | In force |
+| **Federal** | House bill (April 2026) — digital fingerprinting + provenance metadata, FTC enforcement; **COPIED Act (S. 1396)** | **Pending.** A 2023 executive order on provenance was rescinded |
+
+**Industry layer is ahead of the statute here, and it is the commercial opening:** the **IAB AI
+Transparency Disclosure Framework (August 2026)** specifies machine-readable metadata alongside
+AI-involved ad assets **built on C2PA Content Credentials**, and tells advertisers to follow
+whichever binding rule is stricter. The **4As** runs a content-provenance working group.
+
+**Opportunity.** 🥇 **The strictest-rule resolver.** A North American client faces CA (2026-08),
+WA/UT (2027-02), NY, TN, a possible federal floor, the EU from abroad, and the IAB framework
+contractually — **with different trigger dates and different disclosure forms**. The deliverable is
+a **rules engine over `koala73/worldmonitor`'s shape** (read it — AGPL-3.0, do not link) emitting a
+per-asset disclosure plan, wired to the **permissive** C2PA core
+([`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs), **MIT or Apache-2.0** — take the
+Apache half for the patent grant). **This is the only region where the private framework is the
+near-term buyer and the statute is the backstop.**
+
+### EMEA
+
+**Regulation.** **EU AI Act Article 50 has applied since 2026-08-02.** Four transparency
+obligations; for media the operative one is **deepfake disclosure**, and critically **the duty sits
+on the *deployer*, not only the provider** — Art. 50(4) carries two distinct deployer obligations,
+and extends to some AI-generated **public-interest text**. Where a deepfake sits inside an *evidently
+artistic, creative, satirical or fictional* work the duty is **reduced to disclosing the existence**
+of generated content in an appropriate way. The Commission's guidance sets **three cumulative
+criteria** for a deepfake, including high similarity to the simulated subject. Soft law:
+**guidelines on transparency obligations** plus a **Code of Practice on Transparency of AI-generated
+Content** — non-adherents must demonstrate "equivalently adequate" compliance by other means.
+
+🔴 **The EU requires machine-readable marking and names no standard.** Pass 144 called this the
+EU half of the opposite-failure pair; pass 145 confirms it is unchanged and is now the **largest
+single engineering ambiguity on the plane**.
+
+**Opportunity.** 🥇 **The deployer-side disclosure layer, and the artistic-exemption classifier.**
+Two concrete builds: (1) because the duty binds deployers, **every EMEA broadcaster, agency and
+platform that merely *publishes* third-party AI content is in scope** — this is a far larger
+addressable set than the model providers, and almost none of them have a technical compliance
+artefact; (2) the **artistic/satirical reduced-disclosure boundary** is a classification problem with
+legal consequences and no reference implementation. **Pair the Code of Practice as the written
+specification with the C2PA core as the mechanism, and make the "equivalently adequate means"
+argument the deliverable** — it is a document a client can show a regulator.
+
+### APAC
+
+**Regulation — the densest region, and the only one with exact key names.**
+
+| Jurisdiction | Instrument | Status / detail |
+|---|---|---|
+| **China** | **CAC Labelling Measures + GB 45438-2025** | Labelling rules applied since **September 2025**. **Explicit** labels (text, sound, image) **and implicit** metadata labels. Seven exact metadata keys (`agents/top.md`) |
+| **Korea** | **AI Basic Act** | In force **2026-01-22**, **extraterritorial** to acts affecting the Korean market. Invisible watermark for generative output; **visible** label for realistic deepfakes. Penalties **markedly lighter than the EU's**; MSIT maintains a "minimum regulation" posture |
+| **India** | **IT Amendment Rules 2026** — *synthetically generated information* | Notified **G.S.R. 120(E), 2026-02-10**; **in force 2026-02-20**. Rule 3(3): **prominent label at upload** + **permanent provenance metadata**. Platforms **may not permit users to remove or obscure** the label. Takedown cut **36 h → 3 h** (2 h for intimate deepfakes). An **April 2026 draft** would require visual labels to persist for the **whole duration** — comments closed 2026-05-07, **adoption unconfirmed** |
+
+**Opportunity.** 🥇🥇 **India is the sharpest commercial opening in this KB right now, and it is
+sharp because the implementation layer is empty.** The duty is in force, it is the only one pairing
+*permanent metadata* with a *removal clock*, and it forbids a platform from letting users strip the
+label — which makes the **stripper-resistance test** a contractual requirement rather than an
+engineering nicety. Measured implementation layer (`agents/top.md`): **four unlicensed repositories,
+one CC-BY-SA corpus, one 96,186★ AGPL-3.0 monitor, and exactly one permissive repo with 4 stars.**
+⇒ **Greenfield with a deadline already past.** For China, the opening is narrower and more
+specified: the seven keys are known and a **permissive writer exists**
+([`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox), Apache-2.0) — the work is
+**conformance reading across containers**, which is exactly what this pass built.
+
+🔴 **The region's own tooling is the constraint, not its rules:** the repos that actually write the
+Chinese duty are **AGPL-3.0** (`clipforge`, `beacon`) or **unlicensed** (`lingxi-quantum`).
+
+### LATAM
+
+**Regulation — in force by decree and by electoral resolution, ahead of the framework bill.**
+
+| Jurisdiction | Instrument | Status |
+|---|---|---|
+| **Brazil** | **TSE Resolution 23,755/2026** — deepfakes and synthetic content in electoral propaganda | **In force.** Restricts publication, republication and paid promotion of newly created/altered AI content from **72 h before** voting until **24 h after** |
+| **Brazil** | **Decree 12,976/2026** — prohibits AI generation or alteration of **intimate content** | **In force** |
+| **Brazil** | **Decree 12,975/2026** — application providers must maintain a **legal representative and seat** in Brazil | **In force** |
+| **Brazil** | **PL 2338/2023** (AI framework) | Approved by the **Senate (Dec 2024)**; as of **July 2026** still awaiting a rapporteur's opinion in a Chamber special committee. **`142-G7`: text still unread — fifth pass** |
+| **Brazil** | Bill mandating labelling of AI-generated content | Introduced to the Chamber of Deputies **2026-02-10** |
+| **Mexico** | — | **No AI-specific law.** September 2026: an expert committee announced to set limits; several bills before Congress, **none advanced** |
+| **Chile** | — | **No AI-specific law in force.** Data protection **Ley 21.719 takes effect 2026-12-01** |
+
+🥇 **This refutes the second half of P7 outright.** The sealed prediction said LATAM had "no
+AI-labelling instrument in force — only bills." **Brazil has three in force**, and enforcement is
+**contested in a way that is itself the opportunity**: commentators note the rules put the burden on
+**social-media platforms rather than AI developers**. 🔴 **And LATAM is the one region where the duty
+exists and the machine-readable requirement does not** — Brazil's instruments regulate *publication
+and conduct*, not *metadata*. **A provenance-metadata product sold into Brazil is sold against a
+platform-liability and electoral-window problem, not against a labelling standard.**
+
+**Opportunity.** **The electoral-window compliance clock**, which nothing else in this KB addresses:
+a publication gate that knows the 72 h/24 h boundary, the asset's AI provenance, and whether it was
+*newly created or altered* — on top of the **legal-representative/seat** duty from Decree
+12,975/2026, which is a hosting and data-residency requirement a studio can actually deliver.
+
+### Africa / Middle East — **NOT probed this pass (shelf debt 5)**
+
+Pass 144 probed this shelf for the first time. **Pass 145 did not probe it at all**, because the
+pass spent its search budget on the execution debt and on India. **This is stated rather than
+omitted: silence here would look exactly like coverage.** `144-G5` (**POPIA s.11 unread**) carries to
+pass 146 at **three passes**.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+| Id | Gap | Passes |
+|---|---|---|
+| `145-G1` | **`GB 45438-2025`'s own text remains unread** — `openstd.samr.gov.cn` and `std.samr.gov.cn` are **NO_DNS**. The seven keys are corroborated only from implementations (now three), never from the standard. Inherits `144-G6` | 3 |
+| `145-G2` | **India's gazette text (G.S.R. 120(E)) unread.** Everything above is secondary commentary — law blogs and compliance vendors — and the sources **disagree** on the takedown deadline (36 h → 3 h vs "as little as 3 h"). `www.meity.gov.in` is **NO_DNS** | 1 |
+| `145-G3` | **The April 2026 Indian draft** (labels persisting for the whole duration) — **adoption unconfirmed**, comments closed 2026-05-07 | 1 |
+| `145-G4` | **No conformance fixture exists anywhere** for Annex E. The reader built this pass is tested only against assets this KB wrote. Until a third-party fixture is reached, *correct* means *self-consistent* | 1 |
+| `144-G3` | No US state likeness statute beyond ELVIS reached; `Pattern 401` unsatisfied on this plane | 3 |
+| `144-G4` | **Japan contested** — fourth pass needing a note; no instrument reached this pass | 4 |
+| `142-G7` | **`PL 2338/2023` text unread** | 5 |
+| `142-G9` | China enforcement counts remain single-channel; a secondary source's **CNY 50 m / 5 % turnover** figure could **not** be confirmed against any official text and is **not** carried as data | 5 |
+| `141-G3` | No permissive production-planning platform | 6 |
+| `G66-7` | **Fleet: nothing deployed against a real third-party system.** Pass 145 ships a runnable reader — **but its fixtures are its own**, so the debt stands | 35 |

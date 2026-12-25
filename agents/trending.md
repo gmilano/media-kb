@@ -9,6 +9,65 @@ updated: 2026-12-25
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-25 (pass 138) — 🥇🥇🥇 **the craft tier four passes called empty turns out to be ONE WORKING SOUND EDITOR with nine permissive repos, the only licensed ADR recorder on Earth is reachable only in Japanese, and this KB is caught having "corrected" a true statement into a false one**
+
+**Plane:** ADR, looping & the re-recorded principal performance — the craft that brings the actor
+back to a microphone. Sealed in `compose/predictions_pass138.md` (`b32dd38`), pushed before the
+first search.
+**This file tracks agents and generative models; the infrastructure movement is in `repos/trending.md`.**
+
+🔴 **There is still no ADR agent, and the floor is lower than any craft plane yet measured.**
+`automated dialogue replacement` on `search/repositories` = **1 repository on Earth** (0★, no
+licence file). `dialogue replacement audio` = **1** (0★, no licence). `ADR recordist` = **0**.
+`lip sync dubbing ADR` = **0**. `EDL ADR report` = **0**. `VocALign synchronisation dialogue` =
+**0** — 🔴 **and VocALign is the tool the craft's own Apache-2.0 specification names for sync
+fitting; on GitHub it exists only as a piracy lure.**
+
+🥇🥇🥇 **But `138-P1` is REFUTED, and the refutation is the pass.** The permissive tier on this
+plane is **nine repositories by one author** — Jamie Hardt (`iluvcapra`), a working sound editor:
+**75★ BSD-3** (`py-ptsl`, the only open client for Pro Tools' scripting API), **45★ MIT**
+(`wavinfo`), **34★ MIT** (`bwavfile`), **31★ MIT** (`pycmx`), **24★ BSD-3**, **11★ MIT**
+(`ptulsconv` — the craft's deliverable, implemented), **9★ Apache-2.0**, **3★ BSD-3**, **3★ BSD-2**.
+**This KB went 137 passes without one row of it.** 📌 **No craft noun reaches a person: `wavinfo`,
+`bwavfile` and `pycmx` ARE the ADR toolchain and they describe file formats.** The route in was one
+hit — `ADR Pro Tools` → `ptulsconv` — and then `user:`. **Recipe in `Pattern 384`; the retroactive
+correction owed to passes 134–137 is stated in `Trend 496`.**
+
+🥇 **`138-P8` HIT — the only permissively licensed ADR *recorder* on Earth answers only to the
+Japanese trade word.** `アフレコ` → **2 repositories**, one of them **`dvyozakura/aviutl2-afreco-rec`
+[MIT]**. The English craft noun returns one unlicensed repo; the Japanese word returns a licensed
+one. **Reproduces healthcare's `3052-R7` on a different industry and a different alphabet.**
+
+🥇 **`138-P2` HIT, and it indicts this KB's own revision.** `Trend 489` (pass 136) "corrected"
+`134-P5`'s claim that `ADR`'s captor was **Architecture Decision Records**, naming **American
+Depositary Receipts** instead. Measured in the channel the claim was published about — top 12 by
+stars of 72,617: **17,692★, 5,814★ and 1,622★ are all Architecture Decision Records. American
+Depositary Receipts does not appear at all.** ✅ **`134-P5` was right; the correction was wrong.
+`138-R6`: a correction is a claim and carries the same burden of proof as the thing it corrects.**
+**Six senses measured at source, including a brand-new one — `uber/ADR` [Apache-2.0] 2,210★, agent
+security.**
+
+🥇 **`138-R2` — the licence tracks the HOST, not the craft: 6/6 permissive where the host publishes
+a scripting SDK (Pro Tools PTSL, AviUtl2), 0/7 everywhere else.** All four REAPER ADR tools found
+(`reaper-adr-cue`, `ReaADRTools`, `bleeeps-runtime`, `lockpost-beta`) have **no licence file at
+all**. 🔴 **The tooling closest to the craft is the tooling Globant cannot touch.** n = 13;
+falsifier stated in `agents/top.md`.
+
+🔴 **`138-P7` REFUTED in its strong form.** Naming the craft's toolchain precisely returned **real
+craft tools, not lures** — pass 137's rule does not generalise from voice models to host-scripting
+tools. **The warez floor is still there** (`Vocalign-Pro-Mac/.github`,
+**`Nuendo-Software/Steinberg-Nuendo` carrying an MIT badge on a pirated-software lure**) but it sits
+on the *generic* query, at 0–1★, not in the top 20 of the precise one.
+
+🔴 **No generative model on this plane is licensed for the thing the plane is about.** The voice
+models this KB catalogues (GPT-SoVITS, OpenVoice, VibeVoice) synthesise; **every regional duty
+measured this pass attaches to a person having performed the line**, which synthesis cannot
+evidence. ✅ **The gap is not a model — it is two enumerated fields on an MIT data model that
+already carries `actor_name`. `Pattern 383`.**
+
+**`noise_series_*` counters in `globant-kb`: `media`'s own field corrected 198 → 283 from the local
+maximum; the global `noise_series_next` DELIBERATELY UNTOUCHED, tenth consecutive pass.**
+
 ## 2026-12-25 (pass 137) — 🥇🥇🥇 **the plane's acceptance test is specified in one Apache-2.0 document and implemented in one MIT CLI that disagree by 20 dB, both were already in this KB, and the craft tier's star ranking is owned by pirated copies of the tools the craft actually uses**
 
 **Plane:** dialogue editing & the M&E / split-track deliverable — the craft that CLEANS production

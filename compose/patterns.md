@@ -19918,3 +19918,118 @@ it was made for. **Four values and one territory field satisfy nine rows of the 
 
 🔴 **Expiry dates, stated: California bites in 7 days; Brazil votes in February 2027; Korea's deferral
 runs out during 2027. This matrix is not a standing fact and must be re-measured next pass.**
+
+---
+
+## Pattern 383 — The ADR consent column: four regions' compliance, added to an MIT data model that already exists
+
+**The plane's flagship, and the smallest flagship this KB has published.** Every duty measured in
+`intel/market.md` pass 138 — California AB 2602/AB 1836, SAG-AFTRA's par-with-human rate, France's
+CNC human-performance funding condition, the EU AI Act Art. 50 disclosure, the Japan Actors Union's
+22 articles, Mexico's express-informed-authorisation regime — asks **one per-line question: did a
+person perform this line, and under what consent?**
+
+**Do not build a platform. Add a column.**
+
+**Components, all verified this pass, licences read from clones:**
+
+| Component | Repo | License | Role |
+|---|---|---|---|
+| ADR cue-sheet model | [iluvcapra/ptulsconv](https://github.com/iluvcapra/ptulsconv) | MIT | `ADRLine` already carries `actor_name`, `character_name`, `character_id`, `prompt`, `reason`, `cue_number`, `start`, `finish`, `effort`, `tv`, `adlib`, `optional`, `time_budget_mins`, `supervisor`, `client`, `requested_by` |
+| Session driver | [iluvcapra/py-ptsl](https://github.com/iluvcapra/py-ptsl) | BSD-3-Clause | Reads/writes the live Pro Tools session via PTSL |
+| Take provenance (read) | [iluvcapra/wavinfo](https://github.com/iluvcapra/wavinfo) | MIT | iXML / BEXT / ADM / uMID out of the recorded take |
+| Take provenance (write) | [iluvcapra/bwavfile](https://github.com/iluvcapra/bwavfile) | MIT | Writes the claim **into the audio file**, not beside it |
+| Cut → cue list | [iluvcapra/pycmx](https://github.com/iluvcapra/pycmx) | MIT (titleless) | CMX 3600 EDL parsing |
+| Craft specification | `Wavefront-Labs/skills-library` :: `skills/creative-arts/film-live-action/film-sound-design/adr-sessions-and-matching-to-production.md` | Apache-2.0 | The gate's acceptance criteria, written by practitioners |
+| Licence gate | `compose/code/p138-adr-gate/licence_law5.py` | this KB | Classifies by grant clause before anything is shipped |
+
+**Wiring:**
+
+1. **Extend `ADRLine` with exactly two fields.** `performance_class`, an enumeration —
+   `performed-by-human | performed-by-human-with-AI-assist | synthesised-with-consent |
+   synthesised-without-consent` — and `consent_ref`, an opaque identifier into the consent register.
+   **Add a third only if the engagement is multi-territory:** `made_for_territory`.
+2. **Add the field the SPECIFICATION requires and the tool omits (`138-R4`):** `production_mic`
+   (boom | lav | both, plus indoor/outdoor and distance). The spec's EQ-matching step depends on it
+   and `ptulsconv` does not carry it. **This is a conformance fix, not a feature.**
+3. **Write the claim into the file, not only the sheet.** `bwavfile` writes iXML; `wavinfo` reads it
+   back. **A cue sheet can be regenerated and lose the column; a BWF payload travels with the
+   take.** Japan's code requires naming the model and the originating performer **on the output** —
+   that duty is only satisfiable in the file.
+4. **Emit the deliverable with `ptulsconv`'s existing PDF paths** — supervisor one-pager, talent
+   sides, line counts — now carrying the consent column. **No new document is invented; the
+   craft's own paperwork becomes the evidence.**
+5. **Gate on the Apache-2.0 spec before delivery:** every cue has `actor_name` or an explicit
+   `synthesised-*` class; no cue has `performance_class` unset; every `synthesised-with-consent`
+   resolves to a live `consent_ref`.
+6. **Run `licence_law5.py` over every dependency's LICENSE, read from a clone.** 🔴 **Not by badge:
+   `Nuendo-Software/Steinberg-Nuendo` carries an MIT badge on a pirated-software lure.**
+
+🔴 **The one thing this pattern does NOT solve:** nothing above proves a performance happened. It
+records a claim and binds it to a named person and a consent instrument. **The duties are
+evidentiary, not forensic, and a client should be told which of the two they are buying.**
+
+## Pattern 384 — Censusing a craft whose tooling belongs to a PERSON, not a population
+
+**Supersedes the search recipe in `Pattern 377`** for any craft where the noun returns a floor.
+`Pattern 377` ended at "the craft has no repositories." **That conclusion was wrong four times
+(`138-R5`).**
+
+1. **Probe the craft noun.** `ADR recordist` → 0. `automated dialogue replacement` → 1. Record it.
+2. **Do NOT conclude.** A near-zero on a craft noun is evidence about the INDEX, not the craft.
+3. **Probe the craft noun + its HOST APPLICATION.** `ADR Pro Tools` → 19. `ADR Reaper` → 5.
+   📌 **A practitioner names the application in the description because that is who the tool is
+   for; they do not name the craft, because everyone who would search for it already knows.**
+4. **Probe the craft's word in the languages where the craft is industrial.** `アフレコ` → 2, one
+   of them MIT. **`doblaje`, `dublagem`, `아프레코` for this plane.**
+5. **Take any ONE on-plane hit and enumerate its author:** `user:<login>`. This is the step that
+   pays. One 11★ repository led to nine on-plane repos, eight of them permissive, 75★ at the top.
+6. **Then, and only then, state the tier.** With the route recorded, so the next pass can tell a
+   measured zero from an unreached one.
+7. **Subtract the floors before counting** (`137`): the warez floor (`Vocalign-Pro-Mac`,
+   `Nuendo-Software/Steinberg-Nuendo`), the Bee Movie floor (`danderfer/Comp_Sci_Sem_2` surfaced on
+   `looping session`), the installer farm, and the agent-harness floor now polluting every query
+   containing the word *loop* or *session*.
+
+## Pattern 385 — Reading a buyer's spec when the buyer's host is unreachable
+
+**Discharges part of `137-G7` and generalises the fleet precedent (healthcare `3052-R7`).**
+
+`WebFetch` is unusable (19th pass) and `curl -sI` returns 403 for everything (19th pass), so
+`backlothelp.netflix.com` cannot be read here. **It does not follow that the spec is unreadable.**
+
+1. **Probe `search/code` for the spec's identifier, not its host.** `netflix-delivery-spec` in an
+   Apache-2.0 practitioner corpus.
+2. **Read the mirror's FRONTMATTER first.** `licence: Apache-2.0`, `status: draft`, `level: sme`,
+   `version: 3`, `updated: 2026-11-17`, and a `sources:` list of two `backlothelp.netflix.com`
+   URLs. 🥇 **The frontmatter is what makes it citable: it declares its own grade.**
+3. **Grade the claim by the CONTAINER, and say so in everything that cites it.** A `status: draft`
+   SME skill mirroring a spec is **secondary-grade**. It named the audio deliverables (5.1/Atmos
+   printmaster + stereo + M&E, 24-bit 48 kHz), dialogue-gated loudness, dialogue lists as a
+   secondary deliverable, and "missing M&E fill" as a QC failure. **All of that is usable for
+   planning and none of it is quotable to a client as Netflix's requirement.**
+4. **Keep the gap open.** `138-G6`: partially discharged, **not closed.**
+5. 🔴 **And check the container for contamination before citing it** — healthcare's `3052-R8`: a
+   declared provenance is not provenance. This mirror's frontmatter is clean and its two source URLs
+   resolve to plausible Netflix article paths; **that is as far as verification went.**
+
+## Pattern 386 — Demote byte arithmetic to a checksum so the instrument fails safely
+
+**The architectural lesson of six consecutive passes of broken licence instruments, stated as a
+recipe rather than as a repair.**
+
+1. **Classify by GRANT CLAUSE, never by byte count, never by badge.** Fold whitespace first
+   (`tr -s '[:space:]' ' '`) — the GitHub template breaks MIT's grant across column 76, and a
+   line-wise `grep` returns a false negative on practically every canonical MIT file
+   (healthcare's `3052-R4`).
+2. **Compute the expected byte count anyway — and treat a mismatch as `READ IT`, never as a
+   verdict.** `pycmx` is MIT, is 33 B off law4's prediction, and law4 said so without denying the
+   grant.
+3. **Extend, never replace.** law5 imports law4 imports law3. No-regression then holds **by
+   construction**; measure it anyway (60 files, 0 disagreements).
+4. **Audit your own catalogue before you audit the world.** law3 called three of this KB's flagship
+   BSD foundations "GRANTS NOTHING" for two passes. **The defect was found only because one plane
+   happened to be BSD.**
+5. **Never publish a byte RANGE as an identity test.** `137-R6` published `MIT = 1,057 B +
+   len(holder)`; a titleless MIT lands **below the floor at zero holder length**. The formula
+   measures the holder's name and the presence of a title. **It is typography, not terms.**

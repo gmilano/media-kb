@@ -29138,3 +29138,199 @@ subjects of the warez-lure repositories that dominate this plane's star-sorted s
   plane where the dialogue stem would make them bite**), `136-G3` (casting market), `135-G2` (UCS 8.2.1
   at source), `133-G2` (SMPTE 258M), **`133-G4` Brazil's federal audiovisual incentive — FIFTH
   consecutive pass**.
+
+---
+
+## Opportunities by region — pass 138 (2026-12-25): the ADR, looping & re-recorded-performance plane, **the first plane in this KB where every region's instrument asks the SAME QUESTION — "did a person perform this line?" — and where the answer is a FIELD that already exists in MIT-licensed code**
+
+Sealed in `compose/predictions_pass138.md` (`b32dd38`), pushed before the first search.
+
+### 🥇🥇🥇 The structural finding that places every region
+
+Pass 137 closed on four regions bound by a **private buyer specification**. Pass 134 closed on four
+bound by **statute because the sound carries a person**. This plane re-records **the person
+herself**, and the instrument converges accordingly: **in all four regions the operative question
+is who performed the line, and in three of the four it is now written down.**
+
+**And the commercially decisive fact is that the answer has a home.** The only open implementation
+of the ADR cue sheet on Earth — `iluvcapra/ptulsconv`, **MIT**, pushed 2026-11-25 — already carries
+an **`actor_name`** field per cue line, alongside `character_name`, `prompt`, `reason` and
+`cue_number`. **Every duty below is a per-line question about a named human, and the per-line record
+with a name in it already exists under a permissive licence.** 🔴 **What it does NOT carry is any
+field distinguishing *performed by a human* from *synthesised*. That is the entire gap on this
+plane, in all four regions, and it is one enumerated field wide — `Pattern 383`.**
+
+### North America
+
+**Instrument: statute + collective agreement, and the statutes are already in force.**
+
+- **California AB 2602** (living performers) and **AB 1836** (deceased performers) — signed
+  2024-09-17, **in force since 2026-01-01**. AB 2602 voids contract terms permitting a digital
+  replica of a performer's voice or likeness **unless the use is reasonably specified and the
+  performer was professionally represented or had counsel**; AB 1836 creates a cause of action for
+  unconsented commercial replicas of deceased personalities in films, TV, video games, audiobooks
+  and sound recordings. 📌 **Both bite exactly where ADR lives: a replacement line is a recreation
+  of a named performer's voice.**
+- 🔴 **Correction to a date this KB has carried:** the "California bites in 7 days" line in
+  `compose/patterns.md` refers to the **California AI Transparency Act's platform obligations
+  (2027-01-01)**, which are **read-side** duties on AI hosting platforms. **The performer statutes
+  are a different instrument and have been in force for nearly a year.** The two must not be
+  conflated in a client brief; `138-G1`.
+- **California SB 1142 (Digital Dignity Act)** requires authorisation for specified AI-based voice
+  replication in commercial audiovisual settings — 🔴 **secondary-sourced from a market-research
+  page; not read at source.**
+- **SAG-AFTRA**, contract ratified **2026-06-04**, requires AI recreations and synthetic
+  performances to be **paid on par with human work** — the wage arbitrage behind automated
+  replacement is removed by agreement rather than by statute.
+
+✅ **Opportunity:** the consent-and-par-rate ledger. **Per ADR cue, not per title** — who performed
+it, under which consent instrument, at which rate class. The region's duties are per-performance
+and the craft's existing artefact is per-cue; **they are the same granularity, which is rare.**
+
+### EMEA
+
+**Instrument: transparency statute + funding condition, and the funding condition is the one with
+teeth on this plane.**
+
+- **EU AI Act Art. 50** transparency duties **began applying 2026-08-02**; systems already on the
+  market have until **2026-12-02** to meet the marking duty — 🔴 **that deadline passed 23 days
+  before this pass and this KB has never read Art. 50 at source (`138-G2`; eur-lex, 44th pass).**
+  The Commission's Code of Practice on transparency of AI-generated content was published **June
+  2026** and assessed as adequate by the Commission and the AI Board in **July 2026**.
+- 🥇 **France, Centre National du Cinéma: public funding restricted to productions where AI
+  *supports* human creators rather than replacing them, including an explicit requirement for
+  HUMAN PERFORMANCE IN DUBBING.** 📌 **This is the only instrument found in any region that reaches
+  the production's budget rather than its contracts or its disclosures — and it is the one a studio
+  feels first.**
+- **Enforcement is already live and performer-led:** in **April 2026, twenty-five French dubbing
+  actors obtained the removal of 47 AI-generated voice models** reproducing their voices without
+  consent or payment, from a US-based platform.
+- One source holds voice biometric data to be **GDPR Art. 9 special-category data** requiring
+  explicit consent — 🔴 **vendor-sourced, legally contestable, flagged not adopted.**
+
+✅ **Opportunity:** the **funding-eligibility** dossier. A French-funded production must be able to
+show a human performed the dub; the evidence is an ADR cue sheet with a performer name and a
+consent reference per line. **Sell the dossier, not the tool.**
+
+### APAC
+
+**Instrument: a 22-article union code plus a Ministry of Justice guideline — and this is the
+region pass 137 recorded as having NO statute.**
+
+- 🥇 **Japan Actors Union (日俳連) guidelines, issued 2026-10-15, 22 articles.** Measured content:
+  AI-generated audio must be **labelled as AI-generated** and must **identify the service or model
+  used and the performer who supplied the original voice**; **blanket contracts covering future
+  uses are prohibited**; compensation is split into **learning/development fees, generative-AI usage
+  fees, advertising usage fees and multilingual usage fees, separate from performance fees**;
+  creating, retaining or using models based on a **deceased** person's voice is generally
+  prohibited. 🥇🥇 **And, squarely on this plane: AI is generally prohibited from replacing
+  performers in Japanese-language audio works involving acting — anime and the dubbing of foreign
+  films and dramas.** The guidelines apply to every stage including **activities carried out
+  outside Japan that target Japanese audiences**.
+- **Ministry of Justice expert panel** broadly approved **draft guidelines on legal protection of
+  voices** in late **July 2026**, published from early **August 2026**; AI-made songs using
+  someone's voice may infringe **even where AI use is disclosed and there is no profit motive**.
+- 🔴 **The union says the reason it had to write 22 articles is that Japan has no comprehensive
+  statutory "right to voice" at all**, and it is lobbying for legislation. **The strongest
+  performer instrument measured in any region this pass sits on the weakest statutory base.**
+- ✅ **`137-G5` is DISCHARGED** — the Japan Actors Union guideline was vendor-sourced in pass 137
+  and is now carried by three independent trade outlets. **`138-G3`: the 22 articles themselves
+  have not been read at source, in Japanese.**
+- 🔴 **Korea: nothing found.** No Korean instrument on AI voice or dubbing surfaced on any query
+  this pass. **This is an informed gap, not coverage (`138-G4`).**
+
+✅ **Opportunity:** the **labelling and model-provenance record**. Japan's code requires naming the
+model and the originating performer on the output — that is a per-asset provenance claim, and it is
+the one duty in any region that cannot be satisfied by consent paperwork alone.
+
+### LATAM
+
+**Instrument: statute, and the vehicle moved mid-passage — which is why the sources disagree.**
+
+- **Mexico.** The reform began in **February 2026** as a proposal to the **Ley Federal del Derecho
+  de Autor**, presented at the President's morning conference on **2026-02-13**; it was ultimately
+  carried as **reforms to the cinema law and the labour law**, approved by the Senate, with Culture
+  Secretary **Claudia Curiel de Icaza** stating that Mexico now recognises **the voice and image of
+  dubbing actors as an integral part of their work**. ✅ **This CONFIRMS `Trend 494`'s reading that
+  the statutory vehicle changed mid-passage, and explains three passes of disagreeing sources.**
+- 🔴 **And it REFINES this KB's own published characterisation.** Pass 137 recorded Art. 29 as
+  *"dubbing of foreign works by NATURAL PERSONS only."* **Measured this pass: it is not a ban.**
+  Any use of a voice or image through technological tools such as AI requires **express and
+  informed authorisation plus clear contractual conditions** — streaming services may still use AI
+  dubbing **with prior consent**. **A consent regime and a prohibition are different products: one
+  sells a ledger, the other sells a casting service. This KB was selling the wrong one.**
+- 🔴 **`138-G5`: the final published text and the Diario Oficial commencement date remain
+  unverified.** `137-G2` carries forward.
+- **Brazil:** PL 2338/2023 arts. 62–65 — **Chamber vote February 2027**. No Brazilian or Argentine
+  dubbing-specific statute found; `137-G6` carries.
+
+✅ **Opportunity, and it is the largest single concentration of the craft on Earth:** per AMELOC,
+**Mexico produces ~65% of Latin-American Spanish dubbing, across ~35 active studios and ~1,500
+working actors.** The product is the **consent ledger** the new regime requires — per actor, per
+title, per use class — and the buyers are 35 identifiable studios in one country, under one statute.
+
+### The market, placed (`138-P9` — SPLIT)
+
+🔴 **The prediction that no estimate exists is REFUTED; the prediction that the honest numbers are a
+RATE and a COUNT holds.** Four 2026-vintage estimates for AI dubbing disagree by **5.5×**:
+
+| Estimate | Scope | Source type |
+|---|---|---|
+| **USD 0.60 bn (2025)**, 29.8% CAGR to 2035 | AI dubbing, **excludes purely human studios** | Astute Analytica |
+| **USD 0.75 bn (2026)** → 2.45 bn by 2031 | AI dubbing **for OTT** | Mordor Intelligence |
+| **USD 1.15 bn (2025)** → 2.56 bn by 2030 | AI dubbing **tools** | The Business Research Company |
+| **USD 4.12 bn (2026)**, 28.5% CAGR | AI dubbing | Marketintelo |
+
+**Every one is a market-research marketing page.** 🔴 **Pass 134 sized this segment "four ways
+within a 1.5× spread." The same segment, re-measured four passes later, spreads 5.5×. The spread
+is not converging; it is widening, and the scopes are not the same market.** ✅ **Use the counts:
+~65% / ~35 studios / ~1,500 actors (Mexico), 27 languages (YouTube auto-dubbing, Feb 2026), 240+
+countries and regions (Amazon's announced AI dubbing). Those are checkable. The dollar figures are
+not.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+- **`138-G1`** — California **SB 1142** not read at source; and the KB's own "California bites in
+  7 days" line needed the correction recorded above.
+- **`138-G2`** — **EU AI Act Art. 50 not read at source. eur-lex: 44th consecutive pass** — and the
+  2026-12-02 marking deadline for pre-existing systems passed **23 days before this pass** unread.
+- **`138-G3`** — The **22 articles** of the Japan Actors Union code not read at source in Japanese;
+  only trade-press summaries.
+- **`138-G4`** — 🔴 **Korea: nothing found on any query.** Pass 137 recorded a Korean deferral
+  running out during 2027; **this pass could not reach the instrument at all.**
+- **`138-G5`** — Mexico's final text and Diario Oficial commencement, **unverified (3rd pass)**.
+- **`138-G6`** — 🔴 **The Netflix spec was read as a DRAFT MIRROR, not at source.** `137-G7` is
+  partially discharged and **not closed**; `backlothelp.netflix.com` remains unfetched.
+  (`WebFetch` unusable, **19th pass**; `curl -sI` unusable as a verifier, **19th pass**.)
+- **Carried:** `136-G1` (Rome Convention / WPPT performer definitions — 🔴 **this was the plane
+  where a re-recorded principal performance would have made them bite, and they went unread for the
+  third pass running**), `136-G3` (casting market), `133-G4` Brazil's federal audiovisual
+  incentive — **sixth consecutive pass**.
+
+## Pass 138 (2026-12-25) — cross-region reading: **four regions, four classes of instrument, ONE question — and the first plane whose answer is a column rather than a document**
+
+| Region | Instrument class | Issuer | In force | Asks "who performed it?" |
+|---|---|---|---|---|
+| **North America** | Statute + collective agreement | Legislature + union | ✅ **2026-01-01** | ✅ explicitly (AB 2602 consent; SAG-AFTRA par rate) |
+| **EMEA** | Transparency statute + **funding condition** | EU + CNC (France) | ✅ **2026-08-02** / live | ✅ CNC requires human performance in dubbing |
+| **APAC (JP)** | **Union code (22 articles)** + ministry guideline | 日俳連 + MoJ | ✅ **2026-10-15** / Aug 2026 | ✅ must **name the performer** on the output |
+| **LATAM (MX)** | Statute (**vehicle changed mid-passage**) | Congress — cinema + labour law | 🔴 commencement unverified | ✅ express informed authorisation per use |
+
+🥇 **Four different classes of instrument — statute, funding condition, union code, labour law — and
+not one of them asks about the FILE.** Pass 133 found four regions bound by one class of instrument;
+pass 137 found four regions whose statutes all *missed* the deliverable by carve-out. **This plane
+inverts both: the instruments are maximally heterogeneous and they converge on a single fact.**
+
+✅ **Which is why the engineering answer is small.** Nine rows of the matrix above are satisfied by
+**one enumerated field on an existing MIT data model**: per ADR cue line, record
+`performed-by-human | performed-by-human-with-AI-assist | synthesised-with-consent |
+synthesised-without-consent`, plus the consent instrument's identifier and the territory the line
+was made for. **`ptulsconv` already carries `actor_name`, `character_name`, `prompt`, `reason` and
+`cue_number` under MIT. The compliance product for four regions is a column, a lookup and a
+signature — not a platform.**
+
+🔴 **Expiry dates, stated: the EU marking deadline for pre-existing systems passed 2026-12-02 and
+was not read here; California's AI Transparency Act platform duties begin 2027-01-01 (7 days);
+Brazil votes February 2027; Japan's union is actively lobbying to convert its code into statute;
+Mexico's commencement is unknown. This matrix is not a standing fact and must be re-measured next
+pass.**

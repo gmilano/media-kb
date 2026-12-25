@@ -7006,3 +7006,66 @@ dub was performed by a person; New York's ad-disclosure carve-out turns on wheth
 was *translation* or *performance*; AS-11 UK DPP needs the M&E track layout declared correctly or the
 accessibility routing breaks on air. **One acceptance gate, and it is the same artefact in all four
 regions — which is exactly what `137-P2` predicted and what the evidence below confirms.**
+
+---
+
+## Pass 138 (2026-12-25) — the ADR plane: the host application IS the vertical platform
+
+Sealed in `compose/predictions_pass138.md` (`b32dd38`).
+
+On this plane the "platform to start from and add an agentic layer on top" is not a web
+application — it is **the DAW the ADR stage runs**. And the procurement shape of that layer is the
+sharpest reproduction yet of this file's standing finding: **the host layer is copyleft, the layer
+that extends the host is permissive.**
+
+### The self-hostable hosts — every one copyleft or unresolved
+
+| Platform | Repo | License | Stars | Last push | Fit for an ADR layer |
+|---|---|---|---|---|---|
+| Ardour | [Ardour/ardour](https://github.com/Ardour/ardour) | **NOASSERTION** (GPL-family) | 5,556 | 2026-12-24 | The only full DAW with a credible post-production feature set that can be self-hosted. 🔴 Copyleft: an ADR layer linked into it inherits the obligation. |
+| Audacity | [audacity/audacity](https://github.com/audacity/audacity) | **NOASSERTION** (GPL-family) | 19,455 | 2026-12-25 | Editor, not a session host. No picture, no timecode-locked multitrack. Wrong tool for ADR. |
+| Tenacity | [tenacityteam/tenacity](https://github.com/tenacityteam/tenacity) | **NOASSERTION** (GPL-family) | 841 | 2026-12-23 | Audacity fork; a mirror of a Codeberg repo that does not take PRs here. Same limits. |
+| ossia score | [ossia/score](https://github.com/ossia/score) | **NOASSERTION** | 2,130 | 2026-12-25 | Interactive sequencer for intermedia art. Adjacent, not post. |
+| Carla | [falkTX/Carla](https://github.com/falkTX/Carla) | **NONE** | 2,226 | 2026-11-12 | Plugin host. 🔴 **No licence file at all** at 2,226★. |
+
+**Not one permissive host. Not one.** 🔴 **This is the fourth consecutive pass to confirm the
+procurement fact this file was built around, and the first to confirm it for the DAW layer
+specifically: M&E has no permissively-licensed turnkey platform, and the ADR plane has no
+permissively-licensed host.**
+
+### The hosts that are NOT open source — and which are the ones the craft actually uses
+
+| Host | Open? | Scripting SDK | On-plane permissive tools found this pass |
+|---|---|---|---|
+| **Avid Pro Tools** | ❌ proprietary | ✅ **PTSL**, published | **5** — `ptulsconv`, `ProTools-Post-Swiss-Knife`, `ptreport`, `ProToolsText`, `py-ptsl` |
+| **AviUtl2** (Japan) | ❌ freeware | ✅ plugin API | **1** — `aviutl2-afreco-rec` |
+| **REAPER** | ❌ proprietary | ✅ ReaScript | **0** — four ADR tools found, **all four with no licence** |
+| Ardour | ✅ GPL-family | ✅ Lua | **0** on-plane |
+
+🥇 **`138-R2`, stated as the procurement rule it is: the question that predicts whether Globant can
+build on a craft's tooling is not "is the craft open source" and not "is the host open source" — it
+is "does the host publish an SDK."** 6/6 permissive where it does, 0/7 where it does not. **The
+most *open* host on this table (Ardour) has zero on-plane tools; the most *closed* one (Pro Tools)
+has five permissive ones.** 🔴 **n = 13, an observation and not a law. Falsifier: a permissively
+licensed REAPER ADR tool, or an unlicensed Pro Tools one.**
+
+### ✅ What to actually start from
+
+**There is no platform to fork on this plane. There is a toolchain to assemble, and it is
+permissive end to end:**
+
+**`iluvcapra/py-ptsl` (BSD-3-Clause)** to drive the session → **`iluvcapra/ptulsconv` (MIT)** to
+emit the ADR cue sheet, talent sides and supervisor pages → **`iluvcapra/wavinfo` (MIT)** +
+**`iluvcapra/bwavfile` (MIT)** to read and write the take's provenance into the file itself →
+**`iluvcapra/pycmx` (MIT)** to turn the cut into the cue list → gated by the **Apache-2.0 craft
+specification** in `Wavefront-Labs/skills-library`. **Nobody's copyleft is inherited, and every
+component was pushed inside the last three months except two, which are flagged stale above.**
+
+🔴 **And what the buyer requires sits one remove away, not at source.** The Netflix delivery spec
+was read this pass **as an Apache-2.0 mirror** (`skills/creative-arts/animation/encode-delivery/
+netflix-delivery-spec.md`, 3,725 B, `status: draft`, `level: sme`), which names 5.1/Atmos
+printmaster + stereo + **M&E** at 24-bit 48 kHz, dialogue-gated loudness, **dialogue lists as a
+secondary deliverable**, and **"missing M&E fill" as a named QC failure**. ✅ **`137-G7` is
+partially discharged after 138 passes — but the mirror cites two `backlothelp.netflix.com` URLs it
+does not reproduce, and a draft SME skill is not the spec. The binding instrument in this KB's
+largest region is still unread at source.**

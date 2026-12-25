@@ -16251,3 +16251,117 @@ across **240+ countries and regions**, beginning with *Maxton Hall* season 3 on 
 **Netflix's German dubbing contracts** reportedly gained a clause permitting recordings to be used to
 **train AI systems** — 🔴 **the training-rights fight on this plane is contractual, not statutory, and
 it is being fought over the DIALOGUE stem specifically.**
+
+---
+
+## Pass 138 (2026-12-25) — the ADR plane
+
+Sealed in `compose/predictions_pass138.md` (`b32dd38`). **Noise series published from
+`max(local maximum read in the files) + 1 = #279`, never from `rotation.json`'s field — see
+Trend 500.**
+
+### Trend 496 (`#279`) — 🥇🥇🥇 **A craft tier this KB called empty four passes running was one PERSON, and `user:` reached in one query what four passes of craft nouns could not**
+
+Passes 134, 135, 136 and 137 each closed with a measured "the craft tier is empty above the noise
+floor," and each was honest about its method. **On the ADR plane the conclusion is false**, and the
+mechanism is a property of the instrument:
+
+- `ADR recordist` → **0 repositories**. `automated dialogue replacement` → **1** (0★, no licence).
+  `dialogue replacement audio` → **1** (0★, no licence). `lip sync dubbing ADR` → **0**.
+  `EDL ADR report` → **0**. **Five craft nouns, two repositories, neither licensed.**
+- `ADR Pro Tools` — the craft noun **plus the application it runs inside** → **19 repositories**,
+  with `iluvcapra/ptulsconv` (**MIT, 11★**) at the top of the on-plane set.
+- `user:iluvcapra` → **20 repositories**, of which **nine are on-plane and eight are permissive**:
+  75★ BSD-3, 45★ MIT, 34★ MIT, 31★ MIT, 24★ BSD-3, 11★ MIT, 9★ Apache-2.0, 3★ BSD-3, 3★ BSD-2.
+
+📌 **`search/repositories` ranks repositories, and a craft tooled by one working practitioner has
+that craft's noun in none of its descriptions.** `wavinfo` does not say ADR. `bwavfile` does not
+say ADR. `pycmx` does not say ADR. **They are the ADR toolchain and they describe file formats.**
+✅ **`138-R5`: when a craft noun returns a near-zero, do not conclude the tier is empty — find ONE
+on-plane repository by any route and then enumerate its AUTHOR. A tier can be a person.**
+🔴 **This retroactively weakens four passes of "the craft tier is empty" findings in this KB. They
+were correctly measured and wrongly generalised, and the correction is owed on all four.**
+
+### Trend 497 (`#280`) — **`ADR` has at least SIX senses at source, and the one this KB most recently published as "the real captor" does not appear at all**
+
+`Trend 489` (`#272`, pass 136) corrected `134-P5`'s claim that `ADR`'s captor was Architecture
+Decision Records, naming **American Depositary Receipts** instead. **Measured in the channel the
+claim was published about — `search/repositories`, top 12 by stars, 72,617 total:**
+
+| Sense | Evidence |
+|---|---|
+| **Architecture Decision Record** | **17,692★** `architecture-decision-record/architecture-decision-record`; **5,814★** `npryce/adr-tools`; **1,622★** `thomvaill/log4brains` |
+| Adreno / Adrenaline (substring) | 5,242★ `K11MCH1/AdrenoToolsDrivers`; 3,726★ `shobrook/adrenaline`; 1,726★ `TheOfficialFloW/Adrenaline` |
+| Ad-blocking rule lists | 3,720★ `Cats-Team/AdRules` |
+| **Agent security (new)** | **2,210★ `uber/ADR` [Apache-2.0]** — "secures enterprise AI agents through observability, security benchmarking" |
+| Active Directory recon | 1,936★ `sense-of-security/ADRecon`; 1,007★ `adrecon/ADRecon` |
+| Action-Domain-Responder | 1,132★ `pmjones/adr` |
+| LoRaWAN Adaptive Data Rate | `skills-library :: lorawan-adr-algorithm.md` |
+| Oracle ADRCI / ARM `adrp` | `skills-library :: alert-log-and-adrci.md`, `adrp-add-pc-relative.md` |
+| **American Depositary Receipts** | 🔴 **ZERO occurrences in the top 12** |
+
+🥇 **`134-P5` was RIGHT and `Trend 489` "corrected" a true statement into a false one.** The
+mechanism is exactly the debt pass 137 pre-registered as `137-R7`: **`Trend 489` measured one
+channel and published a claim about another.** ✅ **`138-R6`: a correction is a claim and takes the
+same burden of proof as the thing it corrects. A KB that revises freely can revise a fact into an
+error, and nothing in its own history will flag it.** 🔴 **Second time in two passes that this KB's
+confident self-correction was the defect.**
+
+### Trend 498 (`#281`) — **The only permissively licensed ADR recorder on Earth is reachable ONLY through the Japanese trade word**
+
+`アフレコ` (*afureko*) on `search/repositories` → **2 repositories**, and one of them is
+**`dvyozakura/aviutl2-afreco-rec` [MIT]** — record while playing back and place on the timeline,
+for AviUtl2. **The English craft noun `automated dialogue replacement` returns one repository on
+Earth and it has no licence; the Japanese word returns a licensed one.**
+✅ **`138-P8` HIT, and it reproduces healthcare's `3052-R7` on a different industry and a different
+alphabet: when the English term returns a floor, the trade word in the craft's own language is a
+different index, not a translation of the same one.** 🔴 **Counter-guard held: `search/code` on
+`アフレコ` reports 3,608 and the top hits include a Japanese-grammar textbook and a Korean
+"Japlish" wiki mirror — `137`'s rule stands, `search/code` discovers and never censuses.**
+
+### Trend 499 (`#282`) — **The craft's specification and the craft's implementation disagree in BOTH directions, and the field the spec needs most is the one the tool omits**
+
+The Apache-2.0 practitioner spec (`skills-library :: adr-sessions-and-matching-to-production.md`,
+`version: 3`, updated 2026-11-17) says the ADR cue sheet carries **six** fields. The MIT
+implementation (`ptulsconv :: adr_entity.py`) carries **five of the six, plus ten the spec never
+names**.
+
+- **Missing from the tool:** *production mic notes (boom or lav, indoor/outdoor, distance)* —
+  🔴 **the reference the spec's own EQ-matching step depends on.**
+- **Absent from the spec:** `priority`, `time_budget_mins`, `supervisor`, `client`, `requested_by`,
+  `effort`, `tv`, `tbw`, `adlib`, `optional` — **a working editor's production-management reality.**
+
+✅ **`138-R4`: `137-R4`'s defaults-vs-spec check generalises from DEFAULTS to FIELDS, and found a
+gap on its first run in that form.** The census item is now three-part — licence, last push,
+**and spec-conformance**. 📌 **And it does not always fire: `py-ptsl`'s `handles_ms = 1000` default
+AGREES with the spec's one-second beep interval, and an agreement is worth recording as plainly as
+a 20 dB gap.**
+
+### Trend 500 (`#283`) — **The licence instrument broke for the sixth pass running, and for the first time it broke SAFELY**
+
+`iluvcapra/pycmx` is MIT by badge, MIT by grant clause, and **1,056 B** — **13 B below the floor**
+of the formula `137-R6` published (`MIT = 1,057 B + len(holder)`). Its `LICENSE` has **no
+`MIT License` title line**; byte 0 is the copyright line, so law3 charges that line twice and the
+base still carries a title block's two newlines. Decomposition against a canonical sibling by the
+same holder: `1068 − 12 − 1 + 1 = 1056`, **EXACT**.
+
+🟢 **But law4 returned class `MIT` and printed `−33 READ IT`.** It did not deny the grant; it asked
+a question. ✅ **`138-R3`: once classification is done by GRANT CLAUSE and byte arithmetic is
+demoted to a CHECKSUM, a defect in the arithmetic costs a read, not a licence.** Five passes running
+this instrument failed in a direction that **destroys** a grant (`135-R1`, `136`, `137-R2`); **this
+is the first pass where the architecture absorbed its own defect.** Repaired in
+`compose/code/p138-adr-gate/licence_law5.py` — **9/9 EXACT on this pass's corpus, 60 inherited
+corpus files re-run, 0 disagreements with law4.**
+
+✅ **And the catalogue was audited BEFORE the world, as pass 137's debt #2 required:** run over this
+KB's own published rows, law5 returns `OpenColorIO` → BSD-3-Clause, `openexr` → BSD-3-Clause and
+`Netflix/vmaf` → **BSD-2-Clause-Patent, express patent grant, stronger than plain BSD** — the three
+rows law3 reported as **"GRANTS NOTHING."** **The rows were always right; the instrument is now
+right too.**
+
+🔴 **Noise-series bookkeeping, seventh consecutive confirmation of `Trend 483`'s mechanism:**
+`rotation.json`'s `noise_series_by_industry.media` read **198** at the start of this pass against a
+local maximum of **`#278`** read out of the files — **80 behind**, because every industry's runner
+serialises the whole file from its own copy. **This pass published `#279`–`#283` from the local
+maximum and corrected the field to `283` at close. `noise_series_next` belongs to other runners and
+was NOT touched — ninth consecutive pass.** **`138-P11` HIT.**

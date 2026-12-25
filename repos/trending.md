@@ -10,6 +10,77 @@ updated: 2026-12-25
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-25 (pass 138) — 🥇🥇🥇 **the licence instrument broke for the sixth pass running and for the FIRST TIME it broke safely, a genuine MIT file is found 13 bytes below the floor this KB published, and the craft's specification and its implementation are caught disagreeing in both directions**
+
+**Plane:** ADR, looping & the re-recorded principal performance. Sealed in
+`compose/predictions_pass138.md` (`b32dd38`), pushed before the first search.
+**Distinct from `agents/trending.md`: this file tracks infrastructure and platform repos.**
+
+**New this week, and the word is doing real work:** `iluvcapra/ptulsconv` and `iluvcapra/py-ptsl`
+were both pushed **2026-11-25**, `iluvcapra/bwavfile` **2026-10-25**, `iluvcapra/wavinfo`
+**2026-10-01** — an entire permissive audio-post toolchain under active maintenance by one working
+practitioner, and **none of it has ever appeared in this KB**. `Wavefront-Labs/skills-library`, the
+Apache-2.0 practitioner corpus pass 136 found at **51,522** files, now stands at **52,598** — **+1,076
+files in two passes** — and it is where this pass read both the ADR craft specification and the
+Netflix delivery-spec mirror.
+
+🥇🥇🥇 **`138-P4` HIT — and the direction of the failure finally changed.** `iluvcapra/pycmx` is MIT
+by badge, MIT by grant clause, and **1,056 B** — **13 B BELOW the floor** of the formula `137-R6`
+published (`MIT = 1,057 B + len(holder)`, minimum 1,057 at zero holder length). Its `LICENSE` has
+**no `MIT License` title line**: byte 0 is the copyright line, so law3 charges that line twice and
+the base still carries a title block's two newlines. Decomposed against a canonical sibling by the
+same holder (`bwavfile`, 1,068 B): **`1068 − 12 − 1 + 1 = 1056`, EXACT.**
+
+🟢 **But law4 returned class `MIT` and printed `−33 READ IT`. It did not deny the grant; it asked a
+question.** ✅ **`138-R3`: once classification is done by GRANT CLAUSE and byte arithmetic is demoted
+to a CHECKSUM, a defect in the arithmetic costs a read, not a licence.** Five consecutive passes
+(`135-R1`, `136`, `137-R2`) this instrument failed in a direction that **destroys** a permissive
+grant. **This is the first pass where the architecture absorbed its own defect.** Repaired in
+`compose/code/p138-adr-gate/licence_law5.py`, which **imports law4 and intercepts only the titleless
+case** — **9/9 EXACT on this pass's corpus; 60 inherited corpus files re-run; 0 disagreements.**
+
+✅ **Pass 137's debt #2 DISCHARGED — the catalogue was audited before the world.** Run over this KB's
+own published rows, law5 returns `OpenColorIO` (1,485 B) → **BSD-3-Clause**, `openexr` (1,501 B) →
+**BSD-3-Clause**, `Netflix/vmaf` (2,833 B) → **BSD-2-Clause-Patent, express patent grant, STRONGER
+than plain BSD** — the three rows law3 reported as **"GRANTS NOTHING."** **The rows were always
+right; the instrument is now right too.**
+
+🥇 **`138-R4` — `137-R4`'s defaults-vs-spec check generalises from DEFAULTS to FIELDS, and fired on
+its first run in that form.** The Apache-2.0 craft spec says the ADR cue sheet carries **six**
+fields; the MIT implementation (`ptulsconv :: adr_entity.py`) carries **five of six plus ten the
+spec never names**. 🔴 **The omitted field is *production mic notes* — the reference the spec's own
+EQ-matching step depends on.** 📌 **And the check does not always fire: `py-ptsl`'s
+`handles_ms = 1000` AGREES with the spec's one-second beep interval. An agreement is worth recording
+as plainly as a 20 dB gap.**
+
+✅ **`138-P6` HIT, and `137-G7` is PARTIALLY discharged after 138 passes.** The Netflix delivery-spec
+mirror **exists** — `skills/creative-arts/animation/encode-delivery/netflix-delivery-spec.md`, 3,725 B,
+Apache-2.0, `status: draft`, `level: sme`, `updated: 2026-11-17`, with two `backlothelp.netflix.com`
+URLs in its `sources:`. It names 5.1/Atmos printmaster + stereo + **M&E** at 24-bit 48 kHz,
+dialogue-gated loudness, **dialogue lists as a secondary deliverable**, and **"missing M&E fill" as
+a named QC failure.** 🔴 **A `status: draft` SME mirror is secondary-grade and is NOT quotable to a
+client as Netflix's requirement. The gap stays open as `138-G6`.** Recipe: `Pattern 385`.
+
+🔴 **A self-caught instrument error, recorded because it is the same class this KB documents.** The
+first probe for the mirror piped `git ls-tree | grep | head -20` and returned no Netflix path —
+alphabetical ordering put `computing-software` first and the truncation hid the one hit in
+`creative-arts`. **`grep -c` on the same tree returned 1.** ✅ **A `head` on a sorted listing is a
+sampling instrument, not a census one — the same confusion `137` named for `search/code`'s
+`total_count`, reproduced locally in my own hand within one pass of reading the warning.**
+
+🔴 **The vertical host layer, measured and unchanged: not one permissive DAW.** Ardour (5,556★),
+Audacity (19,455★), Tenacity (841★) and ossia/score (2,130★) all report **NOASSERTION**; Carla
+(2,226★) has **no licence file at all**. **Fourth consecutive pass confirming M&E has no permissive
+turnkey platform — and the first to confirm it for the DAW layer specifically.**
+
+**Channel limits, stated so they are not re-discovered:** `curl -sI` unusable as a verifier (403 for
+everything, **19th pass**); `WebFetch` unusable (**19th pass**); and 🔴 **new this pass — the
+per-repository REST endpoints (`repos/{o}/{r}/license`, `/contents`) are refused for every repository
+outside this session's authorized set, so a licence CANNOT be fetched by API here and MUST be read
+out of a clone.** ✅ **The transport now enforces this KB's own rule.** **URL verification: 19/19
+decided by `git ls-remote --exit-code` — 18 PRESENT plus `gmilano/adr-looping-kb-control-absent`,
+correctly ABSENT.**
+
 ## 2026-12-25 (pass 137) — 🥇🥇🥇 **this KB's own licence instrument, run over this KB's own catalogue, reports Netflix's VMAF and the Academy's OpenEXR as granting nothing — and the format two regions just standardised on grants no patents at all**
 
 **Plane:** dialogue editing & the M&E / split-track deliverable. Sealed in

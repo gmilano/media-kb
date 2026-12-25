@@ -12220,3 +12220,81 @@ ships **Meta's** notice. The terms are MIT; **who granted them is unresolved.** 
 `search/repositories` = **260 repositories and not one on-plane**; `dialogue editor post production`
 = **2**; `M&E stem` = **3**; `split track delivery audio` = **1**; `DME stem` = **1**.
 **`137-P7` holds for the craft tier: zero craft repositories at ≥10★.**
+
+---
+
+## Pass 138 (2026-12-25) — ADR, looping & the re-recorded principal performance
+
+**Plane:** the craft that brings the actor back to a microphone after the shoot. Sealed in
+`compose/predictions_pass138.md` (`b32dd38`), pushed before the first search.
+**Carve-out:** pass 134 owns the dub stage, 135 foley, 136 walla, 137 the dialogue editor's cleanup
+and the M&E deliverable. This pass owns **ADR proper** — cue sheets, beeps and streamers, the
+recordist's room, and the consent chain attached to **the performer who came back**.
+
+### 🥇🥇🥇 The craft tier was never empty. It is ONE PERSON, and no craft noun reaches a person.
+
+Four consecutive passes (134–137) closed with "the craft tier is empty above the noise floor."
+**On this plane that is false, and the reason it looked true for four passes is a property of the
+channel, not of the craft.** `search/repositories` ranks **repositories** by stars; a craft tooled
+by a single working practitioner has that craft's noun in **none** of its descriptions. The route
+in was one hit — `ADR Pro Tools` → `ptulsconv` (11★) — and then `user:` did the rest.
+
+**Jamie Hardt (`iluvcapra`) is a working sound editor who has published the audio-post toolchain
+as permissive open source, and this KB went 137 passes without one row of it.**
+
+| Agent / tool | Repo | License | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| py-ptsl | [iluvcapra/py-ptsl](https://github.com/iluvcapra/py-ptsl) | BSD-3-Clause | 75 | 2026-11-25 | Native Python interface to the **Pro Tools Scripting Library** (PTSL) RPC API. The programmable door into the DAW the craft actually runs in. |
+| wavinfo | [iluvcapra/wavinfo](https://github.com/iluvcapra/wavinfo) | MIT | 45 | 2026-10-01 | Probe WAVE files for **all** metadata — iXML, BEXT, ADM, uMID. The provenance reader for any recorded take. |
+| bwavfile | [iluvcapra/bwavfile](https://github.com/iluvcapra/bwavfile) | MIT | 34 | 2026-10-25 | Rust Broadcast-WAV / MBWF / RF64 reader-writer. Writes the metadata `wavinfo` reads. |
+| pycmx | [iluvcapra/pycmx](https://github.com/iluvcapra/pycmx) | **MIT (titleless)** | 31 | 2026-09-17 | CMX 3600 EDL parser. 🔴 **Its MIT file is 1,056 B — 13 B BELOW the floor this KB published. See `138-R1`.** |
+| soundobjects_blender_addon | [iluvcapra/soundobjects_blender_addon](https://github.com/iluvcapra/soundobjects_blender_addon) | BSD-3-Clause | 24 | 2022-11-25 | ADM WAV export for Dolby Atmos-compatible immersive mixes, from Blender. 🔴 Unmaintained 4 years. |
+| **ptulsconv** | [iluvcapra/ptulsconv](https://github.com/iluvcapra/ptulsconv) | MIT | 11 | 2026-11-25 | 🥇 **The flagship of this plane.** Reads Pro Tools text exports and emits **PDF ADR reports, talent sides, supervisor one-pagers and JSON**. The only open implementation of the craft's deliverable. |
+| ProToolsText | [iluvcapra/ProToolsText](https://github.com/iluvcapra/ProToolsText) | Apache-2.0 | 9 | 2019-11-01 | Text parser / CSV converter for Avid Pro Tools exports. 🔴 Superseded by `ptulsconv`; listed for licence lineage. |
+| ptreport | [iluvcapra/ptreport](https://github.com/iluvcapra/ptreport) | BSD-3-Clause | 3 | 2023-11-28 | groff/troff reports from Pro Tools sessions. |
+| Timco | [iluvcapra/Timco](https://github.com/iluvcapra/Timco) | BSD-2-Clause | 3 | 2019-06-27 | Timecode presentation and conversion. |
+
+**Every licence above was read out of a clone and classified by GRANT CLAUSE**, never by badge
+(`corpus/` in `compose/code/p138-adr-gate/`). **9 files, 9 EXACT** under `licence_law5.py`.
+🔴 **On this channel a licence cannot be fetched by API at all**: `repos/{o}/{r}/license` is
+refused for every repository outside the session's authorized set. The transport enforces this
+KB's own rule.
+
+### The rest of the on-plane census — and the host, not the craft, predicts the licence
+
+| Tool | Repo | License | Stars | Host | What it does |
+|---|---|---|---|---|---|
+| ProTools-Post-Swiss-Knife | [sebedard-creator/ProTools-Post-Swiss-Knife](https://github.com/sebedard-creator/ProTools-Post-Swiss-Knife) | MIT | 1 | Pro Tools | Audio-post utility: **ADR**, note-taking. 📌 **Already in this KB's pass-134 corpus — catalogued for its licence, never read for its description.** |
+| aviutl2-afreco-rec | [dvyozakura/aviutl2-afreco-rec](https://github.com/dvyozakura/aviutl2-afreco-rec) | MIT | 0 | AviUtl2 (JP) | 🥇 Record while playing back and place on the timeline — **アフレコ録音**. Reachable **only** through the Japanese trade word. |
+| reaper-adr-cue | [tatecarson/reaper-adr-cue](https://github.com/tatecarson/reaper-adr-cue) | **NONE** | 0 | REAPER | A REAPER ADR cueing tool for dialogue rehearsal and recording. |
+| ReaADRTools | [CLStanley/ReaADRTools](https://github.com/CLStanley/ReaADRTools) | **NONE** | 0 | REAPER | Scripts for REAPER focused on ADR capabilities. |
+| bleeeps-runtime | [bleeepsADR/bleeeps-runtime](https://github.com/bleeepsADR/bleeeps-runtime) | **NONE** | 0 | REAPER | AI runtime packages for BLEEEPS, an ADR toolbox for REAPER. |
+| lockpost-beta | [Ilya-audio/lockpost-beta](https://github.com/Ilya-audio/lockpost-beta) | **NONE** | 0 | REAPER | LockPost open beta — **ADR and dubbing**: Studio, Display, REAPER integration. |
+| movieadr | [spullara/movieadr](https://github.com/spullara/movieadr) | **NONE** | 0 | — | Karaoke-style ADR recording app. **The only hit for `automated dialogue replacement` on Earth.** |
+| adr | [gurusawhney/adr](https://github.com/gurusawhney/adr) | **NONE** | 0 | — | Audio dialogue replacement remote workflow. |
+| landfill | [workcolony/landfill](https://github.com/workcolony/landfill) | **NONE** | 0 | — | Pocket TTS ADR companion for macOS. |
+
+🥇 **`138-R2` — licence presence tracks the HOST APPLICATION, not the craft. 6 of 6 permissive
+where the host publishes a scripting SDK (Pro Tools PTSL, AviUtl2 plugin API); 0 of 7 permissive
+everywhere else.** Mechanism offered as a hypothesis, not a finding: a published SDK selects for
+a developer who already distributes software and therefore already thinks about terms, whereas a
+DAW scripted through a folder of loose scripts selects for a practitioner solving today's session.
+🔴 **n = 13 and it is an observation, not a law. Falsifier: a permissively-licensed REAPER ADR
+tool, or an unlicensed Pro Tools one.** **Commercial consequence is immediate and inverts the
+intuition: the ADR tooling that looks closest to the craft — the REAPER scripts the craft actually
+runs — is the tooling Globant cannot touch.**
+
+### What is NOT here, stated because silence looks exactly like coverage
+
+🔴 **There is no ADR agent.** `automated dialogue replacement` on `search/repositories` =
+**1 repository on Earth** (0★, no licence). `dialogue replacement audio` = **1** (0★, no licence).
+`ADR recordist` = **0**. `lip sync dubbing ADR` = **0**. `EDL ADR report` = **0**.
+`VocALign synchronisation dialogue` = **0** — 🔴 **and VocALign is the tool the craft's own
+Apache-2.0 specification names for sync fitting. On GitHub it exists ONLY as a piracy lure
+(`Vocalign-Pro-Mac/.github`).**
+
+🔴 **No generative model on this plane was found that is licensed for the re-recorded principal
+performance.** The voice-cloning models this KB already catalogues (GPT-SoVITS, OpenVoice,
+VibeVoice) are *synthesis* tools; every regional duty measured in `intel/market.md` this pass
+attaches to **a person having performed the line**, which is the one thing a synthesis model
+cannot evidence. **The gap is not a model. It is a FIELD — see `Pattern 383`.**

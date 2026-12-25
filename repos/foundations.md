@@ -13335,3 +13335,77 @@ every star threshold this KB has ever used and is, again, the most complete open
 are an `ffmpeg-skill` repository's unrelated Python scripts, and `"dialogue editing" extension:md`
 reports **653** on similarly loose matches. ✅ **`search/code` is a good INSTRUMENT OF DISCOVERY and a
 bad instrument of CENSUS. Use it to find the artefact; never quote its count.**
+
+---
+
+## Pass 138 (2026-12-25) — the ADR plane: the foundation layer is a PRACTITIONER'S toolchain
+
+Sealed in `compose/predictions_pass138.md` (`b32dd38`). All rows verified this pass by
+`git ls-remote --exit-code` (19/19 decided, 18 PRESENT + 1 known-absent control correctly ABSENT);
+all licences read out of clones and classified by grant clause under `licence_law5.py`.
+
+### The interchange layer this plane actually stands on — all permissive, all one author
+
+These are foundations in the strict sense this file uses: they are **not** AI, they have modest
+star counts, they are on nobody's "top AI repo" list, and **without them an ADR deliverable cannot
+be produced at all**. Full rows with descriptions are in `agents/top.md`.
+
+| Repo | License | Bytes read | Stars | Last push | Why it is foundational |
+|---|---|---|---|---|---|
+| [iluvcapra/py-ptsl](https://github.com/iluvcapra/py-ptsl) | BSD-3-Clause | 1,498 | 75 | 2026-11-25 | The **only open client for Pro Tools' own scripting API**. Everything else on this plane is a file format; this is the running session. |
+| [iluvcapra/wavinfo](https://github.com/iluvcapra/wavinfo) | MIT | 1,073 | 45 | 2026-10-01 | Reads iXML / BEXT / ADM / uMID — **the take's provenance, in the file**. |
+| [iluvcapra/bwavfile](https://github.com/iluvcapra/bwavfile) | MIT | 1,068 | 34 | 2026-10-25 | Writes it. Broadcast-WAV / MBWF / RF64, in Rust. |
+| [iluvcapra/pycmx](https://github.com/iluvcapra/pycmx) | MIT (titleless) | **1,056** | 31 | 2026-09-17 | CMX 3600 EDL parsing — how a cut list becomes a cue list. 🔴 **See `138-R1`.** |
+| [iluvcapra/ptulsconv](https://github.com/iluvcapra/ptulsconv) | MIT | 1,068 | 11 | 2026-11-25 | 🥇 **The craft's deliverable, implemented.** See the data-model finding below. |
+| [iluvcapra/Timco](https://github.com/iluvcapra/Timco) | BSD-2-Clause | 1,321 | 3 | 2019-06-27 | Timecode conversion. 🔴 Unmaintained 7 years; listed because the plane has nothing else. |
+
+### 🥇🥇🥇 The craft's acceptance artefact exists in two halves that have never been joined
+
+**The specification is Apache-2.0 and the implementation is MIT, and neither knows about the
+other.**
+
+| Half | Where | License | Read this pass |
+|---|---|---|---|
+| **Specification** | `Wavefront-Labs/skills-library` :: `skills/creative-arts/film-live-action/film-sound-design/adr-sessions-and-matching-to-production.md` | Apache-2.0 | ✅ in full — practitioner level, `version: 3`, `updated: 2026-11-17` |
+| **Implementation** | `iluvcapra/ptulsconv` :: `src/ptulsconv/docparser/adr_entity.py` | MIT | ✅ in full — the `ADRLine` dataclass and its 24-field tag mapping |
+
+**The specification states the ADR cue sheet carries SIX fields:** cue number, character, timecode
+in/out, *the line as spoken (not as scripted)*, reason (noise / performance / story change), and
+**production mic notes (boom or lav, indoor/outdoor, distance)**.
+
+**The implementation carries FIVE of them** — `cue_number`, `character_name` + `character_id`,
+`start` + `finish`, `prompt`, `reason` — **and omits production mic notes entirely.**
+
+🔴 **The omitted field is the one the specification's own matching step depends on.** Section 4 of
+the spec turns on EQ-matching the replacement to the production track, and section 2 instructs the
+recordist to use *the same type of mic used on set, at a similar distance and angle*. **Without the
+mic note travelling on the cue line, the matching step has no reference and the information lives
+only in the supervisor's head.** ✅ **This is `137-R4`'s rule — check a tool's DEFAULT against the
+standard it implements — generalised from defaults to FIELDS, and it found a gap the first time it
+was run that way (`138-R4`).**
+
+📌 **And the implementation is RICHER than the spec everywhere else**, carrying ten production-
+management fields the spec never names: `priority`, `time_budget_mins`, `supervisor`, `client`,
+`requested_by`, `effort` (non-verbal breaths and grunts), `tv` (broadcast-safe alternate), `tbw`
+(to be written), `adlib`, `optional`. **A working editor's tool and a written craft standard
+disagree in BOTH directions, and the disagreement is a specification of the gate — `Pattern 383`.**
+
+### The other default, measured against its spec (`137-R4`, second run)
+
+`iluvcapra/py-ptsl` :: `ptsl/builders/import_builder.py` ships **`handles_ms = 1000`** — a
+one-second default handle on audio import. The Apache-2.0 craft spec puts the ADR cueing beeps at
+**one-second intervals, with the line starting where a fourth beep would fall**. ✅ **Default and
+spec AGREE here, and that is worth recording as plainly as a disagreement**: pass 137 found a 20 dB
+gap on its first defaults-vs-spec check and `138-P5` predicted another. **One default checked, one
+agreement, one field-level disagreement above. The census item is now three-part — licence, last
+push, and DEFAULTS-VS-SPEC — and it does not always fire.**
+
+### 🔴 Stated as a gap, not as coverage
+
+- `AAF OMF interchange library` on `search/repositories` = **0 results**. The interchange format an
+  ADR turnover actually travels in has **no library reachable by its own name** — `133-G2`'s
+  neighbourhood, and `iluvcapra/rust-aaf` (1★, **no licence**, last push 2022-01-02) is the only
+  thing near it.
+- `timecode library python MIT` = **0 results**, while `Timco` (BSD-2) exists and is 7 years stale.
+  🔴 **Fifth consecutive pass in which a craft's infrastructure is unreachable by a description of
+  what it does.**

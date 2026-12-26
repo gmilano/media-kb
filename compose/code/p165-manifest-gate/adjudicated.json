@@ -1,0 +1,759 @@
+[
+ {
+  "slug": "appgoblin-dev/adscrawler",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "attendize/attendize",
+  "declared": [
+   "AAL"
+  ],
+  "files": [
+   "BSD-3-Clause"
+  ],
+  "kb_claims": [],
+  "kb_rows": 1,
+  "verdict": "KB names no licence for it"
+ },
+ {
+  "slug": "bellingcat/edgar",
+  "declared": [
+   "GNU General Public License v3 (GPLv3"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "brave/transparency-report-generator",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MPL-2.0"
+  ],
+  "kb_claims": [
+   "MIT",
+   "MPL-2.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "cgwire/gazu",
+  "declared": [
+   "GNU Library",
+   "Lesser General Public License (LGPL"
+  ],
+  "files": [
+   "LGPL-3.0"
+  ],
+  "kb_claims": [
+   "LGPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "cjworkbench/cjworkbench",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "ckan/ckan",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "AGPL-3.0",
+   "BSD-3-Clause"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "consentstack/cmp",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "css-electronics/cancloud",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "Apache-2.0"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "cube-js/cube",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "kb_rows": 3,
+  "verdict": "KB names both"
+ },
+ {
+  "slug": "digital-services-act/transparency-database",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "GPL-2.0"
+  ],
+  "kb_claims": [
+   "CC-BY",
+   "EUPL-1.2",
+   "GPL-2.0"
+  ],
+  "kb_rows": 20,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "dmunozv04/isponsorblocktv",
+  "declared": [
+   "GNU General Public License v3 (GPLv3"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "dreeveapp/dreeve",
+  "declared": [
+   "GPL-3.0"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "eu-digital-identity-wallet/av-srv-web-issuing-avw-py",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "Apache-2.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "fhswf/descraibe",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "firedynamics/fdsreader",
+  "declared": [
+   "LGPL-3.0"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "fontforge/fontforge",
+  "declared": [
+   "GPL-3.0"
+  ],
+  "files": [
+   "BSD-3-Clause"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = MANIFEST (KB DEFECT)"
+ },
+ {
+  "slug": "growthbook/growthbook",
+  "declared": [
+   "Mixed"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 4,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "iptv-org/iptv",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "Unlicense"
+  ],
+  "kb_claims": [
+   "Unlicense"
+  ],
+  "kb_rows": 3,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "lingodotdev/lingo.dev",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "Apache-2.0"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "manualdousuario/marreta",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "marshal-kalynchuk/ethereum-ticketing-app",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "maxwelldps/jsame",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "meetecho/janus-gateway",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "meirkriheli/python-bidi",
+  "declared": [
+   "GNU Library",
+   "Lesser General Public License (LGPL"
+  ],
+  "files": [
+   "GPL-3.0",
+   "LGPL-3.0"
+  ],
+  "kb_claims": [
+   "LGPL-3.0",
+   "MIT"
+  ],
+  "kb_rows": 3,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "metabase/metabase",
+  "declared": [
+   "private"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [],
+  "kb_rows": 1,
+  "verdict": "KB names no licence for it"
+ },
+ {
+  "slug": "mfahsold/montage-ai",
+  "declared": [
+   "PolyForm Noncommercial 1.0.0"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "PolyForm"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB names a THIRD licence"
+ },
+ {
+  "slug": "muckrock/muckrock",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 5,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "nationalarchives/ds-caselaw-public-ui",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "nprapps/dailygraphics-next",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "nuknightlab/storymapjs",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MPL-2.0"
+  ],
+  "kb_claims": [
+   "MPL-2.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "okfde/froide",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 3,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "opawg/user-agents",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "opendatalab/mineru",
+  "declared": [
+   "LicenseRef-MinerU-Open-Source-License"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "Apache-2.0"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "openfoodfacts/openfoodfacts-server",
+  "declared": [
+   "GNU Affero General Public License"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 3,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "openfootball/football.json",
+  "declared": [
+   "Public Domain"
+  ],
+  "files": [
+   "CC0-1.0"
+  ],
+  "kb_claims": [
+   "CC0-1.0",
+   "JSON"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "openpanel-dev/openpanel",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "openwpm/openwpm",
+  "declared": [
+   "MPL-2.0"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "pku-yuangroup/open-sora-plan",
+  "declared": [
+   "Apache-2.0"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "privacy-tech-lab/privacy-pioneer",
+  "declared": [
+   "MIT"
+  ],
+  "files": [
+   "CC-BY*"
+  ],
+  "kb_claims": [
+   "CC-BY"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB names a THIRD licence"
+ },
+ {
+  "slug": "protomaps/basemaps",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "BSD-3-Clause",
+   "CC0-1.0",
+   "MIT"
+  ],
+  "kb_claims": [
+   "BSD-3-Clause"
+  ],
+  "kb_rows": 3,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "recoupable/recoup-agent-apis",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "samsung/wits",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "Apache-2.0"
+  ],
+  "kb_claims": [
+   "Apache-2.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "sodadata/soda-core",
+  "declared": [
+   "PROPRIETARY"
+  ],
+  "files": [
+   "Elastic"
+  ],
+  "kb_claims": [
+   "Elastic"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "streamshapers/streamshapers-ferryman",
+  "declared": [
+   "GNU"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0",
+   "JSON"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "superkabuki/threefive_is_scte35",
+  "declared": [
+   "Sleepycat"
+  ],
+  "files": [
+   "GPL-2.0"
+  ],
+  "kb_claims": [
+   "GPL-2.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "superkabuki/x9k3",
+  "declared": [
+   "Sleepycat"
+  ],
+  "files": [
+   "BSD-3-Clause"
+  ],
+  "kb_claims": [
+   "BSD-3-Clause"
+  ],
+  "kb_rows": 2,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "the-markup/blacklight-collector",
+  "declared": [
+   "blacklight-collector#licensing",
+   "github.com",
+   "https:",
+   "the-markup"
+  ],
+  "files": [
+   "GPL-3.0"
+  ],
+  "kb_claims": [
+   "GPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "uvacw/osd2f",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "AGPL-3.0"
+  ],
+  "kb_claims": [
+   "AGPL-3.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "webrecorder/py-wacz",
+  "declared": [
+   "Apache-2.0"
+  ],
+  "files": [
+   "MIT"
+  ],
+  "kb_claims": [
+   "MIT"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "withqwerty/reep",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "CC0-1.0"
+  ],
+  "kb_claims": [
+   "CC0-1.0"
+  ],
+  "kb_rows": 1,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "wled/wled",
+  "declared": [
+   "ISC"
+  ],
+  "files": [
+   "EUPL-1.2"
+  ],
+  "kb_claims": [
+   "EUPL-1.2",
+   "PROPRIETARY"
+  ],
+  "kb_rows": 4,
+  "verdict": "KB = FILE (KB correct)"
+ },
+ {
+  "slug": "wwbn/avideo",
+  "declared": [
+   "PROPRIETARY"
+  ],
+  "files": [
+   "JSON"
+  ],
+  "kb_claims": [
+   "ISC",
+   "JSON",
+   "MIT"
+  ],
+  "kb_rows": 5,
+  "verdict": "KB = FILE (KB correct)"
+ }
+]

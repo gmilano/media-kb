@@ -10171,7 +10171,7 @@ hits, `concert` 45, ticketing from pass 19) and none of the **machinery**.
 | [JohnBreault/xlights-mcp-server](https://github.com/JohnBreault/xlights-mcp-server) | MIT | **32★** | 2026-04-04 | 2026-11-12 | 10 forks — **the only adoption in the plane**; writes show files rather than driving the rig |
 | [restonauta/freeshow-mcp](https://github.com/restonauta/freeshow-mcp) | MIT | 2★ | 2026-06-26 | 2026-06-26 | Created and abandoned the same day |
 | [guillegar/show_designer](https://github.com/guillegar/show_designer) | NOASSERTION | 2★ | 2026-06-03 | 2026-07-06 | Natural-language lighting design; **no resolvable licence** |
-| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | MIT | 1★ | 2026-03-05 | 2026-11-26 | Pushed the day before this pass; **the only one wired to QLC+** |
+| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | 🔴 **AGPL-3.0** (`LICENSE` 34,523 B, re-read 2026-12-26, badge `AGPL-3.0`) — *this cell said `MIT`; repaired pass 165* | 1★ | 2026-03-05 | 2026-11-26 | Pushed the day before this pass; **the only one wired to QLC+** |
 | [bawaaaaah/light-mcp-server](https://github.com/bawaaaaah/light-mcp-server) | MIT | 1★ | 2026-10-14 | 2026-11-22 | Self-declared v0 |
 | [crownemmanuel/stagelight](https://github.com/crownemmanuel/stagelight) | **none** | 0★ | 2026-10-26 | 2026-11-16 | Best design in the plane, **no licence file at all** |
 | [Gamartinhos/lumina-ai-controller](https://github.com/Gamartinhos/lumina-ai-controller) | **none** | 0★ | 2026-10-03 | 2026-10-03 | One push, no licence |

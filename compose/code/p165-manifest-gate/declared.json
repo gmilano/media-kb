@@ -1,0 +1,7482 @@
+{
+ "0xelitesystem/prosegrain": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "0xfe/vexflow": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "10up/ads-txt": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "11ty/eleventy": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "2scraper/facebook-ads-scraper": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "2scraper/tiktok-ads-scraper": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "3447nazmul/patternverdict": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "5g-mag/rt-dvb-i-application": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "5g-mag/rt-dvb-i-service-list-registry": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "68publishers/consent-management-platform": {
+  "composer.json": [
+   "proprietary",
+   "json:string"
+  ],
+  "package.json": [
+   "proprietary",
+   "json:string"
+  ]
+ },
+ "9eye9/9eye": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "a-und-b/comfyui_eu_ai_label": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "aaron-em/same-encoder": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "aayush0124/reel-qc": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "abcnews/chart-builder": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "abcnews/components-dataviz": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "abcnews/interactive-isobands": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "abcnews/odyssey-scrollyteller": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "abcnews/odyssey": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "abcnews/scrollyteller": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ableplayer/ableplayer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "academysoftwarefoundation/materialx": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "academysoftwarefoundation/opencolorio-config-aces": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:{text}"
+  ]
+ },
+ "academysoftwarefoundation/openimageio": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "academysoftwarefoundation/openqmc": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "academysoftwarefoundation/openvdb": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "acly/comfyui-tooling-nodes": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "actus7/cifrashub": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "adam-rms/adam-rms": {
+  "composer.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "adaptivemotorcontrollab/fmpose3d": {
+  "pyproject.toml": [
+   "Apache 2.0",
+   "toml:{text}"
+  ]
+ },
+ "adbar/trafilatura": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "adblockradio/stream-audio-fingerprint": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "adefossez/demucs": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:{text}"
+  ]
+ },
+ "adobe-type-tools/afdko": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "adorablelovelymia/twine-play-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "adrianceja/c2pa-web": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "adtonos/iab-cat-tax-map": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "advplyr/audiobookshelf": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "aendystudio/ndp-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "aerkalov/ebooklib": {
+  "pyproject.toml": [
+   "GNU Affero General Public License v3 or later (AGPLv3+)",
+   "toml:{text}"
+  ]
+ },
+ "afkzonagroup/rationale": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "afp-medialab/verification-plugin": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "aframevr/aframe": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "agaveis/ascmhl": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "agecheck/agecheck-agegate": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "agecheck/agecheck-node": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "agecheck/agecheck-php": {
+  "composer.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "agentmorris/megadetector": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "agreen757/cwr_csv_converter": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ahmedhisham1/pyautoflip": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "ahujasid/blender-mcp": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "ahujasid/mcp-for-blender": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "ailurus98/openpyro-studio": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "aimabel-ai/esrs-xbrl-parser": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "airbnb/lottie-ios": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "airbnb/lottie-web": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "aistudynow/comfyui-hunyuanfoley": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ajayyy/sponsorblock": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "akamai/boomerang": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "akmalkhaniub/trafficsentinel-suite": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "alabou/nmos-reference": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "alchemy-fr/phraseanet": {
+  "composer.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "alephdata/followthemoney": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "alexdej/puzpy": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "alexeymohr/finalpass": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "alexkess/publer-mcp-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "algorithmictransparencyinstitute/social-media-collector": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "alibaba/recis": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "alihdrndm/ledgic": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "alisa0808/vox-director": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "allenai/olmocr": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "altcha-org/altcha": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "amauric/tarteaucitron.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ambv/bitrot": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "amperser/proselint": {
+  "pyproject.toml": [
+   "FILE:LICENSE.md",
+   "toml:{file}"
+  ]
+ },
+ "ampproject/amp-wp": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "ampproject/amphtml": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "amwa-tv/sdpoker": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "andrewrowlinson/mplsoccer": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "andythefactory/newspaper4k": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "anexia-it/geofeed-validator": {
+  "pyproject.toml": [
+   "AGPLv3+",
+   "toml:{text}"
+  ]
+ },
+ "anjok07/ultimatevocalremovergui": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "answerdotai/llms-txt": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "antvis/g2": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "apache/airflow": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "apache/echarts": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "apache/superset": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "aphelion31/veyra": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ],
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "apoorvdarshan/crossposter": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "appgoblin-dev/adscrawler": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "appium/appium": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "appnexus/cmp": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "apti-jp/adstxt-validator": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "arbazsiddiqui/voxlock": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "archivebox/archivebox": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "archivesspace/archivesspace": {
+  "package.json": [
+   "ECL-2.0",
+   "json:string"
+  ]
+ },
+ "ard-c2pa-samples/c2pa-hls.js-validation": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ariedotcodotnz/nz-poll-of-polls": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:{text}"
+  ]
+ },
+ "arm-doe/pyart": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "artefactual/archivematica": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "artokun/comfyui-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "arvindrk/extract-design-system": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "asadullah48/accessai": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "ashrit725-beep/flashtrace": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "asridk/eurodata": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "assettrackhq/routly": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "astablackclove/posthive": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "atomscott/sportslabkit": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:poetry"
+  ]
+ },
+ "attendize/attendize": {
+  "composer.json": [
+   "AAL",
+   "json:string"
+  ]
+ },
+ "attisdev92/api-filmcommissionec": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "aureuserp/aureuserp": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "auriti-labs/geo-optimizer-skill": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "automattic/newspack-content-converter": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "automattic/newspack-elections": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "automattic/newspack-migration-tools": {
+  "composer.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "automattic/newspack-plugin": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "automattic/newspack-workspace": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "azuracast/azuracast": {
+  "composer.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "badgids/story-film-skills": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "bagisto/bagisto": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "balaboom123/signdata-slt": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "batuhanbulbul/grantmark": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "baxtree/subaligner": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "bbc/audio-orchestrator": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "bbc/node-radiodns": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "bbc/node-radiovis-stomp-server": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "bbc/storyplayer": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "beancount/beancount": {
+  "pyproject.toml": [
+   "GPL-2.0-only",
+   "toml:{text}"
+  ]
+ },
+ "beancount/fava": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "beenuar/aisoc": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "beeswaxpat/chronoverify-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "beetbox/beets": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "beetbox/pyacoustid": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "bellingcat/auto-archiver": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "bellingcat/edgar": {
+  "pyproject.toml": [
+   "GNU General Public License v3 (GPLv3)",
+   "toml:string"
+  ]
+ },
+ "bellingcat/shadowfinder": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:poetry"
+  ]
+ },
+ "bellingcat/telegram-phone-number-checker": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "benfred/implicit": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "bentoml/clip-api-service": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "beomjin-ahn/provsurvive": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "berkantshn/elektrik-hesap": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "bhavinm/brand-sentinel": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "biglocalnews/civic-scraper": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "binary-core-llc/bowerbot": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "bitfocus/companion-module-rossvideo-xpression": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "bitfocus/companion": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "blackbeardred/props-inventory": {
+  "package.json": [
+   "UNLICENSED",
+   "json:string"
+  ]
+ },
+ "blakewallan/c2pa-manifest-validator": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "blaylockbk/herbie": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "blendi-remade/prompt2rig": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "bloodearnest/chordless": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "bluesky-social/ozone": {
+  "package.json": [
+   "MIT or Apache 2.0",
+   "json:string"
+  ]
+ },
+ "borealsystems/director": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "borgbackup/borg": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "brave/adblock-rust": {
+  "Cargo.toml": [
+   "MPL-2.0",
+   "toml:string"
+  ],
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "brave/brave-core": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "brave/transparency-report-generator": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "breakthrough/pyscenedetect": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "brightfish-be/dcptoolkit": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "browser-use/browser-use": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "bruce-afruz/arpp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "btford/write-good": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "build123d/build123d": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "burlesco/burlesco": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "bytepotato-ug/eu-dsa": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "byu-trg-team/mqm-scorecard-api": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "byu-trg-team/mqm-scorecard": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "c15t/c15t": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "cachecontrol/json-rules-engine": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "caravaca-labs/puzzletide-cli": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "carbon-md/carbon-md": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "carbonalyser/carbonalyser": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cassette-editor/oh-my-cassette": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "cast-hub/mcp-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cavi-au/consent-o-matic": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cclawton/podcastindex-mcp-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "century-arcade/xd": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "cesiumgs/cesium": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "cesiumgs/gltf-pipeline": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "cfcurtis/pdfstitcher": {
+  "pyproject.toml": [
+   "MPL-2.0",
+   "toml:string"
+  ]
+ },
+ "cgwire/gazu": {
+  "pyproject.toml": [
+   "GNU Library or Lesser General Public License (LGPL)",
+   "toml:{text}"
+  ]
+ },
+ "cgwire/kitsu": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "chanelyj19/agent-carbon": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "chaoz23/inkcheck": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "chaoz23/otio-diff": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "chartjs/chart.js": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ],
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "chaussonmatheo/chrono-route": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "chengmarc/uom-converter": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "chernosamba/brazil-election-montecarlo": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "chickenpige0n/beeswax": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "chinachu/mirakurun": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "chocobozzz/peertube": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "chris-ritsen/network-audio-controller": {
+  "pyproject.toml": [
+   "Unlicense",
+   "toml:string"
+  ]
+ },
+ "chrisjvargo/brand-safety-lab": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "chrisribal/onix-parser": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "chrisyangsong/citegate": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "churchcrm/crm": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "chuyuyan/dance-trainer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cifkao/html-midi-player": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ]
+ },
+ "cjworkbench/cjworkbench": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "ckan/ckan": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "clairmeta/clairmeta": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:{text}"
+  ]
+ },
+ "clamsproject/clams-python": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "clamsproject/mmif-python": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "cloakhq/cloakbrowser": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "cneud/alto-tools": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "cocos/cocos-engine": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "codepawl/crucible": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cognitive-proof/c2pa-soft-binding-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cogsend/cogsend": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "collectiveaccess/providence": {
+  "composer.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ],
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "colmap/colmap": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:{text}"
+  ]
+ },
+ "comcast/scte35-js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "comedian1926/openfmv": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "comfy-org/comfyui": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "commonsdb/commonsdb-declaration-engine": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "commonsdb/commonsdb-registry-viewer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "community-access/accessibility-agents": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "compass-food/compass-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "comptoir-des-signaux/sas-confiance-ia": {
+  "pyproject.toml": [
+   "EUPL-1.2",
+   "toml:string"
+  ]
+ },
+ "conneroisu/vfx-mcp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "conorbronsdon/avoid-ai-writing": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "consentstack/cmp": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "contentauth/c2pa-js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "contentauth/c2pa-mcp": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "contentauth/c2pa-python": {
+  "pyproject.toml": [
+   "MIT OR Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "contentauth/c2patool": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "conversationai/conversationai-moderator": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "coslynxai/video-safety-check": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cour-de-cassation/judilibre-search": {
+  "package.json": [
+   "",
+   "json:string"
+  ]
+ },
+ "cpdt/gdtf-rs": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "crosshare-org/crosshare": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "csoai-org/fsa-food-safety-mcp": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "csoai-org/restaurant-ai-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "css-electronics/cancloud": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "csteinmetz1/pyloudnorm": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "cube-js/cube": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "cuthbertlab/music21": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "d3/d3": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "daddykev/stardust-distro": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dailymotion/vast-client-js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "daisy/ace": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "daisy/pipeline-ui": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dan64/vs-deoldify": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "daniel-km/omeka-s-module-oaipmhrepository": {
+  "composer.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "daniel-sc/ng-extract-i18n-merge": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "danielgatis/rembg": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "danjdewhurst/story-skills": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "daobataotie/cad-mcp": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "dash-industry-forum/dash-if-conformance": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dash-industry-forum/dash.js": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "dassjaylabs/filmwright": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "datalab-to/marker": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "datalab-to/surya": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "dataresearchcenter/juditha": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "datwebguy/facevalue": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "davidanson/markdownlint": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "davidmelash/uk_legal_faker": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "davidpagnon/sports2d": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "dawsonbooth/sudoku-tools": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "dbt-labs/dbt-core": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "dcc-mcp/dcc-mcp-core": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "dcc-mcp/dcc-mcp-maya": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "dcc-mcp/dcc-mcp-openusd": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "dchesterton/image": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "debpalash/voicestudio": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "dec112/cap-ts": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dedupeio/dedupe": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "deeplabcut/deeplabcut": {
+  "pyproject.toml": [
+   "LGPL-3.0-or-later",
+   "toml:{text}"
+  ]
+ },
+ "deepmancer/hairport": {
+  "pyproject.toml": [
+   "CC-BY-NC-ND-4.0",
+   "toml:{text}"
+  ]
+ },
+ "deezer/spleeter": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:poetry"
+  ]
+ },
+ "dequelabs/axe-core": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "dessant/search-by-image": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "devanshjoshi2804/ap-verify": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "devflowinc/trieve": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "devochkaskustikom/ddex-ern-382-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dfrg/swash": {
+  "Cargo.toml": [
+   "Apache-2.0 OR MIT",
+   "toml:string"
+  ]
+ },
+ "diego-costanzo/blindcue": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "digimarc-corp/c2pa-content-credentials-extension": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "digital-services-act/transparency-database": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "discourse/discourse": {
+  "package.json": [
+   "GPL-2.0-only",
+   "json:string"
+  ]
+ },
+ "diygod/dplayer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "diygod/rsshub": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "dlsandy/transub": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "dmmaze/ballonstranslator": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:{text}"
+  ]
+ },
+ "dmunozv04/isponsorblocktv": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "dobiadi/bot-detect": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "docling-project/docling": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "dolag233/serpent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "domainaware/parsedmarc": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "donmccurdy/gltf-transform": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "doorlessai/explainer-video": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dragonincjp-droid/us-click-to-cancel-auditor": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "dream-num/openworkspace": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "dreeveapp/dreeve": {
+  "composer.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "drewthomasson/ebook2audiobook": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "drlarzlalaa/py-aiprovenance": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "dualeai/c2patxt": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "dubhater/vapoursynth-mvtools": {
+  "pyproject.toml": [
+   "GPL-2.0",
+   "toml:string"
+  ]
+ },
+ "dubinc/dub": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "duckduckgo/tracker-blocklists": {
+  "package.json": [
+   "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)",
+   "json:string"
+  ]
+ },
+ "duckduckgo/tracker-radar": {
+  "package.json": [
+   "CCBY-NC-SA 4.0",
+   "json:string"
+  ]
+ },
+ "ducvuathuduc/sitescout-agent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "earthobservations/wetterdienst": {
+  "pyproject.toml": [
+   "MIT AND CC-BY-4.0",
+   "toml:string"
+  ]
+ },
+ "easylist/easylist": {
+  "package.json": [
+   "(GPL-3.0-or-later AND CC-BY-SA-3.0)",
+   "json:string"
+  ]
+ },
+ "ebu/ebu-tt-live-toolkit": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "ebu/ebu_adm_renderer": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ecmwf/anemoi-models": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ecmwf/anemoi-training": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ecmwf/earthkit-data": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "edoardobotta/rq-vae-recommender": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "edrlab/thorium-reader": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "eerotal/libresignage": {
+  "composer.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "efraintorres/armavita-meta-ads-mcp": {
+  "Cargo.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "ekalinin/sitemap.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "el4cteo/blender-skills": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "electricitymaps/electricitymaps-contrib": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "element-hq/synapse": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later OR LicenseRef-Element-Commercial",
+   "toml:string"
+  ]
+ },
+ "eliem08/likeness-license": {
+  "pyproject.toml": [
+   "Proprietary",
+   "toml:{text}"
+  ]
+ },
+ "elizaos/eliza": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "encypherai/c2pa-knowledge-graph": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "enemyx-net/vibevoice-comfyui": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "espocrm/espocrm": {
+  "composer.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "estienneg/kitsu-mcp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "ethyca/fides": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "etipufhu/pr-radar": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "eu-digital-identity-wallet/av-srv-web-issuing-avw-py": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "eulercodes/flatee": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "eurofurence/fursuit-reg-tool": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "europeana/keycloak-theme": {
+  "package.json": [
+   "EUPL-1.2",
+   "json:string"
+  ]
+ },
+ "europeana/portal.js": {
+  "package.json": [
+   "EUPL-1.2",
+   "json:string"
+  ]
+ },
+ "ever-co/ever-traduora": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "eyevinn/channel-engine": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "eyevinn/hls-vodtolive": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "eyevinn/srt-whep": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "eyevinn/test-adserver": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "eyevinn/webrtc-player": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "eyevinn/whip": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "f/sign-ai-media": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "fabiodalez-dev/pinakes": {
+  "composer.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "fabricjs/fabric.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "facebookresearch/audioseal": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "facebookresearch/faiss": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "facebookresearch/mhr": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "facebookresearch/momentum": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "facebookresearch/sam3": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "fanshouheng/makeup-match-prototype": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "felixc/rexiv2": {
+  "Cargo.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "feuerdev/yt-sponsor-detect": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "fgribreau/mcp-google-ads": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "fhswf/descraibe": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "fidpa/datenschutz-rechtsprechung-api": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "fingerprintjs/botd": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "firedynamics/fdsreader": {
+  "pyproject.toml": [
+   "LGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "firefly-iii/firefly-iii": {
+  "composer.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "fishaudio/fish-speech": {
+  "pyproject.toml": [
+   "Fish Audio Community License",
+   "toml:{text}"
+  ]
+ },
+ "flairnlp/fundus": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "flash-oss/medici": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "fleetdm/fleet": {
+  "package.json": [
+   "SEE LICENSE IN ./LICENSE",
+   "json:string"
+  ]
+ },
+ "floodlight-sports/floodlight": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "fonger900/trans-epub": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "fontforge/fontforge": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "fontsource/fontsource": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "food-nutrients/nutri-score": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "francescoceruti/linux-show-player": {
+  "pyproject.toml": [
+   "GPLv3",
+   "toml:poetry"
+  ]
+ },
+ "frappe/erpnext": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "frappe/frappe": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "frappe/hrms": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "fraunhoferfokus/node-hbbtv": {
+  "package.json": [
+   "LGPL-3.0",
+   "json:string"
+  ]
+ },
+ "freearhey/epg-grabber": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "freedomofpress/dangerzone": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:poetry"
+  ]
+ },
+ "freedomofpress/securedrop-client": {
+  "pyproject.toml": [
+   "AGPLv3+",
+   "toml:{text}"
+  ]
+ },
+ "freedomofpress/trackthenews": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "freelawproject/courtlistener": {
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "freelawproject/eyecite": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "freelawproject/juriscraper": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "freesewing/freesewing": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "freshrss/freshrss": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "frictionlessdata/frictionless-py": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "fritzprix/role-playing-mcp-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "fustra/bbfcapi": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:poetry"
+  ]
+ },
+ "futurepress/epub.js": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ]
+ },
+ "gabrielflorit/pif-parser": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "gargantuax/gemini-watermark-remover": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "garlic-signage/garlic-hub": {
+  "composer.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "gaudiolab-mcp/gaudio-developers-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "gbesse/jev-brandsafety": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "gensecaihq/wazuh-mcp-server": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "geoip-lite/node-geoip": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "get-alex/alex": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "getredash/redash": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ]
+ },
+ "ghaiklor/icecast-parser": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "gitroomhq/postiz-agent": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "gitroomhq/postiz-app": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "glitchr-omnisense/omnilex-judilibre": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "glut23/webvtt-py": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "google-deepmind/synthid-text": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "google/eleventy-high-performance-blog": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "google/liblc3": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "google/meridian": {
+  "pyproject.toml": [
+   "FILES:LICENSE",
+   "toml:license-files"
+  ]
+ },
+ "google/model-viewer": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "google/scrollytell": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "google/three-live": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechrome/lighthouse": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechrome/omnitone": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechrome/web-vitals": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechrome/workbox": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "googlechromelabs/psi": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechromelabs/quicklink": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechromelabs/scheduler-polyfill": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechromelabs/squoosh": {
+  "package.json": [
+   "apache-2.0",
+   "json:string"
+  ]
+ },
+ "googlechromelabs/third-party-capital": {
+  "composer.json": [
+   "Apache-2.0",
+   "json:string"
+  ],
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "googlefonts/gftools": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "googlefonts/ufo2ft": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "gorhill/ublock": {
+  "package.json": [
+   "GPLv3",
+   "json:string"
+  ]
+ },
+ "gpdir16/mangotl": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "gpodder/gpodder": {
+  "pyproject.toml": [
+   "FILE:COPYING",
+   "toml:{file}"
+  ]
+ },
+ "grafana/faro-web-sdk": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "gravy42/profitshare": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "green-software-foundation/if": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "greenscheduler/cats": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "gridspace/grid-apps": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "grizzlypeak3d/djv": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "growthbook/growthbook": {
+  "package.json": [
+   "Mixed",
+   "json:string"
+  ]
+ },
+ "gsa/openacr-editor": {
+  "package.json": [
+   "CC0-1.0",
+   "json:string"
+  ]
+ },
+ "gsantiago/subtitle.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "guardian/dotcom-rendering": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "guardrails-ai/guardrails": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:string"
+  ]
+ },
+ "guillegar/show_designer": {
+  "pyproject.toml": [
+   "Prosperity Public License 3.0.0",
+   "toml:{text}"
+  ]
+ },
+ "guycochran/resolve-mcp-server": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "guyungy/damaihelper": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "gwittebolle/claude-carbon": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "h3r2tic/dolly": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "h5p/h5p-branching-scenario": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "h5p/h5p-editor-php-library": {
+  "composer.json": [
+   "GPL-3.0",
+   "json:string"
+  ],
+  "package.json": [
+   "SEE LICENSE IN README.md",
+   "json:string"
+  ]
+ },
+ "h5p/h5p-interactive-video": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "h5p/h5p-php-library": {
+  "composer.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "haotian-liu/llava": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "haraka/haraka": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "harelrech/c2pa-mcp": {
+  "package.json": [
+   "MIT OR Apache-2.0",
+   "json:string"
+  ]
+ },
+ "harfbuzz/harfbuzzjs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "harfbuzz/rustybuzz": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "harlan-zw/unlighthouse": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "harry0703/moneyprinterturbo": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "harrytyp/elabftw-gdpr": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "harvard-lil/scoop": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "harvard-lil/warc-gpt": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "hasaniqbal777/openfactcheck": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "hbai-ltd/toonflow-app": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "healkeiser/fxhoudinimcp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "heartmula/heartlib": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "hexgrad/kokoro": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "heyimjames/tela": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "heyncth/youtube-auto-dub": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "hikaku-io/hikaku-extension": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "hint-lab/deeptrans-studio": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "hiroki-abe-58/comfyui-voxlock": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "hkuds/videoagent": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "hkuds/vimax": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "hubblo-org/scaphandre": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "hubs-foundation/hubs": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "huckrick/soundbot": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "hug0-l/conformkit": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "huridocs/uwazi": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "hyperaudio/hyperaudio-lite": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "hyperion360/kiption": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "hypit-ai/hypit": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "iabtechlab/iabgpp-es": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "ianare/exif-py": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "ianmarmour/lc3": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "ibr4h33m/rights-clearance-scanner": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "idealo/imagededup": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "idlesign/deflacue": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "idyll-lang/idyll": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ifrost/afterwriting-labs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ihsanaking2/reelcheck": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "iluvcapra/bwavfile": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "iluvcapra/ptreport": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "iluvcapra/ptulsconv": {
+  "pyproject.toml": [
+   "FILES:LICENSE",
+   "toml:license-files"
+  ]
+ },
+ "iluvcapra/py-ptsl": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "iluvcapra/pycmx": {
+  "pyproject.toml": [
+   "FILES:LICENSE",
+   "toml:license-files"
+  ]
+ },
+ "iluvcapra/wavinfo": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "image-rs/image": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "imaginarysense/imaginary-teleprompter": {
+  "package.json": [
+   "GPL-3.0+",
+   "json:string"
+  ]
+ },
+ "immamdouhaboammar/motion-graphics-skills": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "imranbru99/film-production-travel-logistics": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "imranbru99/laravel-fleet-management": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ina-foss/amalia.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "indico/indico": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "indiefleet/social0-oss": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "infantilo/pipeline-controller": {
+  "package.json": [
+   "UNLICENSED",
+   "json:string"
+  ]
+ },
+ "infinitered/nsfwjs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "infoamazonia/jeo-plugin": {
+  "composer.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "ingarlicbreadwetrust/haccp-log": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "inn/largo": {
+  "package.json": [
+   "GPL-2.0",
+   "json:string"
+  ]
+ },
+ "inovector/mixpost": {
+  "composer.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "intellabs/atlas-cli": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "interactiveadvertisingbureau/iabtcf-es": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "interactiveadvertisingbureau/open-measurement-jsclients": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "interfaced/zombiebox": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "internetarchive/brozzler": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "internetarchive/openlibrary": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "invaderjmusic/royalties": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "invoke-ai/invokeai": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "iptc/python-newsmlg2": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "iptv-org/epg": {
+  "package.json": [
+   "UNLICENSED",
+   "json:string"
+  ]
+ },
+ "iptv-org/iptv": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "iscc/iscc-core": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "iscc/iscc-sdk": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "iscc/iscc-web": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "islandora/islandora": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "isso-comments/isso": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "itspremkumar/automated-video-generator": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ivanoats/chartiles": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jackships/ai-video-qc": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jamditis/claude-skills-journalism": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "janeczku/calibre-web": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "janishutz/libreevent": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "jasonmello/pocket-design-mcp": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "jaybizzle/crawler-detect": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jaybizzle/laravel-crawler-detect": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jdepoix/youtube-transcript-api": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "jeffersongoncalves/laravel-gdpr-dsar": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jeffersongoncalves/laravel-rust-lgpd-takedown": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "jefferyhus/es6-crawler-detect": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jeffpaul/rsl-wp": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "jenssegers/imagehash": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jiboyu78/aigclable": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "jimliu/baocut": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "jimmxinu/fanficfare": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "jipraks/yt-short-clipper": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jirkapok/gasplanner": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jitsucom/jitsu": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jleiva831/mirada": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "jmrsound/ucs-tools": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "jmsherrier/image-simprints": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "jmsherrier/video-simprints": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "jo-inc/camofox-browser": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jocketf/fimfarchive": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "jodal/biip": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "johnwmillr/lyricsgenius": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "josh-pearman/indiefilmer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "josisss/sakura-translate": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jtsage/tdtracx": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "juliuste/wahlrecht": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "juneyaooo/rea-video": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "jupyter-book/jupyter-book": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "License :: OSI Approved :: BSD License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "jviars/crewtavo": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "jwagner/smartcrop.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "jwock82/pynite": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "jxmorris12/language_tool_python": {
+  "pyproject.toml": [
+   "GPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "k2-fsa/omnivoice": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "kaizensx/form-studio": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later AND CC-BY-NC-4.0 AND Apache-2.0 AND OFL-1.1 AND ISC AND MIT",
+   "toml:string"
+  ]
+ },
+ "kanadek/reel-ambiguity": {
+  "pyproject.toml": [
+   "LicenseRef-MITNC-1.0",
+   "toml:string"
+  ]
+ },
+ "kanaries/pygwalker": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "karthikrshet/claudemark": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "keel-foundation/keel-moderation": {
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:{text}"
+  ]
+ },
+ "keras-team/keras-rs": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "kha-white/manga-ocr": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "kha-white/mokuro": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "khronosgroup/anari-sdk": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "kiprotect/klaro": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "kkenny0/script-weaver": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "klaus-2/koma-studio": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "klembot/chapbook": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "klembot/twinejs": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "klosk/adloop": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "koala73/worldmonitor": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "kobotoolbox/kpi": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "koharu-rs/koharu": {
+  "package.json": [
+   "MIT OR Apache-2.0",
+   "json:string"
+  ]
+ },
+ "kokosde/localmod": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "konghayao/cn-font-split": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "koosoli/openshotdesigner": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "koronto11/ludo-npc-ai": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "kovidgoyal/calibre": {
+  "pyproject.toml": [
+   "GPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "kraboo-labs/dsa-api": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "krautdawg/openhaccp": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "kurtmckee/feedparser": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "kyanitelabs/kinocut": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "kyanitelabs/mcp-video": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "label-tools/php-cwr-exporter": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ladaapp/lada": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:string"
+  ]
+ },
+ "lamoda/gs1-barcode-parser": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "langchain-ai/social-media-agent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "laravel/cashier-stripe": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "lawchat-oss/taiwan-legal-deid": {
+  "pyproject.toml": [
+   "MIT AND Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "leaflet/leaflet": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ]
+ },
+ "lessify/localess": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "letos01/mcp-wazuh": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "lettidude/liveactionaov": {
+  "pyproject.toml": [
+   "BUSL-1.1",
+   "toml:{text}"
+  ]
+ },
+ "libr-ai/openfactverification": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "libraryofcongress/bagit-python": {
+  "pyproject.toml": [
+   "License :: Public Domain",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "libraryofcongress/concordia": {
+  "package.json": [
+   "CC0-1.0",
+   "json:string"
+  ]
+ },
+ "libretranslate/libretranslate": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "librosa/librosa": {
+  "pyproject.toml": [
+   "ISC",
+   "toml:string"
+  ]
+ },
+ "lid664951-crypto/transcriptionist-v3": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:{text}"
+  ]
+ },
+ "liebharc/homr": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:string"
+  ]
+ },
+ "lightning-js/blits": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "lilgeneric/unirelight": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "lingodotdev/lingo.dev": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "liuzhao1225/youdub-desktop": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "locize/xliff": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "lottiefiles/dotlottie-web": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "lovell/sharp": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "lucidrains/bs-roformer": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "lumetrium/obsidian-teleprompter": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "lumieducation/h5p-nodejs-library": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "lumizone/postsider": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "luxcorerender/luxcore": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "m-bain/whisperx": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:{text}"
+  ]
+ },
+ "m-lab/mlab-speedtest": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "m-lab/murakami": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "mahmoudashraf97/ctc-forced-aligner": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:{text}"
+  ]
+ },
+ "maizzle/framework": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "manimcommunity/manim": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "mantas-done/subtitles": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "manualdousuario/marreta": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mapillary/opensfm": {
+  "pyproject.toml": [
+   "BSD",
+   "toml:{text}"
+  ]
+ },
+ "maplibre/maplibre-gl-js": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "marcoonroad/spadille": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "markokraemer/trackstage": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "marshal-kalynchuk/ethereum-ticketing-app": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "martindelophy/ai-video-editor": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "martineastwood/penaltyblog": {
+  "pyproject.toml": [
+   "FILES:LICENCE",
+   "toml:license-files"
+  ]
+ },
+ "masqu3rad3/tik_manager4": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "massimocandela/geofeed-finder": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "massimocandela/geofeed-validator": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "massquantity/librecommender": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "mastodon/mastodon": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "matheusbomtempo/jornai": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mathrobin/never-consent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "matomo-org/device-detector": {
+  "composer.json": [
+   "LGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "matomo-org/matomo": {
+  "composer.json": [
+   "GPL-3.0+",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-3.0+",
+   "json:string"
+  ]
+ },
+ "matrix-org/hma-matrix": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "matrix-org/mjolnir": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "matrix-org/synapse": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "matrixa/aicheck": {
+  "Cargo.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "mautic/mautic": {
+  "composer.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "mawoka-myblock/classquiz": {
+  "pyproject.toml": [
+   "FILES:LICENSE/*.license",
+   "toml:license-files"
+  ]
+ },
+ "maxmind/geoip2-php": {
+  "composer.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "maxmind/geoip2-python": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "maxprograms-com/hybridtm": {
+  "package.json": [
+   "EPL-1.0",
+   "json:string"
+  ]
+ },
+ "maxprograms-com/swordfish": {
+  "package.json": [
+   "EPL-1.0",
+   "json:string"
+  ]
+ },
+ "maxwelldps/jsame": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "mbloch/mapshaper": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "mealie-recipes/mealie": {
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "meangrinch/mangatranslator": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "mediago-dev/mediago-drama": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "meedan/check-web": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "meetecho/janus-gateway": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "meirkriheli/python-bidi": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "metabase/metabase": {
+  "package.json": [
+   "private",
+   "json:string"
+  ]
+ },
+ "metabrainz/listenbrainz-server": {
+  "package.json": [
+   "GPL-2.0-only",
+   "json:string"
+  ]
+ },
+ "metabrainz/musicbrainz-server": {
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "metabrainz/picard": {
+  "pyproject.toml": [
+   "GPL-2.0-or-later",
+   "toml:string"
+  ]
+ },
+ "mettle/sendportal": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mfahsold/montage-ai": {
+  "pyproject.toml": [
+   "PolyForm Noncommercial 1.0.0",
+   "toml:{text}"
+  ]
+ },
+ "mgmarlow/ftnbuild": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mhughesdev/video-mcp": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "microfeed/microfeed": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "microsoft/aurora": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "microsoft/lida": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "microsoft/maker.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "microsoft/megadetector": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "microsoft/pyrit": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "mido/mido": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "mifi/editly": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mikekovarik/exifr": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mikel-brostrom/boxmot": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:{text}"
+  ]
+ },
+ "mikusnuz/meta-ads-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "min2ha/npld-player": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mindee/doctr": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "mint-dewit/folderplayout": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "minvws/gfmodules-pseudoniemendienst-stub": {
+  "pyproject.toml": [
+   "EUPL-1.2",
+   "toml:poetry"
+  ]
+ },
+ "miqwit/dedex": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "misp/misp-mcp": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "mitre/caldera": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "mitsuba-renderer/drjit": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: BSD License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "mitsuba-renderer/mitsuba3": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: BSD License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "mittagessen/kraken": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "mixelpixx/kicad-mcp-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mjpost/sacrebleu": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "ml-kuleuven/socceraction": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "mlco2/codecarbon": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "mlfoundations/open_clip": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "mmrtonmoybd/newspaper-office-management": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "moehmeni/syncedlyrics": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "moj-analytical-services/splink": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "monaty1/devflow-ai": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "monogatari/monogatari": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "monperrus/crawler-user-agents": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ],
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "moq-dev/moq": {
+  "pyproject.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "movielabs/omc-util": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "mozarkai/optics-framework": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "mozilla/pdf.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "mozilla/pontoon": {
+  "package.json": [
+   "BSD",
+   "json:string"
+  ]
+ },
+ "mozilla/readability": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "mozilla/standards-positions": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "mozilla/vtt.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "mpcabd/python-arabic-reshaper": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "mrdoob/three.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mrlong0129/yominpost": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "mrlouiswright/dsar-warden": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "mtg/essentia": {
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "mtillmann/chaptertool": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "muckrock/muckrock": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "multimodal-art-projection/yue": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "mupozg823/timecode-agent": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "murtazabhutta/django-invoice-agent": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "muxinc/media-chrome": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "myrsloik/dotkill": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "mysinglelive/shakeink-desktop": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "nachafrommars/novel-guardian": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nachobust/filmorganizer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nationalarchives/ds-caselaw-public-ui": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "natlibfi/annif": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "natlibfi/skosmos": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "natooz/miditok": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "naver/anny": {
+  "pyproject.toml": [
+   "FILES:LICENSE/LICENSE_THINGS",
+   "toml:license-files"
+  ]
+ },
+ "navotvolkgroundup/sofit": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "ndesv21/socialclaw": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "needle-tools/needle-engine-support": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "neka-nat/freecad-mcp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "neopen/story-shot-agent": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "neuralgcm/neuralgcm": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "newsdev/ai2html": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "newsdev/archieml-js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:licenses[] (deprecated)"
+  ]
+ },
+ "nextcloud/photos": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "nextcloud/server": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "nextweb4/photo-metadata-editor": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "nfreear/audio-describe": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nhfftpzhb9-tech/shiftline-scheduler": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nhkrd/hyconet.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nhkrd/node-red-contrib-hyconet": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nianeyna/ao3downloader": {
+  "pyproject.toml": [
+   "GPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "nickbitzis/royalty-ledger": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "nicolashug/surprise": {
+  "pyproject.toml": [
+   "FILE:LICENSE.md",
+   "toml:{file}"
+  ]
+ },
+ "niklasjordan/meteoalarm": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "ninjasource/lc3-codec": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "nodecg/nodecg": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nomadkaraoke/karaoke-gen": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "nomadkaraoke/python-audio-separator": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "nomadkaraoke/python-lyrics-transcriber": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "northkeellabs/invoice-intake-agent": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "nousresearch/hermes-agent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "nprapps/dailygraphics-next": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "nprapps/pym.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nsfw-filter/nsfw-filter": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "ntworm/rc-setlist": {
+  "package.json": [
+   "PolyForm-Noncommercial-1.0.0",
+   "json:string"
+  ]
+ },
+ "nuknightlab/storymapjs": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "ISC",
+   "toml:{text}"
+  ]
+ },
+ "nuknightlab/timelinejs3": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "nuxt/nuxt": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "nvidia-nemo/guardrails": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "nvidia/garak": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "nvidia/physicsnemo": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "nvidia/warp": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "o-nics/haccp": {
+  "composer.json": [
+   "",
+   "json:string"
+  ]
+ },
+ "obfedder/froggi": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "observablehq/framework": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "observablehq/plot": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "ocr-d/core": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "ocrmypdf/ocrmypdf": {
+  "pyproject.toml": [
+   "MPL-2.0",
+   "toml:string"
+  ]
+ },
+ "oculairmedia/houdini-mcp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "odds-api/odds-api": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "odrl-force/odrl-evaluator": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "okfde/froide": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "FILES:LICENSE.txt",
+   "toml:license-files"
+  ]
+ },
+ "okfn-brasil/serenata-de-amor": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "olewave/fa-bench": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "oliverames/meta-mcp-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "omeka/omeka-s": {
+  "composer.json": [
+   "GPL-3.0",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "omrilotan/isbot": {
+  "package.json": [
+   "Unlicense",
+   "json:string"
+  ]
+ },
+ "onekn8/slopguard": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "online-ml/river": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "ooni/explorer": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "ooni/probe-desktop": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "opawg/user-agents": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "open-agent-safety/openagentsafety": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "open-retractions/open-retractions": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "open-stage/python-gdtf": {
+  "pyproject.toml": [
+   "FILES:LICENSE",
+   "toml:license-files"
+  ]
+ },
+ "open-stage/python-psn": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:{text}"
+  ]
+ },
+ "open-starlab/preprocessing": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "open-streaming-platform/open-streaming-platform": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "open-telemetry/opentelemetry-js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "open-web-analytics/open-web-analytics": {
+  "composer.json": [
+   "GPL-2.0",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-2.0-only",
+   "json:string"
+  ]
+ },
+ "openadaptai/openadapt": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "openai/whisper": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "openaleph/ftm-lakehouse": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "openassetio/openassetio-comfyui": {
+  "pyproject.toml": [
+   "Apache Software License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "openaustralia/twfy": {
+  "composer.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "openbmb/voxcpm": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "opencivicdata/pupa": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "opencivicdata/python-opencivicdata": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "opencode-projects-atlasrearden8/cosplay-build-planner-cli": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "opendatalab/mineru": {
+  "pyproject.toml": [
+   "LicenseRef-MinerU-Open-Source-License",
+   "toml:string"
+  ]
+ },
+ "openfisca/openfisca-core": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "openfoodfacts/openfoodfacts-python": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "openfoodfacts/openfoodfacts-server": {
+  "package.json": [
+   "GNU Affero General Public License",
+   "json:string"
+  ]
+ },
+ "openfoodfacts/robotoff": {
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "openfootball/football.json": {
+  "package.json": [
+   "Public Domain",
+   "json:string"
+  ]
+ },
+ "opengateapp/opengate": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "opengento/magento2-gdpr": {
+  "composer.json": [
+   "MIT",
+   "json:array"
+  ]
+ },
+ "openhands/openhands": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "openlegaldata/oldp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "openlightingproject/open-fixture-library": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "openmined/psi": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "openownership/beneficial-ownership-explorer": {
+  "pyproject.toml": [
+   "AGPLv3",
+   "toml:{text}"
+  ]
+ },
+ "openownership/bods-uk-psc-pipeline": {
+  "pyproject.toml": [
+   "AGPLv3",
+   "toml:{text}"
+  ]
+ },
+ "openownership/bodsriskdetection": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "openownership/visualisation-tool": {
+  "package.json": [
+   "Apache License 2.0",
+   "json:string"
+  ]
+ },
+ "openpanel-dev/openpanel": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "openplayerjs/openplayerjs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "openpreserve/fido": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "openreview/openreview-py": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "opensanctions/followthemoney": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "opensanctions/yente": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "openseadragon/openseadragon": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "openstates/api-v3": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "openstates/openstates-core": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "opentimelineio/otio-aaf-adapter": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "opentimelineio/otio-cmx3600-adapter": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "opentimelineio/otio-fcp-adapter": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "opentimelineio/otio-fcpx-xml-adapter": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "opentimelineio/raven": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "opentypejs/opentype.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "openwebgal/webgal": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "openwpm/openwpm": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "opopina/fashioncraft": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "orestbida/cookieconsent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ory/keto": {
+  "package.json": [
+   "Apache 2.0",
+   "json:string"
+  ]
+ },
+ "oss-invisible/playwright": {
+  "pyproject.toml": [
+   "LicenseRef-PolyForm-Noncommercial-1.0.0 AND Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "oss-invisible/selenium": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "oukeming64-tech/direct-light": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "owenpkent/offloader": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "p0n1/epub_to_audiobook": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "paddlepaddle/paddleocr": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "pagedjs/pagedjs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "panathea/art_of_chording": {
+  "package.json": [
+   "CC-BY-SA-4.0",
+   "json:string"
+  ]
+ },
+ "papa-torb/adtruth": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "parler-haut-interagir-librement/stockroom-bundle": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "parler-haut-interagir-librement/stockroom": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "patrickhulce/third-party-web": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "paulrosen/abcjs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "penpot/penpot": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "perarnia/fspy": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "perfanalytics/pose2sim": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "perminder-klair/subwave": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pforret/pf_kijkwijzer": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "phaserjs/phaser": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "phonism/genrec": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "piersdeseilligny/betterfountain": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pimcore/pimcore": {
+  "composer.json": [
+   "proprietary",
+   "json:string"
+  ]
+ },
+ "pipeboard-co/meta-ads-mcp": {
+  "pyproject.toml": [
+   "BUSL-1.1",
+   "toml:{text}"
+  ]
+ },
+ "pipecat-ai/pipecat": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "pivotshare/avails": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pixelfed/pixelfed": {
+  "composer.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "pixijs/pixijs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pku-yuangroup/open-sora-plan": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "playcanvas/engine": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "playcanvas/supersplat": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "plotly/plotly.js": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ],
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pluginpal/strapi-plugin-publisher": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pmaher86/blacksquare": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "pmndrs/react-three-fiber": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "podcastindex-org/web-ui": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "podlove/podlove-publisher": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "polarch/jsambisonics": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "policyengine/policyengine-core": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: GNU Affero General Public License v3",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "policyengine/policyengine-us": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: GNU Affero General Public License v3",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "postfalcon/postfalcon": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "posthog/posthog": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "postmill-ai/postmill-app": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "postra-app/postra-app": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "powerapi-ng/powerapi": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "prebid/prebid.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "pressbooks/pressbooks": {
+  "composer.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "pretalx/pretalx": {
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "pretix/pretix": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "prh/prh": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "privacy-tech-lab/privacy-pioneer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "probberechts/soccerdata": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "prof-spock/lilypondtobandvideoconverter": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "project-osrm/osrm-backend": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "FILE:LICENSE.TXT",
+   "toml:{file}"
+  ]
+ },
+ "projectblacklight/blacklight": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "projectmirador/mirador": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "promisingcoder/metaadscollector": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "protectai/llm-guard": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "protomaps/basemaps": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "provemark/content-credentials": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "pubpub/pubpub": {
+  "package.json": [
+   "GPL-2.0+",
+   "json:string"
+  ]
+ },
+ "pwinckles/rocfl": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "py-pdf/pypdf": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "pyannote/pyannote-audio": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "pydata/xarray": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "pyecharts/pyecharts": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "pyinat/naturtag": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "pymc-labs/pymc-marketing": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "pyroqbit/ardour-mcp": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "pysport/kloppy": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "pysteps/pysteps": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "pytroll/satpy": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "pyvrp/pyvrp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "pzfreo/build123d-mcp": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "qbming/bilibilisponsorblock-danmaku": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "qdrant/qdrant": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "qeoplkm/ad-pipeline-mvp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "qiayue/pvuv.ai": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "qiutongxue/oba-live-tool": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "quartz/chartbuilder": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "qurator-spk/dinglehopper": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "qurator-spk/eynollah": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "qwikdev/partytown": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "radarr/radarr": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "radiorabe/nowplaypadgen": {
+  "pyproject.toml": [
+   "AGPL-3",
+   "toml:poetry"
+  ]
+ },
+ "rafaelcaricio/scte35": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "raian/filmagent": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "raincloudthedragon/davinci-resolve-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "rainvare/eca": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "ranajahanzaib/ai-media-provenance-checker": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "rdkcentral/lightning-sdk": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "rdkcentral/thunderjs": {
+  "package.json": [
+   "apache",
+   "json:string"
+  ]
+ },
+ "react-native-tvos/react-native-tvos": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "readium/r2-shared-js": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "readium/readium-css": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "rebrowser/rebrowser-patches": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "recoupable/recoup-agent-apis": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "remarkjs/remark-lint": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "remotion-dev/remotion": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE.md",
+   "json:string"
+  ]
+ },
+ "remp2020/crm-skeleton": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "rendurdreams/ship-tickets": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "renpy/renpy": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "resemble-ai/chatterbox": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "resemble-ai/perth": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "resourcespace/resourcespace": {
+  "composer.json": [
+   "documentation/licenses/resourcespace.txt",
+   "json:string"
+  ],
+  "package.json": [
+   "documentation/licenses/resourcespace.txt",
+   "json:string"
+  ]
+ },
+ "retextjs/retext": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "revive-adserver/revive-adserver": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "rik-python/comfyui-comfy-pro-alpha-generator": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "rishin-sharma/corpuscustody": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "rism-digital/verovio": {
+  "pyproject.toml": [
+   "LGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "rjkat/anagrind": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "roadtomythicglory/lancelot-ai": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "robert-dean/deadair": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "roblox/sentinel": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "roboflow/supervision": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "roboflow/trackers": {
+  "pyproject.toml": [
+   "Apache License 2.0",
+   "toml:{text}"
+  ]
+ },
+ "ronanguilloux/isocodes": {
+  "composer.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "roostorg/coop-integration-example": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "roostorg/coop": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "rosettatype/hyperglot": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "rss-bridge/rss-bridge": {
+  "composer.json": [
+   "UNLICENSE",
+   "json:string"
+  ]
+ },
+ "rtr-nettest/rmbtws": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "russellsamora/scrollama": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "s1m0n38/soccerapi": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "safetymp/autonomous-ehs-management": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "saleor/saleor": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "sammdot/plover-maajik": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "sampotts/plyr": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "samsung/wits": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "samuelgursky/davinci-resolve-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sandflow/imscjs": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ]
+ },
+ "scidsg/hushline": {
+  "pyproject.toml": [
+   "AGPL 3.0",
+   "toml:poetry"
+  ]
+ },
+ "scitools/cartopy": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "scitools/iris": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "screentinker/screentinker": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sct/overseerr": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "scumunna/adcp-trader": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "seatv/grestorer": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:{text}"
+  ]
+ },
+ "seerr-team/seerr": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "seevee/weather_alerts_card": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sehatakuro/xdts": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "selfagency/mastodont": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "serathill/ai-transparency-notice-generator": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "service-bot/servicebot": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "servo/font-kit": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "shadowban-eu/shadowban-eu-frontend": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "shaka-project/shaka-player": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "shawnrushefsky/dmcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sherlock-project/sherlock": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "shmsw25/factscore": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "shurshun/count-in": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "sidloki/alis": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "sign-language-translator/sign-language-translator": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "sign/simple-video-utils": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "signalk/signalk-server": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "sigsep/open-unmix-pytorch": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "sile-typesetter/sile": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sillytavern/sillytavern": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "silnrsi/pysilfont": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "simonw/datasette": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "sitespeedio/browsertime": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "sitespeedio/coach": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sitespeedio/sitespeed.io": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "skdonthi/tv-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "slayingripper/spectrumalert": {
+  "pyproject.toml": [
+   "GPL-3.0-only",
+   "toml:{text}"
+  ]
+ },
+ "slifty/tvarchive-duplitron": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "smthemex/comfyui_foleycrafter": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "smthemex/comfyui_stable_makeup": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "sodadata/soda-core": {
+  "pyproject.toml": [
+   "Proprietary",
+   "toml:{text}"
+  ]
+ },
+ "soderlind/ai-alt-text": {
+  "composer.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ],
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sisyfos-audio-controller": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sofie-atem-connection": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sofie-atem-state": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sofie-casparcg-launcher": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sofie-core": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sofie-hyperdeck-connection": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sofie-automation/sofie-quantel-gateway": {
+  "package.json": [
+   "GPL-2.0-or-later",
+   "json:string"
+  ]
+ },
+ "solvespace/solvespace": {
+  "package.json": [
+   "GNU GPL V3",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "sonarr/sonarr": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "sonyresearch/woosh": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "soundshed/soundshed-app": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "souzatharsis/podcastfy": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "speechbrain/speechbrain": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "speedcontrol/nodecg-speedcontrol": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "speeno/hwpx-c2pa": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "spheras/backingtrainer": {
+  "package.json": [
+   "GPL-3.0",
+   "json:string"
+  ]
+ },
+ "spkane/freecad-addon-robust-mcp-server": {
+  "pyproject.toml": [
+   "Apache-2.0 AND MIT",
+   "toml:string"
+  ]
+ },
+ "sportsdataverse/sportsdataverse-py": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "spotify/pedalboard": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "spytrap-org/spytrap-adb": {
+  "Cargo.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "st2110/crate-nmos": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "stanford-oval/churro": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "stchris/ftm-random": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "stefanw/bibbot": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "stemdeckapp/stemdeck": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ],
+  "pyproject.toml": [
+   "AGPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "stepnote-dev/stepnote-js": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "stevebauman/location": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "strapi/strapi": {
+  "package.json": [
+   "SEE LICENSE IN LICENSE",
+   "json:string"
+  ]
+ },
+ "streaming-video-technology-alliance/common-media-library": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "streamlink/streamlink": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "streamshapers/streamshapers-ferryman": {
+  "package.json": [
+   "GNU",
+   "json:string"
+  ]
+ },
+ "style-dictionary/style-dictionary": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "sudarshanchaudhari/signageqamcpserver": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "suffolklitlab/alkiln": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "suffolklitlab/docassemble-altoolbox": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "suffolklitlab/docassemble-assemblyline": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "superflytv/ograf-server": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "superkabuki/threefive_is_scte35": {
+  "pyproject.toml": [
+   "Sleepycat",
+   "toml:string"
+  ]
+ },
+ "superkabuki/x9k3": {
+  "pyproject.toml": [
+   "Sleepycat",
+   "toml:string"
+  ]
+ },
+ "survos/omc": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sutton-signwriting/core-php": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sutton-signwriting/core-py": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:poetry"
+  ]
+ },
+ "sutton-signwriting/core": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sutton-signwriting/font-db": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sutton-signwriting/font-ttf": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sutton-signwriting/sgnw-components": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sutton-signwriting/signmaker": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "svayatta/pratidhvani": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "sveltejs/svelte": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "svg/svgo": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "sweriko/horde": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "swetechinc/provenancepath": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "swivid/f5-tts": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:{text}"
+  ]
+ },
+ "t04glovern/stubber": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tahasiddiquii/invoice-ap-agent": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "talmolab/sleap-nn": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "talmolab/sleap": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:{text}"
+  ]
+ },
+ "tattle-made/feluda": {
+  "pyproject.toml": [
+   "FILE:LICENSE.md",
+   "toml:{file}"
+  ]
+ },
+ "tealamenta/pseudonymisation-ner": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "techtharun/foodguard": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "teijo/jquery-bracket": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "textlint-ja/textlint-rule-preset-ai-writing": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "textlint-ja/textlint-rule-preset-ja-technical-writing": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "textlint-ja/textlint-rule-preset-jtf-style": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "thaisrego21/pgr-sistema": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "the-draupnir-project/draupnir": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "the-koi-pond/de-koi": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "the-markup/blacklight-collector": {
+  "package.json": [
+   "https://github.com/the-markup/blacklight-collector#licensing",
+   "json:string"
+  ]
+ },
+ "thegetty/scores": {
+  "package.json": [
+   "SEE LICENSE IN https://github.com/thegetty/quire/blob/main/LICENSE",
+   "json:string"
+  ]
+ },
+ "thegreenwebfoundation/co2.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "thomasbarkats/flash-epilepsy-guard": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "thorn-oss/perception": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "thoth-pub/thoth": {
+  "Cargo.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "thumbor/thumbor": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "thumbsup/exiftool-json-db": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tianchaodaxing-beep/pandao-caption-conform": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ticklect/tvdoctor": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "titusz/onixcheck": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "tkarabela/pysubs2": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "tmedwards/sugarcube-2": {
+  "package.json": [
+   "BSD-2-Clause",
+   "json:string"
+  ]
+ },
+ "tmoody1973/badgerbrief": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tokawa-ms/openteleprompter": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tokoroten/iris-pse-detection": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "tonejs/tone.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tools-mcp/vessel-traffic-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tooooa/agentmark": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "topojson/topojson": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "tracking-exposed/facebook": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "tracking-exposed/trex": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "translate/translate": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "traviswheelerlab/diplomat": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "treosh/lighthouse-ci-action": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "trillboards/dooh-agent-example": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "triptych/opera-omnia-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tryghost/ghost": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tryolabs/norfair": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:poetry"
+  ]
+ },
+ "trypostit/trypost": {
+  "composer.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "trysac/u289-tracker-audit": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tsukumijima/jikkyo-api": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "tuomoku/spx-gc": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "txuritan/ao3fti": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "u-c4n/autocad-mcp": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "ua-parser/uap-core": {
+  "package.json": [
+   "Apache-2.0",
+   "json:licenses[] (deprecated)"
+  ]
+ },
+ "ucx0204/carrotmangatranslator": {
+  "package.json": [
+   "GPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "ultralytics/ultralytics": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:{text}"
+  ]
+ },
+ "umami-software/umami": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "unbabel/comet": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:poetry"
+  ]
+ },
+ "unbabel/openkiwi": {
+  "pyproject.toml": [
+   "AGPL-3.0",
+   "toml:poetry"
+  ]
+ },
+ "unclecode/crawl4ai": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "unheat/kites": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "unicode-org/text-rendering-tests": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "unidata/metpy": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:{text}"
+  ]
+ },
+ "unidata/siphon": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:{text}"
+  ]
+ },
+ "unitaryai/detoxify": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: Apache Software License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "universalviewer/universalviewer": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "unleash/unleash": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "upscayl/upscayl": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "urchade/gliner": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "usefathom/fathom": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ushahidi/platform": {
+  "composer.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "uvacw/osd2f": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "vale-cli/vale-action": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "valhalla/valhalla": {
+  "Cargo.toml": [
+   "MIT",
+   "toml:string"
+  ],
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "vapoursynth/vapoursynth": {
+  "pyproject.toml": [
+   "LGPL-2.1-or-later",
+   "toml:string"
+  ]
+ },
+ "varthe/redirecterr": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "vbel254/credentio-local-checker": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "veedstudio/open-edit": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "vega/altair": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "vega/vega-lite": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "vega/vega": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "vercel/satori": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "videlais/extwee": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "video-dev/hls.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "videojs/video.js": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "videojs/videojs-contrib-ads": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "vilcans/screenplain": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "visgl/deck.gl": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "vivliostyle/vivliostyle.js": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "vogloblinsky/nutrition-web-components": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "vpetersson/podcast-rss-generator": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "vufind-org/vufind": {
+  "composer.json": [
+   "GPL-2.0-only",
+   "json:string"
+  ]
+ },
+ "wagtail/wagtail": {
+  "pyproject.toml": [
+   "BSD-3-Clause",
+   "toml:string"
+  ]
+ },
+ "wan-video/wan2.1": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "wan-video/wan2.2": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "wangngo/offshoot-resolve-dit": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "wardrobe-hq/wardrobe": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "wassermanproductions/circle-take": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "wavbee/ddex-ern-validate": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "wavmark/wavmark": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "wayne-wu/webgpu-crowd-simulation": {
+  "package.json": [
+   "BSD-3-Clause",
+   "json:string"
+  ]
+ },
+ "web-push-libs/pywebpush": {
+  "pyproject.toml": [
+   "MPL-2.0",
+   "toml:string"
+  ]
+ },
+ "web-push-libs/web-push": {
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "weblateorg/weblate": {
+  "pyproject.toml": [
+   "GPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "webrecorder/archiveweb.page": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "webrecorder/browsertrix-crawler": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "webrecorder/py-wacz": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "webrecorder/wabac.js": {
+  "package.json": [
+   "AGPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "weifeng2333/videocaptioner": {
+  "pyproject.toml": [
+   "GPL-3.0",
+   "toml:{text}"
+  ]
+ },
+ "wendy7756/podcast-transcriber": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "wendytg/ao3_api": {
+  "pyproject.toml": [
+   "License :: OSI Approved :: MIT License",
+   "toml:classifiers (deprecated)"
+  ]
+ },
+ "whichbrowser/parser-javascript": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "whimsicalcoder/dooh-bid-validator": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "whyalwaysrose/presidentielle-2027": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "wildlifedatasets/wildlife-datasets": {
+  "pyproject.toml": [
+   "AGPL-3.0-or-later",
+   "toml:string"
+  ]
+ },
+ "wildlifedatasets/wildlife-tools": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "wildwinter/screenplay-tools": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "wiltodelta/remove-ai-watermarks": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:{text}"
+  ]
+ },
+ "wireservice/agate": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "wireservice/csvkit": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "withqwerty/reep": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "wled/wled": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "wolfgangrush/pseudonymisation-gateway": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "wooorm/dictionaries": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "woulongplum/newspaper-route-manager": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "wradlib/wradlib": {
+  "pyproject.toml": [
+   "FILE:LICENSE.txt",
+   "toml:{file}"
+  ]
+ },
+ "wrinkle1146/bsb-subtitle-sponsor-detector": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "writerslogic/c2pa-text-binding": {
+  "Cargo.toml": [
+   "MIT OR Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "wrklst/indie-label-royalty-management": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ],
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "wrklst/label-office": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ],
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "wrong-nebula/sculta": {
+  "package.json": [
+   "GPL-3.0-or-later",
+   "json:string"
+  ]
+ },
+ "wwbn/avideo": {
+  "composer.json": [
+   "proprietary",
+   "json:string"
+  ]
+ },
+ "x007xyz/flycut-caption": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "xeokit/xeokit-sdk": {
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "xercode/metadata-onix-lib": {
+  "composer.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "xibosignage/xibo-cms": {
+  "composer.json": [
+   "AGPL-3.0",
+   "json:string"
+  ],
+  "package.json": [
+   "AGPL-3.0",
+   "json:string"
+  ]
+ },
+ "xiph/rav1e": {
+  "Cargo.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "xixihhhh/clipforge": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "xucroyuri/how-to-make-script": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "y-lohse/inkjs": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "yanjieze/gmr": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "yanstd888/humanizer-lint": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "yassine2med/toolbox-talk-generator": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "yellowpeach0228/consent-vs-implicit-tracking": {
+  "package.json": [
+   "ISC",
+   "json:string"
+  ]
+ },
+ "yisibl/resvg-js": {
+  "Cargo.toml": [
+   "MPL-2.0",
+   "toml:string"
+  ],
+  "package.json": [
+   "MPL-2.0",
+   "json:string"
+  ]
+ },
+ "yksanjo/rights-mcp": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ynput/ayon-core": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ynput/ayon-launcher": {
+  "pyproject.toml": [
+   "FILE:LICENSE",
+   "toml:{file}"
+  ]
+ },
+ "ynput/openpype": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:poetry"
+  ]
+ },
+ "yoshi5534/voxelsieve": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "ystv/ystv-sports-graphics": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "yt-dlp/yt-dlp": {
+  "pyproject.toml": [
+   "Unlicense",
+   "toml:string"
+  ]
+ },
+ "yuma-m/pychord": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "yuqisun/chartwright": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "ywythu/comfyui_shmt": {
+  "pyproject.toml": [
+   "LICENSE",
+   "toml:string"
+  ]
+ },
+ "yzhao062/pyod": {
+  "pyproject.toml": [
+   "BSD-2-Clause",
+   "toml:string"
+  ]
+ },
+ "zappbrandigan/cwr-parser": {
+  "package.json": [
+   "Apache-2.0",
+   "json:string"
+  ]
+ },
+ "zarr-developers/zarr-python": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:string"
+  ]
+ },
+ "zeitonline/scrolleo": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "zerodensity/ograf-studio": {
+  "package.json": [
+   "AGPL-3.0-only",
+   "json:string"
+  ]
+ },
+ "zerodytrash/simple-youtube-age-restriction-bypass": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "zerone-agents/agent-runtime": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "zfturbo/music-source-separation-training": {
+  "pyproject.toml": [
+   "MIT AND CC-BY-NC-4.0",
+   "toml:string"
+  ]
+ },
+ "zhnsanso/bilibili-evolved-sponsor-skip": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "zhouxiaoka/autoclip": {
+  "pyproject.toml": [
+   "MIT",
+   "toml:{text}"
+  ]
+ },
+ "zicojiao/worldcupvoice": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "zizzamia/perfume.js": {
+  "package.json": [
+   "MIT",
+   "json:string"
+  ]
+ },
+ "zoharbabin/due-diligence-agents": {
+  "pyproject.toml": [
+   "Apache-2.0",
+   "toml:string"
+  ]
+ },
+ "zulko/moviepy": {
+  "pyproject.toml": [
+   "MIT License",
+   "toml:{text}"
+  ]
+ },
+ "zyddnys/manga-image-translator": {
+  "pyproject.toml": [
+   "GPL-3.0-only",
+   "toml:string"
+  ]
+ },
+ "zz-plant/flash-guard": {
+  "package.json": [
+   "Unlicense",
+   "json:string"
+  ]
+ }
+}

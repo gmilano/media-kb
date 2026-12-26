@@ -1,0 +1,12 @@
+#!/bin/bash
+# Pass 165 repair gate, as a pre-commit hook.
+#   install:  ln -sf ../../compose/code/p165-manifest-gate/pre-commit .git/hooks/pre-commit
+# Fails the commit when any REPO has a live unqualified permissive licence cell that
+# another row of this KB contradicts. Repo-scoped per 164-R2, not row-scoped.
+root="$(git rev-parse --show-toplevel)"
+python3 -I "$root/compose/code/p165-manifest-gate/repo_gate.py" "$root" || {
+  echo
+  echo "REPAIR GATE FAILED — fix the licence cell IN PLACE (do not append a correction row:"
+  echo "163-R6 says a correction published as a new row leaves the defective row live)."
+  exit 1
+}

@@ -10125,7 +10125,7 @@ is by construction a client of remote APIs it cannot vendor, fork or embed — a
 |---|---|---|---|---|---|
 | Postiz | `github.com/gitroomhq/postiz-app` | **AGPL-3.0**, 34,478 B | 43,907 | 8,513 | 2026-12-16 |
 | Easel | `github.com/ZJU-REAL/Easel` | **Apache-2.0**, 11,357 B | 5,432 | 890 | 2026-12-07 |
-| Mixpost | `github.com/inovector/mixpost` | **MIT**, 1,120 B → 1,020 B | 4,029 | 619 | 2026-12-16 |
+| Mixpost | `github.com/inovector/mixpost` | 🔴 **AGPL-3.0** (`LICENSE.md` 34,523 B, re-read 2026-12-26, badge `AGPL-3.0`) — *this cell said `MIT`; repaired pass 165* | 4,029 | 619 | 2026-12-16 |
 | Social Media Agent | `github.com/langchain-ai/social-media-agent` | **MIT**, 1,066 B → 1,020 B | 3,095 | 557 | 2026-12-15 |
 | BrightBean Studio | `github.com/brightbeanxyz/brightbean-studio` | **AGPL-3.0**, 34,523 B | 2,726 | 613 | 2026-12-16 |
 | TryPost | `github.com/trypostit/trypost` | **AGPL-3.0**, 34,020 B | 1,693 | 367 | 2026-12-16 |

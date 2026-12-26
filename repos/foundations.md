@@ -15115,3 +15115,56 @@ identifier that behaves; a table identifier is a captured token. The same public
 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT**, 1,101 B | 6,605 / 1,050 | **2026-12-26** | 3D/animation style reproduction — and therefore the **cheapest available test case for an Art 50 / likeness provenance gate**. |
 | [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | **MIT**, 1,088 B | 2,066 / 538 | **2026-12-26** | MIT business-app framework (CRM, quoting, cost tracking). **The only permissive ERP-shaped substrate found this pass** — see `verticals/solutions.md`. |
 | [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 🔴 **GPL-3.0**, `COPYING` **35,151 B** | 8,015 / 3,689 | **2026-12-26** | Catalogued **because an aggregator listed it as Apache-2.0**. Deploy unmodified, integrate over its API; do not vendor it. |
+
+---
+
+## Pass 165 (2026-12-26) — the foundational layer under the agentic-media wave, and what its licences cost
+
+**The shape of this pass's crop.** Sixteen permissive media agents were verified (see `agents/top.md`),
+and **not one of them is a foundation** — they are skills, control planes and benchmarks that sit *on
+top of* a small number of rendering and transcoding substrates. The foundations under them, read by
+bytes this pass:
+
+| repo | licence (bytes, title verified) | ★ / forks | pushed | why it is foundational |
+|---|---|---|---|---|
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **MIT**, 1,065 B | **18,791** / 1,438 | **2026-12-26** | The **agent-facing surface over FFmpeg**. Not a codec — the *interface contract* between a language model and the transcoder every media pipeline already runs. The largest permissive media-agent repo in this KB. |
+| [b-editor/beutl](https://github.com/b-editor/beutl) | **MIT**, 1,068 B | 1,265 / 67 | **2026-12-26** | A compositing/motion-graphics **application** that is MIT — rare. Most editors at this level are GPL (Shotcut, Kdenlive) or proprietary. Vendorable. |
+| [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | **MIT**, 1,087 B | 1,042 / 172 | **2026-12-26** | The **MCP control plane over ComfyUI** — the generative-image/video graph runner that most studio pipelines standardise on. |
+| [FrontierVideo/FrontierVideo](https://github.com/FrontierVideo/FrontierVideo) | **Apache-2.0**, 11,357 B | 260 / 5 | **2026-12-26** | A **benchmark**, and therefore the only artefact here that can answer *"is the agent good enough?"* with a number. |
+| [PhiloLabs/agentic-vbench](https://github.com/PhiloLabs/agentic-vbench) | **Apache-2.0**, 11,357 B | 123 / 33 | 2026-12-20 | Post-production-specific benchmark; pairs with the above. |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0**, `LICENSE` **35,141 B** | 333 / 37 | 2026-12-18 | The only **MAM + linear playout** system found alive this pass. Catalogued as a system to **run**, not a component. |
+
+**Byte-level note on the two Apache-2.0 rows:** both are **11,357 B**, the unmodified GitHub template.
+`Alibaba-VELLDEPTH/MetaVideoAgent` is **11,358 B** — one byte more — which is the appendix copyright
+line being filled in. **A one-byte difference between two Apache-2.0 files is the boilerplate, not a
+licence difference**, and it is exactly why `148-R3` forbids the byte count as an identity test even
+while `165-R11` uses it as an integrity check.
+
+### 🥇🥇 The cheapest integrity check this KB has: `MIT = 1,057 B + len(holder)`
+
+Confirmed **predictively, 9 of 9**, on licences read this pass (table in `agents/top.md`). Holder length
+counted from the file's own copyright line; byte count taken from the **saved file**, never from
+`$(curl -s …)`, which strips the trailing newline and reports every count exactly 1 B short
+(`164-R6`).
+
+**What the law does and does not license you to conclude:**
+
+* ✅ **A file calling itself MIT whose length ≠ `1,057 + len(holder)` has been MODIFIED** and must be
+  read. That is a free, exact, one-arithmetic-operation triage over a 4,121-slug catalogue.
+* 🔴 **It is NOT an identity test.** `WWBN/AVideo` carries the MIT *grant verb* and the JSON License's
+  *"used for Good, not Evil"* (`160-R1`); a conforming byte count would not have caught it. `148-R3`
+  stands.
+
+### What was searched for and did NOT exist — recorded, because an absence written down is data
+
+| probe | result |
+|---|---|
+| `subtitle dubbing agent AI license:mit pushed:>2026-09-01 stars:>100` | **0** |
+| `broadcast media agent license:mit pushed:>2026-09-01 stars:>60` | **0** |
+| `video production agent license:apache-2.0 pushed:>2026-10-01 stars:>80` | **2** (both benchmarks, catalogued above) |
+
+🔴 **`165-G1` — the permissive agentic layer in M&E is post-production and short-form only.** Dubbing,
+subtitling, broadcast operations and playout — the parts of the industry carrying the most regulatory
+duty in all four regions — have **no permissive agent layer at this star floor**. The nearest thing is
+`kajisho5/ffmpeg-skill`, which is a transcoder interface, not a dubbing system. **This is the clearest
+build-vs-buy gap this KB has published, and it is placed where the regulation is.**

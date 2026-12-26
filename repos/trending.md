@@ -10,6 +10,86 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 165) — 🥇🥇🥇 **every self-hosted media platform this pass could verify is copyleft — four of four, not one permissive**
+
+The infrastructure question this pass answers is not which platform is best but **which licence a studio
+inherits by deploying one.** Four self-hosted media platforms, all alive within the last eight days, all
+read by bytes with the title line verified:
+
+| platform | repo | licence (bytes, title verified) | ★ / forks | pushed | layer |
+|---|---|---|---|---|---|
+| **Nebula** | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0** — `LICENSE` **35,141 B** | 333 / 37 | 2026-12-18 | **MAM + broadcast automation + linear playout** |
+| **MediaCMS** | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 🔴 **AGPL-3.0** — `LICENSE.txt` **33,902 B** | 5,220 / 992 | 2026-12-24 | video/media CMS |
+| **LibreTime** | [libretime/libretime](https://github.com/libretime/libretime) | 🔴 **AGPL-3.0** — `LICENSE` **34,523 B** | 946 / 254 | 2026-12-25 | radio broadcast & automation |
+| **AzuraCast** | [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | 🔴 **AGPL-3.0** — `LICENSE.md` **34,283 B** | 4,158 / 771 | 2026-12-25 | self-hosted web radio suite |
+
+📌 **Four of four copyleft, three of them AGPL-3.0 — the licence whose §13 reaches users over a
+network, which is exactly how a media platform is consumed.** The engagement shape this forces is
+unambiguous and is the same one `repos/foundations.md` has recorded for Dolibarr: **deploy unmodified,
+integrate over the API, never vendor.** Note the byte spread — 33,902 / 34,283 / 34,523 — three AGPL-3.0
+files, **three different lengths**, which is `148-R3` in one row: the length tracks the copyright block
+and the markdown wrapper, not the licence.
+
+### 🥇🥇🥇 A licence names its SIBLING in order to point you at it — and it cost 52 false positives
+
+`165-R1`, which generalises `164-R3` one family over. **Canonical GPL-3.0 (35,149 B) contains
+"Lesser General Public License" once**, in its closing *How to Apply* instructions, recommending the
+LGPL for libraries. **Canonical LGPL-3.0 opens by incorporating "version 3 of the GNU General Public
+License" by reference.** And canonical GPL-3.0 names **"Affero" three times** with §13 *titled* with it
+(`164-R3`). Each licence names its sibling; a substring detector reads the **cross-reference as the
+grant**:
+
+| file read | affero hits | "lesser" hits | bytes | truth |
+|---|---|---|---|---|
+| `acly/comfyui-tooling-nodes` `LICENSE` | 3 | **1** | 35,149 | canonical **GPL-3.0** |
+| `advplyr/audiobookshelf` `LICENSE` | 3 | **1** | 35,104 | canonical **GPL-3.0** |
+| `9eye9/9eye` `LICENSE` | **16** | 0 | 34,523 | canonical **AGPL-3.0** |
+
+**My naive classifier mis-tagged 52 canonical GPL-3.0 files as LGPL-3.0 on that single mention — the
+largest false-positive class of the pass, 52 of 172.** The fix is one line of principle: **decide a
+family by the EARLIEST licence TITLE in document order, never by a mention anywhere in the body.**
+
+### 🥇🥇 The channel law gets a correction: `raw` case-sensitivity is per-SEGMENT
+
+This KB has carried *"`raw` is CASE-SENSITIVE (`48-L3`)"* since pass 163 and applied it to whole slugs.
+Measured this pass:
+
+| probe | result |
+|---|---|
+| `raw…/calesthio/OpenMontage/HEAD/README.md` | **200** |
+| `raw…/CalesThio/OpenMontage/HEAD/README.md` | **200** |
+| `raw…/calesthio/openmontage/HEAD/README.md` | **200** |
+| `search/repositories` `repo:` with wrong owner case (pass 164) | **miss** |
+
+🥇 **`raw` is case-INSENSITIVE in the owner/repo segments and case-SENSITIVE in the PATH segment.**
+`165-R3`. The practical consequence is a real saving: a licence sweep needs **path spelling variants**
+(`LICENSE` / `LICENCE` / `license` / `COPYING`) but needs **no owner/repo case variants at all** —
+while `search/repositories`' `repo:` qualifier still does. **Two channels, two opposite case rules,
+and this KB had merged them into one.**
+
+### 🥇🥇 `raw` serves `HEAD` as a ref — `165-P3` HIT, and it halves every future census
+
+| ref | `OpenTimelineIO/LICENSE.txt` |
+|---|---|
+| `HEAD` | **200** |
+| `main` | 200 |
+| `master` | 200 |
+| invented repo at `HEAD` | **404** (control, same batch) |
+
+Every licence census this KB has ever run guessed `main` then `master`, doubling its request count.
+**`HEAD` resolves the default branch server-side.** This pass's sweep — 4,121 slugs × 4 manifests —
+completed in **104 seconds**, and the licence sweep (1,218 × 25 spellings) in **187 seconds**.
+`165-R4`.
+
+### 🔴 `curl -sI` and the blocked host: `000` is not `404`
+
+`www.census.gov` answers **`000` for a real page and `000` for an invented one**, with the proxy
+reporting `connect_rejected, HTTP 403 — this session's network settings don't allow this host`.
+🥇 **On a network-blocked host the status code cannot distinguish existence from blocking**, so a `000`
+must never be recorded as a 404 or as a zero. `raw.githubusercontent.com` in the same batch returned
+**200 for real and 404 for invented**, which is why it is this KB's only trusted existence oracle.
+Extends `164-R11`.
+
 ## 2026-12-26 (pass 164) — 🥇🥇🥇 **the infrastructure finding: the US and the EU bundle software into media the same way, and the BTOS series everyone quotes was cut in two by the Census Bureau**
 
 Pass 163 corrected its own EMEA headline by discovering that **NACE section J is "publishing

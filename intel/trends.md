@@ -22109,3 +22109,288 @@ artefact**, the same class as `48-L3`. **Corrected rather than re-published.**
    channel (`157-R3`, **thirteenth**), `pdftotext` without `-layout` (`157-R6`), a licence byte count
    as an identity test (`148-R3`), `git ls-remote` as proof of a current owner/name (`147-R3`), and a
    secondary roundup's stars or licence (**unusable a NINETEENTH time — Trend 729**).
+
+## Trend 730 (`#577`) — 🥇🥇🥇 **The field pass 164 made mandatory is the field that lies: the manifest is wrong in 48 of 53 disagreements**
+
+`165-P1` HIT on its letter, **REFUTED on its intent.** Swept over **all 4,121** distinct slugs: 1,984
+manifests in 1,834 repos, then every licence-file spelling for the 1,218 repos declaring one — 1,209
+files in 1,132 repos, **73 carrying two or more**. **53 disagreements**, comfortably past the 3 needed.
+
+Adjudicated against what this KB publishes: **47 "KB = FILE", 1 "KB = MANIFEST", 2 "no licence named",
+2 "third licence", 1 "names both"** — and **all three apparent KB defects dissolved on hand-reading
+(below), leaving ZERO.** `{"license":"MIT"}` is a scaffold default nobody revisits at relicensing.
+📌 **Following the nomination's mandatory instruction would have broken 47 correct rows and fixed
+none.** `165-R2`.
+
+## Trend 731 (`#578`) — 🥇🥇🥇 **A licence names its SIBLING to point you at it, and reading that as the grant cost 52 false positives**
+
+`165-R1`, generalising `164-R3` one family over. **Canonical GPL-3.0 (35,149 B) contains "Lesser
+General Public License" once**, in its closing *How to Apply* instructions recommending the LGPL for
+libraries. **Canonical LGPL-3.0 opens by incorporating "version 3 of the GNU General Public License"
+by reference.** GPL-3.0 names **"Affero" three times**, §13 *titled* with it.
+
+| file | affero | "lesser" | bytes | truth |
+|---|---|---|---|---|
+| `acly/comfyui-tooling-nodes` | 3 | **1** | 35,149 | canonical **GPL-3.0** |
+| `advplyr/audiobookshelf` | 3 | **1** | 35,104 | canonical **GPL-3.0** |
+| `9eye9/9eye` | **16** | 0 | 34,523 | canonical **AGPL-3.0** |
+
+**52 canonical GPL-3.0 files mis-tagged LGPL-3.0 on that one mention — the largest single
+false-positive class of the pass (52 of 172).** The rule: **decide the family by the EARLIEST licence
+TITLE in document order, never by a mention anywhere in the body.**
+
+## Trend 732 (`#579`) — 🥇🥇🥇 **The gate found 7 and five of them were the gate: every false positive has a nameable mechanism**
+
+`165-P4` **REFUTED** — the gate over the post-164 tree returned **7**, not zero, so pass 164's repair
+was incomplete. Hand-read:
+
+| mechanism | repo that exposed it | rule |
+|---|---|---|
+| a second project named in **prose**, owning its own licence | `acoustid/acoustid-server` (*"fed by `chromaprint`"*, LGPL-2.1); `blender/cycles` (*"(Blender app)"*, GPL-2.0+) | **`165-R6`** — `164-R4`'s multi-repo test counts **URLs**; it must count **PROJECTS NAMED** |
+| the qualification sits in a **DIFFERENT COLUMN** than the licence | `PostHog/posthog` — licence cell `MIT Expat`, **next cell** `ee/` | **`165-R7`** — the inverse of `163-R6` |
+| a **case-sensitive** family pattern | `cta-wave/device-observation-framework` — `COMMONS CLAUSE` vs `Commons Clause`, same licence, **both spellings written by this KB** | **`165-R8`** |
+| a licence claim from a **prose cell** | `catalalang/catala` — accused off a sentence about film tax credits | `161-R5`, **reproduced inside my own gate** |
+| a gate reading a **cached census** | the repair itself — gate reported pre-repair state **after a correct repair** | **`165-R9`** |
+
+After all five: **2 defects, both genuine.** 🥇 **A gate that cannot see the repair it exists to
+enforce is not a gate** — `165-R9` is the one every future instrument in this KB inherits.
+
+## Trend 733 (`#580`) — 🥇🥇🥇 **Two repos have now been "found" FIVE consecutive passes while a live bare-permissive row survived every repair**
+
+| repo | licence, verified by bytes this pass | the row that was still live |
+|---|---|---|
+| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | **AGPL-3.0**, `LICENSE` **34,523 B**, title *GNU AFFERO GENERAL PUBLIC LICENSE Version 3*, `remote network interaction` present, badge `AGPL-3.0` | `agents/trending.md:10174` — bare `MIT` |
+| [inovector/mixpost](https://github.com/inovector/mixpost) | **AGPL-3.0**, `LICENSE.md` **34,523 B**, same title, same discriminant, badge `AGPL-3.0` | `agents/top.md:10128` — `**MIT**, 1,120 B → 1,020 B` |
+
+Both named by pass 163. Both counted as repaired by pass 164. **Both still carried a live unqualified
+permissive cell when this pass began.** `164-R2` was stated as a rule about repos and **executed as a
+search over the repos already known** — which is why `165-P5`, my own prediction that the gate would
+find a defect *outside* the known four, is **REFUTED on its own falsifier: it found defects only
+inside them.** 📌 **The appends were not the leak. The repair was.** Both repaired in place; the gate
+then exits 0.
+
+## Trend 734 (`#581`) — 🥇🥇🥇 **`164-G1` closes by splitting: NAICS 51 has TWO correct values because Census runs TWO instruments**
+
+`165-P6` HIT, `165-P7` HIT. Reached over `raw`, `census.gov` being blocked:
+
+| source | NAICS 51 | national | identity |
+|---|---|---|---|
+| `btos-sectors.json` | **37.6 %** | 17.9 % | **AI Supplement 2026**, no cycle |
+| `census-btos-ai-biweekly-aug-2026.json` | **45.0 %** | 21.7 / 21.5 / **21.8 %** | **cycles 202614/615/616**, SE 0.3–0.4 pp, reference periods to 2026-07-26 |
+| **this KB** | **48.7 %** | — | 🔴 **none** |
+
+The mirror's own methodology says the two instruments are **"not comparable"**. 🥇 **The gap was one
+INSTRUMENT-IDENTITY wide, not one artefact wide** — and this KB's 48.7 % matches neither, so it is
+**relabelled "unverified — instrument unknown, no cycle, no wording vintage"**. `165-R5`:
+**`164-R9` is upgraded — a survey figure needs its INSTRUMENT as well as its cycle and wording.**
+
+## Trend 735 (`#582`) — 🥇🥇🥇 **The software-inside-media defect finally has a size: 20.1 points**
+
+| NAICS | sector | AI use |
+|---|---|---|
+| **51** | **Information** | **37.6 %** — highest of 19 sectors |
+| — | national, all businesses | 17.9 % |
+| **71** | **Arts, Entertainment & Recreation** | **17.5 %** — *below* the national mean |
+
+📌 Media straddles both. **Information is the top sector because software publishers are in it; the
+creative half of M&E is below average. Anyone quoting "media AI adoption" from NAICS 51 is quoting
+software, and the error is 20.1 points.** `163-R2` and `164-R8` named this defect in two statistical
+systems; **this is the first pass that can price it.** `165-R6`.
+
+## Trend 736 (`#583`) — 🥇🥇 **`raw` case-sensitivity is PER-SEGMENT, and this KB had merged two opposite rules**
+
+| probe | result |
+|---|---|
+| `raw…/calesthio/OpenMontage/HEAD/README.md` | **200** |
+| `raw…/CalesThio/OpenMontage/HEAD/README.md` | **200** |
+| `raw…/calesthio/openmontage/HEAD/README.md` | **200** |
+| `search/repositories` `repo:` with wrong owner case | **miss** (pass 164) |
+
+🥇 **`raw` is case-INSENSITIVE in owner/repo and case-SENSITIVE in the PATH.** `165-R3`. A licence
+sweep needs **path spelling variants** and **no owner/repo case variants**; `search/repositories` is
+the opposite. This KB carried *"`raw` is CASE-SENSITIVE (`48-L3`)"* and applied it to whole slugs —
+**correct about the path, wrong about the slug.**
+
+## Trend 737 (`#584`) — 🥇🥇 **`raw` serves `HEAD`: every licence census this KB has run was twice the size it needed to be**
+
+`165-P3` HIT. `HEAD` → 200 on a repo whose `main` and `master` also serve; invented repo at `HEAD` →
+**404** (control, same batch). Every prior census guessed `main` then `master`. **This pass's manifest
+sweep — 4,121 slugs × 4 files — ran in 104 s; the licence sweep, 1,218 × 25 spellings, in 187 s.**
+`165-R4`.
+
+## Trend 738 (`#585`) — 🥇🥇 **`MIT = 1,057 B + len(holder)`, confirmed PREDICTIVELY 9 of 9 — the cheapest integrity check in this KB**
+
+Holder counted from the file's own copyright line; bytes from the **saved file**, never `$(curl -s …)`
+(`164-R6`): `Orkas` 5→**1,062** · `Blotato` 7→**1,064** · `kajisho5` 8→**1,065** · `haidrrrry`
+9→**1,066** · `Yuto Terada` 11→**1,068** · `MartinDelophy` 13→**1,070** · `ReelCue contributors`
+20→**1,077** · `The Vidbucks Authors` 20→**1,077** · `Arthur R. Longbottom (artokun)` 30→**1,087**.
+
+🥇 **9/9.** This does **not** retire `148-R3`: it is not an identity test, because `WWBN/AVideo` carries
+the MIT grant verb plus the JSON License's *"used for Good, not Evil"* (`160-R1`) and a conforming
+length would not catch it. **What it gives is free triage: a file calling itself MIT whose length ≠
+`1,057 + len(holder)` HAS BEEN MODIFIED and must be read.** `165-R11`.
+
+## Trend 739 (`#586`) — 🥇🥇🥇 **The licence-TIME field two passes hunted in prose is a NAMED LICENCE FAMILY with an abbreviation**
+
+| repo | licence | bytes | badge | ★ |
+|---|---|---|---|---|
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 🕐 **FSL-1.1-MIT** — *Functional Source License 1.1, **MIT Future License*** | 5,318 B | ⚠️ `NOASSERTION` | **29,872** |
+
+Every use permitted except a **Competing Use**; **converts to MIT on a schedule written into the
+file**. `163-P3` cancelled this field on a zero; `164-R1` revived it on one repo; **this pass finds
+the field was standardised all along.** 📌 **Search it by NAME — `FSL-1.1-MIT`, `BUSL-1.1`,
+`Change Date`, `Change License` — not by past-tense prose**, which across 1,132 repos appeared in
+exactly **2**, both the same already-catalogued project. `165-R10`.
+
+## Trend 740 (`#587`) — 🥇🥇🥇 **The largest AI video project on GitHub is AGPL-3.0, and every self-hosted media platform is copyleft — four of four**
+
+[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — **91,157★ / 12,483
+forks, AGPL-3.0** (34,523 B, title verified) — is **larger than this KB's entire permissive
+media-agent set combined.** And the platform tier:
+**Nebula GPL-3.0 (35,141 B) · MediaCMS AGPL-3.0 (33,902 B) · LibreTime AGPL-3.0 (34,523 B) ·
+AzuraCast AGPL-3.0 (34,283 B)**.
+
+📌 **There is no Odoo of media.** The engagement shape is forced: **deploy unmodified, integrate over
+API, build the agentic layer as a separate permissive process.** The one permissive exception,
+[b-editor/beutl](https://github.com/b-editor/beutl) (MIT, 1,068 B), is an *application*, not a
+platform. **Three AGPL-3.0 files at three different byte lengths** is `148-R3` in a single row.
+
+## Trend 741 (`#588`) — 🥇 **Roundups unusable a TWENTIETH consecutive pass, and the pattern is now stable enough to state as a law**
+
+- **`RayVentura/ShortGPT`** offered as a current pick *"as of 22 Nov 2026"*: measured **8,295★,
+  last pushed 2025-02-10 — dead ~22 months.** Stars fine; **liveness is what would have burned a
+  studio.**
+- **`bytedance/deer-flow`** quoted *"about 75,200 stars"*; measured **86,805** — **13.4 % low**.
+- The round's most-cited media agent was given under a **slug that 422s**, with its **AGPL-3.0
+  unmentioned**; an agent directory listed SillyTavern *"open source free"* with **no licence**.
+
+🥇 **`165-P12` HIT. The law: a roundup's star count is usually close, and its licence and liveness are
+usually absent — which are the only two facts that decide whether a studio can use the thing.**
+
+## Trend 742 (`#589`) — 🔴 **My own instruments broke FOUR times and the KB was right wherever they accused it — a TENTH consecutive pass**
+
+1. **The naive licence classifier** read sibling cross-references as grants — **52 false positives**
+   (Trend 731).
+2. **`NOTICE` treated as a licence file.** Apache-2.0 §4(d) requires a NOTICE in derivative works, so
+   it carries **third-party attributions**: including it imported a *dependency's* Apache-2.0 into
+   `mfahsold/montage-ai`'s identity, whose own `LICENSE` is **PolyForm Noncommercial 1.0.0** — exactly
+   what the KB said. **`165-R12`: a NOTICE is not a grant.**
+3. **A licence ABBREVIATION is not a title.** `fontforge/fontforge`'s `LICENSE` (10,015 B) opens
+   *"FontForge is available as a whole under the terms of the [GNU GPL](…), version 3 or any later
+   version"* — **"GNU GPL", abbreviated and hyperlinked** — then spends the rest enumerating its BSD
+   parts (8 mentions). My title matcher found BSD and **inverted the answer**; the KB quotes that
+   first sentence verbatim and is right. 🥇 **`165-R13`: a prose licensing SUMMARY states the
+   operative licence in its FIRST SENTENCE and spends the remainder on exceptions — read the first
+   sentence.**
+4. **An off-by-one in my own output formatter** printed the stars column under the heading `BADGE`,
+   making every verified licence look wrong for one full table. Caught by reading output, not by the
+   instrument. `161-R6`'s family.
+
+📌 **Three apparent "KB defects" from the manifest sweep — fontforge, montage-ai, privacy-pioneer —
+were all three my instrument. The true count of KB defects in that sweep is ZERO.**
+
+## Trend 743 (`#590`) — 🥇🥇 **The 422 class survives a fourth pass, but the fork hypothesis is dead**
+
+`calesthio/OpenMontage` and `GetStream/Vision-Agents` are **served by `raw` at 200** and resolve to
+HEAD shas under `git ls-remote`, while `search/repositories` answers **HTTP 422 Validation Failed** for
+`repo:` on both. **GetStream's own `video-ai-samples` description points at Vision-Agents**, so it is
+real.
+
+**Tested and refuted:** `fork:true` returns the same 422 for both, while the control
+`repo:browser-use/video-use fork:true` returns **1**. 🥇 **`158-R1` is reproduced a fourth time and one
+candidate mechanism is eliminated — which is progress, and is why this is recorded rather than
+re-asserted.** **Neither repo is catalogued: metadata unverifiable on two arms.** The indexed
+`OpenMontageInc/OpenMontage` was catalogued instead.
+
+## Nominations for pass 166 (media reads its own first)
+
+1. 🥇🥇🥇 **CENSUS THE LICENCE-TIME FAMILY BY NAME, NOW THAT IT HAS ONE.** Trend 739 shows the field
+   this KB chased through prose for three passes is standardised: `FSL-1.1-MIT`, `FSL-1.1-ALv2`,
+   `BUSL-1.1`, and the `Change Date` / `Change License` clause pair. The instrument is a sweep over all
+   **4,121** slugs for those tokens **in licence files AND manifests**, classified by **path**
+   (`165-R1`: title first, body never).
+   **Prediction to seal: more than 8 repos in this KB's catalogue carry a time-converting licence, and
+   MORE THAN HALF of them are published by this KB with an unqualified permissive or `NOASSERTION`
+   cell.** Falsifier: ≤ 8, which makes `crush` a curiosity like `mcp-for-blender`.
+   **Mandatory:** the gate in `compose/code/p165-manifest-gate/` must be extended to treat a
+   time-converting licence as **source-available TODAY**, whatever it becomes later — `crush`'s badge
+   is `NOASSERTION` and nine passes of this KB would have read that as "unknown, probably fine".
+2. 🥇🥇 **RUN THE GATE AS A GATE — INSTALL IT, DO NOT JUST SHIP IT.** `165-P4` was refuted because the
+   repair, not the appends, was the leak (Trend 733), and the gate now exits 0 only because this pass
+   repaired two rows by hand. Nothing yet *runs* it.
+   **Prediction to seal: installed as `.git/hooks/pre-commit` and run against pass 166's own output
+   BEFORE its commit, the gate blocks at least one row that pass 166 was about to publish.**
+   Falsifier: it passes first time, which would mean appends really are safe and `164-R2`'s leak was
+   entirely historical. **Mandatory:** run it *before* the commit, not after — `165-R9` exists because
+   an instrument that reads a cached state reports the past.
+3. 🥇 **CLOSE `165-G2` — EMEA'S SECTOR-CLEAN NUMBER, BY NACE DIVISION.** North America now has two
+   sector figures and EMEA has none; section J is *"publishing including software"* (`163-R2`) and
+   decomposes across 47 codes with no J58/J59/J60. The mirror channel has closed a blocked primary
+   **four consecutive passes**.
+   **Prediction to seal: a mirror exists carrying `isoc_eb_ai` at NACE DIVISION level, and the
+   division covering film/TV/radio (59–60) is MORE THAN 15 POINTS BELOW the section J figure of
+   70.7 %** — because that is the direction and roughly the size the US sector table just showed
+   (NAICS 51 at 37.6 % against NAICS 71 at 17.5 %). Falsifier: within 15 points, or no division-level
+   mirror. **Exclude `-repo:gmilano/media-kb` (`163-R3`); classify by PATH; a 503 is not a zero;
+   `000` from a blocked host is not a 404 (`165-R14`).**
+4. 🥇 **FILL `165-G1`, OR PROVE IT IS REAL.** Two probes returned **zero** permissive agents for
+   dubbing/subtitling and for broadcast operations — the parts of M&E carrying the most regulatory
+   duty in all four regions. A zero from two probes is a fact about the probes until shown otherwise
+   (`3051-R2`, inherited).
+   **Prediction to seal: lowering the star floor to 10 and dropping the licence qualifier finds more
+   than 20 dubbing/subtitling agent repos, of which FEWER THAN A THIRD are permissive** — i.e. the gap
+   is real but is a *licence* gap, not an *existence* gap. Falsifier: either a healthy permissive
+   population (the probe was wrong) or still near-zero (the absence is absolute).
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a FOURTEENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds two repaired licence rows naming two real
+   projects, a bespoke non-commercial licence sold through trending lists as open source, a
+   91,157★ AGPL-3.0 project presented by roundups without its licence, a dead-22-months project
+   recommended as current, a roundup star count 13.4 % low, and two repositories GitHub's own search
+   index answers 422 for.** No maintainer was contacted, no issue filed, nothing reported to the
+   Census Bureau, Eurostat, Cetic.br, GitHub or any directory. **Left for a human.**
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a MANIFEST licence field as evidence
+   of a grant** (`165-R2` — wrong in 48 of 53; `package.json` MIT is a scaffold default);
+   🥇🥇🥇 **a licence family decided by a MENTION rather than the earliest TITLE** (`165-R1` — GPL-3.0
+   names "Lesser" once and "Affero" three times; **52 false positives**); 🥇🥇🥇 **a gate reading a
+   CACHED census** (`165-R9` — reported pre-repair state after a correct repair);
+   🥇🥇 **`164-R4`'s multi-repo test counted by URL** (`165-R6` — a row names a second project in
+   PROSE: `chromaprint`, "the Blender app"); 🥇🥇 **a licence cell read without its NEIGHBOURING
+   COLUMN** (`165-R7` — PostHog's carve-out `ee/` is in the next cell; inverse of `163-R6`);
+   🥇🥇 **a case-SENSITIVE licence-family pattern** (`165-R8` — this KB writes both `Commons Clause`
+   and `COMMONS CLAUSE`); 🥇🥇 **a survey figure without its INSTRUMENT** (`165-R5` — NAICS 51 is
+   37.6 % on the Supplement and 45.0 % on the biweekly, officially *"not comparable"*; upgrades
+   `164-R9`); 🥇🥇 **NAICS 51 or NACE J as a MEDIA figure** (`165-R6` — the error is **20.1 points**,
+   measured against NAICS 71); 🥇 **`raw` case-sensitivity applied to a whole SLUG** (`165-R3` —
+   owner/repo insensitive, PATH sensitive); 🥇 **a `000` from a network-blocked host read as a 404 or
+   a zero** (`165-R14` — `census.gov` returns `000` for real and invented alike); 🥇 **a `NOTICE` file
+   read as a grant** (`165-R12` — Apache-2.0 §4(d); it carries third-party attributions);
+   🥇 **a licence ABBREVIATION expected to match a title, and a prose licensing SUMMARY read past its
+   first sentence** (`165-R13` — FontForge says *"GNU GPL"* hyperlinked, then enumerates BSD 8 times);
+   🥇 **a time-converting licence hunted by past-tense PROSE rather than by NAME** (`165-R10` —
+   `FSL-1.1-MIT`); plus all carried: a zero from an instrument whose known defect produces that zero
+   (`164-R1`), a per-ROW repair in an append-only KB (`164-R2`, **and Trend 733 shows the repair
+   itself was the leak**), "Affero" as an AGPL discriminant (`164-R3` — use `remote network
+   interaction`), a licence cell attributed to a ROW not a REPO (`164-R4`), a licence-column header
+   matched from a LIST (`164-R5` — 149 spellings), `$(curl -s …)` as a byte measurement (`164-R6`),
+   `NOASSERTION` as a claim of non-permissiveness (`164-R7` — **and `crush` and `AdCraft` are what
+   that costs**), a sector aggregate as a media figure in either statistical system (`164-R8`),
+   `curl -sI`'s first header line through a CONNECT proxy (`164-R11`), a table or cell identifier as a
+   search key (`164-R12`), a correction published as a new row while the defective row stays live
+   (`163-R6`), `relicens` as a licence-time signal (`163-R9`), a control arm drawn from the population
+   under test, an `UNKNOWN` licence cell read as ABSENCE (`163-R7`), a NACE letter compared across
+   vintages (`163-R2`), a `search/code` **503 "too many shards failed" recorded as a zero**
+   (**reproduced this pass**), a single SPDX badge where dual licensing is common (`162-R7`), a
+   language as a proxy for a region (`162-R4`), an instrument's output written before the instrument
+   is run (`161-R6`), a refusal from one endpoint as evidence about another (`161-R2`, **fourteenth**),
+   a licence claim from a table LINE (`161-R5`, **reproduced inside my own gate this pass**), a
+   stars-ordered shortlist as a sampling frame (`Trend 693`), `git ls-remote` as evidence of PUSH
+   access (`P72`), the MIT grant verb alone as identity (`160-R1`), an emptiness published without its
+   applicability classes (`160-R4`), **a nomination's claim about what is on disk** (`158-P0` — **this
+   pass measured 4,121 slugs against the nomination's 4,017: a TRUE figure that decayed 104 slugs in
+   one pass, the weak form of the rule**), a `search/repositories` absence as evidence of
+   non-existence (`158-R1`, **fourth reproduction, fork hypothesis now refuted**), the FIRST licence
+   file as identity when the second is DATED (`158-R3`), `gh api .../contents` as a retrieval channel
+   (`157-R3`, **fourteenth**), `pdftotext` without `-layout` (`157-R6`), a licence byte count as an
+   identity test (`148-R3` — **and `165-R11` shows what it CAN be used for**), `git ls-remote` as
+   proof of a current owner/name (`147-R3`), and a secondary roundup's stars or licence (**unusable a
+   TWENTIETH time — Trend 741**).

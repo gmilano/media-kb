@@ -23613,3 +23613,106 @@ about the asset and **one is about the company**. So:
 **Where this pattern must not be read as complete:** 🔴 **`G66-7` — nothing in this file has been
 deployed or tested against a running system, a 34th consecutive pass.** Every row above is verified as
 licence, existence and last-push; **none of it is verified as working software in a client pipeline.**
+
+---
+
+## P75 — **The licence law, fifth revision: a grant lives in a FILE, is identified by its first TITLE, and is scoped by TIME**
+
+Four passes of licence work collapse into one ordered procedure. Each step exists because a specific
+instrument in this KB broke without it.
+
+| # | step | why — the defect that forces it |
+|---|---|---|
+| 1 | **Read the licence FILE. Never the manifest.** | `165-R2` — the manifest is wrong in **48 of 53** disagreements over 1,132 repos |
+| 2 | **Fetch at `HEAD`, not `main`/`master`.** | `165-R4` — `raw` resolves the default branch; guessing doubles every sweep |
+| 3 | **Vary the PATH spelling, not the owner/repo case.** | `165-R3` — `raw` is case-insensitive in owner/repo, case-SENSITIVE in path |
+| 4 | **Fetch EVERY licence file, not the first.** | `158-R3`; **73 of 1,132 repos carry two or more** |
+| 5 | **Exclude `NOTICE`.** | `165-R12` — Apache-2.0 §4(d); it carries *third-party* attributions |
+| 6 | **Normalise whitespace before matching.** | the GitHub template wraps the MIT grant verb at column 76; a line-wise grep gives a false negative on nearly every canonical MIT |
+| 7 | **Identify the family by the EARLIEST TITLE in document order.** | `165-R1` — GPL-3.0 names "Lesser" once and "Affero" three times, **52 false positives** |
+| 8 | **Accept an ABBREVIATION as a title, and read a prose summary's FIRST SENTENCE.** | `165-R13` — FontForge says *"GNU GPL"* hyperlinked, then enumerates BSD 8 times |
+| 9 | **Use `remote network interaction` for AGPL, never "Affero".** | `164-R3` |
+| 10 | **Check the time scope by NAME** — `FSL-1.1-MIT`, `BUSL-1.1`, `Change Date`, `Change License`. | `165-R10` — past-tense prose found **2 in 1,132**; the field is standardised |
+| 11 | **Treat `NOASSERTION` as an abstention, not an answer.** | `164-R7` — `crush` and `AdCraft` are what that costs |
+| 12 | **Triage with `MIT = 1,057 B + len(holder)`; never conclude identity from bytes.** | `165-R11` confirmed 9/9 predictively; `148-R3` still forbids the identity claim |
+| 13 | **Attribute the licence to the REPO, and count projects NAMED, not URLs.** | `164-R4` + `165-R6` — `chromaprint`, "the Blender app" |
+| 14 | **Read the NEIGHBOURING column before calling a cell unqualified.** | `165-R7` — PostHog's `ee/` carve-out sits in the next cell |
+| 15 | **Run the check over the TREE, never a cached census.** | `165-R9` — a gate that reads a snapshot reports the past |
+
+**Executable form:** `compose/code/p165-manifest-gate/repo_gate.py` (exit 1 on any defect) plus
+`pre-commit`. Steps 1–12 are in `classify2.py`; 13–15 are in the gate.
+
+## Pattern 484 — The agentic post-production line, built only from licences a studio can keep
+
+Every component verified by bytes this pass. **No copyleft anywhere in the chain**, which is the point:
+this is the subset a deliverable may actually contain.
+
+```
+  brief / script
+        |
+        v
+  [ blotato/contentskills            MIT 1,064 B ]  <- create + assemble as agent-callable tools
+        |
+        v
+  [ artokun/comfyui-mcp              MIT 1,087 B ]  <- MCP control plane over the ComfyUI graph
+        |                                              (generative shots, style, inpainting)
+        v
+  [ kajisho5/ffmpeg-skill            MIT 1,065 B ]  <- THE TRANSCODE CONTRACT: say the change,
+        |     18,791*                                   one call performs it over FFmpeg
+        v
+  [ b-editor/beutl                   MIT 1,068 B ]  <- compositing / motion graphics; VENDORABLE,
+        |                                              the only permissive editor at this level
+        v
+  [ bmz404/ReelCue                   MIT 1,077 B ]  <- music selection + cue placement
+        |
+        v
+  [ FrontierVideo/FrontierVideo  Apache-2.0 11,357 B ] <- IS IT GOOD ENOUGH? a number, not an opinion
+  [ PhiloLabs/agentic-vbench     Apache-2.0 11,357 B ]
+```
+
+**How to wire it.** `ffmpeg-skill` is the load-bearing piece and the reason the chain works: it is a
+**natural-language-to-FFmpeg contract**, so every stage above it emits an intent rather than a command
+line, and the single place that touches media bytes is one MIT dependency. `comfyui-mcp` speaks MCP, so
+it drops into the same agent runtime as the skills without a bridge. **Put the two benchmarks in CI,
+not at the end** — they are the only artefacts in this KB that convert "the agent edited it" into a
+score a client can accept or reject.
+
+🔴 **Do not substitute [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) for
+this chain**, however tempting 91,157★ is: it is **AGPL-3.0** and does the whole job. Run it as a
+service if the client operates it; never ship it inside a deliverable.
+
+## Pattern 485 — The disclosure-trigger evaluator: one asset, four regional answers
+
+The duty is the same in all four regions and **no two define the trigger the same way**
+(`intel/market.md`, pass 165). A single global flag satisfies none of them. This is the decision table
+an implementation has to encode, and the evidence each limb needs.
+
+| region | trigger, as written | what the pipeline must measure | can pipeline metadata answer it? |
+|---|---|---|---|
+| **New York** (GBL §396-b, in force 2026-06-09) | **ANY** synthetic performer; also non-AI *"software algorithm"* figures | presence only — plus provenance for figures **not** made with AI | ✅ yes |
+| **California** (SB 1050, **in force 2027-01-01**) | used **"PROMINENTLY"** | **screen time, pixel share, whether the figure speaks** | ⚠️ only with frame analysis |
+| **EMEA** (AI Act Art 50, applicable 2026-08-02; amendment deadline **2026-12-02**) | *deceptive deepfake*, **with an EMFA editorial-process exemption** | machine-readable marking **or** an evidenced editorial procedure | ✅ yes — or replaced by governance |
+| **APAC — China** (in force 2025-09-01) | **always**, explicit **and** implicit labels, **and removal is itself an offence** | tamper-evidence on the label | ✅ yes, with signing |
+| **APAC — Korea** (reported in force 2026-01-22) | *"indistinguishable from reality"* | a judgement about **output quality** | 🔴 **NO** |
+| **LATAM — Mexico** (copyright + labour reform, May 2026) | is there a **separate written AI grant** from the performer? | a **contract record**, not a frame property | 🔴 not from frames — from a rights ledger |
+| **LATAM — Brazil** (TSE Res. 23,755/2026) | is an **election** running? | a **calendar**, plus content type | ✅ yes |
+
+**The build order.** 🥇 **Build to China's rule first and the EU's second.** A **signed, tamper-evident
+manifest** satisfies China's anti-removal duty and the EU's machine-readable marking in one artefact,
+and it carries the evidence New York, California and Brazil ask for. **Then build the rights ledger for
+Mexico**, because no manifest can answer a contractual question. **Those two artefacts cover all four
+regions; either alone covers at most three.** Korea stays open under any architecture — record it as an
+assumption in the engagement scope, not as a solved limb.
+
+**Where to put it.** The platform tier is copyleft four times out of four (`verticals/solutions.md`), so
+the evaluator is a **separate permissive process beside** Nebula / MediaCMS / LibreTime / AzuraCast,
+talking over their APIs — never linked in. AGPL-3.0 §13 is the reason, and it is not a theoretical one:
+three of those four are AGPL.
+
+**Where this pattern must not be read as complete:** 🔴 **`G66-7` — nothing in this file has been
+deployed or tested against a running system, a 35th consecutive pass.** Pattern 484's components are
+verified as licence, existence and last-push; Pattern 485's decision table is verified against published
+instruments. **Neither is verified as working software in a client pipeline.** The single exception
+this pass can claim is `compose/code/p165-manifest-gate/repo_gate.py`, which **was run against this
+KB's own tree, found two real defects, and exits 0 after their repair** — the first instrument in 35
+passes that enforced something rather than describing it.

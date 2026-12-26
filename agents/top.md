@@ -14032,3 +14032,129 @@ discontinued, all historical code deleted). A 71.7k-star media crawler with no l
   not — it is indexed as `NousResearch/hermes-agent`, lower-case, at 276,347★.** The absence was a
   **case artefact**, the same class as `48-L3`. `search/repositories` with a `repo:` qualifier is
   case-sensitive in this session. **Corrected here rather than re-published.**
+
+---
+
+## Pass 165 (2026-12-26) — the MANIFEST plane: the field this KB had never read turns out to be the one that lies
+
+**What was asked.** Pass 164 nominated a per-repo sweep that reads *every* licence-file spelling **and
+the manifest** (`pyproject.toml`, `package.json`, `Cargo.toml`, `composer.json`), on the strength of one
+repository — `ahujasid/mcp-for-blender`, whose `pyproject.toml` says `GPL-3.0-or-later` where this KB
+said `MIT`. The nomination made reading the manifest **mandatory**, calling it *"the one source the
+byte-reader has never consulted."*
+
+**What was measured.** Over **all 4,121** distinct slugs this KB publishes: **1,984 manifests** in
+**1,834 repos**, then every licence-file spelling for the **1,218** repos declaring a licence —
+**1,209 licence files** in **1,132 repos**, **73 of them carrying two or more**.
+
+🥇🥇🥇 **The manifest is the WRONG side in 48 of the 53 disagreements, and this KB has ZERO genuine
+defects of this class.** `165-R2`. `{"license":"MIT"}` in a `package.json` is a scaffold default that
+nobody updates when a project relicenses; the LICENSE file is the operative grant. **The nomination's
+mandatory instruction is reversed here: never prefer a manifest to a licence file.**
+
+| repo | this KB publishes | licence FILE (read) | manifest says | verdict |
+|---|---|---|---|---|
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** | **GPL-2.0**, `LICENCE.txt` **15,170 B**, title *GNU GENERAL PUBLIC LICENSE Version 2, June 1991* | `composer.json`: `MIT` | ✅ **KB right** — and this is the most-cited repo in this KB, carrying **20 rows** |
+| [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) | **GPL-3.0** | **GPL-3.0**, `COPYING` 35,695 B | `package.json`: `MIT` | ✅ KB right |
+| [openpanel-dev/openpanel](https://github.com/openpanel-dev/openpanel) | **AGPL-3.0** | **AGPL-3.0**, `LICENSE.md` 34,523 B | `package.json`: `MIT` | ✅ KB right |
+| [iptv-org/iptv](https://github.com/iptv-org/iptv) | **Unlicense** | **Unlicense**, `LICENSE` 1,235 B | `package.json`: `MIT` | ✅ KB right |
+| [metabase/metabase](https://github.com/metabase/metabase) | **AGPL-3.0** | **AGPL-3.0**, `LICENSE.txt` 855 B | `package.json`: `private` | ✅ KB right |
+| [superkabuki/threefive_is_scte35](https://github.com/superkabuki/threefive_is_scte35) | **GPL-2.0** | **GPL-2.0**, `LICENSE` 18,092 B | `pyproject.toml`: **`Sleepycat`** | ✅ KB right |
+| [superkabuki/x9k3](https://github.com/superkabuki/x9k3) | **BSD-3-Clause** | **BSD-3-Clause**, `LICENSE` 1,499 B | `pyproject.toml`: **`Sleepycat`** | ✅ KB right |
+| [cube-js/cube](https://github.com/cube-js/cube) | **Apache-2.0 by default (dual)** | **Apache-2.0**, `LICENSE` 254 B | `package.json`: `MIT` | ✅ KB right — the dual is documented |
+| [opendatalab/mineru](https://github.com/opendatalab/mineru) | — | **Apache-2.0**, `LICENSE.md` 3,301 B | `pyproject.toml`: `LicenseRef-MinerU-Open-Source-License` | ⚠️ a **named custom ref** that resolves to a permissive file |
+
+**The exception that produced the nomination is still an exception.** `ahujasid/mcp-for-blender` is
+right about its manifest *and* ships a `LICENSE-MIT` whose own words scope the grant in time — *"was
+released under … up to and including version"*. Across 1,132 repos, **past-tense grant language appears
+in exactly 2**, and both are the same project (`mcp-for-blender` and its byte-identical sibling
+`ahujasid/blender-mcp`, **already catalogued by pass 164**). **No new member of the class was found, so
+`165-P1` is a HIT on its letter and a REFUTATION of its intent.**
+
+### 🥇🥇🥇 The licence-TIME field does exist — but as a NAMED LICENCE FAMILY, not as prose
+
+The thing passes 163 and 164 were hunting in free text is a standardised licence with an SPDX-style
+abbreviation, and this KB has never catalogued it:
+
+| repo | licence | bytes | badge | ★ / forks | pushed |
+|---|---|---|---|---|---|
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 🕐 **FSL-1.1-MIT** — *Functional Source License, Version 1.1, **MIT Future License*** | `LICENSE.md` **5,318 B** | ⚠️ `NOASSERTION` | **29,872** / 2,445 | **2026-12-26** |
+
+**It grants every use except a "Competing Use", and converts to MIT on a schedule written into the
+file.** `164-R7` holds — `NOASSERTION` is a badge value, not a claim of non-permissiveness — and this is
+the cleanest case this KB has found where **the expensive arm (reading the file) is the only arm that
+answers**: the cheap badge arm says nothing at all. **Search the licence-time field by its NAME
+(`FSL-1.1-MIT`, `BUSL-1.1`, `Change Date`, `Change License`), not by past-tense prose.** `165-R10`.
+
+### New verified agents — media & video production, permissive
+
+All rows below: licence read by bytes over `raw` at `HEAD`, title line verified (`165-R1`), stars and
+push date from the independent `search/repositories` arm, same batch, with a real/invented control pair.
+
+| agent | repo | licence (bytes) | ★ / forks | pushed | what it is |
+|---|---|---|---|---|---|
+| **ffmpeg-skill** | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **MIT**, 1,065 B | **18,791** / 1,438 | **2026-12-26** | Video editing *for* agents: state the change in words, one call performs it. **The largest permissive media-agent repo found this pass.** |
+| **claude-remotion-skill** | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | **MIT**, 1,066 B | 2,006 / 265 | 2026-12-24 | Agent skill that drives **Remotion** (React video) from Claude Code/Desktop. |
+| **Beutl** | [b-editor/beutl](https://github.com/b-editor/beutl) | **MIT**, 1,068 B | 1,265 / 67 | **2026-12-26** | Motion-graphics & compositing app built so humans **and** agents edit the same project. |
+| **contentskills** | [blotato/contentskills](https://github.com/blotato/contentskills) | **MIT**, 1,064 B | 1,187 / 292 | **2026-12-26** | A skill pack: create, edit and assemble video as agent-callable tools. |
+| **ai-video-editor** | [MartinDelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | **MIT**, 1,070 B | 1,090 / 161 | 2026-12-24 | Local-first editor where creator and agent edit the same timeline. |
+| **comfyui-mcp** | [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | **MIT**, 1,087 B | 1,042 / 172 | **2026-12-26** | MCP server + sidebar giving an agent a control plane over **ComfyUI**. |
+| **Orkas-VideoStudio** | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | **MIT**, 1,062 B | 809 / 53 | 2026-12-25 | Coding-agent-driven video editor (Claude Code / Codex / Cursor). |
+| **video-use** | [browser-use/video-use](https://github.com/browser-use/video-use) | **MIT**, 1,068 B | **32,773** / 3,758 | 2026-10-08 | Editing videos by programming agents; from the `browser-use` team. |
+| **ReelCue** | [bmz404/ReelCue](https://github.com/bmz404/ReelCue) | **MIT**, 1,077 B | 284 / 41 | 2026-12-24 | Music scoring for agents: compares previews, picks a style, places cues. |
+| **vidbucks** | [eynalliomer/vidbucks](https://github.com/eynalliomer/vidbucks) | **MIT**, 1,077 B | 185 / 12 | 2026-12-25 | Reference-to-video studio: measures a reference then builds to match. |
+| **FrontierVideo** | [FrontierVideo/FrontierVideo](https://github.com/FrontierVideo/FrontierVideo) | **Apache-2.0**, 11,357 B | 260 / 5 | **2026-12-26** | **Benchmark** for coding agents on professional video production. |
+| **AgenticVBench Pro** | [PhiloLabs/agentic-vbench](https://github.com/PhiloLabs/agentic-vbench) | **Apache-2.0**, 11,357 B | 123 / 33 | 2026-12-20 | Video editing & post-production benchmark for agents. |
+| **Aurora** | [yeates/Aurora](https://github.com/yeates/Aurora) | **MIT**, 1,069 B | 474 / 4 | 2026-11-13 | *[NeurIPS 2026]* unified video editing with a tool-using agent. |
+| **MetaVideoAgent** | [Alibaba-VELLDEPTH/MetaVideoAgent](https://github.com/Alibaba-VELLDEPTH/MetaVideoAgent) | **Apache-2.0**, 11,358 B | 63 / 3 | 2026-11-06 | Automated video-agent evolution for long-form video understanding. |
+| **hve-video-director** | [nebrass/hve-video-director](https://github.com/nebrass/hve-video-director) | **MIT**, 1,073 B | 101 / 12 | 2026-11-20 | Video production pipeline for coding agents. |
+| **media-tooling** | [kumanday/media-tooling](https://github.com/kumanday/media-tooling) | **MIT**, 1,074 B | 79 / 5 | 2026-11-29 | Reusable tooling for media production work. |
+
+### 🔴 Two repos a studio must not take from a trending list
+
+| repo | what the lists say | what the file says | ★ / forks |
+|---|---|---|---|
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | *"open-source video production system"*, licence **not named** | 🔴 **AGPL-3.0** — `LICENSE` **34,523 B**, title *GNU AFFERO GENERAL PUBLIC LICENSE Version 3* | **91,157** / 12,483 |
+| [GML-MMGroup/AdCraft](https://github.com/GML-MMGroup/AdCraft) | appears on trending listings; badge reads `NOASSERTION` | ⛔ **bespoke** — `LICENSE` 6,463 B, title ***PERSONAL AND NON-COMMERCIAL LICENSE Version 1.0, 2026*** | 1,094 / 133 |
+
+📌 **The largest AI video-production project on GitHub — 91,157★, more than this KB's whole permissive
+media-agent set combined — is AGPL-3.0.** It is a *tool to run*, never a component to vendor. And
+`AdCraft` is the shape that costs a studio most: popular, on the lists, and **non-commercial by a
+licence nobody has heard of**. `164-R7` earns its keep — the badge said `NOASSERTION` and only reading
+the file produced the answer.
+
+### 🔴 A slug from a roundup that does not resolve in the index
+
+`calesthio/OpenMontage` — the slug a secondary roundup gave for OpenMontage — **is served by `raw` at
+HTTP 200 and resolves to a HEAD sha under `git ls-remote`, while `search/repositories` answers HTTP
+**422 Validation Failed** for `repo:calesthio/OpenMontage`.** `GetStream/Vision-Agents` behaves
+identically (Apache-2.0, `LICENSE` 11,357 B over `raw`; 422 from search), **and GetStream's own
+`video-ai-samples` description points at it**, so it is real.
+
+**The fork hypothesis is REFUTED:** `fork:true` returns the same 422, while the control
+(`repo:browser-use/video-use fork:true`) returns 1. **`158-R1` is reproduced a fourth time and the
+mechanism remains unidentified — but one candidate explanation is now eliminated**, which is why it is
+recorded rather than re-asserted. **Neither repo is catalogued above**: the metadata cannot be
+verified on two arms. The indexed `OpenMontageInc/OpenMontage` is catalogued instead.
+
+### 🥇🥇 The MIT byte law, confirmed PREDICTIVELY 9 times out of 9
+
+`MIT = 1,057 B + len(copyright holder)` — carried into this KB from its healthcare sibling and tested
+here against nine licences read this pass, holder string counted from the file:
+
+| repo | holder | len | predicted | measured |
+|---|---|---|---|---|
+| Orkas-AI/Orkas-VideoStudio | `Orkas` | 5 | 1,062 | **1,062** ✅ |
+| blotato/contentskills | `Blotato` | 7 | 1,064 | **1,064** ✅ |
+| kajisho5/ffmpeg-skill | `kajisho5` | 8 | 1,065 | **1,065** ✅ |
+| haidrrrry/claude-remotion-skill | `haidrrrry` | 9 | 1,066 | **1,066** ✅ |
+| b-editor/beutl | `Yuto Terada` | 11 | 1,068 | **1,068** ✅ |
+| MartinDelophy/ai-video-editor | `MartinDelophy` | 13 | 1,070 | **1,070** ✅ |
+| bmz404/ReelCue | `ReelCue contributors` | 20 | 1,077 | **1,077** ✅ |
+| eynalliomer/vidbucks | `The Vidbucks Authors` | 20 | 1,077 | **1,077** ✅ |
+| artokun/comfyui-mcp | `Arthur R. Longbottom (artokun)` | 30 | 1,087 | **1,087** ✅ |
+
+**9 of 9.** This does **not** retire `148-R3` — a byte count is still not an identity test, because the
+formula only says *"an unmodified MIT template with a holder of length n"*. What it gives is the
+**cheapest possible integrity check in this KB**: a licence that calls itself MIT and whose byte count
+does **not** equal `1,057 + len(holder)` **has been modified**, and must be read. `165-R11`.

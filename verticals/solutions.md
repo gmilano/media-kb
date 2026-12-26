@@ -8390,3 +8390,45 @@ obligation attached to the output is not.** See `intel/market.md`, pass 164.
 (**`MIT AND OpenLDAP AND BUSL-1.1`**, SPDX read from `LICENSE`, 468 B). **The defective cell was in
 `repos/trending.md:9074`, not here** — which is precisely `164-R2`: pass 163 repaired the rows it
 found and the repo stayed wrong elsewhere. Repaired this pass.
+
+---
+
+## Pass 165 (2026-12-26) — the platform tier is copyleft, four for four, and the engagement shape follows from that
+
+Every self-hosted media platform this pass could verify by bytes is copyleft. This is not a sample —
+it is every platform the search surfaced that is alive and has a readable licence file.
+
+| platform | repo | licence (bytes, title read) | ★ / forks | pushed | what it actually runs | how a studio may use it |
+|---|---|---|---|---|---|---|
+| **Nebula** | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0**, `LICENSE` **35,141 B** | 333 / 37 | 2026-12-18 | MAM, watchfolder ingest, ffmpeg proxy transcode, **linear playout scheduling**, HLS out via Conti, React UI | **Deploy unmodified.** The closest open equivalent to a commercial MAM+playout stack. |
+| **MediaCMS** | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | 🔴 **AGPL-3.0**, `LICENSE.txt` **33,902 B** | 5,220 / 992 | 2026-12-24 | Video/audio/image/PDF CMS with publishing workflow | **Deploy + integrate over API.** AGPL §13 reaches network users — the normal consumption mode. |
+| **LibreTime** | [libretime/libretime](https://github.com/libretime/libretime) | 🔴 **AGPL-3.0**, `LICENSE` **34,523 B** | 946 / 254 | 2026-12-25 | Radio scheduling, automation, live/pre-recorded playout | **Deploy unmodified.** Pairs with the radio obligations in `intel/market.md`. |
+| **AzuraCast** | [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | 🔴 **AGPL-3.0**, `LICENSE.md` **34,283 B** | 4,158 / 771 | 2026-12-25 | Turnkey web-radio suite incl. installer tooling | **Deploy unmodified.** The lowest-friction station-in-a-box here. |
+
+📌 **The decision this table makes for an engagement.** There is **no permissive MAM, CMS or playout
+platform in M&E** — the Odoo/OpenMRS/Moodle position is occupied here by **four copyleft systems**. So
+the studio pattern in this vertical is *not* "fork a platform and brand it". It is:
+
+1. **Deploy the platform unmodified**, as a service the client operates.
+2. **Build the agentic layer as a separate, permissively licensed process** that talks to it over
+   HTTP/API — the sixteen MIT/Apache agents in `agents/top.md` are all suitable, and none of them has
+   to be linked into the platform.
+3. **Keep the boundary auditable**, because AGPL-3.0 §13 turns "we modified it a little" into a
+   source-disclosure duty toward every network user.
+
+**The one platform-tier repo that is permissive is not a platform.**
+[b-editor/beutl](https://github.com/b-editor/beutl) (**MIT**, 1,068 B, 1,265★) is a compositing
+*application* a studio may genuinely vendor and rebrand — notable precisely because every comparable
+editor at its level is GPL or proprietary.
+
+### 🔴 The trap tier — popular, listed, and unusable commercially
+
+| repo | ★ | badge | the file |
+|---|---|---|---|
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **91,157** | `AGPL-3.0` | **AGPL-3.0**, 34,523 B — *GNU AFFERO GENERAL PUBLIC LICENSE Version 3* |
+| [GML-MMGroup/AdCraft](https://github.com/GML-MMGroup/AdCraft) | 1,094 | ⚠️ `NOASSERTION` | ⛔ ***PERSONAL AND NON-COMMERCIAL LICENSE Version 1.0, 2026*** — 6,463 B, bespoke |
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 29,872 | ⚠️ `NOASSERTION` | 🕐 **FSL-1.1-MIT** — 5,318 B; every use but a *Competing Use*, **converts to MIT on a schedule in the file** |
+
+**All three are cases where the badge does not answer and only reading the file does** — two
+`NOASSERTION`s and one where the badge is right but the star count invites a studio to skip the check.
+`164-R7` and `161`'s finding that the expensive arm earns its keep exactly where the badge abstains.

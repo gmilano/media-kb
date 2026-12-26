@@ -9,6 +9,91 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 165) — 🥇🥇🥇 **the manifest the last pass made mandatory is the field that lies: wrong in 48 of 53, and this KB has zero defects of the class**
+
+**`165-P1` is a HIT on its letter and a REFUTATION of its intent.** The sweep ran over **all 4,121**
+distinct slugs — 1,984 manifests in 1,834 repos, then every licence-file spelling for the 1,218 repos
+that declare one: **1,209 files in 1,132 repos, 73 of them carrying two or more licence files**. It
+found **53** manifest-vs-file disagreements, comfortably more than the 3 the prediction needed.
+
+**Then it adjudicated them against what this KB actually publishes, and the direction inverted.**
+
+| adjudication | count |
+|---|---|
+| KB agrees with the **licence FILE**, manifest is wrong | **47** |
+| KB names no licence for the repo | 2 |
+| KB names a third licence *(both my own instrument — see below)* | 2 |
+| KB names both sides of a documented dual | 1 |
+| 🔴 **KB agrees with the MANIFEST (a real defect)** | **1 → 0 after hand-reading** |
+
+`165-R2`: **a manifest licence field is decorative.** `{"license":"MIT"}` is a scaffold default nobody
+revisits at relicensing; the LICENSE file is the operative grant. Measured here, **preferring the
+manifest would have broken 47 correct rows and fixed none.**
+
+### 🥇🥇🥇 The licence-TIME field is a NAMED LICENCE FAMILY, and this KB had never catalogued it
+
+| repo | licence | bytes | badge | ★ | pushed |
+|---|---|---|---|---|---|
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 🕐 **FSL-1.1-MIT** — *Functional Source License 1.1, **MIT Future License*** | 5,318 B | ⚠️ `NOASSERTION` | **29,872** | **2026-12-26** |
+
+Every use permitted except a **Competing Use**, converting to MIT on a schedule written into the file.
+Two passes hunted this field in past-tense prose; it has an abbreviation. **Search it by name.**
+`165-R10`.
+
+### New permissive media agents, verified by bytes this pass
+
+| agent | licence (bytes) | ★ / forks | pushed |
+|---|---|---|---|
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **MIT**, 1,065 B | **18,791** / 1,438 | **2026-12-26** |
+| [browser-use/video-use](https://github.com/browser-use/video-use) | **MIT**, 1,068 B | **32,773** / 3,758 | 2026-10-08 |
+| [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | **MIT**, 1,066 B | 2,006 / 265 | 2026-12-24 |
+| [b-editor/beutl](https://github.com/b-editor/beutl) | **MIT**, 1,068 B | 1,265 / 67 | **2026-12-26** |
+| [blotato/contentskills](https://github.com/blotato/contentskills) | **MIT**, 1,064 B | 1,187 / 292 | **2026-12-26** |
+| [MartinDelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | **MIT**, 1,070 B | 1,090 / 161 | 2026-12-24 |
+| [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | **MIT**, 1,087 B | 1,042 / 172 | **2026-12-26** |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | **MIT**, 1,062 B | 809 / 53 | 2026-12-25 |
+| [FrontierVideo/FrontierVideo](https://github.com/FrontierVideo/FrontierVideo) | **Apache-2.0**, 11,357 B | 260 / 5 | **2026-12-26** |
+| [bmz404/ReelCue](https://github.com/bmz404/ReelCue) | **MIT**, 1,077 B | 284 / 41 | 2026-12-24 |
+| [eynalliomer/vidbucks](https://github.com/eynalliomer/vidbucks) | **MIT**, 1,077 B | 185 / 12 | 2026-12-25 |
+| [PhiloLabs/agentic-vbench](https://github.com/PhiloLabs/agentic-vbench) | **Apache-2.0**, 11,357 B | 123 / 33 | 2026-12-20 |
+
+🔴 **And the two to refuse:** [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+— **91,157★, AGPL-3.0** (34,523 B), the largest AI video-production project on GitHub and bigger than
+this whole permissive set combined; and
+[GML-MMGroup/AdCraft](https://github.com/GML-MMGroup/AdCraft) — 1,094★, badge `NOASSERTION`, file title
+***PERSONAL AND NON-COMMERCIAL LICENSE Version 1.0, 2026***.
+
+### 🔴 Two repos this KB will not catalogue, and why that is the honest answer
+
+`calesthio/OpenMontage` and `GetStream/Vision-Agents` are **served by `raw` at HTTP 200** and resolve
+to HEAD shas under `git ls-remote`, while `search/repositories` answers **HTTP 422** for both.
+**The fork hypothesis is refuted** — `fork:true` returns the same 422 where the control returns 1.
+`158-R1` reproduced a fourth time, one candidate mechanism eliminated, **and neither repo catalogued,
+because its metadata cannot be verified on two arms.**
+
+### 🔴 Roundups unusable a TWENTIETH consecutive pass
+
+- **`RayVentura/ShortGPT`** was offered as a current pick *"as of 22 Nov 2026"*. Measured: **8,295★ and
+  last pushed 2025-02-10 — dead for roughly 22 months.** The star count was fine; **the staleness is
+  what a studio would have been burned by.**
+- **`bytedance/deer-flow`** quoted at *"about 75,200 stars"*; measured **86,805** — the roundup is
+  **13.4 % low**.
+- The most-cited trending media agent of the round was given under a **slug that 422s**, with **its
+  AGPL-3.0 licence unmentioned**.
+
+**`165-P12` HIT.** 🥇 The pattern is stable enough to state as a rule: *a roundup's star count is
+usually close and its licence and liveness are usually absent* — and liveness and licence are the two
+facts that decide whether a studio can use the thing.
+
+### Where this pass looked and found nothing — stated, because silence reads as coverage
+
+- `subtitle dubbing agent AI license:mit pushed:>2026-09-01 stars:>100` → **0 results.**
+- `broadcast media agent license:mit pushed:>2026-09-01 stars:>60` → **0 results.**
+
+📌 **The agentic-media wave of this pass is entirely POST-PRODUCTION and SHORT-FORM.** Dubbing,
+subtitling and broadcast operations — the parts of M&E with the most regulation attached (see
+`intel/market.md`) — have **no permissive agent layer at this star floor at all.** `165-G1`.
+
 ## 2026-12-26 (pass 164) — 🥇🥇🥇 **the licence-TIME field this KB cancelled last pass is real, and the counter-example has 41,491 stars and sits in Tier 1 of `agents/top.md`**
 
 **Nomination 1 was taken and REFUTED on its own falsifier — and the refutation is the smaller half of

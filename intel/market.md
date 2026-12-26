@@ -33872,3 +33872,222 @@ convention requires. The regional one is stated here because it is a regional cl
 mirror away from closing** — the BTOS **sector** file (`National.xlsx`'s sector companion) is the
 single artefact that would let North America answer the media question it currently cannot, and the
 mirror channel has now closed a blocked primary in three consecutive passes.
+
+---
+
+## Opportunities by region — pass 165 (2026-12-26): the DISCLOSURE-TRIGGER plane, **the first plane in this KB where all four regions impose the same duty and no two define the trigger the same way — and where one region's own statistical system cannot say how much of its media industry is affected**
+
+The duty this pass measures is a single sentence in every region: *tell the audience when a human on
+screen is synthetic.* It is in force, or within days of force, in all four. **What differs is the
+trigger** — and the trigger is the only part an implementation has to encode.
+
+### North America
+
+🥇🥇🥇 **`164-G1` IS CLOSED, and it closes by splitting the figure in two.** The nomination predicted a
+sector mirror existed and that it would disagree with this KB's published **48.7 %** by more than two
+points. Both limbs HIT, and the reason is worth more than the number:
+
+| source, reached over `raw` | NAICS 51 "Information" | national | cycle identity |
+|---|---|---|---|
+| `mz00m/ai-labor-predictions` → `src/data/btos-sectors.json` | **37.6 %** current use (genAI 40.1 %, planned 43.0 %) | 17.9 % | **BTOS *AI Supplement*, 2026** — no cycle number |
+| `mz00m/ai-labor-predictions` → `census-btos-ai-biweekly-aug-2026.json` | **45.0 %** | 21.7 / 21.5 / **21.8 %** | **biweekly cycles 202614 / 202615 / 202616**, SE **0.3–0.4 pp**, reference periods ending 2026-06-28 → 2026-07-26 |
+| **this KB's published figure** | **48.7 %** | — | 🔴 **none — no cycle, no wording vintage** |
+
+🔴 **The gap was never one artefact wide. It was one INSTRUMENT-IDENTITY wide.** Census runs **two**
+AI instruments — the biannual **AI Supplement** and the **biweekly core question** — and the mirror
+states in its own methodology that they are *"not comparable"*. **NAICS 51 therefore has two
+simultaneously-correct values, 37.6 % and 45.0 %, and this KB's 48.7 % is neither.**
+**Mandatory consequence, applied: 48.7 % is relabelled *"unverified — instrument unknown, no cycle, no
+wording vintage"* wherever it appears.** `165-R5`.
+
+🥇🥇🥇 **And the sector table finally answers the media question — by refusing to have one answer.**
+
+| NAICS | sector | AI use (Supplement 2026) |
+|---|---|---|
+| **51** | **Information** | **37.6 %** — *the highest of all 19 sectors* |
+| 54 | Professional, Scientific & Technical | 34.2 % |
+| 61 | Educational Services | 30.7 % |
+| 52 | Finance & Insurance | 30.4 % |
+| — | **national, all businesses** | **17.9 %** |
+| **71** | **Arts, Entertainment & Recreation** | **17.5 %** — *below the national average* |
+
+📌 **Media straddles both, and the two differ by 20.1 points.** Information is the top sector in the
+United States **because software publishers sit inside it** (`164-R8`, `163-R2`); Arts & Entertainment
+— the genuinely creative half of M&E — is **below the all-business mean**. **Anyone quoting "media AI
+adoption" from NAICS 51 is quoting software.** This is the first time this KB can put a *size* on the
+software-inside-media defect rather than merely naming it. `165-R6`.
+
+**Grade of these figures, stated plainly:** both are **secondary** — a modeller's vendored JSON whose
+same objects carry the author's own invented parameters (`exposureShare`, `trustCoef`) alongside the
+BTOS values. The biweekly file carries cycle numbers, standard errors, reference periods and the
+instrument caveat, so it is *secondary with primary-grade metadata*; the Supplement file carries none.
+**`www.census.gov` is blocked at this session's proxy (`connect_rejected`, 403), returning `000` for a
+real page and an invented one alike**, so neither figure is verified against the primary and both are
+labelled accordingly.
+
+**Regulation — three states now, and no two triggers agree.**
+
+| state | instrument | in force | trigger |
+|---|---|---|---|
+| **New York** | GBL **§396-b**, Synthetic Performer Disclosure | **2026-06-09** | **ANY** synthetic performer in the ad; also covers figures made by a non-AI **"software algorithm"**; applies to ads reaching NY audiences wherever the advertiser sits |
+| **California** | **SB 1050** | **2027-01-01** — *six days after this pass* | only where the synthetic performer is used **"PROMINENTLY"**; non-compliance is a **False Advertising Law** violation, exposing it to **private enforcement** |
+| **Hawaii** | near-identical statute | reported **July 2026** | single source — recorded as **unconfirmed** |
+
+Both NY and CA **exempt AI used solely for language translation** of a human performer. Overhead:
+a **White House executive order of 2025-12-11** directs an **AI Litigation Task Force** to challenge
+conflicting state AI laws, so a preemption fight is live and unresolved.
+
+**Opportunity.** 🥇 **The deliverable is a trigger evaluator, not a labeller.** "Any" vs "prominently"
+is a *measurable property of a frame* — screen time, pixel share, whether the synthetic figure speaks —
+and an ad shipped to both states needs the stricter answer with the reasoning retained. Add the
+**series-integrity layer** `164` identified: any client deck quoting BTOS now needs the **instrument
+name** as well as the cycle, because the two instruments differ by 7.4 points on NAICS 51 alone.
+
+### EMEA
+
+**The best-specified regime, and the only one that has already passed its compliance deadline.**
+
+| instrument | status |
+|---|---|
+| **AI Act Article 50** transparency duties | **applicable from 2026-08-02** |
+| **2026 amendment** strengthening Art 50 — synthetic audio/image/video/text must be marked **machine-readably** and be detectable as artificial | systems already on the market before 2026-08-02 had to conform **by 2026-12-02** — **24 days before this pass** |
+| **Code of Practice on Transparency of AI-Generated Content** | published **2026-06-10**, voluntary |
+| EBU + private broadcasters' joint letter to EVP Virkkunen | **2026-06-17** |
+
+🥇🥇🥇 **EMEA is the only region that writes a MEDIA-SPECIFIC EXIT from the duty.** Signatories to the
+Code of Practice **who are media service providers under the European Media Freedom Act may rely on an
+exception to the disclosure obligation by applying their existing editorial review procedures and
+professional standards.** 📌 **The compliance artefact in Europe is therefore not a watermark — it is
+an EDITORIAL PROCESS a broadcaster can evidence.** That is a governance-and-documentation engagement,
+not a pipeline engagement, and it is the opposite of what the machine-readable marking rule implies.
+
+**And the industry says the definition is the problem.** The EBU and the commercial broadcasters argue
+the draft guidelines' **deepfake definition is wide enough to capture large volumes of non-deceptive
+content** — virtual presenters, synthetic set extensions, AI-assisted graphics. A separate legal
+reading holds that broadcasters who only **passively distribute** are **not deployers**, though they
+are encouraged to preserve labels applied upstream. **ACT's principles push the duty the other way** —
+toward **training-data transparency granular enough for rightsholders to detect uses of their works.**
+EACA has published a Practitioner's Guide to Article 50.
+
+🔴 **The adoption figure this region cannot supply:** no source found this pass gives
+**broadcasting-specific** AI adoption for EMEA. Carried and still unreplaced: Eurostat **NACE section
+J at 70.7 % (2026)** — which `163-R2` showed is *"publishing INCLUDING SOFTWARE"* and so suffers the
+same defect as NAICS 51 — and the EU all-business **19.9 %**. **`165-G2`: EMEA has the best law and no
+sector-clean number, the exact mirror of North America, which now has two sector numbers and a
+thinner duty.**
+
+**Opportunity.** 🥇 **Sell the EMFA exception, not the watermark.** A broadcaster that can evidence its
+editorial procedure is exempt from the disclosure limb; one that cannot must mark machine-readably and
+has been late since 2 December. **The product is an evidence trail for an editorial process** —
+versioned, auditable, attached to assets — and it is the one deliverable in this plane that a
+*regulator* has already said it will accept.
+
+### APAC
+
+**The most binding instruments, and the widest internal spread of any region in this KB.**
+
+| jurisdiction | instrument | status |
+|---|---|---|
+| **China** | **Measures on the Identification of Synthetic Content Generated by AI** | **in force 2025-09-01** — requires **explicit AND implicit** labels; **prohibits maliciously deleting, altering, falsifying or concealing** an identifier. A **second enforcement phase** targets AI misinformation, impersonation, harmful content and violations involving minors |
+| **South Korea** | **Framework Act on AI** ("AI Basic Act") | reported **in force 2026-01-22**; labelling duty bites where synthetic content is ***"indistinguishable from reality"*** — *source is a commercial blog, recorded as unconfirmed* |
+| **Vietnam** | AI law incl. content-labelling | binding risk-based framework |
+| **India** | labelling proposals for *"Synthetically Generated Information"* | 🔴 **sources CONFLICT** — one firm says still under consultation, one blog says finalised. **Unresolved, and recorded as unresolved** |
+| **Japan** | framework law only | **voluntary** — structure for national AI policy, no labelling duty |
+
+🥇🥇 **China is the only jurisdiction on Earth, in any plane this KB has measured, that regulates
+ATTACKS ON THE LABEL ITSELF.** Every other region mandates applying a disclosure; China separately
+forbids removing, altering, falsifying or hiding one. 📌 **That converts the label from an output into
+an asset with integrity requirements** — it needs tamper-evidence, not just presence — and it is the
+one regional rule that a C2PA-style signed-manifest architecture satisfies natively while a burned-in
+caption does not.
+
+🥇 **Korea's trigger is the most expensive of all four regions to implement**: *"indistinguishable from
+reality"* is a **property of the output's quality**, not of its provenance. Provenance is knowable from
+the pipeline; indistinguishability is a judgement about the artefact. **Of the four regional triggers
+measured this pass — "any" (NY), "prominently" (CA), "deceptive deepfake" (EU), "indistinguishable
+from reality" (KR) — only Korea's cannot be answered from pipeline metadata at all.**
+
+**Opportunity.** 🥇 **The tamper-evident label, built once for China and sold everywhere.** China's
+anti-removal duty is the strictest technical requirement in the plane, and a signed, detectable
+manifest that satisfies it also satisfies the EU's machine-readable marking rule and carries the
+evidence NY and CA want. **Build to the hardest trigger; the others are satisfied as a side effect.**
+
+### LATAM
+
+🥇🥇🥇 **Predicted thinnest a FIFTH consecutive pass and richest again — and it is the only region
+that regulates the CONTRACT and the DISTRIBUTION CHANNEL rather than the label.** `165-P8` HIT.
+
+**Mexico — the most media-specific instrument in any region this pass.**
+
+| instrument | published | what it binds |
+|---|---|---|
+| **Amendments to the Federal Copyright Law and Federal Labour Law** | **May 2026** — described as **Mexico's first sector-specific AI regulation** | In audiovisual production contracts, **AI-related uses are EXCLUDED from the rights granted automatically** — a **separate written agreement** is required |
+| **New film and audiovisual law** | **May 2026** | Extends oversight to **video-on-demand platforms for the first time** |
+
+📌 **Mexico does not ask what the output is labelled. It asks whether a signature exists.** No
+labelling pipeline satisfies it, and no watermark cures its absence: the rights either were granted in
+a separate written instrument or they were not. **Outside those two reforms Mexico still has no
+comprehensive AI statute** — more than 100 AI bills since 2020, none advanced; President Sheinbaum
+announced an expert-committee route in **September 2026**.
+
+**Brazil — the general law slipped, the electoral channel did not.**
+
+| instrument | status |
+|---|---|
+| **PL 2338/2023** (general AI bill) | 🔴 Chamber vote set for **21 December** **POSTPONED to the session opening February 2027** |
+| Government bill **6,237/2025** (national AI governance system) | attached to PL 2338 in **March 2026** |
+| **Superior Electoral Court Resolution 23,755/2026** | **in force** — deepfakes and synthetic content in **electoral advertising** |
+| Decrees on AI-generated intimate content; on conversational AI reaching **minors** | in force *(carried: Decrees 12,880/2026 and 12,975/2026)* |
+
+🥇 **Brazil is the only region in this plane whose binding synthetic-media rule is issued by an
+ELECTORAL COURT rather than a media or AI regulator** — which places the compliance obligation on a
+*calendar* (election periods) rather than on a content type. A regional comparison source notes Brazil
+requires **risk-based classification and algorithmic auditing** where Mexico requires neither.
+
+**Opportunity.** 🥇 **A rights-provenance ledger, not a label pipeline.** Mexico's reform makes the
+question *"is there a separate written AI grant from this performer, for this use?"* a precondition of
+lawful distribution — and it now reaches **VOD platforms**, which is where a studio's deliverable
+actually lands. **That is a contract-and-consent data model attached to assets**, and it is the same
+artefact the New York and California disclosure duties need evidence from. **Build it for Mexico and
+it answers North America's evidentiary question too** — the inverse of the "build to China's technical
+rule" path, and the two together cover all four regions.
+
+## Pass 165 (2026-12-26) — cross-region reading: **one duty, four triggers, and only one of them can be answered from pipeline metadata in all four**
+
+**1. The duty has converged and the trigger has not.** Every region now requires a synthetic human on
+screen to be disclosed. **No two define when.** New York says *any*; California says *prominently*;
+the EU says a *deceptive deepfake*, with an **editorial-process exemption** for EMFA media service
+providers; Korea says *indistinguishable from reality*; China says *always, and you may not remove the
+label*; Mexico does not ask about the label at all and asks whether a **separate written grant** exists;
+Brazil asks **whether an election is running**. 📌 **A single global labelling switch satisfies none of
+them, and a per-region switch is cheap for five and impossible for one** — Korea's trigger is a
+property of output quality, which no pipeline knows about itself.
+
+**2. The two regions with the best numbers and the best law are the opposite ones, and both defects are
+the same defect.** North America now has **two** sector figures for NAICS 51 (**37.6 %** Supplement,
+**45.0 %** cycle 202616) and a thin, state-by-state duty. EMEA has the most precisely specified duty in
+the world, a deadline **already passed** (2026-12-02), and **no sector-clean adoption figure at all** —
+its section J is *"publishing including software"*, exactly as the US Information supersector is.
+🥇 **The two largest statistical systems on Earth cannot tell a client how much of its MEDIA industry
+uses AI, for the same structural reason, and this pass can finally put a number on the error: 20.1
+points between NAICS 51 and NAICS 71.**
+
+**3. The build order this plane dictates is unusual, and it runs from the strictest rule outward.**
+China's anti-tampering duty is the hardest *technical* requirement and the EU's machine-readable
+marking is the broadest; **a signed, tamper-evident manifest satisfies both and supplies evidence for
+NY, CA and Brazil.** Mexico is the one region that manifest cannot satisfy, because its question is
+contractual — so the second artefact is a **rights-and-consent ledger**. **Those two artefacts,
+together, cover all four regions; either alone covers at most three.**
+
+**4. The code to build them with is not in the places the duty applies.** `165-G1`: the sixteen
+permissive media agents verified this pass are **post-production and short-form**; dubbing, subtitling
+and broadcast operations returned **zero** permissive agents at this pass's star floor. And every
+self-hosted platform that could carry the metadata — Nebula, MediaCMS, LibreTime, AzuraCast — is
+**copyleft, three of four AGPL-3.0**. 📌 **The regulated layer has no permissive code and the
+permissive code is not in the regulated layer.**
+
+**5. Nominations are stated in `intel/trends.md` under `## Nominations for pass 166`**, as this KB's
+convention requires. The regional one is stated here because it is a regional claim: **`165-G2` — EMEA
+is now the only region of four with no sector-clean media adoption figure**, and the mirror channel
+that closed `164-G1` in one pass has now closed a blocked primary in **four consecutive passes**, so
+the same method should be pointed at Eurostat's `isoc_eb_ai` **by NACE division** rather than section.

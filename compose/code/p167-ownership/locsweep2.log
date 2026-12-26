@@ -1,0 +1,15 @@
+CONTROLS {"bare_batch0": [40, 40], "known_positive_US": 1, "must_miss_Antarctica": -1}
+stage1 APAC            placed=60
+stage1 EMEA            placed=38
+stage1 North America   placed=21
+stage1 LATAM           placed=0
+stage1 TOTAL placed=119/319
+stage2 APAC            terms resolved
+stage2 EMEA            terms resolved
+stage2 North America   terms resolved
+
+PLACED=119/319 (37.3%)
+UNPLACED-BY-PROBE=200 (62.7%)
+per-region: {'APAC': 60, 'EMEA': 38, 'North America': 21, 'LATAM': 0}
+multi-region (ambiguous) = 0: {}
+errors: 0

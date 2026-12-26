@@ -8472,3 +8472,70 @@ stack is **not** an AI dubbing pipeline. It is (a) **subtitling**, which Article
 and (b) a **provenance record proving the dub was human-performed** — which is a rights-ledger
 artefact, not a frame property (`Pattern 485`, LATAM limb). The same repos serve both; the output
 that may legally ship is different.
+
+## Pass 167 (2026-12-26) — the OWNERSHIP plane: **the platforms are placeable, the agents are not, and one statute tells you which half of a localisation platform you may ship**
+
+**The vertical question this pass answers.** Pass 165 established there is **no Odoo of media** — every
+self-hosted media platform verified was copyleft, four of four. This pass adds *where the platform
+layer comes from* — and must immediately qualify the obvious explanation, **because this pass measured
+it and it is false**.
+
+The platform rows this KB has verified over 167 passes read as placeable by name (KDE in Germany,
+Eyevinn in Sweden, Bitmovin in Austria) while **62.7 % of permissive AGENT owners cannot be placed at
+all**. 🔴 **The tempting account — "institutions declare a home, individuals do not" — is REFUTED
+inside the agent layer**: placement rate is **38.7 % for `Organization` owners (29/75)** against
+**36.9 % for `User` owners (90/244)**, a gap of **1.8 points**, where `167-P4` predicted more than 20.
+🥇 **Unplaceability is flat across owner type, so it is a property of the PLANE and not of individual
+authorship.** The platform-versus-agent contrast is therefore **an observation this pass has not
+measured** — the platform owners were never run through the oracle — and it is carried as
+**nomination 2 for pass 168**, not as a finding.
+
+### The DAM/MAM layer, re-checked — and a licence warning this KB should carry
+
+The 2026 DAM round-ups name **ResourceSpace**, **Pimcore**, **Nuxeo**, **Phraseanet** and **TACTIC** as
+"open source digital asset management". 🔴 **Treat "open source" in that sentence as unverified.** The
+one licence fact the round-ups themselves surface is a **withdrawal**: **Pimcore's Community Edition
+moved to POCL**, a vendor licence, not an OSI-permissive grant — so a platform this KB might have
+reached for as a DAM substrate **is no longer safe to assume**. None of the five was file-verified this
+pass and none is added as a row; they are listed here as **candidates with an explicit licence gap**
+rather than catalogued as verified platforms. `167-G3`.
+
+### Reading a platform's licence when it ships a `LICENSES/` directory
+
+🥇🥇🥇 **The practical rule from `167-R7`, written where an integrator will hit it.** Two of the most
+deployable media applications in this KB ship **both** a copyleft grant **and** a REUSE
+`LICENSES/MIT.txt`:
+
+| Platform | Operative grant (file-verified) | Also ships | What the second file is |
+|---|---|---|---|
+| [KDE/kdenlive](https://github.com/KDE/kdenlive) | **GPL-3.0**, `COPYING`, **34,670 B** | `LICENSES/MIT.txt`, 1,078 B | a **reference copy** for MIT-licensed files inside the tree, bound per-file by SPDX headers |
+| [KDE/krita](https://github.com/KDE/krita) | **GPL-3.0**, `COPYING`, **35,147 B** | `LICENSES/MIT.txt`, 1,108 B | an **unfilled template** — *"Copyright (c) `<year>` `<copyright holders>`"* |
+| [KhronosGroup/OpenXR-SDK](https://github.com/KhronosGroup/OpenXR-SDK) | **Apache-2.0**, `LICENSE`, **11,358 B** | `LICENSES/MIT.txt`, 1,108 B | same |
+
+**The integrator's rule:** in a REUSE-compliant repository the **repository** grant is in `COPYING` or
+`LICENSE`; `LICENSES/` is the **shelf of texts referenced by SPDX headers on individual files**.
+🔴 **Reading the shelf as the grant turns a GPL-3.0 editor into an MIT one on paper and into a licence
+breach in production.**
+
+### The Mexican stack: the statute itself splits the platform in two
+
+🥇🥇🥇 **The most actionable vertical finding of the pass, read verbatim from the statute** (two
+independent mirrors, `intel/market.md`). The Ley Federal de Cine y el Audiovisual (**DOF 2026-05-22**)
+does **two opposite things to the same platform**:
+
+| Platform capability | Statute's treatment | Buildable with AI in Mexico? |
+|---|---|---|
+| **Dubbing** of foreign works into **any national language** (Spanish **and** the 68 indigenous languages) | Art. 29: *must* be performed by *personas trabajadoras artistas intérpretes o ejecutantes* | 🔴 **No.** The requirement is **who performs**, so no model satisfies it |
+| **Subtitling** / `copiado` | a **separate act**, named separately in the incentive article | ✅ **Yes** — Art. 29 does not reach it |
+| **Audiodescription + adapted subtitling for deaf/blind audiences** | expressly may be delivered *"a través de **herramientas tecnológicas** que permitan el acceso efectivo"* | ✅🥇 **Yes, expressly permitted by name** |
+| **Indigenous-language dubbing** | **incentivised** by the same law (*"Realicen copiado, subtitulaje o doblaje a lenguas indígenas"*) **and** restricted by Art. 29 to human performers | 🔴 **Funded for humans, forbidden for machines** |
+
+🥇 **So the compliant Mexican deployment is not a smaller dubbing platform — it is an ACCESSIBILITY
+platform.** The same permissive cores (`WhisperLiveKit`, `PaddleSpeech`, `ffsubsync`, `SubtitleEdit`)
+serve both; only the **output path** that may lawfully ship is different. Wire it as `Pattern 489`.
+
+🔴 **`167-G2` — the Reglamento was not reached.** Article 29's neighbours defer to *"los términos que
+establezca el Reglamento"*, and the law empowers an authority to *"**Autorizar** el doblaje en los
+términos y casos previstos por esta Ley, su Reglamento y la normativa aplicable"*. **There is a state
+authorisation route for dubbing and this pass cannot say what it requires** — which means the "no" in
+the first row above may have a documented exception this KB has not read.

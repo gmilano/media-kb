@@ -34234,3 +34234,191 @@ plane or it does not, and this pass CANNOT TELL.** Six of twelve agents carry Ch
 descriptions and `162-R4` forbids reading that as a region. **The owner-location question is cheap
 and has never been asked in 166 passes**, and the answer would place the single healthiest permissive
 population this KB has measured.
+
+## Opportunities by region — pass 167 (2026-12-26): the OWNERSHIP plane, **the first plane in this KB where the question was answered by a channel nobody nominated, and the first where the region holding the world's strictest instrument is shown to author none of the code it governs**
+
+> **Read the channel finding first (`167-R1`), because it changes what every figure below is worth.**
+> `166-G5` asked who owns the permissive localisation code. The nomination routed it through
+> `users/{login}`. **That endpoint is refused as a PATH CLASS** — *"This GitHub API path is not
+> available: sessions are bound to their configured repositories"* — and so is `orgs/{org}`. The
+> `location` **field cannot be read at all**. `search/users` **is** served and honours the
+> `location:` **qualifier**, so the question closes through a **test oracle**: it can confirm a
+> guessed value and can never enumerate the stored one. **Every owner below that matches no term is
+> `UNPLACED-BY-PROBE`, never "has no location".**
+
+### North America
+
+**Measured.** A **third** state joins, and this KB had been publishing two. Alongside **New York**
+(any synthetic performer, in force **2026-06-09**, AG-enforced, $1,000 first / $5,000 subsequent, and
+**audio-only advertisements excluded**) and **California** (**SB 1050** — *not* AB 853 — signed
+**2026-09-16**, operative **2027-01-01**, reaching a **prominent** AI-generated performer, **covering
+audio-only ads and AI voices**, with **no actual-knowledge requirement** and violation framed as a
+False Advertising Law breach, which opens **private** enforcement), **Hawaii enacted a near-identical
+statute in July 2026**. 🔴 The two in-force regimes still differ on the two things a pipeline must
+know — **whether audio alone is in scope** and **whether knowledge is required** — and they now differ
+in a third: **who may sue**.
+
+**Ownership.** **21 of 319** permissive localisation owners are placeable in North America — **6.6 %
+of the population, 17.6 % of those placeable at all**. The region that writes the disclosure law is
+the **third** largest author of the code the law describes.
+
+**Opportunity.** 🥇 **Sell the per-state scope matrix as the product.** Three statutes, three triggers,
+two enforcement routes and one asset. The deliverable is not a label: it is **a decision table bound
+to the performer record of `Pattern 487`**, which answers *audio-only?*, *prominent?*, *knowledge?* and
+*who enforces?* per release territory. 🔴 `166-G4` **stands**: `census.gov` still answers `000` at the
+network layer for real and invented URLs alike, so both North American adoption figures remain
+mirror-sourced and the **37.6 / 45.0 %** disagreement is unresolved a second pass.
+
+### EMEA
+
+**Measured.** The **Article 50** transparency duties have been in force since **2026-08-02**, and this
+pass pins the one date the KB had loose: the **AI Omnibus provisional agreement of May 2026** gives
+generative systems **already on the market before that date** until **2026-12-02** to meet the
+**machine-readable marking** duty of Art. 50(2) — **and that transition does not postpone the deployer
+duties**, which have applied since August. Commission guidelines (non-binding) landed **2026-07-20**,
+with a **Code of Practice on Transparency of AI-Generated Content** as the demonstration route.
+Exposure is **€15 m or 3 % of worldwide turnover**, whichever is higher.
+
+**Ownership.** **38 of 319** placeable in EMEA — **11.9 % of the population, 31.9 % of those placed**.
+The region with the most developed duty is the **second** largest author.
+
+**Opportunity.** 🥇 **The deadline that already passed is the sales hook.** A deployer who shipped
+before May 2026 and has not marked machine-readably is **already late**, and the Code of Practice
+gives a *named* way to demonstrate conformity. Sell **marking retrofit against an existing catalogue**,
+not greenfield pipelines. 🔴 **`166-G2` and `166-G3` carry unchanged** — `J58-J60` at **56.20 %** still
+contains **58.2 Software publishing**, and the cut is still suppressed for **DK, FI, ES and IT**.
+Nomination 3 of pass 166 (4-digit NACE) was **deferred this pass and is re-nominated**, not silently
+dropped.
+
+### APAC
+
+**Measured.** **Korea's AI Framework Act took effect 2026-01-22** — this KB has been carrying Korea as
+*"asks whether output is indistinguishable from reality"*, and the operative duty is now in force:
+for deepfake or near-photorealistic synthetic output, operators must **notify or label** so a user can
+recognise it. China's **Labelling Measures** (released March 2025, effective **September 2025**) remain
+the most specific regime, with **explicit and implicit** labels and a separate prohibition on
+**removing** them, now under active *Qinglang* enforcement. **Japan stays voluntary** — a framework
+law, not a labelling duty — alongside Singapore, Malaysia and the Philippines.
+
+**Ownership.** 🥇🥇🥇 **APAC is where this plane is written: 60 of 319 placeable owners — 18.8 % of the
+population and 50.4 % of everyone placed at all, more than the other three regions combined.** It is
+the **largest** identified author on the plane. On the **captor-cleaned** population (below) it is
+**52 of 295**, still the largest at **47.7 % of those placed**. **Within APAC the concentration is
+narrower than the label:** `China` = 26, `Beijing` = 8, `Shanghai` = 7, `Hangzhou` = 6, `Shenzhen` =
+5 against `India` = 5, `Korea` = 4 and 🔴 **`Japan` = 1**. The region is not "APAC"; it is **China,
+with a long tail**.
+
+**Opportunity.** 🥇 **Buy the code here and the compliance elsewhere.** The permissive supply and the
+strictest labelling specification are in the same region, and they are **not the same countries** —
+the code is placeable across China, Japan, Korea, India, Taiwan and Australia, while the binding
+label spec is Chinese and the newest duty Korean. The engagement is **a label-emitting wrapper over
+APAC-authored permissive cores**, which is exactly `Pattern 488` below.
+
+### LATAM
+
+🥇🥇🥇 **The primary text was read, verbatim, from two independent mirrors — and it does not say what
+this KB has said for two passes.** `www.dof.gob.mx` and `www.diputados.gob.mx` both answer `000` at
+the network layer for real and invented paths alike (`165-R14`, a third reproduction), so the statute
+was reached as a **mirror inside an open-source repository**: `renich/LeyesMexicanas ::
+federales/txt/LFCA.txt` (**72,666 B**) and `ingteranalvarez/lex-mx :: leyes/LFCA.md` (**71,097 B**).
+Both carry the header *"Nueva Ley publicada en el Diario Oficial de la Federación el 22 de mayo de
+2026"* — **confirming this KB's published date of 2026-05-22 exactly**, against secondary press that
+described only the Chamber vote of late March.
+
+**Article 29, verbatim and identical across both mirrors** (354 B vs 358 B — the 4-byte delta is
+exactly mirror B's two markdown bold markers):
+
+> *"Artículo 29. Con el fin de conservar la identidad lingüística nacional, el doblaje de obras
+> cinematográficas y obras audiovisuales extranjeras en cualquiera de las lenguas nacionales, deberá
+> ser realizado por personas trabajadoras artistas intérpretes o ejecutantes, en términos de la Ley
+> Federal del Derecho de Autor y la Ley Federal del Trabajo."*
+
+Three corrections follow, and all three change the build:
+
+1. 🔴 **The statute never mentions AI.** `inteligencia` = **0** and `artificial` = **0** in **both**
+   mirrors, against positive controls in the same batch (`Artículo` = **87**, `audiovisual` =
+   **156/157**). Article 29 is a **positive requirement about who performs** — a *persona trabajadora
+   artista intérprete o ejecutante* — not a prohibition of a technology. **It is therefore broader
+   than an AI ban**: it also excludes a non-artist human. Every "Mexico bans AI dubbing" headline,
+   this KB's included, is an **inference** from the positive requirement.
+2. 🥇🥇 **"Lenguas nacionales" is not Spanish, and this KB UNDERSTATED the duty.** Pass 166 published
+   *"into Spanish"*. The text says **"en cualquiera de las lenguas nacionales"** — which in Mexican
+   law means Spanish **and the 68 indigenous languages**. And the same statute **pays for** indigenous
+   dubbing: its incentive article rewards those who *"Realicen copiado, subtitulaje o doblaje a
+   lenguas indígenas"*. 🥇🥇🥇 **So an AI indigenous-language dubbing pipeline — the single most common
+   "AI for good" proposal in the region — is precisely what Article 29 forbids, while a neighbouring
+   article funds the human version.**
+3. ✅ **The subtitling limb of `Pattern 487` is CONFIRMED against the text**, not inferred: Article 29
+   reaches **`doblaje`** only, and the incentive article distinguishes *"copiado, **subtitulaje** o
+   doblaje"* as separate acts in the same law.
+
+🥇🥇🥇 **And the statute contains its own lawful-AI carve-out, which no pass has seen.** The
+accessibility article requires works to be offered with audiodescriptive and adapted subtitling in
+national languages *"**o a través de herramientas tecnológicas que permitan el acceso efectivo a
+subtítulos y narraciones audiodescriptivas**"* — **technological tools are EXPRESSLY permitted** where
+the purpose is access for deaf or blind audiences. **The same statute forbids machine dubbing for
+localisation and expressly allows machine assistance for accessibility.**
+
+**Ownership.** 🥇🥇🥇 **ZERO of 319 permissive localisation owners are placeable in LATAM** — and the
+zero is controlled, not assumed. The same term list returns **272,989** GitHub users for
+`location:Brazil`, **173,395** for `Brasil`, **105,918** for `Argentina` and **60,001** for `Mexico`;
+against the population it returns **0** on every term. **The region that regulates this act more
+strictly than anywhere on Earth authors none of the placeable code that performs it.**
+
+**Elsewhere in the region, an informed gap rather than silence.** **Argentina** has organised guild
+pressure and **no enacted instrument** — a May 2026 campaign by the Asociación Argentina de Actores
+with Ricardo Darín demanding urgent AI regulation of the audiovisual sector. **Colombia** returned
+**nothing** on AI-and-dubbing regulation across Spanish-language probes; the only Colombian material
+found was an academic comparison of traditional and AI-assisted dubbing. **Brazil** appears as an
+**adopter ahead of its regulation**, with Decrees 12,880/2026 and 12,975/2026 carried from pass 164
+and nothing new on this plane.
+
+**Opportunity.** 🥇🥇🥇 **Sell accessibility in Mexico, not localisation — the statute itself draws the
+line.** The compliant Mexican engagement is an **audiodescription and adapted-subtitling pipeline**
+built on the accessibility carve-out, plus a **performer record** proving any dub was human and
+plus a **language register** proving which *lengua nacional* the output targets. 🔴 The operative
+detail sits in a **Reglamento** that the statute repeatedly defers to and which this pass could not
+reach — see `167-G2`.
+
+## Pass 167 (2026-12-26) — cross-region reading: **the code and the law are in different hemispheres, and the only region that can prove it is the one this KB could not reach by HTTP**
+
+**1. One plane, four regions, and the authorship is inverse to the regulation.** Ranked by placeable
+permissive owners: **APAC 60 · EMEA 38 · North America 21 · LATAM 0** (raw, 319 owners), and
+**APAC 52 · EMEA 37 · North America 20 · LATAM 0** on the **captor-cleaned** 295 — the ranking is
+identical and the zero is in both. Ranked by how strictly the act
+is bound: **LATAM (who may perform, by statute) · APAC (how output must be labelled) · EMEA
+(transparency + machine-readable marking) · North America (disclosure in advertising, three states)**.
+🥇🥇🥇 **The order is very nearly reversed. The region with the strictest instrument has zero placeable
+authors; the region with the most authors has no instrument reaching who performs.**
+
+**2. The headline number is the one nobody can act on.** **200 of 319 owners — 62.7 % — are
+`UNPLACED-BY-PROBE`** (**186 of 295, 63.1 %**, cleaned — the share is *stable* under cleaning, which
+is itself evidence it is a property of the plane and not of the captor). The nomination made the unpopulated share mandatory as the headline and it is
+honoured here: **the largest single bucket on this plane is "no stated location this probe could
+confirm"**, larger than APAC, EMEA and North America combined. 🔴 **And it is a ceiling, not a
+measurement** — a test oracle cannot distinguish *no location* from *a location I did not guess*
+(`167-R2`). LATAM's zero is bounded by exactly this: it means **no placeable LATAM owner**, and it
+cannot mean **no LATAM owner**.
+
+**3. The regional split is cleanest in what it does NOT show.** Six of twelve agents pass 166
+verified carry Chinese-language descriptions, and `162-R4` forbade reading that as a region. This
+pass places APAC at **50.4 % of everyone placed** — so the language signal pointed the right way, and
+obeying `162-R4` cost one pass and bought a **measured** figure instead of an inferred one. 🥇 **The
+rule was right and so was the hunch; the rule is still right, because 62.7 % of the population would
+have been placed by a signal that does not exist for them at all.**
+
+**4. LATAM is not thinnest, a SEVENTH consecutive pass — and for the first time it is thinnest on one
+axis and richest on another in the same pass.** It supplies the only **verbatim primary article text**
+of the pass, from two independent mirrors, with a publication date that **confirms** this KB's own —
+and it supplies **zero code**. 🥇 **"Thinnest" has to be said per axis from here: instrument, primary
+text, adoption figure, and authorship are four different rankings and this pass has LATAM first on
+two of them and last on one.**
+
+**5. Nominations are stated in `intel/trends.md` under `## Nominations for pass 168`.** The regional
+one is stated here because it is a regional claim: 🔴 **`167-G2` — the Reglamento of the Ley Federal
+de Cine y el Audiovisual was not reached, and Article 29's operative detail is in it.** The statute
+defers to *"los términos que establezca el Reglamento"* and gives an authority the power to
+*"Autorizar el doblaje en los términos y casos previstos por esta Ley, su Reglamento y la normativa
+aplicable"* — **so there is a state authorisation route for dubbing, and this pass cannot say what it
+requires.** `search/code` reached the statute; the same channel has never been asked for its
+Reglamento.

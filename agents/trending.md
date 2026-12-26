@@ -9,6 +9,62 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 167) — 🥇🥇🥇 **the plane is written in China and governed in Mexico: 60 of 319 permissive owners place to APAC, ZERO place to LATAM against controls that find 272,989 Brazilians, and 62.7 % cannot be placed at all**
+
+**The channel finding comes first, because it rations every number below.** `166-G5` asked who owns
+the permissive localisation code. The nominated route — `users/{login}` — is **refused as a PATH
+CLASS** (*"This GitHub API path is not available: sessions are bound to their configured
+repositories"*), as is `orgs/{org}`. **The `location` field cannot be read.** `search/users` **is**
+served and honours the `location:` **qualifier**, so the question closes through a **TEST oracle**: it
+confirms a guessed value and can never enumerate the stored one (`167-R2`).
+
+| region | placeable owners (of 319) | share of population | share of those placed |
+|---|---|---|---|
+| **APAC** | **60** | 18.8 % | **50.4 %** |
+| EMEA | 38 | 11.9 % | 31.9 % |
+| North America | 21 | 6.6 % | 17.6 % |
+| **LATAM** | **0** | **0.0 %** | **0.0 %** |
+| 🔴 **UNPLACED-BY-PROBE** | **200** | **62.7 %** | — |
+
+Controls in the same run: bare `user:` batch **40/40**; `location:"United States"` **> 0**; a
+must-miss term **0**; **0 errors**; **0 owners ambiguous across regions**. The LATAM zero is
+controlled, not assumed — the same terms return **272,989** users for `location:Brazil`, **173,395**
+for `Brasil`, **105,918** for `Argentina`, **60,001** for `Mexico`.
+
+🥇 **Within APAC the label is too coarse:** `China` 26, `Beijing` 8, `Shanghai` 7, `Hangzhou` 6,
+`Shenzhen` 5 — against `India` 5, `Korea` 4 and 🔴 **`Japan` 1**. It is **China with a long tail**.
+
+🔴 **New agents this week, and a flagged cluster that a star-sorted recency probe ranks above the real
+ones.** Four of the top twenty repos created in the last 120 days on this plane are
+**template-identical**: `Maualme9362/tal-dub-delay`, `perryirina/klevgrand-squaad`,
+`logicfreegood705/tal-pha` and `muratwoods2001/axolotl` — all `NOASSERTION`, all created
+**2026-12-14/22**, 232–493★, each a centred-HTML README naming a **real commercial audio product**
+(TAL Dub Delay, Klevgrand Squaad) above a *"One-Click Setup"* button pointing at
+`<owner>.github.io/<repo>/` rather than any release. 🥇 **`167-R10`: a star floor plus a recency
+filter — the exact shape of a "what's trending" probe — ranks an impersonation cluster above genuine
+projects. Stars are not a quality signal on a recency-filtered query.** Not catalogued as agents; recorded
+so a later pass does not catalogue them either.
+
+**Genuinely new and permissive, ≥ 100★, created since 2026-08-28** (licence from the badge; **not yet
+file-verified**, and labelled so rather than padded):
+
+| Repo | Licence (badge) | Created | ★ | What it is |
+|---|---|---|---|---|
+| [leemysw/yovoice](https://github.com/leemysw/yovoice) | Apache-2.0 | 2026-09-15 | 2,648 | Local AI audio & music studio for macOS/Windows — TTS, voice work |
+| [xuliang2024/video-watermark-remover](https://github.com/xuliang2024/video-watermark-remover) | Apache-2.0 | 2026-11-24 | 1,044 | Watermark **and hard-subtitle** removal, aimed at short-drama export |
+| [adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime) | Apache-2.0 | 2026-11-04 | 914 | Full-duplex voice models that track tone |
+| [inclusionAI/Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) | MIT | 2026-10-19 | 762 | TTS family, 0.5B dense and 7B variants |
+| [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox) | MIT | 2026-10-13 | 608 | Open alternative to ElevenLabs/Suno for SFX |
+| [Zyphra/ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) | MIT | 2026-10-29 | 505 | Compact zero-shot voice-cloning TTS |
+| [flymuxdotdev/suno2api-go](https://github.com/flymuxdotdev/suno2api-go) | Apache-2.0 | 2026-11-17 | 396 | Self-hosted Suno gateway + MCP server |
+| [TaoLiveAIGC/TaoMate-FVSR](https://github.com/TaoLiveAIGC/TaoMate-FVSR) | Apache-2.0 | 2026-11-02 | 232 | Audio-guided facial video restoration / **visual** dubbing |
+
+🔴 **And a roundup is wrong about stars for the first time in three passes**, by far the worst margin
+this KB has measured: `Huanshere/VideoLingo` listed at **5,574★** against **19,832** measured — a
+**3.56×** understatement, where pass 166's worst miss was 13.37 %. Licence arm wrong a **22nd**
+consecutive pass: `OpenMontageInc/OpenMontage` (**91,177★**) sold as MIT, file is **AGPL-3.0,
+34,523 B**.
+
 ## 2026-12-26 (pass 166) — 🥇🥇🥇 **the nomination was wrong about this KB: 9 of 10 time-converting licences were already catalogued correctly, and the 10th was invisible to every gate because it was wrong CONSISTENTLY**
 
 **`166-P1` HIT, `166-P2` REFUTED, and the refutation is the finding.** Nomination 1 made the

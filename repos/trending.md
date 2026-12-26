@@ -10,6 +10,42 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 167) — 🥇🥇🥇 **107 repos carry two or more licence files, the pass-166 instrument could see 37 of them, and the class it was hunting is a singleton anyway**
+
+Sweep: **4,142 slugs × 15 spellings → 3,614 files in 3,504 repos.** Measured **before the first
+network call**: pass 166's fetcher probes eight spellings and **none is `LICENSE-MIT`** — the filename
+of the exemplar its own nomination cites (`167-R8`).
+
+| arm | spellings | repos with ≥ 2 licence files |
+|---|---|---|
+| **A** — pass-166 eight, unchanged | 8 | **37** |
+| **B** — A + `LICENSE-MIT`, `LICENSE-APACHE`, `LICENSE-APACHE-2.0`, `COPYING.LESSER`, `LICENSE-BSD`, `LICENSE.MIT`, `LICENSES/MIT.txt` | 15 | **107** |
+
+**+70 repos, a 189.2 % lift.** Then all **217** files were fetched in full and matched
+whitespace-normalised for a dated clause: 🔴 **2 of 217, both the same project under two slugs**
+(`ahujasid/mcp-for-blender`, `ahujasid/blender-mcp`). **The `158-R3` class is real and it has one
+member.**
+
+🥇🥇🥇 **`167-R7` — the REUSE `LICENSES/` directory is a reference shelf, not a grant.** `KDE/kdenlive`
+(`COPYING` = GPL-3.0, **34,670 B**) and `KDE/krita` (**35,147 B**) each also carry `LICENSES/MIT.txt`,
+krita's being an **unfilled template** reading *"Copyright (c) `<year>` `<copyright holders>`"*. A gate
+told to read a second licence file as a second grant would relabel both as MIT. ✅ **This KB reads
+`COPYING` and has both right** — a **fourth** consecutive pass in which a nomination's mandatory clause
+would have broken correct rows and fixed none (`167-R9`).
+
+**Trending infrastructure this week** — the three most-starred repos created since 2026-08-28 that are
+**infrastructure rather than models**:
+
+| Repo | Licence (badge) | Created | ★ | What it is |
+|---|---|---|---|---|
+| [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) | NONE | 2026-09-01 | 1,996 | Live subtitle playback client — 🔴 **no licence file at 15 spellings; unusable commercially** |
+| [Renakoni/VoiceBag](https://github.com/Renakoni/VoiceBag) | AGPL-3.0 | 2026-11-14 | 1,014 | Android offline multi-model TTS with GPU/NPU acceleration — **copyleft, deploy-unmodified only** |
+| [hehehai/AudioSmith](https://github.com/hehehai/AudioSmith) | AGPL-3.0 | 2026-10-13 | 294 | Speech, audiobooks, dubbing, transcription — **copyleft** |
+
+🥇 **The pattern holds from pass 165: the application layer is copyleft, the model layer is
+permissive.** Two of the three newest infrastructure repos are AGPL-3.0 and the third has no grant at
+all, while seven of eight new **model** repos this week are MIT or Apache-2.0.
+
 ## 2026-12-26 (pass 166) — 🥇🥇🥇 **the gate's noise floor is made of this KB's own honesty: 31 of 38 false positives are correction tables quoting the defect they fixed**
 
 Nomination 2 asked for the 165 repair gate to be **installed and run**, not shipped. It is now

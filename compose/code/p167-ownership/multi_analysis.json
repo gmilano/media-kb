@@ -1,0 +1,2629 @@
+{
+ "multi": {
+  "Canner/WrenAI": [
+   {
+    "file": "LICENSE",
+    "bytes": 2214,
+    "title": "WrenAI License Overview"
+   },
+   {
+    "file": "LICENSE-APACHE-2.0",
+    "bytes": 11342,
+    "title": "                                 Apache License"
+   }
+  ],
+  "CommonsDB/commonsdb-iroh-service": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1096,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "Exiv2/exiv2": [
+   {
+    "file": "LICENSE.txt",
+    "bytes": 1117,
+    "title": "This program is part of the Exiv2 distribution."
+   },
+   {
+    "file": "COPYING",
+    "bytes": 17986,
+    "title": ""
+   }
+  ],
+  "Eyevinn/strom": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1075,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10841,
+    "title": "                              Apache License"
+   }
+  ],
+  "FashionFreedom/Seamly2D": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 34940,
+    "title": "# GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "GNOME/gimp": [
+   {
+    "file": "LICENSE",
+    "bytes": 2823,
+    "title": "* The GIMP application core, and other portions of the official GIMP"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35151,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "ImageMagick/ImageMagick": [
+   {
+    "file": "LICENSE",
+    "bytes": 12557,
+    "title": "                         ImageMagick License"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 12581,
+    "title": "# ImageMagick License"
+   }
+  ],
+  "IfcOpenShell/IfcOpenShell": [
+   {
+    "file": "COPYING",
+    "bytes": 32473,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING.LESSER",
+    "bytes": 7652,
+    "title": "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "KDE/kdenlive": [
+   {
+    "file": "COPYING",
+    "bytes": 34670,
+    "title": "GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "KDE/krita": [
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1108,
+    "title": "MIT License Copyright (c) <year> <copyright holders>"
+   }
+  ],
+  "KhronosGroup/OpenXR-SDK": [
+   {
+    "file": "LICENSE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1108,
+    "title": "MIT License Copyright (c) <year> <copyright holders>"
+   }
+  ],
+  "KhronosGroup/KTX-Software": [
+   {
+    "file": "LICENSE.md",
+    "bytes": 1796,
+    "title": "LICENSE file for the KhronosGroup/KTX-Software project    {#license}"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1108,
+    "title": "MIT License Copyright (c) <year> <copyright holders>"
+   }
+  ],
+  "LighghtEeloo/picnic": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1069,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11355,
+    "title": "                                 Apache License"
+   }
+  ],
+  "MeirKriheli/python-bidi": [
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING.LESSER",
+    "bytes": 7651,
+    "title": "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "MovieLabs/OMC": [
+   {
+    "file": "LICENSE",
+    "bytes": 11357,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "LICENSE.txt",
+    "bytes": 11355,
+    "title": "                                Apache License"
+   }
+  ],
+  "Nokse22/teleprompter": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35148,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "OISF/suricata": [
+   {
+    "file": "LICENSE",
+    "bytes": 18092,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 18092,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "OpenLightingProject/ola": [
+   {
+    "file": "LICENCE",
+    "bytes": 539,
+    "title": "Licencing Information for OLA"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 26436,
+    "title": ""
+   }
+  ],
+  "Opendigitalradio/ODR-DabMux": [
+   {
+    "file": "LICENCE",
+    "bytes": 1327,
+    "title": "LICENSING"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "Opendigitalradio/ODR-DabMod": [
+   {
+    "file": "LICENCE",
+    "bytes": 968,
+    "title": "LICENSING"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "Opendigitalradio/ODR-PadEnc": [
+   {
+    "file": "LICENCE",
+    "bytes": 976,
+    "title": "LICENSING"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "Quicr/libquicr": [
+   {
+    "file": "LICENSE",
+    "bytes": 1316,
+    "title": "BSD 2-Clause License"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "Rikorose/DeepFilterNet": [
+   {
+    "file": "LICENSE",
+    "bytes": 495,
+    "title": "## License"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1083,
+    "title": "The MIT License (MIT)"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10837,
+    "title": "                              Apache License"
+   }
+  ],
+  "Shackelford-Creative/c2pa-swift-offline": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1082,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11355,
+    "title": "                                 Apache License"
+   }
+  ],
+  "WeblateOrg/weblate": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "adswill/OnAir": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "ahujasid/blender-mcp": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1410,
+    "title": "MCP for Blender was released under the MIT License below up to and including"
+   }
+  ],
+  "ahujasid/mcp-for-blender": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1410,
+    "title": "MCP for Blender was released under the MIT License below up to and including"
+   }
+  ],
+  "bbc/audio-orchestrator": [
+   {
+    "file": "LICENSE",
+    "bytes": 661,
+    "title": "Audio Orchestrator"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "bbc/storyplayer": [
+   {
+    "file": "LICENSE",
+    "bytes": 613,
+    "title": "StoryPlayer is free software: you can redistribute it and/or modify"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35148,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "beenuar/AiSOC": [
+   {
+    "file": "LICENSE",
+    "bytes": 34523,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE.MIT",
+    "bytes": 2028,
+    "title": "Retained MIT notice"
+   }
+  ],
+  "bluesky-social/ozone": [
+   {
+    "file": "LICENSE",
+    "bytes": 307,
+    "title": "Dual MIT/Apache-2.0 License"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1036,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "bluesky-social/indigo": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1036,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "bminixhofer/nlprule": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10847,
+    "title": "                              Apache License"
+   }
+  ],
+  "c2pa-design/c2pa-check": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1068,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 9723,
+    "title": "                              Apache License"
+   }
+  ],
+  "ceres-solver/ceres-solver": [
+   {
+    "file": "LICENSE",
+    "bytes": 1835,
+    "title": "Ceres Solver - A fast non-linear least squares minimizer"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "cbs228/sameold": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1052,
+    "title": "Copyright (c) 2019 Colin S."
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10844,
+    "title": "Apache License"
+   }
+  ],
+  "contentauth/c2pa-mcp": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1083,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11335,
+    "title": "                                 Apache License"
+   }
+  ],
+  "contentauth/c2pa-python": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1083,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11335,
+    "title": "                                 Apache License"
+   }
+  ],
+  "contentauth/c2patool": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1083,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11335,
+    "title": "                                 Apache License"
+   }
+  ],
+  "contentauth/c2pa-rs": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1083,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11335,
+    "title": "                                 Apache License"
+   }
+  ],
+  "dfrg/swash": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1054,
+    "title": "Copyright (c) 2020 Chad Brokaw"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10847,
+    "title": "                              Apache License"
+   }
+  ],
+  "dmf-mxl/mxl": [
+   {
+    "file": "LICENSE.txt",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "ecmwf/eccodes": [
+   {
+    "file": "LICENSE",
+    "bytes": 11336,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 7,
+    "title": "LICENSE"
+   }
+  ],
+  "firefly-iii/firefly-iii": [
+   {
+    "file": "LICENSE",
+    "bytes": 34523,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 34523,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "git-artes/gr-isdbt": [
+   {
+    "file": "LICENSE",
+    "bytes": 973,
+    "title": "Copyright 2015-2025"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "gitctrlx/sodo": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1063,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11357,
+    "title": "                                 Apache License"
+   }
+  ],
+  "googlefonts/fontations": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1065,
+    "title": "Copyright (c) 2019 Fontations Developers"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 9701,
+    "title": "Apache License"
+   }
+  ],
+  "h3r2tic/dolly": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10850,
+    "title": "                              Apache License"
+   }
+  ],
+  "harelrech/c2pa-mcp": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1071,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11344,
+    "title": "                                 Apache License"
+   }
+  ],
+  "hunspell/hunspell": [
+   {
+    "file": "COPYING",
+    "bytes": 18093,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING.LESSER",
+    "bytes": 26531,
+    "title": "                  GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "image-rs/image": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1036,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10174,
+    "title": "                                 Apache License"
+   }
+  ],
+  "jamespero/media-offloader": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1067,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 9723,
+    "title": "                              Apache License"
+   }
+  ],
+  "kjhealy/nycsets": [
+   {
+    "file": "LICENSE",
+    "bytes": 42,
+    "title": "YEAR: 2026"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 1071,
+    "title": "# MIT License"
+   }
+  ],
+  "koharu-rs/koharu": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1100,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11357,
+    "title": "                                 Apache License"
+   }
+  ],
+  "ladaapp/lada": [
+   {
+    "file": "LICENSE.md",
+    "bytes": 34260,
+    "title": "# GNU AFFERO GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "lensfun/lensfun": [
+   {
+    "file": "COPYING",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING.LESSER",
+    "bytes": 7652,
+    "title": "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "libexif/libexif": [
+   {
+    "file": "COPYING",
+    "bytes": 26434,
+    "title": ""
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "lid664951-crypto/transcriptionist-v3": [
+   {
+    "file": "LICENSE",
+    "bytes": 14851,
+    "title": "GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 3692,
+    "title": "\u97f3\u8bd1\u5bb6 Transcriptionist v3 - \u7248\u6743\u4fe1\u606f"
+   }
+  ],
+  "lightning-js/blits": [
+   {
+    "file": "LICENSE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 9,
+    "title": "./LICENSE"
+   }
+  ],
+  "lilypond/lilypond": [
+   {
+    "file": "LICENSE",
+    "bytes": 2175,
+    "title": "GNU LilyPond is free software: you can redistribute it and/or modify"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "linebender/resvg": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1057,
+    "title": "Copyright 2017 the Resvg Authors"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10173,
+    "title": "                                 Apache License"
+   }
+  ],
+  "mawoka-myblock/ClassQuiz": [
+   {
+    "file": "LICENSE",
+    "bytes": 16725,
+    "title": "Mozilla Public License Version 2.0"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "maxmind/MaxMind-DB": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any person obtaining a copy of"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11360,
+    "title": "                                 Apache License"
+   }
+  ],
+  "maxmind/mmdbinspect": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any person obtaining a copy of"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "maxmind/mm-geofeed-verifier": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any person obtaining a copy of"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "maxmind/mmdbwriter": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any person obtaining a copy of"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "meilisearch/meilisearch": [
+   {
+    "file": "LICENSE",
+    "bytes": 468,
+    "title": "# License"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1070,
+    "title": "MIT License"
+   }
+  ],
+  "method-production-suite/method-scheduling": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1123,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "mido/mido": [
+   {
+    "file": "LICENSE",
+    "bytes": 1078,
+    "title": "The MIT License"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "moq-dev/moq": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1068,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "nco/nco": [
+   {
+    "file": "LICENSE",
+    "bytes": 769,
+    "title": "All source code created by the NCO project and distributed with NCO is"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 1490,
+    "title": "BSD 3-Clause License"
+   }
+  ],
+  "nflverse/nflfastR": [
+   {
+    "file": "LICENSE",
+    "bytes": 57,
+    "title": "YEAR: 2020"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 1086,
+    "title": "# MIT License"
+   }
+  ],
+  "nflverse/nflreadr": [
+   {
+    "file": "LICENSE",
+    "bytes": 46,
+    "title": "YEAR: 2021"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 1075,
+    "title": "# MIT License"
+   }
+  ],
+  "nextcloud/photos": [
+   {
+    "file": "COPYING",
+    "bytes": 34520,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "nextcloud/server": [
+   {
+    "file": "COPYING",
+    "bytes": 34520,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "notAI-tech/NudeNet": [
+   {
+    "file": "LICENSE",
+    "bytes": 34523,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 34523,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "nuspell/nuspell": [
+   {
+    "file": "COPYING",
+    "bytes": 35147,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING.LESSER",
+    "bytes": 7651,
+    "title": "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "ocrmypdf/OCRmyPDF": [
+   {
+    "file": "LICENSE",
+    "bytes": 16725,
+    "title": "Mozilla Public License Version 2.0"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "openfoodfacts/openfoodfacts-python": [
+   {
+    "file": "LICENSE",
+    "bytes": 16,
+    "title": "LICENSES/MIT.txt"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1182,
+    "title": "The MIT License"
+   }
+  ],
+  "openpreserve/jhove": [
+   {
+    "file": "LICENSE",
+    "bytes": 880,
+    "title": "JHOVE - JSTOR/Harvard Object Validation Environment"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 26419,
+    "title": ""
+   }
+  ],
+  "opensanctions/opensanctions": [
+   {
+    "file": "LICENSE",
+    "bytes": 1208,
+    "title": "The MIT License (MIT)"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "overte-org/overte": [
+   {
+    "file": "LICENSE",
+    "bytes": 920,
+    "title": "Copyright (c) 2013-2019, High Fidelity, Inc."
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "pion/webrtc": [
+   {
+    "file": "LICENSE",
+    "bytes": 1093,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "pretalx/pretalx": [
+   {
+    "file": "LICENSE",
+    "bytes": 37222,
+    "title": "Licensing of pretalx"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "pwinckles/rocfl": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1057,
+    "title": "Copyright (c) 2020 Peter Winckles"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10834,
+    "title": "                              Apache License"
+   }
+  ],
+  "rdkcentral/Lightning-SDK": [
+   {
+    "file": "LICENSE",
+    "bytes": 12412,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 7,
+    "title": "LICENSE"
+   }
+  ],
+  "rdkcentral/Lightning": [
+   {
+    "file": "LICENSE",
+    "bytes": 19348,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 7,
+    "title": "LICENSE"
+   }
+  ],
+  "rdkcentral/Thunder": [
+   {
+    "file": "LICENSE",
+    "bytes": 15660,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 7,
+    "title": "LICENSE"
+   }
+  ],
+  "rdkcentral/ThunderJS": [
+   {
+    "file": "LICENSE",
+    "bytes": 11342,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 7,
+    "title": "LICENSE"
+   }
+  ],
+  "rdkcentral/rdkservices": [
+   {
+    "file": "LICENSE",
+    "bytes": 12818,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 7,
+    "title": "LICENSE"
+   }
+  ],
+  "rism-digital/verovio": [
+   {
+    "file": "COPYING",
+    "bytes": 35148,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "COPYING.LESSER",
+    "bytes": 7651,
+    "title": "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "ryanginn/rds-master": [
+   {
+    "file": "LICENSE",
+    "bytes": 35149,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 746,
+    "title": "    RDS Master Open Source RDS Encoder"
+   }
+  ],
+  "shadowban-eu/shadowban-eu-frontend": [
+   {
+    "file": "LICENSE",
+    "bytes": 35117,
+    "title": "                    GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 34915,
+    "title": "### GNU GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "servo/font-kit": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1023,
+    "title": "Permission is hereby granted, free of charge, to any"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10847,
+    "title": "                              Apache License"
+   }
+  ],
+  "sonic-pi-net/sonic-pi": [
+   {
+    "file": "LICENSE.md",
+    "bytes": 375542,
+    "title": "# License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 34523,
+    "title": "                    GNU AFFERO GENERAL PUBLIC LICENSE"
+   }
+  ],
+  "sportsdataverse/cfbfastR": [
+   {
+    "file": "LICENSE",
+    "bytes": 46,
+    "title": "YEAR: 2026"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 1080,
+    "title": "# MIT License"
+   }
+  ],
+  "sportsdataverse/hoopR": [
+   {
+    "file": "LICENSE",
+    "bytes": 48,
+    "title": "YEAR: 2020-2026"
+   },
+   {
+    "file": "LICENSE.md",
+    "bytes": 1418,
+    "title": "<!-- START doctoc generated TOC please keep comment here to allow auto update -->"
+   }
+  ],
+  "storytold/artcraft": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1100,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10174,
+    "title": "                                 Apache License"
+   }
+  ],
+  "storytold/soundcraft": [
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1102,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 10174,
+    "title": "                                 Apache License"
+   }
+  ],
+  "super7ramp/croiseur": [
+   {
+    "file": "LICENSE",
+    "bytes": 34670,
+    "title": "GNU GENERAL PUBLIC LICENSE"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ],
+  "v-novaltd/LCEVCdec": [
+   {
+    "file": "LICENSE.md",
+    "bytes": 1659,
+    "title": "The Clear BSD License"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 817,
+    "title": "Copyright (c) V-Nova International Limited 2014-2026. All rights reserved."
+   }
+  ],
+  "valhalla/valhalla": [
+   {
+    "file": "LICENSE.md",
+    "bytes": 44,
+    "title": "For license information see [here](COPYING)"
+   },
+   {
+    "file": "COPYING",
+    "bytes": 1135,
+    "title": "The MIT License (MIT)"
+   }
+  ],
+  "writerslogic/c2pa-text-binding": [
+   {
+    "file": "LICENSE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1075,
+    "title": "MIT License"
+   },
+   {
+    "file": "LICENSE-APACHE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   }
+  ],
+  "wradlib/wradlib": [
+   {
+    "file": "LICENSE.txt",
+    "bytes": 700,
+    "title": "# Licensing Overview"
+   },
+   {
+    "file": "LICENSE-MIT",
+    "bytes": 1090,
+    "title": "The MIT License (MIT)"
+   }
+  ],
+  "zephyrproject-rtos/zephyr": [
+   {
+    "file": "LICENSE",
+    "bytes": 11358,
+    "title": "                                 Apache License"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1069,
+    "title": "MIT License"
+   }
+  ],
+  "zrythm/zrythm": [
+   {
+    "file": "COPYING",
+    "bytes": 273,
+    "title": "Zrythm is provided under:"
+   },
+   {
+    "file": "LICENSES/MIT.txt",
+    "bytes": 1078,
+    "title": "MIT License"
+   }
+  ]
+ },
+ "disagree": {
+  "Canner/WrenAI": [
+   [
+    "LICENSE",
+    2214,
+    "UNKNOWN",
+    "WrenAI License Overview"
+   ],
+   [
+    "LICENSE-APACHE-2.0",
+    11342,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "CommonsDB/commonsdb-iroh-service": [
+   [
+    "LICENSE-MIT",
+    1096,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "Exiv2/exiv2": [
+   [
+    "LICENSE.txt",
+    1117,
+    "MIT?(no title)",
+    "This program is part of the Exiv2 distribution."
+   ],
+   [
+    "COPYING",
+    17986,
+    "UNKNOWN",
+    ""
+   ]
+  ],
+  "Eyevinn/strom": [
+   [
+    "LICENSE-MIT",
+    1075,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    10841,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "GNOME/gimp": [
+   [
+    "LICENSE",
+    2823,
+    "UNKNOWN",
+    "* The GIMP application core, and other portions of t"
+   ],
+   [
+    "COPYING",
+    35151,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "IfcOpenShell/IfcOpenShell": [
+   [
+    "COPYING",
+    32473,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING.LESSER",
+    7652,
+    "LGPL",
+    "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "KDE/kdenlive": [
+   [
+    "COPYING",
+    34670,
+    "GPL-3.0",
+    "GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "KDE/krita": [
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1108,
+    "MIT",
+    "MIT License Copyright (c) <year> <copyright holders>"
+   ]
+  ],
+  "KhronosGroup/OpenXR-SDK": [
+   [
+    "LICENSE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1108,
+    "MIT",
+    "MIT License Copyright (c) <year> <copyright holders>"
+   ]
+  ],
+  "KhronosGroup/KTX-Software": [
+   [
+    "LICENSE.md",
+    1796,
+    "UNKNOWN",
+    "LICENSE file for the KhronosGroup/KTX-Software proje"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1108,
+    "MIT",
+    "MIT License Copyright (c) <year> <copyright holders>"
+   ]
+  ],
+  "LighghtEeloo/picnic": [
+   [
+    "LICENSE-MIT",
+    1069,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11355,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "MeirKriheli/python-bidi": [
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING.LESSER",
+    7651,
+    "LGPL",
+    "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "Opendigitalradio/ODR-DabMux": [
+   [
+    "LICENCE",
+    1327,
+    "UNKNOWN",
+    "LICENSING"
+   ],
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "Opendigitalradio/ODR-DabMod": [
+   [
+    "LICENCE",
+    968,
+    "UNKNOWN",
+    "LICENSING"
+   ],
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "Opendigitalradio/ODR-PadEnc": [
+   [
+    "LICENCE",
+    976,
+    "UNKNOWN",
+    "LICENSING"
+   ],
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "Quicr/libquicr": [
+   [
+    "LICENSE",
+    1316,
+    "BSD",
+    "BSD 2-Clause License"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "Rikorose/DeepFilterNet": [
+   [
+    "LICENSE",
+    495,
+    "UNKNOWN",
+    "## License"
+   ],
+   [
+    "LICENSE-MIT",
+    1083,
+    "MIT",
+    "The MIT License (MIT)"
+   ],
+   [
+    "LICENSE-APACHE",
+    10837,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "Shackelford-Creative/c2pa-swift-offline": [
+   [
+    "LICENSE-MIT",
+    1082,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11355,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "WeblateOrg/weblate": [
+   [
+    "LICENSE",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "adswill/OnAir": [
+   [
+    "LICENSE",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "ahujasid/blender-mcp": [
+   [
+    "LICENSE",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSE-MIT",
+    1410,
+    "MIT",
+    "MCP for Blender was released under the MIT License b"
+   ]
+  ],
+  "ahujasid/mcp-for-blender": [
+   [
+    "LICENSE",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSE-MIT",
+    1410,
+    "MIT",
+    "MCP for Blender was released under the MIT License b"
+   ]
+  ],
+  "bbc/audio-orchestrator": [
+   [
+    "LICENSE",
+    661,
+    "UNKNOWN",
+    "Audio Orchestrator"
+   ],
+   [
+    "COPYING",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "bbc/storyplayer": [
+   [
+    "LICENSE",
+    613,
+    "UNKNOWN",
+    "StoryPlayer is free software: you can redistribute i"
+   ],
+   [
+    "COPYING",
+    35148,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "beenuar/AiSOC": [
+   [
+    "LICENSE",
+    34523,
+    "AGPL-3.0",
+    "                    GNU AFFERO GENERAL PUBLIC LICENS"
+   ],
+   [
+    "LICENSE.MIT",
+    2028,
+    "UNKNOWN",
+    "Retained MIT notice"
+   ]
+  ],
+  "bluesky-social/ozone": [
+   [
+    "LICENSE",
+    307,
+    "UNKNOWN",
+    "Dual MIT/Apache-2.0 License"
+   ],
+   [
+    "LICENSE-MIT",
+    1036,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "bluesky-social/indigo": [
+   [
+    "LICENSE-MIT",
+    1036,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "bminixhofer/nlprule": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    10847,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "c2pa-design/c2pa-check": [
+   [
+    "LICENSE-MIT",
+    1068,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    9723,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "ceres-solver/ceres-solver": [
+   [
+    "LICENSE",
+    1835,
+    "UNKNOWN",
+    "Ceres Solver - A fast non-linear least squares minim"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "cbs228/sameold": [
+   [
+    "LICENSE-MIT",
+    1052,
+    "MIT?(no title)",
+    "Copyright (c) 2019 Colin S."
+   ],
+   [
+    "LICENSE-APACHE",
+    10844,
+    "Apache-2.0",
+    "Apache License"
+   ]
+  ],
+  "contentauth/c2pa-mcp": [
+   [
+    "LICENSE-MIT",
+    1083,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11335,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "contentauth/c2pa-python": [
+   [
+    "LICENSE-MIT",
+    1083,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11335,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "contentauth/c2patool": [
+   [
+    "LICENSE-MIT",
+    1083,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11335,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "contentauth/c2pa-rs": [
+   [
+    "LICENSE-MIT",
+    1083,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11335,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "dfrg/swash": [
+   [
+    "LICENSE-MIT",
+    1054,
+    "MIT?(no title)",
+    "Copyright (c) 2020 Chad Brokaw"
+   ],
+   [
+    "LICENSE-APACHE",
+    10847,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "dmf-mxl/mxl": [
+   [
+    "LICENSE.txt",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "ecmwf/eccodes": [
+   [
+    "LICENSE",
+    11336,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    7,
+    "UNKNOWN",
+    "LICENSE"
+   ]
+  ],
+  "git-artes/gr-isdbt": [
+   [
+    "LICENSE",
+    973,
+    "UNKNOWN",
+    "Copyright 2015-2025"
+   ],
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "gitctrlx/sodo": [
+   [
+    "LICENSE-MIT",
+    1063,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11357,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "googlefonts/fontations": [
+   [
+    "LICENSE-MIT",
+    1065,
+    "MIT?(no title)",
+    "Copyright (c) 2019 Fontations Developers"
+   ],
+   [
+    "LICENSE-APACHE",
+    9701,
+    "Apache-2.0",
+    "Apache License"
+   ]
+  ],
+  "h3r2tic/dolly": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    10850,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "harelrech/c2pa-mcp": [
+   [
+    "LICENSE-MIT",
+    1071,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11344,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "hunspell/hunspell": [
+   [
+    "COPYING",
+    18093,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING.LESSER",
+    26531,
+    "LGPL",
+    "                  GNU LESSER GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "image-rs/image": [
+   [
+    "LICENSE-MIT",
+    1036,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    10174,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "jamespero/media-offloader": [
+   [
+    "LICENSE-MIT",
+    1067,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    9723,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "kjhealy/nycsets": [
+   [
+    "LICENSE",
+    42,
+    "UNKNOWN",
+    "YEAR: 2026"
+   ],
+   [
+    "LICENSE.md",
+    1071,
+    "MIT",
+    "# MIT License"
+   ]
+  ],
+  "koharu-rs/koharu": [
+   [
+    "LICENSE-MIT",
+    1100,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11357,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "ladaapp/lada": [
+   [
+    "LICENSE.md",
+    34260,
+    "AGPL-3.0",
+    "# GNU AFFERO GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "lensfun/lensfun": [
+   [
+    "COPYING",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING.LESSER",
+    7652,
+    "LGPL",
+    "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "libexif/libexif": [
+   [
+    "COPYING",
+    26434,
+    "UNKNOWN",
+    ""
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "lid664951-crypto/transcriptionist-v3": [
+   [
+    "LICENSE",
+    14851,
+    "GPL-3.0",
+    "GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING",
+    3692,
+    "UNKNOWN",
+    "\u97f3\u8bd1\u5bb6 Transcriptionist v3 - \u7248\u6743\u4fe1\u606f"
+   ]
+  ],
+  "lightning-js/blits": [
+   [
+    "LICENSE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    9,
+    "UNKNOWN",
+    "./LICENSE"
+   ]
+  ],
+  "lilypond/lilypond": [
+   [
+    "LICENSE",
+    2175,
+    "UNKNOWN",
+    "GNU LilyPond is free software: you can redistribute "
+   ],
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "linebender/resvg": [
+   [
+    "LICENSE-MIT",
+    1057,
+    "MIT?(no title)",
+    "Copyright 2017 the Resvg Authors"
+   ],
+   [
+    "LICENSE-APACHE",
+    10173,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "mawoka-myblock/ClassQuiz": [
+   [
+    "LICENSE",
+    16725,
+    "MPL-2.0",
+    "Mozilla Public License Version 2.0"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "maxmind/MaxMind-DB": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    11360,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "maxmind/mmdbinspect": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "maxmind/mm-geofeed-verifier": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "maxmind/mmdbwriter": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "meilisearch/meilisearch": [
+   [
+    "LICENSE",
+    468,
+    "UNKNOWN",
+    "# License"
+   ],
+   [
+    "LICENSE-MIT",
+    1070,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "method-production-suite/method-scheduling": [
+   [
+    "LICENSE-MIT",
+    1123,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "moq-dev/moq": [
+   [
+    "LICENSE-MIT",
+    1068,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "nco/nco": [
+   [
+    "LICENSE",
+    769,
+    "UNKNOWN",
+    "All source code created by the NCO project and distr"
+   ],
+   [
+    "COPYING",
+    1490,
+    "BSD",
+    "BSD 3-Clause License"
+   ]
+  ],
+  "nflverse/nflfastR": [
+   [
+    "LICENSE",
+    57,
+    "UNKNOWN",
+    "YEAR: 2020"
+   ],
+   [
+    "LICENSE.md",
+    1086,
+    "MIT",
+    "# MIT License"
+   ]
+  ],
+  "nflverse/nflreadr": [
+   [
+    "LICENSE",
+    46,
+    "UNKNOWN",
+    "YEAR: 2021"
+   ],
+   [
+    "LICENSE.md",
+    1075,
+    "MIT",
+    "# MIT License"
+   ]
+  ],
+  "nextcloud/photos": [
+   [
+    "COPYING",
+    34520,
+    "AGPL-3.0",
+    "                    GNU AFFERO GENERAL PUBLIC LICENS"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "nextcloud/server": [
+   [
+    "COPYING",
+    34520,
+    "AGPL-3.0",
+    "                    GNU AFFERO GENERAL PUBLIC LICENS"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "nuspell/nuspell": [
+   [
+    "COPYING",
+    35147,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING.LESSER",
+    7651,
+    "LGPL",
+    "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "ocrmypdf/OCRmyPDF": [
+   [
+    "LICENSE",
+    16725,
+    "MPL-2.0",
+    "Mozilla Public License Version 2.0"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "openfoodfacts/openfoodfacts-python": [
+   [
+    "LICENSE",
+    16,
+    "UNKNOWN",
+    "LICENSES/MIT.txt"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1182,
+    "MIT",
+    "The MIT License"
+   ]
+  ],
+  "overte-org/overte": [
+   [
+    "LICENSE",
+    920,
+    "UNKNOWN",
+    "Copyright (c) 2013-2019, High Fidelity, Inc."
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "pretalx/pretalx": [
+   [
+    "LICENSE",
+    37222,
+    "UNKNOWN",
+    "Licensing of pretalx"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "pwinckles/rocfl": [
+   [
+    "LICENSE-MIT",
+    1057,
+    "MIT?(no title)",
+    "Copyright (c) 2020 Peter Winckles"
+   ],
+   [
+    "LICENSE-APACHE",
+    10834,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "rdkcentral/Lightning-SDK": [
+   [
+    "LICENSE",
+    12412,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    7,
+    "UNKNOWN",
+    "LICENSE"
+   ]
+  ],
+  "rdkcentral/Lightning": [
+   [
+    "LICENSE",
+    19348,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    7,
+    "UNKNOWN",
+    "LICENSE"
+   ]
+  ],
+  "rdkcentral/Thunder": [
+   [
+    "LICENSE",
+    15660,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    7,
+    "UNKNOWN",
+    "LICENSE"
+   ]
+  ],
+  "rdkcentral/ThunderJS": [
+   [
+    "LICENSE",
+    11342,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    7,
+    "UNKNOWN",
+    "LICENSE"
+   ]
+  ],
+  "rdkcentral/rdkservices": [
+   [
+    "LICENSE",
+    12818,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "COPYING",
+    7,
+    "UNKNOWN",
+    "LICENSE"
+   ]
+  ],
+  "rism-digital/verovio": [
+   [
+    "COPYING",
+    35148,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "COPYING.LESSER",
+    7651,
+    "LGPL",
+    "                   GNU LESSER GENERAL PUBLIC LICENSE"
+   ]
+  ],
+  "ryanginn/rds-master": [
+   [
+    "LICENSE",
+    35149,
+    "GPL-3.0",
+    "                    GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSE.md",
+    746,
+    "UNKNOWN",
+    "    RDS Master Open Source RDS Encoder"
+   ]
+  ],
+  "servo/font-kit": [
+   [
+    "LICENSE-MIT",
+    1023,
+    "UNKNOWN",
+    "Permission is hereby granted, free of charge, to any"
+   ],
+   [
+    "LICENSE-APACHE",
+    10847,
+    "Apache-2.0",
+    "                              Apache License"
+   ]
+  ],
+  "sonic-pi-net/sonic-pi": [
+   [
+    "LICENSE.md",
+    375542,
+    "UNKNOWN",
+    "# License"
+   ],
+   [
+    "COPYING",
+    34523,
+    "AGPL-3.0",
+    "                    GNU AFFERO GENERAL PUBLIC LICENS"
+   ]
+  ],
+  "sportsdataverse/cfbfastR": [
+   [
+    "LICENSE",
+    46,
+    "UNKNOWN",
+    "YEAR: 2026"
+   ],
+   [
+    "LICENSE.md",
+    1080,
+    "MIT",
+    "# MIT License"
+   ]
+  ],
+  "storytold/artcraft": [
+   [
+    "LICENSE-MIT",
+    1100,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    10174,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "storytold/soundcraft": [
+   [
+    "LICENSE-MIT",
+    1102,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    10174,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "super7ramp/croiseur": [
+   [
+    "LICENSE",
+    34670,
+    "GPL-3.0",
+    "GNU GENERAL PUBLIC LICENSE"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "v-novaltd/LCEVCdec": [
+   [
+    "LICENSE.md",
+    1659,
+    "BSD",
+    "The Clear BSD License"
+   ],
+   [
+    "COPYING",
+    817,
+    "UNKNOWN",
+    "Copyright (c) V-Nova International Limited 2014-2026"
+   ]
+  ],
+  "valhalla/valhalla": [
+   [
+    "LICENSE.md",
+    44,
+    "UNKNOWN",
+    "For license information see [here](COPYING)"
+   ],
+   [
+    "COPYING",
+    1135,
+    "MIT",
+    "The MIT License (MIT)"
+   ]
+  ],
+  "writerslogic/c2pa-text-binding": [
+   [
+    "LICENSE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "LICENSE-MIT",
+    1075,
+    "MIT",
+    "MIT License"
+   ],
+   [
+    "LICENSE-APACHE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ]
+  ],
+  "wradlib/wradlib": [
+   [
+    "LICENSE.txt",
+    700,
+    "UNKNOWN",
+    "# Licensing Overview"
+   ],
+   [
+    "LICENSE-MIT",
+    1090,
+    "MIT",
+    "The MIT License (MIT)"
+   ]
+  ],
+  "zephyrproject-rtos/zephyr": [
+   [
+    "LICENSE",
+    11358,
+    "Apache-2.0",
+    "                                 Apache License"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1069,
+    "MIT",
+    "MIT License"
+   ]
+  ],
+  "zrythm/zrythm": [
+   [
+    "COPYING",
+    273,
+    "UNKNOWN",
+    "Zrythm is provided under:"
+   ],
+   [
+    "LICENSES/MIT.txt",
+    1078,
+    "MIT",
+    "MIT License"
+   ]
+  ]
+ },
+ "counts": {
+  "multi_full": 107,
+  "multi_p166": 37
+ }
+}

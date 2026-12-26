@@ -14214,3 +14214,74 @@ RANGE** instead of a single year adds exactly **5 B**. The formula is
 clip assembly**. None of the twelve implements the thing four regions now regulate: a **signed,
 tamper-evident disclosure** that the voice in the dub is synthetic. 🔴 **`166-G1` stands where
 `165-G1` fell** — the code exists, and it is not the code the duty asks for.
+
+## Pass 167 (2026-12-26) — the OWNERSHIP plane: **twelve localisation agents verified by licence FILE, and the first row set in this KB published with a measured OWNER REGION**
+
+> **Every row: existence and stars from `search/repositories`; licence read from the actual
+> LICENSE file at `raw.githubusercontent.com/<slug>/HEAD/...` with bytes taken from the saved file
+> (`164-R6`), never from a badge and never from a roundup (**wrong a 22nd consecutive pass**, below).
+> `Owner region` is measured through the `location:` **qualifier** of `search/users`, which is a
+> **TEST** oracle — it confirms a guess and cannot enumerate a field (`167-R2`). `—` in that column
+> means **UNPLACED-BY-PROBE**, which is **not** "no location".
+
+| Agent | Repo | Licence (file-verified) | Bytes | Owner region | ★ | What it does |
+|---|---|---|---|---|---|---|
+| GPT-SoVITS | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | MIT | 1,065 | APAC (China) | 65,494 | Few-shot voice cloning + TTS; the most-starred permissive voice model on the plane |
+| Voicebox | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | MIT | 1,078 | — | 63,782 | Local voice cloning / TTS studio |
+| VoxCPM | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Apache-2.0 | 11,298 | APAC (China) | 44,653 | Tokeniser-free TTS with context-aware prosody |
+| OpenVoice | [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | MIT *(no title line — see `167-R4`)* | 1,057 | — | 38,492 | Instant voice cloning with cross-lingual tone control |
+| ebook2audiobook | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Apache-2.0 | 11,558 | North America (USA) | 20,933 | Ebook → audiobook with voice cloning, 1,100+ languages |
+| VideoLingo | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Apache-2.0 | 11,357 | APAC (China) | 19,832 | End-to-end video localisation: segment, translate, align, dub |
+| OmniVoice | [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | Apache-2.0 | 11,342 | APAC (China) | 18,822 | Speech recognition / synthesis toolkit from the k2-fsa stack |
+| Qwen3-TTS | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Apache-2.0 | 11,343 | APAC (China) | 15,502 | Multilingual TTS family |
+| Subtitle Edit | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | MIT | 1,071 | EMEA (Denmark) | 15,467 | The reference desktop subtitle editor; 300+ formats, sync, OCR |
+| OpenCreator | [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | Apache-2.0 | 11,358 | APAC (China) | 15,192 | Video translation + dubbing pipeline with layout-aware subtitles |
+| video-subtitle-remover | [YaoFANGUK/video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | Apache-2.0 | 11,357 | APAC (China) | 14,252 | Removes hard-burned subtitles by inpainting |
+| WhisperLiveKit | [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | Apache-2.0 | 11,925 | EMEA (France) | 11,498 | Real-time speech-to-text with speaker diarisation |
+
+**Population behind the table.** Seven probes with a **star floor only and no licence qualifier**
+(`166-R10` forbids carrying both at once, because such a probe can never say which qualifier produced
+the number) returned **682 distinct repos ≥ 100★**, of which **359 (52.6 %)** are strictly permissive.
+After removing the captor class below, **606 repos / 318 permissive (52.5 %)** — 🥇 **the licence ratio
+moves 0.1 points, so pass 166's 52.8 % survives the contamination intact.**
+
+🔴 **`167-R3` — the token `dub` is 97 % noise and has three senses, none of them dubbing.** Of the
+**78** repos reachable *only* by the bare term `dub`, **76 are not localisation at all**, and they
+sort into: **Apache Dubbo**, the Java RPC/microservice framework and its entire ecosystem
+(`apache/dubbo` at **41,568★** heads the list, with `dubbo-go`, `dubbo-admin`, `dubbo-js`,
+`dubbo-spring-boot-*`, `dubbokeeper`, `dubbox`); **`dubinc/dub.link`**, a link-attribution platform at
+**25,360★**; and **`dub`, the D language package manager** (`dlang/dub`, `buggins/dlangide`). 🥇 **The
+largest single repo a naive localisation probe returns is an RPC framework.** The captor hurt the
+**ownership** question — Apache and Alibaba organisations inflate APAC — and left the **licence**
+question untouched.
+
+🥇🥇 **`167-R4` — a genuine MIT file need not contain the words "MIT License".** 2 of 18 licence files
+verified for this table (`myshell-ai/OpenVoice` 1,057 B, `sloria/TextBlob` 1,064 B) have **no title
+line at all**; their first non-blank line is the copyright. `165-R1` decides a family by the
+**earliest title in the text** and here **there is no title to read** — 11 % of this batch. Both
+nevertheless carry the MIT grant verb, so **the verb is the fallback and the title is not a
+precondition**.
+
+🥇🥇🥇 **`167-R5` — a per-LINE grep for the MIT grant verb FAILS on genuine MIT files, and the two
+methods disagree about which files are MIT.** On a three-file control:
+`grep -c 'to deal in the Software without restriction'` returns **1 of 3**, while the same pattern
+after `tr -s '[:space:]' ' '` returns **3 of 3** — because the GitHub template wraps the phrase across
+a line break. 🥇 **This independently reproduces, on a media corpus, the defect the `healthcare` KB
+recorded as `3052-R4`: a licence census using a per-line matcher DELETES genuine grants.** The remedy
+is one pipe, and it belongs in the call path, not in prose (`166-R2`).
+
+🥇 **`167-R6` — Apache-2.0 has no canonical byte count, and a byte test for it is far weaker than for
+MIT.** Across ten file-verified Apache-2.0 grants in this batch the range is **11,298 – 11,925 B,
+627 B wide**, with **11,357 B** the mode (3 of 10). By contrast **MIT = 1,057 B + len(holder) is exact
+6 of 6 predictively** here (`RVC-Boss` 8 → 1,065; `OpenShorts` 10 → 1,067; `Jonas Depoix` 12 → 1,069;
+`Nikolaj Olsson` 14 → 1,071; `Voicebox Contributors` 21 → 1,078; `Stickman Video Director
+contributors` 36 → 1,093), and 🥇 **both files it mis-predicts are exactly the two with no title
+line** — so the byte rule and the title rule share one domain: *the unmodified GitHub template*.
+
+🔴 **A secondary roundup's licence is wrong a TWENTY-SECOND consecutive pass, and its stars a
+first in three.** `OpenMontageInc/OpenMontage` (**91,177★**) is sold by one 2026 roundup as **MIT**;
+the file at `LICENSE` is **canonical AGPL-3.0, 34,523 B**, title *"GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007"*, with the AGPL-only **`remote network interaction`** clause present and
+the badge agreeing — **not** read from the 15 occurrences of *"Affero"*, which `164-R3` forbids. And
+`Huanshere/VideoLingo` is listed by a roundup at **5,574★** against **19,832** measured — a **3.56×
+understatement**, where pass 166's worst stars miss was 13.37 %.

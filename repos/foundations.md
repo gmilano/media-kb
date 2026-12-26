@@ -15232,3 +15232,92 @@ contains software publishers*.**
 for DE, FR, SE, PT, PL, NL, IE and the EU27 aggregate, and is **absent for DK, FI, ES and IT** —
 including **the two countries with the highest national AI adoption in the EU** (DK 42.03 %,
 FI 37.82 %). The EMEA media figure cannot currently be built for the EU's own leaders.
+
+## Pass 167 (2026-12-26) — the OWNERSHIP plane: **the second-licence-file census, and the directory that looks like a grant and is a bookshelf**
+
+> Sweep: **all 4,142 distinct slugs** (re-measured locally, `158-P0` — pass 166 published 4,135 and the
+> count has now decayed a **third** consecutive pass) × **15 licence-file spellings**, reaching
+> **3,614 files in 3,504 repos**. `raw` serves `HEAD` as a ref (`165-P3`); the PATH segment is
+> case-sensitive (`165-R3`); bytes come from the saved file (`164-R6`).
+
+### The nomination's instrument could not see its own founding case
+
+🥇🥇🥇 **`167-R8` — measured on disk BEFORE the first network call.** Pass 166's nomination 2 said its
+sweep "already knows which repos carry more than one" licence file. That sweep's fetcher probes
+**eight** spellings — `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING`, `license`,
+`LICENSE-FSL`, `LICENSE-BUSL` — and **not one of them is `LICENSE-MIT`**, which is the filename of
+`ahujasid/mcp-for-blender`'s second grant, **the exemplar the nomination itself cites**. The class was
+being counted by an instrument blind to its founding case.
+
+**Measured lift, same slugs, same run, two arms:**
+
+| arm | spellings | repos with ≥ 2 licence files |
+|---|---|---|
+| **A** — the pass-166 eight, unchanged | 8 | **37** |
+| **B** — A plus `LICENSE-MIT`, `LICENSE-APACHE`, `LICENSE-APACHE-2.0`, `COPYING.LESSER`, `LICENSE-BSD`, `LICENSE.MIT`, `LICENSES/MIT.txt` | 15 | **107** |
+
+🥇 **+70 repos, a 189.2 % lift.** Arm A sees **35 %** of the population it was built to count. ✅ Arm B
+retrieves the exemplar (`ahujasid/mcp-for-blender :: LICENSE-MIT`, 1,410 B) as its positive control,
+and arm A cannot.
+
+### …and then the class the nomination was hunting turns out to be a singleton after all
+
+**Adjudicated by the DATED clause, as the nomination required, never by spelling order.** All **217**
+files from the **107** multi-file repos were fetched in full and matched **whitespace-normalised**
+(`167-R5`, without which the matcher misses genuine grants) for `was released under`,
+`previously released under`, `relicensed under`, `is now licensed`, `change date`, `change license`,
+`until <year>`, `as of <year>`:
+
+🔴 **2 files of 217 carry a dated clause, and both are the SAME project under two slugs** —
+`ahujasid/mcp-for-blender` and `ahujasid/blender-mcp`, a rename with both names live:
+
+> *"MCP for Blender **was released under the MIT License** below up to and including version 2.3.4
+> (commit 6105436). Those versions, and contributions made under them, remain available under it.
+> **From version 2.4.0 on**, MCP for Blender is …"* — `LICENSE-MIT`, **1,410 B**, beside
+> `LICENSE` = **GPL-3.0, 35,149 B**.
+
+**So `167-P7` splits on letter and intent, the second time this KB has had that happen (cf. `163-P2`).**
+By the **letter** — "> 5 pairs name different families" — it is a hit **18×** over, at **93 of 107**.
+By the **intent** — the `158-R3` class, *a second dated file carrying the operative grant* — the
+nomination's own falsifier fires: **`mcp-for-blender` IS a singleton**, found in one project across
+4,142 slugs.
+
+### What the 93 "disagreements" actually are — four mechanisms, none of them `158-R3`
+
+| mechanism | n | what it is | what it is NOT |
+|---|---|---|---|
+| **Dual grant** (`LICENSE-MIT` + `LICENSE-APACHE`) | **31** | the Rust/Cargo convention: *MIT **OR** Apache-2.0*, a **choice offered to the licensee** | a conflict. 🥇 **`167-P8` HIT — the commonest pair is a permission, not a contradiction** |
+| **REUSE specification** (`LICENSES/*.txt`) | **21** | a **reference shelf**: the full text of every licence used by *any file*, bound per-file by SPDX headers | the repository's grant |
+| **GPL + LGPL** (`COPYING` + `COPYING.LESSER`) | **6** | the canonical GNU pairing — LGPL for a linkable subset | two competing grants |
+| **Pointer document named `LICENSE`** | several | `Canner/WrenAI` 2,214 B *"WrenAI License Overview"*, `GNOME/gimp` 2,823 B, `KhronosGroup/KTX-Software` 1,796 B | a licence text at all |
+
+🥇🥇🥇 **`167-R7` — the REUSE `LICENSES/` directory is a bookshelf, not a grant, and treating it as one
+inverts this KB's flagship rows.** `KDE/kdenlive` carries `COPYING` = **GPL-3.0, 34,670 B** *and*
+`LICENSES/MIT.txt` = 1,078 B. `KDE/krita` carries `COPYING` = **GPL-3.0, 35,147 B** *and*
+`LICENSES/MIT.txt` = 1,108 B — a file whose own first line reads *"MIT License Copyright (c) `<year>`
+`<copyright holders>`"*, i.e. **an unfilled template**. A gate instructed to read a second licence file
+as a second grant would relabel **the two most-catalogued desktop media applications in this KB as
+MIT**.
+
+✅ **And this KB does not fall for it, a FOURTH consecutive pass.** `verticals/solutions.md` already
+publishes *Kdenlive — KDE/kdenlive — **GPL-3.0** (34,670 B read)*, byte-exact against this sweep,
+because it read `COPYING`. 🥇 **`167-R9`: for the fourth pass running, a nomination's mandatory clause
+would have broken correct rows and fixed none** (`166-R11` generalises) — *obeying* nomination 2 as
+written would have damaged `kdenlive`, `krita`, `OpenXR-SDK` and 18 others.
+
+### Foundational rows added this pass, licence read from the file
+
+| Repo | Licence (file-verified) | Bytes | Owner region | ★ | Why it is foundational |
+|---|---|---|---|---|---|
+| [PaddlePaddle/PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) | Apache-2.0 | 11,357 | APAC (China) | 12,704 | Full speech stack — ASR, TTS, translation — under one permissive grant |
+| [YaoFANGUK/video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | Apache-2.0 | 11,357 | APAC (China) | 9,834 | Hard-subtitle OCR extraction; the inverse of the remover above |
+| [smacke/ffsubsync](https://github.com/smacke/ffsubsync) | MIT | — | — | 8,013 | Automatic subtitle↔audio resynchronisation; the alignment primitive |
+| [jdepoix/youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) | MIT | 1,069 | — | 8,756 | Transcript retrieval without an API key; the cheapest corpus intake |
+| [sloria/TextBlob](https://github.com/sloria/TextBlob) | MIT *(no title line, `167-R4`)* | 1,064 | — | 9,551 | Text processing used across subtitle QC chains |
+| [soimort/translate-shell](https://github.com/soimort/translate-shell) | Unlicense | — | — | 7,547 | CLI translation front-end; public-domain grant, the loosest on the plane |
+| [modelscope/FunClip](https://github.com/modelscope/FunClip) | MIT | — | APAC (China) | 6,736 | Transcription-driven clip assembly |
+
+🔴 **`167-G1` — the byte column is honest about its gaps.** Where it reads `—` the licence came from
+the badge and the file was not read this pass; those rows are **candidates, not verified**, and are
+marked so rather than padded. `166-R7`'s year-span term and `167-R6`'s finding that **Apache-2.0
+spans 11,298–11,925 B** mean a byte count is a *triage*, never an identity test (`148-R3`).

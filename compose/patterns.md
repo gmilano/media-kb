@@ -23796,3 +23796,96 @@ agents, `agents/top.md` pass 166). The permission does not travel.
 🔴 **Korea stays open under every architecture above.** Record it as a scope assumption, not a solved
 limb — the statute asks whether output is indistinguishable from reality, and a generator cannot
 certify that about itself.
+
+## Pattern 488 (2026-12-26) — **the label-emitting wrapper over an APAC-authored permissive core**
+
+**The situation it answers.** The permissive localisation code is abundant and placeable mainly to
+APAC (`60 of 319` owners, `50.4 %` of all placed); the binding **labelling** specifications are also
+APAC (China's Labelling Measures, effective 2025-09; Korea's AI Framework Act, in force **2026-01-22**)
+— but the code and the specification are **not in the same countries**, and the buyer is usually in a
+third region. The gap is not capability. It is that **not one verified permissive agent emits a
+disclosure**, which is `166-G1`, standing where `165-G1` fell.
+
+**Wiring — four named components, three of them file-verified in `agents/top.md` this pass.**
+
+```
+  ingest            ──►  QuentinFuxa/WhisperLiveKit   Apache-2.0  11,925 B  (EMEA/France)
+                              │  transcript + diarisation
+                              ▼
+  translate/align   ──►  Huanshere/VideoLingo         Apache-2.0  11,357 B  (APAC/China)
+                         smacke/ffsubsync             MIT                   (unplaced)
+                              │  timed, aligned target-language text
+                              ▼
+  synthesise        ──►  bilibili/GPT-SoVITS          MIT         1,065 B   (APAC/China)
+                         OpenBMB/VoxCPM               Apache-2.0  11,298 B  (APAC/China)
+                              │  rendered audio  +  a RECORD of how it was made
+                              ▼
+  DISCLOSE          ──►  [the component that does not exist in any of them]
+```
+
+**The wrapper is the deliverable, and it is yours, not theirs.** None of the four cores carries a
+disclosure field, so the pattern is: **run each core unmodified, and capture at its boundary**
+(a) the model identity and version, (b) whether a human performer was in the loop, (c) the target
+language **and its legal class** (see `Pattern 489`), (d) the territory the output may ship to. Emit
+that record in **two forms, because no single form satisfies two regions**: an **implicit** label
+(embedded, per China's Measures, which separately forbid **removing** it) and an **explicit** one
+(user-visible, per Korea's "recognisable by the user" test and the EU's Art. 50 deployer duty).
+
+🔴 **Licence consequence of running them unmodified.** All four cores are MIT or Apache-2.0, so the
+wrapper may be proprietary. 🥇 **This is the whole reason to build on this plane rather than on the
+application layer** — every self-hosted media *platform* this KB has verified is copyleft (pass 165,
+four of four), while seven of eight new **model** repos this week are permissive.
+
+🔴 **Scope assumption, not a solved limb.** Korea asks whether output is *indistinguishable from
+reality*; a generator cannot certify that about itself. Record it as an assumption and price the
+review.
+
+## Pattern 489 (2026-12-26) — **the Mexican accessibility pipeline: the lawful half of a localisation platform, drawn by the statute itself**
+
+**The situation it answers.** Mexico's Ley Federal de Cine y el Audiovisual (**DOF 2026-05-22**,
+Article 29 read verbatim from two independent mirrors) requires that dubbing of **foreign** works into
+**any national language** be *performed by working performing artists*. The statute **never mentions
+AI** — it binds **who performs** — which makes it broader than an AI ban and immune to any technical
+mitigation. **But the same statute names technological tools as an acceptable means of accessibility.**
+That is the seam this pattern builds in.
+
+**The decision, as a gate on the output path — not on the model.**
+
+```
+  asset + target language
+        │
+        ├─ is the work FOREIGN and the target a LENGUA NACIONAL?   (Spanish OR any of 68 indigenous)
+        │        │
+        │        ├─ YES ─► is the deliverable a DUB (voice replacing the performance)?
+        │        │            ├─ YES ─► 🔴 STOP. Art. 29 requires a human performing artist.
+        │        │            │           Deliverable becomes the PERFORMER RECORD proving who performed.
+        │        │            └─ NO  ─► ✅ subtitling / copiado — outside Art. 29.
+        │        │
+        │        └─ NO  ─► ✅ outside Art. 29 entirely (domestic work, or a non-national target language)
+        │
+        └─ is the PURPOSE accessibility for deaf or blind audiences?
+                 └─ YES ─► ✅ "herramientas tecnológicas" EXPRESSLY permitted:
+                            audiodescription + adapted subtitling in a national language
+```
+
+**Components — the same permissive cores, a different output path.**
+
+| Limb | Repos | Licence (file-verified) |
+|---|---|---|
+| Transcribe + align | [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) · [smacke/ffsubsync](https://github.com/smacke/ffsubsync) | Apache-2.0 11,925 B · MIT |
+| Subtitle authoring / adapted subtitling | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | MIT, 1,071 B |
+| **Audiodescription narration** (the expressly permitted limb) | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) · [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Apache-2.0 11,298 B · 11,558 B |
+| Performer record (for the dub path) | the `Pattern 487` ledger | — |
+| **Language register** | *new this pass* — records which `lengua nacional` the output targets, because **the legal class follows the language, not the format** | — |
+
+🥇🥇🥇 **The trap this pattern exists to stop.** An **AI indigenous-language dubbing pipeline** is the
+single most common "AI for good" proposal in the region, and it is **exactly** what Article 29
+forbids — while a neighbouring article of the same law **pays** for the human version
+(*"Realicen copiado, subtitulaje o doblaje a lenguas indígenas"*). 🥇 **Propose the indigenous-language
+work as subtitling plus audiodescription and it is fundable; propose it as dubbing and it is
+unlawful — same languages, same repos, same client.**
+
+🔴 **Open limb (`167-G2`).** The statute defers repeatedly to a **Reglamento** and empowers an
+authority to *"Autorizar el doblaje en los términos y casos previstos por esta Ley, su Reglamento y la
+normativa aplicable"*. **A state authorisation route exists and its conditions are unread**, so the
+`STOP` above is the conservative branch, not a proven dead end.

@@ -24161,3 +24161,342 @@ letter held and its *premise* collapsed; `171-P9` found nothing new and the noth
    secondary press's characterisation of a statute (`Trend 757`, **and pass 171 is the second
    consecutive pass to PROVE a class-level error it produced**), and `gh api .../contents` as a
    retrieval channel (`157-R3`, **twentieth**).
+
+## Trend 804 (`#651`) — 🥇🥇🥇 **The staleness gate accuses exactly one row, and it is the row the KB REPAIRED**
+
+Pass 171 built an as-of audit on `git blame` and reported **4,401 of 7,789 attributed rows (56.5 %)
+postdate the nearest claim above them**, declining to accuse. Nomination 2 read that as a confession
+and asked for the 47 historical section claims to be promoted to accusations, predicting **≥ 5 were
+already false on the day their own section was written**.
+
+Asked exactly — each claim bounded by its **own `## ` section** — the blame oracle accuses **1 of 52**.
+That one row is [`ColinGPT9/clips-studio`](https://github.com/ColinGPT9/clips-studio) at
+`agents/top.md:1860`, blamed to **`0d5d442` = pass 170**, which is **the commit that corrected
+`170-D2`** — the worst licence cell in this KB's history, published as AGPL-3.0 with a prose warning
+against hosting, when the file is 11,358 B of Apache License.
+
+`git log --reverse -S'ColinGPT9/clips-studio'` returns three commits: **created
+`2026-11-26T11:55:38Z`**, edited `2026-12-26T11:00:53Z`, edited `2026-12-26T18:58:17Z`. The row was
+created **on the very day its own section claims**. Under the creation oracle the count is **0 of 52**.
+
+**`172-R1`: `git blame` is not a row-creation date. It dates the last EDIT, so in a catalogue that
+corrects its own rows the audit charges the repair as the defect.** Consequences, all of them
+load-bearing:
+
+- **Nomination 2 is REFUTED**, 0 against a predicted ≥ 5. The 47 historical claims were true when
+  written.
+- **Pass 171's 56.5 % is an upper bound**, not a measurement, and so is every figure in that family.
+- **The gate creates an incentive against correcting.** A KB that never fixed a row would score
+  clean; this one scored one accusation *because* it fixed the row that most needed fixing.
+
+Controls printed, never asserted (`168-R1`): `-S` on a real slug → 3 commits; on an invented slug → 0.
+
+## Trend 805 (`#652`) — 🥇🥇🥇 **A dated claim in an append-only file has no terminator, and that — not the date — is the defect**
+
+The same run measured what pass 171's attribution rule actually does. `asof_audit.py` ends a claim's
+span at the **next as-of header** and nowhere else; there is no section boundary in it. So a claim
+written inside a pass-30 section owns every data row until the next dated header, however many passes
+later that is.
+
+| measured over all 52 claims in the eight content files | |
+|---|---|
+| claims that reach **past the end of their own `## ` section** | **39 of 52** |
+| widest single span | `agents/top.md`, claims `2026-12-05`, owns **1,042 rows it never spoke for**, newest **20.6 days** after the claim |
+| second widest | `agents/trending.md`, claims `2026-11-21`, **746 rows**, newest **34.8 days** after |
+| rows owned **in-section** / of which postdate their claim | 650 / **1** |
+| rows owned **by overreach** / of which postdate their claim | 6,549 / **3,849** |
+| **share of pass 171's postdating figure produced by OVERREACH rather than by the claims** | **100.0 %** |
+
+**`172-R6`: a verification date with no end is a claim about everything written after it, forever.**
+Re-dating cannot fix it, because a true date with an unbounded scope is still false about the rows it
+reaches; and the claims cannot be edited away, because rewriting a dated historical section is
+rewriting history (`171-R2`'s own constraint). **The terminator is the only remedy compatible with
+both** — and pass 172 is the first pass in this KB to ship one, as
+`<!-- as-of-scope: BEGIN/END pass 172 -->` around every section it wrote. The method is `Pattern 502`.
+
+**Confirmed by writing this very pass, which is the cheapest demonstration available.** Running
+`make asof` *after* appending pass 172's nine sections moved the count of historical claims with rows
+postdating them from **47 to 48**, and the overreach count from **39 to 40** — **without one of those
+claims being touched.** A section written today made a sentence written a month ago false about rows
+it never saw. That is `172-R6` happening in the course of recording `172-R6`: in an append-only file,
+**every append silently widens every unterminated claim above it.** The aggregate drifted 56.5 % →
+56.4 % only because the denominator grew faster than the numerator; the direction of the defect is
+monotone and the figure is not the thing to watch.
+
+## Trend 806 (`#653`) — 🥇🥇🥇 **The three "ungranted" repositories were already catalogued here, one of them byte-exact 35 days on — and two were missed on the BRANCH, not the spelling**
+
+Nomination 3's three repositories, each reported by a 16-spelling × 3-branch reader as carrying no
+grant file:
+
+- **[axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4)** — the grant is
+  `Documents/LICENSE.txt`, **18,693 B**. No root `LICENSE*` exists at any spelling.
+  **This KB published that exact path and that exact byte count on 2026-11-22.**
+- **[pimcore/pimcore](https://github.com/pimcore/pimcore)** — `LICENSE.md`, **24,927 B**, the Pimcore
+  Open Core License; `composer.json` says `"license": "proprietary"`. **Its default branch is
+  `2026.x`**, so `master|main|develop` 404 for every path in the repository. This KB already called
+  it *"POCL — source-available, NOT open source… licence trap, and widely mis-stated."*
+- **[resourcespace/resourcespace](https://github.com/resourcespace/resourcespace)** — root
+  `license.txt` is **76 B of pointer**; the grant is `documentation/licenses/resourcespace.txt`,
+  **1,982 B**, BSD-3-Clause **plus a fourth trademark clause**. Both `composer.json` and
+  `package.json` declare `"license": "documentation/licenses/resourcespace.txt"` — **a PATH where
+  SPDX expects an IDENTIFIER**, which is nomination 3's predicted class, confirmed.
+
+**`172-R2`: the reader's BRANCH list was the defect and no spelling fixes it.** An enterprise platform
+versions its trunk (`2026.x`); an agent repository rarely does. `git ls-remote --symref HEAD` resolves
+it in one call and was never in the reader.
+
+**`172-R3`: this KB's PROSE is a better licence oracle than the CENSUS that audits the prose.** All
+three answers sat in the files the sweep was built to check. A gate reading only `LICENSE*` on three
+guessed branches will keep re-discovering gaps the prose closed — and keep nominating them.
+**FIFTH consecutive pass in which a nomination aimed at a defect found the population clean**
+(`166`, `167`, `169`, `171`, `172`), and the first where all three of its own exemplars were right.
+
+## Trend 807 (`#654`) — 🥇🥇 **`168-R9` is NOT total: null on stars at 7.6 %, and it FAILS on age at 18.9 %**
+
+Nomination 4 — test the unplaced owners on stars and age — has been declined three times and was
+called a standing debt. Paid here in part, on the **319-owner localisation corpus already committed**
+(`p167-ownership/`), not the 746-owner platform corpus, with the scope difference stated in the seal
+before measuring.
+
+| axis | PLACED (119 owners, 137 repos) | UNPLACED-BY-PROBE (200 owners, 232 repos) | median difference | verdict |
+|---|---|---|---|---|
+| **stars** | median **330.0**, mean 2,363.9 | median **357.0**, mean 1,865.5 | **7.6 %** | **NULL — `168-R9` holds** |
+| **age** (104 vs 179 repos with a `created_at`) | median **1,020 d** (2.79 y) | median **1,257 d** (3.44 y) | **18.9 %** | **NOT NULL** |
+| licence (permissive share) | **94.2 %** | **98.7 %** | 4.5 pts | null — and it confirms the 319 were a permissive-filtered population, as pass 167 said |
+
+**The unplaced-by-probe repositories are a median 237 days OLDER.** So `168-R9` is total on stars,
+licence and owner type, and **false on age**. The commercial consequence is concrete: a sourcing
+filter that ranks by "owner we can place" **systematically skews toward younger projects** — away
+from the mature infrastructure a studio most wants to inherit. Coverage limit stated honestly:
+`created_at` was recoverable for **520 of 682** population rows (76.2 %); the missing 24 % fell
+outside the re-run search window.
+
+Controls reproduced pass 167's published figures exactly: **319 probed, 119 placed, 200
+unplaced-by-probe, 62.7 %** — a join that reproduces the KB's own numbers before it disagrees with
+them.
+
+## Trend 808 (`#655`) — 🥇🥇 **My own join invented a 52-point licence gap by conflating "the probe could not place it" with "the probe was never run on it"**
+
+The first run of `172-P5` joined `population.json` (614 owners) against the placed set and reported
+**21.8 %** on stars — NOT NULL — and a **52.2-point** permissive gap (94.2 % placed vs 42.0 %
+unplaced). Both were artefacts. **295 of those "unplaced" owners were never location-probed at all**;
+pass 167 probed 319, and the rest had no location answer because **nobody asked**.
+
+`167-R2` is the rule that catches it: this KB publishes **UNPLACED-BY-PROBE** and never
+*no-location*, precisely so the two cannot be merged. Restricting to the 319 actually probed flips
+**21.8 % → 7.6 %**, *NOT NULL → NULL*, and dissolves the 52-point gap into 4.5 points.
+
+**`172-D2`: a comparison between "placed" and "not placed" is meaningless unless the denominator is
+the set that was PROBED.** The uncorrected version would have published a finding that reversed
+`168-R9`, on a population three times larger than the one that was measured. `172-P7` holds a
+**sixteenth** consecutive pass — the instrument broke, the KB's own rule was right, and the KB caught it.
+
+## Trend 809 (`#656`) — 🥇🥇 **No Korean 고시 exists in this channel, and the law mirror this KB relies on does not carry Korean AI law**
+
+Nomination 1 predicted a 과학기술정보통신부 고시 or 지침 under `인공지능 기본법 시행령 제23조` would be
+reachable in `search/code` and would move ¶④'s scope in some direction. Probed by instrument number
+and by `시행령 제23조` as the nomination made mandatory, and **never by `워터마크`** (`171-R10`: 0 in both
+instruments):
+
+| probe | total | role |
+|---|---|---|
+| `"인공지능 기본법"` | **418** | must-hit control |
+| `"시행령"` | **354,304** | must-hit control |
+| `"인공지능 기본법 시행령"` | **36** | must-hit control |
+| `"시행령 제23조"` | **2,772** | the nomination's probe |
+| `"과학기술정보통신부고시"` | **994** | the nomination's probe |
+| `"과학기술정보통신부 고시"` | **796** | the nomination's probe |
+| `"인공지능기본법시행령제99조존재하지않음"` | **0** | must-miss control |
+
+**No issued instrument.** What is reachable is the **delegation language itself** —
+`고시하여야 한다`, `고시하고, 인공지능사업자에게 이를 준수하도록 권고할 수 있다` in a statute map — and
+**teaching material** (`cdppcorp/KESE-KIT`'s AI 기본법 교안), plus an analysis of the **2025 draft
+notice** of the Decree in `lak2211-columbia/project-babel`. Commentary and drafts, never the act.
+**`Pattern 499`'s step 1 therefore stands on the Decree alone, and `Pattern 501` says so where a
+studio reads it** — the falsifier branch the nomination itself named.
+
+**`172-R7`: a bare 법령ID is a captor, not a key.** `"015032"` — the Decree's own register id, which
+pass 171 used to *identify* it — returns **1,284,096** hits: physics-informed transformers, an
+OpenCV fisheye table, a bundle-adjustment demo, a signal-processing needle file. As a probe it is
+the Korean reproduction of `171-R8` (a bare US statute section number at 2,785,280).
+
+**`172-G1`, a NAMED CORPUS GAP in this KB's own channel.** `legalize-kr/legalize-kr` serves this KB's
+Korean readings and returns **126 hits for `인공지능`** — not one of them the AI Basic Act or its
+Enforcement Decree. It carries `인공지능및데이터기반행정활성화에관한법률` and
+`인공지능데이터센터산업진흥에관한특별법`: **adjacent statutes, not the one in force.** Pass 171's two
+Decree mirrors were found *outside* it. A Korean law mirror is not a mirror of Korean AI law, and the
+difference was invisible until someone asked it for the AI statute by name.
+
+## Trend 810 (`#657`) — 🥇🥇 **A directory named "Open Source Alternatives" sells an 11.7k★ source-available project as open source, and the permissive name is inside its GRANT SENTENCE**
+
+[`PopostAI/popost`](https://github.com/PopostAI/popost) — created **2026-11-19, 37 days old**,
+**11,695★** measured today. Its `LICENSE` (**3,132 B**) is titled `# Popost License` and opens:
+*"You may use, copy, modify and share Popost under the **Apache License, Version 2.0** … together with
+the additional terms below. **Where the Apache License and these terms differ, these terms apply.**"*
+
+The additional terms withhold **hosted/managed/SaaS serving and any multi-tenant installation,
+whether or not you charge** (§2a); **any supply for commercial gain**, standalone or embedded (§2b);
+and require **forks to be non-commercial** (§1). That fails OSI #1 and #6. It is **source-available**.
+
+Who sells it as open source: **`opensourcealternatives.to`** — *a directory whose name is the claim* —
+at **157★**; `aiagentsdirectory.com`; Product Hunt, as "Open source Ai video agent"; and a write-up
+reporting it "passed 3,000 stars by 17 December". **Licence wrong, the open-source claim wrong, and
+stars understated 74.5× by one source and 3.9× by another.** `172-P9` hits on three columns at once,
+and the seller is the finding: **the directory that exists to certify the attribute is the one that
+got the attribute wrong.**
+
+**`172-D4`: the permissive family name is in the grant sentence, not in a stray reference.** Every
+classifier that decides a family by a MENTION (`165-R1`, `170-R2`) publishes Popost as Apache-2.0 —
+on a live, 11.7k★, 37-day-old repository. This KB's symmetric gate reads the **title line**
+(`# Popost License`) and is right about it. That is the first time the title-line rule has been worth
+its cost on a repository nobody had catalogued yet.
+
+## Trend 811 (`#658`) — 🥇 **Two byte rules corrected: the MIT formula counts BYTES, and this KB's Apache-2.0 range is refuted by its own catalogue**
+
+**`172-R5` — `148-R3` is a byte formula and only a non-ASCII holder can prove it.**
+`chengyi-ai/native-subtitle-quote-image` has holder **`程意`: 2 characters, 6 UTF-8 bytes**. File =
+**1,063 B**. `1,057 + 6 = 1,063` ✅ exact; `1,057 + 2 = 1,059` ✗, short by 4. `dolag233/Serpent`,
+holder `Serpent contributors` (20 chars = 20 bytes), file **1,077 B**, predicted **1,077** ✅.
+**Two more predictive hits, and the first case in this KB's history where the two readings of
+`len(holder)` diverge** — every earlier confirmation used an ASCII holder and could not have caught
+it. **New unusable token: `len(holder)` in characters.**
+
+**`172-R4` — the Apache-2.0 span published here is violated in BOTH directions by rows this KB holds.**
+Published: **11,298–11,925 B, 627 B wide, mode 11,357**. Measured this pass:
+`OpenAssetIO/OpenAssetIO` at **10,173 B** (**−1,125 B** under the floor) and this KB's own catalogued
+`wiltodelta/remove-ai-watermarks` at **11,946 B** (**+21 B** over the ceiling, already recorded here
+at that count). The range describes the ten files it was built from and nothing more. This KB's other
+statement — *"Apache-2.0 has no canonical byte count at all"* — is the correct one, and the range is
+refuted by the catalogue that published it.
+
+**And the plane's own ratio, measured.** `provenance C2PA in:name,description stars:>40` returns **6
+repositories, 4 of them REMOVERS**. The most-starred is `wiltodelta/remove-ai-watermarks`
+(**Apache-2.0, 11,946 B, 6,866★**) at **14.6× the stars** of `contentauth/c2pa-rs` (470★), the
+reference implementation — and `numbersprotocol/pyc2pa` (GPL-3.0, 45★) has had **no push since
+2022-06-22**. A studio building to EMEA's 2026-12-02 marking deadline, Korea's ¶② marking duty or
+Brazil's TSE deepfake resolution is building an obligation whose open-source counterparty is the
+**better-resourced half of its own plane**. Sell **detection and attestation**, not marking alone.
+
+## Scorecard — pass 172
+
+| id | claim, in one line | verdict |
+|---|---|---|
+| `172-P1` | nomination 2's question, sealed AGAINST the nomination: **< 5 of 47** claims false within their own section | **HIT, decisively — 1 by the blame oracle, 0 by the creation oracle.** Nomination 2 REFUTED |
+| `172-P2` | a dated claim has no terminator; ≥ 1 claim owns > 1,000 rows written > 20 days later | **HIT — 39 of 52 overreach; widest owns 1,042 rows, newest 20.6 d later; 100.0 % of 171's figure is overreach** |
+| `172-P3` | all three of nomination 3's repos carry a hidden grant, ≥ 1 in a packaging manifest | **PARTIAL, and it splits three ways.** ResourceSpace hits the letter (manifest declares a PATH); pimcore was missed on the **branch** (`2026.x`); Bento4's grant is a subdirectory with no root file. **All three were already correct in this KB** |
+| `172-P4` | a Korean 고시/지침 under 시행령 제23조 is reachable and moves ¶④'s scope | **REFUTED — none reachable**, with 6 must-hit controls above zero and a must-miss at 0. `Pattern 499` step 1 stands on the Decree alone |
+| `172-P5` | nomination 4 paid in part: stars and age both NULL (< 10 %) | **SPLIT — stars NULL at 7.6 %, age NOT NULL at 18.9 %.** `168-R9` is false on age; unplaced repos are 237 days older |
+| `172-P6` | the budget trade is stated, not implied | **HIT** — citations 51–100 dropped and named as the trade, in the seal |
+| `172-P7` | my instrument breaks ≥ once and the KB is right wherever it accuses it | **HIT, a SIXTEENTH consecutive pass — four breaks** (`172-D1` span overlap on 5 of 52 claims; `172-D2` the never-probed conflation that invented a 52-point gap; `172-D3` a search-result PATH read as a repo slug, which faked 5.0 % link rot; a `printf \| wc -c` that under-measured a licence by 1 B) |
+| `172-P8` | LATAM is not the thinnest region, a TWELFTH pass, said per axis | **HIT** — LATAM is first on enacted sector-specific instruments and last on permissive code ownership; see `intel/market.md` |
+| `172-P9` | a roundup is wrong about licence, stars or last-push again | **HIT on all three columns at once**, and the seller is `opensourcealternatives.to` |
+| `172-P10` | link rot < 1 %, `git ls-remote` with a printed control pair; `curl -sI` only against `raw.githubusercontent.com` | **HIT — 0 of 20 = 0.0 %** after correcting `172-D3`. Controls printed: real repo exit 0, invented repo nonzero; `curl -sI` 200/404 pair on `raw.` only |
+| `172-P11` | every empty region written down by name with its query | **HIT** — Japan, Argentina, Colombia carried, plus the new `172-G1` corpus gap |
+| `172-P12` | nothing reported outward, a TWENTY-FIRST pass under `152-R0` | **HIT** — nothing filed, mailed or reported |
+
+**9 HIT — 1 REFUTED (`P4`) — 2 SPLIT (`P3`, `P5`).** The refuted line is not the headline this pass,
+which breaks a five-pass run: **the headline is `172-P1`, a prediction sealed deliberately against the
+nomination that produced the pass, and the nomination lost.** `172-R1` is the reason, and it is the
+most consequential result here: **a staleness audit built on `git blame` charges a self-correcting
+catalogue for correcting itself**, and the single row it accuses in 18,000+ is this KB's repair of its
+worst licence cell.
+
+## Nominations for pass 173 (media reads its own first)
+
+1. 🥇🥇🥇 **RETRO-TERMINATE THE 39, AND MEASURE WHETHER THE TERMINATOR ACTUALLY MOVES THE GATE.**
+   `Pattern 502` is shipped and pass 172's own five sections carry `as-of-scope` markers, but
+   **`asof_audit.py` does not read them** — so the remedy is in the files and not in the call path,
+   which is `166-R2` exactly. **Prediction to seal: teaching `asof_audit.py` to stop a claim's span at
+   its `END` marker or its next `## ` heading drops "rows that postdate their own nearest claim" from
+   4,401 to under 100, and the three widest spans (1,042 / 746 / 429 rows) go to zero.** Falsifier: the
+   figure barely moves, which would mean the overreach is not where `172-P2` measured it.
+   **Mandatory: terminators for the 39 historical claims are ANNOTATIONS placed beside them, never
+   edits to them (`171-R2`); and the gate must be re-run on a fresh clone, because `167-R11` is what
+   happens when it cannot find its oracle.**
+
+2. 🥇🥇🥇 **RE-RUN THE WHOLE AS-OF FAMILY ON THE CREATION ORACLE — `172-R1` INVALIDATES A NUMBER THIS KB
+   HAS QUOTED FOR TWO PASSES.** Every figure in pass 171's audit, 56.5 % included, came from `git
+   blame` and is therefore an upper bound that counts repairs as late insertions. **Prediction to seal:
+   re-running the non-overlapping attribution with `git log --reverse -S⟨slug⟩` instead of blame moves
+   the headline figure by ≥ 10 percentage points, and ≥ 200 of the 4,401 rows turn out to be rows this
+   KB CORRECTED rather than added.** Falsifier: < 10 points, which would make blame an acceptable
+   proxy here and confine `172-R1` to the single clips-studio row. **Cheap in network terms — zero
+   calls — and expensive in CPU: one `git log -S` per distinct slug, so cache by slug.**
+
+3. 🥇🥇 **THE BRANCH CENSUS. `172-R2` IS ONE REPOSITORY WIDE AND SHOULD BE MEASURED ACROSS 4,151.**
+   `pimcore/pimcore` names its default branch `2026.x`, and every licence sweep this KB has run
+   guessed `master|main|develop`. **Prediction to seal: resolving `HEAD` by `git ls-remote --symref`
+   for all catalogued slugs finds ≥ 20 repositories whose default branch is none of those three, and
+   ≥ 5 of them are rows this KB currently marks "no licence file" or "not determinable".** Falsifier:
+   < 20, which makes `2026.x` a curiosity rather than a class — and note `171-R3` is exactly the
+   mistake of retiring a class on one sweep, so if it comes out low, say what the sweep could not see.
+   **Mandatory: platform-layer and agent-layer repositories counted separately — `172-R2` predicts the
+   asymmetry is a property of the layer.**
+
+4. 🥇🥇 **THE 746-OWNER PLATFORM SWEEP, DECLINED A FOURTH TIME AND NOW WITH A REASON TO RUN IT.**
+   Pass 172 paid nomination 4 on the 319-owner localisation corpus and found `168-R9` **false on age**.
+   That is no longer a null-result errand: there is a measured effect to confirm or refute on a second
+   population. **Prediction to seal: the age effect reproduces on the 746 platform owners at ≥ 10 %
+   median difference, in the same direction (unplaced older).** Falsifier: it does not reproduce, which
+   localises the effect to the localisation layer. **Budget, stated: `per_page=100&page=N` over ≥ 8
+   pages plus a per-owner `created_at`; `p168-platform-ownership/platform_owners.txt` and
+   `locations_platform.json` are already committed, so the partition costs nothing and only the dates
+   must be fetched.**
+
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a TWENTY-FIRST pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds a measured incentive-against-correction in its
+   own audit, a 24,927 B licence that three sweeps reported as absent, an 11.7k★ project that four
+   directories sell as open source and is not, a corpus gap in the Korean law mirror this KB depends
+   on, and two published byte rules refuted by this KB's own catalogue.** Nothing was filed, mailed or
+   reported; no maintainer or directory was contacted. **Left for a human.**
+   ⚠️ **And the fact about this KB is unchanged and now four passes older: `gmilano/media-kb` ships NO
+   licence file.** It published a file-verified licence column for 11 more repositories this pass and
+   **grants nothing for its own 18,000-plus rows.**
+
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **`git blame` as a row-CREATION date**
+   (`172-R1`; it dates the last EDIT, so a corrected row and a late-inserted row are the same row, and
+   the audit charges the repair — the single accusation in 18,098 rows is this KB's own fix to
+   `170-D2`); 🥇🥇🥇 **a verification date with no TERMINATOR** (`172-R6`; 39 of 52 claims reach past
+   their own section, the widest owning 1,042 rows it never spoke for, and **100 %** of pass 171's
+   postdating figure is overreach rather than claim); 🥇🥇🥇 **a hardcoded default-branch list**
+   (`172-R2`; `master|main|develop` 404s for every path in `pimcore/pimcore`, whose trunk is `2026.x`,
+   and reports a 24,927 B licence as absent); 🥇🥇 **the KB's CENSUS as an oracle for the KB's PROSE**
+   (`172-R3`; all three of nomination 3's answers were in the files the census audits); 🥇🥇 **"not
+   placed" without the PROBED denominator** (`172-D2`; conflating unplaced-by-probe with never-probed
+   invented a 52.2-point licence gap and flipped a null result, against `167-R2`); 🥇🥇 **a bare 법령ID
+   as a probe** (`172-R7`; `"015032"` = 1,284,096, the Korean reproduction of `171-R8`); 🥇🥇
+   **`legalize-kr/legalize-kr` as a mirror of Korean AI law** (`172-G1`; 126 `인공지능` hits, none of
+   them the Basic Act or its Decree); 🥇 **`len(holder)` in CHARACTERS** (`172-R5`; the MIT formula
+   counts BYTES — `程意` is 2 chars and 6 bytes, and only a non-ASCII holder can tell the readings
+   apart); 🥇 **a published BYTE RANGE for Apache-2.0** (`172-R4`; 10,173 B and 11,946 B break this
+   KB's own 11,298–11,925 B in both directions, the second from a row it already held); 🥇 **a
+   search-result PATH read as a repository slug** (`172-D3`; `YangGuiBee/AILawMap` is a directory
+   inside `YangGuiBee.github.io` and faked 5.0 % link rot against a true 0.0 %); 🥇 **`printf '%s' |
+   wc -c` as a byte measurement** (strips the trailing newline, under-measured a licence by 1 B — the
+   third relative of `164-R6`);
+   plus all carried: a refusal attributed to the METHOD when it belongs to the HOST (`171-R1`), a
+   FILE-LEVEL verification date as an as-of date (`171-R2`), a sweep's zero as a statement about the
+   class (`171-R3`), summing rows below NESTED headers (`171-R4`), a gate that matches its own
+   correction notice (`171-R5`), `"MAM"` as a probe (`171-R6`), `OR` with `in:name,description`
+   (`171-R7`), a bare statute SECTION NUMBER in US state law (`171-R8`), an article extractor keyed to
+   a bare `제N조` (`171-R9`), `워터마크` as a key for the Korean labelling plane (`171-R10`, **0 in both
+   instruments, and pass 172 honoured the ban**), a licence cell with no AS-OF date (`170-D1`), a
+   one-directional licence predicate (`170-R0`), a byte span over a PRESENT title (`170-R2`,
+   **and `172-D4` is its live 11.7k★ case**), `creative commons` as a pattern for `CC0` (`170-R3`), a
+   census reading only `LICENSE*` (`170-R9`, **three reproductions this pass**), a set-equality test
+   between a human spelling and an SPDX id (`170-R5`/`170-R6`), the MIT byte formula
+   (`148-R3`, **media now 5 of 8 exact, and the two added this pass were PREDICTIVE**), a `search/*`
+   `total_count: 0` or 422 as non-existence (`168-R5`), `git ls-remote` as proof of a current owner or
+   name (`147-R3`), a roundup's `last push` and star count (`168-R4`), a legal corpus probed by the
+   headline noun (`168-R11`), a project's documentation language as its owner's region (`168-R7`), a
+   control that is PRINTED rather than ASSERTED (`168-R1`), a 403 read without its MESSAGE (`167-R1`),
+   a REUSE `LICENSES/` shelf as a grant (`167-R7`), a per-LINE grep for a licence grant verb
+   (`167-R5`, **honoured throughout this pass**), a rule in prose and not in the call path (`166-R2`,
+   **and nomination 1 above exists because `Pattern 502` is currently exactly that**), a Change License
+   as the present licence (`166-R3`), a `000` from a network-blocked host read as a 404 (`165-R14`), a
+   `NOTICE` read as a grant (`165-R12`), a survey figure without its INSTRUMENT (`165-R5`), a licence
+   family decided by a MENTION (`165-R1`), a gate reading a CACHED census (`165-R9`), `NOASSERTION` as
+   a claim of non-permissiveness (`164-R7`, **reproduced on `contentauth/c2pa-rs`, which ships BOTH
+   grant files**), `$(curl -s …)` as a byte measurement (`164-R6`), secondary press's
+   characterisation of a statute (`Trend 757`), and `gh api .../contents` as a retrieval channel
+   (`157-R3`, twenty-first).

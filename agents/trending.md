@@ -4,6 +4,78 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 172) — 🥇🥇🥇 **the one row this KB's staleness gate accuses is the row it REPAIRED — `git blame` dates the last edit, so a self-correcting catalogue is charged for correcting itself**
+
+Nomination 2 of pass 171 asked for the 47 historical as-of claims to be promoted from *reported* to
+*accused*, predicting **≥ 5 of them were already false on the day their own section was written**.
+Asked exactly, under section-bounded attribution, the answer is **1 of 52 by the blame oracle and
+0 of 52 by the creation oracle** — and the single blame accusation is
+[`ColinGPT9/clips-studio`](https://github.com/ColinGPT9/clips-studio) at `agents/top.md:1860`,
+whose line is blamed to **`0d5d442`, pass 170** — *the commit that fixed `170-D2`*.
+`git log --reverse -S` puts the row's **creation at 2026-11-26T11:55:38Z**, the exact day its own
+section claims. The row was never late. It was **repaired** late.
+
+| what was asked | what the blame oracle says | what the creation oracle says |
+|---|---|---|
+| nomination 2: claims already false when their section was written | **1 of 52** | **0 of 52** |
+| the accused row | `ColinGPT9/clips-studio`, blamed `2026-12-26` | **created `2026-11-26`** — on the claim's own date |
+| the accusing commit | `0d5d442` = pass 170, which **corrected** that row's licence from `AGPL-3.0` to file-verified `Apache-2.0` | — |
+
+**`172-R1` — `git blame` is not a row-creation date, and in a KB that corrects its own rows it
+charges the repair as the defect.** Every figure in pass 171's as-of family, including the quoted
+**56.5 %**, is therefore an **upper bound**, and the only row it singles out is this KB's repair of
+the worst licence cell in its history. A gate built this way creates an incentive against
+correcting. Controls printed: `-S` on a real slug = 3 commits, on an invented slug = 0.
+
+### Agents verified by FILE this pass — and the one that a directory named "Open Source Alternatives" sells as open source
+
+| Agent | Repo | Licence — read from the FILE, never the badge | ★ | Verified | Region | Note |
+|---|---|---|---|---|---|---|
+| Diffusion Studio Editor | [diffusionstudio/editor](https://github.com/diffusionstudio/editor) | **MPL-2.0** (file-verified `LICENSE`, 16,725 B, title `Mozilla Public License Version 2.0`; badge agrees) | 3,711 | 2026-12-26 | UNPLACED-BY-PROBE (`167-R2`) | "The VS Code of video editing, built for agents." **Weak copyleft is PER FILE**: a studio may wrap it in proprietary code and must publish changes to *its* files only — the one licence class between MIT and AGPL that this KB's agent layer had almost no row for. |
+| Native-subtitle quote-image agent | [chengyi-ai/native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) | **MIT** (file-verified `LICENSE`, **1,063 B**, grant verb present after whitespace-normalising per `167-R5`) | 3,064 | 2026-12-26 | UNPLACED-BY-PROBE | Lifts subtitle frames from **the picture's own pixels** rather than re-drawing by OCR — locates the line, takes the exact frame, tiles and QCs each tile. Holder `程意`. |
+| Popost | [PopostAI/popost](https://github.com/PopostAI/popost) | 🔴 **BESPOKE "Popost License"** (file-verified `LICENSE`, **3,132 B**) — Apache-2.0 **plus additional terms that override it**. **NOT open source.** | 11,695 | 2026-12-26 | EMEA (CLIPCAT AI LTD) | See the finding below. Created **2026-11-19 — 37 days old**. |
+
+**`172-D4` — the most commercially dangerous licence shape this KB has met, because the permissive
+name is inside the GRANT SENTENCE.** Popost's `LICENSE` opens *"You may use, copy, modify and share
+Popost under the Apache License, Version 2.0 … together with the additional terms below. Where the
+Apache License and these terms differ, **these terms apply**."* The additional terms then withhold:
+
+- **§2a — serving other parties.** Running it to offer its features to parties outside your
+  organization as a hosted, managed or SaaS offering, *or* running one installation in which two or
+  more outside parties each have a workspace, needs a written commercial licence — **whether or not
+  you charge**.
+- **§2b — selling it.** Supplying it for commercial gain, on its own or inside a product,
+  application, package, browser extension or device, needs the same.
+- **§1 — forks** must be under this same licence **and not supplied for commercial gain**.
+
+That fails OSI #1 and #6: it is **source-available**. And because the string `Apache License,
+Version 2.0` sits in the grant sentence itself, **every gate that decides a family by a MENTION
+publishes it as permissive** — `165-R1` and `170-R2`, reproduced on a live 11.7k★ repository that is
+37 days old. This KB's own symmetric gate reads the TITLE line, which is `# Popost License`, and so
+does not make that error.
+
+**`172-P9` hits on all three columns at once, and the seller is the finding.** Popost is listed as
+open source by **`opensourcealternatives.to`** — a directory whose name is the claim — at **157★**,
+by `aiagentsdirectory.com`, and on Product Hunt as "Open source Ai video agent"; one write-up has it
+"passed 3,000 stars by 17 December". Measured today: **11,695★**. So the licence is wrong, the
+"open source" claim is wrong, and stars are understated **74.5×** by one source and **3.9×** by
+another. **The directory that exists to certify the attribute is the one that got the attribute
+wrong.**
+
+### What this pass did NOT find, said with its queries (`172-P11`)
+
+- **Japan** — reachable in commentary only (Fuji TV's generative-AI sandbox at its Tokyo studio;
+  reported workload cuts of 70–80 % on some production steps). **No Japanese law-register mirror
+  exists in this channel**, a standing gap, unchanged.
+- **Argentina** — guild pressure, **no enacted instrument**. Unchanged.
+- **Colombia** — nothing. Unchanged.
+- **🆕 A NAMED CORPUS GAP, and it is in the mirror this KB relies on.**
+  `legalize-kr/legalize-kr` serves this KB's 방송법 readings and returns **126 hits for
+  `인공지능`** — *none* of them the AI Basic Act or its Enforcement Decree. What it carries is
+  `인공지능및데이터기반행정활성화에관한법률` and `인공지능데이터센터산업진흥에관한특별법`:
+  **adjacent statutes, not the one in force.** A Korean law mirror is not a mirror *of Korean AI
+  law*, and pass 171's two Decree mirrors were found outside it.
+
 ## 2026-12-26 (pass 171) — 🥇🥇🥇 **this KB told its readers "Every row below was verified on 2026-11-21" above 6,041 rows, and 5,976 of them did not exist on that date**
 
 Pass 170's nomination 1 asked for an **as-of column** on the licence cell, because `170-D1` (a row

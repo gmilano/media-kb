@@ -1,0 +1,18 @@
+— as-of gate (pass 171): is this KB's own file-level as-of claim TRUE? —
+  — controls —
+    files scanned                 : 8 (must be 8)
+    files carrying an as-of header: 52 (0 would mean the regex, not the KB, is the finding)
+    known-positive: agents/top.md data rows = 2251 (must be > 0)
+    must-miss: rows matching the header regex = 0 (must be 0)
+  — non-overlapping attribution (each row to its NEAREST preceding header) —
+    agents/top.md              attributed= 2179  postdate their own header= 1510 ( 69.3 %)
+    agents/trending.md         attributed=  906  postdate their own header=  748 ( 82.6 %)
+    repos/foundations.md       attributed= 2688  postdate their own header= 1462 ( 54.4 %)
+    repos/trending.md          attributed=  876  postdate their own header=    2 (  0.2 %)
+    verticals/solutions.md     attributed= 1157  postdate their own header=  683 ( 59.0 %)
+    intel/trends.md            attributed=    2  postdate their own header=    2 (100.0 %)
+    compose/patterns.md        attributed=    1  postdate their own header=    1 (100.0 %)
+AS-OF CLAIMS FOUND: 52  (file-level: 0, historical section claims reported not accused: 48)
+ROWS ATTRIBUTED (no double count): 7809
+ROWS THAT POSTDATE THEIR OWN NEAREST CLAIM: 4408 (56.4 %)
+AS-OF ACCUSATIONS: 0

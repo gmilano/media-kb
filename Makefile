@@ -1,5 +1,5 @@
-# media-kb — pass 170. `make hooks` is the installer 167-R11 needed a third term for.
-.PHONY: hooks gate gate-asym asof
+# media-kb — pass 172. `make hooks` is the installer 167-R11 needed a third term for.
+.PHONY: hooks gate gate-asym asof scope
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -11,3 +11,9 @@ gate-asym:
 	@python3 -I compose/code/p170-symmetric-grant/oracle_gate4.py . --no-withhold
 asof:
 	@python3 -I compose/code/p171-as-of/asof_audit.py .
+# 172-R1/172-R6: the as-of question asked with SECTION bounds and a CREATION oracle.
+# `make asof` uses git blame, which dates a line's last EDIT -- so it charges a repaired row as a
+# late insertion. This target re-tests every in-section accusation with `git log --reverse -S<slug>`
+# and separately reports the OVERREACH span, which is where 100 % of the 171 figure actually lives.
+scope:
+	@python3 -I compose/code/p172-unterminated-claim/scope_audit.py .

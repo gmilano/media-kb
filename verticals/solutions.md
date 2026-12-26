@@ -8765,3 +8765,33 @@ redistribution** while expressly permitting internal enterprise use and single-o
 backends. A studio can run Hypit for one client's own system and cannot run it as a service for many;
 the Directus line is drawn at competition, not at tenancy. **Neither is readable from an SPDX
 identifier, because neither has one.**
+
+## Pass 172 (2026-12-26) — the UNTERMINATED-CLAIM plane: **the platform layer's licence traps are not mis-labelled, they are mis-BRANCHED — and the newest 11.7k★ entrant is source-available with Apache-2.0 in its grant sentence**
+
+<!-- as-of-scope: BEGIN pass 172. Every row in this section was verified on 2026-12-26.
+     This claim ENDS at the next '## ' heading and speaks for NO row written after it (172-P2). -->
+
+| Platform | Repo | Licence — file-verified this pass | ★ | Verified | Region | What a studio may and may not ship |
+|---|---|---|---|---|---|---|
+| Pimcore (DAM / PIM / MDM / DXP) | [pimcore/pimcore](https://github.com/pimcore/pimcore) | 🔴 **POCL** — `LICENSE.md` **24,927 B** on branch **`2026.x`**; `composer.json` says `"license": "proprietary"` | 3,891 | 2026-12-26 | EMEA (Salzburg, Austria) | **Source-available, not open source.** This KB said so first; this pass confirms it on the correct branch and adds the manifest key as a second witness. Deliverable: integration and customisation **under a Pimcore commercial agreement**, never a redistributed fork. |
+| ResourceSpace (DAM) | [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | ⚠️ **BSD-3-Clause + a fourth trademark clause** — `documentation/licenses/resourcespace.txt` **1,982 B**; root `license.txt` is a **76 B pointer** | 96 | 2026-12-26 | EMEA (Montala Ltd, UK; © jointly with Oxfam GB and WWF International) | **Permissive on the code, restrictive on the NAME.** White-label delivery is fine. "ResourceSpace for ⟨client⟩" needs Montala's written permission; the licence offers **"Powered by ResourceSpace"** as the sanctioned phrase. |
+| Bento4 (packaging / DRM toolchain) | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 🔴 **GPL-2.0-or-later OR paid commercial** — `Documents/LICENSE.txt` **18,693 B** | 2,541 | 2026-12-26 | UNPLACED-BY-PROBE | Unchanged and re-confirmed byte-exact. Use the **tools** as tools; do **not** link the library into proprietary code without the commercial licence. |
+| Popost (link→editable generative project) | [PopostAI/popost](https://github.com/PopostAI/popost) | 🔴 **Bespoke "Popost License"** — `LICENSE` **3,132 B**; Apache-2.0 **plus overriding additional terms** | 11,695 | 2026-12-26 | EMEA (CLIPCAT AI LTD) | **Internal tooling and single-organization deployments only.** §2a withholds hosted/managed/SaaS and any install where two or more outside parties hold a workspace, **paid or not**; §2b withholds supply for commercial gain; §1 makes forks non-commercial. |
+| OpenAssetIO (asset-manager interop) | [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | ✅ **Apache-2.0** — `LICENSE` **10,173 B** | 355 | 2026-12-26 | UNPLACED-BY-PROBE | Safe to build on and to redistribute. The one piece of this layer with no condition worth briefing a client about. |
+| Serpent (MAM) | [dolag233/Serpent](https://github.com/dolag233/Serpent) | ✅ **MIT** — `LICENSE` **1,077 B** | 840 | 2026-12-26 | UNPLACED-BY-PROBE | Safe to build on. Young (created 2026-07-12) — treat as a starting point, not as infrastructure. |
+
+**The gap this pass does NOT close.** This KB has recorded for many passes that **there is no open
+broadcast MAM**. Nothing measured here changes that: the permissive end of the asset layer is
+`OpenAssetIO` (an **interop standard**, not a system) and `Serpent` (five months old, 840★), while
+every platform with the feature depth a broadcaster needs — Pimcore, ResourceSpace, Nebula
+(GPL-3.0, 333★), MediaCMS (AGPL-3.0) — is either copyleft, source-available, or permissive-with-a-
+clause. **The gap is unchanged and is said again rather than quietly dropped.**
+
+**The branch lesson belongs to this layer specifically.** Two of the three "ungranted" repositories
+in nomination 3 are **platforms**, and the one whose licence was wholly invisible —
+`pimcore/pimcore` — hides it by naming its default branch **`2026.x`**. Enterprise platforms version
+their trunk; agent repositories rarely do. **Any licence census aimed at the platform layer must
+resolve `HEAD` per repository; a census aimed at the agent layer can almost get away with
+`master|main`.** That asymmetry is a property of the layer, and it is `172-R2`.
+
+<!-- as-of-scope: END pass 172. -->

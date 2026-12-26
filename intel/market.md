@@ -35163,3 +35163,184 @@ where the buyer is an editorial organisation rather than a compliance function.
 
 **"Thinnest" is still said per axis and never as a global word** (`167`'s correction, an eleventh
 pass). LATAM is first on coverage, joint-first on source grade, and last on code ownership.
+
+## Opportunities by region — pass 172 (2026-12-26): the UNTERMINATED-CLAIM plane, **where the region with the newest enacted instruments is the one with no reachable method layer, and the region with the most enacted instruments is LATAM**
+
+<!-- as-of-scope: BEGIN pass 172. Every figure in this section was read on 2026-12-26 and every
+     repository in it was licence-verified by FILE on that date. This claim ENDS at the next '## '
+     heading and speaks for NO row written after it (172-P2 / Pattern 502). -->
+
+### North America
+
+**What moved.** Adoption is now reported at the title level rather than the pilot level: L.E.K. puts
+**Netflix at roughly 300 titles that touched generative-AI workflows in the first half of 2026
+alone**, and places adoption furthest along in **post-production and localisation** — which is
+precisely the plane this KB measured in pass 166 as holding the **healthiest permissive licence ratio
+of any M&E layer it has read** (52.8 % dubbing, 48.0 % subtitling, 104 permissive repos above 100★).
+The two facts meet: the task with the most open code is the task with the most adoption.
+
+**The labour clock is the commercial fact.** The **DGA and SAG-AFTRA agreements expire on the same
+day, 2026-06-30** — reported by a secondary timeline and therefore carried at that grade (`165-R5`).
+Separately, **UMG settled with Udio and Warner with Suno**, each pairing settlement with a licence,
+which is the template a studio should expect for catalogue-derived generative work.
+
+**Regulatory shape, unchanged and still a patchwork**: New York in force 2026-06-09, Hawaii from July
+2026, California **SB 1050 operative 2027-01-01** — six days from this pass. Pass 171 recorded that
+SB 1050's chaptered text is **unreachable in this channel** for a nameable reason
+(`leginfo.legislature.ca.gov` answers 000 for a real bill and an invented one alike;
+`lexifina/united-states-california-law` holds 917/1,015/803 files for 2023–2025 and **zero for 2026**
+against a must-hit control of 2,268). **That gap is unchanged and is said again rather than dropped.**
+
+**The engagement.** Post-production and localisation, on permissive code, with the licence column
+file-verified — and a contract that survives a June 2026 labour renegotiation. Not a labelling
+product: North America has no federal marking duty to sell against.
+
+### EMEA
+
+**What moved.** The DPP's European Media Trends 2026 names **AI as the dominant driver of strategic
+change** alongside **digital sovereignty** — two forces that point the same way for a studio, because
+sovereignty is an argument for self-hosted open components over third-party engines outside Europe.
+Eurostat places information-and-communication firms well above other sectors on adoption, consistent
+with the **56.20 %** J58–J60 figure this KB measured in pass 166 (and the relabelling that came with
+it: section J Rev 2.1 2026 **contains software publishers** and must never be differenced against
+Rev 2 2025).
+
+**The marking deadline is 2026-12-02 and it has passed.** Pass 167 pinned it to the May 2026 AI
+Omnibus and established it does **not** postpone deployer duties. What pass 172 adds is the
+counterparty: searching the provenance plane returns **6 repositories of which 4 are REMOVERS**, and
+the most-starred is [`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks)
+(**Apache-2.0, 11,946 B, 6,866★**) at **14.6× the stars** of
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (470★, MIT OR Apache-2.0, both files
+present). The second-oldest provenance library, `numbersprotocol/pyc2pa` (GPL-3.0, 45★), **has not
+been pushed since 2022-06-22**.
+
+**Where the platforms are.** Three of the licence traps this pass re-read are European:
+[`pimcore/pimcore`](https://github.com/pimcore/pimcore) (Salzburg, POCL, `LICENSE.md` 24,927 B on
+branch `2026.x`), [`resourcespace/resourcespace`](https://github.com/resourcespace/resourcespace)
+(Montala Ltd, UK — BSD-3-Clause **+ trademark clause**, © jointly with **Oxfam GB and WWF
+International**), and [`PopostAI/popost`](https://github.com/PopostAI/popost) (CLIPCAT AI LTD —
+bespoke, source-available, 11,695★, 37 days old). **EMEA is where this industry's source-available
+licensing is being written**, and a studio that cannot read a grant file will mis-sell all three.
+
+**The engagement.** Provenance **detection and attestation**, not marking alone — because the marking
+duty's open-source counterparty is the better-resourced half of its own plane, and that is measured,
+not argued. Delivered sovereign: self-hosted, permissive, auditable.
+
+### APAC
+
+**The adoption curve is the steepest thing in this KB.** KOCCA reports generative-AI adoption in
+**broadcasting and video at 31.9 % in Q4, up from 3.2 % a year earlier** — a **10× move in twelve
+months** — against a content-industry average of **33.8 %** and a games sector near **50 %**. China is
+the volume story: **over 95 % of the 120,000+ microdramas released in Q1 2026 reported as
+AI-generated**. SBS said its second-half entertainment slate would be fully AI-augmented; Fuji TV runs
+a generative-AI sandbox in Tokyo with reported 70–80 % workload cuts on some steps. Figures come from
+different surveys and are **not directly comparable** (`165-R5`).
+
+**And the method layer is unreachable.** Korea's AI Framework Act took effect **2026-01-22** and its
+Enforcement Decree — read verbatim from three mirrors in pass 171 — delegates method **and exceptions**
+to ministerial 고시 under **제23조 ¶④(3)**. Pass 172 searched for that instrument by number and by
+`시행령 제23조`, with must-hit controls at **418 / 354,304 / 36 / 2,772 / 994 / 796** and a must-miss at
+**0**, and **found none**. What is reachable is the delegation language and teaching material — never
+an issued act. **So the region with the most precisely drafted duty has no readable method for
+complying with it**, and `Pattern 501` says so where a studio reads it.
+
+**`172-G1`, and it is a gap in this KB's own channel**: `legalize-kr/legalize-kr`, the mirror that
+serves this KB's Korean readings, returns **126 hits for `인공지능`** and **not one** is the AI Basic
+Act or its Decree — it carries adjacent statutes instead. Japan remains reachable in commentary and
+**unreachable in primary text**: no Japanese law-register mirror exists in this channel, a standing gap.
+
+**The engagement.** The ¶④(2) **internal-use exemption** is still the most commercially useful clause
+this KB has read, and `Pattern 501` now shows it shares its trigger with AGPL-3.0 §13 and with the
+Popost License §2a — **one tenancy decision clears three instruments**. Sell that boundary, and tell
+the client the 고시 can move without the Decree changing a word.
+
+### LATAM
+
+**LATAM has the most ENACTED sector-specific instruments of the four regions, and gained two this
+pass.** Brazil now carries **Decree 12,880/2026**, which imposes transparency, risk-assessment and
+safeguard duties on **conversational generative-AI services accessible to minors**, and **Superior
+Electoral Court Resolution 23,755/2026**, covering deepfakes and fabricated, manipulated or synthetic
+content in **electoral advertising** — enacted, in force, and narrow enough to build against. The
+comprehensive bill, **PL 2.338/2023**, passed the Senate and is **still awaiting the rapporteur's
+opinion in a Chamber special committee**, so Brazil's enacted instruments are the sectoral ones, not
+the framework.
+
+**Mexico has a SECOND instrument this KB did not hold.** Beyond the Federal Cinema and Audiovisual Law
+(published 2026-05-22, whose **Article 29** this KB read verbatim from two mirrors in pass 167),
+amendments to the **Federal Copyright Law (LFDA) and the Federal Labour Law (LFT) were published
+2026-05-14** — eight days earlier — described as Mexico's **first sector-specific AI regulation**,
+raising protection for the artistic sector and tightening contractual requirements. **Two instruments,
+eight days apart, both sectoral, both aimed at who performs rather than how output is labelled.** That
+is the inversion this KB recorded in pass 166 and it is now TWO instruments deep. Mexico still lacks a
+comprehensive AI law: 100+ bills since 2020, none advanced; President Sheinbaum announced an expert
+committee in September 2026.
+
+**Platform liability is the entertainment-adjacent axis.** The regional split is statutory in Brazil,
+sectoral in Mexico, case-law in Colombia and Chile — and in July 2026 the São Paulo Court of Appeals
+**raised damages against Facebook** over fake profiles carrying AI-manipulated intimate images, under
+Article 21 of the Internet Civil Act.
+
+**And LATAM remains last on one axis, said plainly.** Pass 167 measured **0 of 319** permissive
+localisation owners in LATAM against controls showing 272,989 GitHub users for `location:Brazil` and
+60,001 for Mexico — **a property of the population, not of the probe**. Nothing this pass measured
+changes it. **Argentina** has guild pressure and **no enacted instrument**; **Colombia** returned
+nothing. Both are written down by name, unchanged.
+
+**The engagement.** Compliance and provenance built **for** the region and **by** a team placed
+elsewhere — because the duties are enacted here and the permissive code is owned elsewhere. Brazil's
+two instruments are narrow and dated, which makes them the most buildable obligations in this KB.
+
+### Where the regions actually stand, per axis (`172-P8`, a TWELFTH pass)
+
+| axis | 1st | 2nd | 3rd | 4th |
+|---|---|---|---|---|
+| **enacted sector-specific instruments** | **LATAM** (Brazil ×2, Mexico ×2) | North America (3 states) | APAC (Korea, in force) | EMEA (one deadline, delegated duties) |
+| **primary text readable in this channel** | **APAC** (Act + Decree, 3 mirrors) + **LATAM** (Mexico Art. 29, 2 mirrors) | — | North America (SB 1050 **unreachable**, corpus gap named) | EMEA |
+| **measured adoption** | **APAC** (31.9 %, from 3.2 % in a year) | North America (≈300 Netflix titles, H1 2026) | EMEA (56.20 % J58–J60) | LATAM (no instrument-grade figure) |
+| **permissive code OWNERSHIP** | APAC (60 of 319) | EMEA (38) | North America (21) | **LATAM (0 of 319, controlled)** |
+| **method layer actually reachable** | EMEA | North America | LATAM | **APAC (고시 absent, `172-P4` refuted)** |
+
+**LATAM is not the thinnest region — it is first on enacted instruments and joint-first on primary-text
+readability, and last on code ownership.** Thinnest is said **per axis**, never as a global word
+(`167`'s correction), and this is the twelfth consecutive pass in which the global word would have been
+wrong.
+
+<!-- as-of-scope: END pass 172. -->
+
+## Pass 172 (2026-12-26) — cross-region reading: **the region with the best-drafted duty has the least readable method, and the region with no readable primary text has the most adoption to protect**
+
+Four passes have now ranked these regions on different axes and the ranking has inverted twice
+(`168`), flattened once (`167-P4`), and split per axis every time. Pass 172 adds the axis that matters
+most to a delivery team and it reorders everything: **can the obligation actually be complied with
+from what is readable?**
+
+- **APAC drafts best and is least complyable.** 제23조 ¶④ is the most precisely scoped duty in this
+  KB — three tiers, an artistic carve-out, an internal-use disapplication — and ¶④(3) sends the method
+  to a 고시 that **does not exist in this channel**, measured with six must-hit controls above zero.
+  A client can read its duty and cannot read how to discharge it.
+- **LATAM enacts most and owns least.** Four sectoral instruments across two countries, all narrow,
+  all dated, all buildable — and **0 of 319** permissive localisation owners, controlled against a
+  population of hundreds of thousands of GitHub users. **The obligations are here and the code is not**,
+  which is a delivery-model fact, not a maturity judgement.
+- **EMEA's duty has a better-resourced adversary than implementation.** The 2026-12-02 marking deadline
+  has passed; the plane's most-starred project is a **remover at 14.6× the reference implementation's
+  stars**, under Apache-2.0, pushed today. Marking alone is not a product here.
+- **North America has the adoption and not the text.** Roughly 300 Netflix titles touched generative-AI
+  workflows in H1 2026, three states have instruments, and the one operative in six days is
+  **unreachable** — with the cause named (a host that answers 000 for real and invented alike, and a
+  genuine session-law corpus holding zero files for 2026).
+
+**The cross-region rule this pass adds.** Three of the four regions' instruments — Korea ¶④(2),
+Brazil's Decree 12,880/2026 (scoped to services *accessible to minors*), and Mexico's Art. 29 (scoped
+to *who performs*) — are **scoped by the relationship to the audience, not by the technology**. Only
+EMEA's is scoped by the artefact. A studio that architects by tenancy and audience relationship
+(`Pattern 501`) satisfies three of four by construction; one that architects by labelling satisfies one.
+**That is the opposite of how the industry is currently building, and it is the fourth consecutive pass
+in which the regional reading contradicts the labelling consensus.**
+
+**Nomination for pass 173, from this file:** the Brazilian instruments are **enacted, dated and
+narrow** — the most buildable obligations in this KB — and **neither has been read as primary text**.
+Decree 12,880/2026 and TSE Resolution 23,755/2026 should be probed in `search/code` by decree number
+and by `Resolução nº 23.755`, with must-hit and must-miss controls, before anything in this file is
+built on the secondary summaries it currently rests on. **`168-R11` is the trap: do not probe by the
+headline noun.**

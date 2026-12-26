@@ -24309,3 +24309,101 @@ converts an absent fact into a false one.
    silent about the boundary, which is the part that decides whether a client may ship.
    ⚠️ But not every second file is this: a REUSE `LICENSES/` directory is a **reference shelf**
    (`167-R7`), and reading one as a grant would publish `kdenlive` and `krita` as MIT.
+
+## Pattern 501 — The single-tenancy boundary, which clears three unrelated instruments at once (supersedes nothing; composes with `Pattern 499`)
+
+**Who it is for.** Any engagement where the generative stage is built from open-source or
+source-available components *and* the client operates in Korea, the EU, or anywhere an AGPL-3.0
+component is in the stack. Which is most of them.
+
+**The finding it rests on.** Three instruments this KB has measured independently, in three
+different legal families, all turn on the same architectural line — **is this running for the
+operator's own organization, or is it serving outside parties?**
+
+| Instrument | Where the line sits | What falls away on the inside of it |
+|---|---|---|
+| **인공지능 기본법 시행령 제23조 ¶④(2)** (Korea, in force 2026-01-22, read verbatim from mirrors in pass 171) | "used only for the operator's internal business purposes" | **The ENTIRE transparency duty** — not a lighter version of it |
+| **AGPL-3.0 §13** (the network clause) | "modified version… interacting with users remotely through a computer network" | The obligation to offer Corresponding Source to remote users |
+| **Popost License §1 / §2a** ([PopostAI/popost](https://github.com/PopostAI/popost), `LICENSE` 3,132 B, verified 2026-12-26) | "the work of your own organization… a deployment for a single organization, operated by and for that organization" | The need for a **written commercial licence** — and note §2a binds **whether or not you charge** |
+
+**The recipe.**
+
+1. **Draw the tenancy boundary first, before choosing components.** One client organization, one
+   deployment, one set of credentials. The moment a second outside party gets its own workspace in
+   the same installation, all three obligations switch on together.
+2. **Put the generative stage inside it.** This is where the source-available components go:
+   `PopostAI/popost` for link→project remakes, any AGPL-3.0 engine, anything whose grant
+   distinguishes hosting from using.
+3. **Put the DISTRIBUTION stage outside it, built only from unconditioned permissive code.** This is
+   what the client's audience touches, so it must carry no grant condition at all:
+   [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) (Apache-2.0, 10,173 B) for
+   asset resolution, [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) (MIT OR
+   Apache-2.0, both files present) for signing on the way out,
+   [diffusionstudio/editor](https://github.com/diffusionstudio/editor) (MPL-2.0, 16,725 B) only if
+   you accept per-file publication on the files you change — which at this stage you usually should.
+4. **Wire them with a one-way asset handoff, never a shared process.** The generative stage writes
+   signed artefacts to a bucket; the distribution stage reads them. An in-process import of an
+   AGPL-3.0 or Popost-licensed module into the public-facing service collapses the boundary and
+   every exemption with it.
+5. **Write the boundary into the SOW, not just the diagram.** All three instruments are triggered by
+   *who is served*, which is a commercial fact a client can change without telling engineering. The
+   contract clause is the control; the architecture only makes the clause cheap to honour.
+
+**The falsifier, stated.** Korea's ¶④(3) lets the Minister of Science and ICT narrow or widen ¶④'s
+exemptions **by 고시**, outside the Decree. Pass 172 searched for one — by instrument number, by
+`시행령 제23조`, by `과학기술정보통신부고시`, with must-hit controls at **418 / 354,304 / 36 / 2,772 /
+994 / 796** and a must-miss at **0** — and **found none reachable in this channel**. What is
+reachable is the *delegation language itself* and teaching material about it, never an issued
+instrument. **So step 1's Korean leg stands on the Decree alone, and a studio relying on it must be
+told that the method layer can move without the Decree changing a word.**
+
+## Pattern 502 — The scope terminator, for any append-only catalogue that dates its own rows
+
+**Who it is for.** Any team inheriting or operating a knowledge base, catalogue, or asset register
+that (a) appends rather than rewrites, and (b) stamps sections with a verification date. This
+pattern came out of auditing *this* KB and the defect it names is in almost every such file.
+
+**The defect, measured here.** A dated claim — *"Every row below was verified on ⟨date⟩"* — has a
+beginning and **no end**. Pass 172 measured all 52 such claims in this KB's eight content files:
+
+- **39 of 52 reach past the end of their own `## ` section.** The widest owns **1,042 rows it never
+  spoke for**, the newest written **20.6 days** after the claim.
+- **100.0 %** of the rows that "postdate their nearest claim" are in that overreach, not inside any
+  claim's own section (**3,849 of 3,850**).
+- Asked the right question — *was the claim false on the day its own section was written?* — the
+  answer is **0 of 52**. The claims were true. Their **scope** is what is false.
+
+**Why re-dating cannot fix it.** A true date with an unbounded scope is still false about the rows it
+reaches, so correcting the date changes nothing. And the claims cannot simply be edited away:
+rewriting a dated historical section is rewriting history, which this KB forbids. **A terminator is
+the only remedy compatible with both constraints.**
+
+**The recipe.**
+
+1. **Emit the terminator with the claim, in the same write.** This pass's own sections are the
+   worked example — each opens with
+   `<!-- as-of-scope: BEGIN pass N. … This claim ENDS at the next '## ' heading and speaks for NO row
+   written after it. -->` and closes with `<!-- as-of-scope: END pass N. -->`.
+2. **Make the bound STRUCTURAL, not positional.** `171-D3` is the trap: "the preamble is the first 20
+   lines" is wrong for a file whose newest section is **prepended**. Two of this KB's eight files
+   prepend and six append, so position means opposite things in the two families. Bound by the next
+   `## ` heading, which is the section boundary in both orderings.
+3. **Date the ROW, never the file.** A census-dated column stamps every row with the day the gate
+   last ran and says nothing about a row written 40 passes ago. Pass 171 deleted three file-level
+   headers for exactly this reason and the repair moved its gate from 3 accusations to 0.
+4. **Use `git log --reverse -S⟨key⟩` as the age oracle, never `git blame`.** This is the expensive
+   half of the lesson. `blame` returns the **last edit** of a line, so **a row you CORRECTED is
+   indistinguishable from a row you INSERTED LATE**, and the audit charges the repair as the defect.
+   In this KB the single row a blame-based audit accuses is
+   [`ColinGPT9/clips-studio`](https://github.com/ColinGPT9/clips-studio) — blamed to the commit that
+   **fixed** its licence, created on the very day its section claims. Print a control pair: `-S` on a
+   real key returned 3 commits, on an invented key 0.
+5. **Annotate beside a false historical claim; never edit it.** Where a claim really was false when
+   written, add a dated note *next to* it. Editing it destroys the evidence that the KB corrected
+   itself, which is the only thing that makes the rest of its dates believable.
+
+**What it costs and what it buys.** Two HTML comments per section, and one audit script
+(`compose/code/p172-unterminated-claim/scope_audit.py`, which prints its controls and partitions
+each claim's reach into in-section and overreach). It buys the ability to answer a client's only
+real question about an inherited catalogue — **"as of when is this row true?"** — with a row-level
+answer instead of a file-level decoration.

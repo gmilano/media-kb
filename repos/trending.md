@@ -4,6 +4,81 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 172) — 🥇🥇🥇 **the three repos a 16-spelling sweep could not read were already catalogued HERE, one of them byte-exact 35 days on — and the defect was the BRANCH list, not the spelling list**
+
+Nomination 3 named three of the 50 most-cited repositories that returned **no grant file in 16
+spellings × 3 branches**, and predicted all three carry a grant the reader cannot see, ≥ 1 of them in
+a packaging manifest. Measured, it **splits three ways — and every one of the three was already
+correct in this KB's own prose**, which is the finding.
+
+| Repo | What the sweep said | What is actually there | What THIS KB already published |
+|---|---|---|---|
+| [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | no grant file, 16 spellings × 3 branches | **`Documents/LICENSE.txt`, 18,693 B**, opening `Bento4 --- Licensing ---` and *"Bento4 is available under two different licenses."* **No root `LICENSE*` exists at all** | `repos/foundations.md:984` — *"The text sits at **`Documents/LICENSE.txt` (18,693 B)**… GPL-2.0 with a paid commercial alternative"* — **byte-exact, 35 days before this pass re-read it** |
+| [pimcore/pimcore](https://github.com/pimcore/pimcore) | no grant file, 16 spellings × 3 branches | **`LICENSE.md`, 24,927 B — the Pimcore Open Core License (POCL)**, and `composer.json` declares `"license": "proprietary"`. Its default branch is **`2026.x`** | `verticals/solutions.md:1352` — *"**POCL — source-available, NOT open source** … Licence trap, and widely mis-stated"* — **already names the trap the roundups fall into** |
+| [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | no grant file, 16 spellings × 3 branches | `license.txt` is **76 B of POINTER** — *"Please see the documentation/licenses folder"* — and the grant is **`documentation/licenses/resourcespace.txt`, 1,982 B**: BSD-3-Clause **plus a fourth clause** forbidding the name "ResourceSpace" in derivatives | `verticals/solutions.md:2150` — *"**BSD-3-Clause + trademark clause**"*, and `agents/top.md:3620` already quotes the 76-byte pointer verbatim |
+
+**`172-R2` — the reader's BRANCH list was the defect, and no amount of spelling fixes it.**
+`pimcore/pimcore` names its default branch by **YEAR** (`2026.x`). A sweep hardcoding
+`master|main|develop` cannot see *any* file in that repository, so it reports the same
+"no grant file" for a 24,927 B licence as for a repository that has none. **`git ls-remote --symref
+HEAD` resolves it in one call and was never in the reader.** Two of the three misses are this, not
+`170-R9`.
+
+**`172-R3` — the KB's PROSE is a better licence oracle than the KB's CENSUS, and the census is what
+audits the prose.** All three answers were sitting in the files the sweep was built to check. The
+census reads files named `LICENSE*` on three guessed branches; the prose cells read
+`Documents/LICENSE.txt`, `documentation/licenses/resourcespace.txt` and branch `2026.x`. **A gate
+built on the census will keep re-discovering gaps the prose closed** — and will keep nominating them.
+This is the **FIFTH consecutive pass** in which a nomination aimed at a defect found the population
+clean (`166`, `167`, `169`, `171`, and now `172`), and the first in which the nomination's own three
+exemplars were *each* already right.
+
+**My own probe missed it too, in the same way.** My 20-spelling list had **no subdirectory**, so it
+found Bento4's `CMakeLists.txt` and not its grant. The KB's cell told me where to look.
+`172-P7` holds a **sixteenth** consecutive pass: the instrument broke, the KB was right.
+
+### Permissive repos verified by FILE this pass
+
+| Repo | Licence — from the FILE | Bytes | ★ | Verified | Why it is here |
+|---|---|---|---|---|---|
+| [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | **Apache-2.0** (title line present) | **10,173 B** | 355 | 2026-12-26 | The ASWF-adjacent interop layer between host applications and asset managers — the standard this KB's "there is no open broadcast MAM" gap would be built against. |
+| [dolag233/Serpent](https://github.com/dolag233/Serpent) | **MIT** (grant verb present, whitespace-normalised) | **1,077 B** | 840 | 2026-12-26 | Media asset management, pushed 2026-12-23, created 2026-07-12. Holder `Serpent contributors`. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** — *both files present*: `LICENSE-MIT` **1,083 B** (`© Copyright 2020 Adobe`) and `LICENSE-APACHE` **11,335 B** | — | 470 | 2026-12-26 | Re-verified. GitHub's badge says `NOASSERTION`; the **files** say dual permissive. `164-R7` stands: `NOASSERTION` is not a claim of non-permissiveness. |
+
+**`172-R4` — this KB's published Apache-2.0 byte span is violated in BOTH directions by repositories
+it itself catalogues.** The span published here is **11,298–11,925 B, 627 B wide, mode 11,357**.
+Measured this pass: `OpenAssetIO/OpenAssetIO` at **10,173 B** is **1,125 B BELOW the floor**, and
+this KB's own catalogued row `wiltodelta/remove-ai-watermarks` at **11,946 B** is **21 B ABOVE the
+ceiling**. The correct statement, which this KB also already publishes elsewhere, is that
+**Apache-2.0 has no canonical byte count at all** — and the range should never have been written as
+one. A byte test for Apache-2.0 is not a weak identity test; it is **not an identity test**.
+
+**`172-R5` — `148-R3` resolved for non-ASCII holders: the MIT byte formula counts the holder in
+BYTES, not characters.** `chengyi-ai/native-subtitle-quote-image` has holder `程意` — **2 characters,
+6 UTF-8 bytes**. File = **1,063 B**. Formula by bytes = 1,057 + 6 = **1,063 ✅ exact**; by characters
+= 1,059 ✗, short by 4. `dolag233/Serpent`, holder `Serpent contributors` (20 chars = 20 bytes),
+file = **1,077 B**, predicted **1,077 ✅**. **Both predictive, and the CJK holder is the first case
+that can tell the two readings apart** — every prior test used an ASCII holder, where bytes and
+characters are the same number. **New unusable token: `len(holder)` in characters.**
+
+### The provenance plane, re-measured — and the counterparty is better starred than the standard
+
+Searched `provenance C2PA in:name,description stars:>40`: **6 results, of which 4 are REMOVERS** —
+`wiltodelta/remove-ai-watermarks` (**Apache-2.0, 11,946 B, 6,866★**, pushed today),
+`ngmisl/C2PAremover` (**Unlicense**, 43★), `PyModel/watermark-remover` (MIT, 43★),
+`haidrrrry/claude-watermark-remover` (75★) — against 2 pieces of provenance tooling:
+`contentauth/c2pa-rs` (dual permissive, 470★) and `numbersprotocol/pyc2pa` (GPL-3.0, 45★,
+**no push since 2022-06-22**).
+
+**The most-starred project in this plane is a tool for defeating it, at 14.6× the stars of the
+reference implementation, under a MORE permissive licence than the implementation's badge admits to.**
+This KB already catalogues `remove-ai-watermarks` and had its bytes right (11,946 B) and its stars
+within 11 (6,855 → 6,866 over one pass). What is new is the **ratio**: a studio building to EMEA's
+2026-12-02 marking deadline, Korea's ¶② marking duty or Brazil's TSE deepfake resolution is building
+an obligation whose **open-source counterparty is the better-resourced half of its own plane.**
+That is a reason to sell *detection and attestation*, not *marking alone* — and it is measured, not
+argued.
+
 ## 2026-12-26 (pass 171) — 🥇🥇🥇 **the word "watermark" is absent from the Korean Enforcement Decree too, so it appears in NEITHER instrument — and the Decree exempts internal use from the whole transparency duty**
 
 Pass 170 read Article 31 of the Korean AI Basic Act verbatim and found **워터마크 = 0**, against

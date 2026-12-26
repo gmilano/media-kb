@@ -1,0 +1,29 @@
+— scope gate (pass 172): does a dated claim END where its own section ends? —
+  — controls —
+    files scanned                   : 8 (must be 8)
+    as-of claims found              : 52 (must be 52 — pass 171's count; a different number means the regex moved, not the KB)
+    known-positive: agents/top.md rows = 2251 (must be > 0)
+    must-miss: data rows matching the header regex = 0 (must be 0)
+    sanity: claims with a non-empty own section = 43 (0 would mean the '## ' bound is wrong)
+  — (A) SECTION-BOUNDED: was the claim FALSE ON THE DAY ITS OWN SECTION WAS WRITTEN? —
+    blame-accused       agents/top.md              claims '2026-11-26'  own-section rows=  10  postdating by BLAME=   1
+      ColinGPT9/clips-studio                         blame=2026-12-26  created=2026-11-26  -> FALSE ACCUSATION — row was CREATED on/before the claim and merely EDITED later
+    claims blame-accused within their own section : 1 of 52
+    claims UPHELD after the creation re-test      : 0 of 52   <- nomination 2's number
+  — (B) OVERREACH: rows the claim REACHES under 171's attribution but never spoke for —
+    OVERREACH  agents/top.md              claims '2026-12-05'  beyond-section rows= 1042  of which postdate it= 1042  widest gap=  20.6 d
+    OVERREACH  agents/trending.md         claims '2026-11-21'  beyond-section rows=  746  of which postdate it=  746  widest gap=  34.8 d
+    OVERREACH  repos/trending.md          claims '2026-11-26'  beyond-section rows=  429  of which postdate it=    1  widest gap=  29.8 d
+    OVERREACH  agents/top.md              claims '2026-11-27'  beyond-section rows=  378  of which postdate it=  291  widest gap=  28.5 d
+    OVERREACH  repos/trending.md          claims '2026-11-27'  beyond-section rows=  369  of which postdate it=    1  widest gap=  28.5 d
+    OVERREACH  repos/foundations.md       claims '2026-12-07'  beyond-section rows=  287  of which postdate it=  287  widest gap=  17.6 d
+    OVERREACH  verticals/solutions.md     claims '2026-11-27'  beyond-section rows=  281  of which postdate it=  223  widest gap=  11.6 d
+    OVERREACH  agents/top.md              claims '2026-11-26'  beyond-section rows=  243  of which postdate it=  176  widest gap=  29.5 d
+    claims that reach beyond their own section: 40 of 52
+    rows owned IN-SECTION  :   650   postdating their claim:     1
+    rows owned BY OVERREACH:  6569   postdating their claim:  3856
+    share of the 171 figure produced by OVERREACH rather than by the claims: 100.0 %
+    widest single span: agents/top.md '2026-12-05' owns 1042 rows it never spoke for, the newest 20.6 days after the claim
+SECTION-BOUNDED ACCUSATIONS, blame oracle       : 1
+SECTION-BOUNDED ACCUSATIONS, creation oracle    : 0   (nomination 2 predicted >= 5 of 47)
+OVERREACHING CLAIMS (this pass's question): 40

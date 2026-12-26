@@ -15708,3 +15708,61 @@ honest one. Added to the unusable-token list.
 infrastructure, zero media**. GitHub's `OR` does not bind to the `in:` qualifier the way the query
 reads, so the media terms stopped constraining anything. A bare-eye reading of the result list is the
 only thing that caught it.
+
+## Pass 172 (2026-12-26) — the UNTERMINATED-CLAIM plane: **the grant was in the repository all three times; the reader was looking on the wrong BRANCH**
+
+<!-- as-of-scope: BEGIN pass 172. Every row in this section was verified on 2026-12-26.
+     This claim ENDS at the next '## ' heading and speaks for NO row written after it (172-P2). -->
+
+Nomination 3 handed this pass three of the 50 most-cited repositories that a **16-spelling × 3-branch**
+reader had reported as carrying **no grant file**, and predicted the grants were hidden where the
+spelling list could not reach. One of the three is that. **Two of the three were missed because the
+reader guessed the BRANCH.**
+
+| Repo | Grant file, located and read | Bytes | Family | Verified | The mechanism that hid it |
+|---|---|---|---|---|---|
+| [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | **`Documents/LICENSE.txt`** — *"Bento4 is available under two different licenses"* | **18,693 B** | 🔴 **GPL-2.0-or-later OR paid commercial** | 2026-12-26 | **No root `LICENSE*` exists at any spelling.** The grant lives one directory down, and a reader that never descends reports absence. The repo's `README.md` says only *"dual-license model… find out more on the About Page"* — a pointer **off GitHub entirely**. |
+| [pimcore/pimcore](https://github.com/pimcore/pimcore) | **`LICENSE.md`** — Pimcore Open Core License (POCL), *"Last Update: June 2025"*; `composer.json` declares `"license": "proprietary"` | **24,927 B** | 🔴 **POCL — source-available, NOT open source** | 2026-12-26 | **Its default branch is `2026.x`.** `master`, `main` and `develop` all 404 for *every* path, so the reader reported "no grant file" for a 24,927 B licence. `git ls-remote --symref HEAD` resolves it in one call. |
+| [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | **`documentation/licenses/resourcespace.txt`**; root `license.txt` is **76 B of pointer prose** | **1,982 B** | ⚠️ **BSD-3-Clause + a FOURTH, trademark clause** | 2026-12-26 | Nomination 3's predicted class, confirmed: **both `composer.json` and `package.json` declare `"license": "documentation/licenses/resourcespace.txt"` — a PATH where SPDX expects an IDENTIFIER.** Any tool reading the manifest key gets a file path as a licence id. |
+
+**All three were already correct in this KB** — `repos/foundations.md:984` gave Bento4's path and
+**18,693 B exactly, 35 days before this pass re-read it**; `verticals/solutions.md:1352` already
+called Pimcore a *"licence trap, and widely mis-stated"*; `verticals/solutions.md:2150` already read
+ResourceSpace as *"BSD-3-Clause + trademark clause"*. **The sweep's zero was a statement about the
+sweep.** `171-R3`, reproduced one layer up.
+
+**What the ResourceSpace fourth clause actually costs a client.** Beyond BSD-3-Clause's three
+conditions it adds: *"Projects and products derived from this software may not use the registered
+trademark 'ResourceSpace', nor may 'ResourceSpace' appear in their name, without prior written
+permission from Montala Limited. You may indicate that your project or product incorporates
+ResourceSpace by using the phrase 'Powered by ResourceSpace'."* It is **permissive on the code and
+restrictive on the NAME** — a white-label DAM delivery is fine; calling the deliverable
+"ResourceSpace for ⟨client⟩" is not. Copyright is held jointly by **Oxfam GB, Montala Limited, WWF
+International** and six named individuals, 2006–2026.
+
+### Permissive foundations re-verified or newly verified by FILE
+
+| Repo | Licence, from the file | Bytes | ★ | Verified | Layer |
+|---|---|---|---|---|---|
+| [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | **Apache-2.0**, canonical title | **10,173 B** | 355 | 2026-12-26 | Host-application ↔ asset-manager interop. The substrate any open MAM would resolve against. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** — `LICENSE-MIT` 1,083 B (`© Copyright 2020 Adobe`) **and** `LICENSE-APACHE` 11,335 B, both present | 1,083 + 11,335 | 470 | 2026-12-26 | C2PA reference implementation. **Badge = `NOASSERTION`; files = dual permissive.** `164-R7` holds. |
+| [dolag233/Serpent](https://github.com/dolag233/Serpent) | **MIT**, grant verb present | **1,077 B** | 840 | 2026-12-26 | Media asset management. Created 2026-07-12. |
+| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | **Apache-2.0**, canonical title | **11,946 B** | 6,866 | 2026-12-26 | ⚠️ Catalogued as the **counterparty** to every marking duty in this KB, never as a build target. Re-verified: bytes unchanged, stars 6,855 → 6,866 over one pass. |
+| [ngmisl/C2PAremover](https://github.com/ngmisl/C2PAremover) | **Unlicense** (badge; file not read this pass — stated as unverified) | — | 43 | 2026-12-26 | ⚠️ Same class. Listed because **the Unlicense is the most permissive grant in the plane and it is on the removal side**, which is the measurement, not a recommendation. |
+
+**`172-R4` — the Apache-2.0 byte range this KB publishes is violated in BOTH directions by rows it
+itself holds.** Published: **11,298–11,925 B, 627 B wide, mode 11,357**. Measured this pass:
+**10,173 B** (OpenAssetIO, **−1,125 B** under the floor) and **11,946 B** (remove-ai-watermarks,
+**+21 B** over the ceiling — and that row was already in this KB at that byte count). The range
+describes the ten files it was built from and nothing else. This KB's other statement —
+*"Apache-2.0 has no canonical byte count at all"* — is the correct one, and the range should be read
+as refuted by its own catalogue.
+
+**`172-R5` — `148-R3` is a BYTE formula, not a character formula, and only a non-ASCII holder can
+tell.** `chengyi-ai/native-subtitle-quote-image`, holder `程意`: **2 characters, 6 UTF-8 bytes**;
+file **1,063 B**; `1,057 + 6 = 1,063` ✅, `1,057 + 2 = 1,059` ✗. `dolag233/Serpent`, holder
+`Serpent contributors` (20 chars = 20 bytes): file **1,077 B**, predicted **1,077** ✅. Two more
+predictive hits, and the first case in this KB's history where the two readings of `len(holder)`
+diverge. **Every earlier confirmation used an ASCII holder and could not have caught this.**
+
+<!-- as-of-scope: END pass 172. -->

@@ -14540,3 +14540,35 @@ here**. The accusation count that matters is the one that could have been non-ze
 | [opengateapp/opengate](https://github.com/opengateapp/opengate) | derivation from **CineSched 5.0, GPL-3.0** (scheduling cascade, strip palette, date shifting) and attribution to Inwood Park Productions' free tools. **A GPL-3.0 provenance chain stated in prose, not in the grant** — read it before vendoring |
 | [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | a **rename**: *"ClipForge (formerly 带货剪手 / daihuo-jianshou)"*, AGPL-3.0 restated in Chinese with the network-service clause spelled out |
 | [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox), [dream-num/openworkspace](https://github.com/dream-num/openworkspace), [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | standard Apache-2.0 attribution notices, no licence event |
+
+## Pass 172 (2026-12-26) — the UNTERMINATED-CLAIM plane: **three agents verified by file, one of them sold as open source by a directory named after the claim — and the first rows in this KB written with a SCOPE TERMINATOR**
+
+<!-- as-of-scope: BEGIN pass 172. Every row in this section was verified on 2026-12-26.
+     This claim ENDS at the next '## ' heading and speaks for NO row written after it.
+     172-P2: in an append-only file a dated claim with no terminator owns everything written
+     after it forever — 39 of this file family's 52 claims do, the widest owning 1,042 rows
+     it never spoke for. The terminator IS the remedy; a re-dating is not. -->
+
+| Agent | Repo | Licence — read from the FILE, never the badge | ★ | Verified | Owner region | What it is, and the commercial edge |
+|---|---|---|---|---|---|---|
+| Diffusion Studio Editor | [diffusionstudio/editor](https://github.com/diffusionstudio/editor) | **MPL-2.0** — file-verified `LICENSE`, 16,725 B, title `Mozilla Public License Version 2.0`; badge agrees | 3,711 | 2026-12-26 | UNPLACED-BY-PROBE (`167-R2`) | A programmable video editor built to be driven by agents rather than by a timeline UI. **MPL-2.0 is the class this KB's agent layer was missing**: copyleft is **per FILE**, so a studio may embed it inside proprietary code and owes publication only on the files it edits. Between MIT (owe nothing) and AGPL-3.0 (a hosted service reaches the whole work), this is the only grant that lets a client keep its own surrounding product closed while using an editor core honestly. |
+| Native-subtitle quote-image agent | [chengyi-ai/native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) | **MIT** — file-verified `LICENSE`, **1,063 B**, grant verb `to deal in the Software without restriction` present after whitespace-normalising (`167-R5`); holder `程意` | 3,064 | 2026-12-26 | UNPLACED-BY-PROBE | Produces subtitle quote-images by **locating the line, taking the exact frame, tiling and QC-ing each tile** — the subtitle text comes from the picture's own pixels, with no OCR re-draw. For a localisation or social-clip pipeline this is the step that stops a quote card from misquoting the show. |
+| Popost | [PopostAI/popost](https://github.com/PopostAI/popost) | 🔴 **BESPOKE — "Popost License", file-verified `LICENSE`, 3,132 B.** Apache-2.0 **plus additional terms that override it where they differ**. **NOT open source** (fails OSI #1 and #6) | 11,695 | 2026-12-26 | EMEA — CLIPCAT AI LTD | Turns a link from TikTok/Instagram/YouTube into an editable generative project. Created **2026-11-19, 37 days old**. **§2a withholds hosted/managed/SaaS serving and any multi-tenant install, whether or not you charge; §2b withholds supply for commercial gain; §1 requires forks to be non-commercial.** Usable for a client's **internal** tooling or a **single-organization** deployment; **unusable** as the engine of anything Globant would host for a client. |
+| OpenAssetIO | [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | **Apache-2.0** — file-verified `LICENSE`, **10,173 B**, canonical title line present | 355 | 2026-12-26 | UNPLACED-BY-PROBE | The interop layer between host applications and asset managers. Re-verified here because its **10,173 B is 1,125 B BELOW this KB's own published Apache-2.0 floor** (`172-R4`) — the row is right and the published range was wrong. |
+| Serpent | [dolag233/Serpent](https://github.com/dolag233/Serpent) | **MIT** — file-verified `LICENSE`, **1,077 B**; holder `Serpent contributors` (20 B) → `148-R3` predicts 1,057 + 20 = **1,077 ✅ exact** | 840 | 2026-12-26 | UNPLACED-BY-PROBE | Media asset management, created 2026-07-12, pushed 2026-12-23. One of very few permissive MAM candidates; see the standing gap note on broadcast MAM in `verticals/solutions.md`. |
+
+**The row that is a WARNING, not a recommendation.** `PopostAI/popost` is listed as open source by
+**`opensourcealternatives.to`** (at **157★**), by `aiagentsdirectory.com`, and on Product Hunt as
+"Open source Ai video agent". Measured: **11,695★**, and a bespoke licence. The string
+`Apache License, Version 2.0` is inside its **grant sentence**, so any classifier that decides a
+family by a MENTION (`165-R1`, `170-R2`) publishes it as permissive. This KB's symmetric gate reads
+the **title line**, which is `# Popost License`, and is therefore right about it.
+
+**What a studio does with the Popost boundary — and why it composes.** Its §1/§2a split is the
+**third instrument this KB has measured that turns on the same "inside your own organization"
+line**, after the Korean Enforcement Decree **¶④(2)** (which disapplies the *entire* transparency
+duty for internal business purposes) and the **AGPL-3.0 network clause**. One architectural decision
+— keep the generative stage inside the client's own tenancy and never multi-tenant it — clears all
+three at once. That is `Pattern 501`.
+
+<!-- as-of-scope: END pass 172. -->

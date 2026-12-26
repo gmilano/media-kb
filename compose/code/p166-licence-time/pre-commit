@@ -1,0 +1,22 @@
+#!/bin/bash
+# Pass 166 gates, as a pre-commit hook. Nomination 2 asked for the gate to be RUN, not shipped.
+#   install:  ln -sf ../../compose/code/p166-licence-time/pre-commit .git/hooks/pre-commit
+#
+# Two gates, two different questions:
+#   repo_gate.py   — INTERNAL consistency: do this KB's own rows contradict each other?
+#   oracle_gate.py — EXTERNAL truth: does a row contradict the licence FILE?
+# The second exists because the first cannot see a licence this KB states WRONGLY BUT
+# CONSISTENTLY in every row (thecont1/c2pa-viewer: Apache-2.0 in its only row, BUSL-1.1 in
+# its file). Both rebuild the census first (165-R9).
+root="$(git rev-parse --show-toplevel)"
+fail=0
+echo "— repair gate (internal consistency, 164-R2) —"
+python3 -I "$root/compose/code/p166-licence-time/repo_gate.py" "$root"   || fail=1
+echo "— oracle gate (external, licence FILE as oracle) —"
+python3 -I "$root/compose/code/p166-licence-time/oracle_gate.py" "$root" || fail=1
+if [ "$fail" != "0" ]; then
+  echo
+  echo "GATE FAILED — fix the licence cell IN PLACE (163-R6: a correction published as a new"
+  echo "row leaves the defective row live). Do not append a correction and commit anyway."
+  exit 1
+fi

@@ -14688,3 +14688,93 @@ that survives a container is provenance that works.
 * **`158-P11` CONFIRMED, seventh reproduction of `148-R4`.** `gh api repos/OWNER/NAME` refused
   **4 of 4** unattached repositories. `search/repositories`, `git ls-remote` and `git clone` work;
   `repos/…` and `contents` do not. The boundary is the **API surface**, not the repository.
+
+---
+
+## Pass 159 (2026-12-26) — the corpus layer, and the schema that is actually two schemas
+
+### 🥇🥇🥇 The finding that reshapes every generator built on this plane
+
+Implementing Regulation **(EU) 2024/2835** is described everywhere — including in four previous
+passes of this KB — as an **11-section machine-readable workbook**. Measured over all 85 filers in
+`krmayn/dsa-transparency-data`, it is **two schemas wearing one name**:
+
+| shape | sections | structure |
+|---|---|---|
+| **LONG** | 01, 07, 08, 09, 10, 11 | `Applicability · Service · Reporting period · Section · Indicator · Scope · **Value** · Contextual information` — one figure per row, keyed by indicator |
+| **WIDE** | 02, 03, 04, 05, 06 | one row per content **category**, then **many numeric columns**. There is **no `Value` column at all** |
+
+**This is not a cosmetic split.** A validator, a generator or a crosswalk keyed to the LONG shape
+reads the WIDE sections as entirely unpopulated. This pass's own v2 census did exactly that and
+reported sections 03–06 as **100 % blank across all 85 filers** — a claim refuted by `head -2` on
+one file, because Reddit's filing reports **13,630 notices** and **683,625 own-initiative
+terms-and-conditions measures**. 📌 **`159-R2`: "machine-readable template" names a file format,
+not a schema. Count the schemas before writing the reader.**
+
+The independent confirmation is in `johnou/dsa-transparency-report-generator` (MIT, 870 lines),
+found the same day: it carries **one `Processor` and one `TemplateRow` class per section** rather
+than one generic row writer — a working generator arrived at the same split from the other side.
+
+### The corpus, re-measured
+
+| Repo | Licence | Verified | What |
+|---|---|---|---|
+| [`krmayn/dsa-transparency-data`](https://github.com/krmayn/dsa-transparency-data) | 🔴 **no licence file** | `git ls-remote` ✅, 0★, pushed 2026-12-02 | 2,107 paths, 52 jurisdiction directories. `harmonised-reports/extracted/` holds **85 filers × 11 CSVs = 935 files, exactly rectangular** |
+
+**`159-P12` REFUTED: the "85 platforms" figure reproduces exactly.** Every one of the 85 has all
+11 sections; no filer has any other count. The number is a citable census of that snapshot.
+
+Retrieval cost, for whoever repeats this: `--filter=blob:none --no-checkout --depth 1` gives a
+**280 KB** metadata clone of a 560 MB repository; a cone sparse-checkout of `harmonised-reports`
+then costs **57 MB**. Cone mode handles **directories only** — a single top-level file such as
+`vlop-dsa.json` (18.4 MB) must come from `git cat-file -p HEAD:<path>`.
+
+### 🥇🥇 A blank is not a zero, and the Regulation never says which it is
+
+The template fixes the grid and **fixes no null convention**. Measured per filer across the four
+large WIDE sections:
+
+| convention | filers |
+|---|---|
+| explicit `0` only, never an all-blank row | **14** |
+| all-blank rows only, never an explicit zero | **35** |
+| **both conventions inside one filing** | **35** |
+
+7,150 all-zero rows against 18,672 all-blank rows. 📌 **`159-R3`: a blank cell in the EU harmonised
+workbook is ambiguous between "nothing happened" and "not answered", and 35 of 85 filers use both
+spellings in the same document.** Consequence: **the 83.4 % blank rate across applicable rows
+cannot be read as non-compliance**, and any regulator-facing product must present the two
+separately rather than summing them. This is the single most important constraint on a
+reconciliation product in this file.
+
+### Localisation is not normalised, and it broke the instrument four times
+
+The corpus README states that sections are "normalised to the canonical English section order
+regardless of the source format or sheet language". That is true of the **file order** and false of
+the **column headers**. For section 09 alone: **70 of 85** filers carry the English header, **4**
+French (`Applicabilité … Valeur`), **1** German (`Anwendbarkeit … Wert`), **1** Polish
+(`Zakres zastosowania … Wartość`), **1** lower-case snake_case, **6** blank, and **2** carry junk
+(`PRIVATE & CONFIDENTIAL` for `konami`, `NMDA` for `veepee`) **where the header should be**, with
+the real header on row 2 or row 3. The template's own placeholder period marker is localised too:
+`YYYY-MM-DD` / `JJJJ-MM-TT` / `AAAA-MM-JJ` / `RRRR-MM-DD`. 📌 **`159-R4`: "normalised" in a corpus
+README is a claim about one axis. Ask which one.**
+
+### 🔴 23 cells carry free text in a controlled-vocabulary field
+
+The `Applicability` column has a closed vocabulary (`All`, `Only for providers of hosting services…`,
+`Only for providers of online platforms`, `Only for VLOPs`, `Only for VLOPs and VLOSEs`). In 23
+cells across 7 filers it carries prose instead — `squareenix` writes
+`NOT APPLICABLE AS SQUARE ENIX (FFXIV) IS A HOSTING SERVICE` into the field whose job is to say
+exactly that in one of five fixed values, and `webde`, `xkom`, `veepee`, `depop`, `hostinger` and
+`just-eat-takeaway` do likewise. **The gate the whole template depends on is the field filers
+overwrite.**
+
+### Channel status, 17th pass
+
+* **`159-P10` CONFIRMED and `158-R2` reproduced exactly.** `curl -sI` returned
+  `HTTP/1.1 200 Connection Established` for **both** `afkzonagroup/rationale` **and** an invented
+  `afkzonagroup/this-repo-does-not-exist-p159`. The controlled `git ls-remote` pair discriminated
+  correctly — SHA for the real one, refusal for the invented one. **`curl` does not verify a URL
+  from here; it reports that the proxy accepted a connection.**
+* **`159-P11` CONFIRMED, eighth reproduction of `148-R4`.** `gh api repos/.../contents` refused both
+  unattached repositories while `git ls-remote`, `git clone` and `git cat-file` served them.

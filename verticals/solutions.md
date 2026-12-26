@@ -8122,3 +8122,85 @@ they would appeal**; the next annual filings are due **2026-06-30**; and IMDA's 
 assessment, covering the **five designated app distribution services**, issued **2026-10-24** for
 the period 2025-04-01 → 2025-12-31. **Two APAC regulators have now acted against named companies,
 and neither action is mirrored in any repository this KB can reach.**
+
+---
+
+## Pass 159 (2026-12-26) — the filing layer as a vertical, measured against its own applicability rule
+
+### 🥇🥇🥇 Pass 158's headline measured the applicability rule, not the filer
+
+Pass 158 read `LINE`'s EU workbook — 6 of 11 sections at 0 bytes, including **08 automated means**
+and **09 human resources** — and concluded *the emptiness is the filer's*, on the ground that six
+peer filers populate 08 and 09 in the same batch. **The template itself refutes the framing.**
+Section 09 carries **1,023 Applicability cells and 1,023 of them read `Only for VLOPs`**; section 10
+reads `Only for VLOPs and VLOSEs` throughout. The 85-filer harmonised corpus is the **non-VLOP**
+population. A section those filers are told not to fill is not evidence about them.
+
+📌 **`159-R5`: an emptiness ranking computed without the instrument's own applicability column
+ranks the applicability column.** Section-level, sections 09 (87.1 %) and 10 (85.9 %) look like the
+two great failures of the regime. Both are **lawfully blank for almost every filer in the corpus**.
+
+### 🥇🥇 Gated properly, the picture inverts — and it names companies
+
+Scored only on rows the template marks `Only for VLOPs`, and only against the **five filers in this
+corpus that appear on the Commission's designation list** (`vlop-dsa.json`):
+
+| | §08 automated means | §09 human resources | §10 AMAR | §11 qualitative |
+|---|---|---|---|---|
+| **LinkedIn** | **180/192** ✅ | **27/27** ✅ | **28/28** ✅ | **5/5** ✅ |
+| **Pinterest** | 0/15 🔴 | **25/25** ✅ | **28/28** ✅ | **5/5** ✅ |
+| **Wikipedia** (Wikimedia Foundation) | 0/15 🔴 | **16/16** ✅ | **28/28** ✅ | **5/5** ✅ |
+| **Reddit** (Reddit Netherlands B.V.) | 0/15 🔴 | **0/6** 🔴 | **0/4** 🔴 | **5/5** ✅ |
+| **Roblox** (Roblox Corporation) | 0/15 🔴 | **0/6** 🔴 | **0/4** 🔴 | **0/5** 🔴 |
+
+**Four of five designated VLOPs supply nothing in the automated-means limb. Roblox supplies
+nothing in any of the four. Reddit supplies nothing in three of four.** LinkedIn is the only filer
+in the corpus that answers all four, and it is the one whose product *is* an identity graph.
+
+This is a materially stronger statement than "a template does not produce figures", and it is the
+commercial one: **the gap is not spread across 85 filers, it is concentrated in a handful of named,
+designated parties, on the limb that is about AI.**
+
+### The honest emptiness ranking, applicability-gated and shape-aware
+
+Rows marked `All` only — the rows every filer owes regardless of designation:
+
+| rank | section | blank rate | applicable rows |
+|---|---|---|---|
+| 1 | 04 notices | 100.0 % | 91 ⚠️ |
+| 2 | 03 member-state orders | 86.8 % | 118,737 |
+| 3 | 05 own-initiative illegal | 71.7 % | 8,298 |
+| 4 | 06 own-initiative T&C | 65.2 % | 10,529 |
+| 5 | 08 automated means | 45.9 % | 883 |
+| 6 | 07 appeals and recidivism | 14.3 % | 84 |
+| 7 | 01 report identification | 4.4 % | 432 |
+| 8 | 11 qualitative | 3.0 % | 596 |
+| — | 02, 09, 10 | **no row marked `All`** | applicability-restricted throughout |
+
+⚠️ **Read row 1 with its denominator.** Section 04's population lives under the
+`Only for providers of hosting services` gate (**2,780 of 8,585 supplied**); the 91 rows marked
+`All` are a residue, and a 100 % rate on 91 rows is not comparable to one on 118,737. 📌 **`159-R6`:
+publish the denominator beside every rate, or the smallest bucket becomes the headline.**
+
+Per applicability class across the whole corpus: `ALL` 23,225/139,650 supplied (16.6 %),
+`HOSTING` 2,888/8,970 (32.2 %), `PLATFORM` 993/3,977 (25.0 %), `VLOP_ONLY` 769/4,200 (18.3 %).
+**No class clears one third.** With `159-R3` (a blank is not a zero) this is a *measurement*
+problem before it is a *compliance* problem — which is precisely what makes it sellable as
+engineering rather than as enforcement.
+
+### Platforms to build on, this plane
+
+| Platform | Licence | Role |
+|---|---|---|
+| [johnou/dsa-transparency-report-generator](https://github.com/johnou/dsa-transparency-report-generator) | MIT | The Annex I **workbook writer**. Vendors the Commission's own 11 part-templates; MySQL → CSV |
+| [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | Apache-2.0 | The **per-decision** statement-of-reasons submitter — the limb the workbook has no column for |
+| [bytepotato-ug/eu-dsa](https://github.com/bytepotato-ug/eu-dsa) | MIT | Node.js toolkit spanning both |
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | GPL-2.0 | The Commission's own receiving platform — the conformance reference, **not** a component to ship |
+
+### APAC regulators keep acting, and still nothing is mirrored in code
+
+Unchanged from pass 158 and re-stated because it is the gap that matters: Japan's 勧告 of
+2026-07-24, Singapore's IMDA warnings to TikTok and X, and Taiwan's Art. 42 DNS suspensions are
+**three enforcement actions by three APAC regulators against named companies**, and this pass adds
+the measurement that **none of them can be joined to the companies' own filings** (see
+`intel/market.md`, APAC). `159-G4` carries.

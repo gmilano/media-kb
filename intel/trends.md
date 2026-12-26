@@ -20662,3 +20662,221 @@ into `Trend 671`.
    identity (`Pattern 414`), `content credentials` as a census query, `c2pa` sorted by stars
    (**generalised by `158-R4` to ANY stars-ordered census**), `search/repositories` as an
    organisation census.
+
+---
+
+## Trend 679 (`#526`) — 🥇🥇🥇 **The EU's "11-section machine-readable template" is two schemas, and the reader that assumes one reports a compliant filing as 100 % blank**
+
+Measured over all **85 filers × 11 sections = 935 CSVs**. Sections **01, 07, 08, 09, 10, 11** are a
+LONG indicator/scope form with a single `Value` column. Sections **02, 03, 04, 05, 06** are a WIDE
+category grid with **no `Value` column at all**. This pass's own v2 census keyed on `Value` and
+reported sections 03–06 as **100 % blank across every filer** — refuted by `head -2` on one file:
+Reddit reports **13,630 notices** and **683,625 own-initiative terms-and-conditions measures**.
+Independent confirmation from the other side: `johnou/dsa-transparency-report-generator` (MIT, 870
+lines) ships **one `Processor` and one `TemplateRow` class per section**, not one generic writer.
+📌 **`159-R2`: "machine-readable template" names a file format, not a schema. Count the schemas
+before writing the reader.**
+
+## Trend 680 (`#527`) — 🥇🥇🥇 **The generator sealed as non-existent for five passes is MIT, 870 lines, zero stars — and the reason it was missed is not the reason pass 158 gave**
+
+[`johnou/dsa-transparency-report-generator`](https://github.com/johnou/dsa-transparency-report-generator)
+— **MIT (`LICENSE` 1,066 B, grant verb present after whitespace normalisation), 0★, pushed
+2025-04-25** — generates the **annual Annex I harmonised report**. It vendors the Commission's own
+**Annex I CSV templates for all 11 parts** plus the Annex II filling-in instructions PDF, reads
+MySQL and writes the workbook through `jackson-dataformat-csv`. It has existed since April 2025,
+through five passes that sealed "0 generators, 0 schemas".
+
+`158-R4` blamed stars-ordered censuses. **Measured, in a controlled pair at equal `per_page`:** on
+the single query whose `total_count` (592) exceeds `per_page`, **7 of 10** relevance rows were
+absent from the stars-ordered window; on the 5-, 6- and 8-row totals, **0 rows** were cut.
+`DSA transparency report` has `total_count` **5** — **ordering cannot cut a 5-row total**.
+📌 **`159-R1`: the census never queried the plane's own noun phrase. Five passes of `c2pa`,
+`content credentials` and `statement of reasons`, and never the five words on the tin.** `158-R4`
+survives with its scope corrected: **it bites only when `total_count > per_page`.**
+
+## Trend 681 (`#528`) — 🥇🥇🥇 **Pass 158's triple-gold headline measured the template's applicability column, not the filer**
+
+`Trend 671` read `LINE`'s 6-of-11 empty sections as the filer's choice. Section **09** carries
+**1,023 `Applicability` cells and 1,023 of them read `Only for VLOPs`**; section **10** reads
+`Only for VLOPs and VLOSEs` throughout; **this corpus is the non-VLOP population**. The two sections
+that top the raw emptiness ranking (09 at 87.1 %, 10 at 85.9 %) are **the two the instrument marks
+inapplicable to almost every filer in it**. 📌 **`159-R5`: an emptiness ranking computed without the
+instrument's own applicability column ranks the applicability column.**
+
+Gated properly — `Only for VLOPs` rows, scored only against the five filers on the Commission's
+designation list — the finding gets **smaller, harder and name-bearing**: **four of five designated
+VLOPs (Pinterest, Wikipedia, Reddit, Roblox) supply nothing in the automated-means limb; Roblox
+supplies nothing in any of the four VLOP-gated sections; Reddit supplies nothing in three of four.**
+LinkedIn alone answers all four. **The addressable problem is five companies, not eighty-five.**
+
+## Trend 682 (`#529`) — 🥇🥇 **The mandated template fixes the grid and fixes no null convention, so 83.4 % blank cannot be read as non-compliance**
+
+Per filer, over the four large WIDE sections: **14** filers use an explicit `0` and never an
+all-blank row; **35** use all-blank rows and never an explicit zero; **35 use both conventions
+inside one filing**. 7,150 all-zero rows against 18,672 all-blank rows. 📌 **`159-R3`: a blank cell
+in the EU harmonised workbook is ambiguous between "nothing happened" and "not answered", and
+Implementing Regulation (EU) 2024/2835 does not say which.** Consequence for every product on this
+plane: the two must be presented separately, never summed — and the headline 16.6 % supply rate on
+`All`-marked rows is a **measurement** statement before it is a compliance one.
+
+## Trend 683 (`#530`) — 🥇🥇 **33 of Japan's 42 leaves map onto the EU's 11 sections, and 8 of the 9 that do not are one family the EU files elsewhere**
+
+Built with **no word matching** (`147-R4`): every pair names the EU table number and the Japanese
+leaf key, asserted against `compose/code/p155-article28/schema_art28.py` at `v2026`.
+**`159-P1b` REFUTED under both readings — 33/42 (78.6 %) generous, 22/42 (52.4 %) strict**, against
+a sealed prediction of fewer than 21. The densest correspondence is **EU 08 ↔ six Japanese
+AI-assisted-measure leaves**: both instruments ask the same two questions — how many measures were
+machine-made, and how many of those were overturned on appeal.
+
+The **9 unmapped leaves are 8/9 one family**: Articles 25 and 27 **sender notification** — telling
+the person who posted, and the reason for not telling them. The EU owes that duty too, under DSA
+Art. 17, but files it **per decision** to the Commission's Transparency Database rather than as an
+annual aggregate. **That is exactly what `afkzonagroup/rationale` (Apache-2.0) generates.**
+📌 **EU workbook + `rationale` ⇒ 41 of Japan's 42 leaves.** The two regimes this KB has treated as
+incomparable for five passes nearly compose, and one data model can serve Brussels and Tokyo.
+
+## Trend 684 (`#531`) — 🔴 **Five instrument defects, all localisation, all inflating POPULATED — and three landed in the oracle**
+
+`159-P9` predicted two defects with one in an oracle, and is scored **REFUTED by overshoot**,
+because understating is the dangerous direction. D1: `rows[0]` taken as the header — `konami` ships
+`PRIVATE & CONFIDENTIAL` as row 1 and `veepee` ships `NMDA`, with the real header on row 2/3. D2: a
+column literally named `value` — **15 of 85 filers localise the header** (`Valeur`, `Wert`,
+`Wartość`, snake_case, 6 blank, 2 junk), so v1 fell back to joining every cell and scored any row
+with a localised label as populated. D3: an English-only placeholder token — the template's own
+blank-period marker is localised (`YYYY-MM-DD` / `JJJJ-MM-TT` / `AAAA-MM-JJ` / `RRRR-MM-DD`). D4:
+Polish `nd` (*nie dotyczy*) scored as a supplied figure. D5: **one schema assumed where there are
+two**.
+
+**Net effect of D1–D4: v1 reported 11 filers populating section 09. The answer is 3.** Net effect
+of D5 is `Trend 679`. 📌 **`159-R4`: "normalised" in a corpus README is a claim about one axis —
+here the file order, not the column headers. Ask which one.** And 📌 **`159-R6`: publish the
+denominator beside every rate** — section 04 shows 100 % blank on **91** `All`-marked rows while its
+real population sits under the hosting gate at 2,780/8,585, and the smallest bucket would otherwise
+have become the headline.
+
+## Pass 159 scorecard
+
+**4 HIT · 5 REFUTED · 3 PARTIAL.** `159-P0` (both clauses), `159-P5a` (with its mechanism
+corrected), `159-P6`, `159-P8`, `159-P10` (17th pass) and `159-P11` (8th reproduction) hold;
+`159-P1`, `159-P1b`, `159-P4`, `159-P5` and `159-P9` are refuted; `159-P1a`, `159-P2`, `159-P3` and
+`159-P7` are partial. **Sixth consecutive pass of this KB in which the refuted lines produce the
+headlines.** Full scoring in `compose/predictions_pass159_scored.md`.
+
+The most instructive line is `159-P1a`. It asked whether ≥ 20 % of filers leave section 08 or 09
+empty; the answer is **87.1 %**, and the answer is **worthless**, because the template says the
+section does not apply to them. 📌 **A falsifier must be able to fail for the right reason. This one
+could only pass.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`159-G1` — North America returned NO new in-force AI-media instrument this pass.** Written down,
+  not omitted (`151-R9`). Searched: adoption, regulation and players for the region; what came back
+  was outlook and survey material plus state-level voice-clone and guild-contract provisions.
+* **`159-G2` — whether Peru's Law 31814 regulation (in effect January 2026) carries a
+  content-labelling duty was NOT READ.** This is why `159-P7` is PARTIAL rather than HIT.
+  "No instrument in force" and "the decisive provision unread" are different claims.
+* **`159-G3` — `158-G5` is still open and now has a named blocker:** `LINE`'s five populated
+  sections cannot be validated against (EU) 2024/2835 by this KB's existing validator, because
+  sections 02–06 carry no `Value` column and the validator keys on one (`159-R2`).
+* **`159-G4` — not one of the three APAC enforcement actions is mirrored in any repository**, and
+  this pass adds that **none can be joined to the enforced party's own filing** (`159-P4`).
+* **`159-G5` — the per-filing deficiency-density question (`159-P3`) was not computed.** The corpus
+  work consumed the window. Carried to pass 160 unchanged, not quietly dropped.
+* **Carried, unresolved:** `158-G1` (指針 **NOT PROBED**, distinct from probed-and-empty),
+  `158-G3` (41 directories still unprobed), `158-G6`, `157-G4`/`156-G1` (3-vs-5 contradiction),
+  `154-G3`, `154-G4` (`tdhd` untested, 7th pass), `153-G2`, **`151-G1` — no agent decides, 12th
+  pass**, `151-G4`, `142-G7` (**PL 2338/2023, 19 passes** — floor vote deferred to February 2027),
+  `141-G3` (**20 passes**), `131-G1`, **eur-lex (51st pass)**. **`G66-7` remains DISCHARGED.**
+
+## Nominations for pass 160 (media reads its own first)
+
+1. 🥇🥇🥇 **SCORE THE FIVE DESIGNATED VLOPs AGAINST THE FULL GATED SCHEMA AND PRICE THE GAP.** This
+   pass found that four of five supply nothing in the automated-means limb. That is the first
+   finding on this plane with **named parties, a named limb and a legal duty behind it**.
+   **Prediction to seal: across all 11 sections, applicability-gated, the five designated VLOPs
+   divide into exactly two populations — one that answers every gated row and one that answers
+   almost none — with no filer in between.** Falsifier: a continuum, which would make LinkedIn's
+   completeness a matter of degree rather than of posture. Every input is in
+   `compose/code/p159-leafmap/section_census_v3.json`; **re-fetch anyway (`158-P0`, `159-P0`)**.
+2. 🥇🥇 **BUILD THE NULL/ZERO SEPARATOR AND RUN IT OVER THE 85.** `159-R3` is the hardest constraint
+   on this plane and nothing consumes it yet. **Prediction to seal: for at least 10 of the 35
+   both-convention filers, the zero/blank choice correlates with the SECTION rather than with the
+   row — i.e. a filer is consistent within a table and inconsistent across tables.** If it holds,
+   the separator is per-table and cheap; if not, it is per-cell and needs the filer's own schema.
+3. 🥇 **CLOSE `159-G2` — READ PERU'S 31814 REGULATION.** One targeted read decides whether `159-P7`
+   has held for three passes or has been wrong for three. **Prediction to seal: the regulation
+   carries a transparency or disclosure obligation but NOT a synthetic-media labelling duty**, which
+   is the reading that keeps `159-P7` alive. Cheap, decisive, and it is the only gap this pass
+   created rather than inherited.
+4. 🟡 **VALIDATE THE 85 AGAINST `johnou/…`'s VENDORED ANNEX I TEMPLATES.** The Commission's own
+   11 part-templates are now local, under MIT, inside a working generator. **Prediction to seal: at
+   least 10 of the 85 filers' CSVs disagree with the vendored template on COLUMN COUNT or column
+   order in at least one section** — the first conformance test on this plane that needs no
+   regulator and no network.
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, an eighth pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH. Nothing was pushed upstream, no issue was filed, and this pass again
+   declines to report to the Commission or to 総務省 — now while holding a measured demonstration
+   that four of five designated VLOPs leave the AI limb of the EU template blank, and that the
+   template's two emptiest sections are the two it marks inapplicable. **Left for a human.**
+   `p151_diagnostic_1site.patch` remains **unsent**.
+6. **Unusable-token list — this pass's additions first:** 🥇 **an emptiness ranking computed without
+   the instrument's applicability column** (`159-R5`); 🥇 **"machine-readable template" read as one
+   schema** (`159-R2` — it is two, and the reader that assumes one reports a compliant filing as
+   100 % blank); 🥇 **a blank cell read as a zero** (`159-R3` — 35 of 85 filers use both spellings in
+   one document); 🥇 **a rate published without its denominator** (`159-R6` — 100 % on 91 rows beside
+   86.8 % on 118,737); 🥇 **"normalised" in a corpus README** (`159-R4` — it was the file order, not
+   the headers; 15 of 85 filers localise them); 🥇 **a plane sealed empty without querying its own
+   noun phrase** (`159-R1` — five passes, and the repository's name was the query); plus all
+   carried: `curl -sI`'s 200 as verification (`158-R2`, **reproduced exactly this pass on a
+   controlled real/invented pair**), a `search/repositories` 422 as evidence of non-existence
+   (`158-R1`), a stars-ordered census as coverage (`158-R4`, **scope corrected by `159-R1`: it bites
+   only when `total_count > per_page`**), the FIRST licence file as identity when the second is
+   DATED (`158-R3`), a mandated template as a remedy for missing figures (`158-R5`), a nomination's
+   claim about what is on disk (`158-P0`, **reproduced in both clauses**), a report-level control arm
+   for a filing keyed to no instrument (`158-R7`), a multi-term query plus two qualifiers
+   (`158-D3`), a gap scoped to one jurisdiction published as a global one (`157-R2`), a bare
+   document number as a search token (`157-R1`), `gh api .../contents` as a retrieval channel
+   (`157-R3`, **eighth reproduction**), a validator check that tests ASSERTION as if it tested
+   COMPLIANCE (`157-R4`), a VVR band as an accuracy figure (`157-R5`), `pdftotext` without `-layout`
+   (`157-R6`), "the report cites the item" as "the report satisfies the item" (`157-R7`), a census
+   offset measured on one query applied to another (`156-R1`), a `search/code` total as a constant
+   (`156-R2`), a hand-computed literal as the sole oracle (`156-R3`), a statutory period rule tested
+   only against its own statute's periods (`156-R4`), "no penalties attached" said of an Act rather
+   than a provision (`156-R5`), a repository licence as the gate on non-copyrightable material
+   (`156-R6`), a 様式 as a serialisation (`156-R7`, **reconfirmed a fourth time: the EU 様式 is
+   machine-readable, is TWO schemas, and still has no null convention**), a nomination whose
+   falsifier lies outside the pass window (`156-R8`), an expectation in a test as verified behaviour
+   (`156-R9`), a statutory item COUNT without its revision (`155-R1`), an item ORDINAL as an
+   identifier (`155-R2`), an Act as the specification of a duty it delegates (`155-R3`), a 区分
+   obligation read at ITEM level (`155-R4`), infrastructure fitness as SCHEMA fitness (`155-R5`),
+   `composer.json` as a licence (`155-R6`), the AMERICAN spelling alone as a licence probe
+   (`155-R7`), "unpublished" as the status of an instrument under consultation (`155-R8`), a 403 and
+   an NXDOMAIN as the same limit (`155-R9`), a control that re-derives the instrument's own formula
+   (`155-R10`), a decoded-frame hash as a conformance oracle (`154-R1`), an `ffmpeg -ss` seek test as
+   an index oracle (`154-R2`), "patch every offset box" as advice (`154-R3`), an `stco` existence
+   check as a propagator gate (`154-R4`), a licence FILE as identity when there are two (`154-R5`),
+   "the binary is absent" as "unobtainable" (`154-R6`), a 403 as evidence of absence (`154-R7`), a
+   statute ARTICLE number as a guide to which duty it contains (`154-R8`), a rider word as a rider
+   screen (`152-R2`), this KB's own prior recommendation as a verified architecture (`152-R1`,
+   **held an EIGHTH pass**), a reference reader as a conformance oracle, `search/code` totals as
+   counts (`152-R3`), a statute's own website as a channel, a specification's silence as its
+   requirement (`151-R1`), a line number from a previous pass as a site (`151-R3`), a format gate
+   measured in one direction (`151-R4`), a registry's membership as an index (`151-R6`), "not
+   probed" and "probed and refused" as the same entry (`151-R9`, **honoured: `158-G1` is NOT PROBED,
+   `159-G2` is NOT READ, and both are distinguished from probed-and-empty**), a packager's default
+   as an industry default (`150-P1`), licence permissiveness as a proxy for conformance (`150-R2`),
+   a census scoped to "AI regulation" as coverage of a labelling duty (`150-R4`), a prior pass's
+   "installed in this environment" (`149-R1`), a census excluding the reference implementation
+   (`149-R4`), a licence byte count as an identity test (`148-R3`, **honoured: every licence this
+   pass was read by GRANT VERB after whitespace normalisation, never by byte count**), `gh api
+   repos/...` outside the attached set (`148-R4`), `git ls-remote` as proof of a current owner/name
+   (`147-R3`), a case-insensitive substring grep for `c2pa`/`aigc` (`147-R4`, **honoured: the
+   crosswalk names table numbers and leaf keys, never matched titles on words**), a verbatim
+   quotation without repository, commit and path (`147-R5`), `ffmpeg` in a provenance pipeline
+   without a post-step re-read, a matching LINE as evidence of what code does (`Trend 560`), a
+   two-valued PRESENT/ABSENT verdict (**this pass needed FIVE states and a sixth structural axis**),
+   a secondary roundup's stars or licence (**unusable a FOURTEENTH time: one roundup this pass put
+   `goose`, `CrewAI` and `Semantic Kernel` under MIT and Dify under Apache-2.0 without qualification,
+   and none of it was used**), `標識` alone, the first licence filename as identity (`Pattern 414`),
+   `content credentials` as a census query, `c2pa` sorted by stars, `search/repositories` as an
+   organisation census.

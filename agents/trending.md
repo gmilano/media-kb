@@ -9,6 +9,78 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 159) — 🥇🥇🥇 **the applicability column settles it: pass 158's headline measured the template's own gating, and gated properly the gap is four of five designated VLOPs leaving the AI limb blank**
+
+**The plane.** Nomination 1 asked for the emptiness ranking across all 85 EU harmonised filers and
+the crosswalk onto Japan's 42 Article 28 leaves. Both were produced. **Both contradict the pass that
+nominated them.**
+
+🥇🥇🥇 **`159-P1` REFUTED, and `Trend 671` is withdrawn as framed.** Pass 158 read `LINE`'s 6-of-11
+empty sections as the filer's choice, on the ground that six peers populate sections 08 and 09.
+Measured across the corpus: section **09 carries 1,023 `Applicability` cells and 1,023 of them read
+`Only for VLOPs`**; section **10** reads `Only for VLOPs and VLOSEs` throughout; **this corpus is the
+non-VLOP population**. The two sections topping the raw emptiness ranking (09 at 87.1 %, 10 at
+85.9 %) are **the two the instrument marks inapplicable to nearly every filer in it**. And section
+**08 is not second-emptiest on any measure** — 4th section-level at 4.7 %, 5th applicability-gated at
+45.9 %. 📌 **`159-R5`: an emptiness ranking computed without the instrument's own applicability
+column ranks the applicability column.**
+
+🥇🥇 **Gated properly, the finding gets smaller, harder and name-bearing.** Scored only on
+`Only for VLOPs` rows and only against the five filers on the Commission's designation list:
+
+| | §08 automated means | §09 human resources | §10 AMAR | §11 qualitative |
+|---|---|---|---|---|
+| **LinkedIn** | **180/192** ✅ | **27/27** ✅ | **28/28** ✅ | **5/5** ✅ |
+| **Pinterest** | 0/15 🔴 | **25/25** ✅ | **28/28** ✅ | **5/5** ✅ |
+| **Wikipedia** | 0/15 🔴 | **16/16** ✅ | **28/28** ✅ | **5/5** ✅ |
+| **Reddit** | 0/15 🔴 | **0/6** 🔴 | **0/4** 🔴 | **5/5** ✅ |
+| **Roblox** | 0/15 🔴 | **0/6** 🔴 | **0/4** 🔴 | **0/5** 🔴 |
+
+**Four of five designated VLOPs supply nothing in the automated-means limb. Roblox supplies nothing
+in any of the four. Reddit supplies nothing in three of four.** LinkedIn alone answers all four.
+**The addressable problem is five companies, not eighty-five** — and it sits on the limb that is
+about AI.
+
+🥇🥇 **`159-P1b` REFUTED under both readings: 33 of Japan's 42 leaves map onto the EU's 11 sections**
+(78.6 % generous, 52.4 % strict, against a sealed prediction of fewer than 21). Built with **no word
+matching** (`147-R4`): every pair names the EU table number and the Japanese leaf key, asserted in
+code against `schema_art28.py` at `v2026`. The densest correspondence is **EU 08 ↔ six Japanese
+AI-assisted-measure leaves** — both instruments ask how many measures were machine-made and how many
+were overturned. **The 9 unmapped leaves are 8/9 one family**: Art. 25/27 sender notification, which
+the EU owes under DSA Art. 17 but files **per decision** to the Transparency Database.
+📌 **EU workbook + `afkzonagroup/rationale` (Apache-2.0) ⇒ 41 of Japan's 42 leaves.**
+
+🔴 **`159-P9` REFUTED by overshoot — five instrument defects, all localisation, three in the oracle.**
+D1 `rows[0]` as header (`konami` ships `PRIVATE & CONFIDENTIAL` as row 1, `veepee` ships `NMDA`);
+D2 a column literally named `value` (**15 of 85 filers localise the header**: `Valeur`, `Wert`,
+`Wartość`, snake_case, 6 blank, 2 junk); D3 an English-only placeholder token (the template's own
+marker is localised: `JJJJ-MM-TT`, `AAAA-MM-JJ`, `RRRR-MM-DD`); D4 Polish `nd` scored as a figure;
+D5 **one schema assumed where there are two**. **Net effect of D1–D4: v1 reported 11 filers
+populating section 09. The answer is 3.** Scored REFUTED because it predicted two and understating is
+the dangerous direction.
+
+🔴 **`159-P4` REFUTED — Taiwan's registry cannot be joined to any filing.** Nomination 4 called the
+Art. 42 DNS-suspension registry *the only machine-readable enforcement output on this plane*.
+`category`: 16 government labels against **zero** on the platform side. `period`: the registry is a
+rolling monthly feed over **2025-12…2026-05**; the Google/TikTok/LINE filings are annual over
+**2023-06…2025-09** — **the windows do not overlap by a single month**. `domain` has no counterpart.
+📌 **The best-instrumented enforcement regime on this plane still cannot be reconciled with the
+parties it enforces against, and the obstacle is period granularity, not secrecy.**
+
+🟡 **`159-P1a`, the most instructive line of the pass.** It asked whether ≥ 20 % of filers leave 08
+or 09 empty; the answer is **87.1 %** and the answer is **worthless**, because the template says the
+section does not apply to them. 📌 **A falsifier must be able to fail for the right reason. This one
+could only pass.**
+
+**Scorecard: 4 HIT · 5 REFUTED · 3 PARTIAL.** Sixth consecutive pass of this KB in which the refuted
+lines produce the headlines. `159-P10` holds a **17th** pass with `158-R2` reproduced exactly —
+`curl -sI` returned `200 Connection Established` for **both** a real repository and an invented one,
+while the controlled `git ls-remote` pair discriminated correctly. `159-P11` holds an **8th**
+reproduction. Gaps: `159-G1` North America returned **no new in-force instrument** and it is written
+down; `159-G2` **Peru's Law 31814 labelling question NOT READ**, which is why `159-P7` is PARTIAL;
+`159-G5` deficiency density **not computed** and carried, not dropped. Instruments in
+`compose/code/p159-leafmap/`; full scoring in `compose/predictions_pass159_scored.md`.
+
 ## 2026-12-26 (pass 158) — 🥇🥇🥇 **the same filer, measured in both jurisdictions: LY Corporation leaves 6 of 11 sections EMPTY in the EU's mandated machine-readable template and 29 of 42 leaves unsupplied in Japan, so a template does not produce the figures — it makes their absence countable**
 
 **The plane.** Pass 157 recovered three real Article 28 filings and transcribed one. This pass

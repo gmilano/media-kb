@@ -32761,3 +32761,122 @@ into Brazil now as readiness; sell it into EMEA and APAC as compliance.**
    machine-readable by default** — every other region's enforcement action (Japan's 勧告,
    Singapore's warnings to TikTok and X) is mirrored nowhere and had to be read from press
    coverage. If enforcement data can be joined to filing data anywhere, Taiwan is where.
+
+---
+
+## Opportunities by region — pass 159 (2026-12-26): the CORPUS plane, **the first plane in this KB where the mandated template is measured against its own applicability rule across every filer, and the emptiness that four passes sold as non-compliance turns out to be the instrument answering correctly**
+
+> Scope note, stated before the regional cuts because it bounds all four: the measurement below is
+> over **85 non-VLOP filers × 11 sections = 935 CSVs**, the entire `harmonised-reports/extracted`
+> set of `krmayn/dsa-transparency-data` at its 2026-12-02 snapshot. It is a census of that corpus,
+> **not** of the EU register. Five of the 85 appear on the Commission's designation list and are
+> scored separately.
+
+### North America
+
+🔴 **`159-G1` — NO new in-force AI-media instrument was found this pass, and that is written down
+rather than omitted** (`151-R9`, `157-R2`). The regional literature is outlook and survey material:
+Akamai's *State of AI in Media 2026* reports that adoption is settled and **business value is not**;
+Forrester finds North American M&E still largely in early experimentation. Chambers' 2026 guide
+records protections against unauthorised AI voice clones for musicians and guild-contract labour
+terms — **state and contractual instruments, not a federal reporting duty**. No North American
+analogue to the EU workbook or Japan's Article 28 exists to file against.
+
+**The opportunity here is therefore inbound, not domestic.** The regulated artefact a US-domiciled
+platform owes is the **EU** workbook and, where designated, the EU VLOP limbs — and the measurement
+of this pass applies directly: **four of the five designated VLOPs in the corpus leave the
+automated-means limb entirely blank.** Three of those five (Reddit, Pinterest, Roblox) are
+US-headquartered. That is a named, specific, US-client engagement with a European deliverable, and
+it does not depend on any American instrument appearing.
+
+### EMEA
+
+The region owns the instrument and this pass quantifies what the instrument does and does not do.
+**(EU) 2024/2835 is two schemas, not one** (`159-R2`); **it fixes no null convention** (`159-R3`);
+**its two emptiest sections are the two it marks inapplicable** (`159-R5`); and **23 cells across 7
+filers carry prose in the controlled-vocabulary `Applicability` field** that the whole gate depends
+on. Regulatory motion continues around it: the European Parliament adopted its **AI Act Omnibus**
+position **569–45**, with delayed application dates for high-risk systems and a compliance deadline
+for AI-generated content; **Art. 50 transparency applies from 2026-08-02**; the EBU held its AI
+Forum on **2026-03-25**; the DPP's *European Media Trends 2026*, from 28 participating media
+organisations, finds digital sovereignty entering business-resilience planning. In MENA, Deloitte
+reports **96 % AI adoption across media and telecoms, ranging 75 % (UAE) to 35 % (Lebanon)** — a
+40-point spread inside one region, which is the strongest argument in this file against treating
+EMEA as one market.
+
+**The opportunity is the reader, not the writer.** Anyone consuming these 85 workbooks — a
+regulator, a researcher, an advertiser doing diligence — needs exactly the five corrections this
+pass paid for. **That is a product with a measured specification and no incumbent.**
+
+### APAC
+
+The region supplies the duty, the enforcement, and now the proof that enforcement **cannot be
+reconciled with self-report**. Japan's Article 28 (42 leaves, 勧告 of 2026-07-24), Singapore's IMDA
+warnings to TikTok and X, Taiwan's Art. 42 DNS-suspension registry as government open data. Latham
+& Watkins (September 2026) groups the region into binding risk-based frameworks (**South Korea,
+Vietnam**) and targeted rules (**China**), and records significant acceleration over the preceding
+twelve months.
+
+🔴 **`159-P4` REFUTED, and this is the regional headline.** Nomination 4 called Taiwan's registry
+*the only machine-readable enforcement output on this plane* and predicted a join to at least one
+platform's own filing. **There is no shared key.** `category`: 16 government labels
+(金融保險, 假交友網站, 釣魚網站 …) against **zero** on the platform side — the filings carry no
+category at all. `period`: the registry is a **rolling monthly feed covering 2025-12…2026-05**; the
+Google, TikTok and LINE fraud-prevention filings are **annual, covering 2023-06…2025-09**. **The
+two windows do not overlap by a single month.** `domain` has no counterpart to join to, because no
+filing names a domain. 📌 **The best-instrumented enforcement regime on this plane still cannot be
+reconciled with the parties it enforces against, and the obstacle is not secrecy — it is period
+granularity and a missing category key.** Anyone promising a regulator a reconciliation should read
+this first.
+
+**And the crosswalk closes the region's build question.** 33 of Japan's 42 Article 28 leaves map
+onto the EU's 11 sections; **8 of the 9 that do not are one family** — Art. 25/27 sender
+notification. The EU owes that duty too and files it **per decision** to the Transparency Database.
+**EU workbook + `afkzonagroup/rationale` (Apache-2.0) ⇒ 41 of 42 Japanese leaves.**
+
+### LATAM
+
+🟡 **`159-P7` holds for a third pass with a new caveat, and the caveat is honest.** No LATAM country
+other than Brazil has a binding **synthetic-media labelling** instrument in force. But the region
+moved on the general plane: **Peru's risk-based regulation of Law No. 31814 took effect in January
+2026** — the furthest-advanced regime in the region — and **Mexico's copyright and labour
+amendments passed both chambers in April 2026 and await publication in the DOF**. Brazil's **PL
+2338/2023 floor vote is deferred to February 2027** (19th pass of that gap). Infrastructure moved
+too: **LatAm-GPT**, led by Chile's **CENIA** with institutions across eight countries, is positioned
+as regional foundational infrastructure. Baker McKenzie records deepfakes, synthetic media and
+identity fraud becoming enforcement priorities; Aspen Digital's January 2026 report urges
+collaboration on attribution and licensing frameworks.
+
+🔴 **`159-G2`, stated as a gap rather than resolved by inference:** whether Peru's Law 31814
+regulation carries a **content-labelling duty** was not read this pass. The prediction is scored
+PARTIAL and not HIT for that reason. **"No instrument in force" and "the decisive provision
+unread" are not the same claim** (`151-R9`), and this KB has been burned by collapsing them.
+
+**The opportunity is the same product with a different buyer.** No LATAM filer appears in the
+85-filer corpus and no LATAM instrument demands a workbook — but LATAM-domiciled media groups with
+EU audiences owe the EU one, and the region's own direction of travel (Peru in force, Mexico
+pending gazette, Brazil at a floor vote) points at a duty arriving before a tool does.
+
+## Pass 159 (2026-12-26) — cross-region reading: **the emptiness four passes sold as non-compliance is mostly the instrument answering correctly, and what remains is concentrated in five named companies**
+
+1. **One correction travels across all four regions.** 87.1 % of filers leave section 09 blank;
+   **1,023 of its 1,023 applicability cells say `Only for VLOPs`**. The headline statistic of pass
+   158 was a property of the template's gating, not of any region's filers. **Every regional claim
+   on this plane must be re-derived from applicability-gated rows**, and this file does that above.
+2. **What survives the gating is smaller, harder and name-bearing.** Four of five designated VLOPs in
+   the corpus supply **nothing** in the automated-means limb; Roblox supplies nothing in any of the
+   four VLOP-gated sections. **The addressable problem is five companies, not eighty-five.**
+3. **The measurement problem precedes the compliance problem, in every region.** A blank is not a
+   zero (`159-R3`, 35 of 85 filers use both conventions in one document); the denominator decides
+   the ranking (`159-R6`); the template is two schemas (`159-R2`); 15 of 85 filers localise the
+   header the reader keys on (`159-R4`). **No regulator, in any region, can currently compute a
+   comparable figure from these filings — and that, not a generator, is the product.**
+4. **The two regimes that looked furthest apart are the two that nearly compose.** EU 11 sections ↔
+   Japan 42 leaves: **33 map; 8 of the remaining 9 are sender-notification**, which the EU files
+   per-decision and `rationale` already generates. **One engagement can serve Brussels and Tokyo
+   from the same data model** — the first time this KB can say that about any two jurisdictions.
+5. **Nomination stated here because it is a regional claim:** North America is the only region on
+   this plane with **no instrument of its own and the most exposed filers** — three of the five
+   designated VLOPs measured here are US-headquartered. **The region most often described as
+   "behind on AI regulation" is the region whose companies carry the most unanswered regulatory
+   questions, and they are answerable only in Brussels.** That inversion is worth a pass of its own.

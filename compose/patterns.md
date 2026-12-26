@@ -22799,3 +22799,152 @@ real behaviour **manufactures false positives**.
 
 **The one-line rule:** *existence comes from `git ls-remote`, content from `git clone`/`cat-file`,
 metadata from `search/repositories` — and nothing comes from `curl`.*
+
+---
+
+## Pattern 462 — The dual-jurisdiction transparency-report generator (EU workbook + Japan Art. 28 from one data model)
+
+**Why:** measured this pass, **33 of Japan's 42 Article 28 leaves map onto the EU's 11 harmonised
+sections**, and **8 of the 9 that do not are one family** — Art. 25/27 sender notification — which
+the EU owes under DSA Art. 17 and files *per decision* rather than annually. So one moderation
+data model can serve both regulators, provided the per-decision limb is wired as a second output
+rather than a column.
+
+```
+          [ moderation event store ]           ← the client's own system
+                      │
+        ┌─────────────┴──────────────┐
+        │                            │
+[annual aggregator]          [per-decision emitter]
+        │                            │
+        ▼                            ▼
+johnou/dsa-transparency-       afkzonagroup/rationale
+report-generator  (MIT)        (Apache-2.0)
+  ↳ Annex I 11-part CSV          ↳ DSA Art. 17 statement of reasons
+    (vendors the Commission's      → Commission Transparency Database
+     own part-templates)
+        │
+        ├──→ EU filing  (11 sections, (EU) 2024/2835)
+        └──→ JP mapping (33 of 42 leaves)  ──┐
+                                             ├──→ Japan Art. 28 filing
+   rationale's per-decision records ─────────┘    (8 more leaves: Art. 25/27)
+   aggregated annually                             41 of 42 covered
+```
+
+**Wiring, concretely.** `johnou/dsa-transparency-report-generator` reads a MySQL source and emits
+the Annex I parts through `jackson-dataformat-csv`; its `src/main/resources/` already holds
+`4_EN_Annex_I__Templates_for_Transparency_Reports_CSV_Part_1_summary.csv` through `Part_11`, so the
+column contract is vendored and does not need fetching. Map each of its 11 `Processor` classes to
+the leaf keys in `compose/code/p159-leafmap/crosswalk.json`; feed `rationale`'s submission queue from
+the same event store and aggregate its records annually to fill the Art. 25/27 family.
+
+**The one leaf neither covers** is `art26p4_materials_publication_method` — how the provider
+publishes its criteria materials. It is a prose answer, not a figure. Say so rather than generating it.
+
+⚠️ **Do not key the generator to the corpus's section names.** The corpus normalises part 1 to
+`report_identification`; the Commission's own vendored template calls it **`summary`**. A generator
+keyed to one naming breaks on the other, and both are "the official names".
+
+## Pattern 463 — The five-state section reader (never ship a byte count as a population metric)
+
+**Why:** `158-R5` was earned with one `wc -c`. Eighty-five of them is eighty-five chances to call a
+header-only CSV populated. This pass needed **five states and a sixth structural axis**, and
+discovered the axis only because one number looked wrong.
+
+```
+for each (filer, section):
+   file absent?                                      → ABSENT
+   0 bytes?                                          → ZERO_BYTES
+   header found but no data rows?                    → HEADER_ONLY
+   data rows, but ZERO supplied values?              → TEMPLATE_ONLY   ← the state everyone misses
+   ≥1 supplied value?                                → POPULATED
+and ORTHOGONALLY:
+   does this section have a `Value` column at all?   → LONG vs WIDE    ← the axis everyone misses
+```
+
+`TEMPLATE_ONLY` exists because **(EU) 2024/2835's blank workbook ships pre-filled placeholder
+rows** — a localised period marker (`YYYY-MM-DD` / `JJJJ-MM-TT` / `AAAA-MM-JJ` / `RRRR-MM-DD`) and
+empty values. A filer who touched nothing still ships a 5,457-byte file with 35 data rows.
+
+**Reference implementation:** `compose/code/p159-leafmap/census_sections_v3.py`. Its two predecessors
+are kept **unchanged and runnable** in the same directory as control arms — v1 reported 11 filers
+populating section 09 where the answer is 3, and v2 reported sections 03–06 as 100 % blank across
+all 85 filers. **Keeping the broken versions runnable is the pattern, not an accident:** the only
+way to state an instrument's error direction is to still be able to run the error.
+
+## Pattern 464 — Applicability-gated scoring (score the party against the rows that bind it)
+
+**Why:** 📌 `159-R5`. The two sections that top the raw emptiness ranking are the two the template
+marks inapplicable to almost every filer in the corpus. An ungated ranking ranks the gate.
+
+```
+1. read the instrument's OWN applicability field        (EU: `Applicability`, 5 closed values)
+2. read the party's DESIGNATION from the regulator       (EU: vlop-dsa.json, Commission list)
+3. score ONLY rows whose applicability covers the party
+4. report four classes separately, never pooled:
+      obliged + supplied    → compliant
+      obliged + blank       → the finding
+      not obliged + blank   → the instrument working
+      not obliged + supplied→ over-reporting (worth knowing; 1 filer did it on §10)
+5. publish the DENOMINATOR beside every rate            (159-R6)
+```
+
+**Gate hazards measured here, all of which break step 1:** the applicability value is **localised**
+(`Nur für VLOPs`, `Uniquement pour les fournisseurs d…`, `Wyłącznie w przypadku bardzo dużych…`) and
+often **truncated**, so match by prefix, not equality; **23 cells across 7 filers carry prose** in
+the field (`squareenix`: `NOT APPLICABLE AS SQUARE ENIX (FFXIV) IS A HOSTING SERVICE`); and the
+designation map must be **hand-written per filer**, never inferred by substring — `147-R4` bans
+substring matching as evidence, and `linkedin` sits at `microsoft/linkedin` in the same corpus.
+
+**What it buys.** Ungated: "87 % of filers leave the human-resources section empty" — true, useless.
+Gated: **"four of five designated VLOPs supply nothing in the automated-means limb, and Roblox
+supplies nothing in any of the four VLOP-gated sections"** — five named parties, one named limb,
+one legal duty. The second sentence is the engagement.
+
+## Pattern 465 — The null/zero separator (the hardest constraint on any filing-reconciliation product)
+
+**Why:** 📌 `159-R3`. Implementing Regulation (EU) 2024/2835 fixes the grid and fixes **no null
+convention**. Measured: **14** filers use an explicit `0` only, **35** use blank only, and **35 use
+both inside one document** — 7,150 all-zero rows against 18,672 all-blank rows.
+
+```
+per cell, emit a THREE-valued result, never a number:
+   "0"          → ZERO        (the filer asserts nothing happened)
+   ""           → UNKNOWN     (the filer asserts nothing at all)
+   value        → FIGURE
+then, per (filer, section), derive the filer's LOCAL convention:
+   zeros present, blanks absent  → blanks in THIS table are probably UNKNOWN
+   blanks present, zeros absent  → blanks in THIS table may be ZERO — unresolvable alone
+   both present                  → blanks are UNKNOWN; the filer distinguishes them deliberately
+never SUM across the three. A total that adds UNKNOWN to ZERO is a fabricated figure.
+```
+
+**Where this bites commercially:** every dashboard, benchmark or league table built on these
+filings is currently summing the two. The 16.6 % supply rate over `All`-marked rows is a
+**measurement** statement, not a compliance statement, and the client who ships it as the latter
+will be corrected by the first filer who reads it. **Sell the separator before selling the
+dashboard.** Reference: `compose/code/p159-leafmap/zero_vs_blank.py`.
+
+## Pattern 466 — Probing a plane for emptiness (the census that does not lie about zero)
+
+**Why:** this KB sealed "0 generators" for five consecutive passes while an MIT Annex I generator
+sat in the index, and `158-R4`'s diagnosis of the cause was wrong.
+
+```
+1. query the plane's OWN NOUN PHRASE, verbatim          ← 159-R1, the step that was missing
+2. run UNORDERED (relevance), not sorted by stars
+3. read total_count FIRST:
+      total_count <= per_page  → ordering cannot cut anything; read every row
+      total_count >  per_page  → ordering cuts; 7 of 10 rows were cut at 592 this pass
+4. verify every candidate by CLONE, not by API:
+      existence  → git ls-remote        (controlled against an invented name)
+      content    → git clone / cat-file
+      licence    → read the FILE, match the GRANT VERB after `tr -s '[:space:]' ' '`
+      never      → curl -sI  (returned 200 for an invented repository this pass)
+5. name the NEAR-MISSES you reject and why
+```
+
+Step 5 is not politeness. `AnonRish/transparency-report-schema` (MIT, 0★) matched every census term
+and is about **frontier-AI-company** reports, not the DSA. **An unnamed near-miss is
+indistinguishable from an unsearched gap** — and the whole cost of `159-R1` was six years of
+"0 results" that nobody could tell from "0 queries".

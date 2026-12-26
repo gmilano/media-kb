@@ -10,6 +10,92 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 159) — 🥇🥇🥇 **the infrastructure finding: the ANNUAL report generator sealed as non-existent for five passes is MIT, 870 lines, zero stars — and it vendors the Commission's own Annex I templates**
+
+> This file tracks **infrastructure and platform** repos; `agents/trending.md` carries the same
+> pass's agent-side and regulatory findings.
+
+🥇🥇🥇 **`159-P5` REFUTED at its fifth pass.**
+[`johnou/dsa-transparency-report-generator`](https://github.com/johnou/dsa-transparency-report-generator)
+— **MIT (`LICENSE` 1,066 B, grant verb present after `tr -s '[:space:]' ' '`), 0★, pushed
+2025-04-25** — generates the **annual Annex I harmonised transparency report**. 870 lines of Java by
+Sulake, a regulated platform operator. It vendors **the Commission's own Annex I CSV templates for
+all eleven parts** (`4_EN_Annex_I__Templates_for_Transparency_Reports_CSV_Part_1_summary.csv` …
+`Part_11_qualitative.csv`) plus the **Annex II filling-in instructions PDF**, reads a MySQL source
+and writes the workbook through `jackson-dataformat-csv`. Pass 158 narrowed its claim to *"no
+generator exists for an annual platform transparency REPORT"* after `rationale` refuted the broader
+one. **That narrowed claim is now dead too, and the repository predates all five passes that sealed
+it.**
+
+Also verified this pass, same channel: [`bytepotato-ug/eu-dsa`](https://github.com/bytepotato-ug/eu-dsa)
+(**MIT**, 1,056 B, 0★, 2026-10-18, 217 files, TypeScript strict, on npm — statement-of-reasons
+submission *and* transparency reporting) and
+[`krmayn/transparency-api-cli`](https://github.com/krmayn/transparency-api-cli) (**Apache-2.0** —
+`LICENSE` 10,783 B, MIT grant verb **absent**, `NOTICE` present — 0★, 2026-07-18, Go, 107 files).
+[`brave/transparency-report-generator`](https://github.com/brave/transparency-report-generator) is
+real (7★, 2026-12-12) and **MPL-2.0** — file-level copyleft, the only non-permissive row.
+
+🥇 **And the reason five passes missed it is NOT `158-R4`.** Measured in a controlled pair at equal
+`per_page`: on the one query whose `total_count` (592) exceeds `per_page`, **7 of 10** relevance rows
+were absent from the stars-ordered window; on the 5-, 6- and 8-row totals, **0** were cut.
+`DSA transparency report` has `total_count` **5** — **ordering cannot cut a five-row total.**
+📌 **`159-R1`: the census never queried the plane's own noun phrase.** Five passes of `c2pa`,
+`content credentials`, `transparency database` and `statement of reasons`, and never the five words
+on the tin. `158-R4` survives with its scope corrected: **stars-ordering blinds a census only when
+`total_count > per_page`.**
+
+### 🥇🥇🥇 The template is two schemas, and the reader that assumes one reports a compliant filing as 100 % blank
+
+Measured over **85 filers × 11 sections = 935 CSVs**, the entire `harmonised-reports/extracted` set:
+
+| shape | sections | structure |
+|---|---|---|
+| **LONG** | 01, 07, 08, 09, 10, 11 | `Applicability · Service · Reporting period · Section · Indicator · Scope · **Value** · Contextual information` |
+| **WIDE** | 02, 03, 04, 05, 06 | one row per content **category**, then many numeric columns — **no `Value` column at all** |
+
+This pass's own v2 census keyed on `Value` and reported sections 03–06 as **100 % blank across every
+filer**, a claim refuted by `head -2` on one file: Reddit's filing carries **13,630 notices** and
+**683,625 own-initiative terms-and-conditions measures**. **Had it been published it would have been
+this pass's `158-R5`.** Independent confirmation from the other side: the MIT generator above ships
+**one `Processor` and one `TemplateRow` class per section**, not one generic row writer — a working
+implementation reached the same split from the opposite direction. 📌 **`159-R2`: "machine-readable
+template" names a file format, not a schema.**
+
+### 🥇🥇 A blank is not a zero, and the Regulation does not say which it is
+
+| convention, over the four large WIDE sections | filers |
+|---|---|
+| explicit `0` only, never an all-blank row | **14** |
+| all-blank rows only, never an explicit zero | **35** |
+| **both conventions inside one filing** | **35** |
+
+7,150 all-zero rows against 18,672 all-blank rows. 📌 **`159-R3`:** the 83.4 % blank rate over
+`All`-marked rows — and the 16.6 % supply rate across the corpus — **cannot be read as
+non-compliance**. Separator built at `compose/code/p159-leafmap/zero_vs_blank.py`.
+
+### The corpus, re-measured, and the retrieval cost
+
+[`krmayn/dsa-transparency-data`](https://github.com/krmayn/dsa-transparency-data) — 🔴 **no licence
+file**, 0★, pushed 2026-12-02, 2,107 paths, 52 jurisdiction directories. **`159-P12` REFUTED: the
+corpus is exactly rectangular** — 85 filers, all 11 sections, no filer with any other count, so "85
+platforms" is a citable census of that snapshot. Retrieval for whoever repeats it:
+`--filter=blob:none --no-checkout --depth 1` gives a **280 KB** metadata clone of a 560 MB
+repository; a cone sparse-checkout of `harmonised-reports` costs **57 MB**; and **cone mode handles
+directories only**, so a top-level file such as `vlop-dsa.json` (18.4 MB) must come from
+`git cat-file -p HEAD:<path>`. 📌 **`159-R4`: the corpus README's "normalised … regardless of source
+language" is true of the file ORDER and false of the column HEADERS** — 15 of 85 filers localise them.
+
+### Channel status
+
+* **`159-P10` CONFIRMED, 17th pass, `158-R2` reproduced exactly.** `curl -sI` returned
+  `HTTP/1.1 200 Connection Established` for **both** `afkzonagroup/rationale` **and** an invented
+  `afkzonagroup/this-repo-does-not-exist-p159`; the controlled `git ls-remote` pair returned a SHA
+  for the real one and a refusal for the invented one.
+* **`159-P11` CONFIRMED, 8th reproduction of `148-R4`.** `gh api repos/.../contents` refused both
+  unattached repositories while `git ls-remote`, `git clone` and `git cat-file` served them.
+* **Reference table unchanged:** existence from `git ls-remote`, content from `git clone` /
+  `cat-file`, metadata from `search/repositories` — **and nothing from `curl`.**
+
 ## 2026-12-26 (pass 158) — 🥇🥇🥇 **the infrastructure finding: the generator this KB sealed as non-existent four passes running is Apache-2.0, 1,709 lines, and has ZERO stars — and the corpus holds 85 platforms filing the EU's 11-section machine-readable workbook**
 
 > This file tracks **infrastructure and platform** repos; `agents/trending.md` carries the same

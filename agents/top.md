@@ -13622,3 +13622,51 @@ sentence that died is the one this KB actually published: *no generator exists f
 Every row above pass 158 in this file stands as verified on its own pass. Star counts are
 point-in-time; the three repositories re-measured this pass are re-measured above and not edited
 in place.
+
+---
+
+## Pass 159 (2026-12-26) — the annual-report generator this KB sealed as non-existent for five passes
+
+**Every row below was verified on 2026-12-26** by the channel this KB has established as the only
+working one: existence by `git ls-remote`, metadata by `gh api search/repositories`, and **licence
+by cloning the repository and reading the file** — matched after `tr -s '[:space:]' ' '`, because
+the GitHub MIT template breaks the grant verb across a line at column 76 and a line-wise `grep`
+returns 0 on genuine MIT (that defect was measured in a sibling KB and is honoured here).
+`gh api repos/.../contents` is refused for every unattached repository (8th reproduction of
+`148-R4`), and **`curl -sI` returned `200 Connection Established` for an invented repository name**
+in a controlled pair this pass, so no row here is verified by `curl`.
+
+| Repo | Licence | ★ | Last push | What it is |
+|---|---|---|---|---|
+| [johnou/dsa-transparency-report-generator](https://github.com/johnou/dsa-transparency-report-generator) | **MIT** — `LICENSE` 1,066 B, grant verb present | 0★ | 2025-04-25 | 🥇🥇🥇 **The annual Annex I generator.** 870 lines of Java by Sulake (a regulated platform operator). Vendors the Commission's **own Annex I CSV templates for all 11 parts** plus the Annex II filling-in instructions PDF, reads a MySQL source, writes the workbook via `jackson-dataformat-csv`. One `Processor` **and** one `TemplateRow` class **per section** |
+| [bytepotato-ug/eu-dsa](https://github.com/bytepotato-ug/eu-dsa) | **MIT** — `LICENSE` 1,056 B, grant verb present | 0★ | 2026-10-18 | EU DSA compliance toolkit for Node.js: statement-of-reasons submission and transparency reporting. 217 files, TypeScript strict, published to npm, CI green |
+| [krmayn/transparency-api-cli](https://github.com/krmayn/transparency-api-cli) | **Apache-2.0** — `LICENSE` 10,783 B, MIT grant verb **absent**, `NOTICE` present | 0★ | 2026-07-18 | Go CLI against the DSA VLOP Transparency / transparency-report API. 107 files |
+| [brave/transparency-report-generator](https://github.com/brave/transparency-report-generator) | **MPL-2.0** | 7★ | 2026-12-12 | Brave's own generator. ⚠️ **MPL-2.0 is file-level copyleft** — usable, but modified files stay MPL. The only row in this table that is not MIT/Apache |
+| [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | Apache-2.0 | 0★ | 2026-12-20 | *Re-measured, catalogued pass 158.* Per-decision statement-of-reasons SDK. **This pass establishes what it is FOR: it covers 8 of the 9 Japanese Article 28 leaves that the EU workbook has no column for** |
+
+### 🔴 Found, verified, and recorded as OFF-PLANE rather than padded in
+
+[`AnonRish/transparency-report-schema`](https://github.com/AnonRish/transparency-report-schema)
+(MIT, 0★, pushed 2026-10-17, 43 files) is a strict machine-checkable transparency-report format
+**with validation, consecutive-report diffing, threshold checks and signing** — and it is for
+**frontier-AI-company** reports under the AI 2040 "Plan A" proposal, not for the DSA or for
+Article 28. It matched the census on the phrase and fails on the subject. **It is named here
+because an unnamed near-miss is indistinguishable from an unsearched gap**, not because it is a
+row this KB can sell.
+
+### 🥇 Why five passes missed the generator — and it is NOT the reason pass 158 gave
+
+`158-R4` blamed stars-ordered censuses. Measured this pass at the same `per_page`, in a controlled
+pair: on the one query whose `total_count` (592) exceeds `per_page`, **7 of 10** relevance rows were
+absent from the stars-ordered window; on the 5-, 6- and 8-row totals, **0** were cut.
+`DSA transparency report` has `total_count` **5**. **A 5-row total cannot be cut by ordering**, so
+ordering is not why this was missed. 📌 **`159-R1`: the census never asked the phrase that is
+literally the repository's name.** This KB's queries were `c2pa`, `content credentials`,
+`transparency database`, `statement of reasons` — and never the five words on the tin. The
+correction is cheaper than the one pass 158 prescribed: **before sealing a plane as empty, query
+the plane's own noun phrase verbatim.**
+
+### Standing rows unchanged
+
+Every row above pass 159 in this file stands as verified on its own pass. Star counts are
+point-in-time; the repositories re-measured this pass are re-measured above and not edited in place.

@@ -1,0 +1,7652 @@
+{
+ "aboutyou": {
+  "01_report_identification": {
+   "bytes": 342,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 18031,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 168,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 15691,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 81,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10674,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 84,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11613,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 91,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9717,
+   "data_rows": 47,
+   "nullish_rows": 35,
+   "placeholder_rows": 35,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "08_automated_means": {
+   "bytes": 5457,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 34,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4698,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "aboutyou2": {
+  "01_report_identification": {
+   "bytes": 358,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 18031,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 168,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 15701,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 81,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10674,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 84,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11605,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 91,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9717,
+   "data_rows": 47,
+   "nullish_rows": 35,
+   "placeholder_rows": 35,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "08_automated_means": {
+   "bytes": 5457,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 34,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4698,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "akamai": {
+  "01_report_identification": {
+   "bytes": 466,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19239,
+   "data_rows": 189,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 189
+  },
+  "04_notices": {
+   "bytes": 17449,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10496,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11296,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9459,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5684,
+   "data_rows": 35,
+   "nullish_rows": 20,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 15
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2914,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "alibabacloud": {
+  "01_report_identification": {
+   "bytes": 382,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 21352,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 17200,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10515,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 89,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11315,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 97,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9473,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5583,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1056,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 1618,
+   "data_rows": 11,
+   "nullish_rows": 5,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "bumble": {
+  "01_report_identification": {
+   "bytes": 377,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 22395,
+   "data_rows": 221,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 221
+  },
+  "04_notices": {
+   "bytes": 13656,
+   "data_rows": 22,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 22
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "06_own_initiative_TC": {
+   "bytes": 4999,
+   "data_rows": 27,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 27
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 11323,
+   "data_rows": 47,
+   "nullish_rows": 25,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 22
+  },
+  "08_automated_means": {
+   "bytes": 3542,
+   "data_rows": 20,
+   "nullish_rows": 8,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "09_human_resources": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 1214,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "carrefour": {
+  "01_report_identification": {
+   "bytes": 407,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 9890,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 24531,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 23003,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 14068,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 15632,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 13917,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 10417,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 1425,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "10_AMAR": {
+   "bytes": 827,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 2976,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "ceneo": {
+  "01_report_identification": {
+   "bytes": 396,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19180,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 20617,
+   "data_rows": 99,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 99
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12434,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14111,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9876,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 5669,
+   "data_rows": 35,
+   "nullish_rows": 15,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 20
+  },
+  "09_human_resources": {
+   "bytes": 1094,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 5510,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "chrome-web-store": {
+  "01_report_identification": {
+   "bytes": 387,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 377724,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24980,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 17131,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 23190,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10372,
+   "data_rows": 47,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 14
+  },
+  "08_automated_means": {
+   "bytes": 7156,
+   "data_rows": 38,
+   "nullish_rows": 26,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "09_human_resources": {
+   "bytes": 4983,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 672,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 38302,
+   "data_rows": 17,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "cloudflare": {
+  "01_report_identification": {
+   "bytes": 369,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 17796,
+   "data_rows": 183,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 183
+  },
+  "04_notices": {
+   "bytes": 16336,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 9950,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11778,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9977,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5816,
+   "data_rows": 35,
+   "nullish_rows": 29,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2358,
+   "data_rows": 11,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  }
+ },
+ "colab": {
+  "01_report_identification": {
+   "bytes": 332,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 334604,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23318,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15602,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 20865,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9695,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5563,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 4675,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 628,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30665,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "dailymotion": {
+  "01_report_identification": {
+   "bytes": 358,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 17997,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 45700,
+   "data_rows": 273,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 273
+  },
+  "04_notices": {
+   "bytes": 20006,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15024,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 16171,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 17308,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 11288,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 9274,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "depop": {
+  "01_report_identification": {
+   "bytes": 942,
+   "data_rows": 9,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 253899,
+   "data_rows": 2467,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2467
+  },
+  "04_notices": {
+   "bytes": 19043,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 14240,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 15146,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 11152,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 7691,
+   "data_rows": 35,
+   "nullish_rows": 15,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 20
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 612,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 19924,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "discord": {
+  "01_report_identification": {
+   "bytes": 343,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 10589,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 21394,
+   "data_rows": 182,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 182
+  },
+  "04_notices": {
+   "bytes": 15207,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "06_own_initiative_TC": {
+   "bytes": 13905,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9966,
+   "data_rows": 47,
+   "nullish_rows": 17,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 30
+  },
+  "08_automated_means": {
+   "bytes": 3576,
+   "data_rows": 20,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 15
+  },
+  "09_human_resources": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 9319,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "duckduckgo": {
+  "01_report_identification": {
+   "bytes": 387,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19180,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 15418,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 91,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11188,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12056,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 8494,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5439,
+   "data_rows": 35,
+   "nullish_rows": 25,
+   "placeholder_rows": 25,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2507,
+   "data_rows": 11,
+   "nullish_rows": 1,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "expedia": {
+  "01_report_identification": {
+   "bytes": 387,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19815,
+   "data_rows": 189,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 189
+  },
+  "04_notices": {
+   "bytes": 16203,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11126,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12104,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9812,
+   "data_rows": 47,
+   "nullish_rows": 30,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 17
+  },
+  "08_automated_means": {
+   "bytes": 6059,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 15,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2507,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "fitbit": {
+  "01_report_identification": {
+   "bytes": 337,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 338524,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23458,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15741,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21089,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9742,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5598,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 4703,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 632,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30682,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "flickr": {
+  "01_report_identification": {
+   "bytes": 357,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 10087,
+   "data_rows": 107,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 107
+  },
+  "03_member_states_orders": {
+   "bytes": 19225,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 19616,
+   "data_rows": 93,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 93
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16209,
+   "data_rows": 93,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 93
+  },
+  "06_own_initiative_TC": {
+   "bytes": 17217,
+   "data_rows": 105,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 105
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 15899,
+   "data_rows": 47,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 42
+  },
+  "08_automated_means": {
+   "bytes": 21382,
+   "data_rows": 35,
+   "nullish_rows": 21,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 14
+  },
+  "09_human_resources": {
+   "bytes": 920,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 516,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 15240,
+   "data_rows": 11,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 7
+  }
+ },
+ "gdp-forums": {
+  "01_report_identification": {
+   "bytes": 357,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 354204,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24018,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16297,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21866,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9930,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5738,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 4815,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 648,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30750,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "gemini": {
+  "01_report_identification": {
+   "bytes": 337,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 338524,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23592,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15741,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21055,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9742,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5606,
+   "data_rows": 35,
+   "nullish_rows": 30,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "09_human_resources": {
+   "bytes": 4703,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 632,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30682,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "glassdoor": {
+  "01_report_identification": {
+   "bytes": 375,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8612,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19361,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16293,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11306,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12590,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10078,
+   "data_rows": 47,
+   "nullish_rows": 32,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 15
+  },
+  "08_automated_means": {
+   "bytes": 5836,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 9090,
+   "data_rows": 12,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "google-ads": {
+  "01_report_identification": {
+   "bytes": 322,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 327187,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23502,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15330,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21415,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9907,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6169,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 4619,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 620,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30601,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-ai-developer-forum": {
+  "01_report_identification": {
+   "bytes": 437,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 416924,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 26258,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 18521,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 24843,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10682,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6298,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 5263,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 712,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 31022,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-classroom": {
+  "01_report_identification": {
+   "bytes": 422,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 405164,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 25855,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 18104,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 24293,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10541,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6194,
+   "data_rows": 35,
+   "nullish_rows": 32,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3
+  },
+  "09_human_resources": {
+   "bytes": 5179,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 700,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30971,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-cloud-storage": {
+  "01_report_identification": {
+   "bytes": 372,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 365993,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24438,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16714,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 22373,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10071,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6342,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 4899,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 660,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 31880,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-flights": {
+  "01_report_identification": {
+   "bytes": 342,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 342444,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23598,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15880,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21242,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9930,
+   "data_rows": 47,
+   "nullish_rows": 40,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 7
+  },
+  "08_automated_means": {
+   "bytes": 6216,
+   "data_rows": 35,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 7
+  },
+  "09_human_resources": {
+   "bytes": 4731,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 636,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 37277,
+   "data_rows": 17,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "google-help-support": {
+  "01_report_identification": {
+   "bytes": 377,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 369884,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24578,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16853,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 22660,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10118,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6924,
+   "data_rows": 38,
+   "nullish_rows": 32,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "09_human_resources": {
+   "bytes": 4927,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 664,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 31844,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-hotels": {
+  "01_report_identification": {
+   "bytes": 337,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 338524,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23481,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15741,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 42197,
+   "data_rows": 380,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 380
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 20254,
+   "data_rows": 94,
+   "nullish_rows": 85,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 9
+  },
+  "08_automated_means": {
+   "bytes": 27319,
+   "data_rows": 175,
+   "nullish_rows": 165,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "09_human_resources": {
+   "bytes": 4703,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 632,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 36049,
+   "data_rows": 17,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "google-news": {
+  "01_report_identification": {
+   "bytes": 362,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 358124,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23962,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16704,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 22058,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9979,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6258,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 4843,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 652,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30673,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-pay-api": {
+  "01_report_identification": {
+   "bytes": 377,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 370294,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24382,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 17115,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 22557,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10118,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5874,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 4927,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 664,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30818,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-photos": {
+  "01_report_identification": {
+   "bytes": 372,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 365993,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24551,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16714,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 22607,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10073,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 7885,
+   "data_rows": 44,
+   "nullish_rows": 31,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 13
+  },
+  "09_human_resources": {
+   "bytes": 4899,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 660,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 32622,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "google-public-dns": {
+  "01_report_identification": {
+   "bytes": 392,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 381705,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24802,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 17584,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 23110,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10259,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5983,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 5011,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 676,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30869,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "grindr": {
+  "01_report_identification": {
+   "bytes": 373,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 15287,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 154167,
+   "data_rows": 1639,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1639
+  },
+  "04_notices": {
+   "bytes": 20537,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11750,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12465,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 12999,
+   "data_rows": 47,
+   "nullish_rows": 10,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 37
+  },
+  "08_automated_means": {
+   "bytes": 5844,
+   "data_rows": 35,
+   "nullish_rows": 24,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  },
+  "09_human_resources": {
+   "bytes": 1160,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 676,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 8366,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "hometogo": {
+  "01_report_identification": {
+   "bytes": 334,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 18999,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 181,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16345,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 91,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11936,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12864,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 98,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9500,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 47,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 5434,
+   "data_rows": 35,
+   "nullish_rows": 15,
+   "placeholder_rows": 35,
+   "state": "POPULATED",
+   "supplied_rows": 20
+  },
+  "09_human_resources": {
+   "bytes": 1064,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 612,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 1825,
+   "data_rows": 11,
+   "nullish_rows": 5,
+   "placeholder_rows": 9,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "hostelworld": {
+  "01_report_identification": {
+   "bytes": 360,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8448,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 17768,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 180,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16724,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 1,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10588,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11444,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9830,
+   "data_rows": 47,
+   "nullish_rows": 23,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 24
+  },
+  "08_automated_means": {
+   "bytes": 5919,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 15,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4327,
+   "data_rows": 11,
+   "nullish_rows": 3,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  }
+ },
+ "hostinger": {
+  "01_report_identification": {
+   "bytes": 802,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 139687,
+   "data_rows": 1365,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1365
+  },
+  "04_notices": {
+   "bytes": 16720,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10496,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12021,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9461,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5462,
+   "data_rows": 35,
+   "nullish_rows": 25,
+   "placeholder_rows": 25,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 1382,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "hotelscom": {
+  "01_report_identification": {
+   "bytes": 405,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19957,
+   "data_rows": 184,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 184
+  },
+  "04_notices": {
+   "bytes": 16472,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11396,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12399,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9953,
+   "data_rows": 47,
+   "nullish_rows": 30,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 17
+  },
+  "08_automated_means": {
+   "bytes": 6119,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 15,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2525,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "imdb": {
+  "01_report_identification": {
+   "bytes": 337,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 16771,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 15954,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10862,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11696,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9659,
+   "data_rows": 47,
+   "nullish_rows": 35,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "08_automated_means": {
+   "bytes": 5473,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 14,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4980,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "jeuxvideo": {
+  "01_report_identification": {
+   "bytes": 477,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "02_categories_names": {
+   "bytes": 15835,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19120,
+   "data_rows": 182,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 182
+  },
+  "04_notices": {
+   "bytes": 29525,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15435,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 16011,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 15827,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 10070,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 1425,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "10_AMAR": {
+   "bytes": 827,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 5263,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "just-eat-takeaway": {
+  "01_report_identification": {
+   "bytes": 381,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 20197,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 17948,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13518,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14875,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10705,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 6917,
+   "data_rows": 35,
+   "nullish_rows": 24,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  },
+  "09_human_resources": {
+   "bytes": 588,
+   "data_rows": 3,
+   "nullish_rows": 3,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 368,
+   "data_rows": 2,
+   "nullish_rows": 2,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 7407,
+   "data_rows": 18,
+   "nullish_rows": 12,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "konami": {
+  "01_report_identification": {
+   "bytes": 402,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "02_categories_names": {
+   "bytes": 8393,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "03_member_states_orders": {
+   "bytes": 21678,
+   "data_rows": 182,
+   "nullish_rows": 0,
+   "placeholder_rows": 2,
+   "state": "POPULATED",
+   "supplied_rows": 182
+  },
+  "04_notices": {
+   "bytes": 18161,
+   "data_rows": 92,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 92
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 14423,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 1,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "06_own_initiative_TC": {
+   "bytes": 15490,
+   "data_rows": 99,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 99
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9502,
+   "data_rows": 48,
+   "nullish_rows": 0,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 48
+  },
+  "08_automated_means": {
+   "bytes": 5877,
+   "data_rows": 36,
+   "nullish_rows": 0,
+   "placeholder_rows": 25,
+   "state": "POPULATED",
+   "supplied_rows": 36
+  },
+  "09_human_resources": {
+   "bytes": 1077,
+   "data_rows": 7,
+   "nullish_rows": 0,
+   "placeholder_rows": 6,
+   "state": "POPULATED",
+   "supplied_rows": 7
+  },
+  "10_AMAR": {
+   "bytes": 630,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 4,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "11_qualitative": {
+   "bytes": 1995,
+   "data_rows": 12,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "lilo": {
+  "01_report_identification": {
+   "bytes": 2016,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 9890,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19870,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 25983,
+   "data_rows": 94,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 94
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11064,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11764,
+   "data_rows": 97,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 97
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 12684,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 7435,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 1425,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "10_AMAR": {
+   "bytes": 827,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 3297,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "line": {
+  "01_report_identification": {
+   "bytes": 392,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "03_member_states_orders": {
+   "bytes": 15140,
+   "data_rows": 164,
+   "nullish_rows": 0,
+   "placeholder_rows": 134,
+   "state": "POPULATED",
+   "supplied_rows": 164
+  },
+  "04_notices": {
+   "bytes": 12547,
+   "data_rows": 82,
+   "nullish_rows": 0,
+   "placeholder_rows": 67,
+   "state": "POPULATED",
+   "supplied_rows": 82
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 8561,
+   "data_rows": 89,
+   "nullish_rows": 0,
+   "placeholder_rows": 73,
+   "state": "POPULATED",
+   "supplied_rows": 89
+  },
+  "06_own_initiative_TC": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "09_human_resources": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2046,
+   "data_rows": 12,
+   "nullish_rows": 6,
+   "placeholder_rows": 4,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "linkedin": {
+  "01_report_identification": {
+   "bytes": 392,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8933,
+   "data_rows": 107,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 107
+  },
+  "03_member_states_orders": {
+   "bytes": 236310,
+   "data_rows": 2521,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2521
+  },
+  "04_notices": {
+   "bytes": 18931,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 18771,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 20880,
+   "data_rows": 105,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 105
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 13581,
+   "data_rows": 47,
+   "nullish_rows": 10,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 37
+  },
+  "08_automated_means": {
+   "bytes": 43884,
+   "data_rows": 212,
+   "nullish_rows": 18,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 194
+  },
+  "09_human_resources": {
+   "bytes": 7182,
+   "data_rows": 27,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 27
+  },
+  "10_AMAR": {
+   "bytes": 4260,
+   "data_rows": 28,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 28
+  },
+  "11_qualitative": {
+   "bytes": 23303,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "looker": {
+  "01_report_identification": {
+   "bytes": 337,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 338524,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23458,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15741,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21075,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9742,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6073,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 4703,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 632,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 31208,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "manomano": {
+  "01_report_identification": {
+   "bytes": 359,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 12996,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 32818,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 22304,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 26776,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 28156,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9663,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 5986,
+   "data_rows": 35,
+   "nullish_rows": 19,
+   "placeholder_rows": 15,
+   "state": "POPULATED",
+   "supplied_rows": 16
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 3341,
+   "data_rows": 11,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "manufacturer-center": {
+  "01_report_identification": {
+   "bytes": 402,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 389484,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 25278,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 17548,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 23495,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10353,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6047,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 5067,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 684,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30903,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "matchgroup": {
+  "01_report_identification": {
+   "bytes": 337,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 23443,
+   "data_rows": 257,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 257
+  },
+  "04_notices": {
+   "bytes": 22966,
+   "data_rows": 93,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 93
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12139,
+   "data_rows": 102,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 102
+  },
+  "06_own_initiative_TC": {
+   "bytes": 102558,
+   "data_rows": 103,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 103
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 13671,
+   "data_rows": 47,
+   "nullish_rows": 9,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 38
+  },
+  "08_automated_means": {
+   "bytes": 8835,
+   "data_rows": 35,
+   "nullish_rows": 25,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "09_human_resources": {
+   "bytes": 1082,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 624,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 8204,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-8-ball-pool": {
+  "01_report_identification": {
+   "bytes": 358,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19828,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16539,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13261,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14197,
+   "data_rows": 99,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 99
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9464,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5560,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4818,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-agar-io": {
+  "01_report_identification": {
+   "bytes": 338,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19104,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16175,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12566,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 13858,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9460,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5492,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4794,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-baseball-clash": {
+  "01_report_identification": {
+   "bytes": 373,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 20371,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16812,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13196,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14639,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9467,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5591,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4836,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-mini-football": {
+  "01_report_identification": {
+   "bytes": 368,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 20190,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16721,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13106,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14523,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9466,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5572,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4830,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-mini-tennis": {
+  "01_report_identification": {
+   "bytes": 358,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19828,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16539,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12926,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14065,
+   "data_rows": 99,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 99
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9464,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5538,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4818,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-paint-brawl": {
+  "01_report_identification": {
+   "bytes": 358,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19828,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16539,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12935,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14345,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9464,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5542,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4818,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-speed-stars": {
+  "01_report_identification": {
+   "bytes": 358,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19828,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16539,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12926,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14205,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9464,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5542,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4818,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "miniclip-ultimate-golf": {
+  "01_report_identification": {
+   "bytes": 368,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 20190,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16721,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13106,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14323,
+   "data_rows": 99,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 99
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9466,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5580,
+   "data_rows": 35,
+   "nullish_rows": 31,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4830,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "nexon": {
+  "01_report_identification": {
+   "bytes": 376,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19031,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 180,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16367,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13749,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 97,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "06_own_initiative_TC": {
+   "bytes": 10740,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9663,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6036,
+   "data_rows": 35,
+   "nullish_rows": 29,
+   "placeholder_rows": 34,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 5882,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 10,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "niantic": {
+  "01_report_identification": {
+   "bytes": 371,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 12046,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 17836,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 180,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 17752,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 67,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13437,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 69,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14692,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 73,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 12079,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 13639,
+   "data_rows": 35,
+   "nullish_rows": 29,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 11573,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "nintendo": {
+  "01_report_identification": {
+   "bytes": 455,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 22981,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 19875,
+   "data_rows": 95,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 95
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13646,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14726,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9475,
+   "data_rows": 47,
+   "nullish_rows": 47,
+   "placeholder_rows": 46,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "08_automated_means": {
+   "bytes": 5711,
+   "data_rows": 35,
+   "nullish_rows": 29,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2346,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "notebooklm": {
+  "01_report_identification": {
+   "bytes": 357,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 354204,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24018,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16297,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21780,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9930,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5730,
+   "data_rows": 35,
+   "nullish_rows": 35,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "09_human_resources": {
+   "bytes": 4815,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 648,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30750,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "pinterest": {
+  "01_report_identification": {
+   "bytes": 355,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 46105,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 114964,
+   "data_rows": 124,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 124
+  },
+  "04_notices": {
+   "bytes": 23645,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11936,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 23290,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 15786,
+   "data_rows": 47,
+   "nullish_rows": 10,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 37
+  },
+  "08_automated_means": {
+   "bytes": 10908,
+   "data_rows": 35,
+   "nullish_rows": 21,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 14
+  },
+  "09_human_resources": {
+   "bytes": 4905,
+   "data_rows": 25,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 25
+  },
+  "10_AMAR": {
+   "bytes": 4338,
+   "data_rows": 28,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 28
+  },
+  "11_qualitative": {
+   "bytes": 16978,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "pubdev": {
+  "01_report_identification": {
+   "bytes": 342,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 342444,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23598,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15880,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21215,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9923,
+   "data_rows": 47,
+   "nullish_rows": 45,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "08_automated_means": {
+   "bytes": 5627,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 4731,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 636,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 33107,
+   "data_rows": 17,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "qwant": {
+  "01_report_identification": {
+   "bytes": 1167,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 11319,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19513,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 21378,
+   "data_rows": 94,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 94
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11064,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11883,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 12684,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 7435,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 1425,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "10_AMAR": {
+   "bytes": 827,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 3298,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "reddit": {
+  "01_report_identification": {
+   "bytes": 439,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8605,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "03_member_states_orders": {
+   "bytes": 323295,
+   "data_rows": 2828,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2828
+  },
+  "04_notices": {
+   "bytes": 20663,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13112,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14993,
+   "data_rows": 101,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 101
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10800,
+   "data_rows": 47,
+   "nullish_rows": 15,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 32
+  },
+  "08_automated_means": {
+   "bytes": 5593,
+   "data_rows": 35,
+   "nullish_rows": 23,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "09_human_resources": {
+   "bytes": 1056,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 7007,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "riot": {
+  "01_report_identification": {
+   "bytes": 422,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 11450,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19100,
+   "data_rows": 182,
+   "nullish_rows": 0,
+   "placeholder_rows": 166,
+   "state": "POPULATED",
+   "supplied_rows": 182
+  },
+  "04_notices": {
+   "bytes": 30884,
+   "data_rows": 93,
+   "nullish_rows": 0,
+   "placeholder_rows": 75,
+   "state": "POPULATED",
+   "supplied_rows": 93
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12986,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 19044,
+   "data_rows": 102,
+   "nullish_rows": 0,
+   "placeholder_rows": 96,
+   "state": "POPULATED",
+   "supplied_rows": 102
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10058,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6435,
+   "data_rows": 35,
+   "nullish_rows": 29,
+   "placeholder_rows": 20,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "09_human_resources": {
+   "bytes": 1058,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 9989,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "roblox": {
+  "01_report_identification": {
+   "bytes": 445,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 16649,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 13475,
+   "data_rows": 118,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 118
+  },
+  "04_notices": {
+   "bytes": 17027,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11858,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 16839,
+   "data_rows": 103,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 103
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 11779,
+   "data_rows": 47,
+   "nullish_rows": 17,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 30
+  },
+  "08_automated_means": {
+   "bytes": 6504,
+   "data_rows": 41,
+   "nullish_rows": 24,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 17
+  },
+  "09_human_resources": {
+   "bytes": 920,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 516,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 5458,
+   "data_rows": 11,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "shopify": {
+  "01_report_identification": {
+   "bytes": 398,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 16295,
+   "data_rows": 159,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 159
+  },
+  "04_notices": {
+   "bytes": 16912,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 12504,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 13371,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9465,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 6283,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 920,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 516,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 7549,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "skroutz": {
+  "01_report_identification": {
+   "bytes": 683,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 14059,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 22741,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 14225,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 14249,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 15219,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 15486,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 13144,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 24875,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "squareenix": {
+  "01_report_identification": {
+   "bytes": 435,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 2641,
+   "data_rows": 17,
+   "nullish_rows": 0,
+   "placeholder_rows": 16,
+   "state": "POPULATED",
+   "supplied_rows": 17
+  },
+  "04_notices": {
+   "bytes": 86743,
+   "data_rows": 576,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 576
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 3186,
+   "data_rows": 17,
+   "nullish_rows": 1,
+   "placeholder_rows": 16,
+   "state": "POPULATED",
+   "supplied_rows": 16
+  },
+  "06_own_initiative_TC": {
+   "bytes": 3933,
+   "data_rows": 25,
+   "nullish_rows": 1,
+   "placeholder_rows": 24,
+   "state": "POPULATED",
+   "supplied_rows": 24
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 561,
+   "data_rows": 1,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 1421,
+   "data_rows": 11,
+   "nullish_rows": 11,
+   "placeholder_rows": 10,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "09_human_resources": {
+   "bytes": 1131,
+   "data_rows": 7,
+   "nullish_rows": 7,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 674,
+   "data_rows": 5,
+   "nullish_rows": 5,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 1217,
+   "data_rows": 6,
+   "nullish_rows": 3,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3
+  }
+ },
+ "tenor": {
+  "01_report_identification": {
+   "bytes": 332,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 334604,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23406,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15602,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 20960,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9851,
+   "data_rows": 47,
+   "nullish_rows": 37,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "08_automated_means": {
+   "bytes": 7125,
+   "data_rows": 41,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 13
+  },
+  "09_human_resources": {
+   "bytes": 4675,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 628,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 38176,
+   "data_rows": 17,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "upwork": {
+  "01_report_identification": {
+   "bytes": 439,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 9151,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 22076,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 15152,
+   "data_rows": 80,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 80
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13249,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14137,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10336,
+   "data_rows": 47,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 42
+  },
+  "08_automated_means": {
+   "bytes": 3875,
+   "data_rows": 20,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 14
+  },
+  "09_human_resources": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 0,
+   "data_rows": 0,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "ZERO_BYTES",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 6019,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "vacation-rentals": {
+  "01_report_identification": {
+   "bytes": 387,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 377724,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24878,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 17131,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 22925,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10354,
+   "data_rows": 47,
+   "nullish_rows": 39,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "08_automated_means": {
+   "bytes": 5943,
+   "data_rows": 35,
+   "nullish_rows": 32,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3
+  },
+  "09_human_resources": {
+   "bytes": 4983,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 672,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 36219,
+   "data_rows": 17,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "veepee": {
+  "01_report_identification": {
+   "bytes": 37103,
+   "data_rows": 255,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 255
+  },
+  "02_categories_names": {
+   "bytes": 46028,
+   "data_rows": 348,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 348
+  },
+  "03_member_states_orders": {
+   "bytes": 36969,
+   "data_rows": 166,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 166
+  },
+  "04_notices": {
+   "bytes": 15948,
+   "data_rows": 92,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 92
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15388,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14335,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 14663,
+   "data_rows": 48,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 48
+  },
+  "08_automated_means": {
+   "bytes": 8310,
+   "data_rows": 36,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 36
+  },
+  "09_human_resources": {
+   "bytes": 1651,
+   "data_rows": 7,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 7
+  },
+  "10_AMAR": {
+   "bytes": 927,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "11_qualitative": {
+   "bytes": 4702,
+   "data_rows": 12,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "vestiaire": {
+  "01_report_identification": {
+   "bytes": 330,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 49539,
+   "data_rows": 451,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 451
+  },
+  "04_notices": {
+   "bytes": 19026,
+   "data_rows": 94,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 94
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13394,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14985,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10784,
+   "data_rows": 47,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 46
+  },
+  "08_automated_means": {
+   "bytes": 6630,
+   "data_rows": 35,
+   "nullish_rows": 20,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 15
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 7598,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "vimeo-2024": {
+  "01_report_identification": {
+   "bytes": 423,
+   "data_rows": 5,
+   "nullish_rows": 1,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "02_categories_names": {
+   "bytes": 8767,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 65049,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 40183,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 34677,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 38312,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 12439,
+   "data_rows": 47,
+   "nullish_rows": 14,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 33
+  },
+  "08_automated_means": {
+   "bytes": 9269,
+   "data_rows": 35,
+   "nullish_rows": 24,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  },
+  "09_human_resources": {
+   "bytes": 1502,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 680,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 8832,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "vimeo-2025": {
+  "01_report_identification": {
+   "bytes": 439,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 9130,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 21644,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 20799,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 17255,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 20468,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 13987,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 8419,
+   "data_rows": 35,
+   "nullish_rows": 30,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "09_human_resources": {
+   "bytes": 1395,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 622,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 9744,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "vinted": {
+  "01_report_identification": {
+   "bytes": 398,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8474,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 49582,
+   "data_rows": 399,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 399
+  },
+  "04_notices": {
+   "bytes": 4871,
+   "data_rows": 16,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 16
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 4221,
+   "data_rows": 15,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 15
+  },
+  "06_own_initiative_TC": {
+   "bytes": 4371,
+   "data_rows": 16,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 16
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10507,
+   "data_rows": 47,
+   "nullish_rows": 15,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 32
+  },
+  "08_automated_means": {
+   "bytes": 10172,
+   "data_rows": 50,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 22
+  },
+  "09_human_resources": {
+   "bytes": 1172,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 684,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 8013,
+   "data_rows": 11,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  }
+ },
+ "vrbo": {
+  "01_report_identification": {
+   "bytes": 392,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19113,
+   "data_rows": 187,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 187
+  },
+  "04_notices": {
+   "bytes": 15948,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10856,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 11834,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9669,
+   "data_rows": 47,
+   "nullish_rows": 30,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 17
+  },
+  "08_automated_means": {
+   "bytes": 6002,
+   "data_rows": 35,
+   "nullish_rows": 27,
+   "placeholder_rows": 15,
+   "state": "POPULATED",
+   "supplied_rows": 8
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2489,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "wallet-api": {
+  "01_report_identification": {
+   "bytes": 357,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 354614,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23822,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16559,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 21785,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9930,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5732,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 4815,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 648,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 30750,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "waze": {
+  "01_report_identification": {
+   "bytes": 327,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 330684,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 23198,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 15463,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 20673,
+   "data_rows": 190,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 190
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9794,
+   "data_rows": 47,
+   "nullish_rows": 37,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "08_automated_means": {
+   "bytes": 5525,
+   "data_rows": 35,
+   "nullish_rows": 32,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3
+  },
+  "09_human_resources": {
+   "bytes": 4647,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 624,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 36015,
+   "data_rows": 17,
+   "nullish_rows": 5,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  }
+ },
+ "webde": {
+  "01_report_identification": {
+   "bytes": 398,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 9557,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 21965,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 17349,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 13629,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14680,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10824,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 7160,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 1178,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "10_AMAR": {
+   "bytes": 612,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 1588,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "whatnot": {
+  "01_report_identification": {
+   "bytes": 387,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 10531,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19180,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16632,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10767,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 89,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12186,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10143,
+   "data_rows": 47,
+   "nullish_rows": 35,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 12
+  },
+  "08_automated_means": {
+   "bytes": 5804,
+   "data_rows": 35,
+   "nullish_rows": 25,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  },
+  "09_human_resources": {
+   "bytes": 1046,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 600,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 2469,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "wikipedia": {
+  "01_report_identification": {
+   "bytes": 357,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8366,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 18194,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 178,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 16382,
+   "data_rows": 92,
+   "nullish_rows": 0,
+   "placeholder_rows": 70,
+   "state": "POPULATED",
+   "supplied_rows": 92
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 11661,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 89,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 12460,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 97,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9657,
+   "data_rows": 47,
+   "nullish_rows": 40,
+   "placeholder_rows": 45,
+   "state": "POPULATED",
+   "supplied_rows": 7
+  },
+  "08_automated_means": {
+   "bytes": 5389,
+   "data_rows": 35,
+   "nullish_rows": 33,
+   "placeholder_rows": 33,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "09_human_resources": {
+   "bytes": 2766,
+   "data_rows": 16,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 16
+  },
+  "10_AMAR": {
+   "bytes": 4189,
+   "data_rows": 28,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 28
+  },
+  "11_qualitative": {
+   "bytes": 6847,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "workspace": {
+  "01_report_identification": {
+   "bytes": 352,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 350284,
+   "data_rows": 3920,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 3920
+  },
+  "04_notices": {
+   "bytes": 24165,
+   "data_rows": 140,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 140
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16158,
+   "data_rows": 139,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 139
+  },
+  "06_own_initiative_TC": {
+   "bytes": 44023,
+   "data_rows": 380,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 380
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 20275,
+   "data_rows": 94,
+   "nullish_rows": 92,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 2
+  },
+  "08_automated_means": {
+   "bytes": 29454,
+   "data_rows": 181,
+   "nullish_rows": 162,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 19
+  },
+  "09_human_resources": {
+   "bytes": 4787,
+   "data_rows": 28,
+   "nullish_rows": 28,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 644,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 0,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 32404,
+   "data_rows": 17,
+   "nullish_rows": 7,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 10
+  }
+ },
+ "xkom": {
+  "01_report_identification": {
+   "bytes": 480,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 9635,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 26196,
+   "data_rows": 181,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 181
+  },
+  "04_notices": {
+   "bytes": 21326,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 16727,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 18044,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 10807,
+   "data_rows": 47,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 47
+  },
+  "08_automated_means": {
+   "bytes": 8437,
+   "data_rows": 35,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 35
+  },
+  "09_human_resources": {
+   "bytes": 1488,
+   "data_rows": 6,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 6
+  },
+  "10_AMAR": {
+   "bytes": 1020,
+   "data_rows": 4,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 4
+  },
+  "11_qualitative": {
+   "bytes": 2568,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ },
+ "yahoo": {
+  "01_report_identification": {
+   "bytes": 359,
+   "data_rows": 5,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 5
+  },
+  "02_categories_names": {
+   "bytes": 8411,
+   "data_rows": 100,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 100
+  },
+  "03_member_states_orders": {
+   "bytes": 19330,
+   "data_rows": 185,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 185
+  },
+  "04_notices": {
+   "bytes": 15420,
+   "data_rows": 91,
+   "nullish_rows": 0,
+   "placeholder_rows": 91,
+   "state": "POPULATED",
+   "supplied_rows": 91
+  },
+  "05_own_initiative_illegal": {
+   "bytes": 10502,
+   "data_rows": 90,
+   "nullish_rows": 0,
+   "placeholder_rows": 90,
+   "state": "POPULATED",
+   "supplied_rows": 90
+  },
+  "06_own_initiative_TC": {
+   "bytes": 14029,
+   "data_rows": 98,
+   "nullish_rows": 0,
+   "placeholder_rows": 0,
+   "state": "POPULATED",
+   "supplied_rows": 98
+  },
+  "07_appeals_and_recidivism": {
+   "bytes": 9468,
+   "data_rows": 47,
+   "nullish_rows": 46,
+   "placeholder_rows": 46,
+   "state": "POPULATED",
+   "supplied_rows": 1
+  },
+  "08_automated_means": {
+   "bytes": 5381,
+   "data_rows": 35,
+   "nullish_rows": 35,
+   "placeholder_rows": 35,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "09_human_resources": {
+   "bytes": 1056,
+   "data_rows": 6,
+   "nullish_rows": 6,
+   "placeholder_rows": 6,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "10_AMAR": {
+   "bytes": 608,
+   "data_rows": 4,
+   "nullish_rows": 4,
+   "placeholder_rows": 4,
+   "state": "TEMPLATE_ONLY",
+   "supplied_rows": 0
+  },
+  "11_qualitative": {
+   "bytes": 4467,
+   "data_rows": 11,
+   "nullish_rows": 0,
+   "placeholder_rows": 5,
+   "state": "POPULATED",
+   "supplied_rows": 11
+  }
+ }
+}

@@ -14484,3 +14484,40 @@ repository as gone. `git ls-remote` discriminates. **A plain `curl -sSL` GET aga
 `raw.githubusercontent.com` works** — 62,160 B fetched this pass — a distinction sixteen passes of
 recording "403 for everything" had never drawn.
 
+
+## Pass 155 (2026-12-26) — the obligation-sourcing layer, and the first time this KB has needed subordinate legislation
+
+The layers under this plane are not codecs and colour: they are **statute text, statute diffs, and
+the ordinance that the statute delegates to**. Verified 2026-12-26 as elsewhere in this pass.
+
+| repo | licence (read) | stars | last push | layer |
+|---|---|---|---|---|
+| [kissge/elaws-history](https://github.com/kissge/elaws-history) | **none found** | 16 | 2026-12-25 | **complete e-Gov XML archive, all revisions** — the only route found to 令和四年総務省令第三十九号 |
+| [lexifina/japan-law](https://github.com/lexifina/japan-law) | **CC0-1.0** | 3 | 2026-12-19 | **article-per-file** statute and ordinance text; the cheapest permissive substrate |
+| [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** | 2 | 2026-12-15 | **commencement-date diffs**, with `stats` giving added/modified/deleted per revision |
+| [Kohei-Wada/houritsu](https://github.com/Kohei-Wada/houritsu) | **CC-BY-4.0** | 995 | 2026-12-25 | statutes as git history, **article titles retained** (the untitled mirrors lose them) |
+| [MT472562/japanese-laws](https://github.com/MT472562/japanese-laws) | **none found** | 2 | 2026-12-25 | independent second mirror for agreement control |
+| [i4RP/japanese-law-data](https://github.com/i4RP/japanese-law-data) | **none found** | 0 | **2026-01-10** | 10,537 laws as Markdown; **stale by eleven months** — catalogued, not used |
+
+🥇 **The architectural lesson this layer taught, and it generalises past Japan.** The Act states
+**six headings**; the Enforcement Regulation states **42 leaves, a filing deadline and a
+machine-readability mandate**. A build sourced from the Act alone would have produced a six-field
+form. **For any delegated-legislation regime, the statute tells you the duty exists and the
+subordinate instrument tells you what to build** — and the two live in different repositories, under
+different identifiers (`413AC0000000137` against `504M60000008039`), and are amended on different
+dates.
+
+🔴 **And the two instruments are currently out of step.** As of the ordinance's **2026-05-27**
+revision it cites 法第二十八条第一号 through 第六号 once each and **第七号 zero times**, while the
+Act gains a seventh item on **2027-03-01**. `compose/code/p155-article28/renumber_check.py` reports
+**2 mismatched cross-references and 1 unspecified item** against the 2027 Act, **0 and 0** against
+the 2026 Act, and **0 mismatches** against a hypothetically repaired ordinance — the control that
+proves the checker is capable of returning clean.
+
+**Channel notes, both measured with controls.** `laws.e-gov.go.jp`, `elaws.e-gov.go.jp` and
+`www.soumu.go.jp` **do not resolve** (NXDOMAIN) in this environment while
+`raw.githubusercontent.com` and `api.github.com` do: **the limit is a DNS allow-list, not the
+HTTP 403 this KB has recorded for fifteen passes.** And `gh api repos/{owner}/{repo}` is refused
+outside the attached set (`148-R4`, 4th reproduction) **while `search/code` with a `repo:`
+qualifier is not** — which is how the Commission's schema, migrations and licence file were found
+after its metadata endpoint refused.

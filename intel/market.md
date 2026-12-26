@@ -32098,3 +32098,175 @@ this KB measured in hours. It is also the one place where this pass's carriage e
    It is the only item in this KB where the duty, the date, the reference design and the licence gap are
    all simultaneously known.
 
+
+## Opportunities by region — pass 155 (2026-12-26): the REPORT plane, **the first plane in this KB where the deliverable is a document rather than a byte, where the specification is fully known, and where the implementation does not exist anywhere on Earth**
+
+Passes 148–154 drove one question to the byte: can a provenance label survive a delivery pipeline?
+It can, in one sequence, with one class of offset box patched. **That question is now closed as
+engineering.** This pass takes the duty that has a date on it — and finds it is not a byte at all.
+
+### North America
+
+**California remains the only jurisdiction binding the asset itself, and it is still moving.**
+**SB 942** (the AI Transparency Act) requires large generative-AI providers to embed
+machine-detectable **latent disclosures**; **AB 853** (approved 2025-10-13) extends it in phases —
+**large online platforms from 2027**, **capture devices from 2028** — and requires platforms to let
+users **inspect** provenance data. New this pass: **SB 1000 (2026)** is a pending follow-on that
+would recast "AI detection tool" as **"disclosure verification tool"** and **extend the Act to all
+generative AI systems rather than only those above 1 million users**. Its post-June-2026 status was
+not established and is not asserted here.
+
+**Opportunity.** North America is where this KB's pass-148-to-154 engineering actually sells: the
+duty is on the file, and this KB can show in bytes that the common toolchain breaches it. **The
+asymmetry to exploit is AB 853's inspection limb** — "let users inspect provenance data" is a
+read-and-render product, far cheaper than a conformant writer, and nothing in this KB's tables
+does it. **The threat to price in is SB 1000's threshold removal:** every client sized under a
+million users and therefore out of scope is a client whose scope changes on one vote.
+
+### EMEA
+
+**The region has shipped the only running transparency platform on Earth, and it is the wrong
+schema for everyone else's duty.** Article 50 of the EU AI Act has applied since **2026-08-02**;
+the **Code of Practice on Transparency of AI-Generated Content** was finalised in **June 2026**,
+structured in two sections for **providers** and **deployers**, with signature voluntary and
+non-signatories still obliged to demonstrate compliance by other means. Germany's
+**Bundesnetzagentur** operates a national hub for it. The AI Office reviews the Code at least
+every two years.
+
+The Commission's own **`digital-services-act/transparency-database`** (**GPL-2.0**, 55★, pushed
+2026-12-09) is the reference implementation of a platform transparency platform — and this pass
+measured it against Japan's duty and found **13 of 42 leaves covered, three of seven items mapping
+to nothing**, with a different cardinality (row-per-decision against document-per-year).
+
+**Opportunity.** 🥇 **The data licence, not the software licence, is the commercial fact.** The
+repository's **software is GPL-2.0** (`LICENCE.txt`, British spelling, 15,170 B, read this pass)
+but its **data is CC BY 4.0** under Commission Decision 2011/833/EU — and the schema is expressed
+in the data. **Globant can reimplement the Commission's model under attribution without touching
+GPL-2.0 code**, which turns Pattern 446's "read and reimplement" from a legal constraint into a
+routine attribution step. The second opportunity is the **provider/deployer split**: the Code is
+two documents because the obligations differ, and a client that is both needs two conformance
+stories. **EMEA is the region to learn the architecture from and the region least likely to buy
+it, because the Commission has already built it.**
+
+### APAC
+
+🥇🥇🥇 **The plane's centre of gravity, and the only region where duty, date, specification and
+absence of implementation all line up.**
+
+**Japan.** The Article 28 annual report, read **verbatim** this pass. The Act in force has **six**
+items; **seven** from **2027-03-01**, the new item inserted at position **5** and the tail
+renumbered. The real specification is **art. 18 of 令和四年総務省令第三十九号**, which expands six
+headings into **42 leaves**, imposes a filing deadline the Act never states —
+**毎公表年度経過後二月以内**, within two months of the publication year's end — and requires the
+report to be **machine-readable** (電子情報処理組織により判読できるものであること). **Six
+sub-items count AI-assisted moderation explicitly.** 🔴 And the new item 5 **has no implementing
+paragraph**: the ordinance cites items 一–六 and 第七号 zero times, so two of its cross-references
+go stale on commencement day. The Article 27-2(2) **指針** was **decided 2026-12-15** and is
+expected to promulgate in **early January 2027**, applying first at the **April 2027** unified
+local elections; its exemplified measures are demonetisation, **warning displays on AI-generated
+content**, inauthentic-mass-posting response, priority display of official information and
+**poster-location disclosure**, with individual post deletion explicitly not required and **no
+penalties**.
+
+**South Korea.** `154-G2` closed. The **AI Framework Act** has been in force since **2026-01-22**
+with Enforcement Decree **No. 36506** (amended July 2026). A generative-AI label may be
+**human-perceivable or machine-readable**, with **no format named**; where machine-readable is
+used, a **human-facing notice in text or audio is still required at least once**. Deepfake notices
+must be checkable **by sight, hearing or software**. Enforcement is in a **grace period of at
+least a year**.
+
+**The rest of the region, placed.** **Vietnam** enacted a dedicated AI law on **2026-03-01**
+(`154-G3` partially closed; its labelling limb is unread). **China's** explicit and implicit
+labels have been enforceable since **2025-09-01**, pushed through a 2026 *Qinglang* campaign.
+**Australia's** Digital Transformation Agency mandates **visual watermarks and metadata** for
+federal public-service AI use. **Taiwan's** regulator has approved labelling guidelines for AI
+content in **broadcast news**. **Singapore** is monitoring rather than mandating. **Indonesia** is
+considering a labelling regulation.
+
+**Opportunity.** 🥇 **Build the Article 28 report generator. The specification is complete, the
+deadline is statutory, and nothing implements it.** A path-classified census of 39 hits on the
+ordinance's own wording found **statute dumps only — `all_xml/`, `laws/`, `doc/`, `raw/`,
+`ref_json/`, two test-fixture corpora and one RAG dataset — and not one schema, migration or
+generator.** This pass built one: `compose/code/p155-article28/`, 7 files, two Act revisions,
+42 leaves, 10 negative controls. **The reportable sub-items that count AI-assisted moderation are
+the wedge**, because they are the part a platform cannot produce from its existing DSA pipeline.
+
+### LATAM
+
+**The region legislates synthetic media through ELECTORAL and COPYRIGHT law rather than through
+AI statutes, and that is now a two-country pattern rather than an impression.**
+
+**Brazil.** **PL 2338/2023** has been approved by the Senate and is in the Chamber of Deputies,
+where the floor vote is now **deferred to the legislature opening in February 2027** (`142-G7`,
+**15 passes**). Government **Bill 6,237/2025** was attached to it in March 2026, proposing a
+National System for AI development and governance. Meanwhile the binding rules already in force
+are **electoral**: **TSE Resolution 23,755/2026** covers deepfakes and synthetic content in
+electoral advertising, and a separate rule restricts publication, republication and paid promotion
+of newly created or altered AI content **from 72 hours before voting until 24 hours after**. A
+February 2026 bill would require labelling of AI-produced content with fines up to **2 % of
+worldwide group revenue**.
+
+**Mexico.** `153-G4` **RESOLVED, and the contradiction was inside a single source.** One 2026
+secondary chapter calls the year's amendments "the first concrete binding obligations" and
+elsewhere in the same chapter describes them as **proposed and pending publication in the DOF**.
+The weight of sources is that **Mexico has no AI-specific federal statute in force**; a general AI
+bill was introduced **2026-06-17**, and the national AI plan presented in April 2026 is a strategy.
+The one concrete and media-relevant 2026 change is to **copyright**: an amendment of **2026-05-14**
+narrowed **Article 87 of the Federal Copyright Law**, limiting its scope principally to performing
+artists, **their image and voice**, and their characters — publicised as a response to **AI voice
+and image cloning**.
+
+**Opportunity.** **The sellable instrument in LATAM is an electoral clock, not a label.** Brazil's
+72-hour/24-hour window is a scheduling and takedown-latency problem, which is ordinary engineering
+against an extraordinary deadline, and it recurs every election. Mexico's Article 87 narrowing
+makes **voice and likeness** the live exposure for anyone producing dubbed or synthesised
+performance in Mexico — directly relevant to the dubbing and localisation segments this KB has
+already sized.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`155-G1`** — **Chile, Colombia and Argentina returned nothing.** Probed within the LATAM search;
+  results carried Brazil and Mexico only. **Probed and empty is not unprobed**, and it is recorded
+  as the former.
+* **`155-G4`** — **the 13 designated providers under 法第二十条第一項 were never located.** The
+  figure rests on one press report. Any sizing of the Japanese market from "13 platforms" inherits
+  that single source.
+* **`155-G5`** — **India**: no India-specific instrument was returned, despite India appearing in a
+  secondary source's list of the region's most detailed binding regimes.
+* **`155-G2`** — **the amending ordinance that must repair art. 18 was not found.** Its existence is
+  inferred from stale cross-references, not observed.
+* **Carried:** **eur-lex, 47th pass.** **`G66-7`, 44th pass** — nothing in this KB has yet been run
+  against a real platform's real data, and this pass's generator validates only its own synthetic
+  input, which is the weakest test available and is labelled as such in the code.
+
+## Pass 155 (2026-12-26) — cross-region reading: **the duty has become a DOCUMENT, and the only region that specified it in full is the one with no implementation and no penalty**
+
+1. 🥇 **Four regions, four different artefacts, and only one of them is a file.** North America
+   binds the **asset** (a latent disclosure inside the bytes). EMEA binds the **marking and the
+   disclosure process**, and has built the platform. APAC binds a **machine-readable annual
+   document with a statutory filing deadline**. LATAM binds a **clock** and, in Mexico, a
+   **performer's voice and likeness**. Pass 154 recorded three artefacts; the fourth is now named,
+   and **a single "AI labelling" product satisfies none of them.**
+2. 🥇🥇 **The most prescriptive instrument on Earth carries no penalty, and the least prescriptive
+   carries the enforcement.** Japan specifies **42 leaves, a two-month deadline and
+   machine-readability** — and its 指針 attaches **no sanctions**, while the Act's enforcement
+   route is 報告徴収 and 勧告. California specifies far less and attaches real consequence. Korea
+   specifies a genus with no species and has suspended enforcement for a year. **Specification
+   depth and enforcement weight are inversely ordered across all four regions on this plane**, and
+   a compliance product priced on statutory detail will be priced wrongly.
+3. 🥇 **Two instruments, one pass, the same hole: machine-readable with no format named.** Japan
+   requires 電子情報処理組織により判読できる and names nothing. Korea permits a machine-readable
+   label and names nothing. **A PDF of a table arguably satisfies both.** That is simultaneously
+   the weakness of the duties and the opening for a vendor, because the first credible
+   serialisation becomes the de facto one — and C2PA already occupies that position one layer down.
+4. **The asymmetry of the pass, inverted from pass 154.** Pass 154 found the region with the
+   weakest duty producing the strongest code. This pass finds **the region with the strongest
+   specification producing no code at all** — the Japanese statute is mirrored on GitHub by at
+   least eight projects and implemented by none, while the Commission's running platform answers a
+   different question. **Mirroring a law is not implementing it, and a census that counts hits
+   rather than classifying paths cannot tell the difference.**
+5. **Nomination for pass 156 arising here:** find the ordinance amendment that must repair art. 18
+   before 2027-03-01, and run this pass's validator against a **real** published Article 28 report.
+   The six-item version is **already in force**, so those reports exist or are overdue — which
+   makes this the first item in 44 passes that can discharge `G66-7` with a public document rather
+   than a client's private data.

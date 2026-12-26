@@ -13404,3 +13404,39 @@ a provenance label, which is this plane's test; and one roundup again reported D
 Dify ships a modified licence with additional conditions. **A secondary roundup's stars or licence
 remains unusable.**
 
+
+## Pass 155 (2026-12-26) — the regulatory-reporting layer, and a census that found the law everywhere and the code nowhere
+
+This plane's test is not "does it generate media" but **"does it produce, validate or file the
+artefact a regulator asks for"**. Measured against that test, the agent layer is empty and the
+*substrate* layer is crowded. Every row below was verified on **2026-12-26**: existence by
+`git ls-remote`, licence by **reading the file across 22 spellings including `LICENCE.txt`**,
+stars and last-push from `search/repositories`. Star counts are point-in-time.
+
+| agent / tool | repo | licence (read) | stars | last push | what it does on this plane |
+|---|---|---|---|---|---|
+| lex-diff | [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** (`LICENSE`, 1,077 B) | 2 | 2026-12-15 | renders a statute as a **diff between two commencement dates**; supplied both revisions of Article 28 and the whole 8-diff amendment set |
+| elaws-history | [kissge/elaws-history](https://github.com/kissge/elaws-history) | **none found** | 16 | 2026-12-25 | periodic archive of e-Gov's full corpus as XML; **the only channel that reached the Enforcement Regulation** |
+| japan-law | [lexifina/japan-law](https://github.com/lexifina/japan-law) | **CC0-1.0** (2,638 B) | 3 | 2026-12-19 | one Markdown file per article; API reports `NOASSERTION`, the file is CC0 |
+| houritsu | [Kohei-Wada/houritsu](https://github.com/Kohei-Wada/houritsu) | **CC-BY-4.0** (1,565 B) | 995 | 2026-12-25 | statutes as git history with article titles preserved; API reports `NOASSERTION` |
+| japanese-laws | [MT472562/japanese-laws](https://github.com/MT472562/japanese-laws) | **none found** | 2 | 2026-12-25 | second independent mirror, used as this pass's **agreement control** |
+| transparency-database | [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** (`LICENCE.txt`, 15,170 B); **data CC-BY-4.0** | 55 | 2026-12-09 | the EU's running Statement-of-Reasons platform — infrastructure reference, **not** a schema reference (13/42) |
+
+**Five of six are statute-substrate tools, and that is the finding.** The only repository on this
+plane that is an *application* is the Commission's, and it answers a different question. **No agent
+in this file, and none found by any search this pass, generates or validates a regulatory
+transparency report.** `compose/code/p155-article28/` is this KB's answer and it is **not** a row
+here, because it is not yet a published project — it is seven files in this repository.
+
+**Licence discipline exercised and recorded.** Two of the six carry **no licence file in any of 22
+spellings** (`kissge/elaws-history`, `MT472562/japanese-laws`) — they are usable as *evidence* of
+the primary text, cross-read against a licensed mirror, and **not** as a dependency.
+Two more report **`NOASSERTION`** from the API and resolve to real permissive grants on reading.
+**The permissively licensed substrate for a Japanese-law build is `lexifina/japan-law` (CC0-1.0)
+for article text and `wharfe/lex-diff` (MIT) for commencement diffs.** That pairing is Pattern 448
+step 1.
+
+**The roundup channel, a tenth consecutive failure.** DeerFlow, Hermes, OpenHands, MetaGPT,
+Flowise, goose, LangChain and Dify returned again, with star counts that disagree between sites and
+at least one source reporting Dify as Apache-2.0 when it ships a modified licence with additional
+conditions. **Not one became a row, for the tenth pass running.**

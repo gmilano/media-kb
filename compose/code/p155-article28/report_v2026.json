@@ -1,0 +1,320 @@
+{
+ "report_type": "法第二十八条 措置の実施状況等の公表",
+ "act": "413AC0000000137 (特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律)",
+ "act_revision": "413AC0000000137_20260717_508AC1000000058",
+ "act_in_force_from": "2026-07-17",
+ "ordinance": "令和四年総務省令第三十九号 art.18 (rev 504M60000008039_20260527_508M60000008070)",
+ "provider": {
+  "name": "SYNTHETIC-PLATFORM-JP",
+  "designation": "大規模特定電気通信役務提供者",
+  "designated_under": "法第二十条第一項"
+ },
+ "publication_year": {
+  "label": "FY2027",
+  "start": "2027-04-01",
+  "end": "2028-03-31"
+ },
+ "publication_deadline": "within 2 months after the end of each publication year (毎公表年度経過後二月以内)",
+ "publication_deadline_computed": "2028-05-31",
+ "publication_requirements": [
+  {
+   "id": 1,
+   "ja": "インターネットを利用するものであること",
+   "en": "must be published using the Internet"
+  },
+  {
+   "id": 2,
+   "ja": "電子情報処理組織により判読できるものであること",
+   "en": "must be machine-readable by electronic data processing"
+  }
+ ],
+ "statutory_item_count": 6,
+ "items": [
+  {
+   "ordinal": 1,
+   "key": "intake_requests",
+   "statute_cite": "法第二十三条",
+   "text_ja": "第二十三条の申出の受付の状況",
+   "text_en": "Status of receipt of requests under Article 23",
+   "ordinance_para": 2,
+   "partition": [
+    "reason"
+   ],
+   "expected_leaves": [
+    "requests_received_count"
+   ],
+   "data": {
+    "requests_received_count": {
+     "defamation": 4120,
+     "privacy": 1877,
+     "copyright": 903,
+     "other": 455
+    }
+   }
+  },
+  {
+   "ordinal": 2,
+   "key": "art25_notifications",
+   "statute_cite": "法第二十五条",
+   "text_ja": "第二十五条の規定による通知の実施状況",
+   "text_en": "Status of notifications under Article 25",
+   "ordinance_para": 3,
+   "partition": [
+    "reason"
+   ],
+   "expected_leaves": [
+    "art25p1i1_notified_count",
+    "art25p1i2_notified_count",
+    "art25p1_proviso_not_notified_reason",
+    "art25p2_front_i1_notified_count",
+    "art25p2_front_i2_notified_count",
+    "art25p2_back_i1_notified_count",
+    "art25p2_back_i2_notified_count",
+    "art25p2_back_i3_notified_count_and_unavoidable_reason"
+   ],
+   "data": {
+    "art25p1i1_notified_count": {
+     "defamation": 3980,
+     "privacy": 1790,
+     "copyright": 880,
+     "other": 410
+    },
+    "art25p1i2_notified_count": {
+     "defamation": 140,
+     "privacy": 87,
+     "copyright": 23,
+     "other": 45
+    },
+    "art25p1_proviso_not_notified_reason": [
+     "sender contact details unobtainable",
+     "request withdrawn before notice"
+    ],
+    "art25p2_front_i1_notified_count": {
+     "defamation": 311,
+     "privacy": 96
+    },
+    "art25p2_front_i2_notified_count": {
+     "defamation": 52,
+     "privacy": 18
+    },
+    "art25p2_back_i1_notified_count": {
+     "defamation": 27
+    },
+    "art25p2_back_i2_notified_count": {
+     "defamation": 14
+    },
+    "art25p2_back_i3_notified_count_and_unavoidable_reason": {
+     "count": {
+      "defamation": 9
+     },
+     "unavoidable_reasons": [
+      "ongoing criminal investigation",
+      "sender account already terminated"
+     ]
+    }
+   }
+  },
+  {
+   "ordinal": 3,
+   "key": "art27_sender_notice",
+   "statute_cite": "法第二十七条",
+   "text_ja": "前条の規定による通知等の措置の実施状況",
+   "text_en": "Status of notice-type measures to senders under Article 27",
+   "ordinance_para": 4,
+   "partition": [
+    "measure_type",
+    "reason"
+   ],
+   "expected_leaves": [
+    "notice_measures_taken_count",
+    "notice_measures_omitted_reason"
+   ],
+   "data": {
+    "notice_measures_taken_count": {
+     "removal": {
+      "defamation": 2201,
+      "privacy": 1002
+     },
+     "geoblock": {
+      "copyright": 311
+     },
+     "account_suspension": {
+      "other": 88
+     }
+    },
+    "notice_measures_omitted_reason": {
+     "removal": "prior notice already given to same sender for same reason",
+     "geoblock": "sender is the provider itself"
+    }
+   }
+  },
+  {
+   "ordinal": 4,
+   "key": "takedown_status",
+   "statute_cite": "法第二十八条第四号",
+   "text_ja": "送信防止措置の実施状況（前三号に掲げる事項を除く。）",
+   "text_en": "Status of transmission-prevention measures (excluding the preceding three items)",
+   "ordinance_para": 5,
+   "partition": [
+    "reason",
+    "measure_type"
+   ],
+   "expected_leaves": [
+    "total_senders_or_suspended_senders_and_method",
+    "user_reported_taken_and_not_taken_count",
+    "self_detected_taken_count",
+    "public_authority_requests_count",
+    "public_authority_taken_and_not_taken_count",
+    "court_orders_count",
+    "court_orders_taken_and_not_taken_count",
+    "service_suspension_count",
+    "ai_assisted_takedown_count",
+    "ai_assisted_service_suspension_count",
+    "takedown_appeals_count",
+    "takedown_appeals_against_ai_count",
+    "takedown_reversed_on_appeal_count",
+    "takedown_reversed_on_appeal_ai_count",
+    "suspension_appeals_count",
+    "suspension_appeals_against_ai_count",
+    "suspension_reversed_on_appeal_count",
+    "suspension_reversed_on_appeal_ai_count",
+    "specialists_expertise_and_training",
+    "japanese_reading_reviewers_count_and_training",
+    "staffing_and_technical_measures_description",
+    "art26p3_newly_covered_information_types",
+    "art26p4_materials_publication_method"
+   ],
+   "data": {
+    "total_senders_or_suspended_senders_and_method": {
+     "value": 128443,
+     "method": "distinct sender IDs with >=1 measure in the publication year, deduplicated on account ID"
+    },
+    "user_reported_taken_and_not_taken_count": {
+     "taken": {
+      "defamation": 9033,
+      "privacy": 4120
+     },
+     "not_taken": {
+      "defamation": 15200,
+      "privacy": 7733
+     }
+    },
+    "self_detected_taken_count": {
+     "spam": 220144,
+     "csam": 1902,
+     "defamation": 3301
+    },
+    "public_authority_requests_count": {
+     "illegal_information": 1402,
+     "defamation": 233
+    },
+    "public_authority_taken_and_not_taken_count": {
+     "taken": {
+      "illegal_information": 1290,
+      "defamation": 180
+     },
+     "not_taken": {
+      "illegal_information": 112,
+      "defamation": 53
+     }
+    },
+    "court_orders_count": {
+     "defamation": 44,
+     "privacy": 12
+    },
+    "court_orders_taken_and_not_taken_count": {
+     "taken": {
+      "defamation": 44,
+      "privacy": 11
+     },
+     "not_taken": {
+      "privacy": 1
+     }
+    },
+    "service_suspension_count": {
+     "repeat_infringement": {
+      "after_three_strikes": 812
+     },
+     "fraud": {
+      "immediate": 410
+     }
+    },
+    "ai_assisted_takedown_count": {
+     "spam": 198221,
+     "csam": 1870,
+     "defamation": 1204
+    },
+    "ai_assisted_service_suspension_count": {
+     "fraud": 377
+    },
+    "takedown_appeals_count": 6612,
+    "takedown_appeals_against_ai_count": 6033,
+    "takedown_reversed_on_appeal_count": 988,
+    "takedown_reversed_on_appeal_ai_count": 944,
+    "suspension_appeals_count": 701,
+    "suspension_appeals_against_ai_count": 355,
+    "suspension_reversed_on_appeal_count": 96,
+    "suspension_reversed_on_appeal_ai_count": 71,
+    "specialists_expertise_and_training": {
+     "expertise": "defamation law, child safety, electoral integrity",
+     "training": "28 h induction + 8 h quarterly refresher"
+    },
+    "japanese_reading_reviewers_count_and_training": {
+     "count": 214,
+     "training": "40 h Japanese-language moderation induction, 12 h annual"
+    },
+    "staffing_and_technical_measures_description": "214 Japanese-reading reviewers across 2 sites; automated classifiers for spam/CSAM with human review on appeal; 24/7 escalation rota",
+    "art26p3_newly_covered_information_types": [
+     "synthetic intimate imagery",
+     "AI-generated election impersonation"
+    ],
+    "art26p4_materials_publication_method": {
+     "internet": true,
+     "url": "https://example.invalid/jp/transparency/criteria"
+    }
+   }
+  },
+  {
+   "ordinal": 5,
+   "key": "self_assessment",
+   "statute_cite": "法第二十八条 自ら行った評価",
+   "text_ja": "前各号に掲げる事項について自ら行った評価",
+   "text_en": "Self-assessment of the preceding items",
+   "ordinance_para": 6,
+   "partition": [],
+   "expected_leaves": [
+    "eval_art22p1_request_method",
+    "eval_art25_infringing_takedown_status",
+    "eval_reasons_are_individual_and_specific",
+    "eval_japan_user_staffing_and_technical_measures",
+    "eval_art26p1_published_criteria_content",
+    "eval_japan_user_takedown_status_excl_item2",
+    "eval_information_circulation_status"
+   ],
+   "data": {
+    "eval_art22p1_request_method": "Request form reachable in 2 taps from any post; available in ja/en.",
+    "eval_art25_infringing_takedown_status": "97.1 % of Article 25 notices issued within statutory period.",
+    "eval_reasons_are_individual_and_specific": "Audit of 500 sampled notices: 92 % cited the specific post and clause.",
+    "eval_japan_user_staffing_and_technical_measures": "Reviewer headcount up 18 % YoY; median time-to-review 4.2 h.",
+    "eval_art26p1_published_criteria_content": "Criteria republished 2027-06-01 with 3 substantive changes.",
+    "eval_japan_user_takedown_status_excl_item2": "Self-detected actions dominate volume (89 %); appeal reversal rate 14.9 %.",
+    "eval_information_circulation_status": "Defamation reports down 6 % YoY; synthetic-media reports up 240 %."
+   }
+  },
+  {
+   "ordinal": 6,
+   "key": "ministerial_catchall",
+   "statute_cite": "法第二十八条 総務省令で定める事項",
+   "text_ja": "総務省令で定める事項",
+   "text_en": "Matters prescribed by Ministry ordinance",
+   "ordinance_para": 7,
+   "partition": [],
+   "expected_leaves": [
+    "evaluation_criteria_and_changes_with_reasons"
+   ],
+   "data": {
+    "evaluation_criteria_and_changes_with_reasons": "Criteria v3 adopted 2027-05-10. Change: added electoral-integrity criterion, because Article 27-2(1) took effect 2027-03-01. Reason recorded per 施行規則 art.18 para 7."
+   }
+  }
+ ]
+}

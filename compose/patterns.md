@@ -22325,3 +22325,146 @@ reimplement, not fork**, and that distinction belongs in the first scoping conve
 **and** the licence gap are simultaneously known. **The permissive implementation does not exist** —
 and that is the build, not the research.
 
+
+## Pattern 447 — Source a delegated obligation: the Act tells you it exists, the ordinance tells you what to build (replaces Pattern 446 step 1)
+
+**Problem.** Pattern 446 sourced Japan's Article 28 obligation from the Act and modelled "the seven
+items of Article 28(1)" as the schema. Measured this pass, that produces a **six-field form against
+a seven-item law**, with no deadline and no format requirement — because the Act states headings and
+delegates everything else with the words 総務省令で定めるところにより.
+
+**The recipe.**
+
+1. **Resolve the promulgation numbers for BOTH instruments.** The Act is `413AC0000000137`; its
+   Enforcement Regulation is `504M60000008039` (令和四年総務省令第三十九号), amended by
+   `508M60000008070` effective **2026-05-27**. Never key on the statute's name: that returned **344**
+   `search/code` hits, usable as a locator and useless as a count.
+2. **Pull the Act's revisions as a diff across the commencement date** with
+   [`wharfe/lex-diff`](https://github.com/wharfe/lex-diff) (**MIT**, 1,077 B, 2★, pushed 2026-12-15):
+   `frontend/public/data/413AC0000000137_2027-02-28_2027-03-01.json`. Its `stats` block gives
+   `added/modified/deleted` and its `diffs[]` carry `paragraphs_before` and `paragraphs_after`
+   verbatim — which is what makes a renumbering visible at all.
+   **Also pull the earlier phase.** `413AC0000000137_2026-07-16_2026-07-17.json` reports
+   `main: 0` — **no operative article changed on the promulgation date**, only four supplementary
+   provisions. Without that file you cannot tell which phase introduced which text, and this pass
+   used it to withdraw a causal claim (see Pattern 449).
+3. **Pull the ordinance from the archive**, because no diff service carried it:
+   [`kissge/elaws-history`](https://github.com/kissge/elaws-history) (**no licence file**, 16★,
+   pushed 2026-12-25),
+   `all_xml/504/504M60000008039_20260527_508M60000008070/…xml` (74,324 B).
+   **Cross-read it against a licensed mirror** —
+   [`lexifina/japan-law`](https://github.com/lexifina/japan-law) (**CC0-1.0**),
+   `ministerial-ordinance/internal-affairs/2022/039/art-018.md` — so the text you rely on has a
+   grant behind it even when the archive you found it in does not.
+4. **Build from the ordinance's leaves, not the Act's headings.** Art. 18 expands six statutory
+   headings into **42 leaves**, adds the filing deadline (**毎公表年度経過後二月以内**) and the two
+   publication-method requirements, one of which is **machine-readability**.
+
+**The reusable rule.** `155-R3`: *an Act is not the specification of a duty it delegates.* Check for
+施行規則 / 省令 / 政令 before scoping any Japanese compliance build, and for the equivalent
+subordinate instrument in any civil-law regime.
+
+## Pattern 448 — The Article 28 report generator, built (supersedes Pattern 446)
+
+**Status: BUILT and RUNNING.** `compose/code/p155-article28/` — 7 source files, two Act revisions,
+42 leaves, 10 negative controls, all green. Not a design sketch.
+
+**Wire-up.**
+
+1. **Schema (`schema_art28.py`).** Key every item on its **statutory cross-reference**; carry the
+   ordinal as a per-revision attribute (`{"v2026": 5, "v2027": 6}`). This is not fastidiousness:
+   `508AC1000000058` **inserts** the new duty at position 5 and renumbers the self-assessment 5→6
+   and the ministerial catch-all 6→7. **A generator keyed on the ordinal files the self-assessment
+   under the election-measures heading on 2027-03-01 and exits 0.**
+2. **Partitioning, per sub-item.** Attach 区分 to **leaves**, not items — **19 of 42** carry it. In
+   art. 18 para 5, sub-items **2–10** are partitioned and **11–23** are not, so the AI-moderation
+   *volume* figures must be broken down by reason while the AI *appeal and reversal* figures may be
+   bare integers. Reading it item-wide fails a conformant report (`155-D3`).
+3. **Deadline (`generate.py: deadline()`).** 毎公表年度経過後二月以内 under **民法 143**: the period
+   starts the day *after* the year end (初日不算入) and ends the day *before* the corresponding day.
+   A year ending **2028-03-31** is due **2028-05-31**, *not* 2028-06-01. **Control it against
+   hand-computed dates, not a re-derivation of your own formula** — the first control here
+   re-derived the same wrong rule and reported 0 mismatches over 24 cases (`155-D2`).
+4. **Emit machine-readable output.** Art. 18 para 1 item 2 requires
+   電子情報処理組織により判読できるもの. JSON satisfies it; so, arguably, does a PDF table, because
+   **no instrument names a serialisation** (`155-G3`). Emit JSON and say why.
+5. **Validate, and make the validator capable of failing.** `validate.py` runs C1–C6; `test_negative.sh`
+   mutates the generated report ten ways and asserts the exit code. **The decisive pair is `N4`/`N4b`:**
+   flattening sub-item 9 to a scalar must FAIL and flattening sub-item 12 must PASS. A validator that
+   cannot tell those apart has not read the ordinance.
+6. **Leave item 5 structurally empty and labelled.** It has **no implementing paragraph**; the shape
+   in `synthetic_ops.json` follows the **指針案 decided 2026-12-15** and is marked provisional in the
+   output itself. Do not hard-code a guess as if it were schema.
+
+**What to tell a client.** The deliverable is a **document with a statutory filing deadline**, not a
+labelling feature. The six-item version is **already in force**; the seven-item version commences
+**2027-03-01**; the 指針 is expected to promulgate in **early January 2027**; first application is the
+**April 2027** unified local elections. **The build window between a knowable specification and
+commencement is about six weeks**, which is the real content of Pattern 446's two-phase warning.
+
+## Pattern 449 — Use the Commission's platform for its plumbing and nothing else
+
+**Problem.** Pattern 446 said "start from the reference design, do not adopt it", naming
+[`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database)
+and framing **GPL-2.0** as the obstacle. Measured this pass, the licence is the *smaller* problem.
+
+**The measurement.** `dsa_gap.py` maps Article 28's 42 leaves onto the Commission's 38-column
+`statements_beta` schema, with a control that fails if the map names a column the migration lacks
+(**0 bogus columns**). Result: **13 / 42 leaves (30 %)**, **3 of 7 items mapping to nothing**, **no
+redress surface at all**, and a different cardinality — one row per moderation **decision** against
+one **document** per provider per year.
+
+**So take these four things and leave the field list.** Structured submission with validation at the
+boundary; a retention policy; a public dashboard; a researcher-access API. Those are the parts that
+generalise, and they are the parts a client will otherwise under-scope.
+
+🥇 **And get the licence right, because it is two licences.**
+
+| signal | says | use |
+|---|---|---|
+| `LICENCE.txt` (root, **British spelling**, 15,170 B) | **GNU GPL v2** | the **software** — read, do not fork |
+| `composer.json` | `{"name":"laravel/laravel","license":"MIT"}` | **nothing** — the unmodified Laravel skeleton; a trap for package scanners |
+| `resources/markdown/data-license.md` | **CC BY 4.0**, Commission Decision 2011/833/EU | the **data** — and the schema is expressed in the data |
+
+**Reimplementing the Commission's model is an attribution step under CC BY 4.0, not a clean-room
+exercise under GPL-2.0.** That materially cheapens the engagement Pattern 446 priced.
+
+**Correction this pattern carries.** Pass 154 recorded that the 2026 amendment "also de-risks
+enforcement" by creating a liability shield in Article 4. **Article 4's shield is real** —
+第四条（公職の候補者等に係る特例）, 賠償の責めに任じない for takedowns of election-campaign
+文書図画 — **but the amendment did not create it.** The 2027-03-01 phase changes Article 4 by
+**four characters** (`五第一項` → `四`), a cross-reference repair, and the 2026-07-17 phase changed
+**no operative article at all**. The shield pre-dates both phases. **The duty-plus-protection
+framing does not survive, and a business case built on it should not be presented.**
+
+## Pattern 450 — The three-posture labelling matrix, for a client shipping to all of them
+
+**Problem.** "AI labelling compliance" is sold as one product. Measured across four regions on this
+plane, it is **four artefacts**, and a single implementation satisfies none of them.
+
+| region | what is bound | artefact | format named? | enforcement |
+|---|---|---|---|---|
+| North America (California) | the **asset** | machine-detectable latent disclosure in the bytes; platforms must let users **inspect** it (AB 853, platforms 2027, devices 2028) | effectively yes, via C2PA-shaped practice | real |
+| EMEA (EU) | the **marking** and the disclosure **process** | Article 50 marking + Code of Practice, provider and deployer sections | no, but the Code shapes it | applies since 2026-08-02 |
+| APAC (Japan) | the **process**, and its **publication** | a 42-leaf **machine-readable annual document**, filed within 2 months of year end | 🔴 **no** | 報告徴収 / 勧告, **no penalties in the 指針** |
+| APAC (Korea) | the **notice** | human-perceivable **or** machine-readable label, plus a text/audio notice at least once | 🔴 **no** | grace period ≥ 1 year |
+| LATAM (Brazil) | the **clock** | no publication from 72 h before voting to 24 h after | n/a | TSE Resolution 23,755/2026, in force |
+
+**The recipe for a multi-region client.**
+
+1. **Write the label once, to C2PA**, because it is the only format any instrument effectively
+   expects and it satisfies the two that name none. Use the propagator architecture of Patterns
+   444–445 (sequence first, then classify the offset boxes).
+2. **Add a UI notice layer**, because Korea requires one *even when* the machine-readable route is
+   taken, and Japan's 指針案 exemplifies a **warning display on AI-generated content**. This is the
+   cheapest item on the list and the one most often missed.
+3. **Add the reporting job separately** (Pattern 448). It shares no code with the labelling path and
+   it has the only statutory deadline in the matrix.
+4. **Add an electoral blackout rule** for Brazil, keyed to the election calendar, not to content.
+5. **Price specification depth and enforcement weight independently.** 🥇 On this plane they run
+   **inversely**: Japan specifies 42 leaves and attaches no penalty; California specifies far less
+   and attaches real consequence. **A compliance product priced on statutory detail is priced
+   wrongly.**
+
+**Commercial note.** Only item 1 is in this KB's existing engineering. Items 2–4 are each under a
+fortnight, and item 3 is the one with a date on it.

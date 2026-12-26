@@ -1,0 +1,65 @@
+{
+  "_comment": "SYNTHETIC operational data for one publication year. Not real platform data. Shapes mirror 施行規則 art.18: counts are partitioned (区分) by reason / measure type, never bare scalars.",
+  "provider": {"name": "SYNTHETIC-PLATFORM-JP", "designation": "大規模特定電気通信役務提供者", "designated_under": "法第二十条第一項"},
+  "publication_year": {"label": "FY2027", "start": "2027-04-01", "end": "2028-03-31"},
+  "intake": {"requests_received": {"defamation": 4120, "privacy": 1877, "copyright": 903, "other": 455}},
+  "art25": {
+    "p1_i1_notified": {"defamation": 3980, "privacy": 1790, "copyright": 880, "other": 410},
+    "p1_i2_notified": {"defamation": 140, "privacy": 87, "copyright": 23, "other": 45},
+    "p1_proviso_not_notified_reasons": ["sender contact details unobtainable", "request withdrawn before notice"],
+    "p2_front_i1_notified": {"defamation": 311, "privacy": 96},
+    "p2_front_i2_notified": {"defamation": 52, "privacy": 18},
+    "p2_back_i1_notified": {"defamation": 27},
+    "p2_back_i2_notified": {"defamation": 14},
+    "p2_back_i3": {"count": {"defamation": 9}, "unavoidable_reasons": ["ongoing criminal investigation", "sender account already terminated"]}
+  },
+  "art27": {
+    "notice_measures_taken": {"removal": {"defamation": 2201, "privacy": 1002}, "geoblock": {"copyright": 311}, "account_suspension": {"other": 88}},
+    "notice_measures_omitted_reasons": {"removal": "prior notice already given to same sender for same reason", "geoblock": "sender is the provider itself"}
+  },
+  "takedown_japan_users": {
+    "total_senders": {"value": 128443, "method": "distinct sender IDs with >=1 measure in the publication year, deduplicated on account ID"},
+    "user_reported": {"taken": {"defamation": 9033, "privacy": 4120}, "not_taken": {"defamation": 15200, "privacy": 7733}},
+    "self_detected_taken": {"spam": 220144, "csam": 1902, "defamation": 3301},
+    "public_authority_requests": {"illegal_information": 1402, "defamation": 233},
+    "public_authority_outcome": {"taken": {"illegal_information": 1290, "defamation": 180}, "not_taken": {"illegal_information": 112, "defamation": 53}},
+    "court_orders": {"defamation": 44, "privacy": 12},
+    "court_orders_outcome": {"taken": {"defamation": 44, "privacy": 11}, "not_taken": {"privacy": 1}},
+    "service_suspension": {"repeat_infringement": {"after_three_strikes": 812}, "fraud": {"immediate": 410}},
+    "ai_assisted_takedown": {"spam": 198221, "csam": 1870, "defamation": 1204},
+    "ai_assisted_service_suspension": {"fraud": 377},
+    "takedown_appeals": 6612,
+    "takedown_appeals_against_ai": 6033,
+    "takedown_reversed_on_appeal": 988,
+    "takedown_reversed_on_appeal_ai": 944,
+    "suspension_appeals": 701,
+    "suspension_appeals_against_ai": 355,
+    "suspension_reversed_on_appeal": 96,
+    "suspension_reversed_on_appeal_ai": 71,
+    "specialists": {"expertise": "defamation law, child safety, electoral integrity", "training": "28 h induction + 8 h quarterly refresher"},
+    "japanese_reading_reviewers": {"count": 214, "training": "40 h Japanese-language moderation induction, 12 h annual"},
+    "staffing_and_technical": "214 Japanese-reading reviewers across 2 sites; automated classifiers for spam/CSAM with human review on appeal; 24/7 escalation rota",
+    "art26p3_newly_covered_types": ["synthetic intimate imagery", "AI-generated election impersonation"],
+    "art26p4_publication_method": {"internet": true, "url": "https://example.invalid/jp/transparency/criteria"}
+  },
+  "art27_2_election_measures": {
+    "_note": "No implementing paragraph exists in 施行規則 art.18 as of its 2026-05-27 revision. Shape below follows the 指針案 decided 2026-12-15, NOT a statutory schema, and is explicitly provisional.",
+    "demonetisation": {"accounts_demonetised": 412, "basis": "repeat electoral disinformation"},
+    "ai_content_warning_labels": {"applied": 88021},
+    "inauthentic_mass_posting": {"networks_actioned": 37, "accounts_actioned": 21044},
+    "authoritative_information_promotion": {"candidate_or_official_panels_shown": 4100000},
+    "sender_location_disclosure": {"accounts_with_location_shown": 1877000}
+  },
+  "self_assessment": {
+    "eval_art22p1_request_method": "Request form reachable in 2 taps from any post; available in ja/en.",
+    "eval_art25_infringing_takedown_status": "97.1 % of Article 25 notices issued within statutory period.",
+    "eval_reasons_are_individual_and_specific": "Audit of 500 sampled notices: 92 % cited the specific post and clause.",
+    "eval_japan_user_staffing_and_technical_measures": "Reviewer headcount up 18 % YoY; median time-to-review 4.2 h.",
+    "eval_art26p1_published_criteria_content": "Criteria republished 2027-06-01 with 3 substantive changes.",
+    "eval_japan_user_takedown_status_excl_item2": "Self-detected actions dominate volume (89 %); appeal reversal rate 14.9 %.",
+    "eval_information_circulation_status": "Defamation reports down 6 % YoY; synthetic-media reports up 240 %."
+  },
+  "ministerial_catchall": {
+    "evaluation_criteria_and_changes_with_reasons": "Criteria v3 adopted 2027-05-10. Change: added electoral-integrity criterion, because Article 27-2(1) took effect 2027-03-01. Reason recorded per 施行規則 art.18 para 7."
+  }
+}

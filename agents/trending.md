@@ -9,6 +9,46 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 155) — 🥇🥇🥇 **the statute is mirrored on GitHub eight times over and implemented nowhere: 39 path-classified hits are ALL statute dumps, so this pass built the generator**
+
+**The census that matters this pass is a negative one, and it is negative because the paths were
+classified rather than the hits counted.** `"送信防止措置の実施状況"` — wording taken from Japan's
+own Enforcement Regulation — returns **39** results. Every single one resolves to `all_xml/`,
+`laws/`, `doc/`, `raw/`, `output/laws/markdown/`, `ref_json/`, two test-fixture corpora or one RAG
+evaluation dataset. **Not one is a schema, a migration or a generator.** The most specific possible
+key, the new item 5's own wording `"前条第一項の規定による措置の実施状況"`, returns **three** —
+all three being the same law in three mirrors.
+
+**New agents and tools this pass** — all verified live by `git ls-remote`, licence by **reading the
+file in both spellings**, stars and push dates from `search/repositories`:
+
+| agent / tool | repo | licence (read) | stars | last push | why it is here |
+|---|---|---|---|---|---|
+| lex-diff | [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** (`LICENSE`, 1,077 B) | 2 | 2026-12-15 | stores a statute as a **diff between two commencement dates** — the only channel that answered "what changes on 2027-03-01" |
+| elaws-history | [kissge/elaws-history](https://github.com/kissge/elaws-history) | **none found** (22 spellings) | 16 | **2026-12-25** | periodic archive of the complete e-Gov corpus; the only source for the **Enforcement Regulation** |
+| japan-law | [lexifina/japan-law](https://github.com/lexifina/japan-law) | **CC0-1.0** (`LICENSE`, 2,638 B) | 3 | 2026-12-19 | one **article per file** (`act/2001/137/art-028.md`); API field says `NOASSERTION`, reading resolves it |
+| houritsu | [Kohei-Wada/houritsu](https://github.com/Kohei-Wada/houritsu) | **CC-BY-4.0** (`LICENSE`, 1,565 B) | **995** | 2026-12-25 | statutes as git history, one commit per amendment; API field says `NOASSERTION` |
+| japanese-laws | [MT472562/japanese-laws](https://github.com/MT472562/japanese-laws) | **none found** | 2 | 2026-12-25 | second independent mirror — used as the **agreement control** on the Article 28 text |
+
+**Two badge-versus-bytes disagreements in eight repositories.** `lexifina/japan-law` and
+`Kohei-Wada/houritsu` both report **`NOASSERTION`** from the API and both carry a real permissive
+grant in the file — **CC0-1.0** and **CC-BY-4.0** respectively. `NOASSERTION` is not "no licence";
+it is "GitHub declined to classify", and reading resolves it in 2 of 2 cases here.
+
+🔴 **And a licence-probe defect of this pass's own making (`155-D4`):** the probe tried `LICENSE`,
+`LICENSE.md`, `LICENSE.txt`, `COPYING` and `LICENCE` — **but not `LICENCE.txt`** — and so reported
+the **European Commission's own repository as unlicensed**. The grant is in `LICENCE.txt`, British
+spelling, **15,170 B, GNU GPL v2**. GitHub's own API classifies it correctly, so the KB's GPL-2.0
+figure was right and the probe was wrong; but any third-party scanner probing a single spelling
+inherits the defect. **`LICENCE.txt` is now in the probe list.**
+
+**The secondary roundups, a TENTH consecutive pass.** `top open source AI agents media 2026 github
+MIT` returned **DeerFlow, Hermes, OpenHands, MetaGPT, Flowise, goose, LangChain and Dify**, with
+conflicting star counts across sites and at least one source again reporting **Dify as Apache-2.0**
+when Dify ships a modified licence with additional conditions. **Not one became a row — a tenth
+pass.** None of them writes, reads, validates or files a regulatory report, which is this plane's
+test. **A secondary roundup's stars or licence remains unusable.**
+
 ## 2026-12-26 (pass 154) — 🥇🥇🥇 **the architecture this KB nominated for itself is BACKWARDS, and the correct order is the exact reverse: `+faststart` after the label destroys it in 4 of 4 profiles at exit 0, `+faststart` before the label preserves it and decodes**
 
 **Scored against what was built and run, not against what was read about.** Nomination 1 for this pass

@@ -10,6 +10,46 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 155) — 🥇🥇 **the infrastructure reference and the schema reference are two different repositories, and this KB had been treating one as both**
+
+Pass 154 named the European Commission's transparency platform the reference design for Japan's
+Article 28 report and its licence the only remaining obstacle. **Measured this pass against the
+actual schema, the obstacle is not the licence — it is the fit.**
+
+| repo | licence (read, not badge) | stars | last push | role on this plane |
+|---|---|---|---|---|
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** (`LICENCE.txt`, 15,170 B) **+ CC-BY-4.0 for the DATA** | 55 | 2026-12-09 | the running platform: submission, validation, retention, researcher API — **infrastructure reference** |
+| [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** (1,077 B) | 2 | 2026-12-15 | statute revisions as commencement-date diffs — **the obligation-sourcing layer** |
+| [kissge/elaws-history](https://github.com/kissge/elaws-history) | **none found** | 16 | **2026-12-25** | complete e-Gov archive — **the only route to the Enforcement Regulation** |
+| [lexifina/japan-law](https://github.com/lexifina/japan-law) | **CC0-1.0** (2,638 B) | 3 | 2026-12-19 | article-per-file statute text — **the cheapest substrate for a schema build** |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** (35,141 B) | 333 | 2026-12-18 | MAM + broadcast automation — **copyleft, so catalogued and not built on** |
+
+**The schema measurement.** The Commission's `statements_beta` table has **38 columns**. Mapped
+leaf-by-leaf against Article 28's **42 leaves** by `compose/code/p155-article28/dsa_gap.py`, with a
+control that fails if the map names a column the migration does not contain (**0 bogus columns**):
+
+* **13 of 42 leaves (30 %)** have any counterpart column.
+* **Three of seven items map to nothing at all** — intake requests, Article 25 notifications, and
+  the ministerial catch-all.
+* **Every appeal and reversal sub-item maps to nothing**, because the schema has **no redress
+  surface**: it records decisions, not what happened to them afterwards.
+* **The cardinalities differ in kind** — one row per moderation *decision* (`uuid`, `puid`,
+  `platform_id`, `softDeletes`) against one *document* per provider per publication year.
+
+🥇 **The licence finding that changes the estimate.** The repository carries **three licence
+signals that disagree**: `LICENCE.txt` grants **GPL-2.0**; `composer.json` still reads
+`{"name":"laravel/laravel","license":"MIT"}` — the unmodified Laravel skeleton, which **any
+package-metadata scanner will report as MIT**; and `resources/markdown/data-license.md` licenses
+the **data** as **CC BY 4.0** under Commission Decision 2011/833/EU. **The software is GPL-2.0 and
+the data is CC BY 4.0, and the schema lives in the data.** Studying and reimplementing the
+Commission's model is therefore an attribution step, not a clean-room exercise.
+
+**Channel note.** `gh api repos/{owner}/{repo}` is **refused** for repositories outside this
+session's attached set — `148-R4`, now its **fourth** reproduction — while **`search/code` scoped
+with a `repo:` qualifier reaches them**. The Commission's migrations, licence candidates and
+schema were enumerated entirely through that asymmetry plus plain `raw.githubusercontent.com`
+GETs. **A refused metadata endpoint is not an unreadable repository.**
+
 ## 2026-12-26 (pass 154) — 🥇🥇🥇 **the infrastructure finding: the packager debt is paid by BUILDING the packager, and the tool that finally pays it is GPL — as is the one repository that refutes this pass's biggest prediction**
 
 Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.

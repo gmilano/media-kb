@@ -7930,3 +7930,34 @@ that re-attaches the label *after* `moov` is relocated, **and** corrects the abs
 **That is a fortnight of engineering against a named acceptance test, and no platform in this file
 does it.**
 
+
+## Pass 155 (2026-12-26) — the platform question answered in the negative, and one real MAM found
+
+The vertical search for this plane — `open source platform media ERP CRM MIT Apache broadcast asset
+management` — returned **no platform that combines media asset management with the enterprise layer**,
+and the two MAM candidates it did return are **both copyleft**:
+
+| platform | repo / site | licence (read) | stars | last push | verdict for Globant |
+|---|---|---|---|---|---|
+| Nebula | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** (`LICENSE`, 35,141 B) | 333 | 2026-12-18 | real MAM + broadcast automation, in 24/7 use since 2012 — **copyleft, so integrate at the API, do not fork** |
+| OpenBroadcaster | openbroadcaster.com | not read this pass | — | — | MAM for broadcasters and archivists; **licence unverified and therefore not asserted** |
+| Apache OFBiz | the ERP side | **Apache-2.0** | — | — | the only permissive enterprise layer the search surfaced; no media-specific functionality |
+
+**The honest answer is that this vertical does not exist as a single product**, and pairing a
+copyleft MAM with a permissive ERP is an integration, not a platform. That is written down here
+rather than filled with a plausible row.
+
+🥇 **What this plane actually needs, and no platform in this file provides.** Japan's Article 28
+report must be produced **from operational moderation data**, **partitioned by reason and measure
+type on 19 of its 42 leaves**, filed **within two months of the publication year's end**, and be
+**machine-readable**. Six of its sub-items count **AI-assisted** moderation and reversal
+specifically. **No MAM, no CMS and no moderation platform in this KB emits that document** — and
+the European Commission's own transparency platform, which is the closest running system on Earth,
+covers **13 of the 42 leaves** and has **no redress surface at all**, so every appeal figure would
+have to come from somewhere else.
+
+**That is a precise statement of work rather than a gap:** an aggregation job over an existing
+moderation pipeline, a 42-leaf schema with per-sub-item partitioning rules, a validator, and a
+machine-readable filing artefact — **built against a schema that changes on 2027-03-01 and whose
+subordinate instrument is currently out of step with its parent Act.** A reference implementation
+of exactly that, with controls, is in `compose/code/p155-article28/`.

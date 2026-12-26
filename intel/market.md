@@ -34871,3 +34871,153 @@ minors-facing safeguard review for any generative service — bundled with the M
 under the LFCA as published, with the reglamento-dependent items **explicitly deferred and dated**.
 🥇 **This is the only engagement in this pass that a labelling pipeline cannot be resold into**, which
 is exactly why it is worth building separately rather than discounting as a regional variant.
+
+## Opportunities by region — pass 170 (2026-12-26): the SYMMETRIC-GRANT plane, **the first plane in this KB read from a PRIMARY statute in an Asian language, and the first where the primary text contradicts the secondary consensus on the class of the obligation rather than on its date**
+
+Every regional statement in this section below is marked **PRIMARY** where it was read from
+statutory text this pass, and **secondary** where it is a law-firm alert or press report. For 169
+passes this plane had no primary sources at all (`Trend 757`). It now has one, and it changed what
+the KB believes.
+
+### North America
+
+**PENDING, with six days on the clock — and the KB already covered the axis the nomination said it
+had missed.** California **SB 1050** (Chapter 246, signed **2026-09-16**) is operative
+**2027-01-01**: on the date of this pass it remains a **signed bill and not in-force law**, and the
+honest verdict is PENDING with a dated expiry, exactly as `169-P6` recorded for the Mexican
+reglamento. *(secondary — the statute itself was not read this pass; recorded as a debt below.)*
+
+| instrument | status on 2026-12-26 | reach | enforcement |
+|---|---|---|---|
+| **New York** synthetic-performer disclosure | **in force 2026-06-09** | label when an AI performer appears **at all**; **audio-only advertisements excluded** | AG-enforced |
+| **California SB 1050** | **6 days to operative** | AI "synthetic performer" **prominently featured**; **covers audio-only advertisements and AI voices**; no actual-knowledge requirement | **False Advertising Law** → private right of action |
+| **Hawaii** | in force since July 2026 | third state | — |
+
+🔴 **`170-P6` is refuted by this KB's own Pattern 494**, written on this same date by the pass that
+nominated it: that pattern already branches on audio-only advertisements, naming them as one of
+three ways SB 1050 *"breaks existing compliance work"*. **A nomination is a memory, and what a pass
+remembers least reliably is what it did last** — `168-R2`, now a **fifth** reproduction, and the
+first in which the forgotten work is **less than a day old**.
+
+**Opportunity.** The pre-operative sweep (Pattern 494) is live for six more days and then becomes a
+remediation engagement at a higher price. The differentiator is the **audio-only** branch: an
+inventory built for New York is **structurally incomplete** for California, because New York
+excludes exactly what California covers.
+
+### EMEA
+
+**The deployer clock passed 24 days ago and nothing in this KB marks it as expired.** AI Act
+**Article 50** transparency obligations applied from **2026-08-02**; the 2026 AI Omnibus (Council,
+2026-06-29) gave systems already on the market until **2026-12-02** to meet the updated
+requirements. *(secondary.)*
+
+| fact | reading |
+|---|---|
+| **2026-12-02 marking deadline** | **expired**; it was a transitional clock for existing systems, not a postponement of deployer duties |
+| Code of Practice on Transparency of AI-Generated Content | published **2026-06-10**, **voluntary**; EMFA media service providers may rely on existing editorial procedures for the disclosure exception |
+| **EBU + private broadcaster pushback (June 2026)** | European broadcasters asked the Commission to label **LESS**, arguing the draft defines deepfake so broadly that non-deceptive content gets labelled |
+| artistic/creative/satirical/fictional works | **lighter-touch** permitted under the Act |
+| passive distribution | broadcasters are **not deployers** when passively distributing, but are encouraged to **preserve** labels applied upstream |
+
+📌 **EMEA and APAC have now converged on the same carve-out from opposite directions.** The EU's
+lighter touch for *evidently artistic, creative, satirical or fictional* work is a near-twin of
+Korean Article 31 ¶③'s artistic branch, read **PRIMARY** this pass. Two of the four regions
+therefore protect creative output **in the text of the instrument itself** — which is the first
+genuinely cross-regional product constraint this KB has been able to state from a primary source on
+either side.
+
+**Opportunity.** Label **preservation** rather than label **generation**: the obligation on a
+broadcaster that passively distributes is to keep upstream provenance intact, and that is a
+pipeline-integrity problem on permissive C2PA tooling, not a labelling product.
+
+### APAC
+
+🥇🥇🥇 **PRIMARY, and it corrects this KB.** The **Framework Act on the Development of Artificial
+Intelligence and the Creation of a Foundation for Trust** (인공지능 발전과 신뢰 기반 조성 등에 관한
+기본법, 법령ID **014820**) was read **verbatim from two independent open source mirrors**, compared
+article by article, **identical to one character**.
+
+| what this KB published (from press) | what Article 31 actually says |
+|---|---|
+| invisible **watermarks** for generative output | 🔴 **`워터마크` occurs 0 times in the 67,678 B Act** (controls: `인공지능` 394, `생성형` 4, `예술적` 1; must-miss `비가시`/`가시` 0). ¶② requires **`표시`**, a display/mark; ¶④ delegates **method and exceptions to Presidential Decree** |
+| a **two-tier** scope | **three tiers**: ¶① advance notice the product runs on AI · ¶② marking of generative output · ¶③ clear notice for virtual **sound, image or video** hard to distinguish from reality |
+| — | 🥇 **¶③ artistic carve-out**: for an *"artistic or creative expression"* the notice may be given *"in a manner that does not impair exhibition or enjoyment"* |
+| fines for labelling failures | **only ¶① is directly fineable** (제43조 lists `제31조제1항` only); ¶②/¶③ run through the 제40조제3항 **order-then-fine** ladder |
+| "in force since 2026-01-22" | ✅ **confirmed from the statute's own 부칙 제21311호**: *"이 법은 2026년 1월 22일부터 시행한다"* |
+| — | a **pending amendment** (제22076호, 2026-10-20) takes effect **2027-04-21** and **does not touch Article 31** |
+
+Korea's reach is **extraterritorial** (Art. 4: conduct abroad affecting the domestic market or
+users). Content industries — gaming, media, webtoons — objected that watermark application would
+*"impair productivity and diminish the value of creative output"*; penalties carry a grace period of
+at least a year. *(secondary, for the reaction and the grace period only.)*
+
+🔴 **Japan remains an informed gap, a third pass.** No Japanese instrument for AI content labelling
+in media was found this pass. Healthcare's `3052-G4` names the same hole for the same reason — the
+probe, not the country — and media inherits the lesson without having paid it: **nothing was
+searched in Japanese this pass**, so the correct record is *not searched*, not *not found*.
+
+**Opportunity.** Korea is the only region where the compliant engagement is now specifiable from
+primary text: a **disclosure surface** (not a steganographic encoder), a **three-branch** notice
+policy, and the **¶③ artistic branch** for anything in a creative work. Extraterritoriality means a
+LATAM or EMEA studio shipping to Korean users is in scope.
+
+### LATAM
+
+**Mexico remains the only enacted performer-consent instrument in the region, and this pass adds no
+primary reading to pass 167's.** Article 29 of the **Ley Federal de Cine y el Audiovisual**
+(published 2026-05-22, read VERBATIM from two mirrors at pass 167) requires **prior performer
+authorisation** for AI dubbing, covers *cualquiera de las lenguas nacionales* — Spanish **and** the
+68 indigenous languages — and carries an accessibility carve-out permitting delivery *a través de
+herramientas tecnológicas*.
+
+| country | status on 2026-12-26 | source grade |
+|---|---|---|
+| **Mexico** | **enacted**; Art. 29 consent duty live | **PRIMARY** (pass 167) |
+| **Brazil** | 🔴 **bill and lobbying stage only** — United Voice Artists introduced a dubbing-protection bill; the dubbing professionals' association is lobbying for explicit AI provisions in the pending AI legislation. **No enacted instrument** | secondary |
+| **Argentina** | guild pressure, **no enacted instrument** (pass 169) | secondary |
+| **Colombia** | **returned nothing again** | informed gap |
+
+**Market facts.** Mexico produces **well over two-thirds of all dubbing in the hemisphere**;
+industry estimates put the sector at ~1,000 direct and up to 6,000 indirect jobs. TelevisaUnivision
+is dubbing telenovelas with AI for ViX (July 2026); Amazon Prime Video ran an AI dubbing pilot.
+Grande Studios (Mexico) positions AI as **workflow efficiency, not performance replacement** —
+which is precisely the Art. 29-compliant shape.
+
+**Opportunity.** Unchanged and now sharper against Korea: LATAM's binding axis is **consent and
+corporate form**, not labelling. A labelling pipeline satisfies **nothing** in Mexico. The sellable
+asset is a **consent and rights ledger** keyed to performer identity, with the **indigenous-language
+branch** — forbidden to automate under Art. 29, and *funded* for human delivery by a neighbouring
+article.
+
+## Pass 170 (2026-12-26) — cross-region reading: **the two regions that protect creative work in the TEXT of the instrument are the two this KB can now read PRIMARY — and the duty splits by CLASS, not by strictness**
+
+For 169 passes this KB ranked the four regions by **how strict** their instruments are. Reading one
+of them in the original says the ranking was the wrong axis. **The regions differ by the CLASS of
+duty, and a product that satisfies one class satisfies none of the others:**
+
+| region | class of duty | what a compliant product must DO | does a labelling pipeline satisfy it? |
+|---|---|---|---|
+| **North America** | **disclosure in advertising** | label synthetic performers in ads; **audio-only included in CA, excluded in NY** | partly — and an NY-shaped inventory is incomplete for CA |
+| **EMEA** | **disclosure + preservation** | mark at generation; **preserve** upstream labels when passively distributing | partly — preservation is a pipeline-integrity duty, not a labelling one |
+| **APAC** | **notice, in three branches** | advance notice of AI operation (**the only fineable one**), marking of generative output, clear notice for realistic synthetic A/V, **artistic branch** | ❌ **no** — ¶① is a *product* disclosure, not a content label, and it is the only directly fineable clause |
+| **LATAM** | **consent and corporate form** | obtain **prior performer authorisation**; cover indigenous languages | ❌ **no** — consent is obtained before generation, not disclosed after |
+
+📌 **Three of four regions cannot be satisfied by the thing the whole industry is building.** The
+labelling pipeline is the standard answer, and it is the complete answer in **none** of the four:
+North America needs an ad-inventory branch, EMEA needs preservation, APAC's only fineable duty is a
+**product-level** notice, and LATAM needs consent capture upstream of generation entirely.
+
+🥇 **`170-P9` HOLDS, a TENTH consecutive pass, and it must still be said per axis.** On **coverage**
+LATAM leads this KB's market file (929 mentions against APAC 883, EMEA 840, North America 587). On
+**primary-source grade** LATAM and APAC are now the only two regions read verbatim, and North
+America — the region with three state statutes — has **none**. On **permissive owner location**
+LATAM measured **zero of 319** at pass 167 and nothing this pass changes it. **LATAM is first on
+coverage, joint-first on source grade, and last on code ownership**, which is the same shape pass
+167 reported and the reason "thinnest" was retired as a global word.
+
+⚠️ **And the reading that should worry a reader most is about this KB, not the regions.** The
+Korean watermark claim was wrong **in class, not in detail** — it described a steganographic
+obligation where the statute writes a notice obligation and delegates the method. That error came
+from secondary sources, survived 169 passes, and was corrected by **one file fetch against a printed
+control**. Every remaining regional claim in this section marked *secondary* is exposed to the same
+failure, and **North America's three statutes are the largest unread block in this KB.**

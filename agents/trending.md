@@ -4,6 +4,90 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 170) — 🥇🥇🥇 **the gate found its first real defect in 170 passes, and it is an UNDER-claim: this KB told clients that an Apache-2.0 project was AGPL-3.0 and warned them off a hosted service it expressly permits**
+
+Pass 169's nomination 1 asked for the licence predicate to be made **symmetric** and sealed the
+prediction that doing so would yield **≥ 4 accusations, ALL FALSE**. Measured: **28 accusations**,
+of which **25 false and 3 rows genuinely defective** across two repositories. The nomination wrote
+its own falsifier and the falsifier fired.
+
+| direction | what the old gate could see | accusations (symmetric) | genuine |
+|---|---|---|---|
+| OVER-CLAIM — permissive claimed, copyleft in fact | ✅ yes, 166–169 | 0 | 0 |
+| **UNDER-CLAIM — copyleft claimed, permissive in fact** | 🔴 **never** | 6 | **1 row** |
+| **MIS-NAME — both sides non-copyleft and disagreeing** | 🔴 **never** | 22 | **2 rows** |
+
+**The asymmetric predicate returns 0 on the same corpus in the same run.** It was not quiet because
+the KB was clean; it was quiet because two thirds of the defect space was unreachable by
+construction.
+
+### `170-D2` — the defect that cost money
+
+[ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) was published here as
+`AGPL-3.0` with the prose *"but AGPL reaches a hosted clipping service"*. Measured: `LICENSE`
+**11,358 B**, title `Apache License`, badge `Apache-2.0`, and **`AGPL` appears ZERO times in its
+55,303 B README**, which states Apache-2.0 in its own `## License` and advertises *"Yes,
+Apache-2.0"* in its comparison table. There is no relicensing story — **the constraint was never
+there.** Apache-2.0 permits exactly the hosted clipping service this KB spent four passes telling
+clients to avoid.
+
+### `170-D1` — the defect that was true once
+
+[mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) was published as `MIT`. Its
+`LICENCE` — **British spelling, which is why 15 swept spellings of `LICENSE` never reached it** —
+is 11,347 B of Apache License, and its own `NOTICE` says *"Versions … before the switch to
+Apache-2.0 … were distributed under [MIT]"*. **The KB's cell was correct when it was written and
+became false when the project relicensed.** A licence is not a property of a repository; it is a
+property of a repository **at a time**, and nothing in this KB's schema carried the time.
+
+### What the 25 false accusations were actually made of — and the fix is VOCABULARY, not arithmetic
+
+Nomination 1 predicted the false accusations would come from *"the oracle's byte span"*. That is
+**right for 12 of 25 and wrong for the other 13**, and the difference matters:
+
+| mechanism | rows | example |
+|---|---|---|
+| **byte span over a TITLED file** (`170-R2`) | 12 | an 11,749 B **Eclipse Public License** read as `Apache-2.0`; a 1,117 B exiv2 licence header read as `MIT`; a 1,149 B **Unlicense** read as `MIT` because its first line is *"This is free and unencumbered software…"* and never the word *Unlicense* |
+| **Creative Commons collapsed into `CC0`** (`170-R3`) | 4 | `ebu/ebucore` ships **CC BY-NC-SA 3.0** — *NonCommercial* — and the oracle classified it as **CC0, a PERMISSIVE family**. The most commercially decisive word in the file was erased by the family reader |
+| **precision scored as error** (`170-R5`, `170-R6`) | 6 | `FSL-1.1-MIT` accused of disagreeing with `FSL`; **`CC BY` accused of disagreeing with `CC-BY`** — a space |
+| **oracle incompleteness** (waived, `adjudicated.tsv`) | 3 | `spkane/freecad-addon-robust-mcp-server` grants Apache-2.0 in a file named **`LICENSE-CODE`** — a spelling absent from all 15 swept — and declares `license = "Apache-2.0 AND MIT"` in `pyproject.toml` |
+
+🥇🥇🥇 **`170-R3` is the dangerous one and it is not a cosmetic defect.** `FAM`'s pattern for CC0
+was `cc0|creative commons`, and `CC0` sits in `PERM_FAMS`. Every Creative Commons licence in the
+corpus therefore resolved to a **permissive** family — including **CC BY-NC-SA**, whose
+NonCommercial clause forbids the only use a studio has for it. A gate built to protect client work
+was, for four passes, reporting *non-commercial* as *permissive*.
+
+### `170-R6` — where withholding actually belongs
+
+Teaching the cell regex to read Creative Commons at all immediately produced **18 fresh
+accusations, of which ZERO were defects**: this KB writes the human spelling and publishes the
+**variant** (`CC BY-NC-SA`, `CC BY-NC-ND`), while a title line often carries only *"Attribution …
+License"*. The gate now **abstains on 76 rows** that involve a Creative Commons grant, counted and
+printed. That is `169-R3`'s logic applied where the **form is genuinely blind** — which is the
+answer to this pass's second prediction, below.
+
+### `170-R7` — a third channel disagreement on a live repository
+
+`search/repositories` returns **422 Validation Failed** for `repo:liuff19/Video-T1`, a repository
+whose `git ls-remote` answers and whose `LICENSE` fetches at 200 and 1,069 B. The **invented
+control in the same batch returns 422 as well**, so a 422 carries no information about existence.
+A **fourth** reproduction of `168-R5`.
+
+### Scored against the seal
+
+| id | verdict |
+|---|---|
+| `170-P1` ≥ 4 accusations, all FALSE | 🔴 **REFUTED on its second clause** — 28 accusations, **3 rows genuine**. The count arm hits; the "all false" arm is the headline |
+| `170-P2` withholding changes the count by ≥ 1 | 🔴 **REFUTED** — **28 vs 28** before the fixes and **0 vs 0** after, while the oracle gains 97 repos and 182 rows. `169-R3` bought **nothing measurable** on this corpus |
+| `170-P3` under-claims outnumber mis-namings | 🔴 **REFUTED** — mis-namings lead **22 to 6**, 3.7× the other way |
+| `170-P6` no recommendation branches on audio-only ads | 🔴 **REFUTED by pass 169's own Pattern 494**, written the same day as the nomination that denied it — the **fifth** reproduction of `168-R2` |
+
+📌 **Four refutations in one pass, and three of them refute claims this KB wrote about itself less
+than a day earlier.** `170-P2` is the one that should change behaviour: a rule installed to prevent
+a class of error was measured, for the first time, in the only configuration where it could bind —
+and it moved nothing.
+
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see

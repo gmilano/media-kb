@@ -1,0 +1,29 @@
+#!/bin/bash
+# Pass 170 pre-commit gate. Installed by scripts/install-hooks.sh from scripts/HOOK_SOURCE.
+#
+# WHAT CHANGED FROM PASS 169. The 166-169 gate could accuse a row in ONE direction only:
+# claims PERMISSIVE where the files carry COPYLEFT. Nomination 1 of pass 169 predicted that
+# making the predicate SYMMETRIC would produce >= 4 accusations and that ALL would be FALSE.
+# It produced 28, and TWO WERE GENUINE -- the first upheld licence defects in 170 passes:
+#   170-D1  mosys/opentrackio-cpp   published MIT; relicensed to Apache-2.0, NOTICE says so
+#   170-D2  ColinGPT9/clips-studio  published AGPL-3.0; is Apache-2.0, and the row's prose
+#                                   warned clients off a hosted service Apache-2.0 PERMITS
+# Both were invisible to the asymmetric predicate because neither truth side is copyleft.
+# An UNDER-CLAIM is the direction procurement pays for: it stops a studio using code it is
+# entitled to use. Never restore the one-directional predicate.
+set -u
+root="$(git rev-parse --show-toplevel)"
+echo "— repair gate (internal consistency, 164-R2) —"
+python3 -I "$root/compose/code/p166-licence-time/repo_gate.py" "$root" || exit 1
+echo "— oracle gate (external: the licence FILE, SYMMETRIC since pass 170) —"
+python3 -I "$root/compose/code/p170-symmetric-grant/oracle_gate4.py" "$root" || {
+  echo
+  echo "GATE FAILED — adjudicate each accusation BY HAND before touching a row."
+  echo "Pass 170's own run: 28 accusations, 25 false and 3 rows genuinely defective."
+  echo "A FALSE accusation here is usually the ORACLE's vocabulary (170-R1/R2), not the row:"
+  echo "check whether the licence file has a TITLE this gate cannot name before editing a cell."
+  echo "Fix a licence cell IN PLACE only (163-R6); never append a correction and leave"
+  echo "the defective row live (164-R2). If the cause is oracle incompleteness, add a line"
+  echo "to compose/code/p170-symmetric-grant/adjudicated.tsv NAMING THE MECHANISM."
+  exit 1
+}

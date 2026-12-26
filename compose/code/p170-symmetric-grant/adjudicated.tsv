@@ -1,0 +1,7 @@
+# Pass 170 — adjudicated FALSE accusations of the SYMMETRIC predicate.
+# Each line: slug <TAB> mechanism. Printed in full on every run; never a silent skip.
+# A waiver here says the ORACLE is incomplete for this repo, NOT that the row is unchecked.
+# Every one of these was verified by fetching the repository's own files this pass.
+spkane/freecad-addon-robust-mcp-server	grant file is named LICENSE-CODE (11,358 B, Apache License) — a spelling absent from all 15 swept; pyproject.toml declares `license = "Apache-2.0 AND MIT"` and package.xml maps LICENSE-CODE→Apache-2.0, LICENSE-MIT→MIT, LICENSE-ICON→CC-BY-SA-4.0. Row is correct; oracle saw only LICENSE-MIT.
+meshcapade/smpl_blender_addon	LICENSE.md is 1,057 B with the bare title "# License" so the byte fallback returns MIT; the file is GPL-3.0 and the row already records both the family AND the exact byte count, plus the separate models_license.md (8,995 B) sublicense. Row is more precise than the oracle.
+nerdofthedance/nerd-of-the-dance	multi-project row: the cell naming "GPL family" belongs to Lilypond/Frescobaldi, while this repo is stated inline as (MIT) and the oracle agrees it is MIT. 164-R4 — a licence cell belongs to a REPO, not a ROW — reproduced in a row whose single LINKED slug defeats the single-slug guard.

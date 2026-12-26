@@ -683,7 +683,7 @@ on OpenCue and the licence position is clean; build on `sqi` and a hosted render
 | Repo | Licence | Stars / forks | Last push | Note |
 |---|---|---|---|---|
 | [SMPTE/ris-osvp-metadata-camdkit](https://github.com/SMPTE/ris-osvp-metadata-camdkit) | BSD-3-Clause | 55★ / 17f | 2026-07-31 | **Reference implementation of the SMPTE RIS OSVP camera metadata model** — the OpenTrackIO substrate |
-| [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | MIT | 15★ / 12f | 2026-07-23 | C++ OpenTrackIO implementation from a tracking vendor. Fork ratio 1.25 = being integrated, not starred |
+| [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | **Apache-2.0** (file-verified `LICENCE` — British spelling — 11,347 B, title `Apache License`; badge agrees) | 15★ / 12f | 2026-12-21 | C++ OpenTrackIO implementation from a tracking vendor. Fork ratio 1.25 = being integrated, not starred. **Corrected pass 170:** this row read `MIT`; the project **relicensed MIT → Apache-2.0** and its own `NOTICE` says so ("Versions … before the switch to Apache-2.0 … were distributed under [MIT]"). Apache-2.0 adds NOTICE/attribution duties MIT does not (`170-D1`) |
 | [unitycoder/Unity.OpenTrackIO](https://github.com/unitycoder/Unity.OpenTrackIO) | MIT | 1★ | 2026-05-04 | Unity receiver — minimal, but it exists |
 
 `opentrackio` returns **8 results total** and four are real and permissively licensed. Compare
@@ -15572,3 +15572,80 @@ is what should have been asked in the first place.
 file is 1,083 B**, which sits **inside this gate's MIT byte span (1,050–1,200)**. `165-R12` already
 forbids reading a `NOTICE` as a grant; this is the first measured instance of a `NOTICE` that the
 byte rule would have called **MIT** had the path ever been admitted to the oracle.
+
+## Pass 170 (2026-12-26) — the byte span is not a licence reader, and 12 of this KB's rows were accused by it
+
+Pass 169 shipped an oracle whose `family()` read the licence file's **first non-blank line** against
+a table of 14 patterns and, when none matched, **fell through to a byte span**. Pass 167 licensed
+that fallback for a narrow case: a genuine MIT file need not carry a title line (`167-R4`, 11 % of
+its batch). Passes 167–169 then applied it to files whose title was **present and merely
+unrecognised**. This pass measures what that cost.
+
+### The four repositories nomination 1 named — and the fifth it could not name
+
+| repo | licence FILE (title, bytes) | oracle said | this KB says | correct |
+|---|---|---|---|---|
+| [5G-MAG/rt-libflute](https://github.com/5G-MAG/rt-libflute) | `5G-MAG Public License (v1.0)`, 11,956 B | `Apache-2.0` | **5G-MAG Public License v1.0** | ✅ **this KB** |
+| [Opencast/opencast](https://github.com/Opencast/opencast) | `Educational Community License, Version 2.0 (ECL-2.0)`, 11,340 B | `Apache-2.0` | **ECL-2.0** | ✅ **this KB** |
+| [maxprograms-com/Swordfish](https://github.com/maxprograms-com/Swordfish) | `Eclipse Public License - v 1.0`, 11,749 B | `Apache-2.0` | **EPL-1.0** | ✅ **this KB** |
+| [maxprograms-com/OpenXLIFF](https://github.com/maxprograms-com/OpenXLIFF) | `Eclipse Public License - v 1.0`, 11,749 B | `Apache-2.0` | **EPL-1.0** | ✅ **this KB** |
+| [maxprograms-com/HybridTM](https://github.com/maxprograms-com/HybridTM) | `Eclipse Public License - v 1.0`, 11,517 B | `Apache-2.0` | **EPL-1.0** | ✅ **this KB** |
+
+Every one of these ships a licence whose **title states the family plainly**, in a file whose byte
+count happens to land inside the Apache-2.0 span. **The oracle read the length and ignored the
+sentence.** `170-R1` adds EPL-1.0/2.0, ECL-2.0, CDDL, EUPL, CC-BY and the bespoke 5G-MAG licence to
+the family table; `170-R2` re-fences the byte fallback to files with **no title**, which is the only
+case `167-R4` ever warranted.
+
+⚠️ **`5G-MAG/rt-libflute` is the fifth, and it is still invisible.** Even a symmetric predicate
+cannot reach it, because this KB publishes it as **"5G-MAG Public License v1.0"** and no licence
+regex — including this pass's extended one — matches a bespoke vendor licence by name. One of the
+four repositories the nomination named **cannot be audited by any instrument this KB has**, and
+that is a property of bespoke licensing, not of the gate.
+
+### Three more rows the byte span accused, all of which this KB had right
+
+| repo | licence FILE | why the oracle got it wrong | this KB's cell |
+|---|---|---|---|
+| [exiv2/exiv2](https://github.com/exiv2/exiv2) | `COPYING` 17,986 B (GPL-2.0) **with an empty title line**, plus `LICENSE.txt` 1,117 B titled *"This program is part of the Exiv2 distribution."* | the GPL file's blank title made `family()` return `None`, so the **only** value entering the oracle came from a 1,117 B header file inside the MIT span | ✅ **GPL-2.0** |
+| [chris-ritsen/network-audio-controller](https://github.com/chris-ritsen/network-audio-controller) | `LICENSE` 1,149 B, first line *"This is free and unencumbered software released into the public domain."* | the Unlicense's own text **never contains the word "Unlicense"**, so the `\bunlicense\b` pattern missed and 1,149 B fell into the MIT span | ✅ **Unlicense** |
+| [Meshcapade/SMPL_blender_addon](https://github.com/Meshcapade/SMPL_blender_addon) | `LICENSE.md` **1,057 B** titled `# License` — bare boilerplate, so the fallback still applies | 1,057 B is **the MIT base constant itself**, and this file is GPL-3.0 | ✅ **GPL-3.0 + a separate `models_license.md`, 8,995 B** — the row already carried both, and the byte count |
+
+📌 **The KB was right in 12 of 12 byte-span accusations.** It is right because its rows were written
+by reading files, and wrong only where a project **changed** its licence (`170-D1`) or where a row
+was written from a claim nobody checked (`170-D2`).
+
+### `170-R9` — a grant file can be named something no sweep has ever tried
+
+[spkane/freecad-addon-robust-mcp-server](https://github.com/spkane/freecad-addon-robust-mcp-server)
+publishes `license = "Apache-2.0 AND MIT"` in `pyproject.toml` and maps the files in `package.xml`:
+
+| file | bytes | family | role |
+|---|---|---|---|
+| `LICENSE-CODE` | 11,358 | Apache-2.0 | **the project's grant** |
+| `LICENSE-MIT` | 1,109 | MIT | retained for prior contributions, *"not revoked by the adoption of Apache License 2.0"* |
+| `LICENSE-ICON` | 20,137 | CC-BY-SA-4.0 | the workbench icons |
+
+**`LICENSE-CODE` appears 0 times in all 3,614 rows of this KB's oracle input**, because no pass ever
+swept that spelling. The oracle saw only `LICENSE-MIT` and concluded MIT; the badge, the manifest
+and the `NOTICE` all say Apache-2.0. **A composite SPDX expression lives in the packaging metadata,
+not in any file named `LICENSE*`** — so a licence census that reads only licence files cannot see a
+composite grant at all.
+
+### `170-R10` — the MIT byte formula is a test of the COPYRIGHT LINE, not of the licence
+
+Healthcare's `148-R3` (`MIT = 1,057 B + len(holder)`) scored **6/6 predictively** there and **0/2**
+in media at pass 169. This pass adds four measured cases and the reason is now nameable:
+
+| repo | bytes | copyright line | predicted | delta |
+|---|---|---|---|---|
+| [showlab/Code2Video](https://github.com/showlab/Code2Video) | 1,073 | `Copyright (c) 2025 Anno Yanzhe Chen` (16) | 1,073 | **0 — exact** |
+| [liuff19/Video-T1](https://github.com/liuff19/Video-T1) | 1,069 | `Copyright (c) 2025 Fangfu-0830` (11) | 1,068 | +1 |
+| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | 1,056 | `Copyright (c) 2025` — **no holder at all** | 1,057 | **−1** |
+| [LycheeOrg/Lychee](https://github.com/LycheeOrg/Lychee) | 1,118 | **two** copyright lines (`2017-2018 Tobias Reich`, `2018-2026 LycheeOrg`) | 1,069 | +49 |
+
+The formula is exact **only when the file carries exactly one copyright line with a non-empty
+holder**. ViMax's `−1` is not a violation: the constant 1,057 already includes the space between
+the year and the holder, and with **no holder the space is gone too**. Lychee's `+49` is a second
+copyright line. **1 of 4 exact in media against 6 of 6 in healthcare — the formula does not measure
+a licence, it measures how a corpus writes attribution**, and two corpora write it differently.

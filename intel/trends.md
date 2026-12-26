@@ -23594,3 +23594,247 @@ hollow HIT is what exposed the dead branch.
    "COMMUNITY LICENSE" strings together**), secondary press's characterisation of a statute
    (`Trend 757`, **the whole of this pass's market section**), and `gh api .../contents` as a
    retrieval channel (`157-R3`, **eighteenth**).
+
+## Trend 785 (`#632`) — 🥇🥇🥇 **A licence audit that can only accuse in one direction is not a conservative audit, it is a flattering one**
+
+For four passes this KB's gate reported `DEFECTS: 0` and the number was read as evidence of a clean
+catalogue. It was evidence of a **predicate**: the gate fired only where a row claimed permissive and
+the files carried copyleft. Made symmetric on the same corpus in the same run, it produced **28
+accusations** where the old one produced **0**, and **three rows across two repositories were
+genuinely wrong** — the first upheld licence defects in **170 passes**.
+
+The asymmetry was not an oversight, it was a *safety argument*. `oracle_gate3.py` says so in its own
+commentary: *"this gate only ever accuses, so a withheld row can at worst fail to catch, never
+falsely accuse."* A gate designed so that it cannot be wrong is a gate designed so that it cannot
+find anything.
+
+## Trend 786 (`#633`) — 🥇🥇🥇 **An UNDER-claim is the expensive direction, and this KB proved it on itself**
+
+`170-D2`: [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) published here as
+`AGPL-3.0`, with prose warning that *"AGPL reaches a hosted clipping service"*. It is **Apache-2.0** —
+`LICENSE` 11,358 B titled `Apache License`, badge agreeing, and **`AGPL` occurring zero times in its
+55,303 B README**, which states Apache-2.0 in its own `## License`.
+
+An over-claim exposes a client to a licence they did not plan for, and every licence tool in
+existence hunts for it. **An under-claim denies a client code they already have the right to use**,
+and nothing hunts for it. This row did not merely carry a wrong family — it carried a
+**recommendation built on the wrong family**, for four passes, in Tier 1.
+
+## Trend 787 (`#634`) — 🥇🥇 **A licence is a property of a repository AT A TIME, and no schema in this KB carried the time**
+
+`170-D1`: [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) was `MIT` when this KB
+wrote the row and is `Apache-2.0` now. Its own `NOTICE` records the move — *"Versions … before the
+switch to Apache-2.0 … were distributed under [MIT]"*. **The cell was not wrong when written; it went
+stale**, and a catalogue with no as-of column cannot distinguish a stale cell from a fabricated one.
+`170-D1` and `170-D2` look identical in the table and are opposite defects: one is decay, one is
+invention. Only the repository's own history separates them.
+
+## Trend 788 (`#635`) — 🥇🥇🥇 **A family reader that matched `creative commons` published NON-COMMERCIAL as PERMISSIVE for four passes**
+
+`FAM`'s CC0 pattern was `cc0|creative commons`, and `CC0` sits in `PERM_FAMS`. Every Creative Commons
+licence in a 2,880-repo oracle therefore resolved to a **permissive** family — including
+[ebu/ebucore](https://github.com/ebu/ebucore)'s **CC BY-NC-SA 3.0**, whose *NonCommercial* clause
+forbids the only use a studio has for it.
+
+⚠️ **The KB's row was right and the gate meant to protect it was wrong.** The row has carried
+*"CC BY-NC-SA 3.0 — NonCommercial … cannot be used in commercial client work"*, with the 386-byte
+file size, for passes. The instrument built to check such rows would have scored it permissive.
+**Where the instrument and the data disagree, this pass makes it five for five that the data was
+right** — and a fifteenth consecutive pass in which the KB is correct wherever its own tooling
+accuses it.
+
+## Trend 789 (`#636`) — 🥇🥇 **Precision scored as error: `CC BY` accused of disagreeing with `CC-BY`**
+
+Teaching the cell regex to read Creative Commons at all produced **18 fresh accusations, zero of
+them defects**. The causes are worth separating because only the first is cosmetic: a **space**
+(`CC BY` vs SPDX `CC-BY`); the KB publishing the **variant** (`CC BY-NC-SA`, `CC BY-NC-ND`) where the
+title line carries only *"Attribution … License"*; and `FSL-1.1-MIT` — the precise SPDX id — accused
+of disagreeing with its own coarse family `FSL`.
+
+📌 **A set-equality test between a human spelling and a machine identifier scores exactness as
+error.** The gate now **abstains** on all **76** Creative-Commons-bearing rows, counted and printed.
+That is `169-R3`'s withholding logic applied where the **form is genuinely blind** — which is exactly
+where the pass measured it was *not* blind, below.
+
+## Trend 790 (`#637`) — 🥇🥇🥇 **`169-R3`'s withholding was measured for the first time in the only configuration where it could bind, and it moved nothing**
+
+Pass 169 installed a rule withholding any repository whose licence file opens with a bare copyright
+or attribution line (`NEEDS-TEXT`, 285 repos), on the argument that form cannot see a subordinating
+preamble. Pass 170 ran the symmetric predicate **with and without** it:
+
+| configuration | oracle repos | rows examined | accusations |
+|---|---|---|---|
+| symmetric · withholding **ON** | 2,880 | 5,161 | **28** |
+| symmetric · withholding **OFF** | 2,977 | 5,345 | **28** |
+| symmetric · withholding ON, after the `170` fixes | 2,888 | 5,121 | **0** |
+| symmetric · withholding OFF, after the `170` fixes | 2,985 | 5,303 | **0** |
+
+Switching it off admits **97 more repositories and 182 more rows** and changes the accusation count
+by **zero, in both the pre-fix and post-fix configurations**. `169-R3` is a rule carried on faith:
+real about the licence files it describes, and **inert on every row this KB publishes**. A fresh
+instance of `166-R2` one level up — not a rule absent from the call path, but **a rule in the call
+path that cannot move the output** (`169-R1`, now reproduced on a different rule).
+
+## Trend 791 (`#638`) — 🥇🥇🥇 **The Korean labelling duty was wrong in this KB by CLASS, not by detail, and one file fetch corrected 169 passes of secondary reporting**
+
+Read **PRIMARY** from two independent open source mirrors, compared article by article and
+**identical to one character**: Article 31 of the Korean AI Basic Act contains **no watermark
+requirement**. `워터마크` occurs **0 times in the 67,678 B Act** — against positive controls in the
+same batch (`인공지능` 394, `제31조` 4, `생성형` 4, `예술적` 1) and must-miss controls at zero
+(`비가시`, `가시`). ¶② requires **`표시`**, a display or mark; ¶④ delegates **method and exceptions
+to Presidential Decree**.
+
+The error was not a wrong date — this KB's dates were right, and the statute's own 부칙 confirms
+2026-01-22. **The error was the CLASS of obligation**: a steganographic duty where the statute writes
+a notice duty. That is the error a secondary source makes and a primary source cannot.
+
+## Trend 792 (`#639`) — 🥇🥇🥇 **Two of four regions protect creative work in the TEXT of the instrument, and the duty splits by CLASS rather than by strictness**
+
+Korean Article 31 ¶③ permits notice for an *"artistic or creative expression"* to be given *"in a
+manner that does not impair exhibition or enjoyment"*. The EU AI Act permits a lighter touch for
+*evidently artistic, creative, satirical or fictional* works. **Two regions, two instruments, the
+same carve-out** — and it is the clause that makes either one sellable to film, TV, games and music.
+
+But the regions do not form a strictness ranking at all:
+
+| region | class of duty | satisfied by a labelling pipeline? |
+|---|---|---|
+| North America | disclosure **in advertising** | partly (audio-only included in CA, excluded in NY) |
+| EMEA | disclosure **+ preservation** of upstream labels | partly |
+| APAC | **notice in three branches**; only ¶① is directly fineable | ❌ no — ¶① is a *product* disclosure |
+| LATAM | **consent and corporate form** | ❌ no — consent precedes generation |
+
+📌 **Three of four regions cannot be satisfied by the thing the whole industry is building.**
+
+## Trend 793 (`#640`) — 🥇🥇 **Only the cheapest Korean branch carries a direct fine, which inverts the build order**
+
+제43조 (과태료) lists **`제31조제1항` and not ¶② or ¶③**. The advance notice — *this product runs on
+AI*, a UI and onboarding change — is the **only directly fineable** transparency duty. The two duties
+every press report headlines (mark generative output; label realistic synthetic A/V) are enforced
+only through the 제40조제3항 **order-then-fine ladder**.
+
+**Commercial consequence, and it is the opposite of the obvious one:** the branch that costs least
+to build carries the most penalty exposure, and the branches that cost most to build are enforced as
+*demonstrable process*. **Build ¶① first.** `Pattern 497`.
+
+## Trend 794 (`#641`) — 🥇 **Two unrelated roundup-recommended MIT media agents are frozen on the same day, and neither is archived**
+
+`RayVentura/ShortGPT` (★8,296, created 2023-06-27) last pushed **2025-02-10T19:33:18Z**;
+`diffusionstudio/agent` (★304, created 2025-01-27), recommended by a different 2026 roundup, last
+pushed **2025-02-10T16:03:04Z** — three and a half hours earlier, the same day. Both MIT, both
+**`archived=false`**, both **684 days stale**, with controls in the same batch returning live 2026
+timestamps.
+
+⚠️ **`archived=false` is what makes this dangerous.** Every maintenance heuristic that reads
+GitHub's archived flag passes both, and a star floor passes ShortGPT. `168-R4` — *a roundup's
+`last push`* — now reproduced a **third** consecutive pass.
+
+## Trend 795 (`#642`) — 🥇 **A 422 from `search/*` still carries no information, and a live repository proved it again**
+
+`search/repositories` returns **422 Validation Failed** for `repo:liuff19/Video-T1`, whose
+`git ls-remote` answers and whose `LICENSE` fetches at 200 and 1,069 B. **The invented control in the
+same batch returns 422 as well.** A **fourth** reproduction of `168-R5`, and a reminder that a
+census built on `search/*` drops repositories in a way that looks exactly like absence.
+
+## Scorecard — pass 170
+
+**5 HIT · 4 REFUTED · 1 SPLIT · 2 HELD.**
+
+| id | verdict |
+|---|---|
+| `170-P1` symmetric predicate → ≥ 4 accusations, **ALL FALSE** | ⚠️ **SPLIT, and the headline** — **28** accusations (count arm ✅), but **3 rows across 2 repos were GENUINE**. The nomination's own falsifier fired: **the first upheld licence defects in 170 passes** |
+| `170-P2` withholding changes the count by ≥ 1 | 🔴 **REFUTED** — **28 vs 28**, and **0 vs 0** after the fixes, while the oracle gains 97 repos and 182 rows. `169-R3` is **inert on every published row** |
+| `170-P3` under-claims outnumber mis-namings | 🔴 **REFUTED** — **22 mis-namings to 6 under-claims**, 3.7× the other way |
+| `170-P4` `search/code` finds a Korean Act mirror | ✅ **HIT, decisively** — **two** independent mirrors, Article 31 **identical to one character**, controls printed, and it **corrected this KB's class of obligation** |
+| `170-P5` SB 1050 still a signed bill, not in force | ✅ **HIT** — **6 days** remain; PENDING with a dated expiry |
+| `170-P6` no KB recommendation branches on audio-only ads | 🔴 **REFUTED by pass 169's own Pattern 494**, written the same day as the nomination that denied it — **fifth** reproduction of `168-R2`, and the first where the forgotten work is **under a day old** |
+| `170-P7` nomination 2 not executed, and saying so is the finding | ✅ **HELD** — not run, re-nominated below **with its budget restated**; no partial sweep was published as the axis |
+| `170-P8` instrument breaks ≥ once, KB right where accused | ✅ **HIT — three breaks.** (1) an `awk` article extractor keyed to `^제31조` returned **0 bytes** where the file has four occurrences, because mirror 2 writes `##### 제31조`; (2) a holder parser using `.*[0-9]{4}` **ate the holder** `Fangfu-0830`, whose name contains four digits; (3) my own CC normalisation read `CC BY` and `CC-BY` as different licences. **KB correct in all three** |
+| `170-P9` LATAM not thinnest, a tenth pass | ✅ **HIT, per axis** — first on coverage (929), joint-first on primary-source grade, **last on code ownership** (0 of 319 at pass 167) |
+| `170-P10` a roundup wrong on licence or last-push | ✅ **HIT, on both** — `mediacms` given **three different licences by three directories** (2 of 3 wrong); stars understated by **14,260** (VideoLingo) and **5,429** (ViMax); `last push` wrong at **684 days**; and `kpr17ch/outtake` sold as open source with **no licence file in 14 spellings × 2 branches** |
+| `170-P11` link rot < 1 % | ✅ **HIT** — **25 of 25 cited repositories ALIVE, 0.0 %**, by `git ls-remote`, with a printed control pair (known-positive ALIVE, must-miss dead). Never `curl -sI` |
+| `170-P12` nothing reported outward | ✅ **HELD** — nineteenth pass under `152-R0` |
+
+📌 **For the TWELFTH consecutive pass of this KB the REFUTED line produced the headline** — and this
+pass set a record: **three of the four refutations overturn claims this KB wrote about itself less
+than a day earlier** (`170-P2`, `170-P6`, and `170-P1`'s second clause). The pass's own instrument
+found two real defects **in rows the previous four passes certified as clean**.
+
+## Nominations for pass 171 (media reads its own first)
+
+1. 🥇🥇🥇 **DATE THE LICENCE COLUMN — `170-D1` IS A CLASS, NOT AN INCIDENT.** `170-D1` was *correct
+   when written* and went stale; `170-D2` was *never true*. They are indistinguishable in this KB's
+   schema, and the remedy is one column: **as-of**. **Prediction to seal: re-verifying the licence of
+   the 50 most-cited repositories in this KB finds ≥ 2 further projects that have RELICENSED since
+   their row was written, and ≥ 1 of them moves between permissive and copyleft** (which `170-D1` did
+   not — it moved MIT → Apache-2.0, permissive to permissive). Falsifier: 0 relicensings, which would
+   make `170-D1` a singleton and the as-of column unnecessary. **Mandatory: read the file and the
+   `NOTICE`, never the badge alone — `170-D1` was only provable from `NOTICE` prose.**
+2. 🥇🥇🥇 **READ THE KOREAN ENFORCEMENT DECREE — ¶④ IS WHERE THE WATERMARK ACTUALLY LIVES.** This pass
+   proved the Act contains no watermark requirement and delegates **method and exceptions** to
+   대통령령. Every engineering decision in `Pattern 497` therefore depends on a text this pass did not
+   read. **Prediction to seal: `search/code` finds a mirror of the Enforcement Decree
+   (인공지능 기본법 **시행령**), and it contains the invisible/visible watermark split that press
+   reports attributed to the Act.** Falsifier: no mirror, in which case the method layer is recorded
+   as **unresolvable through this session's channels** — and `Pattern 497` must say so where a
+   studio will read it. **Mandatory: verify act by act (`3052-R8`); the mirrors found this pass carry
+   `법령ID 014820` for the Act, so probe the Decree by its own ID, not by the Act's.**
+3. 🥇🥇 **NORTH AMERICA IS THE LARGEST UNREAD BLOCK IN THIS KB.** Three state statutes in force or
+   days away, **not one read primary**, while LATAM and APAC both are. The Korean correction shows
+   what secondary reporting gets wrong: **the class of the obligation.** **Prediction to seal: the
+   chaptered text of California SB 1050 (Chapter 246, 2026) is reachable — by `search/code` mirror or
+   by a `.ca.gov` host that answers — and at least one characterisation in this KB's North America
+   section is wrong in class, not in date.** Falsifier: every characterisation survives, which would
+   be the first time secondary sourcing has held up under primary reading in this KB.
+   ⚠️ **Note the hosts: `165-R14` — a `000` from a network-blocked host is NOT a 404, a fifth
+   reproduction — and `curl -sI` is unusable (403 for everything, a sixteenth pass).**
+4. 🥇🥇 **RE-NOMINATED WITH ITS BUDGET RESTATED, AND IT WAS DECLINED HONESTLY ONCE.** Pass 169's
+   nomination 2 — **test the unplaced on stars and age** — was sealed as *not executed* this pass
+   (`170-P7`) rather than half-run. It still needs a **746-owner sweep**, `per_page=100&page=N` and
+   never `--paginate`. **Prediction unchanged: stars and age are ALSO null (< 10 % difference in
+   medians), making `168-R9` total on four axes rather than two.** Falsifier: a real difference, which
+   would retract Trend 777's coverage statement. **A pass that cannot afford it should decline it in
+   the seal again — two honest declines are worth more than one padded sweep.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a NINETEENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds two licence defects it fixed in its own
+   catalogue, a vendor project sold as open source with no licence file of any kind
+   (`kpr17ch/outtake`), three directories publishing three different licences for `mediacms`, two
+   roundups recommending repositories 684 days stale and unarchived, and a star count understated by
+   14,260.** No maintainer was contacted, no issue filed, nothing reported to GitHub or to any
+   directory. **Left for a human.**
+   ⚠️ **And the fact about this KB itself is unchanged and now two passes older: `gmilano/media-kb`
+   ships NO licence file.** It publishes a file-verified licence column for over 4,100 repositories,
+   corrected two of its own this pass, and **grants nothing for its own 20,000-plus rows.**
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a one-directional licence predicate
+   as a licence audit** (`170-R0`; 0 accusations asymmetric against 28 symmetric on the same corpus in
+   the same run, 3 of them real); 🥇🥇🥇 **a byte span allowed to speak over a PRESENT title**
+   (`170-R2`; 12 false accusations, incl. an 11,749 B Eclipse Public License read as Apache-2.0 and a
+   1,149 B **Unlicense** read as MIT because its text never says "Unlicense"); 🥇🥇🥇 **`creative
+   commons` as a pattern for `CC0`** (`170-R3`; it published **CC BY-NC-SA as PERMISSIVE** for four
+   passes); 🥇🥇 **a licence cell with no AS-OF date** (`170-D1`; decay and invention are
+   indistinguishable without it); 🥇🥇 **a licence census that reads only files named `LICENSE*`**
+   (`170-R9`; `LICENSE-CODE` carried the grant and `pyproject.toml` carried `"Apache-2.0 AND MIT"`);
+   🥇🥇 **a set-equality test between a human spelling and an SPDX id** (`170-R5`/`170-R6`; `CC BY` vs
+   `CC-BY`, `FSL-1.1-MIT` vs `FSL`); 🥇 **`.*[0-9]{4}` to strip a copyright year** (it ate the holder
+   `Fangfu-0830`); 🥇 **an article extractor keyed to `^제NN조`** (mirror 2 writes `##### 제31조`;
+   returned 0 bytes against 4 occurrences); 🥇 **a bespoke vendor licence as auditable by any regex**
+   (`5G-MAG Public License v1.0` is unreachable by every instrument this KB has); plus all carried:
+   the MIT byte formula (`148-R3`, **media now 1/4 exact against healthcare's 6/6, and the misses are
+   an empty holder, a 4-digit holder and a second copyright line**), a `search/*` `total_count: 0` or
+   **422** as non-existence (`168-R5`, **fourth reproduction, on a live repo**), `git ls-remote` as
+   proof of a current owner or name (`147-R3`), a roundup's `last push` (`168-R4`, **third
+   consecutive, at 684 days with `archived=false`**), a roundup's star count (**understated by
+   14,260**), a legal corpus probed by the headline noun (`168-R11`), a project's origin or
+   documentation language as its owner's region (`168-R7`), a control that is PRINTED rather than
+   ASSERTED (`168-R1`), a 403 read without its MESSAGE (`167-R1`), a REUSE `LICENSES/` shelf as a
+   grant (`167-R7`), a per-LINE grep for a licence grant verb (`167-R5`), a rule in prose and not in
+   the call path (`166-R2`, **and `170-P2` now adds: a rule in the call path that cannot move the
+   output, on a second rule**), a Change License as the present licence (`166-R3`), a `000` from a
+   network-blocked host read as a 404 (`165-R14`, **fifth reproduction**), a `NOTICE` read as a grant
+   (`165-R12` — **though `170-D1` was only PROVABLE from `NOTICE` prose, so read it as EVIDENCE and
+   never as the grant**), a survey figure without its INSTRUMENT (`165-R5`), a licence family decided
+   by a MENTION (`165-R1`), a gate reading a CACHED census (`165-R9`), `NOASSERTION` as a claim of
+   non-permissiveness (`164-R7`), `$(curl -s …)` as a byte measurement (`164-R6`), `curl -sI` through
+   a CONNECT proxy (`164-R11`, **sixteenth pass unusable**), secondary press's characterisation of a
+   statute (`Trend 757`, **and `170-P4` is the first pass to PROVE the class-level error it
+   produces**), and `gh api .../contents` as a retrieval channel (`157-R3`, **nineteenth**).

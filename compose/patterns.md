@@ -24121,3 +24121,76 @@ only ever accuse a row that claims *permissive* while the files say *copyleft*. 
 mis-named permissive licence at all** — which is why it calls `Opencast/opencast` (**ECL-2.0**) and
 `maxprograms-com/OpenXLIFF` (**EPL-1.0**) `Apache-2.0` while the rows in this KB are right
 (`169-R1`). **Step 7 above is the part a human still has to do.**
+
+## Pattern 497 — The Korean three-branch disclosure surface (APAC, from primary statutory text)
+
+**Who it is for.** Any studio shipping generative media to Korean users — including a LATAM or EMEA
+studio, because Article 4 of the Act reaches conduct abroad that affects Korean users.
+
+**Why this pattern replaces the one everybody builds.** The industry answer to Korea is a
+watermarking encoder. **`워터마크` appears 0 times in the Act.** Article 31 writes a *notice and
+marking* duty in **three branches** and delegates **method and exceptions to Presidential Decree**
+(¶④). Build the surface; let the Decree pick the encoder.
+
+**Wiring.**
+
+1. **Branch ¶① — product-level advance notice. This is the only directly fineable clause**
+   (제43조 lists `제31조제1항` and not ¶② or ¶③). It is a **UI/onboarding** obligation, not a content
+   label: the user must be told *before* use that the product runs on high-impact or generative AI.
+   Cheapest branch to build, highest penalty exposure. **Build it first.**
+2. **Branch ¶② — mark generative output.** Attach provenance at generation, in the pipeline, with
+   [C2PA tooling already catalogued in `repos/foundations.md`](../repos/foundations.md). Enforced
+   through the 제40조제3항 order-then-fine ladder, so the practical requirement is *demonstrable
+   process*, not perfection.
+3. **Branch ¶③ — clear notice for realistic synthetic sound, image or video**, with the
+   **artistic carve-out**: where the output *"constitutes or forms part of an artistic or creative
+   expression"* the notice may be delivered *"in a manner that does not impair exhibition or
+   enjoyment"*. **This is the branch that makes the pattern sellable to film, TV, games and music** —
+   and it means the disclosure must be *content-aware*, routing creative output to a non-intrusive
+   surface (end credits, metadata panel, info card) rather than a burned-in overlay.
+4. **Reuse the EMEA work.** The EU's lighter touch for *evidently artistic, creative, satirical or
+   fictional* work is a near-twin of ¶③. One content-aware routing policy serves both regions; the
+   `## Opportunities by region` table above says which branch each region needs.
+5. **Verify the Decree before shipping.** ¶④ is where the watermark requirement actually lives.
+   Read the Enforcement Decree, not the press, and read it **act by act** (`3052-R8`).
+
+**Do not** build this as a labelling pipeline and call Korea covered: ¶① is a product disclosure and
+is the only clause that carries a direct fine.
+
+## Pattern 498 — The licence-direction audit, for any inherited repository catalogue
+
+**Who it is for.** Anyone — a studio, a procurement team, this KB — maintaining a table of
+third-party repositories with a licence column.
+
+**The defect this pattern exists to catch.** A licence audit that only asks *"did we claim
+permissive where the file says copyleft?"* is **blind to two thirds of the defect space**. Pass 170
+made this KB's own gate symmetric and found **28 disagreements where the one-directional predicate
+found 0** — including a row that told clients an **Apache-2.0** project was **AGPL-3.0** and warned
+them off a hosted service Apache-2.0 permits.
+
+**Wiring.**
+
+1. **Build the oracle from the licence FILE, never the badge, and read the TITLE before the bytes.**
+   `compose/code/p170-symmetric-grant/oracle_gate4.py` is the working implementation; the oracle
+   input is a committed fingerprint (slug · spelling · byte count · first non-blank line).
+2. **Sweep more spellings than you think exist.** `LICENSE-CODE` carried an Apache-2.0 grant that
+   **15 swept spellings of `LICENSE` never reached**, and `LICENCE` (British) hid another. Add
+   `COPYING`, `LICENSE-MIT`, `LICENSE-APACHE`, `LICENSE-CODE`, `LICENSE-ICON`, and remember `raw` is
+   **case-sensitive**.
+3. **Read the packaging manifest too.** A composite grant lives in `pyproject.toml`
+   (`license = "Apache-2.0 AND MIT"`) or `package.xml`, **not** in any file named `LICENSE*`.
+4. **Run the predicate in all three directions** — over-claim, under-claim, mis-name — and treat
+   the under-claim as the expensive one. It is what stops a team using code it owns the right to use.
+5. **Never let a byte span speak over a title.** A span may classify a file with **no** title
+   (`167-R4`); a titled file it cannot name is **UNKNOWN**. Twelve of this pass's false accusations
+   came from an 11-12 KB Eclipse/Educational/vendor licence being read as Apache-2.0 by length.
+6. **Give Creative Commons its own answer, and usually that answer is "abstain".** `CC BY-NC-SA` is
+   **neither permissive nor copyleft — it is non-commercial**, which for a studio is stricter than
+   either. A family reader that matches `creative commons` and maps it to `CC0` publishes
+   *non-commercial* as *permissive*. If the title line cannot carry the variant, **do not guess**.
+7. **Waive with a reason, in a committed file.** `adjudicated.tsv` names the mechanism for each
+   false accusation and is **printed in full on every run**. A silent skip is a lie to the next
+   reader; a printed waiver is an argument they can check.
+8. **Date the licence column.** `170-D1` was correct when written and became false when the project
+   relicensed. A licence is a property of a repository **at a time**, and a catalogue without that
+   column cannot tell a stale cell from a wrong one.

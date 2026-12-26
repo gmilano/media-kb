@@ -1852,7 +1852,7 @@ observing it. See "The control group" below — it is the most important thing i
 
 | Agent | Repo | License | Stars | Forks | Last push | Caveat |
 |---|---|---|---|---|---|---|
-| Clips Studio ("Clips Kitty") | https://github.com/ColinGPT9/clips-studio | AGPL-3.0 | 700 | 149 | 2026-11-26 | Local Opus Clip alternative, actively developed — but AGPL reaches a hosted clipping service |
+| Clips Studio ("Clips Kitty") | https://github.com/ColinGPT9/clips-studio | **Apache-2.0** (file-verified `LICENSE`, 11,358 B, title `Apache License`; badge agrees; `AGPL` appears **0 times** in its 55,303 B README, which states Apache-2.0 in its own `## License`) | 936 | 149 | 2026-12-26 | Local Opus Clip alternative, actively developed. **Corrected pass 170:** this row read `AGPL-3.0` for four passes and warned that "AGPL reaches a hosted clipping service" — a constraint that does not exist. Apache-2.0 **permits** the hosted clipping service this KB was telling clients to avoid (`170-D2`) |
 | VideoHighlighter | https://github.com/Aseiel/VideoHighlighter | AGPL-3.0 | 510 | 71 | 2026-11-24 | Local Ollama-powered analyzer, visual search + automatic highlights. Same AGPL reach |
 | SoccerNet Game State | https://github.com/SoccerNet/sn-gamestate | GPL-3.0 | 472 | 102 | 2026-05-02 | CVPRW'24 end-to-end athlete tracking **and identification** — the closest thing to a full game-state agent. GPL-3.0 |
 | Volleyball Analytics | https://github.com/masouduut94/volleyball_analytics | GPL-2.0 | 154 | 38 | 2026-10-08 | Complete per-sport worked example; GPL-2.0 |
@@ -14421,3 +14421,61 @@ consecutive pass in which the licence column survives**, after a 22-pass streak 
 🔴 **The column that failed instead is, again, `last push` — and now also the word "open source"
 itself**, which is a characterisation rather than a field, and is therefore not checkable by
 reading a badge.
+
+## Pass 170 (2026-12-26) — the SYMMETRIC-GRANT plane: **the first two upheld licence defects in this KB's history, and both were invisible to the gate that ran for four passes**
+
+Nomination 1 of pass 169 asked for the gate's predicate to be made **symmetric** and predicted
+that doing so would produce **≥ 4 accusations, ALL FALSE**. It produced **28**, and **three rows
+across two repositories were genuinely defective**. The nomination named its own falsifier —
+*"any accusation that survives adjudication — which would be the first genuine licence defect this
+gate has ever found"* — and the falsifier fired. For the **twelfth consecutive pass of this KB the
+REFUTED line produced the headline.**
+
+### The two defects, corrected in place this pass (`163-R6`)
+
+| id | repo | this KB published | the files say | how it was proved | direction |
+|---|---|---|---|---|---|
+| `170-D1` | [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | `MIT` | **Apache-2.0** | `LICENCE` (**British spelling**) 11,347 B, title `Apache License`; `NOTICE` 1,800 B says *"Versions … before the switch to Apache-2.0 … were distributed under [MIT]"*; README `## Licence` says *"Licensed under the Apache License, Version 2.0"*; badge `Apache-2.0` | **relicensed in time** — the KB froze the old grant |
+| `170-D2` | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | `AGPL-3.0` + prose *"AGPL reaches a hosted clipping service"* | **Apache-2.0** | `LICENSE` 11,358 B, title `Apache License`; badge `Apache-2.0`; **`AGPL` occurs 0 times in its 55,303 B README**, whose own `## License` reads *"**Apache License 2.0**"* and whose comparison table advertises *"Yes, Apache-2.0"* | **UNDER-CLAIM** — the KB invented a constraint that does not exist |
+
+📌 **`170-D2` is the expensive one, and it is expensive in the direction nomination 1 predicted.**
+An over-claim exposes a studio to a licence it did not plan for. An **under-claim stops a studio
+using code it is entitled to use** — and this row did not merely carry the wrong family, it carried
+a **recommendation built on the wrong family**, warning clients away from a hosted clipping service
+that Apache-2.0 expressly permits. It sat in Tier-1 prose for four passes. **Neither defect is
+reachable by the 166–169 predicate, because in neither case is the truth side copyleft**: the old
+gate fired only on *permissive-claimed / copyleft-in-fact*, and both of these are
+*wrong-permissive* and *copyleft-claimed / permissive-in-fact*.
+
+### New rows this pass — every licence read from the file, never from a badge alone
+
+| agent | repo | licence (file-verified) | ★ | last push | note |
+|---|---|---|---|---|---|
+| **Video-T1** | [liuff19/Video-T1](https://github.com/liuff19/Video-T1) | **MIT** — `LICENSE` 1,069 B, grant verb present (whitespace-normalised, `167-R5`) | — | 2026 | Test-time scaling for video generation. **`search/repositories` returns 422 for this live repository** — see `170-R7` |
+| **Code2Video** | [showlab/Code2Video](https://github.com/showlab/Code2Video) | **MIT** — `LICENSE` 1,073 B, holder `Anno Yanzhe Chen`, grant verb present | 2,645 | 2026-11-17 | Code-driven generation of instructional video (ICML 2026). The one row in this batch where the MIT byte formula is **exact** |
+| **OpenChatCut** | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | ⛔ **AGPL-3.0** — `LICENSE` **34,523 B**, Affero string present | 3,817 | 2026-12-25 | Agent-native local-first multitrack editor. **AGPL genuinely does reach a hosted service** — this is the row `170-D2` was wrongly written to look like |
+| **diffusionstudio/agent** | [diffusionstudio/agent](https://github.com/diffusionstudio/agent) | **MIT** — `LICENSE` 1,073 B, grant verb present | 304 | 🔴 **2025-02-10** | "The agentic video editing framework". **684 days stale, `archived=false`** — see `170-R8` |
+| **outtake** | [kpr17ch/outtake](https://github.com/kpr17ch/outtake) | 🔴 **NO LICENCE FILE** — absent in **14 spellings × 2 branches**; badge `NONE` | 3 | 2026-12-07 | Carried by a roundup as open source. **No grant of any kind**, so it is unusable for client work whatever the README says |
+
+### Re-verified this pass
+
+| repo | licence (file) | ★ measured | ★ as a 2026 roundup gave it | delta |
+|---|---|---|---|---|
+| [huanshere/VideoLingo](https://github.com/huanshere/VideoLingo) | **Apache-2.0**, `LICENSE` 11,357 B | **19,834** | 5,574 (pass 169's roundup) | **−14,260** |
+| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | **MIT**, `LICENSE` 1,056 B | **13,706** | 8,277 (daily digest) | **−5,429** |
+| [LycheeOrg/Lychee](https://github.com/LycheeOrg/Lychee) | **MIT**, `LICENSE` 1,118 B, **two copyright lines** | 4,347 | MIT ✅ | licence correct |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | ⛔ **AGPL-3.0**, `LICENSE.txt` 33,902 B | 5,220 | **three directories gave three answers**: AGPL-3.0, GPL-3.0, GPL-2.0 | 2 of 3 wrong |
+
+### `170-R8` — two unrelated roundup-recommended MIT media agents are frozen on the SAME DAY
+
+`RayVentura/ShortGPT` (pass 168's 684-day finding, ★8,296, created 2023-06-27) pushed last at
+**2025-02-10T19:33:18Z**. `diffusionstudio/agent` (★304, created 2025-01-27), recommended by a
+*different* 2026 roundup, pushed last at **2025-02-10T16:03:04Z** — **three and a half hours
+earlier on the same day**. Different owners, different ages, **neither `archived`**, and controls
+in the same batch return live 2026 timestamps (ViMax 2026-12-25, VideoLingo and Lychee both
+2026-12-26), so the field is being read correctly.
+
+⚠️ **The operative fact is `archived=false`.** Every "is this maintained?" heuristic that reads
+GitHub's archived flag passes both of these. A star floor passes ShortGPT at 8,296. Only the
+`pushed_at` date separates them from live work, and that is precisely the column
+`168-R4` records roundups as getting wrong — now a **third consecutive pass**.

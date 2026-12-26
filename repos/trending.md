@@ -4,6 +4,64 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 170) — 🥇🥇🥇 **the Korean AI Basic Act's labelling duty is not what any press report says it is: the word "watermark" appears ZERO times in the statute, and the clause that matters to this industry is an artistic carve-out nobody reported**
+
+Nomination 3 of pass 169 asked for **one primary text, or the blocker in its own words**: four
+regions with live instruments and not a single primary source, every date in this KB taken from a
+law-firm alert. Healthcare's `3052-R7` paid the same debt by finding statutory text **mirrored
+inside an open source repository** when the official host refused. Media now pays it.
+
+### The channel
+
+`search/code` for `"고지하여야 한다" "생성형 인공지능"` (45 hits) returned, in the same result page:
+
+| repo | path | what it is |
+|---|---|---|
+| [lexifina/south-korea-law](https://github.com/lexifina/south-korea-law) | `법률/2025/인공지능 발전과 신뢰 기반 조성 등에 관한 /art-0031.md` | **Article 31 as its own file** |
+| [legalize-kr/legalize-kr](https://github.com/legalize-kr/legalize-kr) | `kr/인공지능발전과신뢰기반조성등에관한기본법/법률.md` | **the whole Act**, 67,678 B, with `law.go.kr` frontmatter |
+| [CodeBBakGoSu/krlaw](https://github.com/CodeBBakGoSu/krlaw) | `KrLaw/Gen/N014820.lean` | the same law by its **법령ID 014820** |
+
+Both mirrors fetched at HTTP 200 over `raw`, against a **printed control triple** — invented path
+404, invented branch 404, invented repo 404, known file 200. **`curl -sI` remains unusable (403 for
+everything through this proxy, a sixteenth pass); `WebFetch` remains unavailable.**
+
+### The text, and the four things it corrects
+
+**제31조 (인공지능 투명성 확보 의무)** — read verbatim, then compared **article by article**
+(`3052-R8`) between the two mirrors: **identical after whitespace normalisation, 1,351 B against
+1,352 B**, the delta being a single space from mirror 2's heading. (Pass 167 got 354 vs 358 B on
+Mexico's Article 29; the method reproduces.)
+
+| # | what press reports say | what the statute says |
+|---|---|---|
+| 1 | *"generative outputs must carry **invisible digital watermarks**"* | 🔴 **`워터마크` occurs 0 times in the entire 67,678 B Act.** Positive controls in the same batch: `인공지능` 394, `제31조` 4, `생성형` 4, `예술적` 1. Must-miss controls `비가시`/`가시` both 0. ¶② requires **`표시`** — a *display/mark* — and ¶④ delegates **the method and its exceptions to Presidential Decree**. The watermark is in the **Enforcement Decree, not the Act** |
+| 2 | *"a **two-tier** labelling scope"* | **Three tiers.** ¶① **advance notice** that the product runs on AI (high-impact **or** generative); ¶② **marking** that an output was generated; ¶③ **clear notice** for virtual **sound, image or video** hard to distinguish from reality |
+| 3 | silent | 🥇🥇🥇 **¶③ carries an ARTISTIC CARVE-OUT, in the statute itself**: where the output *"constitutes or forms part of an **artistic or creative expression**"*, the notice may be given *"in a manner that **does not impair exhibition or enjoyment**"*. This is the single clause in the Act that speaks to film, TV, games and music — and it is the direct Korean analogue of EU AI Act Art. 50's lighter touch for artistic work |
+| 4 | *"fines up to ₩30m for labelling failures"* | **Only ¶① is directly fineable.** 제43조(과태료) lists `제31조제1항` — the advance notice — and **not ¶② or ¶③**. The two duties every report headlines are enforced only through the 제40조제3항 **order-then-fine ladder**; ¶②/¶③ appear in 제40조 as triggers for *investigation* |
+
+### The dates, from the Act's own 부칙 rather than from press
+
+| addendum | effect |
+|---|---|
+| `제20676호, 2025.1.21` | 제1조(시행일): in force **one year after promulgation** |
+| `제21311호, 2026.1.20` | *"이 법은 **2026년 1월 22일**부터 시행한다"* — **the 2026-01-22 date every report gives is confirmed from the statute** |
+| `제22076호, 2026.10.20` | in force **six months after promulgation → 2027-04-21**, and 제2조 amends **a different law** (국가연구데이터 관리법) |
+
+📌 **No addendum amends Article 31.** The transparency text has been stable since the original Act,
+which is why the two mirrors — one filed under `법률/2025/`, one carrying a 2026-10-20 masthead —
+agree to one character. **A pending amendment with a 2027-04-21 clock exists and does not touch the
+labelling duty**, which is exactly the kind of fact a secondary alert flattens into *"Korea's AI law
+is changing"*.
+
+### What this costs the KB
+
+Every Korean date and scope statement in `intel/market.md` before this pass was **secondary**
+(`Trend 757`). Four of them were right and one class was wrong: this KB, following the press,
+described the duty as a watermarking obligation. It is a **notice-and-marking** obligation whose
+*method* is delegated, which changes the engineering: **a compliant Korean pipeline needs a
+disclosure surface, not necessarily a steganographic encoder** — and if it serves film, TV, games or
+music it needs the ¶③ artistic-carve-out branch that no roundup mentioned.
+
 # 📈 Trending Media Repos — append-only log
 
 > Newest section first; history below is never rewritten.
@@ -11880,7 +11938,7 @@ OpenCue's Apache-2.0 is a **foundation artefact, not a market norm**.
 | Repo | Licence | Stars / forks | Ratio | Last push |
 |---|---|---|---|---|
 | [SMPTE/ris-osvp-metadata-camdkit](https://github.com/SMPTE/ris-osvp-metadata-camdkit) | BSD-3-Clause | 55★ / 17f | 3.2 | 2026-07-31 |
-| [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | MIT | 15★ / 12f | **1.25** | 2026-07-23 |
+| [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | MIT **→ corrected pass 170 to `Apache-2.0`** (see `repos/foundations.md`; the project relicensed and its `NOTICE` records the switch) | 15★ / 12f | **1.25** | 2026-07-23 |
 | [unitycoder/Unity.OpenTrackIO](https://github.com/unitycoder/Unity.OpenTrackIO) | MIT | 1★ | — | 2026-05-04 |
 
 `opentrackio` = **8 results, 4 real and permissive**. `virtual production` = **1,291 results and

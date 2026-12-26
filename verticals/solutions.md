@@ -8663,3 +8663,43 @@ each called `Apache-2.0` by the licence oracle, from the byte span alone, while 
 on this page are correct**. See `repos/foundations.md` for the measurement. **ECL-2.0 and EPL-1.0 are
 both permissive-enough to build on, but neither is Apache-2.0, and a procurement reviewer who checks
 the oracle rather than the page will be told the wrong name for the licence they are signing off.**
+
+## Pass 170 (2026-12-26) — the platform layer re-verified by file, and the one row where "non-commercial" was being published as "permissive"
+
+| platform | licence (file-verified) | ★ | last push | what it is, and the constraint that actually binds |
+|---|---|---|---|---|
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | ⛔ **AGPL-3.0** — `LICENSE.txt` **33,902 B**, Affero string present | 5,220 | 2026-12-24 | The most prominent self-hosted video/media CMS (video, audio, image, PDF; REST API). **Three directories gave three different licences** for it this pass — AGPL-3.0, GPL-3.0, GPL-2.0 — and only the first is right. AGPL reaches a hosted deployment |
+| [LycheeOrg/Lychee](https://github.com/LycheeOrg/Lychee) | **MIT** — `LICENSE` 1,118 B, grant verb present | 4,347 | 2026-12-26 | Self-hosted photo management. Genuinely permissive and genuinely current, but it is a **gallery, not a MAM** — no ingest, no proxy generation, no rights metadata |
+| [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | ⛔ **AGPL-3.0** — `LICENSE` **34,523 B** | 3,817 | 2026-12-25 | Agent-native local-first multitrack editor. The **largest agentic editing platform with a real timeline**, and copyleft all the way through |
+| [Opencast/opencast](https://github.com/Opencast/opencast) | **ECL-2.0** — `LICENSE` 11,340 B, title read, **not** inferred from bytes | 512 | 2026-11-20 | Lecture/event capture and automated publishing. Apache-derived and permissive — **re-confirmed this pass against an oracle that called it Apache-2.0 by length** |
+
+### 🔴 The correction this layer most needed
+
+[ebu/ebucore](https://github.com/ebu/ebucore) — the EBU's descriptive/technical metadata spec
+(Tech 3293), still in active use — is governed by **CC BY-NC-SA 3.0**, stated in a `LICENSE.md` of
+**386 B**. This KB's row has said so, with the byte count, for several passes. **This pass's oracle
+classified it as `CC0`** — a *permissive* family — because `FAM`'s pattern was
+`cc0|creative commons` and matched the words *"Creative Commons"* in a **CC BY-NonCommercial-ShareAlike**
+notice.
+
+⚠️ **For this layer that is the worst possible failure mode.** *NonCommercial* is the one word that
+decides whether a vertical asset can enter a client engagement at all, and the family reader
+deleted it. `170-R3` removes Creative Commons from the permissive set entirely and gives CC-BY-NC a
+set of its own — **neither permissive nor copyleft, but stricter than both for a studio** — and
+`170-R6` makes the gate **abstain** on all 76 Creative-Commons-bearing rows rather than guess a
+variant the title line cannot carry.
+
+**The standing finding of this layer is unchanged and now re-measured from files rather than
+badges: the self-hosted media platform layer is copyleft.** Of the four platforms verified by file
+this pass, **two are AGPL-3.0, one is ECL-2.0 and one is MIT — and the MIT one is a photo gallery.**
+Permissive at the pipeline, copyleft at the platform, an eighth consecutive pass.
+
+### The gap, restated with the Korean statute in hand
+
+There is still **no open broadcast MAM**, and this pass adds a reason to want one: a compliant
+Korean deployment needs a **disclosure surface** at the point of publication — ¶② marking for every
+generative output, ¶③ clear notice for realistic synthetic sound/image/video, and the ¶③ artistic
+branch for anything that is part of a creative work. That is a **publishing-layer** obligation, and
+the publishing layer in open source is AGPL-3.0. **A studio that wants to ship a disclosure surface
+on a permissive base has nothing to start from** — which is the strongest commercial reading this
+KB has produced for the MAM gap in 170 passes.

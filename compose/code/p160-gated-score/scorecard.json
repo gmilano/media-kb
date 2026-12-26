@@ -1,0 +1,272 @@
+{
+ "linkedin": {
+  "binding": 3137,
+  "supplied": 3109,
+  "gated_pct": 99.10742747848262,
+  "unreadable": 107,
+  "unreadable_supplied": 0,
+  "sections_with_binding": 10,
+  "per_section": {
+   "01_report_identification": [
+    5,
+    5
+   ],
+   "02_categories_names": [
+    0,
+    0
+   ],
+   "03_member_states_orders": [
+    2521,
+    2521
+   ],
+   "04_notices": [
+    91,
+    91
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    90
+   ],
+   "06_own_initiative_TC": [
+    105,
+    105
+   ],
+   "07_appeals_and_recidivism": [
+    37,
+    47
+   ],
+   "08_automated_means": [
+    194,
+    212
+   ],
+   "09_human_resources": [
+    27,
+    27
+   ],
+   "10_AMAR": [
+    28,
+    28
+   ],
+   "11_qualitative": [
+    11,
+    11
+   ]
+  }
+ },
+ "pinterest": {
+  "binding": 554,
+  "supplied": 335,
+  "gated_pct": 60.46931407942238,
+  "unreadable": 100,
+  "unreadable_supplied": 100,
+  "sections_with_binding": 10,
+  "per_section": {
+   "01_report_identification": [
+    5,
+    5
+   ],
+   "02_categories_names": [
+    0,
+    0
+   ],
+   "03_member_states_orders": [
+    124,
+    124
+   ],
+   "04_notices": [
+    24,
+    91
+   ],
+   "05_own_initiative_illegal": [
+    1,
+    90
+   ],
+   "06_own_initiative_TC": [
+    66,
+    98
+   ],
+   "07_appeals_and_recidivism": [
+    37,
+    47
+   ],
+   "08_automated_means": [
+    14,
+    35
+   ],
+   "09_human_resources": [
+    25,
+    25
+   ],
+   "10_AMAR": [
+    28,
+    28
+   ],
+   "11_qualitative": [
+    11,
+    11
+   ]
+  }
+ },
+ "reddit": {
+  "binding": 3228,
+  "supplied": 3180,
+  "gated_pct": 98.51301115241635,
+  "unreadable": 101,
+  "unreadable_supplied": 2,
+  "sections_with_binding": 10,
+  "per_section": {
+   "01_report_identification": [
+    5,
+    5
+   ],
+   "02_categories_names": [
+    0,
+    0
+   ],
+   "03_member_states_orders": [
+    2828,
+    2828
+   ],
+   "04_notices": [
+    101,
+    101
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    90
+   ],
+   "06_own_initiative_TC": [
+    101,
+    101
+   ],
+   "07_appeals_and_recidivism": [
+    32,
+    47
+   ],
+   "08_automated_means": [
+    12,
+    35
+   ],
+   "09_human_resources": [
+    0,
+    6
+   ],
+   "10_AMAR": [
+    0,
+    4
+   ],
+   "11_qualitative": [
+    11,
+    11
+   ]
+  }
+ },
+ "roblox": {
+  "binding": 426,
+  "supplied": 232,
+  "gated_pct": 54.460093896713616,
+  "unreadable": 190,
+  "unreadable_supplied": 38,
+  "sections_with_binding": 9,
+  "per_section": {
+   "01_report_identification": [
+    5,
+    5
+   ],
+   "02_categories_names": [
+    0,
+    0
+   ],
+   "03_member_states_orders": [
+    118,
+    118
+   ],
+   "04_notices": [
+    15,
+    91
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    41,
+    103
+   ],
+   "07_appeals_and_recidivism": [
+    30,
+    47
+   ],
+   "08_automated_means": [
+    17,
+    41
+   ],
+   "09_human_resources": [
+    0,
+    6
+   ],
+   "10_AMAR": [
+    0,
+    4
+   ],
+   "11_qualitative": [
+    6,
+    11
+   ]
+  }
+ },
+ "wikipedia": {
+  "binding": 603,
+  "supplied": 530,
+  "gated_pct": 87.89386401326699,
+  "unreadable": 100,
+  "unreadable_supplied": 0,
+  "sections_with_binding": 10,
+  "per_section": {
+   "01_report_identification": [
+    5,
+    5
+   ],
+   "02_categories_names": [
+    0,
+    0
+   ],
+   "03_member_states_orders": [
+    181,
+    181
+   ],
+   "04_notices": [
+    92,
+    92
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    90
+   ],
+   "06_own_initiative_TC": [
+    98,
+    98
+   ],
+   "07_appeals_and_recidivism": [
+    7,
+    47
+   ],
+   "08_automated_means": [
+    2,
+    35
+   ],
+   "09_human_resources": [
+    16,
+    16
+   ],
+   "10_AMAR": [
+    28,
+    28
+   ],
+   "11_qualitative": [
+    11,
+    11
+   ]
+  }
+ }
+}

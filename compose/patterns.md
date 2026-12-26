@@ -22948,3 +22948,122 @@ Step 5 is not politeness. `AnonRish/transparency-report-schema` (MIT, 0★) matc
 and is about **frontier-AI-company** reports, not the DSA. **An unnamed near-miss is
 indistinguishable from an unsearched gap** — and the whole cost of `159-R1` was six years of
 "0 results" that nobody could tell from "0 queries".
+
+## Pattern 467 — The two-check licence gate (grant verb **plus** condition count)
+
+**Problem.** Every automated licence check this KB has prescribed can be defeated by a licence that
+copies MIT's grant and adds a condition. `WWBN/AVideo` (2,113★) is the proof: the JSON License
+matches `to deal in the Software without restriction` exactly and is neither OSI-approved nor
+FSF-free.
+
+**Repos this gate was built against.** `WWBN/AVideo` (JSON License, 1,155 B), `contentauth/c2pa-rs`
+(MIT **OR** Apache-2.0, 1,083 B / 11,335 B), `johnou/dsa-transparency-report-generator` (MIT,
+1,066 B), `GML-MMGroup/AdCraft` (Personal & Non-Commercial, 6,463 B), `OpenMontageInc/OpenMontage`
+(AGPL-3.0, 34,523 B).
+
+**Wiring.** Three steps, in this order, and never fewer:
+
+```sh
+# 1. EXISTENCE — git, never curl. curl -sI returns 200 for invented repos (160-P6, 16th pass).
+git ls-remote "https://github.com/$REPO" HEAD >/dev/null 2>&1 || { echo "ABSENT"; exit 1; }
+
+# 2. FETCH EVERY candidate licence file, not the first (158-R3: dual-licensed repos exist).
+git clone -q --depth 1 --filter=blob:none --no-checkout "https://github.com/$REPO" r && cd r
+git ls-tree HEAD --name-only | grep -iE '^(licen[sc]e|copying)'   # may return 2+
+
+# 3. GRANT VERB **and** CONDITION COUNT, after whitespace normalisation (the GitHub
+#    template wraps the grant across column 76 — grep by LINE gives a false negative).
+for L in $(git ls-tree HEAD --name-only | grep -iE '^(licen[sc]e|copying)'); do
+  TXT=$(git cat-file -p "HEAD:$L" | tr -s '[:space:]' ' ')
+  echo "$TXT" | grep -q 'to deal in the Software without restriction' || continue
+  # canonical MIT has exactly ONE condition sentence before the disclaimer
+  N=$(echo "$TXT" | grep -oiE 'shall be (included|used)[^.]*\.' | wc -l)
+  [ "$N" -eq 1 ] && echo "$L: MIT" || echo "$L: MIT-LIKE WITH $N CONDITIONS — READ IT"
+done
+```
+
+**Why step 3 and not a byte count.** `148-R3` retired byte counts, correctly — but AVideo shows the
+byte count was the *only* check that would have caught this one (+90 B over the formula). The
+condition count gets the same catch without reintroducing an identity test that breaks on any long
+copyright holder.
+
+**What it returns on the five above:** AVideo → `MIT-LIKE WITH 2 CONDITIONS — READ IT`; c2pa-rs →
+`LICENSE-MIT: MIT` plus an Apache limb; the generator → `MIT`; AdCraft and OpenMontage → no verb
+match at all, so they fall through to a copyleft/proprietary branch. **Five for five.**
+
+## Pattern 468 — The declared-weighting scorecard (never ship a rate without its weighting rule)
+
+**Problem.** Scoring the five designated VLOPs against the EU Annex I template produces a different
+*ranking* depending on a choice nobody declares. Section 03 is **80.4 %** of LinkedIn's binding rows
+and **87.6 %** of Reddit's, so a row-weighted rate is nearly *"did you answer section 03"*.
+
+**Recipe.** Build the scorer from `compose/code/p160-gated-score/`:
+
+* `score_gated.py` — imports `scan` from `p159-leafmap/census_sections_v3.py` rather than
+  re-implementing it (the oracle is byte-reproducible: replaying it on a fresh clone reproduced
+  `section_census_v3.json` **md5-identically**).
+* Define *binding* explicitly: `{ALL, VLOP_ONLY, PLATFORM, HOSTING}` — a VLOP is **also** an online
+  platform and a hosting provider. Rows whose applicability cell is `UNMARKED`/`FREETEXT`/`NOCOL`
+  are counted **separately and never as binding** (`160-R4`).
+* `weighting.py` — emit **three** figures per filer, always together: row-weighted,
+  section-weighted (unweighted mean of per-section rates) and section-median, **plus the dominant
+  section's share of the denominator**.
+
+**Ship this shape, not a single number:**
+
+```
+filer          row-wtd   sec-wtd   sec-med  secs   sec03 share of denom
+linkedin         99.1%     97.0%    100.0%    10                  80.4%
+reddit           98.5%     70.2%    100.0%    10                  87.6%
+```
+
+**The client-facing point.** Reddit is 2nd row-weighted and 4th section-weighted **on identical
+data**. A scorecard that reports one number is not simplified, it is **undefended**.
+
+## Pattern 469 — The per-filer null/zero schema, scoped to the five parties with a duty
+
+**Problem.** `160-P2` measured the general separator at **per-cell for 51 of 56** both-convention
+filers: a single table holds both an explicit `0` and an all-blank row, so no per-table rule
+distinguishes "nothing happened" from "not answered". A generic consumer therefore cannot be built.
+
+**The scoping move that makes it tractable.** Only the **designated** services carry a legal duty
+behind the figures. Scope the schema to those five and the problem drops from 85 filers to 5:
+
+```
+corpus:    krmayn/dsa-transparency-data      (NO LICENCE — compilation carries no grant)
+templates: johnou/dsa-transparency-report-generator  (MIT — 11 Annex I part-templates as CSV)
+geometry:  p159-leafmap/census_sections_v3.py :: find_header(), lead_col   # never hardcode (160-R5)
+separator: p160-gated-score/separator.py      # per-table vs per-cell verdict, per filer
+```
+
+**Wiring.** For each of `linkedin, pinterest, reddit, roblox, wikipedia`, key the null/zero decision
+on `(section, Indicator)` from the **vendored template**, not on the filer's prose; fall back to the
+filer's `Contextual information` only where the pair is ambiguous, and **log every fallback** — the
+count of fallbacks is the honest measure of whether this pattern generalises.
+
+**Do not** reuse `p159-leafmap/zero_vs_blank.py`: it hardcodes `r[5:]` and `rows[1:]`, which
+undercounts both-convention filers 35-against-56. It is kept in-tree **as a control arm**, and
+re-running it unchanged is what attributed the correction.
+
+## Pattern 470 — Four regions, four buyers: do not ship one compliance product
+
+**Problem.** This pass placed in-force instruments in all four regions and found **no two of them
+bind the same party.** A single "AI content compliance" offering is mis-sold in three regions out
+of four.
+
+| Region | Binding instrument (in force) | Who it binds | The artefact to build |
+|---|---|---|---|
+| North America | NY synthetic-performer disclosure (2026-06-09, $1k/$5k, **no media exception**); CA SB 942/AB 853 (2026-08-02); PA Act 99 of 2026 | **Advertisers and agencies** | Per-asset disclosure decision **at render time**, in the creative pipeline |
+| EMEA | AI Act Art. 50 guidelines (2026-08-02) + Code of Practice (2026-06-10); **EMFA Art. 2(2) carve-out** for media service providers | **Platforms**, with newsrooms carved out | Annex I filing generator **and** evidence of an *editorial procedure* for the carve-out |
+| APAC | Korea AI Basic Act (2026-01-22, grace period on penalties); China Measures (2025-09-01, CAC has penalised three platforms) | **Exporters of assets** | **Embedded watermark / machine-readable metadata on exported files**, plus ~180-day record retention |
+| LATAM | Brazil TSE Res. 23,755/2026 (electoral); Peru DS 115-2025-PCM (transparency, labelling **optional**, Art. 25.2 `se puede incluir`) | **Electoral advertisers** | Fast takedown + provenance attestation **under campaign deadline** |
+
+**Composition.** One provenance core, four adapters — `contentauth/c2pa-rs` (MIT **OR** Apache-2.0)
+as the signing/verification core, `afkzonagroup/rationale` (Apache-2.0) for the EU statement-of-reasons
+submission, `johnou/dsa-transparency-report-generator` (MIT) for the annual Annex I workbook. **All
+three permissive, all three licence-read this pass.** The Korean limb is the only one needing new
+build: no permissive repo surfaced that writes a Korean-conformant embedded mark, and **that is a
+gap, not a recommendation** (`160-G2` neighbours it).
+
+📌 **Sell the adapter, not the core.** The core is free and verified; the four adapters are where the
+duty — and the fee — actually sits.

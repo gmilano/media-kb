@@ -1,0 +1,2404 @@
+{
+ "per_filer_sections": {
+  "aboutyou": {
+   "03_member_states_orders": [
+    13,
+    168,
+    0
+   ],
+   "04_notices": [
+    2,
+    83,
+    6
+   ],
+   "05_own_initiative_illegal": [
+    6,
+    84,
+    0
+   ],
+   "06_own_initiative_TC": [
+    6,
+    90,
+    2
+   ]
+  },
+  "aboutyou2": {
+   "03_member_states_orders": [
+    13,
+    168,
+    0
+   ],
+   "04_notices": [
+    5,
+    83,
+    3
+   ],
+   "05_own_initiative_illegal": [
+    6,
+    84,
+    0
+   ],
+   "06_own_initiative_TC": [
+    6,
+    90,
+    2
+   ]
+  },
+  "akamai": {
+   "03_member_states_orders": [
+    167,
+    0,
+    22
+   ],
+   "04_notices": [
+    85,
+    0,
+    6
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    98,
+    0
+   ]
+  },
+  "alibabacloud": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    83,
+    0,
+    8
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    98,
+    0
+   ]
+  },
+  "bumble": {
+   "03_member_states_orders": [
+    0,
+    144,
+    77
+   ],
+   "04_notices": [
+    0,
+    0,
+    22
+   ],
+   "06_own_initiative_TC": [
+    0,
+    8,
+    19
+   ]
+  },
+  "carrefour": {
+   "03_member_states_orders": [
+    99,
+    78,
+    4
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "ceneo": {
+   "03_member_states_orders": [
+    0,
+    181,
+    0
+   ],
+   "04_notices": [
+    57,
+    16,
+    26
+   ],
+   "05_own_initiative_illegal": [
+    76,
+    14,
+    0
+   ],
+   "06_own_initiative_TC": [
+    79,
+    15,
+    4
+   ]
+  },
+  "chrome-web-store": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    126,
+    14
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    164,
+    26
+   ]
+  },
+  "cloudflare": {
+   "03_member_states_orders": [
+    0,
+    169,
+    14
+   ],
+   "04_notices": [
+    2,
+    78,
+    11
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    97,
+    1
+   ]
+  },
+  "colab": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "dailymotion": {
+   "03_member_states_orders": [
+    261,
+    0,
+    12
+   ],
+   "04_notices": [
+    0,
+    76,
+    15
+   ],
+   "05_own_initiative_illegal": [
+    89,
+    0,
+    1
+   ],
+   "06_own_initiative_TC": [
+    1,
+    79,
+    18
+   ]
+  },
+  "depop": {
+   "03_member_states_orders": [
+    2458,
+    0,
+    9
+   ],
+   "04_notices": [
+    64,
+    0,
+    27
+   ],
+   "05_own_initiative_illegal": [
+    69,
+    0,
+    21
+   ],
+   "06_own_initiative_TC": [
+    92,
+    0,
+    6
+   ]
+  },
+  "discord": {
+   "03_member_states_orders": [
+    0,
+    154,
+    28
+   ],
+   "04_notices": [
+    0,
+    76,
+    15
+   ],
+   "06_own_initiative_TC": [
+    0,
+    71,
+    27
+   ]
+  },
+  "duckduckgo": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    0,
+    91,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    76,
+    14,
+    0
+   ],
+   "06_own_initiative_TC": [
+    86,
+    12,
+    0
+   ]
+  },
+  "expedia": {
+   "03_member_states_orders": [
+    0,
+    179,
+    10
+   ],
+   "04_notices": [
+    0,
+    85,
+    6
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    91,
+    7
+   ]
+  },
+  "fitbit": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    178,
+    12
+   ]
+  },
+  "flickr": {
+   "03_member_states_orders": [
+    180,
+    0,
+    1
+   ],
+   "04_notices": [
+    78,
+    0,
+    15
+   ],
+   "05_own_initiative_illegal": [
+    86,
+    0,
+    7
+   ],
+   "06_own_initiative_TC": [
+    79,
+    0,
+    26
+   ]
+  },
+  "gdp-forums": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    180,
+    10
+   ]
+  },
+  "gemini": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    135,
+    5
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "glassdoor": {
+   "03_member_states_orders": [
+    0,
+    181,
+    0
+   ],
+   "04_notices": [
+    0,
+    90,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    80,
+    18
+   ]
+  },
+  "google-ads": {
+   "03_member_states_orders": [
+    0,
+    3916,
+    4
+   ],
+   "04_notices": [
+    0,
+    110,
+    30
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    136,
+    3
+   ],
+   "06_own_initiative_TC": [
+    0,
+    150,
+    40
+   ]
+  },
+  "google-ai-developer-forum": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "google-classroom": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    137,
+    3
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    181,
+    9
+   ]
+  },
+  "google-cloud-storage": {
+   "03_member_states_orders": [
+    0,
+    3914,
+    6
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    185,
+    5
+   ]
+  },
+  "google-flights": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    186,
+    4
+   ]
+  },
+  "google-help-support": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    183,
+    7
+   ]
+  },
+  "google-hotels": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    137,
+    3
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    380
+   ]
+  },
+  "google-news": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    140,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    136,
+    3
+   ],
+   "06_own_initiative_TC": [
+    0,
+    174,
+    16
+   ]
+  },
+  "google-pay-api": {
+   "03_member_states_orders": [
+    0,
+    3901,
+    19
+   ],
+   "04_notices": [
+    0,
+    140,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    138,
+    1
+   ],
+   "06_own_initiative_TC": [
+    0,
+    182,
+    8
+   ]
+  },
+  "google-photos": {
+   "03_member_states_orders": [
+    0,
+    3914,
+    6
+   ],
+   "04_notices": [
+    0,
+    126,
+    14
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    167,
+    23
+   ]
+  },
+  "google-public-dns": {
+   "03_member_states_orders": [
+    0,
+    3910,
+    10
+   ],
+   "04_notices": [
+    0,
+    140,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    130,
+    9
+   ],
+   "06_own_initiative_TC": [
+    1,
+    189,
+    0
+   ]
+  },
+  "grindr": {
+   "03_member_states_orders": [
+    1509,
+    0,
+    130
+   ],
+   "04_notices": [
+    61,
+    0,
+    30
+   ],
+   "05_own_initiative_illegal": [
+    81,
+    0,
+    9
+   ],
+   "06_own_initiative_TC": [
+    76,
+    0,
+    22
+   ]
+  },
+  "hometogo": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    83,
+    0,
+    8
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    98,
+    0,
+    0
+   ]
+  },
+  "hostelworld": {
+   "03_member_states_orders": [
+    1,
+    180,
+    0
+   ],
+   "04_notices": [
+    0,
+    81,
+    19
+   ],
+   "05_own_initiative_illegal": [
+    1,
+    89,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    95,
+    3
+   ]
+  },
+  "hostinger": {
+   "03_member_states_orders": [
+    0,
+    0,
+    1365
+   ],
+   "04_notices": [
+    2,
+    36,
+    53
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    77,
+    21
+   ]
+  },
+  "hotelscom": {
+   "03_member_states_orders": [
+    0,
+    179,
+    5
+   ],
+   "04_notices": [
+    0,
+    85,
+    6
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    91,
+    7
+   ]
+  },
+  "imdb": {
+   "03_member_states_orders": [
+    30,
+    151,
+    0
+   ],
+   "04_notices": [
+    14,
+    75,
+    2
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    1,
+    97,
+    0
+   ]
+  },
+  "jeuxvideo": {
+   "03_member_states_orders": [
+    170,
+    0,
+    12
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "just-eat-takeaway": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "konami": {
+   "03_member_states_orders": [
+    32,
+    149,
+    0
+   ],
+   "04_notices": [
+    16,
+    75,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    15,
+    75,
+    0
+   ],
+   "06_own_initiative_TC": [
+    16,
+    82,
+    0
+   ]
+  },
+  "lilo": {
+   "03_member_states_orders": [
+    0,
+    178,
+    3
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "line": {
+   "03_member_states_orders": [
+    30,
+    134,
+    0
+   ],
+   "04_notices": [
+    15,
+    53,
+    14
+   ],
+   "05_own_initiative_illegal": [
+    10,
+    58,
+    21
+   ]
+  },
+  "linkedin": {
+   "03_member_states_orders": [
+    2298,
+    0,
+    223
+   ],
+   "04_notices": [
+    25,
+    0,
+    66
+   ],
+   "05_own_initiative_illegal": [
+    89,
+    0,
+    1
+   ],
+   "06_own_initiative_TC": [
+    59,
+    0,
+    46
+   ]
+  },
+  "looker": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    181,
+    9
+   ]
+  },
+  "manomano": {
+   "03_member_states_orders": [
+    150,
+    1,
+    30
+   ],
+   "04_notices": [
+    65,
+    1,
+    25
+   ],
+   "05_own_initiative_illegal": [
+    74,
+    1,
+    15
+   ],
+   "06_own_initiative_TC": [
+    80,
+    1,
+    17
+   ]
+  },
+  "manufacturer-center": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "matchgroup": {
+   "03_member_states_orders": [
+    72,
+    0,
+    185
+   ],
+   "04_notices": [
+    68,
+    0,
+    25
+   ],
+   "05_own_initiative_illegal": [
+    102,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    103
+   ]
+  },
+  "miniclip-8-ball-pool": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    70,
+    0,
+    20
+   ],
+   "06_own_initiative_TC": [
+    93,
+    0,
+    6
+   ]
+  },
+  "miniclip-agar-io": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    96,
+    0,
+    4
+   ]
+  },
+  "miniclip-baseball-clash": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    96,
+    0,
+    5
+   ]
+  },
+  "miniclip-mini-football": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    96,
+    0,
+    5
+   ]
+  },
+  "miniclip-mini-tennis": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    96,
+    0,
+    3
+   ]
+  },
+  "miniclip-paint-brawl": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    83,
+    0,
+    7
+   ],
+   "06_own_initiative_TC": [
+    89,
+    0,
+    12
+   ]
+  },
+  "miniclip-speed-stars": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    96,
+    0,
+    4
+   ]
+  },
+  "miniclip-ultimate-golf": {
+   "03_member_states_orders": [
+    15,
+    166,
+    0
+   ],
+   "04_notices": [
+    15,
+    76,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    96,
+    0,
+    3
+   ]
+  },
+  "nexon": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    81,
+    0,
+    10
+   ],
+   "05_own_initiative_illegal": [
+    94,
+    0,
+    4
+   ],
+   "06_own_initiative_TC": [
+    0,
+    89,
+    1
+   ]
+  },
+  "niantic": {
+   "03_member_states_orders": [
+    0,
+    180,
+    1
+   ],
+   "04_notices": [
+    0,
+    67,
+    24
+   ],
+   "05_own_initiative_illegal": [
+    7,
+    67,
+    16
+   ],
+   "06_own_initiative_TC": [
+    6,
+    72,
+    20
+   ]
+  },
+  "nintendo": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    83,
+    0,
+    12
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    98,
+    0,
+    0
+   ]
+  },
+  "notebooklm": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    1,
+    189,
+    0
+   ]
+  },
+  "pinterest": {
+   "03_member_states_orders": [
+    0,
+    0,
+    124
+   ],
+   "04_notices": [
+    0,
+    67,
+    24
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    89,
+    1
+   ],
+   "06_own_initiative_TC": [
+    10,
+    32,
+    56
+   ]
+  },
+  "pubdev": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    139,
+    1
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "qwant": {
+   "03_member_states_orders": [
+    0,
+    177,
+    4
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "reddit": {
+   "03_member_states_orders": [
+    2655,
+    0,
+    173
+   ],
+   "04_notices": [
+    71,
+    0,
+    30
+   ],
+   "05_own_initiative_illegal": [
+    90,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    74,
+    0,
+    27
+   ]
+  },
+  "riot": {
+   "03_member_states_orders": [
+    10,
+    165,
+    7
+   ],
+   "04_notices": [
+    0,
+    75,
+    18
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    75,
+    15
+   ],
+   "06_own_initiative_TC": [
+    0,
+    81,
+    21
+   ]
+  },
+  "roblox": {
+   "03_member_states_orders": [
+    79,
+    0,
+    39
+   ],
+   "04_notices": [
+    0,
+    76,
+    15
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    89,
+    1
+   ],
+   "06_own_initiative_TC": [
+    1,
+    62,
+    40
+   ]
+  },
+  "shopify": {
+   "03_member_states_orders": [
+    72,
+    0,
+    87
+   ],
+   "04_notices": [
+    62,
+    0,
+    29
+   ],
+   "05_own_initiative_illegal": [
+    89,
+    0,
+    1
+   ],
+   "06_own_initiative_TC": [
+    76,
+    0,
+    22
+   ]
+  },
+  "skroutz": {},
+  "squareenix": {
+   "03_member_states_orders": [
+    0,
+    17,
+    0
+   ],
+   "04_notices": [
+    470,
+    0,
+    106
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    17,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    25,
+    0
+   ]
+  },
+  "tenor": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    128,
+    12
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    172,
+    18
+   ]
+  },
+  "upwork": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    2,
+    67,
+    11
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    89,
+    1
+   ],
+   "06_own_initiative_TC": [
+    2,
+    86,
+    10
+   ]
+  },
+  "vacation-rentals": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    137,
+    3
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "veepee": {
+   "03_member_states_orders": [
+    113,
+    46,
+    6
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "vestiaire": {
+   "03_member_states_orders": [
+    212,
+    221,
+    18
+   ],
+   "04_notices": [
+    29,
+    45,
+    20
+   ],
+   "05_own_initiative_illegal": [
+    32,
+    45,
+    13
+   ],
+   "06_own_initiative_TC": [
+    38,
+    53,
+    9
+   ]
+  },
+  "vimeo-2024": {
+   "03_member_states_orders": [
+    29,
+    149,
+    3
+   ],
+   "04_notices": [
+    5,
+    75,
+    11
+   ],
+   "05_own_initiative_illegal": [
+    11,
+    75,
+    4
+   ],
+   "06_own_initiative_TC": [
+    3,
+    82,
+    13
+   ]
+  },
+  "vimeo-2025": {
+   "03_member_states_orders": [
+    31,
+    149,
+    1
+   ],
+   "04_notices": [
+    51,
+    0,
+    40
+   ],
+   "05_own_initiative_illegal": [
+    84,
+    0,
+    6
+   ],
+   "06_own_initiative_TC": [
+    63,
+    0,
+    35
+   ]
+  },
+  "vinted": {
+   "03_member_states_orders": [
+    0,
+    0,
+    399
+   ],
+   "04_notices": [
+    12,
+    0,
+    4
+   ],
+   "05_own_initiative_illegal": [
+    10,
+    0,
+    5
+   ],
+   "06_own_initiative_TC": [
+    14,
+    0,
+    2
+   ]
+  },
+  "vrbo": {
+   "03_member_states_orders": [
+    0,
+    179,
+    8
+   ],
+   "04_notices": [
+    0,
+    84,
+    7
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    90,
+    8
+   ]
+  },
+  "wallet-api": {
+   "03_member_states_orders": [
+    0,
+    3901,
+    19
+   ],
+   "04_notices": [
+    0,
+    140,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    138,
+    1
+   ],
+   "06_own_initiative_TC": [
+    0,
+    187,
+    3
+   ]
+  },
+  "waze": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    137,
+    3
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    178,
+    12
+   ]
+  },
+  "webde": {
+   "03_member_states_orders": [
+    0,
+    0,
+    0
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "whatnot": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    66,
+    13,
+    12
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    89,
+    1
+   ],
+   "06_own_initiative_TC": [
+    0,
+    90,
+    8
+   ]
+  },
+  "wikipedia": {
+   "03_member_states_orders": [
+    178,
+    0,
+    3
+   ],
+   "04_notices": [
+    77,
+    0,
+    15
+   ],
+   "05_own_initiative_illegal": [
+    89,
+    0,
+    1
+   ],
+   "06_own_initiative_TC": [
+    97,
+    0,
+    1
+   ]
+  },
+  "workspace": {
+   "03_member_states_orders": [
+    1,
+    3919,
+    0
+   ],
+   "04_notices": [
+    0,
+    107,
+    33
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    139,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    380
+   ]
+  },
+  "xkom": {
+   "03_member_states_orders": [
+    181,
+    0,
+    0
+   ],
+   "04_notices": [
+    0,
+    0,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    0,
+    0
+   ],
+   "06_own_initiative_TC": [
+    0,
+    0,
+    0
+   ]
+  },
+  "yahoo": {
+   "03_member_states_orders": [
+    170,
+    0,
+    15
+   ],
+   "04_notices": [
+    0,
+    91,
+    0
+   ],
+   "05_own_initiative_illegal": [
+    0,
+    90,
+    0
+   ],
+   "06_own_initiative_TC": [
+    95,
+    0,
+    3
+   ]
+  }
+ },
+ "both_filers": [
+  "aboutyou",
+  "aboutyou2",
+  "akamai",
+  "alibabacloud",
+  "carrefour",
+  "ceneo",
+  "chrome-web-store",
+  "cloudflare",
+  "colab",
+  "dailymotion",
+  "duckduckgo",
+  "fitbit",
+  "gdp-forums",
+  "gemini",
+  "google-ai-developer-forum",
+  "google-classroom",
+  "google-flights",
+  "google-help-support",
+  "google-hotels",
+  "google-news",
+  "google-public-dns",
+  "hostelworld",
+  "hostinger",
+  "imdb",
+  "konami",
+  "line",
+  "looker",
+  "manomano",
+  "manufacturer-center",
+  "miniclip-8-ball-pool",
+  "miniclip-agar-io",
+  "miniclip-baseball-clash",
+  "miniclip-mini-football",
+  "miniclip-mini-tennis",
+  "miniclip-paint-brawl",
+  "miniclip-speed-stars",
+  "miniclip-ultimate-golf",
+  "nexon",
+  "niantic",
+  "notebooklm",
+  "pinterest",
+  "pubdev",
+  "riot",
+  "roblox",
+  "squareenix",
+  "tenor",
+  "upwork",
+  "vacation-rentals",
+  "veepee",
+  "vestiaire",
+  "vimeo-2024",
+  "vimeo-2025",
+  "waze",
+  "whatnot",
+  "workspace",
+  "yahoo"
+ ],
+ "detail": {
+  "aboutyou": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "aboutyou2": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "akamai": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "zero",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-TABLE"
+  },
+  "alibabacloud": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "zero",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-TABLE"
+  },
+  "carrefour": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "data",
+    "05_own_initiative_illegal": "data",
+    "06_own_initiative_TC": "data"
+   },
+   "verdict": "PER-CELL"
+  },
+  "ceneo": {
+   "marks": {
+    "03_member_states_orders": "blank",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "chrome-web-store": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "cloudflare": {
+   "marks": {
+    "03_member_states_orders": "blank",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "colab": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "dailymotion": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "duckduckgo": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "fitbit": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "gdp-forums": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "gemini": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-ai-developer-forum": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-classroom": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-flights": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-help-support": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-hotels": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "data"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-news": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "google-public-dns": {
+   "marks": {
+    "03_member_states_orders": "blank",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "hostelworld": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "hostinger": {
+   "marks": {
+    "03_member_states_orders": "data",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "imdb": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "konami": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "line": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "-"
+   },
+   "verdict": "PER-CELL"
+  },
+  "looker": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "manomano": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "manufacturer-center": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-8-ball-pool": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-agar-io": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-baseball-clash": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-mini-football": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-mini-tennis": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-paint-brawl": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-speed-stars": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "miniclip-ultimate-golf": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "nexon": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "zero",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-TABLE"
+  },
+  "niantic": {
+   "marks": {
+    "03_member_states_orders": "blank",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "notebooklm": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "pinterest": {
+   "marks": {
+    "03_member_states_orders": "data",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "pubdev": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "riot": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "roblox": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "squareenix": {
+   "marks": {
+    "03_member_states_orders": "blank",
+    "04_notices": "zero",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-TABLE"
+  },
+  "tenor": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "upwork": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "vacation-rentals": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "veepee": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "data",
+    "05_own_initiative_illegal": "data",
+    "06_own_initiative_TC": "data"
+   },
+   "verdict": "PER-CELL"
+  },
+  "vestiaire": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "vimeo-2024": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "BOTH",
+    "06_own_initiative_TC": "BOTH"
+   },
+   "verdict": "PER-CELL"
+  },
+  "vimeo-2025": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "zero",
+    "05_own_initiative_illegal": "zero",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-CELL"
+  },
+  "waze": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "whatnot": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "BOTH",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "blank"
+   },
+   "verdict": "PER-CELL"
+  },
+  "workspace": {
+   "marks": {
+    "03_member_states_orders": "BOTH",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "data"
+   },
+   "verdict": "PER-CELL"
+  },
+  "yahoo": {
+   "marks": {
+    "03_member_states_orders": "zero",
+    "04_notices": "blank",
+    "05_own_initiative_illegal": "blank",
+    "06_own_initiative_TC": "zero"
+   },
+   "verdict": "PER-TABLE"
+  }
+ },
+ "per_table": 5,
+ "per_cell": 51
+}

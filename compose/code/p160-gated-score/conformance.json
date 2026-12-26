@@ -1,0 +1,7784 @@
+{
+ "template_headers": {
+  "01_report_identification": [
+   "Applicability",
+   "Service",
+   "Indicator",
+   "Value"
+  ],
+  "02_categories_names": [
+   "Category label",
+   "Category description",
+   "Category of illegal content / incompatible with the terms and conditions",
+   "Contextual information"
+  ],
+  "03_member_states_orders": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Category of illegal content",
+   "Description of the sub-category \"Other\"",
+   "Scope",
+   "Number of orders to act against illegal content received",
+   "Number of specific items of information included in the total number of orders to act against illegal content",
+   "Median time to inform the authority of the receipt of the order to act against illegal content",
+   "Median time to give effect to the order to act against illegal content",
+   "Number of orders to provide information",
+   "Median time to inform the authority of the receipt of the order to provide information",
+   "Median time to give effect to the order to provide information",
+   "Contextual information on number of orders to act against illegal content received",
+   "Contextual information on number of specific items of information included in the total number of orders to act against illegal content",
+   "Contextual information on Median time to inform the authority of the receipt of the order to act against illegal content",
+   "Contextual information on Median time to give effect to the order to act against illegal content",
+   "Contextual information on Number of orders to provide information",
+   "Contextual information on Median time to inform the authority of the receipt of the order to provide information",
+   "Contextual information on Median time to give effect to the order to provide information"
+  ],
+  "04_notices": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Category of illegal content",
+   "Description of the sub-category \"Other\"",
+   "Number of notices received",
+   "Number of notices received from Trusted flaggers",
+   "Number of specific items of information included in the total number of notices",
+   "Number of specific items of information included in the total number of notices by Trusted Flaggers (Trusted Flagger notices)",
+   "Median time to take action",
+   "Median time to take action (Trusted Flagger notices)",
+   "Number of actions taken on the basis of the law",
+   "Number of actions taken on the basis of the law (Trusted Flagger notices)",
+   "Number of actions taken on the basis of the terms and conditions of the service",
+   "Number of actions taken on the basis of the terms and conditions of the service (Trusted Flagger notices)",
+   "Contextual information on Number of notices received",
+   "Contextual information on Number of notices received from Trusted flaggers",
+   "Contextual information on Number of specific items of information included in the total number of notices",
+   "Contextual information on Number of specific items of information included in the total number of notices by Trusted Flaggers (Trusted Flagger notices)",
+   "Contextual information on Median time to take action",
+   "Contextual information on Median time to take action (Trusted Flagger notices)",
+   "Contextual information on Number of actions taken on the basis of the law",
+   "Contextual information on Number of actions taken on the basis of the law (Trusted Flagger notices)",
+   "Contextual information on Number of actions taken on the basis of the terms and conditions of the service",
+   "Contextual information on Number of actions taken on the basis of the terms and conditions of the service (Trusted Flagger notices)"
+  ],
+  "05_own_initiative_illegal": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Category of illegal content",
+   "Description of the sub-category \"Other\"",
+   "Number of measures taken at the provider's own initiative",
+   "Number of measures taken after detection with solely automated means",
+   "Visibility restriction Removal",
+   "Visibility restriction Disable",
+   "Visibility restriction Demoted",
+   "Visibility restriction Age restricted",
+   "Visibility restriction Interaction restricted",
+   "Visibility restriction Labelled",
+   "Visibility restriction Other",
+   "Monetary restriction Suspension",
+   "Monetary restriction Termination",
+   "Monetary restriction Other",
+   "Provision of the service Suspension",
+   "Provision of the service Termination",
+   "Account restriction Suspension",
+   "Account restriction Termination",
+   "Contextual Information on Number of measures taken at the provider's own initiative",
+   "Contextual Information on Number of measures taken after detection with solely automated means",
+   "Contextual Information on Visibility restriction Removal",
+   "Contextual Information on Visibility restriction Disable",
+   "Contextual Information on Visibility restriction Demoted",
+   "Contextual Information on Visibility restriction Age restricted",
+   "Contextual Information on Visibility restriction Interaction restricted",
+   "Contextual Information on Visibility restriction Labelled",
+   "Contextual Information on Visibility restriction Other",
+   "Contextual Information on Monetary restriction Suspension",
+   "Contextual Information on Monetary restriction Termination",
+   "Contextual Information on Monetary restriction Other",
+   "Contextual Information on Provision of the service Suspension",
+   "Contextual Information on Provision of the service Termination",
+   "Contextual Information on Account restriction Suspension",
+   "Contextual Information on Account restriction Termination"
+  ],
+  "06_own_initiative_TC": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Category of incompatibility with the provider's terms and conditions",
+   "Description of the sub-category \"Other\"",
+   "Number of measures taken at the provider's own initiative",
+   "Number of measures taken after detection with solely automated means",
+   "Visibility restriction Removal",
+   "Visibility restriction Disable",
+   "Visibility restriction Demoted",
+   "Visibility restriction Age restricted",
+   "Visibility restriction Interaction restricted",
+   "Visibility restriction Labelled",
+   "Visibility restriction Other",
+   "Monetary restriction Suspension",
+   "Monetary restriction Termination",
+   "Monetary restriction Other",
+   "Provision of the service Suspension",
+   "Provision of the service Termination",
+   "Account restriction Suspension",
+   "Account restriction Termination",
+   "Contextual Information on Number of measures taken at the provider's own initiative",
+   "Contextual Information on Number of measures taken after detection with solely automated means",
+   "Contextual Information on Visibility restriction Removal",
+   "Contextual Information on Visibility restriction Disable",
+   "Contextual Information on Visibility restriction Demoted",
+   "Contextual Information on Visibility restriction Age restricted",
+   "Contextual Information on Visibility restriction Interaction restricted",
+   "Contextual Information on Visibility restriction Labelled",
+   "Contextual Information on Visibility restriction Other",
+   "Contextual Information on Monetary restriction Suspension",
+   "Contextual Information on Monetary restriction Termination",
+   "Contextual Information on Monetary restriction Other",
+   "Contextual Information on Provision of the service Suspension",
+   "Contextual Information on Provision of the service Termination",
+   "Contextual Information on Account restriction Suspension",
+   "Contextual Information on Account restriction Termination"
+  ],
+  "07_appeals_and_recidivism": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Section",
+   "Indicator",
+   "Scope",
+   "Value",
+   "Contextual Information"
+  ],
+  "08_automated_means": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Section",
+   "Indicator",
+   "Scope",
+   "Value",
+   "Contextual Information"
+  ],
+  "09_human_resources": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Section",
+   "Indicator",
+   "Scope",
+   "Value",
+   "Contextual information"
+  ],
+  "10_AMAR": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Section",
+   "Indicator",
+   "Scope",
+   "Value"
+  ],
+  "11_qualitative": [
+   "Applicability",
+   "Service",
+   "Reporting period",
+   "Indicator",
+   "Value"
+  ]
+ },
+ "detail": {
+  "aboutyou": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "aboutyou2": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "akamai": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "alibabacloud": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "bumble": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "05_own_initiative_illegal": {
+    "status": "ABSENT"
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "ABSENT"
+   },
+   "10_AMAR": {
+    "status": "ABSENT"
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "carrefour": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "ceneo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "chrome-web-store": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "cloudflare": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "colab": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "dailymotion": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "depop": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 2,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   }
+  },
+  "discord": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 16,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "05_own_initiative_illegal": {
+    "status": "ABSENT"
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "ABSENT"
+   },
+   "10_AMAR": {
+    "status": "ABSENT"
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "duckduckgo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "expedia": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 26,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "fitbit": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "flickr": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "gdp-forums": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "gemini": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "glassdoor": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-ads": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-ai-developer-forum": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-classroom": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-cloud-storage": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-flights": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-help-support": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-hotels": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 38,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 9,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 9,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-news": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-pay-api": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-photos": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "google-public-dns": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "grindr": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "hometogo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "hostelworld": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "hostinger": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "hotelscom": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 26,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "imdb": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "ABSENT"
+   },
+   "10_AMAR": {
+    "status": "ABSENT"
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "jeuxvideo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "just-eat-takeaway": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 3,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 36,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 36,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 7,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   }
+  },
+  "konami": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "lilo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "line": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "ABSENT"
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 15,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 15,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 22,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "06_own_initiative_TC": {
+    "status": "ABSENT"
+   },
+   "07_appeals_and_recidivism": {
+    "status": "ABSENT"
+   },
+   "08_automated_means": {
+    "status": "ABSENT"
+   },
+   "09_human_resources": {
+    "status": "ABSENT"
+   },
+   "10_AMAR": {
+    "status": "ABSENT"
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "linkedin": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "looker": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "manomano": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "manufacturer-center": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "matchgroup": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-8-ball-pool": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-agar-io": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-baseball-clash": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-mini-football": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-mini-tennis": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-paint-brawl": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-speed-stars": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "miniclip-ultimate-golf": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "nexon": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "niantic": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "nintendo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "notebooklm": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "pinterest": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "pubdev": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "qwant": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "reddit": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "riot": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "roblox": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "shopify": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "skroutz": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 3,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 19,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 24,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 36,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 36,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 7,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "ABSENT"
+   },
+   "10_AMAR": {
+    "status": "ABSENT"
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "squareenix": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "tenor": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "upwork": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": false
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "ABSENT"
+   },
+   "10_AMAR": {
+    "status": "ABSENT"
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "vacation-rentals": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "veepee": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 37,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 37,
+    "same_count": false,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "vestiaire": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "vimeo-2024": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "vimeo-2025": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "vinted": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 22,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "vrbo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 26,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "wallet-api": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "waze": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "webde": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "whatnot": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "wikipedia": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "workspace": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 38,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 9,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 9,
+    "same_count": false,
+    "order_testable": true,
+    "same_order": false
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  },
+  "xkom": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": false,
+    "same_order": null
+   }
+  },
+  "yahoo": {
+   "01_report_identification": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "02_categories_names": {
+    "status": "OK",
+    "tpl_cols": 4,
+    "filer_cols": 4,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "03_member_states_orders": {
+    "status": "OK",
+    "tpl_cols": 20,
+    "filer_cols": 20,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "04_notices": {
+    "status": "OK",
+    "tpl_cols": 25,
+    "filer_cols": 25,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "05_own_initiative_illegal": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "06_own_initiative_TC": {
+    "status": "OK",
+    "tpl_cols": 37,
+    "filer_cols": 37,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "07_appeals_and_recidivism": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "08_automated_means": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "09_human_resources": {
+    "status": "OK",
+    "tpl_cols": 8,
+    "filer_cols": 8,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "10_AMAR": {
+    "status": "OK",
+    "tpl_cols": 7,
+    "filer_cols": 7,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   },
+   "11_qualitative": {
+    "status": "OK",
+    "tpl_cols": 5,
+    "filer_cols": 5,
+    "same_count": true,
+    "order_testable": true,
+    "same_order": true
+   }
+  }
+ },
+ "count_bad": [
+  "depop",
+  "discord",
+  "expedia",
+  "google-hotels",
+  "hotelscom",
+  "just-eat-takeaway",
+  "line",
+  "skroutz",
+  "veepee",
+  "vinted",
+  "vrbo",
+  "workspace"
+ ],
+ "order_bad": [
+  "akamai",
+  "bumble",
+  "cloudflare",
+  "depop",
+  "discord",
+  "expedia",
+  "google-hotels",
+  "hotelscom",
+  "just-eat-takeaway",
+  "line",
+  "nexon",
+  "pinterest",
+  "roblox",
+  "upwork",
+  "vinted",
+  "vrbo",
+  "workspace"
+ ]
+}

@@ -10,6 +10,33 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 160) — 🥇🥇🥇 **the infrastructure finding: `curl -sI` cannot tell a real repo from an invented one (16th pass), the corpus under four passes of this KB has no licence at all, and the "machine-readable template" is a THIRD schema**
+
+Infrastructure and platform layer. Distinct from `agents/trending.md` above by design.
+
+| Repo | Licence (read) | ★ | Last push | Note |
+|---|---|---|---|---|
+| [WWBN/AVideo](https://github.com/WWBN/AVideo) | 🔴 **JSON License** (1,155 B) — MIT text **+** `used for Good, not Evil` | 2,113 | 2026-12-26 | Self-hosted VOD / live / monetisation. **Neither OSI-approved nor FSF-free, and it matches this KB's own prescribed MIT discriminant.** `160-R1`. |
+| [krmayn/dsa-transparency-data](https://github.com/krmayn/dsa-transparency-data) | 🔴 **NO LICENCE FILE** (78 root entries) | 0 | 2026-12-02 | The 85-filer / **935-CSV** harmonised corpus **passes 157–160 are built on.** Stated now because four passes used it silently. HEAD `dc3ecd4d7637`. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | ✅ MIT **OR** Apache-2.0 (1,083 B / 11,335 B, **both** read) | 470 | 2026-12-24 | Provenance core. GitHub reports `NOASSERTION`; the dual limbs are real. |
+| [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | ✅ Apache-2.0 (11,358 B) | 0 | 2026-12-20 | DSA statement-of-reasons SDK. Patent grant makes it the safer permissive limb. |
+
+**Channel measurements this pass, each a CONTROLLED pair:**
+
+```
+git ls-remote  johnou/dsa-transparency-report-generator  -> SHA SERVED (exists)
+git ls-remote  johnou/this-repo-does-not-exist-p160      -> REFUSED (absent)
+curl -sI       johnou/dsa-transparency-report-generator  -> HTTP/1.1 200 Connection Established
+curl -sI       johnou/this-repo-does-not-exist-p160      -> HTTP/1.1 200 Connection Established
+```
+
+**16th pass: `curl -sI` reports that the proxy accepted a connection, not that a repository
+exists.** Also reproduced: `gh api repos/WWBN/AVideo/contents/LICENSE` → *"GitHub access to this
+repository is not enabled for this session"* while `git cat-file` served the same file's 1,155 bytes
+(**9th reproduction** of `148-R4`/`157-R3`), and **eur-lex `connect_rejected` HTTP 403 — 52nd
+consecutive pass.** New this pass: **El Peruano returned `ENOTFOUND`, not a 403** — `155-R9` requires
+those two be reported as different limits, and they are (`160-G1`).
+
 ## 2026-12-26 (pass 159) — 🥇🥇🥇 **the infrastructure finding: the ANNUAL report generator sealed as non-existent for five passes is MIT, 870 lines, zero stars — and it vendors the Commission's own Annex I templates**
 
 > This file tracks **infrastructure and platform** repos; `agents/trending.md` carries the same

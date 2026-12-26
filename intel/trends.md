@@ -20880,3 +20880,222 @@ could only pass.**
    and none of it was used**), `標識` alone, the first licence filename as identity (`Pattern 414`),
    `content credentials` as a census query, `c2pa` sorted by stars, `search/repositories` as an
    organisation census.
+
+## Trend 685 (`#532`) — 🥇🥇🥇 **The grant verb this KB prescribed as its licence discriminant scores a non-free licence as MIT, and the check that would have caught it was retired two passes earlier**
+
+`148-R3` retired the licence byte count as an identity test. Pass 159 and healthcare's `c51` both
+prescribed the **grant verb** as the replacement. Measured on `WWBN/AVideo` (2,113★, pushed
+2026-12-26): the verb `to deal in the Software without restriction` matches **once**, and the
+licence is the **JSON License** — MIT text plus `The Software shall be used for Good, not Evil`,
+which Debian and the FSF both reject and no OSI list carries. The file is **1,155 B**; this KB's own
+MIT formula (`1,057 + len(holder)`, `JSON.org` = 8) predicts **1,065**, so **the retired byte check
+would have flagged it by +90 B.** 📌 **Neither discriminant works alone. The test is the grant verb
+PLUS the number of conditions between the grant and the disclaimer — canonical MIT has one, the
+JSON License has two.**
+
+## Trend 686 (`#533`) — 🥇🥇🥇 **Scored against the full gated schema, the five designated VLOPs are a CONTINUUM, not two populations — and the refutation holds under every weighting tried**
+
+`160-P1` was sealed with its threshold declared in advance: *no filer in the 25–75 % band*.
+Row-weighted the band holds **2** (Pinterest 60.5 %, Roblox 54.5 %); section-weighted **3**
+(Pinterest 71.4, Reddit 70.2, Roblox 46.2); section-median **1** (Roblox 41.5). **Three weightings,
+three different rankings, one verdict: CONTINUUM.** There is no compliant/non-compliant switch on
+this template — **the deliverable is a graded scorecard**, and pass 159's "two populations" framing
+was a posture read onto a distribution.
+
+## Trend 687 (`#534`) — 🥇🥇🥇 **One section supplies 80–88 % of the denominator, so the aggregate rate is very nearly "did you answer section 03" — and the ranking inverts when you say so**
+
+Section 03 (member-state orders) is **80.4 %** of LinkedIn's binding rows and **87.6 %** of
+Reddit's, and it is the section every filer answers completely. **Reddit is 2nd row-weighted
+(98.5 %) and 4th section-weighted (70.2 %)** on identical data. `159-R6` required the denominator to
+ship with the rate. **This is the stronger rule: the WEIGHTING must ship too, because an undeclared
+weighting choice silently decides the ranking.** 📌 `160-R3`.
+
+## Trend 688 (`#535`) — 🥇🥇🥇 **Pass 159's triple-gold headline does not survive its own gating rule applied one level wider**
+
+Pass 159 published that **four of five designated VLOPs supply nothing in the automated-means
+limb**. A VLOP is also an online platform and a hosting provider, so the rows that *bind* it are
+`{ALL, VLOP_ONLY, PLATFORM, HOSTING}`. Gated that way, **every one of the five supplies something**
+in section 08 — LinkedIn 194/212, Roblox 17/41, Pinterest 14/35, Reddit 12/35, Wikipedia 2/35 — and
+Wikipedia's two are **explicit zeros**, which `159-R3` defines as answers. **Pass 159 gated on
+ALL-marked rows only and read a narrower gate as an emptier filing.** 📌 `160-R4`: *before
+publishing an emptiness, state which applicability classes the gate admits — a gate is a claim.*
+
+## Trend 689 (`#536`) — 🥇🥇 **The null/zero separator is PER-CELL for 51 of 56 filers, which is the expensive answer**
+
+`160-P2` predicted ≥ 10 filers consistent within a table and inconsistent across tables. Measured:
+**5 per-table, 51 per-cell.** A single table routinely holds both an explicit `0` and an all-blank
+row, so **no per-table rule separates "nothing happened" from "not answered"** — a consumer needs
+each filer's own schema. This is the hardest constraint on this plane (`159-R3`) and it has now been
+priced: **per-cell, 91 % of the time.**
+
+## Trend 690 (`#537`) — 🥇🥇 **"35 of 85 filers use both conventions" is an undercount; it is 56 of 85, and a reproducing control arm says exactly why**
+
+Pass 159's probe hardcoded `r[5:]` as the figure columns and `rows[1:]` as the body. v3 had
+**already measured** that `lead_col` varies per file and that header rows are not always row 0.
+Re-running the pass-159 probe **unchanged** on this pass's corpus reproduces **exactly 35**; the
+corrected geometry gives **56 (65.9 %)**. 📌 **The difference is attributable to the geometry fix and
+to nothing else, because the control arm reproduced the old number on the new clone.** Without that
+control this would have been a disagreement between two passes; with it, it is a correction.
+
+## Trend 691 (`#538`) — 🥇 **North America was not behind on AI-media regulation; the probe was. Three instruments, one with no media exception**
+
+`159-G1` recorded that the region returned no new in-force instrument, and `160-P5` sealed that the
+gap would repeat. **REFUTED.** New York's synthetic-performer disclosure duty has been **in force
+since 2026-06-09** ($1,000 / $5,000 penalties, **no media exceptions** beyond language
+translation); California's SB 942 as amended by AB 853 is operative **2026-08-02**; Pennsylvania's
+**Act No. 99 of 2026** was signed in October. 📌 **Seventh consecutive pass of this KB in which a
+refuted line produces a headline** — and the first in which the refuted line was a *gap* rather than
+a hypothesis, which is the more dangerous kind, because a gap looks like knowledge.
+
+## Trend 692 (`#539`) — 🔴 **On a licence question, stars-ordering is not merely useless, it is anti-correlated with the answer**
+
+The four most-starred self-hostable M&E platforms this pass: **91,125★ AGPL-3.0** (unusable hosted),
+**2,113★ JSON License** (unusable and mislabelled), **1,093★ "Personal and Non-Commercial"** (not
+open source), **0★ MIT** (the only one a studio can fork and ship). `158-R4` said a stars-ordered
+census is not coverage. **This is the stronger form: order by stars on a licence question and the
+usable answer is last.**
+
+## Pass 160 scorecard
+
+**7 HIT · 5 REFUTED · 1 PARTIAL.** `160-P1a`, `160-P4`, `160-P6` (16th), `160-P7` (9th), `160-P8`
+(15th), `160-P9` (52nd) and `160-P10` (18th) hold; `160-P1`, `160-P2`, `160-P5`, `160-P11` and
+`160-P12` are refuted; `160-P3` is **PARTIAL** — the prediction is right on concordant secondary
+sources and the primary article was never read.
+
+**Seventh consecutive pass of this KB in which the refuted lines produce the headlines**, and the
+first in which a **refuted gap** (`160-P5`) outranks every refuted hypothesis. `160-P10` was
+confirmed **twice over**: the pass-159 separator's hardcoded geometry and section 02's
+supplied-signal were both caught by **reading the code**, neither by a control arm failing — though
+a control arm is what made the first one attributable.
+
+Full scoring in `compose/predictions_pass160_scored.md`.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`160-G1` — Peru's DS 115-2025-PCM primary text was NOT READ.** `busquedas.elperuano.pe` is
+  outside this session's allowed network domains; `WebFetch` returned `ENOTFOUND`. This is
+  **probed-and-refused, not unprobed** (`151-R9`), and it is why `160-P3` scores PARTIAL rather than
+  HIT. Three concordant secondary sources is not an article.
+* **`160-G2` — no adoption-rate figure was found for media companies in ANY region.** Searched
+  globally and per region; what returned was regulation, commentary and survey material. **Four
+  regions of regulatory placement and zero regions of adoption measurement** — written down because
+  a market map without adoption is half a map.
+* **`160-G3` — `159-G5` carries UNCHANGED, a second pass: the per-filing deficiency density was
+  again not computed.** The licence and gating work consumed the window. Not quietly dropped.
+* **`160-G4` — the APAC enforcement actions still cannot be joined to any filing** (`159-G4`
+  carries). China's three CAC-penalised platforms are **unnamed in the sources read**, so this pass
+  cannot even attempt the join it failed last pass.
+* **`160-G5` — an applicability-gated scorecard is BLIND to section 02**, which carries no
+  applicability column (`160-R2`). It reports `0/0`, not "cannot see". The supplied-signal in
+  section 02 exists — Pinterest 100/100, Roblox 37/100, Reddit 2/101, LinkedIn and Wikipedia 0 —
+  and is unreachable by the gate `159-R5` prescribes.
+* **`160-G6` — section 02's "supplied" verdict measures the wrong thing.** For LinkedIn the only
+  column right of the lead is `Contextual information`, an optional free-text field, so LinkedIn
+  reads 0/107 "supplied" while visibly carrying a full category dictionary. **Pinterest's 100/100
+  against LinkedIn's 0/107 in section 02 is an artefact of who wrote optional notes.** Found by
+  reading; **not corrected in the instrument this pass**, only excluded from every published figure.
+* **Carried, unresolved:** `158-G1` (指針 **NOT PROBED**, distinct from probed-and-empty),
+  `158-G3` (41 directories still unprobed), `158-G6`, `157-G4`/`156-G1` (3-vs-5 contradiction),
+  `154-G3`, `154-G4` (`tdhd` untested, 8th pass), `153-G2`, **`151-G1` — no agent decides, 13th
+  pass**, `151-G4`, `142-G7` (**PL 2338/2023, 20 passes** — floor vote now deferred to February
+  2027), `141-G3` (**21 passes**), `131-G1`, **eur-lex (52nd pass, `connect_rejected` HTTP 403)**.
+  **`G66-7` remains DISCHARGED.**
+
+## Nominations for pass 161 (media reads its own first)
+
+1. 🥇🥇🥇 **FIX THE GATE, THEN RE-SCORE — AND PUBLISH THE WEIGHTING RULE WITH THE SCORE.** `160-R2`
+   and `160-G6` mean this pass's own scorecard is blind to one section of eleven and
+   mis-measures it where it can see it. **Prediction to seal: correcting section 02 (score the
+   dictionary columns, not `Contextual information`) moves at least one of the five VLOPs by more
+   than 5 percentage points section-weighted, and does NOT change the CONTINUUM verdict.**
+   Falsifier: the verdict flips to two populations, which would mean `160-P1`'s refutation was an
+   artefact of the same defect it exposed. Inputs are local in `compose/code/p160-gated-score/`;
+   **re-fetch anyway (`158-P0`, third reproduction this pass).**
+2. 🥇🥇 **BUILD THE PER-FILER NULL/ZERO SCHEMA FOR THE FIVE DESIGNATED VLOPs ONLY.** `160-P2`
+   priced the general problem at per-cell for 51 of 56 filers, which kills the generic separator.
+   **The five designated VLOPs are the only filers with a legal duty behind the figures**, so the
+   question becomes tractable at n=5. **Prediction to seal: for all five, the zero/blank choice is
+   decidable from the SECTION plus the INDICATOR name, without needing the filer's prose.**
+   Falsifier: any one of the five requiring its contextual text to disambiguate a cell.
+3. 🥇 **CLOSE `160-G2` — MEASURE ADOPTION, NOT REGULATION.** Four consecutive passes have placed
+   instruments by region and **zero have placed adoption.** **Prediction to seal: no public,
+   per-region adoption figure for AI in M&E exists from a primary source (regulator, statistical
+   office or industry body) — only vendor surveys.** Cheap, and it either closes a six-pass gap or
+   finds the dataset this market map has been missing.
+4. 🟡 **THE JSON-LICENCE CENSUS.** `160-R1` found one mislabelled non-free licence by reading a
+   single file. **Prediction to seal: at least 3 further repos in this KB's existing published
+   tables carry a licence whose grant verb matches MIT but which adds a condition** (JSON License,
+   Commons Clause, "no evil", field-of-use restriction). Falsifier: fewer than 3, which would make
+   AVideo a curiosity rather than a class. **Cheap: the tables are local, the test is two greps.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a ninth pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH. Nothing was pushed upstream, no issue was filed, and this pass again
+   declines to report to the Commission or to 総務省 — now while holding a measured, named-party
+   scorecard showing graded incompleteness against a mandated template. **Naming a regulated party
+   in a finding is measurement; filing it with that party's regulator is an outward action this
+   pass is not authorised to take.** **Left for a human.** `p151_diagnostic_1site.patch` remains
+   **unsent**.
+6. **Unusable-token list — this pass's additions first:** 🥇 **the MIT grant verb as a licence
+   identity test** (`160-R1` — it matches the JSON License, which is not free; use the verb **plus**
+   the condition count); 🥇 **an emptiness published without naming which applicability classes the
+   gate admits** (`160-R4` — pass 159's "four of five supply nothing" was a narrower gate, not an
+   emptier filing); 🥇 **a completion rate published without its WEIGHTING rule** (`160-R3` — one
+   section is 80–88 % of the denominator and the ranking inverts); 🥇 **a hardcoded column index or
+   header row in a corpus probe** (`160-R5` — it cost pass 159 a 35-vs-56 undercount, and v3 had
+   already measured the geometry the probe ignored); 🥇 **a stars-ordered list as an answer to a
+   LICENCE question** (`Trend 692` — anti-correlated, 0★ was the only usable row); 🥇 **a
+   nomination's claim about what is on disk** (`158-P0`, **third consecutive reproduction**: the
+   "per-cell verdicts" file holds five structural fields and no cells); plus all carried:
+   `curl -sI`'s 200 as verification (`158-R2`, **reproduced a 16th time on a controlled
+   real/invented pair — identical `200 Connection Established` for both**), a
+   `search/repositories` 422 as evidence of non-existence (`158-R1`), a stars-ordered census as
+   coverage (`158-R4`), the FIRST licence file as identity when the second is DATED (`158-R3`,
+   **honoured: `c2pa-rs`'s dual MIT/Apache limbs were both read**), a mandated template as a remedy
+   for missing figures (`158-R5`, **reconfirmed: the template grades on a curve and fixes no null
+   convention**), a report-level control arm for a filing keyed to no instrument (`158-R7`), a
+   multi-term query plus two qualifiers (`158-D3`), a gap scoped to one jurisdiction published as a
+   global one (`157-R2`), a bare document number as a search token (`157-R1`), `gh api
+   .../contents` as a retrieval channel (`157-R3`, **ninth reproduction: refused `WWBN/AVideo`
+   while `git cat-file` served its 1,155-byte licence**), a validator check that tests ASSERTION as
+   if it tested COMPLIANCE (`157-R4`), a VVR band as an accuracy figure (`157-R5`), `pdftotext`
+   without `-layout` (`157-R6`), "the report cites the item" as "the report satisfies the item"
+   (`157-R7`), a census offset measured on one query applied to another (`156-R1`), a `search/code`
+   total as a constant (`156-R2`), a hand-computed literal as the sole oracle (`156-R3`), a
+   statutory period rule tested only against its own statute's periods (`156-R4`), "no penalties
+   attached" said of an Act rather than a provision (`156-R5`), a repository licence as the gate on
+   non-copyrightable material (`156-R6`), a 様式 as a serialisation (`156-R7`), a nomination whose
+   falsifier lies outside the pass window (`156-R8`), an expectation in a test as verified behaviour
+   (`156-R9`), a statutory item COUNT without its revision (`155-R1`), an item ORDINAL as an
+   identifier (`155-R2`), an Act as the specification of a duty it delegates (`155-R3`), a 区分
+   obligation read at ITEM level (`155-R4`), infrastructure fitness as SCHEMA fitness (`155-R5`),
+   `composer.json` as a licence (`155-R6`), the AMERICAN spelling alone as a licence probe
+   (`155-R7`), "unpublished" as the status of an instrument under consultation (`155-R8`), a 403
+   and an NXDOMAIN as the same limit (`155-R9`, **both occurred this pass and are reported
+   separately: eur-lex 403, El Peruano ENOTFOUND**), a control that re-derives the instrument's own
+   formula (`155-R10`), a decoded-frame hash as a conformance oracle (`154-R1`), an `ffmpeg -ss`
+   seek test as an index oracle (`154-R2`), "patch every offset box" as advice (`154-R3`), an `stco`
+   existence check as a propagator gate (`154-R4`), a licence FILE as identity when there are two
+   (`154-R5`), "the binary is absent" as "unobtainable" (`154-R6`), a 403 as evidence of absence
+   (`154-R7`), a statute ARTICLE number as a guide to which duty it contains (`154-R8`), a rider
+   word as a rider screen (`152-R2`), this KB's own prior recommendation as a verified architecture
+   (`152-R1`, **held a NINTH pass**), a reference reader as a conformance oracle, `search/code`
+   totals as counts (`152-R3`), a statute's own website as a channel, a specification's silence as
+   its requirement (`151-R1`), a line number from a previous pass as a site (`151-R3`), a format
+   gate measured in one direction (`151-R4`), a registry's membership as an index (`151-R6`), "not
+   probed" and "probed and refused" as the same entry (`151-R9`, **honoured: `160-G1` is
+   probed-and-refused, `158-G1` is NOT PROBED, and they are not the same row**), a packager's
+   default as an industry default (`150-P1`), licence permissiveness as a proxy for conformance
+   (`150-R2`), a census scoped to "AI regulation" as coverage of a labelling duty (`150-R4`), a
+   prior pass's "installed in this environment" (`149-R1`), a census excluding the reference
+   implementation (`149-R4`), a licence byte count as an identity test (`148-R3`, **and `160-R1` is
+   its limit: the byte count is not an identity test, but it was the only check that would have
+   caught the JSON License**), `gh api repos/...` outside the attached set (`148-R4`), `git
+   ls-remote` as proof of a current owner/name (`147-R3`), a case-insensitive substring grep for
+   `c2pa`/`aigc` (`147-R4`), a verbatim quotation without repository, commit and path (`147-R5`),
+   `ffmpeg` in a provenance pipeline without a post-step re-read, a matching LINE as evidence of
+   what code does (`Trend 560`), a two-valued PRESENT/ABSENT verdict, a secondary roundup's stars
+   or licence (**unusable a FIFTEENTH time: roundups this pass disagreed on OpenHands' star count,
+   put Dify under plain MIT, described an AGPL-3.0 repo as a self-hosted studio without naming its
+   licence, and one list "pairs project names with the wrong repositories" by its own aggregator's
+   admission**), `標識` alone, the first licence filename as identity (`Pattern 414`), `content
+   credentials` as a census query, `c2pa` sorted by stars, `search/repositories` as an organisation
+   census.

@@ -1,0 +1,37 @@
+{
+ "linkedin": {
+  "row_weighted": 99.10742747848262,
+  "section_weighted": 97.02328382175833,
+  "section_median": 100.0,
+  "sections": 10,
+  "sec03_share": 80.36340452661778
+ },
+ "pinterest": {
+  "row_weighted": 60.46931407942238,
+  "section_weighted": 71.35550805155668,
+  "section_median": 89.36170212765958,
+  "sections": 10,
+  "sec03_share": 22.382671480144403
+ },
+ "reddit": {
+  "row_weighted": 98.51301115241635,
+  "section_weighted": 70.2370820668693,
+  "section_median": 100.0,
+  "sections": 10,
+  "sec03_share": 87.6084262701363
+ },
+ "roblox": {
+  "row_weighted": 54.460093896713616,
+  "section_weighted": 46.23644423776426,
+  "section_median": 41.46341463414634,
+  "sections": 9,
+  "sec03_share": 27.699530516431924
+ },
+ "wikipedia": {
+  "row_weighted": 87.89386401326699,
+  "section_weighted": 82.06079027355624,
+  "section_median": 100.0,
+  "sections": 10,
+  "sec03_share": 30.016583747927033
+ }
+}

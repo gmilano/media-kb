@@ -32880,3 +32880,162 @@ pending gazette, Brazil at a floor vote) points at a duty arriving before a tool
    designated VLOPs measured here are US-headquartered. **The region most often described as
    "behind on AI regulation" is the region whose companies carry the most unanswered regulatory
    questions, and they are answerable only in Brussels.** That inversion is worth a pass of its own.
+
+## Opportunities by region — pass 160 (2026-12-26): the LICENCE-AND-GATE plane, **the first plane in this KB where the region everyone calls empty turns out to have three in-force instruments and the region with the mandated template turns out to grade on a curve**
+
+Pass 159 closed believing two things: that North America had produced no new in-force AI-media
+instrument, and that the five designated VLOPs would split into two clean populations once the
+EU template's applicability column was respected. **Both are wrong, and both were refuted by
+measurement rather than by argument.**
+
+### North America
+
+**`160-P5` REFUTED. The region is not empty; pass 159's gap was a search artefact.** `159-G1`
+recorded that nothing in force came back for the region. Measured this pass, three instruments
+are in force or enacted, two of them carrying penalties:
+
+* **New York's synthetic-performer disclosure law — IN FORCE since 2026-06-09.** Requires
+  conspicuous disclosure of synthetic performers in advertising, **in any medium**, with **$1,000
+  first-offence and $5,000 subsequent** civil penalties. Law-firm analysis reports **no media
+  exceptions**, the only carve-out being AI used solely for language translation.
+* **California AI Transparency Act (SB 942, as amended by AB 853)** — operative date deferred to
+  **2026-08-02**.
+* **Pennsylvania Artificial Intelligence Deceptive Advertising Act — Act No. 99 of 2026**, signed
+  end of October 2026.
+
+Federal law remains thin: **no comprehensive framework** for deepfakes or synthetic media, with
+**250+ AI bills across 40+ states** as of Q1 2026 filling the space. Canada is the quiet
+counterpart — materially less activity after AIDA failed to be enacted. One source notes the state
+patchwork may draw a federal legal challenge, so durability is contested.
+
+🥇 **Commercial reading: this is the region with the most exposed advertising supply chain and the
+least harmonisation.** A New York disclosure duty with no media exception and a $5,000 repeat
+penalty is not a compliance programme, it is a **per-asset labelling decision at render time**, and
+it binds brands and agencies rather than platforms. **The buyer here is the agency, not the VLOP** —
+the opposite of the EU plane, and the first time this KB can place that distinction.
+
+### EMEA
+
+The region remains the only one with a **machine-readable mandated template**, and this pass adds
+that the template **grades on a curve** (see the cross-region reading) and that the media industry
+has won itself a **carve-out**:
+
+* **AI Act Article 50 transparency guidelines in force 2026-08-02** (published 2026-07-20).
+  Providers of chatbots, agents and avatars must disclose AI interaction (Art. 50(1)); deployers
+  generating deepfakes or public-interest text must disclose artificial origin (Art. 50(4)).
+  Commentary is consistent that **a generic "we use AI" banner does not satisfy it**, nor do
+  disclosures buried in terms, nor machine-readable marks invisible to users.
+* **Code of Practice on Transparency of AI-Generated Content, published 2026-06-10.** 🥇 **The M&E
+  finding of this region:** signatories who are **media service providers under Article 2(2) EMFA**
+  may rely on the **exception to the deepfake disclosure obligation** by applying existing
+  **editorial** procedures. **The newsroom is treated as its own compliance mechanism.**
+* **AI Omnibus in force 2026-07-27**, extending timelines and lightening administrative obligations.
+* Generative systems on the market before 2026-08-02 had until **2026-12-02** — three weeks before
+  this pass — to meet the machine-readable marking requirement.
+* **DSA designations now stand at 30 services**, ChatGPT among them.
+
+🥇 **Commercial reading: the EMFA carve-out is a product boundary, not a loophole.** A broadcaster or
+publisher that can *evidence an editorial procedure* is in a different regime from a platform that
+cannot. **The sellable artefact is the evidence of the editorial process** — provenance at the
+point of editorial decision, not a watermark at the point of export.
+
+### APAC
+
+The region with the **widest spread between duty and enforcement**, and the only one where a
+regulator has actually penalised platforms for labelling failures:
+
+* **China — in force since 2025-09-01.** Measures for Labeling AI-Generated Content. The **CAC has
+  penalised three platforms** for labelling failures (inquiries, rectification orders, warnings) and
+  extended enforcement through a **2026 "Qinglang" campaign**. A law-firm summary cites penalties up
+  to ¥50 m or 5 % of turnover for serious violations — **cited, not verified against primary text.**
+* **South Korea — AI Basic Act in force 2026-01-22**, described by MSIT as a **pilot year with
+  limited enforcement and a one-year grace period on penalties**. All AI-generated advertising must
+  be labelled from 2026; **downloadable or shareable output needs embedded watermarks or
+  machine-readable metadata** — a stricter technical standard than the EU's own, and one source
+  reports a **180-day minimum record-retention** for labelling.
+* **Japan — the outlier, voluntary.** No binding labelling mandate surfaced. Consistent with
+  `158-G1`, which remains **NOT PROBED** in Japanese rather than probed-and-empty.
+* Regional assessment places **China, Korea, India and Vietnam** as the most detailed binding or
+  near-binding regimes; **Australia** works through guardrails and a federal technical standard for
+  public-service AI content.
+
+🥇 **Commercial reading: Korea is the only jurisdiction on Earth that has specified the technical
+artefact (embedded watermark or machine-readable metadata on exported assets) AND given a grace
+period to build it.** That is a dated, closing build window, and it is the single most actionable
+regional fact in this pass.
+
+### LATAM
+
+* **Peru — `159-G2` CLOSED, `160-P3` CONFIRMED (on secondary sources only).** The Reglamento of Law
+  31814 is **DS 115-2025-PCM**, published 2025-09-09, **in force since 2026-01-22**. Its
+  **Article 25.2** lists visible labelling among mechanisms that **"se puede incluir"** — a
+  *possibility*, not a duty; express transparency is required for **high-risk** uses.
+  **So the regulation carries a transparency obligation and NOT a synthetic-media labelling duty,
+  and `159-P7` survives a third pass.** 🔴 **Limit stated: the primary text was NOT read** —
+  `busquedas.elperuano.pe` is outside this session's allowed network domains (`160-G1`). This is
+  **probed-and-refused, not unprobed** (`151-R9`), and the finding rests on concordant secondary
+  commentary, which is weaker evidence than this KB prefers.
+* **Brazil — `142-G7` carries to a 20th pass.** PL 2338/2023's Chamber floor vote, set for
+  21 December, is **postponed to the session beginning February 2027**. Government bill
+  **6,237/2025** was attached to it in March 2026, proposing a national AI governance system.
+* **Brazil, what DID move:** the **Digital Markets Bill (PL 4675/2025) passed Congress 2025-12-16**,
+  strengthening the competition authority over platforms — RSF warns it leaves platforms
+  disproportionate power over how outlets reach and fund audiences. And **TSE Resolution
+  23,755/2026** addresses deepfakes and synthetic content in **electoral** advertising — the
+  region's one binding synthetic-media instrument, and it is sectoral.
+* **Chile:** bills pending; data-protection Law **21.719 effective 2026-12-01**. **Colombia:** AI
+  bill **PL 43/2025**, platform liability resting on case law.
+
+🥇 **Commercial reading: LATAM's binding synthetic-media duty is ELECTORAL, not commercial.** A
+Brazilian broadcaster's exposure is concentrated in a campaign window and adjudicated by an
+electoral court, which is a different product (fast takedown and provenance attestation under
+deadline) from the EU's annual filing. **Do not sell an EU compliance workbook into Brazil.**
+
+## Pass 160 (2026-12-26) — cross-region reading: **the mandated template does not separate the compliant from the non-compliant; it grades on a curve, and which curve you get depends on a weighting nobody has declared**
+
+1. **🥇🥇🥇 `160-P1` REFUTED under every weighting tried.** Scored applicability-gated across all 11
+   sections, with "binding" defined as `{ALL, VLOP_ONLY, PLATFORM, HOSTING}`, the five designated
+   VLOPs do **not** fall into two populations. They form a **continuum**, and the declared 25–75 %
+   band is occupied in all three weightings: row-weighted **2** filers in band
+   (LinkedIn 99.1, Reddit 98.5, Wikipedia 87.9, Pinterest 60.5, Roblox 54.5), section-weighted
+   **3** (LinkedIn 97.0, Wikipedia 82.1, Pinterest 71.4, Reddit 70.2, Roblox 46.2), section-median
+   **1** (Roblox 41.5 alone). **Completeness on this template is a matter of DEGREE, not of
+   posture.** The commercial consequence is direct: *there is no compliant/non-compliant switch to
+   sell.* The product is a **scorecard**, and a scorecard needs a defensible weighting.
+2. **🥇🥇🥇 And the weighting is doing most of the work, which nobody has declared.** Section 03
+   (member-state orders) supplies **80.4 %** of LinkedIn's binding rows and **87.6 %** of Reddit's.
+   So the row-weighted aggregate is very nearly *"did you answer section 03"* — the one section
+   every filer answers completely. **Reddit ranks 2nd row-weighted (98.5 %) and 4th
+   section-weighted (70.2 %).** `159-R6` said a rate without its denominator is unusable; this is
+   the sharper form — **the rate, the denominator AND the weighting rule must ship together, or the
+   ranking is an artefact of a choice the author did not know they made.**
+3. **🥇🥇🥇 Pass 159's own headline does not survive correct gating.** It published that *four of five
+   designated VLOPs supply nothing in the automated-means limb*. Gated on every row that actually
+   **binds** a VLOP — a VLOP is also an online platform and a hosting provider — **all five supply
+   something** in section 08: LinkedIn 194/212, Roblox 17/41, Pinterest 14/35, Reddit 12/35,
+   Wikipedia 2/35. The split is **1-vs-4 by degree, not by presence**, and Wikipedia's two
+   supplied cells are **explicit zeros** — which under `159-R3` are *answers*, not blanks.
+   📌 **Pass 159 gated on ALL-marked rows only and read a narrower gate as an emptier filing.**
+4. **🥇🥇 The null/zero separator is PER-CELL, and that is the expensive answer.** `160-P2` predicted
+   ≥ 10 of the both-convention filers would be consistent within a table and inconsistent across
+   tables. Measured: **5 per-table against 51 per-cell**, of **56** both-convention filers.
+   **A single table routinely contains both an explicit zero and an all-blank row**, so no
+   per-table rule can separate "nothing happened" from "not answered". Any product consuming these
+   filings needs **each filer's own schema**, which is the costliest possible finding and the one
+   worth knowing before quoting the work.
+5. **🥇🥇 And pass 159's published "35 of 85" is an undercount — attributed, with a reproducing
+   control.** Correctly measured it is **56 of 85 (65.9 %)**. Pass 159's probe hardcoded `r[5:]` as
+   the figures and `rows[1:]` as the body; v3 had already measured that `lead_col` **varies per
+   file** and that header rows are not always row 0. Re-running pass 159's probe **unchanged** on
+   this pass's corpus reproduces **exactly 35**, so the 35 → 56 difference is attributable to the
+   geometry fix alone and to nothing else. **The control arm is what makes this a correction rather
+   than a disagreement.**
+6. **🥇 The regional inversion of pass 159 is itself inverted.** Pass 159's nomination 5 called
+   North America *"the region most often described as behind on AI regulation [and] whose companies
+   carry the most unanswered regulatory questions, answerable only in Brussels."* Measured this
+   pass, **North America has three in-force or enacted instruments of its own**, one with no media
+   exception and a repeat penalty. **The region was not behind; the probe was.** What remains true
+   is narrower and still useful: NA's instruments bind **advertisers and agencies**, the EU's bind
+   **platforms**, APAC's bind **exporters of assets**, and LATAM's bind **electoral
+   advertising** — four regions, four different buyers, and **no single compliance product spans
+   them.**

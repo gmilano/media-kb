@@ -13670,3 +13670,47 @@ the plane's own noun phrase verbatim.**
 
 Every row above pass 159 in this file stands as verified on its own pass. Star counts are
 point-in-time; the repositories re-measured this pass are re-measured above and not edited in place.
+
+## Pass 160 (2026-12-26) — the licence layer, and the discriminant this KB prescribed failing on a 2,113★ repo
+
+Eight rows, every one verified this pass: existence by `git ls-remote` (never `curl -sI`,
+`160-P6`), stars and last-push by `search/repositories` with a `repo:` qualifier, and **licence by
+READING the file and matching the GRANT VERB after whitespace normalisation** (`148-R3`: never by
+byte count). Where a licence was read, the byte count is given as a fact about the file, not as the
+identity test.
+
+| Agent / repo | Licence (how established) | ★ | Last push | What it is, and whether Globant can build on it |
+|---|---|---|---|---|
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** — 34,523 B, **READ** (`GNU AFFERO GENERAL PUBLIC LICENSE`) | 91,125 | 2026-12-24 | **The breakout media AI agent of 2026**: create and edit video with AI agents. **Network copyleft — a hosted Globant deployment triggers the source-provision duty for the whole combined work.** Not a starting point for proprietary client delivery. |
+| [charliewwdev/OpenMontage](https://github.com/charliewwdev/OpenMontage) | 🔴 **AGPL-3.0** — 34,523 B, **READ**, byte-identical in size to the above | 140 | 2026-12-08 | AI studio for short dramas, short videos and product ads. **The repo one roundup this pass called "Open-Director" and described as self-hosted without naming the licence.** Same copyleft. |
+| [GML-MMGroup/AdCraft](https://github.com/GML-MMGroup/AdCraft) | 🔴 **"PERSONAL AND NON-COMMERCIAL LICENSE Version 1.0, 2026"** — 6,463 B, **READ**; GitHub reports `NOASSERTION` | 1,093 | 2026-12-18 | Agentic video production for marketing ads. **Not open source at all** — it is listed in agentic-AI directories as if it were. **Commercial use prohibited by its own first line.** |
+| [WWBN/AVideo](https://github.com/WWBN/AVideo) | 🔴 **JSON License** — 1,155 B, **READ**; MIT text **plus** `The Software shall be used for Good, not Evil` | 2,113 | 2026-12-26 | Self-hosted VOD / live-streaming / monetisation platform. **Matches the MIT grant verb exactly and is neither OSI-approved nor FSF-free** — see `160-R1`. The single most load-bearing licence correction this pass. |
+| [johnou/dsa-transparency-report-generator](https://github.com/johnou/dsa-transparency-report-generator) | **MIT** — 1,066 B, **READ** by grant verb | 0 | 2025-04-25 | The annual Annex I generator. **Vendors all 11 of the Commission's own part-templates as CSV**, which is what made this pass's conformance test possible with no regulator and no network. |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** — both **READ** (1,083 B / 11,335 B); GitHub reports `NOASSERTION` | 470 | 2026-12-24 | Rust SDK for C2PA provenance. Dual-licensed, so the permissive limb is available by election. The row `158-R3` was written about: the FIRST licence file is not the identity when there are two. |
+| [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | **Apache-2.0** — 11,358 B, **READ** | 0 | 2026-12-20 | SDK for submitting DSA statements of reasons to the Commission database. Patent grant makes it the safer of the two permissive options on this plane. |
+| [krmayn/dsa-transparency-data](https://github.com/krmayn/dsa-transparency-data) | 🔴 **NO LICENCE FILE** — 78 root entries, only `README.md` matches `licen*`/`copying*` | 0 | 2026-12-02 | The 85-filer, 935-CSV harmonised corpus **this KB has built passes 157–160 on.** The underlying filings are regulated publications, but **the compilation carries no grant whatsoever.** Stated because four passes have used it without stating it. |
+
+### 🥇🥇🥇 `160-R1` — the grant verb is NECESSARY AND NOT SUFFICIENT, and the check that would have caught it was retired
+
+`148-R3` retired the licence byte count as an identity test, and healthcare's `c51` and this KB's
+pass 159 both prescribed the **grant verb** `to deal in the Software without restriction` as the
+replacement discriminant. Measured on `WWBN/AVideo`:
+
+```
+$ git cat-file -p HEAD:LICENSE | tr -s '[:space:]' ' ' \
+    | grep -c 'to deal in the Software without restriction'
+1
+$ git cat-file -p HEAD:LICENSE | tr -s '[:space:]' ' ' \
+    | grep -oiE 'shall be used for Good, not Evil'
+shall be used for Good, not Evil
+```
+
+**The verb matches. The licence is the JSON License, which Debian and the FSF both reject as
+non-free, and which no OSI list carries.** The file is 1,155 B; the MIT formula this KB published
+(`1,057 + len(holder)`, holder `JSON.org` = 8 → 1,065) predicts 1,065, so **the byte count would
+have flagged it by +90 B — and the byte count is exactly what `148-R3` forbade.**
+
+📌 **Neither discriminant works alone.** The correct test is the grant verb **plus the count of
+conditions between the grant and the warranty disclaimer**: canonical MIT has exactly one (`The
+above copyright notice …`); the JSON License has two. One extra line of `grep`, and it is the
+difference between "MIT, Globant can ship it" and a clause no client's counsel will sign off.

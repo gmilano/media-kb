@@ -1,1 +1,6 @@
 __pycache__/
+
+# p160: external corpora cloned for measurement, never committed
+compose/code/p160-gated-score/corpus/
+compose/code/p160-gated-score/gen/
+compose/code/p160-gated-score/vlop-dsa.json

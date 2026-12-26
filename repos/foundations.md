@@ -14778,3 +14778,61 @@ overwrite.**
   from here; it reports that the proxy accepted a connection.**
 * **`159-P11` CONFIRMED, eighth reproduction of `148-R4`.** `gh api repos/.../contents` refused both
   unattached repositories while `git ls-remote`, `git clone` and `git cat-file` served them.
+
+## Pass 160 (2026-12-26) — the substrate under the filing plane, re-fetched and found byte-identical
+
+The re-fetch discipline (`158-P0`, `159-P0`) was honoured and **this time it changed nothing — and
+it was still necessary.** Both halves of that sentence are the finding.
+
+### The corpus, re-cloned from scratch
+
+| Repo | Licence (read) | What it carries | Verified this pass |
+|---|---|---|---|
+| [krmayn/dsa-transparency-data](https://github.com/krmayn/dsa-transparency-data) | 🔴 **NONE** — no `LICENSE`/`COPYING` in 78 root entries | 85 filer directories, **935 CSVs** under `harmonised-reports/extracted`, 45 MB | `git clone --filter=blob:none --no-checkout --depth 1` + sparse `harmonised-reports`; HEAD `dc3ecd4d7637` |
+| [johnou/dsa-transparency-report-generator](https://github.com/johnou/dsa-transparency-report-generator) | **MIT**, 1,066 B, read by verb | **All 11 Commission Annex I part-templates as CSV** under `src/main/resources/`, plus 12 Java template-row classes | `git clone --depth 1`; HEAD `338c3d5a3c2f` |
+
+### 🥇🥇 `160-P12` REFUTED: the re-clone is md5-identical to what pass 159 stored
+
+Replaying pass 159's own oracle (`census_sections_v3.py`, unmodified) against a **fresh clone**
+reproduced its stored output **byte for byte**:
+
+```
+1d20c1af211c5f60f1d0c971b7c9c841  replay_v3.json
+1d20c1af211c5f60f1d0c971b7c9c841  ../p159-leafmap/section_census_v3.json
+same filer set: True 85 85
+differing (filer,section) cells: 0
+```
+
+So the corpus has not moved, and **v3 is deterministic across clones** — a reproducibility result
+this KB has never actually demonstrated before, only assumed. Two caveats stated rather than
+buried:
+
+* **Pass 159 never recorded the corpus HEAD.** Its README says only `# 57 MB, 935 CSVs`. This pass
+  reads **45 MB, 935 CSVs** at HEAD `dc3ecd4d7637`. The CSV count matches exactly; the size does
+  not, and with no recorded hash **the size difference cannot be attributed.** 📌 *A re-fetch
+  mandate without a recorded hash can only ever compare counts.* Fixed here: the hash is above.
+* **The re-fetch was necessary anyway**, and not out of caution. `160`'s pre-seal measurement
+  established that `section_census_v3.json` holds only five *structural* verdicts per section
+  (`parse`, `shape`, `header_row`, `value_col`, `lead_col`) — **no cell contents, no populated
+  counts, no applicability class.** Nomination 1 asserted "every input is in" that file; it is not,
+  and nominations 1, 2 and 4 were all uncomputable from it. **Third consecutive reproduction of
+  `158-P0`.**
+
+### 🔴 `160-R2` — the third schema: section 02 has no applicability column at all
+
+Pass 159 established that the "11-section machine-readable template" is **two** schemas, LONG and
+WIDE. Measured this pass, it is **three**:
+
+```
+linkedin   02_categories_names  rows= 107  ap={'NOCOL': 107}
+wikipedia  02_categories_names  rows= 100  ap={'NOCOL': 100}
+pinterest  02_categories_names  rows= 100  ap={'NOCOL': 100}
+roblox     02_categories_names  rows= 100  ap={'NOCOL': 100}
+reddit     02_categories_names  rows= 101  ap={'NOCOL': 101}
+```
+
+Section 02 is a **category dictionary** (`Category label`, `Category description`, `Category of
+illegal content …`, `Contextual information`) — no `Applicability` column and no `Value` column.
+**Consequence: an applicability-gated scorecard, which is exactly what `159-R5` prescribes, silently
+drops one of the eleven sections.** It cannot see section 02 at all, and reports `0/0` rather than
+reporting that it is blind. `160-G5`.

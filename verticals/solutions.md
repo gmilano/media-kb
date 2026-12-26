@@ -8204,3 +8204,34 @@ Unchanged from pass 158 and re-stated because it is the gap that matters: Japan'
 **three enforcement actions by three APAC regulators against named companies**, and this pass adds
 the measurement that **none of them can be joined to the companies' own filings** (see
 `intel/market.md`, APAC). `159-G4` carries.
+
+## Pass 160 (2026-12-26) — the platform layer re-read as a LICENCE question, and two of the three top results are unusable
+
+Previous passes asked this plane's platform question of the *filing surface*. This pass asks it of
+the **product a studio would actually fork**, and the answer is dominated not by capability but by
+licence. Three of the four most-starred self-hostable M&E platforms surfaced this pass **cannot be
+used for proprietary client delivery**, and in two cases the blocking fact is invisible in the
+GitHub badge.
+
+| Platform | Licence, **as read from the file** | ★ | Customisable with AI on top? | Verdict for a Globant engagement |
+|---|---|---|---|---|
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** (34,523 B) | 91,125 | Yes — agent-native by design | 🔴 **No, for hosted delivery.** AGPL's network clause reaches a SaaS deployment. Usable only as a separate process the client runs themselves, or under a commercial relicence from the holder. |
+| [WWBN/AVideo](https://github.com/WWBN/AVideo) | 🔴 **JSON License** (1,155 B) — MIT **+** `used for Good, not Evil` | 2,113 | Yes — mature VOD/live platform, PHP | 🔴 **No.** Not OSI-approved, not FSF-free, rejected by Debian. **Reads as MIT to every automated licence check, including this KB's own prescribed one.** |
+| [GML-MMGroup/AdCraft](https://github.com/GML-MMGroup/AdCraft) | 🔴 **Personal & Non-Commercial v1.0** (6,463 B) | 1,093 | n/a | 🔴 **No.** Commercial use prohibited in terms. Appears in "open source agentic AI" directories regardless. |
+| [johnou/dsa-transparency-report-generator](https://github.com/johnou/dsa-transparency-report-generator) | **MIT** (1,066 B) | 0 | Yes — Java, 11 vendored templates | 🟢 **Yes.** Zero stars and the only one of the four a studio can fork, rebrand and ship. |
+
+📌 **The ranking by stars and the ranking by usability are inverted on this plane.** 91,125★ → unusable;
+2,113★ → unusable and *mislabelled*; 1,093★ → not open source; **0★ → the one you can actually ship.**
+`158-R4` said a stars-ordered census is not coverage. This is the stronger form: **on a licence
+question, stars-ordering is actively anti-correlated with the answer.**
+
+### The filing surface, unchanged and re-stated
+
+The 85 occupants measured in pass 159 are unchanged (935 CSVs, md5-identical replay). What this
+pass adds is that **the corpus holding them carries no licence** and **the designation list behind
+them names 30 services, not 5** — `AliExpress, Amazon, App Store, Bing, Booking.com, ChatGPT,
+Facebook, Google Maps, Google Play, Google Search, Google Shopping, Instagram, LinkedIn,
+Multi-Services, Pinterest, Pornhub, Reddit, Roblox, SHEIN, Snapchat, Stripchat, Temu, TikTok,
+WhatsApp Channels, Wikipedia, X, XNXX, XVideos, YouTube, Zalando`. Only **five** of those 30 appear
+as harmonised filers in the corpus, which is the gap between *designated* and *collected*, and it
+is a gap in the corpus, not in the designation.

@@ -9,6 +9,24 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 160) — 🥇🥇🥇 **the breakout media agent of the year is AGPL-3.0, the 2,113★ platform beside it is the JSON License wearing MIT's grant verb, and the only row a studio can actually ship has zero stars**
+
+Agent-layer movement this pass, every licence **read from the file**, never taken from a badge or a
+roundup (`158-R4`, and a roundup was wrong again this pass — 15th).
+
+| Agent | Licence (read) | ★ | Last push | Note |
+|---|---|---|---|---|
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 AGPL-3.0 (34,523 B) | 91,125 | 2026-12-24 | **The year's breakout M&E agent.** Create/edit video with AI agents. Network copyleft reaches a hosted deployment. |
+| [charliewwdev/OpenMontage](https://github.com/charliewwdev/OpenMontage) | 🔴 AGPL-3.0 (34,523 B) | 140 | 2026-12-08 | Short-drama / product-ad studio. **The repo a roundup this pass called "Open-Director" and described as self-hosted without naming its licence.** |
+| [GML-MMGroup/AdCraft](https://github.com/GML-MMGroup/AdCraft) | 🔴 "Personal and Non-Commercial v1.0" (6,463 B) | 1,093 | 2026-12-18 | Agentic ad-video platform. **Not open source**; listed in agentic-AI directories as if it were. |
+| [johnou/dsa-transparency-report-generator](https://github.com/johnou/dsa-transparency-report-generator) | ✅ MIT (1,066 B, by grant verb) | 0 | 2025-04-25 | Annual Annex I generator; **vendors all 11 Commission part-templates**. The only shippable row here. |
+
+**The movement worth recording is not a star count.** It is that **the three most-starred agents on
+this plane are all unusable for proprietary client delivery, and two of them look permissive to an
+automated check** — AdCraft reports `NOASSERTION`, and AVideo (in `repos/trending.md` this pass)
+matches MIT's grant verb while carrying `used for Good, not Evil`. 📌 **A trending list filtered by
+"open source" is, on this plane, filtered by a field that is wrong about half the time.**
+
 ## 2026-12-26 (pass 159) — 🥇🥇🥇 **the applicability column settles it: pass 158's headline measured the template's own gating, and gated properly the gap is four of five designated VLOPs leaving the AI limb blank**
 
 **The plane.** Nomination 1 asked for the emptiness ranking across all 85 EU harmonised filers and

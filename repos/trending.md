@@ -10,6 +10,46 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 169) — 🥇🥇🥇 **one project name, FOUR live repositories, three of them already in this KB — and `search/repositories` can see only two of the four**
+
+**"OpenMontage — the first open-source, agentic video production system" resolves to four distinct
+live slugs**, and this KB was already carrying three of them as if they were one thing:
+
+| Slug | `ls-remote` | `search/repositories` | Licence | ★ | Last push | In this KB |
+|---|---|---|---|---|---|---|
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | ALIVE | **visible** | **AGPL-3.0** | 91,194 | 2026-12-24 | 8 refs |
+| [charliewwdev/OpenMontage](https://github.com/charliewwdev/OpenMontage) | ALIVE | **visible** | **AGPL-3.0** | 140 | 2026-12-08 | 1 ref |
+| [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | ALIVE | 🔴 **total_count 0** | unknown via this channel | — | — | 1 ref |
+| [thecoldblooded/openmontage](https://github.com/thecoldblooded/openmontage) | ALIVE | 🔴 **total_count 0** | unknown via this channel | — | — | 0 |
+
+🔴 **`168-R5` reproduces three times in one pass**, and the third case is the instructive one:
+**`All-Hands-AI/OpenHands` is ALIVE by `ls-remote`, serves a readable 1,096 B MIT licence file over
+`raw`, and returns `total_count: 0` from `search/repositories`.** The explanation is not that the
+channel is broken — it is that **the slug has been RENAMED**. The canonical repository is
+**`OpenHands/OpenHands`, MIT, 96,423★, pushed 2026-12-26**, found by searching the **name** instead
+of the slug. 🥇 **`147-R3` vindicated hard: `git ls-remote` follows GitHub's redirect silently, so it
+is proof of REACHABILITY and never of a current owner or name, while `search/repositories` indexes
+canonical names only.** The two channels disagree **by design**, and the disagreement is the signal
+that a rename has happened. ✅ **This KB already publishes the canonical slug** — two references to
+`OpenHands/OpenHands` — so no row needs repair.
+
+⚠️ **And "OpenHands" is itself a name collision inside this KB.** `AI4Bharat/OpenHands` — two
+references here — is **not** the agent framework; it is a sign-language / ISL research library,
+catalogued in this KB for the deaf-audience access plane of pass 66. **Two unrelated projects, one
+name, both legitimately in a media KB.** A row keyed on the project NAME rather than the SLUG would
+merge them.
+
+**What this means for the platform layer's licence shape:** the headline agentic video platform of
+this pass, at 91,194★ and pushed two days ago, is **AGPL-3.0**. Together with
+**[nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) (GPL-3.0, 333★, 2026-12-18)**
+and **[openbroadcaster/observer](https://github.com/openbroadcaster/observer) (AGPL-3.0, 188★,
+2026-12-07)**, measured fresh this pass, the standing finding of this KB holds for a **fifth**
+consecutive pass: **in M&E the permissive open source is the pipeline and standards layer, and the
+turnkey platform layer is overwhelmingly copyleft.** The exception this pass is
+**`veedstudio/open-edit` (Apache-2.0, 1,896★)**, which is a *pipeline* presented as a platform.
+
+---
+
 ## 2026-12-26 (pass 168) — 🥇🥇🥇 **`search/*` gives three different answers for three live, readable repositories — a number, a zero, and a 422 — so every census this KB has built on it has been silently dropping repos in two different ways**
 
 The platform sweep needed star counts for 22 repositories whose licence files this pass had **already

@@ -8619,3 +8619,47 @@ a studio can build a product around without relicensing it.
 🔴 **And it is `type:user`, not an organisation**, which cuts against the composition finding above and
 is reported rather than smoothed: the region's one placeable platform owner is an individual-account
 project with 476★, not an institution.
+
+---
+
+## Pass 169 (2026-12-26) — the platform layer re-measured, and the one agentic platform big enough to matter is AGPL-3.0
+
+Three turnkey platforms were re-measured from source this pass (existence by `git ls-remote`,
+metadata by `search/repositories`, licence by reading the file where the badge was absent or
+`NOASSERTION`), plus one new entrant.
+
+| Platform | Repo | Licence | ★ | Last push | What it is |
+|---|---|---|---|---|---|
+| **OpenMontage** | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 🔴 **AGPL-3.0** | 91,194 | 2026-12-24 | Agentic video production system — script→shotlist→assembly, localisation pipeline with subtitles and dubbing. **The largest project in this file by stars.** |
+| **Nebula** | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0** | 333 | 2026-12-18 | Broadcast automation + MAM for TV, radio and VOD: watchfolder ingest, proxy transcoding, playout. Has run 24/7 multichannel services. |
+| **OpenBroadcaster** | [openbroadcaster/observer](https://github.com/openbroadcaster/observer) | 🔴 **AGPL-3.0** | 188 | 2026-12-07 | Self-hosted MAM + playout + streaming automation for LPFM/IPTV, with a documented API and revocable media keys. |
+| **OpenEdit** *(new)* | [veedstudio/open-edit](https://github.com/veedstudio/open-edit) | ✅ **Apache-2.0** (11,342 B read) | 1,896 | 2026-12-14 | VEED's agent-driven editing **pipeline**: transcription and captions built in. |
+
+### The read for a studio engagement
+
+🥇 **The copyleft finding this file has carried since pass 1 survives a fifth consecutive
+re-measurement, and this pass puts a number on how much it costs.** The one agentic video platform
+with real gravity — 91,194★, pushed two days before this pass — is **AGPL-3.0**, which is the
+copyleft family that reaches a **network** service. A studio that extends OpenMontage and exposes it
+to a client's users is in scope for source provision, which is a different conversation from
+GPL-3.0's distribution trigger that Nebula carries.
+
+✅ **`veedstudio/open-edit` is the only permissive entrant, and it is permissive because it is a
+PIPELINE rather than a platform** — which is the same shape this KB has measured at the foundations
+layer for 169 passes. **Permissive means fewer batteries included.** OpenEdit gives transcription and
+captions under Apache-2.0; it does not give scheduling, rights windows, playout or an asset
+catalogue, which is exactly what Nebula and OpenBroadcaster give under copyleft.
+
+⚠️ **One vendor claim about OpenEdit is NOT confirmed and must be settled before it is a
+dependency:** a VEED support page states the **renderer binaries are closed source under PolyForm
+Shield 1.0.0**. The token `polyform` appears **0 times** across the repository's `README.md`
+(46,411 B), `NOTICE` (1,083 B) and `LICENSE` (11,342 B). **If the split is real, the Apache-2.0 grant
+covers the orchestration and not the thing that renders the frames** — which would make this a
+pipeline you can fork and a renderer you must license. **Settle it with the vendor in writing.**
+
+🔴 **And two of this file's own neighbours are mis-audited by this KB's gate, in the KB's favour.**
+`Opencast/opencast` (**ECL-2.0**) and `maxprograms-com/Swordfish` / `OpenXLIFF` (**EPL-1.0**) are
+each called `Apache-2.0` by the licence oracle, from the byte span alone, while **the rows published
+on this page are correct**. See `repos/foundations.md` for the measurement. **ECL-2.0 and EPL-1.0 are
+both permissive-enough to build on, but neither is Apache-2.0, and a procurement reviewer who checks
+the oracle rather than the page will be told the wrong name for the licence they are signing off.**

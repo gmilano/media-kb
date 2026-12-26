@@ -15456,3 +15456,119 @@ as a *measurement* and was an *absence from the sample frame*. They were re-prob
 — bare control **14/14**, `type:org` 6, `type:user` 8, **6 + 8 = 14, zero refusals** — and only those
 measured values appear in `agents/top.md`. 🔴 **"Absent from the population" and "probed and refused"
 must never share a label.**
+
+---
+
+## Pass 169 (2026-12-26) — the licence FORM is not the licence, and 285 repos in this KB's own oracle were classified by it
+
+This pass did not sweep for new foundations; it audited how the foundations already catalogued here
+get their **licence** column, and the audit changed the instrument rather than the rows.
+
+### The three rules that all return `Apache-2.0` for the same non-Apache file
+
+| Rule | Where it lives | Verdict on `SkyworkAI/SkyReels-V1` | Correct? |
+|---|---|---|---|
+| Byte span `11000 ≤ n ≤ 12200` | `oracle_gate2.py:64`, **in the call path** | `Apache-2.0` (file is 12,131 B) | 🔴 no |
+| Nine numbered sections + `APPENDIX` | **prose only** in three files; pass 168 nominated wiring it | `Apache-2.0` (9 sections, APPENDIX present) | 🔴 no |
+| Title = `apache license` | `oracle_gate2.py:42`, in the call path | *does not fire* — the first line is a copyright notice | ✅ abstains |
+
+🥇 **The rule that got it right is the one that abstained.** The two rules that read the file's shape
+both over-claim, because the shape is genuine Apache-2.0 **text** carrying a preamble that
+subordinates the grant to the Tencent Hunyuan Community License Agreement. **`169-R3`.**
+
+### What was wired, and what it changed
+
+`compose/code/p169-unplaced/oracle_gate3.py` adds `PREAMBLE_TITLE`: when no family title matches and
+the stored title is a bare copyright or attribution line, the row is **withheld as `NEEDS-TEXT`**
+instead of being classified from bytes. Withholding is the safe direction — this gate only ever
+accuses, so a withheld row can at worst fail to catch, never falsely accuse.
+
+```
+oracle input       : 2880 repos with a repository-grant licence file
+withheld NEEDS-TEXT:  285 repos whose licence file announces a PREAMBLE (169-R3)
+rows examined      : 5141
+DEFECTS: 0        EXIT CODE: 0
+```
+
+**285 of 2,977 repos — 9.6 % — were having their licence family assigned from FORM while their own
+first line announced that something sat in front of the licence.** Not one of them turned into a
+defect, and the reason is `169-R1` below, not the absence of error.
+
+### 🥇🥇🥇 `169-R1` — the Apache branch of this gate is OUTPUT-DEAD, and three runs prove it
+
+Pass 168's nomination 3 predicted that wiring an Apache rule would change **zero published rows**,
+and gave the reason as *"this KB reads titles before bytes and the title is present"*. The
+prediction is **correct** and the reason is **wrong**. Three variants of the gate were run against
+the identical oracle and the identical rows:
+
+| Variant | Apache byte rule | Rows examined | Defects |
+|---|---|---|---|
+| `asis` | `11000–12200` | 5,325 | **0** |
+| `wide` | `9000–13000` (reaches all 55 fallback rows) | 5,348 | **0** |
+| `none` | branch deleted outright | 5,267 | **0** |
+
+**81 rows of movement between the extremes, and not one defect in any direction.** The cause is the
+accusation predicate itself:
+
+```python
+if (c & PERM_FAMS) and not (c & t) and (t & COPYLEFT):
+```
+
+An accusation requires the **files** to say copyleft. `Apache-2.0` is in `PERM_FAMS`, never in
+`COPYLEFT`. 🔴 **Therefore no Apache verdict — right or wrong — can ever reach this gate's output.**
+Tuning the Apache branch is unfalsifiable work, and pass 168 nominated a whole family of it.
+**`166-R2` acquires a converse: a rule that is in the call path can still be dead, and "is it
+wired?" is the wrong question. The question is whether the output can move.**
+
+### The laundering this proves is possible, with four live cases
+
+Because the Apache branch is output-dead, a wrong Apache verdict is invisible rather than harmful
+*today*. It is still wrong, and these are the four it produces inside the committed oracle:
+
+| Repo | Oracle says | The file actually is | This KB's published row |
+|---|---|---|---|
+| [5G-MAG/rt-libflute](https://github.com/5G-MAG/rt-libflute) | `Apache-2.0` | **5G-MAG Public License v1.0** (bespoke) | ✅ **5G-MAG Public License v1.0** |
+| [Opencast/opencast](https://github.com/Opencast/opencast) | `Apache-2.0` | **ECL-2.0** | ✅ **ECL-2.0** |
+| [maxprograms-com/Swordfish](https://github.com/maxprograms-com/Swordfish) | `Apache-2.0` | **EPL-1.0** | ✅ **EPL-1.0** |
+| [maxprograms-com/OpenXLIFF](https://github.com/maxprograms-com/OpenXLIFF) | `Apache-2.0` | **EPL-1.0** | ✅ **EPL-1.0** |
+
+🔴 **On this branch the gate's oracle is less accurate than the KB it audits, and cannot say so.**
+All four published rows are **right**; it is the auditor that is wrong. Any future change making the
+predicate symmetric — accusing an *under*-claim as well as an over-claim — would fire four false
+accusations on day one unless `169-R3` lands first.
+
+### `169-R4` — a gate that cannot find its oracle returned 0, which `git commit` reads as a pass
+
+Moving the gate to a new directory made its oracle "absent", because the input path was resolved
+relative to the script. The old gate printed a **named skip** and returned **0**:
+
+```
+old gate, oracle hidden:  SKIP: oracle input multi_hits.tsv absent …   EXIT: 0
+new gate, oracle hidden:  FAIL: … a SKIP that returns 0 is a PASS …    EXIT: 1
+```
+
+**A named skip is honest to a reader and invisible to a caller.** As a pre-commit hook it greenlit
+every commit with no external check at all. `oracle_gate3.py` pins the input to where it is actually
+committed and **fails loudly** when it is missing. 🔴 **`167-R11` needed a fourth term, not a third:
+`committed ≠ installed ≠ fires ≠ has its input`.**
+
+### The MIT byte formula fails 2 of 2 in media
+
+Healthcare's pass c52 published `MIT = 1,057 B + len(holder)` as 6/6 with three predictive hits.
+Measured on every MIT file this pass read:
+
+| Repo | Bytes | Holder string | len | Predicted | Δ |
+|---|---|---|---|---|---|
+| `Anil-matcha/open-generative-ai` | 1,088 | `2026 Open Generative AI Contributors` | 36 | 1,093 | **−5** |
+| `bytedance/deer-flow` | 1,134 | `2025 Bytedance Ltd. and/or its affiliates` | 41 | 1,098 | **+36** |
+
+🔴 **0 of 2.** The formula has no term for the title variant (`MIT License` vs `The MIT License
+(MIT)` differ by 10 B), for year spans, or for trailing whitespace. **`148-R3` stands and now
+travels: a licence byte count is not an identity test in any industry.** The licences are
+nonetheless genuine MIT — established by the **title plus the whitespace-folded grant verb**, which
+is what should have been asked in the first place.
+
+⚠️ **One more byte coincidence worth recording before it bites:** `veedstudio/open-edit`'s **`NOTICE`
+file is 1,083 B**, which sits **inside this gate's MIT byte span (1,050–1,200)**. `165-R12` already
+forbids reading a `NOTICE` as a grant; this is the first measured instance of a `NOTICE` that the
+byte rule would have called **MIT** had the path ever been admitted to the oracle.

@@ -23374,3 +23374,223 @@ than carried forward unchanged.
    as an identity test (`148-R3` — **and `168-R3` extends it to Apache's lower bound**), `git ls-remote`
    as proof of a current owner/name (`147-R3`), and a secondary roundup's stars or licence (**licence
    right 4/4 this pass, breaking a 22-pass streak; `last push` wrong instead**).
+
+---
+
+# Pass 169 (2026-12-26) — the UNPLACED-COMPOSITION plane
+
+> **Noise series.** `rotation.json`'s `media` field read **198** on open; the maximum noise id
+> actually present in these files was **`#623`** (Trend 776). Published from
+> **`max(198, 623) + 1 = #624`**, never from the field — gaming's rule, and the **sixth** consecutive
+> pass of stale counters it has protected. The field is corrected to **631** on close.
+
+## Trend 777 (`#624`) — 🥇🥇🥇 **The unplaced 64 % is channel noise on EVERY axis this KB can read, and that makes it a coverage statement rather than a gap**
+
+Pass 168 measured that **477 of 746** platform-layer owners are `UNPLACED-BY-PROBE` (**63.9 %**) and
+read the figure, in `168-R9`, as a property of the channel. Nomination 2 asked what the unplaced
+share is *made of*. Measured from the partition already on disk — **no new sweep**, per the
+nomination's own clause and `165-R9`:
+
+| Axis | PLACED (269) | UNPLACED (477) | Gap | Verdict |
+|---|---|---|---|---|
+| `type:org` share | **72.9 %** (196 org / 73 user) | **71.6 %** (341 org / 135 user) | **1.2 pts** | null |
+| Median rows in this KB | **1.0** | **1.0** | **0.0** | null |
+| Mean rows | 1.68 | 1.51 | 1.12× | — |
+| Share holding > 1 row | 26.4 % | 21.6 % | 4.8 pts | **χ² = 2.217**, crit 3.841 — **not significant** |
+
+🔴 **`169-P3` REFUTED, and the refutation is the stronger result.** The unplaced are
+indistinguishable from the placed on owner type *and* on footprint in this KB. The one gap that
+looked real — 4.8 points on "holds more than one row" — **fails a 2×2 χ² at p = .05**, and reporting
+it as a finding would have been reporting noise. **`168-R9` is therefore TOTAL, not partial.**
+
+🥇 **What this converts.** Every regional ownership figure in this KB is a sample of **36.1 %** of its
+population **with no measurable bias on any axis available to the probe**. That is a *coverage
+statement* — "placed owners are a representative third" — and it should be sold as one, not
+apologised for as a gap for a fifth consecutive pass. ⚠️ **The claim is bounded by what the probe can
+read:** stars and repository age were **not** testable, because `stars.tsv` covers only the 22 cited
+repositories, not the 746-owner population. **Two nulls are not proof of no bias; they are proof of
+no bias on the two axes measured**, and saying otherwise would be the error `168-R1` names.
+
+## Trend 778 (`#625`) — 🥇🥇🥇 **Nomination 2's question was already answered by pass 168's own published table, by arithmetic — a FOURTH consecutive reproduction of `168-R2`**
+
+`169-P1` **HIT**. `cross_type_placement` — published in pass 168 — gives `Organization 196/537 =
+36.5 %` and `User 73/208 = 35.1 %`. The org share of the placed and of the unplaced follow from
+those two cells and the population split by Bayes, with **zero new computation**. The measurement
+above reproduces them to **72.9 % / 71.6 %**.
+
+🔴 **A nomination is a memory, and what a pass remembers least reliably is what it did last.** Pass
+168 proved this twice about pass 167's artefacts; this pass proves it about pass 168's own
+*published numbers*. **`158-P0` now extends from the corpus, to the KB's own artefacts, to the KB's
+own measurements.** The mandatory clause attached to nomination 2 — *"this is a comparison of two
+sets the probe already produced"* — was **right about the data and wrong about the novelty**.
+
+## Trend 779 (`#626`) — 🥇🥇🥇 **A licence file that satisfies BOTH the byte test and the structural test nominated to replace it, and grants neither**
+
+`SkyworkAI/SkyReels-V1`, `LICENSE.txt`, **12,131 B**: inside the gate's Apache span **and** carrying
+`APPENDIX` plus **exactly nine numbered sections**, which is the structural test pass 168 nominated
+as the fix. Both return `Apache-2.0`. Its own preamble reads *"The following Apache-2.0 License
+applies to the portion independently developed by SkyReels"* and *"in case of any conflict …
+**the Tencent Hunyuan Community License Agreement shall govern**"*.
+
+🥇 **`169-R3`: a preamble is what sits BEFORE the form, so no test of the form can see it.** The
+Apache text is genuine; the Apache grant is **partial**. The remedy is not a better form test — it
+is **abstention**: a first non-blank line that is a bare copyright or attribution notice marks a
+file with something in front of its licence, and such rows are now **withheld as `NEEDS-TEXT`**.
+**285 of 2,977 repos (9.6 %) were being classified from form behind exactly that signal.**
+
+## Trend 780 (`#627`) — 🥇🥇🥇 **`169-R1`: the gate's Apache branch is OUTPUT-DEAD, and "is the rule wired?" is the wrong question**
+
+Three variants, identical oracle, identical rows: span `11000–12200` → 5,325 rows, **0 defects**;
+span widened to `9000–13000` → 5,348 rows, **0 defects**; branch deleted → 5,267 rows, **0
+defects**. **81 rows of movement, zero output movement.** The cause is the accusation predicate:
+`(c & PERM_FAMS) and not (c & t) and (t & COPYLEFT)` — an accusation **requires the files to say
+copyleft**, and `Apache-2.0` is never in `COPYLEFT`.
+
+🔴 **`166-R2` acquires a converse.** A rule in the call path can still be dead. Pass 168 nominated a
+whole family of work on this branch, `169-P4` predicted it would change zero rows, and **both the
+prediction and the nomination were right about the outcome and wrong about the mechanism** — the
+nomination credited the title rule, when the truth is that **no Apache verdict of any kind can reach
+this gate's output.** The question to ask of a rule is not whether it is wired but **whether the
+output can move.**
+
+## Trend 781 (`#628`) — 🥇🥇 **The gate's oracle is less accurate than the KB it audits, on four live rows, and cannot say so**
+
+Inside the committed oracle, the byte span calls **`5G-MAG/rt-libflute`** (bespoke *5G-MAG Public
+License v1.0*), **`Opencast/opencast`** (**ECL-2.0**) and **`maxprograms-com/Swordfish` /
+`OpenXLIFF`** (**EPL-1.0**) all `Apache-2.0`. **All four published rows in this KB are correct.** The
+auditor is the one that is wrong, and because of Trend 780 it is wrong *silently*. ⚠️ **Any future
+change making the predicate symmetric — accusing under-claims as well as over-claims — fires four
+false accusations on day one unless `169-R3` lands first.**
+
+## Trend 782 (`#629`) — 🥇🥇 **`169-R4`: a gate that cannot find its oracle returned 0, and `git commit` reads 0 as a pass**
+
+Relocating the gate made its oracle "absent", because the input path resolved relative to the
+script. The old gate printed a **named skip** and **returned 0**. A named skip is honest to a reader
+and **invisible to a caller**: as a pre-commit hook it greenlit every commit with no external check
+at all. `oracle_gate3.py` pins the input and **exits 1**. 🔴 **`167-R11` needed a FOURTH term:
+`committed ≠ installed ≠ fires ≠ has its input`.**
+
+## Trend 783 (`#630`) — 🥇🥇 **`169-P5` HIT: the hook fired on the FIRST commit of a pass, for the first time in this KB's history**
+
+`make hooks` was run as the **first command** of the pass, before the seal commit, reading its target
+from the committed `scripts/HOOK_SOURCE`. The seal commit then printed the repair gate and the
+oracle gate — **4,130 repos, 5,325 rows, 0 defects** — instead of going in ungated as every prior
+seal commit in 168 passes has. **Nomination 4 is closed.** The installer reports **SOURCE**,
+**INSTALLED** and **EXECUTABLE** as three separate lines, because conflating them is the defect it
+exists to fix.
+
+## Trend 784 (`#631`) — 🥇 **One name, four live repositories, and two channels that disagree by design**
+
+"OpenMontage" resolves to four live slugs, three of them already in this KB;
+`OpenMontageInc/OpenMontage` is **AGPL-3.0 at 91,194★**, while `calesthio/OpenMontage` and
+`thecoldblooded/openmontage` are **ALIVE by `ls-remote` and `total_count: 0` by
+`search/repositories`** (`168-R5`, third and fourth reproductions). The diagnostic case is
+**`All-Hands-AI/OpenHands`**: alive, serving a readable MIT file, invisible to search — because the
+repository was **renamed**, and the canonical slug is **`OpenHands/OpenHands`** (MIT, 96,423★).
+🥇 **`147-R3` vindicated: `ls-remote` follows GitHub's redirect silently, so it proves reachability
+and never a current name; `search/repositories` indexes canonical names only. The disagreement IS the
+rename signal.** ✅ This KB already publishes the canonical slug. ⚠️ And `AI4Bharat/OpenHands`, also
+in this KB, is an unrelated sign-language library — **two projects, one name, both legitimately
+here.**
+
+## Scorecard — pass 169
+
+**7 HIT · 2 REFUTED · 2 SPLIT · 1 HELD.**
+
+| id | verdict |
+|---|---|
+| `169-P1` nomination 2 already answered by arithmetic | ✅ **HIT** — 4th reproduction of `168-R2` |
+| `169-P2` placed vs unplaced < 10 pts on `type:org` | ✅ **HIT** — **1.2 points** |
+| `169-P3` placed hold a higher MEDIAN footprint | 🔴 **REFUTED** — medians identical; the 4.8-pt tail gap fails χ² (2.217 < 3.841). **The refutation is the stronger result** |
+| `169-P4` wiring the Apache rule changes ZERO rows | ✅ **HIT, wrong reason** — 0 defects in all three variants, because the branch is **output-dead** (`169-R1`), not because the title is present |
+| `169-P5` the installer makes the hook fire on the FIRST commit | ✅ **HIT** — first time in 169 passes |
+| `169-P6` nomination 1 unexecutable; PENDING not LAPSED | ✅ **HIT** — **34 days** remain on the clock |
+| `169-P7` stem probe finds no reglamento mirror | ⚠️ **SPLIT** — exact phrase **0**; stem probes return 66 and 3, **unexamined**, so "no mirror" is asserted only for the exact title |
+| `169-P8` instrument breaks ≥ once, KB right where accused | ✅ **HIT** — **three breaks**: `[^\n]` read as literal letters, `break 3` skipping a whole repo, oracle path resolved relative to the script. KB correct in all three |
+| `169-P9` LATAM not thinnest, a ninth pass | ✅ **HIT** — the only region binding **corporate form**, which no labelling pipeline satisfies |
+| `169-P10` a roundup wrong on licence or last-push | ⚠️ **SPLIT** — licence **4/4 correct**, a second consecutive pass; **wrong on `last push` (656 days) and on the word "open source" itself** |
+| `169-P11` link rot < 1 % | ✅ **HIT** — **14 of 14 cited repositories ALIVE**, 0 % rot, with real/invented control pairs on both `ls-remote` and `raw`; never `curl -sI` |
+| `169-P12` nothing reported outward | ✅ **HELD** — eighteenth pass under `152-R0` |
+
+📌 **For the ELEVENTH consecutive pass of this KB the REFUTED line produced the headline.**
+`169-P3`'s refutation is what turns a four-pass apology into a coverage statement, and `169-P4`'s
+hollow HIT is what exposed the dead branch.
+
+## Nominations for pass 170 (media reads its own first)
+
+1. 🥇🥇🥇 **MAKE THE PREDICATE SYMMETRIC, AND EXPECT FOUR FALSE ACCUSATIONS.** Trend 781 names them:
+   `5G-MAG/rt-libflute`, `Opencast/opencast`, `maxprograms-com/Swordfish`, `.../OpenXLIFF`. The gate
+   currently cannot report a row that **under**-claims or mis-names a permissive licence, which is
+   the defect class procurement actually cares about. **Prediction to seal: making the predicate
+   symmetric produces ≥ 4 accusations and ALL of them are FALSE, caused by the oracle's byte span and
+   not by any row.** Falsifier: any accusation that survives adjudication — which would be the first
+   genuine licence defect this gate has ever found. **Mandatory: run `169-R3`'s withholding FIRST and
+   report the accusation count with and without it**, because that difference is the only honest
+   measure of what `169-R3` bought.
+2. 🥇🥇🥇 **TEST THE UNPLACED ON AN AXIS THE PROBE CAN ACTUALLY READ — STARS AND AGE.** Trend 777's
+   two nulls are real and its scope is narrow: `stars.tsv` holds **22 rows**, not 746, so the axes
+   most likely to carry real bias were never tested. **Prediction to seal: stars and age are ALSO
+   null (< 10 % difference in medians), making `168-R9` total on four axes rather than two.**
+   Falsifier: a real difference, which would mean unplaceability tracks project prominence and would
+   **retract Trend 777's coverage statement**. ⚠️ **Mandatory: this one DOES need a sweep — 746
+   owners' repos — so budget it, use `per_page=100&page=N` (never `--paginate`, which stops silently
+   after page 1), and do not reuse `locations_platform.json` as if it carried stars.**
+3. 🥇🥇 **READ ONE PRIMARY TEXT, OR STATE THE BLOCKER IN ITS OWN WORDS.** This plane has four regions
+   with live instruments and **not one primary source** — every date above is a law-firm alert or
+   press report. Healthcare's `3052-R7` paid this debt by finding statutory text **mirrored inside an
+   open source repository** when the official host 403'd. **Prediction to seal: `search/code` for
+   `"AI Basic Act"` or `인공지능 기본법` finds a mirror of the Korean Act or its Enforcement Decree, and
+   the two-tier labelling scope that press reports describe inconsistently can be settled from it.**
+   Falsifier: no mirror, in which case the APAC scope ambiguity is recorded as **unresolvable through
+   this session's channels** rather than as a research gap. **Mandatory: verify act by act
+   (`3052-R8` — a declared provenance is not provenance).**
+4. 🥇🥇 **CALIFORNIA SB 1050 IS OPERATIVE ON 2027-01-01, SIX DAYS AFTER THIS PASS.** Unlike `168-G2`,
+   this clock **expires inside the next pass's window**. **Prediction to seal: the first pass to run
+   on or after 2027-01-01 can state SB 1050 as in-force law rather than as a signed bill — and no
+   recommendation in this KB currently branches on audio-only advertisements, which is exactly where
+   SB 1050 reaches further than New York's statute.** Falsifier: an amendment or delay.
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, an EIGHTEENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds a vendor support page citing a repository
+   slug that does not exist (`veedstudo` for `veedstudio`), a 2026 roundup recommending a project
+   whose last commit is 656 days old and whose licence is subordinated to a non-OSI community
+   licence, a `LICENSE.txt` that is a Hugging Face model card, an unconfirmed PolyForm Shield claim
+   about a renderer, and four repositories this KB's own licence oracle mis-names.** No maintainer
+   was contacted, no issue filed, nothing reported to GitHub, VEED, Skywork, the Commission, the
+   ACMA or any directory. **Left for a human.**
+   ⚠️ **And the fact about this KB itself is unchanged and now a pass older: `gmilano/media-kb`
+   ships NO licence file.** It publishes a verified licence column for over 4,100 repositories and
+   grants nothing for its own 20,000-plus rows.
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a licence file's FORM — byte span OR
+   nine-sections-plus-`APPENDIX` — as its grant** (`169-R3`; the preamble sits in front of both);
+   🥇🥇🥇 **"is the rule in the call path?" as the test of whether a rule matters** (`169-R1`; three
+   variants, 81 rows of movement, zero output movement); 🥇🥇 **a gate's named SKIP returning 0**
+   (`169-R4`; honest to a reader, a PASS to `git commit`); 🥇🥇 **a dead `ls-remote` on a slug from a
+   secondary source as a dead PROJECT** (`169-R5`; `veedstudo` → `veedstudio` is one character);
+   🥇🥇 **a nomination's claim about the nominating pass's own published NUMBERS** (Trend 778, the
+   fourth reproduction of `168-R2`); 🥇 **a 4.8-point gap on n = 746 reported without a χ²**
+   (Trend 777); 🥇 **`[^\n]` inside a shell ERE** (it matches "not the letters n or backslash", and it
+   truncated a copyright holder at the `n` of "Open"); 🥇 **`break N` inside nested probe loops** (it
+   exited three levels on the previous repo's success and manufactured a licence absence for
+   `VideoLingo`, which has a canonical 11,357 B Apache-2.0); 🥇 **a `NOTICE` whose byte count lands in
+   the MIT span** (`veedstudio/open-edit`, 1,083 B — `165-R12` was right before it was measured);
+   plus all carried: the MIT byte formula (`148-R3`, **and `169` now adds 0/2 in media against
+   healthcare's 6/6**), an Apache-2.0 byte span as a membership test (`168-R3`), a `search/*`
+   `total_count: 0` as non-existence (`168-R5`, **two more reproductions**), `git ls-remote` as proof
+   of a current owner or name (`147-R3`, **vindicated hard by the OpenHands rename**), a roundup's
+   `last push` (`168-R4`, **reproduced at 656 days**), a legal corpus probed by the headline noun
+   (`168-R11`), a project's origin or documentation language as its owner's region (`168-R7`), a
+   control that is PRINTED rather than ASSERTED (`168-R1`), a 403 read without its MESSAGE
+   (`167-R1`), a qualifier oracle's silence as absence of DATA (`167-R2`), a REUSE `LICENSES/` shelf
+   as a grant (`167-R7`), a per-LINE grep for a licence grant verb (`167-R5`), a rule in prose and
+   not in the call path (`166-R2`, **and `169-R1` now adds: and a rule in the call path that cannot
+   move the output**), a Change License as the present licence (`166-R3`), a `000` from a
+   network-blocked host read as a 404 (`165-R14`, **fifth reproduction**), a `NOTICE` read as a grant
+   (`165-R12`), a survey figure without its INSTRUMENT (`165-R5`), a licence family decided by a
+   MENTION (`165-R1`), a gate reading a CACHED census (`165-R9`), `NOASSERTION` as a claim of
+   non-permissiveness (`164-R7`, **applied twice this pass, to both SkyReels repos, and it resolved
+   in opposite directions**), `$(curl -s …)` as a byte measurement (`164-R6`), `curl -sI` through a
+   CONNECT proxy (`164-R11`, **fifteenth pass unusable**), a single SPDX badge where dual or
+   composite licensing is common (`162-R7`, **Open-Sora's 29,803 B file carries MIT, Apache and
+   "COMMUNITY LICENSE" strings together**), secondary press's characterisation of a statute
+   (`Trend 757`, **the whole of this pass's market section**), and `gh api .../contents` as a
+   retrieval channel (`157-R3`, **eighteenth**).

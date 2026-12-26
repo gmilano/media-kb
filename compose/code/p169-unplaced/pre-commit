@@ -1,0 +1,19 @@
+#!/bin/bash
+# Pass 169 pre-commit gate. Installed by scripts/install-hooks.sh from scripts/HOOK_SOURCE.
+# Replaces pass 166's, which CANNOT RUN IN A FRESH CLONE (167-R11): it reads
+# compose/code/p166-licence-time/lic/, ~3,500 fetched licence files that were never
+# committed, and dies with FileNotFoundError. This one's oracle is multi_hits.tsv,
+# 256 KB, committed, so anyone who clones the repo can run it.
+set -u
+root="$(git rev-parse --show-toplevel)"
+echo "— repair gate (internal consistency, 164-R2) —"
+python3 -I "$root/compose/code/p166-licence-time/repo_gate.py" "$root" || exit 1
+echo "— oracle gate (external: the licence FILE, 167-R7-aware) —"
+python3 -I "$root/compose/code/p169-unplaced/oracle_gate3.py" "$root" || {
+  echo
+  echo "GATE FAILED — adjudicate each accusation BY HAND before touching a row."
+  echo "Pass 167 ran this gate four times and produced 15 accusations, ALL FALSE."
+  echo "Fix a licence cell IN PLACE only (163-R6); never append a correction and leave"
+  echo "the defective row live (164-R2)."
+  exit 1
+}

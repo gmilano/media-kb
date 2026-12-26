@@ -23997,3 +23997,127 @@ layer above.
 🥇 **Why this engagement is well placed:** EMEA is the region that **authors 50.9 % of the placeable
 platform code** in this KB, so the dossier attaches to systems the client's own suppliers maintain, and
 the work is extension rather than replacement.
+
+---
+
+## Pattern 493 — The editorial-provenance gate (EMEA, Article 50, grace period already expired)
+
+**Who it is for.** Any EU broadcaster or publisher shipping AI-assisted output. Article 50 has been
+in force since **2026-08-02** and the legacy-system grace period expired **2026-12-02** — 24 days
+before this pass — so there is no transitional cover left. Exposure: **EUR 15 million or 3 % of
+worldwide turnover**.
+
+**The insight it sells.** The EBU and ACT told the Commission in June 2026 that the deepfake
+definition is too broad and will cause **systematic over-labelling of trusted media**. The product is
+therefore not a labeller — it is a **threshold**: the thing that decides what does *not* get marked.
+
+**Wiring.**
+
+1. **Ingest + transcription** — [`huanshere/VideoLingo`](https://github.com/huanshere/VideoLingo)
+   (**Apache-2.0**, 11,357 B canonical file read 2026-12-26, 19,833★, pushed 2026-12-26) for
+   subtitle segmentation, translation and alignment; or
+   [`veedstudio/open-edit`](https://github.com/veedstudio/open-edit) (**Apache-2.0**, 11,342 B,
+   1,896★) where captions are enough. ⚠️ **Do not take OpenEdit's renderer on trust** — a vendor page
+   claims the renderer binaries are PolyForm Shield 1.0.0, and the token `polyform` appears **0
+   times** in its README, NOTICE and LICENSE. Settle it in writing or render elsewhere.
+2. **Classification at ingest, not at publish** — tag each asset on two independent axes:
+   *AI-assisted under editorial control* vs *synthetic*, and *reaches an audience as a
+   representation of fact* vs *not*. This is the pair the EBU asked for and the guidelines do not
+   supply.
+3. **Marking only on the synthetic branch** — emit the Article 50 machine-readable marking there and
+   nowhere else, keeping the editorial-control decision in an append-only record with its author.
+4. **Orchestration** — [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) (**MIT**,
+   1,096 B read, 96,423★, pushed 2026-12-26) or
+   [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) (**MIT**, 1,134 B, 86,806★).
+   **Use the canonical slug** — `All-Hands-AI/OpenHands` still resolves via redirect but is invisible
+   to `search/repositories`, so any dependency pinned to it cannot be audited by that channel
+   (`147-R3`).
+
+🔴 **Do not reuse this pattern in LATAM.** Brazil's Decrees 12,975/2026 and 12,880/2026 bind
+**corporate form** and **minors' safeguards**; no labelling pipeline satisfies either. See
+Pattern 495.
+
+## Pattern 494 — The pre-operative California sweep (North America, 6 days to SB 1050)
+
+**Who it is for.** Advertisers, agencies and broadcasters shipping into California. **SB 1050 is
+operative 2027-01-01**, six days after this pass, and differs from the New York statute in three
+ways that break existing compliance work: it **covers audio-only advertisements and AI voices**, it
+has **no actual-knowledge requirement**, and as a False Advertising Law breach it opens **private**
+enforcement rather than AG-only.
+
+**Wiring.**
+
+1. **Inventory** every asset containing a synthetic performer or AI voice — crucially including the
+   **audio-only** spots that New York compliance explicitly excluded and that therefore sit outside
+   most existing registers.
+2. **Branch per jurisdiction** — NY (in force 2026-06-09, AG-enforced, audio-only excluded), CA
+   (operative 2027-01-01, audio included, private enforcement), HI (near-identical, enacted July
+   2026). **Build the branch so it can be collapsed**: the NO FAKES Act (S.4591, out of Senate
+   Judiciary 2026-06-18) would preempt **future** state digital-replica laws while preserving causes
+   of action existing as of **2025-01-02** — so Tennessee's ELVIS Act survives and **SB 1050 and the
+   New York statute, both later, are the ones exposed**.
+3. **Detection and marking** — the Apache-2.0 layer from Pattern 493; the register itself is bespoke.
+
+⚠️ **Sell the branch, not the labels.** A client who built to New York in 2026 has a register that is
+**structurally blind** to the audio-only case, and that is the gap worth leading with.
+
+## Pattern 495 — The Brazil market-entry pack (LATAM, and deliberately not a labelling product)
+
+**Who it is for.** Any generative-AI media service entering Brazil. **Decree 12,975/2026** requires a
+**legal representative and seat in Brazil** plus a statutory reporting channel; **Decree
+12,880/2026** imposes transparency and safeguard duties on services **accessible to minors**. Both in
+force since March 2026.
+
+**Wiring.** Corporate structuring for the seat and representative; the reporting channel as an
+operated service with SLAs, not a mailbox; an age-assurance and safeguard review of the generative
+surface; and the Mexican **LFCA** VOD obligations (published 2026-05-22) bundled alongside — with
+every reglamento-dependent item **explicitly deferred and dated to 2027-01-29**, the earliest expiry
+of the LFCA transitory *cuarto* mandate.
+
+🥇 **Why this is a separate build and not a regional discount of Pattern 493.** It is the only
+engagement in this pass that a labelling pipeline **cannot be resold into**: one duty is answered by
+an establishment and the other by a safeguard posture. A ninth consecutive pass has found LATAM
+holding the obligation that the pipeline-shaped products cannot reach.
+
+## Pattern 496 — The licence-provenance gate, for anyone vendoring a model repo
+
+**Who it is for.** Any studio about to vendor code or weights out of a "permissive" AI media repo.
+
+**The failure it prevents, measured on a live repo this pass.**
+[`SkyworkAI/SkyReels-V1`](https://github.com/SkyworkAI/SkyReels-V1)'s `LICENSE.txt` is **12,131 B**,
+contains **`APPENDIX`** and **exactly nine numbered sections**, and is genuine Apache-2.0 **text** —
+and its own preamble limits the grant to *"the portion independently developed by SkyReels"* and
+states that in conflict **"the Tencent Hunyuan Community License Agreement shall govern"**.
+
+**The gate, in order. Any step that fails stops the vendoring.**
+
+1. **Existence** — `git ls-remote`, never `curl -sI` (403 for everything through this proxy, fifteen
+   passes). On failure, **perturb the spelling before recording a death** (`169-R5`: `veedstudo` →
+   `veedstudio` is one character).
+2. **Canonical name** — if `ls-remote` succeeds and `search/repositories` returns `total_count: 0`,
+   suspect a **rename**, and search by *name* to find the canonical slug (`147-R3`).
+3. **Read the file to disk** — `curl -s -o FILE`, then `wc -c FILE`. Never `$(curl -s …)`, which
+   strips the trailing newline and reports every count 1 B short (`164-R6`).
+4. **Read the first four lines before the title.** A first non-blank line that is a bare copyright or
+   attribution notice means **something sits in front of the licence** — withhold, do not classify
+   (`169-R3`). A first line of `---` means the file is a **model card**, not a licence
+   (`SkyReels-V2`, `license: other`).
+5. **Match the grant verb whitespace-folded** — `tr -s '[:space:]' ' '` before matching, because the
+   GitHub template breaks `to deal in the Software without restriction` at column 76 and a per-line
+   `grep` returns **0 on genuine MIT** (`167-R5`).
+6. **Never use the byte count as an identity test.** The MIT formula `1,057 + len(holder)` missed by
+   **−5 B** and **+36 B** on the two MIT files read this pass (`148-R3`), and a 1,083 B **`NOTICE`**
+   sits inside the MIT span (`165-R12`).
+7. **Check for composition.** `hpcaitech/Open-Sora`'s 29,803 B licence file carries MIT, Apache and
+   `COMMUNITY LICENSE` strings **together** under a single `Apache-2.0` badge (`162-R7`).
+
+**Reference implementation:** `compose/code/p169-unplaced/oracle_gate3.py` — in the call path, run,
+**exit 0**, and it **fails loudly** when its oracle is missing instead of returning 0 like its
+predecessor (`169-R4`). Install it with `make hooks`, which reads `scripts/HOOK_SOURCE` and reports
+**SOURCE**, **INSTALLED** and **EXECUTABLE** as three separate claims.
+
+⚠️ **Known limit, stated because it bounds the gate's value:** on the current predicate this gate can
+only ever accuse a row that claims *permissive* while the files say *copyleft*. **It cannot report a
+mis-named permissive licence at all** — which is why it calls `Opencast/opencast` (**ECL-2.0**) and
+`maxprograms-com/OpenXLIFF` (**EPL-1.0**) `Apache-2.0` while the rows in this KB are right
+(`169-R1`). **Step 7 above is the part a human still has to do.**

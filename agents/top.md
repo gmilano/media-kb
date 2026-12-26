@@ -14345,3 +14345,79 @@ is* is a property of the layer. 🔴 **This is the opposite of what pass 167's `
 prose implied and of what this pass predicted** (`168-P2`, `168-P3`, both refuted); the prose's
 instinct — that the platform layer is more institutional — was right, and the variable it reached for
 was wrong.
+
+---
+
+## Pass 169 (2026-12-26) — the UNPLACED-COMPOSITION plane: six permissive agents verified by reading the file, and two that a roundup called open source and are not
+
+**Every row below was verified on 2026-12-26** in this order: existence by `git ls-remote` (never
+`curl -sI`, 403 for everything through this proxy — **fifteenth** pass), metadata by
+`search/repositories` with a `repo:` qualifier, and **licence by downloading the file to disk and
+reading it**, with the grant verb matched **whitespace-folded** (`3052-R4` / `167-R5`: the GitHub
+template breaks `to deal in the Software without restriction` across column 76, so a per-line `grep`
+returns 0 on genuine MIT). Byte counts are `wc -c` on the saved file, never `$(curl -s …)`
+(`164-R6`).
+
+### Permissive and verified — safe to build on
+
+| Agent | Repo | Licence (file read) | ★ | Last push |
+|---|---|---|---|---|
+| OpenHands | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | **MIT** — 1,096 B, title `The MIT License (MIT)`, grant verb present | 96,423 | 2026-12-26 |
+| DeerFlow | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **MIT** — 1,134 B, title `MIT License`, grant verb present | 86,806 | 2026-12-26 |
+| Open Generative AI | [Anil-matcha/open-generative-ai](https://github.com/Anil-matcha/open-generative-ai) | **MIT** — 1,088 B, grant verb present | 40,281 | 2026-12-25 |
+| Open-Sora | [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) | **Apache-2.0** headline — 29,803 B, title `Apache License`; ⚠️ **composite file**, see note | 30,017 | **2026-04-09** |
+| VideoLingo | [huanshere/VideoLingo](https://github.com/huanshere/VideoLingo) | **Apache-2.0** — 11,357 B, **exactly the canonical template length** | 19,833 | 2026-12-26 |
+| OpenEdit | [veedstudio/open-edit](https://github.com/veedstudio/open-edit) | **Apache-2.0** — 11,342 B (**−15 B** vs canonical), `NOTICE` 1,083 B | 1,896 | 2026-12-14 |
+
+⚠️ **Open-Sora's licence file is a bundle, not a template.** At 29,803 B it contains, in one file,
+`to deal in the Software without restriction` (MIT), `Licensed under the Apache License`, and the
+string `COMMUNITY LICENSE`. The headline grant is Apache-2.0 and the title line says so, but
+**a single SPDX badge over a composite file is `162-R7`**, and anything vendored out of this repo
+must be checked against the specific sub-licence that covers the file taken. **Last push
+2026-04-09 — 261 days before this pass.**
+
+🔴 **Open-Sora is the maintenance outlier of this table and it is the one most roundups lead with.**
+Five of the six rows were pushed within twelve days of this pass; Open-Sora was pushed eight and a
+half months ago.
+
+### Called open source by a secondary source, and NOT permissive — stated with the reason
+
+| Repo | What the roundup said | What the file says | ★ | Last push |
+|---|---|---|---|---|
+| [SkyworkAI/SkyReels-V1](https://github.com/SkyworkAI/SkyReels-V1) | "the first and most advanced **open-source** human-centric video foundation model" | 🔴 **Apache-2.0 text SUBORDINATED by its own preamble** — see below | 2,709 | **2025-03-10** |
+| [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) | same family, presented as open source | 🔴 **`LICENSE.txt` is a Hugging Face MODEL CARD** — YAML frontmatter, `license: other` | 7,904 | 2026-01-29 |
+
+🥇🥇🥇 **`SkyworkAI/SkyReels-V1` is the sharpest licence finding this KB has made, because the file
+passes every test of FORM and still does not grant what the form implies.** `LICENSE.txt` is
+**12,131 B**, which sits **inside this KB's gate's Apache byte span (11,000–12,200)**; it contains
+**`APPENDIX`** and **exactly nine numbered sections**, so it *also* satisfies the structural test
+that pass 168 nominated as the fix for the byte span. Both rules return `Apache-2.0`. **Both are
+wrong**, and the reason is in the four lines that sit *in front of* the template:
+
+> `Copyright (c) 2025 SkyReels. All rights reserved.`
+> `The project is based on the HunyuanVideo from Tencent.`
+> `The following Apache-2.0 License applies to the portion independently developed by SkyReels …`
+
+and, later, verbatim: *"In case of any conflict between the two licenses, **the Tencent Hunyuan
+Community License Agreement shall govern**."*
+
+**The Apache text is genuine and the Apache grant is PARTIAL** — it reaches only the components
+SkyReels wrote, while the governing instrument in any conflict is a non-OSI, use-restricted
+community licence. 🔴 **Neither bytes nor structure can see a subordinating preamble, because a
+preamble is precisely what sits before the form they measure.** `169-R3`, and the gate rule it
+produced is in `compose/code/p169-unplaced/oracle_gate3.py`, in the call path, run, exit code
+published.
+
+⚠️ **`SkyReels-V1`'s last push is 2025-03-10 — 656 days before this pass.** A 2026 roundup is
+recommending it in the present tense. `168-R4` reproduces: the roundups' `last push` column is the
+one that fails, and this pass adds **openness** to the list of columns they get wrong.
+
+### What the roundups got right this pass
+
+**Licence claims checked against the file: 4 of 4 CORRECT** — OpenHands MIT, DeerFlow MIT, Open
+Generative AI MIT, and one roundup correctly flagging that **Dify is *not* plain MIT** (it ships a
+Dify Open Source License based on Apache-2.0 with added conditions). **This is the second
+consecutive pass in which the licence column survives**, after a 22-pass streak of being wrong.
+🔴 **The column that failed instead is, again, `last push` — and now also the word "open source"
+itself**, which is a characterisation rather than a field, and is therefore not checkable by
+reading a badge.

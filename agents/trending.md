@@ -9,6 +9,62 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 169) — 🥇🥇🥇 **a licence file that passes the byte test, passes the structural test pass 168 nominated as the fix, and is still not the grant it looks like — because both tests measure the FORM and the defect is in the PREAMBLE**
+
+**`SkyworkAI/SkyReels-V1`'s `LICENSE.txt` is 12,131 B — inside this KB's Apache byte span — and it
+contains `APPENDIX` plus exactly nine numbered sections, so it satisfies the structural test pass
+168 nominated to REPLACE that span.** Both rules return `Apache-2.0`. Both are wrong. Four lines in
+front of the template say the Apache grant covers only *"the portion independently developed by
+SkyReels"*, and that in conflict **"the Tencent Hunyuan Community License Agreement shall govern"**.
+🔴 **`169-R3`: a preamble is what sits before the form, so no test of the form can see it.** The one
+field in the committed oracle's schema that *can* see it is the **title** — a first non-blank line
+that is a bare copyright or attribution notice is a file with something in front of its licence —
+and `oracle_gate3.py` now **withholds** such rows as `NEEDS-TEXT` rather than classifying them.
+**285 of 2,977 repos (9.6 %) were being classified from form behind exactly that signal.**
+
+**Measured this pass, by reading files rather than badges:**
+
+| Repo | Badge | File says | ★ | Last push |
+|---|---|---|---|---|
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | MIT | MIT, 1,096 B, verb present | 96,423 | 2026-12-26 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | MIT | MIT, 1,134 B, verb present | 86,806 | 2026-12-26 |
+| [Anil-matcha/open-generative-ai](https://github.com/Anil-matcha/open-generative-ai) | MIT | MIT, 1,088 B, verb present | 40,281 | 2026-12-25 |
+| [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) | Apache-2.0 | Apache headline, **composite 29,803 B** | 30,017 | **2026-04-09** |
+| [huanshere/VideoLingo](https://github.com/huanshere/VideoLingo) | Apache-2.0 | Apache-2.0, **11,357 B = canonical** | 19,833 | 2026-12-26 |
+| [veedstudio/open-edit](https://github.com/veedstudio/open-edit) | Apache-2.0 | Apache-2.0, 11,342 B (−15 B) | 1,896 | 2026-12-14 |
+| [SkyworkAI/SkyReels-V1](https://github.com/SkyworkAI/SkyReels-V1) | NOASSERTION | 🔴 **Apache text, subordinated preamble** | 2,709 | **2025-03-10** |
+| [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) | NOASSERTION | 🔴 **a MODEL CARD** — `license: other` | 7,904 | 2026-01-29 |
+
+🥇 **`SkyReels-V2`'s `LICENSE.txt` is not a licence at all.** 3,179 B of Hugging Face model-card YAML
+— `language: [en, zh]`, `license: other`, `tasks: [text-generation]`, followed by markdownlint
+directives. Its first non-blank line, which this KB's oracle stores as the `title`, is **`---`**.
+🔴 **A new failure class: the licence PATH is correct, the licence FILE is a different artefact
+entirely.** `164-R7` holds in both directions — `NOASSERTION` was not a claim of non-permissiveness,
+and reading the file is what settles it, in this case by showing there is nothing to read.
+
+⚠️ **My own probe manufactured an absence, and the KB was right.** A first sweep reported
+`huanshere/VideoLingo` as having **no licence file in six spellings**. It has a canonical 11,357 B
+Apache-2.0 at `main/LICENSE`. The cause was a `break 3` in my loop that exited all three nesting
+levels on the *previous* repo's success, so VideoLingo was **never probed**. 🔴 **A loop that exits
+early and a repository that has no licence produce byte-identical output**, which is healthcare's
+`52-P7` lesson arriving in media through a different mechanism. **Thirteenth consecutive pass in
+which the instrument breaks and the KB is right wherever the instrument accuses it.**
+
+🥇 **`veedstudo/open-edit` is DEAD and `veedstudio/open-edit` is ALIVE** — a **one-character** typo
+in a vendor support document. `git ls-remote` on the cited slug fails, which read naively says *the
+project does not exist*; perturbing the spelling finds it at 1,896★ with a readable Apache-2.0 file.
+**`169-R5`: a dead `ls-remote` on a slug taken from a secondary source is evidence about the SLUG,
+not about the PROJECT.** Perturb the spelling before recording a death.
+
+⚠️ **The secondary claim this pass could NOT confirm, stated as unconfirmed:** a VEED support page
+says OpenEdit's **renderer binaries are closed source under PolyForm Shield 1.0.0**. The token
+`polyform` appears **0 times** in the repo's `README.md` (46,411 B), `NOTICE` (1,083 B) and
+`LICENSE` (11,342 B). The split may well be real and documented elsewhere; **it is not documented in
+the three files that carry the repository's own grant**, so it is recorded here as a vendor claim
+awaiting a primary source, never as a licence fact.
+
+---
+
 ## 2026-12-26 (pass 168) — 🥇🥇🥇 **the roundups got the licence right 4 of 4 and broke a 22-pass streak — and the column they got wrong instead is `last push`, where a 2026 "top MIT media agent" list is recommending a repo whose last commit is 684 days old**
 
 **This is the first pass in twenty-three where a secondary roundup's licence claim survived

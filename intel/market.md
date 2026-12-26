@@ -34715,3 +34715,159 @@ will lapse, inside the next pass's window.** The 180-business-day mandate expire
 against its absence. **The next pass that runs after that date must re-probe `search/code` for a
 mirror before repeating any of them**, and must read a non-publication as **the delegation lapsing**,
 which is a different and more sellable fact than the delegation being pending.
+
+## Opportunities by region — pass 169 (2026-12-26): the DATED-OBLIGATION plane, **the first plane in this KB where three of four regions have a transparency duty whose operative date has either just passed or falls inside the next pass's window — and where the region with the strictest law is the one whose own broadcasters asked the regulator to label LESS**
+
+> **Read the source grading first, because it rations every figure below.**
+> **(1)** No government host was reachable at the network layer this pass. `curl -sI` remains
+> unusable as a verifier (**403 for everything**, fifteenth pass), and no primary statute text was
+> retrieved. **Every instrument below is sourced to law-firm client alerts, regulator press
+> material, trade-body documents or press reporting — secondary grade — and is labelled as such.**
+> `157-R1` holds: a secondary source's characterisation of a statute is not the statute.
+> **(2)** Adoption figures in this plane are **sentiment instruments** (vendor and trade-body
+> surveys), not government series. Treated accordingly, and never averaged with each other
+> (`165-R5`: a survey figure without its instrument is not a figure).
+
+### North America
+
+**The dated fact, and it is six days away.** **California SB 1050** — signed 2026-09-16 — becomes
+**operative 2027-01-01**, which is **six days after this pass**. It reaches a *prominent*
+AI-generated performer, **covers audio-only advertisements and AI voices** (where New York's statute
+excludes audio-only ads), carries **no actual-knowledge requirement**, and is framed as a False
+Advertising Law breach, which opens **private** enforcement rather than AG-only enforcement. 🥇 **It
+is the first instrument in this KB whose operative date falls inside the next pass's window AND
+whose enforcement channel is private**, and private enforcement is what turns a labelling duty into
+a procurement requirement.
+
+**Federal: still nothing in force.** The **NO FAKES Act** was reintroduced **2026-05-20** as
+**S.4591 / H.R.8915** and advanced out of **Senate Judiciary on 2026-06-18** on a unanimous vote. No
+evidence of a full Senate vote was found. Its preemption design matters more than its passage odds:
+it would preempt **future** state digital-replica laws **but preserve state causes of action and
+common law in existence as of 2025-01-02** — so **Tennessee's ELVIS Act survives** and, by the same
+clause, **New York's 2026-06-09 statute and California SB 1050 are at risk of preemption as
+later-enacted law**. ⚠️ **A compliance architecture built only to the state statutes is therefore
+exposed to the federal bill passing, not protected by it.**
+
+**The constituency is unusually broad.** State broadcaster associations covering **all 50 states,
+D.C. and Puerto Rico** signed a letter urging passage; the NAB had already backed the COPIED Act in
+2025, which would watermark AI-generated content and bar unauthorised use of broadcasters' reporting
+and on-air work for model training. Cato argues the bill expands the right of publicity far enough
+to chill parody and reenactment. 🔴 **`166-G4` still stands: `census.gov` remains unreachable at the
+network layer, so the 37.6 / 45.0 % adoption disagreement this KB carries is unresolved a FOURTH
+pass.** The only fresh adoption signal is a vendor report that **a quarter of broadcasters actively
+use AI in production workflows**, dated 2025 and republished in 2026 — **a vendor blog citing itself,
+recorded as sentiment**.
+
+**Opportunity.** A **pre-1 January conformance sweep** for any advertiser or broadcaster shipping
+into California: inventory every asset containing a synthetic performer or AI voice, including
+**audio-only** spots that New York compliance work explicitly skipped. The deliverable is an
+asset-level disclosure register with per-jurisdiction branching — NY, CA, HI — built so the branch
+can be collapsed if the federal bill preempts. **Permissive substrate exists for the detection and
+marking layer** (`veedstudio/open-edit`, Apache-2.0; `huanshere/VideoLingo`, Apache-2.0); the
+register itself is bespoke.
+
+### EMEA
+
+**The dated fact here has already passed, 24 days before this pass.** EU AI Act **Article 50**
+transparency obligations took effect **2026-08-02**; systems already on the market before that date
+had until **2026-12-02** to meet the marking and machine-readable detection obligations. 🥇 **That
+grace period expired on 2 December 2026 — this is the first pass of this KB to run with Article 50
+fully operative against legacy systems, with no transitional cover left.** Non-compliance exposes up
+to **EUR 15 million or 3 % of worldwide annual turnover**, whichever is higher. The Commission
+published **non-binding guidelines on 2026-07-20** and a **Code of Practice on Transparency of
+AI-Generated Content**, adherence to which is a route to demonstrating compliance.
+
+🥇🥇 **And the region with the strictest instrument is the one whose own broadcasters asked for LESS
+labelling.** In **June 2026** the **EBU** and the private-broadcaster group **ACT** wrote to the
+Commission on the draft guidelines, arguing the **"deepfake" definition is too broad** and would
+produce **systematic over-labelling of trusted media content**; they asked for proportionate
+standards that credit **existing editorial controls**, and for clearer timing of disclosure. 🔴 **This
+inverts the usual regional story.** EMEA is not short of duty or short of code — it is short of a
+*threshold*, and the party asking for one is the regulated industry arguing that indiscriminate
+labelling **devalues the label on the content that most needs it**.
+
+**Opportunity, and it is a product rather than an audit.** An **editorial-provenance gate** that
+distinguishes *AI-assisted under editorial control* from *synthetic* at ingest, emits the Article 50
+machine-readable marking only for the latter, and keeps a defensible record of the distinction —
+which is precisely the proportionality the EBU and ACT asked for and the guidelines do not supply.
+This is the highest-value build in this pass because **the duty is in force, the grace period is
+gone, the fine is quantified, and the industry has publicly specified the feature.** ⚠️ **No Eurostat
+figure is quoted here: `ec.europa.eu` answered `000` for real and invented paths alike, which is a
+network-policy refusal and not a 404** (`165-R14`, fifth reproduction).
+
+### APAC
+
+**The region with the oldest in-force labelling duty of the four, and the only one with a published
+penalty in local currency.** South Korea's **AI Basic Act** and its Enforcement Decree took effect
+**2026-01-22** — eleven months before this pass, and **six months before the EU's Article 50**.
+Reporting describes two distinct obligations: **invisible digital watermarks** on generative text,
+image, sound and video output, and **visible labels** on realistic deepfakes. Penalty reported at up
+to **KRW 30 million (≈ USD 20,400)** — 🔴 **three orders of magnitude below the EU's EUR 15 million
+ceiling**, which is the sharpest cross-regional asymmetry in this plane.
+
+⚠️ **Scope is genuinely unsettled and is reported two ways.** Some outlets describe the labelling as
+applying to *realistic deepfakes*, others to *all generative output*; one analysis notes the Act
+"offers scant detail on the scope of obligations or which entities in the AI supply chain each
+requirement applies to", and the Korea Times reports businesses left "in limbo" by vague terms.
+**The content sector — gaming and media named explicitly — objected that watermark application
+impairs productivity and diminishes the value of creative output**, which is the same complaint the
+EBU made in EMEA, arriving from the opposite direction: EMEA's broadcasters fear over-labelling of
+*trusted* content, Korea's studios fear degradation of the *work*.
+
+**Australia supplies the only regulator-authored media-specific study in this plane.** The **ACMA**
+has published a report on **AI in media** covering adoption by TV networks, radio and news media —
+🥇 **the only government instrument in this pass that measures the media sector as a sector rather
+than inheriting a statistical classification.** The **ABU** reports public broadcasters in Australia
+and Singapore applying AI to newsroom workflows, archiving and verification. A September 2026
+law-firm survey sorts the region into **binding risk-based frameworks with tiered obligations
+(South Korea, Vietnam)**, **targeted rules (China)**, and a third, looser group, and records a
+"significant acceleration" in enactment over the past year.
+
+**Opportunity.** A **watermark-and-label conformance kit** keyed to the Korean two-tier duty
+(invisible mark always, visible label when realistic), reusable against China's targeted labelling
+rules and against Article 50 — and sold on the **productivity objection** rather than on compliance,
+because that is the objection the Korean content industry actually raised. 🔴 **`3052-G4` (Japan)
+remains OPEN and is inherited from healthcare's register: nothing was probed in Japanese this pass,
+so the absence of Japan from this section is a property of the probe, not of Japan.**
+
+### LATAM
+
+🥇🥇 **LATAM is not the thinnest region a NINTH consecutive pass, and this pass it holds the only
+duty in the plane that binds CORPORATE FORM rather than content.** Brazil's **Decree 12,975/2026**
+requires application providers to maintain a **legal representative and a seat in Brazil** plus a
+reporting channel; **Decree 12,880/2026** imposes transparency and safeguard duties on generative AI
+services accessible to **minors**. Both have been in force since March 2026. 🔴 **No labelling
+pipeline satisfies either of them** — one is answered by an establishment and the other by an
+age-assurance posture, which is why this region keeps falling out of pipelines built for EMEA.
+Brazil's comprehensive bill **PL 2338/2023** — risk-based, EU-shaped — remains in Congress, and
+electoral use of AI is separately restricted.
+
+**Mexico holds the only sector-specific media statutes in this plane.** Amendments to the **Federal
+Copyright Law and Federal Labour Law** published **2026-05-14** are reported as Mexico's **first
+sector-specific AI rules**, and the new **Ley Federal de Cinematografía y Audiovisual (LFCA)**,
+published **2026-05-22**, adds obligations on VOD platforms. Broader AI rules are not in place:
+President Sheinbaum announced an expert-committee plan in **September 2026** and several AI bills sit
+before Congress without advancing.
+
+🔴 **`168-G2` — the LFCA reglamento — is PENDING, not LAPSED, and this pass declines to read it
+either way.** The transitory *cuarto* mandate of 180 business days expires **no earlier than
+2027-01-29**, which is **34 days after this pass**. A probe run today therefore proves nothing, and
+running it anyway is how a dated gap becomes a false finding. It was run regardless, as a **dated
+negative with an expiry attached**: `search/code` for the exact phrase *"Ley Federal de
+Cinematografia y Audiovisual" reglamento* returns **0**; the stem probe `dobla reglamento
+cinematografia` returns **66** and `LFCA reglamento doblaje` returns **3**, **all unexamined and
+presumed captor noise** per `168-R11`, with a positive control returning 1 in the same minute.
+⚠️ **Every Mexican recommendation in this KB — `Pattern 487`, `489`, `490` — stays scoped against the
+reglamento's absence, and the FIRST pass to run after 2027-01-29 must re-probe and read a continued
+non-publication as the delegation LAPSING, which is a different and more sellable fact than
+pending.**
+
+**Uruguay** remains the first LATAM signatory of the Council of Europe AI convention, carried from
+pass 168.
+
+**Opportunity.** A **market-entry conformance pack** for Brazil that is deliberately *not* a
+labelling product: legal-representative and seat structuring, the statutory reporting channel, and a
+minors-facing safeguard review for any generative service — bundled with the Mexican VOD obligations
+under the LFCA as published, with the reglamento-dependent items **explicitly deferred and dated**.
+🥇 **This is the only engagement in this pass that a labelling pipeline cannot be resold into**, which
+is exactly why it is worth building separately rather than discounting as a regional variant.

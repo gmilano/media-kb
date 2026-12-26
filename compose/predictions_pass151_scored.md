@@ -22,7 +22,7 @@ mid-pass. Every file this pass writes is dated **2026-12-26**, the day of the cl
 | `151-P3` | ≥ 3 of the v1-clean policies fire; ≥ 1 cites an uncatalogued instrument | ⛔ **UNSCORED** |
 | `151-P4` | the UK date becomes reachable by the **same** assertion shape | 🔴 **REFUTED (in its premise)** |
 | `151-P5` | `GB 45438` is reachable as **TEXT**, not only as restatement | 🥇🥇🥇 **HIT** |
-| `151-P6` | this pass's own instrument breaks in the hand | 🥇 **HIT (seven defects)** |
+| `151-P6` | this pass's own instrument breaks in the hand | 🥇 **HIT (eight defects)** |
 | `151-P7` | no region's instrument has moved to the carriage layer | 🔴 **REFUTED** |
 | `151-P8` | all four regions return a dated instrument; ≥ 1 is not a restatement | 🥇 **HIT** |
 
@@ -113,11 +113,14 @@ the official PDF, carrying the national-standard masthead (`ICS 35.030`, `CCS L 
 standard's own **normative formula** — `"GB 45438" "本文件规定了"` ("this document specifies"). Searching
 for what a standard *says about itself* finds the standard; searching for its number finds its users.
 
-## `151-P6` — HIT, seven defects
+## `151-P6` — HIT, eight defects
 
 Enumerated with their controls in `compose/code/p151-diagnostic-gate/README.md`. Two were
 inversions: one would have published "there is no rejection at all", one nearly published a
-third party's correct parser as broken. **Eleventh consecutive pass.**
+third party's correct parser as broken. The eighth landed last, in the quality gate itself —
+`orphan_check.py` flagged the header row of every well-formed table, **three false positives, the
+same count pass 150's detector produced for a different reason**. After the look-ahead fix:
+**16,470 rows analysed, 0 orphans, 0 placeholders.** **Eleventh consecutive pass.**
 
 ## `151-P7` — REFUTED
 

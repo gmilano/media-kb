@@ -8235,3 +8235,38 @@ Multi-Services, Pinterest, Pornhub, Reddit, Roblox, SHEIN, Snapchat, Stripchat, 
 WhatsApp Channels, Wikipedia, X, XNXX, XVideos, YouTube, Zalando`. Only **five** of those 30 appear
 as harmonised filers in the corpus, which is the gap between *designated* and *collected*, and it
 is a gap in the corpus, not in the designation.
+
+---
+
+## Pass 161 (2026-12-26) — the platform layer, licences READ rather than badged
+
+The M&E equivalents of Odoo/OpenMRS/Moodle: real running systems a studio can stand up and put an
+agentic layer on. **Every licence below was read as bytes this pass, not taken from a badge or a
+roundup**, and the conditions between grant and disclaimer were counted.
+
+| Platform | Repo | Licence (read, bytes) | Stars | Push | Can Globant ship it? |
+|---|---|---|---|---|---|
+| **Nebula** — MAM + broadcast automation | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** (35,141 B) | 333 | 2026-12-18 | 🟡 **Deploy and integrate, do not embed.** The closest open MAM to a broadcast chain; copyleft forces the agent layer to sit *beside* it over the API, not inside it |
+| **Firefly** — Nebula desktop client | [nebulabroadcast/firefly](https://github.com/nebulabroadcast/firefly) | **GPL-3.0** | 28 | 2026-12-02 | 🟡 Same constraint; useful as a reference client |
+| **MediaCMS** — video CMS / portal | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** (33,902 B) | 5,220 | 2026-12-24 | 🔴 **AGPL — network copyleft.** Serving it to users triggers the source obligation. Highest-star open video platform and the one most often mis-sold as a product base |
+| **OBPlayer** — community radio/TV playout | [openbroadcaster/obplayer](https://github.com/openbroadcaster/obplayer) | **AGPL-3.0** (34,521 B, `COPYING`) | 144 | 2026-09-23 | 🔴 AGPL |
+| **PlayoutAutomation** — TV playout | [jaskie/PlayoutAutomation](https://github.com/jaskie/PlayoutAutomation) | **GPL-2.0** (18,047 B) | 225 | 2026-12-05 | 🟡 GPL-2.0 |
+| **ComfyUI control plane** — agent handle on a render graph | [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | **MIT** (1,087 B, **cond=1**) | 1,042 | 2026-12-26 | 🟢 **Yes.** MCP server + sidebar; fork, rebrand, ship |
+
+### 📌 The structural finding, now measured four passes running
+
+**Every system of record in M&E open source is copyleft, and every agent-layer component is
+permissive.** Six platform rows above: five GPL/AGPL, one MIT — and the one MIT row is not a
+platform at all, it is the *control plane over* a platform.
+
+**That is the engagement shape, and it is not a compromise — it is the architecture the licences
+force.** A studio does not fork MediaCMS or Nebula; it **deploys them unmodified** and sells the
+permissive agent layer that drives them over their APIs. The copyleft obligation attaches to the
+thing you did not modify, and the thing you bill for stays yours. `Pattern 471`.
+
+### 🔴 `158-R1` honoured, and reproduced
+
+A probe for `alchemy-studio/x` returned **HTTP 422 "the listed users and repositories cannot be
+searched either because the resources do not exist **or you do not have permission to view them**"**.
+That is the documented 422 ambiguity, verbatim from the API itself, and it is **not** evidence of
+non-existence. No row was written from it.

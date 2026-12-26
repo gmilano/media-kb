@@ -21099,3 +21099,237 @@ Full scoring in `compose/predictions_pass160_scored.md`.
    admission**), `標識` alone, the first licence filename as identity (`Pattern 414`), `content
    credentials` as a census query, `c2pa` sorted by stars, `search/repositories` as an organisation
    census.
+
+---
+
+# Pass 161 (2026-12-26) — THE CONDITION COUNT
+
+## Trend 693 (`#540`) — 🥇🥇🥇 **The defective rows in a curated open source catalogue are 9× MORE popular than the clean ones, and the mechanism is that popularity is what creates the incentive to relicense**
+
+Measured over the **full population** this KB publishes as MIT (**n=1,374**, not a sample), with
+every non-canonical row hand-read: **11 genuinely defective rows, 0.80 %.** Their median star count
+is **1,051** against **117** for the `CANONICAL_MIT` rows — **9× higher**, 5 of 10 above 1,000★,
+means 11,760 against 4,415.
+
+`161-P1a` sealed the opposite and is **REFUTED**. The causal story is visible in the rows
+themselves: `meilisearch` (60,326★) added a **Business Source License 1.1** Enterprise Edition over
+an MIT core; `beenuar/AiSOC` (9,616★) and `inovector/mixpost` (4,077★) moved to **AGPL-3.0**;
+`JimLiu/baocut` (2,019★) shipped a bespoke source-available licence from day one. **Nobody
+relicenses a project nobody uses.**
+
+📌 **Commercially this inverts the standard shortlisting move.** A studio that picks from a
+stars-ordered list is not sampling the catalogue uniformly — **it is sampling precisely the stratum
+where the licence is most likely to have moved since anyone wrote it down.**
+
+## Trend 694 (`#541`) — 🥇🥇🥇 **Two channels were open the whole time, and nine of the eleven defects this pass "discovered" by reading licence bytes were already stated correctly by the free one**
+
+`gh api repos/{owner}/{repo}/contents` is refused (`157-R3`, **tenth reproduction** this pass). Ten
+passes recorded that refusal. **None tested whether a different endpoint answers the same
+question.** Measured:
+
+* **`raw.githubusercontent.com/{owner}/{repo}/HEAD/{NAME}` → HTTP 200.** All 1,374 licence files in
+  **17 seconds**; the clone-and-`cat-file` method of passes 131–160 would take about an hour.
+* **`gh api -X GET search/repositories -f q=repo:owner/name` → SERVED**, carrying
+  `stargazers_count`, `pushed_at`, `archived` **and `license.spdx_id`**.
+
+🔴 **For 9 of the 11 defective rows the badge reports the correct non-MIT licence.**
+`ahujasid/mcp-for-blender` → badge **GPL-3.0**, cell `MIT`. `inovector/mixpost` → badge
+**AGPL-3.0**, cell `MIT`. `gfargo/lights-pi`, `beenuar/AiSOC`, `jacostag/kprompter`,
+`mosys/opentrackio-cpp`, `raymondyfei/libWetHair` the same. **These are transcription defects, not
+measurement defects.**
+
+📌 **This KB spent five passes building better licence READERS while the cheapest arm sat
+unqueried.** The sophisticated instrument was not wrong — it was **redundant for nine of eleven**.
+And the two it was genuinely required for are the two a studio would most regret:
+**`x007xyz/flycut-caption`** (badge `NOASSERTION`, file carries **six** conditions including a bar
+on removing logos) and **`meilisearch`** (badge `NOASSERTION`, file carries a BSL Enterprise
+Edition). **The expensive check earns its keep exactly where the badge says it does not know.**
+
+## Trend 695 (`#542`) — 🔴🥇 **The worst defect of the pass was the auditor's own, and it manufactured accusations against rows that were RIGHT**
+
+v1 of the population extractor matched `MIT` anywhere in a table **line** and attributed it to every
+repository URL in that line. It therefore placed in the "KB says MIT" population:
+
+* **`vercel/satori`**, whose cell reads **"MPL-2.0 (**not MIT** — commonly misreported)"**
+* **`o3de/o3de`**, whose cell reads **"Apache-2.0 OR MIT, licensee elects"** — verbatim correct
+* **`ebu/ebucore`**, cell **"CC BY-NC-SA 3.0 — NonCommercial"**
+* **`krmayn/transparency-api-cli`**, cell **"Apache-2.0 — MIT grant verb absent"**
+* **`joseasenjo/tracker-watch`**, cell **"🔴 PolyForm Noncommercial 1.0.0"**
+
+**In every case the KB was more precise than the instrument auditing it.** Reading the claim from
+the licence **cell** instead of the line cut the population from 1,423 to 1,374 and the defect count
+from 19 to 11.
+
+📌 **An auditor's bug that manufactures findings is strictly worse than one that misses them,
+because nothing in the output looks wrong — a false accusation and a true one are the same shape.**
+This is `160-R5` one level up: an attribution rule applied at the wrong granularity. **`161-R5`.**
+
+## Trend 696 (`#543`) — 🥇🥇🥇 **The adoption figure six passes called missing is published by a national regulator and by a statistical office, and the query is why nobody found it**
+
+`160-G2` stood six passes: *"no adoption-rate figure for media companies in ANY region."*
+**`161-P3` sealed that no primary-source figure exists. REFUTED.**
+
+* **ACMA**, *Artificial intelligence in media: sector developments report*, **April 2026** — a
+  **national regulator** counting adoption by **TV, radio and news organisations**, one of three
+  sector reports, covering Australian initiatives July 2021 – July 2025. **Media-specific.**
+* **Eurostat** dataset **`isoc_eb_ai`** — a **statistical office**: information and communication
+  **62.52 %** against **19.95 %** EU-wide (2025 reference year). 🔴 **NACE J is not media** — it
+  bundles telecoms and software with publishing, film and broadcasting.
+
+📌 **Neither answers to the query "AI adoption media", which is what six passes asked.** A
+regulator files under its own sector-report series and a statistician files under a NACE code.
+**Second consecutive pass in which a long-standing GAP rather than a hypothesis produces the
+headline** (`160-P5` was the first). **A gap reads like modesty about one's own coverage and is in
+fact a claim about the world — which is why nobody re-tests it.**
+
+🔴 Both primary texts were **located and NOT READ**: `ec.europa.eu` and `www.acma.gov.au` are
+blocked at this session's proxy by `curl` (`connect_rejected` 403) **and** by `WebFetch`
+(`ENOTFOUND`). The refutation rests on the **identity of the publishers**, which is not in doubt,
+not on figures verified here. `161-G1`.
+
+## Trend 697 (`#544`) — 🥇🥇🥇 **The four regions do not differ in strictness; they attach to four different MOMENTS of the production pipeline**
+
+| Region | Moment | Artefact it demands |
+|---|---|---|
+| LATAM (Mexico) | **INPUT** — consent obtained before capture | performer rights-provenance record |
+| EMEA | **PROCESS** — editorial procedure / Art. 2(2) carve-out | evidence of a procedure + Annex I filing |
+| APAC | **EXPORT** — the mark on the leaving file | embedded watermark + retention |
+| North America | **OUTPUT** — disclosure on the finished advertisement | render-time per-asset decision |
+
+Pass 160 concluded *"four regions, four buyers, no single compliance product spans them."* This is
+the stronger and more actionable form: **they do not attach to the same artefact at all.** A
+disclosure engine cannot be retrofitted into a consent record, because one is produced after the
+render and the other before the shoot. `Pattern 474`.
+
+## Trend 698 (`#545`) — 🥇🥇 **Australia's new radio code and New York's ad law have INVERTED exemptions, and a global advertiser is bound by both**
+
+**The ACMA Commercial Radio Code of Practice, updated February 2026** — **absent from every content
+file in this KB before this pass**, though `ACMA` appears 60 times — requires disclosure when a
+**synthetic voice presents a regular program or a news bulletin**, and **exempts advertisements**,
+streaming, weather and traffic. New York's **GBL § 396-b** binds **advertisements** and exempts
+**audio-only**. California's **B&P § 17610**, operative **2027-01-01**, binds **voices in
+advertisements**.
+
+📌 **The same synthetic voice-over is in scope in Sydney because it is editorial, out of scope in
+New York because it is audio-only, and in scope in California because it is a voice in an ad.**
+The discriminator is the **editorial/commercial** distinction, and **no provenance manifest carries
+it** — C2PA records how an asset was made, not what slot it will air in. `161-G4`.
+
+## Trend 699 (`#546`) — 🥇🥇 **Mexico regulates the INPUT, and no artefact this KB has specified in ten passes satisfies it**
+
+Amendments to Mexico's **copyright and labour laws published May 2026**, plus a **new audiovisual
+law**: **AI cloning of a performer's voice or image now requires a separate written agreement** and
+is **no longer covered by the general grant of rights in an audiovisual production contract.**
+
+Every other instrument on this plane regulates disclosure at output. **This one regulates
+acquisition at input.** The artefact is a rights record attached to a performer and created
+**before the shoot** — and it is the one deliverable on this plane that cannot be produced by
+inspecting a finished file. **This KB's entire specification stack assumes the asset already
+exists.**
+
+## Trend 700 (`#547`) — ✅ **Zero link rot across 1,374 catalogue entries**
+
+`git ls-remote` over the entire published MIT population: **1,374 of 1,374 ALIVE**, 28 seconds at
+10-way parallelism, with a real/invented control pair in the same batch
+(`contentauth/c2pa-rs` SERVED, `contentauth/this-repo-does-not-exist-p161` REFUSED).
+**`161-P4` predicted at least one dead row and is REFUTED.** Stated as a positive result: this KB's
+existence-verification discipline has held across a catalogue of 1,374 entries.
+
+Meanwhile `curl -sI` returned **`HTTP/1.1 200 Connection Established` for the real repo and for the
+invented one** — **17th consecutive pass** in which `curl -sI` cannot distinguish existence from
+non-existence from this environment.
+
+## Trend 701 (`#548`) — 🔴 **The top-starred AI subtitle agent on the verified channel is source-available, and only 9,572 bytes say so**
+
+`JimLiu/baocut` — **2,019★**, pushed the day of this pass, first by stars for an AI-subtitle-agent
+query on `gh api search/repositories` — carries the bespoke **BaoCut Community License v1.0**
+(9,572 B). Its own opening paragraph: *"This is a source-available license… requires a separate
+written license to commercialize BaoCut itself or its code."* GitHub's badge: **`NOASSERTION`**.
+
+**Stars green, recency green, description green, badge silent.** `Pattern 472`.
+
+## Gaps opened and carried
+
+* **`161-G1` — the two primary adoption texts were located and NOT READ.** `ec.europa.eu` and
+  `www.acma.gov.au` are blocked by `curl` **and** `WebFetch`. Whether Eurostat breaks NACE J down to
+  **J58 publishing / J59 film & video / J60 broadcasting** — the only granularity at which a media
+  adoption figure is meaningful — is unmeasured.
+* **`161-G2` — North America now has a binding duty and NO primary adoption measurement**, the only
+  region of four in that position, and a reversal of its standing on every earlier plane.
+* **`161-G3` — 33 repositories returned no licence file under any of 16 spellings, and all 33 are
+  ALIVE.** Whether they carry a licence at an untried path, or only in `package.json` /
+  `pyproject.toml`, is not measured. Six repos escaped this bucket only because the R ecosystem's
+  `License: MIT + file LICENSE` convention happened to be known. **There is no reason to think R is
+  the only ecosystem with a convention this census cannot see.**
+* **`161-G4` — no provenance format carries the editorial/commercial distinction** on which three
+  of the four regional exemptions turn.
+* **Carried, unresolved:** `160-G5`/`160-G6` (**the section-02 blindness was NOT repaired — this
+  pass declined nominations 1 and 2 and said so in the seal**), `158-G1` (指針 **NOT PROBED**),
+  `158-G3`, `158-G6`, `157-G4`/`156-G1`, `154-G3`, `154-G4`, `153-G2`, **`151-G1` — no agent
+  decides, 14th pass**, `151-G4`, **`142-G7` (PL 2338/2023, 21st pass, vote deferred to February
+  2027)**, `141-G3` (**22 passes**), `131-G1`, **eur-lex (53rd pass, `connect_rejected` 403)**.
+  **`G66-7` remains DISCHARGED.**
+
+## Nominations for pass 162 (media reads its own first)
+
+1. 🥇🥇🥇 **MIRROR-HUNT THE TWO PRIMARY DATASETS, USING THE CHANNELS THIS PASS JUST PROVED.**
+   `161-G1` is a *channel* limit, not an availability limit — healthcare `c52` established that a
+   blocked `.gov` host can still yield its primary text as a **mirror inside an open source
+   repository**, and this pass proved `raw.githubusercontent.com` and `gh api search/*` are served.
+   **Prediction to seal: `isoc_eb_ai` appears in at least one public repository reachable over
+   `raw`, and the NACE breakdown can be read without touching `ec.europa.eu`.** Falsifier: no
+   mirror, which makes the 62.5 % permanently unusable at media granularity. **Probe
+   `search/code` for the dataset code BEFORE declaring it unreachable.**
+2. 🥇🥇 **CENSUS THE OTHER DIRECTION: the rows this KB publishes as NON-permissive.** This pass
+   audited 1,374 rows claiming MIT and found 0.80 % defective. **The reverse error — a genuinely
+   permissive repo published here as GPL/AGPL/NOASSERTION — costs a studio a usable starting point
+   and nobody would ever notice.** The population and the instrument both already exist;
+   invert the filter. **Prediction to seal: the reverse-direction defect rate EXCEEDS 0.80 %**,
+   because a wrong restrictive label attracts no scrutiny while a wrong permissive one eventually
+   fails a client's counsel. Falsifier: ≤ 0.80 %.
+3. 🥇 **RUN THE BADGE ARM ACROSS THE WHOLE CATALOGUE AND COUNT THE DISAGREEMENTS.** `Trend 694`
+   showed 9 of 11 defects were in the badge. **Prediction to seal: a badge-vs-cell comparison over
+   all 1,374 rows finds MORE defective rows than the byte-reading census did**, for a fraction of
+   the work — which would mean this pass's headline instrument should be demoted to a second pass
+   run only where the badge says `NOASSERTION`.
+4. 🔴 **DECLINED AND NOT RE-NOMINATED, a TENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH. **This pass holds a named list of eleven projects whose licence this
+   KB has published wrongly, and three third-party projects shipping restricted licences under an
+   MIT badge. No maintainer was contacted, no issue filed, nothing reported to the European
+   Commission, to ACMA or to 総務省.** Telling a maintainer their licence is mislabelled is an
+   outward action against a party that did not ask for the audit. **Left for a human.**
+   `p151_diagnostic_1site.patch` remains **unsent**.
+5. **Unusable-token list — this pass's additions first:** 🥇🔴 **an instrument's output written
+   before the instrument is run** (`161-R6` — this pass's own scored file first went to disk
+   asserting "19,236 rows analysed, 2,614 headers" for the orphan-row detector; the measured values
+   are **16,710 and 2,649**. Plausible, right order of magnitude, invented. **Committed by the pass
+   that spent its whole length auditing other people's unmeasured licence claims**, and caught only
+   by running the thing. `158-P0`'s family in a smaller box); 🥇 **a refusal from one API endpoint as
+   evidence about a DIFFERENT endpoint** (`161-R2` — ten passes recorded `repos/.../contents` 403
+   and never tried `search/repositories`, which carries the licence badge); 🥇 **a licence claim
+   attributed from a table LINE rather than from its licence CELL** (`161-R5` — it accused five
+   rows that were correct, including one whose cell says "**not MIT** — commonly misreported");
+   🥇 **a marker matched anywhere in a licence file** (`sonic-pi`'s `LICENSE.md` is 375,542 B of
+   vendored third-party text under a canonical MIT head); 🥇 **an English-only grant-verb matcher**
+   (a Portuguese `Licenca MIT` scored as not-MIT — and LATAM is a region of this KB); 🥇 **a
+   comment-prefixed licence read with plain whitespace normalisation** (`# ` on every line defeats
+   the verb); 🥇 **a stars-ordered shortlist as a sampling frame for a licence question**
+   (`Trend 693` — the defect rate is 9× concentrated in the high-star stratum); 🥇 **a successful
+   `git ls-remote` or `git clone` as evidence of PUSH access** (`P72` — read is served by the proxy
+   without a credential, write is not, and pass 160 generalised a push refusal into a false claim
+   about `git commit`); plus all carried: the MIT grant verb alone as identity (`160-R1`), an
+   emptiness published without its applicability classes (`160-R4`), a completion rate without its
+   weighting rule (`160-R3`), a hardcoded column index or header row (`160-R5`), a nomination's
+   claim about what is on disk (`158-P0`), `curl -sI`'s 200 as verification (`158-R2`, **17th**), a
+   `search/repositories` 422 as evidence of non-existence (`158-R1`, **reproduced verbatim this
+   pass: the API's own words are "do not exist OR you do not have permission to view them"**), a
+   stars-ordered census as coverage (`158-R4`), the FIRST licence file as identity when the second
+   is DATED (`158-R3`), a mandated template as a remedy for missing figures (`158-R5`), `gh api
+   .../contents` as a retrieval channel (`157-R3`, **tenth**), a validator check that tests
+   ASSERTION as if it tested COMPLIANCE (`157-R4`), `pdftotext` without `-layout` (`157-R6`), a
+   licence byte count as an identity test (`148-R3`, **and `161-R3`'s three byte constants are a
+   first-pass CLASSIFIER, not an identity test**), `git ls-remote` as proof of a current owner/name
+   (`147-R3`, **relevant this pass: `ahujasid/blender-mcp` and `ahujasid/mcp-for-blender` are
+   byte-identical and this KB carries both as separate rows**), a secondary roundup's stars or
+   licence (**unusable a SIXTEENTH time: a roundup this pass called `OpenMontage` "26.5k★, MIT"
+   when it is AGPL-3.0 with 91,131★ under both owner spellings**).

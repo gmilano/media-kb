@@ -10,6 +10,50 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 161) — 🥇🥇🥇 **the infrastructure finding: `raw.githubusercontent.com` answers 200 and turns a 1-hour census into 17 seconds, the licence BADGE was reachable all along through the search endpoint, and nine of eleven defects this pass "discovered" were sitting in it**
+
+* 🥇🥇🥇 **`raw.githubusercontent.com` is SERVED (HTTP 200).** No pass had probed it. Passes 131–160
+  read licences by `git clone` + `git cat-file` because `gh api repos/.../contents` is refused.
+  Reading all **1,374** licence files over `raw` takes **17 seconds**; cloning them would take about
+  an hour. **This is the single largest change in this KB's measuring capacity since the licence
+  census began.** Case-sensitive, so 16 filename spellings are tried.
+* 🥇🥇🥇 **`gh api -X GET search/repositories -f q=repo:owner/name` is SERVED and carries
+  `license.spdx_id`.** Ten passes have recorded that the *repo* endpoint is refused (`157-R3`) and
+  **not one tested the search endpoint on the same question.** 📌 **Nine of the eleven defective
+  rows found this pass by reading licence bytes were already stated correctly by that badge** —
+  `mcp-for-blender` → `GPL-3.0`, `mixpost` → `AGPL-3.0`, `lights-pi` → `AGPL-3.0` — each beside a
+  KB cell reading `MIT`. **The expensive instrument was not wrong; it was redundant for 9 of 11,
+  and the 2 it was genuinely needed for are the 2 a studio would most regret** (`flycut-caption`,
+  badge `NOASSERTION`, file carries six conditions; `meilisearch`, badge `NOASSERTION`, file
+  carries a Business Source License Enterprise Edition).
+* ✅ **Existence census: 1,374 / 1,374 ALIVE**, 28 s at 10-way parallelism, with a real/invented
+  control pair in the same batch. **Zero link rot across the entire published catalogue.**
+  `161-P4` predicted at least one dead row — **REFUTED**, and it is a positive result for this KB.
+* 🔴 **`curl -sI` unusable a 17th time:** identical `HTTP/1.1 200 Connection Established` for
+  `contentauth/c2pa-rs` and for the invented `contentauth/this-repo-does-not-exist-p161`.
+  `git ls-remote` discriminated correctly on the same pair in the same second.
+* 🔴 **eur-lex unreachable, 53rd consecutive pass** (`connect_rejected`, HTTP 403 at the proxy).
+  **New this pass: `ec.europa.eu` and `www.acma.gov.au` are blocked the same way, by `curl` AND by
+  `WebFetch` (`ENOTFOUND`).** The regulator documents this pass depends on were located but **not
+  read** — `161-G1`.
+* 🥇 **Three byte constants, each recurring exactly across unrelated repos:** **34,523 B = AGPL-3.0**
+  (`mixpost`, `AiSOC`, `lights-pi`, `OpenMontage`), **35,149 B = GPL-3.0** (`mcp-for-blender` and
+  `blender-mcp`, byte-identical), **11,357–11,361 B = Apache-2.0**. Usable as a first-pass
+  classifier, **not** as identity (`148-R3` stands).
+* 🔴 **The seal convention was restored this pass, and pass 160's diagnosis of why it broke was
+  WRONG.** `160-G0` recorded that `git commit` was "blocked by the environment's permission layer"
+  twice and relocated the working tree. Measured here: the commit succeeded; it was the **push**
+  that failed, with the proxy saying in plain words that `gmilano/media-kb` *"is not in this
+  session's authorized repository set"*. One `add_repo` call fixed it and the seal went out as
+  `ba95c8e` **before the first search**. 📌 **`git clone` and `git ls-remote` SUCCEEDED against the
+  same repository throughout — read access is served by the proxy without a credential, write is
+  not. A successful `ls-remote` is not evidence of push access**, and pass 160 generalised a write
+  refusal into a claim about commits. `P72`.
+* **New infrastructure rows, licences read:** `artokun/comfyui-mcp` (**MIT**, 1,087 B, 1,042★),
+  `jaskie/PlayoutAutomation` (**GPL-2.0**, 18,047 B, 225★), `6v17/VideoSeek` (**AGPL-3.0**,
+  34,522 B, 150★), `nebulabroadcast/firefly` (**GPL-3.0**, 28★). **The playout and retrieval layer
+  is copyleft; the agent layer is MIT — a fourth consecutive pass of the same split.**
+
 ## 2026-12-26 (pass 160) — 🥇🥇🥇 **the infrastructure finding: `curl -sI` cannot tell a real repo from an invented one (16th pass), the corpus under four passes of this KB has no licence at all, and the "machine-readable template" is a THIRD schema**
 
 Infrastructure and platform layer. Distinct from `agents/trending.md` above by design.

@@ -23067,3 +23067,139 @@ gap, not a recommendation** (`160-G2` neighbours it).
 
 📌 **Sell the adapter, not the core.** The core is free and verified; the four adapters are where the
 duty — and the fee — actually sits.
+
+---
+
+## P72 — The channel law, fourth revision: read access is not write access, and a refusal from one endpoint says nothing about another
+
+Measured in pass 161, correcting a pass-160 diagnosis that was wrong in a way worth preserving.
+
+| operation | verdict | note |
+|---|---|---|
+| `git clone` / `git ls-remote` **any public repo** | ✅ **SERVED** | the proxy serves reads with no credential, including `gmilano/media-kb` before it was attached |
+| `git push` to an **unattached** repo | 🔴 **403** | *"gmilano/media-kb is not in this session's authorized repository set"* |
+| `git push` after **`add_repo` with `access:"push"`** | ✅ **SERVED** | `616e468..ba95c8e` |
+| `gh api repos/{o}/{r}/contents/...` | 🔴 **403** | `157-R3`, **tenth reproduction** |
+| **`gh api -X GET search/repositories -f q=repo:{o}/{r}`** | ✅ **SERVED** | returns stars, `pushed_at`, `archived` **and `license.spdx_id`** |
+| **`raw.githubusercontent.com/{o}/{r}/HEAD/{FILE}`** | ✅ **200** | **case-sensitive**; 1,374 licence files in 17 s |
+| `curl -sI https://github.com/...` | 🔴 **unusable, 17th pass** | identical `200 Connection Established` for a real and an invented repo |
+| `curl` / `WebFetch` → `eur-lex.europa.eu`, `ec.europa.eu`, `www.acma.gov.au` | 🔴 **blocked** | `connect_rejected` 403 / `ENOTFOUND` |
+| `WebSearch` | ✅ served | the only route to those documents, and it returns summaries, not text |
+
+📌 **Two laws, both earned by being got wrong first.**
+
+1. **A successful read is not evidence of write access.** Pass 160 recorded (`160-G0`) that `git
+   commit` was *"blocked by the environment's permission layer"*, twice, and relocated its working
+   tree in response. Measured here: **the commit succeeded; the push failed**, and the proxy said
+   exactly why in one sentence. One `add_repo` call fixed it and the seal went out before the first
+   search, restoring a convention held since pass 98. **The whole episode cost pass 160 its seal
+   proof on a misread error message.**
+2. **A refusal from one endpoint says nothing about another.** Ten passes recorded that
+   `gh api repos/.../contents` is refused. **Not one tested `search/repositories`**, which is served
+   and carries the licence badge — the single cheapest licence signal available, and the one that
+   would have caught **nine of the eleven** defective rows found this pass by reading bytes.
+
+## Pattern 471 — Deploy the copyleft platform unmodified; sell the permissive agent layer beside it
+
+**The licence structure of M&E open source dictates the engagement shape, and it is not a
+compromise.** Measured across six platform rows this pass: **five GPL/AGPL, one MIT — and the MIT
+one is not a platform, it is a control plane over one.**
+
+```
+  [ MediaCMS AGPL-3.0 | Nebula GPL-3.0 | OBPlayer AGPL-3.0 | PlayoutAutomation GPL-2.0 ]
+                      deployed UNMODIFIED, reached only over its API
+                                       ▲
+                                  HTTP / MCP
+                                       │
+  [ artokun/comfyui-mcp  MIT 1,087 B cond=1 ]  ← the control plane you fork and rebrand
+  [ contentauth/c2pa-rs  MIT OR Apache-2.0   ]  ← provenance core
+  [ johnou/dsa-transparency-report-generator MIT 1,066 B ] ← the EU filing limb
+```
+
+**Wiring.** Stand up **`nebulabroadcast/nebula`** (GPL-3.0, 35,141 B, 333★) as the MAM of record and
+never patch it. Drive it from **`artokun/comfyui-mcp`** (MIT, 1,087 B, 1,042★), which exposes an
+existing ComfyUI render graph as MCP tools — so the agent layer talks to *both* the MAM and the
+renderer over wire protocols. Sign every export with **`contentauth/c2pa-rs`** (MIT **OR**
+Apache-2.0, both limbs read). File with **`johnou/dsa-transparency-report-generator`** (MIT).
+
+📌 **The copyleft obligation attaches to the component you did not modify; the billable layer stays
+permissive.** Fork the MAM and the AGPL reaches your whole product. Leave it alone and it reaches
+nothing. **A fourth consecutive pass has measured this same split, and it is the most reusable
+structural fact in this KB.**
+
+## Pattern 472 — The four-arm licence gate (badge FIRST, bytes only where the badge abstains)
+
+`Trend 694` demoted this KB's own instrument: 9 of 11 defects were already in the free arm. The
+correct order is cheapest-first, and the expensive arm runs **only** where the cheap one abstains.
+
+```bash
+# ARM 1 (free, ~0.1 s/repo): the badge. Catches copyleft-published-as-MIT outright.
+gh api -X GET search/repositories -f q="repo:$OWNER/$REPO" \
+  --jq '.items[0] | "\(.license.spdx_id // "NONE")\t\(.stargazers_count)\t\(.pushed_at[0:10])"'
+
+# ARM 2 (~0.01 s/repo): existence. curl -sI CANNOT do this (17 passes).
+git ls-remote "https://github.com/$OWNER/$REPO" HEAD >/dev/null 2>&1 && echo ALIVE || echo GONE
+
+# ARM 3 — ONLY when ARM 1 returned NOASSERTION/NONE, or disagrees with your record.
+#   Read the bytes. raw is CASE-SENSITIVE: try 16 spellings.
+curl -s "https://raw.githubusercontent.com/$OWNER/$REPO/HEAD/LICENSE"
+
+# ARM 4 — the condition count, on ARM 3's output. Normalise comment prefixes FIRST.
+sed -E 's/^[[:space:]]*(#+|\/\/+|\*+)[[:space:]]?//' LICENSE | tr -s '[:space:]' ' ' \
+  | grep -c 'to deal in the Software without restriction'    # grant verb
+# then count sentences between "subject to the following condition(s)" and
+# "THE SOFTWARE IS PROVIDED".  canonical MIT == exactly 1.  Anything else: READ IT.
+```
+
+**The five states, never two** (`157-R?` forbids a PRESENT/ABSENT verdict): `CANONICAL_MIT`,
+`EXTRA_CONDITION`, `RIDER_RESTRICTED`, `MIT_0_NO_CONDITION`, `NOT_MIT_GRANT` — plus
+`NO_LICENCE_FILE_FOUND`, which is **not** a licence verdict and must never be collapsed into one.
+
+🔴 **Four traps this gate has already fallen into, each costing a wrong answer:**
+the anchor must accept **`condition` singular** (Commons Clause writes it that way);
+markers count **only inside the grant→disclaimer span** (`sonic-pi`'s `LICENSE.md` is 375,542 B of
+vendored third-party text under a canonical MIT head);
+**`MIT-0`** has the grant verb and no conditions clause **by design**;
+and the verb matcher is **English-only** — a Portuguese `Licenca MIT` scores as not-MIT, which
+matters because LATAM is a region of this KB.
+
+## Pattern 473 — Never shortlist a licence question from a stars-ordered list
+
+Measured, n=1,374: the defect rate in the **high-star stratum is 9× the catalogue median**
+(1,051★ median among defective rows against 117★ among canonical ones). The mechanism is causal,
+not statistical: **relicensing is something that happens to projects that succeed.**
+
+**Recipe.** Build the shortlist on **licence state first, recency second, stars last**:
+
+```bash
+gh api -X GET search/repositories \
+  -f q="$TOPIC license:mit license:apache-2.0 pushed:>$(date -d '6 months ago' +%Y-%m-%d) stars:>20" \
+  -f sort=updated -f per_page=50 \
+  --jq '.items[] | [.full_name, .license.spdx_id, .stargazers_count, .pushed_at[0:10]] | @tsv'
+```
+Then run **Pattern 472** over the result and **discard every row whose badge and bytes disagree**
+before anyone sees a shortlist. 📌 **`JimLiu/baocut` (2,019★, pushed today, `NOASSERTION`, bespoke
+source-available) is what a stars-ordered shortlist puts at the top.**
+
+## Pattern 474 — Four regions, four MOMENTS: build four artefacts against one asset spine
+
+Supersedes `Pattern 470` ("four regions, four buyers"). The regions do not differ in strictness —
+**they attach to four different moments of the pipeline**, so one product cannot span them.
+
+| Moment | Region & instrument | Artefact | Permissive component |
+|---|---|---|---|
+| **INPUT** — before the shoot | **LATAM**: Mexico copyright + labour amendments (May 2026) + new audiovisual law — **AI cloning of a performer's voice/image needs a SEPARATE WRITTEN AGREEMENT** | **performer rights-provenance record**, keyed to the performer, created pre-capture | 🔴 **none — this is the gap**, and no file-inspection tool can produce it |
+| **PROCESS** — in the newsroom | **EMEA**: AI Act Art. 50 + Code of Practice; **EMFA Art. 2(2) carve-out** | evidence of an **editorial procedure** + Annex I filing | `afkzonagroup/rationale` (Apache-2.0), `johnou/dsa-transparency-report-generator` (MIT) |
+| **EXPORT** — on the leaving file | **APAC**: China measures (in force 2025-09-01, three platforms penalised); Korea AI Basic Act (2026-01-22); **ACMA Commercial Radio Code (Feb 2026)** | embedded watermark + machine-readable metadata + retention | `contentauth/c2pa-rs` (MIT **OR** Apache-2.0) |
+| **OUTPUT** — on the finished ad | **North America**: NY **GBL § 396-b** (in force 2026-06-09); CA **B&P § 17610** (**operative 2027-01-01, covers VOICES**) | render-time per-asset disclosure decision | `c2pa-rs` + a render-time policy hook |
+
+**Composition.** One asset spine — `c2pa-rs` signing at export — with **four adapters**, and the
+adapters are the billable work. 🔴 **Two of them cannot be built from anything open source today:**
+the Mexican consent record (there is no permissive repo that models performer consent pre-capture)
+and the **editorial/commercial discriminator** that three of the four regional exemptions turn on
+(`161-G4` — C2PA records how an asset was made, not which slot it will air in).
+
+⏰ **The nearest deadline is California, 2027-01-01 — six days from this pass** — and it is the only
+one of the four that covers **synthetic voices**, which New York's law expressly excludes.
+
+📌 **Sell the adapter, not the spine — and quote the two that need new build as new build.**

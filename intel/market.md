@@ -33039,3 +33039,185 @@ deadline) from the EU's annual filing. **Do not sell an EU compliance workbook i
    **platforms**, APAC's bind **exporters of assets**, and LATAM's bind **electoral
    advertising** — four regions, four different buyers, and **no single compliance product spans
    them.**
+
+---
+
+## Opportunities by region — pass 161 (2026-12-26): the ADOPTION plane, **the first plane in this KB where the figure six passes called missing turns out to be published by a regulator and a statistical office, and where the region holding it is the one this KB had placed last**
+
+`160-G2` has stood for six passes: *"no adoption-rate figure was found for media companies in ANY
+region."* Nomination 3 asked this pass to close it and **sealed `161-P3`: no public, per-region
+adoption figure for AI in M&E exists from a primary source — only vendor surveys.**
+
+🔴 **`161-P3` is REFUTED.** Two primary publishers were located, and **neither is a vendor**:
+
+| source | kind | what it publishes | media-specific? |
+|---|---|---|---|
+| **ACMA** — *Artificial intelligence in media: sector developments report*, **April 2026** | **national regulator** | adoption by **TV, radio and news organisations**, Australian initiatives July 2021 – July 2025, one of three sector reports (media / telecommunications / interactive gambling) | ✅ **yes — the duty-holder's own regulator counting its own sector** |
+| **Eurostat** — *Use of AI in enterprises*, dataset **`isoc_eb_ai`** | **statistical office** | enterprises using AI by NACE sector: **information and communication 62.52 %** against an EU-wide **19.95 %** (2025 reference year) | 🟡 **no — NACE J bundles telecom and software with publishing, film and broadcasting** |
+
+📌 **The gap was never about the world; it was about which channel was asked.** Six passes queried
+"AI adoption media" against analyst and vendor material. Neither a regulator's sector report nor a
+statistical office's NACE breakdown answers to that query, and both were there the whole time.
+**`160-G2` is CLOSED, and `160-P5`'s lesson repeats verbatim one plane later: a gap is a claim about
+the world that reads like a claim about coverage, and nobody re-tests it.**
+
+🔴 **The honest limit, declared before the figures are used.** `ec.europa.eu` and `www.acma.gov.au`
+are **both blocked at this session's proxy** — `curl` returns `connect_rejected` HTTP 403 and
+`WebFetch` returns `ENOTFOUND`. **Neither primary text was read.** Every figure above is a
+*secondary report of a named primary dataset*, with its dataset code and publication date attached
+so the next pass can go straight at it. This is exactly the evidential position that scored
+`160-P3` PARTIAL rather than HIT; the refutation of `161-P3` rests on the **existence and identity**
+of the publishers, which is not in doubt, and **not** on figures this pass verified. `161-G1`.
+
+### North America
+
+**Instruments: the stream is real but this pass found nothing new in it.** `161-P10` predicted at
+least one further in-force or enacted state instrument not yet named here. **REFUTED** — every
+instrument surfaced was already catalogued: NY **GBL § 396-b** (synthetic-performer ad disclosure,
+signed 2025-12-11, **in force 2026-06-09**, $1k/$5k, audio-only and translation-only excluded),
+California **B&P § 17610** (SB 1050, ch. 246 Stats. 2026, signed 2026-09-16, **operative
+2027-01-01**), CA **SB 942 / AB 853** (operative 2026-08-02), **PA Act 99 of 2026**.
+
+📌 **`160-P5`'s three instruments were a backlog being harvested, not a monthly stream.** One pass
+later the same probe returns the same four. **The correction to pass 159 stands and the correction
+to the correction is this: North America is neither behind nor accelerating — it legislated in a
+burst and the burst is over.**
+
+⏰ **CA SB 1050 is 6 days out** at the date of this pass. It is the only instrument in any region
+whose operative date falls inside the next week, and **unlike New York's it covers AI-generated
+VOICES** and supplies suggested wording (*"this performance features a synthetic performer"*).
+**An advertiser shipping a US campaign on 1 January needs the voice limb, and New York's law does
+not give it to them.**
+
+**Adoption: still no primary source.** Market-research firms place NA at **34–41 %** of
+AI-in-media revenue, disagreeing by method and scope; Forrester calls NA M&E *"bullish on
+generative AI but still mostly in early experimentation"*; Akamai says adoption *"is no longer the
+open question."* **All vendor or analyst. North America is now the ONLY region of the four with a
+binding duty and no primary adoption measurement.** That is a reversal of its position on every
+prior plane and it is `161-G2`.
+
+**Opportunity.** The buyer is the **advertiser and the agency**, not the platform. The artefact is
+a **per-asset disclosure decision at render time**, and it must now branch on *voice* as well as
+*likeness* for California from 1 January.
+
+### EMEA
+
+**The region that supplies the adoption number — and it is the wrong shape.** Eurostat
+`isoc_eb_ai` gives **information and communication at 62.52 %** against **19.95 %** for all EU
+enterprises (2025), with secondary reporting of a 2026 edition at **32.5 %** EU-wide and a
+telecommunications-and-computer-programming grouping at **78.8 %**. 🔴 **NACE J is not media.** It
+bundles telecoms and software publishing with J58 publishing, J59 film/video/TV and J60
+broadcasting. **A 62.5 % sector figure quoted as a media figure is the `160-R3` error in new
+clothes: a rate published without the rule that defines its denominator.** Whether Eurostat breaks
+J down to J58–J60 is **not measured** — the dataset was not reachable. `161-G1`.
+
+**Instruments.** AI Act Art. 50 guidelines (2026-08-02) + Code of Practice (2026-06-10); **EMFA
+Art. 2(2) carve-out** for media service providers, now one year in force with commentary that
+public-service broadcasters *"still face serious pressure."* 🥇 **New this pass and it cuts against
+the product:** **ACT**, the commercial broadcasters' association, has published an issue paper
+arguing that where broadcasters use AI themselves **existing editorial-responsibility rules should
+apply**, and **opposing blanket mandatory labelling of generative AI content under the AI Act.**
+📌 **The duty-holders in this region are lobbying against the very artefact this KB has spent ten
+passes specifying.** A labelling product sold into EMEA newsrooms is being sold to a buyer whose
+trade body is on record against the obligation.
+
+**MENA, inside the same region field.** Deloitte reports **96 % AI adoption across media and
+telecoms** with a spread from **75 % (UAE) to 35 % (Lebanon)**, and regional media AI spending
+projected at **$520 M for 2026**. Self-reported industry-body data, not primary statistics.
+
+**Opportunity.** Platforms, with newsrooms carved out: the Annex I filing generator and
+**evidence of an editorial procedure** for the Art. 2(2) carve-out. Sell the carve-out evidence,
+not the label.
+
+### APAC
+
+🥇🥇🥇 **The region with the duty, the prevalence AND its own regulator's measurement of both — and
+a binding instrument this KB did not have.**
+
+**NEW: the ACMA Commercial Radio Code of Practice, updated February 2026**, requires stations to
+**disclose when a synthetic voice presents a regular program or a news bulletin**, with explicit
+**exemptions for radio streaming services, advertisements, weather and traffic reports.** A search
+of every content file in this KB returns **zero prior occurrences of "Commercial Radio Code"**
+— `ACMA` appears 60 times and this instrument is not among them.
+
+📌 **Its exemption structure is the opposite of North America's and that is the commercially
+load-bearing fact.** NY and CA bind **advertisements** and exempt editorial; the ACMA code binds
+**regular programming and news bulletins** and **exempts advertisements**. **A single
+"synthetic-voice disclosure" feature cannot serve both: the same asset is in scope in Sydney
+because it is a news bulletin and out of scope in New York because it is audio-only, and in scope
+in California because it is a voice in an ad and out of scope in Sydney for exactly that reason.**
+
+Also in force: **Korea's AI Basic Act** (2026-01-22, three-tier transparency, deepfake-style
+outputs requiring a clear label; advertising labelling from early 2026), **China's labelling
+measures** (in force 2025-09-01; explicit + implicit labels and metadata; **CAC has penalised three
+platforms**; "Qinglang" phase two). **Japan remains voluntary** — a framework statute and no
+binding content-labelling mandate, which keeps `158-G1` (指針 **NOT PROBED**) open.
+
+**Opportunity.** Exporters of assets: **embedded watermark / machine-readable metadata on exported
+files**, plus record retention — and now a **broadcast-programming** disclosure limb for Australia
+that is distinct from the advertising limb everywhere else.
+
+### LATAM
+
+🥇🥇 **The region quietly produced the most operationally specific media obligation of the pass, and
+it is not a labelling duty at all.**
+
+**Mexico**: amendments to the **copyright and labour laws published May 2026**, followed by a **new
+audiovisual law**. The operative change for M&E: **AI cloning of a performer's voice or image now
+requires a SEPARATE WRITTEN AGREEMENT** and is **no longer covered by the general grant of rights
+in an audiovisual production contract.** 📌 **Every other region on this plane regulates what you
+must DISCLOSE at output. Mexico regulates what you must have OBTAINED at input.** A disclosure
+engine does not satisfy it and cannot be retrofitted into it: the artefact is a **rights-provenance
+record attached to the performer, created before the shoot**, and nothing this KB has specified in
+ten passes produces one.
+
+Also: **Colombia Law 2502 of 2025** defines deepfakes as false audiovisual records; **Brazil
+PL 2338/2023** still not law (**`142-G7`, 21st pass**, floor vote deferred to February 2027), with
+a decree on conversational AI for minors and a July 2026 appeals ruling raising damages against a
+platform over AI-manipulated intimate images; **Chile's** risk-based bill now carries regulatory
+sandboxes; **Peru DS 115-2025-PCM** keeps labelling **optional** (Art. 25.2 `se puede incluir`).
+
+**Opportunity.** Electoral advertisers remain the near-term buyer, but **the Mexican performer-
+consent record is the larger and more defensible build**, because it is a document a production
+must hold *before* it shoots rather than a label it applies after it renders.
+
+## Pass 161 (2026-12-26) — cross-region reading: **the adoption figure was published by regulators and statisticians all along, and the four regions now regulate four different MOMENTS in the pipeline, not four different intensities**
+
+1. 🥇🥇🥇 **`160-G2` is CLOSED by refutation, and the mechanism is the one `160-P5` already taught.**
+   Six passes recorded "no adoption figure in any region." Two primary publishers — **ACMA**, a
+   regulator, and **Eurostat**, a statistical office — publish exactly that, and were never queried
+   because the query said "AI adoption media" and they do not answer to it. **Second consecutive
+   pass in which a long-standing GAP, not a hypothesis, produces the headline.** A gap ages worse
+   than a hypothesis because it reads like modesty.
+2. 🥇🥇🥇 **The four regions no longer differ in STRICTNESS; they differ in WHICH MOMENT of the
+   pipeline they attach to.** This is new and it dissolves the "four regions, four buyers" framing
+   of pass 160 into something sharper:
+
+   | Region | Moment regulated | Artefact |
+   |---|---|---|
+   | **LATAM (Mexico)** | **INPUT** — consent obtained before capture | performer rights-provenance record |
+   | **EMEA** | **PROCESS** — editorial procedure, Art. 2(2) carve-out | evidence of a procedure, plus Annex I filing |
+   | **APAC** | **EXPORT** — the mark on the leaving file | embedded watermark + retention |
+   | **North America** | **OUTPUT** — the disclosure on the finished ad | per-asset render-time decision, **voice limb from 1 Jan** |
+
+   📌 **No single compliance product spans four different moments in a pipeline. Pass 160 said do
+   not ship one product for four buyers; this says you cannot, because they do not even attach to
+   the same artefact.** `Pattern 474`.
+3. 🥇🥇 **The exemption structures are INVERTED between the two regions a global advertiser must
+   satisfy simultaneously.** Australia's radio code exempts **advertisements** and binds **news
+   bulletins**; New York exempts **audio-only** and binds **advertisements**; California binds
+   **voices in advertisements** from 1 January. **The same synthetic voice-over is in scope in two
+   of three and out in the third, and which one flips depends on whether the asset is editorial or
+   commercial — a distinction no provenance manifest carries.**
+4. 🔴 **North America has become the only region with a binding duty and no primary adoption
+   measurement** — a reversal of its standing on every earlier plane, where it was the region with
+   data and no law. `161-G2`.
+5. **Nomination stated here because it is a regional claim: GO AT THE TWO PRIMARY DATASETS THROUGH A
+   CHANNEL THAT WORKS.** `ec.europa.eu` and `www.acma.gov.au` are blocked by `curl` **and** by
+   `WebFetch`, but **healthcare `c52` established that a blocked primary host does not mean an
+   unreachable primary text — the text can survive as a MIRROR inside an open source repository**,
+   and this pass has just proved that `raw.githubusercontent.com` and `gh api search/*` are both
+   served. **Prediction to seal: `isoc_eb_ai` appears in at least one public repository reachable
+   over `raw`, and the Eurostat NACE breakdown can be read from it without touching
+   `ec.europa.eu`.** Falsifier: no such mirror, which makes the EMEA figure permanently secondary
+   here and the 62.5 % unusable at the J58–J60 granularity that media actually needs.

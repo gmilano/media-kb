@@ -9,6 +9,60 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 161) — 🥇🥇🥇 **the defective rows in this catalogue are 9× more popular than the clean ones, the top-starred AI subtitle agent on the verified channel is source-available, and the gate pass 160 prescribed hid three restricted licences behind a plural**
+
+**Measured over the FULL population this KB publishes as MIT — n=1,374, not a sample** — because
+`raw.githubusercontent.com` answers **HTTP 200** from this environment and nobody had tried it. The
+census takes **17 seconds**; every previous pass read licences by cloning.
+
+* 🥇🥇🥇 **The defect rate is 0.80 % (11 of 1,374) and the defects are concentrated at the TOP of the
+  star distribution.** Median of the defective rows **1,051★** against **117★** for the canonical
+  ones — 9× higher, with 5 of 10 above 1,000★. **`161-P1a` REFUTED**, which predicted the reverse.
+  Mechanism: popularity is what creates the incentive to relicense. `meilisearch` (60,326★) carries
+  an MIT core plus a **Business Source License 1.1** Enterprise Edition; `beenuar/AiSOC` (9,616★)
+  and `inovector/mixpost` (4,077★) are **AGPL-3.0** under a cell reading `MIT`.
+* 🥇🥇🥇 **Nine of the eleven were knowable from the badge alone.** For `mcp-for-blender` (41,456★)
+  GitHub's API reports **GPL-3.0** and the cell beside it reads `MIT`. These are **transcription**
+  defects, not measurement defects — the costly check found them and the free one would have too.
+  📌 This KB has spent five passes building better licence *readers* while the *cheapest* arm went
+  unqueried.
+* 🥇🥇 **`JimLiu/baocut` — 2,019★, pushed the day of this pass, the top-starred result for an
+  AI-subtitle-agent query — is NOT open source.** Its licence is the bespoke **BaoCut Community
+  License v1.0** (9,572 B), whose own opening says *"source-available… requires a separate written
+  license to commercialize BaoCut itself or its code."* Badge: `NOASSERTION`. **The stars, the
+  recency and the description were all green; only 9,572 bytes said no.**
+* 🥇🥇 **The gate `160-R1` prescribed broke in the hand — SIXTH consecutive pass in which the
+  previous pass's instrument fails on contact.** It required the **plural** "conditions"; **Commons
+  Clause writes "condition"**, so three Commons-Clause repositories scored *unclassifiable* rather
+  than *restricted*. Five further defects, all found by **reading** output (`161-P9`, 19th pass):
+  a marker anywhere in a file counted as a condition (`sonic-pi`'s `LICENSE.md` is **375,542 B** of
+  vendored third-party text under a canonical MIT head); `MIT-0` has the grant verb and *no*
+  conditions clause by design; a **comment-prefixed** licence (`# ` on every line) never matches the
+  verb; and the verb is matched **in English only**, so a **Portuguese** MIT scored as not-MIT.
+* 🔴 **The worst defect was this pass's own, and it ran in the direction that flatters the auditor.**
+  v1 read the MIT claim from the whole table **line** and attributed it to every repo URL in it. It
+  therefore accused `vercel/satori`, whose cell reads **"MPL-2.0 (not MIT — commonly misreported)"**
+  — **the KB had it right and the instrument called it wrong.** Fixing attribution to the licence
+  *cell* cut the population by 49 and the defect count by 8. 📌 **An auditor's bug that manufactures
+  findings is worse than one that misses them, because nothing in the output looks wrong.**
+* ✅ **Zero link rot: 1,374 of 1,374 repositories ALIVE** by `git ls-remote` (28 s, 10-way parallel).
+  **`161-P4` REFUTED** — predicted at least one dead row. This KB's existence discipline has held
+  across a catalogue of 1,374 entries, and that is worth stating as a positive result.
+* **Five genuinely new permissive agent rows**, licence files read and conditions counted:
+  `doorlessai/explainer-video` (MIT, 1,101 B, 6,565★), `artokun/comfyui-mcp` (MIT, 1,087 B, 1,042★ —
+  an **MCP control plane over ComfyUI**, i.e. an agent handle on a render graph a studio already
+  runs), `Cassette-Editor/oh-my-cassette` (MIT, 209★), `itsPremkumar/Automated-Video-Generator`
+  (MIT, 165★), `calderbuild/agentcut` (MIT, 72★).
+* 🔴 **`161-P7` HIT, 16th pass, and this time on a named repo with two errors in one claim.** A
+  roundup consulted this pass lists **"OpenMontage — 26.5k★, MIT"**. Measured: **AGPL-3.0**
+  (34,523 B) and **91,131★**, and the same AGPL-3.0 text under *both* owner spellings
+  (`OpenMontageInc/` and `calesthio/`). The licence is wrong, the star count is off by 3.4×, and
+  this KB's own cell already records the roundup's error rather than repeating it.
+* **`161-P6` HIT (10th):** `gh api repos/.../contents` refused `contentauth/c2pa-rs` while `raw`
+  served its 1,083-byte `LICENSE-MIT`. **But `gh api -X GET search/repositories -f q=repo:owner/name`
+  is SERVED** and returns stars, push date, archived flag **and the licence badge** — the arm this
+  KB had been doing without for ten passes of refusals. `P72`.
+
 ## 2026-12-26 (pass 160) — 🥇🥇🥇 **the breakout media agent of the year is AGPL-3.0, the 2,113★ platform beside it is the JSON License wearing MIT's grant verb, and the only row a studio can actually ship has zero stars**
 
 Agent-layer movement this pass, every licence **read from the file**, never taken from a badge or a

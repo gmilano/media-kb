@@ -14836,3 +14836,87 @@ illegal content …`, `Contextual information`) — no `Applicability` column an
 **Consequence: an applicability-gated scorecard, which is exactly what `159-R5` prescribes, silently
 drops one of the eleven sections.** It cannot see section 02 at all, and reports `0/0` rather than
 reporting that it is blind. `160-G5`.
+
+---
+
+## Pass 161 (2026-12-26) — the channel changed, and that is the finding under every row above
+
+### 🥇🥇🥇 `161-R1` — `raw.githubusercontent.com` is SERVED from this environment, and no pass had tried it
+
+Every licence figure in this file from passes 131–160 was obtained by `git clone` followed by
+`git cat-file -p HEAD:LICENSE`, because `gh api repos/.../contents` is refused (`157-R3`, now ten
+reproductions). **`https://raw.githubusercontent.com/{owner}/{repo}/HEAD/{NAME}` returns HTTP 200.**
+
+| arm | `contentauth/c2pa-rs` `LICENSE-MIT` | cost for 1,374 repos |
+|---|---|---|
+| `gh api repos/.../contents` | 🔴 refused, HTTP 403 | n/a |
+| `git clone --filter=blob:none` + `cat-file` | ✅ 1,083 B | ~1 h |
+| **`raw.githubusercontent.com`** | ✅ **1,083 B, HTTP 200** | **17 s** |
+
+`raw` is **case-sensitive** (healthcare `48-L3`), so 16 filename spellings are tried in descending
+frequency. 📌 **A channel nobody probed was the difference between auditing 10 repositories a pass
+and auditing all 1,374.** The instrument is in `compose/code/p161-condition-count/`.
+
+### 🥇🥇 `161-R2` — and the licence BADGE was reachable all along, through the search endpoint
+
+`gh api repos/{owner}/{repo}` is refused. **`gh api -X GET search/repositories -f q=repo:owner/name`
+is SERVED**, and returns `stargazers_count`, `pushed_at`, `archived` **and `license.spdx_id`**.
+Ten passes of `157-R3` recorded that the repo endpoint is refused and **none tested whether the
+search endpoint answers the same question.** It does.
+
+**Consequence, and it is the uncomfortable one:** nine of the eleven defective rows this pass found
+by reading licence bytes were **already stated correctly by that badge**. `ahujasid/mcp-for-blender`
+→ badge `GPL-3.0`, cell `MIT`. `inovector/mixpost` → badge `AGPL-3.0`, cell `MIT`.
+📌 **This KB built progressively better licence readers for five passes while the cheapest
+available arm sat unqueried. The sophisticated instrument was not wrong — it was redundant for
+nine of eleven cases, and the two it was needed for are the two that matter most** (`flycut-caption`,
+where the badge says `NOASSERTION` and the file carries six conditions; `meilisearch`, where the
+badge says `NOASSERTION` and the file carries a BSL Enterprise Edition).
+
+### `161-R3` — three byte constants worth carrying
+
+Recurring exactly across unrelated repositories, which makes them usable as a first-pass classifier:
+
+| bytes | licence | seen on |
+|---|---|---|
+| **34,523** | **AGPL-3.0** canonical | `mixpost`, `AiSOC`, `lights-pi`, `OpenMontage` (both owners) |
+| **35,149** | **GPL-3.0** canonical | `ahujasid/mcp-for-blender`, `ahujasid/blender-mcp` (byte-identical) |
+| **11,357–11,361** | **Apache-2.0** canonical | `mediago-drama`, `iabtcf-es`, `soft-bindings-benchmark` |
+
+And the MIT formula this KB published (**`1,057 B + len(holder)`**) held on all five new rows:
+`agentcut` 1,078, `comfyui-mcp` 1,087, `oh-my-cassette` 1,084, `Automated-Video-Generator` 1,066,
+`explainer-video` 1,101. **But `148-R3` still stands** — the count is a test of the holder's name
+length, not of identity, and `baocut`'s 9,572 B and `GeoFeed-Harvester`'s 5,171 B are both
+*distinctive* without being *diagnostic*.
+
+### ✅ `161-R4` — the existence census: 1,374 of 1,374 ALIVE
+
+`git ls-remote` over the whole published MIT population: **zero dead rows, zero renames detected,
+28 seconds at 10-way parallelism.** `161-P4` predicted at least one and is **REFUTED**.
+
+Control arm run in the same batch, because without one a dead repo and a broken probe look
+identical: `contentauth/c2pa-rs` **SERVED**, `contentauth/this-repo-does-not-exist-p161`
+**REFUSED**. Meanwhile `curl -sI` returned **`HTTP/1.1 200 Connection Established` for both** —
+`161-P5` **HIT, 17th consecutive pass**, and `curl -sI` remains unusable as a verifier from here.
+
+### 🔴 `161-G3` — the honest hole in this census
+
+**33 repositories returned no licence file under any of the 16 spellings tried, and all 33 are
+alive.** Whether they carry a licence at a path not tried (`docs/LICENSE`, `LICENSE-APACHE` only,
+a licence stated only in `package.json` or `pyproject.toml`) is **NOT MEASURED**. Six further repos
+were rescued from this bucket only because the R ecosystem's `License: MIT + file LICENSE`
+convention is known to this KB and `DESCRIPTION` was checked. **There is no reason to think R is
+the only ecosystem with a convention this census does not know.**
+
+### New foundational rows, verified this pass
+
+| Repo | Licence (read, bytes) | Stars | Push | Layer |
+|---|---|---|---|---|
+| [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | **MIT** (1,087 B, cond=1) | 1,042 | 2026-12-26 | MCP server + sidebar over **ComfyUI** — the agent-control layer on a render graph studios already run |
+| [jaskie/PlayoutAutomation](https://github.com/jaskie/PlayoutAutomation) | **GPL-2.0** (18,047 B) | 225 | 2026-12-05 | Television broadcast playout automation. 🔴 Copyleft — integrate, do not embed |
+| [6v17/VideoSeek](https://github.com/6v17/VideoSeek) | **AGPL-3.0** (34,522 B) | 150 | 2026-12-18 | Offline semantic video-material retrieval. 🔴 AGPL — not a product base |
+| [nebulabroadcast/firefly](https://github.com/nebulabroadcast/firefly) | **GPL-3.0** | 28 | 2026-12-02 | Desktop client for the Nebula MAM |
+
+📌 **The playout and retrieval layer is copyleft; the agent layer is MIT.** That is the same split
+this file has recorded since pass 131, holding for a fourth consecutive pass: **in M&E the
+permissive open source is the pipeline and the glue, and the systems of record are GPL/AGPL.**

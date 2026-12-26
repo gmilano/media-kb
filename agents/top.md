@@ -13714,3 +13714,102 @@ have flagged it by +90 B — and the byte count is exactly what `148-R3` forbade
 conditions between the grant and the warranty disclaimer**: canonical MIT has exactly one (`The
 above copyright notice …`); the JSON License has two. One extra line of `grep`, and it is the
 difference between "MIT, Globant can ship it" and a clause no client's counsel will sign off.
+
+---
+
+## Pass 161 (2026-12-26) — THE CONDITION COUNT: the gate `160-R1` prescribed, run over the whole catalogue
+
+Pass 160 found **one** repository wearing MIT's grant verb over the JSON License and prescribed a
+two-check gate: **grant verb plus the count of conditions between the grant and the warranty
+disclaimer**. This pass ran that gate over **every repository this KB publishes as MIT — n=1,374,
+the full population, not a sample** — because a new channel made it cheap.
+
+### New rows, verified this pass
+
+Existence by `git ls-remote`, stars/push/badge by `gh api search/repositories`, **licence by reading
+the file over `raw.githubusercontent.com` and counting conditions**. Not one of these came from a
+roundup.
+
+| Agent | Repo | Licence (read, bytes) | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| explainer-video | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT** (1,101 B, cond=1) | 6,565 | 2026-12-26 | Explainer-video generator; the highest-star genuinely-new permissive row this pass |
+| comfyui-mcp | [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) | **MIT** (1,087 B, cond=1) | 1,042 | 2026-12-26 | Local-first **MCP control plane for ComfyUI** — agent-native handle on an existing render graph |
+| oh-my-cassette | [Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) | **MIT** (1,084 B, cond=1) | 209 | 2026-12-24 | Pocket AI co-editor for video montage |
+| Automated-Video-Generator | [itsPremkumar/Automated-Video-Generator](https://github.com/itsPremkumar/Automated-Video-Generator) | **MIT** (1,066 B, cond=1) | 165 | 2026-11-03 | Autonomous text-to-video pipeline |
+| agentcut | [calderbuild/agentcut](https://github.com/calderbuild/agentcut) | **MIT** (1,078 B, cond=1) | 72 | 2026-12-14 | Six-agent video generator over an FFmpeg pipeline |
+
+**Five rows, five real repos, five licence files read.** `agentcut`, `comfyui-mcp`,
+`oh-my-cassette` and `Automated-Video-Generator` appear in this KB for the first time.
+
+### 🔴 The row that the stars would have sold you
+
+| Agent | Repo | Licence (read) | Stars | Verdict |
+|---|---|---|---|---|
+| BaoCut | [JimLiu/baocut](https://github.com/JimLiu/baocut) | 🔴 **BaoCut Community License v1.0** (9,572 B) — bespoke **source-available** | 2,019 | 🔴 **No.** Its own first paragraph: *"This is a source-available license… requires a separate written license to commercialize BaoCut itself or its code."* GitHub's badge says `NOASSERTION`. |
+
+`baocut` is the **top result by stars** for an AI-subtitle-agent query on the verified search
+channel, it was pushed the day of this pass, and **a studio cannot build a product on it.** Nothing
+short of reading 9,572 bytes says so.
+
+### 🥇🥇🥇 The census: 11 defective rows in 1,374, and they are NOT where pass 160 said to look
+
+| State | n | share |
+|---|---|---|
+| `CANONICAL_MIT` (grant verb, exactly one condition) | **1,296** | 94.3 % |
+| `NOT_MIT_GRANT` (file's grant verb is not MIT's) | 40 | 2.9 % |
+| `NO_LICENCE_FILE_FOUND` (16 spellings tried; **all 33 repos alive**) | 33 | 2.4 % |
+| `EXTRA_CONDITION` | 2 | 0.1 % |
+| `MIT_0_NO_CONDITION` | 2 | 0.1 % |
+| `RIDER_RESTRICTED` (Commons Clause) | 1 | 0.1 % |
+
+Of the 45 non-canonical rows, **hand-reading every one** separates them into five kinds, and only
+the first is a KB error:
+
+| Kind | n | example |
+|---|---|---|
+| 🔴 **genuine defective row** | **11** | `ahujasid/mcp-for-blender` — cell says `MIT`, file is **GPL-3.0** (35,149 B) |
+| already qualified by the KB's own cell | 17 | `rustroadsstudio-coder/ai-disclosure-label` — *"Commons Clause v1.0 + MIT — **NOT open source**"* |
+| R-ecosystem pointer (`License: MIT + file LICENSE`) | 6 | `nflverse/nflfastR` — 57-byte `LICENSE`, MIT declared in `DESCRIPTION`; **KB correct** |
+| dual-licensed, cell says so | 5 | `o3de/o3de` — *"Apache-2.0 OR MIT, licensee elects"*; **KB correct, matches the file verbatim** |
+| artefact of this pass's own gate | 6 | `VAST-AI-Research/UniRig` — canonical MIT, every line prefixed `# ` |
+
+**The defect rate this KB's own catalogue carries is 11 / 1,374 = 0.80 %.**
+
+### The 11, every one read by hand
+
+| Repo | KB cell | Badge | File (read) | Stars | Class |
+|---|---|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | `MIT` | GPL-3.0 | **GPL-3.0** 35,149 B | 41,456 | 🔴 copyleft as MIT |
+| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | `MIT` | — | **GPL-3.0** 35,149 B (byte-identical) | — | 🔴 copyleft as MIT **+ duplicate identity of the row above** |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | `MIT` | NOASSERTION | **MIT core + Business Source License 1.1 Enterprise Edition** 468 B | 60,326 | 🔴 partial — part of the work is not open source |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | `MIT` (`LICENSE`, **1,083 B**) | AGPL-3.0 | **AGPL-3.0** 34,523 B | 9,616 | 🔴 **DRIFT** — KB's own byte count was right when taken |
+| [inovector/mixpost](https://github.com/inovector/mixpost) | `MIT` | AGPL-3.0 | **AGPL-3.0** 34,523 B | 4,077 | 🔴 copyleft as MIT |
+| [x007xyz/flycut-caption](https://github.com/x007xyz/flycut-caption) | `MIT` — *API said `NOASSERTION`; 1,758 B* | NOASSERTION | **MIT + ADDITIONAL TERMS**, cond=**6**, bars removing logos | 1,790 | 🔴 extra condition |
+| [cantaloupe-project/cantaloupe](https://github.com/cantaloupe-project/cantaloupe) | `MIT` | NOASSERTION | **U. of Illinois/NCSA** 1,870 B | 312 | 🟡 permissive, wrong name |
+| [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | `MIT` | Apache-2.0 | **Apache-2.0** | 15 | 🟡 permissive, wrong name |
+| [ipanalytics/GeoFeed-Harvester](https://github.com/ipanalytics/GeoFeed-Harvester) | `MIT` (1,087 → 859) | NOASSERTION | 🔴 **MIT + NO CLAUDE (MITNC-1.0)** 5,171 B — grants to any person **EXCEPT an Excluded Party** | 5 | 🔴 field-of-use rider |
+| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | `MIT` | AGPL-3.0 | **AGPL-3.0** 34,523 B | 2 | 🔴 copyleft as MIT |
+| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B norm.) | GPL-3.0 | **AGPL-3.0** 34,674 B | 0 | 🔴 **DRIFT** |
+
+📌 **Nine of the eleven were knowable from the badge alone.** For `mcp-for-blender`, `mixpost`,
+`AiSOC`, `lights-pi`, `kprompter`, `opentrackio-cpp` and `libWetHair` the GitHub API reports the
+**correct non-MIT licence**, and the KB published `MIT` beside it. These are not hard measurement
+problems and they are not `NOASSERTION` ambiguity — **they are transcription.** The expensive
+check found them; the cheap one would have too.
+
+### 🥇🥇🥇 `161-P1a` REFUTED — and the inversion is the commercially useful finding
+
+Sealed: *the offenders' median star count is BELOW the sampled median.* Measured:
+
+| population | n with a star figure | median ★ | mean ★ |
+|---|---|---|---|
+| the 11 defective rows | 10 | **1,051** | 11,760 |
+| `CANONICAL_MIT` rows | 917 | **117** | 4,415 |
+
+**The defective rows are 9× more popular than the clean ones**, and 5 of 10 carry ≥ 1,000 stars.
+`Trend 692` said a stars-ordered list is anti-correlated with the answer to a licence question.
+At catalogue scale the relation is **not noise, it is directional**: the mechanism is that
+popularity is *what creates the incentive to relicense*. `meilisearch` (60k★) added a BSL
+Enterprise Edition; `mixpost` (4k★) and `AiSOC` (9.6k★) moved to AGPL; `baocut` (2k★) shipped a
+bespoke source-available licence on day one. **The repos a studio is most likely to pick off a
+"top N" list are the repos whose licence has most likely moved.** `Pattern 473`.

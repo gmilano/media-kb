@@ -14572,3 +14572,51 @@ duty for internal business purposes) and the **AGPL-3.0 network clause**. One ar
 three at once. That is `Pattern 501`.
 
 <!-- as-of-scope: END pass 172. -->
+
+## Pass 173 (2026-12-26) — the REDUNDANT-REMEDY plane: **nine agents verified by file, one of them carrying a SECOND grant below a horizontal rule that every title-line classifier in this KB stops reading before**
+
+<!-- as-of-scope: BEGIN pass 173. Every row in this section was verified on 2026-12-26.
+     This claim ENDS at the next '## ' heading and speaks for NO row written after it.
+     173-P2, measured: these markers buy NOTHING ON TOP OF THE HEADING. Bounding a claim at the
+     next '## ' heading removes 3,868 of 3,869 postdating rows (100.0 %); adding the markers on top
+     removes 0. On their own they close only this pass's own 12 rows -- never a span the heading
+     does not also close. The terminator that works is the one the GATE infers. `Pattern 503`. -->
+
+| Agent | Repo | Licence — read from the FILE, never the badge | ★ | Verified | Owner region | What it is, and the commercial edge |
+|---|---|---|---|---|---|---|
+| dub-anything | [swax/dub-anything](https://github.com/swax/dub-anything) | 🔴 **COMPOSITE — MIT *and* AGPL-3.0 in ONE file.** File-verified `LICENSE`, **1,260 B**: MIT (holder `swax`) for the work, then after a `---` rule a second grant putting **`patches/voicestudio-local-fixes.patch` under AGPL-3.0**, because it patches `debpalash/VoiceStudio`. Badge reads **NOASSERTION** | 108 | 2026-12-26 | UNPLACED-BY-PROBE (`167-R2`) | AI *directs* the dubbing: it keeps the original actor voices and times the take. **The highest-starred new dubbing agent this pass, and the licence cell that matters most.** `173-R1`: this KB's classifier reads the TITLE line and the first grant verb and **stops** — it published MIT for 1,260 B and never saw the AGPL-3.0 below the rule. The AGPL component is the **local voice-cloning patch**, i.e. exactly the part a studio would run. Drop the patch and the grant is MIT; ship the patch in a hosted service and AGPL-3.0 reaches it. |
+| Article 50 provenance labeller | [ranajahanzaib/article50-provenance-labeller](https://github.com/ranajahanzaib/article50-provenance-labeller) | **MIT** — file-verified `LICENSE`, **1,066 B**, holder `Rana Jahanzaib` (14 B); `148-R3` predicts 1,071 and **misses by 5** | 3 | 2026-12-26 | UNPLACED-BY-PROBE | Local-first **EU AI Act Article 50** disclosure workspace with a C2PA signing CLI and a verifiability check. **Created 2026-12-09 — 17 days old, and the first tool this KB has found that is named after the duty rather than after the technology.** Article 50 has applied since **2026-08-02** and the machine-readable-marking date for existing systems fell on **2026-12-02**, 24 days ago: this is the layer a European client is late on *today*. 3★ is not maturity — it is a starting point whose scope is already correct. |
+| masis-dub | [masis-ai/masis-dub](https://github.com/masis-ai/masis-dub) | **Apache-2.0** — file-verified `LICENSE`, **11,358 B**, canonical title line | 46 | 2026-12-26 | UNPLACED-BY-PROBE | Video dubbing into 600+ languages in the original speaker's voice. **Created 2026-12-12, 14 days old.** Apache-2.0 with its patent grant is the right shape for a dubbing engine a studio ships to a client, and this is the layer **Mexico's cinema law has just made a jurisdictional question** rather than a quality one (see `intel/market.md`, LATAM). |
+| erasedub | [sting11k/erasedub](https://github.com/sting11k/erasedub) | **Apache-2.0** — file-verified `LICENSE`, **11,358 B** | 16 | 2026-12-26 | UNPLACED-BY-PROBE | Translation and dubbing that also **removes hardcoded (burned-in) subtitles**. The burned-in-subtitle step is the one that blocks re-versioning an archive for a new territory, and it is usually done by hand. Pairs with `masis-dub` as the clean-plate stage. |
+| open-creator | [cporter202/open-creator](https://github.com/cporter202/open-creator) | **Apache-2.0** — file-verified `LICENSE`, **11,358 B** | 29 | 2026-12-26 | UNPLACED-BY-PROBE | A creator workspace: download, translate, dub, and image/video generation in one surface. Useful as a **reference integration** of the four stages rather than as an engine — it shows the hand-offs a studio otherwise has to design. |
+| WorldMax | [jankinf/WorldMax](https://github.com/jankinf/WorldMax) | **Apache-2.0** — file-verified `LICENSE`, **11,358 B** | 27 | 2026-12-26 | UNPLACED-BY-PROBE | Filmmaking pipeline that generates **multi-shot** video from a **shared 3D world**, created 2026-12-10. The shared-world constraint is what makes shot-to-shot continuity a property of the scene instead of a prompt trick — the failure mode every generative-video demo hides. |
+| Verity | [Mintahandrews/verity](https://github.com/Mintahandrews/verity) | **Apache-2.0** — file-verified `LICENSE`, **11,358 B** | 3 | 2026-12-26 | UNPLACED-BY-PROBE | Multi-signal authenticity engine: C2PA provenance **plus** perceptual-hash near-duplicate and forensic signals. The multi-signal shape is the right one, because `172`'s provenance census found 4 of 6 repositories on that plane are credential **REMOVERS** — a verifier that trusts the credential alone is verifying the thing an attacker deletes first. |
+| sync. labs agent skills | [synchronicity-labs/skills](https://github.com/synchronicity-labs/skills) | **MIT** — file-verified `LICENSE`, **1,075 B**, holder `Synchronicity Labs` (18 B); `148-R3` predicts 1,057 + 18 = **1,075 ✅ exact** | 8 | 2026-12-26 | UNPLACED-BY-PROBE | Vendor-published agent skills for lipsync, talking photos and AI video dialogue. **A vendor shipping the agent-facing surface of its own paid API under MIT** — the skill is free, the inference is not. For a studio this is a cheap way to wire a commercial lipsync service into an agent without writing the adapter. |
+| Smart subtitle converter (MCP) | [Wauter/smart-subtitle-converter-mcp](https://github.com/Wauter/smart-subtitle-converter-mcp) | **MIT** — file-verified `LICENSE`, **1,074 B**, holder `Wauter De Bruyne` (16 B); `148-R3` predicts 1,073, **off by 1** | 2 | 2026-12-26 | UNPLACED-BY-PROBE | MCP server that converts **and verifies** subtitle files (SRT and friends) for an agent. Small, and the only MCP-native subtitle *verifier* found: conversion is easy, and the verification step is what a conform pipeline actually needs. |
+
+**The licence finding of this pass, and it is a reading defect rather than a catalogue defect.**
+`swax/dub-anything` is **1,260 B** of MIT — 203 B more than an MIT holder line can explain
+(`148-R3`). Reading the file shows why: below a `---` rule sits a **second grant**, naming one patch
+file and placing it under **AGPL-3.0** because the upstream it patches is AGPL-3.0. Every classifier
+in this KB — `p171-as-of/licread.sh`, the symmetric oracle gate, and my own `p173/licread2.sh` as
+first written — decides a family from the **title line and the first matching grant verb** and then
+returns. `170-R9` named the case where a grant lives in a file the census does not read; this is its
+twin, where **both grants live in the file the census does read and the reader stops after the
+first.** A `.patch` is not a corner case in this industry: patching an AGPL-3.0 upstream is how most
+of the local voice-cloning stack is assembled.
+
+**What a studio does about it.** The composite is not a trap, it is a **boundary that is already
+drawn for you**: the AGPL-3.0 obligation attaches to the patch, so a build that omits
+`patches/voicestudio-local-fixes.patch` carries an MIT-only grant, and a build that includes it owes
+source to anyone it serves over a network. That is a build-flag decision, not a legal one — and it
+is only visible to someone who reads to the end of the file. Published as **`Pattern 504`**.
+
+**Nine rows, nine licence files read, zero rows padded.** Two searches returned **nothing** and are
+recorded as such rather than filled: `newsroom AI editorial agent created:>2026-08-01 stars:>3`
+(**total_count 0**) and `media asset management AI created:>2026-08-01 stars:>5` (**total_count 0**).
+The second is the **ninth consecutive pass** in which this KB's broadcast-MAM gap survives a probe,
+and `171-R6` already established that the acronym itself is unaddressable (`"MAM"` = 0 of 8, all
+substrings of *mamba/mame/mammoth/mam_mol*) — so the gap is now measured **spelled out in full** and
+still empty.
+
+<!-- as-of-scope: END pass 173. -->

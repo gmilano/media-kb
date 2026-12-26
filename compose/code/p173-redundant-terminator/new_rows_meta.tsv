@@ -1,0 +1,25 @@
+slug	stars	created	pushed	branch	desc
+ranajahanzaib/article50-provenance-labeller	3	2026-12-09	2026-12-11	main	Local-first EU AI Act Article 50 media disclosure workspace, C2PA signing CLI, and verifiable p
+masis-ai/masis-dub	46	2026-12-12	2026-12-15	main	Open-source AI video dubbing: translate any video into 600+ languages in the original voices. R
+swax/dub-anything	108	2026-10-07	2026-12-25	main	A tool that allows AI to direct the dubbing process, uses the original actor voices and does th
+sting11k/erasedub	16	2026-09-28	2026-12-22	main	Open-source AI video translation and dubbing that also removes hardcoded (burned-in) subtitles:
+cporter202/open-creator	29	2026-10-16	2026-12-25	main	Open-source AI workspace for creators: video downloading, translation, dubbing, video/image/voi
+jankinf/WorldMax	27	2026-12-10	2026-12-25	main	An AI filmmaking pipeline that generates multi-shot videos using shared 3D worlds, coding agent
+Wauter/smart-subtitle-converter-mcp	2	2026-10-16	2026-12-21	main	MCP server that lets Claude, Cursor and other AI agents convert and verify subtitles (SRT, WebV
+synchronicity-labs/skills	8	2026-11-05	2026-12-22	main	Official sync. labs agent skills: lipsync, talking photos, AI video dialogue, dubbing, campaign
+Mintahandrews/verity	3	2026-09-21	2026-11-24	main	Multi-signal media authenticity engine: C2PA cryptographic provenance, perceptual-hash near-dup
+ebu/ebu_adm_renderer	107	2018-03-05	2026-02-11	master	The EBU ADM Renderer, written in Python, is the reference implementation of EBU Tech 3388
+ebu/itu_adm_renderer	1	2025-11-10	2025-11-12	main	
+autocode07/ebu__ebu_adm_renderer.f47fb093	0	2025-10-26	2025-10-27	main	
+Utopian-Academy/Deckboy	76	2026-03-26	2026-12-26	main	Free, open-source cue deck for theatre and live video: clips, slides, a live camera, a web page
+kmcfadd/deckboyz	0	2019-11-13	2022-12-22	master	
+FJLYLeoQiu/Deckboy	0	2026-11-13	2026-12-26	main	
+Netflix/photon	259	2015-12-09	2026-12-15	master	Photon is a Java implementation of the Interoperable Master Format (IMF) standard. IMF is a SMP
+AMWA-TV/sdpoker	23	2020-01-07	2026-12-11	master	CLI tool, web application, and library for testing SMPTE ST2110 SDP files, used by AMWA-TV/nmos
+Streampunk/sdpoker	44	2018-03-13	2026-01-24	master	CLI tool and library for testing SMPTE ST2110 SDP files.
+ebu/awesome-broadcasting	1818	2014-07-20	2026-09-30	master	A curated list of amazingly awesome open source resources related to broadcast technologies
+tucktuckg00se/awesome-video-broadcasting	6	2025-08-23	2025-08-23	main	Curated list of awesome broadcasting and live production tools
+ishandutta2007/Awesome-2D-Sprite-Animation-Pixel-Art-Broadcasting	0	2026-11-18	2026-11-18	main	Top 2D Sprite Animation Pixel Art Broadcasting (Opensource)  Star if you like it! 
+ebu/ograf	161	2025-03-05	2026-12-02	main	OGraf is an Open specification for HTML based Graphics, used in live television and post produc
+zerodensity/ograf-studio	81	2026-08-27	2026-12-24	stable	OGraf Studio — visual editor and AI-assisted authoring for EBU OGraf broadcast graphics
+SuperFlyTV/ograf-server	46	2025-03-27	2026-11-06	main	A server for controlling and rendering OGraf graphics

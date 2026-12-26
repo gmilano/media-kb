@@ -1,5 +1,5 @@
-# media-kb — pass 172. `make hooks` is the installer 167-R11 needed a third term for.
-.PHONY: hooks gate gate-asym asof scope
+# media-kb — pass 173. `make hooks` is the installer 167-R11 needed a third term for.
+.PHONY: hooks gate gate-asym asof scope term term-creation
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -17,3 +17,13 @@ asof:
 # and separately reports the OVERREACH span, which is where 100 % of the 171 figure actually lives.
 scope:
 	@python3 -I compose/code/p172-unterminated-claim/scope_audit.py .
+# 173-R4: the terminator, IN THE CALL PATH rather than in the files. Runs the attribution in FOUR
+# modes in one pass -- none / section / marker / both -- so the contribution of the `## ` heading and
+# the contribution of `Pattern 502`'s as-of-scope markers are separable. Measured: the heading buys
+# 100.0 % of the baseline (3,857 -> 1) and the markers buy 0, on their own and on top of it.
+# `make term-creation` adds nomination 2's CREATION oracle (`git log --reverse -S`): zero network
+# calls, one `log -S` per distinct file+slug, cached by slug.
+term:
+	@python3 -I compose/code/p173-redundant-terminator/asof_audit2.py .
+term-creation:
+	@python3 -I compose/code/p173-redundant-terminator/asof_audit2.py . --creation

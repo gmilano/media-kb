@@ -24407,3 +24407,161 @@ the only remedy compatible with both constraints.**
 each claim's reach into in-section and overreach). It buys the ability to answer a client's only
 real question about an inherited catalogue — **"as of when is this row true?"** — with a row-level
 answer instead of a file-level decoration.
+
+## Pattern 503 — The INFERRED terminator (supersedes step 1 of `Pattern 502`, and retires its annotation)
+
+**Who it is for.** Anyone who read `Pattern 502` and was about to write a scope marker into 39
+historical sections. **Don't.** Measured on the corpus `Pattern 502` was written for, the markers buy
+**zero**.
+
+**The measurement, four modes of the same attribution in one run**
+(`compose/code/p173-redundant-terminator/asof_audit2.py`, no network calls):
+
+| what bounds a dated claim's span | rows postdating / rows attributed |
+|---|---|
+| only the next as-of header (pass 171's rule) | **3,857 / 7,219** |
+| …**and the next `## ` heading** | **1 / 650** |
+| …**and an `as-of-scope: END` marker** | **3,857 / 7,219** |
+| both | **1 / 650** |
+
+**The `## ` heading removes 3,856 rows — 100.0 % of the baseline. The markers remove 0 on top of it,
+and 0 on their own on the corpus they were written for.** Pass 172 wrote five of them around its own
+sections and not one terminated a span. Re-run after pass 173's own appends (`make term`): baseline
+3,869, markers alone 3,857 — they now close **12 rows, all of them pass 173's own sections**, and
+**still 0 on top of the heading bound**. The marker never closes a span the heading does not also
+close, which is the precise claim: not inert, **dominated**.
+
+**Why the annotation was always going to be inert, and the general rule.** The marker is a fact in
+the **file**; the bound is a decision in the **reader**. A catalogue already carries a structural
+terminator — its section heading — and a gate that does not read it will not read a comment either,
+because *nothing* reads a comment unless the gate is changed. **So the annotation can only ever be
+redundant with the change that makes it work.** This KB has a name for a rule that lives in prose
+instead of the call path (`166-R2`), and `Pattern 502` is that rule, written by the very pass that
+discovered the defect.
+
+**The recipe.**
+
+1. **Put the bound in the reader, in one line.** `if text.startswith("## "): current_claim = None`.
+   That is the entire remedy for 39 sections, and it applies retroactively to every claim ever
+   written, including ones written before the rule existed.
+2. **Keep the marker only if you can name a reader that needs it** — a non-markdown consumer, or a
+   file with no headings. In a `## `-structured file it is decoration, and decoration in a
+   self-auditing catalogue is a liability: a later pass will cite it as the remedy.
+3. **Measure the remedy on the population it was prescribed for, both ways, in the same run.** This
+   is the generalisation that cost this pass the most and returns the most: `172-R2` prescribed
+   "resolve `HEAD` instead of guessing the branch", and measured against the reader it replaces, on
+   the 147 repositories it was written for, it **loses 7 licences and gains 4** (`173-R3`). **A
+   remedy published without being run against its predecessor is a hypothesis wearing a conclusion's
+   clothes** — and this KB has now shipped two in two passes.
+4. **Prefer the bound nobody has to maintain.** A heading exists because a human wanted a section. A
+   marker exists because a gate wanted a bound. Only one of those survives an author who has never
+   read your gate.
+
+**What it does NOT retire.** `Pattern 502`'s steps 2–4 stand and are load-bearing: bound
+**structurally** rather than positionally (`171-D3` — two of this KB's files prepend and six append);
+date the **row**, not the file (`171-R2`); and use `git log --reverse -S⟨key⟩` rather than `git blame`
+as the age oracle (`172-R1`) — now measured at scale as a **525-row class**, 13.6 % of everything a
+blame-based audit accuses in this KB.
+
+## Pattern 504 — Reading a COMPOSITE grant, and turning it into a build flag
+
+**Who it is for.** Any studio about to embed an open source media component whose licence file is not
+the length it should be.
+
+**The case, measured.** [`swax/dub-anything`](https://github.com/swax/dub-anything) — **108★**, the
+highest-starred new dubbing agent of this pass — ships a `LICENSE` of **1,260 B** that opens
+`MIT License`, names holder `swax`, and carries the canonical grant verb. Every classifier in this KB
+reads the title line plus the first grant verb and **returns**: they publish **MIT**. Below a `---`
+rule sits a second grant:
+
+> `patches/voicestudio-local-fixes.patch` modifies VoiceStudio and is licensed under the
+> **GNU Affero General Public License v3.0**, like VoiceStudio itself.
+
+GitHub's badge reads **NOASSERTION** — the platform declined to classify it, which is `164-R7`'s class
+and is, in this one instance, **more honest than this KB's reader was**.
+
+**The tell, and it is arithmetic.** `148-R3`: a canonical MIT file is `1,057 B + len(holder in
+BYTES)`. Holder `swax` is 4 B, so MIT predicts **1,061 B**. The file is **1,260 B** — **199 B
+unexplained**. A licence file that is materially longer than its own family's formula is **carrying
+something**, and the only way to find out is to read to the end.
+
+**The recipe.**
+
+1. **Measure before you classify.** Compute the expected byte count for the family you think you are
+   looking at (MIT: `1,057 + len(holder)`; Apache-2.0: no canonical count — `172-R4` refuted this
+   KB's published range in both directions). A material excess is a **read-the-whole-file** signal.
+2. **Count grant TITLES, not the first one.** Scan the whole file for every family signature, not
+   just the one that matches first. A `---`, a `***`, a second `# ` heading or an `Additional terms`
+   line is a boundary, and what follows it is a second grant until proven otherwise.
+3. **Record the SECOND grant's SCOPE, which is where the commercial answer lives.** Here the AGPL-3.0
+   binds **one named path** — `patches/voicestudio-local-fixes.patch`. That is not a trap, it is a
+   **boundary already drawn for you by the maintainer**.
+4. **Convert the boundary into a build flag.**
+   - Build **without** the patch → the grant is **MIT**: embed it, host it, close your surrounding
+     product.
+   - Build **with** the patch → **AGPL-3.0 reaches the service** you run it in, because the patch is
+     the local voice-cloning path and that is the part you were going to host.
+   - Make the flag explicit in CI and fail the build if a release artefact contains the patched path
+     without the AGPL notice. **The licence question becomes a packaging question, which an engineer
+     can own.**
+5. **Then check the upstream.** The second grant exists because the patch modifies an AGPL-3.0
+   project. A composite grant is usually a **fingerprint of a dependency you have not inventoried** —
+   read the upstream's licence too, because that is the obligation you actually inherit.
+
+**Why this is not an edge case in media.** Patching an AGPL-3.0 upstream is how most of the local
+voice-cloning and dubbing stack is assembled, and dubbing is the single most commercially active
+layer in this KB this pass — nine new agents, four of them dubbing or localisation, against a
+Mexican instrument that has made **where the dub is performed** a legal question (Trend 820). The
+composite grant will be found again; the question is whether the reader stops at the first one.
+
+## Pattern 505 — Pick the compliance artefact by WHO BEARS THE DUTY, not by what the duty says
+
+**Who it is for.** A studio scoping a media-AI engagement in more than one territory, and anyone who
+has concluded from the press that "the answer is labelling".
+
+**The measurement, four regions and five duty-bearers** (full detail in `intel/market.md`, pass 173):
+
+| region | who bears the duty | the artefact that discharges it |
+|---|---|---|
+| **APAC — Korea** | the **broadcaster** (KMCC ethical principles, 2026-12-09) | a **pre-broadcast approval step with a named responsible person**, plus hard content-class prohibitions on AI-generated **evidentiary** news material |
+| **APAC — Japan** | the **platform** (情報流通プラットフォーム対処法, in force 2027-03-01) | an **"AI-generated" display function** on a distribution surface; broadcasters self-regulate by in-house guideline |
+| **EMEA** | the **deployer** — and a **passive disseminator is not one** | either a **scoping argument** that removes the duty, or **label preservation** through the pipeline |
+| **LATAM — Mexico** | the **contracting party** (prior written authorisation; AI excluded from auto-granted rights) | **consent and rights artefacts bound to assets**, and renegotiated contract templates |
+| **North America** | the **employer, by contract** (WGA / SAG-AFTRA) | **evidence of consent and human authorship inside the workflow** |
+
+**The recipe.**
+
+1. **Answer "who is my client to the audience?" before "what must we label?"** In EMEA that single
+   question can remove the obligation entirely: a business that only **passively disseminates** —
+   which can include a broadcaster — is **not a deployer**.
+2. **Do not assume a sector carve-out stacks with a statutory one.** Korea's broadcasting regulator
+   says in terms that omitting a mark on *low-misperception* grounds **does not relieve the statutory
+   labelling duty**. Pass 170–171 established the AI Basic Act's artistic carve-out (¶③) and the
+   Decree's internal-use disapplication (¶④(2)); the sector instrument **refuses to displace the
+   statute**, so the exemptions are **not cumulative**.
+3. **Identify the duties no label can discharge, and design them out.** Korea prohibits AI-generated
+   material that **evidences the facts of an incident** and material that **recreates a tipster's
+   one-sided claims**. That is a *class of asset*, not a disclosure — the pipeline must be able to
+   refuse to produce it, and to prove it refused.
+4. **For LATAM, record WHERE each stage ran.** Mexico's cinema law limits AI in **dubbing**, and the
+   reported commercial consequence is that the work **moves to Argentina or Brazil**. A localisation
+   pipeline therefore needs **per-stage place-of-performance** in its manifest, alongside
+   per-territory consent.
+5. **Compose, don't choose.** A labelling architecture satisfies one of the five rows. A
+   **tenancy** architecture (`Pattern 501`) satisfies the EMEA and Korean *internal-use* branches. The
+   only construct spanning all five is an **asset-level provenance record carrying consent,
+   authorship and place of performance with the asset** — wire
+   [`Mintahandrews/verity`](https://github.com/Mintahandrews/verity) (Apache-2.0, multi-signal
+   verification) behind [`swetechinc/provenancepath`](https://github.com/swetechinc/provenancepath)
+   (Apache-2.0, tests whether credentials survive your pipeline), with
+   [`batuhanbulbul/grantmark`](https://github.com/batuhanbulbul/grantmark) (Apache-2.0) as the
+   clearance layer and
+   [`ranajahanzaib/article50-provenance-labeller`](https://github.com/ranajahanzaib/article50-provenance-labeller)
+   (MIT) as the EMEA disclosure surface. **Verify first, mark second**: pass 172 measured 4 of 6
+   repositories on the provenance plane to be credential **REMOVERS**, so a single-signal verifier
+   checks the thing an attacker deletes first.
+6. **Sell where the regulator will arrive next.** Korea's regulator issued sector principles 17 days
+   ago and Korea has the **highest measured adoption** in any region (KOCCA: 31.9 % of broadcasting,
+   up from 3.2 % in a year). **The regulator arrives where the adoption already is, and names the
+   party easiest to name** — the broadcaster in a licensed-broadcasting state, the platform in a state
+   that regulates information distribution. That ordering is the forecast.

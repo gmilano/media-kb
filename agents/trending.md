@@ -4,6 +4,59 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 173) — 🥇🥇🥇 **the highest-starred new dubbing agent carries TWO grants in ONE licence file, and every classifier in this KB stops reading at the first**
+
+`swax/dub-anything` (**108★**, created 2026-10-07, pushed 2026-12-25) ships a `LICENSE` of **1,260 B**
+that opens `MIT License`, holder `swax`, and carries the canonical grant verb. `148-R3` says an MIT
+file is `1,057 B + len(holder)`; **1,260 B is 203 B more than a 4-byte holder can explain**, and that
+discrepancy is the whole finding. Below a `---` rule sits a **second grant**:
+
+> `patches/voicestudio-local-fixes.patch` modifies VoiceStudio
+> (`https://github.com/debpalash/VoiceStudio`) and is licensed under the
+> **GNU Affero General Public License v3.0**, like VoiceStudio itself.
+
+GitHub's badge reads **NOASSERTION**, which is `164-R7`'s class and means the platform declined to
+classify it. This KB's readers do worse than decline: `p171-as-of/licread.sh`, the symmetric oracle
+gate and `p173/licread2.sh` as first written all decide a family from the **title line plus the
+first matching grant verb** and **return**. They publish `MIT` and never see the AGPL-3.0.
+
+**`173-R1` — a licence classifier that returns after the first grant cannot read a COMPOSITE file.**
+`170-R9` named the case where a grant lives in a file the census never opens; this is its twin, in
+which **both grants are in the file the census does open**. A `.patch` is not an edge case in this
+industry — patching an AGPL-3.0 upstream is how most of the local voice-cloning stack is assembled.
+
+**The commercial reading, which is better news than it sounds.** The obligation attaches to **one
+named patch file**. Build without `patches/voicestudio-local-fixes.patch` and the grant is MIT; ship
+it inside something you host and AGPL-3.0 reaches the service. **That is a build flag, and it is only
+visible to a reader who gets to the end of the file.** Published as `Pattern 504`.
+
+## 2026-12-26 (pass 173) — 🥇🥇 **nine agents verified by file, and the newest is named after a DUTY whose compliance date passed 24 days ago**
+
+| agent | licence, read from the FILE | ★ | age | why it is here |
+|---|---|---|---|---|
+| [ranajahanzaib/article50-provenance-labeller](https://github.com/ranajahanzaib/article50-provenance-labeller) | **MIT**, `LICENSE` **1,066 B** | 3 | **17 d** | Local-first **EU AI Act Article 50** disclosure workspace + C2PA signing CLI. Article 50 has applied since **2026-08-02**; machine-readable marking for existing systems was due **2026-12-02**. The first tool this KB has catalogued that is named after the **obligation** instead of the technology. |
+| [masis-ai/masis-dub](https://github.com/masis-ai/masis-dub) | **Apache-2.0**, 11,358 B | 46 | **14 d** | Dubbing into 600+ languages in the original voice — the stage Mexico's cinema law has turned into a **jurisdiction** question. |
+| [jankinf/WorldMax](https://github.com/jankinf/WorldMax) | **Apache-2.0**, 11,358 B | 27 | **16 d** | Multi-shot generative video from a **shared 3D world**: continuity as a property of the scene rather than of the prompt. |
+| [sting11k/erasedub](https://github.com/sting11k/erasedub) | **Apache-2.0**, 11,358 B | 16 | 89 d | Translation + dubbing that **removes burned-in subtitles** — the step that blocks archive re-versioning. |
+| [cporter202/open-creator](https://github.com/cporter202/open-creator) | **Apache-2.0**, 11,358 B | 29 | 71 d | Download → translate → dub → generate in one surface; valuable as a reference integration of the hand-offs. |
+| [Mintahandrews/verity](https://github.com/Mintahandrews/verity) | **Apache-2.0**, 11,358 B | 3 | 96 d | C2PA **plus** perceptual hash **plus** forensic signals. Pass 172 measured 4 of 6 repos on the provenance plane to be credential **REMOVERS**; a single-signal verifier checks the thing an attacker deletes first. |
+| [synchronicity-labs/skills](https://github.com/synchronicity-labs/skills) | **MIT**, `LICENSE` **1,075 B**, holder `Synchronicity Labs` (18 B) → `148-R3` predicts **1,075 ✅ exact** | 8 | 51 d | A vendor publishing the **agent-facing surface** of its own paid lipsync API under MIT. The skill is free; the inference is not. |
+| [Wauter/smart-subtitle-converter-mcp](https://github.com/Wauter/smart-subtitle-converter-mcp) | **MIT**, 1,074 B, holder `Wauter De Bruyne` (16 B) → predicts 1,073, **off by 1** | 2 | 71 d | The only MCP-native subtitle **verifier** found. Conversion is easy; verification is what a conform pipeline needs. |
+| [swax/dub-anything](https://github.com/swax/dub-anything) | 🔴 **MIT + AGPL-3.0 composite**, 1,260 B | 108 | 80 d | See the section above. |
+
+**`148-R3`, the MIT byte formula, scores 1 exact / 1 off-by-one / 2 short-by-five on this pass's four
+MIT files.** Both of the five-byte misses are the **same holder** (`Rana Jahanzaib`, 14 B, two
+repositories, both 1,066 B against a predicted 1,071). This KB's running record does **not** extend to
+5 of 8; the deviation is bounded at **±5 B** and its cause is not established here, so it is reported
+as a miss rather than explained away.
+
+**Two searches returned nothing and are recorded rather than filled:**
+`newsroom AI editorial agent created:>2026-08-01 stars:>3` → **total_count 0**, and
+`media asset management AI created:>2026-08-01 stars:>5` → **total_count 0**. The second is the
+**ninth consecutive pass** of this KB's broadcast-MAM gap, now measured with the acronym **spelled
+out in full** after `171-R6` established the acronym itself is unaddressable (0 of 8, all substrings
+of *mamba/mame/mammoth/mam_mol*).
+
 ## 2026-12-26 (pass 172) — 🥇🥇🥇 **the one row this KB's staleness gate accuses is the row it REPAIRED — `git blame` dates the last edit, so a self-correcting catalogue is charged for correcting itself**
 
 Nomination 2 of pass 171 asked for the 47 historical as-of claims to be promoted from *reported* to

@@ -8795,3 +8795,67 @@ resolve `HEAD` per repository; a census aimed at the agent layer can almost get 
 `master|main`.** That asymmetry is a property of the layer, and it is `172-R2`.
 
 <!-- as-of-scope: END pass 172. -->
+
+## Pass 173 (2026-12-26) — the REDUNDANT-REMEDY plane: **the platform layer's default branch is a status field nobody reads — and the fix pass 172 prescribed for it loses more grants than it finds**
+
+<!-- as-of-scope: BEGIN pass 173. Every row in this section was verified on 2026-12-26.
+     This claim ENDS at the next '## ' heading and speaks for NO row written after it. -->
+
+🔴 **`173-R3` — the headline of this pass for the platform layer, and it REFUTES the remedy
+`172-R2` prescribed.** Pass 172 found `pimcore/pimcore`'s trunk is `2026.x` and concluded: stop
+guessing `master|main|develop`, resolve `HEAD`. That instruction was published and never measured.
+Pass 173 measured it, on **all 147** catalogued repositories whose trunk is none of those three —
+the exact population the remedy was designed for — reading the same 12 spellings two ways:
+
+| reader | grants found |
+|---|---|
+| found by **BOTH** | 114 |
+| found **only by resolving HEAD** — what the remedy GAINS | **4** |
+| found **only by guessing** — what the remedy LOSES | **7** |
+| found by neither | 22 |
+
+**Net −3.** A reader that resolves `HEAD` and reads only that branch is *worse* on this population
+than the reader `172-R2` condemned. The seven it loses are not obscure:
+
+| repository | trunk | grant the HEAD-only reader never sees |
+|---|---|---|
+| [ElvishArtisan/rivendell](https://github.com/ElvishArtisan/rivendell) | `v4` | `COPYING`, **17,992 B** |
+| [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) | `release` | `LICENSE`, **34,523 B** |
+| [Gnucash/gnucash](https://github.com/Gnucash/gnucash) | `stable` | `LICENSE`, **19,423 B** |
+| [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) | `mealie-next` | `LICENSE`, **34,523 B** |
+| [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) | `dev` | `LICENSE`, **1,067 B** |
+| [vale-cli/vale-action](https://github.com/vale-cli/vale-action) | `reviewdog` | `LICENSE`, **1,079 B** |
+| [xspanger3770/GlobalQuake](https://github.com/xspanger3770/GlobalQuake) | `announcement` | `LICENSE`, **1,069 B** (MIT, holder `xspanger3770`) |
+
+The mechanism is plain once it is named: **a project whose default branch is a `release`, `stable`
+or `dev` line often keeps its licence on the mainline only.** `GlobalQuake` is the sharpest case —
+`announcement/LICENSE` is a **404** and `main/LICENSE` is a **200 at 1,069 B of MIT**. Applied
+literally, `172-R2`'s remedy would have manufactured a "no licence file" verdict for a repository
+whose MIT grant this KB has published, correctly, since pass 30. **The correct reader is the UNION,
+and that is what `p173-redundant-terminator/licread2.sh` now does.**
+
+The four the guesser loses are the `172-R2` cases, and they are real too:
+`Security-Onion-Solutions/securityonion` (`3/main`, 3,787 B), **`pimcore/pimcore` (`2026.x`,
+`LICENSE.md` 24,927 B)**, `pressbooks/pressbooks` (`dev`, `LICENSE.md` 35,147 B) and
+`waylaidwanderer/FicSave` (`ficsave-2.0`, `LICENSE.md` 34,916 B).
+
+**The platform-layer finding that no licence column and no star count can carry.**
+
+| platform | ★ | trunk | what the trunk NAME asserts |
+|---|---|---|---|
+| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | **71,745** | **`deprecated`** | The project's own default branch says the project is **deprecated** — and this KB's row for it carries 71,745★, a verified "NO LICENCE FILE at 20 spellings", and **no word about its status**. Re-confirmed this pass: no grant at 21 spellings on the `deprecated` trunk either. |
+| [rishirajrateria/consent](https://github.com/rishirajrateria/consent) | 0 | `claude/magical-wozniak-7dojwm` | An **unmerged agent working branch** serving as the repository head. Already carried correctly in this KB — a seventh reproduction of `172-R3`. |
+| [tiezhu996/stage-rigging-cue-interlock](https://github.com/tiezhu996/stage-rigging-cue-interlock) | — | `bug010_green` | A **bug branch** as trunk, in a repository about **stage-rigging interlocks**. Nobody should take a safety-adjacent interlock from a project whose head is a bug branch. |
+| [KaranRaikarK95/NEWMAG](https://github.com/KaranRaikarK95/NEWMAG) | — | `AcademicsProjects` | A coursework branch as trunk. For a layer where this KB has a standing broadcast-MAM gap, a repository called NEWMAG is tempting — and its trunk says what it is. |
+| [zerodensity/ograf-studio](https://github.com/zerodensity/ograf-studio) | 81 | `stable` | A real broadcast-graphics vendor's AI-assisted authoring tool for the EBU OGraf spec, **AGPL-3.0 (34,523 B)** read on its `stable` trunk. |
+
+> **The rule a studio should take from this.** In this catalogue the default branch is a **status
+> field** — `deprecated`, `announcement`, `bug010_green`, `AcademicsProjects`, an agent's working
+> branch — and it is the only field that is never faked, because the project sets it for its own
+> engineering reasons and not for a reader. It costs **0.34 s** per repository to read it
+> (`git ls-remote --symref`), it needs no API token and no rate limit, and **it is the cheapest
+> maturity signal available on the platform layer.** 10 of the 11 rows the branch census flagged as
+> possibly mis-licensed turned out to be **correct in this KB already**; the branch itself was the
+> finding. Published as **`Pattern 503`**.
+
+<!-- as-of-scope: END pass 173. -->

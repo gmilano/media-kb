@@ -35344,3 +35344,231 @@ Decree 12,880/2026 and TSE Resolution 23,755/2026 should be probed in `search/co
 and by `Resolução nº 23.755`, with must-hit and must-miss controls, before anything in this file is
 built on the secondary summaries it currently rests on. **`168-R11` is the trap: do not probe by the
 headline noun.**
+
+## Opportunities by region — pass 173 (2026-12-26): the REDUNDANT-REMEDY plane, **where two neighbouring APAC states put the identical duty on DIFFERENT PARTIES — Korea on the broadcaster, Japan on the platform — and the region that enacted first is the one whose own regulator just told it the label is not enough**
+
+<!-- as-of-scope: BEGIN pass 173. Every figure in this section was read on 2026-12-26 and every
+     instrument named was located on that date. This claim ENDS at the next '## ' heading and
+     speaks for NO row written after it. Where a figure comes from secondary press, the grade is
+     stated in the sentence that carries it (Trend 757). -->
+
+### North America
+
+- **Still no federal act, and the control point is still a CONTRACT.** The protections that actually
+  bind generative AI in US film and TV are the **WGA** and **SAG-AFTRA** terms won after the 2023
+  strikes, not a statute. For a studio engagement this is the practical difference from every other
+  region on this page: the artefact a North American client needs is **evidence of consent and of
+  human authorship inside a production workflow**, not a label on an output.
+- **California SB 1050 is now 6 days from operative (2027-01-01).** Carried from pass 170–172 with
+  its grade unchanged: the chaptered text is **not reachable through this channel**
+  (`leginfo.legislature.ca.gov` answers `000` for a real bill and an invented one alike — `165-R14`,
+  sixth reproduction — and `lexifina/united-states-california-law` holds 917/1,015/803 files for
+  2023–2025 and **zero for 2026**). The operative date itself is an **unmarked inference** from
+  California's default rule, and this KB says so where a studio reads it.
+- **The music settlements are the template nobody has copied yet.** UMG↔**Udio** and Warner↔**Suno**
+  landed as *settlement-plus-licensing*, with licensed AI music platforms launching in 2026 (source:
+  an **ABA** practice article — secondary, and the only one of this pass's North American items with
+  a named professional body behind it). The shape matters more than the parties: **the dispute was
+  resolved by building the licensed product**, which is the engagement a studio can actually staff.
+- **Copyright is still open.** The Third Circuit accepted an interlocutory appeal and heard argument
+  on **2026-06-11**, with a decision expected late 2026 (same ABA source). As of this pass no
+  decision was found.
+- **Carried, and worth re-stating because it is the only adoption figure here with a number:**
+  roughly **300 Netflix titles** touched by generative-AI workflows in H1 2026 (pass 172), and
+  Netflix's acquisition of **InterPositive LLC**, an AI post-production tooling vendor. ⚠️ The
+  acquisition date is reported **inconsistently across sources** (March 2026 vs 5 March) and is
+  carried here as *March 2026, day unconfirmed*.
+- ⚠️ **Explicitly NOT carried as a fact:** a reported **US Department of Commerce evaluation of state
+  AI laws in March 2026** clarifying federal preemption. The only source returned for it this pass is
+  a **speculative Substack timeline**. It is written down so the next pass can look for it properly,
+  and it is **not** used in any recommendation.
+
+### EMEA
+
+- 🥇 **The deadline this KB has been writing about has PASSED, and this is the first pass on the
+  other side of it.** EU AI Act **Article 50** has applied since **2026-08-02**, and the
+  **machine-readable marking obligation for systems already on the market fell due on 2026-12-02** —
+  **24 days ago** (grade: law-firm commentary, Reed Smith, which also records the timeline being
+  amended by the **AI Omnibus**). Every European client with a generative stage in production is
+  either compliant today or is late today. There is no longer a preparation engagement in EMEA;
+  there is a **remediation** engagement.
+- **The form of the label is still not specified, and that is deliberate.** The Act does not
+  prescribe it; a **voluntary Code of Practice on Transparency of AI-Generated Content** fills the
+  gap. A studio should therefore expect to defend a *design*, not to tick a box.
+- 🥇 **Europe's broadcasters asked the Commission to narrow the duty, in writing, together.** In
+  **June 2026** the **EBU**, **ACT**, **VAUNET** and **egta** jointly asked the Commission to refrain
+  from unhelpful labelling obligations in the Article 50 transparency guidelines. Their objection is
+  precise and it is an engineering objection: the draft defines *deepfake* so broadly that
+  **virtual presenters, synthetic set extensions and AI-assisted graphics** fall inside it, which
+  would have broadcasters labelling large volumes of **non-deceptive** content. **ACT's issue paper**
+  asks for three things a studio can build toward: transparency about **AI training uses of
+  broadcast content**, **editorial control** over a broadcaster's own AI use, and **voluntary direct
+  licensing**.
+- **The scoping fact with the most architectural leverage in this region:** a business that only
+  **passively disseminates** content — which can include a broadcaster — **is not a deployer**,
+  though it is encouraged to **preserve labels applied by others**. So in EMEA the question that
+  decides the compliance burden is *where in the chain the client sits*, and a studio that can show
+  a client is a passive disseminator has removed the duty rather than satisfied it. Where it cannot,
+  the deliverable is **label preservation through the pipeline** — which is exactly what
+  `ranajahanzaib/ai-media-provenance-checker` and `swetechinc/provenancepath` exist to test.
+- **Adoption is wide and shallow, on the region's own evidence.** Akamai's *State of AI in Media
+  2026* frames the problem as turning widespread experimentation into business value; the EU's
+  **Apply AI Strategy** addresses cultural and creative sectors directly. Grade: vendor report and
+  policy portal respectively.
+- **And the region keeps publishing its own open source position:** EBU Technology's 2026 piece *The
+  rise, fall and rise again of open-source solutions in broadcasting*, alongside
+  **`ebu/awesome-broadcasting`** (CC0-1.0, 1,818★), which is a **public-domain** index a studio may
+  fork into a client deliverable with no obligation at all.
+
+### APAC
+
+- 🥇🥇🥇 **The method layer pass 172 could not find EXISTS — issued 17 days ago, by a different
+  regulator, in a different instrument class.** Pass 172 searched for a
+  **과학기술정보통신부 고시 or 지침** under **인공지능 기본법 시행령 제23조** and found none
+  (`172-P4`, refuted with controls). It was looking at the wrong ministry. On **2026-12-09**, at its
+  **56th plenary**, the **방송미디어통신위원회 (방미통위 / KMCC)** — the body this KB already records
+  as having replaced the KCC — adopted **「방송 분야 인공지능(AI) 활용 윤리원칙」**, *Ethical
+  Principles for the Use of AI in the Broadcasting Sector*. It is not a 고시. It is **sector soft law
+  from the broadcasting regulator**, and the broadcasting sector is this KB's subject.
+- **What it actually says, and three of its clauses are architectural rather than aspirational:**
+  - **Eight principles**: 인간 중심 (human-centred), 공적 가치와 공정성, 책임성과 규범 준수,
+    정확성과 신뢰성, **투명성과 시청자의 알권리** (transparency and the viewer's right to know),
+    다양성과 중립성, 권리보호와 윤리적 활용, and 혁신.
+  - **News and current affairs**: the reporter's own newsgathering is the rule and **AI is permitted
+    only as an auxiliary means**. Material that **evidences the facts of an incident** must **not**
+    be AI-generated, and neither may material that **depicts or recreates a tipster's one-sided
+    claims**. That is a *content-class prohibition*, not a labelling rule — no label cures it.
+  - **Labelling**: AI output is to be marked **except where the likelihood of viewer misperception is
+    low** — and, decisively, **omitting the mark on that ground does NOT exempt the statutory
+    labelling duty** under the AI Basic Act. ⚠️ **This corrects the reading a studio would naturally
+    take from pass 170–171's work**: the Act's Article 31 ¶③ artistic carve-out and the Decree's
+    ¶④(2) internal-use disapplication are **not** cumulative with a sector exemption. The sector
+    instrument explicitly refuses to displace the statute.
+  - **Process**: the broadcaster bears **verification responsibility** for its AI use and must run a
+    **pre-broadcast confirmation/approval step by a responsible person**. That is a named human in a
+    named step — a workflow requirement a studio can implement and evidence.
+- **The public-opinion number, with its instrument stated (`165-R5`):** **95.6 % of 500 respondents**
+  said AI-generated output should be labelled. **n = 500; sampling method, field dates and
+  commissioning body were not obtainable from the sources reachable this pass**, so the figure is
+  carried as directional only.
+- 🥇 **Japan puts the SAME duty on the PLATFORM, not on the broadcaster — and that is the cleanest
+  regional contrast on this page.** Measured this pass against pass 172's standing Japan gap:
+  - No **総務省 (MIC)** AI-labelling guideline **for broadcasters** was found.
+  - What exists binds **information-distribution platforms**: the amendment to the **公職選挙法** and
+    the **情報流通プラットフォーム対処法** was enacted **令和8年7月13日 (2026-07-13)** and comes into
+    force **令和9年3月1日 (2027-03-01)**; public-comment material lists, among recommended measures,
+    *implementing or reviewing a function to display that content is AI-generated*.
+  - Under the AI Act, **「人工知能関連技術の研究開発及び活用の適正性確保に関する指針」** was
+    formulated in **December 2025** (source: MIC's 令和8年版 information & communications white
+    paper — a government document, the best-graded Japanese source this KB has obtained).
+  - **Broadcasters self-regulate**: NHK's *放送研究と調査* records that stations have used AI for
+    internal efficiency since around 2022 and **revise their own in-house AI guidelines
+    frequently**.
+  - ⚠️ **Japan is therefore no longer an empty gap — it is a MEASURED STRUCTURE**, and the standing
+    gap narrows to one thing: **no Japanese law-register mirror exists in this channel**, so the
+    articles themselves remain unread. Query that found the structure:
+    `日本 放送 AI 生成コンテンツ 表示 ガイドライン 2026 総務省`.
+- **India**: the Ministry of Information & Broadcasting **removed the 12-minute-per-hour advertising
+  cap on linear TV**, TRAI is reviewing rules for **FAST** services, and the stated posture is
+  *facilitator rather than regulator* against a **$100 bn** sector target. **No India-specific AI
+  rule for broadcasting was found.** Query: `AI media entertainment APAC 2026 adoption regulation
+  Korea Japan India broadcasting`.
+- **Market frame**: APAC adspend growing **5.2 % YoY in 2026 — the slowest since the pandemic** —
+  against a screen economy heading for **$200 bn** with India adding **366 m** SVOD subscriptions
+  across the decade (grade: trade press). Carried from pass 172: **KOCCA's 31.9 % broadcasting
+  adoption, up from 3.2 % in a year** — still the highest measured adoption figure in any region,
+  and now paired with a regulator that has told the sector a label is not sufficient.
+- **Fuji TV's AI sandbox** reportedly cut some production workloads by **70–80 %**. ⚠️ Grade:
+  **double-secondary** — a Korean-language KOCCA report *about* a Japanese broadcaster. Carried as an
+  anecdote, not a benchmark.
+
+### LATAM
+
+- 🥇 **Mexico's instruments do not just regulate the output — they relocate the WORK, and that is a
+  commercial fact a studio can act on this quarter.** The **LFT** and **LFDA** amendments published
+  in the **DOF on 2026-05-14** require **prior written authorisation** for any identifiable AI
+  cloning or reproduction of a person's **voice or image**. The **Ley Federal de Cine y Audiovisual**
+  (published **2026-05-22**, eight days later) adds VOD obligations **and limits AI in dubbing**.
+  Mexican trade press reports the dubbing limit creating tension for **Netflix, Prime Video and
+  ViX** — and states the consequence plainly: **the work may move to Argentina and Brazil**, which do
+  not limit it.
+- **So LATAM's AI-dubbing question is a JURISDICTION question, not a quality question.** This is the
+  only region on this page where an instrument changes *where a production stage is performed*
+  rather than *what must be disclosed about it*. For a localisation engagement the deliverable is
+  therefore a pipeline that can **prove where each dubbing stage ran** and **carry per-territory
+  consent artefacts** — which is why `masis-ai/masis-dub` (Apache-2.0, 14 days old) and
+  `batuhanbulbul/grantmark` (Apache-2.0, likeness clearance) are catalogued together this pass.
+- **A third Mexican fact, and it is the one that breaks standard contracts:** AI uses are
+  **excluded** from the rights automatically granted in audiovisual production contracts — they
+  require **separate written agreements** (grade: Chambers practice guide + Mexican legal press).
+  Every template a client already signed is silent on the thing they now need in writing.
+- **Colombia — an INFORMED gap, with the instruments named.** There is **no unified AI law**; the
+  ecosystem runs on pre-existing data-protection rules and **CONPES 4144 de 2025** (the national AI
+  policy). Bill **043 de 2025 Senado / 324 de 2025 Cámara was ARCHIVED** under **art. 190 of Ley 5 de
+  1992**, and a successor, **025 de 2026 Cámara**, is in progress. The **CRC** — the audiovisual
+  regulator — has published a study on AI use across telecommunications, postal and audiovisual
+  sectors. **No media-specific AI norm in force.** Query:
+  `AI medios entretenimiento LATAM 2026 regulación Brasil México adopción inteligencia artificial
+  audiovisual` and `Argentina Colombia regulación inteligencia artificial audiovisual medios 2026
+  norma vigente`.
+- **Argentina — an INFORMED gap, and its only named instrument is OFF-PLANE.** No comprehensive AI
+  regulation. The one concrete item located is **SIGEN Resolución N° 197/2026**, approving a control
+  guide for the use of AI **in the national public sector** — internal control, **not media**. Said
+  explicitly because an empty region and an off-plane instrument look identical in a summary.
+- **Brazil — carried, and its current status NOT confirmed.** Pass 172's **Decree 12,880/2026** and
+  **TSE Resolution 23,755/2026** stand. This pass's sources describe an **AI sandbox** and a
+  risk-based framework advancing but **do not confirm the bill's present status**, so nothing new is
+  claimed. Verifying it needs the Congressional record, which this channel does not mirror.
+
+### Where the regions actually stand, per axis (`173-P8`, a THIRTEENTH consecutive pass)
+
+| axis | first | last |
+|---|---|---|
+| **enacted sector-specific instruments** | **LATAM** (Mexico: three, across labour, copyright and cinema law) | North America (zero federal; one state act 6 days from operative) |
+| **duty already past its compliance date** | **EMEA** (Article 50 machine-readable marking, **2026-12-02**) | APAC (Japan's platform duty in force 2027-03-01) |
+| **sector-specific METHOD layer** | **APAC** (KMCC principles, 2026-12-09, 17 days old) | North America (none) |
+| **measured adoption** | **APAC** (KOCCA 31.9 % broadcasting) | LATAM (no adoption figure obtained, any pass) |
+| **readable primary text in this channel** | EMEA | **APAC and LATAM jointly** (no Korean regulator text, no Japanese register, no Brazilian record) |
+| **permissive code ownership** | North America / EMEA | **LATAM** (unchanged, thirteen passes) |
+
+**LATAM is NOT the thinnest region, a thirteenth consecutive pass** — it is **first on enacted
+instruments for the second pass running**, and it is now the **only** region where an instrument
+moves production work across a border. It remains last on code ownership and has still never
+produced an adoption figure. **Thinnest is said per axis, never as a word.**
+
+<!-- as-of-scope: END pass 173. -->
+
+## Pass 173 (2026-12-26) — cross-region reading: **the discriminating question is no longer "do you label?" but "WHO BEARS THE DUTY?" — and four regions answer with four different parties**
+
+Pass 172 found that three of four regions scope their instruments by the **relationship to the
+audience** rather than by the technology, and concluded that an architecture built on **tenancy**
+satisfies three of four by construction. This pass sharpens that by one turn, because the four
+regions have now each named a **different duty-bearer**:
+
+| region | who bears the duty | what that makes the deliverable |
+|---|---|---|
+| **APAC — Korea** | the **broadcaster** (KMCC principles, 2026-12-09) | a **pre-broadcast approval step with a named responsible person**, plus content-class prohibitions no label can cure |
+| **APAC — Japan** | the **platform** (情報流通プラットフォーム対処法, in force 2027-03-01) | a **display function** on a distribution surface; broadcasters self-regulate by in-house guideline |
+| **EMEA** | the **deployer** — and a **passive disseminator is not one** | either a **scoping argument** that removes the duty, or **label preservation** through the pipeline |
+| **LATAM — Mexico** | the **contracting party** (prior written authorisation; AI excluded from auto-granted rights) | **consent and rights artefacts attached to assets**, and renegotiated templates |
+| **North America** | the **employer, by contract** (WGA / SAG-AFTRA) | **evidence of consent and human authorship inside the workflow** |
+
+**Why this matters more than the labelling question.** A labelling architecture answers exactly one
+of those five rows. A **tenancy** architecture — pass 172's finding — answers the EMEA and Korean
+*internal-use* branches. Neither answers Mexico, because Mexico's duty attaches to a **contract**
+signed before any pipeline exists, and neither answers Korea's news-material prohibition, because
+that one forbids a **class of asset** outright. The only construct that spans all five is an
+**asset-level provenance record that carries consent, authorship and place of performance with the
+asset** — which is why this pass catalogues a verifier that reads *multiple* signals
+(`Mintahandrews/verity`), a pipeline-survival tester (`swetechinc/provenancepath`), a clearance
+layer (`batuhanbulbul/grantmark`) and a format that embeds the proof
+([demiralpdev/.RISE](https://github.com/demiralpdev/.RISE)) in the same breath.
+
+**And the asymmetry that should be read as a market signal rather than a legal one:** Korea's
+broadcasting regulator issued sector principles **17 days ago**, and Korea is also the region with
+the **highest measured AI adoption** (31.9 %). Japan, whose broadcasters have used AI since ~2022 and
+revise their own guidelines frequently, has **no sector instrument at all** and puts its statutory
+duty on platforms. **The regulator arrives where the adoption already is, and it arrives at the
+party that is easiest to name** — the broadcaster in a licensed-broadcasting state, the platform in
+a state that regulates information distribution. For a studio choosing where to sell a compliance
+product first, that ordering is the forecast.

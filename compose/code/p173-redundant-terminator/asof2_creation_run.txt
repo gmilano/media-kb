@@ -1,0 +1,37 @@
+— terminator gate (pass 173): does bounding a claim's span change the number, and do the MARKERS add anything the '## ' heading does not? —
+  — controls —
+    files scanned                  : 8 (must be 8)
+    as-of claims found             : 52 (must be 52 — pass 171's count)
+    as-of-scope END markers found  : 5 (0 would mean the marker regex is the finding)
+    known-positive: top.md rows    : 2251 (must be > 0)
+    must-miss: rows matching HEADER: 0 (must be 0)
+  — attribution, four modes, same run —
+    file                                      none            section             marker               both
+    agents/top.md                  1510/2179             1/122           1510/2179             1/122       
+    agents/trending.md              748/906              0/2              748/906              0/2         
+    repos/foundations.md            936/2137             0/352            936/2137             0/352       
+    repos/trending.md                 2/876              0/78               2/876              0/78        
+    verticals/solutions.md          658/1118             0/96             658/1118             0/96        
+    intel/trends.md                   2/2                0/0                2/2                0/0         
+    compose/patterns.md               1/1                0/0                1/1                0/0         
+    ----------------------------------------------------------------------------------------------------
+    TOTAL postdating/attributed    3857/7219             1/650           3857/7219             1/650       
+
+  BASELINE (pass 171's rule)                      : 3857 rows postdate their claim
+  SECTION-BOUNDED (remedy 1, ~10 lines of gate)   : 1
+  MARKER-BOUNDED  (remedy 2, 5 annotations)        : 3857
+  BOTH                                            : 1
+  WHAT THE '## ' BOUND BUYS  : 3856 rows (100.0 % of the baseline)
+  WHAT THE MARKERS BUY ON TOP: 0 rows   <- 173-P2: 0 means the annotation is ceremony
+
+  — nomination 2: the CREATION oracle (172-R1), on the ONLY population that can flip —
+    blame-postdating rows re-tested : 3857
+    CREATED on/before the claim     : 525  <- rows this KB CORRECTED, not inserted
+    genuinely created after it      : 3331
+    no slug / no creation date      : 1
+    headline figure, blame oracle   : 3857 (53.4 %)
+    headline figure, creation oracle: 3331 (46.1 %)
+    MOVEMENT                        : 7.3 points (nomination 2 predicted >= 10)
+
+TERMINATOR GAIN (section bound): 3856
+MARKER GAIN OVER SECTION BOUND : 0

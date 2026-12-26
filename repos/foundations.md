@@ -15766,3 +15766,81 @@ predictive hits, and the first case in this KB's history where the two readings 
 diverge. **Every earlier confirmation used an ASCII holder and could not have caught this.**
 
 <!-- as-of-scope: END pass 172. -->
+
+## Pass 173 (2026-12-26) — the REDUNDANT-REMEDY plane: **the interop layer this industry is built on does not have a `main`, and a guessed branch reads it anyway — from a ref that does not exist**
+
+<!-- as-of-scope: BEGIN pass 173. Every row in this section was verified on 2026-12-26.
+     This claim ENDS at the next '## ' heading and speaks for NO row written after it.
+     Licences read with `p173-redundant-terminator/licread2.sh`, which RESOLVES HEAD by
+     `git ls-remote --symref` before reading and then also tries main/master/develop, because
+     173-R3 measured that HEAD-resolution alone LOSES more grants than it gains. -->
+
+| Repo | Licence — read from the FILE | ★ | Last push | Default branch | Why it is a foundation |
+|---|---|---|---|---|---|
+| [ebu/ebu_adm_renderer](https://github.com/ebu/ebu_adm_renderer) | **BSD-3-Clause-CLEAR** — file-verified `LICENSE`, **1,638 B**. Carries `NO EXPRESS OR IMPLIED LICENSES TO ANY PARTY'S PATENT RIGHTS ARE GRANTED BY THIS LICENSE` | 107 | 2026-02-11 | `master` | The **reference implementation of the EBU ADM Renderer** — the object-based/immersive audio renderer a broadcaster validates against. `173-R6`: the **badge was more precise than this KB's own file reader**, which classified it as plain BSD-3-Clause and so erased the patent carve-out. In immersive audio, where the codec estate is patent-dense, *no patent grant* is the single most commercially decisive fact in the file. |
+| [AMWA-TV/is-04](https://github.com/AMWA-TV/is-04) | **Apache-2.0** — file-verified `LICENSE` on its real trunk, **11,334 B** | — | — | **`v1.3.x`** | NMOS IS-04 discovery & registration, the spine of IP-based live production. **Its default branch is the SPEC VERSION.** Branches present: `gh-pages`, `v1.0.x`, `v1.1.x`, `v1.2.x`, `v1.3.x` — **there is no `main` and no `master` ref at all.** |
+| [Streampunk/sdpoker](https://github.com/Streampunk/sdpoker) | **Apache-2.0** — file-verified `LICENSE`, **11,357 B** | 44 | **2026-01-24** | `master` | SMPTE ST 2110 SDP conformance checker — the upstream. **It has 44★ and has not been pushed in 11 months.** |
+| [AMWA-TV/sdpoker](https://github.com/AMWA-TV/sdpoker) | **Apache-2.0** — file-verified `LICENSE`, **11,357 B** | 23 | **2026-12-11** | `master` | The **maintained** sdpoker, now under the standards body, with a web application added. **The fork that is alive has half the stars of the fork that is not** — a studio sorting this layer by popularity picks the dead one. |
+| [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting) | **CC0-1.0** — file-verified `LICENSE.md`, **187 B**; badge reads **NOASSERTION** (`164-R7`) | 1,818 | 2026-09-30 | `master` | The EBU's own curated index of open source broadcast software — the closest thing this industry has to a canonical starting list, and **public domain**, so a studio may fork and extend it inside a client deliverable with no obligation at all. 187 B is a CC0 *declaration*, not the 7,048 B legal code. |
+| [ebu/ograf](https://github.com/ebu/ograf) | **MIT** — file-verified `LICENSE`, **1,090 B** | 161 | 2026-12-02 | `main` | Open specification for HTML-based on-air graphics. Re-verified: the spec is MIT, and the ecosystem around it is **split by grant** — `SuperFlyTV/ograf-server` is **MIT (1,068 B)** while `zerodensity/ograf-studio`, the vendor's AI-assisted authoring tool, is **AGPL-3.0 (34,523 B)** on a **`stable`** trunk. Build the renderer on the MIT server; treat the AGPL studio as a tool you run, not a component you ship. |
+| [Netflix/photon](https://github.com/Netflix/photon) | **Apache-2.0** — file-verified `LICENSE`, **11,343 B** | 259 | 2026-12-15 | `master` | Java implementation of IMF — the mastering/interchange format a studio delivers in. Re-verified live; still the most-pushed permissive IMF implementation, against `IMFTool/IMFTool` at GPL-3.0. |
+| [demiralpdev/.RISE](https://github.com/demiralpdev/.RISE) | **Apache-2.0** — file-verified `LICENSE`, **11,357 B** | 3 | 2026-12-22 | `main` | `.rise`/`.rvid`: container formats with proof-of-origin built into the **format** rather than bolted on as a sidecar. Early and tiny, but it is the only project found this pass that answers `172`'s provenance census the structural way — if the credential is the file, stripping it is not a quiet operation. |
+| [Utopian-Academy/Deckboy](https://github.com/Utopian-Academy/Deckboy) | **GPL-3.0** — file-verified `LICENSE`, **35,147 B** | 76 | **2026-12-26** | `main` | Cue deck for theatre and live video (clips, slides, ST 2110-adjacent live playout). Pushed **today**. GPL-3.0, so it is an application a client *runs*, not a component a studio *embeds* — and in live events that distinction is usually acceptable. |
+
+**The branch census, and why it changes how this file must be read.** `172-R2` was one repository
+wide — `pimcore/pimcore`'s trunk is `2026.x`, so a sweep guessing `master|main|develop` reported a
+24,927 B licence as absent. Pass 173 resolved `HEAD` for **all 4,289 distinct slugs this KB cites**
+(0.34 s each, `git ls-remote --symref`, no sampling). The distribution:
+
+| trunk | repositories |
+|---|---|
+| `main` | 2,571 |
+| `master` | 1,402 |
+| `develop` | 138 |
+| **none of those three** | **147 (3.4 %)** |
+| did not resolve | 31 |
+
+**147 against a sealed prediction of ≥ 20 — nomination 3's first half lands, and the class is real.**
+`dev` (30), `stable` (7), `trunk` (6), `release` (5), `development` (3), `canary` (3), and **39 of the
+147 are VERSION-SHAPED** (`v1.0.x`, `2026.x`, `5.x`, `v7`, `3/main`).
+
+**Where the asymmetry lives, and it is by ROLE inside a single organisation.** `172-R2` predicted the
+asymmetry would be a property of the layer. Measured inside `AMWA-TV`: **all 7 specification
+repositories** (`is-04`, `is-05`, `is-06`, `is-07`, `is-08`, `is-10`, `BCP-003-01`) carry a
+version-shaped trunk (`v1.0.x`–`v1.3.x`), and **all 5 tooling repositories** (`nmos`, `nmos-testing`,
+`sdpoker`, `jt-dmf-crm`, `nmos-device-control-mock`) use `main` or `master`. **12 of 12 split by
+role.** A spec versions its trunk because the trunk *is* the version; a tool does not.
+
+🔴 **`173-R2` — and it is the finding that should change how every row in this file was verified.**
+The obvious conclusion from the above is "a guessing reader gets a 404 from the interop layer". It
+does not. Measured, with controls printed:
+
+| probe | result |
+|---|---|
+| `raw…/AMWA-TV/is-04/main/README.md` | **404** |
+| `raw…/AMWA-TV/is-04/master/README.md` | **200, 1,075 B** |
+| `raw…/AMWA-TV/is-04/v1.3.x/README.md` | **200, 1,075 B — byte-identical** |
+| `git ls-remote --heads AMWA-TV/is-04` | `gh-pages`, `v1.0.x`, `v1.1.x`, `v1.2.x`, `v1.3.x` — **no `master`** |
+| `raw…/AMWA-TV/is-04/zzqq-nonexistent-173/README.md` | **404** |
+
+**`master` returns 200 from a repository that has no `master` ref.** It is not a blanket fallback:
+`develop`, `trunk` and an invented name all 404 on the same repository. It is not "repos that once
+had a master", either — `ranajahanzaib/article50-provenance-labeller`, created 2026-12-09 with
+`main` as its only branch, **also answers 200 for `master`** — and it is not universal, because
+`pimcore/pimcore` answers **404 for `master` and for `main` alike**. **Two explanations were
+constructed during this pass and the controls refuted both.** The mechanism is left undetermined on
+purpose; what is measured is the consequence:
+
+> **A 200 from a guessed branch is not evidence that the branch exists.** The bytes are right and the
+> *provenance* is wrong — a row that records "file-verified on `master`" may be naming a ref the
+> repository does not have. That is the same class as `165-R14` (a `000` read as a 404) with the sign
+> flipped: here the channel answers **too generously**, and a reader that fails to notice records a
+> branch as evidence.
+
+**The honest limit of this sweep.** `licread2.sh` tries 21 spellings and, per `172-R3`, this KB's
+prose has repeatedly been a better oracle than the census that audits it. 22 of the 147 returned no
+grant at **any** spelling on **any** branch — and `axiomatic-systems/Bento4` is the standing proof
+that a grant can sit in `Documents/LICENSE.txt`, a **subdirectory** no flat spelling list reaches.
+Those 22 are recorded as *not found by this instrument*, not as ungranted.
+
+<!-- as-of-scope: END pass 173. -->

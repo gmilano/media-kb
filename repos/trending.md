@@ -4,6 +4,94 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 173) — 🥇🥇🥇 **the fix pass 172 prescribed for the branch defect LOSES more licences than it finds — 7 against 4 on the exact population it was designed for**
+
+`172-R2` is this KB's newest reading rule: `pimcore/pimcore`'s trunk is `2026.x`, every licence sweep
+here guessed `master|main|develop`, so a 24,927 B grant was reported absent — **stop guessing, resolve
+`HEAD`.** That instruction was published and never run. This pass ran it, on **all 147** catalogued
+repositories whose trunk is none of the three, reading the same 12 spellings two ways in one pass:
+
+| reader | grants found |
+|---|---|
+| found by **BOTH** | 114 |
+| found **only by resolving HEAD** — the remedy's GAIN | **4** |
+| found **only by guessing** — the remedy's LOSS | **7** |
+| found by neither | 22 |
+
+**Net −3 on its own population.** What a HEAD-only reader throws away:
+`ElvishArtisan/rivendell` (`v4`, `COPYING` 17,992 B — the radio-automation system this KB cites in 37
+places), `SillyTavern/SillyTavern` (`release`, 34,523 B), `Gnucash/gnucash` (`stable`, 19,423 B),
+`mealie-recipes/mealie` (`mealie-next`, 34,523 B), `LibrePhotos/librephotos` (`dev`, 1,067 B),
+`vale-cli/vale-action` (`reviewdog`, 1,079 B) and `xspanger3770/GlobalQuake` (`announcement`, **1,069 B
+of MIT** — a grant this KB has published correctly since pass 30, which the remedy would have deleted).
+
+**The mechanism:** a project whose head is a `release`/`stable`/`dev` line often keeps its licence on
+the mainline only. **The correct reader is the UNION of both**, which is what
+`p173-redundant-terminator/licread2.sh` does. `173-R3`.
+
+## 2026-12-26 (pass 173) — 🥇🥇🥇 **`raw.githubusercontent.com` answers 200 for `master` on a repository that has no `master` ref — so a 200 from a guessed branch is not evidence the branch exists**
+
+The natural conclusion from the branch census was that the broadcast interop layer is **invisible** to
+a guessing reader. The control refuted it in one call, and then refuted the explanation twice more:
+
+| probe | result |
+|---|---|
+| `raw…/AMWA-TV/is-04/main/README.md` | **404** |
+| `raw…/AMWA-TV/is-04/master/README.md` | **200, 1,075 B** |
+| `raw…/AMWA-TV/is-04/v1.3.x/README.md` | **200, 1,075 B — byte-identical** |
+| `git ls-remote --heads AMWA-TV/is-04` | `gh-pages`, `v1.0.x`, `v1.1.x`, `v1.2.x`, `v1.3.x` — **no `master`, and no `master` tag either** |
+| `raw…/AMWA-TV/is-04/zzqq-nonexistent-173/README.md` | **404** |
+| `raw…/ranajahanzaib/article50-provenance-labeller/master/README.md` (only branch: `main`) | **200** |
+| …same repo, `/develop/`, `/trunk/`, invented | **404, 404, 404** |
+| `raw…/pimcore/pimcore/master/README.md` **and** `/main/` | **404 and 404** |
+
+So it is **not** a blanket fallback, **not** "repositories that once had a master", and **not**
+universal. **Two explanations were built during this pass and the controls killed both**; the
+mechanism is left undetermined on purpose rather than invented. What is measured is the consequence:
+
+> **`173-R2`: the bytes are right and the PROVENANCE is wrong.** A row recording "file-verified on
+> `master`" may name a ref the repository does not have. This is `165-R14` with the sign flipped —
+> there a blocked host's `000` was read as a 404; here the channel answers **too generously** and a
+> reader that does not notice records a branch as evidence.
+
+An immediate consequence for the measurement above: an unknown share of the **114 "found by BOTH"**
+are this alias resolving the guess for the guesser, so **net −3 is a floor, not a point estimate.**
+
+## 2026-12-26 (pass 173) — 🥇🥇 **the first whole-catalogue link-rot figure in 173 passes: 19 of 4,188 rows (0.45 %) — and a quarter of the first answer was this KB's own printed controls**
+
+Every prior pass measured rot on the **20–50 repositories it cited** and reported 0.0 %. This pass
+resolved **all 4,289 distinct slugs** in the eight content files (`git ls-remote --symref`, 0.34 s
+each, `-P6`, **no sampling**). First answer: **31 unresolved**. Re-probed **serially**, because a
+timeout under `-P6` is not a dead repository, all 31 stayed dead — and then context classification
+took the number apart:
+
+| class | count | why it is not rot |
+|---|---|---|
+| **catalogue table rows** | 4,188 | the real denominator |
+| prose-only mentions | 92 | discussed, not catalogued |
+| **this KB's own PRINTED NEGATIVE CONTROLS** | 4 | `gmilano/invented-164-xyz`, `gmilano/pass79-negative-control-xyz`, `bytedance/deer-flow-DOES-NOT-EXIST-158`, `contentauth/c2pa-rs-INVENTED-171` — **`173-D1`**, invented on purpose under `168-R1` |
+| **documentation placeholders** | 5 | `OWNER/REPO`, `owner/repo`, `repos/`, `search/repositories` — **`173-D2`**, scooped out of `gh api` command examples |
+
+**True rot: 19 of 4,188 = 0.45 %**, under the 1 % bar on a population **~200× larger** than any
+previous pass measured. The dead rows, for a future pass to correct:
+`openooh/creative-formats`, `openooh/measurement-spec`, `openooh/screen-id` (**an entire
+standards organisation gone**), `genmoai/mochi`, `cwackerfuss/react-wordle`,
+`OwlTing/AI_basketball_games_video_editor`, `TomsFaire/Yodeck-MCP`, `scripta/escriptorium`,
+`BoundaryLouseDisplay/avid-media-composer-enterprise`, `clombion/urbankiz-language-playground`,
+`codexoy/trademark-monitoring-app`, `cranberrymuffin/auditionwithme`, `deploynode7930/studiobinder`,
+`drewsum/film_scanner`, `evan-grayaj9008/cap231-checker-2026`, `lukashanes/adclare.eu`,
+`mdxedia/Awsome-Cash`, `prathm7181/psychic-memory`, `rodolfostanic/teleponto`,
+`techinz/browsers-benchmark`, `vishnu-1709/strobeproof`.
+
+**And `173-D3`/`173-D4`, my own instrument, twice in the same run:** a control-detector keyed to the
+**LINE** rather than to the **SLUG** reclassified three real catalogued repositories as controls —
+including `ColinGPT9/clips-studio`, which is pass 170's repaired row and pass 172's single
+accusation — and a no-grant detector matching `no licence` anywhere in a row **accused
+`xspanger3770/GlobalQuake`, whose cell says "The API reported no licence; the file says MIT"**. Both
+are the same family as `170-R3` and `171-D2`: **a matcher that matches the words it was told to look
+for, wherever they appear, including inside the KB's own correction notice.** The KB was right both
+times.
+
 ## 2026-12-26 (pass 172) — 🥇🥇🥇 **the three repos a 16-spelling sweep could not read were already catalogued HERE, one of them byte-exact 35 days on — and the defect was the BRANCH list, not the spelling list**
 
 Nomination 3 named three of the 50 most-cited repositories that returned **no grant file in 16

@@ -7,7 +7,10 @@ updated: 2026-12-26
 # 🏗️ Foundational Repos — Media & Entertainment
 
 > The layer under the agents: codecs, timelines, colour, quality metrics, ASR, streaming.
-> All rows verified 2026-11-21 (existence, stars, last push, license-file read where needed).
+> ⚠️ **AS-OF, corrected in pass 171 — this header used to read "All rows verified 2026-11-21", and
+> that was false for 2,650 of the 2,675 rows below it (99.1 %).** The 2026-11-21 sweep covers the **25**
+> rows that existed on that date; the rest are dated by the pass section they sit in. Verification per
+> row is unchanged: existence, stars, last push, and a **licence file actually read**. Audited by `make asof`.
 >
 > **The finding that shapes this file:** in M&E the *permissive* open source is the **pipeline and
 > standards layer** (Academy Software Foundation, Netflix, Apache-licensed players), while the
@@ -15649,3 +15652,59 @@ holder**. ViMax's `−1` is not a violation: the constant 1,057 already includes
 the year and the holder, and with **no holder the space is gone too**. Lychee's `+49` is a second
 copyright line. **1 of 4 exact in media against 6 of 6 in healthcare — the formula does not measure
 a licence, it measures how a corpus writes attribution**, and two corpora write it differently.
+
+## Pass 171 (2026-12-26) — the AS-OF plane: the legal-corpus repositories are infrastructure, and this pass used them as such
+
+> **Read the as-of note at the top of this file first** — it was corrected this pass.
+
+The most consequential repositories this pass touched are not media tools. They are **statute
+mirrors**, and they are now the channel through which this KB reads primary law when an official host
+refuses. Healthcare's `3052-R7` opened this channel; pass 170 used it for the Korean Act; this pass
+used it for the Korean **Enforcement Decree** and tested it, with controls, against California.
+
+| repo | what it holds | licence | why it matters here |
+|---|---|---|---|
+| [yjroot/korea-law](https://github.com/yjroot/korea-law) | 대통령령 and 법률, one markdown file per instrument, YAML front matter carrying **법령ID, 공포일자, 공포번호, 시행일자, 소관부처** and the canonical `law.go.kr` source URL | — | **Mirror 1.** The front matter is what makes it auditable: the Decree's own 법령ID **015032** distinguishes it from the Act's `014820` |
+| [wellsa-ai/law-kr](https://github.com/wellsa-ai/law-kr) | same corpus, `kr/대통령령/…` layout, article text inside fenced blocks | — | **Mirror 2.** Article 23 normalises to **byte-identical** against mirror 1 |
+| [legalize-kr/legalize-kr](https://github.com/legalize-kr/legalize-kr) | `kr/<act>/시행령.md` layout | — | **Mirror 3.** Differs from the others only by markdown list escaping |
+| [lexifina/united-states-california-law](https://github.com/lexifina/united-states-california-law) | California **session laws** by chapter: `session-laws/{year}/chapter-NNNN.md` | — | The right shape for SB 1050 (Chapter 246, 2026) and **it stops at 2025** — 917 / 1,015 / 803 files for 2023–25, **0 for 2026** |
+| [stanford-developers/legislation-tracker](https://github.com/stanford-developers/legislation-tracker) | per-session bill metadata incl. the **official legislative digest**, author, topics and `last_action` | — | Carried the chaptering record that corrected two of this KB's North America claims |
+
+⚠️ **Licence column deliberately empty.** These five were used as *sources*, not as code to build on,
+and none was licence-read this pass. **Writing a licence here that was not read from the file is the
+error this whole plane is about** — the cells stay empty until a pass reads them.
+
+### The asymmetry, stated as a property of the channel
+
+**Korea's statutory text is reachable and California's is not, and neither fact is about the
+jurisdiction.** Korea has three independent open-source mirrors of its law register carrying
+machine-readable instrument IDs. California has one corpus, correctly structured, a session behind.
+A pass that reports "no primary source for North America" without naming that cause has reported the
+reach of its channel as a property of the law.
+
+### 🥇 "MAM" is a total captor, and the captor is itself evidence
+
+`search/repositories` for `"media asset management" OR "MAM" in:name,description stars:>50 pushed:>2026-11-01`:
+
+| rank | repo | what it actually is |
+|---|---|---|
+| 1 | `state-spaces/mamba` ★19,067 | an SSM architecture |
+| 2 | `mamedev/mame` ★10,845 | an arcade emulator |
+| 3 | `mamba-org/mamba` ★8,135 | a package manager |
+| 4–5 | `mwilliamson/mammoth.js`, `python-mammoth` | .docx → HTML converters |
+| 6 | `cuevhv/mamma` ★941 | markerless motion capture |
+| 7 | `aimagelab/mammoth` ★856 | a continual-learning framework |
+| 8 | `hyoo-ru/mam_mol` ★744 | a reactive UI framework |
+
+**0 of 8 are media asset management.** The acronym is a substring of `mamba`, `mame`, `mammoth` and
+`mam_mol`, and the quoted long form returned nothing above 50 stars at all. **This KB has recorded
+"there is no open broadcast MAM" for eight passes; this pass adds that the category cannot even be
+*addressed* by its own name in this channel** — which is a weaker claim than absence and a more
+honest one. Added to the unusable-token list.
+
+🔴 **A second query in the same batch failed the same way and I nearly published it:**
+`subtitle OR dubbing OR broadcast AI in:name,description stars:>100` returned `openclaw/openclaw`,
+`deepseek-ai/deepseek-harness`, `n8n-io/n8n`, `AutoGPT` and `langgenius/dify` — **general agent
+infrastructure, zero media**. GitHub's `OR` does not bind to the `in:` qualifier the way the query
+reads, so the media terms stopped constraining anything. A bare-eye reading of the result list is the
+only thing that caught it.

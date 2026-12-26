@@ -4,6 +4,113 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 171) — 🥇🥇🥇 **this KB told its readers "Every row below was verified on 2026-11-21" above 6,041 rows, and 5,976 of them did not exist on that date**
+
+Pass 170's nomination 1 asked for an **as-of column** on the licence cell, because `170-D1` (a row
+correct when written, gone stale when the project relicensed) and `170-D2` (a row never true) are
+indistinguishable without one. Before adding a column, this pass tested the as-of claim this KB
+**already ships** — three prose headers, one at the top of each catalogue file.
+
+| file | the claim it carried | rows below it | rows that **postdate** the claim |
+|---|---|---|---|
+| `agents/top.md` | *"Every row below was verified on 2026-11-21"* | 2,229 | **2,203 — 98.8 %** |
+| `repos/foundations.md` | *"All rows verified 2026-11-21"* | 2,675 | **2,650 — 99.1 %** |
+| `verticals/solutions.md` | *"All rows verified 2026-11-21"* | 1,137 | **1,123 — 98.8 %** |
+| **total** | | **6,041** | **5,976 — 98.9 %** |
+
+Measured with `git blame` author-time per line — committed history, in every clone, **no network call
+and no cached census** (`165-R9`). The header in `agents/top.md` is itself blamed to
+**2026-11-21T04:54:41Z**, so the comparison is against the moment the claim was written, not against
+midnight. The repository's history runs back to **2026-07-02** and is not shallow, so blame is not
+history-bounded: the 2,203 rows genuinely postdate the claim above them.
+
+⚠️ **A sweep dated 2026-11-21 did happen.** It covers the **26 / 25 / 14** rows that existed on that
+date. What was false was the word *every*.
+
+### What this says about nomination 1
+
+**A census-stamped as-of column would have been worse than no column at all.** It dates every row by
+the day the gate last ran — which is *today*, for all 4,143 repositories — and tells a client nothing
+about a row written in pass 131. The date a licence cell needs is the date **that cell** was read,
+and this KB already writes it for exactly **7 cells** (`(read 2026-12-26)`, all of them pass 170's
+own corrections) out of more than five thousand.
+
+🔴 **And the claim decays by construction.** The headers this gate scores as *true* are the ones
+written **today** — a file-level as-of is true only on the day it is written, and this KB appends to
+these files every pass. **The three false headers were not a mistake made once; they were a true
+sentence left in place for 35 days.**
+
+### The repair, and the gate that can see it
+
+Corrected in place (`163-R6`): each header now states what the 2026-11-21 sweep actually covers, and
+points a reader to the **pass section** a row sits in as its real as-of date. The gate is
+`compose/code/p171-as-of/asof_audit.py`, wired into `make asof`, and it **went from 3 accusations to
+0 because of a change to the content** — which is the property `170-P2` found pass 169's withholding
+rule did not have. A rule in the call path that cannot move the output is decoration; this one moved.
+
+It also reports, without accusing, **40 further as-of claims** inside dated pass sections. Those were
+true of their own section when written. Rewriting them would be rewriting history, which this KB
+forbids for exactly these two files, so the gate reports them and leaves them alone.
+
+## 2026-12-26 (pass 171) — 🥇🥇 **two relicensings, and the project that solved this KB's problem by writing the as-of date into the licence file itself**
+
+Nomination 1's letter: re-verify the licence of the ~50 most-cited repositories by **reading the
+file** and the `NOTICE`, never the badge. 47 of 50 reached; 3 carry no grant file in 16 spellings ×
+3 branches (`axiomatic-systems/Bento4`, `pimcore/pimcore`, `resourcespace/resourcespace`).
+
+| repo | relicensing | crosses permissive ↔ copyleft? | was this KB already right? |
+|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | **MIT → GPL-3.0-or-later** at v2.4.0 | 🔴 **yes** | ✅ yes — recorded as `GPL-3.0-or-later`, *"said MIT"* |
+| [directus/directus](https://github.com/directus/directus) | GPL-3.0 → BSL → **Monospace Sustainable Core License 1.0** | 🔴 to source-available | ✅ yes — and it names the earlier `BSL` record as wrong |
+
+🥇🥇🥇 **`mcp-for-blender`'s `LICENSE-MIT` is the as-of column, written by the project:**
+
+> *"MCP for Blender was released under the MIT License below up to and including version 2.3.4
+> (commit `6105436`). Those versions, and contributions made under them, remain available under it.
+> From version 2.4.0 on, MCP for Blender is licensed under the GNU General Public License, version 3."*
+
+**A second licence file is not always a second grant and not always a REUSE shelf (`167-R7`) — here
+it is a DATED one.** The project states the boundary, the version, and the commit. Nomination 1
+asked this KB to invent a column that one of its own most-cited repositories already ships.
+
+### And the class was not new — it was retired as a curiosity nine passes ago
+
+| pass | what it did |
+|---|---|
+| **162** | found `162-R5`: a canonical MIT file **pinned to a version boundary** — this same repo. Named it *"model licence time"*, shipped a gate as `P73` |
+| **163** | `163-P3` predicted ≥ 3 more time-scoped grants across all 1,384 MIT rows. Measured **ZERO**. Declared `162-R5` **"a curiosity, not a class"** |
+| **170** | found `170-D1` and nominated *"DATE THE LICENCE COLUMN — `170-D1` IS A CLASS, NOT AN INCIDENT"* |
+| **171** | both are the same class, and **163's sweep could only ever find its own half of it** |
+
+🔴 **Pass 163 swept for the wrong artefact.** It looked for *time-scoping text inside a licence
+file* — which `mcp-for-blender` has and `170-D1` does not. `mosys/opentrackio-cpp` relicensed with
+**no trace in the grant file at all**; pass 170 could only prove it from `NOTICE` prose. **The two
+halves of licence-time are detectable by two different instruments, and each is blind to the other's
+case.** A sweep that finds one and declares the class empty has measured its own reach.
+
+**Sixth reproduction of `168-R2`** — a nomination describes the state of the pass before last, and
+what a pass remembers least reliably is what it already knows.
+
+### Verified new rows this pass
+
+| agent | repo | licence (file-read) | ★ | last push | what it does |
+|---|---|---|---|---|---|
+| video-shotcraft | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | **Apache-2.0** (`LICENSE` 11,340 B, canonical) | 29,200 | 2026-12-24 | Cinematic, editable AI video production driven as a Claude Code / Codex skill. Agent-native by construction, not an app with an API bolted on. |
+| openmotion | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | **Apache-2.0** (`LICENSE` 11,358 B, canonical) | 21,025 | 2026-12-26 | Reference-driven motion graphics; positions itself as the open CapCut/Claude-Motion alternative. |
+| brag | [latent-spaces/brag](https://github.com/latent-spaces/brag) | **MIT** (`LICENSE` 1,076 B) | 24,928 | 2026-12-21 | Turns a finished project into a short promotional video. Narrow, but the promo-cut brief is a real studio ask. |
+
+All three verified alive by `git ls-remote` with a printed control pair. **Three real rows, and the
+count is three** — the two other candidates surfaced (`hypit-ai/hypit`, `HBAI-Ltd/Toonflow-app`) were
+**already catalogued here, and already correct**: `hypit` is recorded as *modified Apache-2.0
+(source-available)*, which is exactly what its 3,299 B `LICENSE` says, with a **multi-tenant and
+commercial-redistribution carve-out** that makes it unusable as a hosted-service base.
+
+🥇 **`148-R3`'s MIT byte formula gains two PREDICTIVE exacts in media**, both with the single
+non-empty copyright line the formula requires: `Toonflow-app` **1,065 B = 1,057 + len("HBAI-Ltd")=8**,
+`brag` **1,076 B = 1,057 + len("Shunit Haviv Hakimi")=19**. Media moves from **1 of 4** exact to
+**3 of 6**, and the three misses remain an empty holder, a four-digit holder and a second copyright
+line — the conditions pass 170 named.
+
 ## 2026-12-26 (pass 170) — 🥇🥇🥇 **the gate found its first real defect in 170 passes, and it is an UNDER-claim: this KB told clients that an Apache-2.0 project was AGPL-3.0 and warned them off a hosted service it expressly permits**
 
 Pass 169's nomination 1 asked for the licence predicate to be made **symmetric** and sealed the

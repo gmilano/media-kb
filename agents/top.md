@@ -7,9 +7,14 @@ updated: 2026-12-26
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
 
 > Open source agents and generative models for M&E. Focus: MIT / Apache 2.0 / BSD — what Globant can build on.
-> **Every row below was verified on 2026-11-21**: existence via `git ls-remote`, stars + last-push via
-> GitHub `search/repositories`, and license by reading the actual LICENSE file where the API returned
-> `NOASSERTION`. Star counts are point-in-time, not carried forward from earlier cycles.
+> ⚠️ **AS-OF, corrected in pass 171 — this header used to read "Every row below was verified on
+> 2026-11-21", and that was false for 2,203 of the 2,229 rows below it (98.8 %), because they were
+> added to the file *after* that date.** A sweep dated 2026-11-21 did happen, and it covers the **26**
+> rows that existed on 2026-11-21. Every row carries its own evidence instead: existence via
+> `git ls-remote`, stars + last-push via GitHub `search/repositories`, and licence by **reading the
+> LICENSE file** — never the badge alone. Star counts are point-in-time. **A cell with no date of its
+> own was verified on the date of the pass section it sits in** (`## YYYY-MM-DD (pass NNN)`), which is
+> the only as-of this KB can actually warrant. Audited by `make asof`.
 
 ## Tier 1 — Permissive, actively maintained (safe to build on)
 
@@ -14479,3 +14484,59 @@ in the same batch return live 2026 timestamps (ViMax 2026-12-25, VideoLingo and 
 GitHub's archived flag passes both of these. A star floor passes ShortGPT at 8,296. Only the
 `pushed_at` date separates them from live work, and that is precisely the column
 `168-R4` records roundups as getting wrong — now a **third consecutive pass**.
+
+## Pass 171 (2026-12-26) — the AS-OF plane: three verified new agents, and the licence re-read of the 50 most-cited
+
+> **Read the as-of note at the top of this file first.** It was corrected this pass: the header used
+> to claim every row below it was verified on 2026-11-21, and **2,203 of the 2,229 rows below it
+> postdate that date**. A row's real as-of is the pass section it sits in.
+
+### New rows — three, and the count is three (`170-R10`: fewer real rows always beat padding)
+
+| Agent | Repo | License (file-read, `(read 2026-12-26)`) | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| video-shotcraft | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | **Apache-2.0** — `LICENSE` 11,340 B, canonical text, 0 added terms | 29,200 | 2026-12-24 | Cinematic, editable AI video production, shipped as a **Claude Code / Codex skill** rather than an app. The agent-native shape: the orchestrator is the client, not a bundled UI. |
+| openmotion | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | **Apache-2.0** — `LICENSE` 11,358 B, canonical | 21,025 | 2026-12-26 | Reference-driven motion graphics; the open alternative to CapCut-class motion tooling. Permissive at a layer this KB has mostly found copyleft. |
+| brag | [latent-spaces/brag](https://github.com/latent-spaces/brag) | **MIT** — `LICENSE` 1,076 B = 1,057 + `len("Shunit Haviv Hakimi")`=19, **formula exact** | 24,928 | 2026-12-21 | Turns a finished project into a short promotional cut. Narrow scope, but the promo-cut brief is a real and recurring studio ask. |
+
+All three verified alive by `git ls-remote` against a printed real/invented control pair; licence read
+from the file, never from the badge.
+
+### Already here, and already right — the rows this pass tried to add and could not
+
+| candidate | why it is not a new row |
+|---|---|
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | already catalogued as **modified Apache-2.0 (source-available)**, which is exactly what its 3,299 B `LICENSE` says. ⚠️ Re-read this pass: the carve-outs are **multi-tenant service** and **commercial redistribution** — *"you may not use the Hypit source code, or any derivative work of it, to operate a multi-tenant environment"*. **Internal enterprise use and single-organisation render backends are expressly permitted.** Unusable as a hosted-service base; usable as an internal one. |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | already catalogued. MIT re-confirmed by file: 1,065 B = 1,057 + `len("HBAI-Ltd")`=8, **formula exact** |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | already catalogued. Apache-2.0 re-confirmed (11,340 B + 84 B `NOTICE`) |
+| [JuneYaooo/awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | already catalogued. ★500, **still no licence file** — a trending list that grants nothing |
+| [cclank/lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) | already catalogued. ★496, MIT badge, last push 2026-10-07 |
+
+### The licence re-read — nomination 1's letter, 50 most-cited repositories
+
+47 of 50 reached. **Three carry no grant file in 16 spellings × 3 branches**:
+`axiomatic-systems/Bento4`, `pimcore/pimcore`, `resourcespace/resourcespace` — recorded as *no grant
+file found by this probe*, **not** as unlicensed (`170-R9`: a census reading only `LICENSE*` cannot
+see a composite grant, and `LICENSE-CODE` carried one last pass).
+
+| repo | published cell | file read 2026-12-26 | verdict |
+|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | `GPL-3.0-or-later` *(said MIT)* | `LICENSE` 35,149 B **GPL-3.0** + `LICENSE-MIT` 1,410 B **dated to ≤ v2.3.4** | ✅ **KB right** — and the repo ships its own as-of |
+| [directus/directus](https://github.com/directus/directus) | `Monospace SCL 1.0`, 4,481 B | `license` 4,481 B, **"Monospace Sustainable Core License, Version 1.0"**, abbreviation `MSCL-1.0-GPL`, © 2026 Monospace Inc. | ✅ **KB right**, incl. the Competing-Use prohibition |
+| [videojs/video.js](https://github.com/videojs/video.js) | `Apache-2.0` (870 B read) | `LICENSE` 870 B — the **APPLIED** Apache notice + a Brightcove **trademark** notice | ✅ **KB right** — confirms `Trend 773`: a short Apache file is applied, not truncated |
+| [blender/blender](https://github.com/blender/blender) | GPL family | `COPYING` **302 B** — *"Blender uses the GNU General Public License, which describes…"* | ✅ KB right; the file is a **pointer**, not a grant, and the gate declined to classify it |
+| [odoo/odoo](https://github.com/odoo/odoo) | LGPL | `LICENSE` 43,529 B, LGPL behind a copyright-pointer preamble | ✅ KB right (`169-R3` preamble shape) |
+| [koosoli/OpenShotDesigner](https://github.com/koosoli/OpenShotDesigner) | GPL-3.0 | `LICENSE` 35,809 B, GPL-3.0 behind a **project-title preamble** | ✅ KB right |
+| 41 further rows | — | — | ✅ **no disagreement** |
+
+🔴 **Zero defects in 47 repositories re-read live.** Pass 170 found the first two in this KB's
+history; this pass found none, and the two relicensings it did find were **both already corrected
+here**. The accusation count that matters is the one that could have been non-zero.
+
+### The NOTICE files, read as EVIDENCE and never as a grant (`165-R12`)
+
+| repo | what the `NOTICE` records |
+|---|---|
+| [opengateapp/opengate](https://github.com/opengateapp/opengate) | derivation from **CineSched 5.0, GPL-3.0** (scheduling cascade, strip palette, date shifting) and attribution to Inwood Park Productions' free tools. **A GPL-3.0 provenance chain stated in prose, not in the grant** — read it before vendoring |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | a **rename**: *"ClipForge (formerly 带货剪手 / daihuo-jianshou)"*, AGPL-3.0 restated in Chinese with the network-service clause spelled out |
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox), [dream-num/openworkspace](https://github.com/dream-num/openworkspace), [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | standard Apache-2.0 attribution notices, no licence event |

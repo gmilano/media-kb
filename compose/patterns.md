@@ -24194,3 +24194,118 @@ them off a hosted service Apache-2.0 permits.
 8. **Date the licence column.** `170-D1` was correct when written and became false when the project
    relicensed. A licence is a property of a repository **at a time**, and a catalogue without that
    column cannot tell a stale cell from a wrong one.
+
+## Pattern 499 — The Korean compliance boundary, drawn from the Enforcement Decree (APAC, supersedes the duty model in `Pattern 497`)
+
+**Who it is for.** Any studio, broadcaster or agency generating media with AI for a Korean market,
+or running a Korean delivery arm.
+
+**What changed.** `Pattern 497` was built from Article 31 of the AI Basic Act alone, and the Act
+delegates **method and exceptions** to the Presidential Decree. This pass read 제23조 of that Decree
+(법령ID **015032**, in force **2026-01-22**) from three mirrors. Two of its clauses move the build.
+
+### Step 1 — classify the pipeline before you design anything
+
+```
+                    is the output provided to anyone outside your organisation?
+                                   │
+                 ┌─────── no ──────┴────── yes ───────┐
+                 ▼                                     ▼
+   ¶④(2) INTERNAL-USE EXEMPTION                 FULL DUTY ¶①–¶③
+   내부 업무 용도로만 사용되는 경우
+   previz · rough cuts · internal              and now pick the branches
+   localisation · archive triage · QC           by CLASS (step 2)
+                 │
+                 ▼
+   no transparency duty at all,
+   and no AGPL network clause either —
+   SAME TRIGGER, both cleared at once
+```
+
+⚠️ **Do not build a labelling pipeline for internal work.** It is the single most common over-build on
+this plane, and the Decree disapplies the duty for it in terms.
+
+### Step 2 — for external provision, build the three branches by class, not by strictness
+
+| branch | what it needs | cheapest compliant implementation | fineable? |
+|---|---|---|---|
+| **¶①** advance notice that the product runs on high-impact/generative AI | **one** of: on the product · **in the contract, user manual or terms of use** · posted where the product is provided · a Ministry-recognised method | **a clause in the terms of use.** No per-asset work | 🔴 **yes — 제43조, the only directly fineable branch** |
+| **¶②** marking of generative output | **either** human-perceptible **or** machine-readable — and if machine-readable, the generative origin must *additionally* be announced **at least once** by notice text or audio | a visible credit/bug **or** C2PA **plus** a one-time on-screen or spoken notice | not directly |
+| **¶③** clear notice for realistic synthetic sound/image/video | a form the user **clearly recognises**, accounting for confirmability by sight/hearing/software and the **age and physical or social condition** of the main users | an accessible notice — captioned *and* audible | not directly |
+
+🔴 **The inversion to tell a client first:** the branch that carries the penalty is the one a lawyer
+discharges in an afternoon, and the branches that cost engineering carry no direct fine. Build ¶① on
+day one; schedule ¶② and ¶③ as product work.
+
+🔴 **And do not ship provenance alone.** `C2PA` embedding satisfies ¶②'s *machine-readable* limb only
+**with** the once-per-output human announcement. A roadmap that ends at "we watermark everything" is
+non-compliant under a statute that never uses the word.
+
+### Step 3 — wire it
+
+| layer | repo | licence (file-read) | role |
+|---|---|---|---|
+| provenance | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) + [c2patool](https://github.com/contentauth/c2patool) + [c2pa-python](https://github.com/contentauth/c2pa-python) | **MIT / Apache-2.0 dual** (`LICENSE-MIT` 1,083 B, `LICENSE-APACHE` 11,335 B) | the ¶② machine-readable limb. **Dual-licensed, so a client picks the one its policy allows** |
+| the ¶② announcement | your player or renderer | — | burn-in, bug, or a TTS line. **This is the mandatory half** |
+| ¶③ accessible notice | [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) `LICENSE.txt` 11,357 B **Apache-2.0** | | place the notice on the timeline so it survives conform |
+| exemption evidence | — | — | ¶④(1) is an **obviousness** test: if the product name and screen make AI use obvious, keep the screenshot. It is a defence you must be able to show |
+
+**Falsifier for this pattern.** If the Ministry of Science and ICT issues a 고시 under ¶④(3) that
+narrows the internal-use exemption, step 1 collapses and every internal pipeline re-enters scope.
+That notice is the thing to watch, and it is **not** in the Decree — pass 172 should probe for it.
+
+## Pattern 500 — Dating an inherited catalogue, for anyone who bought or merged someone else's repo list
+
+**Who it is for.** A studio inheriting a technology catalogue — from an acquisition, a prior vendor,
+an internal wiki, or a KB like this one — and deciding what it can build on.
+
+**The defect this pattern exists to prevent** was found in this KB, about this KB. Three catalogue
+files carried a prose header reading *"Every row below was verified on 2026-11-21"*, and **5,976 of
+the 6,041 rows below those headers did not exist on that date**.
+
+### The rule
+
+> **A file-level verification date is not an as-of date. It is true only on the day it is written,
+> and it becomes false the next time the file is appended to.**
+
+### The recipe, and it needs no network
+
+```bash
+# 1. Which rows postdate the claim that sits above them?
+git blame --line-porcelain -- CATALOGUE.md \
+  | awk '/^author-time /{t=$2} /^\t/{print t"\t"substr($0,2)}' \
+  > rows.tsv
+# 2. Compare each data row's author-time to the nearest preceding verification header.
+#    Attribute to the NEAREST header, never to all of them: the spans NEST, and summing
+#    "rows below each header" double-counts. Mine inflated 7,077 to 48,856 — 6.9x.
+# 3. Classify a claim as file-level ONLY if it stands before the first '## ' heading.
+#    A line-number test is wrong for any file whose newest section is PREPENDED.
+python3 -I asof_audit.py .        # compose/code/p171-as-of/asof_audit.py
+```
+
+### What to do with the answer
+
+| finding | action |
+|---|---|
+| header true for every row below it | leave it; re-run on every append |
+| header false for some rows | **do not add an as-of column — delete the false claim.** State what the sweep actually covered, and point readers to the per-section date |
+| no date anywhere | the catalogue is undated, which is **more honest** than a false date and should be said in one line |
+
+🔴 **Do not stamp the column from the census.** A census-dated as-of marks every row with the day the
+gate last ran — today, for every row — and tells a reader nothing about a row written months ago. It
+converts an absent fact into a false one.
+
+### Two things to read before trusting any licence cell you inherited
+
+1. **The `NOTICE`, as evidence and never as the grant** (`165-R12`). `mosys/opentrackio-cpp`'s
+   relicensing was provable *only* from `NOTICE` prose. `opengateapp/opengate`'s `NOTICE` records a
+   **GPL-3.0 derivation chain** that its grant file does not mention.
+2. **The second licence file, which may be a DATED grant rather than a shelf.**
+   [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) ships `LICENSE` (GPL-3.0,
+   35,149 B) beside `LICENSE-MIT` (1,410 B) whose first sentence reads *"MCP for Blender **was**
+   released under the MIT License below **up to and including version 2.3.4 (commit 6105436)**… From
+   version 2.4.0 on … the GNU General Public License, version 3."* **That is the as-of column, written
+   by the project.** A catalogue that records this repo as "MIT" is not wrong about the past — it is
+   silent about the boundary, which is the part that decides whether a client may ship.
+   ⚠️ But not every second file is this: a REUSE `LICENSES/` directory is a **reference shelf**
+   (`167-R7`), and reading one as a grant would publish `kdenlive` and `krita` as MIT.

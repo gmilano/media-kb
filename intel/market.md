@@ -35021,3 +35021,145 @@ obligation where the statute writes a notice obligation and delegates the method
 from secondary sources, survived 169 passes, and was corrected by **one file fetch against a printed
 control**. Every remaining regional claim in this section marked *secondary* is exposed to the same
 failure, and **North America's three statutes are the largest unread block in this KB.**
+
+## Opportunities by region — pass 171 (2026-12-26): the AS-OF plane, **where the method layer of an APAC duty was read eleven months after it came into force, and the region with three statutes still has none of them read**
+
+> Every regional claim below is marked **primary** (read verbatim from a mirrored instrument against
+> printed controls) or **secondary** (taken from press, a law-firm alert or a vendor report). Pass 170
+> proved what secondary sourcing gets wrong: **the class of the obligation, not its date.**
+
+### North America
+
+**Grade: secondary, a 171st pass — and the reason is now named rather than asserted.**
+
+| what | status |
+|---|---|
+| California **SB 1050**, "False advertising: synthetic performers" | **primary-adjacent**: the official legislative digest read verbatim from a tracker mirror. *Chaptered by Secretary of State, Chapter 246, Statutes of 2026*, **2026-09-16**. Adds **Article 10 (commencing with § 17610)** to the Business and Professions Code |
+| operative date | **2027-01-01 — 6 days from this pass.** ⚠️ An **inference** from California's default effective-date rule, not a printed date. The first pass to run on or after 2027-01-01 can state it as in force |
+| New York synthetic-performer disclosure | in force **2026-06-09**; audio-only and translation-only excluded. Secondary |
+| Hawaii | July 2026. Secondary |
+| federal | an executive order pressing for a single federal framework against state rules; the **NO FAKES Act** (S.1367) reintroduced, not enacted. Secondary |
+| Canada | light since AIDA failed to pass. Secondary |
+
+🔴 **Two characterisations in this KB are wrong in CLASS and corrected this pass:** "signed
+2026-09-16" names the Governor for an act the **Secretary of State** performed, and "B&P § 17610"
+cites a commencing section as if it were the whole provision when the act adds an **Article**.
+
+⚠️ **Informed gap, with its cause:** the chaptered text is **unreachable through this session's
+channels**. `leginfo.legislature.ca.gov` is network-blocked (`000` for real *and* invented paths
+alike, proxy reporting *connect_rejected, HTTP 403*), and the one genuine California session-law
+corpus — `lexifina/united-states-california-law` — holds **917 / 1,015 / 803** files for 2023–2025
+and **0 for 2026**, against a must-hit control of 2,268. **North America remains the largest unread
+block in this KB**, now for a reason that is a property of the channel and not of the research.
+
+**Opportunity.** The six-day window is a **pre-operative sweep**, not a build: an agency shipping into
+California needs its existing creative inventory classified against a statute that becomes operative
+on 1 January. The commercial shape is an audit with a deadline, and the deadline is real.
+
+### EMEA
+
+**Grade: secondary. Unchanged this pass — and the standing eur-lex debt reaches its 41st pass.**
+
+- The **EU AI Act** remains the driver; the Parliament adopted its position on the **AI Act Omnibus**
+  simplification proposal by **569–45**. Article 50 transparency is the operative hook for this
+  industry; the 2026-12-02 marking deadline is pinned to the May 2026 Omnibus and does not postpone
+  deployer duties.
+- **DPP European Media Trends 2026** reports technology strategy reorganising around **AI and digital
+  sovereignty** — the sovereignty framing is what distinguishes EMEA demand from North America's.
+- An **imec/VUB** mapping (May 2026) argues adoption *"does not automatically translate into control,
+  revenue, or strategic autonomy."* ⚠️ Survey figure without its instrument (`165-R5`) — treat as a
+  claim, not a measurement.
+- **MENA**: Deloitte puts media/telecom AI adoption at **96 %** with a spread from **75 % (UAE)** to
+  **35 % (Lebanon)**; Arab media AI spending projected at **$520 m** in 2026. Secondary, vendor-adjacent.
+
+**Opportunity.** Sovereignty is a **hosting and data-residency** requirement before it is an AI
+requirement, and it is the one axis on which the copyleft platform layer is an *advantage*: a
+self-hosted AGPL-3.0 stack inside a client's own boundary satisfies sovereignty and, per this pass's
+Korean reading, triggers neither the network clause nor a disclosure duty while it stays internal.
+
+### APAC
+
+**Grade: 🥇 PRIMARY, and the only region whose METHOD layer this KB has read.**
+
+**Korea — 인공지능 기본법 시행령 (Presidential Decree), 법령ID 015032, 공포 2026-01-21 (no. 36053),
+in force 2026-01-22.** Article 23 read verbatim from **three independent mirrors**, byte-identical
+between two after normalisation, against printed controls.
+
+| finding | consequence for a studio |
+|---|---|
+| **워터마크 = 0** in the Decree, as in the Act | the watermark requirement every press report attributes to Korea is **in neither instrument** |
+| ¶② marking: human-perceptible **OR** machine-readable, and machine-readable **requires** at least one notice-text/audio announcement | **a provenance mark alone is not compliant.** The human-facing announcement is the mandatory half |
+| ¶① advance notice satisfiable **in the terms of use** | the only directly-fineable branch (제43조) is discharged by a contract clause |
+| ¶③ notice must suit **the age and physical/social condition** of the main users | accessibility is inside the duty — the second region to do this, after Mexico's Art. 29 |
+| 🔴 ¶④(2): **internal business use only → the duty may be disapplied entirely** | **the duty attaches at external provision, not at generation** |
+
+Elsewhere in APAC, secondary: Latham & Watkins records *"significant acceleration"* in enacted AI
+regulation over 12 months, sorting the region into binding risk-based frameworks (**Korea, Vietnam**),
+targeted regulation (**China**), and a third group; the APAC generative-AI-in-M&E market is forecast
+from **$1.97 bn (2024) to $20.7 bn (2034), CAGR 26.15 %** ⚠️ *market-research forecast, no instrument
+published*; the Asia-Pacific screen economy is reported heading toward **$200 bn**.
+
+⚠️ **Informed gap — JAPAN, and it is now MEASURED rather than unsearched.** Pass 170 recorded Japan as
+*not searched*. This pass searched it, and the result is the inverse of Korea's:
+
+| probe | result |
+|---|---|
+| `"人工知能関連技術の研究開発及び活用の推進に関する法律"` (the AI Promotion Act, by full title) | **940** |
+| `"生成AI" "表示" "ガイドライン" 総務省` | 632 |
+| `"AI生成" "表示義務"` | 311 |
+| `search/repositories` — a Japanese law corpus on the Korean pattern | 🔴 **0 repositories** |
+| controls | `"生成AI"` = 144,640 · must-miss = 0 |
+
+**Japan is reachable in commentary and unreachable in primary text**, because no Japanese equivalent
+of `yjroot/korea-law` exists in this channel. The top hit for the labelling probe is
+`kzinmr/ai-topics-cn :: china-ai-regulation.md` — **Chinese regulation discussed in Japanese**, a
+cross-jurisdiction captor. The gap is named, with its queries, and is not coverage.
+
+**Opportunity.** Korea is the only engagement in any region that can be scoped against a **read method
+layer**: the compliant boundary is known to the clause. `Pattern 499` is that engagement.
+
+### LATAM
+
+**Grade: secondary this pass; joint-first on primary-source grade across the KB's history (Mexico
+Art. 29, pass 167) — and first on coverage for an eleventh consecutive pass.**
+
+- **Brazil**: the Digital Child and Adolescent Statute (**Law 15,211/2025**) took effect March 2026;
+  **Decree 12,880/2026** covers generative AI services reachable by minors. Secondary.
+- **Mexico**: President Sheinbaum announced (September 2026) an expert committee to set AI limits;
+  several AI bills before Congress, **none advanced**. The read primary remains Art. 29 of the
+  audiovisual statute (pass 167).
+- **Uruguay**: first LATAM signatory to the Council of Europe AI Framework Convention (2025). **Peru**:
+  regulation to its AI law published September 2025.
+- **Newsroom governance is the regional specialism, and it is editorial rather than statutory**:
+  *Listín Diario* (Dominican Republic) issued AI guidelines January 2026; *El Comercio* (Peru)
+  published a ~10-page AI guide; **SiPreBA** with Heinrich Böll published *"Notes Toward Regulating
+  Artificial Intelligence in the Media"* (May 2026); FLIP (Colombia) and ADEPA (Argentina) run
+  adoption research. Aspen Digital (January 2026) proposed **shared regional AI assets and
+  collaborative licensing**.
+- Baker McKenzie: **no LATAM country has a mature harmonised AI regime**, and *"deepfakes and synthetic
+  media are rapidly becoming enforcement priorities."*
+
+⚠️ **Informed gaps, searched and recorded with their queries:** `"conteúdo sintético" "rotulagem"` =
+251 and `"inteligência artificial" "rotulagem" "publicidade"` = 266 for **Brazil**;
+`"contenido sintético" "Argentina" "etiquetado"` = 27 for **Argentina**;
+`"contenido generado por inteligencia artificial" Colombia` = 23 for **Colombia** — all above zero,
+all **commentary rather than instrument**, controls printed (`"inteligência artificial"` = 294,912,
+must-miss = 0). **These three were never empty; they were unsearched**, and that is a different
+statement.
+
+**Opportunity.** LATAM's demand is for **newsroom AI governance as a product** — policy, disclosure
+workflow and audit trail — because the region's outlets are writing those rules themselves and
+Aspen's regional-shared-asset proposal names the collaboration gap explicitly. It is the one region
+where the buyer is an editorial organisation rather than a compliance function.
+
+### Where the regions actually stand, per axis
+
+| axis | 1st | last |
+|---|---|---|
+| **primary-source grade** | 🥇 **APAC** — the only region with a **method layer** read | **North America** — three statutes, zero read, cause named |
+| **coverage** | 🥇 **LATAM** (11th consecutive pass) | — |
+| **permissive code ownership** | **APAC** (60 of 319 at pass 167) | **LATAM** (0 of 319) |
+| **instrument reachability** | **APAC** (3 mirrors, machine-readable IDs) | **North America** (host blocked, corpus a session behind) |
+
+**"Thinnest" is still said per axis and never as a global word** (`167`'s correction, an eleventh
+pass). LATAM is first on coverage, joint-first on source grade, and last on code ownership.

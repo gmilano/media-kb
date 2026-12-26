@@ -1,0 +1,69 @@
+pass 171 — every control PRINTED, never asserted (168-R1). Reproduce with the commands in README.md.
+
+[curl -sI as a verifier — the 16-pass rule RELOCATED]
+  HEAD 200  raw.githubusercontent.com/contentauth/c2pa-rs/main/LICENSE-MIT
+  HEAD 404  raw.githubusercontent.com/contentauth/c2pa-rs/main/LICENSE-INVENTED-NOT-A-FILE-171
+  HEAD 403  github.com/contentauth/c2pa-rs
+  HEAD 403  github.com/contentauth/c2pa-rs-INVENTED-171
+  => discriminates on raw.githubusercontent.com; fails CLOSED and identically on github.com.
+     The refusal is a property of the HOST, not of the method.
+
+[github.com 403 read WITH its message (167-R1)]
+  body (real AND invented, identical): "GitHub access to this repository is not enabled for
+  this session..." — a SCOPE refusal, carrying no information about existence.
+
+[git ls-remote as the existence oracle]
+  real     contentauth/c2pa-rs               -> f7f8d688...  ALIVE
+  invented contentauth/c2pa-rs-INVENTED-171  -> fatal: could not read Username  DEAD
+  link rot over 30 cited repositories: 0 DEAD = 0.0 %
+
+[search/code — Korean Enforcement Decree]
+  "인공지능 기본법 시행령"                                      =  36
+  "인공지능기본법 시행령"                                       =  80
+  "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 시행령"       = 127
+  positive control "인공지능 기본법"                            = 420
+  must-miss  "인공지능 기본법 시행령 제9999조 가짜"             =   0
+
+[Decree Article 23, three independent mirrors]
+  m1 yjroot/korea-law              50,946 B   인공지능=189  제N조=182  워터마크=0  표시=6
+  m2 wellsa-ai/law-kr              67,610 B   인공지능=243  제N조=287  워터마크=0  표시=6
+  m3 legalize-kr/legalize-kr       61,916 B   인공지능=224  제N조=239  워터마크=0  표시=6
+  Art. 23 span, normalised: m1 == m2 EXACTLY (800 chars). m3 differs by markdown escaping only.
+  inside the Art. 23 span: 워터마크=0/0/0 against positive controls
+    사람이 인식할 수 있는 방법 (human-perceptible) = 1/1/1
+    기계가 판독할 수 있는 방법 (machine-readable)  = 1/1/1
+    내부 업무 용도로만 사용되는 경우 (internal-use exemption) = 1/1/1
+    표시=6/6/6   고지=4/4/4
+
+[California SB 1050 — host probe, 165-R14 sixth reproduction]
+  GET 000  leginfo.legislature.ca.gov .../billTextClient.xhtml?bill_id=202520260SB1050
+  GET 000  leginfo.legislature.ca.gov .../billTextClient.xhtml?bill_id=202520260SB999999   <- INVENTED
+  GET 000  leginfo.legislature.ca.gov .../codes_displaySection.xhtml?lawCode=BPC&sectionNum=17610
+  GET 000  leginfo.legislature.ca.gov .../codes_displaySection.xhtml?lawCode=BPC&sectionNum=99999 <- INVENTED
+  proxy message: "connect_rejected, HTTP 403 (this session's network settings don't allow this host) x4"
+  => the 000 is a NETWORK BLOCK, not a 404. Real and invented are indistinguishable.
+
+[California statute corpus — the Korea pattern tested and found absent for 2026]
+  positive control  lexifina/united-states-california-law session-laws/2014/chapter-0848.md = 200, 27,581 B
+  invented control  .../session-laws/2026/chapter-9999.md = 404
+  session-laws/2023 files = 917   /2024 = 1,015   /2025 = 803   /2026 = 0
+  repo:lexifina/united-states-california-law "synthetic performer" = 0
+  must-hit control  repo:... advertising = 2,268
+  => the corpus is real and stops at 2025. Chapter 246 (2026) is ABSENT, not unreachable-by-probe.
+
+[the four standing gap regions — searched, with the query recorded]
+  JAPAN     "AI生成" "表示義務"                                    = 311
+            "生成AI" "表示" "ガイドライン" 総務省                  = 632
+            "人工知能関連技術の研究開発及び活用の推進に関する法律" = 940
+            search/repositories  japan law e-gov 法令 corpus       = 0 repos
+  BRAZIL    "conteúdo sintético" "rotulagem"                       = 251
+  ARGENTINA "contenido sintético" "Argentina" "etiquetado"         =  27
+  COLOMBIA  "contenido generado por inteligencia artificial" Colombia = 23
+  controls  "生成AI" = 144,640   "inteligência artificial" = 294,912
+  must-miss "zzqq171nosuchphrase" "tampoco" = 0
+
+[MIT byte formula 148-R3, measured two ways on the same two files]
+  stat -c%s          : Toonflow-app 1,065 = 1,057 + len("HBAI-Ltd")=8            EXACT
+                       latent-spaces/brag 1,076 = 1,057 + len("Shunit Haviv Hakimi")=19  EXACT
+  $(curl -s ...)|wc -c: 1,064 and 1,075 — BOTH short by exactly one byte.
+  => 164-R6 reproduced on myself: command substitution strips the trailing newline.

@@ -8,8 +8,11 @@ updated: 2026-12-26
 
 > Real, running systems to start from and add an agentic layer on top — the M&E equivalent of Odoo
 > for ERP or OpenMRS for healthcare.
-> All rows verified 2026-11-21. **This file previously shipped a single all-em-dash placeholder row
-> ending in "Por completar" as live data; it is replaced below with verified platforms.**
+> ⚠️ **AS-OF, corrected in pass 171 — this header used to read "All rows verified 2026-11-21", and that
+> was false for 1,123 of the 1,137 rows below it (98.8 %).** The 2026-11-21 sweep covers the **14** rows
+> that existed then; the rest are dated by their pass section. **This file previously shipped a single
+> all-em-dash placeholder row ending in "Por completar" as live data; it was replaced with verified
+> platforms.** Audited by `make asof`.
 
 ## The license shape of this layer — read before choosing
 
@@ -8703,3 +8706,62 @@ branch for anything that is part of a creative work. That is a **publishing-laye
 the publishing layer in open source is AGPL-3.0. **A studio that wants to ship a disclosure surface
 on a permissive base has nothing to start from** — which is the strongest commercial reading this
 KB has produced for the MAM gap in 170 passes.
+
+## Pass 171 (2026-12-26) — the AS-OF plane: the Korean exemption relocates where a platform must sit
+
+> **Read the as-of note at the top of this file first** — it was corrected this pass.
+
+Pass 170 closed this file with the strongest commercial reading it had produced for the MAM gap:
+a compliant Korean deployment needs a **disclosure surface at the point of publication**, the
+publishing layer in open source is AGPL-3.0, and so *"a studio that wants to ship a disclosure surface
+on a permissive base has nothing to start from."*
+
+🔴 **The Enforcement Decree halves that problem, and the half it removes is the expensive one.**
+제23조 ¶④(2) disapplies the transparency duty where the AI is used **only for the operator's internal
+business purposes** (`인공지능사업자의 내부 업무 용도로만 사용되는 경우`). So:
+
+| where the pipeline sits | Korean transparency duty | what the platform layer has to do |
+|---|---|---|
+| **Internal only** — previz, rough cuts, internal localisation, archive triage, QC | 🟢 **exempt under ¶④(2)** | **nothing.** Any licence works, copyleft included, because nothing is distributed or offered to third parties |
+| **External provision** — anything published, hosted or supplied to a third party | 🔴 full duty: ¶① advance notice, ¶② marking, ¶③ clear notice | needs a disclosure surface at the publishing layer |
+
+**The AGPL problem was never the duty; it was the deployment shape.** An internal studio pipeline on
+an AGPL-3.0 platform triggers neither the Korean duty nor the AGPL network clause, because neither
+reaches work that is not offered to third parties. **The two constraints have the same trigger**, and
+a studio that keeps generative work internal is clear of both at once. That is a genuinely new and
+usable boundary, and it comes from a text that was in force for eleven months before this KB read it.
+
+### What the platform layer still does not have
+
+The gap narrows but does not close. For **external** provision the obligation is unchanged, and this
+pass re-verified the shape of the layer underneath it on the 50 most-cited repositories:
+
+| platform | licence, re-read from the file 2026-12-26 | bytes | hostable as a product? |
+|---|---|---|---|
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 33,902 | 🔴 network clause reaches a hosted service |
+| [superdesk/superdesk](https://github.com/superdesk/superdesk) | **AGPL-3.0** | 34,520 | 🔴 |
+| [libretime/libretime](https://github.com/libretime/libretime) | **AGPL-3.0** | 34,523 | 🔴 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **AGPL-3.0** | 34,523 | 🔴 |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | **AGPL-3.0** | 34,523 | 🔴 and its `NOTICE` restates the clause in Chinese |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | **GPL-2.0** | 18,014 | ⚠️ |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** | 35,141 | ⚠️ |
+| [matomo-org/matomo](https://github.com/matomo-org/matomo) | **GPL-3.0** | 35,146 | ⚠️ |
+| [CasparCG/server](https://github.com/CasparCG/server) | **GPL-3.0** | 35,147 | ⚠️ the broadcast playout standard, and copyleft |
+| [directus/directus](https://github.com/directus/directus) | **Monospace SCL 1.0** | 4,481 | 🔴 **Competing Use prohibited** — not a base |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | **modified Apache-2.0** | 3,299 | 🔴 multi-tenant operation and commercial redistribution both carved out |
+| [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | **MIT** | 1,065 | 🟢 and it is a blog CMS |
+| [owncast/owncast](https://github.com/owncast/owncast) | **MIT** | 1,073 | 🟢 narrow: live streaming only |
+| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** | 1,086 | 🟢 narrow: a media server |
+
+**Ninth consecutive pass: permissive at the pipeline, copyleft or source-available at the platform.**
+Of fourteen platforms re-read from the file this pass, **three are permissive and all three are
+narrow** — a blog CMS, a live-stream server and a media server. Nothing in the permissive column is a
+publishing platform with a disclosure surface.
+
+⚠️ **Two source-available licences, two different traps, and they are not interchangeable.** Directus
+forbids **Competing Use** — making the software available to a party that competes with Monospace's
+own commercial offering of it. Hypit forbids **multi-tenant operation** and **commercial
+redistribution** while expressly permitting internal enterprise use and single-organisation render
+backends. A studio can run Hypit for one client's own system and cannot run it as a service for many;
+the Directus line is drawn at competition, not at tenancy. **Neither is readable from an SPDX
+identifier, because neither has one.**

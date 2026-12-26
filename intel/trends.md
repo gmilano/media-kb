@@ -23838,3 +23838,326 @@ found two real defects **in rows the previous four passes certified as clean**.
    a CONNECT proxy (`164-R11`, **sixteenth pass unusable**), secondary press's characterisation of a
    statute (`Trend 757`, **and `170-P4` is the first pass to PROVE the class-level error it
    produces**), and `gh api .../contents` as a retrieval channel (`157-R3`, **nineteenth**).
+
+## Trend 796 (`#643`) — 🥇🥇🥇 **This KB's own as-of claim was false above 98.9 % of the rows it covered, and the remedy was to delete a sentence rather than add a column**
+
+Pass 170's nomination 1 asked for an **as-of column**. Before building one, this pass tested the
+as-of claim already shipping in prose at the top of three catalogue files.
+
+| file | claim | rows below | rows postdating the claim |
+|---|---|---|---|
+| `agents/top.md` | *"Every row below was verified on 2026-11-21"* | 2,229 | **2,203 (98.8 %)** |
+| `repos/foundations.md` | *"All rows verified 2026-11-21"* | 2,675 | **2,650 (99.1 %)** |
+| `verticals/solutions.md` | *"All rows verified 2026-11-21"* | 1,137 | **1,123 (98.8 %)** |
+| | | **6,041** | **5,976 (98.9 %)** |
+
+`git blame` author-time, no network, no cached census. The `agents/top.md` header is itself blamed to
+**2026-11-21T04:54:41Z**, so the comparison runs against the instant the claim was written. History
+reaches back to **2026-07-02** and the clone is not shallow, so blame is not the limiting factor.
+
+📌 **The generalisation, and it is the pattern:** a **file-level** as-of is true only on the day it is
+written and becomes false at the next append — which in this KB is every pass. The headers the gate
+still scores *true* are the ones dated **today**. **These were not a mistake made once; they were a
+true sentence left standing for 35 days.**
+
+📌 **A census-dated column would have been worse than none.** It stamps all 4,143 repositories with
+the day the gate last ran and says nothing about a row written in pass 131. The date a licence cell
+needs is the date **that cell** was read — which this KB writes for exactly **7 cells**
+(`(read 2026-12-26)`, all of them pass 170's own corrections) out of more than five thousand.
+
+**Repaired in place (`163-R6`).** `make asof` went **3 → 0 accusations because the content changed**
+(and 0 → 4 → 0 again once the gate's own scope test was fixed — see Trend 803 D7),
+which is the property `170-P2` found pass 169's withholding rule lacked: a rule in the call path that
+can actually move the output. 47 further as-of claims sit **inside dated pass sections**; those were
+true of their own section, rewriting them would be rewriting history, and the gate reports them
+without accusing.
+
+## Trend 797 (`#644`) — 🥇🥇🥇 **`curl -sI` is not unusable: the refusal belongs to the HOST, and this KB carried it as a property of the METHOD for sixteen passes**
+
+This KB's unusable-token list has carried *"`curl -sI` through a CONNECT proxy — 403 for everything"*
+since `164-R11`, re-asserted every pass since. Measured this pass, with a control pair:
+
+| probe | HEAD | GET |
+|---|---|---|
+| `raw.githubusercontent.com/contentauth/c2pa-rs/main/LICENSE-MIT` | **200** | 200 |
+| `raw.githubusercontent.com/…/LICENSE-INVENTED-NOT-A-FILE-171` | **404** | 404 |
+| `github.com/contentauth/c2pa-rs` | 403 | 403 |
+| `github.com/contentauth/c2pa-rs-INVENTED-171` | 403 | 403 |
+
+🥇 **On `raw.githubusercontent.com`, `curl -sI` discriminates correctly and is a usable verifier.** On
+`github.com` it returns 403 for the real and the invented repository **identically** — it fails closed
+and is indistinguishable from absence.
+
+📌 And the 403 read **with** its message (`167-R1`) says what it is: *"GitHub access to this repository
+is not enabled for this session"* — **a SCOPE refusal, not an endpoint refusal.** This is the second
+reproduction of pass 167's own best finding: `repos/{owner}/{repo}` was never endpoint-refused either,
+and fifteen passes recorded a scope fact as an endpoint fact.
+
+🔴 **The rule was true of its evidence and false as written.** `170-R0`'s lesson transfers: a
+one-directional test flatters its owner, and a refusal attributed to the wrong level survives
+indefinitely because every re-test reproduces it. **Corrected, not retired:** `curl -sI` stays
+unusable against `github.com` and against `.gov` hosts, and is usable against
+`raw.githubusercontent.com`. Seventeen passes of a method-level claim become a host-level one.
+
+## Trend 798 (`#645`) — 🥇🥇🥇 **"Watermark" appears in NEITHER Korean instrument, and the method layer is a disjunction with a rider**
+
+Nomination 2, paid. Three independent mirrors of the **Enforcement Decree** (법령ID **015032**,
+공포 2026-01-21 no. 36053, **in force 2026-01-22** — eleven months before this pass read it):
+
+| mirror | bytes | 인공지능 | 제N조 | 워터마크 |
+|---|---|---|---|---|
+| `yjroot/korea-law` | 50,946 | 189 | 182 | **0** |
+| `wellsa-ai/law-kr` | 67,610 | 243 | 287 | **0** |
+| `legalize-kr/legalize-kr` | 61,916 | 224 | 239 | **0** |
+
+제23조 normalises to 800 characters and is **byte-identical between mirrors 1 and 2**; mirror 3
+differs by markdown escaping only. Within that span **워터마크 = 0/0/0** against positive controls
+`사람이 인식할 수 있는 방법` = 1/1/1, `기계가 판독할 수 있는 방법` = 1/1/1, `표시` = 6/6/6, `고지` = 4/4/4.
+
+📌 **Pass 170 proved the word is absent from the Act. It is absent from the Decree the Act delegates
+method to.** The watermark obligation the press attributes to Korea exists in **neither** instrument.
+
+📌 **What the split actually is.** ¶② permits *either* a human-perceptible method *or* a
+machine-readable one — **and the machine-readable limb carries a rider**: the generative origin must
+*additionally* be conveyed **at least once by notice text or audio**. 🥇🥇🥇 **So the provenance mark is
+the optional half and the human announcement is the mandatory one** — the exact inverse of how every
+watermarking roadmap on this plane is sequenced.
+
+🥇 **`171-P5` therefore HITS on substance and corrects its own vocabulary**: the split is real, and it
+is not a watermark split. The prediction was right about the structure and wrong about the word, and
+the word was the thing 169 passes of secondary reporting got wrong.
+
+## Trend 799 (`#646`) — 🥇🥇🥇 **¶④(2) exempts internal use from the whole Korean transparency duty, and it has the same trigger as the AGPL network clause**
+
+제23조 ¶④ disapplies ¶①–③ in whole or part where (1) AI use is **obvious** from the product name,
+screen, surface or output wording; (2) 🔴 **the AI is used only for the operator's internal business
+purposes**; (3) in further cases the Minister notifies.
+
+| pipeline | Korean duty | AGPL-3.0 network clause |
+|---|---|---|
+| internal only — previz, rough cuts, internal localisation, archive triage, QC | 🟢 **exempt, ¶④(2)** | 🟢 **not triggered** |
+| external provision | 🔴 full ¶①–③ | 🔴 triggered by hosting |
+
+📌 **The two constraints share a trigger.** Pass 170 closed `verticals/solutions.md` with *"a studio
+that wants to ship a disclosure surface on a permissive base has nothing to start from"* — true, and
+it only bites for **external** provision. For internal work there is nothing to ship and nothing to
+comply with, and the copyleft platform layer this KB has flagged for eight passes stops being a
+problem. **`Pattern 497` over-states the duty for internal pipelines; `Pattern 499` corrects it.**
+
+🥇 **And the fineable branch is the cheap one.** ¶① — the only branch directly fineable under 제43조 —
+is satisfiable *in the contract, user manual or terms of use*. The branches that cost engineering
+carry no direct fine. **This inverts the build order a second time in two passes.**
+
+🥇 **¶③ puts accessibility inside the duty**: the notice must be confirmable by sight, hearing or
+software and must account for **the age and physical or social condition** of the main users. Second
+region to do so, after Mexico's Art. 29 (pass 167). Two of four regions now agree that **a disclosure
+the audience cannot perceive is not a disclosure** — an axis no labelling pipeline in this KB models.
+
+## Trend 800 (`#647`) — 🥇🥇 **California's text is unreachable for a nameable reason, and the legislative record corrects two of this KB's claims in CLASS**
+
+`leginfo.legislature.ca.gov` returns **`000` for the real bill and the invented one alike**; the proxy
+reports *connect_rejected, HTTP 403 — this session's network settings don't allow this host*. 🔴
+**`165-R14`, sixth reproduction**, and the clearest yet: real and invented are literally identical.
+
+Then the Korea pattern, tested with controls.
+**[lexifina/united-states-california-law](https://github.com/lexifina/united-states-california-law)**
+is a genuine California session-law corpus indexed exactly as SB 1050 needs
+(`session-laws/{year}/chapter-NNNN.md`; SB 1050 **is** Chapter 246 of 2026):
+
+| control | value |
+|---|---|
+| positive `session-laws/2014/chapter-0848.md` | **200, 27,581 B** |
+| 2023 / 2024 / 2025 files | 917 / 1,015 / **803** |
+| 🔴 **2026 files** | **0** |
+| `repo:… "synthetic performer"` | 0, against must-hit `advertising` = **2,268** |
+
+📌 **An informed gap with a named cause: the corpus is a session behind.** Korea's text was reachable
+because Korean law-register mirrors exist; California's is not because the US-state corpus lags. **A
+pass that reports "no primary source for North America" without naming that is reporting its channel's
+reach as a property of the law.**
+
+**What the record does say**, from the official digest in `stanford-developers/legislation-tracker`:
+*"False advertising: synthetic performers… An act to add **Article 10 (commencing with Section 17610)**
+to Chapter 1 of Part 3 of Division 7 of the Business and Professions Code, relating to consumer
+protection"*; `last_action: Chaptered by Secretary of State. Chapter 246, Statutes of 2026`;
+`last_action_date: '2026-09-16'`. Author Sen. Angelique Ashby (D-8).
+
+🔴 **Two class errors, corrected:**
+1. **"signed 2026-09-16"** names the **Governor** for an act the **Secretary of State** performed. The
+   date is right; the actor and the step are not.
+2. **"B&P § 17610"** cites a **commencing section** as the provision, where the act adds an **Article**
+   of several sections.
+⚠️ **And "operative 2027-01-01" is an inference** from California's default effective-date rule, not a
+printed date — stated as printed fact in more than a dozen cells.
+
+🥇 **A bare section number is not an identifier in US state law.** The positive-control chapter is
+itself *"an act to … amend Sections 17609, **17610**, 17611, and 17612 … of the **Education Code**"*,
+and `"17610" "17611"` returns **2,785,280**. The media reproduction of healthcare's `3051-R4`.
+
+## Trend 801 (`#648`) — 🥇🥇🥇 **The class nomination 1 announced was found in pass 162, measured to zero in pass 163, and retired as "a curiosity" — because 163 swept for the wrong artefact**
+
+| pass | action |
+|---|---|
+| **162** | `162-R5`: a canonical MIT file **pinned to a version boundary** (`ahujasid/mcp-for-blender`). Named *model licence time*; gate shipped as `P73` |
+| **163** | `163-P3`: swept **all 1,384 MIT rows** for further time-scoped grants. **ZERO.** Declared `162-R5` *"a curiosity, not a class"* |
+| **170** | found `170-D1` and nominated *"DATE THE LICENCE COLUMN — `170-D1` IS A CLASS, NOT AN INCIDENT"* |
+| **171** | they are the **same class**, and 163's sweep could only ever find **half** of it |
+
+🔴 **163 looked for time-scoping text inside a licence file.** `mcp-for-blender` has it;
+`mosys/opentrackio-cpp` does not — it relicensed with **no trace in the grant file at all**, provable
+only from `NOTICE` prose. **The two halves of licence-time need two different instruments, and each is
+blind to the other's case.** A sweep that finds one and reports the class empty has measured its reach.
+
+📌 **Sixth reproduction of `168-R2`.** A nomination describes the state of the pass before last, and
+what a pass remembers least reliably is what it already knows. Pass 163's conclusion was not *wrong*;
+it was **the output of an instrument whose coverage nobody stated**, and seven passes later it was
+re-announced as a discovery.
+
+## Trend 802 (`#649`) — 🥇🥇 **"MAM" is a 100 % captor, and the captor is itself the strongest evidence for this KB's eight-pass claim**
+
+`"media asset management" OR "MAM" in:name,description stars:>50 pushed:>2026-11-01`:
+`state-spaces/mamba` ★19,067 · `mamedev/mame` ★10,845 · `mamba-org/mamba` ★8,135 ·
+`mwilliamson/mammoth.js` ★6,373 · `python-mammoth` ★1,123 · `cuevhv/mamma` ★941 ·
+`aimagelab/mammoth` ★856 · `hyoo-ru/mam_mol` ★744.
+
+**0 of 8 are media asset management**; the acronym is a substring of *mamba*, *mame*, *mammoth* and
+*mam_mol*, and the quoted long form returned nothing above 50 stars. 📌 This KB has published *"there
+is no open broadcast MAM"* for eight passes; the honest upgrade is that **the category cannot be
+addressed by its own name in this channel** — weaker than absence, and better supported.
+
+🔴 **A second query in the same batch failed the same way and nearly shipped.**
+`subtitle OR dubbing OR broadcast AI in:name,description stars:>100` returned `openclaw/openclaw`,
+`deepseek-ai/deepseek-harness`, `n8n-io/n8n`, `AutoGPT`, `langgenius/dify` — **general agent
+infrastructure, zero media.** `OR` does not bind to `in:` as the query reads, so the media terms
+constrained nothing. Only reading the result list caught it.
+
+## Trend 803 (`#650`) — 🥇🥇 **My instrument broke SEVEN ways, a FIFTEENTH consecutive pass, and the KB was right wherever it accused it**
+
+| # | break | how it was caught | KB's position |
+|---|---|---|---|
+| **D1** | article extractor matched `법 제23조제4항` — a cross-**reference** to the *Act's* Art. 23 inside the Decree's Art. 18 — and returned the wrong span, printing **워터마크 = 0** from text that was never Art. 23 | the positive controls (`기계가 판독`, `내부 업무 용도`) also read **0**, which is impossible for the real article | n/a — sibling of pass 170's `^제NN조` break |
+| **D2** | the as-of gate **matched its own correction notice**, because a quoted prior claim is textually identical to the claim; it accused this pass's repair of the thing it repaired | accusations stuck at 2 after a correct fix | n/a — same shape as `170-R3` |
+| **D3** | first aggregate summed *"rows below each header"* over **nesting** spans and printed **48,856 rows** | arithmetic: 48,856 against ~5,100 catalogued rows | n/a — **6.9× inflation**; corrected to nearest-header attribution, **7,077 / 3,685 (51.9 %)** |
+| **D4** | MIT byte formula measured via `$(curl -s …) \| wc -c` gave **−1** on both files | `stat -c%s` on the same two files gave **1,065** and **1,076**, both formula-exact | n/a — **`164-R6` reproduced on myself**: command substitution strips the trailing newline |
+| **D5** | `"17610" "17611"` as a statute probe → **2,785,280** | the positive-control chapter amends §§ 17609–17612 of the **Education** Code | n/a |
+| **D6** | `OR` + `in:name,description` silently stopped constraining (Trend 802) | result list was five general agent repos | n/a |
+| **D7** | the gate classified file-level vs section claims by **line number** (`idx < 20`), which is wrong for a file whose **newest section is at the top** — so it accused this pass's own trending report four times | accusations went 0 → 4 after writing the pass's own findings | n/a — the two `trending.md` files **PREPEND** and the catalogue files **APPEND**, so position means opposite things in the two families. Fixed structurally: a claim is file-level only **before the file's first `## ` heading** |
+
+📌 **Fifteen consecutive passes in which the instrument broke and the KB was right wherever the
+instrument accused it.** Three of this pass's seven breaks — D2, D3 and D7 — were the gate accusing
+**this pass's own writing**, which is what a gate does when it is handed a text pattern and no notion
+of whether the text is a claim or a quotation of one. This pass the KB was right in **47 of 47** live
+licence re-reads, and the two relicensings found were **both already corrected here**.
+
+🥇 **D3 is the one to carry forward**, because it is the only break that would have *published a
+number*. 48,856 is a figure with no instrument behind it (`165-R5`), and nothing but reading it
+against the row count would have stopped it.
+
+## Scorecard — pass 171
+
+**7 HIT · 2 REFUTED · 2 SPLIT · 2 HELD.**
+
+| id | claim | verdict |
+|---|---|---|
+| `171-P1` | re-reading the 50 most-cited finds ≥ 2 relicensings, ≥ 1 crossing permissive ↔ copyleft | ⚠️ **SPLIT** — **2 found** (`mcp-for-blender` MIT→GPL-3.0 **crosses**; `directus` → Monospace SCL 1.0), so the letter HITS — **but this KB had already caught BOTH**, and the class was named in pass 162 and retired in 163 (**Trend 801**). 0 new defects in 47 live re-reads |
+| `171-P2` | ≥ 1 row under the *"verified 2026-11-21"* header postdates it | ✅ **HIT, and the headline** — **5,976 of 6,041 (98.9 %)**, across three files, provable without a network call |
+| `171-P3` | a ≤ 1-day window shows 0 oracle disagreement, so the as-of must be row-dated | ✅ **HELD** — no live/oracle disagreement on the re-read corpus; the warrant comes from `171-P2`'s mechanism, as sealed |
+| `171-P4` | SB 1050 chaptered text reachable **and** ≥ 1 characterisation wrong in class | ⚠️ **SPLIT** — reachability **REFUTED with controls** (host blocked; corpus 0 files for 2026 against 2,268 must-hit). Class arm **HIT twice**: *signed* vs **chaptered by Secretary of State**, and **§ 17610** vs **Article 10 commencing with § 17610** |
+| `171-P5` | a Decree mirror exists and contains the invisible/visible watermark split | ✅ **HIT** — **three** mirrors, 법령ID **015032**, Art. 23 byte-identical across two. The split is there as **human-perceptible vs machine-readable with a mandatory announcement**, and 🔴 **워터마크 = 0 in the Decree too** |
+| `171-P6` | nomination 4 declined a second time, in the seal, with its budget | ✅ **HELD** — not run, re-nominated below with the page arithmetic restated; no partial sweep published as an axis |
+| `171-P7` | instrument breaks ≥ once, KB right wherever accused — 15th | ✅ **HIT** — **seven breaks** (Trend 803), KB right in all of them, incl. 47/47 licence re-reads |
+| `171-P8` | LATAM not thinnest, 11th pass, said per axis | ✅ **HIT** — first on coverage, joint-first on source grade, last on code ownership and on instrument reachability |
+| `171-P9` | a roundup wrong on licence, stars or last-push | 🔴 **REFUTED as a discovery, and that is the finding** — the roundup errors found (`deer-flow` sold at 75.2k against **86,806**; `browser-use` understated by 24,424) were **already recorded here by pass 170**. The one genuinely new probe, `All-Hands-AI/OpenHands`, returned **422** — `168-R5`, **fifth reproduction**, with `git ls-remote` proving the repo **alive** against a printed invented control |
+| `171-P10` | link rot < 1 %, controls printed, never `curl -sI` | ✅ **HIT** — **30/30 alive, 0.0 %**, control pair printed. ⚠️ And `curl -sI` turns out to be **usable on `raw.githubusercontent.com`** (Trend 797), so the clause's premise was wrong even while the prediction held |
+| `171-P11` | every empty region written down as an informed gap with its query | ✅ **HIT** — Japan, Brazil, Argentina, Colombia all **searched** (queries and totals printed); 🔴 **none returned zero** — they were unsearched, not empty |
+| `171-P12` | nothing reported outward — 20th pass | ✅ **HELD** |
+
+📌 **Thirteenth consecutive pass in which a refuted or split line produced the headline.** `171-P1`'s
+letter held and its *premise* collapsed; `171-P9` found nothing new and the nothing is the result;
+`171-P4` failed on reachability and succeeded on the class error it predicted.
+
+## Nominations for pass 172 (media reads its own first)
+
+1. 🥇🥇🥇 **PROBE FOR THE KOREAN 고시 UNDER ¶④(3) — `Pattern 499` HAS A NAMED FALSIFIER AND IT IS ONE
+   SEARCH AWAY.** The internal-use exemption is the single most commercially useful clause this KB has
+   read, and 제23조 ¶④(3) lets the Minister of Science and ICT **notify further exemptions — or narrow
+   them — by 고시**, outside the Decree. **Prediction to seal: a 과학기술정보통신부 고시 or 지침 issued
+   under 인공지능 기본법 시행령 제23조 is reachable in `search/code`, and it changes the scope of ¶④ in at
+   least one direction.** Falsifier: no instrument found, in which case `Pattern 499`'s step 1 stands
+   on the Decree alone and must say that where a studio reads it. **Mandatory: probe by 고시 number and
+   by `시행령 제23조`, not by 워터마크 — this pass proved that word is absent from both instruments, so it
+   is a captor for this plane, not a key.**
+2. 🥇🥇🥇 **THE 47 HISTORICAL AS-OF CLAIMS ARE NOT AUDITED, ONLY TOLERATED.** `make asof` reports them
+   and declines to accuse, on the correct ground that rewriting a dated section is rewriting history.
+   But *"true of its own section when written"* was asserted, not measured — and the gate's own figure
+   says the opposite is likely: **4,401 of 7,789 attributed rows (56.5 %) postdate the nearest claim
+   above them**, and only three of those claims were the file-level ones this pass repaired. **Prediction to seal:
+   re-running the gate with section claims promoted to accusations finds that ≥ 5 of the 40 were
+   ALREADY false on the day their own section was written** — i.e. the defect predates the file-level
+   headers and is a habit rather than three stale sentences. Falsifier: 0 of 47, which would mean the
+   per-section date is sound and `171-P2`'s finding is confined to the preamble. **Mandatory: the
+   remedy for a false historical claim is an annotation beside it, never an edit to it.**
+3. 🥇🥇 **RE-READ THE REMAINING 3 OF 50, AND THEN THE NEXT 50.** `axiomatic-systems/Bento4`,
+   `pimcore/pimcore` and `resourcespace/resourcespace` returned **no grant file in 16 spellings × 3
+   branches**, and `170-R9` is exactly why that is not an answer: `LICENSE-CODE` carried a grant last
+   pass and `pyproject.toml` declared `"Apache-2.0 AND MIT"`. **Prediction to seal: all three carry a
+   grant that this spelling list cannot see, and ≥ 1 of them carries it in a packaging manifest rather
+   than in any file named `LICENSE*`.** Falsifier: any of the three is genuinely ungranted, which is a
+   bigger finding and must be published as one. **Cheap: 3 repos, then extend the list to citations
+   51–100 with the same reader.**
+4. 🥇🥇 **RE-NOMINATED A THIRD TIME, AND THE BUDGET IS NOW THE POINT.** Pass 169's nomination 2 — **test
+   the unplaced owners on stars and age** — has been declined in two consecutive seals (`170-P7`,
+   `171-P6`). It needs a **746-owner sweep**, `per_page=100&page=N` over ≥ 8 pages plus a per-owner
+   repo read. **Prediction unchanged: stars and age are also null (< 10 % difference in medians),
+   making `168-R9` total on four axes rather than two.** ⚠️ **Three declines is no longer restraint; it
+   is a standing debt.** A pass that cannot run it should say which of its own four axes it would drop
+   to pay for it, so the trade is visible instead of implied.
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a TWENTIETH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds a 16-pass rule it found to be scoped wrongly, a
+   corpus gap in a public legal mirror, two class errors in its own North America section, a project
+   whose licence file is the as-of column this KB was told to invent, and an internal-use exemption
+   that is eleven months old and absent from every secondary summary read.** Nothing was filed, mailed
+   or reported; no maintainer or directory was contacted. **Left for a human.**
+   ⚠️ **And the fact about this KB is unchanged and now three passes older: `gmilano/media-kb` ships NO
+   licence file.** It published a file-verified licence column for 47 more repositories this pass and
+   **grants nothing for its own 20,000-plus rows.**
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a refusal attributed to the METHOD
+   when it belongs to the HOST** (`171-R1`; `curl -sI` discriminates 200/404 on
+   `raw.githubusercontent.com` and fails closed on `github.com` — a sixteen-pass rule, true of its
+   evidence and false as written, and the **second** reproduction of pass 167's scope-vs-endpoint
+   finding); 🥇🥇🥇 **a FILE-LEVEL verification date as an as-of date** (`171-R2`; false above 98.9 % of
+   the rows it covered, and true only on the day it is written); 🥇🥇🥇 **a sweep's zero as a statement
+   about the class rather than about the sweep** (`171-R3`; pass 163 swept 1,384 rows for time-scoped
+   *licence text* and retired a class whose other half leaves no trace in the licence file at all);
+   🥇🥇 **summing rows below NESTED headers** (`171-R4`; 6.9× inflation, 48,856 against 7,077); 🥇🥇 **a
+   gate that matches its own correction notice** (`171-R5`; a quoted claim is textually identical to the
+   claim, so a KB must be allowed to quote its own history); 🥇🥇 **`"MAM"` as a probe for media asset
+   management** (`171-R6`; 0 of 8, all substrings of *mamba/mame/mammoth/mam_mol*); 🥇🥇 **`OR` with
+   `in:name,description`** (`171-R7`; the media terms silently stopped constraining and returned five
+   general agent repos); 🥇 **a bare statute SECTION NUMBER as an identifier in US state law**
+   (`171-R8`; `"17610" "17611"` = 2,785,280, and § 17610 exists in the Education Code too); 🥇 **an
+   article extractor keyed to a bare `제N조`** (`171-R9`; it matched the cross-reference `법 제23조제4항`
+   inside a different article and printed a clean-looking zero); 🥇 **`워터마크` as a key for the Korean
+   labelling plane** (`171-R10`; **0 in the Act and 0 in the Decree** — it is a captor, not a key);
+   plus all carried: a licence cell with no AS-OF date (`170-D1`), a one-directional licence predicate
+   (`170-R0`), a byte span over a PRESENT title (`170-R2`), `creative commons` as a pattern for `CC0`
+   (`170-R3`), a census reading only `LICENSE*` (`170-R9`), a set-equality test between a human
+   spelling and an SPDX id (`170-R5`/`170-R6`), the MIT byte formula (`148-R3`, **media now 3 of 6
+   exact, and the two added this pass were PREDICTIVE**), a `search/*` `total_count: 0` or **422** as
+   non-existence (`168-R5`, **fifth reproduction, again on a live repo**), `git ls-remote` as proof of
+   a current owner or name (`147-R3`), a roundup's `last push` and star count (`168-R4`), a legal
+   corpus probed by the headline noun (`168-R11`), a project's documentation language as its owner's
+   region (`168-R7`), a control that is PRINTED rather than ASSERTED (`168-R1`), a 403 read without its
+   MESSAGE (`167-R1`, **and `171-R1` is what reading it yields**), a REUSE `LICENSES/` shelf as a grant
+   (`167-R7`), a per-LINE grep for a licence grant verb (`167-R5`), a rule in prose and not in the call
+   path (`166-R2`) **and a rule in the call path that cannot move the output** (`170-P2` — ⚠️ **`make
+   asof` is this KB's first rule measured to move it, 3 → 0 on a content change**), a Change License as
+   the present licence (`166-R3`), a `000` from a network-blocked host read as a 404 (`165-R14`,
+   **sixth reproduction, real and invented identical**), a `NOTICE` read as a grant (`165-R12` — **read
+   it as EVIDENCE: `opengateapp/opengate`'s records a GPL-3.0 derivation chain its grant file does
+   not**), a survey figure without its INSTRUMENT (`165-R5`), a licence family decided by a MENTION
+   (`165-R1`), a gate reading a CACHED census (`165-R9`), `NOASSERTION` as a claim of non-permissiveness
+   (`164-R7`), `$(curl -s …)` as a byte measurement (`164-R6`, **reproduced on myself this pass**),
+   secondary press's characterisation of a statute (`Trend 757`, **and pass 171 is the second
+   consecutive pass to PROVE a class-level error it produced**), and `gh api .../contents` as a
+   retrieval channel (`157-R3`, **twentieth**).

@@ -1,0 +1,726 @@
+[
+ {
+  "family_titled": "MIT",
+  "slug": "ASRIDK/eurodata",
+  "spelling": "LICENSE",
+  "bytes": 1379,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "CommonsDB/commonsdb-registry-viewer",
+  "spelling": "LICENSE",
+  "bytes": 1510,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "Dicklesworthstone/franken_textiles",
+  "spelling": "LICENSE",
+  "bytes": 3939,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "JeffersonQin/YuzuMarker",
+  "spelling": "LICENSE",
+  "bytes": 1436,
+  "branch": "master",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "Mailu/Mailu",
+  "spelling": "LICENSE.md",
+  "bytes": 1273,
+  "branch": "master",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "NatLibFi/Skosmos",
+  "spelling": "LICENSE",
+  "bytes": 1376,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "NousResearch/hermes-agent",
+  "spelling": "LICENSE",
+  "bytes": 1540,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "Sofie-Automation/sisyfos-audio-controller",
+  "spelling": "LICENSE",
+  "bytes": 1297,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "Springwald/AnimatronicWorkbench-AWB",
+  "spelling": "LICENSE.md",
+  "bytes": 2104,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "StephenAbbott/opencheck",
+  "spelling": "LICENSE",
+  "bytes": 1262,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "UniversalViewer/universalviewer",
+  "spelling": "LICENSE.txt",
+  "bytes": 1227,
+  "branch": "dev",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "ZLMediaKit/ZLMediaKit",
+  "spelling": "LICENSE",
+  "bytes": 1597,
+  "branch": "master",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "a-und-b/ComfyUI_EU_AI_Label",
+  "spelling": "LICENSE",
+  "bytes": 1330,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "ableplayer/ableplayer",
+  "spelling": "LICENSE",
+  "bytes": 1359,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "ahujasid/mcp-for-blender",
+  "spelling": "LICENSE-MIT",
+  "bytes": 1410,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "ahujasid/blender-mcp",
+  "spelling": "LICENSE-MIT",
+  "bytes": 1410,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "bitfocus/companion",
+  "spelling": "LICENSE.md",
+  "bytes": 7059,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "buriedsignals/spotlight",
+  "spelling": "LICENSE",
+  "bytes": 1940,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "deepnest-next/deepnest",
+  "spelling": "LICENSE",
+  "bytes": 1366,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "devochkaskustikom/ddex-ern-382-mcp",
+  "spelling": "LICENSE",
+  "bytes": 1311,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "dlsandy/Transub",
+  "spelling": "LICENSE",
+  "bytes": 1311,
+  "branch": "3.3.x",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "duplicati/duplicati",
+  "spelling": "LICENSE",
+  "bytes": 1743,
+  "branch": "master",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "fabricjs/fabric.js",
+  "spelling": "LICENSE",
+  "bytes": 1243,
+  "branch": "master",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "imranbru99/laravel-fleet-management",
+  "spelling": "LICENSE",
+  "bytes": 1425,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "kebabkenraali/super8-fixer",
+  "spelling": "LICENSE.md",
+  "bytes": 1534,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "leandropericles/hr-nr1-mental-health-agent",
+  "spelling": "LICENSE",
+  "bytes": 1253,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "opensanctions/opensanctions",
+  "spelling": "LICENSE",
+  "bytes": 1208,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "pmaher86/blacksquare",
+  "spelling": "LICENSE.md",
+  "bytes": 1307,
+  "branch": "main",
+  "grants": [
+   "MIT",
+   "CC-BY"
+  ],
+  "n_distinct": 2,
+  "notice_framed": true,
+  "scope_paths": [],
+  "crossing": true,
+  "context": "in this software package, except for the file spreadthewordlist.bin.gz, which is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)."
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "qiutongxue/oba-live-tool",
+  "spelling": "LICENSE",
+  "bytes": 1287,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "radiatoryang/merino",
+  "spelling": "LICENSE",
+  "bytes": 1308,
+  "branch": "master",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "recommenders-team/recommenders",
+  "spelling": "LICENSE",
+  "bytes": 1212,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "tetsujin28/bandua",
+  "spelling": "LICENSE",
+  "bytes": 2841,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "withastro/astro",
+  "spelling": "LICENSE",
+  "bytes": 3628,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "MIT",
+  "slug": "x007xyz/flycut-caption",
+  "spelling": "LICENSE",
+  "bytes": 1758,
+  "branch": "main",
+  "grants": [
+   "MIT"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "JimmXinu/FanFicFare",
+  "spelling": "LICENSE",
+  "bytes": 46701,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "GPL-3.0",
+   "AGPL-3.0",
+   "LGPL"
+  ],
+  "n_distinct": 4,
+  "notice_framed": true,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": true,
+  "context": "See the License for the specific language governing permissions and limitations under the License. GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/> Everyone is permitted to copy and distribute verbatim copies of this license docum"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "apache/incubator-kie",
+  "spelling": "LICENSE",
+  "bytes": 34595,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "BSD"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "drools-drl/drools-drl-parser/src/main/antlr4/org/drools/drl/parser/antlr4/JavaLexer.g4",
+   "drools-drl/drools-drl-parser/src/main/antlr4/org/drools/drl/parser/antlr4/JavaParser.g4"
+  ],
+  "crossing": false,
+  "context": "orek (upgrade to Java 11) Copyright (c) 2022 Micha\u0142 Lorek (upgrade to Java 17) All rights reserved. Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above c"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "apache/tika",
+  "spelling": "LICENSE.txt",
+  "bytes": 33976,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "BSD",
+   "MIT",
+   "MPL-2.0",
+   "EPL"
+  ],
+  "n_distinct": 5,
+  "notice_framed": false,
+  "scope_paths": [],
+  "crossing": true,
+  "context": "ndard (https://encoding.spec.whatwg.org/) Copyright (c) WHATWG (Apple, Google, Mozilla, Microsoft). Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above c"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "hpcaitech/Open-Sora",
+  "spelling": "LICENSE",
+  "bytes": 29803,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "apache/trafficserver",
+  "spelling": "LICENSE",
+  "bytes": 28342,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "BSD",
+   "MIT"
+  ],
+  "n_distinct": 3,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "nne Twister License Copyright (C) 2004, Makoto Matsumoto and Takuji Nishimura, All rights reserved. Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above c"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "rdkcentral/Lightning",
+  "spelling": "LICENSE",
+  "bytes": 19348,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "CC0-1.0",
+   "MIT"
+  ],
+  "n_distinct": 3,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "*************************************************************************************************** CC0 1.0 Universal License ********************************************************************************* Statement of Purpose The laws of most jurisdictions throughout the world automatically confe"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "apache/druid",
+  "spelling": "LICENSE",
+  "bytes": 19315,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "CC-BY"
+  ],
+  "n_distinct": 2,
+  "notice_framed": true,
+  "scope_paths": [
+   "//github.com/aappleby/smhasher/blob/master/src/MurmurHash3.cpp",
+   "extensions-core/druid-basic-security/src/main/java/org/apache/druid/security/basic/authentication/validator/LDAPCredentialsValidator.java",
+   "licenses/src/esapi.BSD3",
+   "processing/src/main/java/org/apache/druid/query/groupby/epinephelinae/Groupers.java"
+  ],
+  "crossing": true,
+  "context": "urHash3.cpp). * processing/src/main/java/org/apache/druid/query/groupby/epinephelinae/Groupers.java Creative Commons Attribution-ShareAlike 3.0 Unported License ================================ SOURCE/JAVA-CORE: This product contains example data collected from the Wikipedia edit stream API (this co"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "apache/incubator-kie-optaplanner",
+  "spelling": "LICENSE",
+  "bytes": 16989,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mitre/caldera",
+  "spelling": "LICENSE",
+  "bytes": 15888,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "rdkcentral/Thunder",
+  "spelling": "LICENSE",
+  "bytes": 15660,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "MIT",
+   "BSD"
+  ],
+  "n_distinct": 3,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "shaka-project/shaka-player",
+  "spelling": "LICENSE",
+  "bytes": 14924,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "enses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "netease-youdao/EmotiVoice",
+  "spelling": "LICENSE",
+  "bytes": 14337,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "google/draco",
+  "spelling": "LICENSE",
+  "bytes": 13898,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "MIT",
+   "Unlicense"
+  ],
+  "n_distinct": 3,
+  "notice_framed": false,
+  "scope_paths": [
+   "ASCIIMathML.js",
+   "docs/assets/js/ASCIIMathML.js"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "VIPL-SLP/VAC_CSLR",
+  "spelling": "LICENSE",
+  "bytes": 13232,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "BSD"
+  ],
+  "n_distinct": 2,
+  "notice_framed": true,
+  "scope_paths": [],
+  "crossing": false,
+  "context": "Copyright (c) 2018, Multimedia Laboratary, The Chinese University of Hong Kong All rights reserved. Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: * Redistributions of source code must retain the above co"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "apache/jena",
+  "spelling": "LICENSE",
+  "bytes": 13065,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "BSD"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "jena-core/src/main/java/org/apache/jena/rdf/arp/ARP.java",
+   "jena-core/src/main/java/org/apache/jena/rdf/arp/ExtendedHandler.java",
+   "jena-core/src/main/java/org/apache/jena/rdf/arp/impl/XMLHandler.java"
+  ],
+  "crossing": false,
+  "context": "/java/org/apache/jena/rdf/arp/ARP.java (c) Copyright 2003, Plugged In Software All rights reserved. Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above c"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "GPUOpen-LibrariesAndSDKs/RadeonProRenderUSD",
+  "spelling": "LICENSE.md",
+  "bytes": 12875,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "rdkcentral/rdkservices",
+  "spelling": "LICENSE",
+  "bytes": 12818,
+  "branch": "sprint/26Q1",
+  "grants": [
+   "Apache-2.0",
+   "BSD"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "----------------------------- The BSD-2 License: -------------- Copyright <YEAR> <COPYRIGHT HOLDER> Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above c"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "thegreenwebfoundation/co2.js",
+  "spelling": "LICENSE",
+  "bytes": 12678,
+  "branch": "main",
+  "grants": [],
+  "n_distinct": 0
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "casbin/casbin",
+  "spelling": "LICENSE",
+  "bytes": 12602,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": true,
+  "scope_paths": [
+   "golangci.yml"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "google/or-tools",
+  "spelling": "LICENSE",
+  "bytes": 12419,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ }
+]

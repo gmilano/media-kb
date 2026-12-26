@@ -4,6 +4,71 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 174) — 🥇🥇🥇 **the composite-licence class pass 173 called "the most expensive class this KB has found" was catalogued here at pass 111, rated at pass 142, and the nomination's bar is the number pass 142 printed**
+
+Nomination 1 of pass 173 asked a future pass to sweep for licence files carrying two grant families,
+called `173-R1` **"ONE REPOSITORY WIDE"**, called it **"THE MOST EXPENSIVE CLASS THIS KB HAS FOUND"**,
+and set the bar at **"≥ 10 composites"**. A `grep` of this KB's own eight content files, run before
+any fetch, answers all three clauses:
+
+- **Pass 111** published **`R111-1`** — *"the licence of this repository is a function of WHICH
+  DIRECTORY YOU TAKE"* — on [`JimmXinu/FanFicFare`](https://github.com/JimmXinu/FanFicFare), a
+  **46,701 B** `LICENSE` at **1,152★** whose first four lines declare Apache for `fanficfare/` and
+  `webservice/` and **GPLv3 for `calibre-plugin/`**. The per-path SCOPE — nomination 1's "Mandatory"
+  clause — was recorded **62 passes earlier**.
+- **Pass 141** audited 12 repositories and found **2 composite**.
+- **Pass 142** published the rate at scale: **COMPOSITE = 10 of 164 = 6.1 %** across a 194-repository
+  sample drawn by a published rule.
+
+📌 **`174-R1`.** The exemplar that produced the nomination is **37× smaller** and **11× less starred**
+than the one already in the catalogue, and pass 173's write-up cites none of passes 111, 141 or 142.
+**`172-R3` says this KB's census is not an oracle for this KB's prose. `174-R1` is the mirror: this
+KB's prose is an unused oracle for this KB's NOMINATIONS** — a nomination claiming novelty is a claim
+about the catalogue, and nothing checked it. Shipped as `make novel` and `Pattern 506`, in the call
+path rather than in prose (`166-R2`).
+
+🔵 **And the exemplar could not have been found by the sweep as specified.** The committed oracle is
+`p167-ownership/multi_hits.tsv`: **3,614 lines, 4 tab-separated columns — slug, spelling, BYTES, TITLE
+LINE.** The body was never committed, so nomination 1's stated budget — *"the licence bytes are
+already fetched; this is a re-read, not a re-fetch"* — is wrong, and `grep -ic dub-anything` over that
+file returns **0** while the slug sits in 4 catalogue rows. **A pass's own new rows are never in the
+oracle it runs against.**
+
+## 2026-12-26 (pass 174) — 🥇🥇 **seven agents verified by file, and the first artefact in 174 passes that puts an agent on the newsroom RUNNING ORDER**
+
+[`medcelerate/MOS-MCP`](https://github.com/medcelerate/MOS-MCP) — **MIT**, `LICENSE` **1,067 B** on
+`main`, **2★, 0 forks**, pushed 2026-09-20 — is an MCP server speaking **MOS**, the Media Object
+Server protocol that newsroom computer systems use to drive playout. For ten consecutive passes this
+KB has measured the newsroom/MAM agent gap and printed the denominators; this pass they read
+`MAM broadcast agent` = **0**, `"media asset management" AI agent` = **1**,
+`"media asset management" in:name` = **19**, `MOS protocol in:name,description` = **146**.
+
+📌 **The platforms exist and the protocol is spoken; the agent layer over them does not.** That is a
+build answer rather than an adopt answer, and it is the cleanest one in the catalogue — the interface
+to write against is published and stable, and the only incumbent has two stars.
+
+The other six, all licence-verified from bytes on the branch named:
+[`0xsline/OpenChatCut`](https://github.com/0xsline/OpenChatCut) 🔴 AGPL-3.0 (34,523 B) 3,820★ —
+the plane's highest-starred new agent and copyleft;
+[`NVlabs/nanolize`](https://github.com/NVlabs/nanolize) Apache-2.0 (11,432 B) 3,657★;
+[`nodetool-ai/nodetool`](https://github.com/nodetool-ai/nodetool) 🔴 AGPL-3.0 (34,522 B) 747★;
+[`nanolize/code2video-nano`](https://github.com/nanolize/code2video-nano) 🔴 **no grant file at 21
+spellings × 3 branches** 85★; [`google/credentio`](https://github.com/google/credentio) Apache-2.0
+(11,358 B) 3★ — validation only, generation not yet shipped;
+[`Upasana-Pawar/newsroom-ai-copilot`](https://github.com/Upasana-Pawar/newsroom-ai-copilot) MIT
+(1,070 B) 1★. **Badge against bytes: 7 of 7 agree.**
+
+## 2026-12-26 (pass 174) — 🥇🥇 **a roundup is wrong on three projects at once, and one of them invents both the owner and the licence**
+
+| what a 2026 roundup said | what the bytes and the channels say |
+|---|---|
+| *"NVIDIA open-sources **Nano-code2video**, Apache 2.0, 24 Dec 2026"* | **Two different repositories conflated.** NVIDIA's artefact is [`NVlabs/nanolize`](https://github.com/NVlabs/nanolize) (Apache-2.0, 11,432 B, 3,657★). The name-matching repo is [`nanolize/code2video-nano`](https://github.com/nanolize/code2video-nano) — **a different owner, 85★, and NO GRANT FILE at 21 spellings on 3 branches.** `search/repositories` for `code2video in:name user:NVIDIA` returns **0** |
+| *"**OpenMontage**, MIT License, ~26.5k / 32.3k / 55,047★"* | 🔴 **Wrong on licence, stars and slug.** This KB byte-verified [`OpenMontageInc/OpenMontage`](https://github.com/OpenMontageInc/OpenMontage) as **AGPL-3.0, 34,523 B, 88,861★**. The cited slug `calesthio/OpenMontage` is the **old name**: `git ls-remote` resolves it by **redirect** while `search/repositories` 422s on it (`147-R3` — `ls-remote` proves existence, never that a name is current) |
+| *"**Open-Sora**, ~29.9k stars"* (a *2026* list) | already corrected by this KB at **30,014★ and pushed 2026-04-09** — eight months stale when the list recommended it |
+
+📌 Ninth consecutive pass in which a published roundup is wrong about licence, stars or last push, and
+**the KB is right in every column it disputes.**
+
 ## 2026-12-26 (pass 173) — 🥇🥇🥇 **the highest-starred new dubbing agent carries TWO grants in ONE licence file, and every classifier in this KB stops reading at the first**
 
 `swax/dub-anything` (**108★**, created 2026-10-07, pushed 2026-12-25) ships a `LICENSE` of **1,260 B**

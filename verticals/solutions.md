@@ -8859,3 +8859,45 @@ The four the guesser loses are the `172-R2` cases, and they are real too:
 > finding. Published as **`Pattern 503`**.
 
 <!-- as-of-scope: END pass 173. -->
+
+## Pass 174 (2026-12-26) — the ABSENT-EXEMPLAR plane: **the platform layer's licence risk is a CONTAINER problem — the obligation is in the Apache file, attached to a path**
+
+> **As-of for this section: 2026-12-26**, bytes on the branch named. Stops at the next `## ` heading.
+
+### What the Apache tail means when you customise a platform
+
+`174-R4` measured that the composite-grant class lives in the **Apache byte tail**, not in MIT: of the
+20 largest Apache-titled licence files in the committed oracle, **17 carry a second grant family and
+10 bind one to a NAMED PATH**. For a studio that forks a platform rather than calling it, that is the
+difference between a clean vendoring and an obligation nobody read.
+
+| Platform / library | Headline grant | What else is inside the same `LICENSE` | What it means on a fork |
+|---|---|---|---|
+| [apache/tika](https://github.com/apache/tika) | Apache-2.0, `LICENSE.txt` 33,976 B | 🔴 **MPL-2.0 and EPL** sections, plus BSD and MIT | Weak copyleft on named bundled components — **file-level reciprocity if you modify those files**, none if you only call Tika |
+| [shaka-project/shaka-player](https://github.com/shaka-project/shaka-player) | Apache-2.0, `LICENSE` 14,924 B | MIT, bound to a named vendored path | Clean. Keep the MIT notice with that path |
+| [google/draco](https://github.com/google/draco) | Apache-2.0, `LICENSE` 13,898 B | MIT **and Unlicense**, per path | Clean; the Unlicense portion carries no notice duty at all |
+| [rdkcentral/Thunder](https://github.com/rdkcentral/Thunder) · [rdkcentral/Lightning](https://github.com/rdkcentral/Lightning) | Apache-2.0 (15,660 B / 19,348 B) | MIT and BSD (Thunder); **CC0-1.0 and MIT** (Lightning) | Clean — and these are the set-top middleware most likely to be forked in an operator engagement |
+| [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) | Apache-2.0, `LICENSE` 29,803 B | MIT (OpenAI CLIP), per path | Clean — **and already recorded by pass 141**, which is `174-R1` again |
+| [apache/druid](https://github.com/apache/druid) | Apache-2.0, `LICENSE` 19,315 B | CC-BY — but **NOTICE-framed**, so `165-R12`: an attribution appendix, not a grant | No extra obligation |
+
+📌 **The operational rule, and it is cheap: read the licence file's SIZE before you read its TITLE.**
+An Apache-2.0 file at ~11.3 kB is the bare licence. One at 15–47 kB is a **container**, and what has
+been appended to it is where the per-path obligations live.
+
+### Two platform-layer corrections this pass
+
+| Platform | This KB's standing cell | Corrected reading |
+|---|---|---|
+| [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda) | BSL, found at `licenses/bsl.md` | ✅ cell correct — **and now also `"archived": true`, trunk `dev`, last push 2026-11-12.** 🔴 BUSL-1.1 is **not open source**; it converts on a date the file names. Do not plan an engagement on it without reading that date |
+| [Automattic/newspack-migration-tools](https://github.com/Automattic/newspack-migration-tools) | *"no SPDX declared … licence unresolved, do not vendor yet"* | 🔴 **corrected: `composer.json` declares `GPL-3.0-or-later`.** The cell's practical advice stood, its reason did not — it is copyleft, not unlicensed. The newsroom-migration tooling an INN/Newspack engagement would reach for **cannot** go into a proprietary deliverable |
+
+### The MAM / playout layer, and the gap over it — tenth consecutive pass
+
+[`nebulabroadcast/nebula`](https://github.com/nebulabroadcast/nebula) (trunk **`develop`**, 53 rows
+already in this KB) remains the only open-source stack that is MAM **and** playout together. Above it,
+the agent layer measured this pass: `MAM broadcast agent` = **0**,
+`"media asset management" AI agent` = **1**, against **19** platforms by name and **146** repositories
+speaking **MOS**.
+
+🥇 **`medcelerate/MOS-MCP` (MIT, 1,067 B, 2★) is the whole agent layer over this vertical.** The
+composition that follows is therefore a build, and `Pattern 507` writes it down.

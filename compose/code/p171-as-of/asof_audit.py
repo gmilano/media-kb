@@ -102,14 +102,36 @@ def main():
                 print(f"  {scope:10s} {path:26s} claims '{claimed}'  rows below={len(rows):5d}  "
                       f"postdate the claim={len(after):5d} ({pct:5.1f} %)  -> {verdict}")
 
-    # non-overlapping attribution: each data row belongs to its NEAREST PRECEDING header
+    # non-overlapping attribution: each data row belongs to its NEAREST PRECEDING header,
+    # and a claim STOPS at the next '## ' heading.
+    #
+    # 174, nomination 2 — two fixes, both at THIS call site, which is the one that was missed:
+    #
+    #   (a) 173-R4 / Pattern 503, THE SECTION BOUND. A dated claim speaks for its own section
+    #       and not for the file below it. Pass 173 measured the bound four ways and found the
+    #       '## ' heading removes 3,868 of 3,869 postdating rows -- 100.0 % of the baseline --
+    #       while Pattern 502's `as-of-scope` END markers remove 0 on top of it. The bound was
+    #       put in asof_audit2.py (`make term`) and THIS script, which `make asof` runs, was
+    #       left pointing at the unbounded rule. 166-R2: a rule in prose, not in the call path.
+    #
+    #   (b) 173-R5 / 171-D2, THE QUOTED CLAIM, applied in BOTH loops. The reporting loop above
+    #       already skips a header quoted inside a correction notice; this loop did not, so 2
+    #       non-live claims owned 590 rows of which 551 postdated -- 14.3 % of a figure this KB
+    #       published for two passes. A rule applied at ONE of a gate's TWO call sites is a
+    #       defect of the gate, not of the rule.
     for path in FILES:
         lines = blame_times(root, path) or []
         cur = None
         n = bad_n = 0
         for (t, text) in lines:
+            # (a) the terminator: any '## ' heading closes the claim above it.
+            if text.startswith("## "):
+                cur = None
             m = HEADER.search(text)
             if m:
+                # (b) 171-D2 in the ATTRIBUTION loop, not only in the REPORTING loop.
+                if QUOTED.search(text[:m.start()]):
+                    continue
                 cur = int(datetime.datetime.strptime(m.group(1), "%Y-%m-%d")
                           .replace(hour=23, minute=59, second=59,
                                    tzinfo=datetime.timezone.utc).timestamp())

@@ -24907,3 +24907,263 @@ instead of the call path, by the very pass that discovered the defect.
    census (`165-R9`), `NOASSERTION` as a claim of non-permissiveness (`164-R7`, **two reproductions
    this pass**), `$(curl -s …)` as a byte measurement (`164-R6`), secondary press's characterisation of
    a statute (`Trend 757`), and `gh api .../contents` as a retrieval channel (`157-R3`, twenty-second).
+
+## Trend 825 (`#672`) — 🥇🥇🥇 **A nomination that claims novelty is a claim about the catalogue, and nothing in this KB checks it**
+
+Pass 173's nomination 1 called the composite-licence class **"ONE REPOSITORY WIDE"** and **"THE MOST
+EXPENSIVE CLASS THIS KB HAS FOUND"**, and set its bar at **"≥ 10 composites."** All three clauses are
+answered by `grep` over this KB's own content files, before any network call:
+
+- **pass 111** published **`R111-1`** — *"the licence of this repository is a function of WHICH
+  DIRECTORY YOU TAKE"* — on `JimmXinu/FanFicFare`, **46,701 B**, **1,152★**, Apache for two subtrees
+  and **GPLv3 for `calibre-plugin/`**, **with the per-path scope recorded**, which is the clause
+  nomination 1 marks *Mandatory*;
+- **pass 141** audited 12 repositories and found **2 composite**;
+- **pass 142** published the rate at scale: **10 of 164 = 6.1 %** — **the nomination's own bar.**
+
+📌 **`174-R1`.** `172-R3` says this KB's census is not an oracle for this KB's prose. This is the
+mirror and it is more expensive: **this KB's prose is an unused oracle for this KB's NOMINATIONS**, and
+a nomination is what sets the next pass's whole agenda. Pass 173 spent its headline on a 1,260 B / 108★
+exemplar while a 46,701 B / 1,152★ one sat catalogued 62 passes back. **Remedy in the call path, not in
+prose: `make novel` (`Pattern 506`).**
+
+## Trend 826 (`#673`) — 🥇🥇🥇 **A rule applied at one of a gate's two call sites, for the second pass running — and this time the number was wrong for two passes**
+
+`make asof` printed **4,420 postdating rows of 7,839 (56.4 %)** on the commit this pass opened. The
+true, section-bounded figure is **1 of 650**. Two independent defects, both inside the one loop:
+
+1. the **attribution** loop carried a dated claim down the entire file, with no terminator — the fix
+   pass 173 measured (**the `## ` heading buys 100.0 % of the baseline; `Pattern 502`'s markers buy
+   0**) went into `asof_audit2.py` and **not** into the script `make asof` runs;
+2. the same loop never applied `171-D2`'s quoted-claim rule that its **reporting** loop applies twelve
+   lines earlier — `173-R5`'s 551 rows.
+
+Both are now in that loop and all five gates exit clean. 🔵 **`171-R2` honoured: no historical figure
+deleted.** 📌 **The pattern to take seriously is not the arithmetic — it is that for two consecutive
+passes the defect was a rule that existed, was correct, and was wired into one of two call sites.**
+
+## Trend 827 (`#674`) — 🥇🥇 **The composite class lives in the APACHE byte tail; the MIT byte screen is almost empty**
+
+`148-R3`'s formula used as a **screen over the committed oracle** costs zero fetches to select and 54
+to settle. Every fetched byte count matched the oracle's recorded count **54 of 54** — a printed
+control that the oracle's byte column is sound.
+
+| screen | read | ≥ 2 families | NOTICE-framed | binds a NAMED PATH | crossing |
+|---|---|---|---|---|---|
+| MIT-titled ≥ 1,200 B | 34 | **1** | 1 | **0** | 1 (the notice-framed one) |
+| Apache-titled outside 11,000–12,200 B, 20 largest | 20 | **17** | 4 | **10** | 3 |
+
+📌 **`174-R4`: the Apache `LICENSE` file is a CONTAINER convention** — per-path sub-grants get appended
+to it — so a file at 15–47 kB under an Apache title is where the commercially decisive text sits,
+while ~11.3 kB is the bare licence. **The screen was a good instrument pointed at the wrong family.**
+🔵 **None of the seventeen is a catalogue defect**: under `164-R4` the headline grant is the repo's
+grant, and every published cell checked out — an **eighth** consecutive pass where the KB is right
+wherever its own instrument accuses it.
+
+## Trend 828 (`#675`) — 🥇🥇 **A grant file's extension can name the LICENCE FAMILY instead of the file format, and a dual licence is then invisible to every list in this KB**
+
+`veraPDF/veraPDF-library` — the industry-reference PDF/A validator — grants at **`LICENSE.GPL`
+(35,142 B)** and **`LICENSE.MPL` (15,921 B)**, both at the repository ROOT, both HTTP 200 on
+`integration` **and** `master`, while `LICENSE` and `LICENSE.md` are **404 on every branch**.
+`redpanda-data/redpanda` grants at **`licenses/bsl.md`** — directory **and** basename non-standard.
+
+📌 **`174-R5`.** Every spelling list here assumes the extension names a **format**. Where it names the
+**family**, a reader that stops at the first grant file reports `GPL-3.0` and silently drops the MPL
+half of a dual licence — **the commercially decisive half**, because MPL permits proprietary linkage.
+🔵 **The published row was already right** (`GPL-3.0+ OR MPL-2.0+`): third reproduction of `173-R3`'s
+shape — **the catalogue knew, the census could not see.**
+
+## Trend 829 (`#676`) — 🥇🥇 **`search/repositories` is authoritative on nothing, `ls-remote` is authoritative on existence but never on the NAME, and this pass killed two of its own mechanisms proving it**
+
+| probe | answer |
+|---|---|
+| `repo:` on 4 live repositories | **`total_count: 1`** each — 🔴 refutes pass 173's *"422s on a LIVE repository"* |
+| `repo:INN/largo` | **422** — while `ls-remote` returns `ref: refs/heads/trunk`, sha `04e55edb`. 🔴 refutes **my own** *"422 = non-existence"* |
+| `gh api repos/gmilano/media-kb` | **200.** 🔴 refutes pass 173's *"not a channel here"* — it is a channel **scoped per repository**, and the 403's MESSAGE says so (`167-R1`) |
+| `ls-remote calesthio/OpenMontage` | `ref: refs/heads/main` for a **renamed** repository — 🔴 refutes **my own** *"ls-remote settles the name"* (`147-R3`, already on this list) |
+
+📌 **`174-R2` / `174-R3`.** The honest instrument is three-way: a ref ⇒ **exists, possibly by
+redirect**; `could not read Username` ⇒ **nothing to resolve**; a 422 ⇒ **not indexed, decides
+nothing.** 🔴 **Two mechanisms proposed and both refuted by their own controls, the second consecutive
+pass.** The transferable lesson is not about this endpoint: **this KB has now generalised from a single
+negative result twice in two passes**, and nomination 4 was declared **UNPAYABLE** on one of them.
+
+## Trend 830 (`#677`) — 🥇 **The default branch is a staleness signal at 12× on the median and 88 days absolute — and the partition it rests on holds seven repositories**
+
+Across all **147** non-standard trunks: **STATE-asserting median 96 d** (n = 7) · **VERSION/release
+median 8 d** (n = 49) · **OTHER median 5 d** (n = 91). **STATE − VERSION = 88.0 days**, against a sealed
+bar of **≥ 180**, so `174-P5` is **REFUTED** while the ordering is clean and the ratio is **12×**.
+Six rows **UNRESOLVED and printed by name**, four of which `ls-remote` resolves — index gaps, not dead
+repositories. 📌 **`174-R6`: the trunk name is a weak signal at a strong ratio**, and `Pattern 503` now
+says so instead of citing two anecdotes. 🥇 The extreme carries it: `xspanger3770/GlobalQuake`, trunk
+**`announcement`**, last push **701 days** ago, licence a correct 1,069 B MIT since pass 30.
+
+## Trend 831 (`#678`) — 🥇🥇 **Mexico's "contradictory" dubbing rule is two statutes, and only one of them creates a duty no artefact can discharge**
+
+The press splits between *"Mexico bans AI dubbing"* and *"Mexico protects the voices, it does not ban
+the dubbing."* Both are accurate, of **different instruments**: the **Ley Federal de Cine y el
+Audiovisual** (**DOF 2026-05-22**), whose **Art. 29** requires dubbing of foreign works into national
+languages to be performed by **human interpreters**; and the **2026-05-14** reform to the **Ley Federal
+del Derecho de Autor** and **Ley Federal del Trabajo**, requiring **prior written authorisation** for
+identifiable AI cloning of voice and image.
+
+📌 **`174-R7`**, and the commercial consequence is the sharper half: **EMEA, Korea and Japan all
+terminate in an ARTEFACT** — a marking, a disclosure, an approval step — **so one provenance pipeline
+serves all three and only the integration point moves.** **Mexico terminates in a FACT about who did
+the work, and no manifest can assert it.** 🔴 **This KB holds 82 rows of C2PA tooling and zero rows of
+performance attestation.** 🔴 **Cited from publication dates and press quoting the article number:
+`gaceta.diputados.gob.mx` is refused at this session's network layer (403 at the proxy, `171-R1`), so
+the articulated text was not read and must not be quoted from here.**
+
+## Trend 832 (`#679`) — 🔵 **The newsroom agent layer is 0–1 repositories wide for a tenth consecutive pass, and the protocol under it has 146**
+
+`MAM broadcast agent` = **0** · `"media asset management" AI agent` = **1** ·
+`"media asset management" in:name` = **19** · `MOS protocol in:name,description` = **146**.
+📌 **The platforms exist, the protocol is published and spoken, and the agent layer over them is one
+MIT repository with 2★ and no forks** (`medcelerate/MOS-MCP`, `LICENSE` 1,067 B). **This is the
+clearest build-versus-buy answer in the catalogue** — there is nothing to adopt and the interface is
+stable. `Pattern 507`.
+
+## Pass 174 (2026-12-26) — scorecard (sealed predictions in `compose/predictions_pass174.md`, committed before the first search)
+
+**7 HIT — 4 REFUTED (`P1`, `P2`, `P5`, `P6`) — 1 SPLIT (`P4`).**
+
+| id | claim, in one line | verdict |
+|---|---|---|
+| `174-P1` | *(own axis, sealed against nomination 1)* the MIT byte screen finds ≥ 3 composites, ≥ 1 crossing | 🔴 **REFUTED — 1 of 34, and it is NOTICE-framed**, so by `165-R12` not a second grant at all. The screen is near-empty on MIT |
+| `174-P2` | < 20 % of the 20 largest Apache outliers bind a NAMED PATH; the rest are notice appendices | 🔴 **REFUTED at 50 % — 10 of 20 bind a path, 17 of 20 are composite.** As the sealed falsifier said it would: **the headline belongs to Apache, not MIT** (`174-R4`) |
+| `174-P3` | nomination 2: `make asof` prints **1** of **650**, all five gates clean | ✅ **HIT on every clause** — 4,420/7,839 → **1/650**, five gates exit 0 |
+| `174-P4` | nomination 3: ≥ 5 grants found among the 22; ≥ 1 published as ungranted | ⚖️ **SPLIT — 4 under the nomination's letter** (1 subdirectory + 3 manifests) **so REFUTED on the count**; **HIT on the second clause** (`Automattic/newspack-migration-tools`, `composer.json` → GPL-3.0-or-later). And `veraPDF`'s root-level `LICENSE.GPL`/`LICENSE.MPL` is a **fifth** grant neither hypothesis would have reached (`174-R5`) |
+| `174-P5` | nomination 4: STATE trunks median ≥ 180 d older than VERSION trunks | 🔴 **REFUTED at 88.0 days** — ordering clean, ratio **12×**, n = 7 (`174-R6`) |
+| `174-P6` | *(own axis)* ≥ 1,000 catalogued slugs absent from the oracle | 🔴 **REFUTED at 780** of 4,284 (18.2 %). 🥇 **But the containment control is perfect: 0 oracle slugs outside the catalogue**, so the oracle is a strict subset and stale only by coverage |
+| `174-P7` | my instrument breaks ≥ once and the KB is right wherever it accuses it — **18th** pass | ✅ **HIT — four breaks, two of them mechanisms killed by their own controls** (`174-D1`–`174-D4`) |
+| `174-P8` | **LATAM is not the thinnest region**, a **14th** pass, per axis | ✅ **HIT** — first on **three** axes; last on code ownership; still no adoption figure |
+| `174-P9` | a roundup is wrong about licence, stars or last push again | ✅ **HIT on three projects**, one of which invents **both the owner and the licence** |
+| `174-P10` | link rot < 1 %, printed control pair, `curl -sI` only against `raw.` | ✅ **HIT — 0 of 32 cited repositories dead (0.00 %)**, control row printed DEAD, `curl` used only against `raw.githubusercontent.com` |
+| `174-P11` | every empty region named with the query that found nothing | ✅ **HIT** — North America's *absence of law*, EMEA's *absence of telemetry*, Brazil and Argentina each named with what they do and do not have |
+| `174-P12` | nothing reported outward — a **23rd** pass under `152-R0` | ✅ **HIT** |
+
+**The headline is `174-R1`**, and it comes out of the two REFUTED own-axis lines rather than the seven
+hits: the sweep nomination 1 asked for was aimed at the wrong licence family **and** at a class this
+catalogue has held since pass 111, rated since pass 142, at the nomination's exact bar. **Sixth
+consecutive pass in which this KB's refuted line produces the finding that changes behaviour.**
+
+### The instrument breaks, four in one pass (`174-P7`, an EIGHTEENTH consecutive pass)
+
+| id | the break | how it died |
+|---|---|---|
+| `174-D1` | `probe22.sh` assumed a grant in a SUBDIRECTORY keeps the basename `LICENSE` | `redpanda-data/redpanda` grants at `licenses/bsl.md`. **The directory and the basename vary independently**, and `raw.` is case-sensitive |
+| `174-D2` | I read `veraPDF`'s two grant files as living on **different branches**, from a partial probe that happened to print one per branch | the full 3 branches × 4 spellings matrix: **both files are 200 on both `integration` and `master`.** Killed by its own control before publication |
+| `174-D3` | I read a search **422** as proof of non-existence, on a real-owner/invented-repo control that looked clean | `repo:INN/largo` 422s and `ls-remote` resolves it. **`168-R5` was right and my counter-generalisation was wrong** |
+| `174-D4` | I read `ls-remote` resolving `calesthio/OpenMontage` as proof the slug is current | it is a **redirect** from the old name — `147-R3`, a token already on this KB's own unusable list, which I reproduced anyway |
+
+## Nominations for pass 175 (media reads its own first)
+
+1. 🥇🥇🥇 **RUN `make novel` AGAINST THE FOUR NOMINATIONS THIS SECTION IS ABOUT TO WRITE, BEFORE
+   WRITING THEM — AND REPORT WHAT IT REJECTS.** `Pattern 506` and `make novel` were shipped this pass
+   because `174-R1` showed a nomination can ask for what the catalogue already holds, three times
+   over. **A remedy published and not run is exactly what `173-R4` caught `Pattern 502` doing**, and
+   `166-R2` has now been reproduced against two consecutive patterns. **Prediction to seal: running
+   `make novel` over the nominations below flags ≥ 1 of them as already-answered somewhere in the
+   eight content files, and the flagged one is NOT the one a reader would guess.** Falsifier: 0
+   flagged — which would be the first clean nomination set in this KB's history and must be stated as
+   such. **Mandatory: the tool runs on the nomination TEXT, not on its id, because `R111-1` was
+   reachable by the phrase *"which directory you take"* and by nothing else.**
+
+2. 🥇🥇🥇 **THE APACHE TAIL, IN FULL — AND THE SCOPE OF EVERY SECOND GRANT.** `174-R4` measured 20 of
+   the **145** Apache-titled oracle rows outside the canonical band. **10 of 20 bind a named path, so
+   the expected yield over the remaining 125 is ~62 path-bound sub-grants in repositories this KB
+   tells clients to build on.** **Prediction to seal: sweeping all 145 finds ≥ 50 files with a
+   path-bound second grant, and ≥ 5 bind a COPYLEFT family (MPL, EPL, LGPL, GPL) to a named path.**
+   Falsifier: < 50, which would make the 20 largest unrepresentative and means the class scales with
+   SIZE rather than with count — itself publishable. **Cheap and bounded: 125 fetches, the slugs and
+   byte counts are already in `multi_hits.tsv`. Mandatory: record the PATH, and separate NOTICE-framed
+   appendices from grants (`165-R12`) — this pass found 4 of 17 were appendices.**
+
+3. 🥇🥇 **RE-CENSUS THE 285 WITHHELD `NEEDS-TEXT` REPOSITORIES WITH A FAMILY-NAMED-EXTENSION READER.**
+   `174-R5` found `LICENSE.GPL`/`LICENSE.MPL`, and the oracle withholds **285 repositories whose
+   licence file announces a PREAMBLE** that form cannot read (`169-R3`). **Those two facts have never
+   been put together.** **Prediction to seal: of the 285, ≥ 20 have a SECOND grant file whose
+   extension names a licence family (`.GPL`, `.MPL`, `.APACHE`, `.BSD`, `.LGPL`), and ≥ 5 are
+   published by this KB with a single family where the repository offers a CHOICE.** Falsifier: < 20,
+   which bounds `174-R5` to veraPDF and says so. ⚠️ **A dual licence published as one family is a
+   commercial error in the client's favour-destroying direction: it forbids what is permitted.**
+
+4. 🥇🥇 **DOES THE ORACLE'S 780-SLUG COVERAGE GAP CONCENTRATE IN THE ROWS THAT MATTER?** `174-P6`
+   measured **780 of 4,284** catalogued slugs absent from the oracle and a **perfect containment
+   control** (0 oracle slugs outside the catalogue). **A uniform 18.2 % gap is harmless; a gap
+   concentrated in recent, high-star or licence-asserting rows is a silent hole in `make gate`.**
+   **Prediction to seal: the 780 absent slugs are NOT uniformly distributed — the absence rate in rows
+   added by the last 10 passes is ≥ 3× the rate in rows older than pass 150.** Falsifier: < 3×, which
+   means the oracle ages evenly and `ACCUSATIONS: 0` is as strong as it reads. **Budget: zero network
+   calls — `census_slugs.txt`, `multi_hits.tsv` and `git log -S` are all committed.**
+
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a TWENTY-THIRD pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds a nomination that asked for what the catalogue
+   already contained, a gate whose published number was inflated 4,420-to-1 for two passes, a
+   dual-licensed industry-reference validator whose MPL half is invisible to every spelling list here,
+   an archived 12,660★ platform still presented as live infrastructure, a roundup that invents both an
+   owner and a licence, and a Mexican statute this session's network layer forbids it from reading.**
+   Nothing was filed, mailed or reported; no maintainer or directory was contacted. **Left for a
+   human.**
+   ⚠️ **And the fact about this KB is unchanged and now six passes older: `gmilano/media-kb` ships NO
+   licence file.** It published a file-verified licence column for 12 more repositories this pass and
+   **grants nothing for its own 19,000-plus rows.**
+
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a NOMINATION's claim of novelty**
+   (`174-R1`; the class was at pass 111, the rate at pass 142, and the bar was pass 142's own number);
+   🥇🥇🥇 **a search `422` as evidence of NON-EXISTENCE** (`174-D3`; `INN/largo` 422s and `ls-remote`
+   resolves it — and the inverse claim, that `repo:` 422s on live repositories, is equally dead at
+   4 of 4); 🥇🥇🥇 **`gh api repos/⟨slug⟩` described as "not a channel"** (`174-R3`; it returns **200**
+   for an attached repository, and the 403 names per-repository SCOPE in its own message);
+   🥇🥇 **a licence spelling list that assumes the extension names a FORMAT** (`174-R5`;
+   `LICENSE.GPL` + `LICENSE.MPL` at the root, `LICENSE` 404 on every branch); 🥇🥇 **a subdirectory
+   probe that keeps the basename `LICENSE`** (`174-D1`; `licenses/bsl.md`); 🥇🥇 **an Apache-2.0
+   `LICENSE` file read as a single grant** (`174-R4`; 17 of the 20 largest carry a second family, 10
+   bound to a named path); 🥇 **a partial probe's per-branch print read as a per-branch FACT**
+   (`174-D2`); 🥇 **a median over a partition whose n was never counted first** (`174-R6`; n = 7 under
+   a 180-day bar); 🥇 **a press contradiction read as ambiguity in ONE instrument** (`174-R7`; it was
+   two statutes eight days apart);
+   plus all carried: an `as-of-scope` annotation as a terminator (`173-R4`), a **200** from a guessed
+   branch as evidence the branch exists (`173-R2`), `HEAD`-resolution as a REPLACEMENT for
+   branch-guessing (`173-R3`), a licence classifier that returns after the FIRST grant (`173-R1`,
+   **and the class is 62 passes older than that finding**), a control-detector keyed to the LINE
+   (`173-D3`), a no-grant matcher that matches a row's own CORRECTION NOTICE (`173-D4`), **a rule
+   applied at ONE of a gate's TWO call sites** (`173-R5`, **second consecutive pass, and this time it
+   cost 4,420-to-1**), a BSD family decided without the disclaimer block (`173-R6`), a bare project
+   NAME as a key (`173-R7`), the KB's own PRINTED NEGATIVE CONTROLS and `gh api` PLACEHOLDERS as
+   catalogue rows (`173-D1`/`173-D2`), `git blame` as a row-CREATION date (`172-R1`), a verification
+   date with no terminator (`172-R6`), a hardcoded default-branch list (`172-R2`), the KB's CENSUS as
+   an oracle for the KB's PROSE (`172-R3`, **ninth reproduction, and `174-R1` is its mirror**), "not
+   placed" without the PROBED denominator (`172-D2`, **honoured on six regions and six unresolved
+   rows**), a bare 법령ID (`172-R7`), `len(holder)` in characters (`172-R5`), a published BYTE RANGE
+   for Apache-2.0 (`172-R4`, **and `174-R4` is why**), a search-result PATH read as a repository slug
+   (`172-D3`), a refusal attributed to the METHOD when it belongs to the HOST (`171-R1`, **honoured:
+   `gaceta.diputados.gob.mx` is 403 at the proxy**), a FILE-LEVEL verification date as an as-of date
+   (`171-R2`, **honoured: no historical figure deleted**), a sweep's zero as a statement about the
+   class (`171-R3`), summing rows below NESTED headers (`171-R4`), a gate that matches its own
+   correction notice (`171-R5`), `"MAM"` as a probe (`171-R6`, **honoured, tenth pass**), `OR` with
+   `in:name,description` (`171-R7`), a bare statute SECTION NUMBER (`171-R8`), an article extractor
+   keyed to a bare `제N조` (`171-R9`), `워터마크` as a key for the Korean labelling plane (`171-R10`),
+   a licence cell with no AS-OF date (`170-D1`), a one-directional licence predicate (`170-R0`), a byte
+   span over a PRESENT title (`170-R2`), `creative commons` as a pattern for `CC0` (`170-R3`), a census
+   reading only `LICENSE*` (`170-R9`, **fourth reproduction — `LICENSE.GPL` and `licenses/bsl.md`**),
+   a set-equality test between a human spelling and an SPDX id (`170-R5`/`170-R6`), the MIT byte
+   formula (`148-R3`, **used as a SCREEN this pass, which is the only role it has earned**), a
+   `search/*` `total_count: 0` or 422 as non-existence (`168-R5`, **fourth reproduction, and this pass
+   reproduced BOTH directions of the error**), `git ls-remote` as proof of a current owner or name
+   (`147-R3`, **reproduced by me, as `174-D4`**), a roundup's `last push` and star count (`168-R4`,
+   **ninth pass**), a legal corpus probed by the headline noun (`168-R11`), a project's documentation
+   language as its owner's region (`168-R7`), a control that is PRINTED rather than ASSERTED
+   (`168-R1`), a 403 read without its MESSAGE (`167-R1`, **honoured twice this pass**), a REUSE
+   `LICENSES/` shelf as a grant (`167-R7`, **0 shelves found among the 22**), a per-LINE grep for a
+   licence grant verb (`167-R5`), a rule in prose and not in the call path (`166-R2`, **reproduced
+   against `Pattern 502` last pass and against the nomination path this pass**), a Change License as
+   the present licence (`166-R3`, **and `redpanda`'s BUSL is exactly this**), a `000` from a
+   network-blocked host read as a 404 (`165-R14`, **honoured on the Mexican Gaceta**), a `NOTICE` read
+   as a grant (`165-R12`, **4 of 17 Apache composites were appendices**), a survey figure without its
+   INSTRUMENT (`165-R5`), a licence family decided by a MENTION (`165-R1`), a gate reading a CACHED
+   census (`165-R9`), `NOASSERTION` as a claim of non-permissiveness (`164-R7`), `$(curl -s …)` as a
+   byte measurement (`164-R6`), secondary press's characterisation of a statute (`Trend 757`,
+   **honoured: Art. 29 is cited from its publication date, not quoted**), and `gh api .../contents` as
+   a retrieval channel (`157-R3`, twenty-third).

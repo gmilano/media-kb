@@ -1,5 +1,5 @@
 # media-kb — pass 173. `make hooks` is the installer 167-R11 needed a third term for.
-.PHONY: hooks gate gate-asym asof scope term term-creation
+.PHONY: hooks gate gate-asym asof scope term term-creation novel
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -27,3 +27,10 @@ term:
 	@python3 -I compose/code/p173-redundant-terminator/asof_audit2.py .
 term-creation:
 	@python3 -I compose/code/p173-redundant-terminator/asof_audit2.py . --creation
+# 174-R1: does a NOMINATION ask for what the catalogue already holds? Pass 173's nomination 1 called
+# the composite-licence class "ONE REPOSITORY WIDE" while `composite` stood in 7 of 8 content files;
+# pass 111 published the class, pass 142 published the rate, and the nomination's bar was pass 142's
+# own number. An ADVISOR, not a gate (169-R4) -- and its three automatic designs all FAILED on that
+# case, which is measured in its own output. `--token=w[,w...]` is the form that works.
+novel:
+	@python3 -I compose/code/p174-absent-exemplar/novel.py .

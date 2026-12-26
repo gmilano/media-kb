@@ -14620,3 +14620,91 @@ substrings of *mamba/mame/mammoth/mam_mol*) — so the gap is now measured **spe
 still empty.
 
 <!-- as-of-scope: END pass 173. -->
+
+## Pass 174 (2026-12-26) — the ABSENT-EXEMPLAR plane: **seven agents verified by file, and the composite-licence class the last pass called new turns out to have been catalogued here since pass 111**
+
+> **As-of for this section: 2026-12-26.** Every licence below was read from the file's BYTES on the
+> branch named, via the union reader `licread2.sh` (`173-R3`: HEAD-resolution **plus** the three
+> guesses, never HEAD alone). Stars, forks and push dates come from `search/repositories`, which
+> `174-R2` measures as authoritative on **nothing** — they are reported as a channel reading, not as
+> ground truth. This claim speaks for the rows in THIS section and stops at the next `## ` heading
+> (`Pattern 503`).
+
+### The seven, every licence read from bytes
+
+| Agent | Repo | Licence (bytes, branch) | ★ | Forks | Pushed | What it is |
+|---|---|---|---|---|---|---|
+| OpenChatCut | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 🔴 **AGPL-3.0** — `LICENSE`, **34,523 B**, `main` | 3,820 | 598 | 2026-12-25 | Local-first multitrack timeline that Codex, Claude and MCP agents edit directly. **The plane's highest-starred new agent, and it is copyleft** |
+| nanolize | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | **Apache-2.0** — `LICENSE`, **11,432 B**, `main` | 3,657 | 271 | 2026-12-26 | NVIDIA's code-to-editable-3D-scene harness, created 2026-12-04. **The real NVIDIA artefact behind a roundup that named a different repository** |
+| NodeTool | [nodetool-ai/nodetool](https://github.com/nodetool-ai/nodetool) | 🔴 **AGPL-3.0** — `LICENSE.txt`, **34,522 B**, `main` | 747 | 124 | 2026-12-26 | Node graph studio for media workflows, per-speaker voice casting. **34,522 B is one byte under the canonical AGPL and still a genuine grant** |
+| code2video-nano | [nanolize/code2video-nano](https://github.com/nanolize/code2video-nano) | 🔴 **NO GRANT FILE** — 21 spellings × 3 branches, `main` | 85 | 15 | 2026-12-18 | Code-driven scene generation. **A roundup sold this as "Apache 2.0, from NVIDIA"; it is neither** |
+| Credentio | [google/credentio](https://github.com/google/credentio) | **Apache-2.0** — `LICENSE`, **11,358 B**, `main` | 3 | 1 | 2026-12-21 | Google's C++ C2PA **validator** — validation only, generation not yet shipped |
+| MOS-MCP | [medcelerate/MOS-MCP](https://github.com/medcelerate/MOS-MCP) | **MIT** — `LICENSE`, **1,067 B**, `main` | 2 | 0 | 2026-09-20 | 🥇 **An MCP server speaking MOS, the newsroom-automation protocol.** The first artefact this KB has found that bridges an agent to the running-order layer |
+| newsroom-ai-copilot | [Upasana-Pawar/newsroom-ai-copilot](https://github.com/Upasana-Pawar/newsroom-ai-copilot) | **MIT** — `LICENSE`, **1,070 B**, `main` | 1 | 1 | 2026-08-18 | Newsroom copilot prototype. **1★ and four months idle — listed because it is real, not because it is load-bearing** |
+
+**Badge against bytes: 7 of 7 AGREE** (MIT/MIT ×2, AGPL-3.0/AGPL-3.0 ×2, Apache-2.0/Apache-2.0 ×2,
+`null`/no-grant-file ×1). **No badge–bytes disagreement for a second consecutive pass**, which keeps
+`173-P8`'s broken streak broken. The hypothesis stated and not claimed: this lot is dominated by
+unmodified canonical templates.
+
+### 🥇🥇🥇 Finding 1 — the class pass 173 called new has been in this catalogue since pass 111, and the nomination's own bar is the number pass 142 published
+
+Nomination 1 of pass 173 reads, verbatim: ***"`173-R1` IS ONE REPOSITORY WIDE AND IT IS THE MOST
+EXPENSIVE CLASS THIS KB HAS FOUND."*** It then sets the bar at ***"≥ 10 composites."***
+
+Grepping this KB's own eight content files before fetching anything:
+
+| pass | what it published about the composite class | where |
+|---|---|---|
+| **111** (2026-12-16) | **`R111-1` — "the licence of this repository is a function of WHICH DIRECTORY YOU TAKE."** `JimmXinu/FanFicFare`, `NOASSERTION` badge, **46,701 B** `LICENSE`, **1,152★** — Apache for `fanficfare/` and `webservice/`, **GPLv3 for `calibre-plugin/`**, the split declared in the file's first four lines | `repos/foundations.md`, `repos/trending.md` |
+| **141** | a composite **audit**: 12 repositories fetched, **2 COMPOSITE** — `opencats/OpenCATS` (MPL-2.0 + CATS Public License 1.1a) and `hpcaitech/Open-Sora` (bundles OpenAI CLIP under MIT) | `compose/code/p141-licence-split/` |
+| **142** | the composite **rate at scale**, 194 repositories sampled by a published rule: **COMPOSITE = 10 of 164 = 6.1 %** | `repos/foundations.md` |
+
+📌 **`174-R1`: the class was found 62 passes earlier, on a repository 37× larger and 11× more starred,
+with the per-path SCOPE already recorded — which is precisely the clause nomination 1 marks
+"Mandatory".** The nomination's bar of "≥ 10 composites" is **the exact figure pass 142 published**.
+🔴 **And pass 173's own write-up of `173-R1` does not cite pass 111, `R111-1`, pass 141 or pass 142.**
+
+⇒ **The defect is not in the sweep, it is in the NOMINATION PATH.** `172-R3` says this KB's census is
+not an oracle for this KB's prose; `174-R1` is its mirror — **this KB's prose is an unused oracle for
+this KB's NOMINATIONS.** A nomination that claims novelty is a claim about the catalogue, and nothing
+checks it. Remedy wired, not described: `make novel` (`Pattern 506`).
+
+### 🥇🥇 Finding 2 — the byte screen works and the family was wrong: the composite class lives in the APACHE tail
+
+`148-R3` says an MIT file is `1,057 B + len(holder)`, so a file titled `MIT License` well above that
+band carries something extra. Run as a **screen over the committed oracle** — zero fetches to select,
+54 fetches to settle — it costs almost nothing. Measured, with every fetched byte count agreeing with
+the oracle's recorded count **54 of 54** (printed control that the oracle's byte column is sound):
+
+| screen | files read | ≥ 2 grant families | NOTICE-framed (`165-R12`, not a grant) | binding a NAMED PATH | permissive → copyleft |
+|---|---|---|---|---|---|
+| MIT-titled, ≥ 1,200 B | **34** | **1** | 1 | **0** | 1 (and it is the notice-framed one) |
+| Apache-titled, outside 11,000–12,200 B — the 20 largest | **20** | **17** | 4 | **10** | **3** |
+
+📌 **`174-R4`: 34 MIT outliers yield one composite and it is an attribution appendix; 20 Apache
+outliers yield seventeen, ten of which bind a named path.** The Apache `LICENSE` file is a
+**container convention** — projects append per-path sub-grants to it — and that is where the
+commercially decisive text sits: `apache/tika` carries **MPL-2.0 and EPL** sections below its Apache
+grant; `shaka-project/shaka-player`, `google/draco`, `google/or-tools`, `rdkcentral/Thunder` and
+`rdkcentral/Lightning` each bind MIT or BSD to named vendored paths. **The screen is a good
+instrument pointed at the wrong family.**
+
+🔵 **What this does NOT say.** None of the seventeen is a catalogue defect. Under `164-R4` a licence
+cell belongs to a REPO, and `apache/tika`'s headline grant **is** Apache-2.0; the extra families bind
+subtrees. **The reading limit is real and the published cells are right** — the eighth consecutive
+pass in which this KB is correct wherever its own instrument accuses it.
+
+### 🔵 The newsroom / MAM gap, measured for a TENTH consecutive pass — queries and denominators printed
+
+| query (`search/repositories`) | `total_count` |
+|---|---|
+| `MAM broadcast agent in:name,description` | **0** |
+| `"media asset management" AI agent in:name,description` | **1** |
+| `"media asset management" in:name` | **19** |
+| `MOS protocol in:name,description` | **146** |
+
+📌 **The platforms exist (19) and the protocol is spoken (146); the AGENT layer over them is 0–1.**
+`medcelerate/MOS-MCP` above is the first artefact in 174 passes that puts an agent on the running
+order, and it has **2★ and no forks**. 🥇 **This is the clearest build-versus-buy answer in the
+catalogue: there is nothing to adopt, and the protocol to speak is published and stable.**

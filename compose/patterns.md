@@ -24565,3 +24565,130 @@ has concluded from the press that "the answer is labelling".
    up from 3.2 % in a year). **The regulator arrives where the adoption already is, and names the
    party easiest to name** — the broadcaster in a licensed-broadcasting state, the platform in a state
    that regulates information distribution. That ordering is the forecast.
+
+## Pattern 506 — Check a nomination against the catalogue before it claims novelty (and the measured limits of automating that)
+
+**The defect it answers (`174-R1`).** Pass 173's nomination 1 called the composite-licence class
+*"ONE REPOSITORY WIDE"* and *"THE MOST EXPENSIVE CLASS THIS KB HAS FOUND"*, and set its bar at
+*"≥ 10 composites."* At the moment it was written, measured against that exact tree:
+
+- the word `composite` stood **76 times across 8 of 8 content files**;
+- **pass 111** had published the class as **`R111-1`** with its per-path SCOPE recorded — the clause
+  the nomination marks *Mandatory*;
+- **pass 142** had published the rate at scale, **10 of 164 = 6.1 %** — **the nomination's own bar.**
+
+**The step.** A nomination that claims a class is new is making a claim **about this catalogue**, and
+it must discharge it in one of two ways, in the nomination text itself:
+
+1. **Name the prior art** — the pass and rule id it believes first found the class, and say what this
+   nomination adds to it; or
+2. **Declare the search** — the tokens probed and the counts they returned, including the zeros.
+
+**Wired, not described (`166-R2`):** `make novel` →
+`compose/code/p174-absent-exemplar/novel.py`. It is an **ADVISOR, not a gate** — `169-R4` says a skip
+that returns 0 reads as a pass to the caller, so a gate must fail loudly; this does not gate and says
+so in its own output.
+
+### 🔴 The three automatic designs, and all three failed on the case that motivated the tool
+
+This is published rather than hidden, because `173-R4` is exactly what happens when a remedy is
+shipped as the fix and measured later:
+
+| design | result on pass 173's nomination 1 | why |
+|---|---|---|
+| **(a) 4-word content-phrase matching** | 🔴 **returns it CLEAN** (and flags 4 of the other 6) | pass 173 wrote *"two distinct grant-family signatures"*; pass 111 wrote *"which directory you take"*. **One class, disjoint vocabulary, no shared phrase** |
+| **(b) rank tokens confined to a MINORITY of files** | 🔴 **returns nothing** | `composite` stood in **8 of 8** files. **In this KB ubiquity IS the prior art**, so a low-document-frequency filter discards the only signal |
+| **(c) rank by raw count with a corpus-derived stoplist** | 🔴 **drowns it** | this KB's own licence vocabulary runs **300–600** occurrences (`scope` 579, `notice` 541, `family` 315); `composite` at 76 never reaches the top six |
+
+📌 **`174-R1` has no cheap automatic remedy, and the measurement says why: in a 12.5 MB corpus about
+licensing, every licensing word is everywhere.** The form that works is **targeted and
+human-initiated** — `make novel` with `--token=composite` answers *"this term stands 76 times in 7 of
+8 files"* in one second, and a reader decides. **The remedy is a declaration a human can check, not a
+detector.** ⚠️ **And one trap found while building it: a prior-art detector run on the LIVE tree
+cannot be validated against a past nomination, because the pass running it has already contaminated
+the corpus** — `composite` went from 7/8 files to 8/8 during this pass. Validate against
+`git show ⟨prior-commit⟩:⟨file⟩`.
+
+## Pattern 507 — Put an agent on the newsroom RUNNING ORDER, because nothing else occupies that layer
+
+**Measured, tenth consecutive pass:** `MAM broadcast agent` = **0** ·
+`"media asset management" AI agent` = **1** · `"media asset management" in:name` = **19** ·
+`MOS protocol in:name,description` = **146**. **The platforms exist, the protocol is published and
+spoken, and the agent layer over them is one MIT repository with 2★ and no forks.**
+
+**The recipe, naming the specific artefacts and how they wire together:**
+
+1. **Substrate — the MAM + playout system.**
+   [`nebulabroadcast/nebula`](https://github.com/nebulabroadcast/nebula), default branch **`develop`**
+   (not `main` — resolve `HEAD`, `172-R2`). It is the only open-source stack that is MAM *and* playout
+   together. Deploy it as the asset and scheduling store.
+2. **The protocol bridge — this is the load-bearing new part.**
+   [`medcelerate/MOS-MCP`](https://github.com/medcelerate/MOS-MCP) — **MIT, `LICENSE` 1,067 B on
+   `main`**, 2★, 0 forks — exposes **MOS** (Media Object Server) as MCP tools. MOS is what newsroom
+   computer systems already speak to drive playout, so an agent that speaks MCP reaches the running
+   order without a bespoke integration. 🔴 **At 2★ this is a dependency you must plan to fork and
+   maintain**; MIT permits it and the protocol it implements is stable, which is the whole reason this
+   composition is viable.
+3. **Ingest and metadata.** [`apache/tika`](https://github.com/apache/tika) for mixed-format extraction
+   — ⚠️ its `LICENSE.txt` is **33,976 B** and carries **MPL-2.0 and EPL** sections for bundled
+   components (`174-R4`): call it as a service and you take nothing; fork those files and you take
+   file-level reciprocity.
+4. **Provenance on everything leaving the building.**
+   [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (**MIT OR Apache-2.0** — take
+   Apache-2.0 for the patent grant) to sign manifests, with
+   [`google/credentio`](https://github.com/google/credentio) (**Apache-2.0**, 11,358 B) as an
+   **independent second validator**. Two implementations means a validation disagreement is detectable
+   rather than invisible.
+5. **The agent tier.** Keep it in a permissive harness and keep the copyleft editors out of the
+   deliverable: [`0xsline/OpenChatCut`](https://github.com/0xsline/OpenChatCut) (3,820★) and
+   [`nodetool-ai/nodetool`](https://github.com/nodetool-ai/nodetool) (747★) are both **AGPL-3.0** —
+   excellent to run as separate network services, **unshippable inside a client's proprietary
+   product.** Where a permissive base is required, start from
+   [`NVlabs/nanolize`](https://github.com/NVlabs/nanolize) (**Apache-2.0**, 11,432 B, 3,657★).
+
+🔵 **The licence shape of this stack, stated once:** steps 1–4 are permissive or weak-copyleft and can
+be composed into a deliverable; step 5's two strongest tools are strong-copyleft and must sit behind a
+network boundary. **That boundary is an architecture decision made on day one, not a licence review
+made at the end.**
+
+## Pattern 508 — Attest a PERFORMANCE, because a provenance manifest cannot
+
+**The duty it answers.** Mexico's **Ley Federal de Cine y el Audiovisual** (**DOF 2026-05-22**),
+**Art. 29**, requires dubbing of foreign works into national languages to be performed by **human
+interpreters**; the **2026-05-14** reform to the **Ley Federal del Derecho de Autor** and **Ley Federal
+del Trabajo** requires **prior written authorisation** for identifiable AI cloning of voice and image.
+🔴 **Cited from publication dates and press quoting the article number — the articulated text was not
+read, because `gaceta.diputados.gob.mx` is refused at this session's network layer (`171-R1`). Do not
+quote Art. 29 verbatim from this KB.**
+
+📌 **Why the EMEA/Korea/Japan product does not fit.** Those three duties all terminate in an
+**artefact** — a marking, a disclosure, an approval step — so one C2PA pipeline satisfies their
+technical core and only the integration point moves (EU: the deployer; KR: the broadcaster; JP: the
+distribution platform). **Mexico's duty terminates in a FACT about who did the work.** No watermark
+and no manifest can assert that a human performed a take. 🔴 **This KB holds 82 rows of C2PA tooling
+and zero rows of performance attestation.**
+
+**The recipe — and it is honestly a BUILD, with the open-source part limited to the envelope:**
+
+1. **Bind the claim to the deliverable, not to the file.** Use
+   [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (**MIT OR Apache-2.0**) for the
+   manifest envelope only, and put the attestation in a **custom assertion** — C2PA carries arbitrary
+   assertions, which is the one part of this that is solved.
+2. **What the assertion must contain, per dubbed line:** the **performer's identity**, the **contract
+   or authorisation reference** (Art. 29's human-performance requirement and the copyright reform's
+   prior-written-authorisation requirement are **separate** obligations and need **separate**
+   evidence), the **session and take identifiers**, and the **studio**.
+3. **Sign at the studio, not at the platform.** The obligation sits on the production, so the signing
+   key must live where the take is recorded. A platform-side signature attests distribution, not
+   performance.
+4. **Validate twice**, with [`google/credentio`](https://github.com/google/credentio) as the second
+   implementation, so a malformed assertion is caught before delivery rather than at audit.
+5. 🔴 **Do not claim this proves anything a signature cannot.** It proves a studio *asserted* a human
+   performed the line, and who asserted it. **That is an evidentiary chain, not a proof** — and it is
+   exactly what an audit of Art. 29 compliance can be run against.
+
+🥇 **Commercially: this is the one duty measured anywhere that a provenance vendor cannot already
+satisfy, in the market that produces well over two-thirds of the hemisphere's dubbing (7,400+ screens).
+And the instrument is already exporting the work it protects** — reported pressure on Netflix, Prime
+Video and ViX with dubbing shifting to Argentina and Brazil — **so the buyer is a studio that wants to
+keep Mexican work in Mexico and needs to show why it can.**

@@ -4,6 +4,71 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 174) — 🥇🥇🥇 **`search/repositories` is authoritative on NOTHING, in both directions — and this pass proposed two mechanisms for it and killed both with its own controls**
+
+Pass 173 declared nomination 4 **UNPAYABLE** on the finding that *"`search/repositories` 422s on
+`repo:` for a LIVE repository"* and that *"`gh api users/⟨owner⟩` and `gh api repos/⟨slug⟩` are not
+channels here."* Both halves are measured again, and both are wrong in kind.
+
+| probe | result | what it kills |
+|---|---|---|
+| `repo:redpanda-data/redpanda` | **`total_count: 1`**, full record, `pushed_at`, `default_branch: dev`, `archived: true` | 🔴 pass 173's *"422s on a live repository"* — it does not. 4 of 4 live repositories answer (`redpanda`, `veraPDF-library`, `apache/tika`, `swax/dub-anything`) |
+| `repo:redpanda-data/zzznotarealrepo9` (real owner, invented repo) | **422** *"the listed users and repositories cannot be searched"* | my own first mechanism: *"the 422 discriminates EXISTENCE"* — it looked clean here… |
+| `repo:INN/largo` | **422**, while `git ls-remote --symref` returns `ref: refs/heads/trunk` and sha `04e55edb` | 🔴 …and **`INN/largo` EXISTS.** My mechanism is dead. The 422 means *"not in the search index"* and nothing more |
+| `gh api repos/gmilano/media-kb` | **200** — `default=main`, `pushed=2026-12-26T22:16:07Z` | 🔴 pass 173's *"not a channel here, fails closed"* — **the endpoint works.** The 403 on other repositories is per-repository SCOPE, and its MESSAGE says so (`167-R1`: read the message) |
+| `git ls-remote https://github.com/calesthio/OpenMontage` | `ref: refs/heads/main` — for a slug that 422s and whose current name is `OpenMontageInc/OpenMontage` | my own second mechanism: *"ls-remote settles the name"* — it does not, it follows the **REDIRECT** (`147-R3`, already on this KB's unusable-token list) |
+
+📌 **`174-R2`: the search index is authoritative on nothing, and `ls-remote` is authoritative on
+EXISTENCE but never on the NAME.** The honest instrument is three-way and is now written down:
+`ls-remote` returning a ref ⇒ **exists, possibly under a redirect**; `ls-remote` answering
+`could not read Username` ⇒ **nothing to resolve**; a search `422` ⇒ **not indexed, which decides
+nothing.** 📌 **`174-R3`: `gh api repos/⟨slug⟩` is a channel scoped to the repositories attached to the
+session** — so nomination 4 was declared unpayable on a misreading, and this pass paid it.
+
+🔴 **Two mechanisms proposed and both refuted by their own controls — the second consecutive pass
+where that happens** (`173-R2` did it too, on `raw…/master/` answering 200 for a repository with no
+`master` ref). The lesson is not about this endpoint. **It is that a single negative result is a
+hypothesis, and this KB has now generalised from one twice in two passes.**
+
+## 2026-12-26 (pass 174) — 🥇🥇 **nomination 4, paid: the default branch IS a staleness signal, at 12× on the median and 88 days absolute — below its own bar**
+
+All **147** catalogued repositories whose trunk is none of `master`/`main`/`develop`, partitioned by
+what the trunk NAME asserts, last-push read from `search/repositories` with the unresolved rows
+**printed, never read as absence** (`172-D2`):
+
+| trunk class | n | resolved | median age | min | max |
+|---|---|---|---|---|---|
+| **STATE-asserting** (`deprecated`, `announcement`, `bug*`, an agent branch) | **7** | 7 | **96 d** | 17 d | 701 d |
+| **VERSION / release line** (`v1.3.x`, `2026.x`, `release`, `stable`) | 49 | 46 | **8 d** | −1 d | 1,241 d |
+| **OTHER** (neither) | 91 | 88 | **5 d** | −1 d | 3,718 d |
+
+**STATE − VERSION = 88.0 days. The sealed bar was ≥ 180 days, so `174-P5` is REFUTED** — and the
+ordering is nevertheless clean and the **ratio is 12×**. 🔴 **The honest caveat is n = 7**: nomination
+4 asked for a median comparison on a partition that turns out to hold seven repositories, so
+`Pattern 503` records the trunk name as a **weak signal at a strong ratio**, not as a maturity
+measure. The six UNRESOLVED rows are printed by name: `Beep6581/RawTherapee`, `Islandora/islandora`,
+`INN/largo`, `OpenMaxIO/openmaxio-object-browser`, `globaleaks/globaleaks`, `je4/gocfl` — four of
+which `ls-remote` resolves, so they are **index gaps, not dead repositories** (`174-R2`).
+
+🥇 **The extreme is the finding:** [`xspanger3770/GlobalQuake`](https://github.com/xspanger3770/GlobalQuake)
+sits on a trunk called `announcement` and was last pushed **701 days ago** — and its licence is the
+1,069 B MIT this KB has published correctly since pass 30.
+
+## 2026-12-26 (pass 174) — 🥇🥇 **nomination 2, paid: `make asof` printed 4,420 of 7,839 for two passes and the true bounded figure is 1 of 650**
+
+`make asof` ran `p171-as-of/asof_audit.py`, whose **attribution** loop carried a dated claim down the
+whole file and never applied `171-D2`'s quoted-claim rule — the rule its own **reporting** loop
+applies twelve lines earlier. Both fixes are now **in that loop**, where the call path reaches them:
+
+| | before | after |
+|---|---|---|
+| rows attributed | 7,839 | **650** |
+| rows postdating their own nearest claim | **4,420 (56.4 %)** | **1 (0.2 %)** |
+| `make gate` / `gate-asym` / `asof` / `scope` / `term` | clean | **all five exit 0, clean** |
+
+📌 `174-P3` **HIT on every clause.** 🔵 **`171-R2` honoured: no historical figure was deleted.** Passes
+171, 172 and 173 keep their text; the correction lives here and in `Trend 826`.
+
 ## 2026-12-26 (pass 173) — 🥇🥇🥇 **the fix pass 172 prescribed for the branch defect LOSES more licences than it finds — 7 against 4 on the exact population it was designed for**
 
 `172-R2` is this KB's newest reading rule: `pimcore/pimcore`'s trunk is `2026.x`, every licence sweep

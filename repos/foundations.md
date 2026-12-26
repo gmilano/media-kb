@@ -15844,3 +15844,64 @@ that a grant can sit in `Documents/LICENSE.txt`, a **subdirectory** no flat spel
 Those 22 are recorded as *not found by this instrument*, not as ungranted.
 
 <!-- as-of-scope: END pass 173. -->
+
+## Pass 174 (2026-12-26) — the ABSENT-EXEMPLAR plane: **a grant file's extension can name the LICENCE FAMILY instead of the file format, and that is why 22 repositories read as ungranted**
+
+> **As-of for this section: 2026-12-26**, bytes read on the branch named, union reader
+> (`173-R3`). The claim stops at the next `## ` heading (`Pattern 503`).
+
+### 🥇🥇 Finding 1 — `LICENSE.GPL` and `LICENSE.MPL`: the extension is the FAMILY, not the format
+
+Nomination 3 of pass 173 took the **22** catalogued repositories that returned no grant at 12 flat
+spellings on either branch and hypothesised a grant in a **subdirectory** (`docs/`, `Documents/`,
+`legal/`, `licenses/`, `LICENSES/`) or in a **packaging manifest**. Probed, both hypotheses are too
+narrow, and the repository that shows why is the industry-reference PDF/A validator:
+
+| repo | trunk | what 12 flat spellings saw | what is actually there |
+|---|---|---|---|
+| [veraPDF/veraPDF-library](https://github.com/veraPDF/veraPDF-library) | `integration` | **NONE** | 🥇 **`LICENSE.GPL` (35,142 B, *"GNU GENERAL PUBLIC LICENSE"*) AND `LICENSE.MPL` (15,921 B, *"Mozilla Public License, version 2.0"*), both at the ROOT, both 200 on `integration` AND `master`** — while `LICENSE` and `LICENSE.md` are **404 on every branch** |
+| [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda) | `dev` | **NONE** | `licenses/bsl.md` (**3,407 B**, Business Source License) on `dev` and `master` — **directory AND basename both non-standard** |
+
+📌 **`174-R5`: every spelling list in this KB assumes the extension names a FORMAT** — `LICENSE`,
+`LICENSE.md`, `LICENSE.txt`. On `veraPDF` the extension names the **licence family**, and the dual
+grant is only legible if you read **both** files. **A probe that stops at the first grant file would
+report `GPL-3.0` and miss the MPL half of a dual licence** — the same defect as `173-R1`, one level up:
+not two grants in one file, but **two grant FILES, neither named `LICENSE`.**
+
+🔵 **And the published row was right all along.** This KB has carried
+`veraPDF/veraPDF-library | GPL-3.0+ OR MPL-2.0+ (dual)` since an earlier pass. **The catalogue knew;
+the census could not see.** Third reproduction of `173-R3`'s shape (`xspanger3770/GlobalQuake`'s
+1,069 B MIT, correct in the catalogue, invisible to the instrument).
+
+### The 22, settled — and four of the five grants found were ALREADY in this catalogue
+
+| repo | where the grant actually is | family | did this KB already publish it? |
+|---|---|---|---|
+| [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda) | `licenses/bsl.md`, 3,407 B | **BUSL-1.1** | ✅ **yes** — *"BSL, and the file is not at the root — absence proved 2×9, found at `licenses/bsl.md`"* |
+| [veraPDF/veraPDF-library](https://github.com/veraPDF/veraPDF-library) | `LICENSE.GPL` + `LICENSE.MPL` | **GPL-3.0+ OR MPL-2.0+** | ✅ **yes** — published as dual |
+| [OpenDataServices/cove](https://github.com/OpenDataServices/cove) | `setup.py` trove classifier | **AGPL-3.0+** | ✅ **yes** — *"recovered from `setup.py` classifiers"* |
+| [INN/largo](https://github.com/INN/largo) | `trunk/license.txt`, 15,410 B | **GPL-2.0** | ✅ **yes** — recorded with its `trunk` default branch |
+| [Automattic/newspack-migration-tools](https://github.com/Automattic/newspack-migration-tools) | `composer.json` → `"license": "GPL-3.0-or-later"` | **GPL-3.0-or-later** | 🔴 **NO** — published as *"no SPDX declared … licence unresolved, do not vendor yet"* |
+| [zephyrproject-rtos/liblc3codec](https://github.com/zephyrproject-rtos/liblc3codec) | nothing at 25 basenames × 6 directories × 3 branches on `zephyr` | **none found** | ✅ yes — published as **NO LICENCE FILE**, and the probe agrees |
+
+📌 **Exactly ONE of the 22 is a repository this KB publishes as ungranted that in fact grants**, and
+`Automattic/newspack-migration-tools` is corrected here: its `composer.json` declares
+**GPL-3.0-or-later**, so it is copyleft and **still must not be vendored into proprietary work** — the
+practical advice in the old cell was right for the wrong reason. 🔵 **The "22 that no spelling
+reached" is a statement about pass 173's PROBE, not about this catalogue, which had already reached
+four of them by four different methods.** Second instance of `174-R1` in one pass.
+
+### The five foundation rows this pass adds, every licence read from bytes
+
+| Repo | Licence (bytes, branch) | ★ | Pushed | Why it is foundational |
+|---|---|---|---|---|
+| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | **Apache-2.0** — `LICENSE`, 11,432 B, `main` | 3,657 | 2026-12-26 | NVIDIA's code-to-editable-3D-scene harness. Permissive, and the only ≥ 1k★ new entrant on this plane that is |
+| [google/credentio](https://github.com/google/credentio) | **Apache-2.0** — `LICENSE`, 11,358 B, `main` | 3 | 2026-12-21 | A C++ C2PA **validator** from Google. Pairs with `contentauth/c2pa-rs` (MIT **OR** Apache-2.0) as the second independent validation implementation |
+| [medcelerate/MOS-MCP](https://github.com/medcelerate/MOS-MCP) | **MIT** — `LICENSE`, 1,067 B, `main` | 2 | 2026-09-20 | The MOS-protocol bridge. Small, but it is the interface layer nothing else occupies |
+| [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda) | 🔴 **BUSL-1.1** — `licenses/bsl.md`, 3,407 B, `dev` | 12,660 | 2026-11-12 | The event bus under several media pipelines. 🔴 **`"archived": true` on the channel read this pass** — and BUSL is not open source |
+| [veraPDF/veraPDF-library](https://github.com/veraPDF/veraPDF-library) | **GPL-3.0+ OR MPL-2.0+** — `LICENSE.GPL` 35,142 B + `LICENSE.MPL` 15,921 B, `integration` | 352 | 2026-12-19 | Archive-grade PDF/A validation for press kits and deliverables. **Take the MPL half for proprietary linkage** |
+
+🔵 **`redpanda-data/redpanda` carries `"archived": true`** on the channel read this pass, alongside a
+`dev` default branch and a `null` licence badge that exists only because GitHub's detector does not
+recognise `licenses/bsl.md`. **Three independent staleness signals on one row, and none of them is
+the star count.**

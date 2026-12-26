@@ -1,0 +1,24 @@
+rows in sweep: 147
+UNRESOLVED (PRINTED, never read as absence -- 172-D2): 6
+    Beep6581/RawTherapee
+    Islandora/islandora
+    INN/largo
+    OpenMaxIO/openmaxio-object-browser
+    globaleaks/globaleaks
+    je4/gocfl
+
+state    n=  7 resolved=  7 median=96 d  min=17 max=701
+version  n= 49 resolved= 46 median=8.0 d  min=-1 max=1241
+other    n= 91 resolved= 88 median=5.0 d  min=-1 max=3718
+
+STATE median 96 d  -  VERSION median 8.0 d  =  88.0 days
+174-P5 bar was >= 180 days -> REFUTED
+
+the 7 STATE trunks:
+      17 d   NanmiCoder/MediaCrawler
+      96 d   garam918/AI_AdChecker
+     349 d   i4RP/japanese-law-data
+      76 d   rishirajrateria/consent
+     701 d   xspanger3770/GlobalQuake
+     121 d   tiezhu996/stage-rigging-cue-interlock
+      80 d   unknowlei/fanfic-roleplay-design

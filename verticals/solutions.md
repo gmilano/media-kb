@@ -7760,3 +7760,57 @@ licence file readable in 22 spellings**. Not re-probed this pass. Still blocked:
 ### 🔴 Gap carried: `141-G3`, TWELFTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 152 (2026-12-26) — where a propagator actually runs, and what to put it on
+
+> **The architectural conclusion of this pass, stated for the platform layer.** Clause 6.1 a)
+> elements **4) 内容传播服务提供者** and **5) 内容传播编号** are the **propagator's**, and clause 6.1 c)
+> allows only **one** retained copy. So the propagator cannot be a sidecar bolted on after packaging —
+> it must be a **read-merge-replace step inside the platform that already owns the asset.** That makes
+> this a vertical-platform question, not a library question.
+
+### Where the propagator step belongs, by platform layer
+
+| layer | platform | licence | why the propagator goes here | state |
+|---|---|---|---|---|
+| **object store** | [volcengine/ve-tos-java-sdk](https://github.com/volcengine/ve-tos-java-sdk) (Apache-2.0, 15★) | ✅ permissive | `AIGCMetadata.java` already models all five elements, and the object store is the **last place that owns the whole file** before delivery. Arm C belongs here. | ✅ buildable |
+| **mobile client** | [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) (Apache-2.0, 1,311★) | ✅ permissive | Writes the packet for PNG `iTXt` and JPEG `APP1`. **No in-place branch** — arm C must be added. | ⚠️ writer only |
+| **production pipeline** | [jeffstric/ZJT](https://github.com/jeffstric/ZJT) (507★) | 🔴 **modified Apache-2.0 + riders** | The only platform that **enforces** the single-copy rule end-to-end, across png/jpeg/mp4/mov/mp3/wav, with post-write verification. | 🔴 **blocked: multi-workspace prohibition** |
+| **desktop / CMS** | [provemark/c2pa-verifier](https://github.com/provemark/c2pa-verifier) (MIT, 1★) | ✅ permissive | Pure PHP — drops into WordPress/Drupal-class systems with no Rust toolchain. Read side only. | ⚠️ reader only |
+| **detection duty** | [MatrixA/aicheck](https://github.com/MatrixA/aicheck) (248★) | 🔴 **AGPL-3.0** | China's rules and EMEA's Code of Practice both require a **detection** capability, not just marking. This is the only on-plane detector. | 🔴 blocked for client delivery |
+
+### 🔴 The licence shape of this layer, restated after this pass
+
+Earlier passes of this file recorded that in M&E the permissive open source is the **pipeline and
+standards layer** while the **turnkey platform** layer is overwhelmingly copyleft. **On the provenance
+plane the split is sharper and differently placed:**
+
+* the **writer** is permissive (Apache-2.0, ×2);
+* the **enforcer** is **source-available with a commercial trigger**;
+* the **detector** is **AGPL-3.0** — and both EMEA's Code of Practice and China's rules require
+  detection as a duty.
+
+**So a client can be sold a conformant *writer* today and cannot be sold a conformant *platform*.**
+The enforcement and detection halves are either blocked or absent, and that is the honest scope line
+for an engagement on this plane.
+
+### The deliverable this pass makes quotable
+
+A **§ 1512 ingest audit**: walk a platform's image and video normalisation path and measure label
+survival at every step. This pass measured `ffmpeg` and found **4 of 5 routine profiles destroy the
+label at exit code 0**, with `-c copy` the only survivor. The instrument is published at
+`compose/code/p152-singlecopy-gate/carriage_ny1512.py` and runs against any pipeline that can be
+driven from a shell. **It is a two-week assessment with a named statute, a $25,000-per-violation
+penalty and a mid-June-2027 date attached** — see `intel/market.md`, North America.
+
+### 🔴 Gap carried: `150-G2`
+
+[`axiomatic-systems/Bento4`](https://github.com/axiomatic-systems/Bento4) (2,541★) still has **no
+licence file readable in 22 spellings**. Not re-probed this pass. **Now load-bearing:** it is the
+ISOBMFF box-surgery library the propagator step needs in the container that carries commercial video.
+
+### 🔴 Gap carried: `141-G3`, THIRTEENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

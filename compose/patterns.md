@@ -21927,3 +21927,129 @@ rider screen with a copyleft exclusion and a false-negative control), `input/glo
 `input/negative_control.json`, `fire_census.sh` (**written, committed, never run — refused twice by
 this session's permission layer**), and `corpus/` holding the GB 45438 text mirror and the two
 implementations read against it.
+
+---
+
+## Pattern 437 — The conformant propagator: read → merge → replace in place
+
+**Replaces the post-packager sidecar recommended by passes 148, 149 and 150.** That recommendation is
+withdrawn by name: measured against `GB 45438—2025` clause 6.1 c) it produces **two** retained labels
+where the standard allows one (`intel/trends.md` Trend 620, arm B).
+
+**The constraint, from two in-force instruments at once:**
+
+* `GB 45438—2025` cl. **6.1 c)** — *only one copy of the file-metadata implicit label shall be retained.*
+* NY `S6954--A` § **1512** — *shall not delete, disassociate, or degrade, in whole or in part,*
+  provenance data. **No technical-feasibility defence.**
+
+**Therefore the propagator's write must be a strict superset replacement, in place.** Not an append
+(two copies → China fails). Not an overwrite (producer elements lost → New York fails).
+
+**Wiring, with the verified components:**
+
+1. **Read** the existing label. Use the read side of
+   [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) `XmpAigcPacket.extractAigcJson`
+   (Apache-2.0) — **but replace `Regex.find()` with `findAll()` and assert the count is ≤ 1.** The
+   shipped reader returns the first of N matches and cannot report a duplicate
+   (`reader_can_report_duplicate: false`), so **the stock reader will certify the very defect this
+   pattern exists to prevent.**
+2. **Merge.** Producer elements `Label`, `ContentProducer`, `ProduceID` are preserved verbatim;
+   propagator elements `ContentPropagator`, `PropagateID` are added. The merged object must contain
+   **all five** of clause 6.1 a) — `arm_c_has_all_five: true` in the published run.
+3. **Replace in place.** Rebuild the carrier, do not append one:
+   * **PNG** — swap the `iTXt` chunk whose keyword is `XML:com.adobe.xmp`, rebuild the chunk list,
+     recompute **one** CRC32. ~30 lines; demonstrated in `singlecopy_gate.py`.
+   * **JPEG** — replace the `APP1` payload in place, respecting the **65,533 B** segment ceiling.
+   * **ISOBMFF/CMAF** — requires rewriting the box length **and every parent length above it**. **No
+     permissive implementation exists** (`152-G1`).
+4. **Re-read after every downstream step.** Non-negotiable, and measured: `carriage_ny1512.py` shows
+   **4 of 5** routine `ffmpeg` image profiles destroying the label at **exit code 0**. `-c copy` was
+   the only survivor. A pipeline that trusts an exit status has no provenance guarantee.
+5. **Count, do not check presence.** The gate assertion is `copies == 1`, never `copies >= 1`. A
+   two-valued PRESENT/ABSENT verdict cannot see this defect at all.
+
+**Reference implementation:** `compose/code/p152-singlecopy-gate/` — `singlecopy_gate.py` (four arms,
+real PNG, real CRCs), `arm_d_matrix.py` (both instruments scored per arm), `xmp_aigc.py` (faithful
+port of the Apache-2.0 writer, with a fidelity control), `carriage_ny1512.py`, `licence_bytes.sh`,
+`element_audit.py`, and `corpus/` carrying the NY statutory mirror.
+
+**What to tell a client in one sentence:** *there is exactly one lawful place to write the propagator's
+half of the label, and it is inside the system that already owns the file — anything bolted on after
+packaging is two labels, and two labels is a conformance failure in China.*
+
+## Pattern 438 — The § 1512 ingest audit (sellable as a two-week assessment)
+
+**Why it sells:** NY `S6954--A` § 1512 binds social media platforms, carries **no** technical-feasibility
+defence, is enforced by the **Attorney General** by special proceeding **without requiring proof that
+anyone was injured**, and carries a civil penalty of up to **$25,000 per violation** (§ 1514). Effective
+the **180th day** after signature — **mid-June 2027**.
+
+**Method, exactly as run this pass:**
+
+1. Build a control asset carrying a real, well-formed provenance label — not a synthetic string in a
+   buffer. (`ffmpeg -f lavfi -i color=... ` then a real `iTXt` chunk with a correct CRC.)
+2. Enumerate **every** normalisation step the platform's ingest actually performs: re-encode, resize,
+   format conversion, thumbnailing, EXIF stripping, CDN transform.
+3. Run the asset through each, **individually**, and after each one **count label copies and search the
+   raw bytes for the namespace**. Byte-presence and chunk-presence are different questions; measure both.
+4. Record the **exit status alongside the result**, because the finding is that they disagree.
+5. Deliver the surviving-profile list and the one-flag remediations.
+
+**Published output of step 3–4 from this pass:**
+
+| profile | copies after | ffmpeg exit | payload |
+|---|---|---|---|
+| `-c copy` | 1 | 0 | PRESENT |
+| re-encode | 0 | 0 | **GONE** |
+| resize 1080 | 0 | 0 | **GONE** |
+| → JPEG | n/a | 0 | **GONE** |
+| → WebP | n/a | 0 | **GONE** |
+
+**The remediation is usually a flag.** That is the pitch: the exposure is statutory and the fix is
+cheap, which is the rarest shape of engagement to be able to quote honestly.
+
+**Harness:** `compose/code/p152-singlecopy-gate/carriage_ny1512.py`, run from its published location.
+
+## Pattern 439 — The superset label, for a client shipping to both New York and China
+
+**The problem, measured rather than assumed.** The two regimes each mandate **five** elements and the
+five are **not the same five**:
+
+| element | `GB 45438` cl. 6.1 a) | NY § 1511(2) |
+|---|---|---|
+| content is AI-generated | ✅ 1) 生成合成标签 | ✅ (a) |
+| provider name | ✅ 2) 生成合成服务提供者 | ✅ (b) |
+| content production number | ✅ 3) 内容制作编号 | — |
+| **propagation service provider** | ✅ 4) | — |
+| **propagation number** | ✅ 5) | — |
+| **time and date applied** | — | ✅ (c) |
+| **which portions were generated** | — | ✅ (d) |
+| **device / system / service type** | — | ✅ (e) |
+
+**An asset element-complete in New York is element-incomplete in China, and the reverse.** There is no
+label that is minimally conformant in both — only a **superset of eight**.
+
+**The recipe:** write the superset **once**, in place, at the propagator step of Pattern 437. **Do not
+build two regional pipelines.** Two pipelines means two writes, and two writes is exactly what clause
+6.1 c) forbids — so the obvious engineering answer to a two-jurisdiction problem is the one answer that
+is guaranteed to fail.
+
+**Carrier:** the TC260 XMP packet carries arbitrary keys, so the three NY-only elements can ride in the
+same `TC260:AIGC` object. Keep the five Chinese key names **exactly** as Annex E spells them — a
+case-sensitive key match on any container is on the unusable-token list (`D3`) for a reason.
+
+### P64 — Audit gate: is the provenance step counting, or just checking?
+
+A three-question screen to run against any provenance implementation — a client's, a vendor's, or one
+of this KB's own rows — before it is trusted:
+
+1. **Does the reader return a count or a value?** `find()` → value → it cannot see two copies.
+   `findAll()` + length → count → it can. The Apache-2.0 reference reader on this plane returns a
+   value.
+2. **Does the writer read before it writes?** If `build()` takes only a payload and emits a complete
+   packet with its own header, it **appends**, whatever the documentation says. OneBox's KDoc claims
+   *"update by attribute, do not overwrite wholesale"* and its code does neither.
+3. **Is there a re-read after the last transform?** If the pipeline's final assertion is an exit
+   status, there is no guarantee. 4 of 5 `ffmpeg` profiles destroy the label and return 0.
+
+**Any "no" is a finding, and all three were "no" in the reference implementation of this plane.**

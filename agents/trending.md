@@ -9,6 +9,70 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 152) — 🥇🥇🥇 **this KB's own recommended architecture is measured against the rule it was supposed to satisfy, and it fails: two labels where the standard allows one**
+
+**Headline.** Passes 148–150 built, validated and published a **post-packager sidecar** signer. Pass
+151 read `GB 45438—2025` clause 6.1 c): *only one copy of the file-metadata implicit label shall be
+retained.* This pass put them in the same real PNG and counted CRC-valid `iTXt` chunks. **Arm B — the
+sidecar — produces two.** Both well-formed, both parseable, payloads differing. **Exactly one of four
+architectures satisfies clause 6.1 c), New York § 1512 and all five elements of clause 6.1 a) at once:
+in-place merge-then-replace.** The recommendation is replaced, by name, in `compose/patterns.md`
+`## Pattern 437`.
+
+**The agent-layer finding.** The reference **reader** on this plane cannot report the violation.
+`XmpAigcPacket.extractAigcJson` uses `Regex.find()` and returns `String?` — the **first** match, one
+value. Against the two-copy asset it returns the producer's label and is silent about the
+propagator's. 🔴 **An agent that validates its own output with the plane's reference reader will
+report a non-conformant asset as healthy.** Any provenance agent Globant ships needs a
+*copy-counting* read, not a *first-match* read — and that is three lines, not a dependency.
+
+**New rows this pass**, all verified by `git ls-remote` + licence-by-bytes in 22 spellings with a
+whole-file rider screen (see the licence note below — the screen had to be fixed **twice** this pass):
+
+| agent / tool | licence (by bytes) | what it does on this plane | ★ | last push |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (11,357 B + `NOTICE`) | The plane's **only permissive Annex E writer**. `XmpAigcPacket` builds the TC260 XMP packet; `AIGCInfo.kt` models **all five** clause 6.1 a) elements. **No in-place update path.** | 1311 | 2026-12-25 |
+| [jeffstric/ZJT](https://github.com/jeffstric/ZJT) | 🔴 **modified Apache-2.0 + riders** (5,447 B) | The **only single-copy enforcement on Earth**: idempotence guard across png/jpeg/mp4/mov/mp3/wav with post-write verification and a JPEG **in-place payload replacement**. **Multi-workspace prohibition — unusable for a per-client studio deployment.** | 507 | 2026-12-25 |
+| [MatrixA/aicheck](https://github.com/MatrixA/aicheck) | 🔴 **AGPL-3.0** (725 B — *notice stub, not the licence text*) | Rust detector; `src/detector/xmp.rs` reads the TC260 namespace. Carries 3 of 5 elements. | 248 | 2026-11-23 |
+| [ranajahanzaib/ai-media-provenance-checker](https://github.com/ranajahanzaib/ai-media-provenance-checker) | **MIT** | *"Preserve AI-media provenance through image-processing pipelines"* — the § 1512 problem stated as a project title. | 3 | 2026-12-25 |
+| [swetechinc/provenancepath](https://github.com/swetechinc/provenancepath) | **Apache-2.0** (canonical masthead) | Testing framework for content provenance: detects **where** credentials are lost in a pipeline. The closest thing on the plane to a § 1512 audit harness. | 1 | 2026-12-24 |
+| [provemark/c2pa-verifier](https://github.com/provemark/c2pa-verifier) | **MIT** | Pure-PHP C2PA verifier across JPEG, PNG, WebP and ISOBMFF — useful precisely because it has no Rust/ffmpeg dependency to drag into a CMS. | 1 | 2026-12-25 |
+| [volcengine/ve-tos-java-sdk](https://github.com/volcengine/ve-tos-java-sdk) | **Apache-2.0** (11,344 B) | `AIGCMetadata.java` — all five elements at the **object-store** layer, which is where a propagator actually runs. | 15 | 2026-08-29 |
+
+### 🔴 The licence screen that this pass had to fix twice — read before trusting any row above
+
+1. **False negative.** The rider screen matched `commons clause|additional restriction`. ZJT's rider
+   says **"additional conditions"**. The screen returned **0** on a source-available licence with
+   three commercial restrictions. **It reported clean on the one repository whose licence blocks the
+   deal.**
+2. **False positive, created by fixing the first.** Adding `additional term|additional condition`
+   made the screen fire on **every canonical Apache-2.0 file**, because **section 4 of the canonical
+   Apache text says "additional or different license terms and conditions"**. This is `151-R7` one
+   licence over. Fixed with a **masthead discriminant**, not a byte count (`148-R3`), and re-tested in
+   **both** directions per `149-R3`.
+
+**`152-R2`: stop screening for rider words; screen for the structural fact — prose above the
+canonical masthead.**
+
+### 🔴 The ratio, measured a third time: **66.4x**
+
+[`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover) — **MIT,
+31,202★**, pushed 2026-12-25 — against [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs)
+at **470★**. **31,202 / 470 = 66.4x.** Passes 147 and 149 each measured 66x on different layers with
+different repositories. **Three independent reproductions is a demand curve, not a coincidence**, and
+it points away from provenance. Worse: `wiltodelta/remove-ai-watermarks` (Apache-2.0, 6,859★) carries
+**all five** clause 6.1 a) element names — **the most complete permissive model of China's schema sits
+inside software built to strip it** (`152-R3`).
+
+### 🔴 What the opening roundups contributed: nothing — **seventh** pass
+
+`top open source AI agents media 2026 github MIT` and `github trending media AI 2026` were run as the
+brief requires. They returned OpenHands, DeerFlow, MetaGPT, Hermes, Browser-Use, CrewAI, LangChain and
+Dify with star counts and licences attached. **Not one is media-specific and not one became a row**
+(`145-R2`). One roundup notes Dify ships under *"a modified license based on Apache-2.0 with
+additional conditions"* — **the same licence family as ZJT, and the same trap this pass's screen
+walked into.** The roundups name the pattern and cannot be used as evidence of it.
+
 ## 2026-12-26 (pass 151) — 🥇🥇🥇 **the text of GB 45438 is readable after eight passes, and it names no container — so the problem that blocked this KB for six passes was never a standards violation**
 
 **Headline.** `search/code` on the standard's own normative formula `本文件规定了` returned the

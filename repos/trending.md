@@ -10,6 +10,57 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 152) — 🥇🥇 **the infrastructure finding: the container decides the architecture, and PNG is the only one where the conformant write is cheap**
+
+**Headline.** The single-copy rule is not a policy problem, it is a **container** problem. Arm C
+(read → merge → replace in place) is conformant in China, lawful in New York and element-complete —
+and this pass could only demonstrate it in **PNG**, because a PNG `iTXt` chunk can be swapped for one
+of a different length by rebuilding the chunk list and recomputing one CRC32. **That is 30 lines.**
+The containers that carry commercial media are not like that:
+
+| container | label carrier | in-place replace of a *different-length* payload | this pass |
+|---|---|---|---|
+| **PNG** | `iTXt`, keyword `XML:com.adobe.xmp` | rebuild chunk list, recompute CRC32 — **cheap** | ✅ **demonstrated, 4 arms** |
+| **JPEG** | `APP1`, XMP namespace header | segment length is 2 bytes, **65,533 B ceiling**; `jeffstric/ZJT` implements it and is **rider-licensed** | ❌ `152-G1` |
+| **ISOBMFF / CMAF** | box payload | requires rewriting a **box length field**, and every parent box's length above it | ❌ `152-G1` — **nominated** |
+
+🔴 **That table is the reason no permissive implementation has an in-place path.** `wangzhishou/OneBox`
+is Apache-2.0 and has a writer with **no** in-place branch. `jeffstric/ZJT` has the in-place branch for
+JPEG and is **not** permissively licensed. **The gap is not in anyone's engineering; it is in the
+licence of the only project that did the work** (`152-G6`).
+
+**Verified infrastructure rows this pass** (existence by `git ls-remote`, licence by bytes, stars and
+push by `search/repositories` with a `repo:` qualifier):
+
+| repo | licence (by bytes) | why it is infrastructure, not an agent | ★ | last push |
+|---|---|---|---|---|
+| [swetechinc/provenancepath](https://github.com/swetechinc/provenancepath) | **Apache-2.0** | Testing framework that detects **where in a pipeline** credentials are lost. Closest published thing to a § 1512 audit harness. | 1 | 2026-12-24 |
+| [provemark/c2pa-verifier](https://github.com/provemark/c2pa-verifier) | **MIT** | C2PA verification in **pure PHP** across JPEG/PNG/WebP/ISOBMFF — no Rust toolchain to drag into a CMS. | 1 | 2026-12-25 |
+| [Shackelford-Creative/c2pa-swift-offline](https://github.com/Shackelford-Creative/c2pa-swift-offline) | **Apache-2.0** | Offline Content Credentials for iOS/iPadOS — the capture end of the chain AB 853 reaches in 2028. | 0 | 2026-12 |
+| [eqtylab/integrity](https://github.com/eqtylab/integrity) | **Apache-2.0** | Rust library for signing and verifiable credentials; a dependency-level alternative where `c2pa-rs` is too heavy. | 1 | 2026-12 |
+| [dualeai/c2patxt](https://github.com/dualeai/c2patxt) | **Apache-2.0** | Content Credentials in **plain Unicode text** — the one modality EMEA's Article 50 names and the container table above has no row for. | 6 | 2026-12 |
+| [sakuga-software/provenote](https://github.com/sakuga-software/provenote) | **MIT** | Audit **and lossless removal** of C2PA/IPTC metadata. Catalogued as a **§ 1512 hazard**, not a tool: lossless removal is precisely what § 1512 prohibits a platform from doing. | 3 | 2026-12-25 |
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | **MIT** | 🔴 **31,202★.** Catalogued only to carry the ratio: **66.4x `contentauth/c2pa-rs` (470★)** — the third independent reproduction of this KB's 66x measurement, on a third layer. | 31202 | 2026-12-25 |
+
+### 🔴 The `ffmpeg` row, restated as a procurement fact
+
+`carriage_ny1512.py`, run from its published location: of five routine image profiles, **`-c copy`
+preserved the label and the other four destroyed it, all four at exit code 0** — PNG re-encode, resize
+to 1080, PNG→JPEG, PNG→WebP. Pass 147 measured this on four **video** delivery profiles; this is the
+**still-image** reproduction. **`ffmpeg` is not a provenance-safe component in any pipeline without an
+explicit post-step re-read**, and under NY § 1512 there is no technical-feasibility defence to fall
+back on.
+
+### 🔴 Gap carried: `150-G2`
+
+[`axiomatic-systems/Bento4`](https://github.com/axiomatic-systems/Bento4) (2,541★) still has **no
+licence file readable in 22 spellings**. Not re-probed this pass. **It is the ISOBMFF box-surgery
+library nomination 1 for pass 153 would most want, and it is still unusable.**
+
+### 🔴 Gap carried: `141-G3`, THIRTEENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
 ## 2026-12-26 (pass 151) — 🥇🥇 **the infrastructure finding: one error variant, 80 return sites, 29 files — and a registry that turns out to be a manifest of the half that compiles**
 
 This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.

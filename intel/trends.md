@@ -18865,3 +18865,309 @@ the commit that does it is in this pass's own push, not a promise about a later 
    filename as identity (`Pattern 414`), a shared **organisation** as a sibling-licence predictor
    (`Pattern 417`), `"GB 45438"` as a count, `content credentials` as a census query, `c2pa` sorted by
    stars, `search/repositories` as an organisation census.
+
+---
+
+# Pass 152 (2026-12-26) — the SINGLE-COPY plane
+
+> **What this pass did.** It took this KB's own nomination 1 and pointed it at this KB's own
+> recommendation. Passes 148–150 built, validated and published a **post-packager sidecar** signer.
+> Pass 151 read the normative text of **GB 45438—2025** and found clause **6.1 c)**. This pass put the
+> two together in a real container and counted. The architecture this KB has been recommending for
+> three passes **fails**, and the finding is reported against itself rather than around itself.
+
+### Trend 620 (`#403`) — 🥇🥇🥇 **This KB's own recommended architecture produces TWO labels, and exactly ONE of four architectures satisfies both in-force instruments at once**
+
+Measured, not argued. `compose/code/p152-singlecopy-gate/singlecopy_gate.py` and `arm_d_matrix.py`
+build a real 64×64 PNG with `ffmpeg`, attach the Annex E file-metadata implicit label as a real
+`iTXt` chunk with keyword `XML:com.adobe.xmp` — the keyword the only permissive Annex E writer's own
+KDoc names — and **count the chunks with correct CRCs**, not strings in a buffer.
+
+| architecture | label copies | CN `GB 45438` cl. 6.1 c) | producer elements kept | US-NY `S6954--A` § 1512 | elements of cl. 6.1 a) |
+|---|---|---|---|---|---|
+| **A** producer only, no propagator | 1 | ✅ PASS | 3/3 | ✅ PASS | **3/5** ❌ |
+| **B** post-packager sidecar — *this KB's passes 148–150* | **2** | ❌ **FAIL** | 3/3 | ✅ PASS | 5/5 |
+| **C** in-place **merge then replace** | 1 | ✅ PASS | 3/3 | ✅ PASS | **5/5** ✅ |
+| **D** in-place **naive overwrite** | 1 | ✅ PASS | **0/3** | ❌ **FAIL** | 2/5 |
+
+Clause 6.1 c), read from the mirror pass 151 committed, line 411:
+`c) 人工智能生成合成的内容文件中,应仅保留一份文件元数据隐式标识。` — *only one copy shall be retained.*
+
+**Arm B's two copies are not an artefact of a bad write, and that was controlled for:** both chunks
+carry valid CRCs (`arm_b_crc_ok: true`), **both parse independently** (`arm_b_both_parse: true`), and
+their payloads differ (`arm_b_payloads_differ: true`). Two well-formed labels, in one file, is exactly
+what the clause forbids.
+
+**The commercially useful half is arm A.** Arm A passes both statutes and is still non-conformant,
+because clause 6.1 a) has **five** mandatory elements and elements **4) 内容传播服务提供者** and
+**5) 内容传播编号** are the **propagator's**. A producer acting alone cannot write a complete label;
+a propagator acting as a second writer cannot write a lawful one. **`152-P1` HIT.**
+
+> **The recommendation this KB now makes, replacing passes 148–150:** the propagator must **read the
+> existing label, merge its own elements into it, and replace it in place** — arm C. Not append. Not
+> overwrite. It is the only one of the four that is simultaneously conformant in China, lawful in New
+> York, and complete against clause 6.1 a). See `compose/patterns.md` `## Pattern 437`.
+
+### Trend 621 (`#404`) — 🥇🥇 **New York names C2PA in the statute, and unlike California it gives NO technical-feasibility defence — while four of five routine transcodes destroy the label at exit code 0**
+
+`151-G2` is **CLOSED** and **`152-P5` is HIT**, emphatically. The text was reached after
+`www.nysenate.gov` returned **HTTP 403 at the proxy** — the DNS-allowlist limit pass 141 identified,
+not a research gap — and was then found as a full-text mirror inside a repository, which is pass 151's
+`151-R2` channel lesson applied to a statute instead of a standard. Committed at
+`compose/code/p152-singlecopy-gate/corpus/NY-S6954-A_delivered-to-governor_mirror.txt`
+(10,261 B, SHA-256 `fe6072dc54214ef40f079265809d5b7aa9069ff1a173e277c12c265583fe26e6`), fetched from
+`frankies2727/govbot-social-media-trackers`.
+
+**§ 1510(1) names the specification and the body, verbatim:**
+
+> *"'Provenance data' means data that records the origin or history of digital content and is
+> communicated as a content credential pursuant to the **Technical Specification for Content
+> Credentials published by the Coalition for Content Provenance and Authenticity**, or relevant
+> standards, guidelines or specifications published after the effective date of this article by an
+> **established standards setting body** …"*
+
+**§ 1512, the carriage duty, in full and with no qualifier:**
+
+> *"A social media platform shall not delete, disassociate, or **degrade, in whole or in part**,
+> provenance data from or associated with content uploaded to the social media platform by a covered
+> user, unless and until the content is permanently deleted … or … required by law."*
+
+**California AB 853's strip-prohibition carries "to the extent technically feasible". § 1512 carries
+nothing.** Enforcement is the Attorney General by special proceeding, injunction **without requiring
+proof that any person has in fact been injured**, and a civil penalty of up to **$25,000 per
+violation** (§ 1514). Effective the **180th day** after becoming law (§ 3) — mid-June 2027 on a
+2026-12-19/20 signature.
+
+Against that, `carriage_ny1512.py`, run from its published location on the arm-A asset:
+
+| profile | `iTXt` copies after | ffmpeg exit | TC260 payload |
+|---|---|---|---|
+| `-c copy` | 1 | 0 | **PRESENT** |
+| PNG re-encode | **0** | **0** | **GONE** |
+| resize to 1080 | **0** | **0** | **GONE** |
+| PNG → JPEG | n/a | **0** | **GONE** |
+| PNG → WebP | n/a | **0** | **GONE** |
+
+**Four of five destroyed the provenance data and returned success.** Resizing an uploaded image is
+the single most universal operation a social platform performs. This is pass 147's carriage finding
+reproduced on the **still-image** path, and it now lands against an instrument with **no feasibility
+defence and a per-violation penalty**. The remedy is one flag — `-c copy` — exactly as pass 150 found
+one flag on the video path.
+
+### Trend 622 (`#405`) — 🥇🥇 **`152-P3` REFUTED: someone does enforce the single-copy rule, and it is the one project Globant cannot build on**
+
+The census found **one** implementation with a genuine single-copy guard:
+[`jeffstric/ZJT`](https://github.com/jeffstric/ZJT) (507★, push 2026-12-25) at
+`utils/aigc_marking.py`. It is **idempotence**, implemented and verified:
+
+```python
+# 幂等：已带标识不重写（下载重试/重复落盘/出口兜底场景）。
+if has_aigc_label(path):
+    if not extra_fields:
+        return True
+    existing = read_aigc_json(path)
+    if existing and all(k in existing for k in extra_fields):
+        return True
+```
+
+…across `png`/`jpeg`/`mp4`/`mov`/`mp3`/`wav`, with a **post-write verification** step
+(`verified = has_aigc_label(path)`), and a JPEG path whose docstring is arm C by name:
+*"已有 XMP APP1 → 原位替换 payload"* — **in-place payload replacement**, not append.
+
+🔴 **And its licence is not Apache-2.0.** GitHub's badge says `NOASSERTION`; the bytes say
+`LICENSE` = **5,447 B** opening *"licensed under a **modified version of the Apache License 2.0, with
+the following additional conditions**"*: a **multi-workspace prohibition** absent written
+authorisation, mandatory branding retention in derivatives, and an Enterprise-Edition gate. A studio
+engagement that runs one isolated user space per client **is** a multi-workspace environment. **The
+only correct implementation of clause 6.1 c) on this plane is commercially unavailable to Globant.**
+
+**The plane's licence shape, read by bytes and not by badge:**
+
+| role on the plane | repository | licence (by bytes) | usable |
+|---|---|---|---|
+| enforces single-copy | `jeffstric/ZJT` | modified Apache-2.0 + riders (5,447 B) | ❌ |
+| writes the label | `wangzhishou/OneBox` | **Apache-2.0** (11,357 B, canonical + `NOTICE`) | ✅ |
+| detects the label | `MatrixA/aicheck` | **AGPL-3.0** (725 B — *notice stub only, not the text*) | ❌ |
+| mobile writer | `CherryHQ/cherry-studio-app` | **AGPL-3.0** (34,523 B) | ❌ |
+| object-store metadata | `volcengine/ve-tos-java-sdk` | **Apache-2.0** (11,344 B) | ✅ |
+
+**There is no permissive single-copy enforcement anywhere on this plane.** Arm C has to be built —
+and this pass has published a working reference for it.
+
+### Trend 623 (`#406`) — 🔴 **`152-P4` REFUTED: three implementations do write all five elements**
+
+`element_audit.py` over the fetched implementations: **`onebox_AIGCInfo.kt`**,
+**`volc_AIGCMetadata.java`** and **`removeaiwm_metadata.py`** all name and carry all five of
+`Label` / `ContentProducer` / `ProduceID` / `ContentPropagator` / `PropagateID`. The split across two
+parties is therefore a **drafting fact about who supplies which value**, not a limit on what a single
+library can represent. The sealed claim is withdrawn.
+
+🔴 **The sharpest part is which three.** One of them —
+[`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks) — is a
+**removal** tool. The most complete field-level model of China's labelling schema in permissive open
+source sits inside software built to **strip** it. **`152-R3`: on this plane the countermeasure tier
+does not merely outnumber the provenance tier, it out-*specifies* it.**
+
+### Trend 624 (`#407`) — 🥇 **The catalogued reader cannot report the violation it is standing on**
+
+`XmpAigcPacket.extractAigcJson` — the read side of the only permissive Annex E writer — uses
+`Regex.find()` on both its attribute and element forms and returns `String?`: **a single value, from
+the first match.** Run against arm B's two-copy asset it returns **the producer's label** and is
+silent about the propagator's (`arm_b_reader_masks_second: true`,
+`reader_can_report_duplicate: false`).
+
+**A conformance defect that the plane's own reference reader reports as healthy will not be found by
+testing with that reader.** And `152-P2` is a **SPLIT**, not a HIT: the sealed claim said the writer
+contains *"no read of an existing label"* — it does contain one (`extractAigcJson`), so that limb is
+**refuted**; but `build()` takes only `aigcJson`, emits a complete packet with a fresh
+`<?xpacket begin?>` header, and **is wired to the reader nowhere**, so the update-in-place limb holds.
+🔴 **And the file's own KDoc claims the behaviour the code does not implement:**
+*"已有内容时按属性更新,不整体覆盖"* — *"when content already exists, update by attribute, do not
+overwrite wholesale."* **`150-G4` again, in the one file this plane turns on: a comment is not a
+testable assertion.**
+
+### Trend 625 (`#408`) — 🔴 **66x, for the THIRD time, on a third layer, with a different pair of repositories**
+
+[`guillaumemeyer/watermarks-remover`](https://github.com/guillaumemeyer/watermarks-remover) — **MIT,
+31,202★**, pushed 2026-12-25, *"strips AI watermarks from content you own"* — against
+[`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs), the reference SDK, at **470★**.
+
+**31,202 / 470 = 66.4x.**
+
+Passes 147 and 149 each measured the countermeasure tier outnumbering the provenance tier by **66x**
+on two different layers. This is a third measurement, on the single-copy layer, from a repository pair
+neither earlier pass used. **Three independent reproductions of the same ratio is no longer an
+anecdote about star counts — it is the demand curve of this plane, and it points the wrong way.** Any
+engagement sold on "add provenance" is selling into a market where the removal tooling has sixty-six
+times the mindshare of the specification.
+
+### Trend 626 (`#409`) — 🔴 **`152-P7` HIT: three instrument defects, and the one that mattered was caught by READING, not by a control**
+
+**Twelfth consecutive pass.** Enumerated with their controls in
+`compose/code/p152-singlecopy-gate/README.md`:
+
+1. **The fidelity control's own invariant was wrong.** `'"{' not in packet` **fails on a correct
+   packet** — `{` legitimately follows the attribute's opening quote. The control accused the port;
+   the port was right. Fixed to measure the invariant on the extracted *value*.
+2. 🥇 **The rider screen had a false negative, and it was found by reading a licence rather than by
+   screening it.** The screen matched `commons clause|additional restriction`; ZJT's rider says
+   **"additional conditions"**. The screen returned **0** on a 5,447-byte source-available licence
+   with three distinct commercial restrictions. **A screen that reports clean on the one repository
+   whose licence actually blocks the deal is worse than no screen.**
+3. 🔴 **Fixing defect 2 immediately created a false positive on every canonical Apache-2.0 file on
+   Earth** — because **section 4 of the canonical Apache text itself says "additional or different
+   license terms and conditions"**. This is `151-R7` one licence over: last pass it was
+   `Additional Terms` being GPL clause 7's heading; this pass it is `additional … terms` being
+   Apache § 4's own wording. Fixed with a **masthead discriminant** — a rider is a *preamble* that
+   modifies a licence, so a file opening with `Apache License Version 2.0, January 2004` cannot carry
+   one — deliberately **not** a byte count (`148-R3`). **Re-tested in both directions per `149-R3`:**
+   control A (ZJT must still flag) passes; control B (canonical Apache must not) passes.
+
+**`152-R2`: the rider vocabulary problem is now two-for-two across two passes and two licences. Stop
+screening for rider WORDS. Screen for the structural fact — text above the canonical masthead.**
+
+### Trend 627 (`#410`) — **`152-P6` UNSCORED, and by this KB's own stopping rule the gap closes**
+
+`opa` is **absent in this container for the fourth consecutive pass** (`149-R1`), despite pass 151
+having built it from source — a fresh container inherits nothing. Nomination 3's own instruction was
+explicit: *"If the permission layer refuses again, record that as the result and stop nominating it —
+twice is a measurement, three times is a loop."* This pass did not reach the firing census: the
+**build** prerequisite was absent before the permission question could even arise, and the pass spent
+its budget on the headline plane instead. Per the seal that is **UNSCORED, never HIT**, and it is
+recorded as **"not probed"**, which `151-R9` requires be kept distinct from pass 151's **"probed and
+refused"**. **`151-G3` is closed unmeasured and is NOT nominated again.**
+
+### Trend 628 (`#411`) — **`rotation.json`'s media counter read stale for the TWENTY-SECOND consecutive pass — and this pass actually fixed it**
+
+On open the `media` field read **198**; the maximum noise id present in these files was **`#402`** —
+**204 behind**. Passes 150 and 151 each promised a correction "at close, in the same commit that
+advances the rotation" and neither delivered. **Publication this pass ran from `max(local) + 1` =
+`#403`, never from the field** — which is the only reason four passes of stale counters have not
+re-emitted used ids.
+
+**Corrected at close to `media: 411` and `noise_series_next: 412`, in the same commit that advances
+the rotation.** Unlike passes 150 and 151, the correction is verifiable in that commit rather than
+promised in this sentence.
+
+## Nominations for pass 153 (media reads its own first)
+
+1. 🥇🥇🥇 **BUILD ARM C AS A LIBRARY, AND TEST IT ON A CONTAINER THAT IS NOT PNG (`152-G1`).** This
+   pass proved arm C is the only conformant architecture and demonstrated it on PNG `iTXt` only. The
+   formats that matter commercially are **JPEG APP1** and **ISOBMFF/CMAF** — the very container
+   passes 147–151 proved the field dies in. `jeffstric/ZJT` has a JPEG in-place upsert that cannot be
+   reused (rider), and `wangzhishou/OneBox` has a permissive writer with no in-place path.
+   **Prediction to seal: an in-place merge-then-replace of the Annex E label in ISOBMFF requires
+   rewriting a box LENGTH field, and therefore cannot be done by payload substitution alone — which
+   is why no permissive implementation has one.** Falsifier: a byte-length-preserving substitution
+   exists, in which case the absence is inexplicable and that is the larger finding.
+2. 🥇🥇 **MEASURE THE NY § 1512 EXPOSURE OF THE FIVE PERMISSIVE READERS (`152-G2`).** § 1512 binds
+   platforms and has no feasibility defence; this pass measured only `ffmpeg`. **Prediction to seal:
+   of the permissive image pipelines in common platform use, ≥ 3 destroy the label on a resize, and
+   ≥ 1 destroys it even with metadata-preservation explicitly requested.** Falsifier: fewer than 3.
+   Cheap, and it converts a legal finding into a procurement checklist, which is what a client buys.
+3. 🥇 **CLOSE THE JAPAN GAP WITH THE STATUTE'S OWN FORMULA, NOT ITS NAME (`152-G3`, SIXTH pass).**
+   This pass found a dated, specific lead for the first time: Japan's lower house is reported to have
+   passed its **first binding AI-content labelling rule in June 2026**, as amendments to the **Public
+   Offices Election Act** and a platform-accountability law. Secondary only, and other sources still
+   describe Japan as purely voluntary. **Searching `公職選挙法` returned 276 hits and not one
+   normative text — the identifier channel failed exactly as `151-R2` predicts.** **Prediction to
+   seal: the amendment's text is reachable by its own normative formula (`この法律において` /
+   `表示しなければならない`) and names an election period rather than a metadata standard.**
+4. 🥇 **READ THE MEXICAN DUAL-SYSTEM INITIATIVE (`152-G4`).** A March 2026 initiative proposes
+   **technical metadata plus visible labelling**, with a reinforced deepfake regime — the only LATAM
+   instrument that reaches the metadata layer. `sil.gobernacion.gob.mx` returned **HTTP 000 at the
+   proxy**. **Prediction to seal: its metadata limb names no standard and no body, making it the
+   mirror image of NY § 1510(1).** Falsifier: it names either.
+5. **Carried, unresolved:** `151-G1` (no agent decides, **5th** pass), `151-G4` (ten dangling
+   `policy_packs` names, unreported upstream), `150-G2` (Bento4, no readable licence), `147-G6`
+   (five-reader matrix — **now superseded in part by nomination 2**), `146-G3` (India's gazette, both
+   hosts 403), `142-G7` (**PL 2338/2023, 12 passes** — floor vote February 2027), `141-G3` (**13
+   passes**), `131-G1`, **eur-lex (44th pass)**, and **`G66-7` at 41 passes — still not a deployment
+   against a client system.** **`151-G2` is CLOSED** (the NY text was read) and **`151-G3` is CLOSED
+   UNMEASURED** (nomination 3's own stopping rule).
+6. 🔴 **DECLINED AND NOT RE-NOMINATED: pass 151's nomination 2, "open the pull request."**
+   `p151_diagnostic_1site.patch` is +59/−6, green, and ready. It was **not sent**, because this is an
+   unattended scheduled run, `contentauth/c2pa-rs` is outside this session's GitHub scope, and opening
+   a pull request in someone else's project is an outward-facing act that no standing instruction for
+   this KB authorises. **`152-R0`: an unattended pass may BUILD a contribution and may not PUBLISH
+   one.** It is left for a human, and it is not nominated again in the expectation that a later
+   unattended pass will do it.
+7. **Unusable-token list — this pass's additions first:** 🥇 **a rider WORD as a rider screen**
+   (`152-R2` — two passes, two licences: `Additional Terms` is GPL cl. 7, `additional … terms` is
+   Apache § 4; screen the masthead instead); 🥇 **this KB's own prior recommendation as a verified
+   architecture** (`152-R1` — three passes recommended arm B and it fails); 🥇 **a project's own
+   KDoc as evidence of its write semantics** (OneBox documents in-place update and appends); 🥇 **a
+   reference READER as a conformance oracle** (`.find()` returns the first of two copies and reports
+   health); 🥇 **`search/code` totals as counts on a two-term query** (`"ContentPropagator"
+   "PropagateID"` returned **2,808**, of which the readable hits were iOS dylib symbol dumps and SDK
+   demos — classified by path per `147-R4` before any number was published); 🥇 **a statute's own
+   website as a channel** (`www.nysenate.gov` 403, `sil.gobernacion.gob.mx` 000 — the mirror-in-a-repo
+   channel worked for both a Chinese standard and a New York bill); plus all carried: a
+   specification's silence as its requirement (`151-R1`), a standard's identifier as a way to find its
+   text (`151-R2`, **held again on `公職選挙法`: 276 hits, 0 texts**), a line number from a previous
+   pass as a site (`151-R3`), a public API site as an on-path site (`151-R3`), a format gate measured
+   in one direction (`151-R4`), a successful `cargo build` as proof an enum change is non-breaking
+   (`151-R5`), a registry's membership as an index of what it is named after (`151-R6`), "not probed"
+   and "probed and refused" as the same scorecard entry (`151-R9`, **honoured this pass**), a
+   packager's default as an industry default (`150-P1`), "executable policy" as a claim about a
+   runtime (`150-R3`), licence permissiveness as a proxy for conformance (`150-R2` — **held a THIRD
+   pass: the conformant implementation is the source-available one**), a comment as a testable
+   assertion (`150-G4`, **breached by OneBox's KDoc**), a census scoped to "AI regulation" as coverage
+   of a labelling duty (`150-R4`), a prior pass's "installed in this environment" (`149-R1`, **true a
+   FOURTH time: `opa` absent on open, and `exiftool` newly absent**), a false-positive fix not
+   re-tested for false negatives (`149-R3`, **honoured, in both directions**), a census excluding the
+   reference implementation (`149-R4`), `git apply --check` as evidence a patch works (`148-R1`),
+   byte-preservation as evidence of C2PA compliance (`148-R2`), a licence byte count as an identity
+   test (`148-R3`), `gh api repos/.../git/trees` outside the attached set (`148-R4`), `main`/`master`
+   as a branch axis (`147-R2`), `git ls-remote` as proof of a current owner/name (`147-R3`), a
+   case-insensitive substring grep for `c2pa`/`aigc` (`147-R4`), a verbatim quotation without
+   repository, commit and path (`147-R5`), `ffmpeg` anywhere in a provenance pipeline without a
+   post-step re-read (**4 of 5 profiles this pass**), a matching LINE as evidence of what code does
+   (`Trend 560`), a case-sensitive key match on any container (`D3`), a two-valued PRESENT/ABSENT
+   verdict, bare `SGI`, a secondary roundup's stars or licence (**unusable a SEVENTH time: this
+   pass's roundups returned OpenHands, DeerFlow, MetaGPT, Hermes, Browser-Use, CrewAI, LangChain and
+   Dify with stars and licences attached, not one of them media-specific, and not one became a row**),
+   a grant verb alone as a permissiveness test (`145-R2`), `标识` alone, the first licence filename as
+   identity (`Pattern 414`), a shared organisation as a sibling-licence predictor (`Pattern 417`),
+   `"GB 45438"` as a count, `content credentials` as a census query, `c2pa` sorted by stars,
+   `search/repositories` as an organisation census.

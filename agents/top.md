@@ -13258,3 +13258,71 @@ anywhere else in this pass, because a secondary roundup's stars and licence are 
 (`145-R2`, and the unusable-token list). One of those roundups states outright that two of the
 best-known "open source" agents now ship under source-available licences — which is the reason, not
 an aside.
+
+---
+
+## Pass 152 (2026-12-26) — the single-copy plane: the provenance writer/enforcer/detector tier
+
+> **Read this before any row.** On this plane the roles separate cleanly — something **writes** the
+> label, something **enforces** how many copies exist, something **detects** it — and **the licences
+> separate along the same line.** The writer is permissive. The enforcer is not. The detector is not.
+> Verified 2026-12-26: existence by `git ls-remote`, stars and last-push by `search/repositories` with
+> a `repo:` qualifier, licence **by bytes** in 22 spellings with a whole-file rider screen that this
+> pass had to fix **twice** (see `intel/trends.md` Trend 626).
+
+### Tier 1 — Permissive, on-plane, safe to build on
+
+| agent / library | licence (read by bytes) | role | ★ | last push |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | **Apache-2.0** — `LICENSE` 11,357 B canonical masthead, `NOTICE` 1,181 B | The plane's **only permissive Annex E writer**. `feature/common/.../XmpAigcPacket.kt` builds the TC260 XMP packet for PNG `iTXt` and JPEG `APP1`; `core/model/.../AIGCInfo.kt` models **all five** clause 6.1 a) elements. | 1311 | 2026-12-25 |
+| [volcengine/ve-tos-java-sdk](https://github.com/volcengine/ve-tos-java-sdk) | **Apache-2.0** — 11,344 B canonical | `AIGCMetadata.java` carries all five elements at the **object-store** layer — where a propagator actually runs, and therefore where arm C belongs. | 15 | 2026-08-29 |
+| [ranajahanzaib/ai-media-provenance-checker](https://github.com/ranajahanzaib/ai-media-provenance-checker) | **MIT** | *"Preserve AI-media provenance through image-processing pipelines."* The NY § 1512 problem as a project title. Small, but pointed at the right layer. | 3 | 2026-12-25 |
+| [swetechinc/provenancepath](https://github.com/swetechinc/provenancepath) | **Apache-2.0** | Detects **where** in a pipeline credentials are lost. The nearest published § 1512 audit harness. | 1 | 2026-12-24 |
+| [provemark/c2pa-verifier](https://github.com/provemark/c2pa-verifier) | **MIT** | C2PA verification in **pure PHP** across JPEG/PNG/WebP/ISOBMFF. Useful where a Rust toolchain cannot be introduced. | 1 | 2026-12-25 |
+| [dualeai/c2patxt](https://github.com/dualeai/c2patxt) | **Apache-2.0** | Content Credentials in **plain Unicode text** — the modality EMEA's Article 50 names for AI-generated text on matters of public interest. | 6 | 2026-12 |
+
+**Six rows, all real, all verified. There is no seventh**, and the file does not pad to a round
+number: the permissive on-plane population is six, and saying so is the finding.
+
+### 🔴 Tier 0 — the one that does the job correctly and that Globant cannot use
+
+| project | licence (read by bytes) | why it matters | why it is blocked |
+|---|---|---|---|
+| [jeffstric/ZJT](https://github.com/jeffstric/ZJT) (507★, push 2026-12-25) | 🔴 **modified Apache-2.0 with additional conditions** — `LICENSE` 5,447 B; GitHub badge says `NOASSERTION` | **The only implementation of `GB 45438` clause 6.1 c) found anywhere.** Idempotence guard across png/jpeg/mp4/mov/mp3/wav, post-write verification, and a JPEG path whose docstring is arm C by name: *"已有 XMP APP1 → 原位替换 payload."* | **Multi-workspace prohibition** absent written authorisation; mandatory branding retention in derivatives; Enterprise-Edition gate. **A studio deployment that isolates one workspace per client trips the first clause directly.** |
+
+This is not a tier. **It is a gap with a name** (`152-G6`): the correct implementation exists, is
+actively maintained, and is commercially unavailable. **Restated as a gap, not dressed as a tier.**
+
+### 🔴 Tier 2 — copyleft, on-plane, usable only for measurement and never in a client deliverable
+
+| project | licence (read by bytes) | note |
+|---|---|---|
+| [MatrixA/aicheck](https://github.com/MatrixA/aicheck) (248★) | **AGPL-3.0** — but `LICENSE` is **725 B**: the *"how to apply"* notice stub, **not the licence text**. Badge: `NOASSERTION`. | Rust detector; `src/detector/xmp.rs` reads the TC260 namespace. Carries **3 of 5** elements. **The project asserts AGPL-3.0 and does not ship the text it asserts** — recorded because it is the kind of defect a licence *badge* can never show. |
+| [CherryHQ/cherry-studio-app](https://github.com/CherryHQ/cherry-studio-app) (4,136★) | **AGPL-3.0** — 34,523 B | `src/backend/services/file/metadata/xmpMetadata.ts` plus a design document for AI content labelling. Carries **1 of 5** elements. |
+
+### 🔴 What the reference reader does to a conformance test — read before shipping any validator
+
+`XmpAigcPacket.extractAigcJson`, the read side of the Tier-1 writer, uses `Regex.find()` on both its
+attribute and element forms and returns `String?`. **One value, from the first match.** Run against
+this pass's two-copy asset it returns the **producer's** label and says nothing about the
+propagator's: `arm_b_reader_masks_second: true`, `reader_can_report_duplicate: false`.
+
+**Any provenance agent that validates its own output with this reader will certify a non-conformant
+asset.** The fix is a copy-*counting* read — `findAll` rather than `find`, and a length check — which
+is three lines and no new dependency. **It is not in any catalogued implementation.**
+
+🔴 **And the writer's own KDoc claims the behaviour its code omits:**
+*"已有内容时按属性更新,不整体覆盖"* — *"when content already exists, update by attribute, do not
+overwrite wholesale."* `build()` takes one argument, emits a complete packet with a fresh
+`<?xpacket begin?>` header, and is wired to the reader nowhere. **`150-G4` in the one file this plane
+turns on: a comment is not a testable assertion.**
+
+### 🔴 What the opening roundups contributed: nothing — **seventh** pass
+
+`top open source AI agents media 2026 github MIT` and `github trending media AI 2026` were run as the
+brief requires. They returned **OpenHands, DeerFlow, MetaGPT, Hermes, Browser-Use, CrewAI, LangChain
+and Dify**, with star counts and licences attached. **Not one is media-specific; not one became a
+row** (`145-R2`). One roundup records that Dify ships under *"a modified license based on Apache-2.0
+with additional conditions"* — **the same licence family as ZJT above, and the same trap this pass's
+own rider screen fell into.** A roundup can name the pattern and still cannot be used as evidence of
+it.

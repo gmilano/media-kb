@@ -31540,3 +31540,196 @@ from four sites to one, updated the upstream test it breaks and kept the C-FFI c
    plane has both a live duty and a permissive, conformant implementation of it.**
 6. **Nomination for pass 152 arises here, in section 5's gap:** clause 6.1 c)'s single-copy rule
    against the sidecar architecture of passes 148–150.
+
+---
+
+## Opportunities by region — pass 152 (2026-12-26): the SINGLE-COPY plane, **the first plane in this KB where two in-force instruments constrain the same byte from opposite directions, and only one of four architectures satisfies both**
+
+> **What determines every deliverable on this plane.** China's `GB 45438—2025` clause 6.1 c) requires
+> that **only one copy** of the file-metadata implicit label be retained. New York's `S6954--A` § 1512
+> forbids a platform from **degrading provenance data in whole or in part**, with no
+> technical-feasibility defence. One says *there must not be two*; the other says *you must not remove
+> what is there*. Together they permit exactly one architecture: **read, merge, replace in place.**
+> This KB recommended a different one for three passes. See `intel/trends.md` Trend 620.
+
+### North America
+
+#### Pass 152 (2026-12-26) — the single-copy & carriage plane in North America: **the region now has TWO provenance instruments, they bind different parties, and the newer one is the stricter**
+
+**The regional fact that determines the deliverable.** North America is the only region on this plane
+with **two** instruments at the provenance layer, and this pass read the second one's text in full.
+
+| | California **AB 853** (Ch. 674, Stats. 2025) | New York **S6954--A** "stop deepfakes act" |
+|---|---|---|
+| binds | large online platforms (> 2M monthly users) | **synthetic content system providers**, **hosting platforms**, **social media platforms**, **state agencies** |
+| strip duty | must not knowingly strip provenance **"to the extent technically feasible"** | **"shall not delete, disassociate, or degrade, in whole or in part"** — **no qualifier** |
+| names a standard | a "widely adopted specification from an established standards body" | **C2PA by name** — *"the Technical Specification for Content Credentials published by the Coalition for Content Provenance and Authenticity"* (§ 1510(1)) |
+| mandatory elements | — | **five** (§ 1511(2)(a)–(e)) |
+| enforcement | — | **Attorney General**, injunction **without proof of injury**, **$25,000 per violation** (§ 1514) |
+| operative | **2027-01-01**; capture devices 2028-01-01 | **180th day** after signature → **mid-June 2027** |
+
+**Why § 1512 is the commercially decisive clause in this region.** Pass 151 observed that pass 150's
+one-flag remedy removes AB 853's technical-feasibility defence. **§ 1512 never had one to remove.** A
+platform that resizes an uploaded image destroys the label — this pass measured **4 of 5 routine
+transcode profiles destroying it at exit code 0** — and in New York there is no feasibility argument
+available, only a per-violation penalty and an AG who need not prove anyone was harmed.
+
+🔴 **And the two regimes disagree on element content.** NY § 1511(2) requires **(d) the specific
+portions of the content that were generated** and **(e) the type of device, system or service used**.
+`GB 45438` clause 6.1 a) requires neither, and instead requires two **propagation** elements NY does
+not mention. **An asset that is element-complete in New York is element-incomplete in China and vice
+versa.** There is no single label that satisfies both; there is only a superset. That superset is the
+deliverable.
+
+**The engagement.** A **§ 1512 exposure audit** of a platform's image and video ingest path: every
+normalisation step, measured for label survival, with the surviving-profile list as the output. It is
+a two-week assessment with a named statute, a named penalty and a date, and this pass has published
+the instrument that performs it (`compose/code/p152-singlecopy-gate/carriage_ny1512.py`).
+
+### EMEA
+
+#### Pass 152 (2026-12-26) — the single-copy plane in EMEA: **the region with the only voluntary instrument that is evidence of compliance with a binding one — and still no conformant code**
+
+**Not a restatement of this region's pass-151 entry.** Pass 151 recorded the **Digital Omnibus**
+political agreement and the **2026-12-02** expiry of Article 50(2)'s grace period for pre-existing
+systems. This pass adds the instrument that sits between the duty and the implementation:
+
+* The Commission published a **Code of Practice on Transparency of AI-generated Content** on
+  **2026-06-10**. It is **voluntary**, and **signing it is a way to demonstrate compliance** with
+  Article 50's binding duties — which makes it the only soft instrument on this plane with hard
+  evidentiary effect.
+* It is structured in **two sections — providers (marking and detection) and deployers (labelling)**
+  — which is **the producer/propagator split of `GB 45438` clause 6.1 a) in a different vocabulary.**
+  EMEA has written the same two-party architecture as China without writing China's single-copy rule.
+* **Article 50 transparency obligations have applied since 2026-08-02.** Deepfakes and AI-generated
+  or AI-manipulated text on matters of public interest must be clearly labelled.
+* **France and Romania** are reported to be working on national labelling measures.
+
+🔴 **The region specifies interoperability and supplies no conformant implementation.** Of the
+implementations this pass read, the two that are element-complete and permissive are **Chinese**
+(`wangzhishou/OneBox`, `volcengine/ve-tos-java-sdk`); the European-origin tooling on this plane is
+either copyleft or a verifier rather than a writer. **EMEA's Code asks providers to make marking
+*and detection* available, and the detection half is where this pass found the plane's only AGPL
+blockers** (`MatrixA/aicheck`, `CherryHQ/cherry-studio-app`).
+
+🔴 **The DSA evidence gap is itself the opportunity.** Independent audit work on how the largest EU
+platforms actually label AI content reports **little independent evidence** either way. **A
+measurement instrument is worth more here than a policy instrument**, and § 1512's method transfers
+directly: measure label survival through the platform's own pipeline.
+
+### APAC
+
+#### Pass 152 (2026-12-26) — the single-copy plane in APAC: **the region that wrote the rule this whole pass turns on, and the only region where a labelling duty is specified down to the retained-copy count**
+
+**The region supplies the plane.** Clause 6.1 c) of `GB 45438—2025` is the **only provision in any
+instrument on Earth, in any region, that specifies how many copies of a provenance label a file may
+retain.** Every architecture verdict in this pass is measured against a Chinese sentence.
+
+* **China** — `GB 45438—2025`, mandatory labelling in force since **2026-08-01**, with latent
+  disclosures required and a publicly accessible detection tool. Clause 6.1 a) **five** elements;
+  clause 6.1 c) **one copy**; Annex E the key names. **It is also the region that supplies the code:**
+  the plane's only permissive writer (`wangzhishou/OneBox`, Apache-2.0, 1,311★), its only single-copy
+  enforcer (`jeffstric/ZJT`, source-available, 507★) and its only detector (`MatrixA/aicheck`,
+  AGPL-3.0, 248★) are all Chinese projects.
+* **South Korea** — **AI Basic Act in force 2026-01-22**; **Article 31** requires labelling of
+  synthetic content *"indistinguishable from reality"*; a separate **"virtual person" label** for AI
+  endorsers since **2026-06-01**.
+* **India** — amended **IT Rules in force 2026-02-20**: user declaration at upload, prominent
+  labelling of synthetic audio and video, **"embed traceable provenance metadata where feasible"**,
+  and automated detection tooling; extra duties above **5 million** registered Indian users. ASCI
+  synthetic-advertising guidelines issued **2026-09-17**, advertiser rules reported effective around
+  **December 2026**. 🔴 **Note the qualifier — "where feasible" — which is AB 853's defence and the
+  exact opposite of NY § 1512.**
+* **Japan** — 🥇 **the first dated, specific lead in six passes.** Japan is reported to have passed
+  its **first binding AI-content labelling rule in June 2026**, in the lower house, as amendments to
+  the **Public Offices Election Act** and a platform-accountability law, targeting election-related
+  AI imagery. **Secondary sources only, and they conflict** — others still describe Japan as purely
+  voluntary soft law. Recorded as a lead with a method, not as a finding: see `152-G3`.
+* **Vietnam** — reported among the jurisdictions with mandatory labelling in effect. Not probed.
+
+**The engagement.** APAC is where a conformance *product* is sellable rather than an advisory one,
+because the duty is specified to the field name and the copy count. **And it is the region where
+Globant's licence constraint bites hardest:** the correct implementation exists, is 507★, is actively
+pushed, and carries a multi-workspace prohibition that a per-client studio deployment trips directly.
+**Arm C has to be built, and this pass published its reference.**
+
+### LATAM
+
+#### Pass 152 (2026-12-26) — the single-copy plane in LATAM: **the first pass in which a LATAM instrument reaches the METADATA layer, and the only region with an in-force instrument protecting the PERFORMER rather than the viewer**
+
+**Not a restatement of this region's pass-151 entry.** Pass 151 recorded the Chamber's **2026-12-16**
+urgency vote (298–154) on PL 2338/2023 and the slip of the floor vote to **February 2027**, plus TSE
+Resolution 23,755/2026. This pass adds two instruments neither of which is a general AI framework:
+
+* 🥇 **Mexico — the region's first metadata-layer instrument.** An initiative presented **2026-03-10**
+  proposes a **dual system: technical metadata and watermarks, plus explicit visible labelling**, with
+  a **reinforced regime for deepfakes**. It is **not approved**, and Mexico reached August 2026 with
+  **no general AI law** published. But it is the only LATAM text that reaches the layer this entire
+  pass is about. The primary document is identified
+  (`sil.gobernacion.gob.mx/Archivos/Documentos/2026/03/asun_5032269_20260310_1773183600.pdf`) and
+  **returned HTTP 000 at this session's proxy** — see `152-G4`.
+* 🥇 **Mexico — and the region's instrument that is actually IN FORCE binds the performer's likeness,
+  not the content's metadata.** A sectoral reform in force **2026-05-14** amends the **Ley Federal del
+  Trabajo** and the **Ley Federal del Derecho de Autor** to protect creators and performers against
+  **AI cloning**. **LATAM is again the region whose binding instrument is about something else** —
+  this is the twelfth consecutive pass on which that holds — but the "something else" has moved from
+  electoral law to **labour and copyright law**, which is a different buyer and a different budget.
+* **Brazil** — **TSE** guidance of **March 2026** on electoral propaganda and digital technologies
+  requires synthetic content to carry a **visible notice** where material was created or materially
+  altered by AI (amending Resolution 23.610/2019). Visible labelling, **not** metadata.
+* **Regional** — Brazil, Chile, Colombia, Costa Rica and Mexico all have AI bills in progress, with
+  AI content in campaigns the common thread.
+
+🔴 **The commercial reading.** No LATAM instrument requires a metadata label today, so **no LATAM
+engagement can be sold on clause-6.1-c)-style conformance.** What can be sold is the **likeness**
+side: the in-force Mexican reform creates a documented duty around performer cloning, and the
+provenance stack this KB has built is the evidence layer for it. **Selling NY § 1512 into LATAM is
+selling a duty that does not exist; selling performer-consent evidence is selling one that does.**
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`152-G1`** — arm C is demonstrated on **PNG `iTXt` only**. **JPEG APP1 and ISOBMFF/CMAF are not
+  measured**, and ISOBMFF is the container passes 147–151 proved the field dies in. Nominated.
+* **`152-G2`** — § 1512 exposure measured **against `ffmpeg` only**. The permissive image pipelines in
+  actual platform use (Pillow, libvips, sharp, ImageMagick) were **not probed**. Nominated.
+* **`152-G3`** — **Japan, SIXTH pass.** A dated lead exists for the first time; **no normative text**.
+  `search/code` on `公職選挙法` returned **276 hits and zero statutory texts** — the identifier channel
+  failing exactly as `151-R2` says it does. Nominated with the formula method.
+* **`152-G4`** — the **Mexican dual-system initiative**: primary document identified, host returned
+  **HTTP 000** at the proxy. Nominated.
+* **`152-G5`** — **Vietnam** is reported to have a mandatory labelling rule in effect and was **not
+  probed at all** this pass. Named so it is not mistaken for coverage.
+* **`152-G6`** — **no permissive single-copy enforcement exists anywhere on this plane.** The only
+  implementation is source-available. This is a gap in the world, not in the search.
+* **Carried:** `146-G3` (India's gazette, both hosts 403 — so India's text is still secondary here),
+  **eur-lex (44th pass)**, `142-G7` (PL 2338, 12 passes), `141-G3` (13 passes), `150-G2`, `151-G1`,
+  `151-G4`, **`G66-7` at 41 passes**.
+
+## Pass 152 (2026-12-26) — cross-region reading: **the first plane where conformance in one region is a violation in another, and the superset is the product**
+
+1. 🥇🥇🥇 **Two in-force instruments constrain the same bytes in opposite directions, and this KB
+   measured the collision rather than inferring it.** `GB 45438` cl. 6.1 c) forbids a second copy;
+   NY § 1512 forbids removing what is there. **Of four architectures, exactly one satisfies both and
+   carries all five Chinese elements: in-place merge-then-replace.** The architecture this KB
+   recommended across passes 148, 149 and 150 — the post-packager sidecar — is **not** that one.
+2. 🥇🥇 **The element sets are not merely different, they are disjoint in their extras.** New York
+   requires the generated *portions* and the *device type*; China requires the *propagator* and its
+   *number*. **Neither regime's complete label is complete in the other.** The commercial consequence
+   is concrete: a client shipping to both needs a **superset label written once, in place**, not two
+   regional pipelines — because two pipelines means two writes, and two writes is the thing clause
+   6.1 c) forbids.
+3. 🥇 **The region with the strictest carriage duty has no feasibility defence, and the defect is a
+   one-flag fix.** § 1512 has no "technically feasible" clause; 4 of 5 transcode profiles destroy the
+   label at exit 0; `-c copy` preserves it. **The entire exposure, in the largest media market in the
+   region, is a flag.** That is the cheapest remediation this KB has ever been able to quote.
+4. 🔴 **The region that wrote the rule supplies the code, and licenses it away from us.** Every
+   implementation on this plane — writer, enforcer and detector — is Chinese. The enforcer is
+   source-available with a multi-workspace prohibition; the detector is AGPL-3.0. **APAC is
+   simultaneously the best-specified and least-buildable region on this plane**, which inverts the
+   usual reading of a specified duty as a commercial opening.
+5. 🔴 **LATAM's in-force instrument is about the performer, and that is the twelfth consecutive pass
+   on which LATAM binds something other than the plane.** The region is not behind; it is regulating a
+   different harm, and it has now moved that harm from electoral law to **labour and copyright law**.
+   An engagement sold there on "AI labelling" will again miss what is enforceable.
+6. **Nomination for pass 153 arises here, in gap `152-G1`:** arm C exists on PNG and nowhere else,
+   and the container that matters is the one that needs a box length rewritten.

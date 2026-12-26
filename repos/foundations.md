@@ -14292,3 +14292,72 @@ treats the provenance field as **evidence that platforms remove**, which is the 
 ### 🔴 Gap carried: `141-G3`, TWELFTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 152 (2026-12-26) — the container layer, because the container decides the architecture
+
+> **The finding that shapes this section.** Clause 6.1 c) of `GB 45438—2025` allows **one** retained
+> copy of the file-metadata implicit label. New York `S6954--A` § 1512 forbids **degrading provenance
+> data in whole or in part**, with no technical-feasibility defence. The only architecture that
+> satisfies both is **read → merge → replace in place**. Whether that is cheap or expensive is decided
+> entirely by the container, not by the law and not by the library.
+
+### The container table — the one thing to read before quoting this work
+
+| container | label carrier | replacing a payload of a *different length* | cost | state |
+|---|---|---|---|---|
+| **PNG** | `iTXt` chunk, keyword `XML:com.adobe.xmp` | rebuild the chunk list, recompute **one** CRC32 | **~30 lines** | ✅ demonstrated this pass, 4 arms, CRCs verified |
+| **JPEG** | `APP1` segment with the XMP namespace header | 2-byte segment length, **65,533 B ceiling** on the payload | moderate | implemented only in **rider-licensed** `jeffstric/ZJT` |
+| **ISOBMFF / CMAF** | box payload | rewrite the **box length field** *and every parent box's length above it* | **high** | ❌ nobody — `152-G1` |
+| **plain text** | Unicode-embedded credentials | n/a | low | `dualeai/c2patxt` (Apache-2.0) |
+
+🔴 **This table explains an absence that four passes of this KB treated as a mystery.** There is no
+permissive in-place Annex E writer because in the container that carries commercial media, in-place
+replacement is **not a payload substitution** — it is box surgery. The one project that did the JPEG
+work licensed it away from us. **The gap is in a licence, not in anyone's engineering** (`152-G6`).
+
+### Verified foundational rows
+
+| repo | licence (read by bytes, 22 spellings) | layer | ★ | last push |
+|---|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **dual MIT + Apache-2.0** — `LICENSE-MIT` 1,083 B, `LICENSE-APACHE` 11,335 B canonical. 🔴 Badge says `NOASSERTION`: **a badge/bytes disagreement on the reference SDK itself.** | The reference C2PA implementation. | 470 | 2026-12-24 |
+| [swetechinc/provenancepath](https://github.com/swetechinc/provenancepath) | **Apache-2.0**, canonical masthead | Pipeline-loss detection — the § 1512 audit layer. | 1 | 2026-12-24 |
+| [eqtylab/integrity](https://github.com/eqtylab/integrity) | **Apache-2.0** | Rust signing / verifiable credentials; a lighter dependency than `c2pa-rs` where only signing is needed. | 1 | 2026-12 |
+| [provemark/c2pa-verifier](https://github.com/provemark/c2pa-verifier) | **MIT** | Pure-PHP verification across JPEG/PNG/WebP/ISOBMFF — the only no-toolchain reader on the plane. | 1 | 2026-12-25 |
+| [volcengine/ve-tos-java-sdk](https://github.com/volcengine/ve-tos-java-sdk) | **Apache-2.0**, 11,344 B | Object-store AIGC metadata, all five clause 6.1 a) elements. | 15 | 2026-08-29 |
+| [Shackelford-Creative/c2pa-swift-offline](https://github.com/Shackelford-Creative/c2pa-swift-offline) | **Apache-2.0** | Offline Content Credentials on iOS — the capture end AB 853 reaches at 2028-01-01. | 0 | 2026-12 |
+
+**Six rows. The seventh does not exist** and no placeholder stands in for it.
+
+### 🔴 What the licence screen got wrong this pass, and why it is published here
+
+Twice, and the second time was caused by the first:
+
+* **False negative:** the rider screen matched `commons clause|additional restriction`. ZJT's rider
+  says **"additional conditions"** — the screen returned **0** on a 5,447-byte source-available licence
+  carrying three commercial restrictions.
+* **False positive:** adding `additional term|additional condition` made the screen fire on **every
+  canonical Apache-2.0 file**, because **section 4 of the canonical Apache text itself says
+  "additional or different license terms and conditions"**. Last pass the same shape appeared one
+  licence over (`151-R7`: `Additional Terms` is GPL clause 7's heading).
+
+Fixed with a **masthead discriminant** — a rider is a *preamble* that modifies a licence, so a file
+opening with `Apache License Version 2.0, January 2004` cannot carry one — deliberately **not** a byte
+count (`148-R3`). **Re-tested in both directions** per `149-R3`: control A (ZJT must still flag) and
+control B (canonical Apache must not) both pass. Instrument at
+`compose/code/p152-singlecopy-gate/licence_bytes.sh`.
+
+**`152-R2`: a rider screen keyed on rider WORDS has now failed twice on two different licences. Key
+it on the structural fact instead.**
+
+### 🔴 Gap carried: `150-G2` — and it is now load-bearing
+
+[`axiomatic-systems/Bento4`](https://github.com/axiomatic-systems/Bento4) (2,541★) still has **no
+licence file readable in 22 spellings**. It was a nuisance for two passes; after the container table
+above it is **the ISOBMFF box-surgery library arm C most needs**, and it remains unusable. Not
+re-probed this pass.
+
+### 🔴 Gap carried: `141-G3`, THIRTEENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

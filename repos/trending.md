@@ -10,6 +10,75 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 153) — 🥇🥇🥇 **the infrastructure finding: this KB's own recommended architecture is built, and it produces a file that is structurally perfect and does not decode**
+
+**Pass 152 recommended arm C. Pass 153 built it. It breaks the video.** Measured in
+`compose/code/p153-boxlength/` on MP4 generated locally by `ffmpeg` — no third-party asset, every
+byte reproducible from the committed scripts.
+
+Arm C exactly as pass 152 specified it — read, merge, replace in place, every ancestor `size` field
+corrected — yields a file that is **tiling-clean**, carries **exactly one** label copy, has the
+propagator's clause-6.1-a) elements **correctly merged**, passes `ffprobe` at **exit 0 with the
+correct duration**, and whose video **does not decode**: exit **69**,
+`Invalid NAL unit size (-1835545795 > 3948)`.
+
+**Cause.** `stco`/`co64` hold **absolute file offsets** into `mdat`. A label that grows inside `moov`
+relocates `mdat` underneath them, and **no size-field fixup repairs that**. `153-P1`'s requirement
+holds and its sufficiency does not.
+
+| architecture | size fields | chunk offsets | tiling | `ffprobe` | **decoded frame hash** |
+|---|---|---|---|---|---|
+| arm C, as pass 152 specified | 2 | 0 | clean | exit 0 ✅ | 🔴 exit 69 |
+| **C1 — + chunk-offset fixup** | 2 | 1 | clean | exit 0 | ✅ `882ba68e3bd2d29f` = baseline |
+| C2 — `free`-box absorption | — | — | — | — | 🔴 unavailable: `free` is 8 B, delta 25 B |
+| **C3 — tail-`moov`** | 2 | 0 | clean | exit 0 | ✅ `882ba68e3bd2d29f` = baseline |
+
+🥇 **`153-R4` — THREE ORACLES, AND ONLY THE THIRD WORKS.** `ffprobe` returned **exit 0 and the
+correct duration on every broken file**, including a naive control whose box tree overruns its parent
+by 25 bytes. A strict tiling checker written for this pass caught the naive control and **did not
+catch arm C**, because arm C is *structurally valid and semantically dead*. **The only oracle that
+separated them was the decoded frame hash.** A provenance pipeline validated with `ffprobe` is not
+validated.
+
+🥇 **C3 is the cheap correct answer, and it is a MUXER FLAG.** When `moov` already follows `mdat` —
+i.e. the file was written **without** `+faststart` — growing `moov` moves nothing, the label merges
+in place, and the decode is byte-identical to baseline **with zero offset arithmetic**. The
+commercial reading is uncomfortable: **`+faststart`, which every streaming deployment sets, is what
+converts a one-line label merge into an offset-relocation problem.**
+
+### The two containers that are not PNG
+
+| container | length fields to rewrite | ancestor chain | ceiling | verdict |
+|---|---|---|---|---|
+| PNG `iTXt` | **1** | none | none | cheap (pass 152's baseline) |
+| **JPEG APP1** | **1** | none | 🔴 **65,509 B, enforced** | cheap, with a second 6.1 c) hazard |
+| **ISOBMFF `moov/udta/uuid`** | **2** (`moov`, `udta`) | yes | none | **+ offset relocation** |
+
+**`153-P1c` HIT.** JPEG needs exactly one 2-byte length field and has no ancestors — but that 2-byte
+field imposes a hard **65,509-byte** payload ceiling (measured, enforced, not asserted). A label
+larger than that forces multi-segment handling, and **a label split across segments is more than one
+retained copy unless the reader reassembles** — a clause 6.1 c) hazard PNG and ISOBMFF do not have.
+
+### 🥇 The seventh box: AVIF, measured
+
+`iloc` is the **first** of c2pa-rs's eight and one of the **six** this pass does not handle. An AVIF
+was generated locally (`libaom-av1` present; `iloc` confirmed at offset 105):
+
+* This pass's propagator **refuses** with `ValueError: no moov` — the *correct* failure, not
+  corruption, because a still-image ISOBMFF has `meta`/`iloc` and no `moov`. **Arm C as built covers
+  video ISOBMFF only, not the still-image profile.**
+* **The hazard is real, and demonstrated**: splicing a well-formed 25-byte `free` box after `ftyp`
+  produces a **tiling-clean** AVIF whose decode fails — `libdav1d: Unknown OBU type 13 of size 812`,
+  exit 183. **A structurally valid insertion that no size-field fixup repairs, because the broken
+  reference lives in `iloc`.**
+
+🔴 **And the honest limit on all of it.** The corpus contains **only `stco`** — in all four MP4s
+generated here, fragmented ones included. **This pass's bench cannot distinguish a 2/8 implementation
+from an 8/8 one.** The tools that emit the other six (`tfra`, `mfro`, `sidx` via `MP4Box`,
+`mp4fragment`, `shaka-packager`, Bento4) are **all absent**, for the **fifth** consecutive pass —
+`149-R1` with a consequence this time: **the absent tools are exactly the ones needed to build the
+adversarial corpus.** Recorded as `153-G1`.
+
 ## 2026-12-26 (pass 152) — 🥇🥇 **the infrastructure finding: the container decides the architecture, and PNG is the only one where the conformant write is cheap**
 
 **Headline.** The single-copy rule is not a policy problem, it is a **container** problem. Arm C

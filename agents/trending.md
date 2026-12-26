@@ -9,6 +9,51 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 153) — 🥇🥇🥇 **the permissive in-place ISOBMFF writer this KB declared absent has been inside its own catalogued repository for four passes, and it handles EIGHT offset boxes where this pass handled two**
+
+**`153-P9` REFUTED, and the refutation is the headline.** Pass 152 scored four architectures against
+GB 45438—2025 clause 6.1 c) and New York § 1512, found only **arm C** (in-place merge-then-replace)
+conformant, and recommended it by name in Pattern 437 — while recording that no permissive
+implementation had one for ISOBMFF. It does. `contentauth/c2pa-rs`, **MIT OR Apache-2.0**, in this
+KB's tables since the provenance plane, carries `adjust_known_offsets` in
+`sdk/src/asset_handlers/bmff_io.rs`, and the function's own comment names the full adjustment set:
+
+> `` // `iloc`, `stco`, `co64`, `mfro`, `saio`, `sidx`, `tdhd`, and `tfra` elements contain absolute file offsets so they need to be adjusted based on whether content was added or removed. ``
+
+**Pass 149 catalogued this repository's signing agent. Pass 151 wrote a +59/−6 patch against its
+diagnostic path. Neither pass noticed that the same file tree answers the question pass 152 was
+asking.** `153-R2`: *a repository already in the tables is not a repository already read.*
+
+**The agent tier is still writers, readers, detectors and strippers — nothing that DECIDES.**
+`153-P6` is recorded **PROBED AND UNSCORED**, not as a zero: every query separating "an agent that
+decides conformance" from "code mentioning provenance and policy" returned noise-dominated totals
+(`"provenance" "policy" "agent" validate mp4` = 38,203), and `152-R3` forbids publishing a
+`search/code` total as a count. **Fifth pass with no deciding agent in Tier 1 — a fact about this
+KB's contents, not about the world.**
+
+### Rows added to `agents/top.md` this pass
+
+| agent / library | repo | licence | role on this plane |
+|---|---|---|---|
+| c2pa-rs BMFF handler | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 (`LICENSE-MIT` + `LICENSE-APACHE` both confirmed present via `search/code`) | **The only origin of a conformant in-place ISOBMFF provenance write.** `adjust_known_offsets` corrects all eight offset-bearing boxes; `remove_c2pa` in each asset handler is single-copy enforcement, not a countermeasure. |
+| encypher-c2pa BMFF | [encypherai/encypher-c2pa](https://github.com/encypherai/encypher-c2pa) | not read — `gh api repos/...` refused for this repo (see `153-R3`) | `patch_absolute_offsets`, which its own doc comment says *"applies the same adjustment set as c2pa-rs's `adjust_known_offsets`"*, and which documents that `tfra`/`saio` are not emitted by still/progressive assets. **The only non-fork reimplementation found, and it cites its source.** |
+
+🔴 **`153-R3`, a channel asymmetry worth a rule.** `search/code` **reaches** both repositories and
+returns their source fragments; `gh api repos/<owner>/<name>` is **refused** for both ("GitHub access
+to this repository is not enabled for this session"). **This pass could read these projects' CODE and
+could not read their STARS, PUSH DATE or LICENCE FIELD.** Every licence statement above therefore
+rests on a file found in the tree, never on the API's licence field — which is the correct order
+anyway (`149-R1` lineage), but here it was not a choice.
+
+### `153-P6`'s honest shape
+
+| asked | answer | basis |
+|---|---|---|
+| Does an agent **write** a conformant label? | **yes** | `adjust_known_offsets`, read |
+| Does an agent **read** one? | yes, since pass 149 | catalogued |
+| Does an agent **strip** one? | yes, abundantly | `strip_c2pa`, 187 hits, purpose-built tools in the head |
+| Does an agent **decide** whether a label is conformant? | **UNSCORED** | no query on this channel separates it from noise |
+
 ## 2026-12-26 (pass 152) — 🥇🥇🥇 **this KB's own recommended architecture is measured against the rule it was supposed to satisfy, and it fails: two labels where the standard allows one**
 
 **Headline.** Passes 148–150 built, validated and published a **post-packager sidecar** signer. Pass

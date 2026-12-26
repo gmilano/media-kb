@@ -13326,3 +13326,45 @@ row** (`145-R2`). One roundup records that Dify ships under *"a modified license
 with additional conditions"* — **the same licence family as ZJT above, and the same trap this pass's
 own rider screen fell into.** A roundup can name the pattern and still cannot be used as evidence of
 it.
+
+## Pass 153 (2026-12-26) — the propagator tier, measured by BUILDING it: 🥇🥇🥇 **the conformant in-place ISOBMFF writer exists, is permissive, and has been in this table for four passes**
+
+`153-P9` predicted no permissive implementation merges a label into an existing ISOBMFF box tree.
+**Refuted by the repository this KB has been reading since pass 149.**
+
+| agent / library | repo | licence | ★ | role on the single-copy plane |
+|---|---|---|---|---|
+| c2pa-rs BMFF asset handler | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 — `LICENSE-MIT` and `LICENSE-APACHE` both confirmed present this pass via `search/code` | not readable this pass (`153-R3`) | **The only origin of a conformant in-place ISOBMFF provenance write.** `adjust_known_offsets` in `sdk/src/asset_handlers/bmff_io.rs` corrects **all eight** offset-bearing boxes — `iloc`, `stco`, `co64`, `mfro`, `saio`, `sidx`, `tdhd`, `tfra` — against content added or removed. |
+| encypher-c2pa BMFF formats | [encypherai/encypher-c2pa](https://github.com/encypherai/encypher-c2pa) | **not read — API refused, see `153-R3`. Do not treat as permissive until a licence file is read.** | not readable | `patch_absolute_offsets` in `crates/encypher-c2pa/src/c2pa-formats/bmff.rs`. Its own doc comment: *"applies the same adjustment set as c2pa-rs's `adjust_known_offsets`"*, and it records that `tfra`/`saio` are not emitted by the still/progressive assets it targets. **The only non-fork reimplementation found — and it names its source.** |
+
+**Both rows carry a licence statement derived from a FILE, never from the API's licence field** — not
+by method but by necessity: `gh api repos/...` is refused for both while `search/code` reaches their
+source. That asymmetry is `153-R3`.
+
+### 🔴 `153-P6` — PROBED AND UNSCORED, which is not the same as zero
+
+For the sixth pass this KB asked whether any agent **decides** conformance rather than writing,
+reading, detecting or stripping. **The question is not scorable on the channel available.** Every
+query that would separate a deciding agent from code that merely mentions provenance and policy
+returned noise-dominated totals — `"provenance" "policy" "agent" validate mp4` = **38,203** — and
+`152-R3` forbids publishing a `search/code` total as a count. Entered as **UNSCORED**, honouring
+`151-R9` a second consecutive pass.
+
+What is true as a fact about this table: **Tier 1 gains no deciding agent this pass, a fifth
+consecutive pass.** That is a statement about this KB's contents and not about the world, and it is
+written that way deliberately.
+
+| capability | present on this plane? | basis |
+|---|---|---|
+| **write** a conformant label | ✅ yes | `adjust_known_offsets`, source read |
+| **read** one | ✅ yes, since pass 149 | catalogued |
+| **strip** one | ✅ abundantly | `strip_c2pa` = 187, purpose-built tools in the readable head |
+| **decide** whether one is conformant | ⬜ **UNSCORED** | no query on this channel separates it from noise |
+
+### 🥇 `153-R5` — a removal verb is not a countermeasure signal
+
+`remove_c2pa` returns **128** hits whose readable head is **c2pa-rs's own asset handlers**
+(`png_io.rs`, `mp4_io.rs`, `flac_io.rs`, `zip_io.rs`, `pdf_io.rs`). Inside c2pa-rs, removal **is**
+clause 6.1 c) compliance — remove the existing manifest before writing the new one, so that exactly
+one copy is retained. **A census that counts removal verbs as stripping scores the most conformant
+implementation on Earth as a stripper.** Added to the unusable-token list.

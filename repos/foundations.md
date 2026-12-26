@@ -14361,3 +14361,57 @@ re-probed this pass.
 ### 🔴 Gap carried: `141-G3`, THIRTEENTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+## Pass 153 (2026-12-26) — the substrate under the box tree: **eight offset-bearing boxes, one origin, and a corpus too easy to tell the difference**
+
+The foundation question on this plane is not "which library writes a label" but "which library knows
+what a label's own bytes invalidate". Measured by reading source through `search/code`, which is the
+only channel that reaches these repositories this pass (`153-R3`).
+
+### The adjustment set, verbatim
+
+`contentauth/c2pa-rs`, `sdk/src/asset_handlers/bmff_io.rs`:
+
+> `` // `iloc`, `stco`, `co64`, `mfro`, `saio`, `sidx`, `tdhd`, and `tfra` elements contain absolute file offsets so they need to be adjusted based on whether content was added or removed. ``
+> ```rust
+> fn adjust_known_offsets<W: Write + ReadSeek + ?Sized>(
+>     mut output: &mut W,
+>     bmff_tree: &Arena<BoxInfo>,
+>     bmff_path_map: &HashMap<String, Vec<Token>>,
+> ```
+
+| box | what it points at | emitted by |
+|---|---|---|
+| `stco` | 32-bit absolute chunk offsets into `mdat` | every progressive MP4 |
+| `co64` | 64-bit ditto, for files past 4 GiB | large MP4 |
+| `iloc` | item base + extent offsets | **HEIF / AVIF** (still-image profile) |
+| `sidx` | segment index byte ranges | **DASH / CMAF** |
+| `tfra` | fragment random-access offsets | seekable fragmented MP4 |
+| `mfro` | `mfra` box size, at the file tail | ditto |
+| `saio` | sample auxiliary info offsets | **encrypted (CENC)** content |
+| `tdhd` | track fragment decode offsets | fragmented MP4 |
+
+**Foundational consequence, and it is a procurement fact, not a preference:** any provenance
+component that inserts bytes into an ISOBMFF file must either implement this entire set or declare
+which profiles it refuses. **This pass's own implementation handles two of the eight and refuses the
+still-image profile explicitly** — which is the correct shape for an honest component, and is not the
+same as covering the format.
+
+### 🔴 `153-G1` — the corpus cannot test the claim, and the reason is the tool census
+
+All four MP4s generated locally this pass contain **only `stco`**, fragmented ones included.
+`sidx` was suppressed, and `tfra`/`mfro` are written by tools that are **all absent for the fifth
+consecutive pass**: `MP4Box`, `mp4fragment`, `shaka-packager`, Bento4, `gpac`. **`149-R1` acquires a
+consequence instead of a count: the missing tools are precisely the ones needed to build the corpus
+that would falsify a 2/8 implementation.** Any later pass claiming CMAF or DASH coverage must install
+one of them first; this pass does not claim it.
+
+### What was verified, and how
+
+* `LICENSE-MIT` **and** `LICENSE-APACHE` both confirmed present in `contentauth/c2pa-rs` by
+  `search/code` with `filename:` qualifiers — **1 hit each**. Dual MIT OR Apache-2.0 stands.
+* `encypherai/encypher-c2pa`'s licence is **NOT read**. `gh api repos/...` is refused for it.
+  **It is listed as a finding and explicitly not as a permissive dependency.**
+* `curl -sI` remains unusable as a verifier — **403 for everything, fifteenth consecutive pass**.
+  URL verification this pass is by successful `search/code` resolution of `repo:<owner>/<name>`
+  qualifiers, which is a weaker claim than reachability and is stated as such.

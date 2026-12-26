@@ -7814,3 +7814,62 @@ ISOBMFF box-surgery library the propagator step needs in the container that carr
 ### 🔴 Gap carried: `141-G3`, THIRTEENTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+## Pass 153 (2026-12-26) — the platform question, asked of the pipeline instead of the product: **the § 1512 procurement matrix**
+
+Pass 152's nomination 2 asked for the New York § 1512 exposure of the permissive readers a platform
+actually runs, on the grounds that it *"converts a legal finding into a procurement checklist, which
+is what a client buys."* Built as `compose/code/p153-boxlength/s1512_matrix.py` and run here.
+
+**Why this is the vertical question.** § 1512 bars a platform from degrading provenance data "in
+whole or in part" and — unlike California AB 853 — provides **no technical-feasibility defence**. So
+a platform cannot answer with architecture; it has to answer with its pipeline. And **California
+AB 853's large-online-platform duty is operative 2027-01-01, six days after this pass.**
+
+### The matrix — a resize, the commonest platform transform
+
+| pipeline | PNG default | PNG, preservation requested | JPEG default | JPEG, preservation requested |
+|---|---|---|---|---|
+| **Pillow 13.0.0** | 🔴 destroyed | ✅ survived | 🔴 destroyed | 🔴 destroyed |
+| **ImageMagick `convert`** | 🔴 destroyed | 🔴 **destroyed even when asked** | ✅ survived | ✅ survived |
+| **ffmpeg `scale`** | 🔴 destroyed | 🔴 destroyed | 🔴 destroyed | 🔴 destroyed |
+| sharp (libvips) | ⬜ **NOT PROBED** — module absent | — | — | — |
+
+**`153-P2` HIT (3 of 3 pipelines destroy).** **Second limb HIT and worse than predicted: all three
+destroy even with preservation explicitly requested**, where the prediction asked for one.
+**`153-P2a` HIT: 9 of 12 probed cases destroyed the label at exit 0 with empty stderr.**
+
+**Controls, because an instrument that reports destruction everywhere may simply be blind:** the
+reader finds the label in both labelled sources (positive), reports absent in both unlabelled bases
+(negative), and **3 of 12 cases survived** — so the matrix discriminates.
+
+### 🥇 `153-R6` — "does tool X preserve provenance" HAS NO ANSWER. It has a per-container answer, and the two tools' answers are MIRROR IMAGES.
+
+* **Pillow** preserves PNG when asked and destroys JPEG when asked.
+* **ImageMagick** preserves JPEG in **both** modes — including by **default** — and destroys PNG in
+  both, *including when `-define png:include-chunk=all` explicitly asks for it*.
+
+**A procurement checklist that tests one container per tool gets the wrong answer for the other.**
+The matrix must be filled per (tool × container × mode), and this pass publishes it in that shape
+because any flatter summary is false.
+
+🥇 **And Pillow's one success is not Pillow's.** The PNG label survived only because the harness
+re-attached `im.info` by hand through `PngInfo`. **The library's `.resize()` → `.save()` default
+drops it: the preservation was the APPLICATION's, which means it is exactly the line of code a
+platform's own engineers are responsible for and a vendor questionnaire will never surface.**
+
+### `ffmpeg` on the video layer: 6 of 6, all silent
+
+`153-P1b` HIT, and stronger than predicted. Every profile — `-c copy`, `-c copy -map_metadata 0`,
+`+faststart`, `use_metadata_tags`, a full re-encode, and an explicit `-metadata AIGC=<label>` merge
+attempt — **destroyed the label, at exit 0, with empty stderr, and the output still decoded.**
+**`ffmpeg` is not a remedy on this plane in any invocation this pass could construct**; it is the
+destroyer on both the image and the video layer.
+
+### What a vertical would have to ship
+
+There is **still no platform** that carries this duty, for the ninth pass running. What this pass
+adds is that the gap is narrower and more specific than "no MAM does provenance": the missing
+component is a **container-aware re-attachment step after every transform**, and the matrix above is
+the acceptance test for it. **A two-week assessment that fills this table against a client's real
+pipeline is sellable on 2027-01-01**, and Pattern 441 is that engagement.

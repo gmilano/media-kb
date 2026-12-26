@@ -1,0 +1,6 @@
+# Generated locally by the benches from `ffmpeg lavfi testsrc`. Reproducible:
+# `python3 -I bench.py && python3 -I bench2.py && python3 -I avif_test.py`.
+*.mp4
+*.png
+*.jpg
+*.avif

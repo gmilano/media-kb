@@ -1,0 +1,162 @@
+{
+  "rows": [
+    {
+      "pipeline": "Pillow 13.0.0 resize+save",
+      "container": "png",
+      "preservation_requested": false,
+      "how": "default",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "Pillow 13.0.0 resize+save",
+      "container": "png",
+      "preservation_requested": true,
+      "how": "PngInfo re-attach from im.info",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": true,
+      "DESTROYED_SILENTLY": false,
+      "stderr": ""
+    },
+    {
+      "pipeline": "Pillow 13.0.0 resize+save",
+      "container": "jpg",
+      "preservation_requested": false,
+      "how": "default",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "Pillow 13.0.0 resize+save",
+      "container": "jpg",
+      "preservation_requested": true,
+      "how": "exif= from im.info",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ImageMagick convert -resize",
+      "container": "png",
+      "preservation_requested": false,
+      "how": "default",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ImageMagick convert -resize",
+      "container": "png",
+      "preservation_requested": true,
+      "how": "+profile '!text,*' (keep text)",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ImageMagick convert -resize",
+      "container": "jpg",
+      "preservation_requested": false,
+      "how": "default",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": true,
+      "DESTROYED_SILENTLY": false,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ImageMagick convert -resize",
+      "container": "jpg",
+      "preservation_requested": true,
+      "how": "-profile preserve via -define",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": true,
+      "DESTROYED_SILENTLY": false,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ffmpeg scale",
+      "container": "png",
+      "preservation_requested": false,
+      "how": "default",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ffmpeg scale",
+      "container": "png",
+      "preservation_requested": true,
+      "how": "-map_metadata 0",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ffmpeg scale",
+      "container": "jpg",
+      "preservation_requested": false,
+      "how": "default",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "ffmpeg scale",
+      "container": "jpg",
+      "preservation_requested": true,
+      "how": "-map_metadata 0",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "label_survived": false,
+      "DESTROYED_SILENTLY": true,
+      "stderr": ""
+    },
+    {
+      "pipeline": "sharp (libvips)",
+      "container": "-",
+      "preservation_requested": null,
+      "how": "NOT PROBED -- module absent in this container",
+      "exit_code": null,
+      "label_survived": null,
+      "DESTROYED_SILENTLY": null,
+      "stderr": "require('sharp') failed: not installed"
+    }
+  ],
+  "SUMMARY": {
+    "distinct_pipelines_that_destroy_on_resize": [
+      "ImageMagick convert -resize",
+      "Pillow 13.0.0 resize+save",
+      "ffmpeg scale"
+    ],
+    "count_destroying": 3,
+    "destroy_even_with_preservation_requested": [
+      "ImageMagick convert -resize",
+      "Pillow 13.0.0 resize+save",
+      "ffmpeg scale"
+    ],
+    "count_destroying_despite_request": 3,
+    "silent_destructions_exit0_no_stderr": 9,
+    "total_cases": 13
+  }
+}

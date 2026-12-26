@@ -22053,3 +22053,137 @@ of this KB's own rows — before it is trusted:
    status, there is no guarantee. 4 of 5 `ffmpeg` profiles destroy the label and return 0.
 
 **Any "no" is a finding, and all three were "no" in the reference implementation of this plane.**
+
+## Pattern 440 — The conformant ISOBMFF propagator, corrected (replaces Pattern 437 for video)
+
+**Pattern 437 is wrong for ISOBMFF and this pass proved it by building it.** 437 specified read →
+merge → replace in place with ancestor `size` fixup. That produces a tiling-clean, single-copy,
+correctly-merged file **whose video does not decode**. Pattern 437 stands for **PNG** and is
+**superseded for ISOBMFF** by this pattern.
+
+**Wiring, in order of preference:**
+
+1. **Use `contentauth/c2pa-rs` (MIT OR Apache-2.0) and do not write your own.** Its
+   `adjust_known_offsets` in `sdk/src/asset_handlers/bmff_io.rs` corrects all eight offset-bearing
+   boxes — `iloc`, `stco`, `co64`, `mfro`, `saio`, `sidx`, `tdhd`, `tfra`. **This KB spent a pass
+   building two of the eight.** Its per-handler `remove_c2pa` is the clause 6.1 c) single-copy
+   enforcement, already correct.
+2. **If you must write your own** (e.g. the label is GB 45438 Annex E, not a C2PA manifest, and you
+   do not want the manifest machinery), the minimum correct form is
+   `compose/code/p153-boxlength/armc.py :: iso_write_label_c1` — ancestor `size` fixup **plus**
+   `iso_patch_chunk_offsets`. **It covers `stco`/`co64` only and REFUSES the still-image profile
+   (`ValueError: no moov`); it is not a substitute for item 1 on CMAF, DASH or CENC content.**
+3. **Prefer C3 where you control the muxer.** With `moov` after `mdat` (no `+faststart`), the merge
+   needs **zero** offset arithmetic and decodes byte-identically to baseline.
+
+**Acceptance test — and it is the whole point of the pattern:**
+
+```bash
+# NOT ffprobe. ffprobe returns exit 0 on a file whose box tree overruns its
+# parent by 25 bytes, and on a file whose video is dead.
+ffmpeg -v error -i out.mp4 -f rawvideo -pix_fmt rgb24 - | sha256sum
+# must equal the SAME pipeline run on the pre-label input.
+python3 -I compose/code/p153-boxlength/strict.py   # tiling + offset-in-range
+```
+
+**Three oracles, and only the third one works** (`153-R4`): `ffprobe` passes both broken files; a
+strict tiling checker catches the naive write and **passes arm C**, because arm C is structurally
+valid and semantically dead; **the decoded frame hash catches both.**
+
+## Pattern 441 — The § 1512 / AB 853 pipeline audit (a two-week assessment, sellable now)
+
+**California AB 853's large-online-platform duty is operative 2027-01-01.** New York § 1512 bars
+degrading provenance "in whole or in part" with **no technical-feasibility defence** and **$25,000 per
+violation**. Neither can be answered with architecture; both are answered by what the client's
+pipeline does to a real file.
+
+**Deliverable: the matrix, filled against the client's own stack.** Run
+`compose/code/p153-boxlength/s1512_matrix.py`, which this pass measured as:
+
+| pipeline | PNG default | PNG asked | JPEG default | JPEG asked |
+|---|---|---|---|---|
+| Pillow 13.0.0 | 🔴 | ✅ | 🔴 | 🔴 |
+| ImageMagick `convert` | 🔴 | 🔴 | ✅ | ✅ |
+| ffmpeg `scale` | 🔴 | 🔴 | 🔴 | 🔴 |
+| ffmpeg, video (6 profiles) | — | — | 🔴 **6 of 6** | 🔴 **6 of 6** |
+
+**Wiring:**
+
+1. Enumerate every transform in the client's media path — thumbnailer, transcoder, CDN image
+   resizer, upload normaliser. **The resizer is the one people forget and it is the one that fires.**
+2. For each, run the matrix **per (tool × container × mode)**. `153-R6`: Pillow and ImageMagick give
+   **mirror-image** answers, so one container per tool is a wrong answer for the other.
+3. **Record exit codes.** 9 of 12 cases destroyed the label at **exit 0 with empty stderr** — the
+   client's monitoring will show nothing.
+4. Remedy: a **container-aware re-attachment step after every transform**, built on Pattern 440
+   item 1. Not "preserve metadata" flags — ImageMagick destroys PNG text chunks **even when
+   `png:include-chunk=all` asks it not to**.
+5. **Report the application boundary.** Pillow's one PNG success came from the harness re-attaching
+   `im.info` through `PngInfo` **by hand**; the library default drops it. **The client's own code owns
+   that line, and no vendor questionnaire surfaces it.**
+
+**Controls are part of the deliverable**, because a matrix that reports destruction everywhere may
+simply be blind: positive control (reader finds the label in the labelled source), negative control
+(reports absent in the unlabelled base), and at least one surviving case.
+
+## Pattern 442 — The dual-jurisdiction label for a client shipping to China and Japan
+
+Pattern 439 built a superset label for New York **and** China, both of which name a technical schema.
+**Japan names none** — Law No. 58 of Reiwa 8, effective 2027-03-01, requires a **visible** mark on
+AI-generated images and video used in campaigning (reported as 「AI作成」, illustrations and animation
+excluded) plus an **annual public report** on anti-disinformation measures, with no metadata
+standard anywhere in it (`令和八年法律第五十八号` + `C2PA` = 0).
+
+**These are not one product and a vendor selling "AI labelling" as one thing will fail one of them.**
+
+**Wiring:**
+
+1. **Envelope limb (China):** GB 45438 Annex E implicit label, five mandatory elements of clause
+   6.1 a), **exactly one retained copy** per clause 6.1 c), written with Pattern 440.
+2. **Pixel limb (Japan):** a visible overlay burned into the rendered output, applied **after** the
+   envelope so the envelope describes the delivered frame. **Note the conflict:** burning an overlay
+   is a transform, and by this pass's matrix a transform destroys the envelope — **so the overlay
+   must be composited by a step that re-attaches, i.e. Pattern 441 item 4 is a dependency of this
+   pattern, not an optional hardening.**
+3. **Ledger limb (Japan):** every labelling decision logged with timestamp, asset id, election
+   period and the measure applied — because the annual public report is generated **from logs**, and
+   none of the container engineering in this KB produces it. **This limb is unbuilt and is
+   nomination 4 for pass 154.**
+4. **Routing:** jurisdiction is decided at publish time, not at generation time. The envelope is
+   always written; the overlay and the ledger entry fire on the Japan route.
+
+**Known gap, stated:** Article 27-2's operative text was **not read** this pass (`153-G3`) — only its
+article-level delta. **Which limb 27-2 actually imposes is unverified**, and this pattern assumes the
+platform-act limb carries the report and the election-act limb carries the mark. **Verify before
+quoting it to a client.**
+
+## Pattern 443 — Finding a statute when its name is noise
+
+A method pattern, promoted because it closed a **six-pass** gap in one probe and is not
+media-specific.
+
+**The problem:** a statute's *name* is the worst possible search key. `公職選挙法` returns **11,712**
+hits and **zero** normative texts. This fleet has read that result as "the text is unreachable" for
+passes on end.
+
+**The method, in order:**
+
+1. **Search the promulgation number in the gazette's own orthography.** `令和八年法律第五十八号` →
+   **9 hits**, every readable one on topic. **`153-R1`: the identifier channel fails on the identifier
+   people SAY and works on the identifier the GAZETTE ASSIGNS.**
+2. **Derive the e-Gov law id** and search that: `508AC1000000058` (Reiwa 8 → `508`, Act → `AC`,
+   No. 58 → `...058`). For the amended law, `413AC0000000137`.
+3. **Look for a law-DIFF dataset, not only a mirror.** `wharfe/lex-diff` carries
+   `413AC0000000137_2027-02-28_2027-03-01.json` — article-level deltas between enforcement dates,
+   which answers *which articles change and when* without reading the statute twice. **A fourth
+   channel type beyond official host, statute mirror, and repo mirror.**
+4. **Cross-check against the statute-book mirrors**: `Kohei-Wada/houritsu`, `DaisukeHori/japan-law`,
+   `MT472562/japanese-laws`, `39la/gitlaw-jp`, `team-mirai/jp-law-lean`.
+5. **Screen for era collisions.** `表示しなければならない` + `人工知能` returned four hits, **three of
+   them a 1947 Imperial Order** (`322IO0000000165`). A normative *formula* matches every era of the
+   statute book at once; the promulgation number matches one act.
+
+**Generalisation for non-Japanese jurisdictions:** the transferable step is (1) — find the
+publication identifier the official gazette assigns, in the language and script it assigns it in, and
+search that instead of the popular name. **eur-lex, unresolved for 45 passes, has exactly such an
+identifier (CELEX), and this KB has never tried it as a `search/code` key.**

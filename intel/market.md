@@ -31733,3 +31733,166 @@ selling a duty that does not exist; selling performer-consent evidence is sellin
    An engagement sold there on "AI labelling" will again miss what is enforceable.
 6. **Nomination for pass 153 arises here, in gap `152-G1`:** arm C exists on PNG and nowhere else,
    and the container that matters is the one that needs a box length rewritten.
+
+## Opportunities by region — pass 153 (2026-12-26): the BOX-LENGTH plane, **the first plane where the binding instrument's operative date is six days away and this KB can show, in bytes, that the common toolchain breaches it**
+
+Four dated instruments, three of them new. `153-P5` HIT. Scored against what was built and run this
+pass, not against what was read about.
+
+### North America
+
+🥇 **California AB 853 (Chapter 674, Statutes of 2025) is operative for large online platforms on
+2027-01-01 — six days after this pass.** The duty: detect and retain provenance data, let users
+inspect it, disclose whether provenance data is available, and name the AI system or capture device
+connected to the file. "Large online platform" is defined by a **two-million-monthly-user** threshold
+over the preceding twelve months, and the class expressly includes social media, content-sharing,
+messaging, advertising networks and standalone search. **Capture-device manufacturers follow on
+2028-01-01** — a latent-disclosure option, a default-app option, a clear indicator when provenance is
+applied, and hardware-backed capture exposed to third-party apps.
+
+Against that date, this pass's measured matrix is the commercial asset: **three of three permissive
+image pipelines destroy a provenance label on a resize, all three destroy it even when preservation
+is explicitly requested, and nine of twelve cases do it at exit 0 with empty stderr.** New York
+§ 1512 remains the harder instrument — no feasibility defence, $25,000 per violation — and AB 853 is
+the one with the near date and the user-inspection duty, which is a *product* requirement, not just a
+pipeline one.
+
+**Opportunity.** A **provenance conformance audit** priced against 2027-01-01, whose deliverable is
+the per-(tool × container × mode) table this pass published, filled against the client's real
+pipeline. The audit is cheap to run, the finding is reproducible, and the remedy — a container-aware
+re-attachment step after every transform — is a fortnight of engineering. **The differentiator is
+that the gap is demonstrated in bytes rather than asserted from a questionnaire.**
+
+### EMEA
+
+The Commission published its **Article 50 Guidelines on 2026-07-20**, against the **Code of Practice
+on Transparency of AI-generated Content of 2026-06-10**. Article 50(2)'s machine-readable marking
+duty applies from 2026-08-02, with the AI Omnibus provisional agreement extending systems already on
+the market to **2026-12-02** — now expired. Media service providers under EMFA Article 2(2) may rely
+on existing editorial review for the Article 50(4) public-interest text exception.
+
+🥇 **The region's own industry is lobbying against the labelling it is subject to.** The EBU and a
+coalition of private broadcasters wrote to the Commission in **June 2026** asking it to narrow the
+deepfake definition, warning of *"systematic over-labelling of trusted media content."* **EMEA is the
+only region in this KB where the incumbent broadcasters are arguing that more provenance labelling
+reduces trust rather than increasing it.**
+
+**Opportunity.** The Article 50(4) editorial-responsibility exception is a **process** carve-out, not
+a technical one: it rewards a documented human review trail. That is a workflow engagement — provenance
+capture plus an auditable editorial decision log — and it is the one region where the deliverable is
+defensibility of a *process* rather than conformance of a *byte*.
+
+### APAC
+
+🥇🥇🥇 **The Japan gap closes on the SIXTH pass, with structured primary-grade data.**
+
+* **Law ID `508AC1000000058`** = 令和八年法律第五十八号 (Reiwa 8, Law No. 58).
+* 公職選挙法及び特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律の一部を改正する法律 — an Act partially amending **both** the Public Offices Election Act **and** the Information Distribution Platform Act.
+* **Promulgated 2026-07-17.** Amends `413AC0000000137` (情報流通プラットフォーム対処法).
+* **Effective 2027-03-01**, with article-level deltas: 新設 **1** (Article **27-2**), 改正 **5**
+  (Articles 1, 4, 20, 27, 28), 削除 **0** — in time for the April 2027 unified local elections.
+* Platform duties: measures against election-related disinformation, an **annual public report** on
+  those measures, and labelling of AI-generated images and video used in campaigning. Reporting
+  indicates the label reads **「AI作成」** and that illustrations and animation are excluded.
+  **No new criminal penalties attach to the platform duties**; existing Art. 235-2 continues to bind
+  candidates.
+
+**It names no metadata standard** — `令和八年法律第五十八号` + `C2PA` = **0**, `508AC1000000058` +
+`メタデータ` = **0** — and it is tied to an **election period**. China's GB 45438 remains the only
+APAC instrument that reaches the byte, and it is now joined by a neighbour that regulates the same
+content with **no technical schema at all**.
+
+**Opportunity.** Japan's duty is **reporting-shaped, not metadata-shaped**: the annual public report
+is the deliverable, and the label is a visible overlay rather than an envelope. **A client shipping
+to both China and Japan needs one pipeline that writes GB 45438's implicit label and a second,
+entirely separate, that renders a visible mark and logs it for the annual report.** Those are not the
+same product, and a vendor selling "AI labelling" as one thing will fail one of them.
+
+### LATAM
+
+Mexico's **2026-03-10** dual-system initiative amends the Ley en Materia de Telecomunicaciones y
+Radiodifusión with **etiquetado implícito** (signals embedded in the content) and **etiquetado
+explícito** (visible to the public), and defines *deepfake* as *contenido ultrafalsificado*. The
+companion Senate initiative (Zapata Bello / Colosio Riojas) reaches *metadatos, marcas de agua
+digitales y estándares de procedencia*. A presidential initiative of **2026-03-04** would make radio
+and TV concessionaires and digital platforms responsible for labelling AI-modified content,
+especially during electoral processes; committee discussion opened **2026-03-05**. Later items
+continue through the year: an October 2026 proposal adding an **artículo 220 Bis** on mandatory
+labelling in advertising, and a September 2026 initiative on digital audience rights. **None is
+dictaminated.**
+
+🥇 **`153-P4` HIT: the metadata limb names the GENUS and never a SPECIES.** It says *provenance
+standards*; it does not say C2PA, GB 45438, or any body. **This is the exact mirror image of New York
+§ 1510(1), which names C2PA and the Coalition for Content Provenance and Authenticity by name** —
+and the two instruments bracket the design space a global client must satisfy.
+
+Newer and genuinely fresh: **Argentina's deepfake bill 3395-D-2026, filed 2026-12-01** (Paulón),
+regulating abusive AI uses and deepfakes — three weeks old at this pass.
+
+**Opportunity.** LATAM is where the **implicit/explicit split is written into the statute's own
+vocabulary**, which is a gift: the region's drafting matches the two-layer architecture a conformant
+pipeline already has. **An engagement here can be sold against the statute's own words**, and because
+nothing is dictaminated, the work is standards-setting rather than compliance — the cheaper and more
+durable side of the same engagement.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`153-G1` — the corpus cannot falsify the claim.** All four locally generated MP4s contain only
+  `stco`; `tfra`, `mfro`, `sidx`, `iloc`, `saio`, `tdhd` were untestable because `MP4Box`,
+  `mp4fragment`, `shaka-packager`, Bento4 and `gpac` are **all absent, fifth consecutive pass**.
+  **This pass cannot distinguish a 2/8 propagator from an 8/8 one**, and does not claim CMAF or DASH
+  coverage. Query: local tool census.
+* **`153-G2` — `encypherai/encypher-c2pa`'s licence is unread.** `gh api repos/...` refused; the code
+  is readable, the licence file is not. **Not treated as permissive.** (`153-R3`.)
+* **`153-G3` — Article 27-2's operative text was not read**, only its article-level delta from a
+  third-party law-diff dataset. The *existence*, *number* and *dates* are structured data; the
+  *wording* is not. Query: `"第二十七条の二" "情報流通"` = 2 hits, neither the operative text.
+* **`153-G4` — Mexico's PDF was not fetched.** `sil.gobernacion.gob.mx` resolved as a URL this pass
+  but was not retrieved; the finding rests on secondary reporting. **Probed-and-unfetched, not
+  unprobed** (`151-R9`).
+* **`153-G5` — `153-P6` is UNSCORED, not zero.** No query on this channel separates a deciding agent
+  from code mentioning provenance and policy. Query: `"provenance" "policy" "agent" validate mp4` =
+  38,203, refused as a count under `152-R3`.
+* **`153-G6` — India, Korea, Brazil and Vietnam were NOT PROBED this pass.** The regional budget went
+  to closing Japan after six passes. Brazil's **PL 2338/2023** stands at a **February 2027** floor
+  vote (**13 passes**); India's gazette hosts remain 403 (`146-G3`); **Vietnam has still never been
+  probed at all**, now for a second consecutive pass. **eur-lex: 45th pass.**
+
+## Pass 153 (2026-12-26) — cross-region reading: **the two instruments that bracket the design space are a statute that names the standard and a statute that names the genus**
+
+1. **The operative dates now cluster inside ninety days, and they do not ask for the same artefact.**
+   California AB 853's platform duty lands **2027-01-01**; Japan's Law No. 58 lands **2027-03-01**;
+   Brazil's PL 2338 reaches a floor vote in **February 2027**. A client shipping to all three in Q1
+   needs a *byte* (California: retained, inspectable provenance data), a *report* (Japan: an annual
+   public account of anti-disinformation measures), and a *watching brief* (Brazil). **One pipeline
+   cannot be all three, and the KB's prior framing — "provenance compliance" as a single capability —
+   does not survive these three dates sitting together.**
+
+2. 🥇 **The naming axis is the real taxonomy, and it runs across regions rather than within them.**
+   New York § 1510(1) names **C2PA and the Coalition** by name. China's GB 45438 names a **clause-level
+   schema** with five mandatory elements. Mexico names the **genus** — *estándares de procedencia* —
+   and no species. Japan names **nothing technical at all**. **Ranked by how much of the engineering
+   the statute decides for you, the order is China > New York > Mexico > Japan**, and it cuts straight
+   across the four regions. **A regional account of this plane is the wrong cut; the naming axis is
+   the right one.**
+
+3. **EMEA is the only region arguing that less labelling preserves more trust.** Everywhere else the
+   political pressure runs toward more labelling; in EMEA the incumbent broadcasters asked the
+   Commission in June 2026 to narrow the deepfake definition against *"systematic over-labelling of
+   trusted media content."* **That is not foot-dragging — it is a substantive claim that a label
+   applied to everything carries no information**, and it is the one regional position that bears
+   directly on product design rather than on compliance cost.
+
+4. **LATAM's statutory vocabulary matches the architecture better than anyone else's.** The
+   *implícito* / *explícito* split is the two-layer design a conformant pipeline already implements.
+   **Nothing is dictaminated, so the opportunity is to shape rather than to comply** — and this is the
+   second consecutive pass in which LATAM's contribution is conceptual rather than remedial, which
+   continues to invert this fleet's default assumption about the region.
+
+5. **Nomination for pass 154 arising from the cross-region reading:** the three Q1-2027 dates demand
+   **three different artefacts**, and this KB has engineering for exactly one of them. **Build the
+   artefact for the duty nobody has built for: Japan's annual public report.** It is the only one of
+   the three where the deliverable is a *document generated from logs* rather than a byte in a
+   container, and it is therefore the only one where this KB's four passes of container engineering
+   are of no help at all — which is precisely why it is worth measuring whether anything open source
+   addresses it.

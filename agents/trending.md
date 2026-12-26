@@ -9,6 +9,78 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 157) — 🥇🥇🥇 **the first real Article 28 report this KB has ever read fails its validator 26 times, every failure is "a required matter is missing", and the gap is written in the report's own words**
+
+Pass 156 proved the duty is enforced and read none of the enforced documents. **Three were recovered
+this pass** — not from the regulator, whose copies are unreachable in all three channels, but
+vendored as PDFs inside a third-party harvesting repository. `G66-7` is discharged at **46 passes**.
+Instrument: `compose/code/p157-enforced-document/`.
+
+**The document.** *Japan Information Platform Act YouTube Transparency Report (26 Jul 2025 – 31 Mar
+2026)*, Google LLC, published May 2026. 406,956 B, 15 pp,
+sha256 `13b37a08eaab3fe4b6af39d593a4ed777f92da249b43f53229167dc3c939b10b`. Extracted with
+`pdftotext -layout` — **`157-P7` HIT, and `149-R1` inverted a third time**: the tool was installed
+for seven passes before anything was fed to it, and pass 156 had it installed with nothing to read.
+
+**The result, with a control.** `validate.py` on the report as published: **26 failures, all C3 —
+`exit 1`.** The same adapter against the same schema with absences filled: **0 failures, `exit 0`.**
+The 26 belong to the **document**, not the instrument.
+
+| what the report cites | what it then supplies |
+|---|---|
+| Art. 28 (i)+(ii) — user applications | 2,450 requests by reason ✅, and 289 removals by reason ✅ |
+| Art. 28 (iii) — notifications | prose; zero notifications withheld ✅ |
+| **Art. 28 (iv) — public authority + court orders** | 🔴 **no figures at all** — see below |
+| Art. 28 (iv) — policy removals / suspensions | 162,390 and 152,103 by reason ✅ |
+| Art. 28 (iv) — AI-assisted volumes, AI appeals | 🔴 **silent**; a global VVR band of 0.11–0.15 % instead |
+| Art. 28 (v)+(vi) — self-assessment | prose covering **3 of 7** statutory limbs |
+| 法第二十五条 figures (item 2, 8 leaves) | 🔴 **nothing keyed to Art. 25's structure** |
+
+🥇 **The omission is self-declared.** At p.4 the report cites Article 28 (iv), gives no numbers, and
+says: *"We will continue to collaborate with MIC to provide content moderation data that meets the
+requirements of the Information Platform Act in future iterations of this report."* **The enforced
+defect is legible in the regulated artefact itself** — which is why `156-G1`'s per-company grounds
+did not have to come from the regulator at all. `157-P2`'s falsifier fires from an unexpected
+direction: not a regulatory document naming items, but **the provider naming its own gap**.
+
+🥇🥇 **And one provider covers exactly what the other omits.** Meta's *IDPA Annual Transparency
+Report* (963,876 B, 47 pp) carries **5.3.4 Requests from Public Authorities**, **5.3.5 Court Ordered
+Content Actions**, **6.2 AI-Assisted Actions** and a ten-part **10. Self-Assessment** — the precise
+leaves Google leaves empty. **So the 42-leaf set is achievable, and the omissions are a choice rather
+than an infeasibility.** That is the whole commercial argument on this plane.
+
+**The three reports answer to three different instruments** (`coverage_matrix.py`, measured):
+
+| provision cited | Google | Meta | LY Corp |
+|---|--:|--:|--:|
+| Act art. 28 items (i)–(vi) | **6 of 6** | 1 | **0** |
+| Ordinance art. 18(3)/(5)/(6)/(7) | **0** | **5 of 5** (23 cites of 18(5) alone) | **0** |
+| 第二十八条 / 第28条 anywhere | 0 | 0 | **0** |
+
+Google keys to the **Act**; Meta keys to the **ordinance** — the instrument pass 155 identified as
+the report's real specification, now **independently confirmed by a regulated party's own filing**;
+and **LY Corporation cites neither**, because its Media Transparency Report pre-dates the duty and
+was never built to it. **A regulator comparing these three is comparing documents built to three
+different plans** — which is what the 統一的な公表様式 announced 2026-12-15 exists to end.
+
+**Agents and tooling, re-verified on this plane.** No agent decides anything here — **`151-G1` holds
+a tenth pass**. What exists is extraction and harvesting:
+
+| tool | licence | role this pass |
+|---|---|---|
+| poppler `pdftotext` (`/usr/local/bin/pdftotext`) | GPL-2.0 | the only thing that read the reports; `-layout` is required or the tables collapse |
+| `krmayn/dsa-transparency-data` | 🔴 **NO licence file, 22 spellings** | the corpus: 52 jurisdiction directories, incl. the only Japan Art. 28 archive found |
+| `krmayn/transparency-report-api` | 🔴 **NO licence file, 22 spellings** | full-text search over report narratives |
+| `Gtank0420/kasumigaseki-daily` | 🔴 **NO licence file, 22 spellings** | ministry daily scrape; **closed `156-G3`** |
+
+🔴 **3 of 3 unlicensed.** Pass 156 measured 58.8 % across seventeen mirrors; **on the three
+repositories this pass actually depends on, the rate is 100 %.** Harvest the documents, do not fork
+the harvester — and note the rights stack **inverts `156-R6`**: there the licence was the wrong gate
+because 著作権法 13 freed the material; here the reports are **private companies' publications**,
+ordinarily copyrighted, so `p157-enforced-document` records sha256 and page counts and **vendors not
+one line of their text.**
+
+
 ## 2026-12-26 (pass 156) — 🥇🥇🥇 **the duty this KB has been modelling for nine passes was ENFORCED five months ago, and the grounds are the cheapest check in the validator, not the expensive one**
 
 **`156-P2` predicted that a real Article 28 report would fail on the 区分 partition obligation

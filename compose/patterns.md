@@ -22571,3 +22571,103 @@ cleared public comment on 2026-12-15 and is expected as a 告示 in early Januar
 building to the current ordinance is building to a spec with a known expiry.** (b) Japan mandates
 machine-readability and **still names no serialisation**; a 様式 is a form, not an encoding, so **JSON
 remains a choice, not a requirement.**
+
+## Pattern 454 — Read the filing before writing the checker: build the corpus arm first
+
+**Problem.** Passes 155 and 156 built a 42-leaf schema and a validator with **no real document to run
+them on**, and sealed a prediction about which check would fire. The prediction was wrong, twice —
+pass 156 guessed C4 (区分) and the regulator enforced presence; pass 157 then found the real document
+fails **C3 twenty-six times and C5 not at all**, when C5 (machine-readability) is the limb a PDF most
+obviously violates.
+
+**Recipe.**
+
+1. **Corpus before checker.** `git clone --depth 1 https://github.com/krmayn/dsa-transparency-data`
+   (🔴 no licence file — read, do not fork). `japan-info-platform/raw/` for Article 28, `tiktok/` for
+   the EU harmonised CSVs, `korea-network-act/raw/` for six years of Korean filings.
+2. **Extract with `pdftotext -layout`.** Not plain `pdftotext`: without `-layout` every figure table
+   collapses into prose and the numbers become unrecoverable. (GPL-2.0 — a pipeline tool invoked as a
+   binary, not linked.)
+3. **Transcribe with an explicit ABSENT map**, as `p157-enforced-document/transcribe.py` does. A leaf
+   is written only where the document supplies it, and each omission records **the report's own
+   words**. This is what makes the output quotable to a client.
+4. **Always build the control arm in the same script** (`--control`): the same adapter, the same
+   schema, absences filled with marked placeholders. **Run both.** If the control does not reach zero
+   failures, the failures you are about to attribute to the document are yours.
+5. Only then run the checker.
+
+**Why it is load-bearing.** In pass 157 the control arm caught `157-D1` immediately — two C5 failures
+that came from requirement strings written from memory rather than read from the schema. **Without
+the control, those two would have been published as the real report's defects**, in a KB that already
+lists "an expectation in a test as verified behaviour" (`156-R9`) among its unusable tokens.
+
+## Pattern 455 — Sell the gap the provider already admitted, not the gap you inferred
+
+**Problem.** Pass 156 recorded `156-G1`: the per-company grounds of the 2026-07-24 勧告 are not
+public in anything reachable, so a KB cannot tell a client *which item it failed*.
+
+**Recipe — read the artefact instead of hunting the finding.**
+
+1. `pdftotext -layout` the client's own published report.
+2. `grep -n -i "article 28" report.txt` — every section the provider itself ties to the statute.
+3. For each citation, check whether **figures follow**. Where a section cites the item and supplies
+   prose, you have a self-declared omission. In the YouTube filing it reads, verbatim at p.4:
+   *"We will continue to collaborate with MIC to provide content moderation data that meets the
+   requirements of the Information Platform Act in future iterations of this report."*
+4. Run `validate.py` and quote the C3 list beside the provider's own sentence.
+5. **Show that the leaf is achievable**: Meta's §5.3.4, §5.3.5 and §6.2 cover the exact limbs Google
+   omits. One competitor filing the cell is worth more than any legal argument that it is required.
+
+**Why.** The engagement does not need the regulator's reasoning. **A deficiency the client has
+published about itself is better evidence than a finding you cannot obtain**, and it converts
+`156-G1` from a blocker into the opening slide.
+
+## Pattern 456 — Build to the EU template, re-cut for Japan; never the reverse
+
+**Problem.** Both duties are live for the same global clients, and the instinct is to build the
+Japanese generator first because Japan is where the enforcement is.
+
+**Recipe.**
+
+1. **Target the EU Quantitative Template** (Implementing Regulation 2024-11-04, CSV/XLSX; columns
+   `Applicability, Service, Reporting period, Section, Indicator, Scope, Value, Contextual
+   Information`). It is the **only fixed field set on Earth** for this duty, so the schema is given
+   rather than inferred.
+2. Hold the figures in tidy-long form: `service, period, section, category, metric, unit, value`
+   (the shape `krmayn/dsa-transparency-data`'s builders use).
+3. **Re-cut for Article 28.** Overlap is **13 of 42 leaves (30 %)**, so expect to *add* rather than
+   map: 区分 partitions per sub-item (**19 of 42 leaves carry it, 23 do not** — do not apply it
+   item-wide, that fails a conformant report), and the **自己評価 (item 5) has no EU counterpart at
+   all** and is prose.
+4. Emit JSON **and** the 統一的な公表様式 layout once the 告示 lands (early Jan 2027). Keep them
+   separable: the form fixes **fields and layout, not an encoding** (`156-R7`).
+
+**The trap this avoids.** The EU asks the *harder* question — accuracy, precision and recall as
+decimals with formulas (TikTok: 0.92 / 0.97 / 0.94) — while Japan accepted a **banded global VVR**.
+A generator built Japan-first computes nothing it needs for Brussels; **built EU-first it already
+holds the numbers and owes only the partitioning and the prose.**
+
+## Pattern 457 — Check the channel before believing the zero
+
+**Problem.** Pass 157 found two zeros that were not zeros. `gh api repos/{owner}/{repo}/contents/...`
+refused **every** file in all three repositories this pass depended on (`148-R4`, sixth reproduction),
+and two consecutive passes recorded **India** as empty while G.S.R. 120(E) had been in force since
+2026-02-20.
+
+**Recipe, in cost order.**
+
+1. **`search/code` finds; `contents` refuses; `git clone --depth 1` behaves like search.** The
+   discriminant is the **API surface**, not the repository: search is organisation-wide, contents is
+   attachment-scoped. If `search/code` returned a path, **clone the repo** — do not conclude it is
+   unreachable.
+2. **Never probe with a bare number.** `"001106451"`, the ministry's own document id, returned
+   **1,422 hits and none of them the document** (`157-D3`). Use a provision regex.
+3. **Attribute every refusal to a layer** before writing it down: resolver (**NXDOMAIN**), proxy
+   (**`connect_rejected`/403 — "this session's network settings don't allow this host"**), fetch tool
+   (**ENOTFOUND**), or genuine absence. For `www.soumu.go.jp` all three fired and **none is the
+   origin refusing.**
+4. **Run a positive control in the same batch.** A malformed qualifier and an empty corpus look
+   identical.
+
+**Why.** Three of this KB's nine open gaps were channel artefacts, not findings. **Before reading a
+zero as absence, prove it is a zero.**

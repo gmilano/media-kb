@@ -32442,3 +32442,145 @@ and California's posture, and a different product: a *presence and escalation* o
    constant offset** (11, 2 and 5 hits across three queries), and one excluded total moved
    **344 → 345 within this pass** with nothing published in between. **A `search/code` total is
    neither a count (`152-R3`) nor a constant (`156-D4`) nor reproducible inside one session.**
+
+## Opportunities by region — pass 157 (2026-12-26): the FILING plane, **the first plane in this KB where a real regulated artefact was read, where one region enforces the duty, one harmonises it, one has struck it down and one has only bills**
+
+The four regions do not differ in degree on this plane. **They differ in direction.** Japan has
+punished five providers for a deficient report; the EU has fixed a machine-readable template and
+collected a full cycle against it; the United States has had the equivalent reporting provisions
+**permanently enjoined on First Amendment grounds**; LATAM has bills and a convergent instrument that
+is a *person*. A single global platform client faces all four at once.
+
+### North America
+
+🔴 **The only region on this plane moving backwards, and this pass is the first to record it.**
+California **AB 587**'s content-category reporting provisions are **permanently enjoined**: the Ninth
+Circuit held they likely compel non-commercial speech and fail strict scrutiny, and after a stipulated
+settlement a federal court entered **final judgment on 2025-03-04** permanently enjoining
+**Bus. & Prof. Code § 22677(a)(3), (a)(4)(A) and (a)(5)**. What survives is terms-of-service posting
+and twice-yearly reporting of *changes*; **the detailed moderation-data requirements are gone.**
+
+* **Commercially this is the inverse of the Japanese opportunity and must be sold as such.** In Tokyo
+  the deliverable is *a more complete report*. In Sacramento, building a client a richer moderation-data
+  report creates **discoverable material against a duty a court has already removed**. The North
+  American engagement on this plane is **scoping and restraint**, not generation.
+* **Four of the five providers sanctioned in Japan are North American** — Google LLC, X Corp., Meta
+  Platforms — so the *buyer* is here even though the *duty* is not. **A US platform's compliance team
+  is simultaneously defending against AB 587 at home and under-filing in Tokyo**, and the second fact
+  is the one with an enforcement record attached.
+* **Carriage-layer instruments unchanged and restated as still the enforceable US material:**
+  California **AB 853** (operative 2026-01-01, with its technical-feasibility defence) and **NY
+  § 1512** (no-degradation, **no** such defence). Neither is a reporting duty.
+* 🔴 **Gap `157-G1`** — the New York side of the transparency-*reporting* question returned nothing in
+  this pass's searches. Recorded as **probed and empty**, not as absent.
+
+### EMEA
+
+🥇🥇🥇 **The region that already solved the problem the other three are arguing about, and this pass
+corrects this KB's own record to say so.** The **Commission Implementing Regulation adopted
+2024-11-04** fixes a **Quantitative Template** and a **Qualitative Template**, issued as **CSV and
+XLSX**; data collection began **2025-07-01**; the **first harmonised reports were published February
+2026**; VLOPs and VLOSEs file twice a year, other providers at least annually.
+
+* **A real filing was measured, not just the regulation.** TikTok's Jan–Jun 2026 DSA report is eleven
+  numbered CSVs with fixed columns `Applicability, Service, Reporting period, Section, Indicator,
+  Scope, Value, Contextual Information`, `Scope` carrying the per-member-state code.
+* 🥇 **The EU asks the hardest version of the automated-moderation question and gets numbers:**
+  Accuracy **0.92**, Precision **0.97**, Recall **0.94**, each with the provider's own formula in the
+  adjacent column, plus **2,821,636** measures solely by automated means against **478,710** not, for
+  a single member state. Independent industry analysis of the DSA Transparency Database puts
+  automated detection at **~97 %** of potentially-violating content detections across major platforms.
+* **Opportunity: EMEA is where the reusable asset gets built.** A generator written to the EU
+  quantitative template is the only one with a *fixed* target, and pass 155 measured the Japan overlap
+  at **13 of 42 leaves**. Build here, adapt outward — **`155-R5` still applies: infrastructure
+  fitness is not schema fitness**, and the Commission's own software is GPL-2.0 while its *data* is
+  CC BY 4.0.
+* 🔴 **Gap:** no 2026 implementing act was found; everything above rests on the 2024 instrument and
+  its first cycle. Sources disagree on the exact collection start, so **Annexes I and II should be
+  read before any client commitment.**
+
+### APAC
+
+🥇🥇🥇 **The region with the enforcement, the documents and — this pass — the correction.** Japan
+remains the only jurisdiction on Earth to have punished a provider over a transparency *report*
+(勧告 to five providers, 2026-07-24, under 法第30条第1項, grounds
+**公表すべき事項の全部又は一部が欠けていた**). **All three real Article 28 reports read this pass are
+APAC filings**, and `validate.py` fails the Google one **26 times, every failure a missing required
+matter**.
+
+* 🥇 **India: `157-P5` REFUTED and `156-G4` CLOSED after two passes of probed-and-empty.** The IT
+  Rules amendment **G.S.R. 120(E)** was notified **2026-02-10** and has been **in force since
+  2026-02-20**: mandatory labelling of *synthetically generated information* (AI-made or AI-altered
+  audio, image and video; routine editing, good-faith documents and accessibility excluded; **AI text
+  not covered**), medium-specific disclosure, permanent metadata or a unique identifier where
+  feasible, and the flagged-content takedown window cut **36 h → 3 h**. **Two consecutive passes
+  recorded India as empty while the instrument was already in force — the defect was in the probe, not
+  in India.**
+* **Japan's roster is the addressable list:** thirteen designated providers, **three have ever filed
+  statistics**, TikTok and X file qualitative material only, and a **seventh statutory item** arrives
+  **2027-03-01**, days before the April unified local elections.
+* **Korea is a measurable precedent nobody cites:** 18 Network Act filings from Naver, Kakao and
+  Google covering **2020–2025** sit in the same corpus — **six years of a comparable East Asian
+  reporting duty**, available for benchmarking a Japanese client.
+* 🔴 **Gap `157-G2`** — Australia's `au-esafety` directory exists in the corpus and was **not opened**
+  this pass. Recorded as **not probed**, which is not the same entry as probed-and-empty (`151-R9`).
+
+### LATAM
+
+🟡 **`157-P4` HIT on both limbs: still bills, and the convergent instrument is a person — but it
+arrives through tax law at least as often as through content law.** Chile's **boletín 17795-19** was
+approved ***en general* only, 128-2-5, on 2026-07-22**, still in first constitutional stage: AI-content
+labelling, a **72-hour** takedown, a **local legal representative**, fines reported up to ~CLP 716 M,
+private messaging excluded. **It is not law.**
+
+* **The local-representative requirement is confirmed in at least four of the region's instruments**,
+  which is the sealed threshold and then some: Chile's deepfake bill; a **second** Chilean bill
+  (Cicardini) requiring domicile, a local representative and public registration for platforms over
+  **200,000 MAU or 5,000 UTM** in revenue, with **joint and several liability**; Argentina's
+  **1000-D-2026** (legal domicile, local representative, submission to Argentine jurisdiction, with
+  non-compliance barring commercial activity) plus a parallel Castagneto bill; and **Mexico** and
+  **Colombia**, where the obligation already bites as a **fiscal** representative before the SAT and
+  for Colombian periodic filings.
+* 🥇 **The refinement this pass adds:** the region's convergent instrument is **enforcement
+  attachment, not disclosure** — somebody local to serve and to hold liable. Several of these bills
+  cite **Brazil's temporary blocking of X over its legal representation** as the precedent. **LATAM
+  is not building a reporting duty; it is building a way to reach a foreign platform at all.** Sell
+  *presence and liability structure* here, not report generation.
+* 🔴 **Gap:** no Brazilian 2026 instrument on local representation was located, and **PL 2338/2023's
+  floor vote stands deferred to February 2027 — `142-G7` at 17 passes.** Brazil remains the region's
+  only in-force synthetic-media case.
+
+## Pass 157 (2026-12-26) — cross-region reading: **the duty is hardest to satisfy where it is softest to specify, and the only region with a machine-readable template is the one nobody has been punished in**
+
+Four regions, one duty, and the ordering by *stringency of specification* is the exact reverse of the
+ordering by *enforcement*.
+
+| | specification | enforcement | direction of travel |
+|---|---|---|---|
+| **EMEA** | 🥇 CSV/XLSX templates, accuracy as decimals with formulas | no report-duty punishment recorded | harmonised, one cycle complete |
+| **APAC** | prose; a 様式 announced 2026-12-15, **serialisation still unnamed** | 🥇 **five providers 勧告'd** | tightening; +1 item on 2027-03-01 |
+| **North America** | reporting provisions **permanently enjoined** | n/a — the duty was removed | 🔴 **backwards** |
+| **LATAM** | bills only | none in force outside Brazil | building reach, not reporting |
+
+1. 🥇🥇🥇 **The specification that is easiest to file against is the one with a schema, and the
+   jurisdiction that enforced had none.** Japan punished five providers for *missing matters* while
+   providing no template; the template arrives in January 2027, **five months after the enforcement
+   action**. The sequence matters commercially: **clients were penalised under a specification that
+   did not yet have a form, and the form is now coming.** Anyone selling here should be selling the
+   migration onto the 様式, not a bespoke schema that the 告示 will obsolete.
+2. 🥇🥇 **`155-G3` was a finding about Japan that this KB published as a finding about the world.**
+   Two passes carried *no instrument names a serialisation*. The EU named one in **2024**. The claim
+   survives only in its Japanese scope, and the correction is recorded as **`157-R2`**.
+3. 🥇 **The same company answers the same question two ways in the same year.** TikTok files precision
+   and recall as decimals in Brussels and **files no Article 28 statistics at all in Tokyo**; Google
+   files Japanese figures in Tokyo and omits the public-authority and court-order tables while citing
+   the item that requires them. **The constraint is not capability — it is that one regulator defined
+   the cell and the other did not.**
+4. **Regional risk is asymmetric and should be priced that way.** In EMEA the risk is *filing wrong*
+   against a known schema. In APAC it is *filing incompletely* against prose, with a live enforcement
+   record. In North America it is **building a disclosure the courts have already struck down**. In
+   LATAM it is *not having a local representative to serve at all*.
+5. **Nomination for the next pass, stated here because it is a regional claim:** the Korea Network Act
+   filings in the same corpus span **2020–2025**, which is longer than the DSA and the 情プラ法
+   combined. **If a reporting duty converges on a stable shape over time, Korea is the only place on
+   Earth where that can currently be measured.**

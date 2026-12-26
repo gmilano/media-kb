@@ -8027,3 +8027,34 @@ Minister announced on 2026-12-15 — will be a 告示. **The official publicatio
 early January 2027, is free to implement, free to redistribute and free to embed in a product.** The
 only encumbered artefact on this plane remains the Commission's GPL-2.0 platform, which nothing
 requires touching.
+
+## Pass 157 (2026-12-26) — the platform question asked of the FILING, and answered by a regulator's own template rather than by a product
+
+For four passes this file has asked whether a platform exists to run this duty on, and answered no.
+This pass the answer changes shape: **there is no vendor platform, and there is a regulator-issued
+form that does the schema half of one.**
+
+| "platform" | what it actually is | licence / rights | fit |
+|---|---|---|---|
+| **EU Commission harmonised templates** (Implementing Regulation, adopted 2024-11-04) | **Quantitative + Qualitative Templates, CSV and XLSX.** Collection from 2025-07-01; first harmonised reports Feb 2026; VLOPs/VLOSEs twice a year, others annually | the instrument is EU law — free to implement | 🥇 **the only fixed field set on Earth for this duty.** Build to it and adapt down |
+| **Japan 統一的な公表様式** (announced 2026-12-15, 告示 early Jan 2027) | a **form** — field set and layout — so users and press can compare providers | 著作権法 13(二): 告示 **outside copyright**, free to implement and redistribute | 🟡 not yet published; **names no serialisation** (`157-P3`) |
+| `krmayn/transparency-report-api` | narrative full-text search across jurisdictions | 🔴 **no licence file** | reference only — do not fork |
+| **Nothing** | a product that ingests a provider's moderation logs and emits a conformant filing | — | 🔴 **the gap, now priced by an enforcement action** |
+
+🥇🥇 **The platform insight of this pass, and it inverts the usual build order.** The EU template and
+Japan's Article 28 are the same duty asked twice, and pass 155 measured the overlap at **13 of 42
+leaves (30 %)**. But the EU side is the one with the **tighter** requirement — `8_automated_means`
+demands accuracy, precision and recall **as decimals with the provider's own formula attached**
+(TikTok filed 0.92 / 0.97 / 0.94 for Jan–Jun 2026), where Japan accepted a **banded global VVR of
+0.11–0.15 %** from Google and no AI volumes at all. **So the harder specification is the one that is
+already machine-readable, and the softer one is the one that got somebody punished.** A platform
+built to the EU template holds a superset of the *numbers* and a minority of the *leaves*: the work
+is not computing figures, it is **re-cutting them per 区分 and writing the 自己評価 prose** that has
+no EU counterpart.
+
+**The regulated party is the product's buyer, and the roster is known.** Thirteen designated
+providers (pass 156, `155-G4` closed), of which **three have ever filed Article 28 statistics** — LY
+Corporation, Google/YouTube and Meta. **TikTok and X publish only the qualitative Art. 21 criteria
+and window pages: no statistics at all.** Ten of thirteen are therefore either silent or qualitative
+only, **five were 勧告'd on 2026-07-24**, and the 2027-03-01 commencement adds a seventh statutory
+item on top. That is the addressable market for this plane stated in companies rather than in dollars.

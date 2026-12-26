@@ -14575,3 +14575,46 @@ operation of 著作権法 13. Read verbatim this pass from `lexifina/japan-law`
   `systems/app-store/docs/decisions/0092-transparency-report-pipeline.md` — **unlicensed**.
 * **The published reports themselves are not in any repository.** They are PDFs on
   `www.soumu.go.jp`, which this environment cannot reach (`156-G2`).
+
+## Pass 157 (2026-12-26) — the corpus layer: the substrate under a reporting duty is not a library, it is an archive of what was filed
+
+Every previous pass on this plane looked for *code* implementing the duty and found statute dumps.
+This pass looked for the **filings** and found an archive — which is the layer that was actually
+missing, because a conformance checker without a corpus is a checker with no test set.
+
+| repo | licence | verified | why it is foundational here |
+|---|---|---|---|
+| [`krmayn/dsa-transparency-data`](https://github.com/krmayn/dsa-transparency-data) | 🔴 **no licence file** (22 spellings) | `git ls-remote` ✅, 0★, pushed 2026-12-02, 559,947 KB | **52 jurisdiction directories.** The only Article 28 corpus found anywhere; a real EU harmonised filing as 11 CSVs; 18 Korea Network Act filings (Naver/Kakao/Google, 2020–2025); `au-esafety`, `ca-ab587`, `ca-ab2013`, `china-12321`, `china-ciirc`, `apple-transparency`, `discord-transparency`, `ai-training-transparency`, `dsa-tdb` |
+| [`krmayn/transparency-report-api`](https://github.com/krmayn/transparency-report-api) | 🔴 **no licence file** | `git ls-remote` ✅, 0★ | the search surface over the narratives, seeded per `source` |
+| [`Gtank0420/kasumigaseki-daily`](https://github.com/Gtank0420/kasumigaseki-daily) | 🔴 **no licence file** | `git ls-remote` ✅, current to 2026-12-26 | structured ministry digest: `articles[].sources[]` with `kind: primary\|news` and `access: full\|partial`, plus a `notes` field that **states what the generator could not reach** |
+| [`lexifina/japan-law`](https://github.com/lexifina/japan-law) | CC0-1.0 | carried, re-seen this pass | the statute mirror; `act/2001/137/art-020..030.md` is the whole of the relevant chapter, one file per article |
+
+**The three Article 28 documents, with provenance** (recorded in `compose/code/p157-enforced-document/pdf_provenance.txt`
+because this KB **does not vendor their text** — they are copyrighted company publications, unlike
+the statute):
+
+| document | bytes | pp | sha256 (first 16) |
+|---|--:|--:|---|
+| `youtube-japan-2025h2-en.pdf` | 406,956 | 15 | `13b37a08eaab3fe4` |
+| `youtube-japan-2025h2-ja.pdf` | 755,255 | 18 | `3f8fffbeca54a325` |
+| `meta-japan-idpa-2026.pdf` | 963,876 | 47 | `7025443514f0f925` |
+| `lycorp-transparency-2024.pdf` | 2,072,754 | 72 | `642423a2a77a75ad` |
+
+🥇 **The structural finding about this layer.** The Japanese corpus has **no common template, no
+aggregated ministry dataset, and no CSV or JSON feed** — the three reports are not comparable, by
+construction: LY Corp reports posts and removals per service and quarter, YouTube reports legal and
+policy actions by reason, Meta reports content and account enforcement by violation type per service,
+**each on its own reporting window** (`2025-07-26..2026-03-31` for Google, `2025-07-30..2026-03-31`
+for Meta, FY2024 quarters for LY Corp). **Three providers, one duty, three windows and three plans.**
+
+**Contrast the EU layer, which has all four of those things** — a Commission Implementing Regulation
+(2024-11-04) with Quantitative and Qualitative Templates in CSV/XLSX, collection from 2025-07-01,
+and the first harmonised reports published February 2026. **The foundation under an EU engagement is
+a schema; the foundation under a Japanese one is an archive and a diff.**
+
+🔴 **The licence shape of this layer is the worst this KB has recorded.** Pass 156 measured 58.8 %
+unlicensed across seventeen mirrors. **Here it is 3 of 3 — 100 % — on the repositories that deliver
+every primary document.** The practical rule, and it is not the obvious one: **the data is
+reusable where its own source made it so (the statute is CC0/free by 著作権法 13; a provider's PDF is
+not), and the harvesting code is reusable nowhere.** Re-derive the corpus from the providers' own
+sites for any client deliverable; use these repositories to find out *what exists*.

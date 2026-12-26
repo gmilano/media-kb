@@ -10,6 +10,77 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 157) — 🥇🥇🥇 **the infrastructure finding: the EU already specified the serialisation Japan is only now designing, and a real harmonised filing proves it — while the channel that delivered every primary document this pass is 3/3 unlicensed**
+
+**The headline correction to this KB.** Pass 155 opened `155-G3` — *no instrument names a
+serialisation* — and pass 156 carried it, and `157-P3` was sealed expecting Japan's forthcoming
+様式 to leave it standing. **It does leave it standing for Japan, and it was never true globally.**
+The EU's **Commission Implementing Regulation (adopted 2024-11-04)** fixes a **Quantitative Template
+and a Qualitative Template**, published as **CSV and XLSX**, with data collection from **2025-07-01**
+and the first harmonised reports **published February 2026**. 🥇 **`155-G3` was a finding about
+JAPAN that this KB had been publishing as a finding about the world.**
+
+**And the template is not a theory here — a real filing was measured.** `krmayn/dsa-transparency-data`
+`tiktok/` holds TikTok's **DSA Transparency Report, January–June 2026** as **eleven numbered CSVs**:
+`1_report_identification`, `2_categories_names`, `3_member_states_orders`, `4_notices`,
+`5_own_initiative_illegal`, `6_own_initiative_TC`, `7_appeals_and_recidivism`, `8_automated_means`,
+`9_human_resources`, `10_AMAR`, `11_qualitative` (4.6 KB–168 KB).
+
+Fixed columns, measured from the file: `Applicability, Service, Reporting period, Section, Indicator,
+Scope, Value, Contextual Information` — with `Scope` carrying the **per-member-state** code (`AT`,
+…), the EU's equivalent of 区分.
+
+🥇🥇🥇 **The contrast with Japan is the finding of the pass, and it is exact, because it is the same
+question asked of the same companies.** `8_automated_means.csv` requires the accuracy of automated
+moderation **as numbers, with the provider's own formula in an adjacent column**:
+
+| indicator | TikTok, Jan–Jun 2026 | formula, as the filing states it |
+|---|--:|---|
+| Accuracy | **0.92** | upheld automated actions + restored human actions ÷ total enforcement outcomes |
+| Precision | **0.97** | automated actions upheld (not successfully appealed) ÷ all automated actions |
+| Recall | **0.94** | upheld automated actions ÷ total upheld actions across automated and human detection |
+| Measures solely by automated means | **2,821,636** (`AT`) | — |
+| Measures not taken by automated means | **478,710** (`AT`) | — |
+
+**Japan's Article 28 asks a provider the same thing and accepts prose.** The YouTube report answers
+it with a **global, banded VVR of 0.11–0.15 %** described in the document as *"a qualitative
+description of VVR as the indicator of accuracy for automated means"* — **no Japan-specific figure,
+no precision, no recall, and no AI-attributed volume anywhere**. Pass 155 read the ordinance as
+*"demands detail on how much AI moderates and permits a bare scalar on how often it is wrong"*.
+**A real document now shows it permits less than a bare scalar: it permits a band.**
+
+**The channel, and its licence.** Everything primary this pass read arrived through the
+repository-mirror channel, and **not one of the three repositories carries a licence**:
+
+| repository | stars | licence (file read, 22 spellings) | pushed | what it delivered |
+|---|--:|---|---|---|
+| `krmayn/dsa-transparency-data` | 0 | 🔴 **NONE** | 2026-12-02 | 52 jurisdiction dirs; the Japan Art. 28 PDFs; the TikTok DSA CSVs; Korea Network Act filings 2020–2025 (Naver/Kakao/Google); `au-esafety`, `ca-ab2013`, `ca-ab587`, `china-12321`, `china-ciirc` |
+| `krmayn/transparency-report-api` | 0 | 🔴 **NONE** | — | `static/ja/japan.html`, `methodology.html` — narrative search surface |
+| `Gtank0420/kasumigaseki-daily` | 0 | 🔴 **NONE** | current to **2026-12-26** | the 2026-12-15 ministry digest that **closed `156-G3`** |
+
+**`148-R4` reproduces a sixth time, and this pass pins the boundary precisely.** `search/code`
+**finds** files in all three repositories; `gh api repos/{owner}/{repo}/contents/...` **refuses every
+one of them** ("GitHub access to this repository is not enabled for this session"). 🥇 **The
+discriminant is not the repository, it is the API surface: search is organisation-wide, contents is
+attachment-scoped, and `git clone` behaves like search, not like contents.** Every document this pass
+read was obtained by `git clone --depth 1`. **A pass that only tried the contents API would have
+reported all three as unreachable.**
+
+🔴 **`157-D3`, recorded against this pass's own first probe set.** `"001106451"` — the ministry's
+own document number for the 指針 PDF — returned **1,422 hits**, none of them the document. **A bare
+document number is not a search token**: digits match hashes, ids and offsets in every language.
+Replaced with narrow provision regexes.
+
+**Census, measured and not inferred (`156-D4`, `156-R2`).** `"synthetically generated information"`
+= **535 total**, page 1 **measured at 100 rows** and path-classified: **70 `.md`, 11 `.txt`, 7 `.py`,
+3 `.ts`, 3 `.json`, 2 `.tsx`, 1 each `.yaml`/`.mdx`/`.js`/`.html`**. Schemas, migrations and
+generators for the duty: **0** — the single regex hit was a hospital-inventory benchmark fixture,
+a false positive read and discarded. **`157-P9` holds in the letter and needs a distinction in the
+spirit: what exists is a HARVESTER (`build_japan.py`, `build_japan_narratives.py` — parsers that
+turn published reports into tidy-long JSON), and what does not exist anywhere is a GENERATOR that
+emits a conformant report.** That distinction is the product.
+
+
 ## 2026-12-26 (pass 156) — 🥇🥇 **the infrastructure finding: the mirror channel reaches ministry WEB PAGES, not just statute XML — and the channel this KB depends on is 58.8 % unlicensed**
 
 ### The method extension

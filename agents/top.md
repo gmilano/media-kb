@@ -13498,3 +13498,54 @@ exactly what every repository above is — is **not** excluded. So the rule for 
 That resolves, and narrows, the licence anxiety that has run through this plane since pass 154.
 Globant's Article 28 deliverable is built against 法令 and a 告示, all of them outside copyright.
 **Only the Commission's GPL-2.0 code is encumbered, and nothing requires touching it.**
+
+## Pass 157 (2026-12-26) — the document-reading layer, measured by actually reading three enforced documents
+
+Pass 156 shipped a validator with no real input. This pass fed it one. **Every row below was used
+this pass**; existence by `git ls-remote`, licence by **reading the file in 22 spellings** (the API
+says `NONE` for all three repositories, and the file read agrees — that agreement is itself the
+measurement, since `147-R4`/`155-R7` have broken the other way before).
+
+| tool / repo | licence | verified | what it does on this plane |
+|---|---|---|---|
+| [poppler `pdftotext`](https://poppler.freedesktop.org/) `/usr/local/bin/pdftotext` | GPL-2.0 | present, used | **the only tool that read the reports.** `-layout` is mandatory: without it every figure table collapses into unparseable prose |
+| [`krmayn/dsa-transparency-data`](https://github.com/krmayn/dsa-transparency-data) | 🔴 **no licence file** | `git ls-remote` ✅, 0★, pushed 2026-12-02, 560 MB | the corpus. **52 jurisdiction directories.** `japan-info-platform/raw/` holds the only Article 28 archive found anywhere; `tiktok/` holds a real EU harmonised filing as 11 CSVs; `korea-network-act/raw/` holds 18 Korean filings 2020–2025 |
+| [`krmayn/transparency-report-api`](https://github.com/krmayn/transparency-report-api) | 🔴 **no licence file** | `git ls-remote` ✅, 0★ | full-text search over report *narratives* (NY ToS, CA AB 587, DSA Table 11, Japan) |
+| [`Gtank0420/kasumigaseki-daily`](https://github.com/Gtank0420/kasumigaseki-daily) | 🔴 **no licence file** | `git ls-remote` ✅, current to 2026-12-26 | daily ministry digest with structured `sources[]` carrying canonical URLs and a `kind: primary\|news` grade. **Closed `156-G3`** |
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** | carried from pass 153, unchanged | still the only permissive in-place ISOBMFF writer; **not on this plane** — a report is a document, not a container |
+
+**No agent in this table decides anything — `151-G1` holds a tenth consecutive pass.** The layer is
+extraction, harvesting and checking. The decision — *is this report conformant* — is made by
+`validate.py`, which is 170 lines of this KB's own Python, and by a regulator.
+
+🥇 **What a client engagement should take from the licence column.** All three data repositories are
+unlicensed, and the rights stack has **three layers that do not agree**: the *specification* is free
+(著作権法 13 一/二 — 法令 and 告示 outside copyright, measured in pass 156); the *reports* are
+ordinary copyrighted company publications; the *harvester* is unlicensed code. **Build the generator,
+license the specification, cite the reports, fork nothing.**
+
+## Pass 157 — the 42-leaf coverage matrix, as three real providers actually filed it
+
+Derived from `coverage_matrix.py` plus the section-by-section read. This is the table to open a
+Japanese platform engagement with, because it shows the duty is satisfiable and who already satisfies
+which part of it.
+
+| Article 28 limb | Google / YouTube | Meta (FB+IG+Threads) | LY Corporation |
+|---|---|---|---|
+| keyed to which instrument | **the Act**, items (i)–(vi) | **the Ordinance**, art. 18(3)/(5)/(6)/(7) | **neither** |
+| user applications, by reason | ✅ 2,450 | ✅ Tables 2.2 / 3.1.1–3 | ✅ posts + removals per service/quarter |
+| notifications to sender | ✅ prose, 0 withheld | ✅ 4.3–4.5 | — |
+| **public authority requests** | 🔴 **none — "future iterations"** | ✅ **5.3.4** | — |
+| **court-ordered actions** | 🔴 **none** | ✅ **5.3.5** | — |
+| policy removals / suspensions | ✅ 162,390 / 152,103 | ✅ 4.2/4.3, 5.4.2 | ✅ 5 services |
+| **AI-assisted volumes** | 🔴 **silent** (VVR band only) | ✅ **6.2 (art. 18(5)(ix),(x))** | — |
+| appeals | ✅ 20,759 / 3,090 reinstated | ✅ 7.1 + Oversight Board | — |
+| **AI-appeal and reversal splits** | 🔴 silent | ✅ 7.1 | — |
+| Japanese-language reviewers | ✅ **293** | ✅ 8.2.1 | — |
+| **self-assessment** | 🟡 **3 of 7 limbs, prose** | ✅ **10.2.1–10.2.7** | — |
+
+Headline platform figures as published: YouTube **106.4 M** Japanese MAU, **293** qualified
+Japanese-language reviewers, **6** expert-investigation cases, **0** notifications withheld. Meta
+reports its Table 1.4 figures **rounded** and its own breakdowns are an *illustrative subset* rather
+than a partition, so its `Total` is a **superset, not a sum** — do not reconcile it, and do not build
+a checker that asserts `Total == Σcategory` against it.

@@ -1,0 +1,12 @@
+# Provenance of the documents measured in pass 157
+# Recorded because this KB does NOT vendor their text: they are private companies'
+# publications, not government material (contrast 156-R6). Re-fetch and compare.
+#
+# source repository: krmayn/dsa-transparency-data (0 stars, NO licence file in tree,
+#   pushed 2026-12-02, 559,947 KB) :: japan-info-platform/raw/
+
+FILE                                    BYTES  PAGES  SHA256
+lycorp-transparency-2024.pdf          2072754     72  642423a2a77a75ad24011853410972fad57ae23fcb96b87a5ab5bdfca59af8db
+meta-japan-idpa-2026.pdf               963876     47  7025443514f0f92527f60cb8aa9ad5a3448c8884fcc317e4b155f9c465fcb447
+youtube-japan-2025h2-en.pdf            406956     15  13b37a08eaab3fe4b6af39d593a4ed777f92da249b43f53229167dc3c939b10b
+youtube-japan-2025h2-ja.pdf            755255     18  3f8fffbeca54a32582919552eca1aff35c572cc539f9b60783b23d99f14cde5c

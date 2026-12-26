@@ -1,4 +1,4 @@
-# media-kb — pass 173. `make hooks` is the installer 167-R11 needed a third term for.
+# media-kb — pass 175. `make hooks` is the installer 167-R11 needed a third term for.
 .PHONY: hooks gate gate-asym asof scope term term-creation novel
 hooks:
 	@bash scripts/install-hooks.sh

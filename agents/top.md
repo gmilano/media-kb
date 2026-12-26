@@ -13440,3 +13440,61 @@ step 1.
 Flowise, goose, LangChain and Dify returned again, with star counts that disagree between sites and
 at least one source reporting Dify as Apache-2.0 when it ships a modified licence with additional
 conditions. **Not one became a row, for the tenth pass running.**
+
+## Pass 156 (2026-12-26) — the enforcement layer: the first regulator to actually punish a transparency report, and what it punished
+
+Pass 155 built an Article 28 report generator and validated it against its own synthetic output,
+which its scorecard called "the weakest possible test". This pass went looking for a real report to
+test it on. **The reports exist, they are enforced, and five of them have already been found
+defective by the regulator** — which answers the question pass 155 asked in a harder way than
+running a validator over a file would have.
+
+**No new agent rows are added this pass, and that is a measurement rather than an omission.** The
+census (`repos/trending.md`, this pass) found nothing on this plane that is an agent. What follows
+is therefore a re-verification plus one correction to how the existing rows should be read.
+
+### Re-verified this pass — licence by BYTES, in ELEVEN spellings
+
+`155-D4` recorded a licence probe that omitted `LICENCE.txt` and so reported the European
+Commission's own repository as unlicensed. `verify_repos.sh` (this pass) tries eleven spellings in
+both the American and British forms, normalises whitespace with `tr -s '[:space:]' ' '` before
+matching (the GitHub MIT template wraps `to deal` / `in the Software` at column 76), and classifies
+by the grant verb rather than by a badge.
+
+| repository | licence file, as found | class | role on this plane |
+|---|---|---|---|
+| [`wharfe/lex-diff`](https://github.com/wharfe/lex-diff) | `LICENSE` **1,077 B** | **MIT** (grant verb) | commencement diffs; the channel that gave pass 155 both Act revisions |
+| [`lexifina/japan-law`](https://github.com/lexifina/japan-law) | `LICENSE` **2,638 B** | **CC0-1.0** | per-article Act and ordinance text; gave 著作権法 13 verbatim this pass |
+| [`Kohei-Wada/houritsu`](https://github.com/Kohei-Wada/houritsu) | `LICENSE` **1,565 B** | **CC-BY-4.0** | second independent Act mirror |
+| [`DaisukeHori/japan-law`](https://github.com/DaisukeHori/japan-law) | `LICENSE` **7,048 B** | **CC0-1.0** | third Act mirror, **new row this pass** |
+| [`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database) | **`LICENCE.txt`** 15,170 B | **GPL-2.0** | the Commission's platform; data separately CC BY 4.0 |
+| [`kissge/elaws-history`](https://github.com/kissge/elaws-history) | — none in 11 spellings | **unlicensed** | the Enforcement Regulation XML — still the only full source |
+| [`MT472562/japanese-laws`](https://github.com/MT472562/japanese-laws) | — none in 11 spellings | **unlicensed** | Act cross-read |
+| [`39la/gitlaw-jp`](https://github.com/39la/gitlaw-jp) | — none in 11 spellings | **unlicensed** | Act `current.xml`, **new row this pass** |
+| [`i4RP/japanese-law-data`](https://github.com/i4RP/japanese-law-data) | — none in 11 spellings | **unlicensed** | three dated Act revisions, **new row this pass** |
+
+**10 of the 17 repositories probed carry no licence file in any of eleven spellings — 58.8 %.** That
+is the highest unlicensed rate this KB has measured on any layer (healthcare's comparable figure was
+66.7 % over 22 spellings; media's previous worst was 30.8 %).
+
+### 🥇🥇 The correction that matters: for THIS material the licence column is not the gate
+
+著作権法 (昭和45年法律第48号) **第13条**, read verbatim this pass from `lexifina/japan-law`
+(`act/1970/048/art-013.md`, 1,048 B, CC0-1.0), excludes from copyright:
+
+* **一 憲法その他の法令** — the Act and the 省令;
+* **二 …機関…が発する告示、訓令、通達その他これらに類するもの** — **including 告示**, which is
+  the instrument the 指針 will be promulgated as in early January 2027;
+* 三 judgments and quasi-judicial determinations;
+* **四 前三号…の翻訳物及び編集物で、国若しくは地方公共団体の機関…が作成するもの** — translations
+  and compilations **made by a government body**.
+
+Item 四 is the operative limit. A **private** compilation of non-copyrightable text — which is
+exactly what every repository above is — is **not** excluded. So the rule for this layer is:
+
+> **The statutory TEXT inside an unlicensed mirror is free. The mirror's own compilation is not.
+> Extract the text; do not fork the scraper.**
+
+That resolves, and narrows, the licence anxiety that has run through this plane since pass 154.
+Globant's Article 28 deliverable is built against 法令 and a 告示, all of them outside copyright.
+**Only the Commission's GPL-2.0 code is encumbered, and nothing requires touching it.**

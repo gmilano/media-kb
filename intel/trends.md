@@ -19830,3 +19830,289 @@ control that shares its formula with the instrument measures nothing.**
   report and is carried as such.
 * **`155-G5`** — **India**: the APAC search returned no India-specific instrument despite India
   appearing in a secondary source's list of the region's most detailed regimes. Probed, empty.
+
+## Trend 652 (`#498`) — 🥇🥇🥇 **The duty this KB has modelled for nine passes was ENFORCED five months before the pass that found out, and the grounds are the cheapest check, not the expensive one**
+
+On **2026-07-24** 総務省 issued 勧告 under **法第30条第1項** to designated providers for breach of the
+**Article 28** publication duty — the first enforcement action on Earth under a platform
+transparency-**report** obligation. The chain, measured:
+
+| step | basis | date |
+|---|---|---|
+| reports due for 令和7年度 | 施行規則 art.18 ¶1 + 民法 143 | **2026-05-31** |
+| 報告徴収 | 法第29条, 総情適第24号 | **2026-06-04** |
+| 勧告 | 法第30条第1項 | **2026-07-24** (one source: 07-23) |
+| corrected re-publication required | — | **2026-08-31** |
+| follow-up reporting | — | by 2026-10-30, then quarterly to **2027-04-30** |
+
+**Grounds: 公表すべき事項の全部又は一部が欠けていた** — all or part of the required matters
+**missing**. Not a takedown failure. Not partitioning.
+
+`enforcement_replay.py` runs each deficiency pattern through pass 155's own validator — **11/11 cases
+produced the expected check**, with both controls and the matched 区分 pair:
+
+* whole item missing → **C1+C2**; leaf missing or empty → **C3**;
+* 区分 flattened on a **partitioned** leaf → C4; on a **non-partitioned** leaf → **conformant**;
+* a 7-item document filed as the 6-item revision → **refused at the adapter**.
+
+**`156-P2` is REFUTED on its specific limb.** It predicted failure on **C3/C4, "specifically on the
+区分 obligation, because partitioned counts are the expensive part"**. The enforced grounds are
+**presence**. Nine passes went into the 区分 asymmetry — the interesting part of the ordinance, and
+not the part anyone was punished for. **Pattern 451 reverses the build order accordingly: ship the
+presence checker first; it is ~80 lines and it catches what was actually enforced.**
+
+## Trend 653 (`#499`) — 🥇🥇 **The regulator's arithmetic validates this KB's repaired code — and reading the statute in full found the same function still wrong in a branch it never reaches**
+
+`155-D2` was the purest instrument defect this series has produced: a deadline one day late under
+民法 143, **with a first control that re-derived the same wrong formula and reported 24 green cases**
+(`155-R10`). This pass has what no previous pass had — **an external application of the rule by the
+regulator.** 令和7年度 reports were due **令和8年5月31日**. Pass 155's repaired function returns
+**2026-05-31**. **AGREES.** First external validation of this KB's code in 156 passes.
+
+**And then the same reading found the next defect.** 民法 143(2) carries a **ただし書**:
+
+> …最後の月に応当する日がないときは、**その月の末日に満了する**。
+
+Pass 155 clamps the corresponding day to the month length, then subtracts a day. The proviso says the
+period ends on the **last day** of that month. Measured over 10 hand-written cases: **pass 155's
+function is wrong in 3**, all proviso cases.
+
+**It is LATENT for Article 28** — 0 disagreements across 15 statutory publication years, which all end
+03-31 and therefore always start on the 1st. It bites any period starting on the 29th, 30th or 31st.
+🥇 **A rule can be right on every case its own statute can produce and still be wrong**, and no amount
+of testing against Article 28 would ever reveal it. **Found by reading the proviso, not by a control.**
+
+## Trend 654 (`#500`) — 🥇🥇🥇 **The licence question on this plane is answered by statute, and three passes answered it with files instead**
+
+Passes 154–155 treated provenance of the specification as the blocking risk — GPL-2.0 here, CC BY 4.0
+there, `composer.json` disagreeing with `LICENCE.txt`. 著作権法 (昭和45年法律第48号) **第13条**, read
+verbatim this pass from `lexifina/japan-law` `act/1970/048/art-013.md` (1,048 B, **CC0-1.0**):
+
+| item | excluded from copyright |
+|---|---|
+| 一 | **憲法その他の法令** — the Act and the 省令 |
+| 二 | **告示、訓令、通達その他これらに類するもの** — **and the 指針 is a 告示** |
+| 三 | judgments and quasi-judicial determinations |
+| 四 | translations and compilations **made by a government body** |
+
+Item 四 is the operative limit: a **private** compilation of non-copyrightable text is **not**
+excluded. So:
+
+> **The statutory text inside an unlicensed mirror is free to extract. The mirror's own compilation is
+> not free to fork. Extract the text; do not fork the scraper.**
+
+**This is the first plane in this KB where the specification is categorically free and the reference
+implementation is categorically encumbered.** The **統一的な公表様式** the Minister announced on
+2026-12-15 will arrive as a 告示 and will therefore be **free to implement, redistribute and embed.**
+The Commission's GPL-2.0 platform never needed to be touched.
+
+## Trend 655 (`#501`) — 🔴🥇 **"No penalties attached" was true of the measures and false of the report — and the report is the limb that was enforced**
+
+Pass 155 recorded the 指針's measures as carrying no penalties, which is correct and was half the
+picture. Measured this pass: **第30条 provides 勧告 and 命令 for breach of the publication duty, and a
+fine attaches where the 第29条 report needed for publication is not made.**
+
+Japan deliberately put the *content* of the Article 27-2 measures beyond sanction — no mandated
+deletions, free-expression deference written into the 指針, "措置の内容そのものは行政処分や罰則の
+対象にしない". **And it attached the teeth to the paperwork.** 🥇 **Soft on the judgement, hard on the
+document** — and it is the only jurisdiction on Earth that has formally acted against anyone on this
+plane. **The unenforceable limb is the moderation; the enforceable limb is the artefact.**
+
+## Trend 656 (`#502`) — 🥇 **The amending ordinance was further along than pass 155 could infer, and nomination 1's prediction window had already been overtaken by events**
+
+`155-G2` inferred from stale cross-references that an amending ordinance "must be in train", and
+nomination 1 sealed a prediction that it would be **promulgated between 2027-01-01 and 2027-03-01**.
+Measured: the **施行規則 改正案 went to public comment 2026-10-24 → 11-24 alongside the 指針案, and
+the result was published 2026-12-15**, eleven days before this pass, with **告示 expected early
+January 2027**. **6,132 comments, 6,120 of them from individuals.**
+
+`156-P3` holds as written — nothing is **promulgated** yet — but the instrument is two stages further
+on than pass 155 could see. 🥇 **The structural lesson is about this KB's own nomination discipline: a
+nomination whose falsifier lies outside the pass window is not a plane, it is a diary entry.** Pass
+156 demoted nomination 1 to a two-probe check *before searching* and said so in the seal; the plane it
+ran instead produced the enforcement record. **Rank nominations by when their falsifier can fire, not
+by how interesting they are.**
+
+## Trend 657 (`#503`) — 🥇 **Japan will publish a unified FORM and still no serialisation — a 様式 is not an encoding**
+
+`155-G3` and `156-P4`. The Minister stated on 2026-12-15 that the 指針 will **define a 統一的な公表様式**
+so that users and the press can compare providers' efforts. **That is a form, not a format.** Nothing
+in the Act, the 施行規則 or the 指針案 names JSON, XML, CSV or any serialisation for
+**電子情報処理組織により判読できる**.
+
+**`156-P4` holds and its falsifier did not fire.** Japan remains the jurisdiction that mandates
+machine-readability without specifying it, and Korea the one that permits machine-readable labels
+without specifying them — **two instruments, the same hole, now measured across two passes.** The
+practical consequence for Pattern 448 is unchanged: **JSON is a choice, not a requirement**, and a PDF
+of a table satisfies the letter. The 様式, when it lands, will constrain *layout and field set* —
+which is most of what a validator needs and none of what a parser needs.
+
+## Trend 658 (`#504`) — 🥇 **LATAM's convergent instrument is a PERSON, not a label — and all three countries pass 155 recorded as empty are full of bills**
+
+`155-G1` closes and **`156-P6` is REFUTED.** Probed in Spanish, Chile, Colombia and Argentina are not
+empty — **they are full of bills and not one is binding**: Chile boletín **17795-19** (72-hour
+takedown, labelling, fines 5,000–10,000 UTM) approved *en general* only, plus electoral boletines
+**17977-06** / **18669-06**; Colombia **PL 025 de 2026** (risk-tiered, AI-statute-shaped); Argentina
+expediente **3395-D-2026** (electoral synthetic content). **Brazil remains the region's only in-force
+case.**
+
+🥇 **The pattern is the local legal representative.** Chile's bill, Argentina's bill and Brazil's
+**in-force Decree 12,975/2026** all require a representative domiciled in-country. **LATAM is
+converging on jurisdictional attachment, not on metadata** — the opposite posture to China's format
+and California's flag, and a completely different product: presence and escalation, needing no model,
+no pipeline and no provenance tooling. **This also gives the four-region matrix its fourth species:
+China a format, Korea a genus, Japan a document, LATAM a person.**
+
+## Trend 659 (`#505`) — 🔴 **This KB pollutes its own census, the pollution is not a constant, and a `search/code` total is not reproducible inside one session**
+
+| query | total | excluding `gmilano/media-kb` | this KB's own hits |
+|---|---|---|---|
+| `"送信防止措置の実施状況"` | 44 | 39 | **5 — 11.4 %** |
+| `"大規模特定電気通信役務提供者"` | 109 | 98 | **11 — 10.1 %** |
+| `"情報流通プラットフォーム対処法"` | 347 | 345 | **2 — 0.6 %** |
+
+Pass 155 reported 39 and was right **at the time** — its census ran before its own commit. **The
+identical query now returns 44.** Healthcare reached this as `3052-R3`; it is reproduced in media for
+the first time, and `-repo:gmilano/media-kb` is mandatory from here on.
+
+🔴 **`156-D4`, the most instructive defect of this pass.** Those three rows were first written with the
+totals **inferred** — 5 hits in the rare query, so 5 carried to the others, totals written as 103 and
+349. Measured, the offsets are **11, 2 and 5**. **Self-pollution is not a constant**: it depends on
+which of this KB's own files contain each token, and can never be back-computed from another query.
+And `"情報流通プラットフォーム対処法"` returned **344** early in this pass and **345** forty minutes
+later with nothing published between. **A `search/code` total is not a count (`152-R3`), not a constant
+(`156-D4`), and not reproducible inside a single session.**
+
+## Pass 156 scorecard
+
+Sealed in `compose/predictions_pass156.md` at commit `ee2d4bf`, **pushed before the first search**.
+**7 HIT — 1 REFUTED — 3 PARTIAL.** For a **ninth consecutive pass the refuted and partial lines
+produce the headlines.**
+
+| id | claim | verdict |
+|---|---|---|
+| `156-P1` | ≥ 1 designated provider's Article 28 publication is **publicly retrievable this pass** | 🟡 **PARTIAL** — the 令和7年度 publications **exist and are linked from 総務省**, but **not one was retrievable here**: the host is off this session's allow-list in all three channels. Published ✅, retrieved ✗ (`156-G2`) |
+| `156-P1a` | the publication is **not a structured serialisation** — PDF or HTML table | **HIT** — the 総務省 page carries 令和7年度分 as **PDFs** |
+| `156-P2` | `validate.py` fails a real report on ≥ 1 of C3/C4, **specifically 区分** | 🟡 **PARTIAL — the 区分 limb is REFUTED.** A real report did fail — **five did, to the regulator** — but the grounds are **presence (C2/C3)**, and C4 does not fire for them at all |
+| `156-P2a` | a real report needs a **transcription step**, and the adapter is where defects land | **HIT** — `adapter.py` was required, and **3 of 4 defects landed in its oracle** |
+| `156-P3` | **no amendment promulgated** as at this pass | **HIT** — 告示 expected early January 2027; but the draft **cleared public comment on 2026-12-15**, two stages further than pass 155 inferred |
+| `156-P4` | **no Japanese instrument names a serialisation** | **HIT** — and a **統一的な公表様式** was announced, which is a form, not an encoding |
+| `156-P5` | the designation list can be named, and the count is **not** exactly 13 | 🟡 **PARTIAL** — named in full ✅ (`155-G4` closed); **the count IS 13** ✗. The roster nonetheless **moved twice in 19 months**, including a **de-designation** |
+| `156-P6` | ≥ 1 of Chile/Colombia/Argentina has a **binding** electoral or broadcasting instrument | **REFUTED** — all three have **bills only**; the real pattern is the **local legal representative** |
+| `156-P7` | ≥ 1 region returns no new in-force instrument, **written down** | **HIT** — LATAM's three recorded as bill-only, India as `156-G4`, Australia as no-reporting-duty |
+| `156-P8` | this pass's instruments break **≥ twice** | **HIT — four times** (`156-D1`–`156-D4`), **seventh consecutive pass** |
+| `156-P9` | the census stays **dominated by statute dumps** | **HIT** — 98 hits path-classified; 0 schemas, 0 migrations, 0 generators; 4 probes for the 勧告 itself returned **0** |
+
+**On `156-P2`, the line this pass most wanted to lose.** It was sealed hoping a real report would pass
+clean, which would have made the validator the product. Something better happened: **the regulator had
+already failed five of them**, and on the checks this KB considered trivial. The recommendation
+changes by name — **Pattern 451 ships C1–C3 first**.
+
+**Instrument defects — four, three of them in the ORACLE rather than in the code.** **`156-D1`** a
+hand-computed deadline literal that was itself off by one, caught only because two independent
+implementations agreed against it. **`156-D2`** a test expecting the renumbered document to fail at the
+*validator* when it is refused at the *adapter* — the code was safer than predicted. **`156-D3`** a
+third expectation omitting C2 where promoting 5号 also leaves 自己評価 absent. **`156-D4`** census
+totals **inferred from one query's offset instead of measured**, wrong by 6 and 3. 🥇 **When the
+instrument is a predicate over someone else's checker, the fragile part is the expectation, not the
+checker** — and this pass's own code had zero defects while its oracles had three.
+
+## Nominations for pass 157 (media reads its own first)
+
+1. 🥇🥇🥇 **READ ONE REAL REPORT, OR PROVE IT IS UNREADABLE FROM HERE (`156-G2`, and `G66-7` at 46
+   passes).** This pass proved the duty is enforced and read **not one enforced document**. But
+   `incore-database` proved something no previous pass had tried: **a ministry WEB PAGE can arrive
+   through the repository-mirror channel.** **Prediction to seal: at least one designated provider's
+   Article 28 publication — or a substantive table from it — has been scraped, quoted or mirrored into
+   some repository, and `validate.py` can be run on it.** Falsifier: nothing anywhere, which makes the
+   enforced artefact of a public duty **publicly unreadable through every channel this session has**,
+   and is itself reportable. **Probe the provider names and the 様式 headings, not the statute; exclude
+   `-repo:gmilano/media-kb`; `pdftotext` is installed and waiting.**
+2. 🥇🥇 **GET THE PER-COMPANY GROUNDS (`156-G1`).** Five providers were recommended against and **which
+   item each omitted is not public in anything reachable** — and one outlet's own headline and body
+   disagree on whether it was five or three. **Prediction to seal: the per-company grounds are not
+   obtainable, and the 3-vs-5 contradiction resolves as a distinction between 勧告 recipients and
+   報告徴収 recipients rather than as an error.** Falsifier: a document naming items per company — which
+   would let `validate.py` be scored against a real regulatory finding item by item, the strongest test
+   this plane can offer.
+3. 🥇 **THE 告示 LANDS IN EARLY JANUARY 2027 AND IT IS FREE (`156-G3`).** The 指針 was 決定 2026-12-15
+   and will define a **統一的な公表様式**; 著作権法 13(二) puts it outside copyright. **Prediction to
+   seal: the 様式 fixes a field set and a layout and still names no serialisation, so `155-G3` survives
+   its own remedy.** Falsifier: it names one — making Japan the first jurisdiction on Earth to specify a
+   transparency-report serialisation. **Cheap, dated, and it decides whether Pattern 448's JSON is a
+   choice or a requirement.**
+4. 🟡 **CHILE'S BILL IS THE ONE TO WATCH, NOT COLOMBIA'S.** `156-P6` refuted; boletín **17795-19**
+   carries a **72-hour takedown**, a **local representative** and **fines to 10,000 UTM**, and was
+   approved *en general* only. **Prediction to seal: no LATAM country other than Brazil has a binding
+   synthetic-media instrument in force by the close of pass 157, and the local-representative
+   requirement appears in ≥ 3 of the region's instruments.** Falsifier: Chile enacts, which would give
+   the region its second in-force case and its first with a statutory takedown clock.
+5. **Carried, unresolved:** `156-G4` (**India, 2nd pass**), `154-G3` (Vietnam's labelling limb unread),
+   `154-G4` (`tdhd` untested, 4th pass), `153-G2` (encypher-c2pa licence unread), `151-G1` (**no agent
+   decides, 9th pass**), `151-G4` (ten dangling `policy_packs` names), `142-G7` (**PL 2338/2023, 16
+   passes** — floor vote deferred to February 2027), `141-G3` (**17 passes**), `131-G1`, **eur-lex (48th
+   pass)**, and **`G66-7` at 45 passes — nomination 1 is still the only one that can discharge it.**
+6. 🔴 **DECLINED AND NOT RE-NOMINATED, a fifth pass.** `152-R0` stands: an unattended pass may BUILD and
+   may not PUBLISH. Nothing was pushed upstream. This pass again declines to report to 総務省 that
+   art. 18's cross-references go stale on 2027-03-01, **despite now also holding the enforcement record
+   that shows the regulator acting on exactly this duty.** Left for a human.
+   `p151_diagnostic_1site.patch` remains **unsent**.
+7. **Unusable-token list — this pass's additions first:** 🥇 **a census offset measured on one query and
+   applied to another** (`156-R1` — 11, 2 and 5, and the KB's own share is largest on the rarest token);
+   🥇 **a `search/code` total as a CONSTANT, even within one session** (`156-R2` — 344 → 345 with nothing
+   published between); 🥇 **a hand-computed literal as the sole oracle** (`156-R3` — `156-D1`, caught only
+   because two implementations agreed against it); 🥇 **a statutory period rule tested only against its own
+   statute's periods** (`156-R4` — right on 15/15 Article 28 years and wrong in 3/10 generally);
+   🥇 **"no penalties attached" said of an Act rather than of a provision** (`156-R5` — true of 27-2, false
+   of 28/29/30); 🥇 **a repository licence as the gate on NON-COPYRIGHTABLE material** (`156-R6` — 著作権法
+   13 一/二 free the text and 四 leaves the private compilation encumbered); 🥇 **a 様式 as a serialisation**
+   (`156-R7` — a form fixes fields and layout, not an encoding); 🥇 **a nomination whose falsifier lies
+   outside the pass window** (`156-R8` — not a plane, a diary entry); 🥇 **an expectation in a test as
+   verified behaviour** (`156-R9` — 3 of this pass's 4 defects were in oracles, 0 in the code); plus all
+   carried: a statutory item COUNT without its revision (`155-R1`), an item ORDINAL as an identifier
+   (`155-R2`), an Act as the specification of a duty it delegates (`155-R3`), a 区分 obligation read at
+   ITEM level (`155-R4`), infrastructure fitness as SCHEMA fitness (`155-R5`), `composer.json` as a licence
+   (`155-R6`), the AMERICAN spelling alone as a licence probe (`155-R7`, **reconfirmed — `LICENCE.txt`
+   again**), "unpublished" as the status of an instrument under consultation (`155-R8`, **reconfirmed on
+   the ordinance**), a 403 and an NXDOMAIN as the same limit (`155-R9`, **refined: the resolver says
+   NXDOMAIN and the proxy says `connect_rejected`/403 — two layers of one allow-list, neither of them an
+   origin's refusal**), a control that re-derives the instrument's own formula (`155-R10`), a decoded-frame
+   hash as a conformance oracle (`154-R1`), an `ffmpeg -ss` seek test as an index oracle (`154-R2`), "patch
+   every offset box" as advice (`154-R3`), an `stco` existence check as a propagator gate (`154-R4`), a
+   licence FILE as identity when there are two (`154-R5`), "the binary is absent" as "unobtainable"
+   (`154-R6`), a 403 as evidence of absence (`154-R7`), a statute ARTICLE number as a guide to which duty it
+   contains (`154-R8`), a rider word as a rider screen (`152-R2`), this KB's own prior recommendation as a
+   verified architecture (`152-R1`, **held a FIFTH pass — this pass replaced its own Pattern 448 build
+   order**), a reference reader as a conformance oracle, `search/code` totals as counts (`152-R3`), a
+   statute's own website as a channel, a specification's silence as its requirement (`151-R1`), a line
+   number from a previous pass as a site (`151-R3`), a format gate measured in one direction (`151-R4`), a
+   registry's membership as an index (`151-R6`), "not probed" and "probed and refused" as the same entry
+   (`151-R9`, **honoured: LATAM recorded as bill-only, the reports as probed-and-unreachable**), a
+   packager's default as an industry default (`150-P1`), licence permissiveness as a proxy for conformance
+   (`150-R2`), a census scoped to "AI regulation" as coverage of a labelling duty (`150-R4`), a prior pass's
+   "installed in this environment" (`149-R1`, **INVERTED a second time: `pdftotext`, `pandoc` and `xmllint`
+   were all present and unprobed for seven passes**), a census excluding the reference implementation
+   (`149-R4`), a licence byte count as an identity test (`148-R3`), `gh api repos/...` outside the attached
+   set (`148-R4`, **fifth reproduction**), `git ls-remote` as proof of a current owner/name (`147-R3`), a
+   case-insensitive substring grep for `c2pa`/`aigc` (`147-R4`), a verbatim quotation without repository,
+   commit and path (`147-R5`, **honoured: the 勧告 is cited as SECONDARY throughout because its primary is
+   unreachable and mirrored nowhere**), `ffmpeg` in a provenance pipeline without a post-step re-read, a
+   matching LINE as evidence of what code does (`Trend 560`), a two-valued PRESENT/ABSENT verdict, a
+   secondary roundup's stars or licence (**unusable an ELEVENTH time: DeerFlow, Hermes, MetaGPT, Dify and
+   OpenHands returned again and not one became a row**), `標識` alone, the first licence filename as identity
+   (`Pattern 414`), `content credentials` as a census query, `c2pa` sorted by stars,
+   `search/repositories` as an organisation census.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`156-G1`** — **the per-company grounds are not public**, and the recipient count is contradictory:
+  one outlet's headline says 5 while its own body says 3 事業者. Asahi, ITmedia and a law-firm note
+  agree on 5 and name them. **Recorded as 5 with the contradiction stated, unresolved.**
+* **`156-G2`** — **no real report was retrieved.** They exist as PDFs on `www.soumu.go.jp`, outside this
+  session's allow-list in all three channels, and mirrored in no repository (4 probes → 0).
+  **`pdftotext` was installed and had nothing to read.**
+* **`156-G3`** — **the 指針's final text and its 統一的な公表様式 are unread.** Its existence rests on a
+  ministry digest dated 2026-12-16, not on the instrument.
+* **`156-G4`** — **India**, second consecutive pass of probed-and-empty on this plane.
+* **`156-G5`** — **the 勧告 press release is mirrored nowhere on GitHub.** The repository-mirror channel
+  reaches statutes, ordinances and even a ministry page, **and not an enforcement action.**

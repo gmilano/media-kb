@@ -32270,3 +32270,175 @@ already sized.
    The six-item version is **already in force**, so those reports exist or are overdue — which
    makes this the first item in 44 passes that can discharge `G66-7` with a public document rather
    than a client's private data.
+
+## Opportunities by region — pass 156 (2026-12-26): the ENFORCEMENT plane, **the first plane in this KB where the duty has been tested against real companies, where the regulator's own arithmetic validates this KB's code, and where the specification turns out to be categorically free**
+
+Nine passes of this KB have modelled a duty nobody had yet been punished under. **That changed five
+months before this pass and the KB did not know.** On 2026-07-24 総務省 issued 勧告 under 法第30条第1項
+to five designated providers for breach of the Article 28 publication duty. The grounds are not a
+takedown failure and not the 区分 partition obligation this KB spent passes on: they are
+**公表すべき事項の全部又は一部が欠けていた** — required matters **missing**.
+
+### North America
+
+**Four of the five companies sanctioned under Japan's Article 28 are North American** — Google LLC,
+X Corp., Meta Platforms, Inc. (and TikTok Pte. Ltd., Singapore-incorporated, is in the designated
+thirteen though not in the sanctioned five). **The most consequential transparency-reporting
+enforcement of 2026 lands on US platforms under Japanese law**, and it lands on the *form* of the
+report rather than on moderation outcomes.
+
+* **Commercially this inverts the usual framing.** A US platform's DSA machinery is mature — the EU
+  database models one row per moderation decision. Article 28 wants **one document per provider per
+  publication year** with a **self-assessment** (5号) and **partitioned counts**. `155-P2` measured
+  the overlap at **13 of 42 leaves (30 %)**. A platform that reports flawlessly in Brussels can still
+  be — and five were — deficient in Tokyo.
+* **Domestic US position unchanged on this plane and stated as such.** California **AB 853** remains
+  the carriage-layer instrument (operative 2026-01-01, with its technical-feasibility defence) and
+  **NY § 1512** the no-degradation duty with no such defence. **Neither is a reporting duty**; no US
+  instrument requires an annual moderation-transparency publication of the Article 28 kind. The
+  federal picture is fragmented and the enforceable material is state-level and about *labels*, not
+  *reports*.
+* **Opportunity:** a **DSA→Article 28 mapping product**. The buyer is already identified by name, has
+  already been sanctioned, and is already on a three-monthly remediation cadence to 2027-04-30.
+
+### EMEA
+
+* **The reference design is here and it is the wrong reference for the schema.** The European
+  Commission's [`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database)
+  is **GPL-2.0** (via `LICENCE.txt`, 15,170 B — British spelling only) with its **data CC BY 4.0**,
+  and its `composer.json` still says `laravel/laravel` / MIT. Pass 155 replaced "start from the
+  reference design" with **Pattern 449**: keep its plumbing, discard its field list.
+* **The AI Act Omnibus moved this year.** The European Parliament adopted its position (reported
+  **569–45**), the package delays certain high-risk application dates, and a **November 2026
+  compliance deadline for AI-generated-content transparency** (Article 50) is reported. **Treated as
+  directional, not measured** — the primary (EUR-Lex) is unreachable from this environment for a
+  **48th consecutive pass**.
+* **EMEA is the only region that has shipped a running transparency platform and the only one whose
+  platform Globant cannot build on.** That has been true for three passes and remains the cleanest
+  statement of the region's position.
+* **Opportunity:** reimplementation under **CC BY 4.0 attribution of the data model**, which pass 155
+  established is legally separable from the GPL-2.0 code.
+
+### APAC
+
+**The plane's centre of gravity, and now its only enforcement record.**
+
+* **Japan.** Six-item duty in force; **seventh item arrives 2027-03-01**; filing deadline **two months
+  after the publication year ends**; **machine-readability mandated** with **no serialisation named**;
+  **19 of 42 leaves** partitioned by 区分 with the AI appeal/reversal counts deliberately exempt;
+  **thirteen designated providers**, one of them a natural person; **five sanctioned**; **指針 決定
+  2026-12-15, 告示 expected early January 2027**, and the Minister has announced it will set a
+  **統一的な公表様式** so that users and the press can compare providers.
+* 🥇 **The correction this pass must make to its own record:** pass 155 wrote "no penalties attached".
+  True of the 第27条の2 measures — their *content* is deliberately outside administrative sanction and
+  the 指針 only exemplifies. **False of the Article 28 report**: 第30条 provides 勧告 and 命令, and a
+  **fine** attaches where the 第29条 report needed for publication is not made. **The unenforceable
+  limb is the measures; the enforceable limb is the document — and the document is what was enforced.**
+* **South Korea** (placed in pass 155): AI Framework Act in force **2026-01-22**, Enforcement Decree
+  No. **36506**; machine-readable labelling **permitted**, **no format named**, human-facing notice
+  still required; enforcement forbearance for roughly a year. **A duty, no format, no clock.**
+* **Australia**: ACMA has published on AI in media; **no reporting duty of this kind found.**
+* **China**: GB 45438-2025 remains the only instrument on Earth naming a metadata standard — a
+  *labelling* instrument, not a reporting one.
+* **Opportunity:** Japan's **long tail**. 爆サイ.com, ガールズちゃんねる, 好き嫌い.com, note and pixiv
+  carry Google's statutory duty with none of Google's machinery, and **five of thirteen designees have
+  already been found deficient**. This is the highest ratio of *named, legally-identified, already-in-breach
+  buyers* to *available product* that this KB has recorded on any plane.
+
+### LATAM
+
+**`155-G1` closes, and `156-P6` is REFUTED — informatively.**
+
+Pass 155 recorded Chile, Colombia and Argentina as probed-and-empty. Probed again this pass with
+Spanish-language terms, they are **not empty: they are full of bills, and not one is binding.**
+
+| country | instrument | status |
+|---|---|---|
+| **Chile** | boletín **17795-19** (anti-deepfake: defines deepfakes, labelling, **72-hour takedown**, local legal representative, fines 5,000–10,000 UTM) | approved *en general* in the Chamber only; back in committee — **not law** |
+| **Chile** | boletines **17977-06** and **18669-06** (electoral propaganda made with AI must carry «Contenido generado o alterado con inteligencia artificial» plus issuer identification) | first-stage bills — **not law** |
+| **Colombia** | **Proyecto de Ley 025 de 2026** (general risk-tiered AI framework) | bill — **not law**; AI-statute-shaped, not electoral |
+| **Argentina** | expediente **3395-D-2026** (electoral synthetic content: definitions, labelling with traceability, local legal representative) | bill presented — **not in force** |
+| **Brazil** | **TSE Resolution 23,755/2026**; **Law 15,211/2025** (in force since 2026-03); **Decree 12,975/2026** (local legal representative and seat) | **IN FORCE — still the region's only binding case** |
+
+🥇 **The regional pattern is not the label, it is the LOCAL REPRESENTATIVE.** Chile's bill, Argentina's
+bill and Brazil's *in-force* Decree 12,975/2026 all require a legal representative domiciled in-country.
+**LATAM's convergent instrument is jurisdictional attachment, not metadata** — the opposite of China's
+and California's posture, and a different product: a *presence and escalation* obligation rather than a
+*pipeline* one.
+
+* **Mexico** (carried from pass 155): no AI-specific binding instrument in 2026; the 2026 reforms were
+  **copyright** (Art. 87 LFDA, 2026-05-14), labour and film. In September 2026 the President announced
+  an expert committee to set limits on AI; **several bills, none advanced.**
+* **Uruguay**: first in the region to sign the Council of Europe Framework Convention on AI (2025).
+* **Opportunity:** the **in-country representative** requirement is the cheapest compliance product in
+  the region and the one three jurisdictions are converging on. It needs no model, no pipeline and no
+  provenance tooling.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`156-G1`** — **the number of sanctioned providers is contradictory and unresolved.** One outlet's
+  headline says five while its own body says three 事業者, and a second source reports the press
+  release itself as saying three. Asahi, ITmedia and a law-firm note agree on **five** and name the
+  same five. **The primary (`www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000483.html`) is
+  unreachable and is mirrored nowhere — four `search/code` probes returned 0.** Recorded as five with
+  the contradiction stated. **Second reproduction of `155-P4`'s finding that a contradiction can live
+  INSIDE one source.**
+* **`156-G2`** — **no real report was retrieved.** The 令和7年度 publications exist as PDFs linked from
+  the 総務省 page. That host is outside this session's network allow-list. **`pdftotext` is installed
+  and there was nothing for it to read** — the tooling was present and the document was not.
+* **`156-G3`** — **the 指針's final text and its 統一的な公表様式 are unread.** 決定 2026-12-15,
+  告示 expected early January 2027. The *existence* of a unified form rests on a ministry digest
+  (`Gtank0420/kasumigaseki-daily`, 2026-12-16), not on the instrument.
+* **`156-G4`** — **India, carried from `155-G5`**: no India-specific instrument on this plane, a second
+  consecutive pass of probed-and-empty.
+* **Carried**: **EUR-Lex, 48th pass**; the 勧告's per-company grounds (which item each of the five
+  omitted) are not public in anything reachable.
+
+## Pass 156 (2026-12-26) — cross-region reading: **the duty became enforceable where it is least prescriptive, and the specification turned out to be free where everyone was worried about the licence**
+
+1. **The enforced limb is the document, not the behaviour — in every region, by different means.**
+   Japan sanctioned five providers for a **defective publication**, not for failing to remove
+   anything. The EU's platform is a *submission and retention* system. California and New York bind
+   *labels on files*. China names a *metadata standard*. **Across four regions the thing that
+   actually carries administrative consequence is the artefact a provider publishes about itself,**
+   and the thing that carries none is the editorial judgement underneath it. That is a consistent
+   commercial signal: **the sellable deliverable is a document pipeline, not a moderation engine.**
+
+2. **The region with the weakest view of enforcement has the only enforcement record.** Japan
+   deliberately put the *content* of the Article 27-2 measures beyond sanction — no penalties, no
+   mandated deletions, free-expression deference written into the 指針. And it is the only
+   jurisdiction on Earth that has fined or formally recommended against anyone on this plane, because
+   it attached the teeth to **第28条/第29条/第30条** — publish, report, be recommended against. **Soft
+   on the judgement, hard on the paperwork.** Pass 155 recorded only the first half and this pass
+   corrects it.
+
+3. **Regional postures, now four distinct species rather than three.** China names a **format**
+   (GB 45438). Korea names a **genus** and no species (machine-readable, format unnamed). Japan names
+   a **document, a deadline, a 42-leaf field list and soon a 様式** — and still **no serialisation**.
+   **LATAM names a person**: a legal representative domiciled in-country, converging across Chile's
+   bill, Argentina's bill and Brazil's in-force decree. **A client shipping to all four needs a
+   format, a flag, a document and a corporate presence — four unrelated workstreams**, which is why
+   Pattern 450's matrix needed a fourth column this pass.
+
+4. 🥇🥇 **The licence question on this plane is answered by statute, and this KB spent three passes
+   answering it with files.** 著作権法 **第13条** puts 法令 (一) and **告示・訓令・通達** (二) outside
+   copyright, and excludes from that only *government-made* compilations (四). The 指針 and its
+   統一的な公表様式 will be a **告示**. So: **Japan's entire specification stack is free, the private
+   GitHub mirrors' compilations are not, and the Commission's GPL-2.0 code never needed to be
+   touched.** The measured 58.8 % unlicensed rate across the mirror ecosystem constrains *reusing
+   those repositories as software* and constrains the *specification* not at all. **Extract the text;
+   do not fork the scraper.**
+
+5. **Nomination for pass 157 arises here, in `156-G2`:** this pass proved the duty is enforced and
+   could not read a single enforced document. **Every channel to a Japanese government host is shut —
+   resolver NXDOMAIN, proxy `connect_rejected`, `WebFetch` ENOTFOUND — and `pdftotext` sat installed
+   with nothing to read.** But `incore-database` demonstrated that a ministry **web page** can arrive
+   through the repository-mirror channel, which no previous pass had tried. **The nomination is to
+   find whether a designated provider's Article 28 publication itself has been mirrored, scraped or
+   quoted into any repository, and if so to run `validate.py` on a real document at last** — paying
+   `G66-7` for the 46th time with the only input that would discharge it.
+
+6. **What this KB got wrong about itself, measured.** The self-pollution of its own census is **not a
+   constant offset** (11, 2 and 5 hits across three queries), and one excluded total moved
+   **344 → 345 within this pass** with nothing published in between. **A `search/code` total is
+   neither a count (`152-R3`) nor a constant (`156-D4`) nor reproducible inside one session.**

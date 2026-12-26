@@ -9,6 +9,73 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 156) — 🥇🥇🥇 **the duty this KB has been modelling for nine passes was ENFORCED five months ago, and the grounds are the cheapest check in the validator, not the expensive one**
+
+**`156-P2` predicted that a real Article 28 report would fail on the 区分 partition obligation
+"because partitioned counts are the expensive part". It is REFUTED on that limb.** The grounds of
+the first enforcement action on Earth under a platform transparency-report duty are
+**公表すべき事項の全部又は一部が欠けていた** — all or part of the required matters **missing**.
+Presence. Not partitioning.
+
+| | |
+|---|---|
+| instrument | 情報流通プラットフォーム対処法 第28条 |
+| publication year | 令和7年度 (2025-04-01 … 2026-03-31) |
+| deadline the regulator APPLIED | **2026-05-31** |
+| 法第29条 報告徴収 | **2026-06-04**, 総情適第24号 |
+| 法第30条第1項 勧告 | **2026-07-24** (one source dates it 07-23) |
+| re-publication required by | **2026-08-31** |
+| follow-up reporting | by 2026-10-30, then every 3 months to 2027-04-30 |
+| recipients (most-supported figure) | **5** — Google LLC, X Corp., Meta Platforms Inc., 株式会社湘南西武ホーム, 株式会社ドワンゴ |
+
+**Replayed through pass 155's own validator** (`compose/code/p156-real-report/enforcement_replay.py`,
+**11/11 cases**, including both controls and the matched 区分 pair):
+
+| deficiency pattern | check that fires |
+|---|---|
+| whole item missing (either 5号 or 1号) | **C1 + C2** |
+| one leaf missing inside 4号 | **C3** |
+| leaf present but EMPTY inside 2号 | **C3** |
+| 区分 flattened on a **partitioned** leaf | C4 — *what `156-P2` predicted* |
+| 区分 flattened on a **non-partitioned** leaf | **nothing — conformant**, as it should be |
+| 5号 silently promoted to 6号, old 6号 dropped | C1 + C2 + C3 |
+| a 7-item document filed as the 6-item revision | **refused at the ADAPTER**, before scoring |
+
+**So the validator would have caught it — on C2 and C3, its two cheapest checks.** Nine passes of
+this KB's effort went into the 区分 asymmetry, which is the interesting part of the ordinance and
+was not the part anyone was punished for. **The commercial reading is the opposite of the research
+reading: the first thing to sell is a presence checker, and it is nearly free to build.**
+
+### 🥇🥇 The regulator's arithmetic agrees with this KB's repaired code — the first external validation the KB has had
+
+`155-D2` was the purest instrument defect the series has produced: the deadline computed one day
+late under 民法 143, **with a first control that re-derived the same wrong formula and reported 24
+green cases** (`155-R10`). This pass has something no previous pass had — **an external application
+of the same rule by 総務省 itself.** 令和7年度 reports were due **令和8年5月31日**.
+
+`deadline_external.py` runs pass 155's function against that date and against nine hand-written
+literals: **令和7年度 → 2026-05-31, AGREES.**
+
+### 🔴 …and reading 民法 143 in full found pass 155's function still wrong, in a branch it never reached
+
+民法 143(2) has a **ただし書** that pass 155 did not implement:
+
+> …最後の月に応当する日がないときは、**その月の末日に満了する**。
+
+Pass 155 clamps the corresponding day to the month's length and then subtracts a day. Where the
+final month has no corresponding day the correct answer is the **last day of that month**, not the
+day before the clamped day. Measured: **pass 155's function is wrong in 3 of 10 cases**, all of them
+proviso cases. **It is LATENT for Article 28** — 0 disagreements across 15 statutory publication
+years, because they all end 03-31 and so always start on the 1st — and it bites any period starting
+on the 29th, 30th or 31st. Fixed in `adapter._deadline`.
+
+### 🔴 Pass 155's "no penalties attached" is true of the measures and FALSE of the report
+
+Pass 155 recorded the 指針's measures as carrying no penalties. Correct, and it concealed the other
+half: **第30条 provides 勧告 and 命令 for breach of the publication duty, and a FINE where the
+第29条 report needed for publication is not made.** The measures layer is unenforceable by design;
+**the reporting layer is the enforceable limb, and it is the one that has actually been enforced.**
+
 ## 2026-12-26 (pass 155) — 🥇🥇🥇 **the statute is mirrored on GitHub eight times over and implemented nowhere: 39 path-classified hits are ALL statute dumps, so this pass built the generator**
 
 **The census that matters this pass is a negative one, and it is negative because the paths were

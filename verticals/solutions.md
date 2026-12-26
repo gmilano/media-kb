@@ -7961,3 +7961,69 @@ moderation pipeline, a 42-leaf schema with per-sub-item partitioning rules, a va
 machine-readable filing artefact — **built against a schema that changes on 2027-03-01 and whose
 subordinate instrument is currently out of step with its parent Act.** A reference implementation
 of exactly that, with controls, is in `compose/code/p155-article28/`.
+
+## Pass 156 (2026-12-26) — the platform question asked of the REGULATED PARTY: thirteen named companies, and a roster that moved twice in one year
+
+Passes 153–155 asked the platform question of pipelines and of reference designs. This pass can ask
+it of the only list that legally matters on this plane: **who is actually bound by Article 28.**
+`155-G4` recorded that "the 13 designated providers are never named in anything read this pass" and
+that the figure rested on a single press report. **The roster is named here.**
+
+### The designated providers under 法第二十条第一項
+
+Read from `incore-database/incore-database.github.io` `data/policies/3116.md` (9,735 B,
+**unlicensed**) — a scrape of the 総務省 page this environment cannot fetch — with the 2026 round
+from a mirrored ITmedia item (`oredakenonews/news-site`, **unlicensed**).
+
+| # | designated provider | service(s) named | designation date |
+|---|---|---|---|
+| 1 | **Google LLC** | YouTube | 令和7年4月30日 (2025-04-30) |
+| 2 | **LINEヤフー株式会社** | Yahoo!知恵袋, Yahoo!ファイナンス, LINEオープンチャット, LINE VOOM | 2025-04-30 |
+| 3 | **Meta Platforms, Inc.** | Facebook, Instagram, Threads | 2025-04-30 |
+| 4 | **TikTok Pte. Ltd.** | TikTok, TikTok Lite | 2025-04-30 |
+| 5 | **X Corp.** | X | 2025-04-30 |
+| 6 | **株式会社ドワンゴ** | ニコニコ — *less the services excluded by 施行規則 第8条第6項* | 令和7年5月29日 |
+| 7 | **株式会社サイバーエージェント** | Amebaブログ | 令和7年5月30日 |
+| 8 | **株式会社湘南西武ホーム** | 爆サイ.com | 2025-05 |
+| 9 | **Pinterest Europe Limited** | Pinterest | 2025-05 |
+| 10–13 | **ピクシブ** (pixiv), **note**, **ジェイスクエアード** (ガールズちゃんねる), 好き嫌い.com operator | — | **2026-08-31** |
+
+**Two structural facts matter more than the names.**
+
+1. 🥇 **The roster is not static.** During 2026 the 好き嫌い.com operator changed by business
+   transfer: **株式会社したらば was designated and the individual operator's designation was
+   REVOKED** under 法第20条第2項. A designation list is a *state*, not a constant — and an
+   individual natural person has been designated alongside Google and Meta, which is the most
+   striking fact on the list.
+2. 🥇 **Entry 6 is defined by subtraction.** ドワンゴ is designated for ニコニコ *except* the
+   services carved out by 施行規則 第8条第6項. **A compliance product cannot model "which platform
+   is in scope" without modelling an ordinance paragraph that removes parts of one.**
+
+**`156-P5` is therefore split.** Its first limb — the list can be named — **HIT**. Its second limb —
+"the count is **not** exactly 13" — is **REFUTED**: 9 + 4 = 13, and the de-designation was matched by
+a designation in the same transaction. But the reason the prediction was made stands: the figure is a
+**snapshot**. It changed twice in nineteen months.
+
+### What this means for a vertical platform
+
+There is still **no MAM, no CMS and no moderation platform that ships Article 28 reporting** — third
+consecutive pass of that negative. But the shape of the buyer is now precise, and it is unusual:
+
+* **Thirteen named companies worldwide**, five of them US-headquartered, one of them a natural person,
+  one of them a bulletin board run by a property company (株式会社湘南西武ホーム / 爆サイ.com).
+* **Five of the thirteen have already been found in breach** and are on a three-monthly reporting
+  cadence until 2027-04-30.
+* The smaller designees — 爆サイ.com, ガールズちゃんねる, 好き嫌い.com, note, pixiv — have **no
+  transparency-reporting function at all** and the same statutory duty as Google.
+
+**That asymmetry is the engagement.** Google, Meta, X and TikTok already run DSA reporting and need a
+*mapping*; the Japanese long tail needs the *whole thing* and cannot buy it anywhere. Pattern 453.
+
+### 🥇 And the licence objection to building it has been removed
+
+Every previous pass treated the specification's provenance as the risk. 著作権法 **第13条** items 一
+and 二 place 法令 **and 告示** outside copyright, and the 指針 — with the **統一的な公表様式** the
+Minister announced on 2026-12-15 — will be a 告示. **The official publication form, when it lands in
+early January 2027, is free to implement, free to redistribute and free to embed in a product.** The
+only encumbered artefact on this plane remains the Commission's GPL-2.0 platform, which nothing
+requires touching.

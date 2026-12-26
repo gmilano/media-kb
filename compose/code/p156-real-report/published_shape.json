@@ -1,0 +1,120 @@
+{
+ "_SYNTHETIC": "structure real, numbers invented - not any platform's data",
+ "publication_year": {
+  "start": "2025-04-01",
+  "end": "2026-03-31"
+ },
+ "publication_requirements": [
+  {
+   "ja": "インターネットを利用するものであること"
+  },
+  {
+   "ja": "電子情報処理組織により判読できるものであること"
+  }
+ ],
+ "sections": {
+  "1号 intake_requests": {
+   "requests_received_count": {
+    "reason": 11
+   }
+  },
+  "2号 art25_notifications": {
+   "art25p1i1_notified_count": {
+    "reason": 12
+   },
+   "art25p1i2_notified_count": {
+    "reason": 13
+   },
+   "art25p1_proviso_not_notified_reason": 104,
+   "art25p2_front_i1_notified_count": {
+    "reason": 15
+   },
+   "art25p2_front_i2_notified_count": {
+    "reason": 16
+   },
+   "art25p2_back_i1_notified_count": {
+    "reason": 17
+   },
+   "art25p2_back_i2_notified_count": {
+    "reason": 18
+   },
+   "art25p2_back_i3_notified_count_and_unavoidable_reason": {
+    "reason": 19
+   }
+  },
+  "3号 art27_sender_notice": {
+   "notice_measures_taken_count": {
+    "measure_type": 20,
+    "reason": 20
+   },
+   "notice_measures_omitted_reason": {
+    "measure_type": 21,
+    "reason": 21
+   }
+  },
+  "4号 takedown_status": {
+   "total_senders_or_suspended_senders_and_method": 112,
+   "user_reported_taken_and_not_taken_count": {
+    "reason": 23,
+    "measure_type": 23
+   },
+   "self_detected_taken_count": {
+    "reason": 24,
+    "measure_type": 24
+   },
+   "public_authority_requests_count": {
+    "reason": 25,
+    "measure_type": 25
+   },
+   "public_authority_taken_and_not_taken_count": {
+    "reason": 26,
+    "measure_type": 26
+   },
+   "court_orders_count": {
+    "reason": 27,
+    "measure_type": 27
+   },
+   "court_orders_taken_and_not_taken_count": {
+    "reason": 28,
+    "measure_type": 28
+   },
+   "service_suspension_count": {
+    "reason": 29,
+    "measure_type": 29
+   },
+   "ai_assisted_takedown_count": {
+    "reason": 30,
+    "measure_type": 30
+   },
+   "ai_assisted_service_suspension_count": {
+    "reason": 31,
+    "measure_type": 31
+   },
+   "takedown_appeals_count": 122,
+   "takedown_appeals_against_ai_count": 123,
+   "takedown_reversed_on_appeal_count": 124,
+   "takedown_reversed_on_appeal_ai_count": 125,
+   "suspension_appeals_count": 126,
+   "suspension_appeals_against_ai_count": 127,
+   "suspension_reversed_on_appeal_count": 128,
+   "suspension_reversed_on_appeal_ai_count": 129,
+   "specialists_expertise_and_training": 130,
+   "japanese_reading_reviewers_count_and_training": 131,
+   "staffing_and_technical_measures_description": 132,
+   "art26p3_newly_covered_information_types": 133,
+   "art26p4_materials_publication_method": 134
+  },
+  "5号 self_assessment": {
+   "eval_art22p1_request_method": 135,
+   "eval_art25_infringing_takedown_status": 136,
+   "eval_reasons_are_individual_and_specific": 137,
+   "eval_japan_user_staffing_and_technical_measures": 138,
+   "eval_art26p1_published_criteria_content": 139,
+   "eval_japan_user_takedown_status_excl_item2": 140,
+   "eval_information_circulation_status": 141
+  },
+  "6号 ministerial_catchall": {
+   "evaluation_criteria_and_changes_with_reasons": 142
+  }
+ }
+}

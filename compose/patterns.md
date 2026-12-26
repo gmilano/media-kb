@@ -22468,3 +22468,106 @@ plane, it is **four artefacts**, and a single implementation satisfies none of t
 
 **Commercial note.** Only item 1 is in this KB's existing engineering. Items 2–4 are each under a
 fortnight, and item 3 is the one with a date on it.
+
+## Pattern 451 — The presence checker first: build the cheap half of Article 28 conformance, because it is the half that gets enforced
+
+**Why this replaces the build order in Pattern 448.** Pattern 448 built the generator and validator
+together and treated the 区分 partition logic as the hard, valuable core. Measured in pass 156: the
+grounds of the only enforcement action on Earth under this duty are
+**公表すべき事項の全部又は一部が欠けていた** — items and leaves **missing**. Replayed through the
+validator (11/11 cases), that fires **C1, C2 and C3**. **C4 — the 区分 check, the expensive one —
+does not fire for the enforced grounds at all.**
+
+**Recipe.**
+
+1. **Take the field list, not the Act.** `kissge/elaws-history`
+   `all_xml/504/504M60000008039_20260527_508M60000008070/…xml` (74,324 B) → art. 18 → **42 leaves**.
+   Cross-read `lexifina/japan-law` `ministerial-ordinance/internal-affairs/2022/039/art-018.md`
+   (**CC0-1.0**). Do **not** source the field list from the Act: it states six headings (`155-R3`).
+2. **Key every item by statutory cross-reference, never by ordinal.** The 2027-03-01 amendment
+   inserts at 5 and renumbers 5→6, 6→7 (`155-R2`). `compose/code/p155-article28/schema_art28.py`
+   holds both revisions.
+3. **Ship C1+C2+C3 alone as v1.** Item count per revision, every item present at its revision's
+   ordinal, every leaf present and non-empty. This is ~80 lines and catches the enforced defect.
+4. **Add C4 (区分) as v2, per sub-item.** 19 of 42 leaves carry it; applying it item-wide fails a
+   conformant report (`155-D3`).
+5. **Add the adapter before you add anything clever** — see Pattern 452.
+
+**What this costs and what it buys.** v1 is a weekend. It is sufficient against the grounds five of
+the world's largest platforms were actually recommended against, and it is the only part a Japanese
+long-tail designee (爆サイ.com, note, pixiv, ガールズちゃんねる) can use without a data warehouse.
+
+---
+
+## Pattern 452 — Adapt the document, do not ask the client to emit your schema
+
+**The step pass 155 did not have and pass 156 had to build.** A published Article 28 report is a
+**document**: Japanese headings in statutory order, figures in a table, no keys, no revision marker.
+`validate.py` reads a mapping keyed by statutory cross-reference. **Those are not the same shape, and
+the gap between them is where every defect of pass 156 landed — three of four, all in the oracle
+rather than in the code.**
+
+**Recipe — `compose/code/p156-real-report/adapter.py`.**
+
+```
+published document → adapt() → keyed report → validate.py → verdict
+```
+
+* **Map headings by the statutory item NUMBER written in the heading** (`4号`, `第四号`), resolved
+  *through the declared revision*. Never by position in the document; never by matching heading prose.
+* **Refuse, do not coerce.** A heading claiming item 7 against the 6-item revision raises
+  `AdapterError` — the document never reaches conformance scoring. Pass 156 predicted this case would
+  fail at the *validator* and it fails at the *adapter*, which is the safer boundary (`156-D2`).
+* **Catch the silent renumber.** Promoting 5号 to 6号 and dropping the old 6号 produces **no illegal
+  heading**, so the adapter cannot refuse — only C1+C2+C3 catch it. Keep that case in the suite.
+* **Compute the deadline in the adapter**, with **both branches of 民法 143(2)**:
+
+  ```python
+  if start.day > last_day_of_final_month:   # ただし書 — no corresponding day
+      return date(y, m, last_day_of_final_month)      # …末日に満了する
+  return date(y, m, start.day) - timedelta(days=1)    # 応当する日の前日
+  ```
+
+  Pass 155 implemented only the second branch and is **wrong in 3 of 10 cases**, latent for Article 28
+  because its publication years always end 03-31. **External check: 総務省 applied 2026-05-31 to
+  令和7年度 and the repaired rule agrees** — the first time this KB's code has been validated against
+  an authority's own arithmetic.
+* **Never let a hand-written literal be the sole oracle.** `156-D1`: a control literal in this pass was
+  itself off by one and was caught only because two independent implementations agreed against it.
+
+---
+
+## Pattern 453 — Sell the mapping to the four, the whole thing to the nine
+
+**The buyer list on this plane is thirteen named companies, and it splits cleanly.**
+
+| segment | who | what they already have | what they need |
+|---|---|---|---|
+| **Mappers** | Google, Meta, X, TikTok (+ LINEヤフー, Pinterest) | mature DSA/global transparency reporting, one row per decision | a **DSA → Article 28 mapping**: 13 of 42 leaves have a counterpart column, **3 of 7 items map to nothing**, and the cardinality differs (row-per-decision vs document-per-provider-per-year) |
+| **Builders** | ドワンゴ, サイバーエージェント, 湘南西武ホーム (爆サイ.com), ジェイスクエアード (ガールズちゃんねる), ピクシブ (pixiv), note, したらば (好き嫌い.com) | essentially nothing | **the whole pipeline** — intake counts, notice counts, takedown counts partitioned by 区分, self-assessment (5号), deadline tracking, publication |
+
+**Why the second column is the real engagement.** Five of the thirteen have already been found in
+breach and report quarterly to 2027-04-30. The long tail carries **Google's statutory duty with none
+of Google's machinery** — including one **natural person** and a bulletin board operated by a property
+company. There is no MAM, CMS or moderation platform that ships this (third consecutive pass of that
+negative), and no permissive repository implements the schema (second consecutive pass,
+path-classified over 98 hits).
+
+**Wiring.**
+
+1. `p155-article28/schema_art28.py` — both revisions, keyed by cross-reference.
+2. `p156-real-report/adapter.py` — document in, keyed report out, deadline computed.
+3. `p155-article28/validate.py` — C1–C6; ship C1–C3 first (Pattern 451).
+4. `p155-article28/dsa_gap.py` — for the **mapper** segment only: the 42-leaf → 38-column map.
+5. **Plumbing, not schema**, from `digital-services-act/transparency-database` — submission,
+   validation, retention, researcher access (Pattern 449). **GPL-2.0: study the CC BY 4.0 data model,
+   do not link the code.**
+6. **Wait for the 告示** (early January 2027) and conform to its **統一的な公表様式**, which
+   著作権法 13(二) places outside copyright — **free to implement and redistribute.**
+
+**Two live risks, stated.** (a) 施行規則 art. 18's cross-references **go stale on 2027-03-01** —
+paras 6–7 point at the wrong items and new item 5 has no implementing paragraph; an amending ordinance
+cleared public comment on 2026-12-15 and is expected as a 告示 in early January 2027, so **anyone
+building to the current ordinance is building to a spec with a known expiry.** (b) Japan mandates
+machine-readability and **still names no serialisation**; a 様式 is a form, not an encoding, so **JSON
+remains a choice, not a requirement.**

@@ -14521,3 +14521,57 @@ HTTP 403 this KB has recorded for fifteen passes.** And `gh api repos/{owner}/{r
 outside the attached set (`148-R4`, 4th reproduction) **while `search/code` with a `repo:`
 qualifier is not** — which is how the Commission's schema, migrations and licence file were found
 after its metadata endpoint refused.
+
+## Pass 156 (2026-12-26) — the enforcement layer, and the first time a licence question on this plane has a categorical answer
+
+Pass 155 added the "obligation-sourcing layer" — the Act tells you a duty exists, the ordinance tells
+you what to build. This pass adds the layer under it: **who is bound, what happens when they get it
+wrong, and whether the specification can be used at all.**
+
+### Foundational, re-verified this pass (licence by bytes, 11 spellings, grant verb not badge)
+
+| repo | licence | bytes | why it is foundational here |
+|---|---|---|---|
+| [`lexifina/japan-law`](https://github.com/lexifina/japan-law) | **CC0-1.0** | 2,638 | per-article Act **and** ordinance **and** 著作権法 — the only mirror with a public-domain dedication and article-level paths |
+| [`wharfe/lex-diff`](https://github.com/wharfe/lex-diff) | **MIT** | 1,077 | commencement diffs; the only source that shows the 2027-03-01 renumbering as a diff |
+| [`Kohei-Wada/houritsu`](https://github.com/Kohei-Wada/houritsu) | **CC-BY-4.0** | 1,565 | independent Act mirror for cross-reading |
+| [`DaisukeHori/japan-law`](https://github.com/DaisukeHori/japan-law) | **CC0-1.0** | 7,048 | third Act mirror **and** `504M60000008039` — **new this pass** |
+| [`kissge/elaws-history`](https://github.com/kissge/elaws-history) | **none (11 spellings)** | — | still the only full 施行規則 XML with revision-stamped directories |
+| [`39la/gitlaw-jp`](https://github.com/39la/gitlaw-jp) | **none (11 spellings)** | — | Act `current.xml` — **new this pass** |
+| [`i4RP/japanese-law-data`](https://github.com/i4RP/japanese-law-data) | **none (11 spellings)** | — | three dated Act revisions in one tree — **new this pass** |
+| [`incore-database/incore-database.github.io`](https://github.com/incore-database/incore-database.github.io) | **none (11 spellings)** | — | **a scrape of the 総務省 page itself** — the designation roster — **new this pass** |
+| [`Gtank0420/kasumigaseki-daily`](https://github.com/Gtank0420/kasumigaseki-daily) | **none (11 spellings)** | — | **typed ministry daily digest** with `legal_basis` fields — **new this pass** |
+
+**Five new rows, every URL reached with `git ls-remote` and every licence probed in eleven
+spellings.** Per `147-R3`, `git ls-remote` proves reachability, not that an owner/name is current;
+per `148-R4`, `gh api repos/{owner}/{repo}` is refused for repositories outside this session's
+attached set, so **stars and push dates are deliberately absent from this table rather than
+guessed.**
+
+### 🥇🥇🥇 The categorical answer — 著作権法 第13条
+
+Every previous pass on this plane treated "what licence is the source under?" as the blocking
+question. For Japanese regulatory material **the question is answered by statute, not by a file**:
+
+| item | covers | consequence for Globant |
+|---|---|---|
+| 一 憲法その他の法令 | the Act (413AC0000000137) and the 省令 (令和四年総務省令第三十九号) | free |
+| **二 告示、訓令、通達** | **the 指針 — promulgated as a 告示, early January 2027 — and the 統一的な公表様式 it will define** | **free** |
+| 三 judgments, quasi-judicial determinations | the 勧告 reasoning, if ever published as such | free |
+| **四 translations/compilations BY A GOVERNMENT BODY** | **private GitHub mirrors are NOT within this exclusion** | the compilation is the mirror's own work |
+
+**This is the first plane in this KB where the specification is categorically free and the reference
+implementation is categorically encumbered.** The Commission's platform is GPL-2.0; Japan's entire
+specification stack — Act, ordinance, guideline, publication form — sits outside copyright by
+operation of 著作権法 13. Read verbatim this pass from `lexifina/japan-law`
+`act/1970/048/art-013.md`, 1,048 B.
+
+### What is still NOT here, stated because silence looks like coverage
+
+* **No implementation of the Article 28 schema exists in any permissive repository** — second pass
+  running, now path-classified over 98 hits plus four zero-return probes for the enforcement action
+  itself.
+* **The closest artefact is a design document, not code**: `shoito/rebuilds`
+  `systems/app-store/docs/decisions/0092-transparency-report-pipeline.md` — **unlicensed**.
+* **The published reports themselves are not in any repository.** They are PDFs on
+  `www.soumu.go.jp`, which this environment cannot reach (`156-G2`).

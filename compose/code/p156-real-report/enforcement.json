@@ -1,0 +1,45 @@
+{
+  "_what_this_is": "The first enforcement action on Earth under a platform transparency-REPORT duty, as measured in pass 156. SOURCE GRADE: SECONDARY. The primary press release (www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000483.html) is NOT retrievable from this environment - the host is outside the session's network allow-list (NXDOMAIN at the resolver, connect_rejected/403 at the proxy). No repository mirror of it exists: four probes of search/code returned 0. Every field below therefore comes from WebSearch result summaries of news and law-firm write-ups and is marked as such. Per 147-R5 nothing here is presented as a verbatim quotation of the press release.",
+  "instrument": "\u60c5\u5831\u6d41\u901a\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u5bfe\u51e6\u6cd5 (\u5e73\u6210\u5341\u4e09\u5e74\u6cd5\u5f8b\u7b2c\u767e\u4e09\u5341\u4e03\u53f7)",
+  "duty_breached": "\u7b2c28\u6761 - annual publication of \u9001\u4fe1\u9632\u6b62\u63aa\u7f6e\u306e\u5b9f\u65bd\u72b6\u6cc1\u7b49",
+  "publication_year": "\u4ee4\u548c7\u5e74\u5ea6 (2025-04-01 .. 2026-03-31)",
+  "deadline_applied_by_regulator": "2026-05-31",
+  "deadline_rule": "\u6bce\u516c\u8868\u5e74\u5ea6\u7d4c\u904e\u5f8c\u4e8c\u6708\u4ee5\u5185 (\u65bd\u884c\u898f\u5247 art.18 para 1) + \u6c11\u6cd5 143",
+  "enforcement_chain": [
+    {"step": 1, "basis": "\u6cd5\u7b2c29\u6761", "what": "\u5831\u544a\u5fb4\u53ce (compulsory report)", "date": "2026-06-04", "doc_no": "\u7dcf\u60c5\u9069\u7b2c24\u53f7"},
+    {"step": 2, "basis": "\u6cd5\u7b2c30\u6761\u7b2c1\u9805", "what": "\u52e7\u544a (recommendation)", "date": "2026-07-24", "note": "one source dates it 2026-07-23"},
+    {"step": 3, "basis": "\u52e7\u544a\u306b\u4f34\u3046\u8981\u6c42", "what": "re-publication of corrected material", "date": "2026-08-31"},
+    {"step": 4, "basis": "follow-up reporting", "what": "status report by 2026-10-30, then every 3 months", "date": "until 2027-04-30"}
+  ],
+  "parties_recommended": {
+    "count_most_supported": 5,
+    "names": ["Google LLC", "X Corp.", "Meta Platforms, Inc.", "\u682a\u5f0f\u4f1a\u793e\u6e58\u5357\u897f\u6b66\u30db\u30fc\u30e0", "\u682a\u5f0f\u4f1a\u793e\u30c9\u30ef\u30f3\u30b4"],
+    "CONTRADICTION": "One outlet's HEADLINE says 5 companies while its own BODY says 3 \u4e8b\u696d\u8005, and a second source reports the press release itself as saying 3. Asahi, ITmedia and a law-firm note agree on 5 and name the same 5. Recorded as 156-G1 and NOT resolved: the primary is unreachable. Second reproduction of 155-P4's finding that a contradiction can sit INSIDE one source rather than between two."
+  },
+  "grounds": {
+    "ja": "\u516c\u8868\u3059\u3079\u304d\u4e8b\u9805\u306e\u5168\u90e8\u53c8\u306f\u4e00\u90e8\u304c\u6b20\u3051\u3066\u3044\u305f",
+    "en": "all or part of the matters required to be published were MISSING",
+    "NOT": "not a failure to take down content; a procedural defect in the PUBLICATION itself",
+    "maps_to_validator_checks": ["C2", "C3"],
+    "does_not_map_to": ["C4"],
+    "why_it_matters": "156-P2 predicted a real report would fail on the \u533a\u5206 partition obligation (C4). The actual regulatory grounds are PRESENCE (C2/C3). The cheapest check in the validator is the one that was enforced against five of the largest platforms on Earth."
+  },
+  "items_in_force_at_breach": {
+    "revision": "v2026",
+    "count": 6,
+    "headings": [
+      "1\u53f7 \u7533\u51fa\u306e\u53d7\u4ed8\u72b6\u6cc1",
+      "2\u53f7 \u7b2c25\u6761\u306e\u901a\u77e5\u306e\u5b9f\u65bd\u72b6\u6cc1",
+      "3\u53f7 \u7b2c27\u6761\u306e\u901a\u77e5\u7b49\u306e\u5b9f\u65bd\u72b6\u6cc1",
+      "4\u53f7 \u9001\u4fe1\u9632\u6b62\u63aa\u7f6e\u306e\u5b9f\u65bd\u72b6\u6cc1",
+      "5\u53f7 1\u53f7\u304b\u30894\u53f7\u306b\u3064\u3044\u3066\u306e\u81ea\u5df1\u8a55\u4fa1",
+      "6\u53f7 \u305d\u306e\u4ed6\u7dcf\u52d9\u7701\u4ee4\u3067\u5b9a\u3081\u308b\u4e8b\u9805"
+    ],
+    "agrees_with_schema": true
+  },
+  "penalty_position": {
+    "measures_under_27_2": "no penalties attached to the CONTENT of the measures",
+    "publication_duty_under_28": "\u52e7\u544a and \u547d\u4ee4 under \u7b2c30\u6761, plus a FINE where the \u7b2c29\u6761 report needed for publication is not made",
+    "correction_to_pass_155": "Pass 155 recorded 'no penalties attached'. That is true of the 27-2 measures and FALSE of the Article 28 publication duty, which is the enforceable limb - and the limb that has now actually been enforced."
+  }
+}

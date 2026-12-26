@@ -10,6 +10,96 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 156) — 🥇🥇 **the infrastructure finding: the mirror channel reaches ministry WEB PAGES, not just statute XML — and the channel this KB depends on is 58.8 % unlicensed**
+
+### The method extension
+
+Passes 152–155 used the repository-mirror channel to read **statute text** when the canonical host
+refused. This pass needed something different: a **ministry web page** — the 総務省 page that lists
+the designated providers and links the published reports. `www.soumu.go.jp` is unreachable from here
+by **all three** channels (resolver NXDOMAIN, agent proxy `connect_rejected`/403, `WebFetch`
+ENOTFOUND). It was read anyway:
+
+| repository | path | bytes | what it is |
+|---|---|---|---|
+| [`incore-database/incore-database.github.io`](https://github.com/incore-database/incore-database.github.io) | `data/policies/3116.md` | **9,735** | a **scrape of the 総務省 ihoyugai page itself** — designation roster with dates, the 様式 1–5 list, the guideline summaries |
+| [`Gtank0420/kasumigaseki-daily`](https://github.com/Gtank0420/kasumigaseki-daily) | `docs/data/daily/2026-12-16.json` | **57,693** | a **structured ministry daily digest**, with `legal_basis.laws[]`, `policy_stage` and `stakeholders[]` fields — dated the day after the 指針 press conference |
+
+**`Gtank0420/kasumigaseki-daily` is the most useful single artefact this plane has produced**, and it
+is not a statute mirror: it is a *typed* digest of ministry announcements. Its 2026-12-16 record
+carries 第27条の2, 第28条, 第29条 and 第30条 as explicit `legal_basis` entries, the three-layer
+structure (法律 / 総務省令 / 告示) in a `note` field, and the consultation arithmetic — **6,132
+comments, 6,120 of them from individuals.** Both repositories are **unlicensed**.
+
+### 🥇 The licence census, and why its headline number does not mean what it looks like
+
+`verify_repos.sh` (11 spellings, whitespace normalised, classified by grant verb):
+
+**10 of 17 repositories carry no licence file at all — 58.8 %.** Highest this KB has measured.
+
+And then 著作権法 **第13条**, read verbatim this pass (`lexifina/japan-law`,
+`act/1970/048/art-013.md`, 1,048 B, **CC0-1.0**), makes that number much less alarming and much more
+precise. Items 一 and 二 put **法令 AND 告示・訓令・通達** outside copyright altogether. Item 四
+excludes translations and compilations **made by a government body** — and therefore **does not**
+exclude a private one.
+
+> **The statutory text inside an unlicensed mirror is free to extract. The mirror's own compilation
+> is not free to fork.**
+
+So the 58.8 % is a real constraint on *reusing these repositories as software* and **no constraint
+at all** on the *specification* Globant needs. See `verticals/solutions.md` and Pattern 452.
+
+### `155-R7` reconfirmed, and it cost nothing to confirm
+
+`digital-services-act/transparency-database` is found to be **GPL-2.0** only via **`LICENCE.txt`** —
+the British spelling. Ten other spellings, including every American form, return 404. A dependency
+scanner probing one spelling reports the European Commission's own repository as unlicensed; one
+reading `composer.json` reports it as **MIT** (`155-R6`), because the file is still the unmodified
+`laravel/laravel` skeleton. **Three signals, three answers, and the grant is the one in the British
+spelling.**
+
+### 🔴 This KB now pollutes its own census, measured one pass after publishing
+
+| query | total | excluding `gmilano/media-kb` | this KB's own hits |
+|---|---|---|---|
+| `"送信防止措置の実施状況"` | **44** | **39** | **5 — 11.4 %** |
+| `"大規模特定電気通信役務提供者"` | **109** | **98** | **11 — 10.1 %** |
+| `"情報流通プラットフォーム対処法"` | **347** | **345** | **2 — 0.6 %** |
+
+Pass 155 reported "39 hits" and was right **at the time** — its census ran before its own commit.
+The identical query now returns 44. **The pollution is worst on the rarest token, which is exactly
+where the measurement matters.**
+
+🔴 **`156-D4`, and it is the most instructive defect of this pass.** The three rows above were first
+written with the totals *inferred* — this KB appeared 5 times in the rarest query, so 5 was carried
+across to the other two and the totals written as 103 and 349. **Measured, the offsets are 11, 2 and
+5.** The self-pollution is **not a constant**: it depends on which of this KB's files happen to
+contain each token, so it must be measured per query and can never be back-computed from another
+one. Worse, `"情報流通プラットフォーム対処法"` returned **344** excluded early in this pass and
+**345** forty minutes later, with nothing published in between — **GitHub's code index is eventually
+consistent, so a `search/code` total is not reproducible even inside a single session.** Two rules
+follow: measure both limbs of every census, and never publish a count as though it were stable
+(`152-R3` was about totals as counts; this is about totals as *constants*). `-repo:gmilano/media-kb` is mandatory on every `search/code` probe
+from this pass onward — the rule healthcare reached as `3052-R3`, reproduced in media for the first
+time. Controls this pass: `"transparency report"` → 68,864; a nonsense token → 0.
+
+### Census, path-classified rather than counted (`152-R3`, `155-P1b` carried)
+
+Of 98 hits on `"大規模特定電気通信役務提供者"`: statute dumps in `all_xml/`, `laws/`, `doc/`,
+`raw/`, `output/laws/markdown/`, `ref_json/` dominate as before. **Non-statute paths, all read:**
+two news mirrors, two ministry scrapes above, `incore-database` policy pages (one of which turned
+out to be 放送法 and one 個人情報保護法 — *not* the 勧告), a regulation-watcher test fixture
+(`vicberger-com/regwatch`), IPA exam-prep notes, and
+[`shoito/rebuilds`](https://github.com/shoito/rebuilds), which contains
+`systems/app-store/docs/decisions/0092-transparency-report-pipeline.md` and
+`systems/x/docs/decisions/0041-legal-requests-and-transparency.md` — **design documents for a
+transparency-report pipeline, unlicensed, and still not an implementation of Article 28's schema.**
+
+**`155-P1b` holds for a second pass: zero schemas, zero migrations, zero generators.** Four probes
+for the 勧告 itself (`"01ryutsu02_02000483"`, `"公表義務の違反に係る勧告"`, `"総情適第24号"`,
+`"情報流通プラットフォーム対処法第28条"`) returned **0**. The enforcement action is not mirrored
+anywhere on GitHub.
+
 ## 2026-12-26 (pass 155) — 🥇🥇 **the infrastructure reference and the schema reference are two different repositories, and this KB had been treating one as both**
 
 Pass 154 named the European Commission's transparency platform the reference design for Japan's

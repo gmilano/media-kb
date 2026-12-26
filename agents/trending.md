@@ -1,13 +1,69 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 📈 Trending Media AI Agents — append-only log
 
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
+
+## 2026-12-26 (pass 151) — 🥇🥇🥇 **the text of GB 45438 is readable after eight passes, and it names no container — so the problem that blocked this KB for six passes was never a standards violation**
+
+**Headline.** `search/code` on the standard's own normative formula `本文件规定了` returned the
+**normative text of GB 45438—2025** — 19 pages, `pdftotext`-extracted from the official PDF, with the
+national-standard masthead and the source PDF's SHA-256. Reading it settles five things this KB had
+published from implementations only, and one of them is a correction to this KB's own four-pass arc:
+
+* **Clause 6.1 a) makes FIVE elements mandatory**, not seven and not three. Annex E specifies seven
+  **fields**; `ReservedCode1` and `ReservedCode2` are "可存储" — *may* store. This KB published "seven
+  keys"; the mandatory subset is five.
+* **The envelope is `{"AIGC": {…}}`** — a nested object. The Apache-2.0 implementation this pass read
+  writes the seven fields **flat**, without the wrapper Annex E b) requires.
+* **Clause 6.1 a) fixes only that the field NAME must contain "AIGC".** The `TC260` namespace is a
+  choice, not a requirement.
+* **`Label` is a three-valued enum**: `1` = is AI-generated, `2` = may be, `3` = suspected. Pass 144
+  recorded five implementations disagreeing on `Label`'s value domain; the text settles it.
+* **Clause 6.1 c): only ONE copy of the file-metadata implicit label may be retained.** No
+  implementation in this KB records this, and it constrains the post-packager sidecar architecture
+  passes 148–150 built: a producer label plus a propagator label is **two**.
+* **No container is named anywhere in the normative text.** Not MP4, not PNG, not JPEG, not XMP, not
+  EXIF. Annexes F.1–F.3 are figures. **The container boundary that stopped passes 145, 146, 147, 148,
+  149 and 150 is unspecified by the standard**, which is why five implementations disagree and why
+  ffmpeg's `mov/mp4` muxer dropping the keys violates nobody's rule.
+
+**Correction to this KB, stated plainly.** Pass 149 published that a byte-identical CMAF init segment
+"validates as `Trusted` named `.mp4` and returns `type is unsupported` named `.m4s`". Measured at
+`c2pa-rs` `f7f8d68` with byte-identical arms: the **read** path sniffs the container and is
+extension-independent — both arms return `JumbfNotFound` identically. The extension gate is on the
+**write** path only. The asymmetry was never recorded.
+
+**The contribution the nomination asked for was built, and the nomination was wrong about its cost.**
+`Error::UnsupportedType` is a **unit variant returned from 80 sites across 29 files**. Three real,
+public sites were patched before the message changed for a signing client, because the gate is
+`store/store_io.rs:680` — whose own comment already explains the cause. Recommended patch: **+59/−6
+across 5 files**, one gate, FFI mapping updated, and the upstream test it breaks updated with it.
+
+| Repo | Licence (bytes) | Stars | Push | Why it is here |
+|---|---|---|---|---|
+| [wangzhishou/OneBox](https://github.com/wangzhishou/OneBox) | Apache-2.0 (11,357 B) | 1,311 | 2026-12-25 | Annex E XMP writer/parser; PNG + JPEG only |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 🔴 AGPL-3.0 (34,523 B) | 1,762 | 2026-12-25 | fullest implicit-labelling pipeline, unusable as a base |
+| [sunyifeisb-art/legalwork](https://github.com/sunyifeisb-art/legalwork) | NOASSERTION | 71 | 2026-09-16 | carries the GB 45438 text mirror |
+| [AiYuSherry/data-compliance-review](https://github.com/AiYuSherry/data-compliance-review) | NOASSERTION | 4 | 2026-05-29 | second, independent copy of the same mirror |
+| [dream-num/openworkspace](https://github.com/dream-num/openworkspace) | Apache-2.0 (11,368 B) | 1,098 | 2026-12-25 | non-media platform treating GB 45438 as a platform standard |
+
+**Also this pass.** California **AB 853** (Chapter 674, Statutes of 2025) becomes operative for large
+online platforms on **2027-01-01** and forbids knowingly stripping standards-compliant provenance
+from distributed content, *"to the extent technically feasible"* — **refuting** this KB's four-pass
+claim that no in-force instrument reaches the carriage layer. **And pass 150's one-flag remedy is
+what removes the "technically infeasible" defence.**
+
+🔴 **Instrument honesty.** Seven defects this pass, every one caught by its own control, two of them
+inversions. The firing census of the policy substrate (`151-P3`) **never ran**: this session's own
+permission layer refused it twice, and the refusal was not routed around. `150-G6` carried unreduced.
+
+---
 
 ## 2026-12-25 (pass 150) — 🥇🥇🥇 **the blocking default belongs to ONE muxer: 0 of 3 other packagers name the init segment `.m4s`, and the fix is a flag, not a patch**
 

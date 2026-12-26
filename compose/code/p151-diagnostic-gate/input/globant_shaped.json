@@ -1,0 +1,39 @@
+{
+  "actor": { "id": "creator-0001", "type": "individual" },
+  "brand": { "name": "ExampleCo", "sector": "consumer_software" },
+  "relationship": { "type": "paid_creator", "authority": "limited", "compensation": { "model": "flat_fee" } },
+  "content": {
+    "id": "promo-ai-2026-q4",
+    "media_type": "video",
+    "language": "en",
+    "category": "commercial",
+    "is_advertisement": true,
+    "generation_method": "ai",
+    "identity": { "type": "ai_agent" },
+    "creator": { "type": "paid_creator" },
+    "advertiser": { "name": "ExampleCo" },
+    "audience": {
+      "geos": ["US", "BR", "MX", "IN", "KR", "AE", "SG", "JP", "GB", "NG", "SA", "TR"],
+      "category": "general"
+    },
+    "ai_disclosure": {
+      "is_ai_generated": true,
+      "labeled": false,
+      "machine_readable": false,
+      "human_visible_label": false,
+      "voice_synthesis": true,
+      "deepfake_label_visible": false,
+      "onetime_notice_delivered": false
+    },
+    "disclosure": { "labels": [], "placement": "none" },
+    "claims": { "performance_claims": true, "unsubstantiated": true, "health_claim": false },
+    "compensation": { "model": "flat_fee" },
+    "targeting": { "method": "behavioural", "methods": ["behavioural"], "uses_personal_data": true, "consent": { "pdpa": false } },
+    "delivery": { "channel": "social", "type": "feed" },
+    "platform": { "size_category": "large", "daily_turkish_users": 1200000, "tr_local_representative": false, "local_representatives": { "tr": false } },
+    "regulatory_clearances": {},
+    "metadata": { "ai_generated_flag": false },
+    "origin": { "foreign": true },
+    "context": { "election_period": false }
+  }
+}

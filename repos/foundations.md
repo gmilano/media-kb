@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -14254,5 +14254,41 @@ exist in the tree and **all three are inside `#[test]` blocks**, classified by p
 counted (`147-R4`); counting them as decision sites would have overstated the gate by 150 %.
 
 ### 🔴 Gap carried: `141-G3`, ELEVENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 151 (2026-12-26) — the foundation layer measured against the standard, not against its users
+
+All rows verified 2026-12-26 by `git ls-remote` (existence), `search/repositories` (stars, push) and
+licence **by bytes** across 22 spellings (`compose/code/p151-diagnostic-gate/licence_bytes.sh`).
+
+### The provenance foundation, re-measured at a pinned commit
+
+| Repo | Licence (by bytes) | Stars | Push | Why it is foundational |
+|---|---|---|---|---|
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** — `LICENSE-MIT` 1,083 B (grant verb present **after whitespace normalisation**), `LICENSE-APACHE` 11,335 B | 470 | 2026-12-24 | The reference implementation every C2PA claim in this KB is checked against. Pinned here at `f7f8d6884f09ce95b4a0fccf617463d7d5b639c5`. |
+| [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) | **Apache-2.0** — `LICENSE` 11,357 B, `NOTICE` 1,181 B, no rider over the whole file | 1,311 | 2026-12-25 | The only **permissive** Annex E XMP writer this KB has found. 5,076 B of Kotlin, no dependency beyond the standard library. |
+| [`johncrestani1/m3m3tic`](https://github.com/johncrestani1/m3m3tic) | **Apache-2.0** — `LICENSE` 10,768 B | 0 | 2026-07-23 | 20-jurisdiction labelling duty as executable policy. Half of it does not execute. |
+| [`dream-num/openworkspace`](https://github.com/dream-num/openworkspace) | **Apache-2.0** — `LICENSE` 11,368 B, `NOTICE` 1,114 B | 1,098 | 2026-12-25 | Treats GB 45438-2025 AIGC metadata as a first-class platform standard beside OIDC / SCIM / JMAP. |
+| [`JuneYaooo/rea-video`](https://github.com/JuneYaooo/rea-video) | **Apache-2.0** — `LICENSE` 11,340 B, `NOTICE` 84 B (verb present in both) | 21,862 | 2026-12-25 | The largest permissive repository this pass touched. Its `docs/decompose.md` reasons about GB 45438 implicit labels and C2PA **as forensic signals** — "strong when present; often stripped by platforms". |
+
+**Five rows.** The last is the finding worth carrying: a 21,862★ permissive video-analysis project
+treats the provenance field as **evidence that platforms remove**, which is the same fact passes
+147–150 measured from the writing side, arrived at independently from the reading side.
+
+### 🔴 Licence-reading corrections this pass forces on itself
+
+* **`c2pa-rs` is dual-licensed and this KB says so.** `LICENSE-MIT` is 1,083 B. Under healthcare's
+  `3052-R6` formula (`1,057 B + len(holder)`) that implies a 26-character holder; the point is not
+  the arithmetic but that **a byte count is not an identity test** (`148-R3`) and was not used as one.
+* **A whole-file rider screen flagged every copyleft licence**, because `Additional Terms` is the
+  heading of **clause 7 of the canonical GPL and AGPL text**, and `additional terms` appears once in
+  canonical Apache-2.0. Fixed, then re-tested against a synthetic `Commons Clause` rider on an MIT
+  grant to prove the fix did not create a false negative (`149-R3`). **A rider screen without a
+  copyleft exclusion reports a rider on every GPL repository on Earth.**
+
+### 🔴 Gap carried: `141-G3`, TWELFTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

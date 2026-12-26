@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -31366,3 +31366,177 @@ proved the layer below it is decided by `Path::extension()`.
 a patch and disproved it, pass 149 built the signer and validated it, pass 150 found the remedy is a
 flag and verified it against stock upstream and wrote a failing-first test against a third party's
 repository. **None of it has run against a client system.** The debt is reported as reduced, not closed.
+
+---
+
+## Opportunities by region — pass 151 (2026-12-26): the DIAGNOSTIC plane, **the first plane in this KB where a region's statute reaches the layer this KB spent four passes proving was unregulated — and where this KB's own engineering removes that statute's escape hatch**
+
+Four regions, four `###` subsections, as this file has carried them since pass 100. Nothing below is
+a LATAM-only finding and nothing below is a LATAM-shaped gap.
+
+### North America
+
+**Instrument state.** The region's posture changed this pass, and it changed at the layer that
+matters. **California AB 853**, the California AI Transparency Act amendments (**Chapter 674,
+Statutes of 2025**), becomes operative for **large online platforms** — over **2,000,000 monthly
+users** — on **2027-01-01**. It requires a platform to **detect** whether content it distributes
+carries provenance data compliant with a widely adopted specification from an established
+standards-setting body, to make that data **inspectable by users**, and **not to knowingly strip**
+compliant provenance data or digital signatures from content it receives or distributes, **"to the
+extent technically feasible"**. Distributing tools designed to remove such disclosures is prohibited.
+Capture-device embedding duties follow on **2028-01-01**, for devices first produced for sale in
+California on or after that date. Reported civil penalties are **$5,000 per violation**, with sources
+disagreeing on whether that accrues daily — recorded as disputed, not resolved.
+
+Carried and unchanged: New York's synthetic-performer disclosure law in force **2026-06-09** ($1,000
+first violation, $5,000 subsequent, advertising in any medium, liability on advertiser or creator
+rather than carrier); California SB 1050's synthetic-performer ad disclosure; SB 942's operative date
+deferred to **2026-08-02**; NCSL's count of **31 states** with political synthetic-media laws as of
+2026-12-04. New this pass: a **New York measure covering synthetic image metadata signed in December
+2026**, with secondary sources unable to confirm whether video falls inside it — recorded as a gap
+(`151-G2`), not as coverage. Federal posture remains contested and **no state AI law has been
+preempted to date**.
+
+**Opportunity — and it is the largest this plane has produced.** AB 853's duty is bounded by
+*"technically feasible"*. Passes 147–150 established that an ffmpeg-based delivery chain destroys a
+C2PA manifest in every delivery profile with exit code 0, and pass 150 established that the remedy is
+**one flag** (`-init_seg_name`), verified against stock unmodified `c2pa-rs`. **Once a one-flag
+remedy is published and reproducible, "technically infeasible" stops being available as a defence.**
+The commercial product is therefore not a labelling tool: it is a **platform-side provenance
+preservation audit** that tells a large online platform, before 2027-01-01, which of its delivery
+profiles strip the field and which one flag fixes each. Globant can run that audit today with
+instruments already committed to this KB.
+
+🔴 **Policy-substrate warning specific to this region, carried from pass 150 and re-measured:**
+`m3m3tic`'s **US and Canadian policies are both in the half that does not parse** under OPA 1.23.3,
+and both are **absent from `policy_registry`** — which this pass established is, in effect, the
+manifest of the loadable half. A North America engagement adopting that substrate as-is would ship
+two dead policies and would not be warned by the registry.
+
+### EMEA
+
+**Instrument state.** Article 50 of the **EU AI Act** has been generally applicable and enforceable by
+national competent authorities since **2026-08-02**; the Commission's transparency guidelines were
+published **2026-07-20**. The **Digital Omnibus on AI** reached political agreement and the European
+Parliament adopted its position by **569 to 45**. Its effect on this plane is narrow and was
+mis-reported in the roundups: Articles **50(1), 50(3) and 50(4) are untouched**. The only
+postponement is **Article 50(2)**'s machine-readable marking duty **for systems already on the market
+before 2026-08-02**, whose grace period ran to **2026-12-02** — **twenty-four days before this pass,
+and already expired.** One secondary source gives 2027-02-02; the later sources consistently give
+2026-12-02, and this KB records the earlier date as superseded. The high-risk regime moved to
+**2027-12-02**, Annex I to **2028-08-02**.
+
+The media-specific fact worth more than the dates: **the AI Act exempts products that provide
+exclusively non-user-generated video game, television, streaming, film or interactive experiences.**
+A broadcaster's own output can fall outside Article 50 while the same company's user-generated or
+advertising surfaces fall inside it. That is a scoping question, not a technology question, and it is
+the first thing to settle in an EMEA engagement.
+
+**Opportunity.** Article 50(2) demands machine-readable marking and **names no standard**; AB 853
+demands preservation of marking compliant with *"a widely adopted specification from an established
+standards-setting body"*. A single C2PA-based implementation satisfies both, and the EMEA engagement
+is the one that can be sold on a **deadline that has already passed** rather than one approaching.
+🔴 `m3m3tic`'s **EU Article 50 policy is in the broken half** — the substrate is most dead exactly
+where this region's duty is most live.
+
+### APAC
+
+**Instrument state, now readable against the standard itself for the first time in eight passes.**
+China's labelling measures, issued by the CAC with three other agencies, took effect **2025-09-01**
+alongside the mandatory standard **GB 45438—2025**, whose normative text this pass read (19 pages,
+`ICS 35.030`, `CCS L 80`). From the text: **five mandatory elements** under clause 6.1 a), **seven
+fields** in Annex E, a **three-valued** `Label` (1 / 2 / 3), a `{"AIGC": {…}}` envelope, a
+**single-copy** rule in clause 6.1 c), and **no container named anywhere**. Enforcement moved in 2026:
+secondary reporting describes the CAC directing local authorities against the **Jianying** and
+**Maoxiang** apps and the **Jimeng AI** website in **April 2026** for labelling failures, an **NRTA**
+campaign against "AI-modified" videos in **January 2026**, Zhejiang alone intercepting **over 25
+million** non-compliant items, and the **SPC's Opinions on Hearing AI Disputes, Fa Fa [2026] No. 10,
+issued 2026-09-07**. Those enforcement details come from law-firm notes and commentary, **not CAC
+primary documents**, and are marked accordingly. Korea's **AI Basic Act** is in force from
+**2026-01-01**. Latham & Watkins (September 2026) sorts the region into binding risk-based frameworks
+(South Korea, Vietnam), targeted rules (China), and a third class the available text cut off.
+
+**Opportunity.** APAC is the only region whose duty is **specified to the field name** — and the
+field it specifies has **no container**, which is precisely the engineering gap. A Chinese-market
+engagement needs an implementation decision the standard declines to make, and the single-copy rule
+in clause 6.1 c) makes that decision architectural: a producer label plus a propagator label is two
+copies and is non-conformant. **This KB's post-packager sidecar architecture, built across passes
+148–150, must be re-examined against clause 6.1 c) before it is recommended to a Chinese client.**
+That re-examination is nominated for pass 152.
+
+### LATAM
+
+**Instrument state.** `142-G7` reaches its **eleventh** pass and finally has dates rather than
+silence. Brazil's **PL 2338/2023**: the Chamber of Deputies approved **urgency on 2026-12-16 by 298
+votes to 154 with 2 abstentions**, then **postponed the floor vote from 2026-12-21 to early February
+2027** after business groups asked for more review time. Bill **6,237/2025**, a government bill
+proposing a National System for AI Development, Regulation and Governance, was attached to it in
+March 2026. Separately and already binding: **TSE Resolution No. 23,755/2026** addresses deepfakes
+and fabricated, manipulated or synthetic content in **electoral advertising** — an electoral
+instrument, not a general labelling duty, and this KB records the distinction. Brazil's child and
+adolescent statute has been in force since **March 2026**, with a decree imposing duties on
+generative AI services accessible to minors. In Mexico, several AI bills remain pending with none
+advanced; President Sheinbaum announced an expert-committee route in **September 2026**. **Uruguay**
+remains the region's first signatory to the Council of Europe AI framework convention (2025). Baker
+McKenzie's assessment stands: **no country in the region has a mature, harmonised AI regime.**
+
+**Opportunity.** The region's binding instruments are **electoral and child-protection**, not
+media-provenance — so a LATAM engagement is sold on **election cycles and minors' safety**, with the
+provenance stack as the mechanism rather than the requirement. The regional newsroom work is real and
+documented: Listín Diario (Dominican Republic) published AI guidelines in **January 2026**, Lima's El
+Comercio an AI guide in early 2026, and SiPreBA with the Heinrich Böll Foundation published *Notes
+Toward Regulating Artificial Intelligence in the Media* in **May 2026**. FLIP (Colombia) and ADEPA
+(Argentina) are tracking adoption against the regulatory debate. 🔴 `m3m3tic`'s **Brazilian policy
+(`br/cdc-disclosure.rego`) is in the CLEAN half and is in the registry** — the only region on this
+plane whose substrate both parses and is registered.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`151-G1`** — no agent decides anything on this plane. **Fourth** consecutive pass.
+* **`151-G2`** — the New York synthetic-image metadata measure signed December 2026: secondary
+  sources cannot confirm whether video is in scope. Primary text not read.
+* **`151-G3`** — **`150-G6` carried UNREDUCED.** The policy firing census was refused twice by this
+  session's own permission layer, not by the substrate. Script, inputs and negative control are
+  committed for the next pass.
+* **`151-G4`** — the `m3m3tic` graph's **ten dangling `policy_packs` names** and **eleven unlisted
+  packages**: found by cross-check, not reported upstream.
+* **`150-G3` CLOSED.** GB 45438's normative text was read. The gap was a **query-formulation** limit,
+  not a channel limit and not a copyright limit: the identifier finds users, the standard's own
+  normative formula finds the standard.
+* **`150-G4` SUPERSEDED by `151-P4`** — the UK date is not promotable; GB's policy has 14 parse
+  errors and a dangling package name.
+* Carried unresolved: **`150-G2`** (Bento4, no readable licence), **`147-G6`** (five-reader matrix,
+  one of five run), **`146-G3`** (India's gazette, both hosts 403), **`141-G3`** (**twelfth** pass),
+  **`131-G1`**, **eur-lex (43rd pass)**, **Japan (5th pass, nothing found on this plane)**.
+
+🔴 **`G66-7` reduced a SIXTH time, still open at 40 passes.** Pass 147 swapped a library, 148 built a
+patch and disproved it, 149 built the signer, 150 found the one-flag remedy, and 151 built a
+diagnostic, measured the 80-site spread that makes the nomination's premise false, reduced the patch
+from four sites to one, updated the upstream test it breaks and kept the C-FFI classification intact.
+**None of it has run against a client system.** The debt is reported as reduced, not closed.
+
+## Pass 151 (2026-12-26) — cross-region reading: **four regions, and the first plane where one region's statute and this KB's own engineering close on each other from opposite sides**
+
+1. **North America is no longer the region with the weakest instrument on this plane.** For four
+   passes this KB published that no region's in-force instrument reaches the carriage layer. **AB 853
+   does**, from 2027-01-01, by forbidding the knowing removal of provenance from distributed content.
+   The claim is withdrawn.
+2. **The two biggest regimes still fail in opposite directions, and the text proves it.** The EU
+   demands machine-readable marking and names no standard. China names seven fields, five of them
+   mandatory, with an exact envelope and a three-valued enum — **and names no container.** Pass 144
+   inferred this from five disagreeing implementations; pass 151 confirms it from the normative text.
+   **The disagreement was never non-compliance. It was unspecified.**
+3. **The escape hatch and its closure arrive within days of each other.** AB 853's *"to the extent
+   technically feasible"* becomes operative on 2027-01-01; a verified one-flag remedy exists as of
+   pass 150. A region wrote the hatch before the industry knew the fix; the fix now exists and is
+   published. **That is a commercial window, and it is six days wide.**
+4. **LATAM is again the region whose binding instrument is about something else.** Electoral law and
+   child protection bind; the general AI framework slips to February 2027 for the eleventh pass
+   running. The region is not behind — it is **regulating a different harm**, and an engagement sold
+   on "AI labelling" will miss what is actually enforceable there.
+5. **The region with the most specified duty supplies the least usable code.** APAC's duty is exact to
+   the field name; its fullest open implementation is **AGPL-3.0** and its only permissive one covers
+   **PNG and JPEG**. EMEA's duty is live and its substrate policy does not parse. **No region on this
+   plane has both a live duty and a permissive, conformant implementation of it.**
+6. **Nomination for pass 152 arises here, in section 5's gap:** clause 6.1 c)'s single-copy rule
+   against the sidecar architecture of passes 148–150.

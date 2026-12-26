@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -7719,5 +7719,44 @@ nearest thing to a platform-level remedy this plane has produced in 150 passes.
 | [`gpac/gpac`](https://github.com/gpac/gpac) | 3,344 | LGPL (26,425 B) | ⚠️ usable as a separate process, not linked |
 
 ### 🔴 Gap carried: `141-G3`, ELEVENTH pass unrefreshed
+
+Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.
+
+---
+
+## Pass 151 (2026-12-26) — **the platform that implements the duty best is the one Globant cannot use, and the licence says so in two languages**
+
+### The implicit-labelling platforms, with the commercial verdict first
+
+| Platform | Stars | Licence, read from bytes | Verdict for a client engagement |
+|---|---|---|---|
+| [`xixihhhh/clipforge`](https://github.com/xixihhhh/clipforge) | 1,762 | 🔴 **AGPL-3.0** — `LICENSE` 34,523 B, verb `GNU AFFERO GENERAL PUBLIC LICENSE`; `NOTICE` 364 B states, in Chinese and English, that modification or redistribution **including provision as a network service** requires source disclosure under AGPL-3.0 | 🔴 **BLOCKED as a base.** The fullest GB 45438 implicit-labelling pipeline found — AIGC metadata via `ffmpeg -metadata` *and* a visible overlay, built for Douyin / Kuaishou publication. Network use triggers disclosure, so it cannot sit under a client SaaS. Usable as a **reference** for what the duty requires, and nothing more. |
+| [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) | 1,311 | ✅ **Apache-2.0** — `LICENSE` 11,357 B, grant verb present, `NOTICE` 1,181 B, **no rider anywhere in the file** | ✅ **USABLE.** Its `XmpAigcPacket` is 5,076 B of dependency-free Kotlin that builds and parses the `TC260:AIGC` packet. **Covers PNG and JPEG only.** For video it gives a client nothing — which is the gap, stated. |
+| [`dream-num/openworkspace`](https://github.com/dream-num/openworkspace) | 1,098 | ✅ **Apache-2.0** — `LICENSE` 11,368 B, `NOTICE` 1,114 B | ✅ **USABLE** as an integration pattern: it carries `platform/core/src/ai-disclosure.ts`, an admin skill and an ADR (`docs/decisions/0079-ai-content-disclosure.md`) for the duty. A **non-media** platform that productised a media-provenance obligation. |
+| [`johncrestani1/m3m3tic`](https://github.com/johncrestani1/m3m3tic) | 0 | ✅ **Apache-2.0** — `LICENSE` 10,768 B | ⚠️ **HALF USABLE, and now precisely half.** 12 of 24 policies parse under OPA 1.23.3. The 11-entry `policy_registry` contains **only** policies that parse, so the registry can be trusted as a loadability manifest and **not** as a jurisdiction index. Ten of its graph's `policy_packs` names resolve to no package at all. |
+
+**Four platforms, four licences read from bytes, two verdicts that reverse the obvious ranking.** The
+1,762★ project is the one to avoid; the 1,311★ project is the one to build on; the 0★ project is the
+one whose *structure* is worth copying even where its content does not run. `150-R2` holds for a
+second pass: **on this plane, licence permissiveness and out-of-the-box conformance are
+anti-correlated.**
+
+### What a client engagement should actually start from, as of today
+
+For **still images**: `wangzhishou/OneBox`'s `XmpAigcPacket`, Apache-2.0, lifted directly — it is the
+only permissive Annex E writer this KB has located in eight passes of looking. Correct its envelope
+first: Annex E b) requires `{"AIGC": {…}}` and OneBox writes the seven fields flat.
+
+For **video**: nothing exists. Not in OneBox (PNG/JPEG only), not in ClipForge (AGPL, and its three
+`ffmpeg -metadata` keys are not Annex E's key names), not in `c2pa-rs` (whose writer set excludes
+`m4s`). The honest answer to a client is **build it**, and the standard does not tell you where to
+put it — see `intel/trends.md`.
+
+### 🔴 Gap carried: `150-G2`
+
+[`axiomatic-systems/Bento4`](https://github.com/axiomatic-systems/Bento4) (2,541★) still has **no
+licence file readable in 22 spellings**. Not re-probed this pass. Still blocked: nothing to rely on.
+
+### 🔴 Gap carried: `141-G3`, TWELFTH pass unrefreshed
 
 Still **no permissive production-planning platform**. Not probed this pass. Declared, not dropped.

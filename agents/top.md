@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -13217,3 +13217,44 @@ roundup in this KB's history has ever mentioned.
 No autonomous agent that *decides* where to sign, which packager profile to use, or what to do when a
 validator returns `Invalid`. Every row above is a library or a CLI driven by a human or a script.
 Restated as a gap (`150-G1`), not dressed as a tier — fourth consecutive pass.
+
+---
+
+## Pass 151 (2026-12-26) — the diagnostic plane: **the rejection that cost this KB two passes is one unit variant returned from 80 sites, and the agent tier is still empty for the fourth pass running**
+
+Rows below were verified on **2026-12-26**: existence by `git ls-remote`, stars and last push by
+`search/repositories` with a `repo:` qualifier, licence **by bytes** from `raw.githubusercontent.com`
+across 22 spellings with the grant verb matched after whitespace normalisation
+(`compose/code/p151-diagnostic-gate/licence_bytes.sh`). Star counts are point-in-time.
+
+### Annex E / AI-labelling implementations, read rather than listed
+
+| Repo | Licence (by bytes) | Stars | Last push | What it actually does |
+|---|---|---|---|---|
+| [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) | **Apache-2.0** (`LICENSE` 11,357 B, grant verb present; `NOTICE` 1,181 B; no rider) | 1,311 | 2026-12-25 | Kotlin `XmpAigcPacket`: builds and parses the `TC260:AIGC` XMP packet for GB 45438 implicit labelling. Handles **both** the attribute and element spellings and documents why. **Containers: PNG (`iTXt`) and JPEG (`APP1`) only — no video container at all.** |
+| [`xixihhhh/clipforge`](https://github.com/xixihhhh/clipforge) | 🔴 **AGPL-3.0** (`LICENSE` 34,523 B, verb `GNU AFFERO`; `NOTICE` confirms network-use disclosure) | 1,762 | 2026-12-25 | The most complete implicit-labelling pipeline found this pass: writes AIGC metadata through `ffmpeg -metadata` **and** a visible overlay, framed as a hard requirement for publishing to Douyin / Kuaishou. **Cannot be a client base** — see `verticals/solutions.md`. |
+| [`johncrestani1/m3m3tic`](https://github.com/johncrestani1/m3m3tic) | **Apache-2.0** (`LICENSE` 10,768 B, grant verb present, no rider) | 0 | 2026-07-23 | 24 Rego policies over advertising / AI-labelling duties in 20 jurisdictions. **12 parse under OPA 1.x and 12 do not**, reproduced exactly this pass. |
+| [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) | **MIT OR Apache-2.0** (`LICENSE-MIT` 1,083 B, grant verb present after whitespace normalisation; `LICENSE-APACHE` 11,335 B) | 470 | 2026-12-24 | The reference C2PA SDK. Built from source at `f7f8d68` and patched this pass. Its `Error::UnsupportedType` is a **unit variant returned from 80 sites across 29 files**. |
+| [`dream-num/openworkspace`](https://github.com/dream-num/openworkspace) | **Apache-2.0** (`LICENSE` 11,368 B, grant verb present; `NOTICE` 1,114 B) | 1,098 | 2026-12-25 | Documents GB 45438-2025 AIGC metadata as a platform standard alongside OIDC, SCIM, JMAP and CalDAV, with a dedicated `platform/core/src/ai-disclosure.ts`. A **non-media** platform carrying a media-provenance duty. |
+
+Five rows, five real repositories, five licences read from bytes. **Two of the five are not
+permissive-friendly in practice** — one AGPL outright, and `c2pa-rs` is dual-licensed, which this KB
+records rather than flattening to "MIT".
+
+### 🔴 The agent tier is still empty — `151-G1`, FOURTH consecutive pass
+
+Nothing above *decides* anything. Every row is a library, a CLI or a policy file driven by a human or
+a script. There is still no autonomous agent that decides where to sign, which packager profile to
+use, which of Annex E's seven fields to populate, or what to do when a validator returns `Invalid`.
+Restated as a gap, not dressed as a tier.
+
+### 🔴 What the opening roundups contributed: nothing — **sixth** pass
+
+This pass ran `top open source AI agents media 2026 github MIT` and `github trending media AI 2026`
+as the brief requires. They returned OpenHands, DeerFlow, Hermes Agent, Browser-Use, CrewAI,
+AutoGPT, LangChain and Flowise with star counts and licences attached, plus `awesome-ai-media-cn`,
+`hyperframes`, `MoneyPrinterTurbo` and `MediaCrawler`. **Not one of them became a row**, here or
+anywhere else in this pass, because a secondary roundup's stars and licence are not evidence
+(`145-R2`, and the unusable-token list). One of those roundups states outright that two of the
+best-known "open source" agents now ship under source-available licences — which is the reason, not
+an aside.

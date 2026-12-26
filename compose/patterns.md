@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -21770,3 +21770,160 @@ this has been deployed against a client system — `G66-7`, 39 passes.**
 `p150_gate.rs` (sign → validate, four arms plus a rename control), `ffmpeg_remedy.sh` (Step 2, verified),
 `m4s_support.patch` (the upstream patch that was built and then argued against), `licence_bytes.sh`,
 `verify_repos.sh`, and `compose/code/p150-date-test/` (the failing-first Rego tests).
+
+---
+
+## Pattern 432 — Find a standard's TEXT by its own normative formula, not by its number
+
+**Problem.** Eight passes of this KB searched `"GB 45438"` and variants. Every hit was an
+implementation, a restatement or a clause-number citation. The conclusion drawn — twice — was that
+the text was unreachable and the gap was a channel limit.
+
+**Recipe.**
+
+1. Identify the instrument class's **own opening formula**, the phrase a document of that class uses
+   to describe itself. Chinese national standards: `本文件规定了` ("this document specifies"). EU
+   regulations: `This Regulation lays down`. US statutes: `Be it enacted by`. Brazilian normative
+   acts: `Resolve:` / `O CONSELHO … no uso de suas atribuições`.
+2. Pair it with the identifier in one `search/code` query, and keep the self-exclusion:
+
+   ```sh
+   gh api -X GET search/code \
+     -f q='"GB 45438" "本文件规定了" -repo:gmilano/media-kb' -f per_page=50 \
+     --jq '.items[] | .repository.full_name + "|" + .path + "|" + .html_url'
+   ```
+
+3. Fetch **from the commit ref in `html_url`**, not from a branch guess (`147-R2`).
+4. Verify it is a mirror and not a restatement: the masthead (`ICS`, `CCS`, the issuing body), a page
+   count, and a source-file hash if the extractor recorded one.
+5. **Normalise whitespace before matching any identifier inside it.** `pdftotext` split Annex E's key
+   names across lines; a grep for `ContentProducer` over a mirror that plainly contains it returns
+   **zero**.
+6. Treat empty frontmatter as a reason to read, not to reject. This mirror declares `标准编号` and
+   `地区` **empty** while its body carries the masthead — the inverse of healthcare `3052-R8`.
+
+**Verified:** `compose/code/p151-diagnostic-gate/corpus/GB45438-2025_pdftotext_mirror.md`, 19 pages,
+source PDF SHA-256 `b8b25525e261fed9c2c860457061acf67a734127435d4f3526c3d443cc0c13ab`, found in two
+independent repositories.
+
+## Pattern 433 — Write a GB 45438 Annex E implicit label, correctly, on an Apache-2.0 base
+
+**Repos.** [`wangzhishou/OneBox`](https://github.com/wangzhishou/OneBox) (Apache-2.0, `LICENSE`
+11,357 B by bytes, 1,311★, push 2026-12-25) — `XmpAigcPacket`, 5,076 B of dependency-free Kotlin.
+
+**Recipe.**
+
+1. Lift `XmpAigcPacket.build()` / `.extractAigcJson()`. Both the attribute and element spellings are
+   handled and the XML escaping order is symmetric — do not "fix" it.
+2. **Correct the envelope before shipping.** Annex E b) requires the field value to be
+   `{"AIGC": {"Label":"value1","ContentProducer":"value2", …}}`. OneBox writes the seven fields
+   **flat**, without the `AIGC` wrapper.
+3. Populate **five** mandatory elements (clause 6.1 a)): `Label`, `ContentProducer`, `ProduceID`,
+   `ContentPropagator`, `PropagateID`. `ReservedCode1` and `ReservedCode2` are **可存储** — optional.
+4. `Label` takes **`"1"`, `"2"` or `"3"`** — is / may be / is suspected to be AI-generated. Strings,
+   not integers.
+5. On **first** write by the generating-service provider, set `ContentPropagator = ContentProducer`
+   and `PropagateID = ProduceID` (Annex E Note 1).
+6. Optionally put a signed hash of the metadata in `ReservedCode1` (Annex F.4 gives the shape).
+7. The field **name** need only contain `AIGC` (clause a)). The `TC260` namespace
+   (`http://www.tc260.org.cn/ns/AIGC/1.0/`) is OneBox's choice, not a requirement.
+8. **Containers: PNG `iTXt` (`XML:com.adobe.xmp`) and JPEG `APP1` only.** For video, OneBox gives you
+   nothing and neither does the standard — see Pattern 434.
+9. 🔴 **Enforce clause 6.1 c) yourself: exactly one copy of the implicit label per asset.** Read
+   before writing and replace, never append.
+
+## Pattern 434 — Decide where the AIGC field lives, because the standard does not
+
+**Problem.** GB 45438's normative text names **no container**: not MP4, PNG, JPEG, XMP or EXIF. Five
+implementations disagree (pass 144) because there is nothing to agree with. ffmpeg's `mov/mp4` muxer
+silently discards the keys (pass 145) and violates nobody's rule.
+
+**Recipe — the decision record a client engagement must produce before any code.**
+
+1. **Write down that the standard is silent**, with the clause: 6.1 a)–c) and Annex E specify the
+   field name, value and uniqueness, and nothing about carriage. Do not present an implementation
+   choice as a conformance requirement.
+2. Pick the carrier per container family and record why:
+   * **PNG / JPEG** → XMP packet, per Pattern 433. Interoperable in practice because two independent
+     implementations do it the same way.
+   * **ISO-BMFF / MP4 / CMAF** → **no interoperable answer exists.** Options, in the order this KB
+     can defend them: (a) a **C2PA manifest** carried in the standard box, signed after packaging
+     (Pattern 430), with the Annex E fields as an assertion; (b) a **sidecar**, which clause 6.1 c)
+     makes safest because it cannot produce a second in-file copy; (c) `ffmpeg -metadata`, which
+     ClipForge uses and which is **not** Annex E's key names and is dropped by the `mov/mp4` muxer.
+   * **MPEG-TS** → nothing. Pass 146 measured it carrying no key class at all.
+3. Set `-init_seg_name` on the DASH muxer so the init segment is not named `.m4s` (Pattern 431), or
+   the signing step will reject it by format string — see Pattern 435.
+4. Re-read the field after **every** pipeline stage (`148-R2`: byte-preservation is not compliance,
+   and the converse — a stage that exits 0 is not a stage that preserved anything).
+
+## Pattern 435 — Make a format rejection self-describing, and know what that costs
+
+**Repo.** [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs) (MIT OR Apache-2.0, 470★),
+pinned at `f7f8d6884f09ce95b4a0fccf617463d7d5b639c5`.
+
+**Problem.** `Error::UnsupportedType` is a **unit variant** — `#[error("type is unsupported")]`. A
+caller signing a CMAF init segment named `.m4s` gets that string and nothing else: not the rejected
+extension, not the 91 formats that would have worked, not the fact that **`m4a` and `m4v` are
+accepted and `m4s` is not**.
+
+**Recipe.**
+
+1. **Do not start from a line number.** `Error::UnsupportedType` is returned from **80 sites across 29
+   files**. Drive the caller's real entry point and find the gate empirically.
+2. For `Builder::save_to_stream` the gate is **`sdk/src/store/store_io.rs:680`**. Three other real,
+   public sites — `jumbf_io::save_jumbf_to_stream`, `HandlerRegistry::write_c2pa`,
+   `HandlerRegistry::object_locations` — are **off that path**; patching them changes nothing a client
+   sees.
+3. Add a variant carrying the format and the accepted set. Quote **`writer_mime_types()` (91)**, never
+   `reader_mime_types()` (95): four formats are readable and not writable, and naming one of those in
+   a write rejection sends the caller to a format that fails the same way.
+4. **Keep the message loggable.** All 95 strings is ~1,400 characters — correct and unshippable.
+   Report the count plus the nearest accepted neighbours by extension stem:
+   `format "m4s" is unsupported: no registered handler. Accepted formats: 2 of 91 writable formats
+   look similar: m4a, m4v` — 124 characters.
+5. 🔴 **Follow the variant into every wildcard match.** `c2pa_c_ffi/src/error.rs` ends `_ => Other`,
+   so the new variant silently reclassifies for every C / Python / Node / mobile binding **and the
+   build still succeeds**. One line: `UnsupportedType | UnsupportedFormat { .. } => NotSupported`.
+6. 🔴 **Expect to break an upstream test and carry the fix in the same patch.**
+   `sdk/tests/test_builder.rs:1202` asserts `matches!(result, Err(Error::UnsupportedType))`. It fails
+   against the patch. Updating it is part of the contribution, not a follow-up.
+7. Order matters: the format gate sits **after** the signer-settings check, so a caller with no signer
+   configured never learns its format is wrong. Any test must configure a signer first.
+
+**Artefacts.** `compose/code/p151-diagnostic-gate/p151_diagnostic_1site.patch` (5 files, +59/−6,
+recommended), `p151_diagnostic_4site.patch` (the first attempt, kept as evidence),
+`p151_gate.rs` (failing-first, 2 tests, both with controls).
+
+## Pattern 436 — Audit a platform's provenance preservation before AB 853 bites
+
+**Why now.** California AB 853 (Chapter 674, Statutes of 2025) becomes operative on **2027-01-01** for
+platforms over **2,000,000 monthly users**: detect compliant provenance in distributed content, make
+it inspectable, and **do not knowingly strip** it, *"to the extent technically feasible"*.
+
+**Recipe — a deliverable Globant can run today.**
+
+1. Take one asset carrying a real C2PA manifest. Put it through each of the platform's delivery
+   profiles, exactly as configured in production.
+2. After **each** stage, re-read the manifest with a validator the platform did not write
+   (`c2pa-rs` at a pinned commit). Record `Trusted` / `Invalid` / `JumbfNotFound` /
+   `UnsupportedFormat` per profile. Pass 147 measured **four of four** profiles destroying it with
+   exit code 0.
+3. For each destroying profile, identify the remedy and its cost. For ffmpeg DASH that is
+   **`-init_seg_name`** — one flag, verified against stock unmodified `c2pa-rs` (Pattern 431).
+4. Produce the table as the engagement's artefact: profile → verdict → remedy → lines changed.
+5. 🔴 **State the legal consequence explicitly in the report.** A published, reproducible one-flag
+   remedy is what makes *"technically infeasible"* unavailable as a defence. The audit converts a
+   statutory escape hatch into a scoped engineering backlog, and that — not the labelling itself — is
+   what the client is buying.
+
+### Instruments, all committed and all run from their published location
+
+`compose/code/p151-diagnostic-gate/p151_diagnostic.rs` (read-path / write-path probe with a
+byte-identical control), `p151_gate.rs` (the on-path gate, failing-first, 2 passing),
+`p151_diagnostic_1site.patch` and `p151_diagnostic_4site.patch`, `parse_census.sh` (12 clean / 12
+broken, reproduced), `licence_bytes.sh` (22 spellings, whitespace-normalised grant verb, whole-file
+rider screen with a copyleft exclusion and a false-negative control), `input/globant_shaped.json` and
+`input/negative_control.json`, `fire_census.sh` (**written, committed, never run — refused twice by
+this session's permission layer**), and `corpus/` holding the GB 45438 text mirror and the two
+implementations read against it.

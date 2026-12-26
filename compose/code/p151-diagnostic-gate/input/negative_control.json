@@ -1,0 +1,26 @@
+{
+  "actor": { "id": "staff-0002", "type": "employee" },
+  "brand": { "name": "ExampleCo", "sector": "consumer_software" },
+  "relationship": { "type": "employee", "authority": "none", "compensation": { "model": "salary" } },
+  "content": {
+    "id": "blog-human-2026-q4",
+    "media_type": "article",
+    "language": "de",
+    "category": "editorial",
+    "is_advertisement": false,
+    "generation_method": "human",
+    "identity": { "type": "human" },
+    "creator": { "type": "employee" },
+    "audience": { "geos": ["DE", "FR", "NL"], "category": "general" },
+    "ai_disclosure": { "is_ai_generated": false, "labeled": false, "machine_readable": false },
+    "disclosure": { "labels": [], "placement": "none" },
+    "claims": {},
+    "compensation": { "model": "salary" },
+    "targeting": { "method": "contextual", "methods": ["contextual"], "uses_personal_data": false },
+    "delivery": { "channel": "owned_site", "type": "page" },
+    "platform": { "size_category": "small" },
+    "regulatory_clearances": {},
+    "metadata": {},
+    "context": {}
+  }
+}

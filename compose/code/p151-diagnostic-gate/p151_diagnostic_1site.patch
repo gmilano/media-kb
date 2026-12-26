@@ -1,0 +1,120 @@
+diff --git a/c2pa_c_ffi/src/error.rs b/c2pa_c_ffi/src/error.rs
+index 239e6d7..541dcb7 100644
+--- a/c2pa_c_ffi/src/error.rs
++++ b/c2pa_c_ffi/src/error.rs
+@@ -110,7 +110,7 @@ impl C2paError {
+             JsonError(e) => Self::Json(err_str),
+             NotFound | ResourceNotFound(_) | MissingDataBox => Self::ResourceNotFound(err_str),
+             FileNotFound(_) => Self::FileNotFound(err_str),
+-            UnsupportedType => Self::NotSupported(err_str),
++            UnsupportedType | UnsupportedFormat { .. } => Self::NotSupported(err_str),
+             ClaimVerification(_) | InvalidClaim(_) | InvalidManifest(_) | JumbfParseError(_) => {
+                 Self::Verify(err_str)
+             }
+diff --git a/sdk/src/asset_io.rs b/sdk/src/asset_io.rs
+index 4835c31..8ea39a6 100644
+--- a/sdk/src/asset_io.rs
++++ b/sdk/src/asset_io.rs
+@@ -1083,6 +1083,37 @@ impl HandlerRegistry {
+         }
+     }
+ 
++    /// Builds [`Error::UnsupportedFormat`] for a WRITE rejection, naming the rejected format
++    /// and the nearest formats that do have a registered *writer*.
++    ///
++    /// Added by p151 (media KB). The accepted set here is `writer_mime_types()`, not the
++    /// reader set: a format can be readable and not writable, so quoting the reader set in a
++    /// write rejection would send a caller to a format that fails the same way.
++    pub(crate) fn unsupported_write_format(&self, asset_type: &str) -> Error {
++        let all = self.writer_mime_types();
++        let total = all.len();
++        let stem: String = asset_type.chars().take(2).collect::<String>().to_lowercase();
++        let mut near: Vec<String> = all
++            .into_iter()
++            .filter(|t| !t.contains('/') && t.to_lowercase().starts_with(&stem))
++            .collect();
++        near.sort();
++        near.dedup();
++        let accepted = if near.is_empty() {
++            format!("{total} formats have a registered writer")
++        } else {
++            format!(
++                "{} of {total} writable formats look similar: {}",
++                near.len(),
++                near.join(", ")
++            )
++        };
++        Error::UnsupportedFormat {
++            format: asset_type.to_string(),
++            accepted,
++        }
++    }
++
+     /// Reads the C2PA manifest store from the file at `in_path`, via the registered handler
+     /// for its file extension, checking `fallback` if this registry has no match.
+     ///
+diff --git a/sdk/src/error.rs b/sdk/src/error.rs
+index 08217b8..9607769 100644
+--- a/sdk/src/error.rs
++++ b/sdk/src/error.rs
+@@ -173,6 +173,17 @@ pub enum Error {
+     #[error("type is unsupported")]
+     UnsupportedType,
+ 
++    /// The format string has no registered handler. Unlike [`Error::UnsupportedType`] this
++    /// names the rejected format and the formats that would have been accepted, so a caller
++    /// can act on the error without reading the source of this crate.
++    #[error("format {format:?} is unsupported: no registered handler. Accepted formats: {accepted}")]
++    UnsupportedFormat {
++        /// The format string (file extension or MIME type) that was rejected.
++        format: String,
++        /// Comma-separated list of every format string with a registered handler.
++        accepted: String,
++    },
++
+     #[error("thumbnail format {0} is unsupported")]
+     UnsupportedThumbnailFormat(String),
+ 
+diff --git a/sdk/src/store/store_io.rs b/sdk/src/store/store_io.rs
+index b2c92e6..0241247 100644
+--- a/sdk/src/store/store_io.rs
++++ b/sdk/src/store/store_io.rs
+@@ -677,7 +677,10 @@ impl Store {
+             if !remove_manifests {
+                 // The caller did not set no_embed=true, so they expected JUMBF to be embedded
+                 // in the output stream, which is impossible without a format handler.
+-                return Err(Error::UnsupportedType);
++                // p151 (media KB): name the format and the nearest writable formats, so the
++                // caller is not left to guess. This is the gate `Builder::save_to_stream`
++                // reaches; the three sites patched before it are all off that path.
++                return Err(context.io().unsupported_write_format(format));
+             }
+             // Sidecar: output is a verbatim copy of the input; JUMBF is returned as sidecar data
+             input_stream.rewind()?;
+diff --git a/sdk/tests/test_builder.rs b/sdk/tests/test_builder.rs
+index 38931d1..04ad1c8 100644
+--- a/sdk/tests/test_builder.rs
++++ b/sdk/tests/test_builder.rs
+@@ -1199,10 +1199,18 @@ fn test_builder_unsupported_format_no_embed_required() -> Result<()> {
+ 
+     let mut dest = Cursor::new(Vec::new());
+     let result = builder.save_to_stream(format, &mut source, &mut dest);
+-    assert!(
+-        matches!(result, Err(Error::UnsupportedType)),
+-        "expected UnsupportedType, got {result:?}"
+-    );
++    // p151: the no-handler gate now reports which format was rejected and how many formats
++    // have a registered writer, so the caller does not have to read this crate's source.
++    match result {
++        Err(Error::UnsupportedFormat { format: f, accepted }) => {
++            assert_eq!(f, format, "the error must name the rejected format");
++            assert!(
++                accepted.contains("writer"),
++                "the error must name the accepted set or its size, got {accepted:?}"
++            );
++        }
++        other => panic!("expected UnsupportedFormat, got {other:?}"),
++    }
+     Ok(())
+ }
+ 

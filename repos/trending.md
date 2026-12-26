@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 📈 Trending Media Repos — append-only log
@@ -9,6 +9,63 @@ updated: 2026-12-25
 > Newest section first; history below is never rewritten.
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
+
+## 2026-12-26 (pass 151) — 🥇🥇 **the infrastructure finding: one error variant, 80 return sites, 29 files — and a registry that turns out to be a manifest of the half that compiles**
+
+This file tracks **infrastructure and platform** repos, distinct from `agents/trending.md`.
+
+**1. `contentauth/c2pa-rs` @ `f7f8d6884f09ce95b4a0fccf617463d7d5b639c5` (2026-12-23), MIT OR
+Apache-2.0, 470★.** Built from source and patched. The measurement that matters to anyone
+integrating it:
+
+| what | measured |
+|---|---|
+| `Error::UnsupportedType` | a **unit variant** — no payload, no extension, no accepted set |
+| return sites | **80 occurrences across 29 files** of `sdk/src` |
+| the gate a signing client reaches | `sdk/src/store/store_io.rs:680` |
+| accepted formats, readers | **95** |
+| accepted formats, **writers** | **91** |
+| `m4s` in either set | **no**; `m4a` and `m4v` are in both |
+| read path on `.m4s` vs `.mp4`, byte-identical | **identical** (`JumbfNotFound`) — reading sniffs the container |
+| write path on `.m4s` vs `.mp4`, byte-identical | `type is unsupported` vs `Ok` — writing trusts the string |
+
+Three sibling ISO-BMFF extensions, two registered and one not — and the stock error hides exactly
+that. The 95-against-91 split is why a write rejection must quote `writer_mime_types()`: quoting the
+reader set would name up to four formats that fail the same way.
+
+**2. `johncrestani1/m3m3tic`, Apache-2.0 (10,768 B by bytes), 0★, last push 2026-07-23.** `150-R3`
+reproduced exactly under OPA **1.23.3** (built from source with `go install`; the vendor download
+host is 403 through this session's proxy): **12 policies parse, 12 do not, 24 total.** The shared
+`_interface.rego` is in the broken half. New this pass, from reading rather than running:
+
+* `policy_registry` holds **11 entries**. Every one is v1-clean. Every one's `file:` path exists.
+  **All 12 broken policies are absent.** Registry membership predicts parse-cleanliness **24/24** —
+  the only v1-clean policy outside the registry is `mlm/income-claims-international.rego`, which has
+  no jurisdiction and so correctly has no place in a jurisdiction registry.
+* **The registry is therefore not an index of jurisdictions. It is a manifest of the half that
+  compiles** — which is why the GB date cannot be "promoted" into it (`151-P4`).
+* **Ten** `policy_packs` names in `_jurisdiction-graph.yaml` match no package in the repository,
+  including GB's: the graph says `m3m3tic.policy.gb.asa_cap`, the file declares
+  `m3m3tic.policy.gb.asa_cap_code`. **Eleven** declared packages are absent from the graph.
+
+**3. The GB 45438 text mirror, found in two repositories independently.**
+
+| Repo | Licence | Stars | Push | Role |
+|---|---|---|---|---|
+| [`sunyifeisb-art/legalwork`](https://github.com/sunyifeisb-art/legalwork) | NOASSERTION | 71 | 2026-09-16 | holds the 19-page `pdftotext` mirror, source PDF SHA-256 `b8b25525e2…` |
+| [`AiYuSherry/data-compliance-review`](https://github.com/AiYuSherry/data-compliance-review) | NOASSERTION | 4 | 2026-05-29 | the same file, same SHA-256, independent repository |
+
+Both carry **no licence declaration**, so the text is usable as **evidence** and not as a dependency.
+The frontmatter inverts healthcare's `3052-R8`: there, impeccable metadata suppressed verification.
+Here `标准编号` (standard number) and `地区` (region) are **empty** while the body carries the masthead —
+**an automated metadata screen would have rejected a genuine primary text.**
+
+**4. A measured limit on identifier matching, again.** `pdftotext` splits the Annex E key names
+across lines (`Con l t en tProducer`, `vaue1`), so a grep for `ContentProducer` over the mirror
+returns **zero** while the text plainly contains it. Healthcare's `3052-R4` reproduces on a second
+artefact class: **normalise whitespace before matching any identifier, in a licence or a statute.**
+
+---
 
 ## 2026-12-25 (pass 150) — 🥇🥇🥇 **the repository that answers a SEVEN-PASS gap has zero stars, and the census channel reports its licence as `NOASSERTION`**
 

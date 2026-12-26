@@ -33472,3 +33472,218 @@ reference year exists for EMEA media and for nobody else, so the next pass shoul
 NACE Rev. 2.1 split has a counterpart anywhere — specifically whether NAICS 2027 revision proposals
 separate publishing and broadcasting from software.** **Prediction to seal: it does not, and North
 America's media bundle survives.** Falsifier: a published NAICS revision that splits NAICS 51.
+
+## Opportunities by region — pass 163 (2026-12-26): the PROVENANCE plane, **the first plane in this KB where a published digest is actually checked, the EMEA headline stops being single-sourced, and the number pass 162 called "media's own" turns out to still contain software publishers**
+
+`162-G1` left the EMEA headline resting on **one** curated mirror and three **unverified** sha256
+digests. Nomination 1 sent this pass to find a second mirror and to check the digests. Both were
+done, and the second mirror then corrected the *meaning* of the figure rather than its value.
+
+### What the three limbs returned
+
+🥇🥇🥇 **`163-P1` is a HIT and `162-G1`'s single-sourcing limit is CLOSED.** `isoc_e_aitn` is mirrored
+in a **second, independent repository** — [`Keimeno/world-economy-model`](https://github.com/Keimeno/world-economy-model)
+(**★0, no licence file at any of 20 spellings**, pushed 2026-12-26) — whose `ai-fetch.py` issues the
+**identical SDMX-2.1 key** `A.GE10..ANY.PC_ENT.` against the identical dataset. Its committed
+`ai-use.csv` (422,347 B) reproduces **§J 2026 = 70.7 %** exactly, with the same `estimated` flags on
+2021–2025 and the same clean 2026. `163-P1b` is also a HIT: it is an ad-hoc analysis repo, not a
+curated package, and it carries no licence.
+
+🥇🥇🥇 **`163-P1a` is a HIT, 3 of 3 — and it is the FIRST published digest this KB has ever checked.**
+
+| file | published sha256 (provenance) | measured | verdict |
+|---|---|---|---|
+| `isoc_e_aits.csv` (637,554 B) | `eb5683404aaf9a26…8691e71` | identical | ✅ |
+| `isoc_e_aitn.csv` (306,903 B) | `9ca5ed4bc138a314…761c54aa` | identical | ✅ |
+| `isoc_e_aips.csv` (263,916 B) | `388d0f15bd9e2cb8…44655745` | identical | ✅ |
+
+The digests cover the **untransformed SDMX-CSV API response**, not a build product — so the curated
+repo's archive *is* the primary response, and the chain **primary request URL → digest → committed
+bytes → published figure** is now closed end-to-end without ever reaching `ec.europa.eu`.
+
+### 🔴 The correction the second mirror forced
+
+**Pass 162 published that the December reclassification "hands media its own number". It does not,
+quite.** NACE Rev. 2.1 section **J is published only as a whole**, and the curated mirror's own label
+for it is ***"Publishing (including software), film, TV and radio"***. Division 58 of Rev. 2.1 carries
+**software publishing**. The verified response holds **47 NACE codes and not one J sub-division** —
+no `J58`, no `J59`, no `J60` — while **`K` IS decomposed** into `K61` (telecoms, 57.6 %) and
+`K62_K63` (software, IT services and hosting, 80.3 %).
+
+📌 **So the bundle did not end; it moved.** Telecoms and IT services left J for K, and software
+*publishing* stayed. **70.7 % is publishing-including-software plus film plus TV plus radio, and it
+cannot be decomposed any further with what Eurostat publishes.** A studio may quote it; it may not
+call it a film-and-television figure. `163-R1`.
+
+### 🔴 And the same letter means two different things across the vintages
+
+The second mirror carries **both** the archived `isoc_eb_ain2` (NACE Rev. 2) and the new
+`isoc_e_aitn` (Rev. 2.1), which lets this KB do something pass 162 could not: read **section J on
+both classifications for the same geography**.
+
+| year | J under **NACE Rev. 2** (media + telecom + IT) | J under **NACE Rev. 2.1** (publishing + film + TV + radio) | gap |
+|---|---|---|---|
+| 2021 | 25.37 | 18.0 `e` | −7.4 |
+| 2023 | 29.53 | 21.3 `e` | −8.2 |
+| 2024 | 48.72 | 39.7 `e` | −9.0 |
+| 2025 | 62.52 | 56.2 `e` | −6.3 |
+| 2026 | — (archived) | **70.7** | — |
+
+📌 **"Section J" is the same letter and a different population in the two tables, and the old one was
+HIGHER every single year** — because it contained the heaviest AI users in the economy (`K62_K63` is
+80.3 % in 2026). **Anyone who quoted archived section J for media was overstating it by 6 to 9
+points.** `163-R2`.
+
+### North America
+
+**Regulation is state-level and sectoral, and the federal gap is now explicit in a practitioner
+source.** Chambers' *Media & Entertainment 2026* guide states the US has **no single comprehensive AI
+law** for entertainment and media, and points instead to the Hollywood guild collective bargaining
+agreements and state-level protections against unauthorised AI voice clones — contrasting that
+expressly with the EU AI Act. Carried from pass 161 and unchanged: **New York's synthetic-performer
+disclosure duty has been in force since June with no media exception**, and **California's voice
+provisions apply from 1 January**.
+
+**The measurement instrument is unchanged and still the best-timed in the world.** US Census **BTOS**
+is **biweekly with a 13-day lag**, against Eurostat's annual — but **NAICS 51 "Information" bundles
+software publishers with media**, so North America can quote **48.7 % for Information** and must
+disclose what is inside it. 📌 **New this pass:** the second mirror found for EMEA *also* fetches the
+**BTOS national file** (`https://www.census.gov/hfp/btos/downloads/National.xlsx`) and the **OECD
+ICT-use tables** (`DSD_ICT_B 1.1`), so the same mirror channel that closed `162-G1` is a route to the
+North American and OECD primaries too. **Not followed this pass — stated as a lead, not a finding.**
+`163-G1`.
+
+**Opportunity.** The product is a **provenance-carrying evidence pipeline**, not a dashboard: the
+engagement that can show a client *which bytes* a number came from, with a digest, is the one that
+survives a legal review. This pass demonstrated the whole chain on EMEA data in 17 seconds of network
+time. `Pattern 477`.
+
+### EMEA
+
+🥇🥇🥇 **The primary instrument is now named, numbered and dated — and the figure this KB has been
+carrying for it was wrong by nine months.** An undated secondary summary put the AI Act simplification
+vote at *"569 to 45"*; measured, **569/45/23 was the first-reading position of 26 March 2026**, final
+approval came in **June 2026** (423/57/174), and the instrument is **Regulation (EU) 2026/1744 of
+8 July 2026, the Digital Omnibus on AI**. The revised application dates are **2 December 2027** for
+stand-alone high-risk systems and **2 August 2028** for embedded ones. 📌 **A vote count quoted
+without its date reads exactly like current news.** `163-R3`.
+
+**The statistical reclassification has a legal instrument too**, which this KB had never cited:
+**Commission Delegated Regulation (EU) 2023/137**, adopted 10 February 2023, is what created NACE
+Rev. 2.1; it reached the statistics on **15 December 2026**, when `isoc_eb_ai` and `isoc_eb_ain2`
+were archived with data to 2025.
+
+**The region's own §J 2026 = 70.7 %**, now triple-sourced and digest-verified, against an all-industry
+**32.5 %**. Top geographies on §J 2026: **Slovenia 94.9, Finland 91.4, Norway 89.8, Denmark 89.0,
+Sweden 86.4, Netherlands 84.4, France 79.5** (30 geographies carry a value). Carried: Article 50
+transparency duties; DIGITALEUROPE's call for technology-neutral horizontal rules over an expanded
+AVMSD; the DPP's *European Media Trends 2026*, which finds AI the dominant driver of strategic change
+and **a quarter of European media companies shifting work in-house** for sovereignty reasons. In
+**MENA**, Deloitte puts adoption between **75 % (UAE) and 35 % (Lebanon)** — a 2.1× spread inside one
+sub-region.
+
+**Opportunity.** Sovereignty is a *procurement requirement*, not a slogan: a permissive agent layer
+that runs against an EU-hosted model, beside a copyleft platform deployed unmodified, is the shape the
+DPP's in-housing finding describes.
+
+### APAC
+
+**Four jurisdictions, three regulatory philosophies, and no media-specific rule.** Latham & Watkins
+(September 2026) sorts the region into **binding, risk-based, tiered frameworks (South Korea,
+Vietnam)**, **targeted regulation (China)**, and a third, lighter model; it records a significant
+acceleration in enactment over the preceding twelve months, with **disclosure and labelling of
+generative AI** the common thread across nine countries reviewed. An ASEAN policy brief records that
+regional cooperation on **media** regulation specifically is **slow**.
+
+**Australia remains the one media-specific instrument**, carried from pass 161: the **ACMA Commercial
+Radio Code exempts advertisements and binds news bulletins** — the exact inverse of New York.
+
+🔴 **`162-G3` STANDS and is not re-argued.** The ABS figure (*"Information, media and
+telecommunications", 38 %, 2024–25*) still reached this KB only through a third-party summary, and
+**ANZSIC Division J bundles media with telecom**, so APAC cannot separate media either. `www.abs.gov.au`
+was not probed this pass.
+
+**Players, from a named primary:** Kantar *Media Reactions 2026* ranks **Google first for consumer ad
+equity across APAC, then Netflix, YouTube, TikTok and Instagram**.
+
+**Opportunity.** Labelling is the one duty every APAC framework converges on, and it is a *pipeline*
+feature, not a policy document: provenance at the point of render — which is where C2PA and a
+permissive agent layer meet.
+
+### LATAM
+
+🥇🥇 **`162-G4` NARROWS and does not close, and the Portuguese channel outperformed the Spanish one a
+second consecutive pass.** The LATAM primary is **Cetic.br / NIC.br, *TIC Empresas 2025*** (ISBN
+**978-65-6165-026-7**), released **12–15 June 2026** with 2025 data, collected **February 2025 to
+January 2026** by telephone from **4,174 enterprises**, over a population of firms with **10 or more
+employed persons**.
+
+| indicator (Brazil, firms with 10+ employed) | 2024 | 2025 |
+|---|---|---|
+| used AI, all firms | **13 %** | **17 %** |
+| small firms (10–49) | 10 % | **15 %** |
+| large firms (250+) | 38 % | **50 %** |
+| of AI users: bought ready-made software | — | **80 %** |
+| of AI users: **hired external suppliers to develop or adapt** | — | **60 %** |
+
+**The survey publishes results by size, region AND sector, with information and communication
+leading** — but **the sector value itself was NOT read**: `cetic.br` **does not resolve in this
+session's network**, and the figures above were reached through **two open source mirrors of the
+publication, not the publication** (a thesis *fichamento* and a research-notes file). 📌 **Primary-grade
+content in a secondary container, marked as such wherever it is cited** (healthcare `3052-R7`).
+`163-G2`.
+
+**Regulation, and it is the most concrete in this file:** Brazil's **Law 15,211/2025** on children's
+digital protection has been in force since **March 2026**, and **Decree 12,880/2026** imposes duties
+on generative AI services accessible to minors. **Mexico**: President Sheinbaum announced an expert
+committee in September 2026; several AI bills sit before Congress and **none has advanced** — while
+Mexico's performer-consent rule (pass 161) already requires a **separate written agreement**.
+**Uruguay** was the first Latin American state to sign the Council of Europe AI treaty (2025).
+**Peru**'s Law 31814 regulation (September 2025) makes labelling optional; its primary text remains
+network-blocked.
+
+🥇 **The commercially sharpest number in this entire file is LATAM's: 60 % of Brazilian AI-using firms
+hired an external supplier to develop or adapt the solution.** That is not an adoption statistic, it
+is an **addressable-services** statistic, published by a multistakeholder body, and no other region in
+this KB publishes its equivalent.
+
+## Pass 163 (2026-12-26) — cross-region reading: **the first like-for-like adoption comparison this KB has ever been able to make, and the multiple it was told to quote instead does not travel**
+
+**1. EMEA and LATAM are comparable, and nobody noticed.** Eurostat's `isoc_e_aitn` covers enterprises
+with **10 or more employed persons**; Cetic.br's *TIC Empresas* covers enterprises with **10 or more
+employed persons**. The thresholds are identical, so for the first time two regions in this KB can be
+put side by side without a scope caveat:
+
+| 2025, firms with 10+ employed | AI use |
+|---|---|
+| **EU-27** (Eurostat `isoc_e_aitn`, digest-verified) | **19.9 %** |
+| **Brazil** (Cetic.br *TIC Empresas 2025*, via mirror) | **17 %** |
+
+📌 **2.9 points.** Every regional narrative in this KB's 162 previous passes implied a chasm; measured
+on the one axis where the two instruments agree by construction, the gap is **under three points**.
+`163-R4`.
+
+**2. 🔴 `Pattern 476` is undermined by the data it was built on.** Pass 162 prescribed quoting **the
+multiple, not the percentage**, because "the ratio travels and the level does not". Read across five
+years, the EU's own media-to-all-industry multiple is **2.37× (2021), 2.63×, 2.94×, 2.82×, 2.18×
+(2026)** — a **35 % swing, and falling sharply as the base catches up**. **The multiple does not
+travel either.** A cross-region deck built on it in 2026 would have been built on the *lowest* value
+in the series. `163-R5`, and `Pattern 476` is amended rather than retired: quote the multiple **with
+its year**, or quote neither.
+
+**3. Every region measures a different MOMENT and now also a different POPULATION.** Pass 161 found
+four regions regulating four moments of the pipeline (input, process, export, output). This pass adds
+the statistical axis: **EMEA annual / sector-resolved / 10+ employees; North America biweekly /
+sector-bundled / all employer firms; APAC roughly annual / sector-bundled; LATAM annual with a
+~5-month lag / sector-resolved / 10+ employees.** 📌 **The two regions that resolve sector are the two
+that share a size threshold** — which is why they are the only pair that can be compared at all.
+
+**4. The honest asymmetry is not adoption, it is who publishes the SERVICES number.** EMEA publishes
+the best *level*, North America the best *frequency*, APAC the best *regulatory convergence* — and
+**LATAM is the only region that publishes how many AI users bought help**. For a studio, that last one
+is the only figure on this page that is denominated in engagements.
+
+**5. Nominations are stated in `intel/trends.md` under `## Nominations for pass 164`**, as this KB's
+convention requires. The regional one is stated here because it is a regional claim: **`163-G2` is one
+`search/code` probe away from closing** — the Cetic sector table has an identifier (`H10`) and an ISBN,
+and the mirror channel has now closed a blocked primary twice in two passes.

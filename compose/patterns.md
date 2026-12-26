@@ -23336,3 +23336,123 @@ and predicts at least 3 more instances.
 
 📌 **A licence answers "what may I do"; a catalogue has to answer "with which bytes".** Those are
 different questions and this KB asked only the first for 161 passes.
+
+## Pattern 477 — **The provenance-carrying evidence slide: request URL → published digest → committed bytes → the number, with nothing taken on trust**
+
+**Problem.** A client's legal review asks where a number came from. "Eurostat" is not an answer, and
+the host is frequently unreachable from a build environment anyway.
+
+**What this pass proved, end to end, in about 17 seconds of network time and without reaching
+`ec.europa.eu` once:**
+
+```bash
+# 1. the mirror that publishes a digest per source file  (CC-BY-4.0)
+curl -s -O https://raw.githubusercontent.com/datasets/europe-business-ai-use/HEAD/archive/PROVENANCE.md
+
+# 2. the bytes the digest is supposed to cover
+for f in isoc_e_aits isoc_e_aitn isoc_e_aips; do
+  curl -s -o "$f.csv" \
+    "https://raw.githubusercontent.com/datasets/europe-business-ai-use/HEAD/archive/$f.csv"
+done
+
+# 3. VERIFY. This KB had never once checked a digest it was handed. 3 of 3 matched.
+sha256sum isoc_e_ai*.csv        # compare against the table in PROVENANCE.md
+
+# 4. read the figure from the verified bytes, never from the build product
+python3 -I -c "
+import csv
+r=[x for x in csv.DictReader(open('isoc_e_aitn.csv'))
+   if x['geo']=='EU27_2020' and x['nace_r2_1']=='J' and x['sizeclas']=='GE10']
+for x in sorted(r,key=lambda z:z['TIME_PERIOD']):
+    print(x['TIME_PERIOD'], x['OBS_VALUE'], x['OBS_FLAG'] or 'firm')"
+```
+
+**Wiring.**
+
+| stage | component | licence | why this one |
+|---|---|---|---|
+| mirror of record | [`datasets/europe-business-ai-use`](https://github.com/datasets/europe-business-ai-use) | **CC-BY-4.0** | the only mirror found that publishes a **sha256 per source file** |
+| corroboration | [`Keimeno/world-economy-model`](https://github.com/Keimeno/world-economy-model) | 🔴 **unlicensed** | independent fetch of the **same SDMX key**; **read it, never vendor it** |
+| integrity | `sha256sum` (coreutils) | — | `sqlite3` is absent in this environment, a sixth pass; coreutils is not |
+| arithmetic | Python `csv` | PSF | no `in2csv`, no `csvstat`, no `sqlite3` |
+| attribution footer | — | — | **the entire licence cost of the deck**: Eurostat reuse requires the source be acknowledged; the mirror is CC-BY-4.0 |
+
+🔴 **Two rules that are not optional.** (1) **Read the flag column.** EMEA's §J carries Eurostat's
+`estimated` flag on **2021–2025** and is clean only for **2026**: the level is firm, the curve is a
+reconstruction. (2) **Carry the classification vintage.** `isoc_eb_ai`/`isoc_eb_ain2` were **archived
+2026-12-15**; a figure quoted from them is quoting a **different population under the same letter**
+(`163-R2`).
+
+## Pattern 478 — **The two-mirror gate: never ship a regulator's figure that only one repository holds**
+
+**Problem.** Pass 162 published an EMEA headline from one curated mirror and had to label it
+single-sourced. A single mirror is a single point of both failure and error, and a *curated* mirror is
+the kind most likely to have transformed something quietly.
+
+**The gate, in the order that costs least:**
+
+1. `gh api -X GET search/code -f q='<dataset_code> -repo:gmilano/media-kb'` — **the exclusion is
+   mandatory** (`163-R10`: self-inflation was 14.8 %, 20.0 % and **31.3 %** across three codes, and it
+   is **largest on the rarest code**, which is exactly where a census is run).
+2. **Run controls in the same batch.** An invented code (`isoc_e_aizz`) must return **0** and a known
+   code (`isoc_eb_ai`) must return **550**. Without both, a malformed qualifier and a genuine zero are
+   indistinguishable. A **503 `too many shards failed` is not a zero.**
+3. **Classify hits by PATH, never by count** — `.csv` holds values; `.md` and `.html` hold prose about
+   values.
+4. **Require that the second mirror issue the same request, not quote the same number.**
+   `Keimeno/world-economy-model` qualified because its `ai-fetch.py` carries the identical SDMX key
+   `A.GE10..ANY.PC_ENT.`; a blog repeating "70.7 %" would not have qualified.
+5. **Diff the values AND the flags.** Both mirrors agreed on 70.7 and on the `estimated` flags for
+   2021–2025. Agreement on the value alone would have been weaker evidence.
+
+**Falsifier for the whole gate:** if the second mirror is a fork of the first, it is not a second
+mirror. Check the owner, and check whether it fetches or merely copies.
+
+## Pattern 479 — **Repair the cell; never ship a "before / after" licence column**
+
+**Problem — and this pass committed it before catching it.** When a catalogue corrects a licence, the
+natural layout is `| repo | before | after |`. That puts a bare `MIT` in a licence-shaped column, and
+**every licence extractor this KB has written reads the first licence-naming cell** (`161-R5`'s own
+fix). The correction then *feeds the defect*: audits re-read the stale claim and re-report the same
+repositories. `beenuar/AiSOC` and `inovector/mixpost` were "found" by passes **161, 162 and 163** for
+exactly this reason.
+
+**The protocol:**
+
+1. **Correct the original cell in place.** A licence cell is **data, not dated history** — the
+   append-only rule protects `agents/trending.md` and `repos/trending.md`, not a wrong fact.
+2. **Stamp the repair in the cell**: the measured licence, the **byte count**, the **read date**, and
+   the sentence *"this cell said X until pass N"*.
+3. **In any summary table, put the VERIFIED licence in the licence column and describe the repair in
+   prose** — using words a negation list matches (*wrongly stated*, *was misreported*), never a bare
+   licence name in a second licence-shaped column.
+4. **Extend the negation list before the next census.** The phrasings that fooled this pass's own
+   conflict detector were *"published elsewhere as **MIT**"*, *"**MIT** grant verb ABSENT"*,
+   *"**MIT**-ish … are wrong"* and *"documented **MIT** carve-out"* — **four correct rows scored as
+   conflicts**, which is worse than missing them, because a false finding and a true one are the same
+   shape.
+
+## Pattern 476 — AMENDED by pass 163: **quote the multiple WITH its year, or quote neither**
+
+Pattern 476 prescribed quoting the media-to-all-industry **multiple** instead of the percentage,
+because "the ratio travels and the level does not". Measured across five years on the digest-verified
+EU series, **it does not travel either**: **2.37× (2021), 2.63× (2023), 2.94× (2024), 2.82× (2025),
+2.18× (2026)** — a **35 % swing, falling steeply as the all-industry base catches up** (7.6 % → 32.5 %).
+
+📌 **A deck built on "media adopts ~2.9× the economy" in 2024 was 35 % wrong by 2026.** The multiple is
+a *ratio of two moving series*, and the denominator is moving faster. **Quote the multiple with its
+year and its two components, or quote the level with its classification vintage. Never quote a bare
+multiple.** `163-R5`.
+
+## P74 — **The claim law: a row may hold more than one licence cell, and the first one is the one the KB published, not the one it measured**
+
+The correction rows this KB writes have the shape
+`| repo | published claim | badge | licence READ | ★ | verdict |`. An extractor that takes **the first
+licence-naming cell** — the rule `161-R5` prescribed to stop licence claims being read from a whole
+line — lands on **cell [1]: the published claim**. It therefore reads, with perfect fidelity, **the
+value the row exists to correct**.
+
+**The law:** read **every** licence-naming cell in a row and reconcile them, or name the column by
+header and read that. Reading "the first" is a rule that was right for one defect and is wrong for
+this one. 📌 **`161-R5` fixed reading too WIDE (the line). It created reading too NARROW (the first
+cell). The fix for both is the same: resolve the COLUMN, not the position.**

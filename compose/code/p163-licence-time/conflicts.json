@@ -1,0 +1,202 @@
+{
+ "OpenMontageInc/OpenMontage": [
+  {
+   "file": "agents/top.md",
+   "line": 41,
+   "klass": "RESTRICTIVE",
+   "cell": "**AGPL-3.0**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 599,
+   "klass": "RESTRICTIVE",
+   "cell": "**AGPL-3.0**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 9438,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **AGPL-3.0**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 12849,
+   "klass": "PERMISSIVE",
+   "cell": "`calesthio/OpenMontage`, **MIT**, 26.5k\u2605"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 13684,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **AGPL-3.0** \u2014 34,523 B, **READ** (`GNU AFFERO GENERAL PUBLIC LICENSE`)"
+  },
+  {
+   "file": "repos/foundations.md",
+   "line": 13935,
+   "klass": "PERMISSIVE",
+   "cell": "published elsewhere as **\"MIT, 26.5k\u2605\"**"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 6951,
+   "klass": "RESTRICTIVE",
+   "cell": "**AGPL-3.0**"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 7454,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **AGPL-3.0** (34,523 B)"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 8218,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **AGPL-3.0** (34,523 B)"
+  }
+ ],
+ "ahujasid/mcp-for-blender": [
+  {
+   "file": "agents/top.md",
+   "line": 365,
+   "klass": "PERMISSIVE",
+   "cell": "MIT"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 392,
+   "klass": "PERMISSIVE",
+   "cell": "MIT"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 3416,
+   "klass": "PERMISSIVE",
+   "cell": "**MIT**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 5400,
+   "klass": "PERMISSIVE",
+   "cell": "MIT"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 11191,
+   "klass": "RESTRICTIVE",
+   "cell": "\u26a0\ufe0f **GPL-3.0**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 13782,
+   "klass": "PERMISSIVE",
+   "cell": "`MIT`"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 13858,
+   "klass": "PERMISSIVE",
+   "cell": "**`MIT`**"
+  }
+ ],
+ "koosoli/OpenShotDesigner": [
+  {
+   "file": "agents/top.md",
+   "line": 7382,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udfe2 **GPL-3.0, valid** \u2014 35,809 B / `febe38b633f2`; API's `NOASSERTION` is a **false alarm**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 10978,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **GPL-3.0** \u2014 `LICENSE`, **35,809 B**, sha `febe38b633f2`. **API said `NOASSERTION`**"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 11022,
+   "klass": "UNKNOWN",
+   "cell": "`NOASSERTION`"
+  },
+  {
+   "file": "agents/top.md",
+   "line": 12461,
+   "klass": "PERMISSIVE",
+   "cell": "\ud83d\udd34 **BESPOKE \u2014 35,809 B, first line `Open Shot Designer`, MIT grant verb ABSENT** (API says `NOAS"
+  },
+  {
+   "file": "repos/foundations.md",
+   "line": 2089,
+   "klass": "RESTRICTIVE",
+   "cell": "**GPL-3.0** (LICENSE, 35,809 B behind a custom header)"
+  },
+  {
+   "file": "repos/foundations.md",
+   "line": 7714,
+   "klass": "RESTRICTIVE",
+   "cell": "**GPL-3.0, valid** (35,809 B; `NOASSERTION` is a false alarm)"
+  },
+  {
+   "file": "repos/foundations.md",
+   "line": 12696,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **GPL-3.0**, 35,809 B (API says `NOASSERTION`; **false alarm**, established by pass 79 and unc"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 1003,
+   "klass": "RESTRICTIVE",
+   "cell": "**GPL-3.0**"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 1604,
+   "klass": "RESTRICTIVE",
+   "cell": "**GPL-3.0** \u2014 API said `NOASSERTION`; `LICENSE` (35,809 B) read: GPL-3.0-or-later"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 3092,
+   "klass": "RESTRICTIVE",
+   "cell": "**GPL-3.0** (API reports `NOASSERTION`; `main/LICENSE` is the 35,809 B full GPL text)"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 4184,
+   "klass": "RESTRICTIVE",
+   "cell": "**GPL-3.0**, valid \u2014 API `NOASSERTION` is a false alarm"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 6679,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **GPL-3.0**, 35,809 B, **67\u2605**, pushed 2026-12-24"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 7176,
+   "klass": "RESTRICTIVE",
+   "cell": "\ud83d\udd34 **GPL-3.0 (MODIFIED)** (35,809 B, read) \u2014 badge said *NOASSERTION*"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 7221,
+   "klass": "PERMISSIVE",
+   "cell": "\ud83d\udd34 **BESPOKE**, 35,809 B, MIT verb absent"
+  }
+ ],
+ "nerdofthedance/Nerd-of-the-Dance": [
+  {
+   "file": "agents/top.md",
+   "line": 10582,
+   "klass": "PERMISSIVE",
+   "cell": "**MIT**, 1,071 B \u2192 `858`/`6ba6d7415021`"
+  },
+  {
+   "file": "verticals/solutions.md",
+   "line": 6032,
+   "klass": "RESTRICTIVE",
+   "cell": "GPL family"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+[
+ {
+  "repo": "Keimeno/world-economy-model",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ahujasid/blender-mcp",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "time_hits": [],
+    "head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n             "
+   },
+   {
+    "name": "LICENSE-MIT",
+    "spelling_index": 15,
+    "bytes": 1410,
+    "sha256": "8fc319ada2612830085e07327c5531d78b8a188cf6abfef6a7a7279d491d9f9e",
+    "time_hits": [
+     "up to and including version",
+     "from version\\s",
+     "\\bwas (?:released|licensed) under\\b"
+    ],
+    "head": "MCP for Blender was released under the MIT License below up to and including\nversion 2.3.4 (commit 6105436). Those versions, and contributions made under\nthem, remain available under it. From version 2.4.0 on, MCP for Blender is\nlicensed under the GNU General Public License, version 3 or (at your op"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "gmilano/zzz-invented-repo-a",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "langgenius/dify",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1801,
+    "sha256": "232cf91474932d5110ed304e53b6b742a58463857c571fae803fdf2ac36d7bb3",
+    "time_hits": [],
+    "head": "# Open Source License\n\nDify is licensed under a modified version of the Apache License 2.0, with the following additional conditions:\n\n1. Dify may be utilized commercially, including as a backend service for other applications or as an application development platform for enterprises. Should the con"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "vercel/satori",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 16725,
+    "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+    "time_hits": [],
+    "head": "Mozilla Public License Version 2.0\n==================================\n\n1. Definitions\n--------------\n\n1.1. \"Contributor\"\n    means each individual or legal entity that creates, contributes to\n    the creation of, or owns Covered Software.\n\n1.2. \"Contributor Version\"\n    means the combination of the "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ }
+]

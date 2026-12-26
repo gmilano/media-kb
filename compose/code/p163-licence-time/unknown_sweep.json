@@ -1,0 +1,4527 @@
+[
+ {
+  "repo": "10div10/adtech-multi-agent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "3078024889/lingxi-quantum",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "39la/gitlaw-jp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "3D-Gurke/Finuccis-Animatronic_Skull",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "5G-MAG/rt-dvb-i-application",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 11956,
+    "sha256": "dee554d23cb53613877e1ebdaf1220ac50c8c73f2eb70879dceb881482f6a73c",
+    "time_hits": [],
+    "head": "5G-MAG Public License (v1.0)\n\nLICENSE TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION OF\n5G-MAG SOFTWARE.\n\n1. Definitions\n\n\u201cLicense\u201d shall mean the terms and conditions for use, reproduction, and\ndistribution set forth in this document.\n\n\u201cLicensor\u201d shall mean the 5G Media Action Group ("
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "5G-MAG/rt-dvb-i-service-list-registry",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 11956,
+    "sha256": "dee554d23cb53613877e1ebdaf1220ac50c8c73f2eb70879dceb881482f6a73c",
+    "time_hits": [],
+    "head": "5G-MAG Public License (v1.0)\n\nLICENSE TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION OF\n5G-MAG SOFTWARE.\n\n1. Definitions\n\n\u201cLicense\u201d shall mean the terms and conditions for use, reproduction, and\ndistribution set forth in this document.\n\n\u201cLicensor\u201d shall mean the 5G Media Action Group ("
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "68publishers/consent-management-platform",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2439,
+    "sha256": "8c5e796d63ecab30a0cf677fbab090122e8247657e6769364db2327c594396c9",
+    "time_hits": [],
+    "head": "# '68 Publishers Development License\nVersion 2024-10-01\n\nThe software, which includes this copyright notice and licensing agreement (\u201cAgreement\u201d) and associated documentation files (\u201cSoftware\u201d), is protected by copyright.\nThe copyright holder is '68 Publishers s.r.o., a Czech company with Id. No. 08"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Ableton/link",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 801,
+    "sha256": "34ea9a1681e5e9a5a57bf4ee2ebd2f165fe541974325ea918aafd47b338d32b9",
+    "time_hits": [],
+    "head": "# License\n\nCopyright 2016, Ableton AG, Berlin. All rights reserved.\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 2 of the License, or\n(at your option) any later "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "AddictedCS/soundfingerprinting",
+  "files": [
+   {
+    "name": "license.txt",
+    "spelling_index": 8,
+    "bytes": 1054,
+    "sha256": "57bc1569fb62233b6d999b6d2608e38cfc5e9a540a544638f8da0ce42bd57ed6",
+    "time_hits": [],
+    "head": "Copyright 2021 Sergiu Ciumac\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Anil-matcha/Open-AI-Micro-Drama-Generator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "AssoEchap/stalkerware-indicators",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "AstraeusLabs/web-broadcast-assistant",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "AtharvaAmb/NewsPaper-Circulation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Attendize/Attendize",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2073,
+    "sha256": "ca67d4b4d9f15df3dec3301d3da98277509817bb7794c8283c6054a06b894699",
+    "time_hits": [],
+    "head": "Attribution Assurance License\nCopyright (c) 2019 by Attendize (info@attendize.com)\nhttp://www.attendize.com\n\nAll Rights Reserved\nATTRIBUTION ASSURANCE LICENSE (adapted from the original BSD license)\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provid"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Autodesk/arnold-usd",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 38251,
+    "sha256": "0f4e478c961ee64a41156195195e5c397cd46cc5b676cf2e67347450b8600798",
+    "time_hits": [],
+    "head": "<!-- SPDX-License-Identifier: Apache-2.0 -->\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"Licen"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Azmarie/Hairstyle-Transfer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Beautiful-Destinations/bd-travel-agent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "BetterAgeVerify/BetterAgeVerify",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3120,
+    "sha256": "d3f4d3a99bde33e4c32c1b25d11df45553c38987b0368d14d4e334f7615f50c5",
+    "time_hits": [],
+    "head": "No More Data! License v1.0\n\nCopyright (c) 2026 luvaary\n\nPermission is hereby granted, free of charge, to any person or organization \nobtaining a copy of this software and associated documentation files \n(the \"Software\"), to deal in the Software without restriction, including \nwithout limitation the "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "BoundaryLouseDisplay/avid-media-composer-enterprise",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "BrianVia/x-paid-partnership-blocker",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Chan-masa/field-takes",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ChaussonMatheo/chrono-route",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Chicago/food-inspections-evaluation",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1198,
+    "sha256": "56dbb62e77d8ceda9019692837816296a7bb63677077ba5bbd146f72a19879ef",
+    "time_hits": [],
+    "head": "Copyright, 2014 City of Chicago\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftware\u201d), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publis"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Cour-de-cassation/moteurNER",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Cyan4973/xxHash",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1389,
+    "sha256": "6ffedbc0f7878612d2b23589f1ff2ab15633e1df7963a5d9fc750ec5500c7e7a",
+    "time_hits": [],
+    "head": "xxHash Library\nCopyright (c) 2012-2021 Yann Collet\nAll rights reserved.\n\nBSD 2-Clause License (https://www.opensource.org/licenses/bsd-license.php)\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n* Redis"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Danicet1993/pomfort-silverstack",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 724,
+    "sha256": "4bb84c5ea8e94d5af2b8d1d2b64263908853033ce1fb1a4fd930298359f2964d",
+    "time_hits": [],
+    "head": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)\n\nCopyright (c) 2026 The Reference Page Contributors\n\nThe contents of this repository (README, scripts, button graphics, build\nartifacts) are released under the Creative Commons Attribution-ShareAlike 4.0\nInternational License. "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Dash-Industry-Forum/DASH-IF-Conformance",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 738,
+    "sha256": "687569317ea8d621d3c645d6053d3cfd080245152472e99f676b8ebfc171632d",
+    "time_hits": [],
+    "head": "                The GNU General Public License\n                         Version 3\n                 http://www.gnu.org/licenses/\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, eit"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Dash-Industry-Forum/dash.js",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1785,
+    "sha256": "f7cc4ba24850cc564766c75923d07c3d22fa27f304285f4d25ecffeaec964e28",
+    "time_hits": [],
+    "head": "# dash.js BSD License Agreement\n\nThe copyright in this software is being made available under the BSD License, included below. This software may be subject to other third party and contributor rights, including patent rights, and no such rights are granted under this license.\n\n**Copyright (c) 2015, "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Data4Democracy/political-ads",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Dicklesworthstone/franken_textiles",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3939,
+    "sha256": "32a82e0a5754e72e51fae44b65a936c831c07376f21c90f5fb9e76897fcc3509",
+    "time_hits": [],
+    "head": "MIT License (with OpenAI/Anthropic Rider)\n\nCopyright (c) 2026 Jeffrey Emanuel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "DingProg/Makeup",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "EdVince/PSGAN-NCNN",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "EsotericSoftware/spine-runtimes",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1625,
+    "sha256": "5d054da0e3ec9912e6df59a7573e5ca24ae31234a1855eb187390ba5fe66cdca",
+    "time_hits": [],
+    "head": "Spine Runtimes License Agreement\nLast updated November 14, 2026. Replaces all prior versions.\n\nCopyright (c) 2013-2026, Esoteric Software LLC\n\nYou may integrate the Spine Runtimes into software or otherwise create\nderivative works of the Spine Runtimes (collectively, \"Products\"), provided\nthat:\n  (a"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Exiv2/exiv2",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 1117,
+    "sha256": "e064f4e17128000240eea484e6204ae37643de3c22f8427eb20102d2ac3fcafe",
+    "time_hits": [],
+    "head": "This program is part of the Exiv2 distribution.\nCopyright (C) 2004-2022 Exiv2 authors\n\nThis program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your "
+   },
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 17986,
+    "sha256": "a7ba75cb966aca374711e2af49e5f3aea6a4443a803440f5d93e73a5a1222f66",
+    "time_hits": [],
+    "head": "\t\t    GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n     51 Franklin Street, 5th Floor, Boston, MA 02110-1301 USA.\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allo"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Eyevinn/ad-normalizer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Eyevinn/c2pa-demo-landing",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Eyevinn/c2pa-demo-signer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Eyevinn/hls-vodtolive",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "FFmpeg/FFmpeg",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 4352,
+    "sha256": "e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8",
+    "time_hits": [],
+    "head": "# License\n\nMost files in FFmpeg are under the GNU Lesser General Public License version 2.1\nor later (LGPL v2.1+). Read the file `COPYING.LGPLv2.1` for details. Some other\nfiles have MIT/X11/BSD-style licenses. In combination the LGPL v2.1+ applies to\nFFmpeg.\n\nSome optional parts of FFmpeg are licen"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "GSA/openacr",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2629,
+    "sha256": "f19016be10ea3fd63efd98745da1e7ba3d26d3556b71f4ed4b6ddff7ee7ecdfe",
+    "time_hits": [],
+    "head": "This project includes a mix of the following:\n\n- Open source works that are not in the public domain\n- Open source work by the U.S. government that is in the public domain\n\n## Parts of this project that are not in the public domain\n\nPresently some W3C data files and derivative files are included whi"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "GSA/openacr-editor",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2207,
+    "sha256": "0acf6dd26155ab4ec86902ced2db8bd8c0abba8cf2ab4558e92b14ab199890d5",
+    "time_hits": [],
+    "head": "This project includes a mix of the following:\n\n- Open source works that are not in the public domain\n- Open source work by the U.S. government that is in the public domain\n\n## Parts of this project that are not in the public domain\n\nPresently some W3C data files and derrivitive files are included wh"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Gamartinhos/lumina-ai-controller",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "GantMan/nsfw_model",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1243,
+    "sha256": "099d648e77233b6ce3bbb683c93222de68fbb18b9044a50238c8b82ed9397ae0",
+    "time_hits": [],
+    "head": "This project contains third-party copyrighted material under different licenses.\nExcept where otherwise explicitly stated, this project is licensed as follows:\n\nMIT License\n\nCopyright (c) 2020 The nsfw_model Developers\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "GlobalRadio/python-dabmot",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 564,
+    "sha256": "7929ddcd0e1e16449972eba64bcada852cd9e816712406feafb52364d638023f",
+    "time_hits": [],
+    "head": "Copyright 2016 This is Global Limited \n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agree"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "GlobalRadio/python-mot-epg",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 564,
+    "sha256": "7929ddcd0e1e16449972eba64bcada852cd9e816712406feafb52364d638023f",
+    "time_hits": [],
+    "head": "Copyright 2016 This is Global Limited \n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agree"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Govind-vaghasiya/CALLSHEETPRO",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "GridSpace/grid-apps",
+  "files": [
+   {
+    "name": "license.md",
+    "spelling_index": 7,
+    "bytes": 1075,
+    "sha256": "192fd42ad203e43b1b870ae7e2c2fe2b2a7842ac93c530d61d54099408727c9b",
+    "time_hits": [],
+    "head": "Copyright 2014-2018 Stewart Allen <sa@grid.space>\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, including without limitation\nthe rights to use, copy, mod"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Gtank0420/kasumigaseki-daily",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Guru-Dronacharya/Sutra",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "HarshScatterPie/dubly",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Hasoonab9749/offloadmaster",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Himanshusolanki24/autonomous-dark-pattern-detection-and-consumer-protection-agent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Honlan/BeautyGAN",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Hudsonyam/sistema-ventas-periodico",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "HurtzDonutStudios/ai-forge-mcp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "IABTechLab/CoMP",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "IABTechLab/OpenProposal",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 212,
+    "sha256": "207039927201c6391b0b8e444fdc7a3052b01acef403f69eebaae2e218864ccc",
+    "time_hits": [],
+    "head": "The OpenProposal repository by IAB Tech Lab is licensed under a Creative Commons Attribution 3.0 Unported License (CC BY 3.0).\n\nTo view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/.\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "IFRC-Alert-Hub/Alert-Hub-CAP-Aggregator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ImageMagick/ImageMagick",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 12557,
+    "sha256": "131447ad0099069beaa32acf1700716eea294a5bdf936d8211d7026b1849e5d4",
+    "time_hits": [],
+    "head": "                         ImageMagick License\n             https://imagemagick.org/license/\n\nBefore we get to the text of the license, lets just review what the license says in simple terms:\n\nIt allows you to:\n\n  * freely download and use ImageMagick software, in whole or in part, for personal, compa"
+   },
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 12581,
+    "sha256": "e06d48cd8a0df49ee4b9c7a01aff4b376c09ea7805d7f2e691646178d3373a7e",
+    "time_hits": [],
+    "head": "# ImageMagick License\n\n<https://imagemagick.org/license/>\n\nBefore we get to the text of the license, lets just review what the license says in simple terms:\n\n### It allows you to:\n\n- freely download and use ImageMagick software, in whole or in part, for personal, company internal, or commercial purp"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Intelligence08/video-editing-mcp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "InteractiveAdvertisingBureau/Global-Privacy-Platform",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "InteractiveAdvertisingBureau/Taxonomies",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "InteractiveAdvertisingBureau/adstxtcrawler",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "InteractiveAdvertisingBureau/openrtb",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "J0rgeSerran0/UcsMetadataUtility",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "JSLliv/Rigview",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "JSchalon/bachelor-thesis",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "JacobBelay/Royalty-Split-Ledger",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "JeffersonQin/YuzuMarker",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1436,
+    "sha256": "6da5f530aea7c4325d29e746ced11bd7d0703f6b824d1b6c3863c999b89922d8",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2021 gyro\u6c38\u4e0d\u62bd\u98ce\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merg"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Jiboyu78/AIGClable",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1513,
+    "sha256": "0b852d8ecf5d0967e609fa92a2c37610804a5b26b018b238ae96566379b44d52",
+    "time_hits": [],
+    "head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   Copyright 2026 AIGCLabel contributors\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file exce"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "JimmXinu/FanFicFare",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 46701,
+    "sha256": "b689f43ea9b8207c9d2b56fb9294d822581dd4668bc3cfdf1f6e3a168b8d608e",
+    "time_hits": [],
+    "head": "The code in fanficfare and webservice are under the Apache License.\n\nThe code in calibre-plugin, because it derives from other GPLv3 code,\nis also GPLv3.  GPLv3 follows the Apache License.\n\n\n                                 Apache License\n                           Version 2.0, January 2004\n        "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Juanangara/newsroom-agents",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "JuneYaooo/awesome-ai-media-cn",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "KKenny0/script-weaver",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "KONTRUSTMEDIA/adsdb",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "KanadeK/reel-ambiguity",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 5167,
+    "sha256": "0a6a7026475e3440ac88e67eb423ec826795ee20523ee12ee6800a588bff78e0",
+    "time_hits": [],
+    "head": "MIT + NO CLAUDE License (MITNC-1.0)\nSPDX-License-Identifier: LicenseRef-MITNC-1.0\n\nCopyright (c) 2026 KanadeK\n\nPermission is hereby granted, free of charge, to any person or entity \u2014\nEXCEPT any Excluded Party defined below \u2014 obtaining a copy of this\nsoftware, source code, research, prose, documentat"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "KantaraInitiative/consent-receipt-v-next",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1186,
+    "sha256": "3795345783cf34e1a996317b6b39240cb4c02a28d2e4390791583aad0afb4cac",
+    "time_hits": [],
+    "head": "# Kantara Initiative - Intellectual Property Notice\n\n[Kantara Initiative](https://kantarainitiative.org) is a non-profit membership organization that connects businesses, consumers, governments, and citizens through innovations and programs that support more natively trustworthy on-line experiences."
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "KaranRaikarK95/NEWMAG",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Kohei-Wada/houritsu",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1565,
+    "sha256": "0e6b9dc9655524e2c007f2947bb6a0f8ce0b15b2bf5554beb102985be3ae9b0c",
+    "time_hits": [],
+    "head": "houritsu: licence, credit and source\n\nWhat is not copyrighted\n\nThe statute text in this repository is not copyrighted (Copyright Act of Japan, Article\n13; \u8457\u4f5c\u6a29\u6cd5\u7b2c13\u6761), and neither is its mechanical conversion to markdown. You may use\nthem without permission. The licence below adds no restriction on us"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "LAION-AI/CLIP-based-NSFW-Detector",
+  "files": [
+   {
+    "name": "license.md",
+    "spelling_index": 7,
+    "bytes": 1116,
+    "sha256": "086f886fa1e16abaa2eef844a20efb522c3ffc144f9fbc031422acc4f70411e3",
+    "time_hits": [],
+    "head": "This code and model is released under the MIT license:\n\nCopyright 2022, Christoph Schuhmann\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including witho"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Labanovators/Labanotation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Leo414x/AI_Cinematic_Prompt",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3207,
+    "sha256": "6a577665339fcf30d5a39111c4effd3ebd953340e8e0a6fb0dfc1a2ed395e1c9",
+    "time_hits": [],
+    "head": "AI Cinematic Prompt Restricted License\n\nCopyright (c) 2026 Leo414x. All rights reserved.\n\n\u672c\u9879\u76ee\u53ca\u5176\u5305\u542b\u7684 Skill \u89c4\u5219\u3001Prompt \u7ed3\u6784\u3001\u53c2\u6570\u4f53\u7cfb\u3001\u6587\u6863\u3001\u793a\u4f8b\u548c\u76f8\u5173\u7d20\u6750\u5747\u5df2\u6ce8\u518c\u7248\u6743\u3002\n\n\u5728\u672a\u53d6\u5f97\u4f5c\u8005\u660e\u786e\u4e66\u9762\u6388\u6743\u524d\uff0c\u4f60\u53ef\u4ee5\u51fa\u4e8e\u4e2a\u4eba\u5b66\u4e60\u3001\u7814\u7a76\u3001\u975e\u5546\u4e1a\u521b\u4f5c\u548c\u4e2a\u4eba Agent \u5de5\u4f5c\u6d41\n\u4f7f\u7528\u672c\u9879\u76ee\uff0c\u4f46\u4e0d\u5f97\u8fdb\u884c\u4ee5\u4e0b\u884c\u4e3a\uff1a\n\n1. \u7981\u6b62\u8f6c\u552e\u3001\u51fa\u79df\u3001\u6253\u5305\u552e\u5356\u3001\u4ed8\u8d39\u5206\u53d1\u672c\u9879\u76ee\u6216\u5176\u4efb\u4f55\u5b9e\u8d28\u6027\u90e8\u5206\u3002\n2. \u7981\u6b62\u6539\u540d\u3001\u6362\u58f3\u3001\u79fb\u9664\u4f5c\u8005\u4fe1\u606f\u540e\u518d\u6b21\u53d1\u5e03\u672c\u9879\u76ee\u6216\u5176\u4efb\u4f55\u5b9e\u8d28\u6027\u90e8\u5206\u3002\n3. \u7981\u6b62\u5c06\u672c\u9879\u76ee\u6216\u5176\u4efb\u4f55\u5b9e\u8d28\u6027\u90e8\u5206\u4f5c\u4e3a\u5546\u4e1a S"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "LibraryOfCongress/bagit-python",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "MT472562/japanese-laws",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ManlyMorgan/Animatronic-Eye",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "MansMeg/SwedishPolls",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "MatDagommer/myfeed",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "MichSchli/AVeriTeC",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Mobile-Telematics/TelematicsApp-Android",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 18722,
+    "sha256": "a8794850d24c86b7446137c4187d28502be85c6bdcaf726f94a6c96b7dc4af02",
+    "time_hits": [],
+    "head": "License\nTelematics SDK Standard license Terms&Conditions\n\n1. ACCEPTANCE\n\nThese Damoov Service Terms together with the Privacy Policy and all other additional terms and information that may be provided within the Service (collectively \"Terms\") govern your use of the Damoov's services (\"Service\") that"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "MovieLabs/omc-util",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Mtillmann/chaptertool",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NEOAdvancedTechnology/ST2110_pcap_zoo",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NEOAdvancedTechnology/smpte2110-20-dissector",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NEOAdvancedTechnology/smpte2110-40-dissector",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NEU-SNS/wehe-android",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 9710,
+    "sha256": "8e450ed6738bcd69d332862c991402615b9c58f7a83cadd8ee5bc7ffeaa02aca",
+    "time_hits": [],
+    "head": "Copyright 2018 Northeastern University\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agree"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NFL-Nujaimin/newspaper-delivery",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NTIA/itm",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2087,
+    "sha256": "2e66fd45776db7cb35d0f087fbadaf193234b383ac89f6eac45fe3f1f7447147",
+    "time_hits": [],
+    "head": "SOFTWARE DISCLAIMER / RELEASE\n\nThis software was developed by employees of the National Telecommunications and Information Administration (NTIA), an agency of the Federal Government and is provided to you as a public service.  Pursuant to Title 17 United States Code Section 105, works of NTIA employ"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NVIDIA/recsys-examples",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2124,
+    "sha256": "e364577f7a53353281c4462d5810e284e14d5e801414a9117a108ff2da987bcd",
+    "time_hits": [],
+    "head": "BSD 3-Clause License\n\nCopyright (c) 2022, the respective contributors, as shown by the AUTHORS file.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NVlabs/nvdiffrast",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 4445,
+    "sha256": "ce20436c2730611757d3c7ed2b4d9bef8315a8a0af0540ff8baa5dce7a94f5da",
+    "time_hits": [],
+    "head": "Copyright (c) 2020, NVIDIA Corporation. All rights reserved.\n\n\nNvidia Source Code License (1-Way Commercial)\n\n=======================================================================\n\n1. Definitions\n\n\"Licensor\" means any person or entity that distributes its Work.\n\n\"Software\" means the original work "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NanmiCoder/MediaCrawler",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "NatLibFi/Annif-corpora",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Netflix/nflx-geofeed",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "O-Nics/haccp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "OCFL/spec",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "OfferPk/nmosis10forge-pro",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Olorinm/festival-miniapp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "OpenBroadcastSystems/ptpmeasure",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Opendigitalradio/qt-drmplus",
+  "files": [
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 589,
+    "sha256": "779c8c95c1d79cee5028ffeeb522cc385bdd15ae39f00b80650a185533845513",
+    "time_hits": [],
+    "head": "libdrmplus and Qt-DRM+ application\nCopyright 2017 OpenDigitalRadio\n\nThe libdrmplus is available under two licenses:\nthe GNU General Public License version 2 (GPLv2)\nand the GNU Lesser General Public License version 2.1 (LGPLv2.1)\n\nSee the LICENSE-GPLv2.txt file for the GNU General Public License ver"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "OvaisQureshi/Advertisement-Disclosure-Analysis",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Ovkubiky/ua-court-pseudonymizer",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1092,
+    "sha256": "640afd9e6622a240a7e293706fc83757e9cb2267864382127c6f54449683434a",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 ua-court-pseudonymizer contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "P3TERX/GeoLite.mmdb",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "PCexec25/political-ad-classifier",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "PerformersappAI/audition-spotlight",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "PixarAnimationStudios/OpenUSD",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 51481,
+    "sha256": "51736501ce35481e990b3ec33d560f811354e6121d25c0261e15e71888c4089f",
+    "time_hits": [],
+    "head": "============================================================\nOpenUSD\n============================================================\n\nNote: The Tomorrow Open Source Technology License 1.0 differs from the \noriginal Apache License 2.0 in the following manner. Section 6 (\"Trademarks\") \nis different.\n\nTOM"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Plantere/manga-bubble-detector",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ProjectPhysX/FluidX3D",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2910,
+    "sha256": "a75453c33276490ca5417d88f3b0281223698b863fde1068332c31c8635efe67",
+    "time_hits": [],
+    "head": "Copyright (c) 2022-2026 Dr. Moritz Lehmann\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to use this software for public research, education or personal use, and to alter it and redistribute it freely, subject to th"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "RBT-81/KINETO_STUDIO",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Reyanda/uknpm",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 64,
+    "sha256": "0d51c11ae6dd70fc4a571284abce2384b9091397d71041719bf709f3c160b31c",
+    "time_hits": [],
+    "head": "YEAR: 2026\nCOPYRIGHT HOLDER: Geoffrey Manda, Nutrition Research\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Rikorose/DeepFilterNet",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 495,
+    "sha256": "f7ef673bf046d823dcd775bdd0768432bd8855f81d0e5e1290a0a48c42e2dca3",
+    "time_hits": [],
+    "head": "## License\n\nLicensed under either of\n * Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or http://www.apache.org/licenses/LICENSE-2.0)\n * MIT license ([LICENSE-MIT](LICENSE-MIT) or http://opensource.org/licenses/MIT)\nat your option.\n\n### Contribution\n\nUnless you explicitly state otherw"
+   },
+   {
+    "name": "LICENSE-MIT",
+    "spelling_index": 15,
+    "bytes": 1083,
+    "sha256": "24e6bb09c928af8d8e56268082f87413247ce36b39dd5d33add2f9893968065e",
+    "time_hits": [],
+    "head": "The MIT License (MIT)\nCopyright (c) 2021 Hendrik Schr\u00f6ter\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, c"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Ritweek17/ExitLens-HACKIIITD",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "RookieTree/DaMaiHelper",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SCLBD/DeepfakeBench",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 43107,
+    "sha256": "44ac394fae2ed10bbbe021936425043e6b7bc9f91014d42f3dd9f1c0803d31d1",
+    "time_hits": [],
+    "head": "The Chinese University of Hong Kong, Shenzhen is pleased to support the open source community by making DeepfakeBench (the \"Software\") available. Please carefully read the terms and conditions of the Creative Commons Attribution-NonCommercial 4.0 International Public License (https://creativecommons"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SEBK4C/dance-studies",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SMPTE/st2021-4",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 269,
+    "sha256": "a1939b03066b41f019b531e03ffdee6e67c2c15b6a8a502e2af5e1fdddd336e6",
+    "time_hits": [],
+    "head": "# LICENSE\n\nCopyright \u00a9 by the Society of Motion Picture and Television Engineers. All rights reserved. No part of this material may be\nreproduced, by any means whatsoever, without the prior written permission of the Society of Motion Picture and Television Engineers.\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Samsung/rlottie",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Sankeerth28/NyayaSahayak",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Security-Onion-Solutions/securityonion",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3787,
+    "sha256": "ea1affd4b63fd86bdf56179a022aec7c9a678f76fa62ebe7cb36dd743836d0fa",
+    "time_hits": [],
+    "head": "Elastic License 2.0 (ELv2)\n\nAcceptance\n\n  By using the software, you agree to all of the terms and conditions below.\n\nCopyright License\n\n  The licensor grants you a non-exclusive, royalty-free, worldwide, non-sublicensable, non-transferable license to use, copy, distribute, make available, and prepa"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SeldonIO/alibi-detect",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 4434,
+    "sha256": "7669366b3f680ec640e19f521999d378fc2c31e87b32b31cd7a8621cab93905d",
+    "time_hits": [],
+    "head": "Parameters\n\nLicensor:\t\tSeldon Technologies Limited\nLicensed Work:\tAlibi Detect\n                      \t\tThe Licensed Work is (c) January 2024 Seldon Technologies Limited\n\nAdditional Use Grant:\tNon-profit educational institutions may use the Licensed Work for production use; provided, that such use do"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Shenfu-Research/GarmentDiffusion",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SignLLM/Prompt2Sign",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 20849,
+    "sha256": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1",
+    "time_hits": [],
+    "head": "Attribution-NonCommercial-ShareAlike 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public licenses d"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SilvioLuizGuimaraes/AppCirculacao",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Skogy/UCSFilesManager",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SoccerNet/sn-calibration",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SoccerNet/sn-caption",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Springwald/AnimatronicWorkbench-AWB",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2104,
+    "sha256": "af71295501a01cd4a75d9a032327482620294fb46b33e998d8e60fd3bf3f74f0",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2024 Daniel Springwald\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mod"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Style3D/garmagenet-impl",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 19125,
+    "sha256": "cb6303892198afb24723a78e59be37222ffd7494690fca00d9307347df50e0b6",
+    "time_hits": [],
+    "head": "Attribution-NonCommercial-NoDerivatives 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public license"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SunayHegde/music-royalty-management-system",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Suzzanpatel/Ai-Governance-Atlas",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "SvFuentes19864/jack-rostro-animatronico",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1493,
+    "sha256": "05eba7612d41bef8f43b0446ed26775ce0a26670fcf4a158b5d91940e6985eb6",
+    "time_hits": [],
+    "head": "Licencia de uso del c\u00f3digo del proyecto \"Rostro animatr\u00f3nico Jack\"\n\nCopyright (c) 2025 Shagty Fuentes. Todos los derechos reservados.\n\n1. Alcance\nEste repositorio contiene el c\u00f3digo fuente utilizado en el proyecto de tesis\n\"Rostro animatr\u00f3nico Jack\" de la Universidad del Valle de Guatemala. El c\u00f3dig"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "TachibanaYoshino/AnimeGANv2",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Taeu/Style-Your-Hair",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Tanawat-J-KMITL/Dance-Notation-ETL",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Tencent-Hunyuan/HunyuanVideo-Avatar",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 15401,
+    "sha256": "1141fa26f9b3bf76a9f837376b760a77a3f06bbf4f7c86463a3f3da439f33419",
+    "time_hits": [],
+    "head": "TENCENT HUNYUAN COMMUNITY LICENSE AGREEMENT\r\nTencentHunyuanVideo-Avatar Release Date: May 28, 2025 \r\nTHIS LICENSE AGREEMENT DOES NOT APPLY IN THE EUROPEAN UNION, UNITED KINGDOM AND SOUTH KOREA  AND IS EXPRESSLY LIMITED TO THE TERRITORY, AS DEFINED BELOW.\r\nBy clicking to agree or by using, reproducin"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Tencent-Hunyuan/HunyuanVideo-Foley",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 15544,
+    "sha256": "7334afd50a0fbca64182b5dadd33db5a09dc6c1756034aefba08a23c703c2a5c",
+    "time_hits": [],
+    "head": "TENCENT HUNYUAN COMMUNITY LICENSE AGREEMENT\r\nTencent HunyuanVideo-Foley Release Date: August 28, 2025\r\nTHIS LICENSE AGREEMENT DOES NOT APPLY IN THE EUROPEAN UNION, UNITED KINGDOM AND SOUTH KOREA AND IS EXPRESSLY LIMITED TO THE TERRITORY, AS DEFINED BELOW.\r\nBy clicking to agree or by using, reproduci"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "TencentARC/GFPGAN",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "TheArmoredGarage/Armorsmith-Designer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ThimiraSadeesha/Newspaper-Distribution-Mobile-App",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Tian-one/FCVG",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Txuritan/ao3fti",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "UniversalScheduleStandard/UniversalScheduleStandard",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 13754,
+    "sha256": "b2ab58cc91c6b99d68b8c05f1d6b5f6178be5c4bfa651ef177b52f902a5aa645",
+    "time_hits": [],
+    "head": "### Creative Commons Attribution 4.0 International Public License\n\nBy exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution 4.0 International Public License (\"Public License\"). To the extent this Public Licen"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Verizon/verizon-geofeed",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "WECENG/ticket-purchase",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "WWBN/AVideo",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1155,
+    "sha256": "ca14166dd362b55b2df2a0575f7adb0bc6933564006828f5c57c481e7bc22045",
+    "time_hits": [],
+    "head": "Copyright (c) 2002 JSON.org\r\n\r\nWe use the Json License for this software\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Werdert45/yt-sponsoredby-segmentation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Wesleyan-Media-Project/entity_linking_2022",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1930,
+    "sha256": "074695a73bc0a0cb792892c39f7cc6edbedc1638fa94179f3f3e5646b1785f7a",
+    "time_hits": [],
+    "head": "Commons Clause License Condition v1.0\n\nThe Software is provided to you by the Licensor under the License, as defined below, subject to the following condition.\n\nWithout limiting other conditions in the License, the grant of rights under the License will not include, and the License does not grant to"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Wesleyan-Media-Project/google_ads_archive",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1930,
+    "sha256": "074695a73bc0a0cb792892c39f7cc6edbedc1638fa94179f3f3e5646b1785f7a",
+    "time_hits": [],
+    "head": "Commons Clause License Condition v1.0\n\nThe Software is provided to you by the Licensor under the License, as defined below, subject to the following condition.\n\nWithout limiting other conditions in the License, the grant of rights under the License will not include, and the License does not grant to"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Wesleyan-Media-Project/party_classifier",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1930,
+    "sha256": "074695a73bc0a0cb792892c39f7cc6edbedc1638fa94179f3f3e5646b1785f7a",
+    "time_hits": [],
+    "head": "Commons Clause License Condition v1.0\n\nThe Software is provided to you by the Licensor under the License, as defined below, subject to the following condition.\n\nWithout limiting other conditions in the License, the grant of rights under the License will not include, and the License does not grant to"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "X4BNet/lists_vpn",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "Yellowpeach0228/consent-vs-implicit-tracking",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ZLMediaKit/ZLMediaKit",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1597,
+    "sha256": "f72306cf6ff044c74829f3b094faad283f62fd722d704014abfdce4ae7719d77",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2016-present The ZLMediaKit project authors. All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including with"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ZianTT/BHYG",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "a-und-b/ComfyUI_EU_AI_Label",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1330,
+    "sha256": "e2385479c72e727c4cb0550491e0111b4dc7b177274ee48c4c4e9e2913b8d6fa",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 anders & besser GmbH\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "abcnews/components-dataviz",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "abcnews/palette",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "abcnews/svelte-scrollyteller",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ableplayer/ableplayer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "adrievx/DCPInfo",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ahmadhuss/newsletter-ai-agent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "akmalkhaniub/trafficsentinel-suite",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1067,
+    "sha256": "e4509c04d77d62a7dc4661b6f6b72229b0ba290fe36ba09d15117ab09eb90fc6",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 Akmal Khan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, me"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "akouk/UnityLabanotation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "alembic/alembic",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 1757,
+    "sha256": "f432074fd6b2408c2e696cf0dc697b4e5efb71c093bb9acdd4dfec4d492b35f9",
+    "time_hits": [],
+    "head": "SPDX-License-Identifier: BSD 3-Clause\n\nTM & \u00a9 2009-2015 Lucasfilm Entertainment Company Ltd. or Lucasfilm Ltd.\nAll rights reserved.\n\nIndustrial Light & Magic, ILM and the Bulb and Gear design logo are all\nregistered trademarks or service marks of Lucasfilm Ltd.\n\n\u00a9 2009-2015 Sony Pictures Imageworks "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "alexrodriguezpolo/AppRegistrodeExtrasporCasting",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ant-media/Ant-Media-Server",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "aramadan0096/Stax",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "areino/band-manager",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "arod1213/mlc-reader",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ascmitc/mhl-specification",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "aseprite/aseprite",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "augusding/ad-review-agent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "auracast-research/auracast-hackers-toolkit",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "axiomatic-systems/Bento4",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "basecamp/fizzy",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bbc/simorgh",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 10715,
+    "sha256": "05eed7e129eadecc860bdace96f9c5cbf8c53d4301e469b28cfc06c5b79362b1",
+    "time_hits": [],
+    "head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "biglocalnews/civic-scraper",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 553,
+    "sha256": "a6346171734332f5c3b917e5173cbd9fe71155694a531557330ae9ef5e2e1bd1",
+    "time_hits": [],
+    "head": "Copyright 2020 Big Local News\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n  http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in wri"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bilibili/ailab",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "billabear/billabear",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 4236,
+    "sha256": "61b6e28573449d786535846c815600880fc6256121373be2d791d26ed0ea76ae",
+    "time_hits": [],
+    "head": "# Fair Core License, Version 1.0, ALv2 Future License\n\n## Abbreviation\n\nFCL-1.0-ALv2\n\n## Notice\n\nCopyright 2023-2025 Humbly Arrogant Software Limited\n\n## Terms and Conditions\n\n### Licensor (\"We\")\n\nThe party offering the Software under these Terms and Conditions.\n\n### The Software\n\nThe \"Software\" is "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bingyanglu/Claudio-FM",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "blackbeardred/props-inventory",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 692,
+    "sha256": "153017e24e812e5a6f673e2b5e6c733979e833cd1315103d4c9b29ccc4b9ccdf",
+    "time_hits": [],
+    "head": "Copyright \u00a9 2026 Arjun Allen Bhatkhande, doing business as Propolis.\nAll rights reserved.\n\nThis repository and everything in it (the source code, database schema,\ndesigns, brand assets, text and images) is proprietary and confidential.\n\nNo license is granted. Without the copyright holder's prior wri"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bloodearnest/chordless",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bobbens/sketch_simplification",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 6809,
+    "sha256": "0896b1cac159fecb5921400fee4fd86c4ed9780d9e0975ca4a008bc2103bf4e0",
+    "time_hits": [],
+    "head": "SKETCH SIMPLIFICATION\nSOFTWARE LICENSE AGREEMENT\nACADEMIC OR NON-PROFIT ORGANIZATION NONCOMMERCIAL RESEARCH USE ONLY\n\nBY USING OR DOWNLOADING THE SOFTWARE, YOU ARE AGREEING TO THE TERMS OF THIS LICENSE AGREEMENT. IF YOU DO NOT AGREE WITH THESE TERMS, YOU MAY NOT USE OR DOWNLOAD THE SOFTWARE.\n\nThis i"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "borgbackup/borg",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1551,
+    "sha256": "59b48b051f4d61aff432adeb1060eebfcb1ca82bd3a269e878330f2de3029848",
+    "time_hits": [],
+    "head": "Copyright (C) 2015-2026 The Borg Collective (see AUTHORS file)\nCopyright (C) 2010-2014 Jonas Borgstr\u00f6m <jonas@borgstrom.se>\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n\n 1. Redist"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bsm/openrtb",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1199,
+    "sha256": "e855b1b41b2936a912d3e00e1a3696eee7802d8f8a3eb2d999ab18cba119917e",
+    "time_hits": [],
+    "head": "Copyright (c) 2015 Black Square Media Ltd. All rights reserved.\n(The MIT License)\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n'Software'), to deal in the Software without restriction, including\nwithout limitat"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "bulletphysics/bullet3",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 1022,
+    "sha256": "885cd516a8420acb7c3e0b1a7119913b686495001ae564e3229740460e8cff59",
+    "time_hits": [],
+    "head": "\nThe files in this repository are licensed under the zlib license, except for the files under 'Extras' and examples/ThirdPartyLibs.\n\nBullet Continuous Collision Detection and Physics Library\nhttp://bulletphysics.org\n\nThis software is provided 'as-is', without any express or implied warranty.\nIn no e"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "caciviclab/disclosure-backend-static",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "catchpoint/WebPageTest",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 6622,
+    "sha256": "4d8259fdff09f1f0bd433ccdf7d50a28f773f41fb1d89df8cce5d8a4f2a59696",
+    "time_hits": [],
+    "head": "Copyright (c) 2020, Catchpoint Systems Inc.\r\nCopyright (c) 2010-2020, WebPageTest LLC.\r\nCopyright (c) 2010-2018, Google Inc.\r\nCopyright (c) 2005-2010, AOL LLC.\r\n\r\nLicensed under the PolyForm Shield License 1.0.0 (the \"License\");\r\nyou may not use this file except in compliance with the License.\r\nYou "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cavi-au/Consent-O-Matic",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "changjun7539-maker/MangaTransStudio",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 1290,
+    "sha256": "0896de193620de154cc408453cc23461ab36daf144189a74923e9cb4a464694d",
+    "time_hits": [],
+    "head": "Manga Trans Studio\nCopyright (c) 2026 changjun7539-maker. All rights reserved.\n\n\uc774 \ud504\ub85c\uadf8\ub7a8(Manga Trans Studio)\uacfc \ubc30\ud3ec \ud30c\uc77c\uc740 \uc800\uc791\uad8c\uc790\uc758 \ud5c8\ub77d \uc5c6\uc774 \uc218\uc815, \uc5ed\uc124\uacc4(\ub514\ucef4\ud30c\uc77c), \uc7ac\ubc30\ud3ec, \ud310\ub9e4,\n\ub2e4\ub978 \uc0ac\uc774\ud2b8\u00b7\uc800\uc7a5\uc18c\uc5d0 \ub2e4\uc2dc \uc62c\ub9ac\uae30\ub97c \ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4. \uac1c\uc778\uc801\uc778 \uc0ac\uc6a9\uc740 \uc790\uc720\ub86d\uac8c \ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n\uacf5\uc720\ud560 \ub54c\ub294 \uacf5\uc2dd \ubc30\ud3ec\ucc98(\uc774 \uc800\uc7a5\uc18c\uc758 Releases) \ub9c1\ud06c\ub97c \uc54c\ub824 \uc8fc\uc138\uc694.\n\nThis program (Manga Trans Studio) and its distribut"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "chequeado/claim-review-plugin",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "chevalierNoir/OpenASL",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 17529,
+    "sha256": "e7e2efbb4575317076f44c8843579a017cb0718dbc4da4f72aff51ec8552ca80",
+    "time_hits": [],
+    "head": "# Attribution-NonCommercial-NoDerivatives 4.0 International\n\n> *Creative Commons Corporation (\u201cCreative Commons\u201d) is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creative Co"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cinecert/asdcplib",
+  "files": [
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 3047,
+    "sha256": "a6308c8ab4660d470976b4e1ce2c85daa44002340a917988cdc506df6379696d",
+    "time_hits": [],
+    "head": "\nAS-DCP Lib is Copyright (c) 2003-2012, John Hurst\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n1. Redistributions of source code must retain the above copyright\n   notice, this li"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "climateandtech/report-analyst",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "clombion/urbankiz-language-playground",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cmenguy/ad-forge",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cocos/cocos-engine",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1164,
+    "sha256": "e8799a9198184e8cc31e45e66521b1cca52f9099a932de7a56abb9d212311318",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2013-2016 Chukong Technologies Inc.\nCopyright (c) 2017-2023 Xiamen Yaji Software Co., Ltd.\n\nhttp://www.cocos.com\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin t"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "codexoy/trademark-monitoring-app",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "colmap/colmap",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1968,
+    "sha256": "b427b1780b9c1d5996a641597b35d6c97163316bf6b15f7f7bc27518d3dd8b36",
+    "time_hits": [],
+    "head": "The COLMAP library is licensed under the new BSD license. Note that this text\nrefers only to the license for COLMAP itself, independent of its dependencies,\nwhich are separately licensed. Building COLMAP with these dependencies may\naffect the resulting COLMAP license.\n\n    Copyright (c) 2016, ETH Zu"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "comScore/ComScore-Android",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 145,
+    "sha256": "0470dc464959d7308927c34d3a4eed81844d54dff7b45e303c3972f7167f9ec6",
+    "time_hits": [],
+    "head": "Please refer to the license agreement document on the following URL\nhttps://github.com/comScore/ComScore-Android/blob/master/LicenseAgreement.pdf"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "comScore/ComScore-iOS-watchOS-tvOS",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 154,
+    "sha256": "a4ec041e714c985afa08e0e7734c8fcc98eccb76c5310839f7d9ada1808fb4a2",
+    "time_hits": [],
+    "head": "Please refer to the license agreement document on the following URL\nhttps://github.com/comScore/ComScore-iOS-watchOS-tvOS/blob/master/LicenseAgreement.pdf"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "comScore/Comscore-Swift-Package-Manager",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 154,
+    "sha256": "a4ec041e714c985afa08e0e7734c8fcc98eccb76c5310839f7d9ada1808fb4a2",
+    "time_hits": [],
+    "head": "Please refer to the license agreement document on the following URL\nhttps://github.com/comScore/ComScore-iOS-watchOS-tvOS/blob/master/LicenseAgreement.pdf"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "confidensia-lab/distillation-laplume",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "contentauth/c2pa-rs",
+  "files": [
+   {
+    "name": "LICENSE-MIT",
+    "spelling_index": 15,
+    "bytes": 1083,
+    "sha256": "89375a50de90d2dcaa04406086da832ad452ebcaf6ab402ef3d51b8401a67c71",
+    "time_hits": [],
+    "head": "MIT License\n\n\u00a9 Copyright 2020 Adobe. All rights reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, c"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "coralproject/talk",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 552,
+    "sha256": "ba674d513227cd2071f764b0a3ce88dbc212d68c89728e337f03220576c2cbc3",
+    "time_hits": [],
+    "head": "Copyright 2025 Vox Media, Inc\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writi"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cranberrymuffin/auditionwithme",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "crownemmanuel/stagelight",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/R4WG20-QoE-Metrics",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/WMAS",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/common-media-client-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/common-media-server-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/dpctf-deploy",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/dpctf-test-runner",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1502,
+    "sha256": "5a7b465d39b5e018bc40cc34162176269f7c476989cb4dbcf0ec0b81701545a7",
+    "time_hits": [],
+    "head": "# The 3-Clause BSD License\n\nCopyright 2019 web-platform-tests contributors\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this l"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cta-wave/dpctf-tests",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1496,
+    "sha256": "877fab3f63f7da2b297b3c06794ab8137e4cf369ea3ed19bd173a70d76bf3276",
+    "time_hits": [],
+    "head": "# The 3-Clause BSD License\n\nCopyright 2021 dpctf-tests contributors\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this list of "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "cvlab-kaist/VideoMaMa",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dancescores/Eshkol-Wachman_ASCII_converter",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dancescores/LabanToAsciiLossless",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "datacendia/decision-governance-infrastructure",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1241,
+    "sha256": "09bee68d9cc77ba3a4fdb6d7978fd8304576996fe54e14d2d7dd99769390db8e",
+    "time_hits": [],
+    "head": "Creative Commons Attribution 4.0 International (CC BY 4.0)\n\nCopyright (c) 2026 Datacendia, LLC\n\nYou are free to:\n\n  Share \u2014 copy and redistribute the material in any medium or format for\n  any purpose, including commercially.\n\n  Adapt \u2014 remix, transform, and build upon the material for any purpose,\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "datasets/europe-business-ai-use",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "defgsus/kek-online-archive",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "deploynode7930/studiobinder",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "directus/directus",
+  "files": [
+   {
+    "name": "license",
+    "spelling_index": 6,
+    "bytes": 4481,
+    "sha256": "f209dfa60e56b29f6e8e5cefde91dec4ce86f12289209ede63520556385d555d",
+    "time_hits": [],
+    "head": "# Monospace Sustainable Core License, Version 1.0\n\n## Abbreviation\n\nMSCL-1.0-GPL\n\n## Notice\n\nCopyright 2026 Monospace Inc.\n\n## Terms and Conditions\n\n### Licensor (\"We\")\n\nThe party offering the Software under these Terms and Conditions.\n\n### The Software\n\nThe \"Software\" is each version of the softwar"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dividuum/info-beamer",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 2393,
+    "sha256": "1f9888153c29e6ef069b53d07b09d71b45750e68e5754c8f01e5725b97af47df",
+    "time_hits": [],
+    "head": "This program is licensed under the BSD 2-Clause License:\n\n    Copyright (c) 2013,2014 Florian Wesch <fw@dividuum.de>\n    All rights reserved.\n\n    Redistribution and use in source and binary forms, with or without\n    modification, are permitted provided that the following conditions are\n    met:\n\n "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dlsandy/Transub",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1311,
+    "sha256": "43df12ca53852f17e0d4d907800af9b0868bc73503d9ad2cf9f15b13de737a6e",
+    "time_hits": [],
+    "head": "MIT License (Core)\n\nCopyright (c) 2026 Transub\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "drewnoakes/xmp-core-dotnet",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dtukel/RobotLaban",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dturneresq/ddnl",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "duplicati/duplicati",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1743,
+    "sha256": "d6a06ab0b9328824c70e33560148bfdfb67ab2157f6ea3e7e8bba61eb4ac368b",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 Duplicati Inc.\n\nPortions of this software are licensed as follows:\n\n-   All content that resides under the \"proprietary/\" directory of this repository, if that directory exists, is licensed under the license defined in \"proprietary/LICENSE\".\n-   All third-party compon"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "dxli94/WLASL",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "easylist/easylist",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "econvitals/econvitals-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "eddwebster/football_analytics",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ericciarla/aginews",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "erv718/ddex-media-pipeline",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "eu-digital-identity-wallet/av-doc-technical-specification",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "fajarngo/autodesk-flow-production-tracking",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 724,
+    "sha256": "4bb84c5ea8e94d5af2b8d1d2b64263908853033ce1fb1a4fd930298359f2964d",
+    "time_hits": [],
+    "head": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)\n\nCopyright (c) 2026 The Reference Page Contributors\n\nThe contents of this repository (README, scripts, button graphics, build\nartifacts) are released under the Creative Commons Attribution-ShareAlike 4.0\nInternational License. "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "falkTX/Carla",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "farrel/RCAP",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "felixfoertsch/jellyfin-sponsorblock",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "fleetdm/fleet",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1966,
+    "sha256": "c52bf3a138a84e08fa87f0d82813bd20c9a4813ae99f3a39e49b6091948afa87",
+    "time_hits": [],
+    "head": "Copyright (c) 2020-present Fleet Device Management Inc\n\nPortions of this software are licensed as follows:\n\n* All content residing under the \"docs/\" directory of this repository, if that directory exists, is licensed under \"Creative Commons: CC BY-SA 4.0 license\".\n* All content that resides under th"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "food-nutrients/nutri-score",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "formbricks/formbricks",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 35154,
+    "sha256": "b32292faef234d706f112f7ad45f6a13a21abe1a6e5aaafa033ef2ed51889f01",
+    "time_hits": [
+     "relicens"
+    ],
+    "head": "Copyright (c) 2024 Formbricks GmbH\n\nPortions of this software are licensed as follows:\n\n- All content that resides under the \"apps/web/modules/ee\" directory of this repository, if these directories exist, is licensed under the license defined in \"apps/web/modules/ee/LICENSE\".\n- All content that resi"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "frab/frab",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1198,
+    "sha256": "28672689348a6b1aa95f51f82922508e3d520112c48c98c43eefb09b80225f2c",
+    "time_hits": [],
+    "head": "Note that Kalua depends on and bundles software that might be\nlicensed differently. The following refers to code that is original\nto Kalua.\n\nCopyright (c) 2011 David Roetzel\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation fi"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "fraba/scrape_sondaggipoliticoelettorali.it",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "frederik-uni/manga-image-translator-rust",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "freelawproject/recap",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "futzu/SCTE-35_HLS_x9k3",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "gberonja/folkogon",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "geoip-lite/node-geoip",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "gleveque-collab/tournees-vcp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "goxsyang/slate",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "guardian/frontend",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 723,
+    "sha256": "b6ed56b3f38ee346b5f1f56ef5e1d29e2714fbbe335efd15284d2df9ff23067c",
+    "time_hits": [],
+    "head": "Copyright 2015-2020 Guardian News & Media Ltd\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n   http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "guillegar/show_designer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "haetae-bit/fanfic-atproto",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hanydd/BilibiliSponsorBlock",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "harfbuzz/harfbuzz",
+  "files": [
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 2069,
+    "sha256": "4bd8beed1fd1783d8ca8c3bdd2272d26b6edd28b2c5091bfbe41c77af513f540",
+    "time_hits": [],
+    "head": "HarfBuzz is licensed under the so-called \"Old MIT\" license.  Details follow.\nFor parts of HarfBuzz that are licensed under different licenses see individual\nfiles named COPYING in subdirectories where applicable. The Unicode data used\nto generate tables in HarfBuzz is covered by the notice in COPYIN"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "harold-online1663/filmlight-baselight-editions",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 724,
+    "sha256": "4bb84c5ea8e94d5af2b8d1d2b64263908853033ce1fb1a4fd930298359f2964d",
+    "time_hits": [],
+    "head": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)\n\nCopyright (c) 2026 The Reference Page Contributors\n\nThe contents of this repository (README, scripts, button graphics, build\nartifacts) are released under the Creative Commons Attribution-ShareAlike 4.0\nInternational License. "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "heldJan/X-VARS",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hhtomaswt11/D3-AI_DataStory--SVDC",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "highlifesociety412-oss/film-qa",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hoene/libmysofa",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1453,
+    "sha256": "9c8713ccc5d6d93d20c7a1cfcb876e64baf551bfbe67faa4e60d39cda9ffd023",
+    "time_hits": [],
+    "head": "Copyright (c) 2016-2017, Symonics GmbH, Christian Hoene\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    (1) Redistributions of source code must retain the above copyright\n    not"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hothanhphuong2512/Talent-Agency-Management",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hudl/open-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hudl/statsbombpy",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hukenovs/easyportrait",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "hys-t3r1a/who-owns-czech-media",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "i4RP/japanese-law-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "icaew-digital-archive/metadata-extraction",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iceiceissb/robot-laban",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ifrost/afterwriting-labs",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iftechfoundation/twine-specs",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "il-ho-kim/Ticket-Scalping-Report-Assistant",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "imranbru99/film-production-travel-logistics",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "imranbru99/laravel-fleet-management",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1425,
+    "sha256": "447bd72d445ee0f43ab7492db2aa248f91868480f5460ffbae75168f9fcaf932",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 IMRAN Dev BD\nCopyright (c) 2026 Imran Ahmed <me@imrandev.bd>\nhttps://imrandev.bd\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restric"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "inkle/ink-unity-integration",
+  "files": [
+   {
+    "name": "LICENCE.md",
+    "spelling_index": 4,
+    "bytes": 1356,
+    "sha256": "ccdb47efceb80452798d5d0d14ab26a11c5edb6267bcd90a4035912937675a29",
+    "time_hits": [],
+    "head": "# License\n\n**ink** and this package is released under the MIT license. Although we don't require attribution, we'd love to know if you decide to use **ink** a project! Let us know on [Twitter](http://www.twitter.com/inkleStudios) or [by email](mailto:info@inklestudios.com).\n\n### The MIT License (MIT"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "inkle/inky",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iptc/json-for-concepts-vocabularies",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iptc/newsml-g2",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 901,
+    "sha256": "a7227ca01152bfda380db53eff6da5a08211430504ff534cde48c58873b8ff72",
+    "time_hits": [],
+    "head": "Creative Commons Attribution 4.0 International (CC BY 4.0)\n\nCopyright (c) 2019 IPTC - International Press Telecommunications Council - www.iptc.org\n\nYou are free to ...\n- Share \u2014 copy and redistribute the material in any medium or format\n- Adapt \u2014 remix, transform, and build upon the material for an"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iptc/rightsml-dev",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iptc/sport-schema",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "iptc/sportsml-3",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "islandora-interest-groups/Islandora-Metadata-Committee",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jacksondieter/casting-agency",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jacobatxa/dance-notation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jacobgwilliams/casting-site",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "james-a-rob/KodaStream",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2173,
+    "sha256": "54cee56c3a3e99248245e377a6ac3bd3d10442cf323e9bde821f15ab092c6716",
+    "time_hits": [],
+    "head": "# KodaStream - Proprietary License\n\n**Copyright (c) 2025 James Robertson**  \n**All rights reserved.**\n\nPermission is hereby granted, solely to authorized users, to use this software solely for personal, internal, or non-commercial purposes, under the terms set forth in this license. Any reproduction"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jamriska/ebsynth",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jarikomppa/soloud",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1170,
+    "sha256": "27e5dfcca945edeff8ed2ac9808baf53ab6c34cfae5d87b48410181b5af57968",
+    "time_hits": [],
+    "head": "SoLoud contains various third party libraries which vary in licenses,\nbut are all extremely liberal; no attribution in binary form is required.\nFor more information, see SoLoud manual or http://soloud-audio.com/legal.html\n\nSoLoud proper is licensed under the zlib/libpng license:\n\nSoLoud audio engine"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "javierarce/palabras",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jeffpaul/rsl-wp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jeffstric/ZJT",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jhartman00/greenlight",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jjcxdev/callsheet",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jlnrrg/kizomba_notation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jonathanelmgren/tysa",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jpcastel88/Script-Breakdown-Skills",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "jugglingcats/tachograph-reader",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kanishka8590/OneTake",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kebabkenraali/super8-fixer",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1534,
+    "sha256": "e910c8b19b1a44a197e57fad0f3929a4c860c9666d54d3c6472153b60f31d4b2",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 kebabkenraali (Super8 Fixer)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kehindeBankole/game-writer-mcp-server",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kiprotect/klaro",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1658,
+    "sha256": "77e99125636bef70b534cc86b6f890bf8b33b453d4a9402f3ff4b2cf26e7fa82",
+    "time_hits": [],
+    "head": "BSD 3-Clause License\n\nCopyright (c) 2019-2020, KIProtect GmbH\nCopyright (c) various authors obtainable by running `git shortlog -nse` or\nvisiting https://github.com/KIProtect/klaro/graphs/contributors\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodificati"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kissge/elaws-history",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kjhealy/nycsets",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1071,
+    "sha256": "2e08f8e96db1758d068396d8576b86d9c9180a6f04718e4d6949990240e59f2b",
+    "time_hits": [],
+    "head": "# MIT License\n\nCopyright (c) 2026 Kieran Healy\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "klingfoley/Kling-Foley",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kn-mahi/Route-Optimization-for-AIUB-Newspaper-Delivery",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kohler/hotcrp",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1540,
+    "sha256": "1ef39980a22f903825b3ac20ef1a5e9073b8ac5d20f6c3662d68739753d874df",
+    "time_hits": [],
+    "head": "Copyright (c) 2006-2022 Eddie Kohler\nCopyright (c) 2006-2008 Regents of the University of California\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, includ"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "konvajs/konva",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1172,
+    "sha256": "7190132c82df30243dc2ba512c9509ea3b629329b4266e9f2c3b5dbd04029613",
+    "time_hits": [],
+    "head": "MIT License\n\nOriginal work Copyright (C) 2011 - 2013 by Eric Rowell (KineticJS)\nModified work Copyright (C) 2014 - present by Anton Lavrenov (Konva)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kraboo-labs/dsa-data",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 466,
+    "sha256": "ff0d890390a650197825d482b98b7f0afd95e03476081cc5fd2dedec3c426655",
+    "time_hits": [],
+    "head": "The data in this repository is licensed under\nCreative Commons Attribution 4.0 International (CC BY 4.0).\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nAttribution: when you redistribute or build on this data, credit\n\"dsa-api.com \u2014 open mirror of the EU Trusted Flaggers register"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "krmayn/dsa-transparency-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "krmayn/transparency-report-api",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "kuznetsovin/go_tachograph_card",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "label-tools/php-cwr-exporter",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "langgenius/dify",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1801,
+    "sha256": "232cf91474932d5110ed304e53b6b742a58463857c571fae803fdf2ac36d7bb3",
+    "time_hits": [],
+    "head": "# Open Source License\n\nDify is licensed under a modified version of the Apache License 2.0, with the following additional conditions:\n\n1. Dify may be utilized commercially, including as a backend service for other applications or as an application development platform for enterprises. Should the con"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "larsgk/fixed-source",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "larszu/UnableSet",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "laurasher/labanotation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "leboncoin/trademark-monitor",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ledger/ledger",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1492,
+    "sha256": "f79a4a9e719561cf9f4046e958e134f9cce908b83c934805b5e25dc6fe5541e9",
+    "time_hits": [],
+    "head": "Copyright (c) 2003-2025, John Wiegley.  All rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n- Redistributions of source code must retain the above copyright\n  notice, this list of condit"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "li-ronghui/FineDance",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 5229,
+    "sha256": "24956792f21e4dfe7c630a7995c60fca9729b7feed51cc972ae0b873a299e310",
+    "time_hits": [],
+    "head": "License\nSoftware Copyright License for non-commercial scientific research purposes\nPlease read carefully the following terms and conditions and any accompanying documentation before you download and/or use FineDance data, model and software, (the \"Data & Software\"), including 3D meshes, images, vide"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "linouk23/NBA-Player-Movements",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "lipku/LiveStream",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "liren2515/ISP",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "lisiyao21/AnimeInbet",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "lisiyao21/Bailando",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1718,
+    "sha256": "9214fbf1fe98a2dfd49ead7e5dd98c17238bbf935000b82f71b6a1d7deffab32",
+    "time_hits": [],
+    "head": "S-Lab License 1.0\n\nCopyright 2022 S-Lab\n\nRedistribution and use for non-commercial purpose in source and \nbinary forms, with or without modification, are permitted provided \nthat the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright \n   notice, this lis"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "lo-th/Crowd.lab",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "lubomirbudin-glitch/mmmover",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2336,
+    "sha256": "30afb7a18883d512694542f29f581f1fbea35f090fe60620d695f958b5161ebe",
+    "time_hits": [],
+    "head": "Copyright (c) 2026 ProBudin (github.com/lubomirbudin-glitch). All rights reserved.\n\nThe source code in this repository is published for viewing only.\n\nNo licence is granted. You may read the code and the documentation on GitHub, but you may not copy, modify,\ndistribute, sublicense, sell, publish, or"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "luke2578/clearcast-disclaimer-calculator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "lvsn/GaSLight",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "m0nt4ld0/crucigrama",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "machina-exm/film-studio-skills",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "maplibre/maplibre-gl-js",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 5984,
+    "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
+    "time_hits": [],
+    "head": "Copyright (c) 2023, MapLibre contributors\n\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this lis"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "marcoshimselfxd/EPG-Scrapper-BR",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "marcusg999/Film-financing-agent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "matheusbeccalli/brazil-pollster-analysis-tool",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1098,
+    "sha256": "82a57dc9ae20e05588f244d23c67e16bcd087e35b1f44d8fc3c65773303069e5",
+    "time_hits": [],
+    "head": "Licenca MIT\n\nCopyright (c) 2026 Matheus Beccalli\n\nA permissao e concedida, gratuitamente, a qualquer pessoa que obtenha uma copia\ndeste software e dos arquivos de documentacao associados (o \"Software\"), para\nlidar com o Software sem restricoes, incluindo, sem limitacao, os direitos de\nusar, copiar, "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "medusajs/medusa",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1402,
+    "sha256": "cf67cc556c17e0b00dc0c74a3d71db8dec9aae98af747a2503803a640fba9bb5",
+    "time_hits": [],
+    "head": "Except for the Enterprise Edition materials identified in\nENTERPRISE-LICENSE.md, the repository is licensed under the MIT License below.\nThe Enterprise Edition materials are not licensed under the MIT License and\nare governed by ENTERPRISE-LICENSE.md and, where applicable, a separate\ncommercial agre"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "meta-llama/PurpleLlama",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 7669,
+    "sha256": "8cc15535a8a34b41888f644b339a1a9eb428af793a4f5e24df58a3e5b1487d74",
+    "time_hits": [],
+    "head": "LLAMA 3.2 COMMUNITY LICENSE AGREEMENT\n\nLlama 3.2 Version Release Date: September 25, 2024\n\n\u201cAgreement\u201d means the terms and conditions for use, reproduction, distribution and modification of the Llama Materials set forth herein.\n\n\n\u201cDocumentation\u201d means the specifications, manuals and documentation ac"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "meta/ThreatExchange",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1522,
+    "sha256": "68ecc6aafbd2a205a1077f86127030898f03091b7dae9d9017325a8702d8668f",
+    "time_hits": [],
+    "head": "BSD License\n\nFor ThreatExchange software\n\nCopyright (c) Meta Platforms, Inc. and affiliates.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n * Redistributions of source code must retain the above copyri"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "metabase/metabase",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 855,
+    "sha256": "da3c9b0046ee968890e5f973e69a09c6e8fe7911a9bae3cb17d5109b5c7d8d75",
+    "time_hits": [],
+    "head": "Source code in this repository is variously licensed under the GNU Affero General Public License (AGPL), or the Metabase Commercial License (https://www.metabase.com/license/commercial).\n\n* Outside of the top-level \"enterprise\" directory, source code in a given file is licensed under the AGPL.\n\n* Wi"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "metrica-sports/sample-data",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "michelledebock/Labanotation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "microsoft/XLIFF2-Object-Model",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "minvws/gfmodules-pseudoniemendienst-stub",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 439,
+    "sha256": "9dfe8bd6ae4dede3425fba799a109601554b880fb0d07f6c2ce515ee15fa0b2b",
+    "time_hits": [],
+    "head": "# License\n\nThe code is available under the [EUPL-1.2 license](./LICENSES/EUPL-1.2.txt). Some files can be subject to specific terms\nas stated in the license files specified by the [REUSE Specification v3.3](https://reuse.software/spec-3.3/).\n\nPlease see [REUSE.toml](./REUSE.toml), [LICENSES/](./LICE"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mitmelon/cineclear-ai",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mitsuba-renderer/mitsuba3",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2190,
+    "sha256": "8f9d91002eabbe1667a2394b51e28b38162ff5889aca3245179d0e8aa153fa2c",
+    "time_hits": [],
+    "head": "Copyright (c) 2017 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mlisztes/knust-dictionary",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mmrtonmoybd/newspaper-office-management",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mohitarora8181/cst",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mojadollc/castingbackend",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "morisy/muckrock-mcp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mrrishit909/film-production-planner",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "msxie92/MangaInpainting",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2470,
+    "sha256": "18c757d9bd4b3baf121d165fe54ba3d599f594c3824a467885e455f01e04884e",
+    "time_hits": [],
+    "head": "Seamless Manga Inpainting with Semantics Awareness\n\nCopyright (c) 2021 The Chinese University of Hong Kong\n\nCopyright and License Information: The source code, the binary executable, and all data files (hereafter, Software) are copyrighted by The Chinese University of Hong Kong and Tien-Tsin Wong (h"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mvt-project/mvt",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mypaint/libmypaint",
+  "files": [
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 792,
+    "sha256": "1246cef097bd4b57ad0fb1127cf131af7aeb06e0c00a6aff5dd5b7603303b149",
+    "time_hits": [],
+    "head": "libmypaint - The MyPaint Brush Library\nCopyright (C) 2008-2011 Martin Renold and contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all cop"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mysociety/mapit",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 36041,
+    "sha256": "fb0087d571a1a119cedb7ec4c3dfa65aaa6f9e2c46ef190d86974bbddf22587c",
+    "time_hits": [
+     "relicens"
+    ],
+    "head": "                   mySociety.org Software Licensing\n\nMost of the software in this directory is Copyright (c) 2004-2010 UK\nCitizens Online Democracy. \n\nUnless otherwise stated in particular files or directories, this\nsoftware is free software; you can redistribute it and/or modify it\nunder the terms "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mysociety/parlparse",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 36095,
+    "sha256": "4cf786f6b4c8b3342aace2a7916f9a1af5d56cd2ed0dcd24faf1e3c5a6bd7260",
+    "time_hits": [
+     "relicens"
+    ],
+    "head": "parlparse software licensing\n============================\n\nThe software in this directory is variously Copyright (c) 2003-2011 Julian\nTodd, Matthew Somerville, Francis Irving, Mark Longair, UKCOD and no doubt\nother people.\n\nThis software is free software; you can redistribute it and/or modify it und"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "mysociety/theyworkforyou",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1894,
+    "sha256": "c88570b611f48076b07bfb6c3221ea8637a17f668d0842dac1768708f3bbab2b",
+    "time_hits": [],
+    "head": "# License\n\n## TheyWorkForYou\n\nCopyright (c) 2003-2004, FaxYourMP Ltd where not otherwise marked\nCopyright (c) 2003-2004, various as marked in individual files\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the follow"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nataliapinpin/PoseEstimationLabanotation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "naver/anny",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 10875,
+    "sha256": "1d459b13c9650c763d6351ce21ad3b02433c80131195cf9d908de4fbc213cf27",
+    "time_hits": [],
+    "head": "Anny, Copyright (C) 2025 NAVER Corporation. All Rights Reserved.\n\nThe files within this subdirectory are licensed under the Apache License, \nVersion 2.0 (the \"License\"); you may not use these files except in compliance \nwith the License.\n\nA copy of the terms of the license are reproduced below. You "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nawaaaaaAaar/ai-watch-india",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nebulabroadcast/nebula-tutorial",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "neunapp/swndpp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "newsdev/ai2html",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 582,
+    "sha256": "261ee9e17e53a84de8199e783f6c03cbec5225eb6f91c2528c3c05dbc597e90c",
+    "time_hits": [],
+    "head": "Copyright (c) 2011-2021 The New York Times Company\n \nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this library except in compliance with the License.\nYou may obtain a copy of the License at\n``` \nhttp://www.apache.org/licenses/LICENSE-2.0\n```\nUnless required by appl"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nextdns/blocklists",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nick227/talent-agency",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ninetwentyfour/Hospitium",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "notracking/hosts-blocklists",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nsppolls/nsppolls",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "nsppolls/sondages-commission-index",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ondyari/FaceForensics",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1142,
+    "sha256": "bf898efd4ac6a9f36705a3edc16b6d99a6d00ce2313fc4ef223d69741313dd76",
+    "time_hits": [],
+    "head": "\nCopyright 2018\nAndreas R\u00f6ssler, Davide Cozzolino, Luisa Verdoliva, Christian Riess, Justus Thies, Matthias Nie\u00dfner\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without rest"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "open-retractions/open-retractions",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "opencivicdata/ocd-division-ids",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 1253,
+    "sha256": "68cc0c00278426ae1dfa8342f928d1c0d7c7fdfc5b1960c414c3c268533db67e",
+    "time_hits": [],
+    "head": "All copyright and related rights are waived worldwide through the CC0 1.0 Universal public domain dedication.\n\n# CC0 1.0 Universal (CC0 1.0) Public Domain Dedication\n\nThis is a human-readable summary of the [Legal Code (read the full text)](http://creativecommons.org/publicdomain/zero/1.0/legalcode)"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openfashion-labs/ac9_cloth_sim",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 35415,
+    "sha256": "13a2862a4c06ad4f796b8b9224be6859990019d0d47633f7f6a798aead94e88c",
+    "time_hits": [],
+    "head": "Additional permission under GNU GPL version 3 section 7: you may link or combine this Program with the NVIDIA CUDA Runtime, NVRTC and libmathdx libraries as bundled in the warp-lang package, and convey the resulting work without the source code of those libraries.\n\n                    GNU GENERAL PU"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openfoodfacts/openfoodfacts-ai",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openfoodfacts/openfoodfacts-python",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 16,
+    "sha256": "47d6174376cafa9e4749bf657a160646dd1946e5426fec676f68942c0ca521a3",
+    "time_hits": [],
+    "head": "LICENSES/MIT.txt"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "opengdpr/OpenDSR",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 10731,
+    "sha256": "9441c5225dd177ca4dad81c31689b5ba3ed99fcc65a4cba3353a3524920e62a6",
+    "time_hits": [],
+    "head": "Copyright 2018 mParticle, Inc.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openid/OpenID4VP",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openownership/bodsdata",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openownership/bodsriskdetection",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openownership/cove-bods",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openownership/data-standard",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 31729,
+    "sha256": "bae3fbd3b6be54ecf2f5b0d594bd0940ae8f1cae0390321b2749251c4026bc4b",
+    "time_hits": [
+     "relicens"
+    ],
+    "head": "## License\n\n### Schema\n\nSchema contents of the Beneficial Ownership Data Standard are Copyright (C)\n2016-2026 Open Ownership.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n ht"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openpreserve/fido",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 616,
+    "sha256": "c13e7ca5d3d5518170bd2f23c909901b887348dcaad67e35fefbb15bd5d40de7",
+    "time_hits": [],
+    "head": "FIDO: Format Identifier for Digital Objects\n\nCopyright 2010 The Open Preservation Foundation\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n  http://www.apache.org/licenses/LIC"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openpreserve/jhove",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 880,
+    "sha256": "089e03a38164df44b636d6bcdcbd3497087a3d4d949b5516d757836c5edc5323",
+    "time_hits": [],
+    "head": "JHOVE - JSTOR/Harvard Object Validation Environment\nCopyright 2003-2015 by JSTOR and the President and Fellows of Harvard College\nCopyright 2015-2023 by Open Preservation Foundation\n\nThis program is free software; you can redistribute it and/or modify\nit under the terms of the GNU Lessor General Pub"
+   },
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 26419,
+    "sha256": "8392361080d809219b5b769894719352893d797994b0f826fa3a1abea89c6889",
+    "time_hits": [],
+    "head": "\t\t  GNU LESSER GENERAL PUBLIC LICENSE\n\t\t       Version 2.1, February 1999\n\n Copyright (C) 1991, 1999 Free Software Foundation, Inc.\n     59 Temple Place, Suite 330, Boston, MA  02111-1307  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "openpreserve/jpylyzer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "opentoonz/xdts_viewer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ossia/score",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 37680,
+    "sha256": "257e0de31617a8d6d0e712c12fb223a6ab97e0199a2648f9c9234c13cdf515cb",
+    "time_hits": [],
+    "head": "Copyright: ossia.io / all the contributors / LaBRI / SCRIME / Blue Yeti\n\nossia score use a lot of third-party software - see their licenses in either \nthe submodules of this repository or the about screen of ossia score.\n\nNot included under the submodules but still used by the runtime are : \n- FFMPE"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "panyanyany/Twocast",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "peterjosvai/film_script",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "phantom-artist/onix-creator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "philokalos-athos/DancenotationMCP",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "pinterf/mvtools",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "pipeboard-co/meta-ads-mcp",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3851,
+    "sha256": "13677beb67db870291627f28ec9e92cebeafc813eb1d50e52b78db1cfc7e77ce",
+    "time_hits": [],
+    "head": " Business Source License 1.1\n\nLicense text copyright \u00a9 2017 MariaDB Corporation Ab, All Rights Reserved.\n\"Business Source License\" is a trademark of MariaDB Corporation Ab.\n\nParameters\n\nLicensor:             ARTELL SOLU\u00c7\u00d5ES TECNOL\u00d3GICAS LTDA\nLicensed Work:        Meta Ads MCP Server. The Licensed Wo"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "pistacchio/Dedalus",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "playmoviespartner/emavalidator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "plone/Plone",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "qiutongxue/oba-live-tool",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1287,
+    "sha256": "25eaaf37054fcf36154874bd90070bf654ac9f85ecf3764c0760be42599a1b4b",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2025 qiutongxue\n\nThis project is developed based on the electron-vite-react by \u8349\u978b\u6ca1\u53f7, with the original author's copyright notice retained.\n\nThe original project's copyright notice is as follows:\n\nCopyright (c) 2023 \u8349\u978b\u6ca1\u53f7\n\nPermission is hereby granted, free of charge, to any"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "qrluke/adwhore.net",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "quarto-dev/quarto-cli",
+  "files": [
+   {
+    "name": "COPYING.md",
+    "spelling_index": 13,
+    "bytes": 1081,
+    "sha256": "6b985ce085f33a39f96d12321cfbcee03aa2ad4249755f534537f38019dfa123",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2020-2024 Posit Software, PBC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, co"
+   },
+   {
+    "name": "COPYRIGHT",
+    "spelling_index": 19,
+    "bytes": 1262,
+    "sha256": "b99ec68b0ae2766380ecd177de507b799d1e3f6b7334d940a57021d3e4299721",
+    "time_hits": [],
+    "head": "Quarto\nCopyright (C) 2020-2024 Posit Software, PBC\n\nWith the exceptions noted below, this code is released under the\n[MIT License](https://opensource.org/license/mit/):\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files ("
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "radiolarian/AO3Scraper",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ragavsachdeva/magi",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "raghavkv85/AIPulse",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rahul4018/newspaper-management-system",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "raydeoliveira/luxdmx",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1076,
+    "sha256": "5ab3274ab30f0c169e9eb1dbddaa80b38ce625f10251cd7d5342d8dcf5322789",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 Raymond de Oliveira\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, m"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "raywaag/p-c-casting",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "recoupable/app",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "remotion-dev/remotion",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2849,
+    "sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
+    "time_hits": [
+     "relicens"
+    ],
+    "head": "# Remotion License\n\nIn Remotion 5.0, the license will slightly change. [View the changes here](https://github.com/remotion-dev/remotion/pull/3750).\n\n---\n\nDepending on the type of your legal entity, you are granted permission to use Remotion for your project. Individuals and small companies are allow"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "remp2020/pythia-tools",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rern/rAudio",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "resourcespace/resourcespace",
+  "files": [
+   {
+    "name": "license.txt",
+    "spelling_index": 8,
+    "bytes": 76,
+    "sha256": "bb0fd559206228b1867df62affeda2fc2b15fc92e95268601353f961e686ed73",
+    "time_hits": [],
+    "head": "Please see the \"documentation/licenses\" folder for all applicable licenses.\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rishirajrateria/consent",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "roach-motel/chi-24",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rohit18morya-stack/Casting-Audition-Management-System",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rokudev/automated-channel-testing",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 585,
+    "sha256": "12d1e89408e0689599b72823ff0905589fd35945e515f121e9c5aa785ea9ba14",
+    "time_hits": [],
+    "head": "Roku Automated Channel Testing\nCopyright \u00a9 2019 Roku, Inc.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by app"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "roostorg/pigeon",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rsfree/qwen2api",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rslstandard/rsl",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "rurban/cannes-ratings",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "samjohnr-bot/greenlight-engine",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "santoshe61/consenti",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 11898,
+    "sha256": "76eef8bc248ba0c2b878eb50fcfe05c2fa4450f8587aaa4009c830b6c55356b4",
+    "time_hits": [],
+    "head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sapics/ip-location-db",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "seatv/gRestorer",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "serge-community/serge",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 185,
+    "sha256": "9437273948d7675d2cecbde9d1d8491d574cb147ffa9cfa35a58bddd5c08a699",
+    "time_hits": [],
+    "head": "LICENSE INFORMATION\n\nThis program is free software; you can redistribute it and/or modify it\nunder the same terms as Perl 5.10.0.\n\nFor more details, see <http://dev.perl.org/licenses/>\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sfuentes/casting-profile-manager",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "shaharlondon/Movement-notation",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "shaka-project/shaka-packager",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3167,
+    "sha256": "0eea5a66a8505f758fdc8710637c5b4f5f1b18b29d0f248d6e95a3cdfc8fb599",
+    "time_hits": [],
+    "head": "Copyright 2014, Google LLC. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    * Redistributions of source code must retain the above copyright\nnotice, this list of conditions and t"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "shotgunsoftware/tk-shotgun",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 8510,
+    "sha256": "665becfd6e5a3d357eb8db04f93bfdc950e1b86b8c796f23d5b3bca320a3892a",
+    "time_hits": [],
+    "head": "FLOW PRODUCTION TRACKING TOOLKIT SOURCE CODE LICENSE\n\nVersion: 2026-09-15\n\nAutodesk, Inc. (\"Company\") provides the Flow Production Tracking Toolkit,\nsoftware, including source code, in this package or repository folder (the \"Flow\nProduction Tracking Toolkit Code\") subject to your acceptance of and c"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "siddhanttilekar/PreFlight-AI",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sidsharths1245/clapperboard",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "siewedu/auracast_assistant",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sign-language-processing/datasets",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "slifty/tvarchive-duplitron",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sourcelibre/dancenotationplugin",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sshaw/ddex",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "starfishpatkhoo/shoot-logger",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "stefanmm/sponsorblock-odysee",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "strapi/strapi",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2423,
+    "sha256": "b651f49834c5726917e473ceab038d25e1115041374b615ff5d1688e7403d36d",
+    "time_hits": [],
+    "head": "Copyright (c) 2015-present Strapi Solutions SAS\n \nPortions of the Strapi software are licensed as follows:\n \n* If you are accessing or using any component of the software that resides under an \"ee/\" directory, then you are deemed to be using our \u201cEnterprise Edition\u201d of the software and you understan"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "streaming-video-technology-alliance/ott_device_matrix",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sutton-signwriting/core-py",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 813,
+    "sha256": "24fc5efa711a26bb0d13554f83028c864e3ad1f464a1256a42cd1fe16abc7526",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2025 Steve Slevinski\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modif"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "sutton-signwriting/signpuddle-local",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "swicg/activitypub-trust-and-safety",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2184,
+    "sha256": "0799d67a851f33cdd75960c32f1cc526f4b68c7a07d22aba4d6eb194f2e34cf1",
+    "time_hits": [],
+    "head": "# W3C Software and Document license - 2023 version\n\nStatus: This document is in effect since 1 January 2023.\n\n---\n\nThis work is being provided by the copyright holders under the following license.\n\n## License\n\nBy obtaining and/or copying this work, you (the licensee) agree that you have read, unders"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "tahokovi-s/hollywood-film-tax-credit-buyers-demo",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "tattle-made/kosh-v2",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "tetsujin28/bandua",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2841,
+    "sha256": "669e72917d67f7fa20f6e6b44f63f289c714a8b7fea6d213e76c8db0f673dcde",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2026 Domingo Olmo Martin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, m"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "the-draupnir-project/Draupnir",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "theantiz/dcpkdm",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "tiezhu996/stage-rigging-cue-interlock",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "timmcglinchey/film-tool-hub",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "tnc-ca-geo/animl-frontend",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 5894,
+    "sha256": "4297b006fa9baaa8962ed91cfe259a08a517c9ef3a2592ad064af9041fbc0eb2",
+    "time_hits": [],
+    "head": "The Nature Conservancy (\u201cTNC\u201d) Limited License\n\n1. License.\nSubject to the terms of this Agreement, TNC grants you (\u201cLicensee\u201d) a\nperpetual, non-exclusive, non-transferable, non-sublicensable, worldwide\nright to reproduce and make derivative works from this Animl codebase\n(\u201cLicensed Material\u201d) for a"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "tolgee/tolgee-platform",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 11865,
+    "sha256": "7e59782aba9f23ccbffaae77ff031996c8c96816f0bab464a2a8cf202baf7b80",
+    "time_hits": [],
+    "head": "Copyright (c) 2023 Tolgee s.r.o.\n\nTolgee monorepo uses multiple licenses. Portions of this software are licensed as follows:\n- All content that resides under the \"ee/\" and \"/webapp/src/ee\" directory of this repository, is licensed under the license defined in \"ee/LICENSE\".\n- Content outside of the a"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "trungdq88/youtube-sponsor-detection",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "txty-io/texterify",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 4044,
+    "sha256": "0ddd27911aea2a759bf96aca45a920c0519ca9b05b8a6e51e7a050d072457ca6",
+    "time_hits": [],
+    "head": "Business Source License 1.1\n\nParameters\n\nLicensor:             Christoph Werner\nLicensed Work:        Texterify\n                      The Licensed Work is (c) 2020 Christoph Werner.\nAdditional Use Grant: None\n\nChange Date:          Four years from the date the licensed work is published\n\nChange Lice"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ua-parser/uap-core",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 608,
+    "sha256": "0c6f6cd66573dd12f68c71bffca774e58087c3c9168aed0eabf0a5ae10d3800f",
+    "time_hits": [],
+    "head": "Apache License, Version 2.0\n===========================\n\nCopyright 2009 Google Inc.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2."
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "uclouvain/openjpeg",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 2112,
+    "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6",
+    "time_hits": [],
+    "head": "/*\n * The copyright in this software is being made available under the 2-clauses \n * BSD License, included below. This software may be subject to other third \n * party and contributor rights, including patent rights, and no such rights\n * are granted under this license.\n *\n * Copyright (c) 2002-2014"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "ushahidi/platform",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 2382,
+    "sha256": "bf52494f24b2d5b1f3ace517cc699f99cbed9b141447ae26a05445ba3e468962",
+    "time_hits": [],
+    "head": "Copyright (C) 2013 Ushahidi\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the [GNU Affero General Public License](https://www.gnu.org/licenses/agpl-3.0.en.html) as published by\nthe [Free Software Foundation](http://www.fsf.org/), either version 3 of the "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "valhalla/valhalla",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 44,
+    "sha256": "b199717d0140b89f1b6bfd44f06de1610ede0bbef4b41232c04580837aeb8b13",
+    "time_hits": [],
+    "head": "For license information see [here](COPYING)\n"
+   },
+   {
+    "name": "COPYING",
+    "spelling_index": 12,
+    "bytes": 1135,
+    "sha256": "8bdb14aebb005ffa75ee3890aa10b242b30c840caa01b996c56338ca279f37cd",
+    "time_hits": [],
+    "head": "The MIT License (MIT)\n\nCopyright (c) 2018 Valhalla contributors  \nCopyright (c) 2015-2017 Mapillary AB, Mapzen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restricti"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "varnishcache/varnish-cache",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1457,
+    "sha256": "99af2eaeb19bd03248d29a61769b983b7fa99b37cced4ef293f038b8b0ab2f2e",
+    "time_hits": [],
+    "head": "The compilation of software known as \"Varnish Cache\" is distributed\nunder the following terms:\n\nCopyright (c) 2006 Verdens Gang AS\nCopyright (c) 2006-2021 Varnish Software AS\nAll rights reserved.\n\nSPDX-License-Identifier: BSD-2-Clause\n\nRedistribution and use in source and binary forms, with or witho"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "varthe/Redirecterr",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "veselink1/sponsorml-ytcaptions",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "video-dev/hls.js",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1338,
+    "sha256": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db",
+    "time_hits": [],
+    "head": "Copyright (c) 2017 Dailymotion (http://www.dailymotion.com)\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by ap"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "videojs/video.js",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 870,
+    "sha256": "db51e86fd40ab084fa6156f60774995b6b2a1dbcbf2007393131b66001cce6c6",
+    "time_hits": [],
+    "head": "   Copyright 2025-present Video.js contributors\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by a"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "videojs/videojs-contrib-ads",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 552,
+    "sha256": "41d953499fec0b2745322ddc0ff7ab6f6f3da175c2b4803fe4634517b229f7ff",
+    "time_hits": [],
+    "head": "Copyright Brightcove, Inc.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writ"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "vishnu-1709/strobeproof",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "vraj-parmar/pny-inventory-app",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "w3c/dnt",
+  "files": [
+   {
+    "name": "LICENSE.md",
+    "spelling_index": 1,
+    "bytes": 152,
+    "sha256": "6bb0235e84e19f807f271b54459eb494742a421e1c5c36a1de702c151ecb15f3",
+    "time_hits": [],
+    "head": "All documents in this Repository are licensed by contributors under the [W3C Document\nLicense](http://www.w3.org/Consortium/Legal/copyright-documents).\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "walid-111/video-qc-mcp",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "wdas/SeExpr",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 583,
+    "sha256": "5bb112293242b3d5bd93c8830fc31df73fa6022bab4bfd7b273faec51c11f25d",
+    "time_hits": [],
+    "head": "Copyright Disney Enterprises, Inc.  All rights reserved.\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License\nand the following modification to it: Section 6 Trademarks.\ndeleted and replaced with:\n\n6. Trademarks. This Licens"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "webosose/build-webos",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "wendy7756/podcast-transcriber",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 11697,
+    "sha256": "d1a52e4b8df41a541cac897f14c91886d6a2d83b6c40e09d1f89280c2d5218f9",
+    "time_hits": [],
+    "head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "windisch-paul/OFF-GBS",
+  "files": [
+   {
+    "name": "LICENSE.txt",
+    "spelling_index": 2,
+    "bytes": 965,
+    "sha256": "6474ce0a127235ceacf0c6d5b74085b45f445e8a4c41d667a2bbb37816513f82",
+    "time_hits": [],
+    "head": "The OFF-GBS database consists of a code referencing a product in the Open Food Facts database,\nthe calculated Grocery Basket Score (GBS), and nutrients which have been imputed with machine\nlearning. The OFF-GBS database is a Derived Database of the Open Food Facts database.\n\nThe OFF-GBS database is "
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "wiryaimd/manga-translator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "withastro/astro",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 3628,
+    "sha256": "4aa72be797aad0e5e21827eaae6a1df9e122d7a401f07d2c308a6b9a5f0e1278",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2021 Fred K. Schott\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "wmo-raf/cap-aggregator",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "wolfgangw/digital_cinema_tools",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "x007xyz/flycut-caption",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 1758,
+    "sha256": "1c3cba52af40040bbaacd986722a223b15f42b163bdcf254ea2b4bab51f31dd3",
+    "time_hits": [],
+    "head": "MIT License\n\nCopyright (c) 2025 FlyCut Team\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, m"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "xeronsh/KomaSlate",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "yahyarahhawi/Spotless-Film",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 265,
+    "sha256": "17ad80397e6c1ec02627f0394e61f18661f19a9060f614ad542b1cf3f77c1a6f",
+    "time_hits": [],
+    "head": "Copyright (c) 2026 Yahya Rahhawi\n\nAll Rights Reserved.\n\nNo permission is granted to use, copy, modify, distribute, sublicense,\ntrain, deploy, or create derivative works from this software, model\nweights, datasets, or documentation without prior written permission.\n"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "yash0260/monetunes",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "yenjk123/x-paid-partnership-hider",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "yongkangl/dpns",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "zactodd/dance_notation_visualiser",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "zephyrproject-rtos/liblc3codec",
+  "files": [],
+  "probes": 20,
+  "network_error": false
+ },
+ {
+  "repo": "zerone-agents/agent-hub",
+  "files": [
+   {
+    "name": "LICENSE",
+    "spelling_index": 0,
+    "bytes": 18055,
+    "sha256": "f8e992f7098125035e0d3e9045e459c95f2a5f58ed8ad26da27c120746244b81",
+    "time_hits": [],
+    "head": "# Zerone Agent Hub License\n\nZerone Agent Hub is provided under the terms of the Apache License, Version 2.0 \u2014\nthe complete, unmodified text of which is reproduced in Part II of this\nfile \u2014 subject to the additional conditions in Part I.\n\nPart I and Part II together constitute the \"Zerone Agent Hub L"
+   }
+  ],
+  "probes": 20,
+  "network_error": false
+ }
+]

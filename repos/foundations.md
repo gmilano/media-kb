@@ -11249,7 +11249,7 @@ commit the normaliser into every KB that cites its hash, or stop citing the hash
 | Repo | Licence | ★ | Why it is foundational |
 |---|---|---|---|
 | [`ZJU-REAL/Easel`](https://github.com/ZJU-REAL/Easel) | **Apache-2.0** | 5,432 | **The only large, permissive, actively-maintained, institutionally-affiliated artefact on the plane.** Trend discovery → content creation → multi-platform publish → performance learning, as one agent loop. |
-| [`inovector/mixpost`](https://github.com/inovector/mixpost) | **MIT** | 4,029 | The permissive **self-hostable product** baseline (Lite edition). Laravel; an engagement can fork it without copyleft reach. |
+| [`inovector/mixpost`](https://github.com/inovector/mixpost) | 🔴 **AGPL-3.0** (`LICENSE.md`, 34,523 B, READ 2026-12-26; badge `AGPL-3.0`) — **this cell said `MIT` until pass 163**; the Lite edition is NOT permissive | 4,029 | The permissive **self-hostable product** baseline (Lite edition). Laravel; an engagement can fork it without copyleft reach. |
 | [`langchain-ai/social-media-agent`](https://github.com/langchain-ai/social-media-agent) | **MIT** | 3,095 | The **human-in-the-loop** reference: sourcing → curation → scheduling with an approval gate. The approval gate is the part regulated clients need. |
 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | **AGPL-3.0** | 43,907 | The plane's centre of gravity and its **integration map** — read it for the platform-by-platform connector surface even where the licence bars shipping it. |
 | [`kebenxiaoming/matrix`](https://github.com/kebenxiaoming/matrix) | **Apache-2.0** | 1,002 | ⚠️ UI-automation, README 0 B. Permissive, and the only artefact targeting the Chinese short-video platform set. |
@@ -14971,3 +14971,53 @@ URLs in the provenance file**, not from the mirror's own files.
 📌 **The split this file has recorded since pass 131 holds for a fifth consecutive pass** — the agent
 layer is MIT, the systems of record are GPL/AGPL — **and the data layer is a third category: permissive
 or unlicensed code wrapped around payloads that are CC-BY.**
+
+## Pass 163 (2026-12-26) — the data layer gets a SECOND mirror and its first verified digest
+
+The split this file has recorded since pass 131 is unchanged: the **agent layer is MIT**, the
+**systems of record are GPL/AGPL**, and the **data layer is permissive-or-unlicensed code wrapped
+around CC-BY payloads**. This pass adds the piece that was missing — **the data layer now has a
+checkable chain of custody.**
+
+| repo | licence (READ) | what it holds | role in the chain |
+|---|---|---|---|
+| [datasets/europe-business-ai-use](https://github.com/datasets/europe-business-ai-use) | **CC-BY-4.0**, declared in `datapackage.json` | `archive/isoc_e_aits.csv` (637,554 B), `archive/isoc_e_aitn.csv` (306,903 B), `archive/isoc_e_aips.csv` (263,916 B) — the **untransformed SDMX-2.1 responses** — plus `data/by-industry.csv` (3,749 rows) built from them | **Primary mirror.** Its `archive/PROVENANCE.md` publishes the exact request URL **and a sha256 per file**. |
+| [Keimeno/world-economy-model](https://github.com/Keimeno/world-economy-model) | 🔴 **NO LICENCE FILE at 20 spellings** (badge `null`, probed 2026-12-26) | `experiments/technology-and-jobs/ai-use.csv` (422,347 B, 10,728 rows) — built from **the identical SDMX key** `A.GE10..ANY.PC_ENT.` against `isoc_e_aitn`, and **it also carries the archived `isoc_eb_ain2`** | **Independent second mirror.** Reproduces §J 2026 = 70.7 % and is the only source in this KB that holds **both NACE vintages** for the same geography. **Unlicensed — read it, do not vendor it.** |
+
+### 🥇🥇🥇 The first digest this KB has ever verified — 3 of 3
+
+```
+isoc_e_aits.csv  eb5683404aaf9a26e59d418c54fba581f92e1bcc793d2b15d337d083f8691e71  ✅
+isoc_e_aitn.csv  9ca5ed4bc138a3143e9d8d6c21b3294434592af9d857fcd3e8f2badd761c54aa  ✅
+isoc_e_aips.csv  388d0f15bd9e2cb843f7dc1569a9314a86ec9471bc9a2702de3c55db44655745  ✅
+```
+
+Measured with `sha256sum` against the bytes `raw.githubusercontent.com` serves today. 📌 **The digests
+cover the untransformed API response, not a build product** — so the mirror's `archive/` *is* the
+primary response, and a client can be shown the chain **request URL → published digest → committed
+bytes → the number on the slide** without ever reaching `ec.europa.eu`, which is blocked at this
+session's proxy. `163-P1a`, and it closes the limit `162-G1` left open.
+
+### 🔴 What the second mirror corrected
+
+`163-R2`. Both mirrors agree on the value and the second one reveals that **"section J" is not one
+population**. Under **NACE Rev. 2** (archived 2026-12-15) J was media **plus telecoms plus IT**; under
+**Rev. 2.1** it is **publishing — including software publishing — plus film, TV and radio**, with
+telecoms and IT moved to **K**. Read for the same geography, the old J was **6 to 9 points higher in
+every year**. The legal instrument is **Commission Delegated Regulation (EU) 2023/137**.
+
+**And J cannot be decomposed.** The digest-verified response carries **47 NACE codes and no J
+sub-division** — no `J58`, `J59` or `J60` — while **K is decomposed** (`K61` telecoms 57.6 %,
+`K62_K63` software/IT/hosting 80.3 %). 📌 **A studio may quote 70.7 % for publishing-plus-screen-media;
+it may not call it a film-and-television number, and no Eurostat table will let it.**
+
+### The channel law, measured again
+
+* `raw.githubusercontent.com` **serves at 200**, is **case-sensitive**, accepts **`HEAD` as a ref**
+  (so no default branch needs resolving), and returns a **14-byte body** on 404.
+* `gh api repos/{owner}/{repo}` is **refused** for repositories outside this session's scope, while
+  `gh api search/repositories` and `search/code` **serve the same repositories**. `161-R2`, reproduced.
+* `gh api -X GET search/code` returned HTTP **503 `too many shards failed`** on one probe. 📌 **That is
+  not a zero.**
+* `cetic.br` **does not resolve** in this session's network, so LATAM's primary was reached as a
+  **mirror of the publication rather than the publication** (`163-G2`).

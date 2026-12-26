@@ -3013,7 +3013,7 @@ together hold about **38 stars**. One has adoption; seven have essentially none;
 | xlights-mcp-server | [JohnBreault/xlights-mcp-server](https://github.com/JohnBreault/xlights-mcp-server) | MIT | 32★ | 2026-04-04 | 2026-11-12 | MCP server that generates xLights sequences from music analysis. **10 forks — the only project in this plane with measurable adoption, and the only one to build on.** |
 | freeshow-mcp | [restonauta/freeshow-mcp](https://github.com/restonauta/freeshow-mcp) | MIT | 2★ | 2026-06-26 | 2026-06-26 | MCP server to drive FreeShow presentation software from an LLM. Single-day repo: pushed once, never again. |
 | show_designer | [guillegar/show_designer](https://github.com/guillegar/show_designer) | NOASSERTION | 2★ | 2026-06-03 | 2026-07-06 | Lighting design with timeline editor, 3D viewer, Art-Net/sACN/USB output and natural-language control over MCP. **No resolvable licence — unusable for client work as published.** Spanish-language repo (see LATAM). |
-| lights-pi | [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | MIT | 1★ | 2026-03-05 | 2026-11-26 | Headless Raspberry Pi DMX controller with natural-language scene generation; MCP over Streamable HTTP, built on QLC+ and an ENTTEC DMX USB Pro. **Pushed the day before this pass — the liveliest of the small ones, and the only one wired to QLC+.** |
+| lights-pi | [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | 🔴 **AGPL-3.0** (`LICENSE`, 34,523 B, READ 2026-12-26; badge `AGPL-3.0`) — **this cell said `MIT` until pass 163** | 1★ | 2026-03-05 | 2026-11-26 | Headless Raspberry Pi DMX controller with natural-language scene generation; MCP over Streamable HTTP, built on QLC+ and an ENTTEC DMX USB Pro. **Pushed the day before this pass — the liveliest of the small ones, and the only one wired to QLC+.** |
 | light-mcp-server | [bawaaaaah/light-mcp-server](https://github.com/bawaaaaah/light-mcp-server) | MIT | 1★ | 2026-10-14 | 2026-11-22 | DMX over Art-Net/sACN driven by MIDI, a WebSocket UI or MCP; imports QLC+ fixtures, exports to Ableton. Self-declared **v0 / in development**. French-language repo. |
 | stagelight | [crownemmanuel/stagelight](https://github.com/crownemmanuel/stagelight) | **none** | 0★ | 2026-10-26 | 2026-11-16 | "Agent-first" lighting control: describe the rig in prose, the agent patches fixtures and programs looks against a 3D preview, Art-Net out. **The most interesting design in the plane and it has no licence file at all** — default copyright, all rights reserved. |
 | lumina-ai-controller | [Gamartinhos/lumina-ai-controller](https://github.com/Gamartinhos/lumina-ai-controller) | **none** | 0★ | 2026-10-03 | 2026-10-03 | Local DMX/Art-Net server exposing endpoints for Claude/Gemini. One push, no licence. Portuguese-language repo (see LATAM). |
@@ -4881,7 +4881,7 @@ it is dated.
 
 | Agent / bridge | Repo | Licence (file, bytes — read today) | Stars (rounded) | Forks | Last commit | Note |
 |---|---|---|---|---|---|---|
-| AiSOC | https://github.com/beenuar/AiSOC | **MIT** (`LICENSE`, 1,083 B) | **8.3k** | 898 | not captured | Alert fusion, LLM-agent triage, MITRE ATT&CK investigation. **Ships its own MCP server** (Claude/Cursor/Continue), runs against a local model, no API keys. Rising fast — treat as **velocity, not installed base** |
+| AiSOC | https://github.com/beenuar/AiSOC | 🔴 **AGPL-3.0** (`LICENSE`, **34,523 B**, READ 2026-12-26; badge `AGPL-3.0`) — **this cell said `MIT` (1,083 B) until pass 163**; the 1,083 B reading was right when taken and the project relicensed | **8.3k** | 898 | not captured | Alert fusion, LLM-agent triage, MITRE ATT&CK investigation. **Ships its own MCP server** (Claude/Cursor/Continue), runs against a local model, no API keys. Rising fast — treat as **velocity, not installed base** |
 | Vigil | https://github.com/Vigil-SOC/vigil | **Apache-2.0** (`LICENSE`, 11,358 B) | 481 | 115 | **2026-11-27** (measurement day) | Specialised LLM agents + Markdown playbooks, triage→hunt→**human-approved** response, connects over MCP, local-first |
 | SecurityClaw | https://github.com/SecurityClaw/SecurityClaw | **MIT** (`LICENSE`, 1,068 B) | 279 | 31 | **2026-07-20** | Skill-based SOC agent over OpenSearch/Elasticsearch with RAG behavioural memory. **4 months without a commit — read before adopting** |
 | Argus | https://github.com/thomasunise/argus | **MIT** (`LICENSE`, 1,075 B) | 153 | 12 | 2026-11-18 | Multi-tenant agentic SOC. Autonomous response playbooks **off by default**; typed action broker with approvals, dry-run and rollback |
@@ -13883,3 +13883,53 @@ nothing at all** and an unfalsifiable label cannot be wrong. `162-P3` said the b
 right and a single SPDX field cannot hold `MIT OR Apache-2.0`**. 📌 **The byte-reading census is not
 demoted. The badge is a lead generator with a three-in-four miss rate that cannot see the biggest
 defect in this catalogue.**
+
+## Pass 163 (2026-12-26) — new agent rows, and four licence cells corrected in place
+
+**Every row below was verified on 2026-12-26** by two arms: the badge via `gh api search/repositories`
+(the `repos/{owner}/{repo}` endpoint is **refused** for repositories outside this session's scope —
+`161-R2` reproduced), and the licence **read as bytes** over `raw.githubusercontent.com` with the
+**grant verb matched after whitespace normalisation** (healthcare `3052-R4`: the GitHub template breaks
+`to deal` / `in the Software` across a newline, so a line-wise `grep` deletes genuine MIT licences).
+Star counts are point-in-time.
+
+| agent | repo | licence (badge + bytes READ) | ★ | last push | what it is, and the catch |
+|---|---|---|---|---|---|
+| **ViMax** | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | **MIT** — badge `MIT`; `LICENSE` **1,056 B**, grant verb **present** | 13,677 | 2026-12-25 | Agentic video generation that models a **crew**: Director, Screenwriter, Producer agents over a shot plan. The closest thing in open source to a **production hierarchy** rather than a single text-to-video call — which is why it composes with a conform/QC chain instead of replacing one. |
+| **Koubo digital human** | [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | **MIT** — badge `MIT`; `LICENSE` **1,079 B**, grant verb **present** | 2,471 | 2026-10-31 | Talking-head video from **one photograph**, and it **ships an MCP server**, so it drops into an agent harness without a wrapper. 🔴 Squarely inside the **synthetic-performer** duties: New York (in force since June), California voices (1 January), Mexico (separate written agreement). The tool is permissive; the *output* is regulated in three of four regions. |
+| **Serpent** | [dolag233/Serpent](https://github.com/dolag233/Serpent) | **MIT** — badge `MIT`; `LICENSE` **1,077 B**, grant verb **present** | 840 | 2026-12-23 | Cross-platform digital-asset and media management. **The only permissive DAM-shaped row this pass found** — see `verticals/solutions.md`, where the finding is that there is still no permissive MAM. |
+| **Video watermark remover** | [xuliang2024/video-watermark-remover](https://github.com/xuliang2024/video-watermark-remover) | **Apache-2.0** — badge `Apache-2.0`; `LICENSE` **11,342 B** (canonical) | 1,044 | 2026-11-30 | Batch watermark, subtitle and hard-subtitle removal, built for short-drama export. 🔴 **Catalogued for completeness and flagged as a rights hazard**: the same operation that cleans a legitimately licensed master also strips an attribution a CC-BY payload requires, and this KB's data layer is CC-BY (`131`–`162`). Permissive code, non-permissive *use*. |
+| **HeartMuLa** | [HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib) | **Apache-2.0** — badge `Apache-2.0`; `LICENSE` **11,357 B** (canonical) | 3,892 | 2026-12-08 | Open music **foundation models**. Apache-2.0 on the *code*; model weights and training-data provenance are a separate question this row does not answer. |
+| **QVAC** | [tetherto/qvac](https://github.com/tetherto/qvac) | **Apache-2.0** — badge `Apache-2.0`; `LICENSE` **10,216 B**, first line `Apache License`, ends at `END OF TERMS AND CONDITIONS` © Tether Data | 1,024 | 2026-12-25 | On-device AI SDK, no cloud. The byte count is **1,141 B short of canonical** because the **appendix is omitted** — which is why a byte count is not an identity test (`148-R3`) and the **first line plus the terms block** is. |
+| **awesome-ai-voice** | [wildminder/awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) | **MIT** — badge `MIT`; `LICENSE` **1,063 B**, grant verb **present** | 594 | 2026-12-21 | A list, not a tool — catalogued as a **sampling frame for the voice plane**, explicitly not as a source of stars or licences (`Trend 693`, and `163-P6` an eighteenth time). |
+| **ACE-Step UI** | [fspecii/ace-step-ui](https://github.com/fspecii/ace-step-ui) | 🔴 **NO LICENCE FILE at 20 spellings** — badge `null`; probed 2026-12-26 with a control arm that returned 171 files over 488 repos and 0 for an invented repo | 5,389 | 2026-06-27 | Music-generation front end at 5,389★ with **nothing a studio can rely on**. Stated as a measured zero, not an assumption: the same 20-spelling instrument found files for 35 % of this KB's `UNKNOWN` stratum. |
+
+### 🔴 Four licence cells CORRECTED IN PLACE this pass
+
+Not new rows — **repairs**. Each of these cells read `MIT` and each was contradicted by a *later* row
+of this KB, which is `163-R6` and `Trend 709`:
+
+**The licence column comes FIRST and the repaired cell is described in prose, deliberately.** Writing
+a "before / after" table would have put a bare `MIT` token in a licence-shaped column — reproducing
+`163-R6` inside the very section that reports it. Every phrase below is negated in words a negation
+list can match (*wrongly stated*, *was misreported*), never left as a bare licence name.
+
+| repo | licence — VERIFIED 2026-12-26, badge + bytes | the repair |
+|---|---|---|
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | 🔴 **AGPL-3.0** — `LICENSE` **34,523 B** read, badge `AGPL-3.0` | `agents/top.md:4884` **wrongly stated** a permissive licence at 1,083 B until pass 163. That byte count was correct when taken; the project relicensed and the cell was never revisited. |
+| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | 🔴 **AGPL-3.0** — `LICENSE` **34,523 B** read, badge `AGPL-3.0` | `agents/top.md:3016` **wrongly stated** a permissive licence until pass 163, and rows `:13791` and `:13863` of this same file had already marked that claim wrong. |
+| [inovector/mixpost](https://github.com/inovector/mixpost) | 🔴 **AGPL-3.0** — `LICENSE.md` **34,523 B** read, badge `AGPL-3.0` | `repos/foundations.md:11252` **wrongly stated** a permissive licence and called the Lite edition "the permissive self-hostable product baseline" until pass 163. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 🔴 **`MIT AND OpenLDAP AND BUSL-1.1`** — SPDX read from `LICENSE` (468 B) | `verticals/solutions.md:1881` **wrongly stated** a single permissive licence until pass 163. Part of the work is under **BUSL-1.1 Enterprise Edition**. |
+
+📌 **Meilisearch needs three SPDX identifiers and this KB's own correction row named two.** The
+**OpenLDAP** component — the LMDB/`heed` connector — appeared in **no row of this catalogue** before
+this line.
+
+### Two slugs are stale, and one of them this KB already knew
+
+`147-R3` reproduced. **ComfyUI is now [`Comfy-Org/ComfyUI`](https://github.com/Comfy-Org/ComfyUI)**
+(★153,111, **GPL-3.0**) — `repos/foundations.md:36` records the rename, `verticals/solutions.md:6215`
+still carried `comfyanonymous/ComfyUI` and **was corrected this pass**. **OpenHands is now
+[`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)** (★96,410, MIT); the old
+`All-Hands-AI/OpenHands` slug still serves at 200 over `raw` because GitHub redirects renames — 📌
+**which is exactly why a 200 is not evidence of a current name.**

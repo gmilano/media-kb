@@ -1878,7 +1878,7 @@ product that calls itself "media intelligence" is both AGPL-3.0 and a single-mai
 | [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) | **Unlicense** (public domain) | 2026-11-25 | Generates feeds for sites that publish none. Public domain — no obligations whatsoever. Licence found only in `UNLICENSE`; see the probe correction in `agents/top.md` pass 33. |
 | [huginn/huginn](https://github.com/huginn/huginn) | MIT (1,097 B) | **2026-11-27** | Self-hosted agent system for watching and acting on events — the permissive orchestration layer between collection and alerting. Committed the day of this pass. |
 | [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | MIT (1,069 B) | 2026-11-26 | Self-hosted web archiving. **MIT, which makes it the clearance-safe archive tier** — contrast browsertrix-crawler below. |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | MIT | 2026-11-26 | Fast typo-tolerant search. The retrieval surface over a clippings corpus when OpenSearch is heavier than needed. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 🔴 **`MIT AND OpenLDAP AND BUSL-1.1`** (SPDX read from `LICENSE`, 468 B, 2026-12-26) — **this cell said `MIT` until pass 163** | 2026-11-26 | Fast typo-tolerant search. The retrieval surface over a clippings corpus when OpenSearch is heavier than needed. |
 | [ranahaani/GNews](https://github.com/ranahaani/GNews) | MIT (1,068 B) | 2026-10-25 | Google News query client. ⚠️ Small library, and see the **14-edition duplication trap** in `compose/patterns.md` pattern 51 before using it to compute anything. |
 
 ### ⚠️ Copyleft — useful, but keep out of the shipped artifact
@@ -6212,7 +6212,7 @@ to be borrowed, and these are the four real systems to borrow from.**
 | platform | licence | ★ / forks | pushed | what it really is | how make-up sits on it |
 |---|---|---|---|---|---|
 | [cgwire/kitsu](https://github.com/cgwire/kitsu) | 🔴 **AGPL-3.0** | 801 / 197 | **2026-12-17** | **Collaboration platform for animation and VFX productions** — the open ShotGrid/Flow alternative, with assets, shots, tasks, review and casting breakdowns, in real studio use | **The correct host for make-up continuity.** A character look is an *asset* with versions, a scene is a *shot*, and a look-per-scene assignment is exactly Kitsu's asset-to-shot casting relation. 🔴 **AGPL: a hosted service built on it triggers the network clause — this is a deployment-model decision, not a licence footnote. Taken as given, it is the single most load-bearing artefact in this entry** |
-| [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) | GPL-3.0 | — | — | Node-graph runtime for diffusion models, the de-facto artist-facing surface | **The delivery vehicle.** Two make-up nodes already exist — `smthemex/ComfyUI_Stable_Makeup` (**Apache-2.0**) and `ywythu/ComfyUI_SHMT` (**MIT wrapper around a NON-COMMERCIAL model** ⚠️). A make-up pipeline shipped as ComfyUI nodes needs no new UI |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | GPL-3.0 | 153,111 | 2026-12-26 | Node-graph runtime for diffusion models, the de-facto artist-facing surface | **The delivery vehicle.** Two make-up nodes already exist — `smthemex/ComfyUI_Stable_Makeup` (**Apache-2.0**) and `ywythu/ComfyUI_SHMT` (**MIT wrapper around a NON-COMMERCIAL model** ⚠️). A make-up pipeline shipped as ComfyUI nodes needs no new UI |
 | **Blender** | GPL-2.0-or-later | — | — | 3D modelling, sculpting and retopology | **The only real prosthetic-appliance path.** Scan → sculpt the appliance onto the performer's scanned face → flatten for mould. 🔴 **Nothing on this plane automates this and no open tool is specific to it** |
 | **AliceVision / Meshroom** | MPL-2.0 | — | — | Photogrammetry pipeline | **Turns a phone-camera turntable of a performer's head into the mesh Blender needs** — the open substitute for a commercial 3D head scan. MPL is copyleft **per file**, so a wrapper around it stays proprietary while edits to its own files do not |
 
@@ -8311,3 +8311,30 @@ returned **nothing**. The general-purpose CRMs that surfaced — **YetiForce**, 
 media-specific and neither result carried a licence. 📌 **There is no Odoo for broadcast.** The
 integration is the engagement: a copyleft MAM deployed unmodified, a permissive agent layer, and a
 general-purpose ERP that knows nothing about rights windows. `162-G5`.
+
+## Pass 163 (2026-12-26) — the DAM question, re-asked with a working probe
+
+`162-G5` recorded that **there is no Odoo for broadcast**: no open source, permissively licensed
+platform combining ERP, CRM and MAM for media. That stands. This pass re-asked the narrower question —
+**is there a permissive DAM at all?** — with a probe whose zeros are now trustworthy, because the same
+20-spelling instrument found licence files for 35 % of this KB's `UNKNOWN` stratum and returned a clean
+zero for an invented repository.
+
+| platform | repo | licence (badge + bytes READ 2026-12-26) | ★ | the honest verdict |
+|---|---|---|---|---|
+| **Serpent** | [dolag233/Serpent](https://github.com/dolag233/Serpent) | **MIT** — badge `MIT`; `LICENSE` **1,077 B**, grant verb present | 840 | 🟢 **Permissive, and genuinely a DAM** — cross-platform digital-asset and media management. 🔴 **It is not a MAM**: no rights windows, no avails, no proxy/transcode ladder, no EDL. It manages *assets*, not *entitlements*. |
+| **ComfyUI** | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | **GPL-3.0** | 153,111 | 🔴 **Slug corrected this pass** — this row carried `comfyanonymous/ComfyUI`, a stale owner (`147-R3`). The licence was always right. |
+| **Meilisearch** | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 🔴 **`MIT AND OpenLDAP AND BUSL-1.1`** — SPDX read from `LICENSE`, 468 B | 60,326 | 🔴 **Licence cell corrected this pass.** It had **wrongly stated** a single permissive licence. Part of the work is **BUSL-1.1 Enterprise Edition**, and the **OpenLDAP** component (the LMDB/`heed` connector) is named in no other row of this KB. |
+
+### 📌 What this means for an engagement, unchanged in shape and sharper in detail
+
+The integration **is** the engagement, and pass 163 can now put a number on the demand side of it:
+**60 % of Brazilian firms that use AI hired an external supplier to develop or adapt the solution**
+(Cetic.br, *TIC Empresas 2025*, firms with 10+ employed, via mirror — `163-G2`). That is the only
+figure in this KB denominated in **engagements** rather than in adoption, and it comes from the region
+this KB had been placing last.
+
+So the stack remains: a **copyleft MAM deployed unmodified** and integrated over its API, a
+**permissive agent layer** sold beside it, a **general-purpose ERP that knows nothing about rights
+windows** — and now a **permissive DAM (Serpent) for the asset tier**, with the explicit warning that a
+DAM is not a MAM and the rights model is still the gap nobody has filled. `163-G4`.

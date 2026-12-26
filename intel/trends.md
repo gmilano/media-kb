@@ -21565,3 +21565,257 @@ instrument the previous pass prescribed breaks in the hand.
    stars or licence (**unusable a SEVENTEENTH time: a roundup this pass called `FlowiseAI/Flowise`
    "51,000+ stars, MIT" when it is Apache-2.0 at ★55,621, and put `bytedance/deer-flow` at 75.2k
    against ★86,797 measured**).
+
+## Trend 709 (`#556`) — 🥇🥇🥇 **A correction published as a new row is not a correction: four repos carried a live, unqualified `MIT` cell that this KB's own later rows already marked "🔴 wrong"**
+
+This is the finding of pass 163 and **it was not predicted**. It came out of reading the output of a
+sweep aimed at something else entirely.
+
+Every non-trending content file in this KB **appends at EOF**. So when a pass measures a licence
+defect, it publishes a **new row** stating the correction — and **the defective row stays exactly
+where it was**. Measured, by name:
+
+| repo | the live row this pass found | where the KB already said it was wrong |
+|---|---|---|
+| [`beenuar/AiSOC`](https://github.com/beenuar/AiSOC) | `agents/top.md:4884` — ***MIT** (`LICENSE`, 1,083 B)* | `agents/top.md:13785` — *🔴 **DRIFT**, **AGPL-3.0** 34,523 B* |
+| [`inovector/mixpost`](https://github.com/inovector/mixpost) | `repos/foundations.md:11252` — ***MIT***, *"the permissive self-hostable product baseline"* | `agents/top.md:13786` — *🔴 copyleft as MIT* |
+| [`gfargo/lights-pi`](https://github.com/gfargo/lights-pi) | `agents/top.md:3016` — *MIT* | `agents/top.md:13791` **and** `:13863` — *🔴 wrong* |
+| [`meilisearch/meilisearch`](https://github.com/meilisearch/meilisearch) | `verticals/solutions.md:1881` — *MIT* | `agents/top.md:13784` — *🔴 partial — part of the work is not open source* |
+
+All four were **re-verified by reading bytes on 2026-12-26** before being touched: AiSOC, mixpost and
+lights-pi each serve a **34,523 B** licence file whose first line is `GNU AFFERO GENERAL PUBLIC
+LICENSE`, and all three carry badge `AGPL-3.0`. Meilisearch's 468 B `LICENSE` states
+**`SPDX-License-Identifier: MIT AND OpenLDAP AND BUSL-1.1`** — and note that **this KB's own correction
+row names only two of those three**; the **OpenLDAP** component (the LMDB/heed connector) appears in no
+row of this catalogue.
+
+📌 **The second-order consequence is worse than the first.** The correction rows put the KB's published
+claim in **cell [1]** and the measured truth in **cell [3]**. Every licence instrument this KB has
+written since `161-R5` reads **the first licence-naming cell** — which is the *published claim*
+column. **So the audit instruments re-read the wrong value and re-report the same repos pass after
+pass**, which is precisely why AiSOC and mixpost have now been "found" by passes 161, 162 and 163.
+
+**All four cells were corrected in place in this pass**, each stamped with the byte count, the read
+date and the sentence *"this cell said `MIT` until pass 163"*. `163-R6`. Correcting a wrong licence
+cell is **not** a breach of the append-only convention: the dated trending history is untouched, and a
+licence cell is data, not history.
+
+## Trend 710 (`#557`) — 🔴 **`162-R5` is a CURIOSITY, not a class: a 20-spelling sweep of all 1,384 MIT-published rows found ZERO further time-scoped grants**
+
+`163-P3` predicted **at least 3 more** repos whose MIT grant is pinned to a version or a date.
+**Measured: zero.** 27,680 HTTP probes over 1,384 repos at 20 filename spellings, 144.9 seconds, no
+network errors. The only two hits are **`ahujasid/blender-mcp` and `ahujasid/mcp-for-blender`** — the
+byte-identical pair pass 162 already had.
+
+**`163-P3` is REFUTED on its own stated falsifier**, and the consequence is a *decision not to build*:
+this KB does **not** need a licence-time field. 📌 **A refutation that stops an engineering project is
+worth more than a hit that starts one.**
+
+Honest limit: the sweep catches time-scoping **in the licence file, in English, at 20 spellings**. A
+grant scoped in a `README`, a `NOTICE`, a `pyproject.toml` or another language would not appear.
+`163-G3`.
+
+## Trend 711 (`#558`) — 🥇🥇 **The `UNKNOWN` stratum is 35 % populated with licence files and almost none of it is a defect — because the cells already said so**
+
+`163-P2` predicted that re-probing the `UNKNOWN` rows at 20 spellings would find licence files for
+**more than 10**. Measured over **488** rows (not the 483 the nomination asserted — `158-P0`
+reproduced): **171 licence files, 35.0 %**. On its letter the line is a **HIT by 17×**.
+
+**On its intent it is not, and the difference is the finding.** Adjudicated by what each cell actually
+*claims*:
+
+| cell class | n | file found | reading |
+|---|---|---|---|
+| **asserts ABSENCE** | 288 | **8** | ✅ 280 confirmed; **8 genuine defects (2.78 %)** |
+| bare `NOASSERTION` / `?` | 69 | 58 | expected — a badge that abstains is not a claim of absence |
+| **already resolves the licence in the same cell** | 56 | 56 | ✅ not a defect; the row says *"**BSD-3-Clause** (reported `NOASSERTION`)"* |
+| other | 75 | 49 | mixed |
+
+📌 **The `UNKNOWN` population is not "rows published as unlicensed"; it is "rows whose cell contains an
+unknown-marker token", and 56 of them resolve the licence in the same breath.** The KB was **right**
+about most of this stratum. `163-R7`.
+
+**And `163-P2a` is REFUTED.** It predicted the extra finds would be dominated by filename-*stem*
+variants. Of the 171, **159 came from the first three spellings** (`LICENSE`, `LICENSE.md`,
+`LICENSE.txt`); only **11** needed a spelling beyond the original six, split **6 stem / 5 case** —
+no domination either way.
+
+## Trend 712 (`#559`) — 🥇🥇🥇 **Two of the eight absences are PROVABLY manufactured, and the proof is that the repositories are frozen**
+
+Of the 8 rows that assert *"no licence file"* and have one:
+
+* [`LAION-AI/CLIP-based-NSFW-Detector`](https://github.com/LAION-AI/CLIP-based-NSFW-Detector) — cell
+  reads *"**NO LICENCE FILE** — probed 11 names on `main` and `master`"*. **`license.md`, 1,116 B,
+  serves today. Last push 2023-05-30.**
+* [`opengdpr/OpenDSR`](https://github.com/opengdpr/OpenDSR) — cell reads *"**none — NOASSERTION, no
+  licence file**"*. **`LICENSE.md`, 10,731 B, serves today. Last push 2020-07-30.**
+
+📌 **A repository with no push since 2020 cannot have gained a licence file since the claim was made.**
+The absence was manufactured by the probe, not by the world. And `opengdpr`'s file sits at
+**`LICENSE.md` — the second spelling anyone would try** — so for that row **the spelling list was never
+the binding constraint; the retrieval channel was** (`157-R3`: `gh api .../contents` refused, now an
+eleventh-and-twelfth time).
+
+The other six are **recently pushed or recently created** (Ovkubiky created 2026-11-14, akmalkhaniub
+2026-10-13, Security-Onion pushed 2026-12-24) and **cannot be adjudicated**: the file may genuinely be
+new. **Stated as undecidable rather than counted as a defect.**
+
+## Trend 713 (`#560`) — 🥇🥇 **`curl -sI` is not a broken instrument; it is a broken instrument ON ONE HOST — and 18 passes never separated the two**
+
+`158-R2` has been carried for eighteen passes as *"`curl -sI`'s 200 is not verification"*. Measured
+this pass against a three-way control on **two different hosts**:
+
+| target | `raw.githubusercontent.com` | `github.com` |
+|---|---|---|
+| real repo, real file | **200** | 403 |
+| real repo, invented file | **404** | 403 |
+| invented repo | **404** | 403 |
+
+📌 **On `raw` it discriminates perfectly, in both `-sI` and GET. On `github.com` this session's proxy
+answers 403 to everything, real and invented alike — which is where the "identical answers" that
+condemned the method were measured.** The unusable token is **`curl` against `github.com` through this
+proxy**, not `curl -sI` as a method. `163-R8`. A retired instrument is rehabilitated on one host, and
+the 404 body is **14 bytes**, which is why a size check reads as success if nobody looks at the code.
+
+## Trend 714 (`#561`) — 🔴 **My own instrument produced false positives twice, the first fix was insufficient, and only reading the output caught either — a SEVENTH consecutive pass**
+
+`163-P7` predicted exactly this and is a **HIT**. Three defects, all in instruments written *this*
+pass:
+
+1. **`relicens` is canonical copyleft boilerplate.** GPL-3.0 §7 says *"permits **relicensing** or
+   conveying under this License"*; AGPL-3.0's preamble says *"permits **relicensing** under this
+   license"*; the **GFDL** has a section literally titled **`11. RELICENSING`**; and Remotion's
+   bespoke licence prohibits *"licensing, **relicensing**, or sublicensing"*. Tested against **eight
+   canonical licence texts**, it fired on **2 of 2** copyleft controls while every other pattern was
+   clean on all eight. Left in, it would have flagged **every GPL-3.0 and AGPL-3.0 row in this
+   catalogue** as a time-scoped grant.
+   **The first fix stripped one phrase and was insufficient** — three of the four families use
+   different wording. The pattern is **retired**, not patched.
+2. **The sweep stopped at the first licence file.** That reproduces `158-R3` inside an instrument
+   written to find second licence files: on the control, `blender-mcp` answered `LICENSE` (35,149 B of
+   GPL-3.0) on probe 1 and the sweep stopped, so **`LICENSE-MIT` — the whole reason nomination 3
+   exists — was never fetched.**
+3. **My own "boilerplate control" was the known positive.** The first control run used
+   `blender-mcp/LICENSE-MIT` as the canonical MIT specimen — the very file under test — and three
+   patterns "fired on boilerplate" that were in fact true positives. Re-run with two genuinely
+   canonical MIT texts, they were clean.
+
+📌 **Defect 3 is the instructive one: a control arm drawn from the population you are testing is not a
+control.** Per-pattern storage is what saved the run — because each hit recorded *which* pattern
+matched, the `relicens` contamination was removable at analysis time without re-fetching 27,680 files.
+`163-R9`: **store which rule fired, not just that one did.**
+
+## Trend 715 (`#562`) — 🥇🥇 **The broken pattern accidentally worked as an AGPL detector, and that is how three of the four defective rows were found**
+
+`relicens` is useless for its intended purpose and, because **only the GPL/AGPL families carry it**, it
+functioned as a **copyleft detector** over the MIT-published population. All **6** of its hits are
+licence files of **34,523 B or 36,128 B** — canonical AGPL-3.0 — inside rows this KB publishes as MIT.
+Three were genuine defects (Trend 709); two (`OpenMontageInc/OpenMontage`, `mysociety/alaveteli`) were
+rows **already correct** that my extractor mis-classed because the *prose* cell quotes the wrong
+claim (*"Listicles describing it as MIT-ish are wrong"*, *"documented MIT carve-out"*) and the
+negation list did not cover those phrasings; one (`sonic-pi-net/sonic-pi`) is a **375,542 B bundled
+third-party notice file** mixing MIT, Apache, GPL and AGPL, over an AGPL `COPYING`.
+
+📌 **An instrument that fails at its stated job can still be the only thing in the room that measured
+something true — but you only learn which by reading its output, never by reading its pass rate.**
+
+## Trend 716 (`#563`) — 🥇 **This KB counts itself a second time, and the bias is again largest on the rarest identifier**
+
+Healthcare's `3052-R3` reproduced in media, measured with controls (an invented dataset code returns
+**0**; `isoc_eb_ai` returns **550**):
+
+| dataset code | total hits | excluding `gmilano/media-kb` | self-inflation |
+|---|---|---|---|
+| `isoc_e_aits` | 27 | 23 | **14.8 %** |
+| `isoc_e_aitn` | 20 | 16 | **20.0 %** |
+| `isoc_e_aips` | 16 | 11 | **31.3 %** |
+
+📌 **The rarer the identifier, the larger the share of the evidence that is this KB quoting itself** —
+and a rare identifier is exactly where a census is run. **`-repo:gmilano/media-kb` is mandatory in
+every `search/code` probe from here on.** Also measured: one probe returned HTTP **503 "too many
+shards failed"**, which is **not a zero** and must never be recorded as one.
+
+## Nominations for pass 164 (media reads its own first)
+
+1. 🥇🥇🥇 **SWEEP THE WHOLE CATALOGUE FOR LIVE ROWS THIS KB HAS ALREADY CONTRADICTED.** Trend 709 found
+   four by accident, from a sweep aimed elsewhere. **There is no reason to think four is the number.**
+   The instrument is a per-repo claim census that reads **every** licence-naming cell in a row, not the
+   first (`163-R6`), and flags any repo whose claims disagree across rows.
+   **Prediction to seal: a full claim census over all 8,882 catalogue rows, reading EVERY licence cell
+   per row, finds MORE than 10 repos carrying a live permissive cell that a later row of this KB
+   contradicts.** Falsifier: ≤ 10, which would make pass 163's four a tail rather than a class.
+   **Mandatory:** the negation list must cover the phrasings that fooled this pass —
+   *"published elsewhere as MIT"*, *"MIT grant verb ABSENT"*, *"MIT-ish … are wrong"*,
+   *"documented MIT carve-out"* — or it will re-report correct rows as conflicts, which is strictly
+   worse than missing them.
+2. 🥇🥇 **CLOSE `163-G2` — THE CETIC SECTOR TABLE.** `cetic.br` does not resolve in this session, but the
+   publication has an **ISBN (978-65-6165-026-7)**, a **table identifier (`H10`)** and a launch deck at
+   a known URL, and the mirror channel has now closed a blocked primary **twice in two passes**.
+   **Prediction to seal: `search/code` for the ISBN or for `H10` plus `TIC Empresas` reaches a mirror
+   carrying the per-sector AI-adoption figures, and the information-and-communication sector exceeds
+   the 17 % national figure.** Falsifier: no mirror carries sector values, in which case LATAM's
+   sector reading stays qualitative and must be labelled so. **Exclude `-repo:gmilano/media-kb`
+   (`163-R10`), classify by PATH not hit count, and probe in PORTUGUESE** — the Spanish channel
+   returned Spain a second time.
+3. 🥇 **FOLLOW THE MIRROR CHANNEL TO THE NORTH AMERICAN PRIMARY.** `163-G1`: the same repo that closed
+   `162-G1` also fetches the **BTOS national file** and the **OECD `DSD_ICT_B` tables**. This pass
+   stated that as a lead and did not follow it.
+   **Prediction to seal: BTOS's NAICS 51 value is reachable over `raw` in at least one repository, and
+   it disagrees with the 48.7 % this KB publishes by more than 1 point** — because BTOS is biweekly and
+   the published figure carries no reference period. Falsifier: within 1 point, or unreachable.
+4. 🔴 **DECLINED AND NOT RE-NOMINATED, a TWELFTH pass.** `152-R0` stands: an unattended pass may BUILD
+   and may not PUBLISH outward. **This pass holds four corrected licence rows naming real projects, a
+   mis-dated EU legislative citation it published itself, and two manufactured absences.** No
+   maintainer was contacted, no issue filed, nothing reported to Eurostat, Cetic.br or the Census
+   Bureau. **Left for a human.**
+5. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a correction published as a NEW ROW
+   while the defective row stays live** (`163-R6` — four named repos, two of them re-found by three
+   consecutive passes because the audit instrument reads the *published-claim* column); 🥇🥇🥇 **`relicens`
+   as a licence-time signal** (`163-R9` — canonical boilerplate in **four** licence families: GPL-3.0
+   §7, AGPL-3.0 preamble, GFDL §11, and bespoke prohibition clauses; the one-phrase fix was
+   insufficient); 🥇🥇 **a control arm drawn from the population under test** (this pass used the known
+   positive as its canonical-MIT control and scored three true positives as boilerplate); 🥇🥇 **an
+   `UNKNOWN` licence cell read as a claim of ABSENCE** (`163-R7` — 56 of 488 resolve the licence in the
+   same cell; the KB was right); 🥇 **a vote count quoted without its date** (`163-R3` — "569 to 45"
+   was **26 March 2026**, the final vote was June 2026, and the instrument is **Regulation (EU)
+   2026/1744 of 8 July 2026**); 🥇 **a NACE section letter compared across classification vintages**
+   (`163-R2` — section J is the same letter and a different population in Rev. 2 and Rev. 2.1, and the
+   old one was 6–9 points higher every year); 🥇 **`Pattern 476`'s multiple quoted without its year**
+   (`163-R5` — the EU media multiple swings 2.18×–2.94× across five years and is *falling*); 🥇 **a
+   `search/code` HTTP 503 "too many shards failed" recorded as a zero**; plus all carried: a
+   licence file read for its terms but not its TIME (`162-R5`, **now known to be a curiosity, not a
+   class**), a single SPDX badge where dual licensing is common (`162-R7` — **and meilisearch needs
+   THREE: `MIT AND OpenLDAP AND BUSL-1.1`**), a claim re-published after its instrument improved
+   (`162-R6`), a dataset code cited without its currency (`162-R2`), a language as a proxy for a
+   region (`162-R4`, **reproduced a second time**), an instrument's output written before the
+   instrument is run (`161-R6`), a refusal from one endpoint as evidence about another (`161-R2`,
+   **reproduced: `gh api repos/{owner}/{repo}` is refused for out-of-scope repos while `search/*` and
+   `raw` serve them**), a licence claim from a table LINE rather than its CELL (`161-R5`), a
+   stars-ordered shortlist as a sampling frame (`Trend 693`), `git ls-remote` as evidence of PUSH
+   access (`P72`), the MIT grant verb alone as identity (`160-R1`), an emptiness published without its
+   applicability classes (`160-R4`), a nomination's claim about what is on disk (`158-P0`,
+   **reproduced twice: 483 vs 488 and 1,230 vs 1,384**), a `search/repositories` absence as evidence of
+   non-existence (`158-R1`, **reproduced: `comfyanonymous/ComfyUI` and `NousResearch/Hermes-Agent` both
+   absent from the index and both serving at 200 over `raw`**), the FIRST licence file as identity when
+   the second is DATED (`158-R3`, **reproduced inside this pass's own instrument**), `gh api
+   .../contents` as a retrieval channel (`157-R3`, **twelfth**), `pdftotext` without `-layout`
+   (`157-R6`), a licence byte count as an identity test (`148-R3`), `git ls-remote` as proof of a
+   current owner/name (`147-R3`, **reproduced: ComfyUI is now `Comfy-Org/ComfyUI` and OpenHands is now
+   `OpenHands/OpenHands`**), and a secondary roundup's stars or licence (**unusable an EIGHTEENTH
+   time — see Trend 717**).
+
+## Trend 717 (`#564`) — 🥇 **The roundups missed by up to 24× this pass, and one of them invented a project's scale outright**
+
+`163-P6` is a **HIT**, an eighteenth consecutive time. Measured against `search/repositories` on
+2026-12-26:
+
+| roundup claim | measured | error |
+|---|---|---|
+| Flowise *"51,000+ stars, MIT"* | **★55,621**, badge `NOASSERTION` (Apache-2.0 by bytes, pass 162) | stars low, **licence wrong** |
+| DeerFlow *"75.2k"* | **★86,799** (MIT ✅) | **−13 %** |
+| OpenHands *"86.9k / 89,000"* | **★96,410** (MIT ✅), and **under a new owner** | stars low, **slug stale** |
+| *"Hermes Agent (NousResearch), 205k stars, MIT"* | `NousResearch/Hermes` **does not exist**; `NousResearch/Hermes-Agent` serves at 200 but is **absent from the search index** | **name wrong, scale fabricated** |
+| AutoGPT *"MIT (likely)"* | — | **a roundup hedging its own licence field** |
+
+📌 **One list published a parenthetical "(likely)" in a licence column.** That is the whole case
+against the channel in four characters.

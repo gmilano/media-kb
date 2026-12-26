@@ -10,6 +10,57 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 163) — 🥇🥇🥇 **the infrastructure finding: a second independent mirror reproduces 70.7 % exactly, all three published digests verify, and the number is still not a film-and-TV number**
+
+**`163-P1`, `163-P1a` and `163-P1b` are all HITS, and `162-G1`'s single-sourcing limit is CLOSED.**
+
+[`Keimeno/world-economy-model`](https://github.com/Keimeno/world-economy-model) — **★0, no licence file
+at 20 spellings**, pushed 2026-12-26 — fetches `isoc_e_aitn` with the **identical SDMX-2.1 key**
+`A.GE10..ANY.PC_ENT.` and commits `ai-use.csv` (422,347 B, 10,728 rows). **§J 2026 reproduces at
+70.7 %**, with the same `estimated` flags on 2021–2025 and the same clean 2026. It is an **ad-hoc
+analysis repo carrying no licence**, exactly as `163-P1b` predicted — **read it, do not vendor it**.
+
+🥇🥇🥇 **The first digest this KB has ever checked, and it is 3 of 3.** `archive/PROVENANCE.md` in
+[`datasets/europe-business-ai-use`](https://github.com/datasets/europe-business-ai-use) (**CC-BY-4.0**)
+publishes a sha256 per source file; `sha256sum` over what `raw` serves today matches **all three**
+(`eb568340…`, `9ca5ed4b…`, `388d0f15…`). 📌 **The digests cover the untransformed SDMX-CSV response, so
+the mirror's `archive/` IS the primary response** — the chain request URL → digest → bytes → published
+figure now closes without reaching `ec.europa.eu`, which is blocked at this session's proxy.
+
+🔴 **And the second mirror corrected the meaning of the figure.** It is the only source in this KB
+holding **both** NACE vintages for the same geography:
+
+| year | J under **Rev. 2** (media+telecom+IT) | J under **Rev. 2.1** (publishing incl. software + film + TV + radio) |
+|---|---|---|
+| 2021 | 25.37 | 18.0 `e` |
+| 2023 | 29.53 | 21.3 `e` |
+| 2024 | 48.72 | 39.7 `e` |
+| 2025 | 62.52 | 56.2 `e` |
+| 2026 | archived | **70.7** |
+
+**Same letter, different population, and the old one was higher every year.** Anyone quoting archived
+section J for media overstated it by **6 to 9 points**. The legal instrument is **Commission Delegated
+Regulation (EU) 2023/137**; the statistics changed over on **2026-12-15**. And **J cannot be
+decomposed** — 47 NACE codes, no `J58`/`J59`/`J60`, while **K** splits into `K61` (telecoms 57.6 %) and
+`K62_K63` (software/IT/hosting 80.3 %). `163-R1`, `163-R2`.
+
+🥇🥇 **`Pattern 476` is undermined by its own data.** Pass 162 prescribed quoting the **multiple**
+because "the ratio travels". Over five years the EU media-to-all-industry multiple is **2.37×, 2.63×,
+2.94×, 2.82×, 2.18×** — a **35 % swing and falling**, because the denominator went 7.6 % → 32.5 %.
+**Amended, not retired: quote the multiple with its year, or quote neither.** `163-R5`.
+
+🥇🥇 **The channel law gained a correction that is 18 passes old.** `curl -sI` is **not** a broken
+instrument — it is broken **on one host**. Three-way control, two hosts: on
+`raw.githubusercontent.com` it answers **200 / 404 / 404** for a real file, an invented file and an
+invented repo; on `github.com` this session's proxy answers **403 to everything**, which is where the
+"identical answers" that condemned the method were measured. `163-R8`. The 404 body is **14 bytes**.
+
+🥇 **This KB counts itself, a second time, and worst where it matters most.** Excluding
+`-repo:gmilano/media-kb`: `isoc_e_aits` 27→23 (**14.8 %**), `isoc_e_aitn` 20→16 (**20.0 %**),
+`isoc_e_aips` 16→11 (**31.3 %**). 📌 **Self-inflation is largest on the rarest identifier — exactly
+where a census is run.** Controls in the same batch: invented code **0**, `isoc_eb_ai` **550**. One
+probe returned HTTP **503 `too many shards failed`**, which **is not a zero**.
+
 ## 2026-12-26 (pass 162) — 🥇🥇🥇 **the infrastructure finding: the Eurostat table this KB quoted was archived eleven days before it quoted it, and the replacement splits media out of the telecom bundle**
 
 **`162-P1` HIT — the mirror hunt works.** `gh api -X GET search/code` for the dataset code

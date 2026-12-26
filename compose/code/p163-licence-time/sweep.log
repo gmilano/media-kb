@@ -1,0 +1,27 @@
+######## UNKNOWN ARM (11:43:08) ########
+  population UNKNOWN: 488 repos x up to 20 spellings
+    ... 200 repos probed
+    ... 400 repos probed
+
+  elapsed            : 52.6s
+  licence file FOUND : 171 / 488
+  time-scoped hits   : 5
+  repos with >1 file : 6
+  network errors     : 0
+  total HTTP probes  : 9760
+######## MIT ARM (11:44:01) ########
+  population MIT: 1384 repos x up to 20 spellings
+    ... 200 repos probed
+    ... 400 repos probed
+    ... 600 repos probed
+    ... 800 repos probed
+    ... 1000 repos probed
+    ... 1200 repos probed
+
+  elapsed            : 144.9s
+  licence file FOUND : 1320 / 1384
+  time-scoped hits   : 8
+  repos with >1 file : 14
+  network errors     : 0
+  total HTTP probes  : 27680
+######## DONE (11:46:26) ########

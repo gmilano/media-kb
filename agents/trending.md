@@ -9,6 +9,57 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 163) — 🥇🥇🥇 **four agents in this catalogue carried a live `MIT` cell that this KB's own later rows already marked "wrong", and the audit instrument was reading the wrong column**
+
+**Not predicted. Found by reading the output of a sweep aimed at something else.** Every content file
+here appends at EOF, so a correction arrives as a **new row** while the **defective row stays live**.
+Verified by bytes on 2026-12-26 and **repaired in place** this pass:
+
+| repo | ★ | licence VERIFIED (badge + bytes) | the cell that was live until today |
+|---|---|---|---|
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | 9,619 | 🔴 **AGPL-3.0**, `LICENSE` **34,523 B** | `agents/top.md:4884` **wrongly stated** permissive at 1,083 B |
+| [inovector/mixpost](https://github.com/inovector/mixpost) | 4,077 | 🔴 **AGPL-3.0**, `LICENSE.md` **34,523 B** | `repos/foundations.md:11252` **wrongly stated** permissive, *"the permissive self-hostable baseline"* |
+| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | 2 | 🔴 **AGPL-3.0**, `LICENSE` **34,523 B** | `agents/top.md:3016` **wrongly stated** permissive |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60,326 | 🔴 **`MIT AND OpenLDAP AND BUSL-1.1`** (SPDX, 468 B) | `verticals/solutions.md:1881` **wrongly stated** a single permissive licence |
+
+📌 **Why three consecutive passes "found" AiSOC and mixpost:** the correction rows put the published
+claim in **cell [1]** and the measured truth in **cell [3]**, and every licence instrument this KB has
+written since `161-R5` reads **the first licence-naming cell**. `P74`.
+
+🔴 **`163-P3` REFUTED — `162-R5` is a curiosity, not a class.** A 20-spelling sweep of **all 1,384
+MIT-published rows** (27,680 probes, 144.9 s, zero network errors) found **ZERO** further
+version-scoped grants. The only hits remain `ahujasid/blender-mcp` and `ahujasid/mcp-for-blender`.
+**This KB does not need a licence-time field**, and a refutation that cancels an engineering project
+earns its keep.
+
+🔴 **My own instrument broke twice and the first fix was insufficient — a SEVENTH consecutive pass
+(`163-P7` HIT).** `relicens` is **canonical boilerplate in four licence families** (GPL-3.0 §7,
+AGPL-3.0 preamble, **GFDL §11**, bespoke prohibition clauses), tested against eight canonical texts;
+the sweep **stopped at the first licence file**, reproducing `158-R3` inside an instrument written to
+find second ones; and the "boilerplate control" was **the known positive itself**. 📌 **A control drawn
+from the population under test is not a control.**
+
+🥇🥇 **New rows, all verified 2026-12-26 by badge AND bytes with the grant verb matched after whitespace
+normalisation:** [HKUDS/ViMax](https://github.com/HKUDS/ViMax) (**MIT**, 1,056 B, ★13,677) — agentic
+video generation with Director/Screenwriter/Producer roles;
+[andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) (**MIT**, 1,079 B,
+★2,471) — talking head from one photo, **ships an MCP server**, and squarely inside the
+synthetic-performer duties of three of four regions;
+[dolag233/Serpent](https://github.com/dolag233/Serpent) (**MIT**, 1,077 B, ★840) — the only permissive
+DAM found; [HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib) (**Apache-2.0**, 11,357 B,
+★3,892); [tetherto/qvac](https://github.com/tetherto/qvac) (**Apache-2.0**, 10,216 B — appendix omitted,
+★1,024); [xuliang2024/video-watermark-remover](https://github.com/xuliang2024/video-watermark-remover)
+(**Apache-2.0**, ★1,044 — permissive code, **non-permissive use**).
+🔴 [fspecii/ace-step-ui](https://github.com/fspecii/ace-step-ui) — **★5,389 and NO licence file at 20
+spellings**, stated as a measured zero with a working control.
+
+🥇 **The roundups missed by up to 24 % and one fabricated a scale (`163-P6`, eighteenth consecutive
+pass):** Flowise quoted *"51,000+, MIT"* measures **★55,621, badge `NOASSERTION`**; DeerFlow *"75.2k"*
+measures **★86,799**; OpenHands *"86.9k"* measures **★96,410 and has moved to
+`OpenHands/OpenHands`**; and *"Hermes Agent, 205k stars"* names a repository that **does not exist**
+(`NousResearch/Hermes-Agent` does, and is absent from the search index while serving at 200 over
+`raw`). One list shipped **"MIT (likely)"** in a licence column.
+
 ## 2026-12-26 (pass 162) — 🥇🥇🥇 **a ★41,470 agent this KB publishes as MIT is GPL-3.0 at HEAD, its MIT grant is pinned to a 2025 commit, and the gate pass 161 prescribed passes the file clean**
 
 **The licence that is canonical in text and dead in time.** [`ahujasid/mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender)

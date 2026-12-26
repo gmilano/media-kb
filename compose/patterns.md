@@ -23203,3 +23203,136 @@ and the **editorial/commercial discriminator** that three of the four regional e
 one of the four that covers **synthetic voices**, which New York's law expressly excludes.
 
 📌 **Sell the adapter, not the spine — and quote the two that need new build as new build.**
+
+## Pattern 475 — **The media-adoption evidence pipeline: three primary mirrors, one chart, and an attribution footer that is the whole licence cost**
+
+**The problem.** A studio opening an M&E engagement is asked *"how many media companies actually use
+AI?"* and answers with a vendor survey, because for six passes this KB said no primary figure existed.
+Three now do, in three different shapes, from three different kinds of publisher.
+
+**The parts, all verified this pass.**
+
+| part | repo / source | licence (READ) | what you take |
+|---|---|---|---|
+| EMEA figures | [`datasets/europe-business-ai-use`](https://github.com/datasets/europe-business-ai-use) `data/by-industry.csv` | **CC-BY-4.0** (`datapackage.json`) | 3,749 rows; **NACE Rev. 2.1 §J = media**; 30 countries at 2026 |
+| NA figures | [`econvitals/econvitals-data`](https://github.com/econvitals/econvitals-data) `lab/ai-monitor/use.json` | 🔴 **none** — read, do not vendor | US Census **BTOS**, biweekly, `sector.chart.data[].g0` = Information |
+| dimension dictionary | [`hhtomaswt11/D3-AI_DataStory--SVDC`](https://github.com/hhtomaswt11/D3-AI_DataStory--SVDC) | 🔴 **none** — read, do not vendor | what `J58-J60`, `J61`, `J62_J63` actually mean |
+| ingest + validation | [`frictionlessdata/frictionless-py`](https://github.com/frictionlessdata/frictionless-py) | **MIT** (1,096 B) | schema inference, constraint checks, `datapackage.json` reading |
+| **the test fixtures** | [`bomtall/chip-shop`](https://github.com/bomtall/chip-shop) `examples/estat.ai_use_by_enterprises/corrupted/` | **MIT** (1,064 B) | **nine named failure modes of a Eurostat download** |
+
+**The wiring.**
+
+1. `frictionless validate` the data package. It reads the **CC-BY-4.0 declaration out of
+   `datapackage.json`** — which is the only place it exists, since the repo has no `LICENSE` file at
+   any of 20 spellings (`162-R1`).
+2. Filter `by-industry.csv` to `nace_code == "J"`, `year == 2026`. 🔴 **Do not filter on the
+   `industry` label string** — it reads *"Publishing (including software), film, TV and radio"* and a
+   label match on `"Publishing"` also catches nothing else, but a label match on `"Information"`
+   catches the **`ICT` group row** and silently gives you 74.5 % instead of 70.7 %.
+3. Parse the BTOS JSON at `btos.sector.chart`, column **`g0`**. ⛔ **Split the series at
+   `btos.break == "2025-11-17"`** — before that date the question was *"AI in producing goods or
+   services"*, after it *"AI in any of its business functions"*. **They are different questions and
+   joining them draws a step change that is not in the world.**
+4. Render **two panels, never one axis**: EMEA annual §J, North America biweekly NAICS 51. Label the
+   NA panel **"Information (incl. software publishers and telecom)"**.
+5. Footer, non-negotiable: *"Source: Eurostat (CC BY 4.0); U.S. Census Bureau, Business Trends and
+   Outlook Survey."* **For the EMEA half that attribution line IS the licence compliance** — there is
+   no other obligation and no fee.
+
+**Test it against the corrupted fixtures before you trust it.** `chip-shop` ships
+`a_value_written_as_a_colon.csv` — Eurostat writes a missing observation as `:`, and a naive
+`float()` on it throws; `a_new_version_of_the_dataflow.csv` changes `ESTAT:ISOC_EB_AI(1.0)` and is
+exactly the failure this pass hit for real, **because the dataflow really was archived on
+2026-12-15**. 🥇 **A harness that predicted the actual production failure is worth more than the data
+it validates.**
+
+🔴 **Two of the five parts carry no licence.** Take **numbers** from them, never **files**. The
+committed artefact should be rebuilt from the primary SDMX request URLs in the provenance file
+(`sha256` per file included), not from the mirrors.
+
+📌 **Sell the regional panel, not the number.** The number is free and the attribution is one line;
+what a client cannot do is know that its region's category changed under it.
+
+## Pattern 476 — **Quote the multiple, not the percentage: the cross-region adoption slide that survives a classification difference**
+
+**The problem.** A deck says *"media AI adoption: EMEA 70.7 %, North America 48.7 %"* and the client
+concludes EMEA is 22 points ahead. **It is not.** The two figures count different industries:
+NACE Rev. 2.1 **§J excludes** telecom and software; NAICS 51 **includes** both.
+
+**The rule, measured this pass.**
+
+| region | sector figure | all-sector | **multiple** |
+|---|---|---|---|
+| EMEA (Eurostat, 2026) | 70.7 % | 32.5 % | **2.18×** |
+| North America (BTOS, 2026-12-13) | 48.7 % | 24.7 % | **1.97×** |
+
+**The levels differ by 22 points; the multiples differ by 0.21.** 📌 **Normalising by each region's own
+all-sector base cancels most of the classification difference, because the bundled sectors are inside
+both numerator and denominator.**
+
+**The composition.** One table, three columns — *sector rate*, *national all-sector rate*, *multiple* —
+and the multiple is the one with the emphasis. Sources: `by-industry.csv` row `C10-T951_X_L` for the
+EMEA base, `btos.national.chart.data[].new` for the NA base. **Never compute the base from an average
+of the sector rows**; both publishers give the official total and it is not the mean.
+
+⛔ **Do not extend the table to APAC or LATAM.** APAC's 38 % is secondary and its ANZSIC base was not
+read; LATAM has no sector figure at all (`162-G4`). **Three rows where only two are measured is worse
+than two rows.**
+
+📌 **The multiple travels, the level does not.** Quote 2.18× and 1.97× and the slide stays true when
+the next classification revision lands — which, on this plane, happens without a press release.
+
+## P73 — **The licence-time gate: ask which COMMITS a grant covers, not only what it permits**
+
+**Why this exists.** Pass 161 prescribed the condition count as the licence gate — grant verb plus the
+number of conditions between the grant and the warranty disclaimer. This pass broke it with a file
+that satisfies both tests and is **not operative**:
+[`ahujasid/blender-mcp`](https://github.com/ahujasid/blender-mcp) / `mcp-for-blender`, **★41,470**,
+whose `LICENSE-MIT` (1,410 B) is canonical MIT — one condition, grant verb present — behind a
+preamble reading *"up to and including version 2.3.4 (commit `6105436`) … **from version 2.4.0 on …
+GNU General Public License, version 3**"*, with `LICENSE` holding **35,149 B of GPL-3.0**.
+
+**The gate, as code to add in front of the condition count.**
+
+```python
+# p162: temporal scope. Run BEFORE the condition count, because a canonical
+# licence body tells you nothing about which commits it still governs.
+import re
+TEMPORAL = re.compile(
+    r"up to and including version|from version \d|as of version|"
+    r"prior to version|versions? \d[\d.]* and (earlier|later)|"
+    r"relicen[sc]ed|was (previously )?released under|"
+    r"before (commit|release) [0-9a-f]{7}", re.I)
+MULTI = ("LICENSE", "LICENSE-MIT", "LICENSE-APACHE", "LICENSE.md", "COPYING")
+
+def temporal_flag(repo, files):          # files: {name: text}
+    # 1. more than one licence file is the cheap signal
+    present = [n for n in MULTI if n in files]
+    # 2. version-scoping language in ANY of them is the expensive one
+    scoped  = {n: TEMPORAL.search(t) for n, t in files.items() if TEMPORAL.search(t)}
+    if scoped:
+        return "TEMPORAL_SCOPE", {n: m.group(0) for n, m in scoped.items()}
+    if len(present) > 1:
+        return "MULTI_FILE_UNEXPLAINED", present   # dual, or a boundary -> READ it
+    return "SINGLE_GRANT", present
+```
+
+**How to wire it.** `temporal_flag` runs on the output of the 20-spelling `raw` sweep, **before**
+`licence_law6.py`. `TEMPORAL_SCOPE` means the row must record **which commits the permissive grant
+covers**, and the catalogue cell must say so: not `MIT`, but
+**`MIT ≤ v2.3.4 (6105436); GPL-3.0 from v2.4.0`**.
+
+⛔ **`MULTI_FILE_UNEXPLAINED` is not a defect and must not be auto-resolved.** Two licence files are
+usually a genuine **disjunction** — `MIT OR Apache-2.0`, which this KB publishes correctly for
+`storytold/artcraft` (★44,322), `google/or-tools`, `image-rs/image`, `linebender/resvg` and the whole
+`contentauth` C2PA family, and which **a single SPDX badge cannot express** (`162-R7`: 17 of 20 false
+leads this pass). The flag exists to force a read, not to pick a winner.
+
+🔴 **Known blind spot, stated rather than hidden.** This gate reads the licence *text*. A project that
+relicenses **without** a note — deleting the old file and committing the new one — leaves no textual
+trace, and nothing short of `git log --follow LICENSE` finds it. **That is out of reach over `raw`,
+which serves HEAD only**, and it is why nomination 3 for pass 163 asks only for the *textual* class
+and predicts at least 3 more instances.
+
+📌 **A licence answers "what may I do"; a catalogue has to answer "with which bytes".** Those are
+different questions and this KB asked only the first for 161 passes.

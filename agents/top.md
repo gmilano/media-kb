@@ -13813,3 +13813,73 @@ popularity is *what creates the incentive to relicense*. `meilisearch` (60k★) 
 Enterprise Edition; `mixpost` (4k★) and `AiSOC` (9.6k★) moved to AGPL; `baocut` (2k★) shipped a
 bespoke source-available licence on day one. **The repos a studio is most likely to pick off a
 "top N" list are the repos whose licence has most likely moved.** `Pattern 473`.
+
+## Pass 162 (2026-12-26) — new rows, and **seven corrections this KB owes its readers**
+
+### New rows, verified this pass
+
+Each row: existence by `git ls-remote`, stars and push by `gh api -X GET search/repositories`,
+**licence by reading the file over `raw.githubusercontent.com`** — never from the badge alone, after
+`162-R7` measured the badge's false-lead rate at 74 %.
+
+| Agent | Repo | Licence (READ, bytes) | ★ | Push | What it is |
+|---|---|---|---|---|---|
+| **MoneyPrinterTurbo** | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | **MIT** (`LICENSE`, 1,061 B) | **150,887** | 2026-12-26 | One-topic-to-short-video pipeline: script, voice, subtitle, clip selection, assembly. The highest-starred permissive media agent in this catalogue |
+| **Hyperframes** | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **Apache-2.0** (`LICENSE`, 10,763 B, canonical + standard notice, **0 added terms**) | **114,106** | 2026-12-26 | HeyGen's open frame-level generative video toolkit. 🥇 **Vendor-published and genuinely Apache-2.0** — the added bytes are the boilerplate notice, not a rider |
+| **MediaCrawler** | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 🔴 **NO LICENCE FILE at 20 spellings**, badge `null` | **71,745** | 2026-12-08 | Multi-platform social/media scraper. ⚠️ **No grant of any kind — do not embed.** Named here because its absence from a licence is a finding, not a gap |
+| **explainer-video** | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT** (`LICENSE`, 1,101 B) | 6,577 | 2026-12-26 | Prompt-to-explainer-video agent; a 2026 new entry on the trending trackers |
+| **lanshu AI video kit** | [cclank/lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) | **MIT** (`LICENSE`, 1,063 B) | 496 | 2026-10-07 | Prompts, model list and Claude Skills for AI video projects — a *recipe* repo, not a runtime |
+| **awesome-ai-media-cn** | [JuneYaooo/awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | 🔴 **NO LICENCE FILE at 20 spellings**, badge `null` | 498 | 2026-12-16 | Chinese-language AI-media tool index. ⚠️ A list, unlicensed |
+
+🔴 **Two rows above carry no licence at all, and they are the two with no permissive path.** That is
+the honest shape of this batch: **4 usable of 6**, and the two unusable ones are stated rather than
+dropped, because a reader who finds `MediaCrawler` at ★71,745 elsewhere needs to know why it is not
+recommended here.
+
+### Two rows measured and REJECTED, with the reason
+
+| Repo | Published elsewhere as | Measured here | Verdict |
+|---|---|---|---|
+| [langgenius/dify](https://github.com/langgenius/dify) | *"~155k★, Apache-2.0"* | ★**163,728**; `LICENSE` is **1,801 B** and opens *"Dify is licensed under a **modified version of the Apache License 2.0, with the following additional conditions**"* | 🔴 **NOT Apache-2.0.** `161-P1`'s class — a permissive name over a restricted grant. Canonical Apache-2.0 is ~11,350 B; **1,801 B is the tell** |
+| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | *"51,000+ stars, MIT license"* | ★**55,621**; `LICENSE.md` **10,541 B, canonical Apache-2.0, zero bytes after end-of-terms** | 🟡 **Apache-2.0, not MIT** — the roundup erred permissive in NAME. 🔴 **And the badge says `NOASSERTION` over a canonical Apache-2.0 text**, a badge **false negative** |
+
+📌 **`162-P9` HIT, a seventeenth consecutive pass:** a secondary roundup mis-stated a licence or a
+star count, and erred permissive. **Flowise's badge is the more interesting error** — pass 161 found
+badges that over-claimed; this pass finds a badge that **under-claims against a canonical licence it
+should have recognised**, which is the direction that costs a studio a usable repo.
+
+### 🔴 Seven corrections — rows this KB has published WRONGLY, named rather than silently fixed
+
+These files are append-only. A reader who acted on an old row needs to find out why, so the defective
+rows stay where they are and the verdict is recorded here with the bytes beside it.
+
+| Repo | ★ | this KB published | measured this pass (file READ) | class |
+|---|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | **41,470** | **`MIT`** | `LICENSE` **35,149 B GPL-3.0** + `LICENSE-MIT` 1,410 B whose text pins MIT to **≤ v2.3.4, commit `6105436`** | 🔴🔴 **temporal** (`162-R5`) |
+| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | **41,470** | **`MIT`** | byte-identical to the above. **ABSENT from the badge census** — found only by following pass 161's duplicate note | 🔴🔴 **temporal + invisible to the badge** |
+| [AddictedCS/soundfingerprinting](https://github.com/AddictedCS/soundfingerprinting) | 1,046 | ⚠️ *"badge-only MIT, **no licence file**"* | **`license.txt`, 1,054 B, canonical MIT** | 🔴 **stale probe** (`162-R6`) |
+| [GridSpace/grid-apps](https://github.com/GridSpace/grid-apps) | 973 | 🔴 *"NO LICENCE FILE at any of six spellings"*, published as **"a FIFTH licence state"** | **`license.md`, 1,075 B, canonical MIT** | 🔴 **stale probe — and a taxonomy built on it** |
+| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 932 | **AGPL-3.0**, *"AGPL reaches a hosted clipping service"* | **`LICENSE`, 11,358 B, canonical Apache-2.0** | 🔴 **plain wrong, and it cost inventory** |
+| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | 2 | **`MIT`** | **`LICENSE`, 34,523 B, AGPL-3.0** | 🔴 wrong |
+| [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | 15 | **`MIT`** | **`LICENCE`** (British spelling), **11,347 B, Apache-2.0** | 🟡 wrong name, right permission class |
+
+**Already named by pass 161 and still standing, so not re-counted as new:** `beenuar/AiSOC` (AGPL-3.0,
+34,523 B), `inovector/mixpost` (AGPL-3.0, 34,523 B), `jacostag/kprompter` (GPL-3.0, 34,509 B).
+
+### The census that produced them, and what it says about method
+
+| | MIT direction (pass 161) | MIT direction, badge arm (this pass) | **non-permissive direction (this pass)** |
+|---|---|---|---|
+| population | 1,374 | 1,379 (**1,356** badges) | **1,270** (**1,244** badges) |
+| leads | — | **27** | **10** |
+| **genuine defects** | **11** | **7** | **3** |
+| false-lead rate | — | **74 %** | 70 % |
+| rate | **0.801 %** | — | **0.241 %** |
+
+🔴 **Neither sealed prediction survived.** `162-P2` said the unscrutinised direction would be *worse*
+than 0.80 % — it is **0.241 %**, a third as bad, because **636 of 1,270 non-permissive rows assert
+nothing at all** and an unfalsifiable label cannot be wrong. `162-P3` said the badge arm would find
+*more* than 11 — it found **7**, and **17 of its 20 false leads are dual-licensed rows where this KB is
+right and a single SPDX field cannot hold `MIT OR Apache-2.0`**. 📌 **The byte-reading census is not
+demoted. The badge is a lead generator with a three-in-four miss rate that cannot see the biggest
+defect in this catalogue.**

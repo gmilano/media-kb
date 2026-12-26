@@ -1,0 +1,15 @@
+  ...12/1270  matched=12
+  ...132/1270  matched=130
+  ...252/1270  matched=247
+  ...372/1270  matched=365
+  ...492/1270  matched=481
+  ...612/1270  matched=594
+  ...732/1270  matched=713
+  ...852/1270  matched=832
+  ...972/1270  matched=951
+  ...1092/1270  matched=1068
+  ...1212/1270  matched=1186
+
+population         : 1270
+badge retrieved    : 1244
+ABSENT (no verdict): 26   <- 158-R1 ambiguity, NOT non-existence

@@ -1,0 +1,995 @@
+{
+  "name": "europe-business-ai-use",
+  "title": "Businesses Using AI by Country in Europe",
+  "description": "Nearly a third of EU businesses with ten or more staff used AI in 2026, up from a fifth a year earlier and one in 13 in 2021. The share of businesses using artificial intelligence in 34 European countries, by firm size, industry, kind of AI and purpose.",
+  "keywords": [
+    "businesses using ai by country",
+    "ai adoption by country",
+    "ai adoption europe",
+    "percentage of companies using ai",
+    "companies using artificial intelligence",
+    "ai use by industry",
+    "ai use in small businesses",
+    "generative ai in business",
+    "eurostat ai statistics"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0. Source: Eurostat.",
+      "path": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat, Enterprises using AI technologies, by type of AI technology and size class (isoc_e_aits)",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+    },
+    {
+      "title": "Eurostat, Enterprises using AI technologies, by type of AI technology and NACE Rev. 2.1 activity (isoc_e_aitn)",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table"
+    },
+    {
+      "title": "Eurostat, Enterprises using AI technologies, by purpose and size class (isoc_e_aips)",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aips/default/table"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 450,
+    "gate": {
+      "resources": {
+        "business-ai-use": {
+          "key": [
+            "country",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.02,
+          "minRows": 170
+        },
+        "by-size": {
+          "key": [
+            "country",
+            "size",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.02,
+          "minRows": 510
+        },
+        "by-industry": {
+          "key": [
+            "country",
+            "nace_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.02,
+          "minRows": 3740
+        },
+        "by-kind": {
+          "key": [
+            "country",
+            "kind",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.02,
+          "minRows": 1580
+        },
+        "by-purpose": {
+          "key": [
+            "country",
+            "purpose",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.02,
+          "minRows": 1360
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "views": [
+    {
+      "name": "by-country",
+      "title": "In the Netherlands and Denmark 59% of businesses use AI; in Romania 12% do",
+      "description": "Share of businesses with ten or more staff using at least one kind of AI, in the 33 countries with 2026 figures and the EU as a whole. Moldova has no 2021 figure. The way of counting changed in between in the Netherlands, France and Sweden.",
+      "resources": [
+        "business-ai-use"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 18
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "y"
+          },
+          {
+            "calculate": "toNumber(datum.percent_using_ai)",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.y === 2026 ? datum.v : null",
+            "as": "v26"
+          },
+          {
+            "calculate": "datum.y === 2021 ? datum.v : null",
+            "as": "v21"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "max",
+                "field": "v26",
+                "as": "now"
+              },
+              {
+                "op": "max",
+                "field": "v21",
+                "as": "then"
+              }
+            ],
+            "groupby": [
+              "country"
+            ]
+          },
+          {
+            "filter": "isValid(datum.now) && datum.now > 0"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "isValid(datum.then)"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeWidth": 2,
+              "color": "#d1d5db"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "title": null,
+                "sort": {
+                  "field": "now",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "labelLimit": 170,
+                  "ticks": false,
+                  "domain": false,
+                  "labelPadding": 8,
+                  "labelFontWeight": {
+                    "condition": {
+                      "test": "datum.value === 'European Union'",
+                      "value": "bold"
+                    },
+                    "value": "normal"
+                  },
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "then",
+                "type": "quantitative",
+                "title": "Share of businesses with ten or more staff using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    65
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60
+                  ]
+                }
+              },
+              "x2": {
+                "field": "now"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "isValid(datum.then)"
+              }
+            ],
+            "mark": {
+              "type": "circle",
+              "size": 70,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "title": null,
+                "sort": {
+                  "field": "now",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "labelLimit": 170,
+                  "ticks": false,
+                  "domain": false,
+                  "labelPadding": 8,
+                  "labelFontWeight": {
+                    "condition": {
+                      "test": "datum.value === 'European Union'",
+                      "value": "bold"
+                    },
+                    "value": "normal"
+                  },
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "then",
+                "type": "quantitative",
+                "title": "Share of businesses with ten or more staff using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    65
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60
+                  ]
+                }
+              },
+              "color": {
+                "datum": "2021",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "2021",
+                    "2026"
+                  ],
+                  "range": [
+                    "#8b929d",
+                    "#111827"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "title": null,
+                  "symbolSize": 110,
+                  "symbolType": "circle",
+                  "labelFontSize": 12
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "now",
+                  "type": "quantitative",
+                  "title": "2026 (%)",
+                  "format": ".1f"
+                },
+                {
+                  "field": "then",
+                  "type": "quantitative",
+                  "title": "2021 (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "circle",
+              "size": 90,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "title": null,
+                "sort": {
+                  "field": "now",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "labelLimit": 170,
+                  "ticks": false,
+                  "domain": false,
+                  "labelPadding": 8,
+                  "labelFontWeight": {
+                    "condition": {
+                      "test": "datum.value === 'European Union'",
+                      "value": "bold"
+                    },
+                    "value": "normal"
+                  },
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "now",
+                "type": "quantitative",
+                "title": "Share of businesses with ten or more staff using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    65
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60
+                  ]
+                }
+              },
+              "color": {
+                "datum": "2026",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "2021",
+                    "2026"
+                  ],
+                  "range": [
+                    "#8b929d",
+                    "#111827"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "title": null,
+                  "symbolSize": 110,
+                  "symbolType": "circle",
+                  "labelFontSize": 12
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "now",
+                  "type": "quantitative",
+                  "title": "2026 (%)",
+                  "format": ".1f"
+                },
+                {
+                  "field": "then",
+                  "type": "quantitative",
+                  "title": "2021 (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 9,
+              "fontSize": 11,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "title": null,
+                "sort": {
+                  "field": "now",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "labelLimit": 170,
+                  "ticks": false,
+                  "domain": false,
+                  "labelPadding": 8,
+                  "labelFontWeight": {
+                    "condition": {
+                      "test": "datum.value === 'European Union'",
+                      "value": "bold"
+                    },
+                    "value": "normal"
+                  },
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "now",
+                "type": "quantitative",
+                "title": "Share of businesses with ten or more staff using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    65
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60
+                  ]
+                }
+              },
+              "text": {
+                "field": "now",
+                "type": "quantitative",
+                "format": ".0f"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "by-size",
+      "title": "71% of large EU firms use AI, against 29% of small ones",
+      "description": "Large firms have 250 staff or more, medium ones 50 to 249 and small ones 10 to 49. The question was not asked in 2022.",
+      "resources": [
+        "by-size"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "padding": {
+          "left": 5,
+          "top": 5,
+          "right": 150,
+          "bottom": 5
+        },
+        "transform": [
+          {
+            "filter": "datum.country === 'European Union'"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "y"
+          },
+          {
+            "calculate": "toNumber(datum.percent_using_ai)",
+            "as": "v"
+          },
+          {
+            "calculate": "indexof(datum.size,'large') === 0 ? 'Large' : indexof(datum.size,'medium') === 0 ? 'Medium' : 'Small'",
+            "as": "s"
+          },
+          {
+            "calculate": "datum.s + ' firms, ' + format(datum.v,'.0f') + '%'",
+            "as": "label"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "y",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "title": null,
+                "scale": {
+                  "domainMin": 2021,
+                  "nice": false
+                },
+                "axis": {
+                  "format": "d",
+                  "tickMinStep": 1,
+                  "tickCount": 6,
+                  "grid": false,
+                  "labelFontSize": 12
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Share of EU businesses using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    80
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "tickCount": 5
+                }
+              },
+              "color": {
+                "field": "s",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Large",
+                    "Medium",
+                    "Small"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#4b5563",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "size": 250,
+              "opacity": 0,
+              "filled": true
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "title": null,
+                "scale": {
+                  "domainMin": 2021,
+                  "nice": false
+                },
+                "axis": {
+                  "format": "d",
+                  "tickMinStep": 1,
+                  "tickCount": 6,
+                  "grid": false,
+                  "labelFontSize": 12
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Share of EU businesses using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    80
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "tickCount": 5
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "size",
+                  "type": "nominal",
+                  "title": "Size"
+                },
+                {
+                  "field": "y",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Using AI (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.y === datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "title": null,
+                "scale": {
+                  "domainMin": 2021,
+                  "nice": false
+                },
+                "axis": {
+                  "format": "d",
+                  "tickMinStep": 1,
+                  "tickCount": 6,
+                  "grid": false,
+                  "labelFontSize": 12
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Share of EU businesses using AI (%)",
+                "scale": {
+                  "domain": [
+                    0,
+                    80
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "tickCount": 5
+                }
+              },
+              "text": {
+                "field": "label",
+                "type": "nominal"
+              },
+              "color": {
+                "field": "s",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Large",
+                    "Medium",
+                    "Small"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#4b5563",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "name": "business-ai-use",
+      "path": "data/business-ai-use.csv",
+      "title": "Share of businesses using AI, by country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, or European Union for the average of its 27 members."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter country code (ISO 3166-1). Blank for the European Union."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "EU total, EU (member), EFTA (Norway) or EU candidate."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the survey, which is held mostly in the first half of the year. The AI questions were not asked in 2022."
+          },
+          {
+            "name": "percent_using_ai",
+            "type": "number",
+            "description": "Businesses using at least one kind of artificial intelligence, as a percentage of businesses with ten or more staff. Blank where Eurostat withheld it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Eurostat's note on the figure, if any: break in series (do not compare with the year before), estimated, low reliability, not significant (zero or close to it), or confidential (figure withheld)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-size",
+      "path": "data/by-size.csv",
+      "title": "Share of small, medium and large businesses using AI",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "size",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, or European Union for the average of its 27 members."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter country code (ISO 3166-1). Blank for the European Union."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "EU total, EU (member), EFTA (Norway) or EU candidate."
+          },
+          {
+            "name": "size",
+            "type": "string",
+            "description": "Size of business by number of staff: small (10 to 49), medium (50 to 249) or large (250 or more)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the survey, which is held mostly in the first half of the year. The AI questions were not asked in 2022."
+          },
+          {
+            "name": "percent_using_ai",
+            "type": "number",
+            "description": "Businesses of this size using at least one kind of artificial intelligence, as a percentage of all businesses of this size. Blank where Eurostat withheld it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Eurostat's note on the figure, if any: break in series (do not compare with the year before), estimated, low reliability, not significant (zero or close to it), or confidential (figure withheld)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-industry",
+      "path": "data/by-industry.csv",
+      "title": "Share of businesses using AI, by industry",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "nace_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, or European Union for the average of its 27 members."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter country code (ISO 3166-1). Blank for the European Union."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "EU total, EU (member), EFTA (Norway) or EU candidate."
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "Industry, in DataHub's short names."
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "total (all industries covered), group (several sections together), section (a main industry) or part (a finer industry; 2026 only, except computer and phone repair). Groups, sections and parts overlap."
+          },
+          {
+            "name": "nace_code",
+            "type": "string",
+            "description": "Eurostat's code for the industry, in the NACE Rev. 2.1 classification."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the survey, which is held mostly in the first half of the year. The AI questions were not asked in 2022."
+          },
+          {
+            "name": "percent_using_ai",
+            "type": "number",
+            "description": "Businesses in this industry using at least one kind of artificial intelligence, as a percentage of all its businesses with ten or more staff. Blank where Eurostat withheld it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Eurostat's note on the figure, if any: break in series (do not compare with the year before), estimated, low reliability, not significant (zero or close to it), or confidential (figure withheld)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-kind",
+      "path": "data/by-kind.csv",
+      "title": "Kinds of AI businesses use",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "kind",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, or European Union for the average of its 27 members."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter country code (ISO 3166-1). Blank for the European Union."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "EU total, EU (member), EFTA (Norway) or EU candidate."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of artificial intelligence. A business can use several. Generating pictures, video or sound was first asked about in 2025. 'Two or more kinds' and 'three or more kinds' count businesses using several."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the survey, which is held mostly in the first half of the year. The AI questions were not asked in 2022."
+          },
+          {
+            "name": "percent_of_businesses",
+            "type": "number",
+            "description": "Businesses using this kind of AI, as a percentage of all businesses with ten or more staff. Blank where Eurostat withheld it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Eurostat's note on the figure, if any: break in series (do not compare with the year before), estimated, low reliability, not significant (zero or close to it), or confidential (figure withheld)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "by-purpose",
+      "path": "data/by-purpose.csv",
+      "title": "What businesses use AI for",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "purpose",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, or European Union for the average of its 27 members."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter country code (ISO 3166-1). Blank for the European Union."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "EU total, EU (member), EFTA (Norway) or EU candidate."
+          },
+          {
+            "name": "purpose",
+            "type": "string",
+            "description": "What the AI is used for. A business can give several. Fewer purposes were asked about in 2021. 'Any of these', 'two or more of these' and 'three or more of these' count businesses across the purposes listed."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the survey, which is held mostly in the first half of the year. The AI questions were not asked in 2022."
+          },
+          {
+            "name": "percent_of_businesses",
+            "type": "number",
+            "description": "Businesses using AI for this purpose, as a percentage of all businesses with ten or more staff. Blank where Eurostat withheld it."
+          },
+          {
+            "name": "percent_of_ai_users",
+            "type": "number",
+            "description": "Businesses using AI for this purpose, as a percentage of businesses that use AI. Blank where Eurostat withheld it."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Eurostat's note on the figure, if any: break in series (do not compare with the year before), estimated, low reliability, not significant (zero or close to it), or confidential (figure withheld)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

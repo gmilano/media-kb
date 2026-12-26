@@ -1,0 +1,16 @@
+  ...12/1379  matched=11
+  ...132/1379  matched=130
+  ...252/1379  matched=248
+  ...372/1379  matched=366
+  ...492/1379  matched=484
+  ...612/1379  matched=599
+  ...732/1379  matched=717
+  ...852/1379  matched=837
+  ...972/1379  matched=953
+  ...1092/1379  matched=1072
+  ...1212/1379  matched=1190
+  ...1332/1379  matched=1310
+
+population         : 1379
+badge retrieved    : 1356
+ABSENT (no verdict): 23   <- 158-R1 ambiguity, NOT non-existence

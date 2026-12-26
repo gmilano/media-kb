@@ -9,6 +9,63 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 162) — 🥇🥇🥇 **a ★41,470 agent this KB publishes as MIT is GPL-3.0 at HEAD, its MIT grant is pinned to a 2025 commit, and the gate pass 161 prescribed passes the file clean**
+
+**The licence that is canonical in text and dead in time.** [`ahujasid/mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender)
+and [`ahujasid/blender-mcp`](https://github.com/ahujasid/blender-mcp) — **★41,470 each, byte-identical,
+carried here as two rows** — ship **two** licence files. `LICENSE` is **35,149 B of GPL-3.0**.
+`LICENSE-MIT` is 1,410 B and begins:
+
+> *"MCP for Blender was released under the MIT License below **up to and including version 2.3.4
+> (commit `6105436`)** … **From version 2.4.0 on, MCP for Blender is licensed under the GNU General
+> Public License, version 3 or (at your option) any later version: see LICENSE.**"*
+
+Strip that preamble and the rest is canonical MIT — grant verb present, **exactly one condition**
+between the grant and the warranty disclaimer. 🔴 **Pass 161's condition-count gate scores it
+`CANONICAL_MIT` and passes it clean**, because the extra ~350 bytes are not a *condition*, they are a
+**version boundary**. `162-R5`. **A studio embedding today's HEAD on this KB's row takes GPL-3.0 into
+a product.** Gate shipped as `P73`.
+
+**🥇 The badge arm could not see it.** `blender-mcp` is **ABSENT** from the badge census — one of **23
+of 1,356** that `search/repositories` did not return, alongside `11ty/eleventy`, `adefossez/demucs`
+and `RVC-Boss/GPT-SoVITS`, all unquestionably alive. `162-P10` HIT, `158-R1` reproduced, **no row
+written from an absence**. The defect surfaced only by following pass 161's note that the two repos
+are byte-identical.
+
+### 🔴 The badge arm is not a cheaper census — `162-P3` REFUTED
+
+Run over **1,379** published-MIT rows (**1,356** badges retrieved), every lead adjudicated by reading
+the file:
+
+| | count |
+|---|---|
+| leads | **27** |
+| genuine defects | **7** |
+| **false leads** | **20 — 74 %** |
+| pass 161 byte-reading census | **11** |
+
+**17 of the 20 false leads are DUAL-LICENSED rows where this KB is right** — `storytold/artcraft`
+(★44,322), `google/or-tools`, `image-rs/image`, `linebender/resvg`, the whole `contentauth` C2PA
+family — all published here as *"MIT OR Apache-2.0"*, all reported by the badge as `Apache-2.0` alone,
+**because one SPDX field cannot hold a disjunction**. `162-R7`. 📌 **The byte-reading census is not
+demoted; the badge is a lead generator with a three-in-four miss rate.**
+
+### New rows this pass, licence READ not badged
+
+| Agent | Repo | Licence (READ, bytes) | ★ | Push |
+|---|---|---|---|---|
+| MoneyPrinterTurbo | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | **MIT** (1,061 B) | **150,887** | 2026-12-26 |
+| Hyperframes | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **Apache-2.0** (10,763 B, 0 added terms) | **114,106** | 2026-12-26 |
+| MediaCrawler | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 🔴 **none at 20 spellings** | **71,745** | 2026-12-08 |
+| explainer-video | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT** (1,101 B) | 6,577 | 2026-12-26 |
+| lanshu AI video kit | [cclank/lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) | **MIT** (1,063 B) | 496 | 2026-10-07 |
+| awesome-ai-media-cn | [JuneYaooo/awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | 🔴 **none at 20 spellings** | 498 | 2026-12-16 |
+
+**Rejected after measurement:** `langgenius/dify` (★163,728) — `LICENSE` is **1,801 B** and says
+*"modified version of the Apache License 2.0, with the following additional conditions"*; **not
+Apache-2.0**. `FlowiseAI/Flowise` (★55,621) — a roundup called it *"51,000+ stars, MIT"*; it is
+**canonical Apache-2.0** (10,541 B) **with a `NOASSERTION` badge over it**. `162-P9` HIT, **17th**.
+
 ## 2026-12-26 (pass 161) — 🥇🥇🥇 **the defective rows in this catalogue are 9× more popular than the clean ones, the top-starred AI subtitle agent on the verified channel is source-available, and the gate pass 160 prescribed hid three restricted licences behind a plural**
 
 **Measured over the FULL population this KB publishes as MIT — n=1,374, not a sample** — because

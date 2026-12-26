@@ -1,0 +1,130 @@
+[
+ {
+  "repo": "AddictedCS/soundfingerprinting",
+  "published_klass": "UNKNOWN",
+  "published_cell": "\u26a0\ufe0f **badge-only MIT, no licence file**, see `T96-9`",
+  "badge": "MIT",
+  "stars": 1046,
+  "read": {
+   "file": "license.txt",
+   "bytes": 1054,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "GridSpace/grid-apps",
+  "published_klass": "UNKNOWN",
+  "published_cell": "\ud83d\udd34 **NO LICENCE FILE** \u2014 MIT asserted **only** in `package.json`",
+  "badge": "MIT",
+  "stars": 973,
+  "read": {
+   "file": "license.md",
+   "bytes": 1075,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "ColinGPT9/clips-studio",
+  "published_klass": "RESTRICTIVE",
+  "published_cell": "AGPL-3.0",
+  "badge": "Apache-2.0",
+  "stars": 932,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 11358,
+   "kind": "copyleft/other",
+   "names": "Apache License",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "wiryaimd/manga-translator",
+  "published_klass": "UNKNOWN",
+  "published_cell": "\ud83d\udd34 **API says MIT; NO LICENCE FILE FOUND (6 filenames \u00d7 2 branches). The DISAGREEMENT RUNS THE OTHER WAY**",
+  "badge": "MIT",
+  "stars": 84,
+  "read": null
+ },
+ {
+  "repo": "stefanmm/sponsorblock-odysee",
+  "published_klass": "UNKNOWN",
+  "published_cell": "\ud83d\udd34 **API says MIT; NO LICENCE FILE EXISTS** (18 filenames \u00d7 `main`) \u2014 see the metadata correction below",
+  "badge": "MIT",
+  "stars": 16,
+  "read": null
+ },
+ {
+  "repo": "kennethleungty/English-Premier-League-VAR-Analysis",
+  "published_klass": "RESTRICTIVE",
+  "published_cell": "EPL VAR analysis",
+  "badge": "MIT",
+  "stars": 13,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "nerdofthedance/Nerd-of-the-Dance",
+  "published_klass": "RESTRICTIVE",
+  "published_cell": "GPL family",
+  "badge": "MIT",
+  "stars": 1,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "akmalkhaniub/trafficsentinel-suite",
+  "published_klass": "UNKNOWN",
+  "published_cell": "An IVT-investigator monorepo with an MCP server \u2014 exactly the shape this plane needs, 0 stars, no licence file",
+  "badge": "MIT",
+  "stars": 0,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "raydeoliveira/luxdmx",
+  "published_klass": "UNKNOWN",
+  "published_cell": "NOASSERTION",
+  "badge": "MIT",
+  "stars": 0,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 1076,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "Ovkubiky/ua-court-pseudonymizer",
+  "published_klass": "UNKNOWN",
+  "published_cell": "\ud83d\udd34 **NO LICENCE FILE**",
+  "badge": "MIT",
+  "stars": 0,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 1092,
+   "kind": "MIT-family",
+   "names": null,
+   "via": "file-read"
+  }
+ }
+]

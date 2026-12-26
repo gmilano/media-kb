@@ -1,0 +1,114 @@
+[
+ {
+  "repo": "OpenMontageInc/OpenMontage",
+  "published_klass": "MIT",
+  "published_cell": "published elsewhere as **\"MIT, 26.5k\u2605\"**",
+  "badge": "AGPL-3.0",
+  "stars": 91138,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "copyleft/other",
+   "names": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "ahujasid/mcp-for-blender",
+  "published_klass": "MIT",
+  "published_cell": "`MIT`",
+  "badge": "GPL-3.0",
+  "stars": 41470,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 35149,
+   "kind": "copyleft/other",
+   "names": "GNU GENERAL PUBLIC LICENSE",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "beenuar/AiSOC",
+  "published_klass": "MIT",
+  "published_cell": "`MIT` (`LICENSE`, **1,083 B**)",
+  "badge": "AGPL-3.0",
+  "stars": 9618,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "copyleft/other",
+   "names": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "inovector/mixpost",
+  "published_klass": "MIT",
+  "published_cell": "**MIT**",
+  "badge": "AGPL-3.0",
+  "stars": 4077,
+  "read": {
+   "file": "LICENSE.md",
+   "bytes": 34523,
+   "kind": "copyleft/other",
+   "names": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "ganelson/inform",
+  "published_klass": "MIT",
+  "published_cell": "Inform 7, the literate IF compiler. Artistic-2.0 is permissive but unusual \u2014 flag it in legal review",
+  "badge": "Artistic-2.0",
+  "stars": 1680,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 8894,
+   "kind": "unrecognised",
+   "names": null,
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "raymondyfei/libWetHair",
+  "published_klass": "MIT",
+  "published_cell": "**MPL-2.0** \u00b7 MIT",
+  "badge": "MPL-2.0",
+  "stars": 316,
+  "read": {
+   "file": "LICENSE.txt",
+   "bytes": 16724,
+   "kind": "copyleft/other",
+   "names": "Mozilla Public License",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "gfargo/lights-pi",
+  "published_klass": "MIT",
+  "published_cell": "`MIT`",
+  "badge": "AGPL-3.0",
+  "stars": 2,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "copyleft/other",
+   "names": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "via": "file-read"
+  }
+ },
+ {
+  "repo": "jacostag/kprompter",
+  "published_klass": "MIT",
+  "published_cell": "`MIT` (1,020 B norm.)",
+  "badge": "GPL-3.0",
+  "stars": 0,
+  "read": {
+   "file": "LICENSE",
+   "bytes": 34509,
+   "kind": "copyleft/other",
+   "names": "GNU GENERAL PUBLIC LICENSE",
+   "via": "file-read"
+  }
+ }
+]

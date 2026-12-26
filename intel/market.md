@@ -33221,3 +33221,254 @@ must hold *before* it shoots rather than a label it applies after it renders.
    over `raw`, and the Eurostat NACE breakdown can be read from it without touching
    `ec.europa.eu`.** Falsifier: no such mirror, which makes the EMEA figure permanently secondary
    here and the 62.5 % unusable at the J58–J60 granularity that media actually needs.
+
+## Opportunities by region — pass 162 (2026-12-26): the CLASSIFICATION plane, **the first plane in this KB where ALL FOUR regions publish a primary adoption measurement and only ONE can answer the media question — because a statistical classification changed in 2026, not because anyone decided to measure media**
+
+`161-G1` declared an honest limit: pass 161 refuted `161-P3` on the *identity* of two primary
+publishers but **read neither primary text**, because `ec.europa.eu` and `www.acma.gov.au` are
+blocked at this session's proxy. Nomination 1 sent this pass to hunt a **mirror**. It found one, and
+then the mirror corrected the citation that sent it looking.
+
+### What the mirror hunt returned
+
+🥇🥇🥇 **`162-P1` is a HIT and `161-G1` is CLOSED.** `gh api -X GET search/code` for the dataset code
+`isoc_eb_ai` returns **503 results** (the API reported `total_count` as 550 on the first call and 503
+on a later one in the same session — eventual consistency, recorded rather than smoothed), and the
+hits are reachable over `raw.githubusercontent.com` at **HTTP 200**. Classified by **path**, never by
+hit count (`3052-R2`): 149 `.json`, 116 `.md`, 80 `.py`, **34 `.csv`**.
+
+| mirror | path class | what it actually holds | licence (read) |
+|---|---|---|---|
+| [`datasets/europe-business-ai-use`](https://github.com/datasets/europe-business-ai-use) | **DATA** | `data/by-industry.csv` — **3,749 rows**, 36 countries × 47 NACE codes × 5 years | **CC-BY-4.0**, declared in `datapackage.json` |
+| [`bomtall/chip-shop`](https://github.com/bomtall/chip-shop) | **DATA + harness** | `raw/all.csv`, a genuine SDMX-CSV extract, plus **9 deliberately corrupted variants** | **MIT** (badge) |
+| [`PURVESH64/ai-adoption-productivity`](https://github.com/PURVESH64/ai-adoption-productivity) | **DATA** | `isoc_eb_ai_sample.csv`, 560 rows, 36 geos | (not read) |
+| [`hhtomaswt11/D3-AI_DataStory--SVDC`](https://github.com/hhtomaswt11/D3-AI_DataStory--SVDC) | **METADATA** | the full dimension dictionary of `isoc_eb_ain2` | badge `null` |
+
+🔴 **`162-P1a` is a HIT, but only after the citation it was testing turned out to be wrong.** Three
+independent SDMX extracts of **`isoc_eb_ai`** all carry exactly one value on the `nace_r2` dimension —
+**`C10-S951_X_K`, "all activities except agriculture, mining and financial"**. There is **no NACE J
+row in that dataset at all**. The sector breakdown pass 161 attributed to `isoc_eb_ai` lives in a
+**different table**: **`isoc_eb_ain2`**, *"Artificial intelligence by NACE Rev. 2 activity"*, whose
+dimension dictionary was read in full from a mirror — **50 `nace_r2` categories × 63 indicators × 6
+units × 36 geos**. 📌 **The figure was right, the dataset code beside it was not, and only reading a
+mirror could show that.** `162-R2`.
+
+✅ **`162-P1b` is a HIT, and the reason is the finding of the pass.** The mirrored values **do**
+disagree with the pair pass 161 published — and the cause is neither rounding nor scope drift:
+
+> **Eurostat archived `isoc_eb_ai` and `isoc_eb_ain2` on 15 December 2026**, with data up to 2025.
+> The replacement tables (`isoc_e_aits`, `isoc_e_aitn`, `isoc_e_aips`) carry **2026** and are built on
+> **NACE Rev. 2.1**. Source: the provenance file of `datasets/europe-business-ai-use`, which cites
+> Eurostat's own explanatory note `Info_note_ISOC_ENT_20261215.pdf` and records a retrieval date of
+> **23 December 2026**.
+
+**This KB published a figure from a table that was archived eleven days earlier.** The EU-wide number
+reconciles exactly — `EU27_2020`, `GE10`, 2025 = **`19.95`** in the archived extract, which is
+pass 161's figure to the digit — and the new table gives **19.9**, because it rounds to one decimal.
+**Pass 161's 19.95 % was correct and is now superseded.** `Trend 702`.
+
+### 🥇🥇🥇 The classification change that hands media its own number
+
+Under **NACE Rev. 2**, section **J was "Information and communication"** — publishing, film and
+broadcasting bundled with telecommunications and software. That bundling is exactly why pass 161
+marked the Eurostat figure 🟡 *"not media-specific"* and why `intel/market.md` called the 62.5 %
+*"unusable at the J58–J60 granularity that media actually needs."*
+
+🔴 **Under NACE Rev. 2.1, in force for the 2026 reference year, that bundle is SPLIT.** Read from
+`data/by-industry.csv`, measured not asserted:
+
+| Rev. 2.1 code | label as published | 2026 |
+|---|---|---|
+| **`J`** | **Publishing (including software), film, TV and radio** | **70.7 %** |
+| `K61` | Telecoms | 57.6 % |
+| `K62_K63` | Software, IT services and hosting | 80.3 % |
+| `ICT` | Information and communication technology, incl. makers and wholesalers | 74.5 % |
+| `C10-T951_X_L` | **All industries covered** | **32.5 %** |
+
+**Telecommunications and software moved OUT of J and into K** — which is also why the new extracts
+read `_X_L` where the old read `_X_K`: the financial section moved from K to L. 📌 **Media did not
+get measured because anyone decided media mattered. It got measured because a classification revision
+dropped telecom and software into a different letter.**
+
+The series, EU, enterprises with ≥ 10 persons employed, "used at least one AI technology":
+
+| year | §J (media) | all industries | ratio |
+|---|---|---|---|
+| 2021 | 18.0 % *(estimated)* | 7.6 % | 2.37× |
+| 2023 | 21.3 % *(estimated)* | 8.1 % | 2.63× |
+| 2024 | 39.7 % *(estimated)* | 13.5 % | 2.94× |
+| 2025 | 56.2 % *(estimated)* | 19.9 % | 2.82× |
+| **2026** | **70.7 %** *(clean)* | **32.5 %** | **2.18×** |
+
+✅ **An internal consistency check that the mirror passed.** Eurostat's note says the back-series
+2021–2025 carries an *"estimated"* flag **for selected breakdowns only**, and that only the industry
+figures are flagged. In the file, every §J value for 2021–2025 is flagged `estimated`, every §J 2026
+value is clean, and **every all-industry total is clean throughout**. The data matches its own
+documentation. `162-G1` records the limit that follows: **four of the five media figures are
+back-cast, so the level is firm only for 2026 and the growth curve is a reconstruction.**
+
+### North America
+
+🥇🥇 **`161-G2` is CLOSED, and it closes by reversal.** Pass 161 concluded that *"North America is now
+the ONLY region of the four with a binding duty and no primary adoption measurement."* **That is
+wrong, and the measurement is the most frequent of any region on Earth.**
+
+The **U.S. Census Bureau's Business Trends and Outlook Survey (BTOS)** publishes AI use **biweekly,
+by sector**. Read from a mirror (`econvitals/econvitals-data`, `lab/ai-monitor/use.json`, as-of
+**2026-12-13**), **28 readings** from 2025-11-30 to 2026-12-13:
+
+| reading | Information (NAICS 51) | all employer businesses |
+|---|---|---|
+| 2026-11-15 | 49.6 % | 25.0 % |
+| 2026-11-29 | 45.9 % | 24.6 % |
+| **2026-12-13** | **48.7 %** | **24.7 %** |
+
+Information runs **1.97×** the all-business rate (48.7 / 24.7), against manufacturing at 24.8 % and
+retail at 20.2 %. Across all 28 readings Information ranges **30.3 – 50.2 %**, so **a single reading
+is worth ±10 points of noise** and only the trend is quotable.
+
+🔴 **But NAICS 51 "Information" is the bundle EMEA just escaped.** It contains publishing,
+broadcasting, telecommunications **and** software publishers. **North America can say its information
+sector is at 48.7 % and cannot say what its media sector is at.** EMEA can. `162-G2`.
+
+⚠️ **A break in series that must not be smoothed.** On **2025-11-17** the Census Bureau widened the
+question from AI use *"in producing goods or services"* to *"in any of its business functions"*, and
+started a new series; **the two are not comparable**, and no survey was collected 6 October –
+16 November 2025 during the funding lapse. Any chart that joins them is wrong.
+
+**Instruments: unchanged from pass 161 and the deadline is now 6 days gone to 5.** NY **GBL § 396-b**
+(in force 2026-06-09, audio-only and translation-only excluded), **CA B&P § 17610** (SB 1050,
+**operative 2027-01-01** — now **6 days out**, and the only instrument in any region covering
+synthetic **voices**), CA SB 942 / AB 853, PA Act 99 of 2026.
+
+**Opportunity.** The buyer is the advertiser and the agency. **New this pass:** the BTOS series is
+biweekly, free, and sector-resolved — it is the only adoption instrument in any region that can
+support a *campaign-cycle* dashboard rather than an annual one. Build the dashboard on the sector
+series and state the NAICS 51 bundling in the footnote, because a client will otherwise read
+"Information" as "media".
+
+### EMEA
+
+**The region that supplies the number, and this pass it supplies the only CLEAN one.** All figures
+above are EMEA's. Country detail for §J (media), 2026, read from the same file — **30 countries**:
+
+| band | countries |
+|---|---|
+| **≥ 85 %** | Slovenia **94.9**, Finland **91.4**, Norway **89.8** (EFTA), Denmark **89.0**, Sweden **86.4** |
+| 70–85 % | Netherlands 84.4, France 79.5, Slovakia 77.9, Czechia 73.6, Luxembourg 73.0, Croatia 72.4, Spain 71.6, **EU 70.7**, Germany 70.1, Italy 70.1 |
+| 50–70 % | Portugal 69.7, Lithuania 64.3, Latvia 60.7, Estonia 60.4, Türkiye 57.1, Moldova 53.2, Cyprus 51.1, Poland 51.1 |
+| **< 50 %** | Malta 46.2, Greece 44.2, Hungary 43.9, Romania 43.8, **Serbia 26.7**, **Albania 24.4** |
+
+📌 **The spread inside one region is 3.9× (94.9 / 24.4) — wider than any gap between regions this KB
+has measured.** "EMEA adoption" is not a quantity. A Slovenian broadcaster and a Serbian broadcaster
+are not in the same market, and a single EMEA engagement rate is a fiction.
+
+**Regulation.** The EU AI Act remains the driver; the European Parliament has voted **569–45** to
+adopt its position on the **AI Act Omnibus** simplification proposal, whose key element is **delayed
+application dates for high-risk systems** — so the compliance clock EMEA engagements were quoted
+against is moving. The DPP's *European Media Trends 2026* reports **a quarter of European media
+companies** changed strategy toward more in-house build. 🔴 **The Omnibus deadline could not be
+confirmed from a primary text: eur-lex is unreachable for a 54th consecutive pass.**
+
+**Opportunity.** EMEA is the only region where a studio can put a **media-specific, country-specific,
+free, reusable** adoption figure into a pitch deck. **The figure is CC-BY-4.0, which means attribution
+is the whole licence cost.**
+
+### APAC
+
+**A primary publisher exists, and its category is a bundle too.** The **Australian Bureau of
+Statistics** publishes business AI use by industry, and *Information, media and telecommunications*
+is its **highest-adopting division at 38 %** (2024–25), ahead of professional services at 24 % and
+construction at 6 %.
+
+🔴 **Two honest limits, declared before the figure is used.** (1) That figure reached this KB only
+through a **third-party summary**; no ABS release for 2026 was located, and `www.abs.gov.au` was not
+probed successfully. **It is secondary, and it is marked secondary everywhere it appears here.**
+(2) **ANZSIC Division J is "Information, media and telecommunications"** — the same bundling as
+NAICS 51, so APAC also cannot separate media from telecom. `162-G3`.
+
+✅ **`162-P11` is a HIT: the ACMA report is NOT mirrored.** `search/code` for the report's exact title
+returns **3 hits, and not one is the report**. Two are a bibliography entry in `pakchank/ethics_book`
+for *a different work* — a European journal article on AI governance in media and journalism, a pure
+title collision — and the third is a news-brief JSON carrying the headline only. 📌 **A statistical
+dataset gets mirrored because people compute with it; a regulator's PDF narrative does not, because
+people only cite it.** And `162-R3`: **a quoted-phrase match is not an attribution match** — two of
+three "ACMA" hits had nothing to do with ACMA.
+
+**Opportunity.** APAC is the region where the duty-holder's **own regulator** counts its own sector
+(ACMA's *AI in media* report, April 2026) — unique among the four. The artefact is a **regulator-ready
+sector return**, and the buyer is the broadcaster's compliance function, not its CTO.
+
+### LATAM
+
+🥇 **LATAM has a primary national measurement, and it is NOT a government statistical office.**
+**Cetic.br / NIC.br**'s *TIC Empresas 2025* (16th edition, **released 2026-06-15**) measures AI use by
+Brazilian firms with **10 or more employees** — the same population threshold Eurostat uses:
+
+| cut | 2024 | 2025 |
+|---|---|---|
+| all firms ≥ 10 staff | 13 % | **17 %** (≈ **93,475** firms) |
+| large firms | 38 % | **50 %** |
+| small firms | — | 15 % |
+| of AI users, using ready-made software | 76 % | **80 %** |
+
+Method, stated because it is what makes the figure usable: **4,174 firms, telephone, February 2025 –
+January 2026**. The publisher is the **multistakeholder body under CGI.br**, not IBGE.
+
+🔴 **The gap, written down as a gap: no media-sector breakdown was found for LATAM, in any country.**
+`162-G4`. TIC Empresas publishes by size and nationally; the sectoral cut that would answer "do
+Brazilian broadcasters use AI" did not surface. **IBGE returned nothing** — its only connection is
+that a compilation of TIC Empresas also uses PINTEC. **INEGI returned nothing.**
+
+🔴 **And the probe that looked for it has a captor, recorded so the next pass does not repeat it.** A
+**Spanish-language** query for LATAM enterprise-AI statistics returns **SPAIN**: every relevant hit
+was Spain's **INE** (33.6 % of firms ≥ 10 staff, Q1 2026, up from 21.1 %; services 38.2 %, industry
+29.1 %, construction 22.6 %). **Spain is EMEA.** `162-R4` — **the language is not the region, and for
+LATAM the Portuguese-language channel outperformed the Spanish-language one.**
+
+**Regulation.** No regional standard — Baker McKenzie records that **no Latin American country has a
+fully mature, harmonised AI regime**. Brazil is the most active: the **Digital Child and Adolescent
+Statute** in force since **March 2026** and **Decree 12,880/2026** imposing transparency,
+risk-assessment and safeguard duties on conversational generative AI reachable by minors. Mexico
+announced an expert committee in September 2026 with several bills stalled; **Uruguay** was the first
+in the region to sign the Council of Europe Framework Convention on AI (2025). 🔴 **None of these
+instrument numbers was verified against an official gazette; all are law-firm secondary reporting.**
+
+**Opportunity.** LATAM's usable fact is **80 % of AI-using firms run ready-made software**. That is
+not a market for model work; it is a market for **integration and governance on top of bought
+tooling** — and Brazil's minors-facing transparency duty is a concrete, dated hook for exactly that.
+
+## Pass 162 (2026-12-26) — cross-region reading: **every region can now measure AI adoption and only one can measure MEDIA, and the difference is a classification revision rather than a policy choice**
+
+**1. The gap closed twice over, in opposite directions from where it was pointed.** `160-G2` stood six
+passes as *"no adoption figure in any region"*; pass 161 closed it for two regions and opened
+`161-G2` claiming North America had none. **This pass finds all four regions publishing a primary
+measurement** — Eurostat (statistical office), US Census BTOS (statistical office), ABS (statistical
+office), Cetic.br/NIC.br (multistakeholder body). 📌 **Two consecutive passes have now discovered that
+a gap this KB published was a statement about the query, not about the world.** `160-P5`'s lesson for
+the third time running: **nobody re-tests a gap, because a gap reads like a finding.**
+
+**2. The real asymmetry is not adoption, it is CATEGORY.** Three of four regions bundle media with
+telecommunications and software — NAICS 51, ANZSIC Division J, and NACE Rev. 2 section J until this
+year. **EMEA escaped the bundle on 15 December 2026, by reclassification.** The commercial
+consequence is sharp: **a studio pitching in EMEA can quote 70.7 % for media; the same studio pitching
+in North America can only quote 48.7 % for "Information" and must disclose that software publishers
+are inside it.**
+
+**3. The ratios agree where the levels cannot.** Media-or-information against all-sector: **EMEA
+2.18×, North America 1.97×**. The *levels* are 70.7 % and 48.7 % and are not comparable at all. 📌
+**When two regions classify differently, the ratio travels and the level does not** — so a
+cross-region deck should carry the multiple, not the percentage. `Pattern 476`.
+
+**4. Frequency is a product axis nobody has used.** Eurostat is **annual**, ABS is roughly annual,
+TIC Empresas is **annual with a 5-month publication lag**, and **BTOS is BIWEEKLY with a 13-day lag**.
+**The region with the worst category granularity has the best time granularity**, which means the two
+best instruments are complementary rather than competing: **EMEA answers "who", North America answers
+"when".**
+
+**5. Nominations are stated in `intel/trends.md` under `## Nominations for pass 163`**, as this KB's
+convention requires. The regional one is stated here because it is a regional claim: **the 2026
+reference year exists for EMEA media and for nobody else, so the next pass should test whether the
+NACE Rev. 2.1 split has a counterpart anywhere — specifically whether NAICS 2027 revision proposals
+separate publishing and broadcasting from software.** **Prediction to seal: it does not, and North
+America's media bundle survives.** Falsifier: a published NAICS revision that splits NAICS 51.

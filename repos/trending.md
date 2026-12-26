@@ -10,6 +10,70 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 162) — 🥇🥇🥇 **the infrastructure finding: the Eurostat table this KB quoted was archived eleven days before it quoted it, and the replacement splits media out of the telecom bundle**
+
+**`162-P1` HIT — the mirror hunt works.** `gh api -X GET search/code` for the dataset code
+`isoc_eb_ai` returns **503 hits**, reachable over `raw.githubusercontent.com` at **HTTP 200**.
+`161-G1` is CLOSED: a blocked `.gov` host does not mean an unreachable primary text. Classified by
+**path**, never hit count: 149 `.json`, 116 `.md`, 80 `.py`, **34 `.csv`**.
+
+**🔴 And the mirror corrected the citation that sent it looking.** Three independent SDMX extracts of
+`isoc_eb_ai` all carry **one** value on `nace_r2` — `C10-S951_X_K`, all-activities-except-financial.
+**There is no sector dimension in that table.** The 62.52 % pass 161 attributed to it comes from
+**`isoc_eb_ain2`**. And per Eurostat's own note `Info_note_ISOC_ENT_20261215.pdf`, **both tables were
+archived on 2026-12-15** — eleven days before this KB quoted one. `162-R2`: **a citation carries the
+value, the source, and the source's currency; this KB checked the first.**
+
+### 🥇🥇🥇 NACE Rev. 2.1 splits section J, and media gets its own number
+
+| Rev. 2.1 | label as published | EU 2026 |
+|---|---|---|
+| **`J`** | **Publishing (including software), film, TV and radio** | **70.7 %** |
+| `K61` | Telecoms | 57.6 % |
+| `K62_K63` | Software, IT services and hosting | 80.3 % |
+| `C10-T951_X_L` | all industries covered | **32.5 %** |
+
+Telecom and software moved **out of J into K**; financial moved K→L (hence `_X_L` where the old read
+`_X_K`). 📌 **Media did not get measured because anyone decided media mattered — a classification
+revision dropped telecom and software into a different letter.** `162-P1b` HIT: the EU-wide figure
+reconciles to the digit (`19.95`) and the replacement table gives `19.9`, rounding to one decimal.
+
+### New infrastructure rows, licence READ
+
+| Repo | Licence (READ, bytes, file) | ★ | Push | Layer |
+|---|---|---|---|---|
+| [datasets/europe-business-ai-use](https://github.com/datasets/europe-business-ai-use) | **CC-BY-4.0** — in **`datapackage.json`**, 🔴 **no LICENSE file at 20 spellings** | 0 | 2026-12-26 | The EMEA figures: 3,749 rows, 36 countries × 47 NACE × 5 years, + provenance with **sha256 per file** |
+| [bomtall/chip-shop](https://github.com/bomtall/chip-shop) | **MIT** (1,064 B, `LICENSE`) | 0 | 2026-12-26 | 🥇 A real extract **plus nine deliberately corrupted variants** — incl. `a_new_version_of_the_dataflow`, **the exact failure this pass hit in production** |
+| [econvitals/econvitals-data](https://github.com/econvitals/econvitals-data) | 🔴 **none at 20 spellings** | 5 | 2026-12-26 | US Census **BTOS** AI-use, national + by sector, **28 biweekly readings** to 2026-12-13 |
+| [ASRIDK/eurodata](https://github.com/ASRIDK/eurodata) | **MIT code + CC-BY-4.0 data, same file** (1,379 B) | 2 | 2026-12-24 | Eurostat/World Bank fetch-and-curate pipeline |
+| [hhtomaswt11/D3-AI_DataStory--SVDC](https://github.com/hhtomaswt11/D3-AI_DataStory--SVDC) | 🔴 **none at 20 spellings** | 0 | 2026-06-23 | The `isoc_eb_ain2` dimension dictionary — **the only place `J58-J60` is spelled out** |
+| [frictionlessdata/frictionless-py](https://github.com/frictionlessdata/frictionless-py) | **MIT** (1,096 B, `LICENSE.md`) | 867 | 2026-11-24 | The data-package spec + validator the EMEA source ships against |
+| [rainvare/ECA](https://github.com/rainvare/ECA) | **Apache-2.0** (11,325 B) | 0 | 2026-12-15 | Spanish-language Eurostat analysis; carries the J58-J60 label map in code |
+
+### 🔴 Two new licence-file SHAPES, both invisible to the condition-count gate
+
+* **Package-metadata declaration** — `datasets/europe-business-ai-use` declares **CC-BY-4.0 in
+  `datapackage.json`**, has **no LICENSE file at any spelling**, and shows badge `null`. **Sixteen
+  spellings find nothing and the repo is properly licensed.** `162-R1` — now fixed in the instrument.
+* **Code / payload split** — `ASRIDK/eurodata`'s `LICENSE` ends *"the software above is MIT-licensed.
+  The statistical data … comes from Eurostat and the World Bank under **CC BY 4.0 (attribution
+  required)**"*. **Two licences, one file, different objects.** What a studio ships from a data repo is
+  usually not the code — it is a number in a client's deck, and the number carries the duty.
+
+### Re-verified platforms, and a fifth consecutive confirmation
+
+A roundup named **Nebula** and **OpenBroadcaster** as open source MAM and **stated no licence for
+either**. Read: `nebulabroadcast/nebula` **GPL-3.0** (35,141 B), `openbroadcaster/obplayer`
+**AGPL-3.0** (34,521 B, file named **`COPYING`**), `mediacms-io/mediacms` **AGPL-3.0** (33,902 B).
+📌 **Five passes, every M&E system of record copyleft, zero exceptions.** 🔴 **And there is no Odoo for
+broadcast** — a probe for permissive open source combining ERP + CRM + MAM returned nothing
+(`162-G5`).
+
+**Controls, all confirmed:** `curl -sI` returns identical `200` for `contentauth/c2pa-rs` **and** for
+an invented repo (`162-P5`, **18th**) while `git ls-remote` discriminates correctly on the same pair;
+eur-lex `connect_rejected` HTTP 403 (`162-P6`, **54th**); `gh api repos/.../contents` refused a repo
+`raw` serves (`162-P7`, **11th**).
+
 ## 2026-12-26 (pass 161) — 🥇🥇🥇 **the infrastructure finding: `raw.githubusercontent.com` answers 200 and turns a 1-hour census into 17 seconds, the licence BADGE was reachable all along through the search endpoint, and nine of eleven defects this pass "discovered" were sitting in it**
 
 * 🥇🥇🥇 **`raw.githubusercontent.com` is SERVED (HTTP 200).** No pass had probed it. Passes 131–160

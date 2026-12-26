@@ -21333,3 +21333,235 @@ written license to commercialize BaoCut itself or its code."* GitHub's badge: **
    byte-identical and this KB carries both as separate rows**), a secondary roundup's stars or
    licence (**unusable a SIXTEENTH time: a roundup this pass called `OpenMontage` "26.5k★, MIT"
    when it is AGPL-3.0 with 91,131★ under both owner spellings**).
+
+## Trend 702 (`#549`) — 🥇🥇🥇 **This KB published a figure from a Eurostat table that had been archived eleven days earlier, and only a mirror could show it**
+
+Pass 161 published **62.52 %** (information and communication) and **19.95 %** (EU-wide) and
+attributed both to Eurostat dataset **`isoc_eb_ai`**. Measured this pass from mirrors read over
+`raw.githubusercontent.com`:
+
+* **`isoc_eb_ai` carries exactly ONE value on its `nace_r2` dimension** — `C10-S951_X_K`, "all
+  activities except agriculture, mining and financial". Verified across **three independent SDMX
+  extracts**. There is no sector breakdown in it at all. The 62.52 % came from a **different table**,
+  `isoc_eb_ain2` (*"Artificial intelligence by NACE Rev. 2 activity"*, 50 × 63 × 6 × 36).
+* **Both tables were ARCHIVED on 2026-12-15**, with data up to 2025, per Eurostat's explanatory note
+  `Info_note_ISOC_ENT_20261215.pdf` as recorded in the provenance file of
+  `datasets/europe-business-ai-use` (retrieved 2026-12-23).
+* The EU-wide figure **reconciles to the digit**: `EU27_2020 / GE10 / 2025 = 19.95` in the archived
+  extract. The replacement table gives **19.9** — it rounds to one decimal.
+
+📌 **The number was right, the dataset code beside it was wrong, and the table was dead.** A citation
+carries three claims — the value, the source, and the source's currency — and this KB checked the
+first. `162-R2`.
+
+## Trend 703 (`#550`) — 🥇🥇🥇 **Media got its own adoption number because a statistical classification was revised, not because anyone decided to measure media**
+
+Under **NACE Rev. 2**, section J was *"Information and communication"* — publishing, film and
+broadcasting bundled with telecommunications and software. That bundle is why this KB marked the
+Eurostat figure 🟡 *not media-specific* and called it *"unusable at the J58–J60 granularity that media
+actually needs."*
+
+Under **NACE Rev. 2.1**, for the 2026 reference year, the bundle is **split**. Telecommunications and
+software moved out of J into **K**, and the financial section moved from K to **L** (which is why the
+new extracts read `_X_L` where the old read `_X_K`). Section J now reads, verbatim from the published
+file: **"Publishing (including software), film, TV and radio."**
+
+| Rev. 2.1 | label | EU 2026 |
+|---|---|---|
+| **`J`** | **Publishing (including software), film, TV and radio** | **70.7 %** |
+| `K61` | Telecoms | 57.6 % |
+| `K62_K63` | Software, IT services and hosting | 80.3 % |
+| `C10-T951_X_L` | all industries covered | **32.5 %** |
+
+**Media runs 2.18× the all-industry rate.** 📌 **The gap this KB called permanent was closed by a
+classification revision — an event with no policy content and no press release.** The lesson for the
+catalogue is uncomfortable: **a measurement gap can close because of an administrative act nobody in
+the industry announces, which means a gap must be re-tested on a schedule, not when someone has a
+reason to.** Third consecutive pass in which a published gap turned out to be a claim about the query.
+
+## Trend 704 (`#551`) — 🥇🥇 **All four regions can now measure AI adoption; only one can measure MEDIA; and three of four bundle media with telecom**
+
+| region | primary publisher | kind | media granularity | latest |
+|---|---|---|---|---|
+| **EMEA** | Eurostat | statistical office | ✅ **CLEAN** — Rev. 2.1 §J is media-only | **70.7 %** (2026) |
+| **North America** | US Census **BTOS** | statistical office | 🟡 **BUNDLED** — NAICS 51 holds telecom + software | **48.7 %** (2026-12-13) |
+| **APAC** | **ABS** | statistical office | 🟡 **BUNDLED** — ANZSIC Div J = "Information, media and telecommunications" | 38 % (2024–25, **secondary**) |
+| **LATAM** | **Cetic.br / NIC.br** | multistakeholder (CGI.br) | 🔴 **NONE surfaced** | 17 % (2025, pub. 2026-06-15) |
+
+`160-G2` (six passes) and `161-G2` (one pass) are **both CLOSED**, and `161-G2` closes by **reversal** —
+it claimed North America was the only region with no primary measurement, and North America's is the
+**most frequent on Earth** (biweekly, 13-day lag, 28 readings).
+
+📌 **The ratios travel and the levels do not.** Media-or-information over all-sector: **EMEA 2.18×,
+North America 1.97×** — close. The levels are 70.7 % and 48.7 % — not comparable at all, because one
+counts software publishers and the other does not. **A cross-region deck should carry the multiple,
+not the percentage.** `Pattern 476`.
+
+## Trend 705 (`#552`) — 🔴 **The reverse-direction defect rate is a THIRD of the forward one, and the reason inverts the prediction that went looking for it**
+
+`162-P2` sealed the claim that the rate of **wrongly restrictive** labels would **exceed** pass 161's
+0.80 %, because a wrong restrictive label attracts no scrutiny while a wrong permissive one eventually
+fails a client's counsel. **Measured over 1,270 published non-permissive rows, 1,244 badges retrieved,
+every disagreement adjudicated by reading the file:**
+
+| direction | population | genuine defects | rate |
+|---|---|---|---|
+| MIT (pass 161, byte-read) | 1,374 | 11 | **0.801 %** |
+| **non-permissive (this pass)** | **1,244** | **3** | **0.241 %** |
+
+🔴 **`162-P2` is REFUTED, and the mechanism is the finding.** **636 of the 1,270 non-permissive rows
+(50.1 %) are `NOASSERTION` or no-licence** — that is, the KB's restrictive side is dominated by rows
+that assert *nothing*. **An unfalsifiable label cannot be wrong.** The reverse direction has fewer
+defects not because it is more careful but because **it makes fewer claims.** 📌 **A low error rate
+over a population of non-assertions is not a quality signal; it is a coverage deficit wearing one.**
+
+✅ **`162-P2a` is a HIT, and it localises the damage.** Within the non-permissive population the
+`UNKNOWN` stratum carries **3 of 483 = 0.621 %** and the `RESTRICTIVE` stratum **1 of 787 = 0.127 %** —
+**the unknown label is 4.9× more often wrong than the restrictive one**, exactly as sealed, because
+`NOASSERTION` is a host-metadata artefact rather than a reading of a file.
+
+## Trend 706 (`#553`) — 🥇🥇 **Two of the three reverse defects, and the only "fifth licence state" this KB ever named, are a claim made under a six-spelling probe and never re-tested when the probe grew to sixteen**
+
+The three adjudicated reverse-direction defects, each confirmed by reading the file:
+
+| repo | ★ | KB published | file actually present | verdict |
+|---|---|---|---|---|
+| [`AddictedCS/soundfingerprinting`](https://github.com/AddictedCS/soundfingerprinting) | **1,046** | ⚠️ *"BADGE-ONLY MIT — no licence file"* (`T96-9`) | **`license.txt`, 1,054 B, MIT** | 🔴 the file was always there |
+| [`GridSpace/grid-apps`](https://github.com/GridSpace/grid-apps) | **973** | 🔴 *"NO LICENCE FILE at any of six spellings — MIT asserted only in `package.json`"*, published as **"a FIFTH licence state"** | **`license.md`, 1,075 B, MIT** | 🔴 **the taxonomy was built on a missing-file artefact** |
+| [`ColinGPT9/clips-studio`](https://github.com/ColinGPT9/clips-studio) | **932** | **AGPL-3.0**, with the note *"AGPL reaches a hosted clipping service"* | **`LICENSE`, 11,358 B, canonical Apache-2.0** | 🔴 plain wrong label |
+
+The first two repos expose **only a lowercase filename**, and the KB's cell for `grid-apps` says in
+its own words *"any of six spellings"*. Pass 161's probe tries **sixteen**, including the lowercase
+forms. 📌 **The claims were true when they were made, under a weaker instrument, and nothing re-tested
+them when the instrument improved.** `162-R6` — **an instrument upgrade does not propagate to the
+conclusions drawn with the old one; append-only files make that permanent unless a pass goes back.**
+
+🔴 **`clips-studio` is the expensive one.** It is not a probe artefact: `LICENSE` is present in the
+*first* spelling tried and is **canonical Apache-2.0 at 11,358 bytes**. This KB told readers a
+★932 clipping tool was AGPL and would reach their hosted service. **It would not.** A studio that
+believed the row skipped a usable Apache-2.0 starting point, and nobody would ever have complained,
+because the cost of a wrong restrictive label is a thing that silently does not happen.
+
+## Trend 707 (`#554`) — 🥇🥇🥇 **The badge arm is NOT a cheaper census: its dominant error is DUAL LICENSING, which a badge structurally cannot express, and it missed the largest-star defect in this catalogue**
+
+`162-P3` sealed that a badge-vs-cell comparison over the whole catalogue would find **more** defective
+rows than pass 161's byte-reading census, for a fraction of the work — and that the byte census should
+therefore be demoted to the `NOASSERTION` bucket only. **Measured over 1,379 published-MIT rows,
+1,356 badges retrieved, every lead adjudicated by reading:**
+
+| | count |
+|---|---|
+| leads raised by the badge | **27** (8 restrictive-badged + 19 other-permissive) |
+| **genuine defects after reading** | **7** |
+| **false leads** | **20 — 74 %** |
+| pass 161 byte-reading census | **11** genuine defects |
+
+🔴 **`162-P3` is REFUTED, and the recommendation it carried inverts.** **17 of the 20 false leads are
+DUAL-LICENSED rows where this KB is RIGHT and the badge is wrong** — `storytold/artcraft` (★44,322),
+`google/or-tools`, `image-rs/image`, `linebender/resvg`, the whole `contentauth` C2PA family — all
+published here as *"MIT OR Apache-2.0"*, all reported by the badge as `Apache-2.0` alone, **because
+a single SPDX field cannot hold a disjunction.** Two more false leads were my own instrument's
+(below). **The byte-reading census is not demoted; the badge is confirmed as a lead generator with a
+3-in-4 miss rate.**
+
+🥇 **And the decisive evidence is an absence.** [`ahujasid/blender-mcp`](https://github.com/ahujasid/blender-mcp)
+— **★41,470** — is **ABSENT from the badge census results entirely**, one of **23 of 1,356** that the
+search endpoint did not return, alongside `11ty/eleventy`, `adefossez/demucs` and `RVC-Boss/GPT-SoVITS`,
+which are beyond question alive. **The badge arm did not merely mis-rank the biggest defect in this
+catalogue; it could not see it.** `162-P10` HIT: the `158-R1` ambiguity recurred, **no row was written
+from an absence**, and the defect was found only by following pass 161's note that `blender-mcp` and
+`mcp-for-blender` are byte-identical.
+
+## Trend 708 (`#555`) — 🥇🥇🥇 **A licence file can be canonical in text and dead in time, and the condition-count gate cannot see a version boundary**
+
+[`ahujasid/mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender) and
+[`ahujasid/blender-mcp`](https://github.com/ahujasid/blender-mcp) — **★41,470 each, byte-identical,
+carried as two rows** — are published in this KB as **`MIT`**. Read this pass, both carry **two**
+licence files:
+
+* `LICENSE` — **35,149 B, GNU General Public License v3**
+* `LICENSE-MIT` — **1,410 B**, and its first sentence is the whole story:
+
+> *"MCP for Blender was released under the MIT License below **up to and including version 2.3.4
+> (commit 6105436)**. Those versions, and contributions made under them, remain available under it.
+> **From version 2.4.0 on, MCP for Blender is licensed under the GNU General Public License, version 3
+> or (at your option) any later version: see LICENSE.**"*
+
+**The MIT grant is real, and it is pinned to a commit in the past. Current HEAD is GPL-3.0.** This KB
+tells a studio that a 41-thousand-star Blender agent is MIT. **Embedding today's HEAD on that row
+takes GPL-3.0 into a product.**
+
+🔴 **And the instrument cannot catch it.** Strip the preamble and the remaining text is canonical MIT:
+grant verb present, **exactly one condition** between the grant and the warranty disclaimer. **Pass
+161's condition-count gate scores this file `CANONICAL_MIT` and passes it clean**, because the extra
+~350 bytes are not an added *condition* — they are a **version boundary**. 📌 `162-R5` — **the gate
+asks "what does this licence permit?" and the question that mattered was "to which commits?"** A
+licence has a **temporal scope** and nothing in this KB's licence law has ever modelled one. Pass 161
+closed by prescribing the grant verb as the discriminant and the condition count as the gate; **both
+are satisfied by a file that is no longer operative.** Fourth consecutive pass in which the
+instrument the previous pass prescribed breaks in the hand.
+
+## Nominations for pass 163 (media reads its own first)
+
+1. 🥇🥇🥇 **GO AT THE REPLACEMENT TABLES AND BUILD THE §J SERIES AS A COMMITTED ARTEFACT.** This pass
+   read `isoc_e_aits` / `isoc_e_aitn` / `isoc_e_aips` **only through one curated mirror**
+   (`datasets/europe-business-ai-use`, CC-BY-4.0) and never touched Eurostat. The mirror's own
+   provenance file gives the **exact SDMX-2.1 request URLs and a sha256 per file**.
+   **Prediction to seal: at least one of the three replacement dataset codes is reachable over `raw`
+   in a SECOND, independent repository, and the §J 2026 value reproduces at 70.7 %.** Falsifier: only
+   one mirror exists, which makes the whole EMEA headline single-sourced and it must be labelled so
+   in `intel/market.md`. **Also verify the sha256s — this KB has never once checked a published
+   digest it was handed.**
+2. 🥇🥇 **RE-TEST EVERY "NO LICENCE FILE" CLAIM IN THE CATALOGUE AGAINST THE SIXTEEN-SPELLING PROBE.**
+   `162-R6` is not a three-row problem. The reverse census surfaced **483 `UNKNOWN` rows**, and the
+   two defects inside it were claims made under a **six-spelling** probe that nobody re-ran when the
+   probe grew. **Prediction to seal: re-probing all 483 `UNKNOWN` rows at 20 spellings finds licence
+   files for MORE than 10 of them** — i.e. the `UNKNOWN` stratum's 0.621 % measured here is a floor set
+   by the badge's reach, not a rate. Falsifier: ≤ 10. Cheap: it is one `raw` sweep, 17 seconds per
+   1,374 rows by pass 161's own measurement.
+3. 🥇 **MODEL LICENCE TIME.** `162-R5` found a canonical MIT file pinned to commit `6105436` with
+   GPL-3.0 from v2.4.0. No field in this KB records **which commits a grant covers**.
+   **Prediction to seal: a sweep for version-scoped or date-scoped language (`up to and including
+   version`, `from version`, `as of`, `prior to`) across the licence files of the 1,230 MIT-badged
+   rows finds at least 3 more repos whose MIT grant is historical.** Falsifier: fewer than 3, which
+   makes `blender-mcp` a curiosity rather than a class — **and pass 161 learned that lesson in the
+   other direction when AVideo turned out to be a class.**
+4. 🔴 **DECLINED AND NOT RE-NOMINATED, an ELEVENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds seven named projects whose licence this KB
+   publishes wrongly — including two ★41,470 rows that would put GPL-3.0 into a product — and a
+   correction to a Eurostat citation.** No maintainer was contacted, no issue filed, nothing reported
+   to Eurostat, the Census Bureau, ACMA, ABS or Cetic.br. **Left for a human.**
+5. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a licence file read for its terms but
+   not its TIME** (`162-R5` — canonical MIT, one condition, grant verb present, **and superseded at
+   v2.4.0**; the gate pass 161 prescribed passes it clean); 🥇🥇 **a single SPDX badge as a licence
+   identity where DUAL licensing is common** (`162-R7` — **74 % of this pass's badge leads were false
+   and 17 of 20 were disjunctions a badge cannot hold**); 🥇🥇 **a claim re-published unchanged after
+   the instrument that produced it was improved** (`162-R6` — *"no licence file at any of six
+   spellings"* became a published **"fifth licence state"**; the file is `license.md`);
+   🥇 **a dataset code cited without its CURRENCY** (`162-R2` — `isoc_eb_ai` was archived 2026-12-15,
+   eleven days before this KB quoted it, and it never held the sector dimension attributed to it);
+   🥇 **a quoted-phrase search hit as an attribution match** (`162-R3` — two of three "ACMA" hits are a
+   bibliography entry for a different paper); 🥇 **a language as a proxy for a region** (`162-R4` — a
+   Spanish-language probe for LATAM statistics returns **SPAIN**, which is EMEA; the Portuguese channel
+   outperformed it); 🥇 **an unquoted multi-word query as a measurement** (an ABS probe returned
+   **781,312** hits and measured nothing); 🥇 **a licence-cell finder that reads the TITLE cell**
+   (this pass's own extractor scored `kennethleungty/English-Premier-League-VAR-Analysis` restrictive
+   because **"English Premier League" contains "EPL"**, and `ganelson/inform` because Artistic-2.0 was
+   in a restrictive list it does not belong in — **`161-R5`/D4 reproduced twice in a successor
+   instrument that was written to avoid it**); plus all carried: an instrument's output written before
+   the instrument is run (`161-R6`), a refusal from one endpoint as evidence about another
+   (`161-R2`), a licence claim from a table LINE rather than its CELL (`161-R5`), a marker matched
+   anywhere in a licence file, an English-only grant-verb matcher, a comment-prefixed licence read
+   with plain whitespace normalisation, a stars-ordered shortlist as a sampling frame (`Trend 693`), a
+   successful `git ls-remote` as evidence of PUSH access (`P72`), the MIT grant verb alone as identity
+   (`160-R1`), an emptiness published without its applicability classes (`160-R4`), a hardcoded column
+   index (`160-R5`), a nomination's claim about what is on disk (`158-P0`), `curl -sI`'s 200 as
+   verification (`158-R2`, **18th**), a `search/repositories` absence or 422 as evidence of
+   non-existence (`158-R1`, **reproduced: 23 of 1,356 absent, including `11ty/eleventy` and
+   `adefossez/demucs`**), the FIRST licence file as identity when the second is DATED (`158-R3`,
+   **and `162-R5` is its temporal twin**), `gh api .../contents` as a retrieval channel (`157-R3`,
+   **eleventh**), `pdftotext` without `-layout` (`157-R6`), a licence byte count as an identity test
+   (`148-R3`), `git ls-remote` as proof of a current owner/name (`147-R3`), a secondary roundup's
+   stars or licence (**unusable a SEVENTEENTH time: a roundup this pass called `FlowiseAI/Flowise`
+   "51,000+ stars, MIT" when it is Apache-2.0 at ★55,621, and put `bytedance/deer-flow` at 75.2k
+   against ★86,797 measured**).

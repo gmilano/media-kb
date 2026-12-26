@@ -14920,3 +14920,54 @@ the only ecosystem with a convention this census does not know.**
 📌 **The playout and retrieval layer is copyleft; the agent layer is MIT.** That is the same split
 this file has recorded since pass 131, holding for a fourth consecutive pass: **in M&E the
 permissive open source is the pipeline and the glue, and the systems of record are GPL/AGPL.**
+
+## Pass 162 (2026-12-26) — **the statistical-data layer, which this KB has depended on for two passes without ever cataloguing it**
+
+Pass 161 published two regional adoption figures and could not read either primary source. This pass
+read both **from open source repositories**, which means the layer that mirrors and reshapes official
+statistics is now **load-bearing infrastructure for this KB's market intelligence** — and it had no
+rows in this file. It does now.
+
+### New foundational rows, verified this pass
+
+Licence by **reading the file**, with the spelling that produced it named, because two of the seven
+corrections in `agents/top.md` are stale no-licence claims (`162-R6`).
+
+| Repo | Licence (READ, bytes, file) | ★ | Push | Layer |
+|---|---|---|---|---|
+| [datasets/europe-business-ai-use](https://github.com/datasets/europe-business-ai-use) | **CC-BY-4.0** — declared in **`datapackage.json`** (30,549 B), **no LICENSE file at any spelling** | 0 | 2026-12-26 | 🥇🥇🥇 **The EMEA headline of pass 162.** `data/by-industry.csv`: 3,749 rows, 36 countries × 47 NACE codes × 5 years, incl. **Rev. 2.1 §J = media at 70.7 % (2026)**. Carries a provenance file with the **SDMX request URL and a sha256 per source file** |
+| [bomtall/chip-shop](https://github.com/bomtall/chip-shop) | **MIT** (1,064 B, `LICENSE`) | 0 | 2026-12-26 | **A data-quality harness, not a dataset.** Ships a genuine Eurostat extract **plus nine deliberately corrupted variants** — `a_column_named_another_way`, `a_download_cut_off_mid_row`, `a_value_written_as_a_colon`, `a_share_below_zero`, `a_new_version_of_the_dataflow`. 🥇 **A ready-made test fixture for any statistics ingest** |
+| [ASRIDK/eurodata](https://github.com/ASRIDK/eurodata) | **MIT for the code** (1,379 B, `LICENSE`) **+ CC-BY-4.0 for the data**, both in the same file | 2 | 2026-12-24 | Eurostat/World Bank fetch-and-curate pipeline with a source-citing event layer. Badge reads `NOASSERTION` |
+| [econvitals/econvitals-data](https://github.com/econvitals/econvitals-data) | 🔴 **NO LICENCE FILE at 20 spellings**, badge `null` | 5 | 2026-12-26 | 🥇🥇 **The North America headline of pass 162.** `lab/ai-monitor/use.json` carries the **US Census BTOS** AI-use series, national + **by sector**, 28 biweekly readings, as-of 2026-12-13. ⚠️ **Read it, do not vendor it** |
+| [hhtomaswt11/D3-AI_DataStory--SVDC](https://github.com/hhtomaswt11/D3-AI_DataStory--SVDC) | 🔴 **NO LICENCE FILE at 20 spellings**, badge `null` | 0 | 2026-06-23 | The full **dimension dictionary of `isoc_eb_ain2`** — 50 `nace_r2` categories × 63 indicators. **The only place this pass could read what `J58-J60` actually means** |
+| [kirilsvol/KV_MD](https://github.com/kirilsvol/KV_MD) | **MIT** (1,074 B, `LICENSE`) | 0 | 2025-10-24 | `src/eurostat_ai/datasets.py` — a small Eurostat AI-dataset accessor. Last push **14 months ago**; a reference, not a dependency |
+| [rainvare/ECA](https://github.com/rainvare/ECA) | **Apache-2.0** (11,325 B, `LICENSE`) | 0 | 2026-12-15 | Spanish-language Eurostat enterprise analysis; `tjepa/uso_empresas.py` carries the **J58-J60 / J61 label mapping** in code |
+
+### 🔴 The licence shape of this layer is a THIRD shape, and this KB had no field for it
+
+Pass 161 catalogued two licence-file shapes: canonical, and **canonical-plus-an-added-condition**
+(`161-P1`). This pass found two more, both in the data layer, and both invisible to the condition-count
+gate:
+
+| shape | example | why the gate misses it |
+|---|---|---|
+| **code / payload split** | `ASRIDK/eurodata` — *"the software above is MIT-licensed. The statistical data the pipeline fetches and redistributes comes from Eurostat and the World Bank under **CC BY 4.0 (attribution required)**"* | **Two licences, one file, different objects.** The gate reads one grant and reports one verdict. A studio vendoring the pipeline takes MIT; a studio shipping its **output** takes an attribution duty |
+| **package-metadata declaration** | `datasets/europe-business-ai-use` — **CC-BY-4.0 in `datapackage.json`**, badge `null`, **no LICENSE file at any spelling** | **The probe looks for files named like licences.** A Frictionless data package declares its licence in its manifest. `162-R1`: **16 spellings of LICENSE find nothing and the repo is properly licensed** |
+
+📌 **Both shapes matter more in the data layer than anywhere else in this file**, because what a studio
+ships from a dataset repo is usually not the code — it is a **number in a client's deck**, and the
+number carries the attribution duty even when the code is MIT. **`162-R1` is now fixed in the
+instrument**: `datapackage.json` and `package.json` were added to the probe and
+`datasets/europe-business-ai-use` resolves correctly.
+
+🔴 **Three of seven rows have no licence at all** — and two of those three are the repositories
+carrying **this pass's North America and APAC-adjacent evidence**. **This KB's market intelligence now
+rests partly on unlicensed mirrors.** They are safe to *read* (the underlying Eurostat and Census data
+are reusable with attribution and as a U.S. Government work respectively), and they are **not safe to
+vendor**. The distinction is stated here because the next pass's nomination 1 asks for exactly this
+data as a committed artefact, and the committed artefact must be built from the **primary request
+URLs in the provenance file**, not from the mirror's own files.
+
+📌 **The split this file has recorded since pass 131 holds for a fifth consecutive pass** — the agent
+layer is MIT, the systems of record are GPL/AGPL — **and the data layer is a third category: permissive
+or unlicensed code wrapped around payloads that are CC-BY.**

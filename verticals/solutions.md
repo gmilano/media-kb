@@ -8270,3 +8270,44 @@ A probe for `alchemy-studio/x` returned **HTTP 422 "the listed users and reposit
 searched either because the resources do not exist **or you do not have permission to view them**"**.
 That is the documented 422 ambiguity, verbatim from the API itself, and it is **not** evidence of
 non-existence. No row was written from it.
+
+## Pass 162 (2026-12-26) — **the statistics-ingest platform, and a fifth confirmation that the systems of record are copyleft**
+
+### The platforms, re-verified this pass by reading the file
+
+A roundup consulted this pass named **Nebula** and **OpenBroadcaster** as open source MAM/broadcast
+platforms and **stated no licence for either**, saying only *"check the repository directly"*. Done:
+
+| Platform | Repo | Licence (READ, bytes, file) | ★ | Push | Verdict for a studio |
+|---|---|---|---|---|---|
+| **Nebula** (MAM + playout) | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** (35,141 B, `LICENSE`) | 333 | 2026-12-18 | 🔴 Copyleft. **Deploy unmodified, sell the agent layer over its API** |
+| **OpenBroadcaster** (community radio/TV) | [openbroadcaster/obplayer](https://github.com/openbroadcaster/obplayer) | **AGPL-3.0** (34,521 B, **`COPYING`**) | 144 | 2026-09-23 | 🔴 AGPL, and the file is named `COPYING` — a spelling a 6-name probe misses |
+| **MediaCMS** | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** (33,902 B, `LICENSE.txt`) | 5,220 | 2026-12-24 | 🔴 AGPL — unchanged from earlier passes, re-confirmed |
+
+📌 **Fifth consecutive pass: every vertical system of record in M&E is GPL or AGPL.** Three platforms,
+three copyleft licences, zero exceptions. **This is not a sampling artefact any more; it is the shape
+of the layer**, and `Pattern 471`'s engagement form — deploy unmodified, bill the permissive agent
+layer over the API — holds without amendment.
+
+### 🆕 The platform layer this pass actually needed, and it is permissive
+
+The plane of this pass was **official statistics**, and it has a vertical platform of its own that
+belongs in this file beside Odoo and OpenMRS:
+
+| Platform | Repo | Licence (READ) | ★ | What it is | Why it is here |
+|---|---|---|---|---|---|
+| **Frictionless Data** | [frictionlessdata/frictionless-py](https://github.com/frictionlessdata/frictionless-py) | **MIT** (1,096 B, `LICENSE.md`) | 867 | Data-package spec + validator: `datapackage.json`, schema inference, constraint checking | 🥇 **The spec that `datasets/europe-business-ai-use` ships against** — and the reason `162-R1` exists, because it puts the licence in the **manifest** rather than a `LICENSE` file |
+
+🥇 **This is the one layer in M&E where the system of record is MIT and the payload is the copyleft-ish
+part** — exactly inverted from the broadcast layer above. A Frictionless data package is MIT tooling
+around a **CC-BY** payload. **The obligation attaches to the number, not the code**, which is the
+opposite of everything else in this file, and a studio that applies the Nebula engagement shape here
+will get the licence analysis exactly backwards.
+
+### 🔴 What is NOT in this layer, stated as a gap
+
+A probe for an open source, permissively licensed platform combining **ERP, CRM and MAM** for media
+returned **nothing**. The general-purpose CRMs that surfaced — **YetiForce**, **Krayin** — are not
+media-specific and neither result carried a licence. 📌 **There is no Odoo for broadcast.** The
+integration is the engagement: a copyleft MAM deployed unmodified, a permissive agent layer, and a
+general-purpose ERP that knows nothing about rights windows. `162-G5`.

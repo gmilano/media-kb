@@ -12542,7 +12542,7 @@ tooling STRIPPING the C2PA manifest outright.** `Pattern 404`.
 | c2pa-detect | [lakbychance/c2pa-detect](https://github.com/lakbychance/c2pa-detect) | MIT | 1,067 | 1 | 2025-12-23 | Detection only. Holder string is the repo name. |
 | credentio-local-checker | [vbel254/credentio-local-checker](https://github.com/vbel254/credentio-local-checker) | MIT | 1,093 | 1 | 2026-08-16 | Local, offline checker — the posture `Pattern 392` step 6 needs. |
 | c2pa-web | [AdrianCeja/c2pa-web](https://github.com/AdrianCeja/c2pa-web) | MIT | 1,068 | 1 | 2026-08-19 | Browser-side reader. |
-| c2pa-viewer | [thecont1/c2pa-viewer](https://github.com/thecont1/c2pa-viewer) | Apache-2.0 | 4,327 | 1 | 2026-12-21 | Viewer. 🔴 **4,327 B is not canonical Apache-2.0 (11,357–11,358 B); the appendix is missing.** |
+| c2pa-viewer | [thecont1/c2pa-viewer](https://github.com/thecont1/c2pa-viewer) | 🕐 **BUSL-1.1** — *Business Source License 1.1*, **NOT open source** | 4,327 | 1 | 2026-12-21 | Viewer. 🔴 **REPAIRED pass 166 — this cell read `Apache-2.0`.** The file is **Business Source License 1.1** (Licensor Mahesh Shantaram); *Additional Use Grant* permits production use **except** offering a competing hosted C2PA verification service; *Change Date* the **fourth anniversary of each version's first publication**; *Change License* **Apache-2.0**. 🥇 **The old cell was the CHANGE LICENCE — the grant this repo BECOMES, published as the grant it IS.** The 4,327 B anomaly was detected correctly in pass 142 and explained by the wrong mechanism (`166-R2`). |
 
 ### Tier 3 — read, and NOT to be built on
 
@@ -14158,3 +14158,59 @@ here against nine licences read this pass, holder string counted from the file:
 formula only says *"an unmodified MIT template with a holder of length n"*. What it gives is the
 **cheapest possible integrity check in this KB**: a licence that calls itself MIT and whose byte count
 does **not** equal `1,057 + len(holder)` **has been modified**, and must be read. `165-R11`.
+
+
+## Pass 166 (2026-12-26) — 🥇🥇🥇 the DUBBING & SUBTITLING plane: **`165-G1` is REFUTED outright — the plane pass 165 measured as ZERO permissive agents holds 104 permissive repos above 100★, and the zero was made by the probe**
+
+Pass 165 ran two probes for dubbing/subtitling agents, got **zero permissive results at its star
+floor**, and recorded `165-G1`: *"the regulated layer has no permissive code"*. Nomination 4 asked
+for that zero to be filled **or proved real**, predicting the gap would turn out to be a **licence**
+gap — a healthy population, fewer than a third permissive.
+
+**Both halves are wrong, and the probe is the reason.** Dropping the licence qualifier and lowering
+the star floor to 10:
+
+| probe | repos | permissive | share |
+|---|---|---|---|
+| `dubbing stars:>=10` | **267** | **141** | **52.8 %** |
+| `subtitling stars:>=10` | **806** (300 retrieved) | **144 / 300** | **48.0 %** |
+| de-duplicated, **≥ 100★, permissive, licence read where published** | — | **104** | — |
+
+📌 **`166-R10` — a zero returned by a probe carrying TWO qualifiers cannot say which qualifier
+produced it.** Pass 165's probe carried a star floor *and* a licence filter. The population was
+never thin and was never mostly copyleft: it is **~50 % permissive at a floor of 10**, which is the
+single healthiest licence ratio this KB has measured in any M&E plane.
+
+### The plane, verified — licence read from the FILE, never the badge
+
+Every row below: existence via `search/repositories`, licence by reading the licence file at
+`raw.../HEAD/<spelling>` and measuring the **saved file** (`164-R6`), family by **earliest title**
+(`165-R1`). A 404 control for an invented repo ran **in the same batch** and returned 404.
+
+| Agent | Repo | Licence (file, bytes) | Stars | Last push | What it does |
+|---|---|---|---|---|---|
+| VideoLingo | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | **Apache-2.0** — `LICENSE` **11,357 B**, canonical | **19,832** | 2026-12-26 | Subtitle cut, translate, align **and dub**; the largest permissive project on the plane |
+| Subtitle Edit | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | **MIT** — `LICENSE` **1,071 B** = 1,057 + `Nikolaj Olsson` (14) | **15,466** | 2026-12-26 | The desktop subtitle editor; the plane's reference implementation for 200+ formats |
+| OpenCreator *(formerly KrillinAI)* | [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | **Apache-2.0** — `LICENSE` **11,358 B**, canonical | **15,191** | 2026-12-25 | Video translation **and dubbing**, 120+ languages |
+| openshorts | [mutonby/openshorts](https://github.com/mutonby/openshorts) | **MIT** — `LICENSE` **1,067 B** = 1,057 + `OpenShorts` (10) | **10,855** | 2026-12-26 | Long-form → vertical short-form clipper with burned subtitles |
+| FunClip | [modelscope/FunClip](https://github.com/modelscope/FunClip) | **MIT** — `LICENSE` **1,064 B** = 1,057 + `Alibaba` (7) | **6,735** | 2026-12-21 | FunASR-based transcription + subtitle generation + LLM clipping |
+| SmartSub | [buxuku/SmartSub](https://github.com/buxuku/SmartSub) | **MIT** — `LICENSE` **1,070 B** = 1,057 + `Lin Xiaodong` (13) | **6,438** | 2026-12-23 | Desktop: video→subtitle, subtitle translation, **AI dubbing and voice cloning**, burn-in |
+| YouDub-Desktop | [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | **Apache-2.0** — `LICENSE` **11,358 B**, canonical | **6,046** | 2026-12-23 | Video localisation and dubbing for YouTube/Bilibili |
+| auto-subs | [tmoroney/auto-subs](https://github.com/tmoroney/auto-subs) | **MIT** — `LICENSE` **1,068 B** = 1,057 + `Tom Moroney` (11) | **4,717** | 2026-12-13 | 🥇 **On-device** subtitle generation wired directly into **DaVinci Resolve** — the only NLE-native row |
+| Linly-Dubbing | [Kedreamix/Linly-Dubbing](https://github.com/Kedreamix/Linly-Dubbing) | **Apache-2.0** — `LICENSE` **11,357 B**, canonical | **3,399** | 🔴 **2025-03-05** | Multilingual AI dubbing/translation — **21 months without a push; do not start here** |
+| SoniTranslate | [R3gm/SoniTranslate](https://github.com/R3gm/SoniTranslate) | **Apache-2.0** — `LICENSE` **11,357 B**, canonical | **1,442** | 2026-12-25 | Synchronised video translation and dubbing |
+| libass | [libass/libass](https://github.com/libass/libass) | **ISC** — `COPYING` **755 B** | **1,232** | 2026-12-25 | 🥇 The ASS/SSA subtitle **renderer** every player links; the substrate under the whole plane |
+| Pandrator | [lukaszliniewicz/Pandrator](https://github.com/lukaszliniewicz/Pandrator) | **MIT** — `LICENSE` **1,095 B** | **667** | 2026-12-26 | PDF/EPUB→audiobook, subtitles→dubbed video |
+
+**`166-R7` — the MIT byte formula needs a YEAR-SPAN term.** `MIT = 1,057 B + len(holder)` held
+predictively for five of the six MIT rows above. **Pandrator is 1,095 B where the formula predicts
+1,090.** Its copyright reads `Copyright (c) 2024-2026 Lukasz Liniewicz and contributors`: a **year
+RANGE** instead of a single year adds exactly **5 B**. The formula is
+`1,057 + len(holder) + (5 if the year is a range)`. It remains a **triage, not an identity test**
+(`148-R3`) — `All-Hands-AI/OpenHands` is 1,096 B against a predicted 1,079 because it titles itself
+*"The MIT License (MIT)"* and spells the copyright with `©` rather than `(c)`.
+
+**Where this plane does NOT reach.** The permissive population is in **translation, transcription and
+clip assembly**. None of the twelve implements the thing four regions now regulate: a **signed,
+tamper-evident disclosure** that the voice in the dub is synthetic. 🔴 **`166-G1` stands where
+`165-G1` fell** — the code exists, and it is not the code the duty asks for.

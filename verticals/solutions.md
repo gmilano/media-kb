@@ -8432,3 +8432,43 @@ editor at its level is GPL or proprietary.
 **All three are cases where the badge does not answer and only reading the file does** — two
 `NOASSERTION`s and one where the badge is right but the star count invites a studio to skip the check.
 `164-R7` and `161`'s finding that the expensive arm earns its keep exactly where the badge abstains.
+
+
+## Pass 166 (2026-12-26) — the LOCALISATION platform layer: **the one M&E task a regulator has outlawed automating is the task with the healthiest permissive code**
+
+The platform tier of this plane splits cleanly in two, and the split is by **licence model**, not by
+capability.
+
+| Platform | Repo | Licence (file, read 2026-12-26) | Stars | Last push | Shape |
+|---|---|---|---|---|---|
+| **Subtitle Edit** | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | **MIT** — `LICENSE` **1,071 B** | **15,466** | 2026-12-26 | 🥇 **The one genuinely permissive PLATFORM on this plane.** Desktop subtitle authoring, 200+ formats, OCR, waveform sync. Customisable and redistributable without conditions |
+| **AYON** (server + web) | [ynput/ayon-backend](https://github.com/ynput/ayon-backend) · [ynput/ayon-frontend](https://github.com/ynput/ayon-frontend) | ⚠️ **FSL-1.1-ALv2** — **3,744 B** each; *Competing Use* barred, converts to **Apache-2.0** on the schedule in the file | 40 / 31 | 2026-11-25 | Production-tracking platform. **Source-available today**, permissive later. Deploy it; do not resell it as a service |
+| **Texterify** | [txty-io/texterify](https://github.com/txty-io/texterify) | ⚠️ **BUSL-1.1** — **4,044 B**, *Additional Use Grant: **None*** | 203 | — | Localisation-string management. **The strictest grant in this table**: no additional use at all before the Change Date |
+| **VideoLingo** | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | **Apache-2.0** — **11,357 B** canonical | **19,832** | 2026-12-26 | Not a platform but the most complete **pipeline** — cut, translate, align, dub. The practical base layer |
+
+📌 **This is the first M&E plane in this KB whose platform tier is NOT uniformly copyleft.** Pass 165
+measured the self-hosted media platforms at **four of four copyleft, three of four AGPL-3.0**, and
+concluded there is *"no Odoo of media"*. On the localisation plane that conclusion does not hold:
+**Subtitle Edit is MIT and is the reference implementation.** The constraint here is not copyleft —
+it is **time-conversion** (`FSL`, `BUSL`), which is a *commercial* constraint on **reselling**, not a
+*technical* constraint on **linking**. **For a client that deploys rather than resells, AYON is
+usable today; for a client building a hosted localisation service, it is not.** That distinction has
+to be made per engagement and cannot be read off an SPDX badge — all three non-MIT rows above carry
+a badge of `NOASSERTION` or nothing at all.
+
+🥇🥇🥇 **The regulatory inversion, and it is the headline of this plane.** **Mexico's Federal Law on
+Cinema and the Audiovisual** (published **2026-05-22**) carries an **Article 29 barring AI-generated
+dubbing** of foreign films and audiovisual works translated into Spanish or Mexico's national
+languages, and the May 2026 Federal Labour Law reform extends protection explicitly to **dubbing
+actors, voice-over artists and narrators**. **So the single M&E task with the healthiest permissive
+open-source population this KB has measured — ~50 % permissive at a star floor of 10, 104 permissive
+repos above 100★ — is the one task a LATAM regulator has moved to prohibit outright for an entire
+content category.** Capability and permission are not only misaligned on this plane; they are
+**inverted**. Elsewhere in M&E the duty exists and the permissive code does not (`165-G1` as pass 165
+read it). Here the code exists in abundance and the **permission** does not.
+
+**Engagement consequence.** For a Mexican theatrical or VOD release, the deliverable built on this
+stack is **not** an AI dubbing pipeline. It is (a) **subtitling**, which Article 29 does not reach,
+and (b) a **provenance record proving the dub was human-performed** — which is a rights-ledger
+artefact, not a frame property (`Pattern 485`, LATAM limb). The same repos serve both; the output
+that may legally ship is different.

@@ -9,6 +9,58 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 166) — 🥇🥇🥇 **the nomination was wrong about this KB: 9 of 10 time-converting licences were already catalogued correctly, and the 10th was invisible to every gate because it was wrong CONSISTENTLY**
+
+**`166-P1` HIT, `166-P2` REFUTED, and the refutation is the finding.** Nomination 1 made the
+licence-TIME census mandatory on the strength of one repo (`charmbracelet/crush`, `FSL-1.1-MIT`,
+29,872★, badge `NOASSERTION`) and predicted that **more than half** of the family would be published
+by this KB as unqualified permissive or bare `NOASSERTION`.
+
+Swept: **all 4,135** distinct slugs × 8 licence-file spellings at `raw.../HEAD/` → **3,498 licence
+files**. Token set: `FSL-1.1-MIT`, `FSL-1.1-ALv2`, `BUSL-1.1`, `Business Source License`,
+`Functional Source License`, `Change Date`, `Change License`, `Additional Use Grant`.
+
+| repo | family (file, bytes) | how this KB publishes it | verdict |
+|---|---|---|---|
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | **FSL-1.1-MIT** 5,318 B | 🕐 FSL-1.1-MIT, *MIT Future License*, in **all four** of its rows | ✅ correct |
+| [ynput/ayon-backend](https://github.com/ynput/ayon-backend) | **FSL-1.1-ALv2** 3,744 B | ⚠️ FSL-1.1-ALv2, *"source-available, not open source"* | ✅ correct |
+| [ynput/ayon-frontend](https://github.com/ynput/ayon-frontend) | **FSL-1.1-ALv2** 3,744 B | ⚠️ FSL-1.1-ALv2, same cell | ✅ correct |
+| [seldonio/alibi-detect](https://github.com/SeldonIO/alibi-detect) | **BUSL-1.1** 4,434 B | BSL 1.1 **with Licensor, Additional Use Grant, Change Date and Change License spelled out** | ✅ correct |
+| [lettidude/LiveActionAOV](https://github.com/lettidude/LiveActionAOV) | **BUSL-1.1** 6,014 B | ⛔ *"BSL 1.1 — not open source"* | ✅ correct |
+| [txty-io/texterify](https://github.com/txty-io/texterify) | **BUSL-1.1** 4,044 B | ⚠️ BSL 1.1, *Additional Use Grant: **None*** | ✅ correct |
+| [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) | **BUSL-1.1** 3,851 B | ⛔ *"NOT OPEN SOURCE… 3,851 B"* | ✅ correct |
+| [hashicorp/vault](https://github.com/hashicorp/vault) | **BUSL-1.1** 4,942 B | **BUSL-1.1**, *"not open source"* | ✅ correct |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | **BUSL-1.1** in a 468 B SPDX pointer | `MIT AND OpenLDAP AND BUSL-1.1` | ✅ correct (repaired passes 164–165) |
+| [thecont1/c2pa-viewer](https://github.com/thecont1/c2pa-viewer) | **BUSL-1.1** 4,327 B | 🔴 **`Apache-2.0`** | 🔴 **DEFECT — repaired this pass** |
+
+**1 of 10, not more than half.** The family was not a blind spot: nine rows carried the *Change Date*
+and *Additional Use Grant* parameters already. **`crush` was the exception pass 165 mistook for a
+rule, exactly as `mcp-for-blender` was the exception pass 164 mistook for a rule — a THIRD
+consecutive pass in which a nomination made mandatory on the strength of one repository found this
+KB substantially clean.**
+
+🥇🥇🥇 **`166-R3` — the one defect published the FUTURE licence as the PRESENT one.** `c2pa-viewer`'s
+*Change License* **is Apache-2.0**. The cell was not random: it was the grant this repo *becomes*,
+four years after each version ships, written where the grant it *is* belongs. That is precisely the
+failure nomination 1 made the gate extension mandatory to prevent, and it was sitting in
+`agents/top.md` the whole time.
+
+🥇🥇 **`166-R2` — a licence-BYTE anomaly was detected correctly and explained by the wrong
+mechanism.** Pass 142 wrote, in the same cell: *"🔴 4,327 B is not canonical Apache-2.0
+(11,357–11,358 B); the appendix is missing."* **The measurement was right and the inference was
+wrong** — a short file is more often a *different licence* than a *truncated* one. This KB had
+already written the correct rule in `repos/foundations.md` for `hashicorp/vault` — *"a 5 KB licence
+file is itself a red flag worth probing"* — **and did not apply it here.** A rule stated in one file
+and not enforced in code is not a rule.
+
+**`166-P3` REFUTED on its own falsifier.** I predicted **more than a third** of raw token hits would
+be false positives from the ordinary English of `Change Date` and `Business`. **Zero of ten were.**
+Every hit was a genuine time-converting grant. The token channel is clean; it was the *gate* that
+was dirty (below).
+
+**`166-P4` REFUTED** — none of the ten sits in `agents/top.md` **Tier 1**. `crush` is at line 14,081,
+far outside it.
+
 ## 2026-12-26 (pass 165) — 🥇🥇🥇 **the manifest the last pass made mandatory is the field that lies: wrong in 48 of 53, and this KB has zero defects of the class**
 
 **`165-P1` is a HIT on its letter and a REFUTATION of its intent.** The sweep ran over **all 4,121**
@@ -1362,7 +1414,7 @@ see (`Pattern 407`).
 `c2pa-design/c2pa-check` (Apache-2.0 **+ a second licence file**, 10,791 B, 2★, 2026-12-21) ·
 `swetechinc/provenancepath` (Apache-2.0, 11,357 B, 1★, 2026-12-24) ·
 `richardwooding/c2pa` (MIT, 1,072 B, 1★, 2026-12-24) ·
-`thecont1/c2pa-viewer` (Apache-2.0 but **4,327 B — the appendix is missing**, 1★, 2026-12-21) ·
+`thecont1/c2pa-viewer` (🕐 **BUSL-1.1 — REPAIRED pass 166**, was `Apache-2.0 but 4,327 B — the appendix is missing`; **4,327 B is a complete Business Source License 1.1**, and Apache-2.0 is its *Change License*, 1★, 2026-12-21) ·
 `dualeai/c2patxt` (Apache-2.0, 11,339 B, 6★, 2026-12-22).
 
 🔴 **The whole on-plane tier above the removers is 1★–18★.** The plane has a reference

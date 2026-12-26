@@ -23716,3 +23716,83 @@ instruments. **Neither is verified as working software in a client pipeline.** T
 this pass can claim is `compose/code/p165-manifest-gate/repo_gate.py`, which **was run against this
 KB's own tree, found two real defects, and exits 0 after their repair** — the first instrument in 35
 passes that enforced something rather than describing it.
+
+
+## Pattern 486 (2026-12-26) — **the two-gate licence harness: internal consistency AND an external oracle**
+
+**Problem.** A knowledge base, catalogue or SBOM that records licences will eventually record one
+wrongly. A gate that compares its own records against each other catches *disagreement* and is blind
+to *uniform error* — and in an append-only store that documents its repairs, it also drowns in its
+own correction history.
+
+**Components** (all in `compose/code/p166-licence-time/`, all runnable):
+
+| file | role | licence of what it reads |
+|---|---|---|
+| `census.py` | fence-aware row/slug census of the eight content files; **rebuilt every run** (`165-R9`) | — |
+| `fetch_lt.sh` | `raw.../HEAD/<spelling>` sweep, 8 spellings × 4,135 slugs → 3,498 files | — |
+| `repo_gate.py` | **internal** gate: one repo, two rows, contradictory licences → exit 1 | — |
+| `oracle_gate.py` | **external** gate: published cell vs the licence FILE's earliest title → exit 1 | — |
+| `pre-commit` | runs both, **before** the commit | — |
+
+**Wiring.**
+
+```bash
+ln -sf ../../compose/code/p166-licence-time/pre-commit .git/hooks/pre-commit
+# both gates rebuild the census, then:
+#   repo_gate.py   -> 4,103 single-repo rows examined, 105 multi-repo rows skipped (164-R4)
+#   oracle_gate.py -> 3,065 repos with a licence file read as oracle
+```
+
+**The five guards that are the actual content.** Without them the external gate reports **39**
+over-claims where **1** is real:
+
+1. **Read the table HEADER, not the row** — a column headed `KB cell` or `roundup said` holds a
+   **quotation**. 31 of 38 false positives (`166-R1`).
+2. **Decide the family by the earliest title IN THE FILE**, never by pattern-list order (`166-R4`).
+3. **Find the header at the top of the contiguous block**, never by fixed look-back (`166-R5`).
+4. **Carry the qualifier check** — `🔴`, `⚠️`, `BESPOKE`, `by linkage`, `AND`, `carve-out` all hedge a
+   cell (ported from the 165 gate, which this gate first shipped without).
+5. **Rebuild the census; never read it** (`166-R6`).
+
+**Treat a time-converting grant as source-available TODAY.** `FSL-1.1-MIT` and `FSL-1.1-ALv2` name
+their *future* licence in their own **title**; a reader that stops at the family name reads `MIT` or
+`Apache-2.0` off a grant that is neither today. In `families()` the future licence is dropped and the
+present one kept. **This is not hypothetical**: `thecont1/c2pa-viewer` was published by this KB as
+`Apache-2.0`, which is its **Change License**.
+
+**Where this pattern must not be read as complete:** 🔴 **`G66-7` — a 36th consecutive pass with
+nothing deployed against a client system.** The exception is this harness itself, which **ran against
+this KB's own tree, found one real defect among 39 candidates, and exits 0 after the repair**.
+
+## Pattern 487 (2026-12-26) — **the regional dubbing decision: ship subtitles, prove the dub was human**
+
+**Problem.** A client wants AI dubbing across four regions. The permissive code exists (12 verified
+agents, `agents/top.md` pass 166). The permission does not travel.
+
+**Decision table** — the trigger differs per region, so the artefact does:
+
+| Region | the binding question | what must exist | can an AI dub ship? |
+|---|---|---|---|
+| **LATAM — Mexico** (Federal Cinema & Audiovisual Law, pub. **2026-05-22**, Art. 29; Labour + Copyright reform May 2026) | is this a **foreign work dubbed into Spanish or a national language**? | a **human-performer record**, plus the separate written AI grant the copyright reform requires | 🔴 **NO** for that category |
+| **EMEA** (AI Act Art 50, marking deadline passed **2026-12-02**) | is the output a **deceptive deepfake**? | machine-readable marking, or an evidenced editorial procedure (EMFA) | ✅ marked |
+| **APAC — China** (in force 2025-09-01) | **always** | explicit **and** implicit labels, tamper-evident, removal itself an offence | ✅ signed |
+| **APAC — Korea** (AI Basic Act, in force **2026-01-22**) | is it **indistinguishable from reality**? | a judgement about output quality no pipeline can make about itself | 🔴 unresolved |
+| **North America** (no federal rule; NY synthetic-performer law since 2026-06-09, CA from 2027-01-01) | is a **synthetic performer** used? | contract + disclosure; **state-by-state** | ✅ disclosed |
+
+**The build.** Wire [`Huanshere/VideoLingo`](https://github.com/Huanshere/VideoLingo) (Apache-2.0,
+11,357 B) or [`krillinai/OpenCreator`](https://github.com/krillinai/OpenCreator) (Apache-2.0,
+11,358 B) for translation and alignment, and **branch on territory before synthesis**:
+
+- **Mexican release of a foreign title →** stop before the voice step. Emit **subtitles** via
+  [`SubtitleEdit/subtitleedit`](https://github.com/SubtitleEdit/subtitleedit) (MIT, 1,071 B) and
+  render with [`libass/libass`](https://github.com/libass/libass) (ISC, 755 B). Art. 29 reaches the
+  **dub**, not the **subtitle**.
+- **Everywhere else →** synthesise, then attach the signed manifest of `Pattern 485` — which already
+  satisfies China's anti-removal duty and the EU's marking duty in one artefact.
+- **Both paths →** write the performer record. 🥇 **Mexico's question is contractual, so no frame
+  property can answer it**; only a rights ledger can.
+
+🔴 **Korea stays open under every architecture above.** Record it as a scope assumption, not a solved
+limb — the statute asks whether output is indistinguishable from reality, and a generator cannot
+certify that about itself.

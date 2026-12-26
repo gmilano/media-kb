@@ -10,6 +10,67 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 166) — 🥇🥇🥇 **the gate's noise floor is made of this KB's own honesty: 31 of 38 false positives are correction tables quoting the defect they fixed**
+
+Nomination 2 asked for the 165 repair gate to be **installed and run**, not shipped. It is now
+`.git/hooks/pre-commit` and it ran before this pass's commits. Two things came out of running it.
+
+**1. The 165 gate cannot see the defect this pass found.** It compares this KB's rows **against each
+other** and fires on INTERNAL inconsistency. `thecont1/c2pa-viewer` says `Apache-2.0` in its **only**
+row, so there is nothing to contradict. **A licence this KB states wrongly but CONSISTENTLY is
+invisible to it.** Hence a second instrument, `oracle_gate.py`, which adds the missing **external**
+oracle: the licence **file**, from this pass's 3,498-file sweep.
+
+**2. The oracle gate's funnel, and the three defects in my own instrument.**
+
+| stage | over-claims | what was wrong |
+|---|---|---|
+| first run | **39** across 17 repos | — |
+| + the QUALIFIER check the 165 gate already had | **13** | my gate shipped **without** it |
+| + `165-R1` decided by **text position**, not pattern-list order | **6** | `166-R4` |
+| + table header = **top of the contiguous block** | **1** | `166-R5` |
+| + rebuild the census instead of reading it | **0** after repair | `166-R6` |
+
+🥇🥇🥇 **`166-R1` — in an append-only KB that documents its own repairs, every honest correction
+plants a row that looks exactly like the defect it fixed.** Pass 161's table *"The 11, every one read
+by hand"* has a column literally headed **`KB cell`** whose values are `MIT`, `MIT`, `MIT` — **quoted,
+not claimed**. **31 of this pass's 38 false positives were correction tables**, including every one of
+`mcp-for-blender`, `blender-mcp`, `AiSOC`, `lights-pi`, `mixpost`, `meilisearch` and `kprompter` —
+the repos passes 163–165 spent three passes repairing. **The better this KB documents its errors, the
+noisier any row-level licence gate becomes. The noise floor RISES with every repair**, which is why
+the guard must read the **table header**, not the row.
+
+🥇🥇 **`166-R4` — `165-R1` was implemented as PATTERN-LIST ORDER rather than POSITION IN THE TEXT.**
+`netflix/vmaf` opens `LICENSE - BSD+Patent  SPDX short identifier: BSD-2-Clause-Patent` and my gate
+tagged it **GPL-3.0**, because a GPL mention sat later in the window while GPL sat earlier in my
+pattern table. **The rule says *earliest title*; it means earliest in the FILE.** Five rows of
+`vmaf` and two of `openvisualcloud/svt-jpeg-xs` were accused — both hash-verified correct in this KB
+for several passes. This is the **same class** as pass 165's 52 GPL-files-tagged-LGPL, reproduced by
+the instrument written to fix it.
+
+🥇🥇 **`166-R5` — a table header found by fixed look-back returns another DATA row.** My first guard
+scanned ten lines up and kept the furthest `|` line; for any table longer than ten rows that is just
+another row, so the guard never fired on the tables it existed for. **The header is the top of the
+contiguous block.**
+
+🥇🥇🥇 **`166-R6` — `165-R9` reproduced INSIDE the file that quotes it.** `oracle_gate.py` cites
+*"165-R9: always rebuild the census"* in its own docstring and then **read the cached
+`repo_rows.json`** — so after `c2pa-viewer` was repaired correctly, the gate reported the pre-repair
+cell and the repair looked like it had failed. **A rule in a docstring is documentation; a rule in
+the call path is a gate.** 🔴 **A TENTH consecutive pass in which this KB's instrument broke in the
+hand, and the KB was right wherever the instrument accused it.**
+
+**`166-P5` is REFUTED and `166-P6` is HELD unfired.** Installed and run before the commit, the gate
+**did not block a single row pass 166 was about to publish** — it exits 0 on this pass's output.
+Everything it caught was **pre-existing** and **mostly quotation**. Appends by this pass were clean;
+the leak remains where pass 165 located it, in the repair rather than the append.
+
+**The channel finding: `block/goose` joins the 422 class.** `repo:block/goose` returns
+**`Validation Failed`** from `search/repositories` while `raw.../HEAD/LICENSE` serves **200** and
+**11,341 B of canonical Apache-2.0**. A roundup this pass read lists `goose` as **MIT**. **That
+licence claim was unrefutable through the search channel and refutable only through the file
+channel** — the clearest case yet for reading files rather than indexes.
+
 ## 2026-12-26 (pass 165) — 🥇🥇🥇 **every self-hosted media platform this pass could verify is copyleft — four of four, not one permissive**
 
 The infrastructure question this pass answers is not which platform is best but **which licence a studio

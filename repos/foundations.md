@@ -15168,3 +15168,67 @@ subtitling, broadcast operations and playout — the parts of the industry carry
 duty in all four regions — have **no permissive agent layer at this star floor**. The nearest thing is
 `kajisho5/ffmpeg-skill`, which is a transcoder interface, not a dubbing system. **This is the clearest
 build-vs-buy gap this KB has published, and it is placed where the regulation is.**
+
+
+## Pass 166 (2026-12-26) — the EMEA sector mirror, and the three repos that carry it
+
+`165-G2` asked for EMEA's sector-clean AI-adoption figure. The primary host is unreachable from this
+session — **`ec.europa.eu` returns `000` at the network layer, which is not a 404 and not a zero**
+(`165-R14`). The mirror channel closed a blocked primary for a **fifth consecutive pass**.
+
+| Repo | Licence (read 2026-12-26) | What it carries | Use |
+|---|---|---|---|
+| [hhtomaswt11/D3-AI_DataStory--SVDC](https://github.com/hhtomaswt11/D3-AI_DataStory--SVDC) | 🔴 **NO LICENCE FILE at 5 spellings** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `license`) | 🥇🥇🥇 **The mirror that closes `165-G2`.** `datasets/csv/isoc_eb_ain2_2025.csv` — **57,477,044 B, 170,512 data rows**, 50 NACE categories × 63 indicators × 36 geographies; plus `datasets/metadata/isoc_eb_ain2_2025_metadata.json` (18,964 B) carrying the full dimension vocabulary and the **SDMX request URL** | **Read it, do not vendor it.** Unlicensed intake |
+| [krasun/exploreeconomy](https://github.com/krasun/exploreeconomy) | **MIT** — `LICENSE` **1,070 B** = 1,057 + `Dmytro Krasun` (13) | Per-country AI research files (`research/<country>-data-ai.json`) built from the same Eurostat series | Permissive; the only licence-clean member of this trio |
+| [vpicouet/maps](https://github.com/vpicouet/maps) | 🔴 **NO LICENCE FILE at 5 spellings** | `svgs_eurostat_maps/_info/ISOC_EB_AIN2.json` — the dataset's dimension info as a map spec | Corroboration only |
+
+🥇🥇🥇 **`166-R8` — the nomination named the WRONG TABLE, and the right one was one search away.**
+Nomination 3 specified `isoc_eb_ai` **by NACE division**. `isoc_eb_ai` is **broken down by SIZE CLASS,
+not by activity**; the activity table is a different dataset, **`isoc_eb_ain2`** — *"Artificial
+intelligence by NACE Rev. 2 activity"*. Two passes hunted a sector cut inside a table that has never
+had one. **This is the second consecutive pass in which a nomination's own premise about a data
+source was wrong** (pass 164: *"nomination 3's premise confused the National file with the sector
+file"*). **A nomination names a hypothesis; it does not get to name the instrument.**
+
+### The numbers, and what they cost the EMEA headline
+
+`E_AI_TANY` / `PC_ENT`, reference year **2025**, NACE **Rev. 2**, enterprises with 10+ persons
+employed:
+
+| NACE | label | EU27 |
+|---|---|---|
+| `C10-S951_X_K` | all activities, without the financial sector | **19.95 %** |
+| **`J`** | **Information and communication** | **62.52 %** |
+| **`J58-J60`** | **Publishing, motion picture, video, TV production; sound recording, programming and broadcasting** | **56.20 %** |
+| `J61` | Telecommunications | 39.76 % |
+| `J62_J63` | Computer programming, consultancy, information services | **65.70 %** |
+
+🥇🥇 **`166-R9` — the division the nomination asked for does not exist.** `isoc_eb_ain2` publishes
+**50** NACE categories and the finest cut inside section J is **`J58-J60`**. There is **no `J58`, no
+`J59`, no `J60`** and therefore no film-and-TV figure, in any geography, in any year of this dataset.
+**`166-P7` is a SPLIT and `166-P8` is REFUTED**: a finer-than-section mirror exists, it is not
+division level, and the gap it reveals is **6.32 points** (62.52 → 56.20), not the **> 15** predicted.
+
+📌 **The EMEA defect is REAL but THREE TIMES SMALLER than North America's.** The US sector table
+priced the software-inside-media error at **20.1 points** (NAICS 51 at 37.6 % against NAICS 71 at
+17.5 %). EMEA's equivalent is **6.32 points**. **Same direction, different magnitude** — and the
+direction is confirmed from inside: within section J, **software services (65.70 %) sit above the
+section mean and media (56.20 %) below it**.
+
+🔴 **`166-G2` — `J58-J60` STILL CONTAINS PUBLISHING, so even the finest published cut is not a
+film-and-TV number.** NACE `J58` is *Publishing activities*, which contains **58.2 Software
+publishing** and **58.21 Publishing of computer games**. The software-inside-media defect
+(`163-R2`, `165-R6`) is **reduced by this cut and not removed by it**. Anyone quoting 56.20 % as
+"media" is still quoting some software — just less of it.
+
+🔴 **Do NOT compare 56.20 % or 62.52 % with this KB's published `70.7 %`.** That figure is
+**NACE Rev. 2.1, reference year 2026**, from `isoc_e_aitn`; these are **NACE Rev. 2, reference year
+2025**, from `isoc_eb_ain2`. **Two vintages and two years — the 8.2-point difference is neither a
+change nor a correction** (`163-R2`, which forbids exactly this comparison). Per the sealed file's
+mandatory clause, **`70.7 %` is relabelled wherever this KB prints it: *section J, Rev. 2.1, 2026 —
+contains software publishers*.**
+
+🔴 **`166-G3` — country coverage is suppressed where it would matter most.** `J58-J60` is published
+for DE, FR, SE, PT, PL, NL, IE and the EU27 aggregate, and is **absent for DK, FI, ES and IT** —
+including **the two countries with the highest national AI adoption in the EU** (DK 42.03 %,
+FI 37.82 %). The EMEA media figure cannot currently be built for the EU's own leaders.

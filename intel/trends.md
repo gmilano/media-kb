@@ -22394,3 +22394,214 @@ re-asserted.** **Neither repo is catalogued: metadata unverifiable on two arms.*
    identity test (`148-R3` — **and `165-R11` shows what it CAN be used for**), `git ls-remote` as
    proof of a current owner/name (`147-R3`), and a secondary roundup's stars or licence (**unusable a
    TWENTIETH time — Trend 741**).
+
+
+## Trend 744 (`#591`) — 🥇🥇🥇 **The nomination was wrong about this KB for the THIRD consecutive pass: 9 of 10 time-converting licences were already right**
+
+Nomination 1 predicted **more than half** of the licence-TIME family would be published here as
+unqualified permissive or bare `NOASSERTION`. Swept all **4,135** slugs × 8 spellings → **3,498
+licence files** → **10 repos** carrying `FSL-1.1-*` or `BUSL-1.1`. **Nine were already catalogued
+correctly**, most with *Licensor*, *Additional Use Grant*, *Change Date* and *Change License* spelled
+out. **`166-P1` HIT** (10 > 8). **`166-P2` REFUTED** (1 of 10, not > 50 %).
+
+📌 **The pattern is now three passes deep.** Pass 164: `mcp-for-blender` → a 4-repo tail, not a class.
+Pass 165: the manifest → wrong in 48 of 53, **zero** KB defects. Pass 166: the licence-time family →
+**1 of 10**. **A nomination made mandatory on the strength of a single repository has now found this
+KB substantially clean three times running.** The repo that provokes a nomination is, by selection,
+the exception — **`166-R11`: a nomination's mandatory clause should state what it expects to find
+and accept being told the population is clean.**
+
+## Trend 745 (`#592`) — 🥇🥇🥇 **The one real defect published the FUTURE licence as the PRESENT one**
+
+[`thecont1/c2pa-viewer`](https://github.com/thecont1/c2pa-viewer) was published in `agents/top.md` as
+**`Apache-2.0`**. Its `LICENSE.md` is **Business Source License 1.1** at **4,327 B** — *Licensor:
+Mahesh Shantaram*; *Additional Use Grant*: production use **except** a competing hosted C2PA
+verification service; *Change Date*: the fourth anniversary of each version's first publication;
+**Change License: Apache License, Version 2.0**.
+
+🥇 **The wrong cell was not arbitrary — it was the licence this repo BECOMES.** `166-R3`. This is the
+exact failure nomination 1 made the gate extension mandatory to prevent, and it was in the catalogue
+the whole time. **Repaired in place this pass** in both live rows (`agents/top.md`,
+`agents/trending.md`) per `163-R6`, and the `FSL`/`BUSL` families are now in the gate's own family
+table, where `FSL` was entirely absent.
+
+## Trend 746 (`#593`) — 🥇🥇🥇 **A byte anomaly detected correctly and explained by the wrong mechanism — and the right rule was already written in another file**
+
+The same cell read: *"🔴 4,327 B is not canonical Apache-2.0 (11,357–11,358 B); the appendix is
+missing."* **The measurement was right. The inference was wrong.** A licence file far short of its
+family's canonical length is more often **a different licence** than a **truncated** one.
+
+🥇 **This KB had already written the correct rule — in a different file.** `repos/foundations.md`, for
+`hashicorp/vault`: *"a 5 KB licence file is itself a red flag worth probing"*. **`166-R2`: a rule
+stated in prose in one file and not enforced in code is not a rule.** It is now enforced in
+`oracle_gate.py`.
+
+## Trend 747 (`#594`) — 🥇🥇🥇 **The gate's noise floor is built from this KB's own honesty, and it RISES with every repair**
+
+The new external gate reported **39** over-claims. **One** survived hand-reading. **31 of the 38 false
+positives were correction tables quoting the defect they fixed** — pass 161's table *"The 11, every
+one read by hand"* has a column headed **`KB cell`** whose values are `MIT`, `MIT`, `MIT`.
+
+🥇🥇🥇 **`166-R1` — in an append-only KB that documents its own repairs, every honest correction
+permanently plants a row indistinguishable, at row level, from the defect it corrected.** The more
+rigorously this KB records its errors, the noisier any row-level licence gate becomes. **The guard is
+to read the table HEADER, not the row.** This also explains pass 165's 5-of-7 first-run false
+positives, and predicts the rate will keep climbing.
+
+## Trend 748 (`#595`) — 🥇🥇 **My own instrument broke four ways, a TENTH consecutive pass, and the KB was right wherever it accused it**
+
+| # | defect | what it accused | rule |
+|---|---|---|---|
+| 1 | shipped **without** the 165 gate's qualifier check | 26 hedged cells (`🔴 BESPOKE`, *"MIT source, GPLv3 by linkage"*) | — |
+| 2 | `165-R1` implemented as **pattern-list order**, not position in the TEXT | `netflix/vmaf` (opens `LICENSE - BSD+Patent`) tagged **GPL-3.0**; 5 rows + 2 of `svt-jpeg-xs` | **`166-R4`** |
+| 3 | table header by **fixed look-back** → returns another DATA row for any table > 10 rows | the guard never fired on the tables it existed for | **`166-R5`** |
+| 4 | **read the cached census** while quoting `165-R9` in its own docstring | reported the **pre-repair** cell of a correctly repaired row | **`166-R6`** |
+
+🔴 **Defect 4 is the one that matters.** `oracle_gate.py` cites *"165-R9: always rebuild the census"*
+in the docstring and then read `repo_rows.json` from disk. **A rule in a docstring is documentation; a
+rule in the call path is a gate.** Funnel: **39 → 13 → 6 → 1 → 0 after repair.**
+
+## Trend 749 (`#596`) — 🥇🥇🥇 **`165-G1` is REFUTED outright: the plane measured at zero holds 104 permissive repos above 100★**
+
+`dubbing stars:>=10` = **267** repos, **52.8 % permissive**. `subtitling stars:>=10` = **806**,
+**48.0 % permissive** over 300 retrieved. De-duplicated at ≥ 100★ and permissive: **104**.
+**`166-P9` HIT** (> 20). **`166-P10` REFUTED** (predicted < ⅓ permissive; measured ~½).
+
+🥇 **`166-R10` — a zero returned by a probe carrying TWO qualifiers cannot say which qualifier produced
+it.** Pass 165's probe carried a star floor **and** a licence filter, and recorded the result as a
+fact about the industry. **It was a fact about the probe** — the fourth reproduction of `3051-R2`, and
+the first where the correction was this large: from *"no permissive code in the regulated layer"* to
+**the healthiest permissive ratio in any M&E plane this KB has measured**.
+
+## Trend 750 (`#597`) — 🥇🥇🥇 **EMEA's sector number exists, the nomination named the wrong table, and the defect is 3× smaller than North America's**
+
+`165-G2` asked for `isoc_eb_ai` **by NACE division**. **`isoc_eb_ai` is broken down by SIZE CLASS**;
+the activity table is **`isoc_eb_ain2`** (`166-R8`) — **the second consecutive pass whose nomination
+got the data source wrong**. Reached by mirror (**57,477,044 B, 170,512 rows**) after
+`ec.europa.eu` refused at the network layer with `000` (`165-R14`).
+
+**EU27, `E_AI_TANY`/`PC_ENT`, 2025, 10+ employed:** all-business **19.95 %** · **`J` 62.52 %** ·
+**`J58-J60` 56.20 %** · `J61` 39.76 % · **`J62_J63` 65.70 %**.
+
+- **`166-P7` SPLIT** — a finer-than-section mirror exists; it is **not division level**. 🔴 **`J59`
+  and `J60` are not published in this dataset at all** (`166-R9`).
+- **`166-P8` REFUTED** — the gap is **6.32 points**, not the **> 15** predicted.
+- 📌 **Direction confirmed, magnitude corrected:** software services sit **above** the section mean and
+  media **below** it — the same shape as NAICS 51, at **6.32 points against 20.1**.
+- 🔴 **`166-G2`** — `J58` still contains **58.2 Software publishing** and **58.21 Publishing of
+  computer games**, so 56.20 % is **cleaner, not clean**.
+- 🔴 **`166-G3`** — the cut is **suppressed for DK, FI, ES, IT**, including the EU's two
+  highest-adoption countries.
+- 🔴 **Mandatory relabelling, now applied:** this KB's **70.7 %** is *section J, **Rev. 2.1**, **2026**,
+  contains software publishers* — and must **never** be differenced against 62.52 % or 56.20 %, which
+  are **Rev. 2, 2025** (`163-R2`).
+
+## Trend 751 (`#598`) — 🥇🥇 **`block/goose` joins the 422 class, and only the file channel could refute its licence**
+
+A roundup read this pass lists **`block/goose` as MIT**. `repo:block/goose` returns **`Validation
+Failed`** from `search/repositories`; `raw.../HEAD/LICENSE` returns **200** and **11,341 B of canonical
+Apache-2.0**. **`166-P15` SPLIT a second consecutive pass**: the **stars arm is REFUTED** (worst miss
+**13.37 %** — DeerFlow claimed 75,200, measured **86,805** — under the 20 % bar, as in pass 165), and
+the **licence arm is a decisive HIT, a twenty-first consecutive pass.**
+
+🥇 **The channel point is sharper than the roundup point.** The false licence claim was **unrefutable
+through the search index** and refutable **only by reading the file**. `github.com` is also unusable
+as a liveness channel: it returned **403 for all 21 URLs probed, real and invented alike**
+(`165-R14` reproduced). Link rot was therefore measured on `search/repositories` + `raw`:
+**0 of 26 published repo URLs dead (0.0 %)**, invented control correctly absent. **`166-P14` HIT.**
+
+## Nominations for pass 167 (media reads its own first)
+
+1. 🥇🥇🥇 **ASK WHO OWNS THE CODE — close `166-G5`, the cheapest unasked question in 166 passes.**
+   The single healthiest permissive population this KB has measured (104 repos ≥ 100★, ~50 %
+   permissive) sits on the localisation plane, and **this pass cannot place it**: six of twelve
+   verified agents carry Chinese-language descriptions and `162-R4` forbids reading a language as a
+   region. `search/repositories` returns an owner **login**, not a location, but `users/{login}`
+   returns a `location` field.
+   **Prediction to seal: for the 104 permissive repos ≥ 100★, owner `location` is populated for FEWER
+   THAN HALF, and of those populated, MORE THAN 40 % resolve to APAC** — i.e. the plane is
+   APAC-authored and the evidence is thin enough that `162-R4` was right to forbid the shortcut.
+   Falsifier: location populated for ≥ half (the question was never hard), or APAC under 40 % (the
+   language signal was misleading). **Mandatory: report the UNPOPULATED share as the headline number,
+   not as a footnote — an unplaceable population is the finding.**
+2. 🥇🥇 **GIVE THE ORACLE GATE A SECOND ORACLE: the licence file is not the only grant.** This pass's
+   gate reads **one** licence file per repo and `158-R3` warns that a **second, DATED** file can carry
+   the operative grant (`mcp-for-blender`'s `LICENSE-MIT`). The sweep found **3,498 files across
+   3,065 repos** — it already knows which repos carry more than one.
+   **Prediction to seal: MORE THAN 60 repos in the sweep carry two or more licence files, and in MORE
+   THAN 5 of them the two files name DIFFERENT families** — the class `158-R3` named and no pass has
+   ever counted. Falsifier: ≤ 5 disagreeing pairs, which makes `mcp-for-blender` a singleton.
+   **Mandatory: adjudicate by the DATED clause, never by spelling order** — the gate currently keeps
+   whichever file it reads first.
+3. 🥇 **PRICE THE PUBLISHING RESIDUE — close `166-G2` with the one table that can.** `J58-J60` is
+   cleaner than section J and still contains **58.2 Software publishing** and **58.21 Publishing of
+   computer games**. Structural business statistics publish enterprise counts and turnover at
+   **4-digit NACE**, so the residue is **computable** even though the AI survey never descends.
+   **Prediction to seal: a mirror reachable through `search/code` carries NACE 4-digit enterprise
+   counts for 58.11–58.29 and 59.11–60.20, and software publishing (58.2) is MORE THAN 20 % of the
+   `J58-J60` enterprise population** — which would make 56.20 % an overstatement of film/TV/radio by a
+   computable margin. Falsifier: under 20 %, or no 4-digit mirror. **`000` from a blocked host is not
+   a zero (`165-R14`); exclude `-repo:gmilano/media-kb` (`163-R3`); classify by PATH.**
+4. 🥇 **TEST WHETHER ART. 29 HAS AN IMPLEMENTATION.** Mexico bars AI dubbing of foreign works into
+   Spanish; the permissive dubbing population is large and ~half permissive. **Nobody has asked
+   whether any of it can tell a Mexican release from any other.**
+   **Prediction to seal: a probe for territory/locale-gating in the 104 permissive repos
+   (`territory`, `locale policy`, `region lock`, `es-MX`) returns FEWER THAN 3 repos with any
+   territory-conditional output path** — the plane has no concept of where its output may lawfully
+   ship. Falsifier: 3 or more. **Run `frontera.py`-style disambiguation on `es-MX` first: a locale
+   code is also a translation-file name.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a FIFTEENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds a repaired BUSL-1.1 row published as
+   Apache-2.0, a roundup calling an Apache-2.0 project MIT, a 3,399★ dubbing project 21 months without
+   a push and still recommended by roundups, two unlicensed Eurostat mirrors this KB now depends on,
+   and a Eurostat dataset whose media cut is suppressed for four member states.** No maintainer was
+   contacted, no issue filed, nothing reported to Eurostat, the Census Bureau, GitHub or any
+   directory. **Left for a human.**
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a correction table's quoted cell read
+   as a claim** (`166-R1` — 31 of 38 false positives; the noise floor RISES with every honest repair);
+   🥇🥇🥇 **a licence-byte anomaly explained by positing a defect in the EXPECTED licence** (`166-R2` —
+   short Apache-2.0 was a complete BUSL-1.1); 🥇🥇🥇 **a time-converting grant's CHANGE LICENSE published
+   as its present licence** (`166-R3`); 🥇🥇🥇 **a rule stated in prose in one file and not enforced in
+   the call path** (`166-R2`, second limb — this KB wrote the 5-KB-red-flag rule for `vault` and did
+   not apply it to `c2pa-viewer`); 🥇🥇 **`165-R1` applied as pattern-LIST order rather than position in
+   the TEXT** (`166-R4` — `BSD+Patent` tagged GPL-3.0); 🥇🥇 **a table header found by fixed look-back**
+   (`166-R5` — returns a DATA row for any table over ten rows); 🥇🥇 **a rule cited in a DOCSTRING and
+   absent from the code** (`166-R6` — `165-R9` reproduced inside the file quoting it); 🥇🥇 **a zero from
+   a probe carrying TWO qualifiers at once** (`166-R10` — star floor *and* licence filter; `165-G1`
+   was an artefact); 🥇🥇 **a nomination's claim about which DATASET holds a breakdown** (`166-R8` —
+   `isoc_eb_ai` is by size class, **second consecutive pass**); 🥇 **a NACE DIVISION that is not
+   published** (`166-R9` — no `J59`, no `J60`, anywhere, in any year of `isoc_eb_ain2`); 🥇 **the MIT
+   byte formula without a YEAR-SPAN term** (`166-R7` — a `2024-2026` range adds 5 B); 🥇 **`github.com`
+   as a liveness channel** (403 for real and invented alike, `165-R14` reproduced over 21 URLs); plus
+   all carried: a MANIFEST licence field as evidence of a grant (`165-R2`), a licence family decided by
+   a MENTION (`165-R1`), a gate reading a CACHED census (`165-R9`, **reproduced this pass**), a
+   multi-repo test counted by URL (`165-R6`), a licence cell read without its NEIGHBOURING COLUMN
+   (`165-R7`), a case-SENSITIVE family pattern (`165-R8`), a survey figure without its INSTRUMENT
+   (`165-R5`), NAICS 51 or NACE J as a MEDIA figure (`165-R6` — **and EMEA's equivalent is now priced
+   at 6.32 points**), `raw` case-sensitivity applied to a whole SLUG (`165-R3`), a `000` from a
+   network-blocked host read as a 404 (`165-R14`, **reproduced twice**), a `NOTICE` read as a grant
+   (`165-R12`), a licence ABBREVIATION expected to match a title (`165-R13`), a time-converting licence
+   hunted by past-tense PROSE (`165-R10`), a zero from an instrument whose known defect produces that
+   zero (`164-R1`), a per-ROW repair in an append-only KB (`164-R2`), "Affero" as an AGPL discriminant
+   (`164-R3`), a licence cell attributed to a ROW not a REPO (`164-R4`), a licence-column header matched
+   from a LIST (`164-R5`), `$(curl -s …)` as a byte measurement (`164-R6`), `NOASSERTION` as a claim of
+   non-permissiveness (`164-R7`), a sector aggregate as a media figure (`164-R8`), `curl -sI`'s first
+   header line through a CONNECT proxy (`164-R11`), a table or cell identifier as a search key
+   (`164-R12`), a correction published as a new row while the defective row stays live (`163-R6`),
+   `relicens` as a licence-time signal (`163-R9`), an `UNKNOWN` licence cell read as ABSENCE
+   (`163-R7`), a NACE letter compared across vintages (`163-R2`, **enforced this pass against 70.7 %**),
+   a `search/code` 503 recorded as a zero, a single SPDX badge where dual licensing is common
+   (`162-R7`), **a language as a proxy for a region** (`162-R4`, **this pass's `166-G5` exists because
+   the rule was obeyed**), an instrument's output written before the instrument is run (`161-R6`), a
+   refusal from one endpoint as evidence about another (`161-R2`, **fifteenth**), a licence claim from a
+   table LINE (`161-R5`), a stars-ordered shortlist as a sampling frame (`Trend 693`), `git ls-remote`
+   as evidence of PUSH access (`P72`), the MIT grant verb alone as identity (`160-R1`), an emptiness
+   published without its applicability classes (`160-R4`), a nomination's claim about what is on disk
+   (`158-P0` — **4,121 decayed to 4,135 in one pass, the weak form, a SECOND consecutive reproduction**),
+   a `search/repositories` absence as evidence of non-existence (`158-R1` — **and `block/goose` is now a
+   third member of the 422 class**), the FIRST licence file as identity when the second is DATED
+   (`158-R3`, **nominated for pass 167**), `gh api .../contents` as a retrieval channel (`157-R3`,
+   **fifteenth**), `pdftotext` without `-layout` (`157-R6`), a licence byte count as an identity test
+   (`148-R3` — **and `166-R7` adds its year-span term**), `git ls-remote` as proof of a current
+   owner/name (`147-R3`), and a secondary roundup's stars or licence (**unusable a TWENTY-FIRST
+   time — Trend 751**).

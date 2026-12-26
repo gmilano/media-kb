@@ -34091,3 +34091,146 @@ convention requires. The regional one is stated here because it is a regional cl
 is now the only region of four with no sector-clean media adoption figure**, and the mirror channel
 that closed `164-G1` in one pass has now closed a blocked primary in **four consecutive passes**, so
 the same method should be pointed at Eurostat's `isoc_eb_ai` **by NACE division** rather than section.
+
+
+## Opportunities by region — pass 166 (2026-12-26): the LOCALISATION plane, **the first plane in this KB where the permissive code is abundant and a regulator has banned the use case outright — and the first where EMEA's sector-clean number finally exists and turns out to be three times cleaner than North America's**
+
+### North America
+
+**Measured.** Two sector figures and no duty. The US has **no federal AI rule** for media; what binds
+is **New York** (any synthetic performer, since **2026-06-09**) and **California** (a *prominent*
+synthetic performer, from **2027-01-01**), plus contract law and the plaintiffs' bar. On adoption,
+North America is the region with **two** sector measurements and **no agreement between them** —
+NAICS 51 *Information* reads **37.6 %** on the biannual AI Supplement and **45.0 %** on biweekly cycle
+202616, instruments the Census Bureau's own mirror calls *"not comparable"* (`165-R5`).
+
+**The regional defect is the largest of the four.** NAICS 51 carries software publishers, and against
+NAICS 71 *Arts, Entertainment and Recreation* at **17.5 %** the software-inside-media error is
+**20.1 points** — the widest of any region measured, and **3.2× EMEA's** (below).
+
+**Opportunity.** 🥇 **Disclosure tooling sold as insurance, not compliance.** With no federal rule and
+two incompatible state triggers, the North American buyer is not buying a compliance artefact — they
+are buying **evidence that survives a deposition**. The deliverable is the performer record and the
+signed manifest of `Pattern 487`, scoped per state. **Sell the record, not the label.**
+
+🔴 **`166-G4` — North America is the only region of four with no reachable primary this pass.**
+`census.gov` returns `000` at the network layer for real and invented URLs alike (`165-R14`); both
+its figures reached this KB through mirrors.
+
+### EMEA
+
+🥇🥇🥇 **`165-G2` CLOSES — partially, and the nomination had the wrong table.** The sector cut lives in
+**`isoc_eb_ain2`** (*"Artificial intelligence by NACE Rev. 2 activity"*), not in `isoc_eb_ai`, which
+is broken down by **size class** (`166-R8`). Reached through a mirror carrying **57,477,044 B /
+170,512 rows** after `ec.europa.eu` refused at the network layer.
+
+| NACE (Rev. 2, 2025, 10+ employed) | EU27 |
+|---|---|
+| all activities, ex-financial | **19.95 %** |
+| **`J` Information and communication** | **62.52 %** |
+| **`J58-J60` publishing, film, video, TV, sound, broadcasting** | **56.20 %** |
+| `J61` telecommunications | 39.76 % |
+| `J62_J63` computer programming & information services | **65.70 %** |
+
+**EMEA's software-inside-media defect is 6.32 points** — real, confirmed from inside the section
+(software services above the mean, media below it), and **three times smaller than North America's
+20.1**. 🔴 **But `J59` and `J60` do not exist in this dataset** (`166-R9`), and `J58` still contains
+**58.2 Software publishing** and **58.21 Publishing of computer games**, so **56.20 % is cleaner than
+section J and is still not a film-and-TV number** (`166-G2`). 🔴 **`166-G3`: the cut is suppressed for
+DK, FI, ES and IT** — including the EU's two highest-adoption countries (DK 42.03 %, FI 37.82 %).
+
+**Opportunity.** 🥇 **Sell the denominator before the solution.** EMEA is the only region where a
+studio can now show a media-sector adoption rate **and** name what still contaminates it. For a
+European public broadcaster whose board has been quoted the 70.7 % section-J figure, the first
+billable artefact is **a corrected baseline** — 56.20 %, Rev. 2, 2025, with the publishing residue
+stated. **This KB's own 70.7 % is relabelled this pass: *section J, Rev. 2.1, 2026, contains software
+publishers*.**
+
+### APAC
+
+**Measured.** The region with the **strictest label rule and, this pass, the most code**. China's
+labelling rules (in force **2025-09-01**) require **explicit and implicit labels** and make **removing
+them an offence** — the only duty of the four that a signed manifest satisfies end-to-end. Korea's
+**AI Basic Act** took effect **2026-01-22** and asks whether output is *"indistinguishable from
+reality"*, a question no generator can answer about itself. **Japan remains voluntary and
+human-centric**, with no mandatory governance for media.
+
+**Adoption is the most concrete of any region, and it is operational rather than statistical:** Fuji
+TV has stood up a generative-AI test studio in Tokyo with reported workload reductions of **70–80 %**
+on some production steps, and **over 95 % of Chinese short dramas released in Q1 2026 reportedly used
+AI** — a figure from trade press, **not a statistical office**, and recorded as such.
+
+📌 **The code observation, and the rule that forbids the obvious reading.** **Six of the twelve
+verified agents in `agents/top.md` pass 166 carry a Chinese-language description or README**
+(`OpenCreator`, `FunClip`, `SmartSub`, `YouDub-Desktop`, `Linly-Dubbing`, `VideoLingo`). 🔴 **`162-R4`
+forbids reading a language as a region**, so this is recorded as a **language** measurement and as
+`166-G5`, **not** as a regional placement. The owners' locations were not verified and are not
+claimed.
+
+**Opportunity.** 🥇 **Tamper-evidence, not labelling.** China is the only region that regulates
+**label removal**, which turns the deliverable from a metadata write into a **signing and verification
+service** — the one artefact that also satisfies the EU. **Build for China's rule and the EU comes
+free; build for the EU's and China's does not.**
+
+### LATAM
+
+🥇🥇🥇 **The region that banned the use case — a SIXTH consecutive pass in which LATAM is not the
+thinnest and supplies primary-grade in-force instruments.** **Mexico's Federal Law on Cinema and the
+Audiovisual**, published **2026-05-22**, carries **Article 29 barring AI-generated dubbing** of
+foreign films and audiovisual works translated into Spanish or Mexico's national languages, and
+imposes obligations on **VOD platforms**. Alongside it, the **May 2026 reforms** to the Federal
+Copyright Law (**2026-05-14**) and the Federal Labour Law grant performers rights over AI use of
+voice, image and performance, naming **dubbing actors, voice-over artists and narrators** explicitly.
+Brazil adds **Decree 12,975/2026** (legal representative and seat in Brazil, reporting channel,
+measures against artificial distribution networks) and continues to debate **Bill 2338/2023**.
+
+🥇 **LATAM is the only region of four that binds WHO PERFORMED, not how the output is labelled.** Every
+other region asks a question about the artefact. Mexico asks a question about the **contract and the
+performer** — and for one content category answers it with a prohibition.
+
+**Opportunity.** 🥇🥇 **The human-performance ledger, and subtitles as the compliant path.** For a
+Mexican release of a foreign title, the sellable deliverable is **not** a dubbing pipeline — it is
+(a) a **subtitling pipeline**, which Art. 29 does not reach, and (b) a **performer-provenance ledger**
+proving the dub was human-performed where one ships. Both are buildable today from MIT/Apache
+components (`Pattern 487`). **This is the only region where the compliant engagement is defined by
+what you decline to automate.**
+
+🔴 **Gap.** No LATAM statistical office in this pass published a media-sector AI-adoption figure
+comparable to EU27's 56.20 % or NAICS 51; LATAM's sector reading stays **qualitative** and is labelled
+so (carried from `164`'s Cetic finding).
+
+## Pass 166 (2026-12-26) — cross-region reading: **one capability, four regions, and the only region with a HEALTHY permissive population is the one where a regulator has forbidden using it**
+
+**1. The inversion.** Every prior plane in this KB reported the same shape: a duty exists and the
+permissive code to satisfy it does not. **Localisation inverts it.** The code is abundant — **267
+dubbing and 806 subtitling repos above 10★, ~50 % permissive, 104 permissive above 100★** — and
+pass 165's `165-G1` ("zero permissive agents") was **an artefact of a probe carrying two qualifiers
+at once** (`166-R10`). What is scarce here is not code but **permission**: Mexico's Art. 29 bars the
+use case outright for foreign works dubbed into Spanish.
+
+**2. The four triggers still do not converge, and now they disagree about WHICH LIMB they bind.**
+North America and EMEA bind the **artefact** (a synthetic performer; a deceptive deepfake). APAC binds
+the **label and its removal**. LATAM binds the **performer and the contract** — and, uniquely, bans
+the **act**. 📌 **`166-P12` is a SPLIT: EMEA's "best measurement" limb finally holds this pass, but the
+"North America most code" limb does not** — the twelve verified agents are not North American, and
+`162-R4` forbids placing them from their description language.
+
+**3. The measurement layer converged on one fact and one warning.** Both big statistical systems can
+now be read at a media-ish sector: **EU27 `J58-J60` = 56.20 %** against all-business **19.95 %** (a
+**2.8×** multiple), and **NAICS 51 = 37.6 / 45.0 %** against NAICS 71 **17.5 %**. 🔴 **Neither is a
+film-and-TV number**, both still carry software, and the residue is **6.32 points in EMEA against
+20.1 in North America**. **The regional gap this KB published as 70.7 vs 48.7 was two differently
+constructed aggregates in two vintages** — and this pass relabels the first and leaves the second
+unverified.
+
+**4. What a studio can quote tomorrow, and what it must not.** Quotable: **56.20 %** (EU27, Rev. 2,
+2025, publishing-plus-screen-media, 10+ employed) and the **2.8× multiple over all-business**. Not
+quotable: any film-and-TV adoption rate, in any region, from either system — **no such figure exists
+at division level anywhere this pass could reach** (`166-G2`, `166-R9`).
+
+**5. Nominations are stated in `intel/trends.md` under `## Nominations for pass 167`.** The regional
+one is stated here because it is a regional claim: 🔴 **`166-G5` — APAC supplies the code on this
+plane or it does not, and this pass CANNOT TELL.** Six of twelve agents carry Chinese-language
+descriptions and `162-R4` forbids reading that as a region. **The owner-location question is cheap
+and has never been asked in 166 passes**, and the answer would place the single healthiest permissive
+population this KB has measured.

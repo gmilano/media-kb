@@ -20364,3 +20364,301 @@ of them the document.**
 * **`157-G5`** — **the 勧告 press release is still mirrored nowhere.** Four probes → **0** again. The
   repository-mirror channel now reaches statutes, ordinances, a ministry page, a ministry *digest* and
   **three regulated parties' filings — and still not an enforcement action.**
+
+---
+
+## Trend 671 (`#517`) — 🥇🥇🥇 **A mandated machine-readable template does not produce the figures. It makes their absence cost one command to find.**
+
+LY Corporation files Japan's Article 28 duty as a 72-page PDF keyed to no instrument. The same
+group files the EU's harmonised 11-section workbook — Implementing Regulation (EU) 2024/2835,
+45,883 B, Art. 15, CY2025 — for `LINE`. **Six of eleven sections are 0 bytes**: 02 categories,
+06 own-initiative T&C, **07 appeals and recidivism**, **08 automated means**, **09 human
+resources**, 10 AMAR. The control is what makes it a finding: wikipedia (5,389 / 2,766 B), reddit
+(5,593 / 1,056), pinterest (10,908 / 4,905), vinted (10,172 / 1,172), linkedin (43,884 / 7,182) and
+roblox (6,504 / 920) **all populate 08 and 09**. The emptiness is the filer's.
+
+Both empty sections are the limbs **every** Japanese filing also fails. **Japan has no template and
+gets no figures; the EU has a template and gets no figures from this filer either.** What changes is
+detection cost: `wc -c` on eleven CSVs finds in one command what took a 373-line validator, a
+47-page read and four passes to establish for Meta.
+
+## Trend 672 (`#518`) — 🥇🥇🥇 **The generator this KB sealed as non-existent four passes running is Apache-2.0, 1,709 lines, and has zero stars**
+
+[`afkzonagroup/rationale`](https://github.com/afkzonagroup/rationale) — Apache-2.0 (11,358 B),
+**0 stars**, pushed 2026-12-20 — is an SDK for providers to submit DSA statements of reasons to the
+Commission's Transparency Database: a **1,144-line versioned JSON schema**, a **192-line builder**, a
+**373-line validator**, generated OpenAPI types, and a queue/retry/drain submission path, in
+TypeScript and Python with no runtime dependencies, citing DSA Arts. 17(1)–(3), 24(5), 3(i), 92,
+93(2) and the Art. 19 carve-out with article-level EUR-Lex links.
+
+🥇 **It was invisible because every census this KB runs is ordered by stars.** A 0-star repository
+is the last row of a stars-ordered result and the first casualty of a `per_page` cut. It surfaced
+only because one query returned **11 rows** and all eleven were read. *Any* stars-ordered census is
+blind to whatever shipped last week.
+
+**The honest scope:** it generates a **per-decision** statement of reasons, not an annual report.
+*No generator exists for an annual platform transparency REPORT* survives. *No generator exists for
+the report duty* — the sentence this KB actually published — does not.
+
+## Trend 673 (`#519`) — 🥇🥇 **Korea ran Japan's experiment six years ago: the FORM converges, the filer does not**
+
+Eighteen filings, three providers, 2020–2025. Indicator labels **97.8 % retained** 2022 → 2025
+(Naver **100 %**, drift purely **additive** — `비고` and `아동청소년 성착취물` added, nothing dropped;
+Kakao 95.8 %, one label dropped). **Cross-filer agreement between the two template filers rose from
+91.7 % to 100 %.** Google, filing the same duty in its own format, matched **0 of 27** template
+labels in **both** years — with a negative control (an invented label) returning absent and a
+positive control (불법촬영물) returning present in all four template filings.
+
+**A mandated form produces convergence. A provider left to its own shape converges on nothing, for
+six years running.** The best available evidence for what Japan's 統一的な公表様式 will achieve — and,
+read beside `Trend 671`, for what it will not.
+
+## Trend 674 (`#520`) — 🔴 **All three Japanese filings report AI in exactly the limb the ordinance does not partition, and none in the limb it does**
+
+施行規則 art.18 para 5 attaches 区分 to the AI-attributed **volume** limbs (ix) and (x) and attaches
+**none** to the AI **appeal and reversal** limbs (xii), (xiv), (xvi), (xviii). Measured across the
+three filings: **0 of 3 supply the volume limbs**; **2 of 3 supply all four appeal limbs**.
+
+Pass 155's headline was that the ordinance *demands detail on how much AI moderates and permits a
+bare scalar on how often it is wrong*. **At the implementation layer the filers do the exact
+opposite.** Sharper still: the filer keyed to **no** instrument (LY Corporation — 65(0), 279(8),
+3,186(61), 120(3)) is one of the two supplying the AI appeal figures that the filer keyed to the Act
+(Google) omits entirely.
+
+## Trend 675 (`#521`) — 🥇 **The 42-leaf set IS achievable, and the three filings share only 6 of 42 in common form**
+
+| filing | pages | p155 validator | repaired validator | deficiencies | leaves of 42 |
+|---|---|---|---|---|---|
+| Google LLC / YouTube | 15 | 26 | **27** (28 with `source_format`) | 1 | 16 |
+| Meta Platforms | 47 | 7 | **9** | **9** | **35** |
+| LY Corporation | 72 | 24 | **25** | 1 | 13 |
+| every control arm | — | **0** | 1–2, all C5/C7 | — | — |
+
+Meta covers **35 of 42**. Its seven misses are five sub-items of ordinance para 3 it states it
+cannot disaggregate — *"Meta is currently unable to disaggregate non-actioned Requests by response
+time"* — plus the two AI-volume limbs answered by cross-reference. **Google's omissions are a choice;
+Meta's are a logging limitation it declares in §10.3 in five numbered items. Those are different
+sales.**
+
+But only **6 of 42** leaves are supplied by all three, and all six carry numbers in all three
+(strict and loose agree): requests received, platform totals, self-detected takedowns, suspensions,
+takedown appeals, takedown reversals. **Six of forty-two is not an emerging standard.** A generator
+built to the intersection would satisfy none of the three filers.
+
+## Trend 676 (`#522`) — 🔴 **`curl -sI` was mis-diagnosed here for fifteen passes, and the real failure mode manufactures false positives**
+
+The record said *"403 for everything"*. Measured with a negative control:
+`curl -sI https://github.com/bytedance/deer-flow` returns **`HTTP/1.1 200 Connection Established`**
+— and so does the same command on `…/deer-flow-DOES-NOT-EXIST-158`. **That 200 is the proxy's CONNECT
+reply, printed as though it were the origin's status.** A body request returns 403 for real and fake
+URLs alike; blocked hosts still refuse outright (`www.soumu.go.jp` → `connect_rejected`).
+
+🥇 **The hazard was never that `curl -sI` refuses. It is that it answers 200 for a 404.** Any pass
+that read that 200 as verification would have published a dead URL as verified. **The conclusion
+survives at its sixteenth pass and its stated reason is withdrawn** — which is the more useful
+correction, because the withdrawn reason was the safe one.
+
+## Trend 677 (`#523`) — 🔴 **A secondary roundup's licences were wrong 2 of 4, and both errors ran in the permissive direction**
+
+| repo | roundup | measured |
+|---|---|---|
+| `bytedance/deer-flow` | MIT, 75.2k★ | MIT ✅, **86,794★** (understated by 11,594) |
+| `RayVentura/ShortGPT` | MIT, 8.2k★ | MIT ✅, 8,292★, last push **2025-02-10** |
+| `calesthio/OpenMontage` | MIT, 26.5k★ | 🔴 **AGPL-3.0**, 34,523 B |
+| `ahujasid/blender-mcp` | MIT | 🔴 **GPL-3.0-or-later**, 35,149 B |
+
+**Thirteenth pass on which a roundup's stars or licence proved unusable — and the first on which the
+error's direction was measured.** Both wrong licences were wrong *permissively*: the direction that
+puts a client's proprietary build at risk rather than merely over-constraining it.
+
+🥇 **`158-R3`: two licence files can mean a HISTORICAL licence, not a dual licence.** `blender-mcp`
+ships `LICENSE` (GPL, 35,149 B) **and** `LICENSE-MIT` (1,410 B). Three markers agree:
+`pyproject.toml` says `license = "GPL-3.0-or-later"`, the README badge says GPLv3, and
+`LICENSE-MIT`'s **own first line** reads *"MCP for Blender was released under the MIT License below
+up to and including"* a named version. **The question is never "what licence is this repo" but
+"what licence is the commit I am about to vendor".**
+
+## Trend 678 (`#524`) — 🔴 **`search/repositories` returned "does not exist" for two repositories that exist, and the probe design cost three zeros**
+
+A `repo:` qualifier returned **HTTP 422** — *"the resources do not exist or you do not have
+permission to view them"* — for `calesthio/OpenMontage` and `ahujasid/blender-mcp`. Both exist:
+`git ls-remote` answered `cdf36a07…` and `ed60f22a…`, with a negative control (two invented names)
+returning failure. **A 422 there is a disjunction and this pass measured it choosing the wrong
+disjunct.** Meanwhile `gh api repos/OWNER/NAME` refused **4 of 4** unattached repositories —
+seventh reproduction of `148-R4`, boundary still at the API surface.
+
+And `158-D3`, in this pass's own probes: three census queries combining a multi-word phrase with
+`language:` and `stars:` returned **0**, where the bare terms return **3**, **11** and **4,045**, and
+a positive control in the same batch (`ffmpeg stars:>1000` → 233) proved the channel live. **The
+zero was the query's.** `Pattern 457` caught it; without the control it would have been published as
+scarcity.
+
+---
+
+## Pass 158 scorecard
+
+Sealed in `compose/predictions_pass158.md`, **pushed before the first search** (commit `c52ceaa`,
+verified against the remote by `git ls-remote`). **8 HIT — 1 REFUTED — 2 PARTIAL — 1 NOT TESTED.**
+
+| id | verdict | evidence |
+|---|---|---|
+| `158-P0` | **HIT** | nothing on disk; ~560 MB repo re-retrieved as a 158 MB sparse checkout; all four PDFs **byte-identical** to pass 157's sha256 |
+| `158-P1` | **HIT** | Meta **7** C3 failures (< 10); control **0**; 35 of 42 leaves |
+| `158-P1a` | **HIT** | LY Corporation fails **C1 outright** — 2 C1, 8 C2, 11 C3, 3 C5 = 24 (25 repaired) |
+| `158-P1b` | **HIT** | **6 of 42** in common form (< 8); strict and loose agree |
+| `158-P2` | **HIT, to the number** | YouTube **26 → 27** with C5 repaired; 28 with `source_format`; controls still clean on everything writable |
+| `158-P2a` | **HIT** | C8 and C9 both fire; Meta carries **9 deficiencies** against 9 failures |
+| `158-P3` | 🟡 **PARTIAL** | **97.8 % retained** ✅; additive for Naver (100 %) and **not** for Kakao (one label dropped) ❌ — the stability limb hit, the additivity limb half |
+| `158-P4` | **HIT**, larger than sealed | **9** instruments never recorded, not 2; plus NY and India corroboration |
+| `158-P5` | 🔴 **REFUTED** | `afkzonagroup/rationale`: schema + builder + validator, Apache-2.0, 0★ |
+| `158-P6` | **HIT** | Colombia probed-and-empty; 指針 **not probed**; recorded as different entries |
+| `158-P7` | **HIT** | LATAM: Brazil only; Argentina 3395-D-2026 a bill; CGI.br guidelines non-binding |
+| `158-P8` | ⬜ **NOT TESTED** | the 指針's text was **not probed this pass**. Under `151-R9` that is not the same entry as probed-and-empty, and it is not scored as a hit |
+| `158-P9` | **HIT** | three defects, **`158-D2` in the ORACLE** not the code |
+| `158-P10` | 🟡 **PARTIAL — conclusion held, reason withdrawn** | `curl -sI` still unusable (16th pass) but it returns **200 for a 404**, not 403 |
+| `158-P11` | **HIT** | `gh api repos/…` refused 4 of 4; seventh reproduction |
+
+**The line this pass most wanted to lose, and did.** `158-P5` was sealed for the fourth consecutive
+pass predicting no generator and no schema in the wild. One exists, it is permissively licensed, and
+it was missed for four passes by a census method this KB chose. 🥇 **Four passes of "we checked"
+were four passes of "we checked the top of a ranking".**
+
+**What would have made this pass a failure, from the seal:** *"scoring Meta and LY Corporation
+without a control arm per report."* Three controls were built and all three earned their cost —
+`158-D1` was caught by Meta's control, `158-D2` was a defect **in** LY Corporation's control, and the
+peer-filer control on EU sections 08/09 is what turned an empty CSV from a possible extraction bug
+into `Trend 671`.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+* **`158-G1`** — **the 指針's final text was NOT PROBED this pass.** `157-G3` carried unchanged. Not
+  probed is not probed-and-empty.
+* **`158-G2`** — **Colombia probed and returned nothing relevant** on a platform-reporting or
+  synthetic-media duty. Probed-and-empty.
+* **`158-G3`** — **41 of 54 corpus directories remain unopened.** Eleven were opened this pass; the
+  rest — `apple-transparency`, `microsoft-lerr`, `meta-cser`, `tiktok-cger`, `shein-transparency`,
+  `snap-transparency`, `pornhub`, `xnxx`, `xvideos`, `zalando`, `temu`, `aliexpress`,
+  `google-traffic`, `google-user-data`, `github-transparency`, `wikimedia`, `whatsapp-channels`,
+  `state-tos-stats`, `regional-transparency`, `korea-transparency`, `dsa-tdb`, `pdf-reports` and
+  others — are **not probed**.
+* **`158-G4`** — **the enforcement actions are still mirrored nowhere.** Japan's 勧告 of 2026-07-24
+  and Singapore's warnings to TikTok and X were both read from press coverage, not from a primary or
+  mirrored document. The repository channel now reaches statutes, ordinances, ministry pages,
+  ministry digests, **three regulated parties' filings and 85 EU workbooks — and still not a single
+  enforcement action.** Carried from `157-G5`, now true of two jurisdictions.
+* **`158-G5`** — **`LINE`'s EU workbook was read by section SIZE, not by content.** The six empty
+  sections are empty; the five populated ones were not parsed. Whether `LINE`'s populated sections
+  satisfy (EU) 2024/2835 is **not measured**.
+* **`158-G6`** — **the Korea measurement is bounded by a closed vocabulary.** 27 candidate labels,
+  hand-written, harvested from the documents and printed for checking. A label present in neither
+  year's vocabulary is invisible, so **RETAINED is an upper bound** and ADDITIVE is unproven outside
+  the set. Controls discriminate (template filers 22–24/27, Google 0/27) but do not close this.
+* **`158-G7`** — **`157-G4` stands**: the 3-vs-5 recipient contradiction is unresolved, not probed
+  again this pass.
+
+## Nominations for pass 159 (media reads its own first)
+
+1. 🥇🥇🥇 **PARSE THE 85 WORKBOOKS AND BUILD THE CROSS-JURISDICTION LEAF MAP.** This pass counted the
+   EU filers and read exactly one section's *byte count*. The corpus holds 85 platforms × 11
+   normalised CSVs with canonical English section order. **Prediction to seal: sections 08
+   (automated means) and 09 (human resources) are the two most frequently empty of the eleven across
+   all 85 filers, and at least 20 % of filers leave at least one of them empty.** Falsifier: they are
+   populated at the same rate as the rest, which would make `Trend 671` a fact about LY Corporation
+   rather than about templates. **Then map the 11 EU sections onto Japan's 42 leaves and publish the
+   crosswalk** — that artefact is the product this KB has been circling for five passes, and every
+   input is local once the sparse checkout is made.
+2. 🥇🥇 **CLOSE `158-G5`: DOES `LINE`'s EU FILING PASS ITS OWN TEMPLATE?** Five populated sections,
+   45,883 bytes, a fixed schema and a reference implementation under GPL-2.0 to read it against.
+   **Prediction to seal: at least one of the five populated sections fails (EU) 2024/2835 on a
+   required field, and the failure is of the same TYPE as the Japanese ground — a required matter
+   missing rather than a wrong figure.** Cheap, local, and it tests whether "missing" is the
+   universal failure mode of this duty or a Japanese artefact.
+3. 🥇 **RUN `validate_v2.py`'s C8/C9 AGAINST ALL THREE FILINGS' DEFICIENCIES AND PRICE THEM.** Meta
+   carries **9 deficiencies against 9 failures** — a one-to-one ratio nobody predicted. **Prediction
+   to seal: across the three filings, deficiencies outnumber failures for the most complete filer and
+   are outnumbered for the least complete, i.e. deficiency density RISES with conformance.** If it
+   holds, the sales argument inverts: the better a client's filing, the more of its remaining risk is
+   substance rather than presence.
+4. 🟡 **TAIWAN'S OPEN DATA, AND THE JOIN NOBODY HAS MADE.** Art. 42's DNS-suspension registry is
+   government open data, one row per domain with category, legal basis and requesting unit — **the
+   only machine-readable enforcement output on this plane**. **Prediction to seal: it can be joined
+   to at least one platform's own filing on a shared key (domain, category or period), making
+   Taiwan the first jurisdiction where enforcement and self-report can be reconciled.** Falsifier: no
+   shared key, which is itself worth knowing before anyone promises a regulator a reconciliation.
+5. **Carried, unresolved:** `158-G1` (指針 not probed), `158-G3` (**41 directories not probed**),
+   `158-G4` (**no enforcement action mirrored anywhere, now two jurisdictions**), `158-G6` (closed
+   Korean vocabulary), `157-G4` / `156-G1` (3-vs-5 contradiction), `154-G3` (Vietnam's labelling
+   limb), `154-G4` (`tdhd` untested, 6th pass), `153-G2` (encypher-c2pa licence unread),
+   **`151-G1` — no agent decides, 11th pass**, `151-G4` (ten dangling `policy_packs` names),
+   `142-G7` (**PL 2338/2023, 18 passes** — floor vote deferred to February 2027), `141-G3`
+   (**19 passes**), `131-G1`, **eur-lex (50th pass — and note that `afkzonagroup/rationale` cites
+   article-level EUR-Lex URLs throughout, so the gap is the CHANNEL, not the citations)**.
+   **`G66-7` remains DISCHARGED.**
+6. 🔴 **DECLINED AND NOT RE-NOMINATED, a seventh pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH. Nothing was pushed upstream, no comment was filed, and this pass again
+   declines to report to 総務省 that art. 18's cross-references go stale on 2027-03-01 — now while
+   holding three scored filings, a 27-count conformance failure and a measured demonstration that
+   the template Japan is about to mandate will not fill the two sections everyone leaves empty.
+   **Left for a human.** `p151_diagnostic_1site.patch` remains **unsent**.
+7. **Unusable-token list — this pass's additions first:** 🥇 **`curl -sI`'s 200 as verification**
+   (`158-R2` — it returns `200 Connection Established` for a URL that does not exist; the fifteen-pass
+   "403 for everything" diagnosis is withdrawn as the *reason* and the conclusion stands);
+   🥇 **a `search/repositories` 422 as evidence of non-existence** (`158-R1` — two repositories with
+   live SHAs); 🥇 **a stars-ordered census as coverage** (`158-R4` — a 0-star Apache-2.0 generator
+   was invisible for four passes); 🥇 **the FIRST licence file as identity when the second is DATED**
+   (`158-R3` — `LICENSE-MIT` was a historical grant; `154-R5` upgraded); 🥇 **a mandated template as
+   a remedy for missing figures** (`158-R5` — 6 of 11 sections empty under the best-specified regime
+   on Earth); 🥇 **a nomination's claim about what is on disk** (`158-P0` — an unattended pass does
+   not inherit a container); 🥇 **a report-level control arm for a filing keyed to no instrument**
+   (`158-D2`/`158-R7` — what is absent is the keying, so the control must synthesise the whole item
+   set); 🥇 **a multi-term query plus two qualifiers** (`158-D3` — 0 where the bare terms give 3, 11
+   and 4,045); plus all carried: a gap scoped to one jurisdiction published as a global one
+   (`157-R2`), a bare document number as a search token (`157-R1`), `gh api .../contents` as a
+   retrieval channel (`157-R3`, **seventh reproduction**), a validator check that tests ASSERTION as
+   if it tested COMPLIANCE (`157-R4`, **generalised this pass into C8 and C9 — it was never only
+   C5**), a VVR band as an accuracy figure (`157-R5`), `pdftotext` without `-layout` (`157-R6`,
+   **honoured: every extraction this pass used `-layout`**), "the report cites the item" as "the
+   report satisfies the item" (`157-R7`, **reconfirmed: Meta cites 18(5)(ix),(x) and supplies no
+   figure**), a census offset measured on one query and applied to another (`156-R1`), a
+   `search/code` total as a constant (`156-R2`), a hand-computed literal as the sole oracle
+   (`156-R3`), a statutory period rule tested only against its own statute's periods (`156-R4`),
+   "no penalties attached" said of an Act rather than a provision (`156-R5`), a repository licence as
+   the gate on non-copyrightable material (`156-R6`), a 様式 as a serialisation (`156-R7`,
+   **reconfirmed a third time: the EU 様式 is machine-readable and still 6/11 empty**), a nomination
+   whose falsifier lies outside the pass window (`156-R8`), an expectation in a test as verified
+   behaviour (`156-R9`, **honoured three times over**), a statutory item COUNT without its revision
+   (`155-R1`), an item ORDINAL as an identifier (`155-R2`), an Act as the specification of a duty it
+   delegates (`155-R3`), a 区分 obligation read at ITEM level (`155-R4`), infrastructure fitness as
+   SCHEMA fitness (`155-R5`, **reconfirmed: the Commission's platform is GPL-2.0 infrastructure and
+   `rationale` is the Apache-2.0 schema**), `composer.json` as a licence (`155-R6` — note `158-R3`
+   does **not** overturn this: a manifest is not evidence of a licence on its own, it is the
+   tie-breaker when two licence FILES disagree), the AMERICAN spelling alone as a licence probe
+   (`155-R7`), "unpublished" as the status of an instrument under consultation (`155-R8`), a 403 and
+   an NXDOMAIN as the same limit (`155-R9`), a control that re-derives the instrument's own formula
+   (`155-R10`), a decoded-frame hash as a conformance oracle (`154-R1`), an `ffmpeg -ss` seek test as
+   an index oracle (`154-R2`), "patch every offset box" as advice (`154-R3`), an `stco` existence
+   check as a propagator gate (`154-R4`), a licence FILE as identity when there are two (`154-R5`,
+   **upgraded by `158-R3`**), "the binary is absent" as "unobtainable" (`154-R6`), a 403 as evidence
+   of absence (`154-R7`), a statute ARTICLE number as a guide to which duty it contains (`154-R8`),
+   a rider word as a rider screen (`152-R2`), this KB's own prior recommendation as a verified
+   architecture (`152-R1`, **held a SEVENTH pass**), a reference reader as a conformance oracle,
+   `search/code` totals as counts (`152-R3`), a statute's own website as a channel, a
+   specification's silence as its requirement (`151-R1`), a line number from a previous pass as a
+   site (`151-R3`), a format gate measured in one direction (`151-R4`), a registry's membership as an
+   index (`151-R6`), "not probed" and "probed and refused" as the same entry (`151-R9`, **honoured:
+   `158-G1` is NOT PROBED and `158-G2` is probed-and-empty**), a packager's default as an industry
+   default (`150-P1`), licence permissiveness as a proxy for conformance (`150-R2`), a census scoped
+   to "AI regulation" as coverage of a labelling duty (`150-R4`), a prior pass's "installed in this
+   environment" (`149-R1`), a census excluding the reference implementation (`149-R4`), a licence
+   byte count as an identity test (`148-R3`), `gh api repos/...` outside the attached set (`148-R4`),
+   `git ls-remote` as proof of a current owner/name (`147-R3`, **note: controlled this pass and it
+   does discriminate existence — the ban is on reading it as proof of the current NAME**), a
+   case-insensitive substring grep for `c2pa`/`aigc` (`147-R4`), a verbatim quotation without
+   repository, commit and path (`147-R5`, **honoured**), `ffmpeg` in a provenance pipeline without a
+   post-step re-read, a matching LINE as evidence of what code does (`Trend 560`), a two-valued
+   PRESENT/ABSENT verdict (**acted on this pass: the transcriber now has THREE states and the third
+   is worth 2 of Meta's 9 failures**), a secondary roundup's stars or licence (**unusable a
+   THIRTEENTH time, and its error direction measured**), `標識` alone, the first licence filename as
+   identity (`Pattern 414`), `content credentials` as a census query, `c2pa` sorted by stars
+   (**generalised by `158-R4` to ANY stars-ordered census**), `search/repositories` as an
+   organisation census.

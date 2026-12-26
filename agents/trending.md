@@ -9,6 +9,118 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 158) — 🥇🥇🥇 **the same filer, measured in both jurisdictions: LY Corporation leaves 6 of 11 sections EMPTY in the EU's mandated machine-readable template and 29 of 42 leaves unsupplied in Japan, so a template does not produce the figures — it makes their absence countable**
+
+**The plane.** Pass 157 recovered three real Article 28 filings and transcribed one. This pass
+scored all three against one schema, repaired the validator defect pass 157 found in its own
+shipped code, and then — through a corpus directory pass 157 recorded as *not opened* — found the
+same company filing the same duty in Europe.
+
+**The headline, and it is a measurement with a control, not a reading.** LY Corporation files
+Japan's Article 28 duty as a **72-page PDF keyed to no instrument** (fails C1 outright; supplies
+**13 of 42** leaves). The same corporate group files the EU's **harmonised machine-readable
+template** — Implementing Regulation **(EU) 2024/2835**, a fixed **11-section workbook** — for
+`LINE`, as a 45,883-byte Excel file on its own domain. Six of those eleven sections are **0 bytes**:
+
+| section | bytes |
+|---|---|
+| 01 report identification | 392 |
+| 02 categories & names | **0** |
+| 03 member-state orders | 15,140 |
+| 04 notices | 12,547 |
+| 05 own-initiative (illegal) | 8,561 |
+| 06 own-initiative (T&C) | **0** |
+| 07 appeals & recidivism | **0** |
+| 08 automated means | **0** |
+| 09 human resources | **0** |
+| 10 AMAR | **0** |
+| 11 qualitative | 2,046 |
+
+🥇 **The control is what makes this a finding.** Sections 08 and 09 were checked across six peer
+filers in the same batch — wikipedia (5,389 / 2,766 B), reddit (5,593 / 1,056), pinterest
+(10,908 / 4,905), vinted (10,172 / 1,172), linkedin (43,884 / 7,182), roblox (6,504 / 920). **All
+six populate both.** The emptiness is the filer's, not the extractor's. Without that control an
+empty section and a broken extraction look identical — `Pattern 457`, honoured.
+
+🥇🥇 **So the conclusion inverts the one this pass expected to write.** A mandated machine-readable
+template does **not** cause the figures to exist. Sections 08 *automated means* and 09 *human
+resources* are precisely the two limbs **every** Japanese filing fails — the AI-attributed volumes
+(ordinance 18(5)(ix)–(x), supplied by **0 of 3**) and the Japanese-reading reviewer count
+(18(5)(xx)). Japan has no template and gets no figures; the EU has a template **and gets no figures
+from this filer either**. What the template changes is the *cost of detecting the gap*: `wc -c` on
+eleven CSVs finds in one command what took this KB a 373-line validator, a 47-page read and four
+passes to establish for Meta. **Japan's 統一的な公表様式 will convert an unreadable omission into a
+countable one. That is the product, and it is not "fill in the template".**
+
+🥇 **And the inversion has a second limb that cuts the other way.** LY Corporation *does* publish
+AI-attributed **appeal** counts in its Japanese report — 65(0) and 170(0) for Yahoo!知恵袋,
+279(8) and 3,186(61) for LINE OpenChat, 120(3) and 1,249(0) for Yahoo!ニュースコメント — in the
+jurisdiction with **no** template, while leaving the EU's section 07 *appeals and recidivism*
+**empty** in the jurisdiction that mandates one. **The same figure, published where it is not
+demanded in a fixed shape and omitted where it is.**
+
+### The three filings, scored
+
+| filing | pages | p155 validator | repaired validator | deficiencies | leaves of 42 |
+|---|---|---|---|---|---|
+| Google LLC / YouTube | 15 | 26 | **27** (28 with `source_format`) | 1 | 16 |
+| Meta Platforms | 47 | 7 | **9** | **9** | **35** |
+| LY Corporation | 72 | 24 | **25** | 1 | 13 |
+| every control arm | — | **0** | 1–2, all C5/C7 | — | — |
+
+🥇 **`158-P1` HIT: Meta fails 7 of the C3 checks that fail Google 26 times, and covers 35 of 42
+leaves.** The leaf set is achievable. Meta's seven misses are five sub-items of ordinance para 3
+it says in terms it cannot disaggregate — *"Meta is currently unable to disaggregate non-actioned
+Requests by response time"* — plus the two AI-volume limbs it answers by cross-reference. **The
+omissions are a choice at Google and a logged-data limitation at Meta, and the two should not be
+sold the same way.**
+
+🥇 **`158-P1b` HIT at 6 of 42.** Only six leaves are supplied by all three filings, and all six
+carry numbers in all three (strict and loose agree, which is itself the result): requests received,
+platform totals, self-detected takedowns, suspensions, takedown appeals, takedown reversals.
+**Six of forty-two is not a de-facto standard.** A generator targeting the intersection would
+produce a document that satisfies none of the three.
+
+🥇 **`158-P2` HIT to the number sealed: 26 → 27.** With C5 repaired to test the `met` flag rather
+than the mere assertion, the YouTube filing fails **27** checks — exactly the figure sealed before
+the first search — and **28** once `source_format` is declared, because the new C7 decides
+machine-readability from the artefact instead of the claim.
+
+🥇 **Every control arm passes everything a filer can fix by writing.** The 1–2 failures each control
+retains are C5-`met` and C7 — the machine-readability limb, a property of the **file**. **That is
+the only check in this validator no amount of better prose can clear**, and it is the one p155's
+version was silent on.
+
+### Corrections to this KB
+
+🔴 **`157-G1` CLOSED, and New York was never empty.** Pass 157 probed the New York
+transparency-*reporting* question and recorded it empty. New York has **two** live instruments: the
+**Stop Hiding Hate Act (S895B / A6789B)**, which requires social-media platforms with over **$100
+million** in annual revenue and New York users to file **twice-yearly** terms-of-service reports
+with the Attorney General on how they define, moderate and report hateful conduct, racism,
+extremism, disinformation, harassment and foreign political interference — the AG publishes each
+filing as a narrative policy PDF — and the **RAISE Act**, effective **March 2026**, which imposes
+transparency and incident-reporting duties on frontier AI developers. **Third consecutive pass in
+which a jurisdiction recorded as empty turns out to hold a live instrument and the defect is in the
+probe** (India in 157, New York here). The lesson is now a rule rather than an anecdote.
+
+🔴 **North America is NOT "moving backwards", and pass 157's regional reading is corrected.** AB
+587's content-category reporting is permanently enjoined, which is what pass 157 measured. But
+**AB 2013** (Generative AI: Training Data Transparency Act) has been **in force since 2026-01-01**
+and **xAI filed suit against it in January 2026**; **SB 942**'s operative date moved to
+**2026-08-02**; Colorado's slipped to **2027-01-01**; the federal **TAKE IT DOWN Act** required
+takedown processes, user notices, appeals **and trained staff** by **May 2026**; and the Attorney
+General stood up an **AI Litigation Task Force on 2026-01-09** to attack state AI laws. **The duty
+is not being withdrawn, it is being multiplied at state level and litigated from the centre.**
+"Backwards" was one judgment generalised into a direction.
+
+### Scorecard
+
+**8 HIT — 1 REFUTED — 2 PARTIAL — 1 NOT TESTED.** Full table with evidence in `intel/trends.md`
+under **## Pass 158 scorecard**; sealed lines in `compose/predictions_pass158.md`, pushed before
+the first search.
+
+
 ## 2026-12-26 (pass 157) — 🥇🥇🥇 **the first real Article 28 report this KB has ever read fails its validator 26 times, every failure is "a required matter is missing", and the gap is written in the report's own words**
 
 Pass 156 proved the duty is enforced and read none of the enforced documents. **Three were recovered

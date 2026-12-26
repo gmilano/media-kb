@@ -22671,3 +22671,131 @@ and two consecutive passes recorded **India** as empty while G.S.R. 120(E) had b
 
 **Why.** Three of this KB's nine open gaps were channel artefacts, not findings. **Before reading a
 zero as absence, prove it is a zero.**
+
+---
+
+## Pattern 458 — Sell the two sections everyone leaves empty, not the template
+
+**Who for.** Any designated platform filing under the EU harmonised template, Japan's Article 28, or
+both.
+
+**The measurement this rests on.** Across every filing scored on this plane, the same two limbs are
+empty: the **AI-attributed volume** (Japan ordinance 18(5)(ix)–(x); EU workbook section **08
+automated means**) and the **in-country reviewer count** (Japan 18(5)(xx); EU section **09 human
+resources**). `LINE` files the EU's mandated machine-readable workbook with **both at 0 bytes**
+while six peer filers populate both. All three Japanese filings omit the AI volume limbs. Meta
+supplies the reviewer *training* and sets the *count* to null; Google, which fails 26 other checks,
+publishes **293**.
+
+**Why it is the right thing to sell.** Everything else in these templates is drafting — a lawyer and
+a writer can produce it from documents the client already has. Sections 08 and 09 require
+**instrumentation of the moderation stack**: attributing an enforcement action to an automated
+system, and counting reviewers by language competence. **No amount of drafting produces either.**
+
+**The build.**
+
+1. **Attribution tap.** In the enforcement pipeline, stamp every action with `detection_origin`
+   ∈ {proactive_automated, user_report, authority_request, court_order} **and**
+   `automated_contribution` ∈ {decided, flagged_only, none}. Meta's §6.2 shows what happens without
+   the second field: it has the first, which is why it can publish proactive volumes, and must then
+   argue that an AI-attributed figure is not separable because its systems "work together as a
+   system".
+2. **Reviewer census.** Count reviewers by *language competence actually routed to*, not by
+   location or headcount — then publish count **and** training, because the leaf names both.
+3. **Emit to the EU workbook first** (`Pattern 456`), 11 sections, then re-cut for Japan's 42 leaves.
+4. **Gate on `validate_v2.py`'s C8**, which fails a leaf whose name promises a count and whose value
+   carries no number. That check exists because p155's C3 passed Meta's null count.
+
+**What not to promise.** That the template fixes anything. It does not: it makes the gap cost one
+`wc -c` to find. **Sell the figures; the template is the deadline, not the deliverable.**
+
+## Pattern 459 — Build the cross-jurisdiction crosswalk from the EU's 11 sections, because it is the only fixed schema on this plane
+
+**The asset.** Implementing Regulation **(EU) 2024/2835** fixes an 11-section machine-readable
+workbook, and **85 platforms** file on it — enough to treat as a de-facto schema rather than a
+specification. Japan's Article 28 has **42 leaves across 6 items** (7 from 2027-03-01) and **no
+serialisation until the 統一的な公表様式 issues**.
+
+**The recipe.**
+
+```
+EU section                       ->  Japan item / leaves (v2026)
+01 report identification         ->  report-level: publication_year, period, provider
+03 member-state orders           ->  takedown_status.public_authority_* , court_orders_*
+04 notices                       ->  intake_requests.requests_received_count
+                                     art25_notifications.* (8 leaves)
+05 own-initiative (illegal)      ->  takedown_status.self_detected_taken_count
+06 own-initiative (T&C)          ->  takedown_status.user_reported_taken_and_not_taken_count
+07 appeals and recidivism        ->  takedown_status.*appeals*, *reversed_on_appeal* (8 leaves)
+08 automated means               ->  takedown_status.ai_assisted_* (2 leaves)  <-- EMPTY EVERYWHERE
+09 human resources               ->  takedown_status.specialists_*, japanese_reading_reviewers_*,
+                                     staffing_and_technical_measures_description
+11 qualitative                   ->  self_assessment.* (7 leaves), ministerial_catchall
+```
+
+**Key the crosswalk on the statutory cross-reference, never on the ordinal** (`155-R2`): the 2026
+amendment inserts an item at position 5 and renumbers the tail, so a generator keyed on ordinals
+reports the wrong figure under the wrong heading on 2027-03-01.
+
+**The gap the crosswalk exposes, and it is the selling point.** EU section **02 categories & names**
+and **10 AMAR** have no Japanese counterpart, and Japan's `art25_notifications` 8-leaf structure —
+seven-day decision windows, actioned and non-actioned, with a proviso reason — has **no EU
+counterpart at all**. **A client who files both does not have one dataset with two renderings; it
+has one dataset, one superset and one disjoint region.** Say so before quoting.
+
+## Pattern 460 — Three states, not two, and declare which one you chose
+
+**The defect this replaces.** Pass 157's transcriber had PRESENT and ABSENT. Meta's §6.2 cites
+ordinance limbs (ix) and (x), supplies no figure, and points to two tables elsewhere in the same
+document. PRESENT manufactures a pass. ABSENT manufactures a failure the document did not commit.
+
+**The rule.** Every leaf carries one of:
+
+| state | test | effect |
+|---|---|---|
+| `supplied` | the document gives the figure or description the leaf names | counts |
+| `by_reference` | the limb is cited, no figure given, the reader is sent elsewhere **in the same document** | **declare it; it moved Meta's count by 2 of 9** |
+| `partial` | the leaf names a count AND a description and only one is given | C8 deficiency, not a C3 failure |
+
+**And publish both arms.** A transcription whose by-reference policy is implicit is a transcription
+whose headline number is an opinion. State the policy, give the count under each, and let the reader
+pick.
+
+## Pattern 461 — One control arm per document, and synthesise the keying when the keying is what is missing
+
+**Three controls, three lessons, one pass.**
+
+1. **Meta's control caught `158-D1`.** Eight appeal leaves were built into a dict and never written
+   into the item. The control was built to fail on nothing and failed on exactly those eight.
+   Without it, **the one filer that supplies all eight AI appeal limbs would have been published as
+   omitting them** — the exact opposite of the truth.
+2. **LY Corporation's control WAS the defect (`158-D2`).** Built from report-level placeholders
+   alone, it failed 20 — and those 20 were the adapter's. For a filing keyed to **no** instrument,
+   what is absent **is the keying**, so the control must synthesise the whole item set from the
+   schema or it is not a control.
+3. **The peer-filer control turned a bug into a finding.** `LINE`'s EU sections 08 and 09 are 0
+   bytes. Six peers were checked in the same batch and all six populate both. **Without that, an
+   empty CSV and a broken extractor are indistinguishable** (`Pattern 457`).
+
+**The rule, stated as a gate:** *no document is scored until a control arm for that document passes
+0, and no zero is reported until a positive control in the same batch returns non-zero.*
+
+## P71 — The channel law, third revision: what `curl`, `search/repositories` and `gh api` each actually answer
+
+**Supersedes the "`curl -sI` 403s for everything" entry carried for fifteen passes.** That entry was
+true of blocked hosts and false as a general account, and the general account mattered because the
+real behaviour **manufactures false positives**.
+
+| channel | question it actually answers | verdict |
+|---|---|---|
+| `curl -sI <url>` | "did the proxy open a tunnel?" | 🔴 **unusable.** Returns `HTTP/1.1 200 Connection Established` for a URL that **does not exist**. The 200 is the proxy's CONNECT reply |
+| `curl -s -w %{http_code}` | — | 🔴 403 for real and fake alike |
+| `gh api repos/OWNER/NAME` | — | 🔴 refused outside the attached set, 4 of 4 (7th reproduction of `148-R4`) |
+| `gh api search/repositories q=repo:…` | "is it in the search index?" | 🟡 **not an existence oracle.** 422 *"do not exist or you do not have permission"* for 2 repositories with live SHAs |
+| `gh api search/repositories q=<terms>` | stars, licence, push date — **for what it returns** | ✅ usable, **never stars-ordered as coverage** (`158-R4`) |
+| `git ls-remote <url> HEAD` | "is there a repository here now?" | ✅ **the existence oracle.** Controlled: 2 invented names failed, 4 real ones returned SHAs. Still not proof of the current *name* (`147-R3`) |
+| `git clone --filter=blob:none --no-checkout` + sparse | retrieval | ✅ **the retrieval channel.** 504 KB metadata, then only the paths you ask for |
+| `git cat-file -p HEAD:path` | read one file, check out nothing | ✅ cheapest read on a large repository |
+
+**The one-line rule:** *existence comes from `git ls-remote`, content from `git clone`/`cat-file`,
+metadata from `search/repositories` — and nothing comes from `curl`.*

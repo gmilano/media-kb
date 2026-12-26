@@ -10,6 +10,71 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 158) — 🥇🥇🥇 **the infrastructure finding: the generator this KB sealed as non-existent four passes running is Apache-2.0, 1,709 lines, and has ZERO stars — and the corpus holds 85 platforms filing the EU's 11-section machine-readable workbook**
+
+> This file tracks **infrastructure and platform** repos; `agents/trending.md` carries the same
+> pass's agent-side and regulatory findings.
+
+🥇🥇🥇 **`158-P5` REFUTED.** Four consecutive passes sealed "0 generators, 0 schemas" for the
+report duty. [`afkzonagroup/rationale`](https://github.com/afkzonagroup/rationale) — **Apache-2.0,
+0 stars, pushed 2026-12-20, 484 KB** — is an SDK for providers to **submit** statements of reasons
+to the Commission's DSA Transparency Database. It ships a **1,144-line versioned JSON schema**
+(`schemaVersion`, `schemaEffective`, `territorialPresets`, `attributes`, `decisionGroup`,
+`notAccepted`), a **192-line builder**, a **373-line validator**, generated OpenAPI types and a
+queue/retry/drain submission path, in TypeScript and Python with **no runtime dependencies**. It
+cites DSA Art. 17(1)–(3), 24(5), 3(i), 92, 93(2) and the Art. 19 micro/small carve-out with
+article-level EUR-Lex links.
+
+🥇 **`158-R4` — and the reason no earlier pass found it is this KB's own census method.** Every
+census here was ordered by stars. **A 0-star repository is the last row of a stars-ordered result
+and the first casualty of a `per_page` cut.** It surfaced only because `DSA transparency database`
+returned **11 rows** and all eleven were read. *Any* stars-ordered census, on any plane, is blind
+to whatever was published last week.
+
+**The distinction, so the refutation is not overstated:** `rationale` generates a **per-decision**
+statement of reasons under Art. 24(5). It is **not** an annual-report generator and says nothing
+about Japan's 42 leaves. The surviving claim is narrower — *no generator exists for an annual
+platform transparency REPORT* — and the claim that died is the one this KB published.
+
+### 🥇🥇 The EU harmonised template, quantified for the first time here
+
+Implementing Regulation **(EU) 2024/2835** fixes an **11-section machine-readable workbook**
+(tables 1–11). The corpus holds **85 platforms** filing in it — from `wikipedia`, `reddit`,
+`linkedin`, `pinterest`, `vinted`, `roblox` and `shopify` down to eight separate Miniclip games —
+each normalised to one CSV per section regardless of the source language or whether the original
+was `.xlsx`, legacy `.xls` or a `.zip` of CSVs. **Pass 157 established that the EU named a
+serialisation in 2024; this pass counts who actually files on it.**
+
+🔴 **And it shows what a template does not fix.** `LINE` (LY Corporation) files that workbook —
+45,883 B, Art. 15, CY2025, on `lycorp.co.jp` — with **6 of 11 sections at 0 bytes**, including
+**08 automated means**, **09 human resources** and **07 appeals and recidivism**. Six peer filers
+populate 08 and 09 in the same batch (920 B – 43,884 B), so the emptiness is the filer's. **The
+same company's Japanese Article 28 filing fails C1 outright and supplies 13 of 42 leaves.** A
+mandated machine-readable template does not produce figures. It makes their absence cost one
+`wc -c` to find.
+
+### Corpus directories opened this pass (`157-G2`, closed)
+
+Pass 157 left **48 of 52** directories unopened and recorded them as *not probed*. Nine hold
+filings under instruments this KB had **never recorded**:
+
+| directory | instrument | region | status |
+|---|---|---|---|
+| `au-esafety` | Basic Online Safety Expectations transparency notices, *Online Safety Act 2021* Pt 4 | APAC | legally enforceable notices, civil penalties; AI-companion-app sweep Oct 2025 |
+| `singapore-online-safety` | IMDA Code of Practice for Online Safety, *Broadcasting Act 1994* s.45 | APAC | 6 designated services; annual filings + IMDA's own benchmarking report |
+| `taiwan-anti-fraud` | 詐欺犯罪危害防制條例 ("打詐專法") Art. 42 | APAC | in force Jul 2024; DNS-suspension registry published as **open data** |
+| `china-ciirc` | CAC 12377 違法和不良信息舉報中心 monthly 全国网络举报受理情况 | APAC | monthly series, split by receiving body |
+| `china-12321` | MIIT / Internet Society 12321 spam & nuisance bulletin | APAC | monthly 2016-09 → **discontinued 2019-02** |
+| `turkey-law5651` | Law No. 5651 Additional Art. 4 | EMEA | six-monthly; >1 M daily accesses threshold; Art. 9/9-A vs 8/8-A streams |
+| `tco-regulation` | Reg. (EU) 2021/784 Arts. 7 & 8 | EMEA | in application since 2022-06-07; duties on **hosts and on Member States** |
+| `ai-training-transparency` | EU AI Act Art. 53(1)(d), Reg. (EU) 2024/1689 | EMEA | in force 2025-08-02; AI Office template; 26 signatories, **Meta the holdout** |
+| `ca-ab2013` | California *Generative AI: Training Data Transparency Act* | North America | **in force 2026-01-01**; narrative disclosure; **xAI suit filed Jan 2026** |
+
+Plus `ny-tos-reports` (New York **Stop Hiding Hate Act**, twice-yearly, >$100 M revenue) and
+`india-it-rules` (147 raw files), which between them close `157-G1` and corroborate pass 157's
+India correction.
+
+
 ## 2026-12-26 (pass 157) — 🥇🥇🥇 **the infrastructure finding: the EU already specified the serialisation Japan is only now designing, and a real harmonised filing proves it — while the channel that delivered every primary document this pass is 3/3 unlicensed**
 
 **The headline correction to this KB.** Pass 155 opened `155-G3` — *no instrument names a

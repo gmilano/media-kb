@@ -1,0 +1,771 @@
+{
+ "report_id": "meta-japan-art28-2025h2",
+ "provider": "Meta Platforms, Inc.",
+ "service": "Facebook / Instagram / Threads",
+ "source_grade": "PRIMARY — the published report itself, read verbatim",
+ "source": "krmayn/dsa-transparency-data :: japan-info-platform/raw/meta-japan-idpa-2026.pdf (963,876 B, 47 pp)",
+ "source_format": "pdf",
+ "arm": "as-published",
+ "publication_year": "令和7年度",
+ "period": "2025-07-30..2026-03-31",
+ "published": "2026-05-31",
+ "statutory_item_count": 6,
+ "publication_requirements": [
+  {
+   "ja": "インターネットを利用するものであること",
+   "met": true,
+   "how": "published as a PDF on the provider's transparency site"
+  },
+  {
+   "ja": "電子情報処理組織により判読できるものであること",
+   "met": false,
+   "how": "PDF prose and rendered tables; no machine-readable serialisation offered. met=False is the honest value and p155 validate.py's C5 cannot see it — 157-D2, repaired in validate_v2.py."
+  }
+ ],
+ "publication_deadline_computed": "2026-05-31",
+ "items": [
+  {
+   "key": "intake_requests",
+   "ordinal": 1,
+   "statute_cite": "法第二十三条",
+   "data": {
+    "requests_received_count": {
+     "partition": "reason × service",
+     "values": {
+      "Right to honor & Feelings of honor": {
+       "Facebook": 2458,
+       "Instagram": 3070,
+       "Threads": 509
+      },
+      "Invasion of privacy": {
+       "Facebook": 1126,
+       "Instagram": 1274,
+       "Threads": 323
+      },
+      "Peace in personal life": {
+       "Facebook": 814,
+       "Instagram": 897,
+       "Threads": 190
+      },
+      "Portrait rights": {
+       "Facebook": 251,
+       "Instagram": 1869,
+       "Threads": 407
+      },
+      "Right to one's name": {
+       "Facebook": 652,
+       "Instagram": 321,
+       "Threads": 15
+      },
+      "Right of publicity": {
+       "Facebook": 217,
+       "Instagram": 43,
+       "Threads": 8
+      },
+      "Trademarks, Copyrights, and neighboring rights": {
+       "Facebook": 1338662,
+       "Instagram": 150211,
+       "Threads": 2607
+      },
+      "Business interests": {
+       "Facebook": 358,
+       "Instagram": 222,
+       "Threads": 53
+      },
+      "Total": {
+       "Facebook": 1344304,
+       "Instagram": 156048,
+       "Threads": 3705
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "art25_notifications",
+   "ordinal": 2,
+   "statute_cite": "法第二十五条",
+   "data": {
+    "art25p1i1_notified_count": {
+     "partition": "reason × service",
+     "values": {
+      "Right to honor & Feelings of honor": {
+       "Facebook": 354,
+       "Instagram": 638,
+       "Threads": 63
+      },
+      "Invasion of privacy": {
+       "Facebook": 203,
+       "Instagram": 684,
+       "Threads": 97
+      },
+      "Peace in personal life": {
+       "Facebook": 84,
+       "Instagram": 272,
+       "Threads": 20
+      },
+      "Portrait rights": {
+       "Facebook": 109,
+       "Instagram": 932,
+       "Threads": 203
+      },
+      "Right to one's name": {
+       "Facebook": 72,
+       "Instagram": 118,
+       "Threads": 1
+      },
+      "Right of publicity": {
+       "Facebook": 21,
+       "Instagram": 7,
+       "Threads": 0
+      },
+      "Trademarks, Copyrights, and neighboring rights": {
+       "Facebook": 647624,
+       "Instagram": 35455,
+       "Threads": 850
+      },
+      "Business interests": {
+       "Facebook": 33,
+       "Instagram": 65,
+       "Threads": 6
+      },
+      "Total": {
+       "Facebook": 648391,
+       "Instagram": 37243,
+       "Threads": 1037
+      }
+     }
+    },
+    "art25p1_proviso_not_notified_reason": {
+     "partition": "reason",
+     "values": {
+      "Duplicate notifications": "a prior notification had been sent to the same reporter for a substantially similar action",
+      "Fraudulent reports": "notifying the reporter could reveal sensitive information about Meta's detection infrastructure"
+     }
+    },
+    "art25p2_front_i1_notified_count": {
+     "partition": "reason × service",
+     "values": {
+      "Right to honor & Feelings of honor": {
+       "Facebook": 67,
+       "Instagram": 436,
+       "Threads": 11
+      },
+      "Invasion of privacy": {
+       "Facebook": 17,
+       "Instagram": 41,
+       "Threads": 6
+      },
+      "Peace in personal life": {
+       "Facebook": 4,
+       "Instagram": 12,
+       "Threads": 2
+      },
+      "Portrait rights": {
+       "Facebook": 25,
+       "Instagram": 153,
+       "Threads": 25
+      },
+      "Right to one's name": {
+       "Facebook": 9,
+       "Instagram": 5,
+       "Threads": 0
+      },
+      "Right of publicity": {
+       "Facebook": 1,
+       "Instagram": 0,
+       "Threads": 0
+      },
+      "Trademarks, Copyrights, and neighboring rights": {
+       "Facebook": 677,
+       "Instagram": 563,
+       "Threads": 2
+      },
+      "Business interests": {
+       "Facebook": 2,
+       "Instagram": 8,
+       "Threads": 2
+      },
+      "Total": {
+       "Facebook": 778,
+       "Instagram": 1065,
+       "Threads": 23
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "art27_sender_notice",
+   "ordinal": 3,
+   "statute_cite": "法第二十七条",
+   "data": {
+    "notice_measures_taken_count": {
+     "partition": "measure_type × violation_type × service",
+     "values": {
+      "actions_on_content_Ord18_4_i": {
+       "Local Law Violations": {
+        "Facebook": 11890,
+        "Instagram": 3741,
+        "Threads": 342
+       },
+       "Adult Nudity and Sexual Activity": {
+        "Facebook": 73810,
+        "Instagram": 249245,
+        "Threads": 48486
+       },
+       "Adult Sexual Exploitation": {
+        "Facebook": 8703,
+        "Instagram": 10440,
+        "Threads": 1540
+       },
+       "Adult Sexual Solicitation and Sexually Explicit Language": {
+        "Facebook": 37021,
+        "Instagram": 95171,
+        "Threads": 115445
+       },
+       "Bullying and Harassment": {
+        "Facebook": 8904,
+        "Instagram": 19404,
+        "Threads": 18161
+       },
+       "Child Sexual Exploitation, Abuse, and Nudity": {
+        "Facebook": 55620,
+        "Instagram": 51907,
+        "Threads": 7966
+       },
+       "Dangerous Organizations and Individuals": {
+        "Facebook": 10376,
+        "Instagram": 7931,
+        "Threads": 1623
+       },
+       "Fraud and Deception": {
+        "Facebook": 112817,
+        "Instagram": 25229,
+        "Threads": 170905
+       },
+       "Hateful Conduct": {
+        "Facebook": 4156,
+        "Instagram": 3189,
+        "Threads": 16205
+       },
+       "Human Exploitation": {
+        "Facebook": 36456,
+        "Instagram": 10656,
+        "Threads": 1529
+       },
+       "Intellectual Property": {
+        "Facebook": 39321,
+        "Instagram": 60103,
+        "Threads": 2350
+       },
+       "Restricted Goods and Services": {
+        "Facebook": 2285,
+        "Instagram": 357,
+        "Threads": 642
+       },
+       "Spam": {
+        "Facebook": 420954,
+        "Instagram": 151519,
+        "Threads": 1059618
+       },
+       "Suicide and Self-Injury": {
+        "Facebook": 11949,
+        "Instagram": 66468,
+        "Threads": 3071
+       },
+       "Violence and Incitement": {
+        "Facebook": 3566,
+        "Instagram": 5116,
+        "Threads": 8274
+       },
+       "Violent and Graphic Content": {
+        "Facebook": 584,
+        "Instagram": 295,
+        "Threads": 69
+       },
+       "Total (including other violations)": {
+        "Facebook": 891693,
+        "Instagram": 798330,
+        "Threads": 1461097
+       }
+      },
+      "actions_on_accounts_Ord18_4_i": {
+       "Local Law Violations": {
+        "Facebook": 9,
+        "Instagram": 336,
+        "Threads": 184
+       },
+       "Account Integrity and Authentic Identity": {
+        "Facebook": 10883834,
+        "Instagram": 3827805,
+        "Threads": 331704
+       },
+       "Adult Sexual Solicitation and Sexually Explicit Language": {
+        "Facebook": 3271,
+        "Instagram": 13898,
+        "Threads": 270
+       },
+       "Child Sexual Exploitation, Abuse, and Nudity": {
+        "Facebook": 12775,
+        "Instagram": 109667,
+        "Threads": 177
+       },
+       "Fraud and Deception": {
+        "Facebook": 49801,
+        "Instagram": 72014,
+        "Threads": 896
+       },
+       "Spam": {
+        "Facebook": 152018,
+        "Instagram": 513073,
+        "Threads": 1047
+       },
+       "Total (including other violations)": {
+        "Facebook": 11199182,
+        "Instagram": 4690678,
+        "Threads": 334361
+       }
+      }
+     }
+    },
+    "notice_measures_omitted_reason": {
+     "partition": "reason",
+     "values": {
+      "Safety and risk considerations": "notice could expose victims or reporters to secondary harm",
+      "Interfering with a criminal investigation": "notice could interfere with an ongoing law-enforcement investigation",
+      "Exposing sensitive enforcement information": "notice could let bad actors circumvent detection"
+     }
+    }
+   }
+  },
+  {
+   "key": "takedown_status",
+   "ordinal": 4,
+   "statute_cite": "法第二十八条第四号",
+   "data": {
+    "total_senders_or_suspended_senders_and_method": {
+     "pieces_of_content": {
+      "Facebook": "633.5 million",
+      "Instagram": "4.2 billion",
+      "Threads": "550.3 million"
+     },
+     "monthly_active_accounts": {
+      "Facebook": "22.1 million",
+      "Instagram": "82.0 million",
+      "Threads": "20.6 million"
+     },
+     "method": "posts published by users located in Japan during the reporting period, cross-posts and reposts excluded; MAU = average of month-end 28-day actives; location estimated from IP address and self-reported location"
+    },
+    "user_reported_taken_and_not_taken_count": {
+     "partition": "reporting_reason × service",
+     "covers": "taken only",
+     "values": {
+      "Adult Nudity and Sexual Activity": {
+       "Facebook": 11117,
+       "Instagram": 49182,
+       "Threads": 3448
+      },
+      "Adult Sexual Exploitation": {
+       "Facebook": 8464,
+       "Instagram": 38001,
+       "Threads": 3643
+      },
+      "Adult Sexual Solicitation and Sexually Explicit Language": {
+       "Facebook": 3592,
+       "Instagram": 41927,
+       "Threads": 5294
+      },
+      "Bullying and Harassment": {
+       "Facebook": 4081,
+       "Instagram": 14756,
+       "Threads": 11418
+      },
+      "Child Sexual Exploitation, Abuse, and Nudity": {
+       "Facebook": 9294,
+       "Instagram": 37311,
+       "Threads": 2770
+      },
+      "Dangerous Organizations and Individuals": {
+       "Facebook": 3875,
+       "Instagram": 4050,
+       "Threads": 1810
+      },
+      "Fraud and Deception": {
+       "Facebook": 10647,
+       "Instagram": 118104,
+       "Threads": 29949
+      },
+      "Hateful Conduct": {
+       "Facebook": 5297,
+       "Instagram": 10455,
+       "Threads": 21087
+      },
+      "Human Exploitation": {
+       "Facebook": 727,
+       "Instagram": 525,
+       "Threads": 109
+      },
+      "Restricted Goods and Services": {
+       "Facebook": 242,
+       "Instagram": 290,
+       "Threads": 275
+      },
+      "Spam": {
+       "Facebook": 16,
+       "Instagram": 5928,
+       "Threads": 0
+      },
+      "Suicide and Self-Injury": {
+       "Facebook": 1353,
+       "Instagram": 6930,
+       "Threads": 1193
+      },
+      "Violence and Incitement": {
+       "Facebook": 3734,
+       "Instagram": 5815,
+       "Threads": 7985
+      },
+      "Violent and Graphic Content": {
+       "Facebook": 3325,
+       "Instagram": 4996,
+       "Threads": 4037
+      },
+      "Total (including other violations)": {
+       "Facebook": 67022,
+       "Instagram": 377437,
+       "Threads": 94030
+      }
+     }
+    },
+    "self_detected_taken_count": {
+     "partition": "violation_type × service",
+     "values": {
+      "Adult Nudity and Sexual Activity": {
+       "Facebook": 71739,
+       "Instagram": 233348,
+       "Threads": 46999
+      },
+      "Adult Sexual Exploitation": {
+       "Facebook": 7920,
+       "Instagram": 8920,
+       "Threads": 1156
+      },
+      "Adult Sexual Solicitation and Sexually Explicit Language": {
+       "Facebook": 33891,
+       "Instagram": 70307,
+       "Threads": 108948
+      },
+      "Bullying and Harassment": {
+       "Facebook": 2182,
+       "Instagram": 2656,
+       "Threads": 1408
+      },
+      "Child Sexual Exploitation, Abuse, and Nudity": {
+       "Facebook": 54436,
+       "Instagram": 44764,
+       "Threads": 6459
+      },
+      "Dangerous Organizations and Individuals": {
+       "Facebook": 9926,
+       "Instagram": 7604,
+       "Threads": 1196
+      },
+      "Fraud and Deception": {
+       "Facebook": 109037,
+       "Instagram": 19689,
+       "Threads": 162147
+      },
+      "Hateful Conduct": {
+       "Facebook": 615,
+       "Instagram": 574,
+       "Threads": 1410
+      },
+      "Human Exploitation": {
+       "Facebook": 35699,
+       "Instagram": 9761,
+       "Threads": 1323
+      },
+      "Intellectual Property": {
+       "Facebook": 16231,
+       "Instagram": 13131,
+       "Threads": 139
+      },
+      "Restricted Goods and Services": {
+       "Facebook": 1942,
+       "Instagram": 257,
+       "Threads": 430
+      },
+      "Spam": {
+       "Facebook": 419218,
+       "Instagram": 148859,
+       "Threads": 1052737
+      },
+      "Suicide and Self-Injury": {
+       "Facebook": 11382,
+       "Instagram": 63345,
+       "Threads": 2538
+      },
+      "Violence and Incitement": {
+       "Facebook": 1508,
+       "Instagram": 2725,
+       "Threads": 902
+      },
+      "Violent and Graphic Content": {
+       "Facebook": 517,
+       "Instagram": 170,
+       "Threads": 33
+      },
+      "Total (including other violations)": {
+       "Facebook": 822163,
+       "Instagram": 660882,
+       "Threads": 1390718
+      }
+     }
+    },
+    "public_authority_requests_count": {
+     "partition": "reason × requesting_agency",
+     "values": {
+      "Gambling and F&S etc. (National Police Agency)": 1216,
+      "Unlicensed Money Lending, Illegal Regulated Services etc. (Financial Services Agency)": 5,
+      "Human exploitation, Discrimination, Bullying and Harassment etc. (Ministry of Justice)": 10
+     }
+    },
+    "public_authority_taken_and_not_taken_count": {
+     "partition": "reason × requesting_agency × service",
+     "covers": "actioned/no-action supplied; content vs account not disaggregated",
+     "values": {
+      "Gambling and F&S etc. (National Police Agency)": {
+       "actioned": {
+        "Facebook": 40,
+        "Instagram": 118,
+        "Threads": 359
+       },
+       "no_action": {
+        "Facebook": 16,
+        "Instagram": 161,
+        "Threads": 279
+       }
+      },
+      "Unlicensed Money Lending, Illegal Regulated Services etc. (Financial Services Agency)": {
+       "actioned": {
+        "Facebook": 0,
+        "Instagram": 51,
+        "Threads": 0
+       },
+       "no_action": {
+        "Facebook": 0,
+        "Instagram": 9,
+        "Threads": 0
+       }
+      },
+      "Human exploitation, Discrimination, Bullying and Harassment etc. (Ministry of Justice)": {
+       "actioned": {
+        "Facebook": 3,
+        "Instagram": 10,
+        "Threads": 2
+       },
+       "no_action": {
+        "Facebook": 0,
+        "Instagram": 4,
+        "Threads": 0
+       }
+      }
+     }
+    },
+    "court_orders_count": {
+     "partition": "reason_for_petition × service",
+     "values": {
+      "None received": {
+       "Facebook": 0,
+       "Instagram": 0,
+       "Threads": 0
+      }
+     }
+    },
+    "court_orders_taken_and_not_taken_count": {
+     "partition": "reason_for_petition × service",
+     "values": {
+      "None received": {
+       "Facebook": 0,
+       "Instagram": 0,
+       "Threads": 0
+      }
+     }
+    },
+    "service_suspension_count": {
+     "partition": "suspension_reason × detection_method × service",
+     "values": {
+      "Facebook": "over 11.1 million accounts suspended",
+      "Instagram": "4.69 million accounts suspended",
+      "Threads": "334k accounts suspended",
+      "breakdown": "Tables 5.4.2.1–5.4.2.3, by suspension reason and by detection method (proactive / report-based / regulator / court-ordered), per service"
+     }
+    },
+    "takedown_appeals_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 54682,
+      "Instagram": 70297,
+      "Threads": 44489
+     }
+    },
+    "takedown_appeals_against_ai_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 25856,
+      "Instagram": 56200,
+      "Threads": 43279
+     }
+    },
+    "takedown_reversed_on_appeal_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 18485,
+      "Instagram": 25345,
+      "Threads": 14479
+     }
+    },
+    "takedown_reversed_on_appeal_ai_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 10189,
+      "Instagram": 18380,
+      "Threads": 13827
+     }
+    },
+    "suspension_appeals_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 517981,
+      "Instagram": 1379466,
+      "Threads": 223881
+     }
+    },
+    "suspension_appeals_against_ai_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 499504,
+      "Instagram": 1298216,
+      "Threads": 219402
+     }
+    },
+    "suspension_reversed_on_appeal_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 127713,
+      "Instagram": 548463,
+      "Threads": 139175
+     }
+    },
+    "suspension_reversed_on_appeal_ai_count": {
+     "partition": "service",
+     "values": {
+      "Facebook": 121411,
+      "Instagram": 515660,
+      "Threads": 138118
+     }
+    },
+    "specialists_expertise_and_training": {
+     "nominated_specialists": {
+      "Facebook": "Jun Usami",
+      "Instagram": "Shinsuke Yakura",
+      "Threads": "Toshio Dokei"
+     },
+     "expertise": "senior Japanese lawyers; statutes, court precedent and legal standards for online rights infringement; social and cultural matters relevant in Japan",
+     "training": "ongoing review of legal developments, regular engagement with other Japanese legal practitioners, periodic training on updates to relevant laws and judicial interpretation"
+    },
+    "japanese_reading_reviewers_count_and_training": {
+     "count": null,
+     "training": "structured onboarding programme, regular ongoing coaching, policy training with illustrative examples and rationale, continuous quality evaluation; Japanese-language content routed to reviewers with Japanese-language proficiency"
+    },
+    "staffing_and_technical_measures_description": "§8.2.2 Japanese-language AI capability and AI-augmented enforcement; §8.2.3 quality assurance and accuracy measures (Ord. Art. 18(5)(xxi)(c))",
+    "art26p3_newly_covered_information_types": {
+     "emergency_measures_changes": "none: Meta did not modify its Community Standards in response to any 'emergency' Transmission Prevention Measures arising from an IDPA report",
+     "other_policy_updates": {
+      "Inauthentic Behavior policy": "updated 2025-12-11",
+      "Suicide, Self-Injury, and Eating Disorders policy": "updated 2026-02-27"
+     }
+    },
+    "art26p4_materials_publication_method": {
+     "Community Standards Enforcement Report": "semi-annual, Meta Transparency Center; Q2 2025 (pub. Aug 2025), Q3 2025 (pub. Dec 2025), H2 2025 (pub. Mar 2026)",
+     "Content Restrictions Report": "bi-annual, country-level local-law restrictions",
+     "Intellectual Property Enforcement Report": "transparency.meta.com/reports/intellectual-property",
+     "Responsible Business Practices Report": "investor.atmeta.com",
+     "Human Rights Report": "investor.atmeta.com"
+    }
+   }
+  },
+  {
+   "key": "self_assessment",
+   "ordinal": 5,
+   "statute_cite": "法第二十八条 自ら行った評価",
+   "data": {
+    "eval_art22p1_request_method": "§10.2.1 (Ord. Art. 18(6)(i)) — assessed on accessibility, ease of use and utilization; dedicated Japanese-language IDPA forms for Facebook and for Instagram/Threads plus in-product entry points",
+    "eval_art25_infringing_takedown_status": "§10.2.2 (Ord. Art. 18(6)(ii)) — implementation status of infringing-information transmission prevention measures",
+    "eval_reasons_are_individual_and_specific": "§10.2.3 (Ord. Art. 18(6)(iii)) — effectiveness of notifications: whether reasons are individual and specific",
+    "eval_japan_user_staffing_and_technical_measures": "§10.2.4 (Ord. Art. 18(6)(iv)) — human and technical measures",
+    "eval_art26p1_published_criteria_content": "§10.2.5 (Ord. Art. 18(6)(v)) — details of the standards for implementation of transmission prevention measures",
+    "eval_japan_user_takedown_status_excl_item2": "§10.2.6 (Ord. Art. 18(6)(vi)) — implementation status regarding users in Japan",
+    "eval_information_circulation_status": "§10.2.7 (Ord. Art. 18(6)(vii)) — prevalence and responsiveness; prevalence <0.1 % of content views for many measured policy areas across Facebook and Instagram; proactive detection >90 % for several high-severity areas"
+   }
+  },
+  {
+   "key": "ministerial_catchall",
+   "ordinal": 6,
+   "statute_cite": "法第二十八条 総務省令で定める事項",
+   "data": {
+    "evaluation_criteria_and_changes_with_reasons": "§10.1 (Ord. Art. 18(6) and 18(7)) — the Art. 18(7) self-assessment standards are stated under each of the seven 18(6) areas; §10.3 states five technical limitations affecting the data"
+   }
+  }
+ ],
+ "not_supplied": {
+  "art25_notifications.art25p1i2_notified_count": {
+   "state": "absent",
+   "document_says": "Table 3.1.3 reports non-actioned Requests in a single figure and Meta states: 'Meta is currently unable to disaggregate non-actioned Requests by response time, including for specialist consultations cases.' The ordinance's (ii) within-7-days and (v) after-7-days non-actioned limbs are therefore MERGED and neither is supplied."
+  },
+  "art25_notifications.art25p2_front_i2_notified_count": {
+   "state": "absent",
+   "document_says": "same merged Table 3.1.3; the after-7-days non-actioned figure is not separable"
+  },
+  "art25_notifications.art25p2_back_i1_notified_count": {
+   "state": "absent",
+   "document_says": "the document cites Ord. Art. 18(3)(i)~(v) only; no section is keyed to the remaining sub-items of ordinance para 3"
+  },
+  "art25_notifications.art25p2_back_i2_notified_count": {
+   "state": "absent",
+   "document_says": "as above"
+  },
+  "art25_notifications.art25p2_back_i3_notified_count_and_unavoidable_reason": {
+   "state": "absent",
+   "document_says": "as above. §3.1.2 states that no notification issued after the seven-day deadline was late 'for reasons other than specialist consultation', which is adjacent in subject matter but is NOT keyed to this sub-item; mapping it here would be inference, not transcription"
+  },
+  "takedown_status.ai_assisted_takedown_count": {
+   "state": "by_reference",
+   "document_says": "§6.2 'AI-Assisted Actions (Ord. Art. 18(5)(ix), (x))' supplies NO figure of its own: 'for AI-assisted actions on content, see Table 5.3.3 above ... see Table 5.3.1 above'. Meta's position is that its enforcement 'reflects a combination of these mechanisms working together as a system' and so no AI-attributed volume is separable."
+  },
+  "takedown_status.ai_assisted_service_suspension_count": {
+   "state": "by_reference",
+   "document_says": "§6.2, same treatment: 'for accounts, see Tables 5.4.2.1 - 5.4.2.3 above'"
+  }
+ },
+ "partial_leaves": {
+  "takedown_status.user_reported_taken_and_not_taken_count": "Table 5.3.1 is headed 'Number of pieces of content actioned after report'. The TAKEN half is supplied per reason per service; the NOT-TAKEN half the leaf also names is not.",
+  "takedown_status.japanese_reading_reviewers_count_and_training": "§8.2.1 describes routing to 'reviewers with Japanese-language proficiency', onboarding, coaching and quality evaluation -- and gives NO COUNT of them. The leaf requires a count AND the training. Google/YouTube, which fails 26 other checks, publishes 293.",
+  "takedown_status.public_authority_taken_and_not_taken_count": "Table 5.3.4 supplies actioned/no-action per agency per service, but Meta states it 'is currently unable to disaggregate requests received from regulators ... by actions on content and actions on accounts'.",
+  "ministerial_catchall.evaluation_criteria_and_changes_with_reasons": "§10.1 states the Art. 18(7) self-assessment standards are given under each 18(6) area, and §10.3 lists technical limitations -- but no CHANGE to the evaluation criteria, and therefore no reason for a change, is stated."
+ },
+ "declared_partition_defects": {
+  "intake_requests.requests_received_count": [
+   "'Right to honor' and 'Feelings of honor' combined due to a logging issue",
+   "'Copyrights and neighbouring rights' and 'Trademark rights' combined due to a logging issue",
+   "totals include Requests whose reason category was not logged (<30)"
+  ],
+  "art25_notifications.art25p1i1_notified_count": [
+   "same two merges; totals include <5 unlogged"
+  ],
+  "art25_notifications.art25p2_front_i1_notified_count": [
+   "same two merges; totals include <5 unlogged"
+  ]
+ }
+}

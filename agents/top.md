@@ -13549,3 +13549,76 @@ Japanese-language reviewers, **6** expert-investigation cases, **0** notificatio
 reports its Table 1.4 figures **rounded** and its own breakdowns are an *illustrative subset* rather
 than a partition, so its `Total` is a **superset, not a sum** — do not reconcile it, and do not build
 a checker that asserts `Total == Σcategory` against it.
+
+---
+
+## Pass 158 (2026-12-26) — the filings scored against each other, and four licences re-read
+
+**Verification channel this pass, because it changed.** `gh api repos/OWNER/NAME` was refused for
+**4 of 4** repositories outside the session's attached set — a **seventh** reproduction of
+`148-R4`, with the boundary still at the API *surface*. Worse, and new: `search/repositories` with
+a `repo:` qualifier returned **HTTP 422, "the resources do not exist or you do not have permission
+to view them"**, for **2 of 4** repositories that `git ls-remote` then answered with a live commit
+SHA. **A 422 on that endpoint asserts non-existence as one of two disjuncts, and this pass measured
+it choosing the wrong one.** Existence here therefore comes from `git ls-remote`, controlled in the
+same batch: two invented names returned failure, four real ones returned SHAs.
+
+### The four repositories a secondary roundup offered, read directly
+
+| repo | roundup said | **measured** | stars | last push | what it is |
+|---|---|---|---|---|---|
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | MIT, 75.2k | **MIT** ✅ | **86,794** | 2026-12-26 | long-horizon SuperAgent harness; research, coding and content creation |
+| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | MIT, 8.2k | **MIT** ✅ | 8,292 | **2025-02-10** | experimental framework for automated short-video content |
+| [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | MIT, 26.5k | 🔴 **AGPL-3.0** (34,523 B) | *unreadable* | — | video montage/editing agent |
+| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | MIT | 🔴 **GPL-3.0-or-later** (35,149 B) | *unreadable* | — | MCP bridge between Blender and an agent |
+
+🔴 **Two of four licences were wrong, and both errors ran in the PERMISSIVE direction** — the
+direction that puts a client's proprietary build at risk rather than merely over-constraining it.
+This is the **thirteenth** pass on which a secondary roundup's stars or licence proved unusable,
+and the first on which the error's *direction* was measured rather than noted. `deer-flow`'s star
+count was also understated by **11,594**.
+
+🥇 **`158-R3` — two licence files can mean a HISTORICAL licence, not a dual licence.**
+`ahujasid/blender-mcp` ships `LICENSE` (GNU GPL, 35,149 B) **and** `LICENSE-MIT` (1,410 B). Reading
+the first file alphabetically gives GPL; reading the second gives MIT; the roundup published MIT.
+Three independent markers agree on the answer: `pyproject.toml` declares
+`license = "GPL-3.0-or-later"`, the README badge reads GPLv3, and `LICENSE-MIT`'s **own first line**
+says *"MCP for Blender was released under the MIT License below up to and including"* a named
+version. **The MIT file is a dated grant for earlier releases, not a parallel offer on the current
+head.** The practical consequence for a studio: the code *as of that version* is MIT-available and
+current `main` is not, so the question is never "what licence is this repo" but "what licence is
+the commit I am about to vendor". `154-R5` is upgraded from "a licence FILE as identity when there
+are two" to "**and the second may be dated**".
+
+### The one repository that matters this pass
+
+| repo | licence | stars | last push | why it matters |
+|---|---|---|---|---|
+| [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | **Apache-2.0** (11,358 B) | **0** | 2026-12-20 | SDK for **submitting** DSA statements of reasons to the Commission's Transparency Database. TypeScript + Python, **no runtime dependencies** |
+
+🥇🥇🥇 **This repository refutes a prediction this KB has sealed four passes running.** `155-P`,
+`156`, `157-P9` and `158-P5` all said the report duty has **0 generators and 0 schemas** in the
+wild. `rationale` ships `schema/statement-schema.json` (**1,144 lines**, versioned with
+`schemaVersion` / `schemaEffective`, carrying `territorialPresets`, `attributes`, `decisionGroup`
+and `notAccepted`), a **192-line builder**, a **373-line validator**, generated OpenAPI types, and
+a queue/retry/drain submission path. It cites DSA Art. 17(1), 17(2), 17(3), 24(5), 3(i), 92, 93(2)
+and the Art. 19 micro/small-enterprise carve-out, each with an article-level EUR-Lex link.
+
+🥇 **`158-R4` — and it has 0 stars, which is why no previous pass could see it.** Every census this
+KB has run on this plane was ordered by stars. A 0-star repository is the last row of a
+stars-ordered result and the first casualty of a `per_page` cut. It was found only because the
+query `DSA transparency database` returned **11 rows** and all eleven were read. **Rank is not a
+filter for relevance when the relevant artefact is new.** `c2pa sorted by stars` generalises:
+**any** census sorted by stars, on any plane, cannot find the thing that was published last week.
+
+**The distinction that keeps `158-P5` honest rather than merely wrong:** `rationale` generates a
+**per-decision statement of reasons** under DSA Art. 24(5). It is not an annual-report generator
+and nothing in it addresses Japan's Article 28 or its 42 leaves. The sentence that survives is
+narrower and still true: *no generator exists for an annual platform transparency REPORT.* The
+sentence that died is the one this KB actually published: *no generator exists for the report duty.*
+
+### Standing rows unchanged
+
+Every row above pass 158 in this file stands as verified on its own pass. Star counts are
+point-in-time; the three repositories re-measured this pass are re-measured above and not edited
+in place.

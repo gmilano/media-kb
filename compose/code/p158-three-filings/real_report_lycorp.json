@@ -1,0 +1,242 @@
+{
+ "report_id": "lycorp-media-transparency-fy2024",
+ "provider": "LY Corporation (LINE ヤフー株式会社)",
+ "service": "知恵袋 / ファイナンス掲示板 / LINEオープンチャット / LINE VOOM / ヤフコメ",
+ "source_grade": "PRIMARY — the published report itself, read verbatim",
+ "source": "krmayn/dsa-transparency-data :: japan-info-platform/raw/lycorp-transparency-2024.pdf (2,072,754 B, 72 pp)",
+ "source_format": "pdf",
+ "arm": "as-published",
+ "document_self_description": "メディア透明性レポート（2024年度版）, published 2025年5月",
+ "publication_year": "24年度 (FY2024) — NOT a 法第二十八条 publication year",
+ "period": "2024-04-01..2025-03-31 (FY2024), except where a chapter states otherwise",
+ "published": "2025-05",
+ "instrument_keyed_to": null,
+ "items": [
+  {
+   "key": "intake_requests",
+   "ordinal": null,
+   "statute_cite": null,
+   "mapping": "BY SUBJECT — the document cites no statutory provision",
+   "data": {
+    "requests_received_count": {
+     "partition": "請求種別 × 理由 × サービス",
+     "values": {
+      "知恵袋": {
+       "裁判外の請求": {
+        "削除請求件数": 99,
+        "前年度": 116,
+        "内訳": {
+         "名誉・信用・プライバシーの侵害": 96,
+         "知的財産": 1,
+         "その他": 2
+        },
+        "うち削除（一部削除を含む）に至った件数": 19,
+        "前年度_削除到達": 44,
+        "削除到達内訳": {
+         "名誉・信用・プライバシーの侵害": 18,
+         "知的財産": 1
+        },
+        "開示請求件数": 5,
+        "前年度_開示請求": 9,
+        "開示請求内訳": {
+         "名誉・信用・プライバシー": 4,
+         "知的財産": 1
+        },
+        "うち開示に至った件数": 0
+       },
+       "公的機関からの要請": {
+        "削除請求件数": 7,
+        "前年度": 8,
+        "内訳": {
+         "法令違反": 3,
+         "部落差別": 2,
+         "名誉・信用・プライバシー": 2
+        },
+        "うち削除に至った件数": 7,
+        "前年度_削除到達": 4
+       },
+       "裁判上の請求": {
+        "削除請求件数": 11,
+        "前年度": 9
+       }
+      },
+      "全サービス": {
+       "知恵袋": {
+        "裁判外削除請求": 99,
+        "前年度": 116,
+        "公的機関": 7,
+        "裁判上": 11
+       },
+       "ファイナンス掲示板": {
+        "裁判外削除請求": 56,
+        "前年度": 20,
+        "公的機関": 4
+       },
+       "LINEオープンチャット": {
+        "裁判外削除請求": 752,
+        "前年度": 346,
+        "公的機関": 0
+       },
+       "LINE VOOM": {
+        "裁判外削除請求": 116,
+        "前年度": 234
+       },
+       "ヤフコメ": {
+        "裁判外削除請求": 4,
+        "前年度": 3,
+        "公的機関": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "takedown_status",
+   "ordinal": null,
+   "statute_cite": null,
+   "mapping": "BY SUBJECT — the document cites no statutory provision",
+   "data": {
+    "total_senders_or_suspended_senders_and_method": {
+     "投稿件数": 66199309,
+     "月平均": "551.7万件",
+     "前年度": "5626.6万件",
+     "投稿削除件数": 444727,
+     "月平均削除": "3.7万件",
+     "前年度削除": "70.4万件",
+     "投稿数に対する削除件数の割合": "0.7%",
+     "プロフィールのリセットを含めた削除件数": 445493,
+     "投稿停止件数": 1156,
+     "注記": "23年度までは投稿停止を受けたID数、24年度からは投稿停止を行った件数 — 同一IDへの2回の措置は2件。基準が年度間で変わっている。"
+    },
+    "self_detected_taken_count": {
+     "partition": "削除理由",
+     "values": {
+      "荒らし行為・文意不明": {
+       "件数": 120872,
+       "構成比": "31.7%"
+      },
+      "誹謗中傷等": {
+       "件数": 85143,
+       "構成比": "22.3%"
+      },
+      "わいせつな内容": {
+       "件数": 50812,
+       "構成比": "13.3%"
+      }
+     },
+     "covers": "知恵袋 only in this transcription; each chapter publishes its own"
+    },
+    "service_suspension_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 1156,
+      "ファイナンス掲示板": 4408
+     }
+    },
+    "takedown_appeals_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 65,
+      "ファイナンス掲示板": 4,
+      "LINEオープンチャット": 279,
+      "LINE VOOM": 42,
+      "ヤフコメ": 120
+     }
+    },
+    "takedown_appeals_against_ai_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 0,
+      "ファイナンス掲示板": 0,
+      "LINEオープンチャット": 8,
+      "LINE VOOM": 0,
+      "ヤフコメ": 3
+     }
+    },
+    "takedown_reversed_on_appeal_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 16,
+      "ファイナンス掲示板": 0,
+      "LINEオープンチャット": 2,
+      "LINE VOOM": 1,
+      "ヤフコメ": 0
+     }
+    },
+    "takedown_reversed_on_appeal_ai_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 0,
+      "ファイナンス掲示板": 0,
+      "LINEオープンチャット": 0,
+      "LINE VOOM": 0,
+      "ヤフコメ": 0
+     }
+    },
+    "suspension_appeals_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 170,
+      "ファイナンス掲示板": 273,
+      "LINEオープンチャット": 3186,
+      "LINE VOOM": 7,
+      "ヤフコメ": 1249
+     }
+    },
+    "suspension_appeals_against_ai_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 0,
+      "ファイナンス掲示板": 0,
+      "LINEオープンチャット": 61,
+      "LINE VOOM": 0,
+      "ヤフコメ": 0
+     }
+    },
+    "suspension_reversed_on_appeal_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 4,
+      "ファイナンス掲示板": 0,
+      "LINEオープンチャット": 2,
+      "LINE VOOM": 0,
+      "ヤフコメ": 3
+     }
+    },
+    "suspension_reversed_on_appeal_ai_count": {
+     "partition": "サービス",
+     "values": {
+      "知恵袋": 0,
+      "ファイナンス掲示板": 0,
+      "LINEオープンチャット": 2,
+      "LINE VOOM": 0,
+      "ヤフコメ": 0
+     }
+    },
+    "art26p3_newly_covered_information_types": {
+     "知恵袋": "AI モデルを用いた自動削除は行っていません — automatic deletion by AI model is NOT performed. AI flags high-probability violations for human review only.",
+     "ファイナンス掲示板": "24年度より生成AIを利用し、わいせつ・暴力的と判断された画像を自動削除; advertising-intent scored by machine learning and posts above a threshold deleted automatically — introduced THIS reporting year.",
+     "共通": "25年3月 cross-service revision of the deletion and suspension criteria, unified into one set of terms per service, informed by 総務省's 違法情報ガイドライン (soumu.go.jp/main_content/001001531.pdf)."
+    }
+   }
+  }
+ ],
+ "statutory_item_count": null,
+ "publication_requirements": [],
+ "publication_deadline_computed": null,
+ "not_supplied": {
+  "ALL": {
+   "state": "absent",
+   "document_says": "The document is a FY2024 media transparency report published 2025-05, before the first Article 28 publication year. It declares no statutory item count, cites neither 法第二十八条 nor 施行規則第十八条, and supplies no publication-method assertion and no filing deadline. C1 and C2 therefore fail by construction, and that is the measurement, not a defect in it."
+  },
+  "takedown_status.specialists_expertise_and_training": {
+   "state": "absent",
+   "document_says": "no 専門家 nomination section: the document describes 専門チーム (specialist in-house teams) rather than the nominated legal specialists the ordinance's (xix) limb names"
+  },
+  "takedown_status.japanese_reading_reviewers_count_and_training": {
+   "state": "absent",
+   "document_says": "no reviewer count is published; the service is Japan-facing throughout (知恵袋 footnote 2: all figures are treated as relating to users in Japan)"
+  }
+ }
+}

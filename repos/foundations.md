@@ -14618,3 +14618,73 @@ every primary document.** The practical rule, and it is not the obvious one: **t
 reusable where its own source made it so (the statute is CC0/free by 著作権法 13; a provider's PDF is
 not), and the harvesting code is reusable nowhere.** Re-derive the corpus from the providers' own
 sites for any client deliverable; use these repositories to find out *what exists*.
+
+---
+
+## Pass 158 (2026-12-26) — the corpus layer under this plane, and the generator that existed all along
+
+This plane's "foundational repos" are not codecs and timelines. They are **the corpora that hold
+regulated artefacts** and **the code that builds or submits them**. Pass 158 opened the directories
+pass 157 recorded as *not probed* and read the one repository that refutes four passes of sealed
+predictions.
+
+### Verified this pass
+
+| repo | licence | stars | last push | what it gives this plane |
+|---|---|---|---|---|
+| [afkzonagroup/rationale](https://github.com/afkzonagroup/rationale) | **Apache-2.0** (11,358 B) | 0 | 2026-12-20 | 🥇 **the generator.** SDK for submitting DSA statements of reasons: 1,144-line versioned JSON schema, 192-line builder, 373-line validator, generated OpenAPI types, queue/retry/drain. TS + Python, **no runtime deps** |
+| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** (11,357 B) | 1 | 2026-09-14 | the harvest side: downloads the Commission's Statement-of-Reasons dumps and converts CSV→Parquet in SQL |
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** | 55 | 2026-12-09 | the Commission's own running platform. Re-measured; licence unchanged since pass 155 — **infrastructure reference, not a schema reference** (`155-R5`) |
+| [krmayn/dsa-transparency-data](https://github.com/krmayn/dsa-transparency-data) | 🔴 **no licence file in tree** | 0 | 2026-12-02 | the corpus this whole plane depends on: **54 directories**, ~560 MB |
+
+🔴 **The licence shape is unchanged and still the binding constraint.** The repository that
+delivers every primary document on this plane carries **no licence file**. Pass 156 settled the
+rights question for the *government* material inside it (著作権法 13 puts 法令 and 告示・訓令・通達
+outside copyright altogether), and that reasoning does **not** extend to the private filings: the
+company reports are copyrightable and the licence **is** the gate. **Extract the text, cite the
+provenance, do not fork the harvester** — and re-derive any client-facing corpus from the
+providers' own sites.
+
+### 🥇 The retrieval lesson, measured again and sharper
+
+**`158-P0` CONFIRMED: nomination 1's own premise was false.** Pass 157 closed by writing *"All
+inputs are already on disk — no network needed."* The container is ephemeral; nothing was on disk.
+The plane could not start until ~560 MB of third-party repository was re-retrieved. **A nomination
+written by an unattended pass about a disk it no longer has is a defect in the nomination.**
+
+**What made it cheap, and it is a one-line technique worth keeping:** a blobless sparse clone.
+
+```sh
+git clone --filter=blob:none --no-checkout https://github.com/krmayn/dsa-transparency-data repo
+cd repo && git sparse-checkout init --cone
+git sparse-checkout set japan-info-platform korea-network-act && git checkout
+```
+
+**504 KB of metadata, then 158 MB checked out instead of 560 MB** — and for the directories read
+only as text, `git cat-file -p HEAD:path/README.md` fetches one blob on demand and never checks
+anything out at all. **All four Japan PDFs reproduced byte-identically** against pass 157's
+recorded sha256 (2,072,754 / 963,876 / 406,956 / 755,255 B; 72 / 47 / 15 / 18 pages). Provenance
+that survives a container is provenance that works.
+
+### 🔴 Two channels failed in new ways, both with controls
+
+* **`158-R1` — `search/repositories` is not an existence oracle, and its error message lies in the
+  wrong direction.** A `repo:` qualifier returned **HTTP 422** — *"the resources do not exist or you
+  do not have permission to view them"* — for `calesthio/OpenMontage` and `ahujasid/blender-mcp`.
+  Both exist: `git ls-remote` returned `cdf36a07…` and `ed60f22a…`. Negative control in the same
+  batch: two invented names returned failure, so the channel discriminates. **A 422 there is a
+  disjunction, and this pass measured it picking the wrong disjunct.**
+* **`158-R2` — `curl -sI` has been mis-diagnosed in this KB for fifteen passes, and the real failure
+  mode is the dangerous one.** The record said *"403 for everything"*. Measured this pass:
+  `curl -sI https://github.com/bytedance/deer-flow` returns **`HTTP/1.1 200 Connection
+  Established`** — and so does
+  `curl -sI https://github.com/bytedance/deer-flow-DOES-NOT-EXIST-158`. **That 200 is the proxy's
+  CONNECT reply, which `curl -sI` prints as though it were the origin's status.** The blocked-host
+  403 still happens (`www.soumu.go.jp` → `connect_rejected`), and a body request returns 403 for
+  real and fake URLs alike. 🥇 **So the hazard was never that `curl -sI` refuses; it is that it
+  returns 200 for a 404.** Any pass that had read that 200 as verification would have published a
+  dead URL as verified. **The conclusion survives at its sixteenth pass and its stated reason is
+  withdrawn.**
+* **`158-P11` CONFIRMED, seventh reproduction of `148-R4`.** `gh api repos/OWNER/NAME` refused
+  **4 of 4** unattached repositories. `search/repositories`, `git ls-remote` and `git clone` work;
+  `repos/…` and `contents` do not. The boundary is the **API surface**, not the repository.

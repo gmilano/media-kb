@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-01
+updated: 2026-12-26
 ---
 
 # 🎬 Media & Entertainment KB

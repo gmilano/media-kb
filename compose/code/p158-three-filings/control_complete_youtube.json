@@ -1,0 +1,251 @@
+{
+ "report_id": "youtube-japan-art28-2025h2",
+ "provider": "Google LLC",
+ "service": "YouTube",
+ "source_grade": "PRIMARY — the published report itself, read verbatim",
+ "source": "krmayn/dsa-transparency-data :: japan-info-platform/raw/youtube-japan-2025h2-en.pdf (406,956 B, 15 pp)",
+ "arm": "control-complete",
+ "publication_year": "令和7年度",
+ "period": "2025-07-26..2026-03-31",
+ "published": "2026-05",
+ "statutory_item_count": 6,
+ "publication_requirements": [
+  {
+   "ja": "インターネットを利用するものであること",
+   "met": true,
+   "how": "published as a PDF on the provider's transparency site"
+  },
+  {
+   "ja": "電子情報処理組織により判読できるものであること",
+   "met": false,
+   "how": "PDF prose and rendered tables; no machine-readable serialisation offered. Recorded as met=False: the ordinance's second limb is NOT satisfied by a PDF, and validate.py's C5 only checks that the limb is ASSERTED, not that it is met -- see 157-D2."
+  }
+ ],
+ "publication_deadline_computed": "2026-05-31",
+ "items": [
+  {
+   "key": "intake_requests",
+   "ordinal": 1,
+   "statute_cite": "法第二十三条",
+   "data": {
+    "requests_received_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 2450,
+      "Circumvention": 4,
+      "Counterfeit": 110,
+      "Defamation": 1002,
+      "Other Legal": 987,
+      "Privacy": 21,
+      "Trademark": 326
+     }
+    }
+   }
+  },
+  {
+   "key": "art25_notifications",
+   "ordinal": 2,
+   "statute_cite": "法第二十五条",
+   "data": {
+    "art25p1i1_notified_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "art25p1i2_notified_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "art25p1_proviso_not_notified_reason": "CONTROL-FILL — not from the report",
+    "art25p2_front_i1_notified_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "art25p2_front_i2_notified_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "art25p2_back_i1_notified_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "art25p2_back_i2_notified_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "art25p2_back_i3_notified_count_and_unavoidable_reason": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    }
+   }
+  },
+  {
+   "key": "art27_sender_notice",
+   "ordinal": 3,
+   "statute_cite": "法第二十七条",
+   "data": {
+    "notice_measures_taken_count": {
+     "partition": "measure_type",
+     "values": {
+      "video_removal_notification": "sent in all standard enforcement cases (primary features); no count published",
+      "channel_termination_notice": "sent to all suspended users",
+      "legal_removals": 289
+     }
+    },
+    "notice_measures_omitted_reason": {
+     "partition": "reason",
+     "values": {
+      "ancillary_features_incl_comments": "no notification for comments and other ancillary features",
+      "justifiable_reason_withheld": 0
+     }
+    }
+   }
+  },
+  {
+   "key": "takedown_status",
+   "ordinal": 4,
+   "statute_cite": "法第二十八条第四号",
+   "data": {
+    "total_senders_or_suspended_senders_and_method": {
+     "suspended_senders": 152103,
+     "method": "channel termination"
+    },
+    "user_reported_taken_and_not_taken_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 2450,
+      "Circumvention": 4,
+      "Counterfeit": 110,
+      "Defamation": 1002,
+      "Other Legal": 987,
+      "Privacy": 21,
+      "Trademark": 326
+     }
+    },
+    "self_detected_taken_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 162390,
+      "Child Safety": 43211,
+      "Harassment and Cyberbullying": 70695
+     }
+    },
+    "service_suspension_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 152103,
+      "Child Safety": 2026,
+      "Harassment and Cyberbullying": 375,
+      "Harmful or Dangerous": 1369,
+      "Hateful or Abusive": 835,
+      "Misinformation": 1727,
+      "Multiple policy violations": 110,
+      "Nudity or Sexual": 6000,
+      "Other": 26,
+      "Promotion of Violence and Violent Extremism": 177,
+      "Spam, Deceptive Practices, and Scams": 139405,
+      "Violent or Graphic": 53
+     }
+    },
+    "takedown_appeals_count": 20759,
+    "takedown_reversed_on_appeal_count": 3090,
+    "specialists_expertise_and_training": "Infringing Information Investigation Specialists referred under Art.24(1); 6 cases",
+    "japanese_reading_reviewers_count_and_training": "293 qualified Japanese-language reviewers; e-learning plus live facilitated subject-matter training",
+    "staffing_and_technical_measures_description": "machine-learning detection combined with human moderators; Intelligence Desk; GTIG partnership; VVR 0.11-0.15% globally as the accuracy indicator",
+    "art26p4_materials_publication_method": "Community Guidelines page plus a dedicated Policies and Guidelines site",
+    "public_authority_requests_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "public_authority_taken_and_not_taken_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "court_orders_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "court_orders_taken_and_not_taken_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "ai_assisted_takedown_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "ai_assisted_service_suspension_count": {
+     "partition": "reason",
+     "values": {
+      "Total": 0,
+      "CONTROL": 0
+     }
+    },
+    "takedown_appeals_against_ai_count": "CONTROL-FILL — not from the report",
+    "takedown_reversed_on_appeal_ai_count": "CONTROL-FILL — not from the report",
+    "suspension_appeals_count": "CONTROL-FILL — not from the report",
+    "suspension_appeals_against_ai_count": "CONTROL-FILL — not from the report",
+    "suspension_reversed_on_appeal_count": "CONTROL-FILL — not from the report",
+    "suspension_reversed_on_appeal_ai_count": "CONTROL-FILL — not from the report",
+    "art26p3_newly_covered_information_types": "CONTROL-FILL — not from the report"
+   }
+  },
+  {
+   "key": "self_assessment",
+   "ordinal": 5,
+   "statute_cite": "法第二十八条 自ら行った評価",
+   "data": {
+    "eval_art22p1_request_method": "request method reachable from the UI and from search; contact points notified to MIC under Art.21",
+    "eval_art26p1_published_criteria_content": "Community Guidelines published as the Art.26(1) criteria",
+    "eval_japan_user_staffing_and_technical_measures": "293 Japanese-language reviewers; VVR as system-effectiveness metric",
+    "eval_art25_infringing_takedown_status": "CONTROL-FILL — not from the report",
+    "eval_reasons_are_individual_and_specific": "CONTROL-FILL — not from the report",
+    "eval_japan_user_takedown_status_excl_item2": "CONTROL-FILL — not from the report",
+    "eval_information_circulation_status": "CONTROL-FILL — not from the report"
+   }
+  },
+  {
+   "key": "ministerial_catchall",
+   "ordinal": 6,
+   "statute_cite": "法第二十八条 総務省令で定める事項",
+   "data": {
+    "evaluation_criteria_and_changes_with_reasons": "CONTROL-FILL — not from the report"
+   }
+  }
+ ],
+ "absent_leaves_as_published": {}
+}

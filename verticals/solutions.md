@@ -8058,3 +8058,67 @@ Corporation, Google/YouTube and Meta. **TikTok and X publish only the qualitativ
 and window pages: no statistics at all.** Ten of thirteen are therefore either silent or qualitative
 only, **five were 勧告'd on 2026-07-24**, and the 2027-03-01 commencement adds a seventh statutory
 item on top. That is the addressable market for this plane stated in companies rather than in dollars.
+
+---
+
+## Pass 158 (2026-12-26) — the platform layer is a FILING SURFACE, and it now has 85 known occupants
+
+A "vertical platform" on this plane is not a CMS to bolt an agent onto. It is **the system that
+emits a regulated filing**. Pass 158 counted the occupants for the first time.
+
+### The EU harmonised template — the only running, mandated, machine-readable filing surface
+
+| what | detail |
+|---|---|
+| instrument | Implementing Regulation **(EU) 2024/2835** |
+| shape | fixed **11-section workbook**, tables 1–11, `.xlsx` / legacy `.xls` / `.zip` of per-section CSVs |
+| sections | 01 report identification · 02 categories & names · 03 member-state orders · 04 notices · 05 own-initiative (illegal) · 06 own-initiative (T&C) · **07 appeals & recidivism** · **08 automated means** · **09 human resources** · 10 AMAR · 11 qualitative |
+| measured occupants | **85 platforms**, non-VLOPs included |
+| reference implementation | [`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database), **GPL-2.0**, 55★ — the Commission's own running platform |
+| submission SDK | [`afkzonagroup/rationale`](https://github.com/afkzonagroup/rationale), **Apache-2.0**, 0★ — per-decision Art. 24(5) statements of reasons |
+| harvest side | [`eu-dsa-transparency-db-sor-data-downloader`](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader), **Apache-2.0** |
+
+**The licence stack has three layers that disagree, and the disagreement is the architecture.**
+The Commission's platform is **GPL-2.0** — fine to study, a decision to fork. Its *data* is CC BY
+4.0. The permissive tooling around it (**Apache-2.0** on both the SDK and the downloader) is what a
+studio can actually build on. **Build on the Apache-2.0 edges; treat the GPL-2.0 core as a
+specification you read.**
+
+### 🔴 What the 85 occupants prove about the template, against the obvious expectation
+
+`LINE` (LY Corporation) files the workbook — 45,883 B, Art. 15, CY2025 — with **6 of 11 sections at
+0 bytes**: 02, 06, **07 appeals & recidivism**, **08 automated means**, **09 human resources**, 10.
+Six peer filers populate 08 and 09 in the same batch (wikipedia 5,389/2,766 B; reddit 5,593/1,056;
+pinterest 10,908/4,905; vinted 10,172/1,172; linkedin 43,884/7,182; roblox 6,504/920), so the
+emptiness is the filer's and not the extraction's.
+
+🥇 **A mandated template does not cause the figures to exist. It makes their absence cost one
+command to find.** That is the single most sellable sentence on this plane, and it decides the
+product: **the deliverable is not a template-filler, it is the instrumentation that produces the
+two sections everyone leaves empty.**
+
+### The addressable surface, restated in companies rather than dollars
+
+| jurisdiction | surface | occupants | shape |
+|---|---|---|---|
+| EMEA — EU | Reg. (EU) 2024/2835 harmonised template | **85 measured** (+ VLOPs on their own templates) | fixed, machine-readable, 11 sections |
+| EMEA — Türkiye | Law 5651 Add. Art. 4 | platforms >1 M daily accesses from Türkiye | six-monthly, two request streams |
+| EMEA — EU (terrorist content) | Reg. (EU) 2021/784 Arts. 7–8 | every host that acted + every Member State authority | annual, before 1 March |
+| EMEA — EU (GPAI) | AI Act Art. 53(1)(d) | 26 Code-of-Practice signatories; **Meta the holdout** | AI Office template, banded figures |
+| APAC — Japan | 情プラ法 Art. 28 | **13 designated**, of which **3 have ever filed** | free-form until the 統一的な公表様式; **7th item 2027-03-01** |
+| APAC — Singapore | IMDA Code of Practice | **6 designated social media services** + **5 designated app distribution services** | annual filing + IMDA's own benchmarking report |
+| APAC — Australia | BOSE transparency notices | whoever eSafety serves | periodic or one-off; civil penalties |
+| APAC — Korea | Network Act Art. 64-5 / TBA Art. 22-5 | template filers + own-format filers | **six years of filings, 2020–2025** |
+| North America | AB 2013 (in force), SB 942 (2026-08-02), RAISE Act (Mar 2026), NY Stop Hiding Hate (twice-yearly), TAKE IT DOWN (May 2026) | varies by statute | narrative PDFs; AB 587's tables **enjoined** |
+| LATAM | — | **none in force outside Brazil** | bills only |
+
+### 🥇 Singapore is the second enforcement regime on Earth on this plane
+
+Pass 156 called Japan's 勧告 of 2026-07-24 the first enforcement action under a platform
+transparency-**report** obligation. Singapore is now measured alongside it: IMDA published its
+Designated-Social-Media-Services assessment on **2026-03-31**, flagging serious weaknesses in X's
+measures against child sexual exploitation material; **TikTok and X were both warned and both said
+they would appeal**; the next annual filings are due **2026-06-30**; and IMDA's first 2026
+assessment, covering the **five designated app distribution services**, issued **2026-10-24** for
+the period 2025-04-01 → 2025-12-31. **Two APAC regulators have now acted against named companies,
+and neither action is mirrored in any repository this KB can reach.**

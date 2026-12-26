@@ -32584,3 +32584,180 @@ ordering by *enforcement*.
    filings in the same corpus span **2020–2025**, which is longer than the DSA and the 情プラ法
    combined. **If a reporting duty converges on a stable shape over time, Korea is the only place on
    Earth where that can currently be measured.**
+
+## Opportunities by region — pass 158 (2026-12-26): the SCORED-FILINGS plane, **the first plane in this KB where one company is measured filing the same duty in two regions, and the region with the mandated machine-readable template gets no more figures out of it than the region with none**
+
+> Four regions, measured. Where a region returned nothing new, that is written down as a gap, not
+> omitted (`151-R9`). The instruments newly recorded this pass come from eleven corpus directories
+> pass 157 listed as **not probed** — which is a different entry from probed-and-empty, and is why
+> they were still there to find.
+
+### North America
+
+🔴 **Pass 157's reading of this region is CORRECTED, and the correction is this pass's own.** Pass
+157 recorded North America as *"the only region moving BACKWARDS"* on the strength of one judgment:
+California **AB 587**'s content-category reporting provisions, permanently enjoined by final
+judgment of **2025-03-04** on First Amendment grounds. That judgment stands. The direction drawn
+from it does not.
+
+Measured now, in force or dated:
+
+| instrument | status | shape |
+|---|---|---|
+| **AB 2013** — Generative AI: Training Data Transparency Act | **in force 2026-01-01**; **xAI suit filed Jan 2026** | narrative website disclosure of training datasets; **no trade-secret exemption** |
+| **SB 942** — California AI Transparency Act | operative date deferred to **2026-08-02** | provenance / disclosure duties |
+| **NY Stop Hiding Hate Act** (S895B / A6789B) | **in force**, twice-yearly | ToS reports to the AG from platforms >**$100 M** revenue with NY users; published as narrative PDFs |
+| **NY RAISE Act** | effective **March 2026** | transparency **and incident reporting**, frontier AI developers |
+| **TAKE IT DOWN Act** (federal) | compliance by **May 2026** | NCII takedown process, user notice, appeals **and trained staff** |
+| **Colorado AI Act** | postponed again, to **2027-01-01** | — |
+| **COPIED Act** (S. 1396) | pending | content provenance |
+| **DOJ AI Litigation Task Force** | established **2026-01-09** | to challenge state AI laws |
+
+🥇 **The region's actual shape: the duty is multiplying at state level and being litigated from the
+centre.** Not withdrawal — contest. And `157-G1` **closes**: the New York reporting question pass
+157 probed and recorded as empty is answered twice over, by the Stop Hiding Hate Act for platforms
+and the RAISE Act for frontier developers. **Third consecutive pass in which a jurisdiction recorded
+as empty held a live instrument and the defect was the probe** (India in 157, New York here).
+
+**The opportunity.** North America is the only region where a transparency duty's *survival* is the
+live question, and the asymmetry is commercial: **four of the five providers sanctioned in Japan are
+North American**, so a US platform's hardest filing obligation is extraterritorial while its
+domestic ones are in court. **Sell the Japan/EU filing capability to US platforms, and sell AB 2013
+training-data disclosure separately** — it is a different artefact (narrative, website-hosted,
+dataset-scoped) from anything else in this file, and it has **no trade-secret carve-out**, which is
+where the engagement risk actually sits.
+
+### EMEA
+
+**The region that specified the serialisation, and the region where this pass could finally count
+who files on it.** Implementing Regulation **(EU) 2024/2835** fixes an **11-section machine-readable
+workbook**; the corpus holds **85 platforms** filing in it, non-VLOPs included — `wikipedia`,
+`reddit`, `linkedin`, `pinterest`, `vinted`, `roblox`, `shopify`, `discord`, `dailymotion`,
+`cloudflare`, `akamai`, `qwant`, `duckduckgo`, down to eight separate Miniclip titles.
+
+Three further EMEA instruments were recorded for the first time:
+
+* **Reg. (EU) 2021/784 (TCOR)**, in application since **2022-06-07**: Art. 7 obliges every hosting
+  provider that acted against terrorist content to publish an annual report **before 1 March**;
+  Art. 8 obliges **every Member State's competent authority** to publish one too. 🥇 **The only
+  instrument in this KB that puts a transparency duty on the REGULATOR as well as the regulated.**
+* **AI Act Art. 53(1)(d)** (Reg. (EU) 2024/1689), in force **2025-08-02**: GPAI providers publish a
+  training-content summary on the AI Office's standardised template — banded data size, acquisition
+  cut-off, yes/no flags per source. **26 providers signed the GPAI Code of Practice; Meta is the
+  notable holdout** — the same Meta whose Japanese filing is the most complete of the three.
+* **Türkiye, Law No. 5651 Additional Art. 4**: six-monthly reports from social-network providers
+  with **>1 million daily accesses from Türkiye**, splitting individual applications (Arts. 9/9-A)
+  from judicial and administrative requests (Arts. 8/8-A).
+
+🔴 **And the region's own finding cuts against its template.** `LINE` files the EU workbook with
+**6 of 11 sections empty** — 02, 06, 07 appeals, **08 automated means**, **09 human resources**, 10
+— while six peers populate 08 and 09. **Having the best-specified filing surface on Earth does not
+produce figures.** It produces *detectable* absence.
+
+**The opportunity.** Build to (EU) 2024/2835 and re-cut for everywhere else — never the reverse
+(`Pattern 456`, reconfirmed). The EMEA-specific sale is **sections 08 and 09**: automated-means
+volumes and human-resources counts are the two sections filers leave empty across both regions, and
+they are the two that require instrumentation of the moderation stack rather than drafting.
+
+### APAC
+
+**The region that enforces — now twice, against named companies, in two countries.**
+
+* **Japan.** 情プラ法 Art. 28: **13 designated providers**, of which **3 have ever filed**; 勧告
+  issued **2026-07-24** to five providers under 法第30条第1項 on the ground
+  **公表すべき事項の全部又は一部が欠けていた**; the 指針 決定 of **2026-12-15** with its
+  統一的な公表様式 and a 告示 expected early 2027; a **seventh statutory item on 2027-03-01**. This
+  pass scored all three filings: **Google/YouTube 27 failures, Meta 9, LY Corporation 25**, against
+  controls that pass 0.
+* **Singapore.** IMDA's Code of Practice under *Broadcasting Act 1994* s.45. The
+  Designated-Social-Media-Services assessment published **2026-03-31** flagged serious weaknesses in
+  X's CSAM detection and removal; **TikTok and X were warned and both said they would appeal**; next
+  filings due **2026-06-30**; the first 2026 assessment, covering **five designated app distribution
+  services**, issued **2026-10-24**. IMDA is still studying age assurance for social media.
+* **Australia.** Basic Online Safety Expectations transparency notices under the *Online Safety Act
+  2021* Pt 4 — **legally enforceable**, periodic or one-off, backed by civil penalties, with eSafety
+  publishing its own findings report. `157-G2` **closed**: the directory was there and unopened.
+* **Taiwan.** 詐欺犯罪危害防制條例 ("打詐專法"), in force **July 2024**. 🥇 **Art. 42's registry of
+  fraud sites whose DNS resolution was suspended is published as government OPEN DATA** — one row
+  per domain with category, legal basis and requesting unit. **The only instrument in this KB whose
+  enforcement output is machine-readable by default.**
+* **Korea.** Network Act Art. 64-5 / TBA Art. 22-5, running since 2020 — see the cross-region
+  reading below, because it answers a question Japan is about to ask.
+* **China.** Two monthly report-handling series, now distinguished: CAC's **12377** 全国网络举报受理
+  情况 (split by receiving body: central centre, local departments, major platforms) and MIIT's
+  **12321** spam and nuisance bulletin, which ran 2016-09 and was **discontinued 2019-02**.
+
+**The opportunity.** APAC is the only region where the duty has been *tested against real
+companies*, and the two enforcement actions have the same grounds: **what was missing, not what was
+wrong**. Build the presence checker first (`Pattern 451`), then the substance checker — and price
+for two regulators, not one. Japan's template arrives in 2027: the window for being the vendor who
+already holds a scored corpus of real filings closes when it does.
+
+### LATAM
+
+🔴 **`158-P7` HIT, second consecutive pass: no LATAM country other than Brazil has a binding
+synthetic-media or platform-reporting instrument in force at the close of this pass.** This is
+measured and written down, not inferred from silence.
+
+* **Brazil** remains the region's only in-force case. New this pass: **CGI.br's guidelines for
+  regulating social-media platforms (published 2026-11)** ask platforms to disclose their internal
+  moderation rules, **the composition of their moderation teams in Brazil**, and their automated
+  moderation. 🥇 **Those are Japan's ordinance limbs (xx) and (ix)/(x) almost word for word** — the
+  in-country reviewer count and the AI-attributed volume. **They are guidelines, not binding**, and
+  that is stated here because treating them as a duty would be the error.
+* **Argentina**: bill **3395-D-2026**, filed **2026-12-01**, on synthetic media, carrying an
+  obligation to publish transparency reports including moderation criteria. **A bill.**
+* **Chile**: the approach documented is governance-and-accountability framed rather than
+  moderation-framed; boletín 17795-19 still not enacted (pass 157 measured *en general* only,
+  128-2-5).
+* **Mexico**: no specific content-moderation regulation; the R3D analysis of the telecoms bill
+  argues for transparency in unilateral moderation decisions as a **proposed principle**.
+* **Colombia**: **probed and returned nothing relevant.** Recorded as probed-and-empty.
+* **Regional**: UNESCO's June 2026 report on Central America, the Caribbean and Mexico proposes
+  supervising platform *processes and algorithms* rather than regulating content moderation alone.
+
+**The opportunity, unchanged in shape and sharper in detail.** The region's convergent instrument is
+still the **local legal representative** (≥4 instruments, pass 157), not the label. What pass 158
+adds: **CGI.br has written the two hardest indicators into a non-binding document**, which makes
+Brazil the cheapest place on Earth to pilot the instrumentation before it is compulsory anywhere —
+and Argentina's bill shows the same two indicators travelling. **Sell the measurement capability
+into Brazil now as readiness; sell it into EMEA and APAC as compliance.**
+
+## Pass 158 (2026-12-26) — cross-region reading: **the template is not the remedy, and Korea has already run the six-year experiment Japan is about to start**
+
+1. 🥇🥇🥇 **One filer, two regions, the same two gaps.** LY Corporation files Japan's Art. 28 duty as
+   a 72-page PDF keyed to no instrument (fails C1; 13 of 42 leaves) and the EU's mandated
+   11-section machine-readable workbook with **6 of 11 sections at 0 bytes** — including the
+   automated-means and human-resources sections. Six peer filers populate both. **The mandated
+   template does not produce the figures; it makes their absence cost one `wc -c`.** Every regional
+   recommendation in this file that assumed "specify the format and the data follows" is corrected
+   by a single company's own two filings.
+2. 🥇🥇 **Korea has already run the experiment, and the answer is that the FORM is what converges —
+   not the filer.** Six years of filings (2020–2025) from Naver, Kakao and Google: indicator labels
+   **97.8 % retained** from 2022 to 2025 (Naver **100 %, purely additive**; Kakao 95.8 %, one label
+   dropped), and **cross-filer agreement rose from 91.7 % to 100 %** between the two template filers.
+   Google, which files the same duty in **its own format**, matched **0 of 27** template labels in
+   **both** years. **A mandated form produces convergence; a provider left to its own shape
+   converges on nothing — for six years running.** That is the strongest available evidence for what
+   Japan's 統一的な公表様式 will and will not achieve: it will make the filings *comparable*, and
+   `LINE`'s EU workbook shows it will not make them *complete*.
+3. 🔴 **The AI limbs are reported in exactly the wrong place, in all three Japanese filings.** The
+   ordinance partitions the AI-attributed **volume** limbs (18(5)(ix)–(x), 区分 required) and leaves
+   the AI **appeal and reversal** limbs (xi)–(xviii) unpartitioned. Measured: **0 of 3 filings supply
+   the volume limbs**; **2 of 3 supply all four AI appeal limbs**. Pass 155 found that the ordinance
+   demands detail on how much AI moderates and permits a bare scalar on how often it is wrong.
+   **At the implementation layer the filers do the opposite of what the ordinance asks** — and the
+   filer keyed to **no** instrument (LY Corporation) is one of the two supplying the AI appeal
+   figures that the filer keyed to the Act (Google) omits.
+4. 🥇 **Two regions now put the same two indicators on the table, one bindingly and one not.** Japan's
+   ordinance limbs (xx) in-country reviewer count and (ix)/(x) AI volume are, almost verbatim,
+   CGI.br's asks for *the composition of moderation teams in Brazil* and *automated moderation* —
+   and the EU workbook's sections **09 human resources** and **08 automated means**. **Three
+   jurisdictions, one pair of indicators, and not one filing measured this pass populates both.**
+   The product is that pair, and it is the same product in every region.
+5. **Nomination stated here because it is a regional claim:** Taiwan publishes its Art. 42
+   DNS-suspension registry as **government open data**, one row per blocked domain with category,
+   legal basis and requesting unit. **It is the only enforcement output on this plane that is
+   machine-readable by default** — every other region's enforcement action (Japan's 勧告,
+   Singapore's warnings to TikTok and X) is mirrored nowhere and had to be read from press
+   coverage. If enforcement data can be joined to filing data anywhere, Taiwan is where.

@@ -10,6 +10,86 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 164) — 🥇🥇🥇 **the infrastructure finding: the US and the EU bundle software into media the same way, and the BTOS series everyone quotes was cut in two by the Census Bureau**
+
+Pass 163 corrected its own EMEA headline by discovering that **NACE section J is "publishing
+INCLUDING SOFTWARE, film, TV and radio"** and filed it as a European classification artefact dated to
+the Rev. 2.1 revision. Pass 164 read the **US** series metadata from a mirror and found the same
+construction:
+
+> *Information supersector — "publishing including software, media, telecommunications, data
+> processing and web hosting". The 2022 NAICS revision moved software publishers **within** the sector
+> without changing the total.*
+
+📌 **Neither statistical system can answer the media question, and the reason is structural rather
+than national or vintage.** `164-R8` generalises `163-R2`.
+
+### 🥇🥇🥇 Two BTOS series, never to be joined — and the break reads as a doubling
+
+| series | wording | coverage | annual |
+|---|---|---|---|
+| Original *(retired after cycle **202520**)* | AI in **producing goods or services** | 202319 → 202520 | 2024 **5.3 %** · 2025 **8.6 %** |
+| Any Function *(from cycle **202524**)* | AI in **any of its business functions** | 2025-11-16 → 2026-08-09 | 2026 **19.9 %** *(partial, through 2026-08)* |
+
+Census's own words, carried in the mirror: *"Due to a level shift observed in conjunction with the new
+question wording, the decision was made to create a new time series."* Cycles **202521–202523** are
+labelled **SHUTDOWN** and carry no estimates.
+
+🔴 **8.6 % → 17.3 % is the question changing, not the economy.** The current series then rises
+genuinely, 17.3 → **22.4** across twenty biweekly cycles. 📌 **A BTOS figure without its cycle number
+cannot be assigned to a series at all** — and this KB publishes **48.7 %** for North America's
+Information sector dated **2026-12-13**, four months past the last cycle any mirror carries. `164-R9`.
+
+### What nomination 3 asked for, and what the channel actually holds
+
+**`164-P7` splits.** The prediction was that BTOS's **NAICS 51** value is reachable over `raw` and
+disagrees with 48.7 % by more than a point.
+
+* 🔴 **REFUTED on reachability:** the sector file is **not mirrored anywhere found**. The repository
+  nomination 3 pointed at carries the **National** file, which is national *by construction* — the
+  nomination's premise confused the two files. `164-G1`.
+* ✅ **The national figure does disagree, by 28.8 points** (19.9 % vs 48.7 %) — but they measure
+  different populations, so the disagreement is **not** evidence against the 48.7 %. Quoting it as
+  such would be the `164-R10` error.
+
+### 🥇🥇 The coincidence recorded as a trap, not a result
+
+**US BTOS 2026 partial = 19.9 %. The EU all-enterprise figure pass 163 published = 19.9 %.** Same
+year, same decimal, **different denominators** (all US businesses in the prior two weeks, versus EU
+enterprises with 10+ persons employed). 📌 **Two numbers agreeing to one decimal on different
+denominators are a coincidence; placing them side by side without their units is how a coincidence
+becomes a trend line.** `164-R10`.
+
+### Channel laws, measured again
+
+* 🔴 **`curl -sI` printed `HTTP/1.1 200 Connection Established` for an INVENTED URL.** That is the
+  proxy's CONNECT reply. With `-o /dev/null -w '%{http_code}'`: `raw` **200/404**, `github.com`
+  **403 for real and invented alike**. 📌 **Eighteen passes blamed the tool; the bug was reading its
+  first header line through a tunnel.** `164-R11`.
+* `gh api repos/{owner}/{repo}/git/trees/…` **refused (403)** out of scope; `search/code` + `raw`
+  serve the same files. `161-R2`, **thirteenth**.
+* `search/code` **HTTP 503 `too many shards failed`** again. **Not a zero.**
+* 🔴 **`search/repositories` is CASE-SENSITIVE on `repo:`** — `NousResearch/Hermes-Agent` returns
+  nothing, `NousResearch/hermes-agent` returns **276,347★**. Pass 163 published that slug as "absent
+  from the search index"; **corrected here.**
+* **`block/goose`** is genuinely absent from the index and serves **200** over `raw`. `158-R1`.
+
+### Trending infrastructure, verified by bytes
+
+| repo | licence (`wc -c`) | ★ / forks | pushed | note |
+|---|---|---|---|---|
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | **MIT**, 1,061 B | **150,904** / 24,398 | **2026-12-26** | Largest permissive media-generation repo in this KB. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | badge `NOASSERTION` → **MIT verb**, **1,540 B** | **276,347** / 63,441 | **2026-12-26** | ⚠️ **483 B above canonical MIT — an addendum exists. Read it.** |
+| [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | **MIT**, 1,088 B | 2,066 / 538 | **2026-12-26** | Permissive business-app framework. |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT**, 1,101 B | 6,605 / 1,050 | **2026-12-26** | Style reproduction → the likeness/provenance test case. |
+| [cclank/lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) | **MIT**, 1,063 B | 496 / 110 | 2026-10-07 | 411 prompts, 15 models, 7 Claude Skills. |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 🔴 **GPL-3.0**, 35,151 B | 8,015 / 3,689 | **2026-12-26** | **An aggregator published this as Apache-2.0.** |
+| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 🔴 **no licence file** | **71,744** / 13,579 | 2026-12-08 | 📌 **"永久停止维护，所有历史代码已彻底删除" — 71.7k stars, no licence, code deleted.** |
+| [JuneYaooo/awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | 🔴 **no licence file** | 499 / 85 | 2026-12-16 | 150+ project media-tool list, unlicensed. |
+
+**Link rot: 0 of 19 probed slugs dead**, with a real/invented control pair run in the same batch
+(`contentauth/c2pa-rs` found, `gmilano/this-repo-does-not-exist-164` not). **`164-P12` HIT.**
+
 ## 2026-12-26 (pass 163) — 🥇🥇🥇 **the infrastructure finding: a second independent mirror reproduces 70.7 % exactly, all three published digests verify, and the number is still not a film-and-TV number**
 
 **`163-P1`, `163-P1a` and `163-P1b` are all HITS, and `162-G1`'s single-sourcing limit is CLOSED.**
@@ -9071,7 +9151,7 @@ copyleft, this plane inverts the usual warning: **here the permissive options ar
 | [flairNLP/fundus](https://github.com/flairNLP/fundus) | MIT (1,101 B) | 2026-11-26 |
 | [miniflux/v2](https://github.com/miniflux/v2) | **Apache-2.0** (10,173 B) | 2026-11-26 |
 | [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | MIT (1,069 B) | 2026-11-26 |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | MIT | 2026-11-26 |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 🔴 **`MIT AND OpenLDAP AND BUSL-1.1`** (SPDX, `LICENSE` 468 B, read 2026-12-26) — *said `MIT`; pass 163 repaired other rows and left THIS one live* | 2026-11-26 |
 | [webrecorder/browsertrix-crawler](https://github.com/webrecorder/browsertrix-crawler) | AGPL-3.0 (34,522 B) | 2026-11-26 |
 | [searxng/searxng](https://github.com/searxng/searxng) | AGPL-3.0 (34,519 B) | 2026-11-26 |
 | [scrapy/scrapy](https://github.com/scrapy/scrapy) | BSD-3-Clause (1,516 B) | 2026-11-25 |

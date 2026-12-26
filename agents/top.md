@@ -362,7 +362,7 @@ Every row verified 2026-11-25 by `git ls-remote` (existence) plus one `search/re
 
 | Layer the bridge targets | Best open agent bridge | Licence | Stars | Last push |
 |---|---|---|---|---|
-| **Blender** — free DCC, mass individual user base | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | **35,788★** / 3,298f | 2026-11-18 |
+| **Blender** — free DCC, mass individual user base | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 🔴 **GPL-3.0-or-later** (`pyproject.toml`; `LICENSE` 35,149 B) — *this cell said `MIT`; `LICENSE-MIT` 1,410 B opens "**was** released under the MIT License"* | **35,788★** / 3,298f | 2026-11-18 |
 | **Houdini** — paid licence, studio tool | [healkeiser/fxhoudinimcp](https://github.com/healkeiser/fxhoudinimcp) | MIT | 437★ / 55f | 2026-11-20 |
 | **Maya** — paid licence, studio tool | [PatrickPalmer/MayaMCP](https://github.com/PatrickPalmer/MayaMCP) | MIT | 124★ / 36f | 2025-05-12 (dormant) |
 | **OpenUSD** — studio *interchange* | [dcc-mcp/dcc-mcp-openusd](https://github.com/dcc-mcp/dcc-mcp-openusd) | MIT | **2★** / 1f | 2026-11-24 |
@@ -389,7 +389,7 @@ plane in two sentences.
 
 | Agent / bridge | Licence (verified) | Stars / forks | Last push | Why it is here |
 |---|---|---|---|---|
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | 35,788★ / 3,298f | 2026-11-18 | The reference implementation of DCC-over-MCP, and the proof the pattern works. Community project, **not** Blender Foundation. |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 🔴 **GPL-3.0-or-later** (read 2026-12-26) — *said `MIT`* | 35,788★ / 3,298f | 2026-11-18 | The reference implementation of DCC-over-MCP, and the proof the pattern works. Community project, **not** Blender Foundation. |
 | [healkeiser/fxhoudinimcp](https://github.com/healkeiser/fxhoudinimcp) | MIT | 437★ / 55f | 2026-11-20 | The most complete Houdini MCP server. The highest-value *studio* bridge that is actually maintained. |
 | [binary-core-llc/bowerbot](https://github.com/binary-core-llc/bowerbot) | Apache-2.0 | 39★ / 3f | **2026-11-25** | Agent that assembles production-correct OpenUSD scenes from natural language — assets, materials, lighting, validation. Pushed the day of this pass. Small company, early, but the right shape. |
 | [dcc-mcp/dcc-mcp-core](https://github.com/dcc-mcp/dcc-mcp-core) | MIT | 76★ / 9f | 2026-11-25 | The multi-DCC abstraction the one-off bridges lack. Siblings: `dcc-mcp-maya` (79★), `dcc-mcp-openusd` (2★). |
@@ -3413,7 +3413,7 @@ have been measurable **inside a single plane, on a single day**.
 | Agent / model | Repo | Licence | ★ | Last push | What it actually does |
 |---|---|---|---|---|---|
 | **Toonflow** | https://github.com/HBAI-Ltd/Toonflow-app | **MIT** | 22,960 | 2026-11-20 | The largest permissively-licensed AI animation *production platform* in existence: script writing → smart storyboarding (智能分镜) → character & scene asset management → image and video generation, on an infinite canvas. Targets China's 短剧 / 漫剧 (short-drama / comic-drama) vertical. Created 2026-01-29; 4,188 forks (★/fork 5.5 — organic, not purchased) |
-| **mcp-for-blender** | https://github.com/ahujasid/mcp-for-blender | **MIT** | 35,944 | 2026-11-26 | Drives Blender from any LLM over MCP. The 2D relevance is Grease Pencil: an agent that can build and re-time strokes in a 3D scene graph. Renamed from `blender-mcp` — the old slug 404s |
+| **mcp-for-blender** | https://github.com/ahujasid/mcp-for-blender | 🔴 **GPL-3.0-or-later** (read 2026-12-26) — *said `MIT`* | 35,944 | 2026-11-26 | Drives Blender from any LLM over MCP. The 2D relevance is Grease Pencil: an agent that can build and re-time strokes in a 3D scene graph. Renamed from `blender-mcp` — the old slug 404s |
 | **Jellyfish** | https://github.com/Forget-C/Jellyfish | **Apache-2.0** | 7,353 | 2026-11-25 | AI short-drama workbench: script breakdown, storyboard generation, character-consistency management, video generation. Created 2026-03-06 |
 | **koharu** | https://github.com/koharu-rs/koharu | **Apache-2.0** | 6,853 | **2026-11-27** | ML manga translator written in Rust — detection, OCR, inpainting, typesetting. Pushed the day of this pass; ★/fork 13.2 |
 | **LatentSync** | https://github.com/bytedance/LatentSync | **Apache-2.0** | 6,334 | 2025-06-20 | ByteDance diffusion lip-sync. **Photoreal/live-action**, not drawn mouth charts — see the trap table |
@@ -5397,7 +5397,7 @@ layer it is supposed to automate.
 
 | Agent | Repo | License | Stars / forks | Last push | What it does |
 |---|---|---|---|---|---|
-| mcp-for-blender | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | **36,054★** / 3,324f | 2026-11-26 | LLM control of Blender over MCP. **Already in this KB** (passes 36, 57); re-measured here for the trend — 35,788★ (2026-11-18) → 35,944★ (2026-11-26) → **36,054★ today**. Community project, self-declared *not* affiliated with the Blender Foundation. |
+| mcp-for-blender | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 🔴 **GPL-3.0-or-later** (read 2026-12-26) — *said `MIT`* | **36,054★** / 3,324f | 2026-11-26 | LLM control of Blender over MCP. **Already in this KB** (passes 36, 57); re-measured here for the trend — 35,788★ (2026-11-18) → 35,944★ (2026-11-26) → **36,054★ today**. Community project, self-declared *not* affiliated with the Blender Foundation. |
 | blender-skills (arjun988) | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | MIT | 5,232★ / 481f | 2026-11-06 | 94 packaged Blender skills for agent harnesses (Claude Code, Cursor, Codex, Kiro). |
 | scenario-labs/skills | [scenario-labs/skills](https://github.com/scenario-labs/skills) | MIT | 4,119★ / 374f | 2026-11-27 | Skills that route an agent to image/video/audio/3D generators. Adjacent to this plane rather than in it — listed because it is the asset-production sibling of the rows above. |
 | blender-skills (EL4CTEO) | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | MIT | 3,010★ / 299f | 2026-11-27 | Blender 5.3 workflows as agent skills. **A second, independent 3,000★ implementation of the same idea** — duplication, not consolidation. |
@@ -10249,7 +10249,7 @@ below is a voice-following prompter**, and that is why they are in `agents/top.m
 | **VoicePrompter** | https://github.com/kosuvorov/VoicePrompter | GPL-3.0 (35,189 B) | 108 | 2026-12-12 | Browser voice prompter, HTML; 39 forks — the highest fork count of any mid-tier artefact here |
 | **voice-activated-teleprompter** | https://github.com/jlecomte/voice-activated-teleprompter | MIT (1,020 B norm.) | 86 | 2026-09-11 | Web, voice-activated; README claims it is the one that *"actually works"* |
 | **ScriptTracker** | https://github.com/HR0101/ScriptTracker | MIT (1,020 B norm.) | 0 | 2026-12-14 | Native macOS prompter with **real-time hybrid ASR** (Apple Speech + cloud). Found only by the Japanese-script probe |
-| **kprompter** | https://github.com/jacostag/kprompter | MIT (1,020 B norm.) | 0 | 2026-12-16 | Rust, **native Wayland**, built for KDE Plasma 6 — the only Wayland-native artefact found |
+| **kprompter** | https://github.com/jacostag/kprompter | 🔴 **GPL-3.0** (`LICENSE`, **34,674 B**, read 2026-12-26) — *said `MIT`; and this KB's own correction row said **AGPL-3.0**, which is also wrong (`164-R3`)* | 0 | 2026-12-16 | Rust, **native Wayland**, built for KDE Plasma 6 — the only Wayland-native artefact found |
 | **Teleponto** | https://github.com/rodolfostanic/teleponto | GPL-3.0 | 1 | 2026-12-16 | Android pt-BR, declared *fork* of Suflyor; README states the lineage and the licence it inherited |
 | **Suflyor PT-BR** | https://github.com/techwordbr/suflyor-ptbr | GPL-3.0 | 2 | 2026-11-02 | Kotlin; *"versão modificada independente… baseada no Suflyor de olerast67"*, installs alongside the original |
 | **teleprompter-br** | https://github.com/sparks-gamesstudio/teleprompter-br | MIT (1,020 B norm.) | 1 | 2026-11-02 | Windows, follows Portuguese speech **word by word**, 100 % offline; declares **no** ancestor |
@@ -13789,7 +13789,7 @@ the first is a KB error:
 | [mosys/opentrackio-cpp](https://github.com/mosys/opentrackio-cpp) | `MIT` | Apache-2.0 | **Apache-2.0** | 15 | 🟡 permissive, wrong name |
 | [ipanalytics/GeoFeed-Harvester](https://github.com/ipanalytics/GeoFeed-Harvester) | `MIT` (1,087 → 859) | NOASSERTION | 🔴 **MIT + NO CLAUDE (MITNC-1.0)** 5,171 B — grants to any person **EXCEPT an Excluded Party** | 5 | 🔴 field-of-use rider |
 | [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | `MIT` | AGPL-3.0 | **AGPL-3.0** 34,523 B | 2 | 🔴 copyleft as MIT |
-| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B norm.) | GPL-3.0 | **AGPL-3.0** 34,674 B | 0 | 🔴 **DRIFT** |
+| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B norm.) | GPL-3.0 | **GPL-3.0** 34,674 B 🔴 *(this cell read `AGPL-3.0` until pass 164; the badge cell was right — `164-R3`)* | 0 | 🔴 **DRIFT** |
 
 📌 **Nine of the eleven were knowable from the badge alone.** For `mcp-for-blender`, `mixpost`,
 `AiSOC`, `lights-pi`, `kprompter`, `opentrackio-cpp` and `libWetHair` the GitHub API reports the
@@ -13933,3 +13933,102 @@ still carried `comfyanonymous/ComfyUI` and **was corrected this pass**. **OpenHa
 [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)** (★96,410, MIT); the old
 `All-Hands-AI/OpenHands` slug still serves at 200 over `raw` because GitHub redirects renames — 📌
 **which is exactly why a 200 is not evidence of a current name.**
+
+---
+
+## Pass 164 (2026-12-26) — 🥇🥇🥇 **A refutation produced by an instrument its own pass had already confessed was broken is not a refutation — and a 41,491★ agent in Tier 1 of this file proves it**
+
+**`163-P3` is UN-REFUTED.** Pass 163 swept all 1,384 MIT-published rows with 27,680 probes for
+time-scoped MIT grants, found **zero**, declared `162-R5` "a curiosity, not a class", and **cancelled
+the licence-TIME field this KB was about to build**. In the same breath it recorded that `158-R3` —
+*the FIRST licence file taken as identity when the second is DATED* — had been **"reproduced inside
+this pass's own instrument"**.
+
+Both statements are true, and together they are fatal. A sweep that stops at the first licence file
+**cannot see a second one**, and the counter-example keeps its time language in the second file:
+
+| | measured 2026-12-26, bytes over `raw` |
+|---|---|
+| `ahujasid/mcp-for-blender` | **41,491★** / 3,935f, pushed 2026-12-21, badge **GPL-3.0** |
+| `pyproject.toml` | **`license = "GPL-3.0-or-later"`**, `license-files = ["LICENSE", "LICENSE-MIT"]` |
+| `LICENSE` | **35,149 B — GNU GENERAL PUBLIC LICENSE v3** (byte-identical to canonical) |
+| `LICENSE-MIT` | **1,410 B**, and its FIRST LINE reads: *"MCP for Blender **was** released under the MIT License below"* |
+| `README.md` | `[![License: GPL v3]]` badge |
+
+The project **relicensed** and kept the old MIT text as history. The past-tense verb pass 163 was
+hunting is sitting in line 1 of `LICENSE-MIT` — and pass 163's sweep never fetched that file, because
+`LICENSE` resolved first and `LICENSE` is the GPL. 📌 **The instrument did not fail to find the
+class; it was structurally incapable of looking where the class lives.** `164-R1`.
+
+### What this file was publishing about it
+
+**Nine live rows** in this KB called `mcp-for-blender` **MIT**, four of them in `agents/top.md` —
+including **Tier 1, the table headed "safe to build on"** — while `agents/top.md:13782` and `:13858`
+had *already* recorded `LICENSE` **35,149 B GPL-3.0**. All repaired this pass, listed in
+`intel/trends.md` under Trend 719.
+
+### The star-weighted shape of the defect, which inverts pass 161's finding
+
+`161` measured defective rows at a median **1,051★** against 117★ for canonical rows and called them
+"9× concentrated in the HIGH-star stratum". Pass 164's four defective **repositories**:
+
+| repo | this KB said | bytes say | ★ | status |
+|---|---|---|---|---|
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | `MIT` ×9 rows | **GPL-3.0-or-later** (35,149 B + historical `LICENSE-MIT` 1,410 B) | **41,491** | 🔴 **new this pass, never named by 163** |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | `MIT` (1,083 B) | **AGPL-3.0**, 34,523 B | 9,616 | 🔴 **found by passes 161, 162, 163 AND 164** |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | `MIT` | **`MIT AND OpenLDAP AND BUSL-1.1`** (SPDX, 468 B) | 60,326 | 🔴 **repaired by 163 in other files, still live here** |
+| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B) | **GPL-3.0**, 34,674 B | 0 | 🔴 and **the correction row itself said `AGPL-3.0`** |
+
+### 🥇🥇🥇 Pass 163 repaired ROWS. The unit is the REPO.
+
+This is the mechanism behind "AiSOC has now been found by passes 161, 162 and 163" — and now 164.
+Pass 163 repaired `agents/top.md:4884` and **left `agents/trending.md:8786` live and unqualified**.
+Same for meilisearch: repaired in `verticals/solutions.md` and `agents/top.md`, still reading a bare
+`MIT` at `repos/trending.md:9074`. A per-row repair in an **append-only** KB cannot converge, because
+the same repo is named again in every later pass. **`164-R2`: resolve the repo, repair every row it
+occupies, then re-run the census as a gate.** Eleven rows repaired this pass across four repos — seven
+of them for `mcp-for-blender` alone.
+
+### 🥇🥇🥇 `164-R3` — The AGPL detector pass 163 praised is the one that put a wrong licence in this KB
+
+Trend 715 celebrated that "the broken pattern accidentally worked as an AGPL detector, and that is how
+three of the four defective rows were found". Measured, on canonical files fetched this pass:
+
+| file | bytes | `grep -ci affero` | `"remote network interaction"` (AGPL §13's operative phrase) |
+|---|---|---|---|
+| **GPL-3.0** (`mcp-for-blender/LICENSE`) | 35,149 | **3** | **0** |
+| **AGPL-3.0** (`beenuar/AiSOC/LICENSE`) | 34,523 | 15 | **1** |
+| `jacostag/kprompter/LICENSE` | 34,674 | **2** | **0** → **GPL-3.0** |
+
+**Canonical GPL-3.0 names Affero three times, and its §13 is *titled* "Use with the GNU Affero General
+Public License."** Any detector that greps `affero` reads **every GPL-3.0 file on Earth as AGPL** — and
+that is exactly what this KB's own correction row for `kprompter` says: **`AGPL-3.0` 34,674 B**, where
+the same row's **badge cell said `GPL-3.0` and was right**. Repaired.
+
+📌 **The working discriminant is one phrase: `remote network interaction`.** It is AGPL §13's operative
+clause and it is absent from GPL-3.0. Not the word "Affero", which GPL-3.0 supplies itself.
+
+### New rows this pass — verified by bytes, not by badge
+
+| agent | repo | licence (bytes, `wc -c`) | ★ / forks | pushed | note |
+|---|---|---|---|---|---|
+| MoneyPrinterTurbo | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | **MIT**, 1,061 B | **150,904** / 24,398 | **2026-12-26** | One-click HD short-form video from a topic or keyword. **The largest media-specific generative repo this KB has catalogued**, and permissive. |
+| explainer-video | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT**, 1,101 B | 6,605 / 1,050 | **2026-12-26** | Recreates the visual styles of 100+ 3D/animation YouTube channels. ⚠️ *Style imitation is the Art 50 / likeness surface — see `intel/market.md`.* |
+| lanshu AI video kit | [cclank/lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) | **MIT**, 1,063 B | 496 / 110 | 2026-10-07 | 411 prompts, 15 models, 7 Claude Skills — a prompt/工具包 for enterprise AI video. |
+| Hermes Agent | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | badge **`NOASSERTION`** → **MIT grant verb present**, **1,540 B** | **276,347** / 63,441 | **2026-12-26** | ⚠️ **1,540 B is 483 B above the canonical MIT base — this is NOT plain boilerplate. Read the addendum before relying on it.** |
+
+🔴 **Two found with NO licence file at four spellings, and both are published elsewhere as usable:**
+[JuneYaooo/awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) (499★, a 150+ project
+media-tool list) and [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) — **71,744★
+and its own description now reads "该项目已永久停止维护，所有历史代码已彻底删除" (permanently
+discontinued, all historical code deleted). A 71.7k-star media crawler with no licence and no code.**
+
+### `158-R1` and the case artefact, both reproduced
+
+* **`block/goose` is ABSENT from `search/repositories`** (the index returns only `goose-plugins`,
+  `goose-discord` and a third-party fork) and **serves `LICENSE` and `README.md` at HTTP 200 over
+  `raw`**. `158-R1`, reproduced: an index absence is not non-existence.
+* 🔴 **Pass 163 published that `NousResearch/Hermes-Agent` is "absent from the search index". It is
+  not — it is indexed as `NousResearch/hermes-agent`, lower-case, at 276,347★.** The absence was a
+  **case artefact**, the same class as `48-L3`. `search/repositories` with a `repo:` qualifier is
+  case-sensitive in this session. **Corrected here rather than re-published.**

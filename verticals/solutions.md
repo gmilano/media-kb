@@ -8338,3 +8338,55 @@ So the stack remains: a **copyleft MAM deployed unmodified** and integrated over
 **permissive agent layer** sold beside it, a **general-purpose ERP that knows nothing about rights
 windows** — and now a **permissive DAM (Serpent) for the asset tier**, with the explicit warning that a
 DAM is not a MAM and the rights model is still the gap nobody has filled. `163-G4`.
+
+---
+
+## Pass 164 (2026-12-26) — the ERP question asked directly, and answered with a gap
+
+This pass ran the vertical probe as prescribed (`open source platform media ERP CRM MIT Apache`) and
+the honest result is a **gap, stated as a gap**:
+
+🔴 **`164-G3` — there is no media-specific ERP or CRM under MIT or Apache-2.0.** Not "none found in
+the top results": the search returned **only general-purpose business systems**, plus aggregator
+directory pages. The M&E equivalent of Odoo-for-ERP or OpenMRS-for-healthcare **does not exist as a
+permissive project**, and this KB has now looked for it across multiple passes. Everything media-shaped
+in the platform tier is either copyleft (the MAM layer) or proprietary.
+
+### What the probe did return, with licences read rather than listed
+
+| platform | repo | licence (bytes, `wc -c`) | ★ / forks | pushed | verdict for a studio |
+|---|---|---|---|---|---|
+| **Open Mercato** | [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | ✅ **MIT**, `LICENSE` **1,088 B** | 2,066 / 538 | **2026-12-26** | 🥇 **The find of this pass's vertical probe.** MIT business-app framework — CRM, quote automation, cost tracking. *Not* media-aware, which is the point: it is the permissive substrate a rights/windows model could be built **on top of** rather than beside. |
+| **Dolibarr** | [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 🔴 **GPL-3.0**, `COPYING` **35,151 B** | 8,015 / 3,689 | **2026-12-26** | Mature ERP/CRM. **An aggregator listing published it as "Apache License 2.0" — it is not.** Deploy unmodified and integrate over its API; vendoring it makes your product copyleft. |
+| **Odoo** | — | community edition **LGPL-3.0**, enterprise proprietary | — | — | Carried from earlier passes. The aggregator that surfaced it **declined to state a licence at all**, which for a dual-edition product is the one field that matters. |
+| **Epesi BIM** | — | listed **MIT** by a directory; **not verified by bytes this pass** | — | — | ⚠️ **Listed, not measured.** Treated as a lead, not a row. |
+| **Flectra** | — | **GPL-3.0** | — | — | Copyleft; same shape as Dolibarr. |
+
+📌 **Two of the five licence facts in that table came from aggregator pages and one of them was
+wrong.** The rule this KB keeps paying for: *a directory listing is a lead; only bytes are a licence.*
+
+### The rights model is still the gap, and this pass can name what would close it
+
+`163-G4` recorded that **a DAM is not a MAM and the rights model is the gap nobody has filled.** Pass
+164 adds the missing half of that sentence: **there is now a permissive, actively-pushed business-app
+framework (Open Mercato, MIT, pushed the day of this pass) that knows nothing about rights windows** —
+so the gap is no longer "no substrate exists", it is "nobody has written the rights-window domain
+model on top of a substrate that would accept it." That is a buildable thing, and it is the only item
+in this file that is **both permissive and unclaimed**.
+
+### A warning that belongs in the platform tier, not the agent tier
+
+[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) (**MIT**, 1,101 B, 6,605★,
+pushed 2026-12-26) reproduces *"the visual styles of 100+ viral YouTube 3D & animation channels."* It
+is permissive and it is the **cheapest likeness-and-provenance test case this KB has**: a studio that
+wires it into a client pipeline inherits, in one step, the EU AI Act Art. 50 disclosure surface, New
+York's synthetic-performer duty, Mexico's separate written performer agreement, and — from this pass —
+**Brazil's Decree 12,880/2026** where the output reaches minors. 📌 **The licence is permissive; the
+obligation attached to the output is not.** See `intel/market.md`, pass 164.
+
+### Platform-tier rows carrying a repaired licence cell this pass
+
+`meilisearch/meilisearch` is used in this file's search tier and was already correct here
+(**`MIT AND OpenLDAP AND BUSL-1.1`**, SPDX read from `LICENSE`, 468 B). **The defective cell was in
+`repos/trending.md:9074`, not here** — which is precisely `164-R2`: pass 163 repaired the rows it
+found and the repo stayed wrong elsewhere. Repaired this pass.

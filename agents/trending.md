@@ -9,6 +9,111 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 164) — 🥇🥇🥇 **the licence-TIME field this KB cancelled last pass is real, and the counter-example has 41,491 stars and sits in Tier 1 of `agents/top.md`**
+
+**Nomination 1 was taken and REFUTED on its own falsifier — and the refutation is the smaller half of
+the story.** The census found **4** repositories carrying a live permissive cell this KB's own later
+rows contradict, not the ">10" the nomination predicted. But one of the four is
+[`ahujasid/mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender) at **41,491★**, which pass
+163 never named, and it exists *because* of the conclusion pass 163 drew:
+
+* `163-P3` swept 1,384 MIT rows with 27,680 probes for a **time-scoped** MIT grant, found zero, and
+  **cancelled the licence-time field**.
+* The same pass recorded that `158-R3` — *first licence file taken as identity when the second is
+  DATED* — was **"reproduced inside this pass's own instrument."**
+* `mcp-for-blender` ships `LICENSE` = **GPL-3.0, 35,149 B** *and* `LICENSE-MIT` = **1,410 B** whose
+  first line is *"MCP for Blender **was** released under the MIT License below."* `pyproject.toml`
+  declares **`license = "GPL-3.0-or-later"`** with **`license-files = ["LICENSE", "LICENSE-MIT"]`**.
+
+📌 **A pass that confesses its instrument stops at the first licence file cannot then publish a zero
+from that instrument as a refutation.** `164-R1`. The field should not have been cancelled.
+
+### 🥇🥇🥇 Pass 163 repaired ROWS. In an append-only KB the unit must be the REPO.
+
+`beenuar/AiSOC` has now been "found" by **four consecutive passes**. Pass 163 repaired
+`agents/top.md:4884` and left `agents/trending.md:8786` reading a bare **`MIT` (1,083 B)** when the
+file is **AGPL-3.0, 34,523 B**. `meilisearch/meilisearch` the same: repaired in two files, still a bare
+`MIT` at `repos/trending.md:9074`. **A per-row repair cannot converge in a file that only grows.**
+`164-R2`. Eleven rows repaired this pass across four repositories — **seven for `mcp-for-blender`
+alone**, which is why a per-repo census had to run before a per-row repair could be trusted.
+
+### 🥇🥇🥇 The AGPL detector pass 163 praised is how a wrong licence got INTO this KB
+
+Trend 715 credited an accidentally-working AGPL detector with finding three of four defects. Measured
+this pass on canonical files: **GPL-3.0 contains the word "Affero" THREE times** — §13 is *titled*
+"Use with the GNU Affero General Public License" — while the AGPL-only operative phrase **"remote
+network interaction"** appears **0** times in GPL-3.0 and **1** time in AGPL-3.0.
+
+`jacostag/kprompter`'s `LICENSE` (34,674 B) has `affero`×2 and the §13 phrase **absent**: it is
+**GPL-3.0**. This KB's correction row called it **AGPL-3.0** — and **the same row's badge cell said
+`GPL-3.0` and was right**. 📌 **The cheap arm beat the expensive arm, inverting pass 161's rule, and
+the expensive arm was wrong in the direction its own detector was biased.** `164-R3`. Repaired.
+
+### `164-P1` refuted, and the false-positive mechanism is the real finding
+
+| stage of the instrument | candidates |
+|---|---|
+| naive (no negation list, any perm row before any non-perm row) | **157** |
+| + the negation list nomination 1 made mandatory | **72** |
+| + licence cells must be licence-**DOMINANT**, not prose | **14** |
+| + hand-read all 14 | **4 true / 10 false** |
+
+🔴 **All ten false positives share one mechanism: a row naming MORE THAN ONE repo, where the copyleft
+belongs to a DIFFERENT repo in the same row.** `openvdb` "contradicted" itself Apache-2.0 against
+Apache-2.0; `opencv` was accused by `lensfun`'s LGPL; `Netflix/photon` by `IMFTool`'s GPL; `clappr` by
+`Ginga`'s. **Multi-repo rows are 103 of 8,508 repo-bearing rows — 1.2 % of the population and 71 % of
+the false positives, a 59× concentration**, and they cluster in `compose/patterns.md` (14.9 %) and
+`intel/trends.md` (19.1 %), the composition files, where recipes pair *N* repos with *N* licences
+**by position**.
+
+📌 **`163-R6` says "read EVERY licence-naming cell". Measured: a licence cell belongs to a REPO, not
+to a ROW. Reading every cell and attributing all of them to every repo in the row is how you
+manufacture a conflict.** `164-R4`.
+
+### `163-R6`'s own prescription, measured
+
+It prescribes resolving the **COLUMN** by header. Across the eight content files: **149 distinct
+licence-column header spellings** (`Licence`, `License`, `Licence (verified)`, `Licence (bytes)`,
+`Licencia`, `Licence (bytes, sha256-12)`, `Licence (read, not badged)`, …) — but only **4.0 %** of
+repo-bearing rows sit under no resolvable header at all. **So the column rule IS implementable, for
+96 % of rows — but only by matching the header with `licen[sc]e` as a pattern, never with a list.**
+`164-P3` therefore splits: the spelling count beat its threshold by 18.6×, the headerless share came
+in at a fifth of the predicted floor. `164-R5`.
+
+### My own instrument broke three times, and reading the output caught all three — an EIGHTH consecutive pass
+
+1. 🔴 **`$(curl -s …)` cannot measure bytes.** Bash command substitution strips trailing newlines, so
+   every size I took was **exactly 1 B short**: AiSOC 34,522 where the file is 34,523; kprompter 34,673
+   / 34,674; meilisearch 467 / 468. **This KB's published numbers were right and my instrument
+   accused them.** `wc -c` is the fix. 📌 *One byte is exactly the error that makes a canonical licence
+   look modified.* `164-R6`.
+2. 🔴 A path missing its `series/` segment returned the **14-byte `raw` 404 body**, and I was one step
+   from publishing it as "`search/code` names a path `raw` cannot serve". The path was mine. The file
+   serves at **200 on HEAD, main and master**.
+3. 🔴 Census v1 read licence tokens out of **prose** cells ("the GPL host problem", "avoids the AGPL
+   above it", "API says `NOASSERTION`") — 22.7 % of all licence tokens in this KB sit in prose, not in
+   a licence cell.
+
+### `163-R7` generalised: `NOASSERTION` is a BADGE VALUE, not a licence claim
+
+Treating it as non-permissive put `ableplayer`, `libavif`, `colmap`, `coralproject/talk` and
+`dash.js` on the defect list — every one of them a row that says *"API said `NOASSERTION`; the bytes
+say BSD/Apache/MIT"*, i.e. **a row doing exactly what this KB exists to do.** `164-R7`.
+
+### Roundups, unusable a NINETEENTH time
+
+| roundup claim | measured 2026-12-26 | error |
+|---|---|---|
+| OpenHands *"89,000 / 86.9k, MIT"* | **96,414★**, MIT ✅ | **−8 % to −11 %** |
+| DeerFlow *"75.2k"* | **86,800★** (`bytedance/deer-flow`, MIT) | **−13.4 %** |
+| MetaGPT *"69.9k, MIT"* | **71,872★**, MIT — but **pushed 2026-01-21, eleven months stale** | presented as current |
+| *"Hermes Agent (NousResearch), 205k stars, MIT"* | **276,347★**, badge **`NOASSERTION`**, bytes **MIT 1,540 B** | **−26 % on stars**; licence right by accident, badge wrong |
+| *"goose, from Block … MIT"* | **absent from `search/repositories`**, serves 200 over `raw` | unverifiable through the index |
+| Dolibarr *"Apache License 2.0"* (aggregator listing) | **GPL-3.0**, `COPYING` **35,151 B** | 🔴 **licence wrong — copyleft sold as permissive** |
+
+📌 **An aggregator put Apache-2.0 on a GPL-3.0 ERP.** That is the same defect class this pass spent its
+length finding inside this KB, arriving from outside it.
+
 ## 2026-12-26 (pass 163) — 🥇🥇🥇 **four agents in this catalogue carried a live `MIT` cell that this KB's own later rows already marked "wrong", and the audit instrument was reading the wrong column**
 
 **Not predicted. Found by reading the output of a sweep aimed at something else.** Every content file
@@ -8783,7 +8888,7 @@ the file, and dates come from the commits page. Do not treat these as exact inte
 
 | Agent | Repo | Licence (read today) | Stars (rounded) | Forks | Last commit |
 |---|---|---|---|---|---|
-| AiSOC | https://github.com/beenuar/AiSOC | **MIT** (`LICENSE`, 1,083 B) | **8.3k** | 898 | not captured |
+| AiSOC | https://github.com/beenuar/AiSOC | 🔴 **AGPL-3.0** (`LICENSE`, **34,523 B**, read 2026-12-26; badge `AGPL-3.0`) — *this cell said `MIT` (1,083 B); pass 163 repaired `agents/top.md:4884` and left THIS row live* | **8.3k** | 898 | not captured |
 | nono (agent runtime security) | https://github.com/nolabs-ai/nono | **Apache-2.0** (`LICENSE`, 11,351 B) | 5.1k | 347 | not captured |
 | Vigil | https://github.com/Vigil-SOC/vigil | **Apache-2.0** (`LICENSE`, 11,358 B) | 481 | 115 | **2026-11-27** |
 | Wazuh-MCP-Server | https://github.com/gensecaihq/Wazuh-MCP-Server | **MIT** (`LICENSE`, 1,086 B) | 282 | 74 | not captured |
@@ -9701,7 +9806,7 @@ Vocabulary probe that found this plane: across eight files and 35 passes the KB 
 | Agent / tool | Repo | Licence | ★ | Last push | Signal |
 |---|---|---|---|---|---|
 | **koharu** | https://github.com/koharu-rs/koharu | **Apache-2.0** | 6,853 | **2026-11-27** | Rust ML manga translator pushed the day of this pass; ★/fork **13.2** |
-| **mcp-for-blender** | https://github.com/ahujasid/mcp-for-blender | **MIT** | 35,944 | 2026-11-26 | Renamed from `blender-mcp` — **the old slug 404s**; LLM control of Blender incl. Grease Pencil |
+| **mcp-for-blender** | https://github.com/ahujasid/mcp-for-blender | 🔴 **GPL-3.0-or-later** (read 2026-12-26) — *said `MIT`* | 35,944 | 2026-11-26 | Renamed from `blender-mcp` — **the old slug 404s**; LLM control of Blender incl. Grease Pencil |
 | **krita-ai-diffusion** | https://github.com/Acly/krita-ai-diffusion | GPL-3.0 | 10,960 | 2026-11-26 | AI inside the 2D artist's own canvas; the most-adopted "AI in the drawing app" project anywhere |
 | **BallonsTranslator** | https://github.com/dmMaze/BallonsTranslator | GPL-3.0 | 5,321 | 2026-11-26 | Comic translation + editor; ★/fork **14.5** |
 | **Jellyfish** | https://github.com/Forget-C/Jellyfish | **Apache-2.0** | 7,353 | 2026-11-25 | AI short-drama workbench: script breakdown → storyboard → character consistency |
@@ -11983,7 +12088,7 @@ way as last pass — grep ~45 candidate terms against the 8 files before touchin
 
 | Layer the bridge targets | Best open bridge | Licence | Stars | Last push |
 |---|---|---|---|---|
-| Blender — free DCC, mass individual base | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | **35,788★** | 2026-11-18 |
+| Blender — free DCC, mass individual base | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 🔴 **GPL-3.0-or-later** (read 2026-12-26) — *said `MIT`* | **35,788★** | 2026-11-18 |
 | Houdini — paid, studio | [healkeiser/fxhoudinimcp](https://github.com/healkeiser/fxhoudinimcp) | MIT | 437★ | 2026-11-20 |
 | Maya — paid, studio | [PatrickPalmer/MayaMCP](https://github.com/PatrickPalmer/MayaMCP) | MIT | 124★ | 2025-05-12 |
 | OpenUSD — studio interchange | [dcc-mcp/dcc-mcp-openusd](https://github.com/dcc-mcp/dcc-mcp-openusd) | MIT | **2★** | 2026-11-24 |
@@ -12016,7 +12121,7 @@ one is about *who holds the mouse*, and it is the more general statement.
 
 | Repo | Licence | Stars / forks | Last push | Note |
 |---|---|---|---|---|
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | 35,788★ / 3,298f | 2026-11-18 | Bigger than Blender's own repo star count (22,543★). Self-declared: *"Not affiliated with the official Blender Foundation."* |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 🔴 **GPL-3.0-or-later** (read 2026-12-26) — *said `MIT`* | 35,788★ / 3,298f | 2026-11-18 | Bigger than Blender's own repo star count (22,543★). Self-declared: *"Not affiliated with the official Blender Foundation."* |
 | [healkeiser/fxhoudinimcp](https://github.com/healkeiser/fxhoudinimcp) | MIT | 437★ / 55f | 2026-11-20 | Best maintained *studio* bridge found. |
 | [capoomgit/houdini-mcp](https://github.com/capoomgit/houdini-mcp) | MIT | 312★ / 41f | 2026-06-11 | Second Houdini bridge, quiet 5 months. |
 | [PatrickPalmer/MayaMCP](https://github.com/PatrickPalmer/MayaMCP) | MIT | 124★ / 36f | 2025-05-12 | Dormant 18 months, for the most-installed studio DCC. |

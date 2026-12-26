@@ -23456,3 +23456,160 @@ value the row exists to correct**.
 header and read that. Reading "the first" is a rule that was right for one defect and is wrong for
 this one. 📌 **`161-R5` fixed reading too WIDE (the line). It created reading too NARROW (the first
 cell). The fix for both is the same: resolve the COLUMN, not the position.**
+
+---
+
+## Pattern 480 — The repo-scoped licence gate (stop re-finding the same defect)
+
+**Why.** Four consecutive passes of this KB "found" `beenuar/AiSOC`. Not because the audit was weak,
+but because the **repair** was row-scoped while the KB is **append-only**: fix the row you found, and
+the next pass appends a new row naming the same repo from the same stale note. `164-R2`.
+
+**The recipe.** Three files, all MIT-compatible tooling already present in this environment.
+
+1. **Census** — `compose/code/p164-claim-census/census_v2.py` (in this repo). Walks the eight content
+   files **fence-aware**, extracts every `github.com/owner/repo`, and for each row records every
+   licence token **and whether it sits in a licence-DOMINANT cell** (residue ≤ 12 chars after stripping
+   markdown, byte counts, hashes, stars and dates) or in **prose**.
+2. **Verify** — for each distinct slug, read licence bytes over
+   `https://raw.githubusercontent.com/{slug}/HEAD/{LICENSE,LICENSE-MIT,LICENSE.md,LICENSE.txt,COPYING}`
+   with **`curl -s -o FILE -w '%{http_code}'`** and size by **`wc -c`**, never `$(curl -s …)`
+   (`164-R6`: command substitution strips the trailing newline and every size comes out 1 B short).
+   Identify by **grant text**, and for the AGPL/GPL boundary by **`remote network interaction`**, never
+   by the word `affero` (`164-R3`).
+3. **Gate** — fail when a repo has a licence-dominant **permissive** cell in one row and a
+   licence-dominant **non-permissive** cell in another, **skipping rows that name more than one repo**
+   (`164-R4` — 103 such rows, 1.2 % of the population, 71 % of this pass's false positives).
+
+```bash
+# the whole gate, as run in pass 164
+python3 -I compose/code/p164-claim-census/census_v2.py   # 157 -> 72 -> 14 candidates
+# hand-read the survivors; 4 true, 10 false, all ten multi-repo rows
+python3 -I compose/code/p164-claim-census/repair.py      # repo-scoped, 11 rows across 4 repos
+```
+
+**Wire it to the commit.** `repair.py` is idempotent — it refuses to edit a row whose expected cell
+text is absent, printing `SKIP`, so a second run is a no-op and a drifted row is reported rather than
+mangled. That property is what makes it safe to run as a pre-commit hook rather than by hand.
+
+**What it costs.** The full census over 17,434 table rows runs in **under 20 seconds** locally; the
+verification arm is one HTTP round trip per distinct slug and is the only slow part. Cache it.
+
+## Pattern 481 — Reading a licence that has a PAST (the field `163-P3` cancelled)
+
+**Why.** `ahujasid/mcp-for-blender` — **41,491★** — carries `LICENSE` = **GPL-3.0, 35,149 B** *and*
+`LICENSE-MIT` = **1,410 B** opening *"MCP for Blender **was** released under the MIT License below."*
+Nine rows of this KB called it MIT. An instrument that reads the **first** licence file sees only the
+GPL and reports no time-scoped grant — which is exactly the zero pass 163 published. `164-R1`.
+
+**The recipe — three sources, in this order of authority:**
+
+| order | source | why it ranks here |
+|---|---|---|
+| 1 | **the package manifest** — `pyproject.toml`, `package.json`, `Cargo.toml`, `composer.json` | 📌 **the one source the byte-reader has never consulted.** `mcp-for-blender` states `license = "GPL-3.0-or-later"` and `license-files = ["LICENSE", "LICENSE-MIT"]` — unambiguous, machine-readable, and it names *every* licence file, which is how you learn a second one exists. |
+| 2 | **every licence file**, not the first | a second file is where a relicensing keeps its history |
+| 3 | the GitHub badge | cheap, right ~9 times in 11 (pass 161), and **right where this KB's byte-reader was wrong** on `kprompter` (`164-R3`) |
+
+```bash
+# step 1 — ask the manifest which files exist, before guessing spellings
+curl -s https://raw.githubusercontent.com/$SLUG/HEAD/pyproject.toml \
+  | grep -E '^license|^license-files'
+# step 2 — fetch EVERY file it names, plus the canonical spellings
+# step 3 — flag past-tense grant language
+grep -Ei 'was released under|formerly (licen|released)|prior to version|until version' LICENSE*
+```
+
+**Reconcile, do not pick.** When the manifest and the files disagree, the **manifest is the project's
+own statement of its current licence** and the extra file is history — but say so in the cell, because
+a reader who finds `LICENSE-MIT` in the tree and no explanation will reasonably conclude MIT.
+
+## Pattern 482 — A statistical figure with its series identity attached
+
+**Why.** This KB publishes **48.7 %** for North America with no cycle number and no wording vintage, and
+the series it would belong to **began at 17.3 % in November 2025** after Census retired the previous
+wording and started a new series that is *"never joined"* to the old one. `164-R9`. Meanwhile the same
+deck quotes EMEA **70.7 %** from a NACE section that contains software publishers, against a US sector
+that contains software publishers **too** (`164-R8`).
+
+**The recipe — never ship a rate without these five fields:**
+
+| field | BTOS example | Eurostat example |
+|---|---|---|
+| **value** | 22.4 % | 19.9 % |
+| **denominator** | all U.S. businesses | enterprises, **10+ persons employed** |
+| **reference window** | *prior two weeks*, cycle ending **2026-08-09** | annual |
+| **wording vintage** | *"any of its business functions"*, from cycle **202524** | — |
+| **classification + vintage** | NAICS, Information supersector *(contains software publishers)* | NACE **Rev. 2.1**, section J *(contains software publishers)* |
+
+```python
+# the minimum honest shape; anything less is a number without an identity
+{"value": 22.4, "unit": "percent of U.S. businesses",
+ "window": "prior two weeks", "cycle": "202616", "period_end": "2026-08-09",
+ "wording_vintage": "any-function (from 202524)", "series_break_before": "202524",
+ "classification": "NAICS", "aggregate": "Information (includes software publishers)",
+ "source": "Census BTOS National file", "retrieved_via": "mirror", "primary_reachable": False}
+```
+
+📌 **Two figures that agree to a decimal on different denominators are a coincidence** — US 19.9 % and
+EU 19.9 % this pass — **and side by side without their units they become a trend line.** `164-R10`.
+**Render a series break as a break.** A single line across 202520→202524 draws a doubling nobody lived.
+
+## Pattern 483 — Reaching a blocked statistical primary, ranked by what actually worked
+
+**Why.** `cetic.br` does not resolve here; `ec.europa.eu` and the Census primaries are blocked at the
+proxy. Three consecutive passes have nonetheless reached primary-grade content through mirrors. This
+pass measured **which key to search with**, and the answer is lopsided:
+
+| key | `total_count` | on target | verdict |
+|---|---|---|---|
+| **ISBN** `"978-65-6165-026-7"` | **2** | **2 / 2** | 🥇 **globally unique by construction** |
+| `"H10" "TIC Empresas"` | 4 | 0 / 4 | table id needs a co-token *and still missed* |
+| **`"H10"` alone** | **31,850,496** | ~0 | 🔴 **captured** — unique only inside its own document |
+
+```bash
+# the probe shape that works, with this KB's mandatory qualifiers
+gh api -X GET search/code -f q='"978-65-6165-026-7" -repo:gmilano/media-kb' -f per_page=20 \
+  | jq -r '.total_count, (.items[]? | "  \(.repository.full_name) :: \(.path)")'
+# then fetch over raw, URL-encoding spaces; classify by PATH, not by hit count
+curl -s -o out.md -w '%{http_code}' "https://raw.githubusercontent.com/OWNER/REPO/HEAD/$(
+  printf '%s' "$PATH_WITH_SPACES" | sed 's/ /%20/g')"
+```
+
+**And grade what you get.** The Cetic mirror reached this pass is a **monograph's reading note**: it
+carries the publication's ABNT reference, ISBN, Creative Commons licence, the 10+-employed threshold
+and one national figure (53 % held a digital security policy) — and **not the sector table**. That is
+**secondary-grade content citing a primary**, and it is labelled so wherever this pass cites it
+(`164-G2`). 📌 **A mirror closes a CHANNEL gap, not automatically a CONTENT gap.**
+
+### P75 — The four-region conformance matrix, rebuilt on what each region actually binds
+
+Pass 161 placed the regions on four *moments* of the pipeline. Pass 164 measures a category those four
+did not cover, so the matrix a studio builds against is now:
+
+| region | what is bound | the artefact that satisfies it | what does NOT satisfy it |
+|---|---|---|---|
+| **North America** | the **OUTPUT**, state by state — synthetic performers (NY, in force), voices (CA, from 1 Jan), musician voice-clone statutes | per-asset disclosure + provenance manifest at render time | a corporate presence; a model card |
+| **EMEA** | the **PROCESS** — AI Act Art. 50 transparency; AVMSD revision pending | C2PA manifest written in-pipeline, retained | an output-only label applied post hoc |
+| **APAC** | the **STATUTE** — Vietnam **Law 134/2025/QH15 in force 1 March 2026**; Korea tiered; China labelling; Australia splits by programme type | labelling + **human oversight** evidence, per jurisdiction | one global labelling policy |
+| **LATAM** | 🥇 the **CORPORATE FORM** (Brazil **Decree 12,975/2026** — legal representative and seat) and **WHO THE OUTPUT REACHES** (**Decree 12,880/2026** — age assurance for generative services reaching minors) | a Brazilian legal entity + an age-assurance gate | **any labelling pipeline whatsoever** |
+
+**The composition.** A single pipeline cannot satisfy all four by being stricter; three of the four are
+about the asset and **one is about the company**. So:
+
+1. **Provenance core** — [`contentauth/c2pa-rs`](https://github.com/contentauth/c2pa-rs)
+   (**MIT OR Apache-2.0**, `LICENSE-MIT` **1,082 B**, verified this pass) writes the manifest once, in
+   the pipeline, satisfying EMEA's process limb and feeding NA's output limb.
+2. **Watermark tier** — [`adobe/trustmark`](https://github.com/adobe/trustmark) (MIT) for image,
+   [`facebookresearch/audioseal`](https://github.com/facebookresearch/audioseal) (MIT) for audio —
+   soft binding for where the manifest is stripped.
+3. **Jurisdiction gate** — a per-market policy table, not a global flag, because **Australia exempts
+   advertisements and binds news bulletins**, inverting New York.
+4. **Age-assurance gate in front of distribution, for Brazil only** — and it is a *distribution*
+   control, not a rendering control, which is why it sits outside the provenance core.
+5. 🔴 **Nothing in steps 1–4 satisfies Decree 12,975/2026.** That one is discharged by a lawyer and a
+   company registration. 📌 **Name it in the engagement scope rather than in the architecture**, or a
+   LATAM delivery ships conformant assets from a company that may not lawfully offer them.
+
+**Where this pattern must not be read as complete:** 🔴 **`G66-7` — nothing in this file has been
+deployed or tested against a running system, a 34th consecutive pass.** Every row above is verified as
+licence, existence and last-push; **none of it is verified as working software in a client pipeline.**

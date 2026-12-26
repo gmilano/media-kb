@@ -1,0 +1,143 @@
+[
+ {
+  "slug": "lovell/sharp",
+  "nrows": 8,
+  "perm": [
+   "Apache-2.0"
+  ],
+  "np": [
+   "LGPL-2.1"
+  ],
+  "live": "agents/top.md:2330",
+  "live_row": "| sharp | [lovell/sharp](https://github.com/lovell/sharp) | Apache-2.0 | 32,872 | 2026-11-26 | Node image pipeline over libvips; the default resize/convert layer for JS backends. Pushed the day of this pass. |",
+  "contra": "compose/patterns.md:3256",
+  "contra_row": "| Pixel normalisation | [libvips/libvips](https://github.com/libvips/libvips) via [lovell/sharp](https://github.com/lovell/sharp) | LGPL-2.1 / Apache-2.0 |"
+ },
+ {
+  "slug": "thegreenwebfoundation/grid-intensity-go",
+  "nrows": 4,
+  "perm": [
+   "Apache-2.0"
+  ],
+  "np": [
+   "CC-BY-SA",
+   "ODbL"
+  ],
+  "live": "repos/foundations.md:3038",
+  "live_row": "| [thegreenwebfoundation/grid-intensity-go](https://github.com/thegreenwebfoundation/grid-intensity-go) | 84\u2605 | 10f | **Apache-2.0** | 2026-05-11 | Grid intensity as a Go library and Prometheus exporter \u2014 the shape you want on a CDN or edge node |",
+  "contra": "verticals/solutions.md:1560",
+  "contra_row": "| Streaming/delivery footprint | [co2.js](https://github.com/thegreenwebfoundation/co2.js) + [grid-intensity-go](https://github.com/thegreenwebfoundation/grid-intensity-go) | Apache-2.0 code, **CC-BY-SA + ODbL data** | Viable and permissive **after** the ODbL/"
+ },
+ {
+  "slug": "nerdofthedance/nerd-of-the-dance",
+  "nrows": 2,
+  "perm": [
+   "MIT"
+  ],
+  "np": [
+   "GPL"
+  ],
+  "live": "agents/top.md:10582",
+  "live_row": "| [nerdofthedance/Nerd-of-the-Dance](https://github.com/nerdofthedance/Nerd-of-the-Dance) | 1\u2605 / 0f | **MIT**, 1,071 B \u2192 `858`/`6ba6d7415021` | 2019-05-17 | Annotates musical scores with dance steps, on **Lilypond + Frescobaldi** |",
+  "contra": "verticals/solutions.md:6032",
+  "contra_row": "| Score rendering, engraving, notation UI conventions | **Lilypond / Frescobaldi** \u2014 the route [`nerdofthedance/Nerd-of-the-Dance`](https://github.com/nerdofthedance/Nerd-of-the-Dance) (MIT) already takes | GPL family | Music notation has solved staff layout, "
+ },
+ {
+  "slug": "maria-korosteleva/garmentcode",
+  "nrows": 4,
+  "perm": [
+   "MIT"
+  ],
+  "np": [
+   "GPL-3.0"
+  ],
+  "live": "agents/top.md:10740",
+  "live_row": "| GarmentCode | [maria-korosteleva/GarmentCode](https://github.com/maria-korosteleva/GarmentCode) | **MIT** \u2014 1,074 B \u2192 `858` | 564\u2605 / 104f | 2025-06-29 | Modular programming framework for parametric sewing patterns. **Patterns as CODE** \u2014 the most composable ",
+  "contra": "repos/trending.md:2624",
+  "contra_row": "| **pattern CAD** | \ud83e\udd47 **mature, with a copyleft incumbent** | [`FashionFreedom/Seamly2D`](https://github.com/FashionFreedom/Seamly2D) **GPL-3.0, 1,083\u2605**, pushed 2026-12-14 \u00b7 [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) M"
+ },
+ {
+  "slug": "beetbox/pyacoustid",
+  "nrows": 4,
+  "perm": [
+   "MIT"
+  ],
+  "np": [
+   "LGPL-2.1"
+  ],
+  "live": "agents/trending.md:12237",
+  "live_row": "| [beetbox/pyacoustid](https://github.com/beetbox/pyacoustid) | MIT, 1080 B | 413\u2605 / 71f | 2026-05-19 | The clean way into Chromaprint/AcoustID. |",
+  "contra": "compose/patterns.md:771",
+  "contra_row": "| Audio fingerprint (default) | [acoustid/chromaprint](https://github.com/acoustid/chromaprint) + [beetbox/pyacoustid](https://github.com/beetbox/pyacoustid) | \u26a0\ufe0f **LGPL-2.1 as a whole** / MIT | The industry standard, and what `beets` already calls. **Read \u00a728"
+ },
+ {
+  "slug": "netflix/photon",
+  "nrows": 6,
+  "perm": [
+   "Apache-2.0"
+  ],
+  "np": [
+   "GPL-3.0"
+  ],
+  "live": "repos/foundations.md:29",
+  "live_row": "| [Netflix/photon](https://github.com/Netflix/photon) | Apache-2.0 | 258 | 2026-11-20 | IMF (Interoperable Master Format) validation \u2014 the package format studios actually deliver in. 258 stars, and the only open implementation. |",
+  "contra": "verticals/solutions.md:3705",
+  "contra_row": "| **IMF tooling** | [Netflix/photon](https://github.com/Netflix/photon) \u00b7 [IMFTool/IMFTool](https://github.com/IMFTool/IMFTool) | Apache-2.0 11,343 B `26be8d78f6dc` \u00b7 GPL-3.0 35,147 B `8ceb4b9ee5ad` | library \u00b7 desktop app | Package-level validation and CPL ve"
+ },
+ {
+  "slug": "clappr/clappr",
+  "nrows": 3,
+  "perm": [
+   "BSD-3-Clause"
+  ],
+  "np": [
+   "GPL-2.0"
+  ],
+  "live": "repos/foundations.md:3747",
+  "live_row": "| [clappr/clappr](https://github.com/clappr/clappr) | BSD-3-Clause | 7,543\u2605 | 2026-11-26 | Extensible plugin-oriented HTML5 player \u2014 **built and still maintained by Globo (Brazil)**. See the LATAM placement in `intel/market.md`. |",
+  "contra": "compose/patterns.md:5060",
+  "contra_row": "| **LATAM (Brazil)** | TV 3.0 / DTV+ \u2014 ATSC 3.0 physical layer, **Ginga** application layer, MPEG-H audio mandatory | [`TeleMidia/ginga`](https://github.com/TeleMidia/ginga) (53\u2605, 2024-11-25) + [`clappr/clappr`](https://github.com/clappr/clappr) (BSD-3, 7,543\u2605"
+ },
+ {
+  "slug": "opencv/opencv",
+  "nrows": 5,
+  "perm": [
+   "Apache-2.0"
+  ],
+  "np": [
+   "LGPL-3.0"
+  ],
+  "live": "repos/foundations.md:5950",
+  "live_row": "| https://github.com/opencv/opencv | **Apache-2.0** | **91,749** | 57,138 | **2026-11-27** | `calib3d` \u2014 undistort, homography, solvePnP. The lens and camera maths everything else calls. |",
+  "contra": "compose/patterns.md:8603",
+  "contra_row": "| Lens undistort | [`opencv/opencv`](https://github.com/opencv/opencv) `calib3d` + [`lensfun/lensfun`](https://github.com/lensfun/lensfun) profiles | **Apache-2.0** + **LGPL-3.0** | 91,749 \u00b7 898 |"
+ },
+ {
+  "slug": "mapillary/opensfm",
+  "nrows": 3,
+  "perm": [
+   "BSD-2-Clause"
+  ],
+  "np": [
+   "MPL-2.0"
+  ],
+  "live": "repos/foundations.md:5957",
+  "live_row": "| https://github.com/mapillary/OpenSfM | **BSD-2-Clause** | 3,826 | 902 | 2026-11-26 | SfM pipeline, scriptable in Python \u2014 the easiest solve to embed in a service. |",
+  "contra": "compose/patterns.md:8602",
+  "contra_row": "| Alternative solve | [`openMVG/openMVG`](https://github.com/openMVG/openMVG) \u00b7 [`mapillary/OpenSfM`](https://github.com/mapillary/OpenSfM) | **MPL-2.0** \u00b7 **BSD-2-Clause** | 6,609 \u00b7 3,826 |"
+ },
+ {
+  "slug": "mpcabd/python-arabic-reshaper",
+  "nrows": 3,
+  "perm": [
+   "MIT"
+  ],
+  "np": [
+   "LGPL-3.0"
+  ],
+  "live": "repos/trending.md:8838",
+  "live_row": "| [mpcabd/python-arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) | MIT | 452 | 2026-11-02 | Arabic letter joining where no shaper is available. |",
+  "contra": "compose/patterns.md:5924",
+  "contra_row": "| 4c. Last resort | [mpcabd/python-arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) **452\u2605** + [MeirKriheli/python-bidi](https://github.com/MeirKriheli/python-bidi) **127\u2605** | MIT + **LGPL-3.0** | Pre-shape and pre-order the string yourself. "
+ }
+]

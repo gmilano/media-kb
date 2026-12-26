@@ -33687,3 +33687,188 @@ is the only figure on this page that is denominated in engagements.
 convention requires. The regional one is stated here because it is a regional claim: **`163-G2` is one
 `search/code` probe away from closing** — the Cetic sector table has an identifier (`H10`) and an ISBN,
 and the mirror channel has now closed a blocked primary twice in two passes.
+
+---
+
+## Opportunities by region — pass 164 (2026-12-26): the MEASUREMENT plane, **the first plane in this KB where the two biggest statistical systems are shown to share one defect, where a national survey's own publisher broke its series, and where the region with the least code publishes the most binding law**
+
+Pass 163 closed the EMEA single-sourcing gap and then corrected the meaning of its own figure. Pass 164
+takes the same discipline to the **other** side of the Atlantic and finds that the correction was not
+regional at all. Below, each region is placed on what it can actually **measure** and what it actually
+**binds** — and where a region returned nothing, that is written down.
+
+### North America
+
+**What was measured, from a mirror, because the primaries are blocked at this session's proxy.**
+
+| | |
+|---|---|
+| **Census BTOS, "Firms Using AI (Any Function)"** | **19.9 %** of U.S. businesses, 2026 **partial year** (average of 20 biweekly cycles, 2025-11-16 → **2026-08-09**) |
+| latest single cycle | **22.4 %** (2026-08-09) |
+| **predecessor series** (retired after cycle 202520) | 2024 **5.3 %** · 2025 **8.6 %** — *"never joined"* to the above |
+| cycles 202521–202523 | **SHUTDOWN**, no estimates |
+| unit | *percent of U.S. businesses, **prior two weeks***, ~1.2 M businesses sampled per year |
+
+🔴 **Two corrections this region owes its own readers.**
+
+1. **The 8.6 % → 17.3 % step is a question-wording change.** Census: *"Due to a level shift observed in
+   conjunction with the new question wording, the decision was made to create a new time series."* Any
+   deck showing US AI adoption rising through 2025 into 2026 on one line **is drawing a doubling that
+   no business experienced.** `164-R9`.
+2. **The "Information" supersector bundles software publishers with media** — *"publishing including
+   software, media, telecommunications, data processing and web hosting"* — and *"the 2022 NAICS
+   revision moved software publishers within the sector without changing the total."* 📌 **This is the
+   same defect pass 163 found in NACE section J, and it is therefore not European and not a vintage
+   artefact.** `164-R8`.
+
+**`164-G1` — stated as a gap, not as silence:** the **48.7 %** this KB publishes for North American
+Information-sector adoption is **not reachable in any mirror found this pass**. The mirrored file is
+the **National** file, which is national by construction; NAICS 51 lives in the **sector** file, which
+nobody has mirrored. The figure is not refuted — it is **unverified, and dated 2026-12-13, four months
+past the last cycle any reachable source carries.**
+
+**Regulation.** Carried and re-confirmed: New York's synthetic-performer duty in force since June with
+no media exception; California covering voices from 1 January. **New this pass:** Chambers' 2026 US
+guide records that **several US states have legislated specifically to protect musicians against
+unauthorised AI voice clones**, and frames the open questions as *ownership, consent and compensation*
+— i.e. North America continues to regulate the **OUTPUT**, state by state, with no federal instrument.
+
+**Opportunity.** The engagement here is **not** an adoption dashboard. It is a **series-integrity
+layer**: a client quoting BTOS needs the cycle number, the wording vintage, and a hard break at
+202520/202524 rendered as a break rather than a line. Nobody is selling that, and every deck in this
+market needs it.
+
+### EMEA
+
+**The best measured LEVEL, and the clearest statement of market structure.**
+
+| finding | source |
+|---|---|
+| **EU providers hold only ≈ 16 % of the European SVOD market** | European Commission, *European Media Industry Outlook* (2025 edition) |
+| Europe's media AI activity concentrates at the **application layer** — archive search, newsroom productivity, audience-facing products | imec-SMIT (Vrije Universiteit Brussel) mapping report, **May 2026** |
+| **A quarter of European media companies have shifted toward in-house development**, helped by AI coding tools | DPP, *European Media Trends 2026* |
+| EU all-enterprise AI adoption | **19.9 %** (carried from pass 163, Eurostat, enterprises with 10+ persons employed) |
+
+**Regulation.** The **Apply AI Strategy** (launched October 2025) targets adoption in strategic
+sectors; Art. 50 transparency is being read by the advertising industry as an opportunity to
+disclose rather than a barrier; Member States are pressing for an **overhaul of the Audiovisual Media
+Services Directive**. 🔴 **`164-G4` — eur-lex remains unreachable from this session, a 41st
+consecutive pass.** No Art. 50 implementation timeline and no AVMSD revision status was read from a
+primary text; both are recorded as **located and not read**.
+
+**Opportunity.** The **16 % SVOD share is the most commercially actionable number on this page.** It
+says the European market's distribution tier is owned from outside, while the Commission funds
+adoption inside — so the buyable work is **sovereign-stack integration** (the "media sovereignty"
+framing now appearing in European cloud-DAM marketing) rather than another recommender. The in-house
+shift adds the second half: a quarter of these companies are **building**, which means they buy
+**capability transfer**, not finished product.
+
+### APAC
+
+**The most BINDING law of the four regions, and the fewest permissive repositories.**
+
+| instrument | status |
+|---|---|
+| **Vietnam — Law No. 134/2025/QH15 on Artificial Intelligence** | **in force 1 March 2026** |
+| **South Korea — AI Basic Act** | binding, risk-based, tiered compliance obligations |
+| **China** | targeted rules — labelling and disclosure of generative output |
+| **Australia — ACMA** | *AI in media* sector report (April 2026) and the Commercial Radio Code that **exempts advertisements and binds news bulletins** |
+| ASEAN | regional media-regulation cooperation **recognised as needed, progress slow** |
+
+Counsel's own framing is *"a significant acceleration in the enactment of AI regulation across APAC"*,
+sorting the region into binding risk-based frameworks (Korea, Vietnam), targeted rules (China), and
+principles-based regimes. Disclosure, labelling and **human oversight** recur across nine jurisdictions.
+
+**Market.** The Asia-Pacific screen economy is tracking toward **$200 bn**, with the gap now framed as
+**monetisation** rather than production. Adoption is strongest in **China, India and Southeast Asia**;
+mature markets move slower. Named platform investors in generative media: **Tencent Video, iQIYI**.
+
+🔴 **The asymmetry, stated plainly: APAC supplied the most in-force statute and ZERO permissive
+repositories this pass.** The region that will require conformance has the thinnest open substrate to
+conform with. **`164-P9`'s APAC limb: HIT.**
+
+**Opportunity.** Vietnam's law being **already in force** makes it the cheapest real conformance pilot
+in the world right now — a labelling-and-oversight pipeline built against a statute that exists, not
+against a draft. Korea is the harmonisation target; China is the labelling target; **Australia is the
+only market where the duty is split by programme type**, which is a product boundary, not a nuance.
+
+### LATAM
+
+**`164-P8` HIT, a FOURTH consecutive pass: LATAM was predicted thinnest and is not thinnest.** It
+supplied more named, dated, in-force instruments this pass than any other region.
+
+| instrument / artefact | status |
+|---|---|
+| **Brazil — Decree 12,880/2026** | **in force since March 2026** — preventive safeguards and age assurance applied to **generative AI services reaching minors** |
+| **Brazil — Decree 12,975/2026** | **in force since March 2026** — application providers must maintain a **legal representative and a seat in Brazil** |
+| **Brazil — Digital Child and Adolescent Statute** | **in force since March 2026** |
+| **Uruguay** | **first Latin American country to sign the Council of Europe's AI framework convention** (2025) — a legally binding treaty |
+| **Mexico** | expert committee announced by President Sheinbaum; **several bills before Congress, none advanced** |
+| **Argentina** | *Notes Toward Regulating Artificial Intelligence in the Media*, **May 2026**, SiPreBA (Federation of Press Workers) with the Heinrich Böll Foundation |
+| **São Paulo Court of Appeals, July 2026** | **damages against Facebook increased** over fake profiles carrying AI-manipulated intimate images |
+| **Newsroom governance** | **Listín Diario** (Dominican Republic) published AI guidelines for journalists, **January 2026**; **El Comercio** (Lima) a ~10-page AI guide, **early 2026**; ADEPA (Argentina) and FLIP (Colombia) publish adoption research and tooling guides |
+
+**The Cetic probe — `163-G2` advanced, not closed.** Nomination 2 was taken in full. The **ISBN
+978-65-6165-026-7 reached a mirror** (`andrew-pravoslavie/documentacaoTCC`, a monograph's reading note
+on *TIC Empresas 2025*), read over `raw` at HTTP 200, confirming the publication's **ABNT reference**,
+its **Creative Commons licence**, its **10-or-more-persons-employed threshold**, and a national figure
+(**53 % of Brazilian firms held a digital security policy**).
+
+🔴 **It does NOT carry the per-sector AI-adoption table.** **`164-P5` therefore splits: the channel
+limb HIT (the ISBN reaches a mirror, 2 of 2 hits on target), the content limb REFUTED (no sector
+values).** Per the prediction's own terms, **LATAM's sector reading stays qualitative and is labelled
+so here.** `164-G2` carries forward.
+
+**Opportunity.** LATAM is the only region on this page where the binding instruments regulate
+**platform structure** (a seat, a legal representative) and **who the output reaches** (minors) rather
+than how the output is labelled — and simultaneously the only region where **newsrooms are publishing
+their own governance documents**. Those are two different buyers: the first needs corporate-structure
+and age-assurance engineering, the second needs **editorial policy instrumented into the pipeline**.
+The second is the engagement nobody is selling, and pass 163's figure — **60 % of Brazilian AI-using
+firms hired an external supplier** — is the demand-side number attached to it.
+
+## Pass 164 (2026-12-26) — cross-region reading: **at the all-business level North America and the EU are the SAME number, and the entire published gap lives in a sector layer neither can clean**
+
+**1. The headline comparison this KB has been building toward collapses into an identity.** The EU's
+all-enterprise AI adoption is **19.9 %**. The US BTOS 2026 partial-year average is **19.9 %**. Same
+year, same decimal. 🔴 **And they are not the same measurement** — *all U.S. businesses, prior two
+weeks, 20 biweekly cycles* against *EU enterprises with 10+ persons employed, annual*. **This is
+recorded as a coincidence and a trap (`164-R10`), not as a convergence.** Writing the two side by side
+without their denominators is exactly how a coincidence becomes a trend line in a client deck.
+
+**2. Meanwhile the *published* gap — EMEA 70.7 % against North America 48.7 % — lives entirely in the
+SECTOR layer, and this pass proved that layer is dirty on BOTH sides.** NACE section J is "publishing
+including software, film, TV and radio"; the US Information supersector is "publishing including
+software, media, telecommunications, data processing and web hosting". 📌 **The regions are not 22
+points apart on media AI adoption. They are 22 points apart on two differently-constructed aggregates
+that both contain software publishers, and neither statistical office publishes the media-only
+decomposition.** `164-R8`. The multiples (EMEA 2.18×, NA 1.97×) travel no better — pass 163 already
+measured the EU multiple swinging 2.18×–2.94× across five years and *falling*.
+
+**3. The four regions still regulate four different things, and pass 164 adds a fifth category.**
+Pass 161 placed them on four *moments* of the pipeline — input, process, export, output. Pass 164
+measures something those four did not cover:
+
+| region | what the binding instrument actually constrains |
+|---|---|
+| North America | the **OUTPUT**, state by state (voice clones, synthetic performers), no federal instrument |
+| EMEA | the **PROCESS** and, through the Outlook, **market structure** (16 % SVOD share) |
+| APAC | the **STATUTE** itself — Vietnam in force 1 March 2026, Korea tiered, China labelling |
+| LATAM | 🥇 **the CORPORATE FORM** (a seat, a legal representative — Decree 12,975/2026) and **WHO THE OUTPUT REACHES** (minors — Decree 12,880/2026) |
+
+**LATAM is the only region binding something that is neither the content nor the process: it binds
+where the company must legally exist.** A labelling pipeline satisfies nothing in Brazil's decrees; a
+Brazilian subsidiary satisfies nothing in New York's.
+
+**4. The honest asymmetry of this plane is MEASUREMENT CAPACITY, and it inverts the usual ranking.**
+North America has the richest survey instrument and **broke its own time series**. EMEA has the best
+level and **cannot reach its own primary from here** (41st pass). APAC has the most in-force law and
+**zero permissive repositories**. LATAM has the most named instruments and **no sector table** — but
+it is the only region whose *newsrooms* publish governance documents, which is a measurement artefact
+of a different and more useful kind: it is written by the people who will have to comply.
+
+**5. Nominations are stated in `intel/trends.md` under `## Nominations for pass 165`**, as this KB's
+convention requires. The regional one is stated here because it is a regional claim: **`164-G1` is one
+mirror away from closing** — the BTOS **sector** file (`National.xlsx`'s sector companion) is the
+single artefact that would let North America answer the media question it currently cannot, and the
+mirror channel has now closed a blocked primary in three consecutive passes.

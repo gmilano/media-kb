@@ -1,0 +1,2424 @@
+{
+ "naive": [
+  [
+   "openmontageinc/openmontage",
+   "agents/top.md",
+   41,
+   "agents/top.md",
+   599,
+   17
+  ],
+  [
+   "subtitleedit/subtitleedit",
+   "agents/top.md",
+   151,
+   "agents/trending.md",
+   12231,
+   6
+  ],
+  [
+   "ableplayer/ableplayer",
+   "agents/top.md",
+   153,
+   "repos/trending.md",
+   7141,
+   7
+  ],
+  [
+   "dash-industry-forum/dash.js",
+   "agents/top.md",
+   157,
+   "repos/foundations.md",
+   3742,
+   10
+  ],
+  [
+   "ahujasid/mcp-for-blender",
+   "agents/top.md",
+   365,
+   "agents/top.md",
+   11191,
+   12
+  ],
+  [
+   "googleanalytics/google-analytics-mcp",
+   "agents/top.md",
+   461,
+   "agents/trending.md",
+   11887,
+   2
+  ],
+  [
+   "hypit-ai/hypit",
+   "agents/top.md",
+   600,
+   "agents/trending.md",
+   11833,
+   2
+  ],
+  [
+   "gantman/nsfw_model",
+   "agents/top.md",
+   759,
+   "agents/top.md",
+   2807,
+   2
+  ],
+  [
+   "ondyari/faceforensics",
+   "agents/top.md",
+   765,
+   "agents/top.md",
+   5998,
+   2
+  ],
+  [
+   "openmeterio/openmeter",
+   "agents/top.md",
+   1191,
+   "repos/foundations.md",
+   1731,
+   5
+  ],
+  [
+   "zitadel/zitadel",
+   "agents/top.md",
+   1203,
+   "repos/foundations.md",
+   1722,
+   3
+  ],
+  [
+   "argosopentech/argos-translate",
+   "agents/top.md",
+   1300,
+   "compose/patterns.md",
+   2010,
+   4
+  ],
+  [
+   "dlsandy/transub",
+   "agents/top.md",
+   1302,
+   "verticals/solutions.md",
+   877,
+   3
+  ],
+  [
+   "dividuum/info-beamer",
+   "agents/top.md",
+   1426,
+   "repos/foundations.md",
+   1945,
+   4
+  ],
+  [
+   "colingpt9/clips-studio",
+   "agents/top.md",
+   13862,
+   "intel/trends.md",
+   21431,
+   3
+  ],
+  [
+   "amugofjava/anytime_podcast_player",
+   "agents/top.md",
+   2278,
+   "verticals/solutions.md",
+   1288,
+   3
+  ],
+  [
+   "lovell/sharp",
+   "agents/top.md",
+   2330,
+   "compose/patterns.md",
+   3256,
+   8
+  ],
+  [
+   "libvips/libvips",
+   "compose/patterns.md",
+   3256,
+   "compose/patterns.md",
+   3292,
+   6
+  ],
+  [
+   "mlfoundations/open_clip",
+   "agents/top.md",
+   2351,
+   "agents/trending.md",
+   10644,
+   5
+  ],
+  [
+   "contentauth/c2pa-rs",
+   "agents/top.md",
+   2371,
+   "agents/top.md",
+   12518,
+   46
+  ],
+  [
+   "coralproject/talk",
+   "agents/top.md",
+   2509,
+   "repos/trending.md",
+   3471,
+   6
+  ],
+  [
+   "thegreenwebfoundation/co2.js",
+   "repos/foundations.md",
+   3037,
+   "repos/trending.md",
+   9665,
+   4
+  ],
+  [
+   "thegreenwebfoundation/grid-intensity-go",
+   "repos/foundations.md",
+   3038,
+   "verticals/solutions.md",
+   1560,
+   4
+  ],
+  [
+   "gfargo/lights-pi",
+   "agents/top.md",
+   3016,
+   "agents/top.md",
+   13791,
+   7
+  ],
+  [
+   "iabtechlab/openproposal",
+   "agents/top.md",
+   3236,
+   "agents/trending.md",
+   9870,
+   3
+  ],
+  [
+   "papa-torb/adtruth",
+   "agents/top.md",
+   3253,
+   "agents/trending.md",
+   9887,
+   2
+  ],
+  [
+   "hbai-ltd/toonflow-app",
+   "agents/top.md",
+   3415,
+   "verticals/solutions.md",
+   2107,
+   3
+  ],
+  [
+   "estienneg/kitsu-mcp",
+   "agents/top.md",
+   3432,
+   "verticals/solutions.md",
+   6791,
+   3
+  ],
+  [
+   "leboncoin/trademark-monitor",
+   "agents/top.md",
+   3571,
+   "agents/trending.md",
+   9654,
+   3
+  ],
+  [
+   "kelvinn/capparselib",
+   "agents/top.md",
+   4295,
+   "repos/foundations.md",
+   4983,
+   2
+  ],
+  [
+   "biglocalnews/civic-scraper",
+   "agents/top.md",
+   4534,
+   "repos/foundations.md",
+   5348,
+   3
+  ],
+  [
+   "tsduck/tsduck",
+   "agents/top.md",
+   4729,
+   "repos/foundations.md",
+   5568,
+   5
+  ],
+  [
+   "beenuar/aisoc",
+   "agents/top.md",
+   4884,
+   "agents/top.md",
+   13785,
+   6
+  ],
+  [
+   "qiutongxue/oba-live-tool",
+   "agents/top.md",
+   5005,
+   "agents/trending.md",
+   8738,
+   3
+  ],
+  [
+   "wwbn/avideo",
+   "agents/top.md",
+   5020,
+   "agents/top.md",
+   13687,
+   5
+  ],
+  [
+   "creatify-ai/video-ad-generator",
+   "agents/top.md",
+   5247,
+   "agents/trending.md",
+   8625,
+   2
+  ],
+  [
+   "naver/anny",
+   "agents/top.md",
+   5341,
+   "agents/trending.md",
+   8554,
+   2
+  ],
+  [
+   "withastro/astro",
+   "agents/top.md",
+   5732,
+   "repos/trending.md",
+   7364,
+   3
+  ],
+  [
+   "guardian/frontend",
+   "agents/top.md",
+   5734,
+   "repos/trending.md",
+   7377,
+   3
+  ],
+  [
+   "kiprotect/klaro",
+   "agents/top.md",
+   5735,
+   "repos/foundations.md",
+   3999,
+   4
+  ],
+  [
+   "openpreserve/fido",
+   "agents/top.md",
+   6037,
+   "repos/foundations.md",
+   357,
+   3
+  ],
+  [
+   "devochkaskustikom/ddex-ern-382-mcp",
+   "agents/top.md",
+   6362,
+   "repos/trending.md",
+   6920,
+   3
+  ],
+  [
+   "seldonio/alibi-detect",
+   "agents/top.md",
+   6368,
+   "agents/trending.md",
+   7803,
+   2
+  ],
+  [
+   "openownership/data-standard",
+   "agents/top.md",
+   6778,
+   "repos/foundations.md",
+   7219,
+   5
+  ],
+  [
+   "koosoli/openshotdesigner",
+   "agents/top.md",
+   12461,
+   "repos/foundations.md",
+   2089,
+   16
+  ],
+  [
+   "rustroadsstudio-coder/ai-disclosure-label",
+   "agents/top.md",
+   7443,
+   "agents/trending.md",
+   6941,
+   2
+  ],
+  [
+   "openfoodfacts/openfoodfacts-python",
+   "agents/top.md",
+   8113,
+   "repos/foundations.md",
+   8552,
+   2
+  ],
+  [
+   "bhavinm/brand-sentinel",
+   "agents/top.md",
+   8120,
+   "agents/trending.md",
+   6066,
+   2
+  ],
+  [
+   "umami-software/umami",
+   "agents/top.md",
+   8479,
+   "repos/foundations.md",
+   841,
+   11
+  ],
+  [
+   "facebookresearch/audioseal",
+   "agents/top.md",
+   8808,
+   "verticals/solutions.md",
+   2323,
+   9
+  ],
+  [
+   "posthog/posthog",
+   "agents/top.md",
+   8817,
+   "repos/foundations.md",
+   4018,
+   5
+  ],
+  [
+   "acoustid/chromaprint",
+   "agents/top.md",
+   8822,
+   "agents/trending.md",
+   12125,
+   8
+  ],
+  [
+   "joseasenjo/tracker-watch",
+   "agents/top.md",
+   9355,
+   "repos/trending.md",
+   3449,
+   2
+  ],
+  [
+   "x007xyz/flycut-caption",
+   "agents/top.md",
+   9440,
+   "agents/top.md",
+   13787,
+   3
+  ],
+  [
+   "matheusbeccalli/brazil-pollster-analysis-tool",
+   "agents/top.md",
+   9649,
+   "repos/foundations.md",
+   10493,
+   2
+  ],
+  [
+   "jacostag/kprompter",
+   "agents/top.md",
+   10252,
+   "agents/top.md",
+   13792,
+   2
+  ],
+  [
+   "nerdofthedance/nerd-of-the-dance",
+   "agents/top.md",
+   10582,
+   "verticals/solutions.md",
+   6032,
+   2
+  ],
+  [
+   "dancescores/labanlite",
+   "agents/top.md",
+   10590,
+   "verticals/solutions.md",
+   6008,
+   3
+  ],
+  [
+   "fashionfreedom/seamly2d",
+   "repos/trending.md",
+   2544,
+   "verticals/solutions.md",
+   6109,
+   3
+  ],
+  [
+   "maria-korosteleva/garmentcode",
+   "agents/top.md",
+   10740,
+   "repos/trending.md",
+   2544,
+   4
+  ],
+  [
+   "freesewing/freesewing",
+   "agents/top.md",
+   10741,
+   "repos/trending.md",
+   2544,
+   4
+  ],
+  [
+   "facebookresearch/videoseal",
+   "agents/top.md",
+   10787,
+   "repos/foundations.md",
+   11888,
+   7
+  ],
+  [
+   "facebookresearch/content-seal",
+   "agents/top.md",
+   10789,
+   "repos/foundations.md",
+   4700,
+   6
+  ],
+  [
+   "kohler/hotcrp",
+   "agents/top.md",
+   10791,
+   "repos/foundations.md",
+   11886,
+   3
+  ],
+  [
+   "deploynode7930/studiobinder",
+   "agents/top.md",
+   10998,
+   "agents/top.md",
+   11024,
+   2
+  ],
+  [
+   "imranbru99/laravel-fleet-management",
+   "agents/top.md",
+   11023,
+   "repos/trending.md",
+   2368,
+   2
+  ],
+  [
+   "techtharun/foodguard",
+   "agents/top.md",
+   11231,
+   "agents/trending.md",
+   2167,
+   2
+  ],
+  [
+   "springwald/animatronicworkbench-awb",
+   "agents/top.md",
+   11451,
+   "verticals/solutions.md",
+   6495,
+   3
+  ],
+  [
+   "langgenius/dify",
+   "agents/top.md",
+   12834,
+   "agents/trending.md",
+   1043,
+   5
+  ],
+  [
+   "zerone-agents/agent-hub",
+   "agents/top.md",
+   12835,
+   "repos/foundations.md",
+   13886,
+   3
+  ],
+  [
+   "ovenmedialabs/ovenmediaengine",
+   "verticals/solutions.md",
+   45,
+   "verticals/solutions.md",
+   463,
+   8
+  ],
+  [
+   "shaka-project/shaka-packager",
+   "agents/top.md",
+   13069,
+   "repos/foundations.md",
+   3749,
+   8
+  ],
+  [
+   "lexifina/japan-law",
+   "agents/top.md",
+   13420,
+   "agents/trending.md",
+   532,
+   7
+  ],
+  [
+   "ahujasid/blender-mcp",
+   "agents/top.md",
+   13573,
+   "agents/top.md",
+   13783,
+   3
+  ],
+  [
+   "meilisearch/meilisearch",
+   "agents/top.md",
+   13784,
+   "agents/top.md",
+   13922,
+   7
+  ],
+  [
+   "inovector/mixpost",
+   "agents/top.md",
+   13786,
+   "agents/top.md",
+   13921,
+   5
+  ],
+  [
+   "cantaloupe-project/cantaloupe",
+   "agents/top.md",
+   13788,
+   "verticals/solutions.md",
+   1368,
+   4
+  ],
+  [
+   "bminixhofer/nlprule",
+   "agents/trending.md",
+   8292,
+   "repos/foundations.md",
+   6426,
+   2
+  ],
+  [
+   "mitsuba-renderer/mitsuba3",
+   "agents/trending.md",
+   8329,
+   "repos/foundations.md",
+   6163,
+   4
+  ],
+  [
+   "edwardoughton/itmlogic",
+   "agents/trending.md",
+   8862,
+   "repos/foundations.md",
+   5595,
+   4
+  ],
+  [
+   "metabrainz/musicbrainz-server",
+   "repos/foundations.md",
+   528,
+   "repos/foundations.md",
+   7006,
+   8
+  ],
+  [
+   "beetbox/pyacoustid",
+   "agents/trending.md",
+   12132,
+   "compose/patterns.md",
+   771,
+   4
+  ],
+  [
+   "adobe/trustmark",
+   "agents/trending.md",
+   12333,
+   "repos/foundations.md",
+   4702,
+   5
+  ],
+  [
+   "netflix/photon",
+   "repos/foundations.md",
+   29,
+   "verticals/solutions.md",
+   3705,
+   6
+  ],
+  [
+   "comfy-org/comfyui",
+   "verticals/solutions.md",
+   6215,
+   "verticals/solutions.md",
+   8326,
+   4
+  ],
+  [
+   "invoke-ai/invokeai",
+   "repos/foundations.md",
+   41,
+   "repos/trending.md",
+   11903,
+   2
+  ],
+  [
+   "ossrs/srs",
+   "repos/foundations.md",
+   56,
+   "repos/foundations.md",
+   13887,
+   14
+  ],
+  [
+   "video-dev/hls.js",
+   "repos/foundations.md",
+   57,
+   "repos/foundations.md",
+   3740,
+   7
+  ],
+  [
+   "sofie-automation/sisyfos-audio-controller",
+   "repos/foundations.md",
+   109,
+   "repos/trending.md",
+   11839,
+   2
+  ],
+  [
+   "sofie-automation/sofie-quantel-gateway",
+   "repos/foundations.md",
+   115,
+   "repos/trending.md",
+   11842,
+   2
+  ],
+  [
+   "videojs/video.js",
+   "repos/foundations.md",
+   176,
+   "repos/foundations.md",
+   3473,
+   8
+  ],
+  [
+   "videojs/videojs-contrib-ads",
+   "repos/foundations.md",
+   179,
+   "repos/trending.md",
+   11783,
+   2
+  ],
+  [
+   "bavc/qctools",
+   "repos/foundations.md",
+   304,
+   "repos/foundations.md",
+   7105,
+   5
+  ],
+  [
+   "academysoftwarefoundation/openvdb",
+   "repos/foundations.md",
+   613,
+   "repos/foundations.md",
+   6285,
+   7
+  ],
+  [
+   "academysoftwarefoundation/openfx",
+   "repos/foundations.md",
+   625,
+   "repos/trending.md",
+   7806,
+   6
+  ],
+  [
+   "blender/blender",
+   "verticals/solutions.md",
+   2104,
+   "verticals/solutions.md",
+   2934,
+   12
+  ],
+  [
+   "unleash/unleash",
+   "repos/foundations.md",
+   821,
+   "repos/trending.md",
+   11383,
+   3
+  ],
+  [
+   "aomediacodec/libavif",
+   "repos/foundations.md",
+   948,
+   "repos/foundations.md",
+   2723,
+   4
+  ],
+  [
+   "zlmediakit/zlmediakit",
+   "repos/foundations.md",
+   1023,
+   "intel/market.md",
+   9777,
+   4
+  ],
+  [
+   "varnishcache/varnish-cache",
+   "repos/foundations.md",
+   1095,
+   "verticals/solutions.md",
+   5223,
+   3
+  ],
+  [
+   "meta/threatexchange",
+   "repos/foundations.md",
+   1186,
+   "repos/foundations.md",
+   8364,
+   5
+  ],
+  [
+   "transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader",
+   "repos/foundations.md",
+   1265,
+   "repos/foundations.md",
+   6681,
+   8
+  ],
+  [
+   "uclouvain/openjpeg",
+   "repos/foundations.md",
+   1409,
+   "repos/trending.md",
+   11014,
+   3
+  ],
+  [
+   "cinecert/asdcplib",
+   "repos/foundations.md",
+   1410,
+   "repos/trending.md",
+   11015,
+   6
+  ],
+  [
+   "christempel/cinespend",
+   "repos/foundations.md",
+   2091,
+   "verticals/solutions.md",
+   1006,
+   3
+  ],
+  [
+   "method-production-suite/method-scheduling",
+   "repos/foundations.md",
+   2093,
+   "verticals/solutions.md",
+   1007,
+   6
+  ],
+  [
+   "quarto-dev/quarto-cli",
+   "repos/foundations.md",
+   2210,
+   "repos/foundations.md",
+   4088,
+   3
+  ],
+  [
+   "standardebooks/tools",
+   "repos/foundations.md",
+   2215,
+   "repos/trending.md",
+   10370,
+   3
+  ],
+  [
+   "nflverse/nflfastr",
+   "repos/foundations.md",
+   2353,
+   "repos/foundations.md",
+   7804,
+   2
+  ],
+  [
+   "mysociety/alaveteli",
+   "repos/foundations.md",
+   5372,
+   "repos/foundations.md",
+   7418,
+   9
+  ],
+  [
+   "colmap/colmap",
+   "repos/foundations.md",
+   2550,
+   "repos/trending.md",
+   7794,
+   5
+  ],
+  [
+   "pixaranimationstudios/openusd",
+   "repos/foundations.md",
+   2582,
+   "repos/foundations.md",
+   6161,
+   6
+  ],
+  [
+   "harfbuzz/harfbuzz",
+   "repos/foundations.md",
+   2756,
+   "repos/foundations.md",
+   4321,
+   3
+  ],
+  [
+   "ledger/ledger",
+   "repos/foundations.md",
+   3135,
+   "repos/trending.md",
+   9533,
+   2
+  ],
+  [
+   "h5p/h5p-php-library",
+   "repos/foundations.md",
+   3518,
+   "repos/trending.md",
+   9371,
+   3
+  ],
+  [
+   "bitfocus/companion",
+   "repos/foundations.md",
+   3646,
+   "verticals/solutions.md",
+   1760,
+   4
+  ],
+  [
+   "clappr/clappr",
+   "repos/foundations.md",
+   3747,
+   "compose/patterns.md",
+   5060,
+   3
+  ],
+  [
+   "cta-wave/device-observation-framework",
+   "repos/foundations.md",
+   3813,
+   "repos/trending.md",
+   9157,
+   2
+  ],
+  [
+   "opentoonz/opentoonz",
+   "repos/foundations.md",
+   4149,
+   "verticals/solutions.md",
+   2099,
+   4
+  ],
+  [
+   "natrongithub/natron",
+   "repos/foundations.md",
+   5665,
+   "repos/trending.md",
+   7911,
+   7
+  ],
+  [
+   "tahoma2d/tahoma2d",
+   "repos/foundations.md",
+   4154,
+   "compose/patterns.md",
+   5721,
+   4
+  ],
+  [
+   "cgwire/kitsu",
+   "verticals/solutions.md",
+   2106,
+   "verticals/solutions.md",
+   3065,
+   7
+  ],
+  [
+   "adobe-type-tools/afdko",
+   "repos/foundations.md",
+   4359,
+   "repos/trending.md",
+   8756,
+   3
+  ],
+  [
+   "silnrsi/pysilfont",
+   "repos/foundations.md",
+   4367,
+   "intel/market.md",
+   6159,
+   2
+  ],
+  [
+   "ebu/smpte2110-analyzer",
+   "repos/foundations.md",
+   4941,
+   "repos/trending.md",
+   8376,
+   2
+  ],
+  [
+   "borgbackup/borg",
+   "repos/foundations.md",
+   5820,
+   "repos/foundations.md",
+   6717,
+   2
+  ],
+  [
+   "opencv/opencv",
+   "repos/foundations.md",
+   5950,
+   "compose/patterns.md",
+   8603,
+   5
+  ],
+  [
+   "mapillary/opensfm",
+   "repos/foundations.md",
+   5957,
+   "compose/patterns.md",
+   8602,
+   3
+  ],
+  [
+   "konvajs/konva",
+   "repos/foundations.md",
+   6008,
+   "repos/trending.md",
+   7763,
+   2
+  ],
+  [
+   "vercel/satori",
+   "repos/foundations.md",
+   6009,
+   "repos/trending.md",
+   7764,
+   2
+  ],
+  [
+   "bulletphysics/bullet3",
+   "repos/foundations.md",
+   6162,
+   "compose/patterns.md",
+   9022,
+   2
+  ],
+  [
+   "alembic/alembic",
+   "repos/foundations.md",
+   6164,
+   "repos/trending.md",
+   7647,
+   3
+  ],
+  [
+   "cyan4973/xxhash",
+   "repos/foundations.md",
+   6218,
+   "repos/trending.md",
+   7575,
+   2
+  ],
+  [
+   "blender/cycles",
+   "repos/foundations.md",
+   6307,
+   "repos/trending.md",
+   7536,
+   3
+  ],
+  [
+   "autodesk/arnold-usd",
+   "repos/foundations.md",
+   6324,
+   "repos/trending.md",
+   7544,
+   2
+  ],
+  [
+   "sutton-signwriting/core-py",
+   "repos/foundations.md",
+   6795,
+   "repos/trending.md",
+   7117,
+   2
+  ],
+  [
+   "acoustid/acoustid-server",
+   "repos/foundations.md",
+   7007,
+   "verticals/solutions.md",
+   3605,
+   3
+  ],
+  [
+   "wagtail/wagtail",
+   "repos/foundations.md",
+   7353,
+   "verticals/solutions.md",
+   684,
+   6
+  ],
+  [
+   "valhalla/valhalla",
+   "repos/foundations.md",
+   7511,
+   "repos/trending.md",
+   6479,
+   3
+  ],
+  [
+   "owncast/owncast",
+   "repos/foundations.md",
+   8717,
+   "verticals/solutions.md",
+   4651,
+   11
+  ],
+  [
+   "zulip/zulip",
+   "repos/foundations.md",
+   8818,
+   "verticals/solutions.md",
+   4698,
+   2
+  ],
+  [
+   "strapi/strapi",
+   "repos/foundations.md",
+   10060,
+   "verticals/solutions.md",
+   5110,
+   5
+  ],
+  [
+   "neu-sns/wehe-android",
+   "repos/foundations.md",
+   10224,
+   "repos/trending.md",
+   3609,
+   2
+  ],
+  [
+   "neu-sns/wehe-ios",
+   "repos/foundations.md",
+   10226,
+   "repos/trending.md",
+   3611,
+   2
+  ],
+  [
+   "sofie-automation/sofie-core",
+   "repos/foundations.md",
+   11609,
+   "verticals/solutions.md",
+   6066,
+   5
+  ],
+  [
+   "dicklesworthstone/franken_textiles",
+   "repos/foundations.md",
+   11731,
+   "repos/trending.md",
+   2561,
+   2
+  ],
+  [
+   "cadquery/cadquery",
+   "repos/foundations.md",
+   12157,
+   "repos/trending.md",
+   2249,
+   3
+  ],
+  [
+   "specklesystems/speckle-server",
+   "repos/foundations.md",
+   12166,
+   "intel/trends.md",
+   14624,
+   4
+  ],
+  [
+   "chicago/food-inspections-evaluation",
+   "repos/foundations.md",
+   12208,
+   "repos/trending.md",
+   2179,
+   3
+  ],
+  [
+   "techhat/openrecipeformat",
+   "repos/foundations.md",
+   12210,
+   "repos/trending.md",
+   2182,
+   3
+  ],
+  [
+   "mpcabd/python-arabic-reshaper",
+   "repos/trending.md",
+   8758,
+   "compose/patterns.md",
+   5924,
+   3
+  ],
+  [
+   "frappe/erpnext",
+   "verticals/solutions.md",
+   1593,
+   "verticals/solutions.md",
+   2142,
+   4
+  ],
+  [
+   "medusajs/medusa",
+   "repos/trending.md",
+   8821,
+   "verticals/solutions.md",
+   2143,
+   2
+  ],
+  [
+   "resourcespace/resourcespace",
+   "repos/trending.md",
+   8825,
+   "verticals/solutions.md",
+   2343,
+   3
+  ],
+  [
+   "newsdev/ai2html",
+   "repos/trending.md",
+   8926,
+   "verticals/solutions.md",
+   2066,
+   3
+  ],
+  [
+   "miniflux/v2",
+   "repos/trending.md",
+   9072,
+   "verticals/solutions.md",
+   1877,
+   3
+  ],
+  [
+   "tolgee/tolgee-platform",
+   "repos/trending.md",
+   10640,
+   "verticals/solutions.md",
+   858,
+   4
+  ]
+ ],
+ "strict": [
+  {
+   "slug": "ableplayer/ableplayer",
+   "live_file": "agents/top.md",
+   "live_line": 153,
+   "live_row": "| Able Player | [ableplayer/ableplayer](https://github.com/ableplayer/ableplayer) | MIT | 837 | 2026-11-20 | Fully accessible HTML5 player, and the only one here that natively carries **audio description** (described `<source>` or a WebVTT `descriptions` track) **and sign language** (a second synchr",
+   "contra_file": "repos/trending.md",
+   "contra_line": 7141,
+   "contra_row": "| [ableplayer/ableplayer](https://github.com/ableplayer/ableplayer) | **MIT** \u26a0\ufe0f *API says `NOASSERTION`; bytes say `The MIT License (MIT)`* | 837 | 2026-11-25 | the delivery end: plays a signed track as a second synchronised video |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 7
+  },
+  {
+   "slug": "dash-industry-forum/dash.js",
+   "live_file": "agents/top.md",
+   "live_line": 157,
+   "live_row": "| dash.js | [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) | BSD-3-Clause | \u2014 | 2026-11-22 | DASH reference player; renders caption and description tracks. Already in `foundations.md` for delivery \u2014 it earns a row here for the accessibility track handling. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 3742,
+   "contra_row": "| [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) | **BSD-3-Clause** (API said `NOASSERTION`; `master/LICENSE.md`, 1,785 B) | 5,555\u2605 | 2026-11-26 | The DASH *reference* client. Carries the L2A and LoL+ low-latency ABR algorithms. |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 10
+  },
+  {
+   "slug": "ahujasid/mcp-for-blender",
+   "live_file": "agents/top.md",
+   "live_line": 392,
+   "live_row": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | 35,788\u2605 / 3,298f | 2026-11-18 | The reference implementation of DCC-over-MCP, and the proof the pattern works. Community project, **not** Blender Foundation. |",
+   "contra_file": "agents/top.md",
+   "contra_line": 11191,
+   "contra_row": "| **Blender MCP** | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | \u26a0\ufe0f **GPL-3.0** | 39,725 | 2026-12-16 | \u2014 | **The largest asset on the plane by 8\u00d7.** Copyleft: fine for an internal shop tool, a licence event for a shipped product |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "GPL-3.0"
+   ],
+   "nrows": 12
+  },
+  {
+   "slug": "ondyari/faceforensics",
+   "live_file": "agents/top.md",
+   "live_line": 765,
+   "live_row": "| FaceForensics | [ondyari/FaceForensics](https://github.com/ondyari/FaceForensics) | **code: verbatim MIT text** (1,142 B, unnamed) / **dataset: separate EULA** | 2,807\u2605 | 2022-12-08 | The content law again: the code is permissive, the data that makes it work needs a signed agreement. |",
+   "contra_file": "agents/top.md",
+   "contra_line": 5998,
+   "contra_row": "| FaceForensics | [ondyari/FaceForensics](https://github.com/ondyari/FaceForensics) | **Custom research licence** \u2014 not an OSI licence; GitHub reports `NOASSERTION` | 2,807\u2605 | **Not usable in a commercial deliverable.** Last push 2022-12-08 \u2014 also stale. |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 2
+  },
+  {
+   "slug": "argosopentech/argos-translate",
+   "live_file": "agents/trending.md",
+   "live_line": 11186,
+   "live_row": "| argos-translate | [argosopentech/argos-translate](https://github.com/argosopentech/argos-translate) | **MIT** | 6,696 | 2026-11-17 | The MIT engine LibreTranslate pins. The pick. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 2010,
+   "contra_row": "| MT engine | [`argosopentech/argos-translate`](https://github.com/argosopentech/argos-translate) | **MIT** | Runs fully offline, and avoids the AGPL above it (\u00a767) |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "AGPL"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "dlsandy/transub",
+   "live_file": "agents/trending.md",
+   "live_line": 11188,
+   "live_row": "| Transub | [dlsandy/Transub](https://github.com/dlsandy/Transub) | \u26a0\ufe0f \"MIT (Core)\" | 222 | 2026-11-25 | Subtitle generation + QC + burn-in. Prompts excluded from MIT \u2014 see below. |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 877,
+   "contra_row": "| [dlsandy/Transub](https://github.com/dlsandy/Transub) | NOASSERTION | \"MIT License **(Core)**\" \u2014 with `_advanced/`, \"Pro algorithms\" and **prompts** excluded | Partially. The MIT half is real; the half that works is not. |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "dividuum/info-beamer",
+   "live_file": "agents/top.md",
+   "live_line": 1482,
+   "live_row": "| [dividuum/info-beamer](https://github.com/dividuum/info-beamer) | 230\\* / 49f | **BSD-2-Clause** | 2020-05-01 | Lua-scripted renderer, the developer favourite | **Archived.** Permissive and worth reading; do not depend |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 1945,
+   "contra_row": "| [dividuum/info-beamer](https://github.com/dividuum/info-beamer) | 230\\* / 49f | **BSD-2-Clause** | archived, 2020-05-01 | Permissive after all \u2014 GitHub said NOASSERTION, the file says BSD-2-Clause |",
+   "perm_tokens": [
+    "BSD-2-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "amugofjava/anytime_podcast_player",
+   "live_file": "repos/trending.md",
+   "live_line": 10056,
+   "live_row": "| [amugofjava/anytime_podcast_player](https://github.com/amugofjava/anytime_podcast_player) | **BSD-3-Clause** | 627 | 2026-04-22 | **The only living permissive listener-facing app in the plane.** Flutter/Dart. |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1288,
+   "contra_row": "| **Anytime Podcast Player** | [amugofjava/anytime_podcast_player](https://github.com/amugofjava/anytime_podcast_player) | **BSD-3-Clause** | 627 | Flutter/Dart podcast player, cross-platform. | **The only clean white-label client base in the plane.** Smaller and slower-moving than the GPL options \u2014",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "GPL"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "lovell/sharp",
+   "live_file": "agents/top.md",
+   "live_line": 2330,
+   "live_row": "| sharp | [lovell/sharp](https://github.com/lovell/sharp) | Apache-2.0 | 32,872 | 2026-11-26 | Node image pipeline over libvips; the default resize/convert layer for JS backends. Pushed the day of this pass. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 3256,
+   "contra_row": "| Pixel normalisation | [libvips/libvips](https://github.com/libvips/libvips) via [lovell/sharp](https://github.com/lovell/sharp) | LGPL-2.1 / Apache-2.0 |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "LGPL-2.1"
+   ],
+   "nrows": 8
+  },
+  {
+   "slug": "contentauth/c2pa-rs",
+   "live_file": "agents/top.md",
+   "live_line": 7432,
+   "live_row": "| The Art 50(2) / China implicit-label half | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | MIT OR Apache-2.0 (`LICENSE-MIT` norm. 1,078 B / `e6e6befc978e`) | 455 | \u2014 | live, 172 refs | Content Credentials in Rust. **Already in this KB since the provenance plane; never connected to",
+   "contra_file": "agents/top.md",
+   "contra_line": 12518,
+   "contra_row": "| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **Apache-2.0 + MIT** (2 files, read) | 12,418 | **470** | 2026-12-24 | The **reference implementation** of C2PA. The GitHub API reports `NOASSERTION` for it \u2014 **because it is dual-licensed in the Rust convention (`LICENSE-APACHE` + `L",
+   "perm_tokens": [
+    "Apache-2.0",
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 46
+  },
+  {
+   "slug": "coralproject/talk",
+   "live_file": "agents/top.md",
+   "live_line": 2509,
+   "live_row": "| **Host a *newsroom* conversation** | [coralproject/talk](https://github.com/coralproject/talk) | **2,005** | Apache-2.0 | The publisher \u2014 editorially and legally |",
+   "contra_file": "repos/trending.md",
+   "contra_line": 3471,
+   "contra_row": "| [coralproject/talk](https://github.com/coralproject/talk) | \u2705 **Apache-2.0** \u2014 API said `NOASSERTION`; 552 B | 2,012 | \ud83d\udccc **A metadata-only census discards a 2,012\u2605 Apache asset** |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "thegreenwebfoundation/grid-intensity-go",
+   "live_file": "repos/foundations.md",
+   "live_line": 3038,
+   "live_row": "| [thegreenwebfoundation/grid-intensity-go](https://github.com/thegreenwebfoundation/grid-intensity-go) | 84\u2605 | 10f | **Apache-2.0** | 2026-05-11 | Grid intensity as a Go library and Prometheus exporter \u2014 the shape you want on a CDN or edge node |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1560,
+   "contra_row": "| Streaming/delivery footprint | [co2.js](https://github.com/thegreenwebfoundation/co2.js) + [grid-intensity-go](https://github.com/thegreenwebfoundation/grid-intensity-go) | Apache-2.0 code, **CC-BY-SA + ODbL data** | Viable and permissive **after** the ODbL/DRM gate is cleared (Pattern 26.1) |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "CC-BY-SA",
+    "ODbL"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "hbai-ltd/toonflow-app",
+   "live_file": "agents/top.md",
+   "live_line": 3415,
+   "live_row": "| **Toonflow** | https://github.com/HBAI-Ltd/Toonflow-app | **MIT** | 22,960 | 2026-11-20 | The largest permissively-licensed AI animation *production platform* in existence: script writing \u2192 smart storyboarding (\u667a\u80fd\u5206\u955c) \u2192 character & scene asset management \u2192 image and video generation, on an infinite",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 2107,
+   "contra_row": "| **Toonflow** | https://github.com/HBAI-Ltd/Toonflow-app | **MIT** | 22,960 | Proprietary AI storyboard/short-drama suites | The newest kind of entry in this tier: an **MIT-licensed AI production platform** (script \u2192 storyboard \u2192 assets \u2192 image/video) rather than a drawing tool. Built for China's \u77ed",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "Proprietary"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "estienneg/kitsu-mcp",
+   "live_file": "agents/top.md",
+   "live_line": 3432,
+   "live_row": "| **kitsu-mcp** | https://github.com/EstienneG/kitsu-mcp | **MIT** | 2 | 2026-11-15 | MCP server for Kitsu (CGWire) production tracking \u2014 lets an agent read animation task state. Created 2026-10-24, i.e. **five weeks old**: the agent layer for animation production management is being born right now,",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 6791,
+   "contra_row": "| **Kitsu integrations** | [EstienneG/kitsu-mcp](https://github.com/EstienneG/kitsu-mcp) \u00b7 [huikku/tracker-mcp-hub](https://github.com/huikku/tracker-mcp-hub) | \u2705 **MIT** | 3 \u00b7 4 | \ud83e\udd47 **the agent bridge onto the tracker exists and is permissive \u2014 it is the AGPL core underneath it that is the problem*",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "AGPL"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "tsduck/tsduck",
+   "live_file": "agents/top.md",
+   "live_line": 4729,
+   "live_row": "| **TSDuck** | https://github.com/tsduck/tsduck | **BSD-2-Clause** (`LICENSE.txt`, 1,331 B read) | 1,103 | 2026-11-24 | **The only permissively-licensed asset in the entire over-the-air chain**, and the one to build on. 100+ composable `tsp` plugins for TS analysis, PSI/SI table generation and injec",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 5568,
+   "contra_row": "| https://github.com/tsduck/tsduck | **BSD-2-Clause** (`LICENSE.txt`, 1,331 B) | 1,103 / 245 | 2026-11-24 | **The anchor of this plane and the only permissive asset in it.** TS analysis, PSI/SI generation, remux, injection, 100+ `tsp` plugins. **But see `OTHERS.txt`:** the build downloads Dektec **D",
+   "perm_tokens": [
+    "BSD",
+    "BSD-2-Clause"
+   ],
+   "np_tokens": [
+    "MPL-2.0",
+    "proprietary"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "beenuar/aisoc",
+   "live_file": "agents/trending.md",
+   "live_line": 8786,
+   "live_row": "| AiSOC | https://github.com/beenuar/AiSOC | **MIT** (`LICENSE`, 1,083 B) | **8.3k** | 898 | not captured |",
+   "contra_file": "intel/trends.md",
+   "contra_line": 21580,
+   "contra_row": "| [`beenuar/AiSOC`](https://github.com/beenuar/AiSOC) | `agents/top.md:4884` \u2014 ***MIT** (`LICENSE`, 1,083 B)* | `agents/top.md:13785` \u2014 *\ud83d\udd34 **DRIFT**, **AGPL-3.0** 34,523 B* |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "AGPL-3.0"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "wwbn/avideo",
+   "live_file": "repos/trending.md",
+   "live_line": 7834,
+   "live_row": "| https://github.com/WWBN/AVideo | \u26a0\ufe0f **JSON licence** (`LICENSE`, 1,155 B): *\"used for Good, not Evil\"* | 2,115 / 1,013 | **2026-11-27** | \ud83d\udeab **Not OSI.** Debian-non-free (`license-problem-json-evil`), Fedora non-free. A search summary called it MIT |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 8219,
+   "contra_row": "| [WWBN/AVideo](https://github.com/WWBN/AVideo) | \ud83d\udd34 **JSON License** (1,155 B) \u2014 MIT **+** `used for Good, not Evil` | 2,113 | Yes \u2014 mature VOD/live platform, PHP | \ud83d\udd34 **No.** Not OSI-approved, not FSF-free, rejected by Debian. **Reads as MIT to every automated licence check, including this KB's own ",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "JSON License"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "devochkaskustikom/ddex-ern-382-mcp",
+   "live_file": "agents/trending.md",
+   "live_line": 7821,
+   "live_row": "| MCP server: DDEX ERN 3.8.2 knowledge + offline XML validation | [devochkaskustikom/ddex-ern-382-mcp](https://github.com/devochkaskustikom/ddex-ern-382-mcp) | MIT \u2014 1,310 B / `bb22ca9c3183` | 0\u2605 | 2026-10-07 |",
+   "contra_file": "repos/trending.md",
+   "contra_line": 6920,
+   "contra_row": "| [devochkaskustikom/ddex-ern-382-mcp](https://github.com/devochkaskustikom/ddex-ern-382-mcp) | MIT \u2014 1,310 B / `bb22ca9c3183` | 0\u2605 | \u2014 | 2026-10-07 | MCP server (API label was `NOASSERTION`) |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "openownership/data-standard",
+   "live_file": "agents/trending.md",
+   "live_line": 7412,
+   "live_row": "| [`openownership/data-standard`](https://github.com/openownership/data-standard) | 85 | **Apache-2.0 (schema)** / GNU FDL 1.3+ (docs) | 2026-11-10 | **BODS** \u2014 the standard this plane needs and that no media regulator has adopted |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 7219,
+   "contra_row": "| [`openownership/data-standard`](https://github.com/openownership/data-standard) | **Apache-2.0 for the schema**; GNU FDL 1.3+ for the prose (one 31,729 B file; API reports `NOASSERTION`) | 85 | 2026-11-10 | **The anchor.** A published, versioned, machine-readable schema for exactly the facts Art. ",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "umami-software/umami",
+   "live_file": "agents/top.md",
+   "live_line": 8479,
+   "live_row": "| [umami-software/umami](https://github.com/umami-software/umami) | **40,690** | **MIT** (1,093 B) | `master` | Privacy-first web analytics. The permissive option for the **referral** half of the evidence |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 841,
+   "contra_row": "| [umami-software/umami](https://github.com/umami-software/umami) | **MIT** | 40,358 | 8,656 | 2026-11-25 | **The only large self-hosted web analytics platform that is actually MIT** \u2014 Matomo is GPL-3.0, Plausible AGPL-3.0, PostHog MIT-with-carve-out. For a publisher that wants to *modify* its analy",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "AGPL-3.0",
+    "GPL-3.0"
+   ],
+   "nrows": 11
+  },
+  {
+   "slug": "facebookresearch/audioseal",
+   "live_file": "agents/top.md",
+   "live_line": 8808,
+   "live_row": "| AudioSeal | [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) | **MIT** (`eaf9b7a559ea`/859 verified) | 815 | **2026-12-10** | **Localised audio watermarking** \u2014 detects a watermark to the sample. The sensor a watermark-based panel meter needs, permissively licensed and a",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 2323,
+   "contra_row": "| **Marking engines** | [videoseal](https://github.com/facebookresearch/videoseal) / [content-seal](https://github.com/facebookresearch/content-seal) / [audioseal](https://github.com/facebookresearch/audioseal) / [trustmark](https://github.com/adobe/trustmark) | **MIT** (AudioSeal incl. weights) | 8",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 9
+  },
+  {
+   "slug": "posthog/posthog",
+   "live_file": "repos/foundations.md",
+   "live_line": 1790,
+   "live_row": "| [PostHog/posthog](https://github.com/PostHog/posthog) | MIT Expat | `ee/` |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 4018,
+   "contra_row": "| [PostHog/posthog](https://github.com/PostHog/posthog) | **MIT Expat, except `ee/`** (LICENSE read, 1,562 B: everything under `ee/` is licensed by `ee/LICENSE`) | 41,180 | 2026-11-27 | API reports `NOASSERTION`. Usable permissively if you delete or avoid `ee/`; a licence question if you ship the re",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "jacostag/kprompter",
+   "live_file": "agents/top.md",
+   "live_line": 10252,
+   "live_row": "| **kprompter** | https://github.com/jacostag/kprompter | MIT (1,020 B norm.) | 0 | 2026-12-16 | Rust, **native Wayland**, built for KDE Plasma 6 \u2014 the only Wayland-native artefact found |",
+   "contra_file": "agents/top.md",
+   "contra_line": 13792,
+   "contra_row": "| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B norm.) | GPL-3.0 | **AGPL-3.0** 34,674 B | 0 | \ud83d\udd34 **DRIFT** |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "AGPL-3.0",
+    "GPL-3.0"
+   ],
+   "nrows": 2
+  },
+  {
+   "slug": "nerdofthedance/nerd-of-the-dance",
+   "live_file": "agents/top.md",
+   "live_line": 10582,
+   "live_row": "| [nerdofthedance/Nerd-of-the-Dance](https://github.com/nerdofthedance/Nerd-of-the-Dance) | 1\u2605 / 0f | **MIT**, 1,071 B \u2192 `858`/`6ba6d7415021` | 2019-05-17 | Annotates musical scores with dance steps, on **Lilypond + Frescobaldi** |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 6032,
+   "contra_row": "| Score rendering, engraving, notation UI conventions | **Lilypond / Frescobaldi** \u2014 the route [`nerdofthedance/Nerd-of-the-Dance`](https://github.com/nerdofthedance/Nerd-of-the-Dance) (MIT) already takes | GPL family | Music notation has solved staff layout, spacing and engraving. Dance notation is",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "GPL"
+   ],
+   "nrows": 2
+  },
+  {
+   "slug": "dancescores/labanlite",
+   "live_file": "agents/top.md",
+   "live_line": 10590,
+   "live_row": "| [dancescores/LabanLite](https://github.com/dancescores/LabanLite) | 0\u2605 / 0f | **CC0-1.0**, 7,048 B | 2025-06-13 | \ud83e\udd47 Compact ASCII-safe format inspired by Labanotation \u2014 **the only public-domain artefact on the plane** |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 6008,
+   "contra_row": "| [dancescores/LabanLite](https://github.com/dancescores/LabanLite) | **CC0-1.0**, 7,048 B | Compact ASCII-safe format inspired by Labanotation | \u2705 **Public domain.** Use freely, including as the on-disk format of a proprietary product |",
+   "perm_tokens": [
+    "CC0-1.0"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "maria-korosteleva/garmentcode",
+   "live_file": "agents/top.md",
+   "live_line": 10740,
+   "live_row": "| GarmentCode | [maria-korosteleva/GarmentCode](https://github.com/maria-korosteleva/GarmentCode) | **MIT** \u2014 1,074 B \u2192 `858` | 564\u2605 / 104f | 2025-06-29 | Modular programming framework for parametric sewing patterns. **Patterns as CODE** \u2014 the most composable thing on the plane |",
+   "contra_file": "repos/trending.md",
+   "contra_line": 2544,
+   "contra_row": "| **pattern CAD** | \ud83e\udd47 **mature, with a copyleft incumbent** | [`FashionFreedom/Seamly2D`](https://github.com/FashionFreedom/Seamly2D) **GPL-3.0, 1,083\u2605**, pushed 2026-12-14 \u00b7 [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) MIT 564\u2605 \u00b7 [`freesewing/freesewing`](http",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "GPL-3.0"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "facebookresearch/videoseal",
+   "live_file": "agents/top.md",
+   "live_line": 10787,
+   "live_row": "| **VideoSeal** | [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | **MIT** \u2014 1,087 B \u2192 `norm_v18` **859 / `ff77843f5056`** | 839\u2605 / 114f | 2026-11-10 | \ud83e\udd47\ud83e\udd47\ud83e\udd47 **The single most decision-relevant artefact on the plane.** Open, efficient **video** watermarking. Festivals alre",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 11888,
+   "contra_row": "| [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) | \ud83e\udd47 **MIT** \u2014 1,087 B \u2192 **859 / `ff77843f5056`** | 839\u2605 / 114f | 2026-11-10 | **The screener-security foundation.** Per-recipient forensic video watermarking, which is exactly what festivals already do by hand with proprie",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 7
+  },
+  {
+   "slug": "facebookresearch/content-seal",
+   "live_file": "agents/top.md",
+   "live_line": 10789,
+   "live_row": "| **Content-Seal** | [facebookresearch/content-seal](https://github.com/facebookresearch/content-seal) | **MIT** \u2014 1,086 B \u2192 **859 / `ff77843f5056`** | 245\u2605 | \u2014 | The multimodal successor; audio + image + video in one |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 4700,
+   "contra_row": "| [facebookresearch/content-seal](https://github.com/facebookresearch/content-seal) | **MIT** (1,086 B) | 243 | 17 | 2026-11-05 | **New to this KB.** Meta's current umbrella framework: Pixel Seal, Video Seal, TextSeal. Note the README's own caveat: the production deployment is *a custom proprietary ",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "shaka-project/shaka-packager",
+   "live_file": "repos/foundations.md",
+   "live_line": 1052,
+   "live_row": "| Shaka Packager | https://github.com/shaka-project/shaka-packager | BSD-3-Clause *(read)* | 2,673 | 2026-11-04 | CMAF + `cbcs` natively; the reference open packager. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 3749,
+   "contra_row": "| [shaka-project/shaka-packager](https://github.com/shaka-project/shaka-packager) | **BSD-3-Clause** (API said `NOASSERTION`; `main/LICENSE`, 3,167 B, \u00a9 Google) | 2,673\u2605 | 2026-11-04 | Packaging/DRM origin side. Low latency is **its** job, not the player's. |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 8
+  },
+  {
+   "slug": "lexifina/japan-law",
+   "live_file": "agents/top.md",
+   "live_line": 13467,
+   "live_row": "| [`lexifina/japan-law`](https://github.com/lexifina/japan-law) | `LICENSE` **2,638 B** | **CC0-1.0** | per-article Act and ordinance text; gave \u8457\u4f5c\u6a29\u6cd5 13 verbatim this pass |",
+   "contra_file": "agents/trending.md",
+   "contra_line": 532,
+   "contra_row": "| japan-law | [lexifina/japan-law](https://github.com/lexifina/japan-law) | **CC0-1.0** (`LICENSE`, 2,638 B) | 3 | 2026-12-19 | one **article per file** (`act/2001/137/art-028.md`); API field says `NOASSERTION`, reading resolves it |",
+   "perm_tokens": [
+    "CC0-1.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 7
+  },
+  {
+   "slug": "meilisearch/meilisearch",
+   "live_file": "repos/trending.md",
+   "live_line": 9074,
+   "live_row": "| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | MIT | 2026-11-26 |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1881,
+   "contra_row": "| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | \ud83d\udd34 **`MIT AND OpenLDAP AND BUSL-1.1`** (SPDX read from `LICENSE`, 468 B, 2026-12-26) \u2014 **this cell said `MIT` until pass 163** | 2026-11-26 | Fast typo-tolerant search. The retrieval surface over a clippings corpus when OpenSea",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "BUSL-1.1",
+    "OpenLDAP"
+   ],
+   "nrows": 7
+  },
+  {
+   "slug": "cantaloupe-project/cantaloupe",
+   "live_file": "verticals/solutions.md",
+   "live_line": 719,
+   "live_row": "| Cantaloupe | https://github.com/cantaloupe-project/cantaloupe | **NCSA** (`LICENSE.txt`, 1870 B \u2014 University of Illinois/NCSA Open Source License, BSD-style permissive) | 308\u2605 / 124f | 2026-11-23 | IIIF **image server**; dynamic derivatives |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1368,
+   "contra_row": "| Cantaloupe | [cantaloupe-project/cantaloupe](https://github.com/cantaloupe-project/cantaloupe) | **MIT** | 308 | 2026-11-23 | IIIF Image API server \u2014 dynamic tiling, cropping and scaling of archive masters on the fly. API reports `NOASSERTION`; `LICENSE.txt` (1,870 B) read \u2014 MIT. **A permissive, s",
+   "perm_tokens": [
+    "BSD"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "mitsuba-renderer/mitsuba3",
+   "live_file": "repos/foundations.md",
+   "live_line": 6304,
+   "live_row": "| [mitsuba-renderer/mitsuba3](https://github.com/mitsuba-renderer/mitsuba3) | **BSD-3-Clause + grant-back** (see below) | 3,002\u2605 / 379f | **2026-11-27** | Retargetable, **differentiable** research renderer (EPFL). The inverse-rendering workhorse. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 9023,
+   "contra_row": "| [mitsuba3](https://github.com/mitsuba-renderer/mitsuba3) | `NOASSERTION` | **BSD-3-Clause text, unlabelled** (EPFL copyright) | Safe; add the header note |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "edwardoughton/itmlogic",
+   "live_file": "agents/trending.md",
+   "live_line": 8862,
+   "live_row": "| **itmlogic** | https://github.com/edwardoughton/itmlogic | **MIT** | 73 | 2025-05-14 | The only permissive propagation engine anywhere in this plane. JOSS-published. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 5595,
+   "contra_row": "| https://github.com/edwardoughton/itmlogic | **MIT** (`LICENSE`, 1,143 B) | **73 / 25** | 2025-05-14 | **The only permissively-licensed propagation implementation found in this plane.** Longley\u2013Rice ITM in pure Python, published via the *Journal of Open Source Software*; a conda-forge feedstock exi",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "beetbox/pyacoustid",
+   "live_file": "agents/trending.md",
+   "live_line": 12132,
+   "live_row": "| [beetbox/pyacoustid](https://github.com/beetbox/pyacoustid) | MIT, 1080 B | 413\u2605 / 71f | 2026-05-19 | The clean way into Chromaprint/AcoustID. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 771,
+   "contra_row": "| Audio fingerprint (default) | [acoustid/chromaprint](https://github.com/acoustid/chromaprint) + [beetbox/pyacoustid](https://github.com/beetbox/pyacoustid) | \u26a0\ufe0f **LGPL-2.1 as a whole** / MIT | The industry standard, and what `beets` already calls. **Read \u00a728 of `intel/trends.md` first: its licence",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "LGPL-2.1"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "adobe/trustmark",
+   "live_file": "repos/foundations.md",
+   "live_line": 71,
+   "live_row": "| [adobe/trustmark](https://github.com/adobe/trustmark) | **MIT** | 189 | 41 | 2026-11-11 | **Image** watermarking from Adobe Research; the soft-binding counterpart to C2PA's manifests. License file read \u2014 the 1,218-byte LICENSE begins \"Copyright 2023 Adobe All Rights Reserved\" and then grants MIT. ",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 4702,
+   "contra_row": "| [adobe/trustmark](https://github.com/adobe/trustmark) | **MIT** (1,218 B) | 191 | 41 | 2026-11-11 | Arbitrary-resolution image watermarking; four registry entries. Already correctly recorded as MIT by this KB despite the API's `NOASSERTION`. |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "netflix/photon",
+   "live_file": "repos/foundations.md",
+   "live_line": 1412,
+   "live_row": "| [Netflix/photon](https://github.com/Netflix/photon) | Apache-2.0 | 259\u2605 / 82f | 2026-11-20 | IMF validator \u2014 **already in this file**, and the bridge into this plane: IMF is the mastering format a DCP is made *from*. Apache-2.0, so the IMF side of the chain is permissive while the DCP side is not.",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 3705,
+   "contra_row": "| **IMF tooling** | [Netflix/photon](https://github.com/Netflix/photon) \u00b7 [IMFTool/IMFTool](https://github.com/IMFTool/IMFTool) | Apache-2.0 11,343 B `26be8d78f6dc` \u00b7 GPL-3.0 35,147 B `8ceb4b9ee5ad` | library \u00b7 desktop app | Package-level validation and CPL versioning. Photon is the permissive one a",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "GPL-3.0"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "ossrs/srs",
+   "live_file": "repos/foundations.md",
+   "live_line": 56,
+   "live_row": "| [ossrs/srs](https://github.com/ossrs/srs) | MIT | 29,445 | 2026-11-18 | Simple Realtime Server: RTMP/WebRTC/HLS/SRT. License file read \u2014 **MIT**, correcting web sources that list it as Apache-2.0. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 13887,
+   "contra_row": "| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B) | 29,541 | 2026-12-24 | \ud83e\udd47 **Re-verified against a secondary source that called it GPL-2.0.** A 2026 platform roundup reached this pass asserting GPL-2.0 for SRS; the grant verb says MIT. **This KB's existing row was right and the roundu",
+   "perm_tokens": [
+    "Apache-2.0",
+    "MIT"
+   ],
+   "np_tokens": [
+    "GPL-2.0"
+   ],
+   "nrows": 14
+  },
+  {
+   "slug": "video-dev/hls.js",
+   "live_file": "repos/foundations.md",
+   "live_line": 1057,
+   "live_row": "| hls.js | https://github.com/video-dev/hls.js | Apache-2.0 *(read)* | 17,066 | 2026-11-23 | Originally Dailymotion. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 3740,
+   "contra_row": "| [video-dev/hls.js](https://github.com/video-dev/hls.js) | **Apache-2.0** (API said `NOASSERTION`; `master/LICENSE`, 1,338 B, \u00a9 Dailymotion) | 17,068\u2605 | 2026-11-23 | The HLS client of record on the open web. |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 7
+  },
+  {
+   "slug": "videojs/video.js",
+   "live_file": "repos/foundations.md",
+   "live_line": 1056,
+   "live_row": "| video.js | https://github.com/videojs/video.js | Apache-2.0 *(read)* | 40,253 | 2026-11-25 | The most-starred player in the plane. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 3473,
+   "contra_row": "| [videojs/video.js](https://github.com/videojs/video.js) | **Apache-2.0** (read from `LICENSE`; GitHub reports `NOASSERTION`) | 40,260\u2605 | 2026-11-26 | The player you will actually extend to get branching behaviour, because no standard provides it. |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 8
+  },
+  {
+   "slug": "academysoftwarefoundation/openvdb",
+   "live_file": "repos/foundations.md",
+   "live_line": 613,
+   "live_row": "| [openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | Apache-2.0 | 3,556\u2605 / 807f | 2026-11-25 | Sparse volume data structure and tools \u2014 the standard for volumetrics |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 6285,
+   "contra_row": "| [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | **Apache-2.0** | 3,559\u2605 / 810f | 2026-11-25 | Sparse volumes \u2014 the substrate for rendering smoke, cloud and fire. **Correction to earlier cycles of this KB: the API reports Apache-2.0, not MPL-2.0.** |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "MPL-2.0"
+   ],
+   "nrows": 7
+  },
+  {
+   "slug": "academysoftwarefoundation/openfx",
+   "live_file": "repos/foundations.md",
+   "live_line": 625,
+   "live_row": "| [openfx](https://github.com/AcademySoftwareFoundation/openfx) | BSD-3-Clause | 592\u2605 / 160f | 2026-11-11 | The OpenFX plug-in effects API |",
+   "contra_file": "repos/trending.md",
+   "contra_line": 7806,
+   "contra_row": "| https://github.com/AcademySoftwareFoundation/openfx | **BSD-3-Clause** | 594 / 161 | 2026-11-11 | **The OFX plugin ABI** \u2014 the boundary that solves the GPL host problem |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "GPL"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "aomediacodec/libavif",
+   "live_file": "repos/foundations.md",
+   "live_line": 948,
+   "live_row": "| AVIF | https://github.com/AOMediaCodec/libavif | BSD-2-Clause | 2,236 | 2026-11-25 | no patent clause |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 2723,
+   "contra_row": "| [AOMediaCodec/libavif](https://github.com/AOMediaCodec/libavif) | BSD-2-Clause | 2,237 | 2026-11-26 | AVIF container/codec. API reports `NOASSERTION`; LICENSE (20,415 B) read and it is BSD-2-Clause. |",
+   "perm_tokens": [
+    "BSD-2-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "zlmediakit/zlmediakit",
+   "live_file": "repos/trending.md",
+   "live_line": 11200,
+   "live_row": "| https://github.com/ZLMediaKit/ZLMediaKit | MIT *(read)* | 17,729 | 2026-11-25 | **China** |",
+   "contra_file": "intel/market.md",
+   "contra_line": 9777,
+   "contra_row": "| https://github.com/ZLMediaKit/ZLMediaKit | MIT *(read; API said `NOASSERTION`)* | 17,729 | 2026-11-25 |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "varnishcache/varnish-cache",
+   "live_file": "repos/foundations.md",
+   "live_line": 1095,
+   "live_row": "| Varnish Cache | https://github.com/varnishcache/varnish-cache | BSD-2-Clause | 4,040 | **ARCHIVED 2026-02-16** | See the warning below \u2014 **do not record this as \"dead\" without reading it.** |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 5223,
+   "contra_row": "| [`varnishcache/varnish-cache`](https://github.com/varnishcache/varnish-cache) | **4,034** | **NOASSERTION** (BSD-2-Clause in practice \u2014 **read it**) | 2026-02-16 | `master` | VCL is the most expressive policy language here. \u26a0\ufe0f **Push is 2026-02-16 \u2014 10 months.** |",
+   "perm_tokens": [
+    "BSD-2-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "meta/threatexchange",
+   "live_file": "repos/foundations.md",
+   "live_line": 1186,
+   "live_row": "| [meta/ThreatExchange](https://github.com/meta/ThreatExchange) | **BSD** \u2014 file-verified, 1,522 B `LICENSE`: *\"BSD License For ThreatExchange software\"* | 1,417\u2605 / 368f | 2026-11-19 | The reference implementations of **PDQ** (256-bit perceptual image hash), **TMK+PDQF** and **vPDQ** (video), plus *",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 8364,
+   "contra_row": "| [meta/ThreatExchange](https://github.com/meta/ThreatExchange) | **BSD-3-Clause** \u2014 `LICENSE`, 1,522 B / 225 w / 30 l, sha256ns `d6f2217df703`. Badge says **NOASSERTION**; the bytes say a verbatim BSD-3-Clause body behind a 3-line title/scope prefix | 1,422 | 369 | `main` | **2026-12-09** | Meta's ",
+   "perm_tokens": [
+    "BSD"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader",
+   "live_file": "repos/foundations.md",
+   "live_line": 1265,
+   "live_row": "| [eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | Apache-2.0 | 1\u2605 | 2026-09-14 | Downloads and converts statement-of-reasons data. The research/benchmarking direction. |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 6681,
+   "contra_row": "| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** (read by bytes) | 1\u2605 / 0f | 2026-09-14 | **New to this KB.** Downloads and converts the EU DSA **Statem",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "GPL-2.0"
+   ],
+   "nrows": 8
+  },
+  {
+   "slug": "cinecert/asdcplib",
+   "live_file": "compose/patterns.md",
+   "live_line": 1334,
+   "live_row": "| Low-level access | [`cinecert/asdcplib`](https://github.com/cinecert/asdcplib) | **BSD-3-Clause** | `ClairMeta`'s own dependency; the industry's real AS-DCP/MXF implementation, active 2026-11-19. Reach for it when you need per-essence detail ClairMeta does not surface |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 1421,
+   "contra_row": "| KDM/certificate handling | [`cinecert/asdcplib`](https://github.com/cinecert/asdcplib) | **BSD-3-Clause** | **The critical row: the capability to read and write KDMs exists, permissively, and is actively maintained (2026-11-19).** Build here, not on the AGPL tooling |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "AGPL"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "christempel/cinespend",
+   "live_file": "repos/foundations.md",
+   "live_line": 2091,
+   "live_row": "| [ChrisTempel/CineSpend](https://github.com/ChrisTempel/CineSpend) | **MIT** | 8\u2605 / 1f | 2026-10-06 | macOS budgeting, ten currencies. **The only budgeting repository found in the plane, and the only permissive one** |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1006,
+   "contra_row": "| CineSched + CineSpend | GPL-3.0-or-later / **MIT** | [ChrisTempel/CineSched](https://github.com/ChrisTempel/CineSched) \u00b7 [ChrisTempel/CineSpend](https://github.com/ChrisTempel/CineSpend) | 15\u2605 / 8\u2605 | 2026-10-11 / 2026-10-06 | macOS only, and they are two separate apps \u2014 scheduling and budgeting do",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "GPL-3.0"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "method-production-suite/method-scheduling",
+   "live_file": "repos/foundations.md",
+   "live_line": 2093,
+   "live_row": "| [method-production-suite/method-scheduling](https://github.com/method-production-suite/method-scheduling) | **Apache-2.0** | 1\u2605 / 1f | 2026-11-21 | Breakdown, stripboard with day breaks and banners, calendar, **day out of days**, reports. Imports Fountain and .fdx. Claims an open file format. The ",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1007,
+   "contra_row": "| method-scheduling | **Apache-2.0** | [method-production-suite/method-scheduling](https://github.com/method-production-suite/method-scheduling) | 1\u2605 / 1f | 2026-11-21 | Not yet. But it is **the only Apache-2.0 licence in the tier**, it covers breakdown \u2192 stripboard \u2192 day-out-of-days \u2192 reports, and ",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "GPL"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "quarto-dev/quarto-cli",
+   "live_file": "repos/foundations.md",
+   "live_line": 2210,
+   "live_row": "| https://github.com/quarto-dev/quarto-cli | **MIT** (`COPYING.md`) | 2026-11-25 | Scientific & technical publishing toolchain (Posit). Also `COPYING.md` |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 4088,
+   "contra_row": "| [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli) | **MIT** (resolved from `COPYING.md`, \u00a9 Posit \u2014 the API reports `NOASSERTION`) | 6,216 | 2026-11-26 | Reproducible publishing: one source, HTML + PDF + print. |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "nflverse/nflfastr",
+   "live_file": "repos/foundations.md",
+   "live_line": 2353,
+   "live_row": "| https://github.com/nflverse/nflfastR | **MIT** (`LICENSE.md` 1,086 B; `DESCRIPTION`: `License: MIT + file LICENSE`) | 558 | 73 | 2026-11-25 | NFL play-by-play |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 7804,
+   "contra_row": "| https://github.com/nflverse/nflfastR | **MIT** \u2014 declared `License: MIT + file LICENSE` in `DESCRIPTION`; `LICENSE` is a 57 B / 8 w CRAN parameter stub (`YEAR: 2020`) | 560 | 74 | 2026-12-02 | NFL play-by-play in R. GitHub reports `NOASSERTION`; **that is a false negative**, see below. |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 2
+  },
+  {
+   "slug": "colmap/colmap",
+   "live_file": "repos/foundations.md",
+   "live_line": 5951,
+   "live_row": "| https://github.com/colmap/colmap | **BSD-3-Clause** (`LICENSE`, 1,968 B \u2014 \"the new BSD license\") | **13,316** | 2,242 | **2026-11-28** | Structure-from-motion / camera solve. **The matchmove workhorse.** |",
+   "contra_file": "repos/trending.md",
+   "contra_line": 7794,
+   "contra_row": "| https://github.com/colmap/colmap | **BSD-3-Clause** (`LICENSE`, 1,968 B) | 13,316 / 2,242 | **2026-11-28 \u2014 day of pass** | The matchmove workhorse. API says `NOASSERTION`; the file says new BSD |",
+   "perm_tokens": [
+    "BSD",
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "pixaranimationstudios/openusd",
+   "live_file": "repos/foundations.md",
+   "live_line": 2582,
+   "live_row": "| https://github.com/PixarAnimationStudios/OpenUSD | 7,676\u2605 / 1,486f | **Tomorrow Open Source Technology License 1.0** (`LICENSE.txt`, 49,827 B) | 2026-11-25 | **Correction to earlier passes: this is not plain Apache-2.0.** It is Apache-2.0 with \u00a76 \"Trademarks\" replaced. Permissive in substance; cit",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 6161,
+   "contra_row": "| [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | `NOASSERTION` | **Tomorrow Open Source Technology License 1.0 (TOST 1.0)** \u2014 a 49,827-byte file that states outright: *\"The Tomorrow Open Source Technology License 1.0 differs from the original Apache License 2.0 i",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "bitfocus/companion",
+   "live_file": "repos/trending.md",
+   "live_line": 9229,
+   "live_row": "| [bitfocus/companion](https://github.com/bitfocus/companion) | 2,376\u2605 | MIT + CLA | 2026-11-22 |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1760,
+   "contra_row": "| **Bitfocus Companion** | [bitfocus/companion](https://github.com/bitfocus/companion) | MIT + CLA | 2,376\u2605 | Proprietary control-surface middleware | Agent-authored button pages per show; anomaly alerts on device state |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "Proprietary"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "clappr/clappr",
+   "live_file": "repos/foundations.md",
+   "live_line": 3747,
+   "live_row": "| [clappr/clappr](https://github.com/clappr/clappr) | BSD-3-Clause | 7,543\u2605 | 2026-11-26 | Extensible plugin-oriented HTML5 player \u2014 **built and still maintained by Globo (Brazil)**. See the LATAM placement in `intel/market.md`. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 5060,
+   "contra_row": "| **LATAM (Brazil)** | TV 3.0 / DTV+ \u2014 ATSC 3.0 physical layer, **Ginga** application layer, MPEG-H audio mandatory | [`TeleMidia/ginga`](https://github.com/TeleMidia/ginga) (53\u2605, 2024-11-25) + [`clappr/clappr`](https://github.com/clappr/clappr) (BSD-3, 7,543\u2605, Globo) | **GPL-2.0** \u26a0\ufe0f + BSD-3 |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "GPL-2.0"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "opentoonz/opentoonz",
+   "live_file": "repos/foundations.md",
+   "live_line": 4149,
+   "live_row": "| https://github.com/opentoonz/opentoonz | **BSD-3-Clause** (in `LICENSE.txt`, after a third-party preamble) | 8,386 | 2026-11-26 | Full 2D animation production software, descended from the Toonz used at Studio Ghibli. **The only permissive full authoring tool in the plane** |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 2099,
+   "contra_row": "| **OpenToonz** | https://github.com/opentoonz/opentoonz | **BSD-3-Clause** | 8,386 | Toon Boom Harmony (seat-licensed) | **The strongest base in the plane.** Full 2D production suite, descended from the Toonz line used at Studio Ghibli; BSD-3 means a studio may fork it, add proprietary AI, and ship",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "tahoma2d/tahoma2d",
+   "live_file": "repos/foundations.md",
+   "live_line": 4154,
+   "live_row": "| https://github.com/tahoma2d/tahoma2d | **BSD-3-Clause** (same preamble shape as OpenToonz) | 699 | 2026-10-17 | OpenToonz fork adding stop-motion capture; the second permissive authoring base |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 5721,
+   "contra_row": "| Fork a 2D tool, add proprietary AI, **ship the binary** to a client | **Only via BSD-3** | [OpenToonz](https://github.com/opentoonz/opentoonz) (8,386\u2605) or [Tahoma2D](https://github.com/tahoma2d/tahoma2d) (699\u2605, adds stop-motion capture) |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 4
+  },
+  {
+   "slug": "borgbackup/borg",
+   "live_file": "repos/foundations.md",
+   "live_line": 5820,
+   "live_row": "| https://github.com/borgbackup/borg | **BSD-2-Clause** (`LICENSE`, 1,551 B) | not captured | not captured | Deduplicating archiver; append-only mode is the anti-ransomware feature |",
+   "contra_file": "repos/foundations.md",
+   "contra_line": 6717,
+   "contra_row": "| [borgbackup/borg](https://github.com/borgbackup/borg) | **BSD** (`LICENSE`, 1,551 B; copyright header precedes the grant). SPDX says `NOASSERTION` | 13,959\u2605 | pushed 2026-11-28 | Deduplicating archiver, strong local-first story. |",
+   "perm_tokens": [
+    "BSD-2-Clause"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 2
+  },
+  {
+   "slug": "opencv/opencv",
+   "live_file": "repos/foundations.md",
+   "live_line": 5950,
+   "live_row": "| https://github.com/opencv/opencv | **Apache-2.0** | **91,749** | 57,138 | **2026-11-27** | `calib3d` \u2014 undistort, homography, solvePnP. The lens and camera maths everything else calls. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 8603,
+   "contra_row": "| Lens undistort | [`opencv/opencv`](https://github.com/opencv/opencv) `calib3d` + [`lensfun/lensfun`](https://github.com/lensfun/lensfun) profiles | **Apache-2.0** + **LGPL-3.0** | 91,749 \u00b7 898 |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "LGPL-3.0"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "mapillary/opensfm",
+   "live_file": "repos/foundations.md",
+   "live_line": 5957,
+   "live_row": "| https://github.com/mapillary/OpenSfM | **BSD-2-Clause** | 3,826 | 902 | 2026-11-26 | SfM pipeline, scriptable in Python \u2014 the easiest solve to embed in a service. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 8602,
+   "contra_row": "| Alternative solve | [`openMVG/openMVG`](https://github.com/openMVG/openMVG) \u00b7 [`mapillary/OpenSfM`](https://github.com/mapillary/OpenSfM) | **MPL-2.0** \u00b7 **BSD-2-Clause** | 6,609 \u00b7 3,826 |",
+   "perm_tokens": [
+    "BSD-2-Clause"
+   ],
+   "np_tokens": [
+    "MPL-2.0"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "acoustid/acoustid-server",
+   "live_file": "repos/foundations.md",
+   "live_line": 7007,
+   "live_row": "| [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | MIT \u2014 1,057 B / `1235c998c9f8` | 93\u2605 | 24 | 2026-12-01 |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 3605,
+   "contra_row": "| AcoustID Server | [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | MIT \u2014 1,057 B / `1235c998c9f8` | 93\u2605 | 2026-12-01 | Fingerprint lookup service. MIT itself \u2014 but it is fed by `chromaprint`, which ships as **LGPL-2.1 as a whole** |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "LGPL-2.1"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "wagtail/wagtail",
+   "live_file": "repos/trending.md",
+   "live_line": 3468,
+   "live_row": "| [wagtail/wagtail](https://github.com/wagtail/wagtail) | \u2705 **BSD-3-Clause** | 20,754 | The only permissive publisher platform in the set |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 684,
+   "contra_row": "| Wagtail | https://github.com/wagtail/wagtail | BSD-3-Clause | 20779\u2605 / 4750f | 2026-11-26 | Django CMS. **The only permissive option in this table**, and the pragmatic base when AGPL is refused |",
+   "perm_tokens": [
+    "BSD-3-Clause"
+   ],
+   "np_tokens": [
+    "AGPL"
+   ],
+   "nrows": 6
+  },
+  {
+   "slug": "owncast/owncast",
+   "live_file": "repos/foundations.md",
+   "live_line": 8717,
+   "live_row": "| [owncast/owncast](https://github.com/owncast/owncast) | 11740 | 1208 | **MIT** | 2026-12-09 | Go | Self-hosted live streaming \u2014 **the only current, permissive platform on this list** |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 4651,
+   "contra_row": "| **Owncast** | [owncast/owncast](https://github.com/owncast/owncast) | 11740 | **MIT** | Self-hosted live streaming with webhooks and an admin API \u2014 **the one permissive, currently-maintained platform on this plane** | **Start here for anything proprietary.** MIT, Go, pushed 2026-12-09 |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "proprietary"
+   ],
+   "nrows": 11
+  },
+  {
+   "slug": "sofie-automation/sofie-core",
+   "live_file": "repos/foundations.md",
+   "live_line": 11609,
+   "live_row": "| https://github.com/Sofie-Automation/sofie-core | **MIT** \u2014 1,094 B \u2192 **858 / `6ba6d7415021`** | 352\u2605 / 63f | 2026-12-15 | NRK's TV studio automation system. Drives CasparCG |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 6066,
+   "contra_row": "| **Sofie** | https://github.com/Sofie-Automation/sofie-core | **MIT** 1,094 B | 352\u2605 / 63f | 2026-12-15 | NRK's full studio automation: rundowns, device control, playout orchestration. **MIT at the core, and it drives the GPL playout across a process boundary \u2014 the licensing pattern to copy** |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "GPL"
+   ],
+   "nrows": 5
+  },
+  {
+   "slug": "techhat/openrecipeformat",
+   "live_file": "repos/foundations.md",
+   "live_line": 12210,
+   "live_row": "| 7 | [techhat/openrecipeformat](https://github.com/techhat/openrecipeformat) | 153 | **Apache-2.0** *(by reference, 612 B)* | \u26a0\ufe0f 2022-10-16 | `master` | A **specification** carrying `critical_control_point` in its reference docs \u2014 the nearest thing to a normative schema on the plane |",
+   "contra_file": "repos/trending.md",
+   "contra_line": 2182,
+   "contra_row": "| [techhat/openrecipeformat](https://github.com/techhat/openrecipeformat) | 153 / \u2014 | **Apache-2.0 _by reference_** (612 B) | \ud83d\udd34 NOASSERTION | \u26a0\ufe0f 2022-10-16 | \u2705 yes (stale) |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "mpcabd/python-arabic-reshaper",
+   "live_file": "repos/trending.md",
+   "live_line": 8758,
+   "live_row": "| [mpcabd/python-arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) | MIT | 452 | 2026-11-02 | Arabic letter joining where no shaper is available. |",
+   "contra_file": "compose/patterns.md",
+   "contra_line": 5924,
+   "contra_row": "| 4c. Last resort | [mpcabd/python-arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) **452\u2605** + [MeirKriheli/python-bidi](https://github.com/MeirKriheli/python-bidi) **127\u2605** | MIT + **LGPL-3.0** | Pre-shape and pre-order the string yourself. **`python-bidi` is LGPL-3.0 \u2014 the only c",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "LGPL-3.0"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "medusajs/medusa",
+   "live_file": "repos/trending.md",
+   "live_line": 8821,
+   "live_row": "| [medusajs/medusa](https://github.com/medusajs/medusa) | **MIT** (file-verified) | 37,443\u2605 / 5,575f | 2026-11-26 | Best permissive API-first base |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 2143,
+   "contra_row": "| [medusajs/medusa](https://github.com/medusajs/medusa) | **MIT** (file-verified; API says NOASSERTION) | 37,443\u2605 / 5,575f | 2026-11-26 | Headless commerce designed for agent/developer extension. The best permissive base for a licensed-merch DTC build |",
+   "perm_tokens": [
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 2
+  },
+  {
+   "slug": "resourcespace/resourcespace",
+   "live_file": "repos/trending.md",
+   "live_line": 8825,
+   "live_row": "| [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | **BSD-3 + trademark clause** | 96\u2605 / 29f | **2026-11-27** | Style-guide/asset distribution. Derivatives may not be named \"ResourceSpace\" |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 2343,
+   "contra_row": "| ResourceSpace | [resourcespace/resourcespace](https://github.com/resourcespace/resourcespace) | `NOASSERTION` (GitHub API) | **BSD-3-Clause + a non-standard trademark clause** | 96\u2605 / \u2014 | **2026-11-27** |",
+   "perm_tokens": [
+    "BSD"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "newsdev/ai2html",
+   "live_file": "repos/trending.md",
+   "live_line": 8926,
+   "live_row": "| **North America** | [nprapps](https://github.com/nprapps/interactive-template) (212 repos), [newsdev](https://github.com/newsdev/ai2html) (NYT, 71), [the-pudding](https://github.com/the-pudding/svelte-starter) | **MIT** (NPR, Pudding) / **Apache-2.0** (NYT) | 2026-11-25 (`interactive-template`) | ",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 2066,
+   "contra_row": "| [newsdev/ai2html](https://github.com/newsdev/ai2html) | **Apache-2.0** (`LICENSE.md`, 582 B, \u00a9 2011\u20132021 NYT; API: `NOASSERTION`) | 969 | 2025-10-22 | Illustrator artwork \u2192 responsive HTML/CSS. **The single most consequential newsroom graphics tool ever released**, and the reason hand-drawn annota",
+   "perm_tokens": [
+    "Apache-2.0",
+    "MIT"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "miniflux/v2",
+   "live_file": "repos/trending.md",
+   "live_line": 9072,
+   "live_row": "| [miniflux/v2](https://github.com/miniflux/v2) | **Apache-2.0** (10,173 B) | 2026-11-26 |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 1877,
+   "contra_row": "| [miniflux/v2](https://github.com/miniflux/v2) | **Apache-2.0** (10,173 B) | 2026-11-26 | Minimalist, single-binary feed reader with a clean API. **The permissive feed-ingestion service** \u2014 the Apache-licensed answer where FreshRSS and RSSHub are AGPL. |",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "AGPL"
+   ],
+   "nrows": 3
+  },
+  {
+   "slug": "tolgee/tolgee-platform",
+   "live_file": "repos/trending.md",
+   "live_line": 10640,
+   "live_row": "| [tolgee/tolgee-platform](https://github.com/tolgee/tolgee-platform) | \u26a0\ufe0f Apache-2.0 + `ee/` | 4,164 | 381 | 2026-11-25 |",
+   "contra_file": "verticals/solutions.md",
+   "contra_line": 858,
+   "contra_row": "| **Tolgee** | [tolgee/tolgee-platform](https://github.com/tolgee/tolgee-platform) | \u26a0\ufe0f Apache-2.0 **+ `ee/`** | 4,164 | 381 | 2026-11-25 | Developer- and translator-friendly platform. GitHub says `NOASSERTION`; the LICENSE file says **Apache-2.0 by default**, with everything under `ee/` and `/webap",
+   "perm_tokens": [
+    "Apache-2.0"
+   ],
+   "np_tokens": [
+    "NOASSERTION"
+   ],
+   "nrows": 4
+  }
+ ]
+}

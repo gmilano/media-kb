@@ -15021,3 +15021,97 @@ it may not call it a film-and-television number, and no Eurostat table will let 
   not a zero.**
 * `cetic.br` **does not resolve** in this session's network, so LATAM's primary was reached as a
   **mirror of the publication rather than the publication** (`163-G2`).
+
+---
+
+## Pass 164 (2026-12-26) — 🥇🥇🥇 **The United States bundles software into media exactly as the EU does, so `163-R2` is not a NACE vintage artefact — it is how both statistical systems are built**
+
+Pass 163's headline correction was that **NACE Rev. 2.1 section J is "publishing INCLUDING SOFTWARE,
+film, TV and radio"**, published only as a whole across 47 codes, so anyone quoting section J for media
+overstates it. It filed this as a European classification problem, dated to the 2026 revision.
+
+**It is not European and it is not a revision.** The US *Information* supersector, read this pass from
+a mirror of the Census/BLS series metadata, is defined as:
+
+> *"publishing including software, media, telecommunications, data processing and web hosting"*
+> — and *"the 2022 NAICS revision moved software publishers **within** the sector without changing the
+> total."*
+
+📌 **Both statistical systems put software publishers inside the media aggregate, both publish the
+aggregate, and in the US case a revision moved software around inside it and left the total alone.**
+This KB's own caveat at `intel/market.md:33455` — that North America "can only quote 48.7 % for
+Information and must disclose that software publishers are inside" — is **right, and now confirmed
+from the other side of the Atlantic.** `164-R8`.
+
+### 🥇🥇🥇 The BTOS AI series was broken in two by the Census Bureau itself, and the break looks like growth
+
+Nomination 3 asked for BTOS's NAICS 51 value over `raw`. The sector file is **not** mirrored anywhere
+reachable (`164-G1`) — but the **National** file is, with its metadata, and the metadata is worth more
+than the value asked for:
+
+| series | question wording | coverage | annual |
+|---|---|---|---|
+| **Original** (retired) | *"…use Artificial Intelligence (AI) in **producing goods or services**?"* | cycles 202319 → **202520** | 2024: **5.3 %** · 2025: **8.6 %** |
+| **Any Function** (current) | *"…use AI in **any of its business functions**?"* | from cycle **202524** (collection from 2025-11-17) | 2026: **19.9 %** *(partial, through 2026-08)* |
+
+Census, quoted in the mirror: *"Due to a level shift observed in conjunction with the new question
+wording, the decision was made to create a **new time series** for the AI questions."* The two
+**"are never joined."** Cycles **202521–202523** carry no estimates — the workbook labels them
+**SHUTDOWN**.
+
+The current series, biweekly, from the mirror: `2025-11-16: 17.3` → `17.2` → `17.8` → `17.7` →
+`18.2` → `18.9` → `17.5` → `18.2` → `18.9` → `19.1` → `19.8` → `19.8` → `19.5` → `20.6` → `20.6` →
+`20.6` → `21.7` → `21.5` → `21.8` → **`2026-08-09: 22.4`**.
+
+🔴 **The jump from 8.6 % (2025) to 17.3 % (2025-11-16) is a QUESTION WORDING CHANGE, not adoption.**
+Anyone presenting a BTOS AI time series spanning 2025 is presenting a level shift as growth —
+**a doubling that nobody experienced.** `164-R9`. And a BTOS figure quoted without its **cycle number**
+cannot even be assigned to a series, let alone a date.
+
+### 🥇🥇 The coincidence this pass refuses to publish as a finding
+
+**US BTOS 2026 (partial) = 19.9 %. The EU figure pass 163 published = 19.9 %.** Identical to the
+decimal, same year, and **not the same measurement**: the US figure is *percent of all U.S. businesses,
+prior two weeks*, averaged over 20 biweekly cycles ending 2026-08-09; the EU figure is *percent of
+enterprises with 10 or more persons employed*, annual. 📌 **Two numbers that agree to one decimal place
+on different denominators are a coincidence, and writing them side by side without their units is how
+a coincidence becomes a trend line.** Recorded as a trap, not a result. `164-R10`.
+
+### The channel, re-measured
+
+* 🔴 **`164-P10` is a HIT on the host split and a REFUTATION of how to read it.** `curl -sI` printed
+  **`HTTP/1.1 200 Connection Established` for every URL including an invented one** — that is the
+  **proxy's CONNECT response, not the origin's**. With `-o /dev/null -w '%{http_code}'` the origin
+  answers: `raw` **200** real / **404** bogus; `github.com` **403 for both a real and an invented
+  repository**. 📌 **Eighteen passes condemned `curl -sI` as an instrument when the defect was reading
+  its first header line through a tunnel. The host split is real; the readout was the bug.** `164-R11`.
+* **`161-R2` reproduced a THIRTEENTH time**: `gh api repos/{owner}/{repo}/git/trees/…` is **refused
+  (403)** for out-of-scope repositories, with an explicit "GitHub access to this repository is not
+  enabled for this session", while **`search/code` and `raw` serve the same repository's files**.
+* **`search/code` returned HTTP 503 `too many shards failed`** on the `"BTOS" "NAICS"` probe. 📌
+  **Still not a zero.** Reproduced from pass 163.
+* `raw` returns a **14-byte body** on 404 — the signature that caught my own bad path this pass.
+* **`cetic.br` still does not resolve**; `ec.europa.eu` and the Census primaries were not reached.
+
+### The ISBN is a precision instrument and a table identifier is not — 16 million to one
+
+Nomination 2 offered two keys for the same publication. Measured, both with `-repo:gmilano/media-kb`:
+
+| probe | `total_count` | on target? |
+|---|---|---|
+| `"978-65-6165-026-7"` (the ISBN) | **2** | **2 of 2** — both in `andrew-pravoslavie/documentacaoTCC`, one named *Fichamento - TIC Empresas 2025 (CETIC.br, 2026).md* |
+| `"H10" "TIC Empresas"` | 4 | 0 of 4 carry the table |
+| **`"H10"` alone** | **31,850,496** | 📌 **effectively none** |
+
+**`164-P6` confirmed past its own threshold.** 📌 **For a statistical publication, the ISBN is the
+identifier that behaves; a table identifier is a captured token. The same publication, two keys, a
+16-million-fold difference in precision.** `164-R12`.
+
+### New foundational rows — bytes read, not badges trusted
+
+| repo | licence (bytes) | ★ / forks | pushed | why it is foundational |
+|---|---|---|---|---|
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | **MIT**, 1,061 B | **150,904** / 24,398 | **2026-12-26** | Topic → HD short-form video, end to end. The largest permissive media-generation codebase this KB has found; a reference pipeline, not a toy. |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | **MIT**, 1,101 B | 6,605 / 1,050 | **2026-12-26** | 3D/animation style reproduction — and therefore the **cheapest available test case for an Art 50 / likeness provenance gate**. |
+| [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | **MIT**, 1,088 B | 2,066 / 538 | **2026-12-26** | MIT business-app framework (CRM, quoting, cost tracking). **The only permissive ERP-shaped substrate found this pass** — see `verticals/solutions.md`. |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 🔴 **GPL-3.0**, `COPYING` **35,151 B** | 8,015 / 3,689 | **2026-12-26** | Catalogued **because an aggregator listed it as Apache-2.0**. Deploy unmodified, integrate over its API; do not vendor it. |

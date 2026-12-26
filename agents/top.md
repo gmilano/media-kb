@@ -13368,3 +13368,39 @@ written that way deliberately.
 clause 6.1 c) compliance — remove the existing manifest before writing the new one, so that exactly
 one copy is retained. **A census that counts removal verbs as stripping scores the most conformant
 implementation on Earth as a stripper.** Added to the unusable-token list.
+
+---
+
+## Pass 154 (2026-12-26) — the sequence plane: agents and libraries that write a provenance label, re-verified, plus the ones this pass had to build
+
+**Every row verified this pass** by `search/repositories` for licence, stars and last push, and by
+`git ls-remote` for existence. **Star counts are point-in-time.** `gh api repos/...` is **refused**
+for every repository outside the attached set (`153-R3`, reproduced), so the licence field below comes
+from `search/repositories`, and where a row says the licence was read from the tree, it was read from
+a local clone.
+
+| agent / library | repo | licence | ★ | pushed | what it does on this plane |
+|---|---|---|---|---|---|
+| **Credentio** | [google/credentio](https://github.com/google/credentio) | **Apache-2.0** | 3 | 2026-12-21 | C++ libraries to validate **and generate** C2PA Content Credentials. Google's stated target is the *cost* of validating provenance in multi-gigabyte video and high-resolution imagery — the exact complaint a broadcast pipeline raises against c2pa-rs. **The most significant permissive addition to this plane since pass 147.** |
+| Credentio bindings | [ghchinoy/credentio-contributions](https://github.com/ghchinoy/credentio-contributions) | **Apache-2.0** | 2 | 2026-12-11 | Language bindings for Credentio. Not Google-owned — read the provenance of the binding separately from the library. |
+| Credentio local checker | [vbel254/credentio-local-checker](https://github.com/vbel254/credentio-local-checker) | **MIT** | 1 | 2026-08-16 | Browser UI for local-only Content Credential validation; nothing leaves the machine. Useful as the *inspection* surface AB 853 requires platforms to offer users. |
+| c2pa-python | [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | **Apache-2.0** | 114 | 2026-12-22 | Python binding for c2pa-rs. The practical entry point for a pipeline audit written in Python. |
+| c2pa-js | [contentauth/c2pa-js](https://github.com/contentauth/c2pa-js) | **MIT** | 48 | 2026-12-23 | Browser-side reading of Content Credentials — the client half of a user-inspection duty. |
+| c2pa-rs | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | NOASSERTION via API; **dual MIT OR Apache-2.0** per the tree | 470 | 2026-12-24 | The reference implementation, and the source of the **eight-box offset adjustment set** this pass tested a 2-box propagator against. |
+| sign-ai-media | [f/sign-ai-media](https://github.com/f/sign-ai-media) | 🔴 **GPL-3.0** | 13 | 2026-08-10 | Adds signed C2PA manifests to generated images and video and reads them back. **Not permissive — do not put it in a client deliverable.** It appeared in a roundup without a licence attached; the licence here was measured. |
+| **Bento4 toolchain** | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 🔴 **GPL-2.0-or-later OR commercial** (read from the source tree) | 2,541 | 2026-12-22 | `mp4fragment`, `mp4dump`, `mp4info`, `mp4encrypt`. **The instrument that finally let this KB generate `sidx`/`tfra`/`mfro`/`saio` corpora.** Instrument, **not** dependency. |
+| lex-diff | [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** | 2 | 2026-12-15 | Statute revisions stored **as a diff between two commencement dates**. Not a media tool; it is the tool that read this plane's statute. |
+| DSA Transparency Database | [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | 🔴 **GPL-2.0** | 55 | 2026-12-09 | The European Commission's Statement-of-Reasons pipeline. **The reference design for a platform transparency report as a generated artefact** — see `repos/trending.md` for why this refutes `154-P5`. |
+
+**Ten rows, all real, no header or example row among them.** Three are **copyleft and marked as such**
+— including the two most important findings of the pass — because the distinction between *what
+Globant can read* and *what Globant can ship* is the whole point of this file.
+
+### 🔴 What this pass did NOT add, and why
+
+The roundups returned **DeerFlow, ShortGPT, Hermes, Flowise and Dify** again, with stars and licences
+attached. **Not one became a row — a NINTH consecutive pass.** None of them writes, reads or preserves
+a provenance label, which is this plane's test; and one roundup again reported Dify as Apache-2.0 when
+Dify ships a modified licence with additional conditions. **A secondary roundup's stars or licence
+remains unusable.**
+

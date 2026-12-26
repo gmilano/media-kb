@@ -31896,3 +31896,205 @@ durable side of the same engagement.
    container, and it is therefore the only one where this KB's four passes of container engineering
    are of no help at all — which is precisely why it is worth measuring whether anything open source
    addresses it.
+
+---
+
+## Opportunities by region — pass 154 (2026-12-26): the SEQUENCE plane, **the first plane in this KB where the binding instrument's operative date falls INSIDE the pass window — five days — and where the region with the weakest labelling duty is the one that has already shipped the reporting platform**
+
+Four dated instruments. Scored against what was built, run and read this pass, not against what was
+read about. **`154-P6` HIT** — one region returns no new in-force instrument and it is written down
+below rather than omitted.
+
+### North America
+
+🥇 **California AB 853 (Chapter 674, Statutes of 2025) becomes operative for large online platforms on
+2027-01-01 — FIVE DAYS after this pass.** The duty: detect and retain provenance data, let users
+inspect it, disclose whether provenance data is available, and name the AI system or capture device
+connected to the file. **Capture-device manufacturers follow on 2028-01-01.** AB 853 also moved the
+underlying California AI Transparency Act's own effective date from 2026-01-01 to **2026-08-02**, and
+**SB 1000**, passed later in the session, **does not change AB 853's operative dates** — recorded at
+law-firm-summary confidence, not read in the chaptered text.
+
+Against that date, this pass's measured matrix is the commercial asset, and it is sharper than pass
+153's:
+
+* **The obvious production architecture is backwards.** Writing the label and then running
+  `ffmpeg -movflags +faststart` — the sequence any streaming engineer would reach for, because
+  faststart is what makes the file playable from a CDN — **destroys the label in 4 of 4 profiles, at
+  exit 0, with no warning.** The correct order is **faststart first, label second**, with explicit
+  chunk-offset fixup.
+* **On fragmented/CMAF delivery, the label survives and the INDEX breaks.** `tfra`'s four entries
+  drift by exactly the label's length, and **five independent oracles — including a decoded-frame
+  hash and a seek test — report the file as perfect.**
+
+**Opportunity.** A **provenance conformance audit priced against 2027-01-01**, whose deliverable is the
+per-(tool × container × sequence) table, filled against the client's real pipeline. The differentiator
+is unchanged and now stronger: **the gap is demonstrated in bytes, not asserted from a
+questionnaire** — and this pass can additionally demonstrate that *the client's own QC tooling will
+not catch it*, which is the finding that moves a procurement conversation. New York § 1512 remains the
+harder instrument (no feasibility defence, $25,000 per violation); AB 853 is the one with the near date
+and the **user-inspection duty**, which is a product requirement, not merely a pipeline one.
+
+### EMEA
+
+The Commission's **Article 50 Guidelines (2026-07-20)** sit against the **Code of Practice on
+Transparency of AI-Generated Content (2026-06-10)**. Article 50(2)'s machine-readable marking duty has
+applied since 2026-08-02, with national market surveillance authorities supervising from that date;
+the AI Omnibus extension for systems already on the market ran to **2026-12-02** and has **expired**.
+Media service providers under EMFA Article 2(2) may rely on existing editorial review for the Article
+50(4) public-interest exception.
+
+**The incumbent-pushback finding is now dated and attributed.** The joint letter to Executive
+Vice-President Henna Virkkunen is of **2026-06-17**, and the coalition is wider than this KB recorded:
+**EBU, VAUNET, ACT, egta, AER, AKTV, APR and Privatsender.** Their objection is that the draft's
+deepfake definition is broad enough to force labelling of large volumes of non-deceptive content —
+*"systematic over-labelling of trusted media content."* **EMEA remains the only region in this KB where
+incumbent broadcasters argue that more provenance labelling reduces trust.**
+
+🥇🥇🥇 **And EMEA is the region that has already BUILT the artefact the other regions are about to
+need.** The European Commission's own **DSA transparency database** is a running Laravel application —
+structured submission, validation, retention policy, public dashboard, researcher API — published at
+**GPL-2.0, 55★, pushed 2026-12-09**. **The region with the loudest objection to labelling has shipped
+the reference design for transparency reporting.**
+
+**Opportunity.** Two, and they are different buyers. (1) The Article 50(4) exception is a **process**
+carve-out, not a technical one: it rewards a documented human-review trail, which is a workflow
+engagement — provenance capture plus an auditable editorial decision log. (2) **Reimplementing the
+Commission's transparency-database design under a permissive licence** is now a specified build rather
+than a research project, and its first customer is not in EMEA at all — it is in APAC.
+
+### APAC
+
+🥇🥇🥇 **`153-G3` CLOSED: Article 27-2 is read VERBATIM, and it is neither of the two things this KB
+believed it was.**
+
+Retrieved as structured primary-grade data from
+[`wharfe/lex-diff`](https://github.com/wharfe/lex-diff) (**MIT, 2★**), file
+`frontend/public/data/413AC0000000137_2027-02-28_2027-03-01.json` — a diff of the Act **across its own
+commencement date**, 62,160 B, fetched over plain `curl -sSL`. Revision IDs
+`413AC0000000137_20260717_508AC1000000058` → `413AC0000000137_20270301_508AC1000000058`. **The diff's
+own statistics confirm pass 153's structured claim exactly: added 1, modified 5, deleted 0** — plus
+**2 supplementary provisions**, which pass 153 did not record.
+
+**新設 第二十七条の二 (Article 27-2), three paragraphs, in full:**
+
+1. A large specified-telecommunications provider **must take necessary measures, appropriate to the
+   characteristics of the service, to mitigate the adverse effects** of the circulation of information
+   that is unlawful, **false**, or **factually distorted**, or that otherwise **risks harming the
+   fairness of elections**.
+2. **The Minister for Internal Affairs and Communications shall establish guidelines (指針)** to
+   support the appropriate and effective implementation of those measures.
+3. The Minister **must publish** those guidelines without delay upon adopting or amending them.
+
+🔴 **`154-P4` is therefore PARTIAL, and its positive limb is REFUTED.** The labelling-duty limb was
+predicted correctly — **labelling is not in Article 27-2**; it sits in the Public Offices Election Act
+limb, attached to 文書図画 used in campaigning, with exclusions for socially trivial modification and
+for images not liable to be mistaken for real footage. **But Article 27-2 contains no annual-report
+duty either.** The annual publication duty is **Article 28**, which already existed and was
+**modified**: 毎年一回…公表しなければならない over a **seven-item list**, whose **item 5** is, by the
+cross-reference 前条第一項, *the implementation status of the measures under Article 27-2(1)*.
+
+**That architecture is the commercially load-bearing fact.** The reportable artefact is defined by
+**Article 28's seven items**, not by 27-2; 27-2 creates a duty and is hooked into the pre-existing
+report by a **single cross-reference**. A vendor who builds "the Japan election-measures report" builds
+the wrong thing: the deliverable is **Article 28's report, with a new fifth item**.
+
+**Also newly read, and not previously in this KB:** **Article 4** (modified) creates a **liability
+shield** — a provider that takes down election-campaign 文書図画 is not liable in damages to the poster,
+where the measure was limited to what was necessary and a candidate claimed reputational injury. **The
+same amendment that imposes a duty also de-risks enforcement of it**, which changes the internal
+business case for a platform from pure cost to cost-plus-protection. And the **supplementary
+provisions** carry designation continuity (Art. 3 — existing large-provider designations carry over)
+and penalty non-retroactivity (Art. 5).
+
+**The rest of the region, placed:** **South Korea's AI Framework Act has been in force since
+2026-01-22**, with deepfake-style outputs required to be labelled and **extraterritorial reach over
+foreign providers serving Korean users** — this KB has never covered Korea on this plane and says so.
+**China's labelling measures** (published March 2025, effective September 2025) were pushed into
+enforcement through a 2026 *Qinglang* campaign. Analyses place **China, Korea, India and Vietnam** as
+the region's most detailed binding or near-binding regimes.
+
+**Opportunity.** **APAC is the only region where the duty, the deadline and the missing software line
+up.** Japan's Article 28 report is due annually from **2027-03-01**, the reference design for exactly
+that artefact exists in EMEA at GPL-2.0, and **no permissive implementation exists**. The engagement
+is: build the Article 28 seven-item report generator, permissively licensed, with the election item as
+item 5 — and **watch for the 指針**, because Article 27-2(2) means the Ministry, not the statute, will
+define what "necessary measures" are. **A build that starts before the guidelines publish is building
+against an unspecified requirement; a build that starts after is late.** That tension is the
+engagement's shape, and it is billable as a two-phase piece of work.
+
+### LATAM
+
+🥇 **Brazil's instrument on this plane is electoral and it is in force.** **Superior Electoral Court
+Resolution No. 23,755/2026** governs deepfakes and other fabricated, manipulated or synthetic content
+in electoral advertising. Alongside it, **Decree 12,976/2026** prohibits AI generation or alteration of
+intimate content and requires removal of non-consensual intimate content **within two hours of
+notification** — the **shortest compliance clock on any instrument in this KB**, against Japan's annual
+report and EMEA's expired transition. Civil society (RSF) assessed the electoral measures as largely
+reiterating existing obligations ahead of the October 2026 first round.
+
+**The horizontal bill remains unpassed for a FOURTEENTH pass.** PL 2338/2023 cleared the Senate and
+sat in the Chamber of Deputies awaiting a rapporteur's opinion as of July 2026; a government bill
+(**PL 6,237/2025**, attached March 2026) would create a national AI governance system. Floor vote
+still indicated for February 2027.
+
+🔴 **Mexico is this pass's declared contradiction, and it is not resolved.** One international firm's
+2026 winter digest states Mexico has **no AI-specific legislation**; another guide describes 2026
+**"landmark legislative amendments"** as the first concrete binding obligations with direct compliance
+implications. **Both are 2026 secondary sources and they cannot both be right.** President Sheinbaum
+has announced an expert committee to set limits on AI; multiple bills are before Congress without
+advancing. `153-G4` (the Mexican initiative, probed and unfetched) stays **OPEN and is now sharper**:
+the question is no longer *what does the initiative say* but *was anything enacted in 2026 at all*.
+
+**Opportunity.** Brazil's two-hour removal clock is an **operations** engagement, not a provenance one
+— detection, triage, and an auditable takedown trail inside 120 minutes — and it is the only duty in
+this KB measured in hours. It is also the one place where this pass's carriage engineering is
+**irrelevant**, and saying so is worth more than stretching the plane to fit the region.
+
+### 🔴 Gaps on this plane, stated because silence looks exactly like coverage
+
+1. 🥇 **The 指針 under Article 27-2(2) does not yet exist** — the instrument that will actually define
+   Japan's engineering requirement is a future ministerial document. **This is the single highest-value
+   thing to watch in APAC** and it cannot be built against today.
+2. 🥇 **South Korea has never been covered by this KB on any plane**, and its Act has been in force for
+   eleven months with extraterritorial reach. That is a gap in this KB, not in Korea.
+3. **Vietnam is still never probed — THIRD pass** (`153-G6`). It is now *placed* by a regional analysis
+   as a binding-or-near-binding regime, which is weaker than a read instrument and is marked as such.
+   **India's gazette remains 403** (`146-G3`).
+4. **Mexico: the 2026 enactment question is contradicted between two secondary sources** (above);
+   neither primary text read.
+5. **No DASH client, CDN or byte-range serve was run against the corrupted asset.** The `tfra`
+   corruption is measured in bytes and its *consequence* is reasoned, not demonstrated. **The tool
+   that would demonstrate it is the one thing this pass did not build.**
+6. **`tdhd` untested, 2nd pass**; `co64` absent from the corpus; `iloc` only ever tested on AVIF.
+7. **Carried, unresolved:** `153-G2` (encypher-c2pa licence unread, API refused), `151-G1` (**no agent
+   decides, 7th pass**), `151-G4` (ten dangling `policy_packs` names, unreported upstream), `142-G7`
+   (PL 2338/2023, **14 passes**), `141-G3` (**15 passes**), `131-G1`, **eur-lex (46th pass)**, and
+   **`G66-7` at 43 passes** — still nothing executed against a client system or production pipeline,
+   though the "nothing has been run" half remains paid.
+
+## Pass 154 (2026-12-26) — cross-region reading: **the duty is converging on a REPORT, and the only region that has built one is the one that does not want the duty**
+
+1. **Three Q1-2027 dates, three different artefacts, and this pass changes which one is unbuilt.**
+   California wants a **byte** (2027-01-01, five days); Japan wants a **report** (2027-03-01); Brazil
+   wants a **clock** (two hours, already running). Pass 153 recorded that this KB had engineering for
+   exactly one of the three. **That is still true of the byte — and the report is no longer
+   unprecedented, it is unlicensed.** The Commission's transparency database is the design; its GPL-2.0
+   licence is the entire remaining obstacle.
+2. 🥇 **The regions' instruments bind different LAYERS, and only now is that legible.** California
+   binds the **asset** (provenance data in the file). Japan binds the **process** (measures, plus their
+   annual publication). Brazil binds the **response time**. EMEA binds the **marking** and then exempts
+   the **editorial process**. **A single "AI labelling" product satisfies none of them**, and a client
+   shipping to all four needs three different deliverables and one legal opinion.
+3. 🥇 **The clocks diverge by four orders of magnitude on the same subject matter: two hours (Brazil)
+   against once a year (Japan).** This KB has recorded divergent clocks before on one plane; this is the
+   widest.
+4. **The asymmetry of the pass:** the region with the **weakest** labelling duty has produced the
+   **strongest** code — for a third consecutive plane-pass (147: a Uruguayan company at 3 stars; 150: a
+   zero-star repo answering a seven-pass gap; 154: a 2-star MIT repo closing a six-pass statute gap
+   while the 104-star alternative has a `null` licence). **Popularity has now failed as a census rank
+   three times running, and each time the useful repository was in single-digit stars.**
+5. **Nomination for `c155` arising here:** Japan's Article 28 seven-item report, built permissively.
+   It is the only item in this KB where the duty, the date, the reference design and the licence gap are
+   all simultaneously known.
+

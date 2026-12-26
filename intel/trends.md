@@ -19279,3 +19279,178 @@ name. **One origin. Zero independent implementations of the conformant write.**
 6. 🟡 **`G66-7` IS PARTIALLY PAID, AND THE PART THAT IS PAID SHOULD BE NAMED.** For 42 passes this KB has carried "nothing deployed or run against a real system." **This pass built a library, ran it against real container bytes, verified the output with an independent decoder, and found its own architecture wrong three times.** That is not a client deployment and the debt stays open — **but it is no longer true that nothing has been run.** The remaining debt is specifically: *not executed against a client system or a production pipeline*. **Stating it precisely is worth more than carrying it as a slogan**, and a debt that never changes shape stops being read.
 7. 🔴 **DECLINED AND NOT RE-NOMINATED, a second pass.** `152-R0` stands: an unattended pass may BUILD a contribution and may not PUBLISH one. `p151_diagnostic_1site.patch` remains **unsent**. This pass also declines to open anything against `contentauth/c2pa-rs` despite now having read its BMFF handler closely enough to have an opinion about it. **Left for a human.**
 8. **Unusable-token list — this pass's additions first:** 🥇 **`ffprobe` exit status and duration as a conformance oracle** (`153-R4` — passes a file whose box tree overruns its parent by 25 B); 🥇 **a structural/tiling validator as a sufficient oracle** (passes arm C, which is valid and undecodable); 🥇 **a removal verb as a countermeasure signal** (`153-R5` — `remove_c2pa`'s readable head IS the conformant implementation); 🥇 **a statute's NAME as a channel** (`153-R1`/`151-R2` — `公職選挙法` = 11,712 hits, 0 texts; the **promulgation number in kanji** is the usable form); 🥇 **a catalogued repository as a read repository** (`153-R2`); 🥇 **"does tool X preserve metadata" as a question with one answer** (`153-R6` — the unit is tool × container × mode, and Pillow's and ImageMagick's answers are mirror images); 🥇 **a library's successful preservation as the LIBRARY's** (Pillow's PNG survival was the harness re-attaching `im.info` by hand); 🥇 **`gh api repos/...` and `search/code` as the same access level** (`153-R3` — code readable, licence field refused, for the same repository); plus all carried: a rider word as a rider screen (`152-R2`), this KB's own prior recommendation as a verified architecture (`152-R1`, **held a SECOND pass**), a project's own KDoc/comment as evidence of its write semantics, a reference reader as a conformance oracle, `search/code` totals as counts (`152-R3`, **honoured: 38,203 refused as a count**), a statute's own website as a channel, a specification's silence as its requirement (`151-R1`), a line number from a previous pass as a site (`151-R3`), a format gate measured in one direction (`151-R4`), a successful `cargo build` as proof an enum change is non-breaking (`151-R5`), a registry's membership as an index of what it is named after (`151-R6`), "not probed" and "probed and refused" as the same scorecard entry (`151-R9`, **honoured TWICE this pass: `153-P6` UNSCORED and `153-G4` probed-and-unfetched**), a packager's default as an industry default (`150-P1`), "executable policy" as a claim about a runtime (`150-R3`), licence permissiveness as a proxy for conformance (`150-R2`), a comment as a testable assertion (`150-G4`), a census scoped to "AI regulation" as coverage of a labelling duty (`150-R4`), a prior pass's "installed in this environment" (`149-R1`, **true a FIFTH time — and this pass found the absent tools are exactly the ones needed to falsify its own claim**), a false-positive fix not re-tested for false negatives (`149-R3`), a census excluding the reference implementation (`149-R4`), `git apply --check` as evidence a patch works (`148-R1`), byte-preservation as evidence of C2PA compliance (`148-R2`), a licence byte count as an identity test (`148-R3`), `gh api repos/.../git/trees` outside the attached set (`148-R4`, **reproduced as `153-R3`**), `main`/`master` as a branch axis (`147-R2`), `git ls-remote` as proof of a current owner/name (`147-R3`), a case-insensitive substring grep for `c2pa`/`aigc` (`147-R4`, **honoured: every total this pass classified by path first**), a verbatim quotation without repository, commit and path (`147-R5`), `ffmpeg` anywhere in a provenance pipeline without a post-step re-read (**6 of 6 profiles this pass**), a matching LINE as evidence of what code does (`Trend 560`), a case-sensitive key match on any container (`D3`), a two-valued PRESENT/ABSENT verdict, bare `SGI`, a secondary roundup's stars or licence (**unusable an EIGHTH time: this pass's roundups returned DeerFlow, ShortGPT, Hermes, Flowise and Dify with stars and licences attached; not one became a row, and one of them — Dify — the roundup itself flagged as source-available rather than Apache-2.0**), a grant verb alone as a permissiveness test (`145-R2`), `标识` alone, the first licence filename as identity (`Pattern 414`), a shared organisation as a sibling-licence predictor (`Pattern 417`), `"GB 45438"` as a count, `content credentials` as a census query, `c2pa` sorted by stars, `search/repositories` as an organisation census.
+
+---
+
+## Pass 154 (2026-12-26) — trends
+
+## Trend 636 — the production sequence everyone would reach for is the one that destroys the label, and the tool reports success
+
+The streaming-engineering default is to finish a file with `+faststart` so it plays from a CDN. On a
+provenance-labelled asset that default is **destructive in 4 of 4 profiles, at exit 0, with empty
+stderr**, because `+faststart` is a muxer pass that rebuilds `moov` rather than a byte relocation.
+**The correct order is the exact reverse of the intuitive one.** This is the seventh consecutive pass
+in which this toolchain destroys a provenance label without saying so, and the first in which the
+destruction is caused by the step that makes the file *deliverable*. **A conformance programme that
+audits tools one at a time will never find this: the unit is not the tool, it is the ORDER.**
+
+## Trend 637 — relative offsets are an accidental conformance feature, and "patch every offset box" is dangerous advice
+
+Of the four index boxes this pass put under test, **exactly one broke**. `sidx`, `saio` and `mfro`
+are immune **by construction** — their values are relative to a moving anchor, to the enclosing `moof`,
+or are a size rather than a position. Only `tfra` holds an absolute file offset, and it broke in every
+entry. **The eight-box adjustment set that c2pa-rs names is therefore a list to CLASSIFY, not a list to
+loop over**: applying the same delta to a relative box introduces the corruption it was meant to
+prevent. **The industry's shorthand — "fix up the offsets" — is wrong in a way that only shows up on
+the container that broadcast actually ships.**
+
+## Trend 638 — the oracle problem is now total: decoding is not evidence either
+
+Pass 153 retired `ffprobe` as an oracle. This pass retires **the decoded-frame hash** and **the seek
+test** — both bit-identical on a file whose random-access index is wrong in every entry, because
+ffmpeg's mov demuxer rebuilds its own index from `moof`/`trun` and never reads `tfra`. Bento4's
+`mp4info` also passes it and prints `fast start: yes`; `mp4dump` does not print the broken entries at
+default verbosity. **Five oracles, five passes, one corrupt asset.** The check that caught it is a
+three-token assertion comparing the index to reality. **Every general-purpose media QC tool available
+here answers a question adjacent to the one a provenance duty asks.**
+
+## Trend 639 — the duty is converging on a REPORT, and the only shipped implementation is copyleft
+
+California wants a byte by 2027-01-01. Japan wants an annual report from 2027-03-01. Brazil wants a
+two-hour response, now. Pass 153 recorded that no repository addressed a platform transparency
+obligation as a generated artefact; **that is refuted** — the European Commission's own DSA
+transparency database is a running Laravel application with submission, validation, retention policy,
+dashboard and researcher API, at **GPL-2.0**. **The gap was never conceptual. It is a licence.** And
+the region that built it is the region whose broadcasters are lobbying against the duty.
+
+## Trend 640 — "not installed" is not "not available", and it cost five passes
+
+`149-R1` recorded the packager binaries as absent five times, and each pass treated that as a
+measurement limit. The container has `cmake`, `make`, `gcc` and `g++`; Bento4 builds from a depth-1
+clone in one `make -j`. **A fresh container inherits no binaries but does inherit a toolchain**, and
+the distinction between *absent* and *unobtainable* is worth five passes of this KB's output.
+
+## Trend 641 — a 403 that is indistinguishable from a 404 is worse than no answer
+
+For sixteen passes this KB has recorded "`curl -sI` returns 403 for everything." Measured properly,
+with a positive and a negative control in the same batch, it returns **`200 Connection Established`
+then `403 Forbidden` — identically — for a repository that exists and one that does not.** The failure
+mode is not silence, it is **a uniform answer**, which will read as confirmation to any pass that
+checks only one URL. `git ls-remote` discriminates correctly. **And a plain `curl -sSL` GET against
+`raw.githubusercontent.com` works — 62,160 B this pass — which sixteen passes of recording the symptom
+never surfaced.**
+
+## Pass 154 scorecard
+
+Sealed in `compose/predictions_pass154.md` at commit `4c3514c`, before the first search.
+**6 HIT — 3 REFUTED — 3 PARTIAL.** For a **seventh consecutive pass the refuted line produces the
+headline**, and this pass refutes a prediction it had explicitly hoped to be wrong about.
+
+| id | claim | verdict |
+|---|---|---|
+| `154-P1` | nomination 1's label→faststart claim is wrong; the box is dropped, not relocated | **HIT** (nomination **REFUTED**, 4/4 profiles) |
+| `154-P1a` | the faststart output still decodes | **HIT** (hash == baseline, 4/4) |
+| `154-P1b` | the failure is silent — exit 0, no warning | **HIT** (4/4, empty stderr) |
+| `154-P1c` | the reverse order works, so the offset code is load-bearing | **HIT** (label + baseline hash + 1 offset patched) |
+| `154-P1d` | no flag combination both relocates `moov` and preserves the box | **HIT** (4 profiles) |
+| `154-P2` | a packager can be BUILT here, closing a 5-pass tool debt | **HIT** (Bento4, 100 % of targets) |
+| `154-P3` | the 2/8 propagator corrupts **≥ 2** of `sidx`/`tfra`/`mfro`/`saio` | 🔴 **REFUTED — exactly 1 of 4** |
+| `154-P3a` | `sidx` bites first and hardest | 🔴 **REFUTED — immune by construction** |
+| `154-P3b` | a fragmented MP4 has **no** `stco`, so the propagator is a silent no-op | 🟡 **PARTIAL** — `stco` is **present with `entry_count = 0`**; no-op confirmed, mechanism worse |
+| `154-P4` | Article 27-2 imposes the **annual report**, not labelling | 🟡 **PARTIAL — positive limb REFUTED.** Not labelling (correct); **not the report either** — that is Article 28(1)(v) |
+| `154-P5` | **no** permissive repo treats a transparency report as a generated artefact | 🔴 **REFUTED** — the Commission's own, at GPL-2.0 |
+| `154-P6` | ≥ 1 region returns no new in-force instrument, written down as a gap | **HIT** (Mexico — and the contradiction recorded) |
+| `154-P7` | this plane's `search/code` totals are dominated by non-media material | **HIT** (`"transparency report"` refused as a count) |
+| `154-P8` | this pass's own instruments break ≥ twice | **HIT — twice** (`154-D1`, `154-D2`) |
+
+**On `154-P3`/`P3a`:** both were wrong, and the generalisation that replaced them is worth more than
+either would have been — **absolute versus relative is the discriminant**, and it turns "patch all
+eight boxes" from best practice into a defect. **On `154-P4`:** the prediction was right about where
+the labelling duty is *not*, and wrong about where the report duty *is*; reading the article closed the
+question that four passes of structured metadata could not.
+
+**Instrument defects, recorded in the code that had them:** **`154-D1`** — `armc.CONTAINER_BOXES`
+omits `mfra`/`moof`/`traf`, so pass 153's walker **cannot see a fragmented file**; `tfra` and `mfro`
+were reported **absent** when they were merely **unreachable**, caught only by printing the
+before-state beside the after-state. **`154-D2`** — the first seek test wrote `-f image2` to a
+non-pattern filename, produced **no frame at all**, and returned exit 0 with matching hashes: a
+passing test that measured nothing, caught by checking the output's byte count. **Fifth consecutive
+pass in which this KB's own instruments broke in the hand.**
+
+## Nominations for pass 155 (media reads its own first)
+
+1. 🥇🥇🥇 **BUILD THE ARTICLE 28 REPORT GENERATOR, PERMISSIVELY LICENSED (from Trend 639 and Pattern
+   446).** This is the only item in this KB where the duty, the date (**2027-03-01**), the reference
+   design (the Commission's database) and the licence gap (**GPL-2.0**) are all simultaneously known.
+   **Prediction to seal: a minimal Article 28 seven-item report generator can be built and run against
+   synthetic operational data in a single pass, and no permissive repository anywhere implements the
+   seven-item schema.** Falsifier: one exists — in which case it is the most valuable row this KB could
+   add, for the second pass running. **This is also the first nomination in 43 passes that would pay
+   `G66-7` properly if it were ever run against a real platform's data.**
+2. 🥇🥇 **BUILD THE CLASSIFYING PROPAGATOR AND PROVE THE `tfra` CORRUPTION BITES (`154-G5`).** Pattern
+   445's classifier is specified and **not implemented**, and the corruption's *consequence* is reasoned
+   rather than demonstrated — no DASH client, CDN or byte-range serve was run. **Prediction to seal: a
+   byte-range fetch driven from `sidx`/`tfra` against the corrupted asset returns the wrong bytes, and
+   a classifying propagator that patches only the absolute boxes restores it, with `sidx`/`saio`/`mfro`
+   untouched.** Falsifier: the corruption is unobservable to any client, in which case `tfra` is
+   defensive and the 8-box set is over-specified. **Shaka Player or dash.js can be run headless here;
+   `playwright` and Chromium are installed.**
+3. 🥇 **COVER SOUTH KOREA, A GAP IN THIS KB RATHER THAN IN THE REGION (`154-G2`).** The AI Framework
+   Act has been in force since **2026-01-22** with extraterritorial reach over foreign providers, and
+   this KB has never covered it on any plane. **Prediction to seal: Korea's labelling duty specifies a
+   notice/label at the user-interface layer rather than an in-file metadata standard, placing it with
+   Japan rather than with California.** Falsifier: it names a metadata standard, which would make it the
+   second instrument on Earth after GB 45438 to do so. **Probe by promulgation identifier, not name
+   (`153-R1`), and expect `search/code` to be dominated by the acronym.**
+4. 🟡 **RESOLVE THE MEXICO CONTRADICTION (`153-G4`, now sharper).** Two 2026 secondary sources disagree
+   on whether Mexico enacted binding AI obligations in 2026 at all. **Prediction to seal: no binding
+   AI-specific obligation was enacted in Mexico in 2026, and the "landmark amendments" refer to
+   telecommunications or copyright reform rather than an AI statute.** Falsifier: an AI-specific
+   instrument with a publication date. Cheap, and it ends a question this KB has carried twice.
+5. **Carried, unresolved:** `154-G1` (**the 指針 under Article 27-2(2) is unpublished** — the document
+   that defines Japan's actual requirement), `154-G3` (**Vietnam never probed, 3rd pass**), `154-G4`
+   (`tdhd` untested, 2nd pass; `co64` absent from the corpus), `153-G2` (encypher-c2pa licence unread,
+   API refused), `151-G1` (**no agent decides, 7th pass**), `151-G4` (ten dangling `policy_packs`
+   names, unreported upstream), `142-G7` (**PL 2338/2023, 14 passes** — floor vote February 2027),
+   `141-G3` (**15 passes**), `131-G1`, **eur-lex (46th pass)**, and **`G66-7` at 43 passes.**
+6. 🔴 **DECLINED AND NOT RE-NOMINATED, a third pass.** `152-R0` stands: an unattended pass may BUILD a
+   contribution and may not PUBLISH one. `p151_diagnostic_1site.patch` remains **unsent**. This pass
+   additionally declines to open an issue against `contentauth/c2pa-rs` about classifying its eight-box
+   set, and declines to report the dangling `policy_packs` names, **despite now having the measurement
+   that would make both reports useful.** Left for a human.
+7. **Unusable-token list — this pass's additions first:** 🥇 **a decoded-frame hash as a conformance
+   oracle on a fragmented file** (`154-R1` — bit-identical across a broken index); 🥇 **an `ffmpeg -ss`
+   seek test as an index oracle** (`154-R2` — the demuxer rebuilds from `moof`/`trun` and never reads
+   `tfra`); 🥇 **"patch every offset box" as advice** (`154-R3` — three of seven are relative and
+   patching them creates the bug); 🥇 **an `stco` EXISTENCE check as a propagator gate** (`154-R4` —
+   fragmented files ship one with `entry_count = 0`, so the check passes and patches nothing); 🥇 **a
+   repository's licence FILE as identity when it has two** (`154-R5` — Bento4 ships two, neither at
+   root, differing by 2,943 B and by sha256, API field `null`); 🥇 **"the binary is absent" as "the
+   binary is unobtainable"** (`154-R6` — five passes, and `cmake` was installed throughout); 🥇 **a 403
+   as evidence of absence** (`154-R7` — identical output for a real and a non-existent repository,
+   measured with both controls); 🥇 **`"transparency report"` as a census key** (also an ESG genre
+   term); 🥇 **a statute ARTICLE number as a guide to which duty it contains** (`154-R8` — 27-2 holds
+   the duty, 28 holds the report, joined by one cross-reference); plus all carried: a rider word as a
+   rider screen (`152-R2`), this KB's own prior recommendation as a verified architecture (`152-R1`,
+   held a THIRD pass — **and this pass refuted its own nomination 1**), a project's own KDoc/comment as
+   evidence of its write semantics, a reference reader as a conformance oracle, `search/code` totals as
+   counts (`152-R3`, **honoured: 7,152 refused**), a statute's own website as a channel, a
+   specification's silence as its requirement (`151-R1`), a line number from a previous pass as a site
+   (`151-R3`), a format gate measured in one direction (`151-R4`), a registry's membership as an index
+   of what it is named after (`151-R6`), "not probed" and "probed and refused" as the same scorecard
+   entry (`151-R9`, **honoured: Vietnam and Mexico recorded distinctly**), a packager's default as an
+   industry default (`150-P1`), licence permissiveness as a proxy for conformance (`150-R2`), a census
+   scoped to "AI regulation" as coverage of a labelling duty (`150-R4`), a prior pass's "installed in
+   this environment" (`149-R1`, **now partly RETIRED by `154-R6`: absent ≠ unobtainable**), a census
+   excluding the reference implementation (`149-R4`), a licence byte count as an identity test
+   (`148-R3`), `gh api repos/.../git/trees` outside the attached set (`148-R4`, **reproduced a THIRD
+   time as `153-R3`**), `git ls-remote` as proof of a current owner/name (`147-R3`), a case-insensitive
+   substring grep for `c2pa`/`aigc` (`147-R4`, **honoured: every total path-classified first**), a
+   verbatim quotation without repository, commit and path (`147-R5`), `ffmpeg` anywhere in a provenance
+   pipeline without a post-step re-read (**now 10 of 10 profiles across two passes**), a matching LINE
+   as evidence of what code does (`Trend 560`), a two-valued PRESENT/ABSENT verdict, a secondary
+   roundup's stars or licence (**unusable a NINTH time: DeerFlow, ShortGPT, Hermes, Flowise and Dify
+   returned again and not one became a row**), `标识` alone, the first licence filename as identity
+   (`Pattern 414`, **extended by `154-R5`**), `content credentials` as a census query, `c2pa` sorted by
+   stars, `search/repositories` as an organisation census.
+

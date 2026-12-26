@@ -7873,3 +7873,60 @@ adds is that the gap is narrower and more specific than "no MAM does provenance"
 component is a **container-aware re-attachment step after every transform**, and the matrix above is
 the acceptance test for it. **A two-week assessment that fills this table against a client's real
 pipeline is sellable on 2027-01-01**, and Pattern 441 is that engagement.
+
+---
+
+## Pass 154 (2026-12-26) — the first platform on this plane that actually carries a regulatory duty, and it is not a MAM
+
+For nine consecutive passes this file has recorded that **no vertical platform carries the provenance
+duty**, and pass 153 narrowed the gap to a specific missing component: a container-aware
+re-attachment step after every transform. That gap stands for the *media* platforms. **What changed
+this pass is that a platform carrying a different limb of the same regulatory family turned out to
+exist, to be running in production, and to be readable.**
+
+### `digital-services-act/transparency-database` — the European Commission's Statement-of-Reasons platform
+
+| field | value |
+|---|---|
+| repo | [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) |
+| licence | 🔴 **GPL-2.0** |
+| stars / pushed | 55★ / **2026-12-09** |
+| stack | PHP / **Laravel** (blade views, queue workers, research API) |
+| what it is | The DSA transparency database: platforms submit statements of reasons; the system stores, validates, publishes and exposes them via a researcher API and a public dashboard |
+
+Path-classified rather than name-matched (`147-R4`): `resources/views/statement/create.blade.php`
+(submission), `resources/views/explore-data/toolbox.blade.php` and `.../dashboard.blade.php`
+(publication), `resources/markdown/api-documentation.md` and `.../research-api.md` (machine access),
+`.../data-retention-policy.md` and `.../onboarding-documentation.md` (governance). **This is an
+operating compliance platform, not a specification repository.**
+
+**Why it belongs in this file.** It is the **Odoo-equivalent for a platform transparency obligation**:
+a real, running, customisable system that an engagement can start from instead of greenfielding. Its
+shape — structured submission, validation, retention policy, public dashboard, researcher API — is
+exactly the shape of the duty Japan's amended Act imposes from **2027-03-01** and that **no vendor has
+built for**. The architecture question *"what does a platform transparency report look like as
+software?"* now has a published answer.
+
+**Why it cannot simply be adopted.** GPL-2.0. For a client that will not ship copyleft, it is a
+**reference design to read and reimplement**, not a dependency to fork into a product. That is a
+materially different engagement — and a more expensive one — and it should be priced that way from the
+first conversation rather than discovered in week three.
+
+### The provenance-carriage matrix: ninth pass with no platform, and one row of it now filled in
+
+The acceptance test published in pass 153 gains a measured row this pass, for the **fragmented /
+CMAF** container that broadcast delivery actually uses:
+
+| platform layer | writes label | survives transform | survives **packaging** | index stays valid |
+|---|---|---|---|---|
+| any MAM / vertical in this file | 🔴 none | 🔴 | 🔴 | 🔴 |
+| hand-built arm C1 (this KB) | ✅ | ✅ | ✅ progressive | 🔴 **`tfra` breaks on fragmented** |
+| hand-built C3 + `+faststart` | ✅ then 🔴 **destroyed** | — | — | — |
+| **`+faststart` then C1** | ✅ | ✅ | ✅ | ✅ progressive; **fragmented untested at CDN** |
+
+**The missing component is now named precisely enough to be a statement of work:** a packaging step
+that re-attaches the label *after* `moov` is relocated, **and** corrects the absolute-offset boxes
+(`tfra`, `iloc`, `stco`/`co64`) while leaving the relative ones (`sidx`, `saio`, `mfro`) untouched.
+**That is a fortnight of engineering against a named acceptance test, and no platform in this file
+does it.**
+

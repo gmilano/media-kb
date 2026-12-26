@@ -10,6 +10,90 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 154) — 🥇🥇🥇 **the infrastructure finding: the packager debt is paid by BUILDING the packager, and the tool that finally pays it is GPL — as is the one repository that refutes this pass's biggest prediction**
+
+Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
+
+### The five-pass tool debt, closed by compiling rather than by searching
+
+`149-R1` has recorded `MP4Box`, `mp4fragment`, `shaka-packager`, Bento4 and `gpac` as **absent** for
+five consecutive passes, and each pass treated that as a limit on what could be measured. **The
+limit was wrong.** `cmake`, `make`, `gcc` and `g++` are present in this container; Bento4 builds
+clean from a depth-1 clone in a single `make -j`. **`154-P2` HIT.** What the build produced:
+`mp4fragment`, `mp4dump`, `mp4info`, `mp4encrypt`, `mp4split`, `mp4mux`, `mp4tag` and ~30 more.
+
+**The method lesson is bigger than the tool:** *"the binary is not installed"* and *"the binary cannot
+be had"* are different claims, and this KB conflated them for five passes. **A fresh container
+inherits no binaries — but it does inherit a toolchain.**
+
+### 🥇 `150-G2` closed: Bento4 is **GPL-2.0 OR commercial**, and the licence was unreadable for a structural reason
+
+| where | bytes | sha256 (first 16) |
+|---|---|---|
+| repository root | **no licence file at all** | — |
+| `Documents/LICENSE.txt` | 18,693 | `7daae92c8628ada2` |
+| `.github/LICENSE` | 15,750 | `bd8956227af31f46` |
+
+**Two licence files, neither at the root, differing by 2,943 B and disagreeing in sha256.** The
+operative grant is in **359 source-file headers**: *"Unless you have obtained Bento4 under a
+difference license, this version of Bento4 is Bento4|GPL."* `Documents/LICENSE.txt` states the dual
+model explicitly — GPL for wholly-GPL-distributable applications, otherwise a commercial licence from
+Axiomatic Systems. GitHub's licence field for the repository is **`null`** (2,541★, pushed
+2026-12-22, 326 `.h`/`.cpp` files).
+
+**This reinforces `Pattern 414` and extends it:** the first licence filename is not identity, *and a
+repository can ship more than one licence file that do not agree*. **A census keyed on root licence
+files scores Bento4 as unlicensed; the API scores it `null`; the source tree says GPL-2.0-or-commercial.
+Only the third is true.** Commercial consequence: **instrument, not dependency.**
+
+### 🥇🥇🥇 `154-P5` REFUTED — the platform-transparency-report artefact exists, it is the European Commission's own, and it is GPL-2.0
+
+This pass sealed *"no permissive repository addresses a platform transparency-report obligation as a
+generated artefact; the gap is total"* and noted that a refutation would be the most valuable row this
+KB could add. **It is refuted.**
+
+[`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database)
+— **GPL-2.0, 55★, PHP/Laravel, pushed 2026-12-09.** Path-classified (`147-R4`), it is a running
+application, not a document dump: `resources/views/statement/create.blade.php`,
+`resources/views/explore-data/toolbox.blade.php`, `resources/views/dashboard.blade.php`,
+`resources/markdown/api-documentation.md`, `resources/markdown/research-api.md`,
+`resources/markdown/data-retention-policy.md`, `resources/markdown/onboarding-documentation.md`. This
+is the DSA Statement-of-Reasons pipeline: platforms submit, the system generates the public database
+and its research API.
+
+**The refutation lands with a sting: it is GPL-2.0.** So this pass's two most important discoveries —
+the instrument that paid the tool debt and the artefact that closed the report gap — are **both
+copyleft**. **For the third Q1-2027 duty (Japan's annual report) the reference design now exists and
+is readable; what does not exist is a permissive one.** That is a narrower, truer gap than "total",
+and it is a build opportunity rather than a research one.
+
+### The statute channel: the only MIT repository in the legal-source set is the 2★ one that answered the question
+
+| repo | licence | ★ | pushed | what it carries |
+|---|---|---|---|---|
+| [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** | 2 | 2026-12-15 | Statute diffs **keyed by commencement date** — `413AC0000000137_2027-02-28_2027-03-01.json` |
+| [39la/gitlaw-jp](https://github.com/39la/gitlaw-jp) | **null** | 104 | 2026-11-13 | `laws/413/413AC0000000137/current.json` |
+| [team-mirai/jp-law-lean](https://github.com/team-mirai/jp-law-lean) | AGPL-3.0 | 3 | 2026-12-10 | `data/full/laws/413AC0000000137.json` |
+| `Kohei-Wada/houritsu`, `MT472562/japanese-laws`, `ledmonster/japanese-law` | — | — | — | Markdown/RST dumps of the same law |
+
+**`wharfe/lex-diff` is the find, and it was 7th in the result list.** It is the only one that stores
+law revisions *as a diff between two commencement dates*, which is precisely the question a compliance
+engagement asks. **62,160 bytes fetched successfully over plain `curl -sSL` from
+`raw.githubusercontent.com`** — so the channel that is dead for `curl -sI` is alive for a raw GET, a
+distinction this KB had not drawn in sixteen passes of recording the 403.
+
+**Reproducing pass 147's law for a third time: the most useful repository on the plane had 2 stars.**
+A census ranked by popularity would have returned the 104★ one, whose licence field is `null`.
+
+### 🔴 Unusable as a count, and refused as such
+
+`"transparency report" generator` = **7,152** and `"transparency report" "DSA" filename:*.py` = **0**.
+Per `152-R3` the 7,152 is **refused as a count** — it was not path-classified, and "transparency
+report" is a corporate-reporting term long before it is a platform-regulation one. The probe that
+*did* resolve was `"dsa transparency database"` = 504, and it resolved because it names an
+**instrument** rather than a genre. **`154-P7` HIT.** New unusable tokens: **`"transparency report"`
+as a census key**, and **`search/code` totals for any phrase that is also an ESG genre**.
+
 ## 2026-12-26 (pass 153) — 🥇🥇🥇 **the infrastructure finding: this KB's own recommended architecture is built, and it produces a file that is structurally perfect and does not decode**
 
 **Pass 152 recommended arm C. Pass 153 built it. It breaks the video.** Measured in

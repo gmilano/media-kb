@@ -9,6 +9,99 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 154) — 🥇🥇🥇 **the architecture this KB nominated for itself is BACKWARDS, and the correct order is the exact reverse: `+faststart` after the label destroys it in 4 of 4 profiles at exit 0, `+faststart` before the label preserves it and decodes**
+
+**Scored against what was built and run, not against what was read about.** Nomination 1 for this pass
+proposed writing the label into a tail-`moov` file and running `+faststart` last, on the reasoning that
+the tool already relocates `moov` and rewrites offsets, so it would carry the label for free and make
+two passes of hand-written offset arithmetic unnecessary. **It does not.** `+faststart` is not a byte
+relocation — it is a second pass of the **muxer**, which rebuilds `moov` from the demuxer's parsed
+structures, and an unknown `uuid` box under `moov/udta` is not a structure the mov muxer carries.
+
+| sequence | label survives | decodes | hash == baseline | ffmpeg exit | stderr warning |
+|---|---|---|---|---|---|
+| C3: label into tail-`moov`, stop there | ✅ | ✅ | ✅ | — | — |
+| label → `-c copy -movflags +faststart` | 🔴 **destroyed** | ✅ | ✅ | **0** | **none** |
+| label → `-map 0 -c copy +faststart` | 🔴 **destroyed** | ✅ | ✅ | **0** | **none** |
+| label → `+faststart+use_metadata_tags` | 🔴 **destroyed** | ✅ | ✅ | **0** | **none** |
+| label → `-map_metadata 0 +faststart` | 🔴 **destroyed** | ✅ | ✅ | **0** | **none** |
+| **`+faststart` → label (C1)** | ✅ | ✅ | ✅ | — | — |
+
+**`154-P1d` HIT:** no flag combination tried both relocates `moov` and preserves the box. **The
+offset arithmetic pass 153 wrote is load-bearing after all** — `154-P1c` HIT, and the production
+recipe inverts to: **faststart first, label second, with explicit chunk-offset fixup** (1 offset
+patched, measured).
+
+### 🥇🥇 The packager debt is paid by BUILDING one, and the adversarial corpus breaks only ONE of four boxes — for a principled reason
+
+`149-R1` has recorded `MP4Box`, `mp4fragment`, `shaka-packager`, Bento4 and `gpac` as absent for five
+consecutive passes. **`cmake`, `make`, `gcc` and `g++` are present**, so this pass stopped reporting
+the absence and built Bento4 from source (`154-P2` HIT — 100 % of targets, `mp4fragment`, `mp4dump`,
+`mp4info`, `mp4encrypt`). Corpus: a 4-fragment indexed MP4 plus a CENC-encrypted variant, which is how
+`saio`/`saiz` were obtained at all.
+
+| box | what it actually holds | after a 155 B label grows `moov` |
+|---|---|---|
+| `tfra` | **ABSOLUTE** file offset per `moof` | 🔴 **all 4 entries drift exactly −155 B** |
+| `sidx` | `first_offset` **relative to the end of the `sidx` box** | ✅ **immune** — anchor moves with the box |
+| `saio` | v0/flags0 offsets **relative to the enclosing `moof`** | ✅ **immune** — 292 before, 292 after |
+| `mfro` | the **size** of the `mfra` box | ✅ **immune** — `mfra` size unchanged |
+| `stco` | ABSOLUTE — but **`entry_count == 0`** here | 🟡 patches 0 entries, **reports success** |
+
+**`154-P3` REFUTED as stated** (predicted ≥ 2 of 4 corrupted; measured **exactly 1 of 4**) and
+**`154-P3a` REFUTED** — `sidx` was predicted to bite first and hardest; it is immune by construction.
+**The generalisation is worth more than the prediction was:** the boxes that survive are the ones
+holding *relative* offsets, and the one that breaks is the only one holding an *absolute* file offset.
+**"Patch all eight offset boxes" is the wrong instruction — patching a relative box would introduce
+the error it was meant to prevent.**
+
+**`154-P3b` PARTIAL, and the real mechanism is worse than predicted.** A fragmented MP4 was predicted
+to have *no* `stco`. It has one, with **`entry_count = 0`** — so a propagator that gates on "does an
+`stco` exist" finds one, patches nothing, and returns success. **An existence check passes.**
+
+### 🔴 Five oracles pass a file whose random-access index is wrong in every entry
+
+Decoded frame hash **bit-identical** to baseline; `ffmpeg -ss 3` seek frame **bit-identical**
+(12,744 B, same sha256 — ffmpeg's mov demuxer rebuilds its index from `moof`/`trun` and never reads
+`tfra`); `ffprobe` exit 0 with the correct duration; **Bento4's own `mp4info` reports the file clean
+and prints `fast start: yes`**; `mp4dump` does not print `tfra` entries at default verbosity. The
+first stale entry now points **into the provenance label itself**; the other three point into raw
+`mdat` payload. **Added to the unusable-oracle list: a decoded-frame hash, and a seek test, on a
+fragmented file.**
+
+### 🥇 `150-G2` closed after four passes: Bento4's licence is GPL, and the reason it was unreadable is structural
+
+Read from the source tree, not from a badge or an API. **`GPL-2.0-or-later` OR a commercial licence
+from Axiomatic Systems** — stated in **359 source-file headers** (`"Unless you have obtained Bento4
+under a difference license, this version of Bento4 is Bento4|GPL"`). There is **no licence file at the
+repository root**; the two that exist sit at `Documents/LICENSE.txt` (18,693 B) and `.github/LICENSE`
+(15,750 B), and they are **not identical** — different by 2,943 B and different sha256. GitHub's own
+licence field for the repository is **`null`** (2,541★, pushed 2026-12-22). **Commercial consequence:
+Bento4 is an instrument for measuring, not a dependency Globant can ship.**
+
+### Verified rows added this pass
+
+| repo | licence | ★ | pushed | why it is here |
+|---|---|---|---|---|
+| [google/credentio](https://github.com/google/credentio) | Apache-2.0 | 3 | 2026-12-21 | Google's C++ C2PA validation/generation library, aimed at the cost of validating provenance in multi-GB video |
+| [ghchinoy/credentio-contributions](https://github.com/ghchinoy/credentio-contributions) | Apache-2.0 | 2 | 2026-12-11 | Language bindings for Credentio |
+| [vbel254/credentio-local-checker](https://github.com/vbel254/credentio-local-checker) | MIT | 1 | 2026-08-16 | Local-only C2PA validation UI |
+| [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | Apache-2.0 | 114 | 2026-12-22 | Python binding for c2pa-rs |
+| [contentauth/c2pa-js](https://github.com/contentauth/c2pa-js) | MIT | 48 | 2026-12-23 | Browser-side C2PA reading |
+| [wharfe/lex-diff](https://github.com/wharfe/lex-diff) | **MIT** | 2 | 2026-12-15 | **The repo that closed `153-G3`** — statute diffs keyed by commencement date |
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | GPL-2.0 | 55 | 2026-12-09 | **Refutes `154-P5`** — a platform transparency obligation as a running artefact |
+| [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | **GPL-2.0 OR commercial** | 2,541 | 2026-12-22 | This pass's instrument; licence read from source (`150-G2`) |
+| [f/sign-ai-media](https://github.com/f/sign-ai-media) | GPL-3.0 | 13 | 2026-08-10 | Signed C2PA manifests for generated images/video — **not permissive** |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | NOASSERTION (dual MIT/Apache-2.0 per tree) | 470 | 2026-12-24 | The reference implementation; the 8-box adjustment set this pass tested against |
+
+**Existence verified by `git ls-remote`** for every row. **`curl -sI` is unusable for a SIXTEENTH
+pass, and this pass states the mechanism rather than the symptom:** it returns
+`HTTP/1.1 200 Connection Established` followed by `HTTP/1.1 403 Forbidden` **identically** for
+`google/credentio` (real) and `google/this-repo-does-not-exist-154x` (absent). Positive and negative
+control in the same batch. **It does not fail to answer — it gives the SAME answer either way**, which
+is worse, because a pass reading only the 403 would record a live repository as gone. `git ls-remote`
+discriminates correctly (OK / FAIL).
+
 ## 2026-12-26 (pass 153) — 🥇🥇🥇 **the permissive in-place ISOBMFF writer this KB declared absent has been inside its own catalogued repository for four passes, and it handles EIGHT offset boxes where this pass handled two**
 
 **`153-P9` REFUTED, and the refutation is the headline.** Pass 152 scored four architectures against

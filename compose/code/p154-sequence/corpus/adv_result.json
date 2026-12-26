@@ -1,0 +1,96 @@
+{
+ "before": {
+  "tag": "as mp4fragment wrote it",
+  "size": 27757,
+  "tiling_errors": [],
+  "label_present": false,
+  "stco_boxes": 1,
+  "stco_entries": 0,
+  "moof": [
+   813,
+   7910,
+   14551,
+   21231
+  ],
+  "tfra": [
+   813,
+   7910,
+   14551,
+   21231
+  ],
+  "tfra_matches_moof": true,
+  "tfra_drift": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sidx": [
+   {
+    "sidx_off": 733,
+    "first_offset": 0,
+    "anchor": 813,
+    "anchor_is_moof": true
+   }
+  ],
+  "mfro": {
+   "mfro_size_field": 92,
+   "actual_mfra_size": 92,
+   "ok": true
+  },
+  "decoded": {
+   "exit": 0,
+   "bytes": 13824000,
+   "sha256": "a2cb05c3d74eb5d0",
+   "stderr": ""
+  }
+ },
+ "after": {
+  "tag": "after pass 153 2/8 propagator",
+  "size": 27912,
+  "tiling_errors": [],
+  "label_present": true,
+  "stco_boxes": 1,
+  "stco_entries": 0,
+  "moof": [
+   968,
+   8065,
+   14706,
+   21386
+  ],
+  "tfra": [
+   813,
+   7910,
+   14551,
+   21231
+  ],
+  "tfra_matches_moof": false,
+  "tfra_drift": [
+   -155,
+   -155,
+   -155,
+   -155
+  ],
+  "sidx": [
+   {
+    "sidx_off": 888,
+    "first_offset": 0,
+    "anchor": 968,
+    "anchor_is_moof": true
+   }
+  ],
+  "mfro": {
+   "mfro_size_field": 92,
+   "actual_mfra_size": 92,
+   "ok": true
+  },
+  "decoded": {
+   "exit": 0,
+   "bytes": 13824000,
+   "sha256": "a2cb05c3d74eb5d0",
+   "stderr": ""
+  },
+  "ancestors": 1,
+  "chunk_offsets_patched": 0
+ }
+}

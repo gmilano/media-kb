@@ -14415,3 +14415,72 @@ one of them first; this pass does not claim it.
 * `curl -sI` remains unusable as a verifier — **403 for everything, fifteenth consecutive pass**.
   URL verification this pass is by successful `search/code` resolution of `repo:<owner>/<name>`
   qualifiers, which is a weaker claim than reachability and is stated as such.
+
+---
+
+## Pass 154 (2026-12-26) — the container layer, measured with a packager this pass BUILT
+
+The foundational question on this plane is no longer *which library signs* but **which byte moves when
+a label is added, and which index is left pointing at the old one.** This pass could finally ask it
+properly, because the packager debt (`149-R1`, five passes) was paid by compiling rather than by
+searching.
+
+### The offset boxes, and the rule that replaces "patch all eight"
+
+Measured on a 4-fragment indexed MP4 and a CENC-encrypted variant, both produced locally by Bento4,
+with a 155-byte Annex E label inserted into `moov/udta`:
+
+| box | semantics | verdict | measured |
+|---|---|---|---|
+| `tfra` | **absolute** file offset per `moof` | 🔴 **breaks** | 4/4 entries drift **−155 B**; stale entries land in the label and in raw `mdat` |
+| `sidx` | `first_offset` **relative to the end of the `sidx` box** | ✅ immune | anchor resolved to a real `moof` before **and** after |
+| `saio` | v0/flags0: **relative to the enclosing `moof`** | ✅ immune | `[292]` before, `[292]` after, ×4 fragments |
+| `mfro` | the **size** of `mfra` | ✅ immune | `mfra_size = 92` == actual `mfra` size, both states |
+| `stco` | **absolute** — but empty in a fragmented file | 🟡 no-op | 1 box, **`entry_count = 0`**; propagator patches 0 and **returns success** |
+| `co64` | absolute, 64-bit | — | not present in this corpus |
+| `iloc` | absolute (HEIF/AVIF item locations) | — | demonstrated on AVIF in pass 153 |
+| `tdhd` | — | — | **still untested**, 2nd pass |
+
+**The foundational rule: correct the boxes that hold ABSOLUTE offsets and leave the RELATIVE ones
+alone.** Patching a relative box by the same delta would *introduce* the corruption it was meant to
+prevent. c2pa-rs's eight-box set is therefore not a flat list to loop over — it is a list that must be
+**classified before it is applied**, and a reimplementation that treats it as a flat list is wrong in a
+way that no test in this corpus would catch.
+
+### 🔴 Five foundational oracles pass a file whose index is wrong in every entry
+
+| oracle | verdict on the corrupted file |
+|---|---|
+| decoded-frame sha256 | **bit-identical to baseline** — ffmpeg rebuilds its index from `moof`/`trun` and never reads `tfra` |
+| `ffmpeg -ss 3` seek frame | **bit-identical** (12,744 B, same sha256) |
+| `ffprobe` exit + duration | exit **0**, duration correct |
+| Bento4 `mp4info` | reports clean, prints **`fast start: yes`** |
+| Bento4 `mp4dump` | does not print `tfra` entries at default verbosity |
+| box tiling | **0 errors** |
+
+**A decoded-frame hash and a seek test are added to the unusable-oracle list for fragmented files.**
+Pass 153 established that `ffprobe` is not an oracle; this pass establishes that *decoding is not one
+either* — the index a decoder rebuilds for itself is not the index a DASH client fetches byte ranges
+from. **What would notice has not been run here, and that is stated as a gap, not papered over:** no
+real DASH client or CDN byte-range serve was exercised against the corrupted asset.
+
+### Licence facts established by reading trees, not badges
+
+* **Bento4 = GPL-2.0-or-later OR commercial.** No root licence file; `Documents/LICENSE.txt`
+  (18,693 B) and `.github/LICENSE` (15,750 B) **differ by 2,943 B and by sha256**; 359 source headers
+  carry the grant. API licence field: **`null`**. `150-G2` **CLOSED** after four passes.
+* **`digital-services-act/transparency-database` = GPL-2.0** (55★) — usable as a reference design,
+  **not** as a dependency.
+* **`f/sign-ai-media` = GPL-3.0** (13★), not the permissive library a roundup's framing implied.
+* **`wharfe/lex-diff` = MIT** (2★) — the only permissive repository in this pass's legal-source set.
+
+### Method note that changes what "absent" means
+
+`curl -sI` is unusable for a **sixteenth** pass, and this pass measured *why* rather than restating the
+symptom: it returns `HTTP/1.1 200 Connection Established` then `HTTP/1.1 403 Forbidden` **identically**
+for a repository that exists and one that does not (positive and negative control, same batch).
+**It gives the same answer either way** — so a pass that reads only the 403 will record a live
+repository as gone. `git ls-remote` discriminates. **A plain `curl -sSL` GET against
+`raw.githubusercontent.com` works** — 62,160 B fetched this pass — a distinction sixteen passes of
+recording "403 for everything" had never drawn.
+

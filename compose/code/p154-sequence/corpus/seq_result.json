@@ -1,0 +1,181 @@
+{
+ "0_base": {
+  "tag": "base, as ffmpeg wrote it (tail-moov)",
+  "size": 11509,
+  "boxes": [
+   "ftyp",
+   "free",
+   "mdat",
+   "moov"
+  ],
+  "label_present": false,
+  "label_bytes": 0,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  }
+ },
+ "1_c3": {
+  "tag": "C3: label into tail-moov",
+  "size": 11656,
+  "boxes": [
+   "ftyp",
+   "free",
+   "mdat",
+   "moov"
+  ],
+  "label_present": true,
+  "label_bytes": 123,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "size_fields": 2,
+  "chunk_offsets_patched": 0
+ },
+ "2_p1_copy_faststart": {
+  "tag": "154-P1 profile p1_copy_faststart",
+  "size": 11509,
+  "boxes": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "label_present": false,
+  "label_bytes": 0,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "ffmpeg_exit": 0,
+  "stderr_warns": false,
+  "stderr_len": 3299,
+  "stderr_tail": " \r[mp4 @ 0x5569b360d940] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0x5569b3591b00] video:10kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 12.020635%\nsize=      11kB time=00:00:01.80 bitrate=  51.2kbits/s speed=1.32e+03x    \n"
+ },
+ "2_p1_copy_faststart_map": {
+  "tag": "154-P1 profile p1_copy_faststart_map",
+  "size": 11509,
+  "boxes": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "label_present": false,
+  "label_bytes": 0,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "ffmpeg_exit": 0,
+  "stderr_warns": false,
+  "stderr_len": 3303,
+  "stderr_tail": " \r[mp4 @ 0x5609737f8980] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0x56097377cb40] video:10kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 12.020635%\nsize=      11kB time=00:00:01.80 bitrate=  51.2kbits/s speed=1.41e+03x    \n"
+ },
+ "2_p1_faststart_keepudta": {
+  "tag": "154-P1 profile p1_faststart_keepudta",
+  "size": 11700,
+  "boxes": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "label_present": false,
+  "label_bytes": 0,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "ffmpeg_exit": 0,
+  "stderr_warns": false,
+  "stderr_len": 3303,
+  "stderr_tail": " \r[mp4 @ 0x55d748346980] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0x55d7482cab40] video:10kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 13.879696%\nsize=      11kB time=00:00:01.80 bitrate=  52.0kbits/s speed=1.33e+03x    \n"
+ },
+ "2_p1_faststart_mapmeta": {
+  "tag": "154-P1 profile p1_faststart_mapmeta",
+  "size": 11509,
+  "boxes": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "label_present": false,
+  "label_bytes": 0,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "ffmpeg_exit": 0,
+  "stderr_warns": false,
+  "stderr_len": 3302,
+  "stderr_tail": " \r[mp4 @ 0x55d81d72b9c0] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0x55d81d6afb80] video:10kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 12.020635%\nsize=      11kB time=00:00:01.80 bitrate=  51.2kbits/s speed=1.38e+03x    \n"
+ },
+ "3_fs_first": {
+  "tag": "+faststart on unlabelled base",
+  "size": 11509,
+  "boxes": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "label_present": false,
+  "label_bytes": 0,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "ffmpeg_exit": 0
+ },
+ "4_p1c": {
+  "tag": "154-P1c: +faststart THEN label",
+  "size": 11656,
+  "boxes": [
+   "ftyp",
+   "moov",
+   "free",
+   "mdat"
+  ],
+  "label_present": true,
+  "label_bytes": 123,
+  "tiling_errors": [],
+  "decoded": {
+   "exit": 0,
+   "bytes": 6912000,
+   "sha256": "01fcb17798804c7b",
+   "stderr": ""
+  },
+  "size_fields": 2,
+  "chunk_offsets_patched": 1
+ },
+ "_baseline_hash": {
+  "exit": 0,
+  "bytes": 6912000,
+  "sha256": "01fcb17798804c7b",
+  "stderr": ""
+ }
+}

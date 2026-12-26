@@ -22187,3 +22187,141 @@ passes on end.
 publication identifier the official gazette assigns, in the language and script it assigns it in, and
 search that instead of the popular name. **eur-lex, unresolved for 45 passes, has exactly such an
 identifier (CELEX), and this KB has never tried it as a `search/code` key.**
+
+## Pattern 444 — The conformant delivery sequence, corrected (replaces Pattern 440's ordering for streaming output)
+
+**Problem.** A client must ship a provenance-labelled MP4 that plays from a CDN. The label must
+survive, the file must be front-`moov` (faststart), and the asset must decode.
+
+**What NOT to do, measured this pass.** Write the label, then run faststart:
+
+```bash
+# WRONG — destroys the label in 4 of 4 profiles, exit 0, no warning
+python3 -I armc.py --label asset.mp4 labelled.mp4
+ffmpeg -i labelled.mp4 -c copy -movflags +faststart out.mp4   # label is GONE
+```
+
+`+faststart` is a second pass of the **muxer**: it rebuilds `moov` from the demuxer's parsed
+structures, and an unknown `uuid` box under `moov/udta` is not a structure the mov muxer carries.
+Verified across `-c copy`, `-map 0 -c copy`, `+faststart+use_metadata_tags` and
+`-map_metadata 0` — **four for four, silent each time.**
+
+**The recipe.** Invert the order and do the arithmetic yourself:
+
+```bash
+# 1. Relocate moov FIRST and let ffmpeg fix its own offsets
+ffmpeg -i asset.mp4 -c copy -movflags +faststart faststart.mp4
+
+# 2. Insert the label and correct the ABSOLUTE-offset boxes
+python3 -I - <<'PY'
+import armc, strict
+buf = open('faststart.mp4','rb').read()
+text = armc.annex_e_label(gen_id='client-studio-001', label='1')
+out, n_size, detail = armc.iso_insert_label(buf, text)   # patches stco/co64 by the delta
+open('final.mp4','wb').write(out)
+assert armc.iso_read_label(out) is not None
+assert strict.tiling_errors(out) == []
+PY
+
+# 3. Verify against the ORIGINAL decode, not against ffprobe
+```
+
+**Repos.** `contentauth/c2pa-rs` (dual MIT OR Apache-2.0, 470★) for real signing;
+`contentauth/c2pa-python` (Apache-2.0, 114★) to drive it from Python; `google/credentio`
+(**Apache-2.0**, 3★) where validation cost over multi-GB video is the constraint;
+`contentauth/c2pa-js` (MIT, 48★) for the user-inspection surface AB 853 requires. **`ffmpeg` only for
+step 1, and never after step 2.**
+
+**Measured outcome.** Label present, 0 tiling errors, decoded-frame sha256 identical to baseline,
+1 chunk offset corrected. **This is the architecture to quote for California AB 853 (2027-01-01).**
+
+## Pattern 445 — The fragmented/CMAF propagator: classify the offset boxes before you patch them
+
+**Problem.** The asset is fragmented (DASH/HLS/CMAF). Pattern 444 is necessary but **not sufficient**:
+growing `moov` moves every `moof` in the file, and some indexes record where they used to be.
+
+**The classification, measured on a Bento4-generated corpus:**
+
+| patch it | leave it alone |
+|---|---|
+| `tfra` — absolute file offset per `moof` | `sidx` — `first_offset` is relative to the **end of the sidx box** |
+| `stco` / `co64` — absolute chunk offsets | `saio` (v0/flags0) — relative to the enclosing `moof` |
+| `iloc` — absolute item locations (HEIF/AVIF) | `mfro` — records the **size** of `mfra`, not a position |
+
+```python
+# The guard that pass 153's propagator lacked
+ABSOLUTE = {b'tfra', b'stco', b'co64', b'iloc'}      # correct these by +delta
+RELATIVE = {b'sidx', b'saio', b'mfro'}               # touching these CREATES the bug
+
+def needs_fixup(box_type, buf, payload_off):
+    if box_type in RELATIVE:
+        return False
+    if box_type == b'stco':
+        # 154: a fragmented file ships stco with entry_count == 0.
+        # An existence check PASSES and patches nothing.  Count the entries.
+        import struct
+        return struct.unpack('>I', buf[payload_off+4:payload_off+8])[0] > 0
+    return box_type in ABSOLUTE
+```
+
+**Why "patch all eight boxes" is wrong.** c2pa-rs's `adjust_known_offsets` names eight boxes, and a
+reimplementation that loops over them applying the same delta **introduces** corruption in the three
+relative ones. The eight-box list must be **classified before it is applied**.
+
+**Build the corpus to test it** (the packager is not installed anywhere; build it):
+
+```bash
+git clone --depth 1 https://github.com/axiomatic-systems/Bento4 && cd Bento4
+mkdir cmakebuild && cd cmakebuild && cmake -DCMAKE_BUILD_TYPE=Release .. && make -j"$(nproc)"
+mp4fragment --fragment-duration 1000 --index base.mp4 frag.mp4          # sidx + tfra + mfro
+mp4encrypt --method MPEG-CENC --key 1:<key>:random frag.mp4 frag_enc.mp4 # saio + saiz
+```
+
+🔴 **Bento4 is GPL-2.0-or-commercial.** Use it to **generate test corpora and audit**; do not link it
+into a client deliverable.
+
+**Acceptance test — and do not use the obvious ones.** On this plane, a decoded-frame hash, an
+`ffmpeg -ss` seek, `ffprobe` exit status, Bento4's `mp4info` and box tiling **all pass a file whose
+`tfra` is wrong in every entry.** The test that works:
+
+```python
+assert tfra_entries(buf) == moof_offsets(buf)   # the only check that caught it
+```
+
+## Pattern 446 — The Article 28 report generator (Japan, operative 2027-03-01)
+
+**Problem.** A platform designated as a 大規模特定電気通信役務提供者 must publish, **once a year**, the
+implementation status of a seven-item list — item 5 of which, from 2027-03-01, is the election-integrity
+measures newly required by Article 27-2(1).
+
+**What the deliverable actually is.** Not a labelling feature. **Article 28's seven-item annual
+report**, with a new fifth item. Building "an election-measures report" builds the wrong artefact;
+Article 27-2 creates the duty and Article 28 publishes it, joined by one cross-reference (前条第一項).
+
+**Start from the reference design, do not adopt it.**
+[`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database)
+(**GPL-2.0**, 55★, Laravel) is the European Commission's Statement-of-Reasons platform and the only
+published answer to *"what does a platform transparency report look like as software?"* — structured
+submission, validation, retention policy, public dashboard, researcher API. **GPL-2.0 means read and
+reimplement, not fork**, and that distinction belongs in the first scoping conversation, not week three.
+
+**Wire-up.**
+
+1. **Source the obligation text** with [`wharfe/lex-diff`](https://github.com/wharfe/lex-diff) (**MIT**,
+   2★) — it stores law revisions as a **diff between two commencement dates**, which is exactly the
+   query a compliance build makes. Key it on the **promulgation number** (`413AC0000000137`,
+   `508AC1000000058`), never the statute's name (`153-R1`).
+2. **Model the seven items of Article 28(1)** as the report schema; attach item 5 to the Article 27-2(1)
+   measures. Keep the cross-reference explicit in the schema so a future amendment to 27-2 does not
+   silently change the report.
+3. **Leave the "necessary measures" definition pluggable.** Article 27-2(2) obliges the Minister to
+   issue **guidelines (指針)**; they are **not yet published**. A schema that hard-codes today's guess
+   at what the measures are will be wrong on publication day.
+4. **Generate, don't curate:** the artefact is annual and auditable, so it should be produced from
+   operational data by a scheduled job, with the retention policy and researcher-access surface the
+   Commission's design already specifies.
+
+**Commercial note.** This is the only item in this KB where the duty, the date, the reference design
+**and** the licence gap are simultaneously known. **The permissive implementation does not exist** —
+and that is the build, not the research.
+

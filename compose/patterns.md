@@ -23889,3 +23889,111 @@ unlawful — same languages, same repos, same client.**
 authority to *"Autorizar el doblaje en los términos y casos previstos por esta Ley, su Reglamento y la
 normativa aplicable"*. **A state authorisation route exists and its conditions are unread**, so the
 `STOP` above is the conservative branch, not a proven dead end.
+
+## Pattern 490 (2026-12-26) — **the Mexican dubbing FILING: the authorisation route Article 29 defers to, read out of the reglamento that survived its own parent law**
+
+**Replaces the `STOP` branch of `Pattern 489`, which was conservative guesswork.** `167-G2` asked what
+the Reglamento requires; the answer is that the reglamento for the 2026 statute **does not exist yet**
+(180 días hábiles from 2026-05-23, expiring no earlier than **2027-01-29**), and the **2001 Reglamento
+de la Ley Federal de Cinematografía** — 72 articles — **remains applicable** under the LFCA's
+transitory *quinto* clause *"en todo lo que no se oponga a la presente Ley"*. Its dubbing provisions
+are a **declaration and a registry entry**, not a performer assessment.
+
+**What to build, concretely**
+
+| step | artefact | the clause it answers | repo / tool |
+|---|---|---|---|
+| 1 | **Asset record** with `dub_intent: true\|false` per release territory | *"m) La pretensión que se tenga de **doblar al español** las películas…"* — the intention is a **declared field in the application** | the per-asset record of `Pattern 487`; store beside the OTIO timeline ([AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO), Apache-2.0, 11,357 B) |
+| 2 | **Copy register**: count of copies `versión original` vs `dobladas al español` | *"El número de copias en su versión original o **dobladas al español**, en los casos en que la Ley lo permita"* | emit from the packaging step; one row per rendition |
+| 3 | **Certificate indication** `subtitulada \| doblada \| ambas` | *"La indicación, en su caso, de estar **subtitulada o doblada al español**"* | a single enumerated field on the delivery manifest |
+| 4 | **Performer record** proving any dub was human | LFCA Art. 29 — *persona trabajadora artista intérprete o ejecutante*, in **cualquiera de las lenguas nacionales** (Spanish **and** the 68 indigenous languages) | `Pattern 487`'s performer record, unchanged |
+| 5 | **Contract register** flagging AI uses as separately agreed | the **2026-05-14** LFDA/LFT amendments remove AI uses from the rights an audiovisual production contract grants automatically | a signature-time gate, **not** a delivery-time gate |
+| 6 | **Subtitling pipeline** (the lawful limb) | Art. 29 reaches **`doblaje` only**; the incentive article treats *"copiado, **subtitulaje** o doblaje"* as separate acts | [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) (MPL-2.0, 16,725 B) for authoring/QC + [m-bain/whisperX](https://github.com/m-bain/whisperX) (BSD-2-Clause, 1,297 B) for word-level timing |
+
+**Wiring.** whisperX produces word-level timings → Tero Subtitler is the human authoring and QC surface
+(MPL-2.0 is **file-level** copyleft: modified Tero files stay MPL, your surrounding product does not) →
+the OTIO timeline carries the asset record → steps 1-3 render as a **filing packet** rather than a
+label. **Step 5 fires at contract signature and blocks the engagement, not the delivery.**
+
+🔴 **The open limb, stated because it is a real ambiguity and not a caveat.** The reglamento's dubbing
+clause cross-references *"los artículos 8 y 25 de la Ley"* — articles of the **abrogated 1992**
+statute. **A continuation clause preserves text, not cross-references.** File against the *form*; seek
+written confirmation on the *article numbers*; and re-scope after the new Reglamento publishes or the
+mandate lapses (`168-G2`).
+
+---
+
+## Pattern 491 (2026-12-26) — **the airtime-bound label: Korea's on-screen duty composited into a live signal, on EMEA-authored playout**
+
+🥇 **Korea's broadcasting ethics code is the only instruction in this KB that binds a label to AIRTIME
+rather than to a file**: for news, the label must be *displayed on screen while the AI-generated
+content is airing*, with AI use under **human management and supervision** and final responsibility on
+the broadcaster. **A manifest cannot satisfy that duty** — `Pattern 488`'s label-emitting wrapper
+produces metadata, and metadata is not on screen.
+
+**And the composition is cross-hemisphere by necessity**, which is this pass's regional finding made
+operational: the **duty** is APAC (Korea), the **permissive playout and streaming code** is EMEA and
+North America, and the **generative core** is APAC again.
+
+| layer | component | licence | owner region (measured) |
+|---|---|---|---|
+| ingest / origin | [ossrs/srs](https://github.com/ossrs/srs) | MIT, 1,086 B | North America (`Canada`) |
+| self-hosted live + overlay surface | [owncast/owncast](https://github.com/owncast/owncast) | MIT, 1,073 B | North America (`United States`) |
+| MAM + playout automation | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0**, 35,141 B | EMEA (`Czech`) |
+| generative segment source | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Apache-2.0, 11,357 B | APAC (`Beijing`) |
+| timeline of record | [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0, 11,357 B | UNPLACED-BY-PROBE |
+
+**Wiring.** The OTIO timeline carries a per-segment `ai_generated` flag and a **supervision record**
+(who approved, when). Playout reads the flag and drives a **graphics key** for exactly the segment's
+airtime — the label's in and out points are the segment's in and out points, so the duty is satisfied
+by construction rather than by policy. The supervision record is the artefact the code's *human
+management* clause asks for.
+
+🔴 **The licence boundary is the design constraint, and it decides the architecture.** `nebula` is
+**GPL-3.0**: drive it **out of process** — its own HTTP/API surface, separate containers, no linking —
+or the studio layer inherits the obligation. **`srs` and `owncast` are MIT and may be embedded
+freely.** 🥇 **This is why the ownership finding matters commercially: 72 % of platform dependencies
+have an *organisation* behind them, so when the GPL boundary needs a written answer there is somebody
+to ask** — which is not true of a 1-of-746 individual-account dependency.
+
+⚠️ **Date unresolved and carried as such:** one report dates the Korean code's adoption to
+**2026-12-09**, others place it earlier in 2026. **Scope the engagement to the duty, not to the date**,
+and confirm the date with the regulator's own publication before contracting.
+
+---
+
+## Pattern 492 (2026-12-26) — **the EMEA editorial-procedure dossier: selling the Article 50 exemption instead of a labelling pipeline**
+
+🥇🥇 **The EU route this KB had not recorded: media service providers under the European Media Freedom
+Act may rely on the exception in Article 50(4), second subparagraph, by applying their EXISTING review
+and editorial procedures.** The compliance artefact is therefore **evidence of process**, not a label —
+and the EBU's and the commercial broadcasters' June 2026 objection is precisely that labelling
+everything is disproportionate. **Sell the dossier.**
+
+**What to build**
+
+1. **An editorial-decision log bound to the asset**, not to the publication: who reviewed, against
+   which internal procedure, with what outcome, at which timecode range. This is the **same record**
+   `Pattern 487` emits for the performer question — one record, two regulators.
+2. **A deployer/disseminator classification per workflow.** A legal analysis holds that entities which
+   only **passively disseminate** are **not deployers**, while *virtual presenters, synthetic set
+   extensions and AI-assisted graphics* may each be a deep fake. 🔴 **So the same broadcaster is
+   exempt on carriage and in scope on production** — the classification must be per workflow, never
+   per company.
+3. **A marking retrofit for the catalogue that predates the transition.** The machine-readable marking
+   transition for systems already on the market ran to **2026-12-02** and **has passed**; deployer
+   duties have applied since **2026-08-02** and were never postponed. Exposure: **€15 m or 3 % of
+   worldwide turnover**, whichever is higher.
+4. **Demonstration route:** the Commission's **Code of Practice on Transparency of AI-Generated
+   Content** (published **2026-06-10**, **voluntary**) — a *named* way to show conformity, which is
+   worth more to a procurement committee than a bespoke scheme.
+
+**Stack.** [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO)
+(Apache-2.0) as the record carrier; [pimcore/pimcore](https://github.com/pimcore/pimcore) as the
+catalogue side ⚠️ **licence not determinable — 35 probed paths empty and badge `NOASSERTION`, with a
+secondary source naming POCL; settle it with the vendor before it is a dependency**; any MIT delivery
+layer above.
+
+🥇 **Why this engagement is well placed:** EMEA is the region that **authors 50.9 % of the placeable
+platform code** in this KB, so the dossier attaches to systems the client's own suppliers maintain, and
+the work is extension rather than replacement.

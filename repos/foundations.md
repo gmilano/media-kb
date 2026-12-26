@@ -15321,3 +15321,138 @@ written would have damaged `kdenlive`, `krita`, `OpenXR-SDK` and 18 others.
 the badge and the file was not read this pass; those rows are **candidates, not verified**, and are
 marked so rather than padded. `166-R7`'s year-span term and `167-R6`'s finding that **Apache-2.0
 spans 11,298–11,925 B** mean a byte count is a *triage*, never an identity test (`148-R3`).
+
+## Pass 168 (2026-12-26) — the PLATFORM-OWNERSHIP plane: **the foundational layer is European, the generative layer is Chinese, and the two rankings are nearly inverse**
+
+Pass 167 placed the owners of the permissive **agent** population. This pass runs the same test oracle
+over the owners of every repo-bearing row of `verticals/solutions.md` — **746 owners, 891 slugs, 1,122
+repo-bearing rows** — and the regional ranking comes out **inverted**.
+
+| rank | **Platform layer** (746 owners, this pass) | **Agent layer** (319 owners, pass 167) |
+|---|---|---|
+| 1 | **EMEA 137** | **APAC 60** |
+| 2 | North America 93 | EMEA 38 |
+| 3 | APAC 34 | North America 21 |
+| 4 | **LATAM 7** | **LATAM 0** |
+| — | UNPLACED-BY-PROBE **477 (63.9 %)** | UNPLACED-BY-PROBE 200 (62.7 %) |
+
+🥇🥇🥇 **The code that RUNS a broadcaster is European; the code that GENERATES media is Chinese.** EMEA
+supplies **50.9 %** of everyone placed on the platform layer and only **31.9 %** on the agent layer;
+APAC supplies **12.6 %** here against **50.4 %** there. These are two different open-source economies
+wearing one industry label, and a KB that reports a single "M&E region" number is averaging them.
+
+**Inside each region the label is again too coarse** — the same lesson pass 167 learned when "APAC"
+turned out to mean "China, with a long tail":
+
+| region | the terms that actually fired |
+|---|---|
+| EMEA (137) | `Germany` 28 · `France` 22 · `London` 13 · `United Kingdom` 12 · `Berlin` 10 · `Netherlands` 8 · `Switzerland` 7 · `Belgium` 7 · `Italy` 6 |
+| North America (93) | `United States` 37 · `USA` 11 · `Canada` 10 · `San Francisco` 8 · `California` 7 · `New York` 6 · `Washington` 5 · `Vancouver` 5 · `Boston` 4 |
+| APAC (34) | 🔴 **`Australia` 9** · `India` 6 · `Singapore` 4 · `Seoul` 3 · `Korea` 3 · `China` 3 · `Beijing` 3 · `Tokyo` 1 · `Shanghai` 1 |
+| LATAM (7) | `Brazil` 4 · `Brasil` 2 · `Uruguay` 1 |
+
+🥇🥇 **APAC's platform layer is Australian and Indian, not Chinese.** On the agent layer `China` +
+`Beijing` + `Shanghai` + `Hangzhou` + `Shenzhen` summed to **52**; here the same five terms sum to
+**7**, and `Australia` alone beats all of them. 🔴 **So the inversion is not only between layers but
+*within* APAC** — the region that writes the generative models is not the region that runs the plants.
+**"APAC" has now been shown to decompose differently on two consecutive planes, which is the argument
+for never publishing it unsplit.**
+
+**Controls, in the same run** (without all four a malformed qualifier and an unplaceable population
+are indistinguishable): bare `user:` batch **40/40** · known-positive `location:"United States"`
+**3 > 0** · must-miss `location:Antarctica` **0** · `type:org` + `type:user` **745/746, overlap 0** ·
+**errors 0** · cross-region ambiguities **2**.
+
+### 🥇🥇🥇 `168-R1` — a control whose FAILURE sentinel equals its PASS value is not a control
+
+Pass 167's sweep computed `must_miss_Antarctica = len(r) if r else -1`. **An empty list is falsy in
+Python**, so the control *passing* (zero hits) and the request *failing* both recorded **`-1`**.
+`compose/code/p167-ownership/locations.json` records **`must_miss_Antarctica: -1`**, while pass 167's
+`README.md` and `intel/trends.md` both published *"a must-miss term must return **0**"*. 🔴 **The
+control was COMPUTED and never ASSERTED**, so its value was never compared to anything, and the
+published claim that it passed is not supported by the pass's own artefact.
+
+This pass found it only because it added `assert`s, which turned a silent mis-recording into a crash
+on the first run. **The fix is two parts: `r is None` is the only failure, and every control is
+asserted rather than printed.** Re-run, the must-miss control returns a genuine **`0`**.
+🥇 **This is `166-R2` — a rule stated and not enforced in the call path — reproduced on a CONTROL**,
+which is the worst place for it, because a control is the one thing whose job is to fail loudly.
+
+✅ **And the number it guarded is exonerated.** Re-deriving pass 167's figure case-insensitively from
+its own `locations.json`: **200 of 319 unplaced = 62.7 %**, identical to what it published. The
+construction was unsafe and the result was right — a **twelfth consecutive pass** in which an
+instrument pointed at this KB found the KB correct.
+
+⚠️ **One real arithmetic defect, inherited and corrected.** `locations.json` computes
+`unplaced_by_probe` as `set(owners) − placed`, where `placed` carries **GitHub's** canonical casing
+and `owners` carries **this KB's**. On this pass's population that inflated the field by **2** (479
+published by the script against **477** true). Pass 167's population was unaffected — its casings
+happened to agree — so the defect is in the method, not in that number. **Every figure in this
+section is the case-folded one.**
+
+### Foundational rows verified by file this pass
+
+| Repo | Licence (file-read) | Bytes | ★ | Last push | Owner region | Layer |
+|---|---|---|---|---|---|---|
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 | 11,357 | 2,189 | 2026-12-18 | North America | Timeline interchange (OTIO) |
+| [ossrs/srs](https://github.com/ossrs/srs) | MIT | 1,086 | 29,542 | 2026-12-24 | North America (Canada) | RTMP/SRT/WebRTC origin server |
+| [owncast/owncast](https://github.com/owncast/owncast) | MIT | 1,073 | 11,782 | 2026-12-26 | North America (US) | Self-hosted live streaming |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause | 1,297 | 27,181 | 2026-12-24 | UNPLACED-BY-PROBE | Word-level ASR + diarisation |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 33,902 | 5,220 | 2026-12-24 | UNPLACED-BY-PROBE | Video portal / media CMS |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** | 35,141 | 333 | 2026-12-18 | EMEA (Czechia) | Broadcast MAM + playout automation |
+| [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | **MPL-2.0** | 16,725 | 476 | 2026-12-26 | **LATAM (Uruguay)** | Subtitle authoring / QC |
+| [ant-media/Ant-Media-Server](https://github.com/ant-media/Ant-Media-Server) | ⚠️ not determinable | — | 4,752 | 2026-12-26 | North America (US) | Low-latency WebRTC streaming |
+| [pimcore/pimcore](https://github.com/pimcore/pimcore) | ⚠️ not determinable | — | 3,903 | 2026-12-26 | EMEA (Austria) | DAM / PIM / headless CMS |
+
+🔴 **The licence shape of this layer has not moved, and this pass hardened it.** The one broadcast-grade
+MAM in open source (`nebula`) is **GPL-3.0**; the leading self-hostable video portal (`mediacms`) is
+**AGPL-3.0**; the leading DAM/PIM (`pimcore`) returns **`NOASSERTION`** with no licence file at 35
+probed paths and a secondary source naming **POCL**. **The permissive options remain narrow
+infrastructure — `srs`, `owncast`, `OpenTimelineIO` — exactly as this file has said since pass 8.**
+
+⚠️ **`168-R6` — "not determinable" earns its cell only when two independent channels agree.** For
+`ant-media` and `pimcore` the file probe reached **35 paths each** (7 spellings × 5 branches) *and*
+the GitHub badge independently returned **`NOASSERTION`**. Pass 167 established that a short spelling
+list **manufactures** absences; the answer is not to trust a wide list either, but to require a second
+channel. Per `164-R7` this is still **not** a claim of non-permissiveness — it is a claim that **no
+licence sits at a standard path**, which is a different and smaller thing.
+
+🔴 **`168-G1` — the byte column is honest about its gaps, and so is the region column.** Where
+*Owner region* reads `UNPLACED-BY-PROBE` the owner matched none of the 85 location terms; it does
+**not** mean the owner has no location (`167-R2`). **That label covers 477 of 746 owners — 63.9 %, the
+largest single bucket on this layer, larger than EMEA, North America and APAC combined.**
+
+### 🥇🥇🥇 `168-R7` — I wrote four region cells from the projects' ORIGIN before reading my own sweep, and the sweep disagreed with two of them
+
+The table above was drafted while the sweep was still running, and four of its *Owner region* cells
+were filled from what the projects obviously **are** rather than from what the probe **returned**.
+Checked against `locations_platform.json` before commit:
+
+| repo | I wrote | measured | mechanism |
+|---|---|---|---|
+| `ossrs/srs` | 🔴 APAC (China) | **North America (`Canada`)** | the project is Chinese-authored and Chinese-documented — `162-R4` exactly |
+| `nebulabroadcast/nebula` | 🔴 UNPLACED-BY-PROBE | **EMEA (`Czech`)** | assumed unplaced because I had not looked |
+| `owncast/owncast` | 🔴 UNPLACED-BY-PROBE | **North America (`United States`)** | same |
+| `ant-media/Ant-Media-Server` | 🔴 UNPLACED-BY-PROBE | **North America (`United States`)** | same |
+| `pimcore/pimcore` | ✅ EMEA (Austria) | **EMEA (`Austria`)** | the one guess that held |
+
+🔴 **Two of the five were wrong in opposite directions**, and the `srs` error is the one that matters:
+it is **`162-R4` committed by the pass that cites `162-R4` twice on the same page** — a language and an
+origin read as a region. 🥇 **And note which way it fails: `srs` is the most visibly Chinese repo in
+the table and its owner declares Canada.** An origin signal is not merely unreliable, it is
+*confidently* wrong, which is worse than silence.
+
+This is also `161-R6` — an instrument's output written before the instrument is run — and it is the
+**second** consecutive pass to catch it inside itself: pass 167 wrote an owner-type sentence into
+`verticals/solutions.md` before its sweep finished and had to correct it in the same pass.
+🥇🥇 **The only reason both were caught is that both passes re-read the artefact before committing.
+That re-read is now the rule, not the habit:** no region, type or licence cell is written from
+knowledge of the project — every one is read back out of the run's own JSON.
+
+⚠️ **A fifth cell was removed rather than corrected.** An earlier draft carried owner-type values for
+agent-layer owners that were **never in this pass's 746-owner population**; my reporting script printed
+them as `UNCLASSIFIED-BY-PROBE` because they were absent from both arms of the partition, which reads
+as a *measurement* and was an *absence from the sample frame*. They were re-probed as their own batch
+— bare control **14/14**, `type:org` 6, `type:user` 8, **6 + 8 = 14, zero refusals** — and only those
+measured values appear in `agents/top.md`. 🔴 **"Absent from the population" and "probed and refused"
+must never share a label.**

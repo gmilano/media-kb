@@ -14285,3 +14285,63 @@ Version 3, 19 November 2007"*, with the AGPL-only **`remote network interaction`
 the badge agreeing — **not** read from the 15 occurrences of *"Affero"*, which `164-R3` forbids. And
 `Huanshere/VideoLingo` is listed by a roundup at **5,574★** against **19,832** measured — a **3.56×
 understatement**, where pass 166's worst stars miss was 13.37 %.
+
+## Pass 168 (2026-12-26) — the PLATFORM-OWNERSHIP plane: **the first row set in this KB whose owner-type column is measured by a logically exhaustive partition, and the first that publishes a refusal class for it**
+
+Every row below was verified on **2026-12-26**: existence via `git ls-remote`, licence by **reading the
+file** from `raw` (whitespace-normalised before matching the grant verb, `167-R5`), stars and last-push
+via `search/repositories`. Owner type is from the `type:org` / `type:user` partition of `search/users`.
+🔴 **Star counts are point-in-time and are not carried forward** — this pass measured `Hyperframes` at
+**+30.6 %** over this file's 2026-11-21 cell in 35 days.
+
+| Agent / Model | Repo | Licence | Bytes | ★ | Last push | Owner type | What it does |
+|---|---|---|---|---|---|---|---|
+| MoneyPrinterTurbo | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | MIT | 1,061 | 150,927 | 2026-12-26 | User | One-click short-video generation from a topic or script: footage selection, TTS voiceover, subtitles, render |
+| Hyperframes | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | 10,763 | 114,276 | 2026-12-26 | Organization | HeyGen's open framework for agentic video generation. Licence **applied, not truncated** — see `168-R3` |
+| DeerFlow | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | MIT | 1,134 | 86,806 | 2026-12-26 | Organization | Long-horizon research/build agent harness; general, not media-specific, but the commonest orchestration base in 2026 roundups |
+| whisperX | [m-bain/whisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause | 1,297 | 27,181 | 2026-12-24 | User | Word-level timestamped ASR with diarisation — the subtitle-timing layer under most localisation stacks |
+| VideoLingo | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Apache-2.0 | 11,357 | 19,832 | 2026-12-26 | User | End-to-end video translation, subtitling and dubbing |
+| GPT-SoVITS | [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | MIT | 1,065 | ⚠️ not returned | — | **User** | Few-shot voice cloning and TTS from ~1 min of reference audio. 🔴 `search/repositories` returned **`total_count: 0`** while `raw` served the licence and `ls-remote` said ALIVE (`168-R5`) |
+| Vision-Agents | [GetStream/Vision-Agents](https://github.com/GetStream/Vision-Agents) | Apache-2.0 | 11,357 | ⚠️ **422** | — | **Organization** | Real-time multimodal agents over live video. 🔴 `search/repositories` **refused** this repo while its licence file was read in the same session (`168-R5`) |
+| ShortGPT | [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | MIT | 1,067 | 8,296 | 🔴 **2025-02-10** | User | Short-form video automation. 🔴 **684 days stale and still recommended by 2026 roundups** (`168-R4`) |
+| auto-subs | [tmoroney/auto-subs](https://github.com/tmoroney/auto-subs) | MIT | 1,068 | 4,718 | 2026-12-13 | User | DaVinci Resolve subtitle generation and translation inside the NLE |
+| llm-subtrans | [machinewrapped/llm-subtrans](https://github.com/machinewrapped/llm-subtrans) | MIT | 1,071 | 680 | 2026-12-23 | User | LLM subtitle translation with batching and context carry-over |
+| Tero Subtitler | [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | **MPL-2.0** | 16,725 | 476 | 2026-12-26 | User | Subtitle authoring, timing, QC and translation. 🥇 **The only LATAM-placeable owner on this plane** — see `intel/market.md` |
+| open-dubbing | [Softcatala/open-dubbing](https://github.com/Softcatala/open-dubbing) | Apache-2.0 | 11,325 | 443 | 🔴 2025-07-08 | Organization | CLI AI dubbing pipeline; author-declared **experimental**. 536 days stale |
+
+**Twelve rows, twelve real repositories, twelve licences read from the file.** No row is padded and no
+header or example row appears as data. Where a value could not be measured the cell says which probe
+failed and why, rather than carrying a dash that reads as "none".
+
+### Why the owner-type column is new, and what it is worth
+
+Pass 167 read `owner.type` from `repos/{owner}/{repo}`, which serves only for repositories `add_repo`
+has attached — so it could type **75 of 319** agent owners and no more. This pass types owners through
+the **`type:org` / `type:user` qualifier pair on `search/users`**, which is *logically* exhaustive:
+every GitHub account is exactly one of the two, so the two arms must **sum to the population**. That
+sum is the control, and it is the one pass 167 could not have.
+
+**Measured on the 746 platform owners: `org` 537 + `user` 208 = 745 of 746, overlap 0, errors 0.**
+
+🔴 **And the single missing member is why this column still carries a refusal class.** `Tetrakern`
+returns **422 in every casing**, with and without `type:`, while its repository is **ALIVE** by
+`ls-remote`. A 422 removes a login from **both** arms at once, so the partition is exhaustive in logic
+and **not** in practice. `UNCLASSIFIED-BY-PROBE` is the only honest label, exactly as
+`UNPLACED-BY-PROBE` is for location (`167-R2`). 🥇 **An exhaustive partition with a refusal class is
+still better than a test oracle: it bounds the unknown at one owner instead of at 477.**
+
+### The composition finding, which is the one that should change a proposal
+
+| layer | population | Organization | User | Organization share |
+|---|---|---|---|---|
+| **Agent** (pass 167, permissive ≥ 100★ localisation) | 319 | 75 | 244 | **23.5 %** |
+| **Platform** (this pass, every repo-bearing row of `verticals/solutions.md`) | 746 | **537** | 208 | **72.0 %** |
+
+🥇🥇🥇 **A 48.5-point inversion in who owns the code, and it is the structural fact the two layers
+actually differ on.** The agent layer is individually authored; the platform layer is institutional.
+**Placement, by contrast, is flat across owner type on both layers** — 1.8 points on the agents, **1.4
+points** here — so *whether an owner says where they are* is a property of GitHub, while *who the owner
+is* is a property of the layer. 🔴 **This is the opposite of what pass 167's `verticals/solutions.md`
+prose implied and of what this pass predicted** (`168-P2`, `168-P3`, both refuted); the prose's
+instinct — that the platform layer is more institutional — was right, and the variable it reached for
+was wrong.

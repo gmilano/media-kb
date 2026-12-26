@@ -8539,3 +8539,83 @@ establezca el Reglamento"*, and the law empowers an authority to *"**Autorizar**
 términos y casos previstos por esta Ley, su Reglamento y la normativa aplicable"*. **There is a state
 authorisation route for dubbing and this pass cannot say what it requires** — which means the "no" in
 the first row above may have a documented exception this KB has not read.
+
+## Pass 168 (2026-12-26) — the PLATFORM-OWNERSHIP plane: **this file's own prose was the nomination, and measuring it refuted it — the platform layer is 72 % institutional and no more placeable than the agent layer**
+
+🔴 **The claim under test was written in this file.** Pass 167 observed here that institutional
+platforms *declare a home* (KDE/Germany, Eyevinn/Sweden) while **62.7 %** of permissive agent owners
+could not be placed, and nominated the contrast for measurement because it *"is asserted in prose and
+has never been counted"* — which is `166-R2`, a rule stated and not enforced. **It has now been
+counted, over every repo-bearing row of this file, and the contrast is not there.**
+
+| | agent layer (pass 167) | **platform layer (this file, this pass)** | nomination predicted |
+|---|---|---|---|
+| population | 319 owners | **746 owners** | — |
+| placed | 119 (37.3 %) | **269 (36.1 %)** | — |
+| **UNPLACED-BY-PROBE** | **200 (62.7 %)** | **477 (63.9 %)** | 🔴 **below 35 %** |
+
+🥇🥇🥇 **`168-P1` HITS and the nomination's own falsifier fires by 28.9 points.** The nomination asked
+for a share *"at least 28 points better"* than 62.7 %; the platform layer is **1.2 points worse**. **A
+population statistic cannot inherit a claim made about an exemplar** — KDE and Eyevinn do declare a
+home, and they are 2 of 746.
+
+🔴 **My own rescue of the prose fails too.** I predicted (`168-P2`) that the asymmetry was real but
+*scoped* to institutions, so that `type:org` owners would place above 50 %. Measured: **196 of 537 =
+36.5 %**, against `type:user` **73 of 208 = 35.1 %** — a **1.4-point** split, reproducing pass 167's
+**1.8 points** on a population **2.34× larger** and **structurally opposite**. `168-P3` is **refuted
+decisively**, and the falsifier I wrote for it is the finding: **unplaceability is flat across owner
+type on BOTH layers, so it is a property of GitHub, not of either plane.**
+
+### 🥇🥇🥇 The asymmetry that IS there, on the axis nobody nominated
+
+| layer | population | Organization | User | **Organization share** |
+|---|---|---|---|---|
+| Agent (pass 167) | 319 | 75 | 244 | **23.5 %** |
+| **Platform (this file)** | 746 | **537** | 208 | **72.0 %** |
+
+**A 48.5-point inversion in *who owns the code*, measured by a logically exhaustive partition rather
+than a test oracle.** The platform layer is institutional; the agent layer is individually authored.
+🥇 **This file's instinct was right and its variable was wrong** — the two layers differ enormously in
+*constitution* and not at all in *disclosure*. **The procurement consequence is the opposite of what
+"unplaceable" suggests:** a platform dependency is overwhelmingly likely to have an organisation
+behind it (a foundation, a company, a public broadcaster) even when that organisation does not say
+where it sits, and an organisation is who you can raise a licensing question with.
+
+### The platform tier by licence, hardened this pass
+
+| Platform | Repo | Licence (file-read, 2026-12-26) | Bytes | ★ | Owner | What you start from |
+|---|---|---|---|---|---|---|
+| MediaCMS | [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 33,902 | 5,220 | Org, UNPLACED-BY-PROBE | Video portal, channels, transcoding, DAM-lite |
+| Nebula | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** | 35,141 | 333 | Org, EMEA (Czechia) | Broadcast MAM + playout automation, watchfolder ingest, proxy transcode |
+| Ant Media Server | [ant-media/Ant-Media-Server](https://github.com/ant-media/Ant-Media-Server) | ⚠️ not determinable | — | 4,752 | Org, North America (US) | Sub-second WebRTC/LL-HLS delivery |
+| Pimcore | [pimcore/pimcore](https://github.com/pimcore/pimcore) | ⚠️ not determinable | — | 3,903 | Org, EMEA (Austria) | DAM + PIM + headless CMS |
+| Owncast | [owncast/owncast](https://github.com/owncast/owncast) | MIT | 1,073 | 11,782 | Org, North America (US) | Self-hosted live streaming, chat, federation |
+| SRS | [ossrs/srs](https://github.com/ossrs/srs) | MIT | 1,086 | 29,542 | Org, North America (Canada) | RTMP/SRT/WebRTC origin and edge |
+| Tero Subtitler | [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | **MPL-2.0** | 16,725 | 476 | **User, LATAM (Uruguay)** | Subtitle authoring, timing, QC, translation |
+
+🔴 **The standing procurement fact survives a further pass, and this pass tested the hardest case for
+it.** A 2026 search for an MIT- or Apache-licensed **broadcast MAM** returned Nebula as the closest
+fit with its licence unstated; read from the file it is **GPL-3.0**. **M&E still has no permissively
+licensed turnkey platform comparable to Odoo.** The permissive tier remains narrow infrastructure
+(`srs`, `owncast`) and the turnkey tier remains copyleft or source-available.
+
+⚠️ **Two cells say "not determinable" and mean it precisely.** For `ant-media` and `pimcore` a
+**35-path** file probe (7 spellings × 5 branches) found nothing **and** the GitHub badge independently
+returns **`NOASSERTION`**. Per `164-R7` that is **not** a claim of non-permissiveness; it is a claim
+that no licence sits at a standard path, which is what a procurement reviewer actually needs to know
+before they ask the vendor. A secondary source names **POCL** for Pimcore's Community Edition; it is
+recorded here as a lead, not as the licence, because no file was read.
+
+### 🥇🥇 Tero Subtitler is the row this pass would not have found any other way
+
+**It is the only LATAM-placeable owner in 746**, and of all the things a Uruguayan project could be,
+it is a **subtitling** tool. Pass 167 read Mexico's Article 29 verbatim and confirmed it reaches
+**`doblaje` only** — the incentive article treats *"copiado, **subtitulaje** o doblaje"* as three
+separate acts. 🥇🥇🥇 **So the single placeable LATAM owner on this plane builds precisely the limb of
+localisation that the region's strictest statute leaves lawful**, and it does so under **MPL-2.0**, a
+file-level copyleft that permits proprietary combination — the one copyleft family on this page that
+a studio can build a product around without relicensing it.
+
+🔴 **And it is `type:user`, not an organisation**, which cuts against the composition finding above and
+is reported rather than smoothed: the region's one placeable platform owner is an individual-account
+project with 476★, not an institution.

@@ -22984,3 +22984,393 @@ in a call path. `166-R2`, a third time.
 (*"MIT source, GPLv3 by linkage"*, *"or later"*, *"per-file"*, *"SPDX"*) is a **considered reading, not
 an over-claim** — and the licence claim is the **leftmost** licence-bearing cell, **never the
 shortest**, because the shortest is routinely a filename in a neighbouring column.
+
+## Trend 766 (`#613`) — 🥇🥇🥇 **Two of the four nominations this pass inherited are FALSE about artefacts the nominating pass itself wrote, and both were caught before the first network call**
+
+Pass 167 closed with five nominations. **Nominations 2 and 3 each assert a defect in a file pass 167
+had just written, and neither defect exists.**
+
+| nomination | its claim | measured, in-tree, before any network call |
+|---|---|---|
+| **2** | *"`167-P4` was sealed and **never scored** — the owner-type arm is UNMEASURED and is carried forward as a debt, not as a finding"* | 🔴 **FALSE.** `compose/predictions_pass167_scored.md` line 24 scores it **REFUTED decisively at 1.8 points with both fractions** (`Organization` 29/75 = 38.7 %; `User` 90/244 = 36.9 %), and pass 167's own commit message repeats the figure |
+| **3** | *"The pre-commit gate … **does not know** that a REUSE shelf is not a grant"* | 🔴 **FALSE of the installed gate.** `compose/code/p167-ownership/oracle_gate2.py` **line 75** reads `if spelling.startswith("LICENSES/"): continue`, with `167-R7` named in the docstring at line 18. The p166 repair gate it runs beside matches **0** occurrences of any licence-file token — it does not touch licence files at all |
+
+🥇🥇🥇 **`168-R2` — a nomination written at the end of pass N describes the state of pass N−1, because
+it is drafted from the pass's own NARRATIVE rather than re-read from the tree.** Both errors point the
+same way: they describe work as **undone** that the pass had just completed in its final hour. **A
+nomination is a memory, and the thing a pass remembers least reliably is what it did last.**
+
+**Consequence, and it is cheap:** `158-P0` already forbids inheriting a nomination's claim about what
+is on disk. **This pass extends it from the CORPUS to the KB's own ARTEFACTS** — scored predictions,
+gate source, instrument code. Every nomination's factual premise is now re-read in-tree **before** it
+is actioned, which costs one `grep` and this pass saved two wasted work-streams with it.
+
+🥇 **And the saving was real, not notional.** Nomination 3's prescribed action was *"wire the rule into
+the gate"*. Had it been obeyed without checking, this pass would have written a rule **already present
+at line 75** and then reported a fix for a defect that never existed — the fifth consecutive pass in
+which a nomination's mandatory clause would have damaged correct work and repaired nothing.
+
+## Trend 767 (`#614`) — 🥇🥇🥇 **A control whose failure sentinel equals its pass value is not a control, and pass 167 published one as passing while its own artefact recorded it failing**
+
+`locsweep2.py` computed `ctl["must_miss_Antarctica"] = len(r) if r else -1`. **An empty list is falsy
+in Python**, so the control *succeeding* (zero hits, which is the whole point) and the request *failing*
+both wrote **`-1`**.
+
+- `compose/code/p167-ownership/locations.json` records **`"must_miss_Antarctica": -1`**.
+- Pass 167's `README.md` and `intel/trends.md` both published *"a must-miss term must return **0**"*
+  and *"errors (**0**)"*.
+- A hand probe of the identical query this pass returns **`total_count: 0`** — so the query was always
+  fine and the sentinel was always wrong.
+
+🔴 **The control was COMPUTED and never ASSERTED.** Its value was never compared to anything; it was
+printed into a JSON file and then described in prose as having passed. **This pass found it only
+because it added `assert` statements, which converted a silent mis-recording into a crash on run one.**
+
+🥇🥇🥇 **`168-R1` — assert every control; never print one.** A control that is merely recorded is
+decoration. And a sentinel must never be reachable by a success: `r is None` is the only failure, and
+`-1` must be impossible for an empty result. **This is `166-R2` — a rule stated but not in the call
+path — reproduced on a CONTROL, which is the worst possible host for it**, because a control exists
+precisely to fail loudly.
+
+✅ **The number it guarded is exonerated.** Re-derived case-insensitively from pass 167's own
+`locations.json`: **200 of 319 unplaced = 62.7 %**, identical to publication. **The construction was
+unsafe and the result was correct** — a twelfth consecutive pass in which an instrument pointed at this
+KB found the KB right.
+
+## Trend 768 (`#615`) — 🥇🥇🥇 **`search/*` gives three different answers for three live, readable repositories, and the most dangerous one is the zero**
+
+Twenty-two repositories had their licence files read byte-for-byte from `raw` and their existence
+confirmed by `git ls-remote` in the same session. Three did not return from `search/repositories`, and
+they failed in three different ways:
+
+| repo | ls-remote | raw LICENSE | search/repositories |
+|---|---|---|---|
+| `harry0703/MoneyPrinterTurbo` | ALIVE | 1,061 B | **150,927★** |
+| `GetStream/Vision-Agents` | ALIVE | **11,357 B** | 🔴 **422 Validation Failed** |
+| `RVC-Boss/GPT-SoVITS` | ALIVE | **1,065 B** | 🔴 **`total_count: 0`** |
+
+🥇🥇🥇 **`168-R5` — a `search/*` absence and a `search/*` refusal are different failures and neither is
+an absence of the repository.** The 422's message is a **disjunction** — *"the resources do not exist
+**or** you do not have permission to view them"* — and this pass falsifies its first branch directly:
+the Apache-2.0 file of `GetStream/Vision-Agents` was downloaded and matched clause by clause minutes
+earlier. 🔴 **The `total_count: 0` is the worse of the two**, because the 422 at least raises an error
+while a zero is indistinguishable from genuine non-existence and passes silently into any census built
+on it.
+
+🥇🥇 **And the refusal is at the REPOSITORY level, not the owner level** — which this pass can show
+because the same session typed `GetStream` successfully as **`type:org`** through `search/users` while
+`repo:GetStream/Vision-Agents` was refused. **Two `search/*` endpoints disagree about the same
+organisation in the same minute.**
+
+## Trend 769 (`#616`) — 🥇🥇 **The owner-type partition is logically exhaustive and still has a refusal class, so no probe in this family is complete**
+
+`type:org` and `type:user` partition GitHub accounts **exactly** — every account is one or the other —
+so unlike the `location:` test oracle the two arms **must sum to the population**, and that sum is a
+control pass 167 could not have (it read `owner.type` from `repos/{owner}/{repo}`, which serves only
+attached repositories, and so could type 75 of 319 owners).
+
+**Measured over 746 platform owners: `org` 537 + `user` 208 = 745 of 746, overlap 0, errors 0.**
+
+🔴 **The one missing member is not a dead account, and my first reading said it was.** `Tetrakern`
+returns **422 in every casing probed** (`user:Tetrakern`, `user:tetrakern`, each with and without a
+`type:` qualifier) while `git ls-remote https://github.com/Tetrakern/fictioneer` answers **ALIVE** —
+and the control `user:Opencast` in the same batch returns 1, proving the qualifier itself works and is
+case-insensitive on input. **The KB's row is right; my inference was wrong.**
+
+🥇🥇 **`168-R8` — a 422 removes a login from BOTH arms at once, so an exhaustive partition is exhaustive
+in logic and not in practice.** `org + user = N−1` means **N−1 classifiable + 1 refused**, never
+*N−1 live + 1 dead*. `UNCLASSIFIED-BY-PROBE` is the owner-type twin of `UNPLACED-BY-PROBE`.
+🥇 **The partition is still worth far more than the oracle: it bounds the unknown at ONE owner instead
+of at 477.**
+
+## Trend 770 (`#617`) — 🥇🥇🥇 **The regional ranking INVERTED against the pass before it, on the same industry, which makes "where the code is" a property of the layer**
+
+| rank | platform layer (746 owners, this pass) | agent layer (319, pass 167) |
+|---|---|---|
+| 1 | **EMEA 137** | **APAC 60** |
+| 2 | North America 93 | EMEA 38 |
+| 3 | APAC 34 | North America 21 |
+| 4 | LATAM **7** | LATAM **0** |
+
+🥇🥇🥇 **First and third swap outright, and APAC decomposes differently too** — `China` + `Beijing` +
+`Shanghai` + `Hangzhou` + `Shenzhen` summed to **52** on the agent layer and **7** here, where
+**`Australia` 9** leads, then `India` 6. **The code that generates media is Chinese; the code that runs
+a broadcaster is European.** This KB has published "regional" readings of M&E open source for 167
+passes without saying which layer it meant.
+
+✅ **`168-P4` HITS: LATAM is non-zero for the first time in this KB's owner probes** — `Brazil` 4,
+`Brasil` 2, `Uruguay` 1. 🔴 **And it remains a floor, not a count:** a test oracle cannot distinguish
+*no location* from *a location I did not guess*, so the former zero never meant "no LATAM owner"
+(`167-R2`).
+
+## Trend 771 (`#618`) — 🥇🥇🥇 **63.9 % against 62.7 % across two populations that share almost nothing and differ by 48.5 points in composition — the statistic is measuring the channel**
+
+`UNPLACED-BY-PROBE` is **477 of 746 (63.9 %)** on the platform layer and was **200 of 319 (62.7 %)** on
+the agent layer. The two populations overlap barely, invert geographically, and differ in Organization
+share by **48.5 points** — and the unplaced share moves **1.2 points**.
+
+🥇🥇🥇 **`168-R9` — a statistic that survives that much change in its population is a property of the
+CHANNEL, not of the subject.** How GitHub accounts declare themselves is the thing being measured, and
+**this KB should stop expecting any plane to improve it.** The honest use of the figure is as a
+**ceiling on what ownership analysis can ever say**, cited once, not re-derived per plane.
+
+**The asymmetry that does exist is composition, and no nomination named it:**
+
+| layer | population | Organization | User | Organization share |
+|---|---|---|---|---|
+| Agent | 319 | 75 | 244 | **23.5 %** |
+| Platform | 746 | **537** | 208 | **72.0 %** |
+
+**Placement is flat across owner type on both layers — 1.8 points then 1.4 points — while composition
+differs by 48.5.** 🥇 **"Who owns the code" has a strong answer; "where are they" has none.**
+`168-P2` and `168-P3`, both of them my own attempts to rescue pass 167's prose, are **refuted**, and
+📌 **for the TENTH consecutive pass the refuted lines produced the headline.**
+
+## Trend 772 (`#619`) — 🥇🥇🥇 **`167-G2` closes on a transitory clock rather than on a text, and the reglamento that answers it belongs to a law that was repealed seven months ago**
+
+**The question** — what Mexico's Article 29 dubbing *authorisation* requires — **is not answered by the
+2026 statute and never could be**, because the statute delegates it. The answer came from three
+artefacts, none of them the statute:
+
+1. 🔴 **No mirror of a reglamento for the 2026 law exists.** `search/code` for the exact phrase returns
+   **5 hits and all five are the statute DEFINING the term** (`lfca.md`, `LFCA.txt`, `art-002.md`,
+   `lfca/002.md`, `leyes/LFCA.md`), against controls of **73** for the statute and **0** for an
+   invented statute. 🥇 **A new captor: the NAME of a reglamento inside the law that delegates to it** —
+   and the broader phrase `"Reglamento de la Ley Federal de Cine"` returns 24 because it is a **prefix**
+   of the repealed 1992 `Cinematografía` law's reglamento.
+2. 🥇🥇🥇 **The clock.** `CoyStan/lean-mexican-law :: reviews/reglamentos_brechas_audit.json`
+   (37,051 B, snapshot **2026-12-13**, 824 laws) records transitory **cuarto**: *"deberá expedir el
+   Reglamento en un plazo no mayor de **180 días hábiles**"* from entry into force **2026-05-23**,
+   with `status: orphaned_in_transition_window` and `replacement_deadline_date: **null**`.
+   ✅ **Its weekday arithmetic was re-derived independently and matches exactly (145 at snapshot; 155
+   today).** 🔴 **The null is correct and this pass preserves it:** *días hábiles* needs the federal
+   holiday calendar, so the **weekday-only** 180th day is **2027-01-29** and the true deadline is
+   **later, never earlier**.
+3. 🥇🥇🥇 **The surviving instrument.** Transitory **quinto** keeps prior administrative provisions
+   applicable *"en todo lo que no se oponga a la presente Ley"*, so the **2001 Reglamento (72
+   articles)** still governs — and it carries the dubbing route as a **filing**: *"m) La pretensión que
+   se tenga de **doblar al español**…"*, *"El número de copias … o **dobladas al español**"*, *"La
+   indicación … de estar **subtitulada o doblada al español**"*. **A declaration, a copy register and a
+   certificate field — not an assessment of who performed the dub.** `Pattern 490`.
+
+🔴 **And the ambiguity that makes it sellable rather than settled:** those clauses cross-reference
+*"los artículos 8 y 25 de la Ley"* — articles of the **abrogated** 1992 statute. 🥇🥇 **`168-R10` — a
+continuation clause preserves TEXT, not CROSS-REFERENCES.** That is why the 180-day mandate exists, and
+why a client files against the **form** and seeks written confirmation on the **article numbers**.
+
+⚠️ **My own token choice nearly hid all of it.** `grep -c doblaje` over the reglamento returns **0**,
+and I read that as "the surviving reglamento says nothing about dubbing". The **stem** `dobla` returns
+**4**: the statute uses the noun *doblaje*, the reglamento uses the verb and the participle
+(*doblar*, *dobladas*, *doblada*). 🥇 **`168-R11` — probe a legal corpus by STEM, never by the headline
+noun; a 1992 reglamento and a 2026 statute do not share morphology.**
+
+## Trend 773 (`#620`) — 🥇🥇 **An Apache-2.0 file SHORTER than the canonical span is usually APPLIED, not truncated — and this KB's own catalogued row violates this KB's own published span**
+
+`heygen-com/hyperframes :: LICENSE` is **10,763 B**, **535 B below the floor of the 11,298–11,925 B
+Apache-2.0 span `167-R6` published**. This file catalogues it as *"Apache-2.0. License file read and
+confirmed genuine Apache-2.0."*
+
+**Measured, and the cell is right:** all **nine** numbered sections present, `TERMS AND CONDITIONS`
+×2, and the patent grant reading *"applies only to **those** patent claims"* exactly as canonical. What
+is absent is the **APPENDIX** — the *instructions for applying the licence* — replaced by the filled
+line **`Copyright 2026 HeyGen, Inc.`**, **which is precisely what the appendix instructs**.
+
+| file | bytes | sections | APPENDIX | filled `Copyright <year>` |
+|---|---|---|---|---|
+| `heygen-com/hyperframes` | **10,763** | 9 | **0** | **1** |
+| `GetStream/Vision-Agents` | 11,357 | 9 | 1 | 0 |
+| `AcademySoftwareFoundation/OpenTimelineIO` | 11,357 | 9 | 1 | 0 |
+
+🥇🥇 **`168-R3` — the discriminant is `APPENDIX` XOR a filled `Copyright <year>` line, never the byte
+count. `167-R6`'s span was measured on UNAPPLIED templates only, so it can never have been a
+membership test** — and the *applied* file, the shorter one, is the **more** trustworthy of the two.
+🥇 **This is pass 167's `krita` finding exactly inverted:** there an unfilled template was a false
+grant; here a filled grant looks like a defective file.
+
+⚠️ **And it is hand-edited, which bytes also cannot tell you.** Three word-level drifts survive in the
+operative text: *"submitted to **the** Licensor"*, *"received by **the** Licensor"*, and §4(d)'s
+*"excluding **any** notices"* where canonical reads *"excluding **those** notices"*. The grant is
+unaffected; the file is **not byte-identical to any canonical copy**, and a retyped licence is worth
+saying so about.
+
+## Trend 774 (`#621`) — 🥇🥇 **The roundups got the licence right 4 of 4, breaking a 22-pass streak — and the column that failed instead is `last push`**
+
+`168-P10` is **REFUTED**, and the refutation is the finding. Four secondary roundup licence claims were
+checked against the file this pass — `ShortGPT` MIT (1,067 B), `deer-flow` MIT (1,134 B), `VideoLingo`
+Apache-2.0 (11,357 B), `mediacms` AGPL-3.0 (33,902 B) — **and all four were correct**. Two of the same
+roundups **declined** to claim a licence they had not verified, and correctly qualified Dify's
+Apache-derived licence and Crush's Functional Source License.
+
+🔴 **What they got wrong is maintenance.** `RayVentura/ShortGPT` is listed in 2026 as a top MIT media
+agent and its last commit is **2025-02-10 — 684 days ago**, predating the entire agentic-media wave
+this KB catalogues. `Softcatala/open-dubbing`: **536 days**.
+
+🥇🥇 **`168-R4` — in a roundup, verify the DATE before the licence.** A licence is a static fact an
+author can copy correctly from a badge; **maintenance is a live fact that goes stale between writing
+and reading**, and nothing in the roundup's prose ages with it.
+
+**Also measured, and it is this KB's own stalest cell:** `Hyperframes` is published here at **87,525★
+(2026-11-21)** and measures **114,276★** today — **+30.6 % in 35 days**. A secondary report of
+2026-12-14 put it at 102,712, consistent with the trajectory. ⚠️ Star cells in this KB are
+point-in-time and are not carried forward, so this is **staleness, not a defect** — but a 30 % drift in
+five weeks is the strongest argument yet for dating every star cell, which this KB already does.
+
+## Trend 775 (`#622`) — 🥇🥇 **My instrument broke four ways a TWELFTH consecutive pass, and the KB was right wherever it accused it**
+
+| # | break | mechanism | the KB was… |
+|---|---|---|---|
+| 1 | the must-miss control crashed the first run | inherited `len(r) if r else -1` — empty is falsy (`168-R1`) | 🥇 **right**: 62.7 % re-derives exactly |
+| 2 | four *Owner region* cells drafted from the projects' ORIGIN | `162-R4` + `161-R6` — **`ossrs/srs` declares `Canada`** (`168-R7`) | 🥇 **right**: the sweep's JSON held the true values all along |
+| 3 | `grep -c doblaje` = 0 over the reglamento | morphology — the stem `dobla` returns **4** (`168-R11`) | 🥇 **right**: the dubbing route was there |
+| 4 | `Tetrakern` read as a dead account | a `search/users` 422 is not non-existence; `ls-remote` says ALIVE (`168-R8`) | 🥇 **right**: the row is good |
+
+🥇 **A fifth was caught at the reporting layer rather than in the probe.** My summary script printed
+agent-layer owners as `UNCLASSIFIED-BY-PROBE` because they were absent from **both** arms of the
+platform partition — when they had simply **never been in the sample frame**. They were re-probed as
+their own batch (bare control **14/14**, `type:org` 6, `type:user` 8, **sum 14, zero refusals**) and
+only measured values were published. 🔴 **"Absent from the population" and "probed and refused" must
+never share a label** — it is the same error as reading a `000` as a 404.
+
+📌 **`168-R12`: the only reason breaks 2 and 5 did not ship is that every cell was read back out of the
+run's own JSON before commit.** That re-read is now the rule and not the habit.
+
+## Trend 776 (`#623`) — 🥇🥇 **`166-G2`'s number is superseded, its classification changed underneath it, and "58.2" is a captor that would have manufactured the answer**
+
+The publishing-residue gap has been deferred twice and is **attempted** this pass. `ec.europa.eu`
+answered **`000` for real and invented paths alike**; 🥇 **for the first time the blocker names itself** —
+the proxy trailer reads *`connect_rejected, HTTP 403 (this session's network settings don't allow this
+host)`*. `165-R14` reproduces a **fourth** time **with a cause**, so a `000` is a documented
+network-policy refusal, not a 404.
+
+**Via secondary sources only, three things moved under the figure:**
+
+1. 🔴 **The headline is now ~70.7 %** for the media section against an EU business average of **32.5 %**
+   (December 2026 release). **The 56.20 % this KB has argued about for three passes is the December
+   2025 vintage.**
+2. 🥇🥇 **The classification changed.** **NACE Rev. 2.1** creates a *new* section **J**, *"Publishing,
+   broadcasting, and content production and distribution activities"*, containing 58, 59 and 60 — **so
+   the new J is closer to a media figure than the old, and comparing J across vintages is `163-R2` by
+   construction.**
+3. 🔴 **The 4-digit cut still does not exist** — the table remains built on the **[J58-J60] aggregate**.
+   **So the gap's answer is structural: the residue cannot be priced from the published series at all.**
+
+🥇🥇 **`168-R13` — `58.2` is simultaneously a NACE code and a percentage value in the same dataset
+family.** Pages in this series show **Germany = 58.2** and **58.6** as *percentages of enterprises*,
+not as division 58.2 — so a probe for "58.2" returns **Germany's value**, and this KB has spent three
+passes naming "58.2 Software publishing" as the contaminant. **Added to the unusable-token list.**
+
+🔴 **Recorded as a decision, as nomination 4 required:** this is not a third deferral. It was attempted,
+the channel refused with a named cause, and the question **changed shape** — which is published rather
+than carried forward unchanged.
+
+## Nominations for pass 169 (media reads its own first)
+
+1. 🥇🥇🥇 **RE-PROBE THE REGLAMENTO AFTER THE CLOCK — `168-G2`, and it is the only dated obligation in
+   this KB.** The 180-business-day mandate of LFCA transitory *cuarto* expires **no earlier than
+   2027-01-29**; the weekday-only count reaches 180 on that date and *días hábiles* pushes it later.
+   **Every Mexican recommendation here — `Pattern 487`, `489`, `490` — is scoped against the
+   reglamento's absence.** **Prediction to seal: a `search/code` probe after that date still finds NO
+   mirror, because secondary legislation in this corpus lags its mandate** — in which case the finding
+   is **the delegation LAPSED**, which is a different and more sellable fact than pending.
+   **Mandatory: probe by STEM (`dobla`, not `doblaje`) per `168-R11`; treat the 5-hit
+   definition-inside-the-statute result as the captor it is; and re-read
+   `reviews/reglamentos_brechas_audit.json` for a changed `status`, since its own snapshot will have
+   moved.**
+2. 🥇🥇🥇 **COUNT WHAT THE UNPLACED SHARE IS MADE OF, because `168-R9` says the figure measures the
+   channel and this KB has never looked inside it.** 63.9 % and 62.7 % across two populations that
+   share almost nothing is a channel property; **the next question is whether the 477 are
+   systematically different from the 269** on an axis the probe *can* read — stars, age, licence
+   family, `type:org` share. **Prediction to seal: the unplaced and the placed differ by LESS THAN 10
+   points on `type:org` share, confirming `168-R9` from a second direction.** Falsifier: ≥ 10 points,
+   which would mean unplaceability tracks something real about the project after all.
+   **Mandatory: this is a comparison of two sets the probe already produced — no new sweep. Do NOT
+   re-run the 85-term oracle to answer it (`165-R9` forbids reading a cached census, and this one is
+   not a census but a partition already in `locations_platform.json`).**
+3. 🥇🥇 **GIVE THE GATE THE `168-R3` APACHE RULE, having first CHECKED IT IS NOT ALREADY THERE.** The
+   gate's byte fallback reads `if 11000 <= nbytes <= 12200: return "Apache-2.0"`, which **cannot see
+   `hyperframes` at 10,763 B** and would fall through to `None`. The structural test — nine numbered
+   sections, `APPENDIX` XOR filled `Copyright <year>` — is in prose in three files this pass and in **no
+   call path**, which is `166-R2` again. **Prediction to seal: wiring it changes ZERO published rows,
+   because this KB reads titles before bytes and the title is present.** Falsifier: ≥ 1 row changes.
+   🔴 **Mandatory, and it is the lesson of `168-R2`: `grep` the gate for the rule BEFORE writing it, and
+   publish the grep. Nomination 3 of pass 167 failed exactly this test.** And **RUN** the gate and
+   publish its exit code — installation, execution and *being committed* are three different claims
+   (`167-R11`, extended below).
+4. 🥇🥇 **INSTALL THE HOOK AS PART OF THE CALL PATH — `167-R11` needs a THIRD term.** Pass 167 fixed the
+   gate's *input* (the 256 KB `multi_hits.tsv` is committed, and ✅ **the gate consequently ran clean in
+   this pass's fresh clone: exit 0, 4,127 repos, 5,287 rows, 2,977-repo oracle, 0 defects**). But
+   **`.git/hooks/pre-commit` does not exist in a fresh clone** — git never clones hooks — so this pass
+   had to `cp` the committed file into place by hand. **`committed ≠ installed ≠ fires`.**
+   **Prediction to seal: a `make hooks`-style installer invoked at the START of the pass makes the
+   hook fire on the FIRST commit of the pass, which has not happened in any pass of this KB.**
+   Falsifier: the first commit still bypasses it.
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a SEVENTEENTH pass.** `152-R0` stands: an unattended pass may
+   BUILD and may not PUBLISH outward. **This pass holds a 2026 roundup recommending a 684-day-stale
+   project, a licence file with three word-level drifts from canonical Apache-2.0, two statutory
+   mirrors this KB now depends on that carry no licence of their own, a reglamento whose operative
+   clauses cite a repealed statute, and a Korean adoption date that two outlets report differently.**
+   No maintainer was contacted, no issue filed, nothing reported to GitHub, Eurostat, the Census
+   Bureau, the DOF or any directory. **Left for a human.**
+   ⚠️ **And one fact about this KB itself, for that human: `gmilano/media-kb` ships NO licence file.**
+   `repos/gmilano/media-kb` returns `license: null` and the working tree has no `LICENSE`, `LICENCE`
+   or `COPYING`. **A KB that publishes a verified licence column for 4,127 repositories grants nothing
+   for its own 20,477 rows.**
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a nomination's claim about the
+   NOMINATING pass's own artefacts** (`168-R2` — two of four were false, both checkable with one
+   `grep`); 🥇🥇🥇 **a control that is PRINTED rather than ASSERTED**, and any sentinel a success can
+   reach (`168-R1` — `len(r) if r else -1` makes empty and failed identical); 🥇🥇🥇 **a `search/*`
+   `total_count: 0` as non-existence** (`168-R5` — silent, unlike the 422 beside it); 🥇🥇 **a
+   `search/users` 422 as a dead owner** (`168-R8` — `ls-remote` says ALIVE; and it empties BOTH arms of
+   an exhaustive partition); 🥇🥇 **"absent from the sample frame" labelled as "probed and refused"**
+   (Trend 775); 🥇🥇 **an Apache-2.0 BYTE SPAN as a membership test** (`168-R3` — measured on unapplied
+   templates only; the applied file is 535 B shorter and more trustworthy); 🥇🥇 **a legal corpus probed
+   by the headline NOUN** (`168-R11` — `doblaje` 0, stem `dobla` 4, across a 34-year morphology gap);
+   🥇🥇 **the token `58.2` in any Eurostat ISOC table** (`168-R13` — simultaneously a NACE code and
+   Germany's percentage); 🥇 **a continuation clause read as preserving CROSS-REFERENCES** (`168-R10` —
+   it preserves text; the citations dangle into a repealed law); 🥇 **a roundup's `last push`**
+   (`168-R4` — right on licence 4/4, 684 days wrong on maintenance); 🥇 **a project's ORIGIN or
+   documentation language as its owner's region** (`168-R7` — `ossrs/srs` declares `Canada`; `162-R4`
+   committed by the pass citing it); plus all carried: a 403 read without its MESSAGE (`167-R1`), a
+   successful CLONE as push access (`167-R1` — ⚠️ **and note this pass's push SUCCEEDED, because
+   `add_repo` was called with `access:"push"` before the clone; the lesson is the ORDER, not the
+   outcome**), a qualifier oracle's silence as absence of DATA (`167-R2`), a REUSE `LICENSES/` shelf as
+   a grant (`167-R7`), the bare token `dub` (`167-R3`), a discriminant containing the token it
+   discriminates (Trend 758), a per-LINE grep for a licence grant verb (`167-R5`), a licence family from
+   a TITLE that does not exist (`167-R4`), `nohup …&`'s exit code as the job's (Trend 763), a bracket
+   expression over a multi-byte character (Trend 763), a transient failure as a structural refusal
+   (Trend 763), stars on a `created:>=` query (`167-R10`), secondary press's characterisation of a
+   statute (Trend 757), a correction table's quoted cell as a claim (`166-R1`), a Change License as the
+   present licence (`166-R3`), a rule in prose and not in the call path (`166-R2` — **and nominations 3
+   and 4 above exist to stop it recurring**), a table header by fixed look-back (`166-R5`), a rule cited
+   in a DOCSTRING (`166-R6`), a zero from a probe carrying TWO qualifiers (`166-R10`), a NACE division
+   that is not published (`166-R9`), the MIT byte formula without a year-span term (`166-R7`),
+   `github.com` as a liveness channel, a MANIFEST licence field as a grant (`165-R2`), a licence family
+   decided by a MENTION (`165-R1`), a gate reading a CACHED census (`165-R9`), a multi-repo test counted
+   by URL (`165-R6`), a licence cell read without its NEIGHBOURING COLUMN (`165-R7`), a case-SENSITIVE
+   family pattern (`165-R8`), a survey figure without its INSTRUMENT (`165-R5`), NAICS 51 or NACE J as a
+   MEDIA figure (**and `168-R13` now adds: not even the right J**), `raw` case-sensitivity applied to a
+   whole SLUG (`165-R3`), a `000` from a network-blocked host read as a 404 (`165-R14`, **fourth
+   reproduction, first with the blocker's own words**), a `NOTICE` read as a grant (`165-R12`), a
+   licence ABBREVIATION expected to match a title (`165-R13`), a zero from an instrument whose known
+   defect produces that zero (`164-R1`), a per-ROW repair in an append-only KB (`164-R2`), "Affero" as
+   an AGPL discriminant (`164-R3`), a licence cell attributed to a ROW not a REPO (`164-R4`),
+   `$(curl -s …)` as a byte measurement (`164-R6`), `NOASSERTION` as a claim of non-permissiveness
+   (`164-R7` — **applied twice this pass, to `ant-media` and `pimcore`**), `curl -sI`'s first header line
+   through a CONNECT proxy (`164-R11`), a table or cell identifier as a search key (`164-R12`), a
+   correction published as a new row while the defective row stays live (`163-R6`), an `UNKNOWN`
+   licence cell read as ABSENCE (`163-R7`), a NACE letter compared across vintages (`163-R2` —
+   **vindicated hard this pass: Rev. 2.1 redefines J**), a `search/code` 503 as a zero, a single SPDX
+   badge where dual licensing is common (`162-R7`), **a language as a proxy for a region** (`162-R4` —
+   **committed and caught this pass**), an instrument's output written before the instrument is run
+   (`161-R6` — **second consecutive pass to catch it inside itself**), a refusal from one endpoint as
+   evidence about another (`161-R2` — **seventeenth, and this pass adds two `search/*` endpoints
+   disagreeing about the same org in the same minute**), a stars-ordered shortlist as a sampling frame
+   (`Trend 693`), `git ls-remote` as evidence of PUSH access (`P72`), the MIT grant verb alone as
+   identity (`160-R1`), a nomination's claim about what is on disk (`158-P0` — **4,142 decayed to 4,159,
+   a FOURTH consecutive reproduction**), a `search/repositories` absence as evidence of non-existence
+   (`158-R1` — **and `168-R5` now splits the class in two: refused and silently empty**), the FIRST
+   licence file as identity when the second is DATED (`158-R3`), `gh api .../contents` as a retrieval
+   channel (`157-R3`, **seventeenth**), `pdftotext` without `-layout` (`157-R6`), a licence byte count
+   as an identity test (`148-R3` — **and `168-R3` extends it to Apache's lower bound**), `git ls-remote`
+   as proof of a current owner/name (`147-R3`), and a secondary roundup's stars or licence (**licence
+   right 4/4 this pass, breaking a 22-pass streak; `last push` wrong instead**).

@@ -34422,3 +34422,296 @@ defers to *"los términos que establezca el Reglamento"* and gives an authority 
 aplicable"* — **so there is a state authorisation route for dubbing, and this pass cannot say what it
 requires.** `search/code` reached the statute; the same channel has never been asked for its
 Reglamento.
+
+## Opportunities by region — pass 168 (2026-12-26): the PLATFORM-OWNERSHIP plane, **the first plane in this KB where the regional ranking INVERTS against the previous pass's, the first where LATAM is not zero, and the first where a delegated regulation is answered by its own transitory clock rather than by its text**
+
+> **Read the two measurement limits first, because they ration every figure below.**
+> **(1)** Owner placement uses pass 167's **test oracle** (`search/users` honours the `location:`
+> qualifier; `users/{login}` is refused as a path class). It confirms a guessed value and can never
+> enumerate the stored one, so **every unmatched owner is `UNPLACED-BY-PROBE`, never "has no
+> location"** (`167-R2`) — and that bucket is **477 of 746, 63.9 %**, larger than all three leading
+> regions combined.
+> **(2)** `ec.europa.eu` answered **`000` for real and invented paths alike**, so no Eurostat figure
+> below was read from Eurostat. 🥇 **For the first time this KB can quote the blocker instead of
+> inferring it:** the proxy's own trailer reads *`connect_rejected, HTTP 403 (this session's network
+> settings don't allow this host)`*. `165-R14` reproduces a **fourth** time, now with a named cause —
+> a `000` is a **network-policy refusal**, not a 404.
+
+### North America
+
+**Measured.** The three-statute picture carries unchanged and is restated because it is the only
+region where a pipeline must branch on jurisdiction *within* the region: **New York** (any synthetic
+performer, in force **2026-06-09**, AG-enforced, audio-only advertisements **excluded**),
+**California SB 1050** (signed 2026-09-16, operative **2027-01-01**, reaching a *prominent*
+AI-generated performer, **covering audio-only ads and AI voices**, no actual-knowledge requirement,
+framed as a False Advertising Law breach and so opening **private** enforcement), and **Hawaii**
+(near-identical, enacted July 2026). 🔴 **At the federal level nothing has been enacted** — a trade
+legal column states plainly that no federal AI statute is in force and that federal legislation
+remains a live topic, with SAG-AFTRA pressing on impersonation.
+
+**Adoption.** Treated as sentiment, not as a sector statistic: a **2026 broadcaster survey** reports
+**~45 %** expecting technology budgets to rise against **29 %** expecting cuts, and a vendor analyst
+report frames the question as no longer *whether* to adopt but how to convert experimentation into
+value. ⚠️ **Both are vendor or trade-body instruments and neither is a government series.** 🔴 **`166-G4`
+still stands: `census.gov` remains unreachable at the network layer** for real and invented URLs
+alike, so the **37.6 / 45.0 %** adoption disagreement this KB carries is unresolved a **third** pass.
+
+**Ownership.** **93 of 746** platform owners are placeable here — **12.5 % of the population, 34.6 % of
+those placed at all**, the region's **second** rank. Terms: `United States` 37, `USA` 11, `Canada` 10,
+`San Francisco` 8, `California` 7, `New York` 6. 🥇 **And the single most visibly Chinese repository in
+this KB's platform tier, `ossrs/srs`, has an owner who declares `Canada`** — see `168-R7`.
+
+**Opportunity.** 🥇 **Sell the per-state scope matrix, and sell it now because one trigger date is
+five days out.** `SB 1050` becomes operative **2027-01-01**. Three statutes, three triggers, two
+enforcement routes, one asset: the deliverable is **a decision table bound to the performer record of
+`Pattern 487`**, answering *audio-only?*, *prominent?*, *knowledge?*, *who enforces?* per release
+territory. **The institutional-ownership finding makes this sellable at the platform layer too** —
+72 % of platform dependencies have an organisation behind them, so a licensing or indemnity question
+has an addressee.
+
+### EMEA
+
+**Measured.** **Article 50 transparency duties have been in force since 2026-08-02**, with the
+**machine-readable marking** transition for systems already on the market pinned to **2026-12-02** —
+**now passed** — and that transition never postponed the **deployer** duties, which have applied since
+August. Exposure is **€15 m or 3 % of worldwide turnover**, whichever is higher. The Commission
+published a **Code of Practice on Transparency of AI-Generated Content on 2026-06-10**; it is
+**voluntary**, and signatories adopt its labelling solutions as the demonstration route.
+
+🥇🥇 **Two qualifications this KB had not recorded, and both narrow the duty for broadcasters.**
+**(1)** Media service providers under the **European Media Freedom Act** may rely on the **exception in
+Article 50(4), second subparagraph** by applying their **existing review and editorial procedures** —
+i.e. an established editorial process is itself the compliance artefact. **(2)** A legal analysis holds
+that entities which only **passively disseminate** content — which can include broadcasters — are
+**not deployers**, though they are encouraged to preserve labels applied upstream.
+🔴 **Against that, the same analysis warns that virtual presenters, synthetic set extensions and
+AI-assisted graphics may each amount to a deep fake** — so the exemption covers the *carriage* and not
+the *production* side of the same building.
+
+**Industry position.** The **EBU** and the private-broadcaster association wrote to the Commission in
+**June 2026** arguing the draft Article 50 guidelines define deepfakes so broadly that broadcasters
+would label large volumes of non-deceptive content, and asking for proportionate, technically workable
+standards; the association's paper also ties transparency to copyright, arguing rightsholders cannot
+identify uses of their works without granular transparency. ⚠️ **These are advocacy documents.**
+Separately, several Member States have called for a revision of the **AVMSD**.
+
+**🥇🥇🥇 `166-G2` advances without reaching Eurostat, and the number this KB has been arguing about is
+superseded.** Three things changed under the figure:
+1. 🔴 **The headline moved.** A December 2026 release puts the media section at **70.7 %** AI use
+   against an EU business average of **32.5 %** — second-highest of any sector. **The 56.20 % this KB
+   has carried for three passes is the December 2025 vintage.** ⚠️ Secondary sources only; the host is
+   network-blocked.
+2. 🥇🥇 **The classification itself changed.** **NACE Rev. 2.1** creates a *new* section **J**,
+   *"Publishing, broadcasting, and content production and distribution activities"*, containing
+   divisions 58, 59 and 60 — **so the new J is much closer to a media figure than the old one, and
+   comparing J across vintages is `163-R2` by definition.** The contamination question is no longer
+   *"does J contain software publishing"* but *"which revision is 70.7 % reported under"*.
+3. 🔴 **The 4-digit cut still does not exist.** The relevant table remains built on the **[J58-J60]
+   aggregate**, so the publishing residue cannot be priced from the published series at all.
+   **The gap's answer is therefore structural, not clerical**, and it is recorded as such rather than
+   deferred a fourth time.
+
+🥇🥇 **And a captor that would have manufactured the answer: `58.2` is simultaneously a NACE code and a
+percentage value in the same dataset family.** Dataset pages in this series show **Germany = 58.2** and
+**58.6** as *percentages of enterprises*, not as NACE division 58.2. **A probe for "58.2" in these
+tables returns Germany's value**, and this KB has spent three passes naming "58.2 Software publishing"
+as the contaminant. **Added to the unusable-token list.**
+
+**Ownership.** 🥇🥇🥇 **EMEA is where the platform layer is written: 137 of 746 — 18.4 % of the
+population and 50.9 % of everyone placed, more than the other three regions combined.** Terms:
+`Germany` 28, `France` 22, `London` 13, `United Kingdom` 12, `Berlin` 10, `Netherlands` 8,
+`Switzerland` 7, `Belgium` 7, `Italy` 6. **On the agent layer EMEA was second at 38.**
+
+**Opportunity.** 🥇 **Sell the editorial-procedure exemption as a documentation product, not a
+labelling pipeline.** The EMFA route rewards an institution that can *evidence* its existing review
+process; the deepfake definition is contested precisely because labelling everything is expensive.
+**The deliverable is an auditable editorial-decision log attached to the asset**, which is the same
+record `Pattern 487` already produces — and the region that would buy it is the region that **authors
+the platform code**, so the engagement is extension rather than replacement.
+
+### APAC
+
+**Measured.** **Korea's AI Framework (Basic) Act took effect 2026-01-22**, and a **broadcasting-specific
+ethics code** has followed: AI use must occur **under human management and supervision with final
+responsibility borne by the broadcaster**, and for **news** the label must be **displayed on screen
+while the AI-generated content is airing** — 🥇 **the most operationally specific labelling instruction
+any regulator in this KB has issued, because it binds the label to the airtime rather than to the
+file.** ⚠️ **One report dates the code's adoption to 2026-12-09 while others place it earlier; the
+date is flagged as unresolved rather than picked.** **China's Labelling Measures** have applied since
+**2025-09-01** (explicit and implicit labels, plus a separate prohibition on *removing* them) and a
+regulator-led campaign entered a **second enforcement phase** in 2026 covering AI-generated
+misinformation, impersonation, harmful content and violations involving minors. **Japan remains
+voluntary** — a framework law, not a labelling duty — alongside Singapore, Malaysia and the
+Philippines.
+
+**Ownership.** 🔴 **APAC's platform layer is Australian and Indian, not Chinese, and that inverts
+pass 167 twice over.** **34 of 746** placeable — **4.6 % of the population, 12.6 % of those placed**,
+the region's **third** rank, against **first** on the agent layer. Terms: **`Australia` 9**, `India` 6,
+`Singapore` 4, `Seoul` 3, `Korea` 3, `China` 3, `Beijing` 3, `Tokyo` 1, `Shanghai` 1.
+🥇🥇 **The five Chinese terms that summed to 52 on the agent layer sum to 7 here, and `Australia` alone
+beats all of them.** The region that writes the generative models does not write the plants.
+
+**Opportunity.** 🥇 **Sell the airtime-bound label, and build it on EMEA code.** Korea's on-screen
+duty cannot be satisfied by a file-level manifest: it needs the label composited into the **live**
+signal under human supervision, with the supervision itself evidenced. **That is a playout and
+show-control problem, and the permissive playout code is European** — so the engagement composes
+Korea's duty with EMEA's authorship, which is `Pattern 491` below.
+
+### LATAM
+
+🥇🥇🥇 **`167-G2` CLOSES, and not as "the delegation is unexercised". The Reglamento has a deadline, the
+deadline has not passed, and the 2001 reglamento of the repealed 1992 law is still applicable by an
+express continuation clause — which means the dubbing authorisation route EXISTS and is READABLE
+today.**
+
+**The probe, with controls.** `search/code` for `"Reglamento de la Ley Federal de Cine y el
+Audiovisual"` returns **5 hits**, and **every one of them is the statute defining the term**
+(`BEG-lag/leyes-mx :: leyes/lfca.md`, `OpenCodice/leyes-federales :: lfca/002.md`,
+`ingteranalvarez/lex-mx :: leyes/LFCA.md`, `lexifina/mexico-law :: …/art-002.md`,
+`renich/LeyesMexicanas :: federales/txt/LFCA.txt`). Controls in the same batch: the statute itself
+**73**, an invented statute **0**. 🥇 **So `168-P5`'s letter holds — no mirror of a reglamento *for this
+law* exists — and the captor is new and sharp: the NAME of a reglamento inside the law that delegates
+to it.** The broader phrase `"Reglamento de la Ley Federal de Cine"` returns **24**, and the extra 19
+are the reglamento of the **repealed 1992 `Cinematografía`** law, which the shorter phrase matches as a
+prefix.
+
+**And then the audit answered the question the text could not.** `CoyStan/lean-mexican-law ::
+reviews/reglamentos_brechas_audit.json` (**37,051 B**, `verified_date` **2026-12-13**, `base_commit`
+`46852ba75a7f`, **824 laws** scanned) carries an entry whose fields are the answer, verbatim:
+
+| field | value |
+|---|---|
+| `reglamento_title` | Reglamento de la Ley Federal de Cinematografia (**2001-03-29, 72 articles**) |
+| `abrogated_parent_name` | Ley Federal de Cinematografía (**1992**) |
+| `successor_title` | **Ley Federal de Cine y el Audiovisual**, published **2026-05-22** |
+| `abrogation_effective_date` | **2026-05-23** |
+| `mandate_quote` (transitory **cuarto**) | *"El Poder Ejecutivo Federal deberá expedir el Reglamento en un plazo no mayor de **180 días hábiles** contados a partir del día de la entrada en vigor de la presente Ley."* |
+| `continuation_quote` (transitory **quinto**) | *"Las disposiciones administrativas expedidas en esta materia, vigentes al momento de la publicación de este ordenamiento, **se seguirán aplicando en todo lo que no se oponga a la presente Ley**, en tanto se expidan las que deban sustituirlas."* |
+| `status` | **`orphaned_in_transition_window`** |
+| `replacement_deadline_date` | 🔴 **`null`** |
+
+✅ **The arithmetic was re-derived independently and matches**: weekdays from 2026-05-23 to the audit's
+snapshot = **145**, exactly what the audit publishes. To **2026-12-26** it is **155**. 🔴 **The audit
+leaves `replacement_deadline_date` null and this pass does not fill it**, because *días hábiles*
+requires the Mexican federal holiday calendar; the **weekday-only** 180th day is **2027-01-29**, and
+the true deadline is **later than that**, never earlier. 🥇 **So the delegation is not dormant — it is
+roughly five weeks from expiry, and an engagement scoped today will be scoped against a reglamento
+that does not yet exist.**
+
+🥇🥇🥇 **The surviving reglamento DOES carry the dubbing route, and it is a FILING, not a quality
+test.** Read from `BEG-lag/leyes-mx :: leyes/reg_lfcine.md` (**45,017 B**, front-matter declaring
+`published_dof: 2001-03-29`, `articles: 72`, `last_reform_dof: null`, a `source_sha256` of the
+diputados `.doc`, `retrieved: 2026-12-18`) — ⚠️ a declared provenance is not provenance
+(`3052-R8`, cross-KB), but it is checkable, which is more than most mirrors offer. The operative
+occurrences, verbatim:
+
+> *"m) La pretensión que se tenga de **doblar al español** las películas que se ubiquen en los
+> supuestos de los artículos 8 y 25 de la Ley;"*
+> *"El número de copias en su versión original o **dobladas al español**, en los casos en que la Ley lo
+> permita"*
+> *"La indicación, en su caso, de estar **subtitulada o doblada al español**"*
+
+🥇 **So the state's authorisation route is a DECLARED FIELD in an application, plus a registry entry and
+a certificate indication — not an assessment of who performed the dub.** `Pattern 489`'s `STOP` branch
+was conservative guesswork and is now replaced by a filing (`Pattern 490`).
+
+🔴 **The honest limb, and it is a real legal ambiguity, not a caveat.** The reglamento's dubbing clause
+cross-references *"los artículos 8 y 25 de **la Ley**"* — articles of the **abrogated 1992 statute**.
+The continuation clause keeps the text applicable *"en todo lo que no se oponga a la presente Ley"*
+while its internal citations point into a repealed instrument. 🥇 **A continuation clause preserves
+text, not cross-references** — which is exactly why the 180-day mandate exists, and exactly why a
+client should file against the *form* and seek confirmation on the *article numbers*.
+
+🥇🥇 **A second Mexican instrument this KB had never recorded, and it bites earlier than Article 29.**
+Amendments to the **Ley Federal del Derecho de Autor** and the **Ley Federal del Trabajo** were
+published **2026-05-14** — eight days before the LFCA — and they **remove AI-related uses from the
+rights an audiovisual production contract grants automatically**, so those uses now require a
+**separate written agreement**. ⚠️ Secondary (law-firm) sourcing; the articles were not read.
+🔴 **This is a contracting duty, not a labelling one, and it attaches at signature rather than at
+delivery** — meaning a studio can breach it before any AI has been run.
+
+**Elsewhere in the region, informed gaps rather than silence.** **Brazil**: no comprehensive AI
+statute; **PL 2.338/2023** passed the Senate and was awaiting a rapporteur's opinion in a Chamber
+special committee as of **July 2026**; the operative rule for synthetic media is **electoral** —
+**TSE Resolution 23.755/2026** on deepfakes and synthetic content in electoral advertising — beside
+**Decree 12.975/2026** (legal representative and seat in Brazil, reporting channel, measures against
+artificial distribution networks). **Colombia**: **Law 2502 of 2025** *defines* a deepfake as a false
+audiovisual record made or altered with AI — a definition without a media-sector duty attached.
+**Argentina**: 🔴 **still no enacted instrument** — a light-touch, sector-specific posture focused on
+public administration and the judiciary, atop a **data-protection law from 2000 that has never been
+updated**; pass 167's finding of organised guild pressure without legislation **carries unchanged**.
+
+**Ownership.** 🥇🥇🥇 **LATAM is NOT zero on the platform layer: 7 of 746 placeable owners** —
+`Brazil` 4 (`conre3`, `jeffersongoncalves`, `ntworm`, `rrsarq`), `Brasil` 2 (`leandropericles`,
+`okfn-brasil`), `Uruguay` 1 (`URUWorks`). **Against the agent layer's controlled zero**, this is the
+first non-zero LATAM owner count in this KB's history of owner probes (`168-P4` HITS).
+🥇🥇🥇 **And the Uruguayan one builds subtitling** — `URUWorks/TeroSubtitler`, **MPL-2.0, 16,725 B,
+476★, pushed 2026-12-26** — which is **exactly the limb of localisation Article 29 leaves lawful**,
+since the statute reaches `doblaje` only and the incentive article treats *subtitulaje* as a separate
+act.
+
+**Opportunity.** 🥇🥇🥇 **File the dub; build the subtitles; and do both before the reglamento lands.**
+The compliant Mexican engagement now has three parts rather than one: **(a)** the accessibility
+pipeline on the statute's own `herramientas tecnológicas` carve-out, **(b)** a **performer record**
+proving any dub was human *and* the **declaration** the 2001 reglamento requires, and **(c)** a
+**contract register** for the 2026-05-14 copyright/labour amendment, because that duty attaches at
+signature. 🥇 **The subtitling half can be built on a LATAM-authored, MPL-2.0 codebase** — the only
+plane in this KB where the lawful limb, the regional statute and a placeable regional owner coincide.
+
+## Pass 168 (2026-12-26) — cross-region reading: **the ranking inverted against the pass before it, which means "where the code is" is a property of the LAYER and not of the industry — and the only thing stable across both layers is that most owners cannot be placed at all**
+
+**1. One industry, two layers, two opposite geographies.** Ranked by placeable owners:
+
+| rank | platform layer (746 owners) | agent layer (319 owners, pass 167) |
+|---|---|---|
+| 1 | **EMEA 137** (50.9 % of placed) | **APAC 60** (50.4 % of placed) |
+| 2 | North America 93 | EMEA 38 |
+| 3 | APAC 34 | North America 21 |
+| 4 | LATAM 7 | LATAM 0 |
+
+🥇🥇🥇 **The top and third ranks swap outright, and within APAC the decomposition swaps too** — China +
+Beijing + Shanghai + Hangzhou + Shenzhen = **52** on the agent layer, **7** here, where `Australia` 9
+leads. **This KB has published a "regional" reading of M&E open source for 167 passes. It now has to
+say which layer it means**, because the generative layer is APAC-authored and the infrastructure layer
+is EMEA-authored, and an engagement that composes both is sourcing from opposite hemispheres.
+
+**2. The headline number is the one nobody can act on, a SECOND consecutive pass, and it is stable
+across two unrelated populations.** **477 of 746 — 63.9 % — are `UNPLACED-BY-PROBE`**, against
+**62.7 %** on the agent layer: **a 1.2-point difference between populations that share almost no
+members and differ by 48.5 points in composition.** 🥇🥇 **A statistic that survives that much change in
+its population is measuring the channel, not the subject.** `UNPLACED-BY-PROBE` is a property of how
+GitHub accounts declare themselves, and this KB should stop expecting any plane to improve it.
+🔴 **And it remains a ceiling, not a measurement** — a test oracle cannot distinguish *no location*
+from *a location I did not guess* (`167-R2`), so LATAM's 7 is a floor and its former 0 never meant
+"no LATAM owner".
+
+**3. The real asymmetry was on an axis no nomination named.** Placement is flat across owner type on
+**both** layers — **1.8 points** (agent) and **1.4 points** (platform) — while *composition* differs by
+**48.5 points**: **72.0 % Organization** here against **23.5 %** there. 🥇🥇🥇 **So the question "who
+owns the code" has a strong answer and the question "where are they" has none**, and pass 167's
+`verticals/solutions.md` prose reached for the second when its instinct was about the first. **Both
+`168-P2` and `168-P3` — my own attempts to rescue that prose — are refuted, and the refutations are
+the finding.** 📌 **For the TENTH consecutive pass of this KB the REFUTED lines produced the headline.**
+
+**4. The regulation and the authorship are no longer inverse — they are ORTHOGONAL.** Pass 167 found
+the two "very nearly reversed" on the agent layer. On the platform layer **EMEA leads both** the
+authorship ranking and the regulatory-development ranking, while **LATAM holds the strictest
+instrument and now has 7 owners instead of 0**, and **APAC holds the most specific labelling duty with
+the third-largest authorship**. 🥇 **The clean inverse of pass 167 was a property of one layer, and
+generalising it would have been wrong within a single pass.**
+
+**5. LATAM is not thinnest, an EIGHTH consecutive pass — and this pass it is first on *three* axes.**
+It supplies **the only closed gap** (`167-G2`), **the only verbatim operative text** (the 2001
+reglamento's dubbing clauses), **the only running statutory clock** (180 días hábiles, ~5 weeks out),
+and **the only coincidence in this KB of a lawful limb, a regional statute and a placeable regional
+owner** (`URUWorks/TeroSubtitler`, MPL-2.0, Uruguay). It remains last on authorship volume. 🥇 **"Thinnest"
+must be said per axis — instrument, primary text, adoption figure, authorship and now *regulatory
+clock* are five different rankings**, and LATAM leads four of them.
+
+**6. Nominations are stated in `intel/trends.md` under `## Nominations for pass 169`.** The regional
+one is stated here because it is a regional claim: 🔴 **`168-G2` — the Reglamento will be published, or
+will lapse, inside the next pass's window.** The 180-business-day mandate expires no earlier than
+**2027-01-29**, and every Mexican recommendation in this KB — `Pattern 487`, `489`, `490` — is scoped
+against its absence. **The next pass that runs after that date must re-probe `search/code` for a
+mirror before repeating any of them**, and must read a non-publication as **the delegation lapsing**,
+which is a different and more sellable fact than the delegation being pending.

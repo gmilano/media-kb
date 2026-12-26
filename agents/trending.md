@@ -9,6 +9,93 @@ updated: 2026-12-26
 > Newest section first. **Nothing below is ever rewritten** — that history is the only way to see
 > which projects actually sustained momentum and which spiked and died.
 
+## 2026-12-26 (pass 168) — 🥇🥇🥇 **the roundups got the licence right 4 of 4 and broke a 22-pass streak — and the column they got wrong instead is `last push`, where a 2026 "top MIT media agent" list is recommending a repo whose last commit is 684 days old**
+
+**This is the first pass in twenty-three where a secondary roundup's licence claim survived
+file-level verification, and it survived it four times.** `168-P10` is **REFUTED**, and the refutation
+is the finding: the thing to distrust in a roundup has **moved column**.
+
+| repo | roundup said | file-verified | bytes | verdict |
+|---|---|---|---|---|
+| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | MIT | **MIT** | 1,067 | ✅ roundup right |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | MIT | **MIT** | 1,134 | ✅ roundup right |
+| [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Apache-2.0 | **Apache-2.0** | 11,357 | ✅ roundup right |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | AGPL-3.0 | **AGPL-3.0** | 33,902 | ✅ roundup right |
+
+Two of the same roundups also **declined** to claim a licence they had not checked — *"Open Vision
+Agents (Stream) … I didn't confirm its license"* — and correctly qualified two others (Dify's
+Apache-derived licence with added conditions; Crush's Functional Source License that converts to MIT
+on schedule). 🥇 **A roundup that says "I did not check" is doing the thing this KB spent twenty-two
+passes wishing roundups would do.**
+
+### And here is the column that failed instead
+
+| repo | ★ (measured 2026-12-26) | last push | stale | still listed in 2026 as a top agent? |
+|---|---|---|---|---|
+| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8,296 | **2025-02-10** | **684 days** | 🔴 **yes** |
+| [Softcatala/open-dubbing](https://github.com/Softcatala/open-dubbing) | 443 | 2025-07-08 | 536 days | yes |
+| [zeta-loop/subvela](https://github.com/zeta-loop/subvela) | 16 | 2026-08-16 | 132 days | listed as *"preparing its first public release"* |
+
+🥇🥇 **`168-R4` — in a roundup, verify the DATE before the licence.** The licence is a static fact an
+author can copy correctly from a badge; **maintenance is a live fact that goes stale between writing
+and reading**, and nothing in the roundup's own text ages with it. `ShortGPT`'s README still reads as
+current and its last commit predates the entire 2026 agentic-media wave this KB has been cataloguing.
+
+🔴 **`subvela` is flagged, not recommended.** Its README says it is *"being prepared for its first
+public open-source release"*, it ships a **Windows installer on its Releases page**, it has **16★**,
+and its last push is **132 days** old. That is three of the four markers of the impersonation cluster
+`167-R10` found (recency + installer + low star + unverifiable claim) and **one marker short** — it
+names no real commercial product. It is listed here as a **watch item with the pattern stated**, and
+is deliberately **not** added to `agents/top.md`.
+
+### The agents verified by FILE this pass
+
+All licences below were read from the file, whitespace-normalised before matching the grant verb
+(`167-R5`), with the AGPL discriminant read from the **remote-network-interaction clause** and never
+from the word *"Affero"* (`164-R3`).
+
+| agent | repo | licence (file-read) | bytes | ★ | last push |
+|---|---|---|---|---|---|
+| MoneyPrinterTurbo | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | MIT | 1,061 | 150,927 | 2026-12-26 |
+| Hyperframes | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 (**applied**, see `168-R3`) | 10,763 | 114,276 | 2026-12-26 |
+| DeerFlow | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | MIT | 1,134 | 86,806 | 2026-12-26 |
+| VideoLingo | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Apache-2.0 | 11,357 | 19,832 | 2026-12-26 |
+| whisperX | [m-bain/whisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause | 1,297 | 27,181 | 2026-12-24 |
+| ShortGPT | [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | MIT | 1,067 | 8,296 | 🔴 2025-02-10 |
+| auto-subs | [tmoroney/auto-subs](https://github.com/tmoroney/auto-subs) | MIT | 1,068 | 4,718 | 2026-12-13 |
+| llm-subtrans | [machinewrapped/llm-subtrans](https://github.com/machinewrapped/llm-subtrans) | MIT | 1,071 | 680 | 2026-12-23 |
+| Tero Subtitler | [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | **MPL-2.0** | 16,725 | 476 | 2026-12-26 |
+| open-dubbing | [Softcatala/open-dubbing](https://github.com/Softcatala/open-dubbing) | Apache-2.0 | 11,325 | 443 | 🔴 2025-07-08 |
+
+🥇🥇🥇 **`Hyperframes` is this KB's own stalest cell and the correction is large.** This file has been
+publishing **87,525★ (2026-11-21)**; measured today it is **114,276★** — **+30.6 %** in 35 days. A
+secondary report dated **2026-12-14** put it at **102,712**, which is consistent with the trajectory
+rather than in conflict with it. ⚠️ Star counts in this KB are **point-in-time and are not carried
+forward**, which is why this is a staleness correction and not a defect — but a 30 % drift in five
+weeks is the strongest argument yet for dating every star cell, which this KB already does.
+
+🥇🥇 **`168-R3` — an Apache-2.0 file SHORTER than the canonical span is usually APPLIED, not
+truncated.** `heygen-com/hyperframes :: LICENSE` is **10,763 B**, which is **535 B below the floor of
+the 11,298–11,925 B span `167-R6` published**, and this KB's own catalogued row therefore violates
+this KB's own published span. It is nevertheless **canonical Apache-2.0**: all **nine** numbered
+sections present, `TERMS AND CONDITIONS` ×2, the patent grant reading *"applies only to **those**
+patent claims"* exactly as canonical. What is missing is the **APPENDIX** — the *instructions* for
+applying the licence — replaced by the filled line **`Copyright 2026 HeyGen, Inc.`**, which is
+precisely what the appendix tells a licensee to do.
+
+> **The discriminant is `APPENDIX` XOR a filled `Copyright <year>` line, never the byte count.**
+> Measured: `hyperframes` appendix 0 / filled 1; `GetStream/Vision-Agents` and `OpenTimelineIO` both
+> appendix 1 / filled 0, both **11,357 B**. 🥇 **`167-R6`'s span was measured on UNAPPLIED templates
+> only, so it can never have been a membership test** — and the *applied* file, the shorter one, is
+> the more trustworthy of the two. This is pass 167's `krita` finding exactly inverted: there an
+> unfilled template was a false grant; here a filled grant looks like a defective file.
+
+⚠️ **And it is hand-edited, which the byte count also cannot tell you.** Three word-level drifts from
+canonical survive in the operative text: *"submitted to **the** Licensor"*, *"received by **the**
+Licensor"*, and §4(d)'s *"excluding **any** notices"* where canonical reads *"excluding **those**
+notices"*. The grant is unaffected; the file is **not byte-identical to any canonical copy**, and a
+licence that has been retyped is worth saying so about.
+
 ## 2026-12-26 (pass 167) — 🥇🥇🥇 **the plane is written in China and governed in Mexico: 60 of 319 permissive owners place to APAC, ZERO place to LATAM against controls that find 272,989 Brazilians, and 62.7 % cannot be placed at all**
 
 **The channel finding comes first, because it rations every number below.** `166-G5` asked who owns

@@ -10,6 +10,68 @@ updated: 2026-12-26
 > Distinct from `agents/trending.md`: this file tracks **infrastructure and platform** repos.
 > (Until this pass the two files were byte-identical — that defect is fixed here.)
 
+## 2026-12-26 (pass 168) — 🥇🥇🥇 **`search/*` gives three different answers for three live, readable repositories — a number, a zero, and a 422 — so every census this KB has built on it has been silently dropping repos in two different ways**
+
+The platform sweep needed star counts for 22 repositories whose licence files this pass had **already
+read byte-for-byte from `raw`** and whose existence `git ls-remote` had **already confirmed**. Three
+of those 22 did not come back, and they did not fail the same way.
+
+| repo | `git ls-remote` | `raw` LICENSE | `search/repositories` | class |
+|---|---|---|---|---|
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | ALIVE | 1,061 B | **150,927★** | ✅ served |
+| [GetStream/Vision-Agents](https://github.com/GetStream/Vision-Agents) | ALIVE | **11,357 B** | 🔴 **422 Validation Failed** | **refused** |
+| [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | ALIVE | **1,065 B** | 🔴 **`total_count: 0`** | **served-but-empty** |
+
+🥇🥇🥇 **`168-R5` — a `search/*` absence and a `search/*` refusal are different failures and neither is
+an absence of the repository.** The 422 message — *"the resources do not exist **or you do not have
+permission to view them**"* — is a disjunction, and this pass can prove the first branch false for
+`GetStream/Vision-Agents`: its Apache-2.0 file was downloaded, counted at 11,357 B and matched clause
+by clause in the same session. 🔴 **A zero is worse than the 422**, because the 422 at least announces
+itself: `total_count: 0` is indistinguishable from a genuine non-existence and no error is raised.
+This extends `158-R1` from *"a `search/repositories` absence is not evidence of non-existence"* to
+*"and it arrives in at least two shapes, only one of which looks like a failure."*
+
+**The owner axis does it too.** `Tetrakern` — an owner cited in `verticals/solutions.md` — returns
+**422 in every casing probed** (`user:Tetrakern`, `user:tetrakern`, each with and without `type:`),
+while `git ls-remote https://github.com/Tetrakern/fictioneer` answers **ALIVE**. 🔴 **This pass's first
+reading of that 422 was "a dead account", and it was wrong; the KB's row is right.** The honest label
+is `UNCLASSIFIED-BY-PROBE`, the owner-type twin of pass 167's `UNPLACED-BY-PROBE`.
+
+🥇🥇 **Which kills a claim this pass nearly published.** The `type:org` / `type:user` partition is
+*logically* exhaustive — every GitHub account is exactly one — so I had planned to publish it as the
+**complete** counterpart to the location test oracle, and to read its one defector as a liveness
+signal. **It is not complete.** A 422 removes a login from **both** arms at once, so even an
+exhaustive partition has a refusal class, and `org + user = 745 of 746` is **745 classifiable + 1
+refused**, never 745 live + 1 dead.
+
+### Foundational repos verified by file this pass
+
+| repo | licence (file-read) | bytes | ★ | last push | layer |
+|---|---|---|---|---|---|
+| [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) | Apache-2.0 | 11,357 | 2,189 | 2026-12-18 | timeline interchange |
+| [ossrs/srs](https://github.com/ossrs/srs) | MIT | 1,086 | 29,542 | 2026-12-24 | streaming server |
+| [owncast/owncast](https://github.com/owncast/owncast) | MIT | 1,073 | 11,782 | 2026-12-26 | self-hosted live |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | **AGPL-3.0** | 33,902 | 5,220 | 2026-12-24 | video portal / DAM |
+| [ant-media/Ant-Media-Server](https://github.com/ant-media/Ant-Media-Server) | ⚠️ **not determinable** | — | 4,752 | 2026-12-26 | low-latency streaming |
+| [pimcore/pimcore](https://github.com/pimcore/pimcore) | ⚠️ **not determinable** | — | 3,903 | 2026-12-26 | DAM / PIM |
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** | 35,141 | 333 | 2026-12-18 | broadcast MAM + automation |
+| [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) | **MPL-2.0** | 16,725 | 476 | 2026-12-26 | subtitle authoring |
+
+⚠️ **"Not determinable" is a statement about two channels agreeing, not about the repositories.** For
+`ant-media` and `pimcore` the file probe reached **35 paths each** (7 spellings × 5 branches:
+`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENSE-COMMUNITY.md`, `license.md` over `main`,
+`master`, `develop`, `ant-media`, `11.x`) and found **nothing**, *and* the GitHub badge independently
+returns **`NOASSERTION`** for both. 🥇 **Two channels agreeing that no licence sits at a standard path
+is a much stronger reading than either alone** — and per `164-R7` it is still **not** a claim of
+non-permissiveness. A secondary source states Pimcore's Community Edition moved to **POCL**; that is
+consistent with `NOASSERTION` and is **not** published here as the licence, because no file was read.
+
+🔴 **`nebulabroadcast/nebula` settles an open question in this KB's favour.** A 2026 roundup search
+for an MIT/Apache broadcast MAM returned Nebula as *"the closest fit … the results didn't state its
+licence"*. Read from the file it is **GPL-3.0, 35,141 B** — so the standing finding holds a further
+pass: **M&E has no permissively-licensed turnkey platform.** The one broadcast-grade MAM in the
+open-source field is copyleft, as are the video portals beside it.
+
 ## 2026-12-26 (pass 167) — 🥇🥇🥇 **107 repos carry two or more licence files, the pass-166 instrument could see 37 of them, and the class it was hunting is a singleton anyway**
 
 Sweep: **4,142 slugs × 15 spellings → 3,614 files in 3,504 repos.** Measured **before the first

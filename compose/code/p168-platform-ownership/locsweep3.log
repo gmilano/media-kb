@@ -1,0 +1,19 @@
+population=746 batches=19
+CONTROLS {"bare_batch0": [40, 40, null], "known_positive_US": [3, null], "must_miss_Antarctica": [0, null]}
+stage0 org=537 user=208 sum=745/746 overlap=0 errors=0
+stage1 APAC            placed=34
+stage1 EMEA            placed=137
+stage1 North America   placed=93
+stage1 LATAM           placed=7
+stage1 TOTAL placed=269/746
+stage2 APAC            terms resolved
+stage2 EMEA            terms resolved
+stage2 North America   terms resolved
+stage2 LATAM           terms resolved
+
+PLACED=269/746 (36.1%)
+UNPLACED-BY-PROBE=477 (63.9%)   [agent layer p167: 62.7%]
+per-region: {'APAC': 34, 'EMEA': 137, 'North America': 93, 'LATAM': 7}
+cross type x placement: {"Organization": [196, 537, 36.5], "User": [73, 208, 35.1]}
+multi-region (ambiguous) = 2
+errors: 0 type_errors: 0

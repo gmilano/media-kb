@@ -1,0 +1,5 @@
+Huanshere/VideoLingo
+Softcatala/open-dubbing
+machinewrapped/llm-subtrans
+tmoroney/auto-subs
+zeta-loop/subvela

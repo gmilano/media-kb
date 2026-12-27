@@ -1,0 +1,6491 @@
+[
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "ASRIDK_eurodata",
+  "bytes": 1379,
+  "sha256": "d3e13d31e32a5a2d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "CommonsDB_commonsdb-registry-viewer",
+  "bytes": 1510,
+  "sha256": "4df4e4fb7c4525c3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "Dicklesworthstone_franken_textiles",
+  "bytes": 3939,
+  "sha256": "32a82e0a5754e72e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License (with OpenAI/Anthropic Rider)"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "GPUOpen-LibrariesAndSDKs_RadeonProRenderUSD",
+  "bytes": 12875,
+  "sha256": "91b65f8cb56268c8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "JeffersonQin_YuzuMarker",
+  "bytes": 1436,
+  "sha256": "6da5f530aea7c432",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "JimmXinu_FanFicFare",
+  "bytes": 46701,
+  "sha256": "b689f43ea9b8207c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "The code in fanficfare and webservice are under the Apache License."
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "Mailu_Mailu",
+  "bytes": 1273,
+  "sha256": "ffa133ab3d38c640",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "NatLibFi_Skosmos",
+  "bytes": 1376,
+  "sha256": "21a343cf82c5d6eb",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Skosmos is licensed under the MIT License. License text below."
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "NousResearch_hermes-agent",
+  "bytes": 1540,
+  "sha256": "15557f5853f39062",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "Sofie-Automation_sisyfos-audio-controller",
+  "bytes": 1297,
+  "sha256": "8c685d6943699eba",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "Springwald_AnimatronicWorkbench-AWB",
+  "bytes": 2104,
+  "sha256": "af71295501a01cd4",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "StephenAbbott_opencheck",
+  "bytes": 1262,
+  "sha256": "8aa4a7d8acec85fa",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "UniversalViewer_universalviewer",
+  "bytes": 1227,
+  "sha256": "9817535b153212d5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "VIPL-SLP_VAC_CSLR",
+  "bytes": 13232,
+  "sha256": "085a680255b173b2",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "ZLMediaKit_ZLMediaKit",
+  "bytes": 1597,
+  "sha256": "f72306cf6ff044c7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "a-und-b_ComfyUI_EU_AI_Label",
+  "bytes": 1330,
+  "sha256": "e2385479c72e727c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "ableplayer_ableplayer",
+  "bytes": 1359,
+  "sha256": "9685342145f43a4c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "ahujasid_blender-mcp",
+  "bytes": 1410,
+  "sha256": "8fc319ada2612830",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MCP for Blender was released under the MIT License below up to and including"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "ahujasid_mcp-for-blender",
+  "bytes": 1410,
+  "sha256": "8fc319ada2612830",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MCP for Blender was released under the MIT License below up to and including"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "apache_druid",
+  "bytes": 19315,
+  "sha256": "959a5aeb3c92c52d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "apache_incubator-kie",
+  "bytes": 34595,
+  "sha256": "ba9eee618f111fdb",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "apache_incubator-kie-optaplanner",
+  "bytes": 16989,
+  "sha256": "ab899a206188e749",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "apache_jena",
+  "bytes": 13065,
+  "sha256": "4a18f6460eb65e95",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "apache_tika",
+  "bytes": 33976,
+  "sha256": "53672d3e4a85de21",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "apache_trafficserver",
+  "bytes": 28342,
+  "sha256": "a99cafe309f070d9",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "bitfocus_companion",
+  "bytes": 7059,
+  "sha256": "9466786feb85aa6e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "### PART 1: The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "buriedsignals_spotlight",
+  "bytes": 1940,
+  "sha256": "48664411e895a579",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "casbin_casbin",
+  "bytes": 12602,
+  "sha256": "0fa497ee86d2cfc7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "deepnest-next_deepnest",
+  "bytes": 1366,
+  "sha256": "479c0e6c9160265d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "devochkaskustikom_ddex-ern-382-mcp",
+  "bytes": 1311,
+  "sha256": "b32dfdcd7b833c5c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "dlsandy_Transub",
+  "bytes": 1311,
+  "sha256": "43df12ca53852f17",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License (Core)"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "duplicati_duplicati",
+  "bytes": 1743,
+  "sha256": "d6a06ab0b9328824",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "fabricjs_fabric.js",
+  "bytes": 1243,
+  "sha256": "eda412692b739829",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "google_draco",
+  "bytes": 13898,
+  "sha256": "d3709b0fb4b8a94b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "google_or-tools",
+  "bytes": 12419,
+  "sha256": "5dc80eb1dfbfac9e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "hpcaitech_Open-Sora",
+  "bytes": 29803,
+  "sha256": "6d9037ce1eadfa11",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "imranbru99_laravel-fleet-management",
+  "bytes": 1425,
+  "sha256": "447bd72d445ee0f4",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "kebabkenraali_super8-fixer",
+  "bytes": 1534,
+  "sha256": "e910c8b19b1a44a1",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "leandropericles_hr-nr1-mental-health-agent",
+  "bytes": 1253,
+  "sha256": "14ed3b1490bd98a0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "mitre_caldera",
+  "bytes": 15888,
+  "sha256": "133eeb85b43f9f3a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "netease-youdao_EmotiVoice",
+  "bytes": 14337,
+  "sha256": "df0cd5dada5267fd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "opensanctions_opensanctions",
+  "bytes": 1208,
+  "sha256": "f5c67549666b9d8f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "pmaher86_blacksquare",
+  "bytes": 1307,
+  "sha256": "7527e0e47ce93531",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "qiutongxue_oba-live-tool",
+  "bytes": 1287,
+  "sha256": "25eaaf37054fcf36",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "radiatoryang_merino",
+  "bytes": 1308,
+  "sha256": "2145b3433c21b73e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "rdkcentral_Lightning",
+  "bytes": 19348,
+  "sha256": "7748ec21b60e0cbf",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "rdkcentral_Thunder",
+  "bytes": 15660,
+  "sha256": "859f7f1d42bc9697",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "rdkcentral_rdkservices",
+  "bytes": 12818,
+  "sha256": "abf33f20c53d7cc6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "recommenders-team_recommenders",
+  "bytes": 1212,
+  "sha256": "c1aa802509871944",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "shaka-project_shaka-player",
+  "bytes": 14924,
+  "sha256": "20ce2eba547fd0a8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "tetsujin28_bandua",
+  "bytes": 2841,
+  "sha256": "669e72917d67f7fa",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "thegreenwebfoundation_co2.js",
+  "bytes": 12678,
+  "sha256": "e109b3e89ecf5ae4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "withastro_astro",
+  "bytes": 3628,
+  "sha256": "4aa72be797aad0e5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p174-absent-exemplar/bodies",
+  "file": "x007xyz_flycut-caption",
+  "bytes": 1758,
+  "sha256": "1c3cba52af40040b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "AcademySoftwareFoundation_MaterialX",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "AcademySoftwareFoundation_openvdb",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "AcademySoftwareFoundation_rez",
+  "bytes": 10176,
+  "sha256": "1195dff0c1a0a89b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "AcademySoftwareFoundation_xstudio",
+  "bytes": 10749,
+  "sha256": "3b81e3cc06ad5bce",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "AsuharietYgvar_AppleNeuralHash2ONNX",
+  "bytes": 10902,
+  "sha256": "f268196c3609b25d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Bilbycast_bilbycast-mxl-rs",
+  "bytes": 10631,
+  "sha256": "9fa4db601fdff66d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Edmon02_armenian-video-dubbing",
+  "bytes": 10778,
+  "sha256": "54e52e08f1b3db55",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Eyevinn_srt-whep",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Eyevinn_strom",
+  "bytes": 10841,
+  "sha256": "9be2e7cde29af0b3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Eyevinn_whip",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "IABTechLab_adscert",
+  "bytes": 10775,
+  "sha256": "68dd39b56c750ba5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "IQSS_dataverse",
+  "bytes": 10889,
+  "sha256": "194b865caa806471",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "The Dataverse software is licensed under the Apache License, Version 2.0 (the \"License\"); "
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "International-Data-Spaces-Association_ids-specification",
+  "bytes": 10172,
+  "sha256": "59899c6091b54058",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Jiboyu78_AIGClable",
+  "bytes": 1513,
+  "sha256": "0b852d8ecf5d0967",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "KyaniteLabs_kinocut",
+  "bytes": 10733,
+  "sha256": "733474b93e5df201",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "MengeCrowdSim_Menge",
+  "bytes": 10852,
+  "sha256": "b6ba78c52ebb21c8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "NeTRuNNeRGLiTCH_manga-cleaner",
+  "bytes": 10730,
+  "sha256": "a37dabcebdf52087",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "OpenAssetIO_OpenAssetIO",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "OpenMoonRay_openmoonray",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "PortSwigger_bypass-bot-detection",
+  "bytes": 10831,
+  "sha256": "3f7ad2906b0fd27e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "RenderKit_ospray",
+  "bytes": 10143,
+  "sha256": "5df2a0d87d6c562f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Rikorose_DeepFilterNet",
+  "bytes": 10837,
+  "sha256": "1eaee808c5fb6b4e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "SafetyMP_Autonomous-EHS-Management",
+  "bytes": 10831,
+  "sha256": "1f28d90fd1428bd6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "SignalK_signalk-server",
+  "bytes": 10172,
+  "sha256": "59899c6091b54058",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Stellar-Soroban_stellar-seat",
+  "bytes": 10292,
+  "sha256": "39ad83c0bfa5634e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "TechTharun_foodguard",
+  "bytes": 744,
+  "sha256": "a3ccc8407ed11872",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "ThingEngineer_ApexPyro",
+  "bytes": 10947,
+  "sha256": "4458503dd48e88c4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "Unbabel_COMET",
+  "bytes": 9693,
+  "sha256": "33022594d5a8c22a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "WhimsicalCoder_dooh-bid-validator",
+  "bytes": 10760,
+  "sha256": "9feac56c6c5885ff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "adbar_trafilatura",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "alabou_NMOS-Reference",
+  "bytes": 10770,
+  "sha256": "1bea5c455109dab8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "arx-deidentifier_arx",
+  "bytes": 10351,
+  "sha256": "eb3d7b5485466acb",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "asadullah48_accessai",
+  "bytes": 10838,
+  "sha256": "ce71d07e0d62ebc0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "atelier-socle_podcast-feed-maker",
+  "bytes": 10763,
+  "sha256": "6c1a88041dca98e5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "awslabs_amazon-s3-find-and-forget",
+  "bytes": 10142,
+  "sha256": "09e8a9bcec806710",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "awslabs_graphstorm",
+  "bytes": 10142,
+  "sha256": "09e8a9bcec806710",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "bbc_simorgh",
+  "bytes": 10715,
+  "sha256": "05eed7e129eadecc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "bilibili_DanmakuFlameMaster",
+  "bytes": 10464,
+  "sha256": "dc1f5d2d43c5531d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "bminixhofer_nlprule",
+  "bytes": 10847,
+  "sha256": "a60eea8175145316",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "box_mojito",
+  "bytes": 9574,
+  "sha256": "c666b2511719a979",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "c2pa-design_c2pa-check",
+  "bytes": 9723,
+  "sha256": "62c7a1e35f564068",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "cbs228_sameold",
+  "bytes": 10844,
+  "sha256": "8337133fbd3cd6b5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "conversationai_conversationai-moderator",
+  "bytes": 10755,
+  "sha256": "e75c3f750f2a93cd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "cotigac_infineon-le-audio",
+  "bytes": 10729,
+  "sha256": "d932b1a0077a02b1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "cshum_imagor",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "currycan_HaTickets",
+  "bytes": 10258,
+  "sha256": "6727ef7a9b1844ba",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "datalab-to_surya",
+  "bytes": 9135,
+  "sha256": "5228cdd1e10f251c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "dfki-dsa_pii-guardrail-browser-extension",
+  "bytes": 10260,
+  "sha256": "754c70cd82328d38",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "dfrg_swash",
+  "bytes": 10847,
+  "sha256": "a60eea8175145316",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "dreamworksanimation_openmoonray",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "ebu_bear",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "encypherai_c2pa-knowledge-graph",
+  "bytes": 10771,
+  "sha256": "8cd121328e26851d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "eqtylab_integrity",
+  "bytes": 10757,
+  "sha256": "41076bb12fbe597a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "eu-digital-identity-wallet_av-lib-ios-longfellow-zkp",
+  "bytes": 9452,
+  "sha256": "6ab8cca73daa0e1f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "eu-digital-identity-wallet_av-srv-trust-validator",
+  "bytes": 9425,
+  "sha256": "30251107b55133e6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "eu-digital-identity-wallet_av-srv-web-issuing-avw-py",
+  "bytes": 9452,
+  "sha256": "6ab8cca73daa0e1f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "eu-digital-identity-wallet_av-verifier-frontend-cinema",
+  "bytes": 9425,
+  "sha256": "30251107b55133e6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "eu-digital-identity-wallet_av-web-verifier-ui",
+  "bytes": 9425,
+  "sha256": "30251107b55133e6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "fcrepo_fcrepo",
+  "bytes": 10836,
+  "sha256": "9c7e02ee1fec55dc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "fonttools_fontbakery",
+  "bytes": 10851,
+  "sha256": "b04c8850fdf64d17",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "getodk_collect",
+  "bytes": 10494,
+  "sha256": "d1ee81266b96305c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "google-ai-edge_mediapipe",
+  "bytes": 12331,
+  "sha256": "8707eef0533987ef",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "googlefonts_fontations",
+  "bytes": 9701,
+  "sha256": "eba684204073ed71",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "googlefonts_fontbakery",
+  "bytes": 10851,
+  "sha256": "b04c8850fdf64d17",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "h3r2tic_dolly",
+  "bytes": 10850,
+  "sha256": "8173d5c29b4f956d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "heygen-com_hyperframes",
+  "bytes": 10763,
+  "sha256": "4259155fb06f1276",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "iipc_openwayback",
+  "bytes": 10273,
+  "sha256": "73ba74dfaa520b49",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "image-rs_image",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "impactcentre_ocrevalUAtion",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "internetarchive_heritrix3",
+  "bytes": 523,
+  "sha256": "f842a3068d79539b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Licensed under the Apache License, Version 2.0 (the \"License\");"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "invoke-ai_InvokeAI",
+  "bytes": 10146,
+  "sha256": "39301589f2cba7f4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "iscc_iscc-lib",
+  "bytes": 10762,
+  "sha256": "c39bdd0f7dbe02a5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "jamespero_media-offloader",
+  "bytes": 9723,
+  "sha256": "62c7a1e35f564068",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "johncrestani1_m3m3tic",
+  "bytes": 10768,
+  "sha256": "e57e8dd10966aeb6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "kopia_kopia",
+  "bytes": 10763,
+  "sha256": "cd83acc95b12c0ee",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "krmayn_transparency-api-cli",
+  "bytes": 10783,
+  "sha256": "b2f4ab37245a0cab",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "kwatcharasupat_bandit",
+  "bytes": 10902,
+  "sha256": "f268196c3609b25d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "kyanitelabs_mcp-video",
+  "bytes": 10733,
+  "sha256": "733474b93e5df201",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "line_lighthouse",
+  "bytes": 10893,
+  "sha256": "5c8d2359cc8672ce",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "linebender_resvg",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "lingodotdev_lingo.dev",
+  "bytes": 10929,
+  "sha256": "30d3aebf91c90184",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "lovell_sharp",
+  "bytes": 10273,
+  "sha256": "73ba74dfaa520b49",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "marqo-ai_marqo",
+  "bytes": 10151,
+  "sha256": "05331cc0ff82d279",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "matrix-org_synapse",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "mcallegari_qlcplus",
+  "bytes": 10173,
+  "sha256": "0cec06e0e55fbc3d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "mediacloud_web-tools",
+  "bytes": 10172,
+  "sha256": "e0c01e71eb674534",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "mihonapp_mihon",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "miniflux_v2",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "mlcommons_croissant",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "mozilla_pdf.js",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "mozilla_vtt.js",
+  "bytes": 10175,
+  "sha256": "809fa1ed21450f59",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "nehemiaharchives_copyrightcalc",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "openfga_openfga",
+  "bytes": 10176,
+  "sha256": "1c46d7b2bed94d45",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "openownership_bods-dev-handbook",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "openownership_visualisation-tool",
+  "bytes": 10173,
+  "sha256": "a6cba85bc92e0cff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "prebid_Prebid.js",
+  "bytes": 10761,
+  "sha256": "20679359488dc7ef",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "prebid_openrtb",
+  "bytes": 10760,
+  "sha256": "9d130cc11efd232f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "prebid_prebid-server",
+  "bytes": 10760,
+  "sha256": "9d130cc11efd232f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "prebid_prebid-server-java",
+  "bytes": 10760,
+  "sha256": "7c1bd24d67300038",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "pwinckles_rocfl",
+  "bytes": 10834,
+  "sha256": "b183dd86824897a6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "pydata_xarray",
+  "bytes": 10268,
+  "sha256": "533d735a2bbc40ec",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "qurator-spk_eynollah",
+  "bytes": 10141,
+  "sha256": "cc4d4de0920b0d39",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "rdkcentral_Lightning-SDK",
+  "bytes": 12412,
+  "sha256": "084f011955b10858",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "recoupable_recoup-catalogs-plugin",
+  "bytes": 10766,
+  "sha256": "00c7819f22f71e65",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "salesforce-misc_NZC-USEEIOMatchingAgent",
+  "bytes": 10509,
+  "sha256": "4cdd38fc99916d02",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License Version 2.0"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "servo_font-kit",
+  "bytes": 10847,
+  "sha256": "a60eea8175145316",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "sitespeedio_browsertime",
+  "bytes": 10172,
+  "sha256": "59899c6091b54058",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "storytold_artcraft",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "storytold_soundcraft",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "style-dictionary_style-dictionary",
+  "bytes": 9793,
+  "sha256": "46ae5f0dc2e06a18",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "tetherto_qvac",
+  "bytes": 10216,
+  "sha256": "115146ca88312690",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "the-waterwheel_lightstop",
+  "bytes": 10253,
+  "sha256": "b9114e3cc7db3276",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "thecodacus_rendiv",
+  "bytes": 10771,
+  "sha256": "38d3b7e267dd8b39",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "thorn-oss_perception",
+  "bytes": 10752,
+  "sha256": "9e1a94652aa56e9a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "tigerbeetle_tigerbeetle",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "tombueng_LuxDMX",
+  "bytes": 10455,
+  "sha256": "c61357d9c1c3eef9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "tryopendata_openchart",
+  "bytes": 10352,
+  "sha256": "1998547ee99fb6b0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "typst_typst",
+  "bytes": 9723,
+  "sha256": "62c7a1e35f564068",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "ua-parser_uap-core",
+  "bytes": 608,
+  "sha256": "0c6f6cd66573dd12",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License, Version 2.0"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "ukwa_w3act",
+  "bytes": 10464,
+  "sha256": "dc1f5d2d43c5531d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "unclecode_crawl4ai",
+  "bytes": 9998,
+  "sha256": "193fe32704bee15c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "vmware-tanzu_velero",
+  "bytes": 10255,
+  "sha256": "9cf5de169b595cda",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "yahoo_hecate",
+  "bytes": 9210,
+  "sha256": "aea66cbbf1bec5b3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "ystv_ystv-sports-graphics",
+  "bytes": 9793,
+  "sha256": "46ae5f0dc2e06a18",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/bodies",
+  "file": "zoharbabin_due-diligence-agents",
+  "bytes": 10762,
+  "sha256": "d8550541c2edd032",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "607011_sudokuplusplus",
+  "bytes": 1057,
+  "sha256": "85e0cdadc6419e29",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2023 Oliver Lau"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AI4Bharat_OpenHands",
+  "bytes": 11417,
+  "sha256": "d32ce31913494b79",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2021 - The AI4Bh\u0101rat team. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AMWA-TV_nmos",
+  "bytes": 821,
+  "sha256": "243d2beab79058e7",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "(c) AMWA 2017"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AOMediaCodec_libavif",
+  "bytes": 20415,
+  "sha256": "165abf92cc04b39e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2019 Joe Drago. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ARM-DOE_pyart",
+  "bytes": 2230,
+  "sha256": "7d306b5691e1ba34",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013, UChicago Argonne, LLC"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_Imath",
+  "bytes": 1497,
+  "sha256": "c20236d3b39fd20e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Contributors to the OpenEXR Project. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_OpenColorIO",
+  "bytes": 1485,
+  "sha256": "82a40c52065ee968",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Contributors to the OpenColorIO Project."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_OpenColorIO-Config-ACES",
+  "bytes": 1485,
+  "sha256": "82a40c52065ee968",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Contributors to the OpenColorIO Project."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_OpenCue",
+  "bytes": 9245,
+  "sha256": "2d3fb7614959cab4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Contributors to the OpenCue Project"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_OpenShadingLanguage",
+  "bytes": 1543,
+  "sha256": "e71783cf069a74cc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2009-present Contributors to the Open Shading Language project."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_openapv",
+  "bytes": 1503,
+  "sha256": "7ad8e53c0c3e24e7",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2022 Samsung Electronics Co., Ltd."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "AcademySoftwareFoundation_openexr",
+  "bytes": 1501,
+  "sha256": "84853c91d4c2e031",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) Contributors to the OpenEXR Project. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "BBC-archive_libMXF",
+  "bytes": 1555,
+  "sha256": "2df685fb22b125f4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2014, British Broadcasting Corporation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "CAPTools_CAPCollector",
+  "bytes": 1514,
+  "sha256": "9ae0c2ccfbba4e38",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013, Carnegie Mellon University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "CAPTools_CAPCreator",
+  "bytes": 1514,
+  "sha256": "9ae0c2ccfbba4e38",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013, Carnegie Mellon University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "CesiumGS_cesium",
+  "bytes": 55679,
+  "sha256": "721844bc0cdaa9b1",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2011-2026 CesiumJS Contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "CesiumGS_gltf-pipeline",
+  "bytes": 11039,
+  "sha256": "794e6e0d76600d1d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2015-2020 Richard Lee, Cesium GS, Inc., and Contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Chicago_food-inspections-evaluation",
+  "bytes": 1198,
+  "sha256": "56dbb62e77d8ceda",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright, 2014 City of Chicago"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ClairMeta_ClairMeta",
+  "bytes": 1470,
+  "sha256": "70f8d66632c599dc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2017 YMAGIS S.A."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ClickHouse_ClickHouse",
+  "bytes": 11389,
+  "sha256": "af5d33e7f3dbbd25",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2016-2026 ClickHouse, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ETCLabs_OSCRouter",
+  "bytes": 1104,
+  "sha256": "0347c8b4017c160d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2018 Electronic Theatre Controls, Inc., http://www.etcconnect.com"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Eyevinn_test-adserver",
+  "bytes": 572,
+  "sha256": "3a28d1a53171bd8c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2021 Eyevinn Technology"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "FenHua_Robust_Logo_Detection",
+  "bytes": 11400,
+  "sha256": "02c5c55e19772184",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018-2019 Open-MMLab. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "FiligranHQ_xtm-mcp",
+  "bytes": 12153,
+  "sha256": "e165a2397ef76a6d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2025 Filigran SAS"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Flagsmith_flagsmith",
+  "bytes": 1556,
+  "sha256": "38b92c820487f19d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2024 Bullet Train Ltd (https://www.flagsmith.com/) and individual contributo"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "FlowiseAI_Flowise",
+  "bytes": 10541,
+  "sha256": "eb8cc244c81eb4a5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2023-present FlowiseAI, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GafferHQ_gaffer",
+  "bytes": 1628,
+  "sha256": "0fec8af10fa34293",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2011-2019 John Haddon. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GetStream_Winds",
+  "bytes": 1471,
+  "sha256": "97c38772f97e2ac9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018 Stream.io Inc"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GlobalRadio_python-dabmot",
+  "bytes": 564,
+  "sha256": "7929ddcd0e1e1644",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2016 This is Global Limited"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GlobalRadio_python-mot-epg",
+  "bytes": 564,
+  "sha256": "7929ddcd0e1e1644",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2016 This is Global Limited"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GodingWal_VoxTree",
+  "bytes": 1188,
+  "sha256": "2a9a40e945a030ec",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Goding Dak Wal / VoxTree. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GoogleChrome_workbox",
+  "bytes": 1050,
+  "sha256": "aee9670e09b75ca8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2018 Google LLC"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "GrokImageCompression_grok",
+  "bytes": 37281,
+  "sha256": "533acb8581ee10c9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2016-2026 Grok Image Compression Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "JimThatcher_sport-streamer",
+  "bytes": 1066,
+  "sha256": "f096ab9d7558baf7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2022 Jim Thatcher"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "JohannesBuchner_imagehash",
+  "bytes": 1302,
+  "sha256": "9d0b037853dae7bc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013-2022, Johannes Buchner"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Kaoffie_steno_font",
+  "bytes": 4443,
+  "sha256": "501fe119ece84323",
+  "mit_verb": false,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Limecraft_ebu-libmxf",
+  "bytes": 1555,
+  "sha256": "2df685fb22b125f4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2014, British Broadcasting Corporation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "LinearTapeFileSystem_ltfs",
+  "bytes": 1520,
+  "sha256": "588c4529f423a61c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2010, 2025 IBM Corp. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "MODSetter_SurfSense",
+  "bytes": 11382,
+  "sha256": "2908752422aad98a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) SurfSense"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "MagnumVD_RotoForge-AI",
+  "bytes": 35548,
+  "sha256": "5d404733d584dad5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2024 Vincent Dorenkamp"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "MontrealCorpusTools_Montreal-Forced-Aligner",
+  "bytes": 1066,
+  "sha256": "ffaac053ec76f9df",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2016 Montreal Corpus Tools"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "MovieLabs_mddf",
+  "bytes": 1144,
+  "sha256": "2aa85fcd7022377f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright Motion Picture Laboratories, Inc. 2015 - 2020"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NEU-SNS_wehe-android",
+  "bytes": 9710,
+  "sha256": "8e450ed6738bcd69",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018 Northeastern University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NEU-SNS_wehe-ios",
+  "bytes": 9710,
+  "sha256": "8e450ed6738bcd69",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018 Northeastern University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NVIDIA-AI-IOT_deepstream-occupancy-analytics",
+  "bytes": 1085,
+  "sha256": "703a5382132f0f41",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019, NVIDIA CORPORATION. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NVIDIA_MDL-SDK",
+  "bytes": 1490,
+  "sha256": "add3246c4285b139",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2018-2026, NVIDIA CORPORATION. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NVIDIA_physicsnemo",
+  "bytes": 11439,
+  "sha256": "f61860412788ba29",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2023 - 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NVIDIA_warp",
+  "bytes": 11431,
+  "sha256": "47107323a174bfff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2022 NVIDIA CORPORATION & AFFILIATES. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NVlabs_instant-ngp",
+  "bytes": 4417,
+  "sha256": "e4c7979e5044319c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2022-2025, NVIDIA Corporation & affiliates. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NVlabs_nvdiffrast",
+  "bytes": 4445,
+  "sha256": "ce20436c27306117",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2020, NVIDIA Corporation. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NatLibFi_Annif",
+  "bytes": 606,
+  "sha256": "bab9f557497a21d2",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017-2025 University Of Helsinki (The National Library Of Finland)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NatLibFi_Annif-client",
+  "bytes": 601,
+  "sha256": "cb980c93ec0a5f93",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017 University Of Helsinki (The National Library Of Finland)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "NicolasHug_Surprise",
+  "bytes": 1495,
+  "sha256": "caf27279876c7147",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2016, Nicolas Hug"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "OCR-D_ocrd_all",
+  "bytes": 1156,
+  "sha256": "513072713568d996",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright \u00a9 2019 Stefan Weil"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Oberhauser-Dev_wrestling_scoreboard",
+  "bytes": 1057,
+  "sha256": "93f09dcdf5595245",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2021 August Oberhauser"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "OpenCTI-Platform_opencti",
+  "bytes": 20097,
+  "sha256": "8a1d385be51f3148",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2021-2026 Filigran SAS"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "OpenRefine_OpenRefine",
+  "bytes": 1519,
+  "sha256": "24ab0f348a7f5a8f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2010, Google Inc. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "PostHog_posthog",
+  "bytes": 1563,
+  "sha256": "6d82d67dba42eb94",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020-2026 PostHog Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ProjectMirador_mirador",
+  "bytes": 11436,
+  "sha256": "d5d5fb5ae06806e0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2023 The Board of Trustees of the Leland Stanford Junior University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ProjectPhysX_FluidX3D",
+  "bytes": 2910,
+  "sha256": "a75453c33276490c",
+  "mit_verb": false,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2022-2026 Dr. Moritz Lehmann"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "Ramo212121_diyarbakir-sinema-ofisi",
+  "bytes": 726,
+  "sha256": "4b3cc8139cd16969",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Ramazan Karahan and Diyarbak\u0131r Sinema Ofisi. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "RyanDsilva_segue",
+  "bytes": 1108,
+  "sha256": "3fbc4592a03857ca",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2026 Ryan Rony Dsilva. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "SMPTE_ris-osvp-metadata-camdkit",
+  "bytes": 1507,
+  "sha256": "38a41252020d9b08",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) Society of Motion Picture and Television Engineers"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "SageSELab_AidUI",
+  "bytes": 1062,
+  "sha256": "df30e807713379ec",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright <2023> <SageSELab>"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "TravisWheelerLab_DIPLOMAT",
+  "bytes": 1452,
+  "sha256": "cfa1802291098675",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020 AUTHORS"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "TryGhost_Ghost",
+  "bytes": 1065,
+  "sha256": "56df280a26071c1e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2013-2026 Ghost Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "TuomoKu_SPX-GC",
+  "bytes": 1077,
+  "sha256": "baf60fb45c66c70b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "TypesettingTools_Aegisub",
+  "bytes": 1980,
+  "sha256": "dac4a32575f6272a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2004-2012, Aegisub Project"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "UB-Mannheim_spacyopentapioca",
+  "bytes": 1072,
+  "sha256": "6f7ddec55835e269",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2021 Universit\u00e4tsbibliothek Mannheim"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "VROOM-Project_vroom",
+  "bytes": 1296,
+  "sha256": "60cc4d664a302189",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015-2025, Julien Coupey"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "VinAIResearch_CPM",
+  "bytes": 1492,
+  "sha256": "6f5870931de72ba6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2021, VinAI. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "WWBN_AVideo",
+  "bytes": 1155,
+  "sha256": "ca14166dd362b55b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2002 JSON.org"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "WildlifeDatasets_wildlife-datasets",
+  "bytes": 34594,
+  "sha256": "071c72acb91186c3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2026  Luk\u00e1\u0161 Adam, Vojt\u011bch \u010cerm\u00e1k and Luk\u00e1\u0161 Picek"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "YanjieZe_GMR",
+  "bytes": 1055,
+  "sha256": "c5a85c0b00122307",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2025 Yanjieze"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ZeitOnline_wahltrend",
+  "bytes": 1499,
+  "sha256": "da451e0fb9a73113",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2021, ZEIT ONLINE GmbH"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "acoustid_acoustid-server",
+  "bytes": 1059,
+  "sha256": "0ef6f40a2b335a20",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2011 Lukas Lalinsky"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "adobe-type-tools_afdko",
+  "bytes": 2305,
+  "sha256": "b4be13f6e53c1785",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2014-2021 Adobe. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "adobe_trustmark",
+  "bytes": 1218,
+  "sha256": "58d47a5cdfaaceda",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2023 Adobe"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "aegitox_aegitox",
+  "bytes": 998,
+  "sha256": "5786a44633e33ae0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2025-2026 Aegitox. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "aimabel-ai_esrs-xbrl-parser",
+  "bytes": 746,
+  "sha256": "7ed07784d9d89bd0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2024 The Climate Action Agency AB"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "alvr-org_ALVR",
+  "bytes": 1093,
+  "sha256": "126f3a3e99c05ba1",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2018-2019 polygraphene"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "amperser_proselint",
+  "bytes": 1524,
+  "sha256": "ec9310a5464e1669",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2014\u20132015, Jordan Suchow, Michael Pacer, and Lara A. Ross"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "amugofjava_anytime_podcast_player",
+  "bytes": 1523,
+  "sha256": "226b8c3e10ea3022",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2020 Ben Hills and the project contributors. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "archivesspace_archivesspace",
+  "bytes": 748,
+  "sha256": "2b0d256954a736eb",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2012 New York University, the Regents of the University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ascmitc_mhl",
+  "bytes": 1046,
+  "sha256": "ddd816aeb0833ccd",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020 ASC"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "atharvabankarsound_Gesture-foley",
+  "bytes": 1089,
+  "sha256": "f49dffb8375312bb",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Atharva Bankar. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "aws-samples_amazon-transcribe-comprehend-podcast",
+  "bytes": 931,
+  "sha256": "a779a88a8d8bd501",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2018 Amazon.com, Inc. or its affiliates. All Rights Reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "baxtree_subaligner",
+  "bytes": 1074,
+  "sha256": "380d126c8f21ae6b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019-present Xi Bai"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "bbc_bmx",
+  "bytes": 1555,
+  "sha256": "2df685fb22b125f4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2014, British Broadcasting Corporation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "biglocalnews_civic-scraper",
+  "bytes": 553,
+  "sha256": "a6346171734332f5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020 Big Local News"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "blackbeardred_props-inventory",
+  "bytes": 692,
+  "sha256": "153017e24e812e5a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2026 Arjun Allen Bhatkhande, doing business as Propolis."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "borgbackup_borg",
+  "bytes": 1551,
+  "sha256": "59b48b051f4d61af",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2015-2026 The Borg Collective (see AUTHORS file)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "bsm_openrtb",
+  "bytes": 1199,
+  "sha256": "e855b1b41b2936a9",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2015 Black Square Media Ltd. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "bytedance_monolith",
+  "bytes": 12621,
+  "sha256": "e624ec71eae32e72",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2022 ByteDance and/or its affiliates"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "catchpoint_WebPageTest",
+  "bytes": 6622,
+  "sha256": "4d8259fdff09f1f0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2020, Catchpoint Systems Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "cbs228_sameold",
+  "bytes": 1052,
+  "sha256": "b8dbf430b388e8c5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019 Colin S."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "clappr_clappr",
+  "bytes": 1492,
+  "sha256": "b6c08cad83bb5755",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014, Globo.com Player authors. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "colmap_glomap",
+  "bytes": 1511,
+  "sha256": "358b9447b6244037",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2024, ETH Zurich."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "coralproject_talk",
+  "bytes": 552,
+  "sha256": "ba674d513227cd20",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2025 Vox Media, Inc"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "cpdt_gdtf-rs",
+  "bytes": 1065,
+  "sha256": "7caae331f0e6a645",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2026 Tom Barham"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "crbnos_carbon",
+  "bytes": 35673,
+  "sha256": "61b657112cf5b892",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) Carbon Manufacturing Systems Corporation and contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "crewAIInc_crewAI",
+  "bytes": 1055,
+  "sha256": "28868731966f4aa3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2025 crewAI, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "cuthbertLab_music21",
+  "bytes": 1501,
+  "sha256": "425c3fc0701ab4f0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2006-2026 Michael Scott Asato Cuthbert"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "d3_d3",
+  "bytes": 731,
+  "sha256": "2a6d2d5f32ba0b75",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2010-2026 Mike Bostock"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "dailymotion_vast-client-js",
+  "bytes": 1084,
+  "sha256": "b7203217915fa6a5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2013 Olivier Poitrey <rs@dailymotion.com>"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "dfrg_swash",
+  "bytes": 1054,
+  "sha256": "122dadfc2eb4de0f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020 Chad Brokaw"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "digimarc-corp_c2pa-content-credentials-extension",
+  "bytes": 1065,
+  "sha256": "65e1498c45f0fd93",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2023 Digimarc\u202fCorporation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "dobiadi_bot-detect",
+  "bytes": 1054,
+  "sha256": "1f6dc82d24157e74",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2023 Adam Dobos"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "dubinc_dub",
+  "bytes": 35096,
+  "sha256": "0ba48e4580239464",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2024-present Dub Technologies, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "duckdb_duckdb",
+  "bytes": 1072,
+  "sha256": "075c33400ffcb0c5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2018-2026 Stichting DuckDB Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "duckduckgo_tracker-blocklists",
+  "bytes": 250,
+  "sha256": "aa4ab0c1a2dc7dbc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2022 Duck Duck Go, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "duckduckgo_tracker-radar",
+  "bytes": 251,
+  "sha256": "1b33cd959b253a39",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020 Duck Duck Go, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ebu_ebu_adm_renderer",
+  "bytes": 1638,
+  "sha256": "e30c6a5f12a4e1d1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2018-2019 EBU ADM Renderer Authors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ebu_smpte2110-analyzer",
+  "bytes": 567,
+  "sha256": "780326efdcd3bc3b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2017 EBU Technology & Innovation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "electronicarts_IRIS",
+  "bytes": 1513,
+  "sha256": "1cce39bcd950f367",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2023-2026 Electronic Arts Inc. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "eliem08_likeness-license",
+  "bytes": 697,
+  "sha256": "1018950618e28178",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 eliem08. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "eurofurence_fursuit-reg-tool",
+  "bytes": 1093,
+  "sha256": "92c1d548051bf34c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2026 Eurofurence e.V."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "faustomorales_pdqhash-python",
+  "bytes": 1057,
+  "sha256": "b95d7ef85d22d856",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019 Fausto Morales"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "fleetdm_fleet",
+  "bytes": 1966,
+  "sha256": "c52bf3a138a84e08",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020-present Fleet Device Management Inc"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "flexprice_flexprice",
+  "bytes": 34590,
+  "sha256": "c7bb406c4876621e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2024-present SQUIRRELLY TECHNOLOGIES PRIVATE LIMITED"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "formbricks_formbricks",
+  "bytes": 35154,
+  "sha256": "b32292faef234d70",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2024 Formbricks GmbH"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "freedomofpress_pressfreedomtracker.us",
+  "bytes": 34581,
+  "sha256": "fcf15eed3e0cfde8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2017\u20132026 Freedom of the Press Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "freedomofpress_securedrop",
+  "bytes": 34629,
+  "sha256": "f89cc87755a02669",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2013- Aaron Swartz, James Dolan, Freedom of the Press Foundation,"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "freelawproject_juriscraper",
+  "bytes": 1299,
+  "sha256": "f65e400a4777a102",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2009, Free Law Project"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "futurepress_epub.js",
+  "bytes": 1516,
+  "sha256": "8663e726f4194e1a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013, FuturePress"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "futzu_threefive",
+  "bytes": 1074,
+  "sha256": "ec423cc5506eea1f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2018 The Python Packaging Authority"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "getredash_redash",
+  "bytes": 1320,
+  "sha256": "2a7d677256ef8a7d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013-2020, Arik Fraimovich."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ghedo_loudgain",
+  "bytes": 1327,
+  "sha256": "4b23b450c61b60b5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014, Alessandro Ghedini <alessandro@ghedini.me>"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "git-artes_gr-isdbt",
+  "bytes": 973,
+  "sha256": "1c2578f616961f77",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "godotengine_godot",
+  "bytes": 1149,
+  "sha256": "b0435e3b3e4e5523",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md)."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "google_woff2",
+  "bytes": 1071,
+  "sha256": "d42a3e363d99da22",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2013-2017 by the WOFF2 Authors."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "googlefonts_fontations",
+  "bytes": 1065,
+  "sha256": "7b4c9a3946dfcea7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019 Fontations Developers"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "gorules_zen",
+  "bytes": 1057,
+  "sha256": "2493262dd0c053f6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2023 GoRules.io"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "grizzlypeak3d_DJV",
+  "bytes": 1482,
+  "sha256": "ab0eb76b90abeb97",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Contributors to the DJV project."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "growthbook_growthbook",
+  "bytes": 1716,
+  "sha256": "81d7d48304e7c0f1",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2025 GrowthBook, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "guardian_frontend",
+  "bytes": 723,
+  "sha256": "b6ed56b3f38ee346",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2015-2020 Guardian News & Media Ltd"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "haoheliu_versatile_audio_super_resolution",
+  "bytes": 1072,
+  "sha256": "b60c044f81876f35",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2012-2023 Scott Chacon and others"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "harfbuzz_harfbuzzjs",
+  "bytes": 1079,
+  "sha256": "5d09767b2cc476f0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019-2026 The harfbuzzjs project authors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "hoene_libmysofa",
+  "bytes": 1453,
+  "sha256": "9c8713ccc5d6d93d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2016-2017, Symonics GmbH, Christian Hoene"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "huggingface_transformers",
+  "bytes": 11418,
+  "sha256": "77fd4710def9ec3c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018- The Hugging Face team. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ianare_exif-py",
+  "bytes": 1536,
+  "sha256": "b4c0bed5909827f8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "idaholab_Malcolm",
+  "bytes": 865,
+  "sha256": "da41226cbe6e21dd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2026 Battelle Energy Alliance, LLC"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "idealo_imagededup",
+  "bytes": 11415,
+  "sha256": "a175e976b594a62a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2019 idealo internet GmbH. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "idlesign_deflacue",
+  "bytes": 1539,
+  "sha256": "2d70128c4e50ba1e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2012-2026, Igor 'idle sign' Starikov"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "iluvcapra_pycmx",
+  "bytes": 1056,
+  "sha256": "b621ed83f8fa0f34",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2026 Jamie Hardt."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ina-foss_amalia.js",
+  "bytes": 1096,
+  "sha256": "b255d5594d8e36ca",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2015-2023 Institut National de l'Audiovisuel, INA"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "iory_labanotation",
+  "bytes": 1058,
+  "sha256": "98b4d0c061a7dbac",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020 Iori Yanokura."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "iptc_python-newsmlg2",
+  "bytes": 1114,
+  "sha256": "353995e2469f7f9a",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2021 International Press Telecommunications Council (IPTC)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "iptc_sports-newscodes",
+  "bytes": 444,
+  "sha256": "2db3167c25466007",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2016 IPTC"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "iptc_sportsml-python",
+  "bytes": 1114,
+  "sha256": "a4017f9706f14825",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2018 International Press Telecommunications Council (IPTC)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "iscc_iscc-codes",
+  "bytes": 18708,
+  "sha256": "50292fc2b83556b6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017-2026, Titusz Pan & Contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "jiixyj_libebur128",
+  "bytes": 1059,
+  "sha256": "d6b4754bb67bdd08",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2011 Jan Kokem\u00fcller"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "jina-ai_reader",
+  "bytes": 10826,
+  "sha256": "ee3aeb6c37d42225",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020-2024 Jina AI Limited.  All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "jorgedoiany_film-tax-credit-agent",
+  "bytes": 817,
+  "sha256": "b3ac9e9b8db700f2",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Jorge Doiany Peguero Almonte. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "juliuste_wahlrecht",
+  "bytes": 730,
+  "sha256": "88a51ba3161cd19e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2018, Julius Tens"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "jwagner_smartcrop.js",
+  "bytes": 1056,
+  "sha256": "6b47d7386186f2e1",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2016 Jonas Wagner"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "kelkalot_every-ai-policy-ever",
+  "bytes": 19087,
+  "sha256": "cb11aeacb380ace8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2026 Michael Riegler and Sushant Gautam."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "keras-team_keras-rs",
+  "bytes": 11423,
+  "sha256": "6ada97eddae6ee77",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2024, Keras Recommenders authors. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "kohler_hotcrp",
+  "bytes": 1540,
+  "sha256": "1ef39980a22f9038",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2006-2022 Eddie Kohler"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ledger_ledger",
+  "bytes": 1492,
+  "sha256": "f79a4a9e719561cf",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2003-2025, John Wiegley.  All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "leev_ngx_http_geoip2_module",
+  "bytes": 1311,
+  "sha256": "9a625e039b0b2fa6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014, Lee Valentine <lee@leev.net>"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "libjxl_libjxl",
+  "bytes": 1508,
+  "sha256": "8405932022a55638",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) the JPEG XL Project Authors."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "linebender_resvg",
+  "bytes": 1057,
+  "sha256": "f5d934dc281b44e0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2017 the Resvg Authors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "lubomirbudin-glitch_mmmover",
+  "bytes": 2336,
+  "sha256": "30afb7a18883d512",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 ProBudin (github.com/lubomirbudin-glitch). All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "magenta_magenta",
+  "bytes": 11410,
+  "sha256": "a778100806f278aa",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2016 The Magenta Team.  All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mapillary_OpenSfM",
+  "bytes": 1292,
+  "sha256": "541dafb605fb0f23",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014, mapillary"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "maplibre_maplibre-gl-js",
+  "bytes": 5984,
+  "sha256": "ee5fc05a0677eaf6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2023, MapLibre contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "markmcconnell_mai",
+  "bytes": 1494,
+  "sha256": "cfb38b6f05d8443e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018 Mark Anthony McConnell <msg-mai@markmcconnell.us>"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "martineastwood_penaltyblog",
+  "bytes": 1055,
+  "sha256": "e1b183921d93c7f1",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2021 Martin Eastwood"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mbloch_mapshaper",
+  "bytes": 227,
+  "sha256": "13c471adb52fa94f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026, Matthew Bloch"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "microsoft_PyRIT",
+  "bytes": 1074,
+  "sha256": "7c77a44a8acd9b41",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) Microsoft Corporation."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "microsoft_Skeena-Indigenous-Typeface",
+  "bytes": 4373,
+  "sha256": "0c34497d46c54a4e",
+  "mit_verb": false,
+  "mit_permission": true,
+  "first_line": "\u00a9 2020 & 2024 Microsoft Corporation, with Reserved Font Name Skeena."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mitsuba-renderer_drjit",
+  "bytes": 1521,
+  "sha256": "a855e7bff0b6ebbc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2020 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mitsuba-renderer_mitsuba3",
+  "bytes": 2190,
+  "sha256": "8f9d91002eabbe16",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mlfoundations_open_clip",
+  "bytes": 1229,
+  "sha256": "4a5b4f13ea4792a8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2012-2021 Gabriel Ilharco, Mitchell Wortsman,"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mozilla_pontoon",
+  "bytes": 1525,
+  "sha256": "9c36dde08691b89e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2012, Mozilla Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mozilla_popcorn-js",
+  "bytes": 1068,
+  "sha256": "0775e56d18ed2031",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2010, 2011 Mozilla Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "mpolden_echoip",
+  "bytes": 1526,
+  "sha256": "685758da70e311d9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2012-2026, Martin Polden"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "muxinc_media-chrome",
+  "bytes": 1053,
+  "sha256": "13faec6cc4820429",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020 Mux, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "myshell-ai_OpenVoice",
+  "bytes": 1057,
+  "sha256": "bb3541f421e6273d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2024 MyShell.ai"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "newsdev_ai2html",
+  "bytes": 582,
+  "sha256": "261ee9e17e53a84d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2011-2021 The New York Times Company"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "newsdev_archieml-js",
+  "bytes": 577,
+  "sha256": "d5e6ac2759ca92f5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015 The New York Times Company"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "newsdev_archieml.org",
+  "bytes": 577,
+  "sha256": "d5e6ac2759ca92f5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015 The New York Times Company"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "newsdev_elex",
+  "bytes": 585,
+  "sha256": "892348760ff4e0fb",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2018 The New York Times Company and NPR."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "nodemode-dev_formfabric",
+  "bytes": 11380,
+  "sha256": "67e32c9b06dd80d7",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2026 NodeAgentc, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "nprapps_pym.js",
+  "bytes": 1047,
+  "sha256": "0c703fd857518e1d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2014 NPR"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "nyousefi_Fountain",
+  "bytes": 1082,
+  "sha256": "5a436b998abb7e9e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2012 Nima Yousefi & John August"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "observablehq_framework",
+  "bytes": 735,
+  "sha256": "33a25191a182e33b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2023-2024 Observable, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "observablehq_plot",
+  "bytes": 735,
+  "sha256": "4b295e011e0e0461",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020-2025 Observable, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "okfn-brasil_serenata-de-amor",
+  "bytes": 1064,
+  "sha256": "566946adbb2646ac",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2017 Data Science Brigade"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ondyari_FaceForensics",
+  "bytes": 1142,
+  "sha256": "bf898efd4ac6a9f3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ooni_explorer",
+  "bytes": 1524,
+  "sha256": "90ecba130d2130fd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2019 Open Observatory of Network Interference (OONI), The Tor Project"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ooni_probe",
+  "bytes": 1524,
+  "sha256": "90ecba130d2130fd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2019 Open Observatory of Network Interference (OONI), The Tor Project"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ooni_probe-desktop",
+  "bytes": 1507,
+  "sha256": "1fc3f6a8bf2909bf",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020 Open Observatory of Network Interference (OONI)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ooni_spec",
+  "bytes": 1524,
+  "sha256": "92a3533d73f63d18",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2012 Open Observatory of Network Interference (OONI), The Tor Project"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "open-mmlab_mmagic",
+  "bytes": 12024,
+  "sha256": "3e64e24e7b0ca360",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) OpenMMLab. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "open-mmlab_mmhuman3d",
+  "bytes": 11404,
+  "sha256": "f27fa9b16f745642",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020 MMHuman3D Authors. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "open-mmlab_mmocr",
+  "bytes": 11416,
+  "sha256": "22fb270ecf524d0d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) MMOCR Authors. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "open-mmlab_mmpose",
+  "bytes": 11400,
+  "sha256": "aa2c6f3408169b96",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018-2020 Open-MMLab. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "open-oni_open-oni",
+  "bytes": 573,
+  "sha256": "af4511fde3eab8cd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2015 Open Online Newspaper Initiative"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openaustralia_morph-cli",
+  "bytes": 1081,
+  "sha256": "9354b5ec1293a0a6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2014 OpenAustralia Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openaustralia_planningalerts",
+  "bytes": 18147,
+  "sha256": "9f92f2592eea9b86",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) OpenAustralia Foundation Limited and original contributors to"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openaustralia_twfy",
+  "bytes": 1597,
+  "sha256": "f569e9bc9284b3f9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2003-2004, FaxYourMP Ltd where not otherwise marked"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openbao_openbao",
+  "bytes": 15958,
+  "sha256": "d6b1a865f1c8c697",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015 HashiCorp, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "opencivicdata_pupa",
+  "bytes": 1576,
+  "sha256": "e14a379197e9853b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015-, Open Civic Data Contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "opencivicdata_python-legistar-scraper",
+  "bytes": 1556,
+  "sha256": "1af91c0531b48569",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014-2018, Sunlight Foundation, Mjumbe Poe, Forest Gregg, DataMade"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "opencivicdata_python-opencivicdata",
+  "bytes": 1570,
+  "sha256": "81644b1909c0017f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015-, Open Civic Data contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "opencivicdata_scrapers-ca",
+  "bytes": 1058,
+  "sha256": "19dc3cb6b50c6be8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2013 Open North Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "opengdpr_OpenDSR",
+  "bytes": 10731,
+  "sha256": "9441c5225dd177ca",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2018 mParticle, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openpreserve_jpylyzer",
+  "bytes": 2273,
+  "sha256": "886e34c408e3d8c4",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright:"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openremote_fleet-management",
+  "bytes": 155036,
+  "sha256": "f8487cf5436ac6af",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2016, OpenRemote Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "opensanctions_zavod",
+  "bytes": 1065,
+  "sha256": "afdd0045a1bca9b3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2022, Friedrich Lindenberg"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "openseadragon_openseadragon",
+  "bytes": 1525,
+  "sha256": "17da96b26ac706d2",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2009 CodePlex Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ossia_score",
+  "bytes": 37680,
+  "sha256": "257e0de31617a8d6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright: ossia.io / all the contributors / LaBRI / SCRIME / Blue Yeti"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "overte-org_overte",
+  "bytes": 920,
+  "sha256": "ccf9216fabf83795",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013-2019, High Fidelity, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "p55d2k_thegist",
+  "bytes": 1050,
+  "sha256": "c89feb22d947b724",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2025 p55d2k"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "paulrosen_abcjs",
+  "bytes": 1135,
+  "sha256": "d7bdcd152b978ade",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2009-2026 Paul Rosen and Gregory Dyke"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "petercpark_The_Uni",
+  "bytes": 211,
+  "sha256": "7c5f039d2a619606",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2021 StenoKeyboards"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "pixiv_three-vrm",
+  "bytes": 1072,
+  "sha256": "279ec82987aec7e7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019-2026 pixiv Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "playcanvas_engine",
+  "bytes": 1064,
+  "sha256": "42fa51ddd556be15",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2011-2026 PlayCanvas Ltd."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "playcanvas_supersplat",
+  "bytes": 1064,
+  "sha256": "42fa51ddd556be15",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2011-2026 PlayCanvas Ltd."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "polarch_JSAmbisonics",
+  "bytes": 1487,
+  "sha256": "413277dae72a2873",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2016, Archontis Politis"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "policykit_policykit",
+  "bytes": 1050,
+  "sha256": "cf716954e995af9d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2020 Amy Zhang"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "prof-spock_LilypondToBandVideoConverter",
+  "bytes": 1057,
+  "sha256": "c7c50d594a74097a",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2018, Dr. Thomas Tensi"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "projectblacklight_blacklight",
+  "bytes": 788,
+  "sha256": "2c96b9dc91867f83",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2008-2016 Rector and Visitors of the University of Virginia, The Board of Truste"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "pwinckles_rocfl",
+  "bytes": 1057,
+  "sha256": "c1355d6986715b1e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2020 Peter Winckles"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "py-pdf_pypdf",
+  "bytes": 1605,
+  "sha256": "a97ac230e5f33ef1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2006-2008, Mathieu Fenniak"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "rafaelcaricio_scte35",
+  "bytes": 1058,
+  "sha256": "7e79c673ac9fb712",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright \u00a9 2022 Rafael Caricio"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "rclone_rclone",
+  "bytes": 1095,
+  "sha256": "8cd2e9e750b90a04",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (C) 2012 by Nick Craig-Wood http://www.craig-wood.com/nick/"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "resend_react-email",
+  "bytes": 1059,
+  "sha256": "824a5acd4cf751b3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2024 Plus Five Five, Inc"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "sahana_eden",
+  "bytes": 1075,
+  "sha256": "da4932dec762a688",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2009-2026 Sahana Software Foundation"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "salesforce_BLIP",
+  "bytes": 1482,
+  "sha256": "7d5df2d28b2bf297",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2022, Salesforce.com, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "salesforce_Merlion",
+  "bytes": 1482,
+  "sha256": "4637ec5716603169",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2021, Salesforce.com, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "sammdot_plover-maajik",
+  "bytes": 1095,
+  "sha256": "29f3f8c1fb538a39",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2022 Sammi de Guzman, Samuel Lo, and MaaJik contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "sandflow_imscJS",
+  "bytes": 1322,
+  "sha256": "81bbb080c29a28aa",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2016, Pierre-Anthony Lemieux (pal@sandflow.com)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "sandflow_regxmllib",
+  "bytes": 1317,
+  "sha256": "0f308d5580028297",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) Pierre-Anthony Lemieux (pal@palemieux.com)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "sandflow_ttconv",
+  "bytes": 1287,
+  "sha256": "8db141ecf2759747",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2020, Sandflow Consulting LLC"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "scrapy_scrapy",
+  "bytes": 1517,
+  "sha256": "fd331af3ccb8776b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) Scrapy developers."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "shaka-project_shaka-packager",
+  "bytes": 3167,
+  "sha256": "0eea5a66a8505f75",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2014, Google LLC. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "silnrsi_pysilfont",
+  "bytes": 1127,
+  "sha256": "96a9dabecb2cd5d8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "specklesystems_speckle-server",
+  "bytes": 12240,
+  "sha256": "87f24ea3751107c8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2020-present AEC Systems."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "spotify_basic-pitch",
+  "bytes": 11384,
+  "sha256": "929c910bae2152fa",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2022 Spotify AB"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "stanfordnlp_stanza",
+  "bytes": 603,
+  "sha256": "9e65adb49698e6f8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2019 The Board of Trustees of The Leland Stanford Junior University"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "strapi_strapi",
+  "bytes": 2423,
+  "sha256": "b651f49834c57269",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2015-present Strapi Solutions SAS"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "streamlink_streamlink",
+  "bytes": 1350,
+  "sha256": "61f889e15470e220",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2011-2016, Christopher Rosell"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "supertokens_supertokens-core",
+  "bytes": 10732,
+  "sha256": "9ac42abfd94cef08",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Portions of this software are licensed as follows:"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "sveltejs_svelte",
+  "bytes": 1126,
+  "sha256": "ed402323cd03e1bd",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2016-2026 [Svelte Contributors](https://github.com/sveltejs/svelte/graphs/co"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "textlint-ja_textlint-rule-preset-JTF-style",
+  "bytes": 1047,
+  "sha256": "d1ff68b313b5b446",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2015 azu"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "textlint-ja_textlint-rule-preset-ai-writing",
+  "bytes": 1047,
+  "sha256": "daa24e5dd7c94819",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2025 azu"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "textlint-ja_textlint-rule-preset-ja-technical-writing",
+  "bytes": 1047,
+  "sha256": "5ee2d2e79a808b53",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2016 azu"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "textlint_textlint",
+  "bytes": 1055,
+  "sha256": "716220dd95955278",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2014-present azu"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "thegetty_scores",
+  "bytes": 40,
+  "sha256": "3c35d8e92c4570af",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2022, J Paul Getty Trust."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "tkarabela_pysubs2",
+  "bytes": 1063,
+  "sha256": "93d82c4caf14f9ac",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2014-2026 Tomas Karabela"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "tmedwards_sugarcube-2",
+  "bytes": 1341,
+  "sha256": "7000b4745fb7affe",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013-2025, Thomas Michael Edwards <thomasmedwards@gmail.com>."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "tmedwards_tweego",
+  "bytes": 1341,
+  "sha256": "66992d6bba2e77e6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014-2020, Thomas Michael Edwards <thomasmedwards@gmail.com>."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "tolgee_tolgee-platform",
+  "bytes": 11865,
+  "sha256": "7e59782aba9f23cc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2023 Tolgee s.r.o."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "topojson_topojson",
+  "bytes": 1429,
+  "sha256": "f037f99927dd7415",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2012-2016, Michael Bostock"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "ushahidi_platform",
+  "bytes": 2382,
+  "sha256": "bf52494f24b2d5b1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2013 Ushahidi"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "v-novaltd_LCEVCdec",
+  "bytes": 817,
+  "sha256": "3afa5369b4fb44e1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) V-Nova International Limited 2014-2026. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "vega_altair",
+  "bytes": 1497,
+  "sha256": "648332da6631555f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015-2025, Vega-Altair Developers"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "vega_vega",
+  "bytes": 1533,
+  "sha256": "63727832aaf62004",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015-2023, University of Washington Interactive Data Lab"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "vega_vega-lite",
+  "bytes": 1529,
+  "sha256": "f618900fd0d64046",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2015, University of Washington Interactive Data Lab."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "video-dev_hls.js",
+  "bytes": 1338,
+  "sha256": "ca8773cf798c7ed9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017 Dailymotion (http://www.dailymotion.com)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "videojs_video.js",
+  "bytes": 870,
+  "sha256": "db51e86fd40ab084",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2025-present Video.js contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "videojs_videojs-contrib-ads",
+  "bytes": 552,
+  "sha256": "41d953499fec0b27",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Brightcove, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "vilcans_screenplain",
+  "bytes": 1075,
+  "sha256": "ad2d07298f1365a2",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2019 Martin Vilcans and contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "vircadia_vircadia-native-core",
+  "bytes": 925,
+  "sha256": "ebe63caab5c8b59a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013-2019, High Fidelity, Inc."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "visgl_deck.gl",
+  "bytes": 1055,
+  "sha256": "e499a2c2ba3b9faa",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright Vis.gl contributors."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "vslavik_poedit",
+  "bytes": 1062,
+  "sha256": "a08ce56532444ccd",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 1999-2026 Vaclav Slavik"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "w3c_epubcheck",
+  "bytes": 1561,
+  "sha256": "30639fa2b2286079",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2007 Adobe Systems Incorporated"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "wagtail_wagtail",
+  "bytes": 1512,
+  "sha256": "d1a88beff449d989",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2014-present Torchbox Ltd and individual contributors."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "wayne-wu_webgpu-crowd-simulation",
+  "bytes": 1511,
+  "sha256": "fa0167eceb69ca74",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2019 WebGPU Samples Contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "wdas_SeExpr",
+  "bytes": 583,
+  "sha256": "5bb112293242b3d5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Disney Enterprises, Inc.  All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "web-push-libs_web-push",
+  "bytes": 228,
+  "sha256": "1fe5dbc03ffe518d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2015 Marco Castelluccio"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "webmproject_libwebp",
+  "bytes": 1496,
+  "sha256": "5aec868f669e384a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2010, Google Inc. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "windytan_redsea",
+  "bytes": 1071,
+  "sha256": "e227b2c6034e8d7e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2007-2016 Oona R\u00e4is\u00e4nen OH2EIQ"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "wled_WLED",
+  "bytes": 13948,
+  "sha256": "3154727a66bfa8a3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2016-present Christian Schwinne and individual WLED contributors"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "xercode_metadata-onix-lib",
+  "bytes": 1083,
+  "sha256": "1b0f336b0642eced",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2021 Xercode Media Software <info@xercode.es>"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "xiph_opus",
+  "bytes": 1945,
+  "sha256": "01e1167d54a096d1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2001-2023 Xiph.Org, Skype Limited, Octasic,"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "xiph_rnnoise",
+  "bytes": 1612,
+  "sha256": "45d37ca1cdb278c0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2007-2017, 2024 Jean-Marc Valin"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "yahoo_open_nsfw",
+  "bytes": 1266,
+  "sha256": "d5767a135a80d512",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "yahyarahhawi_Spotless-Film",
+  "bytes": 265,
+  "sha256": "17ad80397e6c1ec0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Yahya Rahhawi"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "yasslab_konjak",
+  "bytes": 1098,
+  "sha256": "d4fb3b8949160090",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright &copy; 2014-2017 [YassLab](https://yasslab.jp)"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "zappbrandigan_cwr-parser",
+  "bytes": 555,
+  "sha256": "649f71fb4fe51ee4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2025 Brandon Johnson"
+ },
+ {
+  "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+  "file": "zeek_zeek",
+  "bytes": 1838,
+  "sha256": "1f984adb6b5cd93d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 1995-now, The Regents of the University of California"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "5g-mag__rt-dvb-i-application.LICENSE",
+  "bytes": 11956,
+  "sha256": "dee554d23cb53613",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "5G-MAG Public License (v1.0)"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "SMPTE_st2110-10.LICENSE.md",
+  "bytes": 269,
+  "sha256": "a1939b03066b41f0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# LICENSE"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "aegitox__aegitox.LICENSE",
+  "bytes": 998,
+  "sha256": "5786a44633e33ae0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2025-2026 Aegitox. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "akaunting__akaunting.master.LICENSE.txt",
+  "bytes": 3654,
+  "sha256": "ba2f38de6dcf808a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved."
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "creator-assertions__identity-assertion.main.license.md",
+  "bytes": 880,
+  "sha256": "d0c8f27244e37be8",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Licenses"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "guillegar__show_designer.LICENSE",
+  "bytes": 1806,
+  "sha256": "93c59d1cc074e6b0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Prosperity Public License 3.0.0"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "internetarchive__heritrix3.LICENSE",
+  "bytes": 523,
+  "sha256": "f842a3068d79539b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Licensed under the Apache License, Version 2.0 (the \"License\");"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "jeremiaa__magic-frame.LICENSE.md",
+  "bytes": 5556,
+  "sha256": "fd3ab31f852ce748",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Magic Frame License"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "lottie__lottie-spec.main.License.md",
+  "bytes": 1107,
+  "sha256": "9d3595cd8b200aff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Licenses"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "niklasjordan__meteoalarm.LICENSE",
+  "bytes": 1179,
+  "sha256": "252531b4c86dbc3f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Unless otherwise specified, the contents of this repository are distributed"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "openpreserve__jhove.LICENSE",
+  "bytes": 880,
+  "sha256": "089e03a38164df44",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "JHOVE - JSTOR/Harvard Object Validation Environment"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "video-dev__hls.js.LICENSE",
+  "bytes": 1338,
+  "sha256": "ca8773cf798c7ed9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017 Dailymotion (http://www.dailymotion.com)"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "w3c_imsc.LICENSE.md",
+  "bytes": 152,
+  "sha256": "6bb0235e84e19f80",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "All documents in this Repository are licensed by contributors under the [W3C Document"
+ },
+ {
+  "dir": "compose/code/p176-uncovered-row/exhibits",
+  "file": "yahyarahhawi__spotless-film.LICENSE",
+  "bytes": 265,
+  "sha256": "17ad80397e6c1ec0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Yahya Rahhawi"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "Dash-Industry-Forum__livesim2.LICENSE.md",
+  "bytes": 1786,
+  "sha256": "f56d4aa9b4785bd4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# livesim2 BSD License Agreement"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "GStreamer__gst-plugins-rs.LICENSE-MIT",
+  "bytes": 1023,
+  "sha256": "23f18e03dc49df91",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Permission is hereby granted, free of charge, to any"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "Subtitld__subtitld.LICENSE",
+  "bytes": 35085,
+  "sha256": "407610f2c797b2a5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "aws-samples__packaged-vod-downloader.LICENSE",
+  "bytes": 927,
+  "sha256": "ef47b4ae2a1a8d38",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "dustytools__fotofly.license.md",
+  "bytes": 2648,
+  "sha256": "c3568fa7c8ffe508",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "## Microsoft Public License (Ms-PL)"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "farshidrezaei__mosaic.LICENSE",
+  "bytes": 1071,
+  "sha256": "79d6bbb365070df6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "gravity-zero__mkvgo.LICENSE",
+  "bytes": 1073,
+  "sha256": "fe4d5cbda938b610",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "hominluo__omarchy-podcast.LICENSE",
+  "bytes": 1066,
+  "sha256": "ae6eea47b059a63f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "ishandutta2007__Awesome-Media-Asset-Management.LICENSE",
+  "bytes": 1068,
+  "sha256": "68c2844b7dc2a5f9",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "popostai__popost.LICENSE",
+  "bytes": 3132,
+  "sha256": "4f085bd27ac840a9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Popost License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "pzanella__moq-lab.LICENSE",
+  "bytes": 1071,
+  "sha256": "bbc30fc579aee95c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "rdkcentral__aamp.LICENSE",
+  "bytes": 15157,
+  "sha256": "655cf4561780b895",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "sdroege__gst-plugin-rs.LICENSE-MIT",
+  "bytes": 1023,
+  "sha256": "23f18e03dc49df91",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Permission is hereby granted, free of charge, to any"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "serrss__hls-ai-analyzer.LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "sev7enITA__AudioEnhancerMAX.LICENSE",
+  "bytes": 1059,
+  "sha256": "afcc7989c7d61202",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "storytold__craft-libs.LICENSE-MIT",
+  "bytes": 1102,
+  "sha256": "2f42c0cafc8ad394",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "storytold__filmcraft.LICENSE-MIT",
+  "bytes": 1101,
+  "sha256": "d2d8416f0883694c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "vbasky__sheathe.LICENSE-MIT",
+  "bytes": 1073,
+  "sha256": "4244a95c7eddb7a2",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_new",
+  "file": "velocityzen__Plays.LICENSE",
+  "bytes": 1066,
+  "sha256": "60bdc72ec960f965",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_upcase",
+  "file": "ebu__ear-production-suite.COPYRIGHT.TXT",
+  "bytes": 835,
+  "sha256": "67fd590cecae0cc0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "The content of this repository is"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_upcase",
+  "file": "ebu__ear-production-suite.LICENSE.TXT",
+  "bytes": 35149,
+  "sha256": "3972dc9744f6499f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_upcase",
+  "file": "ip2location__ip2location-go.LICENSE.TXT",
+  "bytes": 1077,
+  "sha256": "1fc600ef542d27aa",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_upcase",
+  "file": "mautilus__sdk.LICENSE.TXT",
+  "bytes": 1516,
+  "sha256": "301c76b220439017",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013, Mautilus, s.r.o. (www.mautilus.com)"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_upcase",
+  "file": "pencil2d__pencil.LICENSE.TXT",
+  "bytes": 17984,
+  "sha256": "edaef632cbb643e4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/bodies_upcase",
+  "file": "project-osrm__osrm-backend.LICENSE.TXT",
+  "bytes": 1297,
+  "sha256": "df207517bc08c688",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017, Project OSRM contributors"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "GodingWal__VoxTree.LICENSE",
+  "bytes": 1188,
+  "sha256": "2a9a40e945a030ec",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Goding Dak Wal / VoxTree. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "Ramo212121__diyarbakir-sinema-ofisi.LICENSE",
+  "bytes": 726,
+  "sha256": "4b3cc8139cd16969",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 Ramazan Karahan and Diyarbak\u0131r Sinema Ofisi. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "RyanDsilva__segue.LICENSE",
+  "bytes": 1108,
+  "sha256": "3fbc4592a03857ca",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2026 Ryan Rony Dsilva. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "SigmaHQ__sigma.LICENSE",
+  "bytes": 384,
+  "sha256": "4213ed7e21d9435b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Licenses"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "blackbeardred__props-inventory.LICENSE",
+  "bytes": 692,
+  "sha256": "153017e24e812e5a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright \u00a9 2026 Arjun Allen Bhatkhande, doing business as Propolis."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "duckduckgo__tracker-blocklists.LICENSE",
+  "bytes": 250,
+  "sha256": "aa4ab0c1a2dc7dbc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2022 Duck Duck Go, Inc."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "duckduckgo__tracker-radar.LICENSE",
+  "bytes": 251,
+  "sha256": "1b33cd959b253a39",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2020 Duck Duck Go, Inc."
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "dustytools__fotofly.license.md",
+  "bytes": 2648,
+  "sha256": "c3568fa7c8ffe508",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "## Microsoft Public License (Ms-PL)"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "guardian__frontend.LICENSE",
+  "bytes": 723,
+  "sha256": "b6ed56b3f38ee346",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2015-2020 Guardian News & Media Ltd"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "idaholab__Malcolm.LICENSE.txt",
+  "bytes": 865,
+  "sha256": "da41226cbe6e21dd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2026 Battelle Energy Alliance, LLC"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "medusajs__medusa.LICENSE",
+  "bytes": 1402,
+  "sha256": "cf67cc556c17e0b0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Except for the Enterprise Edition materials identified in"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "mike-ady__Stenokey.LICENSE.txt",
+  "bytes": 219,
+  "sha256": "d0403aa3a7b48f28",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Except for the firmware and electrical schematic, the project is licensed"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "o3de__o3de.LICENSE.txt",
+  "bytes": 1475,
+  "sha256": "fff4ba4b799574ff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "OPEN 3D ENGINE LICENSING"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "openownership__lib-cove-bods.LICENSE",
+  "bytes": 990,
+  "sha256": "34689e350b153ee0",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Cove - COnvert Validate & Explore"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "popostai__popost.LICENSE",
+  "bytes": 3132,
+  "sha256": "4f085bd27ac840a9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Popost License"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "videojs__video.js.LICENSE",
+  "bytes": 870,
+  "sha256": "db51e86fd40ab084",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright 2025-present Video.js contributors"
+ },
+ {
+  "dir": "compose/code/p179-carve-out/exhibits",
+  "file": "wdas__SeExpr.LICENSE",
+  "bytes": 583,
+  "sha256": "5bb112293242b3d5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright Disney Enterprises, Inc.  All rights reserved."
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "AryamanSi17__claude-watermark-remover::LICENSE",
+  "bytes": 1082,
+  "sha256": "491d96a65e15cbce",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Axinom__cpix-validator::License.txt",
+  "bytes": 1071,
+  "sha256": "cd4954fd7a1d6e15",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Axinom__cpix::License.txt",
+  "bytes": 1071,
+  "sha256": "cd4954fd7a1d6e15",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "CMThF__scte35-editor::LICENSE.md",
+  "bytes": 1524,
+  "sha256": "fbbe159aaf77f1ff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "CMThF__scte35-injector::LICENSE.md",
+  "bytes": 1524,
+  "sha256": "fbbe159aaf77f1ff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Dash-Industry-Forum__cpix-test-vectors::LICENSE",
+  "bytes": 1063,
+  "sha256": "46d51845161487ac",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Dolibarr__dolibarr::COPYING",
+  "bytes": 35151,
+  "sha256": "e79e9c8a0c85d735",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Eyevinn__scte35-inserter::LICENSE",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "IntelLabs__atlas-c2pa-lib::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "KnugiHK__PyPSSH::LICENSE",
+  "bytes": 1062,
+  "sha256": "5ee23d4c00de76c7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Metaphysic-ai__c2pa-public-dataset::license.md",
+  "bytes": 1571,
+  "sha256": "c6bcb7355097ad66",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "Open-Mercato__open-mercato::LICENSE",
+  "bytes": 1088,
+  "sha256": "3548f649fe91fe8b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "SSLcom__SSL-Provenance-SDK::LICENSE",
+  "bytes": 11357,
+  "sha256": "8f565a3199d84f69",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "abrignoni__AI_Provenance_Scanner::LICENSE",
+  "bytes": 1062,
+  "sha256": "9052f586045900e7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "ahmedrowaihi__cpixts::LICENSE",
+  "bytes": 1070,
+  "sha256": "73d44e15f5668495",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "alastairmccormack__pyscte35::LICENSE",
+  "bytes": 1075,
+  "sha256": "cd3753618fd13bc6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "astronautlabs__scte35::LICENSE",
+  "bytes": 1082,
+  "sha256": "e050f07d0216d0b7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "bokelleher__hls-scte35::LICENSE",
+  "bytes": 1068,
+  "sha256": "96047a019df98767",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "cpeoples__ai-watermark-detector::LICENSE",
+  "bytes": 1065,
+  "sha256": "b35807523786f43e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "dholroyd__scte35-reader::LICENSE-APACHE",
+  "bytes": 10847,
+  "sha256": "a60eea8175145316",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "dholroyd__scte35-reader::LICENSE-MIT",
+  "bytes": 1057,
+  "sha256": "4e3bb87ac051c574",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2018 David Holroyd"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "feedsbrain__drm-tools::LICENSE",
+  "bytes": 773,
+  "sha256": "d0edd5173cff651f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "ISC License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "flectra-hq__flectra::LICENSE",
+  "bytes": 43529,
+  "sha256": "abc09dad5f84a76e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "futzu__cuei::LICENSE",
+  "bytes": 1514,
+  "sha256": "90843455f8702868",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "g-greatdevaks__kyvernocon-c2pa::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "google__cpix_cc::LICENSE",
+  "bytes": 11357,
+  "sha256": "58d1e17ffe5109a7",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "in-reality__c2pa_view::LICENSE",
+  "bytes": 1065,
+  "sha256": "a52cb36c24e1c02d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "juriku__untrace::LICENSE",
+  "bytes": 1063,
+  "sha256": "bedf00fb3e15c2d3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "m2amedia__scte35dump::LICENSE-APACHE",
+  "bytes": 10847,
+  "sha256": "a60eea8175145316",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "m2amedia__scte35dump::LICENSE-MIT",
+  "bytes": 1057,
+  "sha256": "4e3bb87ac051c574",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (c) 2018 David Holroyd"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "mikecaronna__comfyui_c2pa_signer::LICENSE",
+  "bytes": 1069,
+  "sha256": "74cf31b19d6c7b0b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "nfl__scte35::LICENSE",
+  "bytes": 1060,
+  "sha256": "05f870f99fc6c01c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "odoo__odoo::LICENSE",
+  "bytes": 43529,
+  "sha256": "abc09dad5f84a76e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "quasarstream__python-ffmpeg-video-streaming::LICENSE",
+  "bytes": 1073,
+  "sha256": "dcf77ecd77e4dc54",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "quasarstream__shaka-php::LICENSE",
+  "bytes": 1099,
+  "sha256": "b104e3cc22995017",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "rakib-nyc__nullorigin::LICENSE",
+  "bytes": 11373,
+  "sha256": "247c7cd782398bcd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "realeyes-media__scte35-swift::LICENSE",
+  "bytes": 1096,
+  "sha256": "66449c9463451c52",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (C) [2003] - [2021] RealEyes Media, LLC - All Rights Reserved"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "shahradelahi__drm::LICENSE",
+  "bytes": 35149,
+  "sha256": "3972dc9744f6499f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "spsandiford__scte35-python::LICENSE",
+  "bytes": 1074,
+  "sha256": "aa0d135df196e335",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "stuarthicks__mrd::LICENSE",
+  "bytes": 1069,
+  "sha256": "ee71e1fd328c121e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "superkabuki__FFmpeg_with_SuperKabuki_SCTE35_patch::LICENSE",
+  "bytes": 18092,
+  "sha256": "8177f97513213526",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "theRealRobG__SCTE35Parser::LICENSE",
+  "bytes": 1073,
+  "sha256": "2d7d08e902219ed5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p180-frozen-oracle/exhibits",
+  "file": "unifiedstreaming__pycpix::LICENSE",
+  "bytes": 1052,
+  "sha256": "33c5604510beaeab",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2018 CodeShop B.V."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "0xsline__OpenChatCut::LICENSE",
+  "bytes": 34523,
+  "sha256": "0d96a4ff68ad6d4b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "AIEGOBOT__agent-audio::LICENSE",
+  "bytes": 1081,
+  "sha256": "6d6d6db61c32e254",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "AgentDock_AgentDock::LICENSE",
+  "bytes": 1066,
+  "sha256": "95aa77dc504cf2b4",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "AlexanderLiteplo__stemdeck::LICENSE",
+  "bytes": 1074,
+  "sha256": "52ed1f8fa41c3a52",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Anil-matcha__open-generative-ai::LICENSE",
+  "bytes": 1088,
+  "sha256": "17cd23239df0ac94",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "AryamanSi17__claude-watermark-remover::LICENSE",
+  "bytes": 1082,
+  "sha256": "491d96a65e15cbce",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "CMThF__scte35-editor::LICENSE.md",
+  "bytes": 1524,
+  "sha256": "fbbe159aaf77f1ff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "CMThF__scte35-injector::LICENSE.md",
+  "bytes": 1524,
+  "sha256": "fbbe159aaf77f1ff",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ChatCut-Inc__agent-plugin::LICENSE",
+  "bytes": 11358,
+  "sha256": "c95bae1d1ce0235e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "DRM3Labs__newsroomfloor-agent-plugin::LICENSE",
+  "bytes": 1071,
+  "sha256": "344c218332398900",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Dash-Industry-Forum__cpix-test-vectors::LICENSE",
+  "bytes": 1063,
+  "sha256": "46d51845161487ac",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Dash-Industry-Forum__livesim2::LICENSE.md",
+  "bytes": 1786,
+  "sha256": "f56d4aa9b4785bd4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# livesim2 BSD License Agreement"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "DojoCodingLabs__remotion-superpowers::LICENSE",
+  "bytes": 1073,
+  "sha256": "1f88027eb3a31933",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ErsatzTV__ErsatzTV::LICENSE",
+  "bytes": 863,
+  "sha256": "e3e1ea89ce65085b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "zlib License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Eyevinn__scte35-inserter::LICENSE",
+  "bytes": 10174,
+  "sha256": "0d542e0c8804e39a",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "GetStream__Vision-Agents::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "GlobalBroadcastAutomation__GlobalBroadcastAutomation::LICENSE",
+  "bytes": 1118,
+  "sha256": "6610d3b05f1fe7d6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "IntelLabs__atlas-c2pa-lib::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "KnugiHK__PyPSSH::LICENSE",
+  "bytes": 1062,
+  "sha256": "5ee23d4c00de76c7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "LibRaw__LibRaw::COPYRIGHT",
+  "bytes": 1153,
+  "sha256": "c91cd5a149e87f1c",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "** LibRaw: Raw images processing library **"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "LycheeOrg__Lychee::LICENSE",
+  "bytes": 1118,
+  "sha256": "ded925c65b434544",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License (MIT)"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "MCERQUA__OpenVoiceUI::LICENSE",
+  "bytes": 1081,
+  "sha256": "c933f88f1bbc7001",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ML-KULeuven__socceraction::LICENSE.rst",
+  "bytes": 1114,
+  "sha256": "9d797bf10fa07893",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Mintahandrews__verity::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "NVlabs__nanolize::LICENSE",
+  "bytes": 11432,
+  "sha256": "4f321b887d0350e6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Neeeophytee__ai-watermarks-reality-check::LICENSE",
+  "bytes": 34523,
+  "sha256": "8486a10c4393cee1",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Nexartis__open-creator-studio::LICENSE",
+  "bytes": 1100,
+  "sha256": "6081376f8aa4416b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Open-Mercato__open-mercato::LICENSE",
+  "bytes": 1088,
+  "sha256": "3548f649fe91fe8b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "POMXARK__voice-studio::LICENSE",
+  "bytes": 1064,
+  "sha256": "10093b38710e76e8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "PaddlePaddle__PaddleSpeech::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "PeakProductivity__audio-loudness-lufs-core::LICENSE",
+  "bytes": 1073,
+  "sha256": "bb9972292ba6e6a5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Phantom-Con-Artist__jatraa::LICENSE",
+  "bytes": 1074,
+  "sha256": "e0b4c3399c5ec286",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "PopostAI__popost::LICENSE",
+  "bytes": 3132,
+  "sha256": "4f085bd27ac840a9",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Popost License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "QuentinFuxa__WhisperLiveKit::LICENSE",
+  "bytes": 11925,
+  "sha256": "fb30c09cd8a88d09",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "QwenLM__Qwen3-TTS::LICENSE",
+  "bytes": 11343,
+  "sha256": "a44a6081c73ad75f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Renakoni__VoiceBag::LICENSE",
+  "bytes": 34020,
+  "sha256": "d8a6cc31abc16b67",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "SSLcom__SSL-Provenance-SDK::LICENSE",
+  "bytes": 11357,
+  "sha256": "8f565a3199d84f69",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "SkyworkAI__SkyReels-V1::LICENSE.txt",
+  "bytes": 12131,
+  "sha256": "ea95ff961dc74e66",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2025 SkyReels. All rights reserved."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "SkyworkAI__SkyReels-V2::LICENSE.txt",
+  "bytes": 3179,
+  "sha256": "a934fa971cc25520",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "---"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Soranokuni__PlayOutVue::LICENSE",
+  "bytes": 1082,
+  "sha256": "03cc3a5d7034995f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Soranokuni__PlayoutTranscode::LICENSE",
+  "bytes": 1082,
+  "sha256": "03cc3a5d7034995f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Streampunk__sdpoker::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Subtitld__subtitld::LICENSE",
+  "bytes": 35085,
+  "sha256": "407610f2c797b2a5",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "TaoLiveAIGC__TaoMate-FVSR::LICENSE",
+  "bytes": 11347,
+  "sha256": "d43b96112d60d835",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Tapetown-Audio__stream-norm::LICENSE",
+  "bytes": 1072,
+  "sha256": "ae00cae96cbcce7a",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Upasana-Pawar__newsroom-ai-copilot::LICENSE",
+  "bytes": 1070,
+  "sha256": "1664fea1bc68149b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Utopian-Academy__Deckboy::LICENSE",
+  "bytes": 35147,
+  "sha256": "8ceb4b9ee5adedde",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Vincentwei1021__video-shotcraft::LICENSE",
+  "bytes": 11340,
+  "sha256": "b2ce9877a55547ad",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Wauter__smart-subtitle-converter-mcp::LICENSE",
+  "bytes": 1074,
+  "sha256": "572a40ac6bb48a6d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "YaoFANGUK__video-subtitle-extractor::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "Zyphra__ZONOS3-Mini::LICENSE",
+  "bytes": 1069,
+  "sha256": "98216c34413fa17a",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "abrignoni__AI_Provenance_Scanner::LICENSE",
+  "bytes": 1062,
+  "sha256": "9052f586045900e7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "adventists-ai__sophon-realtime::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ahmedrowaihi__cpixts::LICENSE",
+  "bytes": 1070,
+  "sha256": "73d44e15f5668495",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "akshinmrv__Voxa::LICENSE",
+  "bytes": 1071,
+  "sha256": "4535e003c1f2fedd",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "alastairmccormack__pyscte35::LICENSE",
+  "bytes": 1075,
+  "sha256": "cd3753618fd13bc6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "asiernoide__agentpodcast::LICENSE",
+  "bytes": 1075,
+  "sha256": "3e7e7f42e6511ca8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "astronautlabs__scte35::LICENSE",
+  "bytes": 1082,
+  "sha256": "e050f07d0216d0b7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "aws-samples__packaged-vod-downloader::LICENSE",
+  "bytes": 927,
+  "sha256": "ef47b4ae2a1a8d38",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "bbc_bmx::COPYING",
+  "bytes": 1555,
+  "sha256": "2df685fb22b125f4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2014, British Broadcasting Corporation"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "bokelleher__hls-scte35::LICENSE",
+  "bytes": 1068,
+  "sha256": "96047a019df98767",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "chengyi-ai__native-subtitle-quote-image::LICENSE",
+  "bytes": 1063,
+  "sha256": "3bc29ed45f6090b7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "cpeoples__ai-watermark-detector::LICENSE",
+  "bytes": 1065,
+  "sha256": "b35807523786f43e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "cporter202__open-creator::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "demiralpdev__.RISE::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "diffusionstudio__agent::LICENSE",
+  "bytes": 1073,
+  "sha256": "32538d46b6ebd6f0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "diffusionstudio__editor::LICENSE",
+  "bytes": 16725,
+  "sha256": "c76f740d1521b9be",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Mozilla Public License Version 2.0"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "digital-services-act__transparency-database::LICENCE.txt",
+  "bytes": 15170,
+  "sha256": "ead06c5e9b243275",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "doofzoff__pagedMark::LICENSE",
+  "bytes": 11946,
+  "sha256": "5961e11efb4608fe",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ebu_bmx::COPYING",
+  "bytes": 1555,
+  "sha256": "2df685fb22b125f4",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (C) 2014, British Broadcasting Corporation"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "europeana__metis-framework::LICENSE.MD",
+  "bytes": 13675,
+  "sha256": "afcd3da6003a8371",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# European Union Public Licence v. 1.2"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "exiv2__exiv2::COPYING",
+  "bytes": 17986,
+  "sha256": "a7ba75cb966aca37",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "exiv2__exiv2::LICENSE.txt",
+  "bytes": 1117,
+  "sha256": "e064f4e171280002",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "This program is part of the Exiv2 distribution."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "farshidrezaei__mosaic::LICENSE",
+  "bytes": 1071,
+  "sha256": "79d6bbb365070df6",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "feedsbrain__drm-tools::LICENSE",
+  "bytes": 773,
+  "sha256": "d0edd5173cff651f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "ISC License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "flectra-hq__flectra::COPYRIGHT",
+  "bytes": 433,
+  "sha256": "86e49232d2162708",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "flectra-hq__flectra::LICENSE",
+  "bytes": 43529,
+  "sha256": "abc09dad5f84a76e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "flymuxdotdev__suno2api-go::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "freetype__freetype::LICENSE.TXT",
+  "bytes": 2149,
+  "sha256": "bd36c8b474855fa2",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "FREETYPE LICENSES"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "futzu__cuei::LICENSE",
+  "bytes": 1514,
+  "sha256": "90843455f8702868",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "go-streamkit__streamkit::LICENSE",
+  "bytes": 1511,
+  "sha256": "e9388454f1200bf6",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "BSD 3-Clause License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "google__cpix_cc::LICENSE",
+  "bytes": 11357,
+  "sha256": "58d1e17ffe5109a7",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "gravity-zero__mkvgo::LICENSE",
+  "bytes": 1073,
+  "sha256": "fe4d5cbda938b610",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "guaardvark__guaardvark::LICENSE",
+  "bytes": 1106,
+  "sha256": "7abfe1c1e18840ae",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "h5p__h5p-interactive-video::LICENCE.md",
+  "bytes": 1059,
+  "sha256": "f248c02ec3ac51a7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "hanyeol__model-compose::LICENSE",
+  "bytes": 1068,
+  "sha256": "196bcf45a3fe25c5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "hardhackerlabs__podwise-cli::LICENSE",
+  "bytes": 1064,
+  "sha256": "bfe5e3796e8e9ed8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "hehehai__AudioSmith::LICENSE",
+  "bytes": 34523,
+  "sha256": "0d96a4ff68ad6d4b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "hojicha39__audio-loudness-master-mcp::LICENSE",
+  "bytes": 1071,
+  "sha256": "09a015c5ddacd5b7",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "hominluo__omarchy-podcast::LICENSE",
+  "bytes": 1066,
+  "sha256": "ae6eea47b059a63f",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "huanshere__VideoLingo::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "in-reality__c2pa_view::LICENSE",
+  "bytes": 1065,
+  "sha256": "a52cb36c24e1c02d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "inclusionAI__Ming-3.0-tts::LICENSE",
+  "bytes": 1067,
+  "sha256": "2872f1918dfc04fd",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "inikolax__remiqora::LICENSE",
+  "bytes": 1086,
+  "sha256": "2de14b29a2be55e2",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "jankinf__WorldMax::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "juriku__untrace::LICENSE",
+  "bytes": 1063,
+  "sha256": "bedf00fb3e15c2d3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "kadirb4rut__voxadub::LICENSE",
+  "bytes": 1068,
+  "sha256": "595eff7481eac570",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "langgenius_dify::LICENSE",
+  "bytes": 1801,
+  "sha256": "232cf91474932d51",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Open Source License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "latent-spaces__brag::LICENSE",
+  "bytes": 1076,
+  "sha256": "92d538e0da9abeaa",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "leemysw__yovoice::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "lexifina__united-states-california-law::LICENSE.md",
+  "bytes": 763,
+  "sha256": "c0743288ecb76080",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "liuff19__Video-T1::LICENSE",
+  "bytes": 1069,
+  "sha256": "1e0eac06fa2dce12",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "lumtekvn__lumreels::LICENSE",
+  "bytes": 1063,
+  "sha256": "d666d611b1ef94c8",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "machinewrapped__llm-subtrans::LICENSE",
+  "bytes": 1071,
+  "sha256": "687f3cbd30cd3fe5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "masis-ai__masis-dub::LICENSE",
+  "bytes": 11358,
+  "sha256": "c95bae1d1ce0235e",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "mautilus__sdk::LICENSE.TXT",
+  "bytes": 1516,
+  "sha256": "301c76b220439017",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2013, Mautilus, s.r.o. (www.mautilus.com)"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "medcelerate__MOS-MCP::LICENSE",
+  "bytes": 1067,
+  "sha256": "82070240a5d123f9",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "metiutek__editorvideo-ai::LICENSE",
+  "bytes": 1063,
+  "sha256": "dcfe6941b7b25dfa",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "mikecaronna__comfyui_c2pa_signer::LICENSE",
+  "bytes": 1069,
+  "sha256": "74cf31b19d6c7b0b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "mirli-ai__soundbox::LICENSE",
+  "bytes": 1075,
+  "sha256": "391c2ced35cdfb66",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "nexu-io__openmotion::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "nfl__scte35::LICENSE",
+  "bytes": 1060,
+  "sha256": "05f870f99fc6c01c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ngmisl__C2PAremover::LICENSE",
+  "bytes": 1211,
+  "sha256": "6b0382b16279f26f",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "This is free and unencumbered software released into the public domain."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "nodemode-dev__formcut::LICENSE",
+  "bytes": 11346,
+  "sha256": "adf826a2fab75cb7",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "nodetool-ai__nodetool::LICENSE.txt",
+  "bytes": 34522,
+  "sha256": "4df3c306dddaaf4b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "open201miles__ai-media-editor::LICENSE",
+  "bytes": 1069,
+  "sha256": "739ebacc8dda8403",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "openbezal__rhema::LICENSE",
+  "bytes": 1066,
+  "sha256": "eb7f5a28a834f29b",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "opendatalab__mineru::LICENSE.md",
+  "bytes": 3301,
+  "sha256": "2d9aeb5d15159329",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "## MinerU Open Source License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "perso-ai__perso-dubbing-plugin::LICENSE",
+  "bytes": 1070,
+  "sha256": "1c41fa274cb41107",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "project-osrm__osrm-backend::LICENSE.TXT",
+  "bytes": 1297,
+  "sha256": "df207517bc08c688",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Copyright (c) 2017, Project OSRM contributors"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "pzanella__moq-lab::LICENSE",
+  "bytes": 1071,
+  "sha256": "bbc30fc579aee95c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "quasarstream__python-ffmpeg-video-streaming::LICENSE",
+  "bytes": 1073,
+  "sha256": "dcf77ecd77e4dc54",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "quasarstream__shaka-php::LICENSE",
+  "bytes": 1099,
+  "sha256": "b104e3cc22995017",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "quentinfuxa__whisperlivekit::LICENSE",
+  "bytes": 11925,
+  "sha256": "fb30c09cd8a88d09",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "rakib-nyc__nullorigin::LICENSE",
+  "bytes": 11373,
+  "sha256": "247c7cd782398bcd",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ranajahanzaib__article50-provenance-labeller::LICENSE",
+  "bytes": 1066,
+  "sha256": "db3dd31a4316da2d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "rdkcentral__aamp::COPYING",
+  "bytes": 7,
+  "sha256": "c693279643b8cd5d",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "rdkcentral__aamp::LICENSE",
+  "bytes": 15157,
+  "sha256": "655cf4561780b895",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "realeyes-media__scte35-swift::LICENSE",
+  "bytes": 1096,
+  "sha256": "66449c9463451c52",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright (C) [2003] - [2021] RealEyes Media, LLC - All Rights Reserved"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "rishabh21g__launchxd::LICENSE",
+  "bytes": 1067,
+  "sha256": "0e029334dfed5559",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "roedyrustam__cinematic-motion-engine::LICENSE",
+  "bytes": 1069,
+  "sha256": "bd72a8c098e8b65c",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "serrss__hls-ai-analyzer::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "sev7enITA__AudioEnhancerMAX::LICENSE",
+  "bytes": 1059,
+  "sha256": "afcc7989c7d61202",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "showlab__Code2Video::LICENSE",
+  "bytes": 1073,
+  "sha256": "79035a25d23b01e5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "sloria__TextBlob::LICENSE",
+  "bytes": 1064,
+  "sha256": "906b5d9051e42614",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright Steven Loria and contributors"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "smacke__ffsubsync::LICENSE",
+  "bytes": 1053,
+  "sha256": "0e88d911334a28c0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2019 Stephen Macke"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "soimort__translate-shell::LICENSE",
+  "bytes": 1211,
+  "sha256": "7e12e5df4bae12cb",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "This is free and unencumbered software released into the public domain."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "spsandiford__scte35-python::LICENSE",
+  "bytes": 1074,
+  "sha256": "aa0d135df196e335",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ssmall256__demucs-mlx::LICENSE",
+  "bytes": 1117,
+  "sha256": "15086279d32c0f00",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "sting11k__erasedub::LICENSE",
+  "bytes": 11358,
+  "sha256": "cfc7749b96f63bd3",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "stuarthicks__mrd::LICENSE",
+  "bytes": 1069,
+  "sha256": "ee71e1fd328c121e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "stukenov__broadcast-playout-engine::LICENSE",
+  "bytes": 1070,
+  "sha256": "eb7cdd027780aca3",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "stukenov__casparcg-playlist-automation::LICENSE",
+  "bytes": 1065,
+  "sha256": "0a09fb2da48148b5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "stukenov__tv-playout-backend::LICENSE",
+  "bytes": 1070,
+  "sha256": "b072ae0e9d757254",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "superai-fan__superai-03-video-lingo::LICENSE",
+  "bytes": 1086,
+  "sha256": "71f480afbb3e269d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "superkabuki__FFmpeg_with_SuperKabuki_SCTE35_patch::LICENSE",
+  "bytes": 18092,
+  "sha256": "8177f97513213526",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "swax__dub-anything::LICENSE",
+  "bytes": 1260,
+  "sha256": "257945b2b444b46e",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "synchronicity-labs__skills::LICENSE",
+  "bytes": 1075,
+  "sha256": "55ea29645930c0b0",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "theRealRobG__SCTE35Parser::LICENSE",
+  "bytes": 1073,
+  "sha256": "2d7d08e902219ed5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "tphakala__go-audio-dsp::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "unifiedstreaming__pycpix::LICENSE",
+  "bytes": 1052,
+  "sha256": "33c5604510beaeab",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "Copyright 2018 CodeShop B.V."
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "velocityzen__Plays::LICENSE",
+  "bytes": 1066,
+  "sha256": "60bdc72ec960f965",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "video-db_Director::LICENSE",
+  "bytes": 1071,
+  "sha256": "fade00d8cfa3d2d5",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "The MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "wellsa-ai__law-kr::LICENSE",
+  "bytes": 1066,
+  "sha256": "8c264da38f6cc23d",
+  "mit_verb": true,
+  "mit_permission": true,
+  "first_line": "MIT License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "wiltodelta__ComfyUI-remove-ai-watermarks::LICENSE",
+  "bytes": 11946,
+  "sha256": "5961e11efb4608fe",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": ""
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "yaofanguk__video-subtitle-extractor::LICENSE",
+  "bytes": 11357,
+  "sha256": "c71d239df91726fc",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "Apache License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ynput_ayon-backend::LICENSE",
+  "bytes": 3744,
+  "sha256": "67cad13af7e5612b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Functional Source License, Version 1.1, ALv2 Future License"
+ },
+ {
+  "dir": "compose/code/p181-oracle-rebuild/bodies",
+  "file": "ynput_ayon-frontend::LICENSE",
+  "bytes": 3744,
+  "sha256": "67cad13af7e5612b",
+  "mit_verb": false,
+  "mit_permission": false,
+  "first_line": "# Functional Source License, Version 1.1, ALv2 Future License"
+ }
+]

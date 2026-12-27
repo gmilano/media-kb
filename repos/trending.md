@@ -4,6 +4,77 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 181) — 🥇🥇🥇 **the MIT byte screen this KB has quoted for 40 passes scores 23.4 % against the 169 MIT licence files it already had on disk**
+
+`Pattern 517` was published at **"10 of 10 exact"** (pass 177) and re-scored at **"14 of 19"** (pass 180).
+The corpus that refutes it needed no network at all: **563 licence bodies committed across passes
+174–180**, of which **169 are MIT**.
+
+| Form | scoreable | exact | % of scoreable |
+|---|---|---|---|
+| `Pattern 517` **as published** | 137 | **32** | **23.4 %** |
+| + the three terms pass 180 decomposed | 149 | **79** | **53.0 %** |
+| sealed bar for `181-P3` | — | — | **≥ 90 %** |
+
+🔴 **REFUTED by 37 points under its best form, and the falsifier's own consequence is taken:**
+`148-R3` is strengthened from *"a screen, never an identity test"* to **"flag for reading; never assert,
+confirm or withdraw."** A fourth term was tried and **bought exactly nothing** (trailing whitespace
+instead of trailing newline: **80 exact → 80 exact**), and it is reported because it was tried.
+
+**Why it collapses.** 87 of 149 land within **±2 B**; **43 (28.9 %) are off by more than 50 B**:
+
+| Repo | Actual | Predicted | Delta |
+|---|---|---|---|
+| [bitfocus/companion](https://github.com/bitfocus/companion) | 7,059 B | 1,128 | **−5,931** |
+| [Kaoffie/steno_font](https://github.com/Kaoffie/steno_font) | 4,443 B | 1,048 | **−3,395** |
+| [Dicklesworthstone/franken_textiles](https://github.com/Dicklesworthstone/franken_textiles) | 3,939 B | 1,072 | **−2,867** |
+| [withastro/astro](https://github.com/withastro/astro) | 3,628 B | 1,071 | **−2,557** |
+| [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) | 2,910 B | 1,066 | **−1,844** |
+
+🔴 **These are not modified notices. They are AGGREGATE NOTICES** — the MIT grant as one component of a
+longer document. **The screen's unstated premise is that the file IS the grant**, and on this corpus that
+premise fails for better than one body in four. Corroboration from the other direction: the grant verb
+`to deal in the Software without restriction` occurs in **184** bodies while only **169** family as MIT,
+the difference being Apache/AGPL/LGPL files with bundled MIT components —
+[apache/tika](https://github.com/apache/tika) 33,976 B,
+[CesiumGS/cesium](https://github.com/CesiumGS/cesium) 55,679 B,
+[openremote/fleet-management](https://github.com/openremote/fleet-management) 155,036 B.
+
+### 🥇🥇 The oracle rebuild: **6 accusations raised, 1 survives being read**
+
+The last third of `165-R9`. **Bounded, and the bound stated:** the nomination priced 914 slugs × 135
+cells ≈ **123,000 probes**; an accusation needs a **published cell** to contradict, so the population is
+the oracle-absent slugs that appear in a table row naming a licence — **747 of 914**, of which **304**
+were probed at **15 cells = 4,560 probes** (`200`×151, `404`×4,349, **`429`×0**), **151 bodies fetched and
+read, every `200`, never stopping at the first** (`179-D5`).
+
+**Agreements 137. Cells making no claim 5. Accusations 6 — and with four instrument defects fixed, five
+dissolve and the catalogue is vindicated in every one.** The survivor is
+[flectra-hq/flectra](https://github.com/flectra-hq/flectra): the platform table says *"listed as **GPL v3
+only**"* and `LICENSE` is **43,529 B titled `GNU LESSER GENERAL PUBLIC LICENSE`**. Pass 180 found this
+and corrected it **in prose**, leaving the table cell standing; it is corrected in the table here.
+🥇 **`172-R3` reaches its seventeenth reproduction and the fourth consecutive pair in the catalogue's
+favour: the KB was right, the instrument was wrong.**
+
+### 🔴 `172-R2` at its widest reading yet
+
+304 trunks resolved by `git ls-remote --symref HEAD`, never defaulted:
+
+| `main` | `master` | `develop` | `dev` | `release` | `prod` | `3.0` | unreachable |
+|---|---|---|---|---|---|---|---|
+| 204 | **80 (26.7 %)** | 5 | 2 | 1 | 1 | **1** | 4 |
+
+🔴 **And one repository's default branch is `20260402T142432_b6ee597050e3/enforcements`** — a timestamped
+path with a slash in it. A `main`-or-`master` fallback misses **27.4 %** of this population.
+
+### 🥇 `curl -sI`'s first line is the proxy's, and it says `200` for a confirmed 404
+
+Carried in this KB since pass 176 and repeated at pass 180: *"`curl -sI` is usable in this session."*
+Against a path whose `GET` returns **404 on three consecutive re-probes**, `-sI` prints
+`HTTP/1.1 200 Connection Established` and **then** `HTTP/2 404`. 🔴 **`| head -1` returns `200` for every
+URL in existence.** The fleet rule and this KB's local overturning of it are both partly right; the
+discriminant is **the tunnel**, not the tool or the industry. `Pattern 533`.
+
 ## 2026-12-27 (pass 180) — 🥇🥇🥇 **`CPIX` was at zero in all eight files, and the layer it names turns out to be held by EMEA while the `dash packager` control was counting dashboards**
 
 `CPIX` — the DASH-IF **Content Protection Information Exchange** format, the document a packager and a DRM

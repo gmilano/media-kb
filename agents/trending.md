@@ -4,6 +4,56 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 181) — 🥇🥇🥇 **the licence-family rule shipped one pass ago spells the Unlicense `unrestricted`, and it was validated on 43 files that contained no Unlicense**
+
+`Pattern 529` is pass 180's remedy for `180-D6`: *classify the family by the TITLE, corroborated by
+BYTES*, published as **"39 of 39 bodies classified, 0 UNKNOWN"**. Its committed `TITLE` list contains
+
+```python
+("Unlicense", r"This is free and unrestricted software released into the public domain"),
+```
+
+and the Unlicense says **`unencumbered`**. 🔴 **The pattern is dead code and has been since it shipped.**
+The validation that passed it contained **no Unlicense file**, so nothing in those 43 bodies could have
+exposed it — **a rule measured on the one population in which it could not fail**, which is this pass's
+plane in a sentence.
+
+It raised two accusations against this KB's catalogue. **The catalogue was right both times:**
+`ngmisl/C2PAremover` (`LICENSE` **1,211 B**, and the row had honestly marked itself *"file not read this
+pass — stated as unverified"*) and `soimort/translate-shell` (**1,211 B**). ⚠️ **Both files are 1,211 B
+and their checksums differ, at 16 byte positions from offset 1,193** — `148-R3` in its cheapest form:
+**two files of identical length and different content.**
+
+**Three agents were verified by reading the licence file, and three is what was found** — no fourth was
+padded in:
+
+| Agent | Repo | Licence, **read** | Bytes | Trunk |
+|---|---|---|---|---|
+| AgentDock | [AgentDock/AgentDock](https://github.com/AgentDock/AgentDock) | **MIT** `LICENSE`, title `MIT License` | **1,066** | `main` |
+| Director | [video-db/Director](https://github.com/video-db/Director) | **MIT** `LICENSE`, title **`The MIT License`** | **1,071** | `main` |
+| bmx (EBU) | [ebu/bmx](https://github.com/ebu/bmx) | **BSD** `COPYING`, **no title line** | **1,555** | `main` |
+
+🥇 **`ebu/bmx` had 0 prior occurrences across all eight content files**, while this KB publishes `bmx` as
+**`88★ ARCHIVED`** under the BBC. The stewardship transfer is verifiable in the grant file — **and the
+grant file did not move with it.** `ebu/bmx` and `bbc/bmx` answer `COPYING` at **1,555 B with the
+identical checksum**, and **both name the British Broadcasting Corporation** as rights holder.
+**`180-R8`'s second instance** (a fork's grant names its upstream) and **`173-R7`'s ninth**.
+
+🥇🥇 **A grant bound to a VERSION RANGE, a class this KB has not held before.**
+`ahujasid/blender-mcp` ships 1,410 B stating the work is **MIT up to and including v2.3.4
+(commit 6105436)** and **GPL-3 from v2.4.0**. Fork at the tag and fork at `HEAD` are differently
+licensed; no badge expresses it, no byte count detects it, and the committed classifier returns `GPL` —
+right about HEAD, silently wrong about every earlier release. **The same project sits under two slugs
+with byte-identical files** (`ahujasid/mcp-for-blender`), making `173-R7` a **rename** for the first time.
+
+🔴 **My own instrument broke four ways and every break is published against the draft.** The worst:
+my *"modified notice"* detector included `subject to the following` — **a clause of the MIT grant** — so
+all 169 MIT bodies matched, the form returned `scoreable = 0`, and the run died on a `ZeroDivisionError`.
+**`Trend 861` reproducing in code written one pass after reading it**, and had a single body lacked the
+clause it would have scored `1 of 1 = 100 %` and been published as a HIT. My **must-hit control also
+returned 0** through a regex double-escaped inside an f-string (`widevine` occurs **23** times here),
+which `168-R1` caught for the second time in one pass.
+
 ## 2026-12-27 (pass 180) — 🥇🥇🥇 **the number three passes quoted was stale in a THIRD place, and it was the gate's own source code**
 
 `165-R9` has stood for five passes: `make coverage` reads a census frozen at pass 173 and an oracle frozen

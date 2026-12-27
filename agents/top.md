@@ -15151,3 +15151,108 @@ guessed at: `Dash-Industry-Forum/CPIX`, `Dash-Industry-Forum/ClearKey-Content-Pr
 repositories** — the normative home of CPIX — and neither grants anything. The organisation's
 `cpix-test-vectors` **does** grant (MIT, 1,063 B) and its rights holder is **Axinom**, not DASH-IF.
 <!-- as-of-scope: END pass 180 -->
+
+## Pass 181 (2026-12-27) — the TITLELESS-GRANT plane: 🥇🥇🥇 **three agents verified by reading the file, and the licence-family rule shipped one pass ago spells the Unlicense `unrestricted` where the licence says `unencumbered`**
+
+<!-- as-of-scope: BEGIN pass 181 -->
+**As-of: 2026-12-27.** Every row in this section was verified in this pass by fetching the licence file
+over `raw.githubusercontent.com` and reading it. Bodies are committed under
+`compose/code/p181-oracle-rebuild/bodies/`. **Controls printed, both (`168-R1`):**
+`videojs/video.js/main/LICENSE` → **200**; the same host at `ZARQUON-LICENSE` → **404**.
+🔴 **The must-miss control returned `429` on its first attempt and `404` on each of three re-probes.**
+`175-D4` says a `429` is never a `404` — **this is the first pass in which that defect fired on the
+CONTROL rather than on the census.** Had the control been asserted rather than printed, the pass would
+have opened by reporting that its own must-miss path exists.
+
+| Agent | Repo | Licence, **read** | Bytes | Trunk | What it is |
+|---|---|---|---|---|---|
+| **AgentDock** | [AgentDock/AgentDock](https://github.com/AgentDock/AgentDock) | **MIT**, `LICENSE`, title `MIT License` | **1,066** | `main` | Backend-first framework for building and deploying agents. Not media-specific; catalogued as composition substrate, not as an M&E agent. |
+| **Director** | [video-db/Director](https://github.com/video-db/Director) | **MIT**, `LICENSE`, title **`The MIT License`** | **1,071** | `main` | Conversational agent over a video library — chat UI onto a media index. |
+| **bmx** (EBU) | [ebu/bmx](https://github.com/ebu/bmx) | **BSD**, `COPYING`, no title line | **1,555** | `main` | The MXF read/write toolkit. **Catalogued here for the first time — 0 prior occurrences in all eight files.** |
+
+**Three rows, and three is what was found.** No fourth agent was padded in. The harvest that produced
+them is scored for novelty in `intel/market.md`: of the names this pass's eight mandated searches
+returned, **`OpenMontage`, `browser-use/video-use`, `mediacms-io/mediacms`, `openbroadcaster/observer`,
+`nebulabroadcast/nebula`, `calesthio/OpenMontage` and Australia's ACMA were already held** — several
+with the exact licence fact the search was unable to confirm.
+
+### 🥇🥇🥇 `181-D4` — the Unlicense pattern shipped one pass ago **cannot match an Unlicense file**
+
+`Pattern 529` was published at pass 180 as the fix for `180-D6`: *classify the family by the TITLE,
+corroborated by BYTES*, **measured at 39 of 39 bodies, 0 UNKNOWN**. Its committed `TITLE` list contains:
+
+```python
+("Unlicense", r"This is free and unrestricted software released into the public domain"),
+```
+
+The Unlicense reads **`unencumbered`**. The pattern is dead code, and has been since the moment it
+shipped. It was validated on 43 bodies, **none of which was an Unlicense file** — the same shape as the
+plane's own headline: 🔴 **a rule measured on the one population in which it could not fail.**
+
+It cost two accusations against this KB's catalogue, and **the catalogue was right both times**:
+
+| Row | Published cell | File read this pass | Verdict |
+|---|---|---|---|
+| [ngmisl/C2PAremover](https://github.com/ngmisl/C2PAremover) | *"**Unlicense** (badge; file not read this pass — stated as unverified)"* | `LICENSE` **1,211 B**, opens `This is free and unencumbered software…` | ✅ **cell correct, and now verified** — the row had honestly marked itself unread |
+| [soimort/translate-shell](https://github.com/soimort/translate-shell) | `Unlicense` | `LICENSE` **1,211 B**, same opening | ✅ **cell correct** |
+
+⚠️ **And the two files are 1,211 B apiece with DIFFERENT checksums**, differing at **16 byte positions**
+from offset 1,193. `148-R3` again, in its cheapest possible form: **two files of identical length and
+different content.** A byte count is not an identity test even when the byte counts match exactly.
+
+### 🥇🥇 The TITLE stage alone cannot family **41.7 %** of the bodies this KB has committed
+
+`Pattern 529` is a two-stage rule — title first, then a body fallback for *"bare templates with no
+title line"* — and pass 180 recorded the fallback carrying **4 of 39 (10.3 %)**. Re-run over **all 563
+licence bodies committed across passes 174–180**:
+
+| | bodies | share |
+|---|---|---|
+| resolved by **TITLE** | 328 | 58.3 % |
+| resolved by the **BODY fallback** | **187** | **33.2 %** |
+| `UNKNOWN` under the committed classifier | 48 | 8.5 % |
+| `UNKNOWN` under the **title stage alone** | **235** | **41.7 %** |
+
+🔴 **For MIT specifically the fallback carries the majority: 93 of 169 MIT bodies (55.0 %) have no title
+line at all.** They open on the copyright notice and go straight to `Permission is hereby granted`. The
+285-body population pass 175 committed is titleless **by construction** — it was collected to test
+whether the grant sits *below* the notice — so the stage pass 180 called an edge case is the stage that
+does most of the work on this KB's own corpus. **Control, printed (`168-R1`):** the absent title is in
+the FILE, not in the save. `607011/sudokuplusplus` is **1,057 B** on disk and answers **200 at 1,057 B**
+live on both `main` and `master`, opening `Copyright 2023 Oliver Lau`.
+
+### 🥇🥇 A grant bound to a **VERSION RANGE** — a class this KB has not catalogued before
+
+`ahujasid/blender-mcp` ships a **1,410 B** file that reads, in full, above a verbatim MIT grant:
+
+> *"MCP for Blender was released under the MIT License below up to and including version 2.3.4
+> (commit 6105436). Those versions, and contributions made under them, remain available under it.
+> **From version 2.4.0 on, MCP for Blender is licensed under the GNU General Public License, version 3**
+> or (at your option) any later version: see LICENSE."*
+
+Pass 175 catalogued the **path-bound** sub-grant; pass 179 catalogued the **asset-class carve-out**.
+This is neither: 🔴 **the grant is bound to a VERSION BOUNDARY.** Fork at `v2.3.4` and the work is MIT;
+fork at `HEAD` and it is GPL-3. **No badge, no byte count and no family classifier can express that** —
+the committed classifier returns `GPL` by title and is right about HEAD and wrong about v2.3.4.
+⚠️ **And the same project is catalogued under two slugs** (`ahujasid/blender-mcp`,
+`ahujasid/mcp-for-blender`), both carrying the byte-identical 1,410 B file: `173-R7`'s **seventh**
+reproduction, and the first where the sibling pair is a **rename** rather than a fork.
+
+### 🔴 Eighteen committed bodies carry the MIT grant verb and are **not** MIT
+
+Matched on flattened whitespace (`167-R5`), `to deal in the Software without restriction` occurs in
+**184** of the 563 committed bodies, while the classifier families only **169** as MIT. The 18-body
+difference is **not** the dual-grant class pass 180 found:
+
+| Body | Bytes | Familied | Why the MIT verb is in it |
+|---|---|---|---|
+| `apache/tika` | 33,976 | Apache | bundled third-party notices below the Apache text |
+| `CesiumGS/cesium` | 55,679 | Apache | same |
+| `openremote/fleet-management` | 155,036 | AGPL | same, at 151 KB |
+| `google/draco`, `google/or-tools`, `hpcaitech/Open-Sora`, `casbin/casbin` | 12,419–29,803 | Apache | same |
+| `openpreserve/jpylyzer` | 2,273 | LGPL | same |
+
+🔴 **A licence file that contains an MIT grant is not an MIT-licensed project.** The file is an
+*aggregate notice*, and the project's own grant is the one at the head. This is why `181-D6` below had
+to be fixed before any of these could be read correctly.
+<!-- as-of-scope: END pass 181 -->

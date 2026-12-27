@@ -16431,3 +16431,131 @@ The MIT byte screen (`MIT = 1,057 B + len(holder)`) was run against every MIT bo
 **The screen is under-specified, not weaker** — `148-R3` still holds that it is a screen and never an
 identity test. `Pattern 528` adds the three terms.
 <!-- as-of-scope: END pass 180 -->
+
+## Pass 181 (2026-12-27) — the TITLELESS-GRANT plane: 🥇🥇🥇 **the MIT byte screen published at "10 of 10" and "14 of 19" scores 23.4 % over the 169 MIT bodies this KB has committed to disk**
+
+<!-- as-of-scope: BEGIN pass 181 -->
+**As-of: 2026-12-27.** Every figure below is computed over files already committed in this repository
+or fetched and committed in this pass. Instruments: `compose/code/p181-oracle-rebuild/`.
+
+### 🥇🥇🥇 `181-P3` REFUTED, and the falsifier's own consequence is taken: `Pattern 517` is **not a test**
+
+The screen was sealed at *"≥ 18 of 19 on pass 180's corpus **and** ≥ 90 % of the committed MIT bodies"*,
+with the stated falsifier: *"< 90 % strengthens `148-R3` from a **screen** to **not a test**."*
+Scored over the **169** MIT bodies committed across passes 174–180:
+
+| Form of the screen | scoreable | exact | % of scoreable | % of all MIT |
+|---|---|---|---|---|
+| `Pattern 517` **as published** | 137 | **32** | **23.4 %** | 18.9 % |
+| **+ the three terms pass 180 decomposed** | 149 | **79** | **53.0 %** | 46.7 % |
+| sealed bar | — | — | — | **≥ 90 %** |
+
+🔴 **REFUTED by 37 points under its own best form.** The three added terms — the real width of the
+`The MIT License (MIT)` title variant, a notice carrying **no `(c)` marker**, and a modified notice
+declared unscoreable rather than scored — **more than double** the screen's accuracy and still leave it
+below 53 %. A **fourth** term was tried and bought **nothing**: replacing the `-1 * (not endswith "\n")`
+clause with *any trailing whitespace byte* moves the count from **80 exact to 80 exact**, measured and
+reported because it was tried.
+
+**Why it collapses, decomposed to the byte.** Of 149 scoreable bodies, **87 (58.4 %) land within ±2 B**
+and **43 (28.9 %) are off by more than 50 B**:
+
+| Body | Actual | Predicted | Delta |
+|---|---|---|---|
+| `bitfocus/companion` | 7,059 B | 1,128 | **−5,931** |
+| `Kaoffie/steno_font` | 4,443 B | 1,048 | **−3,395** |
+| `Dicklesworthstone/franken_textiles` | 3,939 B | 1,072 | **−2,867** |
+| `withastro/astro` | 3,628 B | 1,071 | **−2,557** |
+| `ProjectPhysX/FluidX3D` | 2,910 B | 1,066 | **−1,844** |
+
+🔴 **These are not "modified notices". They are files in which the MIT grant is one component of a
+longer document** — the same aggregate-notice class as the 18 bodies in `agents/top.md`. The screen's
+unstated premise is **that the file IS the grant**, and on this corpus that premise fails for better
+than one body in four. `148-R3` is accordingly strengthened: **`Pattern 517` may flag a file for
+reading and may never be used to assert, confirm or withdraw a licence claim.** `Pattern 531` records
+the strengthened form and `Pattern 532` the three terms that were worth adding.
+
+### 🥇🥇 `181-P1` — the oracle rebuild: 6 accusations raised, **1 survives being read**
+
+The one third of `165-R9` pass 180 could not pay. **Bounded, and the bound is stated (`Pattern 527`):**
+the nomination prices **914 slugs × 135 cells ≈ 123,000 probes**; that was not spent. The principled
+bound is **not** a random sample — an accusation needs a **published cell** to disagree with, so the
+population is the oracle-absent slugs that appear in a table row naming a licence:
+
+| | slugs |
+|---|---|
+| catalogued (working tree) | **4,418** |
+| oracle `p167/multi_hits.tsv`, **14 passes frozen** | 3,504 |
+| absent from the oracle | **914 (20.7 %)** |
+| …of those, carrying a **published licence cell** | **747** |
+| …**probed this pass** (all 125 last-10 + all 49 of 151–170 + seeded 130 of the older bucket) | **304** |
+
+The other **167** absent slugs are prose mentions with no cell to contradict: **unprobeable, not
+unprobed.** Probes: **304 slugs × 15 cells = 4,560**, status `200`×151 `404`×4,349, **0 × 429**.
+**151 bodies fetched and read over 148 slugs** — every `200`, never stopping at the first (`179-D5`).
+
+**Result: agreements 137, cells making no claim 5 (`164-R7`: not contradictable), ACCUSATIONS 6.** The
+sealed bar was **≥ 6**, so the prediction is met on its number — ⚠️ **and the number does not survive
+reading, which is the whole point of printing accusations instead of counting them.** With the four
+defects below fixed, **five of the six dissolve and the catalogue is vindicated in every one:**
+
+| Slug | Published cell | File read | Verdict |
+|---|---|---|---|
+| `ErsatzTV/ErsatzTV` | `zlib — LICENSE 863 B` | 863 B, **zlib** | ✅ catalogue right; **no `zlib` title pattern existed** (`181-D2`) — and the BYTES already agreed exactly |
+| `SkyworkAI/SkyReels-V1` | *"Apache-2.0 text **SUBORDINATED** by its own preamble"* | 12,131 B | ✅ catalogue right **and more precise than the classifier** (`181-D3`) |
+| `freetype/freetype` | *"Dual FTL / GPL-2.0 … two options"* | 2,149 B, titled `FREETYPE LICENSES` | ✅ catalogue right; it is an **index file** (`181-D5`) |
+| `ngmisl/C2PAremover` | `Unlicense` (self-marked unverified) | 1,211 B | ✅ catalogue right (`181-D4`) |
+| `soimort/translate-shell` | `Unlicense` | 1,211 B | ✅ catalogue right (`181-D4`) |
+| **`flectra-hq/flectra`** | *"listed as **GPL v3 only**"* | `LICENSE` **43,529 B** = **LGPL by title** | 🔴 **DISAGREES — the one real accusation in the pass** |
+
+🥇 **So the honest figure is 1, not 6, and `181-P1` is REFUTED on the clause that matters.** The oracle
+gap is **wide and nearly harmless**: `ACCUSATIONS: 0` can be read closer to face value than the
+nomination assumed. **`172-R3` reaches its sixteenth and seventeenth reproductions, the fourth
+consecutive pair in the catalogue's favour** — and the surviving accusation is a **directory citation**,
+which is the next nomination's entire subject.
+
+### 🥇🥇 `181-D3` — the TITLE window is a parameter no pass has measured, and **widening it is wrong**
+
+`Pattern 529` reads the first **400 characters**. `SkyworkAI/SkyReels-V1` names `Apache License` at
+character **807**, so the classifier returns `UNKNOWN`. ⚠️ **Widening the window would make it worse.**
+The 200 characters immediately above that title read:
+
+> *"…s of the Tencent Hunyuan Community License Agreement. **In case of any conflict between the two
+> licenses, the Tencent Hunyuan Community License Agreement shall govern.**"*
+
+🔴 **The governing grant is the one in the PREAMBLE, not the one in the title.** A title-based
+classifier with a wider window reads this file as Apache-2.0 and is wrong; this KB's published cell —
+*"Apache-2.0 text subordinated by its own preamble"* — is right. The successor
+(`compose/code/p181-oracle-rebuild/family181.py`) returns a distinct `SUBORDINATED` verdict rather than
+a family, because **naming a family here would be the error.**
+
+### 🔴 `172-R2` at its widest reading yet: **26.7 % on `master`, and a default branch that is a path**
+
+Trunks resolved per slug by `git ls-remote --symref HEAD`, never defaulted (`172-R2`), over 304 slugs:
+
+| `main` | `master` | `develop` | `dev` | `release` | `prod` | `3.0` | unreachable |
+|---|---|---|---|---|---|---|---|
+| 204 | **80 (26.7 %)** | 5 | 2 | 1 | 1 | **1** | 4 |
+
+🔴 **And one repository's default branch is `20260402T142432_b6ee597050e3/enforcements`** — a timestamped
+path with a slash in it. A `main`-or-`master` fallback misses **27.4 %** of this population; a
+fallback list of the four most common names still misses the version number and the timestamp.
+
+### 🔴 `curl -sI`'s **first line is the proxy's**, and it says `200` for a confirmed 404
+
+This KB has carried, since pass 176 and as recently as pass 180, that *"`curl -sI` is usable in this
+session and returns `HTTP/2 200` — the fleet rule carried from other industries does not hold here."*
+Measured this pass against a path whose `GET` returns **404 on three consecutive re-probes**:
+
+```
+$ curl -sI https://raw.githubusercontent.com/videojs/video.js/main/ZARQUON-LICENSE
+HTTP/1.1 200 Connection Established      <-- the agent proxy's CONNECT, not the origin
+                                          
+HTTP/2 404                                <-- the origin
+```
+
+🥇 **`181-R1`: `curl -sI` is usable here only if the SECOND status line is read.** Taking the first —
+which `| head -1` does — returns `200` for every URL on earth, which is indistinguishable from *"the
+file exists."* The fleet rule and this KB's local overturning of it are **both partly right**, and the
+discriminant is neither the tool nor the industry: **it is the tunnel.** `Pattern 533`.
+<!-- as-of-scope: END pass 181 -->

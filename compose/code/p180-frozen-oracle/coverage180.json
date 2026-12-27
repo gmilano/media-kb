@@ -1,14 +1,14 @@
 {
- "newest_pass": 180,
- "catalogued": 4418,
+ "newest_pass": 181,
+ "catalogued": 4421,
  "oracle": 3504,
- "absent": 914,
- "rate": 20.69,
+ "absent": 917,
+ "rate": 20.74,
  "containment_control": 0,
- "ratio": 5.76,
+ "ratio": 5.75,
  "buckets": {
-  "pass <= 150": 17.37,
-  "pass 151-170": 46.03,
-  "pass 171-180 (last 10)": 100.0
+  "pass <= 151": 17.39,
+  "pass 152-171": 49.24,
+  "pass 172-181 (last 10)": 100.0
  }
 }

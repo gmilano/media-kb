@@ -1,0 +1,180 @@
+{
+ "frontier": {
+  "vinetrimmer": {
+   "word_bound": 5,
+   "substring": 5
+  },
+  "cdm": {
+   "word_bound": 5,
+   "substring": 11
+  },
+  "l3": {
+   "word_bound": 14,
+   "substring": 34
+  },
+  "keybox": {
+   "word_bound": 1,
+   "substring": 1
+  },
+  "wvd": {
+   "word_bound": 1,
+   "substring": 1
+  },
+  "pyplayready": {
+   "word_bound": 3,
+   "substring": 3
+  },
+  "widevineleak": {
+   "word_bound": 4,
+   "substring": 4
+  },
+  "dumper": {
+   "word_bound": 4,
+   "substring": 4
+  }
+ },
+ "captors": [
+  "cdm",
+  "l3"
+ ],
+ "pre180_rows": [
+  {
+   "file": "agents/top.md",
+   "line": 11912,
+   "pass": 133,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "spelling probed, so the absence is the repository's, not the probe's (`3052-R3` / `48-L3` discipline)."
+  },
+  {
+   "file": "agents/top.md",
+   "line": 14038,
+   "pass": 163,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "**case artefact**, the same class as `48-L3`. `search/repositories` with a `repo:` qualifier is"
+  },
+  {
+   "file": "intel/trends.md",
+   "line": 22033,
+   "pass": 163,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "artefact**, the same class as `48-L3`. **Corrected rather than re-published.**"
+  },
+  {
+   "file": "repos/foundations.md",
+   "line": 13596,
+   "pass": 141,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "fleet's `48-L3` (\"a short probe manufactures absences\") reproduces here exactly."
+  },
+  {
+   "file": "repos/foundations.md",
+   "line": 14859,
+   "pass": 161,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "`raw` is **case-sensitive** (healthcare `48-L3`), so 16 filename spellings are tried in descending"
+  },
+  {
+   "file": "repos/trending.md",
+   "line": 340,
+   "pass": 176,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "which `raw.githubusercontent.com` is \u2014 **loses better than one grant in five.** That is `48-L3`'s rule from another"
+  },
+  {
+   "file": "repos/trending.md",
+   "line": 1119,
+   "pass": 165,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "This KB has carried *\"`raw` is CASE-SENSITIVE (`48-L3`)\"* since pass 163 and applied it to whole slugs."
+  },
+  {
+   "file": "repos/trending.md",
+   "line": 9313,
+   "pass": 47,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [
+    "dpaulat/supercell-wx"
+   ],
+   "table_row": true,
+   "text": "| [dpaulat/supercell-wx](https://github.com/dpaulat/supercell-wx) | **MIT** (`LICENSE.txt` on the **`develop`** branch, 1 081 B) | NEXRAD L2/L3 + aler"
+  },
+  {
+   "file": "intel/trends.md",
+   "line": 16945,
+   "pass": 142,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "as absent.** This is the same case-sensitivity trap the fleet logged as `48-L3` for"
+  },
+  {
+   "file": "intel/trends.md",
+   "line": 22211,
+   "pass": 164,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "the opposite. This KB carried *\"`raw` is CASE-SENSITIVE (`48-L3`)\"* and applied it to whole slugs \u2014"
+  },
+  {
+   "file": "compose/patterns.md",
+   "line": 19292,
+   "pass": 132,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "2. **Probe 22 spellings \u00d7 2 branches**, and `raw.githubusercontent.com` is **case-sensitive** (`48-L3`)."
+  },
+  {
+   "file": "compose/patterns.md",
+   "line": 20178,
+   "pass": 134,
+   "terms": [
+    "l3"
+   ],
+   "slugs": [],
+   "table_row": false,
+   "text": "\u00d7 `main master`. \ud83d\udd34 Raw paths are **case-sensitive** (`48-L3`): a 4-spelling probe"
+  }
+ ],
+ "at180": 5,
+ "pre180_catalogue_slugs": [
+  "dpaulat/supercell-wx"
+ ]
+}

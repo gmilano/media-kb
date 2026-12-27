@@ -1,0 +1,1515 @@
+{
+ "read": {
+  "0xsline/OpenChatCut": [
+   {
+    "cell": "LICENSE",
+    "family": "AGPL",
+    "how": "title",
+    "bytes": 34523
+   }
+  ],
+  "AIEGOBOT/agent-audio": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1081
+   }
+  ],
+  "AlexanderLiteplo/stemdeck": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1074
+   }
+  ],
+  "Anil-matcha/open-generative-ai": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1088
+   }
+  ],
+  "AryamanSi17/claude-watermark-remover": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1082
+   }
+  ],
+  "CMThF/scte35-editor": [
+   {
+    "cell": "LICENSE.md",
+    "family": "BSD",
+    "how": "title",
+    "bytes": 1524
+   }
+  ],
+  "CMThF/scte35-injector": [
+   {
+    "cell": "LICENSE.md",
+    "family": "BSD",
+    "how": "title",
+    "bytes": 1524
+   }
+  ],
+  "ChatCut-Inc/agent-plugin": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "DRM3Labs/newsroomfloor-agent-plugin": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1071
+   }
+  ],
+  "Dash-Industry-Forum/cpix-test-vectors": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1063
+   }
+  ],
+  "Dash-Industry-Forum/livesim2": [
+   {
+    "cell": "LICENSE.md",
+    "family": "BSD",
+    "how": "body(no title)",
+    "bytes": 1786
+   }
+  ],
+  "DojoCodingLabs/remotion-superpowers": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "ErsatzTV/ErsatzTV": [
+   {
+    "cell": "LICENSE",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 863
+   }
+  ],
+  "Eyevinn/scte35-inserter": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 10174
+   }
+  ],
+  "GetStream/Vision-Agents": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "GlobalBroadcastAutomation/GlobalBroadcastAutomation": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1118
+   }
+  ],
+  "IntelLabs/atlas-c2pa-lib": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "KnugiHK/PyPSSH": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1062
+   }
+  ],
+  "LibRaw/LibRaw": [
+   {
+    "cell": "COPYRIGHT",
+    "family": "LGPL",
+    "how": "title",
+    "bytes": 1153
+   }
+  ],
+  "LycheeOrg/Lychee": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1118
+   }
+  ],
+  "MCERQUA/OpenVoiceUI": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1081
+   }
+  ],
+  "ML-KULeuven/socceraction": [
+   {
+    "cell": "LICENSE.rst",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1114
+   }
+  ],
+  "Mintahandrews/verity": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "NVlabs/nanolize": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11432
+   }
+  ],
+  "Neeeophytee/ai-watermarks-reality-check": [
+   {
+    "cell": "LICENSE",
+    "family": "AGPL",
+    "how": "title",
+    "bytes": 34523
+   }
+  ],
+  "Nexartis/open-creator-studio": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1100
+   }
+  ],
+  "Open-Mercato/open-mercato": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1088
+   }
+  ],
+  "POMXARK/voice-studio": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1064
+   }
+  ],
+  "PaddlePaddle/PaddleSpeech": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "PeakProductivity/audio-loudness-lufs-core": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "Phantom-Con-Artist/jatraa": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1074
+   }
+  ],
+  "PopostAI/popost": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 3132
+   }
+  ],
+  "QuentinFuxa/WhisperLiveKit": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11925
+   }
+  ],
+  "QwenLM/Qwen3-TTS": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11343
+   }
+  ],
+  "Renakoni/VoiceBag": [
+   {
+    "cell": "LICENSE",
+    "family": "AGPL",
+    "how": "title",
+    "bytes": 34020
+   }
+  ],
+  "SSLcom/SSL-Provenance-SDK": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "SkyworkAI/SkyReels-V1": [
+   {
+    "cell": "LICENSE.txt",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 12131
+   }
+  ],
+  "SkyworkAI/SkyReels-V2": [
+   {
+    "cell": "LICENSE.txt",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 3179
+   }
+  ],
+  "Soranokuni/PlayOutVue": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1082
+   }
+  ],
+  "Soranokuni/PlayoutTranscode": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1082
+   }
+  ],
+  "Streampunk/sdpoker": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "Subtitld/subtitld": [
+   {
+    "cell": "LICENSE",
+    "family": "GPL",
+    "how": "title",
+    "bytes": 35085
+   }
+  ],
+  "TaoLiveAIGC/TaoMate-FVSR": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11347
+   }
+  ],
+  "Tapetown-Audio/stream-norm": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1072
+   }
+  ],
+  "Upasana-Pawar/newsroom-ai-copilot": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1070
+   }
+  ],
+  "Utopian-Academy/Deckboy": [
+   {
+    "cell": "LICENSE",
+    "family": "GPL",
+    "how": "title",
+    "bytes": 35147
+   }
+  ],
+  "Vincentwei1021/video-shotcraft": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11340
+   }
+  ],
+  "Wauter/smart-subtitle-converter-mcp": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1074
+   }
+  ],
+  "YaoFANGUK/video-subtitle-extractor": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "Zyphra/ZONOS3-Mini": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1069
+   }
+  ],
+  "abrignoni/AI_Provenance_Scanner": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1062
+   }
+  ],
+  "adventists-ai/sophon-realtime": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "ahmedrowaihi/cpixts": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1070
+   }
+  ],
+  "akshinmrv/Voxa": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1071
+   }
+  ],
+  "alastairmccormack/pyscte35": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1075
+   }
+  ],
+  "asiernoide/agentpodcast": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1075
+   }
+  ],
+  "astronautlabs/scte35": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1082
+   }
+  ],
+  "aws-samples/packaged-vod-downloader": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "body(no title)",
+    "bytes": 927
+   }
+  ],
+  "bokelleher/hls-scte35": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1068
+   }
+  ],
+  "chengyi-ai/native-subtitle-quote-image": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1063
+   }
+  ],
+  "cpeoples/ai-watermark-detector": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1065
+   }
+  ],
+  "cporter202/open-creator": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "demiralpdev/.RISE": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "diffusionstudio/agent": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "diffusionstudio/editor": [
+   {
+    "cell": "LICENSE",
+    "family": "MPL",
+    "how": "title",
+    "bytes": 16725
+   }
+  ],
+  "digital-services-act/transparency-database": [
+   {
+    "cell": "LICENCE.txt",
+    "family": "GPL",
+    "how": "title",
+    "bytes": 15170
+   }
+  ],
+  "doofzoff/pagedMark": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11946
+   }
+  ],
+  "europeana/metis-framework": [
+   {
+    "cell": "LICENSE.MD",
+    "family": "EUPL",
+    "how": "title",
+    "bytes": 13675
+   }
+  ],
+  "exiv2/exiv2": [
+   {
+    "cell": "LICENSE.txt",
+    "family": "GPL",
+    "how": "title",
+    "bytes": 1117
+   },
+   {
+    "cell": "COPYING",
+    "family": "GPL",
+    "how": "title",
+    "bytes": 17986
+   }
+  ],
+  "farshidrezaei/mosaic": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1071
+   }
+  ],
+  "feedsbrain/drm-tools": [
+   {
+    "cell": "LICENSE",
+    "family": "ISC",
+    "how": "title",
+    "bytes": 773
+   }
+  ],
+  "flectra-hq/flectra": [
+   {
+    "cell": "LICENSE",
+    "family": "LGPL",
+    "how": "title",
+    "bytes": 43529
+   },
+   {
+    "cell": "COPYRIGHT",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 433
+   }
+  ],
+  "flymuxdotdev/suno2api-go": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "freetype/freetype": [
+   {
+    "cell": "LICENSE.TXT",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 2149
+   }
+  ],
+  "futzu/cuei": [
+   {
+    "cell": "LICENSE",
+    "family": "BSD",
+    "how": "title",
+    "bytes": 1514
+   }
+  ],
+  "go-streamkit/streamkit": [
+   {
+    "cell": "LICENSE",
+    "family": "BSD",
+    "how": "title",
+    "bytes": 1511
+   }
+  ],
+  "google/cpix_cc": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "gravity-zero/mkvgo": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "guaardvark/guaardvark": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1106
+   }
+  ],
+  "h5p/h5p-interactive-video": [
+   {
+    "cell": "LICENCE.md",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1059
+   }
+  ],
+  "hanyeol/model-compose": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1068
+   }
+  ],
+  "hardhackerlabs/podwise-cli": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1064
+   }
+  ],
+  "hehehai/AudioSmith": [
+   {
+    "cell": "LICENSE",
+    "family": "AGPL",
+    "how": "title",
+    "bytes": 34523
+   }
+  ],
+  "hojicha39/audio-loudness-master-mcp": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1071
+   }
+  ],
+  "hominluo/omarchy-podcast": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1066
+   }
+  ],
+  "huanshere/VideoLingo": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "in-reality/c2pa_view": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1065
+   }
+  ],
+  "inclusionAI/Ming-3.0-tts": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1067
+   }
+  ],
+  "inikolax/remiqora": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1086
+   }
+  ],
+  "jankinf/WorldMax": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "juriku/untrace": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1063
+   }
+  ],
+  "kadirb4rut/voxadub": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1068
+   }
+  ],
+  "latent-spaces/brag": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1076
+   }
+  ],
+  "leemysw/yovoice": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "lexifina/united-states-california-law": [
+   {
+    "cell": "LICENSE.md",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 763
+   }
+  ],
+  "liuff19/Video-T1": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1069
+   }
+  ],
+  "lumtekvn/lumreels": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1063
+   }
+  ],
+  "machinewrapped/llm-subtrans": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1071
+   }
+  ],
+  "masis-ai/masis-dub": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "mautilus/sdk": [
+   {
+    "cell": "LICENSE.TXT",
+    "family": "BSD",
+    "how": "body(no title)",
+    "bytes": 1516
+   }
+  ],
+  "medcelerate/MOS-MCP": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1067
+   }
+  ],
+  "metiutek/editorvideo-ai": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1063
+   }
+  ],
+  "mikecaronna/comfyui_c2pa_signer": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1069
+   }
+  ],
+  "mirli-ai/soundbox": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1075
+   }
+  ],
+  "nexu-io/openmotion": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "nfl/scte35": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1060
+   }
+  ],
+  "ngmisl/C2PAremover": [
+   {
+    "cell": "LICENSE",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 1211
+   }
+  ],
+  "nodemode-dev/formcut": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11346
+   }
+  ],
+  "nodetool-ai/nodetool": [
+   {
+    "cell": "LICENSE.txt",
+    "family": "AGPL",
+    "how": "title",
+    "bytes": 34522
+   }
+  ],
+  "open201miles/ai-media-editor": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1069
+   }
+  ],
+  "openbezal/rhema": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1066
+   }
+  ],
+  "opendatalab/mineru": [
+   {
+    "cell": "LICENSE.md",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 3301
+   }
+  ],
+  "perso-ai/perso-dubbing-plugin": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1070
+   }
+  ],
+  "project-osrm/osrm-backend": [
+   {
+    "cell": "LICENSE.TXT",
+    "family": "BSD",
+    "how": "body(no title)",
+    "bytes": 1297
+   }
+  ],
+  "pzanella/moq-lab": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1071
+   }
+  ],
+  "quasarstream/python-ffmpeg-video-streaming": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "quasarstream/shaka-php": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1099
+   }
+  ],
+  "quentinfuxa/whisperlivekit": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11925
+   }
+  ],
+  "rakib-nyc/nullorigin": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11373
+   }
+  ],
+  "ranajahanzaib/article50-provenance-labeller": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1066
+   }
+  ],
+  "rdkcentral/aamp": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 15157
+   },
+   {
+    "cell": "COPYING",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 7
+   }
+  ],
+  "realeyes-media/scte35-swift": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "body(no title)",
+    "bytes": 1096
+   }
+  ],
+  "rishabh21g/launchxd": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1067
+   }
+  ],
+  "roedyrustam/cinematic-motion-engine": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1069
+   }
+  ],
+  "serrss/hls-ai-analyzer": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "sev7enITA/AudioEnhancerMAX": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1059
+   }
+  ],
+  "showlab/Code2Video": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "sloria/TextBlob": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "body(no title)",
+    "bytes": 1064
+   }
+  ],
+  "smacke/ffsubsync": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "body(no title)",
+    "bytes": 1053
+   }
+  ],
+  "soimort/translate-shell": [
+   {
+    "cell": "LICENSE",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 1211
+   }
+  ],
+  "spsandiford/scte35-python": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1074
+   }
+  ],
+  "ssmall256/demucs-mlx": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1117
+   }
+  ],
+  "sting11k/erasedub": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11358
+   }
+  ],
+  "stuarthicks/mrd": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1069
+   }
+  ],
+  "stukenov/broadcast-playout-engine": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1070
+   }
+  ],
+  "stukenov/casparcg-playlist-automation": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1065
+   }
+  ],
+  "stukenov/tv-playout-backend": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1070
+   }
+  ],
+  "superai-fan/superai-03-video-lingo": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1086
+   }
+  ],
+  "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch": [
+   {
+    "cell": "LICENSE",
+    "family": "GPL",
+    "how": "title",
+    "bytes": 18092
+   }
+  ],
+  "swax/dub-anything": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1260
+   }
+  ],
+  "synchronicity-labs/skills": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1075
+   }
+  ],
+  "theRealRobG/SCTE35Parser": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1073
+   }
+  ],
+  "tphakala/go-audio-dsp": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ],
+  "unifiedstreaming/pycpix": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "body(no title)",
+    "bytes": 1052
+   }
+  ],
+  "velocityzen/Plays": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1066
+   }
+  ],
+  "wellsa-ai/law-kr": [
+   {
+    "cell": "LICENSE",
+    "family": "MIT",
+    "how": "title",
+    "bytes": 1066
+   }
+  ],
+  "wiltodelta/ComfyUI-remove-ai-watermarks": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11946
+   }
+  ],
+  "yaofanguk/video-subtitle-extractor": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 11357
+   }
+  ]
+ },
+ "accusations": [
+  {
+   "slug": "ErsatzTV/ErsatzTV",
+   "kind": "DISAGREES",
+   "published": [
+    {
+     "file": "agents/top.md",
+     "line": 14727,
+     "cell": "\ud83d\udfe1 **zlib** \u2014 `LICENSE` **863 B**, read in full",
+     "fams": [
+      "zlib"
+     ],
+     "neg": false
+    },
+    {
+     "file": "agents/trending.md",
+     "line": 471,
+     "cell": "\ud83d\udfe1 **zlib** 863 B",
+     "fams": [
+      "zlib"
+     ],
+     "neg": false
+    },
+    {
+     "file": "repos/trending.md",
+     "line": 414,
+     "cell": "\ud83d\udfe1 **zlib** \u2014 `LICENSE` **863 B**",
+     "fams": [
+      "zlib"
+     ],
+     "neg": false
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 863
+    }
+   ]
+  },
+  {
+   "slug": "SkyworkAI/SkyReels-V1",
+   "kind": "DISAGREES",
+   "published": [
+    {
+     "file": "agents/top.md",
+     "line": 14392,
+     "cell": "\ud83d\udd34 **Apache-2.0 text SUBORDINATED by its own preamble** \u2014 see below",
+     "fams": [
+      "Apache"
+     ],
+     "neg": false
+    },
+    {
+     "file": "agents/trending.md",
+     "line": 897,
+     "cell": "NOASSERTION",
+     "fams": [],
+     "neg": true
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE.txt",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 12131
+    }
+   ]
+  },
+  {
+   "slug": "flectra-hq/flectra",
+   "kind": "DISAGREES",
+   "published": [
+    {
+     "file": "verticals/solutions.md",
+     "line": 9237,
+     "cell": "listed as **GPL v3 only**",
+     "fams": [
+      "GPL"
+     ],
+     "neg": false
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE",
+     "family": "LGPL",
+     "how": "title",
+     "bytes": 43529
+    },
+    {
+     "cell": "COPYRIGHT",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 433
+    }
+   ]
+  },
+  {
+   "slug": "freetype/freetype",
+   "kind": "DISAGREES",
+   "published": [
+    {
+     "file": "repos/foundations.md",
+     "line": 4325,
+     "cell": "**Dual FTL / GPL-2.0** \u2014 `LICENSE.TXT` (2,149 B) read: *\"FREETYPE LICENSES\"*, two options",
+     "fams": [
+      "GPL"
+     ],
+     "neg": false
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE.TXT",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 2149
+    }
+   ]
+  },
+  {
+   "slug": "ngmisl/C2PAremover",
+   "kind": "DISAGREES",
+   "published": [
+    {
+     "file": "repos/foundations.md",
+     "line": 15751,
+     "cell": "**Unlicense** (badge; file not read this pass \u2014 stated as unverified)",
+     "fams": [
+      "Unlicense"
+     ],
+     "neg": false
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 1211
+    }
+   ]
+  },
+  {
+   "slug": "soimort/translate-shell",
+   "kind": "DISAGREES",
+   "published": [
+    {
+     "file": "repos/foundations.md",
+     "line": 15320,
+     "cell": "Unlicense",
+     "fams": [
+      "Unlicense"
+     ],
+     "neg": false
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 1211
+    }
+   ]
+  }
+ ],
+ "silent": [
+  {
+   "slug": "SkyworkAI/SkyReels-V2",
+   "kind": "cell makes no claim",
+   "published": [
+    {
+     "file": "agents/trending.md",
+     "line": 898,
+     "cell": "NOASSERTION",
+     "fams": [],
+     "neg": true
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE.txt",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 3179
+    }
+   ]
+  },
+  {
+   "slug": "europeana/metis-framework",
+   "kind": "cell makes no claim",
+   "published": [
+    {
+     "file": "repos/foundations.md",
+     "line": 7163,
+     "cell": "API: **EUPL-1.2** \u2014 **no licence file at repo root** (defect 17)",
+     "fams": [],
+     "neg": true
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE.MD",
+     "family": "EUPL",
+     "how": "title",
+     "bytes": 13675
+    }
+   ]
+  },
+  {
+   "slug": "lexifina/united-states-california-law",
+   "kind": "cell makes no claim",
+   "published": [
+    {
+     "file": "repos/foundations.md",
+     "line": 15670,
+     "cell": "\u2014",
+     "fams": [],
+     "neg": true
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE.md",
+     "family": "UNKNOWN",
+     "how": "none",
+     "bytes": 763
+    }
+   ]
+  },
+  {
+   "slug": "opendatalab/mineru",
+   "kind": "cell makes no claim",
+   "published": [
+    {
+     "file": "agents/top.md",
+     "line": 14070,
+     "cell": "\u2014",
+     "fams": [],
+     "neg": true
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE.md",
+     "family": "Apache",
+     "how": "title",
+     "bytes": 3301
+    }
+   ]
+  },
+  {
+   "slug": "wellsa-ai/law-kr",
+   "kind": "cell makes no claim",
+   "published": [
+    {
+     "file": "repos/foundations.md",
+     "line": 15668,
+     "cell": "\u2014",
+     "fams": [],
+     "neg": true
+    }
+   ],
+   "files": [
+    {
+     "cell": "LICENSE",
+     "family": "MIT",
+     "how": "title",
+     "bytes": 1066
+    }
+   ]
+  }
+ ],
+ "agreements": 137,
+ "multi": {
+  "flectra-hq/flectra": [
+   {
+    "cell": "LICENSE",
+    "family": "LGPL",
+    "how": "title",
+    "bytes": 43529
+   },
+   {
+    "cell": "COPYRIGHT",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 433
+   }
+  ],
+  "rdkcentral/aamp": [
+   {
+    "cell": "LICENSE",
+    "family": "Apache",
+    "how": "title",
+    "bytes": 15157
+   },
+   {
+    "cell": "COPYING",
+    "family": "UNKNOWN",
+    "how": "none",
+    "bytes": 7
+   }
+  ]
+ }
+}

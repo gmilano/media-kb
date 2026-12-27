@@ -36681,3 +36681,139 @@ permissive code; **this pass EMEA is first on it outright.** 🔴 **The constant
 It is that the thinness is a property of the PLANE, and a region called empty is a region whose plane has
 not been probed.**
 <!-- as-of-scope: END pass 180 -->
+
+## Opportunities by region — pass 181 (2026-12-27): the TITLELESS-GRANT plane, **where the twenty-pass streak breaks and LATAM is thinnest on every axis measured**
+
+<!-- as-of-scope: BEGIN pass 181 -->
+† = characterisation from secondary press, not read in the primary instrument (`Trend 757`).
+**As-of: 2026-12-27.** `eur-lex.europa.eu` → **`000`**, proxy message printed verbatim:
+`eur-lex.europa.eu:443 — connect_rejected, HTTP 403 (this session's network settings don't allow this host)`
+— a **46th** consecutive pass, attributed to the **host**, never read as a 404 (`165-R14`, `171-R1`).
+**Controls printed, both (`168-R1`):** `raw.githubusercontent.com/videojs/video.js/main/LICENSE` → **200**;
+the same host at `ZARQUON-LICENSE` → **429 first, 404 on three re-probes** (`175-D4` firing on the
+CONTROL — see `agents/top.md`).
+
+**Mandated regional protocol, scored BEFORE publication (`175-R4`, `Pattern 511`):** `make sat176`
+returns **15 of 15 factual tokens already held = 100.0 %**, with controls printed (`Article 50` → 303
+must be > 0; `Zarquon Broadcasting Directive` → 0 must be 0). The eight searches were then run anyway,
+because the protocol mandates them, and **every named project they returned was checked against all
+eight content files before any row was written.**
+
+### North America
+
+**Novel this pass: 0 regional facts, 0 placed repositories.** The search returned industry press and
+almost nothing regulatory; its single regulatory item — an **FTC proposed policy statement** on AI
+systems steering outputs toward undisclosed goals † — is a **proposal**, and this KB does not catalogue
+proposals as instruments (`Trend 757`). Adoption colour (Amagi's FAST/AI report, NBC's `OLI` at the 2026
+Winter Olympics, Avid × Google Cloud agentic integration, Scripps' *AI Transformation*) is † throughout
+and **adds no instrument, no repository and no rights-holder.**
+
+⚠️ **Two repositories verified this pass are commonly read as North American and are published UNPLACED:**
+`AgentDock/AgentDock` (MIT, 1,066 B) and `video-db/Director` (MIT, 1,071 B). **Neither licence notice
+carries a legal-form suffix** — the one substitute for inferring region that `168-R7` permits and
+`180-R5` bounded — so neither is placed. `180-R5`'s bound held at **3 of 39** bodies last pass; this
+pass it is **1 of 3** on the new rows, and the one that qualifies is EMEA's.
+
+### EMEA
+
+🥇🥇🥇 **First on permissive code a SECOND consecutive pass, and this time the repository is an
+institution's.** `ebu/bmx` — the MXF read/write toolkit — resolves at `main` and carries `COPYING`,
+**1,555 B, BSD, no title line**. **It has 0 prior occurrences across all eight content files**, while
+this KB publishes `bmx` as **`88★ ARCHIVED`** under the BBC.
+
+> 🥇 **The stewardship transfer is verifiable in the grant file, and the grant file did not move with
+> it.** `ebu/bmx` and `bbc/bmx` both answer `COPYING` at **1,555 B with the identical checksum**, and
+> **both name `British Broadcasting Corporation` as the rights holder** — the EBU's copy included.
+> **`180-R8`'s second instance and `173-R7`'s ninth**: the new steward ships the old steward's notice.
+> ⚠️ **No push date is claimed for either**: `gh api repos/⟨slug⟩` is unusable here (`174-R3`, **eleventh**
+> pass), and `git ls-remote` proves a ref, never a date or a current owner (`147-R3`).
+
+**Institutional method, first a FOURTH consecutive pass** †: the EBU's *Open Sources* series in its June
+2026 `tech-i`, an **Open Live Production Cloud** group for shared live-production tooling, the **AI Hub**
+and **AI Sandbox** built on open models, the **EBU × NVIDIA sovereign-AI** partnership stated to follow
+open-source principles, and **France Télévisions' `Alix`**, an open-source multi-cloud platform, as
+runner-up to SVT in the 2026 Technology & Innovation Award. 🔴 **The EBU also maintains an
+`Awesome Broadcasting` list of open-source software for broadcasters — 0 occurrences in this KB, and
+the only region-level *index* of open media code any pass has found.** It is recorded as a **lead, not
+a row** (`168-R5`): no repository from it was read in this pass.
+
+**Enacted instruments: 0 novel.** Everything the EMEA search returned on regulation was already held —
+the Omnibus reaching **Art. 50(2) alone**, Art. 50(1)/(3)/(4) live since 2026-08-02, the EMFA
+editorial-procedure route, Ofcom's AI-in-broadcast guidance.
+
+### APAC
+
+**Novel this pass: 1 document, and it is UNREACHABLE from this session.** The ACMA report
+*AI in media* (`www.acma.gov.au/sites/default/files/2026-04/AI in media_0.pdf`) was surfaced by the
+mandated search. Probed with `GET`:
+
+```
+http=000  bytes=0
+www.acma.gov.au:443 — connect_rejected, HTTP 403 (this session's network settings don't allow this host)
+```
+
+🔴 **A `000` from a network-blocked host is not a 404 (`165-R14`), and the refusal belongs to the HOST,
+not to the method (`171-R1`, 46th).** 🥇 **This closes half of a gap this KB has carried in its own
+words:** `agents/trending.md:13583` records *"Japan (MIC) subtitling targets: searched, not found in
+accessible sources. Australia's ACMA quotas were found…"*. **Australia's AI-in-media report exists and
+is named; it is this session's network, not the regulator's publishing, that keeps it out.** The Japan
+half stands open.
+
+Everything else the APAC search returned was already held: the ABU's reading of Japanese and Korean
+AI-assisted production and Australian/Singaporean archiving-and-verification work (**79 hits** in this
+KB), Korea's labelling extension, India's Broadcasting Rules 2026. **ASEAN regional media-regulation
+cooperation is recorded as slow †, with no instrument attached.**
+
+🥇 **APAC also holds the pass's most interesting licence artefact, which is a China fact, not a search
+fact:** `SkyworkAI/SkyReels-V1`'s 12,131 B `LICENSE.txt` is Apache-2.0 text **subordinated** by a
+preamble stating that *"in case of any conflict between the two licenses, the **Tencent Hunyuan
+Community License Agreement** shall govern."* **The permissive text is present and is not the governing
+grant.** Already held in this KB's cell, and **re-verified by reading the file** (see
+`repos/foundations.md`).
+
+### LATAM
+
+🔴 **LATAM is thinnest this pass, on every axis measured, and the twenty-pass streak BREAKS.**
+`181-P7` sealed *"LATAM is first on at least one axis and last on at most one."* Measured: **first on
+none, last on four.**
+
+| Axis, same instrument on all four regions (`172-D2`: the probed denominator is printed) | NA | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| novel **repositories** verified in-region | 0 | **1** | 0 | **0** |
+| novel **enacted instruments** | 0 | 0 | 0 | **0** |
+| novel **institutional method** | 0 | **4** | 1 | **0** |
+| novel **named projects** (leads included) | 2 *(unplaced)* | **3** | 1 | **0** |
+
+**Probed denominator: 8 searches, 15 saturation tokens, 4 regional probes, all four regions searched
+with the same query shape.** Nothing novel was returned for LATAM: **Mexico's May 2026 copyright/labour
+amendments and the 22 May 2026 film law extending oversight to VOD, Brazil's Decree 12,975/2026, TSE
+Resolution 23,755/2026 on electoral synthetic media, and Bill 2,338/2023's position in the Chamber of
+Deputies are ALL already held** — the film-law date alone returns **37 occurrences** here.
+
+🥇 **This is stated as a reversal, not excused.** Pass 180 closed with *"the constant is not which
+region is thin; it is that the thinness is a property of the PLANE."* **This pass is that claim's own
+test case, and it passes it in the uncomfortable direction**: the plane under test is a licence-artefact
+plane measured over bodies committed to this repository, and **LATAM has no bodies in it** — not because
+the region writes no code, but because **no prior pass of this KB fetched one.** 🔴 **The axis on which
+LATAM led for twenty passes — enacted instruments and institutional method — returned 0 for EVERY
+region this pass.** A streak that survives only while the field is non-empty was never measuring the
+region; it was measuring the question.
+
+## Pass 181 (2026-12-27) — cross-region reading: **the grant file is the only regional evidence that cannot be inferred**
+
+Four regions, four kinds of evidence, and exactly one of them was readable as a **file** this pass:
+
+1. **EMEA — read.** `ebu/bmx` `COPYING`, 1,555 B, checksum-identical to the BBC's, holder named in the
+   text. **No inference, no press, no badge.**
+2. **APAC — named and blocked.** The ACMA document exists and is cited; the host refuses this session.
+   **An informed gap with the refusal printed verbatim beats silence** — and silence is exactly what a
+   region with no section looks like.
+3. **NA — press only.** Five adoption claims, one proposal, zero instruments, zero placed repositories.
+4. **LATAM — fully saturated.** Every instrument already held, several for many passes.
+
+🔴 **The commercial reading for a studio engagement is the inverse of the usual one.** The region that
+is *easiest to source facts about* (North America, by volume of press) produced **nothing a security
+review can act on**; the region that produced **one BSD file of 1,555 bytes** produced the only thing
+that survives into a client deliverable. **`168-R7` is the rule that makes this measurable and `180-R5`
+is its only permitted substitute — and on this pass's three new rows the substitute fires once.**
+<!-- as-of-scope: END pass 181 -->

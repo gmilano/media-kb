@@ -1,0 +1,151 @@
+{
+ "rows": [
+  {
+   "slug": "zeta-loop/subvela",
+   "file": "agents/trending.md",
+   "line": 955,
+   "cell": "listed as *\"preparing its first public release\"*",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "TechSquidTV/Shoutify",
+   "file": "repos/foundations.md",
+   "line": 11259,
+   "cell": "\ud83d\udd34 **Listed as a WARNING, not a starting point: its README says it is not functional, and it has been unpushed since 2023-01-28.**",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "langgenius/dify",
+   "file": "repos/foundations.md",
+   "line": 13936,
+   "cell": "badge `NOASSERTION`; widely listed as \"Apache-2.0\"",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "ngmisl/C2PAremover",
+   "file": "repos/foundations.md",
+   "line": 15751,
+   "cell": "**Unlicense** (badge; file not read this pass \u2014 stated as unverified)",
+   "classes": [
+    "badge-only"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "djyde/cusdis",
+   "file": "repos/trending.md",
+   "line": 11123,
+   "cell": "**ARCHIVED** 2026-07-17. Recorded so a directory listing does not resell it.",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "ynput/ayon-frontend",
+   "file": "verticals/solutions.md",
+   "line": 319,
+   "cell": "The AYON web UI. Same licence as the backend",
+   "classes": [
+    "sibling"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "flectra-hq/flectra",
+   "file": "verticals/solutions.md",
+   "line": 9237,
+   "cell": "listed as **GPL v3 only**",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  }
+ ],
+ "pure": [
+  {
+   "slug": "zeta-loop/subvela",
+   "file": "agents/trending.md",
+   "line": 955,
+   "cell": "listed as *\"preparing its first public release\"*",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "TechSquidTV/Shoutify",
+   "file": "repos/foundations.md",
+   "line": 11259,
+   "cell": "\ud83d\udd34 **Listed as a WARNING, not a starting point: its README says it is not functional, and it has been unpushed since 2023-01-28.**",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "langgenius/dify",
+   "file": "repos/foundations.md",
+   "line": 13936,
+   "cell": "badge `NOASSERTION`; widely listed as \"Apache-2.0\"",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "ngmisl/C2PAremover",
+   "file": "repos/foundations.md",
+   "line": 15751,
+   "cell": "**Unlicense** (badge; file not read this pass \u2014 stated as unverified)",
+   "classes": [
+    "badge-only"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "djyde/cusdis",
+   "file": "repos/trending.md",
+   "line": 11123,
+   "cell": "**ARCHIVED** 2026-07-17. Recorded so a directory listing does not resell it.",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "ynput/ayon-frontend",
+   "file": "verticals/solutions.md",
+   "line": 319,
+   "cell": "The AYON web UI. Same licence as the backend",
+   "classes": [
+    "sibling"
+   ],
+   "also_says_read": false
+  },
+  {
+   "slug": "flectra-hq/flectra",
+   "file": "verticals/solutions.md",
+   "line": 9237,
+   "cell": "listed as **GPL v3 only**",
+   "classes": [
+    "directory"
+   ],
+   "also_says_read": false
+  }
+ ],
+ "byclass": {
+  "directory": 5,
+  "badge-only": 1,
+  "sibling": 1
+ }
+}

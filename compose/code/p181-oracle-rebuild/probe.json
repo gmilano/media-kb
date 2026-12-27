@@ -1,0 +1,1086 @@
+{
+ "pop": [
+  "0xsline/OpenChatCut",
+  "198808xc/Pangu-Weather",
+  "39la/gitlaw-jp",
+  "AIEGOBOT/agent-audio",
+  "Abel1629/Image-restoration-with-OpenCL",
+  "AiYuSherry/data-compliance-review",
+  "AlexanderLiteplo/stemdeck",
+  "Anil-matcha/open-generative-ai",
+  "AryamanSi17/claude-watermark-remover",
+  "AstraeusLabs/web-broadcast-assistant",
+  "Axinom/cpix",
+  "Axinom/cpix-validator",
+  "Azmarie/Hairstyle-Transfer",
+  "BoundaryLouseDisplay/avid-media-composer-enterprise",
+  "CMThF/scte35-editor",
+  "CMThF/scte35-injector",
+  "ChatCut-Inc/agent-plugin",
+  "ChaussonMatheo/chrono-route",
+  "CordingBeginer/anti-macro-ticket",
+  "Cour-de-cassation/judilibre-search",
+  "DRM3Labs/newsroomfloor-agent-plugin",
+  "Dash-Industry-Forum/CPIX",
+  "Dash-Industry-Forum/ClearKey-Content-Protection",
+  "Dash-Industry-Forum/cpix-test-vectors",
+  "Dash-Industry-Forum/livesim2",
+  "Datwebguy/facevalue",
+  "DojoCodingLabs/remotion-superpowers",
+  "ErsatzTV/ErsatzTV",
+  "Esser50K/AnimatronicEye",
+  "EveryPuzzleProject/afroamerican",
+  "EveryPuzzleProject/games",
+  "EveryPuzzleProject/judge",
+  "Eyevinn/scte35-inserter",
+  "Fazzani/grab",
+  "GStreamer/gst-plugins-rs",
+  "GetStream/Vision-Agents",
+  "GlobalBroadcastAutomation/GlobalBroadcastAutomation",
+  "Gtank0420/kasumigaseki-daily",
+  "HarshScatterPie/dubly",
+  "Hoanganhvu123/mediaforge-mam",
+  "IABTechLab/CoMP",
+  "IntelLabs/atlas-c2pa-lib",
+  "Intelligence08/video-editing-mcp",
+  "InteractiveAdvertisingBureau/AdCOM",
+  "InvoxiPlayGames/bskyUnGeoBlock",
+  "Jack000/Deepnest",
+  "JoeldelPilar/bxf-manager",
+  "JorenSix/Panako",
+  "KDE/lokalize",
+  "KhronosGroup/glTF-Sample-Assets",
+  "KnugiHK/PyPSSH",
+  "LibRaw/LibRaw",
+  "LycheeOrg/Lychee",
+  "MCERQUA/OpenVoiceUI",
+  "ML-KULeuven/socceraction",
+  "MT472562/japanese-laws",
+  "MansMeg/SwedishPolls",
+  "MateuszRac/CWR",
+  "Mintahandrews/verity",
+  "NVIDIA/Audio2Face-3D",
+  "NVlabs/nanolize",
+  "Neeeophytee/ai-watermarks-reality-check",
+  "Nexartis/open-creator-studio",
+  "O-Nics/haccp",
+  "Open-Mercato/open-mercato",
+  "OpenCPN/OpenCPN",
+  "POMXARK/voice-studio",
+  "PaddlePaddle/PaddleSpeech",
+  "PeakProductivity/audio-loudness-lufs-core",
+  "Phantom-Con-Artist/jatraa",
+  "PopostAI/popost",
+  "QuentinFuxa/WhisperLiveKit",
+  "QwenLM/Qwen3-TTS",
+  "RSS-Bridge/rss-bridge",
+  "Renakoni/VoiceBag",
+  "SSLcom/SSL-Provenance-SDK",
+  "Sankeerth28/NyayaSahayak",
+  "Silva-D-Romario/projeto-web1",
+  "SilvioLuizGuimaraes/AppCirculacao",
+  "SkyworkAI/SkyReels-V1",
+  "SkyworkAI/SkyReels-V2",
+  "Soranokuni/PlayOutVue",
+  "Soranokuni/PlayoutTranscode",
+  "Streampunk/sdpoker",
+  "Subtitld/subtitld",
+  "SunayHegde/music-royalty-management-system",
+  "TaoLiveAIGC/TaoMate-FVSR",
+  "Tapetown-Audio/stream-norm",
+  "Tianyi-2000/streaming-fraud-detection",
+  "Upasana-Pawar/newsroom-ai-copilot",
+  "Utopian-Academy/Deckboy",
+  "Valkyra-Labs/charon-audio",
+  "Vincentwei1021/video-shotcraft",
+  "Wauter/smart-subtitle-converter-mcp",
+  "Werdert45/yt-sponsoredby-segmentation",
+  "YaoFANGUK/video-subtitle-extractor",
+  "Yellowpeach0228/consent-vs-implicit-tracking",
+  "ZhengdiYu/SignAvatars",
+  "Zyphra/ZONOS3-Mini",
+  "abcnews/svelte-scrollyteller",
+  "abrignoni/AI_Provenance_Scanner",
+  "addictedcs/soundfingerprinting",
+  "adventists-ai/sophon-realtime",
+  "ahmadhuss/newsletter-ai-agent",
+  "ahmedrowaihi/cpixts",
+  "akshinmrv/Voxa",
+  "alastairmccormack/pyscte35",
+  "altoxml/schema",
+  "antoniolg/postflow",
+  "asiernoide/agentpodcast",
+  "astronautlabs/scte35",
+  "aws-samples/packaged-vod-downloader",
+  "axiomatic-systems/Bento4",
+  "bleeepsADR/bleeeps-runtime",
+  "bokelleher/hls-scte35",
+  "bradsk88/SaskatoonMinutes",
+  "c2pa-design/skills",
+  "cbcrc/guidance-for-building-ffmpeg-with-mxl",
+  "chengyi-ai/native-subtitle-quote-image",
+  "chrisjvargo/brand-safety-lab",
+  "cmenguy/ad-forge",
+  "codexoy/trademark-monitoring-app",
+  "confidensia-lab/distillation-laplume",
+  "cpeoples/ai-watermark-detector",
+  "cporter202/open-creator",
+  "crownemmanuel/stagelight",
+  "cta-wave/common-media-server-data",
+  "curioswati/POCSO-law-implementation-tracker",
+  "dancescores/Eshkol-Wachman_ASCII_converter",
+  "dcrearer/scte-signal",
+  "demiralpdev/.RISE",
+  "dholroyd/scte35-reader",
+  "diffusionstudio/agent",
+  "diffusionstudio/editor",
+  "digital-services-act/transparency-database",
+  "dlsandy/Transub-Player",
+  "doofzoff/pagedMark",
+  "econvitals/econvitals-data",
+  "elkirkmo/grip-app",
+  "ello/ncmec_reporting",
+  "europeana/metis-framework",
+  "evan-grayaj9008/cap231-checker-2026",
+  "exiv2/exiv2",
+  "farrel/RCAP",
+  "farshidrezaei/mosaic",
+  "feedsbrain/drm-tools",
+  "felixfoertsch/jellyfin-sponsorblock",
+  "firehol/blocklist-ipsets",
+  "flectra-hq/flectra",
+  "flymuxdotdev/suno2api-go",
+  "fred1433/media-ownership-bench",
+  "freearhey/epg-grabber",
+  "freetype/freetype",
+  "fspecii/ace-step-ui",
+  "futzu/cuei",
+  "glokhoff/RaspDAB",
+  "go-streamkit/streamkit",
+  "google/cpix_cc",
+  "google/fonts",
+  "grame-cncm/faust",
+  "gravity-zero/mkvgo",
+  "guaardvark/guaardvark",
+  "h5p/h5p-interactive-video",
+  "hanyeol/model-compose",
+  "hardhackerlabs/podwise-cli",
+  "hehehai/AudioSmith",
+  "heldJan/X-VARS",
+  "hojicha39/audio-loudness-master-mcp",
+  "hominluo/omarchy-podcast",
+  "hothanhphuong2512/Talent-Agency-Management",
+  "huanshere/VideoLingo",
+  "hudl/open-data",
+  "hys-t3r1a/who-owns-czech-media",
+  "i4RP/japanese-law-data",
+  "iftechfoundation/twine-specs",
+  "iipc/warc-specifications",
+  "imranbru99/film-production-travel-logistics",
+  "in-reality/c2pa_view",
+  "inclusionAI/Ming-3.0-tts",
+  "incore-database/incore-database.github.io",
+  "inikolax/remiqora",
+  "inkle/inky",
+  "internetarchive/brozzler",
+  "iptc/sport-schema",
+  "islandora-interest-groups/Islandora-Metadata-Committee",
+  "jacksondieter/casting-agency",
+  "jamieden/dsame3",
+  "jankinf/WorldMax",
+  "jontio/JMPX",
+  "junocomp/guarani-py-keyboard",
+  "juriku/untrace",
+  "kadirb4rut/voxadub",
+  "kennyczadzeck/cwr-python",
+  "kinaklub/next.filmfest.by",
+  "kixelated/moq-js",
+  "klingfoley/Kling-Foley",
+  "kn-mahi/Route-Optimization-for-AIUB-Newspaper-Delivery",
+  "kpr17ch/outtake",
+  "kristijanbancic/Still-Photographer",
+  "krmayn/transparency-report-api",
+  "latent-spaces/brag",
+  "leemysw/yovoice",
+  "legalize-kr/legalize-kr",
+  "lexifina/united-states-california-law",
+  "linouk23/NBA-Player-Movements",
+  "liuff19/Video-T1",
+  "lottie/lottie-spec",
+  "lumtekvn/lumreels",
+  "luxcorerender/luxcore",
+  "lvsn/GaSLight",
+  "m0nt4ld0/crucigrama",
+  "m2amedia/scte35dump",
+  "machinewrapped/llm-subtrans",
+  "marcusg999/Film-financing-agent",
+  "masis-ai/masis-dub",
+  "matuteiglesias/media_monitor",
+  "mautilus/sdk",
+  "medcelerate/MOS-MCP",
+  "metiutek/editorvideo-ai",
+  "mikecaronna/comfyui_c2pa_signer",
+  "ministryofjustice/justice-redact-frontend",
+  "mirli-ai/soundbox",
+  "mojadollc/castingbackend",
+  "nakamara/locomap",
+  "nataliapinpin/PoseEstimationLabanotation",
+  "neunapp/swndpp",
+  "nexu-io/openmotion",
+  "nfl/scte35",
+  "ngmisl/C2PAremover",
+  "nodemode-dev/formcut",
+  "nodetool-ai/nodetool",
+  "open201miles/ai-media-editor",
+  "openbezal/rhema",
+  "opendatalab/mineru",
+  "openownership/cove-bods",
+  "perso-ai/perso-dubbing-plugin",
+  "pistacchio/Dedalus",
+  "playmoviespartner/emavalidator",
+  "plc/louisville-co-city-council-minutes",
+  "project-osrm/osrm-backend",
+  "propublica/redactor",
+  "pzanella/moq-lab",
+  "quasarstream/python-ffmpeg-video-streaming",
+  "quasarstream/shaka-php",
+  "quentinfuxa/whisperlivekit",
+  "ragavsachdeva/magi",
+  "rakib-nyc/nullorigin",
+  "ranajahanzaib/article50-provenance-labeller",
+  "razvannicolae/Food-Facts-MCP",
+  "rdkcentral/aamp",
+  "realeyes-media/scte35-swift",
+  "recoupable/app",
+  "remp2020/pythia-tools",
+  "rishabh21g/launchxd",
+  "roedyrustam/cinematic-motion-engine",
+  "sagniKdas53/manga-tl",
+  "sdroege/gst-plugin-rs",
+  "serrss/hls-ai-analyzer",
+  "sev7enITA/AudioEnhancerMAX",
+  "showlab/Code2Video",
+  "sign-language-processing/datasets",
+  "sloria/TextBlob",
+  "smacke/ffsubsync",
+  "soimort/translate-shell",
+  "spsandiford/scte35-python",
+  "ssmall256/demucs-mlx",
+  "stanford-developers/legislation-tracker",
+  "sting11k/erasedub",
+  "storytold/craft-libs",
+  "storytold/filmcraft",
+  "streaming-video-technology-alliance/ott_device_matrix",
+  "stronk-dev/Akkoord",
+  "stuarthicks/mrd",
+  "stukenov/broadcast-playout-engine",
+  "stukenov/casparcg-playlist-automation",
+  "stukenov/tv-playout-backend",
+  "superai-fan/superai-03-video-lingo",
+  "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch",
+  "swax/dub-anything",
+  "synchronicity-labs/skills",
+  "tematres/TemaTres-Vocabulary-Server",
+  "theRealRobG/SCTE35Parser",
+  "theantiz/dcpkdm",
+  "tiezhu996/stage-rigging-cue-interlock",
+  "tphakala/go-audio-dsp",
+  "twistin/soundExcape",
+  "unifiedstreaming/cpix-gen",
+  "unifiedstreaming/pycpix",
+  "unknowlei/fanfic-roleplay-design",
+  "vbasky/sheathe",
+  "velocityzen/Plays",
+  "vpicouet/maps",
+  "vrm-c/vrm-specification",
+  "webosose/build-webos",
+  "wellsa-ai/law-kr",
+  "wiltodelta/ComfyUI-remove-ai-watermarks",
+  "wolfgangw/digital_cinema_tools",
+  "xLightsSequencer/xLights",
+  "xyzeva/k-id-age-verifier",
+  "yaofanguk/video-subtitle-extractor",
+  "yenjk123/x-paid-partnership-hider",
+  "yjroot/korea-law",
+  "yongkangl/dpns",
+  "zactodd/dance_notation_visualiser"
+ ],
+ "trunks": {
+  "0xsline/OpenChatCut": "main",
+  "198808xc/Pangu-Weather": "main",
+  "39la/gitlaw-jp": "20260402T142432_b6ee597050e3/enforcements",
+  "AIEGOBOT/agent-audio": "main",
+  "Abel1629/Image-restoration-with-OpenCL": "main",
+  "AiYuSherry/data-compliance-review": "main",
+  "AlexanderLiteplo/stemdeck": "main",
+  "Anil-matcha/open-generative-ai": "main",
+  "AryamanSi17/claude-watermark-remover": "main",
+  "AstraeusLabs/web-broadcast-assistant": "main",
+  "Axinom/cpix": "master",
+  "Axinom/cpix-validator": "master",
+  "Azmarie/Hairstyle-Transfer": "master",
+  "CMThF/scte35-editor": "main",
+  "CMThF/scte35-injector": "main",
+  "ChatCut-Inc/agent-plugin": "main",
+  "ChaussonMatheo/chrono-route": "master",
+  "CordingBeginer/anti-macro-ticket": "main",
+  "Cour-de-cassation/judilibre-search": "master",
+  "DRM3Labs/newsroomfloor-agent-plugin": "main",
+  "Dash-Industry-Forum/CPIX": "master",
+  "Dash-Industry-Forum/ClearKey-Content-Protection": "master",
+  "Dash-Industry-Forum/cpix-test-vectors": "master",
+  "Dash-Industry-Forum/livesim2": "main",
+  "Datwebguy/facevalue": "main",
+  "DojoCodingLabs/remotion-superpowers": "main",
+  "ErsatzTV/ErsatzTV": "main",
+  "Esser50K/AnimatronicEye": "main",
+  "EveryPuzzleProject/afroamerican": "main",
+  "EveryPuzzleProject/games": "main",
+  "EveryPuzzleProject/judge": "main",
+  "Eyevinn/scte35-inserter": "master",
+  "Fazzani/grab": "master",
+  "GStreamer/gst-plugins-rs": "main",
+  "GetStream/Vision-Agents": "main",
+  "GlobalBroadcastAutomation/GlobalBroadcastAutomation": "main",
+  "Gtank0420/kasumigaseki-daily": "main",
+  "HarshScatterPie/dubly": "main",
+  "IABTechLab/CoMP": "main",
+  "IntelLabs/atlas-c2pa-lib": "main",
+  "Intelligence08/video-editing-mcp": "main",
+  "InteractiveAdvertisingBureau/AdCOM": "main",
+  "InvoxiPlayGames/bskyUnGeoBlock": "main",
+  "Jack000/Deepnest": "master",
+  "JoeldelPilar/bxf-manager": "main",
+  "JorenSix/Panako": "master",
+  "KDE/lokalize": "master",
+  "KhronosGroup/glTF-Sample-Assets": "main",
+  "KnugiHK/PyPSSH": "main",
+  "LibRaw/LibRaw": "master",
+  "LycheeOrg/Lychee": "master",
+  "MCERQUA/OpenVoiceUI": "main",
+  "ML-KULeuven/socceraction": "master",
+  "MT472562/japanese-laws": "main",
+  "MansMeg/SwedishPolls": "master",
+  "MateuszRac/CWR": "master",
+  "Mintahandrews/verity": "main",
+  "NVIDIA/Audio2Face-3D": "release",
+  "NVlabs/nanolize": "main",
+  "Neeeophytee/ai-watermarks-reality-check": "main",
+  "Nexartis/open-creator-studio": "prod",
+  "O-Nics/haccp": "master",
+  "Open-Mercato/open-mercato": "main",
+  "OpenCPN/OpenCPN": "master",
+  "POMXARK/voice-studio": "main",
+  "PaddlePaddle/PaddleSpeech": "develop",
+  "PeakProductivity/audio-loudness-lufs-core": "main",
+  "Phantom-Con-Artist/jatraa": "main",
+  "PopostAI/popost": "main",
+  "QuentinFuxa/WhisperLiveKit": "main",
+  "QwenLM/Qwen3-TTS": "main",
+  "RSS-Bridge/rss-bridge": "master",
+  "Renakoni/VoiceBag": "main",
+  "SSLcom/SSL-Provenance-SDK": "main",
+  "Sankeerth28/NyayaSahayak": "main",
+  "Silva-D-Romario/projeto-web1": "main",
+  "SilvioLuizGuimaraes/AppCirculacao": "main",
+  "SkyworkAI/SkyReels-V1": "main",
+  "SkyworkAI/SkyReels-V2": "main",
+  "Soranokuni/PlayOutVue": "main",
+  "Soranokuni/PlayoutTranscode": "main",
+  "Streampunk/sdpoker": "master",
+  "Subtitld/subtitld": "master",
+  "SunayHegde/music-royalty-management-system": "main",
+  "TaoLiveAIGC/TaoMate-FVSR": "main",
+  "Tapetown-Audio/stream-norm": "main",
+  "Tianyi-2000/streaming-fraud-detection": "main",
+  "Upasana-Pawar/newsroom-ai-copilot": "main",
+  "Utopian-Academy/Deckboy": "main",
+  "Valkyra-Labs/charon-audio": "main",
+  "Vincentwei1021/video-shotcraft": "main",
+  "Wauter/smart-subtitle-converter-mcp": "main",
+  "Werdert45/yt-sponsoredby-segmentation": "main",
+  "YaoFANGUK/video-subtitle-extractor": "main",
+  "Yellowpeach0228/consent-vs-implicit-tracking": "main",
+  "ZhengdiYu/SignAvatars": "main",
+  "Zyphra/ZONOS3-Mini": "main",
+  "abcnews/svelte-scrollyteller": "main",
+  "abrignoni/AI_Provenance_Scanner": "main",
+  "addictedcs/soundfingerprinting": "develop",
+  "adventists-ai/sophon-realtime": "main",
+  "ahmadhuss/newsletter-ai-agent": "develop",
+  "ahmedrowaihi/cpixts": "main",
+  "akshinmrv/Voxa": "main",
+  "alastairmccormack/pyscte35": "master",
+  "altoxml/schema": "master",
+  "antoniolg/postflow": "main",
+  "asiernoide/agentpodcast": "main",
+  "astronautlabs/scte35": "main",
+  "aws-samples/packaged-vod-downloader": "main",
+  "axiomatic-systems/Bento4": "master",
+  "bleeepsADR/bleeeps-runtime": "main",
+  "bokelleher/hls-scte35": "main",
+  "bradsk88/SaskatoonMinutes": "main",
+  "c2pa-design/skills": "master",
+  "cbcrc/guidance-for-building-ffmpeg-with-mxl": "main",
+  "chengyi-ai/native-subtitle-quote-image": "main",
+  "chrisjvargo/brand-safety-lab": "main",
+  "cmenguy/ad-forge": "main",
+  "confidensia-lab/distillation-laplume": "main",
+  "cpeoples/ai-watermark-detector": "main",
+  "cporter202/open-creator": "main",
+  "crownemmanuel/stagelight": "main",
+  "cta-wave/common-media-server-data": "main",
+  "curioswati/POCSO-law-implementation-tracker": "master",
+  "dancescores/Eshkol-Wachman_ASCII_converter": "main",
+  "dcrearer/scte-signal": "main",
+  "demiralpdev/.RISE": "main",
+  "dholroyd/scte35-reader": "master",
+  "diffusionstudio/agent": "main",
+  "diffusionstudio/editor": "main",
+  "digital-services-act/transparency-database": "main",
+  "dlsandy/Transub-Player": "master",
+  "doofzoff/pagedMark": "main",
+  "econvitals/econvitals-data": "main",
+  "elkirkmo/grip-app": "main",
+  "ello/ncmec_reporting": "main",
+  "europeana/metis-framework": "develop",
+  "exiv2/exiv2": "main",
+  "farrel/RCAP": "master",
+  "farshidrezaei/mosaic": "main",
+  "feedsbrain/drm-tools": "master",
+  "felixfoertsch/jellyfin-sponsorblock": "main",
+  "firehol/blocklist-ipsets": "master",
+  "flectra-hq/flectra": "3.0",
+  "flymuxdotdev/suno2api-go": "main",
+  "fred1433/media-ownership-bench": "master",
+  "freearhey/epg-grabber": "master",
+  "freetype/freetype": "master",
+  "fspecii/ace-step-ui": "main",
+  "futzu/cuei": "main",
+  "glokhoff/RaspDAB": "master",
+  "go-streamkit/streamkit": "main",
+  "google/cpix_cc": "master",
+  "google/fonts": "main",
+  "grame-cncm/faust": "master-dev",
+  "gravity-zero/mkvgo": "master",
+  "guaardvark/guaardvark": "main",
+  "h5p/h5p-interactive-video": "master",
+  "hanyeol/model-compose": "main",
+  "hardhackerlabs/podwise-cli": "main",
+  "hehehai/AudioSmith": "main",
+  "heldJan/X-VARS": "main",
+  "hojicha39/audio-loudness-master-mcp": "main",
+  "hominluo/omarchy-podcast": "main",
+  "hothanhphuong2512/Talent-Agency-Management": "master",
+  "huanshere/VideoLingo": "main",
+  "hudl/open-data": "master",
+  "hys-t3r1a/who-owns-czech-media": "main",
+  "i4RP/japanese-law-data": "devin/1768041000-japanese-law-data",
+  "iftechfoundation/twine-specs": "master",
+  "iipc/warc-specifications": "master",
+  "imranbru99/film-production-travel-logistics": "main",
+  "in-reality/c2pa_view": "main",
+  "inclusionAI/Ming-3.0-tts": "main",
+  "incore-database/incore-database.github.io": "main",
+  "inikolax/remiqora": "master",
+  "inkle/inky": "master",
+  "internetarchive/brozzler": "master",
+  "iptc/sport-schema": "main",
+  "islandora-interest-groups/Islandora-Metadata-Committee": "main",
+  "jacksondieter/casting-agency": "master",
+  "jamieden/dsame3": "main",
+  "jankinf/WorldMax": "main",
+  "jontio/JMPX": "master",
+  "junocomp/guarani-py-keyboard": "master",
+  "juriku/untrace": "main",
+  "kadirb4rut/voxadub": "main",
+  "kennyczadzeck/cwr-python": "master",
+  "kinaklub/next.filmfest.by": "master",
+  "kixelated/moq-js": "main",
+  "klingfoley/Kling-Foley": "main",
+  "kn-mahi/Route-Optimization-for-AIUB-Newspaper-Delivery": "main",
+  "kpr17ch/outtake": "main",
+  "kristijanbancic/Still-Photographer": "main",
+  "krmayn/transparency-report-api": "main",
+  "latent-spaces/brag": "main",
+  "leemysw/yovoice": "main",
+  "legalize-kr/legalize-kr": "main",
+  "lexifina/united-states-california-law": "main",
+  "linouk23/NBA-Player-Movements": "master",
+  "liuff19/Video-T1": "main",
+  "lottie/lottie-spec": "main",
+  "lumtekvn/lumreels": "main",
+  "luxcorerender/luxcore": "main",
+  "lvsn/GaSLight": "master",
+  "m0nt4ld0/crucigrama": "main",
+  "m2amedia/scte35dump": "master",
+  "machinewrapped/llm-subtrans": "main",
+  "marcusg999/Film-financing-agent": "main",
+  "masis-ai/masis-dub": "main",
+  "matuteiglesias/media_monitor": "main",
+  "mautilus/sdk": "master",
+  "medcelerate/MOS-MCP": "main",
+  "metiutek/editorvideo-ai": "main",
+  "mikecaronna/comfyui_c2pa_signer": "main",
+  "ministryofjustice/justice-redact-frontend": "dev",
+  "mirli-ai/soundbox": "main",
+  "mojadollc/castingbackend": "main",
+  "nakamara/locomap": "main",
+  "nataliapinpin/PoseEstimationLabanotation": "main",
+  "neunapp/swndpp": "master",
+  "nexu-io/openmotion": "main",
+  "nfl/scte35": "master",
+  "ngmisl/C2PAremover": "main",
+  "nodemode-dev/formcut": "main",
+  "nodetool-ai/nodetool": "main",
+  "open201miles/ai-media-editor": "main",
+  "openbezal/rhema": "main",
+  "opendatalab/mineru": "master",
+  "openownership/cove-bods": "master",
+  "perso-ai/perso-dubbing-plugin": "main",
+  "pistacchio/Dedalus": "master",
+  "playmoviespartner/emavalidator": "master",
+  "plc/louisville-co-city-council-minutes": "main",
+  "project-osrm/osrm-backend": "master",
+  "propublica/redactor": "master",
+  "pzanella/moq-lab": "main",
+  "quasarstream/python-ffmpeg-video-streaming": "master",
+  "quasarstream/shaka-php": "master",
+  "quentinfuxa/whisperlivekit": "main",
+  "ragavsachdeva/magi": "main",
+  "rakib-nyc/nullorigin": "main",
+  "ranajahanzaib/article50-provenance-labeller": "main",
+  "razvannicolae/Food-Facts-MCP": "main",
+  "rdkcentral/aamp": "dev_sprint_25_2",
+  "realeyes-media/scte35-swift": "master",
+  "recoupable/app": "main",
+  "remp2020/pythia-tools": "master",
+  "rishabh21g/launchxd": "main",
+  "roedyrustam/cinematic-motion-engine": "main",
+  "sagniKdas53/manga-tl": "main",
+  "sdroege/gst-plugin-rs": "main",
+  "serrss/hls-ai-analyzer": "main",
+  "sev7enITA/AudioEnhancerMAX": "main",
+  "showlab/Code2Video": "main",
+  "sign-language-processing/datasets": "master",
+  "sloria/TextBlob": "dev",
+  "smacke/ffsubsync": "master",
+  "soimort/translate-shell": "develop",
+  "spsandiford/scte35-python": "master",
+  "ssmall256/demucs-mlx": "main",
+  "stanford-developers/legislation-tracker": "main",
+  "sting11k/erasedub": "main",
+  "storytold/craft-libs": "main",
+  "storytold/filmcraft": "main",
+  "streaming-video-technology-alliance/ott_device_matrix": "main",
+  "stronk-dev/Akkoord": "master",
+  "stuarthicks/mrd": "main",
+  "stukenov/broadcast-playout-engine": "main",
+  "stukenov/casparcg-playlist-automation": "main",
+  "stukenov/tv-playout-backend": "main",
+  "superai-fan/superai-03-video-lingo": "main",
+  "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch": "main",
+  "swax/dub-anything": "main",
+  "synchronicity-labs/skills": "main",
+  "tematres/TemaTres-Vocabulary-Server": "master",
+  "theRealRobG/SCTE35Parser": "main",
+  "theantiz/dcpkdm": "main",
+  "tiezhu996/stage-rigging-cue-interlock": "bug010_green",
+  "tphakala/go-audio-dsp": "main",
+  "twistin/soundExcape": "main",
+  "unifiedstreaming/cpix-gen": "master",
+  "unifiedstreaming/pycpix": "master",
+  "unknowlei/fanfic-roleplay-design": "codex/initial-release",
+  "vbasky/sheathe": "main",
+  "velocityzen/Plays": "main",
+  "vpicouet/maps": "main",
+  "vrm-c/vrm-specification": "master",
+  "webosose/build-webos": "master",
+  "wellsa-ai/law-kr": "main",
+  "wiltodelta/ComfyUI-remove-ai-watermarks": "main",
+  "wolfgangw/digital_cinema_tools": "master",
+  "xLightsSequencer/xLights": "master",
+  "xyzeva/k-id-age-verifier": "master",
+  "yaofanguk/video-subtitle-extractor": "main",
+  "yenjk123/x-paid-partnership-hider": "main",
+  "yjroot/korea-law": "main",
+  "yongkangl/dpns": "main",
+  "zactodd/dance_notation_visualiser": "main"
+ },
+ "gone": {
+  "BoundaryLouseDisplay/avid-media-composer-enterprise": "fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+  "Hoanganhvu123/mediaforge-mam": "fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+  "codexoy/trademark-monitoring-app": "no symref in output",
+  "evan-grayaj9008/cap231-checker-2026": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "hits": {
+  "0xsline/OpenChatCut": [
+   "LICENSE"
+  ],
+  "AIEGOBOT/agent-audio": [
+   "LICENSE"
+  ],
+  "AlexanderLiteplo/stemdeck": [
+   "LICENSE"
+  ],
+  "Anil-matcha/open-generative-ai": [
+   "LICENSE"
+  ],
+  "AryamanSi17/claude-watermark-remover": [
+   "LICENSE"
+  ],
+  "CMThF/scte35-editor": [
+   "LICENSE.md"
+  ],
+  "CMThF/scte35-injector": [
+   "LICENSE.md"
+  ],
+  "ChatCut-Inc/agent-plugin": [
+   "LICENSE"
+  ],
+  "DRM3Labs/newsroomfloor-agent-plugin": [
+   "LICENSE"
+  ],
+  "Dash-Industry-Forum/cpix-test-vectors": [
+   "LICENSE"
+  ],
+  "Dash-Industry-Forum/livesim2": [
+   "LICENSE.md"
+  ],
+  "DojoCodingLabs/remotion-superpowers": [
+   "LICENSE"
+  ],
+  "ErsatzTV/ErsatzTV": [
+   "LICENSE"
+  ],
+  "Eyevinn/scte35-inserter": [
+   "LICENSE"
+  ],
+  "GetStream/Vision-Agents": [
+   "LICENSE"
+  ],
+  "GlobalBroadcastAutomation/GlobalBroadcastAutomation": [
+   "LICENSE"
+  ],
+  "IntelLabs/atlas-c2pa-lib": [
+   "LICENSE"
+  ],
+  "KnugiHK/PyPSSH": [
+   "LICENSE"
+  ],
+  "LibRaw/LibRaw": [
+   "COPYRIGHT"
+  ],
+  "LycheeOrg/Lychee": [
+   "LICENSE"
+  ],
+  "MCERQUA/OpenVoiceUI": [
+   "LICENSE"
+  ],
+  "ML-KULeuven/socceraction": [
+   "LICENSE.rst"
+  ],
+  "Mintahandrews/verity": [
+   "LICENSE"
+  ],
+  "NVlabs/nanolize": [
+   "LICENSE"
+  ],
+  "Neeeophytee/ai-watermarks-reality-check": [
+   "LICENSE"
+  ],
+  "Nexartis/open-creator-studio": [
+   "LICENSE"
+  ],
+  "Open-Mercato/open-mercato": [
+   "LICENSE"
+  ],
+  "POMXARK/voice-studio": [
+   "LICENSE"
+  ],
+  "PaddlePaddle/PaddleSpeech": [
+   "LICENSE"
+  ],
+  "PeakProductivity/audio-loudness-lufs-core": [
+   "LICENSE"
+  ],
+  "Phantom-Con-Artist/jatraa": [
+   "LICENSE"
+  ],
+  "PopostAI/popost": [
+   "LICENSE"
+  ],
+  "QuentinFuxa/WhisperLiveKit": [
+   "LICENSE"
+  ],
+  "QwenLM/Qwen3-TTS": [
+   "LICENSE"
+  ],
+  "Renakoni/VoiceBag": [
+   "LICENSE"
+  ],
+  "SSLcom/SSL-Provenance-SDK": [
+   "LICENSE"
+  ],
+  "SkyworkAI/SkyReels-V1": [
+   "LICENSE.txt"
+  ],
+  "SkyworkAI/SkyReels-V2": [
+   "LICENSE.txt"
+  ],
+  "Soranokuni/PlayOutVue": [
+   "LICENSE"
+  ],
+  "Soranokuni/PlayoutTranscode": [
+   "LICENSE"
+  ],
+  "Streampunk/sdpoker": [
+   "LICENSE"
+  ],
+  "Subtitld/subtitld": [
+   "LICENSE"
+  ],
+  "TaoLiveAIGC/TaoMate-FVSR": [
+   "LICENSE"
+  ],
+  "Tapetown-Audio/stream-norm": [
+   "LICENSE"
+  ],
+  "Upasana-Pawar/newsroom-ai-copilot": [
+   "LICENSE"
+  ],
+  "Utopian-Academy/Deckboy": [
+   "LICENSE"
+  ],
+  "Vincentwei1021/video-shotcraft": [
+   "LICENSE"
+  ],
+  "Wauter/smart-subtitle-converter-mcp": [
+   "LICENSE"
+  ],
+  "YaoFANGUK/video-subtitle-extractor": [
+   "LICENSE"
+  ],
+  "Zyphra/ZONOS3-Mini": [
+   "LICENSE"
+  ],
+  "abrignoni/AI_Provenance_Scanner": [
+   "LICENSE"
+  ],
+  "adventists-ai/sophon-realtime": [
+   "LICENSE"
+  ],
+  "ahmedrowaihi/cpixts": [
+   "LICENSE"
+  ],
+  "akshinmrv/Voxa": [
+   "LICENSE"
+  ],
+  "alastairmccormack/pyscte35": [
+   "LICENSE"
+  ],
+  "asiernoide/agentpodcast": [
+   "LICENSE"
+  ],
+  "astronautlabs/scte35": [
+   "LICENSE"
+  ],
+  "aws-samples/packaged-vod-downloader": [
+   "LICENSE"
+  ],
+  "bokelleher/hls-scte35": [
+   "LICENSE"
+  ],
+  "chengyi-ai/native-subtitle-quote-image": [
+   "LICENSE"
+  ],
+  "cpeoples/ai-watermark-detector": [
+   "LICENSE"
+  ],
+  "cporter202/open-creator": [
+   "LICENSE"
+  ],
+  "demiralpdev/.RISE": [
+   "LICENSE"
+  ],
+  "diffusionstudio/agent": [
+   "LICENSE"
+  ],
+  "diffusionstudio/editor": [
+   "LICENSE"
+  ],
+  "digital-services-act/transparency-database": [
+   "LICENCE.txt"
+  ],
+  "doofzoff/pagedMark": [
+   "LICENSE"
+  ],
+  "europeana/metis-framework": [
+   "LICENSE.MD"
+  ],
+  "exiv2/exiv2": [
+   "LICENSE.txt",
+   "COPYING"
+  ],
+  "farshidrezaei/mosaic": [
+   "LICENSE"
+  ],
+  "feedsbrain/drm-tools": [
+   "LICENSE"
+  ],
+  "flectra-hq/flectra": [
+   "LICENSE",
+   "COPYRIGHT"
+  ],
+  "flymuxdotdev/suno2api-go": [
+   "LICENSE"
+  ],
+  "freetype/freetype": [
+   "LICENSE.TXT"
+  ],
+  "futzu/cuei": [
+   "LICENSE"
+  ],
+  "go-streamkit/streamkit": [
+   "LICENSE"
+  ],
+  "google/cpix_cc": [
+   "LICENSE"
+  ],
+  "gravity-zero/mkvgo": [
+   "LICENSE"
+  ],
+  "guaardvark/guaardvark": [
+   "LICENSE"
+  ],
+  "h5p/h5p-interactive-video": [
+   "LICENCE.md"
+  ],
+  "hanyeol/model-compose": [
+   "LICENSE"
+  ],
+  "hardhackerlabs/podwise-cli": [
+   "LICENSE"
+  ],
+  "hehehai/AudioSmith": [
+   "LICENSE"
+  ],
+  "hojicha39/audio-loudness-master-mcp": [
+   "LICENSE"
+  ],
+  "hominluo/omarchy-podcast": [
+   "LICENSE"
+  ],
+  "huanshere/VideoLingo": [
+   "LICENSE"
+  ],
+  "in-reality/c2pa_view": [
+   "LICENSE"
+  ],
+  "inclusionAI/Ming-3.0-tts": [
+   "LICENSE"
+  ],
+  "inikolax/remiqora": [
+   "LICENSE"
+  ],
+  "jankinf/WorldMax": [
+   "LICENSE"
+  ],
+  "juriku/untrace": [
+   "LICENSE"
+  ],
+  "kadirb4rut/voxadub": [
+   "LICENSE"
+  ],
+  "latent-spaces/brag": [
+   "LICENSE"
+  ],
+  "leemysw/yovoice": [
+   "LICENSE"
+  ],
+  "lexifina/united-states-california-law": [
+   "LICENSE.md"
+  ],
+  "liuff19/Video-T1": [
+   "LICENSE"
+  ],
+  "lumtekvn/lumreels": [
+   "LICENSE"
+  ],
+  "machinewrapped/llm-subtrans": [
+   "LICENSE"
+  ],
+  "masis-ai/masis-dub": [
+   "LICENSE"
+  ],
+  "mautilus/sdk": [
+   "LICENSE.TXT"
+  ],
+  "medcelerate/MOS-MCP": [
+   "LICENSE"
+  ],
+  "metiutek/editorvideo-ai": [
+   "LICENSE"
+  ],
+  "mikecaronna/comfyui_c2pa_signer": [
+   "LICENSE"
+  ],
+  "mirli-ai/soundbox": [
+   "LICENSE"
+  ],
+  "nexu-io/openmotion": [
+   "LICENSE"
+  ],
+  "nfl/scte35": [
+   "LICENSE"
+  ],
+  "ngmisl/C2PAremover": [
+   "LICENSE"
+  ],
+  "nodemode-dev/formcut": [
+   "LICENSE"
+  ],
+  "nodetool-ai/nodetool": [
+   "LICENSE.txt"
+  ],
+  "open201miles/ai-media-editor": [
+   "LICENSE"
+  ],
+  "openbezal/rhema": [
+   "LICENSE"
+  ],
+  "opendatalab/mineru": [
+   "LICENSE.md"
+  ],
+  "perso-ai/perso-dubbing-plugin": [
+   "LICENSE"
+  ],
+  "project-osrm/osrm-backend": [
+   "LICENSE.TXT"
+  ],
+  "pzanella/moq-lab": [
+   "LICENSE"
+  ],
+  "quasarstream/python-ffmpeg-video-streaming": [
+   "LICENSE"
+  ],
+  "quasarstream/shaka-php": [
+   "LICENSE"
+  ],
+  "quentinfuxa/whisperlivekit": [
+   "LICENSE"
+  ],
+  "rakib-nyc/nullorigin": [
+   "LICENSE"
+  ],
+  "ranajahanzaib/article50-provenance-labeller": [
+   "LICENSE"
+  ],
+  "rdkcentral/aamp": [
+   "LICENSE",
+   "COPYING"
+  ],
+  "realeyes-media/scte35-swift": [
+   "LICENSE"
+  ],
+  "rishabh21g/launchxd": [
+   "LICENSE"
+  ],
+  "roedyrustam/cinematic-motion-engine": [
+   "LICENSE"
+  ],
+  "serrss/hls-ai-analyzer": [
+   "LICENSE"
+  ],
+  "sev7enITA/AudioEnhancerMAX": [
+   "LICENSE"
+  ],
+  "showlab/Code2Video": [
+   "LICENSE"
+  ],
+  "sloria/TextBlob": [
+   "LICENSE"
+  ],
+  "smacke/ffsubsync": [
+   "LICENSE"
+  ],
+  "soimort/translate-shell": [
+   "LICENSE"
+  ],
+  "spsandiford/scte35-python": [
+   "LICENSE"
+  ],
+  "ssmall256/demucs-mlx": [
+   "LICENSE"
+  ],
+  "sting11k/erasedub": [
+   "LICENSE"
+  ],
+  "stuarthicks/mrd": [
+   "LICENSE"
+  ],
+  "stukenov/broadcast-playout-engine": [
+   "LICENSE"
+  ],
+  "stukenov/casparcg-playlist-automation": [
+   "LICENSE"
+  ],
+  "stukenov/tv-playout-backend": [
+   "LICENSE"
+  ],
+  "superai-fan/superai-03-video-lingo": [
+   "LICENSE"
+  ],
+  "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch": [
+   "LICENSE"
+  ],
+  "swax/dub-anything": [
+   "LICENSE"
+  ],
+  "synchronicity-labs/skills": [
+   "LICENSE"
+  ],
+  "theRealRobG/SCTE35Parser": [
+   "LICENSE"
+  ],
+  "tphakala/go-audio-dsp": [
+   "LICENSE"
+  ],
+  "unifiedstreaming/pycpix": [
+   "LICENSE"
+  ],
+  "velocityzen/Plays": [
+   "LICENSE"
+  ],
+  "wellsa-ai/law-kr": [
+   "LICENSE"
+  ],
+  "wiltodelta/ComfyUI-remove-ai-watermarks": [
+   "LICENSE"
+  ],
+  "yaofanguk/video-subtitle-extractor": [
+   "LICENSE"
+  ]
+ },
+ "codes": {
+  "200": 151,
+  "404": 4349
+ },
+ "spellings": [
+  "LICENSE",
+  "LICENSE.md",
+  "LICENSE.txt",
+  "LICENSE.TXT",
+  "LICENCE",
+  "LICENCE.md",
+  "LICENCE.txt",
+  "license",
+  "License",
+  "LICENSE.MD",
+  "LICENSE.rst",
+  "COPYING",
+  "COPYING.md",
+  "COPYRIGHT",
+  "COPYRIGHT.TXT"
+ ]
+}

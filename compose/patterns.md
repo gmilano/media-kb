@@ -25460,3 +25460,183 @@ alone returns UNKNOWN for 4 of 39, and the body test alone misfamilies the GPL-3
 ⚠️ **`Metaphysic-ai/c2pa-public-dataset` is NOT in this stack.** Its badge is `NOASSERTION`; its
 `license.md` (1,571 B) is **Creative Commons Attribution-NonCommercial 4.0**. 🔴 **Not usable commercially**,
 and the empty badge is what hides it (`175-R3`, `164-R7`).
+
+## Pattern 531 — A byte screen flags a file for reading; it may never assert, confirm or withdraw a grant
+
+**Problem it prevents.** `Pattern 517` was published at *"10 of 10 exact"* and re-scored at *"14 of 19"*.
+Over the **169 MIT bodies this KB has committed to disk** it scores **32 of 137 scoreable = 23.4 %**, and
+**53.0 %** under its best repaired form. `148-R3` always said *"a screen, never an identity test"*; at
+23.4 % that wording is too weak, because a screen that is wrong three times in four still gets quoted.
+
+**Recipe.** The screen's output is a **queue**, not a verdict:
+
+```python
+d = mit_predict(blob) - len(blob)
+if d == 0:          verdict = "consistent with an unmodified template"   # NOT "is MIT"
+elif abs(d) <= 2:   verdict = "read it: line endings or a trailing byte"
+elif abs(d) <= 50:  verdict = "read it: the notice is probably modified"
+else:               verdict = "read it: this is probably an AGGREGATE NOTICE, not a grant"
+```
+
+🔴 **The last branch is the one pass 180 did not have.** Of 149 scoreable bodies, **43 (28.9 %) are off
+by more than 50 B**, to **−5,931 B** (`bitfocus/companion`, 7,059 B; `withastro/astro`, 3,628 B;
+`Kaoffie/steno_font`, 4,443 B). **The screen's unstated premise is that the file IS the grant.** When the
+file is an aggregate notice the premise fails, and no term added to the formula can repair it —
+`Pattern 532`'s three terms more than double the accuracy and still leave it at 53 %.
+
+**Corroboration from the other side.** `to deal in the Software without restriction` occurs in **184** of
+563 committed bodies; only **169** family as MIT. The difference is Apache/AGPL/LGPL files carrying
+bundled MIT components: `apache/tika` 33,976 B, `CesiumGS/cesium` 55,679 B,
+`openremote/fleet-management` 155,036 B, `google/or-tools` 12,419 B, `hpcaitech/Open-Sora` 29,803 B.
+
+---
+
+## Pattern 532 — The three terms worth adding to the MIT screen, and the fourth that is worth nothing
+
+**Measured over the 169 committed MIT bodies**, against `Pattern 517` as published:
+
+| Term | What it fixes | Worth |
+|---|---|---|
+| **T1** the `The MIT License (MIT)` title at its **real width**, not a flat `+10` | the variant pass 180 decomposed at `+21`, twice | part of 23.4 % → 53.0 % |
+| **T2** a notice with **no `(c)` marker** — `Copyright 2023 Oliver Lau` | made **12 more bodies scoreable** instead of returning `None` | part of the same |
+| **T3** a **modified notice declared UNSCOREABLE** rather than scored and missed | 11 bodies | part of the same |
+| ~~T4~~ trailing **whitespace** byte instead of trailing **newline** | nothing | 🔴 **80 exact → 80 exact** |
+
+```python
+MODIFIED = re.compile(r"all rights reserved|additional terms|these terms apply|"
+                      r"enterprise edition|where the apache license", re.I)
+# 181-D1: `subject to the following` MUST NOT be in this list. It is a CLAUSE OF THE MIT GRANT and
+# matches all 169 bodies, making the form unscoreable everywhere. Trend 861, in this pass's own code.
+```
+
+⚠️ **T4 is published because it was tried.** `AgentDock/AgentDock` is **1,066 B = 1,052 + len("2025
+AgentDock")** and ends on `WARE. ` — a trailing **space** where the newline would be — so the missing
+newline costs nothing. The term is right more often than wrong (80 vs 72) and **refining it buys zero**.
+
+---
+
+## Pattern 533 — Read the SECOND status line, because the first one is the tunnel's
+
+**Problem it prevents.** This KB has carried since pass 176, and repeated at pass 180, that *"`curl -sI`
+is usable in this session"*. Against a path whose `GET` returns **404 on three consecutive re-probes**:
+
+```
+$ curl -sI https://raw.githubusercontent.com/videojs/video.js/main/ZARQUON-LICENSE
+HTTP/1.1 200 Connection Established      <-- the agent proxy's CONNECT
+                                          
+HTTP/2 404                                <-- the origin
+```
+
+🔴 **`| head -1` returns `200` for every URL in existence.** The fleet rule carried from `healthcare`
+(*"`curl -sI` unusable as a verifier, 14th pass"*) and this KB's local overturning of it are **both
+partly right**, and the discriminant is neither the tool nor the industry — **it is the proxy tunnel.**
+
+**Recipe.** Use `GET` with `-o /dev/null -w '%{http_code}'`, which reports the origin's status and
+nothing else — the channel every probe in `compose/code/p181-oracle-rebuild/` uses. If `-I` must be
+used, take the **last** `HTTP/` line, never the first. **And arm `175-D4` either way: a `429` is not a
+`404`, and this pass is the first in which that defect fired on a printed CONTROL rather than a census.**
+
+---
+
+## Pattern 534 — Key a "did anyone read this?" audit on whether the cell carries BYTES
+
+**Problem it prevents.** `181-P2` asked how many catalogue rows rest on a directory rather than a file,
+and keyed the question on a **vocabulary** — `listed as`, `per the directory`, `sourceforge`,
+`openalternative`. Of 7 rows it returned:
+
+| what it actually was | rows |
+|---|---|
+| status prose, not a licence claim at all | 3 |
+| **this KB DEBUNKING a directory** | 2 |
+| a sibling claim that **verifies by checksum** | 1 |
+| 🔴 **a real error** | **1** |
+
+🔴 **A term list cannot distinguish a row that cites a directory from a row written to contradict one**,
+and in a KB that publishes its own corrections the second kind is common. `langgenius/dify`'s cell reads
+*"badge `NOASSERTION`; widely listed as Apache-2.0"* **and then states the truth in the same row** —
+*"Modified Apache 2.0: multi-tenant operation barred"* — which its 1,801 B file confirms verbatim.
+
+**Recipe.** A cell has been READ if and only if it carries a **byte count** (or a checksum). Everything
+else is a lead:
+
+```python
+READ = re.compile(r"\b\d{3,6}\s*B\b|\bread in full\b|\bmd5\b|\bsha\b", re.I)
+unverified = [row for row in catalogue_rows if not READ.search(row.licence_cell)]
+```
+
+Measured on this KB: of the 7 vocabulary hits, **0 carried bytes** — so the vocabulary and the
+byte-test agree on which rows are unread, and **only the byte-test is right about why**.
+
+---
+
+## Pattern 535 — The pre-fork grant inventory, extended: a grant can be bound to a VERSION
+
+**Problem it prevents.** `Pattern 522` shipped the pre-fork artefact inventory after pass 178 found the
+Guardian putting its **typefaces** outside an Apache grant. Pass 175 catalogued the **path-bound**
+sub-grant; pass 179 the **asset-class carve-out**. `ahujasid/blender-mcp` adds a fourth axis in 1,410 B:
+
+> *"MCP for Blender was released under the MIT License below **up to and including version 2.3.4**
+> (commit 6105436)… **From version 2.4.0 on**… the GNU General Public License, version 3."*
+
+🔴 **Fork at the tag and you ship MIT; fork at `HEAD` and you ship GPL-3.** No badge expresses it, no
+byte count detects it, and a title-based family classifier returns `GPL` — **right about HEAD, silently
+wrong about every release before it.**
+
+**Recipe — four questions before a fork, not one:**
+
+```
+1. WHAT PATHS does the grant cover?        (175: the path-bound sub-grant)
+2. WHAT ARTEFACT CLASSES are carved out?   (179: fonts, logos, themes, datasets)
+3. WHAT VERSIONS does it apply to?         (181: the version boundary)   <-- NEW
+4. Does a PREAMBLE subordinate it?         (181: SkyReels / Tencent Hunyuan)
+```
+
+**Question 4 is this pass's other addition.** `SkyworkAI/SkyReels-V1`'s `LICENSE.txt` is 12,131 B of
+Apache-2.0 text under a preamble reading *"in case of any conflict between the two licenses, the Tencent
+Hunyuan Community License Agreement shall govern."* **The permissive text is present and is not the
+governing grant** — so `family181.py` returns `SUBORDINATED` rather than a family name, because naming
+one would be the error.
+
+---
+
+## Pattern 536 — The EMEA public-broadcaster substrate, assembled only from files read at pass 181
+
+**Every component verified in this pass by reading its licence file**; bodies under
+`compose/code/p181-oracle-rebuild/bodies/`. Nothing here rests on a badge, a directory or a star count.
+
+```
+        ┌─────────────────── container / essence ────────────────────┐
+        │  ebu/bmx            COPYING  1,555 B   BSD    trunk main   │  MXF read/write
+        │    └─ checksum-IDENTICAL to bbc/bmx, and the notice in     │
+        │       BOTH names the British Broadcasting Corporation      │  180-R8, 2nd instance
+        │  bbc/libMXF  →  BBC-archive/libMXF   BSD   (ARCHIVED)      │  147-R3: relocated
+        └───────────────────────────┬────────────────────────────────┘
+                                    │ audio objects
+        ┌───────────────────────────▼────────────────────────────────┐
+        │  ebu/ear-production-suite                                   │
+        │    COPYRIGHT.TXT 835 B names THREE holders:                 │
+        │    the BBC, the EBU and the Institut für Rundfunktechnik    │  178: why COPYRIGHT
+        └───────────────────────────┬────────────────────────────────┘  is sorted last
+                                    │ agent layer, permissive
+        ┌───────────────────────────▼────────────────────────────────┐
+        │  AgentDock/AgentDock   LICENSE 1,066 B  MIT   (UNPLACED)    │
+        │  video-db/Director     LICENSE 1,071 B  MIT   (UNPLACED)    │  168-R7: no legal
+        └────────────────────────────────────────────────────────────┘  form in the notice
+```
+
+**How to wire it for an EMEA public-media engagement.** `ebu/bmx` for MXF ingest and rewrap →
+`ebu/ear-production-suite` for object-based audio → an agent layer over the asset index, for which
+`video-db/Director` (MIT, conversational retrieval over a video library) is the nearest verified
+starting point. 🔴 **Four cautions, all measured this pass and none inferred:**
+
+1. **`ebu/bmx` is published here with NO push date.** `gh api repos/⟨slug⟩` is unusable in this session
+   (`174-R3`, eleventh pass) and `git ls-remote` proves a ref, never a date (`147-R3`). **The repository
+   resolves at `main`; its currency is unmeasured and is not claimed.**
+2. **The EBU ships the BBC's copyright notice.** Attribution for a redistribution names the **British
+   Broadcasting Corporation**, not the EBU, whatever the repository owner says.
+3. **The two agent rows are UNPLACED, not North American.** Neither notice carries a legal-form suffix,
+   and `168-R7` forbids inferring a region from documentation language. `180-R5`'s substitute fires on
+   **1 of the 3** new rows, and that one is `Ynput s.r.o.` — EMEA, and **`FSL-1.1-ALv2`, not permissive**.
+4. **Nothing in this stack has been deployed or exercised.** `G66-7` execution debt, **thirty-fourth
+   consecutive pass**: the stack is assembled from **files read**, not from a pipeline run against a real
+   MXF asset.

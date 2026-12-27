@@ -9295,3 +9295,86 @@ none to show.**
 `gmilano/media-kb` ships **no licence file**. It read **50 more licence files** this pass (39 bodies
 committed) and grants nothing for its own 20,000-plus rows. Left for a human (`152-R0`, thirtieth pass).
 <!-- as-of-scope: END pass 180 -->
+
+## Pass 181 (2026-12-27) — the TITLELESS-GRANT plane: 🥇🥇🥇 **the platform layer holds the pass's only real accusation, and it is a row that says "listed as"**
+
+<!-- as-of-scope: BEGIN pass 181 -->
+**As-of: 2026-12-27.** Licence files read over `raw.githubusercontent.com` this pass; bodies committed
+under `compose/code/p181-oracle-rebuild/bodies/`.
+
+### 🥇🥇🥇 `flectra-hq/flectra` — the row pass 180 corrected in **prose** and left standing in the **table**
+
+| What was checked | What it says |
+|---|---|
+| **Published cell**, `verticals/solutions.md:9237` | *"listed as **GPL v3 only**"* |
+| **File read this pass** | `LICENSE`, **43,529 B**, title **`GNU LESSER GENERAL PUBLIC LICENSE`** |
+| **Second file** | `COPYRIGHT`, **433 B**, no grant |
+| **Trunk** | **`3.0`** — not `main`, not `master`, but a **version number** |
+| **Verdict** | 🔴 **DISAGREES** — the cell names GPL-3, the file is **LGPL-3** |
+
+🥇 **The one repository that produced this pass's only real accusation is also the one whose default
+branch is a version number.** `172-R2` and `180-R7` meet in a single row: a cell that was *listed*
+rather than read, on a repository that a `main`-or-`master` probe cannot even reach.
+
+Pass 180 found this and published it as `180-R7`/`180-R8` — *"a directory stating the wrong licence
+family for a 32-pass catalogue row"*, *"a fork whose grant names its upstream"*. 🔴 **But the correction
+went into that pass's prose and the table cell was never touched**, so a reader of the platform table
+still gets GPL-3 today. **It is the only accusation of 6 that survived being read** (see
+`repos/foundations.md`), and it is a row whose cell says **"listed as"** — it rests on a directory,
+not on a file. The cell is **corrected here, in the table, with the bytes attached.**
+
+> ⚠️ **`180-R8` confirmed a second time, in a different family.** Flectra's 43,529 B file is
+> **byte-identical to Odoo's** and still opens *"Odoo is published under the GNU LESSER GENERAL PUBLIC
+> LICENSE"*. **A fork's grant file names its upstream**, and a classifier reading the title gets the
+> family right while a reader gets the project name wrong.
+
+### 🥇🥇 `181-P2` — the directory-field audit: **7 rows found, 1 real error, and the vocabulary cannot tell citing from debunking**
+
+Sealed: *"≥ 6 catalogued rows cite a directory, a listing or a sibling rather than a file, **and ≥ 2
+disagree with the file when read**."* **Clause 1 HIT at 7. Clause 2 REFUTED at 1.** Under this KB's
+scoring rule — HIT only if every clause holds — **`181-P2` is REFUTED**, and the reason is worth more
+than the prediction was:
+
+| Row | Cell | Class | Read |
+|---|---|---|---|
+| `flectra-hq/flectra` | *"listed as GPL v3 only"* | directory | 🔴 **DISAGREES** |
+| `langgenius/dify` | *"badge `NOASSERTION`; widely listed as Apache-2.0"* | directory | ✅ **the KB is DEBUNKING the directory, not resting on it** — the same row already publishes *"**Modified Apache 2.0**: multi-tenant operation barred"*, and the file (1,801 B) confirms it verbatim: *"a modified version of the Apache License 2.0, with the following additional conditions"* |
+| `ynput/ayon-frontend` | *"Same licence as the backend"* | sibling | ✅ **verified true by checksum** — frontend and backend both `LICENSE` **3,744 B, identical md5**, `FSL-1.1-ALv2`, holder **Ynput s.r.o.** |
+| `ngmisl/C2PAremover` | *"badge; file not read this pass"* | badge-only | ✅ correct, now read |
+| `zeta-loop/subvela` | *"listed as preparing its first public release"* | — | ⚠️ **not a licence claim at all** |
+| `TechSquidTV/Shoutify` | *"Listed as a WARNING, not a starting point"* | — | ⚠️ **not a licence claim** |
+| `djyde/cusdis` | *"Recorded so a directory listing does not resell it"* | — | ⚠️ **not a licence claim** |
+
+🥇 **`181-D7`: of 7 rows the vocabulary flagged as "resting on a directory", 3 are status prose, 2 are
+this KB debunking a directory, 1 is a sibling claim that verifies by checksum, and 1 is a real error.**
+A term list built from `listed as` / `per the directory` **cannot distinguish a row that cites a
+directory from a row that exists to contradict one** — and the second kind is this KB's own output.
+`Pattern 534` keys the class on **whether the cell carries bytes**, not on whether it carries a verb.
+
+> 🥇 **The AYON pair is `173-R7`'s eighth reproduction and its cleanest**: two sibling repositories,
+> one holder, **byte-identical grants**, and the sibling claim in the table is **true**. The legal-form
+> suffix **`s.r.o.`** places the holder in **EMEA** (Czechia) — the one substitute for inferring region
+> that `168-R7` permits and `180-R5` defined.
+
+### 🔴 What the mandated platform search could not confirm, this KB already held — with the bytes
+
+The pass's third mandated search (*"open source platform … MIT Apache"*) returned, in its own words,
+*"no broadcast-focused MAM that is clearly MIT or Apache"* and left three licences unconfirmed. **All
+three were already catalogued here, read, and none of them is permissive:**
+
+| Platform | Search said | This KB already publishes |
+|---|---|---|
+| `openbroadcaster/observer` | licence not stated | **AGPL-3.0, 34,523 B**, pushed 2026-12-07 |
+| `nebulabroadcast/nebula` | licence not stated | **GPL-3.0**, 333★ — the anchor of its plane since pass 178 |
+| `mediacms-io/mediacms` | AGPL-3.0 | **AGPL-3.0, `LICENSE.txt` 33,902 B** |
+
+🔴 **The permissive broadcast MAM does not exist, and this is now the fourth pass to measure it rather
+than infer it.** `171-R6`'s *"`MAM` is not a probe"* holds a **seventeenth** time.
+
+### 🔴 The unlicensed-platform fact about this KB is unchanged, and now **thirteen passes old**
+
+`gmilano/media-kb` ships **no licence file**. This pass read **158 more licence files** (**all 158 bodies
+committed** under `compose/code/p181-oracle-rebuild/bodies/`, so no later pass must take this one's
+word for a licence text) and grants nothing for its own 20,000-plus rows. Left for a human (`152-R0`, thirty-first
+pass).
+<!-- as-of-scope: END pass 181 -->

@@ -26626,3 +26626,294 @@ any of 135 cells**, while the implementations around them are permissive.
    `$(curl -s …)` as a byte measurement (`164-R6`, **honoured**), secondary press's characterisation of a
    statute (`Trend 757`, **honoured: every regional claim marked `†`**), and `gh api .../contents` as a
    retrieval channel (`157-R3`, **twenty-ninth**).
+
+## Trend 872 (`#719`) — 🥇🥇🥇 **A licence-family rule validated at "39 of 39, 0 UNKNOWN" contained a pattern that could never match**
+
+`Pattern 529` shipped at pass 180 as the remedy for `180-D6`. Its `Unlicense` title pattern reads
+`This is free and **unrestricted** software released into the public domain`. The Unlicense says
+**`unencumbered`**. The pattern is **dead code**, and the validation that passed it — 39 bodies, 0
+UNKNOWN — **contained no Unlicense file.** It cost two accusations against this KB's own catalogue, and
+the catalogue was right both times (`ngmisl/C2PAremover`, `soimort/translate-shell`, both `LICENSE`
+1,211 B).
+
+🔴 **The general form is the plane's headline. A rule's validation population is part of the rule.**
+"0 UNKNOWN over 43 bodies" is not a statement about the classifier; it is a statement about those 43
+bodies. Re-run over the **563** bodies this KB has committed, the same classifier leaves **48 UNKNOWN**,
+and its **title stage alone leaves 235 (41.7 %)** — against a published figure of 0.
+
+## Trend 873 (`#720`) — 🥇🥇🥇 **The MIT byte screen is not a test, and the corpus that refutes it was already on disk**
+
+`Pattern 517` was published at *"10 of 10 exact"* (pass 177) and re-scored at *"14 of 19"* (pass 180).
+Over the **169** MIT bodies committed across passes 174–180 it scores **32 of 137 scoreable = 23.4 %**;
+with the three terms pass 180 decomposed, **79 of 149 = 53.0 %**. The sealed bar was **90 %**.
+
+**The decomposition matters more than the number.** 87 of 149 land within **±2 B** and **43 (28.9 %) are
+off by more than 50 B**, to a maximum of **−5,931 B** (`bitfocus/companion`, 7,059 B). Those are not
+modified notices: 🔴 **they are files in which the MIT grant is one component of a longer aggregate
+notice.** The screen's unstated premise is **that the file IS the grant**. On this corpus that premise
+fails for better than one body in four, and `148-R3` is strengthened accordingly — **flag for reading,
+never assert, confirm or withdraw.**
+
+Corroborating count, from the other direction: **184 bodies carry the MIT grant verb and only 169 are
+MIT**, the difference being Apache, AGPL and LGPL files with bundled MIT components —
+`apache/tika` (33,976 B), `CesiumGS/cesium` (55,679 B), `openremote/fleet-management` (155,036 B).
+
+## Trend 874 (`#721`) — 🥇🥇 **A grant bound to a VERSION RANGE: the class no badge, byte count or classifier can express**
+
+`ahujasid/blender-mcp` ships 1,410 B stating that the work is **MIT up to and including v2.3.4
+(commit 6105436)** and **GPL-3 from v2.4.0 on**. Pass 175 catalogued the **path-bound** sub-grant; pass
+179 the **asset-class carve-out**; this is a **version boundary**. 🔴 **Fork at the tag and the licence
+is different from forking at HEAD** — and the committed classifier, reading the title, is right about
+HEAD and silently wrong about every release before it. **The same project is catalogued under two slugs
+carrying byte-identical files**, which is `173-R7` as a **rename** rather than a fork.
+
+## Trend 875 (`#722`) — 🥇🥇 **`curl -sI` is usable here only if the SECOND status line is read**
+
+This KB has carried since pass 176, and repeated at pass 180, that *"`curl -sI` is usable in this
+session and returns `HTTP/2 200` — the fleet rule does not hold here."* Against a path whose `GET`
+returns **404 on three consecutive re-probes**, `curl -sI` prints:
+
+```
+HTTP/1.1 200 Connection Established      <-- the agent proxy's CONNECT
+HTTP/2 404                                <-- the origin
+```
+
+🔴 **`| head -1` returns `200` for every URL in existence**, which is indistinguishable from *"the file
+exists."* The fleet rule (*"`curl -sI` unusable as a verifier"*) and this KB's local overturning of it
+are **both partly right**, and the discriminant is neither the tool nor the industry — **it is the
+tunnel.** `181-R1` / `Pattern 533`.
+
+## Trend 876 (`#723`) — 🥇 **A word-bound frontier check cannot see a collision with the KB's own rule-identifier namespace**
+
+`181-P4` asked whether 180 passes of star-ranked harvesting had already surfaced the CDM-circumvention
+class. **Answer: no — 0 catalogue rows in passes 1–179**, with pass 180's own sections excluded from
+their own corpus (`176-R2`, closed in code). The nomination's bar was 0–2, so it is **REFUTED as
+predicted**, and the class entered this KB at pass 180 **as a finding**.
+
+🔴 **But the single slug the census did return was a false positive of a new kind.** `l3` is
+word-bound-clean — 14 word-bound hits against 34 substring — and **11 of those 14 are the string
+`48-L3`, a FLEET RULE IDENTIFIER this KB cites constantly.** The twelfth is
+`dpaulat/supercell-wx`, a catalogue row that contains `48-L3` in its cell. **A frontier check on word
+boundaries measures orthography; it cannot see that a KB which names its own rules `NN-Ln` has made its
+own methodology a captor for every two-character letter-digit token.** `181-R2`.
+
+## Trend 877 (`#724`) — 🥇 **`172-R2` at its widest: a default branch that is a timestamped path**
+
+304 slugs resolved by `git ls-remote --symref HEAD`: `main` 204, **`master` 80 (26.7 %)**, `develop` 5,
+`dev` 2, `release` 1, `prod` 1, **`3.0` 1**, and one repository whose default branch is
+**`20260402T142432_b6ee597050e3/enforcements`** — a timestamped path containing a slash. A
+`main`-or-`master` fallback misses **27.4 %** of this population; a four-name fallback still misses the
+version number and the timestamp.
+
+## Trend 878 (`#725`) — 🥇🥇 **Two committed row-hygiene gates disagree, and the figure this KB publishes comes from the one that does not test the thing it claims**
+
+Every recent pass of this KB has closed with a line of the form *"N rows analysed at **0 header-as-data,
+0 empty and 0 placeholder rows**"* — pass 180's was **22,299**. Both committed gates were run this pass:
+
+| Gate | rows analysed | header-as-data | placeholder | **empty rows** | column-count |
+|---|---|---|---|---|---|
+| `p174-absent-exemplar/rowaudit.py` — **the one the figure comes from** | **19,590** | 0 | 0 | 🔴 **not tested** | not tested |
+| `p142-orphan-check/orphan_rows_v3.py` | **19,600** | 0 | 0 | 🔴 **11** | **1** |
+
+🔴 **The published "0 empty rows" was asserted, not measured** — `rowaudit.py` reports
+`header-as-data` and `placeholder-only` and has no empty-row rule at all, which is `166-R2`: a rule in
+the prose and not in the call path. The older gate **does** have the rule and reports **11** empty
+header rows (`| | |`) plus **1** column-count mismatch. ⚠️ **And pass 180's denominator, 22,299, matches
+neither 19,590 nor 19,600** — `Pattern 521` again, since that figure was counted before the pass
+appended +895 lines to its own corpus.
+
+**All 11 surviving defects sit in sections of passes 170–180 and 0 in pass 181's**, which is reported
+rather than repaired: this file set is append-only and a later pass does not edit an earlier pass's
+rows. 🥇 **One empty header row WAS mine** — a two-column table in `verticals/solutions.md` written
+with `| | |` — and it was found and given real headers before commit.
+
+### 🔴 `181-D9` — I ran the hygiene gate with no arguments and it printed `TOTAL DEFECTS: 0`
+
+`orphan_rows_v3.py` takes its files from `sys.argv`. Invoked bare it examined **0 files, 0 rows, 0
+tables** and still printed **`TOTAL DEFECTS: 0`**. It is honest — every rule line reads
+`<-- RULE DID NOT RUN` — **but the total is the line a reader quotes.** 🥇 **The only reason the error
+was visible is that the instrument prints its own denominator**, which is the whole of `168-R1` and
+`172-D2` in one line: **a gate that cannot say how much it examined cannot be believed when it says
+zero.**
+
+## Scorecard — pass 181 (the TITLELESS-GRANT plane)
+
+**1 HIT (`P4`) — 5 REFUTED (`P1`, `P2`, `P3`, `P6`, `P7`) — 1 SPLIT (`P5`) — 1 HIT (`P8`).**
+🥇🥇🥇 **The worst prediction scorecard this KB has recorded, and the pass's three best findings all come
+out of refutations.** `177-R1` reaches an **eighth** consecutive reproduction: pass 180's nomination 1
+priced work against *"875 absent of 4,379"* and the working tree returns **914 of 4,418** — stale by the
+very mechanism (`Pattern 521`) that the `coverage180` gate was built to end, because pass 180 measured
+its corpus and then appended **+895 lines** to it.
+
+| | Sealed | Measured | Verdict |
+|---|---|---|---|
+| `181-P1` | ≥ 6 accusations over ≥ 200 slugs | **6 raised over 304 — and 1 survives reading** | 🔴 **REFUTED** on the clause that matters |
+| `181-P2` | ≥ 6 directory-citing rows **and** ≥ 2 disagree | **7 rows, 1 disagrees** | 🔴 **REFUTED** (clause 1 HIT, clause 2 failed) |
+| `181-P3` | ≥ 18/19 **and** ≥ 90 % of committed MIT bodies | **53.0 %** under the best form | 🔴 **REFUTED by 37 points** |
+| `181-P4` | 0–2 pre-180 catalogue slugs | **0** (the 1 hit is a rule identifier) | ✅ **HIT** |
+| `181-P5` | ≥ 100 UNKNOWN over 563 bodies | **48** two-stage, **235** title-stage-alone | 🟡 **SPLIT** — refuted as sealed, confirmed on the stage |
+| `181-P6` | ≥ 85 % already-held **and** ≤ 2 novelties are repositories | **100 % already-held**, but **3 of 5 novelties are repositories** | 🔴 **REFUTED** on clause 2 |
+| `181-P7` | LATAM first on ≥ 1 axis, last on ≤ 1 | **first on 0, last on 4** | 🔴 **REFUTED — the twenty-pass streak BREAKS** |
+| `181-P8` | ≥ 3 defects in this pass's own new code | **5** | ✅ **HIT** |
+
+🔴 **`181-P5` is scored SPLIT and not quietly upgraded.** The sealed clause was *"≥ 100 UNKNOWN"* and the
+committed two-stage classifier returns **48**. The pre-seal claim — that the **title stage** fails
+outside its validation population — is confirmed at **235 of 563 (41.7 %)**, but **that is not what was
+sealed**, and a prediction rewritten after the result is not a prediction (`172-P2`, `177-P3`).
+
+### My instrument broke FIVE ways, a TWENTY-FIRST consecutive pass — every break printed against the draft
+
+1. 🥇🥇🥇 **`181-D1` — my own "modified notice" detector fired on the canonical MIT template.** The first
+   draft included `subject to the following` in the MODIFIED regex. **That is a clause of the MIT grant**,
+   so all 169 MIT bodies matched, the new form returned `scoreable = 0`, and the run died on a
+   `ZeroDivisionError`. **`Trend 861` reproducing in code written one pass after reading it.** 🔴 **Had
+   one body lacked the clause, the form would have scored `1 of 1 = 100.0 %` and been published as a
+   HIT.** Control printed afterwards: of the five surviving terms, **none** occurs in the canonical
+   1,057 B MIT body and the removed one does.
+2. 🥇🥇 **`181-D6` — my successor classifier ran the widened TITLE window BEFORE the BODY test** and
+   refamilied two files pass 180 had **right**: `AOMediaCodec/libavif` (BSD head, `Apache License` at
+   char 7,365) and `TypesettingTools/Aegisub` (BSD head, `MIT License` at char 1,805). Both are
+   **aggregate notices whose own grant is at the head**. **`179-D3` and `180-D6` a third time: in a
+   licence classifier the ORDER of the stages IS the classifier.** Corrected; re-run changed **0** of
+   pass 180's correct answers and took UNKNOWN from 48 to **35**.
+3. 🥇🥇 **`181-D8` — my MUST-HIT control returned 0 through double-escaping.** `r'\\bwidevine\\b'`
+   written inside an f-string made the regex match a literal backslash. **`widevine` occurs 23 times in
+   this KB**, and the control's 0 was indistinguishable from *"this KB has never mentioned Widevine"* —
+   a finding that would have been published. **`168-R1` paid for itself twice in one pass.**
+4. 🥇 **`181-D7` — my directory-field vocabulary could not tell CITING a directory from DEBUNKING one.**
+   Of 7 flagged rows, 3 are status prose, 2 are this KB contradicting a directory (`langgenius/dify`,
+   whose own cell already published *"Modified Apache 2.0: multi-tenant operation barred"* and whose
+   file confirms it verbatim), 1 verifies by checksum, and 1 is a real error.
+
+5. 🥇 **`181-D9` — I invoked the committed hygiene gate with no arguments** and it reported
+   `TOTAL DEFECTS: 0` over **0 files**. Caught only because the instrument prints its denominator
+   (`Trend 878`).
+
+**And four defects were found in the instrument pass 180 committed**, all by running it over a wider
+population: `181-D2` (no `zlib` title pattern), `181-D3` (the 400-character window, where widening is
+the wrong fix), `181-D4` (`unrestricted`/`unencumbered`), `181-D5` (an index file reported as UNKNOWN).
+
+### Corrections made before commit, published rather than the drafts (`M4`, `AP-6`)
+
+- 🔴 **The "54 licence files read / 46 bodies committed" line was wrong before it was committed.** The
+  directory holds **158**. Counted, not estimated.
+- 🔴 **`langgenius/dify` was drafted as an accusation and is not one.** The row debunks the directory it
+  cites. Withdrawn before commit; the withdrawal is published above as `181-D7`.
+- 🔴 **The noise-series id was NOT taken from `rotation.json`.** That field reads **198** for `media`
+  while the maximum published in these files is **`#718`** — reading the field alone would have
+  re-emitted **520 ids already in use.** Published from `max(field, local maximum READ IN THE FILES) + 1
+  = #719`, which is the rule `gaming` wrote into `rotation.json` at its cycle 63 and the first time
+  `media` has had to apply it.
+
+## Nominations for pass 182 (media reads its own first)
+
+1. 🥇🥇🥇 **RETIRE OR REBUILD `Pattern 517`, AND SETTLE WHAT A BYTE SCREEN IS FOR.** At **53.0 %** over
+   169 bodies it cannot support any claim, and this KB has used it for 40 passes. The decomposition says
+   the failure is **population, not formula**: it holds at **±2 B for 87 of 149** and breaks on aggregate
+   notices. **Prediction to seal: restricting the screen to bodies under 1,500 B — the band `Pattern 513`
+   already defines — takes it to ≥ 85 % exact, and the sub-1,500 B population is ≥ 90 of the 169.**
+   Falsifier: < 85 %, which retires the screen outright rather than bounding it. ⚠️ **Score it with the
+   trailing-byte term BOTH ways: this pass measured that term as worth exactly 0.**
+2. 🥇🥇🥇 **THE VALIDATION-POPULATION AUDIT: how many of this KB's patterns were measured on a
+   population that could not falsify them?** ⚠️ **The population is itself unsettled and must be
+   re-derived first (`Pattern 527`): `compose/patterns.md` carries **578** `## Pattern` headings whose
+   highest number is **534**, so some are restated and a count of headings is not a count of patterns.** `181-D4` is the exemplar — *"0 UNKNOWN over 43 bodies"*
+   with no Unlicense file among the 43. **Prediction to seal: of the patterns whose text states a score
+   of the form "N of N", ≥ 8 state a population under 50, and ≥ 3 of those name a class whose exemplar
+   is absent from their own stated population.** Falsifier: < 3, which would make `181-D4` a one-off.
+   ⚠️ **Read each pattern's population, never grep for the digits (`180-D2`, `178-D3`).**
+3. 🥇🥇 **FETCH ONE LATAM GRANT FILE.** `181-P7` broke a twenty-pass streak, and the attributable cause
+   is that **no prior pass of this KB has committed a licence body from a LATAM rights holder.** The
+   `180-R5` substitute makes this testable: Brazilian and Mexican legal-form suffixes (`Ltda`, `S.A.`,
+   `S.A. de C.V.`, `SciELO`, `EIRELI`) are **readable in a notice**. **Prediction to seal: probing the
+   committed census for slugs whose licence NOTICE carries a LATAM legal-form suffix returns ≥ 1, and a
+   targeted harvest of Brazilian and Mexican media tooling returns ≥ 3 permissive repositories whose
+   notice names a LATAM holder.** Falsifier: 0 on both, which would place the gap in the REGION and not
+   in this KB's sampling — and would be the first honest basis for saying so. ⚠️ **Run the frontier check
+   first: `S.A.` is two letters and two dots and will capture (`44-R1`, `181-R2`).**
+4. 🥇🥇 **CLOSE THE ORACLE, NOW THAT THE PRICE IS KNOWN.** This pass probed **304 of 747** reachable
+   slugs at **15 of 135** cells for **4,560 probes and 151 bodies**, and raised **1** real accusation.
+   **Prediction to seal: completing the remaining 443 slugs at the same 15 cells (≈ 6,645 probes) raises
+   ≤ 3 further real accusations, i.e. the measured rate of 1 per 304 holds within a factor of 3.**
+   Falsifier: ≥ 4, which would mean this pass's sample was favourable and the catalogue is weaker than
+   `ACCUSATIONS: 0` suggests. ⚠️ **Re-use the committed trunks (`147-R3`); arm `175-D4` — it fired on a
+   CONTROL this pass.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a THIRTY-FIRST pass.** `152-R0` stands: an unattended pass may
+   **BUILD** and may **not PUBLISH outward**. This pass holds a platform table row naming the wrong
+   licence family for 33 passes, a licence-family rule that cannot match the licence it names, a steward
+   shipping its predecessor's copyright notice, and a grant bound to a version boundary that no badge
+   expresses. **Nothing was filed, mailed or reported; no maintainer, standards body, directory,
+   foundry or regulator was contacted. Left for a human.** ⚠️ **And `gmilano/media-kb` ships NO licence
+   file** for its own 20,000-plus rows — **thirteen passes old**.
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a rule's own validation population read
+   as a statement about the rule** (`181-D4`/`Trend 872`; *"0 UNKNOWN over 43"* with no Unlicense file
+   among the 43); 🥇🥇🥇 **a licence PREDICATE written from a licence CORPUS** (`181-D1`; `subject to the
+   following` is a clause of the MIT grant — `Trend 861` reproducing one pass after being read);
+   🥇🥇 **`curl -sI | head -1`** (`181-R1`; the first line is the agent proxy's `CONNECT`, `200` for a
+   confirmed 404); 🥇🥇 **a widened title window placed BEFORE the body test** (`181-D6`; it refamilies
+   every aggregate notice and pass 180 had them right); 🥇🥇 **a regex written inside an f-string**
+   (`181-D8`; `r'\\b…\\b'` matches a literal backslash and a must-hit control reads 0);
+   🥇🥇 **`listed as` as a marker that a row RESTS on a directory** (`181-D7`; 5 of 7 hits are status
+   prose or this KB debunking the directory); 🥇 **a word-bound frontier check over a token that
+   collides with this KB's own rule-id namespace** (`181-R2`; 11 of 14 `l3` hits are `48-L3`);
+   🥇 **`noise_series_by_industry` read without the local maximum** (the field says **198**, the files
+   say **`#718`**); 🥇 **a byte count as an identity test even when the counts MATCH** (two 1,211 B
+   Unlicense files differing at 16 positions); plus all carried: `--` before a grep pattern (`180-D1`,
+   **honoured**), a gate's figure blamed on its INPUTS (`180-R1`), a MUST-HIT control as evidence the
+   term is on-subject (`180-R2`/`180-D3`, **and `181-D8` is its stronger form: the control did not fire
+   at all**), an AGPL-before-GPL family test (`180-D6`, **honoured**), a DIRECTORY's licence field
+   (`180-R7`, **and `flectra-hq/flectra` is this pass's surviving instance**), a FORK's grant file as a
+   statement about the fork (`180-R8`, **second instance: `ebu/bmx` ships the BBC's notice**),
+   `awk -F:` over paths that may contain a colon (`180-D2`), a notice read without its body (`180-R4`),
+   `main`-or-`master` as the default-branch fallback (`172-R2`, **at its widest: 26.7 % on `master` and
+   one default branch that is a timestamped PATH**), a generated set as evidence its AXES are complete
+   (`179-R1`), a nomination's inventory of files on disk (`Trend 859`), a licence PREDICATE over a
+   licence corpus (`Trend 861`, **reproduced in my own code**), a whole-corpus movement generalised from
+   one pass (`Trend 862`), a SPDX badge as a complete statement of a grant (`Trend 863`), `grep -E` with
+   a shell-interpolated pattern (`179-D1`, **honoured: `-F` or `re.escape` throughout**), a family test
+   ordered LGPL before MPL (`179-D3`, **and `181-D6` is its third form**), EXECUTING a module to test it
+   parses (`179-D4`, **honoured**), a licence classifier returning after the FIRST grant (`173-R1`/
+   `179-D5`, **honoured: every 200 fetched, 151 of them**), a nomination's denominator (`Trend 851`/
+   `Pattern 527`, **eighth reproduction — pass 180's nomination 1 re-derives at 914 of 4,418**), a
+   pattern's prose disagreeing with its code block (`Trend 853`), a licence FAMILY COUNT as a test for
+   multiple grants (`Trend 855`, **and 184 verb-hits against 169 MIT families is this pass's measure**),
+   a text-mode read as a byte measurement (`178-D1`, **honoured: binary throughout**), a date string as
+   an identifier (`Trend 857`), `LICENSE` grepped in a README (`178-R4`), `COPYRIGHT` excluded rather
+   than sorted last (`Trend 856`/`Trend 864`, **honoured: the ordering contract is asserted at import**),
+   a gitignored path in a committed call path (`177-D1`), a bare project NAME across sibling
+   repositories (`173-R7`, **ninth: `ebu/bmx` and `bbc/bmx` carry checksum-identical 1,555 B grants, and
+   `ahujasid/blender-mcp` and `ahujasid/mcp-for-blender` 1,410 B**), a saturation match counted without
+   reading it in context (`176-R2`, **honoured, and closed in code for the circumvention census**), a
+   sub-1,500 B band as a screen for restrictive licences (`Pattern 513`, **nomination 1 now prices it as
+   a band for the MIT screen instead**), a globbed `LICENSE*` on a case-sensitive host (`170-R9`), a
+   `search/repositories` 422 as evidence (`168-R5`, **honoured: the EBU's `Awesome Broadcasting` list
+   stays a lead, not a row**), a NOMINATION's claim of novelty (`174-R1`), a URL in boilerplate read as a
+   PATH (`175-D1`), a rate carried across an unprinted population boundary (`175-P1`), a mandated SEARCH
+   as evidence of novelty (`175-R4`, **honoured: 100.0 % already-held, scored before publication**), a
+   `429` counted as a `404` (`175-D4`, **armed — and it FIRED on the must-miss CONTROL, a first**),
+   `NOASSERTION` as a claim the licence is unknown (`175-R3`), a licence-family table assumed complete or
+   STATIC (`175-D5`, **and `181-D2`/`181-D4` are two more of its instances**), a star count as a currency
+   signal (`168-R4`), `gh api repos/⟨slug⟩` as a channel (`174-R3`, **eleventh: no push date is claimed
+   for `ebu/bmx`**), a spelling list that assumes the extension names a FORMAT (`174-R5`), a rule applied
+   at ONE of two call sites (`173-R5`), `git blame` as a row CREATION date (`172-R1`, **honoured: dated
+   by section**), the KB's CENSUS as an oracle for its PROSE (`172-R3`, **seventeenth, and the FOURTH
+   consecutive pair in the catalogue's favour**), *"not placed"* without the PROBED denominator
+   (`172-D2`, **honoured on four regions, including the one that lost**), a published BYTE RANGE for
+   Apache-2.0 (`172-R4`), a refusal attributed to the METHOD when it belongs to the HOST (`171-R1`,
+   **46th, and `www.acma.gov.au` is this pass's instance**), a sweep's zero as a statement about the
+   class (`171-R3`), `"MAM"` as a probe (`171-R6`, **seventeenth**), `creative commons` as a pattern for
+   `CC0` (`170-R3`), the MIT byte formula as anything but a SCREEN (`148-R3`/`Pattern 517`,
+   🔴 **STRENGTHENED this pass from "a screen" to "not a test", 23.4 % as published**), `git ls-remote`
+   as proof of a current owner (`147-R3`, **honoured**), a project's documentation language as its
+   owner's region (`168-R7`, **honoured; `180-R5`'s substitute fires on 1 of this pass's 3 new rows**),
+   a control PRINTED rather than ASSERTED (`168-R1`, **honoured, and it caught `181-D1` and `181-D8`**),
+   a 403 read without its MESSAGE (`167-R1`, **honoured verbatim, twice**), a per-LINE grep for a grant
+   verb (`167-R5`, **honoured: flattened throughout**), a rule in prose and not in the call path
+   (`166-R2`), a Change License as the present licence (`166-R3`), a `000` from a network-blocked host
+   read as a 404 (`165-R14`, **honoured**), a `NOTICE` read as a grant (`165-R12`, **honoured**), a
+   survey figure without its INSTRUMENT (`165-R5`), a licence family decided by a MENTION (`165-R1`), a
+   gate reading a CACHED census (`165-R9`, 🟡 **the oracle is now PRICED at 1 accusation per 304 slugs —
+   nomination 4**), `NOASSERTION` as non-permissiveness (`164-R7`), `$(curl -s …)` as a byte measurement
+   (`164-R6`, **honoured**), secondary press's characterisation of a statute (`Trend 757`, **honoured:
+   every regional claim marked †**), and `gh api .../contents` as a retrieval channel (`157-R3`,
+   **thirtieth**).

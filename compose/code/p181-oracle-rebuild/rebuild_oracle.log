@@ -1,0 +1,8 @@
+spelling bound: 15 of 135 committed cells, ordering contract OK
+population bound: 304 slugs  (last10=125 mid=49 sampled-old=130 of 573)
+probe budget    : 304 x 15 = 4560 + trunk resolution
+trunks resolved : 300   unreachable/renamed: 4
+trunk names     : {'main': 204, 'master': 80, 'develop': 5, 'dev': 2, '20260402T142432_b6ee597050e3/enforcements': 1, 'release': 1, 'prod': 1, '3.0': 1}
+status distribution: {'200': 151, '404': 4349}
+slugs with >=1 grant cell: 148 of 300
+probe.json written

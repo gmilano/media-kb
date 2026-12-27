@@ -1,0 +1,217 @@
+{
+ "bodies_nomination_said": 721,
+ "bodies_on_disk": 752,
+ "catalogued_owner_count": 3397,
+ "catalogued_slugs_distinct": 4430,
+ "control_largest_body_bytes": 155036,
+ "control_must_hit_permission_opener": 292,
+ "control_must_miss_both_mit_markers": 454,
+ "control_smallest_body_bytes": 7,
+ "matcher_absent_ge_10pct": [
+  "AFFERO",
+  "All rights reserved",
+  "Apache License",
+  "Copyright (C) ",
+  "Copyright (c) ",
+  "GNU GENERAL PUBLIC LICENSE",
+  "LESSER",
+  "MIT License",
+  "NonCommercial",
+  "Permission is hereby granted",
+  "Redistribution and use",
+  "WITHOUT WARRANTY",
+  "copyright (c) [any case]",
+  "to deal in the Software without restriction",
+  "unencumbered"
+ ],
+ "matcher_absent_majority": [
+  "AFFERO",
+  "All rights reserved",
+  "Apache License",
+  "Copyright (C) ",
+  "GNU GENERAL PUBLIC LICENSE",
+  "LESSER",
+  "MIT License",
+  "NonCommercial",
+  "Permission is hereby granted",
+  "Redistribution and use",
+  "WITHOUT WARRANTY",
+  "to deal in the Software without restriction",
+  "unencumbered"
+ ],
+ "matcher_strings": {
+  "AFFERO": {
+   "absent": 736,
+   "absent_pct": 97.9,
+   "present": 16
+  },
+  "All rights reserved": {
+   "absent": 618,
+   "absent_pct": 82.2,
+   "present": 134
+  },
+  "Apache License": {
+   "absent": 483,
+   "absent_pct": 64.2,
+   "present": 269
+  },
+  "Copyright (C) ": {
+   "absent": 692,
+   "absent_pct": 92.0,
+   "present": 60
+  },
+  "Copyright (c) ": {
+   "absent": 363,
+   "absent_pct": 48.3,
+   "present": 389
+  },
+  "GNU GENERAL PUBLIC LICENSE": {
+   "absent": 730,
+   "absent_pct": 97.1,
+   "present": 22
+  },
+  "LESSER": {
+   "absent": 745,
+   "absent_pct": 99.1,
+   "present": 7
+  },
+  "MIT License": {
+   "absent": 561,
+   "absent_pct": 74.6,
+   "present": 191
+  },
+  "NonCommercial": {
+   "absent": 749,
+   "absent_pct": 99.6,
+   "present": 3
+  },
+  "Permission is hereby granted": {
+   "absent": 460,
+   "absent_pct": 61.2,
+   "present": 292
+  },
+  "Redistribution and use": {
+   "absent": 637,
+   "absent_pct": 84.7,
+   "present": 115
+  },
+  "WITHOUT WARRANTY": {
+   "absent": 413,
+   "absent_pct": 54.9,
+   "present": 339
+  },
+  "copyright (c) [any case]": {
+   "absent": 315,
+   "absent_pct": 41.9,
+   "present": 437
+  },
+  "to deal in the Software without restriction": {
+   "absent": 464,
+   "absent_pct": 61.7,
+   "present": 288
+  },
+  "unencumbered": {
+   "absent": 749,
+   "absent_pct": 99.6,
+   "present": 3
+  }
+ },
+ "newest_pass_section": 182,
+ "noise_field_in_rotation_json": 198,
+ "noise_max_in_files": 733,
+ "noise_next": 734,
+ "nomination1_said_rows": 5312,
+ "nomination1_said_slugs": 3344,
+ "org_axis_probe_list": {
+  "APAC": [
+   "abcnews-au",
+   "nhk",
+   "SBSdev",
+   "naver",
+   "rakuten"
+  ],
+  "EMEA": [
+   "bbc",
+   "guardian",
+   "ebu",
+   "francetv",
+   "zdf",
+   "yle"
+  ],
+  "LATAM": [
+   "globocom",
+   "estadao",
+   "lanacion",
+   "grupoabril",
+   "caracoltv",
+   "elpais"
+  ],
+  "North America": [
+   "nytimes",
+   "nprorg",
+   "cbcradiocanada",
+   "WarnerBros",
+   "pbs",
+   "voxmedia"
+  ]
+ },
+ "org_axis_total_orgs": 23,
+ "orgs_already_represented_in_catalogue": {
+  "APAC": {
+   "naver": [
+    "naver/anny",
+    "naver/dust3r",
+    "naver/mast3r",
+    "naver/multi-hmr"
+   ]
+  },
+  "EMEA": {
+   "bbc": [
+    "bbc/RadioVisDemo",
+    "bbc/audio-orchestrator",
+    "bbc/audiowaveform",
+    "bbc/bbplot",
+    "bbc/bmx",
+    "bbc/nmos-auth-server",
+    "bbc/nmos-web-router",
+    "bbc/node-radiodns"
+   ],
+   "ebu": [
+    "ebu/awesome-broadcasting",
+    "ebu/bear",
+    "ebu/bmx",
+    "ebu/content-manager",
+    "ebu/ear-production-suite",
+    "ebu/ebu-tt-live-toolkit",
+    "ebu/ebu_adm_renderer",
+    "ebu/ebucore"
+   ],
+   "guardian": [
+    "guardian/consent-management-platform",
+    "guardian/dotcom-rendering",
+    "guardian/frontend"
+   ]
+  },
+  "LATAM": {
+   "estadao": [
+    "estadao/basometro"
+   ],
+   "globocom": [
+    "globocom/GloboDNS",
+    "globocom/hlsclient",
+    "globocom/m3u8",
+    "globocom/megadraft",
+    "globocom/react-native-draftjs-render",
+    "globocom/share-bar"
+   ]
+  },
+  "North America": {}
+ },
+ "pattern_headings": 586,
+ "pattern_max": 540,
+ "slugs_with_url_and_licence_token": 3736,
+ "table_rows_total": 22669,
+ "table_rows_with_url_and_licence_token": 8142,
+ "trend_headings": 258,
+ "trend_max": 886
+}

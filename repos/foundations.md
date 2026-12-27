@@ -16070,3 +16070,96 @@ edition of the template the project copied.**
 > declaring `"license": "proprietary"` — already published here as a licence trap) and
 > **Phraseanet**. **Lychee is MIT and is a photo manager, not a MAM.** The gap is real and it is now
 > ten passes old.
+
+## Pass 177 (2026-12-27) — the UNREPRODUCIBLE-DENOMINATOR plane: 🥇🥇🥇 **the licence-spelling list is a CROSS PRODUCT, pass 176 enumerated 31 of its 81 cells by hand, and the one it needed most was published in THIS FILE thirty-three passes earlier**
+
+> **As-of: 2026-12-27.** Licence by file, existence by `git ls-remote`, bytes by `stat` on the
+> fetched object — never `$(curl -s …)` (`164-R6`). The agent proxy prints
+> `HTTP/1.1 200 Connection Established` **before** the origin's status line, so every code below
+> comes from `-w '%{http_code}'` and never from `-I`'s first line.
+
+### `177-R2` — the finding
+
+Pass 176 re-fingerprinted the **780** oracle-absent slugs across **31 licence-file spellings** and
+published **597 with no grant file at any of them**. The list was built deliberately and for a good
+reason — `174-R5` and `170-R9` both say *a short list MANUFACTURES absences*, and stage B exists
+precisely to spend probes where a false absence would otherwise be published.
+
+**The list is still a hand-enumeration of a cross product.** Over the plausible space of
+**stem × case × extension** — `LICENSE / LICENCE / License / Licence / license / licence / COPYING`
+× `"" / .md / .txt / .html / .rst / .adoc / .markdown / .MD` — there are **81** cells. Pass 176
+swept **31 of 81 (38.3 %)**. **36 of the 50 unswept cells have BOTH their stem and their extension
+already in the list, just never in combination.** `LICENCE` is swept. `.txt` is swept.
+**`LICENCE.txt` is not.**
+
+Re-probed: the **593** no-file slugs with a resolved trunk × **8 unswept spellings** = **4,744
+object probes**, trunks reused from the committed fingerprint so no `ls-remote` was re-spent.
+**Result: 404 × 4,735, 200 × 9, zero `429`s** (so `175-D4`'s serial re-probe was armed and never
+needed).
+
+| repo | spelling | bytes | what it actually grants |
+|---|---|---|---|
+| [Zulko/moviepy](https://github.com/Zulko/moviepy) | **`LICENCE.txt`** | 1,071 | **MIT** by grant verb — **15,181★**, the most widely taught programmatic-editing library in this KB |
+| [ebu/ebu-tt-live-toolkit](https://github.com/ebu/ebu-tt-live-toolkit) | **`LICENCE.txt`** | 1,473 | **BSD-3-Clause**, *"Copyright (c) 2016, EBU"* |
+| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **`LICENCE.txt`** | 15,170 | **GPL-2.0** |
+| [collectiveaccess/providence](https://github.com/collectiveaccess/providence) | **`License.txt`** | 35,146 | **GPL-3.0** |
+| [xLightsSequencer/xLights](https://github.com/xLightsSequencer/xLights) | **`License.txt`** | 35,143 | **GPL-3.0** |
+| [garglk/garglk](https://github.com/garglk/garglk) | **`License.txt`** | 2,894 | **aggregate** — states the package combines components under several licences |
+| [tsukumijima/jikkyo-api](https://github.com/tsukumijima/jikkyo-api) | **`License.txt`** | 1,079 | **MIT** by grant verb |
+| [nationalarchives/ctd-data-redact-by-date](https://github.com/nationalarchives/ctd-data-redact-by-date) | **`licence.md`** | 1,082 | **MIT** by grant verb |
+| [bavc/qctools](https://github.com/bavc/qctools) | **`License.html`** | 11,258 | **GPL-3.0 + BSD subpart**, delivered as XHTML |
+
+**9 grants recovered. The published 597 is at most 588.**
+
+🥇🥇🥇 **And the spelling was not unknown to this KB — it was published in this file.**
+`repos/foundations.md:13823` reads:
+
+> | [Zulko/moviepy](https://github.com/Zulko/moviepy) | **`LICENCE.txt` — the BRITISH spelling** | 1,071 B, **MIT** by grant verb |
+
+…and `143-R2`, four lines below it, states the lesson in general form: ***"15.5 % was not a
+measurement of the industry, it was partly a measurement of the probe. A 15,423★ repository with a
+perfectly ordinary MIT licence sat in a 'no licence file' bucket for a whole pass because the probe
+spelled the word in American English."*** **That was pass 143. Pass 176 is 33 passes later, was
+built to honour exactly that rule, and omits exactly that spelling.** The byte count this pass
+re-read — **1,071 B** — is byte-identical to the one pass 143 published. **The KB did not lose the
+fact. It lost it from the instrument**, which is `166-R2` ("a rule in prose and not in the call
+path") operating on a rule the KB had already paid for twice.
+
+> **Remedy, in code rather than in prose.** `compose/code/p177-unreproducible-denominator/verify_new.py`
+> sweeps the **cross product generated**, not a list typed out: `STEMS × EXTS` plus the five
+> genuinely irregular names (`LICENSE-MIT`, `LICENSE-APACHE`, `LICENSE-CODE`, `COPYING.LESSER`,
+> `LICENSE.APACHE2`). **85 spellings, and the next extension costs one line, not ten.**
+
+### The correction this forces, and it reverses the direction of accusation for the first time
+
+**`repos/foundations.md:11623` publishes:**
+
+> | https://github.com/tsukumijima/jikkyo-api | 🔴 **API SAYS `MIT`, BYTES SAY NOTHING** — 0 of 12 licence-file probes hit | 23★ / 0f | 2026-12-04 | Unofficial API over ニコニコ実況 archive |
+
+🔴 **The bytes say MIT.** `License.txt`, **1,079 B**, `The MIT License (MIT)`,
+`Copyright (c) 2020-2022 tsukumi`, grant verb present, and **exact on the byte formula**. **The
+badge was right and this KB's red flag was wrong** — and the flag was raised by a 12-spelling probe,
+four short of the 31 that were themselves 50 short of 81. ⚠️ **Every previous instrument break in
+this KB has ended with "and the KB is right wherever it accuses" (twenty consecutive passes). This
+is the first upheld accusation AGAINST a published cell, and it is this pass's own
+`177-P6` falsifier firing.** `177-P6` is therefore scored **REFUTED**, in the clause that mattered.
+
+### `172-R4` breaks again, in the direction pass 176 predicted and on a row this KB already holds
+
+This file publishes the Apache-2.0 band as **11,298–11,925 B** (`repos/foundations.md:15326`,
+`:15754`). Read this pass:
+
+| repo | `LICENSE` bytes | against the published band |
+|---|---|---|
+| ChatCut-Inc/agent-plugin | **11,358** | inside — the band's own mode |
+| nodemode-dev/formcut | **11,346** | inside |
+| wiltodelta/ComfyUI-remove-ai-watermarks | **11,946** | 🔴 **21 B OVER the ceiling** |
+| doofzoff/pagedMark | **11,946** | 🔴 **21 B OVER the ceiling, byte-identical to the row above** |
+
+🥇 **And the ceiling was already contradicted by this KB's own catalogue when it was published.**
+`agents/top.md:12522` has carried **`wiltodelta/remove-ai-watermarks` … Apache-2.0 … 11,946 B**
+since pass 142, and `agents/top.md:14743` re-read it at 11,946 B last pass. **The band and the row
+have disagreed by 21 B inside the same repository for 35 passes, and nothing noticed, because a band
+is published as a header sentence and a row is published as data.** Same lesson as `177-R2`, same
+pass, different artefact: **a fact in prose does not constrain an instrument, and a fact in a header
+does not constrain a row.**

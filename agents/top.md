@@ -14840,3 +14840,81 @@ rule read `NOASSERTION` as meaning **"no"**. Measured over a named population of
 (`agents/trending.md`), it means "no" **twice**, a **permissive grant nine times**, and a
 **source-available licence three times**. **`NOASSERTION` is a statement about GitHub's SPDX matcher,
 and in this catalogue its commonest cause is a permissive grant in a non-canonical wrapper.**
+
+## Pass 177 (2026-12-27) — the UNREPRODUCIBLE-DENOMINATOR plane: **thirteen agents verified by file, the MIT byte formula hits 10 of 10 under a form this KB published at pass 130 and then stopped using, and a 2,024★ editor ships a bespoke source-available licence under a `NOASSERTION` cell**
+
+> **As-of for every row in this section: 2026-12-27.** Existence by `git ls-remote --symref`
+> (`147-R3` — reachability, never ownership). Stars and last-push from `search/repositories`
+> (`174-R2` — authoritative on nothing, so both are point-in-time). **Licence by reading the file**,
+> over **85 spellings** rather than pass 176's hand-listed 31 — see `177-R2` in
+> `repos/foundations.md`, which is why the number changed. Novelty of every slug checked against all
+> eight content files **before** it was written (`174-R1`).
+
+### Thirteen rows, each read at the file
+
+| Agent / tool | Repo | Licence — **file read** | ★ | Last push | What it does |
+|---|---|---|---|---|---|
+| ChatCut agent plugin | [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | **Apache-2.0** — `LICENSE` **11,358 B** (canonical, mode of this KB's band) | 1,228 | 2026-12-25 | Agent plugin for ChatCut's transcript-driven editing workflow — the NLE-adjacent agent layer |
+| remotion-superpowers | [DojoCodingLabs/remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) | **MIT** — `LICENSE` **1,073 B**, grant verb read | 229 | 2026-12-26 | Agent skills over **Remotion** (React-rendered video) — programmatic video as a component tree |
+| perso dubbing plugin | [perso-ai/perso-dubbing-plugin](https://github.com/perso-ai/perso-dubbing-plugin) | **MIT** — `LICENSE` **1,070 B** | 41 | 2026-12-17 | Dubbing plugin from a commercial synthetic-media vendor, published permissively |
+| formcut | [nodemode-dev/formcut](https://github.com/nodemode-dev/formcut) | **Apache-2.0** — `LICENSE` **11,346 B** | 23 | 2026-12-24 | Form-driven cut assembly — template-to-edit automation |
+| editorvideo-ai | [metiutek/editorvideo-ai](https://github.com/metiutek/editorvideo-ai) | **MIT** — `LICENSE` **1,063 B** | 51 | 2026-12-23 | Agentic video editor; small, current, permissive end to end |
+| jatraa | [Phantom-Con-Artist/jatraa](https://github.com/Phantom-Con-Artist/jatraa) | **MIT** — `LICENSE` **1,074 B** | 29 | 2026-12-25 | Timeline-agent experiment; included for the licence read, not the star count |
+| agent-audio | [AIEGOBOT/agent-audio](https://github.com/AIEGOBOT/agent-audio) | **MIT** — `LICENSE` **1,081 B** | 56 | 2026-12-20 | Audio-generation agent wrapper |
+| guaardvark | [guaardvark/guaardvark](https://github.com/guaardvark/guaardvark) | **MIT** — `LICENSE` **1,106 B** | 430 | 2026-12-26 | Music/audio agent tooling. **The copyright line is a date RANGE plus a URL (53 B)** — the case that breaks the published byte form; see below |
+| OpenVoiceUI | [MCERQUA/OpenVoiceUI](https://github.com/MCERQUA/OpenVoiceUI) | **MIT** — `LICENSE` **1,081 B** | 90 | 2026-12-26 | Voice-interface front end over open TTS/ASR |
+| ComfyUI remove-ai-watermarks | [wiltodelta/ComfyUI-remove-ai-watermarks](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks) | **Apache-2.0** — `LICENSE` **11,946 B** | 39 | 2026-12-24 | **ComfyUI node** form of the provenance-stripping tool. ⚠️ **Not the same repository** as the catalogued `wiltodelta/remove-ai-watermarks` (`agents/top.md:12522`) — `173-R7`, honoured by keying on the full slug |
+| pagedMark | [doofzoff/pagedMark](https://github.com/doofzoff/pagedMark) | **Apache-2.0** — `LICENSE` **11,946 B** | 30 | 2026-08-19 | Page/document watermarking — the only *additive* marker in this batch |
+| ai-watermarks-reality-check | [Neeeophytee/ai-watermarks-reality-check](https://github.com/Neeeophytee/ai-watermarks-reality-check) | **AGPL-3.0** — `LICENSE` **34,523 B** | 18 | 2026-08-14 | Measures whether AI watermarks actually survive. **AGPL — deploy unmodified, integrate over a process boundary** |
+| BaoCut | [JimLiu/baocut](https://github.com/JimLiu/baocut) | 🔴 **NOT open source** — `LICENSE` **9,572 B**, *"BaoCut Community License, Version 1.0 — October 7, 2026"*, **no permissive grant verb at 85 spellings**; badge is `NOASSERTION` | **2,024** | 2026-12-26 | Video-editing agent. **Source-available**: commercial *content creation* and internal use permitted, **a separate written licence required to commercialise BaoCut or its code** |
+
+🥇🥇 **`JimLiu/baocut` is the expensive row, and it is the one a roundup would have waved through.**
+2,024★, pushed the day before this pass, a `LICENSE` file at the canonical path, and a badge of
+`NOASSERTION`. **Pass 176 measured that a bare `NOASSERTION` means a permissive grant nine times in
+twenty-six and a source-available licence three times. This is a fourth, and it is a licence written
+in October 2026 that did not exist when that population was fixed.** The file's own second sentence
+is *"This is a source-available license"* — the only reader that learns this is one that opens it.
+**For a studio: content made with BaoCut is fine; shipping BaoCut inside a client platform is not,
+without a signed agreement.**
+
+### The MIT byte formula: 10 of 10 exact, under the form this KB published 47 passes ago and then stopped using
+
+`148-R3` has been carried for 28 passes as **`MIT = 1,057 B + len(holder)`**. That is a *truncation*.
+**Pass 130 closed MIT at 11/11 on the full form** — `agents/trending.md:2684` —
+`1,057 + bytelen(holder) + 10·[old title] − 1·[no trailing newline]`, where *old title* is
+`The MIT License (MIT)` against the modern `MIT License`.
+
+Measured on the **ten** MIT files this pass read (seven above, three rescued in
+`repos/foundations.md`), with the holder taken as **everything after `Copyright (c) `** so the
+year-field width is inside the measurement rather than assumed:
+
+> **`licence_bytes = 1,052 + bytelen(copyright-remainder) + 10·[old title] − 1·[no trailing newline]`**
+> **10 of 10 EXACT.**
+
+| repo | actual | copyright remainder | old title | no trailing NL | predicted |
+|---|---|---|---|---|---|
+| metiutek/editorvideo-ai | 1,063 | `2026 metiu1` | — | — | **1,063** |
+| perso-ai/perso-dubbing-plugin | 1,070 | `2026 Perso Dubbing` | — | — | **1,070** |
+| Zulko/moviepy | 1,071 | `2015 Zulko` | ✅ | ✅ | **1,071** |
+| DojoCodingLabs/remotion-superpowers | 1,073 | `2026 Dojo Coding Labs` | — | — | **1,073** |
+| Phantom-Con-Artist/jatraa | 1,074 | `2026 Subhradeep Sarkar` | — | — | **1,074** |
+| tsukumijima/jikkyo-api | 1,079 | `2020-2022 tsukumi` | ✅ | — | **1,079** |
+| AIEGOBOT/agent-audio | 1,081 | `2026 Agent Audio contributors` | — | — | **1,081** |
+| MCERQUA/OpenVoiceUI | 1,081 | `2025 OpenVoiceUI Contributors` | — | — | **1,081** |
+| nationalarchives/ctd-data-redact-by-date | 1,082 | `2022 The National Archives, UK` | — | — | **1,082** |
+| guaardvark/guaardvark | 1,106 | `2025-2026 Dean Albenze (https://github.com/guaardvark)` | — | — | **1,106** |
+
+🥇🥇🥇 **`177-R3` — THE FORMULA WAS NEVER WEAKENED; THE SCORER WAS.** `repos/foundations.md:13841`
+records `Zulko/moviepy` as **"9 B off"** and downgrades the formula to **"2 of 4"** on that basis.
+Under pass 130's own published form moviepy is **0 B off**: `1,057 + 5 + 10 − 1 = 1,071`, exact.
+**Pass 143 scored a formula against a truncated copy of itself, published the loss of confidence,
+and the truncated copy is what the KB has carried ever since.** The two dropped terms are the
+title-line variant and the terminator byte — both named in the sentence pass 130 wrote.
+
+⚠️ **And the published `1,057 +` form hides a third term.** `1,057` silently assumes a copyright year
+of exactly **four digits plus one space**. `tsukumijima/jikkyo-api` carries `2020-2022` and
+`guaardvark` carries `2025-2026` **plus a URL** — under `1,057 + len(name)` those read as **+5 B** and
+**+28 B** anomalies, which is precisely the shape this KB has elsewhere treated as a modified
+template. **It is still a SCREEN, not an identity test (`148-R3`), and it still says nothing about a
+second grant below a horizontal rule (`173-R1`) — but it is an exact screen, and it has been scored
+as a lossy one for 34 passes.**

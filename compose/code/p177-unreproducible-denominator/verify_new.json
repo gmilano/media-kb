@@ -1,0 +1,195 @@
+[
+ {
+  "slug": "ChatCut-Inc/agent-plugin",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 11358,
+    "title": "Apache License",
+    "grant_verb": [
+     "Apache-2.0"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "DojoCodingLabs/remotion-superpowers",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1073,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "perso-ai/perso-dubbing-plugin",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1070,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nodemode-dev/formcut",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 11346,
+    "title": "Apache License",
+    "grant_verb": [
+     "Apache-2.0"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "metiutek/editorvideo-ai",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1063,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "Phantom-Con-Artist/jatraa",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1074,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "AIEGOBOT/agent-audio",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1081,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "guaardvark/guaardvark",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1106,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "MCERQUA/OpenVoiceUI",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 1081,
+    "title": "MIT License",
+    "grant_verb": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "wiltodelta/ComfyUI-remove-ai-watermarks",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 11946,
+    "title": "Apache License",
+    "grant_verb": [
+     "Apache-2.0"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "doofzoff/pagedMark",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 11946,
+    "title": "Apache License",
+    "grant_verb": [
+     "Apache-2.0"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "Neeeophytee/ai-watermarks-reality-check",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 34523,
+    "title": "GNU AFFERO GENERAL PUBLIC LICENSE",
+    "grant_verb": [
+     "GPL/AGPL/LGPL"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "JimLiu/baocut",
+  "trunk": "main",
+  "trunk_how": "resolved",
+  "hits": [
+   {
+    "path": "LICENSE",
+    "bytes": 9572,
+    "title": "BaoCut Community License",
+    "grant_verb": []
+   }
+  ]
+ }
+]

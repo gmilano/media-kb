@@ -13,3 +13,9 @@ compose/code/p176-uncovered-row/bodies/
 compose/code/p176-uncovered-row/bodies_n3/
 compose/code/p176-uncovered-row/bodies_n4/
 compose/code/p176-uncovered-row/bodies_reprobe/
+
+# pass 177: fetched licence bodies are re-fetchable by crossprobe.py / verify_new.py.
+# 177-D1: the JSON summaries beside each script ARE committed, and every published number comes
+# from those, never from these directories.
+compose/code/p177-unreproducible-denominator/bodies_cross/
+compose/code/p177-unreproducible-denominator/bodies_new/

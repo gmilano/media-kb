@@ -9039,3 +9039,50 @@ pointer** — and in this session, every pointer that leaves GitHub is unreachab
 > platforms.** MediaCMS is reported as GPL-2.0, GPL-3.0 **and** AGPL-3.0 by three sources in one result
 > set (a conflict in the SOURCES, not the file); ResourceSpace, Pimcore, Nuxeo and Phraseanet are all
 > already catalogued here with their real licences read.
+
+## Pass 177 (2026-12-27) — the UNREPRODUCIBLE-DENOMINATOR plane: **a bespoke source-available licence written in October 2026 arrives at 2,024★ under a `NOASSERTION` badge, and the platform layer's newest licence risk is now younger than the population that measured it**
+
+> **As-of: 2026-12-27.** Licence read at the file over 85 generated spellings (`177-R2`).
+
+### The row
+
+| Platform | Licence — **file read** | Repo | ★ | Last push | What it is | What a studio may and may not do |
+|---|---|---|---|---|---|---|
+| **BaoCut** | 🔴 **source-available, NOT open source** — `LICENSE` **9,572 B**, *"BaoCut Community License, Version 1.0 — October 7, 2026"*; **no permissive grant verb at 85 spellings**; GitHub badge: `NOASSERTION` | [JimLiu/baocut](https://github.com/JimLiu/baocut) | **2,024** | 2026-12-26 | Agentic video editor — the fastest-growing editor-shaped project in this pass's probes | ✅ **Make client content with it**, including commercially; ✅ internal business use and modification. 🔴 **Do NOT ship it, or its code, inside a client platform, library or service** without a separate written licence from the licensor |
+
+The licence's own text does the classification, and it does it in its second sentence:
+
+> *"This is a source-available license. It permits commercial content creation and internal business
+> use, but requires a separate written license to commercialize BaoCut itself or its code. The
+> English text in this file is authoritative; summaries and translations do not change its terms."*
+
+🥇🥇 **The boundary it draws is the one this layer keeps getting wrong, and it draws it explicitly.**
+Section 1 separates **"Content"** — *"videos, audio, images, captions, documents, editable media
+projects, and code that represents or renders those creative outputs"* — from the Software, and then
+closes the obvious hole in the same breath: *"Copies of the Software or its implementation code used
+to build a software product, library, platform, or service are **not Content** merely because they
+were exported or generated using BaoCut."* **A studio engagement that outputs deliverables is
+inside the grant. A studio engagement that outputs a platform is outside it.** That is a cleaner
+statement of the line than most of the copyleft rows in this file manage, and it is still a
+commercial boundary rather than an open grant.
+
+### Why this row costs more than its licence family suggests
+
+Pass 176 fixed a population of **26 bare `NOASSERTION` cells** and measured what the token means:
+**9 permissive grants, 2 explicit refusals, 3 source-available licences**. **This licence did not
+exist when that population was fixed** — it is dated **2026-10-07**, and the repository was pushed
+**the day before this pass ran**. 🔴 **`175-D5` generalised: a licence-family table is not merely
+assumed complete, it is assumed STATIC, and the platform layer is where new bespoke licences are
+actually being authored.** A rate measured over a fixed population ages at the rate the population
+is re-fixed, which in this KB is **once**.
+
+> **Platform-layer gap, with its denominator** (`172-D2`): still **no permissively-licensed turnkey
+> M&E platform comparable to Odoo** — an **ELEVENTH** consecutive pass. Probed this pass through the
+> repository index rather than the web, which is a different instrument and the same answer:
+> `search/repositories` for *`media asset management self-hosted pushed:>2026-11-01 stars:>=20`* →
+> **`total_count: 0`**, and *`broadcast playout automation stars:>=20`* → **`total_count: 4`, of
+> which 0 permissive** (`jaskie/PlayoutAutomation` **GPL-2.0** 225★ 2026-12-05;
+> `nebulabroadcast/firefly` **GPL-3.0** 28★ 2026-12-02; and two unmaintained since 2022). ⚠️ `"MAM"`
+> remains unusable as a probe (`171-R6`, **thirteenth pass**) — the query above spells it out.
+> **The gap is real, it is eleven passes old, and the playout corner of it is copyleft rather than
+> empty**, which is a different procurement problem from an absence.

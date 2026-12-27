@@ -24915,3 +24915,131 @@ discharges the duty, and gave the EMEA one a **date**.
    `reutersinstitute.politics.ox.ac.uk` — is **`connect_rejected`, HTTP 403** by the session's own
    network settings, while `pypi.org` and `api.github.com` answer. **The allowlist is shaped for a
    build, not for research**, and everything above is `†` secondary.
+
+## Pattern 516 — Generate the licence-spelling space; never type it out
+
+**Problem it prevents.** Pass 176 swept **31** licence-file spellings and published **597**
+repositories as having no grant file. Nine of them had one, including `Zulko/moviepy` (15,181★,
+MIT). The 31 are a hand-enumeration of an **81-cell cross product** — `stem × case × extension` —
+and **36 of the 50 missing cells had both their stem and their extension already in the list.**
+
+**Recipe.** In the sweep itself, not in a comment:
+
+```python
+STEMS = ["LICENSE", "LICENCE", "License", "Licence", "license", "licence",
+         "COPYING", "COPYRIGHT", "UNLICENSE", "MIT-LICENSE"]
+EXTS  = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]
+IRREGULAR = ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-CODE",
+             "COPYING.LESSER", "LICENSE.APACHE2"]      # genuinely not in the product
+SPELL = [s + e for s in STEMS for e in EXTS] + IRREGULAR        # 85
+```
+
+**Wire it:** `compose/code/p177-unreproducible-denominator/verify_new.py` is the reference call site.
+Adding an extension costs **one list element and nothing else**; adding it to a typed list of 31
+costs ten edits and is the step that was skipped.
+
+**Order matters, and `176-D2` is unfixed.** `COPYRIGHT` is an **attribution** file, not a grant file
+(`165-R12`). It must sort **after** every `COPYING*` and `LICEN[CS]E*` spelling, or it wins on
+projects whose grant is named something else — which is the single accusation `make accuse` still
+raises (`jgm/pandoc`: cell GPL-2.0 from `COPYING.md`, file read as MIT from `COPYRIGHT`).
+
+**Controls (`168-R1`), printed not asserted.** Probe one repository whose grant you have already
+read at a known spelling (expect a hit at that spelling), and one invented slug (expect
+`ls-remote-REFUSED`). Without both, a malformed URL template and a repository with no licence look
+identical.
+
+---
+
+## Pattern 517 — Score the MIT byte screen with the whole formula, or do not score it
+
+**Problem it prevents.** `148-R3` is carried across this fleet as **`MIT = 1,057 B + len(holder)`**.
+That is a **truncation** of the form pass 130 closed at 11/11, and scoring against the truncation
+makes canonical templates look modified. Pass 143 recorded `Zulko/moviepy` as *"9 B off"* and
+downgraded the screen to *"2 of 4"*; under the full form moviepy is **exact**, and the downgrade has
+been carried for 34 passes.
+
+**Recipe.** Measure the holder as **everything after `Copyright (c) `**, so the year field is inside
+the measurement rather than assumed:
+
+```python
+import re
+OLD = "The MIT License (MIT)"            # vs the modern "MIT License": exactly 10 bytes
+def mit_predict(blob: bytes) -> int | None:
+    txt   = blob.decode("utf-8", "replace")
+    first = next((l for l in txt.splitlines() if l.strip()), "")
+    m     = re.search(r"Copyright \(c\) (.+)", txt)
+    if not m:
+        return None                       # unscoreable -- say so, never round it in
+    rest  = m.group(1).strip()
+    return (1052
+            + len(rest.encode())
+            + 10 * (first.strip() == OLD)
+            - 1  * (not blob.endswith(b"\n")))
+```
+
+**Measured 10 of 10 exact** over 1,063–1,106 B this pass, including two rows the truncated form
+scores as anomalies: a **date range** (`2020-2022 tsukumi`, +5 B) and a **range plus a URL**
+(`2025-2026 Dean Albenze (https://github.com/guaardvark)`, +28 B).
+
+🔴 **What it is still not.** A **screen**, never an identity test (`148-R3`): it says *"an unmodified
+GitHub MIT template with a holder of that byte length"*. It says **nothing** about a second grant
+below a horizontal rule (`173-R1`), nothing about a per-path scope (`174-R4`), and it must never be
+used to *withdraw* a licence claim — only to flag one for reading.
+
+---
+
+## Pattern 518 — Rebuild a nomination's population before spending a pass against its bar
+
+**Problem it prevents.** A bar is falsifiable only if the population it is set over can be rebuilt
+from committed artefacts. Of the three populations pass 176 set bars against — **780** absent slugs,
+**92** title-bare oracle rows, **178** citations of a date — **780 reproduces exactly, 92 re-derives
+as 287, and 178 counts 176.** Both unreproducible numbers were used to *price work for the next
+pass*. The work was commissioned; it could not have been scored.
+
+**Recipe.** Before executing a nomination, in this order:
+
+1. **Re-derive the number from committed inputs.** If the derivation is not stated, write it and
+   publish it. `compose/code/p177-unreproducible-denominator/silence.py` and `date_audit.py` are the
+   reference shape: population first, bar second, result third.
+2. **If the re-derivation disagrees, publish BOTH figures and name the file each came from.** Do not
+   silently adopt either. The disagreement is the finding — `177-R1`.
+3. **Check the input actually exists in a fresh clone.** `git clone` into a clean directory and run
+   the target. `make accuse` read a path under `.gitignore` while the identical artefact sat two
+   directories away in `json/` — pass 176's own headline figure came from a target that cannot run
+   for anyone who clones the repository (`177-D1`, and `167-R11` before it).
+4. **A gitignored input is a BUILD artefact.** If a number is published from it, the summary it was
+   derived from must be committed, and the call path must point at the committed copy.
+
+**Falsifier for the pattern itself:** a pass in which all stated populations re-derive exactly. That
+has not yet happened; `780` is the only one that has.
+
+---
+
+## Pattern 519 — The source-available clause that separates Content from Software
+
+**Problem it answers.** A studio needs to know one thing about a non-OSI licence: *can we deliver
+this engagement, and can we ship the thing we built?* `JimLiu/baocut`'s **BaoCut Community License
+v1.0 (2026-10-07, 9,572 B, badge `NOASSERTION`, 2,024★)** draws that line explicitly, and is the
+clearest exemplar this KB holds.
+
+**The test, applied to any licence of this family:**
+
+| question | where to read it | BaoCut's answer |
+|---|---|---|
+| Is commercial **output** permitted? | the "Content" definition | ✅ *"videos, audio, images, captions, documents, editable media projects"* |
+| Is **internal use and modification** permitted? | the "Internal use" definition | ✅ yes |
+| Is **redistribution of the software** permitted? | the commercialisation clause | 🔴 **no** — *"requires a separate written license to commercialize BaoCut itself or its code"* |
+| Does exporting through the tool launder the code? | the anti-laundering sentence | 🔴 **no** — *"Copies of the Software … used to build a software product, library, platform, or service are **not Content** merely because they were exported or generated using BaoCut"* |
+| Which language governs? | the authority clause | the **English** text; *"summaries and translations do not change its terms"* |
+
+**Wiring for an engagement.** Put the tool **behind a process boundary you do not ship**: render
+farm or internal service, outputs delivered as media assets, **no library linkage and no vendoring
+into the client deliverable**. Compose it with the permissive layer for everything that *does* ship —
+`AcademySoftwareFoundation/OpenTimelineIO` (Apache-2.0) for the editorial handoff,
+`Zulko/moviepy` (**MIT**, `LICENCE.txt`, 1,071 B) for programmatic assembly,
+`contentauth/c2pa-rs` (dual MIT/Apache-2.0) for provenance on the way out.
+
+🔴 **And check the date on your own licence-family table before relying on it.** This licence was
+authored **2026-10-07**, *after* the population that measured what `NOASSERTION` means was fixed
+(`175-D5`). **The platform layer is where new bespoke licences get written, so a family rate there
+ages faster than anywhere else in this KB.**

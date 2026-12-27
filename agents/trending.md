@@ -4,6 +4,84 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 177) — 🥇🥇🥇 **the MIT byte formula was never weakened — the SCORER was, 34 passes ago, and it has been carried as "2 of 4" ever since; under the form this KB published at pass 130 it is 10 of 10 exact**
+
+Thirteen agents verified by reading the licence file this pass (rows in `agents/top.md`). Ten of
+them are MIT, and they were scored against `148-R3`, the constant this KB has published for 28
+passes as **`MIT = 1,057 B + len(holder)`**.
+
+**That string is a truncation of a formula this KB already owned.** `agents/trending.md:2684`
+records the full form, closed at **11/11** at pass 130:
+
+> `1,057 + bytelen(holder) + 10·[old title] − 1·[no trailing newline]`
+
+…where *old title* is `The MIT License (MIT)` against the modern `MIT License` — a 10-byte
+difference — and the terminator term is the missing final newline.
+
+Measured with the holder taken as **everything after `Copyright (c) `**, so the year field is inside
+the measurement instead of assumed:
+
+> **`licence_bytes = 1,052 + bytelen(copyright-remainder) + 10·[old title] − 1·[no trailing newline]`**
+> — **10 of 10 EXACT**, across 1,063–1,106 B.
+
+🔴 **`repos/foundations.md:13841` says `Zulko/moviepy` is "9 B off" and downgrades the formula to
+"2 of 4" on that basis. Under pass 130's own published form it is 0 B off:**
+`1,057 + len("Zulko")=5 + 10 − 1 = 1,071`, and 1,071 B is what both pass 143 and this pass read.
+**Pass 143 scored a formula against a truncated copy of itself, published the resulting loss of
+confidence, and the truncated copy is what the KB has carried for 34 passes.**
+
+⚠️ **The published `1,057 +` form also hides a third term: it assumes a copyright year of exactly
+four digits plus one space.** Two rows this pass break it on that alone —
+`tsukumijima/jikkyo-api` (`2020-2022 tsukumi`, **+5 B**) and `guaardvark/guaardvark`
+(`2025-2026 Dean Albenze (https://github.com/guaardvark)`, **+28 B**). Under `1,057 + len(name)`
+those read as modified templates. They are canonical templates with a wider date field.
+**It remains a SCREEN and not an identity test (`148-R3`), and it still cannot see a second grant
+below a horizontal rule (`173-R1`) — but it is an exact screen, and the KB has been pricing it as a
+lossy one.**
+
+### 🔴 The expensive row, and a roundup would have waved it through
+
+| repo | ★ | badge | the file |
+|---|---|---|---|
+| [JimLiu/baocut](https://github.com/JimLiu/baocut) | **2,024**, pushed 2026-12-26 | `NOASSERTION` | `LICENSE` **9,572 B** — *"BaoCut Community License, Version 1.0 — October 7, 2026"*, **no permissive grant verb at 85 spellings** |
+
+Its own second sentence: *"This is a source-available license. It permits commercial content
+creation and internal business use, but requires a separate written license to commercialize BaoCut
+itself or its code."* **Make client content with it: yes. Ship it inside a client platform: not
+without a signed agreement.**
+
+🥇🥇 **This licence is YOUNGER than the population that measured its class.** Pass 176 fixed 26 bare
+`NOASSERTION` cells and found 9 permissive grants, 2 refusals and 3 source-available licences. This
+licence is dated **2026-10-07** — after that population was fixed. 🔴 **`175-D5`, generalised: a
+licence-family table is not only assumed complete, it is assumed STATIC. A rate ages at the rate its
+population is re-fixed, and in this KB that has happened once.**
+
+### Nomination 1, paid — and the advisor counts deliberate restatement as collision
+
+The `176-D1`-fixed advisor was re-run over the nomination sections of **30 passes (147–176)**, with
+the `176-R2` trap closed **in code**: a nomination section lives inside `intel/trends.md`, so every
+hit inside the section under test is dropped, and each surviving hit in that file is classified
+**PRIOR** (an earlier pass section) or **LATER**.
+
+**Result: 18 of 30 nomination sections carry ≥ 1 four-content-word phrase the catalogue already
+held** — against a sealed bar of 5. `177-P1` clause 1 **CONFIRMED at 3.6× the bar**.
+
+⚠️ **And the mandatory hand-read (`176-R2`) says the number overstates the thing it is measuring.**
+The three phrases driving most of the 18 are:
+
+| phrase | passes it flags | what it actually is |
+|---|---|---|
+| *"bare statute section number"* | 173, 174, 175, 176 | `intel/trends.md:24137` — **the cumulative unusable-token list**, which is carried forward on purpose, every pass, by design |
+| *"statutory period rule tested"* | 159, 160, 161 | `intel/trends.md:20064` — **the same list**, three passes earlier |
+| *"looks exactly like coverage"* | 156, 157, 158 | `intel/trends.md:15035` — a **standing section heading**, *"Gaps — stated, because an unstated gap looks exactly like coverage"* |
+
+🥇 **`174-R1` is about a nomination restating prior art it did not KNOW about. The advisor cannot
+tell that from a nomination restating prior art ON PURPOSE — and this KB's token list exists to be
+restated.** So: **18 of 30 automatically, and the dominant causes are deliberate.** That is
+`176-R2` one level up — **a corpus that records its own methodology will score its methodology as
+prior art** — and it is the second consecutive pass in which this advisor's output has had to be
+corrected by reading it.
+
 ## 2026-12-27 (pass 176) — 🥇🥇🥇 **the bare `NOASSERTION` cell does not mean "no": read over a named population of 26 it means a PERMISSIVE grant nine times, a refusal twice, and a source-available licence three times**
 
 Nomination 3 asked for the **legacy hourly auto-pipeline tables** at the tail of the two trending

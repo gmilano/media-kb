@@ -1,0 +1,65 @@
+[
+ [
+  "bavc/qctools",
+  "License.html",
+  "200",
+  11258,
+  "\ufeff<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+ ],
+ [
+  "collectiveaccess/providence",
+  "License.txt",
+  "200",
+  35146,
+  "GNU GENERAL PUBLIC LICENSE"
+ ],
+ [
+  "digital-services-act/transparency-database",
+  "LICENCE.txt",
+  "200",
+  15170,
+  "GNU GENERAL PUBLIC LICENSE"
+ ],
+ [
+  "ebu/ebu-tt-live-toolkit",
+  "LICENCE.txt",
+  "200",
+  1473,
+  "Copyright (c) 2016, EBU"
+ ],
+ [
+  "garglk/garglk",
+  "License.txt",
+  "200",
+  2894,
+  "Gargoyle contains several components, aggregated together to form a package. Parts of this package a"
+ ],
+ [
+  "nationalarchives/ctd-data-redact-by-date",
+  "licence.md",
+  "200",
+  1082,
+  "MIT License"
+ ],
+ [
+  "tsukumijima/jikkyo-api",
+  "License.txt",
+  "200",
+  1079,
+  "The MIT License (MIT)"
+ ],
+ [
+  "xlightssequencer/xlights",
+  "License.txt",
+  "200",
+  35143,
+  "GNU GENERAL PUBLIC LICENSE"
+ ],
+ [
+  "zulko/moviepy",
+  "LICENCE.txt",
+  "200",
+  1071,
+  "The MIT License (MIT)"
+ ]
+]

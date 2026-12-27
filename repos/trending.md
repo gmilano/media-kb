@@ -4,6 +4,83 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 177) — 🥇🥇🥇 **the 31-spelling sweep that was built because "a short list MANUFACTURES absences" is a hand-typed 38 % of a cross product, and the cell it was missing is published in this KB's own catalogue, 33 passes old**
+
+Pass 176 published **597 of 780** oracle-absent repositories as carrying **no licence file at any of
+31 spellings**. The list was not careless — `174-R5` and `170-R9` are both about manufactured
+absences, and stage B exists to spend probes exactly where a false absence would be published.
+
+**It is still a hand-enumeration of a generated space.** `stem × case × extension` over
+`LICENSE / LICENCE / License / Licence / license / licence / COPYING` ×
+`"" / .md / .txt / .html / .rst / .adoc / .markdown / .MD` is **81 cells**; pass 176 swept
+**31 (38.3 %)**; and **36 of the 50 it missed have both their stem and their extension in the list
+already, never in combination.** `LICENCE` ✅ · `.txt` ✅ · **`LICENCE.txt` ✗.**
+
+**Re-probed: 593 slugs × 8 unswept spellings = 4,744 object probes. 404 × 4,735 · 200 × 9 · 429 × 0.**
+Trunks reused from the committed fingerprint, so no `ls-remote` was re-spent.
+
+| spelling | grants found |
+|---|---|
+| `License.txt` | 4 — `collectiveaccess/providence` (GPL-3.0, 35,146 B), `xLightsSequencer/xLights` (GPL-3.0, 35,143 B), `garglk/garglk` (aggregate, 2,894 B), `tsukumijima/jikkyo-api` (**MIT**, 1,079 B) |
+| `LICENCE.txt` | 3 — `Zulko/moviepy` (**MIT**, 1,071 B), `ebu/ebu-tt-live-toolkit` (**BSD-3-Clause**, 1,473 B), `digital-services-act/transparency-database` (GPL-2.0, 15,170 B) |
+| `licence.md` | 1 — `nationalarchives/ctd-data-redact-by-date` (**MIT**, 1,082 B) |
+| `License.html` | 1 — `bavc/qctools` (GPL-3.0 + BSD subpart, 11,258 B) |
+
+**The published 597 is at most 588**, and the nine include **moviepy at 15,181★** and the **EBU's**
+reference implementation of the European live-subtitle contribution spec.
+
+🥇🥇🥇 **The spelling was never unknown. It is in `repos/foundations.md:13823`, with the same byte
+count**, under the words ***"`LICENCE.txt` — the BRITISH spelling"***, and `143-R2` states the
+general lesson four lines below it. **Pass 143 found it, published it, drew the rule, and pass 176
+rebuilt the probe without it.** `166-R2` — a rule in prose does not constrain the call path — now
+demonstrated against a rule this KB had already paid for twice.
+
+🔴 **And it costs a published cell, which breaks a twenty-pass streak.**
+`repos/foundations.md:11623` carries `tsukumijima/jikkyo-api` as **"🔴 API SAYS `MIT`, BYTES SAY
+NOTHING — 0 of 12 licence-file probes hit"**. The bytes say **MIT**: `License.txt`, 1,079 B, grant
+verb present, exact on the byte formula. **The badge was right and the KB's red flag was wrong.**
+Every instrument break for twenty passes has ended *"and the KB is right wherever it accuses"*;
+**this one does not, and the streak is recorded as broken rather than rounded.**
+
+### The denominators, which is what this pass is actually about
+
+Pass 176's nominations set bars against three populations. **Exactly one reproduces from the
+committed artefacts.**
+
+| population, as pass 176 stated it | re-derived this pass | verdict |
+|---|---|---|
+| **780** oracle-absent slugs | **780** records in `json/refingerprint.json` | ✅ exact |
+| **92** sub-1,500 B oracle rows whose title names no licence family | **287** from `p167-ownership/multi_hits.tsv` (1,730 sub-1,500 B rows, 287 with no family in the title) | 🔴 **3.1× out, and the 92 is not reconstructible from anything committed** |
+| **178** citations of `2026-12-02` | **176** in the eight content files (**309** repo-wide) | 🔴 **does not reproduce at either scope** |
+
+🥇🥇 **`177-R1` — A NOMINATION'S DENOMINATOR IS NOT A MEASUREMENT.** A bar is only falsifiable if the
+population it is set over can be rebuilt. Two of these three cannot be, and **both were used to
+price work for the next pass** — nomination 2 as *"read all 92"* and nomination 4 as *"date the
+other 177"*. Neither number is wrong by much; **both are wrong by enough that the work they
+commissioned cannot be scored against them.**
+
+### `177-D1` — and the instrument that would have settled it was dead on arrival
+
+`make accuse` — the target that produced pass 176's headline figure of **189 agreeing cells** —
+**does not run in a fresh clone.** `accuse.py` reads
+`compose/code/p176-uncovered-row/bodies/refingerprint.json`; **`bodies/` is in `.gitignore`.** The
+byte-identical **1,073,784 B** artefact is committed **two directories away** at
+`…/json/refingerprint.json`. Repaired this pass by changing one word in one path.
+
+🔴 **This is `167-R11` — *"a gate that only works in the container that built it is not installed, it
+is remembered"* — reproduced inside the instrument built to audit the oracle that `167-R11` caused
+this KB to build.** Pass 176's nomination 3 priced the work as *"Cheap: the slugs are in
+`…/bodies/refingerprint.json` … Zero network calls"* and named the ignored copy. ✅ After repair it
+returns **196 agreeing cells — exactly pass 176's post-write figure** — so the artefact and the
+content files are in step and only the path was broken.
+
+| instrument | pre-write, pass 177 | note |
+|---|---|---|
+| `make gate` | **5,165 rows · 4,194 repos · DEFECTS 0 · ACCUSATIONS 0** | unchanged; `175-P6` still unpaid, a **third** pass |
+| `make accuse` | **196 agree · 1 raised · 0 upheld** | 🔴 only after `177-D1`'s repair; the raised one is `176-D2`'s known `COPYRIGHT`-over-`COPYING.md` precedence, still unfixed in `refingerprint.py` |
+| `make coverage` | **785 of 4,289 absent (18.3 %) · 3.78×** | pass 176 wrote 780; the census grew by that pass's own appends |
+| `make sat176` | **15 probes · 15 already held (100.0 %) · 0 new** | saturated **by construction** — see `intel/market.md` |
+
 ## 2026-12-27 (pass 176) — 🥇🥇🥇 **597 of 780 catalogued repositories the gate cannot see have no licence file at all — and the 189 whose cells it could finally check all AGREE**
 
 The pass-170 oracle has never been rebuilt. `make coverage` prints **785 of 4,289** catalogued slugs

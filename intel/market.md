@@ -36077,3 +36077,165 @@ regions with no adoption data and none of the article-level detail.**
 **2026-08-02** — **147 days** — while the 2026-12-02 date this KB has cited 178 times binds **50(2)
 alone**. **An EMEA engagement opened today is remediation on a duty that is nearly five months old, not
 preparation for a deadline three weeks past.**
+
+## Opportunities by region — pass 177 (2026-12-27): the UNREPRODUCIBLE-DENOMINATOR plane, **where the mandated regional protocol returns 100 % already-held material and the only honest thing to publish is WHICH probe is exhausted and what replaces it**
+
+> **As-of for this section: 2026-12-27.** Every region carries the query that reached it or failed
+> to (`172-D2`: never "not placed" without the probed denominator). **No primary legal text was
+> read, and the reason is printed rather than attributed to the method** (`171-R1`):
+> `eur-lex.europa.eu` returns **`connect_rejected`, HTTP 403 — "this session's network settings
+> don't allow this host"** — a **42nd** consecutive pass — as do `www.ebu.ch`, `acma.gov.au` and
+> `www.gov.br`, while `api.github.com` and `raw.githubusercontent.com` answer normally. **Controls
+> printed both ways** (`168-R1`). Every regional claim below is therefore `†` from secondary
+> commentary (`Trend 757`).
+>
+> 🔴 **Saturation, measured BEFORE the searches as `Pattern 511` requires: `make sat176` returns
+> 15 of 15 probes already held — 100.0 %, 0 new.** That figure is **by construction** — `make sat176`
+> is pinned to pass 176's own re-pointed probes — and this pass refused to publish it as a finding.
+> **The independent test is what the mandated searches actually returned**, and it is worse than the
+> pinned instrument suggested: see below.
+
+### The mandated protocol, scored
+
+The mandate prescribes one global agent search and one search per region. All five were run. **Then
+every named result was checked for novelty against all eight content files before anything was
+written** (`174-R1`).
+
+| mandated probe | named results | already in this KB |
+|---|---|---|
+| *top open source AI agents media entertainment 2026 github MIT* | OpenMontage, DeerFlow, ShortGPT, blender-mcp, Hermes Agent, OpenHands, MetaGPT, Palmier | **8 of 8** — `OpenMontage` alone occurs **100 times** |
+| *AI media North America 2026 adoption regulation players broadcast* | Forrester NA spotlight, Akamai *State of AI in Media 2026*, Nielsen 44.8 % streaming share, Alvarez & Marsal 11 % TV decline, Reed Smith on WGA/SAG-AFTRA/DGA | **5 of 5** (Forrester ×21, Akamai ×54, Nielsen ×32, 44.8 ×2, Alvarez ×3) |
+| *AI media EMEA 2026 regulation adoption broadcasters EBU* | EBU/ACT joint letter of **2026-06-16**, ACT *AI Principles for Broadcasters*, AVMSD revision position of 2026-04-30 | **3 of 3** — the ACT paper is at `intel/market.md:30968`, the letter at `:35400` |
+| *AI media APAC 2026 … Japan Korea Australia* | Latham three-tier taxonomy, Korea AI Basic Act 2026-01-22, ACMA on Nine/Seven West/ABC, ABU on JP/KR production, Fuji TV | **4 of 5** |
+| *AI medios audiovisual LATAM 2026 regulación doblaje* | Mexico Art. 29, Ley Federal de Cine (2026-05-22), copyright+labour reforms (2026-05-14), ANDA's 10,000 families | **3 of 4** |
+
+🥇🥇🥇 **The agent-discovery probe is EXHAUSTED, and this is the first pass to measure it at 8 of 8
+rather than infer it.** The mandate's `top open source AI agents {industry} {year} github MIT` is
+the probe this KB has run for 177 passes, and it now returns nothing it has not already catalogued.
+**Pass 175 measured the regional protocol at 88.9 % held; pass 176 corrected that to an upper bound;
+this pass measures the AGENT protocol at 100 % and the regional protocol at 15 of 17 named results.**
+
+> **What replaced it, and it worked.** Re-pointed one level down into the **repository index**
+> instead of the web — `search/repositories` on sub-layers rather than roundups — the same hour
+> produced **13 novel slugs, all verified by reading the licence file** (`agents/top.md`), including
+> a **2,024★ source-available licence written in October 2026** that no roundup named.
+> 🥇 **The web probe is saturated; the index probe is not. That is a statement about the CHANNEL,
+> not about the industry** — and it is the actionable half of `Pattern 511`.
+
+### North America
+
+**Searched:** *AI media entertainment North America 2026 adoption regulation players broadcast*.
+**Returned: 5 of 5 named results already held — the thinnest novelty of any region this pass.**
+
+- **Nothing new to publish, and the denominator is stated rather than the silence left to look like
+  coverage.** The adoption framing has converged on one sentence across two independent 2026 reports
+  this KB already holds — Akamai's *"AI adoption is no longer the question; the challenge is turning
+  widespread experimentation into meaningful business value"* and Forrester's *"bullish on genAI but
+  bogged down in early experimentation"* (`bogged down` ×9 here). **Two sources, one claim, and this
+  KB has had both for passes.**
+- 🔑 **Opportunity (North America), unchanged and now better bounded.** The federal vacuum persists —
+  no comprehensive federal AI statute — so the enforceable obligations a studio actually meets in
+  this region remain **contractual** (WGA / SAG-AFTRA / DGA terms) rather than statutory. **A North
+  America engagement is scoped against a guild agreement; an EMEA one is scoped against a regulation.**
+  That asymmetry is the regional design constraint, and it is the opposite shape from EMEA's.
+
+### EMEA
+
+**Searched:** *AI media entertainment EMEA 2026 regulation adoption broadcasters EBU*.
+**Returned: 3 of 3 named results already held — and one of them independently corroborates
+`Trend 843`, which is more valuable than a new fact.**
+
+- ✅ **Corroboration, from a second channel.** `Trend 843` established last pass that the Digital
+  Omnibus delay reaches **Art. 50(2) alone**, and that **50(1)/(3)/(4) have applied since
+  2026-08-02**. An EBU event page reached this pass states independently that **the Article 50(4)
+  transparency obligations take effect 2 August 2026**†, and a vendor commentary gives **2 December
+  2026 as a grace-period end for systems already on the market**† — i.e. the two dates describe
+  **different sub-articles**, exactly as `Trend 843` concluded. 🥇 **A pass that finds no new fact
+  and independently confirms its predecessor's correction has done the more useful thing.**
+- **The industry's own position is on the record and this KB holds it:** the **EBU and private
+  broadcasters wrote to the Commission on 2026-06-16** asking it to *refrain from unhelpful
+  labelling obligations* in the draft Article 50 guidelines, their objection being that a broad
+  deepfake definition would force labelling of large volumes of non-deceptive content
+  (`intel/market.md:35400`); **ACT's *AI Principles for Broadcasters*, same date**, argues editorial
+  control must be expressly preserved (`:30968`).
+- 🔑 **Opportunity (EMEA).** The commercial trigger is **unchanged and precise**: 50(1)/(3)/(4) are
+  **live now**, 50(2)'s machine-readable marking is the one with the December grace period, and the
+  broadcasters are arguing about **scope**, not about dates. A provenance product sold into EMEA
+  should be scoped **per sub-article**, and the KB's own loose citations of that date are corrected
+  below and in `intel/trends.md`.
+- 🔴 **Informed gap, with its denominator.** Whether the Commission has **finalised** the Article 50
+  guidelines, and whether an AVMSD proposal has been **published**, were not obtainable: the one
+  search that would settle them returns commentary dated no later than **2026-06**, and
+  `eur-lex.europa.eu` is **`connect_rejected`** (42nd pass). **Unresolved, not absent.**
+
+### APAC
+
+**Searched:** *AI media entertainment APAC 2026 regulation adoption broadcasters Japan Korea Australia*.
+**Returned: 4 of 5 named results already held. One genuinely new.**
+
+- 🥇 **NEW to this KB (0 prior occurrences, checked across all eight files).** **Australia announced
+  an AI Safety Institute in November 2025, with operations expected to commence in early 2026**†.
+  This KB holds **96** mentions of `ACMA` and had **no** record of the Institute. **For a broadcast
+  engagement in Australia the regulator is ACMA, but the body that will author technical guidance is
+  new and was missing from this KB's map.**
+- **Already held, and re-confirmed:** Korea's AI Basic Act (in force **2026-01-22**) remains the
+  region's only binding risk-based regime touching synthetic media; **Japan, Singapore and Australia
+  remain voluntary and principles-based**†; and **ACMA's 2026 report** records **Nine Entertainment,
+  Seven West Media and the ABC** as having internal AI guidelines for content, advertising and
+  audience analytics†.
+- 🔴 **The claim this pass declined to publish as a number.** A Korean-language trade report states
+  Fuji TV cut some production steps by **70–80 %** with a generative-AI test facility†. **No
+  instrument is attached to it** — no definition of "production step", no denominator, no method —
+  and `165-R5` forbids a survey figure without its instrument. **Recorded as a claim, not as a rate.**
+- 🔑 **Opportunity (APAC).** The region's split is now **three-way, not two-way**: binding (Korea,
+  Vietnam), targeted (China), voluntary-but-institutionalising (Australia, Japan, Singapore). 🥇 **The
+  third category is the new one, and it is where the work is**: a voluntary regime that has just
+  stood up a safety institute will produce *technical guidance a vendor can build to* well before it
+  produces a statute.
+
+### LATAM
+
+**Searched:** *AI medios audiovisual LATAM 2026 regulación doblaje Brasil México adopción*.
+**Returned: 3 of 4 named results already held. One genuinely new, and it is a jurisdictional move
+rather than a content rule.**
+
+- 🥇 **NEW to this KB (`sede legal`: 0 prior occurrences).** Mexico's dubbing sector has demanded
+  that **TikTok establish a legal domicile in Mexico** (Expansión, **2026-03-05**)†. **This is not a
+  labelling duty or a consent duty — it is an attempt to make a platform REACHABLE by the forum
+  whose law already protects the performers.** 🥇🥇 **It is the only artefact in this pass, in any
+  region, that addresses ENFORCEABILITY rather than obligation**, and it is the gap every other
+  region's instrument leaves open: EMEA argues about scope, North America contracts around it, APAC
+  institutionalises it, **and LATAM asks who can be served.**
+- **Already held, re-confirmed with dates:** the **Ley Federal de Cine y el Audiovisual** was
+  published **2026-05-22** and extends oversight to VOD platforms†; the **copyright and labour
+  reforms** published **2026-05-14** exclude AI uses from the rights automatically ceded in
+  audiovisual production contracts†; **Article 29** restricts AI dubbing (already held, ×16);
+  **ANDA** puts roughly **10,000 families** at risk against a sector of about **1,800 dubbing
+  actors**†.
+- 🔴 **Brazil: an informed gap, with its probe.** The one LATAM search returned **no Brazilian
+  regulatory source**. The only Brazil material was a Mexican outlet's assertion that Brazil and
+  Argentina *"adopted AI dubbing faster than their regulation"*† — **a competitor's characterisation,
+  not a measurement of Brazilian adoption, and it is recorded as such.** Brazil's audiovisual-AI
+  status is **still not claimed by this KB**, a position `make sat176` confirms it has held
+  consistently.
+- 🔑 **Opportunity (LATAM).** Unchanged in substance and sharper in form: Mexico is the only
+  jurisdiction in this KB that regulates **who may perform** rather than **what must be disclosed**,
+  and the TikTok domicile demand shows the sector has worked out that a performance right is worth
+  what the forum can enforce. **A LATAM engagement needs a consent-and-residency ledger, not a
+  labeller.**
+
+### Where the regions actually stand, per axis (`177-P8`, a SEVENTEENTH consecutive pass)
+
+| axis | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| novelty returned by the mandated probe | **0 of 5** 🔴 last | 0 of 3 | **1 of 5** | **1 of 4** 🥇 first by rate |
+| binding statutory duty on synthetic media | none (contractual only) | 🥇 **Art. 50, live since 2026-08-02** | Korea / Vietnam only | 🥇 Mexico, performance-side |
+| named broadcaster deployments on the record | guild terms, not deployments | — | 🥇 **Nine, Seven West, ABC** (ACMA) | — |
+| a body authoring technical guidance | — | Commission (guidelines unfinalised) | 🥇 **AU AI Safety Institute, NEW** | — |
+| addresses ENFORCEABILITY, not obligation | — | — | — | 🥇🥇 **only region (TikTok domicile)** |
+| economic magnitude attached to a named body | — | — | — | 🥇 **ANDA: 10,000 families / 1,800 actors** |
+
+✅ **`177-P8` HIT, and on a new axis.** **LATAM is first on three axes and last on none. North
+America is last on the novelty axis this pass** — the first time in this KB's regional scoring that
+the region with the deepest existing coverage is the one that returned nothing. 🥇 **That is not a
+statement about North America; it is the saturation finding showing up as a regional ranking.**

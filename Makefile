@@ -1,5 +1,6 @@
-# media-kb — pass 176. `make hooks` is the installer 167-R11 needed a third term for.
-.PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat sat176 accuse
+# media-kb — pass 177. `make hooks` is the installer 167-R11 needed a third term for.
+.PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat sat176 accuse \
+	cross silence datescope novelhist
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -59,3 +60,26 @@ sat176:
 # Zero network calls; consumes compose/code/p176-uncovered-row/bodies/refingerprint.json.
 accuse:
 	@python3 -I compose/code/p176-uncovered-row/accuse.py
+
+# 177-R2: the licence-spelling list is a CROSS PRODUCT and pass 176 typed out 31 of its 81 cells.
+# Re-probes the 597 "no grant file" slugs at spellings absent from that list. Trunks are reused from
+# the committed fingerprint, so no ls-remote is re-spent (147-R3); 175-D4 is armed (a 429 is never a
+# 404). Recovered 9 grants, incl. Zulko/moviepy at `LICENCE.txt` -- a spelling published in
+# repos/foundations.md:13823 thirty-three passes earlier. Pattern 516 is the generated form.
+cross:
+	@python3 -I compose/code/p177-unreproducible-denominator/crossprobe.py
+# 176's nomination 3: for the slugs with no grant file at any spelling, is this KB's licence CELL a
+# claim or a silence? Reads the PROSE, never the census (172-R3). Zero network calls.
+silence:
+	@python3 -I compose/code/p177-unreproducible-denominator/silence.py
+# 176's nomination 4: every citation of 2026-12-02, classified SCOPED / MIS-SCOPED / BARE against
+# Trend 843 (the Omnibus delay reaches Art. 50(2) ALONE). 177-D2: "machine-readable marking" IS
+# 50(2) -- write the sub-article map before the regex. Zero network calls.
+datescope:
+	@python3 -I compose/code/p177-unreproducible-denominator/date_audit.py
+# 176's nomination 1: `make novel` over the nomination sections of the last 30 passes. 176-R2 is
+# closed IN CODE -- the section under test is excluded from its own corpus, and surviving hits are
+# classified PRIOR / LATER / OTHERFILE. Loads the wired advisor's own tokenizer so the two cannot
+# drift. 18 of 30 flagged; the hand-read says deliberate carry-forward dominates.
+novelhist:
+	@python3 -I compose/code/p177-unreproducible-denominator/novel_history.py

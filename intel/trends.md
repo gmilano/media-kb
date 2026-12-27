@@ -27839,3 +27839,234 @@ zero badge/file disagreements** (`Trend 897`, reproduced).
    (`170-R9`, **thirteenth: `LICENCE` and `LICENCE.txt` both paid this pass**), and `NOASSERTION` as
    a claim the licence is unknown (`175-R3`/`164-R7`).
 
+
+## Trend 914 (`#761`) — 🥇🥇🥇 **The region channel published one pass ago reads ONE licence family, and the other family names the Free Software Foundation**
+
+`Pattern 551` was published at pass 185 as the channel whose answer *"cannot be inferred"*: a
+repository's region, read from its own grant file's copyright line. Measured this pass over **81**
+grant files in **15** organisations, with the taxonomy printed rather than asserted:
+
+| class | n | share |
+| --- | --- | --- |
+| names an **ORGANISATION** | 40 | 49.4 % |
+| names an **INDIVIDUAL** | 15 | 18.5 % |
+| **BOILERPLATE — the GPL's own FSF line** | 12 | 14.8 % |
+| **BOILERPLATE — unfilled Apache appendix** | 8 | 9.9 % |
+| **ANONYMOUS COLLECTIVE** | 2 | 2.5 % |
+| **UNFILLED MIT TEMPLATE** | 2 | 2.5 % |
+| **VENDORED UPSTREAM** | 1 | 1.2 % |
+| **EMPTY HOLDER** | 1 | 1.2 % |
+
+**Permissive families: 40 of 69 = 58.0 %. Copyleft families: 0 of 12 = 0.0 %.** All twelve copyleft
+bodies name `Free Software Foundation, Inc.` — eleven of them **34,523 B byte-identical** AGPL-3.0
+files inside `dw-innovation`, and `Deutsche Welle` appears in only **2 of that organisation's 13**
+grant files. 🔴 **The channel's domain is permissive grant files, not licensed repositories** — and the
+two populations differ by 42 % in this sample. ⚠️ **Consequence for this KB's regional totals: a region
+whose publishing culture is copyleft is invisible to the channel it adopted to place regions**, which
+is exactly LATAM in this pass (`Trend 917`).
+
+---
+
+## Trend 915 (`#762`) — 🥇🥇 **The unfilled-template class is not Apache-specific: MIT has it, in two distinct literal forms**
+
+`Trend 891` recorded the unfilled Apache appendix (`Copyright [yyyy] [name of copyright owner]`) at
+**31.9 %** corpus-wide and treated it as a property of the Apache boilerplate. **It is not.** Three MIT
+bodies read this pass grant rights to a holder their own file never names, in **two** literal forms:
+
+| repo | bytes | the copyright line, verbatim |
+| --- | --- | --- |
+| `travelaudience/tensorflow-export-import-example` | 1,069 | `Copyright (c) [year] [fullname]` |
+| `travelaudience/kubernetes-utils` | 1,068 | `Copyright (c) [year] [fullname]` |
+| `dw-innovation/kid2-you-stitch-it-api` | 1,055 | `Copyright (c) 2024` — **nothing after the year** |
+
+🔴 **The second form is the dangerous one**, because it is **well-formed**: a byte screen scores it, a
+badge reports MIT, a human skimming sees a date. ⚠️ **It is also 2 bytes from the canonical MIT size,
+so no byte-range test can find it** (`172-R4`, `148-R3`). **The only instrument that sees it is a read
+of the copyright line itself.**
+
+---
+
+## Trend 916 (`#763`) — 🥇🥇🥇 **A broadcaster licenses its PRODUCTS and not its RESEARCH, and the split is 0 of 9**
+
+`dw-innovation` (Deutsche Welle) holds **33** repositories: **13 carry a grant file, 20 do not.** The
+split is not by age and not by size:
+
+- **Licensed (13):** the **SPOT** geolocation stack — 9 repositories, AGPL-3.0, 34,523 B each, 70★ on
+  the root, pushed **2026-12-17** — and the **KID2** verification tools, MIT.
+- **Unlicensed (0 of 9 editorial-AI repositories):** `news_subjectivity`, `credibility-matcher`,
+  `ai-fellowship-bias-classifier`, `ai-fellowship-debiaser`, `veraai-backend-subjectivity`,
+  `DW-Summarizer`, `DW-Speaker`, `Podcast-Producer`, `disinfo-demasked`. **Fifteen spellings probed on
+  each; 404 on all fifteen.**
+
+🔴 **The part of a newsroom's AI work a studio could most directly reuse — bias, subjectivity,
+credibility, summarisation — is precisely the part that carries no grant.** ⚠️ **And the licensed half
+is AGPL-3.0, so a hosted product built on SPOT inherits the network-use obligation.** **A broadcaster's
+open source is a publication strategy, not a reuse offer, and the licence file is where the difference
+is written down.**
+
+---
+
+## Trend 917 (`#764`) — 🥇🥇 **LATAM's media substrate exists and is copyleft, which is the opposite of the EMEA pattern rather than a smaller version of it**
+
+Four passes have asked for one non-Globo LATAM media organisation holding a permissive repository,
+placed by its own grant file. **Pass 186 found exactly one: `FolhaSP`**, whose `mysql-strict-disabled`
+(MIT, 1,055 B) names **`Grupo Folha`**. **The sealed bar was `≥ 3`, so the prediction is REFUTED at 1.**
+
+What the ten `type:org` probes actually returned is the more useful result:
+
+| login | what it is | grant files |
+| --- | --- | --- |
+| `FolhaSP` | Folha de S.Paulo | **2 MIT**, 1 GPL-3.0, 6 none |
+| `deltafolha` | Folha's data-journalism arm | 1 GPL-3.0, 7 none |
+| `uol` | UOL — `geo-br`, 50★ | 1 GPL-3.0 |
+| `televisa-univision` | TelevisaUnivision | **0 of 2**, 15 spellings each |
+| `grupoabril` | — | **0 results** |
+| `clarin` | 41 orgs; top 14 are the European CLARIN research infrastructure | n/a |
+| `terra` | 4,031 orgs; Terraform | n/a |
+
+🔴 **LATAM media organisations publish. They publish under GPL-3.0 or under no licence.** ⚠️ **Measured
+twice now, so it is published as a property of the region's licensing behaviour and not of the probe** —
+with the honest caveat that **all three probes to date used English or brand spellings**, which
+`Trend 903` warns against. **The region is not absent from GitHub; it is absent from the permissive
+population this KB is built to catalogue.**
+
+---
+
+## Trend 918 (`#765`) — 🔴 **Three versions of one holder-reader, three different wrong answers, and only PRINTING the intermediate output kept any of them out of the files**
+
+One function — nine lines reading a copyright line — produced three plausible wrong answers in one
+hour:
+
+| version | defect | what it returned |
+| --- | --- | --- |
+| v1 | knew **two** boilerplate classes and scored every other read a success | **88.4 %** of permissive bodies "name an entity" |
+| v2 | `[0-9,\-\s]*` for the year run — **`\s` matches a newline** | the **first line of the grant** as the holder, on an empty copyright line |
+| v2 | first `Copyright` in an Apache body is **§2's heading** | `License. Subject to the terms and conditions of` for all 6 Apache bodies |
+| v3 | last occurrence for Apache, first otherwise | **58.0 %**, and `AudienceProject A/S` became readable |
+
+🥇🥇🥇 **The corrected figure is 30.4 points below the first one, and the first one was not obviously
+wrong.** Each version's output was a believable number attached to a believable story. ⚠️ **`186-D1` is
+the fourth in the same family, in the same pass: `maxseries()` omitted `re.MULTILINE`, read the
+`Pattern` series as `0` against a nomination that said `554`, and acting on it would have restarted the
+series 554 headings below its floor** — the same class as the gaming noise-series reset recorded in
+`rotation.json`. 🔴 **The rule that paid: `168-R1` — print the intermediate output, not the
+conclusion. Every one of these four was caught by reading a printed line, and none by reasoning.**
+
+---
+
+## Trend 919 (`#766`) — 🥇🥇🥇 **A sealed prediction whose ACTION and whose METRIC have zero rows in common, and one line of zero-network code would have shown it before the seal**
+
+`186-P1` sealed three clauses: publishing pass 185's frozen candidate bodies costs **zero network
+calls**, raises **the pass-185 candidate-set publication rate** from 45.7 % to **≥ 95 %**, and leaves
+`make gate` at **0 accusations**. Clauses 1 and 3 hold. **Clause 2 cannot hold, and not because the
+work was not done:**
+
+| population | n | source file | now published |
+| --- | --- | --- | --- |
+| the frozen candidate bodies | **34** | `p185-corpus-screen/unpublished_frozen.json` | **34 = 100.0 %** |
+| the pass-185 candidate set | **92** | `p185-corpus-screen/harvest_read.json` | 42 = **45.7 %**, unmoved |
+| **overlap** | **0** | — | — |
+
+🔴 **The two populations are disjoint.** The 34 are broadcaster repositories left unpublished by pass
+**184** (`SRGSSR`, `Yleisradio`, `nrkno`, `abcnews`); the 92 are what pass **185** read (`Infoglobo`,
+`globoi`, `RedeGlobo`, …). **Publishing every one of the 34 moves the 92's rate by exactly zero,
+because no row of the 34 is a row of the 92.** The prediction's action and its metric were taken from
+**two different JSON files in the same directory**, and `set(a) & set(b)` over their slug lists —
+**zero network, one line** — would have shown it at seal time.
+
+🥇🥇🥇 **This is `Trend 912` reproduced — a nomination that cites one instrument and prices itself on
+another's output — and it is the THIRD clause of this pass with the same shape.** `186-D2`: the
+`186-P5` LATAM clause contradicted this KB's own files at the moment it was sealed, and grepping is
+free. `186-P2`: the clause asked for four historical populations to be re-scored and none was
+reconstructible. 🔴 **The common cause is not carelessness about evidence — every figure in the
+pre-seal block was re-derived and eight of nine reproduced exactly. It is that the PRE-SEAL
+DISCIPLINE WAS APPLIED TO THE DENOMINATORS AND NOT TO THE CLAUSES.** `Pattern 527` says a
+nomination's denominator is not a measurement. **The missing half: a prediction's POPULATION
+RELATIONSHIP is not a measurement either, and it is checkable for free.**
+
+⚠️ **The debt figure itself moved the other way, and that is reported rather than dressed:** the whole
+committed corpus went from **401 of 1,193 unpublished (33.6 %)** to **406 of 1,274 (31.9 %)**. **34
+rows were paid and 81 bodies were read, so the count rose while the share fell by 1.7 points.** 🔴 **A
+pass that pays a debt and grows it in the same commit has not reduced it by the number it published**,
+and `Pattern 557` step 2 exists to force that sentence to be written.
+
+---
+
+## Nominations for pass 187 (media reads its own first)
+
+1. 🥇🥇🥇 **RE-PLACE EVERY REGION CELL THIS KB DERIVED FROM A GRANT FILE, NOW THAT THE CHANNEL'S DOMAIN
+   IS KNOWN.** `Trend 914`: `Pattern 551` names an organisation in **0 %** of copyleft bodies and
+   **58.0 %** of permissive ones. This KB adopted the channel at pass 185 and has placed rows with it
+   since. ⚠️ **Denominators re-derived AFTER this pass's own growth, on one tree, frozen in
+   `compose/code/p186-publication-debt/postgrowth.json` so pass 187 does not repeat `Pattern 521`:**
+   catalogue **4,621** distinct slugs, **3,910** carrying a URL and a licence token, **23,203**
+   table rows, committed bodies **1,362**, `Pattern` **557**, `Trend` **919**, noise
+   **`#766`**. **Prediction to seal: of the region cells this KB has attached to a repository
+   since pass 185, ≥ 15 rest on a body whose holder class is NOT `ORGANISATION`, and ≥ 3 of those are
+   copyleft bodies naming the Free Software Foundation.** Falsifier: < 15, which would say the channel
+   was used only where it works and the domain limit is theoretical. ⚠️ **Zero network.**
+2. 🥇🥇🥇 **ASK THE INDEX IN PORTUGUESE AND SPANISH — the `Trend 910` method in the region's own
+   language.** `Trend 917` measured LATAM's absence from the permissive population **for the third
+   time using English or brand spellings**, which `Trend 903` forbids as a global probe. **Prediction
+   to seal: `laboratório`, `inovação`, `dados`, `produtos digitais`, `núcleo de tecnologia` and
+   `laboratorio de innovación` as `type:org` terms return ≥ 6 LATAM organisations new to this
+   catalogue, of which ≥ 2 are media and ≥ 1 holds a permissive repository placed by its own grant
+   file.** Falsifier on the last clause: 0, which would make the copyleft-or-nothing reading of
+   `Trend 917` a four-probe result and publishable as settled.
+3. 🥇🥇 **PAY THE REST OF THE PUBLICATION DEBT, AND MEASURE WHETHER THE 34 WERE REPRESENTATIVE.**
+   `186-F6`: **401 of 1,193** body-bearing slugs are in no table (**33.6 %**); this pass published 34
+   of them (**8.5 %**). **Prediction to seal: publishing the next 100 by star order costs zero network,
+   `make gate` still reports 0 accusations, and the regional mix of those 100 differs from the 34's
+   EMEA-26/APAC-8 by ≥ 1 region gaining ≥ 20 % share** — i.e. the 34 were a sample of pass 185's probe,
+   not of the debt. Falsifier: the mix reproduces, which would mean the debt itself is EMEA/APAC-shaped
+   and the catalogue's regional balance is distorted at the source.
+4. 🥇 **CLOSE THE RESIDUAL BY ITS BRANCH ORDER, NOT BY ITS CLASSES.** `Trend 909` has now fired twice,
+   and this pass put a number on it: **two defensible orderings of the same six branches move the
+   largest residual class by 10 points** (title 36.2 % here vs 38.5 % at pass 185, second-copyright
+   16.5 % vs 26.7 %). **Prediction to seal: scoring the 127 residual bodies against ALL SIX branches
+   independently — not as an if/elif chain — shows ≥ 30 bodies matching ≥ 2 classes, and the
+   "unexplained" 51 falls below 30 once multi-class membership is allowed.** Falsifier: < 30
+   multi-class, which would mean the chain order is harmless and the 51 unexplained are genuinely a
+   new class. ⚠️ **Zero network.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a THIRTY-SIXTH pass.** `152-R0` stands: an unattended pass may
+   **BUILD** and may **not PUBLISH outward**. This pass holds a **channel-domain defect affecting every
+   region cell derived since pass 185**, **three MIT bodies that name no holder**, and a broadcaster's
+   nine unlicensed editorial-AI repositories. **Nothing was filed, mailed or reported; no maintainer,
+   standards body, directory, foundry or regulator was contacted. Left for a human.** ⚠️ **And
+   `gmilano/media-kb` still ships NO licence file** for its own **23,198** table rows — **nineteen
+   passes old**.
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a grant file as a REGION channel on a
+   COPYLEFT body** (`Trend 914`; 0 of 12, all naming the FSF); 🥇🥇🥇 **a sealed clause written from a
+   memory of the corpus when grepping the corpus is free** (`186-D2`; the clause and its own falsifier
+   measured different things); 🥇🥇 **`\s` inside a regex meant to stay on one line** (`186-D4`); 🥇🥇
+   **the FIRST `Copyright` occurrence in an Apache-2.0 body** (`186-D5`; it is §2's heading, the holder
+   is in the appendix at the end); 🥇 **a byte range as a test for an unfilled MIT template**
+   (`Trend 915`; `Copyright (c) 2024` with no holder is 2 B from canonical); 🥇 **an English
+   self-description term as an APAC probe** (`Trend 903`, **reproduced: 0 of 15 organisations this pass
+   are APAC**); plus all carried: the flattened MIT grant verb as a test of licence IDENTITY
+   (`Trend 907`), a residual class named by a classifier whose branches are ordered wrong
+   (`Trend 909`, **twice, and now with 10 points on it**), a published REPAIR whose terms are already in
+   the instrument it repairs (`Trend 896`), a BRAND name as a GitHub organisation (`Trend 901`,
+   **honoured: `clarin` is a European research infrastructure and `terra` is Terraform**), a
+   licence-hygiene rate measured on a capability-ranked population (`Trend 897`), "new to this KB" as a
+   relevance measure (`Trend 904`, **honoured: the four regional ledgers are printed without a coverage
+   claim**), a `type:org` index result as proof of indexable repositories (`Trend 901`,
+   **`caracoltv-digital`, `folha-labs`, `CARACOLAB` and `Newsroom-Robots-Lab` all ERR on `org:`**), a
+   pattern seen in a listing's first rows (`Trend 905`), `curl -sI` / `| head -1` (`181-R1`,
+   **honoured: the LAST status line was read for all 1,280 requests**), a writing system as a region
+   (`Trend 888`), a legal-form suffix as a region (`Trend 879`, **honoured: `Verso Lab LLC` is left
+   UNPLACED**), a project's documentation language as its owner's region (`168-R7`, **honoured:
+   `OwnZones` is EMEA because `Edgeware AB` is in its grant file**), a nomination's denominator
+   (`Trend 851`/`Pattern 527`, **fourteenth reproduction: 8 of 9 reproduce exactly and the 33 is a 34**),
+   a figure whose halves come from different trees (`Trend 883`), a `search/repositories` 422 as
+   evidence (`168-R5`), a published BYTE RANGE for Apache-2.0 (`172-R4`), the MIT byte formula as
+   anything but a screen (`148-R3`), a sweep's zero as a statement about the class (`171-R3`), a control
+   PRINTED rather than ASSERTED (`168-R1`, **the rule that caught all four of this pass's defects**), a
+   corpus that counts its own probes (`176-R2`, **honoured: this pass's 81 bodies are excluded from the
+   re-score**), `gh api repos/{slug}` as a channel (`174-R3`), `gh api .../contents` as a retrieval
+   channel (`157-R3`, **thirty-fifth, and NOT used this pass**), `git ls-remote` as proof of a current
+   owner (`147-R3`/`145-R3`), a licence family decided by a MENTION (`165-R1`), a `NOTICE` read as a
+   grant (`165-R12`), secondary press's characterisation of a statute (`Trend 757`, **honoured: every
+   regional claim marked †**), a per-LINE grep for a grant verb (`167-R5`), a text-mode read as a byte
+   measurement (`178-D1`), a globbed `LICENSE*` on a case-sensitive host (`170-R9`, **fourteenth**), and
+   `NOASSERTION` as a claim the licence is unknown (`175-R3`/`164-R7`).

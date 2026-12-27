@@ -1,0 +1,636 @@
+{
+ "per_family": {
+  "AGPL-3.0": {
+   "boiler": 9,
+   "entity": 0,
+   "none": 0,
+   "read": 9
+  },
+  "Apache-2.0": {
+   "boiler": 6,
+   "entity": 0,
+   "none": 0,
+   "read": 6
+  },
+  "BSD": {
+   "boiler": 0,
+   "entity": 1,
+   "none": 0,
+   "read": 1
+  },
+  "GPL-3.0": {
+   "boiler": 3,
+   "entity": 0,
+   "none": 0,
+   "read": 3
+  },
+  "ISC": {
+   "boiler": 0,
+   "entity": 1,
+   "none": 0,
+   "read": 1
+  },
+  "MIT": {
+   "boiler": 0,
+   "entity": 46,
+   "none": 0,
+   "read": 46
+  }
+ },
+ "rows": [
+  {
+   "bytes": 35149,
+   "class": "boiler-FSF",
+   "family": "GPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "FolhaSP",
+   "slug": "FolhaSP/mosaico",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 1079,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Carlos Kazuo",
+   "org": "FolhaSP",
+   "slug": "FolhaSP/docker-w3c-markup-validator",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1055,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Grupo Folha",
+   "org": "FolhaSP",
+   "slug": "FolhaSP/mysql-strict-disabled",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 1084,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "WarnerMedia Direct, LLC",
+   "org": "HBOCodeLabs",
+   "slug": "HBOCodeLabs/infratest",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1075,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "WarnerMedia Direct, LLC",
+   "org": "HBOCodeLabs",
+   "slug": "HBOCodeLabs/istanbul-reporter-html-monorepo",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1075,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "WarnerMedia Direct, LLC",
+   "org": "HBOCodeLabs",
+   "slug": "HBOCodeLabs/parse-slash-command-action",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1075,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "WarnerMedia Direct, LLC",
+   "org": "HBOCodeLabs",
+   "slug": "HBOCodeLabs/pull-request-details-action",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 738,
+   "class": "entity",
+   "family": "ISC",
+   "holder": "HBO Code Labs, Inc",
+   "org": "HBOCodeLabs",
+   "slug": "HBOCodeLabs/pseudoloc",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1075,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "WarnerMedia Direct, LLC",
+   "org": "HBOCodeLabs",
+   "slug": "HBOCodeLabs/cleanup-unused-azure-agents",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1093,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Local News Lab @ The Brown Institute",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/article-rec-api",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1070,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Raaid Arshad",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/ata-pipeline1",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1093,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Local News Lab @ The Brown Institute",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/article-rec-training-job",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1070,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Raaid Arshad",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/ata-db-models",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1093,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Local News Lab @ The Brown Institute",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/ata-pipeline0",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1093,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Local News Lab @ The Brown Institute",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/ata-wp-plugin",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1070,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Raaid Arshad",
+   "org": "LocalAtBrown",
+   "slug": "LocalAtBrown/ata-api",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1068,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Edgeware AB",
+   "org": "OwnZones",
+   "slug": "OwnZones/efp",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1064,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "akanchi",
+   "org": "OwnZones",
+   "slug": "OwnZones/mpegts",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1084,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Edgeware AB, Agile Content 2021-2022",
+   "org": "OwnZones",
+   "slug": "OwnZones/efpbond",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 11357,
+   "class": "boiler-APACHE-APPENDIX",
+   "family": "Apache-2.0",
+   "holder": "owner or entity authorized by",
+   "org": "OwnZones",
+   "slug": "OwnZones/orchestration-gui",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 1079,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Edgeware AB, 2021-2022 Agile Content",
+   "org": "OwnZones",
+   "slug": "OwnZones/efpsignal",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 1319,
+   "class": "entity",
+   "family": "BSD",
+   "holder": "VideoLAN and librist authors",
+   "org": "OwnZones",
+   "slug": "OwnZones/rist-cpp",
+   "spelling": "COPYING"
+  },
+  {
+   "bytes": 1070,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Verso Lab LLC",
+   "org": "Verso-Lab",
+   "slug": "Verso-Lab/big-if-true-plugin",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 11357,
+   "class": "boiler-APACHE-APPENDIX",
+   "family": "Apache-2.0",
+   "holder": "owner or entity authorized by",
+   "org": "audienceproject",
+   "slug": "audienceproject/spark-dynamodb",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1072,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "AudienceProject",
+   "org": "audienceproject",
+   "slug": "audienceproject/crossbow",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 10243,
+   "class": "boiler-APACHE-APPENDIX",
+   "family": "Apache-2.0",
+   "holder": "owner or entity authorized by",
+   "org": "audienceproject",
+   "slug": "audienceproject/userreport-ios-sdk",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 11357,
+   "class": "boiler-APACHE-APPENDIX",
+   "family": "Apache-2.0",
+   "holder": "owner or entity authorized by",
+   "org": "audienceproject",
+   "slug": "audienceproject/userreport-android-sdk",
+   "spelling": "LICENSE.txt"
+  },
+  {
+   "bytes": 1072,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "AudienceProject",
+   "org": "audienceproject",
+   "slug": "audienceproject/tcf-parser-java",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1072,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "AudienceProject",
+   "org": "audienceproject",
+   "slug": "audienceproject/sbt-release",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 11349,
+   "class": "boiler-APACHE-APPENDIX",
+   "family": "Apache-2.0",
+   "holder": "owner or entity authorized by",
+   "org": "audienceproject",
+   "slug": "audienceproject/audienceproject-data-to-data-layer-tag-template",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1072,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "AudienceProject",
+   "org": "audienceproject",
+   "slug": "audienceproject/werckerenvtools",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 11349,
+   "class": "boiler-APACHE-APPENDIX",
+   "family": "Apache-2.0",
+   "holder": "owner or entity authorized by",
+   "org": "audienceproject",
+   "slug": "audienceproject/userreport-tag-template",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 35149,
+   "class": "boiler-FSF",
+   "family": "GPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "deltafolha",
+   "slug": "deltafolha/voz_delas_folha",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1061,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Deutsche Welle",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/kid2-you-stitch-it-frontend",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-frontend",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-data-generation",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1071,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Deutsche Welle",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/go-verify-game",
+   "spelling": "LICENSE.txt"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-osm-tag-search-api",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1055,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/kid2-you-stitch-it-api",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-central-nlp-api",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/unsloth-training",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-mobile",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-osm-query-api",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 34523,
+   "class": "boiler-FSF",
+   "family": "AGPL-3.0",
+   "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/SPOT-chat-api",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1060,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "the software authors",
+   "org": "dw-innovation",
+   "slug": "dw-innovation/dw-kid2-graph-frontend-prototype",
+   "spelling": "LICENSE.md"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/nebraska-elections-data-archive",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-assisted-living-facilities",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/county-hospitals",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-community-pharmacies",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-rural-health-clinics",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/county-rural-health-clinics",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/nebraska-general-fund",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/county-health-clinics",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/nebraska-election-results",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-hospitals",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/county-assisted-living",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-health-clinics",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-child-care-roster",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1081,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "the project contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/nebraska-general-fund-receipts",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/county-developmental-disability-centers",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/app-template",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1067,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Matt Waite",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/dhhs-centers-for-developmentally-disabled-roster",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/county-child-care",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 1101,
+   "class": "entity",
+   "family": "MIT",
+   "holder": "Nebraska Journalism AI Workshop contributors",
+   "org": "nebraska-journalism-ai",
+   "slug": "nebraska-journalism-ai/data-template",
+   "spelling": "LICENSE"
+  },
+  {
+   "bytes": 35146,
+   "class": "boiler-FSF",
+   "family": "GPL-3.0",
+   "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+   "org": "uol",
+   "slug": "uol/geo-br",
+   "spelling": "LICENSE"
+  }
+ ]
+}

@@ -37392,3 +37392,193 @@ is its only permitted substitute — and on this pass's three new rows the subst
    permissive media COMPANY under five logins"*, which is progress of a kind that must not be mistaken
    for an answer.
 
+
+## Opportunities by region — pass 186 (2026-12-27): the PUBLICATION-DEBT plane, **where the region channel turns out to read one licence family and the regulatory clock stops being the region story**
+
+> † Every regulatory claim below is from **secondary press, a law-firm digest, an association position
+> paper or a consultancy report**, not from primary articulated text, and is marked accordingly
+> (`Trend 757`). `WebFetch` is unavailable for every non-GitHub host (**46th pass**), so no statute,
+> decree, directive or guideline was read in the original this pass. ⚠️ **Do not quote a section
+> number from this KB.** ⚠️ **Region, where it is attached to a repository below, is established from
+> the grant file's own copyright line** (`Pattern 551`) — and `186-F1` now bounds that channel to
+> **permissive** licence families: a GPL/AGPL body names the **Free Software Foundation**, never its
+> owner.
+
+### North America
+
+- 🥇🥇🥇 **THE REGION'S SUBSTRATE IS A CORPORATE PARENT AND THE LOGIN HIDES IT.** `HBOCodeLabs` —
+  **6 repositories, all 6 carrying a grant, 5 MIT + 1 ISC** — has grant files naming
+  **`WarnerMedia Direct, LLC`** on five of six and `HBO Code Labs, Inc` on the sixth. 🔴 **The login
+  says HBO; the grant file says the entity that actually holds the copyright.** For an engagement this
+  is the difference between asking a brand and asking a licensor.
+- 🥇🥇 **The freshest newsroom-AI organisation this KB has catalogued is a public-university workshop,
+  not a broadcaster.** `nebraska-journalism-ai`: **19 of 21 repositories MIT**, every push inside
+  **2026-12-15 … 12-23**, and the grant rate is structural — `app-template` and `data-template` carry
+  the MIT file and every data app is forked from them. Holders read: `Nebraska Journalism AI Workshop
+  contributors` (10) and `Matt Waite` (8).
+- 🥇 **`LocalAtBrown` (Local News Lab @ The Brown Institute) ships a complete article-recommender and
+  analytics stack under MIT** — `article-rec-api`, `article-rec-training-job`, `ata-pipeline0/1`,
+  `ata-api`, `ata-db-models`, `ata-wp-plugin` — **7 of 11 repositories with a grant**. ⚠️ **3 of those
+  7 name an INDIVIDUAL (`Raaid Arshad`), not the Institute**, so the organisation is placed by the
+  other 4. Last push 2024; **this is a complete, abandoned, reusable stack**, which is a different
+  commercial proposition from a live one.
+- 🔴 **Regulation remains the region's weakest instrument layer, and that is unchanged.** † The US
+  picture is fragmented: unresolved ownership/consent/compensation questions, AI terms arriving
+  through **union contracts** rather than statute, and emerging protections against unauthorised
+  AI voice clones (Chambers *Media & Entertainment 2026*, USA–New York trends). † Forrester describes
+  North American M&E firms as enthusiastic about generative AI but **still in early experimentation**.
+  † Market-research houses put the region at **33.6 %–40.6 %** of global AI-in-media revenue depending
+  on scope — **a 7-point spread on the same question, which is why this KB publishes it as a range**.
+- **Opportunity for the studio:** the region supplies **licensors and abandoned-but-complete stacks**.
+  The concrete engagement is *adopt and re-animate*: `LocalAtBrown`'s recommender is MIT, documented by
+  its own repositories, and has had no push since 2024 — **a maintained fork is a 2-week piece of work
+  and a defensible differentiator for any local-news client.**
+
+### EMEA
+
+- 🥇🥇🥇 **THE REGION HOLDS THE PASS'S ONLY BROADCAST-TRANSPORT STACK AND ITS LOGIN POINTS AT THE WRONG
+  CONTINENT.** `OwnZones` reads as a US brand; its grant files name **`Edgeware AB`** and
+  **`Edgeware AB, Agile Content 2021-2022`** — Sweden, and its Spanish acquirer. **Five MIT/BSD
+  repositories doing one broadcast job each** (Elastic Frame Protocol, link bonding, signalling,
+  MPEG-TS mux/demux) plus an **Apache-2.0 orchestration GUI**. 🔴 **Placing by the query would have
+  filed all six under North America.**
+- 🥇🥇 **Deutsche Welle is the region's editorial-AI publisher and it licenses the wrong half.**
+  `dw-innovation`: **33 repositories, 13 with a grant.** The licensed 13 are the **SPOT** geolocation
+  stack (AGPL-3.0, 70★, pushed 2026-12-17) and the **KID2** verification tools (MIT). 🔴 **All nine
+  editorial-AI repositories — subjectivity, credibility matching, two bias classifiers, a VeraAI
+  backend, a summariser, a speaker tool, a podcast producer, `disinfo-demasked` — carry NO grant
+  file.** ⚠️ **And `SPOT` being AGPL-3.0 is the commercially decisive fact: a hosted service built on
+  it inherits the network-use obligation.**
+- 🥇 **Two further permissive organisations, both placed by their own grant files:**
+  `audienceproject` (**`AudienceProject A/S`** — Denmark; MIT + Apache-2.0, `spark-dynamodb` 174★) and
+  `travelaudience` (**`travel audience`** — Berlin; MIT + Apache-2.0, `go-iabtcf` for IAB TCF consent
+  strings). ⚠️ **`AudienceProject A/S` was only readable once the Apache APPENDIX was read from the END
+  of the file** — the MIT bodies of the same organisation say only `AudienceProject`. **The legal form
+  arrived from the licence family this KB had been reading wrongly.**
+- **Regulation — the densest instrument layer of the four regions, and it is consolidating rather than
+  expanding.** † The **EU AI Act** is being simplified through an **Omnibus** proposal, with the
+  European Parliament adopting its position **569 to 45**. † **Article 50 transparency obligations
+  apply from 2 August 2026** and reach non-EU firms serving EU markets. † On audiovisual rules
+  **DIGITALEUROPE argues for technology-neutral horizontal regulation** instead of extending the AVMSD.
+  † The **DPP's European Media Trends 2026** names AI the dominant driver and records a growing
+  appetite for **digital sovereignty** as business resilience. † A **May 2026 imec/VUB** study makes
+  the sharpest point of the sweep: adoption *"does not automatically translate into control, revenue,
+  or strategic autonomy"*. † MENA: Arab media AI spend **$520M in 2026**, software 62 % / services
+  38 %, adoption **75 % UAE … 35 % Lebanon** (already carried by this KB, 14 occurrences).
+- **Opportunity for the studio:** EMEA is where **licence family is the commercial variable, not
+  availability**. The engagement is *licence-aware composition*: EFP/MPEG-TS (MIT) are safe to embed;
+  SPOT (AGPL-3.0) is safe to **operate internally or to fork publicly**, and unsafe as a silent
+  dependency of a hosted product. 🔴 **This is the first region where this KB can price an engagement
+  on the licence rather than on the feature.**
+
+### APAC
+
+- 🥇🥇 **The region's substrate in this pass is the 8 frozen rows now published, not a new find.** Of
+  the 34 read-but-unpublished bodies paid off this pass, **8 are APAC** — against **0 North America and
+  0 LATAM**. ⚠️ **That is a property of what pass 185 probed, not of the region**, and it is said here
+  so the ratio is not read as coverage.
+- 🔴 **A MEASURED ZERO ON THIS PASS'S OWN AXES.** Of the **15** organisations whose grant files were
+  read this pass, **0 are APAC**. The `type:org` vocabulary terms (`newsroom lab`, `digital products`,
+  `audience`, `product and technology`, `innovation lab`) are **English-language self-descriptions**,
+  and `Trend 903` says an English noun is not a global probe. **The absence is the probe's, and the
+  next pass has the fix: run the same five terms in Japanese, Korean and Bahasa.**
+- **Regulation — the fastest-moving layer of the four, and the only one where labelling is already
+  binding in places.** † Latham & Watkins (September 2026) records *"a significant acceleration in the
+  enactment of AI regulation across the Asia-Pacific"* with **diverging** national approaches,
+  including **South Korea's risk-based AI law**. † **Vietnam's Law No. 134/2025/QH15 on Artificial
+  Intelligence took effect in March 2026** (already carried by this KB). † Bower Group reports that
+  **several Indo-Pacific countries have had mandatory AI-content labelling since 2025** and the region
+  **remains far from harmonised**. † IAPP's year-end review says regional AI governance moved **from
+  voluntary frameworks to binding duties during 2026**. † **ACMA** published an *AI in media* paper in
+  April 2026. † eMarketer puts adoption strongest in **China, India and Southeast Asia**, with mature
+  markets slower; a 2025 study found **>80 % of Southeast Asian newsrooms still in early adoption**.
+- **Opportunity for the studio:** APAC is the only region where **labelling is a build requirement
+  today rather than a 2026–27 forecast**, and it is **unharmonised** — so the product is a
+  *per-jurisdiction labelling and provenance layer*, not one global switch. 🔴 **And the honest
+  precondition: this KB cannot currently find APAC repositories with English probes, so an APAC
+  engagement starts with a vocabulary fix, not a catalogue lookup.**
+
+### LATAM
+
+- 🥇🥇🥇 **THE GLOBO-ONLY RESULT IS BROKEN, BY ONE ORGANISATION, AND IT IS PLACED BY ITS OWN GRANT
+  FILE.** `FolhaSP` — **Folha de S.Paulo** — holds **9 repositories, 3 with a grant, 2 of them MIT**,
+  and `mysql-strict-disabled` (1,055 B) names **`Grupo Folha`**. 🥇 **Four passes asked for one
+  non-Globo LATAM media organisation with a permissive repository, placed by the grant file and not by
+  the query. This is it.** ⚠️ **The repositories themselves are infrastructure, not media** — a W3C
+  markup-validator container and a MySQL strict-mode switch, last pushed **2016**. **The organisation
+  is the finding; the code is not a starting point.**
+- 🔴 **AND THE SEALED BAR WAS `≥ 3`, SO `186-P3` IS REFUTED AT 1.** Ten `type:org` probes — `clarin`,
+  `televisa`, `caracol`, `rcn`, `grupoabril`, `folha`, `uol`, `terra`, `cisneros`, `medcom` — returned
+  **one** permissive LATAM media organisation. **`grupoabril` returned 0 results.** `clarin` returned
+  **41** organisations of which the top 14 are the European **CLARIN** research infrastructure, not
+  Clarín Argentina (`Trend 901`: a brand name is not a GitHub organisation). `terra` returned **4,031**
+  — Terraform. 🔴 **`televisa-univision` exists, holds 2 repositories, and neither has any grant file
+  on 15 spellings; `uol` and `deltafolha` publish only GPL-3.0, whose grant file names the FSF.**
+- 🥇🥇 **So the absence is now measured TWICE and is publishable as a property of the region's
+  publishing behaviour:** LATAM media organisations **do** publish — Folha's data arm `deltafolha`
+  ships election and census analysis, `uol/geo-br` has 50★ — **but they publish under GPL-3.0 or under
+  no licence at all.** ⚠️ **That is not a smaller version of the EMEA pattern; it is the opposite one.**
+- **Regulation — the region whose instruments this KB already carries, and the sweep found nothing
+  newer.** † **Peru** is furthest along: the regulation of **Law 31814** took effect **January 2026**,
+  risk-based, covering AI-generated *or edited* content. † **Mexico**'s AI amendments to copyright,
+  labour and film law were approved by both chambers in April 2026, with the **2026-05-14 reform to the
+  LFDA and LFT** and the **LFCA of 22 May 2026** already in this KB. † **Brazil's PL 2338/2023** was
+  given urgency in the Chamber on **16 December 2026**. † Baker McKenzie: no country yet has a mature,
+  harmonised regime, and **deepfakes and synthetic media are becoming enforcement priorities**.
+  † Aspen Digital's *Mind the Gap* (January 2026) points to **LatAm-GPT**, a regional open LLM backed
+  by public institutions, universities and media organisations.
+- **Opportunity for the studio:** the licensing fact is the commercial one. 🔴 **A LATAM media
+  engagement cannot be built by embedding the region's own open source, because the region's own open
+  source is copyleft or unlicensed.** The realistic shapes are **(a)** build on EMEA/North America
+  permissive substrate and localise, **(b)** operate GPL/AGPL code as an internal service where the
+  obligation is containable, or **(c)** the highest-value and least-crowded: **negotiate a relicence
+  with a willing publisher** — `FolhaSP` has demonstrated it will ship MIT, which makes it the single
+  most plausible counterparty in the region.
+
+
+## Pass 186 (2026-12-27) — cross-region reading: **the channel that placed last pass's rows reads one licence family, and the regions now differ by what they LICENSE rather than by what they publish**
+
+1. 🥇🥇🥇 **The pass's finding is about an instrument, and it changes every regional claim built on
+   that instrument.** `Pattern 551` — place a repository by its own grant file — was published one
+   pass ago as the channel that *"cannot be inferred"*. Measured over **81** grant files in **15**
+   organisations: it names an organisation in **40**. **Permissive families 40/69 = 58.0 %; copyleft
+   families 0/12 = 0.0 %.** 🔴 **Every GPL/AGPL body names the Free Software Foundation, because the
+   licence prints its own copyright line.** The channel is real and its domain is **permissive grant
+   files**, which is a much smaller population than "repositories with a licence".
+2. 🥇🥇🥇 **The regional consequence is not symmetric, and it inverts the usual reading.** EMEA's
+   substrate is **permissive and therefore placeable** (Edgeware AB, AudienceProject A/S, travel
+   audience, Deutsche Welle). LATAM's substrate is **copyleft or unlicensed and therefore NOT
+   placeable by this channel at all** — `uol/geo-br`, `deltafolha/voz_delas_folha` and `FolhaSP/mosaico`
+   are Brazilian beyond reasonable doubt and **this KB will not write that in a grant-file-derived
+   region cell.** 🔴 **A region that publishes under the GPL is invisible to the very channel this KB
+   adopted to place regions.** ⚠️ **That is a measurement artefact with a commercial shadow: the
+   region most likely to be under-catalogued here is the one whose licensing culture is copyleft.**
+3. 🥇🥇 **The regulatory clock has stopped being the thing that separates the regions.** Four passes of
+   this KB have leaned on a *"LATAM lags on instruments"* reading. This pass's sweep returns, for
+   LATAM, **Peru's Law 31814 regulation in force since January 2026**, **Mexico's 2026-05-14 LFDA/LFT
+   reform and the LFCA of 22 May 2026**, and **PL 2338/2023 under urgency since 16 December 2026** —
+   **and this KB already carries all of them.** Meanwhile APAC has **binding labelling in several
+   jurisdictions since 2025** and North America still has **union contracts in place of statute**.
+   🔴 **Ranked by instrument density the order is EMEA > APAC > LATAM > North America, and North
+   America is last.** **The separator is no longer the clock; it is the licence.**
+4. 🔴 **`186-P5` is scored PARTIAL, and the defect is mine and structural.** The sealed clause read
+   *"LATAM's newest named instrument is still Brazil's PL 2338/2023"*. **That was false at the moment
+   it was sealed**, against this KB's own files — Peru (January 2026) and Mexico (May 2026) were
+   already carried, at 17 and 36 occurrences. The clause's own **falsifier** asked a different
+   question — *"any 2026 LATAM instrument this KB does not already carry"* — and that one is **not
+   triggered**: the sweep found nothing new. 🥇🥇🥇 **`186-D2`: a clause and its falsifier measured
+   different things, and the clause was written from a memory of the corpus in the very pass whose
+   headline is that denominators must be re-derived from the corpus. Grepping the tree costs zero
+   network and would have caught it before the seal.**
+5. 🥇 **What each region actually contributed, stated as a ledger rather than as coverage.**
+   North America: **3 organisations, 32 grant files, a corporate-parent disclosure.** EMEA:
+   **4 organisations, 36 grant files, the only broadcast-transport stack and the only AGPL exposure
+   worth pricing.** APAC: **0 new organisations and 8 published from the frozen debt — a measured zero
+   on this pass's English-language probes.** LATAM: **1 organisation, 3 grant files, and the four-pass
+   question answered at `n=1` against a bar of 3.** ⚠️ **The four numbers do not sum to a coverage
+   claim and are not presented as one** (`Trend 904`).
+6. 🔴 **Nomination for `187`, carried from `186-P3`'s refutation: do not re-ask the LATAM question in
+   English.** Three passes have now probed LATAM media logins in English and Portuguese/Spanish brand
+   spellings. **The next probe that could move it is `type:org` on the region's SELF-DESCRIPTION
+   vocabulary in Portuguese and Spanish** — `laboratório`, `inovação`, `dados`, `produtos digitais`,
+   `núcleo de tecnologia` — **the `Trend 910` method applied in the region's own language.**

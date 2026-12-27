@@ -16807,3 +16807,99 @@ checker. **Publishing it while excluding it from the relevance figure is the hon
 alternative is a 33.3 % media share that quietly counts cluster probes as broadcast infrastructure
 (`Trend 904`, `Pattern 548` step 6).
 
+
+## Pass 186 (2026-12-27) — the PUBLICATION-DEBT plane: **paying the 34, and the broadcast-transport stack whose organisation name points at the wrong continent**
+
+> Licence cells are read from the file as **bytes** (`178-D1`), family by flattened grant string
+> (`167-R5`), and an MIT verb inside a ≥3,000 B Apache body is treated as a vendored appendix, not a
+> grant (`Pattern 552` / `185-F2`).
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [OwnZones/efp](https://github.com/OwnZones/efp) | ✅ **MIT** — 1,068 B, read (`master/LICENSE`) | 39★ | 2025-04-15 | EMEA | A framing protocol bridging the gap between elementary stream data and transport protocols. |
+| [OwnZones/mpegts](https://github.com/OwnZones/mpegts) | ✅ **MIT** — 1,064 B, read (`master/LICENSE`) | 23★ | 2024-06-19 | EMEA | A C++ library for multiplexing and de-multiplexing MPEG-TS |
+| [OwnZones/efpbond](https://github.com/OwnZones/efpbond) | ✅ **MIT** — 1,084 B, read (`master/LICENSE.md`) | 4★ | 2025-01-24 | EMEA | EFPBond is a plug-in for EFP (https://github.com/agilecontent/efp) that enables you to bond network interfaces for increased throughput, 1+n protectio |
+| [OwnZones/efpsignal](https://github.com/OwnZones/efpsignal) | ✅ **MIT** — 1,079 B, read (`master/LICENSE.md`) | 0★ | 2025-01-24 | EMEA | EFPSignal is part of the ElasticFrameProtocol (https://github.com/agilecontent/efp) used when declaring and signaling content in a EFP stream. |
+| [OwnZones/rist-cpp](https://github.com/OwnZones/rist-cpp) | ✅ **BSD** — 1,319 B, read (`master/COPYING`) | 0★ | 2024-01-24 | EMEA | This is a forked project from |
+| [audienceproject/spark-dynamodb](https://github.com/audienceproject/spark-dynamodb) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`) | 174★ | 2021-03-06 | EMEA | Plug-and-play implementation of an Apache Spark custom data source for AWS DynamoDB. |
+| [audienceproject/crossbow](https://github.com/audienceproject/crossbow) | ✅ **MIT** — 1,072 B, read (`master/LICENSE`) | 46★ | 2026-10-29 | EMEA | Single node, in-memory DataFrame analytics library. |
+| [audienceproject/tcf-parser-java](https://github.com/audienceproject/tcf-parser-java) | ✅ **MIT** — 1,072 B, read (`master/LICENSE`) | 2★ | 2020-03-31 | EMEA | Java implementation of the Transparency and Consent Framework 2.0 |
+| [audienceproject/userreport-ios-sdk](https://github.com/audienceproject/userreport-ios-sdk) | ✅ **Apache-2.0** — 10,243 B, read (`master/LICENSE`) | 4★ | 2024-08-12 | EMEA | Brings UserReport capabilities to native iOS applications |
+| [travelaudience/go-iabtcf](https://github.com/travelaudience/go-iabtcf) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`) | 6★ | 2026-02-26 | EMEA | A Golang implementation of the IAB Transparency and Consent String (TC String) v2.0 |
+| [travelaudience/go-sx](https://github.com/travelaudience/go-sx) | ✅ **MIT** — 1,093 B, read (`master/LICENSE.txt`) | 173★ | 2026-07-06 | EMEA | Simple SQL extensions for Go |
+| [travelaudience/go-promhttp](https://github.com/travelaudience/go-promhttp) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`) | 25★ | 2023-05-15 | EMEA | wrappers around the http package objects for monitoring with Prometheus |
+| [HBOCodeLabs/infratest](https://github.com/HBOCodeLabs/infratest) | ✅ **MIT** — 1,084 B, read (`main/LICENSE`) | 19★ | 2024-11-11 | North America | A Golang library for testing infrastructure in automated ways. |
+| [HBOCodeLabs/pseudoloc](https://github.com/HBOCodeLabs/pseudoloc) | ✅ **ISC** — 738 B, read (`master/LICENSE`) | 0★ | 2016-11-16 | North America | Library for performing various methods of pseudo localization on JSON and PO files |
+| [HBOCodeLabs/istanbul-reporter-html-monorepo](https://github.com/HBOCodeLabs/istanbul-reporter-html-monorepo) | ✅ **MIT** — 1,075 B, read (`main/LICENSE`) | 4★ | 2021-08-23 | North America | An alternate HTML reporter for Istanbul/nyc, intended for multi-project monorepos. |
+| [HBOCodeLabs/pull-request-details-action](https://github.com/HBOCodeLabs/pull-request-details-action) | ✅ **MIT** — 1,075 B, read (`main/LICENSE`) | 2★ | 2023-05-04 | North America | Retrieve the branch details of a specific pull request. |
+| [FolhaSP/docker-w3c-markup-validator](https://github.com/FolhaSP/docker-w3c-markup-validator) | ✅ **MIT** — 1,079 B, read (`master/LICENSE`) | 1★ | 2016-07-14 | LATAM | Docker container with W3C Markup Validator |
+| [FolhaSP/mysql-strict-disabled](https://github.com/FolhaSP/mysql-strict-disabled) | ✅ **MIT** — 1,055 B, read (`master/LICENSE.md`) | 0★ | 2016-12-24 | LATAM | Simple MySQL Docker with strict mode disabled |
+
+🥇🥇🥇 **`186-F5` — `OwnZones` IS AN EMEA ORGANISATION AND ONLY ITS GRANT FILES SAY SO.** The login
+reads as a US media-supply-chain brand. Its grant files name **`Edgeware AB`** and, on two of them,
+**`Edgeware AB, Agile Content 2021-2022`** — a Swedish company and its Spanish acquirer. **Nothing in
+the login, the repository names or the READMEs carries that.** 🔴 **Had this pass placed by the query
+that found the organisation, five broadcast-transport repositories would have been filed under North
+America.** This is `Pattern 551` earning its keep and `168-R7` being obeyed rather than quoted.
+
+🥇🥇 **The EFP family is the most media-specific permissive find of this pass.** `OwnZones/efp`
+(**MIT, 1,068 B**, 39★) is the **Elastic Frame Protocol** — framing elementary-stream data for network
+transport — with `efpbond` (link bonding), `efpsignal` (signalling) and `mpegts` (a C++ MPEG-TS
+mux/demux) beside it. **Four MIT repositories that do one broadcast job each**, which is exactly the
+shape a studio composes against.
+
+⚠️ **`OwnZones/rist-cpp` is in the table and its region is NOT read from its own grant file.** The
+body (BSD, 1,319 B) names **`VideoLAN and librist authors`** — a **vendored upstream grant**. It
+places VideoLAN, not OwnZones. 🔴 **A grant file copied from upstream answers a question about the
+upstream project.** Counted in this pass's `VENDORED-UPSTREAM` class, never as a placement.
+
+### Paying the publication debt — the 34 bodies read by pass 185 and published by nobody
+
+🥇🥇🥇 **`186-F6` — these 34 repositories had their licence files read, byte-measured, family-resolved
+and region-placed, and then appeared in NO table of this KB.** Publishing them cost **zero network
+calls**: every body was already committed under `compose/code/`. ⚠️ **Pass 185's nomination called
+them "33". The frozen file holds 34, and all 34 were still absent** — the fourteenth reproduction of
+`Trend 851`, in the one figure the pass was named after.
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [abcnews/elections-us2020-electoral-college](https://github.com/abcnews/elections-us2020-electoral-college) | ✅ **MIT** — 1,075 B, read (`master/LICENSE`) | 4★ | 2024-07-15 | APAC |  — US -- ABC News. Pass 183 probed `abcnews-au` (Australia). |
+| [abcnews/geocoder](https://github.com/abcnews/geocoder) | ✅ **MIT** — 1,075 B, read (`master/LICENSE`) | 7★ | 2024-12-05 | APAC | Browser based address lookup and geocoding based on GNAF data — US -- ABC News. Pass 183 probed `abcnews-au` (Australia). |
+| [abcnews/hey-stranger](https://github.com/abcnews/hey-stranger) | ✅ **MIT** — 1,075 B, read (`main/LICENSE`) | 4★ | 2024-03-06 | APAC | Hey, stranger! What's on your phone? — US -- ABC News. Pass 183 probed `abcnews-au` (Australia). |
+| [abcnews/interactive-income-inequality](https://github.com/abcnews/interactive-income-inequality) | ✅ **MIT** — 1,080 B, read (`master/LICENSE`) | 4★ | 2023-03-15 | APAC | Income comparisons across Australia — US -- ABC News. Pass 183 probed `abcnews-au` (Australia). |
+| [ptstaiwan/island20](https://github.com/ptstaiwan/island20) | ✅ **MIT** — 1,089 B, read (`master/LICENSE`) | 0★ | 2023-03-03 | APAC | Our Island — Taiwan -- PTS. |
+| [ptstaiwan/mental_disorder](https://github.com/ptstaiwan/mental_disorder) | ✅ **MIT** — 1,117 B, read (`master/LICENSE.md`) | 1★ | 2023-01-04 | APAC | Website — Taiwan -- PTS. |
+| [ptstaiwan/pts-data](https://github.com/ptstaiwan/pts-data) | ✅ **MIT** — 1,089 B, read (`master/LICENSE`) | 13★ | 2020-11-02 | APAC |  — Taiwan -- PTS. |
+| [ptstaiwan/ptstaiwan.github.io](https://github.com/ptstaiwan/ptstaiwan.github.io) | ✅ **MIT** — 1,089 B, read (`master/LICENSE`) | 0★ | 2024-04-26 | APAC |  — Taiwan -- PTS. |
+| [SRGSSR/playsrg-apple](https://github.com/SRGSSR/playsrg-apple) | ✅ **MIT** — 1,045 B, read (`main/LICENSE`) | 56★ | 2026-11-17 | EMEA | The Play SRG applications for iOS and tvOS — Switzerland -- SRG SSR. |
+| [Yleisradio/docker-robotframework](https://github.com/Yleisradio/docker-robotframework) | ✅ **MIT** — 1,074 B, read (`master/LICENCE.txt`) | 13★ | 2020-02-24 | EMEA | Robot framework Docker-image for UI-tests — Finland -- Yle. Pass 183 GUESSED `yle` and got a 422. |
+| [Yleisradio/http-kit-aws4](https://github.com/Yleisradio/http-kit-aws4) | ✅ **MIT** — 1,085 B, read (`master/LICENSE.txt`) | 8★ | 2023-10-04 | EMEA | [OBSOLETE] AWS Request Signing v4 for http-kit — Finland -- Yle. Pass 183 GUESSED `yle` and got a 422. |
+| [Yleisradio/yle-aws-role](https://github.com/Yleisradio/yle-aws-role) | ✅ **MIT** — 1,085 B, read (`master/LICENSE.txt`) | 11★ | 2020-01-28 | EMEA | Tooling to help to assume AWS IAM roles — Finland -- Yle. Pass 183 GUESSED `yle` and got a 422. |
+| [Yleisradio/yle-nginx-clojure](https://github.com/Yleisradio/yle-nginx-clojure) | ✅ **MIT** — 1,085 B, read (`master/LICENSE.txt`) | 6★ | 2022-06-06 | EMEA | Yle Nginx with Nginx-Clojure — Finland -- Yle. Pass 183 GUESSED `yle` and got a 422. |
+| [Yleisradio/yle_tf](https://github.com/Yleisradio/yle_tf) | ✅ **MIT** — 1,085 B, read (`master/LICENSE.txt`) | 49★ | 2021-11-26 | EMEA | Tooling for Terraform to support environments, hooks, etc. — Finland -- Yle. Pass 183 GUESSED `yle` and got a 422. |
+| [bayerischer-rundfunk/android-env-picker](https://github.com/bayerischer-rundfunk/android-env-picker) | ✅ **Apache** — 11,356 B, read (`master/LICENSE.txt`) | 8★ | 2022-05-01 | EMEA |  — Germany -- Bayerischer Rundfunk, an ARD member. |
+| [drdk/dr-common-ironmq](https://github.com/drdk/dr-common-ironmq) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`) | 0★ | 2022-12-08 | EMEA |  — Denmark -- DR. |
+| [drdk/dr-common-monitoring](https://github.com/drdk/dr-common-monitoring) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`) | 0★ | 2023-08-11 | EMEA |  — Denmark -- DR. |
+| [drdk/dr-common-restclient](https://github.com/drdk/dr-common-restclient) | ✅ **MIT** — 1,093 B, read (`development/LICENSE`) | 0★ | 2022-12-08 | EMEA |  — Denmark -- DR. |
+| [drdk/marvin-opensource](https://github.com/drdk/marvin-opensource) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`) | 2★ | 2018-02-08 | EMEA |  — Denmark -- DR. |
+| [drdk/mongo-connector-drip](https://github.com/drdk/mongo-connector-drip) | ✅ **Apache** — 11,357 B, read (`master/LICENSE`) | 1★ | 2017-03-30 | EMEA | Adjusted version of MongoConnector that communicates with DRIP. — Denmark -- DR. |
+| [nrkno/Quibble](https://github.com/nrkno/Quibble) | ✅ **MIT** — 1,085 B, read (`master/LICENSE`) | 57★ | 2023-07-13 | EMEA | JSON diff tool for .NET — Norway -- NRK. |
+| [nrkno/Quibble.Xunit](https://github.com/nrkno/Quibble.Xunit) | ✅ **MIT** — 1,085 B, read (`master/LICENSE`) | 40★ | 2023-07-19 | EMEA | XUnit-like asserts for text strings with JSON content. — Norway -- NRK. |
+| [nrkno/core-components](https://github.com/nrkno/core-components) | ✅ **MIT** — 1,085 B, read (`master/LICENSE`) | 118★ | 2024-04-08 | EMEA | Accessible and lightweight Javascript components — Norway -- NRK. |
+| [nrkno/terraform-provider-lastpass](https://github.com/nrkno/terraform-provider-lastpass) | ✅ **Apache** — 11,357 B, read (`master/LICENSE`) | 59★ | 2023-05-06 | EMEA | Terraform Lastpass provider — Norway -- NRK. |
+| [nrkno/yr-cachyr](https://github.com/nrkno/yr-cachyr) | ✅ **MIT** — 1,071 B, read (`master/LICENSE`) | 123★ | 2020-12-01 | EMEA | A small key-value data cache for iOS, macOS and tvOS, written in Swift. — Norway -- NRK. |
+| [sveriges-utbildningsradio/npf-blog-theme](https://github.com/sveriges-utbildningsradio/npf-blog-theme) | ✅ **MIT** — 1,068 B, read (`master/LICENSE.md`) | 0★ | 2019-02-21 | EMEA |  — Sweden -- UR, the educational broadcaster. |
+| [sveriges-utbildningsradio/ur-mobster](https://github.com/sveriges-utbildningsradio/ur-mobster) | ✅ **MIT** — 1,104 B, read (`master/LICENSE`) | 7★ | 2022-12-15 | EMEA | Mob programming app that helps you keep track of time, breaks and whose turn it is. — Sweden -- UR, the educational broadcaster. |
+| [svt/graphql-defragmentizer](https://github.com/svt/graphql-defragmentizer) | ✅ **MIT** — 1,083 B, read (`master/LICENSE`) | 12★ | 2023-03-31 | EMEA | Library for building GraphQL queries from fragments. Goes nicely with React. — Sweden -- Sveriges Television. |
+| [svt/staticsrv](https://github.com/svt/staticsrv) | ✅ **Apache** — 10,888 B, read (`master/LICENSE`) | 11★ | 2024-09-17 | EMEA | Light-weight static file hosting server designed for kubernetes. — Sweden -- Sveriges Television. |
+| [swisstxt/aws-session](https://github.com/swisstxt/aws-session) | ✅ **BSD** — 1,305 B, read (`master/LICENSE`) | 1★ | 2023-01-12 | EMEA | AWS temporary session token script to use MFA with CLI tools — Switzerland -- SWISS TXT, an SRG SSR subsidiary. |
+| [swisstxt/cloudstack-cloud-controller-manager](https://github.com/swisstxt/cloudstack-cloud-controller-manager) | ✅ **UNKNOWN** — 0 B, read (`master/?`) | 8★ | 2019-09-20 | EMEA | This project is no longer maintained. Please migrate to https://github.com/apache/cloudstack-kubernetes-provid — Switzerland -- SWISS TXT, an SRG SSR subsidiary. |
+| [swisstxt/cloudstack-nagios](https://github.com/swisstxt/cloudstack-nagios) | ✅ **MIT** — 1,079 B, read (`master/LICENSE.txt`) | 6★ | 2021-09-02 | EMEA | Nagios checks for Cloudstack — Switzerland -- SWISS TXT, an SRG SSR subsidiary. |
+| [swisstxt/gitbook-visitor-authenticator](https://github.com/swisstxt/gitbook-visitor-authenticator) | ✅ **ISC** — 744 B, read (`master/LICENSE`) | 3★ | 2025-12-09 | EMEA |  — Switzerland -- SWISS TXT, an SRG SSR subsidiary. |
+| [swisstxt/http-cache-controller](https://github.com/swisstxt/http-cache-controller) | ✅ **UNKNOWN** — 1,211 B, read (`master/LICENSE.md`) | 3★ | 2023-02-03 | EMEA | a kubernetes http cache controller — Switzerland -- SWISS TXT, an SRG SSR subsidiary. |
+
+🔴 **And the 34 are 8.5 % of the debt, which this pass states rather than banking.** Across the whole
+committed corpus, **401 of 1,193** distinct slugs with a licence body on disk are in no table
+(**33.6 %**). **Publishing 34 does not clear it; it dates it.** ⚠️ **The debt is region-biased in a way
+that matters commercially: the 34 are EMEA 26 / APAC 8 and North America 0 / LATAM 0** — the two
+regions this KB most often reports as thin are not the ones it is failing to publish.

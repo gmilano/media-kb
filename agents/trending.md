@@ -4,6 +4,55 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 186) — 🥇🥇🥇 **the region channel this KB celebrated one pass ago works on one licence family and returns the Free Software Foundation on another, and it was measured on 81 files**
+
+🥇🥇🥇 **`186-F1`, and it retires a channel's reputation rather than a row.** Pass 185 closed on
+`185-F3`: the region of a repository is readable from the **grant file this KB already opens**, and it
+named that `Pattern 551`. It is a real channel and this pass used it on **81 grant files across 15
+organisations**. It is also **licence-family-dependent, and nobody had measured that:**
+
+| population | grant files read | names an ORGANISATION | rate |
+| --- | --- | --- | --- |
+| **permissive** (MIT / Apache-2.0 / BSD / ISC) | 69 | **40** | **58.0 %** |
+| **copyleft** (GPL-3.0 / AGPL-3.0) | 12 | **0** | **0.0 %** |
+| all | 81 | 40 | 49.4 % |
+
+🔴 **All twelve copyleft bodies name `Free Software Foundation, Inc.`** — because the GPL and AGPL
+print their **own** copyright line as part of the licence text. Eleven of the twelve are **34,523 B**
+byte-identical AGPL-3.0 bodies in `dw-innovation`, one is **35,149 B** GPL-3.0 in `FolhaSP`, one
+**35,146 B** in `uol`. **A copyleft repository's grant file tells you the licence and nothing about
+the owner.** ⚠️ **Deutsche Welle is named in exactly 2 of its organisation's 13 grant files; the other
+9 name the FSF.** The channel's reach is therefore not "repositories with a grant file" but
+"repositories with a **permissive** grant file", and the two populations differ by **42 %** here.
+
+⚠️ **And 58.0 % is not 88.9 %, because my own classifier was wrong first.** `186-D3`: version 1 of the
+placeability instrument knew **two** boilerplate classes (the FSF line and the Apache appendix) and
+scored **every other read as a success** — 88.4 % of permissive bodies. Reading the successes by hand
+found **four more classes it had passed**: an **individual person** (15), an **anonymous collective**
+(2 — `the software authors`, `the project contributors`), a **vendored upstream grant** (1 —
+`VideoLAN and librist authors` inside `OwnZones/rist-cpp`, which places VideoLAN) and an **empty
+holder** (1). 🥇🥇🥇 **This is `Trend 909` exactly — a residual class named by a classifier whose
+branches are ordered wrong — reproduced in an instrument written to measure something else, one hour
+after `Trend 909` was published.**
+
+🥇🥇 **`186-F2` — THE UNFILLED-TEMPLATE CLASS IS NOT APACHE-SPECIFIC, AND THAT IS NEW.** `Trend 891`
+recorded the unfilled Apache appendix (`[yyyy] [name of copyright owner]`) at 31.9 % corpus-wide. **MIT
+has the same class, in two distinct literal forms**, both found this pass:
+`travelaudience/tensorflow-export-import-example` (1,069 B) and `travelaudience/kubernetes-utils`
+(1,068 B) ship **`Copyright (c) [year] [fullname]`** verbatim, and
+`dw-innovation/kid2-you-stitch-it-api` (1,055 B) ships **`Copyright (c) 2024`** with **nothing after
+the year**. 🔴 **Three MIT bodies that grant rights to a holder the file never names.**
+
+⚠️ **`186-D4` and `186-D5`, printed because they are the same defect twice more.** The holder regex
+used `[0-9,\-\s]*` for the year run; **`\s` matches a newline**, so on `Copyright (c) 2024\n\nPermission
+is hereby granted…` it walked off the end of the line and returned **the first line of the grant** as
+the holder. Fixing that broke the Apache family in the opposite direction: the **first** occurrence of
+`Copyright` in an Apache-2.0 body is the heading of **section 2**, `Grant of Copyright License.
+Subject to the terms and conditions of…`, so v2 returned that string as the holder for all six Apache
+bodies. The holder is in the **appendix**, which is the **last** occurrence. 🥇🥇 **Three versions of
+nine lines of code, three different wrong answers, every one of them plausible on inspection — and the
+only reason none of them shipped is that the intermediate output was PRINTED** (`168-R1`).
+
 ## 2026-12-27 (pass 185) — 🥇🥇🥇 **the region every row of this pass is placed in came out of the licence file this KB already reads, and the broadcaster pass 184 had to place by inspecting a geocoding dependency says `Australian Broadcasting Corporation` on line three**
 
 🥇🥇🥇 **`185-F3`, and it is a channel, not a row.** Pass 184 recorded `orgs/{org}` as blocked for this

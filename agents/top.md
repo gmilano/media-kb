@@ -15489,3 +15489,67 @@ region is established from the **three MIT/BSD bodies in the same organisation**
 *The Asahi Shimbun Company*. **A placement carried by a sibling file is weaker than one carried by
 the row's own file, and is marked as such here rather than averaged into the total.**
 
+
+## Pass 186 (2026-12-27) — the PUBLICATION-DEBT plane: **the newsroom-AI repositories a studio would most want to reuse are the ones with no grant file at all**
+
+> Region in every row below is the **grant file's own copyright line** (`Pattern 551`), never the
+> login, the writing system (`Trend 888`), the legal-form suffix (`Trend 879`) or the documentation
+> language (`168-R7`). Where the holder is boilerplate, an individual, an unfilled template or a
+> vendored upstream, the cell says **unplaced** instead of guessing.
+> Channel: `raw.githubusercontent.com` over `curl -D -`, last status line (`181-R1`).
+> **`157-R3` was not used — thirty-fifth pass on the unusable list.**
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [dw-innovation/SPOT](https://github.com/dw-innovation/SPOT) | ✅ **AGPL-3.0** — 34,523 B, read (`main/LICENSE`) | 70★ | 2026-12-17 | EMEA | AI assisted geolocation for everyone. Use natural language to search OSM data. |
+| [dw-innovation/SPOT-frontend](https://github.com/dw-innovation/SPOT-frontend) | ✅ **AGPL-3.0** — 34,523 B, read (`main/LICENSE`) | 4★ | 2026-12-15 | EMEA | A NextJS frontend for the KID2 Spot application. |
+| [dw-innovation/SPOT-central-nlp-api](https://github.com/dw-innovation/SPOT-central-nlp-api) | ✅ **AGPL-3.0** — 34,523 B, read (`main/LICENSE`) | 1★ | 2026-12-15 | EMEA | API for processing requests to SPOT. |
+| [dw-innovation/SPOT-osm-tag-search-api](https://github.com/dw-innovation/SPOT-osm-tag-search-api) | ✅ **AGPL-3.0** — 34,523 B, read (`main/LICENSE`) | 1★ | 2026-12-15 | EMEA | A search engine to search matching OSM tags and bundles. |
+| [dw-innovation/kid2-you-stitch-it-frontend](https://github.com/dw-innovation/kid2-you-stitch-it-frontend) | ✅ **MIT** — 1,061 B, read (`main/LICENSE`) | 5★ | 2025-09-30 | EMEA | Frontend interface for video-based panorama stitching |
+| [dw-innovation/kid2-you-stitch-it-api](https://github.com/dw-innovation/kid2-you-stitch-it-api) | ✅ **MIT** — 1,055 B, read (`main/LICENSE.md`) | 1★ | 2025-09-30 | EMEA | Panorama Stitching API for KID2 project "You Stitch It!" |
+| [dw-innovation/go-verify-game](https://github.com/dw-innovation/go-verify-game) | ✅ **MIT** — 1,071 B, read (`main/LICENSE.txt`) | 3★ | 2022-09-19 | EMEA | Public repository for Go Verify: A verification game |
+| [LocalAtBrown/article-rec-api](https://github.com/LocalAtBrown/article-rec-api) | ✅ **MIT** — 1,093 B, read (`main/LICENSE`) | 1★ | 2022-10-17 | North America | Serving API for the Local News Lab article recommender (no repo description; role read from the sibling `article-rec-training-job` and `article-rec-db`) |
+| [LocalAtBrown/article-rec-training-job](https://github.com/LocalAtBrown/article-rec-training-job) | ✅ **MIT** — 1,093 B, read (`main/LICENSE`) | 0★ | 2024-01-30 | North America | Training job for the article recommender — the model side of the same stack |
+| [LocalAtBrown/ata-pipeline0](https://github.com/LocalAtBrown/ata-pipeline0) | ✅ **MIT** — 1,093 B, read (`main/LICENSE`) | 0★ | 2024-03-05 | North America | Snowplow to Postgres data processing. |
+| [LocalAtBrown/ata-pipeline1](https://github.com/LocalAtBrown/ata-pipeline1) | ✅ **MIT** — 1,070 B, read (`main/LICENSE`) | 1★ | 2023-04-17 | North America | Stage 1 of the Analytics-to-Action pipeline (Snowplow events → features) |
+| [LocalAtBrown/ata-api](https://github.com/LocalAtBrown/ata-api) | ✅ **MIT** — 1,070 B, read (`main/LICENSE`) | 0★ | 2024-03-05 | North America | Read API over the Analytics-to-Action store |
+| [LocalAtBrown/ata-db-models](https://github.com/LocalAtBrown/ata-db-models) | ✅ **MIT** — 1,070 B, read (`main/LICENSE`) | 0★ | 2024-03-05 | North America | SQLModel schema shared by the ATA pipeline and API |
+| [LocalAtBrown/ata-wp-plugin](https://github.com/LocalAtBrown/ata-wp-plugin) | ✅ **MIT** — 1,093 B, read (`main/LICENSE`) | 0★ | 2024-02-28 | North America | Wordpress plugin for Automating the Ask. |
+| [Verso-Lab/big-if-true-plugin](https://github.com/Verso-Lab/big-if-true-plugin) | ✅ **MIT** — 1,070 B, read (`main/LICENSE`) | 5★ | 2026-09-25 | 🔴 **unplaced** (Verso Lab LLC -- legal form only, Trend 879) | Big If True: a claim-by-claim fact-checking plugin for Claude, by Verso |
+| [nebraska-journalism-ai/nebraska-elections-data-archive](https://github.com/nebraska-journalism-ai/nebraska-elections-data-archive) | ✅ **MIT** — 1,067 B, read (`main/LICENSE`) | 1★ | 2026-12-23 | North America | Tidy, analysis-ready CSVs extracted from Nebraska Secretary of State canvass books, 2000-2026, with President, Governor, U.S. Senate and House back to |
+| [nebraska-journalism-ai/nebraska-election-results](https://github.com/nebraska-journalism-ai/nebraska-election-results) | ✅ **MIT** — 1,101 B, read (`main/LICENSE`) | 0★ | 2026-12-23 | North America | Election-results scraper and published dataset |
+| [nebraska-journalism-ai/nebraska-general-fund](https://github.com/nebraska-journalism-ai/nebraska-general-fund) | ✅ **MIT** — 1,101 B, read (`main/LICENSE`) | 0★ | 2026-12-16 | North America | State general-fund receipts tracker |
+| [nebraska-journalism-ai/app-template](https://github.com/nebraska-journalism-ai/app-template) | ✅ **MIT** — 1,101 B, read (`main/LICENSE`) | 0★ | 2026-12-16 | North America | Template repo the workshop forks for each data app — MIT by default, which is why 19 of 21 repos carry a grant |
+
+🥇🥇🥇 **`186-F3` — DEUTSCHE WELLE LICENSES ITS PRODUCTS AND NOT ITS RESEARCH, AND THE SPLIT IS
+CLEAN.** `dw-innovation` holds **33** repositories. **13 carry a grant file; 20 do not.** The split is
+not random and it is not about age: **every one of the nine EDITORIAL-AI repositories is unlicensed,
+0 of 9** — subjectivity detection, a credibility matcher, two bias classifiers from the AI
+fellowship, a VeraAI subjectivity backend, a summariser, a speaker tool, a podcast producer and
+`disinfo-demasked`. **The licensed 13 are the SPOT geolocation stack (AGPL-3.0) and the KID2
+panorama/verification tools (MIT)** — the product-shaped output. 🔴 **The part of a newsroom's AI
+work a studio could most directly reuse is precisely the part it may not reuse.**
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [dw-innovation/news_subjectivity](https://github.com/dw-innovation/news_subjectivity) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 1★ | 2023-07-11 | EMEA |  |
+| [dw-innovation/credibility-matcher](https://github.com/dw-innovation/credibility-matcher) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2023-01-10 | EMEA |  |
+| [dw-innovation/ai-fellowship-bias-classifier](https://github.com/dw-innovation/ai-fellowship-bias-classifier) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2023-08-01 | EMEA |  |
+| [dw-innovation/ai-fellowship-debiaser](https://github.com/dw-innovation/ai-fellowship-debiaser) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2023-07-31 | EMEA |  |
+| [dw-innovation/veraai-backend-subjectivity](https://github.com/dw-innovation/veraai-backend-subjectivity) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2024-11-21 | EMEA |  |
+| [dw-innovation/DW-Summarizer](https://github.com/dw-innovation/DW-Summarizer) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2024-02-23 | EMEA | A wrapper SwiftUI app to develop and test the SelmaKit Swift package. |
+| [dw-innovation/DW-Speaker](https://github.com/dw-innovation/DW-Speaker) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2024-03-19 | EMEA | A macOS application that provides an UI to render text into speech. It allows to adjust parameters that influence the generated speech |
+| [dw-innovation/Podcast-Producer](https://github.com/dw-innovation/Podcast-Producer) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 3★ | 2024-03-19 | EMEA |  |
+| [dw-innovation/disinfo-demasked](https://github.com/dw-innovation/disinfo-demasked) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 1★ | 2024-09-18 | EMEA | The respository for all ML experiments referenced on https://disinfo-demasked.com |
+
+⚠️ **Those nine rows are published as a MEASURED ABSENCE, not as a catalogue of things to build on.**
+Each was probed on **15 spellings** across `LICENSE`/`LICENCE`/`License`/`license`/`COPYING` with
+three extensions and both cases (`170-R9`/`48-L3`). **A 404 on all fifteen is the finding.** None is
+usable by Globant; they are listed so the next pass does not re-probe them, and so the absence has a
+date against it.
+
+🥇🥇 **`nebraska-journalism-ai` is the freshest media organisation in 186 passes and the licensing is
+STRUCTURAL.** 19 of its 21 repositories carry an MIT grant, every push falls in **2026-12-15 … 12-23**,
+and the reason is visible in the tree: **`app-template` and `data-template` ship the MIT file, and
+every data app is forked from them.** 🔴 **A default in a template is worth more than a policy in a
+handbook** — and it is why this is the only newsroom organisation this pass found at a >90 % grant rate.

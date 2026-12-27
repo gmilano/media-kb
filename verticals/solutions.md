@@ -9537,3 +9537,32 @@ probe found **four more** — `globoi`, `Infoglobo`, `RedeGlobo`, `mediatechlab`
 one company.** None of the four is platform-shaped, so this file gains nothing from them; `intel/market.md`
 does (`Trend 911`).
 
+
+## Pass 186 (2026-12-27) — the PUBLICATION-DEBT plane: **one orchestration GUI, and four platform-shaped candidates that a read of the grant file disqualifies**
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [OwnZones/orchestration-gui](https://github.com/OwnZones/orchestration-gui) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE.md`) | 1★ | 2026-02-02 | EMEA | Production-orchestration GUI for live broadcast workflows (no repo description; role read from the Apache-2.0 body and the repo tree) |
+| [FolhaSP/mosaico](https://github.com/FolhaSP/mosaico) | ✅ **GPL-3.0** — 35,149 B, read (`main/LICENSE.md`) | 18★ | 2025-12-03 | LATAM | 🎬 Open-source programmatic video composition framework with AI capabilities for Python |
+| [dw-innovation/SPOT-mobile](https://github.com/dw-innovation/SPOT-mobile) | ✅ **AGPL-3.0** — 34,523 B, read (`main/LICENSE`) | 0★ | 2026-12-17 | EMEA | Android app for SPOT! Not necessary, but now possible for some reason! <3 |
+| [captiv8io/captiv8-affiliate-tracking-journey-tag](https://github.com/captiv8io/captiv8-affiliate-tracking-journey-tag) | ✅ **Apache-2.0** — 11,544 B, read (`master/LICENSE`) | 1★ | 2026-06-10 | 🔴 **unplaced** (Apache appendix UNFILLED) | Captiv8 Affiliate Tracking journey tag for Google Tag Manager (Web) |
+| [uol/geo-br](https://github.com/uol/geo-br) | ✅ **GPL-3.0** — 35,146 B, read (`master/LICENSE`) | 50★ | 2026-04-21 | 🔴 **unplaced** (grant file names the FSF) | A geolocation library developed in Python to retrieve the user's location in Brazil. |
+| [deltafolha/voz_delas_folha](https://github.com/deltafolha/voz_delas_folha) | ✅ **GPL-3.0** — 35,149 B, read (`main/LICENSE`) | 0★ | 2022-11-17 | 🔴 **unplaced** (grant file names the FSF) | Ferramenta que analisa e monitora quantidade de mulheres citadas em textos. |
+| [televisa-univision/video-playlist-service](https://github.com/televisa-univision/video-playlist-service) | 🔴 **no grant file** — 15 spellings probed, 0 hit | 0★ | 2019-09-11 | 🔴 **unplaced** (no grant file) |  |
+
+🥇🥇 **`OwnZones/orchestration-gui` is the only genuinely platform-shaped find of this pass** —
+**Apache-2.0, 11,357 B read** — a production-orchestration GUI for live broadcast workflows, from the
+same **Edgeware AB** stack as the EFP family. ⚠️ **Its Apache appendix is UNFILLED**, so the platform
+is placed by its siblings' MIT bodies, not by its own: **a placement carried by a sibling file is
+weaker than one carried by the row's own file, and is marked as such here rather than averaged in.**
+
+🔴 **`FolhaSP/mosaico` and `deltafolha/voz_delas_folha` and `uol/geo-br` are GPL-3.0 and their grant
+files CANNOT place them.** All three name **the Free Software Foundation** — because the GPL prints
+its own copyright line as part of the licence text. **They are Brazilian beyond reasonable doubt and
+this KB will not write that in a region cell derived from a grant file, because the grant file does
+not say it** (`186-F1`, `Pattern 555`).
+
+⚠️ **`televisa-univision` holds two repositories, neither with any grant file, both last pushed in
+2017–2019.** It is published as a measured absence: **the largest Spanish-language broadcaster in the
+world has no permissive substrate on GitHub under that login**, and that is a fact about the region's
+opportunity, not a gap in the probe — fifteen spellings were tried on both.

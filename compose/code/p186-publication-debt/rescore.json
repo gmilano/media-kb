@@ -1,0 +1,41 @@
+{
+ "causes": {
+  "CRLF line endings": 1,
+  "double space before the grant": 6,
+  "non-canonical TITLE line": 46,
+  "second copyright line": 21,
+  "trailing space on a line": 2,
+  "unexplained": 51
+ },
+ "results": {
+  "Pattern 552 CLEANED :: all committed": {
+   "exact": 340,
+   "rate": 72.0,
+   "scoreable": 472,
+   "unscoreable": 55
+  },
+  "Pattern 552 CLEANED :: distinct (repo,content)": {
+   "exact": 322,
+   "rate": 71.7,
+   "scoreable": 449,
+   "unscoreable": 53
+  },
+  "grant-verb only (CONTAMINATED, 167-R5) :: all committed": {
+   "exact": 340,
+   "rate": 69.7,
+   "scoreable": 488,
+   "unscoreable": 58
+  },
+  "grant-verb only (CONTAMINATED, 167-R5) :: distinct (repo,content)": {
+   "exact": 322,
+   "rate": 69.2,
+   "scoreable": 465,
+   "unscoreable": 56
+  }
+ },
+ "whitespace_causes": [
+  "double space before the grant",
+  "trailing space on a line",
+  "CRLF line endings"
+ ]
+}

@@ -4,6 +4,52 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 186) — 🥇🥇🥇 **cleaning the MIT population moves this KB's own byte screen by +2.5 points, and the residual whitespace class resolves to exactly three literal causes**
+
+🥇🥇 **`186-P2`, re-scored with zero network on the population `Pattern 552` defines.** Pass 185
+established that the flattened grant verb admits **19** Apache bodies and is therefore a test of
+PRESENCE, not of IDENTITY (`Trend 907`). This pass re-scores the byte screen on both populations, with
+this pass's own 81 bodies **excluded** so the instrument does not count its own output (`176-R2`):
+
+| population | n | scoreable | exact | rate |
+| --- | --- | --- | --- | --- |
+| grant-verb only, **contaminated** — all committed | 546 | 488 | 340 | 69.7 % |
+| grant-verb only, **contaminated** — distinct (repo, content) | 521 | 465 | 322 | 69.2 % |
+| **`Pattern 552` cleaned** — all committed | 527 | 472 | 340 | **72.0 %** |
+| **`Pattern 552` cleaned** — distinct (repo, content) | 502 | 449 | 322 | **71.7 %** |
+
+**The movement is `+2.5` points on the distinct corpus and `+2.3` on all committed, and every point of
+it comes from removing non-members — the numerator does not change at all (322 and 340 in both rows).**
+🔴 **Cleaning a population is not a tuning step; it is the difference between measuring MIT and
+measuring "files that contain an MIT sentence".**
+
+**The residual, decomposed on the cleaned distinct population (127 bodies):**
+
+| cause | n | share |
+| --- | --- | --- |
+| unexplained | 51 | 40.2 % |
+| non-canonical TITLE line | 46 | 36.2 % |
+| second copyright line | 21 | 16.5 % |
+| double space before the grant | 6 | 4.7 % |
+| trailing space on a line | 2 | 1.6 % |
+| CRLF line endings | 1 | 0.8 % |
+
+🥇 **The sealed clause asked whether the whitespace class decomposes into `≤ 3` distinct literal
+causes. It is exactly 3** — double space, trailing space, CRLF — **so byte-exactness past ~70 % is
+reachable and the obstacle is enumerable.** ⚠️ **But the decomposition is NOT the same as pass 185's
+(38.5 % title / 33.3 % whitespace / 26.7 % second-copyright), and the corpus is the same corpus.** The
+difference is **branch order**: this classifier tests *second copyright line* before *title*, pass
+185's tested *title* first, and the classes are **not disjoint**. 🔴 **`Trend 909` again, now with a
+number on it: two defensible orderings of the same six branches move the largest class by 10 points.
+A residual decomposition without its branch order printed beside it is not a measurement.**
+
+⚠️ **`186-P2` is scored PARTIAL and the unpaid half is said plainly.** The clause asked that **≥ 4
+MIT exact-rate figures published since pass 180 move by ≥ 1.0 point**. Those figures were each scored
+on **their own** population — pass 182's 120-body corpus, pass 183's "older half", pass 185's 468 —
+and reconstructing four of them was not attempted this pass. **The population-level claim they all
+rest on is confirmed at +2.5 points; the per-figure clause is NOT RUN, and under this KB's scoring
+rule a clause that cannot be tested is never HIT** (`172-P2`, `177-P3`).
+
 ## 2026-12-27 (pass 185) — 🥇🥇🥇 **the test this KB uses to DEFINE its MIT population admits 19 Apache-2.0 files, and cleaning the population buys 3x what the term this pass was sent to add buys**
 
 🥇🥇🥇 **`185-F2`.** Every MIT measurement this KB has published for forty-odd passes starts by selecting

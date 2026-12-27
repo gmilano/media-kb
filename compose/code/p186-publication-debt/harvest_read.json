@@ -1,0 +1,4405 @@
+[
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Teste para candidatos \u00e0 vaga de desenvolvedor Front-end na Folha de S.Paulo",
+  "hits": [],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 15,
+  "push": "2024-06-17",
+  "slug": "FolhaSP/teste-para-frontend",
+  "stars": 228
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "\ud83c\udfac Open-source programmatic video composition framework with AI capabilities for Python",
+  "hits": [
+   {
+    "bytes": 35149,
+    "family": [
+     "GPL-3.0",
+     "AGPL-3.0",
+     "LGPL"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 2,
+  "push": "2025-12-03",
+  "slug": "FolhaSP/mosaico",
+  "stars": 18
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Testes para candidatos \u00e0 vaga de desenvolvedor na Folha de S.Paulo",
+  "hits": [],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 15,
+  "push": "2019-07-03",
+  "slug": "FolhaSP/teste-para-desenvolvedores",
+  "stars": 2
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Docker container with W3C Markup Validator",
+  "hits": [
+   {
+    "bytes": 1079,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Carlos Kazuo",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 1,
+  "push": "2016-07-14",
+  "slug": "FolhaSP/docker-w3c-markup-validator",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "HTTP/HTTPS caching proxy for work with npm utility",
+  "hits": [],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 15,
+  "push": "2016-09-21",
+  "slug": "FolhaSP/docker-npm-proxy-cache",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 15,
+  "push": "2019-04-18",
+  "slug": "FolhaSP/the-trust-project",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Copy of http://www.phpclasses.org/package/1120-PHP-Communicating-with-a-POP3-mail-server.html",
+  "hits": [],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 15,
+  "push": "2016-01-22",
+  "slug": "FolhaSP/pop3",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Dockerfile with Perl + DBI",
+  "hits": [],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 15,
+  "push": "2016-10-18",
+  "slug": "FolhaSP/docker-perl-dbi",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "Simple MySQL Docker with strict mode disabled",
+  "hits": [
+   {
+    "bytes": 1055,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Grupo Folha",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "FolhaSP",
+  "probed": 2,
+  "push": "2016-12-24",
+  "slug": "FolhaSP/mysql-strict-disabled",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A Golang library for testing infrastructure in automated ways.",
+  "hits": [
+   {
+    "bytes": 1084,
+    "family": [
+     "MIT"
+    ],
+    "holder": "WarnerMedia Direct, LLC",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "HBOCodeLabs",
+  "probed": 1,
+  "push": "2024-11-11",
+  "slug": "HBOCodeLabs/infratest",
+  "stars": 19
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "An alternate HTML reporter for Istanbul/nyc, intended for multi-project monorepos.",
+  "hits": [
+   {
+    "bytes": 1075,
+    "family": [
+     "MIT"
+    ],
+    "holder": "WarnerMedia Direct, LLC",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "HBOCodeLabs",
+  "probed": 1,
+  "push": "2021-08-23",
+  "slug": "HBOCodeLabs/istanbul-reporter-html-monorepo",
+  "stars": 4
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Parse a \"slash command\" left in a PR comment.",
+  "hits": [
+   {
+    "bytes": 1075,
+    "family": [
+     "MIT"
+    ],
+    "holder": "WarnerMedia Direct, LLC",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "HBOCodeLabs",
+  "probed": 1,
+  "push": "2021-09-29",
+  "slug": "HBOCodeLabs/parse-slash-command-action",
+  "stars": 2
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Retrieve the branch details of a specific pull request.",
+  "hits": [
+   {
+    "bytes": 1075,
+    "family": [
+     "MIT"
+    ],
+    "holder": "WarnerMedia Direct, LLC",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "HBOCodeLabs",
+  "probed": 1,
+  "push": "2023-05-04",
+  "slug": "HBOCodeLabs/pull-request-details-action",
+  "stars": 2
+ },
+ {
+  "badge": "ISC",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Library for performing various methods of pseudo localization on JSON and PO files",
+  "hits": [
+   {
+    "bytes": 738,
+    "family": [
+     "ISC"
+    ],
+    "holder": "HBO Code Labs, Inc",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "HBOCodeLabs",
+  "probed": 1,
+  "push": "2016-11-16",
+  "slug": "HBOCodeLabs/pseudoloc",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Delete unused agents from self-hosted pools in Azure.",
+  "hits": [
+   {
+    "bytes": 1075,
+    "family": [
+     "MIT"
+    ],
+    "holder": "WarnerMedia Direct, LLC",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "HBOCodeLabs",
+  "probed": 1,
+  "push": "2021-04-19",
+  "slug": "HBOCodeLabs/cleanup-unused-azure-agents",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Local News Lab @ The Brown Institute",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2022-10-17",
+  "slug": "LocalAtBrown/article-rec-api",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1070,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Raaid Arshad",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2023-04-17",
+  "slug": "LocalAtBrown/ata-pipeline1",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Local News Lab @ The Brown Institute",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2024-01-30",
+  "slug": "LocalAtBrown/article-rec-training-job",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 15,
+  "push": "2024-10-04",
+  "slug": "LocalAtBrown/EngAtHomeTask",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1070,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Raaid Arshad",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2024-03-05",
+  "slug": "LocalAtBrown/ata-db-models",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 15,
+  "push": "2025-04-23",
+  "slug": "LocalAtBrown/Recommendations_demo",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Snowplow to Postgres data processing.",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Local News Lab @ The Brown Institute",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2024-03-05",
+  "slug": "LocalAtBrown/ata-pipeline0",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Wordpress plugin for Automating the Ask.",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Local News Lab @ The Brown Institute",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2024-02-28",
+  "slug": "LocalAtBrown/ata-wp-plugin",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1070,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Raaid Arshad",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 1,
+  "push": "2024-03-05",
+  "slug": "LocalAtBrown/ata-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Article recommendations plugin for WordPress",
+  "hits": [],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 15,
+  "push": "2021-07-28",
+  "slug": "LocalAtBrown/article-recommendations",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "LocalAtBrown",
+  "probed": 15,
+  "push": "2024-01-17",
+  "slug": "LocalAtBrown/article-rec-db",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A framing protocol bridging the gap between elementary stream data and transport protocols.",
+  "hits": [
+   {
+    "bytes": 1068,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Edgeware AB",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 1,
+  "push": "2025-04-15",
+  "slug": "OwnZones/efp",
+  "stars": 39
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A C++ library for multiplexing and de-multiplexing MPEG-TS",
+  "hits": [
+   {
+    "bytes": 1064,
+    "family": [
+     "MIT"
+    ],
+    "holder": "akanchi",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 1,
+  "push": "2024-06-19",
+  "slug": "OwnZones/mpegts",
+  "stars": 23
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "EFPBond is a plug-in for EFP (https://github.com/agilecontent/efp) that enables you to bond network interfaces for increased throughput, 1+n protectio",
+  "hits": [
+   {
+    "bytes": 1084,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Edgeware AB, Agile Content 2021-2022",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 2,
+  "push": "2025-01-24",
+  "slug": "OwnZones/efpbond",
+  "stars": 4
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 2,
+  "push": "2026-02-02",
+  "slug": "OwnZones/orchestration-gui",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "EFPSignal is part of the ElasticFrameProtocol (https://github.com/agilecontent/efp) used when declaring and signaling content in a EFP stream.",
+  "hits": [
+   {
+    "bytes": 1079,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Edgeware AB, 2021-2022 Agile Content",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 2,
+  "push": "2025-01-24",
+  "slug": "OwnZones/efpsignal",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 15,
+  "push": "2018-11-02",
+  "slug": "OwnZones/starter",
+  "stars": 0
+ },
+ {
+  "badge": "BSD-2-Clause",
+  "branch": "master",
+  "codes": {
+   "COPYING": "200",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "This is a forked project from",
+  "hits": [
+   {
+    "bytes": 1319,
+    "family": [
+     "BSD"
+    ],
+    "holder": "VideoLAN and librist authors",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "COPYING"
+   }
+  ],
+  "new": true,
+  "org": "OwnZones",
+  "probed": 11,
+  "push": "2024-01-24",
+  "slug": "OwnZones/rist-cpp",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Big If True: a claim-by-claim fact-checking plugin for Claude, by Verso",
+  "hits": [
+   {
+    "bytes": 1070,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Verso Lab LLC",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "Verso-Lab",
+  "probed": 1,
+  "push": "2026-09-25",
+  "slug": "Verso-Lab/big-if-true-plugin",
+  "stars": 5
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "LLM benchmark for media: rate and visualize Verso Playground outputs",
+  "hits": [],
+  "new": true,
+  "org": "Verso-Lab",
+  "probed": 15,
+  "push": "2025-05-04",
+  "slug": "Verso-Lab/journobench",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Chatbots for Verso workshops",
+  "hits": [],
+  "new": true,
+  "org": "Verso-Lab",
+  "probed": 15,
+  "push": "2025-04-10",
+  "slug": "Verso-Lab/versobot",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "Verso-Lab",
+  "probed": 15,
+  "push": "2025-06-17",
+  "slug": "Verso-Lab/wko_transparency",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "Verso-Lab",
+  "probed": 15,
+  "push": "2024-07-12",
+  "slug": "Verso-Lab/.github",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Plug-and-play implementation of an Apache Spark custom data source for AWS DynamoDB.",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2021-03-06",
+  "slug": "audienceproject/spark-dynamodb",
+  "stars": 174
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Single node, in-memory DataFrame analytics library.",
+  "hits": [
+   {
+    "bytes": 1072,
+    "family": [
+     "MIT"
+    ],
+    "holder": "AudienceProject",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2026-10-29",
+  "slug": "audienceproject/crossbow",
+  "stars": 46
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Lightweight JavaScript parser for Transparency and Consent strings compatible with TCF 2.0",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2021-11-25",
+  "slug": "audienceproject/tc-string-parse",
+  "stars": 6
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Brings UserReport capabilities to native iOS applications",
+  "hits": [
+   {
+    "bytes": 10243,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2024-08-12",
+  "slug": "audienceproject/userreport-ios-sdk",
+  "stars": 4
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Brings UserReport capabilities to React Native applications",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2024-05-13",
+  "slug": "audienceproject/userreport-react-native-sdk",
+  "stars": 4
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "200"
+  },
+  "desc": "Brings UserReport capabilities to native Android applications",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 3,
+  "push": "2023-10-19",
+  "slug": "audienceproject/userreport-android-sdk",
+  "stars": 3
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Create or update AWS Lambda functions based on an artefact available in S3",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2022-01-14",
+  "slug": "audienceproject/publish-lambda-function",
+  "stars": 2
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Java implementation of the Transparency and Consent Framework 2.0",
+  "hits": [
+   {
+    "bytes": 1072,
+    "family": [
+     "MIT"
+    ],
+    "holder": "AudienceProject",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2020-03-31",
+  "slug": "audienceproject/tcf-parser-java",
+  "stars": 2
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Allow accessing DV360 without giving direct access and with granular control",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2023-04-10",
+  "slug": "audienceproject/dv360proxy",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A wercker step that configures Composer to load the private AudienceReport PHP repositories.",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2017-01-05",
+  "slug": "audienceproject/add-private-composer-repositories",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Python implementation of an annealing counter",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2017-02-20",
+  "slug": "audienceproject/annealing-counter-python",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "An easy to use Scala library for parsing command line arguments.",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2022-08-04",
+  "slug": "audienceproject/simple-arguments",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Wercker step to deploy an artefact from S3 via CodeDeploy",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2017-10-12",
+  "slug": "audienceproject/deploy-via-codedeploy",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2024-07-30",
+  "slug": "audienceproject/dv360proxy-gcc",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A step for Wercker that assumes a role through the AWS CLI.",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2019-03-05",
+  "slug": "audienceproject/aws-cli-assume-role",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Adds a permission to lambda and standardises the pesky statement-id",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2016-06-21",
+  "slug": "audienceproject/lambda-add-permission",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Wercker step that updates a database with scope rules for an API Gateway instance.",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2018-01-03",
+  "slug": "audienceproject/add-scopes",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A simple SBT plugin for making git releases.",
+  "hits": [
+   {
+    "bytes": 1072,
+    "family": [
+     "MIT"
+    ],
+    "holder": "AudienceProject",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2026-08-25",
+  "slug": "audienceproject/sbt-release",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A step for Wercker that renders template files based on environment variables. ",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2018-08-13",
+  "slug": "audienceproject/env-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2022-02-04",
+  "slug": "audienceproject/audienceproject-data-web-samples",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 11349,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2021-12-07",
+  "slug": "audienceproject/audienceproject-data-to-data-layer-tag-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Wercker step that simplifies publishing SBT based projects to Sonatype",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2018-06-20",
+  "slug": "audienceproject/sbt-to-maven-central",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "AudienceProject Data services for your websites",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2026-06-22",
+  "slug": "audienceproject/audienceproject-data-web",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Wercker step to configure the SBT S3 Maven wagon",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2016-06-01",
+  "slug": "audienceproject/sbt-s3-maven-wagon",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Wercker step to deploy SAM template to AWS",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2021-04-27",
+  "slug": "audienceproject/sam-deploy",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A library that allows generating and storing metadata for artifacts with complex dependencies, parameters and configuration, such as machine learning ",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2020-08-26",
+  "slug": "audienceproject/artifacts-metadata-py",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Wercker step for updating Functions API with type and function definitions",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2018-06-29",
+  "slug": "audienceproject/update-functions-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Wercker step to create or update an AWS Cloudwatch cron event",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2016-10-04",
+  "slug": "audienceproject/cloudwatch-cron",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Sync translations with transifex",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2023-07-11",
+  "slug": "audienceproject/transifex-sync",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A library that allows generating and storing metadata for artifacts with complex dependencies, parameters and configuration, such as machine learning ",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2020-09-29",
+  "slug": "audienceproject/artifacts-metadata-jvm",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Tools to work with wercker environments",
+  "hits": [
+   {
+    "bytes": 1072,
+    "family": [
+     "MIT"
+    ],
+    "holder": "AudienceProject",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2022-12-07",
+  "slug": "audienceproject/werckerenvtools",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "An utility for optimal writing of aggregated Kinesis Stream Records composed of User Records to a Kinesis Stream.",
+  "hits": [],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 15,
+  "push": "2022-01-04",
+  "slug": "audienceproject/kinesis-writer",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 11349,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "audienceproject",
+  "probed": 1,
+  "push": "2024-09-17",
+  "slug": "audienceproject/userreport-tag-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2024-10-09",
+  "slug": "deltafolha/proximidade-partidaria-2024",
+  "stars": 13
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2024-12-25",
+  "slug": "deltafolha/eleicoes-por-setores-censitarios",
+  "stars": 5
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Pautas com os microdados do Enem",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2021-11-23",
+  "slug": "deltafolha/enem",
+  "stars": 5
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2026-08-24",
+  "slug": "deltafolha/gps-partidario-2026",
+  "stars": 2
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2022-11-24",
+  "slug": "deltafolha/.github",
+  "stars": 0
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Ferramenta que analisa e monitora quantidade de mulheres citadas em textos.",
+  "hits": [
+   {
+    "bytes": 35149,
+    "family": [
+     "GPL-3.0",
+     "AGPL-3.0",
+     "LGPL"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 1,
+  "push": "2022-11-17",
+  "slug": "deltafolha/voz_delas_folha",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2025-06-04",
+  "slug": "deltafolha/deltafolha-geracao-ansiosa-br",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "deltafolha",
+  "probed": 15,
+  "push": "2025-05-27",
+  "slug": "deltafolha/saudemental_RS_1ano_enchentes",
+  "stars": 0
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "AI assisted geolocation for everyone. Use natural language to search OSM data.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT",
+  "stars": 70
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Frontend interface for video-based panorama stitching",
+  "hits": [
+   {
+    "bytes": 1061,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Deutsche Welle",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2025-09-30",
+  "slug": "dw-innovation/kid2-you-stitch-it-frontend",
+  "stars": 5
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A NextJS frontend for the KID2 Spot application.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-frontend",
+  "stars": 4
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-data-generation",
+  "stars": 4
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "200"
+  },
+  "desc": "Public repository for Go Verify: A verification game ",
+  "hits": [
+   {
+    "bytes": 1071,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Deutsche Welle",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 3,
+  "push": "2022-09-19",
+  "slug": "dw-innovation/go-verify-game",
+  "stars": 3
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-03-19",
+  "slug": "dw-innovation/Podcast-Producer",
+  "stars": 3
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A search engine to search matching OSM tags and bundles.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-osm-tag-search-api",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "Panorama Stitching API for KID2 project \"You Stitch It!\"",
+  "hits": [
+   {
+    "bytes": 1055,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 2,
+  "push": "2025-09-30",
+  "slug": "dw-innovation/kid2-you-stitch-it-api",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Reusable training modules that can be used in different training frameworks",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2021-06-25",
+  "slug": "dw-innovation/react-training-modules",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A frontend for the KID2 knowledge graph website",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2026-06-10",
+  "slug": "dw-innovation/kid2-howtoverify-frontend",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2023-07-11",
+  "slug": "dw-innovation/news_subjectivity",
+  "stars": 1
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "API for processing requests to SPOT.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-central-nlp-api",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Transform natural language queries into IMR format using state-of-the-art models and OSM tagging.",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2025-05-27",
+  "slug": "dw-innovation/SPOT-nlp-api",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A Python script that uses image detection to extract the number of listeners in a Twitter Space based on a screen recording.",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2022-10-18",
+  "slug": "dw-innovation/twitter-spaces-stats-extractor",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "The respository for all ML experiments referenced on https://disinfo-demasked.com",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-09-18",
+  "slug": "dw-innovation/disinfo-demasked",
+  "stars": 1
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "General purpose LLM finetuning repo, using the unsloth library for faster training. Used for e.g. the KID2 Spot application.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2025-11-10",
+  "slug": "dw-innovation/unsloth-training",
+  "stars": 1
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Android app for SPOT! Not necessary, but now possible for some reason! <3",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT-mobile",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "Repository of the benchmarking and the monitor/status page.",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT-benchmark",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A macOS application that provides an UI to render text into speech. It allows to adjust parameters that influence the generated speech",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-03-19",
+  "slug": "dw-innovation/DW-Speaker",
+  "stars": 0
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "An API to generate Postgres geospatial queries.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-osm-query-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2023-01-10",
+  "slug": "dw-innovation/credibility-matcher",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A wrapper SwiftUI app to develop and test the SelmaKit Swift package.",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-02-23",
+  "slug": "dw-innovation/DW-Summarizer",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A knowledge graph API for Obsidian data on verification workflows  ",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2025-09-23",
+  "slug": "dw-innovation/kid2-howtoverify-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "This python script is used for preparing scripts of audio/video files to be ingested into HLT platform ",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2019-09-30",
+  "slug": "dw-innovation/ScriptCleaner",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-11-21",
+  "slug": "dw-innovation/veraai-backend-subjectivity",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-12-02",
+  "slug": "dw-innovation/llm-training",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2023-08-01",
+  "slug": "dw-innovation/ai-fellowship-bias-classifier",
+  "stars": 0
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A chatbot-style agentic framework for interactive query editing in SPOT.",
+  "hits": [
+   {
+    "bytes": 34523,
+    "family": [
+     "AGPL-3.0"
+    ],
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 1,
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-chat-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2022-11-02",
+  "slug": "dw-innovation/Benchmarking-ui",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1060,
+    "family": [
+     "MIT"
+    ],
+    "holder": "the software authors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 2,
+  "push": "2022-07-08",
+  "slug": "dw-innovation/dw-kid2-graph-frontend-prototype",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A docker image for OSM data import using osm2pgsql",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT-osm2pgsql-docker",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2024-08-26",
+  "slug": "dw-innovation/llama-hf-endpoint",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "dw-innovation",
+  "probed": 15,
+  "push": "2023-07-31",
+  "slug": "dw-innovation/ai-fellowship-debiaser",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "dev",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "folhastech",
+  "probed": 15,
+  "push": "2024-09-21",
+  "slug": "folhastech/defenser-webapp",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "folhastech",
+  "probed": 15,
+  "push": "2024-09-28",
+  "slug": "folhastech/design-system",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "folhastech",
+  "probed": 15,
+  "push": "2025-04-16",
+  "slug": "folhastech/streamphy-doc",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "folhastech",
+  "probed": 15,
+  "push": "2025-11-17",
+  "slug": "folhastech/predict",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "folhastech",
+  "probed": 15,
+  "push": "2026-08-03",
+  "slug": "folhastech/hidros",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Tidy, analysis-ready CSVs extracted from Nebraska Secretary of State canvass books, 2000-2026, with President, Governor, U.S. Senate and House back to",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-23",
+  "slug": "nebraska-journalism-ai/nebraska-elections-data-archive",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A repository tracking assisted living facilities in Nebraska parsed from DHHS rosters updated monthly. ",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-assisted-living-facilities",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-hospitals",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A repository tracking community pharmacies in Nebraska from DHHS rosters. ",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-community-pharmacies",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A repository tracking rural health clinics in Nebraska through published rosters from DHHS.",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-rural-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-rural-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/nebraska-general-fund",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 15,
+  "push": "2026-12-15",
+  "slug": "nebraska-journalism-ai/.github",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-23",
+  "slug": "nebraska-journalism-ai/nebraska-election-results",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A repository tracking hospitals and hospital capacity in Nebraska through published rosters from DHHS. ",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-hospitals",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-assisted-living",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A collection of csvs parsed from the Nebraska Department of Health and Human Services child care provider roster. ",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-child-care-roster",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Monthly Nebraska General Fund Receipts (actual vs. projected), extracted from Nebraska DOR press release PDFs back to 2016",
+  "hits": [
+   {
+    "bytes": 1081,
+    "family": [
+     "MIT"
+    ],
+    "holder": "the project contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-23",
+  "slug": "nebraska-journalism-ai/nebraska-general-fund-receipts",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-developmental-disability-centers",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/app-template",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A way to track centers for develomentally disabled facilities in Nebraska. ",
+  "hits": [
+   {
+    "bytes": 1067,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Matt Waite",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-centers-for-developmentally-disabled-roster",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-child-care",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1101,
+    "family": [
+     "MIT"
+    ],
+    "holder": "Nebraska Journalism AI Workshop contributors",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 1,
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/data-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "probed": 15,
+  "push": "2026-12-15",
+  "slug": "nebraska-journalism-ai/nebraska-journalism-ai.github.io",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "",
+  "hits": [],
+  "new": true,
+  "org": "televisa-univision",
+  "probed": 15,
+  "push": "2019-09-11",
+  "slug": "televisa-univision/video-playlist-service",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "develop",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "A collection of Java Checkstyles used by Univision.",
+  "hits": [],
+  "new": true,
+  "org": "televisa-univision",
+  "probed": 15,
+  "push": "2017-11-17",
+  "slug": "televisa-univision/java-checkstyles",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "GitHub UOLCs",
+  "hits": [],
+  "new": true,
+  "org": "uol-universo-online",
+  "probed": 15,
+  "push": "2025-03-26",
+  "slug": "uol-universo-online/.github",
+  "stars": 0
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A geolocation library developed in Python to retrieve the user's location in Brazil.",
+  "hits": [
+   {
+    "bytes": 35146,
+    "family": [
+     "GPL-3.0",
+     "AGPL-3.0",
+     "LGPL"
+    ],
+    "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "uol",
+  "probed": 1,
+  "push": "2026-04-21",
+  "slug": "uol/geo-br",
+  "stars": 50
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "200"
+  },
+  "desc": "Simple SQL extensions for Go",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "travel audience. All rights reserved",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 3,
+  "push": "2026-07-06",
+  "slug": "travelaudience/go-sx",
+  "stars": 173
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Run Sonatype Nexus Repository Manager OSS on top of Kubernetes (GKE). Includes instructions for automated backups (GCS) and day-to-day usage.",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2020-07-28",
+  "slug": "travelaudience/kubernetes-nexus",
+  "stars": 133
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A container image for Sonatype Nexus Repository Manager OSS, based on Alpine Linux.",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2026-01-29",
+  "slug": "travelaudience/docker-nexus",
+  "stars": 44
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A proxy for Nexus Repository Manager that allows for optional authentication against external identity providers.",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2021-05-27",
+  "slug": "travelaudience/nexus-proxy",
+  "stars": 32
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "go app for building dev environments in kubernetes",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "travel audience. All rights reserved",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2019-09-05",
+  "slug": "travelaudience/armador",
+  "stars": 32
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Manages Aerospike clusters atop Kubernetes, automating their creation and administration.",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2025-07-24",
+  "slug": "travelaudience/aerospike-operator",
+  "stars": 28
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A container image for the backing-up Sonatype Nexus Repository Manager data into GCP Cloud Storage.",
+  "hits": [
+   {
+    "bytes": 11357,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2020-10-17",
+  "slug": "travelaudience/docker-nexus-backup",
+  "stars": 26
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "wrappers around the http package objects for monitoring with Prometheus",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "travel audience. All rights reserved",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2023-05-15",
+  "slug": "travelaudience/go-promhttp",
+  "stars": 25
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "200"
+  },
+  "desc": "example code that shows how to export a model in Python and import that model in Go",
+  "hits": [
+   {
+    "bytes": 1069,
+    "family": [
+     "MIT"
+    ],
+    "holder": "[year] [fullname]",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 3,
+  "push": "2018-03-01",
+  "slug": "travelaudience/tensorflow-export-import-example",
+  "stars": 24
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1068,
+    "family": [
+     "MIT"
+    ],
+    "holder": "[year] [fullname]",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 3,
+  "push": "2020-10-05",
+  "slug": "travelaudience/kubernetes-utils",
+  "stars": 13
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A docker image to allow Nexus admins to create custom cleanup rules for artifacts",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "travel audience. All rights reserved",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2020-08-24",
+  "slug": "travelaudience/nexus-cleanup-job",
+  "stars": 8
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "A Golang implementation of the IAB Transparency and Consent String (TC String) v2.0",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "travel audience. All rights reserved",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 1,
+  "push": "2026-02-26",
+  "slug": "travelaudience/go-iabtcf",
+  "stars": 6
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "travel audience Data Engineering Challenge",
+  "hits": [],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 15,
+  "push": "2023-07-25",
+  "slug": "travelaudience/data-engineering-challenge",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "200"
+  },
+  "desc": "Nested services for Go",
+  "hits": [
+   {
+    "bytes": 1093,
+    "family": [
+     "MIT"
+    ],
+    "holder": "travel audience. All rights reserved",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 3,
+  "push": "2026-09-22",
+  "slug": "travelaudience/go-nested",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "codes": {
+   "COPYING": "404",
+   "COPYING.txt": "404",
+   "LICENCE": "404",
+   "LICENCE.md": "404",
+   "LICENCE.txt": "404",
+   "LICENSE": "404",
+   "LICENSE-APACHE": "404",
+   "LICENSE-MIT": "404",
+   "LICENSE.md": "404",
+   "LICENSE.txt": "404",
+   "License": "404",
+   "License.md": "404",
+   "NOTICE": "404",
+   "license": "404",
+   "license.md": "404"
+  },
+  "desc": "travel audience DevOps Challenge",
+  "hits": [],
+  "new": true,
+  "org": "travelaudience",
+  "probed": 15,
+  "push": "2020-09-14",
+  "slug": "travelaudience/devops-challenge",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Captiv8 Affiliate Tracking journey tag for Google Tag Manager (Web)",
+  "hits": [
+   {
+    "bytes": 11544,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "captiv8io",
+  "probed": 1,
+  "push": "2026-06-10",
+  "slug": "captiv8io/captiv8-affiliate-tracking-journey-tag",
+  "stars": 1
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "codes": {
+   "LICENSE": "200"
+  },
+  "desc": "Captiv8 Affiliate Tracking journey tag for Google Tag Manager (Web)",
+  "hits": [
+   {
+    "bytes": 11343,
+    "family": [
+     "Apache-2.0"
+    ],
+    "holder": "owner or entity authorized by",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "new": true,
+  "org": "captiv8io",
+  "probed": 1,
+  "push": "2026-06-10",
+  "slug": "captiv8io/captiv8-affiliate-tracking-conversion-tag",
+  "stars": 1
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Simple SQL extensions for Go",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2026-07-06",
+  "slug": "travelaudience/go-sx",
+  "stars": 173
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Run Sonatype Nexus Repository Manager OSS on top of Kubernetes (GKE). Includes instructions for automated backups (GCS) and day-to-day usage.",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2020-07-28",
+  "slug": "travelaudience/kubernetes-nexus",
+  "stars": 133
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "A container image for Sonatype Nexus Repository Manager OSS, based on Alpine Linux.",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2026-01-29",
+  "slug": "travelaudience/docker-nexus",
+  "stars": 44
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "A proxy for Nexus Repository Manager that allows for optional authentication against external identity providers.",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2021-05-27",
+  "slug": "travelaudience/nexus-proxy",
+  "stars": 32
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "go app for building dev environments in kubernetes",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2019-09-05",
+  "slug": "travelaudience/armador",
+  "stars": 32
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Manages Aerospike clusters atop Kubernetes, automating their creation and administration.",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2025-07-24",
+  "slug": "travelaudience/aerospike-operator",
+  "stars": 28
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "A container image for the backing-up Sonatype Nexus Repository Manager data into GCP Cloud Storage.",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2020-10-17",
+  "slug": "travelaudience/docker-nexus-backup",
+  "stars": 26
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "wrappers around the http package objects for monitoring with Prometheus",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2023-05-15",
+  "slug": "travelaudience/go-promhttp",
+  "stars": 25
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "example code that shows how to export a model in Python and import that model in Go",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2018-03-01",
+  "slug": "travelaudience/tensorflow-export-import-example",
+  "stars": 24
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2020-10-05",
+  "slug": "travelaudience/kubernetes-utils",
+  "stars": 13
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "A docker image to allow Nexus admins to create custom cleanup rules for artifacts",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2020-08-24",
+  "slug": "travelaudience/nexus-cleanup-job",
+  "stars": 8
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "A Golang implementation of the IAB Transparency and Consent String (TC String) v2.0",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2026-02-26",
+  "slug": "travelaudience/go-iabtcf",
+  "stars": 6
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "travel audience Data Engineering Challenge",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2023-07-25",
+  "slug": "travelaudience/data-engineering-challenge",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Nested services for Go",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2026-09-22",
+  "slug": "travelaudience/go-nested",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "travel audience DevOps Challenge",
+  "new": true,
+  "org": "travelaudience",
+  "push": "2020-09-14",
+  "slug": "travelaudience/devops-challenge",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Captiv8 Affiliate Tracking journey tag for Google Tag Manager (Web)",
+  "new": true,
+  "org": "captiv8io",
+  "push": "2026-06-10",
+  "slug": "captiv8io/captiv8-affiliate-tracking-journey-tag",
+  "stars": 1
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Captiv8 Affiliate Tracking journey tag for Google Tag Manager (Web)",
+  "new": true,
+  "org": "captiv8io",
+  "push": "2026-06-10",
+  "slug": "captiv8io/captiv8-affiliate-tracking-conversion-tag",
+  "stars": 1
+ }
+]

@@ -1,0 +1,1422 @@
+[
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Teste para candidatos \u00e0 vaga de desenvolvedor Front-end na Folha de S.Paulo",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2024-06-17",
+  "slug": "FolhaSP/teste-para-frontend",
+  "stars": 228
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "main",
+  "desc": "\ud83c\udfac Open-source programmatic video composition framework with AI capabilities for Python",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2025-12-03",
+  "slug": "FolhaSP/mosaico",
+  "stars": 18
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Testes para candidatos \u00e0 vaga de desenvolvedor na Folha de S.Paulo",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2019-07-03",
+  "slug": "FolhaSP/teste-para-desenvolvedores",
+  "stars": 2
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Docker container with W3C Markup Validator",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2016-07-14",
+  "slug": "FolhaSP/docker-w3c-markup-validator",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "HTTP/HTTPS caching proxy for work with npm utility",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2016-09-21",
+  "slug": "FolhaSP/docker-npm-proxy-cache",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2019-04-18",
+  "slug": "FolhaSP/the-trust-project",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Copy of http://www.phpclasses.org/package/1120-PHP-Communicating-with-a-POP3-mail-server.html",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2016-01-22",
+  "slug": "FolhaSP/pop3",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Dockerfile with Perl + DBI",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2016-10-18",
+  "slug": "FolhaSP/docker-perl-dbi",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Simple MySQL Docker with strict mode disabled",
+  "new": true,
+  "org": "FolhaSP",
+  "push": "2016-12-24",
+  "slug": "FolhaSP/mysql-strict-disabled",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A Golang library for testing infrastructure in automated ways.",
+  "new": true,
+  "org": "HBOCodeLabs",
+  "push": "2024-11-11",
+  "slug": "HBOCodeLabs/infratest",
+  "stars": 19
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "An alternate HTML reporter for Istanbul/nyc, intended for multi-project monorepos.",
+  "new": true,
+  "org": "HBOCodeLabs",
+  "push": "2021-08-23",
+  "slug": "HBOCodeLabs/istanbul-reporter-html-monorepo",
+  "stars": 4
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Parse a \"slash command\" left in a PR comment.",
+  "new": true,
+  "org": "HBOCodeLabs",
+  "push": "2021-09-29",
+  "slug": "HBOCodeLabs/parse-slash-command-action",
+  "stars": 2
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Retrieve the branch details of a specific pull request.",
+  "new": true,
+  "org": "HBOCodeLabs",
+  "push": "2023-05-04",
+  "slug": "HBOCodeLabs/pull-request-details-action",
+  "stars": 2
+ },
+ {
+  "badge": "ISC",
+  "branch": "master",
+  "desc": "Library for performing various methods of pseudo localization on JSON and PO files",
+  "new": true,
+  "org": "HBOCodeLabs",
+  "push": "2016-11-16",
+  "slug": "HBOCodeLabs/pseudoloc",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Delete unused agents from self-hosted pools in Azure.",
+  "new": true,
+  "org": "HBOCodeLabs",
+  "push": "2021-04-19",
+  "slug": "HBOCodeLabs/cleanup-unused-azure-agents",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2022-10-17",
+  "slug": "LocalAtBrown/article-rec-api",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2023-04-17",
+  "slug": "LocalAtBrown/ata-pipeline1",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-01-30",
+  "slug": "LocalAtBrown/article-rec-training-job",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-10-04",
+  "slug": "LocalAtBrown/EngAtHomeTask",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-03-05",
+  "slug": "LocalAtBrown/ata-db-models",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2025-04-23",
+  "slug": "LocalAtBrown/Recommendations_demo",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Snowplow to Postgres data processing.",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-03-05",
+  "slug": "LocalAtBrown/ata-pipeline0",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Wordpress plugin for Automating the Ask.",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-02-28",
+  "slug": "LocalAtBrown/ata-wp-plugin",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-03-05",
+  "slug": "LocalAtBrown/ata-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Article recommendations plugin for WordPress",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2021-07-28",
+  "slug": "LocalAtBrown/article-recommendations",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "LocalAtBrown",
+  "push": "2024-01-17",
+  "slug": "LocalAtBrown/article-rec-db",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "A framing protocol bridging the gap between elementary stream data and transport protocols.",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2025-04-15",
+  "slug": "OwnZones/efp",
+  "stars": 39
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "A C++ library for multiplexing and de-multiplexing MPEG-TS",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2024-06-19",
+  "slug": "OwnZones/mpegts",
+  "stars": 23
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "EFPBond is a plug-in for EFP (https://github.com/agilecontent/efp) that enables you to bond network interfaces for increased throughput, 1+n protectio",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2025-01-24",
+  "slug": "OwnZones/efpbond",
+  "stars": 4
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2026-02-02",
+  "slug": "OwnZones/orchestration-gui",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "EFPSignal is part of the ElasticFrameProtocol (https://github.com/agilecontent/efp) used when declaring and signaling content in a EFP stream.",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2025-01-24",
+  "slug": "OwnZones/efpsignal",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2018-11-02",
+  "slug": "OwnZones/starter",
+  "stars": 0
+ },
+ {
+  "badge": "BSD-2-Clause",
+  "branch": "master",
+  "desc": "This is a forked project from",
+  "new": true,
+  "org": "OwnZones",
+  "push": "2024-01-24",
+  "slug": "OwnZones/rist-cpp",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Big If True: a claim-by-claim fact-checking plugin for Claude, by Verso",
+  "new": true,
+  "org": "Verso-Lab",
+  "push": "2026-09-25",
+  "slug": "Verso-Lab/big-if-true-plugin",
+  "stars": 5
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "LLM benchmark for media: rate and visualize Verso Playground outputs",
+  "new": true,
+  "org": "Verso-Lab",
+  "push": "2025-05-04",
+  "slug": "Verso-Lab/journobench",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Chatbots for Verso workshops",
+  "new": true,
+  "org": "Verso-Lab",
+  "push": "2025-04-10",
+  "slug": "Verso-Lab/versobot",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "Verso-Lab",
+  "push": "2025-06-17",
+  "slug": "Verso-Lab/wko_transparency",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "Verso-Lab",
+  "push": "2024-07-12",
+  "slug": "Verso-Lab/.github",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Plug-and-play implementation of an Apache Spark custom data source for AWS DynamoDB.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2021-03-06",
+  "slug": "audienceproject/spark-dynamodb",
+  "stars": 174
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Single node, in-memory DataFrame analytics library.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2026-10-29",
+  "slug": "audienceproject/crossbow",
+  "stars": 46
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Lightweight JavaScript parser for Transparency and Consent strings compatible with TCF 2.0",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2021-11-25",
+  "slug": "audienceproject/tc-string-parse",
+  "stars": 6
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Brings UserReport capabilities to native iOS applications",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2024-08-12",
+  "slug": "audienceproject/userreport-ios-sdk",
+  "stars": 4
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Brings UserReport capabilities to React Native applications",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2024-05-13",
+  "slug": "audienceproject/userreport-react-native-sdk",
+  "stars": 4
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Brings UserReport capabilities to native Android applications",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2023-10-19",
+  "slug": "audienceproject/userreport-android-sdk",
+  "stars": 3
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Create or update AWS Lambda functions based on an artefact available in S3",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2022-01-14",
+  "slug": "audienceproject/publish-lambda-function",
+  "stars": 2
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Java implementation of the Transparency and Consent Framework 2.0",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2020-03-31",
+  "slug": "audienceproject/tcf-parser-java",
+  "stars": 2
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Allow accessing DV360 without giving direct access and with granular control",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2023-04-10",
+  "slug": "audienceproject/dv360proxy",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A wercker step that configures Composer to load the private AudienceReport PHP repositories.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2017-01-05",
+  "slug": "audienceproject/add-private-composer-repositories",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A Python implementation of an annealing counter",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2017-02-20",
+  "slug": "audienceproject/annealing-counter-python",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "An easy to use Scala library for parsing command line arguments.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2022-08-04",
+  "slug": "audienceproject/simple-arguments",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A Wercker step to deploy an artefact from S3 via CodeDeploy",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2017-10-12",
+  "slug": "audienceproject/deploy-via-codedeploy",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2024-07-30",
+  "slug": "audienceproject/dv360proxy-gcc",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A step for Wercker that assumes a role through the AWS CLI.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2019-03-05",
+  "slug": "audienceproject/aws-cli-assume-role",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Adds a permission to lambda and standardises the pesky statement-id",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2016-06-21",
+  "slug": "audienceproject/lambda-add-permission",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A Wercker step that updates a database with scope rules for an API Gateway instance.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2018-01-03",
+  "slug": "audienceproject/add-scopes",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "A simple SBT plugin for making git releases.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2026-08-25",
+  "slug": "audienceproject/sbt-release",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A step for Wercker that renders template files based on environment variables. ",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2018-08-13",
+  "slug": "audienceproject/env-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2022-02-04",
+  "slug": "audienceproject/audienceproject-data-web-samples",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2021-12-07",
+  "slug": "audienceproject/audienceproject-data-to-data-layer-tag-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A Wercker step that simplifies publishing SBT based projects to Sonatype",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2018-06-20",
+  "slug": "audienceproject/sbt-to-maven-central",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "AudienceProject Data services for your websites",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2026-06-22",
+  "slug": "audienceproject/audienceproject-data-web",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A Wercker step to configure the SBT S3 Maven wagon",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2016-06-01",
+  "slug": "audienceproject/sbt-s3-maven-wagon",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Wercker step to deploy SAM template to AWS",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2021-04-27",
+  "slug": "audienceproject/sam-deploy",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A library that allows generating and storing metadata for artifacts with complex dependencies, parameters and configuration, such as machine learning ",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2020-08-26",
+  "slug": "audienceproject/artifacts-metadata-py",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Wercker step for updating Functions API with type and function definitions",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2018-06-29",
+  "slug": "audienceproject/update-functions-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A Wercker step to create or update an AWS Cloudwatch cron event",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2016-10-04",
+  "slug": "audienceproject/cloudwatch-cron",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Sync translations with transifex",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2023-07-11",
+  "slug": "audienceproject/transifex-sync",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "A library that allows generating and storing metadata for artifacts with complex dependencies, parameters and configuration, such as machine learning ",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2020-09-29",
+  "slug": "audienceproject/artifacts-metadata-jvm",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "master",
+  "desc": "Tools to work with wercker environments",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2022-12-07",
+  "slug": "audienceproject/werckerenvtools",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "An utility for optimal writing of aggregated Kinesis Stream Records composed of User Records to a Kinesis Stream.",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2022-01-04",
+  "slug": "audienceproject/kinesis-writer",
+  "stars": 0
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "audienceproject",
+  "push": "2024-09-17",
+  "slug": "audienceproject/userreport-tag-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2024-10-09",
+  "slug": "deltafolha/proximidade-partidaria-2024",
+  "stars": 13
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2024-12-25",
+  "slug": "deltafolha/eleicoes-por-setores-censitarios",
+  "stars": 5
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Pautas com os microdados do Enem",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2021-11-23",
+  "slug": "deltafolha/enem",
+  "stars": 5
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2026-08-24",
+  "slug": "deltafolha/gps-partidario-2026",
+  "stars": 2
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2022-11-24",
+  "slug": "deltafolha/.github",
+  "stars": 0
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "main",
+  "desc": "Ferramenta que analisa e monitora quantidade de mulheres citadas em textos.",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2022-11-17",
+  "slug": "deltafolha/voz_delas_folha",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2025-06-04",
+  "slug": "deltafolha/deltafolha-geracao-ansiosa-br",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "deltafolha",
+  "push": "2025-05-27",
+  "slug": "deltafolha/saudemental_RS_1ano_enchentes",
+  "stars": 0
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "AI assisted geolocation for everyone. Use natural language to search OSM data.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT",
+  "stars": 70
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Frontend interface for video-based panorama stitching",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2025-09-30",
+  "slug": "dw-innovation/kid2-you-stitch-it-frontend",
+  "stars": 5
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "A NextJS frontend for the KID2 Spot application.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-frontend",
+  "stars": 4
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-data-generation",
+  "stars": 4
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Public repository for Go Verify: A verification game ",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2022-09-19",
+  "slug": "dw-innovation/go-verify-game",
+  "stars": 3
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-03-19",
+  "slug": "dw-innovation/Podcast-Producer",
+  "stars": 3
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "A search engine to search matching OSM tags and bundles.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-osm-tag-search-api",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Panorama Stitching API for KID2 project \"You Stitch It!\"",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2025-09-30",
+  "slug": "dw-innovation/kid2-you-stitch-it-api",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Reusable training modules that can be used in different training frameworks",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2021-06-25",
+  "slug": "dw-innovation/react-training-modules",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "A frontend for the KID2 knowledge graph website",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-06-10",
+  "slug": "dw-innovation/kid2-howtoverify-frontend",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2023-07-11",
+  "slug": "dw-innovation/news_subjectivity",
+  "stars": 1
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "API for processing requests to SPOT.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-central-nlp-api",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Transform natural language queries into IMR format using state-of-the-art models and OSM tagging.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2025-05-27",
+  "slug": "dw-innovation/SPOT-nlp-api",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "A Python script that uses image detection to extract the number of listeners in a Twitter Space based on a screen recording.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2022-10-18",
+  "slug": "dw-innovation/twitter-spaces-stats-extractor",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "The respository for all ML experiments referenced on https://disinfo-demasked.com",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-09-18",
+  "slug": "dw-innovation/disinfo-demasked",
+  "stars": 1
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "General purpose LLM finetuning repo, using the unsloth library for faster training. Used for e.g. the KID2 Spot application.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2025-11-10",
+  "slug": "dw-innovation/unsloth-training",
+  "stars": 1
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "Android app for SPOT! Not necessary, but now possible for some reason! <3",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT-mobile",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Repository of the benchmarking and the monitor/status page.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT-benchmark",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "A macOS application that provides an UI to render text into speech. It allows to adjust parameters that influence the generated speech",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-03-19",
+  "slug": "dw-innovation/DW-Speaker",
+  "stars": 0
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "An API to generate Postgres geospatial queries.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-osm-query-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2023-01-10",
+  "slug": "dw-innovation/credibility-matcher",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "A wrapper SwiftUI app to develop and test the SelmaKit Swift package.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-02-23",
+  "slug": "dw-innovation/DW-Summarizer",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "A knowledge graph API for Obsidian data on verification workflows  ",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2025-09-23",
+  "slug": "dw-innovation/kid2-howtoverify-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "This python script is used for preparing scripts of audio/video files to be ingested into HLT platform ",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2019-09-30",
+  "slug": "dw-innovation/ScriptCleaner",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-11-21",
+  "slug": "dw-innovation/veraai-backend-subjectivity",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-12-02",
+  "slug": "dw-innovation/llm-training",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2023-08-01",
+  "slug": "dw-innovation/ai-fellowship-bias-classifier",
+  "stars": 0
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "A chatbot-style agentic framework for interactive query editing in SPOT.",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-15",
+  "slug": "dw-innovation/SPOT-chat-api",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2022-11-02",
+  "slug": "dw-innovation/Benchmarking-ui",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2022-07-08",
+  "slug": "dw-innovation/dw-kid2-graph-frontend-prototype",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "A docker image for OSM data import using osm2pgsql",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2026-12-17",
+  "slug": "dw-innovation/SPOT-osm2pgsql-docker",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2024-08-26",
+  "slug": "dw-innovation/llama-hf-endpoint",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "dw-innovation",
+  "push": "2023-07-31",
+  "slug": "dw-innovation/ai-fellowship-debiaser",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "dev",
+  "desc": "",
+  "new": true,
+  "org": "folhastech",
+  "push": "2024-09-21",
+  "slug": "folhastech/defenser-webapp",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "folhastech",
+  "push": "2024-09-28",
+  "slug": "folhastech/design-system",
+  "stars": 1
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "folhastech",
+  "push": "2025-04-16",
+  "slug": "folhastech/streamphy-doc",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "folhastech",
+  "push": "2025-11-17",
+  "slug": "folhastech/predict",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "folhastech",
+  "push": "2026-08-03",
+  "slug": "folhastech/hidros",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Tidy, analysis-ready CSVs extracted from Nebraska Secretary of State canvass books, 2000-2026, with President, Governor, U.S. Senate and House back to",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-23",
+  "slug": "nebraska-journalism-ai/nebraska-elections-data-archive",
+  "stars": 1
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A repository tracking assisted living facilities in Nebraska parsed from DHHS rosters updated monthly. ",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-assisted-living-facilities",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-hospitals",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A repository tracking community pharmacies in Nebraska from DHHS rosters. ",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-community-pharmacies",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A repository tracking rural health clinics in Nebraska through published rosters from DHHS.",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-rural-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-rural-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/nebraska-general-fund",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-15",
+  "slug": "nebraska-journalism-ai/.github",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-23",
+  "slug": "nebraska-journalism-ai/nebraska-election-results",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A repository tracking hospitals and hospital capacity in Nebraska through published rosters from DHHS. ",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-hospitals",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-assisted-living",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-health-clinics",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A collection of csvs parsed from the Nebraska Department of Health and Human Services child care provider roster. ",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-child-care-roster",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Monthly Nebraska General Fund Receipts (actual vs. projected), extracted from Nebraska DOR press release PDFs back to 2016",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-23",
+  "slug": "nebraska-journalism-ai/nebraska-general-fund-receipts",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-developmental-disability-centers",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/app-template",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "A way to track centers for develomentally disabled facilities in Nebraska. ",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/dhhs-centers-for-developmentally-disabled-roster",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-17",
+  "slug": "nebraska-journalism-ai/county-child-care",
+  "stars": 0
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-16",
+  "slug": "nebraska-journalism-ai/data-template",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "",
+  "new": true,
+  "org": "nebraska-journalism-ai",
+  "push": "2026-12-15",
+  "slug": "nebraska-journalism-ai/nebraska-journalism-ai.github.io",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "",
+  "new": true,
+  "org": "televisa-univision",
+  "push": "2019-09-11",
+  "slug": "televisa-univision/video-playlist-service",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "develop",
+  "desc": "A collection of Java Checkstyles used by Univision.",
+  "new": true,
+  "org": "televisa-univision",
+  "push": "2017-11-17",
+  "slug": "televisa-univision/java-checkstyles",
+  "stars": 0
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "GitHub UOLCs",
+  "new": true,
+  "org": "uol-universo-online",
+  "push": "2025-03-26",
+  "slug": "uol-universo-online/.github",
+  "stars": 0
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "master",
+  "desc": "A geolocation library developed in Python to retrieve the user's location in Brazil.",
+  "new": true,
+  "org": "uol",
+  "push": "2026-04-21",
+  "slug": "uol/geo-br",
+  "stars": 50
+ }
+]

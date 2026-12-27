@@ -26240,3 +26240,114 @@ tested against a real system.** Every row is catalogued by bytes and metadata.
 
 ---
 
+
+## Pattern 555 — placing a repository by its grant file: the channel, and the SIX classes that are not a placement
+
+**What it is for.** `Pattern 551` says: read the region from the grant file's own copyright line,
+never from the login, the writing system (`Trend 888`), the legal-form suffix (`Trend 879`) or the
+documentation language (`168-R7`). **This pattern adds the part that was missing — the channel's
+domain.** Measured over 81 grant files (`Trend 914`): it yields an organisation in **58.0 %** of
+permissive bodies and **0.0 %** of copyleft bodies.
+
+```python
+# The copyright line must be read ON ITS OWN LINE. `\s` matches a newline: 186-D4.
+HOLDER = re.compile(rb"Copyright[ \t]*(?:\(c\)|\(C\)|\xc2\xa9)?[ \t]*"
+                    rb"[0-9,\-]*(?:\xe2\x80\x93)?[0-9,\-]*[ \t]*([^\n\r]{0,120})")
+
+def holder(blob, family):
+    ms = list(HOLDER.finditer(blob))
+    if not ms:
+        return None
+    # 186-D5: in an Apache-2.0 body the FIRST `Copyright` is section 2's heading,
+    # `Grant of Copyright License. Subject to ...`. The holder is in the APPENDIX, at the END.
+    m = ms[-1] if family == "Apache-2.0" else ms[0]
+    return m.group(1).decode("utf-8", "replace").strip().strip(".").strip()
+```
+
+**Then classify, and treat only ONE class as a placement.** The branch order matters and must be
+printed with the result (`Trend 909`):
+
+| class | test | is it a placement? |
+| --- | --- | --- |
+| `BOILERPLATE-FSF` | holder matches `free software foundation` | 🔴 **no** — the GPL prints its own copyright line |
+| `BOILERPLATE-APACHE-APPENDIX` | `name of copyright owner` / `[yyyy]` / `owner or entity authorized by` | 🔴 **no** — appendix unfilled (`Trend 891`) |
+| `UNFILLED-MIT-TEMPLATE` | holder is `[year] [fullname]` | 🔴 **no** (`Trend 915`) |
+| `EMPTY-HOLDER` | holder is `""` | 🔴 **no** — well-formed and empty (`Trend 915`) |
+| `ANONYMOUS-COLLECTIVE` | `the (software/project) (authors/contributors)` | 🔴 **no** |
+| `VENDORED-UPSTREAM` | holder names a different project | 🔴 **no** — it places the upstream |
+| `INDIVIDUAL` | a person | 🟡 **weakly** — places a contributor, not an owner |
+| `ORGANISATION` | a named legal or institutional entity | ✅ **yes** |
+
+🔴 **The failure mode this prevents is not a blank cell; it is a CONFIDENT WRONG CELL.** `OwnZones`
+reads as a US brand and its grant files name `Edgeware AB` — Sweden. `HBOCodeLabs` reads as HBO and
+its grant files name `WarnerMedia Direct, LLC`. **Both corrections came from the file; neither could
+come from the query.**
+
+---
+
+## Pattern 556 — a licence-aware composition for a media client, priced on the GRANT and not on the feature
+
+**The recipe.** Build a verified-media pipeline from the permissive substrate this KB has read, and
+keep the copyleft components on the other side of a process boundary.
+
+1. **Transport and packaging — MIT, embeddable.** `OwnZones/efp` (Elastic Frame Protocol, 1,068 B MIT,
+   39★) frames elementary-stream data for network transport; `OwnZones/efpbond` (1,084 B MIT) bonds
+   links; `OwnZones/efpsignal` (1,079 B MIT) carries signalling; `OwnZones/mpegts` (1,064 B MIT, 23★)
+   muxes and demuxes MPEG-TS. ⚠️ **`OwnZones/rist-cpp` sits beside them but its BSD body names
+   `VideoLAN and librist authors` — a vendored upstream grant. Embedding it is fine; citing it as
+   Edgeware's is not.**
+2. **Orchestration — Apache-2.0, embeddable, appendix unfilled.** `OwnZones/orchestration-gui`
+   (11,357 B Apache-2.0) is the live-production control surface. **Record that its appendix names no
+   owner**, so the NOTICE obligations are satisfied by convention rather than by the file.
+3. **Consent and audience plumbing — MIT/Apache, embeddable.** `travelaudience/go-iabtcf` (1,093 B
+   MIT) parses IAB TCF consent strings; `audienceproject/tcf-parser-java` (1,072 B MIT) does it on the
+   JVM; `audienceproject/spark-dynamodb` (11,357 B Apache-2.0, 174★) is the batch side.
+4. **Recommendation — MIT, embeddable, UNMAINTAINED and that is the point.**
+   `LocalAtBrown/article-rec-training-job` + `article-rec-api` + `ata-pipeline0/1` + `ata-db-models` +
+   `ata-api` (all MIT, 1,070–1,093 B) are a **complete local-news recommender with no push since
+   2024**. **Fork it, do not depend on it.**
+5. **Verification — AGPL-3.0, PROCESS-BOUNDARY ONLY.** `dw-innovation/SPOT` (34,523 B AGPL-3.0, 70★,
+   pushed 2026-12-17) does natural-language geolocation of imagery. 🔴 **Run it as a separate service
+   you are willing to publish the source of, or run it internally. Do not link it into a hosted
+   product and call the result proprietary.** ⚠️ **Its sibling `kid2-you-stitch-it-api` is MIT — and
+   its copyright line is `Copyright (c) 2024` with no holder** (`Trend 915`), so the MIT grant is
+   there and the grantor is not named.
+6. **What this recipe CANNOT give you.** There is **no permissive editorial-AI layer** in it:
+   Deutsche Welle's subjectivity, credibility and bias classifiers are **0 of 9 licensed**
+   (`Trend 916`). **Any bias/credibility capability in this stack is build-from-scratch or buy, and
+   saying so is the useful part of the recipe.**
+
+🔴 **And `G66-7` stands — a thirty-fifth pass with nothing in this stack deployed or tested against a
+real system.** Every row is catalogued by bytes and metadata.
+
+---
+
+## Pattern 557 — paying a publication debt: the ledger, and why a frozen artefact is not a frozen count
+
+**The defect.** A pass reads licence files, verifies them, resolves their families, places their
+regions — and then publishes **some** of them. The bodies on disk are evidence of the read; the rows
+in a table are evidence of the publication; **the difference is invisible unless something measures
+it.** `Pattern 553` introduced the ledger; this pattern is how to pay it.
+
+```bash
+# the debt, on one tree, zero network
+python3 -I compose/code/p186-publication-debt/preseal.py   # bodies -> slugs -> catalogue -> gap
+```
+
+**Measured at pass 186:** **401 of 1,193** distinct slugs with a committed licence body are in **no**
+table of this KB — **33.6 %**. Pass 185's frozen candidate set was published as **33**; the frozen
+file holds **34**, and all 34 were still absent.
+
+🥇🥇🥇 **The rule: a frozen artefact is not a frozen count.** Re-derive the count **from the artefact**
+at the start of the pass that consumes it. `preseal.py` reproduced eight of nine figures exactly and
+caught the ninth — **and the ninth was the one the pass was named after.**
+
+**Three things to do when paying it, in order:**
+
+1. **Publish the already-read bodies first.** It costs **zero network calls** and it is the only part
+   of a pass that cannot fail on a rate limit.
+2. **State the share, not the count.** 34 of 401 is **8.5 %**. ⚠️ **Publishing 34 does not clear the
+   debt; it dates it.**
+3. **Print the regional mix of what you paid.** The 34 were **EMEA 26 / APAC 8 / North America 0 /
+   LATAM 0**. 🔴 **If the debt is region-shaped, then so is every regional total the catalogue
+   reports** — and that is a finding about the catalogue, not about the regions.
